@@ -1,0 +1,10083 @@
+Fore
+
+
+model.
+
+
+[music]
+
+
+Foreign
+
+
+speech. Foreign speech.
+
+
+>> [music]
+
+
+>> All
+ right.
+ Thank
+ you,
+ Chan.
+ Um,
+ how's
+
+
+everyone
+ doing
+ this
+ afternoon?
+ Good.
+
+
+Yeah.
+ Hope
+ uh
+ we
+ can
+ bring
+ some
+ more
+
+
+energy
+ into
+ this
+ uh
+ into
+ this
+ audience.
+
+
+I
+ think
+ for
+ robotics,
+ it's
+ a
+ very
+
+
+interesting
+ time.
+ I
+ am
+ a
+ robotics
+
+
+engineer
+ at
+ Blue
+ River
+ and
+ my
+ name
+ is
+
+
+Ding
+ Woo.
+ When
+ I
+ first
+ started
+ working
+
+
+in
+ robotics,
+ I
+ remember
+ robotics
+ is
+
+
+still
+ called
+ robotics,
+ right?
+ It's
+ it's
+
+
+called
+ industrial
+ robot
+ back
+ then.
+ Last
+
+
+year,
+ I've
+ heard
+ uh
+ names
+ like,
+ you
+
+
+know,
+ embodied
+ intelligence
+ and
+ now
+ it's
+
+
+called
+ physical
+ AI
+ and
+ AI
+ in
+ the
+
+
+physical
+ world.
+ So
+ there
+ are
+ so
+ many
+
+
+buzzwords,
+ but
+ I
+ guess
+ jokes
+ aside,
+ us
+
+
+calling
+ it
+ AI
+ and
+ intelligence
+ really
+
+
+reflects
+ our
+ hope
+ that
+ maybe
+ one
+ day
+
+
+robots
+ can
+ be
+ as
+ easy
+ to
+ use
+ uh
+ in
+ our
+
+
+life
+ just
+ as
+ tragic
+ maybe,
+ right?
+
+
+Because
+ that's
+ the
+ AI
+ that
+ we
+ know
+
+
+today.
+ But
+ has
+ robotics
+ really
+ scaled
+ to
+
+
+that
+ point?
+ I'm
+ sure
+ that's
+ what
+ folks
+
+
+here
+ are
+ also
+ curious
+ about,
+ right?
+ Is
+
+
+this
+ all
+ just
+ the
+ hype
+ or
+ are
+ we
+
+
+actually
+ getting
+ closer
+ to
+ the
+
+
+generalization
+ of
+ robotics?
+ Well,
+ today
+
+
+we're
+ really
+ lucky
+ to
+ have
+ three
+ guests
+
+
+on
+ uh
+ three
+ different
+ aspects
+ of
+ that
+ uh
+
+
+discussion
+ from
+ data
+ model
+ and
+ dextrous
+
+
+manipulation
+ and
+ we'll
+ tie
+ it
+ all
+ back
+
+
+to
+ scaling
+ at
+ the
+ end.
+ So,
+ why
+ don't
+ we
+
+
+all
+ uh
+ do
+ a
+ quick
+ introduction
+ and
+ I'm
+
+
+also
+ wondering
+ what
+ motivates
+ you?
+ What
+
+
+motivates
+ your
+ your
+ work?
+
+
+>> Yeah,
+ good
+ to
+ be
+ here.
+ My
+ name
+ is
+
+
+Bailey.
+ I'm
+ the
+ CEO
+ and
+ co-founder
+ of
+
+
+Prisma
+ X.
+ Prisma
+ X
+ is
+ a
+ comprehensive
+
+
+service
+ provider
+ for
+ physical
+ AI
+ all
+ the
+
+
+way
+ from
+ high
+ quality
+ teleoperated
+ data
+
+
+collection
+ to
+ real
+ world
+ deployment.
+
+
+About
+ myself,
+ I
+ guess
+ I
+ used
+ to
+ be
+ a
+
+
+researcher
+ at
+ MIT.
+ I
+ was
+ lucky
+ enough
+ to
+
+
+work
+ on
+ one
+ of
+ the
+ foundational
+ projects
+
+
+of
+ this
+ new
+ new
+ robotics
+ new
+ physical
+ AI
+
+
+uh
+ the
+ MIT
+ Cheetah
+ 3
+ and
+ Mini
+ Cheetah
+
+
+projects
+ which
+ sort
+ of
+ defined
+ the
+
+
+modern
+ QDD
+ actuator.
+ And
+ it's
+ been
+
+
+really
+ exciting
+ to
+ see
+ the
+ space
+ grow
+
+
+from
+ this
+ weird
+ academic
+ niche
+ of
+ people
+
+
+trying
+ to
+ get
+ robot
+ dogs
+ to
+ do
+ back
+
+
+flips
+ to
+ something
+ which
+ is
+ a
+ serious
+
+
+multi-billion
+ multi
+ multi-
+ trillion
+
+
+dollar
+ venturebacked
+ industry.
+
+
+>> Yeah.
+ And
+ how
+
+
+>> hello
+ I'm
+ very
+ excited
+ to
+ be
+ here.
+ My
+
+
+name
+ is
+ and
+ I'm
+ a
+ researcher
+ at
+
+
+Amazon
+ Amazon
+ far
+ and
+ I'm
+ also
+ a
+ faculty
+
+
+members
+ in
+ University
+ of
+ Chicago.
+ So
+ my
+
+
+research
+ is
+ really
+ focuses
+ on
+ how
+ can
+ we
+
+
+make
+ robot
+ hands
+ as
+ texturous
+ and
+ as
+
+
+efficient
+ as
+ our
+ human
+ hands.
+ And
+ there
+
+
+are
+ something
+ I
+ think
+ none
+ of
+ us
+ notice
+
+
+that
+ is
+ how
+ capable
+ of
+ our
+ hands.
+ When
+
+
+we
+ do
+ different
+ household
+ task
+ we
+ do
+
+
+whatever
+ task
+ we
+ interact
+ with
+ the
+
+
+objects
+ or
+ in
+ our
+ environment
+ there
+ are
+
+
+lots
+ of
+ unconscious
+ movements
+ that
+ is
+
+
+very
+ hard
+ to
+ code
+ or
+ hard
+ to
+ reason
+
+
+about.
+ And
+ my
+ research
+ is
+ really
+ trying
+
+
+to
+ combining
+ the
+ AI
+ techniques
+ versus
+
+
+our
+ hardwares
+ and
+ to
+ achieve
+ these
+
+
+capabilities.
+
+
+>> So
+ I'm
+ Jen.
+ I
+ am
+ currently
+ a
+ researcher
+
+
+at
+ Skil
+ AI.
+ So
+ I'm
+ mostly
+ doing
+ uh
+ robot
+
+
+model
+ per
+ training.
+ So
+ the
+ goal
+ our
+
+
+ultimate
+ goal
+ is
+ just
+ to
+ train
+ the
+ best
+
+
+robot
+ model
+ that
+ uh
+ it
+ doesn't
+ require
+
+
+much
+ of
+ post
+ training
+ or
+ much
+ of
+
+
+adjustment
+ for
+ to
+ adapt
+ to
+ a
+ new
+ task.
+
+
+So
+ pier
+ that
+ uh
+ I
+ did
+ my
+ PhD
+ on
+ computer
+
+
+vision.
+ So
+ I
+ did
+ a
+ lot
+ of
+ research
+ on
+ VM
+
+
+all
+ the
+ related
+ topic.
+ So
+ I'm
+ really
+
+
+excited
+ to
+ be
+ here.
+
+
+>> Yeah.
+ Thank
+ you
+ Jan.
+ For
+ today
+ let's
+
+
+definitely
+ welcome
+ to
+ have
+ some
+ hot
+
+
+takes
+ and
+ some
+ some
+ uh
+ fun
+ ideas.
+ Let's
+
+
+get
+ started
+ with
+ data.
+ Right.
+ And
+ and
+
+
+Bailey
+ I'm
+ really
+ intrigued
+ by
+ the
+ model
+
+
+of
+ Prisma
+ X
+ uh
+ as
+ a
+ whole
+ service
+
+
+provider.
+ From
+ the
+ data
+ perspective,
+ you
+
+
+seem
+ to
+ focus
+ uh
+ focus
+ a
+ lot
+ on
+ the
+ data
+
+
+quality,
+ right?
+ And
+ you
+ have
+ people
+
+
+taking
+ human
+ centric
+ videos
+ and
+ tally
+
+
+operation
+ data.
+ But
+ on
+ the
+ other
+ hand,
+
+
+if
+ we
+ look
+ back
+ in
+ LLMs
+ when
+ they
+ really
+
+
+explode
+ and
+ scaled,
+ they
+ were
+ taking
+ in
+
+
+internet
+ scale
+ of
+ data
+ where
+ there
+ could
+
+
+be
+ good
+ quality
+ data
+ and
+ there
+ could
+ be
+
+
+some
+ bad
+ messy
+ stuff.
+ So
+ I'm
+ curious
+
+
+does
+ the
+ pursuit
+ of
+ that
+ really
+ high
+
+
+quality
+ data
+ will
+ that
+ go
+ against
+ of
+
+
+scaling
+ robotics
+ in
+ a
+ sense?
+
+
+>> So
+ I
+ think
+ the
+ history
+ of
+ LLMs
+ is
+
+
+interesting
+ right
+ we
+ initially
+ got
+ the
+
+
+first
+ breakthrough
+ by
+ scaling
+ the
+
+
+pre-training
+ data
+ and
+ basically
+ nothing
+
+
+else
+ and
+ discovered
+ emergent
+ behavior
+
+
+but
+ the
+ reason
+ we
+ had
+ to
+ scale
+ that
+ data
+
+
+and
+ scale
+ the
+ models
+ was
+ because
+ of
+ the
+
+
+initial
+ data
+ distribution.
+ If
+ you
+ look
+
+
+at
+ the
+ earliest
+ work
+ from
+ 2022
+ and
+ 2023
+
+
+from
+ folks
+ like
+ Demmer's,
+ you'll
+ see
+
+
+that
+ there's
+ significant
+ changes
+ in
+ how
+
+
+the
+ model
+ uh
+ fits
+ on
+ the
+ common
+ crawl
+ at
+
+
+about
+ 6
+ billion
+ parameters
+ and
+ that
+ just
+
+
+sort
+ of
+ set
+ a
+ lower
+ bound
+ for
+
+
+everything.
+ Uh
+ but
+ as
+ we
+ were
+ able
+ to
+
+
+have
+ more
+ control
+ on
+ the
+ data,
+ we
+ were
+
+
+able
+ to
+ scale
+ those
+ models
+ down
+ a
+ lot.
+
+
+Uh
+ for
+ example,
+ a
+ modern
+ 3
+ billion
+
+
+parameter
+ model
+ probably
+ outperforms
+ the
+
+
+original
+ chat
+ GBT3
+ for
+ most
+ useful
+
+
+tasks.
+ uh
+ simply
+ because
+ we
+ have
+ much
+
+
+better
+ control
+ over
+ the
+ data.
+ Uh
+ and
+
+
+furthermore,
+ for
+ modern
+ frontier
+ models,
+
+
+it's
+ no
+ longer
+ the
+ case
+ that
+ the
+ bulk
+ of
+
+
+the
+ training
+ corpus
+ is
+ in
+ fact
+ the
+
+
+common
+ crawl
+ data.
+ I
+ would
+ argue
+ that
+ as
+
+
+the
+ internet
+ becomes
+ more
+ and
+ more
+ AI
+
+
+generated,
+ web
+ crawls
+ become
+ less
+ and
+
+
+less
+ useful
+ for
+ model
+ pre-training.
+ And
+
+
+we're
+ seeing
+ a
+ lot
+ more
+ very
+ targeted
+
+
+either
+ data
+ curation,
+ data
+ generation.
+
+
+You're
+ seeing
+ anthropic
+ buy
+ books
+ by
+ the
+
+
+ton,
+ scanning
+ them
+ and
+ using
+ them
+ to
+ do
+
+
+training.
+ you're
+ seeing
+ billions
+ of
+
+
+dollars
+ get
+ spend
+ from
+ get
+ spent
+ from
+
+
+companies
+ like
+ Merkore
+ on
+ generating
+
+
+post-
+ training
+ data,
+ annotations,
+ RL
+
+
+environments
+ to
+ be
+ able
+ to
+ make
+ these
+
+
+models
+ better.
+ So
+ I
+ think
+ if
+ you
+ look
+ in
+
+
+the
+ long
+ term
+ useful
+ scaling
+ like
+ things
+
+
+models
+ being
+ able
+ to
+ do
+ things
+ in
+ the
+
+
+real
+ world
+ are
+ driven
+ by
+ expensive
+
+
+highquality
+ data
+ and
+ I
+ think
+ for
+
+
+robotics
+ that's
+ very
+ important
+ because
+
+
+the
+ accuracy
+ requirements
+ for
+ something
+
+
+that
+ interacts
+ with
+ the
+ real
+ world
+ are
+
+
+definitely
+ going
+ to
+ be
+ much
+ higher
+ than
+
+
+for
+ something
+ which
+ is
+ able
+ to
+ operate
+
+
+in
+ something
+ like
+ a
+ digital
+ sandbox
+
+
+right
+ and
+ I
+ think
+ as
+ far
+ as
+ actually
+
+
+scaling
+ the
+ model
+ goes
+ I
+ think
+ that's
+
+
+another
+ interesting
+ point
+ uh
+ I
+ was
+ on
+ a
+
+
+panel
+ with
+ someone
+ from
+ agility
+ robotics
+
+
+yesterday
+ for
+ tech
+ week
+ and
+ he
+ pointed
+
+
+out
+ that
+ look
+ we
+ have
+ a
+ robot.
+ It
+ has
+ a
+
+
+fixed
+ thermal
+ budget.
+ It's
+ got
+ a
+ fixed
+
+
+size,
+ fixed
+ power
+ budget,
+ fixed
+ cost
+ and
+
+
+it
+ doesn't
+ really
+ matter
+ how
+ amazing
+
+
+your
+ foundation
+ model
+ is
+ to
+ run
+ on
+ our
+
+
+product.
+ Your
+ model
+ has
+ to
+ fit
+ inside
+
+
+the
+ robot
+ because
+ that's
+ how
+ we
+ sell
+
+
+these
+ machines.
+ And
+ if
+ you
+ look
+ at
+ all
+
+
+of
+ these
+ other
+ hardware
+ products
+ from
+
+
+all
+ of
+ these
+ all
+ all
+ of
+ these
+ humanoid
+
+
+vendors,
+ all
+ of
+ these
+ integrators,
+ by
+
+
+and
+ large,
+ they
+ all
+ target
+ the
+ model
+
+
+running
+ on
+ the
+ machine.
+ uh
+ they're
+ being
+
+
+deployed
+ in
+ locations
+ where
+ you
+ might
+
+
+not
+ have
+ perfect
+ internet
+ cloud
+
+
+infrastructure
+ for
+ robotics
+ inference
+ is
+
+
+really
+ expensive
+ and
+ because
+ of
+ that
+ the
+
+
+size
+ of
+ the
+ model
+ is
+ capped
+ and
+ because
+
+
+the
+ size
+ of
+ the
+ model
+ is
+ capped
+ the
+
+
+amount
+ of
+ data
+ the
+ model
+ can
+ fit
+ to
+ is
+
+
+also
+ capped.
+ So
+ arguably
+ you're
+ better
+
+
+off
+ having
+ less
+ very
+ high
+ quality
+ data
+
+
+in
+ order
+ to
+ make
+ a
+ smaller
+ model
+ smart
+
+
+rather
+ than
+ try
+ to
+ train
+ on
+ this
+ large
+
+
+internet
+ scale
+ corpus.
+ Uh
+ and
+ I'll
+ pass
+
+
+it
+ on
+ to
+ the
+ other
+ folks.
+ No.
+ Yeah,
+ but
+
+
+that's
+ a
+ good
+ that's
+ a
+ great
+ point
+
+
+because
+ I
+ work
+ in
+ tractors
+ and
+ like
+ you
+
+
+know
+ tractors
+ running
+ in
+ the
+ field,
+ we
+
+
+have
+ to
+ deal
+ with
+ very
+ slow
+ internet,
+
+
+right?
+ So
+ that
+ is
+ a
+ yeah,
+ I
+ think
+ that's
+
+
+a
+ that's
+ a
+ very
+ good
+ point.
+
+
+>> To
+ anyone
+ who
+ says
+ that
+ you
+ can
+ do
+
+
+inference
+ in
+ the
+ cloud,
+ tell
+ me
+ the
+ last
+
+
+time
+ you
+ like
+ had
+ a
+ day
+ of
+ Zoom
+ calls
+
+
+and
+ you
+ didn't
+ get
+ a
+ single
+ glitch.
+
+
+That's
+ what
+ you
+ need
+ for
+ your
+ robot
+
+
+cloud
+ connected
+ robot
+ to
+ work
+ because
+
+
+that
+ that
+ glitch
+ means
+ the
+ robot
+ loses
+
+
+its
+ brain
+ for
+ a
+ couple
+ seconds.
+
+
+>> Yeah.
+ Yeah.
+ That's
+ that's
+ yeah
+ really
+
+
+really
+ great
+ insights
+ and
+ we're
+ going
+ to
+
+
+talk
+ touch
+ on
+ model
+ in
+ a
+ bit
+ as
+ well
+ but
+
+
+uh
+ for
+ now
+ continue
+ on
+ on
+ the
+ data
+ point
+
+
+uh
+ Jan
+ I'm
+ wondering
+ you
+ know
+ in
+ in
+ the
+
+
+skilled
+ uh
+ blog
+ skilled
+ mission
+ that
+
+
+different
+ modalities
+ of
+ data
+ were
+ used
+
+
+like
+ human
+ uh
+ human
+ data
+ there
+ are
+ video
+
+
+there
+ are
+ yumi
+ data
+ also
+ tally
+ operation
+
+
+simulation
+ and
+ all
+ kind
+ so
+ it
+ doesn't
+
+
+really
+ say
+ which
+ kind
+ of
+ data
+ will
+ scale
+
+
+the
+ best
+ if
+ there's
+ no
+ clear
+ winner
+
+
+today
+ in
+ your
+ prediction
+ in
+ the
+ future
+
+
+which
+ type
+ of
+ data
+ will
+ will
+ will
+ scale
+
+
+more
+ and
+ which
+ type
+ might
+ be
+ more
+
+
+difficult
+ to
+ scale
+
+
+>> at
+ a
+ scale.
+ We
+ definitely
+ we
+ actually
+
+
+don't
+ care
+ much
+ about
+ the
+ data
+ type.
+ We
+
+
+we
+ basically
+ buy
+ any
+ kind
+ of
+ data
+ like
+
+
+we
+ want
+ and
+ we
+ like
+ it's
+ all
+ deciding
+
+
+it's
+ really
+ just
+ a
+ cost
+ and
+ benefit
+ we
+
+
+get
+ the
+ fixed
+ amount
+ budget
+ which
+ kind
+
+
+of
+ data
+ we
+ buy
+ and
+ we
+ could
+ improve
+ the
+
+
+model
+ the
+ best.
+ I
+ think
+ there's
+ a
+ like
+
+
+one
+ one
+ thing
+ I'll
+ say
+ is
+ there's
+ kind
+
+
+of
+ like
+ a
+ more
+ like
+ a
+ paradigm
+ shift
+
+
+when
+ like
+ one
+ half
+ years
+ ago
+ when
+ I
+
+
+started
+ working
+ on
+ those
+ uh
+ V
+ models
+ or
+
+
+like
+ those
+ robot
+ models
+ the
+ quality
+ are
+
+
+really
+ important
+ you
+ will
+ see
+ like
+ most
+
+
+of
+ people
+ when
+ they
+ release
+ model
+ they
+
+
+use
+ a
+ lot
+ of
+ tele
+ operation
+ data
+ they
+
+
+use
+ really
+ high
+ quality
+ um
+ data
+ I
+ think
+
+
+the
+ reason
+ is
+ at
+ that
+ time
+ the
+ printer
+
+
+quite
+ wake
+ when
+ you
+ hope
+ to
+ do
+ something
+
+
+useful
+ it's
+ much
+ better
+ to
+ overfeed
+ for
+
+
+particular
+ task.
+ So
+ at
+ that
+ time
+ data
+
+
+quality
+ is
+ a
+ lot
+ more
+ important
+ and
+ one
+
+
+and
+ a
+ half
+ years
+ later
+ we
+ have
+ a
+ much
+
+
+bigger
+ data
+ set
+ and
+ we
+ all
+ the
+ model
+ get
+
+
+even
+ better.
+ So
+ in
+ this
+ case
+ we
+ start
+ to
+
+
+find
+ that
+ it's
+ not
+ enough
+ to
+ overfeed
+
+
+one
+ couple
+ particular
+ scenarios
+ you
+ want
+
+
+at
+ least
+ to
+ generalize
+ more
+ scenario.
+ So
+
+
+and
+ now
+ you
+ need
+ more
+ diverse
+ data.
+ So
+
+
+when
+ you
+ talking
+ about
+ diversity
+ scaling
+
+
+now
+ you
+ start
+ to
+ have
+ some
+ uh
+ YouTube
+
+
+video
+ with
+ a
+ human
+ interaction
+ or
+ you
+
+
+have
+ a
+ egocentric
+ video
+ those
+ video
+ with
+
+
+more
+ diversity
+ but
+ probably
+ more
+ gap
+
+
+between
+ data
+ and
+ robot
+ now
+ those
+ data
+
+
+become
+ more
+ important
+ now
+ so
+ I
+ feel
+ like
+
+
+in
+ the
+ long
+ run
+ clearly
+ diversity
+ will
+
+
+be
+ more
+ and
+ more
+ important
+ than
+ quality
+
+
+so
+ I
+ feel
+ we
+ probably
+ more
+ on
+ the
+ side
+
+
+of
+ uh
+ to
+ scaling
+ up
+ the
+ internet
+ video
+
+
+or
+ skin
+ up
+ the
+ egocentric.
+ Yeah,
+
+
+>> that's
+ cool.
+ I
+ I
+ love
+ we
+ already
+ have
+
+
+like
+ kind
+ of
+ a
+ slight
+ difference
+ between
+
+
+the
+ equality
+ and
+ diversity.
+
+
+>> I
+ I
+ mean
+ I
+ I
+ actually
+ sort
+ of
+ agree
+ with
+
+
+what
+ the
+ guys
+ at
+ Scaled
+ are
+ doing.
+ I
+
+
+think
+ this
+ pre-training
+ is
+ a
+ lot
+ more
+
+
+interesting
+ of
+ a
+ concept
+ this
+ year
+ than
+
+
+it
+ was
+ in
+ last
+ year
+ for
+ physical
+ AI.
+ And
+
+
+this
+ idea
+ of
+ separating
+ the
+ vision
+ prior
+
+
+from
+ the
+ actual
+ like
+ fine
+ grain
+ actions
+
+
+you're
+ using
+ for
+ deployment
+ has
+ become
+
+
+more
+ and
+ more
+ interesting.
+ Right?
+ Dina
+
+
+is
+ also
+ a
+ pretty
+ famous
+ uh
+ proponent
+ of
+
+
+this
+ concept
+ where
+ you
+ train
+ a
+ large
+
+
+backbone
+ on
+ sloppy
+ data.
+ The
+ actions
+ are
+
+
+crap
+ but
+ through
+ it
+ the
+ model
+ the
+ model
+
+
+is
+ able
+ to
+ learn
+ a
+ lot
+ of
+ semantics
+
+
+about
+ what
+ the
+ world
+ looks
+ like
+ and
+ then
+
+
+you
+ hope
+ to
+ be
+ able
+ to
+ uh
+ not
+ have
+ to
+
+
+say
+ cover
+ every
+ task
+ or
+ every
+ lighting
+
+
+condition
+ during
+ mid
+ and
+ post-
+ training
+
+
+when
+ you
+ actually
+ roll
+ out.
+ I
+ think
+ it's
+
+
+a
+ good
+ idea
+ and
+ honestly
+ I
+ think
+ it's
+
+
+the
+ the
+ purpose
+ of
+ the
+ backbone
+ is
+ to
+ be
+
+
+able
+ to
+ grant
+ robustness
+ and
+ reduce
+ the
+
+
+amount
+ of
+ mid-training
+ data
+ you
+ have
+ to
+
+
+do
+ otherwise
+ you're
+ just
+ otherwise
+ you
+
+
+just
+ use
+ ACT
+ for
+ everything
+ if
+ you
+
+
+didn't
+ care
+ about
+ things
+ like
+ changing
+
+
+backgrounds
+ changing
+ lighting
+ conditions
+
+
+uh
+ but
+ act
+ is
+ too
+ small
+ and
+ really
+
+
+really
+ brittle
+ right
+ in
+ that
+ sense
+ it
+
+
+makes
+ sense
+ to
+ pre-train
+ on
+ these
+ large
+
+
+corpuses
+
+
+>> yeah
+ and
+ we'll
+ get
+ to
+ uh
+ training
+ on
+
+
+model
+ site
+ in
+ a
+ bit
+ but
+ I
+ know
+ how
+ also
+
+
+has
+ some
+ really
+ great
+ insights
+ yeah
+ what
+
+
+are
+ your
+ thoughts
+ on
+ the
+ data
+ aspect
+ as
+
+
+you're
+ uh
+ working
+ on
+ tactile
+ uh
+ hands
+ So
+
+
+my
+ research
+ is
+ really
+ focuses
+ on
+ using
+
+
+how
+ to
+ enable
+ Dexra's
+ hand
+ to
+ do
+
+
+different
+ things
+ and
+ I
+ think
+ when
+ we
+
+
+consider
+ a
+ research
+ topics
+ or
+ some
+ task
+
+
+we
+ want
+ to
+ do
+ we
+ really
+ also
+ consider
+
+
+from
+ the
+ what
+ kind
+ of
+ capability
+ we
+ want
+
+
+to
+ build
+ into
+ these
+ models.
+ I
+ think
+ in
+
+
+the
+ field
+ uh
+ people
+ have
+ reached
+ a
+
+
+agreement
+ that
+ we
+ need
+ to
+ utilize
+ or
+
+
+leverage
+ different
+ kind
+ of
+ resources
+
+
+different
+ kind
+ of
+ source
+ of
+ data.
+ They
+
+
+might
+ have
+ different
+ qualities
+ but
+ their
+
+
+price
+ also
+ be
+ different.
+ So
+ for
+ example,
+
+
+if
+ we
+ want
+ to
+ doing
+ the
+ pre-training,
+ we
+
+
+want
+ to
+ build
+ the
+ capability
+ of
+ general
+
+
+understanding
+ maybe
+ the
+ physics
+ and
+
+
+semantics
+ into
+ the
+ model
+ and
+ in
+ this
+
+
+case
+ we
+ would
+ leverage
+ a
+ large
+ amount
+ of
+
+
+diverse
+ data
+ either
+ using
+ word
+ models
+ or
+
+
+some
+ general
+ just
+ action
+ prediction
+
+
+pre-training
+ to
+ get
+ that
+ and
+ gradually
+
+
+after
+ the
+ model
+ occur
+ this
+ kind
+ of
+
+
+knowledges
+ we
+ then
+ need
+ them
+ to
+ have
+
+
+very
+ precise
+ interactions.
+ I
+ think
+ in
+
+
+this
+ case
+ we
+ inevitably
+ need
+ some
+ real
+
+
+world
+ interactions.
+ So
+ these
+
+
+interactions
+ not
+ only
+ means
+ you
+ need
+ to
+
+
+collect
+ the
+ real
+ robot
+ data
+ but
+ you
+ also
+
+
+very
+ likely
+ to
+ need
+ additional
+ sensings
+
+
+such
+ as
+ tactile
+ sensings
+ we
+ see
+ in
+ the
+
+
+previous
+ keynote.
+ So
+ these
+ sensings
+
+
+again
+ this
+ may
+ not
+ exist
+ in
+ large
+ scale
+
+
+but
+ after
+ you
+ acquire
+ the
+ general
+
+
+knowledges
+ from
+ the
+ large
+ scale
+ data
+ and
+
+
+on
+ top
+ of
+ that
+ if
+ you
+ add
+ a
+ small
+ amount
+
+
+of
+ this
+ multiensory
+ signals
+ then
+ I
+ think
+
+
+the
+ model
+ is
+ capable
+ enough
+ to
+ infer
+ the
+
+
+relationship
+ between
+ your
+ new
+ modalities
+
+
+and
+ the
+ previous
+ visual
+ modalities.
+ So
+ I
+
+
+think
+ this
+ is
+ usually
+ how
+ we
+ build
+ this
+
+
+uh
+ pyramid
+ of
+ from
+ the
+ data
+ side
+ and
+
+
+then
+ we
+ can
+ see
+ the
+ robot
+ skills
+ will
+
+
+becomes
+ more
+ and
+ more
+ fine
+ grain
+ as
+ we
+
+
+build
+ into
+ more
+ fine
+ grain
+ data.
+
+
+>> Yeah
+ that's
+ cool.
+ Um
+ we've
+ mentioned
+
+
+model
+ a
+ lot
+ already
+ so
+ I
+ do
+ want
+ to
+ talk
+
+
+about
+ it
+ because
+ they
+ are
+ the
+ things
+
+
+that
+ consume
+ are
+ trained
+ on
+ the
+ data.
+ So
+
+
+in
+ terms
+ of
+ modeling
+ uh
+ Josh
+ I
+ want
+ to
+
+
+start
+ with
+ you
+ because
+ I
+ know
+ skilled
+
+
+has
+ a
+ lot
+ of
+ great
+ work
+ on
+ that
+ side.
+ We
+
+
+also
+ just
+ mentioned
+ Dina
+ and
+ that
+ it
+
+
+seems
+ like
+ one
+ school
+ of
+ thought
+ this
+
+
+summer
+ is
+ world
+ action
+ models
+ like
+ dream
+
+
+zero
+ and
+ that
+ side.
+ The
+ other
+ is
+ uh
+
+
+companies
+ that
+ focus
+ a
+ bit
+ more
+ on
+ in
+
+
+context
+ learning
+ um
+ skilled
+ and
+
+
+generalist.
+ It
+ seems
+ like
+ world
+ model
+
+
+also
+ used
+ videos
+ to
+ help
+ robotics
+ scale
+
+
+better
+ and
+ I
+ know
+ in
+ your
+ work
+ you
+ guys
+
+
+also
+ use
+ video
+ in
+ a
+ different
+ way.
+ So
+
+
+can
+ you
+ break
+ it
+ down
+ for
+ us
+ a
+ little
+
+
+bit?
+ What
+ is
+ in
+ context
+ learning
+ world
+
+
+action
+ model
+ versus
+ that?
+ Which
+ one
+ do
+
+
+you
+ think
+ uh
+ which
+ approach
+ will
+ scale
+
+
+better
+ in
+ the
+ end?
+
+
+>> You
+ asked
+ me
+ for
+ a
+ hot
+ take.
+ So
+ here's
+
+
+my
+ do
+ some
+ hot
+ takes.
+ Yeah,
+ for
+ sure.
+
+
+>> Uh
+ I
+ don't
+ think
+ word
+ action
+ model
+
+
+works.
+ I'm
+ pretty
+ biased
+ on
+ this
+ part.
+
+
+>> Yeah.
+ And
+ also
+ can
+ you
+ share
+ why
+ as
+
+
+well?
+
+
+>> Okay.
+ Yeah.
+ Yeah.
+ Of
+ course
+ I
+ will
+
+
+share.
+ Yeah,
+ for
+ sure.
+
+
+>> So
+ uh
+ let
+ let
+ me
+ start
+ with
+ VA.
+ VA
+ is
+
+
+kind
+ of
+ model.
+ You
+ give
+ it
+ a
+ prompt
+
+
+usually
+ a
+ simple
+ instruction.
+ You
+ just
+
+
+say
+ grab
+ the
+ water
+ and
+ uh
+ then
+ you
+ give
+
+
+some
+ observation.
+ Then
+ you
+ try
+ to
+
+
+predict
+ the
+ action.
+ So
+ this
+ is
+ just
+ WA
+
+
+and
+ for
+ incontext
+ learning
+ you
+ basically
+
+
+give
+ a
+ prompt
+ also
+ a
+ really
+ uh
+ a
+ text
+
+
+prompt
+ also
+ really
+ simple
+ instructions
+
+
+but
+ then
+ you
+ give
+ some
+ more
+ complex
+
+
+video
+ prompt
+ could
+ be
+ a
+ human
+ demo
+ or
+
+
+could
+ be
+ a
+ robot
+ demo
+ or
+ could
+ be
+ what
+
+
+the
+ robot
+ have
+ done
+ in
+ the
+ past
+ minute
+
+
+or
+ two
+ like
+ a
+ retrying
+ data
+ whatever.
+ So
+
+
+you
+ give
+ a
+ demo
+ and
+ then
+ you
+ give
+ the
+
+
+observation
+ you
+ try
+ to
+ predict
+ the
+
+
+action.
+ So
+ the
+ model
+ try
+ to
+ instead
+ of
+
+
+using
+ the
+ knowledge
+ from
+ the
+ weight
+
+
+during
+ the
+ training
+ through
+ the
+ training
+
+
+you
+ actually
+ try
+ to
+ predict
+ the
+ action
+
+
+mostly
+ based
+ on
+ the
+ context
+ what
+ the
+
+
+information
+ in
+ the
+ context
+ so
+ this
+ why
+
+
+it's
+ called
+ in
+ context
+ learning
+ so
+ then
+
+
+you
+ got
+ a
+ word
+ action
+ model
+ word
+ action
+
+
+model
+ really
+ uh
+ in
+ the
+ current
+ frame
+
+
+like
+ dream
+ zero
+ all
+ those
+ u
+ models
+ you
+
+
+got
+ your
+ prompt
+ you
+ got
+ your
+ observation
+
+
+then
+ you
+ try
+ to
+ generate
+ some
+ tokens
+
+
+which
+ is
+ a
+ future
+ videos
+ or
+ future
+
+
+images
+ and
+ then
+ uh
+ condition
+ on
+ this
+
+
+generate
+ visual
+ tokens
+ you
+ try
+ to
+
+
+predict
+ the
+ action
+ so
+ really
+ one
+ is
+ just
+
+
+adding
+ more
+ test
+ time
+ compute
+ and
+ when
+
+
+you
+ do
+ the
+ inference
+ time
+ why
+ I
+ don't
+
+
+think
+ one
+ works
+ is
+ uh
+ this
+ when
+ like
+
+
+let's
+ still
+ start
+ from
+ VA
+ what's
+ wrong
+
+
+with
+ VA
+ is
+ like
+ it
+ doesn't
+ generalize
+
+
+well
+ so
+ if
+ you
+ ever
+ trained
+ VA
+ you
+ find
+
+
+not
+ only
+ doesn't
+ generalize
+ to
+ the
+ new
+
+
+task
+ even
+ for
+ some
+ old
+ task
+ as
+ already
+
+
+you
+ have
+ some
+ data
+ in
+ your
+ data
+ set
+ but
+
+
+you
+ don't
+ have
+ enough
+ qual
+ quantity
+ they
+
+
+won't
+ even
+ do
+ those
+ task
+ and
+ why
+ it
+
+
+doesn't
+ generalize
+ well
+ there's
+ multiple
+
+
+idea
+ why
+ it
+ doesn't
+ generally
+
+
+we
+ think
+ is
+ a
+ key
+ issue
+ is
+ this
+
+
+particular
+ question
+ is
+ underspecified
+ so
+
+
+if
+ you
+ think
+ you
+ say
+ grab
+ the
+ water
+
+
+there's
+ like
+ for
+ each
+ human
+ you
+ probably
+
+
+have
+ 10
+ to
+ 20
+ different
+ way
+ to
+ grab
+ the
+
+
+water.
+ It's
+ really
+ hard
+ for
+ model
+ to
+
+
+figure
+ out
+ which
+ way
+ in
+ the
+ data
+ set
+
+
+they
+ they
+ actually
+ grab
+ the
+ water.
+ So
+
+
+what
+ the
+ model
+ instead
+ doing
+ is
+ just
+
+
+memorize
+ the
+ small
+ details
+ in
+ the
+
+
+observation
+ and
+ try
+ to
+ overfit
+ to
+ it.
+
+
+That's
+ why
+ exactly
+ why
+ ICCL
+ solved
+ this
+
+
+problem
+ by
+ giving
+ a
+ really
+ dense
+ uh
+
+
+instruction
+ then
+ the
+ this
+ uh
+ this
+
+
+problem
+ instead
+ of
+ becoming
+ you
+ give
+ a
+
+
+much
+ stronger
+ prompt
+ when
+ you
+ give
+ a
+
+
+stronger
+ prompt
+ you
+ end
+ up
+ solving
+ this
+
+
+uh
+ under
+ specified
+ issue
+ because
+ you
+
+
+fully
+ specified
+ how
+ the
+ robot
+ should
+
+
+act.
+ However,
+ for
+ word
+ action
+ model
+ on
+
+
+the
+ surface,
+ it
+ seems
+ to
+ solve
+ the
+
+
+problem
+ because
+ you
+ generate
+ the
+ video
+
+
+what
+ the
+ future
+ video
+ is
+ based
+ on
+
+
+observation
+ and
+ the
+ future
+ video
+ you
+
+
+could
+ generate
+ action
+ perfectly.
+ So
+
+
+that's
+ that's
+ fully
+ specified.
+ But
+ again
+
+
+you
+ will
+ have
+ the
+ issue
+ from
+ from
+ a
+
+
+simple
+ prompt
+ to
+ the
+ future
+ video.
+ This
+
+
+thing
+ still
+ underspecified.
+ If
+ you
+
+
+familiar
+ with
+ all
+ the
+ word
+ model,
+ not
+
+
+the
+ word
+ action
+ model
+ but
+ the
+ word
+ model
+
+
+or
+ video
+ gen
+ image
+ gen
+ work
+ they
+
+
+actually
+ have
+ the
+ exactly
+ the
+ same
+
+
+issue.
+ So
+ what
+ they
+ are
+ doing
+ is
+ they
+
+
+doing
+ some
+ prompt
+ explanation.
+ So
+ you
+
+
+get
+ a
+ simple
+ prompt
+ and
+ you
+ explain
+ it
+
+
+to
+ such
+ a
+ detailed
+ description
+ of
+ what
+
+
+happened
+ in
+ the
+ image
+ or
+ video
+ then
+ you
+
+
+generate
+ video.
+ So
+ I
+ don't
+ think
+ word
+
+
+action
+ models
+ solve
+ this
+ underspecified
+
+
+issue.
+ I
+ don't
+ think
+ is
+ it
+ going
+ to
+
+
+scale.
+ So
+ what
+ is
+ it
+ going
+ to
+ scale
+ is
+
+
+you
+ gave
+ it
+ much
+ detailed
+ uh
+ information
+
+
+so
+ the
+ model
+ could
+ learn
+ that
+ that's
+ why
+
+
+I
+ think
+ why
+ it
+ doesn't
+ work.
+
+
+>> Yeah
+ that's
+ that's
+ really
+ cool.
+ Well
+ I
+ I
+
+
+actually
+ had
+ a
+ question
+ for
+ how
+ earlier
+
+
+but
+ I
+ I
+ know
+ Billy
+ you
+ were
+ nodding
+ like
+
+
+a
+ lot
+ and
+ then
+ do
+ you
+ have
+ like
+ a
+ Yeah,
+
+
+I
+ was
+ wondering
+
+
+>> I
+ have
+ a
+ similar
+ bitter
+ hatred
+ of
+ uh
+
+
+world
+ of
+ world
+ action
+ models
+ but
+ for
+ a
+
+
+different
+ reason.
+ uh
+ if
+ you've
+ ever
+
+
+tried
+ to
+ actually
+ like
+ commercially
+ do
+
+
+inference
+ on
+ a
+ video
+ generator
+ or
+ an
+
+
+image
+ generator,
+ it
+ is
+ quite
+ expensive,
+
+
+right?
+ If
+ you
+ if
+ you
+ look
+ at
+ the
+ API
+
+
+costs,
+ it's
+ something
+ like
+ 1
+ cent
+ per
+
+
+frame
+ for
+ images,
+ 20
+ 30
+ cents
+ for
+ every
+
+
+10
+ seconds
+ of
+ video.
+ And
+ having
+ to
+
+
+generate
+ all
+ of
+ that
+ in
+ real
+ time
+
+
+alongside
+ the
+ inference
+ alongside
+
+
+running
+ a
+ robot
+ quickly
+ becomes
+ cost
+
+
+prohibitive.
+ I
+ would
+ argue
+ I
+ think
+ even
+
+
+in
+ the
+ US
+ the
+ cost
+ of
+ the
+ compute
+ for
+
+
+inferencing
+ uh
+ one
+ of
+ the
+ like
+ whatever
+
+
+flux
+ three
+ action
+ which
+ generates
+ full
+
+
+resolution
+ videos
+ alongside
+ the
+ actions
+
+
+uh
+ just
+ straight
+ up
+ the
+ compute
+ costs
+
+
+more
+ than
+ a
+ human
+ doing
+ the
+ same
+ task
+
+
+right
+ now.
+ So
+ there
+ there's
+ a
+ lot
+ of
+
+
+practical
+ issues
+ besides
+ the
+
+
+architectural
+ issues.
+ I
+ would
+ also
+ argue
+
+
+that
+ actions
+ are
+ a
+ form
+ of
+ very
+ very
+
+
+compressed
+ video
+ that
+ are
+ being
+ diffused
+
+
+out
+ through
+ the
+ action
+ expert.
+ So
+ making
+
+
+the
+ action
+ expert
+ generate
+ whole
+ frames
+
+
+instead
+ of
+ action
+ representations
+ uh
+ it
+
+
+doesn't
+ really
+ solve
+ any
+ of
+ your
+
+
+problems.
+ Like
+ maybe
+ accuracy
+ gets
+ a
+
+
+little
+ better
+ but
+ fundamentally
+ you're
+
+
+stealing
+ still
+ dealing
+ with
+ the
+ sort
+ of
+
+
+chaos
+ that
+ is
+ a
+ diffusion
+ model
+ where
+ uh
+
+
+as
+ was
+ said
+ earlier
+ the
+ prompt
+ is
+ merely
+
+
+a
+ suggestion
+ and
+ what
+ actually
+ comes
+ out
+
+
+is
+ up
+ to
+ the
+ model's
+ hopes
+ and
+ dreams.
+
+
+Uh
+ and
+ clearly
+ we
+ all
+ would
+ like
+ better
+
+
+controllability
+ in
+ robotics
+ models.
+
+
+That's
+ one
+ of
+ the
+ big
+ problems
+ right
+
+
+now.
+ the
+ prompt
+ is
+ something
+ like
+ pick
+
+
+up
+ red
+ object
+ and
+ move
+ it
+ to
+ bin
+ and
+ and
+
+
+if
+ there's
+ two
+ bins
+ it's
+ unclear
+ what
+
+
+happens
+ next
+ certainly
+ it
+ won't
+
+
+understand
+ left
+ and
+ right
+ right
+ uh
+ so
+ I
+
+
+think
+ all
+ of
+ these
+ things
+ are
+ real
+
+
+usability
+ issues
+ and
+ being
+ able
+ to
+ build
+
+
+systems
+ that
+ solve
+ those
+ is
+ really
+
+
+important
+
+
+>> yeah
+ that's
+ great
+ and
+ and
+ I
+ uh
+ prismax
+
+
+has
+ a
+ great
+ blog
+ on
+ uh
+ robot
+ safeties
+
+
+called
+ no
+ robots
+ are
+ safe
+ and
+ I
+
+
+recommend
+ uh
+ folks
+ give
+ that
+ a
+ read
+ as
+
+
+well
+ yeah
+ come
+ to
+ your
+ house
+ yeah
+
+
+>> I
+ actually
+ have
+ a
+ question
+ for
+ Zach
+
+
+>> for
+ sure
+ for
+ sure
+ I
+ know
+ you're
+ eager
+
+
+yeah
+ let's
+ yeah
+ firstly
+ I
+ definitely
+
+
+agree
+ that
+ you
+ should
+ have
+ more
+ detailed
+
+
+prompting
+ than
+ language
+ uh
+ such
+ as
+ in
+
+
+context
+ learning.
+
+
+>> Yeah.
+
+
+>> I
+ also
+ didn't
+ do
+ word
+ action
+ models
+ so
+
+
+there's
+ no
+ conflict
+ of
+ interest
+ but
+ I'm
+
+
+I'm
+ really
+ interested.
+ So
+ do
+ you
+ think
+
+
+the
+ problem
+ of
+ word
+ action
+ model
+ is
+ that
+
+
+it
+ does
+ not
+ have
+ enough
+ context
+ or
+ is
+
+
+the
+ form
+ of
+ jointly
+ predicting
+ actions
+
+
+and
+ the
+ videos
+ that
+ makes
+ this
+ not
+
+
+scale?
+ So
+ if
+ you
+ say
+ the
+ key
+ of
+ scale
+ is
+
+
+to
+ have
+ in
+ context
+ learning
+ but
+ it
+ seems
+
+
+the
+ model
+ itself
+ can
+ also
+ be
+ a
+ word
+
+
+action
+ model
+ as
+ long
+ as
+ we
+ give
+ it
+
+
+enough
+ context.
+ I
+ I
+ mean
+ yeah
+ it's
+ not
+ a
+
+
+mutual
+ exclusive
+ so
+ it's
+ a
+ definitely
+
+
+you
+ could
+ do
+ you
+ could
+ in
+ context
+
+
+learning
+ and
+ then
+ you
+ add
+ some
+ test
+ time
+
+
+compute
+ to
+ make
+ it
+ generate
+ make
+ it
+ to
+
+
+plan
+ what's
+ going
+ to
+ happen
+ after
+ but
+ uh
+
+
+I
+ feel
+ in
+ general
+ it
+ probably
+ doesn't
+
+
+help
+ because
+ you
+ just
+ use
+ more
+ compute
+
+
+on
+ to
+ compute
+ the
+ same
+ thing
+ it's
+ more
+
+
+costly
+ and
+ you
+ you
+ still
+ need
+ to
+ go
+ back
+
+
+heavily
+ rely
+ on
+ the
+ prompt
+ Yeah,
+ I
+ I
+
+
+don't
+ think
+ predict
+ the
+ uh
+ action
+ and
+ uh
+
+
+image
+ at
+ the
+ same
+ time
+ is
+ the
+ issue.
+ The
+
+
+issue
+ really
+ is
+ the
+ prompting
+ be
+ because
+
+
+uh
+ like
+ I
+ want
+ to
+ add
+ one
+ thing
+ like
+
+
+because
+ even
+ now
+ for
+ people
+ who
+ do
+ war
+
+
+mode
+ of
+ video
+ J
+ they
+ didn't
+ solve
+ how
+ we
+
+
+could
+ do
+ a
+ better
+ prompting
+ to
+ generate
+
+
+a
+ really
+ reliable
+ action
+ uh
+ really
+
+
+reliable
+ physics
+ simulation.
+ I
+ don't
+
+
+think
+ people
+ who
+ doing
+ word
+ action
+ model
+
+
+could
+ solve
+ that
+ either.
+ Yeah.
+ Because
+
+
+it's
+ quite
+ non-trivial.
+ Yeah.
+ Okay.
+
+
+Thank
+ you.
+
+
+>> Do
+ you
+ have
+ more
+ questions?
+ I
+ was
+ like
+
+
+for
+ future
+ moderators
+ just
+ outsource
+
+
+your
+ question
+ to
+ the
+ panelists
+
+
+[laughter]
+ that
+ will
+ be
+ make
+ ours
+ our
+
+
+jobs
+ easier
+ too.
+ U
+ but
+ I
+ think
+ this
+ is
+ a
+
+
+great
+ question
+ though.
+ Yeah.
+ Like
+ the
+
+
+discussion
+ of
+ whether
+ like
+ role
+ models
+
+
+actually
+ what
+ in
+ what
+ are
+ the
+ benefits
+
+
+that
+ it
+ actually
+ brings
+ right
+
+
+>> just
+ sorry
+ I
+ say
+ word
+ action
+ model
+
+
+doesn't
+ work.
+ Word
+ model
+ may
+ work
+ but
+
+
+it's
+ not
+ a
+ it's
+ a
+ completely
+ different
+
+
+thing
+ if
+ you
+ think
+ about
+ it.
+
+
+>> Yeah.
+ I
+ guess
+ one
+ last
+ follow
+ up
+ on
+ this
+
+
+is
+ it
+ seems
+ like
+ the
+ benefit
+ of
+ that
+ is
+
+
+having
+ some
+ sort
+ of
+ physical
+ information
+
+
+encoded
+ in
+ the
+ videos
+ themselves
+ though
+
+
+right
+ because
+ that
+ help
+ us
+ take
+
+
+advantage
+ of
+ all
+ the
+ vast
+ um
+ you
+ know
+
+
+data
+ that
+ we
+ have
+ on
+ the
+ internet
+
+
+because
+ they
+ can
+ teach
+ us
+ a
+ little
+ bit
+
+
+about
+ physical
+ properties
+ um
+ so
+ yeah
+
+
+what
+ are
+ your
+ what
+ are
+ your
+ thoughts
+ on
+
+
+that
+ I
+ guess
+ for
+ either
+ Hajjo
+ or
+ Jachan
+
+
+uh
+ world
+ action
+ model
+ also
+ include
+ those
+
+
+data
+ so
+ it's
+ helpful
+ in
+ terms
+ of
+
+
+skilling
+ the
+ robotics
+ better
+ in
+ the
+
+
+future
+
+
+Well,
+ I
+ guess
+ maybe
+ we
+ so
+ I
+ I
+ think
+ we
+
+
+do
+ need
+ some
+ form
+ of
+ prediction.
+ Um,
+ so
+
+
+given
+ a
+ long
+ sequence
+ of
+ either
+ videos
+
+
+or
+ other
+ modalities,
+ we
+ need
+ to
+ have
+
+
+this
+ ability
+ to
+ predict
+ what
+ will
+ happen
+
+
+in
+ the
+ future
+ given
+ our
+ actions.
+ But
+ I
+
+
+guess
+ what
+ maybe
+ Zachan
+ said
+ the
+
+
+non-ractical
+ thing
+ here
+ is
+ the
+ like
+ you
+
+
+spend
+ too
+ much
+ compute
+ on
+ generating
+ the
+
+
+pixels.
+ And
+ maybe
+ we
+ want
+ something
+
+
+other
+ than
+ that
+ maybe
+ intermediate
+
+
+latent
+ representations.
+
+
+>> Yeah.
+
+
+>> Yeah.
+
+
+>> But
+ which
+ still
+ encodes
+ the
+ physical
+
+
+properties
+ that
+ can
+ help.
+ Exactly.
+ So
+ uh
+
+
+getting
+ to
+ that
+ point
+ I
+ think
+ I've
+
+
+personally
+ always
+ wondered
+ something
+
+
+that
+ videos
+ don't
+ always
+ contain
+ is
+ the
+
+
+underlying
+ physics.
+ Right.
+ Because
+ when
+
+
+we
+ think
+ about
+ it,
+ when
+ we
+ open
+ a
+
+
+heavier
+ door
+ uh
+ versus
+ a
+ lighter
+ weight
+
+
+door
+ or
+ we
+ pick
+ up
+ a
+ uh
+ you
+ know
+ a
+ cup
+
+
+of
+ water
+ with
+ water
+ in
+ it
+ or
+ without
+
+
+from
+ the
+ video
+ perspective,
+ it
+ might
+
+
+look
+ very
+ similar,
+ but
+ uh
+ it's
+ actually
+
+
+the
+ actions
+ behind
+ it
+ are
+ different.
+ So
+
+
+that's
+ where
+ the
+ forces
+ in
+ tactile
+ uh
+
+
+come
+ in.
+ How
+ I
+ know
+ you
+ have
+ a
+ lot
+ of
+
+
+work
+ in
+ that
+ area.
+ Can
+ you
+ share
+ a
+
+
+little
+ bit
+ more
+ what
+ are
+ the
+ bottlenecks
+
+
+that
+ you
+ work
+ that
+ you
+ have
+ worked
+
+
+through
+ in
+ the
+ past
+ couple
+ of
+ years
+ and
+
+
+yeah
+ what's
+ the
+ what's
+ something
+ that
+
+
+you're
+ most
+ proud
+ of
+ recently?
+
+
+>> Yeah,
+ I
+ think
+ talking
+ about
+ that
+ maybe
+
+
+in
+ the
+ context
+ of
+ uh
+ human
+ data
+
+
+collection.
+ So
+ nowadays
+ you
+ probably
+ see
+
+
+that
+ people
+ wearing
+ a
+ egocentric
+ cameras
+
+
+on
+ their
+ hat
+ and
+ then
+ doing
+ data
+
+
+collection
+ with
+ their
+ back
+ hands
+ and
+
+
+that
+ data
+ can
+ you
+ can
+ sell
+ millions
+ of
+
+
+data
+ to
+ different
+ companies
+ and
+ I
+ think
+
+
+one
+ of
+ the
+ major
+ problem
+ with
+ that
+ data
+
+
+is
+ you
+ do
+ not
+ have
+ force
+ informations.
+
+
+uh
+ so
+ there's
+ a
+ subtle
+ difference
+ of
+
+
+whether
+ you
+ want
+ to
+ use
+ force
+
+
+informations
+ in
+ pre-training
+ and
+ post-
+
+
+training
+ but
+ I
+ do
+ believe
+ that
+ at
+ some
+
+
+stage
+ of
+ your
+ training
+ you
+ do
+ need
+ this
+
+
+kind
+ of
+ data
+ and
+ the
+ reason
+ is
+ that
+ if
+
+
+you
+ think
+ about
+ you
+ want
+ to
+ doing
+ some
+
+
+fine
+ grain
+ manipulations
+ and
+ then
+
+
+usually
+ what
+ happens
+ is
+ that
+ the
+ objects
+
+
+you
+ are
+ interested
+ in
+ for
+ example
+ you
+
+
+want
+ to
+ assemble
+ some
+ furnitureures
+ or
+
+
+assemble
+ some
+ uh
+ some
+ uh
+ just
+ CPU
+ board
+
+
+that's
+ a
+ that's
+ one
+ extreme
+ example
+ the
+
+
+any
+ of
+ the
+ tiny
+ screws
+ are
+ just
+ within
+
+
+your
+ hand.
+ It
+ cannot
+ be
+ observed
+ from
+
+
+your
+ egocentric
+ cameras.
+ So
+ that's
+
+
+intrinsically
+ not
+ observable
+ and
+ there
+
+
+are
+ also
+ like
+ difference
+ as
+ Junu
+ said.
+
+
+So
+ when
+ you
+ so
+ for
+ many
+ of
+ the
+ tasks
+ the
+
+
+amount
+ of
+ force
+ you
+ applied
+ really
+
+
+matters.
+ For
+ example
+ if
+ if
+ again
+ if
+ you
+
+
+consider
+ turning
+ the
+ screws
+ you
+ need
+ to
+
+
+apply
+ the
+ right
+ amount
+ of
+ force
+ when
+
+
+you're
+ doing
+ that
+ instead
+ of
+ well
+ but
+
+
+that
+ is
+ not
+ very
+ clearly
+ observed
+ during
+
+
+your
+ vision
+ information.
+ So
+ I
+ think
+ uh
+
+
+one
+ of
+ my
+ past
+ project
+ is
+ a
+ is
+ is
+ is
+ a
+
+
+is
+ a
+ very
+ cute
+ idea
+ that
+ you
+ just
+
+
+develop
+ a
+ glove
+ with
+ tactile
+ sensors
+ and
+
+
+then
+ you
+ collect
+ this
+ data
+ using
+ this
+
+
+this
+ tactile
+ glove
+ and
+ then
+ the
+ nice
+
+
+thing
+ is
+ that
+ you
+ can
+ put
+ the
+ same
+ glove
+
+
+onto
+ a
+ uh
+ onto
+ a
+ robot
+ hand
+ because
+ the
+
+
+robot
+ and
+ the
+ human
+ wear
+ the
+ same
+ glove
+
+
+the
+ visual
+ appearance
+ is
+ the
+ same
+ they
+
+
+also
+ use
+ the
+ same
+ sensors
+ and
+ they
+ can
+
+
+transfer
+ better
+ but
+ that's
+ a
+ kind
+ of
+
+
+small
+ scale
+ research
+ study
+ in
+ the
+ post
+
+
+training
+ stage.
+ But
+ in
+ the
+ future,
+ if
+ we
+
+
+see
+ that
+ we
+ have
+ very
+ great
+ technical
+
+
+sensors,
+ very
+ affordable
+ and
+ robust
+
+
+sensors,
+ it's
+ also
+ possible
+ to
+ imagine
+
+
+we
+ can
+ collect
+ millions
+ of
+ hours
+ data
+ of
+
+
+that
+ and
+ to
+ incorporate
+ into
+ our
+
+
+pre-training
+ data
+ set.
+ Yeah,
+ I
+ think
+
+
+that's
+ a
+ very
+ uh
+ that's
+ one
+ of
+ the
+ very
+
+
+promising
+ direction
+ I
+ currently
+ focus
+
+
+on.
+
+
+>> That's
+ cool.
+ Yeah,
+ tactile
+ data
+ in
+
+
+pre-training
+ that
+ is
+ definitely
+ a
+ future
+
+
+direction.
+ Bailey,
+ I'm
+ maybe
+ you're
+ one
+
+
+of the
+ companies
+ that
+ has
+ sold
+ millions
+
+
+dollars
+ worth
+ of
+ data
+ to
+ other
+ of
+ your
+
+
+clients.
+ What
+ are
+ your
+ thoughts
+ on
+ uh
+
+
+dextrous
+ manipulation
+ and
+ the
+ role
+ that
+
+
+tactile
+ data
+ play
+ in
+ it?
+
+
+>> On
+ the
+ sort
+ of
+ commercial
+ side
+ of
+
+
+things,
+ we
+ see
+ a
+ lot
+ of
+ interest
+ in
+
+
+tactile
+ data
+ from
+ researchers
+ and
+ like
+
+
+smaller
+ projects.
+ By
+ and
+ large,
+ the
+
+
+larger
+ projects
+ are
+ still
+ they're
+ still
+
+
+sort
+ of
+ lagging
+ behind
+ the
+ frontier
+ of
+
+
+research,
+ I
+ would
+ say,
+ and
+ more
+ focused
+
+
+on
+ taking
+ what
+ is
+ tried
+ and
+ tested
+ and
+
+
+true
+ and
+ trying
+ to
+ roll
+ it
+ out.
+ You
+ sort
+
+
+of
+ see
+ a
+ bifurcation
+ this
+ year
+ where
+ the
+
+
+guys
+ that
+ have
+ already
+ spent
+ a
+ bunch
+ of
+
+
+money
+ on
+ physical
+ AI
+ are
+ trying
+ to
+ take
+
+
+that
+ take
+ those
+ investments
+ and
+ put
+ them
+
+
+in
+ the
+ real
+ world
+ and
+ to
+ do
+ that
+ you
+
+
+really
+ want
+ to
+ take
+ something
+ that
+ you
+
+
+know
+ how
+ to
+ control
+ you
+ understand
+ well
+
+
+and
+ roll
+ it
+ out
+ in
+ a
+ reliable
+ product.
+
+
+Certainly
+ from
+ university
+ research
+ labs,
+
+
+more
+ frontier
+ research
+ efforts
+ at
+ these
+
+
+larger
+ companies,
+ we
+ see
+ more
+ interest
+
+
+in
+ tactile
+ data.
+ And
+ I
+ think
+ one
+ of
+ the
+
+
+biggest
+ issues
+ we
+ see
+ with
+ tactile
+ like
+
+
+sort
+ of
+ standardizing
+ tactile
+ data
+ and
+
+
+getting
+ it
+ out
+ in
+ the
+ wild
+ isn't
+
+
+necessarily
+ the
+ cost
+ of
+ the
+ sensors
+ or
+
+
+reliability.
+ It
+ it's
+ really
+ there's
+ too
+
+
+many
+ choices
+ right
+ now.
+ So
+ you
+ risk
+
+
+vendor
+ lock
+ in
+ into
+ a
+ vendor
+ which
+ like
+
+
+quite
+ frankly
+ none
+ of
+ the
+ vendors
+ of
+
+
+like
+ Dextrous
+ Hands
+ or
+ Tactile
+ Sensors
+
+
+could
+ be
+ called
+ large
+ established
+
+
+companies
+ right
+ now.
+ Maybe
+ they're
+ big
+
+
+startups,
+ maybe
+ they're
+ maybe
+ they're
+
+
+like
+ really
+ big
+ preipo,
+ but
+ the
+ fact
+
+
+remains
+ the
+ supply
+ chain
+ is
+ fickle
+ and
+
+
+if
+ the
+ uh
+ like
+ investment
+ wins
+ change
+ or
+
+
+the
+ strategy
+ changes,
+ you
+ could
+ see
+ the
+
+
+sensor
+ you
+ built
+ your
+ model
+ on
+ go
+ out
+ of
+
+
+business
+ and
+ it's
+ it's
+ it's
+ really
+
+
+difficult
+ to
+ to
+ swap
+ that
+ like
+ your
+
+
+cross
+ tactile
+ sensor
+ transfer
+ is
+ not
+
+
+something
+ that
+ anyone's
+ thought
+ about.
+
+
+So
+ as
+ a
+ result
+ and
+ plus
+ there's
+ a
+ in
+ the
+
+
+US
+ there's
+ a
+ lot
+ of
+ like
+ supply
+ chain
+
+
+risks
+ due
+ to
+ upcoming
+ regulations.
+ Uh
+ I
+
+
+think
+ a
+ lot
+ of
+ people
+ are
+ aware
+ that
+
+
+there
+ will
+ be
+ significant
+ regulations
+ on
+
+
+where
+ you
+ can
+ source
+ your
+ robotic
+ parts
+
+
+from
+ later
+ this
+ year.
+ Uh
+ I
+ think
+ because
+
+
+of
+ all
+ this
+ uh
+ there
+ is
+ a
+ bit
+ of
+
+
+hesitation
+ in
+ actually
+ uh
+ adopting
+ these
+
+
+things
+ at
+ scale.
+ The
+ nice
+ thing
+ about
+ a
+
+
+one-off
+ sensorless
+ gripper
+ is
+ that
+ it's
+
+
+a
+ highly
+ fungeible
+ device
+ and
+ you
+ can
+
+
+easily
+ swap
+ it
+ with
+ one
+ from
+ a
+ third
+
+
+party
+ vendor
+ and
+ it'll
+ probably
+ be
+ fine.
+
+
+Uh
+ you
+ can't
+ really
+ do
+ that
+ with
+ tactile
+
+
+hands.
+ They're
+ all
+ slightly
+ different.
+
+
+But
+ I
+ do
+ think
+ it's
+ a
+ really
+ interesting
+
+
+topic
+ and
+ I
+ think
+ 2027
+ we're
+ going
+ to
+
+
+see
+ a
+ lot
+ more
+ from
+ the
+ commercial
+
+
+frontier
+ labs
+ uh
+ doing
+ tactile.
+ I
+ think
+
+
+the
+ first
+ milestone
+ is
+ to
+ show
+ that
+ uh
+
+
+tactile
+ sensors
+ improve
+ model
+
+
+performance
+ measurably
+ for
+ a
+ task
+ which
+
+
+uh
+ isn't
+ like
+ obviously
+ requires
+ tactile
+
+
+sensors.
+ Like
+ no,
+ you
+ cannot
+ tell
+ me
+
+
+that
+ the
+ success
+ rate
+ of
+ picking
+ roses
+
+
+off
+ a
+ bush
+ was
+ 0%
+ before
+ you
+ added
+ the
+
+
+four
+ sensors
+ and
+ rose
+ to
+ like
+ 30%
+
+
+because
+ obviously
+ you
+ need
+ that.
+ But
+
+
+taking
+ like
+ an
+ ordinary
+ ordinary
+ task
+
+
+like
+ manipulating
+ fasteners
+ or
+ opening
+
+
+jars
+ and
+ showing
+ that
+ the
+ tactile
+
+
+sensors
+ make
+ the
+ performance
+ better
+ I
+
+
+think
+ will
+ go
+ a
+ long
+ ways
+ into
+ driving
+
+
+adoption
+ for
+ these
+ things.
+
+
+>> Yeah,
+ that's
+ an
+ interesting
+ take.
+ Um
+
+
+Josh
+ and
+ for
+ the
+ S1
+ demos
+ it
+ seems
+ like
+
+
+um
+ it
+ doesn't
+ really
+ specifically
+
+
+mention
+ tactile
+ u
+ uh
+ modality,
+ but
+ the
+
+
+videos
+ did
+ show
+ the
+ robot
+ holding
+ um
+
+
+pans
+ and
+ walks
+ and
+ do
+ even
+ tasks
+ like
+
+
+flipping
+ pancakes.
+ So
+ does
+ some
+ of
+ the
+
+
+incontext
+ learning
+ work
+ does
+ that
+ help
+
+
+us
+ like
+ do
+ we
+ have
+ less
+ need
+ to
+ record
+
+
+these
+ tactile
+ data
+ or
+ what
+ are
+ your
+
+
+thoughts
+ with
+ um
+ the
+ work
+ on
+ in
+ context
+
+
+learning?
+ I
+ I
+ think
+
+
+almost
+ everyone
+ like
+ who
+ work
+ at
+
+
+robotics
+ want
+ to
+ incorporate
+ textile
+
+
+because
+ it's
+ obviously
+
+
+like
+ that's
+ one
+ of
+ the
+ most
+ uh
+
+
+information
+ dense
+ sensing
+ and
+ I
+ don't
+
+
+think
+ it's
+ contradict
+ to
+ in
+ context
+
+
+learning
+ some
+ sometimes
+ you
+ may
+ not
+ have
+
+
+to
+ use
+ tactile
+ but
+ use
+ it
+ give
+ it
+ a
+ much
+
+
+better
+ performance
+ and
+ much
+ easier
+ to
+
+
+learn
+ I
+ I
+ feel
+ although
+ everyone
+ want
+ to
+
+
+use
+ it
+ still
+ the
+ the
+ issue
+ there
+ not
+
+
+enough
+ data
+ to
+ to
+ use
+ it
+ and
+ uh
+ it
+ seems
+
+
+like
+ all
+ the
+ technology
+ about
+ textiles
+
+
+not
+ converging.
+ So
+ yeah
+ there's
+ a
+ like
+
+
+people
+ are
+ really
+ hesitating
+ to
+ really
+
+
+deciding
+ what
+ kind
+ of
+ textile
+ sensor
+
+
+they
+ want
+ to
+ use
+ because
+ they
+ afraid
+
+
+later
+ that
+ might
+ change
+ and
+ all
+ the
+ data
+
+
+you
+ collect
+ may
+ not
+ be
+ useful.
+ So
+ I
+ I
+
+
+feel
+ people
+ definitely
+ want
+ to
+ use
+ it
+
+
+but
+ it's
+ still
+ not
+ sure
+ what's
+ the
+ best
+
+
+way
+ to
+ start.
+ Yeah.
+
+
+>> Yeah.
+ That's
+ very
+ interesting.
+ Well,
+
+
+we've
+ talked
+ about
+ data
+ and
+ model
+ and
+ uh
+
+
+dextrous
+ manipulation
+ and
+ tactile.
+ Uh
+ so
+
+
+after
+ these
+ three
+ big
+ sections,
+ I
+ was
+
+
+wondering
+ to
+ if
+ we
+ can
+ tie
+ all
+ these
+
+
+together
+ into
+ like
+ scaling
+ discussions.
+
+
+So
+ maybe
+ the
+ following
+ three
+ questions
+
+
+are
+ more
+ open-ended
+ and
+ and
+ maybe
+ in
+ a
+
+
+more
+ rapid
+ fire
+ fashion.
+ But
+ uh
+ I
+ think
+
+
+the
+ first
+ big
+ topic
+ or
+ the
+ buzzword
+ of
+
+
+the
+ summer
+ I
+ think
+ is
+ agentic
+ robotics.
+
+
+People
+ all
+ talk
+ about,
+ oh,
+ it's
+ a
+ big
+
+
+paradigm
+ shift,
+ right?
+ Maybe
+ we
+ finally
+
+
+can
+ get
+ away
+ from
+ these
+ end
+ to
+ end
+
+
+blackbox
+ that
+ we
+ really
+ don't
+ have
+ no
+
+
+control
+ over.
+ We
+ don't
+ know
+ how
+ safe
+
+
+they
+ are.
+ Yeah,
+ just
+ I
+ was
+ wondering,
+
+
+you
+ know,
+ maybe
+ one
+ by
+ one,
+ what
+ are
+
+
+your
+ thoughts
+ on
+ agentic
+ robotics?
+ And
+
+
+uh
+ yeah,
+ what
+ are
+ your
+ thoughts?
+
+
+>> Have
+ you
+ ever
+ seen
+ Claude
+ try
+ to
+ drive
+ a
+
+
+robot?
+ It's
+ really
+ bad
+ in
+ in
+ practice.
+
+
+This
+ is
+ one
+ of
+ those
+ situations
+ where
+
+
+like
+ academic
+ success
+ rate,
+ the
+ number
+
+
+of
+ times
+ you
+ like
+ drop
+ the
+ ball
+ in
+ the
+
+
+box
+ or
+ whatever
+ is
+ very
+ high
+ because
+
+
+after
+ a
+ lot
+ of
+ retries,
+ you
+ eventually
+
+
+figure
+ it
+ out.
+ But
+ in
+ practice,
+ if
+ you
+
+
+watch
+ it
+ happen,
+ it
+ takes
+ like
+ several
+
+
+minutes
+ and
+ several
+ cents
+ for
+ it
+ to
+ run
+
+
+enough
+ inference
+ to
+ complete
+ the
+ task.
+
+
+Uh
+ currently
+ the
+ cost
+ of
+ using
+ GPD6
+
+
+Astra
+ to
+ operate
+ your
+ robot
+ is
+
+
+significantly
+ more
+ than
+ like
+ hiring
+ a
+
+
+PhD
+ to
+ complete
+ your
+ manufacturing
+ task
+
+
+because
+ you
+ know
+ GPT6
+ Astra
+ probably
+ has
+
+
+15
+ trillion
+ parameters
+ and
+ runs
+ on
+ a
+
+
+server
+ that
+ consumes
+ a
+ measurable
+
+
+fraction
+ of
+ a
+ megawatt.
+ I
+ will
+ say
+
+
+though
+ the
+ idea
+ of
+ generating
+ the
+
+
+actions
+ in
+ the
+ same
+ output
+ space
+ as
+ the
+
+
+prompt
+ input
+ space
+ is
+ really
+
+
+interesting.
+ I
+ would
+ say
+ one
+ of
+ the
+ big
+
+
+advantages
+ of
+ language
+ models
+ is
+ that
+
+
+because
+ the
+ conditioning
+ and
+ the
+ outputs
+
+
+are
+ in
+ the
+ same
+ space
+ they
+ can
+ you
+ can
+
+
+self-reflect
+ control
+ them
+ they
+ can
+ look
+
+
+at
+ their
+ past
+ outputs
+ and
+ use
+ that
+ to
+
+
+condition
+ the
+ future
+ outputs
+ and
+ you
+ can
+
+
+train
+ them
+ to
+ do
+ this
+ right
+ through
+
+
+reinforcement
+ learning
+ the
+ diffusion
+
+
+based
+ systems
+ that
+ generate
+ latent
+
+
+actions
+ are
+ much
+ worse
+ in
+ this
+ aspect
+
+
+the
+ actions
+ live
+ in
+ a
+ completely
+
+
+different
+ space
+ at
+ best
+ you
+ can
+ like
+ put
+
+
+them
+ back
+ as
+ text
+ into
+ the
+ language
+
+
+backbone
+ but
+ it's
+ unclear
+ that
+ that
+
+
+produces
+ good
+ performance
+ and
+ I
+ think
+ in
+
+
+2020
+ 26
+ we're
+ all
+ used
+ to
+ being
+ being
+
+
+able
+ to
+ see
+ like
+ oh
+ my
+ agent
+ didn't
+
+
+complete
+ the
+ job
+ better
+ well
+ be
+ a go
+
+
+complain
+ to
+ it
+ and
+ have
+ it
+ do
+ a
+ better
+
+
+job
+ you
+ cannot
+ do
+ that
+ for
+ current
+
+
+robotics
+ models
+ you
+ just
+ keep
+ on
+
+
+reprompting
+ until
+ the
+ answer
+ is
+ right
+ if
+
+
+you've
+ ever
+ used
+ an
+ image
+ generator
+
+
+right
+ it's
+ it's
+ the
+ same
+ game
+ when
+ you
+
+
+go
+ use
+ like
+ the
+ GPT
+ interactive
+ image
+
+
+generator
+ it's
+ not
+ that
+ the
+ diffusion
+
+
+head
+ is
+ thinking
+ it's
+ that
+ the
+ language
+
+
+model
+ thinks
+ about
+ what
+ to
+ send
+ what
+ new
+
+
+prompt
+ to
+ send
+ the
+ diffusion
+ uh
+ the
+
+
+diffusion
+ head
+ and
+ maybe
+ that's
+ how
+
+
+robotics
+ will
+ pan
+ out
+ that
+ you're
+ going
+
+
+to
+ have
+ some
+ sort
+ of
+ large
+ agent
+ do
+ the
+
+
+subprompting
+ in
+ order
+ to
+ generate
+ the
+
+
+physical
+ actions
+ and
+ the
+ actual
+ gen
+
+
+action
+ generators
+ a
+ lot
+ more
+ limited
+ and
+
+
+maybe
+ that'll
+ give
+ us
+ the
+ observability
+
+
+we
+ want
+ quite
+ frankly
+ like
+ all
+ of
+ the
+
+
+interesting
+ long
+ horizon
+ demos
+ you
+ see
+
+
+today
+ have
+ some
+ sort
+ of
+ LLM
+ running
+ in
+
+
+the
+ background
+ to
+ sort
+ of
+ plan
+ these
+
+
+things
+ out
+ it's
+ not
+ that
+ the
+ action
+
+
+generator
+ end
+ generates
+ like
+ 10
+ minutes
+
+
+of
+ actions
+
+
+>> yeah
+ that's
+ interesting
+ point
+ by
+ the
+ way
+
+
+I
+ think
+ I
+ know
+ why
+ we
+ still
+ have
+ Jerry
+
+
+working
+ on
+ the
+ piano
+ robot
+ rather
+ than
+ a
+
+
+GPT6
+ model.
+ Maybe
+ it's
+ a
+ good
+ point
+ on
+
+
+the
+ cost
+ difference.
+
+
+>> 10
+ [laughter]
+ 10
+ cents
+ per
+ key.
+
+
+>> Yeah,
+ maybe.
+ Yeah,
+ I
+ mean
+ moving
+ on
+ to
+
+
+how
+ you Yeah.
+ thoughts
+ on
+ that.
+
+
+>> Yeah,
+ I
+ I
+ agree
+ that
+ the
+ Aentic
+ Robotics
+
+
+current
+ paradigm
+ is
+ very
+ very
+ slow.
+ So
+
+
+you
+ pick
+ out
+ something,
+ it
+ may
+ take
+ two
+
+
+minutes
+ and
+ it's
+ very
+ expensive
+
+
+in
+ terms
+ of
+ that
+ you
+ need
+ to
+ make
+
+
+multiple
+ API
+ calls.
+ But
+ I
+ do
+ think
+ it's
+
+
+very
+ amazing
+ in
+ terms
+ of
+ some
+ other
+
+
+capabilities.
+ If
+ you
+ think
+ about
+ so
+ many
+
+
+of
+ the
+ many
+ of
+ the
+ colleagues
+ building
+
+
+robotics
+ foundation
+ models
+ so
+ they
+ are
+
+
+they
+ are
+ focuses
+ on
+ for
+ example
+ the
+
+
+memory
+ capabilities
+ and
+ also
+ the
+
+
+reasoning
+ capabilities
+ and
+ they
+ seems
+ to
+
+
+be
+ very
+ already
+ built
+ in
+ when
+ you
+ use
+
+
+the
+ agent
+ to
+ plan
+ for
+ your
+ robot.
+ So
+ I
+
+
+think
+ that
+ is
+ one
+ of
+ the
+ one
+ of
+ the
+
+
+major
+ achievement
+ that
+ I
+ think
+ or
+ the
+
+
+major
+ advantage
+ of
+ using
+ agentics
+ and
+ I
+
+
+think
+ maybe
+ currently
+ the
+ the
+ major
+
+
+bottleneck
+ of
+ using
+ agents
+ plus
+ robots
+
+
+is
+ sometimes
+ I
+ mean
+ most
+ of
+ the
+ times
+
+
+your
+ low-level
+ control
+ is
+ still
+ not
+ good
+
+
+enough
+ for
+ more
+ complicated
+ robots
+ in
+
+
+the
+ sense
+ that
+ even
+ if
+ your
+ agents
+ can
+
+
+tell
+ you
+ okay
+ if
+ you
+ if
+ you
+ pick
+ up
+ this
+
+
+thing
+ doing
+ certain
+ kind
+ of
+ motions
+ then
+
+
+you
+ can
+ finish
+ the
+ task
+ But
+ the
+ robot
+ is
+
+
+not
+ able
+ to
+ do
+ that.
+ It's
+ not
+ able
+ to
+
+
+follow
+ that
+ instruction.
+ I
+ think
+ there
+
+
+are
+ a
+ lot
+ of
+ tremendous
+ works
+ uh
+ to
+ be
+
+
+done
+ in
+ that
+ area.
+ But
+ I
+ do
+ think
+ on
+ the
+
+
+higher
+ level
+ memorizations
+ or
+ reasoning
+
+
+part
+ this
+ is
+ really
+ doing
+ an
+ amazing
+ job
+
+
+that
+ I
+ didn't
+ expect
+ it
+ maybe
+ one
+ year
+
+
+ago.
+
+
+>> That's
+ cool.
+ Jan.
+
+
+>> Yeah.
+ I
+ I
+ think
+ this
+ uh
+ agent
+ robotics
+
+
+change
+ really
+ I
+ I
+ feel
+ it's
+ a
+ wakeup
+
+
+call
+ for
+ a
+ lot
+ of
+ people
+ who
+ doing
+
+
+robotics
+ is
+ uh
+
+
+I
+ I
+ say
+ probably
+ 99%
+ of
+ the
+ startups
+ or
+
+
+research
+ labs
+ re
+ realize
+ they
+ must
+
+
+incorporate
+ LM
+ into
+ their
+ current
+
+
+models.
+ there's
+ no
+ other
+ choice
+ because
+
+
+uh
+ like
+ because
+ those
+ LM
+ have
+ such
+ good
+
+
+vision
+ capability
+ that
+ we
+ cannot
+ imagine
+
+
+like
+ for
+ all
+ the
+ original
+ models
+ because
+
+
+in
+ the
+ like
+ like
+ even
+ for
+ the
+ if
+ you
+
+
+think
+ about
+ those
+ all
+ the
+ robot
+ models
+
+
+even
+ you
+ have
+ the
+ best
+ like
+ infinite
+
+
+capital
+ you
+ can
+ purchase
+ all
+ the
+
+
+egocentric
+ video
+ of
+ the
+ world
+ you
+
+
+probably
+ only
+ cover
+ like
+ 20%
+ or
+ 30%
+
+
+scenario
+ in
+ the
+ world
+ so
+ you
+ must
+ use
+
+
+the
+ internet
+ data
+ to
+ help
+ you
+ to
+ cover
+
+
+the
+ rest
+ 70
+ or
+ 80%.
+ Since
+ those
+ LMS
+
+
+already
+ trained
+ on
+ internet
+ scale
+ of
+
+
+data,
+ there's
+ no
+ reason
+ for
+ the
+ robots
+
+
+to
+ actually
+ to
+ re
+ like
+ retrain
+ the
+ robot
+
+
+model
+ on
+ those
+ internet.
+ You
+ can
+ just
+
+
+use
+ the
+ capability
+ already
+ have
+ have
+ in
+
+
+the
+ LMS.
+ Yeah,
+ I
+ think
+ it's
+ a
+ wakeup
+
+
+call
+ again.
+ It's
+ like
+ everyone
+ realize
+
+
+we
+ have
+ to
+ use
+ LM
+ in
+ our
+ models.
+
+
+>> Yeah,
+ makes
+ sense.
+ Make
+ things
+ more
+ more
+
+
+efficient.
+ But
+ does
+ that
+ mean
+ like
+ the
+
+
+pure
+ robot
+ learning
+ companies
+ will
+ go
+ go
+
+
+out
+ of
+ business
+ or
+ like
+ do
+ people
+ still
+
+
+want
+ to
+ do
+ end
+ to
+ end
+ learning
+ or
+ do
+
+
+they
+ want
+ to
+ shift
+ more
+ to
+ the
+ agentic
+
+
+side?
+ I
+
+
+>> I
+ would
+ say
+ people
+ will
+ incorporate
+ LMS
+
+
+but
+ it's
+ really
+ hard
+ to
+ know
+ what's
+ the
+
+
+right
+ way
+ to
+ do
+ it.
+ So
+ there's
+ still
+ a
+
+
+lot
+ of
+ research
+ going
+ on
+ what's
+ a
+
+
+whether
+ you
+ have
+ a
+ bad
+ level
+ or
+ you
+ have
+
+
+a
+ like
+ you
+ you
+ just
+ make
+ the
+ upper
+ model
+
+
+more
+ efficient
+ or
+ you
+ build
+ a
+ harness
+
+
+around
+ it
+ like
+ there's
+ not
+ sure
+ how
+ to
+
+
+do
+ it
+ also
+ for
+ like
+ for
+ robotic
+ the
+
+
+value
+ capture
+ is
+ like
+ really
+ complex
+ so
+
+
+I
+ don't
+ think
+ those
+ LM
+ model
+ will
+ have
+
+
+too
+ much
+ interest
+ to
+ really
+ hire
+ a
+
+
+thousand
+ people
+ who
+ do
+ a
+ forward
+
+
+deployment
+ in
+ the
+ factory
+ or
+ whatever
+ so
+
+
+like
+ I
+ I
+ feel
+ like
+ a
+ lot
+ of
+ knowh
+ how
+
+
+for
+ model
+ like
+ the
+ technology
+ for
+ models
+
+
+I
+ think
+ for
+ most
+ of
+ the
+ startup
+ now
+ they
+
+
+have
+ a
+ the
+ eco
+ starting
+ point
+ more
+ like
+
+
+because
+ uh
+ the
+ LMS
+ but
+ uh
+ other
+ knowhow
+
+
+for
+ deployment
+ for
+ how
+ to
+ use
+ your
+ data
+
+
+better
+ what's
+ the
+ kind
+ data
+ works
+ so
+
+
+they
+ those
+ are
+ like
+ still
+ the
+ core
+
+
+strength
+ of
+ the
+ robot
+ startups
+ or
+ robot
+
+
+company
+
+
+>> for
+ sure
+ one
+ more
+ quick
+ question
+ on
+ on
+
+
+scaling
+ side
+ I
+ know
+ a
+ lot
+ of
+ folks
+ are
+
+
+interested
+ about
+ cross
+ embodyment
+ and
+
+
+cross
+ robots
+ uh
+ transfers
+ in
+ a
+ upcoming
+
+
+interview
+ hopefully
+ some
+ of
+ you
+ will
+ see
+
+
+soon
+ uh
+ there's
+ uh
+ another
+ opinion
+ that
+
+
+it's
+ actually
+ we
+ can't
+ scale
+ to
+ other
+
+
+for
+ if
+ we
+ only
+ have
+ one
+ single
+ uh
+ brain
+
+
+because
+ nature
+ because
+ of
+ evolution
+ we
+
+
+only
+ control
+ our
+ body
+ and
+ for
+ animals
+
+
+their
+ bo
+ their
+ brains
+ only
+ control
+ their
+
+
+bodies
+ but
+ it
+ seems
+ like
+ companies
+ like
+
+
+skilled
+ and
+ some
+ other
+ companies
+ are
+
+
+doing
+ one
+ brain
+ and
+ multiple
+ bodies
+ um
+
+
+and
+ to
+ help
+ things
+ scale
+ better
+ what
+ are
+
+
+your
+ thoughts
+ on
+ on
+ that
+ we
+ can
+ start
+
+
+with
+ J
+ and
+ come
+ this
+ way.
+
+
+>> Oh
+ yeah.
+ I
+ mean
+ I'm
+ obvious
+ biased.
+ I
+
+
+definitely
+ believe
+ this
+ one
+ brain
+ story
+
+
+like
+ I
+ have
+ this
+ human
+ brain.
+ I
+ can
+
+
+operate
+ the
+ humanoid.
+ I
+ can
+ operate
+ the
+
+
+B
+ menu.
+ I
+ can
+ operate
+ the
+ robot
+ dog.
+ I
+
+
+can
+ even
+ operate
+ a
+ drone.
+ I
+ can
+ operate
+
+
+all
+ kind
+ of
+ robot
+ without
+ like
+ we're
+
+
+using
+ the
+ same
+ brain.
+
+
+>> So
+ if
+ I
+ can
+ do
+ it,
+ I
+ don't
+ think
+ like
+
+
+the
+ artificial
+ brain
+ cannot
+ do
+ it.
+
+
+>> I
+ see.
+ So
+ there's
+ a
+ I
+ like
+ a
+ there's
+
+
+absolutely
+ no
+ reason
+
+
+>> why
+
+
+>> I
+ see
+ you're
+ saying
+ we're
+ using
+ some
+
+
+other
+ tools
+ to
+ control
+ these
+ other
+
+
+bodies
+ but
+ we're
+ still
+ using
+ our
+ brain
+
+
+eventually.
+
+
+>> Yeah.
+ I
+ mean
+ your
+ brain
+ is
+ so
+ good
+ you
+
+
+just
+ give
+ it
+ an
+ interf
+ like
+ let's
+ say
+ I
+
+
+build
+ the
+ best
+ artificial
+ brain
+ then
+ for
+
+
+whatever
+ robot
+ I
+ want
+ I
+ just
+ give
+ them
+
+
+gave
+ him
+ the
+ interface
+ and
+ it
+ just
+ able
+
+
+to
+ do
+ it
+ just
+ like
+ how
+ the
+ human
+ brain
+
+
+could
+ control
+ all
+ kind
+ of
+ robot.
+
+
+>> Cool.
+ Thank
+ you.
+
+
+>> Yeah.
+ In
+ your
+ last
+ sentence
+ you
+ talk
+
+
+about
+ the
+ interface.
+ I
+ agree
+ that
+ we
+
+
+should
+ have
+ some
+ good
+ interface
+ so
+ that
+
+
+we
+ can
+ do
+ cross
+ embodiment
+ learning.
+ So
+
+
+for
+ example,
+ we
+ just
+ control
+ our
+ body
+
+
+but
+ when
+ we
+ play
+ video
+ games
+ we
+ can
+
+
+control
+ different
+ anime
+ uh
+ animation
+
+
+characters
+ to
+ do
+ things.
+ But
+ one
+
+
+important
+ thing
+ is
+ that
+ when
+ we
+ control
+
+
+that
+ we
+ always
+ control
+ in
+ an
+ abstract
+
+
+level.
+ So
+ we
+ go
+ forward
+ backward
+ and
+
+
+then
+ doing
+ attack
+ stop.
+ So
+ it's
+ kind
+ of
+
+
+not
+ controlling
+ each
+ of
+ the
+ joint
+ each
+
+
+of
+ the
+ robot
+ joints
+ but
+ also
+ on
+ some
+
+
+abstracted
+ concept.
+ So
+ if
+ in
+ the
+ future
+
+
+or
+ maybe
+ in
+ in
+ in
+ the
+ coming
+ years
+ we
+
+
+have
+ some
+ shared
+ interface
+ between
+
+
+different
+ robots,
+ humanoid
+ mobile
+ robots
+
+
+or
+ uh
+ as
+ you
+ said
+ maybe
+ drones
+ then
+ in
+
+
+this
+ case
+ I
+ I
+ definitely
+ believe
+ if
+ you
+
+
+have
+ a
+ model
+ capable
+ enough
+ we
+ can
+ have
+
+
+the
+ same
+ perception
+ reasoning
+ and
+ then
+
+
+finally
+ uh
+ came
+ up
+ some
+ control
+ laws
+ to
+
+
+control
+ over
+ these
+ interfaces.
+ Yeah,
+ I
+
+
+think
+ that's
+ a
+ that's
+ very
+ promising.
+
+
+What
+ remains
+ um
+ uncertain
+ is
+ about
+ whe
+
+
+how
+ low
+ level
+ you
+ want
+ the
+ control
+
+
+interface
+ be
+ maybe
+ you
+ do
+ not
+ want
+ to
+
+
+control
+ each
+ actuators
+ um
+ just
+ using
+ one
+
+
+model.
+ So
+ I
+ think
+ that
+ the
+ vision
+ prior
+
+
+that
+ the
+ VL
+ VLA
+ or
+ VLM
+ or
+ whatever
+
+
+learns
+ is
+ a
+ very
+ powerful
+ vision
+ prior
+
+
+and
+ is
+ basically
+ embodiment
+ agnostic.
+
+
+Right?
+ If
+ like
+ if
+ you
+ think
+ about
+
+
+understanding
+ the
+ world
+ no matter
+ what
+
+
+tool
+ you're
+ using
+ to
+ interact
+ with
+ you
+
+
+interact
+ with
+ it,
+ you
+ know
+ a
+ bottle
+ is
+ a
+
+
+bottle,
+ a
+ bottle
+ cap
+ is
+ a
+ bottle
+ cap
+ and
+
+
+you
+ like
+ vaguely
+ know
+ what
+ actions
+ you
+
+
+need
+ to
+ generate
+ uh
+ then
+ the
+ actual
+
+
+embodiment
+ specific
+ mid-training
+
+
+fine-tuning
+ or
+ whatever
+ is
+ really
+ an
+
+
+engineering
+ choice.
+ Certainly,
+ if
+ you
+
+
+fit
+ down
+ to
+ one
+ or
+ two
+ embodiment,
+ you
+
+
+can
+ get
+ better
+ performance
+ with
+ a
+
+
+smaller
+ model
+ and
+ maybe
+ that's
+ what
+ you
+
+
+want.
+ But
+ maybe
+ if
+ you're
+ a
+ like
+ a
+
+
+posted
+ inference
+ provider,
+ you
+ would
+
+
+like
+ a
+ universal
+ backbone
+ that
+ operates
+
+
+multiple
+ robots
+ because
+ that
+ doesn't
+
+
+mean
+ that
+ means
+ you
+ don't
+ need
+ to
+
+
+balance
+ the
+ number
+ of
+ deployments
+ you
+
+
+need
+ per
+ model
+ checkpoint.
+ But
+ I
+ think
+
+
+the
+ real
+ answer
+ is
+ we
+ need
+ fewer
+
+
+different
+ types
+ of
+ embodiment.
+ We
+ saw
+
+
+this
+ problem
+ last
+ year
+ where
+ there
+ was
+ a
+
+
+unreasonable
+ explosion
+ of
+ six
+ quasi
+
+
+direct
+ drive
+ arms
+ and
+ it
+ was
+ very
+
+
+challenging
+ to
+ make
+ a
+ decision
+ on
+ what
+
+
+embodiment
+ to
+ focus
+ on.
+ this
+ year,
+
+
+thanks
+ to
+ like
+ Yam
+ and
+ a
+ couple
+ of
+ other
+
+
+embodiment,
+ the
+ answer
+ is
+ much
+ clearer.
+
+
+And
+ that's
+ making
+ scaling
+ as
+ a
+ sort
+ of
+
+
+industry
+ and
+ as
+ a
+ community
+ as
+ a
+ whole
+
+
+much
+ easier
+ because
+ it
+ means
+ we
+ can
+
+
+share
+ checkpoints,
+ share
+ data
+ across
+
+
+different
+ projects.
+ I
+ think
+ for
+ the
+
+
+newer
+ shapes
+ like
+ uh
+ dextrous
+ hands
+ or
+
+
+wheeled
+ humanoids,
+ we're
+ going
+ to
+ see
+ a
+
+
+similar
+ collapse
+ as
+ some
+ of
+ the
+ smaller
+
+
+vendors
+ either
+ merge
+ into
+ the
+ larger
+
+
+ones
+ or
+ disappear,
+ leaving
+ a
+ few
+
+
+wellestablished,
+ reasonably
+ priced
+
+
+embodiment.
+ And
+ I
+ think
+ that
+ will
+ make
+
+
+things
+ a
+ lot
+ easier.
+ Uh
+ just
+ for
+
+
+reference
+ last
+ year
+ I
+ think
+ there
+ were
+
+
+over
+ 250
+ hardware
+ vendors
+ across
+ the
+
+
+bananual
+ manipulator
+ and
+ QDD
+ arm
+ space
+
+
+and
+ it
+ is
+ really
+ hard
+ to
+ scale
+
+
+operations
+ to
+ cover
+ all
+ of
+ these.
+ Uh
+
+
+this
+ year
+ it's
+ much
+ easier.
+ I
+ see.
+ Well,
+
+
+we
+ are
+ out
+ of
+ time
+ for
+ my
+ uh
+ last
+
+
+question.
+ Um
+ I
+ was
+ going
+ to
+ ask
+ do
+ we
+
+
+already
+ have
+ consensus
+ on
+ scaling
+ uh
+ the
+
+
+scaling
+ moment
+ arriving
+ in
+ robotics?
+ But
+
+
+just
+ from
+ all
+ these
+ different
+ takes
+
+
+today,
+ I
+ think
+ we're
+ well
+ on
+ our
+ way.
+ We
+
+
+have
+ uh
+ still
+ a
+ lot
+ of
+ uh
+ great
+ insights
+
+
+and
+ discussions
+ and
+ yeah
+ today
+ we
+ look
+
+
+at
+ this
+ from
+ data
+ perspective
+ model
+ and
+
+
+dexterity
+ and
+ we
+ also
+ tie
+ back
+ uh
+ to
+
+
+scaling
+ at
+ the
+ end.
+ I
+ hope
+ you
+ guys
+
+
+enjoyed
+ the
+ insights
+ and
+ uh
+ let's
+ give
+
+
+it
+ up
+ for
+ our
+ panelists
+ again.
+ Thank
+
+
+you.
