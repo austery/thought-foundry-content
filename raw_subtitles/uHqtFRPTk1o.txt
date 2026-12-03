@@ -1,0 +1,430 @@
+[Speaker 0]: 大家好，
+[Speaker 0]: 我是小戴，
+[Speaker 0]: 欢迎来到第六百八十一期。
+[Speaker 0]: 参考信息，
+[Speaker 0]: 行业规模千亿，
+[Speaker 0]: 承载着文化出海希望的短剧。
+[Speaker 0]: 再度迎来整顿。
+[Speaker 0]: 十二月一日，
+[Speaker 0]: 广电总局召开微短剧专项治理推进会，
+[Speaker 0]: 目标是切实解决流量至上、
+[Speaker 0]: 过度、
+[Speaker 0]: 娱乐化内容、
+[Speaker 0]: 低俗化、
+[Speaker 0]: 同质化、
+[Speaker 0]: 格调不高等问题。
+[Speaker 0]: 措施包括整治拜金、
+[Speaker 0]: 炫富、
+[Speaker 0]: 不良婚恋、
+[Speaker 0]: 渲染、
+[Speaker 0]: 暴力、
+[Speaker 0]: 封建糟粕等低俗内容大幅降低。
+[Speaker 0]: 霸总重生逆袭甜宠穿越内容占比限制同质化内容在推荐搜索算法和榜单中的分发，
+[Speaker 0]: 取消看剧、
+[Speaker 0]: 送现金的功能。
+[Speaker 0]: 个人上传短剧，
+[Speaker 0]: 必须通过专门入口落实、
+[Speaker 0]: 反播必审、
+[Speaker 0]: 全量人审等，
+[Speaker 0]: 堪称史上最强监告。
+[Speaker 0]: 出席会议的除了抖音、
+[Speaker 0]: 红果、
+[Speaker 0]: 腾讯、
+[Speaker 0]: 快手，
+[Speaker 0]: 还有爱奇艺、
+[Speaker 0]: 优酷 b 站、
+[Speaker 0]: 微博、
+[Speaker 0]: 美团、
+[Speaker 0]: 淘宝、
+[Speaker 0]: 拼多多、
+[Speaker 0]: 喜马拉雅的参会名单，
+[Speaker 0]: 也是过去几年短剧扩张的缩影，
+[Speaker 0]: 渗透进了各个业态。
+[Speaker 0]: 最近还传出了一份平台内部的审核公告。
+[Speaker 0]: 炫富拜金重申家长里短萌宝擦边、
+[Speaker 0]: 团宠题材绝对不能碰。
+[Speaker 0]: 全幻修仙古代言情、
+[Speaker 0]: 武侠游戏、
+[Speaker 0]: 南屏等方向则可以优先考虑。
+[Speaker 0]: 上个月，
+[Speaker 0]: 广电总局披露，
+[Speaker 0]: 今年前十个月上线微短剧近五十五万部，
+[Speaker 0]: 是去年全年的近十七倍。
+[Speaker 0]: 今年上线短剧中，
+[Speaker 0]:  AI 剧占比超过百分之九十四。
+[Speaker 0]: 不久前的北京国际视听大会上披露，
+[Speaker 0]: 国内短剧用户规模突破八点五亿，
+[Speaker 0]: 市场迈入千亿量级。
+[Speaker 0]: 经济日报三日评论，
+[Speaker 0]: 汉语拼音短剧在海外出圈，
+[Speaker 0]: 成为中国微短剧的专属代称。
+[Speaker 0]: 从功夫仙侠到短剧，
+[Speaker 0]: 三种文化形态的出海路径呈现出由重到轻的变化趋势。
+[Speaker 0]: 而十二月一日的治理推进会披露，
+[Speaker 0]: 今年下线有害低俗微、
+[Speaker 0]: 短剧十九点五万部次，
+[Speaker 0]: 清理各类同质化作品二十八万。
+[Speaker 0]: 部次还清理了九十五点九万多条、
+[Speaker 0]: 有害低俗引流素材、
+[Speaker 0]: 四千四百多万条不良弹幕评论等。
+[Speaker 0]: 这个规模足以说明，
+[Speaker 0]: 当短剧内容生产进入工业化的批量生产阶段，
+[Speaker 0]: 仅靠事后下架，
+[Speaker 0]: 违规作品很难从根本上解决问题。
+[Speaker 0]: 此前九月，
+[Speaker 0]: 微短剧发展管理办法正式施行。
+[Speaker 0]: 这是首部规范微短剧的专项部门规章，
+[Speaker 0]: 确立了分类备案、
+[Speaker 0]: 发行许可、
+[Speaker 0]: 算法治理等制度框架。
+[Speaker 0]: 此次会议提出加快制定实施细则。
+[Speaker 0]: 过去几年，
+[Speaker 0]: 微短剧行业积累了大量爆款方法论。
+[Speaker 0]: 一部作品为什么能火？
+[Speaker 0]: 什么人设更容易获得点击，
+[Speaker 0]: 什么开场能提高留存，
+[Speaker 0]: 哪种冲突，
+[Speaker 0]: 更容易引发用户追剧。
+[Speaker 0]: 这些问题构成了短距工业化生产的基础。
+[Speaker 0]: 而此次的监管要求，
+[Speaker 0]: 恰恰针对的就是过去几年行业高速增长的几大驱动力。
+[Speaker 0]: 爆款内容的规模化复制、
+[Speaker 0]: 算法驱动的用户时长增长、
+[Speaker 0]: 现金激励驱动的用户增长，
+[Speaker 0]: 以及 AI 驱动的低成本、
+[Speaker 0]: 海量供给。
+[Speaker 0]: 爆款公式或许会失去确定性，
+[Speaker 0]: 短剧火爆，
+[Speaker 0]: 但是中小学生不让带手机，
+[Speaker 0]: 于是纸质版短句悄然流行开来。
+[Speaker 0]: 这些纸质版短句都是售价一块钱到几块钱的可折叠小册子，
+[Speaker 0]: 两面都印着爆款短句截图。
+[Speaker 0]: 尤其是 AI 短剧折叠起来，
+[Speaker 0]: 只有手机大小拉开，
+[Speaker 0]: 却有半米多长。
+[Speaker 0]: 内容集中在重生逆袭霸总等强冲突题材电商平台上。
+[Speaker 0]: 不少商家以玩具的名义售卖，
+[Speaker 0]: 广告词是小学生爆火小礼物。
+[Speaker 0]: 儿童爆款玩具。
+[Speaker 0]: 短视频平台上有商家宣称纸质短句就是当年的漫画书的升级版，
+[Speaker 0]: 能直接打开新世界大门。
+[Speaker 0]: 同桌以为我在认真看书记笔记。
+[Speaker 0]: 实际上，
+[Speaker 0]: 我正在沉浸式刷短剧，
+[Speaker 0]: 不怕老师收手机，
+[Speaker 0]: 手指一翻就是下一个剧情。
+[Speaker 0]: 据家长反映，
+[Speaker 0]: 纸质短剧销售渠道集中在学校周边的小卖部和文具店，
+[Speaker 0]: 孩子们会成套购买、
+[Speaker 0]: 带到学校和同学，
+[Speaker 0]: 传阅部分。
+[Speaker 0]: 纸质短剧延续网络爽、
+[Speaker 0]: 剧中重生复仇报复逆袭等题材强冲突。
+[Speaker 0]: 成人化的剧情未经筛选就递到了小学生手里，
+[Speaker 0]: 尺度和价值观导向让人担忧。
+[Speaker 0]: 还有家长表示，
+[Speaker 0]: 孩子之前刷短剧成瘾，
+[Speaker 0]: 周末三个小时搭进去。
+[Speaker 0]: 最近不看手机了，
+[Speaker 0]: 家长还暗自高兴。
+[Speaker 0]: 没想到又看上了纸质版，
+[Speaker 0]: 一买买一答。
+[Speaker 0]: 一名国家二级心理咨询师表示，
+[Speaker 0]: 纸质短剧的潜在危害有三，
+[Speaker 0]: 一是价值观扭曲，
+[Speaker 0]: 剧情反复渲染，
+[Speaker 0]: 一夜暴富、
+[Speaker 0]: 复仇、
+[Speaker 0]: 打脸、
+[Speaker 0]: 霸道特权。
+[Speaker 0]: 孩子容易误在现实中遇到挫折，
+[Speaker 0]: 便幻想走捷径。
+[Speaker 0]: 二是极易上瘾，
+[Speaker 0]: 强反转的爽点，
+[Speaker 0]: 不断刺激多巴胺，
+[Speaker 0]: 上课，
+[Speaker 0]: 偷看课间沉迷注意力，
+[Speaker 0]: 很难再静下来读长课文。
+[Speaker 0]: 三是不良模仿成人化的恋爱豪门剧情超出了中小学生认知。
+[Speaker 0]: 有老师反映，
+[Speaker 0]: 已发现部分孩子模仿剧中吵架、
+[Speaker 0]: 对峙放狠话的腔调，
+[Speaker 0]: 把羞辱式语言带进现实，
+[Speaker 0]: 与同学的交往中引发关注后，
+[Speaker 0]: 多个电商平台上已经下架或搜不到纸质短剧商品。
+[Speaker 0]: 法律人士认为，
+[Speaker 0]: 纸质短剧仍处于监管灰色地带，
+[Speaker 0]: 在形式上无限接近于小人书，
+[Speaker 0]: 但又没有 ISBN 书号，
+[Speaker 0]: 无正规出版编审，
+[Speaker 0]: 却又能批量对外销售。
+[Speaker 0]: 属于典型的非法出版物，
+[Speaker 0]: 商家刻意归类为玩具桌游，
+[Speaker 0]: 属于刻意规避出版监管，
+[Speaker 0]: 虚假归类，
+[Speaker 0]: 执法部门可依法查处。
+[Speaker 0]: 但另一方面，
+[Speaker 0]: 只靠一禁了之，
+[Speaker 0]: 并不能解决根本问题。
+[Speaker 0]: 一名出版业资深编辑表示，
+[Speaker 0]: 从纸质书行业当前面临的困惑出发，
+[Speaker 0]: 以创新的形式满足孩子们对于情绪和趣味的要求。
+[Speaker 0]: 或许是纸质短句给行业留下的启示。
+[Speaker 0]: 第六百七十九期介绍过，
+[Speaker 0]: 部分家长以上学太耽误学习为由，
+[Speaker 0]: 让孩子只上半天学。
+[Speaker 0]: 不少网民感慨，
+[Speaker 0]: 真要这么卷吗？
+[Speaker 0]: 这是家长一方的自发行为。
+[Speaker 0]: 而如果是学校一方开卷呢？
+[Speaker 0]: 浙江绍兴某知名中学近日传出一加五培养模式在家长群引发了热议。
+[Speaker 0]: 该方案计划面向各初中推荐上来的初一优秀学生，
+[Speaker 0]: 搞一场初高中联合培养素养测试通过，
+[Speaker 0]: 一天五门高强度测试，
+[Speaker 0]: 遴选少数尖子生学生只读一年，
+[Speaker 0]: 初中便提前转入高中课程，
+[Speaker 0]: 后续五年完成初高中贯通学习。
+[Speaker 0]: 有学校老师透露，
+[Speaker 0]: 当地类似二加四、
+[Speaker 0]: 二点五加三点五的模式，
+[Speaker 0]: 已经低调运行多年。
+[Speaker 0]: 省内多地高中还有创新班、
+[Speaker 0]: 登峰计划等各类教法，
+[Speaker 0]: 大多只锁定少量顶尖生源。
+[Speaker 0]: 不少家长看中了这条路径，
+[Speaker 0]: 希望孩子抢占进度优势，
+[Speaker 0]: 冲刺顶尖高校。
+[Speaker 0]: 也有家长质疑，
+[Speaker 0]: 初中就要这么卷吗？
+[Speaker 0]: 有消息称，
+[Speaker 0]: 这所中学的一加五选拔考试可能取消。
+[Speaker 0]: 新京报文章称，
+[Speaker 0]: 这种一加五培养模式明显属于高中违规招生，
+[Speaker 0]: 提前掐尖，
+[Speaker 0]: 需明确叫停纠正。
+[Speaker 0]: 浙江教育厅曾明确，
+[Speaker 0]: 普通高中招生十个，
+[Speaker 0]: 严禁，
+[Speaker 0]: 其中一条就是严禁以任何形式提前组织招生。
+[Speaker 0]: 教育部自二零二四年起，
+[Speaker 0]: 连续三年推进基础教育规范管理行动，
+[Speaker 0]: 出台负面清单，
+[Speaker 0]: 也禁止提前招生设立拔尖班掐尖儿，
+[Speaker 0]: 要求落实阳光招生。
+[Speaker 0]: 而不少初高中私下合作推出了一加五二加四零加六之类的培养项目，
+[Speaker 0]: 即便打着衔接、
+[Speaker 0]: 培养、
+[Speaker 0]: 贯通培养的名义，
+[Speaker 0]: 本质上也涉嫌提前锁定尖子生源，
+[Speaker 0]: 属于违规招生办学行为。
+[Speaker 0]: 当前，
+[Speaker 0]: 部分国内地区获批开展初高中贯通十二年一贯制贯通培养试点初衷是缓解学生升学焦虑。
+[Speaker 0]: 但这类试点一般选择的是普通学校，
+[Speaker 0]: 避开本地顶尖高中，
+[Speaker 0]: 目的就是防止进一步推高择校热背离减负的初衷。
+[Speaker 0]: 而贯通改革的参与学校招生范围、
+[Speaker 0]: 选拔规则都要向社会公开透明，
+[Speaker 0]: 不能由初高中私下约定锁定生源。
+[Speaker 0]: 对照浙江现行的中考政策，
+[Speaker 0]: 并不存在没有政策依据的直升通道。
+[Speaker 0]: 而据报道，
+[Speaker 0]: 此前当地就已有学校悄悄开展一加五二加四这类操作，
+[Speaker 0]: 只是没有扩大，
+[Speaker 0]: 没有形成舆情。
+[Speaker 0]: 对此，
+[Speaker 0]: 当地教育主管部门教育督导部门是否知情，
+[Speaker 0]: 或是知情之后视而不见，
+[Speaker 0]: 放任纵容，
+[Speaker 0]: 都需要进一步核查。
+[Speaker 0]: 看一条颇具历史宿命感的消息，
+[Speaker 0]: 七十年前，
+[Speaker 0]: 数学家亲手为 AI 起名的大学，
+[Speaker 0]: 如今要停招数学博士了。
+[Speaker 0]: 美国常春藤名校达特茅斯学院近日宣布，
+[Speaker 0]: 暂停二零二七到二零二八学年的数学博士招生，
+[Speaker 0]: 原定十二月十五日截止的申请提前作废。
+[Speaker 0]: 达特茅斯往年每年招收七到九名数学博士生延续六十四年，
+[Speaker 0]: 传统被 AI 终结了。
+[Speaker 0]: 尤其是十月以来，
+[Speaker 0]:  AI 预三加 open AI enthropic google 频频轰炸，
+[Speaker 0]: 数学界达特茅斯学院是 AI。
+[Speaker 0]: 这个名字诞生的地方，
+[Speaker 0]: 一九五五年，
+[Speaker 0]: 其数学系助理教授约翰麦卡锡联合另外三位科学家起草了一份研究计划，
+[Speaker 0]: 首次提出了 artificial intelligence。
+[Speaker 0]: 第二年夏天，
+[Speaker 0]: 一群科学家齐聚数学系，
+[Speaker 0]: 召开了被公认为现代 ai 诞生标志的研讨会达特茅斯会议。
+[Speaker 0]: 学校的数学家还联手打造出 basic 语言，
+[Speaker 0]: 让普通大学生也能轻松上手。
+[Speaker 0]: 编程。
+[Speaker 0]: 麦卡锡后来被誉为人工智能之父 AI 领域奠基人。
+[Speaker 0]: 就在今年十月份，
+[Speaker 0]: 达特茅斯还热热闹闹举办了 AI 艾特七十纪念活动，
+[Speaker 0]: 结果刚给 AI 过完了，
+[Speaker 0]: 七十岁生日，
+[Speaker 0]: 数学系转头就收到了暂停博士招生的消息，
+[Speaker 0]: 甚至老师都不知情，
+[Speaker 0]: 背后是学校冷酷的财务账，
+[Speaker 0]: 培养一名数学博士，
+[Speaker 0]: 五年至少要五十万美元，
+[Speaker 0]: 一届就得三百五十到四百五十万。
+[Speaker 0]: 而当下，
+[Speaker 0]: 美国高校研究生工会通过集体谈判，
+[Speaker 0]: 不断推高了博士生津贴与福利标准，
+[Speaker 0]: 联邦政府对纯理论研究的资助却在持续收紧。
+[Speaker 0]: 过去，
+[Speaker 0]: 这笔钱被视为对人类智力前沿的必要投资。
+[Speaker 0]: 但是，
+[Speaker 0]:  AI 的突飞猛进，
+[Speaker 0]: 彻底动摇了投资的性价比。
+[Speaker 0]: 花五十万美元、
+[Speaker 0]: 耗时五年，
+[Speaker 0]: 培养一个独立推导公式的人类大脑，
+[Speaker 0]: 在算力面前还有多少价值？
+[Speaker 0]: 学校还说，
+[Speaker 0]: 战略重心已经全面转向多学科交叉，
+[Speaker 0]:  AI 及其在不同学科中的应用冲击正在向整个基础学科蔓延。
+[Speaker 0]: 美国大学协会七月数据，
+[Speaker 0]: 五十五所研究型大学二零二六年秋季博士项目录取人数，
+[Speaker 0]: 同比骤降百分之十五，
+[Speaker 0]: 此前乔治华盛顿大学一次性暂停了数学等五个博士项目。
+[Speaker 0]: 可以说，
+[Speaker 0]: 美国研究型大学依靠海量博士充当廉价科研劳动力的工厂时代结束了，
+[Speaker 0]: 国内今年的高考很多专业也被 AI 干碎了。
+[Speaker 0]: 二零二一到二零五年撤销或者停招的本科专业，
+[Speaker 0]: 一点二二万个，
+[Speaker 0]: 新增一点零二万个，
+[Speaker 0]: 撤的比新增的还多了两千个。
+[Speaker 0]: 像中国传媒大学就一次性关停并转的十六个本科专业，
+[Speaker 0]: 摄影、
+[Speaker 0]: 漫画、
+[Speaker 0]: 视觉传达设计等五个艺术类专业直接停招。
+[Speaker 0]: 现在报志愿更像是一场赌博，
+[Speaker 0]: 赌现在选的这个专业，
+[Speaker 0]: 四年后还有没有工作岗位？
+[Speaker 0]: 而 AI 正在把赌桌上的筹码一个个收走。
+[Speaker 0]:  AI 正在重塑教育。
+[Speaker 0]: 面对这股浪潮，
+[Speaker 0]: 各国教育部门纷纷加紧探索应对之策。
+[Speaker 0]: 在教育资源分布各异的现实条件下，
+[Speaker 0]:  AI 究竟带来了什么？
+[Speaker 0]: 它能否成为促进教育普惠的力量？
+[Speaker 0]: 一项在土耳其开展的高中数学随机对照实验显示，
+[Speaker 0]: 近千名高中生在练习中使用通用型 AI 后，
+[Speaker 0]: 成绩比从未使用 AI 的对照组高了百分之四十八。
+[Speaker 0]: 可一旦撤走，
+[Speaker 0]:  AI 独立，
+[Speaker 0]: 考试成绩反而比对照组低了百分之十七，
+[Speaker 0]: 说明学生在 AI 辅助下能够完成任务。
+[Speaker 0]: 但并并不意味着真正掌握了知识，
+[Speaker 0]: 也说明教育要教会学生区区任任务的表现和真正能力。
+[Speaker 0]: 使用 AI 对学生的影响太复杂。
+[Speaker 0]: 各国推动 AI 进入基础教育的路径不同，
+[Speaker 0]: 中国、
+[Speaker 0]: 新加坡等正积极将 AI 素养纳入课程体系和国家行动。
+[Speaker 0]: 中国教育部日前一发中小学生人工智能素养框架二零二六年版构建了价值观、
+[Speaker 0]: 知识、
+[Speaker 0]: 技能、
+[Speaker 0]: 思维、
+[Speaker 0]: 四个维度、
+[Speaker 0]: 十二项指标的 AI 素养体系，
+[Speaker 0]: 为 AI 课程建设、
+[Speaker 0]: 教学、
+[Speaker 0]: 实施资源开发和评价改革提供基本依据。
+[Speaker 0]: 文件提出，
+[Speaker 0]: 促进学生将真实问题转化为可借助 AI 辅助解决的任务，
+[Speaker 0]: 明确人机分工边界。
+[Speaker 0]: 芬兰、
+[Speaker 0]: 日本等国则是审慎引导日本文部科学城发布校园生成式 AI 使用指南，
+[Speaker 0]: 并指定试点校。
+[Speaker 0]: 芬兰教育文化部上月报告显示，
+[Speaker 0]: 二零二六年春季中小学 AI 的定期使用仍然有限，
+[Speaker 0]: 但用途多样。
+[Speaker 0]: 报告强调，
+[Speaker 0]:  AI 推广应确保学生的自主性，
+[Speaker 0]: 批判性思维和学习始终处于中心。
+[Speaker 0]: 芬兰国家教育署发布的 AI 使用建议则将使用条件交由各教育机构和教师自主决定。
+[Speaker 0]: 芬兰教师关注的问题是在孩子仍需练习长文、
+[Speaker 0]: 阅读写作、
+[Speaker 0]: 手写笔记等基础能力的阶段。
+[Speaker 0]: 面对同样的工具，
+[Speaker 0]: 哪些孩子可能会学的更好，
+[Speaker 0]: 哪些孩子反而可能会少了一些练习机会？
+[Speaker 0]:  AI 会不会进一步拉大差距？
+[Speaker 0]: 因为担心答案太容易得到，
+[Speaker 0]: 会让学生得不到足够的阅读写作解决问题的练习。
+[Speaker 0]: 部分学校禁用 AI、
+[Speaker 0]: 澳大利亚、
+[Speaker 0]: 荷兰和韩国则倾向于限制保护，
+[Speaker 0]: 对特定学段用途设置使用边界。
+[Speaker 0]: 上月，
+[Speaker 0]: 荷兰众议院通过不具法律约束力的动议，
+[Speaker 0]: 请求政府将教育系统全面适配 ai 的调整方案纳入教育数字化统筹计划。
+[Speaker 0]: 至少应禁止小学生使用生成式 AI 澳大利亚教育部长会议同意限制小学生使用生成式 AI，
+[Speaker 0]: 并限制中学生在学业评价中使用 AI，
+[Speaker 0]: 具体由各州领地和教育部门确定。
+[Speaker 0]:  AI 时代动手能力正在重新定义人才价值。
+[Speaker 0]: 今年秋季开学，
+[Speaker 0]: 各地技师学院出现了新景象，
+[Speaker 0]: 众多手握本科乃至研究生文凭的毕业生本该进入职场，
+[Speaker 0]: 却纷纷选择反向求学。
+[Speaker 0]: 如山东化工技术学院新招录大学生中，
+[Speaker 0]: 本科生占比百分之六十点六，
+[Speaker 0]: 还含少量硕士、
+[Speaker 0]: 无锡、
+[Speaker 0]: 合肥等地技师班也迎来了一批大学生。
+[Speaker 0]: 人事部预测，
+[Speaker 0]: 到二零二五年底，
+[Speaker 0]: 智能制造领域需要九百万人才缺口四百五十万，
+[Speaker 0]: 数字工匠成为制造业最稀缺的资源。
+[Speaker 0]: 行业。
+[Speaker 0]: 报告显示，
+[Speaker 0]: 要求掌握 AI 技能的职位，
+[Speaker 0]: 平均薪资溢价百分之十五到三十，
+[Speaker 0]: 部分行业超百分之百。
+[Speaker 0]: 截至二零二五年底，
+[Speaker 0]: 全国共有技工院校两千四百一十所，
+[Speaker 0]: 在校生四百一十九万，
+[Speaker 0]: 每年面向社会开展职业技能培训近六百万人次。
+[Speaker 0]: 进入十五时期，
+[Speaker 0]: 技工教育面临生源结构变化、
+[Speaker 0]:  AI、
+[Speaker 0]: 技术变革等新机遇新挑战，
+[Speaker 0]: 还存在专业产业匹配度不足、
+[Speaker 0]: 经费保障有待加强，
+[Speaker 0]: 毕业生待遇政策落地、
+[Speaker 0]: 存在堵点等现实问题。
+[Speaker 0]: 人社部此前部署今年全国技工院校招生一百二十五万，
+[Speaker 0]: 并且强调重点面向离校未就业的高校毕业生等群体。
+[Speaker 0]: 近日，
+[Speaker 0]: 人社部联合四部委出台关于推动技工教育高质量特色发展的意见，
+[Speaker 0]: 明确十五、
+[Speaker 0]: 五十七，
+[Speaker 0]: 全国技工院校在校生和职业培训规模力争保持总体稳定，
+[Speaker 0]: 毕业生毕业去向落实率百分之九十七以上，
+[Speaker 0]: 累计培养培训高技能人才两百万以上。
+[Speaker 0]: 十五期间，
+[Speaker 0]: 将建设一批优质技师学院一百个优质专业支持产教融合实训基地建设与实训设备更新，
+[Speaker 0]: 鼓励有条件的地区制定技师学院高级技工学校分类分档生均拨款标准，
+[Speaker 0]: 还将建立专业动态调整机制。
+[Speaker 0]: 做强新兴紧缺专业改造传统专业，
+[Speaker 0]: 撤并低效专业，
+[Speaker 0]: 组织技工院校全面参与技能，
+[Speaker 0]: 照亮前程培训行动，
+[Speaker 0]: 聚焦心智生产力和民生领域，
+[Speaker 0]: 开展产教评、
+[Speaker 0]: 订单式项目制培训，
+[Speaker 0]: 推进 ai 赋能技工教育，
+[Speaker 0]: 开展 ai 通识课程，
+[Speaker 0]: 推动 ai 与专业教学深度融合，
+[Speaker 0]: 还有探索技师加工程师联合培养模式，
+[Speaker 0]: 推动技工教育联盟实体化规范化运行，
+[Speaker 0]: 支持集团化办学，
+[Speaker 0]: 引企入校企业办学，
+[Speaker 0]: 鼓励龙头企业和社会力量兴办技工教育，
+[Speaker 0]: 规范民办技工院校发展，
+[Speaker 0]: 探索股份制混合所有制技工院校等。
+[Speaker 0]: 好的，
+[Speaker 0]: 本期参考信息就是这些。
+[Speaker 0]: 我们下期再见。
