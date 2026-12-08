@@ -1,0 +1,516 @@
+[Speaker 1]: 的我我一个大家好，
+[Speaker 1]: 欢迎再次回到我的频道。
+[Speaker 1]: 今天是二零二六年十二月八号，
+[Speaker 1]: 最近我们经常看见多伦多房贷危机，
+[Speaker 1]: 可能影响二零二七年房地产市场的一些报道。
+[Speaker 1]: 那么这个报道呢主要是来自于最近的两篇 CMHC 和 equifax 关于债务情况的一个报道。
+[Speaker 1]: 但是这两个数据经常被混在一起说嗯，
+[Speaker 1]: 那么这些新闻给出来的预警呢主要是四大信号，
+[Speaker 1]: 各个标题也不太一样。
+[Speaker 1]: 但是仔细看里边的内容呢是非常混乱的，
+[Speaker 1]: 主要是由于这个定义不清楚，
+[Speaker 1]: 时间不清楚，
+[Speaker 1]: 程度不清楚。
+[Speaker 1]: 是的是的，
+[Speaker 1]: 呃，
+[Speaker 1]: 我今天呢就跟大家来讲一些最基础的东西如何看这些数据。
+[Speaker 1]: 首先呢我们来看这个这些数据里边呃，
+[Speaker 1]: 抓人眼球的内容到底是什么？
+[Speaker 1]: 比如说呃，
+[Speaker 1]: 拖欠金额创历史新高，
+[Speaker 1]: 那么这个历史新高到底是多长时间的？
+[Speaker 1]: 历史没有说不是。
+[Speaker 1]: 第二就是贷款拖欠的传染程度啊，
+[Speaker 1]: 他们归因为高利率，
+[Speaker 1]: 但问题这两个报告出的时候，
+[Speaker 1]: 都是十月二十五号之前根本没有加息。
+[Speaker 1]: 那么这个拖欠率传染到底是什么原因？
+[Speaker 1]: 另外安省是违约的震中，
+[Speaker 1]: 这个震中是指什么？
+[Speaker 1]: 安省这么大安省，
+[Speaker 1]: 是不是某些地方出现了震动比较大，
+[Speaker 1]: 而其他地方并没有成为震中。
+[Speaker 1]: 所以我们需要通过分析来找到真正的震中是哪儿。
+[Speaker 1]: 因为安省太大了。
+[Speaker 1]: 那么这个所谓的边缘的震中，
+[Speaker 1]: 它的贷款违约率达到了百分之十一点四。
+[Speaker 1]: 那么这个十一点四到底是银行的还是私贷机构的，
+[Speaker 1]: 出现在哪些地区的？
+[Speaker 1]: 所以今天这视频呢跟大家解释和分析这四个主要问题。
+[Speaker 1]: 首先我们看一下坏账的定义，
+[Speaker 1]: 坏账的定义呢就是超过九十天，
+[Speaker 1]: 没有还款的贷款就被视作为坏账了。
+[Speaker 1]: 本来每月应该按期到点还房贷的，
+[Speaker 1]: 那么拖了九十天，
+[Speaker 1]: 也就是三个月没有还款呢，
+[Speaker 1]: 就被视为坏账。
+[Speaker 1]: 那么这里边呢有两个统计口径，
+[Speaker 1]: a quifax 跟 CMHC 的统计口径完全不一样。
+[Speaker 1]: 在所有的我们看到的微信公众号的报道，
+[Speaker 1]: 包括英语新闻里没有人给大家做这种基础知识的普及。
+[Speaker 1]: 而且呢全部都混在一起说。
+[Speaker 1]: 所以我们搞不清，
+[Speaker 1]: 如果你仔细看新闻的话，
+[Speaker 1]: 实际上是搞不清到底是金额拖欠还是笔数拖欠。
+[Speaker 1]: 那么跟大家澄清一件事儿就是 equifax，
+[Speaker 1]: 它是一个信用调查机构，
+[Speaker 1]: 就就 credit burel，
+[Speaker 1]: 它统计的是金额，
+[Speaker 1]: 而 CMHC 统计的是笔数 CMAC，
+[Speaker 1]: 统计的是从银行拿来的数据和金融机构拿来的数据。
+[Speaker 1]: 而 equifax 拿到的是呃大家在还款款记录方面的一些数据，
+[Speaker 1]: 两个口径完全不一样。
+[Speaker 1]: 那么对于美国来说呢，
+[Speaker 1]: 既有呃还款金额上的违约率，
+[Speaker 1]: 也有这个笔数的违约率。
+[Speaker 1]: 如果只看 CMHC 的，
+[Speaker 1]: 我们不知道这个金额上违约率有多高。
+[Speaker 1]: 如果只看看 equifax 的，
+[Speaker 1]: 我们不知道 CMHC 这个数据呃所反映出来的笔数的问题没有。
+[Speaker 1]: 所以呢两个都要看。
+[Speaker 1]: 但是按照新闻媒体这个把一锅粥放在一起，
+[Speaker 1]: 你就什么也看不清了。
+[Speaker 1]: a qufax 的坏账它是怎么算的呢？
+[Speaker 1]: 呃，
+[Speaker 1]: 最近公布的二零二六年第三季度 a qufax 给的坏账率是千分之三点，
+[Speaker 1]: 二千分之三点。
+[Speaker 1]: 二是按金额算的是什么意思？
+[Speaker 1]: 就是一百万的贷款，
+[Speaker 1]: 本金对应着三千二百块钱的未付贷款，
+[Speaker 1]: 月供这个九十天没有超过呃，
+[Speaker 1]: 九十天之后，
+[Speaker 1]: 还没有付款的金额是三千二百块钱啊，
+[Speaker 1]: 他这么算出来的千分之三点二。
+[Speaker 1]: 那么只有横向比较，
+[Speaker 1]: 我们才知道这个千分之三点二的情况是不是严重。
+[Speaker 1]: 那么我们拿美国的数据来比呢，
+[Speaker 1]: 美国的这个数据是百分之一点八六。
+[Speaker 1]: 也就是说在美国一百万美元的贷款中拖欠九十天以上。
+[Speaker 1]: 没还款的这个数字呢是一万八千六百啊，
+[Speaker 1]: 这个呢美国按按照这个口径来算，
+[Speaker 1]: 美国的坏账率是加拿大的五点八倍啊，
+[Speaker 1]: 所以呢你只看 equifax 这个数据只看加拿大的话，
+[Speaker 1]: 你不知道它的严重程度跟美国一比的话呢，
+[Speaker 1]: 这个就是呃这个茶杯里的风暴了。
+[Speaker 1]: 嗯，
+[Speaker 1]: 美国是我们的五点八倍的坏账率，
+[Speaker 1]: 美国的房地产市场依然渐如磐石。
+[Speaker 1]: 那么再看 CMACCMAC 呢，
+[Speaker 1]: 是从这个银行拿到的数据，
+[Speaker 1]: 就是它的千分之三点二，
+[Speaker 1]: 意味着呢一千笔贷款中有三点二笔出现了九十天呃，
+[Speaker 1]: 没有如期还款。
+[Speaker 1]: 那么同样的口径，
+[Speaker 1]: 如果是去看美国的话呢，
+[Speaker 1]: 美国是百分之二，
+[Speaker 1]: 也就是一千笔。
+[Speaker 1]: 贷款中有二十笔违约是加拿大的六倍。
+[Speaker 1]: 基本上呢呃美国的呃坏账情况呢是加拿大的五点八到六倍左右。
+[Speaker 1]: 啊，
+[Speaker 1]: 所以首先我们在往下分析的分析之前，
+[Speaker 1]: 先把这个定义说一下，
+[Speaker 1]: a quifax 给出来的数据是基于金额，
+[Speaker 1]: CMAC 给出来的数据是基于笔数。
+[Speaker 1]: 那么这里边有一个巧合，
+[Speaker 1]: a quifax 说的千分之三点二的坏账是指加拿大全国。
+[Speaker 1]: 因为 equifax 它的数据分不了地区，
+[Speaker 1]: CMAC 给的千分之三点二的这个数据呢是指的是安省啊，
+[Speaker 1]: 所以呃大家一定要分清这个三点二呢是一种巧合，
+[Speaker 1]: 并不是数据的一致性。
+[Speaker 1]: 好，
+[Speaker 1]: 我们看一看呃，
+[Speaker 1]: equifax 说过去十三年呃，
+[Speaker 1]: 或者是 equifax 说呃，
+[Speaker 1]: 这个呃，
+[Speaker 1]: 贷款违约金额达到的这个比例是过去十三年来最高的，
+[Speaker 1]: 也是呃这个历史最高的。
+[Speaker 1]: 那么这里边呢，
+[Speaker 1]: 我们就看一看 a quifax 统计这个贷款违约率到底是从什么时候开始的，
+[Speaker 1]: 对他是从二零一三年开始的。
+[Speaker 1]: 也就是说历史统计一共只有十三年啊，
+[Speaker 1]: 所以呢历史最高只代表有统计的这十三年里的最高，
+[Speaker 1]: 而不是三十年。
+[Speaker 1]: 而 CMAC 抓的这些贷款违约数据呢，
+[Speaker 1]: 主要是从加拿大这个商业银行呃，
+[Speaker 1]: 叫银行家协会，
+[Speaker 1]: 就是 canada banker association 拿的这些数据。
+[Speaker 1]: 而 CBA 这个数据呢，
+[Speaker 1]: 是从一九九零年就开始了。
+[Speaker 1]: 那么他的这个历史数据呢差不多有三十六年，
+[Speaker 1]: 而 equifax 只有十三年。
+[Speaker 1]: 所以新闻标题呢呃给你的这些数据呢完全就不解释，
+[Speaker 1]: 而且呢呃尽量的断章取义，
+[Speaker 1]: 尽量的用这个更大的这个呃数据来吓唬你。
+[Speaker 0]: 嗯嗯，
+[Speaker 1]: 所以我们知道了 equifax 统计这个数字到底意味着什么，
+[Speaker 1]: 同时呢还要了解他到底统计了多长时间，
+[Speaker 1]: 所以我们一定要分清楚这些情况。
+[Speaker 1]: 那么 CMAC 除了从 CBA 抓这个数据以外呢，
+[Speaker 1]: 他还做一些独立的统计。
+[Speaker 1]: 尤其最有价值的呢是 CMAC。
+[Speaker 1]: 这几年呢开始统计统计这个丝带就是 MIE mortgage investment entity。
+[Speaker 1]: 他们的这些坏账数据这个就非常有意义了。
+[Speaker 1]: 尤其对今天的这个情况，
+[Speaker 1]: 图上呢是 CMHC 统计的 MIE，
+[Speaker 1]: 就是私贷机构呃，
+[Speaker 1]: 贷款违约跟银行做比较之后的这么一个柱形图。
+[Speaker 1]: 呃，
+[Speaker 1]: 商业银行呢就是 charter the bank 没有在最左边，
+[Speaker 1]: 他的贷款违约率在千分之三左右啊，
+[Speaker 1]: 而私贷机构呢，
+[Speaker 1]: 最近这几年的坏账率呃爆发式增长，
+[Speaker 1]: 目前呢差不多达到了百分之呃百分之二点七的违约率。
+[Speaker 1]: 差不多是就是这个私贷机构是商业银行的七点八倍左右的坏账率。
+[Speaker 1]: 没有。
+[Speaker 1]: 所以呢从这个柱形图上看，
+[Speaker 1]: 呃，
+[Speaker 1]: 贷款违约的最严重的呢差不多就是这个私贷机构。
+[Speaker 1]: 但是啊私贷机构占加拿大整个房贷市场的比例只有百分之二。
+[Speaker 1]: 所以呢呃无论这个私贷机构出现了多大的违约潮，
+[Speaker 1]: 基本上也都属于茶杯里的风暴，
+[Speaker 1]: 因为它占的比例非常小。
+[Speaker 1]: 呃，
+[Speaker 1]: CMAC 刚才我们说了 CMAC 跟 a quifax 的统计最大的一个不同点就是 CMAC 可以呃，
+[Speaker 1]: 它这些数据可以分地区。
+[Speaker 1]: 而 a quifac 给出来的数据呢通常是全国性的。
+[Speaker 1]: 没有说安省这个贷款违约金额是多少。
+[Speaker 1]: 但是 CMAC 给的数据可以看出来，
+[Speaker 1]: 安省甚至是安省里边呃，
+[Speaker 1]: 还有这个大多伦多地区再细分到丝贷机构，
+[Speaker 1]: 它的违约率是多少。
+[Speaker 1]: 那么这张图呢给大家看的是司贷机构在大多伦多地区，
+[Speaker 1]: 现在的违约率已经达到了百分之十一点四，
+[Speaker 1]: 远远高于司贷机构。
+[Speaker 1]: 在大多伦多以外的地区，
+[Speaker 1]: 在大伦多大多伦多以外的地区呢，
+[Speaker 1]: 这个丝贷的违约率是百分之四，
+[Speaker 1]: 在大多伦多呢是百分之十一点四。
+[Speaker 1]: 我要所以呢这个丝贷机构在安省以及 GTA 地区的违约率是最高的。
+[Speaker 1]: 所以呢所谓新闻媒体里的重灾区是有所指的，
+[Speaker 1]: 它应该指的是丝贷。
+[Speaker 1]: 但是呢没有一个机构说的清楚，
+[Speaker 1]: 没有一个呃这个网上的新闻把它缩减到说，
+[Speaker 1]: 这是丝贷机构的一个呃违约嗯重灾区。
+[Speaker 1]: 呃，
+[Speaker 1]: 只呃大部分这个新闻报道都告诉你是呃贷款机构，
+[Speaker 1]: 有的甚至直接表达成银行啊，
+[Speaker 1]: 这根本不是这么回事，
+[Speaker 1]: 而是私贷机构的一个呃贷款爆雷情况。
+[Speaker 0]: 嗯，
+[Speaker 1]: 所以这张图呢就更加清晰了。
+[Speaker 1]: 呃，
+[Speaker 1]: 信用社的整个的违约率呢是千分之一点四是最好的呃，
+[Speaker 1]: 特许银行就是叉 ter 的 bank，
+[Speaker 1]: 违约率呢是千分之二点八。
+[Speaker 1]: 那么这个是二季度的数据，
+[Speaker 1]: 目前截止到九月份的这个涨到了千分之三点一啊，
+[Speaker 1]: 这个呃这张图上的千分之二点八，
+[Speaker 1]: 是上次报告 CMVC 报告里抓出来的。
+[Speaker 1]: 而 CBA 最近给出来呢涨到了千分之三点一一会儿。
+[Speaker 1]: 再给大家看最新的报告。
+[Speaker 1]: 那么全国的平均丝贷的违约率呢是二点七五，
+[Speaker 1]: 而大多伦多地区加上哈密尔顿地区的丝贷违约率达到了十十一点一四啊，
+[Speaker 1]: 这是最高的。
+[Speaker 1]: 所以整个去看一下啊，
+[Speaker 1]: 把这个呃违约情况放在全国，
+[Speaker 1]: 放在各种金融机构看一下，
+[Speaker 1]: 才能比较出来，
+[Speaker 1]: 到底是怎么回事。
+[Speaker 1]: 那么呃坏账比率十一点一四意味着一百笔贷款中就有十一笔是坏账了。
+[Speaker 1]: 这十一笔坏账呢背后呢呃他的这个呃杀伤力是非常大的。
+[Speaker 1]: 呃，
+[Speaker 1]: 再细分看这个 CMAC 给的报告呢，
+[Speaker 1]: 就是说这个十一点一四的违约率呃，
+[Speaker 1]: 背后对应的这个实际还款困难呢是非常严重的。
+[Speaker 1]: 就是这个违约率高的这些贷款呢有百分之六十九点七，
+[Speaker 1]: 将近百分之七十只还利息不还本金了。
+[Speaker 1]: 那么呃还有呢将近百分之十，
+[Speaker 1]: 呃，
+[Speaker 1]: 具体来说就是百分之九点二。
+[Speaker 1]: 呃，
+[Speaker 1]: 这些贷款违约呢，
+[Speaker 1]: 他们的贷款金额已经高出房价了。
+[Speaker 1]: 还有呢就是将近百分之三十的呃这个借款人，
+[Speaker 1]: 他每月的呃，
+[Speaker 1]: 还款的金额差不多占了收入的百分之六十。
+[Speaker 1]: 所以这个违约率背后是一个非常强大的这个高压的这个还款压力啊，
+[Speaker 1]: 所以他这个暴雷才呃比较严重，
+[Speaker 1]: 就是后边的财务状况已经严重恶化了。
+[Speaker 1]: 那我们看看为什么新闻报道里还说有很多 power of sale，
+[Speaker 1]: 就是被贷款机构拿出来被迫卖房的这些情况。
+[Speaker 1]: 呃，
+[Speaker 1]: 有些报道写呢 power sale 都是银行，
+[Speaker 1]: 这是胡扯的。
+[Speaker 1]: 大部分 power of sale 是来自于私贷机构，
+[Speaker 1]: 怎么会有 power sale？
+[Speaker 1]: 呃，
+[Speaker 1]: 其实你还不上贷款的时候，
+[Speaker 1]: 你完全可以把房子拿出来卖。
+[Speaker 1]: 但是如果你的拿出来卖房子呃，
+[Speaker 1]: 卖出来的这个钱还不够还贷款的话呢，
+[Speaker 1]: 就需要这个贷款机构同意你卖才行。
+[Speaker 1]: 那么呃很多人呢在犹犹豫豫中呢就错过了最佳的卖房时间，
+[Speaker 1]: 结果呢出现了资不抵债的情况，
+[Speaker 1]: 也就是负资产。
+[Speaker 1]: 那么这种情况下呃，
+[Speaker 1]: 私贷机构呢也要活命，
+[Speaker 1]: 他也要跑路，
+[Speaker 1]: 他呢干脆能收回来多少，
+[Speaker 1]: 收回来多少。
+[Speaker 1]: 他把那些不值钱的房子被迫呃呃这个拿到市场上去卖。
+[Speaker 1]: 所以呢 power 项主要就是针对的一些资不抵债的这些房产。
+[Speaker 1]: 那么在安省呢差不多有百分之五的房产出现了资不抵债。
+[Speaker 1]: 那么在细分的话呢，
+[Speaker 1]: 就是差不多公寓占了百分之七点二，
+[Speaker 1]: 出现负资产，
+[Speaker 1]: 那么 house 呢只有百分之二点七的负资产。
+[Speaker 1]: 那么从时间上看呢，
+[Speaker 1]: 二零二二年高点买房的人呃，
+[Speaker 1]: 的买家里边呢负资产占了百分之八点四从。
+[Speaker 1]: 年龄结构上看呢，
+[Speaker 1]: 就是二五岁到四呃，
+[Speaker 1]: 二十六岁到三十五岁的年轻人呃，
+[Speaker 1]: 借了四贷的人呢呃百分之二十五的呃情况呢出现了资不抵债，
+[Speaker 1]: 所以这些被迫卖房导致了呃这个房价螺旋下降。
+[Speaker 1]: 其实呢我们看到私贷呢既是借款人的一个灾难，
+[Speaker 1]: 又是私贷机构本身的一个灾难。
+[Speaker 1]: 他们这个两个呃嗯呃风暴中心的这个主角呢互相压迫啊，
+[Speaker 1]: 这个呃房主还不上贷款给私贷机构压力压力呢呃这个私贷机构呢被呃呃逼着这个房主卖卖房，
+[Speaker 1]: 这个又是呃机构给这个借款人的压力。
+[Speaker 1]: 所以他们互相伤害，
+[Speaker 1]: 导致呢这个负资产的时候还必须被迫卖房。
+[Speaker 0]: 没有没有没有，
+[Speaker 1]: 这是 power sale 的原因。
+[Speaker 1]: 那么另外呢呃，
+[Speaker 1]: 这有一些新闻报道呢，
+[Speaker 1]: 也报出来，
+[Speaker 1]: 就是说这个先行指标就是房贷违约率的先行指标呢，
+[Speaker 1]: 就是非房贷的这些贷款的违约率。
+[Speaker 1]: 呃，
+[Speaker 1]: 有报道说，
+[Speaker 1]: 像安省呢差不多呃，
+[Speaker 1]: 这个呃，
+[Speaker 1]: 非房贷的借款的贷款违约率达到了百分之九点八，
+[Speaker 1]: 那么跟去年同期比涨了百分之二十七。
+[Speaker 1]: 这个呢这点说的是对的，
+[Speaker 1]: 就是房贷违约之前呢，
+[Speaker 1]: 通常都是汽车贷款的汽用卡的违约。
+[Speaker 1]: 那么在安省看呢，
+[Speaker 1]: 汽车负资产达到了百分之四十。
+[Speaker 1]: 刚才我们说安省的房子负资产的比例是百分之五，
+[Speaker 1]: 而汽车已经达到了百分之四十。
+[Speaker 1]: 就是好多人干脆哎，
+[Speaker 1]: 反正是汽车已经是负资产了，
+[Speaker 1]: 干脆就不还了。
+[Speaker 1]: 那么从这一点上看呢，
+[Speaker 1]: 没有这个呃，
+[Speaker 1]: 非房贷资产的违约大幅飙升呢，
+[Speaker 1]: 就是意味着现金流断了，
+[Speaker 1]: 很多家庭现金流已经开始出现了重大原题。
+[Speaker 1]: 呃，
+[Speaker 1]: 一开始还不上信用卡，
+[Speaker 1]: 后来就是还不上汽车贷款，
+[Speaker 1]: 最后呢才是还不上这个呃房贷。
+[Speaker 1]: 所以从这里边看呢呃其实这个贷款违约的主要原因并不是加息，
+[Speaker 1]: 而是现金流枯竭造成的。
+[Speaker 0]: 我们一一的一的东的。
+[Speaker 1]: 那么这些种种原因呢，
+[Speaker 1]: 导致二零二七年呃，
+[Speaker 1]: 安省呃，
+[Speaker 1]: 房产市场的恢复会非常艰难。
+[Speaker 1]: 那么从以上的这些数据看，
+[Speaker 1]: 无论是金额还是地区还是呃金融机构，
+[Speaker 1]: 呃，
+[Speaker 1]: 我们慢慢的缩小到了这个安省未来的这些发展的一些趋势。
+[Speaker 1]: 那么 CMHC 给的报告呢其实是非常直观，
+[Speaker 1]: 也非常露骨的，
+[Speaker 1]: 它基本上在报告里就可以看出来。
+[Speaker 1]: 在安省 GTA 金马提地区呢，
+[Speaker 1]: 有两个地区是这个高利贷，
+[Speaker 1]: 就是丝贷暴雷最严重的地区，
+[Speaker 1]: 他把地址都给出来了。
+[Speaker 1]: 一个是 brmpton，
+[Speaker 1]: 一个是奥十瓦啊，
+[Speaker 1]: 另外呢还有就是多伦多市的公寓啊，
+[Speaker 1]: 所以我们看呃从这个丝带重灾区就可以看出来，
+[Speaker 1]: 安省明年的房地产如果复苏非常缓慢的话，
+[Speaker 1]: 那么拉低复苏呃进程的主要是这三方面。
+[Speaker 1]: 一个是 brmpton 的房产，
+[Speaker 1]: 一个是奥十瓦的房产，
+[Speaker 1]: 另外一个是多伦多的斗啊，
+[Speaker 1]: 这个呢是恢复的时间，
+[Speaker 1]: 可能是最慢，
+[Speaker 1]: 呃，
+[Speaker 1]: 需要信心恢复，
+[Speaker 1]: 需要资金恢复，
+[Speaker 1]: 呃，
+[Speaker 1]: 各种力量都集中在一起，
+[Speaker 1]: 才有可能呃慢慢恢复。
+[Speaker 1]: 呃，
+[Speaker 1]: conbranton 跟 oswa 房价的跌幅应该都超过了百分之三十，
+[Speaker 1]: 所以才会出现呃负资产的情况。
+[Speaker 1]: 啊，
+[Speaker 1]: 多伦多的一些斗也出现了负资产，
+[Speaker 1]: 呃，
+[Speaker 1]: 就是跌幅超过了百分之二十五到三十才有可能出现这种情话。
+[Speaker 1]: 那么我在这里呢跟大家标一下，
+[Speaker 1]: 就是以前呢对地产投资者我做过一些提醒，
+[Speaker 1]: 就是 GTA 以外的房产。
+[Speaker 1]: 如果你家就住在 GTA 以内，
+[Speaker 1]: 就不要投资 GTA 以外的房产了。
+[Speaker 1]: 现在呢需要跟大家进一步提醒，
+[Speaker 1]: 就是呃奥瓦跟 shbranton 这个虽然是在 GTA 以内的地区，
+[Speaker 1]: 但是是属于高危地区。
+[Speaker 1]: 在二零一六年的时候呢，
+[Speaker 1]: 奥十瓦就爆发发过一次，
+[Speaker 1]: 这个房花泡沫破裂就是九十万买的奥十瓦的独立屋的房花。
+[Speaker 1]: 在二零一八年交房的时候，
+[Speaker 1]: 银行估价是七十万。
+[Speaker 1]: 所以当时在二零一八年的时候，
+[Speaker 1]: 我就写过文章，
+[Speaker 1]: 就告诉大家，
+[Speaker 1]: 奥十瓦这个地方呢，
+[Speaker 1]: 它房价上的快，
+[Speaker 1]: 跌的也快，
+[Speaker 1]: 而且呢它这个产业不支持这个房价持续上涨。
+[Speaker 1]: 呃，
+[Speaker 1]: 有可能有人人在一块石头上被绊倒了两次，
+[Speaker 1]: 就是二零一八年他冲进去了，
+[Speaker 1]: 呃，
+[Speaker 1]: 二零二一年又冲进去了。
+[Speaker 1]: 那么这呃这个是不应该的，
+[Speaker 1]: 因为这个 aushwa 这个地方其实非常不适合做房地产投资。
+[Speaker 1]: 那么从 CMHC 的这个统计数字上看，
+[Speaker 1]: 也能看出来，
+[Speaker 1]: brmpton 跟瓦呃扛着丝带进去，
+[Speaker 1]: 买房的人特别多。
+[Speaker 1]: 哦，
+[Speaker 1]: 我不敢分析这后边的原因是什么，
+[Speaker 1]: 只是把结果告诉大家，
+[Speaker 1]: 如果你要投资 GTA 的房产的话，
+[Speaker 1]: 要远离 brmpton 和奥舒瓦，
+[Speaker 1]: 这已经是第二次就是非常明确的跟大家啊建议了呃，
+[Speaker 1]: 不要碰奥舒瓦的房产。
+[Speaker 1]: 那么多伦多的房产呢，
+[Speaker 1]: 我觉得是更有希望反弹的。
+[Speaker 1]: 即使是康 do 出现了大面积的这种呃房价下跌，
+[Speaker 1]: 甚至呢一有一些出现有些人出现了自不抵债的情况，
+[Speaker 1]: 但是他的活力应该跟奥 sua a 跟冰盾是没法比的这是我的个人意见。
+[Speaker 0]: 嗯，
+[Speaker 1]: 那么关于这个债务对房地产市场的影响呢，
+[Speaker 1]: 我觉得我们首先是需要放在全世界去看一下。
+[Speaker 1]: 呃，
+[Speaker 1]: 这张图呢是美国、
+[Speaker 1]: 英国、
+[Speaker 1]: 加拿大商业银行的坏账情况。
+[Speaker 1]: 美国呢商业银行的坏账情况按比数算是百分之二点零六。
+[Speaker 1]: 英国呢是千分之呃六点四，
+[Speaker 1]: 加拿大呢是千分之二点八。
+[Speaker 1]: 那么目前这个数据呢，
+[Speaker 1]: 又有更新了，
+[Speaker 1]: 就是截止到九月三十十号呃，
+[Speaker 1]: 加拿大呃，
+[Speaker 1]: 商业银行协会公布的数据呢不是千分之二点八了，
+[Speaker 1]: 而是千分之三点一。
+[Speaker 1]: 呃，
+[Speaker 1]: 这是最新的数据，
+[Speaker 1]: 奎省这个银行的呃坏账率，
+[Speaker 1]: 最低千分之一点九，
+[Speaker 1]: 萨省最高千分之一点五，
+[Speaker 1]: 紧跟其后的是安省是千分之二点六。
+[Speaker 1]: 那么在银行有贷款的这个笔数呢，
+[Speaker 1]: 一共有四百八十万呃，
+[Speaker 1]: 四四百八十九万笔呃，
+[Speaker 1]: 其中呢这个安省占了二百一十四万笔，
+[Speaker 1]: 所以安省在占的比重比较大，
+[Speaker 1]: 所以他这个千分之三点六还是权重很大的。
+[Speaker 1]: 呃，
+[Speaker 1]: 目前呢大银行来看都是千分之几，
+[Speaker 1]: 而私贷呢是百分之几。
+[Speaker 1]: 所以大的情况来看，
+[Speaker 1]: 呃，
+[Speaker 1]: 房贷不存在违约潮的问题，
+[Speaker 1]: 只是呃，
+[Speaker 1]: 私贷机构那边出现了呃，
+[Speaker 1]: 这个茶杯里的龙卷风，
+[Speaker 0]: 没有没有。
+[Speaker 1]: 那么回到安省呢呃二零二七年，
+[Speaker 1]: 我个人的看法呢依然是很难走出低迷的状态。
+[Speaker 1]: 呃，
+[Speaker 1]: 主要有两个原因，
+[Speaker 1]: 就是个别地区丝带呃，
+[Speaker 1]: 这个爆雷情况严重呃，
+[Speaker 1]: 这个二零二六年底到二零二七年呃，
+[Speaker 1]: 这个 prime rate 呢，
+[Speaker 1]: 加拿大的这个 prime rate 应该是百在百分之五左右啊，
+[Speaker 1]: 其实是远远低于二零二三到二零二四年的情况。
+[Speaker 1]: 但是呢，
+[Speaker 1]: 也不是属于低位，
+[Speaker 1]: 所以那这个利率上涨也压制了房地产市场的复苏。
+[Speaker 1]: 另外呢，
+[Speaker 1]: 这个房地产市场需要消化两个大问题，
+[Speaker 1]: 一个是丝贷造成的，
+[Speaker 1]: 被迫受房。
+[Speaker 1]: 第二个呢呃就是多伦多依然存在着一些高价楼花，
+[Speaker 1]: 还没有交割完这个高价楼花的危害。
+[Speaker 1]: 以前也跟大家说过，
+[Speaker 1]: 呃，
+[Speaker 1]: 要想交割一个高价楼花，
+[Speaker 1]: 可能有些人也被迫买房啊，
+[Speaker 1]: 这个呢就是难以快速恢复的一个呃两个原因吧。
+[Speaker 0]: 对对对，
+[Speaker 1]: 那我们回头看一下今天聊的这个主题，
+[Speaker 1]: 就是媒体经常给我们大量的误导，
+[Speaker 1]: 不是一个两个信息，
+[Speaker 1]: 而是排排山倒海式的这种误导。
+[Speaker 1]: 那么媒体里我们获得的信息呢是安省将爆发住房呃，
+[Speaker 1]: 债务危机，
+[Speaker 1]: 其实呢是某些地区私贷的一个危机，
+[Speaker 1]: 这是真相。
+[Speaker 1]: 那么媒体说加息是房贷危机的原因，
+[Speaker 1]: 其实不是呃，
+[Speaker 1]: 我们从新闻媒体上看到的这个对于呃房贷危机的这个报道呢，
+[Speaker 1]: 都是在十月二十五号之前的数据呃，
+[Speaker 1]: 跟加息一毛钱关系都没有。
+[Speaker 1]: 呃，
+[Speaker 1]: 也就是说这个利率并非是呃，
+[Speaker 1]: 房贷为因呃，
+[Speaker 1]: 房贷违约的主要原因，
+[Speaker 1]: 主要就是有很多人这个现金流断裂了。
+[Speaker 1]: 所以真相不是利率导致的。
+[Speaker 1]: 而媒体告诉你是利率导致的呃，
+[Speaker 1]: 媒体还说呢，
+[Speaker 1]: 就是房价下跌啊，
+[Speaker 1]: 所以导致了贷款违约。
+[Speaker 1]: 这事儿正相反，
+[Speaker 1]: 而是呃，
+[Speaker 1]: 房贷违约导致了呃，
+[Speaker 1]: 房房价下跌。
+[Speaker 1]: 所以媒体的因果是跟真相的因果是倒过来的。
+[Speaker 1]: 另外呢呃，
+[Speaker 1]: 媒体呢说这个拍卖激增是银行坏账导致的，
+[Speaker 1]: 其实不是是磁贷导致的。
+[Speaker 1]: 所以我们找到真相是非常不容易的，
+[Speaker 1]: 要交叉着看两份报告，
+[Speaker 1]: 而且呢要搞清楚呃这个里边呃到底是呃真相是什么，
+[Speaker 1]: 真的要去逐行的去读报告。
+[Speaker 1]: 所以我在我自己的这个本新书的第五章里边就说过，
+[Speaker 1]: 这个媒体给你的三手四手五手信息里边隐藏了真实的数据。
+[Speaker 1]: 那么找到真实的数据并不是一件容易的事儿，
+[Speaker 1]: 如果都能找到的话，
+[Speaker 1]: 那么就不会造成大量的这种呃财务决策的误判了。
+[Speaker 1]: 所以我们去刚才的这段视频跟大家分析，
+[Speaker 1]: 就是告诉大家怎么找到一手的客观数据。
+[Speaker 1]: 那么找到之后你还需要辨别你自己有能力辨别才行。
+[Speaker 1]: 你看了报告里的数据，
+[Speaker 1]: 在脑子里没有形成反应，
+[Speaker 1]: 其实是一点作用也没有的那呃，
+[Speaker 1]: 如果你去找了一手数据，
+[Speaker 1]: 总比只看二手三手数据的人要好得多啊。
+[Speaker 1]: 呃，
+[Speaker 1]: 我的这本新书呢呃在亚马逊已经开始销售了，
+[Speaker 1]: 大家可以扫描呃这个图上的二维码，
+[Speaker 1]: 或者呢我把这个呃亚马逊的这个链接放在视频下边的说明栏，
+[Speaker 1]: 再次感谢大家的收听收看。
+[Speaker 1]: 今天我们这个话题就聊到这儿，
+[Speaker 1]: 下次再见。
