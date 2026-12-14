@@ -1,0 +1,390 @@
+[Speaker 1]: Awesome. We're here in the remote studio with a unusual episode.
+[Speaker 1]: Like usually we have like a startup founder who is like talking about their startup.
+[Speaker 1]: Here we're just talking about just the general landscape of things. Jesse, welcome to the show.
+[Speaker 2]: Thank you for having me.
+[Speaker 1]: I'm gonna bring this up because this was like fairly recent and I think I seen a little bit of this.
+[Speaker 1]: You've seen more than me. Basically, we're gonna talk about how startups are playing the game as far as
+[Speaker 1]: faking numbers, but also not quite faking. So I'm gonna read this out. Okay, so you said you have been a
+[Speaker 1]: S F texting for a couple of months now. You learn games that people play. You land a three million lab
+[Speaker 1]: order in two weeks and then you multiply by twenty six. So you estimate eighty percent, eighty million
+[Speaker 1]: as your annual recurring revenue based on the three million lab order.
+[Speaker 1]: Number two, schedule all orders to be signed in same month and multiply best month by twelve. That's
+[Speaker 1]: a fun trick. And that also like technically true. Design five million dollar LOIs to friends companies.
+[Speaker 1]: And then buy GitHub Stars to six cents each. So what was your background behind this? Like what,
+[Speaker 1]: what prompted you to like spill all the tea?
+[Speaker 2]: Yeah, so, well, okay, so first of all, just to clarify, I think I actually hold no judgment
+[Speaker 2]: against these things. I think it's kind of just a recurring game for every single cycle and I've
+[Speaker 2]: seen this a few times already. And at the end of the day, it's, I think there's two things going on.
+[Speaker 2]: One is like the capital markets game. The other is like the technical innovation game.
+[Speaker 2]: And I think because the time horizon don't actually always intersect that like people have
+[Speaker 2]: to play certain like multiple games at once in order to kind of like get what they need and want.
+[Speaker 2]: But I think an interesting mental model for this is, is like everyone asset is just reward hacking.
+[Speaker 2]: Because like S F runs on Goodhart's Law. My handle is also kind of like an oxymoron there, like good
+[Speaker 2]: heart proof.
+[Speaker 1]: Yeah, when did you get that handle?
+[Speaker 2]: Yeah, like very recently, because I feel like, I feel like that's like a very interesting lens
+[Speaker 2]: to view many things that's, that's occurring right now. Like if you think about it, like founders in S
+[Speaker 2]: F are like the policy. V C is like the reward model and like A R is the reward.
+[Speaker 2]: So once you have that reward target, like people just kind of learn to game it and, but this happens
+[Speaker 2]: all the time, like every single like hype cycle, basically.
+[Speaker 1]: I think for engineers or researchers who have never really had any concept of like what it means
+[Speaker 1]: to be capital markets and all these things. The reason I think this is an episode that I want to
+[Speaker 1]: highlight is that I have a lot of friends who ask me like, hey, is this a good startup to join?
+[Speaker 1]: And they have a lot of like really positive headline numbers that seem like really incredible.
+[Speaker 1]: And so I think that's the, yeah, the trick. My problem is, it seems like you can only pull this
+[Speaker 1]: trick one time in your life, right? Because then the second round or the next round that you raised,
+[Speaker 1]: like what trick are you left to pull, right? Like the, the investors who went in on the previous
+[Speaker 1]: rounds will know. So like, it seems like a pretty short term game.
+[Speaker 2]: I think everyone is playing this game because kind of like it's, V C's are also incentivized to
+[Speaker 2]: do that because like, one of the comments I left was like, you know, like, if you, if you were from
+[Speaker 2]: the capital markets lens, no matter what underlying asset you're buying into, whether it's startups
+[Speaker 2]: versus like big corp stocks, whether it's A I versus crypto versus, you know, like marketplaces
+[Speaker 2]: versus SaaS versus fiber, like all the way before like the dot com bubble, like every single thing
+[Speaker 2]: is just an asset that, the only difference is the scale of that asset and over what time horizon
+[Speaker 2]: can you flip that asset to make profit. So I think in a way, V C's also encourage this game
+[Speaker 2]: because they are incentivized to sell to the next V C who is able to quickly essentially ten X their,
+[Speaker 2]: you know, like current valuation. So it, you know, I definitely, no criticism, I think it's just,
+[Speaker 2]: I think if people want to like figure out what companies to join, it's very important to understand
+[Speaker 2]: the nuance of some of these hype numbers. Like for example, it's not just document sign, but you
+[Speaker 2]: know, how much revenue is actually coming in hitting the bank and you know, what's the worst
+[Speaker 2]: months instead of just hearing like an average number. Because everyone else is around it is
+[Speaker 2]: like, once they're incentive aligned, they're, they're incentive aligned to keep playing this
+[Speaker 2]: game. So just don't be kind of like, I guess, not like fooled, but like basically it's all game
+[Speaker 2]: of narratives and statistics, right? It's, it's how you tell the story. Yeah.
+[Speaker 1]: Yeah, I, I wrote a article in the past about how to reverse interview. In other words, like you
+[Speaker 1]: have an offer from a company. Now it's your time to actually interview them about like, like why
+[Speaker 1]: you, why invested, like what's interesting about the company and all these things. So I have a list
+[Speaker 1]: of this. This is for investors. So basically, I was, I was weighing an opportunity and I talked
+[Speaker 1]: to the company's board and investors and they were trying to sell me on why to join them. And so
+[Speaker 1]: here's some questions you can ask about why you invested and they should have good answers for all
+[Speaker 1]: these. Otherwise, they might be a bad investor, right? Like, I think we don't really have sympathy
+[Speaker 1]: for investors if they get suckered because there's their whole job is to do due diligence and know
+[Speaker 1]: the tricks and not be tricked, right? So if you got tricked, too bad for you. You're learning the
+[Speaker 1]: game. But I think for engineers, it is not their job to know all these tricks. It's, they're just,
+[Speaker 1]: they're just there to work. But then like they get caught up in the tricks because that is, that
+[Speaker 1]: becomes your expected compensation is like these valuations that are not real.
+[Speaker 2]: Exactly, exactly. And yeah, I think the people should really figure out at what valuation they're
+[Speaker 2]: coming in and whether that's over value or under value, whether, for example, if it's under value,
+[Speaker 2]: like when is the next value sheet gonna, gonna come and what causes that valuation to kind of
+[Speaker 2]: like inflate, right? Because, and also like how incentivize our V C, your current V C's to push
+[Speaker 2]: that deal to be even like ten X more. But I think people need to be really sensitive to valuation
+[Speaker 2]: because one big thing I've learned in the past is that signal, mind share, traction do not equal
+[Speaker 2]: to P M F. Like you can have all the hype right now, but if you don't actually have unit economics
+[Speaker 2]: that work that would sustain real P M F over a long horizon, then ultimately you're buying into
+[Speaker 2]: a short horizon asset that, you know, right, whether you're buying as a V C or as an employee,
+[Speaker 2]: basically paying with your time. The, the best time to exit is like not going to be too far from
+[Speaker 2]: when you join. Like I, because there's like a lot of, I think even character A I, right? Like maybe
+[Speaker 1]: It's a zero, right?
+[Speaker 2]: Yeah, it's like they have twelve million users. I get that like their core members got Aqua hired
+[Speaker 2]: back to, I think, Google a few years ago already. And so they've been kind of lingering, but still
+[Speaker 2]: like, look, look at their numbers. They have twelve million users that are using this product.
+[Speaker 2]: But they're, the unit economics do not work and they, you know, have to be marked to zero. Like
+[Speaker 2]: more people use them, the less they actually, the more money that they, that they lose and there's
+[Speaker 2]: no one else to buy into that narrative. So they were hyped for some point, but that was basically,
+[Speaker 2]: I think I, I expect this to be, to happen to a lot more A I companies because the unit economics
+[Speaker 2]: are super tricky these days. It's not like the SaaS era where A R is a given, right? Like A I's
+[Speaker 2]: companies have more of like a manufacturing business in a way, like the cost of producing
+[Speaker 2]: next good is like, it scales as there's more usage, right? So I mean, even, even though token
+[Speaker 2]: cost decreases over time, but, but still you don't really know. No one knows. Most of it is
+[Speaker 2]: just subsidizing with short term V C money. So, yeah.
+[Speaker 1]: So let me go over some of these, right? Land a three million lab order in two weeks. Honestly,
+[Speaker 1]: that's pretty good. I would say that that's on the top end of like an R L data environment startup,
+[Speaker 1]: right?
+[Speaker 2]: Yeah, yeah. It's, it's very helpful that the founders may have come from like a big, like a
+[Speaker 2]: R L data company before.
+[Speaker 1]: Yeah. Well, which is usually, let's say you worked at OpenAI, you sell your, your, your O P I
+[Speaker 1]: friend some kind of order. OpenAI will probably frown on that and there has to be some kind of
+[Speaker 1]: procurement process, but it's not impossible that you, you, if you worked at a lab, you know
+[Speaker 1]: exactly what the labs need. Like that's not crazy and out of the question. What is crazy?
+[Speaker 1]: I personally have never seen this where you take a two week revenue thing and then you multiply by
+[Speaker 1]: fifty two weeks or like, you know, whatever, half of fifty two weeks. Yeah, I've never seen
+[Speaker 1]: this one. I, I hope it doesn't happen to come too often.
+[Speaker 2]: Usually as you pair multiple of these together, it's not just like a single thing.
+[Speaker 1]: Yeah, yeah. So, so that, that leads into your second one where you basically co-locate all the
+[Speaker 1]: things and say like your month A R R is this, right? Like, because you obviously annualized by
+[Speaker 1]: twelve. This one I've seen maybe a couple of times. Then, I mean, is, you know, it's just like,
+[Speaker 1]: obviously the moment after you, after you do the fundraise, your A R is gonna fall down again,
+[Speaker 1]: right? Because you pulled forward or you kept, you, you pulled backward all your deals. So I think
+[Speaker 1]: that's the tricky thing, which is, it seems like such a short game that like your investor will be
+[Speaker 1]: upset with you and like, why would you do that if, if, you know, you're trying to build a long
+[Speaker 1]: term relationship with your investor?
+[Speaker 2]: It's funny. A lot of people think that V C's are not first principled. They just kind of buy
+[Speaker 2]: into F O M O. But I think that exactly explains their mentality. Their first principle to F O M O
+[Speaker 2]: and traction.
+[Speaker 1]: So, so I will, I will co-sign that. If, if people are listening to Jesse and wondering like,
+[Speaker 1]: isn't their job to be like professional investors, right? Like to actually do diligence?
+[Speaker 1]: No, actually a lot of investors do not. And they, they literally want to look good in front of
+[Speaker 1]: their friends and their L P's. That is by far the more important thing that they are like, oh yeah,
+[Speaker 1]: I was in this hot deal and it was marked up by Sequoia. So yeah, I, I will co-sign that as like
+[Speaker 1]: something I see a lot. The investors who are honest with me tell me that that is what they're
+[Speaker 1]: doing and they know and it's, it sucks and blah, blah, blah. But that's the only way they can get
+[Speaker 1]: deals. Because if you are doing due diligence, if you're asking hard questions, guess what? The
+[Speaker 1]: founders will go to someone else who is nicer to them. And guess who's super nice? Someone who
+[Speaker 1]: doesn't ask any questions.
+[Speaker 2]: That's exactly right. Yeah. Yeah. I, I think at the end of the day, if you're chasing beta,
+[Speaker 2]: your, your, your, your return is beta, right? So I think it's.
+[Speaker 1]: But beta has been great. For the last four years, beta has been fantastic.
+[Speaker 2]: That's, that's actually true. That's actually true. And you know, I think it is a beta in a way.
+[Speaker 2]: It just by definition means the best risk suggested return, right? So, and they're looking
+[Speaker 2]: to redeploy that money now. Now that like, I think a lot of the big.
+[Speaker 1]: I mean, cursor exiting has funded a lot of beta players to be like, yeah, I know, I'm hot shit.
+[Speaker 1]: I'm a rock star A I investor.
+[Speaker 2]: Yeah, for sure. I think, I think from an individual perspective, if you're looking to join
+[Speaker 2]: a company, because for me, I, I've had the, the luck of being able to join a startup super early
+[Speaker 2]: and in a year having it like take off, just become like multi-billion dollar unicorn, Andre
+[Speaker 2]: Simpor like a few hundred thousand, a few, a few hundred million dollars into it. I think the
+[Speaker 2]: mental framework I have is like looking at it from a Y, X and Y axis, like X being like, has
+[Speaker 2]: this startup just reached inflection point? Y axis being like, is there power vacancy at the
+[Speaker 2]: company? I think that's, yes.
+[Speaker 1]: Power, power vacancy?
+[Speaker 2]: Power vacancy.
+[Speaker 1]: Please say more. Okay. I, oh, oh, oh, okay, okay, okay. Okay, wait, wait. So I was gonna go
+[Speaker 1]: over, there's, there's two points. I'm gonna abandon these two. Okay. So this one I've seen,
+[Speaker 1]: I've seen before. By the way, I've seen one billion dollar L O I and.
+[Speaker 2]: Time. This happens from small to big companies. I mean, all the big players are doing that. It's
+[Speaker 2]: like, you know, five hundred billion dollars of type of.
+[Speaker 1]: Sometimes it's real. Sometimes it's real, you know, like, don't, don't treat it as like purely
+[Speaker 1]: a bad thing. And then I think GitHub Stars.
+[Speaker 2]: Yeah.
+[Speaker 1]: Yeah, GitHub Stars, there's been a few exposes about it. I, I feel like the most investors now
+[Speaker 1]: discount GitHub Stars because you've seen enough high GitHub Stars companies that don't work. So,
+[Speaker 1]: yeah. Okay. But I want to go back to this mental model that you have. You said that you have a bunch
+[Speaker 1]: of mental models. This is a very important one, actually. This is probably the single most important
+[Speaker 1]: idea in joining a startup that is early, but you're not the, you're not funding employee, you're
+[Speaker 1]: not a founder. This is the, this is the third most important thing you can do in a company.
+[Speaker 1]: So, so, so explain what it is.
+[Speaker 2]: So first, power vacancy just means that, so before even that, right? So I think there's
+[Speaker 2]: three types of people at a company. People who optimize for achievement, people who optimize for
+[Speaker 2]: relationships and people who optimize for power. And oftentimes I see most people who are in it
+[Speaker 2]: for the right reasons, optimize for the first and the second reason, like for achievement and
+[Speaker 2]: for relationship. But ultimately, in order to have the most impact at a company, you need to have
+[Speaker 2]: power. And often what power vacancy means that is, is that the company encourages and welcomes
+[Speaker 2]: any like high agency individual to be really empowered to do a lot of things within the company
+[Speaker 2]: and quickly rise up. Like I have helped friends who sort of like join like series B or C companies
+[Speaker 2]: where they started off as like the most junior person and within a year, they're like the chief
+[Speaker 2]: of staff functionally at the company. It's like three, four hundred people. So I think you want
+[Speaker 2]: to, if you're like high agency, you have like a lot of ambition. I think finding that type of
+[Speaker 2]: playground is super important, like where that environment sets you up for success. On the flip
+[Speaker 2]: side is if you've noticed that there's already a lot of polit, like politics going on at the
+[Speaker 2]: company, then I think it will be very, very hard. I'm like, even if it's like a company that's gonna
+[Speaker 2]: be high growth, I think it will be very, it would be, it would be intense and dirty. So going back
+[Speaker 2]: to the X Y axis, right? Like, I think if you, the, on the other hand, inflection point just means
+[Speaker 2]: that this company is just about to hit something big and you join right before or right after it.
+[Speaker 2]: Because if you join too early before, then it, you would have to grind for a while. Like gravity
+[Speaker 2]: is pulling you down by the second, by the day. And burnout doesn't come from you working too hard.
+[Speaker 2]: Burnout comes from you having to sort of like push for things and yet there's no way to support
+[Speaker 2]: you. So like, if you join too early, that's before the inflection point, that's like, kind
+[Speaker 2]: of like a founder life generally. So it's like the grind. But if you join after the inflection
+[Speaker 2]: point and yet there is no power vacancy, like there is, people have already like gotten their
+[Speaker 2]: spot within that company, then it's very hard for you to rise up in the company. So you kind
+[Speaker 2]: of become a passenger. It's like a great ride, but every seat has already been taken. Obviously,
+[Speaker 2]: I think if you're agenting enough, then you can always find your seat. But the best intersection
+[Speaker 2]: is, is like, there's a lot of wave lifting you and there's some welcoming atmosphere and sort
+[Speaker 2]: of empty seats that you could, you could actually climb and gravitate and like, basically if you
+[Speaker 2]: could show you're capable, you're able to be like a top, like top five team member of the company,
+[Speaker 2]: which is also super important because a lot of the exit games that people can play now is, is to
+[Speaker 2]: be acquired. But a lot of the companies are not willing to acquire an entire huge team.
+[Speaker 2]: So what they do is they end up acquiring the most core, like ten people. So you want to be a
+[Speaker 2]: part of that. At, like, yeah, so like regardless, I think it's, it's like, if you, whatever the exit
+[Speaker 2]: thing is, like, you want to be in that spot.
+[Speaker 1]: And so, so for most people, they're also not used to this thinking about power this way. I
+[Speaker 1]: wrote another essay four years ago, talking about the sort of three ladder class system.
+[Speaker 1]: Either you're chasing money, you're chasing respect or you're chasing power. So I think it's
+[Speaker 1]: like, doesn't map exactly one to one with your thing. But the, the people that do
+[Speaker 1]: understands the hierarchy well, actually chase power. And I think that's something that I've
+[Speaker 1]: encountered maybe three times in my career. And I've seen people who, maybe like, I don't know if
+[Speaker 1]: it's intentional, maybe they're just instinctive, maybe they have good advisors, whatever, but like
+[Speaker 1]: you can see them when they go for power that they really know how to leverage it. This is not
+[Speaker 1]: like a cynical thing. Like you get the power, you need to produce value with the power. But I
+[Speaker 1]: think that people who see their jobs as power play, as opposed to, I was given a job, here's my
+[Speaker 1]: job description, I do the job description and then I go home. That is a very, that's the difference
+[Speaker 1]: between someone who does super well at a startup versus a normal startup employee.
+[Part 2 of 2, starts at 00:16:13. Speaker numbers restart in each part.]
+[Speaker 1]: Yeah, yeah. On the, on the contrary, ideally you don't join a company where someone already comes in with that mentality of like, I'm gonna play power games.
+[Speaker 2]: I think it's okay. Yeah, those I've, I've seen multiple people, uh, they, they just, they just, they recognize each other and then they, they're like, okay, you, you're doing that, I'm doing this.
+[Speaker 2]: We will work together, we'll, we'll together, we'll make this company.
+[Speaker 1]: Yeah.
+[Speaker 2]: Incredible, right?
+[Speaker 1]: As long as the company is positively growing, like the pie is big, uh, as long as like that person's mind is in it to create the pie bigger instead of trying to split the existing pie.
+[Speaker 1]: Because power can very much so be a zero sum game if the pie isn't growing and the other people don't have the willing, the intention to grow the pie. So, yeah.
+[Speaker 2]: Yeah. The other thing I wanna double check with you, this used to be true pre-AI, I'm not sure if it's so true anymore.
+[Speaker 2]: Power is a lot of mostly due to re-hiring and recruiting.
+[Speaker 2]: So the, the idea is that you are the first non-technical hire at a technical company.
+[Speaker 2]: And then you hire everyone underneath you, therefore you become COO, right?
+[Speaker 2]: Or Chief of Staff, right? So that's a very common pattern for first non-technical hire, which is like, yeah, you have, uh, you are
+[Speaker 2]: the Chief Business Officer, COO, or President
+[Speaker 2]: to the technical people that are all the founders and the engineers and researchers.
+[Speaker 2]: And good job, you know, you, you turn them into a real business because obviously a, a real company needs all these things.
+[Speaker 2]: But that's like, that's an example. I've seen this for head of products and I've seen this for head of sales as well.
+[Speaker 2]: So I think that a lot of times, basically if you land and the, the founders don't know about this power dynamic
+[Speaker 2]: and you basically hire everyone importance, so you, you land, you, you basically hire everyone in the company that all reports to you because you hire them.
+[Speaker 2]: Then, then you're unfireable. You're like, you're basically a pseudo founder, late, late co-founder of a company.
+[Speaker 2]: Because you built out the company. So that is like, again, this is not cynical. This is like, you did the job, like that, that's, that's like, good.
+[Speaker 2]: But like, a lot of people don't understand that you can do this at a startup.
+[Speaker 1]: Yeah, yeah, exactly, exactly. I think if this person, as long as they're in it for the right reasons,
+[Speaker 1]: that is just in a like way means to end. Hopefully it's a good end. Yeah.
+[Speaker 2]: I think one, one thing I'm not sure about is whether or not hiring a lot of people is still considered to be a status symbol.
+[Speaker 2]: As far as I can tell, yes.
+[Speaker 1]: I think it is. I think it's just ingrained in humans. People, like no matter how AI is, is advanced, people are still very, there's a lot of tribalism.
+[Speaker 2]: I think, and then now this is a little bit for founder advice.
+[Speaker 2]: When you have somebody like that in your company and they start hiring a shit ton of people,
+[Speaker 2]: you need to watch them, right? Like if they are not aligned to you, they will create a company and kick you out. They will kick you out.
+[Speaker 1]: Yeah, yeah, yeah.
+[Speaker 2]: They have the power to kick you out.
+[Speaker 1]: I think it goes back to alignment. Yeah, like alignment is not just an AI problem. I mean,
+[Speaker 1]: AI is very, very much so just like humans, right? So it's just, yeah, intelligence.
+[Speaker 2]: Yeah.
+[Speaker 1]: Yeah, yeah.
+[Speaker 2]: So a, any other, uh, okay, so I mean, I, I think that was mostly what I had to say about the power hierarchy stuff. I, I don't know if you have other mental frameworks that are in this neighborhood.
+[Speaker 1]: I think ultimately the, it's best for the company and for, if you're trying to hire other people is, is to get missionaries.
+[Speaker 1]: As many missionaries that believe in the vision.
+[Speaker 1]: Um, because once you're successful, you'll end up attracting a lot of mercenaries.
+[Speaker 1]: And so you, you wanna make sure that the company is set up for success in beginning with enough missionaries to kind of like hedge against the mercenaries.
+[Speaker 1]: And put power in the missionaries' hands. Yeah.
+[Speaker 1]: Because one interesting thing that will happen is if you end up
+[Speaker 1]: like all the mercenaries that get attracted into it, they will, they will act like they're
+[Speaker 1]: missionary and they will have very good backgrounds and resume to back the justification for them to be a part of this company.
+[Speaker 1]: But I think talent is very hard to scale. So a lot of the people who end up joining later on,
+[Speaker 1]: they may have good backgrounds, but they may not actually understand the context of the business.
+[Speaker 1]: And so there will be certain type of insecurities in some of the people.
+[Speaker 1]: And once you have insecurity as a person, one thing you gravitate towards is trying to expand your
+[Speaker 1]: force and like who works under you and all of that stuff. So I think just, just watching out for, for, for, for, for that.
+[Speaker 1]: Because on one hand, you want like professional managers with very good background. On the other hand,
+[Speaker 1]: it's, it could cause a lot of cultural clash and problems if you don't balance the powers of like missionary versus mercenary correctly. Yeah.
+[Speaker 2]: I would say that I feel like I still, uh, to, in order to have missionaries as employees, you need a missionary founder.
+[Speaker 2]: I don't meet a lot of missionary founders.
+[Speaker 1]: Yeah, it's very unfortunate. I think it's, especially when something gets really overhyped, right?
+[Speaker 2]: So like, it's, it's like very hard or stressful when there's no merc- missionary founder.
+[Speaker 2]: Like how can you have missionary employee, uh, which also happens by the way, and then the employees get very burnt out.
+[Speaker 2]: Um, what are your favorite responses to your tweet? Right? Cause like, you know, uh, I'm sure you read a lot. I didn't read everything.
+[Speaker 2]: But like, I'm just kinda curious if there's anything you wanna highlight or any additions to people that, that you may not have considered.
+[Speaker 1]: Well, it's funny, the, the tweets that I'm actually proud of, no one reads them, no one engages. And it's like, how is that everyone else like engaged with?
+[Speaker 2]: Yeah, because you're, you're like spilling tea, right? Like people want to spill tea.
+[Speaker 2]: But okay, I, I can, I don't mind going through some of your greatest hits, cause I think you had some like really good ideas here.
+[Speaker 2]: If you wanna do like twelve shots in life or you know, anything like that, I'll put it to you.
+[Speaker 1]: I guess like twelve shots in life is also a very useful mental model if you want to,
+[Speaker 1]: if you're also like looking for your next thing. Because for me, uh, yeah, I really like this specific graphic.
+[Speaker 1]: You have everything you need already. I think this is basically the biggest lesson learned from this
+[Speaker 1]: the specific graphic is like someone traded from one paperclip to a house. This is like a twenty plus
+[Speaker 1]: twenty, twenty year old story. I think it's, it's like this, uh, Canadian ball, right? This.
+[Speaker 1]: But I think this is very much so representing like humans
+[Speaker 1]: in their life journey as well. Like ultimately you'll, you'll achieve very big things, but, but you have, you are enough.
+[Speaker 1]: Like you have everything you need right now, like to get to the next stage and the next stage and the next stage.
+[Speaker 1]: And the other thing about this post is that I never treat things as like, oh, I'm gonna find a job.
+[Speaker 1]: But rather I always try to make asymmetric bets. Like I'm, I make sure that every single leap of faith I take
+[Speaker 1]: is doing a bet that's worth a shot. Like because
+[Speaker 1]: like I would never work at, at any company for the sake of working because it's just, it's just a waste of life.
+[Speaker 1]: I mean, like if you could take big bets early and you don't need all twelve of them to be right, you just need one to be big.
+[Speaker 1]: Then I think you can really do something great. And on the converse, like basically
+[Speaker 1]: the trick of doing this is that you have to make sure every bet you're happy with, with the journey, not the result.
+[Speaker 1]: If you're super happy with the journey itself, then regardless, then of the, of the result, you're going to, uh, have a, like maximize your chance of winning.
+[Speaker 1]: Because at the end of the day, it's all about luck, but constructing that environment for luck is very important. Hence you wanna do things that
+[Speaker 1]: you really enjoy. Because if you do more of that, then you're more lucky, I think by statistics.
+[Speaker 1]: Yeah, I think, I think it's okay to have a lot of like downtime as well, like, uh, to take breaks in between bets.
+[Speaker 1]: Cause my last bet, right? Like I took for two years and I was
+[Speaker 1]: super burnt out after two years. I had to take a six months leave.
+[Speaker 1]: But that's what propelled me to discovering what I'm doing now. And I'm like super confident that it will be like,
+[Speaker 1]: or like, I think there's a high chance of, uh, likelihood that this one will be successful too. Yeah, just now rambling ideas.
+[Speaker 2]: It's good. So, so for people, uh, who want to learn more, you wrote about like good shots versus bad shots. I, I generally tend to agree. I think it's just
+[Speaker 2]: people have to educate themselves what asymmetric upside looks like, what being forced or desperate looks like. People don't
+[Speaker 2]: necessarily know until you've seen a lot of situations. I've, I've personally, uh, done a, a related article called How to Create Luck,
+[Speaker 2]: where, uh, I sort of develop people's idea of what it means to be lucky. When you see someone's was lucky or not lucky,
+[Speaker 2]: um, you can sort of develop
+[Speaker 2]: that mental model into having more agency
+[Speaker 2]: and having more individual specificity about your luck versus general luck.
+[Speaker 2]: And I think the, the part there is like, that you mentioned about Tian Di Ren,
+[Speaker 2]: where it's like you gotta be in the right place, right location.
+[Speaker 2]: That is the element of strategy that most conceptions of luck are not thinking about.
+[Speaker 2]: And I, I always emphasize strategy in my writing.
+[Speaker 2]: And if people want to know, they can look at my book, uh, about that if, if they want.
+[Speaker 2]: But like, a lot of people, you know, especially engineers and researchers, have never really been considered about this.
+[Speaker 1]: Yeah, for sure. I think there's, there's definitely patterns to luck. Uh, there's definitely like, what I call a GTO strategy to finding the best.
+[Speaker 2]: Game theory optimal, yeah.
+[Speaker 1]: Yeah.
+[Speaker 2]: I think, I think that, uh, sometimes when you use these kinds of terminology, it can be a few, feel a little bit alienating.
+[Speaker 2]: Because obviously it is not a perfect information game. I mean, well, poker is not a perfect information, information game.
+[Speaker 2]: But like, it's like unbounded uncertainty, right? Like poker has bounded certainty, uh, uncertainty and
+[Speaker 2]: real life is unbounded uncertainty. And you literally don't even know the range or like you're being fed like active misinformation.
+[Speaker 2]: So like, yeah, it's, it's a bit hard to tell. Like it's hard to good heart poker. I guess you can like fake a bluff or whatever, but.
+[Speaker 1]: You definitely can. I think there's experiment where you use AI and like basically you construct the best GTO strategy and you win.
+[Speaker 1]: Like not every single time, but definitely over a time horizon. I think it's the same, like you, you don't have to win every bet, every shot,
+[Speaker 1]: but you're creating the best chance of success over a ti- time horizon.
+[Speaker 1]: And even if don't end up being successful, successful at the end, as long as you again, enjoy the journey, that's like the, really the only thing to me that matters.
+[Speaker 2]: I, the way, my version of it is that you have a single player game where even if you were a single player and you
+[Speaker 2]: it only benefited you, like you, you still, you still, uh, win, but then there's, you know, the, the option for multiplayer games, uh, as well.
+[Speaker 1]: Yeah.
+[Speaker 2]: Okay, so there's a lot of that. Uh, I guess like it's a, it's a good time to sort of wrap up and learn more about you.
+[Speaker 2]: What is this bet you're making? And you know, how can people find you? Where should, where should people learn more about you?
+[Speaker 1]: Yeah, so feel free to like check out my Twitter, Good Heart Proof. You're also welcome to DM me if you have any like career choice questions.
+[Speaker 1]: Cause I, I think I've kind of like, uh, went through a lot of this myself and also helped my friends as well.
+[Speaker 1]: But these days I am working on, I can talk about the broad sort of like
+[Speaker 1]: mental model for the, for the problem space, but I think, and like where we're at there, but basically I think there's three curves of AI.
+[Speaker 1]: One is the God curve, two is the prod curve, like production curve, and three is like the plot curve, like winning an entire vertical, not just.
+[Speaker 2]: The third, the third one is what? The plot curve?
+[Speaker 1]: I haven't thought about a good name for plot, like plotting, like.
+[Speaker 2]: Plot, plot, plot. I see, I see, I see.
+[Speaker 1]: Yes, yes.
+[Speaker 2]: I see God prod, a plot. Got it, got it, got it.
+[Speaker 1]: Yes, yes, exactly. So.
+[Speaker 2]: Uh, it's kinda nice, but it only makes sense when you write it down.
+[Speaker 1]: Yeah, yeah, yeah, exactly. I wanna write it down a bit more.
+[Speaker 2]: There, there's a, there's a, you know, voice recognition startup called Plod, like P A L U A U D, but, uh, I was.
+[Speaker 1]: That one. Yeah, yeah. I think I know the founders there.
+[Speaker 2]: Yeah, I, so I call it Agent Labs, right? I call it, if you wanna be domain specific and you're not, you're basically building harnesses for
+[Speaker 2]: models, but you're not training the models.
+[Speaker 2]: But you know, Harvey do, does well in law, Open Evidence does well in medicine, you know, like these kinds of like very classic, like Sierra does well in support.
+[Speaker 2]: Like these, these are all like very classic examples, though, obviously cognition recording.
+[Speaker 2]: Yeah, you, you can do that. It's not plotting. Like these guys are also like Decacorn, like rocket ship companies. They're just not
+[Speaker 2]: labs. Like labs is very different.
+[Speaker 1]: I think the, in terms of PMF, like long hor- like if you put it in a long horizon axis where
+[Speaker 1]: PMF will happen probably the most in the plot curve. Because, so what do they even mean, right?
+[Speaker 1]: So God curve is like, AI is really good at hitting jackpots where you try a thousand times, you only have to win once and you can make headlines and you're creating God.
+[Speaker 1]: Prod is like, AI is doing Jenga, right? Like wood bricks, like if, if you, if you have compounding errors and you degrade,
+[Speaker 1]: then you constantly have to come back as a human to stare the agents. Um, but AI is not very good at that right now.
+[Speaker 1]: Like there's so many false positives, false negatives, intent drift, state drifts, that's caused by like using a lot of AI.
+[Speaker 1]: Like a lot, having a lot of AI and over long horizon period of time. So I think prod curve is
+[Speaker 1]: the gap between God curve and prod curve is why it feels like there's AGI, but yet there's no AGI.
+[Speaker 1]: And then the long-term value comes from if you're able to like, yeah, take over entire industry.
+[Speaker 1]: Because I think in the long horizon, the, uh, commod- like models will be commoditized, right? It will just be part of infrastructure.
+[Speaker 1]: And so like in order to actually make a lot of money, like be very positive revenue, I think the third curve
+[Speaker 1]: matters. But I think there is a bottleneck that's stopping, uh, the third curve to, to, to, to happen.
+[Speaker 1]: And that's because the second curve still hasn't happened yet, or there's still a big gap. So going back what we're doing, you're basically doing the.
+[Speaker 1]: Yeah, and I think some of the inspiration is from Jeff and Type Safe.
+[Speaker 2]: Yeah, so we did the, the first Type Safe podcast and like, yeah, literally prod not God. So now you've added the third one, which is.
+[Speaker 1]: Yes, yes, yes. So I think there will be a lot of these.
+[Speaker 1]: I see Jeff and frontier models and also world models generally as like hor- horizontal models.
+[Speaker 1]: They like introduce new intelligence and new output modalities.
+[Speaker 1]: But if you can apply it to a certain vertical and capture that entire vertical with multi-intelligence embedded, that, I think that will be the biggest
+[Speaker 1]: long-term like profitability. But yeah, I, I'm also, I'm working on the, the prod curve.
+[Speaker 1]: Like basically we're doing a lot of formal verification to, to
+[Speaker 1]: verify software correctness and use that as like also a very good reward signal for improving AI performance is basically where I'm at. Yeah.
+[Speaker 2]: Awesome. Well, I think you have a lot of expertise in Silicon Valley that will at least help you make asymmetric upside bets. So.
+[Speaker 1]: I think there's really trends and patterns you can tell after, after being big data trained. Yeah.
+[Speaker 2]: Yeah, and clearly, you know, your finance train, like I, I also try to introduce my audience to like
+[Speaker 2]: the mental models they can take from finance because yeah, I mean, they, you know, they, they should care about the finances.
+[Speaker 1]: But it's, it's two curves intersecting, right? It's both tech and finance.
+[Speaker 1]: Because you need tech as leverage, but also capital to fund it also as leverage and to sustain the tech.
+[Speaker 2]: Cool. Uh, thank you so much for taking the time. Uh, thanks for sharing. I hope you spill more tea.
+[Speaker 2]: It's just, you know, I have a lot of things I cannot say sometimes because I personally know
+[Speaker 2]: the company or if I say it, then people will know exactly where I got it from.
+[Speaker 1]: I never name names.
+[Speaker 2]: Yeah.
+[Speaker 1]: And you know, like I think it's not, not to accuse of any, why I think it's just only, it's just a reward, a type of reward hacking. So.
+[Speaker 2]: Yeah, yeah, no, but I want to direct people, humans, money, all this, towards things that are real and that will last.
+[Speaker 2]: And so if we can minimize the, the reward hacking a little bit, hopefully they will look for real rewards.
+[Speaker 2]: And they do exist. They, they, they are real companies that are rocket ships
+[Speaker 2]: that look like reward hacks, but they're not. They're just very, very good. So, um, there's that, yeah.
+[Speaker 2]: I, I'll, although I'll throw in one more, which is also like a not, not super reward hack, which is like kind of the double fundraise.
+[Speaker 2]: This is, uh, very, very common, but where you, the, a round will be done, uh, will be done, but then there would be a second tranche for friends and family that will be like sort of
+[Speaker 2]: fifty percent cheaper. And then you announce the round separately so that it looks like the company is doubling valuation in six months.
+[Speaker 2]: Again, pretty common, but at the same time, those are real valuations. And I think that
+[Speaker 2]: it's just about access and people are basically just maximizing their access.
+[Speaker 2]: And in the grand scheme of things, doesn't really matter as much as the stuff that you mentioned, uh, which is like actual fraud, like
+[Speaker 2]: pretty much like I would consider the, the like, consider two week revenue into like fifty-two week revenue, that is fraud.
+[Speaker 2]: But I, you know, different people disagree.
+[Speaker 1]: Yeah, I think, you know, it's all accounting and storytelling.
+[Speaker 1]: But yeah, I think it's, it's, it's good that people can understand the nuance of these numbers and don't get, yeah, conflated.
+[Speaker 2]: Yeah, yeah.
+[Speaker 1]: Yeah.
+[Speaker 2]: Okay, Jesse, thank you so much.
+[Speaker 1]: Thank you, Swex.
