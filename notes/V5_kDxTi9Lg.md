@@ -1,121 +1,82 @@
 ---
-area: "society-thinking"
-category: culture
-companies_orgs: []
+author: 徒步的騎手•劉宗坤
 date: '2025-10-08'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-people:
-- Epictetus
-products_models: []
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=V5_kDxTi9Lg
 speaker: 徒步的騎手•劉宗坤
-status: evergreen
-summary: 本期内容探讨了个人责任的核心议题。从一位听众在“垃圾时间”里自我拯救的真实故事出发，深入剖析了为何在中国社会，个人责任感常常被“假大空”的集体概念所绑架和稀释。文章指出了导致这种现象的三大原因：泛滥的“巨婴”文化、国家主导的人生安排以及缺乏边界的传统人情社会。最后，文章提出了一个清晰的行动框架：区分可控与不可控，从外部归因转向内部审视，并勇敢地拥抱失败，以此重新夺回人生的主导权。
 tags:
-- control
-- cultural-critique
-- failure
-- personal-responsibility
-title: 谁是你人生的第一责任人？剖析中国社会中被扭曲的责任感
+  - personal-responsibility
+  - self-awareness
+  - stoicism
+  - life-attitude
+title: 从听众留言看个人责任感与自我救赎：如何把自己活成希望
+summary: 文章基于频道听众留言，探讨在逆境中保持清醒自我认知的重要性。作者引用《老人与海》及多位听众故事，强调个体应摆脱受害者心态，承担对自己人生的第一责任，通过主动掌控可改变之事，将生存视为奇迹并转化为希望。
+insight: ''
+draft: true
+series: ''
+category: philosophy-wisdom
+area: society-thinking
+project: []
+people: []
+companies_orgs: []
+products_models: []
+media_books:
+  - 老人与海
+status: evergreen
 ---
-### 在绝望中把自己活成希望
+大家好，一个多月前呢，这个频道有期节目分析了中国这代年轻人是不是还有机会。节目播出以后呢，不少听众留言讲了自己的故事，有出身贫寒的农村女孩子不懈努力，冲破了难以想象的人生逆境，从农村走到城市，从城市走到海外，也有工厂的打工仔，祖母曾经是小企业家，父辈却被剥夺的一无所有，沦落到社会底层。他立志不重复父辈的生活，从零开始奋斗到英国，也有正在默默上进的普通人家的孩子，还有当年坐小船逃离越南的华侨，这些故事呢，一个比一个精彩。昨天我选了十个故事贴到社区，欢迎大家去读一读。每个听众讲的呢，都比我说的好。有听众读了这些故事以后，评论说，这些留言真的是用生活的经历描绘的，有血有泪，感动人心，却也鼓励大家，带给人们希望。生命是一首歌，唱着唱着就过去了。希望是上天给予的礼物，带着希望前行，柳暗花明又一村。感谢这位听众令人鼓舞的留言。
 
-一年前，这个频道分享了一些年轻人的故事，他们从乡村走向大城市，在事业和生活中挣扎、奋斗。这些故事充满了汗水和力量，给了很多人希望。希望是上帝免费的礼物，它支撑着我们前行。
+在那些故事当中呢，有位听众特别谦逊，说自己是个没出息的失败者，在路上放弃了，说自己活成了一潭死水。我想对这位听众说呢，一个人是不是失败，是不是有出息，不是用努力的结果来衡量的。一个有清醒自我认知的人，不可能是个失败者，不可能没出息。我在节目中讲的那些没出息的人，是指那些虚荣、自大、自欺欺人、一脑袋强国鸦片的人。从你的故事当中呢，我看不到那种人的影子。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">One year ago, this channel shared stories of young people who moved from the countryside to big cities, struggling and striving in their careers and lives. These stories, filled with sweat and strength, gave many people hope. Hope is a free gift from God that keeps us going.</p>
-</details>
+这位听众的故事呢，让我想到海明威的《老人与海》。一位孤苦伶仃的老渔民开着一只小船去海上捕鱼，好不容易捕到一条大鱼，用小船拖着往回走，被一群鲨鱼盯上，把他捕到的那条鱼吃的只剩下了一副骨头架子。他回到码头的时候，唯一的收获就是精疲力尽，还有那副鱼骨架。我从年轻的时候开始读这本书，现在偶尔还拿出来翻一翻，读几页。这不是个成功的故事，但这更不是个失败的故事。这个故事给人的激励和安慰，一点都不比那些励志的成功故事少。他让我们看到的呢，是一个人在面对不可抗拒的命运的时候，所展现出来的全部的尊严。
 
-今天，我想分享一位听众的故事，它同样令人动容。这位朋友讲述了自己如何在一段看似毫无希望的“垃圾时间”里，通过不懈的努力和坚持，最终改变了自己的命运。他来自江西的一个小镇，后来到武汉上学和工作，最终通过五年坚持不懈地学习英语，实现了人生的突破。
+每个人的境遇是不一样的，付出同样的努力，有的人得到了预想的结果，有的人得不到预想的结果，有的人在这件事上得到了，但是在另一件事上得不到。人生没有办法排除这种机缘耦合，这不是没有出息，这更不意味着失败。诚实勇敢的审视自己，剖析自己，是一种十分宝贵的品质。你对自己的处境不满意，觉着心灵受到了煎熬，正是因为这种清醒的自我认知。你知道自己的困境，坦诚面对自己的弱点，没有把一切都推给外部环境，而是从自己身上找原因。这种自我反思需要很大的勇气。有这种勇气的人，很可能只是暂时被困住，但他们跟那些怨天尤人，在幻觉中自我麻痹的人，有着云泥之别。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Today, I want to share a similarly moving story from a listener. This friend described how, during a period of seemingly hopeless "garbage time," he ultimately changed his destiny through relentless effort and persistence. He came from a small town in Jiangxi, later studied and worked in Wuhan, and eventually achieved a breakthrough in his life by persistently studying English for five years.</p>
-</details>
+留言区是这个频道的宝藏，读听众留言，经常收获意想不到的智慧，还有感动。我本来打算上个月在科罗拉多宿营的时候，专门拿出几天回应听众的留言，在营地的篝火边跟听众话话家常。但是一到营地呢，就喉咙发炎，讲话困难，头脑也不清楚，持续了一周，只好回家以后呢，一点一点补课。这个频道开播九个月，我越来越觉得，留言不只是听众对节目的反馈，而且是对节目的再创作，是节目内容的延伸。
 
-这个故事让我们看到，在一个充满不确定性的时代，一个普通人如何凭借坚定的个人意志和对生活的责任感，活成了自己的光。这引出了我们今天真正想探讨的核心问题：谁才是我们人生的第一责任人？
+## 把自己活成希望
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This story shows us how, in an era full of uncertainty, an ordinary person can become their own source of light through strong personal will and a sense of responsibility for their life. This leads to the core question we want to explore today: Who is the primary person responsible for our lives?</p>
-</details>
+这代人还有机会吗？那期节目播出以后呢，留言区大丰收，除了精彩的故事，还有很多听众做出了富有启发性的评论。一位听众说呢，谢谢YouTube，工作忙碌整天后所带来的疲惫，在节目聆听到后段时，突然心情好了起来，把自己活成希望。是啊，既然自己活下来就是奇迹了，那为何不将奇迹转化为希望呢？天佑仍愿意爱这个不完美世界的人们。这段话不长，但蕴含的层次感和精神力量，却值得长久品味。
 
-### 责任感的错位：中国社会的三重枷锁
+工作忙碌一天后，身心疲惫，这是我们很多人都熟悉的场景和感受。上一天班，不只是身体劳累，更是一种精神消耗。我们都是为生活奔波的小人物，在日复一日的忙碌中，在不得不做出的委屈退让中，我们的理想、热情和希望都被慢慢消磨，我们曾经有过的棱角都被慢慢的磨平了。但这并不是这位听众感受的全部。他说呢，节目聆听到后半段，突然心情好了起来。读到这句话呢，我的心情也突然好了起来。有时候呢，一句不经意的话，一个似曾相识的观念，一个让人耳目一新的看问题的角度，就可以像一道光一样，瞬间穿透我们疲惫不堪的精神世界，给我们带来慰藉，给我们带来力量。
 
-在很多时候，我们感觉生活停滞不前，仿佛被无形的力量拖拽。我们感到疲惫，信念、热情和希望都在慢慢被消磨。我们常常将原因归咎于外部环境：原生家庭的影响、社会竞争的激烈、体制的束缚等等。
+在那期节目当中呢，我说在看不到希望的时候，把自己活成希望。这句话在很大程度上，也是从听众的留言中受到启发。每个时代都有至暗时刻，每个人的人生也都有至暗时刻。一个已经走出至暗时刻的人呢，能做的就是帮助还困在黑暗中的人看到光，看到希望，鼓励人们从现在做起，为走出黑暗洞穴准备好自己。很多人都在寻找希望，我们希望环境变好，希望工作变好，希望遇到贵人，希望社会有所改善。希望好像是一个外在于我们的，被动等着我们去寻找的东西。如果找不到呢，我们就觉得失望，就会感到无力。这位听众强调，把自己活成希望，把视角从外部拉回到自己。他告诉我们，在不确定的未来中，我们可以选择让自己成为那个最确定的、最积极的变量。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Often, we feel that our lives are stagnant, as if being held back by an invisible force. We feel exhausted as our beliefs, passions, and hopes are slowly eroded. We frequently attribute the cause to external factors: the influence of our family of origin, intense social competition, systemic constraints, and so on.</p>
-</details>
+留言中有句话，活下来就是奇迹，为何不将奇迹转为希望呢？这是整段留言中最让我感到震撼的一句。他重新设定了我们看待生命的一条基准线。我们习惯于把活着看成理所当然的一种默认状态。我们每天计较得到了什么，失去了什么，得到了多少，失去了多少，结果就是患得患失，不断为得失苦恼，不断为得失纠结。这句话提醒我们，活下来本身并不是个理所当然的默认状态，而是一个奇迹。一旦我们把生命当成奇迹，整个心态就会改变。我们会珍惜每一天的生命，不糟蹋这个奇迹，不让它白白的贬值。用这位听众的话说呢，就是将奇迹转为希望。
 
-这背后其实是一个深刻的问题：个人责任感的错位。在中国社会，有三个主要原因导致了这种现象。
+在留言的最后，这位听众说，天佑仍愿意爱这个不完美世界的人们。这是一种成熟而慈悲的现实主义。这个世界注定是不完美的，接受这一点是心智成年的开始。比接受这个不完美的世界更宝贵的是，仍愿意爱这个不完美的世界。这是一种选择，做出这种选择不是出于天真，而是在看透了世界的荒诞，看透了人性的晦暗，在经历了生活的酸甜苦辣之后，依然选择爱这个世界。这是一种成熟的、慈悲的现实主义人生观。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Behind this lies a profound issue: the misplacement of personal responsibility. In Chinese society, three main reasons contribute to this phenomenon.</p>
-</details>
+## 自己是人生的第一责任人
 
-第一，是“巨婴”文化的泛滥。从历史和文化上看，中国社会缺乏个体独立精神的传统。从小的教育到大的社会环境，都在强调一种被动和依附的关系。人们习惯于将自己人生的不如意归咎于父母、家庭乃至国家，却很少反思自己应该承担的责任。这种控制与被控制的关系，从家庭延伸到社会，使得真正的个人责任感难以生根。
+有位听众留言说，很多国人没有自己才是自己人生的第一责任人这种意识。每个人说到底，只能自己肩负起自己的命运和人生。想依靠别人，省去生活的麻烦和辛苦，最终都不会得到好结果。没有人会为另一个人兜底一辈子，即使是父母都不一定能做到。这是段切中要害的评论。他点明了中国传统和中国教育的一个重大缺失，就是个体责任的缺失。中国是个人身依附型的社会，每个人都要替别人做主，但是就是不知道要替自己做主，不知道一个人首要的责任是对自己的责任。一个不能承担起对自己责任的人，不可能承担起对家人、对朋友、对社会、对国家的责任。中国很多人挂在嘴上的所谓对国家、对家人、对社会的责任感，无非是用责任感这三个字包装起来的控制欲。他说要对你负责，去掉那层高大上的责任感包装，无非是要控制你，要替你说了算。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">First is the prevalence of a "giant infant" culture. Historically and culturally, Chinese society lacks a tradition of individual independence. From early education to the broader social environment, there is an emphasis on passive and dependent relationships. People are accustomed to blaming their life's misfortunes on their parents, family, or even the country, rarely reflecting on their own responsibilities. This relationship of control and being controlled extends from the family to society, making it difficult for true personal responsibility to take root.</p>
-</details>
+在一个正常世界，在一个正常人群当中，就像这位听众说的那样，每个成年人都是自己人生的第一责任人。如果你已经成年，如果有人说要对你负责，这种人不是骗子就是控制狂。要承担起对自己人生的责任，就要远离这种控制狂。如果因为某种原因无法远离，或者因为某种原因无法下决心远离，就要在你跟这种控制狂之间建立一道人际防火墙。
 
-第二，是国家主导的人生安排。从出生到求学再到工作，许多人的人生轨迹都被置于一个预设的框架内。人们习惯于被安排、被分配，从而丧失了为自己做主的能力和意愿。即便如今市场化程度已经很高，但“考公”、“进体制”依然是很多人的首选，这背后是对稳定和被安排的渴望，也是对承担个人选择风险的逃避。他们宁愿让渡自己的人生主导权，来换取一个看似“伟大”的集体理由。
+个体责任感缺失的人，经常怨天尤人。我的问题都是别人造成的，都是家庭造成的，都是社会造成的，都是坏人造成的。这些年呢，中文世界流传一种原生家庭论。我父母没本事，让我输在了起跑线上。我从小在那种环境下长大，性格就是这样改不了。原生家庭对儿童的成长影响肯定是很大的，这毋庸置疑。但是一个人不是一辈子都处在儿童期，他会长大成年。长大成年意味着他从父母那里接过了人生的方向盘，他要对自己的人生负起责任。如果他意识到原生家庭有问题，他的责任就是主动摆脱原生家庭的负面影响。很多缺少个体责任感的人呢，明明自己手里握着人生的方向盘，却两眼一直盯着后视镜，不断抱怨出发的地方有多差。有个体责任感的人，知道人生的方向盘是在自己手里，他会选择向前看，他会选择把稳方向盘，把车开到自己想去的地方。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Second is the state-dominated life planning. From birth to education and employment, many people's life trajectories are placed within a preset framework. People become accustomed to being arranged and assigned, thereby losing the ability and willingness to make their own decisions. Even with a high degree of marketization today, pursuing civil service exams or entering the state system remains a top choice for many. This reflects a desire for stability and being taken care of, as well as an evasion of the risks associated with personal choice. They would rather cede control of their lives in exchange for a seemingly "grand" collective reason.</p>
-</details>
+在那些节目的留言区呢，讲出自己故事的听众，没有一个不是输在起跑线上的。很多人原生家庭都不尽如人意，但他们选择做自己人生的第一责任人，没有停留在原生家庭的阴影当中，没有自己可怜自己。他们输在了起跑线上，但是最终却赢在了人生的赛道上。
 
-第三，是“假大空”的责任话语。我们的社会充斥着各种宏大的责任叙事，要求你对家庭、对社会、对国家负责。然而，这些责任往往是模糊不清、没有边界的。在这种话语体系下，“为自己负责”反而成了最不被重视的一环。当一个人无法定义自己责任的边界时，他实际上就无法为任何事真正负责。
+这些年呢，也经常听到有人说，要是社会公平一点，我也不至于混成这样。在这种体制下，年轻人根本就没有希望。现在竞争太激烈了，我再努力也没用。当然，时代的大环境是相当重要的一种外在条件，但它对每个人都是一样的。把个人的不如意都推给社会，推给大环境，等于放弃了在现有框架内寻找最优解的个人责任。这就好比打牌，你抽到了什么牌，不是自己说了算的。如果拿到一手烂牌，不是思考怎么把这手烂牌打的尽量好一点，而是不停的抱怨，只会把烂牌打的更烂。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Third is the rhetoric of "fake, big, and empty" responsibility. Our society is filled with grand narratives of responsibility, demanding that you be accountable to your family, society, and the country. However, these responsibilities are often vague and boundless. Under this discourse, "being responsible for oneself" becomes the least valued aspect. When a person cannot define the boundaries of their own responsibility, they cannot truly be responsible for anything.</p>
-</details>
+有位听众回顾自己的经历，就讲了打牌的道理。他说呢，感恩自己多年的坚持不懈，把一手不算好的牌，尽最大努力打到了一个还算好的起点。他出生在江西小乡镇，技校毕业，毕业后在商场做营业员。他选择南下广州，他选择参加成人高考，从小厂的业务员做起，经过港企、外企、民企，二十年以后做到了上市公司总助理。二零一四年，他先生不幸去世了。他从零开始学英语，五年后带儿子去了澳洲。这个频道的听众有多少人比他的起跑线更低呢？人生的关键不是起跑线有多低，而是别停留在起跑线上。让他没有停留在起跑线上呢，就是他强烈的个人责任感，是他对自己人生的责任感，不是那种对社会、对国家的假大空责任感。
 
-### 如何成为人生的第一责任人？
+## 个人责任感为何稀缺
 
-那么，我们该如何打破这些枷锁，成为自己人生的第一责任人呢？我认为有几个关键点。
+中国人从官到民，都喜欢讲那种假大空责任感，实实在在的个人责任感却成了稀缺资源。之所以如此呢，至少有三个原因。一个是历史文化原因。中国传统社会是个层层人身依附的网络，个人依附于家族，依附于乡土，依附于皇权。这种人身依附的文化基因，让人们习惯于把自己当成宏大叙事中的一分子，而不是一个独立自主的、为自己负责的个体。他们小时候有爹妈、爷爷奶奶这种血缘家长管着，长大了有政治大家长管着，管束加控制无处不在，伴随他们的一生。在这种社会和文化当中呢，人们习以为常的就是从小被灌输的对国家负责、对社会负责、对家庭负责、对孩子负责，还要对家长负责。但是人之为人最重要的责任，就是那位听众说的第一责任，就是对自己的责任，却被忘得一干二净。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">So, how can we break these shackles and become the primary person responsible for our own lives? I believe there are several key points.</p>
-</details>
+第二个原因呢，就是那种全能政府造成的惯性。上两代中国人，就是现在年轻人的爹妈、爷爷奶奶，经历了国家几乎包办一切的时代。一个人从出生到死亡，从教育、工作到住房、医疗，整个人生轨迹是被安排的、被分配的。这种被安排、被分配的惯性，让人们丧失了为自己人生做长远规划的意识。用那位听众的话说，就是丧失了做自己人生第一责任人的意识。虽然如今的全能政府不再全能，但它形成的惯性还在。无数年轻人仍然希望进入体制，把自己交托给政府，放弃对自己人生的责任。看一看浩浩荡荡的考公队伍，就知道放弃对自己人生的责任，在当今中国有多大的吸引力。
 
-首先，要清晰地分辨什么是你能控制的，什么是你无法控制的。这是一种古老的智慧，古希腊的**斯多葛派**（Stoicism: 一个强调内心平静和美德的哲学流派）哲学家**爱比克泰德**（Epictetus: 斯多葛派晚期著名哲学家）就曾提出过这个核心思想。我们无法控制世界、无法控制他人如何看待我们，甚至无法控制我们的原生家庭。但我们可以控制自己的思想、选择和行动。一个心智成熟的人，会把时间和精力聚焦于自己能掌控的事情上，比如保持健康、维系人际关系、不断学习提升自己，而不是在无法改变的事情上徒劳消耗。
+第三个原因就是中国的被动式教育。有人说中国教育是天压模式，十分形象。老师教什么，学生学什么；考试考什么，学生背什么。整个过程极度缺乏学生的主动参与，缺乏学生对自我的探索。没有人在乎学生的兴趣是什么，好奇心在哪里，想成为一个什么样的人。每个学生都像流水线上的产品，按照既定程序被组装起来，被动的从一个环节推到下一个环节。他们从来没有被当做一个需要自我驱动、自我设计、需要对自己人生负责的创造者。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">First, you must clearly distinguish between what you can control and what you cannot. This is ancient wisdom, a core idea proposed by the Greek **Stoic** (Stoicism: a school of philosophy emphasizing inner peace and virtue) philosopher **Epictetus**. We cannot control the world, how others perceive us, or even our family of origin. But we can control our own thoughts, choices, and actions. A mentally mature person focuses their time and energy on what they can control—such as maintaining health, nurturing relationships, and continuously learning—rather than wasting it on things they cannot change.</p>
-</details>
+## 如何重建第一责任人的意识
 
-其次，要将思维模式从“向外归因”转为“向内审视”。当遇到挫折时，不要下意识地抱怨环境或他人，而是反思自己：我能做什么？我的下一步行动是什么？这种思维的转变，会让你从一个被动的受害者，变成一个主动的行动者。你会开始思考自己真正拥有什么，可以利用什么资源，而不是纠结于自己没有什么。
+意识到个人责任感的缺失，只是第一步。下一个问题就是如何重建人生第一责任人的意识。我想至少有这么几点可以做。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Second, shift your mindset from external attribution to internal reflection. When faced with setbacks, instead of instinctively complaining about the environment or others, reflect on yourself: What can I do? What is my next step? This change in thinking will transform you from a passive victim into an active agent. You will start to think about what you truly possess and what resources you can leverage, rather than dwelling on what you lack.</p>
-</details>
+首先呢，就是要分清楚哪些是自己能改变的，哪些是不能改变的。这是解决人生问题的认知起点。这种方法已经有两千多年历史，是古罗马斯多亚学派的真传。我在以前的节目当中，曾经不止一次讲到斯多亚学派。在这个月或者下个月，我打算专门讲一期斯多亚学派的埃比克泰德。埃比克泰德人生哲学的出发点呢，就是先分清楚什么是自己能控制的，什么是自己不能控制的。如果在这一点上犯糊涂，整个人生就会到处碰壁。世界上发生的大部分事情，在我们的控制范围之外。我们无法控制国际局势，无法控制国家政策，无法控制经济大环境。我们能控制的是自己如何应对跟我们相关的局势、政策和环境。普通人能做的是通过自身努力去获取知识、获取技能，保持身心健康，维护正常的人际关系。一个为自己负责的人，会把大部分时间和精力投入到那些自己可以掌控的事情上，不会去花时间焦虑那些自己无法控制的事情，更不会整天抱怨。
 
-最后，也是最重要的一点，是不要害怕失败。许多人不敢承担责任，本质上是害怕失败带来的后果。但人生本就是一场不断尝试和修正的旅程。尤其对于年轻人来说，失败是成长最宝贵的财富。每一次失败都是一次学习的机会，它让你更了解现实，也更了解自己。敢于尝试，从错误中学习，并迅速调整方向，这才是通往真正成功的路径。
+其次呢，就是从被动受害者的心态转向主动创造者的心态。一个人把自己当成受害者，就会不断给人讲我有多么不幸，我有多惨，社会有多么不公平，坏人有多么坏这类故事。这种人生受害者心态，这类受害者的故事，只会把人引向人生的死胡同。一个对自己负责的人，会有清醒的自我认知，不允许自己陷入那种受害者心态。他会主动去想我能做什么。遇到人生困境，他不会只是抱怨为什么倒霉的总是我，而是去问我有哪些选择，下一步能做什么，下一步要做什么。一个人这么问的时候，他就已经摆脱了受害者心态，他就已经把自己当成了对自己人生负责的创造者。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Finally, and most importantly, do not be afraid of failure. Many people are afraid to take responsibility because they fear the consequences of failure. But life is a journey of constant trial and error. Especially for young people, failure is the most valuable asset for growth. Every failure is a learning opportunity that helps you better understand reality and yourself. Daring to try, learning from mistakes, and quickly adjusting your course is the true path to success.</p>
-</details>
+还有很重要的一点，就是要敢于试错。很多人不敢为自己负责，是因为害怕失败。他们宁愿随波逐流，走一条拥挤但安全的道路。但是人生的意义就在于不断尝试。有尝试就有成功，有尝试就有失败。尤其是年轻人，不要怕失败，年轻是人生起步阶段最宝贵的财富。即使是失败了，还有的是机会从头开始。年轻的时候呢，千万别浪费了这笔财富。一个为自己负责的人，会勇敢的去尝试，会允许自己犯错，会坦然接受失败，为错误的结果承担责任，从错误中学习，然后调整方向，从头再来。
 
-如果我们每个人都能承担起对自己生命的全部责任，那么微小的改变汇集起来，整个社会的面貌也将焕然一新。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">If each of us can take full responsibility for our own lives, these small changes will accumulate and ultimately transform the face of society.</p>
-</details>
+这是我从很多听众的留言中读出来的道理。再次感谢留言的听众。今天的话说完了，下期再见。
