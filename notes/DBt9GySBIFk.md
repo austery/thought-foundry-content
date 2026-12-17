@@ -1,136 +1,99 @@
 ---
-area: "geopolitics"
-category: geopolitics
-companies_orgs:
-- Nazi Party
+author: 徒步的騎手•劉宗坤
 date: '2025-10-06'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-people:
-- Confucius
-- Albert Einstein
-- John von Neumann
-products_models: []
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=DBt9GySBIFk
 speaker: 徒步的騎手•劉宗坤
-status: evergreen
-summary: 本文深刻剖析了两种截然不同的人才与社会发展模式。一种是以国家力量主导，通过投入巨额资源“筑巢引凤”，旨在短期内达成特定目标，但这本质上是一种扭曲人性的权力操控。另一种则是创造一个自由开放的环境，如同茂密的森林，让个体凭借自身才能自然生长，这才是符合人性的选择。文章通过引述纳粹德国导致的人才流失等历史教训，并指出当下精英阶层的真实选择，论证了后者模式的根本优越性，并强调了古老智慧在今日依然具有现实意义。
 tags:
-- brain
-- control
-- human-nature
-- model
-- talent
-title: 两种人才模式的终极对决：为何“筑巢引凤”不如“茂林养才”？
+  - talent-policy
+  - china-us-relations
+  - brain-drain
+  - political-control
+  - immigration
+title: 树选择鸟与鸟选择树：中美人才政策对比与反思
+summary: 文章引用孔子“鸟择木”比喻，对比中美人才政策。指出中国千人计划等政策属“树选择鸟”，依赖政府管控与金钱激励，缺乏可持续性；美国模式为“鸟选择树”，通过开放环境吸引人才。作者认为中国政策因控制执念导致人才流失，并引用德国历史警示封闭体制的危害。
+insight: ''
+draft: true
+series: ''
+category: politics-society
+area: society-thinking
+project: []
+people:
+  - 孔子
+  - 毛泽东
+  - 爱因斯坦
+  - 薛定谔
+  - 诺伊曼
+  - 曹孟德
+  - 王朔
+companies_orgs:
+  - 美国
+  - 德国
+  - 纳粹
+  - 党国
+products_models:
+  - 千人计划
+  - 小千人计划
+  - 青年千人计划
+  - EB1A
+media_books:
+  - 鸟择木，木岂能择鸟
+  - 海纳百川，有容乃大
+  - 山不厌高，海不厌深，周公吐哺，天下归心
+  - 过把瘾就死了
+status: evergreen
 ---
-### 只要愚蠢未过时，古老智慧便永存
+大家好，今天我们接着上期的话题讲。中国民间有句俗话，说“人挪活，树挪死”。上期节目呢，我引用过孔子一句话：“鸟择木，木岂能择鸟？”都是鸟选择树筑巢栖居，哪有树选择鸟的？有人说呢，孔子这种老古董早就过时了。道理是这样的，只要愚蠢还没过时，古老的智慧就不会过时。孔子是鲁国人，他说这句话的时候呢，是鲁哀公十一年，距离现在是两千五百零九年。到那年为止呢，孔子已经离开鲁国，周游列国十四年。他说：“都是鸟选择树，哪有树选择鸟的呢？”可以说是基于他自己周游列国的经历，有感而发。都是人选择国家，哪有国家选择人的？
 
-今天我们来谈谈最后几句话。中国古人有言，至今依然适用。有句话说得好：只要愚蠢还没有过时，古老的智慧就不会过时。这句话据说是**孔子**（Confucius: 中国古代著名的思想家、教育家，儒家学派创始人）所言，距今已有2509年。
+在孔子以后的两千五百多年中呢，中国人的选择越来越少。不但受到大一统的政治禁锢，受到内陆帝国的地理禁锢，也受到无处不在的心理禁锢。后世的中国文人偶尔也感慨一下，说“良禽择木而栖”，但是实际上呢，他们已经没有孔子时代择木而栖的自由。现代中国人重新获得择木而栖的自由是在被西方打开国门以后，但是好景不长，毛时代重新闭关锁国，有才能的中国人呢，不是被打倒批臭，就是被肉身消灭，幸存下来的呢，不得不夹起尾巴做人。毛一死呢，中国有才能的人又开始获得了择木而栖的自由。无数有志之士纷纷移民到西方各国家定居，尤其是美国，从一九七零年代末的涓涓细流发展到了当今的浩浩荡荡。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Today, we're going to discuss a final thought. The Chinese people have a few sayings that are still relevant. There's a truth in the old saying: as long as foolishness is not yet outdated, ancient wisdom will not be. This saying from Confucius dates back 2,509 years.</p>
-</details>
+我们生活的这个世界呢，很类似于孔子的春秋时代，但是很多中国人仍然是一种内陆帝国心态，党国也是利用这种心态愚弄他们。但是当今资讯发达，如果不是心甘情愿的被愚弄，有正常智力的人呢，不可能完全跟外面的真实世界隔绝。简单的说呢，愚民教育只能愚弄那些心甘情愿被愚弄的人。在以前的节目中，我曾经说过一个现象，就是中国人爱上当受骗。你仔细看一下他们的行为方式呢，其实是嗷嗷待骗。很多人是每天准备好自己，等待被愚弄，等待被洗脑，等待被欺骗。有人说要在中国启蒙，要改变中国人的思维方式。一个人要改变，是因为他觉得有改变的必要，也有改变的动力。你不可能改变一个觉得没有必要改变，也没有动力改变的人。一个觉得有必要改变，也有动力改变的人，会主动去寻找改变的途径。虽然中国的互联网有防火墙，但是只要稍微努力一下，还是能获得有价值的信息。何况呢，翻墙并不是什么难度很高的动作，也不需要花多少钱。鸟选择树，但是井底之蛙不但不会选择，还会嘲笑自由飞翔的鸟。
 
-孔子曾说，一个国家不应该是单方面地去挑选人民，而是应该创造一个环境，让人民能够自由选择。然而，环顾当今中国，许多做法似乎与此背道而驰。尽管时代变了，但人性的本质没有变。我们生活的这个世界，在很多方面与孔子的时代并无二致，许多人依然生活在一种被操控的状态中。虽然信息时代让完全的隔绝变得不可能，但权力依然试图塑造和引导人们的思想。
+## 树选择鸟与鸟选择树：中美人才政策
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Confucius said that a country should not be the one to choose its people; rather, the people should choose the country. This should be based on their own free will. However, for a long time, especially since Mao's era, China's approach has been different. It's not based on natural attraction but on state-led selection. We are living in a world similar to Confucius's time, where many people are still being controlled. The ruling party uses the state to influence them. With modern information flow, you can't be completely isolated from the world, but manipulation persists.</p>
-</details>
+每个国家都需要人才，关键是能不能吸引到人才。用孔子的话说呢，就是得看他那棵树对鸟有没有吸引力。从这个角度看，中国和美国的人才政策会看得比较清楚。鸟会选择适合自己的树，往有吸引力的树上飞。看看全世界的人才都去了哪里，人们就知道哪里的树有吸引力。没有吸引力的国家也需要人才，那么要吸引人才，国家又没有吸引力怎么办呢？中国的做法是给钱给好处，这跟美国是两种不同的人才政策。借用孔子的话说呢，可以说美国的人才政策是让鸟自己选择树，中国的人才政策呢是树选择鸟。
 
-### 两种模式：“筑巢引凤”与“茂林养才”
+我们用前些年中国有代表性的国际人才政策，像千人计划来说明这种区别。从二零零八年到二零一八年，千人计划实行了十来年，后来又出现了小千人计划、青年千人计划，各个省、各个市还照猫画虎，推出了各种名目的地方特色的人才计划。千人计划确实吸引了不少从中国出来留学、工作、海归的科学家和学者，有些是全职回国工作，有些是半职，有些是退休以后发挥余热。表面上看呢，这是一种主动出击、成绩斐然的吸引人才的方式。政府拿出真金白银，提供优厚的科研经费，提供安家费，甚至是超规格的实验室和研究团队，目标明确，就是要用钱、用好处买回那些在海外已经事业有成的高端人才。我们还是用孔子的比喻，这就像一棵没有吸引力的树，主人在上面做好窝，放好米，然后选择他需要的鸟来。用中国人熟悉的话说，这是一种集中力量办大事的政府行为。它能在短期内迅速聚集起一批已经在海外取得成就的人才，在各种科研指标上，比方说论文发表的数量、专利申请的数量上，取得立竿见影的成果。
 
-世界上吸引人才的方式主要有两种，我们可以通过对比中美两国来清晰地看到这一点。
+我们说这是个树选鸟的体制，主要有两个原因。首先呢，选择标准是由树的主人制定的，不管你是有多大能耐的人才，你需要符合特定的头衔，发表过特定级别刊物的论文，在特定知名机构有过工作经历，才有可能得到那棵树上一个被安排好的窝。其次呢，整个选鸟的过程完全是由政府主导、政府控制。你需要先被一个中国的单位看中，然后呢，由这个单位层层上报，经过主管部门复杂的审批，整个过程的每个环节，人才都是一个被挑选、被评估的对象，而不是一个自由选择的主体。中国这片树林很大，有很多树，却是个自上而下的封闭系统。这个系统的核心是一种根深蒂固的管控思维。我要把你纳入我所设计的可控制的体系之内，一切资源、一切机会都必须由我说了算，由我控制。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">To understand this, we can see two different models in the world, exemplified by the comparison between China and the United States.</p>
-</details>
+我们再看美国的人才模式，跟中国千人计划之类封闭的人才工程相比呢，美国的人才政策更像是一片开放的森林。美国政府一不给钱，二不给好处，更不直接扮演花钱筑巢的主人角色。他所做的呢，是尽量让这片森林的土壤足够肥沃，气候足够适宜，生态足够多样，能让全世界的人才都愿意来这里寻找机会，自由筑巢。这是个逐层开放的系统。对于职业技能较低的外国劳工，限制非常多，但是对于那些具有杰出才能的专业人士，比方说顶尖的科学家、艺术家、企业家，限制非常少。比如说呢，很多中国专业人才熟悉的EB1A就是杰出人才类别，允许申请人在美国没有工作的情况下，只凭自身的才能和成就，就可以直接申请来美国永居。这种政策呢，向全世界的人才传递了一个清晰的信号：美国欢迎你带着才能来这里定居，来这里发展，你的才能本身就能为社会创造价值。美国政府的角色不是去为哪个公司、哪个学校、哪个实验室挑选具体哪个人，而是建立一套可预期的规则，让市场来完成人才配置。
 
-第一种模式，我称之为“筑巢引凤”。这种模式下，政府动用巨大的权力和财力，针对特定的高科技领域或项目，投入资金去吸引和招揽顶尖人才。这种方法能在短时间内迅速聚集一批在特定领域已经卓有成就的人，形成一股强大的力量，取得引人注目的成果。从2008年到2018年这十年间，中国的“千人计划”就是典型的例子。政府提供优厚的待遇、科研经费，甚至解决住房，用金钱来打造一个看似完美的“巢”，吸引凤凰前来。
+中国和美国这两种人才模式的区别很明显，一个是由政府出钱，按照自己的标准去买人才，就是孔子说的“树选择鸟”。另一个呢，是政府不出一分钱，而是致力于维护一个具有吸引力的环境，让全世界的人才自己做出选择，来去自由。这是孔子说的“鸟选择树”。孔子说呢，都是鸟选择树，哪有树选择鸟的？现在我们可以说是孔子少见多怪。当今中国的人才政策就是树选择鸟。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The first model is what I call "building a nest to attract the phoenix." The government uses its power and money to target specific high-tech fields and recruit top talent. This approach can, in a short time, quickly gather a group of highly accomplished people in a concentrated area to achieve significant results. China's "Thousand Talents Plan" from 2008 to 2018 is a prime example. The government provides cash, funding, and resources, essentially using money to build a nest for those it deems valuable.</p>
-</details>
+这两种人才模式在规模上、在开放性上差距巨大。中国这种树选择鸟的模式呢，虽然花了大钱以后，短期效果显著，但它的受益者范围十分狭窄，而且它高度依赖政府的财政投入和政府的优惠政策，这些因素决定了它是不可持续的。二零一八年后，因为国际和国内环境的变化，千人计划就偃旗息鼓。过去三年，中国人才又开始成群结队外流，不少当年的千人重新回到美国，曾经被中国这棵树选中的鸟又飞回到美国那棵树上。美国这种让鸟选择树的开放型的人才政策，形成了庞大而持续的人才虹吸效应。它所吸引的呢，是来自全球各个国家、各个领域的多元化人才。它不需要政府出钱，不需要政府给好处，它对世界人才的吸引力是内生性的、可持续的。
 
-然而，这种模式的核心是一种自上而下的控制体系。它并非基于自由选择，而是权力精心设计的布局。我想要你来，我为你设定好一切，你就在我指定的框架内活动。
+## 政策背后：专家的孩子在哪里
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This piece of forest is cultivated under a system. The heart of this system is a form of top-down control. It's not about free choice; it's about being selected for a project. I want you, so I set up the conditions for you to come and work within my designated framework.</p>
-</details>
+这是政策层面的比较。如果我们拨开政策的面纱，看一看制定政策的那些人会触及更核心的问题。人才流动的主体是人，而只要是人，就有情感、有家庭、有三观、有对未来的预期。有个现象，虽然说起来有些讽刺，却非常真实的反映了中国人才政策的核心问题。在中国呢，那些负责研究设计如何吸引外国人才政策的专家和领导，他们自己的孩子很多都在美国留学、工作、定居。这些人才政策专家一边撰写如何吸引国际人才的报告，论证中国的人才政策如何有吸引力、如何高瞻远瞩，一边却用实际行动为自己的下一代做出了跟他们在报告中说的话相反的选择。如果他们真的相信自己所构建的未来是美好的，为什么却花大钱把孩子送到国外留学、工作、定居呢？原因很简单，他们口是心非。中国大部分这类人才政策研究，无非是一场申请经费、编写报告的游戏。那些报告大部分内容空洞，缺少专业水准。老实讲呢，如果那些专家和领导先放下报告中的空话套话，只是说一说自己作为家长为何要把孩子送到美国的心得体会，比他们写的那些大而无当的报告更有价值，也更能揭示美国对中国人才吸引力的奥秘。道理很简单，中国的专家和领导把孩子放在哪里，哪里就是他们心目中真正的未来。他们可以说很多豪言壮语去糊弄外界，但他们的行为比他们说的话要诚实。这又让我想起了孔子的一句话：“听其言，观其行。”看一个人，不但要听他说什么，还要看他做什么。
 
-第二种模式，我称之为“茂林养才”。这正是美国的模式。美国政府的角色不是去搭建一个个具体的“鸟巢”，而是致力于维护一片广阔、自由的“森林”。在这片森林里，气候适宜，土壤肥沃，阳光充足。它欢迎任何人前来，依靠自己的能力和技术在这里生根发芽，自由生长。顶尖的人才，就像参天大树，是自然竞争和生长的结果，而不是被规划出来的。在这里，你不需要被政府选中，只要你有本事，就能闯出一片天。
+通过千人计划这种渠道去中国工作的人才呢，绝大多数都是从中国出来的海归。他们在美国取得成就以后，因为中国的千人计划给的钱多，给的待遇好，他们选择回国发展。但他们的家庭、他们的孩子几乎都留在了美国，除了极个别的例外，他们不让自己的孩子回国接受基础教育，更不会把孩子的未来规划放在中国。他们知道，他们可以暂时去中国挣些快钱，但他们的孩子的未来是在美国。为什么会这样呢？我想每一位为人父母的人才心中都有一杆秤，他们比普通人更清楚，一个孩子的成长除了物质条件，更重要的是环境。这个环境包括开放的教育理念、思想的自由度、社会的宽容度，还有未来的可预期性。一个正常人不可能希望自己的孩子在中国的教育体系中被灌输成小粉红或者战狼。他们心里很清楚，培养出那种脑残孩子是家长的人生重大失败。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The second model is like a vast, free forest, which is the American way. The American government's role is not to build specific nests. Instead, it maintains an environment—a free land with a suitable climate—where anyone can thrive. It welcomes people from all over the world. The top talents, the most successful people, are a very small percentage who rise through their own efforts. For example, in America, you don't need to work in a designated place; you can succeed just by your own skills. This sends a clear signal to the world: America welcomes you to use your power to create your own success. The government doesn't direct you.</p>
-</details>
+所以呢，不管是从政策层面看，还是从个人选择看，中国那种砸钱引才的树选择鸟的模式，注定会迅速碰到一个无法回避的天花板。党国可以用钱买来一个人的技能、一个人的成果、一个人的时间和精力，但买不来他对这个国家的认同感，更买不来他把整个家庭的未来都托付给这个国家的那种决心。如果人才把去中国发展看成是一个有时间窗口的机会，他必然会为自己和家人留好后路，而那条后路通向的往往就是美国，一个更开放、更可预期的国家。
 
-### 历史的警示：当国家开始“选人”
+## 历史的镜子：德国的人才流失
 
-孔子的智慧在于，他看到了这两种模式的本质区别。一种是政府花钱“养士”，这是扭曲人性的操控；另一种是创造环境，任其自然发展，这是顺应人性的选择。
+历史是一面镜子，一个国家对人才的态度决定了它的兴衰。这种故事呢，在人类历史上曾经反复上演。二十世纪初，从一九零零年到一九三一年这段时间，世界科学和文化的中心在什么地方呢？不是在英国，也不是在美国，而是在德国。在短短三十年间，德国获得诺贝尔奖的人数比英国和美国加起来还要多。那三十年呢？无论是物理、化学这类自然科学，还是文学、艺术、哲学这类人文领域，德国都处于群星璀璨的巅峰时期。但是呢，一九三三年纳粹上台，彻底改变了这一切。仅仅几年时间，高压封闭的极端国家主义体制就让德国辉煌的科学殿堂崩塌了。爱因斯坦、薛定谔、诺伊曼，大批当时最顶尖的科学家纷纷逃离德国，涌向思想更自由、环境更宽容的英国和美国。他们离开不是因为英美给的钱多，而是因为他们无法忍受那种令人窒息的政治氛围，他们不愿让自己的智慧和才能被纳粹利用。德国科学家这场史无前例的人才大迁徙，直接奠定了美国在二战以后成为世界科学霸主的基础。这段历史告诉我们呢，一个国家哪怕曾经拥有过世界上最聪明的大脑，一旦走向封闭、走向高压、走向极端，人才流失是不可避免的。金钱和好处堆砌起来的吸引力，对天才的头脑来讲，远不如开放的社会、公平的制度、包容性的文化产生的吸引力更长久、更可持续。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">So, one model is the government putting in money to make people conform to its tree-like structure, as Confucius might have described it. The other model is the government maintaining an environment for high-achievers to emerge naturally. Confucius saw these two distinct ways a country can develop.</p>
-</details>
+## 海归的时间窗口与千人计划的结局
 
-“筑巢引凤”的模式虽然短期内看起来效率很高，但其根基非常脆弱。一旦环境发生变化，或者说“巢”的吸引力下降，凤凰就会飞走。历史早已给出了惨痛的教训。在20世纪初，德国是世界科学和文化的中心。在短短30年里，德国获得的诺贝尔奖数量惊人，无论是在自然科学、艺术还是哲学领域，都达到了人类智慧的顶峰。
+反观中国呢，这些年人才政策的短暂成功，尤其是对海归人才的吸引力，除了金钱和好处以外呢，很重要的一个因素就是当年相对宽松的政治和社会环境，还有那种环境所创造的丰富机会。很多在海外学有所成的中国人选择回国工作，是看到了这个难得的时间窗口，机不可失，时不再来。他们希望能抓住机会，在这个窗口期内实现自己的事业抱负。问题在于呢，从后续的发展情况来看，被千人计划选中的海归人才大部分都心照不宣，在回国工作之前为自己的家人铺好后路，保留美国身份。他们知道这只是个时间窗口，而不是中国的常态。他们不知道这个窗口会开放多久，也不知道它会在什么时候因为某个不可预测的原因而突然就关闭了。一个人的事业的黄金年龄就那么长，所以呢，抓住这个机会窗口的前提就是必须先把家人和孩子在美国安排好，这成了海归人才的标准操作。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The "build a nest" model, though it seems efficient in the short term, has high costs and its effects can be fleeting. History provides a stark warning. In the early 20th century, Germany was a global center of science and culture. In just 30 years, the number of Nobel laureates from Germany was immense, spanning natural sciences, art, and rhetoric. It was a peak of human intellectual achievement.</p>
-</details>
+还有一些海归人才是先在美国退休，然后进入千人计划，到国内大学或者研究机构去发挥余热。对他们而言呢，这是一种生活方式的选择。在国内，他们可以获得比在美国更好的待遇，更光鲜亮丽的生活。美国各行各业、各个领域都是人才济济，不但有来自全世界的人才储备，而且每年都源源不断汇入新鲜的血液。即便是很有才能的人呢，在美国也往往是默默无闻，但是一回到中国，才以稀为贵，就会经常处在聚光灯下面。很多人喜欢这种生活，因为缺少长期可预期的大环境，单纯依靠金钱刺激，虽然也能吸引到人才，但是无法让人产生长远的归属感和安全感。只要钱足够多，效果肯定是有的，但是这种效果注定是短暂的，注定是脆弱的。盛宴过后是满地狼藉。二零一八年以后呢，千人计划不了了之，各地的类似计划不是徒有虚名，就是变成论文作坊，甚至传出海归人员自杀、杀领导这种惨剧。曾经轰轰烈烈的人才工程，用王朔小说中的话说，就成了过把瘾就死了。
 
-然而，1933年纳粹上台后，一切都变了。仅仅几年时间，这个国家就开始排斥和迫害它最优秀的大脑。像阿尔伯特·爱因斯坦（Albert Einstein）、约翰·冯·诺依曼（John von Neumann）等一大批顶尖科学家和知识分子，因为无法忍受压抑和不自由的环境而被迫离开。他们之所以离开，是因为他们的基本权利和尊严得不到保障。德国的这次人才大失血，直接导致了其科技和国力的衰退，并最终影响了世界格局。
+## 鸟择木与木择鸟：底层逻辑
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">However, in 1933, when the Nazi Party came to power, this environment was totally changed. In just a few years, the country forced its top minds to flee—greats like Einstein and von Neumann. These top-tier intellects left because they were not free and their rights were not respected. Germany's loss of these people directly contributed to America's rise as the world's scientific powerhouse.</p>
-</details>
+鸟选择树，这是符合人性的自然选择；树选择鸟，这是扭曲人性的人为操作。孔子那句貌似简单的话：“鸟择木，木岂能择鸟？”其实是揭示了一种自然法则，也体现了一种高度自信和开放的心态。真正的人才呢，就像自由飞翔的鸟，他们会用自己的眼睛去观察，用自己的头脑去判断，选择最适合自己生存和发展的国家。美国吸引外国人才的底层逻辑，就是孔子说的“鸟择木”。你要选择树，他相信人才自己的判断力，他提供一个平台和环境，让选择权掌握在人才自己手中。而中国的千人计划那种模式呢，它的底层逻辑则是木择鸟，树选择鸟。他用人为设定的僵化标准和物质诱惑去购买人才，但人才不是傻鸟啊，在鸟无法自由栖息的树上，就算放再多的米，鸟也只是飞过来，匆匆吃完，然后拍拍翅膀飞回到它真正想待的那棵树上。这种模式看起来撒的米很多，来啄食的鸟也不少，场面一度也非常热闹，但是最终呢，真正能留下来的有几只呢？
 
-### 精英的用脚投票：未来在哪里？
+科研创新不像中低端制造业可以通过短期巨额投入实现飞跃，它需要几代人的持续积累和传承，需要一种自由探索、宽容失败的土壤。仅仅花大钱生产论文和专利，以量取胜，堆不出真正的科技强国。
 
-这个历史故事告诉我们，一个国家真正的吸引力，不在于能提供多少金钱和优待，而在于是否有一个自由、开放、尊重个体选择的环境。
+这些年呢，有时候读到中国古人写的一些文字，比方说“海纳百川，有容乃大”，再比如说三国时期曹孟德写的“山不厌高，海不厌深，周公吐哺，天下归心”。读到这些文字呢，我会有一种亲近感。我觉得他们比很多当代中国人更像有理性、有胸襟的文明人。他们懂得要成就事业，必须有包容天下的气度和格局。讽刺的是呢，曹孟德“山不厌高，海不厌深”的感叹，在中国已经没有一点余音，在美国呢，反而时常听到这种声音。比起孔子的时代，当代中国人的数量不知道翻了多少番，但是拥有那种鸟择木眼界和格局的人，却并没有随着人口基数同步增长。在吸引外国人才这个问题上，千人计划之类挥金如土的那种豪气，恰恰掩盖不住政策曲线上木择鸟式的小肚鸡肠。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This is a story that tells us a lot. In recent years, China's success, especially in attracting high-level talent, has been based on offering good money and resources. But the most important thing is the environment.</p>
-</details>
+## 控制的执念
 
-最能说明问题的是，那些在中国体制内身居高位、享受着“筑巢引凤”模式带来好处的人，他们自己的选择是什么？他们把自己的子女送到哪里去？答案不言而喻：美国。他们的家庭、他们的孩子，几乎都在美国生活和学习。他们深知，在中国或许可以利用权力寻租，赚到快钱，但孩子的未来，一个真正健康成长的环境，在美国。
+在中国呢，一切都要纳入一个自上而下的封闭体制，连吸引国外人才政策都不例外。为什么会这样呢？答案很简单，一切都是为了控制，就是那种要把社会的方方面面都纳入体制掌控之下的执念。党国以全面控制为核心目标的这种管控系统呢，跟现代法治社会下的合规监管是完全不同的两码事。它为什么需要这种严密的控制呢？归根到底是为了维护体制的稳定和他们的绝对权力。在这种控制逻辑下呢，任何游离于体制之外的自主的不可控的因素，都会被视为潜在威胁。所以呢，一个外国人才或者海归的中国人才，本事再大，也必须被纳入党国控制的那个封闭系统，必须经过那个以控制为目标设计出来的层层叠叠的行政网络，最终的结果往往是到处碰壁。党国对控制一切这种执念，最终反噬人才政策本身，因为它跟人才，尤其是顶尖人才所追求的自由自主和创造性是根本相悖的。国家不可能既要求人才带来颠覆性的创新，又要用有形无形的枷锁束缚他们的手脚和头脑。这种既要又要，完全是一厢情愿的异想天开。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The most telling evidence comes from China's own elite. Their families, their kids, almost all live in America. They know they can make quick money in China, but their kids' future is in America. Why is that?</p>
-</details>
+这个频道的听众不少来自中国，在美国完成学业，生活了很多年，事业有成。说到这里呢，我想请大家做一个简单的思想实验。假设您是一位在美国已经事业有成、专业能力出色的人才，现在呢，您萌生了去中国发展的想法。请问是十几年前那个充满活力、相对宽松的中国对你的吸引力大呢，还是当下这个土皇帝瞎折腾的中国对你的吸引力大呢？
 
-我想，在他们内心深处，比金钱更重要的是环境。这包括思想的开放、世界的连接以及未来的可能性。没有一个正常的父母，愿意自己的孩子在一种被灌输、被剪裁的教育环境中长大。所以，无论是从国家政策层面，还是从个人选择层面，答案已经非常清晰。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">I think, in their minds, what's more important than a child's immediate gains is the environment. This includes the openness of ideas, connection to the world, and the future. A normal person doesn't want their kids to be cut into a subservient shape by the education system. So, whether from the policy perspective or the personal choice perspective, the answer is clear.</p>
-</details>
-
-### 结论：金钱买不来真正的未来
-
-用金钱和项目或许可以收买一个人的时间和技能，但买不来一个国家的创新活力，更买不来一代人的未来。这种依靠资源投入的模式，效果注定是短暂的。2018年之后，随着外部环境的变化，这种模式的弊端就暴露无遗。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The party can use money to buy a person's expertise for a project, but it cannot buy the whole country's future this way. If China is to become a truly great nation, it must find a way that works for all people. The effect of just using money is short-lived. After 2018, this approach began to fail.</p>
-</details>
-
-孔子的智慧在于他懂得顺应人性：“近者悦，远者来”。创造一个好的环境，让身边的人开心，远方的人自然会慕名而来。真正的人才，会用自己的眼睛去观察，用自己的脚去投票，去寻找那片能让他们自由生长的森林。美国的逻辑，正是如此。它提供了一个系统和环境，把选择权交给了个人。而中国的核心逻辑，是“栽树”，是人为设定，是筛选和控制。一种是顺应自然选择，一种是扭曲人性。孰优孰劣，不言自明。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">As Confucius said, the simple way is to make those near you happy, and those who are far will come. A real person, a free person, will use their own eyes to watch and their own feet to choose the world they want. America's logic, as Confucius would have seen it, is that it has given a system and an environment where there is choice. The core of China's model is the "tree" that the government plants and controls. It's a man-made setting, not a natural choice. One path creates a free environment; the other needs to control. The answer to which is better is clear.</p>
-</details>
+最后我们回到孔子那句充满哲理的话：“鸟择木，木岂能择鸟？”那是两千五百零九年前的一句话。当代中国人并不见得比孔子时代的人更聪明。记住，只要愚蠢还没过时，古老的智慧就不会过时。中国过把瘾就死式的人才政策，恰恰从反面证明了孔子的智慧还远远没有过时。今天的话说完了，下期再见。
