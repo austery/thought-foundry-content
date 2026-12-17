@@ -1,203 +1,81 @@
 ---
-area: "society-thinking"
-category: culture
+author: 徒步的騎手•劉宗坤
 date: '2025-09-30'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-people:
-- Andrew Huberman
-products_models:
-- Starlink
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=Xhj4z0FFiA4
 speaker: 徒步的騎手•劉宗坤
-status: evergreen
-summary: 作者通过对比在山东和得州各生活二十年的经历，深入剖析了两种截然不同的文化心态。他认为，山东文化强调顺从与集体，而得州文化则崇尚个人自由和不畏惧权威的精神。通过引用亚当·卡罗拉的评论和亲身带枪进入州议会大厦的经历，作者阐释了得州人独特的精神气质。文章最终回归到“清水洗脸，浑水洗脚”的个人选择哲学，探讨了在不同社会环境下，个体如何追寻属于自己的幸福与生活方式。
 tags:
-- cultural
-- financial
-- government
-- individualism
-- life-philosophy
-title: 逃离山东，认同得州：两种文化下的个体选择与自由精神
+  - self-improvement
+  - cultural-reflection
+  - outdoor-life
+  - personal-values
+title: 科罗拉多野营见闻：从YouTube百期节目到德州与山东的文化反思
+summary: 作者分享YouTube频道上传百期节目后的科罗拉多野营经历，包括因感冒无法录制、在Trappers Lake露营及入住小木屋的经历。文中对比了德州与山东的文化差异，引用Adam Carolla观点探讨德州人“不怕政府”的特质，并反思追求快乐与个人尊严。
+insight: ''
+draft: true
+series: ''
+category: personal-growth
+area: life-family
+project: []
+people: []
+companies_orgs: []
+products_models: []
+media_books: []
+status: evergreen
 ---
-### 户外生活与冷水澡的启示
+大家好，这个频道开播整整九个月了，总共上传了一百零六期节目。按照YouTube老师的说法呢，前一百期都是写作业，每上传一期节目呢，就相当于交一篇作业，交完一百期作业呢，大概相当于结业了。这是个学习的过程，什么都是从头开始学。我以前是文字写作，跟做音频、做视频呢，是两种完全不同的技能。在开YouTube频道之前呢，也去请教了几位YouTube的老前辈，得到最大的教义，就是要在构思和底稿上下功夫。一位每期节目都有上百万观看量的前辈直接说，底稿的质量决定了节目的质量。当然，每个博主的风格不一样，有的博主思路特别敏捷，口才也特别出众，不需要详细的底稿，做出来的节目呢也很精彩。我很羡慕有那种才华的博主，但是呢，也知道自己没有那种才华，只能从打基础开始，一步一步呢，从文字转型到音频和视频，尽量缩短这个learning curve，别让这个学习的曲线呢拉的太长，拉的太平。这是开始做油管节目前一百期要实现的目标。
 
-这个频道已经做了107期了。做视频和写文字是两种完全不同的技能。我深知从文字转向视频有一个学习曲线，所以我一直在努力适应。这个频道的目标是，在我完成第107期之后，在科罗拉多庆祝一下。
+九月一号的时候呢，交完了第一百篇作业，去Washington D C参加朋友的不明白节，然后呢，又去科罗拉多野营徒步。最初的计划呢是拍一些野营和徒步的节目，讲一些沿途的故事，但是路上得了感冒，有朋友说呢，可能是流感，咽喉发炎，差不多有一周的时间呢，没有办法顺畅讲话，录制的一些内容呢，还没有整理出来，以后呢，会陆续整理出来上传到这个频道。交完了一百期作业呢，有听众建议庆祝一下，本来呢，去科罗拉多宿营徒步也是为了庆祝一下，在营地回答一些听众的问题。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This channel is now on its 107th episode. I know that creating videos is a very different skill from writing. There's a learning curve in transitioning from writing to video, and I'm working on it. My plan is to celebrate in Colorado after completing this 107th episode.</p>
-</details>
+这些年呢，我几乎每年都去洛基山野营徒步，有时候呢骑自行车，喜欢找偏远一点的营地，不愿去车水马龙、游人如织的地方，像Aspen，像Rocky Mountain National Park这些地方呢，你在任何时候去都有数不清的游客，遇到周末或者节假日呢，像赶集一样，人特别多。这几年呢，在科罗拉多比较喜欢去的地方是Trappers Lake，海拔在两千九百米到三千米之间，周围的营地和徒步路线呢都没有多少人，没有电，没有网，方圆几百里，山林中的鹿、麋鹿、野山羊、黑熊啊，可能比人还多，啊，当然还有数不清的卡腰地、郊狼。以前去那里野营的时候呢，有好几天没法上网，白天徒步走上二十多公里，晚上回到营地，在电脑或者在手机上写点东西，就这样度过在营地的时光。这次呢，有了Starlink，有了星链，可以上网了，而且呢，网速还特别快，准备在营地回答听众的问题，没想到呢，人却出了症候，说话说不利索。
 
-这些年，我几乎每年都会去野外露营。在那些地方，你可能几天都见不到一个人。比如在科罗拉多，我常去一个叫特拉珀斯湖（Trappers Lake）的地方，海拔在2900到3000米之间。那里没有人烟，远离尘嚣，除了野生动物，什么都没有。
+## 洗澡与冷水浴
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">For years, I've made it a habit to go camping in the wilderness almost every year. In these places, you might not see another person for days. For instance, I often go to a place in Colorado called Trappers Lake, which is at an altitude of 2900 to 3000 meters. There are no people, it's far from civilization, and there's nothing but wildlife.</p>
-</details>
+在外面野营呢，除了吃喝、上网以外呢，还有重要的一项，就是要洗澡。平常野营的时候呢，如果白天气温不太低，在太阳底下呢，我会去周围的河里洗澡，在车上有个淋浴帐篷，也有一个简陋的淋浴器，随时带着十五加仑水，在没有河的地方或者离河太远，就可以支上一个简陋的帐篷，一般呢，用六七加仑水就可以简单沐浴一次。前些年呢，只要有阳光，白天气温不低于五十几度，就可以在室外淋浴，冷水澡洗完以后呢，擦干，换上保暖的衣服，全身是相当舒畅，相当温暖。我二十几岁的时候呢，在山东，一年四季洗冷水澡，后来到了北京呢，冬天比山东要冷一些，在北大四十六楼的厕所呢，外面下着雪，接一盆自来水儿从头顶浇下去，然后是另一盆，短暂的皮肤刺痛之后呢，是热血沸腾的一种感觉，那时候呢，比现在更有活力，也更有毅力。到了美国以后呢，随时随地都有热水，都可以洗热水澡，洗冷水澡的习惯呢就中断了。记得三十年以前呢，一位特别聪明的北大同学，他本科就考上了北大，北大毕业的时候呢，他来美国留学，离开北京以前呢，他说来美国的原因，其中有一个呢，就是每天可以洗上热水澡。那时候呢，在北大学校的澡堂子不是每天都开，赶上澡堂子开门呢，要冲个热水淋浴，经常要去排队。
 
-在野外，白天我可能会徒步二十多英里，晚上回到营地。以前，在野外上网是件难事，但现在有了**星链**（Starlink：由SpaceX公司推出，旨在通过近地轨道卫星群，提供覆盖全球的高速互联网接入服务），网络连接速度非常快。在天气好的时候，我会在车顶上装一个淋浴设备，用一个五加仑的水袋来洗澡。在野外，能洗个热水澡是非常奢侈的。
+前一阵呢，听Andrew Huberman的博客，他说这些年呢，美国兴起来泡冷水浴，冷水会刺激人的大脑神经分泌dopamine，就是多巴胺，多巴胺呢，让人感觉到满足，感觉到快乐。人的神经系统和心理机制呢，远远比我们理解的要复杂。一个健康的人，很多满足，很多快乐，是通过经历痛苦来获得的。你说人的神经系统奇怪不奇怪？这就像在冬天洗冷水浴一样。我们年轻的时候呢，很大程度上是不得已而为之，因为没有热水浴的条件。但是一个健康的人呢，从洗冷水浴中得到的满足和快乐，那种强度，那种刺激，是洗热水浴赶不上的。当然了，那是说健康的时候，如果感冒了，如果得了流感，人就不一样了，不想再泡在河里的冷水中，也不想再把冷水浇在身上，只想洗个热水澡，饭可以不吃，但热水澡必须洗。这是在科罗拉多营地时我的感觉。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">In the wilderness, I might hike over 20 miles during the day and return to my camp at night. Previously, getting online in the wild was difficult, but now with Starlink, the internet connection is very fast. When the weather is good, I set up a shower system on my car roof using a five-gallon water bag. Taking a hot shower in the wild is a real luxury.</p>
-</details>
+开一辆皮卡去宿营呢，带上太阳能，带上星链，带上蓄电池、直流电、冰箱，储备一周的食物，吃喝、用电、上网都可以自己解决，都可以自给自足，但是洗热水澡呢，自己解决不了。以前在新墨西哥驾车野营的时候呢，遇到天冷，曾经在路边的休息站冲过热水淋浴。在一些偏远地区呢，离洲际公路也比较远，路边会有一些私人开的休息站，卖简单的午餐，有厕所有淋浴，花几美元呢，就可以冲个热水澡。大部分停下来休息、吃饭、洗热水澡的呢，是长途卡车司机。在洲际公路上呢，一些连锁加油站也提供热水淋浴，一般是要花十几美元，比在偏远地区的马路边上呢要贵一些。有时候呢，在山里野营出来，上了高速，先去找这种洗热水淋浴的地方。
 
-这让我想起在山东度过的二十年。那时候，洗个热水澡是件很奢侈的事，通常是烧一盆水，从头浇到脚。来到美国后，每天都能洗热水澡。我记得一个很聪明的人曾说，他移民的理由之一就是能每天洗澡。
+## 小木屋与德州老乡
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This reminds me of the 20 years I spent in Shandong. Back then, taking a hot shower was a luxury; we would usually heat a basin of water and pour it over ourselves from head to toe. After coming to America, I could shower with hot water every day. I remember a very smart person once said that one of the reasons he immigrated was to be able to shower daily.</p>
-</details>
+Trappers Lake这一带呢，属于White River National Forest的一部分，白河国家森林。白河国家森林的地盘相当大，七十号洲际公路南边有一大片，北边也有一大片。离Trappers Lake的营地不远呢，有几座简陋的小木屋，还有个蒙古包对外出租，那里有租客共用的浴室，可以冲热水淋浴。我从营地搬到木屋，终于洗上了热水澡，虽然水压比较低，断断续续的感觉，但仍然是这几天以来最舒适、最快乐的时刻。人在生病的时候呢，跟在健康的时候，对世界的感觉，对冷热的感觉都不一样。
 
-最近我听了安德鲁·休伯曼（Andrew Huberman）的播客，他提到冷水浴对健康有益，能刺激大脑分泌**多巴胺**（Dopamine：一种神经传导物质，主要负责大脑的情欲、感觉，传递兴奋及开心的信息），让人感觉更有活力。这或许解释了为什么我们在年轻时即使条件艰苦，身体依然感觉很强壮。这就像一句老话说的：“清水洗头，浑水洗脚。”（意指分清主次，在重要的事情上追求高标准，在次要的事情上可以不那么讲究）。
+小木屋很简陋，只有床和桌子，没有WiFi，没有手机信号，白天有电，夜晚停电，第二天六点多钟呢，再恢复供电。这大概就是五十年以前当地人的生活，真正五十年不变。回到小木屋呢，我先把Starlink架到房顶上，房顶不高，踩着凳子呢，就能把Starlink的天线放上去，再接上电池，晚上停电以后用。小木屋的隔壁呢，住着一对老人，他们是来这里钓鳟鱼的。这对老人很健谈，说他们本来也是德克萨斯人，后来呢，从达拉斯搬到了科罗拉多，但他们的孩子还在达拉斯，也是律师。德克萨斯有三千一百万人口，占美国人口的十分之一。在外面旅行呢，尤其是在周围几个州，像科罗拉多、新墨西哥、Oklahoma，还有路易斯安那，经常遇到德州人。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Recently, I listened to Andrew Huberman's podcast where he mentioned that cold showers are beneficial for health, as they stimulate the brain to release dopamine, making one feel more energetic. This might explain why we felt so strong when we were young, despite the harsh conditions. It's like the old saying: "Use clear water to wash your head, and muddy water to wash your feet."</p>
-</details>
+大前年呢，我在欧洲骑自行车，路过法国的阿尔萨斯地区，有天呢，临近中午，我在一处乡村十字路口呢，停下来休息，有位中年人呢，迎面骑过来，他盯着我的骑行衫看，然后呢，念上面的字Sun and Sky，然后问我从哪里来，我说从德克萨斯来，他很兴奋，指着自己说呢，Dallas，原来呢，他是达拉斯人。他说他叫Robert，是公司外派到阿姆斯特丹，正在休假。他飞到瑞士，从瑞士出发往荷兰骑，跟我的路线一样，但是方向相反。那次呢，我是从阿姆斯特丹出发，向瑞士的方向骑，经过瑞士呢，去罗马尼亚、保加利亚和土耳其。我们在路标下面呢，聊了一会儿天，还合了个影，各自又重新上路。
 
-在科罗拉多的特拉珀斯湖，它属于怀特里弗国家森林公园（White River National Forest）的一部分。我在湖边的一个小木屋附近，终于找到水源洗了个澡。虽然水压很低，但那依然是几天来最舒服的时刻。那种感觉，就像整个身心都被点亮了。
+## 德克萨斯与山东
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Trappers Lake in Colorado is part of the White River National Forest. Near a small cabin by the lake, I finally found a water source and took a shower. Although the water pressure was low, it was the most comfortable I had felt in days. It felt like my entire body and mind were illuminated.</p>
-</details>
+在外面遇到德克萨斯老乡呢，会有一种亲切感。我在德克萨斯生活了二十多年，在山东也生活了二十多年，但是呢，在山东从来没有过在德克萨斯有的那种归属感和认同感。在山东生活的时候呢，只想离开那个地方，只想去北京，不想留在那里，不想做一辈子山东人，不认同那里的文化，不认同那里的传统。归根到底，那里的传统，那里的文化，压抑人性，扼杀人的创造力，助长人身依附，让人越活离真正的人越远。后来呢，到德州生活，觉得这里自由，让人可以按自己喜欢的方式生活，让人活得更像人。在这种传统、这样的人群当中呢，正常人有很大的空间，而且呢，很重要的一点，你在德克萨斯不用迁就坏人。
 
-### 两种文化，两种人生：山东二十年与得州二十年
+传统德克萨斯人身上呢，有一种你能够感觉到却说不清楚的气质。我在加州、在印第安纳生活过，但在德州生活呢，明显感觉到本地人有一种独特的气质。这不是我个人的感觉，很多其他州的美国人也有类似的感觉。有位加州人名叫Adam Carolla，他是著名作家，现在也开博客。他的书曾经上过《纽约时报》的畅销榜。几年以前呢，Adam Carolla在推特上写过这么一句话：“There's something different about Texans. I can't quite put my finger on it. It's not the accent or the hats. Oh, they're not scared of their government.”德克萨斯人身上有种与众不同的东西，我也说不准是什么，不是他们的口音，也不是他们的牛仔帽，呃，知道了，是他们不怕政府。当时呢，看到他这句话，我心里想，如果一群人交税养个让自己害怕的政府，这种人群不是奴才就是有病。我们中文世界的人对这种不是奴才就是有病的人群肯定不会陌生。
 
-在那个小木屋旁，我遇到了一个家庭，他们来自得克萨斯州的达拉斯。得州有三千一百万人口，是美国人口最多的州之一。我经常在科罗拉多、新墨西哥州、俄克拉荷马州和路易斯安那州这些邻近地区遇到得州人。
+我长期生活过的这两个地方，德克萨斯和山东，当地人的传统和性格可以说正好相反。二十多年以前呢，有次在波士顿开会，我发言的时候呢，提到中国现代文明化反复难产，传统变成了现代中国人的牢笼这么一回事儿。有位山东大学来的教授，也可能是助理教授，也可能是副教授，但是呢，在会上大家都叫他教授，他自称是儒家，他面红耳赤的起来反驳，说二十一世纪是中国的世纪，不但经济腾飞，而且全世界都在办孔子学院，不出几年呢，美国人就会掀起学汉语的高潮，这是他当时的说法。有人提醒他说，中国出来办孔子学院都是自己掏钱，吸引外国人学汉语。你即使赔钱赚吆喝，学的人也不多。但中国人在中国都是自己掏钱学英语，满街的英语学习班。他说二十一世纪是中国的世纪，那时候呢，那一年呢，已经是二十一世纪了，还没见中国人学英语的热情有所减退，也没见美国人学汉语的热情有所高涨。现实跟他说的对不上号。听人这么一说呢，那位山东大学来的教授呢，脸色由红色变成了紫色，呼吸也开始急促，一直到会后吃饭呢，我看他才恢复了常态。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Near that small cabin, I met a family from Dallas, Texas. Texas has a population of 31 million, making it one of the most populous states in the U.S. I often encounter Texans in neighboring areas like Colorado, New Mexico, Oklahoma, and Louisiana.</p>
-</details>
+后来呢，听说有位名叫Daniel Bell的加拿大养五毛去了山东，在山东大学当什么学院的院长。Daniel Bell有个中文艺名叫贝淡宁，说贝淡宁是个艺名呢，是因为这家伙就是个靠表演学术在中国混吃混喝的废物。在中国经济蒸蒸日上的时段呢，一个欧美废物，只要有个外国名字，只要有一张欧美人的脸，去中国当养五毛，比在欧美舒服多了。山东呢是个适合养这种养五毛的地方，有学术能力的欧美人，只要还没到山穷水尽，没有一个自己突破做人底线去中国当养五毛的。所以呢，在中国大学混吃混喝的正宗养五毛，在中国，尤其是在山东这个地方，可以说是物以稀为贵。在正常社会，好东西是以稀为贵；在不正常社会，坏东西也是以稀为贵。前些年呢，中国的媒体报道说，为了吸引国际学生，山东大学给非洲留学生安排女生去陪读。在山东生活过好多年以后呢，一点都不觉得这种新闻奇特。山东人干的更恶心的事儿多了去了。年轻的时候呢，我在山东，偶尔听老师讲起来，觉得那个鬼地方呢，还是早点离开好。
 
-有一次，我在一个小镇上，一个叫罗伯特的人看到我的车牌，兴奋地走过来。他也是达拉斯人，我们聊起了各自的旅行路线，感觉非常亲切。
+那次在波士顿开会的时候呢，遇到的山东大学那位教授，听别人批评中国的现代文明化转型不成功，他就以维护国家尊严自居，说维护中国文化就是维护国家尊严。我当时想呢，看他那副轻浮草芥的鸟样，连自己的个人尊严都维护不好，还有能力维护什么国家尊严？这种没出息的文化寄生虫言行呢，无非是反映了一种玻璃心，反映了一种自欺欺人。他们走不出历史的阴影，连面对现实的勇气和能力都没有。生活水平呢，随着全球化水涨船高了一阵儿，精神世界却没有什么长进，甚至上上下下呢，变得更骄势、更自大、更吹牛撒谎。如今呢，整个中国变成了一个东大，变成了一个大号的山东。经济越发展，现代文明化越遥遥无期。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">One time, in a small town, a man named Robert saw my license plate and came over excitedly. He was also from Dallas. We talked about our respective travel routes and felt an instant connection.</p>
-</details>
+德克萨斯人的传统和性格呢，可以说是山东人的反面。借用Adam Carolla的表述方式，可以说山东人的独特气质就是怕官，就是怕政府。遇到被统治的跟铁桶一样的年代呢，他们就做奴才；遇到铁板松动一下的时代呢，他们就做暴民。逃离了那种文化，逃离了那种传统，可能让我对德克萨斯人的这种不怕政府的草根自由传统更有感觉。在德克萨斯呢，居民可以带枪进入州政府、州议会的大楼。几年前的冬天，我开车去州府Austin，带上 Glock 19到州议会大厦一游，比不带枪还顺畅。凭本州的持枪证呢，你走带枪的特别通道，不用安检，比走安检口还快。警卫在路口处跟你打招呼，看过持枪证以后，说一句Thank you, sir, you'r welcome visit，你就进去了。大楼内有参议院、众议院、德州最高法院和德州刑事上诉法院。一个不在乎让居民持枪进入政府大楼的政府，不会惧怕人民，也不会被人民惧怕。
 
-在外面遇到得州人，总会有一种特别的亲切感。我在得州生活了二十年，在山东也生活了二十年，但在山东，我从未有过这种归属感。在山东的生活，对我而言，更多的是想要离开，而不是真正地融入。我不认同那里的官本位思想和人情世故，那种文化扼杀了人的活力。相比之下，得州的生活更加自由，人们可以按照自己喜欢的方式去活。
+## 营地上的人们
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">When you meet fellow Texans while traveling, there's always a special sense of camaraderie. I've lived in Texas for 20 years and also lived in Shandong for 20 years, but I never felt that sense of belonging in Shandong. For me, life in Shandong was more about wanting to leave than truly integrating. I didn't agree with the bureaucratic mindset and the complex social customs, a culture that stifles human vitality. In contrast, life in Texas is freer, and people can live the way they want.</p>
-</details>
+前些年呢，导演赵婷拍了一部电影《Nomadland》，中文翻译成“无依之地”，也有人翻译成“游牧人生”，是讲生活在简陋房车中的美国的这样一个特殊的人群。这个人群呢，在西部比较多，在东部很少。主要原因是美国西部地广人稀，有大片大片的国家森林，很多地方呢可以免费宿营。赵婷这部电影后来获得了奥斯卡金像奖，更多人通过这部电影呢，了解到了这个人群的生活。夏天的科罗拉多气温适宜，能避开酷暑，是Nomads比较喜欢去的地方。我每次去科罗拉多宿营呢，都会遇到他们。他们大部分不是有钱人，文化水平也不高，说话很简单，但心肠都不错。前年的时候呢，我在科罗拉多一个营地，跟我相邻的是位五十多岁的女性，她长得精瘦，就像赵婷那部电影中的女主人一样，脸上皱纹纵横，都是些常年在户外生活留下的痕迹。她跟伙伴们有两次到我的帐篷外面停下来问寒问暖，用简单的语言夸奖我的帐篷，说neat，so neat，very neat，so very neat。他们说话呢，一般每句话不超过五个字，大部分是两三个字。他们的语言很简单，但都是表达对陌生人的善意。
 
-得州人有一种难以言喻的特质。我自己的感受是这样，很多其他人也有同感。
+在外面宿营呢，偶尔也会遇到语言丰富的知识分子。在科罗拉多南部有道山谷叫Vallecito，也是我喜欢去的地方。Vallecito是西班牙语，意思是小山谷。山谷的最低处呢是一个湖，环湖有好几处营地。有一年夏天呢，我在湖边的营地遇到一位语言丰富的知识人，他是从宾夕法尼亚州过来，刚刚退休。他女儿在德国做博士后，专程呢跟男友从德国来营地跟他相会，庆祝他开始退休生活。说到女儿呢，这位老人言语中充满了自豪。他跟女儿都很能聊天儿。我们坐在营地的椅子上聊东聊西，聊美国，聊德国，聊中国。他说他的理想就是做个nomad。他女儿研究候鸟迁徙，说在德国做完博士后呢，想到犹他州或者亚利桑那州找个研究候鸟的工作。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Texans have a unique quality that's hard to describe. That's my personal feeling, and many others share it.</p>
-</details>
+一个人出门在外呢，跟在家里不一样。遇到问题呢，需要陌生人帮忙。大部分野营的人呢，车上都带着修车的工具，都带着拖车锁、启动电线、启动电池等等。路上帮别人一把，都是举手之劳。有时候呢，在路上，在营地有机会帮助别人，做个有用的人，其实内心觉得很快乐。几年以前呢，也是在Trappers Lake，一对老人拖的RV出了故障，找不到合适的工具修理，他在营地犯愁。我路过的时候呢，正赶上，就把车上的工具找出来，找了半天呢，终于找出了合适的工具。我在美国生活了二十多年，快三十年了，经历的户外活动呢，像公路自行车、远程徒步、划艇、野营、钓鱼，发现一个现象，就是喜欢户外活动的男女老少，大都比宅在家里的人更快乐，更热心，更乐于助人。他们可能并不富裕，家里没有多少钱，但他们却有着健康的身心。这些年呢，不需要每天在为温饱去工作，越来越觉得呢，身心健康才是人生最宝贵的财富。
 
-### 得州人的独特之处：不畏惧政府的自由精神
+## 追求快乐
 
-几年前，喜剧演员亚当·卡罗拉（Adam Carolla）在推特上写道：“得州人有些与众不同。我无法准确地指出是什么。不是口音或帽子。哦，是了——他们不害怕自己的政府。”
+在路上看到很多不同背景的人，不同的生活方式，会想到一位德克萨斯老乡的话，不管穷富，他们的生活跟我们的生活一样重要。出门在外，体会最多的就是陌生人对陌生人的这种善意，至少表现出来的大都是善意，感受到的也大都是善意。大家各自以自己喜欢的生活方式生活，这让人想到《独立宣言》中那个说法，“The pursuit of happiness”，追求幸福，或者说呢，追求快乐。我个人觉得呢，这个说法比自由、平等那些高大上的词语呢，更是直击人心。V.S.奶泡说，《独立宣言》中说的“The pursuit of happiness”表现了一种观念之美，“The beauty of ideas”。对个人来讲呢，这可以说就是人生的意义所在。“The pursuit of happiness”中文喜欢翻译成“追求幸福的权利”，这有点太高大上了。现代汉语中的“幸福”是个抽象色彩比较强的词。其实呢，“The pursuit of happiness”就是追求快乐。追求快乐既简单又明了，而且不需要多少钱。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">A few years ago, comedian Adam Carolla wrote on Twitter: "There's something different about Texans. I can't quite put my finger on it. It's not the accent or the hats. Oh, that's it—they are not scared of their government."</p>
-</details>
+我的宿营设备十分简单，只有帐篷。想重新体验一下小时候和年轻的时候跟大自然的那种亲近感，沐天席地，喝地表水，不滥用水电，不滥用各种生活便利。在没有灯光的营地看暗夜低垂的星河，就像回到在农村度过的少年时代一样。除了少数明亮的星，大部分星星能用肉眼看到的，就像一条宽广的河流一样，不是孤独的挂在天上，而是连成一片，像一条星河。
 
-看到这句话时，我深有同感。如果一个群体的人民不害怕政府，那么这个社会就不太可能变得更糟。我长期观察得州和山东这两个地方，发现两地人民的心态截然不同。
+在路上，在营地遇到各种不同来历的人，言谈举止呢都不一样，都是我学习人生世事的好机会。前面说到那位妇女，她用最简单的语言说话，反复夸奖我的帐篷，只有一个核心词“neat”。但她看到我的太阳能设备的时候，却说了最长的一句话，六个字：“You got it all figured out。”在学校和公司待久了呢，对这种普通人的朴实呢，我们会有一些陌生感。但是这种朴实呢，是藏在人性中的，我们不会完全陌生。在路上和在营地遇到哪位陌生人，不经意之间的一句话，就会唤醒那种感觉。同样是在营地说同样的事，那么跟女儿一起宿营庆祝退休的知识老人，则是用完全不同的语言。睡帐篷宿营的人呢，大多是用气垫床，要充气。睡觉对我来说很重要，我是自己带一床四英寸厚的记忆海绵床垫，在帐篷宿营的人当中并不多见。我的帐篷外面呢，还有太阳能，还有淋浴用的小帐篷。那位知识老人看到以后呢，就过来说：“你的宿营方式很stylish。”他想说的话呢，其实跟那位语言简单的妇女是一样的。陌生人想做朋友，是从这种相互欣赏的表达开始的。语言有简单有复杂，说话的风格和方式也不一样，但是善意却是相同的。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">When I saw that, I deeply resonated with it. If a group of people is not afraid of their government, it's unlikely for that society to get worse. I've observed Texas and Shandong for a long time and found that the mentalities of the people in these two places are fundamentally different.</p>
-</details>
+## 沧浪之水
 
-二十多年前，我在波士顿参加一个关于中国文化的讨论。一位来自山东大学的教授（或学生）发言说：“二十一世纪是中国的世纪，不是因为经济，而是因为中国的儒家文化。”他认为，儒家文化将统一世界。当时，我看到在场的美国人脸上露出难以置信的表情。那位山大的学生则满脸通红，不知所措。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Over 20 years ago, I attended a discussion on Chinese culture in Boston. A professor (or perhaps a student) from Shandong University stated: "The 21st century will be China's century, not because of its economy, but because of its Confucian culture." He believed Confucianism would unify the world. At that moment, I saw looks of disbelief on the faces of the Americans present. The student from Shandong University turned red, at a loss for words.</p>
-</details>
-
-后来，一位名叫丹尼尔·贝尔（Daniel Bell）的加拿大政治理论家去了山东大学任教，他的中文名叫贝淡宁。他非常推崇所谓的“贤能政治”，认为山东模式是中国乃至世界的榜样。这种观点在中国，尤其是在山东，非常有市场。在传统社会里，“万般皆下品，惟有读书高”的观念根深蒂固，人们普遍认为服从政府是理所当然的。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Later, a Canadian political theorist named Daniel Bell went to teach at Shandong University. His Chinese name is Bei Danning. He highly praised what he called "political meritocracy," viewing the Shandong model as an example for China and even the world. This viewpoint is very popular in China, especially in Shandong. In that traditional society, the idea that "all pursuits are lowly, only scholarship is noble" is deeply ingrained, and people generally believe that obeying the government is natural.</p>
-</details>
-
-这种文化塑造了一种顺从的品格，人们的生活方式、价值追求都趋于单一。而现在，似乎整个中国都在变成一个“大号的山东”。得州人的心态则恰恰相反，他们不畏惧权威，这正是亚当·卡罗拉所指出的特质。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This culture shapes a character of obedience, where lifestyles and values tend to be uniform. Now, it seems as if all of China is becoming a larger version of Shandong. The mentality of Texans is the complete opposite; they are not afraid of authority, which is precisely the trait Adam Carolla pointed out.</p>
-</details>
-
-几年前，我带着枪去奥斯汀的州议会大厦。进入大楼时，你不需要经过繁琐的安检，可以直接带枪进去。门口的安保人员只是礼貌地说：“谢谢你，先生。祝您参观愉快。” 这就是得州。政府大楼里有参议院、众议院、最高法院等各种机构。政府不害怕人民，人民也不害怕政府。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">A few years ago, I took my gun to the State Capitol building in Austin. When you enter, you don't have to go through a complicated security check; you can bring your gun right in. The security guard at the entrance simply said politely, "Thank you, sir. Enjoy your visit." That's Texas. The building houses the Senate, the House of Representatives, the Supreme Court, and various other agencies. The government is not afraid of the people, and the people are not afraid of the government.</p>
-</details>
-
-### 现代游牧者：在路上寻找另一种生活
-
-导演赵婷的电影《无依之地》让更多人了解了**游牧者**（Nomad：此处指现代社会中选择不固定居所、以旅居为生活方式的人群）这个群体。我每次去科罗拉多，都会遇到这样的人。他们可能文化水平不高，生活简单，但我非常尊重他们。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Director Chloé Zhao's film, *Nomadland*, introduced more people to the community of nomads. Every time I go to Colorado, I meet people like them. They may not have a high level of education and live simple lives, but I have great respect for them.</p>
-</details>
-
-我曾遇到一位女士，她就像电影里的主角一样，脸上布满风霜，那是岁月和户外生活的印记。她和朋友两次来到我的露营车旁，用非常简单的语言称赞我的车“真整洁”。他们的词汇量可能不大，每句话不超过五个词，但他们的善意是真诚的。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">I once met a woman who was just like the protagonist in the movie, her face weathered by the elements, a testament to years of outdoor living. She and her friend came to my camper van twice, using very simple language to praise how "neat" it was. Their vocabulary might be limited, with sentences rarely exceeding five words, but their kindness was genuine.</p>
-</details>
-
-在户外，你会遇到各种各样的人。有一次，我遇到一个来自宾夕法尼亚的大家庭，他们开着巨大的房车。当别人遇到困难时，比如车辆无法启动，周围的人都会毫不犹豫地上前帮忙。这种互助精神让人感到非常温暖。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">In the outdoors, you meet all sorts of people. Once, I met a large family from Pennsylvania traveling in a huge RV. When someone runs into trouble, like their vehicle won't start, people around them will offer help without hesitation. This spirit of mutual assistance is very heartwarming.</p>
-</details>
-
-### 清水洗脸，浑水洗脚：个人选择的哲学
-
-我在美国生活了近三十年，观察到一种现象：那些选择户外生活、在路上漂泊的人，他们可能并不富裕，但他们拥有健康的身体和心态。他们选择了不同的生活方式，一种更贴近自然的活法。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">I have lived in the United States for nearly 30 years and have observed a phenomenon: those who choose an outdoor life, wandering on the road, may not be wealthy, but they possess healthy bodies and minds. They have chosen a different way of life, one that is closer to nature.</p>
-</details>
-
-得州人和山东人，他们的生活方式和价值追求截然不同。这背后是“追求幸福”（the pursuit of happiness）这个概念的不同诠释。在中文语境里，“幸福”常常被简化为“快乐”，追求物质和感官的满足。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">The people of Texas and the people of Shandong have vastly different lifestyles and values. Behind this lies different interpretations of "the pursuit of happiness." In the Chinese context, "happiness" (幸福) is often simplified to "pleasure" (快乐), a pursuit of material and sensory satisfaction.</p>
-</details>
-
-我的露营装备很简单，就是一个帐篷。我喜欢在自然中感受万物，听风声雨声，看繁星满天，这让我想起童年在农村的时光。那种感觉，就像一颗微尘融入了广阔的宇宙。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">My camping equipment is very simple, just a tent. I enjoy experiencing nature, listening to the wind and rain, and gazing at the starry sky. It reminds me of my childhood in the countryside. That feeling is like a tiny speck of dust merging into the vast universe.</p>
-</details>
-
-在旅途中，我从遇到的每个人、每件事上学习。在学校和公司里，我们习惯了某种固定的交流方式，但在路上，人与人之间的互动更加直接和真诚。我遇到过一个来自墨西哥的家庭，他们的语言简单质朴，却充满了善意。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">On my travels, I learn from every person I meet and everything that happens. In schools and companies, we get used to certain fixed ways of communication, but on the road, interactions between people are more direct and sincere. I met a family from Mexico whose language was simple and rustic, yet full of kindness.</p>
-</details>
-
-这就像科罗拉多河与红河的对比。科罗拉多河的水清澈见底，而红河的水却浑浊不堪。有人说：“清水可以洗头，浑水只能洗脚。” 这句话充满了人生智慧。每个人都在做出自己的选择，决定用什么样的“水”来洗涤自己的头脑和双脚。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This is like the contrast between the Colorado River and the Red River. The water of the Colorado is crystal clear, while the Red River's is murky. Someone once said, "Clear water can be used to wash your head, but muddy water is only good for washing your feet." This saying is full of life wisdom. Everyone makes their own choices, deciding what kind of "water" to use to cleanse their mind and their feet.</p>
-</details>
+从家里开车去科罗拉多宿营呢，要经过德克萨斯北部的大草原。德州北部草原的河流河水都是浑浊的。有一条河叫红河（Red River），红河的水有泥土的红色。但是一到科罗拉多山中呢，溪流都是清澈见底，一边是清水，一边是浊水。孟子中记述了一个小故事，还有一段华夏先民的流行歌曲：“沧浪之水清兮，可以濯我缨；沧浪之水浊兮，可以濯我足。河水清澈可以洗我帽子上的缨，河水浑浊可以洗脚。”据说孔子听到有小孩唱这首歌，说是洗帽子还是洗脚，自取之也。每个人自己说了算，个人改变不了时代。我们这代人呢，两头经历了黑暗时段，前头有个毛主席，后头有个红色基因土皇帝，中间夹着一段被叫做改革开放的希望岁月。水再浑，洗脚总是可以的，其他就算了。今天的话说完了，下期再见。
