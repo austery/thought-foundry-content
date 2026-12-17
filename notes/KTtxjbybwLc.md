@@ -1,160 +1,167 @@
 ---
-area: "geopolitics"
-category: geopolitics
-companies_orgs:
-- Huawei
-- Google
-- Amazon
-- Meta
-- Tesla
-- SpaceX
-- OpenAI
+author: 徒步的騎手•劉宗坤
 date: '2025-10-02'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-people:
-- Donald Trump
-- Albert Einstein
-- Huang Renxun
-- Sundar Pichai
-- Elon Musk
-- Lee Kuan Yew
-products_models:
-- H-1B visa
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=KTtxjbybwLc
 speaker: 徒步的騎手•劉宗坤
-status: evergreen
-summary: 当今世界的竞争核心是人才的争夺。本文深入剖析了特朗普看似矛盾的H-1B签证政策背后的政治逻辑——其本质是为保护美国本土毕业生的就业市场，而非单纯排斥移民。文章对比了美国开放体系吸引全球顶尖人才（如爱因斯坦、马斯克）的巨大优势，与中国在青年高失业率和封闭体系下面临的人才困境。通过引用李光耀的深刻洞见，揭示了为何美国在长期的人才竞争中拥有结构性的、难以撼动的根本优势。
 tags:
-- competition
-- geopolitical-strategy
-- history
-- immigration-policy
-- youth-unemployment
-title: 中美人才战：解析特朗普H-1B政策的政治逻辑与中国的无解困境
+  - talent-competition
+  - immigration-policy
+  - us-china-relations
+  - labor-market
+title: 中美人才竞争不对称：川普H1B政策与中国K签证对比
+summary: 文章认为中美人才竞争存在不对称，美国凭借综合生态吸引全球顶尖人才。川普提高H1B签证费旨在回应本国毕业生就业压力，属短期调整；中国推出K签证被指脱离本国就业现实，仅为对标美国的姿态，难以撼动美国的人才优势。
+insight: ''
+draft: true
+series: ''
+category: geopolitics
+area: geopolitics
+project: []
+people:
+  - 川普
+  - 李光耀
+  - 黄仁勋
+  - 萨蒂亚·纳德拉
+  - 桑达尔·皮查伊
+  - 伊隆·马斯克
+  - 爱因斯坦
+  - 冯·布劳恩
+companies_orgs:
+  - 华为
+  - 英伟达
+  - 微软
+  - 谷歌
+  - 特斯拉
+  - SpaceX
+  - OpenAI
+  - 亚马逊
+  - Meta
+products_models:
+  - H1B签证
+  - F1签证
+  - O1签证
+  - L1B签证
+  - K签证
+media_books:
+  - 论语
+  - 李光耀访谈录
+status: evergreen
 ---
-### 人才争夺：中美竞争的核心战场
+大家好，今天呢，我们讲一讲中国跟美国之间的一场争夺战。这场争夺战的核心不是领土，不是石油，不是芯片儿，而是世界上最宝贵的资源——人才。国与国之间的竞争呢，归根到底，是人才的竞争。
 
-今天我们来聊一聊中国与世界之间的一场争斗。这场斗争的核心不是土地、石油或芯片，而是人才。国与国之间的竞争，归根结底是人才的竞争。
+有次在国内跟一位朋友聊天儿，聊到美国，这位朋友呢，对中国各阶层的人都接触过不少，也看过不少关于美国的书，但他不属于崇美派，而且呢，他对美国的对外政策有很多怨言。记得当时他说过一句话：“只要不是太愚蠢的中国人，基本都是崇美派。很多反美的，大部分是愚蠢，小部分是假装，嘴上反美，但都是想方设法把钱和孩子弄到美国去。”
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Today, we'll talk about a battle between China and the world. The heart of this battle is not land, oil, or chips, but people—talent. The competition between countries is ultimately a competition for talent.</p>
-</details>
+看人呢，要听其言，观其行，这是中国人的古老智慧，也是正常人的一个人间常识。《论语》中记述了一段孔子的自白，他说呢：“师，吾于人也，听其言而信其行；今吾于人也，听其言而观其行。”用大白话说呢，就是我年少无知的时候，对人的态度是听他说什么我就信什么。无数次上当受骗以后呢，现在对人的态度是不但听他怎么说，还要看他怎么做。
 
-我记得有位朋友曾说过，一个国家最宝贵的资源就是人民。十多年前，我的一位朋友为他刚从清华大学毕业的儿子感到烦恼。他儿子有两个选择：一是去华为工作，二是去美国留学。他来问我的意见。我说，这根本不是一个需要纠结的问题。他儿子后来去了加州，毕业后在硅谷工作，现在已经很多年了，可以说融入了华裔美国人的精英圈层。
+不少在中国高调反美的人士呢，不是拿着美国护照，拿着美国绿卡，就是把钱和孩子都放到美国，自己在国内做反美生意。一个人相信未来在什么地方，就会把钱和孩子放在什么地方。他可以嘴上反美，糊弄点党国给他的好处，忽悠一下中国的认知金字塔底牌，靠这种舆论诈骗混吃混喝。只有年少无知的人，或者说呢，生理成年，但心理还停留在年少无知时段的那种巨婴，才会听他们说什么就信什么。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">I remember a friend once said that a country's most valuable resource is its people. Over a decade ago, a friend of mine was concerned about his son, who had just graduated from Tsinghua University. His son had two choices: work at Huawei or study in the United States. He asked for my opinion. I told him it wasn't even a question. His son later went to California, worked in Silicon Valley after graduation, and has now been there for many years, integrating into the elite circle of Chinese-Americans.</p>
-</details>
+前段时间呢，看到一个说法，说中国官府的最优质资产不是国企，而是数以亿计的蠢货。这么说呢，可能听起来有点不太厚道，但却是这个历史时段生活在中国一个没法回避的现实。有人把这种现象呢归结到教育，当然不能完全排除教育的因素，但是呢，比教育更重要的是人间常识。在墙内呢，只要你还没有丧失基本的常识，你的认知就已经超过了一多半的中国人。
 
-自上世纪九十年代以来，中美之间的人才流动一直是单向的。但在最近十年，随着中国选择与美国进行全面对抗，两国进入了实质性的竞争状态。人才争夺已经成为了一个没有硝烟的战场。
+十几年前呢，有次去北京，一位很好的老同学招待吃饭，他叫上了他的侄子。那年呢，他侄子是清华毕业。清华毕业以后有两个选择，一是去华为工作，一是去美国念研究生。他侄子问我呢，美国的种族歧视是不是问题？虽然他说话呢不像小粉红，但是显然呢，他没少受官方宣传，还有胡锡进、司马南之类的舆论诈骗这种影响。那时候呢，华为在中国，在世界上可以说都是如日中天，给他的工资也很高，他好像比较动心。他父母呢，就是普通职员，家里也没有钱，他觉得去华为一上班呢，就能挣不少钱，去美国呢，还要受到种族歧视。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Since the 1990s, the flow of talent between China and the U.S. has been largely one-way. But in the last decade, as China has chosen to engage in comprehensive competition with the United States, the two countries have entered a state of substantial rivalry. The battle for talent has become a silent battlefield.</p>
-</details>
+他问我怎么看这个问题？我说呢，我没有看法，但你自己可以简单看一下，你班里的同学当中，父母有钱的，父母当官的，他们毕业以后都去哪里？他说呢，都去了美国。我说呢，这不是个什么复杂的问题，你知道往哪里看，知道跟谁学，知道向谁看齐，你就知道该怎么做了。他后来去加州念研究生，毕业以后在硅谷工作，成家立业已经有好多年了。他可以说就是中美人才竞争中的沧海一粟。
 
-### 美国体系的“磁力”：吸引全球顶尖人才
+## 中美人才竞争的不对称
 
-美国强大的根基在于其经济、人才和治理体系。在过去一百多年里，美国利用其独特的社会制度吸引了全世界最顶尖的人才。这正是中国所缺乏的巨大优势。尽管中国拥有庞大的市场和巨大的增长潜力，但其社会体系，尤其是与美国相比，在吸引全球人才方面存在根本性的不足。
+自从1970年代末中国对外开放，中美人才竞争呢，已经持续了几十年。最近十来年呢，中国出了个红色基因土皇帝，选择跟美国正面对抗，两个国家呢，进入了事实上的冷战状态，人才竞争有了人才争夺战的味道。不过呢，这是一场不对称的争夺战，比在其他任何领域都不对称。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">America's strength is rooted in its economic, human, and governmental systems. For over 100 years, the U.S. has used its unique social system to attract the world's top talent. This is a huge advantage that China lacks. Although China has a vast market and enormous growth potential, its social system, especially when compared to the U.S., has fundamental shortcomings in attracting global talent.</p>
-</details>
+不管是软实力还是硬实力，最反映一个国家实力的是它吸引人才的能力，这是一种综合能力，也可以说反映了一个国家在政治、经济、科技、人文、语言、政策等等方面的综合生态。过去这一百年呢，美国具有最适合全世界人才成长的综合社会生态。最近几十年呢，美国吸引了大量从中国来的人才，各个领域都有。
 
-虽然中国有许多优秀的人才在美国的高科技公司和研究机构中担任要职，但个体的成功并不能改变整个社会的根本结构。一个国家真正的吸引力在于其制度的优越性。
+在刚经历过的改革开放时期呢，中国经济发展突飞猛进，市场潜力巨大，给很多人提供了快速成才、快速赚钱的机会，这是中国在急剧扩张期拥有的一个巨大优势。但是这个优势呢，弥补不了综合社会生态的恶劣，那种社会生态不适合专业人才的成长，尤其是跟美国的社会生态相比，不在一个健康水准线上。这就有了我们看到的一个现象，就是大量中国专业人才跑到美国发展。美国的大学当中，高科技公司当中，充满了中国研究人员和中国的工程师。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">While many talented individuals from China hold key positions in America's high-tech companies and research institutions, the success of individuals cannot change the fundamental structure of an entire society. A country's true appeal lies in the superiority of its system.</p>
-</details>
+中国不是不想吸引人才，他也想。问题是，问题是个别吸引人才的优惠政策没法改变整体社会生态不适合人才成长的现实。吸引人才是一个国家的综合能力，只是政策层面的优待改变不了综合能力的欠缺。
 
-我们可以简单回顾一下历史。众所周知的科学家爱因斯坦，他来自德国。再看看今天，英伟达的创始人黄仁勋来自台湾；谷歌的CEO桑达尔·皮查伊来自印度；而特斯拉和SpaceX的创始人埃隆·马斯克则来自南非。在过去几十年里，美国几乎所有重大的科技突破，从核能到互联网，再到今天的人工智能，都离不开这些来自世界各地的移民人才。可以说，没有这些全球精英，就没有今天科技领先的美国。
+大部分中国人都看过好莱坞电影，不管是真是假，都知道一点华尔街资本的故事，也都听说过一点硅谷的科技。美国在科技、文化、资本方面的成功呢，有很多因素，但是呢，支撑这种成功的基石却始终如一，始终没有变，就是吸引全世界的人才。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">We can simply look at history. The renowned scientist Albert Einstein came from Germany. Looking at today, NVIDIA's founder, Jensen Huang, is from Taiwan; Google's CEO, Sundar Pichai, is from India; and the founder of Tesla and SpaceX, Elon Musk, is from South Africa. Over the past several decades, nearly all major technological breakthroughs in the U.S., from nuclear energy and the internet to today's artificial intelligence, have been driven by these immigrant talents from all over the world. It can be said that without these global elites, there would be no technologically advanced America today.</p>
-</details>
+我们可以简单回顾一下历史，中国人都知道的美国科学家爱因斯坦，他是一位德国移民，他的理论为原子弹的诞生奠定了基础。还有美国的火箭之父冯·布劳恩，同样是一位德国移民，他把美国宇航员送上了月球。再看看今天，中国人耳熟能详的芯片巨头英伟达的创始人黄仁勋，他是位来自台湾的移民。当今微软的掌舵人萨蒂亚·纳德拉是位来自印度的移民。当今谷歌的CEO桑达尔·皮查伊也是位来自印度的移民。当今美国的首富特斯拉和SpaceX的创始人伊隆·马斯克也是位来自国外的移民，他来自南非。
 
-### 解析特朗普H-1B政策的真实意图
+过去百年当中呢，美国的每一项重大科技进步，每一项颠覆性的创新，都离不开移民的智慧和贡献。从原子弹到航天飞机，从互联网到今天人人都离不开的芯片儿，一部美国的科技史就是一部世界顶尖人才的移民史。可以毫不夸张的说，没有这些来自世界各地的人才，就没有今天的科技霸主美国，就没有今天美国的创新型经济，也就没有今天美国独一无二的军事科技。
 
-2019年，时任美国总统特朗普曾提出要大幅提高**H-1B签证**（一种非移民工作签证，允许美国雇主临时聘用从事“专业职位”的外籍专业技术人员）的申请费用。许多人将此解读为特朗普反移民、不欢迎高科技人才的信号。然而，要理解这项政策，我们不能只看表面，而应深入其背后的政治逻辑。
+过去四十年呢，中国经济迅猛发展，在产品制造、科技研发等很多领域，中美之间的差距都在缩小，这是有目共睹的。中国对美国有巨大的货物贸易顺差，美国市场上到处是中国制造的商品，但是呢，在一项关键的决定国家未来的贸易中，中国却存在着触目惊心的巨大逆差，那就是人才流向的逆差。成千上万的中国人才来美国学习、工作、定居、安家，而从美国乃至从整个世界流向中国的人才却是寥寥无几。在这场关乎国家未来的核心竞争当中呢，美国处于绝对上风。这是一场不对称的人才争夺战。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">In 2019, then-President Donald Trump proposed a significant increase in the application fees for the **H-1B visa** (a non-immigrant work visa that allows U.S. employers to temporarily employ foreign workers in specialty occupations). Many interpreted this as a sign of Trump's anti-immigrant stance and his unwelcoming attitude toward high-tech talent. However, to understand this policy, we must look beyond the surface and delve into its underlying political logic.</p>
-</details>
+## 川普的H1B政策
 
-特朗普的政策经常看似反复无常，但这并不意味着他没有长远的目标。他的行为逻辑首先是为选票服务。当时，美国科技行业正经历一轮大裁员，谷歌、亚马逊、Meta等公司解雇了成千上万的员工，导致许多美国本土毕业生就业困难。媒体大量报道了美国学生找不到工作，而科技公司却仍通过H-1B签证大量招聘外籍员工（尤其是印度籍工程师）的情况。
+今年九月，美国总统川普发布行政通告，大幅提高外国人H1B工作签证的申请费用，从过去的几千元提高到了十万美元。消息一出来呢，舆论哗然。就在几个月以前，川普还曾经表示要支持吸引国外的高科技人才。有人说呢，你看川普又变了。川普变来变去，这本身一点都不奇怪。他要是不变，那才叫奇怪。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Trump's policies often appear inconsistent, but this doesn't mean he lacks a long-term goal. His actions are primarily driven by the pursuit of votes. At that time, the U.S. tech industry was undergoing major layoffs. Companies like Google, Amazon, and Meta let go of tens of thousands of employees, making it difficult for many American graduates to find jobs. The media widely reported on the situation where American students struggled to find work while tech companies continued to hire large numbers of foreign workers, particularly Indian engineers, through the H-1B visa program.</p>
-</details>
+在以前的节目当中呢，我曾经分析过川普针对留学生的F1签证政策。今年三月呢，川普政府也是通过发布行政通告，或者说行政命令，收紧了F1学生签证。当时呢，我正在东京，一位朋友组织了一场演讲，有位中国家长忧心忡忡的问：这是不是意味着以后孩子去美国留学的大门要关上了？应该怎么办？记得我当时说呢，美国留学和工作的大门不会关上，但是呢，门槛儿可能会提高。
 
-这种舆论直接影响了政府决策。作为一个精明的政治家，特朗普需要回应这部分选民的关切。他提高H-1B申请费用的做法，就是一种简单粗暴的政治姿态，向那些为子女就业而焦虑的选民表明：“我在保护你们的工作岗位。”这是一种争取支持、稳固票仓的手段。
+我当时的建议是，你不能跟着川普的节奏变，你自己首先要有一个清晰的目标，一边为实现目标做准备，一边等着川普变。如果你今天因为他一个政策就放弃留学的计划，明天他的政策又变回去了，你怎么办？你跟着他不断改变方向的指挥棒去转，永远会被他甩在后面，被他耍的团团转。川普的本性就是变来变去，星期一是一个说法，星期五可能就是另一个说法。所以呢，问题的关键不在于川普怎么变，而是在于你要清楚的知道自己想要什么，你的长期目标是什么。如果去美国留学、工作是你和你孩子的目标，就不要因为一个随时在变的人，一项随时可能改变的政策而轻易动摇自己的目标。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">This public opinion directly influenced government policy. As a shrewd politician, Trump needed to respond to the concerns of this voter base. His move to raise H-1B application fees was a simple and direct political gesture to tell voters anxious about their children's employment: "I am protecting your jobs." It was a tactic to gain support and solidify his voter base.</p>
-</details>
+这种行政通告，这种行政命令都是临时性的，换一任总统，再发一个行政通告，再发一个行政命令就可以废除。这种事在美国历史上发生过无数次。所以呢，对于个人来讲，最重要的是要保持头脑清醒，保持定力，看清楚大的趋势，比追逐短期政策变化要重要的多。
 
-这项政策真的能阻挡顶尖人才吗？其实不然。对于谷歌这样的大公司来说，增加的这点费用微不足道。而且，美国的移民体系是多层次的。H-1B只是其中一种，对于真正杰出的人才，还有O-1签证（特殊技能人才签证）等多种渠道。特朗普的政策实际上是关上了低端劳工的门，却为顶尖人才敞开了更精准的窗。这在短期内安抚了国内情绪，但并未动摇美国吸引全球精英的根基。
+回到H1B签证费提高到十万美元这件事儿上，很多人批评这项政策，说会妨碍美国吸引急需的外国人才。这种批评当然并不是没有道理。不少国际人才，包括很多中国人才，最初的确是拿H1B签证进入美国工作的。那么川普为什么突然就提出这个看似让美国自毁长城的政策呢？川普这项政策的目的真的完全是为了排斥外国人才吗？任何政策都会有针对性。要理解川普这项政策呢，我们必须深入美国社会内部来看一看当下美国正在发生的事情，看他针对的是什么。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Does this policy actually deter top talent? Not really. For large corporations like Google, the increased fees are negligible. Furthermore, the U.S. immigration system is multi-layered. The H-1B is just one pathway; for truly exceptional individuals, there are other channels like the O-1 visa (for individuals with extraordinary ability or achievement). Trump's policy effectively closed the door for lower-skilled labor while opening a more precise window for top-tier talent. It appeased domestic sentiment in the short term without shaking the foundation of America's ability to attract global elites.</p>
-</details>
+今年呢，美国大学毕业生的就业市场可以说是寒风凛冽，尤其是曾经炙手可热的电脑专业毕业生，找一份合适的工作变得比较困难。为什么呢？因为在过去一年中，硅谷几大科技巨头，谷歌、亚马逊、微软、Meta都在进行史无前例的大裁员，成千上万的软件工程师、电脑工程师、管理人员被解雇，被推向了就业市场重新找工作。从今年春天开始呢，美国的媒体就反复报道，很多美国大学生呢找工作难，毕业即失业。到了毕业季节，一些美国媒体又报道说呢，大学毕业生找工作的难度跟新冠疫情期间差不多。
 
-### 中国的困境：高失业率与封闭的体系
+一边是本国大学毕业生找不到工作，另一边呢，美国的高科技公司却仍然通过H1B工作签证雇佣大量的外国技术劳工，其中呢，印度裔技术劳工占据了绝大多数。这引起了很多选民的不满，尤其是受到影响的毕业生，还有毕业生的家长。
 
-相比之下，中国正面临着严峻的挑战。官方数据显示，16至24岁青年失业率曾高达18.9%，创下历史新高。今年有将近1200万大学毕业生涌入就业市场。在信息严格管控的情况下，我们依然能看到大量关于年轻人“毕业即失业”的报道。
+在美国呢，民众表达不满主要有两种渠道，一是通过媒体，二是通过民意代表，就是代表他们选区的议员。媒体报道形成舆论，会间接影响政府的政策。议员或者通过立法，或者通过向行政当局施压，会直接影响政策制定。今年呢，美国大学生找工作难这种状况，显然都通过媒体报道和一些议员的言行充分反映出来了。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">In contrast, China is facing severe challenges. Official data showed that the youth unemployment rate for ages 16 to 24 once reached a record high of 18.9%. This year, nearly 12 million university graduates are entering the job market. Even with strict information control, we can still see numerous reports about young people facing unemployment right after graduation.</p>
-</details>
+美国大学毕业生找工作难，美国大公司却仍然通过H1B签证大量雇佣外国技术劳工。现在呢，我们把这两件事放在一起看，川普这项政策的针对性，还有它的直接动机就比较清楚了。作为一名政客，川普要的是选票，是政治影响力。虽然这是他的第二任，也是最后一任，他本人不需要再参加选举，但他的政治影响力是否能持续，他的政策能不能顺利实施，取决于明年的中期选举，共和党能不能保住国会参众两院的多数。如果美国大量毕业生找不到工作，而执政党无所作为，显然对明年的中期选举不利。
 
-中国最大的问题在于，它正逐渐与世界，特别是与全球贸易和市场脱钩。这种“自毁长城”的做法，导致国内就业机会萎缩，年轻人看不到希望。政府的政策，如打击教培行业和平台经济，进一步加剧了这一问题。结果是，中国不仅无法吸引外部人才，连自己培养的人才也大量流失。
+选票这是理解很多美国政策的底层逻辑，也是理解川普这项H1B签证政策的底层逻辑。他要保持政治影响力，要维持选民的支持，要保住参众两院多数，必须对眼下美国大学毕业生的就业压力做出回应。把H1B工作签证费用提高到每个十万美元，他用这种简单粗暴的方式，向那些焦虑的美国毕业生和他们的家长，做出了一种爱憎分明的姿态。我在保护你们的工作岗位，这可以说是他发布这项政策最直接，也是最现实的原因。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">China's biggest problem is its gradual decoupling from the world, especially from global trade and markets. This practice of "destroying its own great wall" has led to shrinking domestic job opportunities, leaving young people with little hope. Government policies, such as cracking down on the education and tech platform industries, have further exacerbated the problem. As a result, China is not only failing to attract external talent but is also losing the talent it cultivates.</p>
-</details>
+这项政策呢，让不少人痛心疾首，说这是美国科技领先地位的终结，是把国际人才竞争力拱手让给其他国家，拱手让给中国。那么这项政策真的会让美国在人才竞争中失去优势吗？现实永远比纸上的分析要复杂的多。这项政策呢，对美国的小公司和初创企业影响可能比较大一些，因为他们的财力有限，难以承担高昂的签证费用。但是呢，对于那些真正吸收顶尖人才的科技巨头来说，影响微乎其微。你觉得谷歌、苹果、微软会在乎为一个顶尖工程师多付十万美元吗？这对他们来说不过是九牛一毛。更何况呢，这些大公司国际化的程度很高，在很多国家都有分布，他们拥有强大的法务团队和丰富的资源，他们的工具箱中有足够的工具来应对这项政策。
 
-### 李光耀的远见：为何美国拥有终极优势
+美国的外国劳工签证系统本身呢，就是个十分复杂的工具箱，H1B签证只是其中的一个工具。对于那些真正顶尖的有特殊才能的外国人才，美国还有其他更高级的通道，比如说被称为杰出人才签证的O1签证，或者专门为跨国公司内部调动高级技术人员准备的L1B签证。这些签证的大门始终为那些拥有一般美国劳动力所不具备的特殊才能的精英技术人员敞开着。这些年呢，美国不少公司早就在大量使用这两种签证。川普的这项政策呢，与其说是要关上外国技术劳工的大门，不如说是抬高了入门级外国技术劳工的准入门槛。
 
-在这里，我想引用新加坡前总理李光耀的观点。他曾对未来世界格局做出过深刻的分析。他认为，在未来上百年内，中国在科技上难以超越美国。他提出了两个核心论点。
+现在呢，我们能看到的是，这项通过行政通告发布的政策，在关键细节上都是语言不详，大部分人还在猜测一些实施细则将会是什么样的。跟其他简单粗暴的政策一样，在实施中如果出现了棘手问题，很可能就会做出调整。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Here, I want to quote the former Prime Minister of Singapore, Lee Kuan Yew. He once offered a profound analysis of the future world order. He believed that China would find it difficult to surpass the United States in technology within the next century. He raised two core arguments.</p>
-</details>
+另外呢，我们必须明白一个人间常识，决定国际人才流向的最终是工作机会，而不是签证本身。签证只是一张门票，而真正吸引人的是拿着这张门票进门以后去从事的工作。外国技术劳工千方百计的想拿到H1B签证来美国工作，其中最重要的一个原因，是因为这里有全球最好的、薪水最高的、最富有挑战性的工作岗位。
 
-第一，人才库的规模。李光耀说，美国是从全球70亿人中筛选最顶尖的人才，而中国只能从自己的14亿人中选拔。这两个模式孰优孰劣，一目了然。美国能汇集全世界的智慧和财富，而中国的人才来源则相对单一。
+其他国家，比方说加拿大、澳大利亚、英国，还有欧洲一些国家，都说要抓住川普这项政策创造的机会，推出自己的优惠政策，吸引拿不到美国签证的外国工程师。但是这能从根本上动摇美国在国际人才竞争中的地位吗？可以说很难。比方说呢，一位顶尖的AI工程师，他的梦想是在谷歌、在OpenAI工作，而不是去一个在科技研发上处于二线国家的公司。即便他因为H1B工作签证的问题，暂时去了其他的国家，那也有可能只是一个权宜之计，一个跳板。不少外国工程师以前也是这样做的，他们暂时拿不到美国的工作签证，就在其他国家一边工作一边等待，等待美国劳动力市场好转，等待签证政策放宽，等待更多的签证名额。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">First, the size of the talent pool. Lee Kuan Yew said that America selects the best talent from a global population of 7 billion people, whereas China can only select from its own population of 1.4 billion. The superiority of one model over the other is clear. The United States can gather the world's intelligence and wealth, while China's talent sources are relatively limited.</p>
-</details>
+所以呢，我们必须记住，起决定作用的是工作，是产业生态，是那个能够让外国人才施展才华、实现价值的巨大平台。只要这个平台还在，只要美国依然是世界科技创新的中心，它对全球人才的吸引力就不会减弱，就不会消失。
 
-第二，语言的优势。美国使用英语，这是全球通用语言。李光耀从一个非常务实的角度分析，他认为英语在表达精确、逻辑严谨的科学和法律概念方面，比中文更具优势。我并非语言学家，但根据个人经验，用中文进行复杂的逻辑阐述，确实比用英语更具挑战性。
+从工作这个根本点出发，我们可以说，川普这项短期的工作签证政策，短到什么程度，长到什么程度，取决于美国大学毕业生的就业市场，取决于美国对外国技术劳工的需求情况。如果美国大学毕业生就业市场转向强劲，这项政策注定将会是短命的。相反呢，如果美国经济下行，大学毕业生就业情况持续恶化，这项政策就会持续的长一些。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Second, the advantage of language. The United States uses English, which is the global lingua franca. From a very pragmatic perspective, Lee Kuan Yew analyzed that English has an advantage over Chinese in expressing precise, logically rigorous scientific and legal concepts. I am not a linguist, but based on personal experience, conducting complex logical arguments in Chinese is indeed more challenging than in English.</p>
-</details>
+在这里呢，还想给大家解释一点，就是H-1B工作签证并不是专属的人才签证，而是普通的技术劳工签证。一些评论家把H-1B签证跟美国的人才政策划等号，并不准确。实际上呢，H-1B签证本来对外国受益人的要求就不算高，本科毕业的入门级工程师就可以申请。在美国技术劳工短缺的时段，它确实帮助美国填补了大量的就业市场空缺。但是现在呢，就像我们前面讲的，美国整体技术劳工市场不但不短缺，反而处于饱和状态。几大科技巨头都在成千上万的裁员，在这样的就业环境当中呢，川普推出这项政策，也可以说是一种应急性的调整。
 
-语言、文化和社会制度这三个因素，共同决定了一个国家吸引全球人才的能力。这正是美国最根本的优势所在。特朗普的短期政策或许会带来一些波动，但只要美国的开放体系不变，它在全球人才竞争中的领先地位就难以被撼动。而中国，如果继续沿着封闭的道路走下去，其面临的挑战将会越来越大。
+## 中国的K签证
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">These three factors—language, culture, and social system—collectively determine a country's ability to attract global talent. This is America's most fundamental advantage. Trump's short-term policies may cause some fluctuations, but as long as America's open system remains intact, its leading position in the global talent competition will be difficult to challenge. As for China, if it continues on its path of isolation, the challenges it faces will only grow larger.</p>
-</details>
+川普推出这项政策以后呢，发生了一件有意思的事，不是发生在美国，而是发生在中国。今年早些时候，中国媒体报道说，中国政府要推出一种K签证，吸引外国人才。川普大幅提高H-1B签证费用的政策刚一发布，中国媒体就高调宣传K签证，说是呢，要跟美国争夺国际人才。
+
+中国的这个K签证听起来很有道理，吸引外国人才当然不会错，可以说永远正确。但是仔细看一下它针对的问题就有点滑稽。我们可以做个简单的对比，川普的H-1B政策是针对美国技术劳工市场饱和、大公司裁员、本国应届毕业生找工作难这些尖锐的社会现实问题而推出的。暂且不论这个政策背后可能有的排外动机，还有这种简单粗暴的做法可能造成的副作用，至少呢，它不是无底放式，它有具体的现实问题要解决。
+
+那么中国在这当口推出K签证政策，又是针对什么具体现实问题呢？是为了解决中国的就业问题吗？让我们看看中国的就业市场。今年八月，中国政府公布的就业数据显示呢，16岁至24岁的青年失业率是百分之18.9，创造了中国青年失业率的历史新高，在全世界主要国家中遥遥领先，比美国青年失业率高数好几倍。这个失业率数据还不包括在校的大学生。今年呢，中国大学毕业生的人数是一千两百二十二万人。
+
+中国媒体报道负面新闻都是受到严格的限制，但是呢，即便是在这种严格的限制下，仍然出现了大学毕业生面临巨大就业压力、找工作难这种报道。自媒体上更是一片哀嚎，很多人毕业即失业，找不到专业对口的工作，只能暂时打零工或者回家啃老。因为政治原因，中国官方不公布应届大学毕业生的就业率和失业率。外界从各种媒体和自媒体披露的信息来推测呢，可能有数以百万计的大学毕业生，包括大量数理化、工程技术专业的毕业生，找不到对口的工作，涌向就业市场。
+
+大家可以想一想，在本国大学毕业生这样严峻的就业状况下，中国推出了要从外国，尤其是从印度大规模引进技术劳工的K签证政策，这是不是吃错药了？本国数以百万计的大学毕业生都找不到工作，饭碗都不够分，他却选在这个时候向国外技术劳工开放就业市场，请外国技术劳工来跟本国大学毕业生争饭碗。
+
+这个本来想拿来热炒的K签证，与其说是一项要解决现实问题的政策，不如说是一种假大空的政治姿态，一种为了对标美国政策而做出来的给上面看的样子工程。它最大的问题就是完全脱离了本国的社会现实，尤其是就业市场的现状。这种脑残政策一出台就遭到了中国年轻人在网络上激烈的反对和嘲讽，这一点都不奇怪。
+
+说到底呢，中国官府在推出这种政策，在大力宣传这种政策的时候呢，眼睛盯的并不是本国的就业市场，而是美国，他要对标美国，做出跟美国搞人才竞争的姿态，但他又没有资格在人才竞争中对标美国，东施要对标西施，结果就是荒诞。这出荒诞剧呢，充分反映了中国跟美国在人才竞争中的巨大差距。这根本就不是一场对称性的争夺战。
+
+从这二十多年的情况来看呢，无论中国投入多少钱，出台多少听起来很美好的政策，它能吸引到的主要还是那些在海外学习工作以后选择回国的海归人员。在过去经济蒸蒸日上的时段，改革开放高歌猛进的时段都是这样。在今天经济下行、政治环境日益恶劣的情况下，想要大规模的吸引非海归的外国人才，完全是异想天开。
+
+## 李光耀的看法
+
+其实呢，中国在国际人才竞争中的劣势，这并不是一个新话题，而是一个老生常谈的话题。在这里呢，我想引用新加坡前总理李光耀的说法。前些年呢，我在读李光耀访谈录和传记的时候，对他的一个判断印象极为深刻。按照他的分析呢，在可预见的未来，中国可以依靠庞大的经济体量，把周边的国家吸入以他为中心的经济圈，但是在科技方面，在军事方面，一百年都没有希望超过美国。
+
+李光耀不是个只会说大话的人，他以务实著称。他看到了中国的优势是体量大，但是体量大本身呢，并不为科技发展提供优势。他指出了中国科技发展有两个难以逾越的障碍，第一就是人才，第二是语言。
+
+就第一点来讲呢，李光耀说，美国是从全世界六十亿人中选拔最顶尖的人才，而中国呢，顶多是从自己的十三亿人中选拔人才。他说这句话的时候呢，世界人口是六十亿。李光耀说的这句话非常形象，也非常残酷。美国是从全球精英人才中万里挑一，包括从中国的精英人才中挑选，而中国呢，只是从中国人中挑选，包括从留学工作以后海归的中国人中挑选。而大部分出国留学的顶尖中国人才，并没有选择海归，而是选择留在了美国，留在了海外。中国和美国这两种人才选拔模式的竞争力，哪个高哪个低，不用多说，用常识就可以做出简单的判断。
+
+拥有顶尖专业才能的人和拥有巨额财富的人，是这个星球上最宝贵也是最稀缺的两种人才资源。中国的这两种稀缺人才，大部分用脚投票，决定自己的流向。一个国家各行业各领域精英的流进流出，决定着国家的未来。所以呢，要判断一个国家的未来，有一个非常简单的办法，就是看全世界最优秀的人才从哪里流出来，流向哪里。李光耀生前反复强调这一点。
+
+几年前呢，国内一位研究国际人才流动的学者曾经问我，中国和美国在吸引外国人才方面到底有什么本质的不同？我当时开了个玩笑，我说呢，外国顶尖人才来到美国，感觉更像是和这个国家建立一种夫妻关系，他们在这里安家落户，长久生活，生儿育女，把自己的未来就跟这个国家的未来绑定了。而外国人才去中国呢，包括很多海归的中国人回到中国，跟中国更像是一种一夜情，甚至嫖娼这样一种关系。该给钱的给钱，该拿钱的拿钱，各取所需，完事儿了走人。当然也有个别例外，但是那种例外并不多，并没有什么代表性。
+
+李光耀晚年的时候呢，面对中国的这个问题，他觉得无解。在这种封闭的非移民的文化和社会环境当中，中国怎么跟美国竞争世界一流人才呢？这十来年，又加上李光耀已经看不到的越来越恶劣的政治环境，中国的人才竞争力不但没有上升，反而急剧下降。
+
+李光耀讲到中国在国际人才竞争中的第二个障碍就是语言。美国人用英语，那是世界通用语言，而世界上呢，除了中国、台湾、新加坡，其他国家没有多少人说中文，用中文，也没有多少外国人学中文。李光耀是从一个非常现实、非常功利的角度来看待语言问题。他比较过中文和日文，特别是这两种语言在科学表达上的能力。在他看来呢，日文已经完成了语言的现代化，他通过大量引进翻译和创造新词，可以跟英文一样清晰准确的表达精细的科技概念和复杂的逻辑推理。而中文在这方面呢，还没能完全做到。
+
+很多用中文和英文都写过科研论文的人，可能对李光耀的说法或多或少都会有同感。用中文去清晰准确的表达一个复杂的科学概念和推理过程，相当困难。我们经常需要深造词汇，使用一些模棱两可的表达方式，而这些呢，都是误解和歧义的源泉。我不是语言专家，但我个人在哲学和法律方面的写作经验表明，用中文来组织和表达严谨的富有条理的逻辑思维，确实比用英文要困难得多。从这个角度来看呢，我觉得李光耀的观察有他的道理。
+
+当然，每个人都爱自己的母语，这是一种天然的朴素的感情。中文是我的母语，它承载着我很多的记忆和情感。我也一直努力，希望能把中文写好用好，不糟蹋这种古老又充满潜力的语言。但这并不妨碍我能理性的承认，它在某些特定领域，比如在现代科学表述上，在逻辑思维表达上，确实存在着不容易克服的缺陷。这种缺陷在跟英文的比较中尤其明显。
+
+语言的特性、文化的底色、社会的结构，还有一切以控制人为目标的集权政治，这些深层次的因素共同决定了中国很难成为一个能够吸引外国人才安家落户的地方。几年前，国内一位知名的企业家曾经公开感叹，全球的顶尖人才正在持续流失，而他们最终都流向了美国。这一直都是中美人才竞争中一个最基本的现实。
+
+## 小结
+
+说到这里呢，我们回到今天话题的起点，做个小结。川普政府为了应对美国的就业市场变化，出台了一项争议性很强，但有它现实逻辑的政策，限制外国技术劳工流入，优先解决本国技术劳工的就业问题，尤其是本国大学毕业生的就业问题。同时呢，中国也推出了一项对标政策，它不是为了解决国内大学毕业生的就业问题，而是要恶化本来已经相当严峻的中国青年人的就业市场。
+
+川普政府的这项政策简单粗暴，可以预见的是呢，在实施过程中会出现很多棘手问题。而中国的政策不但脑残，而且是直接自残。说它脑残呢，是因为它针对的不是本国迫在眉睫的青年就业问题，它眼睛盯着的是美国，是要对标美国，是要做出一种跟美国争夺人才的政治姿态。说它自残呢，是因为它在给本来就已经失业率高企的本国就业市场雪上加霜，它给那些本来毕业就等于失业的中国年轻人的伤口上又撒了一把盐。
+
+今天的话说完了，下期再见。
