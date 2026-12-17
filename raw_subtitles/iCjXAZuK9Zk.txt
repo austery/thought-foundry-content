@@ -1,0 +1,15854 @@
+You
+ think
+ about
+ what
+ an
+ LLM
+ is
+ today,
+
+
+it's
+ a
+ model
+ of
+ a
+ very
+ old
+ and
+ very
+
+
+experienced
+ person.
+ I
+ mean,
+ it's
+ been
+
+
+exposed
+ to
+ everything.
+ Like
+ no
+ one
+ has
+
+
+that
+ level
+ of
+ experience.
+ It's
+
+
+absolutely
+ drowning
+ in
+ dogma.
+ The
+ more
+
+
+that
+ I
+ feed
+ you
+ great
+ creative
+ output,
+
+
+even
+ your
+ own
+ great
+ creative
+ output,
+ the
+
+
+more
+ that
+ you're
+ reinforcing,
+ mimicking
+
+
+past
+ creative
+ acts.
+ But
+ that's
+ the
+ wrong
+
+
+lesson
+ when
+ it
+ comes
+ to
+ creativity.
+
+
+Creativity
+ is
+ all
+ about
+ diverging
+ away
+
+
+from
+ the
+ past.
+ An
+ important
+ property
+ of
+
+
+open-ended
+ systems
+ is
+ that
+ they
+ tend
+ to
+
+
+get
+ more
+ interesting
+ the
+ longer
+ you
+ run
+
+
+them.
+ And
+ so
+ that's
+ a
+ holy
+ grail,
+ I
+
+
+think,
+ not
+ just
+ for
+ AI,
+ but
+ for
+ computer
+
+
+science,
+ like
+ a
+ program
+ that's
+ never
+
+
+worth
+ turning
+ off.
+
+
+>> That
+ is
+ Kenneth
+ Stanley,
+ a
+ top
+ AI
+
+
+researcher
+ and
+ a
+ pioneer
+ of
+
+
+open-endedness,
+ [music]
+ the
+ study
+ of
+ how
+
+
+to
+ make
+ AI
+ endlessly
+ creative.
+ Ken
+ has
+
+
+been
+ leading
+ that
+ research
+ first
+ at
+
+
+OpenAI
+ and
+ now
+ at
+ LaLa
+ Sciences,
+ and
+ he
+
+
+co-wrote
+ the
+ cult
+ classic
+ book,
+ Why
+
+
+Greatness
+ Cannot
+ Be
+ Planned.
+ In
+ this
+
+
+episode,
+ we
+ talk
+ about
+ one
+ of
+ the
+ big
+
+
+questions
+ of
+ our
+ time.
+ AI
+ has
+ had
+
+
+incredible
+ scientific
+ breakthroughs
+ over
+
+
+the
+ last
+ few
+ months,
+ like
+ Navier
+ Stokes
+
+
+and
+ the
+ Riemann
+ hypothesis,
+ but
+ can
+ it
+
+
+really
+ invent?
+ I'm
+ Mat
+ Turk,
+ and
+ this
+ is
+
+
+the
+ ML
+ podcast.
+
+
+Ken,
+ welcome.
+
+
+>> Thank
+ you.
+ Very
+ happy
+ to
+ be
+ here.
+
+
+>> All
+ right,
+ so
+ we
+ are
+ going
+ to
+ talk
+ about
+
+
+what
+ is
+ uh
+ perhaps
+ one
+ of
+ the
+ most
+
+
+interesting
+ and
+ important
+ topics
+ in
+
+
+frontier
+ AI
+ right
+ now,
+ which
+ is
+ the
+
+
+general
+ question
+ of
+ um
+ uh
+ whether
+ AI
+ can
+
+
+really
+ invent.
+ So
+ to
+ set
+ the
+ stage,
+ uh
+
+
+when
+ it
+ comes
+ to
+ AI,
+ why
+ does
+ creativity
+
+
+and
+ inventiveness
+ matter?
+
+
+>> Well,
+ creativity
+ and
+ invention
+ matter
+ a
+
+
+lot
+ because
+ ultimately,
+ when
+ we
+ talk
+
+
+about
+ intelligence,
+ you
+ think
+ about
+ why
+
+
+why
+ is
+ intelligence
+ important?
+
+
+Um
+ I
+ think
+ about
+ what
+ do
+ we
+ actually
+
+
+remember
+ that
+ people
+ do
+ as
+ a
+ result
+ of
+
+
+their
+ intelligence?
+ Like
+ what
+ is
+ your
+
+
+legacy?
+ What
+ will
+ you
+ be
+ remembered
+ for?
+
+
+And
+ it's
+ almost
+ always
+ creative
+ acts.
+ I
+
+
+mean,
+ it's
+ it's
+ not,
+ for
+ example,
+ test
+
+
+scores,
+ um
+ you
+ know,
+ how
+ well
+ you
+ can
+
+
+answer
+ difficult
+ test
+ questions.
+ Um
+ it's
+
+
+something
+ that
+ you
+ created.
+
+
+[clears throat]
+ Um
+ and
+ uh
+ we're
+
+
+surrounded
+ by
+ our
+ creative
+ legacy.
+
+
+I
+ mean,
+ all
+ the
+ inventions
+ including
+
+
+like
+ the
+ screen
+ that
+ we're
+ looking
+ at,
+
+
+the
+ camera
+ that
+ we're
+ looking
+ into
+ is
+
+
+all
+ creative
+ legacy
+ of
+ someone
+ and
+ many
+
+
+people
+ who
+ had
+ many
+ ideas.
+ But
+ also
+
+
+obviously
+ in
+ the
+ arts
+ and
+ the
+ humanities
+
+
+as
+ well
+ and
+ other
+ areas.
+
+
+Um
+ everything
+ that
+ we
+ remember
+ and
+
+
+everything
+ that
+ matters
+ is
+ a
+ creative
+
+
+product.
+ So
+ it's
+ a
+ pretty
+ important
+ part
+
+
+of
+ the
+ intelligence
+ of
+ humans
+ and
+ being
+
+
+human.
+ And
+ so
+ arguably,
+ if
+ AI
+ lacked
+
+
+that,
+ it's
+ missing
+ something
+ big
+ in
+ what
+
+
+we
+ mean
+ to
+ be
+ intelligent.
+
+
+>> And
+ it,
+ it's
+ a
+ really,
+ um,
+ interesting
+
+
+moment
+ in
+ time
+ to,
+ uh,
+ have
+ this
+
+
+conversation
+ in,
+ in
+ general,
+ because,
+
+
+um,
+ you
+ know,
+ if
+ you
+ had
+ asked
+ people,
+
+
+uh,
+ maybe
+ two
+ or
+ three
+ years
+ ago,
+ I
+
+
+think
+ the,
+ the
+ dominant
+ perception
+ of,
+
+
+um,
+ early
+ LLM
+ systems
+ was
+ that,
+ um,
+ yes,
+
+
+they
+ were
+ trained
+ on
+ all
+ of
+ the
+ internet
+
+
+and
+ then
+ some
+ synthetic
+ data.
+ Therefore,
+
+
+uh
+ they
+ had
+ all
+ the
+ knowledge
+ in
+ the
+
+
+world,
+ but
+ their
+ their
+ main
+ uh
+ output
+
+
+was
+ to
+ regurgitate
+ what
+ somebody
+ else
+
+
+had
+ created
+ in
+ the
+ history
+ of
+ mankind
+
+
+effectively.
+
+
+Uh
+ but
+ fast
+ forward
+ to
+ today
+ and
+
+
+especially
+ the
+ last
+ few
+ weeks,
+ uh
+ AI
+ has
+
+
+had
+ some
+ pretty
+ amazing
+ breakthroughs.
+
+
+So
+ in
+ mathematics
+ in
+ particular,
+ so
+
+
+Navier
+ Stokes,
+ the
+ Riemann
+ hypothesis,
+
+
+which
+ uh
+ seems
+ to
+ be
+ proven,
+ it's
+ not
+
+
+completely
+ official,
+ but
+ it
+ seems
+ very
+
+
+close.
+ So
+ what
+ what
+ what
+ do
+ you
+ make
+ of
+
+
+that?
+ Are
+ are
+ those
+ discoveries
+ a
+ a
+ form
+
+
+of
+ creativity
+ or
+ not?
+
+
+>> Yeah,
+ so
+ I
+ think
+ maybe
+ one
+ of
+ the
+ main
+
+
+sources
+ of
+ confusion
+ in
+ discussion
+ of
+
+
+creativity
+ in
+ AI
+ has
+ been
+ this
+ idea
+ that
+
+
+it's
+ binary.
+
+
+It's
+ like
+ you
+ [snorts]
+ either
+ have
+
+
+creativity
+ or
+ you
+ don't
+ have
+ creativity
+
+
+or
+ then
+ these
+ statements,
+ these
+ blanket
+
+
+statements
+ like
+ AI
+ cannot
+ do
+ this
+ or
+
+
+creativity
+ usually
+ is
+ the
+ thing.
+ I
+ mean,
+
+
+part
+ of
+ the
+ reason
+ for
+ people
+ wanting
+ to
+
+
+say
+ that
+ is
+ because
+ obviously
+ it
+ we
+ feel
+
+
+like
+ it's
+ one
+ of
+ the
+ last
+ bastions
+ of
+
+
+human
+ dominance
+ and
+ we
+ don't
+ want
+ to
+
+
+give
+ that
+ up
+ psychologically.
+
+
+Um
+ but
+ you
+ know,
+ if
+ if
+ you
+ just
+ try
+ to
+
+
+take
+ a
+ sober
+ view
+ of
+ things
+ and
+ just
+
+
+look
+ at
+ what's
+ going
+ on,
+ obviously
+
+
+creativity
+ is
+ a
+ continuum.
+ [snorts]
+ Um
+
+
+and
+ there
+ can
+ be
+ degrees
+ of
+ creativity.
+
+
+Um
+ and
+ in
+ fact,
+ creativity
+ isn't
+ even
+
+
+that
+ well
+ defined.
+ Uh
+ there's
+ a
+ lot
+ of
+
+
+disagreement
+ on
+ what
+ it
+ even
+ means.
+ Um
+
+
+and
+ so
+ it's
+ not
+ really
+ clear
+ what
+ we
+
+
+would
+ mean
+ when
+ we
+ say
+ it
+ cannot.
+ Like
+
+
+it
+ cannot
+ come
+ out
+ with
+ something
+
+
+interesting
+ at
+ all?
+ Like
+ it
+ cannot
+ say
+
+
+anything
+ novel
+ at
+ all?
+ Like
+ that
+ doesn't
+
+
+seem
+ reasonable
+ uh
+ to
+ believe
+ that.
+ So
+
+
+it
+ seems
+ like
+ we're
+ talking
+ about
+
+
+something
+ like
+ a
+ bit
+ ephemeral,
+ like
+
+
+this
+ this
+ amazing
+ magical
+ thing
+ that
+
+
+humans
+ have.
+ Um
+ I
+ think
+ rather
+ the
+ right
+
+
+way
+ to
+ think
+ about
+ it
+ is
+ um
+ creativity
+
+
+has
+ to
+ do
+ with
+ impact.
+ Has
+ to
+ do
+ with
+
+
+impacting
+ other
+ people,
+ um
+ which
+ is
+ a
+
+
+subjective
+ thing.
+ That's
+ why
+ it's
+ hard
+
+
+to
+ pin
+ down
+ and
+ make
+ a
+ concrete
+ formal
+
+
+definition
+ of
+ it.
+ Um
+ like
+ you
+ have
+ an
+
+
+interesting
+ and
+ novel
+ idea
+ with
+ respect
+
+
+to
+ other
+ people.
+ They're
+ the
+ one
+ who
+
+
+decide
+ whether
+ it's
+ interesting.
+ Um
+ and
+
+
+clearly
+ AI
+ can
+ do
+ that
+ sometimes.
+ Um
+ and
+
+
+I
+ think
+ that
+ the
+ recent
+ mathematics
+
+
+results
+ qualify
+ obviously
+ as
+ being
+
+
+interesting
+ um
+ and
+ having
+ impact
+ on
+
+
+people's
+ thinking.
+
+
+Um
+ so
+ in
+ some
+ sense
+ I
+ would
+ say
+ yes,
+ it
+
+
+it
+ can
+ be
+ creative.
+ I
+ think
+ the
+ question
+
+
+though
+ is
+ whether
+ it
+ has
+ the
+ ability
+ to
+
+
+be
+ creative
+ at
+ the
+ same
+ level
+ of
+
+
+efficiency
+ and
+ have
+ the
+ same
+ kind
+ of
+
+
+piercing
+ insight
+ as
+ humans
+ at
+ their
+ best
+
+
+in
+ a
+ consistent
+ manner
+ across
+ many
+
+
+fields.
+
+
+Um
+ and
+ there
+ of
+ course
+ it's
+ going
+ to
+
+
+vary
+ by
+ field.
+ Obviously
+ it's
+ it's
+
+
+moving
+ quickly
+ in
+ mathematics,
+ more
+
+
+quickly
+ than
+ in
+ other
+ fields
+ for
+ reasons
+
+
+that
+ are
+ understood,
+ like
+ verification
+
+
+is
+ easier.
+
+
+Um
+ but
+ it's
+ um
+ it's
+ not
+ currently,
+ I
+
+
+think
+ uh
+ [clears throat]
+ in
+ my
+ view,
+ AI
+
+
+is
+ not
+ currently
+ able
+ across
+ fields
+ to
+
+
+match
+ humans
+ when
+ they're
+ at
+ their
+ best
+
+
+in
+ terms
+ of
+ the
+ efficiency
+ of
+ creative
+
+
+output.
+ And
+ by
+ efficiency
+ I
+ just
+ mean
+
+
+that
+ AI
+ does
+ produce
+ a
+ lot
+ of
+ slop.
+ Um
+
+
+and
+ so
+ a
+ high
+ percentage
+ of
+ its
+ yield,
+
+
+you
+ could
+ say,
+ isn't
+ that
+ interesting
+
+
+actually,
+ which
+ is
+ just
+ a
+ a
+ thing
+ that
+
+
+you
+ can
+ subjectively
+ see.
+ Like,
+ if
+ you
+
+
+ask
+ it
+ for
+ ideas,
+ like,
+ a
+ lot
+ like,
+ you
+
+
+just
+ kind
+ of
+ get
+ drowned
+ in
+ ideas
+ that
+
+
+are,
+ like
+ pseudo,
+ interesting,
+ but,
+
+
+like,
+ they
+ don't
+ really
+ make
+ sense.
+ And,
+
+
+um,
+ of
+ course,
+ there
+ may
+ be
+ some
+ secret
+
+
+models
+ hidden
+ behind
+ the
+ frontier
+ labs
+
+
+we
+ don't
+ know
+ about,
+ but,
+ you
+ know,
+ most
+
+
+people's
+ experience
+ with
+ the
+ frontier
+ is
+
+
+kind
+ of
+ like
+ it's
+ not
+ really
+ that
+ great
+
+
+consistently,
+ but
+ maybe
+ once
+ in
+ a
+ while
+
+
+there's
+ something.
+ But
+ humans
+ aren't
+
+
+really
+ like
+ that.
+ I
+ mean,
+ humans
+ they
+
+
+they
+ tend
+ not
+ to
+ produce
+ things,
+ at
+
+
+least
+ not
+ out
+ of
+ their
+ mouths,
+ um
+ that
+
+
+are
+ like
+ 90%
+ of
+ the
+ time
+ kind
+ of
+ like
+
+
+pseudo
+ interesting
+ slop.
+ Um
+ now
+ there
+
+
+may
+ be
+ some
+ people
+ that
+ you
+ would
+ say
+
+
+are
+ like
+ that,
+ but
+ I'm
+ talking
+ about
+
+
+people
+ at
+ their
+ best
+ at
+ the
+ forefront
+ of
+
+
+their
+ field.
+ It's
+ just
+ not
+ the
+ way
+ it
+
+
+works.
+ Um
+ so
+ there's
+ some
+ kind
+ of
+
+
+difference
+ between
+ the
+ our
+ efficiency
+ of
+
+
+creative
+ generation
+ and
+ the
+ AI's
+
+
+efficiency
+ of
+ creative
+ generation.
+ And
+
+
+I'm
+ assuming
+ that
+ the
+ AI
+ is
+ overcoming
+
+
+its
+ inefficiency
+ in
+ cases
+ like
+ the
+
+
+Riemann
+ hypothesis
+ because
+ of
+ compute.
+
+
+Um
+ which
+ is
+ a
+ really
+ interesting
+ thing,
+
+
+you
+ know,
+ because
+ like
+ if
+ you
+ think
+
+
+about
+ that
+ there's
+ like
+ kind
+ of
+ two
+
+
+elements
+ in
+ creativity,
+ it's
+ the
+
+
+efficiency
+ of
+ your
+ insight,
+ but
+ also
+ the
+
+
+amount
+ of
+ ideas
+ that
+ you
+ can
+ actually
+
+
+try
+ and
+ verify
+ over
+ time.
+
+
+Um
+ you
+ know,
+ those
+ two
+ things,
+ one
+ of
+
+
+those
+ can
+ actually
+ uh
+ make
+ up
+ for
+ the
+
+
+other
+ one.
+ Um
+ and
+ so,
+ you
+ know,
+ if
+
+
+something
+ through
+ just
+ random
+ string
+
+
+generation,
+ like
+ the
+ worst
+ brute
+ force
+
+
+idea
+ of
+ all,
+ like
+ just
+ by
+ accident
+
+
+generated
+ an
+ interesting
+ idea,
+ um
+ we
+
+
+could
+ debate
+ forever
+ about
+ whether
+ it
+
+
+was
+ a
+ creative
+ act.
+ You
+ can
+ say
+ it
+ did
+
+
+it
+ the
+ wrong
+ way.
+ But
+ usually
+ we
+ don't
+
+
+think
+ about
+ things
+ that
+ way,
+ like
+ when
+
+
+we
+ just
+ look
+ at
+ the
+ artifact,
+ we
+ just
+
+
+say,
+ oh,
+ it's
+ it's
+ creative
+ because
+ I
+
+
+like
+ the
+ artifact.
+ So
+ like
+ how
+ it
+
+
+happened
+ um
+ is
+ usually
+ more
+ fuzzy.
+ We're
+
+
+not
+ really
+ sure.
+ I
+ mean,
+ I
+ don't
+ we
+
+
+don't
+ have
+ full
+ introspective
+ access.
+ Um
+
+
+and
+ so
+ we
+ don't
+ usually
+ get
+ into,
+
+
+although
+ we
+ we
+ do
+ in
+ AI,
+ but
+ in
+ in
+
+
+general
+ like
+ um
+ polite
+ conversation,
+ you
+
+
+don't
+ get
+ into
+ hair
+ splitting
+
+
+disagreements
+ about
+ whether
+ the
+ process
+
+
+itself
+ qualified
+ as
+ creative
+ even
+ though
+
+
+the
+ artifact
+ itself
+ was
+ creative.
+
+
+Um
+ but
+ this
+ is
+ I
+ think
+ what
+ we're
+
+
+getting
+ down
+ to
+ here
+ is
+ the
+ processes
+
+
+behind
+ it
+ and
+ we're
+ hoping
+ to
+ increase,
+
+
+I
+ think
+ within
+ AI,
+ the
+ efficiency
+ of
+
+
+insight
+ um
+ because
+ that
+ would
+ actually
+
+
+require
+ a
+ lot
+ less
+ compute.
+ And
+ in
+
+
+fields
+ where
+ you
+ can't
+ just
+ do
+ really
+
+
+almost
+ free
+ verification,
+ the
+ efficiency
+
+
+of
+ insight
+ becomes
+ much
+ more
+ important.
+
+
+Like
+ if
+ it's
+ expensive
+ to
+ verify
+ the
+
+
+quality
+ of
+ a
+ creative
+ artifact,
+ then
+ you
+
+
+can't
+ just
+ try
+ tons
+ of
+ things
+ um
+ because
+
+
+it's
+ too
+ expensive.
+
+
+>> So,
+ as
+ we
+ try
+ to
+ define
+ creativity
+ and,
+
+
+uh,
+ what
+ kind
+ of
+ creativity
+ AI
+ in
+ its
+
+
+current
+ form
+ so
+ the
+ kind
+ of
+ a
+ computer
+
+
+heavy
+ LLM
+ based,
+ system
+ is
+ particularly
+
+
+apt
+ at
+ doing,
+ would
+ it
+ be
+ fair
+ to
+ say
+
+
+that
+ it's,
+ um,
+ it's
+ very
+ good,
+ uh,
+ when,
+
+
+um,
+ the
+ challenge
+ is
+ to
+ find
+ a
+ bunch
+ of
+
+
+different
+ pathways
+ towards
+ an
+ objective
+
+
+as
+ opposed
+ to
+ trying
+ to
+ define
+ what
+ that
+
+
+objective
+ is?
+ So
+ in
+ other
+ words,
+ for
+ the
+
+
+Riemann
+ hypothesis,
+ there
+ might
+ be
+ just
+
+
+a
+ gajillion
+ different
+ ways
+ to
+ to
+ get
+ to
+
+
+the
+ outcome,
+ but
+ you
+ sort
+ of
+ know
+ what
+
+
+the
+ outcome
+ needs
+ to
+ be
+ and
+ therefore
+
+
+with
+ enough
+ brute
+ force
+ to
+ caricature
+
+
+quite
+ a
+ bit,
+ you
+ can
+ get
+ there.
+
+
+>> It
+ does
+ seem
+ right
+ now
+ based
+ on
+ the
+
+
+evidence.
+ I
+ mean,
+ I'm
+ speaking
+ in
+ this
+
+
+way
+ because
+ like
+ there's
+ a
+ lot
+ we
+ don't
+
+
+know.
+ That's
+ something
+ we
+ have
+ to
+
+
+acknowledge.
+ I
+ I
+ don't
+ know
+ how
+ it
+ the
+
+
+Riemann
+ hypothesis
+ was
+ actually
+
+
+achieved.
+ Um
+ like
+ not
+ just
+ that
+ I
+ don't
+
+
+know,
+ you
+ know,
+ what
+ what
+ uh
+ the
+ the
+
+
+actual
+ operator
+ at
+ the
+ computer
+ was
+
+
+doing,
+ but
+ I
+ don't
+ know
+ the
+ training
+
+
+process
+ that
+ led
+ up
+ to
+ it.
+ There's
+ all
+
+
+these
+ things
+ we
+ don't
+ know,
+ so
+ we're
+
+
+speculating
+ a
+ lot.
+ Um
+ but,
+ you
+ know,
+
+
+subject
+ to
+ that
+ speculation,
+ it
+ does
+
+
+appear
+ that
+ what
+ it's
+ quote
+ good
+ at
+ is
+
+
+to
+ uh
+ address
+ um
+ highly
+ objective
+ types
+
+
+of
+ questions,
+ which
+ means
+ there's
+ a
+
+
+defined
+ objective.
+
+
+And
+ you
+ can
+ imagine,
+ I
+ mean
+ speculating
+
+
+again,
+ that
+ like
+ with
+ something
+ like
+ the
+
+
+Riemann
+ hypothesis,
+ there's
+ a
+ kind
+ of
+ a
+
+
+working
+ backwards.
+ It's
+ like,
+ okay,
+ I
+
+
+need
+ to
+ prove
+ this
+ thing,
+ so
+ what
+ is
+ it
+
+
+what
+ do
+ I
+ need
+ to
+ figure
+ out
+ in
+ order
+ to
+
+
+prove
+ that
+ thing?
+
+
+And
+ then
+ I've
+ got
+ some
+ desiderata
+ like
+ I
+
+
+have
+ to
+ fulfill
+ and
+ then
+ for
+ those
+ I
+ can
+
+
+say,
+ well,
+ well
+ how
+ am
+ I
+ going
+ to
+ get
+
+
+those
+ things
+ to
+ be
+ established?
+ And
+ just
+
+
+kind
+ of
+ chain
+ backwards
+ and
+ get
+
+
+everything
+ that
+ I
+ need.
+ And
+ a
+ lot
+ of
+
+
+those
+ are
+ probably
+ um
+ dead
+ end
+ rabbit
+
+
+holes
+ that
+ you
+ go
+ down.
+ But
+ you
+ can
+
+
+afford
+ to
+ do
+ that
+ because
+ of
+ compute.
+ Um
+
+
+so
+ this
+ is
+ like
+ a
+ way
+ of
+ imagining
+ maybe
+
+
+what
+ was
+ going
+ on,
+ but
+ it
+ ultimately
+
+
+starts
+ from
+ the
+ objective.
+ Like
+ you're
+
+
+starting
+ at
+ the
+ end
+ point
+ and
+ you
+ know
+
+
+where
+ you're
+ trying
+ to
+ go.
+ And
+ we've
+
+
+overcome
+ the
+ obstacles,
+ which
+ is
+
+
+remarkable,
+ to
+ getting
+ to
+ something
+ as
+
+
+profound
+ as
+ the
+ Riemann
+ hypothesis
+ um
+
+
+through
+ compute
+ and
+ through
+ the
+
+
+training,
+ um
+ which
+ also
+ feeds
+ on
+
+
+compute.
+
+
+Um
+ but
+ it's
+ different
+ clearly
+ if
+ I
+ don't
+
+
+have
+ an
+ objective.
+ Um
+ and
+ a
+ lot
+ of
+
+
+creativity
+ exists
+ in
+ that
+ space.
+ Um
+ and
+
+
+so
+ you
+ can't
+ work
+ backwards
+ from
+
+
+something
+ where
+ you're
+ not
+ actually
+
+
+going
+ anywhere
+ um
+ or
+ you
+ don't
+ know
+
+
+where
+ you're
+ going.
+ You're
+ not
+ trying
+ to
+
+
+go
+ to
+ anywhere
+ in
+ particular.
+ So
+ what
+
+
+are
+ you
+ doing?
+ Often
+ people
+ doing
+ what
+
+
+they're
+ doing
+ when
+ they
+ don't
+ have
+ an
+
+
+objective
+ is
+ they're
+ following
+ the
+ path
+
+
+of
+ the
+ interesting
+ um
+ and
+ just
+ saying,
+
+
+okay,
+ well
+ I
+ I
+ think
+ we
+ should
+ go
+ down
+
+
+this
+ path
+ because
+ this
+ path
+ feels
+
+
+interesting
+ for
+ many
+ intuitive
+ and
+
+
+insightful
+ reasons.
+
+
+Um
+ we
+ don't
+ have
+ a
+ lot
+ of
+ evidence
+ of
+
+
+this
+ type
+ of
+ creativity
+ um
+ you
+ know,
+ in
+
+
+the
+ public
+ right
+ now.
+ Um,
+ and
+ you
+ can
+
+
+imagine,
+ because
+ of
+ the
+ way
+ that
+ we
+
+
+imagine
+ that
+ these
+ things
+ are
+ have
+ been
+
+
+trained
+ where
+ they've
+ been
+ trained
+ to
+
+
+solve
+ very
+ hard
+ math
+ problems
+ as
+
+
+objectives
+ that
+ it
+ doesn't
+ necessarily
+
+
+just
+ naturally
+ fall
+ out
+ that
+ this
+ kind
+
+
+of
+ non-objective
+ creativity
+ is
+ an
+
+
+automatic
+ side
+ effect
+ of
+ that
+
+
+capability,
+ even
+ within
+ mathematics,
+
+
+where
+ it's
+ prodigious.
+
+
+>> This
+ seems
+ to
+ be
+ uh
+ you
+ know,
+ I
+ have
+
+
+I've
+ had
+ variations
+ of
+ this
+ um
+
+
+conversation
+ about
+ uh
+ creativity
+ with
+
+
+with
+ with
+ people
+ from
+ big
+ labs,
+ frontier
+
+
+labs
+ and
+ you
+ know,
+ you
+ used
+ to
+ work
+ at
+
+
+at
+ OpenAI.
+
+
+And
+ uh
+ you
+ know,
+ the
+ general
+ sentiment
+
+
+if
+ I
+ had
+ to
+ summarize
+ it
+ would
+ be
+ that
+
+
+uh
+ just
+ give
+ it
+ more
+ scale,
+ right?
+ And
+
+
+uh
+ with
+ more
+ scale,
+ with
+ more
+ compute,
+
+
+you
+ know,
+ better
+ lesson
+ and
+ all
+ of
+ those
+
+
+things,
+ uh
+ you
+ will
+ get
+ both
+
+
+generalization
+ and
+ ultimately
+
+
+creativity,
+ uh
+ meaning
+ that
+ the
+ system
+
+
+will
+ be
+ able
+ to
+ test
+ so
+ many
+ different
+
+
+hypotheses
+ and
+ so
+ many
+ different
+
+
+pathways
+ that
+ it
+ will
+ eventually
+ figure
+
+
+it
+ out.
+ Do
+ you
+ think
+ that's
+ a
+ viable
+ uh
+
+
+claim
+ and
+ like
+ nobody
+ knows
+ uh
+ as
+ we
+
+
+give
+ more
+ compute
+ what
+ may
+ happen?
+ Or
+ is
+
+
+there
+ something
+ structurally
+ uh
+ limiting
+
+
+in
+ the
+ current
+ LLM
+ based
+ systems
+ when
+ it
+
+
+comes
+ [snorts]
+ to
+ creativity?
+
+
+>> Yeah,
+ I
+ think
+ this
+ is
+ like
+ the
+ trillion
+
+
+dollar
+ question.
+ Um
+ and
+ a
+ lot
+ of
+ people
+
+
+are
+ invested
+ in
+ the
+ idea
+ that
+ scale
+ is
+
+
+going
+ to
+ get
+ us
+ there.
+ Um
+ I
+ mean,
+ even
+
+
+people
+ advocating
+ that
+ position
+ have
+
+
+some
+ nuance
+ to
+ that.
+ Like
+ there's
+ going
+
+
+to
+ be
+ some
+ need
+ for
+ engineering
+ and
+
+
+overcoming
+ technical
+ challenges
+ and
+ so
+
+
+forth.
+ Um
+ but
+ you
+ know,
+ there's
+ there's
+
+
+a
+ there's
+ a
+ school
+ of
+ thinking
+ that
+
+
+scale
+ is
+ going
+ to
+ overcome
+ essentially
+
+
+every
+ cognitive
+ challenge
+ that
+ we
+ face.
+
+
+And
+ it
+ just
+ so
+ happens
+ that
+ creativity
+
+
+is
+ like
+ the
+ one
+ that's
+ still
+ looming,
+
+
+that's
+ the
+ big
+ one.
+ Um
+ and
+ so
+ that's
+
+
+what
+ kind
+ of
+ the
+ scaling
+ camp
+ is
+ is
+
+
+waiting
+ for
+ or
+ probably
+ would
+ would
+
+
+point
+ to
+ recent
+ achievements
+ just
+ to
+
+
+say,
+ look,
+ the
+ evidence
+ is
+ already
+
+
+coming
+ in.
+
+
+Um
+ scale
+ is
+ going
+ to
+ do
+ it.
+ Um
+ and
+ so
+ it
+
+
+for
+ that
+ reason,
+ it's
+ it
+ is
+ interesting
+
+
+um
+ to
+ look
+ for
+ holes
+ in
+ the
+ assumption.
+
+
+That's
+ a
+ big
+ assumption,
+ you
+ know,
+
+
+bitter
+ lesson
+ scale.
+ I
+ mean,
+ bitter
+
+
+lesson
+ actually
+ there's
+ a
+ lot
+ of
+
+
+disagreement
+ on
+ what
+ that
+ actually
+
+
+means.
+ I
+ think
+ Sutton
+ himself
+ seems
+ to
+
+
+disagree
+ with
+ a
+ lot
+ of
+ his
+ own
+ acolytes.
+
+
+Um
+ but
+ it's
+ essentially,
+ I
+ mean,
+
+
+characterized
+ like
+ in
+ the
+ public
+
+
+discourse,
+ it's
+ just
+ sort
+ of
+ an
+
+
+investment
+ in
+ scale.
+
+
+Um
+ and
+ so
+ there's
+ there's
+ I
+ think
+
+
+there's
+ there's
+ a
+ lot
+ of
+ reason
+ to
+
+
+>> And
+ actually
+ not
+ not
+ not
+ to
+ interrupt
+
+
+you,
+ but
+ like
+ this
+ is
+ just
+ to
+ double
+
+
+click
+ on
+ this.
+ Uh
+ what
+ what
+ what
+ do
+ you
+
+
+mean?
+ Maybe
+ let's
+ use
+ your
+ opportunity
+
+
+to
+ like
+ remind
+ people
+ what
+ the
+ bitter
+
+
+lesson
+ is.
+ Most
+ people
+ will
+ know,
+ but
+
+
+like
+ maybe
+ some
+ don't.
+ And
+ then
+ uh
+ why
+
+
+is
+ there
+ a
+ gap
+ between
+ uh
+ what
+ Rich
+
+
+Sutton
+ originally
+ wrote
+ and
+ the
+ way
+ it's
+
+
+used
+ uh
+ including
+ by
+ himself
+ apparently?
+
+
+>> Okay.
+ Well,
+ I
+ mean,
+ I
+ probably
+ won't
+
+
+even
+ do
+ it
+ justice
+ myself
+ since
+ I'm
+ not
+
+
+completely
+ sure
+ what
+ everybody
+ thinks
+ it
+
+
+means.
+ Um
+ but
+ just
+ to
+ give
+ a
+ kind
+ of
+ a
+
+
+high
+ level
+ version
+ of
+ it,
+ it's
+ just
+ the
+
+
+idea
+ that
+ often
+ through
+ the
+ history
+ of
+
+
+AI,
+ we've
+ tried
+ to
+ solve
+ problems
+ by
+
+
+creating
+ specialized
+ algorithms
+ that
+ are
+
+
+based
+ on
+ our
+ introspective
+ understanding
+
+
+of
+ how
+ to
+ do
+ certain
+ cognitive
+ tasks.
+
+
+And
+ sort
+ of
+ the
+ bitter
+ bitter
+ lesson
+ is
+
+
+is
+ teaching
+ us
+ that
+ actually
+ eventually
+
+
+with
+ data
+ and
+ scale
+ and
+ compute,
+ um
+ all
+
+
+your
+ little
+ tricks
+ and
+ special
+ ideas
+ are
+
+
+going
+ to
+ be
+ overcome
+ by
+ the
+ scale.
+
+
+Um
+ and
+ so
+ ultimately
+ a
+ lot
+ of
+ that
+
+
+stuff,
+ this
+ is
+ it's
+ bitter
+ because
+ you
+
+
+were
+ so
+ clever
+ coming
+ up
+ with
+ all
+ these
+
+
+ideas,
+ but
+ a
+ lot
+ of
+ that
+ stuff
+ is
+ going
+
+
+to
+ be
+ overrun
+ and
+ become
+ obsolete.
+ Um
+
+
+and
+ so
+ let's
+ just
+ invest
+ in
+ scaling
+ up.
+
+
+>> Why
+ uh
+ in
+ your
+ opinion
+ would
+ the
+ bitter
+
+
+lesson
+ not
+ be
+ true?
+
+
+>> So
+ it's
+ particularly
+ interesting
+ in
+
+
+creativity,
+ I
+ think.
+ This
+ is
+ where
+ it
+
+
+gets
+ less
+ clear.
+
+
+Um
+ and
+ one
+ one
+ there's
+ various
+ reasons.
+
+
+I
+ mean,
+ one
+ of
+ the
+ reasons
+ is
+ just
+
+
+because
+ it
+ seems
+ to
+ be
+ a
+ trailing
+
+
+indicator
+ like
+ creativity
+ to
+ a
+ large
+
+
+extent
+ has
+ not
+ risen
+ to
+ the
+ human
+ level
+
+
+even
+ as
+ other
+ things
+ have
+ far
+ exceeded
+
+
+it
+ with
+ scale.
+
+
+So
+ you
+ could
+ just
+ look
+ kind
+ of
+
+
+empirically
+ and
+ say,
+ hm,
+ that's
+
+
+interesting,
+ creativity's
+ lagging.
+ But
+
+
+then
+ we
+ can
+ get
+ into
+ like
+ what
+ is
+ what
+
+
+is
+ happening
+ during
+ a
+ creative
+ process
+
+
+in
+ someone's
+ mind.
+
+
+Um
+ and
+ there
+ are
+ some
+ there
+ are
+ some
+
+
+holes
+ we
+ could
+ poke
+ in
+ the
+ bitter
+
+
+lesson.
+ I
+ mean,
+ and
+ it
+ just
+ some
+ of
+ them
+
+
+are
+ kind
+ of
+ anecdotal,
+ but
+ let
+ me
+ give
+
+
+one
+ anecdotal
+ example
+ just
+ to
+ motivate
+
+
+why
+ it's
+ possible
+ to
+ poke
+ these
+ holes.
+
+
+And
+ so
+ like
+ and
+ this
+ is
+ comes
+ in
+ one
+ of
+
+
+the
+ papers
+ that
+ we
+ recently
+ uh
+ released
+
+
+from
+ my
+ research
+ group
+ at
+ Lyla,
+ um
+ which
+
+
+is
+ this
+ idea
+ that
+ sometimes
+ being
+ new
+
+
+and
+ having
+ fresh
+ eyes
+ is
+ an
+ advantage
+
+
+creatively.
+
+
+Um
+ you
+ know,
+ we
+ we
+ we
+ called
+ that
+ naive
+
+
+neural
+ networks
+ in
+ the
+ paper,
+ but
+
+
+[snorts]
+ speaking
+ more
+ just
+ generally
+ in
+
+
+terms
+ of
+ like
+ humans
+ who
+ are
+ coming
+ to
+
+
+something
+ with
+ fresh
+ eyes,
+ uh
+ clearly
+
+
+that's
+ not
+ about
+ scaling
+ data,
+ that's
+
+
+about
+ not
+ having
+ the
+ data.
+
+
+Um
+ and
+ I
+ this
+ is
+ potentially
+
+
+controversial,
+ but
+ most
+ challenges
+ to
+
+
+the
+ bitter
+ lesson
+ are
+ controversial
+ at
+
+
+some
+ lesson
+ at
+ some
+ level
+ because
+ I
+ mean
+
+
+the
+ bitter
+ lesson
+ is
+ becoming
+ a
+
+
+consensus
+ view.
+
+
+Um
+ and
+ also
+ there's
+ a
+ lot
+ of
+ money
+
+
+riding
+ on
+ the
+ bitter
+ lesson
+ right
+ now.
+
+
+Um
+ and
+ so
+ but
+ if
+ you
+ just
+ look
+ at
+ for
+
+
+example
+ like
+ the
+ idea
+ of
+ fresh
+ eyes,
+ I
+
+
+mean,
+ it's
+ clear
+ statistically
+ um
+ that
+
+
+much
+ of
+ innovation
+ comes
+ from
+ youth.
+ Um
+
+
+and
+ youth
+ doesn't
+ necessarily
+ mean
+ like
+
+
+chronological
+ youth,
+ although
+ maybe
+
+
+that's
+ important
+ here,
+ but
+ it
+ often
+
+
+means
+ just
+ new
+ to
+ a
+ field.
+
+
+The
+ newcomers
+ to
+ the
+ field
+ um
+ seem
+ to
+ be
+
+
+the
+ source
+ of
+ much
+ of
+ the
+ innovation
+ in
+
+
+the
+ field.
+ I
+ mean,
+ and
+ there
+ are
+ there
+
+
+are
+ there
+ are
+ stacks
+ of
+ books
+ written
+
+
+about
+ this,
+ like
+ in
+ different
+ fields,
+
+
+you
+ know,
+ you
+ can
+ look
+ at
+ like
+ there
+ are
+
+
+like
+ they've
+ done
+ studies
+ on
+ like
+ within
+
+
+physics,
+ within
+ mathematics,
+ within
+
+
+computer
+ science,
+ within
+ art.
+
+
+Um,
+ you
+ know,
+ what
+ are
+ the
+ age
+ ranges
+ uh
+
+
+where
+ the
+ maximum
+ amount
+ of
+ innovation
+
+
+comes?
+ Um
+ and
+ obviously
+ there's
+ a
+ degree
+
+
+of
+ subjectivity
+ to
+ it,
+ but
+ the
+ general
+
+
+consensus
+ seems
+ to
+ be
+ that
+ I
+ mean,
+
+
+obviously
+ there's
+ some
+ kind
+ of
+ creative
+
+
+advantage
+ to
+ youth.
+ It
+ doesn't
+ mean,
+
+
+obviously
+ for
+ older
+ people,
+ that
+ you
+
+
+can't
+ be
+ creative.
+ Uh
+ you
+ still
+ can,
+ but
+
+
+just
+ statistically.
+ But
+ that
+ statistical
+
+
+observation
+
+
+raises
+ a
+ lot
+ of
+ questions
+ about
+ the
+ the
+
+
+the
+ the
+ idea
+ of
+ the
+ bitter
+ lesson
+ and
+
+
+the
+ scaling
+ hypothesis.
+
+
+>> What
+ do
+ you
+ think?
+ That's
+ a
+ that's
+
+
+that's
+ a
+ data
+ set
+ uh
+ like
+ human
+ data
+ set
+
+
+question?
+ Is
+ that
+ a
+ question
+ of
+ like
+
+
+physical
+ abilities,
+ neurological
+
+
+pathways?
+ Is
+ it
+ a
+ question
+ of
+ personal
+
+
+circumstances?
+ You
+ don't
+ have
+ a
+ family,
+
+
+therefore
+ you
+ can
+ do
+ be
+ doing
+ research
+
+
+uh
+ 18
+ hours
+ a
+ day?
+
+
+>> Well,
+ of
+ course
+ you
+ have
+ to
+ dig
+ into
+
+
+why,
+ you
+ know?
+ I
+ mean,
+ so
+ yeah,
+ you
+
+
+could
+ you
+ could
+ find
+ some
+ excuses.
+ Like
+
+
+you
+ could
+ say
+ it's
+ just
+ decay.
+ Um
+
+
+[clears throat]
+ but
+ I,
+ you
+ know,
+ so
+ like
+
+
+you
+ can
+ look
+ at
+ these
+ one
+ by
+ one
+ and
+ I
+
+
+think
+ you
+ can
+ dismiss
+ them
+ as
+ the
+ full
+
+
+explanation.
+ Like
+ I
+ mean,
+ we're
+ not
+
+
+talking
+ about
+ like
+ comparing
+ 80
+ year
+
+
+olds
+ to
+ 25
+ year
+ olds,
+ you
+ know,
+ that
+ you
+
+
+see
+ these
+ curves
+ going
+ down
+ at
+ like
+ 40.
+
+
+Um
+ and
+ I
+ think
+ it's
+ pretty
+ pretty
+ hard
+
+
+to
+ believe
+ that
+ um
+ like
+ somehow
+ your
+
+
+your
+ mind
+ has
+ decayed
+ to
+ such
+ an
+ extent
+
+
+at
+ 40
+ that
+ you've
+ lost
+ some
+ fundamental
+
+
+capability.
+
+
+I
+ didn't
+ notice
+ that
+ when
+ I
+ was
+ 40.
+ Um
+
+
+and
+ yeah,
+ so
+ there
+ there
+ are
+ other
+
+
+factors
+ like
+ family
+ obligations
+ and
+ so
+
+
+forth.
+ Um
+ but
+ I
+ think
+ that
+ it's
+ also
+ we
+
+
+can
+ just
+ understand
+ intuitively
+ that
+ uh
+
+
+clearly
+ there
+ are
+ advantages
+ to
+ seeing
+
+
+things
+ anew.
+
+
+Um
+ and
+ so
+ like
+ are
+ some
+ of
+ those
+
+
+advantages?
+ Like
+ some
+ of
+ the
+ advantages
+
+
+are
+ that
+ you
+ are
+ not
+ inside
+ of
+ a
+
+
+crystallized
+ dogma.
+ And
+ so
+ you
+ can
+
+
+create
+ your
+ own
+ model
+ of
+ reality
+
+
+completely
+ anew
+ without
+ any
+ interference
+
+
+from
+ what
+ are
+ all
+ the
+ assumptions
+ that
+
+
+are
+ now
+ uh
+ impinging
+ on
+ the
+ thinking
+ of
+
+
+somebody
+ who's
+ been
+ in
+ a
+ field
+ for
+ a
+
+
+long
+ time.
+
+
+I
+ mean,
+ I
+ I
+ think
+ it's
+ it
+ would
+ be
+
+
+controversial
+ in
+ the
+ other
+ direction
+ to
+
+
+suggest
+ that
+ that
+ isn't
+ any
+ kind
+ of
+
+
+creative
+ advantage.
+ Um
+ it's
+ just
+ to
+
+
+believe
+ that
+ something
+ is
+ possible,
+
+
+which
+ I
+ remember
+ from
+ my
+ own
+ PhD,
+ like
+ I
+
+
+believed
+ certain
+ things
+ were
+ possible
+
+
+that
+ I
+ was
+ told
+ by
+ more
+ experienced
+
+
+people
+ were
+ not
+ possible.
+
+
+Um
+ and
+ that
+ didn't
+ stop
+ me
+ because
+ I
+ was
+
+
+able
+ to
+ believe
+ that
+ and
+ I
+ was
+ seeing
+
+
+the
+ world
+ as
+ a
+ different
+ generation
+ from
+
+
+a
+ different
+ perspective.
+ It
+ was
+ clearly
+
+
+advantageous.
+ It
+ also
+ creates
+ risk,
+ but
+
+
+like
+ innovation
+ requires
+ taking
+ a
+ risk.
+
+
+Um
+ and
+ so
+ I
+ I
+ don't
+ think
+ it's
+ it's
+ easy
+
+
+to
+ argue
+ that
+ there's
+ no
+ creative
+
+
+advantage
+ to
+ having
+ fresh
+ eyes.
+
+
+Um
+ but
+ it's
+ obviously
+ not
+ an
+ entire
+
+
+attack
+ on
+ the
+ entire
+ bitter
+ lesson
+ and
+
+
+it's
+ all
+ all
+ of
+ its
+ potential
+ advantages
+
+
+in
+ terms
+ of
+ creativity,
+ but
+ it's
+ one
+
+
+attack.
+ And
+ it
+ just
+ gives
+ you
+ that
+ seed
+
+
+of
+ doubt
+ um
+ where
+ you
+ should
+ maybe
+ start
+
+
+questioning
+ your
+ assumptions
+ because
+ it
+
+
+does
+ make
+ a
+ lot
+ of
+ sense.
+
+
+And
+ you
+ think
+ about
+ what
+ an
+ LLM
+ is
+
+
+today,
+ it's
+ a
+ model
+ of
+ a
+ very
+ old
+ and
+
+
+very
+ experienced
+ person.
+ I
+ mean,
+ it's
+
+
+been
+ exposed
+ to
+ everything.
+ Like
+ no
+ one
+
+
+has
+ that
+ level
+ of
+ experience.
+
+
+It's
+ absolutely
+ drowning
+ in
+ dogma.
+ Um
+
+
+and
+ you
+ can
+ see
+ this
+ like
+ when
+ you
+ talk
+
+
+to
+ it
+ and
+ ask
+ for
+ ideas
+ and
+ it's
+ full
+ of
+
+
+assumptions.
+ It
+ loves
+ to
+ pull
+ things
+
+
+back
+ to
+ the
+ current
+ assumptions,
+ to
+ the
+
+
+current
+ status
+ quo
+ in
+ its
+ thinking,
+ um
+
+
+even
+ if
+ you
+ want
+ to
+ go
+ in
+ radical
+
+
+directions.
+
+
+Um
+ and
+ so
+ clearly
+ this
+ is
+ a
+ drag.
+ Um
+ and
+
+
+it's
+ only
+ one
+ example,
+ I
+ think
+ of,
+ you
+
+
+know,
+ there
+ there
+ are
+ a
+ myriad
+ of
+
+
+things.
+ Like
+ there's
+ another
+ thing
+ which
+
+
+I
+ think
+ is
+ also
+ really
+ important,
+ is
+ it
+
+
+is
+ so
+ hard
+ to
+ train
+ for
+ creativity.
+
+
+Creativity
+ has
+ a
+ paradox.
+ This
+ is
+ in
+
+
+another
+ one
+ of
+ our
+ papers.
+ We
+ call
+ it
+
+
+the
+ creative
+ paradox,
+ which
+ is
+ that
+
+
+generally
+ speaking,
+ when
+ it
+ comes
+ to
+
+
+training
+ in
+ machine
+ learning,
+ you
+ want
+
+
+to
+ learn
+ to
+ reinforce
+ behaviors
+ that
+
+
+have
+ been
+ successful
+ in
+ the
+ past.
+ It
+
+
+makes
+ total
+ sense.
+ It's
+ an
+ extremely
+
+
+powerful
+ idea.
+ This
+ call
+ it
+
+
+reinforcement
+ learning.
+ Um,
+ this
+ often
+
+
+happens
+ in
+ post
+ training.
+ Um,
+ but
+ also
+
+
+we
+ want
+ to
+ just
+ give
+ examples
+ even
+ in
+
+
+the
+ pre-training
+ of
+ things
+ that
+ are
+
+
+good.
+
+
+Um,
+ and
+ so
+ you're
+ trying
+ to
+ reinforce
+
+
+the
+ ability
+ to
+ actually
+ uh
+ recapitulate
+
+
+such
+ acts.
+ But
+ that
+ doesn't
+ actually
+
+
+make
+ sense
+ in
+ creativity.
+ There's
+ a
+
+
+paradoxical
+ thing
+ to
+ do
+ because
+ like
+ the
+
+
+more
+ that
+ I
+ feed
+ you
+ great
+ creative
+
+
+output,
+ even
+ your
+ own
+ great
+ creative
+
+
+output,
+ the
+ more
+ that
+ you're
+ reinforcing
+
+
+mimicking
+ past
+ creative
+ acts.
+ But
+ that's
+
+
+the
+ wrong
+ lesson
+ when
+ it
+ comes
+ to
+
+
+creativity.
+ Creativity
+ is
+ all
+ about
+
+
+diverging
+ away
+ from
+ the
+ past.
+ So
+ we
+
+
+don't
+ want
+ to
+ index
+ on
+ or
+ reinforce
+ on
+
+
+the
+ very
+ things
+ that
+ were
+ creative
+ in
+
+
+the
+ past.
+ It's
+ like
+ if
+ I
+ mean,
+ it's
+ this
+
+
+naive
+ way
+ of
+ looking
+ at
+ entrepreneurship
+
+
+or
+ any
+ kind
+ of
+ creative
+ act
+ like
+ where
+
+
+you
+ say,
+ all
+ right,
+ I'm
+ just
+ going
+ to
+
+
+pick
+ my
+ favorite
+ entrepreneur
+ and
+ just
+
+
+do
+ what
+ they
+ did.
+ I
+ mean,
+ that's
+ not
+ a
+
+
+good
+ idea
+ because
+ they
+ already
+ did
+ what
+
+
+they
+ did.
+ It's
+ too
+ late.
+ Now
+ you're
+ just
+
+
+going
+ to
+ be
+ competing
+ directly
+ with
+ that
+
+
+person.
+ Um,
+ and
+ so
+ but
+ but
+ naive
+ bitter
+
+
+lesson
+ thinking
+ would
+ actually
+ suggest
+
+
+that
+ you
+ should
+ do
+ that.
+ In
+ fact,
+ that
+
+
+is
+ what
+ we're
+ doing.
+ We're
+ giving
+ tons
+
+
+of
+ examples
+ of
+ creative
+ acts.
+ We're
+
+
+reinforcing
+ creative
+ acts.
+ And
+ so
+ we're
+
+
+actually
+ falling
+ directly
+ into
+ the
+
+
+creative
+ paradox
+ thanks
+ to
+ the
+ adherence
+
+
+to
+ this
+ kind
+ of
+ bitter
+ lesson
+
+
+philosophy.
+ Um,
+ and
+ so
+ what
+ can
+ we
+ do
+
+
+more
+ cleverly
+ to
+ emphasize
+ creativity
+
+
+itself,
+ which
+ is
+ a
+ meta
+ concept
+ in
+ this
+
+
+sense.
+ Like
+ you
+ don't
+ want
+ to
+ emphasize
+
+
+you
+ don't
+ want
+ to
+ reinforce
+ the
+ creative
+
+
+acts.
+ You
+ want
+ to
+ create
+ you
+ want
+ to
+ uh
+
+
+reinforce
+ the
+ surrounding
+ context
+ that
+
+
+leads
+ to
+ the
+ creative
+ acts
+ that
+ explain
+
+
+them,
+ which
+ is
+ much
+ harder,
+ more
+ subtle,
+
+
+and
+ seems
+ to
+ require
+ some
+ degree
+ of
+
+
+cleverness,
+ which
+ is
+ again
+ contra
+ bitter
+
+
+lesson.
+
+
+You
+ know,
+ because
+ bitter
+ lesson
+ is
+ sort
+
+
+of
+ like
+ we
+ shouldn't
+ have
+ to
+ be
+ clever
+
+
+in
+ these
+ ways
+ that
+ we
+ should
+ just
+ get
+
+
+get
+ kind
+ of
+ drowned
+ out
+ in
+ the
+ data.
+ Um,
+
+
+and
+ so
+ when
+ we
+ look
+ at
+ these
+ and
+ we
+
+
+would
+ like
+ really
+ probe
+ in
+ and
+ start,
+ I
+
+
+think
+ getting
+ very
+ critical
+ about
+ what
+
+
+it
+ means
+ to
+ be
+ creative
+ and
+ how
+ it
+
+
+happened.
+ You
+ [snorts]
+ start
+ to
+ see
+ it's
+
+
+a
+ different
+ type
+ of
+ thing.
+ It's
+ a
+
+
+different
+ type
+ of
+ phenomenon
+ than
+ the
+
+
+rest
+ of
+ intelligence,
+ the
+ way
+ we
+ think
+
+
+of
+ it.
+ But
+ even
+ that,
+ I
+ think
+ undersells
+
+
+it
+ because
+ to
+ me,
+ creativity
+ is
+ the
+
+
+heart
+ of
+ intelligence.
+
+
+So
+ like
+ if
+ I'm
+ forced
+ to
+ say
+ it's
+ a
+
+
+special
+ kind
+ of
+ intelligence,
+ there's
+
+
+something
+ wrong
+ with
+ that.
+ It's
+ more
+
+
+like
+ all
+ the
+ other
+ stuff
+ is
+ like
+ the
+
+
+derive
+ and
+ the
+ derivative
+ stuff.
+
+
+Creativity
+ is
+ the
+ thing
+ that
+ really
+
+
+matters
+ ultimately
+ in
+ the
+ end
+ because
+
+
+it's
+ like
+ I
+ said,
+ it's
+ what
+ we're
+
+
+remembered
+ for.
+
+
+I
+ mean,
+ it's
+ our
+ creative
+ acts
+ are
+ what
+
+
+we're
+ remembered
+ for.
+ And
+ so
+ we
+ should
+
+
+really
+ be
+ worrying
+ about
+ this
+ like
+
+
+centrally
+ in
+ the
+ field,
+ um
+ whether
+ we're
+
+
+missing
+ something
+ big
+ when
+ we
+ think
+
+
+about
+ scale
+ and
+ creativity
+ and
+ how
+ they
+
+
+interact.
+
+
+>> Fascinating.
+ And
+ and
+ to
+ unpack
+ some
+ of
+
+
+what
+ you
+ just
+ said,
+ so
+ reinforcement
+
+
+learning
+ is
+ uh
+ from
+ a
+ creativity
+
+
+perspective,
+ a
+ structural
+ flaw
+ or
+ did
+
+
+you
+ mention
+ that
+ perhaps
+ creating
+ a
+
+
+variable
+ rewards
+ on
+ a
+ creative
+ act
+ or
+
+
+creative
+ pathway
+ could
+ be
+ a
+ way
+ to
+ have
+
+
+those
+ systems
+ become
+ creative?
+
+
+>> Yeah,
+ so
+ I'm
+ definitely
+ not
+ suggesting
+
+
+that
+ there's
+ no
+ way
+ to
+ approach
+ this.
+ I
+
+
+mean,
+ something
+ happened
+ in
+ human
+
+
+history
+ that
+ did
+ uh
+ seemingly
+ encourage
+
+
+creative
+ thought.
+ So
+ it
+ there's
+ a
+
+
+possibility.
+ Um
+ I
+ just
+ think
+ that
+ we
+
+
+need
+ to
+ approach
+ it
+ in
+ a
+ clever
+ way.
+ Um
+
+
+and
+ so
+ like
+ there
+ are
+ there
+ are
+ specific
+
+
+technical
+ ideas
+ that
+ we
+ could
+ we
+ could
+
+
+we
+ could
+ bring
+ up.
+ I
+ mean,
+ like
+ like
+ in
+
+
+the
+ paper
+ on
+ the
+ creative
+ paradox,
+ we
+ we
+
+
+suggested
+ this
+ idea
+ of
+ a
+ creative
+
+
+primer,
+ um
+ which
+ is
+ to
+ to
+ test
+ to
+ to
+
+
+reinforce
+ not
+ the
+ idea
+ itself,
+ but
+ the
+
+
+process
+ that
+ led
+ to
+ the
+ idea.
+
+
+Um
+ and
+ so
+ there
+ are
+ things
+ like
+ this
+
+
+that
+ you
+ can
+ think
+ of
+ and
+ and
+ I
+ don't
+
+
+mean
+ to
+ suggest
+ that's
+ the
+ solution,
+
+
+we're
+ done,
+ now
+ we
+ have
+ it.
+ Um
+ I
+ think
+
+
+rather
+ what
+ that's
+ one
+ way
+ that
+ this
+
+
+happens.
+ Like
+ you
+ think
+ about
+ when
+ like
+
+
+if
+ you
+ have
+ creative
+ success,
+ you
+ think
+
+
+about
+ sort
+ of
+ like
+ the
+ the
+ meta
+ context
+
+
+around
+ that
+ success.
+ What
+ kinds
+ of
+
+
+things
+ were
+ you
+ doing?
+ Like
+ were
+ you
+
+
+reading
+ books?
+ Were
+ you
+ questioning
+ your
+
+
+assumptions?
+ Like
+ those
+ are
+ kind
+ of
+ meta
+
+
+issues.
+ It's
+ not
+ like
+ the
+ idea
+ itself.
+
+
+But
+ that's
+ not
+ the
+ full
+ account
+ of
+
+
+creativity.
+ I
+ think
+ we
+ have
+ to
+ really
+
+
+understand
+ like
+ if
+ we
+ really
+ want
+ to
+
+
+have
+ a
+ field
+ of
+ open-endedness
+ which
+ is
+
+
+pinned
+ or
+ which
+ is
+ founded
+ on
+ top
+ of
+ the
+
+
+idea
+ of
+ creativity,
+ then
+ we
+ really
+ have
+
+
+to
+ start
+ questioning
+ what
+ really
+
+
+accounts
+ for
+ the
+ fact
+ that
+ humans
+ can
+ be
+
+
+creative.
+ Obviously
+ there's
+ some
+
+
+evolutionary
+ legacy
+ there
+ too
+ that's
+
+
+related
+ to
+ this,
+ but
+ it
+ tends
+ to
+ be,
+ I
+
+
+think
+ you'll
+ always
+ find
+ it
+ tends
+ to
+ be
+
+
+oblique.
+ That's
+ what's
+ really
+ unique
+
+
+about
+ creativity.
+ In
+ other
+ words,
+ being
+
+
+young
+ is
+ an
+ oblique
+ factor.
+ You
+ don't
+
+
+train
+ someone
+ to
+ be
+ young,
+ and
+ there's
+
+
+no
+ data
+ set
+ to
+ become
+ younger.
+ Um
+ like
+
+
+that
+ just
+ is
+ a
+ state
+ of
+ being.
+ Um
+ and
+
+
+like
+ this
+ idea
+ of
+ emphasizing
+ the
+ primer
+
+
+rather
+ than
+ emphasizing
+ the
+ idea
+ itself,
+
+
+it's
+ an
+ oblique
+ act.
+ I
+ mean,
+ you're
+
+
+going
+ towards
+ something
+ indirect
+ instead
+
+
+of
+ directly
+ to
+ the
+ creative
+ output
+
+
+itself.
+ Um
+ and
+ there
+ are
+ other
+ things
+
+
+like
+ that
+ contribute
+ to
+ creativity,
+ like
+
+
+having
+ representations
+
+
+that
+ happen
+ to
+ light
+ up
+ when
+ there's
+ two
+
+
+things
+ that
+ connect
+ that
+ nobody
+ noticed
+
+
+before
+ were
+ important.
+
+
+Like
+ those
+ representations,
+ what's
+
+
+responsible
+ with
+ them
+ is
+ not
+ training
+
+
+for
+ those
+ representations
+ because
+ we
+
+
+didn't
+ know
+ what
+ they
+ should
+ be
+ a
+
+
+priori.
+ If
+ we
+ did,
+ it
+ wouldn't
+ be
+
+
+creative.
+ But
+ it's
+ rather
+ that
+ you
+ came
+
+
+[clears throat]
+ to
+ them
+ through
+ some
+
+
+kind
+ of
+ oblique
+ process.
+ It's
+ like
+ the
+
+
+lifetime
+ that
+ preceded
+ you,
+ where
+ maybe
+
+
+you
+ exposed
+ yourself
+ to
+ things
+ that
+
+
+other
+ people
+ didn't
+ because
+ of
+ your
+
+
+unique
+ taste
+ and
+ preferences;
+ um,
+ which
+
+
+led
+ you
+ to
+ having
+ sensitivities,
+ which
+
+
+is
+ ultimately
+ means
+ representations
+
+
+feature
+ detectors
+ in,
+ effect
+ for
+ things
+
+
+that
+ never
+ existed
+ before,
+ that
+ then
+
+
+allowed
+ you
+ to
+ have
+ insights
+ that
+ other
+
+
+people
+ couldn't
+ have.
+ But
+ again,
+ it's
+
+
+oblique.
+ So
+ you
+ can't
+ go
+ for
+ it
+
+
+directly,
+ which
+ I
+ think
+ is
+ why
+ it
+ shows
+
+
+that
+ like
+ this
+ kind
+ of
+ just
+ pour
+ in
+ the
+
+
+data
+ and
+ and
+ the
+ creativity
+ pops
+ out
+
+
+idea
+ is
+ in
+ trouble
+ when
+ it
+ comes
+ to
+
+
+creativity
+ because
+ you
+ need
+ to
+ have
+ this
+
+
+more
+ oblique
+ way
+ of
+ thinking
+ which
+ isn't
+
+
+always
+ winning
+ on
+ data.
+ It's
+ not
+ always
+
+
+about
+ more
+ data.
+
+
+>> Okay,
+ fantastic.
+ Um
+ all
+ right,
+ so
+ let's
+
+
+get
+ into
+ open-endedness
+ uh
+ properly.
+ In
+
+
+plain
+ English,
+ what
+ does
+ open-endedness
+
+
+mean?
+
+
+>> Yeah,
+ so
+ I
+ kind
+ of
+ think
+ of
+
+
+open-endedness
+ as
+ creativity
+ on
+
+
+steroids.
+ So
+ creativity
+ you
+ can
+ think
+ of
+
+
+as
+ the
+ single
+ act
+ of
+ having
+ an
+
+
+interesting
+ idea.
+ Um
+ whereas
+
+
+open-endedness
+ is
+ trying
+ to
+ explain
+ the
+
+
+succession
+ of
+ ideas
+ over
+ a
+ long
+ period
+
+
+of
+ time
+ in
+ a
+ large
+ creative
+ system.
+
+
+Um
+ so
+ it
+ could
+ be
+ a
+ single
+ person
+ who's
+
+
+having
+ an
+ open-ended
+ exploratory
+ process
+
+
+throughout
+ their
+ life.
+ You
+ could
+ say
+
+
+that's
+ open-endedness.
+ They
+ have
+ a
+
+
+individual
+ creative
+ acts,
+ but
+ they're
+
+
+open-ended
+ over
+ their
+ entire
+ life.
+
+
+Or
+ more
+ common,
+ the
+ examples
+ that
+ I
+
+
+would
+ give
+ are
+ things
+ like
+ civilization.
+
+
+Now,
+ clearly
+ civilization
+ is
+ an
+
+
+open-ended
+ process.
+ It's
+ a
+ process
+ of
+
+
+invention
+ that
+ starts
+ at
+ the
+ beginning
+
+
+of
+ time,
+ at
+ the
+ beginning
+ of
+ human
+ time.
+
+
+And
+ then
+ people
+ have
+ ideas
+ like
+ wheels
+
+
+and
+ and
+ uh
+ and
+ fire.
+ And
+ then
+ over
+ many,
+
+
+many
+ iterations
+ or
+ generations
+ of
+ ideas
+
+
+building
+ on
+ top
+ of
+ each
+ other
+
+
+divergently.
+ It's
+ important
+ that
+
+
+open-endedness
+ is
+ all
+ about
+ divergence
+
+
+and
+ not
+ convergence,
+ which
+ is
+ what
+ much
+
+
+of
+ machine
+ learning
+ is
+ about.
+ It
+
+
+diverges
+ into
+ things
+ like
+ space
+ stations
+
+
+and
+ computers
+ and
+ AI
+ itself
+ over
+
+
+centuries
+ or
+ eons.
+
+
+Um
+ and
+ that's
+ that's
+ a
+ canonical
+
+
+open-ended
+ process.
+ The
+ the
+ other
+
+
+canonical
+ one
+ would
+ be
+ evolution
+ on
+
+
+Earth
+ or
+ natural
+ evolution.
+ It's
+ like
+
+
+starting
+ from
+ a
+ single
+ cell
+ and
+ then
+
+
+over,
+ in
+ this
+ case,
+ hundreds
+ of
+ millions
+
+
+of
+ years
+ diverging
+ across
+ all
+ of
+ living
+
+
+nature.
+ Every
+ being
+ that
+ was
+ ever
+
+
+invented
+ is
+ part
+ of
+ a
+ single
+ run,
+ which
+
+
+is
+ an
+ incredible,
+ incredible
+ feat.
+ If
+
+
+you
+ think
+ of
+ it
+ from
+ a
+ machine
+ learning
+
+
+perspective,
+ like
+ anything
+ that
+ was
+
+
+invented
+ over
+ the
+ course
+ of
+ evolution,
+
+
+like
+ say
+ the
+ flight
+ of
+ birds,
+
+
+photosynthesis,
+ would
+ be
+ its
+ own
+ single
+
+
+objective
+ process
+ that
+ everybody
+ would
+
+
+win
+ a
+ giant
+ prize
+ in
+ the
+ end
+ for
+ doing.
+
+
+Um
+ but
+ in
+ this
+ case,
+ it
+ invented
+ all
+ of
+
+
+these
+ things
+ in
+ one
+ run,
+ including
+ the
+
+
+human
+ mind
+ itself.
+ And
+ so
+ that
+ that
+
+
+divergent
+ process
+ over
+ all
+ of
+ the
+
+
+species
+ over
+ all
+ time
+ is
+ an
+ open-ended
+
+
+process.
+
+
+And
+ so
+ we're
+ trying
+ to
+ understand
+ in
+ the
+
+
+field
+ of
+ open-endedness
+ what
+ accounts
+
+
+for
+ such
+ a
+ process.
+ And
+ by
+ the
+ way,
+
+
+science
+ itself
+ is
+ also
+ like
+ a
+ subset
+ of
+
+
+civilization's
+ open-ended
+ process.
+ So
+
+
+that
+ then
+ we
+ can
+ recapitulate
+ these
+
+
+kinds
+ of
+ processes
+ and
+ have
+ this
+ type
+ of
+
+
+open-ended
+ innovation
+ happening
+ inside
+
+
+of
+ computers.
+
+
+And
+ so
+ we
+ need
+ to
+ build
+ on
+ top
+ of
+ just
+ a
+
+
+creative
+ act
+ to
+ actually
+ get
+ the
+
+
+succession
+ of
+ creative
+ creative
+ acts
+
+
+divergently
+ over
+ time
+ to
+ continually
+
+
+produce
+ more
+ and
+ more
+ interesting
+ stuff.
+
+
+And
+ so
+ just
+ one
+ last
+ thing
+ I'd
+ say
+ is
+ an
+
+
+important
+ property
+ of
+ open-ended
+ systems
+
+
+is
+ that
+ they
+ tend
+ to
+ get
+ more
+
+
+interesting
+ the
+ longer
+ you
+ run
+ them.
+
+
+It's
+ a
+ really
+ interesting
+ and
+ unique
+
+
+property.
+ You
+ know,
+ most
+ systems,
+
+
+including
+ like
+ the
+ most
+ powerful
+ AI
+
+
+systems
+ today,
+ there's
+ a
+ point
+ at
+ which
+
+
+it's
+ not
+ worth
+ it
+ to
+ keep
+ going
+ with
+ the
+
+
+training.
+
+
+Um,
+ open-ended
+ systems
+ are
+ not
+ like
+
+
+that.
+ It'll
+ always
+ be
+ worth
+ worth
+ it
+ to
+
+
+come
+ back
+ a
+ hundred
+ years
+ later.
+ It
+
+
+would
+ be
+ almost
+ guaranteed
+ to
+ be
+ more
+
+
+interesting.
+ I
+ mean,
+ think
+ about
+ it.
+
+
+Life
+ on
+ Earth
+ is
+ like
+ that.
+ Both
+
+
+civilization
+ and
+ evolution
+ are
+ like
+
+
+that.
+ These
+ are
+ very
+ special,
+ almost
+
+
+magical
+ properties
+ to
+ have
+ something
+
+
+that's
+ never
+ worth
+ turning
+ off.
+ Um,
+ and
+
+
+so
+ that's
+ a
+ holy
+ grail,
+ I
+ think,
+ not
+
+
+just
+ for
+ AI,
+ but
+ for
+ computer
+ science,
+
+
+like
+ a
+ program
+ that's
+ never
+ worth
+
+
+turning
+ off.
+
+
+>> And
+ to
+ help
+ people
+ fully
+ grasp
+ what
+ this
+
+
+is,
+ is
+ open-endedness,
+ you
+ mentioned
+ a
+
+
+field,
+ is
+ that
+ a
+ field?
+ Is
+ that
+ a
+
+
+research
+ approach?
+ Is
+ that
+ a
+ set
+ of
+
+
+algorithms?
+ Is
+ that
+ a
+ technique?
+ Is
+ that
+
+
+an
+ alternative
+ to
+ LLMs?
+ Is
+ it
+ on
+ top
+ of
+
+
+LLMs?
+ What's
+ the
+ reality
+ of
+ it?
+
+
+>> Yeah,
+ that's
+ a
+ good
+ question.
+ Yeah.
+ So
+ I
+
+
+approach
+ it
+ as
+ a
+ field.
+ Um,
+ so
+ I
+ think
+
+
+of
+ it
+ as
+ a
+ a
+ subfield
+ of
+ AI
+
+
+[clears throat]
+ or
+ machine
+ learning.
+
+
+Um,
+ but
+ I
+ think
+ that,
+ you
+ know,
+ you
+ you
+
+
+from
+ a
+ higher
+ level,
+ you
+ could
+ certainly
+
+
+just
+ view
+ it
+ as
+ a
+ part
+ of
+ reality
+ that
+
+
+needs
+ explaining.
+ Like
+ there
+ are
+
+
+open-ended
+ processes
+ and
+ open-endedness
+
+
+is
+ inquiring
+ into
+ what
+ explains
+ them.
+
+
+Um,
+ that
+ they
+ seem
+ almost,
+ um,
+ you
+ know,
+
+
+beyond
+ normal
+ scientific
+ description
+ in
+
+
+the
+ sense,
+ you
+ know,
+ if
+ you
+ think
+ of
+
+
+evolution
+ on
+ Earth,
+ like
+ if
+ it
+ created
+
+
+all
+ of
+ living
+ nature,
+ so
+ it's
+ almost
+
+
+biblical
+ in
+ its
+ nature.
+
+
+You
+ know,
+ like
+ we're
+ talking
+ about
+
+
+things
+ that
+ are
+ often
+ described
+ in
+ terms
+
+
+of
+ supernatural
+ qualities
+ like
+ inventing
+
+
+all
+ of
+ life.
+ But
+ we
+ if
+ we
+ look
+ at
+ this
+
+
+as
+ a
+ a
+ real
+ physical
+ process,
+ um
+ you
+
+
+know,
+ then
+ then
+ there
+ there's
+ something
+
+
+that
+ that
+ needs
+ to
+ be
+ explained
+
+
+algorithmically
+ there.
+ Um
+ it
+ has
+ to
+ have
+
+
+some
+ kind
+ of
+ explanation
+ and
+ if
+ it
+ has
+
+
+an
+ algorithmic
+ explanation,
+ it
+ means
+
+
+it's
+ something
+ you
+ can
+ actually
+ build
+
+
+because
+ there
+ is
+ an
+ algorithm.
+ And
+ so
+ we
+
+
+can
+ recapitulate
+ these
+ kinds
+ of
+
+
+processes
+ artificially.
+ So
+ I'm
+
+
+interested
+ in
+ because
+ I'm
+ interested
+ in
+
+
+AI
+ and
+ recapitulating
+ the
+ process,
+ I
+
+
+think
+ there's
+ a
+ much
+ larger
+ kind
+ of
+
+
+philosophical
+ encapsulation
+ of
+ the
+
+
+question,
+ um
+ which
+ goes
+ beyond
+ even
+ just
+
+
+AI
+ to
+ understanding
+ innovative
+ systems
+
+
+in
+ general.
+
+
+>> And
+ and
+ speaking
+ of
+ which,
+ you
+ you
+ wrote
+
+
+a
+ uh
+ classic
+ book
+ um
+ called
+ Why
+
+
+Greatness
+ Cannot
+ Be
+ Planned,
+ uh
+ which
+ um
+
+
+is
+ an
+ introduction
+ to
+ to
+ that
+ concept
+ in
+
+
+general
+ beyond
+ the
+ the
+ the
+ technical.
+
+
+Maybe
+ walk
+ walk
+ people
+ through
+ the
+ some
+
+
+the
+ two
+ or
+ three
+ of
+ the
+ key
+ ideas
+ there.
+
+
+>> Yeah,
+ so
+ Why
+ Greatness
+ Cannot
+ Be
+ Planned
+
+
+um
+ was
+ the
+ result
+ of
+ AI
+ research
+ that
+
+
+surprised
+ us,
+ whose
+ results
+ surprised
+ us
+
+
+and
+ made
+ us
+ think
+ that
+ the
+ underlying
+
+
+lessons
+ are
+ worth
+ sharing
+ more
+ broadly
+
+
+than
+ only
+ with
+ the
+ field
+ of
+ AI.
+ So
+ it
+
+
+was
+ a
+ kind
+ of
+ an
+ unusual
+ situation.
+ Um
+
+
+you
+ know,
+ I
+ mean
+ it's
+ not
+ very
+ common
+ um
+
+
+that
+ you
+ take
+ algorithmic
+ insights
+ and
+
+
+then
+ write
+ effectively
+ something
+ like
+
+
+social
+ commentary
+ about
+ them.
+ Um
+ but
+
+
+this
+ had
+ that
+ nature.
+ So
+ we
+ did
+ some
+
+
+experiments
+ which
+ led
+ us
+ to
+ an
+
+
+understanding
+ that
+ sometimes,
+ maybe
+
+
+often,
+ setting
+ an
+ objective
+ can
+ actually
+
+
+undermine
+ your
+ ability
+ to
+ achieve
+ the
+
+
+objective
+ and
+ not
+ only
+ undermine
+ your
+
+
+ability
+ to
+ achieve
+ the
+ objective,
+ but
+
+
+cut
+ off
+ all
+ kinds
+ of
+ opportunities
+ that
+
+
+are
+ right
+ in
+ front
+ of
+ you
+ from
+ ever
+
+
+being
+ realized.
+
+
+Um
+ and
+ so
+ there's
+ a
+ huge
+ tax
+ from
+
+
+pursuing
+ objectives.
+ Uh
+ we
+ call
+ it
+ the
+
+
+objective
+ paradox
+ because
+ it
+ seems
+ very
+
+
+paradoxical
+ that
+ pursuing
+ an
+ objective
+
+
+actually
+ makes
+ it
+ less
+ likely
+ to
+ achieve
+
+
+it.
+
+
+Now,
+ there's
+ one
+ very
+ important
+ caveat
+
+
+there,
+ which
+ is
+ that
+ this
+ only
+ applies
+
+
+when
+ the
+ objectives
+ are
+ ambitious
+
+
+because
+ obviously
+ when
+ you
+ hear
+ that
+
+
+first,
+ you
+ think,
+ wait
+ a
+ second,
+ I've
+
+
+had
+ many
+ objectives
+ and
+ I've
+ succeeded
+
+
+in
+ many
+ of
+ them.
+ In
+ fact,
+ many
+ people
+
+
+like
+ guide
+ their
+ whole
+ life
+ through
+
+
+objectives
+ and
+ say,
+ what
+ are
+ you
+ talking
+
+
+about?
+ I'm
+ talking
+ about
+ very
+ ambitious
+
+
+things.
+ So
+ it's
+ like
+ some
+ something
+ like
+
+
+carrying
+ a
+ a
+ major
+ disease
+ or
+ something
+
+
+like
+ that.
+ These
+ are
+ the
+ kinds
+ of
+ things
+
+
+we
+ have
+ no
+ idea
+ what
+ the
+ steps
+ are
+ going
+
+
+to
+ be
+ that
+ lead
+ to
+ this.
+ Where
+ it
+
+
+actually
+ can
+ be
+ bad
+ um
+ to
+ set
+ the
+
+
+objective.
+
+
+And
+ you
+ have
+ to
+ understand
+ that
+ the
+
+
+reason
+ the
+ book
+ was
+ interesting
+ in
+ in
+
+
+our
+ view,
+ worth
+ writing,
+ was
+ because
+ we
+
+
+were
+ seeing
+ experimentally,
+ this
+ isn't
+
+
+just
+ some
+ new
+ age
+ philosophy,
+ but
+ we
+ are
+
+
+seeing
+ this
+ empirically.
+ We're
+ observing
+
+
+in
+ AI
+ processes,
+ search
+ experiments,
+
+
+that
+ it
+ actually
+ was
+ succeeding
+ more
+ at
+
+
+finding
+ the
+ answers
+ to
+ certain
+ things
+ or
+
+
+finding
+ interesting
+ solutions
+ by
+ not
+
+
+having
+ an
+ objective.
+
+
+[snorts]
+ And
+ we
+ started
+ to
+ understand
+
+
+the
+ theory
+ behind
+ why
+ that
+ is.
+ And
+ it
+
+
+applies
+ more
+ broadly
+ in
+ life
+ and
+
+
+institutions,
+ the
+ way
+ we
+ run
+ things
+ in
+
+
+general.
+ And
+ so
+ we
+ wanted
+ to
+ share
+ that.
+
+
+Um
+ but
+ it
+ also,
+ I
+ guess,
+ you
+ know,
+ in
+
+
+the
+ context
+ of
+ openness,
+ it
+ became
+ a
+
+
+kind
+ of
+ manifesto
+ in
+ a
+ way
+ of
+
+
+open-endedness.
+ You
+ know,
+ because
+
+
+openness
+ is
+ very
+ much
+ about
+ not
+ being
+
+
+objectively
+ driven,
+ just
+ diverging.
+ And
+
+
+you
+ can't
+ diverge
+ if
+ you
+ have
+ an
+
+
+objective.
+ Um
+ and
+ so
+ the
+ book
+ sort
+ of
+
+
+had
+ multifaceted
+ impacts.
+ Like
+ when
+ it
+
+
+actually
+ came
+ out,
+ it's
+ kind
+ of
+ hard
+ to
+
+
+pigeonhole
+ exactly
+ what
+ it's
+ exactly
+
+
+targeted
+ at,
+ but
+ it's
+ definitely
+ about
+
+
+open-ended
+ processes
+ in
+ general.
+
+
+>> And
+ there's
+ that
+ idea
+ related
+ uh
+ to
+ it
+
+
+that
+ I'd
+ love
+ for
+ you
+ to
+ to
+ to
+ comment
+
+
+on
+ quickly,
+ uh
+ which
+ is
+ stepping
+ stones
+
+
+don't
+ look
+ like
+ the
+ destination.
+
+
+>> Yeah.
+ So
+ that's
+ one
+ of
+ the
+ explanations
+
+
+for
+ why
+ I
+ would
+ say
+ this,
+ you
+ know,
+ that
+
+
+objectives
+ can
+ get
+ in
+ your
+ way.
+ You
+
+
+know,
+ so
+ that's
+ obviously
+ a
+ bold
+ claim,
+
+
+but
+ it
+ is
+ because
+ fundamentally,
+ so
+ it's
+
+
+not
+ hard
+ to
+ understand
+ this
+ once
+ you
+ see
+
+
+it.
+ It's
+ intuitive.
+ The
+ stepping
+ stones
+
+
+that
+ lead
+ you
+ to
+ something
+ ambitious.
+
+
+The
+ reason
+ it's
+ ambitious
+ is
+ because
+ we
+
+
+don't
+ know
+ what
+ they
+ are.
+ That's
+ sort
+ of
+
+
+obvious,
+ right?
+ Like
+ if
+ you
+ knew
+ what
+
+
+the
+ stepping
+ stones
+ were
+ that
+ you
+ need
+
+
+to
+ traverse
+ to
+ get
+ to
+ the
+ thing
+ you
+
+
+want,
+ then
+ obviously
+ you
+ would
+ just
+
+
+traverse
+ them.
+
+
+Um
+ that
+ would
+ just
+ be
+ a
+ of
+ course.
+ But
+
+
+we
+ don't
+ know
+ what
+ they
+ are.
+ That's
+ why
+
+
+it's
+ ambitious.
+ That's
+ why
+ it's
+ a
+ hard
+
+
+problem.
+ But
+ what
+ does
+ it
+ mean
+ to
+ not
+
+
+know
+ what
+ the
+ stepping
+ stones
+ are?
+ Well,
+
+
+it
+ basically
+ means
+ they
+ don't
+ resemble
+
+
+the
+ objective.
+
+
+Um
+ like
+ usually
+ like
+ in
+ optimization
+ or
+
+
+gradient
+ following,
+ we're
+ assuming
+ that
+
+
+the
+ the
+ higher
+ we
+ climb
+ on
+ that
+ hill,
+
+
+the
+ more
+ we
+ go
+ up
+ the
+ gradient,
+ the
+
+
+closer
+ we
+ get
+ to
+ the
+ objective,
+ the
+ more
+
+
+it
+ resembles
+ it.
+ I
+ mean,
+ that's
+ the
+
+
+heuristic.
+ But
+ the
+ thing
+ is
+ with
+ really
+
+
+hard
+ problems,
+ it's
+ almost
+ guaranteed
+
+
+that
+ the
+ stepping
+ stones
+ do
+ not
+ at
+ all
+
+
+resemble
+ the
+ objective
+ because
+ if
+ they
+
+
+did,
+ it
+ wouldn't
+ be
+ defined
+ as
+ a
+ hard
+
+
+problem.
+
+
+And
+ so,
+ of
+ course,
+ that
+ means
+ the
+ world
+
+
+is
+ very
+ deceptive.
+ And
+ people
+ knew
+ this
+
+
+before
+ our
+ book
+ was
+ written,
+ people
+ knew
+
+
+about
+ deception,
+ that
+ deception
+ exists
+
+
+in
+ search
+ spaces
+ and
+ in
+ general
+ in
+ life.
+
+
+But
+ I
+ think
+ what
+ our
+ book
+ is
+ sort
+ of
+
+
+saying
+ is
+ it's
+ far,
+ far
+ more
+ pervasive
+
+
+and
+ pathological
+ than
+ we've
+ given
+ it
+
+
+credit
+ for.
+ Deception
+ is
+ an
+ intrinsic
+
+
+property
+ of
+ reality
+ that
+ almost
+ always
+
+
+applies
+ to
+ anything
+ ambitious,
+ or
+ else
+
+
+it
+ wouldn't
+ be
+ ambitious.
+ And
+ so
+ like
+ to
+
+
+give
+ a
+ concrete
+ example,
+ like
+ I
+ I
+ like
+
+
+to
+ give
+ computers
+ themselves,
+ like
+ the
+
+
+invention
+ of
+ computers.
+ Like
+ the
+ first
+
+
+computer
+ generally
+ is
+ credited
+ as
+ the
+
+
+ENIAC
+ computer
+ about
+ 1944.
+
+
+But
+ they
+ were
+ made
+ out
+ of
+ vacuum
+ tubes.
+
+
+And
+ so
+ you
+ needed
+ the
+ vacuum
+ tubes.
+
+
+That's
+ what
+ I
+ mean
+ by
+ a
+ stepping
+ stone.
+
+
+A
+ vacuum
+ tube
+ is
+ a
+ stepping
+ stone
+ to
+
+
+computers.
+ So
+ were
+ the
+ people
+ who
+
+
+invented
+ vacuum
+ tubes
+ thinking
+ about
+
+
+computers?
+
+
+Um
+ not
+ at
+ all.
+ And
+ like
+ I
+ think
+ it's
+
+
+reasonable
+ to
+ speculate
+ that
+ if
+ we
+ had
+
+
+forced
+ them
+ to
+ think
+ about
+ computers,
+
+
+cuz
+ by
+ the
+ way,
+ vacuum
+ tubes
+ go
+ back
+
+
+more
+ than
+ a
+ 100
+ years
+ before
+ that.
+
+
+People
+ were
+ playing
+ with
+ them
+ for
+ a
+
+
+long,
+ long
+ time.
+ They
+ were
+ very
+
+
+interested
+ in
+ these
+ electrical
+
+
+experiments.
+ So
+ if
+ you
+ gathered
+ a
+ bunch
+
+
+of
+ people
+ in
+ the
+ year
+ 1844,
+ vacuum
+ tube
+
+
+experts,
+ who
+ are
+ probably
+ some
+ of
+ the
+
+
+top
+ entrepreneurs
+ and
+ scientists
+ of
+ the
+
+
+time,
+ and
+ just
+ said,
+ why
+ are
+ you
+ doing
+
+
+all
+ this
+ boring
+ stuff
+ with
+ vacuum
+ tubes?
+
+
+Just
+ build
+ a
+ computer.
+ Like
+ let's
+ just
+
+
+skip
+ a
+ 100
+ years
+ forward
+ and
+ we'll
+ get
+
+
+the
+ internet
+ even
+ sooner.
+ You
+ obviously
+
+
+would
+ lose
+ vacuum
+ tubes
+ because
+ it
+ seems
+
+
+to
+ have
+ nothing
+ to
+ do
+ with
+ computers.
+
+
+And
+ then
+ you'd
+ have
+ no
+ vacuum
+ tubes
+ and
+
+
+computers,
+ and
+ the
+ computer
+ wouldn't
+ be
+
+
+here
+ in
+ 1944
+ either
+ because
+ of
+ that.
+ So
+
+
+you
+ had
+ to
+ not
+ be
+ thinking
+ about
+ the
+
+
+computer
+ to
+ invent
+ the
+ vacuum
+ tube.
+
+
+And
+ almost
+ every
+ invention
+ has
+ a
+ story
+
+
+like
+ this
+ if
+ you
+ go
+ back
+ far
+ enough.
+
+
+This
+ is
+ not
+ an
+ exception.
+ This
+ is
+ the
+
+
+rule.
+ The
+ stepping
+ stones
+ don't
+ resemble
+
+
+the
+ final
+ product.
+ The
+ world
+ is
+
+
+deceptive,
+ and
+ this
+ is
+ why
+ there's
+ an
+
+
+objective
+ paradox
+ and
+ why
+ objectives
+ can
+
+
+be
+ pathological.
+
+
+And
+ it's
+ very
+ counterintuitive.
+
+
+And
+ yet
+ humans
+ intuitively
+ understand
+
+
+this
+ even
+ though
+ we
+ don't
+ explicitly.
+
+
+And
+ I
+ think
+ this
+ is
+ an
+ argument
+ for
+ why
+
+
+humans
+ are
+ so
+ successful
+ creatively,
+
+
+because
+ we
+ intuitively
+ understand,
+ even
+
+
+though
+ society
+ beats
+ it
+ out
+ of
+ us,
+ but
+ I
+
+
+think
+ intuitively
+ we
+ understand
+ that
+ it
+
+
+is
+ worth
+ following
+ the
+ path
+ of
+ the
+
+
+interesting
+ without
+ knowing
+ where
+ it's
+
+
+going.
+
+
+And
+ those
+ who
+ are
+ successful
+ creatively
+
+
+are
+ willing
+ to
+ do
+ that.
+
+
+>> So
+ what
+ would
+ uh
+ an
+ open-ended
+ AI
+ system
+
+
+look
+ like?
+
+
+Is
+ that
+ is
+ that
+ uh
+ effectively
+ an
+ AI
+
+
+that
+ just
+ keeps
+ on
+ running
+ indefinitely
+
+
+and
+ chooses
+ its
+ own
+ objectives
+
+
+forever?
+
+
+>> Uh
+ well,
+ I
+ think
+ I
+ think
+ fundamentally
+
+
+it's
+ about
+ a
+ system
+ that
+ has
+ some
+ sense
+
+
+of
+ what's
+ interesting.
+ Um,
+ you
+ know,
+ cuz
+
+
+like
+ for
+ there
+ to
+ be
+ a
+ perpetual
+
+
+interestingness
+ generator,
+ I
+ mean,
+
+
+that's
+ what
+ we're
+ really
+ talking
+ about.
+
+
+Um,
+ it's
+ got
+ to
+ have
+ some
+ idea
+ of
+ what's
+
+
+interesting.
+ And
+ interestingness
+ comes
+
+
+up,
+ this
+ word
+ interestingness.
+ Um,
+ you
+
+
+know,
+ what
+ does
+ that
+ actually
+ mean?
+ It's
+
+
+a
+ subjective
+ quality.
+ It's
+ not
+
+
+objectively
+ measurable
+ and
+ it's
+
+
+relative.
+ I
+ mean,
+ your
+ version
+ of
+
+
+interestingness
+ is
+ not
+ the
+ same
+ as
+ mine.
+
+
+So
+ there's
+ no
+ final
+ ground
+ truth
+ about
+
+
+what's
+ interesting.
+ And
+ yet
+ it
+ has
+ to
+
+
+have
+ some
+ sense
+ of
+ what's
+ interesting
+ in
+
+
+order
+ to
+ be
+ successful
+ open-endedly.
+
+
+And
+ if
+ it
+ does,
+ and
+ if
+ it
+ continues
+ to
+
+
+understand
+ what's
+ interesting
+ at
+ some
+
+
+implicit
+ level,
+ it
+ doesn't
+ have
+ to
+
+
+explicitly
+ think
+ about
+ what's
+
+
+interesting,
+ but
+ it
+ has
+ to
+ implicitly.
+
+
+Then
+ yes,
+ I
+ would
+ think
+ that
+ the
+
+
+ultimate
+ open-ended
+ system,
+ I'd
+ call
+ it
+
+
+like
+ strong
+ openness,
+ you
+ know,
+ people
+
+
+talk
+ about
+ like
+ weak
+ AI
+ strong
+ AI.
+ Well,
+
+
+there's
+ kind
+ of
+ weak
+ openness,
+ like
+ for
+
+
+a
+ while
+ it
+ produces
+ cool
+ stuff,
+ but
+ then
+
+
+it
+ plateaus.
+ If
+ it's
+ strong
+ openness,
+
+
+it's
+ essentially
+ eternal.
+
+
+Um
+ it
+ would
+ just
+ keep
+ going
+ forever.
+ We
+
+
+don't
+ have
+ any
+ examples
+ of
+ that
+
+
+obviously
+ because
+ the
+ world
+ hasn't
+ been
+
+
+here
+ forever.
+ Um
+ but
+ I
+ think,
+ you
+ know,
+
+
+when
+ you
+ look
+ at
+ something
+ like
+ natural
+
+
+evolution,
+ which
+ is
+ like
+ going
+ for
+ more
+
+
+than
+ a
+ billion
+ years,
+ it's
+ as
+ close
+ to
+
+
+forever
+ as
+ we're
+ ever
+ going
+ to
+ get.
+
+
+And
+ it
+ would
+ be
+ an
+ unfathomable
+
+
+achievement
+ for
+ humans
+ to
+ create
+ a
+
+
+system
+ that
+ be
+ worth
+ running
+ for
+ a
+
+
+billion
+ years
+ and
+ continue
+ to
+ be
+
+
+interesting.
+ Now,
+ obviously,
+ natural
+
+
+evolution
+ does
+ not
+ explicitly
+ ever
+ try
+
+
+to
+ formalize
+ what
+ is
+ interesting
+ or
+ even
+
+
+think
+ about
+ it
+ because
+ it
+ doesn't
+ think
+
+
+in
+ any
+ conventional
+ sense.
+
+
+But
+ implicitly,
+ the
+ idea
+ of
+
+
+interestingness
+ is
+ in
+ the
+ system.
+ Um
+ and
+
+
+that's
+ why
+ I
+ think
+ just
+ about
+ every
+
+
+organism
+ that's
+ ever
+ been
+ created
+ is
+
+
+interesting
+ at
+ some
+ level.
+
+
+Um
+ and
+ so
+ this
+ is
+ what
+ open-ended
+
+
+systems
+ can
+ do
+ and
+ the
+ strongest
+ would
+
+
+be
+ able
+ to
+ do
+ it
+ indefinitely.
+
+
+>> But
+ presumably
+ there
+ would
+ need
+ to
+ be
+
+
+some
+
+
+intermediary
+ checkpoints
+ to
+ help
+ guide
+
+
+the
+ system,
+ right?
+ If
+ you
+ think
+ of
+
+
+biology
+ and
+ evolution,
+ then
+ some
+ systems
+
+
+just
+ die
+ or
+ do
+ not
+ survive.
+ Uh
+ and
+ what
+
+
+would
+ be
+ the
+ equivalent
+ of
+ that?
+
+
+>> Yeah,
+ so
+ it
+ gets
+ it
+ gets
+ pretty
+
+
+complicated.
+ Um
+ you
+ know,
+ I
+ mean
+ it
+ gets
+
+
+into
+ questions
+ of
+ measuring
+
+
+open-endedness,
+ checking
+ on
+ it.
+ Um
+ yes,
+
+
+there
+ are
+ risks
+ in
+ open-ended
+ systems
+
+
+that
+ they
+ basically
+ self-destruct.
+ Um
+
+
+like
+ humanity's
+ in
+ risk
+ of
+ doing
+ that
+ to
+
+
+itself.
+ Um
+ evolution
+ uh
+ could
+ have
+ done
+
+
+it
+ to
+ itself
+ and
+ it
+ hasn't
+ yet,
+ which
+
+
+shows
+ that
+ there's
+ something
+ remarkable
+
+
+that
+ this
+ could
+ keep
+ going
+ for
+ a
+ billion
+
+
+years
+ without
+ just
+ destructing.
+
+
+But
+ you
+ know,
+ things
+ like
+ nuclear
+ bombs
+
+
+or
+ stuff
+ like
+ that,
+ like
+ sometimes
+ we
+
+
+call
+ them
+ just
+ more
+ generally
+ like
+ trump
+
+
+cards.
+ Like
+ trump
+ cards
+ are
+ kind
+ of
+ bad
+
+
+for
+ for
+ open-ended
+ systems.
+ Like
+ if
+
+
+somebody
+ discovers
+ something
+ that
+ just
+
+
+would
+ allows
+ them
+ to
+ wipe
+ out
+
+
+everything.
+
+
+I
+ mean,
+ the
+ whole
+ power
+ of
+ open-ended
+
+
+systems
+ is
+ in
+ the
+ power
+ of
+ collection.
+
+
+You
+ know,
+ we
+ talk
+ about
+ um
+ optimization
+
+
+often
+ as
+ like
+ sort
+ of
+ the
+ power
+ behind
+
+
+things
+ like
+ intelligence,
+ but
+ collection
+
+
+is
+ this
+ other
+ extremely
+ powerful
+
+
+process.
+ Collecting
+ stepping
+ stones,
+
+
+things
+ that
+ could
+ lead
+ to
+ other
+ things.
+
+
+It's
+ your
+ portfolio
+ of
+ stepping
+ stones
+
+
+that
+ allows
+ you
+ to
+ move
+ forward
+ in
+ an
+
+
+open-ended
+ way.
+ It's
+ like
+ the
+ set
+ of
+
+
+species
+ on
+ earth
+ right
+ now,
+ the
+ set
+ of
+
+
+ideas
+ and
+ technologies
+ that
+ have
+ been
+
+
+collected
+ through
+ civilization
+ that
+
+
+allows
+ to
+ build
+ the
+ next
+ generation
+ of
+
+
+ideas
+ and
+ technologies.
+ It's
+ the
+
+
+collecting.
+ And
+ so
+ something
+ that
+ short
+
+
+circuits
+ that
+ collecting
+ could
+ actually
+
+
+[clears throat]
+ undermine
+ the
+ open-ended
+
+
+system.
+ Um
+ but
+ there's
+ this
+ there's
+ a
+
+
+this
+ paradox.
+ There's
+ a
+ lot
+ of
+ paradoxes
+
+
+around
+ open-endedness,
+ which
+ is
+ that
+
+
+intervening
+ in
+ an
+ open-ended
+ system
+ is
+
+
+is
+ almost
+ like
+ completely
+ in
+ conflict
+
+
+with
+ what
+ open-endedness
+ is.
+
+
+You
+ know,
+ it's
+ like
+ like
+ the
+ whole
+ point
+
+
+is
+ take
+ your
+ hands
+ off
+ and
+ let
+ it
+ do
+
+
+what
+ it
+ does.
+ Like
+ if
+ I
+ try
+ to
+ control
+
+
+it,
+ it's
+ no
+ longer
+ open-ended.
+ So
+
+
+there's
+ this
+ extremely
+ delicate
+ touch
+
+
+that's
+ necessary.
+ But
+ that
+ is
+ not
+ to
+ say
+
+
+that
+ open-endedness
+ is
+ randomness.
+
+
+Like
+ it's
+ very
+ it's
+ very
+ complex
+ and
+
+
+this
+ is
+ why
+ it's
+ a
+ field.
+ Like
+ to
+
+
+actually
+ understand
+ like
+ how
+ to
+ actually
+
+
+constrain,
+ the
+ word
+ is
+ constrain,
+ I
+
+
+think
+ is
+ the
+ right
+ word,
+ constrain
+ an
+
+
+open-ended
+ system.
+ So
+ you
+ don't
+ want
+ to
+
+
+give
+ it
+ an
+ objective
+ and
+ you
+ also
+ don't
+
+
+want
+ to
+ tell
+ it
+ what
+ to
+ do.
+ I
+ mean,
+
+
+telling
+ an
+ open-ended
+ system
+ what
+ to
+ do
+
+
+is
+ some
+ would
+ be
+ something
+ like
+ akin
+ to
+
+
+say
+ taking
+ Einstein
+ and
+ imprisoning
+ him
+
+
+in
+ your
+ basement
+ and
+ telling
+ him
+ to
+
+
+build
+ a
+ great
+ vacuum
+ cleaner.
+ I
+ mean,
+
+
+you
+ don't
+ want
+ to
+ do
+ that.
+ You
+ want
+ him
+
+
+to
+ do
+ what
+ he
+ wants
+ to
+ do.
+ Like
+ that's
+
+
+what
+ he
+ should
+ do.
+ That's
+ what
+
+
+open-ended
+ systems
+ should
+ do.
+ They
+
+
+should
+ do
+ what
+ they
+ find
+ is
+ interesting.
+
+
+Um
+ but
+ on
+ the
+ other
+ hand,
+ we
+ do
+ need
+
+
+constraints.
+ And
+ it's
+ not
+ just
+ because
+
+
+we're
+ worried
+ about
+ dangers
+ and
+ that
+
+
+that
+ is
+ part
+ of
+ what
+ we're
+ worried
+
+
+about,
+ but
+ we're
+ worried
+ about
+ also
+ like
+
+
+the
+ loss
+ of
+ creative
+ capacity.
+ Um
+
+
+there's
+ like
+ a
+ very
+ delicate
+ balance
+
+
+where
+ we
+ want
+ it
+ to
+ not
+ lose
+ its
+
+
+creative
+ capacity,
+ but
+ to
+ stay
+ within
+
+
+the
+ zone
+ that
+ we
+ consider
+ to
+ be
+
+
+interesting.
+
+
+Um
+ and
+ so
+ like
+ if
+ if
+ we're
+ doing
+
+
+creativity
+ within
+ the
+ field
+ of
+ um
+ you
+
+
+know,
+ AI,
+ like
+ we
+ we
+ don't
+ necessarily
+
+
+want
+ something
+ to
+ go
+ off
+ and
+ start
+ doing
+
+
+gardening.
+
+
+Um
+ [snorts]
+ there's
+ always
+ a
+ question
+
+
+though,
+ like
+ you
+ could
+ always
+ ask,
+ but
+
+
+wait
+ a
+ second,
+ like
+ what
+ if
+ gardening
+ is
+
+
+a
+ stepping
+ stone?
+ And
+ we
+ can
+ never
+ be
+
+
+sure,
+ but
+ [snorts]
+ we
+ have
+ to
+ have
+
+
+constraints.
+ So
+ we
+ have
+ no
+ choice
+ but
+ to
+
+
+make
+ some
+ hard
+ decisions
+ because
+ like
+ we
+
+
+don't
+ have
+ infinite
+ compute.
+
+
+Um
+ and
+ so
+ we
+ can't
+ do
+ everything.
+ So
+
+
+some
+ things
+ have
+ to
+ actually
+ get
+ thrown
+
+
+out.
+ And
+ you
+ see
+ this
+ in
+ all
+ successful
+
+
+open-ended
+ systems.
+ Some
+ grants
+ don't
+
+
+get
+ funded,
+ some
+ species
+ go
+ extinct
+ and
+
+
+so
+ forth.
+ There's
+ no
+ guarantee
+ that
+ some
+
+
+species
+ that
+ went
+ extinct
+ couldn't
+ have
+
+
+theoretically
+ led
+ to
+ something
+
+
+interesting.
+ It
+ could
+ have,
+ it's
+ just
+ we
+
+
+can't
+ invest
+ in
+ everything.
+ So
+ we
+ have
+
+
+to
+ make
+ good
+ choices
+ about
+ what
+ we're
+
+
+picking
+ and
+ choose
+ really
+ good
+
+
+constraints
+ for
+ the
+ open-ended
+ system.
+
+
+>> And
+ again,
+ that
+ system
+ would
+ be
+
+
+orthogonal
+ to
+ the
+ current
+ uh
+
+
+pre-training,
+ post-training
+ paradigm
+ or
+
+
+or
+ could
+ it
+ be
+ built
+ on
+ top?
+
+
+>> It's
+ it's
+ the
+ jury
+ is
+ currently
+ out
+ um
+
+
+on
+ like
+ how
+ deeply
+ we
+ need
+ to
+ intervene
+
+
+to
+ get
+ to
+ the
+ strongest
+ open-endedness.
+
+
+But
+ I
+ think
+ as
+
+
+as
+ a
+ lot
+ of
+ things
+ go
+ in
+ AI,
+ I
+ think
+ the
+
+
+answer
+ is
+ as
+ usual
+ on
+ a
+ continuum.
+ You
+
+
+know,
+ like
+ you
+ can
+ get
+ some
+ degrees
+ of
+
+
+open-ended
+ probably
+ taking
+ like
+ some
+ of
+
+
+these
+ LLMs
+ just
+ out
+ of
+ the
+ box.
+ Like
+ you
+
+
+don't
+ have
+ to
+ do
+ anything.
+ Um
+ you
+ know,
+
+
+some
+ algorithms,
+ maybe
+ most
+ in
+ like
+ the
+
+
+recent
+ years,
+ look
+ like
+ this
+ where
+ you
+
+
+just
+ say,
+ hey,
+ LLMs
+ are
+ so
+ cool
+ that
+
+
+they
+ can
+ even
+ grapple
+ with
+ the
+ concept
+
+
+of
+ interestingness.
+
+
+So
+ just
+ let
+ them
+ think
+ about
+ what's
+
+
+interesting
+ and
+ they
+ will
+ point
+ us
+ in
+
+
+the
+ directions,
+ the
+ divergent
+ paths
+ that
+
+
+we
+ should
+ go
+ in
+ some
+ open-ended
+ system
+
+
+and
+ just
+ let
+ it
+ ride.
+
+
+Um
+ and
+ I
+ think
+ that
+ you
+ can
+ get
+ some
+
+
+what
+ I
+ would
+ call
+ like
+ a
+ weak
+
+
+open-endedness
+ out
+ of
+ something
+ like
+
+
+that.
+ So
+ you
+ can
+ do
+ some
+ degree
+ of
+
+
+innovation
+ even
+ now
+ um
+ thanks
+ to
+ the
+
+
+power
+ that
+ it
+ has.
+
+
+But
+ if
+ you
+ want
+ to
+ get
+ to
+ what
+ I'm
+ sort
+
+
+of
+ discuss
+ as
+ strong
+ open-endedness,
+ you
+
+
+might
+ have
+ to
+ go
+ deeper
+ into
+ the
+ stack,
+
+
+like
+ the
+ training
+ stack
+ because
+ of
+ like
+
+
+what
+ I
+ described,
+ like
+ these
+ intrinsic
+
+
+limits
+ to
+ like
+ the
+ way
+ that
+ the
+ current
+
+
+paradigm
+ conventionally
+ approaches
+ um
+
+
+reward
+ reinforcement
+ optimization.
+
+
+Like
+ to
+ some
+ degree
+ that
+ might
+ be
+
+
+orthogonal
+ to
+ what
+ needs
+ to
+ be
+ done.
+ But
+
+
+where
+ should
+ the
+ interventions
+ take
+
+
+place?
+ Like
+ there,
+ there's
+ a
+ whole
+ range
+
+
+of
+ possibilities:
+ from
+ totally
+ turning
+
+
+the
+ stack
+ on
+ its
+ head
+ and
+ just
+ starting
+
+
+over
+ with
+ a
+ new
+ training
+ paradigm
+ and
+ a
+
+
+new
+ architecture,
+ which
+ is
+ a
+ radical
+
+
+move,
+ to
+ just
+ tweaking
+ things
+ that
+ we
+
+
+already
+ have
+ in
+ some
+ informed
+ way
+ so
+
+
+that
+ they
+ can
+ be
+ more
+ open-ended
+ in
+ in
+
+
+their
+ thinking
+ in
+ the
+ future.
+
+
+Um
+ like
+ everything
+ is
+ on
+ on
+ the
+ table.
+
+
+We
+ have
+ to
+ be
+ willing
+ to
+ try
+ a
+ lot
+ of
+
+
+things
+ in
+ this
+ field
+ um
+ to
+ find
+ out.
+
+
+>> Yeah,
+ and
+ and
+ again,
+ you
+ were
+ uh
+ at
+
+
+OpenAI
+ for
+ a
+ bit
+ and
+ um
+ I
+ think
+ most
+ of
+
+
+the
+ labs
+ have
+ an
+ open-endedness
+ uh
+ sort
+
+
+of
+ initiative
+ or
+ group
+ somewhere.
+ Is
+
+
+that
+ Is
+ that
+ Is
+ that
+ Is
+ that
+ correct
+ or
+
+
+or
+ or
+ no?
+ Meaning
+ they're
+ all
+
+
+considering
+ open-endedness
+ as
+ as
+ part
+ of
+
+
+the
+ spectrum
+ of
+ of
+ things
+ they're
+
+
+working
+ on.
+
+
+>> I
+ think
+ you
+ see
+ a
+ lot
+ of
+ variation
+
+
+across
+ the
+ labs
+ um
+ and
+ and
+ uh
+ big
+
+
+companies,
+ uh
+ startups,
+ everything.
+ Um
+
+
+they're
+ they're
+ they're
+ all
+ over
+ the
+ map
+
+
+in
+ terms
+ of
+ what
+ they
+ think
+ about
+
+
+open-endedness.
+ You
+ certainly
+ see
+
+
+explicit
+ investment
+ in
+ it
+ that
+ is
+
+
+happening.
+ Like,
+ I
+ mean,
+ obviously,
+
+
+Lyla,
+ where
+ I
+ work
+ has
+ an
+ open-endedness
+
+
+team,
+ but
+ also
+ DeepMind
+ has
+ an
+
+
+open-endedness
+ team.
+ OpenAI,
+ I
+ used
+ to
+
+
+lead
+ the
+ open-endedness
+ team
+ there
+ and
+
+
+so
+ forth.
+ And
+ then
+ there's
+ startups
+ that
+
+
+are
+ very
+ focused
+ on
+ open-endedness.
+ So
+
+
+certainly
+ there's
+ explicit
+ investment
+ in
+
+
+open-endedness.
+ But
+ even
+ in
+ places
+ where
+
+
+they're
+ not
+ explicitly
+ investing
+ in
+ it,
+
+
+they
+ might
+ be
+ implicitly
+ investing
+ in
+ it
+
+
+just
+ because
+ like
+ there's
+ an
+
+
+understanding
+ that,
+ you
+ know,
+ we
+ need
+ to
+
+
+uh
+ generate
+ novel
+ problems
+ or
+ scenarios
+
+
+um
+ along
+ the
+ path
+ of
+ training.
+ So
+ like
+
+
+we
+ don't
+ know
+ exactly
+ how,
+ for
+ example,
+
+
+these
+ math
+ prodigy
+ LLMs
+ are
+ trained,
+ but
+
+
+you
+ might
+ speculate
+ that
+ something
+
+
+open-ended-ish
+ might
+ have
+ been
+ involved,
+
+
+even
+ if
+ it
+ wasn't
+ explicitly
+ an
+
+
+open-endedness
+ effort.
+
+
+Um
+ but
+ I
+ do
+ think
+ that
+ there's
+
+
+controversy
+ in
+ the
+ question
+ of
+ whether
+
+
+open-endedness
+
+
+needs
+ to
+ be
+ explicitly
+ addressed
+ or
+ if
+
+
+it
+ will
+ just
+ fall
+ out
+ of
+ scaling.
+
+
+Um
+ like
+ people
+ are
+ all
+ over
+ the
+ map
+ on
+
+
+what
+ they
+ think
+ about
+ this
+ and
+ you'll
+
+
+see
+ that
+ reflected
+ across
+ the
+ industry
+
+
+because
+ nobody's
+ quite
+ sure
+ like
+ is
+ this
+
+
+just
+ going
+ to
+ fall
+ out
+ of
+ scaling?
+ I
+
+
+mean,
+ I
+ think
+ like
+ the
+ real
+ answer
+ is
+ to
+
+
+some
+ degree
+ scaling
+ will
+ lead
+ to
+ some
+
+
+amount
+ of
+ open-endedness,
+ but
+ it
+ would
+
+
+be
+ much
+ more
+ efficient
+ to
+ address
+ it
+
+
+head
+ on
+ rather
+ than
+ just
+ hoping
+ it
+ will
+
+
+just
+ indirectly
+ fall
+ out
+ of
+ the
+ stack.
+
+
+>> I
+ want
+ to
+ go
+ back
+ to
+ uh
+ the
+ new
+ research
+
+
+that
+ uh
+ you
+ published
+ uh
+ just
+ a
+ few
+
+
+weeks
+ ago
+ on
+ on
+ November
+ 10.
+ And
+ we
+
+
+alluded
+ to
+ some
+ of
+ it
+ along
+ the
+ way,
+ but
+
+
+let's
+ let's
+ give
+ this
+ uh
+ proper
+ uh
+ time
+
+
+and
+ and
+ justice.
+ Uh
+ you
+ found
+ some
+ some
+
+
+big
+ surprises.
+ One
+ uh
+ was
+ uh
+ that
+
+
+training
+ a
+ model
+ on
+ great
+ creative
+ work
+
+
+uh
+ can
+ actually
+ make
+ it
+ less
+ creative.
+
+
+So
+ why
+ and
+ how
+ do
+ you
+ fix
+ that?
+
+
+>> Yeah,
+ that's
+ this
+ creative
+ paradox
+ that
+
+
+we
+ were
+ talking
+ about
+ before.
+ I
+ know
+
+
+I've
+ mentioned
+ a
+ lot
+ of
+ paradoxes
+ here.
+
+
+It's
+ funny.
+ I
+ mean,
+ I
+ think
+ there's
+ a
+
+
+lot
+ of
+ paradoxes
+ around
+ openness,
+ but
+
+
+this
+ is
+ the
+ what
+ what
+ I
+ call
+ the
+
+
+creative
+ paradox.
+ And
+ that's
+ just
+ this
+
+
+idea
+ that
+ reinforcing
+ on
+ past
+ creative
+
+
+acts
+ is
+ essentially
+ asking
+ you
+ to
+ mimic
+
+
+what
+ used
+ to
+ be
+ creative.
+ Creativity
+ has
+
+
+this
+ really
+ interesting
+ property
+ that
+
+
+it's
+ like
+ as
+ soon
+ as
+ you
+ do
+ something,
+
+
+you've
+ just
+ kind
+ of
+ cursed
+ it.
+ You
+ know,
+
+
+it's
+ like
+ I
+ have
+ this
+ really
+ novel
+
+
+amazing
+ idea.
+ It
+ just
+ came
+ out.
+ Now
+ it's
+
+
+no
+ longer
+ novel
+ and
+ amazing.
+ Like
+ that
+
+
+instant,
+ it's
+ no
+ longer
+ worth
+ doing
+ the
+
+
+same
+ thing
+ again.
+ So
+ you
+ have
+ it's
+ like
+
+
+actually
+ worth
+ it
+ to
+ run
+ away
+ if
+ you
+
+
+want
+ to
+ continue
+ to
+ be
+ creative.
+
+
+Um
+ this
+ is
+ one
+ reason
+ that
+ like
+ for
+
+
+people,
+ even
+ people
+ who
+ have
+ been
+ really
+
+
+successful
+ creatively,
+ like
+ it's
+ there's
+
+
+no
+ guarantee
+ you're
+ going
+ to
+ be
+ able
+ to
+
+
+repeat
+ that
+ act
+ again.
+ You
+ can't
+ do
+ the
+
+
+same
+ thing
+ again.
+ And
+ the
+ world
+ is
+ full
+
+
+of
+ one-hit
+ wonders
+ for
+ this
+ reason.
+ Um
+
+
+and
+ so
+ it's
+ this
+ creative
+ paradox.
+ It's
+
+
+like
+ you're
+ not
+ going
+ to
+ be
+ able
+ to
+ gain
+
+
+the
+ lesson
+ of
+ how
+ to
+ be
+ creative
+ from
+
+
+actually
+ being
+ creative.
+ You
+ have
+ to
+ do
+
+
+something
+ oblique
+ and
+ get
+ around
+ this
+
+
+paradox.
+
+
+>> Okay,
+ great.
+ So
+ you
+ are
+ uh
+ currently
+
+
+leading
+ open-endedness
+ at
+ Lyla
+ Sciences.
+
+
+So
+ let's
+ use
+ that
+ as
+ an
+ example
+ for
+ uh
+ a
+
+
+real
+ world
+ implementation
+ of
+ uh
+
+
+open-endedness.
+ What
+ what
+ does
+ that
+ mean
+
+
+in
+ the
+ context
+ of
+ Lyla?
+ Maybe
+ uh
+ tell
+
+
+people
+ what
+ Lyla
+ is
+ in
+ the
+ first
+ place
+
+
+and
+ what
+ is
+ it
+ that
+ uh
+ you
+ guys
+ are
+
+
+trying
+ to
+ achieve
+ there?
+
+
+>> Yeah,
+ so
+ Lyla
+ Science
+ is
+ is
+ pursuing
+
+
+scientific
+ superintelligence,
+ which
+ for
+
+
+us
+ means
+ that
+ we
+ are
+ hoping
+ to
+ automate
+
+
+the
+ entire
+ wheel
+ of
+ science.
+
+
+And
+ this
+ wheel
+ of
+ science
+ encompasses
+
+
+many
+ stops
+ along
+ the
+ way.
+ And
+ we
+ call
+ it
+
+
+a
+ wheel
+ because
+ it's
+ something
+ that
+
+
+keeps
+ on
+ spinning.
+ It's
+ not
+ like
+ you
+
+
+just
+ do
+ it
+ once
+ and
+ you're
+ done.
+ But
+
+
+what
+ what
+ happens
+ in
+ this
+ wheel
+ of
+
+
+science,
+ we
+ think
+ of
+ science
+ as
+ an
+
+
+enterprise,
+ as
+ an
+ aggregate
+ enterprise
+
+
+across
+ society.
+ What
+ actually
+ is
+ the
+
+
+wheel
+ of
+ science?
+ Well,
+ it's
+ generally
+
+
+like
+ there's
+ some
+ kind
+ of
+ uh
+ generation
+
+
+of
+ hypotheses
+ and
+ then
+ uh
+ converting
+
+
+hypotheses
+ that
+ are
+ interesting
+ into
+
+
+experimental
+ designs,
+ and
+ then
+ actually
+
+
+implementing
+ those
+ experiments
+ and
+
+
+running
+ those
+ experiments,
+ and
+ then
+
+
+getting
+ the
+ results
+ of
+ those
+ experiments
+
+
+and
+ analyzing
+ the
+ results,
+ and
+ then
+
+
+gathering
+ insights
+ from
+ those
+ those
+
+
+results
+ and
+ generating
+ more
+ hypotheses,
+
+
+and
+ the
+ wheel
+ keeps
+ spinning.
+
+
+If
+ you
+ could
+ automate
+ that
+ in
+ a
+ real
+
+
+physical
+ setting,
+ which
+ is
+ what
+ we're
+
+
+trying
+ to
+ create,
+ like
+ we're
+ creating
+
+
+what
+ we
+ call
+ AI
+ science
+ factories,
+ large
+
+
+robotic
+ laboratories
+ that
+ can
+ actually
+
+
+automate
+ and
+ highly
+ efficiently
+ perform
+
+
+all
+ kinds
+ of
+ arbitrary
+ scientific
+
+
+experimentation.
+
+
+Um,
+ then
+ you
+ could
+ imagine
+ you
+ could
+ get
+
+
+an
+ incredible
+ open-ended
+ process
+ going.
+
+
+It's
+ one
+ of
+ the
+ things
+ that
+ attracted
+ me
+
+
+to
+ creating
+ an
+ open-endedness
+ team
+ at
+
+
+Lyla
+ is
+ because
+ open-endedness
+ is
+ just
+
+
+so
+ compatible
+ with
+ the
+ wheel
+ of
+ science
+
+
+and
+ and
+ I'd
+ say
+ essential
+ to
+ it.
+
+
+Um,
+ and
+ so
+ it
+ comes
+ in,
+ I
+ think
+ the
+
+
+open-endedness
+ component
+ at
+ both
+ the
+
+
+hypothesis
+ generation
+ point.
+ Like
+ that's
+
+
+where
+ interestingness
+ has
+ to
+ play
+ a
+
+
+role.
+ Like
+ where
+ do
+ the
+ hypotheses
+ come
+
+
+from?
+ We
+ need
+ to
+ go
+ in
+ interesting
+
+
+directions
+ on
+ the
+ next
+ iteration
+ of
+ the
+
+
+wheel,
+ but
+ also
+ in
+ the
+ part
+ where
+ we
+
+
+look
+ at
+ the
+ results
+ and
+ try
+ to
+ see
+
+
+interesting
+ things.
+ I
+ would
+ say
+ that
+
+
+noticing
+ things
+ is
+ a
+ creative
+ act.
+ Like
+
+
+we
+ usually
+ think
+ of
+ creativity
+ as
+
+
+generative,
+ like
+ generating
+ ideas,
+ which
+
+
+I
+ agree
+ is
+ creative.
+ But
+ I
+ think
+
+
+noticing
+ things
+ is
+ also
+ creative.
+ And
+ so
+
+
+that's
+ part
+ of
+ what
+ openness
+
+
+encompasses.
+ Because
+ often
+ like
+ the
+ data
+
+
+will
+ either
+ confirm
+ or
+ not
+ confirm
+ uh
+ an
+
+
+expected
+ result
+ or
+ hypothesis.
+
+
+But
+ actually
+ what's
+ interesting
+ has
+
+
+nothing
+ to
+ do
+ with
+ the
+ original
+
+
+hypothesis.
+ It's
+ just
+ something
+ weird.
+
+
+And
+ people
+ who
+ notice
+ those
+ things
+ are
+ I
+
+
+think
+ being
+ creative.
+ So
+ openness
+ has
+
+
+roles
+ to
+ play
+ at
+ both
+ ends.
+ Um
+ and
+ then
+
+
+it
+ can
+ accelerate
+ this
+ wheel
+ and
+
+
+automate
+ this
+ wheel
+ in
+ ways
+ that
+ we
+
+
+haven't
+ seen
+ before.
+
+
+>> And
+ I
+ just
+ saw
+ that
+ uh
+ Amazon
+ just
+
+
+announced
+ like
+ a
+ couple
+ days
+ ago,
+ I
+
+
+think,
+ uh
+ committing
+ up
+ to
+ $100
+ million
+
+
+to
+ use
+ Lyla's
+ labs
+ to
+ find
+ new
+ materials
+
+
+uh
+ with
+ concrete
+ targets
+ like
+ better
+
+
+data
+ center
+ cooling.
+ Which
+ is
+
+
+interesting,
+ right?
+ Because
+ so
+ far
+ we've
+
+
+been
+ talking
+ about
+ uh
+ kind
+ of
+ never
+
+
+ending
+ exploration
+ where
+ we
+ don't
+ know
+
+
+if
+ the
+ tubes
+ are
+ going
+ to
+ lead
+ to
+
+
+computers
+ which
+ are
+ going
+ to
+ lead
+ to
+ the
+
+
+internet.
+ But
+ here
+ you're
+ in
+ the
+ context
+
+
+of
+ like
+ somebody's
+ uh
+ making
+ an
+
+
+investment
+ and
+ they
+ want
+ this
+ to
+ work
+
+
+for
+ materials
+ for
+ cooling
+ use
+ cases.
+ So
+
+
+how
+ do
+ you
+ reconcile
+ those
+ two
+ things?
+
+
+>> So
+ clearly
+ the
+ ability
+ to
+ set
+ up
+
+
+experiments
+ and
+ have
+ AI
+ conceive
+ of
+
+
+experiments
+ um
+ that
+ are
+ driven
+ by
+
+
+objectives
+ and
+ goals
+ and
+ then
+ run
+ them
+
+
+through
+ robotic
+ laboratories
+ is
+ a
+
+
+valuable
+ commercial
+ asset
+ in
+ its
+ own
+
+
+right.
+
+
+Um
+ and
+ that
+ is
+ uh
+ of
+ course
+ a
+ part
+ of
+
+
+the
+ value
+ proposition
+ of
+ the
+ company.
+ Um
+
+
+and
+ it
+ can
+ do
+ that.
+ But
+ you
+ can
+ also
+ see
+
+
+that
+ if
+ you
+ have
+ that
+ capacity
+ and
+
+
+you're
+ going
+ to
+ be
+ using
+ that
+ um
+ you
+
+
+know,
+ to
+ to
+ to
+ fulfill
+ uh
+ the
+ the
+ needs
+
+
+of
+ society,
+ it
+ really
+ helps
+ to
+
+
+complement
+ that
+ with
+ another
+ process
+
+
+pushing
+ from
+ the
+ other
+ direction
+
+
+divergently
+ across
+ stepping
+ stones.
+ So
+
+
+you
+ have
+ more
+ and
+ more
+ discoveries
+ and
+
+
+options
+ and
+ things
+ that
+ you
+ can
+ build
+ on
+
+
+top
+ of
+ even
+ as
+ you're
+ fulfilling
+ more
+
+
+and
+ more
+ of
+ the
+ needs
+ of
+ society.
+ And
+ I
+
+
+think
+ that
+ openness
+ plays
+ that
+ kind
+ of
+
+
+background
+ role
+ and
+ increasingly
+ becomes
+
+
+important.
+ So
+ at
+ first
+ it's
+ like
+
+
+actually
+ like
+ the
+ weight
+ is
+ on
+ this
+
+
+ability
+ to
+ just
+ deliver.
+ Um,
+ you
+ know,
+
+
+and
+ so
+ that
+ that's
+ kind
+ of
+ like
+ proving
+
+
+the
+ Riemann
+ hypothesis
+ or
+ something.
+ It
+
+
+just
+ you
+ just
+ deliver
+ the
+ result.
+
+
+Um,
+ and
+ and
+ so
+ clearly
+ we're
+ pushing
+ in
+
+
+that
+ direction
+ from
+ a
+ broad
+ scientific
+
+
+physical
+ portfolio.
+ Um,
+ but
+ at
+ the
+ same
+
+
+time,
+ like
+ there's
+ this
+ like
+ rising
+ tide
+
+
+behind
+ that
+ of
+ ideas
+ and
+ understandings
+
+
+that
+ are
+ now
+ happening
+ in
+ an
+ automatic
+
+
+way,
+ which
+ is
+ incredibly
+ powerful,
+ which
+
+
+can
+ then
+ propel
+ all
+ kinds
+ of
+ endeavors
+
+
+of
+ that
+ type
+ at
+ the
+ same
+ time.
+ So
+ I
+
+
+think
+ they're
+ very
+ complementary
+ things.
+
+
+I
+ mean,
+ in
+ some
+ way,
+ that's
+ just
+ what's
+
+
+happening
+ in
+ society.
+ You
+ know,
+ people
+
+
+are
+ doing
+ fundamental
+ research
+ pushing
+
+
+the
+ the
+ frontier
+ of
+ understanding
+ and
+
+
+other
+ people
+ are
+ building
+ things
+ that
+ we
+
+
+need.
+
+
+But
+ there
+ are
+ some
+ things
+ we
+ can't
+ build
+
+
+that
+ we
+ need.
+ So
+ we
+ need
+ the
+ basic
+
+
+exploration
+ to
+ be
+ happening
+ at
+ the
+ same
+
+
+time.
+
+
+>> All
+ right,
+ and
+ maybe
+ zooming
+ out
+ uh
+ to
+
+
+to
+ close
+ this
+ conversation.
+
+
+So
+ this
+ is
+ um
+ a
+ fascinating
+ discussion
+
+
+in
+ part
+ because
+ um,
+ you
+ know,
+ we
+ so
+
+
+bombarded
+ uh
+ by
+ what
+ you
+ called
+ earlier
+
+
+the
+ I
+ think
+ the
+ consensus
+ view
+ that
+ uh
+
+
+there
+ is
+ there
+ is
+ one
+ way
+ to
+ move
+ AI
+ uh
+
+
+forward.
+ And
+ uh
+ certainly
+ on
+ this
+
+
+podcast,
+ we've
+ been
+ exploring
+ and
+ asking
+
+
+different
+ people
+ if
+ there's
+ like
+
+
+different
+ ways
+ AI
+ could
+ progress
+ and
+ um
+
+
+and
+ you
+ know,
+ we're
+ getting
+ some
+ some
+
+
+breadcrumbs
+ here
+ and
+ there.
+ But
+ I'm
+ I'm
+
+
+I'm
+ I'm
+ curious
+ uh
+ from
+ your
+ perspective
+
+
+as
+ someone
+ who's
+ obviously
+ very
+ actively
+
+
+exploring
+ uh
+ another
+ avenue.
+ Uh
+ what
+ do
+
+
+you
+ make
+ of
+ other
+ evolution
+ like
+ this,
+
+
+you
+ know,
+ this
+ world
+ models,
+ which
+ you
+
+
+can
+ argue
+ is
+ part
+ or
+ not
+ part
+ of
+ the
+
+
+current
+ paradigm.
+
+
+Is
+ is
+ are
+ we
+ should
+ we
+ expect
+ to
+ see
+ uh
+
+
+just
+ different
+ branches
+ kind
+ of
+ like
+
+
+getting
+ reactivated
+ away
+ from
+ LLM
+ based
+
+
+systems?
+
+
+>> It's
+ I
+ think
+ it's
+ it's
+ a
+ very
+
+
+complicated
+ and
+ subtle
+ question.
+ Like
+ if
+
+
+you
+ really
+ think
+ about
+ these
+ these
+ all
+
+
+of
+ these
+ kind
+ of
+ outsider
+ propositions.
+
+
+Um,
+ you
+ know,
+ I
+ I
+ think
+ the
+ the
+
+
+industry,
+ the
+ the
+ the
+ investors
+ clearly
+
+
+right
+ now
+ have
+ some
+ appetite
+ for
+ this
+
+
+because
+ disruption
+ would
+ have
+ enormous
+
+
+implications.
+ Um
+ and
+ so
+ like
+ there's
+ an
+
+
+interest
+ in
+ disruption
+ in
+ disruptive
+
+
+thinking.
+ Um
+ and
+ it
+ I
+ it
+ is
+ absolutely
+
+
+possible
+ that
+ there
+ can
+ be
+ disruption.
+
+
+Like
+ are
+ Transformers
+ actually
+ the
+ final
+
+
+word
+ uh
+ in
+ AI?
+ I
+ mean,
+ I
+ don't
+ I
+ don't
+
+
+know
+ that
+ anybody
+ has
+ any
+ confidence
+ to
+
+
+say
+ that
+ that's
+ true.
+ It's
+ just
+ that
+ it
+
+
+was
+ at
+ its
+ time
+ and
+ still
+ is
+ um
+ like
+ the
+
+
+best
+ thing
+ going.
+
+
+Um
+ but
+ there
+ could
+ be
+ disruption.
+ But
+ I
+
+
+think
+ like
+ maybe
+ a
+ a
+ more
+ kind
+ of
+
+
+insightful
+ view,
+ cuz
+ I
+ don't
+ think
+ I
+
+
+just
+ said
+ anything
+ that's
+ like
+ shocking
+
+
+to
+ anybody,
+ is
+ just
+ to
+ think
+ about
+ it
+ in
+
+
+terms
+ of
+ efficiency.
+
+
+Like
+ [snorts]
+ I
+ think
+ that
+ really
+ what
+
+
+all
+ of
+ these
+ kind
+ of
+ outsider
+ angles
+ are
+
+
+aiming
+ for
+ is
+ just
+ to
+ increase
+ the
+
+
+efficiency
+ of
+ what
+ AI
+ can
+ do,
+ which
+
+
+includes
+ creative
+ ideation.
+
+
+Um
+ and
+ that's
+ just
+ a
+ big
+ part
+ of
+ it
+
+
+because
+ it's
+ arguably
+ not
+ very
+ efficient
+
+
+right
+ now
+ in
+ the
+ creativity
+ department.
+
+
+[snorts]
+ But
+ it
+ like
+ I
+ said
+ before,
+ it
+
+
+doesn't
+ mean
+ that
+ it's
+ at
+ zero.
+
+
+It
+ has
+ some
+ capacity
+ to
+ to
+ do
+ creative
+
+
+acts.
+ It's
+ just
+ relatively
+ inefficient
+
+
+in
+ the
+ sense
+ that
+ I
+ think,
+ you
+ know,
+ if
+
+
+if
+ it
+ had,
+ let's
+ say,
+ a
+ million
+ ideas,
+
+
+maybe
+ just
+ a
+ handful
+ would
+ be
+ actually
+
+
+genuinely
+ interesting.
+
+
+Now,
+ I
+ think
+ humans
+ are
+ more
+ efficient.
+
+
+You
+ don't
+ need
+ millions
+ of
+ ideas
+ to
+ get
+
+
+a
+ few
+ interesting
+ ones.
+ Maybe
+ it's
+ more
+
+
+in
+ the
+ hundreds
+ or
+ the
+ thousands.
+ Um
+ and
+
+
+so
+ what
+ happens
+ though
+ is
+ that
+ because
+
+
+of
+ compute
+ being
+ so
+ incredibly
+ powerful,
+
+
+I
+ mean,
+ the
+ amount
+ of
+ compute
+ that
+ we
+
+
+have
+ is
+ actually
+ beyond
+ most
+ of
+ our
+
+
+understanding.
+
+
+Um
+ like
+ it's
+ hard
+ to
+ even
+ fathom
+ what
+
+
+we're
+ talking
+ about
+ with
+ the
+ number
+ of
+
+
+GPUs
+ that
+ people
+ are
+ using.
+ And
+ so
+ it
+
+
+sort
+ of
+ makes
+ it
+ very
+ kind
+ of
+ like
+ alien
+
+
+what's
+ happening
+ where
+ you
+ can
+ be
+
+
+extremely
+ inefficient
+ and
+ yet
+ do
+ things
+
+
+that
+ look
+ incredible
+ because
+ you
+ can
+ you
+
+
+can
+ overcome
+ the
+ inefficiency
+ by
+ just
+
+
+trying
+ so
+ many
+ things.
+
+
+And
+ so
+ all
+ of
+ these
+ kind
+ of
+ outsider
+
+
+disruptive
+ plays
+ are
+ really
+ about
+ just
+
+
+increasing
+ the
+ efficiency,
+ but
+ they're
+
+
+happening
+ at
+ the
+ same
+ time
+ as
+ compute
+ is
+
+
+able
+ to
+ mask
+ inefficiency.
+
+
+And
+ so
+ it
+ can
+ be
+ kind
+ of
+ hard
+ and
+ subtle
+
+
+to
+ see
+ how
+ important
+ it
+ could
+ be,
+ but
+ it
+
+
+doesn't
+ mean
+ it's
+ not
+ important.
+ It's
+
+
+always
+ good
+ to
+ be
+ more
+ efficient.
+ You
+
+
+know,
+ like
+ even
+ if
+ compute
+ is
+ just
+ way
+
+
+beyond
+ our
+ understanding
+ in
+ astronomical
+
+
+and
+ level,
+ we
+ could
+ still
+ use
+ 100X.
+ Like
+
+
+that'll
+ change
+ things
+ fundament
+
+
+fundamentally.
+
+
+Um
+ if
+ we
+ had
+ a
+ hundred
+ times
+ more
+
+
+efficient
+ generation
+ of
+ genuinely
+
+
+interesting
+ ideas
+ or
+ other
+ things
+ that
+
+
+other
+ types
+ of
+ disruptive
+ plays
+ are
+
+
+aiming
+ at.
+ Um
+ and
+ so,
+ but
+ for
+ the
+
+
+moment,
+ like
+ we
+ might
+ not
+ notice
+ the
+
+
+need
+ and
+ we
+ can
+ just
+ continue
+ to
+ pat
+
+
+ourselves
+ on
+ the
+ back
+ and
+ celebrate
+ the
+
+
+pace
+ of
+ progress
+ which
+ is
+ continues
+ to
+
+
+be
+ rapid.
+
+
+Um
+ but
+ the
+ efficiency
+ increases
+ are
+
+
+still
+ complementary
+ to
+ that.
+ Um
+ and
+ so
+ I
+
+
+think
+ this
+ is
+ what's
+ causing
+ so
+ much
+
+
+confusion,
+ you
+ know,
+ about
+ like
+ do
+
+
+[clears throat]
+ we
+ need
+ this
+ or
+ is
+ the
+
+
+current
+ paradigm
+ sufficient
+ as
+ it
+ is?
+
+
+Because
+ it's
+ sufficient
+ because
+ it
+ is
+
+
+sufficient
+ in
+ the
+ sense
+ that
+ the
+
+
+progress
+ is
+ rapid.
+ Uh
+ but
+ but
+ these
+
+
+efficiency
+ increases
+ could
+ make
+ it
+ even
+
+
+more
+ spectacularly
+ rapid
+ in
+ certain
+
+
+areas,
+ um
+ like
+ across
+ intelligence,
+ but
+
+
+particularly
+ in
+ my
+ interest
+ in
+
+
+creativity.
+
+
+>> Obviously
+ the
+ world
+ is
+ um
+ obsessed
+ with
+
+
+um
+ all
+ the
+ three
+ letter
+ acronyms
+ ending
+
+
+in
+ in
+ I,
+ so
+ AGI,
+ ASI
+ and
+ currently
+ RSI
+
+
+uh
+ for
+ recursive
+ self-improvement.
+
+
+Um
+ do
+ you
+ think
+ that
+ everything
+ that
+
+
+we've
+ talked
+ about
+ so
+ far
+ is
+ the
+
+
+critical
+ condition
+ to
+ get
+ to
+ AGI
+ and
+ ASI
+
+
+and
+ that
+ RSI
+ is
+ not
+ enough
+ to
+ get
+ us
+
+
+there?
+
+
+>> Uh
+ well,
+ I
+ mean
+ the
+ real
+ answer
+ is
+ we
+
+
+don't
+ know
+ for
+ sure.
+ So
+ there's
+ some
+
+
+speculation
+ there
+ again.
+ Um
+ RSI
+ is
+ an
+
+
+interesting
+ possibility
+ to
+ speculate
+
+
+about.
+
+
+Um
+ you
+ know,
+ because
+ what
+ it
+ offers
+ is
+
+
+the
+ possibility
+ that
+ we
+ don't
+ have
+ to
+ be
+
+
+the
+ ones
+ to
+ uh
+ come
+ up
+ with
+ these
+
+
+efficiencies.
+ That,
+ like,
+ it
+ could
+ be,
+
+
+you
+ know,
+ I
+ may
+ be
+ offering
+ something
+
+
+like
+ when
+ I
+ talk
+ about
+ open-endedness
+
+
+and
+ particular
+ algorithmic
+ interventions
+
+
+that,
+ that,
+ that
+ might
+ lead
+ to
+ more
+
+
+open-endedness,
+ um,
+ that,
+ uh,
+ you
+ know,
+
+
+are
+ going
+ to
+ help
+ the
+ field
+ and
+ and
+ then
+
+
+we
+ can
+ thank
+ the
+ human
+ mind
+ for
+
+
+conceiving
+ of
+ those
+ ideas.
+
+
+But
+ what
+ RSI
+ proposes
+ is
+
+
+just
+ because
+ of
+ the
+ current
+ technology,
+
+
+even
+ if
+ it
+ is
+ inefficient,
+ because
+ it
+
+
+can
+ overcome
+ certain
+ barriers
+ just
+
+
+through
+ pure
+ compute
+ or
+ through
+ uh
+ the
+
+
+improvement
+ of
+ training,
+ that
+ it
+ can
+
+
+have
+ those
+ ideas
+ itself.
+
+
+Like
+ it's
+ gotten
+ over
+ that
+ line
+ where
+
+
+those
+ ideas
+ are
+ outside
+ of
+ its
+ spectrum
+
+
+of
+ possibility.
+ And
+ so
+ if
+ it
+ has
+ those
+
+
+ideas
+ itself,
+ then
+ it'll
+ fix
+ itself
+ to
+
+
+now
+ have
+ those
+ efficiencies
+ without
+ any
+
+
+kind
+ of
+ human
+ being
+ involved.
+ Um
+ and
+
+
+then
+ we're
+ kind
+ of
+ off
+ to
+ the
+ races.
+ And
+
+
+is
+ that
+ theoretically
+ impossible?
+ No.
+
+
+Like
+ I
+ think
+ that
+ that
+ could
+ potentially
+
+
+theoretically
+ happen.
+ The
+ question
+ is
+
+
+more
+ like
+ how
+ likely
+ is
+ that
+ to
+ happen?
+
+
+Um
+ and
+ there
+ I
+ I
+ don't
+ know
+ that
+ it's
+
+
+likely,
+ but
+ I
+ think
+ it
+ it
+ it's
+ so
+ uh
+
+
+it's
+ it
+ it
+ it's
+ so
+ fuzzy
+ like
+ what's
+
+
+actually
+ going
+ to
+ happen
+ that
+ it's
+ hard
+
+
+to
+ be
+ sure
+ of
+ anything.
+ But
+ I
+ think
+ it's
+
+
+less
+ likely
+ to
+ happen
+ because,
+ and
+ this
+
+
+doesn't
+ get
+ talked
+ about
+ that
+ much,
+ I
+
+
+think
+ what
+ RSI
+ faces
+ as
+ a
+ challenge
+ is
+
+
+local
+ optimum
+ like
+ uh
+ phenomenon.
+ I
+
+
+mean,
+ it's
+ not
+ an
+ optimization
+ process,
+
+
+so
+ it's
+ not
+ right
+ to
+ really
+ call
+ it
+
+
+getting
+ stuck
+ in
+ a
+ local
+ optimum,
+ but
+ it
+
+
+can
+ be
+ like
+ that
+ in
+ the
+ sense
+ that
+ if
+
+
+you
+ keep
+ on
+ learning
+ a
+ lot
+ and
+ becoming
+
+
+an
+ expert
+ at
+ your
+ own
+ self,
+ cuz
+ it's
+
+
+basically
+ operating
+ on
+ its
+ own
+ mind,
+
+
+what
+ it's
+ learning
+ about
+ as
+ it
+ improves
+
+
+itself
+ is
+ itself.
+ It's
+ very
+
+
+self-involved.
+ Um
+ then
+ like
+ you're
+
+
+becoming
+ like
+ a
+ super
+ ultra
+ expert
+ at
+
+
+just
+ the
+ current
+ paradigm,
+ which
+
+
+[clears throat]
+ is
+ you.
+ Um
+ and
+ so
+ will
+
+
+that
+ facilitate
+ revolutionary
+ outside
+
+
+transformative
+ disruptive
+ moves?
+
+
+Um
+ it's
+ completely
+ unclear.
+ Like
+ it
+ it
+
+
+doesn't
+ follow
+ necessarily.
+ It
+ could
+ be
+
+
+more
+ that
+ like
+ you
+ move
+ into
+ a
+ paradigm
+
+
+of
+ diminishing
+ returns
+ as
+ you
+ keep
+ on
+
+
+improving
+ yourself
+ by
+ becoming
+ a
+ like
+ a
+
+
+a
+ maestro
+ of
+ your
+ own
+ self.
+
+
+Um
+ and
+ so
+ of
+ course
+ I
+ think
+ some
+ people
+
+
+would
+ like
+ the
+ the
+ the
+ RSI
+ itself
+ to
+ be
+
+
+open-ended.
+ And
+ then,
+ you
+ know,
+ but
+ this
+
+
+just
+ leads
+ to
+ like
+ then
+ the
+ question
+ of
+
+
+like
+ cart
+ before
+ the
+ horse.
+ Like
+ how
+ do
+
+
+we
+ make
+ it
+ open-ended
+ without
+ having
+
+
+then
+ those
+ open-ended
+ insights?
+ And
+ so
+
+
+then
+ it's
+ not
+ the
+ RSI
+ itself
+ producing
+
+
+those
+ insights.
+ Um
+ but
+ we
+ have
+ to
+
+
+actually
+ endow
+ it
+ those
+ and
+ then
+ it's
+
+
+off
+ to
+ the
+ races.
+ Um
+ and
+ so
+ I
+ think
+ we
+
+
+can't
+ just
+ rely
+ only
+ on
+ RSI
+ and
+ assume
+
+
+that
+ it
+ will
+ do
+ what
+ genuine
+
+
+open-endedness
+ would
+ do
+ in
+ this
+ kind
+ of
+
+
+a
+ paradigm.
+
+
+Um
+ and
+ so
+ I
+ think
+ the
+ jury
+ is
+ out
+
+
+ultimately.
+ I'm
+ not
+ saying
+ it
+ can't
+
+
+happen,
+ but
+ it's
+ not
+ a
+ foregone
+
+
+conclusion
+ that
+ it
+ will
+ happen.
+ Um
+ and
+
+
+so
+ there
+ remains
+ something
+ for
+ people
+
+
+currently
+ in
+ 2026
+ moving
+ to
+ 2027
+ to
+
+
+think
+ about
+ that's
+ interesting
+ that
+
+
+isn't
+ yet
+ addressed
+ because
+ of
+ that.
+
+
+>> And
+ I'm
+ sensing
+ through
+ your
+ comments
+
+
+about
+ uh
+ local
+ maximum
+ that
+ uh
+ you
+
+
+perhaps
+ not
+ worried
+ about
+ uh
+ all
+ those
+
+
+uh
+ ideas
+ of
+ a
+ hard
+ takeoff
+ of
+ AI
+ and
+ AI
+
+
+taking
+ over
+ the
+ world
+ because
+ presumably
+
+
+the
+ level
+ of
+ creativity
+ that's
+ required
+
+
+to
+ come
+ up
+ with
+ those
+ ideas
+ uh
+ is
+ is
+ is
+
+
+not
+ there.
+ Is
+ that
+ uh
+ is
+ that
+ fair
+ or
+ or
+
+
+not?
+
+
+>> Well,
+ no,
+ I
+ I
+ wouldn't
+ say
+ that.
+ I
+
+
+wouldn't
+ say
+ that.
+ I
+ mean,
+ like
+ like
+ I
+
+
+tried
+ to
+ to
+ make
+ it
+ um
+ I
+ tried
+ to
+ inject
+
+
+the
+ caveat
+ that
+ there's
+ so
+ much
+
+
+uncertainty
+ here.
+ I
+ you
+ know,
+ I'm
+ not
+
+
+saying
+ like
+ I
+ said,
+ it's
+ not
+ that
+ it
+
+
+can't
+ happen,
+ it's
+ more
+ that
+ I'm
+ not
+
+
+sure
+ if
+ it
+ will
+ happen.
+ Um
+ so
+ there
+ is
+
+
+some
+ weight,
+ a
+ probability
+ weight,
+ I
+
+
+think
+ on
+ it
+ it
+ possibly
+
+
+possibly
+ RSI
+ could
+ overcome
+ um
+ you
+ know,
+
+
+whatever
+ the
+ hump
+ is
+ that
+ it
+ needs
+ to
+
+
+get
+ over
+ um
+ to
+ start
+ having
+ open-ended
+
+
+phenomena.
+ But
+ you
+ can't
+ there's
+ no
+
+
+theoretical
+ reason
+ to
+ say
+ it's
+
+
+impossible.
+
+
+All
+ I'm
+ saying
+ is
+ it
+ that
+ the
+
+
+possibility
+ exists
+ of
+ local
+ optima
+ like
+
+
+behavior.
+ Um
+ and
+ I'm
+ just
+ not
+ sure
+ uh
+
+
+what
+ to
+ expect.
+ Um
+ I
+ wouldn't
+ be
+
+
+surprised
+ if
+ we
+ do
+ see
+ local
+ optimal
+
+
+like
+ behavior,
+ but
+ I
+ also
+ wouldn't
+ just
+
+
+sit
+ back
+ and
+ relax
+ and
+ just
+ say,
+ well,
+
+
+it's
+ all
+ a
+ foregone
+ conclusion,
+ we
+ have
+
+
+nothing
+ to
+ worry
+ about.
+
+
+Um
+ so
+ I'm
+ not
+ really
+ sure.
+ I
+ don't
+ think
+
+
+anybody's
+ really
+ sure
+ about
+ this.
+ Um
+ and
+
+
+so
+ I
+ think
+ we
+ should
+ be
+ we
+ should
+ be
+
+
+thinking
+ about
+ all
+ the
+ possibilities.
+
+
+And
+ by
+ the
+ way,
+ it
+ doesn't
+ really
+ matter
+
+
+how
+ it
+ happens
+ if
+ it
+ happens.
+ You
+ know,
+
+
+so
+ it's
+ like
+ if
+ if
+ I
+ if
+ it
+ was
+ that
+
+
+somehow
+ RSI
+ as
+ it's
+ currently
+ conceived
+
+
+is
+ going
+ to
+ get
+ stuck,
+ if
+ that
+ if
+ that
+
+
+were
+ true,
+ there's
+ still
+ humans
+ here
+ to
+
+
+save
+ the
+ day
+ and
+ overcome
+ the
+ hump.
+ And
+
+
+then
+ the
+ RSI
+ is
+ not
+ stuck
+ anymore.
+
+
+Um
+ so
+ it
+ may
+ be
+ that
+ it
+ takes
+ a
+ little
+
+
+bit
+ longer,
+ but
+ it's
+ still
+ going
+ to
+
+
+happen.
+ Um
+ and
+ so
+ I
+ I
+ don't
+ think
+ that
+
+
+you
+ there's
+ any
+ argument
+ that
+ can
+ be
+
+
+made
+ that
+ we
+ can
+ just
+ sort
+ of
+ rest
+ easy
+
+
+and
+ everything
+ is
+ going
+ to
+ come
+ to
+ a
+
+
+halt.
+
+
+Um
+ like
+ there's
+ a
+ lot
+ of
+ possible
+ paths
+
+
+forward
+ that
+ raise
+ huge
+ profound
+ social
+
+
+questions,
+ um
+ which
+ obviously
+ it's
+ in
+
+
+our
+ interest
+ to
+ think
+ about.
+ Even
+ if
+
+
+some
+ of
+ these
+ might
+ not
+ come
+ to
+ pass,
+ we
+
+
+should
+ at
+ least
+ think
+ about
+ what
+ the
+
+
+future
+ might
+ be
+ like.
+
+
+>> Okay,
+ wonderful.
+ That
+ feels
+ like
+ a
+ great
+
+
+place
+ to
+ leave
+ it.
+ Uh
+ Ken,
+ thank
+ you
+ so
+
+
+much
+ for
+ this
+ fascinating
+ and
+ uh
+
+
+mind-expanding
+ conversation.
+ Really
+
+
+appreciate
+ it.
+
+
+>> Thank
+ you.
+ Yeah,
+ it
+ was
+ a
+ lot
+ of
+ fun.
+
+
+Thank
+ you.
+
+
+>> Hi,
+ it's
+ Matt
+ Turk
+ again.
+ Thanks
+ for
+
+
+listening
+ to
+ this
+ episode
+ of
+ the
+ Map
+
+
+podcast.
+ If
+ you
+ enjoyed
+ it,
+ we'd
+ be
+ very
+
+
+grateful
+ if
+ you
+ would
+ consider
+
+
+subscribing
+ if
+ you
+ haven't
+ already,
+ or
+
+
+leaving
+ a
+ positive
+ review
+ or
+ comment
+ on
+
+
+whichever
+ platform
+ you're
+ watching
+ this
+
+
+or
+ listening
+ to
+ this
+ episode
+ from.
+ This
+
+
+really
+ helps
+ us
+ build
+ the
+ podcast
+ and
+
+
+get
+ great
+ guests.
+ Thanks,
+ and
+ see
+ you
+ at
+
+
+the
+ next
+ episode.
