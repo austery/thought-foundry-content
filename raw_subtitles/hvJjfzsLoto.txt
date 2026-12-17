@@ -1,360 +1,472 @@
-Before, we introduced a storytelling film about algorithms and surveillance capitalism
-Many viewers responded after the video was released
-We’ve known these things for a long time, but you can’t do anything
-Do you want to stop using YouTube Google Facebook?
-The book "Human Rights in the Digital Age" is the book I will face today
-I'm going to tell you what should we do if we cannot do without digital technology
-The author of this book is Australian lawyer Lizzei O'shea
-In this book, he analyzes the ten key controversies in the Internet age
-I chose five that are more relevant to everyone’s lives
-Let’s see how we should think about the contemporary society ruled by digital technology
-We talked about surveillance capitalism before
-It’s a digital record of how technology companies use computers, mobile phones, and home appliances.
-To produce your personalized data and then sell it to advertisers to make money
-A 2012 study pointed out
-The U.S. "data mining industry" has a market value of up to 156 billion
-670,000 practitioners
-Surveillance capitalism has become a huge business opportunity
-But at the same time, these technology companies often promise that users can maintain privacy
-For example, the mobile phone can be set to "turn off location" and "incognito mode"
-Or use "Anonymous Browser"
-But information scientist Latanya Sweeney found that
-87% of Americans can be identified only by postal code, gender and birthday
-Even if you hide all this information
-Data companies can still use a technique called "biometric profile"
-Because everyone presses the keyboard differently
-So as long as you analyze the mode of pressing the keyboard, you can create your personal profile
-In other words, there is no way to escape surveillance capitalism
-At this time, there are voices of various factions in the society
-Someone said: I haven’t done anything illegal, why should I be afraid of being monitored?
-Another group of people will say: they give you free software
-Of course you have to pay for it
-Another group of people will say: Recommend ads to you based on your preferences
-Isn't this very convenient?
-So at this time the question becomes:
-When the social network becomes a market for selling goods
-Keep showing your favorite ad posts and videos
-Is this kind of online life really a good life?
-For example, dating software Tinder and OkCupid
-Their parent company, Match Group, is a data provider
-On the surface, use your data to help you find suitable objects
-Privately sell your personal assets to a third party to make money
-So you may only meet people who the system thinks are suitable for you on the dating software
-It also precludes the possibility of getting to know other people
-So is this really a good internet experience?
-Or just let users live in the stratosphere for warmth?
-The other bigger problem is
-When the online platform is completely monopolized by a few capital companies
-They also monopolize the world that the public can see
-Companies that pay for advertising can make their website appear on the first page of search results
-So what you found is not a neutral result
-These surveillance companies are sometimes for the market
-Even make a political censorship mechanism
-Like 2014 is the 25th anniversary of Tiananmen Square
-LinkedIn censored content related to Tiananmen Square
-If your resume mentions studying the Tiananmen incident in Chinese history
-Your page will be banned directly
-A LinkedIn spokesperson came out and said:
-"In order to create value for members in China and around the world, we must implement content control."
-Or in 2017
-The U.S. government and the Israeli government join forces
-Orders Facebook to delete accounts of Palestinian leaders' political parties tracked by millions
-So that they can't call on the crowd to organize action
-After the Palestinian sources were "disappeared"
-The “mainstream media” on Facebook began to promote news of Palestinians firing on Israel
-So that users all over the world can only see unilateral messages
-So in the past few years, many Facebook opinion leaders have been saying that they will step out of the “Facebook Stratosphere”
-But in fact, the essence of Facebook is to create a stratosphere
-Because Facebook’s revenue comes from ad viewing
-Only let users soak in the stratosphere and spend more time on it
-Social media can earn more advertising profits
-So not so much that Google Facebook is a social media platform
-It's better to say that they are essentially advertising companies
-84% of Google's revenue in 2018 came from advertising
-98% of Facebook's 2019 revenue comes from advertising
-These social media have actually contributed to the simplification of sources of political radicalization
-So the researchers think
-In fact, the digital network has not improved in the past five years, but has gotten worse
-Because information becomes less circulated and more closed
-On the contrary, when the Internet first appeared and was not invaded by surveillance capitalism
-Information is more circulated
-For example, American law professor Wu Xiuming put forward the concept of "net neutrality"
-The online platform is not a space where everyone can spend money to buy a page
-It should be neutral
-Only in order to guarantee the free flow of information can there be fair competition.
-Just like in democratic politics we will insist that one person, one vote is equal
-Won't make the rich people's votes more valuable
-same
-We should create "digital citizenship" in cyberspace
-Let every citizen have an equal right to participate
-Instead of giving companies that have the money to advertise to have a greater say
-The author thinks that we can further ask:
-What is our imagination of cyberspace?
-If cyberspace is like a city
-And a city is occupied by capital enterprises without neutral public space
-People in that city are totally ruled by some power
-In the 1960s, New York City had to do urban renewal
-Want to demolish Washington Square Park and rebuild a highway
-Those who supported Dugeng at the time said the same as those who supported surveillance capitalism today.
-Saying that there are highways can make car driving more convenient!
-But in fact this will only make it more convenient for people who have money to buy a car
-So at the time, American social activist Jane Jacobs came out to write a letter
-Letter to the Mayor of New York against demolition of the park
-Jane Jacob thinks
-A city must be successful and prosperous
-It is necessary to create a public space to accommodate people of different social backgrounds
-Parks can allow different people to interact
-Inject diversity and surprise into the city
-Jane Jacob fought for ten years and finally kept Washington Square Park in New York
-Let the new generation of New Yorkers have a public space for open communication
-The same principle applies to today’s digital networks
-Our generation’s imagination of cyberspace
-It is the monitoring that allows capital companies to do whatever they want
-Still insist that cyberspace should be neutral and free to communicate
-Will determine what kind of cyberspace the next generation of people will live in
-In addition to corporate monitoring
-State surveillance has been much discussed in recent years
-The Chinese government has developed a public security big data system "Policing Cloud" in the past few years.
-Can be used to monitor "dissidents" and "government tracers"
-There is also a social credit scoring system to help people calculate scores in an attempt to create a "harmonious society"
-At the same time, the U.S. government is actually doing the same thing
-The government cooperates with data providers to develop "predictive police technology" to identify criminal suspects
-Like Palantir Technologies, the most profitable data company in Silicon Valley
-Is called "the sweet darling of American law enforcement agencies"
-So the U.S. and China seem to have different political systems on the surface
-But it’s very similar in monitoring the people
-Some people will say: Government surveillance can maintain social order and national security.
-But we can further ask: Does national surveillance really make life safer?
-For example, in the incident that occurred in 2017, the "want to cry worm attack" in which Windows users worldwide were victimized
-It’s the hackers exploiting the NSA’s vulnerabilities.
-Blocking Microsoft users’ computers to threaten ransom
-In fact, the U.S. National Security Agency discovered this bug five years ago.
-But it did not notify Microsoft of the amendment
-This is why Edward Snowden, who escaped the United States, would say
-The exchange of "privacy" for "security" is actually a false opposition
-Because the premise of information security is that the information must have sufficient privacy
-Like in reality
-We will ask the police to have a search ticket from the court
-Before we can come into our house and search
-But in the digital space
-We allow the country to use our data at will
-Isn’t it weird that you don’t need to have a search ticket?
-So we must reflect on:
-Why in the real world we pay attention to the right of privacy not to be infringed by the state
-But in the online world, we allow countries to violate the right to privacy?
-After talking about digital monitoring
-The author further pointed out
-The concept of privacy is actually not enough to understand our current digital life
-Because we are not just being monitored and watched
-But to be secretly controlled our behavior on the Internet
-We are forced to watch the ads that companies want us to see
-It is also said that this is the most suitable product for us using data analysis
-It’s like when Algeria was a French colony in the 20th century
-Negro in Algeria
-You can only know yourself through black advertisements created by white oppressors
-But know yourself through the people who oppress you
-Itself is a very alien experience
-The black people at the time were portrayed as the laughing stock of entertainment by the white people in the advertisements.
-The same as our current digital life
-I can only know myself through the advertisements produced by the company
-The diversity of human life is reduced to one type:
-Is the consumer who buys the goods
-But this does not mean that we have to deny digital technology
-Because the ruled can also use the tools created by the ruler in turn
-For example, when France colonized Algeria
-White colonists introduced broadcasting technology to manage local blacks
-But after the anti-colonial war of independence broke out
-The philosopher Fanon at the time discovered
-When the blacks occupied the radio station
-Radio has become a better communication channel than newspapers
-Can send messages to illiterate people
-So the author believes that a major challenge in the 21st century
-Is to transform the cyberspace of digital surveillance into a decentralized free space
-Because the Internet was originally decentralized when it first appeared
-It was not invaded by surveillance companies until the emergence of the data mining industry at the end of the 20th century
-So only privacy is not enough
-We must also obtain "digital autonomy"
-In other words, the digital space can get rid of the secret manipulation of advertising data providers
-Getting rid of surveillance capitalism sounds very far away
-But in fact, there are more and more decentralized platforms
-Like the social media platform Diaspora
-Network platform Solid
-Server system Freedom Box
-Or open street map OpenStreetMap
-Open Street Map allows users to work together to edit the map
-Unlike the private company Google Map, which can decide what to display on the map
-So it’s actually more helpful to those organizations that want to go to the disaster area for relief
-on the other hand
-Jack Balkin, a jurist at Yale University in the United States, also pointed out
-We should put the technology companies that control our assets
-When it’s like a lawyer and physician who masters our personal resources
-The lawyer owns the client's confidential information
-The doctor owns the patient’s medical records
-The law will not allow lawyers or physicians to use this information to make money
-Even if the patient agrees to the doctor to sell medical information, it is still illegal
-These regulations should also apply to technology companies
-Otherwise we can't explain
-Why do we not accept lawyers and physicians to use our information to make money
-But can we accept that technology companies use our data to make money?
-In 2015, Google's photo app was released
-Automatically recognize the face of a black man as a chimpanzee
-Let Google take the initiative to immediately correct the facial recognition algorithm
-If you enter the name of a black man on Google
-The webpage will also have a higher chance of showing off advertisements related to crime
-This makes people wonder if the algorithm is neutral?
-Or will the algorithm replicate the prejudice and inequality in the real world?
-A 2016 research survey pointed out
-None of the top ten tech companies in Silicon Valley employs black women
-Three companies have no blacks at all, six companies have no female executives at all
-And the executives are all white men
-So the algorithms and products designed by Google
-It actually reflects the values ​​of white American men
-For example, the technological anxiety that “artificial intelligence may generate consciousness and rule humans”
-It actually reflects the anxiety of the top white men
-Because only they are faced with high-tech products that monitor data with algorithms every day
-The general public is worried about the rent and living expenses for next month
-I don’t have time to worry about whether the robot will have consciousness
-If the people who design algorithm technology products are all wealthy white men
-Of course the things they design cannot be diverse
-The opposite of
-If the programmer is black or female
-We may get different search results when we use Google
-So in 2018
-Tens of thousands of Google employees launched a global strike
-Protest Google's gender inequality and workplace sexual harassment
-Many engineers began to reflect: Who is the algorithm for?
-Because sometimes the algorithms designed by white men
-It turned out to be aimed at plundering the bottom people
-Like the admissions unit of American universities
-Will use algorithms to find the disadvantaged class of low-income households to place admissions advertisements
-Because these people at the bottom are most eager to flip up the class and move up.
-So seeing the admissions advertisement is most likely to get the bait
-As a result, many poor people go to university on school loans
-According to statistics, more than half of the students drop out after 4 months
-Not only didn’t get a degree, but also took a loan
-Simply put
-The rich design algorithms to abduct the poor to apply for unaffordable student loans
-In recent years, there have also been more and more incidents of engineers opposing the inequality algorithm
-For example, in 2018, the U.S. Immigration Service wanted to outsource the project to Microsoft.
-But the U.S. did not allow child refugees at the U.S.-Mexico border to enter the U.S.
-So hundreds of Microsoft engineers protested
-Wrote an open letter to Microsoft
-Ask Microsoft to cancel its contract with the USCIS
-In the same year, 4,000 employees of Google also jointly signed
-Rejection of the commission of the U.S. military
-Require technology companies to no longer serve military units
-The American Association for Computer Machinery (ACM) even published ethical principles in 2018
-Ask the engineer to identify the job the boss wants him to do
-Is it possible to cause potential harm or abuse
-Hope to use ethical values ​​to transform the industrial culture of information technology
-So the author pointed out:
-The subjects found by the algorithm during the testing phase
-It should be sufficiently representative to reflect different genders, classes and races
-Technology companies must also provide enough channels for users to report negative experiences
-It’s like we don’t let a new car that hasn’t been crash tested directly on the road
-same
-We also shouldn’t let the algorithm go online without a multiplicity-tested algorithm
-In 1953, IBM built the world's first computer that could be mass-produced
-The software was free when the computer was first sold
-Software is included when you buy hardware
-And users can also modify the software after use to provide feedback
-The most famous case at the time was the early MIT computer laboratory
-A hacker culture popular among MIT students
-Like to solve problems by writing programs and does not require financial returns
-The earliest computer game "Space War" in history was written in cooperation with MIT at that time
-So when the computer industry first appeared
-It’s a hardware manufacturer that develops software together with the user community
-But with the increasing sales of personal computers
-When the hardware becomes cheaper and easier to obtain
-IBM began to sell hardware and software separately in 1969
-Independently sold "proprietary software" began to appear
-Open source code that could be accessed by users
-Has been changed to a trade secret that users don’t know
-The advent of proprietary software completely changed the entire programming circle
-Programming is no longer based on user interests
-And become serving the interests of the enterprise
-Since the 1970s
-Open source software has become less and less
-Bill Gates, a strong proponent of proprietary software in 1976
-I wrote an open letter to the engineer community saying:
-The hardware has to be paid but the software has to be shared
-Who cares if software engineers get paid?
-Who would be willing to spend three years writing programs to catch errors and share the results for free?
-This behavior is simply stealing!
-And this year is also the time when the United States began to implement the new copyright law
-Finally in 1979
-The mainstream operating system Unix takes the last shot
-Change the content of the authorization agreement: prohibit users from reading and changing the original code
-The idea of ​​software copyright has become mainstream in the industry
-But soon there was controversy in the engineer community
-American engineer Richard Stallman (Richard Stallman) designed the program with a friend
-As a result, my friend sold the jointly developed software to a private company
-As a result, the programs he wrote were restricted by copyright law and he could no longer rewrite the programs he created
-I can’t use the products that I have created and restrict me in turn
-This kind of experience is what Marx calls "alienated labor"
-The hacker culture of the original online world
-It promotes the development of science and technology through collective cooperation to write programs
-But capitalism is for corporate profits
-It even used the law to prohibit engineers from obtaining source code to prohibit them from designing better programs
-Richard Stallman launched the "Free Software Movement" out of anger
-Freedom means to make the software better so that every engineer has the freedom to rewrite the software
-Because collective research and development can create more efficient and better software for users
-Instead of letting the software be owned by a private company
-So Stallman himself created a new system: GNU
-Find a lawyer to set up a set of free software laws called "General Public License Terms" (GPL)
-All users can freely share and change the version of the program
-But if you want to take the code written in GNU
-You must comply with this clause and open the source code of the program you wrote to the public
-So the source code is like a kind of "digital shared wealth"
-The copyright of the capital enterprise will write "All rights reserved"
-But the copyright of free software is copyleft: "reverse all rights"
-In the past, economics believed that human nature was self-interested
-For example, the civics class in high schools often mentions the "tragic song of shared wealth"
-I think if the grass is public, everyone will bring cows to eat the grass
-Only taking care of one's own interests caused overgrazing, and finally there was no grassland.
-The best solution is to privatize the land
-Everyone will take care of the land for their own benefit
-So private property rights can improve economic efficiency
-This is the view that Bill Gates supports
-But Elinor Ostrom, the Nobel laureate in economics, discovered
-In fact, the human community will come up with innovative ways to collectively manage shared resources.
-Capital companies believe that if the source code is open, everyone can get it
-Then no one would want to pay
-Everyone will just sit back and enjoy their achievements and there will be a "tragic song of shared wealth"
-But in fact, the result of the development of the "free software movement" is completely opposite.
-Because every user encounters different problems
-So when the source code is open
-Everyone can report the problem and the inadequate modification
-It will make the program more perfect
-Many people in the industry also admit that Linux system performance is better than Windows
-The engineer community even discovered a rule:
-The more people read the source code, the faster the problem will be found out and the faster it will be solved.
-This is called "Linus' Law" (Linus' Law)
-In other words, the best way to debug is to be transparent and open
-By contrast
-Closed source "proprietary software" is expensive and inefficient
-It is often necessary to hire experts to catch bugs and check whether program vulnerabilities will be hacked
-More dangerous is
-Closed source code can allow companies to evade legal liability
-Doing things that hurt society hasn't been discovered yet
-For example, Volkswagen was caught in 2015
-Use cheating software when testing car emissions
-So you can evade environmental regulations
-These cheating software are trade secrets protected by copyright
-So no one knows what the code content is
-Capitalism originally claimed to be the most efficient economic system
-But the history of software development has shown us
-Capital companies compete for profit
-Prefer to use closed source code that is less efficient and may even harm society
-It prevents programmers from solving software problems in a more creative and collaborative way
-Also hinders the prosperity of the information age
-In this video we introduce five key issues in the digital age
-Internet monopoly of technology companies, state surveillance, surveillance capitalism
-Unequal algorithmic software copyright disputes
-The author also put forward various possible solutions to these problems
-Digital citizenship, digital autonomy and digital common wealth
-There are many lawyers, engineers and hackers in today’s technology community who are practicing these concepts.
-If you want to know more about hot topics in digital technology
-I highly recommend you to read this "Human Rights Speculation in the Digital Age"
-Think together
-How to transform digital technology that serves a few people into a force that promotes social prosperity
+[Speaker 1]: 之前我们介绍过演算法跟监控资本主义的说书影片。
+[Speaker 1]: 影片发布后，
+[Speaker 1]: 有许多观众回应，
+[Speaker 1]: 这些事情，
+[Speaker 1]: 我们早就知道了，
+[Speaker 1]: 但是你又不能怎样，
+[Speaker 1]: 难道你要停止使用 youtube google 脸书吗？
+[Speaker 1]: 今天来面对的这一本书，
+[Speaker 1]: 数位时代的人权思辨，
+[Speaker 1]: 这样来告诉你，
+[Speaker 1]: 已经离不开数位科技的我们应该怎么办？
+[Speaker 1]: 这本书的作者是澳洲律师 VCO share，
+[Speaker 1]: 他在这本书里分析了网络时代的十大关键争议。
+[Speaker 1]: 我选了五个跟大家生活比较有关的，
+[Speaker 1]: 来看看我们应该如何思索被数位科技统治的当代社会。
+[Speaker 1]: 之前我们讲过，
+[Speaker 1]: 监控资本主义是科技企业，
+[Speaker 1]: 如何利用电脑、
+[Speaker 1]: 手机、
+[Speaker 1]: 家电的数位记录，
+[Speaker 1]: 来生产你的个人化数据，
+[Speaker 1]: 再卖给广告商赚钱一份。
+[Speaker 1]: 二零一二年的研究指出，
+[Speaker 1]: 美国的资料探勘产业市值高达一千五百六十亿，
+[Speaker 1]: 有六十七万的从业者或控资本主义已经变成了庞大商机，
+[Speaker 1]: 但同时这些科技企业却又常常承诺，
+[Speaker 1]: 用户可以保有隐私权、
+[Speaker 1]: 上市手机可以设定关闭定位无痕模式或是使用匿名浏览器。
+[Speaker 1]: 但是，
+[Speaker 1]: 资讯科学家 attania swieny 研究发现，
+[Speaker 1]: 只需要邮递区号性别生日就可以辨识出八十七葩的美国人身份。
+[Speaker 1]: 就说你把这些资讯都隐藏，
+[Speaker 1]: 数据公司还是可以使用一种叫做计量生物学测写的技术。
+[Speaker 1]: 因为每个人按键盘的方式的不同，
+[Speaker 1]: 所以只要分析按键盘的模式，
+[Speaker 1]: 就可以创建出你的个人档案。
+[Speaker 1]: 也就是说，
+[Speaker 1]: 已经没有什么方法可以躲过监控资本主义了。
+[Speaker 1]: 这时候社会上就有各派的声音出现，
+[Speaker 1]: 有一派人说，
+[Speaker 1]: 我没有做犯法的事，
+[Speaker 1]: 干嘛要怕被监控？
+[Speaker 1]: 另一派人会说，
+[Speaker 1]: 人家免费给你使用软体，
+[Speaker 1]: 你当然也必须付出各自当做代价。
+[Speaker 1]: 还有一派人会说，
+[Speaker 1]: 根据你的偏好，
+[Speaker 1]: 推荐广告给你将不是很好、
+[Speaker 1]: 很方便吗？
+[Speaker 1]: 所以这时候问题就转变成当社群，
+[Speaker 1]: 网络，
+[Speaker 1]: 变成了放售商品的市场不断放送。
+[Speaker 1]: 你喜欢的广告贴文影片，
+[Speaker 1]: 这样的网络生活真的是好的生活吗？
+[Speaker 1]: 例如交友软体 kinder 跟 OKQ be 他们的母公司 group 就是数据商表面上用你的数据帮你找适合的对象，
+[Speaker 1]: 私底下把你的个子卖给第三方赚钱。
+[Speaker 1]: 所以你在交友软体上可能只会遇见系统，
+[Speaker 1]: 认为适合你的人，
+[Speaker 1]: 也就预先排除了认识其他人的可能性。
+[Speaker 1]: 那么这真的是一种好的网络体验吗？
+[Speaker 1]: 还是只是让用户都活在同温层里取暖。
+[Speaker 1]: 另一个更大的问题是当网络平台被少数几家资本企业完全垄断时，
+[Speaker 1]: 他们也同时垄断了社会大众可以看到的世界。
+[Speaker 1]: 付广告费的企业，
+[Speaker 1]: 可以让他们的网站出现在搜寻结果的第一页。
+[Speaker 1]: 所以你搜寻到的并不是中立的结果。
+[Speaker 1]: 这些监控企业啊有时候为了市场，
+[Speaker 1]: 甚至会做出政治审查机制。
+[Speaker 1]: 像是二零一四年是天安门事件的二十五周年，
+[Speaker 1]: linkedin 就审查了跟天安门有关的内容。
+[Speaker 1]: 如果你的履历上提到研究中国史、
+[Speaker 1]: 天安门事件，
+[Speaker 1]: 你的页面就会被直接变掉。
+[Speaker 1]: lindin 的发言人却出来说，
+[Speaker 1]: 为了替代中国跟全世界会员创造价值，
+[Speaker 1]: 我们必须实施内容管制。
+[Speaker 1]: 八，
+[Speaker 1]: 或是在二零一七年，
+[Speaker 1]: 美国政府跟以色列政府联手，
+[Speaker 1]: 下令脸书删除百万人追踪的巴勒斯坦领导人政党的账户，
+[Speaker 1]: 让他们无法号召人群组织行动。
+[Speaker 1]: 巴勒斯坦人的消息来源被消失之后，
+[Speaker 1]: 脸书上的主流媒体就开始宣传巴勒斯坦人对以色列开火的新闻，
+[Speaker 1]: 让世界各地的用户都只能看到单方面的讯息。
+[Speaker 1]: 所以这几年很多脸书上的意见领袖一直在说要跨出脸书统温层。
+[Speaker 1]: 但事实上，
+[Speaker 1]: 脸书的本质就是要打造同温层，
+[Speaker 1]: 因为脸书的收益来自广告观看。
+[Speaker 1]: 只有让用户泡在同温层里，
+[Speaker 1]: 花越多时间在上面，
+[Speaker 1]: 社群媒体才能赚取更多广告利润。
+[Speaker 1]: 所以与其说 google、
+[Speaker 1]: 脸书是社群媒体平台，
+[Speaker 1]: 不如说他们本质上是广告公司。
+[Speaker 1]: google 在二零一八年的收益有八十四趴来自广告，
+[Speaker 1]: facebook 二零一九年收益有九十八趴来自广告。
+[Speaker 1]: 这些社群媒体其实助长了政治极端化、
+[Speaker 1]: 消息来源的单一化。
+[Speaker 1]: 所以研究者就认为数位网络在过去五年内其实没有进步，
+[Speaker 1]: 反而变得更糟。
+[Speaker 1]: 因为资讯变得更不流通更封闭，
+[Speaker 1]: 反倒是网络刚出现还没被监控，
+[Speaker 1]: 资本主义入侵时，
+[Speaker 1]: 资讯反而更流通。
+[Speaker 1]: 例如，
+[Speaker 1]: 美国的法学教授吴修明就提出网络中立性的概念。
+[Speaker 1]: 网络平台不是一个让大家可以花钱买版面的空间，
+[Speaker 1]: 而应该维持中立，
+[Speaker 1]: 才能保持资讯自由流通，
+[Speaker 1]: 也才有公平竞争可言。
+[Speaker 1]: 就像在民主政治中，
+[Speaker 1]: 我们会坚持一人一票，
+[Speaker 1]: 票票等值，
+[Speaker 1]: 不会让有钱人的票更有价值。
+[Speaker 1]: 同样的，
+[Speaker 1]: 我们也应该在网络空间里打造数位公民权，
+[Speaker 1]: 让每个公民都有平等的参与权，
+[Speaker 1]: 而不是让那些有钱人下广告的公司有更大的发言权。
+[Speaker 1]: 作者认为，
+[Speaker 1]: 我们可以再进一步追问，
+[Speaker 1]: 我们对网络空间的想象到底是什么。
+[Speaker 1]: 如果网络空间就像都市一样，
+[Speaker 1]: 而一座都市都被资本企业占据，
+[Speaker 1]: 没有中立的公共空间，
+[Speaker 1]: 那都市里的人就等于是完全被某股力量统治。
+[Speaker 1]: 在一九六零年代时，
+[Speaker 1]: 纽约市要搞都市更新，
+[Speaker 1]: 想把华盛顿广场公园拆掉，
+[Speaker 1]: 改建成高速公路。
+[Speaker 1]: 当时支持都根的人的说法，
+[Speaker 1]: 就像今天支持监控资本主义的人一样，
+[Speaker 1]: 说有高速公路就可以让汽车驾驶更方便啊，
+[Speaker 1]: 但事实上，
+[Speaker 1]: 这只会让有钱买车的人更方便。
+[Speaker 1]: 所以，
+[Speaker 1]: 当时美国受运人士真雅各就出来写信，
+[Speaker 1]: 上书纽约市长反对拆除。
+[Speaker 1]: 公园珍雅哥认为，
+[Speaker 1]: 一座都市要成功繁荣，
+[Speaker 1]: 必须要创造出公共空间来容纳不同社会背景的人。
+[Speaker 1]: 公园可以让有差异性的人群互动，
+[Speaker 1]: 为城市注入更多多样性跟惊喜感。
+[Speaker 1]: 珍雅哥抗争了十年，
+[Speaker 1]: 终于让纽约华盛顿广场公园保留了下来，
+[Speaker 1]: 让新世代的纽约市民可以有开放交流的公共空间。
+[Speaker 1]: 同样的道理，
+[Speaker 1]: 也适用于今天的数位网络。
+[Speaker 1]: 我们这个世代的人对网络空间的想象，
+[Speaker 1]: 是放任资本企业为琐欲无有的监控，
+[Speaker 1]: 还是坚持网络空间应该要保持中立，
+[Speaker 1]: 自由交流，
+[Speaker 1]: 就会决定下个世代的人会活在怎样的网络空间里。
+[Speaker 1]: 除了企业监控以外啊，
+[Speaker 1]: 这几年备受讨论的还有国家监控。
+[Speaker 1]: 中国政府在这几年开发了公安大数据系统，
+[Speaker 1]: 警务云可以用来监控异议分子政府追查人士。
+[Speaker 1]: 还有社会信用评分系统，
+[Speaker 1]: 帮人民计算分数，
+[Speaker 1]: 试图打造和谐社会。
+[Speaker 1]: 同时美国政府其实也在做一样的事情。
+[Speaker 1]: 政府与数据商合作开发预测警务科技开发预罪嫌疑人的身份，
+[Speaker 1]: 像是戏骨最赚钱的一间数据公司，
+[Speaker 1]: plenty knowledge 就被称作美国执法机构的甜心宠儿。
+[Speaker 1]: 所以美国跟中国在表面上看似是不同的政治体制，
+[Speaker 1]: 但在监控人民这点上却非常相似。
+[Speaker 1]: 有些人会说政府监控可以维持社会秩序、
+[Speaker 1]: 国家安全啊，
+[Speaker 1]: 但我们可以进一步问，
+[Speaker 1]: 国家监控真的有让生活变得更安全吗？
+[Speaker 1]: 例如，
+[Speaker 1]: 在二零一七年发生的事件，
+[Speaker 1]: 全球 windows 用户受害的想哭。
+[Speaker 1]: 如虫攻击就是骇客利用美国国安局的漏洞应用城市，
+[Speaker 1]: 将微软用户的电脑封锁，
+[Speaker 1]: 借此威胁，
+[Speaker 1]: 要求赎金。
+[Speaker 1]: 事实上，
+[Speaker 1]: 美国公安局早在五年前就发现了这个城市漏洞，
+[Speaker 1]: 但却没有通报为软修正。
+[Speaker 1]: 这就是为什么逃出美国的斯 edwsnowden 会说，
+[Speaker 1]: 用隐私交换安全其实是一个错误对立。
+[Speaker 1]: 因为资讯安全的前提就是资讯要有足够的隐私。
+[Speaker 1]: 像是在现实中，
+[Speaker 1]: 我们会要求警方要有法院的搜索票才能进到我们的家里搜索。
+[Speaker 1]: 这是在数位空间里，
+[Speaker 1]: 我们却允许国家随意取用我们的资料，
+[Speaker 1]: 不需要有搜索票，
+[Speaker 1]: 这不是很奇怪吗？
+[Speaker 1]: 所以我们就必须反思，
+[Speaker 1]: 为什么在现实世界里，
+[Speaker 1]: 我们注重隐私权不受国家侵犯。
+[Speaker 1]: 但在网络世界里，
+[Speaker 1]: 我们却允许国家可以侵犯隐私权。
+[Speaker 1]: 在谈完数位监控的问题后，
+[Speaker 1]: 作者进一步指出，
+[Speaker 1]: 隐私权的概念呢其实已经不足以理解我们当今的数位生活，
+[Speaker 1]: 因为我们不只是被监控被观看，
+[Speaker 1]: 而是暗中被控制。
+[Speaker 1]: 我们在网络上的行为，
+[Speaker 1]: 这们被迫观看企业想要我们看到的广告，
+[Speaker 1]: 还说这是数据分析出来最适合我们的商品。
+[Speaker 1]: 这就像在二十世纪时，
+[Speaker 1]: 阿尔及利亚还是法国殖民地的时候，
+[Speaker 1]: 阿尔及利亚的黑人只说透过白人压迫者创造出来的黑人广告来认识自己。
+[Speaker 1]: 但是透过压迫你的人来认识你自己，
+[Speaker 1]: 本身就是非常异化的经验。
+[Speaker 1]: 当时的黑人在广告里都被白人描绘成娱乐的笑柄。
+[Speaker 1]: 同样的，
+[Speaker 1]: 我们当今的数位生活，
+[Speaker 1]: 也只能透过企业生产出来的广告，
+[Speaker 1]: 认识自己人类生活的多样性就被缩减成。
+[Speaker 1]: 一种就是购买商品的消费者，
+[Speaker 1]: 但是这不代表我们就要否定数位科技，
+[Speaker 1]: 因为被统治的人也可以反过来利用统治者创造的工具。
+[Speaker 1]: 例如，
+[Speaker 1]: 在法国殖民阿尔及利亚时，
+[Speaker 1]: 白人殖民者隐进了广播技术来管理当地黑人。
+[Speaker 1]: 但是在反殖民的独立战争爆发后，
+[Speaker 1]: 当时的哲学家法农在参战时就发现，
+[Speaker 1]: 当黑人占领广播站后，
+[Speaker 1]: 广播反而变成了比报纸更好的传播空间，
+[Speaker 1]: 可以传讯息给不识字的民众。
+[Speaker 1]: 所以作者认为，
+[Speaker 1]: 二十一世纪的一大空战就是把数位监控的网络空间转变为去中心化的自由空间。
+[Speaker 1]: 因为网络一开始出现的时候，
+[Speaker 1]: 本来就是去中心化的。
+[Speaker 1]: 直到二十世纪期末，
+[Speaker 1]: 资料探看了，
+[Speaker 1]: 产业出现后才被监控器入侵。
+[Speaker 1]: 所以只有隐隐私权不够，
+[Speaker 1]: 我们还必须取得数位自主权，
+[Speaker 1]: 也就是让数位空间可以摆脱广告。
+[Speaker 1]: 数据中的暗中操控摆脱增控资本主义，
+[Speaker 1]: 听起来好像非常遥远，
+[Speaker 1]: 但实际上现在已经有越来越多的中心心平台，
+[Speaker 1]: 像是社交媒体平台，
+[Speaker 1]: 但 espira 网络平台 solii 四服器系统 freedom box 或是开放截图。
+[Speaker 1]: open street map 开放截图可以让用户共同协力。
+[Speaker 1]: 编辑地图不像私人企业，
+[Speaker 1]: google map 可以决定地图上要显示什么。
+[Speaker 1]: 所以对那些要进到灾区救难的组织，
+[Speaker 1]: 其实更有帮助。
+[Speaker 1]: 另一方面，
+[Speaker 1]: 美国耶鲁大学法学家 jack bowon 也指出，
+[Speaker 1]: 我们应该要把掌握我们各自的科技公司，
+[Speaker 1]: 当成像掌握我们各自的律师医师一样，
+[Speaker 1]: 律师拥有客户的机密资料，
+[Speaker 1]: 医师拥有病人的病历档案，
+[Speaker 1]: 法律不会允许律师或医师把这些资讯拿去赚钱。
+[Speaker 1]: 就算病人同意，
+[Speaker 1]: 医生贩售医疗资讯依然是违法，
+[Speaker 1]: 这些法规也应该要适用在科技企业。
+[Speaker 1]: 否则我们就无法解释，
+[Speaker 1]: 为什么我们不接受律师医师拿我们的资料去赚钱，
+[Speaker 1]: 却可以接受科技企业拿我们的数据去赚钱呢？
+[Speaker 1]: 二零一五年时，
+[Speaker 1]: google 的照片应用程序出包，
+[Speaker 1]: 把一位黑人的脸自动辨识成黑猩猩，
+[Speaker 1]: 让 google 出马立刻修正人脸辨识的演算法。
+[Speaker 1]: 如果你在 google 上输入黑人的姓名、
+[Speaker 1]: 网页，
+[Speaker 1]: 也会有更高几率跳出跟犯罪有关的广告。
+[Speaker 1]: 这让人开始怀疑演算法是中立的吗？
+[Speaker 1]: 还是演算法会复制现实世界里的偏见跟不平等。
+[Speaker 1]: 二零一六年的一份研究调查指出，
+[Speaker 1]: 是一股十大科技企业，
+[Speaker 1]: 没有任何一家公司雇佣黑黑人女性，
+[Speaker 1]: 有三家公司完全没有黑人六家公司，
+[Speaker 1]: 完全没有女主管，
+[Speaker 1]: 而且主管阶层清一色都是白人男性。
+[Speaker 1]: 所以 google 设计出来的演算法跟产品，
+[Speaker 1]: 其实反映的是美国白人男性的价值观。
+[Speaker 1]: 例如，
+[Speaker 1]: 人工智慧可能产生意识统治人类的这种科技焦虑，
+[Speaker 1]: 反映的其实就是顶层白人男性的焦虑。
+[Speaker 1]: 因为只有他们每天在面对演算法、
+[Speaker 1]: 监控数据、
+[Speaker 1]: 高科技产品，
+[Speaker 1]: 一般大众担忧的都是下个月的房租、
+[Speaker 1]: 生活费，
+[Speaker 1]: 才没有时间去担心机器人会不会产生意识。
+[Speaker 1]: 如果设计演算法科技产品的人都是有钱的白人男性，
+[Speaker 1]: 他们设计出来的东西当然就不可能有多元性。
+[Speaker 1]: 相反的，
+[Speaker 1]: 如果城市设计师是黑人或女性，
+[Speaker 1]: 我们在用 google 的时候，
+[Speaker 1]: 可能会得到不同的授权结果。
+[Speaker 1]: 所以，
+[Speaker 1]: 在二零一八年，
+[Speaker 1]: 就有上万名的 google 员工发起全球罢工抗议，
+[Speaker 1]: google 公司的性别不平等，
+[Speaker 1]: 与职场性骚扰问题。
+[Speaker 1]: 许多工程师开始反思，
+[Speaker 1]: 到底演算法是在为谁服务。
+[Speaker 1]: 因为有时候白人男性设计的演算法竟然是以掠夺底层人民为目标，
+[Speaker 1]: 像是美国大学的招生单位，
+[Speaker 1]: 会用演算法找出低收入户弱势阶层来投放招生广告。
+[Speaker 1]: 因为这些底层民众最渴望翻转阶级向上流动，
+[Speaker 1]: 所以看到招生广告最有可能上钩，
+[Speaker 1]: 结果导致许多贫穷人士靠学带去读大学。
+[Speaker 1]: 根据统计，
+[Speaker 1]: 有超过一半的学生在四个月后退学，
+[Speaker 1]: 不仅没拿到学位，
+[Speaker 1]: 还要背负一屁股债。
+[Speaker 1]: 简单的说就是是有钱人设计演算法来诱拐穷人去申请负担不起的学贷。
+[Speaker 1]: 近年来也出现越来越多工程师反对不平等演算法的事件。
+[Speaker 1]: 例如，
+[Speaker 1]: 二零一八年，
+[Speaker 1]: 美国移民局想把工程外包给微软公司，
+[Speaker 1]: 但是当时美国不允许美弱边境的儿童难民入境美国，
+[Speaker 1]: 但是就有上百名微软工程师抗议写了一封公开信给微软，
+[Speaker 1]: 要求微软公司取消与美国移民局的合约。
+[Speaker 1]: 同一年，
+[Speaker 1]: google 公司的四千名员工也集体联署拒绝美美国军方的委托案，
+[Speaker 1]: 要求科技企业不再为军事单位服务。
+[Speaker 1]: 美国电脑机械协会甚至在二零一八年发表伦理原则，
+[Speaker 1]: 要求工程师设计师辨别老板要他做的工作是否可能造成潜在的伤害或滥用，
+[Speaker 1]: 希望用伦理价值来改造资讯科技的产业文化。
+[Speaker 1]: 所以作者就指出，
+[Speaker 1]: 演算法在测试阶段找了受试者，
+[Speaker 1]: 应该要有足够的代表性，
+[Speaker 1]: 应以反映不同的性别、
+[Speaker 1]: 阶级、
+[Speaker 1]: 种族、
+[Speaker 1]: 科技企业也必须提供足够管道，
+[Speaker 1]: 让用户可以回报负面经验。
+[Speaker 1]: 这就像我们不会让没经过碰撞测试的新车直接上路。
+[Speaker 1]: 同样的，
+[Speaker 1]: 我们也不应该让没有经过多元性测试的演算法就直接上网。
+[Speaker 1]: 一九五三年，
+[Speaker 1]: IBN 打造了世界上第一台可以大量生产的电脑。
+[Speaker 1]: 在电脑刚开始贩售时，
+[Speaker 1]: 软体是免费的，
+[Speaker 1]: 买硬体就会附赠软体，
+[Speaker 1]: 而且用户也可以在使用后修改软体提供回馈意见。
+[Speaker 1]: 当时对著名的案例就是早期 MIT 的电脑实验室。
+[Speaker 1]: MIT 的学生流行一种骇客文化，
+[Speaker 1]: 喜欢透过写程式来解决问题，
+[Speaker 1]: 而且不要求经济回报。
+[Speaker 1]: 历史上最早的电脑游戏。
+[Speaker 1]: 太空战争就是由当时是 NIT 合作写出来的，
+[Speaker 1]: 所以在电脑产业刚出现时，
+[Speaker 1]: 是硬体制造商跟用户社群一同开发软体。
+[Speaker 1]: 但随着个人电脑的销售量越来越多，
+[Speaker 1]: 硬体变得越来越便宜，
+[Speaker 1]: 越来越好。
+[Speaker 1]: 取得时，
+[Speaker 1]: IBN 就在一九六九年开始把硬体跟软体分开卖，
+[Speaker 1]: 开始出现独立贩售的专有软体原本可以给用户取用的开放原始码被改成了不让用户知道的商业机密。
+[Speaker 1]: 专有软体的出现完全改变了整个城市设计圈。
+[Speaker 1]: 城市设设计不再是以用户利益为主，
+[Speaker 1]: 而变成了为企业的利益服务。
+[Speaker 1]: 从一九七零年代开始，
+[Speaker 1]: 开放原始码的软体就变得越来越少。
+[Speaker 1]: 一九七六年，
+[Speaker 1]: 专有软体的大力支持者比尔盖茨写了一封公开信，
+[Speaker 1]: 给工程师社群，
+[Speaker 1]: 说硬体要付费，
+[Speaker 1]: 但是软体却要共享，
+[Speaker 1]: 那谁还会在乎软体工程师有没有拿到报酬，
+[Speaker 1]: 谁会愿意花三年写成市抓错误，
+[Speaker 1]: 结果却要免费分享，
+[Speaker 1]: 这种行为根本就是偷窃。
+[Speaker 1]: 而这一年也是美国开始实施新版著作权法的时候，
+[Speaker 1]: 最后在一九七九年主流作业系统 unix 开下最后一枪改变授权协定内容，
+[Speaker 1]: 禁止用户读取更改原始码软体著作财产权的想法。
+[Speaker 1]: 在业界变成主流，
+[Speaker 1]: 但是很快的工程师社群里就出现了争议。
+[Speaker 1]: 美国工程师 richarst torman 跟朋友一起设计城市，
+[Speaker 1]: 结果朋友竟然把共同开发的软体卖给私人企业，
+[Speaker 1]: 导致他写的城市受到著作权法限制，
+[Speaker 1]: 他不能再改写自己，
+[Speaker 1]: 创造了城市我自己创造出来的产物，
+[Speaker 1]: 我却不能使用，
+[Speaker 1]: 而且还反过来限制我。
+[Speaker 1]: 这种经验，
+[Speaker 1]: 就是马克思所说的异化劳动。
+[Speaker 1]: 原本网络世界的骇客文化推崇的是集体合作，
+[Speaker 1]: 写城市来促进科技进步。
+[Speaker 1]: 但是资本主义为了企业利润，
+[Speaker 1]: 既然用法律禁止工程师取得原始码，
+[Speaker 1]: 禁止他们把城市设计的更好 richeds storman 一怒之下就发起了自由软体运动。
+[Speaker 1]: 自由的意思是要让软体变得更好，
+[Speaker 1]: 让每个工程师都有改写软体的自由。
+[Speaker 1]: 因为集体研发可以为用户制造更有效率更好的软体。
+[Speaker 1]: 而不是让软体被私人企业所拥有。
+[Speaker 1]: 所以 storman 就自己创造了一个新的系统。
+[Speaker 1]: GNU 找律师设置一套自由软体的法律，
+[Speaker 1]: 叫做通用公众授权条款，
+[Speaker 1]: 所有使用者都可以自由分享更改城市的版本。
+[Speaker 1]: 但是如果你要使用 GNU 写出来的城市码，
+[Speaker 1]: 你就必须遵守这个条款，
+[Speaker 1]: 把你写出来的城市原始码开放给公众。
+[Speaker 1]: 所以原始码就像是一种数位共有财资本企业的著作权，
+[Speaker 1]: copy right 会写保留一切权利。
+[Speaker 1]: 但是自由软体的著作权是 kobe，
+[Speaker 1]: left 要扭转一切权利。
+[Speaker 1]: 以往的经济学都认为人性自立，
+[Speaker 1]: 像是国高中公民课，
+[Speaker 1]: 常常会提到共有才的悲歌，
+[Speaker 1]: 认为如果草地是公共的那大家就会带牛来吃草，
+[Speaker 1]: 只顾及自己的利益，
+[Speaker 1]: 造成过度放牧，
+[Speaker 1]: 最后就没有草地了。
+[Speaker 1]: 最好的解决方法就是把土地私有化，
+[Speaker 1]: 每个人就会为了自己的利益而照顾好土地。
+[Speaker 1]: 所以，
+[Speaker 1]: 私有财产全可以提高经济效率，
+[Speaker 1]: 这就是比尔盖茨支持的观点。
+[Speaker 1]: 但是，
+[Speaker 1]: 诺贝尔经济学奖得主 linner austran 就发现，
+[Speaker 1]: 其实人类社社会会自己想出创新的方式来集体管理，
+[Speaker 1]: 共享资源。
+[Speaker 1]: 日本企业认为，
+[Speaker 1]: 如果开放原始码，
+[Speaker 1]: 人人可以取得，
+[Speaker 1]: 那就没有人会想付出啦。
+[Speaker 1]: 大家都只会坐，
+[Speaker 1]: 想其成就会出现共有才悲悲歌。
+[Speaker 1]: 但事实上，
+[Speaker 1]: 自由软体运动发展至今的结果却完全相反，
+[Speaker 1]: 因为每个使用者遇到的问题都不一样。
+[Speaker 1]: 所为当原始是是开放时候，
+[Speaker 1]: 每个人都可以回报问题，
+[Speaker 1]: 修改不足的地方，
+[Speaker 1]: 反而会让城市变得更完美。
+[Speaker 1]: 许多业界人士也都承认，
+[Speaker 1]: linux 系统性能比 windows 更好，
+[Speaker 1]: 工程师社群，
+[Speaker 1]: 甚至发现了一个法则。
+[Speaker 1]: 有越多人看的原始码，
+[Speaker 1]: 它的问题就会越快被找出来，
+[Speaker 1]: 越快被解决，
+[Speaker 1]: 这叫做零奈斯定律。
+[Speaker 1]: 换句话说，
+[Speaker 1]: 最好的 debug 方式就是保持透明开放。
+[Speaker 1]: 相比之下，
+[Speaker 1]: 封闭原始码的专有软体反而是又过又没效率，
+[Speaker 1]: 常常要聘请专家来抓 bug，
+[Speaker 1]: 检查城市漏洞会不会被害客入侵。
+[Speaker 1]: 更危险的是，
+[Speaker 1]: 封闭原始码可以让企业躲避法律责任，
+[Speaker 1]: 做出伤害社会的事情还不被发现。
+[Speaker 1]: 例如，
+[Speaker 1]: 福斯汽车就在二零一五年被抓到在测试汽车气体排放时使用作弊软体，
+[Speaker 1]: 所以可以躲过环境法规。
+[Speaker 1]: 这些作弊软体都是受到著作权保护的商业机密，
+[Speaker 1]: 所以没有人知道城市码内容到底是什么。
+[Speaker 1]: 原本资本主义宣称自己是最有效率的经济体制，
+[Speaker 1]: 但是软体开发的历史却让我们看见资本企业为了利润跟竞争，
+[Speaker 1]: 宁可使用更没效率，
+[Speaker 1]: 甚至可能伤害社会的封闭原始码，
+[Speaker 1]: 阻碍了城市设计师可以用更有创意合作的方式解决软体问题，
+[Speaker 1]: 也阻碍了资讯时代的繁荣。
+[Speaker 0]: 我们在这些影片里，
+[Speaker 1]: 我们介绍了五个数位时代的关键问题，
+[Speaker 1]: 科技企业的网络垄断、
+[Speaker 1]: 国家监控监控资本主义不平等的演算法软体著作权争议。
+[Speaker 1]: 作者也对这些问题提出了各种可能的输路。
+[Speaker 1]: 数位公民权、
+[Speaker 1]: 数位自主权，
+[Speaker 1]: 还有数位共有财当今的科技社群，
+[Speaker 1]: 也有许多律师、
+[Speaker 1]: 工程师骇客正在实践这些理念非果。
+[Speaker 1]: 你想知道更多关于数位科技的热门议题，
+[Speaker 1]: 非常推荐你阅读这本数位时代的人权思辨，
+[Speaker 1]: 一起思考如何把为少数人服务的数位科技转变成促进社会繁荣的力量。
+[Speaker 1]: 留言加分享这支影片的脸书贴文，
+[Speaker 1]: 就有机会抽数位时代的人权思辨。
+[Speaker 1]: 一本也欢迎你加入 youtube 频道会员，
+[Speaker 1]: 就可以定期收看会员专属影片哦。
+[Speaker 1]: 本期影片由台湾人权促进会与国际特色组织台湾分会赞助播出。
