@@ -1,122 +1,69 @@
 ---
-area: "geopolitics"
-category: geopolitics
-companies_orgs: []
+author: 徒步的騎手•劉宗坤
 date: '2025-10-18'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-media_books:
-- 'The Perfect Dictatorship: China in the 21st Century'
-- Anthem
-products_models: []
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=eXv8_lCFj94
 speaker: 徒步的騎手•劉宗坤
+tags: []
+title: ''
+summary: ''
+insight: ''
+draft: true
+series: ''
+category: ''
+area: ''
+project: []
+people: []
+companies_orgs: []
+products_models: []
+media_books: []
 status: evergreen
-summary: 本文深入探讨了中国“防火长城”背后的“完美独裁”体制。文章引用了学者斯坦·林根的“管控专制”概念，剖析了该体制如何通过信息控制实现自我维系。文章区分了“身在奴役”与“心在奴役”两种状态，强调“翻墙”不仅是技术突破，更是追求思想自由、摆脱精神奴役的自救行为。最后，文章借用莱昂纳德·科恩的名言“万物皆有裂痕，光才能照进来”，指出即使在严密的控制下，裂痕依然存在，为希望和改变提供了可能。
-tags:
-- canada
-- censorship
-- digital
-- geopolitical
-- great-firewall
-title: “完美独裁”的裂痕：论“墙国”公民的翻墙自救与精神觉醒
 ---
-### 围墙的建立：隔绝与控制
-大家好。最近，很多人反映党的网络“翻墙”工具多次失效，许多梯子都找不到了。翻墙变得时断时续，因为技术总是在进行道高一尺、魔高一丈的博弈。一旦翻墙软件被封堵，你就无法访问外部世界。建墙是一种悠久的传统和统治术。从中国的秦始皇，到明朝，都曾修建物理的城墙。而当互联网世界来临时，中国建立了一道被称为**防火长城**（Great Firewall: 指中国政府对其互联网边界审查系统（包括相关行政审查系统）的统称）的数字高墙。这道网络上的“墙”将中国与世界隔绝开来，使中国的互联网变成了一个巨大的局域网。中国人如果想了解真实的世界，就必须“翻墙”。
+大家好，据说呢，中国有一亿多人翻墙出来看世界。最近呢，党国展开清网活动，很多翻墙软件失灵，墙暂时翻不成了。说翻不成墙是暂时的，因为技术问题呢，永远都是道高一尺，魔高一丈。翻墙软件更新以后呢，就又可以翻了。建墙是中国的悠久传统，也是中国人最擅长的绝活。古代中国人建长城，从秦始皇一直建到明朝。互联网时代呢，中国又在网上建墙，被外界称为“the great firewall”网上的防火长城。这道网上防火长城呢，把中国跟世界隔开，把中国互联网变成了一个大局域网。中国人要想看世界，要想使用真正的互联网，不得不翻墙。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Everyone. Recently, many people have found that the party's online circumvention tools have failed many times, and many VPNs can't be found. Circumventing the firewall has become intermittent because the technology is always in a cat-and-mouse game. Once the circumvention software is blocked, you can't get out. Building walls is an ancient tradition and a technique of governance. From China's Qin Shihuang to the Ming Dynasty, physical walls were built. When the internet age arrived, China built a digital wall called the Great Firewall. This online "wall" isolates China from the world, turning China's internet into a giant intranet. If Chinese people want to see the real world, they must "climb the wall."</p>
-</details>
+在上期节目中呢，我们介绍了周有光先生，他说文明不是静止不动的，而是像水一样流动。水都是从高处往低处流，文明也有高低之分，会像水一样从文明高地流向文明洼地。在互联网时代呢，中国为什么动用巨量的人力物力建网上长城呢？为什么要把中国跟外界隔开，把中国人的世界分成墙内墙外呢？一个简单的答案，中国是个文明洼地，文明洼地才需要建墙，把自己围起来，阻挡先进文明流入，延续国民的愚昧。只有国民保持愚昧，才能继续吸那种五千年历史、民族复兴之类的精神鸦片。党国才能继续放开手脚，不拿他们当人，继续极限压榨他们。
 
-上周我们介绍了周有光先生，他说过信息是阻挡不住的，就像水一样，总会流动的。水从高处往低处流，信息也像水一样，会从信息密集的地方流向信息稀疏的地方。在互联网时代，为什么要耗费巨大的人力物力去建一堵墙呢？为什么要将中国与世界隔绝开来？答案很简单：中国是一个专制国家。为了维持其统治，它必须通过愚民政策来延续其合法性。只有让人民持续看到被筛选过的单一信息，他们才不会产生独立的思考，从而继续忍受并服从统治。
+中国的统治阶层很清楚这一点，他们建墙把中国围起来，把中国人当家畜一样圈养，不把他们当成有头脑的、对是非善恶有分辨力的成年人，而是把他们当成没头脑的、对是非善恶没有分辨力、没有判断力的巨婴。党国把中国建成了强国，强不是强大的强，是围墙的墙。党国把中国建成了强国，把国民变成了坐井观天的强民。强国强民，这就是当今中国的现实。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Last week, we introduced Mr. Zhou Youguang, who said that information cannot be stopped, just like water, it will always flow. Water flows from high to low places, and information, like water, flows from information-rich areas to information-poor ones. In the internet age, why spend enormous human and material resources to build a wall? Why isolate China from the world? The simple answer is: China is an autocratic state. To maintain its rule, it must rely on a policy of keeping the people ignorant to sustain its legitimacy. Only by keeping the people exposed to a single, filtered stream of information can they be prevented from thinking independently, thus continuing to endure and obey.</p>
-</details>
+那些翻墙出来的中国人，之所以可赞，之所以可敬，就在于他们身在强国，但是不甘心做强民，而且知行合一，主动翻墙出来看更广阔的世界。有句话呢，据说是中国作家巴金说的：“奴在身者，其人可怜；奴在心者，其人可鄙。鄙是鄙视的鄙。”一个人无法决定自己生在什么地方，生在什么国家。作为中国人，一出生就在墙内，自己决定不了，这是一种天生的无辜。这是巴金说的“奴在身者”。但是一个中国人如果长大成人之后，习惯了墙内被圈养的生活，觉着那种生活是天经地义，而且主动去当党国的肉喇叭，做帮凶，做帮闲，像五毛四干五之类的，这种人就是巴金说的“奴在心者”。这种“奴在心者”不可怜，这种人只配被鄙视。中国的问题不是有亿万“奴在身者”的问题，而是有亿万“奴在心者”的问题，有亿万跟强国相匹配的强民，正是这亿万强民让中国有别于其他专制独裁国家。
 
-### “身奴”与“心奴”：墙内与墙民
-世界上的政权已经很清楚，它们是通过人民的授权、由人民选举产生的。它们在多大程度上是善政，并非由其自我标榜决定，而是由人民评判。而中国建立的这堵墙，是一道囚禁之墙，是愚民之墙。它把一个国家变成了“墙国”，把国民变成了“墙民”。“墙国”是当今中国的现实。那些翻墙出来的人，是为了获得信息，是为了呼吸自由的空气，是为了了解真相，是为了不被愚弄。
+## 强国强民与“完美的独裁”
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Governments around the world have made it clear that they derive their authority from the consent of the governed, elected by the people. The extent to which they are good governments is not determined by self-proclamation but by the judgment of the people. The wall China has built is a wall of imprisonment, a wall to keep people ignorant. It turns a country into a "walled country" and its citizens into "wall citizens." The "walled country" is the reality of China today. Those who climb the wall do so to get information, to breathe the air of freedom, to learn the truth, and to avoid being fooled.</p>
-</details>
+强国强民可以说是构成了一种接近完美的独裁。牛津大学有位老先生，名叫Sten Rengen，他是挪威人，但是在英国的牛津大学教书。他有本书写中国，书名就叫《The Perfect Dictatorship: China in the 21st Century》。完美的独裁，二十一世纪的中国。很多外国专家囫囵吞枣，把世界上的独裁专制国家呢，都放到一个框里，通通叫autocracy，独裁专制。Rengen觉得呢，把中国叫autocracy太温和，太轻描淡写了，就像把三聚氰胺牛奶叫不健康食品一样。三聚氰胺牛奶肯定不健康，问题是他不只是不健康的问题，它是有毒。为了更准确描述中国这种非同寻常的独裁专制呢，Rengen专门发明了一个词：controlocracy，管控专制。这是一种对国家、对国民全面管控的独裁专制。他把国家的管控能力发挥到了极致，把管控深入到了社会的每一个细胞，而且呢，更重要的是，他把国民变成自我管控和相互管控的政治工具。在这个意义上呢，中国可以说是有史以来最完美的独裁。
 
-这其中存在一种可悲与可鄙的区别。一个人，如果身处某个地方，生在一个国家，这是无法选择的。作为一个中国人，出生在这片土地上，这是与生俱来的身份，这个人本身是无辜的。但如果一个人，长期习惯了被圈养的生活，并认为这种生活天经地义，甚至主动去维护这堵墙，去充当“五毛”，那么这个人就是可鄙的。这就是“奴在身者，其人可怜；奴在心者，其人可鄙”。我们不应该做一个甘于被圈养的墙民，而是应该做一个拥有自由思想的公民。
+Rengen这位老先生呢，说话比较幽默，他也喜欢反讽。他说：“如果你是个独裁者，就应该去中国学习，因为没有国家比中国独裁的更好。”跟其他独裁专制相比呢，中国式的管控专制有个特色，就是国民往往不需要国家下令逼着他干什么，而是国民主动自我管控、自我审查，不去做不该做的事儿。用巴金的话说呢，就是国家把国民已经驯化成了奴在心者，他们内心深处就把自己当成奴，不但身在强国，而且主动做强民，自发做强民。这种强国强民现象，就给外界造成一种错觉，以为中国没有那么独裁。但是在现实中呢，这种独裁的严酷和残暴，并不亚于军事独裁，甚至远远超过威权独裁。它之所以表面看起来不那么独裁，是因为它成功的把大部分国民驯化成了自我管控和相互管控的工具人。少数反对声音不但要面对政府的粗暴打压，面对残暴的专政工具，而且还要面对亿万强民的围攻、谩骂、举报、威胁、奚落、嘲讽。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">There is a distinction between being pitiable and being contemptible. A person's birthplace, the country they are born into, is not a matter of choice. Being born Chinese on this land is an innate identity, and the person is innocent in this regard. However, if a person gets used to a life of being penned in, considers it natural and right, and even actively defends the wall and acts as a "wumao" (a government-paid internet commentator), then that person is contemptible. This is the meaning behind "those enslaved in body are pitiable; those enslaved in mind are contemptible." We should not be content as "wall citizens" but strive to be citizens with free minds.</p>
-</details>
+不过呢，中国毕竟不再是天下的中心，中央帝国毕竟不再是独一无二。世界上还有美国，还有欧洲，中国的旁边还有日本，还有韩国，还有台湾。这几个邻国统治方式都已经现代文明化了，有了民主宪政，国民也享有公民权利和个人自由。中国这种全面管控的独裁模式呢，只有在一个锁定大量愚昧国民的封闭系统中，才能长期维持下去。而要锁定亿万愚昧国民，让他们长期保持愚昧状态，就必须建墙，把他们圈养起来。外界估计呢，党国各级政府雇佣了数百万人监视互联网，监控国民的言论。在建墙和监控方面，到底花了多少钱，没有人知道确切数字。但是从无处不在的封网、封口、清网，还有乌乌泱泱的官办五毛来看呢，在这方面的开支是个天文数字。
 
-### “完美独裁”与“管控专制”
-“墙国”可以说是一个很好的意象。牛津大学一位名叫斯坦·林根（Stein Ringen）的挪威裔教授，写了一本书，名为《完美的独裁：21世纪的中国》。许多西方学者在研究中国时，认为传统的“专制”（autocracy）一词已经不足以形容其统治模式的精细和深入。
+在一个高墙围起来的封闭环境当中，开动宣传机器，给国民灌输精神鸦片，让本来就愚昧的更愚昧，让本来半愚昧的变成彻底愚昧，就会效果显著。自带枷锁的亿万强民，就是这么被批量生产出来的。靠墙内的封闭系统，党国才能垄断信息流通，通过筛选、过滤、扭曲信息，给国民洗脑，阉割国民的观察能力、思考能力、判断能力，让国民主动把国家权力的大我变成他们的小我，制造出无数成年巨婴。一个常年生活在墙内局域网中的人，认知会发生退化，精神世界进入巨婴状态。他们习惯了被投喂简单的语料、简单的结论、盲从简单的忽悠，满足于非黑即白的二极管思维。久而久之呢，他们只能看懂新闻联播的标题，还有自媒体直播带货。虽然他们生理上已经成年，但在心智上却停留在了婴儿期。他们离不开家长，随时成为响应党国这个大家长煽动和操控的工具人。强民从墙内看世界，不管怎么看，横看竖看，看到的都是墙。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">"Walled country" is a very fitting metaphor. A professor at Oxford University named Stein Ringen, who is of Norwegian descent, wrote a book titled "The Perfect Dictatorship: China in the 21st Century." Many Western scholars studying China believe that the traditional term "autocracy" is no longer sufficient to describe the sophistication and depth of its ruling model.</p>
-</details>
+## 从世界看中国：建墙说明了什么
 
-为了更准确地描述，林根创造了一个新词：**管控专制**（Controlocracy: 由 control 和 -cracy 结合而成，指一种政府对社会和个人生活进行无孔不入的精细化控制的统治形态）。在这种体制下，政府对人民的控制无处不在。这种统治之所以被称为“完美”，是因为它在某种意义上是独特的。它之所以独特，并非因为政府单方面施加控制，而是因为它成功地让一部分民众参与到这种控制之中，实现了自我审查和互相监督。少数人的声音尚未发出就可能被压制，而许多甘愿做“墙民”的人，则会主动维护这堵墙。
+如果我们用周有光先生的方法，从世界看中国，这种强国强民状态就会看得比较清晰。一个自信的文明不会建墙把自己围起来，阻挡其他文明流入，因为他有能力吸收、融合，甚至影响其他文明。他不会惧怕外部信息传进来，因为他有足够强大的免疫力，有足够强大的自我更新能力。他的文化、他的价值观、他的制度本身就是开放的，对封闭压抑的文明洼地本身就有着天然的吸引力。中国花费巨额成本建墙，付出巨大代价阻挡现代文明流入，这本身就传递出一个明确的信号：他承认自己是个文明洼地。中国自己建的墙，恰恰证明了墙内外文明的水位存在着落差。墙建的越高，说明落差越大。它也证明了中国统治阶层知道，墙内这种文明洼地，它的价值观、它的统治方式对现代文明世界没有什么吸引力。但现在文明世界对身处强国而不愿做强民的中国人有着巨大的吸引力，需要把这种吸引力用墙挡在外面。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">To describe it more accurately, Ringen coined a new term: "Controlocracy." Under this system, the government's control over the people is omnipresent. This form of rule is called "perfect" because it is unique in a sense. Its uniqueness lies not just in the government imposing control unilaterally, but in its success at getting a portion of the populace to participate in this control, achieving self-censorship and mutual surveillance. The voices of the few can be suppressed before they are even heard, and many who are willing to be "wall citizens" will actively defend this wall.</p>
-</details>
+这种身处强国而不甘做强民的决心，让很多人开始翻墙。可以说呢，翻墙是一场个人精神世界的越狱。每一次成功翻墙，都是从信息封锁中突围。翻墙的人拒绝被圈养，拒绝被投喂，他们主动去探索墙外的世界，这是重新塑造认知坐标的开始。从墙内看世界，是以那个被完美独裁扭曲的中国为中心的，而翻墙出来的人有机会获得更广阔的视野，用俯瞰的视角去看那片叫中国的文明洼地，这样才能看清那个时空的问题，才能理性判断那里的未来。翻墙也是拒绝做巨婴的第一步。一个人眼界开阔了，看到了真实的世界，他才能不但生理上成年，而且在精神世界也变成一个真正的成年人。翻墙脱离墙内的大局域网，进入真正的世界互联网，这意味着一个人相信自己有能力，也有权利获得未经审查的信息，有能力也有权利利用自己的头脑去思考，去做出判断，而不是在圈养状态中接受被大家长投喂的污染信息。这是一种精神世界的成年，也是一种公民意识的觉醒。
 
-### 翻墙的意义：从被动接受到主动探索
-然而，中国并非孤立的存在。世界上还有欧洲、韩国等许多国家和地区。那里的人民拥有自由，可以接触到未经审查的世界。中国的这种全面控制模式，试图将亿万人民长期置于一个信息茧房之中，让他们保持思想上的统一和纯洁。这种做法在短期内或许有效，但从长远来看，在一个开放和互联的世界里，试图完全隔绝信息流动是徒劳的。一个封闭的系统，其权力无法长期维持，最终会因内部的僵化和外部的冲击而崩溃。
+上面呢，我们讲了这样一个道理：建墙本质上是一种统治术，它体现了中国的统治阶层对自己国家文明现状的悲观和不自信。它包含了一个侮辱性的假设，就是把中国人当成是愚昧的，是些无法分辨是非善恶的巨婴。所以呢，要建墙，制造信息隔离，维持墙内文明洼地的稳定，这样才能确保少数人垄断权力。但是呢，墙建的越高，墙内墙外的信息水位就落差越大。对于身处墙内但不愿做强民的中国人来讲呢，翻墙的动力也就越大。每一个成功翻墙出来，呼吸到自由的空气，接受到自由信息的头脑，都是在瓦解这堵墙。这需要个人能力，也需要个人意愿，能力和意愿缺一不可。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">However, China is not an isolated entity. There are Europe, South Korea, and many other countries and regions in the world. The people there have freedom and access to an uncensored world. China's model of total control attempts to keep billions of people in an information cocoon long-term, maintaining their ideological unity and purity. This may be effective in the short term, but in the long run, in an open and interconnected world, it is futile to try to completely block the flow of information. A closed system cannot sustain its power indefinitely; it will eventually collapse due to internal rigidity and external pressures.</p>
-</details>
+## 意愿与能力：人各有志，人各有命
 
-那些身处“墙国”但内心强大、思想独立的人，他们虽然身在压抑的环境中，但他们的思想并未被禁锢。他们会努力寻找真相，思考国家的未来。对于“墙民”来说，无论统治者如何强大，他们依然可以仰望星空。如果我们用周有光先生的视角来看待“墙民”的状态，就会豁然开朗。一个封闭的系统虽然可以阻挡信息，但它无法控制甚至影响那些内心强大、拥有自我驱动力的人。他们的文化、价值观是开放的，能够辨别是非，最终会走向正确的道路。
+说到这里呢，我们问一个可能政治不太正确的问题：看看这一两百年的世界历史，再看看世界上主要国家的现状，是不是每一个人群都有意愿，而且也有能力建立和维护一个现代文明形态的国家呢？现代文明国家的要素是民选政府、宪政法治、权力制衡，还有国民的自由和权利得到保障。是不是每个国家的国民都有能力、都有意愿去实现这些目标，维护这些目标呢？答案是否定的。中国有句俗话：“人各有志。”还有另一句俗话：“人各有命。”人群组成的国家道理也一样，不是每个人都有意愿，也都有能力接受现代文明价值，成为现代文明人。也不是每个国家都有意愿，也都有能力接受现代文明秩序，转型成为现代文明国家。至少是在可预见的将来，世界不会像一些乐观理论假定的那样，所有人群、所有国家都必然走向现代文明模式。看看那些现代文明化反复失败的人群，反复失败的国家，受历史文化、经济、地缘政治等等因素的限制，他们或者缺少意愿，或者缺少能力，或者既缺少意愿也缺少能力，让自己现代文明化起来。人各有志，说的就是这种意愿。有些国家大部分国民根本就没有现代文明化的意愿。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Those who live in the "walled country" but are strong-willed and independent in thought may be in a repressive environment, but their minds are not imprisoned. They will strive to seek the truth and contemplate the future of the country. For the "wall citizens," no matter how powerful the rulers are, they can still look up at the stars. If we view the state of "wall citizens" from Mr. Zhou Youguang's perspective, it becomes quite clear. A closed system can block information, but it cannot control or even influence those who are mentally strong and self-motivated. Their culture and values are open; they can distinguish right from wrong and will ultimately find the right path.</p>
-</details>
+人们都希望生活在良善社会，但是希望是一回事，知道怎么把希望变成现实是另一回事。人们希望过和平、稳定、繁荣、不受欺凌的生活。中国古人也有这种希望，他们把这叫善治。孔子叫仁政。孔子说：“苛政猛于虎。”他推崇仁政，反对苛政。世界上其他人群也有这种理想，说法不同，但内容大同小异。不过呢，直到七百年前，现代文明的先知先觉探索出宪政、民主、法治这种新型的治理模式，人们并不知道怎么样才能实现善治、仁政这类理想。政治理想如果不知道怎么实现，就只能停留在观念层面，对芸芸众生没有多少现实意义。如果实现政治理想的路径搞错了，结果甚至比没有理想还可怕。中国古人讲善治、讲仁政，也讲实现善治、实现仁政的途径，就是要靠道德高尚的君王。结果却事与愿违，一部中国历史变成了独断专行的皇权大一统。孔子讲的仁政稀缺到几乎没有，他抨击的苛政猛于虎却成了中国人的家常便饭。中国古人有政治理想，但是不知道怎么实现政治理想。
 
-现在，越来越多不甘为“墙民”的人，有了强烈的翻墙需求。每一次成功的翻墙，都是对这堵墙的冲击。翻墙出来的人，能够获得更广阔的视野，用批判性的眼光审视自己的国家，从而看清问题，做出正确的判断。翻墙是获得真相的第一步，它让你看到被掩盖的事实，接触到新的思想，从而成为一个真正意义上的人。翻墙，走向广阔的世界，意味着你相信自己有权利去获取未经审查的信息，有能力用自己的头脑去思考和判断。
+一百多年前，西方人通过战争、通过贸易、通过教育，把实现善治、实现仁政的现实途径，就是宪政、民主、法治，传到了中国。但是大部分中国人拒绝接受，他们要英明领袖，他们要国家强大，要跟现代文明对抗，他们不要自由，不要权利，不要宪政，不要民主，也不要法治。他们把这些现代文明社会的要素，通通当成西方强加的东西，拒之门外。在现代文明化转型成功的国家，像日本，那些传播自由、民主、宪政、法治的先知先觉，成为被国民推崇的社会精英。相反呢，在现代文明化转型反复失败的国家，像中国，那些传播自由、民主、宪政、法治的先知先觉，被国民当成大逆不道的异端。人各有命，人群也各有命。不同的选择导致不同的结局，导致不同的命运。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Now, more and more people who are unwilling to be "wall citizens" have a strong need to climb the wall. Every successful act of circumvention is an assault on this wall. People who get out can gain a broader perspective, look at their country with a critical eye, see the problems clearly, and make correct judgments. Climbing the wall is the first step to getting the truth. It allows you to see concealed facts, encounter new ideas, and become a person in the truest sense. To climb the wall and reach the wider world means you believe you have the right to access uncensored information and the ability to think and judge with your own mind.</p>
-</details>
+中国的结局，中国的命运，就是在文明洼地上，墙越建越高。国民作为一个整体，没有能力，也没有意愿突破历史的囚笼，让国家汇入现代文明。大部分中国人习惯了高墙下的生活，把自己活成了强民。他们貌似也知道独裁不好，连他们的土皇帝貌似也知道独裁不是个好词儿。前几年呢，美国政府说强国土皇帝是独裁者，还遭到强国外交部抗议。但他们没有意愿，也没有能力学习现成的现代文明制度和现代文明的生活方式。结果就是呢，他们把墙内弄成了一个官民互骗互害的乐园。
 
-### 万物皆有裂痕，那是光照进来的地方
-每一次成功的翻墙，都是向自由迈出的一步。这需要勇气，也需要能力。回顾过去几十年，现代文明国家的核心是法治、自由和人权。这些目标能否实现？答案并非必然。现代化的过程并非坦途，许多国家在追求现代化的过程中步入歧途。但至少，在一个正常的社会里，人们拥有基本的权利和尊严。
+## 墙上的裂痕与先自救
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">Every successful act of climbing the wall is a step towards freedom. It requires courage and ability. Looking back at the past few decades, the core of modern civilized nations is the rule of law, freedom, and human rights. Can these goals be achieved? The answer is not necessarily yes. The path to modernization is not smooth, and many countries have gone astray in its pursuit. But at least in a normal society, people have basic rights and dignity.</p>
-</details>
+前些天呢，有位听众在留言中提到了加拿大诗人、哲学家、歌手Leona的Cohen。这个频道呢，在《自由四讲》中曾经介绍过Cohen的一首歌《Anthem》颂歌，其中有一句说呢：“There is a crack in everything, that's how the light gets in。”万物皆有裂痕，光就是这么照进来的。在强国要拒绝做强民，就必须发现墙上的裂痕，找到裂痕，认知才会有改变，才会有希望自救。如果不幸生于墙内，有了不做强民的觉悟，个人能做的就是找到墙上的裂痕，先自救，而不是空想去救国救民。中国现代史上每一场声势浩大的救国救民忽悠，最后都演变成祸国殃民。中国现代史有个现象，就是盛产连自救能力都没有，却要死要活去救国救民的那种才俊。为什么会这样呢？如果现实中遇到这类什么也不会、靠自己的能力连正经工作都找不到的才俊，却声称要带领大家去发财致富、共同富裕，正常人会把他们当成精神病。救国救民的道理是一样的，在任何时空，正常人都是先救自己，先救家人，有余力了再去帮助别人一把。一个自己不会游泳的人，不可能去救溺水者。没有能力去拿救国救民的空话到处忽悠，这种人不是骗子就是蠢货。
 
-人们渴望和平、安宁和幸福，这是普世的愿望。加拿大传奇歌手莱昂纳德·科恩（Leonard Cohen）在他的歌曲《颂歌》（Anthem）中写道：“万物皆有裂痕，那是光照进来的地方。”（There is a crack in everything. That's how the light gets in.）这句歌词充满了深刻的哲理。在“墙”上，我们应该去寻找那些裂痕。统治者希望墙是完美的，但裂痕总会存在。
+不幸的是呢，墙内长期压制个体，长期压制个性，把个人价值贬低到集体大机器上的一颗螺丝钉这种程度，很多人要强行把自己跟国家民族挂钩，才觉得是有理想、有使命感，自己的人生才有价值。这是一种虚幻的理想、虚幻的使命感、虚幻的价值，是一种没有价值的价值。这是党国愚民教育的结果。它颠倒了个人跟国家、个人跟民族的正常关系。在现代文明国家，个人是国家的最终立足点，也是国家的出发点，还是国家的归宿。党国的愚民教育阉割了国民的个体人格，把他们的自我变成了一个空壳，让他们无法从自身找到生命的意义和价值。党国再把国家、民族这类大词投喂给他们，填补他们的空洞的自我。很多强民连基本生活能力都不过关，却整天想着救国救民，这是他们独特的心理机制。解决自己面临的具体问题，着手自救，这需要能力和勇气，需要毅力和耐心，这还可能需要付出代价。而救国救民只需要闭上眼睛空想就可以了。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">People long for peace, tranquility, and happiness; this is a universal desire. The legendary Canadian singer Leonard Cohen wrote in his song "Anthem": "There is a crack in everything. That's how the light gets in." This lyric is full of profound philosophy. On the "wall," we should look for those cracks. The rulers want the wall to be perfect, but cracks will always exist.</p>
-</details>
+先自救再救人，这是个极其朴素的人间常识。坐飞机的时候，广播会告诉乘客，遇到紧急情况，氧气面罩掉下来，你要先给自己戴上，再去帮助孩子。一个连自己都无法呼吸的人，怎么去救别人？他需要的是别人去救他。一个自己还蒙着的人，不可能启蒙别人。要启蒙别人，先让自己的内心澄明起来，让自己的思维清晰起来，让自己的眼界开阔起来，先打实自己的基础，包括知识基础，也包括经济基础。这都是自救。自救不是自私，而是承担个体责任的体现。中国从来不缺救世主，更不缺渴望救世主来救他们的强民。中国缺的是对自己负责、有能力自救，也有意愿自救的国民。什么时候强国不再盛产救国救民的蠢货和骗子，也不再盛产等着蠢货和骗子来救的强民了，这个国家才有现代文明化的希望。所以呢，中国的希望不在于出更多忽悠救国救民的仁人志士，而恰恰在于对救国救民这种宏大叙事怯昧，把欺骗当欺骗，把愚蠢当愚蠢。
 
-对于“墙民”来说，首先要找到裂缝，然后走出去。中国的许多人，在现实的压迫下，展现出一种“跪着求生”的姿态。但在任何时代，普通人的第一要务是拯救自己，然后帮助身边的人。当一个人能够帮助他人，让他们睁开眼睛、清洁思想、摆脱蒙昧时，他就是在履行自己的责任。自救不是自私，而是承担责任的开始。
+在中文社交媒体上，经常看到有人问，怎么样才能唤醒中国人？这是救国救民话术的一种翻版。中国人的一大毛病就是两眼盯着别人，就是看不到自己。别人爱醒爱睡是别人的事儿，你先管好你自己。两眼盯着别人，不可能管好自己。整天要救国救民，整天要唤醒民众，这是一种病。不管是在现实中还是在网上，这种中国病人都有个特征，就是自己连眼神都弱不禁风，活得有气无力，没招没落，但老想着去救别人，老想着去唤醒别人，还是先救救自己吧。
 
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">For the "wall citizens," the first step is to find the cracks and then get out. Many people in China, under the pressure of reality, exhibit a posture of "kneeling to survive." But in any era, the first duty of an ordinary person is to save themselves, and then to help those around them. When a person can help others—to open their eyes, clear their minds, and escape from ignorance—they are fulfilling their responsibility. Self-rescue is not selfishness; it is the beginning of taking responsibility.</p>
-</details>
-
-中国社会的一个大问题是，许多人只是跪着，不敢寻求改变。他们每天想的只是如何保全自己。然而，无论是现实世界还是精神世界，都存在着被现代文明之光照亮的道路。莱昂纳德·科恩说，万物皆有裂痕。这堵墙虽然强大，但并非无懈可击。我们应该去寻找那些裂痕，让光照进来，照亮自己，也照亮他人。
-
-<details>
-<summary>View/Hide Original English</summary>
-<p class="english-text">A major problem in Chinese society is that many people just kneel and dare not seek change. All they think about every day is how to protect themselves. However, in both the physical and spiritual worlds, there are paths illuminated by the light of modern civilization. Leonard Cohen said there is a crack in everything. This wall, though strong, is not impenetrable. We should look for those cracks, let the light in, to illuminate ourselves and others.</p>
-</details>
+中国官民一代一代建墙不止，有形无形的墙把现代文明的光挡在外面。很多人习惯了黑暗，但是视觉还不至于退化到彻底失明的程度。利奥纳的口吻说，万物皆有裂痕，光就是这么照进来的。那些身在强国但不甘心做强民，勇敢翻墙自救，出来看世界的中国人，让墙上的裂痕越开越大。光透过裂痕照进来，就有希望激发更多的中国人对自由的追求。毕竟呢，中国人也是人，也有人性，追求自由就是我们人性的证明。今天的话说完了，下期再见。
