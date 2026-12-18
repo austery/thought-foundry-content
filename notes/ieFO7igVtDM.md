@@ -5,19 +5,36 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=ieFO7igVtDM
 speaker: 郭里有范
-tags: []
-title: ''
-summary: ''
+tags:
+  - war-criminal-enshrinement
+  - historical-revisionism
+  - church-state-separation
+  - pacifist-constitution
+  - war-responsibility
+title: 靖国神社合祀甲级战犯的来龙去脉与政治动机
+summary: 本期节目梳理了战后日本政府与靖国神社将甲级战犯秘密合祀的过程，指出昭和天皇因战争责任顾虑及不满合祀而停止参拜，并分析右翼势力借此否定东京审判、推动修宪与正常国家化的政治目的。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: culture-history
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - 昭和天皇
+  - 筑波藤麿
+  - 松平永方
+  - 岸信介
+  - 安倍晋三
+  - 百田尚树
+companies_orgs:
+  - 靖国神社
+  - 日本厚生省
+  - NHK
 products_models: []
-media_books: []
+media_books:
+  - 《富田备忘录》
+  - 《永远的零》
+  - 《御前会议：昭和天皇十五次圣断》
 status: evergreen
 ---
 [Speaker 1]: 日本天皇最后一次进靖国神社还是五十年前，当时是昭和天皇，在二战之后的第八次参拜。从那之后，

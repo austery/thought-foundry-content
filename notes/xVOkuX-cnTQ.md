@@ -5,14 +5,19 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=xVOkuX-cnTQ
 speaker: 课代表立正
-tags: []
-title: ''
-summary: ''
+tags:
+  - build-in-public
+  - product-development
+  - attention-economy
+  - personal-branding
+  - compound-growth
+title: 从 Build in Public 到 In Public Build：AI 时代的 Builder 反思
+summary: 作者结合 AI 工具降低开发门槛的背景，反思 build in public 易让人转向追逐注意力与故事而忽视商业结果，提出应回归“in public build”，专注打造真正有用且能产生长期复利的产品。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: business-entrepreneurship
+area: finance-wealth
 project: []
 people: []
 companies_orgs: []

@@ -5,14 +5,19 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=iYyxlQdX_ys
 speaker: FearNation 世界苦茶
-tags: []
-title: ''
-summary: ''
+tags:
+  - macroeconomic-policy
+  - fiscal-stimulus
+  - gdp-statistics
+  - local-government-debt
+  - economic-outlook
+title: 十二月三场经济会议解析与2027年中国经济展望
+summary: 文章分析十二月政治局会议、中央经济工作会议及国常会释放的防御性信号，认为官方以五年二十六万亿元“六张网”基建托底旨在防止经济失速，并指出GDP统计水分、政策内在矛盾及地方化债与养老金违约等潜在风险。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
 people: []
 companies_orgs: []

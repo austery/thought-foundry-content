@@ -5,17 +5,30 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=on0b4UHbsdk
 speaker: TechButMakeItReal
-tags: []
-title: ''
-summary: ''
+tags:
+  - banking-monopoly
+  - financial-history
+  - central-banking
+  - open-banking
+  - economic-resilience
+title: 加拿大六大行垄断的形成与美加银行业分道扬镳的历史
+summary: 本文梳理了美加银行业从共同起点走向分化的历程：1832年美国去中心化后，加拿大1850年效仿自由银行制度却因殖民政治阻力与大宗贸易需求而失败。大萧条与08年危机中的韧性强化了加拿大对大银行的依赖，形成六大行主导的垄断文化，文末探讨了巴西与韩国的破局案例及加拿大开放银行的新动向。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
-people: []
-companies_orgs: []
+people:
+  - Andrew Jackson
+companies_orgs:
+  - Bank of Montreal
+  - Royal Bank of Canada
+  - TD
+  - Scotiabank
+  - CIBC
+  - National Bank
+  - Nubank
 products_models: []
 media_books: []
 status: evergreen

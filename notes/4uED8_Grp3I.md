@@ -5,17 +5,27 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=4uED8_Grp3I
 speaker: TED
-tags: []
-title: ''
-summary: ''
+tags:
+  - electric-grid
+  - renewable-energy
+  - energy-market
+  - transmission-infrastructure
+  - energy-abundance
+title: 德州电网的能源富足之路：从夏季高峰表现到输电与市场机制
+summary: 演讲者回顾了德州电网ERCOT从2023年夏季接近拉闸限电到今年夏季应对91吉瓦用电高峰且电价保持平稳的转变，指出太阳能、电池储能、风能与灵活调节的天然气共同发挥了作用。文章进一步归因于德州的土地资源、竞争性电力市场及CREZ等输电基础设施建设，并呼吁其他地区推进市场化与长途输电。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: tech-trends
+area: tech-engineering
 project: []
-people: []
-companies_orgs: []
+people:
+  - Rick Perry
+companies_orgs:
+  - ERCOT
+  - Texas Railroad Commission
+  - Public Utility Commission
+  - Fervo
 products_models: []
 media_books: []
 status: evergreen

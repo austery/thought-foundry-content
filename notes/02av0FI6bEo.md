@@ -5,17 +5,23 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=02av0FI6bEo
 speaker: TVO Today
-tags: []
-title: ''
-summary: ''
+tags:
+  - nuclear-reactor
+  - medical-isotope
+  - neutron-radiography
+  - cancer-treatment
+  - nuclear-energy
+title: 麦克马斯特核反应堆：中子生产、医用同位素与工业检测
+summary: 麦克马斯特大学核反应堆相关负责人与教授介绍了该设施的运行与用途：该反应堆不发电而生产中子，主要用于癌症治疗的碘-125同位素生产、航空涡轮叶片中子照相检测及核材料测试，目前正推进向24小时运行转型。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: science
+area: knowledge-meta
 project: []
 people: []
-companies_orgs: []
+companies_orgs:
+  - McMaster University
 products_models: []
 media_books: []
 status: evergreen

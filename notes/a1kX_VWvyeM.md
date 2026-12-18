@@ -5,17 +5,24 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=a1kX_VWvyeM
 speaker: FearNation 世界苦茶
-tags: []
-title: ''
-summary: ''
+tags:
+  - macroeconomic-deflation
+  - fiscal-deficit
+  - structural-unemployment
+  - tax-reform
+  - debt-risk
+title: 中国宏观经济困境、税制债务与政治前景对谈
+summary: 本期连线对谈围绕中国当前就业难、岗位寻租、长期通缩及地方债风险展开。主讲人与多位听众讨论了消费税后置与“增改消”的可行性、财政赤字率与刚性支出压力、城投债违约隐患，以及激进私有化、AI竞赛和地缘政治对未来经济与社会的影响。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
-people: []
-companies_orgs: []
+people:
+  - 习近平
+companies_orgs:
+  - 紫金矿业
 products_models: []
 media_books: []
 status: evergreen

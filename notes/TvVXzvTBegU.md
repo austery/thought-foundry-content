@@ -5,17 +5,25 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=TvVXzvTBegU
 speaker: 大伟探秘加拿大
-tags: []
-title: ''
-summary: ''
+tags:
+  - interest-rate
+  - monetary-policy
+  - inflation
+  - mortgage-rate
+  - exchange-rate
+title: 加拿大央行連續升息至2.75%及其原因與經濟影響分析
+summary: 12月9日加拿大央行與美國聯準會同日分別升息0.25個百分點。文章梳理疫情後加國利率波動、近期升息的五大原因、美加利差對房貸與匯率的影響，並評估未來利率走勢與家庭應對建議。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
-people: []
-companies_orgs: []
+people:
+  - 麥克勒姆
+companies_orgs:
+  - 加拿大央行
+  - 聯準會
 products_models: []
 media_books: []
 status: evergreen

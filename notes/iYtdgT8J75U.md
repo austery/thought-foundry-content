@@ -5,14 +5,18 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=iYtdgT8J75U
 speaker: New York Times Podcasts
-tags: []
-title: ''
-summary: ''
+tags:
+  - climate-change
+  - extreme-weather
+  - global-warming
+  - economic-impact
+title: 有记录以来最热厄尔尼诺的全球影响与后续走向
+summary: 《The Daily》节目中，记者 David Gillis 介绍有记录以来最热的厄尔尼诺现象已在印尼、美洲、英国等地引发极端天气与经济损失。研究与机构估算其可能带来高温死亡并推升全球气温，且影响预计将延续至2027年。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: science
+area: knowledge-meta
 project: []
 people: []
 companies_orgs: []

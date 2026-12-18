@@ -5,17 +5,23 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=8g6g7bjU8RU
 speaker: 睡前消息
-tags: []
-title: ''
-summary: ''
+tags:
+  - offshore-trust-tax
+  - fiscal-deficit
+  - export-tax-rebate
+  - agricultural-subsidy
+  - free-trade-policy
+title: 离岸信托征税、土地财政缺口与取消出口退税及农业补贴的财政分析
+summary: 节目讨论了国家税务总局离岸信托征税进展与海外资产规模估算，分析土地财政下降带来的财政缺口，并主张通过将出口退税改为白名单制、取消非主粮农业补贴及开放农产品市场来开源节流。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
 people: []
-companies_orgs: []
+companies_orgs:
+  - 国家税务总局
 products_models: []
 media_books: []
 status: evergreen

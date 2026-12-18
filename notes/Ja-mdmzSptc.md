@@ -5,19 +5,37 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=Ja-mdmzSptc
 speaker: LT視界
-tags: []
-title: ''
-summary: ''
+tags:
+  - macroeconomic-event
+  - political-purge
+  - censorship
+  - asset-confiscation
+  - general-election
+title: 一周五大经济事件前瞻与国内外政经热点评论
+summary: 本文盘点了未来一周美、欧、日、中五大宏观经济事件，并就内蒙古官员讲话、薛建公开信引发的舆论审查争议、俄罗斯没收私人资产、中国下调融资保证金比例救市及西班牙提前大选等时事进行了评论。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: politics-society
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - 王伟中
+  - 习近平
+  - 薛建
+  - 普京
+  - 桑切斯
+companies_orgs:
+  - 美联储
+  - 欧洲央行
+  - 日本央行
+  - 中国证监会
 products_models: []
-media_books: []
+media_books:
+  - 新华社
+  - 华尔街日报
+  - 中国证券报
+  - 路透社
 status: evergreen
 ---
 大家好，我们一起来分享今天不能错过的重要新闻。今天是11月29日，在新的一周开始之际，我们有必要了解一下未来一周最值得网友们关注的五个重大经济事件。

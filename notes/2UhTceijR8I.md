@@ -5,19 +5,42 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=2UhTceijR8I
 speaker: The Ezra Klein Show
-tags: []
-title: ''
-summary: ''
+tags:
+  - coalition-politics
+  - election-analysis
+  - minority-government
+  - conscription-policy
+  - conflict-management
+title: 加迪·艾森科特执政下的以色列政局与政策前景
+summary: 民调专家达莉亚·谢因德林在访谈中分析了加迪·艾森科特接替内塔尼亚胡组阁的背景、联盟内部意识形态分歧、阿拉伯与极端正统派政党角色，以及新政府在问责、兵役和巴勒斯坦问题上的政策前景与不确定性。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: politics-society
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - 加迪·艾森科特
+  - 本雅明·内塔尼亚胡
+  - 亚伊尔·拉皮德
+  - 纳夫塔利·贝内特
+  - 阿维格多·利伯曼
+  - 亚伊尔·戈兰
+  - 曼苏尔·阿巴斯
+  - 伊塔马尔·本-格维尔
+  - 贝扎莱尔·斯莫特里奇
+companies_orgs:
+  - 利库德集团
+  - 联合阿拉伯名单
+  - 联合名单
+  - 圣经犹太教联盟
+  - 民主党
 products_models: []
-media_books: []
+media_books:
+  - The Crooked Timber of Democracy in Israel, Promise Unfulfilled
+  - Enemies and Neighbors, Arabs and Jews in Palestine and Israel, 1917 to 2017
+  - Armed Struggle and the Search for a State
+  - 'Citizen Strangers: Palestinians and the Birth of Israel''s Liberal Settler State'
 status: evergreen
 ---
 <!-- chunk 1/2 -->

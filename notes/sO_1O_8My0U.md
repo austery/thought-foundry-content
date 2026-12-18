@@ -5,19 +5,35 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=sO_1O_8My0U
 speaker: New York Times Podcasts
-tags: []
-title: ''
-summary: ''
+tags:
+  - ai-in-education
+  - public-education
+  - big-tech-regulation
+  - student-privacy
+  - search-engine
+title: 美国公立学校与 Google 的课堂 AI 控制权之争
+summary: 《The Daily》节目报道了美国公立学区与 Google 之间因课堂人工智能功能引发的争端。Google 宣布在 Google Classroom 默认开启 AI 并要求学校版搜索绑定 AI 功能，引发纽约、洛杉矶、芝加哥等大型学区及家长反击，部分学区正考虑改用替代搜索引擎以夺回课堂控制权。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: ai-application
+area: tech-engineering
 project: []
 people: []
-companies_orgs: []
-products_models: []
-media_books: []
+companies_orgs:
+  - Google
+  - New York City Schools
+  - Chicago Public Schools
+products_models:
+  - Google Classroom
+  - Gemini
+  - Chromebook
+  - Google Docs
+  - Google Search
+media_books:
+  - The Daily
+  - The New York Times
+  - 'Coding Kids: Big Tech''s Battle to Remake Public Schools'
 status: evergreen
 ---
 这里是《纽约时报》的《The Daily》节目，我是代班主持人 Zolan Keno Young's。随着公众对人工智能的担忧日益加剧，学校里出现了一个新问题：谁有权决定课堂上发生什么？是教师还是大型科技公司？今天，Natasha Singer 将谈谈学校与 Google 之间愈演愈烈的争端，以及为什么一些学校现在正考虑一件不可想象的事——解除与这家改变了公共教育的科技巨头的关系。今天是 11 月 30 日，星期一。Natasha Singer，非常感谢你的加入。

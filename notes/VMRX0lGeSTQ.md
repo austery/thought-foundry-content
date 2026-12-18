@@ -5,14 +5,19 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=VMRX0lGeSTQ
 speaker: Money & Macro
-tags: []
-title: ''
-summary: ''
+tags:
+  - economic-stagnation
+  - investment-led-growth
+  - property-bubble
+  - deflation-risk
+  - demographic-aging
+title: 中国正在重蹈日本覆辙吗？
+summary: 作者对比中日韩的投资驱动型增长模式与房地产泡沫后果，认为受限于经济体量、出口抵制、人口老龄化及向消费转型意愿，中国经济长期来看仍可能步日本停滞后尘。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
 people: []
 companies_orgs: []

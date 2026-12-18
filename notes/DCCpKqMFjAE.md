@@ -5,19 +5,33 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=DCCpKqMFjAE
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - one-child-policy
+  - demographic-crisis
+  - aging-population
+  - authoritarian-governance
+  - population-control
+title: 中国一胎化政策的出台、伪科学论证与人口结构性坍塌
+summary: 文章认为中国强制性一胎化政策源于高层拍脑袋定指标及宋健团队的伪科学论证，在缺乏制衡的体制下酿成灾难，导致中国未富先老及当前不可逆的人口结构性坍塌与社会危机。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: politics-society
+area: society-thinking
 project: []
-people: []
+people:
+  - 宋健
+  - Paul Ehrlich
+  - Julian Simon
+  - 华国锋
+  - 邓小平
+  - 陈云
+  - 陈慕华
 companies_orgs: []
 products_models: []
-media_books: []
+media_books:
+  - 'One Child: The Story of China''s Most Radical Experiment'
+  - The Population Bomb
 status: evergreen
 ---
 大家好，十几年前呢，在国内跟一位朋友喝酒，喝到半夜说起孩子来，他开始诉衷肠。他有个女儿在美国留学，他说呢，那是他大女儿。他还有个小儿子还在上小学，他在体制内工作，他太太做生意，他们喜欢孩子，不想只要一个，但是如果生二胎呢，可能他的工作就保不住了。他太太生了二胎，是个儿子，但他们一直不敢告诉女儿，那是他弟弟，怕他在外面说漏了嘴，惹出祸来。他们跟女儿说，那是农村亲戚的孩子，寄养在他们家，跟他作伴，以后可以在城里上学。他们夫妻对朋友也是这么说，朋友们也不知道那个男孩是他们的儿子，当然在户口本上也不是他们的儿子，直到他女儿来美国留学，他们才把事情告诉他，说那不是你表弟，那是你亲弟弟。多年以后呢，等两个孩子都长大了，他们才可以名正言顺的成为一家人。那个连生孩子都要偷偷摸摸的国家，据说正在东升西降。

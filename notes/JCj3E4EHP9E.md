@@ -5,18 +5,30 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=JCj3E4EHP9E
 speaker: TVO Today
-tags: []
-title: ''
-summary: ''
+tags:
+  - nuclear-energy
+  - small-modular-reactor
+  - nuclear-waste
+  - medical-isotope
+  - energy-policy
+title: 加拿大核能复兴：技术路线、经济论证与麦克马斯特研究堆
+summary: 本期《The Rundown》探讨了加拿大及安大略省推动核电发展的背景与争议，嘉宾对比了本土CANDU与美国西屋AP1000、大型核电与小型模块化反应堆的经济及供应链利弊，并讨论了核废料处置问题；节目随后探访了麦克马斯特大学用于生产医用同位素及开展材料检测的非发电核反应堆。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: tech-trends
+area: tech-engineering
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - Atkins
+  - Westinghouse
+  - GE Hitachi
+  - Ontario Power Generation
+  - McMaster University
+products_models:
+  - CANDU
+  - AP1000
 media_books: []
 status: evergreen
 ---
