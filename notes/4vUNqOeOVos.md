@@ -5,19 +5,31 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=4vUNqOeOVos
 speaker: Big Think
-tags: []
-title: ''
-summary: ''
+tags:
+  - definition-of-life
+  - physics-of-life
+  - information-management
+  - artificial-intelligence
+  - entropy
+title: 什么是生命：从物理、演化与信息角度的探索
+summary: 文章探讨了生命的定义难题，回顾了从亚里士多德到NASA的定义演变。作者从物理学视角提出生命是远离平衡态的系统，强调自然选择、熵增以及信息管理的核心作用，并讨论了人工智能与生命的关系，认为目前AI尚不具备真正的因果能动性。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: science
+area: knowledge-meta
 project: []
-people: []
-companies_orgs: []
+people:
+  - 亚里士多德
+  - 查尔斯·达尔文
+  - 埃尔温·薛定谔
+  - 克里克
+  - 沃森
+companies_orgs:
+  - NASA
 products_models: []
-media_books: []
+media_books:
+  - 生命是什么？
 status: evergreen
 prompt_versions:
   scout: 4dc08c54bfd3

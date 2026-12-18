@@ -5,19 +5,31 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=BV1PGLESDVA
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - us-dollar
+  - us-debt
+  - tariff-war
+  - market-volatility
+  - reserve-currency
+title: 《经济学人》警示美元霸权动摇风险：关税与债务危机或摧毁美国财政
+summary: 文章梳理《经济学人》观点，指出美元作为全球储备货币的“过度特权”正面临动摇。川普政府的关税政策、财政赤字及政治不确定性引发市场动荡，导致股债汇三市下跌。达利欧亦发出警告，认为若债务失控，美元体系可能崩溃。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: investment-assets
+area: finance-wealth
 project: []
-people: []
-companies_orgs: []
+people:
+  - 川普
+  - 达利欧
+companies_orgs:
+  - 桥水基金
+  - 美联储
+  - NBC新闻
 products_models: []
-media_books: []
+media_books:
+  - 经济学人
+  - 华尔街日报
 status: evergreen
 ---
 各位好，今天出发之前，再跟大家分享一篇《经济学人》的文章。这篇文章的标题有点惊悚：A Flight from the Dollar Could Wreck America's Finances，美元出逃可能摧毁美国财政。但仔细梳理一下文章的逻辑，再结合文章中列举的事实，可以看到作者的说法并不是杞人忧天。跟上期节目一样，我们也是借用原文的题目，但是在题目后面加了一个问号。
