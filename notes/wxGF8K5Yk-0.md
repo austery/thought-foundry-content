@@ -5,14 +5,19 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=wxGF8K5Yk-0
 speaker: Latent Space
-tags: []
-title: ''
-summary: ''
+tags:
+  - connectomics
+  - brain-simulation
+  - optical-imaging
+  - neuroscience
+  - data-scaling
+title: 果蝇连接组数据走红背后的科学：大脑模拟、连接组学与成像瓶颈
+summary: 果蝇连接组数据意外走红引发公众对“大脑上传”的联想，但专家指出这并非真正的大脑模拟。文章探讨了连接组学的目标、大脑模拟的科学定义，以及光学连接组学在成像速度、并行化和无损切片方面面临的扩展瓶颈。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: science
+area: knowledge-meta
 project: []
 people: []
 companies_orgs: []
