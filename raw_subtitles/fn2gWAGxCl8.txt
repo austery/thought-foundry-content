@@ -1,0 +1,3701 @@
+The
+ other
+ day,
+ a
+ company
+ called
+
+
+TerraWolf
+ borrowed
+ $5
+ and
+ a
+ quarter
+
+
+billion
+ to
+ build
+ a
+ data
+ center
+ in
+
+
+Kentucky
+ for
+ Anthropic,
+ the
+ company
+ that
+
+
+makes
+ Claude.
+ Now,
+ to
+ get
+ that
+ money,
+ it
+
+
+had
+ to
+ offer
+ a
+ yield
+ of
+ nearly
+ 11%,
+
+
+which
+ is
+ high
+ even
+ by
+ junk
+ bond
+
+
+standards.
+
+
+Junk
+ bonds,
+ if
+ you
+ don't
+ know,
+ are
+ loans
+
+
+to
+ companies
+ that
+ lenders
+ think
+ may
+ not
+
+
+actually
+ pay
+ them
+ back.
+ So
+ why
+ would
+
+
+anyone
+ pay
+ that
+ much
+ is
+ the
+ right
+
+
+question?
+ Well,
+ I
+ think
+ it's
+ because
+
+
+Anthropic
+ agreed
+ to
+ cover
+ a
+ big
+ chunk
+ of
+
+
+that
+ extra
+ interest
+ itself.
+
+
+Someone
+ close
+ to
+ the
+ project
+ said
+ it
+ was
+
+
+the
+ first
+ time
+ a
+ consumer
+ had
+ ever
+
+
+stepped
+ up
+ to
+ help
+ a
+ developer
+ pay
+ its
+
+
+interest,
+ and
+ that
+ it
+ shows
+ just
+ how
+
+
+badly
+ Anthropic
+ needs
+ computing
+ power
+ to
+
+
+come
+ online
+ quickly.
+ [snorts]
+ So
+ a
+
+
+company
+ that
+ just
+ had
+ a
+ record
+ stock
+
+
+market
+ debut
+ is
+ helping
+ pay
+ somebody
+
+
+else's
+ loan
+ because
+ it
+ cannot
+ afford
+ to
+
+
+wait.
+ That's
+ a
+ bit
+ like
+ renting
+ a
+ flat
+
+
+and
+ offering
+ to
+ pay
+ your
+ landlord's
+
+
+mortgage
+ just
+ so
+ that
+ he
+ will
+ finish
+
+
+building
+ it
+ faster.
+
+
+And
+ this
+ is
+ the
+ whole
+ pattern
+ that
+ I
+
+
+keep
+ finding
+ this
+ week,
+ my
+ friends.
+ The
+
+
+AI
+ industry
+ wants
+ everything
+ right
+ now,
+
+
+and
+ it's
+ just
+ happy
+ to
+ kind
+ of
+ pay
+ for
+
+
+it
+ later.
+ It's
+ borrowing
+ money
+ that
+ it
+
+
+hasn't
+ earned
+ yet,
+ books
+ it
+ never
+
+
+licensed,
+ trust
+ it
+ hasn't
+ proven,
+ and
+
+
+time
+ it
+ says
+ we
+ apparently
+ don't
+ have.
+
+
+It's
+ buy
+ now,
+ pay
+ later,
+ except
+ on
+ a
+
+
+massive,
+ massive
+ scale.
+ Everything
+
+
+appears
+ borrowed,
+ or
+ is
+ a
+ better
+ word,
+
+
+stolen?
+ Sadly,
+ bills
+ have
+ a
+ habit
+ of
+
+
+landing
+ on
+ the
+ people
+ who
+ never
+ got
+ to
+
+
+see
+ the
+ receipt,
+ which
+ means
+ our
+ power,
+
+
+our
+ water,
+ our
+ trust
+ in
+ science,
+ and
+
+
+eventually,
+ of
+ course,
+ our
+ money.
+
+
+So
+ I
+ want
+ to
+ go
+ through
+ all
+ of
+ these
+
+
+things
+ one
+ item
+ at
+ a
+ time
+ and
+ then
+ ask
+
+
+the
+ obvious
+ question,
+ is
+ any
+ of
+ this
+
+
+actually
+ safe?
+ And
+ who
+ pays
+ it
+ back?
+
+
+Let's
+ start
+ with
+ the
+ money
+ because,
+ of
+
+
+course,
+ everything
+ else
+ gets
+ paid
+ with
+
+
+it.
+ That
+ Kentucky
+ deal
+ is
+ more
+ expensive
+
+
+than
+ it
+ sounds.
+ Over
+ five
+ years,
+ the
+
+
+bonds
+ will
+ cost
+ about
+ $2.6
+
+
+in
+ interest
+ alone,
+ which
+ is
+ roughly
+ half
+
+
+of
+ what
+ was
+ borrowed
+ in
+ the
+ first
+ place.
+
+
+Basically,
+ for
+ every
+ $2
+ Terrawolf
+
+
+borrows,
+ it
+ pays
+ back
+ about
+ one
+ more
+ in
+
+
+interest,
+ and
+ Anthropic
+ is
+ chipping
+ in
+
+
+to
+ cover
+ part
+ of
+ that
+ before
+ the
+
+
+building
+ even
+ exists.
+ It's
+ the
+ sort
+ of
+
+
+financial
+ engineering
+ usually
+ reserved
+
+
+for
+ a
+ 22
+ year
+ old
+ financing
+ a
+ sports
+ car
+
+
+that
+ he
+ can't
+ afford,
+ except
+ here,
+ the
+
+
+sports
+ car
+ is
+ a
+ concrete
+ shed
+ in
+
+
+Kentucky
+ that
+ hasn't
+ been
+ even
+ poured
+
+
+yet.
+
+
+The
+ lenders
+ are
+ not
+ exactly
+ relaxed
+
+
+about
+ it
+ either.
+ One
+ analyst
+ says
+ some
+
+
+buyers
+ are
+ steering
+ clear
+ of
+ data
+ center
+
+
+debt
+ because
+ they're
+ already
+ full
+ of
+ it
+
+
+and
+ underwater
+ on
+ all
+ of
+ it.
+
+
+An
+ investor
+ who
+ was
+ pitched
+ the
+ deal
+
+
+said
+ that
+ credit
+ support
+ from
+ Anthropic
+
+
+is
+ not
+ quite
+ the
+ same
+ as
+ a
+ backstop
+ from
+
+
+Google
+ because
+ you're
+ comparing
+ a
+
+
+five-year-old
+ company
+ with
+ a
+ tech
+ giant
+
+
+that's
+ been
+ profitable
+ for
+ decades
+ now.
+
+
+But
+ then
+ the
+ same
+ day,
+ Bloomberg
+
+
+reported
+ that
+ Anthropic
+ is
+ in
+ talks
+ to
+
+
+borrow
+ about
+ $17
+ billion
+ to
+ buy
+ Nvidia
+
+
+chips.
+ The
+ talks
+ are
+ at
+ an
+ early
+ stage
+
+
+right
+ now,
+ and
+ the
+ size
+ could
+ of
+ course
+
+
+still
+ change,
+ but
+ look
+ at
+ what
+ the
+ loan
+
+
+is
+ secured
+ on.
+ It
+ would
+ be
+ secured
+
+
+against
+ the
+ chips
+ themselves
+ rather
+ than
+
+
+Anthropic's
+ balance
+ sheet.
+ So
+ if
+
+
+Anthropic
+ cannot
+ pay,
+ the
+ lenders
+ take
+
+
+the
+ chips,
+ which
+ is
+ a
+ wonderful
+ mental
+
+
+image,
+ I
+ guess,
+ a
+ row
+ of
+ Wall
+ Street
+
+
+bankers
+ in
+ bespoke
+ suits,
+ of
+ course,
+
+
+standing
+ in
+ a
+ warehouse
+ trying
+ to
+ figure
+
+
+out
+ how
+ to
+ unload
+ a
+ pallet
+ of
+ slightly
+
+
+used
+ graphic
+ cards
+ on
+ eBay.
+ And
+ that
+
+
+sounds
+ safe
+ until
+ you
+ remember
+ that
+ a
+
+
+chip
+ loses
+ value
+ every
+ time
+ Nvidia
+
+
+releases
+ a
+ newer
+ one.
+ This
+ is
+ the
+ major
+
+
+problem.
+ It's
+ basically
+ like
+ a
+ car
+ loan
+
+
+where
+ the
+ car
+ is
+ the
+ guarantee
+ and
+ the
+
+
+car
+ gets
+ older
+ every
+ single
+ month
+ you're
+
+
+paying
+ for
+ it.
+ Now,
+ is
+ this
+ a
+ problem?
+
+
+I'll
+ be
+ honest
+ with
+ you,
+ it
+ feels
+ very
+
+
+precarious
+ to
+ me
+ personally.
+ I
+
+
+understand,
+ of
+ course,
+ that
+ a
+ lot
+ of
+
+
+these
+ people
+ are
+ basically
+ just
+ trying
+
+
+to
+ make
+ do
+ given
+ the
+ current
+
+
+uncertainty,
+ and
+ I
+ feel
+ like
+ they're
+
+
+just
+ sort
+ of
+ racing
+ against
+ time
+ a
+
+
+little
+ bit.
+
+
+Of
+ course,
+ the
+ anti-AI
+ sentiment
+ that
+
+
+exists
+ across
+ the
+ majority
+ of
+ the
+
+
+population
+ is
+ not
+ helping
+ them
+ in
+ any
+
+
+way.
+ I
+ personally
+ believe
+ that
+ they
+
+
+should
+ definitely
+ change
+ their
+ marketing
+
+
+strategies
+ if
+ they
+ wanted
+ to
+ succeed
+ in
+
+
+any
+ way
+ because
+ when
+ lenders
+ charge
+ a
+
+
+five-year-old
+ company
+ nearly
+ junk
+ bond
+
+
+interest,
+ they
+ appear
+ to
+ be
+ pricing
+ in
+
+
+the
+ same
+ doubt
+ most
+ of
+ us
+ feel
+ watching
+
+
+this
+ unfold.
+
+
+So
+ it's
+ buy
+ the
+ computing
+ power
+ now
+ and
+
+
+pay
+ for
+ it
+ later
+ with
+ interest
+ that
+ the
+
+
+lenders
+ themselves
+ think
+ might
+ never
+
+
+come
+ back.
+ And
+ to
+ make
+ the
+ computing
+
+
+power
+ worth
+ anything,
+ you
+ need
+ something
+
+
+to
+ feed
+ it.
+ This
+ is
+ the
+ best
+ bit.
+ For
+
+
+AI,
+ the
+ most
+ valuable
+ thing
+ to
+ feed
+ it
+
+
+turned
+ out
+ to
+ actually
+ be
+ books.
+ On
+
+
+Monday,
+ newly
+ unsealed
+ court
+ documents
+
+
+show
+ that
+ Meta
+ planned
+ to
+ buy
+ millions
+
+
+of
+ physical
+ books,
+ scan
+ them,
+ and
+
+
+destroy
+ the
+ originals
+ to
+ train
+ its
+ AI.
+
+
+Staff
+ reportedly
+ wanted
+ to
+ scan
+ up
+ to
+ 20
+
+
+million
+ books
+ within
+ months,
+ starting
+
+
+with
+ a
+ golden
+ list
+ that
+ was
+ mostly
+
+
+textbooks
+ and
+ educational
+ books.
+ An
+
+
+internal
+ presentation
+ even
+ said
+
+
+Anthropic,
+ Google,
+ and
+ OpenAI
+ already
+
+
+had
+ a
+ head
+ start
+ on
+ similar
+ operations.
+
+
+Meta
+ says
+ this
+ is
+ fair
+ use
+ and
+
+
+publishers
+ say
+ it
+ should
+ have
+ paid
+ for
+ a
+
+
+license.
+ Now,
+ I
+ think
+ legally
+ Meta
+ has
+ a
+
+
+point
+ because
+ last
+ year
+ in
+ a
+ case
+
+
+brought
+ by
+ authors
+ against
+ Anthropic,
+ a
+
+
+US
+ judge
+ ruled
+ that
+ training
+ on
+ books
+
+
+was
+ fair
+ use
+ and
+ so
+ was
+ digitizing
+ print
+
+
+books
+ the
+ company
+ had
+ bought
+ previously.
+
+
+Pirated
+ copies,
+ of
+ course,
+ were
+ a
+
+
+different
+ story,
+ and
+ the
+ judge
+ said
+
+
+those
+ would
+ go
+ to
+ trial.
+ So
+ for
+ now,
+
+
+buying,
+ scanning,
+ and
+ shraying
+ is
+ the
+
+
+legal
+ route
+ and
+ piracy,
+ of
+ course,
+
+
+isn't.
+
+
+Personally,
+ I
+ lead
+ towards
+ the
+ judge
+ on
+
+
+this
+ one,
+ and
+ I
+ think
+ this
+ because
+ if
+ I
+
+
+read
+ a
+ specific
+ book
+ and
+ I
+ learn
+ a
+ bunch
+
+
+from
+ that
+ and
+ I
+ go
+ off
+ making
+ a
+
+
+beautiful
+ product
+ off
+ the
+ back
+ of
+ that
+
+
+knowledge
+ that
+ I
+ gained
+ from
+ the
+ book
+ as
+
+
+a
+ human
+ being,
+ and
+ I
+ end
+ up
+ making
+ a
+
+
+bunch
+ of
+ money,
+ is
+ that
+ also
+ illegal?
+
+
+No,
+ of
+ course
+ not.
+ I
+ don't
+ agree
+ with
+
+
+the
+ pirated
+ books,
+ of
+ course
+ not,
+ and
+ I
+
+
+definitely
+ think
+ payment
+ should
+ be
+ made
+
+
+when
+ it's
+ due.
+ But
+ if
+ they
+ purchase
+ the
+
+
+books
+ and
+ they
+ happen
+ to
+ use
+ the
+ books,
+
+
+then
+ I
+ think
+ that's
+ kind
+ of
+ the
+ purpose
+
+
+of
+ buying
+ the
+ book,
+ no?
+ But
+ what
+ about
+
+
+the
+ other
+ side,
+ right?
+ A
+ human
+ reads
+ one
+
+
+book
+ at
+ a
+ time
+ and
+ pays
+ for
+ one
+ copy.
+ A
+
+
+model
+ reads
+ 20
+ million
+ in
+ a
+ few
+ months.
+
+
+The
+ author
+ earns
+ the
+ royalty
+ on
+ a
+ single
+
+
+copy
+ and
+ the
+ product
+ built
+ on
+ top
+ of
+ it
+
+
+can
+ be
+ worth
+ billions
+ perhaps.
+ Is
+ that
+
+
+really
+ the
+ same
+ as
+ me
+ personally
+ reading
+
+
+a
+ textbook?
+ You
+ could
+ make
+ a
+ decent
+ case
+
+
+that
+ it
+ isn't.
+ I'm
+ going
+ to
+ leave
+ that
+
+
+with
+ you
+ guys.
+ Either
+ way,
+ it's
+ the
+ same
+
+
+pattern.
+ Take
+ the
+ knowledge
+ now
+ and
+ let
+
+
+the
+ course
+ work
+ out
+ the
+ bill
+ later.
+
+
+And
+ think
+ about
+ who
+ wrote
+ most
+ of
+ that
+
+
+golden
+ list,
+ by
+ the
+ way.
+ Textbooks
+ come
+
+
+from
+ researchers
+ and
+ scientists,
+ people
+
+
+who
+ spend
+ their
+ careers
+ checking
+ their
+
+
+work
+ so
+ that
+ the
+ rest
+ of
+ us
+ could
+ trust
+
+
+it.
+ So
+ all
+ of
+ this
+ only
+ works
+ if
+ what
+
+
+they
+ wrote
+ down
+ is
+ actually
+ true.
+ But
+ is
+
+
+it?
+ I
+ can't
+ believe
+ we're
+ at
+ the
+ point
+
+
+where
+ we
+ have
+ to
+ actually
+ discuss
+ this
+
+
+part,
+ but
+ hey,
+ this
+ year
+ hasn't
+ failed
+
+
+to
+ surprise
+ us
+ yet.
+ We'll
+ get
+ into
+ all
+
+
+of
+ that
+ right
+ after
+ a
+ quick
+ word
+ from
+
+
+today's
+ video
+ sponsor,
+ PostHog.
+ More
+ and
+
+
+more
+ of
+ us
+ are
+ handing
+ real
+ work
+ to
+ AI
+
+
+agents,
+ and
+ when
+ an
+ agent
+ finishes,
+ it
+
+
+tells
+ you
+ that
+ it's
+ done.
+
+
+But
+ the
+ question
+ almost
+ nobody
+ asks
+ is,
+
+
+did
+ it
+ actually
+ do
+ it?
+ So
+ I
+ ran
+ a
+ little
+
+
+experiment.
+ I
+ built
+ a
+ small
+ AI
+ agent
+ and
+
+
+hooked
+ it
+ up
+ to
+ PostHog.
+ It
+ has
+ two
+
+
+versions
+ of
+ its
+ instructions.
+ Version
+ A
+
+
+gets
+ one
+ very
+ vague
+ sentence.
+ Version
+ B
+
+
+also
+ gets
+ today
+ date
+ and
+ the
+ rules.
+ I
+
+
+gave
+ both
+ versions
+ the
+ same
+ very
+ boring
+
+
+job,
+ read
+ a
+ messy
+ note
+ from
+ a
+ client
+
+
+call
+ and
+ log
+ every
+ to-do
+ in
+ it
+ as
+ a
+
+
+record
+ in
+ the
+ system.
+ There
+ are
+ two
+
+
+to-dos,
+ chase
+ an
+ unpaid
+ invoice
+ by
+
+
+Friday
+ and
+ send
+ over
+ a
+ quote.
+ Version
+ A
+
+
+tried
+ to
+ save
+ the
+ record,
+ the
+ system
+
+
+rejected
+ it,
+ and
+ it
+ just
+ gave
+ up.
+
+
+Neither
+ task
+ got
+ filed,
+ and
+ in
+ PostHog's
+
+
+AI
+ observability
+ feature,
+ we
+ can
+ see
+ why
+
+
+this
+ happened.
+ In
+ the
+ agent's
+ own
+ words,
+
+
+it
+ didn't
+ know
+ what
+ day
+ it
+ was.
+ And
+ this
+
+
+red
+ step
+ here
+ is
+ where
+ the
+ system
+
+
+rejected
+ Friday.
+ Now,
+ that
+ is
+ pretty
+
+
+helpful.
+ Version
+ B
+ got
+ the
+ same
+ note,
+
+
+and
+ this
+ time
+ both
+ to-dos
+ were
+ logged
+
+
+with
+ the
+ right
+ date
+ for
+ Friday.
+ It
+ did
+
+
+have
+ to
+ make
+ one
+ assumption
+ because
+ the
+
+
+note
+ never
+ says
+ which
+ currency
+ the
+ 4,000
+
+
+is
+ in.
+ It
+ assumed
+ pounds
+ and
+ it's
+ clear
+
+
+about
+ it.
+ And
+ in
+ the
+ trace,
+ you
+ can
+ see
+
+
+both
+ saves
+ going
+ through.
+ An
+ agent
+
+
+saying
+ done
+ is
+ a
+ claim,
+ not
+ a
+ result.
+ If
+
+
+you're
+ building
+ with
+ AI,
+ trace
+ one
+
+
+workflow
+ in
+ Posthog
+ and
+ open
+ the
+ next
+
+
+failure.
+ It's
+ free
+ to
+ start.
+ The
+ link
+ is
+
+
+in
+ the
+ description
+ below.
+ So,
+ AI
+ is
+
+
+running
+ on
+ borrowed
+ money
+ and
+ borrowed
+
+
+books,
+ but
+ can
+ we
+ actually
+ trust
+ the
+
+
+knowledge
+ it's
+ all
+ built
+ on?
+ A
+ group
+
+
+called
+ Blacklight,
+ which
+ screens
+
+
+published
+ research
+ for
+ errors,
+ searched
+
+
+the
+ data
+ behind
+ more
+ than
+ a
+ million
+
+
+scientific
+ papers.
+ This
+ is
+ a
+ serious
+
+
+deal.
+ They
+ found
+ 500
+ papers
+ where
+
+
+computer
+ generated
+ random
+ numbers
+ are
+
+
+presented
+ as
+ real
+ measurements
+ with
+ no
+
+
+note
+ saying
+ they
+ were
+ simulated.
+
+
+Some
+ of
+ them
+ have
+ hundreds
+ of
+ citations
+
+
+and
+ many
+ appear
+ in
+ big
+ journals
+ like
+
+
+Nature.
+ Now,
+ how
+ do
+ you
+ actually
+ catch
+
+
+that?
+ Well,
+ scientists
+ use
+ computers
+ to
+
+
+make
+ random
+ numbers
+ all
+ the
+ time,
+ and
+
+
+this
+ is
+ for
+ simulations,
+ for
+ testing
+ or
+
+
+placeholders.
+ This
+ is
+ a
+ completely
+
+
+normal
+ thing,
+ nothing
+ to
+ see
+ here.
+ But
+
+
+computer
+ random
+ numbers
+ are
+ not
+ actually
+
+
+random.
+ If
+ you
+ start
+ the
+ program
+ from
+
+
+the
+ same
+ setting
+ called
+ a
+ seed,
+ you
+ get
+
+
+exactly
+ the
+ same
+ list
+ every
+ single
+ time.
+
+
+Blacklight
+ searched
+ papers
+ raw
+ data
+ for
+
+
+those
+ exact
+ lists,
+ and
+ in
+ one
+ example,
+
+
+the
+ oxygen
+ readings
+ of
+ 15
+ athletes
+ in
+ a
+
+
+2026
+ paper
+ matched
+ the
+ numbers
+ that
+ a
+
+
+popular
+ coding
+ tool
+ produces
+ from
+ the
+
+
+seed
+ 42.
+
+
+Now,
+ of
+ course,
+ I
+ appreciate
+ the
+
+
+literary
+ nod
+ to
+ the
+ Hitchhiker's
+ Guide
+
+
+to
+ the
+ Galaxy.
+ Though,
+ of
+ course,
+ if
+
+
+you're
+ going
+ to
+ fabricate
+ human
+
+
+physiology,
+ you
+ could
+ at
+ least
+ change
+
+
+the
+ default
+ settings
+ so
+ you
+ don't
+ get
+
+
+caught
+ by
+ the
+ laziest
+ Easter
+ egg
+ in
+
+
+computer
+ science.
+
+
+I'm
+ just
+ saying.
+ The
+ chance
+ of
+ that
+
+
+happening
+ by
+ accident,
+ by
+ the
+ way,
+ is
+
+
+about
+ one
+ in
+ 10
+ to
+ the
+ power
+ of
+ 200.
+
+
+This
+ is
+ a
+ massive
+ number.
+ The
+ data
+ looks
+
+
+measured,
+ but
+ it
+ actually
+ came
+ out
+ of
+ a
+
+
+computer.
+
+
+Now,
+ to
+ be
+ fair,
+ of
+ course,
+ most
+ of
+ the
+
+
+matches
+ they
+ found
+ were
+ perfectly
+
+
+legitimate,
+ like
+ described
+ simulations,
+
+
+and
+ they
+ set
+ those
+ aside.
+ They
+ make
+ no
+
+
+about
+ intent,
+ and
+ some
+ could
+ just
+ be
+
+
+placeholders
+ somebody
+ forgot
+ to
+ swap
+
+
+out.
+ They
+ suggest
+ AI
+ might
+ make
+ this
+
+
+easier,
+ but
+ they
+ admit
+ that
+ part
+ of
+ it
+
+
+is
+ just
+ speculation.
+
+
+I
+ personally
+ don't
+ think
+ that
+ this
+ is
+ a
+
+
+matter
+ of
+ AI
+ or
+ even
+ a
+ matter
+ of
+
+
+technology.
+ I
+ think
+ this
+ is
+ a
+ matter
+ of
+
+
+scientific
+ trustworthiness
+ and
+
+
+credibility.
+ I
+ would
+ personally
+ never
+
+
+publish
+ a
+ paper
+ like
+ that
+ because
+ my
+
+
+literal
+ name
+ is
+ going
+ on
+ it.
+ But
+ if
+
+
+somebody
+ is
+ brave
+ enough
+ to
+ do
+ something
+
+
+like
+ that,
+ I
+ mean,
+ congratulations,
+ I
+
+
+guess.
+ This
+ isn't
+ a
+ new
+ thing,
+ by
+ the
+
+
+way,
+ but
+ the
+ share
+ of
+ affected
+ papers
+
+
+reportedly
+ doubled
+ in
+ the
+ last
+ year,
+ and
+
+
+that
+ spike
+ is
+ something
+ to
+ definitely
+ be
+
+
+concerned
+ about,
+ in
+ my
+ opinion.
+
+
+And
+ this
+ matters
+ right
+ now
+ a
+ massive
+
+
+deal
+ because
+ we
+ live
+ in
+ a
+ very
+
+
+precarious
+ time,
+ my
+ friends,
+ and
+ AI
+ is
+ a
+
+
+massive
+ change
+ that
+ is
+ happening
+ to
+ all
+
+
+of
+ us.
+
+
+Researchers
+ and
+ scientists
+ are
+ literally
+
+
+some
+ of
+ the
+ most
+ steady
+ people
+ you
+ can
+
+
+find
+ right
+ now
+ because
+ they
+ tend
+ to
+
+
+explore
+ things
+ from
+ multiple
+
+
+perspectives
+ and
+ not
+ get
+ bogged
+ down
+ by
+
+
+dogma
+ or
+ hype.
+ So
+ right
+ now,
+ more
+ than
+
+
+ever,
+ it's
+ important
+ that
+ we
+ stick
+ to
+
+
+those
+ scientific
+ principles
+ of
+
+
+scientific
+ honor.
+ If
+ the
+ people
+ who
+ are
+
+
+meant
+ to
+ check
+ the
+ hype
+ start
+ borrowing
+
+
+their
+ data,
+ who's
+ left
+ to
+ check
+
+
+anything?
+
+
+Completely
+ unrelated,
+ but
+ did
+ you
+ know
+
+
+that
+ wombats
+ poo
+ is
+ in
+ cubes?
+ The
+ people
+
+
+who
+ discovered
+ how
+ this
+ is
+ shaped
+ in
+
+
+their
+ intestines
+ actually
+ got
+ an
+ Ig
+
+
+Nobel
+ for
+ it.
+ Who'd
+ have
+ thought
+ the
+
+
+original
+ Minecraft
+ builders
+ were
+
+
+wombats,
+ you
+ know?
+ But
+ anyway,
+ trust
+ is
+
+
+the
+ one
+ thing
+ where
+ the
+ bill
+ has
+ already
+
+
+arrived
+ for
+ every
+ scientist
+ who
+ built
+ on
+
+
+those
+ papers,
+ which
+ leaves
+ the
+ last
+
+
+thing
+ you
+ can
+ borrow
+ when
+ everything
+
+
+else
+ is
+ stretched,
+ and
+ that
+ is
+ time.
+
+
+Let's
+ discuss
+ that.
+ I
+ say
+ this
+ because
+
+
+Microsoft
+ president
+ Brad
+ Smith
+ told
+
+
+Fortune,
+ I'm
+ quoting
+ him
+ here,
+ we're
+
+
+living
+ on
+ borrowed
+ time
+ or
+ just
+ slow
+
+
+walking,
+ if
+ you
+ will,
+ into
+ a
+ potential
+
+
+accident
+ or
+ catastrophe.
+
+
+He
+ said
+ the
+ most
+ likely
+ near-term
+
+
+accident
+ would
+ be
+ a
+ cyber
+ attack
+ on
+
+
+critical
+ infrastructure
+ like
+ the
+ water
+
+
+supply,
+ the
+ food
+ chain,
+ or
+ the
+
+
+electrical
+ grid,
+ and
+ that
+ it
+ could
+
+
+happen
+ within
+ 60
+ days.
+
+
+He
+ said
+ that
+ two
+ days
+ after
+ his
+ company
+
+
+asked
+ Congress
+ for
+ an
+ AI
+ law,
+ which
+ we
+
+
+covered
+ in
+ the
+ last
+ video.
+ I
+ think
+
+
+nothing
+ really
+ says
+ please
+ pass
+ my
+
+
+preferred
+ legislation
+ immediately,
+ quite
+
+
+like
+ slapping
+ a
+ countdown
+ timer
+ on
+
+
+civilization.
+ It's
+ basically
+ like
+ a
+
+
+flash
+ sale
+ for
+ the
+ end
+ of
+ the
+ world.
+
+
+Listen,
+ bro,
+ 60
+ days
+ are
+ going
+ to
+ come
+
+
+and
+ go.
+ Let's
+ just
+ see
+ what
+ happens,
+
+
+right?
+ At
+ this
+ point,
+ we've
+ been
+ told
+
+
+that
+ AI
+ is
+ going
+ to
+ kill
+ us
+ all
+
+
+repeatedly.
+ I'm
+ still
+ waiting
+ for
+ that
+
+
+to
+ happen,
+ and
+ I
+ still
+ have
+ no
+ idea
+ how
+
+
+it's
+ going
+ to
+ happen,
+ despite
+ having
+
+
+reviewed
+ the
+ literature
+ and,
+ of
+ course,
+
+
+continuing
+ to
+ do
+ so.
+ It
+ would
+ be
+ a
+ much
+
+
+more
+ substantial
+ conversation
+ if
+ they
+
+
+actually
+ told
+ me
+ how
+ it
+ would
+ happen.
+
+
+I'm
+ just
+ saying,
+ because
+ otherwise
+ I'm
+
+
+just
+ not
+ seeing
+ it.
+ And
+ the
+ people
+ who
+
+
+should
+ be
+ planning
+ for
+ it,
+ by
+ the
+ way,
+
+
+seem
+ to
+ be
+ waiting
+ instead.
+ In
+ the
+
+
+Financial
+ Times,
+ Gillian
+ Tett
+ pointed
+
+
+out
+ that
+ the
+ G20
+ only
+ developed
+ real
+
+
+teeth
+ after
+ the
+ 2008
+ financial
+ crisis
+
+
+scared
+ world
+ leaders
+ into
+ working
+
+
+together.
+
+
+She
+ suggests
+ we
+ might
+ need
+ another
+
+
+shock,
+ and
+ we'd
+ better
+ pray
+ it's
+ a
+
+
+Goldilocks
+ one,
+ just
+ hot
+ enough
+ to
+ be
+
+
+scary,
+ but
+ not
+ so
+ hot
+ that
+ it
+ destroys
+
+
+all
+ of
+ us.
+ So
+ the
+ plan
+ for
+ paying
+ back
+
+
+the
+ borrowed
+ time
+ is
+ apparently
+ to
+ wait
+
+
+for
+ a
+ disaster
+ of
+ exactly
+ the
+ right
+
+
+size,
+ and
+ of
+ course,
+ hope
+ that
+ it
+ lands
+
+
+on
+ somebody
+ else.
+ Now,
+ where
+ do
+ I
+ land
+
+
+on
+ all
+ of
+ this?
+ I
+ think
+ the
+ borrowing
+ on
+
+
+its
+ own
+ doesn't
+ scare
+ me,
+ but
+ what
+
+
+bothers
+ me
+ is
+ that
+ nobody
+ is
+ reading
+ the
+
+
+actual
+ bill.
+ The
+ money
+ costs
+ more,
+ the
+
+
+books
+ are
+ in
+ court,
+ the
+ trust
+ is
+ wearing
+
+
+thin,
+ and
+ the
+ only
+ safety
+ plan
+ on
+ offer
+
+
+is
+ hoping
+ for
+ the
+ right-sized
+ disaster.
+
+
+That's
+ why
+ I
+ think
+ it's
+ generally
+ good
+
+
+news
+ that
+ House
+ Democrats
+ released
+ an
+ AI
+
+
+Bill
+ of
+ Rights
+ this
+ week.
+ It
+ includes
+ a
+
+
+mandatory
+ review
+ before
+ frontier
+ models
+
+
+are
+ released
+ and
+ protection
+ from
+ data
+
+
+centers
+ pushing
+ up
+ your
+ utility
+ and
+
+
+water
+ bills.
+ It's
+ a
+ policy
+ framework
+
+
+that
+ doesn't
+ create
+ legal
+ requirements
+
+
+by
+ itself,
+ and
+ the
+ House
+ plans
+ to
+ vote
+
+
+on
+ it
+ as
+ a
+ resolution
+ early
+ in
+ the
+ next
+
+
+Congress.
+ And
+ my
+ friends,
+ given
+ the
+
+
+very,
+ very
+ low
+ level
+ of
+ regulation
+ that
+
+
+we
+ have
+ right
+ now,
+ I
+ don't
+ even
+ care
+ if
+
+
+we
+ get
+ it
+ wrong
+ the
+ first
+ time.
+ I
+ just
+
+
+want
+ to
+ have
+ something
+ in
+ place.
+ And
+ I
+
+
+know
+ that
+ that
+ is
+ a
+ dangerous
+ statement
+
+
+to
+ make
+ because
+ it's
+ possible
+ that
+ we
+
+
+just
+ completely
+ overshoot
+ it,
+ maybe
+ over
+
+
+tighten
+ it
+ and
+ stifle
+ innovation.
+ I'm
+
+
+very
+ well
+ aware
+ of
+ this.
+ But
+ when
+ it
+
+
+comes
+ to
+ regulation,
+ it's
+ all
+ about
+
+
+finding
+ the
+ right
+ balance
+ between
+
+
+overregulating
+ and
+ stifling
+ innovation
+
+
+and
+ at
+ the
+ same
+ time
+ making
+ sure
+ that
+
+
+we're
+ actually
+ doing
+ it
+ safely.
+ This
+ is
+
+
+something
+ that
+ I
+ spoke
+ about
+ in
+ my
+
+
+course,
+ by
+ the
+ way,
+ which
+ I've
+ just
+
+
+completed
+ finally.
+ So
+ if
+ you
+ want
+ to
+ be
+
+
+on
+ the
+ mailing
+ list
+ to
+ get
+ a
+ discount
+
+
+the
+ moment
+ it
+ launches,
+ please
+ just
+ put
+
+
+your
+ email
+ down
+ and
+ link
+ in
+ the
+
+
+description
+ below.
+
+
+Buy
+ now,
+ pay
+ later
+ only
+ works
+ if
+
+
+somebody
+ eventually
+ pays.
+ Right
+ now,
+ the
+
+
+AI
+ industry
+ has
+ bought
+ an
+ awful
+ lot
+ and
+
+
+somebody
+ still
+ needs
+ to
+ make
+ sure
+ that
+
+
+this
+ bill
+ is
+ not
+ quietly
+ sent
+ to
+ us.
+
+
+If
+ you
+ want
+ to
+ see
+ what
+ happened
+ the
+
+
+last
+ time
+ the
+ whole
+ industry
+ panicked
+
+
+about
+ AI
+ breaking
+ encryption
+ and
+ who
+
+
+actually
+ kept
+ their
+ head,
+ I
+ cover
+ this
+
+
+in
+ this
+ video
+ that
+ I'm
+ linking
+ here
+ on
+
+
+your
+ screen.
+ Thank
+ you
+ so
+ much
+ for
+
+
+watching.
+ I'll
+ see
+ you
+ all
+ in
+ the
+ next
+
+
+one.
