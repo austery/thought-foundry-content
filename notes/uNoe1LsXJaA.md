@@ -5,17 +5,26 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=uNoe1LsXJaA
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - growth-culture
+  - economic-stagnation
+  - openness-vs-control
+  - global-markets
+  - economic-history
+title: 增长文化：中国经济的长期停滞与全球竞争力
+summary: 本期节目探讨诺贝尔经济学奖得主乔·穆古尔的研究，分析中国经济面临的长期停滞风险，并将其与欧洲‘增长文化’的历史发展进行对比。讨论开放性、知识追求及国家控制在经济发展中的作用，并展望中国在全球市场中的位置。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
-people: []
-companies_orgs: []
+people:
+  - Joe Moghul
+companies_orgs:
+  - China
+  - United States
+  - Europe
 products_models: []
 media_books: []
 status: evergreen

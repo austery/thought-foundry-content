@@ -5,19 +5,26 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=eXv8_lCFj94
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+- canada
+- censorship
+- digital
+- geopolitical
+- great-firewall
+title: “完美独裁”的裂痕：论“墙国”公民的翻墙自救与精神觉醒
+summary: 本文深入探讨了中国“防火长城”背后的“完美独裁”体制。文章引用了学者斯坦·林根的“管控专制”概念，剖析了该体制如何通过信息控制实现自我维系。文章区分了“身在奴役”与“心在奴役”两种状态，强调“翻墙”不仅是技术突破，更是追求思想自由、摆脱精神奴役的自救行为。最后，文章借用莱昂纳德·科恩的名言“万物皆有裂痕，光才能照进来”，指出即使在严密的控制下，裂痕依然存在，为希望和改变提供了可能。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: geopolitics
+area: "geopolitics"
 project: []
 people: []
 companies_orgs: []
 products_models: []
-media_books: []
+media_books:
+- 'The Perfect Dictatorship: China in the 21st Century'
+- Anthem
 status: evergreen
 ---
 大家好，据说呢，中国有一亿多人翻墙出来看世界。最近呢，党国展开清网活动，很多翻墙软件失灵，墙暂时翻不成了。说翻不成墙是暂时的，因为技术问题呢，永远都是道高一尺，魔高一丈。翻墙软件更新以后呢，就又可以翻了。建墙是中国的悠久传统，也是中国人最擅长的绝活。古代中国人建长城，从秦始皇一直建到明朝。互联网时代呢，中国又在网上建墙，被外界称为“the great firewall”网上的防火长城。这道网上防火长城呢，把中国跟世界隔开，把中国互联网变成了一个大局域网。中国人要想看世界，要想使用真正的互联网，不得不翻墙。

@@ -5,14 +5,19 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=rUO7BXieJOc
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - deflation-spiral
+  - economic-imbalance
+  - welfare-state-trap
+  - wealth-redistribution
+  - industrial-overcapacity
+title: 防范假想的“福利陷阱”却坠入通缩深渊：中国体制内学者的宏观经济谏言与分配结构危机
+summary: 本文基于2026年5月中国最新宏观经济数据，深入剖析了中国经济结构严重失衡与通货紧缩的深层机理。文章指出，决策层因过度防范虚构的“福利主义养懒汉”假想敌，系统性地压低居民福利与消费占比，反而将中国经济推入生产过剩与消费萎缩的“习氏陷阱”。结合刘世锦、黄海洲等体制内专家的公开呼吁，探讨了中国通过利率压制和户籍制度收割居民财富并补贴生产端的运作模式，阐明了分配制度改革对走出通缩的决定性意义。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: macro-economy
+area: geopolitics
 project: []
 people: []
 companies_orgs: []

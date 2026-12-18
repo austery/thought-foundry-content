@@ -5,19 +5,29 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=aFdxIrD37xQ
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - entrepreneurship
+  - venture-capital
+  - state-capitalism
+  - economic-comparison
+  - artificial-intelligence
+title: 中美创业精神的冰火两重天：美国全民创业潮与中国“国家风投”的路径对决
+summary: 本文深度解析2026年7月中美经济的强烈反差。美国在AI浪潮与强劲个人消费的支撑下，迎来历史性的全民创业热潮与工作范式革命；而中国面临内需疲软与民间投资断崖式下跌，政府被迫下场充当“开拓型风险投资家”，试图以行政指标驱动的引导基金托底硬科技，却在无形中通过低价开源模型补贴了美国的创业者。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: business-entrepreneurship
+area: finance-wealth
 project: []
 people: []
-companies_orgs: []
-products_models: []
-media_books: []
+companies_orgs:
+  - Anthropic
+products_models:
+  - Claude
+media_books:
+  - 纽约时报
+  - 华尔街日报
+  - 经济学人
 status: evergreen
 ---
 大家好，一转眼呢，七月份都快过完了。今年这个七月不太太平。进入七月份以后呢，中国体制内外的学者、中英文各大媒体都在聚焦中国和美国的经济问题。上半年中国的经济数据出来以后呢，连体制内的学者都绷不住了，纷纷出来喊话，呼吁扩大内需救经济。到了月底呢，连中国首席经济学家习近平博士他也绷不住了，在七月二十四号的党外人士座谈会上呢，公开承认中国经济遇到了困难。七月三十号呢，中央开政治局会议，虽然新华社的报道都是唱主旋律，但是字里行间呢，你可以感受到，中国在内需、就业、营商环境、债务还有房地产方面呢，问题重重。

@@ -5,19 +5,33 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=VcQHigpAWOE
 speaker: 徒步的騎手•劉宗坤
-tags: []
-title: ''
-summary: ''
+tags:
+  - second-amendment
+  - gun-rights
+  - legal-history
+  - american-politics
+  - constitutional-law
+title: 美国宪法第二修正案：枪支权利的塑造与争议
+summary: 本期节目深入探讨美国宪法第二修正案的历史沿革、法律解释的演变及其对美国社会和政治的深远影响。分析了枪支管控的争议、关键判例的形成，以及持枪权在美国文化中的核心地位。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: politics-society
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - Charlie Kirk
+  - Antonin Scalia
+  - Elena Kagan
+  - Dick Heller
+  - Adam Winkler
+  - Richard Posner
+companies_orgs:
+  - NRA
+  - ABA
 products_models: []
-media_books: []
+media_books:
+  - 'The Second: Race and Guns in a Fatally Polarized America'
 status: evergreen
 ---
 各位好，今天说说枪。枪是美国政治、美国社会的特有主题。上周呢，美国保守派活动人士查理·克尔克被刺杀。他在犹他州一所大学演讲的时候，凶手从两百码以外开枪，击中了他的颈部，不久宣布死亡。查理·克尔克生前曾经大力支持民众拥有枪支，支持宪法第二修正案。二零二三年三月末，田纳西纳什维尔市发生校园枪击案，三名九岁的学童还有三名老师遇害。一周以后呢，查理·克尔克也是在犹他州，当时是在犹他州的盐湖城演讲。有位观众问他，每年有很多人被枪打死，这种代价是不是值得？查理·克尔克回答说：“I think it's worth to have a cost of unfortunately some gun deaths every single year, so that we can have the Second Amendment。每年都有人被枪打死，我认为不幸的是，这个代价值得。我们这样才能拥有第二修正案。
