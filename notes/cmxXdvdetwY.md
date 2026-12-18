@@ -5,14 +5,18 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=cmxXdvdetwY
 speaker: 睡前消息
-tags: []
-title: ''
-summary: ''
+tags:
+  - macro-policy
+  - fiscal-pressure
+  - social-governance
+  - cultural-industry
+title: 中央经济工作会议前瞻、出口退税调整及多地政策执行争议
+summary: 文章汇总了中央经济工作会议前瞻、出口退税制度调整、山东多地人才补贴拖欠及供暖延误事件，以及校园管理争议和“文艺两新”群体任职现象，涵盖宏观政策、财政压力与社会治理等多领域动态。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: politics-society
+area: society-thinking
 project: []
 people: []
 companies_orgs: []

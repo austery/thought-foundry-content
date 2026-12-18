@@ -5,19 +5,33 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=2zplQdnphJE
 speaker: TED
-tags: []
-title: ''
-summary: ''
+tags:
+  - decentralization
+  - ai-ethics
+  - governance
+  - human-agency
+title: Vitalik Buterin 探讨以太坊的去中心化治理与 AI 辅助决策
+summary: Vitalik Buterin 在 TED2026 访谈中阐述以太坊旨在实现“无支配的合作”，通过抗审查协议与活跃社区结合来治理。他主张利用 AI 解决注意力瓶颈并保护隐私，但强调 AI 应作为延伸人类判断的工具，而非取代人类主体性，提倡“AI 加人类”的协作模式。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: philosophy-wisdom
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
-products_models: []
-media_books: []
+people:
+  - Vitalik Buterin
+  - Divya Siddarth
+  - Audrey Tang
+companies_orgs:
+  - Ethereum Foundation
+  - TED2026
+products_models:
+  - GPT-5.4
+  - Claude Mythos
+  - Claude Opus
+media_books:
+  - Federalist Papers
+  - Indian Constitution
 status: evergreen
 ---
 ### 以太坊试图解决的核心问题

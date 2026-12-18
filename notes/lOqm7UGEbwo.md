@@ -5,19 +5,43 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=lOqm7UGEbwo
 speaker: Latent Space
-tags: []
-title: ''
-summary: ''
+tags:
+  - biological-modeling
+  - drug-discovery
+  - ai-in-science
+  - biotech-economics
+title: Shri Kosuri 谈生物学建模局限、药物研发经济学与 Octant Bio 愿景
+summary: Octant Bio CEO Shri Kosuri 指出生物学具有涌现性复杂性，现有模型难以解决药物研发问题。他批评盲目追求数据而忽视模型实用性的现象，强调药物研发需解决生物学风险、疗效优势及商业壁垒。Kosuri 呼吁改善行业财务回报机制，并邀请人才加入 Octant 解决长周期科学难题。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: ai-ml
+area: tech-engineering
 project: []
-people: []
-companies_orgs: []
-products_models: []
-media_books: []
+people:
+  - Shri Kosuri
+companies_orgs:
+  - Octant Bio
+  - Octin Bio
+  - Octon
+  - George Church 实验室
+  - UCLA
+  - Regeneron
+  - Vertex
+  - AbbVie
+  - Benchling
+  - Cursor
+  - Sphinx
+products_models:
+  - Open ADMET
+  - Open Admin
+  - T7 噬菌体基因组
+  - GLP-1
+  - Dan Clarks
+  - AirPods
+media_books:
+  - Lewis Carroll 地图故事
+  - 博尔赫斯《论科学的精确性》
 status: evergreen
 ---
 <!-- chunk 1/3 -->

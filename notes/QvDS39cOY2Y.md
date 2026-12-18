@@ -5,18 +5,30 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=QvDS39cOY2Y
 speaker: TVO Today
-tags: []
-title: ''
-summary: ''
+tags:
+  - sovereign-wealth-fund
+  - public-investment
+  - indigenous-economy
+  - fiscal-policy
+title: 加拿大强国基金争议：债务融资主权财富基金与原住民基金经验对比
+summary: 文章探讨了加拿大拟设立的250亿美元“加拿大强国基金”，该基金通过借款融资而非资源收入。专家批评其与传统主权财富基金模式不符，并指出其可能掩盖监管和税收问题。同时，节目对比了安大略省原住民部族主权财富基金通过债务融资的经验，讨论了其潜在风险与治理结构。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: investment-assets
+area: finance-wealth
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - Canada Strong Fund
+  - CD Howe Institute
+  - Macdonald-Laurier Institute
+  - Ontario First Nation Sovereign Wealth Fund
+  - Six Nations
+  - Bridgewater Associates
+  - Bank of Montreal
+products_models:
+  - Canada Strong Notes
 media_books: []
 status: evergreen
 ---

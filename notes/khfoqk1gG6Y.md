@@ -5,19 +5,28 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=khfoqk1gG6Y
 speaker: 天下文化
-tags: []
-title: ''
-summary: ''
+tags:
+  - us-dollar
+  - ai-strategy
+  - supply-chain
+  - risk-management
+  - global-finance
+title: 美元霸权、AI机遇与台湾供应链安全的对话
+summary: 多位发言者探讨美元霸权的历史与未来，预测其市场份额将因危机而下降。同时讨论台湾在AI浪潮中的战略机遇，强调需通过风险管理、实业厚植和保持流动性来应对不确定性，并指出台湾当前是局势的大赢家。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: investment-assets
+area: finance-wealth
 project: []
-people: []
-companies_orgs: []
+people:
+  - John Connally
+  - Magnus Carlsen
+companies_orgs:
+  - Mega Securities
 products_models: []
-media_books: []
+media_books:
+  - 我们的美元，你们的问题
 status: evergreen
 ---
 **[Speaker 2]**: 当时的财政部长叫 John Connally，就讲的这句话：美元是我们的，但是产生的问题是你们的。

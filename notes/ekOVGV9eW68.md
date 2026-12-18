@@ -5,19 +5,51 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=ekOVGV9eW68
 speaker: 小翠時政財經
-tags: []
-title: ''
-summary: ''
+tags:
+  - monetary-policy
+  - semiconductor-industry
+  - ai-infrastructure
+  - geopolitical-risk
+  - market-analysis
+title: 2026年12月9日时政财经综述：美联储议息、英伟达走私案进展与AI算力趋势
+summary: 文章报道2026年12月9日宏观动态，包括美国司法部追加起诉英伟达芯片走私案相关人员、CIA介入中美AI情报竞赛，以及美联储议息会议前的市场博弈。同时分析美股半导体板块走势，反驳SEMI analysis关于算力需求见顶的看空观点，并提及苹果智能家居计划及中国AI视频生成模型进展。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: investment-assets
+area: finance-wealth
 project: []
 people: []
-companies_orgs: []
-products_models: []
-media_books: []
+companies_orgs:
+  - 英伟达
+  - 超微电脑
+  - Megaspeed
+  - 美国司法部
+  - 美国中央情报局
+  - 路透社
+  - 美联储
+  - 美光科技
+  - SEMI analysis
+  - SpaceX
+  - OpenAI
+  - Meta
+  - Salesforce
+  - 阿里巴巴
+  - 苹果
+products_models:
+  - 英伟达芯片
+  - HBM
+  - Rubin
+  - Grok
+  - ChatGPT
+  - Claude Code
+  - happywen
+  - HomePod
+media_books:
+  - 华盛顿邮报
+  - The Information
+  - CNBC
+  - Truth Social
 status: evergreen
 ---
 <!-- chunk 1/2 -->

@@ -5,18 +5,27 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=pRXMqm5bMFk
 speaker: The Knowledge Project Podcast
-tags: []
-title: ''
-summary: ''
+tags:
+  - management-philosophy
+  - decision-making
+  - startup-motivation
+  - operational-efficiency
+  - leadership-lessons
+title: 特斯拉高管分享：从埃隆·马斯克的管理哲学到创业动机演变
+summary: 文章记录了前特斯拉高管回顾在特斯拉及SpaceX的工作经历。内容涵盖埃隆·马斯克强调的速度优势、扁平化沟通及“以终为始”的决策原则，通过Model X鹰翼门治具案例展示快速解决问题。同时，作者分享了从追求财富到重视创造就业和个人满足感的动机转变，以及面对重大技术挑战的创业理念。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: career-development
+area: work-career
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - Tesla
+  - SpaceX
+  - DVX
+products_models:
+  - Model X
 media_books: []
 status: evergreen
 ---

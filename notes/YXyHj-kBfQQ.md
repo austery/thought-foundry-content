@@ -5,18 +5,54 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=YXyHj-kBfQQ
 speaker: 小翠時政財經
-tags: []
-title: ''
-summary: ''
+tags:
+  - ai-debt-risk
+  - semiconductor-cycle
+  - data-center
+  - market-valuation
+  - us-china-tech
+title: 2026年11月27日宏观时政与资本市场分析：AI债务风险、存储芯片估值及中美科技动态
+summary: 文章分析2026年11月27日宏观局势，指出美国GDP修正及通胀数据，警示华尔街炒作AI企业债务风险（CDS）。评估存储芯片股（美光、铠侠）被错杀，认为东南亚数据中心禁令对英伟达影响有限。提及中国A股救市及大模型受算力限制延期，并讨论马斯克向美国儿童赠送SpaceX股票以笼络民心。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: investment-assets
+area: finance-wealth
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - 英伟达
+  - 美光
+  - 铠侠
+  - 三星
+  - 微软
+  - 谷歌
+  - 亚马逊
+  - OpenAI
+  - Anthropic
+  - 智谱
+  - 月之暗面
+  - 字节跳动
+  - 阿里巴巴
+  - 腾讯
+  - 摩根士丹利
+  - 标普
+  - 穆迪
+  - 中央汇金
+  - SpaceX
+  - 戴爾
+  - 超微电脑
+  - 贝恩资本
+  - 星雲
+  - POTR
+  - Lights
+  - 雪芙蓉
+  - 沃爾瑪
+products_models:
+  - H100
+  - Gemini
+  - Claude
+  - 大模型
 media_books: []
 status: evergreen
 ---

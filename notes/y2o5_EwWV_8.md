@@ -5,18 +5,33 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=y2o5_EwWV_8
 speaker: Best Partners TV
-tags: []
-title: ''
-summary: ''
+tags:
+  - physical-ai
+  - engineering-design
+  - manufacturing
+  - large-language-models
+title: 貝佐斯解釋 Prometheus 物理人工智慧：從符號操縱到實體工程
+summary: 傑夫·貝佐斯介紹其投資的 Prometheus 公司，該公司致力於開發「物理人工智慧」，旨在解決大型語言模型無法處理的實體工程問題。通過數值模擬和神經代理模型，該工具能大幅縮短設計週期，並探討了其在製造業的商業模式及數據信任問題。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: ai-application
+area: tech-engineering
 project: []
-people: []
-companies_orgs: []
-products_models: []
+people:
+  - 傑夫·貝佐斯
+  - 維韋克
+  - 羅斯
+  - Jivik
+companies_orgs:
+  - Prometheus
+  - 亞馬遜
+  - 藍色起源
+  - Frontier Labs
+  - 噴射推進實驗室
+  - Isomorphic Labs
+products_models:
+  - 火星直升機
 media_books: []
 status: evergreen
 ---

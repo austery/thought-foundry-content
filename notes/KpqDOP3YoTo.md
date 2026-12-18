@@ -5,18 +5,28 @@ guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=KpqDOP3YoTo
 speaker: Latent Space
-tags: []
-title: ''
-summary: ''
+tags:
+  - ai-services
+  - company-strategy
+  - hiring
+  - m&a
+  - applied-ai
+title: Ode 播客：从产品创业到万亿美元规模服务公司的转型与招聘愿景
+summary: Ode 团队在播客中分享了从 LiveRamp 背景出发，由产品思维转向打造万亿美元规模 AI 服务公司的历程。他们解释了选择 Anthropic 生态的原因，介绍了通过并购（如 Casper Studios）扩展服务线的策略，并强调正在寻找具备创业背景、渴望在应用 AI 领域顶尖的通用型工程师。
 insight: ''
 draft: true
 series: ''
-category: ''
-area: ''
+category: ai-application
+area: tech-engineering
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - Ode
+  - LiveRamp
+  - Anthropic
+  - Casper Studios
+products_models:
+  - Claude Code
 media_books: []
 status: evergreen
 ---
