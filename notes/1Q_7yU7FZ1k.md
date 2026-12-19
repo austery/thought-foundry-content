@@ -6,354 +6,1370 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=1Q_7yU7FZ1k
 speaker: a16z
 tags:
-  - hardware-architecture
-  - memory-wall
-  - datacenter-infrastructure
-  - energy-capacity
-title: 英特尔前CEO帕特·基辛格深度对话：为什么现在是硬件创新的黄金时代？
-summary: 英特尔前CEO帕特·基辛格深入剖析算力、芯片与硬件创新的未来。从EDA演进与芯片设计周期，到内存墙危机、铁电新型存储与硅光互连，再到数据中心面临的严峻能源瓶颈与AI代理基础设施，系统阐明为何物理层创新正迎来文艺复兴。
+  - ai-infrastructure
+  - memory-innovation
+  - virtualization
+  - power-constraints
+title: Pat Gelsinger 探讨 AI 基础设施瓶颈：电力、内存创新与虚拟化重构
+summary: Pat Gelsinger 与 A16Z 主持人讨论 AI 基础设施的瓶颈，指出电力容量成为经济容量的关键约束。他预测三十年未见的内存创新即将突破，并探讨在 AI 智能体主导的未来，如何重构虚拟化技术以管理智能体集群。
 insight: ''
 draft: true
 series: ''
-category: architecture
+category: tech-trends
 area: tech-engineering
 project: []
-people: []
+people:
+  - Pat Gelsinger
+  - Raghu Ragaram
+  - Guido Abenzeller
 companies_orgs:
   - Intel
   - VMware
   - Playground Global
+  - Andreessen Horowitz
 products_models: []
 media_books: []
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Pat Gelsinger
+    role: guest
+    evidence: Hey, thank you, Raghu. Great to be with you and Guido.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Guido Abenzeller
+    role: host
+    evidence: I had the same experience when I was teaching at Stanford.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: Raghu Ragaram
+    role: host
+    evidence: Or are we in a world where partly because of what Guido talked about
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: narrator
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-### 序幕：硬件创新的文艺复兴与能源瓶颈
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Pat Gelsinger (Guest): "Hey, thank you, Raghu. Great to be with you and Guido."
+> - Part 1 Speaker 2 → Guido Abenzeller (Host): "I had the same experience when I was teaching at Stanford."
+> - Part 1 Speaker 3 → Raghu Ragaram (Host): "Or are we in a world where partly because of what Guido talked about"
+> - Part 1 Speaker 4 → Narrator
+> - Part 2 Speaker 1 → Host
+> - Part 2 Speaker 2 → Host
+> - Part 2 Speaker 3 → Guest
 
-**帕特·基辛格**: 在人工智能驱动的数字经济时代，**能源容量**已经直接等同于**经济容量**。如果你无法获得足够的电力供应，那么在数据中心建造一座大楼并采购100万块GPU又有什么意义呢？由于能源极度短缺，许多大型数据中心项目的违约与延期率正在不断攀升。
+<!-- chunk 1/2 -->
 
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: In the digital AI era, energy capacity equals economic capacity. If you cannot provide power, what is the point of constructing a massive datacenter building and purchasing a million GPUs? Because of severe energy shortages, project default rates for datacenters are heading higher and higher.
-
+**[Speaker 1]**: 在AI数字时代，能源容量就等于经济容量。如果我无法给它们供电，为什么要建一个新的数据中心、买一百万块GPU呢？你会看到越来越多的这类数据中心项目发生违约，因为电力根本跟不上。
+<details><summary>Original English</summary>
+**[Speaker 1]**: In an AI digital age, energy capacity equals economic capacity. Why build a new data center and buy a million GPUs if I can't power them? You're going to see more and more defaults happening on many of those data center projects because the energy won't be there.
 </details>
 
-**拉古·拉古拉姆**: 我们正在见证整个计算堆栈的剧烈重构。以前设计一个服务器机架可能需要耗费数月甚至更长时间，而如今真正的瓶颈正在从纯芯片架构转移到电力、互连与系统级集成。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: We are seeing a complete reshaping across the compute stack. Designing a rack used to take months, but today the real bottlenecks are moving from pure chip architectures toward power, interconnects, and total systems integration.
-
+**[Speaker 2]**: 每当你有了能让某件事变得容易的技术，那就意味着瓶颈转移到了别的地方。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Whenever you have the technology to make something easy, that means the bottleneck moves somewhere else.
 </details>
 
-**帕特·基辛格**: 没错。大约25到30年前，业界就宣称铜互连的时代即将终结，存储创新的极限也已来临，但工程技术的演进一次次打破了预期。对于硬件研发者而言，当前的环境绝非修修补补，而是一场名副其实的**硬件文艺复兴**。市面上涌现了上百家AI推理加速芯片初创公司，虽然最终行业会不可避免地经历洗牌与整合，但整个底层物理体系的重塑才刚刚拉开序幕。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Exactly. Thirty years ago, people declared that copper was dead and memory innovation was hitting a brick wall, but engineering continued to push forward. For hardware leaders, this is truly a renaissance. We've seen roughly a hundred AI accelerator and inference processor startups emerge. While consolidation is inevitable, the complete reinvention of physical systems has only just begun.
-
+**[Speaker 1]**: 现在不再有什么“芯片”了，而是一个机架。我花了三个月来设计它，但要九个月后我才能真正开始使用它。过去三十年里，你到底见过多少种重大的新型内存？三十年来第一次，内存创新离我们很近了。大约二十五年前我就宣告了铜的死亡。最终，对于我们所有做硬件的人来说，我都会是对的。这就像一场文艺复兴就摆在眼前。AI推理加速芯片，我敢说我甚至都没认全。话说你们干嘛要投那么多这类公司啊？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Nothing's a chip anymore. It's a rack. It took me three months to design it, but it's nine months until I can actually start to use it. Exactly how many major new memories have you had over the last thirty years? Memory innovation for the first time in thirty years is nigh upon us. I declared the death of copper about twenty-five years ago. Eventually, I'll be right for all of us hardware guys. This is like Renaissance in front of it. AI inference accelerator chips, and I'm sure I don't even know them all. Why are you guys funding so many of those anyways?
 </details>
 
-### 从技术学徒到486首席架构师的早期岁月
-
-**拉古·拉古拉姆**: 今天我们非常荣幸邀请到了一位德高望重的重磅嘉宾、我的挚友兼前老板——**帕特·基辛格（Pat Gelsinger）**。帕特目前是**Playground Global**的普通合伙人，但他更为人熟知的身份是**英特尔前首席执行官兼首任首席技术官**，以及**VMware**的前任首席执行官。帕特，非常欢迎你！
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: We have a very distinguished guest today, a dear friend and my former boss, Pat Gelsinger. Pat is currently a General Partner at Playground Global, but is renowned throughout the industry as former CEO and the first CTO of Intel, as well as former CEO of VMware. Welcome, Pat!
-
+**[Speaker 3]**: 你也投了不少嘛。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You've won the fair share too.
 </details>
 
-**帕特·基辛格**: 嘿，谢谢拉古！很高兴能和你还有**圭多·阿彭策勒（Guido Appenzeller）**坐在一起。回到这里感觉就像回家一样亲切。看到你们依然精力充沛，真是太棒了。让我们直接切入正题吧！
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Hey, thank you, Raghu! It's great to be here with you and Guido. It feels like old times and feels like coming home. You guys haven't changed a bit and look full of energy. Let's get right into it!
-
+**[Speaker 2]**: 从历史上看，从来没有任何一个行业有过一百家相互竞争的处理器厂商。这只是暂时的吗？它会重新收敛到少数几家吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Historically, there have not been a hundred competing processor vendors in any industry ever. Is this a temporary thing? It'll convert back to a view?
 </details>
 
-**拉古·拉古拉姆**: 让我们先从你早年在英特尔的传奇经历聊起。如今许多年轻人都在讨论早期职业发展，而你当年的路径非常独特——你来自一所职业技术学校，18岁就加入了英特尔，开启了不可思议的工程生涯。能和我们分享一下当年的经历吗？
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: Let's start with your early career at Intel. A lot of young people talk about career journeys today, but yours was truly remarkable: you went to a technical vocational institute, and by 18 you were already working at Intel. What was that experience like?
-
+**[Speaker 1]**: 我把它看作——
+<details><summary>Original English</summary>
+**[Speaker 1]**: I see it as-
 </details>
 
-**帕特·基辛格**: 回想起来真是一段不可思议的奇遇。我16岁时机缘巧合获得了一笔奖学金，进入了一所技术学院。完成了一年半的密集课程后，18岁的我甚至从未坐过飞机，就接受了英特尔面试官罗恩·史密斯（Ron Smith）的面试。我是第12位应试者，当时的我年轻气盛、充满自信，最终成功入职。此后英特尔资助我完成了学士、硕士乃至博士阶段的核心课程。白天在实验室攻关第一线工程难题，晚上去大学研读微架构理论，理论与实战紧密交织，那是我能想象到的最完美的职业开局。
+**[Speaker 4]**: AI正在加快芯片的设计速度。但实际上，制造它们、给它们供电以及把它们连接起来，可能正变得越来越难。在本期节目中，A16Z的Raghu Ragaram和Guido Abenzeller与Playground Global的普通合伙人、英特尔（Intel）和VMware前CEO Pat Gelsinger坐下来，探讨AI基础设施的下一个瓶颈。Pat带我们回顾了他早期设计英特尔处理器的日子，那时工程师们正在亲手发明制造芯片所需的工具。他解释了为什么AI今天可能带来类似的转变，
 
-<details>
-<summary>Original English</summary>
+即便制造周期、内存带宽和电力正成为更严峻的约束。他们还辩论了专用AI芯片的爆发是否会持续，为什么Pat相信内存创新终于接近突破，以及光网络（optical networking）会如何改变AI集群的架构。回顾他们在VMware共事的经历，他们最后留下了一个问题：在一个以AI智能体（AI agents）而非人类为主要用户的世界里，重新构建虚拟化会是什么样子？
+<details><summary>Original English</summary>
+**[Speaker 4]**: AI is making it faster to design chips. But actually building them, powering them, and connecting them may be getting harder. In this episode, A16Z's Raghu Ragaram and Guido Abenzeller sit down with Pat Gelsinger, general partner at Playground Global and former CEO of Intel and VMware to discuss the next bottlenecks in AI infrastructure. Pat takes us back to his early days designing Intel's processors, when engineers were inventing the tools they needed to build the chips themselves. He explains why AI could bring a similar shift today,
 
-**Pat Gelsinger**: Looking back, it was truly magical timing. When I was 16, I won a scholarship to a technical institute. After a year and a half of coursework, at age 18—having never even flown on an airplane before—I was interviewed by Intel's Ron Smith. I was the twelfth candidate, aggressive and arrogant, and got hired. Intel supported my bachelor's, master's, and doctoral coursework. Studying microarchitecture theory by night and practicing chip design on the frontlines by day was the best career start imaginable.
-
+even as manufacturing timelines, memory bandwidth, and power become harder constraints. They also debate whether the explosion of specialized AI chips will last, why Pat believes memory innovation is finally approaching a breakthrough, and how optical networking could change the architecture of AI clusters. In drawing on their shared history at VMware, they close with a question: What would it look like to rebuild virtualization for a world where AI agents, rather than humans, are the primary users?
 </details>
 
-**圭多·阿彭策勒**: 那真是一个波澜壮阔的时代。你在斯坦福大学求学期间，正是现代计算机体系结构理论大爆发的阶段，你直接与很多学界先驱交流，并将学术突破直接带回了英特尔的芯片设计中。
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: That was an extraordinary era. While taking classes at Stanford, you were right at the epicenter of the revolution in computer systems architecture, engaging directly with academic pioneers and bringing those insights straight into Intel's silicon.
-
+**[Speaker 3]**: 今天我们请到了备受尊敬的嘉宾、挚友兼前老板，Pat Gelsinger先生。欢迎你，Pat。Pat目前是Playground Global的普通合伙人。不过在业界，你最广为人知的是领导英特尔、担任英特尔CEO，当然还有领导VMware以及许多其他成就。欢迎。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I'm here with our esteemed guest and dear friend and former boss, Mr. Pat Gelsinger. Welcome, Pat. Pat is currently the general partner at Playground Global. But as you are very, very well-known in the industry for leading Intel, for being the CEO of Intel, of course, leading VMware and many other things. So, welcome.
 </details>
 
-**帕特·基辛格**: 确实如此。当时斯坦福大学的教授们正在探讨超前进位加法器等前沿逻辑设计，甚至计划将其写入教科书。而我们在开发**Intel 386**和后来的**Intel 486**时，就已经在实际芯片中落地了超前进位和内置自测试（BIST）技术。我的导师爱德华·麦克劳斯基（Edward McCluskey）教授是数字逻辑测试领域的泰斗。在硅谷，学术界的前沿研究与工业界的芯片研发就像同一股激流，初创企业与巨头相互碰撞，催生了包括思科、Sun Microsystems在内的整个现代计算工业。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Very much so. Professors at Stanford were lecturing on lookahead carry adders and planning to publish them in textbooks, while we were already putting lookahead carry and built-in self-test (BIST) onto real 386 and 486 chips. My graduate advisor, Professor Edward McCluskey, was a legendary figure in testing. Academia and industry flowed into each other like water, powering companies like Cisco and Sun Microsystems and defining modern computing.
-
+**[Speaker 1]**: 嘿，谢谢你，Raghu。很高兴和你们俩——你和Guido——在一起。对我来说，这感觉有点像回老家一样，对吧？我们已经叠加了一年的变化，但你们俩看起来还是老样子。我感觉精力充沛，那我们直接开始吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Hey, thank you, Raghu. Great to be with you and Guido. Right, and to me, this feels just a little bit like old home, right? We've superimposed a year of change, right? But you both look the same. I feel energetic, so let's dive in.
 </details>
 
-### 从手工多边形到现代EDA工具链的诞生
+### 早期英特尔经历与现代EDA的诞生
 
-**拉古·拉古拉姆**: 当你担任**Intel 486**的首席架构师时，芯片设计流程与今天完全不可同日而语。当时的EDA（电子设计自动化）工具才刚刚起步，你们几乎是在一片空白中发明现代芯片工程方法学。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: When you served as the chief architect of the Intel 486, the chip design process was radically different from what we see today. Electronic Design Automation (EDA) was in its infancy, and you essentially had to invent the methodology as you went.
-
+**[Speaker 3]**: 你从来就没有过哪一天不是精力充沛的，所以这点毋庸置疑。不过，我们其实可以从你在英特尔的职业生涯开始聊起。最近，Andreessen Horowitz创办了这个Horowitz and Recent Academy，目的是寻找16到22岁的有才华的年轻人，把他们放到一个现代化的教育环境中，好让他们为自己创业或加入今天的公司做好充分准备。你也有过类似的经历，你去了普通的技校，然后就直接进了英特尔——
+<details><summary>Original English</summary>
+**[Speaker 3]**: There has never been a day when you stopped being energetic, so there's no use there. But yeah, no, let's start actually from your Intel career. Recently, Andreessen Horowitz created this Horowitz and Recent Academy, which was to find talented people between sixteen and twenty-two, and then put them into a modern educational setting so they'd be well-prepared for either doing things on their own or joining the companies of today. You had a similar experience, like you went to a regular trade school and then jumped into Intel-
 </details>
 
-**帕特·基辛格**: 没错。在486之前，许多电路布局还是纯手工绘制多边形。为了实现486复杂的微处理器流水线和紧凑的面积目标，我们不得不自己发明专用语言和仿真工具。正是在那个时期，自动布局布线、静态时序分析、逻辑综合以及**EDA行业**真正破土而出。随着EDA的成熟，设计数百万甚至数千万晶体管的芯片才从一门艺术变成了工程科学。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Exactly. Prior to the 486, much of the circuit layout was still drawn manually as polygons. To build the complex pipelined architecture of the 486 within our power and area budgets, we had to invent our own domain-specific languages and custom simulators. That crucible catalyzed automated place-and-route, static timing analysis, and the birth of the commercial EDA industry, transforming multi-million transistor design from a craft into an engineering discipline.
-
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
 
-**圭多·阿彭策勒**: 对比当年和现在，今天的芯片设计团队已经拥有了极度强大的工具链，甚至开始引入AI辅助布局布线。然而，现代芯片的光掩模（mask set）成本高达数千万美元，流片周期的压力依然极其沉重。
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: Comparing then to now, modern design teams have access to immensely sophisticated toolchains and are beginning to leverage AI for routing and synthesis. Yet, full mask sets for advanced nodes cost tens of millions of dollars, making tape-out turnaround times and verification pressures just as intense as ever.
-
+**[Speaker 3]**: 那时你才多大，十八还是十九岁，是吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: When you were, what, eighteen or nineteen, was it?
 </details>
 
-**帕特·基辛格**: 确实，今天一套先进节点的掩模成本动辄超过5000万美元。如果你在设计上花了三个月，但流片和验证却要等九个月甚至一年，这种漫长周期的商业风险是巨大的。如何利用AI工具和新一代仿真平台将迭代周期从数月压缩到数周，依然是整个硬件产业追求的圣杯。但正因如此，工具的革命让小型精英团队也能完成过去数百人才能胜任的系统架构设计。
+**[Speaker 1]**: 对，那真是一段有点神奇的时期。我十六岁的时候，阴差阳错得了个奖学金。我就去了技校，跳过了高中的最后一年半，然后我十八岁时英特尔来校园招聘。当时我连飞机都没坐过，但在技校就已经爱上计算机了。面试官叫Ron Smith。他在纸上记笔记，我是他那天面试的第十二个人。如果你连着面试了十二个人，到最后你连男女都分不清了，对吧？
 
-<details>
-<summary>Original English</summary>
+我是第十二个。他写着：“聪明、好胜、傲慢。”他会很适合这里的。于是我就被邀请去了英特尔，后来的经历真是太辉煌了。从技术员做起，在286快结束时转入设计团队，成为386的四号工程师，后来担任486的架构师和设计经理。所有这些都是在同时攻读学士、硕士和博士学位期间完成的。这简直是你所能拥有的最棒的职业生涯。你白天学习，晚上就付诸实践。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it was really a sort of magical period. I'm sixteen years old. I accidentally won a scholarship. I go to tech school, right? I skipped my last year and a half of high school, and Intel comes recruiting when I'm eighteen years old. And I'd never been on an airplane, had already fallen in love with computers at tech school. And the interviewer, right, Ron Smith was his name. He writes on his page, and I was number twelve that he interviewed that day. And if you've interviewed twelve people in a row, you can't tell male from female by the end of it, right?
 
-**Pat Gelsinger**: Indeed, advanced mask sets today can run north of $50 million. If you spend three months designing and then wait nine months for fab delivery and validation, the economic stakes are astronomical. Compressing that iteration loop from quarters to weeks using modern AI-driven synthesis and emulation is the holy grail. But these modern tools also empower small, nimble teams to design systems that previously required hundreds of engineers.
-
+I'm number twelve. He says, "Smart, aggressive, arrogant." He'll fit right in. So I got invited to come to Intel, and it just became really glorious. Starting as a technician, moved into the design team at the end of the 286, engineer number four on the 386, architect and design manager for the 486. All of that while doing my bachelor's, my master's, and PhD work. So it was like the best career that you could possibly have. You're learning by day, and you're putting it to practice at night.
 </details>
 
-### AI芯片大乱斗：从上百家初创到生态整合
-
-**拉古·拉古拉姆**: 在过去几年中，伴随着大语言模型和生成式AI的爆发，风投资本疯狂涌入芯片领域。行业里一度出现了近百家专注于AI训练与推理的芯片初创公司。帕特，从产业历史周期来看，这种群雄逐鹿的格局会如何演进？
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: Over the past few years, fueled by the LLM and generative AI explosion, venture capital poured billions into silicon. We witnessed nearly a hundred startups building dedicated AI training and inference processors. Looking through the lens of semiconductor history, how do you see this competitive landscape shaking out?
-
+**[Speaker 3]**: 没错，没错。开创全新的芯片时代——我敢打赌你学到的东西和你做出来的东西之间有很大差距，因为你们在开辟新天地。
+<details><summary>Original English</summary>
+**[Speaker 3]**: That's right. That's right. Creating new, completely new era of chips for- I bet most of what you learned and what you built, there was a big gap because you're breaking new ground.
 </details>
 
-**帕特·基辛格**: 半导体历史上出现过很多次类似的狂潮——无论是早期的微处理器大繁荣、PC图形加速卡时代，还是网络处理器（NPU）热潮。初期总会有上百家公司拿到融资蜂拥而入，但历史规律表明，最终真正能够生存下来并建立持久商业壁垒的往往只有两到三家，最多不超过五家。
+**[Speaker 1]**: 对，在很多方面都是如此，那确实是行业里相当不可思议的一段时期。我记得有一位教授在课上提出了一种新的超前进位加法器（carry look-ahead adder）设计，那是我斯坦福（Stanford）的一门课。我就说：“嗯，我正在做386的超前进位加法器，让我去试试吧。”结果两天后我回到教授那里，我说：“这行不通。”然后我就和我的斯坦福教授吵起来了。接下来两节课基本就是我和教授在争论为什么他的设计行不通。
 
-<details>
-<summary>Original English</summary>
+他当时有本书正要出版，里面就收录了那个设计，所以他非常恼火。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, in a lot of ways, and it really was a pretty incredible time in the industry. And I remember one of the professor classes, he postulated a new carry look-ahead adder design, right? And one of my classes at Stanford, so I said, "Well, I'm working on the 386 carry look-ahead adder, so let me go try it." So I come back two days later to the professor, and I said, "It doesn't work." Right? And I started an argument with my professor at Stanford. You know, it was like, what, the next two class periods were just me and the professor arguing over why his design didn't work.
 
-**Pat Gelsinger**: Semiconductor history repeats itself—whether during the early microprocessor boom, the graphics accelerator wave, or the network processor era. You always see fifty to a hundred companies funded in the euphoric phase. But historical precedent proves that only two or three, rarely more than five, survive to build sustainable, defensible platforms.
-
+He had a book that was being published with that design in it, so it was very annoying.
 </details>
 
-**圭多·阿彭策勒**: 造成这种剧烈淘汰的核心原因是什么？仅仅是硬件性能指标（TOPS/Watt）的差异吗？
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: What is the root cause behind this ruthless consolidation? Is it purely a matter of raw hardware metrics like TOPS per watt?
-
+**[Speaker 3]**: 哦，这对他来说时间非常紧迫啊。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Oh, it was very time-sensitive for him.
 </details>
 
-**帕特·基辛格**: 绝非仅仅是硅片本身的指标。决定生死的是**软件栈与开发者生态**！你可以设计出纸面性能极其出色的硬件加速器，但如果开发者必须为了你的架构重写核心模型、调试编译器并维护专属算子库，客户根本不会买单。建立成熟的编译器生态、支持PyTorch等主流框架、以及保证千万级代码库的向下兼容，所需要的资金与工程投入往往数倍于芯片本身的硬件研发。最终，绝大多数没有形成软件飞轮的公司都会被兼并或淘汰。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: It is never just about raw silicon performance. The deciding factor is the software stack and developer ecosystem! You can design a brilliant processor, but if practitioners have to rewrite kernels, debug bespoke compilers, and maintain custom libraries, adoption flatlines. Sustaining a tier-one compiler team, deep PyTorch optimization, and backward-compatible runtimes costs far more than the physical chip design itself. Companies without an impenetrable software moat inevitably consolidate or disappear.
-
+**[Speaker 1]**: 而且我们当时开始了内建自测试（built-itself test），我记得斯坦福的Ed McCluskey是我的教授，他算是这方面的鼻祖。我们有过很多精彩的争论，围绕为什么他的大多数想法都很糟糕——它们对真正的芯片不实用，而我当时正在386上落实内建自测试。John Hennessy是我的论文导师，显然他后来混得不错。我帮了他的职业生涯。他当上了校长，从那以后一直干得不错，我们就先——
+<details><summary>Original English</summary>
+**[Speaker 1]**: And we started built-itself test, right? And I remember Ed McCluskey at Stanford was my professor, and he was sort of the father of that. And we had wonderful arguments around why most of his ideas were bad. They weren't practical for real chips, but I was putting built-itself test to work on the 386. John Hennessy was my thesis advisor, and obviously, he did okay. I helped his career. He became president, and he's done okay since then, so let's just-
 </details>
 
-### 撞击“内存墙”：从HBM极限到新型铁电存储
-
-**拉古·拉古拉姆**: 让我们深入探讨当前计算架构面临的最大物理瓶颈——**内存墙（Memory Wall）**。在大模型推理中，算力往往被内存带宽和访问延迟死死卡住。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: Let's dive deep into the single biggest physical bottleneck constraining AI today: the memory wall. In large model inference, compute units sit idle waiting for memory bandwidth and latency.
-
+**[Speaker 3]**: 稍后我们会聊到SIS courses，以及这类辩论。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Later on, we'll talk about the SIS courses, this kind of debate.
 </details>
 
-**帕特·基辛格**: 算力与存储之间的脱节已经达到了极其严峻的地步。现代GPU和AI加速器的算力每隔两年成倍激增，但传统SRAM和标准DRAM的密度提升却严重滞后。为了喂饱这些饥渴的计算核心，行业转向了**高带宽内存（HBM）**，通过TSV硅通孔技术将多个DRAM裸片垂直堆叠。但HBM无论在制造成本、封装复杂度、成品率还是功耗方面，都正在迅速逼近工程物理极限。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: The divergence between compute throughput and memory capacity has reached a crisis point. Compute scales exponentially, while conventional SRAM and DRAM scaling has virtually flattened. To feed hungry cores, the industry turned to High Bandwidth Memory (HBM), stacking DRAM dies with through-silicon vias (TSVs). But HBM is rapidly hitting structural limits in packaging yield, thermal dissipation, and astronomical manufacturing costs.
-
+**[Speaker 2]**: 我在斯坦福教书时也有过同样的经历。你带着你以为是真理的东西去上课，然后一个在业界工作的学生过来说：“其实，不太对。”于是下一节课你回来就说：“好吧，我查过了，你说得对，这已经过时了。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: I had the same experience when I was teaching at Stanford. You come with something that you think is the truth, and then a student comes that works in industries, "Well, actually, not quite." So the next lecture, you come back with, "Okay, I looked this up. You're right. This is outdated."
 </details>
 
-**圭多·阿彭策勒**: 你在Playground Global关注了许多底层材料与新型存储的早期创新。未来的突破口究竟在哪里？我们能否期待在物理材料层面颠覆当前的存储范式？
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: At Playground Global, you are tracking deep-tech bets on novel memory and materials. Where do you see the fundamental breakthrough? Can we expect true material-level disruptions to replace existing paradigms?
-
+**[Speaker 1]**: 是啊，而且我跟你说，这种互动正是让硅谷如此独特的一部分原因，对吧？你有这么多公司和创业精神，就像融在这里的水里一样。创立新事物、提出新想法、挑战教授。在斯坦福这样的地方当教授，你不能不期望受到挑战，并且乐在其中。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and I'll tell you, you know, as part of the, you know, that interaction, and I think that's part of what makes Silicon Valley so unique, right? You know, as you have so many companies and entrepreneurship, it's like in the water here, right? Starting things up and new ideas and challenging the professors. And you can't be a professor at a place like Stanford and not expect to get challenged and enjoy it.
 </details>
 
-**帕特·基辛格**: 答案是肯定的，这正是为什么我认为现在是硬件创新的黄金时代！我们正在看到**铁电材料（Ferroelectric RAM）**等全新非易失性存储技术的崛起。新型材料不仅能提供超越标准DRAM的存储密度，而且可以在逻辑晶圆的后端制程（BEOL）中直接多层堆叠，无需昂贵的微凸块（micro-bumps）或复杂的中介层封装。当存储可以直接紧贴计算核心制造并实现三维异构集成时，我们就有机会以数分之一的功耗突破冯·诺依曼架构的瓶颈。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Absolutely, and that is precisely why this is hardware's finest hour! We are seeing breakthroughs in novel materials such as ferroelectrics (FeRAM) and emerging non-volatile technologies. These materials offer densities exceeding conventional DRAM and can be monolithically stacked in the back-end-of-line (BEOL) directly above logic circuits, eliminating expensive micro-bumps and interposers. When memory is integrated directly against the compute fabric in true 3D fashion, we can shatter the Von Neumann bottleneck at a fraction of the energy cost.
-
+**[Speaker 2]**: 那座Averi Tower进出的人流确实很旺。
+<details><summary>Original English</summary>
+**[Speaker 2]**: There's a good foot traffic in and out of that Averi Tower.
 </details>
 
-### 封装革命与光互连：硅光技术的理想与现实
-
-**拉古·拉古拉姆**: 随着单芯片尺寸触及光刻掩模版极限（Reticle Limit），**先进封装与Chiplet（芯粒）架构**已经成为全行业的共识。但随着小芯片数量增加，芯片间以及机架间通信的能耗占比急剧飙升。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: With single-die footprints hitting the physical reticle limit, advanced packaging and chiplet architectures have become mainstream. However, as chiplet counts explode, the power consumed purely by inter-die and inter-rack communication is skyrocketing.
-
+**[Speaker 3]**: 对，486算是你的重大成就了，如果可以这么说的话。当然，很多人参与了其中。你们在芯片设计方面开辟了新天地，对吧？增加了芯片应该具备的功能等等。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, no, 486 was your big accomplishment, if you will. Obviously, lots of people worked on it. And you guys broke some new ground in chip design there, right? And increased what functions a chip was supposed to do and so on and so forth.
 </details>
 
-**帕特·基辛格**: 看看现在的物理能耗分布：在芯片内部进行一次浮点数运算可能只需要零点几个皮焦耳（picojoule）甚至飞焦耳（femtojoule），但要将一个比特的数据通过铜导线传输过几厘米的基板或几十公分的线缆，消耗的能量往往要高出上千倍！我们把巨额电力浪费在了在铜线上推挤电子这件事情上。这就引出了**近共封装光学（Co-Packaged Optics, CPO）**与**硅光互连（Silicon Photonics）**的必然趋势。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Look at the physics of energy distribution: performing a local math operation consumes picojoules or femtojoules, but driving that bit across a copper trace on an interposer or over a rack cable consumes hundreds or thousands of times more power! We are burning catastrophic amounts of power simply pushing electrons down copper wires. This makes co-packaged optics (CPO) and optical interconnects an architectural imperative.
-
+**[Speaker 1]**: 是啊，那也是一段相当神奇的时期，因为它还在我们今天所说的EDA行业出现之前。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it was a pretty magic period as well, because it was before what you would think of as the EDA industry.
 </details>
 
-**圭多·阿彭策勒**: 硅光技术已经被行业讨论了超过二十年，甚至更早以前就有人预言光互连将全面替代电互连。为什么直到今天它依然未能完全在大规模数据中心中普及？
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: Silicon photonics has been heralded for over two decades as the inevitable successor to electrical signaling. Why has it taken so long, and why haven't we seen ubiquitous optical fabrics across hyperscale datacenters yet?
-
+**[Speaker 3]**: 哦，哇。对，没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Oh, wow. Yes, that's right.
 </details>
 
-**帕特·基辛格**: 因为工程制造与供应链的成熟度需要漫长的沉淀。制造光学器件、激光源的可靠集成、光纤对准公差以及热稳定性，都是极其复杂的工业难题。铜互连具有极强的生命力，每次工程师以为铜线已经走到尽头时，新的均衡技术（DSP/Retimer）总能挤出最后的物理极限。然而，在数十万卡AI集群互联的今天，由于机架功耗高达数十千瓦乃至上百千瓦，铜线的物理退让空间已经彻底耗尽，光互连正迎来其真正不可替代的拐点时刻。
+**[Speaker 1]**: 386末期有了一点点，但486才是真正第一款实现我们今天所认为的现代EDA技术的芯片。我们做了高层设计，一种RTL描述，但当时没有Verilog。所以我们发明了HDL，也就是英特尔硬件描述语言。所以我自己写了自己的语言。嗯，你还得为那门语言写个编译器，对吧？所以我们为那门语言创建了编译器。当时没有自动布局布线。所以我们不得不发明它，我们和伯克利（Berkeley）的Alberto Sangiavangi、Vincentelli以及他的一些学生合作，做出了最早的布局、最早的布线、最早的自动化时序管理。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And the end of the, a little bit of the 386, but the 486 was really the first chip to implement what you would think of as modern EDA techniques. We did a high-level design, right, a description, an RTL description, but there was no Verilog. So we invented HDL, right, the Intel hardware description language. So I wrote my own language. Well, you had to build a compiler for that language, right? So we created a compiler for the language. There was no automatic placement route. So we had to invent that, and we worked with Alberto Sangiavangi,
 
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Because component-level physics is easy compared to manufacturing supply chains at scale. Integrating lasers, maintaining sub-micron optical alignment tolerances, and managing thermal drift in harsh datacenter environments are grueling challenges. Furthermore, copper signaling has proved remarkably resilient—engineers keep inventing clever DSP and equalization tricks to extend its lifespan. But inside 100kW+ high-density AI clusters, electrical signaling has finally hit a hard wall. Photonics is transitioning from a luxury into an absolute structural necessity.
-
+Vincentelli at Berkeley, and some of his students for the first, you know, placement, the first routing, the first automated timing management.
 </details>
 
-### 数据中心能源危机与物理学第一定律
-
-**拉古·拉古拉姆**: 我们讨论了芯片与互连的优化，但所有这些AI集群最终都需要插上电网。目前在硅谷和全球科技界，最紧迫的瓶颈似乎已经不是买不到显卡，而是**电力短缺**。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: We've analyzed the silicon and fabric layers, but all of these massive AI clusters must ultimately plug into the grid. The dominant bottleneck today is no longer chip availability—it is raw electrical power capacity.
-
+**[Speaker 2]**: 所以他们某种程度上创造了EDA。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So they created EDA then to some degree.
 </details>
 
-**帕特·基辛格**: 这正是现代计算工业最严酷的现实！过去几十年来，全社会的电力需求几乎保持平稳或低速增长，电网建设的投资节奏是以十年为周期的。一台大型重型燃气轮机的采购和交付周期现在长达6到8年，核能与输变电走廊的审批建设更是极为漫长。而科技巨头们却希望在18个月内上线百兆瓦乃至吉瓦级的数据中心，这造成了极度的供需错配。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: This is the harsh physical reality confronting modern computing! For decades, utility power demand grew at a sleepy 1-2% annually, and grid infrastructure was planned on decade-long cycles. Lead times for large gas turbines now stretch six to eight years, while nuclear and transmission permitting takes even longer. Hyperscalers want to deploy gigawatt-scale campuses in 18 months, colliding head-on with industrial reality.
-
+**[Speaker 1]**: 对，在很大程度上是的，这确实是标志性的成就之一。486不仅是一款兼容的流水线微处理器，我们还开创了后来成为现代EDA行业的许多基础。那确实是行业里一段相当神奇的时期。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, to a great degree, that, you know, and that was really one of the hallmarks. That not only was the 486 this compatible pipeline microprocessor, but we ushered in many of the foundations of what became the modern EDA industry. And it was really a pretty magical period of the industry.
 </details>
 
-**圭多·阿彭策勒**: 你如何看待各大巨头对可再生能源、小型模块化核反应堆（SMR）乃至核聚变（如Helion）的激进投资？
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: What is your perspective on tech giants making unprecedented bets on renewables, small modular nuclear reactors (SMRs), and fusion startups like Helion?
-
+**[Speaker 3]**: 对，对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah.
 </details>
 
-**帕特·基辛格**: 面对基荷电力缺口，核能和清洁能源投资是必然的选择。风能和太阳能等间歇性能源无法满足AI数据中心24/7不间断的满负荷运转，我们必须依赖高密度的基荷能源。但更重要的是：**我们无法违反热力学第一定律**。如果单颗芯片每瓦特产生的算力（FLOPS/Watt）停止提升，仅靠建造发电厂是不可持续的。除了寻找新能源，我们必须在底层半导体工艺、超导计算和架构设计上实现质的飞跃，将能效比提升成百上千倍。
+### AI辅助芯片设计与新瓶颈
 
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Investing in high-density baseload power like nuclear is essential. Intermittent renewables alone cannot power 24/7 mission-critical datacenters operating at flatline utilization. But remember: you cannot negotiate with the laws of thermodynamics. If computational efficiency per watt stalls, merely building more reactors is an economic dead end. Alongside new energy generation, we must invent breakthrough semiconductors and superconducting systems that boost compute efficiency by orders of magnitude.
-
+**[Speaker 2]**: 如果我们看今天，人们未来回顾Blackwell时，会不会说：“这是在AI接管微处理器设计流程之前的最后一代芯片？”你现在有看到类似的转变吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: If we look at today, will people look back as Blackwell and saying, "This was of the last generation that was done before AI took over the design process for micros?" Have you seen a similar transition right now?
 </details>
 
-### AI代理时代的基础设施：新一代“虚拟化”架构
+**[Speaker 1]**: 我认为确实有这方面的特征。而且我觉得，当你看今天像jalapeno这样的东西时，你会觉得：“这算是从第一性原理出发在芯片设计流程中使用AI，”你把以前很多做法都抛弃了。不过，设计中仍有一些部分在那种意义上依然非常困难。很多模拟（analog）方面的内容，Certes可能是最好的例子，目前还是无法用AI来做（AI-able）的。你就是需要大量的硅片数据才能搞定那些。
 
-**拉古·拉古拉姆**: 作为曾经并肩作战领导VMware的搭档，我们过去二十年见证了虚拟化技术如何彻底重塑企业计算架构。如果我们今天从头设计一个面向AI原生世界的基础设施堆栈，它应该长什么样？
+所以你要么把模拟设计做得非常保守，这样就能“AI化”它，要么就得靠硬件工程师来做。但现在，许多逻辑功能确实可以用AI工具和技术以非常不可思议的方式完成。你的晶体管预算足够大，设计工具正变得足够聪明，只需少数专家指导工具以及如何应用它。我真的认为在这方面它会有点像486，我们以后回顾时会说：“没错，那是芯片设计新时代的开端。”
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think there are certainly aspects of that. And I think when you look at things like jalapeno today, right, you sort of say, "That's sort of a first principles use of AI in the chip design process," right? Where you throw out a lot of those things. Now, there are pieces of design that are still really hard, right, in that sense. And a lot of the analog, right, aspects, Certes is probably the best example of that, you know, are still not AI-able, right? You just need lots of silicon data, right, to get those.
 
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: As partners who spent years leading VMware together, we saw how virtualization transformed enterprise computing. If we were to design the foundational infrastructure stack for an AI-native world today from scratch, what would that look like?
-
+So you either get so conservative in your analog design that you're able to, I'll say, AI it, or, right, you got to do those to hardware. But now, many of the logic functions can really be done with AI tools and techniques in pretty incredible ways, right? Your transistor budgets are big enough, the design tools are getting smart enough, a few experts guiding the tools and how to apply it. And I really think it will be somewhat like the 486 that way, right? We just sort of look back and say, "Yep, that was the beginning of a new era of chip design."
 </details>
 
-**帕特·基辛格**: 这是一个极具启发性的问题！在传统时代，虚拟机的抽象层是为人类编写的应用程序和操作系统服务的；而在AI时代，最核心的计算实体变成了**智能体（AI Agents）**。未来的基础设施需要管理成千上万个自主协同的代理，我们需要为这些代理提供全生命周期的治理框架：谁来调度代理的资源？如何保障代理之间的通信安全与隐私边界？如何进行代理性能监控与容错恢复？
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: That is a profound question! Historically, virtualization was designed to abstract underlying hardware for human operators and operating systems running monolithic applications. In this new era, the fundamental workload primitive is the autonomous AI agent. Tomorrow's infrastructure must orchestrate swarms of millions of agents. We need an abstraction layer that handles agent scheduling, zero-trust security boundaries, performance telemetry, and resilient lifecycle orchestration.
-
+**[Speaker 2]**: 每当你有了能让某件事变得容易的技术，那就意味着瓶颈转移到了别的地方。现阶段我们能猜到未来的瓶颈会在哪里吗？有些事情AI似乎极其擅长，比如创建软件层、编写内核（kernels），以及在更高层级指定目标，然后被翻译成Verilog，对吧？那么新的前沿是什么？未来会变得困难的事情是什么？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Whenever you have the technology to make something easy, that means the bottleneck moves somewhere else. Can we guess at this point where the bottleneck will be in the future? There's some things which it seems like AI is incredibly good at, right? Like creating the software layers, you know, writing kernels, a lot of the- I think a lot of this sort of being able to specify the objectives at a higher level, which then gets sort of translated into Verilog, right? And so what is the new frontier? What is the thing that will be difficult going forward?
 </details>
 
-**拉古·拉古拉姆**: 换句话说，我们需要一个**“面向代理的虚拟化（VMware for Agents）”**架构，将底层的分布式异构算力抽象为高可靠、合规且安全的执行环境。
-
-<details>
-<summary>Original English</summary>
-
-**Raghu Raghuram**: In essence, we need a "VMware for Agents"—an abstraction layer that decouples application-level multi-agent workflows from messy, distributed physical infrastructure while providing isolation, compliance, and deterministic execution.
-
+**[Speaker 1]**: 嗯，看今天的情况，假设Guido和Pat，我们要一起去做一款伟大的新芯片。我们要——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, when you look at today, so let's say, Guido and Pat, we're off to do a great new chip together. We're going to-
 </details>
 
-**帕特·基辛格**: 完全正确！历史总是在更高维度上重演。无论技术如何演变，操作系统的本质始终是对底层物理复杂性的优雅抽象。在AI代理时代，构建这种全新的系统级抽象不仅是工程挑战，更是巨大的商业机遇。
-
-<details>
-<summary>Original English</summary>
-
-**Pat Gelsinger**: Precisely! History rhymes across abstraction cycles. The essence of systems software has always been managing physical chaos through clean abstractions. Building this new systems fabric for autonomous agents is one of the most exciting frontiers in technology today.
-
+**[Speaker 2]**: 打造AI。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Building AI.
 </details>
 
-**圭多·阿彭策勒**: 帕特，今天这场横跨半导体历史、物理极限与未来架构的深度对话令人叹为观止。非常感谢你抽出时间与我们分享这些真知灼见！
-
-<details>
-<summary>Original English</summary>
-
-**Guido Appenzeller**: Pat, this has been an extraordinary conversation spanning the history of silicon, hard physics limits, and next-generation architectures. Thank you so much for your time and insights!
-
+**[Speaker 1]**: 对，对。而且它是那种能实现跨越式领先的芯片，因为我们理解——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, right. And it's the one that's going to leap ahead because we have understanding of the-
 </details>
 
-**帕特·基辛格**: 谢谢拉古，谢谢圭多！能和老朋友们畅聊技术永远是最开心的事。期待下一次再聚！
+**[Speaker 3]**: 这是2026年，这就是当年的486。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's the 2026, it's the 486.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 我们理解AI工作负载。我们也理解如何去组合它，以及合适的乘加（multiply, accumulate）、寄存器结构。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We have understanding of the AI workloads. We have understanding then of how to compose that and then the right multiply, accumulate, register structure.
+</details>
 
-**Pat Gelsinger**: Thank you, Raghu, and thank you, Guido! It's always a pleasure catching up with great friends and discussing the future of technology. Let's do it again soon!
+**[Speaker 2]**: 对明天的模型工作负载也有完美的可见性。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Perfect visibility of model workloads of tomorrow as well.
+</details>
 
+**[Speaker 1]**: 所有这些东西。然后假设我们放手让AI工具去干。我们太棒了。三个月之内，我们就做出了一个超棒的设计。我们在所有的模拟组件上都稍微保守了一点。现在，我们今天仍然有几个非常重大的瓶颈。一个是，我们仍然有九个月的硅片加工时间。也就是说，我可以在三个月内设计出这东西，但要九个月后我才能真正把它大规模做成真正的硅片。好吧，这太糟糕了，对吧？
+
+如果我们要有这种创新，就必须看到这个瓶颈得到改善，因为我们知道——
+<details><summary>Original English</summary>
+**[Speaker 1]**: And all of that kind of stuff. And let's say, we turn our AI tools loose. We are great. Within three months, we have an awesome design, right, for that. We've been a little bit conservative on all the analog components of it. Now, we still have a couple of really major bottlenecks today. One is, right, we still have nine months of silicon processing time, right? So like that, right? So I can design the thing in three months, but I can't actually get it into real silicon at scale for nine months. Okay, that sucks, right?
+
+So we have to really see that bottleneck improve if we're going to have this innovation, because we know-
+</details>
+
+**[Speaker 3]**: 更多是在验证、校验阶段，还是甚至超出这些？
+<details><summary>Original English</summary>
+**[Speaker 3]**: More of the validation, verification stages or even beyond that?
+</details>
+
+**[Speaker 1]**: 嗯，首先，不到三个月我根本不可能从晶圆厂（fab）拿到任何东西。这还是在拥有超强设计流程的情况下！所以我会问：“我怎么压缩那个时间？”然后我还要做先进封装，3D封装正变得越来越复杂，那又是大约三个月。接着我还得把它放进机架级（rack-scale）方案里，因为现在不再有什么“芯片”了，而是一个机架。是的，九个月——我花了三个月来设计它，但要九个月后我才能真正开始使用它。
+
+那么我们如何开始压缩设计的那些环节呢？我认为我们需要新形式的光刻技术（lithography）来促成这一点。我们需要那种在进入原型阶段之前不需要五千万美元掩模成本（mass cost）的设计流程。所以对我来说，怎么把它压缩到一两个月？因为我现在三个月就能完成设计。怎么能在那一两个月内把它做出来？因为如果我要花一年半才能真正实现规模化和跑上软件，好吧，
+
+那我对AI工作负载的理解就不再适用于我设计的芯片了，对吧？所以，所有这些——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, you know, first, I can't get anything out of fab, you know, in less than three months. And that's if I have, you know, like, supercharged design flows, right? So I say, you know, "How do I compress that, right, you know, for it?" And then I got to get into advanced packages, 3D packages are getting complex, so that's like another three months, right? You know, and then I have to put it into a rack-scale solution because nothing's a chip anymore. It's a rack. Yes, for nine months, you know, it took me three months to design it, but it's nine months until I can actually start to use it.
+
+You know, so how do we start to compress, you know, those aspects of design? And I think we need new forms of lithography, you know, to enable that. We need, you know, design flows that don't require, you know, fifty million dollars of mass cost until I can get things into prototyping. So, you know, to me, how do you compress that to a month or two, right? Because I can now do the design in three months. How can I have that done in a month or two? Because if it takes me a year and a half until I actually get scale and software on it, okay,
+
+my understanding of the AI workloads is no longer applicable to the chip that I design, right? You know, so, you know, all of those-
+</details>
+
+**[Speaker 2]**: 我觉得我们现在正在亲眼看到这种情况在AI芯片上实时上演，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We're seeing that play out live right now, I think, with the AI chips, yeah.
+</details>
+
+**[Speaker 1]**: 对，而且我们可以从历史上看。就像GraphCore不是一个糟糕的设计，但世界已经往前走了，对吧？所以，所有这些方面在某种程度上都抵消了AI让设计变得容易的事实。所有那些制造规模化的问题，对我来说成了一个巨大的瓶颈。当然，另一个瓶颈是内存，也就是内存带宽。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, it's almost, you know, and we can look at it historically. It was like, you know, GraphCore wasn't a bad design, but the world moved on, right? You know, and, right, you know, in that. So all of those aspects somewhat obviate the fact that AI has made the design piece easy. All of those manufacturing scale issues, to me, become a huge bottleneck, right? Another bottleneck, of course, is memory, right? You know, memory bandwidth.
+</details>
+
+**[Speaker 2]**: 我们注意到了，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We noticed, yeah.
+</details>
+
+**[Speaker 1]**: 对，正如我形容过的，HBM是一种糟糕透顶（hideous）的内存。它只是我们目前拥有的最好的那个。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, and, you know, for that, as I've described, HBM is a hideous memory. It's just the best one that we got.
+</details>
+
+**[Speaker 3]**: 我们就不问你这个了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: We don't ask you about that.
+</details>
+
+**[Speaker 1]**: 它真的是一种很差的内存，位密度（bit density）很糟。我受限于边缘带宽（shoreline bandwidth）、功耗问题、散热问题。DRAM不喜欢发热，你知道的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's a terrible memory, you know. I get terrible bit density. I'm limited to shoreline bandwidth, the power, right, issues, thermal issues. DRAM doesn't like to be hot, you know.
+</details>
+
+**[Speaker 2]**: 把所有东西都集中在了一个点上。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Concentrating everything in one spot.
+</details>
+
+**[Speaker 1]**: 对，这太糟了——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's terrible to give-
+</details>
+
+**[Speaker 3]**: 给芯片挖隧道。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Bullying tunnels for chips.
+</details>
+
+**[Speaker 1]**: 而且AI是一种内存计算型工作负载，所以我需要压缩那种开发周期并让它真正实现规模化落地。我需要解决与此相关的内存问题。所以对我来说，那是另一个需要我们攻克的关键瓶颈。还有电力，也就是供电和散热。今天大多数功耗仿真方面都做得很差，你没有好的3D建模工具来处理功耗、功耗散发热点等等。
+
+我的输入电压，本质上我几乎给整个功耗包络（power envelope）都留了保护带（guardbanding），所以实质上我在保护带上浪费了40%的电力，所以我必须把功耗建模做得更好。而且我的散热技术也很差。所以——
+<details><summary>Original English</summary>
+**[Speaker 1]**: And AI is a memory compute workload, right? So, right, you know, for that, so I, you know, I need to, you know, compress that development and embodiment into real scale. You know, I need to fix memory, right, associated with this. So to me, that's another critical bottleneck for us to attack. And power, right, you know, power in, you know, thermal. And most of the power simulation aspects today are bad, right? You know, you don't have good 3D modeling tools for power, power dissipation hotspots, et cetera.
+
+You know, my voltage in, right, you know, I'm essentially guardbanding almost my full power envelope, right? So essentially, I'm losing, you know, forty percent of my power in guardbanding, so I got to get much better at power modeling, you know. And then my power dissipation techniques are bad, right? So, you know-
+</details>
+
+**[Speaker 3]**: 供电模式也必须改变。
+<details><summary>Original English</summary>
+**[Speaker 3]**: The delivery model has to change too.
+</details>
+
+**[Speaker 1]**: 对，所有这些事情，对我来说就是接下来的大瓶颈。我怎么改善其中的每一项？如果我做到了，好吧，那我们就进入了一个令人兴奋的下一阶段时代。所以，谢谢那些很棒的AI工具，但就算它们完全部署到位，我依然面临巨大的挑战。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, so all of these things, you know, to me, those are, you know, the next big bottlenecks, right? You know, how do I, you know, improve each one of those? And now, right, you know, if I've done that, okay, now we're on to an exciting era for what's next. So, you know, thank you for those great AI tools, but, you know, I got big challenges, even when those are fully deployed.
+</details>
+
+### 专用AI芯片会收敛吗？
+
+**[Speaker 3]**: 因此，我们看到了芯片和芯片架构数量的某种复兴。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And so we've seen sort of a rebirth in the number of chips and chip architectures and so on and so forth.
+</details>
+
+**[Speaker 1]**: 对，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah.
+</details>
+
+**[Speaker 3]**: 这要归功于这些工作负载。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Thanks to these workloads.
+</details>
+
+**[Speaker 1]**: 是啊，好像有一百款AI推理加速芯片，我敢说我甚至都没认全。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's like there's a hundred AI inference accelerator chips, and I'm sure I don't even know them all.
+</details>
+
+**[Speaker 3]**: 对，正是如此。所以——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, exactly. So, so-
+</details>
+
+**[Speaker 1]**: 话说你们干嘛要投那么多这类公司啊？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Why are you guys funding so many of those anyways?
+</details>
+
+**[Speaker 3]**: 你也投了不少嘛。嗯，所以，值得肯定的是，它们都在做不同的设计假设，要么是在你谈到的组件上，要么是在它们所针对的周期性曲线（periodic curve）的某个部分上。你认为它们全都有生存空间吗？还是说我们正处在一个世界里，部分由于Guido谈到的AI工具，我们现在有能力制造更多不同种类的芯片？
+<details><summary>Original English</summary>
+**[Speaker 3]**: You've won the fair share too. Yeah, so, um, so, you know, they're all, to their credit, making different design assumptions, either in the components that you talked about or in the, in the part of the periodic curve that they're targeting. So do you think there's room for all of these? Or are we in a world where partly because of what Guido talked about, AI tooling, we now have the ability to build more different kind of chips?
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 而且不管从哪个角度看，市场空间都非常庞大。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And the time is enormous, whichever way you look.
+</details>
+
+**[Speaker 2]**: 说得更挑衅一点。从历史上看，从来没有任何一个行业有过一百家相互竞争的处理器厂商，对吧？那么，未来会是一个更加异构（heterogeneous）的世界吗？我们会看到——这只是暂时的吗？它会重新收敛到少数几家吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: That is even more provocatively. Historically, there have not been a hundred competing processor vendors in any industry ever, right? So is this a more heterogeneous future? Will we see, is this a temporary thing? It'll convert back to a view?
+</details>
+
+**[Speaker 1]**: 对，我把它看作一个更暂时的现象，我预计它会收敛。我觉得大概有三个不同的原因。其中一个原因是，你在计算环境中看到的这种新兴的异构性——好吧，现在我有了专门做prefill的芯片和做decode的芯片。嗯，现在人们又在说：“嗯，我们真的需要一个专门的层级来做mid-fill，而不只是prefill，”对吧？所以我现在有了early pre-fill，现在又有了不一样的mid-fill。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and, you know, I see it as a more temporary thing, and it will convert, is what I expect. And there's probably three different reasons that I see that to be the case. You know, one of them is, you know, this emerging heterogeneity that you see in the compute environment, where, okay, now I have specialized pre-fill versus decode. Well, you know, and now people are saying, "Well, we really need a specialized tier for mid-fill, not just pre-fill," right? So now I have early pre-fill, and now I have mid-fill, which is, you know, different.
+</details>
+
+**[Speaker 2]**: 如果听OpenAI的话，也许还要加上speculate和verify，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Maybe speculate and verify if we listen to OpenAI here, right?
+</details>
+
+**[Speaker 1]**: 是啊，突然之间，我的计算集群在整个工作负载上变得越来越碎片化。我觉得历史上每当你看到这种情况，它都是不可持续的。然后突然之间，你看现在人们又在说：“嗯，当我转向推理模型（reasoning models）时，我又想要更像CPU的东西了。”所以，突然之间，那一部分并没有成为我计算容量的主导部分。我需要更多这样的东西在另一边，以及在模型工作流等等上面。
+
+所以我真的不喜欢“大规模专用化（at-scale specialization）”，因为我认为工作负载本身会继续大幅演化和迁移。第二点是，我认为今天的模型也即将经历一些进化性的突破。我觉得LLM某种程度上正在触及极限。现在人们在看：“我怎么真正对3D进行建模？”当你转向分子、化学和成像领域时，扁平的LLM效果并不好。
+
+所以我认为我们会看到这方面的局限，从而引发算法领域的不同转变。我还认为，一些最有趣的工作负载将发生在你开始把类似HPC（高性能计算）的东西带回类似AI的东西里的时候，突然之间，64位精度又变得重要了。所以我看到——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, you know, and, you know, all of a sudden, my compute fleet becomes more and more granular across the workload. And I think any time that you've seen that in history is not sustainable. And then all of a sudden, right, when, you know, as you look at that, and now people are saying, "Well, as I go to reasoning models, I want something that looks more like a CPU again." So, you know, all of a sudden, I didn't want that level, you know, that didn't become the predominant portion of my compute capacity. I needed more of it over here, right, and model and model workflows and, you know, so on.
+
+You know, so I really don't like, I'll say, at-scale specialization, right? Because I think the workloads are going to continue to moderate, you know, and migrate so significantly first. You know, second is, I think today's models are about to go through some evolutionary breakthroughs as well, right? You know, I think the LLM is sort of reaching the limits. And now, as people look to, "How do I really model 3D?" Right, you know, where, you know, a flattish LLM doesn't work well when you go to molecules and chemicals and, you know, right, imaging.
+
+So I think we'll see limits of that that will cause different shifts in the algorithmic domain. I also think that some of the most interesting workloads become where you start, you know, I'll say, bringing HPC-like things back into AI-like things, where all of a sudden, you know, sixty-four bit provision, precision counts again, right? So I see-
+</details>
+
+**[Speaker 3]**: 那会是什么例子呢？
+<details><summary>Original English</summary>
+**[Speaker 3]**: What would be an example of that?
+</details>
+
+**[Speaker 1]**: 嗯，想象一下我的AI模型现在正在为一次化学分析归纳出五个最有趣的领域。好吧，那些化学算法将会以高精度运行。到时候，哪一部分会成为工作负载的主导？是找出我需要运行的那五个算法，还是在不同的化学或生物系统上运行这五个算法？所以我确实认为，随着我们优化AI系统，它们会把我们带回一些更传统的高性能计算的东西。
+
+所以我也看到了工作负载的这一面。总之，计算架构中的这种极端专用化，我不太喜欢，因为我不认为两三年、四年后的工作负载会是现在的样子。所以这是我不认为所有这些为了计算工作负载的某一部分而越来越专用化的AI芯片一定会成功的一个原因。第二点是，现在大概有一百家了，有好几家做光学的，有做概率计算的，等等。
+
+你知道它们不可能全都赢，之所以不可能全都赢，是因为归根结底你必须实现规模化。而规模化要求你必须赢下市场、拿到资金、把工作负载跑上去。所以我认为“将会有一百家这种公司”有点违背逻辑。所以我预计它们会因为简单的资本、市场份额等因素而收敛。哪些是获胜的团队、获胜的设计、获胜的架构？
+
+所以我看到工作负载在推动这一点，也看到自然会发生的行业整合。而且我还预计赢家会去挑选一些赢家，比如OpenAI、Nvidia、Anthropic会说：“我喜欢这个。”因为这不只是硬件，而是硬件和软件如何共同演进。我确实预计会出现这种情况：“嗯，这里有十个我可以选的，我喜欢那一个。”
+
+而且它确实需要在软件和工作负载演进上投入资源，才能充分发挥那些平台的优势。所以基于这三个原因，是的，我们会看到这个领域收窄，那就是——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, you know, imagine that my AI model is now inducing the five most interesting domains for a chemical analysis, right? Okay, those chemical algorithms are going to run with high precision, right? You know, when, you know, which is going to be the dominant piece of the workload, right? Getting to the five algorithms I need to run or running the five algorithms, right, on different chemical or biological systems? So, you know, I do think that, you know, as we optimize our AI systems, they will lead us back to some of the things that have been more traditional, high-performance computing.
+
+So I see that aspect of workload as well. So, you know, all of that said, is, you know, this extreme specialization to me in the compute architect, I sort of don't like it because I don't think it's going to be what the workloads will look like two, three, four years from now. So that's one reason I don't see all of these AI chips as they get more and more specialized for portions of the compute workload to necessarily be right. You know, second is, right, there's like a hundred of them now, right? You know, there's multiple optical ones, there's probabilistic ones and so on.
+
+And you know they're not all going to win, and they're not all going to win because at the end of the day, you have to get scale of these things. And scale requires, you know, you have to win, you have to get capital, you have to get workloads on to it. So I think it sort of defies logic that you're going to have a hundred of these things. So I see then, you know, coming back as a result of, you know, simple, you know, capital market share, et cetera. You know, which are the winning teams, you know, winning designs, winning architecture?
+
+So I see the workload driving that, you know, I see the natural, you know, industry consolidations, you know, that will occur. And then I also expect that the winners will pick some winners, right? You know, where, you know, an OpenAI, an Nvidia, an Anthropic will say, "I like this one." Because it isn't just hardware, it's how do the hardware and software co-evolve, right? You go forward, and I do expect that there's going to be, "Hmm, you know, here's this ten I could pick for this. I like that one."
+
+And it does require investment in the software and the workload evolution to take advantage of those platforms. So for those three reasons, yeah, we're going to see, you know, a narrowing of the field, and that's-
+</details>
+
+**[Speaker 3]**: 还有部署的复杂性也是如此。抱歉，你继续。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And the deployment complexity as well. Sorry, go ahead.
+</details>
+
+**[Speaker 2]**: 我的意思是，这完全说得通，我大部分都同意。但让我还是试着挑起一点小争议吧，只是为了——
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, it makes total sense, and I think I agree in most part. Let me still try to stir a little bit of controversy here, just to-
+</details>
+
+**[Speaker 1]**: 你，Guido，挑起争议？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You, Guido, stirring controversy?
+</details>
+
+**[Speaker 2]**: 没有。
+<details><summary>Original English</summary>
+**[Speaker 2]**: No.
+</details>
+
+**[Speaker 1]**: 完全不像我。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Totally not me.
+</details>
+
+**[Speaker 2]**: 你们已经变了，对吧？显然，一百家公司可能会退出或整合，我完全同意你的论点：归根结底，大客户会在某种程度上决定谁是赢家。今天我觉得，一家芯片初创公司算不算一线，某种程度上取决于你在那些真正的大厂那里拿到了多少进展。话虽如此，也可以说，在任何过渡时期，你可能会看到不同优势的爆发，过段时间就会淘汰一批。
+
+现在，尽管如此，我觉得也可以提出这样一个论点：“看，历史上我们之所以标准化在一两种架构上，是因为不同的指令集很难做。你必须构建多个编译器，基本上是软件复杂性决定了你只能有少数几个硬件平台。”这一部分似乎正在因为AI而有一点点改变，对吧？今天，为一个东西编写优化内核——我觉得jalapeno就是个很好的例子，
+
+他们基本上是说：“看，人类已经不太能给这东西编程了，但一个智能体群（agent swarm）一个晚上就能搞定。这就是我们所需的全部，”对吧？所以我们基本上可以说：“嗯，如果你能造出一块具有某种能力的芯片，现在构建能充分利用它的软件层要容易得多得多。”这会不会导致我们拥有更多一点的异构性？仅仅是因为未来给那种异构性编程变得更容易了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You guys have changed it, right? So, so obviously, a hundred companies might access or consolidate, right? And I completely agree with your argument that at the end of the day, the large consumers will pick winners to some degree, right? Today, I think, to be a first-tier chip startup to some degree, whether you're that or not, is defined by how much traction you have with the really big guys. That said, and there's also an argument to say, like, look, in any kind of transition period, you probably have a bit more of an explosion of different advantages, no time that'll shake off.
+
+Now, all that said, I think there's an argument you can make that basically says, "Look, historically, we standardized on, you know, one or two architectures because, you know, different instruction sets were hard. You had to build multiple compilers, you know, like the- There was basically the software complexity dictated that you can only have a certain small number of hardware platforms." That part seems to be changing with AI a little bit, right? Today, you know, writing an optimized kernel for, I mean, I think jalapeno was a great example,
+
+where they basically said, "Look, humans can't really program this thing anymore, but an agent swarm overnight can do it. That's all we need," right? So we're basically, you can say, like, "Well, if you can build a chip that has a certain capability, it's now much, much easier to build the software layers and talk that fully leverages that." Could a result of that be that we have a little bit more heterogeneity? Just because, you know, it's easier to program that heterogeneity going forward.
+</details>
+
+**[Speaker 1]**: 我确实认为这改变了一部分瓶颈落脚的地方。第一个瓶颈就是我刚才指出、我们已经聊过的那个：造出这些东西依然需要一年半。然后第二个瓶颈是，不仅把这些东西做成机架、实现规模化需要一年半，而且要让它们派上用场，好吧，能借我五百亿吗？我的意思是，你谈的不是小数目的资本支出。
+
+你谈的是非常庞大的资本支出，以及数据中心、电力承诺等等。我必须把这东西规模化地建起来。因此，这会排斥很多异构性。当然，很明显大玩家——我们在Nvidia收购Grok这件事上看到了——好吧，我们要把那种异构性纳入自己体内。两年后，你在Nvidia内部根本看不出Grok是什么了，对吧？
+
+它就只会变成另一个专用模块之类的东西。所以你会看到各种架构把异构性隐藏在内部，这对我来说完全没问题。我的意思是，分层、抽象一直以来干的就是这件事。但我认为那些力量非常强大，会不会把大量异构性暴露出来？不会。我认为它会被抽象隐藏在这些东西之下。但归根结底，要把这些东西规模化地造出来依然很难。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And I do think it changes some of, you know, you know, the, you know, where the bottleneck lands, right, changes in that regard. You know, the first bottleneck is the one I point to that we already talked about. Still takes a year and a half to build these things, right? You know, and then the second bottleneck is, not only does it take a year and a half to get these things into racks and scales and so on like that. Now, to make them useful, okay, well, could I borrow fifty billion, right? I mean, you're not talking about small capital expenditures.
+
+You're talking about very large capital expenditures and data centers, you know, power, you know, commitments and so on like that. Like, I got to build this thing at scale, right, associated with it. So, and that's going to defy a lot of heterogeneity as a result. Now, you know, clearly, big players, and we saw this with what, you know, Nvidia did with Grok. Okay, you know, we're going to sort of own some of that heterogeneity, right? And, you know, you know, two years from now, you're not going to tell what Grok is inside of Nvidia, right?
+
+It's just going to be like another special, right, you know, something like that. So you'll see the architectures, you'll sort of hide the heterogeneity, right, inside of it, which, to me, is just fine, right? You know, I mean, that's what layering, that's what abstraction has always done associated with it. You know, but I think those forces are powerful ones to, I'll say, expose a lot of the heterogeneity? No, right? I think it will get abstracted underneath, you know, some of these. But at the end of the day, it's still hard to build these things at scale.
+</details>
+
+### 内存创新是否即将突破？
+
+**[Speaker 3]**: 早些时候你谈到HBM是一种糟糕透顶的内存。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Earlier, you talked about HBM being hideous memory.
+</details>
+
+**[Speaker 1]**: 但也是我们今天拥有的遥遥领先最好的一个。
+<details><summary>Original English</summary>
+**[Speaker 1]**: By far the best one we have today.
+</details>
+
+**[Speaker 3]**: 没错。这就像关于民主的那句暗黑评价一样。我们都想不起来上一次内存创新是什么时候了。可能还是Optane。我想你大概和它有点关系。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly. It's like the dark thing about democracy. We can't recall when there was the last memory innovation. It might have been Optane. I think you probably had something to do with it.
+</details>
+
+**[Speaker 1]**: 对，那个已经死了，所以。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, that one died, so.
+</details>
+
+**[Speaker 3]**: 那个死了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: That one died.
+</details>
+
+**[Speaker 2]**: 是我们把它杀死的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We killed it.
+</details>
+
+**[Speaker 3]**: 对，我们把它杀死的。那你认为内存创新马上就要来了吗？或者需要发生什么——显然我们理解规模问题，因为在那里规模问题甚至更大。但如果把规模问题先放一边，单从技术角度看呢？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, we killed it. So do you think memory innovation is around the corner? Or what needs to happen for, obviously, we understand the scale problem because it's even more larger there. But if you keep the scale aside, even from a technology point of view?
+</details>
+
+**[Speaker 1]**: 是啊，让我们来看看那段历史。我个人可能参与过至少五种不同的新型内存架构，Optane只是其中之一，它们都没能重见天日。我大概熟悉过去三十年里行业中发生过的接近一百种方案。而过去三十年里，我们到底有过多少种重大的新型内存呢？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and let's, you know, you know, look at that history. I've probably personally been associated with at least five different new memory architectures, Optane just being one of them, right, you know, that did not see the light of day, right, as well. I'm probably familiar with close to a hundred that have happened in the industry over the last thirty years. And exactly how many major new memories have we had over the last thirty years?
+</details>
+
+**[Speaker 3]**: 零。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Zero.
+</details>
+
+**[Speaker 1]**: 对，好吧，DRAM、SRAM、Flash。好吧，还有什么？DRAM、SRAM、Flash，对。所以我确实觉得——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, you know, which, you know, okay, DRAM, SRAM, Flash. Okay, what else is there? DRAM, SRAM, Flash, yeah. You know, so I do think-
+</details>
+
+**[Speaker 3]**: Flash堆叠算一点点。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Flash stacking comes for a little bit.
+</details>
+
+**[Speaker 1]**: 勉强算吧。不过不管怎样，令人失望的是我们还没有创造出下一代物理机制，来实现低成本、高性能、有韧性、可制造的内存。而且在过去三四十年里，内存是一个糟糕的行业，因为你一年赚钱，然后接下来四年都亏钱。所以在一个五年里只有一年赚钱的行业里去做研发吧！
+
+它一直就是这么极其困难，因为它受制于如此剧烈的大宗商品化周期（commodization cycles）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Barely, right, you know, but anyway, right? So, you know, in that, it, you know, has been, right, you know, a disappointing that we haven't created, you know, the next physics that enable, you know, low-cost, high-performance, resilient, manufacturable memory, right, you know, for it. So I do think, and now, and over the last thirty, forty years, you know, memory was a terrible industry, right? Because you would make money one year, and then you'd lose money for the next four, right? So let's go do R and D in an industry that makes money one out of five years, right?
+
+You know, it's just always, you know, it's just been so terribly difficult because it's been such, you know, driven by such violent commodization cycles.
+</details>
+
+**[Speaker 2]**: 不过最近这情况有点变了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That has changed a little bit, though, recently.
+</details>
+
+**[Speaker 1]**: 过去五年？好日子啊，伙计。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Over the last five years? Happy days, man.
+</details>
+
+**[Speaker 2]**: 所以三大内存厂商全都进入了全球市值前二十的公司。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So all three big memory vendors are in the top twenty most valuable companies on the planet.
+</details>
+
+**[Speaker 1]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 这变化太疯狂了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's a crazy change.
+</details>
+
+**[Speaker 1]**: 确实如此，谁能想到呢？而且任何看AI工作负载的人——预测过去总是容易的，预测未来就有点难了——你会看着它说：“AI就是一种内存工作——”
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's just so, right, you know, who would have thought, right, associated with it? And anybody who looks at the AI workloads, and it's always, you know, it's much harder to, you know, it's easy to predict the past, but it's a little bit harder to predict the future, right? And, you know, in that, you look at it and say, "AI is a memory work"
+</details>
+
+**[Speaker 3]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly.
+</details>
+
+**[Speaker 1]**: ——在里面。所以我认为，现在资本和技术需求的结合，将证明内存创新是合理的。现在有两个领域让我感到兴奋。一个是，我确实认为HBM的边缘带宽限制是一个根本性问题。所以基于这个想法——显然我们有一家公司在做这个，叫Dematrix，但我认为其他公司也会做，无论是Cerberus还是他们的技术。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, you know, inside of it. So I think there is the combination of capital and technology needs that will justify memory innovation. Now, there's two domains that I'm excited about, you know, for it. You know, one is, you know, this idea, you know, I do think that the shoreline bandwidth limitations of HBM is a fundamental issue, right? So with that, the idea, you know, and obviously, you know, we have a company, Dematrix, that's doing this, but I think others will be, you know, whether it's, you know, Cerberus, you know, and their techniques.
+</details>
+
+**[Speaker 2]**: 未来是堆叠的，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The future is stacked, yeah.
+</details>
+
+**[Speaker 1]**: 不管怎样，你得把内存和——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Somehow, you got to bring memory and-
+</details>
+
+**[Speaker 3]**: 从不止一个角度来说。
+<details><summary>Original English</summary>
+**[Speaker 3]**: In more ways than one.
+</details>
+
+**[Speaker 1]**: 你得把内存和计算结合在一起，以根本上全新的结构。我确实认为，鉴于AI领域现在有如此庞大的资本正在投入到这些工作负载上，我们实际上将能够突破其中一些物理挑战。所以我相信，而且我刚刚投资了一家——
+<details><summary>Original English</summary>
+**[Speaker 1]**: You know, you got to bring memory and compute together, right? You know, in fundamental new structures. I do think that, given the workload now has such capital being deployed against it, you know, in the AI space, that I do think we'll actually be able to break through some of those physics challenges as well, as well. So I do believe, and, you know, I've just funded-
+</details>
+
+**[Speaker 3]**: 你介绍了一些，对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You've introduced some, yeah.
+</details>
+
+**[Speaker 1]**: 对，我也刚刚投资了一家新的内存公司。它目前还处于隐身状态（stealth），但我对新内存领域即将出现的一些创新感到非常兴奋。你会看到新的内存材料。很多人在研究类似铁电材料（Faro electrics）的东西，寻找非电容式的、高密度的内存，寻找既高性能、高密度又可堆叠的内存。不过人们也在看低成本Flash这方面。
+
+我自己对这个想法不是特别热衷。我认为对于Flash或MRAM结构来说，底层存储单元的速度和性能有些问题。但我确实认为，三十年来第一次，内存创新就要来了。而且我觉得这会是一个令人兴奋的领域，我敢说我们那里会有好几家公司。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, you know, I've just funded a new memory company as well. That's still a stealth, but, you know, I, you know, I'm quite excited about some of the innovations that will occur in new memories. And you're going to see new materials, you know, for memory. You know, a lot of people looking at things like Faro electrics, you know, finding non-capacitive, you know, high-density memories, finding memories that can, you know, be high-performance, high-density, and stackable, right? But, you know, thing, you know, and people are looking at low-cost Flash, you know, for that.
+
+I'm not particularly enthusiastic about that idea myself. I think, you know, speed and performance of the underlying cell are somewhat problematic with a Flash or an MRAM structure. You know, but I do think there's, memory innovations are coming for the first time in thirty years. And I do think that's going to be an exciting space, and, you know, we'll have a couple of companies there, I'm sure.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 希望我们能一起做其中几家。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Hopefully, we'll do a few of them together.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 你觉得呢？我们要不要做——好吧，我们会在这里找到一些事做的。但我觉得三十年来第一次，内存创新离我们很近了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: What do you think? Should we do, okay, you know, but we'll, we'll find some things to do here. But I think memory innovation for the first time in thirty years is nigh upon us.
+</details>
+
+**[Speaker 1]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 几百亿（a couple of $10 billion）的市值能把事情推到一千亿，真是太神奇了。如果你说一万亿，好吧，抱歉。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's amazing what a couple of $10 billion of market cap could do to a hundred billion. And if you say a trillion, okay, sorry.
+</details>
+
+**[Speaker 3]**: 我觉得内存行业的市值现在已经增加了2.5万亿美元。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You know, I think the memory industry has now increased by market cap by two and a half trillion dollars.
+</details>
+
+**[Speaker 2]**: 那太棒了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's great.
+</details>
+
+**[Speaker 3]**: 过去四年里。我觉得大概是这个数字。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You know, over the last four years. I think that's about right.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That is.
+</details>
+
+**[Speaker 2]**: 当然，只要投在那里什么金融操作都不用干就行了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Of course, just invested there and not done any financial stuff.
+</details>
+
+**[Speaker 1]**: 对，正是如此。轻松赚钱。还要多久？你怎么看？抱歉，你继续。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, exactly. Easy money. How long? What's your view? Sorry, go ahead.
+</details>
+
+### 芯片堆叠、散热与存内计算
+
+**[Speaker 2]**: 是的。我想稍微展开说说堆叠这一块。如果你要预测，我们的芯片会以多快的速度变得“更高”？是会变成两层然后停在那里一段时间，还是我们会看到16层的三明治，愉快地把逻辑、内存和SRAM混合在一起？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yes. To to expand a little bit on the stacking part. If you have to predict, how quickly will our chips get get taller? This is going to be like, you know, we're going to go to two and then sit there for a while. Or will we have, you know, the 16 layer sandwich, you know, happily mixing logic memory and SRAM?
+</details>
+
+**[Speaker 1]**: 把这个拉下来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Pull down this.
+</details>
+
+**[Speaker 2]**: HPM在Mofa和视频领域正在下降，但你怎么看它的演进？
+<details><summary>Original English</summary>
+**[Speaker 2]**: HPM is going down at Mofa and video, but how do you see this evolve?
+</details>
+
+**[Speaker 3]**: 是啊，我觉得堆叠的问题在于，随着堆叠维度变高，整个堆叠的价值会变得更大，这意味着堆叠过程中任何单个层的良率必须持续提升。本质上，它不能是线性提升。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, you know, I think there's um, you know, the problem with stacking, right? Is now essentially the value of the stack, right? Becomes greater as you go to higher dimensionality of the stack, which means the yield of any individual layer in the stacking process has to keep coming. You know, essentially it can't go up linearly.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yep.
+</details>
+
+**[Speaker 3]**: 对吧？它必须是指数级提升。而当你做到8层或16层堆叠时，要以指数方式改善制造和缺陷特征，你把账一算，就会发现那太难太难了。你的制造流程必须极其接近完美。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right? You know, it has to go up exponentially. And improving the manufacturing and defect characteristics in an exponential way. You know, when you get to eight or 16 high stacks gets to be so, so hard when you run the math on that. Associated with it, you know, your manufacturing flows have to be so close to perfect.
+</details>
+
+**[Speaker 2]**: 他们可以设计成考虑进某种模型的样子。是的，就像我们在二维领域很久以来一直看到的那样。
+<details><summary>Original English</summary>
+**[Speaker 2]**: They could see designs that take into account a certain model. Yes, like we've seen it for like a long time for two dimensions.
+</details>
+
+**[Speaker 3]**: 对，当然。但记住，那就是DRAM的本质。你总是有坏块替换和备用行之类的。所以我绝不是在轻视那一点。但假设你已经那样做了，你仍然需要良率非常好。如果我有一颗裂开的晶粒（cracked die），我不管你在里面做了多少冗余设计，它就是一颗坏晶粒，对吧？所以正因为如此，我不是那种热衷于疯狂的16层、32层堆叠
+
+的人。我认为大概3层、4层、5层的堆叠最终会成为甜点区（sweet spot）。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, of course. But remember, that was the nature of DRAM. You always have bad block replacement and, you know, spare lines and so on like that. So I'm not in any way, right, you know, minimizing that. But assuming you're doing that, you still need the yields to be so good. You know, if I have a cracked die, I don't care how much resilience you've built into it. You can't, you know, it's a bad die, right? So, you know, those kind, you know, so as a result of that, I'm not, you know, a crazy 16, 32 stack,
+
+you know, kind of guy. I think there's going to be, you know, nice three, four, five stacks, you know, that just end up sort of being the sweet spot.
+</details>
+
+**[Speaker 2]**: 中层建筑，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The mid rises, yeah.
+</details>
+
+**[Speaker 3]**: 对，我预计一部分出于制造原因，一部分出于复杂性，那就是良率甜点区所在的地方。所以我觉得大多数方案最终会落在那里。但即便在那里，假设我现在有了一块很棒的计算瓦片（compute tile）。那块瓦片需要多大？我的意思是，现在一切都受到光刻尺寸限制（radical limited），对吧？我能不能转向更多的小芯片（chiplets），拥有更好的良率特性和更好的散热？
+
+然后你会说，我想在上面堆叠内存。是两层堆叠的内存，还是四层堆叠的内存？我不认为它会变成八层堆叠的内存，所以对我来说两层或四层差不多。但是随后供电需要集成进去，那又成了另一个元素。而且我希望它是在Z维度上的，因为我希望电源轨（power rails）也能接入到这里。然后我需要相当智能的RDL层来在整个平台上分发信号。
+
+所以在某种程度上，当你把所有这些部分加起来时，我的标准结构已经大约是8层堆叠了。我觉得这差不多就是你能做的极限了，至少按我们今天对制造的理解来看。然后，当然，我们预计光学技术会进来。所以你会有更多三五族（three, five）材料结构，它们会更靠近这个复合体。因为我希望我的I/O也能深度集成到那个结构里。
+
+所以我以硅为核心的部分需要得到这些其他三五族材料的补充。怎么把光连接（optical connectivity）构建进去？怎么把电源轨构建进去？我要说，那是一项工程壮举，也是一场制造噩梦。要把所有这些部分结合在一起，但随着时间推移，物理规律正把我们带向那里。正因为如此，再往里面塞一个16层堆叠，简直太疯狂了。
+
+两层或四层高的内存堆叠，我觉得那大概就是甜点区所在。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, right. You know, for and I and I expect for, you know, part of its manufacturing, part of its complexity associated with it, you know, where's those yield sweet spots associated? So that's sort of where I think most things land. But even there, right, you know, so let's say I now have, you know, I now have a great compute tile. Right? You know, how big does that tile need to be? I mean, everything's become radical limited now, right? You know, can I go to more chiplets that better yield characteristics, you better thermal?
+
+You know, and then you're going to say, I want a memory stack on that. You know, is it a two stack memory, a four stack memory? You know, I don't see it becoming an eight stack memory, you know, so to me two or four sort of right. Yeah, but then power delivery needs to get integrated into that. So that becomes sort of another element. And I want that in the Z dimension, right? Associated with it because, you know, I want my power rails coming into this as well. Right? And then I need, you know, fairly intelligent RDL layers to distribute signals across that platform.
+
+So to some degree, you know, my canonical thing is already about eight layer stick. When you add up all of those pieces associated with it. And I think that's about all you can do, right? At least as we understand manufacturing today. And then, of course, you know, we expect optics to come in. So you're going to have more three, five material structures, you know, that are going to be closer to this complex. Because I want, you know, my I O getting, you know, essentially, you know, deeply integrated into that construct as well.
+
+You know, so my silicon centric pieces need to get complemented by some of these other three, five materials. And how do I get optical connectivity built into this? How do I get power rails, you know, built into that? You know, that is a, you know, I'll say that is an engineering feat and a manufacturing nightmare. You know, to bring all those pieces, but that's where the physics is taking us over time. So because of that, you know, throwing a 16 high stack into, you know, it's like, that's crazy.
+
+You know, a two or four high memory stack, you know, I think that's probably where the sweet spot will be.
+</details>
+
+**[Speaker 1]**: 而且你还没谈到散热以及为此所需的新材料。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And you didn't talk about the thermal dissipation and new materials needed for that.
+</details>
+
+**[Speaker 3]**: 对，对。显然会有很多……首先，你就是不能有今天那样的物理热点（physics hotspots）。所以你必须更聪明地去利用和分散热量。但然后你会问：“好吧，我怎么同时把电送进去，又把热量从那些环境中散出去？”顺便说一句，如果我能以我想要的电压更高效地供电，并在电压调节中有更好的功率响应，
+
+那么我就不会制造出那么多“热烟囱（thermal chimneys）”。但我确实得思考怎么冷却这些东西。新材料扮演什么角色？金刚石和其他材料已被提出来作为更好的散热冷却方式。我怎么把更好的液冷技术之类的东西直接贴在上面，并且有良好的热特性？所以，是啊，我们这些工程师正在变成水管工，对吧？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah. And obviously, there's going to be a lot of, you know, you know, first thing, right? You just can't have some of the, you know, the physics hotspots that you have today. So you have to be more intelligent about how you use the heat and spread the heat. But, you know, then you're going to be saying, okay, how do I both get power in and dissipate power out of those environments? And by the way, if I can, you know, get much more efficient power in at the voltages I want with much better, you know, power responsiveness in my voltage regulation, you know,
+
+then I don't create as much thermal chimneys. But I do have to think, okay, how do I cool these things? And, you know, what role do new materials, diamonds and other things have been postulated as ways to, you know, do a better job of the thermal cooling? How do I then have better, you know, liquid cooling techniques and others, you know, sitting right on it? You know, with good thermal characteristics. So, yeah. You know, you know, we, we engineers are becoming plumbers, right?
+</details>
+
+**[Speaker 1]**: 没错。是啊，你不用担心M E C，芯片级的问题。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly. Yeah, you don't worry about M E C, the chip scale.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 让我问你一个相反的现象：有些人说，嘿，让我们把内存移出封装，在计算和内存之间直接全用光互连。那样会给你更多的自由度和更多的构建方式。与堆叠相比，作为另一个极端，你怎么看？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Let me ask you about an operate phenomenon, which is some people have said, hey, let's get the memory off of the package and just go all optical between the compute and the memory. And that'll give you more degrees of freedom and more ways of building things. What's your view on that as opposed to stacking that's other extreme?
+</details>
+
+**[Speaker 3]**: 是啊，我觉得在核心计算复合体中要求的O E O（光-电-光）接口越多，对我来说就越难。而且总会有相关的损耗。人们正在努力想出更聪明的技术来降低成本和功耗——在经过我的DAX和转换时，我浪费了多少功耗？
+
+所以我不喜欢那种方案，因为我觉得它确实能让你访问大型内存池，但我为了到达那里烧掉了大量电力。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, you know, I think the more O E O, right? Interfaces that, you know, you know, optical to electrical to optical to, you know, the more of those that you demand in your core compute complex, you know, to me is just hard. Right? In that sense, and you're always going to have losses associated with it. You know, people are, you know, working hard to come up with more clever techniques to decrease, you know, both the cost and the power, right? You know, how, how much of the power am I wasting as I go through my, you know, my DAX and, you know, conversions?
+
+So I'm not a fan of those, you know, because I think it gives you access to large pools of memory, right? But I burn a lot of power getting there.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 对吧？记住，本质上每次计算的飞焦数（femtojoules per compute）现在其实已经好得惊人了，相比之下，每比特通信的飞焦数要差一千倍。如果我要花那么多能量去访问大型内存池，我自己是不喜欢那些方案的。我认为它们某种程度上违背了该方案背后的底层物理规律。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right? And remember my, you know, the essentially, you know, the femtojoules per compute is now actually pretty amazingly good, right? The femtojoules per bit of communication is comparatively a thousand times worse, right? And if I'm spending that much to go get to large pools of it, so I don't like those approaches. You know, myself, I think they somewhat defy the underlying physics of the solution.
+</details>
+
+**[Speaker 2]**: 我的意思是，然后还有另一种方法，就是说：“看，我们能不能直接把计算和内存集成在一起？把一部分计算转移到内存里。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, and then there's sort of the other approach to say like, look, can we actually integrate compute and memory directly? Right? Shift some of the compute into the memory.
+</details>
+
+**[Speaker 3]**: 也就是一些存内计算（PIM）的方案。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's some of the PIM approaches.
+</details>
+
+**[Speaker 2]**: 对，正是如此。你怎么看？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, exactly. Right. So what? What are your thoughts about that?
+</details>
+
+**[Speaker 3]**: 我也不喜欢那些方案。因为我觉得工作负载——现在我必须把我的工作负载拿出来，把这些小小的计算片段推进内存里，这样我就不需要那么大的内存带宽进入我真正的计算单元了。这给工作负载带来了限制。再说一次，我在这件事上可能是错的，尤其是考虑到我们现在通过设计方面能够带来的灵活性和智能。但大多数PIM想法已经存在了25到30年。
+
+我觉得再过25到30年，它们仍然会待在那里。给我极佳的内存带宽，让我能够拥有高密度、高性能，并把它贴近真正的计算引擎。我预计随着时间推移，那在许多不断演变的工作负载上都会是更通用的解决方案。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I'm not a fan of those either, right? Because I think workloads, you know, because now I have to take my workload and I have to like, push these little pieces of compute into the memory, right? You know, so that, you know, I don't need as much bandwidth a memory coming into my real compute, right? And that puts constraints on workloads. And again, you know, I could be wrong on this, particularly some of the design flexibility and the intelligence that we can now bring, you know, through the, the design aspects. But most PIM ideas, you know, have been around for 25, 30 years.
+
+And I think 25, 30 years from now, they'll still be hanging around, right? In that sense, you know, give me great memory bandwidth, you know, that I can have, you know, high density, high performance and get it close to the real compute engines. I expect that's going to be a more generalizable solution across many and evolving workloads over time.
+</details>
+
+### 光互连与AI网络架构
+
+**[Speaker 2]**: 为什么呢？所以我们还是被困在越来越密集的芯片、更多的计算、更多的逻辑、更多的功耗里。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Why? So we're still stuck with denser and denser chips, more compute, more logic, more power.
+</details>
+
+**[Speaker 3]**: 不过I/O会好得多。我可是光学的超级粉丝，把所有I/O功能都转向光学。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And but much better I O. Now, I am a, I am a huge fan, right, of optical, you know, moving to optics for all I O function.
+</details>
+
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 3]**: 大约25年前我就宣告了铜的死亡。最终我会是对的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right? You know, I declared the death of copper about 25 years ago. Eventually I'll be right.
+</details>
+
+**[Speaker 2]**: 你依然是对的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You're still right.
+</details>
+
+**[Speaker 3]**: 对，对。很快有一天我会是对的。但我认为对我来说，所有的I/O都应该转向光学，但核心的计算-内存复合体不行。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah. One day soon, I'll be right. But I think is that, you know, to me, all I O should go to optical, right? You know, but that core compute memory complex, no, right?
+</details>
+
+**[Speaker 1]**: 那么在你看来，上光互连的第一步，是在纵向扩展（scale up）上比在横向扩展（scale out）上更优先吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So when do you, first step for going on optical is to scale up even more so than scale out?
+</details>
+
+**[Speaker 3]**: 对，对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah.
+</details>
+
+**[Speaker 1]**: 你怎么看？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What's your views on that?
+</details>
+
+**[Speaker 3]**: 是啊，我觉得我们现在正在看到。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, you know, and I think we're now seeing.
+</details>
+
+**[Speaker 1]**: 驱动它的应用或工作负载会是什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What would be the, like, the application of the workload driver, if you will?
+</details>
+
+**[Speaker 3]**: 嗯，我觉得驱动它的工作负载就摆在我们眼前。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, I think the workload driver is the one in front of us.
+</details>
+
+**[Speaker 1]**: 好吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay.
+</details>
+
+**[Speaker 3]**: 对吧？今天在我们的纵向扩展（scale up）环境中，我们放了成吨的铜，铜本质上正在变成一种越来越短的波导。突然之间，让我的铜在五米距离上工作，比让光学在100米距离上工作还要贵。所以我认为物理规律今天正把我们推向那里。那如果是这样，Pat，为什么我们还没转过去呢？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right? I mean, you know, today, you know, our scale up environments, we're putting tons of copper, right? You know, and essentially copper is becoming a waveguide that's getting shorter and shorter, right? And all of a sudden, you know, to make my copper work at, you know, five meters is more expensive than making optical work, right, at 100 meters, right? You know, so, you know, I think the physics is driving us there today, you know? And, you know, so if that's the case, Pat, why haven't we moved there already?
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 那是一条从未经过大规模检验的复杂供应链。而且我觉得现在大家都在看28、29年这个时间框架内的某种形式的NPO、CPO等等，因为不做这一步，我根本没法把我的纵向扩展环境扩到大型radics的计算集群。显然Nvidia已经表明了这一点。我觉得业界其他人也都预计那是汇合点（conversion point）。说实话，我本来就不该造NVL72。
+
+它是一项工程奇迹，也是一场制造噩梦。行业额外花了一年半的时间才消化掉那个庞然大物。我们能够把它规模化确实很了不起。但那也真正证明了，如果我们当时有更成熟的光学供应链，我们今天会先进得多。我们今天就能构建更好的纵向扩展环境，更好的功耗、更好的成本、更好的能源效率。但我们当时没有足够成熟的光学供应链来允许这一点。
+
+而那些问题不是轻而易举就能解决的。还有很多工作要做，但我觉得28、29年就是——
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's a complex supply chain that, you know, has never been tested at scale. And I think now, you know, I think everybody is looking at, you know, some form of N P O, C P O, et cetera, you know, in the 28, 29 timeframe, because, you know, I can't scale up to large radics, you know, compute clusters from my scale up environment without making that move. So, you know, clearly Nvidia has indicated that. I think everybody else in the industry expects, you know, that's the conversion point. You know, in reality, I should have never built an N V L 72.
+
+You know, it's an engineering marvel and it's a manufacturing nightmare, right? You know, they took the industry, you know, one extra year and a half to digest that beast, right? And it really is amazing that, you know, we're able to get it to scale and so on. But, you know, that really proved that had we had a more mature optical supply chain, we'd be much more advanced today. We'd be able to build better scale up environments today, you know, better, you know, power, better cost, better energy. But we didn't have the maturity of the optical supply chains to allow that.
+
+And those things are not trivial to get resolved. There's a lot of work to happen, but I think 28, 29 is the.
+</details>
+
+**[Speaker 1]**: 峰值容量。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Top capacity.
+</details>
+
+**[Speaker 2]**: 不管怎么说，是的。我们在网络中如何让光学器件发挥作用方面正在积累大量经验，我觉得其中很多都能很好地转化过去。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Good as that was, yes. We're kind of gaining a lot of experience how impact optics work in networking, right? And, and I think many of that will translate nicely to.
+</details>
+
+**[Speaker 3]**: 对，对，对，我也这么认为。但突然之间，这些东西必须在1000万块GPU的规模下工作。哇，对吧？而且它还得塞进封装里。这里面有很多事情，很多形式的光学器件不喜欢糟糕的散热环境。你猜怎么着？糟糕的散热环境就是这行的常态。所以我们有散热问题要处理，有封装集成问题。行业里我们没有足够的激光器产能，所以有一堆问题。但我没看到什么根本性的障碍。
+
+现阶段只是需要大量艰苦的工作，把所有这些部分拼在一起。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah, yeah, I do think. But all of a sudden, you know, it's like, okay, these things have to work, you know, at 10 million GPU scale. Wow, right? You know, and it has to fit in packages. And, you know, there's just a lot of things there, you know, and many forms of optical don't like bad thermals. Well, guess what? Bad thermals is the nature of the game for it. You know, so we have thermal problems to deal with, you know, package integration problems. We didn't have enough, you know, laser capacity in the industry, so a bunch of things. But I don't see anything there fundamental.
+
+It's just a lot of hard work at this point to pull all of those pieces together.
+</details>
+
+**[Speaker 2]**: 就网络架构而言，这是否也意味着要转向更多基于电路交换的网络（circuit switch networks）？仅仅是因为你没法无限扩展这些非常高速的光网络。
+<details><summary>Original English</summary>
+**[Speaker 2]**: In terms of the networked architecture, there's also mean a switch, what's more circuit switch networks? Just because, you know, you, you can't scale these, these very fast optical networks indefinitely.
+</details>
+
+**[Speaker 3]**: 嗯，我很喜欢斯坦福的另一位教授Nick McCune，也是我的好朋友。Guido，你也认识他一点。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, you, you know, I like, you know, Nick McCune, you know, another Stanford professor here, good friend of mine, you know, as well. You know, I mean, you know him a little bit also, Guido, you know.
+</details>
+
+**[Speaker 1]**: 他是论文导师吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Was he a thesis advisor?
+</details>
+
+**[Speaker 2]**: 他不是论文导师。
+<details><summary>Original English</summary>
+**[Speaker 2]**: He was not thesis advisor.
+</details>
+
+**[Speaker 3]**: 对，对。不过对我来说，他形容得很好。我们过去构建网络，是为了能够在不知道数据包会去哪里的情况下，处理任何去往任何地方的数据包。当你想到AI时，情况几乎正好相反：我们跑的是规模庞大且可预测的流量（flows）。单凭这个描述就会让人觉得：“嗯，那看起来更像是交换（switch）而不是分组（packet）。”所以我确实认为，转向光学以及拥有一个更可预测、更易管理、大规模流量型的工作负载，这两者的交汇——
+
+对我来说，是的，我们会一路把光学带入计算复合体中。我们也会一路走到OCS（光电路交换）或某种形式的光学交换，用于更可预测的流量。对我来说，那就是正确的架构。然后你会问：“那是纵向扩展（scale up）还是横向扩展（scale out）？”某种程度上，如果我的纵向扩展——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, yeah. So, but, you know, to me, he describes it well. You know, we built, you know, networks for, to be able to handle any packet going anywhere with no knowledge of where it might go. When you think about A I, you know, it's almost exactly the opposite, right? You know, we're doing flows that are large and predictable. So, and that says, just the very description says, hmm, that looks more like a switch than like a packet. So I do think this confluence of moving to optical, right? And, you know, having a workload that is far more predictable, manageable, you know, large and flow.
+
+You know, to me, you know, why do you see that? Yeah, we will go all the way to bringing optical into the compute complex. And we will go all the way to O C S or some form of optical switching, you know, with more predictable flows. You know, to me, that is the right, you know, architecture. And then you sort of say, is that scale up or scale out? And to some degree, if my scale.
+</details>
+
+**[Speaker 1]**: 它某种程度上消解了边界。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It sort of dissolves the boundary.
+</details>
+
+**[Speaker 3]**: 对，没错。如果我的纵向扩展足够大，那就可以说：“好吧，我的纵向扩展环境里的radics是多少？我什么时候想把它接到其他真正庞大的集群上？”对我来说，那最终是对未来的一个相当漂亮的答案。不过我看着的是一位在这方面比我专业得多的人，所以。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, right. If my scale up is big enough, then yeah, you know, just saying, okay, what's the radics in my scale up environment? And when do I want to hook it up to other clusters that are really big? And to me, that ends up being a pretty beautiful answer, you know, to the future. But I'm looking at somebody who's way more expert on this than myself, so.
+</details>
+
+**[Speaker 2]**: 我一直觉得纵向扩展（scale up）和横向扩展（scale out）在某种程度上是一种人为的区分。你能理解它从何而来，因为我们用了不同的协议，一个是前端网络，一个是后端网络等等。所以现在从实际操作的角度看，这是一个很大的区别。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Now, I, I, I, look, I always found scale up or is a scale up to some degree in artificial distinction. And you understand where it comes from, right? As we're kind of using different protocols, one is front end, one is back end network and so on. So right now, practically speaking, it is a, it is a big difference.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 如果你退一步，从系统架构的角度看，它实现的是同一个目标。只是带有一点不同的风味、不同的协议，随着时间推移，我觉得它们会融合。
+<details><summary>Original English</summary>
+**[Speaker 2]**: If you take a step back and look at it from a system architecture perspective, it achieves the same goal. You know, with slightly different flavors, slightly different protocols that over time I think will converge.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我是说，尤其是对于AI训练工作负载而言。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I mean, especially for the A I training workload.
+</details>
+
+**[Speaker 2]**: 对，不过我是说，训练和推理也开始看起来相当相似了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, although I mean, training and inference is starting to look fairly similar.
+</details>
+
+**[Speaker 1]**: 推理那部分（The influence corp）少一点。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The influence corp is less.
+</details>
+
+**[Speaker 3]**: 对，现在我要问了：你的大脑会停止学习吗？顺便说一下，这是工作负载演变的另一个特征。我确实认为，训练和推理的分离未来会变得越来越弱，而不是越来越强。这其实也是反对越来越多异构架构的一个小论点——我认为持续学习（continuous learning），会有一些算法领域说：是的，
+
+持续学习会成为算法的本质，我的推理环境确实需要不断更新我的模型权重，因为这能给我带来越来越多的精进和跨工作负载的演进，甚至进入不那么正式的训练环境。在那些环境里会有更小的数据集吗？所以我不确定那是不是一个——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, now I'm going to, you know, right, does your brain stop learning? Right? You know, you know, when, yeah, by the way, is another characteristic of workload evolution. I do think the, you know, the separation of training and inferencing is going to become, you know, less so going forward, not more so. Right? And that's a little bit of the argument against, you know, you know, more and more heterogeneous architectures is I think continuous learning, you know, I think there'll be algorithmic domains that will say, yes,
+
+continuous learning, you know, becomes the nature of the algorithm where, yeah, I do want my inference environment to be updating my model weights because, you know, that's giving me more and more refinement, you know, evolution across, you know, workloads, moving into environments that are less formalized training as well. Will our smaller data sets in those environments? So, you know, I'm not sure that's a.
+</details>
+
+**[Speaker 1]**: 但对于推理来说，要派上用场所需的节点数量直径更小。所以对于训练来说，这就是它的含义。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But the number of nodes you need in order to be useful is a smaller diameter for inference. So that's the training, that's what it means.
+</details>
+
+**[Speaker 2]**: 今天来说确实如此，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Today, that's true, yeah.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 我觉得异构性可能还是有其作用的，只是来自另一个角度：不同类型的AI工作负载需要非常不同的底层东西。比如有的更受限于计算，有的更受限于内存带宽。还有小型的扩散（diffusion）工作负载，它的最优芯片看起来和那种顶级的、15万亿——抱歉，50万亿权重（50 trillion weight）且需要超大规模的LLM非常不同。所以我认为如果有什么东西能推动异构性的话，那可能就是它了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, I, I still think there might be a role for heterogeneity coming from a different angle, which is that different types of A I workloads require very different underlying. Like it's someone more compute limited, someone more, more memory bandwidth. Have a small diffusion workload also, right? The optimal card for that looks very different from, you know, a, a top of the line, you know, 15 trillion dollar, 50, sorry, 50 trillion weight L L M, right? That needs a great massive scale. So it's, I think that that might drive heterogeneity, if anything.
+</details>
+
+**[Speaker 3]**: 对，我觉得那确实有一点空间。但我也会说，好吧，现在我谈的是在我的数据中心里投入一百万块GPU去工作。而你说：“嗯，针对那个特定的扩散工作负载，我真的应该放一些按这种方式优化的芯片。”于是我现在开始放一千块那种芯片，然后针对另一个工作负载，我需要两千块这种芯片。而突然之间，你就拿不到某些——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, I, I think there's some room, room for that, yeah. But I'd also say, okay, now I'm talking about putting a million GPUs to work in my data center, right? And you say, well, you know, for that particular diffusion workload, you know, I should really put something optimized this way, right? So I'm now going to start, you know, putting, you know, a thousand of those in, right? And for that workload, I need, you know, 2000 of these in. And, you know, for some, you know, and all of a sudden, you know, you don't get some of the, you know,
+</details>
+
+<!-- chunk 2/2 -->
+
+**[Guest]**: 你会提到的那种规模上的灵活性，对吧？还有，管理、升级、连接，以及故障域之类的事情，要花我多少钱？
+<details><summary>Original English</summary>
+**[Guest]**: the flexibility of scale, right, that you would say, and, you know, how much does it cost me to manage and upgrade? And, you know, connect and, you know, fault domain, you know, all those types of things.
+</details>
+
+**[Speaker 2]**: 智能体会完成所有的升级，所以那不再是个问题了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The agents will do all the upgrades, so that's no longer a problem.
+</details>
+
+**[Guest]**: 对，对，对。谢谢你。一切都变得容易了。太好了，我不在乎了。
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, yeah, yeah. Thank you. Everything gets easy. So good. I don't care.
+</details>
+
+### 电力与能源容量
+
+**[Speaker 1]**: 好的，机群管理聊完了。我们聊过了算力、内存、网络，下一个就是电力。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, so fleet management is done. So we talked about what compute, memory, networking, power is the next one.
+</details>
+
+**[Guest]**: 对，对。
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, yeah.
+</details>
+
+**[Speaker 1]**: 你刚才提到了芯片内部或芯片上的垂直供电。但我是说，还有 800 伏直流电，有数据中心的供电，还有一直延伸到发电端的整个生态系统，以及这背后的社会政治维度，等等等等。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And you touched upon vertical delivery inside the chip or on the chip. But I mean, there's 800 volt DC, there's power delivery to the data center. There's an entire ecosystem all the way to power generation and the socio-political dimensions of that and so on and so forth.
+</details>
+
+**[Guest]**: 对，对。
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, yeah.
+</details>
+
+**[Speaker 1]**: 那么哪里需要创新，哪里又是纯粹的执行？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So where does innovation come in and where does like it's pure execution?
+</details>
+
+**[Guest]**: 如果我们从第一性原理出发，我们的国家在能源容量方面做得很糟糕，对吧？基本上，我们经历了 10 到 15 年，这段时间里我基本上是在以增加可再生能源的速度关停煤电。所以从整体能源容量来看，这个国家基本上处于停滞状态。这不好，因为在 AI 数字时代，能源容量就等于经济容量，对吧？所以如果你认同这个论点——我认为这是非常可以证明的——基本上，作为一个国家，我的经济容量停滞了 15 年。
+
+过去五年里，我们看到了这种巨大的涌入，只管给我更多的容量。但我认为，即便如此，我们可能也只是把国家能源容量提高到了每年增长 4%。
+<details><summary>Original English</summary>
+**[Guest]**: Well, you, the, you, and if we start at, you know, first principles here, you know, our, our nation has done a terrible job with this energy capacity, right? You know, essentially, we went through 10 to 15 years where essentially I was taking coal offline at the rate I was adding renewables. And essentially, the nation was flatlined in terms of overall energy capacity. Not good, because in a A I digital age, energy capacity equals economic capacity. Right? So essentially, my economic capacity as a nation, flat for 15 years if you buy that thesis, right, which I think is very, you know, provable. Over the last five years, I've, you know, we've seen this enormous influx and to just give me more capacity. But, you know, I think, you know, even with that, we've gone to maybe increasing our national energy capacity 4% per year.
+</details>
+
+**[Speaker 1]**: 大概是那样。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Something like that.
+</details>
+
+**[Guest]**: 基本上是从零到一，对吧？哇，4 倍还是 4%，对吧？所以对我来说，这是个糟糕的局面。我们就是需要更多的能源容量。所以第一点，显然我们在那个领域有一些公司。我们之前和 Alva 聊到过核电升级就是其中之一。我认为核电作为基荷电力，是我们想要建造更多的一种非常棒的东西。不幸的是，我们所有的可再生能源都对中国有很深的依赖，这对我们来说非常不幸。燃气轮机的交付周期目前竟然长达八年，对吧？所以我们确实处于一个很难快速扩张的环境中。但首先，我们就是需要更多容量。
+<details><summary>Original English</summary>
+**[Guest]**: Going from, you know, essentially zero to one, right? Wow, 4X or 4%, right? So to me, you know, that, you know, it's a bad situation. So we just need more energy capacity for it. So number one, and obviously, we have some companies in that space. You know, we talked about nuclear upgrading as one of those with Alva. And, you know, I think nuclear, right, you know, is base load is, you know, a fabulous thing that we want to go build more of. You know, unfortunately, all of our renewables have, you know, deep dependencies in China, which is very unfortunate, you know, for us, you know, we're, you know, you know, gas turbine lead times are only eight years at this point, right? So, you know, you know, I mean, we really have a difficult environment to scale up rapidly. But one, we just need more capacity.
+</details>
+
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Guest]**: 而且从根本上说，能源容量在某种程度上抑制了我们对 AI 的狂热，对吧？因为如果我没办法给它们供电，为什么要建一个新的数据中心、买那一百万块 GPU 呢？对吧？而且我认为你会看到越来越多那样的数据中心项目出现违约，因为电力到不了位。
+<details><summary>Original English</summary>
+**[Guest]**: And fundamentally, energy capacity somewhat dampens how euphoric we can get on A I, right? Because, you know, why build a new data center and buy, you know, the million GPUs if I can't power them? Right? And I think you're going to see more and more defaults happening on many of those data center projects because the energy won't be there.
+</details>
+
+**[Speaker 1]**: 所以你认为这会是一个显著的阻力？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you think it'll be a significant headwind?
+</details>
+
+**[Guest]**: 我认为它会是一个阻力。而且我觉得你已经开始看到它的一些早期迹象了，Oracle 的那个评论，我认为只是你未来会看到的众多例子中的第一个。现在，这并不是说我们因此就会放慢脚步，但我认为人们会开始问：我真的有足够的电力来支撑我所做的资本承诺吗？比如用于数据中心机架的水泥和购买 GPU。所以我确实认为它会成为一个上限。
+
+但我们需要更多的能源容量，我们需要在这方面引入更多创新，而且我们需要让更多这样的供应链留在美国。核电是我的最爱之一，美国上一座投入运行的核反应堆是什么时候？是 20 年前了，对吧？我们就是停掉了一个非常有能力的行业。这是第一点。我们还需要大幅提高电力网络的输送效率。正如你所说，转向 800 伏直流电数据中心，绝对应该，对吧？并且能够消除沿途因为历史原因和标准化原因而存在的那么多转换步骤。好吧，我们得解决这个问题，800 伏直流电，爱迪生的复仇即将降临到我们身上。
+<details><summary>Original English</summary>
+**[Guest]**: I think it will be a headwind. And I think you're already starting to see some of the first indicators of that, the oracle, you know, comment, you know, it was just, I, I think that's the first of what you're going to see many. Now, it's not like we're going to slow down as a result, but I think people will start saying, do I really have the energy, you know, to underwrite the capital commitments that I'm making? You know, for, you know, cement for data center racks and GPU purchases. So I do think it's, you know, going to be a, a, you know, an upper bound. But we need more energy capacity and we need to get more innovation into that. And we need more of those supply chains in the U S. Nuclear, one of my favorites, you know, when was the last nuclear reactor that came online in the U S, right? You know, it's 20 years ago, right? You know, we just stopped, you know, a very capable industry. So that's one we need more, you know, we need to get much more efficient at delivery, you know, the power networks. And as you said, you know, moving to 800 volt DC data centers, absolutely, you know, right? You know, and being able to eliminate so many conversion steps along the way because of, of historical, you know, reasons and, you know, standardization reasons. Okay, we got to fix this, you know, and 800 volt DC, the revenge of Edison is upon us.
+</details>
+
+**[Speaker 1]**: 是的，我刚才正想这么说。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yes, I was just going to say.
+</details>
+
+**[Guest]**: 是的，我喜欢这么说。所以我确实认为我们需要更好的电力转换。我们有几家公司，其中一家做垂直 GaN（vertical GAN），我认为那将会是一项杀手级技术，能够一步完成 800 伏转 48 伏、800 伏转 12 伏甚至 800 伏转 5 伏的转换，对吧？这能给你带来多得多的能源。我们刚才提到了……
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, I like to say, so, you know, I do think that ends up being, we need better power conversion. You know, we have a couple of companies, one of those vertical, you know, vertical GAN, you know, I think will be, you know, a killer technology, you know, to be able to do 800 to 48 or 800 to 12 or even 800 to five in one conversion step, right? Which just gives you a lot more energy, you know, we touched on.
+</details>
+
+**[Speaker 1]**: 固态变压器。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Solistate transformers.
+</details>
+
+**[Guest]**: 对，所有那些固态变压器、开关等等，重建电力输送网络。我认为这方面会有很多创新，有点像是，“好吧，电力又变酷了”，对吧？然后你在冷却系统里也会需要所有这些东西，对吧？所以那里也会有一堆创新。你的涡轮机、制冷剂，突然之间又都变成了令人兴奋的新技术。
+
+所以对于我们所有搞硬件的人来说，这就像是文艺复兴，兄弟。这将会是……
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, you know, all of those are, you know, solistate transformers, switches, et cetera, you know, rebuilding, you know, the power delivery network. And I think that will, you know, have a lot of, you know, innovation, you know, sort of like, okay, power's cool again, right? You know, you know, for it. And then you're going to need all of those in the cooling systems as well, right? You know, and so there'll be a bunch of innovations in that, you know? So, you know, your turbines and refrigerants and, you know, all of a sudden, they get to be, you know, exciting new technologies again. So, you know, for all of us hardware guys, this, yeah, this, yeah, it's like Renaissance and brother. This is going to be.
+</details>
+
+**[Speaker 1]**: 过了 25 年，我不得不回去重读卡诺（Cardinals）效率了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: After 25 years, I had to go back and read about Cardinals.
+</details>
+
+**[Guest]**: 卡诺效率（Cardinal efficiencies）。哦，对，那可真是好东西。热力学第一定律是怎么运作来着？
+<details><summary>Original English</summary>
+**[Guest]**: Cardinal efficiencies. Oh, yeah, isn't like good stuff. How does that, first law of thermodynamics work?
+</details>
+
+**[Speaker 2]**: 绕了一圈还是这些东西。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Something after all here.
+</details>
+
+**[Guest]**: 所以在这方面，这将会是一个令人兴奋的时代。但我们也要说，我们需要改变物理规律，对吧？因为过去五代 Nvidia 芯片的 CMOS（seam loss）——本质上是每 tera flop 的功耗——没有改善，停滞不前了，这不行，对吧？这就是为什么我们投了一家超导公司 sno、snowcat，它提供了从根本上改变物理规律的机会，能效比能好上一千倍。
+
+所以我确实认为其中一些创新在不久的将来就会到来。
+<details><summary>Original English</summary>
+**[Guest]**: You know, so, so it's going to be, you know, an exciting time that way, you know? But, you know, you know, we also say, you know, we need to change the physics, right? Because seam loss hasn't improved, you know, the essential power per ter, you know, power per tera flop for the last five generations of Nvidia chips, you know, flatline, not okay, right? And that's where some of the things, you know, we have a superconducting company, sno, snowcat, right? Which affords the opportunity to fundamentally change the physics, you know, a thousand times better power performance. So I do think some of those innovations are upon us in the near future.
+</details>
+
+### 虚拟机与面向智能体的 VMware
+
+**[Speaker 1]**: 过去这一个小时，我的时间管理太糟糕了。还有太多话题没聊到，但离开前我们至少得聊一个。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I've been a terrible time manager here for the past hour. So, so many topics yet to cover, we didn't cover, but we got to cover at least one before we leave.
+</details>
+
+**[Guest]**: 好的。
+<details><summary>Original English</summary>
+**[Guest]**: Okay.
+</details>
+
+**[Speaker 1]**: 因为现在……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Because now.
+</details>
+
+**[Guest]**: 你说了算。
+<details><summary>Original English</summary>
+**[Guest]**: You're in charge.
+</details>
+
+**[Speaker 1]**: 对，我也是这么想的。现在虚拟机（VM）又回来了。作为 VMware 前 CEO，你怎么看？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yes, so I thought. Now V M's are back. How do you think about that? The former CEO of VMware.
+</details>
+
+**[Guest]**: 嗯，我……
+<details><summary>Original English</summary>
+**[Guest]**: Well, you know, I, I.
+</details>
+
+**[Speaker 2]**: 我觉得自己被排除在这个话题之外了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I feel excluded from this conversation.
+</details>
+
+**[Speaker 1]**: 不，不，不。
+<details><summary>Original English</summary>
+**[Speaker 1]**: No, no, no.
+</details>
+
+**[Speaker 2]**: 滥交式（Promiscuous）模式。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Promiscuous.
+</details>
+
+**[Speaker 1]**: 最后一部分我本来还想聊聊网络的，不过我觉得……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Final bit was, I was going to talk about networking as well, so, but I don't think.
+</details>
+
+**[Guest]**: 嘿，我认为每一次创新总是会导向下一个抽象层，对吧？而且我觉得这些想法里的很多……我总是喜欢说，今天我们的世界里有什么是新的呢？数据结构、算法和抽象，对吧？我们又回到了这些基础的东西上。而且我认为，虚拟机这种抽象，无论是从基础设施层面还是从应用层面去做，它依然是一个基础性的抽象模型，永远值得在计算层次结构中占有一席之地。那么你觉得呢？我们俩谁回去掌管 VMware？
+<details><summary>Original English</summary>
+**[Guest]**: You know, hey, you know, I, I think the, you know, every innovation has always led to the next abstraction, right? And I think many of these ideas and, you know, right, you know, I always like to say, you know, you know, what's, what's new in our world today, you know, data structures, algorithms, you know, and abstraction, you know? You know, we bring it back to those, you know, foundational and, hey, you know, I think, you know, the virtual machine abstraction, you know, whether it's done from the infrastructure level or from the application level, you know, I think it's still a foundational abstraction model, you know, that deserves to always have a place in the compute hierarchy. So, you know, so what do you think? One of us go back and run VMware?
+</details>
+
+**[Speaker 1]**: 是啊，我好像就是这么跟 Guido 说的，该回去重新掌管 VMware 了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, that's what I tell, I think I told Guido, it's time to go back and run VMware again.
+</details>
+
+**[Guest]**: 是的，是的，没错。而且我确实认为这些抽象里的某些部分……但你也会想到，就像我们在 VMware 做的事情之一，我们基本上管理了计算层次结构的方方面面，对吧？你管理工作负载，你管理网络，你管理存储系统。那你要怎么去抽象它们？我认为在 AI 的语境下，我们想到这些智能体集群（agents swarms）。那谁来管理这些智能体？谁来围绕所有这些智能体创建安全配置？谁来管理智能体的性能？基本上，虚拟化和管理的每一个基本要素，都需要在下一个计算层次结构中被重新创造。而且将会有很多出色的公司在这个领域实现突破，找到解决这些事情的方法。
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, yeah, no. And, you know, and I do think some of these abstractions, you know, but you also think about it. And like one of the things we did at VMware, we, you know, essentially, you know, managed every aspect of the computing hierarchy, right? You know, and you manage the workload, you manage the network, you manage the storage, you know, system. And how do you abstract those? And I think in the A I context, right, we think about, you know, these agents swarms. Well, who's going to manage the agents? Who's going to create the security profiles around all of the agents? Who's going to be managed the performance of the agents? You know, essentially, every fundamental element of virtualization and management needs to get recreated in this next computing hierarchy. And there's going to be lots of wonderful companies that, you know, sort of break through for how those things will be, you know, done.
+</details>
+
+**[Speaker 1]**: 好的。你想在网络这个话题上收尾吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay. Do you want to end it on networking?
+</details>
+
+**[Speaker 2]**: 不，不，其实我想在虚拟机这个话题上再多停一秒。对我来说最有趣的是，我们现在构建虚拟机是为了让它们适合智能体使用，而不是适合人类使用。我们在其他一些公司看到的是，这会极大地改变产品形态，极大地改变你营销它们的方式，对吧？比如你是不是希望智能体为你做选择。这也会极大地改变你能容纳多少复杂度，改变启动速度应该有多快。人类比智能体有耐心多了。
+
+所以，如果你今天要重建 VMware，它会有什么不同？
+<details><summary>Original English</summary>
+**[Speaker 2]**: No, no, actually, I, I love to stay with the, with the V M's for a second. And the, the most interesting for me is that we're now building V M's so that they're usable for agents as opposed to usable for humans. And what we've seen in some other companies is that the change is a lot, the form factor that changes a lot, how you market them, right? Whether you want the agent to make the pick for, for, for you, we are offering. It, it changes a lot how much complexity you can have. It changes how, how quickly the startup should be. Humans are a lot more patient than, than agents. Um, so it's, if you have to rebuild VMware today, how would it look different?
+</details>
+
+**[Guest]**: 是的，我确实认为……
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, and, and I do think.
+</details>
+
+**[Speaker 2]**: 面向智能体的 VMware，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: The, the VMware for agents, right?
+</details>
+
+**[Guest]**: 是的，我确实认为，是不是也需要一个“给人类用的、面向智能体的 VMware”，对吧？
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, and I, and I do think there's, you know, does there need to be a VMware for agents for humans, right?
+</details>
+
+**[Speaker 2]**: 我明白你的意思了，是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I see what you mean, yes.
+</details>
+
+**[Guest]**: 对吧？从这个意义上说，我需要人类……
+<details><summary>Original English</summary>
+**[Guest]**: Right? You know, in the sense that, you know, I need humans.
+</details>
+
+**[Speaker 2]**: 咱们还是只聊智能体吧，它们有趣多了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Let's stick to the agents, they're way more interesting.
+</details>
+
+**[Guest]**: 对，但我认为这是一个很重要的点，因为我确实觉得需要有——我借用 Dario 的“宪法”（constitution）这个说法，或者说护栏，或者说能够设定策略。然后你会说，好吧，我们今天所熟知和喜爱的虚拟机的每一个方面，现在都是在为智能体服务，而不是在为硬件和人类服务，对吧？所以我认为这成了你这边的根本设计约束。我如何让智能体变得出色？我如何让它们安全？我如何让它们高性能？我如何抽象它们？我如何迁移它们？所有这些东西都有了新的具体形式，比如面向智能体的 VMotion，对吧？就像所有这些东西在这里都会有它们新的体现。但我同时也需要思考，人类如何设定策略、描述那些“宪法”、获取仪表盘等等。我认为这正是事情有趣的地方，因为你需要同时做到这两者，而不是只做其中一个。
+
+不过最根本的——或者说最难的设计部分，就像我们当年为虚拟机做的那样，是以高性能的方式为应用或操作系统抽象硬件。而在这里，是为智能体抽象硬件和运维。这是你所服务的根本对象。
+<details><summary>Original English</summary>
+**[Guest]**: Yeah, but, but, you know, I think it's an important point because I do think that there needs to be, you know, and I'll use, you know, Dario's constitution, right? Or guardrails, right, or being able to set policies. And I think then you, you really say, okay, every aspect of the virtual machine, as we know, we love it today, it is servicing agents, right? As opposed to servicing hardware and humans, right? So I think, you know, that becomes your fundamental design constraint on this side. You know, how do I make agents great, right? How can I make them secure? How can I make them performant? You know, you know, you know, how do I abstract them? How can I migrate them? All of those things, you know, have the new embodiments, you know, V motion for agents, right? It's like every one of these will have the new embodiment here for them. But then I also need to think about how can humans be setting the policies, describing the constitutions, you know, getting the, you know, dashboards, et cetera. And I think that's sort of, you know, where the interesting thing is, because you need to do both of those, right? Not just one of those, but the fundamental, you know, I'll say, the hard design stuff like we did for, you know, virtual machines was associated, abstracting the hardware in a performant way for applications or operating systems. Here it's, you know, abstracting the hardware and the operations for agents. It's a fundamental thing that you're serving.
+</details>
+
+**[Speaker 1]**: 聊这些非常棒，非常感谢你 Pat 今天能来，我们下次再聊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It was great discussing this and thank you so much, Pat, for coming in and we'll do it again.
+</details>
+
+**[Guest]**: 你们俩是我最喜欢的人之一，随时欢迎。
+<details><summary>Original English</summary>
+**[Guest]**: Well, two of my favorite people, anytime.
+</details>
+
+**[Speaker 1]**: 好的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: All right.
+</details>
+
+**[Speaker 2]**: 太棒了，谢谢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That was awesome. Thank you.
+</details>
+
+**[Guest]**: 谢谢。
+<details><summary>Original English</summary>
+**[Guest]**: Thank you.
 </details>
