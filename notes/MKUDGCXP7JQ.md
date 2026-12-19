@@ -6,58 +6,92 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=MKUDGCXP7JQ
 speaker: 超級歪 SuperY
 tags:
-  - joke-psychology
+  - gender-politics
+  - race-identity
+  - humor-theory
   - social-norms
-  - power-dynamics
-  - gender-race-politics
-title: “幽默的心理學：從奧斯卡事件探討權力、性別與種族的幽默倫理”
-summary: “本文以奧斯卡事件為引，深入解析幽默的心理學與倫理。探討了玩笑如何 subvert 權威、揭示潛意識慾望，以及性別、種族與權力關係在幽默中的複雜交織。強調觀眾在定義玩笑存在及其倫理上的關鍵作用。”
+  - media-critique
+title: 从奥斯卡掌掴事件看光头笑话背后的性别与种族政治
+summary: 文章以奥斯卡掌掴事件为切入点，探讨光头为何成为女性尤其是黑人女性的笑柄。通过对比男性光头的阳刚形象，分析毛发如何作为性别分类符号，并指出黑人女性发型面临的种族压迫。文章进一步引用弗洛伊德理论，解析笑话本质在于颠覆权威，强调观众在笑话伦理中的责任。
 insight: ''
 draft: true
 series: ''
-category: psychology
+category: culture-history
 area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - Chris Rock
+  - Will Smith
+  - Jada Pinkett Smith
+  - Rowan Atkinson
+  - Paul
+  - Freud
+  - Aristophanes
+  - Tirica
+  - Katrina Brown Jackson
+  - Wylie Sipher
+companies_orgs:
+  - American Airlines
+  - Sony Music
+  - US Supreme Court
 products_models: []
-media_books: []
+media_books:
+  - Laundry Blues
+  - Chop Suey
+  - Look at Her Hair
+  - GI Jane
+  - Shaolin Soccer
 status: evergreen
+prompt_versions:
+  writer: 6200b936573e
+  extractor: 587b1f17434a
 ---
-### 奧斯卡事件與光頭的雙重標準 (The Oscar Incident and the Double Standard of Baldness)
+第九十四届奥斯卡金像奖颁奖典礼，主持人Chris Rock对着Jada Pinkett Smith开了个玩笑：“Jada，I love you，GI Jane too，can't wait to see it”，暗指她的光头就像《魔鬼女大兵》里从军的女主角一样，让老公Will Smith上台赏他一巴掌，成为电视史上最戏剧性的一刻。事件发生后，引发网络上指责两方的论战，一派认为Will Smith动手打人就是不对，另一派认为是Chris Rock先发动言语暴力，嘲笑生病而剃发的Jada。事后Will Smith发文公开道歉，让争执告一段落。但没被探讨的是整个事件的起点，为什么女人光头会被认为是一个笑话？
 
-The 94th Academy Awards ceremony featured a notable incident where host Chris Rock made a joke about Jada Pinkett Smith's bald head, referencing the movie "GI Jane 2." This remark, alluding to her appearance akin to a military heroine, prompted her husband, Will Smith, to walk onto the stage and slap Rock. This moment became one of the most dramatic in television history, igniting an online debate about the two parties involved. One perspective argued that Will Smith's physical retaliation was wrong, while another contended that Chris Rock initiated verbal violence by mocking Jada's shaved head due to illness. Following the incident, Will Smith issued a public apology to conclude the dispute. However, a crucial aspect often overlooked is the event's starting point: why are bald women perceived as a subject for jokes? This contrasts with depictions in media, such as Stephen Chow's "Shaolin Football," where baldness is not necessarily treated as an alien characteristic or a joke, and in Hollywood, where bald men are often portrayed with masculine and handsome imagery. The central question posed is: why does a man's bald head contribute to a masculine myth, while a woman's bald head is reduced to a joke?
+等等，我们不是早在周星驰的《少林足球》里看过一样的段子了吗？“你怎么弄的跟个外星人一样？”“我不会剪头发，剃光了比较快一点。”“你来这干什么？”“我想帮你们比赛啊。”“你怎么帮啊？你快点回火星吧，地球是很危险的。”
 
-### 幽默的社會學根源 (Social Roots of Humor)
+在周星驰跟Chris Rock的例子里，我们看到了女性光头要么是被当成外星人，不然就是女大兵。如果今天是Will Smith重病而剃光头，大概就不会被写成笑话。光头男在好莱坞一直都是被打造成阳刚帅气的形象。因此我们要问的是，为何男人光头是打造阳刚神话，女人光头却是个笑话？
 
-To understand this, let's consider historical and cultural perspectives on appearance and societal norms. At the end of the 19th century, the first batches of Chinese students studying abroad in the Qing Dynasty retained their long hair, which was then mocked by Americans as "pigtails." If talk shows had existed then, the long hair of Han Chinese might have become a joke. Indeed, in 1930, American Van Buren Studios produced an animation called "Laundry Blues" that ridiculed Chinese people, depicting them with pigtail-like hair and exaggerated "Chinese accents." This animation later spawned a sequel, "Chop Suey." The reason why certain hairstyles, like these, become objects of ridicule is often because they do not conform to socially expected gender norms.
+## 毛发与性别分类
 
-In Western societies, hair has historically symbolized the maintenance of the **性别二元对立**（gender binary） distinction. The Apostle Paul's writings in the Bible suggest it is unnatural for a man to have long hair, while it is an honor for a woman. Long hair thus became a gender symbol imposed on women. Concurrently, societal expectations dictate that girls should not have beards or leg hair, whereas boys are expected to keep them. Through this configuration of hair, society establishes a system of classification to maintain gender distinctions. This was highlighted in 1968 when American feminists launched the Miss America protest, symbolically discarding "feminine symbols" imposed on women, such as hair clips, false eyelashes, and fake long hair. If this system of gender classification based on hair did not exist, the mockery of 19th-century Chinese hairstyles or Jada Pinkett Smith's appearance today would not have occurred.
+让我们从一个相反的案例开始。在十九世纪末，中国清朝第一批留洋的学生就曾因为长头发而被美国人笑是猪尾巴。如果十九世纪有脱口秀的话，汉人的长发就会变成一个段子。事实上，在一九三零年，美国范伯伦工作室还真的制作了一部笑中国人头发的动画，叫做《Laundry Blues》。影片里中国人的头发都像猪尾巴一样，还搭配着奇怪的中国腔。这部动画后来还拍了续集《Chop Suey》。
 
-### 種族與外貌歧視的交織 (Intersection of Race and Appearance Discrimination)
+华人的发型之所以变成嘲笑的对象，是因为它不符合社会期待的性别规范。在西方，毛发自古就是维系性别二元区分的象征。保罗在圣经里就曾经说过，男人有长发就是不合本性的羞辱，女人有长发却是一种荣耀。长发变成强加在女性身上的性别象征，但同时女生却又不能有胡子或是腿毛，反而是男生必须保留胡子跟腿毛。透过这种毛发的配置，社会建立了一套分类系统来维系性别区分。所以在一九六八年，美国女性主义者就曾经发起一场运动，把所有强加在女性身上的阴性象征都丢到垃圾桶里，像是发夹、假睫毛、假长发。如果没有这一套毛发的性别分类系统，十九世纪的中国人跟当今的Jada就不会变成笑点。
 
-However, Jada Pinkett Smith is not just a woman; she is also a Black woman, and "**脱发**"（Alopecia）, the condition she suffers from, is more prevalent among Black women. This is a significant reason why the Black women's community largely supported Will Smith after the incident. Black women's hair has a complex history in America; from a young age, they are often taught that conforming to hair that resembles that of a white woman enhances their social standing. This pressure leads many Black women to perm their hair straight, hoping to meet societal expectations of "white aesthetics." The long-term damage from such practices unfortunately increases the likelihood of hair loss. Therefore, behind this seemingly simple physical condition lies the problem of racial oppression.
+## 黑人女性的头发
 
-This oppression of Black women's hair is even recognized by the system. In 1981, a Black female flight attendant sued American Airlines because the company prohibited her from wearing **编织发辫**（cornrows）, demanding she tie her hair into a bun for work. The flight attendant argued this was racist against Black women, as cornrows have a long history and are part of their cultural identity. Being asked to change her hairstyle was akin to severing cultural roots. However, the U.S. court dismissed the case, stating the airline did not demand she cut her hair but only that she tie it up during work hours, allowing her to wear her preferred style afterward. This ruling effectively institutionalized discrimination against Black women's hairstyles. Controversies regarding Black female students' hair not conforming to school "hair" rules have been frequent in the United States.
+但Jada不只是女人，还是个黑人。她所罹患的脱发病常常发生在黑人女性身上，这也是为什么事件爆发后，黑人女性社群普遍支持Will Smith，因为黑人女性的头发在美国有很复杂的历史。他们从小就被教育，如果你的头发越像白人女性，你就越能在社会上立足。因此黑人女性常常把头发烫直，希望符合社会期待的白人审美观。结果长期伤害头发的结果，就是黑人女性更容易罹患脱发病。所以看似简单的生理疾病，背后隐藏的是种族压迫的问题。
 
-In 1996, Brazilian comedian Tiririca released a song titled "Olha o Cabelo Dela" (Look at Her Hair), describing Black women's hairstyles as ridiculous. The lyrics, which included phrases like "looks like a scrubbing pad" and derogatory terms, were met with laughter and were seen as a joke. However, this was certainly not funny to Black women in Brazil, who took legal action. Consequently, in 2012, a Brazilian court ordered Sony Music, the song's publisher, to pay $650,000 in damages. These cases illustrate how Black women's hair has become an intersection of gender and racial politics. Black women face a dilemma: whether they have hair or not, they are scrutinized. When they have hair, they cannot choose hairstyles from their own cultural traditions, while society expects them to emulate white women. When they lack hair, they are used as laughing stock by talk show hosts. Conversely, a man with a bald head can ascend to become a Hollywood superstar. This is why, when Black women achieve a certain social status, they often deliberately do not compromise on their hair choices, such as when Black American Judge Ketanji Brown Jackson deliberately wore her "sisterlocks" hairstyle to her U.S. Supreme Court hearing. Similarly, Jada Pinkett Smith could have worn a wig to cater to mainstream aesthetics but chose to show her bald head. These choices are political acts reflecting gender and race.
+这种对黑人女性头发的压迫，甚至是被制度认可的。一九八一年，一名黑人女空服员对美国航空提告，因为公司不允许她绑玉米辫子头，而要求她上班时把头发绑成发髻。这名空服员认为这是对黑人女性的种族歧视，因为玉米辫子头在黑人社群中有长久历史，是他们文化认同的一部分。要求改变发型，几乎等于斩断文化的根。但是美国法院却驳回说，航空公司没有叫你剪掉头发，只是说上班时间把头发绑起来，你下班后还是可以回归你想要的发型。所以这项规定并没有侵犯到你们的传统。这个判例让美国对黑人女性发型的歧视变成了制度认可的歧视。至今，美国许多学校都常常发生黑人女学生头发不合法纪的争议。
 
-### 幽默的本質：顛覆與潛意識 (The Essence of Humor: Subversion and the Unconscious)
+一九九六年，巴西的一位喜剧演员Tirica甚至做了一首歌《瞧她的头发》，描述黑人女性的发型有多可笑。这首被当成笑柄的歌发布后，当然让巴西的黑人女性觉得一点都不好笑，并且一状告上法院。结果在二零一二年，巴西法院判决，发行这首歌的索尼音乐要赔偿六十五万美金。
 
-The paradox lies in that today's mainstream media framing of gender and racial inequality often originates from Hollywood, which first created the myth of the ideal white female image, only to then mock those who deviate from it. This raises the question: isn't such an analysis overly politically correct? Can we no longer make jokes about race and gender in the future? This leads us to a deeper inquiry: what is the essence of a joke, and where does the comedic effect truly come from?
+从这些案例中，我们发现黑人女性的头发已经成了性别跟种族政治的交汇点。黑人女性有头发也不行，没头发也不行。有头发时不能够选择自己文化传统的发型，而被社会要求要像白人女性；没头发时则会被脱口秀演员当成笑柄，反而男人光头可以成为好莱坞巨星。这就是为什么当黑人女性取得一定社会地位时，会刻意不在头发上妥协。像是美国黑人法官Katrina Brown Jackson在美国最高法院听证时，就刻意顶着黑人姐妹所发型出席。同样的，Jada Pinkett Smith也大可戴假发出席，来迎合主流审美观，但她却选择呈现自己光头的样子，因为这项选择本身就是一种性别与种族的政治行动。
 
-Let's examine a classic passage from Rowan Atkinson, who plays the devil. In one scene, he is grouping people arriving in hell: "Now, murderers? Murderers over here, please. Looters and Pillagers over here. Thieves, if you could join them, and lawyers, you are in this group and Lawyers, you're in that lot too. French, are you here?" The unexpected happens when the audience, expecting only villains, finds lawyers and French people in hell. This unexpected element reveals unconscious desires masked by civilization: unscrupulous lawyers of high social class and arrogant French people are all considered "going to hell."
+但吊诡的是，当今维系性别种族不平等框架的主流媒体就是好莱坞。好莱坞先制造了白人女性理想形象的神话，当有人不符合这个理想形象时，再来制造笑话。
 
-Sigmund Freud theorized that the comic effect is derived from this **打破秩序**（subversion of order） established by recognized authority. Because when jokes upend the order, people's **潛意識慾望**（unconscious desires） can be released from **社會壓抑**（social repression）. This is why hearing other people's verbal slips can be funny: consciousness does not anticipate them and they are closer to the truth of desire. In a classroom roll call scene, Rowan Atkinson embodies this Freudian concept classically. The teacher calls out names that sound like crude words: "Anal? Anus? A Jia? Arsebandit? Ass? Bottom? Acne? Clitoris? Where did you go, Clitoris?" The classroom order, and the teacher's authority, are confused by names that sound like sex organs.
+## 笑话的本质
 
-If the essence of a joke is to transcend or challenge a social framework to reveal the logic of its operation, and society is composed of those with authority and those who obey, then the "coolness" derived from a joke must come from making fun of others. Freud found that few jokes are completely politically correct; the question is who the joke offends and to what extent. This is why talk show actors constantly challenge societal limits, as the legitimacy of so-called "**地狱梗**"（hell terriers） involves the social relationship between the speaker and the listener.
+等等，但这样的分析不会太政治正确了吗？所以以后都不能开种族性别的玩笑了吗？这就带我们进到了更深一层的问题，到底笑话的本质是什么？还有喜剧效果到底从何而来？
 
-### 權力、弱勢與幽默的界限 (Power, the Vulnerable, and the Boundaries of Humor)
+让我们从豆豆先生Rowan Atkinson的一个经典桥段开始。扮演恶魔的Rowan Atkinson正在帮刚到地狱的人分组。在这个桥段里，在观众意料之处出现了出乎意料的东西。我以为会出现坏人的地狱里，竟然出现了律师跟法国人，而且这个出乎意料的东西揭露了被文明掩饰的无意识欲望。高社会阶层的无良律师，还有高傲的法国人，都是该下地狱的东西。弗洛伊德就认为，喜剧效果就是源自这种颠覆既有权威所建立的秩序。因为当笑话颠覆秩序时，人的无意识欲望就可以从社会压抑中得到解放，短暂的疏导一下心理能量。这就是为什么当我们听到别人口误时会觉得很好笑，因为意识没有预料到，而且还更接近欲望的真相。
 
-Historians have noted that during World War II, Jews in concentration camps would tell "hell terriers" to each other. For instance, a Jew seeing his friend's head cut off by the Nazis might say, "Wow, I've never had a free haircut in my life!" Laughing with friends in that immediate context, humor became a possibility for Jews to transcend despair. It is those who have experienced hell together who can share such dark humor. American literary writer Wylie Sypher suggested that comedy arises when we realize it's not the best of all possible worlds, allowing us to face reality's insurmountable shortcomings. Being able to laugh at evil and wrong means we have, in a sense, transcended them. Therefore, it's not that talk show actors cannot discuss dark topics, but rather that they allow people who have experienced such hardships to recognize it as a shared meme. For example, a well-known meme might joke with patients, but if telling politically incorrect jokes causes harm, whose problem is it? Are comedians too excessive, abusing free speech, or is the person being laughed at unable to "take a joke"?
+还有男主角里奥纳多皮卡丘，皮卡丘。就任总统这五百多年，五百多年。在一个扮演老师的点名桥段中，Rowan Atkinson更经典的体现了弗洛伊德的概念。原本在教室的课堂秩序，老师的权威被听起来像性器官的名字给打乱了。
 
-Freud's answer to this dilemma was: neither. To clarify the question of responsibility for jokes, we must first answer: where is the essence of jokes? We tend to think jokes reside in the speaker's head before being told to the audience. However, Freud believed the true ontological order is that a sentence only becomes a joke when the audience laughs at it. As demonstrated in the example: "I live right here in the city, with my mother." If a joke doesn't resonate with the audience, it does not constitute a joke at all. In another example: "Hello, I'm the police. It's the police, ma'am. Your son's been hit by a drunk driver. He's dead." The audience's reaction is "Oh no, you cannot joke about that. Yeah, that's not funny."
+如果笑话的本质就是愉悦，挑战某个社会框架来揭露它的运作逻辑，而社会又是由有权威的人跟服从权威的人组成的，那么笑话中得到的爽感就必然是来自取笑他人。所以弗洛伊德发现，几乎不存在完全政治正确的笑话。问题只是这个笑话冒犯的对象是谁，还有冒犯的程度到哪而已。
 
-Therefore, the audience serves simultaneously as an obstacle to the realization of a joke and as the possibility for its realization. It is the person who *listens* to the joke, not the person who tells it, who ultimately decides whether a joke exists. We cannot laugh at our own jokes; jokes are meant to make others laugh. This leads to a very special time structure: the cause happens *after* the effect. The joke does not exist when the speaker is talking; it begins when the audience laughs.
+在刚刚举的例子里，被颠覆的对象都是权威，而不是弱势。正是这点让人们认为这类的笑话更高端，因为权威者拥有的权力越大，笑话对他们的冒犯就必须越大。像是古希腊喜剧作家Aristophanes就专门嘲笑雅典政治人物，如同古希腊版的全民大萌国。他的政治不正确言论甚至威胁到雅典的城邦形象，但却被后世的人视为喜剧之父，因为他的段子揭露了社会中的权力关系。
 
-This leads to a crucial conclusion: the responsibility for political jokes is not solely the domain of the teller or the person being joked about. It is, more importantly, about the audience who allows jokes to exist in this world. Hidden behind the opposing sides is a more critical third party. If, when Chris Rock told bald jokes, the audience had remained silent, it would have been he who experienced embarrassment, as his words would not have constituted a joke at all. But when everyone there laughed, the audience's laughter acknowledged his utterance as a joke. It was at this precise moment that Jada became a laughing stock. The ontology of jokes thus shifts to the ethics of jokes. When we collectively decide to laugh or not to laugh, we are either participating in or refusing to create a new joke in the world.
+相反的，如果笑话冒犯的对象是没有权力的弱势者，这种笑话就会变成了地狱梗，而地狱梗的接受程度因人而异。正是这点让脱口秀演员一直在挑战社会的限度，因为地狱梗的正当性涉及的其实是讲者跟听者的社会关系。历史学家就惊讶的发现，在二战期间，集中营里的犹太人其实很喜欢互相开地狱梗。例如有一位犹太人看到自己的朋友也被纳粹剪光头了，就对他说：“哇，我这辈子还没做过免费理发呢。”当场对朋友哈哈大笑。在这个例子中，幽默变成了犹太人超越绝望的可能性。正是这些一同经历过地狱的人，可以互相开地狱梗。
+
+美国文学作家Wylie Sipher就认为，喜剧的意义正在于，当我们发觉这不是所有可能的世界中最好的一个时，喜剧能让我们面对现实中无法克服的缺憾。因为能够嘲笑邪恶和错误，意味着我们已经超越了邪恶和错误。所以脱口秀演员不是不能讲地狱梗，而是要能让经历过地狱的人认出这是一个梗。例如这个知名的梗图，就是拿病人开玩笑。“医生，我还剩多少时间？”“十，十个月，九。”
+
+## 笑话的责任与观众
+
+但如果讲了政治不正确的笑话而伤了人，到底是谁的问题？是喜剧演员太超过，滥用言论自由，还是被笑的人不懂幽默，开不起玩笑？弗洛伊德的答案是，两个都不是。要厘清笑话的责任问题，就必须先回答笑话的本体到底在哪里。
+
+我们以为笑话事先存在讲者的脑子里，然后再讲给观众听。但弗洛伊德认为，真正的本体论顺序是，当观众对一句话发笑时，这句话才变成一个笑话。如果笑话没有让观众产生共鸣，那么它根本不构成一个笑话。所以观众既是笑话实现的阻碍，又同时是笑话实现的可能性。决定笑话存不存在的人是听笑话的人，而不是讲笑话的人。因为我们不能笑自己的笑话，笑话是要让别人笑的。所以笑话有很特殊的时间结构，原因发生在结果的后面。讲者说话时，笑话还不存在，观众发笑时，它才开始存在。
+
+这就导向了一个很重要的结论，政治笑话的责任归属不只是讲笑话的人跟被笑话的人两人的事，更涉及到让笑话存在在这个世界上的观众们。对立的双方背后隐藏着更关键的第三方。如果当Chris Rock讲光头笑话时，台下鸦雀无声，那出丑的就会是他，因为他的话根本不构成一个笑话。但是当在场的人都笑出来时，听众的笑声就肯认了他讲的是个笑话，而正是在这瞬间，Jada才成了一个笑柄。
+
+笑话的本体论因此就转向了笑话的伦理学。当我们决定一起发出笑声，或是不发出笑声时，就是在一同参与或是拒绝创造某个新的笑点到这个世界上。
