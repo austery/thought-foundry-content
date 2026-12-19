@@ -6,13 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=rn_afJaPldg
 speaker: a16z
 tags:
+  - ai-infrastructure
   - cloud-computing
-  - ai-agent
-  - custom-silicon
-  - data-center
-  - infrastructure-scaling
-title: AWS CEO Matt Garman深度解析：如何为AI Agent时代重构云计算帝国与万亿算力底座
-summary: AWS首席执行官Matt Garman深入剖析了云计算在生成式AI与Agent时代的根本性演化。访谈涵盖了AWS如何平衡前沿模型实验室与初创团队的算力分配、自研芯片（Nitro、Graviton、Trainium）的演进逻辑、年均数千亿美元资本支出的电力与供应链约束、为AI Agent重构的云原生基础设施（沙箱、瞬态数据库、精细化权限），以及大企业落地自主Agent的评估与组织架构重塑。
+  - agentic-workflow
+  - gpu-capacity
+  - organizational-change
+title: AWS CEO Matt Garman 谈 AI 基础设施投资、初创公司生态与智能体工作流
+summary: AWS CEO Matt Garman 在 A16Z 播客中讨论 AWS 2026 年 2200 亿美元资本支出计划，强调为初创公司保留 GPU 容量以支持创新。他分析了从电力、芯片向内存和供应链转移的基础设施瓶颈，并分享 AWS 内部采用智能体驱动开发（Agentic Development）以提升产品迭代速度的组织变革实验。
 insight: ''
 draft: true
 series: ''
@@ -21,746 +21,1064 @@ area: tech-engineering
 project: []
 people:
   - Matt Garman
+  - Raghu Ragaram
 companies_orgs:
   - AWS
   - Amazon
   - Nvidia
-  - Anthropic
-  - OpenAI
+  - A16Z
+  - Hugging Face
+  - TSMC
 products_models:
-  - Amazon Bedrock
-  - Trainium
-  - Graviton
-  - Firecracker
-  - Amazon EC2
+  - EC2
+  - electronium
 media_books:
   - The Goal
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Matt Garman
+    role: guest
+    evidence: Awesome. Thanks for having me. I'm excited.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Raghu Ragaram
+    role: host
+    evidence: Welcome to the pod, Matt.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: null
+    role: narrator
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '1'
+    name: Matt Garman
+    role: guest
+    evidence: AWS has always been known for rolling out features really quickly.
+    source: inferred
+  - part: 2
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-### 开场与核心议题预热
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Matt Garman (Guest): "Awesome. Thanks for having me. I'm excited."
+> - Part 1 Speaker 2 → Raghu Ragaram (Host): "Welcome to the pod, Matt."
+> - Part 1 Speaker 3 → Narrator
+> - Part 2 Speaker 1 → Matt Garman (Guest): "AWS has always been known for rolling out features really quickly."
+> - Part 2 Speaker 2 → Host
 
-**主持人**: 欢迎大家收看本期播客。今天我们邀请到的重磅嘉宾是 **AWS** 的首席执行官 **Matt Garman**。我们正身处一个极其震撼的变革时代，无论是在算力基建的前沿，还是在企业级软件的演化方向上，都有太多令人兴奋的话题。马特，非常欢迎你来到我们的节目。
+<!-- chunk 1/2 -->
 
-<details>
-<summary>Original English</summary>
-
-**Host**: Welcome to the podcast, Matt. We are truly living in an incredible, wild time in technology. There is just so much happening across compute infrastructure and the future of enterprise software that I can't wait to dig into. Welcome to the show, Matt. It's great to have you here.
-
+**[Speaker 1]**: 智能体工作流在 AWS 上的表现往往优于其他任何地方。计算沙盒、网关、智能体权限与人员权限的区分。这些很多都是我们已经构建、正在构建并积极思考的东西。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Agentic workflows tend to perform better on AWS than anywhere else. Compute sandboxes, gateways, agent permissions versus people. A lot of those are things that we have built and are building and thinking actively about.
 </details>
 
-**Matt Garman**: 太棒了，非常感谢你的邀请。我非常高兴能来这里和大家交流，现在这个行业里发生的一切确实令人心潮澎湃。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Great. Thanks for having me on. I'm really excited to be here and chat with you. It really is an extraordinary moment in the industry.
-
+**[Speaker 2]**: 顶尖的前沿实验室抢光了所有可用的 GPU。与此同时，你们又希望扶持那些将成为未来企业的新兴公司。你们是如何考虑这种平衡的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: The top frontier labs gobble up every available GPUs. At the same time, you want to promote newer companies that are going to become the enterprises of tomorrow. How are you thinking about balancing?
 </details>
 
-**主持人**: 在深入探讨之前，我想先引用你在开场前提到的一些精彩洞察：**AI Agent**（人工智能智能体）在工作流中的运行表现，在 AWS 上往往比在其他任何云平台上都要出色得多。从计算沙箱、网关，到智能体权限与人类权限的分离机制，你们正在积极构建并打磨大量的底层组件。但与此同时，前沿大模型实验室正在吞噬市面上几乎所有的 **GPU** 算力，而你们又必须兼顾并培育那些未来可能成长为科技巨头的初创企业。你们究竟是如何在两者之间取得平衡的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Before we jump into the full story, I want to touch on what you mentioned earlier: agent workflows tend to perform significantly better on AWS than anywhere else. Computing sandboxes, gateways, agent permissions versus human permissions—these are all primitives you are actively building and refining. But at the same time, the frontier AI labs are consuming virtually every GPU available, while you also want to nurture the new startups that will become tomorrow's enterprises. How do you think about striking that balance?
-
+**[Speaker 1]**: 从我们推出 AWS 的最开始，初创公司就一直是我们核心业务的中流砥柱。他们是处于技术前沿的创新者，理解什么是可能的。我们非常刻意地为初创公司保留可用容量。最近我们宣布，未来几年将采购 200 万颗 Nvidia GPU。
+<details><summary>Original English</summary>
+**[Speaker 1]**: From the very beginning of when we launched AWS, startups have been the lifeblood of the core of what we do. These are the innovators that are at the edge of technology, understanding what's possible. We're very intentional about keeping capacity available for the startups. Recently announced, we're going to be buying 2 million Nvidia GPUs over the next couple of years.
 </details>
 
-**Matt Garman**: 从 AWS 成立的第一天起，初创企业就始终是我们业务的核心命脉。他们始终站在技术的最前沿，最先探索出什么才是可能的。因此，我们在为初创企业预留算力容量方面是非常自觉且具有战略意向的。我们最近宣布将在未来几年内采购大约 **200万颗 Nvidia GPU**。伴随着巨大的资本支出——到2026年全行业乃至相关的投入规模可能高达数千亿美元，这种旺盛的需求在短时间内绝对不会放缓。而在当前关于 AI 扩展风险、供应链韧性与安全漏洞的广泛讨论中，企业 CEO 们最关心的也是如何安全地拥抱这一浪潮。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Since the very beginning of AWS, startups have been the core lifeblood of our business. These are the innovators who are at the cutting edge of technology, figuring out what's possible before anyone else does. We are very intentional about reserving capacity for startups. We recently announced that we will be purchasing something like two million Nvidia GPUs over the next couple of years. Across the industry, we're talking about massive CapEx numbers—something like $220 billion in total commitments. Demand is so enormous that we don't anticipate it slowing down anytime soon. And amidst all the talk about AI scaling risks and new attack vectors, enterprise CEOs are primarily asking how they can harness this securely.
-
+**[Speaker 2]**: 你们的资本支出是多少，2000 亿左右吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Your capex is what, 200 or something?
 </details>
 
-### 从EC2初代GM到年化营收千亿级帝国
-
-**主持人**: 让我们从最开始的故事聊起吧。很多人可能不知道，你其实是 **Amazon EC2** 的第一任总经理（GM），对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Let's take it from the very beginning. Many people might not know this, but you were actually the very first GM of EC2, right?
-
+**[Speaker 1]**: 2026 年是 2200 亿美元。而且我们预计短期内不会放缓，因为需求实在是太庞大了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: 220 billion dollars for 26. And we don't anticipate slowing down anytime soon because the demand is just massive.
 </details>
 
-**Matt Garman**: 没错，确实是这样。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Yeah, that's right.
-
+**[Speaker 2]**: 围绕 AI 生存风险以及 Hugging Face 攻击事件有这么多讨论，CEO 们都在向你询问这些事情的哪些方面？
+<details><summary>Original English</summary>
+**[Speaker 2]**: With all the debate around AI extension risks and the hugging face attack, what are CEOs asking you about all these things?
 </details>
 
-**主持人**: 那可是早在 2006 年的事情了！而到了今天，AWS 的年化营收运行率已经达到了大约 1600 亿到 1700 亿美元的规模，年增长率依然保持在百分之三十几的高位。以如此庞大的体量实现这种增速，简直不可思议。
+**[Speaker 3]**: Amazon 计划今年投入 2200 亿美元资本支出。而 AWS CEO Matt Garman 表示，他们预计短期内不会放缓。在本期节目中，E16Z 的 Raghu Ragaram 与 Matt 对谈，剖析推动历史上最大规模基础设施建设之一的动力，以及 AI 如何改变云本身。他们讨论了 AWS 如何决定谁能获得稀缺的 GPU 容量。他们谈到瓶颈正从电力和芯片转向内存和建设。以及公司在定制芯片 electronium 上的押注。
 
-<details>
-<summary>Original English</summary>
+他们还探讨了当智能体越来越多地编写代码和管理基础设施时会发生什么变化。Matt 也分享了 AWS 在自己团队内部看到的情况：如今智能体负责编写代码，工程师越来越多地管理智能体团队，从而加快了新产品的构建速度。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Amazon plans to spend 220 billion dollars in capital this year. And AWS CEO Matt Garman says they don't anticipate slowing down anytime soon. In this episode, E16Z's Raghu Ragaram sits down with Matt to unpack what's driving one of the largest infrastructure build outs in history and how AI is changing the cloud itself. They discuss how AWS decides who gets scarce GPU capacity. They're shifting bottlenecks from power and chips to memory and construction. And the company's bet on custom silicon, electronium.
 
-**Host**: That goes back to 2006, right? And today, your revenue run rate is somewhere around $160 billion to $170 billion, growing at something like 35% to 37% year-over-year. To deliver that kind of percentage growth at a $160-plus billion run rate is just mind-boggling.
-
+They also get into what changes when agents increasingly write code and manage infrastructure. And that shares what AWS is seeing inside its own teams, where agents now write code and engineers increasingly manage teams of agents, accelerating how quickly new products can be built.
 </details>
 
-**Matt Garman**: 是的，现在我们大约是在 1690 亿到 1700 亿美元这个区间，并且保持着强劲的增长势头。这里的商业机会实在是太宽广了。当你回想起业务产生第一块钱收入的第一天，再对比今天的规模，确实非常奇妙。
+### AWS 的早期发展与初创公司生态
 
-但真正有趣的地方在于，无论是这项业务未来的成长空间，还是我们能够为客户带来的商业价值，我们目前其实依然处于**极早期阶段**。现在世界上绝大多数的 IT 工作负载，依然运行在传统的本地部署（On-Premise）数据中心里。而且，人类社会和企业每天所消耗的计算总量，都比前一天要多得多。我们一方面享受着传统工作负载向云计算迁移的长期顺风，另一方面又迎来了人工智能带来的巨大算力推力。能够参与并推动这项业务以如此之快的速度狂飙突进，是一件极具成就感的事情。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Yeah, we're right around $169 to $170 billion, growing very rapidly. It's awesome, and there are just so many opportunities ahead. When you reflect on Day 1, when we brought in our very first dollar of revenue, it's pretty fun to see how far it has come. But what's even more interesting is that in terms of where this business can go and the opportunities that exist for our customers, we are still in the very early stages. The vast majority of global workloads are still running on-premises, and the total amount of computing people are doing every single day is higher than it was the day before. You've got the tailwind of the secular shift to the cloud, combined with this massive tailwind from AI. It has been a ton of fun to see the business grow so fast and to be a part of it.
-
+**[Speaker 2]**: 欢迎来到播客，Matt。我们正处在一个多么特别的时代，我有很多话题想和你聊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Welcome to the pod, Matt. What a time we are living in, so I have a lot of topics to talk to you about.
 </details>
 
-**主持人**: 确实如此。关于这段历程，未来很多年里都会有历史学家和商学院学者不断著书立说。你刚才提到了本地部署，这让我非常感慨——过去各家企业都把资产留在自己的物理机房里，而如今大家都在千方百计地把它们迁移到 AWS 上。
-
-回想 EC2 刚起步的时期，你们最初是向初创公司推销计算资源，而今天 AWS 已经成为全球最顶级的综合云平台。回顾这段进化史，最令你印象深刻的是什么？初创公司服务模式的本质又发生了怎样的变化？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Absolutely. People will be writing history books and business school cases about this for a very long time. It blows my mind how much compute used to be tied up on-premises, and now the entire world is trying to migrate all of that into AWS. But think about the early days of EC2: it started with selling to startups, and now it's this comprehensive global cloud platform. When you look back at that evolution, what stands out to you the most? And how has the fundamental nature of how you serve startups shifted over time?
-
+**[Speaker 1]**: 太棒了。谢谢邀请。我很兴奋。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Awesome. Thanks for having me. I'm excited.
 </details>
 
-### 初创企业：AWS永不枯竭的创新源泉
-
-**Matt Garman**: 这背后其实有一段挺有意思的渊源。我在 2005 年夏天以 MBA 实习生的身份加入了亚马逊，当时 AWS 还只是一个内部孵化项目。我在商学院实习期间接到的课题是：做一份战略分析，搞清楚**谁会对 AWS 的云计算构想最感兴趣**？
-
-我最终得出的结论是：**初创企业**。现在回头看，这个答案可能显而易见，但在当时却是一个非常明确的方向定位。因此，从 AWS 正式推向市场的那一刻起，初创公司就成了我们业务核心的生命线，这主要有两个深层原因。
-
-首先，AWS 针对初创企业提供的价值主张极其具有吸引力。我们投入了海量的时间和精力，努力成为创业者最值得信赖的合作伙伴。我们不仅为他们提供底层基础设施，还指导他们如何搭建架构、如何规划未来的弹性扩展，甚至传授如何高效运营一家技术型公司。
-
-更重要的是，从商业逻辑来看，**今天的初创企业就是明天的跨国巨头**。虽然这不是一个精确到小数点的统计，但我们估算过，**AWS 历史上大约有 30% 到 40% 的累计营收，来自于那些在最初与我们合作时还只是初创阶段的企业**。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Yeah, it's actually a fun story. I was an intern at AWS back in the summer of 2005. At the time, it was basically an internal skunkworks project. My business school internship project was to analyze who we thought would find AWS the most interesting. The answer came back: startups. Probably not surprising in retrospect! So from the very beginning, startups have been a core lifeblood of our business for a couple of key reasons.
-
-One is that the value proposition of AWS to startups is extraordinarily compelling. We spend a ton of time and energy trying to be a great partner to them—not just providing raw infrastructure, but also giving them tactical advice on how to get up and running, how to architect their systems so they can scale seamlessly down the road, and how to operate efficiently.
-
-The second reason is that it's simply great business: today's startups are tomorrow's enterprises. While I don't have the exact audited number, we estimate that something like 30% to 40% of AWS's revenue comes from companies that at one point in AWS's history were early-stage startups.
-
+**[Speaker 2]**: 是的，绝对的。那我们就从最开始聊起吧。你是 EC2 的第一位总经理，那是在 2006 年，对吧？而今天你们的营收大概是 1600 亿、1700 亿美元？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, absolutely. So let's start actually right from the beginning. So you were the first GM for EC2 and that was 2006, right? And today you guys are what, 160, 170 billion in revenue?
 </details>
 
-**Matt Garman**: 伴随这些企业一路成长，看着他们从车库走向庞大规模并最终成为行业支柱，对我们来说是一件无比兴奋的事。这就是为什么我们至今依然坚持在初创生态中进行重仓投资，并且对那些“两个人在车库里写代码”的原型团队保持着极高的关注度。
-
-这绝不仅仅是为了将来的财务回报，更是因为**他们是最好的老师，我们在向他们学习**。初创团队往往站在技术革新的最尖端，他们最敏锐地理解技术边界究竟在哪里。他们会推着我们的服务往前走，不断向我们提出严苛的要求：“我们需要这个新特性”、“你们必须把这个延迟降低”、“如果我们能做到某某功能，我们就能实现突破”。在绝大多数情况下，他们在技术边界上的探索，远远比传统商业银行、大型医疗机构或政府部门要激进得多。初创企业在不断拓宽技术的极限，正是这种压力迫使我们不断迭代进化，确保当大型银行在五年后提出类似的技术需求时，我们的平台早已具备了坚实且成熟的承载能力。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: It's incredibly fun for us to watch companies grow over time, scale up, and effectively become massive enterprises. That's why we invest so heavily in startups and stay hyper-focused on those brand-new, "two people in a garage" types of companies. And it's not just about the long-term business upside—it's because that is where we learn the most.
-
-They are the innovators at the absolute bleeding edge of technology. They understand what is possible, and they push our services to their limits. They tell us what they want more of, what we need to make faster, and what capabilities they require to hit their goals. In many cases, they push us way harder than any bank, healthcare giant, or government agency ever does. Startups are the ones pushing the envelope, and that helps us get better and ensures we stay well ahead of the wave when banks come asking for that exact same technology five years later.
-
+**[Speaker 1]**: 大约 1690 亿、1700 亿美元，是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: About 169, 170 billion, yeah.
 </details>
 
-**主持人**: 那么对比当年和现在，初创企业向你们索取和期望的东西发生了怎样的质变？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Let's compare then versus now. How has what startups are asking from you changed over the years?
-
+**[Speaker 2]**: 是的，增长 30%。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, growing 30.
 </details>
 
-### 初创格局剧变：超级估值、GPU狂潮与不变的基础工程
-
-**Matt Garman**: 显而易见，现在所有人都在追着我们要大量的 **GPU**，我们稍后可以深入聊聊这个。但除此以外，行业发生了一些极其深刻的变化。
-
-第一点，**初创公司起跑时的资本规模和雄心壮志发生了翻天覆地的变化**。在以前，一家初创公司拿到 1000 万美元的早期投资，然后慢慢打磨迭代一个应用的原型；而今天，许多 AI 初创企业从成立第一天起，估值就高达 10 亿美元，一笔种子或 A 轮融资就能拿到 2 亿美元。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Obviously, the first thing is that everyone wants a ton of GPUs, which we can certainly talk about. But beyond that, a few things have fundamentally shifted. First, startups today begin at a scale that is completely unrecognizable compared to when we started. Back then, a startup might raise $10 million and slowly iterate on an application idea. Today, they're raising $200 million at a billion-dollar valuation on Day 1.
-
+**[Speaker 1]**: 37，37%。
+<details><summary>Original English</summary>
+**[Speaker 1]**: 37, 37%.
 </details>
 
-**主持人**: 确实，现在往往只凭一个优秀的顶尖团队和一个宏大的构想，估值瞬间就能冲上十亿美金。基本上就是刚走出风投机构的办公室，就直接推开你们的门要算力了。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Exactly. You have a stellar founding team and an ambitious idea, and all of a sudden it's valued at a billion dollars. They walk straight out of the VC's office and walk right into your office to buy compute.
-
+**[Speaker 2]**: 在 1690 亿的体量上增长 37%。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's 37% at 169.
 </details>
 
-**Matt Garman**: 没错，正是这样。创意的规模和野心呈几何级数放大，因而需要海量的资本注入，导致他们在一开始就拥有庞大的资金和算力胃口。而且他们现在的商业探索非常昂贵，训练前沿基础模型、构建海量数据流水线，这些都是极其烧钱的工作。这是第一个维度的巨变——起跑线的体量极为庞大。
-
-然而第二点，**有些底层工程逻辑其实从未改变**。即便他们拿到了天量资金，他们依然必须严肃面对那些经典的工程难题：当业务规模迅速膨胀时，底层的系统架构该如何设计？数据安全和合规性该如何保障？端到端的性能瓶颈在哪里？如果团队从 3 个人扩张到成百上千人，现有的技术栈是否能够支撑这种协同与迭代？
-
-这正是为什么绝大多数团队最终依然坚定选择 AWS，而不是转向那些所谓的**新一代云厂商（Neo-clouds）**。因为初创公司心里很清楚，单纯堆砌 GPU 服务器是远远不够的，他们需要模型训练平台之外的一切周边工程能力、企业级安全隔离、高可用存储以及成熟的治理工具。这些基础工程底座的核心诉求，在二十年里始终如一。
-
-但如果说有什么是全新出现的，那就是今天越来越多的技术团队不仅需要为人类工程师提供云基础设施，他们还需要**一个能够让 AI Agent 自主高效协作的云平台**。我们花了大量心血去思考：如何在大规模分布式场景下，为 Agent 提供定义极其清晰、具备极低摩擦力的标准 API 接口？如何让数据库在 3 秒钟内完全启动并就绪，从而满足 Agent 瞬间唤起算力的极致需求？这正是我们当下全力攻克的方向。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Exactly. The scope and ambition of the ideas demand so much more capital, so they start large from the outset. And what they are doing is vastly more expensive—pursuing foundation model training and running massive workloads right out of the gate. So that initial scale is the first major change.
-
-However, the second thing is what has remained completely unchanged. They still have to figure out how to architect for massive scale, how to think rigorously about security, and how to optimize for performance. What does it actually mean to have all the enterprise features in place so that when you grow past three employees, your systems keep scaling reliably? That is a huge part of why teams prefer AWS over neo-cloud providers. They need all the surrounding security, reliability, and breadth of capabilities that wrap around training clusters. That part has not changed at all.
-
-What is undeniably different, though, is the sheer magnitude of scale and the fact that teams now want a cloud built to work seamlessly with AI agents, not just human engineers. We spend a tremendous amount of time thinking about how to provide well-defined API interfaces that agents can naturally traverse and orchestrate, and how to do things like spinning up databases in under three seconds so agents can execute instantly without stalling.
-
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
 
-### 为AI Agent重构云原生积木：低延迟、沙箱与上下文层
-
-**主持人**: 我最近一直在密切关注：你们是否已经推出了专门针对 Agent 场景构建的新服务？大家到底都在用哪些组件来打造 Agent？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I've been meaning to check in on this: have you introduced new services specifically targeted at agents? How are people actually building these agentic workflows?
-
+**[Speaker 2]**: 太疯狂了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Crazy.
 </details>
 
-**Matt Garman**: 我们目前采取的核心策略主要体现在两方面：一是针对现有的核心服务进行深度优化，使其能够同时原生兼容人类工程师和自主 Agent 的调用；二是开发专门面向 Agent 的原生组件。
+**[Speaker 1]**: 有很多进展。从第一天赚到第一美元营收开始回想起来很有意思。不过有趣的是，我们仍然处于这项业务能达到什么高度、以及客户面临什么机遇的早期阶段。大多数工作负载——今天仍有大量工作负载运行在本地部署（on-prem）上。而且人们每天进行的计算量都比前一天更多。因此，你能看到来自 AI 的顺风，也能看到来自向云端迁移的顺风。
 
-在专门构建的组件方面，我们推出了 **Amazon Bedrock Agent Core** 等一系列针对 Agent 工作流设计的编排与运行时服务。然而，如果你去看绝大多数企业用来构建数据湖和核心存储的底层底座——比如 **Amazon S3**，你会发现人类使用模式和 Agent 的数据调用行为既有重合，又有着本质不同。
+这项业务增长得非常快，能参与其中是一件超级有趣的事。
+<details><summary>Original English</summary>
+**[Speaker 1]**: There's a ton of updates. It's interesting to think about it from day one when the first dollar revenue. But yeah, the interesting thing is we're still at the early stages of what the business can be and what the opportunity is for customers. Most workloads, there's a huge amount of workloads still that live on prem today. And the amount of compute that people are doing every single day is more than it was the day before. And so you see the tailwind from AI, you see the tailwind from migration into the cloud.
 
-为了解决这个问题，我们推出了名为 **AWS Context** 的全新功能（目前处于预览阶段）。它能够为企业构建一个统一的“上下文语义层”。无论你的企业数据是存放在 **Amazon Aurora** 关系型数据库、S3 对象存储，还是 AWS 上的其他数据仓库中，这个上下文层都能让 Agent 以极高的效率跨系统穿透并检索到所需的背景知识，而无需人类工程师编写繁琐的特定集成管道。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: What we've done is a mix of optimizing our existing services so they function natively for both humans and agents, and introducing brand-new primitives. On the dedicated side, we have capabilities like Bedrock Agent Core designed specifically for building agents. But if you look at fundamental primitives like Amazon S3, where most enterprises store their core data and build data lakes, many of the underlying use cases look similar on the surface, but require new paradigms.
-
-For instance, we introduced AWS Context (currently in preview), which allows you to build a unified context layer. Whether your data lives in Aurora, S3, or across various AWS databases, this context layer enables an agent to easily locate and retrieve all the contextual data it needs across fragmented repositories. While a human might query each silo manually, an agent needs seamless programmatic cross-system access.
-
+And the business has grown really fast and it's been a super fun thing to be a part of.
 </details>
 
-**Matt Garman**: 但更有意思的技术挑战在于：**系统的尾部延迟（Tail Latency）变得生死攸关**。
-
-在过去，人类开发者可能并不太在意 S3 的 **P99.9 尾部延迟**，多等几十毫秒人类几乎感知不到。但对于一个需要自主执行链式思考、连续调用几十次工具的 AI Agent 来说，哪怕一次调用出现尾部延迟抖动，整个工作流就会被死死阻塞，从而导致级联延迟放大。我们在高并发、低延迟引擎方面有着长达二十年的深厚积累，因此在实际测试中，**Agent 工作流在 AWS 上的执行效率与响应表现，普遍显著优于其他云基础设施**。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: What's fascinating is how sensitive agents are to tail latency. A human developer might not obsess over the P99.9 latency of S3, but an agent executing autonomous, multi-step chains of reasoning gets completely blocked by tail latency spikes. That cascading delay ruins the entire workflow. Because low latency, high throughput, and rock-solid underlying engines have been our obsession for decades, agentic workflows consistently demonstrate superior performance on AWS compared to anywhere else.
-
+**[Speaker 2]**: 是的，确实如此。我的意思是，未来很长一段时间里，人们都会在历史书和商业书里写到这些。我想谈谈本地部署。这让我有点难以置信。我显然曾经尽了最大努力把他们留在本地很长一段时间。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it is. It is. I mean, they'll be writing history books about this and business books about this for a long time to come. I want to touch on the on-prem. That sort of boggles my mind. I obviously did my best to keep them there for a long time.
 </details>
 
-**主持人**: 现在行业里有一个非常流行的论调：未来所有的代码都将由 Agent 编写，Agent 将全权替团队选择数据库、消息队列和邮件服务器。面对这种趋势，你们是否考虑过对那些已经存在了十几年的“遗留服务”进行彻底重构？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: There's a common refrain now that agents are going to write all the code, choose the databases, select the email infrastructure, and configure the systems. Have you had to rethink how you architect what some might call AWS's legacy services that have been around for a decade or more?
-
+**[Speaker 1]**: 当年在本地部署上建了很多东西。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Built a lot of stuff on prem back in the day of.
 </details>
 
-**Matt Garman**: 我们在这方面做了大量的深层思考。首先，底层的核心原子积木——计算、存储、网络协议栈——其健壮性是无可挑剔的。真正的重构在于**易用性与抽象层**。
-
-过去二十年里，你在使用 AWS 时必须遵循极为严格的企业级规范：你必须先配置 **VPC（虚拟私有云）**，精细定义 **IAM（身份与访问管理）角色**，规划网络子网与路由表。对于初次接触或希望快速部署原型的开发者来说，这种心智负担极其沉重。用户向我们反馈：“我们知道在大规模生产时这些规则必不可少，但今天我只想在几十秒内跑通一个应用，能不能别让我处理这些复杂的安全配置？”
-
-因此我们对新账户的开通流程进行了彻底改造：现在你可以直接使用 Gmail 账号注册，甚至无需立即输入信用卡；底层的 VPC 网络、基础 IAM 安全策略全部在后台默认自动化配置完成，**在 30 秒内就能启动一个功能齐备的完整 AWS 生产账户**。Agent 可以通过标准接口一键完成所有资源的调配，无需预先陷入网络拓扑的泥潭。
-
-更关键的是，这绝不是一个简化的“玩具环境”。当你未来业务起飞、需要建立复杂组织架构和精细访问控制时，**你无需做任何底层架构迁移**，因为你本身就运行在原生的 AWS 环境中。你只需要平滑解锁那些深度的企业级特性即可。这种兼具极致上手速度与无上限扩展能力的架构，正是我们打磨的核心。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: We've spent a lot of time on this. The underlying building blocks are rock-solid, but we are rethinking the usability layer. Historically, setting up an AWS account required configuring a VPC, defining detailed IAM roles, setting up routing tables—all the things you absolutely need at massive scale. But customers told us that in the prototyping phase, having to manage all of that upfront was a painful trade-off when they just wanted to get an app running immediately.
-
-So we rolled out an entirely streamlined experience. You can sign up with a Gmail account without entering a credit card upfront. All the baseline VPC configurations and IAM roles are provisioned seamlessly in the background by default, allowing you to have a fully operational AWS environment up and running in under 30 seconds. This is tailor-made for coding agents like Cursor, Claude, or Codex to deploy infrastructure immediately.
-
-Crucially, you don't have to migrate away from this setup later. When your startup scales and you need fine-grained compliance and organizational controls, you are already on native AWS. You simply unlock that deeper functionality without any replatforming or technical debt.
-
+**[Speaker 2]**: 是啊，是啊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah.
 </details>
 
-### 范式重塑：瞬态资源、Firecracker与Agent安全边界
-
-**主持人**: 随着 Agent 逐步接管开发与运维，最难适应和重构的技术痛点到底是什么？AWS 过去是靠服务人类开发者和运维团队起家的，而现在这些工作正在被软件智能体接管。作为全球最大的云提供商，这种转变带来了哪些最棘手的挑战？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: As agents take over software engineering and infrastructure management, what has been the hardest technical challenge to adapt to? AWS built its reputation serving human developers and operations teams. Now developers and ops engineers are increasingly being replaced or augmented by agents. What has been the most difficult part of that transition for the world's largest cloud provider?
-
+**[Speaker 1]**: 但现在正努力把所有这些都迁移到 AWS 上。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But trying to now get all of that to move into AWS.
 </details>
 
-**Matt Garman**: 这是一个极其深刻的范式转移（Paradigm Shift）。我们过去许多系统的设计哲学可以说是“极致的高可靠性”。
-
-举个例子：过去当一个架构师在云上创建生产级关系型数据库（比如 **Amazon Aurora**）时，系统默认提供的是**“五个九”（99.999%）的持久性与高可用保障**，底层跨多个可用区做强一致性复制。但在 Agent 的使用场景中，大量的操作是**高度瞬态（Ephemeral）的**——Agent 可能只是想为了执行某项临时分析任务，快速拉起一个数据库，写入数据，跑完任务，然后在几分钟内将其彻底销毁。
-
-对于这种“用完即弃”的瞬态场景，五个九的持久性架构在某种程度上可以说是严重过度设计的。但我们又不能简单提供一个不可靠的廉价存储，因为你根本无法预判 Agent 创建的这个数据库究竟只是临时测试，还是会随着后续业务演化变成一个核心生产库。因此我们必须解决这个工程两难：**既能让资源以毫秒级的极速被创建和销毁，杜绝资源浪费，又能保证在需要时能够无缝平滑演进为企业级持久化数据库**。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: It is a fascinating paradigm shift. Some of our systems were architected for absolute, uncompromising durability. For instance, if you spin up an Amazon Aurora database, it is engineered for five-nines (99.999%) of durability and high availability, replicating across multiple Availability Zones. But many agent workflows are fundamentally ephemeral—an agent might want to instantiate a database, do some processing for a few minutes, and immediately destroy it.
-
-For an ephemeral agent use case, five-nines durability might look like an over-engineered constraint. Yet we can't simply offer non-durable, fragile infrastructure, because you never know if that database is going to be thrown away or if it will suddenly turn into a mission-critical production dataset. So the hard engineering challenge is enabling resources to be created and torn down in seconds without waste, while retaining the capability to scale seamlessly into a durable, multi-year production environment if needed.
-
+**[Speaker 2]**: 是的，我们待会儿可以再聊这个。不过，如果回想早期的 EC2，你们显然是从向初创公司销售起步的。而今天的 AWS 云服务，我的意思是，当你回顾这一演变过程时，有什么让你印象深刻的地方？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, so we could talk about that later. But so if you think about EC2 in the early days and you got your start with obviously selling to startups. And today, the AWS cloud service, I mean, as you reflect on the evolution, what's what stands out?
 </details>
 
-**Matt Garman**: 另一个核心挑战在于：**Agent 需要一系列过去从未存在过的全新基础设施积木（Building Blocks）**。
-
-例如**计算沙箱（Compute Sandboxes）**、**AI 网关（Gateways）**，以及**针对 Agent 的瞬态短期权限管理**。过去赋予人类工程师或特定微服务的 IAM 权限是相对长期且静态的；但面对 Agent，你绝对不能给它一个永久性的宽泛权限让它自由发挥。你必须赋予它**具备严格时间窗口限制、极其细颗粒度的短期凭证**。你甚至不能直接给它某个工具的完全访问权，而是需要把 Agent 隔离在一个极其严密的执行沙箱中，限制其输入输出边界。
-
-幸运的是，我们在底层轻量级虚拟化技术上已经深耕了很多年。业内熟知的 **Firecracker MicroVM**（微虚拟机）就是我们在十年前研发并开源的。今天市面上几乎所有主流的 AI 代码执行沙箱初创公司，底层全部运行在 Firecracker 之上。它具备极高的启动速度（毫秒级），拥有硬件级的安全隔离边界，同时几乎没有任何传统笨重虚拟机的资源开销。这些轻量化、高密度的安全沙箱，正在成为 Agent 时代最关键的核心底座。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Beyond latency, agents require entirely new building blocks that simply didn't exist before: dedicated computing sandboxes, intelligent gateways, and agent-specific permission frameworks. You cannot give an autonomous agent broad, permanent IAM roles and let it loose. You need hyper-ephemeral, time-bound, fine-grained permissions specifically scoped to a single sub-task. You need to sandbox its execution environment so it can execute untrusted code safely without compromising the broader production perimeter.
-
-Fortunately, we've invested heavily in lightweight virtualization for over a decade. We developed Firecracker microVMs years ago to power AWS Lambda and Fargate, and today almost every leading sandbox startup in the AI ecosystem runs on Firecracker. It boots in milliseconds, offers hardware-enforced isolation, and strips away the heavy overhead of traditional VMs. These microVMs and secure runtime primitives are foundational to how agents will safely interact with production systems.
-
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
 
-### 算力鸿沟：200万颗GPU采购与初创企业的容量保卫战
-
-**主持人**: 让我们把焦点转向每一个创业团队最关心、也是每天被问到最多的现实问题：**到底怎么才能拿到足够的 GPU？**
-
-前沿大模型研究实验室（如 Anthropic、OpenAI、Meta）每天都在疯狂吞噬所有能买到的 GPU 算力；而 AWS 自身又有庞大的内部业务需求。与此同时，你们还承诺要扶持中小创业团队。在这场全球性的算力抢夺战中，你们究竟如何平衡这种近乎失衡的供需关系？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Let's pivot to the question on every founder's mind: how do you actually get GPUs? Frontier labs are swallowing every GPU coming off the line, you have internal workloads across Amazon, and you want to nurture early-stage startups that don't have massive balance sheets. How do you manage that allocation matrix?
-
+**[Speaker 2]**: 这是第一部分，然后第二部分，我们会聊聊向初创公司销售的这种性质是如何变化的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Part one, and then part two, we'll talk about how this nature of how you sell startups has changed.
 </details>
 
-**Matt Garman**: 这是一个极其严峻的现实挑战。首先，满足全球计算需求所需的**资本支出（CapEx）规模是前所未有的**。有机构预测，到 2026 年亚马逊的整体资本支出将达到 2000 亿甚至 2200 亿美元级别。这是人类商业史上任何单一企业都从未经历过的庞大资本投入规模。
+**[Speaker 1]**: 当然。嗯，就像你说的，其实挺有意思的。我实际上在 2005 年就在 AWS 实习过，当时它还算是一个内部项目。那是我商学院的实习。我的项目实际上是分析我们认为 AWS 对谁最有吸引力。而答案令人惊讶地是初创公司。所以从我们推出 AWS 的最开始，初创公司就一直是我们核心业务的中流砥柱，原因有很多。其中之一是 AWS 为初创公司提供的价值主张实在太有吸引力了。
 
-然而，即便你拥有充足的资金，现实中依然存在无数的硬性物理瓶颈：数据中心建设速度、电网容量接入、高带宽内存（HBM）产能、芯片封装能力，甚至连专业施工承包商的调度，在各个环节都构成了制约。
+我们花了很多时间和精力，确保自己成为初创公司的优秀合作伙伴，不仅为他们提供基础设施，还提供关于如何让公司运转起来的建议、如何思考架构以便最终能够扩展，以及我们为初创公司做的其他一大堆事情。但我们也认为，对我们来说，这本身就是一门好生意，因为今天的初创公司就是明天的企业。虽然不是一个精确的数字，但今天我们估计，AWS 营收中大约有 30%、40% 来自那些在 AWS 发展历程中曾经是初创公司的企业。
 
-<details>
-<summary>Original English</summary>
+所以对我们来说，看到这些公司随着时间推移不断成长、壮大，并最终成为大型企业，是一件很有趣的事。这就是为什么我们在初创公司身上投入这么多，也是为什么我们如此关注那些全新的“车库里两个人”类型的初创公司。而且不仅仅是为了商业成果，也是因为他们正是我们学习的对象。他们是处于技术前沿的创新者，理解什么是可能的，不断推动我们的服务，告诉我们他们还想要什么、什么能帮助他们走得更快、什么能帮助他们实现目标。
 
-**Matt Garman**: It's a huge challenge, exacerbated by several structural factors. First, the capital expenditure required to deploy this amount of compute is staggering. Projections indicate something like $220 billion in total capex by 2026 across our infrastructure investments. That is likely the largest capital deployment in a single period by any corporation in history.
+很多时候，他们比银行、医疗公司或政府机构推动得更猛，初创公司正是那些在突破边界的人。这真的帮助我们变得更好，并确保我们走在浪潮前面——银行五年后才会想要的某种能力，初创公司今天就想要了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Sure. Well, like you said, actually, it's funny. So I actually interned for AWS in 2005 when we were first kind of was an internal project. It was my business school internship. And my project was actually to come up with an analysis of who we thought AWS would be most interesting to. And the answer was startups, like surprisingly. And so from the very beginning of when we launched AWS, startups have been the lifeblood of the core of what we do for a number of reasons. One is the value proposition is just so attractive, what AWS provides to startups.
 
-Yet even with that level of capital, you hit hard physical constraints: how fast can you build data centers, how quickly can you secure grid power, and how fast can suppliers produce HBM, substrates, and chips? Even the availability of qualified construction contractors is a real bottleneck. Every single element of the supply chain faces constraints.
+And we spend a lot of time and effort making sure that we're great partners to the startups, helping them not just provide infrastructure, but also advice on how to get your company up and running and how to think about your architecture so it'll scale eventually and a whole bunch of things that we do for the startups. But we also think that for us, it's just good business because the startups today are the enterprises of tomorrow. And it's an imprecise number, but today we estimate that maybe 30, 40% of AWS revenue comes from companies that was a one-time startup in AWS's lifetime.
 
+So it's fun to see for us to see the companies grow over time and to get bigger and become enterprises effectively. And so that's why we invest so much to startups and why we pay so much attention to the the brand new two people in a garage type startups. And and not just because of business outcomes, but also because that's who we learn from. These are the innovators that are at the edge of technology, understanding what's possible, pushing our services to say what they want more of, what can help them go faster, what can help them achieve their outcomes.
+
+And a lot of times they're pushing more than the banks or the healthcare companies or the governments, the startups, the ones that are pushing that envelope. And it really helps us to be better and make sure that we're ahead of that wave where the banks are going to want some capability five years down the road that startups want today.
 </details>
 
-**Matt Garman**: 尽管算力供给极其紧张，我们在容量分配策略上保持了高度的克制与战略自觉。
-
-我们确实与顶尖的前沿模型实验室（如 **Anthropic** 等）保持着极其深厚的战略合作关系，他们是 AWS 的超级核心客户，我们必须保障他们的超大规模训练集群；我们也有类似 **Salesforce**、**摩根大通（JPMC）** 这样对 GPU 和自研加速器有着确定需求的大型企业客户。
-
-但是，**我们坚决拒绝把所有可用的 GPU 和 AI 加速器一股脑全卖给少数几家前沿巨头**。虽然在短期财务上看，直接签下几笔百亿美元的超级大单最简单，但我们选择不这么做。因为我们必须保护整个技术生态系统的多样性。初创企业代表着未来的技术生命力，保持多元化的客户生态对 AWS 的长期健康发展至关重要。
-
-我们内部建立了一套严格的配额保护机制，专门为初创企业保留算力池。根据我最近看的数据，**对于初创企业提交的算力申请，我们最终能够在某种程度上满足大约 60% 的需求**。这可能意味着在时间上会有所排队延迟，或者需要部署在稍有差异的可用区，或者在拓扑配置上做微调，但我们一直在竭尽全力确保初创团队能够开箱拿到关键算力。这也是为什么我们公开宣布，将在未来几年内采购并部署多达 **200 万颗 Nvidia GPU**，以最大诚意为开发者建立容量储备。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Despite the tight supply, our allocation strategy is highly intentional. We have massive, deep partnerships with frontier labs like Anthropic, OpenAI, and Meta, and we absolutely prioritize scaling with them. We also serve enterprise giants like Salesforce and JPMorgan Chase who require dedicated GPU clusters for fine-tuning and inference.
-
-However, we deliberately avoid selling 100% of our capacity to a handful of frontier labs. It would be trivial to sign off our entire GPU inventory to the top three labs, but we explicitly choose not to. We need to cultivate the broader ecosystem. Today's startups will be the dominant tech companies of the next decade, and a diversified customer base is vastly healthier for AWS long term.
-
-We actively reserve dedicated capacity specifically for startups. Right now, we are able to satisfy roughly 60% of incoming startup GPU requests in some shape or form. It might involve a slight scheduling delay, a secondary geographic region, or a slightly adjusted network topology, but we fight tooth and nail to say yes. That's also why we announced our plan to purchase two million Nvidia GPUs over the coming years—to ensure we have a massive baseline of capacity available for innovators.
-
+**[Speaker 2]**: 是啊，是啊。与那时相比，现在的初创公司以及他们对你们的需求有什么变化？显然，他们都想要大量的 GPU，我们可以聊聊这个，但除此之外呢？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. And compared from then to now, how have the startups changed and what they want from you? Obviously, they all want a lot of GPUs and we can talk about that, but besides that.
 </details>
 
-### 万亿CapEx背后：AI存在泡沫吗？
-
-**主持人**: 这确实是一场豪赌。很多人都在讨论：科技巨头投入如此庞大的 CapEx，是否正在酝酿一场巨大的 AI 基础设施泡沫？如果部分模型创企最终失败，这些服务器资产该如何收回成本？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: It is a staggering commitment. People constantly ask whether this colossal CapEx cycle is inflating a dangerous AI infrastructure bubble. What happens if a wave of these high-flying startups fails to monetize? How do you think about the risk of over-building?
-
+**[Speaker 1]**: 嗯，我想说有几件事发生了变化。第一是初创公司起步时的规模比我们刚开始时大得多，对吧？以前他们可能拿到 1000 万美元融资，有一个应用创意，然后慢慢迭代。现在从第一天起，他们的估值就达到 10 亿美元。他们有 2 亿美元的融资。只是一个团队和一个想法，突然间就值 10 亿美元了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, I will say there's a couple of things that have changed. One is startups started at a much smaller size than when we first started, right? They might have gotten $10 million of funding and they had an app idea that they were kind of slowly iterating on. Now it's from day one, they're valued at a billion dollars. They have $200 million of funding. It's a team and an idea and all of a sudden they're worth a billion dollars.
 </details>
 
-**Matt Garman**: 我们经常被问到这个问题：“你们对目前的资本开支规模感到焦虑吗？你们不担心行业泡沫破裂吗？”
-
-对于这个问题，我们的底气建立在三个关键事实上：
-
-第一，**客户集中度风险极低**。如果你去观察某些新一代云厂商（Neo-clouds），你会发现他们往往极度依赖一两家超级大客户，前两家客户甚至占到了其总收入的 40%、50% 甚至 60%。一旦某家大模型公司调整技术路线或遭遇挫折，这些云厂商就会陷入灭顶之灾。而 AWS 的客户结构拥有极高的分散度，即便是我们最大的客户，在整体业务中的占比也仅是个位数的百分比，绝大多数客户甚至远低于这个比例。
-
-第二，**工作负载的真实 ROI（投资回报率）已经显现**。AWS 不仅仅提供生硬的 GPU 租赁，更承载着全球最核心的企业级生产工作负载。目前我们在算力容量上的绝大部分日常消耗，实际上是来自于核心计算、存储以及**实际运行在生产线上的模型推理（Inference）**。
-
-当我和各类企业的 CIO、CEO 沟通时，我问他们：“以你们今天在 AI 上的实际投入和成本，它是否已经为你们的业务带来了正向的投资回报率？”**几乎所有人的回答都是肯定的**。他们在代码生成、智能客服、内部数据检索、自动化审批流中已经看到了实打实的成本削减和效率倍增。这种由正向商业回报驱动的支出，根本不是靠故事吹出来的泡沫，企业绝不会停止这项支出。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: We get asked this all the time: "Aren't you nervous about a bubble? How can you justify this CapEx?" There are a few core reasons why we feel exceptionally confident in our deployment strategy.
-
-First is diversification. If you look at some of the neo-clouds, they often have 40%, 50%, or even 60% of their entire revenue concentrated in just one or two frontier AI customers. If that customer pivots or falters, their entire business model collapses. AWS has zero customer concentration of that nature. Our largest individual customers represent low single-digit percentages of our business, and most are fractions of a percent.
-
-Second, the vast majority of our capacity today is consumed by core compute, storage, and active inference running production applications. When you ask enterprise customers: "At today's performance and cost structure, are you seeing a positive ROI on your AI investments?" nearly all of them answer with an emphatic "Yes." They are automating code, streamlining customer support, accelerating underwriting, and seeing tangible business value. That is not bubble spending—that is durable, value-generating software engineering.
-
+**[Speaker 2]**: 钱直接从我们的办公室流向你们的办公室。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's go from our offices to your offices.
 </details>
 
-**Matt Garman**: 第三，关于创企的淘汰率——所有的 10 亿美金估值 AI 创企都能活下来吗？**当然不可能**。
+**[Speaker 1]**: 没错，没错。而且我觉得这些想法的规模、体量和野心需要更多的资本。他们起步时体量就更大。他们也更烧钱，对吧？去训练一个模型或者做现在很多人正在做的事情。所以这是第一点，也就是他们起步的规模真的很大。但我想说的第二点是，有些事情并没有改变，对吧？他们实际上仍然在思考：好，一旦我扩展起来，我该如何考虑架构？如何考虑安全？
 
-但这本身就是风险投资和科技演进在过去五十年里一直遵循的法则。十个创业项目里，可能有八九个会倒下，但跑出来的那个超级赢家所创造的价值，足以抹平成本并重塑世界。
+如何考虑性能？如何确保拥有我需要的所有能力？如何设置我的 IAM（I am），好让当我拥有超过三名员工时，这套东西能够正常运转并扩展？这也是很多时候他们喜欢 AWS 而不是直接去 NeoCloud 之类的地方的原因。他们实际上需要来自训练之外的所有那些其他安全性和能力。所以我认为这是没有改变、完全一样的地方。但我认为业务爬坡的规模在今天肯定是不一样的。
 
-回想当年的互联网泡沫，无数投机的 Dot-Com 公司灰飞烟灭，但这丝毫没有阻碍互联网彻底改变人类社会，而像 Amazon 和 Google 这样拥有真实商业闭环的企业最终脱颖而出。今天的 AI 也是一模一样的逻辑。全行业对于计算潜力的长期需求是无比真实且跨越所有行业的，这就是为什么我们对长期的基础设施投资保持坚定不移的战略信心。
+我也认为，我们越来越看到一些团队希望有一个不仅适合人类使用、也同样适合智能体使用的云。我认为这就是我们投入了大量时间的地方。你如何精确地思考，如何思考大规模扩展？如何思考性能？如何思考一个定义良好的 API 接口，让智能体能够真正轻松地遍历和操作？我认为在这方面，我们天生就具备做好它的条件，
 
-<details>
-<summary>Original English</summary>
+但我们也确实加倍投入，去确保比如如何能在三秒钟内启动一个数据库？真正实现一些让智能体感到兴奋的能力。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That's right. That's right. And like the size and scale and ambition of the ideas, I think, requires more capital. They're bigger to start with. They're also more expensive too, right? To go after kind of a training, a model or doing something that a lot of the folks are doing today. So that's number one, which is just the size that they start from is really big. But I would say number two is there's some things haven't changed, right? They actually are still thinking about, okay, once I scale, how do I think about an architecture? How do I think about security?
 
-**Matt Garman**: Will every single billion-dollar AI startup succeed? Absolutely not. But that is the fundamental nature of technology investing, and it has been true for the last fifty years. You make ten bets, nine may underperform or fail, but the one generational breakout generates enough enterprise value to power the entire ecosystem forward.
+How do I think about performance? How do I think about having all the capabilities that I need? How do I think about setting up my I am setup so that when I have more than three employees, this thing is going to work and scale, which is a lot of times why they like AWS as opposed to just going to a NeoCloud or something like that. They actually need all of those other security and and capabilities that come around from from training. And so I think that's something that hasn't changed and is exactly the same. I think the scale at which the ramp up is definitely different today.
 
-Remember the dot-com bust: thousands of companies went under, but the internet didn't disappear. Companies with durable underlying business models, like Amazon and Google, thrived and redefined the global economy. AI is undergoing the exact same maturation curve. The secular demand across enterprise segments, government, and native AI builders is unprecedented, which gives us immense confidence in our capital deployment roadmap.
+I also think increasingly we're seeing teams that want a cloud that is great to work with agents and not just with people. And I think that's where we've spent a lot of time. How do you think about exactly, how do you think about broad scale? How do you think about performance? How do you think about an interface that is a well-defined API interface that agents can actually easily traverse and work across? And so that's also something that we both, I think, we're naturally set up to do well,
 
+but that we've actually doubled down on to ensure things like how can you start a database in three seconds? And really get to some capabilities that agents are excited about.
 </details>
 
-### 打破物理枷锁：电网、核能与供应链极限
+### 面向智能体的云服务与基础设施
 
-**主持人**: 当资本支出的单笔支票从几十亿美元飙升到五百亿甚至上千亿美元时，你们的底层规划与供应链流程发生了哪些翻天覆地的变化？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: When you're cutting checks for $20 billion or $50 billion at a time rather than single-digit billions, how has the planning process and execution machinery had to change internally?
-
+**[Speaker 2]**: 你们有没有推出任何明确针对智能体的特定新服务？或者大家正在构建智能体？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Have you introduced any specific new services that are explicitly targeted at agents? Are people building agents?
 </details>
 
-**Matt Garman**: 整个规划流程已经被彻底重塑了。回想十五年前，如果 AWS 在某个区域需要扩展电力，我们只需要给当地电力公司打个电话：“请为我们的机房追加几十兆瓦（MW）电力。”几十兆瓦在当时不算什么大事，电力公司很轻松就能调度并并网。
+**[Speaker 1]**: 我想说我们所做的是优化了一些现有服务，使它们既能服务人类，也能服务智能体。所以答案是我们确实有一些专门为构建智能体而设计的服务。比如我们有 Agent Core 和 Bedrock 之类的东西。但当我们审视像 S3 这样的底层组件时——绝大多数公司都在这里存储数据并拥有数据湖——结果发现，人类和智能体的很多用例其实是相似的。但你希望拥有——我们现在处于预览版或测试版的一项功能
 
-而到了今天，**我们必须亲自下场解决能源供给问题**。我们必须直接投资、资助并开发大型电力项目和可再生能源基础设施。在过去十年中，亚马逊是全球最大的企业级可再生能源买家之一。我们不仅在源源不断地并网大型太阳能和风能项目，还在积极投资新型**先进核能（Nuclear Energy）项目**。无论是在电表前（并网结算）还是在电表后（直接专线供电），我们都在全方位布局。现在我们必须提前规划未来十到二十年的电力供应、输电走廊以及土地资产，这种规划周期在过去是不可想象的。
+叫做 AWS Context，它允许你构建一个上下文层，让智能体能够更轻松地在你的各个数据湖中找到它们想要的所有数据。因此，无论你的数据是存储在 Aurora、S3，还是 AWS 的其他地方，都可以构建这个上下文层；人类不一定以那种方式访问数据，但智能体实际上很乐意跨越所有这些不同的系统去获取数据。所以我们在构建一些这样的服务。但在很大程度上，你还会关心延迟表现如何？
 
-<details>
-<summary>Original English</summary>
+吞吐量表现如何？你如何确保底层引擎真正快速且可扩展？有意思的是，他们实际上非常关心尾延迟（tail latencies）。人类并不总是在意 P999 的 S3 延迟，但智能体确实在意，而且会被它卡住。所以这是我们长期以来一直关注的事情。从性能角度来看，这也是真正突出的地方之一。这就是为什么智能体工作流在 AWS 上的表现往往优于其他任何地方。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'd say what we've done is we've optimized some existing services so that they can both work for people and agents. And so the answer is we definitely have some services designed for building agents. So we have things like Agent Core and Bedrock and pieces like that. But when we look at just taking an underlying component like S3, right? Which is where the vast majority of companies store their data and have their data lakes. It turns out like a lot of the use cases for people and agents are similar. But you want to have, and one of the things that we have in preview right now or in in beta
 
-**Matt Garman**: It has completely transformed. Fifteen years ago, if we needed more power for a data center cluster, we called the local utility and asked for an additional 10 or 20 megawatts. That wasn't a massive lift for the grid, and they could provision it relatively easily.
+is called AWS Context that allows you to build a context layer so that agents can actually more easily find all of the data they want across your various data lakes. And so whether you have your data stored in Aurora or you have it in S3 or you have it in somewhere else in AWS can kind of build this context layer where when people aren't necessarily going to access data in that way, but agents actually are happy to go across lots of those different things. And so there are some services that we're building like that. But for the most part, you also care about what does latency look like?
 
-Today, we have to originate our own energy. We are directly financing, co-developing, and contracting massive renewable energy and advanced power projects. Amazon has been the world's largest corporate buyer of renewable energy for years. We are deploying massive utility-scale solar projects, wind installations, and exploring advanced nuclear energy initiatives. We do behind-the-meter projects, direct grid interconnects, and complex transmission planning looking out 10 to 20 years into the future. That is an entirely different operational discipline than anything we had to do a decade ago.
-
+What does throughput look like? How do you make sure that the underlying engine is actually fast, scalable? They actually care a lot about tail latencies, which is interesting. Where people are, they don't always care about the P999 S3 latency, like agents do care and get blocked by that. And so that's the thing that we've cared about for a long time. And from a performance perspective, it's one of the things that really pop. That's why agentic workflows tend to perform better on AWS than anywhere else.
 </details>
 
-**主持人**: 你觉得在 2027 到 2028 年这个时间窗口，整个行业最大的硬约束会出现在哪里？哪里的瓶颈能够得到缓解？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Looking out to the 2027-2028 horizon, where do you anticipate the most severe bottleneck constraints will be, and where will constraints begin to ease?
-
+**[Speaker 2]**: 是的，显然我们看到很多公司刚起步时，一个非常普遍的说法是智能体正在为他们编写所有代码，对吧？而且智能体正在选择数据库、邮件服务器以及你能叫得出名字的一切，对吧？那么，因为它们显然会阅读文档，在 AWS 这边——说“传统服务”感觉有点奇怪，但那些已经存在了十年的服务——你们是否有很多关于如何重新架构它们的思考？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, obviously we see a lot of companies starting out and the very common refrain, of course, is that agents are writing all the code for them, right? And agents are selecting the databases and the email servers and everything that you can name it, right? So has there been a lot of thinking that, and obviously they read the documentation, has there been a lot of thinking on the AWS, like your feels funny to say it, quote unquote, legacy R R services that have been around for a decade on how do you re-architect them?
 </details>
 
-**Matt Garman**: 我在大学时读过高德拉特（Eliyahu Goldratt）写的经典管理学著作《目标》（*The Goal*）。书中阐明了一个核心法则：**在一个复杂的系统流程中，永远不可能存在“唯一的终极约束”，系统永远只有一个“当前处于主导地位的瓶颈约束”**。一旦你倾尽全力打破了这一个瓶颈，下一个瓶颈就会立即浮现。
+**[Speaker 1]**: 我想，是的，我们确实思考过一些事情。实际上，核心的底层构建模块我认为状况非常好。我觉得我们正在思考的是一个易用性层，如何让它对——我们就叫它最简单的情况——你提到的那种用例更易于使用，也就是有人非常快速地写了一个应用并要求部署。我们发现绝大多数客户会去告诉他们的编程智能体，无论是 Kiro、Claude 还是 Codex，他们会说：我想在 AWS 上构建。
 
-算力基础设施也是完全相同的规律。今天所有人都在问：“电力够不够？”如果电力瓶颈在某个地区被解决了，紧接着可能就是 **台积电（TSMC）的晶圆制造与 CoWoS 封装产能**；封装搞定了，瓶颈可能立刻转移到 **HBM 高带宽内存**；内存跟上了，制约可能又变成了高速光纤连接器或网络交换机。
+这是我的凭证，这是我的东西，这是我想部署的方式。然后智能体非常厉害，它们就去做了。不过也有些情况是，你甚至还没上云，只是在尝试某件事，然后你说“部署”。坦白说，很多时候这会流向我们的一些合作伙伴，他们在上面做了一个更易于使用的层。顺便说一句，我们也很喜欢我们在这些方面的合作伙伴。但我确实认为，如果我们做一些事情，当你是个全新用户、还没有 AWS 账号、还没有设置你的 IAM 时……
 
-甚至在地理空间上，供应链也是不均衡的——可能印尼拥有充沛的富余电力，但德国的电网极度紧张。你必须统筹规划把哪种类型的算力部署在世界的哪个角落。
+几个月前，开一个新账号要难得多，对吧？20 年来一直如此，你必须定义你的 VPC，必须定义你的 IAM 角色，所有这些事情——一旦你规模变大，这些其实都是超级重要的东西。而我们从客户那里听到的是，这是一个艰难的权衡，因为他们知道几个月或几年后他们会需要这些东西，但眼下他们只是想使用服务，不想操心那些。所以我们实际推出的是，如果你今天去创建一个新的 AWS 账号——
 
-为了应对这一切，我们在十多年前就建立了一支顶尖的供应链深度管理团队。我们不仅追踪数以万计的整机柜服务器，更直接穿透供应链多达 **4 到 5 个层级（Tier 4/Tier 5）**，去跟踪每一个关键元器件的原材料与生产动态。大家应该还记得十多年前泰国特大洪水导致全球机械硬盘（HDD）断供的行业危机吧？正是经历过那样的冲击，我们深刻认识到，唯有在地理分布、制造基地以及全链条元器件上建立极致的多源化冗余，才能抵御不断变换的供给约束。
+我们正在慢慢推出这个功能，我不知道现在是否已经全面铺开——你不必做那些事了。你不必提供信用卡。你可以用你的 Gmail 账号注册。你就能直接获得，所有这些东西都在后台默认处理好了。不到 30 秒，你就能启动并运行，在一个完整的 AWS 账号里操作，这对于这类系统来说，更符合智能体想要做的事情，因为它们不想经历所有那些设置 VPC 和……
 
-<details>
-<summary>Original English</summary>
+诸如此类的步骤。所以我们在这些方面增加了一些易用性，我们对此感到非常兴奋，也收到了客户非常积极的反馈。随着时间的推移，我们会继续做更多这样的事情。不过最棒的地方在于，它不是一个简陋的账号，以后你还得迁移。如果你基本上决定：好，我现在确实想扩展，或者我想建立一个组织，我想去微调一些东西。你可以轻松地直接——你已经在一个真正的 AWS 账号里了，
 
-**Matt Garman**: Back in college, I read the classic manufacturing book *The Goal* by Eliyahu Goldratt. The central premise is that there is never a single, static bottleneck in an industrial system—there is simply whatever constraint happens to be active at that specific moment. As soon as you relieve one bottleneck, another inevitably takes its place.
+以后当你需要时，你可以去做所有那些事情。所以之后不需要迁移或搬家。这也是我们真正思考的难点之一：如何让它不是客户必须做出的二选一，而是一个轻松的入口，通向我们知道客户和初创公司在开始扩展时将会需要的深度功能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think, so yes, I think there are some things that we've thought about. Actually, the core underlying building blocks, I think, are in really good shape. I think there's a usability layer that we're thinking about of how we make easier to use for, we'll call it the very simplest, the use case you call out where somebody is just coding up an app really quickly and they ask it to deploy. We find the vast majority of our customers will go and tell their coding agent, whether it's Kiro, whether it's Claude, whether it's Codex. They'll say, I want to build on AWS.
 
-That is exactly how modern compute infrastructure works. Every month the question is: "Is power the bottleneck?" If you solve power in a specific geography, the constraint shifts to TSMC advanced packaging capacity. Solve packaging, and it becomes HBM supply. Solve HBM, and it shifts to optical transceivers or high-speed network backplanes.
+Here's my credentials. Here's my stuff. This is how I want to deploy it. And then agents are great and they go do it. There are use cases though, where you're just, you're already not on a cloud. You're just trying something, you say deploy. And frankly, a lot of times that'll go to some of our partners that have a an easier to use layer on top. True love, by the way, too, and we love our partners on those fronts too. But I do think that there are some things that we're doing where if you're brand new, you don't already have an AWS, you already haven't set up your I am.
 
-Moreover, supply is geographically fragmented: you might have massive power headroom in Indonesia, but severe grid constraints in Germany. Because workloads have varying degrees of fungibility, you have to match physical infrastructure with workload characteristics. We track hundreds of thousands of components down to Tier 4 and Tier 5 suppliers. People remember the Thailand floods over a decade ago that wiped out global hard drive manufacturing—that crisis taught us that you must actively manage supply chains deep into raw material layers across diversified global geographies.
+A couple of months ago, it was much harder to start up an account, right? It's been like this for 20 years, but you have to define your VPCs. You have to define your I am roles, all these kinds of things, which are actually super important things once you get to be large. And what we hear from customers is like, it was a hard trade off because they know that they're going to want those in months or years down the line, but for now they just kind of want to use the services, not worry about that. And so what we've actually launched is if you go create a new AWS account today,
 
+and we're slowly rolling this out, I don't know if it's actually full all the way out yet now. But you don't have to do those things. You don't have to give it a credit card. You can sign up with your Gmail account. You get it just, all of those things are handled in default behind the scenes. And within less than 30 seconds, you're up and running and can be operating in AWS, a full AWS account, which is, you know, for those type of systems, much more what the agents want to be able to do because they don't want to have to go through all of that, setting up your VPCs and your
+
+and and pieces like that. So there are some things where we're adding kind of some ease of use to that, which we're quite excited about and have seen some really positive feedback from customers on it. And we'll keep doing more things like that over time. The the great part about that though, is it's not like a simplistic account and then you have to migrate. If you basically say, okay, now I actually do want to scale into the, or I want to develop an organization. I want to go and and kind of fine tune some of the things. You can easily come just, you're, you're already in a real AWS account
+
+and you can actually then go and do all of those things later when you need them. And so there's no migration or move later. And so that's part of the hard work that we really think about, which is how do we make it not a choice for the customer, but an easy on-ramp into the depth of features that we know customers and startups are going to want when they start scaling.
 </details>
 
-### 数据中心与社区治理：不仅是消耗者，更是繁荣推动者
-
-**主持人**: 随着数据中心在全球范围内的疯狂扩张，公众对数据中心的能耗和水耗产生了广泛的社会讨论。坦率地说，科技行业在向普通大众解释“为什么数据中心对国家和地方经济是巨大的利好”方面，做得并不算好。安迪·贾西（Andy Jassy）的管理团队内部是如何看待这个社会舆论问题的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: There is a broader societal debate emerging around data centers. As an industry, tech has done a mediocre job articulating why data centers are actually beneficial for local communities and the broader economy. How are you and Andy Jassy's leadership team addressing that conversation?
-
+**[Speaker 2]**: 是的，明白。随着智能体接管，最难适应的事情有哪些？我的意思是，你们成名的方式、你们成为今天这种现象级存在的方式，是服务开发者，对吧？然后是基础设施团队。现在开发者正在被智能体取代，很快基础设施团队也在被智能体取代。作为世界上最大的服务提供商，你们在处理这种转型时遇到了哪些最困难的事情？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, got it. And what has been some of the hardest things to accommodate as agents have taken over? I mean, you made a name, this, the way you guys became the phenomenon that you became was serving developers, right? And then infra teams. Now developers are substituted by agents and pretty soon infra teams are being substituted by agents. Are there, what have been some of the hardest things for you as the largest service provider in the world to handle that transition?
 </details>
 
-**Matt Garman**: 我完全同意你的判断，科技行业确实需要在这个问题上更加坦诚、透明，并且主动发声。
-
-事实上，我们在所入驻的社区做了大量深具建设性的工作，但我们过去习惯于埋头苦干，没有向外界宣传清楚。首先在水资源方面，AWS 的绝大部分现代数据中心主要采用**直接蒸发或自然空气冷却技术（Free Air Cooling）**，水消耗极低，并且我们制定了明确的“水资源正效益”（Water Positive）战略，向当地社区回馈清洁水资源。
-
-其次，我们在地方税收和高薪就业岗位上的贡献是巨大的。我最近看到一份针对我们某个数据中心所在县区的独立财务报告：**由于 AWS 在当地缴纳的巨额商业财产税，该县区内的每一位普通居民，每年缴纳的个人房产税直接减少了 5000 美元**！然而，当地居民根本不知道这件事，因为我们从未公开做过宣传。如果你走进一个社区告诉大家：“因为这座数据中心的存在，你们每家每户每年可以少交 5000 美元税金，同时你们能享受 Netflix、智能手机服务并拥有更好的公立学校”，大家对那座建筑物的看法就会完全不同。
-
-当然，行业内也确实存在一些不够规范的参与者，他们只图建设速度而忽视环境监管与社区沟通，导致整个数据中心行业被污名化。因此我们必须更加透明地展现模范运营者的标准，向公众证明技术基础设施能够与地方繁荣和谐共生。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: I completely agree with that critique. We need to be vastly more vocal and transparent, because we do an enormous amount of positive work in the communities where we operate, but we simply haven't told the story well.
-
-Take water: our modern data centers utilize direct evaporative free-air cooling for the majority of the year, consuming minimal water, and we have committed to being water-positive. On the economic front, data centers generate high-paying jobs and massive commercial tax bases. I recently reviewed an economic impact study of one of the counties where we operate: because of the commercial tax revenue AWS contributes, every single resident in that county pays roughly $5,000 less in local taxes every single year!
-
-Yet the average resident has no idea. If you knock on someone's door and explain: "By the way, because that facility is there, your tax burden is $5,000 lower, local schools are better funded, and your digital services run reliably," their perception changes entirely. There have certainly been irresponsible operators in the industry who disregard local regulations and build recklessly, giving data centers a bad reputation. We need to separate the good civic actors from the poor ones and clearly articulate the tangible benefits we bring.
-
+**[Speaker 1]**: 嗯，你看，我觉得就像我说的，我们的很多基础设施实际上已经相当完善地准备好应对这种规模了，这很好。我觉得有几件事很有意思，我认为这是很有趣的范式转变，你可能会说我们的一些系统——我不会说过度设计——但举个例子，很多智能体想创建一个数据库，做一点工作，然后让数据库消失。你真的需要那个数据库有五个九的持久性吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, you know, look, I think, like I said, much of our infrastructure was, is is actually pretty well set up to handle the scale, which is good. I think there's been a couple of things which are interesting, which are, I think, interesting paradigm shifts where you could argue that some of our systems are, and I wouldn't say over engineered, but as an example, many agents want to create a database, do a little bit of work and then have the database go away. You really need that database to have five nines of durability.
 </details>
 
-### 自研芯片的十年复利：Nitro、Graviton与Trainium的底层演进
-
-**主持人**: 在聊完物理设施之后，我们必须谈谈你们最硬核的自研硬件布局。很多人可能忘了，AWS 是最早下场自研定制芯片的云厂商。从最初颠覆虚拟化架构的 **Nitro**，到如今大放异彩的 **Graviton** CPU，再到面向 AI 的 **Trainium**。你们当初为什么决定走自主研发芯片这条道路？这一战略如今取得了怎样的成效？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Before we move away from hardware, we have to talk about Trainium and AWS's long history of custom silicon design. You pioneered custom virtualization hardware with Nitro, Graviton has become a massive server CPU success story, and now you have Trainium. What drove the initial decision to build your own silicon, and where does that effort stand today?
-
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly.
 </details>
 
-**Matt Garman**: 这可以说是 AWS 发展史上最经典的一个技术创新范式：**从最痛苦的客户痛点出发，通过持续迭代逐步打破工程不可能**。
+**[Speaker 1]**: 对吧？所以在那里我们需要重新思考一些事情：当你创建一个 Aurora 数据库时，就像你的生产数据库那样，你确实想要五个九的数据持久性，你需要持久性、需要可用性、需要所有这些东西。而对于智能体用例来说，这可以说是——或者毫无疑问就是——针对我们的需求过度设计了。所以我们也不太想提供一个会引发问题的非持久性选项，因为我们有这样一种信念。
 
-回到大约 13、14 年前，当时整个行业在运行云服务器时，CPU 算力中有相当大的一部分比例被传统软件虚拟化（Hypervisor）、网络包转发和存储 I/O 处理无情吞噬掉了。客户不断向我们抱怨：“我们需要裸金属（Bare-metal）级别的纯粹性能，我们买了一台机器，希望所有的 CPU 核心都能用来跑我们自己的代码，而不是被你们云平台的管理系统吃掉一大块。”
+因为你永远无法完全确定创建的数据库是想长期存在还是只存在很短的时间。所以我们正在努力思考如何同时实现这两点：你可以快速创建它并丢弃，而且不会真正浪费大量资源；但如果你确实想要它，它也能具有持久性，长期存在，并真正成长为一个大型生产数据库。这些是我们在思考更传统的“这将是我的生产系统”这类能力如何与智能体想要使用的基础设施的更短暂性相匹配时，积极权衡的一些问题。我认为这是一个方面，但还有很多其他方面。我认为持久资源创建的规模、速度和延迟是另一个有趣的方面。另外，我们也在积极思考：智能体是否会需要一些我们以前根本不需要的新构建模块？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right? And so there's some things that we rethink there where when you're creating an Aurora database, like does your production database, like you do want five nines of data, you know, you want, you need durability, you want availability, you want all of those things. And for the agent use case, that's, that's arguably, or maybe not arguably, like over engineered for for what we need. And so, you know, it's hard, we don't, and we kind of have this, this like a belief that we don't really want to have like a non-durable option that's going to cause problems either.
 
-为了解决这个问题，我们最开始设计了一张专用的网络卸载加速卡（Offload Card），把所有的网络虚拟化开销从主 CPU 剥离出去。这让虚拟机的网络吞吐瞬间逼近了裸金属性能。初战告捷后我们非常兴奋，紧接着想：“能不能把复杂的存储虚拟化也从主 CPU 剥离到硬件卡上？”
+Because you never really quite know if the database that's created wants to stay around for a long time or a short amount of time. And so we're, we're trying to do the hard work to think about how do you accomplish both of those things where you can create it quickly and throw it away and you don't really waste a lot of resources. But, but, but if you do want it and it can be durable and stay for a long time and actually grow into a big production database. So those are some trade offs that we think about actively as we think about how does the
 
-但当时通用的网络芯片根本无法胜任这项任务。后来我们在以色列找到了一家富有极客精神的初创公司，他们的板卡上搭载了定制的 **ARM 处理器核心**。我们问他们：“能不能用你们的架构来实现硬件级的存储虚拟化？”他们说：“或许可以试试。”经过多轮联合研发攻关，我们被这支团队卓越的创新力和解决问题的执行力深深折服，这家公司就是 **Annapurna Labs**。我们最终在 2015 年果断将其收购。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: It is one of the proudest engineering chapters at AWS, and a prime example of how we invent on behalf of customers. If you go back roughly 13 or 14 years ago, virtualization overhead was consuming a substantial portion of host server CPU and memory resources. Customers kept telling us: "We want raw, bare-metal performance. When we rent an instance, we want 100% of the silicon power dedicated to our application, not eaten up by your hypervisor."
-
-We started by building custom network offload cards to strip network virtualization out of the main host CPU. That brought networking performance remarkably close to bare-metal. We were thrilled by the results, so the immediate next question was: "Can we offload storage virtualization as well?"
-
-Standard network ASICs couldn't handle that level of complexity. We eventually found an extraordinary team designing boards with embedded ARM cores for adjacent use cases. We approached them and asked if we could repurpose their architecture for storage virtualization. They said, "Maybe." We iterated closely together, fell in love with their mission-driven culture, and acquired them—that was the Annapurna Labs team.
-
+the more traditional kind of this is going to be my production system kind of capabilities match with, with some of the more transient nature of the infrastructure that agents want to use. So that's one, I think, but there's, there's, there's a bunch. I think the scale and speed and latency of creation of durable resources is another one that's interesting. You know, I think the other one that we actively think about too is just, are there new building blocks that agents are going to want that we just didn't really need before?
 </details>
 
-**Matt Garman**: 收购 Annapurna Labs 之后，我们联手打造了彻底改变云计算底层的 **AWS Nitro 系统**。我们把所有的网络虚拟化、存储虚拟化、系统管理以及底层安全监控，全部抽离到了独立的专用 Nitro 硬件板卡上。主服务器的主板上不再运行任何 AWS 的虚拟化管理软件，它变成了一台 100% 算力归属于客户的纯粹裸金属服务器。
-
-这不仅带来了性能和资源利用率的飞跃，更带来了革命性的**硬件级安全隔离**——我们可以在架构上向全球客户郑重保证：**即使是 AWS 内部拥有最高权限的系统管理员，在物理硬件上也绝对无法访问客户在主 CPU 上运行的任何内存与数据**。这一突破让我们在云计算基础设施领域遥遥领先了整个行业近十年。
-
-随后我们观察到，随着 ARM 核心主频与能效比的不断提升，ARM 架构在通用服务器市场的能耗效率曲线，即将在某一时刻与传统 x86 发生决定性的交汇。我们在 Nitro 硬件卡上积累了海量的 ARM 开发经验，于是我们自问：“为什么不直接造一款属于我们自己的 ARM 服务器 CPU 呢？”这就是 **Graviton** 的诞生。
-
-今天，Graviton 已经迭代到了第四代，取得了空前的成功。在我们的服务器采购结构中，**每年部署的 Graviton 芯片数量，已经远远超过了任何其他单一 CPU 架构**。它稳定提供比同代 x86 芯片**便宜 20%、性能强 20%** 的压倒性性价比。在 AWS 全球排名前 100 的超级大客户中，**超过 90% 的企业已经在核心生产线上大规模采用 Graviton**。许多客户将底层微服务全量迁移到 Graviton 后，服务器实例数量直接缩减了一半，而吞吐量反而大幅飙升。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: With Annapurna, we engineered the AWS Nitro architecture. We built dedicated PCIe offload cards that absorbed 100% of the networking, storage, management, and security hypervisor overhead. The host server effectively became an unencumbered bare-metal machine governed entirely by Nitro APIs.
-
-This delivered massive performance and utilization gains, but more importantly, it established an unprecedented hardware security boundary. We can mathematically prove to customers that no AWS operator or system software can peek into their workloads running on the host CPU. That architectural leap put us years ahead of the industry.
-
-From there, we looked at the performance-per-watt curves of ARM cores and recognized that ARM was on a trajectory to surpass traditional x86 server economics. Because we had mastered ARM silicon in our Nitro cards, we asked: "What if we built an entire server CPU?" That led to Graviton. Today, we ship more Graviton processors every year than any other CPU type. It consistently delivers 20% better performance at 20% lower cost. Over 90% of our top 100 customers run Graviton in production today, with many cutting their physical server footprint in half simply by recompiling for Graviton.
-
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly.
 </details>
 
-**Matt Garman**: 早在五六年前，我们就敏锐地意识到 AI 专用计算时代的降临。我们当时就坚信，未来的模型训练与推理不可能永远被通用的图形显示芯片所垄断。于是我们启动了自研 AI 芯片的征程。
+**[Speaker 1]**: 所以计算沙盒、网关、智能体权限与人员或服务角色权限的区分。这些很多都是我们已经构建、正在构建并积极思考的东西，因为它们就是全新的构建模块。这并不是以不同的方式使用现有构建模块，而是全新的模块——很明显，你希望为智能体设置不同的权限。你不会只想直接把 Raghu 的权限给它，让它去干任何你能干的事。你实际上想要非常严格限时、短期的权限，只去完成一项任务。
 
-如今，我们的专研 AI 芯片已经迭代到了第三代 **Trainium 2**，并且已经正式公布了 **Trainium 3 和 Trainium 4** 的演进蓝图。目前市场的反馈非常火爆，**Trainium 2 的所有可用产能已经被客户预订一空，排期已经一路排到了明年年底**。
+你甚至可能根本不想给它整个工具的权限。你可能想给予非常细粒度的权限，规定智能体在沙盒里能做什么，对吧？你实际上想要一个你希望……
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so compute sandboxes, gateways, agent permissions versus people or or service role permissions. A lot of those are things that we have built and are building and thinking actively about because they are just brand new building blocks. It's not using the existing building blocks differently, but it's brand new ones where pretty, pretty clearly you want a different permissions for agents. You don't just want to give it Raghu's permissions and let it go do whatever you can do. You actually want, you know, very time box, short-term permissions to just go do a task.
 
-这里还有一个非常有趣的命名小插曲：我们内部经常自嘲在产品命名上缺乏天分。最早我们为模型推理设计了名为 **Inferentia** 的芯片，为模型训练设计了 **Trainium**。但随着前沿基础模型体量呈现指数级暴涨，当你在生产线上对千亿参数模型执行推理时，需要的是极其庞大的互联带宽与显存池——结果我们惊讶地发现，**Trainium 凭借其独特的内存架构与超高带宽互联，竟然成为了当今市场上综合性能最强、成本效益最极致的顶级推理芯片**！
-
-今天，Amazon Bedrock 上承载的绝大多数生产级推理流量，底层全部稳定运行在 Trainium 芯片之上。同时在训练端，像 Anthropic 这样的顶尖实验室，以及十多家头部 AI 初创企业，正在利用由数万颗 Trainium 组成的大型超算集群进行下一代前沿模型的预训练与后训练。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Five or six years ago, we recognized that machine learning would fundamentally reshape computing architectures. We launched our custom AI silicon roadmap, and today we are rolling out Trainium 2, with Trainium 3 and 4 already on our public roadmap. The customer demand is extraordinary—our Trainium capacity is effectively sold out through the end of next year.
-
-There's actually a humorous self-critique here: AWS is historically terrible at product naming! Initially, we designated Inferentia for inference and Trainium for training. But as frontier models scaled into massive multi-parameter architectures, inference suddenly required massive memory bandwidth and inter-chip interconnects. It turned out that Trainium is actually the single best, most cost-effective inference chip on the market today!
-
-A vast portion of the inference traffic running on Amazon Bedrock today is powered directly by Trainium under the hood. At the same time, top-tier labs like Anthropic, alongside dozens of pioneering AI startups, are building massive training clusters on Trainium. Customers see our silicon roadmap and recognize that custom silicon is essential to the future of their infrastructure economics.
-
+You actually may not want to give permissions to a whole tool at all. You may want to get very fine-grained permissions, what an agent's able to do from a sandbox, right? You actually want a sandbox that you want to.
 </details>
 
-### 企业落地实录：告别工作流复制，拥抱白纸创新
-
-**主持人**: 让我们把话题重新切回到企业端。从中大型企业的视角来看，他们目前在 AI Agent 落地上的真实进展究竟如何？他们已经获得了哪些切实的商业收益？下一步的演进路线图是什么？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Let's pivot back to the enterprise adoption side. Looking at mid-market and Global 2000 enterprises, what is the reality of their agent deployments today? What real business value are they unlocking, and what does the implementation roadmap look like from your vantage point?
-
+**[Speaker 2]**: 虚拟化正在迎来它的第二幕。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Virtualization is having its act too.
 </details>
 
-**Matt Garman**: 这是一个非常务实且关键的问题。今天绝大多数企业客户在与我们交流时都表示，他们从早期的 AI 探索中已经获得了非常可观的价值。但坦率地讲，**目前绝大多数企业内部构建的 Agent，依然处于相对初级、规则明确且高度依赖“人在回路”（Human-in-the-Loop）的辅助阶段**，远谈不上完全自主。
-
-目前阻碍企业实现全面 Agent 化的核心障碍，主要有两个：
-
-**第一，是思维方式上的根本误区。**
-许多企业在刚接触 Agent 时，最直观的反应是：“太棒了，我们公司现有一套标准作业流程（SOP），张三平时是按照第 1、2、3、4、5 步来操作的；那我们就写一个 Agent，让它也机械地照搬第 1、2、3、4、5 步，最后由张三在后台点个确认按钮。”
-
-我们极力劝阻客户采取这种思路！我们建议他们退后一步，从全新的视角重新审视业务目标：**如果你的终极目的是达成某项业务成果，由一个具备超强算力的 Agent 来执行，它为什么非要模仿人类线性的操作路径？** 
-
-Agent 拥有强大的高并发探索能力。它可以瞬间并发尝试 50 种完全不同的求解路径，在毫秒级内完成交叉验证与数据回溯，然后以一种人类完全无法比拟的全新范式达成目标。**计算机解决问题的最优解，与人类受制于生物极限所采取的解决方式，是有着天壤之别的**。企业真正的核心价值，绝非在于把昨日的人工流程做数字化克隆，而在于采取一种“白纸化（Greenfield）”的全新视角，重构业务逻辑。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: Today, enterprise customers are extracting undeniable value from AI, but the vast majority of agent deployments are relatively straightforward, deterministic workflows that still keep a human firmly in the loop.
-
-Two primary bottlenecks are holding enterprises back from unlocking fully autonomous scale. The first is a fundamental mental model trap. When enterprises first look at agentic workflows, their instinct is: "Great! Bob does steps 1, 2, 3, 4, and 5 today. Let's build an agent that mirrors steps 1, 2, 3, 4, and 5, and then Bob can review the final output."
-
-We strongly urge customers to take a step back. Don't simply replicate existing human steps. If the goal is achieving an end-state outcome, an agent can approach the problem completely differently. An agent can operate in an massively parallelized fashion—it can test 50 distinct paths simultaneously, analyze the probabilities, and synthesize the result in seconds. How a distributed computer solves an optimization problem is radically different from how a human navigates a manual process. The massive enterprise unlock comes from a greenfield rethinking of business processes, not incremental automation of legacy human chores.
-
+**[Speaker 1]**: 没错，没错，正是如此。它们有所不同，但又相似。是同一个理念，但关键在于你如何拥有那种轻量级的特性？幸好我们在 Firecracker 或我们这种微型虚拟机（micro VMs）上做了很多工作。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That's right. That's right. Exactly. And they're, they're different. It's similar. It's the same idea, but it's, you know, how do you have that lightweight? And and think about, unfortunately, we've done a lot of work with Firecracker or our kind of micro VMs.
 </details>
 
-**Matt Garman**: **第二，是关于自主系统的信任、授权与安全防线。**
-企业管理者目前最大的顾虑是：“如果我把业务全权交给 Agent，我怎么敢确信它不会在半夜失控，一键误删了生产数据库，或者向客户发送了错误的合同条款？”这种对系统失控的未知恐惧，是让许多大型机构在真正放权给 Agent 时裹足不前的核心根源。
-
-因此，我们投入了巨大的资源，去构建一套能够让企业充满安全感的保障机制：包括强制执行的业务规则护栏（Guardrails）、严密的执行沙箱隔离、细粒度的瞬态数据访问权限控制。只有当底层的基础设施能够数学化地证明“Agent 绝对无法越权行事，也不会产生破坏性连锁反应”时，企业才敢放心地将其投入全自动的生产流水线。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: The second blocker is trust and governance. Enterprises hesitate to move toward fully autonomous agents because of legitimate anxiety: "How can I trust that this agent won't hallucinate, take an unapproved action, expose proprietary customer data, or accidentally delete a production database?" That apprehension is completely understandable.
-
-That's why we spend immense engineering time building the enterprise guardrails, sandbox environments, and granular permission boundaries necessary to guarantee safety. Enterprises must feel total confidence that the blast radius of an autonomous agent is strictly contained. Until infrastructure can provably ensure that an agent cannot make a catastrophic error, organizations will hesitate to remove humans from the critical path.
-
+**[Speaker 2]**: 事实上，很多沙盒公司、初创公司都在使用它。
+<details><summary>Original English</summary>
+**[Speaker 2]**: In fact, a lot of the sandbox companies, startups use.
 </details>
 
-### 破局评估困境：FTE战术与45天交付机制
-
-**主持人**: 企业在落地 Agent 时，如何建立严密的评估系统（Evals）？如何实现持续的端到端测试闭环？如何对数据进行精准标注以模拟生产环境？目前大多数传统企业似乎根本不具备这些前沿的工程能力。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: How are enterprises navigating evaluations (evals) and continuous testing? How do they construct synthetic datasets, build ground-truth labels, and detect model drift in production? Almost no traditional enterprise today knows how to solve these problems natively.
-
+**[Speaker 1]**: 他们都在用 Firecracker，那是我们大概 10 年前发明的。它真的是专门为此打造的——我是说，它当时不是专门为智能体打造的，但它实际上非常适合智能体，因为你可以非常迅速地启动它们。它们有很好的安全边界，而且你不会有传统大型虚拟机那种大量的虚拟化开销。所以我认为这些是我们正在思考的一些新构建模块，而且每天都在涌现出更多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: They all use Fire, which, which we invented 10 years ago, maybe or something like that. And it's, it's, it's really purpose-built for, I mean, it's not, wasn't purpose-built for agents, but it's actually quite good for agents because you can spin them up really rapidly. They have a great security boundary and you don't have a lot of that virtualization overhead that you have from a traditional large VM. So, you know, I think those are some, some new building blocks that we're thinking about and and more emerge every single day, you know? And.
 </details>
 
-**Matt Garman**: 你说得太切中要害了！坦率地说，在当今世界上，能够真正把复杂 Agent 评估系统和回测体系搭建得尽善尽美的团队，凤毛麟角。这正是目前全球企业客户向我们求助最多的领域。
+### GPU 分配、资本支出与供应链瓶颈
 
-为此，我们组建并重仓投入了大规模的 **FTE（前线部署工程师 / Forward-Deployed Engineering）** 专家团队。但我们推行 FTE 的哲学，与传统管理咨询公司有着本质区别：我们绝不想做那种靠堆砌人力、让顾问在客户机房里常驻数年、不断按人天收费的传统外包业务。
-
-我们的核心目标是**“授人以渔”**：当我们的 FTE 专家团队进驻一家准备就绪的客户企业时，我们的考核指标是在 **45 天内**，帮助客户搭建起完整的评估基准框架，梳理数据标注流程，跑通自动回归测试闭环。在第 45 天离开时，客户内部的技术团队必须已经接受过完整培训，能够完全依靠自身力量独立运行这一套现代化 AI 工程底座。企业不想在接下来的五年里永远依赖外部顾问，他们需要把 AI 的核心控制权牢牢握在自己手中。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: You hit on the exact pain point. Frankly, very few teams globally have mastered evaluations, continuous testing loops, and drift mitigation for agentic architectures. This is by far the number-one area where enterprise customers ask for our direct hands-on assistance.
-
-To solve this, we've invested heavily in our Forward-Deployed Engineering (FTE) teams. But our operational philosophy is strictly anti-consulting. We have zero interest in building a legacy, human-services business where dozens of consultants camp out at an enterprise for five years billing hours.
-
-Our mandate for FTE teams is simple: embed alongside the customer, build their evaluation framework, structure their data labeling pipelines, establish automated regression harnesses, and train their internal team to be completely self-sufficient within 45 days. When our engineers roll off, the customer owns the capabilities end-to-end. Enterprises have made it clear that they do not want to be beholden to expensive external labor for the next decade; they want internal mastery.
-
+**[Speaker 2]**: 关于智能体我已经聊得够多了，我待会儿再回到这个话题，这是个非常迷人的话题。但让我稍微转换一下频道，问一个我们每家初创公司都会面临、也是我们被问得最多的问题，那就是：我们怎么才能拿到 GPU，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: So I've rattle enough into agents, I'll come back to it later, but it's a fascinating topic. But let me switch gears a little bit and ask about something that every one of our startups face and we get asked most frequently, which is how can we get GPUs, right?
 </details>
 
-### 数据主权保卫战：Amazon Bedrock与开源微调路线
-
-**主持人**: 行业里目前有两派鲜明的观点：一派认为应该把所有业务数据直接接入 OpenAI 或 Anthropic 的最强通用前沿模型；而另一派则坚信，企业决不能把核心数据交给封闭模型厂商，真正明智的做法是在企业私有环境里采用开源权重模型（如 Llama 等），结合私有专有数据进行深度后训练（Post-training）和微调。你怎么看这两条路线的博弈？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: There's a major architectural debate raging: one camp argues you should pipe enterprise workflows directly into frontier closed models, while the other argues that proprietary enterprise data must never leave private enclaves, meaning companies should adopt open-weight models and run post-training and fine-tuning on their own infrastructure. How do you view this dichotomy?
-
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
 
-**Matt Garman**: 对于“**数据是企业最神圣的资产**”这一点，我百分之百赞同。
-
-这正是我们从一开始设计 **Amazon Bedrock** 时的最高指导原则。在 Bedrock 的架构下，我们向客户做出军工级的技术承诺：**你的任何企业专有数据、提示词（Prompt）与上下文，绝对不会离开你的专属 VPC**！无论你调用的是顶级的闭源前沿模型还是开源模型，数据永远不会回流给模型供应商用于二次训练，模型厂商甚至根本无法看到你的调用内容。数据在你的可信边界内实现绝对物理隔离。这就是为什么各行各业的大型企业都在将关键工作负载全量迁移到 Bedrock 之上，推动该项业务以令人难以置信的周环比速度爆发式增长。
-
-三年前，当大模型浪潮刚爆发时，外界曾经对我们有一些批评，指责 AWS 在跟进大模型上显得“动作迟缓”。但在底层，我们当时是在极为冷静地打磨真正的安全底座。我们当时就明确表示：**我们绝不会为了赶时髦而仓促推一个玩具级的半成品；我们必须沉下心来，彻底解决企业级数据主权、模型隔离以及超高持久性架构这些最硬核的底座问题**。今天事实证明，当客户从概念验证（PoC）阶段迈向严肃的生产落地时，绝大多数企业最终都毫不犹豫地选择回流到 AWS Bedrock。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: On the fundamental principle that data is an enterprise's most precious asset, I agree completely. That foundational conviction is precisely why we architected Amazon Bedrock the way we did.
-
-We guarantee that your data never leaves your VPC. When you invoke a foundation model inside Bedrock, your prompts, context, and completions are never piped back to the model provider, never stored externally, and never used to train third-party models. Your data remains strictly within your enterprise perimeter. That absolute data sovereign guarantee is why enterprises are flocking to Bedrock and why that business is exploding week over week.
-
-Three years ago, AWS took some public heat. People claimed we were late to the generative AI party. But we intentionally refused to rush an unvetted, fragile API wrapper out the door. We said: "We are going to build the robust enterprise foundation first. We are going to ensure bulletproof data isolation, SOC compliance, enterprise governance, and scalable resilience." Now that the industry has graduated from toy demos to enterprise production, that deliberate engineering discipline is paying off massively.
-
+**[Speaker 2]**: 我的意思是，显然你们运营着庞大的 GPU 集群，而且每天都在增加。但顶尖的前沿实验室抢光了所有可用的 GPU，祝他们好运。你们如何处理内部……与此同时，你们又想扶持那些将成为未来企业的新兴公司，就像你说的那样？你们是如何考虑这种平衡的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, obviously you guys are running massive GPU farms, increasing it every day. But the top frontier labs gobble up every available GPUs, more power to them. How do you deal with the internal, at the same time, you want to promote newer companies that are going to become the enterprises of tomorrow, like you said? How are you thinking about balancing?
 </details>
 
-**Matt Garman**: 与此同时，对于开源权重模型（Open-weight Models）的微调与部署路线，我们也给予了同等量级的全力支持。
-
-今天许多企业手握极具价值的垂直领域专有数据。当他们把这些数据深度融入高质量的开源权重模型，并在其上执行专业的后训练与对齐时，他们完全能够以比调用超大闭源模型**更低的推理成本、更快的响应速度，获得在特定垂直领域更出色的任务表现**。
-
-如今，全球大量前沿的模型训练与后训练工作，实际上全都运行在 AWS 的 **Amazon SageMaker** 平台之上。SageMaker 在生成式 AI 时代迎来了第二次技术新生，成为了企业打造专属定制大模型的首选工场。我们为客户提供极致的自由选择权：无论你是想一键调用顶级的闭源前沿模型，还是想在 SageMaker 上自主精调开源模型，AWS 都能提供全行业最强大的算力集群与安全编排底座。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: At the same time, we fully embrace the open-weight paradigm. Many enterprises possess deep, differentiated domain data. By taking open-weight models, mixing in proprietary corpora, and executing custom post-training and parameter-efficient fine-tuning (PEFT), they can achieve superior performance on their specific workflows at a fraction of the operating cost and inference latency of a frontier model.
-
-Customers are leveraging Amazon SageMaker at massive scale to execute that exact strategy. SageMaker has experienced an incredible resurgence as the definitive platform for model fine-tuning and specialized inference hosting. We provide customers total optionality: whether you want to orchestrate multi-agent chains with leading frontier models on Bedrock or train tailored, sovereign open-weight models on SageMaker, AWS delivers the highest-performance, most secure substrate.
-
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
 
-### 机器速度的安全防线：AWS Continuum与内部组织重构
-
-**主持人**: 伴随着自主 Agent 的普及，行业内关于模型利用漏洞被攻击、Prompt 注入以及代码供应链投毒的担忧与日俱增。面对这些新型安全威胁，大企业 CEO 们普遍在担心什么？AWS 又是如何应对的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: With autonomous agents proliferating, there is widespread anxiety over security vulnerabilities, prompt injections, and novel attack surfaces. What are enterprise CEOs asking you about these systemic risks, and how are you defending against them?
-
+**[Speaker 2]**: 这涉及到昂贵的需求，以及这些没有太多信用额度之类的小公司，所以……
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's the costly needs and these small companies that don't have a lot of credit and whatnot, so.
 </details>
 
-**Matt Garman**: 企业高管们的核心忧虑归结为一点：**当我授权 Agent 能够自主执行操作时，我该如何确保它不被恶意操纵？**
-
-除了我们在 IAM 权限和沙箱层建立的确定性防御外，我们在安全理念上迎来了一个根本性转变：**未来的网络安全防御，必须以“机器的速度”来运行，而不能再停留在“人类的速度”**。
-
-在过去，安全团队的运作依赖于人类分析师查看告警看板，然后开会研判对策。但面对能够在一瞬间以高并发发起攻击的自动化 AI 威胁，等人类做出反应，数据库可能早已被渗透。因此我们最近推出了一款名为 **Continuum** 的前沿安全服务。
-
-Continuum 利用强大的顶尖 AI 模型，实时全天候扫描并理解客户复杂的全栈云环境，自主挖掘那些传统规则引擎根本无法探测到的深层安全隐患。更重要的是，它拥有客户环境的全局上下文语义，能够极其精准地评估出哪些漏洞在当前架构和补偿性控制下具有最高的实际危害，从而自动对漏洞进行防御优先级排序并在毫秒级实施自动化阻断拦截。这种“以机器对抗机器”的主动安全体系，正在成为企业防御体系的基石。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: The core question CEOs ask is: "When I empower an agent to act, how do I know it won't be coerced or manipulated into harmful behavior?"
-
-Beyond strict sandboxes and dynamic permissions, the fundamental insight is that enterprise security must now operate at the speed of machines, not the speed of humans. In the traditional paradigm, an alert triggers, an engineer logs in, evaluates the ticket, and takes remedial action. When an automated agentic exploit executes in milliseconds, human response times are useless.
-
-That is why we launched our new security service, AWS Continuum. Continuum utilizes cutting-edge foundation models to continuously inspect a customer's entire AWS topology, discovering complex, multi-hop vulnerabilities that traditional static scanners miss entirely. Because Continuum deeply understands environmental context—how IAM roles interact, where network perimeters sit, and what compensating controls exist—it prioritizes real risks and initiates proactive defenses at machine speed.
-
+**[Speaker 1]**: 嗯，是的，这是一个很好的问题。而且有几件事让这变得更具挑战性。第一是部署大家现在都需要的所有算力所需的资本支出（capex）非常庞大，对吧？所以我们我认为……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, yeah, it's a great question. And and a couple of these things make it more challenging too. One is the, the capex expense needed to go deploy kind of all of the compute that everyone needs right now is massive, right? And so we are, I think.
 </details>
 
-**主持人**: 在 AWS 内部，你们自己是如何使用 AI Agent 的？你们的内部组织架构又因此发生了哪些剧烈变化？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: How is AWS itself utilizing agents internally? How is this transforming your own software engineering processes and broader organizational design?
-
+**[Speaker 2]**: 你们的资本支出是多少，2000 亿左右吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Your capex is what, 200 or something?
 </details>
 
-**Matt Garman**: 我们在亚马逊全员范围内深度推广了智能助手与 Agent 技术。从软件工程、安全审计到日常职能部门，Agent 已经渗透到了业务的每一个毛细血管。
+**[Speaker 1]**: 2026 年是 2200 亿美元。我曾看到过一次数据，那是我们有史以来最大的一笔支出，也许是任何公司在单一年份里最大的一笔支出。而且我们预计短期内不会放缓，因为需求实在是太庞大了。到了某个阶段，你会受限于你能以多快的速度建数据中心？能以多快的速度部署资本？能以多快的速度拿到内存、芯片以及所有这类东西？所以所有这些都是不同的限制点，无论是
 
-举个非常具体的例子：我们全员部署了 **Amazon Q**。现在我们的人力资源团队和财务团队都在自主构建业务 Agent。过去为了对全球各业务线的税法合规性和预算配额进行多维度交叉核算，往往需要整个财务分析师团队耗费几个星期；而现在，一名财务人员指挥着定制的 Agent，在几个小时内就能完成全套复杂的合规检索与跨系统对账。业务人员不再被传统软件开发的排期所阻塞，他们能够直接调用 Agent 工具快速释放生产力。
+电力、数据中心、资本、内存、芯片，它们在不同时间都是某种限制因素，还有施工。像盖楼的人——今天的建筑工人非常紧缺。所以所有这些，我们都非常努力地去确保它能实现。然后，对于我们能够部署的容量——虽然仍然很庞大，但我们知道还不够——我们真的会非常刻意地去思考：我们的分配策略是什么？我们与大型前沿实验室——Anthropic、OpenAI、Meta 以及其他大客户——都是很好的合作伙伴。
 
-但在所有业务板块中，**受到最剧烈冲击、也是生产力提升最夸张的领域，是软件开发本身**。
+这些人都是我们非常好的客户。
+<details><summary>Original English</summary>
+**[Speaker 1]**: 220 billion dollars for 26. It's, I, I, at one point I saw that it's, you know, it's a pretty, I mean, that is a larger expense than we've ever had. Maybe any company has ever had in a, in a single year. And, and we don't anticipate slowing down anytime soon because the demand is just massive. And so at some point you're limited by how fast can you build data centers? How fast can you deploy capital? How, how fast can you get memory and chips and all of those kinds of things? And so all of those are different points, constraints that were, you know, whether it's
 
-我们在内部成立了专门的**“前沿工程团队（Frontier Teams）”**。在这些团队里，我们不再推行传统的“代码补全”模式，而是全面转向了**“Agent-First（智能体优先）”**的全新开发范式。在这些团队中，所有的基础代码、测试用例和部署脚本，100% 全部由 Agent 协同编写；人类工程师的角色从“代码敲击者”彻底转变成了“架构指挥官与 Agent 团队管理者”。
+power, data centers, capital, memory, chips, they're all kind of constraints at various times, construction. People that build buildings like, you know, construction people are at a premium today. And so all of those, we, you know, we, we work really hard to make sure it happen. And then with the capacity that we are able to deploy, which is still a huge amount and and not enough, we know, we really think intentionally about what is that allocation strategy? And so we're great partners with the, the large frontier labs, the Anthropics and OpenAI's and Meta and other large customers.
 
-这也带来了组织架构层面的剧烈重构：过去在产品研发体系中，要长期维护一个核心复杂功能模块，通常需要一个由 10 名资深全栈工程师组成的紧密团队；而今天在 Agent 的赋能下，**一个仅由 3 到 4 个人组成的敏捷小单元（Pod），就能以十倍于以往的惊人速度完成新特性的研发与上线**。这使得我们能够将极其精干的人才团队在不同的前沿挑战之间极速调度，保持小团队极致的敏捷与创新爆发力。
-
-<details>
-<summary>Original English</summary>
-
-**Matt Garman**: We have deployed Amazon Q across all of Amazon, and agents are actively reshaping every functional domain—from finance and HR to compliance and core software delivery. Our HR and finance teams regularly construct autonomous agents to resolve complex, cross-jurisdictional tax compliance problems and headcount modeling tasks that previously required a dedicated team working for three weeks. Today, a single operator orchestrates an agent to resolve it in a couple of hours.
-
-However, the single biggest, most disruptive productivity leap has been in software development. We established internal "Frontier Teams" operating on an uncompromising "Agent-First" paradigm. This is not simple autocomplete; the agents write 100% of the raw code, generate unit tests, and provision environments. The human engineers act purely as system architects and agent managers.
-
-This is radically altering our organizational structure. Historically, delivering a complex, long-lifecycle product capability required a dedicated engineering pod of perhaps 10 developers. Today, a tight pod of 3 to 4 engineers, augmented by autonomous agentic swarms, can ship capabilities faster and with higher fidelity than a 10-person team ever could. This allows us to maintain the nimbleness of an early-stage startup even within an organization of AWS's unprecedented global scale.
-
+And so those folks are really good customers of ours.
 </details>
 
-### 尾声
-
-**主持人**: 这真是一场信息量拉满且极具前瞻性的深度对谈。我们正处于技术史上一段令人敬畏的黄金时代。非常感谢你今天抽出宝贵时间做客节目，向我们分享了如此多深刻的底层工程洞察与商业思考。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: This has been an extraordinarily illuminating conversation. We are undeniably living through a golden era of technological transformation. Thank you so much for your time, your transparency, and your incredible insights today, Matt.
-
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yep.
 </details>
 
-**Matt Garman**: 非常感谢你的邀请。我们非常珍视行业里所有的初创企业与开发者客户，陪伴他们成长并向他们学习是 AWS 最美妙的体验。再次感谢你，非常期待下次再来交流！
+**[Speaker 1]**: 而且我们希望确保我们在他们身上投入资源。我们还有大型企业客户，无论是 Salesforce、JPMC，还是其他大公司，他们对较少数量的 GPU 或加速器有需求。有时他们想要 Trainium，有时想要 Nvidia GPU。但我们希望确保也能支持他们。而且我们非常刻意地去确保我们为初创公司留有容量。所以我们实际做的是进行配额分配，基本上就是说：好，我们打算保留一部分——你说得对。
 
-<details>
-<summary>Original English</summary>
+我们本可以把我们拥有的每一颗 GPU 或 AI 加速器都卖给那几家大型前沿实验室，然后就收工了。我们选择不这样做，因为我们实际上希望继续培育整个生态系统。他们会拿到很大一部分，但我们希望继续支持更广泛的客户群，因为我们确实认为这对我们来说整个生态系统会更健康。这里面有一些多元化分散的考量，但更重要的是，我们知道这些公司随着时间推移会成长为大公司。所以我们努力去支持他们。
 
-**Matt Garman**: Thanks for having me on. We are thrilled to partner with builders and startups everywhere and learn alongside them every single day. I truly appreciate the conversation.
+我最近看到，对于我们最终收到的请求，我们大约在 60% 的情况下会以某种形式说“可以”。有时会晚一点，有时是在不同的区域，有时是与客户寻找的配置略有不同的配置。但我们真的尽力去倾斜资源，尽可能多地分配。而且你遇到的每一家初创公司都想要更多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And, and we want to make sure that we invest in them. We have large enterprise customers, whether it's Salesforce's or or JPMC's or, you know, other large companies that, that have demand for fewer numbers of GPUs or or accelerators. Sometimes they want trainium, sometimes they want Nvidia GPUs. But we want to make sure that we can support them as well. And we're very intentional about how we make sure that we have capacity for startups. And and so what we do is we actually do allocate and we basically say, okay, we're going to keep, we could, you're right.
 
+We could sell every single GPU or AI accelerator we had to probably just a little that, the big frontier labs and call it a day. We choose not to do that because we actually want to keep growing the, the full ecosystem. They get a large number, but, but we want to keep supporting a broader set of customers because we actually think that both the whole ecosystem will be more healthy for us. There's some diversification, but it's also just, we know these are going to be big companies over time. And so we try to support them.
+
+I saw recently that we say, you know, yes, in some way, shape or form to something like 60% of the, the requests we eventually get. Sometimes it's a little bit later, sometimes it's in a different region. Sometimes it's a slightly different configuration than the customers are looking for. But we really try to lean in and and try to allocate as much as we can. And every single startup you have wants more.
 </details>
 
-**主持人**: 精彩绝伦，非常感谢大家收看，我们下期节目再见！
+**[Speaker 2]**: 是的，没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, exactly.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 所以我们正在努力确保我们拥有所有这些。但就像很多人说的，虽然这很难，但这是一个“幸福的烦恼”。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so, you know, so we're working hard to try to make sure that we have all of those. But, you know, it's, it's hard, like that's, that's, it's, you know, but this is, as a lot of people say, it's a good problem to have.
+</details>
 
-**Host**: Wonderful. Thank you so much, everyone. See you next time!
+**[Speaker 2]**: 是的，确实如此。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yes, it is.
+</details>
 
+**[Speaker 1]**: 但它终究是个问题。我们最近宣布，未来几年我们将采购 200 万颗 Nvidia GPU。我们正在落地海量的容量，而且……
+<details><summary>Original English</summary>
+**[Speaker 1]**: But it's, it's a problem nonetheless. And, and we're, you know, we continue to look at, at, you know, we, we recently announced we're going to be buying, you know, 2 million Nvidia GPUs over the next couple of years. Like we're, we're landing a massive amount of capacity and.
+</details>
+
+**[Speaker 2]**: 200 万颗。
+<details><summary>Original English</summary>
+**[Speaker 2]**: 2 million.
+</details>
+
+**[Speaker 1]**: 200 万颗。这数量很大，是在过去几年基础上的，而且谁知道这够不够。但我还是那句话，在某个节点上，我们也会受到其他组件的限制。但我们非常刻意地为初创公司保留可用容量。我知道容量不够很痛苦，但我们会继续推进。
+<details><summary>Original English</summary>
+**[Speaker 1]**: 2 million. So, you know, it's a lot and it's over the last couple of years, but, and, and who knows if that's enough. What kind of idea, but that's, at some point, again, we're limited by other, other components as well. But it is, we're, we're very intentional about keeping capacity available for, for the startups. And I know it's, it's painful to not have enough, but we, we keep pushing.
+</details>
+
+**[Speaker 2]**: 你们的资本支出——我的意思是纯粹 AWS，毕竟 Amazon 是一家更大的公司——是什么时候突破，比如说一年 10 亿或者 100 亿美元的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: When did your capex cross, I mean, pure AWS, I mean, Amazon was a bigger company.
+Cross like, let's call it even 1 billion or 10 billion a year.
+</details>
+
+**[Speaker 1]**: 哦，我不知道。我得回去查一下。我不确定。但过去几年它确实以相当显著的方式扩大了规模。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, I don't know. I'd have to go back and look. I'm not sure about that. But it's definitely scaled up over the last couple of years in a pretty meaningful way.
+</details>
+
+**[Speaker 2]**: 这个……
+<details><summary>Original English</summary>
+**[Speaker 2]**: This.
+</details>
+
+**[Speaker 1]**: 是的，AI 建设确实拉高了我们的资本支出。所以我想说在过去三四年里，我们的资本支出确实相当显著地加速了。我不知道我们什么时候突破 10 亿美元的，但考虑到我们现在是 2200 亿，我们进行资本支出已经有一段时间了。公司在这方面的资金支持一直做得很好。显然 AWS 是一项好业务，我们喜欢对它进行投资。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The, the, yeah, the AI build out has, has definitely ramped our, our capex spending. And so I'd say over the last, you know, call three or four years, our, our capex has definitely accelerated pretty, pretty meaningfully. I don't know when we crossed a billion, but given we're 220 now, it's probably, I mean, we've, we've been spending capex for a while. And the, and the company has been really good about funding that. And obviously the AWS business is a, is a good one that we like to invest in.
+</details>
+
+**[Speaker 2]**: 是啊，是啊，当然。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, of course.
+</details>
+
+**[Speaker 1]**: 而且，我认为在很长一段时间里，我们实际上都是超前于需求进行投资的。我觉得最痛苦的事情之一是，随着 GPU 的真正爬坡，很大一部分弹性（elasticity）不幸消失了。希望我们能回到以前的状态——在我们的核心计算和存储等领域，那种弹性依然存在。不过，我们投入资金已经有一段时间了，
+
+我们对现在所做的支出感觉非常好。有时我会收到很多关于你对这笔支出怎么看、是否担心泡沫之类的提问。我想说，由于我们所处的位置，首先，我们确实采取了这种多元化的方法，所以并不是我们所有的容量都绑定在一个客户身上。你去看看外面的一些提供商，无论是 NeoClouds 还是其他一些提供商，
+
+有时你会看到一两个客户占到 30%、40%、50%、60% 的集中度。我们显然远没有达到那个程度。我们最高也就个位数百分比，而且通常还低于那个水平。一方面，我认为我们在单个客户上的风险要小得多。另一方面，也是因为我们拥有丰富的服务组合，AWS 才是人们真正用来启动生产工作负载的地方。所以今天我们的大部分使用量实际上要么是核心计算和存储，要么是推理（inference），它是应用程序的一部分。
+
+我认为这些工作负载就是不会消失的。因为我们看到企业获得了正的投资回报率（ROI）。你去跟客户聊，问他们：以今天的能力和今天的成本，你们在业务上看到正回报了吗？几乎每一个人都会说：哦，是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And, and, you know, I think we were, for the longest time, actually, we, you know, we, we were investing ahead of where the demand was. And I think one of the, one of the most painful things is that with the real ramp of, of GPUs, like a lot of the elasticity has unfortunately, you know, kind of gone away. And so hopefully we'll get back to, and in our core compute and storage and things, that elasticity is still there and that. But, but, you know, the, but, but so we've been spending for, for quite a bit of time
+
+and we feel really good about the spend that we're making now, which is, you know, I think, I get lots of questions sometimes about how you feel about that spend and like, are you nervous about a bubble and other things like that? And I will say, you know, we, because of the position we have, like one, we do take this diversified approach. And so not all of our capacity is bundled up in one customer. And I think you go to a, some of these, whether they're NeoClouds or some of the, the other providers out there.
+
+And, you know, you'll see sometimes concentrations of 30, 40, 50, 60% with one or two customers. We're nowhere near that, obviously. We're, you know, single digit percentages at the highest and, and usually it's less than that. For one, I think we have a lot less risk on, on one particular customer. But also because we have that rich set of services, like AWS is where people really are coming to launch their production workloads. And so the majority of our usage today actually is either core compute and storage and inference, which is part of that application.
+
+And so those are the workloads that I think just aren't going to go away. Because we see enterprises getting positive ROI. You go talk to the customers and you say, at the capability today and the cost today, are you seeing positive returns to your business? And almost to a person, they'll say like, oh, yeah.
+</details>
+
+**[Speaker 2]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 所以你会觉得，好吧，那是不会消失的。不存在一个让他们停止在这上面花钱的泡沫，对吧？而且你知道这个，就像 VC 模式一样：每一家估值十亿美元的初创公司都会成功吗？不会，它们不会都成功。但这就是游戏规则，50 年来一直如此。只是它们并不一直都是估值十亿美元的初创公司而已。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so you're like, well, that's not going to go away. There's no bubble in which they, they stop spending on that, you know? And so, you know, and you know this, like the VC model, like is every billion dollar startup going to make it? No, they won't. But, you know, that's, that's kind of the game and that's been, that's been true for 50 years. They haven't always been billion dollar startups.
+</details>
+
+**[Speaker 2]**: 数字变了，但原则没变。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The numbers have changed, but the principles haven't changed.
+</details>
+
+**[Speaker 1]**: 原则是一样的，对吧？你押注 10 家，其中 1 家成功了，就能把另外 10 家的本钱赚回来，或者不管比例是多少，希望比例更高吧。对吧？你在互联网时代也见过这种情况，当时出现过泡沫，一堆互联网公司没能活下来，但互联网依然存在。而且很多拥有持久业务的公司，比如 Google、Amazon 以及其他类似的公司，都做得相当不错。
+
+所以对我们来说，我们觉得对这项投资以及未来的持续投资都很有信心。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The principles are the same, right? You, you bet on 10 and one makes it and pays for the other 10 or whatever, whatever the percentage is, hopefully it's higher. Yeah, right? And so that, that there, you know, you saw that with the internet where there was a bubble and a bunch of, of internet companies didn't make it and the internet's still a thing. And, and a lot of the companies that had durable businesses, the Google, Amazons, the others, like that, they did pretty well.
+
+And so for us, we think we'll feel really good about that investment and, and, and the continued investment going forward.
+</details>
+
+**[Speaker 2]**: 你们对需求的洞察力是无与伦比的，对吧？因为你们能看到全球各地的情况，能看到每一个细分市场：大型企业、大型实验室、AI 原生公司等等。所以，如果说有谁能最先做出判断，那应该就是你们。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You guys have a view of the demand that's unparalleled, right? Because you're seeing across the globe, you're seeing across every segment, enterprise and the big labs and the native companies and so on and so forth. So, yeah, if anybody should call it, you should be able to call it first.
+</details>
+
+**[Speaker 1]**: 我希望如此。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'd hope so.
+</details>
+
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 这就是我们的计划。说实话，我们花了很多时间思考这个问题。我们在如何使用股东资本方面非常慎重。我们认为自己正在做出极好的投资。我们有很多很好的保护措施来确保我们慎重地投资这笔钱。不过，是的，我们非常看好，我想 Andy 也公开说过这一点。AWS 的潜力非常非常巨大。在未来十年里，这种潜力就在那里。
+
+只要你有这么大的机会，你就会想投入资金去追逐它。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That's our plan. And honestly, we spend a lot of time thinking about it. We're very intentional about how we spend, you know, our shareholder capital. And, and we think that we're making great investments. We have a lot of good protections of how we intentionally invest that money. But, but yeah, we're, we're very bullish and, you know, I think Andy's been public about saying this. We, the potential for AWS is, is really, really large. And over the next decade, the potential is there.
+
+And anytime you have an opportunity that's that big, like you just want to make, you want to, you want to invest to go after it.
+</details>
+
+**[Speaker 2]**: 随着这些数字的规模变得越来越大，对吧？你们的规划和流程是否发生了剧烈变化？我是说，你们现在不是在签……
+<details><summary>Original English</summary>
+**[Speaker 2]**: As the scale of these numbers go larger and larger, right? Has your planning and process dramatically changed in terms of, I mean, you're not writing.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 10 亿美元的支票，你们签的是 500 亿美元或者 200 亿美元之类的支票。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Billion dollar checks, you're writing like 50 billion dollar checks or 20 billion dollar checks or whatever it is.
+</details>
+
+**[Speaker 1]**: 是啊。是，也不是。我的意思是，你看，很多时候我们仍然非常看好这些投资并积极向前推进。但流程——确实有很多事情已经彻底改变了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. Yeah, yes and no. I mean, I think, look, a lot of times we're the, the, we're still very bullish about the investments and lean forward. But there, there, the process, so there's a lot of things that have completely changed.
+</details>
+
+**[Speaker 2]**: 你们甚至要怎么估算 2028 年的需求？
+<details><summary>Original English</summary>
+**[Speaker 2]**: How do you even estimate 2028 demand?
+</details>
+
+**[Speaker 1]**: 而且现在有些事情是我们以前根本不必去想的。如果回到 15 年前，如果我们需要更多电力，我们就让电力公司多给我们几兆瓦之类的，几十兆瓦。他们就会直接给我们，因为 10 兆瓦并不算多，而那足够我们继续增长了。现在我们必须自带电力。所以我们出资建设电力项目，出资建设可再生能源项目。
+
+过去 10 年里，我们每年都是最大的可再生能源采购商之一。所以我们定期引入新的太阳能项目、新的核电项目、新的……
+<details><summary>Original English</summary>
+**[Speaker 1]**: And there's things that we have to think about now that we just never had to think about. And so if you go back 15 years, if we needed more power, we asked the power company to give us another, you know, couple of megawatts or whatever, that's right, tens of megawatts. Like, and, and they would just give it to us because 10 megawatts wasn't that much. And, and that was plenty for us to keep growing. Now we have to bring our own, we bring our own power. And so we, we pay for power projects, we pay for renewable projects.
+
+We're one of the biggest renewable power purchasers each year for the last 10 years. And so it's, you know, we're regularly bringing on new solar projects, new nuclear projects, new.
+</details>
+
+**[Speaker 2]**: 你说的是表后发电（behind the meter），还是与运营商合作？
+<details><summary>Original English</summary>
+**[Speaker 2]**: So are you talking about behind the meter or are you talking about working with the operator?
+</details>
+
+**[Speaker 1]**: 我们两者都做。这两件事都做。通常对于我们引入的这些电力项目，我们会出资支付项目费用，然后电力并入电网，我们再获得相应的额度。我们也会引入这些项目。有时我们也会做表后发电。这是混合模式。在我们所做的这种规模下，你必须考虑所有这些方式。但那是一种需要提前 20 年思考的规划：
+
+你如何考虑电力、如何考虑输电、如何考虑那笔资本——这些都是我们以前从未需要思考过的东西。那是我们过去根本不必做的规划。此外，以前我们考虑所需的服务器需求时，会有多个季度的需求计划，我们会和供应商沟通。
+
+现在我们得提前好几年做规划，因为体量实在太大了，我们必须思考 2026 年需要什么、2027 年需要什么、2028 年需要什么。但这也是我们带给客户的价值之一，对吧？这是客户自己确实做不到的事情。比如他们不会去做电力规划，他们不会去规划自己 2028 年的内存占用量。他们就是做不到。所以我们带给广大客户群的真正价值之一就是，
+
+这一整套事情你都不必担心，而我们花大量时间去思考这些。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We'll do both. And so both those things. And so oftentimes with these power projects that we bring on, we'll pay the, the capital and pay for the project. And then it'll go into the grid and then we'll get credit for that. We'll bring those on. Sometimes we'll do behind the meter too. Like what's, it's a mix. At the, at the scale that we're doing, you have to think about all of those things. But, but, you know, that's, that's planning where you're thinking, you know, 20 years out
+
+of how you're going to think about power, how you're going to think about transmission, how you're going to think about that capital and, and that's stuff we'd never had to think about before. That's planning we just never had to do. But, you know, we always had to, it's, you know, the, the other things is when we used to think about server demand that we needed, we, you know, we'd have, you know, multiple quarter demand things and we'd talk with our, our suppliers and things.
+
+Now we, we work multiple years out just because the, the size is so much that we have to think about kind of what do we need for 26? We need for 27, what do we need for 28? And so that's, but, you know, but it's also one of the value that we bring to customers, right? That's a thing that legitimately customers can't do themselves. Like they're not going to do power planning. They're not going to plan their memory footprint in 2028. Like they're just, they can't do that. And so that's one of the real values that we bring to, to our broad set of customers is just,
+
+that's just a whole set of things that you don't have to worry about and that, that we spend a huge amount of time thinking about.
+</details>
+
+**[Speaker 2]**: 是啊，是啊。我想有记录可查的是，你们几乎是服务器每一个组件的最大买家，对吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. You guys are generally, I think, far the record, the largest buyers of practically every component of a server, correct?
+</details>
+
+**[Speaker 1]**: 我不确定。我肯定我们是市场上较大的组件采购商之一。至于其他人谁知道呢，这取决于你怎么看待和怎么衡量。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I, I don't know that. I am sure that we're one of the, the, the bigger purchasers of, of components out there for sure. And who knows about everyone, but, and that kind of depends on how you think about them and how you measure, but.
+</details>
+
+**[Speaker 2]**: 所以我想问的是，在 2027 年、2028 年，你认为最严重的限制会出现在哪里，哪些方面的限制会有所缓解？
+<details><summary>Original English</summary>
+**[Speaker 2]**: So the value I was leading to is where do you see the, the constraints being most severe? Let's call it 27, 28, and where do you see the constraints easing up?
+</details>
+
+**[Speaker 1]**: 嗯，挺有意思的，我绕个弯来回答这个问题：我记得在本科的时候——这已经是很久以前的事了，我从没想过这会是我读过的一本有用的书——我们读了《目标》（The Goal）。结果发现，从来就不存在单一的限制，永远只有“最新的限制”。所以你必须考虑所有这些因素。你刚解决一个，马上就有另一个，对吧？所以 2028 年会发生什么限制？
+
+我其实不认为会只有某一个。对我们来说，每个月都是这样：你有足够的电力吗？一旦电力不再是限制，可能就是内存，可能是 TSMC 的产能，可能是 HBM，可能是网络组件，也可能是供应链某处出了小插曲，比如连接器之类的东西，对吧？在某个节点上，你必须考虑所有这些环节。而且，它们发生在哪里也很重要，对吧？
+
+所以可能会出现这样的情况：嘿，我们在……有大量电力，
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's funny, it's, so I'll answer this a roundabout way, but, you know, I remember that in undergrad, we actually, this is so this is a long time ago. And I never thought this would be like a useful book that I read, but we read, we read The Goal and then I read The Goal, right? And so it turns out there's never one constraint. There's always just the latest constraint. And so you have to think about all of them. And as soon as you hit one, there's another one, right? And so, you know, what do you use, like, what is the constraint that's going to happen in 20 and 28?
+
+Like, I actually don't think there will be one. I think it's like every month for us, it's, do you have enough power? And then as soon as power is no longer the constraint, you know, it might be memory. It might be TSMC capacity. It might be, you know, HBM. It might be networking components. It could be, you know, there's a blip somewhere in the supply chain and like, you know, connectors or whatever it is, right? At some point, you have to think about all of those pieces. And it's, you know, it's, it's not also the kind of where they happen matters too, you know?
+
+So it's, it may be like, hey, we have a ton of power in.
+</details>
+
+**[Speaker 1]**: 印度尼西亚，但我们在德国不够，对吧？所以你还得考虑希望把产能放在世界的哪个地方，因为事实证明并非所有东西都是完全可替代的。有些可以，有些不行，可能是机械硬盘，可能是固态硬盘（SSD）。我们思考每一个组件，我们有数以万计、数十万计的组件，全部都在追踪和考量之中。有些我们依赖供应商管理，很大一部分我们直接管理。是的，我们有一个完整的团队在做这件事，他们非常出色。
+
+他们是行业领先的，我们大概在十年前就预见到了这个问题，开始不只是思考“我们需要追踪多少台服务器”，而是沿着供应链一直往下思考四层、五层：哪个组件可能会给我们造成问题？并确保我们在那方面有稳定的供应。如果你还记得——我不记得是什么时候了，十多年前——当时泰国发生了洪水，结果谁都没有硬盘了。那就是……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Indonesia, but we don't have enough in Germany, right? And so you think about kind of where in the world you want that capacity too, because it's turns out that not everything is totally fungible. Some is and some's not, but maybe disk drives, it might be SSDs. It might like we think about every single component and we have, you know, tens, hundreds of thousands of components, all that we track and think about. And some we rely on our suppliers to manage some we direct, much of it we directly manage. And, and yeah, we have a whole team that does that and they're fantastic.
+
+They're industry leading and we, we kind of, we saw this problem coming probably a decade ago and really started not just thinking about, okay, how many servers do we need to track? But just thinking all the way through the supply chain, you know, four tiers, five tiers down. What is the component that that could cause an issue for us? And making sure that we had kind of guaranteed supply on that. If you think, if you remember, I don't remember when this was, it was over a decade ago. And there was like the floods in Thailand and, and no one had disk drives anymore. And so that was
+</details>
+
+**[Speaker 2]**: 当时先是硬盘危机，然后是内存危机。
+<details><summary>Original English</summary>
+**[Speaker 2]**: There was this drive crisis and then there was memory crisis.
+</details>
+
+**[Speaker 1]**: 没错。所以我们把所有这些都考虑在内。我们也会思考制造业的多元化分布在哪里，我们努力梳理所有这些环节，我们永远不可能做到完美，但总会有不同的供应限制出现。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly. And so, you know, it's like, I think we think through all of those things. And so we also think about where's there diversification of manufacturing, like all of those kinds of pieces we try to work through and we're never going to be perfect on it. But there's always a different supply constraint.
+</details>
+
+### 数据中心与社区关系
+
+**[Speaker 2]**: 是的。显然现在关于数据中心有很多广泛的讨论，对吧？像我们这样的人立场很明确，但你觉得作为一个行业，我们是不是没有做好解释为什么数据中心对美国、乃至对世界总体上是有益的？Andy 的团队内部是如何讨论如何应对这个问题的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So, um, obviously there's a lot of wide ranging debate about data centers, right? And it's clear that folks like us, where we stand, but do you think as an industry, we have not done a good job of explaining why data centers are good for America, generally the world, but yeah. And how do you, what's the internal talk amongst Andy's team on how do we deal with this?
+</details>
+
+**[Speaker 1]**: 嗯。你看，我觉得——而且我想你们以后会听到我们更多地谈论这个——我同意，我认为我们需要更积极发声、更坦诚地说明。因为我们实际上做了大量真正有益的事情，无论是对我们运营所在的社区。我们花了很多心思思考：如何为这些数据中心引入可再生能源？如何实现水资源正效益（water positive）？实际上，我们的数据中心用水量非常非常少，我们主要使用自然空气冷却（free air cooling）。我们如何成为所在社区的优秀参与者？
+
+以及如何为我们运营所在的社区带来高薪工作？并非所有数据中心运营商都这样做。我觉得外面有一些记录在案的例子，有些人做得并不好。他们根本不怎么遵守规定，觉得规则不适用，或者不顾及这些就仓促上马。我认为这给整个行业带来了问题，因为大家会被混为一谈。所以我认为你是对的。
+
+坦诚地自我批评一下，我们需要更积极地宣传我们带来的好处，并思考更多方式来帮助社区理解我们为他们带来的益处，包括他们使用的服务——如果你去一个社区问：那你们不想用 Netflix 了吗？他们会说：不不，我还是想用 Netflix。而且对我们来说，思考并强调我们带来的好处很重要。我最近看到一份报告，在我们运营的一个社区里，
+
+因为我们带来的税收，那个县里的每个人每年少交 5000 美元的税。而我们没有告诉他们，他们甚至都不知道，对吧？这对他们来说是看不见的。所以我认为我们只需要更清楚地说明我们带来的这些好处。因为我觉得如果你告诉社区：顺便说一句，如果我不在这里，你们的税单会比现在多 5000 美元。他们对那边的那栋建筑可能会有一点不同的看法。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. Well, look, I think, and I think you'll hear more from us over this. And I agree, I think we need to be more vocal and be more upfront. Because we actually do a ton that's, that's really beneficial, both for the communities we operate in. For the, you know, we think a ton about how do we bring renewable energy to these data centers? How do we think about being water positive? Actually, our, our data centers use a really, really small amount of water. We mostly use free air cooling. How do we think about being great participants in the communities where we are?
+
+And, and how we bring high paying jobs to the communities we operate in? And not all data center operators do that. I think there are some, well, there are some well chronicled examples of others out there that are not great at that. And they just don't really pay attention to regulations. They think that the rules don't apply or they just, you know, launch really quickly without thinking about those. And I think that it causes problem for the whole industry because everybody kind of gets lumped into that. And so, so like, I think we'll be, we, I think you're right.
+
+We, you know, vocally self critical, we need to be more vocal about the benefits that we do bring and think about additional ways that we can help communities understand the benefits that, that we bring to them, both for the services they use, right? If you usually go to a community and say, well, do you not want to use Netflix? And they'll be like, no, no, like I still want Netflix, like I said. And, you know, like it's important for us to think about and highlight the benefits that we bring. Where I recently saw a report where one of the communities that we operate in,
+
+the, everybody in that county pays $5,000 a year less in taxes because of the taxes that we bring to that. And we don't, we don't tell them, they don't even know it, right? It's just invisible to them. And so I think we just need to be more clear about those benefits that we bring. Because I think if you told the communities, by the way, your tax bill is $5,000 less than it would otherwise be if we weren't here. They might have a little bit of different thought about the building that's over there.
+</details>
+
+**[Speaker 2]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 是的。但并非每个人都这样做，并非每个人都……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. So, and, and but, but not everyone does that, not everyone kind of.
+</details>
+
+**[Speaker 2]**: 想必需要更高的透明度。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Presumably there's more transparency that's needed.
+</details>
+
+**[Speaker 1]**: 我认为数据中心界的大多数人——不只是我们——实际上都是相当不错的参与者。只是有少数不是这样的人，我认为他们最近引发了一些焦虑。我觉得我们只需要做得更好，去突出谁是好公民，谁不是。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think much of the data center community, not just us, is actually pretty good actors. And there's just a few that aren't, that, that, that kind of, I think have, have caused some of the angst recently. And I think we just need to be a better job of highlighting, you know, who's, who's being good citizens and who's not.
+</details>
+
+### 自研芯片之路：Nitro、Graviton 与 Trainium
+
+**[Speaker 2]**: 是的。在离开硬件话题之前，我想谈谈 Tranium 以及你们自研芯片的整个历史，对吧？很久以前我们就是你们最早使用 Nitro 的合作伙伴之一。从那以后，Graviton 也取得了巨大进展。那么当初是什么样的思考促使你们决定“看，我们要做自己的芯片”？后来的进展又如何呢？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And before we leave the hardware topic, I want to touch upon Tranium and your whole history with building your own chips, right? We were one of your first partners using Nitro a long time ago. And since then, Graviton and we made tremendous progress. So what was the thinking that led to saying, look, we're going to do our own thing? And then how has that progress been and better?
+</details>
+
+**[Speaker 1]**: 是的。这其实是一个非常迷人的故事。我认为这也是一个很好的例子，说明 Amazon AWS 会如何创新、如何随时间迭代并不断思考更大的可能性，但同时是通过实证一步步走过去的。举个例子，大概是 13、14 年前，我们发现虚拟化对整体资源数量造成了相当大的损耗（virtualization tax）。我们当时在思考如何……
+
+我们的客户告诉我们，我想要裸机（bare metal）性能，他们将其与拥有一台服务器的全部资源做对比。所以我们做的第一件事就是拿了一张网络卸载卡（network offload card），把所有的网络虚拟化都剥离出来放到卸载卡上。这样网络虚拟化就更接近裸机性能了。当时还达不到完全的裸机性能，但已经接近了。然后我们对此非常兴奋，心想：好，如果我们能把存储虚拟化也移出去呢？
+
+但当时没有任何网络卸载卡能做到这一点。后来我们发现了这家公司，他们在一张卸载卡上放了一些 ARM 核心。他们当时做这个是出于其他原因，我记不清他们最初的目的了。但我们问：你们能用这些来做存储虚拟化和另外一些功能吗？他们说：也许可以。于是我们和他们进行了深入迭代。这就是 Anapurna 团队。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. It's, it's actually a fascinating story. And I think it's a great example of where Amazon AWS will innovate and will iterate over time and continue to think bigger about what we can do. But, but, but kind of prove our way there as opposed to, you know, and so take this as an example. It's probably now 10, it's probably about 13, 14 years ago. We were seeing that there was a pretty significant virtualization tax on the overall number of resources. And, and we were kind of thinking about how do we,
+
+our customers were telling us, I want bare metal performance and they, you know, they're comparing to having all the resources of a, of a server. And so the first thing that we did is that we took a network offload card and virtualized all of our network virtualization and pulled it off onto an offload card. So that network virtualization got closer to, to bare metal performance. And back then it was not quite bare metal, but it was close, it was closer. And then we got really excited about that. We said, okay, what if we could move storage virtualization off as well, right?
+
+And, and, and none of the network offload cards could do that. And then we, we found this one company who had some ARM cores on an offload card. And they were doing it for other reasons. I can't remember their original purpose. But we're like, could you use those to do storage virtualization and some of these other functions? And we're like, maybe. And so we really iterated with them. This was the Anapurna team.
+</details>
+
+**[Speaker 2]**: 是的，这就是 Anapurna 团队。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, this is the Anapurna team.
+</details>
+
+**[Speaker 1]**: 我非常喜欢那个团队，非常有创新精神，非常有使命感，非常渴望解决问题。于是我们收购了他们，并说：听着，你们能不能为我们造一张稍微大一点的卡，真正把所有网络虚拟化都剥离出去，基本上给我们提供一台上面没有任何虚拟化、没有 VM 虚拟化的裸机服务器？一切都通过卡上的 API 来完成。因为我们当时有这样一个观点：第一，性能会好得多，资源利用率会更高；第二，我们会……
+<details><summary>Original English</summary>
+**[Speaker 1]**: And, and just love that team, like really innovative, really mission driven, really wanting to solve problems. And so we acquired them and we said, look, could you build us a slightly bigger card that actually could take all the network virtualization off and basically give us a bare metal server that has no virtualization on it, no VM virtualization? Everything is through APIs on the card. And because we had this view that one, performance would be much better, research, a resource utilization would be better. It'd be, we do, we
+</details>
+
+**[Speaker 2]**: 安全隔离。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The security isolation.
+</details>
+
+**[Speaker 1]**: 安全隔离也会好得多。我们就能名正言顺地告诉人们：我们对你们在上面运行的任何虚拟机都没有访问权限。在过去十年里，这对我们来说是一个巨大的优势，坦白说，我们一直处于领先地位，而其他人做这件事一直比较慢，因为这不是人们随随便便就能做出来的通用技术。我们做到这一步后，基本上就说：看，我们在这里取得了很大进展。如果我们拿来……毕竟有一堆 ARM 核心在运行这张卸载卡……
+
+我们说：如果我们把它变成一台服务器会怎样？我们首先用 Graviton 做了这件事。我们推出了一台性能很弱、很小的服务器。但客户很兴奋，他们说：我很想要一台 ARM 服务器，这太有意思了。于是我们沿着这条路走下去。我们当时做的一件事是观察到 ARM 核心正在变得更快，而且从功耗曲线图上你能看到，你知道交叉点迟早会出现，
+
+到那时这种架构将非常适合某些组件。只是需要有人去推动生态系统并把一些环节落实到位。所以我们通过 Graviton 做了这件事，到目前为止，Graviton 已经取得了巨大的成功。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And security isolation would be much, much better. And we tell people, you know, could then legitimately tell people, we have no access to any of your VMs that are running there. And, and, and this has been a huge benefit for us for the last decade where frankly, like we've been leading and, and others have been kind of slow to do this because they, this is not a generalized thing that people can do. But, so we got to that and we basically said, look, we're, we're making a lot of progress here. What if we take, you know, and there's a bunch of ARM cores that run this offload card.
+
+And we said, what if we turn that into a server? And we did that first with Graviton. It was a very underpowered, very small server that we launched. And customers were excited. They're like, I'd love to have an ARM server. This is super interesting. And so we went down the path and, and Graviton, you know, and part of what we did is we looked and saw that there's the, the slope of, you know, ARM cores were getting faster and where that you saw the power utilization and the graph where they, and you knew the intercept was going to happen
+
+for where this architecture was going to be really good for, for parts. And they just needed somebody to drive the ecosystem and get some of the pieces in place. So we did that with Graviton and Graviton's been a runaway hit at this point.
+</details>
+
+**[Speaker 2]**: 你们有没有公开过你们的服务器集群中有多少百分比是……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Have you been public about what percent of your fleet is?
+</details>
+
+**[Speaker 1]**: 我们每年部署的 Graviton 芯片比其他任何类型都多。所以它非常受欢迎。你看，它们便宜 20%，性能高出 20%，过去五六年一直如此。这是一个很容易理解的价值主张。我认为绝大多数——我们前 100 名客户中大概有 90% 以上——都在以某种形式在他们的集群中使用 Graviton。这对我们和客户来说都是巨大的胜利。
+
+这可能是客户降低账单最简单的一招，就是迁移到 Graviton。我们经常看到有人把整个集群迁移过去，结果服务器数量直接减半。性能就是这么出色。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We land more Graviton ships every year than, than, than any other type. So it's, it's, it's very popular. And it's, you know, look, we, they're 20% cheaper and a 20% better performance and have been like that for the last kind of five, six years. So that's a, it's an easy value proposition that, and I think the vast majority, something like 90 plus percent of our top hundred customers all use Graviton in some way, shape or form across their fleets. And so that's been a huge win for us and for customers.
+
+It's been, it's probably the single big, the single easiest way that customers lower their bill is to move to Graviton. They can often, we've, we've had examples where people have moved their whole fleets and cut the number of servers they had in half. The performance is so much better.
+</details>
+
+**[Speaker 2]**: 太惊人了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's amazing.
+</details>
+
+**[Speaker 1]**: 服务器数量减半，每台服务器成本还更低，这是一个巨大的胜利。然后大约五六年前，我们看到了 AI 计算的兴起。虽然远没有预料到今天会达到这种程度，但仍然看出它将是一个重大的推动力。于是我们进去研发了 Tranium 的第一代芯片，现在我们已经推出了第三代 Tranium 3。我看到了非常棒的结果。我们的产能已经售罄，可能一直排到明年年底左右。
+
+我们再次尝试想办法，看如何能留出一些产能，让初创公司也能用上部分产能。因为我们看到了很棒的效果。Bedrock 上的大部分流量都运行在 Tranium 上。我们与 Anthropic 和 OpenAI 都达成了很好的协议，在 Tranium 上进行构建，还有一批较小的初创公司。我想我们现在也有半打到一打的初创公司在 Tranium 上进行构建。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so half as number of servers, each server costs less, like it's, it's a, it's a big win. And so then about five, six years ago, we said, you know, we saw the rise of AI compute happening. Not nearly expecting what it was today, but still saw, saw it was going to be a big material mover. And so we went in, built our first chip in Tranium and we're now, you know, in market with the third generation, Tranium three. And I've seen fantastic results. So it's, you know, we're, we're sold out for capacity through probably maybe towards the end of next year or something like that.
+
+And, and we, we're trying to, again, we're trying to figure out how we can save some capacity and get startups to be able to use some of the capacity. Because it's a, we see great results. So most of, you know, the, the, the majority of, of traffic on Bedrock all runs on Tranium. And we have great deals with both Anthropic and OpenAI to build on top of Tranium as well as a, a, a set of, of smaller startups. And, you know, I think we have half dozen to a dozen startups that are building on top of Tranium now too. And
+</details>
+
+**[Speaker 2]**: 所以现在，这个名字听起来像是一颗训练芯片。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So now, the name suggests it's a training chip.
+</details>
+
+**[Speaker 1]**: 是啊，我们回来了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, we're back.
+</details>
+
+**[Speaker 2]**: 但大家也在用它做推理（inference）。那么在架构上它的侧重点在哪里，未来又将走向何方？
+<details><summary>Original English</summary>
+**[Speaker 2]**: But everybody is using it for inference too. So where is the lean architecturally and where is it going?
+</details>
+
+**[Speaker 1]**: 这是个好问题。你看，坦白自我批评一下，我们在起名字方面很糟糕。这真不是我们的强项。最初我们有一款用于推理的芯片叫 Inferentia，用于训练的叫 Tranium。后来随着模型变得越来越大，结果你实际上需要在这些非常大的系统上运行推理。事实证明，从绝对性能和性价比的角度来看，Tranium 实际上可能是目前市场上最好的推理芯片。所以……
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's a good point. Look, the vocally self critical, we're terrible at naming. And so it's not, it's not our strength. Originally we had a chip called Inferentia for inference and training for Tranium for training. And then as the models got bigger and bigger, and it turns out you actually want to run the inference on these really large systems. It turns out, it turns out that Tranium is actually maybe the best inference chip on the market right now. From an absolute performance and cost performance point of view. And so
+</details>
+
+**[Speaker 2]**: 是因为它的内存、内存带宽更好吗？优势在哪里？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Is it, it's, it's the better memory, memory bandwidth? Where is the?
+</details>
+
+**[Speaker 1]**: 它的架构与其他芯片有一点不同，而且便宜得多。所以从性价比和绝对性能的角度来看，Tranium 非常棒。因此我们大量用它来做推理。正如我所说，Bedrock 上很大一部分推理都是由它驱动的。但它也是一颗很好的训练芯片。我们广大客户群的很多使用场景并不是训练模型，而是使用模型。
+
+所以很多人在底层其实都在用它，这也是我们感到兴奋的地方。但很多大客户也对把它用于训练集群感兴趣。特别是到了 Tranium 3 和 4——我们已经宣布了，还没发布 Tranium 4，但已经宣布了——大家看了那个架构之后都说：是的，这就是我未来所有训练集群的方向。所以我们也对它在这些真正大规模的训练集群上的未来感到非常兴奋。
+
+不过，是的，它两者兼顾。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It has, it has, it's just architecture is a little bit different than, than, than others. And it's much cheaper. And so from a cost performance perspective and absolute performance perspective, Tranium is great. And so we're, you know, we, we use it a ton for, for inference. And as I said, Bedrock, it drives much of the Bedrock inference today. And, but it's also a good training chip too. And it's, you know, I think we're, we, we, you know, a lot of our broad set of customers usage is not in training models, but is in using it.
+
+And so that's where a lot of people get to use it under the covers and that's where we're excited about it. But, but a lot of the big customers are interested in it for training clusters as well. And particularly as you get to Tranium three and four, which we've announced, we haven't, we haven't launched Tranium four yet, but announced it. Folks have kind of looked at that architecture and said, yeah, yeah, that's the future of where all my training clusters to be as well. So we're, we're quite excited about the future where that goes for these really broad scale training clusters also.
+
+But, but yeah, it's both.
+</details>
+
+### 大型企业对智能体的采用现状
+
+**[Speaker 2]**: 现在，让我们回到智能体的话题，但从大型企业或大中型企业的角度来看。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Now, let's get back to talking about agents, but from a perspective of large enterprises or large medium enterprises.
+</details>
+
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 他们在采用方面处于什么阶段？他们是否已经看到收益，你看到他们收获了什么样的收益？以你的视角来看，他们的路线图是什么样的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Where are they in their adoption? And have they, what sort of benefits are you seeing them reap already? And what is the roadmap for them as far as you can tell from your vantage point?
+</details>
+
+**[Speaker 1]**: 是的，这是一个非常好的问题。我想这也是我们花了很多时间思考的问题。今天我和外面的客户交谈时，他们认为自己从目前所做的事情中获得了很大的价值。我想说，大多数企业构建的智能体都相对简单和直接。他们开始思考——而且这些智能体大多是非自主的，对吧？如果你愿意这么说的话，仍然有“人在回路中”（people in the loop）。而且顺便说一句，客户今天仍然从中获得了大量价值。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's, it's a really good question. And I think it's one that, that we've spent a lot of time thinking about. And when I talk to customers all out there today, they view, you know, they're getting a lot of value out of what they've done today. And I would say the agents that most enterprises have built are relatively simple and straightforward. And they're starting to think about, and they're mostly non-autonomous, right? There's still kind of people in the loop, if you will. And so I think we're, and by the way, there's, customers are still getting lots of value out of that today.
+</details>
+
+<!-- chunk 2/2 -->
+
+### 阻碍企业规模化应用智能体的两大障碍
+
+**[Matt Garman]**: 所以他们真正在思考的是：我该如何让这些智能体实现自主运行，同时又保持安全？我认为目前有两件事阻碍了客户继续扩大规模。虽然它现在已经是一门相当大的业务了，但我认为它拥有巨大的机会，能够真正改变每一位客户和每一个工作流，而且他们也在认真思考这一点。第一点就是如何看待它。我最初看到的普遍情况是，企业原本有一个工作流，他们会说：太好了，我要让智能体去执行同样的工作流。
+<details><summary>Original English</summary>
+**[Matt Garman]**: And so they're really thinking about, how do I have these be autonomous, but in a safe way? And I think there's two things that, that I think hold customers back today from just continuing to, to scale. And it's, it's already a pretty big business today, but I think it's, it has a massive opportunity to really change every single customer out there and every single workflow and then really thinking about it. And so number one is just how to think about it. I think what we virtually originally saw was that enterprises had a workflow. And they're saying, great, I would have the enterprise, I would have an agent go do the same workflow.
+</details>
+
+**[Host]**: 是的。
+<details><summary>Original English</summary>
+**[Host]**: Yeah.
+</details>
+
+**[Matt Garman]**: 而我们真正鼓励他们去做的，是不要仅仅去复制——比如 Bob 做第一步、第二步、第三步、第四步、第五步，于是智能体就去做第一步、第二步、第三步、第四步、第五步，然后 Bob 在最后检查一下。这并不是你真正想要的模式。你其实应该退一步想：如果我想完成某件事，智能体可以怎样以不同的方式去做？它可以以大规模并行的方式去做，可以尝试 50 种不同的方法并最终达成目标。那么，你该如何帮助它得出那个正确的结果呢？
+
+还要重新思考计算机解决问题的方式与人类解决问题的方式有何不同。因此，我们正在做的事情之一，就是帮助客户理解如何思考这个问题，并真正拥有那种“白纸”心态，因为真正的价值就在于此——不只是复制你今天正在做的事，而是以一种全新起步（greenfield）的方式，思考如何彻底以不同的方式去解决问题。我敢肯定，你们的许多初创公司也是这样思考的：如何帮助客户从零开始解决问题，而不是复制今天已经发生的事情？这就是第一点。
+<details><summary>Original English</summary>
+**[Matt Garman]**: And what we encourage them to really do is think not just replicate, you know, Bob does step one, two, three, four, five. So agent is going to do one, step one, two, three, four, five. And then Bob's going to check it at the end. That's not really the model you want. You want to actually step back and say, if I want to accomplish something, how can an agent do it differently? It can do it in a massively parallelized way. It can try 50 different things and get to that. And, and how do you help it get to that right outcome? And rethink how a computer would solve a problem versus a human solving a problem. And so one of the things is us just helping customers understand how to think about that and really kind of have that blank slate, because that's where you really get value is not just replicating what you're doing today, but, but thinking from a greenfield approach about how you go solve a problem completely differently. And I'm sure that's how many of your startups are thinking about this too. How do you help customers greenfield solve a problem, not replicate the thing that happens today? So that, that is number one.
+</details>
+
+**[Host]**: 人们运行着成群的智能体和“swamps”，随你怎么称呼它们。
+<details><summary>Original English</summary>
+**[Host]**: People running fleets of agents and swamps, whatever you want to call them.
+</details>
+
+**[Matt Garman]**: 是的。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah.
+</details>
+
+**[Host]**: 如今这非常普遍。
+<details><summary>Original English</summary>
+**[Host]**: Very common these days.
+</details>
+
+**[Matt Garman]**: 而且你就是需要去思考这个问题。在这一点上，企业不像初创公司那样——你可以向初创公司学习，并尝试如何将其应用到企业界。比如，一家保险公司不一定那么前卫激进，但他们非常希望弄清楚如何能拥有一个更好的审批工作流之类的东西。这就是第一点。
+
+但第二点是：如何将这些工作流转化为完全自主的工作流？以及你如何才能真正信任这些智能体？因此，我们花了很多时间思考如何构建服务，帮助企业觉得他们的系统是安全的，觉得他们可以信任智能体来做决策，觉得他们拥有合适的护栏（guardrails）和合适的数据权限，确保它不会删除生产系统，也不会犯下灾难性的错误。目前我认为这种紧张感可能正阻碍着大家——顺便说一句，这也许是合理的——阻碍着企业直接说“好了，放手去干吧”。
+
+你肯定不希望一个智能体失控，不小心删掉了一个生产数据库，那会非常糟糕。所以，我们正在与客户积极探讨这个问题：我们如何既帮助他们进行架构设计，又坦白讲，发明出新的技术和能力来帮助他们解决这个问题？我认为这是我们将继续创新的领域之一，我们最终会做到的。我觉得我们有一些非常好的想法，也有一些正在酝酿的好技术，我认为它们能真正帮上忙。
+<details><summary>Original English</summary>
+**[Matt Garman]**: And, and you just want to think about it, you know, and, and so enterprises are not as, as, again, this is one where you learn from the startups and you try to, how do you apply that to an enterprise world where they're, you know, an insurance company is not necessarily as forward leaning, but they would love to figure out how they can have a better, you know, approval workflow or something like that. So that's number one. But then the second one is this, this, how do you turn those into fully autonomous workflows? And how do you actually trust the agents? And so we're spending a lot of time thinking about how do we build services to help enterprises feel like their systems are secure and that they can trust an agent to make a decision, that they can have the right guardrails, that can have the right permissions on their data, that it's not going to delete production systems, that it's not going to make tragic mistakes. And right now I think that nervousness is probably holding people back. That maybe appropriately, by the way, is holding enterprises back from just saying, okay, go nuts. Like you don't actually want an agent to just go crazy and accidentally delete a production database. That's going to be pretty bad. And so you, that's how we're, we're kind of actively working through this with customers on, how do we both help them architect and frankly, invent new technologies and capabilities that are going to help them solve that problem? And so that, that is one of the areas where I think we'll continue to innovate and, and, and, and we'll get there. I think we have some really good ideas and some good technologies brewing that I think can really help.
+</details>
+
+### 评估体系与 FDE 团队的角色
+
+**[Host]**: 那么企业正在学习如何建立评估系统（eval systems）等等，来管理这些智能体吗？
+<details><summary>Original English</summary>
+**[Host]**: So are enterprises learning how to do eval systems and so on and so forth to keep the agents?
+</details>
+
+**[Matt Garman]**: 他们需要帮助。老实说，比如在评估（evals）方面，你如何建立一个持续测试的闭环？你如何以合理的方式思考目标寻求（goal seeking）？你如何以一种真正有意义的方式标注数据，使评估能够真正近似模拟你在生产环境中将要做的事情？你如何在生产环境中进行衡量并做回测，以免出现漂移（drift）？所有这些问题都是企业今天不知道如何解决的。我甚至不知道今天是否真的有人非常擅长解决这些问题。
+
+这就是为什么你看到那么多 FDE 团队涌现出来，而 AWS 和我们的合作伙伴也都在大力投入 FDE 模式去提供帮助。这是客户最需要帮助的单一最大领域。当我们思考如何去做时，我的观点是，我们希望培训客户，让他们能够自己去做这件事，对吧？这并不是那种传统的模式——我不想建立一个永远持续下去、以人力驱动的业务，让你一遍又一遍地不断付钱给顾问。
+
+我们对 FTE 应该如何运作的看法是：我们希望走进一个准备好接受并最终接手这一切的客户那里。在 45 天内，我们开展工作，教他们如何制作评估，教他们如何以标注好的方式整理数据，与他们并肩工作。然后在 45 天结束时，我们离开，而那家客户已经准备就绪、训练有素，可以独立运行了。这正是我们的客户告诉我们他们想要的。他们不想在未来五年里一直受制于外部团队，但他们今天确实需要帮助。
+<details><summary>Original English</summary>
+**[Matt Garman]**: They need help. Honestly, like you, you, like both like evals, how do you have a constant loop of testing? How do you, how do you think about, you know, goal seeking in a reasonable way? How do you have your data labeled in such a way that it actually even makes sense that the eval can actually kind of approximate what you're going to be doing in production? How do you measure in production and back test it so you're not seeing drift? All of those things are problems that, that enterprises don't know how to solve today. I shouldn't know if anyone really is great at solving these today. It's why you've seen so many FDE teams kind of spin up and AWSs and our partners are really leaning into the, the FDE motion to go and help. And this is the single biggest area where customers need help. And, and when we think about how you, you, and my view is we want to train our customers to be able to go and do this themselves, right? This is not the traditional motion where I want to have a people driven business that goes on forever, where you just keep paying consultants over and over and over again. Our, our view on how FTEs should work and, and, and is we want to go into a customer who's ready to accept the, you know, to really kind of accept owning this when we're done. And in 45 days, do work where we can teach them how to make an eval, teach them how to get their data in a labeled way. Do work alongside with them. And then at the end of 45 days, you leave and that customer is, is good and ready to go and trained up. And that's what our customers tell us they want. They don't want to be beholden to a external workforce for the next five years. And, but they need help today.
+</details>
+
+**[Host]**: 是的，你们在 FTE 上投入了大量资金。
+<details><summary>Original English</summary>
+**[Host]**: Yeah, you've made a massive investment in FTEs.
+</details>
+
+**[Matt Garman]**: 是的。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah.
+</details>
+
+### 数据安全、Bedrock 与开源权重模型
+
+**[Host]**: 那么再往前推进一步，对吧？你们的一些行业同行曾说，听着，你不能把所有数据都放进一个大型前沿模型里。企业真正应该做的，是拿一个开源模型，然后用自己的数据、工作流和轨迹（traces）等进行后训练（post train）。你对此持什么立场？你看到客户真的在尝试这样做吗？或者你们是如何看待这件事的？
+<details><summary>Original English</summary>
+**[Host]**: So taking that even one step further, right? Some of your industry peers have said, look, you can't have all of your data going into a big frontier model. What enterprises should really do is to take an open source model and then post train on your own data and workflows and traces and whatnot. Where do you stand on that? Are you seeing customers actually trying to do that? Or do you guys, how do you, how do you think about that?
+</details>
+
+**[Matt Garman]**: 这很好。第一点，我完全同意第一点。就像客户说的，企业数据是他们最宝贵的资产。因此从一开始，这就是我们以这种方式构建 Bedrock 的原因。我们保证你的数据永远不会离开你的 VPC。所以，如果你在 Bedrock 内部运行，你的数据不会回流到模型提供商那里。他们永远看不到你的提示词，一切都留在你自己的可信环境中。这就是为什么企业更倾向于在 Bedrock 之上运行。
+
+这也是为什么你能看到这项业务呈大规模增长——成百上千倍。我的意思是，每个月、甚至每周，我们都能看到这项业务在爆发式增长。这也是为什么你会看到 OpenAI 的工作负载正在迁移到 Bedrock，也是为什么你会看到 Anthropic 增长得如此迅速。所以无论你使用的是开源模型还是闭源前沿模型，我认为 Bedrock 都是一个很好的解决方案。顺便说一句，我们的客户告诉我们，如果你还记得三年前，我当时收到了很多……
+<details><summary>Original English</summary>
+**[Matt Garman]**: It's great. The first point, I, I wholeheartedly agree on that first point. Like the customers and like enterprise data is their most valuable asset. And so from the very beginning, it's why we built Bedrock like we did. We have a guarantee that your data never leaves your VPC. And so your, if you're running inside of Bedrock, your data doesn't go back to the model provider. They never see your prompts that stays inside of your own trusted environment. And so that, that is why enterprises kind of run, they, they prefer to run on top of Bedrock. And it's why you see that business growing massively, like hundreds and hundreds. I mean, it's every, every month we see that just business, just every week we see that business exploding. And then, and it's why you see OpenAI workloads migrating to Bedrock. It's why you see Anthropic really growing really rapidly. I mean, so whether you're using open models or, or, or closed frontier models, I think Bedrock is a great solution that our, our customers told us, by the way, like, you know, we, if you remember three years ago, I got a lot of
+</details>
+
+**[Host]**: 说到糟糕的名字，不过这个名字倒是个好名字。
+<details><summary>Original English</summary>
+**[Host]**: Speaking of bad names, that's a good name though.
+</details>
+
+**[Matt Garman]**: 是的，Bedrock 是个好名字，挺好的。但当时我们确实因为进入 AI 领域太慢而遭受了很多批评，因为我们当时其实是在打基础，我们说：听着，我们不会只是仓促推出一个服务。我们真的想思考如何确保保护好客户的数据，并构建一个我们认为能经受住已知用例考验的持久服务。如果你还记得，我们当时承受了很多批评，但我们说，我们要去打造正确的东西。
+
+而现在，当人们从概念验证（proof of concepts）走向生产环境时，绝大多数人都落在了 AWS 的 Bedrock 上。其中一个重要原因就是这个。同时也是因为我们拥有的一系列服务：我们提供开源模型，也提供专有模型；我们围绕这些智能体核心（agent core）提供了一整套能力。我们构建了这些基础模块，因此无论你想用什么模型——无论它们在 Bedrock 内还是在 Bedrock 外，比如你可以用 Gemini 或其他模型——构建智能体都变得更容易。
+
+但我认为这对我们来说是一个差异化的优势。而且这是一件极其重要的事情，因为让数据回流到模型提供商那里，我认为是一件很危险的事。不过你刚才提到了开源权重模型（open weights models），我确实认为有一个令我兴奋的场景：我们正在大力加强对开源权重模型的支持，并努力构建一个良好的环境。坦白说，今天有很多客户相信——我也认为这是真的——他们拥有有意义的专有数据，如果他们能把这些数据混合进去，对一个开源权重模型做一些后训练、做一些微调（fine tuning）并蒸馏（distill）下来，他们实际上就能以更低的价格获得性能更好的模型。这里面有很多环节需要配合好，他们确实需要一个好的评估体系来证明这一点。今天大多数人都是在 SageMaker 中这样做的。我认为我们还可以做更多工作让它变得更简单，但如果你去看看大家在哪里做这件事，他们今天实际上是在 AWS 的 SageMaker 上做的，而且他们实际上也是通过 SageMaker 来托管推理（inference）。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah, Bedrock is a good name. That's good. But we, we got a lot of heat actually for being slow to the AI world because we actually built the foundations of this where we said, look, we're not just going to rush out a service. We really want to think about how do we make sure that we protect our customers' data and build a service that we think is going to be durable for the use cases that we knew about. And if you remember, we got a lot of heat and we said, look, we're going to go build the right thing. And now as people move from proof of concepts to production, vast majority of them are landing in AWS on Bedrock. For, for much, one of the reasons is because of this. It's also because of the, the set of services that we have. We also offer open models, we offer proprietary models. We offer a whole set of capabilities around those agent core. We build these building blocks. So it's easier to build agents with any of the models that you want, whether they're in Bedrock or out of Bedrock, for that matter, you can use Gemini or other things for it. But, but I think that's a, it's a, it's a differentiating piece for us. And it's a super important thing to think about because having that data go back into the, the model provider, I think is a, is a dangerous thing. You talk about open weights models though, I do think that there's a, a scenario that I'm excited about where we're really ramping up our support of open weights models and trying to build a good environment. And then frankly, this is where today, I think, and I think it's true, a lot of customers believe that they have meaningful proprietary data, that if they could mix in, you know, do some post-training, do some fine tuning to an open weights model that they could just still down, they can actually get a better performing model at a lower price. There's a bunch of pieces in here that have to work out well. They actually have a good eval to actually prove that that's true. Most people are doing that in SageMaker today. I think there's more that we can do to make that easier. But actually, like, if you go look at where are people doing that, they actually do it in SageMaker on AWS today. And they actually host the inference via SageMaker.
+</details>
+
+**[Host]**: SageMaker 正作为一个……焕发新的生机。
+<details><summary>Original English</summary>
+**[Host]**: SageMaker is getting a new lease of life as a
+</details>
+
+**[Matt Garman]**: 我的意思是，它一直都算是一个模型构建平台，对吧？而现在，如果你想想企业在这个世界里正在做什么，他们实际上就是在构建自己的定制模型。所以 SageMaker 是做这件事的绝佳场所。我认为我们还需要继续在上面构建一些东西，让它变得越来越容易使用，并能在不同的开源权重模型之间进行测试等等。但这是一个不断演变的领域，我认为它非常有趣。我们也希望确保我们拥有所有合适的工具，让客户在拥有合适数据和专业知识的情况下，能够真正沿着这条路走下去。
+<details><summary>Original English</summary>
+**[Matt Garman]**: I mean, it is, it was always kind of a model building platform, right? And now, you know, there's, if, if you think about what enterprises are doing in this world, that's what they're doing is they're basically effectively building their own custom models. And so that is, SageMaker is a, is a great place of doing that. And I think there's some things that we need to keep building on to make that easier and easier to do and to test across different open weights models, things like that. But that's a, it's a, it's an evolving space. And I think it's a super interesting one. And it's one we want to make sure that we have all the right things for, for customers to be able to do if they, if they have the, the right data and expertise to actually go down that path.
+</details>
+
+### 安全风险、护栏与 Continuum
+
+**[Host]**: 面对围绕 AI 延伸风险（AI extension risk）、法律现状、安全漏洞以及 Hugging Face 攻击事件的所有争论，企业——CEO 们都在向你询问哪些问题？
+<details><summary>Original English</summary>
+**[Host]**: And with all the debate around AI extension risk and the state of the law and the security vulnerabilities and so on and so forth, and the hugging face attack. How are enterprise, what are, what are CEOs asking you about all these things?
+</details>
+
+**[Matt Garman]**: 是的，有很多问题。你看，他们最想说的是——这又回到了那个问题：当我启动智能体时，我该如何相信它们会做我想让它们做的事？因此，我们一直在加大投入——其实已经投入一段时间了——大力构建各种能力，让人们能够安全地将智能体部署到他们的环境中，并思考这些控制措施。其中一些问题是：你如何确保智能体拥有正确的权限？它们如何拥有合适的沙箱隔离（sandboxing）？你如何确保自己拥有一套正确的护栏？你如何真正有意识地思考你希望智能体做什么、不做什么？是否需要人类参与其中（human in the loop）？因此，我们花了很多时间和客户一起思考：如何看待安全的智能体部署？如何随着时间的推移不断改进？我们还需要去构建哪些其他能力，来帮助人们安全地将智能体部署到他们的环境中？这里面有很多内容。
+
+另一个角度是很多人都担心的：这些非常强大的模型是否会成为攻击面（attack services）以及某种 mythosphere？对此我有自己的看法：是的，我认为这对客户环境来说是一个真实的风险，但它也是一个真实的机遇。因此，我们最近推出了一项名为 Continuum 的服务，它利用这些强大的模型来帮助客户保护他们的环境。我们会全面审视他们的环境，与他们一起寻找漏洞。我们会利用其中一些强大的模型，帮助客户发现他们以前从未发现过的漏洞。
+
+顺便说一句，最重要的是确定哪些漏洞优先处理，因为我们了解他们环境的上下文、它是如何设置的、他们的权限在哪里，以及他们在哪些地方可能设置了补偿性控制措施，从而使攻击变得更难或更容易。因此，Continuum 在客户中非常受欢迎。实际上，我们对 AI 助力 AI 驱动的安全所蕴含的可能性非常乐观。因为你看，在某个时刻，客户将需要机器速度的安全防护，而不是人类速度——不是那种拉响警报后，再由某个人进去查看的方式。所以，我们正在快速推进，帮助客户构建这方面的能力，以帮助他们保护自己的环境。我也对 Continuum 团队在这方面所做的工作感到非常兴奋。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah, that, there's a bunch and they, look, they, they mostly want to say like, and it goes back to this, like when I launch agents, how can I trust that they're going to do what I want them to do? And so we're increasingly, we have been for a while, like we're basically, we're heavily investing in building capabilities that allow people to deploy agents safely into their environment and think about those controls. And some of those are, how do you make sure the agents have the right permissions? How do they have the right sandboxing? How do you make sure that you have the right set of guardrails? How do you, how do you really intentionally think about what you want the agents to do and not do? Is there a human in the loop or not? And so we, we spend a lot of time with our customers thinking about, how do you think about safe agent deployment? And get better over time? And, and what other capabilities do we need to go build to help people deploy agents safely into their environment? So there, there's a lot there. The other age, the other angle on that, which a lot of people are worried about, which is just, are some of these really powerful models going to be attack services and kind of mythosphere? And so I, I kind of have a view on their, their, yes, that is a real risk, I think, to, to customer environments. But it's also a real opportunity. And so we, we recently launched a service called Continuum that uses these powerful models to help customers go secure their environment. And so we'll look across their environment, look for vulnerabilities with them. We'll use some of these powerful models and, and, and help customers find vulnerabilities they haven't found before. And most importantly, by the way, prioritize which ones, because we know context about their environment, how it's set up, where their permissions are, where they may have compensating controls that, that make it harder or easier to do. And so Continuum is incredibly popular with customers. Actually, we're really bullish about what's possible from AI to help with AI powered security. Because look, at some point, customers are going to need security at machine speed, not at, at human speed, not at like an alarm, someone goes in, look at it. And so that, you know, we're running fast to go help build that for customers to help them protect their environments. And, and I'm very excited about the, the Continuum team is building on that front too.
+</details>
+
+### AWS 内部的智能体应用与研发提速
+
+**[Host]**: 那么在 AWS 内部，智能体在各个领域的整体使用情况如何？
+<details><summary>Original English</summary>
+**[Host]**: So within AWS itself, like how, what's the state of usage of agents in the broad?
+</details>
+
+**[Matt Garman]**: 嗯，Continuum 基本上就是我们试图将内部做法对外开放的结果。我们自己就广泛使用 AI 来保障安全，也广泛使用 AI 来进行软件开发。实际上，真正酷的一点是，我们在整个业务中都在使用智能体。我们向每一位亚马逊员工推出了 Amazon Quick。现在我看到人力资源（HR）团队正在构建智能体，用来推动以前需要一整个团队花几周时间才能完成的工作，而现在一个人只需几个小时就能完成，用于思考团队规划和资源管理。
+
+我看到财务团队正在构建智能体，去思考如何从各处提取税务规则，并确保我们在许多不同环节上都符合合规要求。看到过去常被软件开发人员卡住的事情，如今业务线的人员能够自己打通障碍并更快地创新，这真是太酷了。所以 Quick 产生了巨大的反响，而且像野火一样迅速普及。我们看到从小型初创公司到全球最大的企业都在使用它，将其推广到整个客户群中，从而获得访问所有企业数据并轻松应用智能体和各种能力来加速工作的收益。正如我所说，我们在所有领域都在使用它，从软件开发、安全，到推动人力资源政策。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Well, Continuum is basically us trying to expose what we do internally. And so we, we use AI extensively for our own security. We use AI extensively for our own software development. We use agents, actually, one of the things that's really cool is we use agents across our entire business. And so we, we rolled out Amazon Quick to every single Amazon employee. And now I see HR teams building agents to, to help drive what, what used to take teams of people weeks to do that a single person can now do in a couple of hours to think about kind of team planning and, and, and resource management. I have finance teams that are building agents to, to go think about, how do they go pull tax rules from everywhere and ensure that we have compliance on a bunch of different pieces? And super cool to see that things that used to be blocked by software developers, actually the, the, the line of business folks are able to go and unblock themselves and innovate more quickly. And so Quick has been an enormous blow, and, and that is, has grown like wildfire. We see customers, like small startups using it all the way to the, the largest enterprises in the world, rolling it out to their entire customer base to get the benefit of kind of being able to access all of your enterprise data and easily apply agents and capabilities to, to help you accelerate your jobs. And so, as I said, we use it across everything from software development to security to, to, to driving HR policies.
+</details>
+
+**[Host]**: 我的意思是，你们以衡量运营中的每一件事而闻名。你们在哪里看到了最大的收益？
+<details><summary>Original English</summary>
+**[Host]**: I mean, you guys are notorious for measuring every, everything about your operation. Where have you seen the biggest gains?
+</details>
+
+**[Matt Garman]**: 是的，显然，那就是真正的答案。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah, it's, I mean, obviously like, that's the real answer.
+</details>
+
+**[Host]**: 由此衍生出的一切。
+<details><summary>Original English</summary>
+**[Host]**: The derivatives of that.
+</details>
+
+**[Matt Garman]**: 不过是的，我是说，软件开发的速度——而且实际上是整个产品开发的速度，不仅仅是编码。
+<details><summary>Original English</summary>
+**[Matt Garman]**: But yeah, I mean, the software, I mean, the speed of software development has been, and, and really product development as a whole, not just coding.
+</details>
+
+**[Host]**: 所以你们已经看到了实际成果。
+<details><summary>Original English</summary>
+**[Host]**: So you've seen actuals.
+</details>
+
+**[Matt Garman]**: 绝对的。我们部署新产品的速度与过去相比有着巨大的不同。我想你能看到这一点，AWS 一直以快速推出功能而闻名，而在过去一年左右的时间里，我们看到了涡轮增压般的提速。因为我们有了我们称之为“前沿团队”（frontier teams）的团队，他们思考的是智能体驱动的开发（agentic development），而不是传统的开发方式。这并不是代码补全，而是真正的“智能体优先”（agent first）。智能体编写所有的代码，你只是在管理一个智能体团队并推动这项工作。看到为客户带来创新的速度如此之快，真的很有趣。而且它必须这么快，因为这就是……
+<details><summary>Original English</summary>
+**[Matt Garman]**: Absolutely. The pace, the pace at which we're deploying new products is, is, is massively different than it has been in the past. I think you can see this where, you know, AWS has always been known for rolling out features really quickly. And, and it's, you know, we've, we've seen that turbo boost on that in the last year or so. As, as we've got, we call them frontier teams, as they think about agentic development as opposed to kind of traditional development. And it's, you know, it's not code completion, it really is agent first. The agents write all of the code, you're just managing a, a team of agents and, and driving that. And it's, it's been fun to see the, the pace at which innovations for customers has, has been massive. And, and it has to be, because that's, that's the
+</details>
+
+**[Host]**: 这就是个问题。
+<details><summary>Original English</summary>
+**[Host]**: That's a problem.
+</details>
+
+**[Matt Garman]**: 我们的客户对新能力有着几乎永不满足的胃口，而这就是我们必须去做的。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Our customers out there have a, a, a, almost insatiable appetite for new capabilities. And, and that's what we got to do.
+</details>
+
+### 组织架构的演变
+
+**[Host]**: 是的。那么在组织架构方面，你对于组织应该如何变革有什么见解吗？
+<details><summary>Original English</summary>
+**[Host]**: Yeah. So organizationally, are you like, do you have any insights on how organizations should change and how?
+</details>
+
+**[Matt Garman]**: 我没有，我想说的是……
+<details><summary>Original English</summary>
+**[Matt Garman]**: I don't, I'll say that
+</details>
+
+**[Host]**: 智能体管理人，人管理智能体。
+<details><summary>Original English</summary>
+**[Host]**: Agents manage people, people manage agents.
+</details>
+
+**[Matt Garman]**: 在很长一段时间内，仍然会有大量的人参与其中。我确实认为组织架构会发生变化。我目前还不知道那个神奇的答案是什么，但我们正在积极思考这个问题。
+<details><summary>Original English</summary>
+**[Matt Garman]**: There's like, there's going to be, there's going to be lots of people for a long period of time. I do think organizations will change. I don't know the magic answer yet, but, but we're actively thinking about it.
+</details>
+
+**[Host]**: 在内部，你们只是在尝试各种实验吗？
+<details><summary>Original English</summary>
+**[Host]**: Inside, you're just trying various experiments?
+</details>
+
+**[Matt Garman]**: 是的，我们在尝试各种实验，我们在考虑采用“小组”（pods）的模式。举个例子，在产品组织中，过去你会有一个团队长期负责某一种特定的能力，可能会有 10 个人在做那件事。而今天，你的创新速度如此之快，首先，不需要 10 个人，只需要 3 到 4 个人就够了。而且他们构建东西的速度太快了，你实际上会想把他们调动到不同的项目和问题上去。因此，在像 AWS 这样庞大的组织中，如何既能运营和维护你已经构建好的东西，又能保持敏捷和灵活以便随时调动人员，这是我们正在积极实验和探索的事情。但这很有趣，也很赋能我们的员工。他们实际上很喜欢这样，因为他们可以构建得更快、做得更多。不过，这方面确实还有很多工作要做。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah, we're trying experiments, we're thinking about pods. As you think about, you know, here's one example, is in a product organization, you used to have a team that would own a particular kind of capability for a long time. And you might have 10 people working on that thing. Well, today you can innovate so rapidly that one, it doesn't have to be 10 people, it can be three to four people. And they build something so fast, you actually want to move them to different projects and, and problems. And so thinking about how do you both operate and, and maintain the things that you've built while being agile and flexible to move around on an organization that's as big as AWS is, is active things that we're experimenting with and playing with. But it's, it's fun and it's enabling for our employees. They actually love it because they can build faster and do more. But, but there's your work there.
+</details>
+
+**[Host]**: 是的，这是一个令人着迷的时代。非常感谢你抽出时间。关于这个话题我们本可以一起聊上好几个小时，感谢你的所有真知灼见。
+<details><summary>Original English</summary>
+**[Host]**: Yeah, it's a fascinating time. And so thank you very much for your time. We could be talking about this for hours together, but thanks for all your insights.
+</details>
+
+**[Matt Garman]**: 是的，谢谢你们邀请我，也非常感谢。我们很高兴能拥有你们所有的公司作为客户，我们很喜欢向他们学习，感谢你们邀请我来到这里。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Yeah, thank you for having me and, and thank you. We, we, we love having all your, your companies as customers and we love learning from them and appreciate having me here.
+</details>
+
+**[Host]**: 是的，我们会继续把他们推荐给你们。
+<details><summary>Original English</summary>
+**[Host]**: Yeah, we'll keep sending them your way.
+</details>
+
+**[Matt Garman]**: 太棒了，谢谢。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Excellent. Thank you.
+</details>
+
+**[Host]**: 谢谢。
+<details><summary>Original English</summary>
+**[Host]**: Thanks.
+</details>
+
+**[Matt Garman]**: 感谢收听本期 A16Z 播客（A16Z Podcast）。如果你喜欢本期节目，请务必点赞、评论、订阅，给我们留下评分或评价，并分享给你的亲朋好友。如需收听更多节目，请前往 YouTube、Apple Podcasts 和 Spotify。在 X 上关注我们 @A16Z，并在 A16Z.substack.com 订阅我们的 Substack。再次感谢收听，我们下期节目再见。谨此提醒，此处内容仅供参考，不应被视为法律、商业、税务或投资建议，也不应用于评估任何投资或证券，且不针对任何 A16Z 基金的投资者或潜在投资者。请注意，A16Z 及其关联方也可能持有本播客中讨论的公司的投资。欲了解更多详情，包括我们投资项目的链接，请访问 A16Z.com/disclosures。
+<details><summary>Original English</summary>
+**[Matt Garman]**: Thanks for listening to this episode of the A16Z Podcast. If you liked this episode, be sure to like, comment, subscribe, leave us a rating or review and share it with your friends and family. For more episodes, go to YouTube, Apple Podcasts and Spotify. Follow us on X at A16Z and subscribe to our Substack at A16Z.substack.com. Thanks again for listening and I'll see you in the next episode. As a reminder, the content here is for informational purposes only, should not be taken as legal, business, tax or investment advice or be used to evaluate any investment or security and is not directed at any investors or potential investors in any A16Z fund. Please note that A16Z and its affiliates may also maintain investments in the companies discussed in this podcast. For more details, including a link to our investments, please see A16Z.com/disclosures.
 </details>
