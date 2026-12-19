@@ -6,100 +6,733 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=SDbRJXQrYGY
 speaker: a16z
 tags:
-  - video-generation
+  - generative-video
   - post-training
-  - inference-optimization
+  - hollywood-workflow
   - token-market-fit
-  - camera-control
-title: 实时 AI 视频如何重构专业创作流：从 Hailuo H3 Max 到好莱坞级可控性系统
-summary: 本期访谈深度探讨了开源前沿视频模型 Hailuo (Minimax) H3 Max 的后训练与推理优化实践。围绕 Token-Market Fit 与生成式媒体，嘉宾解析了如何通过软硬件协同系统优化将 5 秒视频生成压缩至 1.5 秒，并阐述了精确运镜、灯光及角色控制等后训练基础设施如何解决好莱坞专业影视制作与消费级提示词之间的断层。
+  - real-time-generation
+title: FAAL 发布 H3 Max：通过后训练与系统优化实现实时生成视频及好莱坞工作流整合
+summary: FAAL 联合创始人 Gorka Mirzeh 与工程负责人 Bhutwan Tashkaya 在播客中介绍 H3 Max 模型。该模型基于 Minimax H3 开源权重，通过后训练和系统优化实现显著提速，支持连续视频生成与记忆。文章探讨了其在好莱坞专业工作流中的应用潜力及数据合规进展。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Gorka Mirzeh
+  - Bhutwan Tashkaya
+  - Jennifer Lee
 companies_orgs:
-  - Fal.ai
-  - MiniMax
+  - FAAL
+  - Minimax
+  - A16Z
+  - Amazon MGM Studios
 products_models:
   - H3 Max
-  - HDMax Turbo
+  - H3 Max Turbo
+  - H3 Max Director
+  - Minimax H3
+  - NARA
 media_books: []
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Jennifer Lee
+    role: host
+    evidence: Welcome, Gorkam Bhutwan, to our podcast again.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: narrator
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-### 实时视频生成与代币市场契合度
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Guest
+> - Part 1 Speaker 2 → Jennifer Lee (Host): "Welcome, Gorkam Bhutwan, to our podcast again."
+> - Part 1 Speaker 3 → Guest
+> - Part 1 Speaker 4 → Narrator
+> - Part 2 Speaker 1 → Guest
+> - Part 2 Speaker 2 → Guest
+> - Part 2 Speaker 3 → Host
 
-在当前的生成式媒体领域，除了编程智能体之外，最具商业爆发潜力的赛道便是高吞吐的视频生成与媒体消费。我们提出了**代币市场契合度**（Token-Market Fit: 衡量用户或企业能否持续且高性价比地每月消耗海量 Token 的指标）。业界普遍在等待人工智能迎来真正的“大规模消费级时刻”，而前沿视频模型（如 **Hailuo H3 Max**）的爆发正是这一拐点的关键推动力。
-
-通过系统级的联合优化与后训练管线，团队推出了 **HDMax Turbo** 等极致性能版本，实现了在 1.5 秒内生成约 5 秒高质量视频的突破。这不仅大幅压降了计算成本，而且彻底改变了传统视频生成需要数分钟排队等待的被动模式，为好莱坞与专业创作者开启了即时交互式的全新工作流。
-
-<details>
-<summary>Original English Source</summary>
-
-生成式媒体与编码代理市场相结合，我们称之为代币市场契合度。大家都在等待人工智能领域迎来大规模消费时刻。我相信 H3 Max 可以做到这一点。
-你是否对训练此模型后所获得的速度提升和性能提升感到惊讶？我们有一个名为 HDMax Turbo 的公开版本，它可以在 1.5 秒内生成大约 5 秒的视频。从成本角度来看，价格也翻了一番，而且突然之间，它为好莱坞和专业人士开启了一个全新的工作流程。我们一直非常注重速度、性能和质量，现在我们已经有了一个非常好的基础型号。接下来的一两个月，我们将全力以赴。
-
+**[Speaker 1]**: 生成式媒体与编程智能体市场一样，是我们所说的“token 市场契合”。每个人都在等待 AI 领域迎来一个大规模的消费级时刻。我相信 H3 Max 让这成为可能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Generative media is along with the coding agent market, what we call is token market fit. Everyone is waiting for a large consumer moment in AI. I believe H3 Max makes it possible.
 </details>
 
-### 开源前沿模型拐点与跨越帕累托前沿
-
-长期以来，Fal 作为一个通用的媒体推理服务平台，主要专注于模型的高性能部署。然而，**MiniMax** 发布的 **H3 Max** 彻底改变了开源视频模型的格局——它是业内首个在架构先进性与生成质量上真正达到最新一代前沿水准的开源视频大模型。基准测试呈现出极具冲击力的对比：在对数坐标轴下，H3 Max 在速度与质量的帕累托分布图上独自占据极端优势区间，迫使图表必须使用对数坐标才能完整呈现其突破。
-
-过去由于缺乏真正开源的顶级底座，开发者和基础设施团队无法直接对闭源权重进行深度的系统级改造。H3 的开放使得系统工程师能够将**软硬件协同设计**与**模型后训练**紧密融合。通过重构计算图、调度流水线与算子内核，团队释放了基础模型的最大潜能，证明了基础设施平台通过端到端系统工程介入模型训练后阶段的巨大价值。
-
-<details>
-<summary>Original English Source</summary>
-
-再次欢迎 Gork Banan 做客我们的播客节目。呃，我们去年做了最后一次。这早就应该发生了，我们有一个非常令人兴奋的模型要讨论，那就是 H3 Max。嗯，它刚上映那天我就说它绝对是独一无二的。看到这些基准测试图真是太搞笑了，你知道，这个模型的点在最左边或最右边，而其他所有东西都在另一半，而且这张图实际上是对数坐标，所以实际上更远，但为了把它放进去，我们不得不使用对数坐标，这太滑稽了。
-互联网肯定注意到了，肯定有很多关于它的病毒式推文，人们真的玩转了这个模型。或许您可以给我们讲讲是什么启发您进行 Minimax 的公开级模型训练，以及您是如何将模型的质量和速度提升到现在的水平的？
-首先，Minimax H3 型号是目前市面上第一款真正意义上的开源、功能非常强大的最新一代视频模型。所以，即使我们与其他一些模型实验室合作，为他们运行推理，我们也从未拥有过这种能力，也从未有权在此基础上添加这种能力。所以，当 Minimax 推出他们功能强大的开源模型时，它确实是上一代产品，可以像其他任何视频模型一样，借鉴非常熟悉的架构。我们认为这是一个全力以赴、看看我们能做到什么程度的好机会。我们做了很多不同的事情，接下来我们会谈到这些事情，这些事情结合起来就产生了你在图表中看到的结果。但是，所有事情能够汇聚到这一特定时刻的最大原因是，H3 是第一个真正意义上的下一代开源视频模型。
-
+**[Speaker 2]**: 你们对这个模型通过后训练能实现的提速和收益感到惊讶吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Were you surprised by the speed up and the gain you could get from post-training this model?
 </details>
 
-### 软硬件协同优化与端到端系统架构
-
-将视频推理延迟压缩至亚秒级的底层核心在于**软硬件协同优化**（Hardware-Software Co-design: 跨越硬件底层算子与深度学习计算图的联合调优）。传统的模型服务往往将模型权重与执行引擎割裂开来，导致大量跨层开销与显存带宽瓶颈。
-
-在此次工程实践中，团队不仅对扩散变换器（Diffusion Transformer）进行了网络剪枝、蒸馏与精度调优，还从底层重构了注意力机制的内存访问模式，将分布式计算节点之间的通信与算子执行重叠。通过系统级优化与模型权重后训练的深度结合，计算系统能够以极低的时延吞吐海量 Token，从而在维持高画质与物理真实感的同时，跨越实时渲染的临界阈值。
-
-<details>
-<summary>Original English Source</summary>
-
-鉴于你知道 Fal 一直被认为是一个通用的媒体推理服务平台，那么进入训练后开放权重模型的想法是什么呢？你知道，你在博客中谈到了很多关于将系统工作与模型本身结合起来的想法，也许可以更多地谈谈背后的工作。
-比如生成式媒体，我想说，除了编码代理市场之外，我们称之为代币市场契合度，我们是这样定义的：一个人能否有效地花费大量代币，比如每月 1 万个代币？而生成式媒体具备这种特性，因为每个视频的生成都涉及数十亿乃至上百亿次浮点运算。我们把系统优化工作和后训练直接结合，不仅针对特定硬件架构重写了算子，还在训练阶段引入了系统友好的结构约束，使模型从诞生之初就具备极致的推理效率。
-
+**[Speaker 1]**: 我们有一个名为 H3 Max Turbo 的公开版本，大概 1.5 秒就能生成一段 5 秒左右的视频。从成本角度看，它也低了大约 2 倍。人们开始使用 LLM 模型、GPT、Astra 在 Blender 中创建这些漂亮的场景。突然之间，它为好莱坞和专业人士解锁了一整套全新的工作流。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We have a version called H3 Max Turbo that's public that can generate like a five-second video in like 1.5 seconds. From a cost standpoint, it's also like 2X less. People starting creating these beautiful scenes using an LLM model, GPT, Astra in Blender. And all of a sudden, it unlocked the whole new workflow for Hollywood and professional people.
 </details>
 
-### 专业级精准可控性：从提示词到结构化元数据控制
-
-消费级用户与好莱坞专业影视制作之间存在巨大的交互认知断层：消费者习惯使用模糊的文本提示词（Text Prompt），而专业导演和视效团队需要像素级的精准确定性。为了让 AI 生成真正融入影视工业生产流水线，团队构建了一套统一的**后训练基础设施**（Post-training Infrastructure），为基础模型挂载模块化的精准控制能力：
-
-* **结构化运镜控制**（Camera Control）：废弃不确定的自然语言运镜描述，改为通过结构化 JSON 注入精确的空间轨迹元数据（例如指定时间戳 $T_0$ 到 $T_1$ 的精确三维旋转角与位移向量）。模型在后训练中被训练为严格遵循该空间数据作为唯一真理来源，实现单输入的三维场景重建与机位穿梭。
-* **角色与多模态一致性**（Character & Multimodal Consistency）：通过参考帧、音频特征注入与身份锚定机制，确保特定角色在不同镜头、动作及光影切换中保持 99.9% 的高度视觉与声音一致性。
-* **环境与灯光控制**（Lighting & Environment Control）：允许创作者独立调整光源方向、光比与色彩氛围，而无需重新生成整体场景构图。
-
-<details>
-<summary>Original English Source</summary>
-
-上周我们推出的一项重要功能是相机控制，它本质上可以让你精确地控制相机在视频中的移动方向。嗯，这是通过在提示中描述或生成的方式，你基本上只是在下面提供一个 JSON，例如，我想要 T0 时刻 0000 的摄像头。我希望相机在 T1 处呈 90 度角。就像你基本上提供了一个结构化的描述，说明你的摄像机在任何时间点应该在哪里，然后模型就像被完美地训练成将其视为唯一的真理来源，它不会对摄像机应该去哪里产生任何臆想。你可以基本上从单个输入重建 3D 场景，因为模型本身是一个非常优秀的视频模型，但同时你知道它完美地遵循摄像机本身，这是因为基础模型本身已经理解了摄像机的角度，它不会忽略它。
-这就好比你需要对模型进行大幅调整，而这正是大规模训练后基础设施得以实现的原因。我们现在拥有了为 H3 Max 添加任何功能的基础设施，这同样适用于任何新模型。如果有一个新的视频模型，我们基本上会花费大部分时间来构建基础设施，而不是仅仅进行一次性的训练运行。这样我们就可以围绕它构建服务，不仅适用于开源模型，也适用于前沿的闭源模型。
-一开始我们从文字转视频开始，你输入一个提示，然后得到一个视频，这很好，但是你永远无法描述出你心目中的完美角色。我们当时有图像转视频的功能，你知道，我们使用图像编辑模型，然后生成了第一个场景，然后模型显然更合适，但你仍然不能说，哦，我想让这个新角色出现在第二、三秒。然后我们添加了视频参考，你可以指定我想要这些角色配上这些声音。现在，我们还添加了场景控制和灯光控制，你可以指定光线从哪里照射过来。这些因素都在相互叠加，而我们现在拥有统一的基础设施，可以将其应用于任何模型。
-
+**[Speaker 3]**: 我们一直非常、非常专注于速度、性能和质量，现在我们有了一个非常好的基础模型。接下来一两个月将完全专注于……
+<details><summary>Original English</summary>
+**[Speaker 3]**: We have been very, very focused towards speed, performance, quality, and now we have a really good base model. The next month or two is gonna be fully focused on.
 </details>
 
-### 好莱坞工业落地与生成式媒体新生态
+**[Speaker 4]**: 当 AI 视频变得快到可以实时生成时，会发生什么？A16Z 普通合伙人 Jennifer Lee 与 FAAL 联合创始人 Gorka Mirzeh 和工程负责人 Bhutwan Tashkaya 坐下来，讨论 H3 Max 以及快速变化的生成式视频技术栈。他们剖析了后训练和系统优化如何让视频生成显著提速，开启了全新的体验——视频可以连续运行、记住之前的场景，并在播放时响应指令。但速度只是故事的一部分。
 
-过去一年中，影视工业对 AI 的采纳度迎来了爆发式跃迁。诸如亚马逊与米高梅影业（Amazon & MGM Studios）等传统制片厂已开始将 AI 基础设施集成至其实际工作流中。专业制作团队并不寻求一键生成整部电影的黑盒工具，而是亟需能够解决特定痛点的**点状专业解决方案**（Point Solutions），例如无损镜头延展、重打光、运镜重定向及私有 IP 资产安全隔离。
+他们还讨论了在摄像机角度、光影、角色和动作方面追求更强控制力的趋势，以及为什么这些工具能让生成式视频在专业创意工作流中变得更加有用。
+<details><summary>Original English</summary>
+**[Speaker 4]**: What happens when AI video becomes fast enough to generate in real time? A16Z general partner Jennifer Lee sits down with FAAL co-founder Gorka Mirzeh and head of engineering Bhutwan Tashkaya to discuss H3 Max and the rapidly changing generative video stack. They unpack how post-training and systems optimization made video generation significantly faster, opening up new experiences where video can run continuously, remember previous scenes, and respond to direction as it plays. But speed is only part of the story.
 
-随着在本土部署合规性、数据驻留与版权保护机制的完善，大型制片厂接入生成式模型的制度壁垒已被扫清。在新一代实时可控视频基础设施的赋能下，好莱坞主流工作室与新兴 AI 原生影视机构正在重塑创意内容生产格局，推动生成式媒体从概念演示全面迈向高确定性的工业级生产应用。
+They also discuss the push toward greater control over camera angles, lighting, characters, and motion, and why those tools could make generative video more useful for professional creative workflows.
+</details>
 
-<details>
-<summary>Original English Source</summary>
+### 对 Minimax H3 进行后训练的缘起
 
-好莱坞是我们增长最快的领域。一年前好莱坞对人工智能的使用还不存在，而在过去一年里，它的使用量迅速增长，现在它已经成为增长最快的领域，比如亚马逊和米高梅影业在他们的会议上发布了他们的工具，它主要由后台的基础设施支持。我们看到了来自好莱坞的巨大需求，而这正是他们需要的——这些小的、点式的解决方案，而不是从头开始生成所有内容。他们希望能够稍微延长视频时长，更改相机控制设置，更换照明设备。
-好莱坞的需求、创作者的实际需求以及研究实验室正在研究的内容之间存在一些脱节。我们相信我们可以参与这些小型的后续培训项目，以弥补人员缺口，因为我们与所有好莱坞制片厂都有合作，我们了解他们的需求。
-一半的问题出在这些模型的性能上，我们正在解决这个问题。问题的另一半是法律和数据驻留等方面的问题。我们在那方面也取得了很大进展。我们现在有了一个系统，人们可以使用自己的知识产权进行申请，我们会在模型中解锁他们的知识产权。好莱坞所有制片厂面前没有任何障碍，我们相信他们在未来几个月内人工智能的使用量将增长 10 倍到 100 倍。下周我们将举办生成式媒体大会，大型工作室与新兴 AI 工作室都深度参与其中，探讨将 AI 彻底整合进现有工业流程的宏伟蓝图。
+**[Speaker 2]**: 欢迎 Gorkam 和 Bhutwan 再次来到我们的播客。我们上一期是去年录的。这期早该录了，而且我们有一个非常令人兴奋的模型可以聊，那就是 FAAL 的 H3 Max。它发布的那天，我就在说：“它真的是独一档。”看到那些基准测试图真有意思，这个模型的点在最左边或者最右边，而其他所有东西都在另一半。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Welcome, Gorkam Bhutwan, to our podcast again. We did the last one last year. This is long overdue, and we have such an exciting model to talk about, which is FAAL's H3 Max. The day when it came out, I was calling it, "It's really in the league of its own." Like, it's so funny to see the benchmarks where you have the dot of this model on the far left or far right, and then everything else is on the other half.
+</details>
 
+**[Speaker 1]**: 而且那张图实际上是对数坐标。它其实还要更远，但我们为了把它放进去，不得不用了对数坐标。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And that graph is actually log scale. It's actually further, but we had to fit it in. We had to do log scale.
+</details>
+
+**[Speaker 2]**: 太有意思了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That is hilarious.
+</details>
+
+**[Speaker 1]**: 时间部分是，质量不是，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The time portion, the quality is not, yeah.
+</details>
+
+**[Speaker 2]**: 肯定。互联网肯定注意到了。有那么多爆火的推文在讨论它，大家真的玩得很开心。也许可以给我们讲讲背后的故事，是什么启发了你们去对 Minimax 的这个开放权重模型进行后训练？你们又是如何把质量和速度做到现在这个水平的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: For sure. The internet noticed, for sure. There are so many viral tweets about it, like people really played around with this model. Maybe just give us a backstory of what inspired you to post-train this open-weight model from Minimax? And how did you get the quality and speed to where it is?
+</details>
+
+**[Speaker 1]**: 首先，Minimax H3 模型是市面上第一个真正开源、能力非常强、属于最新一代的视频模型。所以尽管我们和其他一些模型实验室合作帮他们跑推理，但我们从来没有这种能力，或者说没有权利在它上面添加这种能力。所以 Minimax 推出了他们非常强大的开源模型，它确实是最新一代的，可以接收参考图/参考视频，而且架构与任何其他视频模型都非常熟悉。我们觉得这是一个全力以赴、看看我们能做到什么程度的好机会。
+
+再者，我们做了很多不同的事情，待会我们会聊到，这些结合起来才产生了你们在图表中看到的结果。但所有事情能够在这个特定时刻汇聚到一起的最大原因，是因为 H3 是第一个真正下一代的开源视频模型。
+<details><summary>Original English</summary>
+**[Speaker 1]**: First of all, the Minimax H3 model is the first truly open-source, very capable, like latest generation video model out there. So even though we work with some of the other model labs to run inference for them, we never had this capability, like had the right to add this capability on top of it. So Minimax came up with their very capable open-source model that is truly last generation, can take references, like very familiar architecture to any other video model. We thought this is a great opportunity to go all in and see what we can do.
+
+And again, we did like many different things that we are gonna talk about that combined gave the results that you show on the graphs. But the biggest reason why everything came together for this particular moment was because H3 was the first truly next-generation video model that's open-source.
+</details>
+
+**[Speaker 2]**: 考虑到 FAAL 一直以生成式媒体推理服务平台著称，去对开放权重模型进行后训练的想法是什么？你们在博客里挺多谈到了把系统工作和模型本身结合起来。也许可以多聊聊背后的工作。
+<details><summary>Original English</summary>
+**[Speaker 2]**: What is the idea, given like FAAL has been known to be like a generative media inference-serving platform? Like, what is the idea to get into post-training open-weight model? Like, you talked quite a bit about it in the blog of like combining the system work with the model itself. Maybe talk more about the work behind that.
+</details>
+
+**[Speaker 1]**: 生成式媒体，我会说，与编程智能体市场一样，是我们所说的“token 市场契合”。我们的定义是：单个人能否高效地消耗大量 token？量级大概是每个月 1 万美元左右。所以市场上有极其庞大的需求去生成视频、同时生成很多东西。把这当成日常工作的人，会整天坐在电脑前做这件事，花掉几千美元、消耗大量 token。
+
+而且从大约四月份以来，整个行业和 FAAL 自己一直都受限于算力。我们能加多少算力，就能长多少。虽然我们在各处做了一些事，但整个行业一直受限于算力。我们一直在寻找能够提升效率的地方，好稍微缓解一下这种压力，让大家能用得更多。这就是从四月份以来我们做的所有事情背后的想法。而这次正好赶上了好时机，因为这让一切的效率提高了也许一个数量级。
+
+所以它能为其他模型腾出更多算力，或者用 H3 Max 可以生成更多 token。我想 Bhutwan 也会同意这一点。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like, generative media is, I would say, along with the coding agent market, what we call is token market fit. And the way we define it is as can a single person productively spend a lot of tokens? And the amount is like 10K a month, something like that. So there is incredible amount of demand in the market to generate video, to generate many things at the same time. And a person who is doing this for their daily job, they spend in front of a computer and do this all day long, and they spend thousands of dollars, lots of tokens.
+
+And since around April, the whole industry and FAAL itself, we've been compute constrained. We are growing as much as we are adding compute. Like, there are things we do here and there, but the whole industry has been compute constrained. And we've always been looking for efficiencies where we can relieve that a little bit so people can use this more. So that has been the idea behind everything we've been doing since April. And this just came at the right time because this makes everything maybe an order of magnitude more efficient.
+
+So it gives more compute for other models or even like more tokens can be generated using H3 Max. I think Bhutwan would agree on that.
+</details>
+
+**[Speaker 3]**: 是的，仅仅靠系统级优化——也就是我们过去三四年一直在做的——你在产出相同质量的同时，也许能把模型提速 2 倍、3 倍，对吧？因为说到底，还是同一个模型、同一个架构，你有同样的限制，你只是在努力压榨芯片本身的性能。那里有一条屋顶线。而我们一直在越来越接近那条屋顶线，尤其是最近，
+
+因为我们整个团队一直专注于如何从单张芯片里尽可能多地榨出视频像素。而这套新的与后训练相关的优化，加上系统/模型协同设计，让我们能够把那条屋顶线突破一个数量级。而且我们确实感受到了压力。在视频模型之前，我们一直在开源图像模型上做这件事。我们用 Ideogram 做过一个版本，用 Flux 做过一个版本。所以我们一直在实验：如何搭建后训练基础设施来接手一个现有模型，
+
+围绕它构建内核和系统设计，为某个专门的版本跑出非常非常快的速度，快到能击败仅靠直接运行原模型所能得到的任何结果。再加上我们手里拿到了一个前沿视频模型，以及所有这些专业经验，我们得以在速度上提升大约一个数量级。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, like just from a system-wide optimizations, which is what we have been doing for the past three, four years, you can maybe make the model 2X, 3X faster while producing the same quality, right? Because it's at the end of the day, same model, same architecture, you have the same constraints, you're just trying to optimize what you can get out of the chip itself. And there is a roof line there. And we have been approaching that roof line more and more, especially like lately,
+
+because our entire team has been focusing on how do we get out more video pixels from a single chip as much as possible. And this new set of like post-training related optimizations with system slash model co-design enables us to go beyond that roof line by an order of magnitude. And like, we just felt the pressure. We have been working on it on top of open-source image models before the video models. We did one version with Ideogram. We did one version with Flux. So we have been like experimenting with how can we build post-training infrastructure to take an existing model,
+
+build kernels and systems design around that to run it very, very fast for a specialized version that can beat anything else that we would get just by running the model itself. And you know, combination of that plus just like getting a frontier video model on our hands and all this expertise, we were able to go by like an order of magnitude in terms of speed.
+</details>
+
+### 速度提升与成本优化的技术细节
+
+**[Speaker 2]**: 太不可思议了。我们深入聊聊这个。我可能把一些数字说错，但……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Incredible. Let's dig into that. I may get some of the numbers wrong, but...
+</details>
+
+**[Speaker 1]**: 有的是效率数字，有的是成本数字，有的是提速数字。
+<details><summary>Original English</summary>
+**[Speaker 1]**: There's like efficiency numbers, there's cost numbers, there's speed up numbers.
+</details>
+
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Right.
+</details>
+
+**[Speaker 1]**: 不是所有东西都意味着效率，但加起来都非常高效，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Not everything means efficiency, but it all adds up to be very efficient, yeah.
+</details>
+
+**[Speaker 2]**: 是的，我觉得让我震惊的是成本低了一个数量级，而且快了很多。我记得好像是 35 倍的提速。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I guess what is stunning to me is there is like magnitude lower cost and also much faster. I think it was like 35X speed up.
+</details>
+
+**[Speaker 3]**: 对，相比原来的 Minimax H3 端点。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, compared to the original Minimax H3 endpoint.
+</details>
+
+**[Speaker 2]**: 而在 Elo 分数上，你们并没有真的牺牲质量。所以能不能稍微透露一点背后的秘诀，这更多是你们做的那种系统工作吗？你们需要做模型架构改动吗？真正把成本和延迟拉下来的是系统工作吗？还有下一代芯片，比如 GB200，在整个故事里是什么位置？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, at the Elo score, you didn't really sacrifice quality. So yeah, just maybe reveal a little more of the secret sauce behind of, is this more of the type of system work you have done? Like, did you have to do like model architecture change? Is it system work that really brought down the cost and latency? And how about like the next generation of chips, like GB200 fits into the whole story?
+</details>
+
+**[Speaker 3]**: 这只是我们一直瞄准的多个不同优化变量的叠加效应。第一个显然是：你从基础模型走向一个经过后训练变得更高效的模型。对于扩散模型来说，这本质上就是你怎么从跑 50 步变成跑 20 步左右，对吧？你只是在努力优化那条流水线。但你一从 50 步降到 20 步，质量就会下降。
+
+所以你需要在优化场景里把目标定为：好，我想先提升质量，然后再应用优化。所以我们有些检查点的质量明显更高，但显然更慢。因此我们最初做的是：好，先跑我们的后训练和 RL（原文为 L）流水线来提升模型质量，然后在它上面应用优化技术栈，这样最终结果既能让你达到与原模型相同甚至更高的质量，同时速度还能快一个数量级。
+
+所以大部分收益来自对这个模型进行后训练，让它能兼容在更少的步数下运行。但在此之上，你还要加上所有的内核和系统工程工作，把硬件利用率从许多推理负载中常见的 30%、40% 提升到 70%、80%。而且是在理论 MFU 上达到 70%、80%，这几乎是不可能达到的。所以你本质上已经触及了所能压榨的屋顶线。而且这些模型不只是简单的“哦，你给个提示词，它还你一个视频”。
+
+它们底层其实是流水线。你需要接收一个提示词，需要跑一个 LLM——一个非常大的 LLM——把提示词扩展成模型最初训练时的格式，在潜空间里生成视频，然后再把那些潜变量解码回像素。根据工作负载不同，可能还会涉及一个超分放大组件。所以里面有多个组件，而每个组件默认都是未优化的。那里仍然有很多可以挖潜的地方，我们就是抱着这样的视角去做的：
+
+我们要把每一个组件的性能都榨到极致。这让我们去以极高的速度跑 LLM，对吧？有那个组件，但它是用于不同的工作负载。它不像智能体解码 LLM 的负载那样有非常高的缓存命中率、有较长的会话。它是单次调用，给一个提示词，还你一个提示词，没有缓存。你在低批量大小下运行。所以在提示词扩展侧有一整套完全不同的优化，在扩散模型侧有一整套完全不同的优化，
+
+在把潜变量转成像素的 VAE 侧也有一整套完全不同的优化。你把所有这些结合起来，就产生了一个叠加效应。从硬件角度看，从 Hopper 升级到 Black Valve 之类的硬件，本身就能看到大约 2 到 3 倍的提升。但从成本角度看，其实差不多，因为成本也在那个量级。所以我会说它只缩短了你的挂钟时间，而不只是效率本身。但如果你想明显超越实时，它显然很有帮助。
+
+如果你想在不到三秒、两秒的时间内生成五秒的视频，那么你今天就需用到其中一些最新一代硬件来解锁这种可能性。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's just a compounding effect of like multiple different optimization variables that we have been targeting. The first one is obviously, okay, you go from like the base model to a model that's like post-trained to be like more efficient. For diffusion models, this is just essentially how do you go from running 50 steps to running something like 20 steps, right? Like, you're just like trying to optimize that pipeline. But as soon as you go from 50 steps to 20 steps, you lose quality.
+
+So you need to target in the optimization scene, okay, I wanna improve the quality and then I wanna apply the optimization. So we have like checkpoints of this that are significantly higher quality, but obviously slower. So what we initially did was, okay, let's run our post-training and our L pipelines so that we can improve the model's quality and then apply the optimization stack on top of it so that the end result gets you to the same quality or like even like higher quality than the original model, but at the same time, you're like an order of magnitude faster.
+
+So most of the gains come from post-training this model to be like compatible, that you can run this on like less amount of steps. But on top of that, you add like all the kernels and systems engineering work that you do that brings your like hardware utilization from 30, 40%, which is like standard in like many inference workloads, to like 70, 80%. And 70, 80% on theoretical MFU, which is like impossible to reach. So you're essentially at the roof line of what you can get out. And then these models are not just like a single, oh, you just give a prompt and you get a video back.
+
+They're actually pipelines underneath. You need to take a prompt, you need to like run an LLM, like a very large LLM to go expand that prompt to a format that the model was initially trained in, that generate the video in the latent space, and then decode those latencies back into pixels. And then depending on the workload, there might be an upscaling component involved. So there's like multiple components, and every single component by default is unoptimized. There's still like lots to be gained there, and like we just looked at it from a perspective of
+
+we are gonna get the maximum out of every single component. This made us go run LLMs at super high speeds, right? There is that component, but for a different workload. This is not like something like an agent decoding LLM workload where you have very high cache rates, where you have higher sessions. It's a single shot, give a prompt, you get a prompt back, and there's no caching. You're operating at low batch sizes. So there's a completely different set of optimizations on the prompt expansion side, completely different set of optimizations on the diffusion model,
+
+completely different set of optimizations on the VAE that you take from latence to pixels. And you just combined all of these to have an effect that compounds. From a hardware standpoint, going from something like Hoppers to Black Valves, you see something like 2 to 3X improvement by itself. But from a cost standpoint, it's like pretty comparable because the cost is also like in that league. So I would say it only reduces your like wall clock time, but not just the efficiency itself. But it obviously helps if you wanna go significantly beyond real time.
+
+If you wanna generate five seconds of video in less than three, two seconds, then you need like some of these like latest generation hardware today to unlock that possibility.
+</details>
+
+**[Speaker 2]**: 也许这是个细节问题，这个模型是在单张 GPU 上提供服务的吗，还是……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Maybe this is a detail of a question, like is the model being served on single GPU or like...
+</details>
+
+**[Speaker 3]**: 是的。今天大多数视频模型都跑在单节点配置上，也就是八张 GPU。因为一旦你开始扩展到超过八张 GPU，由于通信开销，效率就会越来越低。现有的 Minimax H3 端点以及其他视频模型可能都是在单节点配置上提供服务的，这个也一样。它是在八张 GPU 上并行运行的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It is. Like, majority of the video models today run in a single node configuration, which is eight GPUs. Because once you start scaling beyond eight GPUs, the efficiency gets less and less because of the communication overhead. And existing both, like the existing Minimax H3 endpoints as well as like other video models are probably getting served that like, you know, single node configuration, same with this. It's like running on in parallel across eight GPUs.
+</details>
+
+**[Speaker 2]**: 你认为这里面还会有更多效率提升的空间吗？比如通过牺牲一些东西——例如缩小用户体验的范围，像不同类型的输入和输出——来优化中间的更多步骤，或者在考虑并行化时，还有更多的油水可以榨吗？也许这就是我的问题。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And do you think there will be more efficiency gains in there that you can either, you know, optimize more of the steps in between by sacrificing maybe some of the, like narrowed down the user experiences? Let's say like the different type of inputs and outputs, or like as you're thinking of parallelism, like is there more juice to squeeze? Maybe that's the question.
+</details>
+
+**[Speaker 3]**: 我们发布了 H3 Max 的 turbo 版本。最初的想法是管它叫 H3 Turbo。但当时我们觉得，我们不想叫它 turbo，因为质量比原版更好，对吧？这个名字需要体现这是一个多棒的成就。所以我们发布了 H3 Max，但大约一周后，我们团队说：“我们可以把它跑快 2 倍，同时保持在 97% 分位的质量。”我们跑了评估，结果几乎一样，对吧？质量上还是有那么一点点能注意到的损失，
+
+但我们有一个叫 H3 Max Turbo 的公开版本，大概 1.5 秒就能生成一段 5 秒的视频，这太疯狂了，而且从成本角度看，它也低了大约 2 倍。所以这取决于你对损失质量有多能接受，你可以往下压。而且今天这些模型已经如此便宜、如此之快，我觉得人们不需要更快或更便宜了。从成本角度看，与前沿模型本身相比，它已经便宜了一个数量级。
+
+从速度角度看，它快了一个数量级以上。而且它已经解锁了所有这些体验。我觉得我们需要看看人们还会需要什么。但我今天的赌注是，在这种速度下，我们只需要更多地提升质量，而不是速度，对吧？让我们把速度固定下来，开始推动这些模型的质量和可控性，这也是我们过去两三周一直在推动的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: We released a turbo version of H3 Max. So initial idea was calling this H3 Turbo. And like, we were like, we don't wanna call this turbo because the quality is like better than the original one, right? Like, that's, like, this needs to signify how good of an achievement it is. So we released H3 Max, but like a week later, we had like, you know, like our team was like, we can run this 2X faster at like 97th percentile of quality. Like, we run evals, they're like almost the same, right? There's still like, there's like a noticeable, like there's a small noticeable loss in quality,
+
+but we have a version called H3 Max Turbo that's public that can generate like a five-second video in like 1.5 seconds, which is like insane, and that's also like 2X, the 2X, like from a cost standpoint, it's also like 2X less. So there, like, depends on like how okay you are with like losing quality, you know, you can go down. And like today, these models are so cheap and so fast that I don't think people need any faster or like any cheaper. Like, it's already like at a point where the, from a cost standpoint, compared to the frontier itself, it's an order of magnitude cheaper.
+
+Compared from like a speed perspective, it's more than an order of magnitude faster. And like, you just like enable all the experiences. I think we would need to see, like, I think we would need to see what else lowers that people would need. But I, my bet today is we just need to improve quality more than like the speed at these speeds, right? Let's fix the speed and let's start push for quality and controllability of these models, which is like, you know, what we have been pushing in the past two, three weeks.
+</details>
+
+**[Speaker 1]**: 我觉得可控性是关键。我们一开始做的时候，先做了文生视频，然后是图生视频，后来有了参考图/视频，这增加了大量的可控性。如今参考功能基本上是大家使用这些模型的默认模式。现在我们也在添加不同的 LoRA、基础模型的微调版本。我们在做对口型版本，在做不同摄像机角度的 LoRA，还有不同风格的 LoRA。所以再一次，开源给模型周围带来了一整个生态，这真的很有帮助。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think controllability is key. Like, when we first did it, we did text to video and then image to video, and then references came later, which adds a ton of controllability. And it's basically the default mode how people use these models these days, references. And then we are now adding different loras, fine tunes of the base model as well. We are working on like a lip syncing version. We are working on a different camera angle lora, different style loras. So again, open source adds a whole ecosystem around the model, and it really, really helps.
+</details>
+
+### 内部自发爆发与实时直播体验
+
+**[Speaker 2]**: 你们对这个模型通过后训练能实现的提速和收益感到惊讶吗？我看这有点令人意外。好像有一天——我记得是个周六——你们发布了模型，周日大家就把它放上 Twitch，变成了实时模型。这就是当你把……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Were you surprised by the speed up and the gain you could get from post-training this model? Like, I saw it as a little bit of a surprise. I like, one day, I think it was a Saturday, I'll launch the model, and the Sunday, people put it on Twitch and become a real-time model. Like, that's the interesting part of like when you refuse.
+</details>
+
+**[Speaker 1]**: 我们做了评估，我们自己花了一大笔钱做评估。我不知道，甚至可能有好几万美元。结果简直令人难以置信。然后原计划是不做外部评估就直接发布模型。后来我们决定，先等等。在拿到一些外部验证之前，先别告诉大家这玩意儿快了这么多、好了这么多。所以我们等了三四天，让所有这些其他评估平台实际跑完评估。
+
+这样我们就在外部也复现了我们自己的结果，我们就是这么发布的。因为正如你所说，结果好得有点不太真实。而它确实如此。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We did evals, like we spent a ton of money doing evals on our own. I don't know, like tens of thousands of dollars even. And like, the results were unbelievable. And then, like, the plan was to just release the model without doing external evals. And then, okay, we decided, let's hold off. Let's not, let's not tell people that this is like so much faster and so much better before we have some external validation. So we waited like three, four days to all these other like eval platforms to actually run the evals.
+
+So we matched the results that we have externally as well, and that's how we launched it. Because as you said, the results were a little too good to be true. And it was.
+</details>
+
+**[Speaker 2]**: 由此衍生出的实时用例让你们感到意外吗？或者你觉得这个模型解锁了哪些以前的模型做不到的体验例子？
+<details><summary>Original English</summary>
+**[Speaker 2]**: I guess, were you taken by surprise that the real-time use case that came out of it? Or what are some examples that you think this model has like unlocked of the experiences the prior models couldn't?
+</details>
+
+**[Speaker 1]**: 在 FAAL，每隔几个月就会发生一次这种情况：整个公司抓住了某个东西，然后创造力就爆发了。每个人都在忙着做一个新小应用，或者一个不同的优化 LoRA，管它是什么。整个公司都聚集在这个模型周围，一些前端工程师开始做有趣的应用。我们可以聊聊我们的世界模型加速器团队，那是全新的团队。他们开始做实时体验。
+<details><summary>Original English</summary>
+**[Speaker 1]**: This happens at FAAL once in every couple of months where like the whole company gets hold of something and the creativity just explodes. And everyone is just working on a new little app or a different optimization lora, whatever it might. Like, the whole company gathered around this model and like some front-end engineers started working on like interesting applications. We can talk about our like world model accelerator team, which is brand new. They started working on the live experience.
+</details>
+
+**[Speaker 2]**: RTC。
+<details><summary>Original English</summary>
+**[Speaker 2]**: RTC.
+</details>
+
+**[Speaker 1]**: Web RTC 实时体验。公司内部当时有五六个不同的并行小项目。我觉得那天我们打破了公司的 Slack 消息发送记录。因为我们是分布式团队，世界各地都有人，虽然大部分在旧金山。但当你看到那种 24 小时连轴转的开发时，真的很不可思议——有人干 16、17 个小时，然后另一个人醒来接上。这种情况持续了三四天，然后我们就发布了所有这些项目。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The web RTC live experience. So like, there were five, six different parallel little projects within the company. And like, I think we broke a record on Slack that day, how many messages were sent in the company. Because like, and like, we have a distributed team. We have people all around the world, like mostly in San Francisco. But it's incredible when you see like the 24-hour development, like when people like work 16, 17 hours and then someone else wakes up and picks up that. Like, and that went on for like three, four days, and that's when we released all these projects.
+</details>
+
+**[Speaker 2]**: 带我了解一下那个过程。太有意思了。因为通常你想象中的模型或产品发布都是提前规划好的，比如把所有评估供应商都准备好、排好队，然后推出去。再让世界或外部用户接手去实验、去构建体验、放到网上。但看起来，你们内部那些很有创造力的人直接放下手头所有事情，发布了一个在 Twitter 上爆火的体验。你想给我们讲讲那个吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Take me into that. It's so interesting. Because like, you imagine like a model or product launch being like planned out, like having, again, like having all these like eval vendors being ready, lined up, and you know, ship something out. And then like you let the world or the external users take it and then experiment and like build experiences, put online. Yeah, it seems like, you know, people internally who are very creative just like took this, drop everything they were doing, like launched an experience that got really popular on Twitter. Do you wanna tell us about that one?
+</details>
+
+**[Speaker 1]**: 当然。我们的一位工程师 Rehan，完全是自己一个人，直接从他的笔记本电脑上开始直播连续生成的 H3 Max 视频。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, of course. One of our engineers, Rehan, just by himself completely started streaming a live stream of continuous generations of H3 Max from his laptop.
+</details>
+
+**[Speaker 2]**: 就是他的电脑。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Like, his computer.
+</details>
+
+**[Speaker 1]**: 对，就是他的电脑。他在用一些提示词技巧，试图保持一个连贯的故事。然后他开始在 Twitch 上直播。与此同时，现在非常有名的 Twitter 网红 LevelZio 也有类似的想法。他联系我们说他已经准备好了一个网站，他想自己推流，做一个无限直播的网站。内部我们还有另一个团队在做一个连续版本的 H3 Max。所以 Rehan 的版本和 LevelZio 的版本都是独立的片段。
+
+虽然还是很快，但一个片段开始、结束，然后你取这个片段的最后一帧，试着把它放进下一个片段，努力制造一种连续感。
+<details><summary>Original English</summary>
+**[Speaker 1]**: His computer, exactly. He was doing some like prompt tricks, trying to keep like a coherent story. And then like he started live streaming that on Twitch. In parallel, LevelZio, famous Twitter influencer at this point, had a similar idea. And he reached out to us that he has a website ready already. He wants to like post the streaming himself and have a website that does infinite streaming. Internally also, we had another team who was working on a continuous version of H3 Max. So H3 Max is like the Rehan's version and LevelZio version were independent clips.
+
+It's still very fast, but the clip starts, it ends, and then you take the last frame of the clip, try to put it in the next one, and try to create a continuous.
+</details>
+
+**[Speaker 2]**: 你得在最后一帧上下点功夫。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You need to put some work into like the last frame.
+</details>
+
+**[Speaker 1]**: 而且没有记忆，第二个片段除了最后一帧之外，并不真的记得第一个片段里的任何东西。但内部机器学习团队当时在做一个过渡更无缝的版本。有大约两分钟的记忆。所以你在一个场景里，当你导演模型或者有其他人走进房间时，大家真的会看向走进来的那个人，场景是连续的。内部我们就在做那个。然后另一个团队在为这个连续版本做一个叫 FAAL Live 的体验。
+
+所以我们当时有三个并行的工作都在独立地在 Twitter 上爆火。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And there's no memory, like the second clip doesn't really remember anything from the first clip other than the last frame. But internally, the ML team was working on a version where it's, the transition is more seamless. There is like two minutes of memory. So like, you're in a scene, and when you direct the model or someone else enters the room, it actually like everyone looks at that person entering and the scene is continuous. Internally, we were working on that. And then another team was working on an experience we called FAAL Live for the continuous version.
+
+So we had three parallel efforts going on that were all independently going viral on Twitter.
+</details>
+
+**[Speaker 2]**: 这些全都是自发的，你们没有……
+<details><summary>Original English</summary>
+**[Speaker 2]**: And these were all like spontaneous, like you didn't like...
+</details>
+
+**[Speaker 1]**: 完全没有计划。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You didn't plan for it at all.
+</details>
+
+**[Speaker 2]**: 任何一个都没计划。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Plan for any of them.
+</details>
+
+**[Speaker 1]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly.
+</details>
+
+**[Speaker 2]**: 然后它们就在接下来的几天里变成了产品和体验。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And they just became products and experiences in the next, in the following days.
+</details>
+
+**[Speaker 1]**: Bhutwan，我们来聊聊我们是怎么让模型变得更连续的。那对我来说很令人惊讶，因为我以前从没见过这在视频模型上真的能行得通。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Bhutwan, let's talk about how we made the model more continuous. That was very surprising to me because I've never seen that actually work on a video model before.
+</details>
+
+**[Speaker 3]**: 是的，回过头看，我们一直非常专注于世界模型（原文为 role models），以及本质上由动作控制或动作驱动的、实时的、连续的视频流。而在 H3 Max 这样的东西出现之前，问题是质量根本不够好。它会严重退化，而且记不住之前的画面。但我们搭建了基础设施。我们搭建了能去推流视频、让人们实时控制它、能够多路复用给多人且延迟极低的基础设施。
+
+与此同时，我们的机器学习团队本质上在尝试拿每一个视频模型，给它套上这一套优化和技巧：好，怎么让它不再生成 5 秒的视频，而是生成 15 秒、30 秒的视频？但你总是低于实时倍率，永远无法在 5 秒内生成 5 秒的视频。一旦 H3 Max 解锁了这一点，机器学习团队就觉得：这太疯狂了。
+
+我们内部共享了几个独立的团队：有研究团队，有推理团队，有机器学习团队。他们看到这个就说：这太疯狂了。我们可以把之前尝试做这件事时积累的所有经验应用进来——不再是只生成 5 秒的片段，而是试着生成 10 秒的视频，然后那 5 秒……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, so going back, we have been like very, very focused towards role models and essentially like action-controlled or like, you know, action-driven, real-time, continuous streams of video. And the problem till like, you know, something like H3 Max was, quality was not good enough at all. It was just like, you know, it degraded a lot, it didn't remember the past before. But we built the infrastructure. We built the infrastructure that we can like go stream video, had people control it in real time, being able to like multiplex it to multiple people, very low latency.
+
+And at the same time, our ML team was essentially trying to take every single video model and try to apply this set of like optimizations and tricks to, okay, how can we make this generate instead of a five-second video, 15-second video, 30-second video? But you were always like below the real-time factor, where you know, you were always like, you know, you like, you never could generate like five seconds under five seconds. Once H3 Max unlocked it, the ML team was like, this is insane.
+
+We shared like separate teams internally. We have a research team, we have an inference team, we have an ML team. They're like, they saw this and like, this is insane. We can apply all these like set of learnings that we had in previous models where we attempted to do this, where instead of trying to generate a five-second chunk, that's trying to generate, you know, like a 10-second video, and then the five seconds...
+</details>
+
+### 连续记忆与 H3 Max Director
+
+**[Speaker 1]**: 来自前一段的画面仍然被注意到，我们仍然记得它。而且随着视频往后走，我们可以把这种记忆延长到两分钟。你需要做极其聪明的优化，因为对两分钟的视频做注意力计算在算力上是非常、非常昂贵的，它会呈指数级上升。所以我们做了大量优化。但最终我们做到了：好，我们可以回溯记住两分钟，从记忆角度看这通常就足够好了。
+
+而且显然通过提示词轨道（prompt tracks），你仍然可以持续记住超过两分钟标记之外的更细粒度的细节。本质上你可以无限推流，从这个角度看我们限制在一小时。然后那个团队就把那个模型以 H3 Max Director 的名字发布了，公开供大家使用。我觉得它是唯一一个能够生成长达 60 分钟的连续视频、并且受动作控制的模型。你可以用一个提示词开始，比如说有一个办公室场景，
+
+有人在工作，然后三十秒后它会自己继续想象。三十秒后，你可以说一个女人推门走进来。它能接收这个提示词并立刻反映出来，这是最有趣的部分。
+<details><summary>Original English</summary>
+**[Speaker 1]**: From previous one is still attended, we still remember it. And like as the video goes up, we can like extend that memory up to two minutes. You need to do extremely clever optimizations because attending to a two-minute video is just extremely, extremely computationally. It just like it goes up exponentially uh uh from like a computer standpoint. So like we we we did like lots of optimizations there. But at the end of the state, we were able to, okay, we can remember back to two minutes, which is like generally good enough from a memory perspective.
+
+And then obviously with like prompt tracks, you can still like continuously uh remember more finer like the grain details above the two-minute mark. And you can essentially stream infinitely, we captured that an hour uh from that perspective. And then that team just like released that model under H three Max Director, which is public for people to use. And I think it's the only model that can generate like, you know, up to sixty minutes continuous videos that is action controlled. You can like, you know, start with a prompt, say uh like there's like an office setting
+
+and someone is like, you know, working and then like thirty seconds later, it just imagines by itself. Thirty seconds later, you can like say a woman walks in through the door. Like it it can take the prompt and reflect it immediately, which is the most fun part.
+</details>
+
+**[Speaker 2]**: 而且办公室还是同一个办公室。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And the office is still the same office.
+</details>
+
+**[Speaker 1]**: 同一个办公室。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Same office.
+</details>
+
+**[Speaker 2]**: 镜头还可以摇回原来那个人，那个人还在那里，保持同样的状态。对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Camera can pan back to the original person and the original person is still there in the same state. Yeah.
+</details>
+
+**[Speaker 1]**: 所以我们发布了那个，还做了这个 Fall Live 网站来展示它，因为人们需要看到这有多酷，对吧？这是一项新技术。我觉得大家还没怎么意识到。它也立刻爆火了，因为我们还让大家投票决定下一个动作是什么。它就像是一种……
+<details><summary>Original English</summary>
+**[Speaker 1]**: So, you know, we we we released that and it it got like we we we did this like Fall Live website to just like demonstrate it because it's like people need to see how cool this is, right? This is a new technology. I I don't think people are like really aware. And it it got also like very viral where immediately because we also let people vote on what the next action is. It was like, you know, uh like a form of
+</details>
+
+**[Speaker 2]**: 众包。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Crowdsource.
+</details>
+
+**[Speaker 1]**: 众包，聊天室在控制正在发生的事情，这很有趣。但显然我们限制了选项，然后他们可以选。比如“一根香蕉走进了办公室，而不是一个月亮。”这样更好玩，大家开始玩了起来。我们开始增加更多频道，每个频道都有一个概念。有一个频道是完全混乱的，有一个频道像是八十年代的卡通。模型能力非常强，它就是能记住很多不同的概念。
+
+在风格和概念方面，它有非常大的记忆容量。所以它底层就变成了一个非常有趣的体验。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Crowdsource to like the chat was controlling whatever was happening, which which is fun. But obviously, you know, we we limited on like the options and then they could pick. Oh, like a banana entered the office instead of a moon. And it's like more fun and like people start like, you know, having this. And we started adding more channels and like every channel had a concept. There's like a channel where it's like full chaos. There's a channel where it's like cartoons from like eighties. And like the model is like extremely capable and it just like remembers like so many different concepts.
+
+And there's like, it has like a big, big memory uh from from like a styles and like, you know, concept perspective. So it it just became like a very fun experience underneath.
+</details>
+
+**[Speaker 3]**: 同样，这里面涌现出了那么多令人难以置信的体验。H3 Max Director 对我来说又是另一个巨大的惊喜。我觉得生成式媒体市场很有意思，它不像语言模型那样有一条线性的曲线，在智能能力等方面持续叠加。感觉在你们所处的领域，总是先有几个月的相对平静期，但下面有很多东西在酝酿。
+
+然后在很短的时间内，所有东西突然爆发，各种因素组合到一起，比如基础模型足够好了，你能把延迟降到……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Again, like there are so many really incredible experiences coming out of this. Like H three Max Director was just another huge surprise to me. It's like I I I found it interesting in the in the gen media market that you it's not like, you know, like language model have like this linear graph of like just continuously of compounding on like, you know, intelligence capability and so on. Like feels like in the field you're operating in, it's always like a few months of like sort of quiet time, but like a lot of things are bubbling.
+
+But like in a very short period of time, like everything bursts, like all these things come in in combination, come together of like the the um uh base model being good enough. Like you can get the latency down to the point where you can like
+</details>
+
+**[Speaker 2]**: 参考功能，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: References, yeah.
+</details>
+
+**[Speaker 3]**: 对，获得实时体验，同时还能在实时体验之上加上可控性。这打开了太多实时体验的机会，终端用户可以控制屏幕上正在发生什么，这太不可思议了。我们想象过很多这样的体验，但从来没有机会真正上手玩。也许能多跟我们聊聊你们在市场上看到的，大家是怎么使用 director 功能的？
+
+你看到创作者在创作哪些以前没见过的东西？你觉得这在人们能用这个媒介做什么方面解锁了什么？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, um like get the real-time experience, but also like apply controllability on top of that real-time experience. Like this just opens so many, you know, opportunities of like live experiences where like end user can control what's happening on the screen, which is incredible. Like uh we have imagined a lot of these experiences, but never been able to like really play around with it. Maybe just like tell us more about what you're seeing from the market of like, how are people using like um uh the director uh capability?
+
+Like what are you uh seeing creators are creating that you haven't seen before? Uh, and what do you think that unlocks as far as, you know, what people can do with the the this this medium?
+</details>
+
+**[Speaker 2]**: 是的，从我们发布 H3 Max 到现在差不多三周了。它已经成为平台上、在 File 平台上最受欢迎的视频模型，用量差不多是第二名的两倍，甚至超过两倍。而且在很多其他平台上，它也正在成为人们交互的默认模型，因为它太快、太便宜了，这完全合理。如果你来到一个平台，这就是你想看到的体验。所以在受欢迎程度和用量上，至少从我们的视角看，它正在接管市场。
+
+至于 Max Director，同样，已经有了大概几十种不同版本的这类直播。其中一些还在进行中，而且越来越受欢迎。我们正在尝试和一些 AI IP 持有者合作——那些在 Instagram 和 TikTok 上有 AI 节目的人——为他们的风格训练一个 LoRA，然后做他们节目的直播版本。我们已经排好了几个，所以这会非常令人兴奋。而且人们使用它的方式——如果你和创意技术专家聊，
+
+用语音提示已经成为他们一直在用的东西，比如用 Whisper Flow 或者 ChatGPT 的语音模式。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it's been like almost three weeks since we released H three Max. And already it is the most popular video model on the platform, on on the file platform by like double almost, like more than double um in terms of like volume. And so in in a lot of other platforms, it's also becoming uh the default model that people interact with because it's so fast, so cheap, it just makes sense. If if you if you come to a platform, this is the experience that that you wanna see. And so in terms of like popularity and volume, it's it's taking over at least from our vantage point.
+
+And for for Max Director, again, there has been, I don't know, tens of different versions of these live streams. Some of them are uh still going on and like becoming more and more popular. We are trying to work with some like AI IP holders, people who have like AI shows on Instagram and TikTok and and do train a Laura on on their style and do a live version of their show. So uh we have couple lined up already, so that's gonna be very exciting. Um, and like the way people like, i- if you talk to a creative technologist, prompting
+
+with voice has already become uh something that like they use all the time is like using Whisper Flow or the Chat GPT voice mode.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yep.
+</details>
+
+**[Speaker 2]**: 而现在你可以不停地跟模型说话，就像在真实的电影片场里当真正的导演一样，指挥镜头、指挥人们去哪儿。你可以那样做。而且我们的创意工程师已经开始这样使用这些模型了。所以我们正在见证很多有趣的体验被构建出来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And and now like you can keep talking to the model and it it's like almost as if it's a real director in a real movie set uh directing like the camera, directing people where to go. You you can do that. And like our creative engineers started using these models like that. So we'll see like a lot of interesting experiences are built as we speak.
+</details>
+
+**[Speaker 3]**: 非常有趣，意思是视频正在播放着。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Very interesting, as in like the video is playing.
+</details>
+
+**[Speaker 2]**: 视频正在播放，你对着视频说话，屏幕上显示的内容就会相应改变。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Video is playing and you are you are like talking to the video and uh what what's what's being displayed changes accordingly.
+</details>
+
+**[Speaker 3]**: 是的，太不可思议了。说到现在的记忆部分是怎么维持的，这可能是个技术细节——记住上一个场景或过去几分钟场景里发生了什么的能力，是通过帧、图像来记的，还是通过文本？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, that's incredible. Um, and talking about like how the the memory piece holds now, like are, again, this may be a technical detail, like the capability of remembering what happened in the last scene or in the last couple of minutes of scene, like are you remembering that through like the the the frames, the images, or is it like through text?
+</details>
+
+**[Speaker 1]**: 不，它本质上是通过我们的视频来记的，显然是非常、非常压缩的，因为你不可能对完整视频做注意力计算，但它本质上从自己的生成结果里知道过去两分钟发生的大部分细节。而在两分钟标记之上，你可以把它想象成在两分钟到六十分钟之间有一个不断演变的系统提示词，在那里它知道整体结构和整体细节。所以它记得最近几个场景。
+
+如果你把一个场景算作 15 到 30 秒，那它就记得最近 4 到 8 个场景。然后在它之上，还有一个持续演变、逐渐演变的系统提示词，不断记住整个世界的整体连贯性。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It it essentially, it no, it's it's essentially the like it remembers through our video, obviously very, very compressed because you can't attend to the full video, but it essentially knows like most of the like the details happened in the past two minutes from its own generations. And above the two-minute mark, it has like, think of it as like it has an evolving system prompts on top of the two-minute mark from two to sixty minutes where it knows like the overall structure, overall detail. So it it remembers like the last few scenes.
+
+If you think a scene is like fifteen, thirty seconds, then it remembers like the last four to eight scenes. And then on top of that, there's like a continuously evolving, gradually evolving system prompt that like keeps remembering the like the overall uh coherence of the of the world.
+</details>
+
+**[Speaker 2]**: 每个人都在等待 AI 领域迎来一个大规模的消费级时刻。现在它已经足够好、足够便宜，可以在它之上构建真正新颖的社交 AI 体验。
+<details><summary>Original English</summary>
+**[Speaker 2]**: E- everyone's waiting for a a large consumer moment in AI. Now it's like good enough and and and cheap enough that like a truly novel social AI experience can be built on top of it.
+</details>
+
+### 服务成本、消费级硬件与专业可控性
+
+**[Speaker 3]**: 也许我们来多聊聊这背后的经济账，比如，一是谈谈 H3 Max 生成同样分钟数视频的服务成本；二是这如何改变了你们对芯片库存布局的思考？你们希望如何向终端用户提供不同层级的……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Maybe let's talk more about the economic side of this, like what is the um uh, I guess, one, just like talking about serving cost for like same uh minutes of video uh with it's it's three Max. Um, and how has it changed your thinking around like your footprint of like inventory of chips? Like, how do you wanna have um like different uh steps of
+</details>
+
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 3]**: 服务体验？
+<details><summary>Original English</summary>
+**[Speaker 3]**: experiences serving to the end user?
+</details>
+
+**[Speaker 2]**: 对，我前面稍微提了一点，大家都在谈论下一代 LLM 有多复杂，但视频模型其实也非常复杂，因为流水线有不同的组件，有时候为了效率它们需要不同的硬件配置等等。所以如果你想把这件事做得更高效——或者说更便宜——我们可能会在不同类型的硬件上跑流水线的不同部分。另一个有趣的事情是
+
+让它能在消费级硬件上跑起来，让人们能在家里的机器上运行。优化不能百分之百平移，但能平移得挺接近的。然后我们可以做额外的工作来平移更多。所以在不同类型的硬件上做这些优化，并以更高效的方式组合流水线，我想这就是我们接下来几周要做的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, but I mentioned this a little bit, like everyone talks about how uh complex the next generation L L M's are, but video models are actually very complex as well because the the pipeline has different components and sometimes they require different hardware configuration for efficiency, things like that. So the the i- if you were to do this even more efficient, let's let's call it maybe even cheaper, uh we would probably run different parts of the pipeline in in different types of hardware. And another interesting thing would be to um
+
+make run it on consumer hardware for people to run it in their in their own machines at home. Like optimizations don't translate hundred percent, but translates somewhat somewhat close to that. And then we can do extra work to translate more of it. And so doing these optimizations in different types of hardware and combining the pipeline in a way that's even more efficient, uh I think that's what we are gonna do in the in the next coming weeks.
+</details>
+
+**[Speaker 3]**: 太棒了。那样就会有像 Rohan 这样的人，可以从……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Amazing. So you will have uh people like Rohan that can stream partially of the experience from
+</details>
+
+**[Speaker 2]**: 没错，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly, yeah.
+</details>
+
+**[Speaker 3]**: 他的电脑推流部分体验，同时让 director 和控制平面更多地放在……
+<details><summary>Original English</summary>
+**[Speaker 3]**: his computer, but also having like the director and the the control plane more living on the
+</details>
+
+**[Speaker 2]**: 没错，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly, yeah.
+</details>
+
+**[Speaker 3]**: 云端，很有道理。我们聊了所有这个模型可能解锁的消费级体验。而且看起来 Botone 对从 GPU 里压榨出来的所有效率都很满意了。现在我们来多聊聊怎么提升这些模型的质量和可控性，好让高端市场——好莱坞创作者、导演——能把它带到下一个层级。我巧合地看到一些演示，这个模型和 Astra 在同一周或前一周发布，人们把 Blender 体验
+
+和 File 的 H3 Max 结合起来，聊聊这将如何影响好莱坞世界。
+<details><summary>Original English</summary>
+**[Speaker 3]**: On the cloud, makes sense. So we talk about all the consumer experiences um this model could unlock. Um, and it seems like Botone is happy with all the efficiency uh like squeeze out of the GPUs. Now we're talking more about how do we like improve quality and controllability of these models so that like, you know, the high end of the market, the Hollywood creators, uh directors can can take this to the next level. Um, I saw some demos uh coincidentally, like, you know, this model came out of uh came out the same week or week prior to Astra, people were combining the Blender experience
+
+with uh H three uh Max from from File, like um talk about how it's gonna impact the the the Hollywood world.
+</details>
+
+**[Speaker 2]**: 把 Blender 和这类 AI 模型结合起来，是专业工作中极其受欢迎的工作流。基本上，你用 Blender 这种非 AI 技术渲染一个你想做的场景的低分辨率版本。然后一旦你把那段视频作为参考输入给 AI 模型，你基本就能获得接近百分之百的可控性。这对于视觉特效艺术家、专业做这件事的人来说是一个极其受欢迎的工作流，因为他们想要的结果就是他们放进模型里的东西，分毫不差。
+
+正如你提到的，在我们发布 H3 Max 一周后，人们开始用 LLM 模型、GPT Astra 在 Blender 里创建、生成这些漂亮的场景。突然之间，它解锁了一整套全新的流水线：用 LLM 创建 Blender 场景，然后把它传给 H3 Max 模型或任何视频模型。但它和 H3 Max 配合得非常好，因为 H3 Max 极快，你可以同时并行尝试很多东西。这为好莱坞和专业人士解锁了一整套全新的工作流。
+
+而且它能让你获得接近百分之百的可控性。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You using Blender uh with one of these AI models together is a extremely popular workflow for for professional work. Basically, you you you render a low resolution of your scene, what you wanna do using using Blender, previous like non-AI technology. And then once you add that video as a reference to an AI AI model, you basically get close to hundred percent controllability. Um, and this this is an incredibly popular uh workflow for VFX artists, people who are doing this professionally, because they want exactly, they they wanna get exactly what they put in into into the model.
+
+And a- as as you mentioned, uh a week after we we launched uh H three Max, uh people starting creating, generating uh these beautiful scenes using an L L M model, GPT Astra in in Blender. And all of a sudden, it unlocked a a whole new pipeline using L L M to create a Blender scene and then passing that to the H three Max model or or any video model. But it it works very well with H three Max because it's extremely fast and you can like try many things all at once in parallel. Um, and that that unlocked a whole new workflow for Hollywood and professional people.
+
+And it gets you to like close to hundred percent controllability.
+</details>
+
+**[Speaker 1]**: 正如我所说，我们一直非常专注于速度、性能和质量，现在我们有了一个非常好的基础模型。我觉得接下来一两个月会完全聚焦于：好，我们能给这些模型增加多少可控性，好让工作室里的专业人士、那些想真正制作出完美契合自己用例的内容的专业人士，能够利用这些模型。团队一直在做一个非常棒的对口型模型，你只需提供音频、
+
+提供视频或图像参考，它就能完美地同步嘴唇。动作控制也是一样。你可以拿某人跳舞的动作应用到你 AI 生成的角色上，它就能完美契合。你用基础提示词也能得到这些结果，大概能拿到 80%、90% 的可靠性。我们的目标是输出达到 99.9% 的可靠性，这样你才能真正信任模型把这次生成的每一个方面都做得完美无缺。
+
+这就是我们一直在推进的。上周我们有一个重大发布是摄像机控制，本质上你可以在视频里把镜头移动方向精确控制到度数。
+<details><summary>Original English</summary>
+**[Speaker 1]**: As as I said, we have been very, very focused towards speed, performance, quality, and now we have a really good base model. I think the next month or two is gonna be fully focused on, okay, how much controllability we can add to these models so that professionals at studios, professionals who want to actually produce like produce content that fits their use case perfectly can leverage these models. Uh, the team has been working on an amazing, you know, like a lip synchronization model where, you know, you can just supply the audio, you can supply your your uh you can
+
+supply like a video or an image reference, and then it can like synchronize the lips perfectly. Same with like motion controls. Uh, you can just take a motion of someone dancing and apply it to like your uh AI generated character and it fits perfectly. And this like, you can like get these results with like basic prompting and you're gonna get like eighty percent, ninety percent reliability. What we are targeting is like nine nine point nine percent reliability in the outputs so that you can actually trust the model did every single uh aspect of this generation perfectly.
+
+And that's like what we've been pushing. Uh, one big launch that we had last week was the camera controls, uh which is essentially, you can direct where the camera is going within the video perfectly to the to the degree.
+</details>
+
+**[Speaker 3]**: 这是通过在提示词里描述，还是生成……
+<details><summary>Original English</summary>
+**[Speaker 3]**: And this is by like describing in the prompt or like generating the
+</details>
+
+**[Speaker 1]**: 我们底层基本上是给你一个 JSON，比如“我希望在 T0 时摄像机在 0, 0, 0；我希望在 T1 时摄像机在 90 度角”。你本质上提供了一份结构化的描述，说明你的摄像机在任何时间点需要在哪里。然后模型被完美地施加了条件，把它当作唯一的真相来源，不会产生关于摄像机该往哪走的幻觉。而且你本质上可以从单个输入重建 3D 场景，
+
+因为模型本身就是一个非常好的视频模型，同时它又能完美地遵循摄像机本身。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We just essentially like underneath, you give a JSON of like, I want camera at like zero, zero, zero at T zero. I want camera at like ninety degrees angle at T one. Like you essentially supply a a structured uh structured description of where your camera needs to be at any point in time. And then the model is like perfectly conditioned to to regard it as like the only source of truth and it doesn't like hallucinate uh um like where the camera should go. And it's just like, you can essentially reconstruct three D scenes from a single input, like
+
+because the model itself is a very good video model, but at the same time, you know, it's like perfectly adheres to to the camera itself.
+</details>
+
+**[Speaker 3]**: 这是因为基础模型本身就已经理解摄像机角度了，你可以……
+<details><summary>Original English</summary>
+**[Speaker 3]**: And this is because uh the the base model itself already has the understanding of the camera angle that you can
+</details>
+
+**[Speaker 1]**: 它并不尊重它，它只是理解——你需要对模型做很大程度的微调。这就是大规模后训练基础设施的作用。我们现在有了基础设施，可以拿 H3 Max 给它添加任何能力。任何新模型也一样，对吧？有了一个新视频模型，我们基本上把大部分时间花在把它建成基础设施上，而不是一次性的训练任务，这样我们就能围绕它搭建服务，
+
+不仅针对开源模型，也针对前沿闭源模型。因为我们在市场上看到，最大的差距就是这些模型的可控性。即使回顾过去，最开始我们做文生视频，你输入提示词，拿到视频。不错，但你永远没法描述出你心目中完美的角色。然后我们有了图生视频，你用图像编辑模型生成第一个场景，然后模型显然更贴合了，
+
+但你还是不能说“我希望这个新角色在第 3 秒出现”。你得把它放进你的第一帧，或者你可以用提示词，但这从来不完美。然后我们有了参考图/视频生视频，你可以提供初始帧，也可以提供“我希望这些角色用这些声音”。那也是一个很大的解锁，你可以本质上说这就是这个角色的声音。而现在我们在添加：在场景中，我希望摄像机在 T0 时看向这个角度，在 T3 时看向这个角度。然后我们在添加光影控制，你本质上可以指定光从哪里来。这些都在彼此叠加。而在当前这个节点，我们正好拥有统一的基础设施，可以把这些应用到任何模型上。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It doesn't respect it, it just under like, you need to tune them all. You need to tune the model to a significant degree. And this is like what enables like at large scale, you know, post-training infrastructure. We now have the infrastructure to take H three Max, add any capability to it. Same applies for any new model, right? There's a new video model. We we we we essentially spend most of the time building it as an infrastructure than just like one-off training runs so that we can we can build like services around this
+
+for not just like, you know, open source models, but for like frontier closed source models as well. Because we see in the market, this is like the biggest gap is just how controllable these models are. Even like first we start with text to video where you put a prompt, you got a video back. It was good, but like you never could describe the perfect character for you. And we had image to video where, you know, use an image editing model and then generate like, you know, the first scene and then the model was like obviously much more fitting,
+
+but you still couldn't like say, oh, I want this new character appear at like second three. You need to put it to your first frame or like you you can't like you you can prompt it, but this wasn't ever perfect. And then we had reference to video where, you know, uh you can provide like an initial starting frame and you can also provide, I want these characters with these voices. Like, you know, that's also like a big unlock where you can essentially say, this is the this is the voice for this character. And now like, you know, we are adding, oh, within the scene, I want camera to look at
+
+this degree at like T zero, I want camera to look at this degree at like T three. And then we are adding lighting controls where you essentially say where the light is coming from. These are all all compounding on top of each other. And like we just have the unified infrastructure to just apply this to any model at this point.
+</details>
+
+**[Speaker 3]**: 太不可思议了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: That's incredible.
+</details>
+
+### 好莱坞采用与未来展望
+
+**[Speaker 2]**: 好莱坞是我们增长最快的细分市场。关于 AI 可能如何颠覆好莱坞有很多噪音，但一年前好莱坞的使用量几乎为零。过去一年它不断增长，现在它是增长最快的细分市场，比如 Amazon MGM Studios 在他们的大会上发布了 NARA 工具。它背后主要是由 File 的基础设施支撑的。我们看到了来自好莱坞的巨大需求，而且他们需要的正是这些单点小工具，而不是从头生成一切。
+
+他们希望能够把视频稍微延长一点。他们希望能够改变摄像机控制。他们想改变光影，得有人为他们打造这些解决方案。好莱坞需要什么、创作者真正需要什么，和研究实验室正在做什么之间，有一点脱节。我们相信我们可以切入进去，做这些小的后训练项目来弥合那个差距，因为我们和所有好莱坞工作室合作，听取他们的需求。
+
+这些正是他们需要的东西——这些能真正让他们更高效、产出更多视频的单点小工具，AI 可以很好地弥合这个差距。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Hollywood is our fastest growing segment and um there there's a lot of noise about how AI might disrupt Hollywood, but it Hollywood usage was non-existent a year ago. And in in the past year, it grew and now it's it's the fastest growing segment like um Amazon MGM Studios in the in their conference, they they released their NARA uh tool. It's it's mostly backed by uh file infrastructure behind the scenes. And we are seeing incredible, incredible pull coming from Hollywood and exactly what they need, these like small point solutions rather than generating everything from scratch.
+
+They wanna be able to extend the video a little bit. They wanna be able to change the the camera controls. They wanna change the lighting and someone has to build these solutions for them. What what Hollywood needs and what the creators actually need and what the research labs are working on, there's a little bit of a disconnect there. And we believe we can come in and do these little post-training projects to to close that gap because we work with uh all the Hollywood studios and we hear from them what what they need.
+
+And these are exactly the things they need, these small point solutions that actually make them more efficient, push out more more video and uh AI can actually close that gap very nicely.
+</details>
+
+**[Speaker 3]**: 换个稍微不同的说法，我们过去三年也一直在盯着这个问题。我们看到有公司试图通过在视频侧预训练或后训练，去打造一个电影导演级别的视频模型。但我听到的是，不同的人表达他们想要输出的方式非常不同。消费者谈论它、写提示词并生成结果的方式，和好莱坞导演非常不同，这很明显，对吧？
+
+专业人士想谈论这些摄像机角度，他们想谈论光影，你有点像是构建了一个库，或者说一套……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Maybe say in a little bit different way, like we have been staring at this problem for the last three years as well. Like we see like companies trying to like build a, you know, uh movie director, like video model like by uh either pre-train or post-train on on the video side. But what I'm hearing is like different people expressing the way they want the output to come out very differently. Consumers talk about it and then like write the prompt and generate the results very differently from a Hollywood director, which is obvious, right?
+
+Like professionals wanna talk about like, you know, these camera angles, they wanna talk about the lighting, like you sort of have built a library or like a a collection
+</details>
+
+**[Speaker 2]**: 工具包，对，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Toolkit, yeah, yeah.
+</details>
+
+**[Speaker 3]**: ……后训练的，我会叫它数据和工具包，可以应用到任何你能拿到权重的模型上，这样它们就能适配不同的受众，让他们用略有不同的方式表达创造力来控制模型……
+<details><summary>Original English</summary>
+**[Speaker 3]**: of um post-training, like I'd call it data and toolkits that can apply these uh any model that you can like grab the weights on so that they are adapted to like a different audience where they can express their creativity in a bit different uh fashion to control the model
+</details>
+
+**[Speaker 2]**: 百分之百。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Hundred percent.
+</details>
+
+**[Speaker 3]**: 从而解锁底层大量的潜力。
+<details><summary>Original English</summary>
+**[Speaker 3]**: when it unlocks a lot of the capability underneath.
+</details>
+
+**[Speaker 2]**: 一半的问题是这些模型的能力，我们正在解决它。另一半的问题是法律和数据驻留之类的事情。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And half the problem was capabilities of the of these models. We are solving that. The other half of the problem was legal and data residency, things like that.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yep.
+</details>
+
+**[Speaker 2]**: 我们在那方面也取得了巨大进展。我们现在有一套系统，人们可以用自己的 IP 来申请，我们在模型中解锁他们自己的 IP。我们会继续发展它，这将成为我们和好莱坞工作室合作的一件非常强大的事情。此外，我们现在也有了美国托管的 Sea Dance。我们之前已经有其他中国模型了，Sea Dance 是缺失的那一块。每个好莱坞工作室都希望我们在美国托管它。现在它已经可用了。所以现在在这些好莱坞工作室面前没有任何障碍了。
+
+一切都已就绪，我们相信他们在未来几个月里会把 AI 使用量提升 10 倍、100 倍。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We we made a ton of progress there as well. Uh, we now have a system of people can apply with with their own IP and we unlock their own IP in in the models. Uh, we are gonna grow that and that's gonna be uh a a very powerful thing we do with Hollywood Studios. Also, we we now have Sea Dance US hosted as well. We already had previously other Chinese models. Sea Dance was the missing part. Every Hollywood studio wanted us to have it US hosted. Now that's available. And so there are no no obstacles in front of these Hollywood studios now.
+
+Everything is ready and we we believe they are gonna ten X, hundred X their AI usage in the coming months.
+</details>
+
+**[Speaker 3]**: 对于电影爱好者、消费者、消费大量视频和创意内容的人来说，这是一个如此令人兴奋的世界。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's such a exciting world for uh movie lovers, consumers, people who consume a lot of video and and creative content.
+</details>
+
+**[Speaker 2]**: 而且我们下周有我们的大会，生成式媒体大会。这是我们第二次办。去年主要是消费级 AI，大概有两三位好莱坞高管零星出现，只是对此感到好奇。而现在它被工作室主导了。有作为大工作室分支的新兴 AI 工作室，试图只做 AI 节目，但同时最大的好莱坞工作室也都在那里，因为现在他们有宏大的计划把 AI 整合进他们的工作流和现有系统中。
+
+所以你从大会的参会变化上也能看出来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And uh we have our conference, generative media conference next next week. Uh, this is our second time we are doing it. Last year, it was mostly consumer AI. There were like maybe couple Hollywood executives here and there, just curious about it. And now it's dominated by studios. New AI studios who are like offshoots of the bigger studios trying to do like only AI AI shows, but also like the the biggest of the Hollywood studios are also there because now they have big plans integrating AI into their workflows, into their uh existing systems.
+
+So you can see the the change in the attendance of the conference as well.
+</details>
+
+**[Speaker 3]**: 太棒了。对于观众来说，可以关注一下生成式媒体大会接下来的内容，会非常、非常令人兴奋。非常感谢你们和 Botone 来到我们的节目。现在是生成式媒体非常令人兴奋的时刻。
+<details><summary>Original English</summary>
+**[Speaker 3]**: That's awesome. Well, for the audience, check out uh the content coming out of the the Gen Media Conference. It it's gonna be very, very exciting. And thank you so much for coming and Botone coming on to our show. It's a very exciting time for Gen Media.
+</details>
+
+**[Speaker 2]**: 谢谢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Thank you.
 </details>
