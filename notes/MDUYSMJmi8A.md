@@ -6,1974 +6,308 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=MDUYSMJmi8A
 speaker: The Pragmatic Engineer
 tags:
-  - ai-infrastructure
-  - agent-governance
-  - code-review
+  - ai-native-development
+  - internal-tools
+  - developer-infrastructure
+  - agentic-ai
   - microservices
-  - developer-productivity
-title: Uber 工程演进：AI 基础设施、智能体治理与代码审查变革
-summary: 本文通过 Uber 资深工程师 Uday 的视角，深入解析了 Uber 在 AI 时代的工程转型。重点探讨了统一模型网关、MCP 网关及 AI Guard 等核心基础设施，分析了从微服务到智能体工作流的演进，以及代码审查流程在 AI 辅助下的自动化变革。
+title: Uber 工程师 Uday Kiran Mendesetti 分享 AI 原生开发实践与内部工具链
+summary: Uber 资深工程师 Uday Kiran Mendesetti 独家分享公司如何利用近二十个内部系统构建 AI 原生开发流程。文章指出，生产级代码远比 AI 编程框架复杂，核心难点在于围绕框架的配套基础设施。Uber 通过复用微服务、DevPods 等经过实战检验的开发者平台，成功将 AI 智能体集成到功能生命周期中，从而提升软件交付效率。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
 people:
-  - Uday Kiran Mendis Shetty
-  - Gergely Orosz
+  - Uday Kiran Mendesetti
 companies_orgs:
   - Uber
+  - TurboPuffer
   - WorkOS
   - Linear
-  - Turbo Buffer
 products_models:
+  - UOwn
+  - M3DB
+  - Michelangelo
+  - Cadence
+  - Morpheus
+  - MCP gateway
   - AI Guard
-  - MCP Gateway
-  - Whiteboard
-  - Capri
+  - AI FX
+  - Minion
+  - Code in Box
+  - Slate
+  - Shepherd
+  - Wisdom
   - Airlock
-  - Linear Diffs
-  - Turbo Buffer V3
+  - Capri
+  - DevPods
+  - Deputy
+  - Cerberus
+  - Insta Muse
+  - Grokbot
+  - Cloud Code
+  - Codex
+  - Linear diffs
+  - RT API
+  - Dispatch
 media_books: []
 status: evergreen
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
 ---
-<!-- chunk 1/12 -->
+<!-- chunk 1/3 -->
 
-### 播客引言：Uber 的工程演进与 AI 基础设施
+今天 Uber 的软件工程师使用什么样的内部工具来构建软件？我们从 Uber 资历最深的工程师之一 Uday Kiran Mendesetti 那里获得了一次独家、内部且包含大量可视化内容的深入分享。如今，Uday 负责 Uber 在智能体 AI（agentic AI）领域的大部分工作。在这次对话中，我们探讨了 Uber 在 AI 时代之前构建并使用的内部开发者系统，比如 UOwn、M3DB、Michelangelo、Cadence、Morpheus 等等；公司构建的 AI 基础设施系统，比如 MCP gateway、AI Guard 和 AI FX；以及近乎所有工程师都在使用的近期系统，比如 Minion、Code in Box、Slate、Shepherd、Wisdom 等。如果你想了解在像 Uber 这样拥有数千名工程师的现代科技公司内部，AI 原生开发是什么样子，以及为什么在经过实战检验的开发者基础设施之上改造引入 AI 要容易得多，那么本期节目就是为你准备的。本期节目由 TurboPuffer（构建在对象存储之上的向量与全文搜索引擎，快速、便宜且极具可扩展性）赞助呈现。今天的节目围绕 Uber 为帮助工程师借助 AI 智能体交付软件而构建的近二十多个内部系统展开。其中一个关键收获是，生产级代码远比单纯使用一个 AI 编程框架（harness）复杂得多。框架（harness）反而是容易的部分，真正难的是围绕它的所有配套系统。说到这里，我需要提一下我们本季的赞助商 WorkOS。智能体领域一个始终棘手的问题是权限。你是希望智能体拥有对它可能触及的一切事物的长期访问权限，还是逐个批准每一个提示，直到你不再看提示内容为止？WorkOS 为此构建了 Airlock。Airlock 是一个位于你的智能体与它们所调用的工具之间的授权层，它会根据智能体的意图和你的规则对每一个请求进行判断。你用通俗的英语编写规则。智能体永远看不到你的凭证，而且每一条判定都会被记录日志。它可以与 Cloud Code 和 Codex 等编程智能体配合使用。WorkOS Airlock 让智能体在不过度授权的情况下完成实际工作。请访问 workos.com/airlock 了解更多。
 
-**Gergely Orosz**: 现在的流程是怎样的？今天有什么最新进展？使用了哪些工具？你平时用它吗？我们提供了一个兼容 OpenAI 或 Anthropic 标准的 API，来自所有供应商的所有模型——无论是开源还是闭源，都由这个统一网关作为前置入口。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: ¿Cuál es el proceso? ¿Novedades de hoy? ¿Qué herramientas? ¿Lo usas? Proporcionamos una API, compatible con OpenAI o Antrópico y todos los modelos de todos los proveedores, con abierto o escalas cerradas, están detrás de esto puerta.
-
-</details>
-
-**Gergely Orosz**: 什么是 AI Guard？我们的核心诉求是确保绝不向外部发送任何属于用户的机密内容。大约在 2025 年 4 月，我们开始着手开发 MCP 网关（MCP Gateway），其架构定位与模型网关类似。这是所有内部与外部工具的统一入口网关。我们拥有超过 100 种节点类型、超过 130 种边/连线类型，而且这还只是大约几倍于早期状态的当前最新数据。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: ¿Qué es AI Guard? Queríamos Asegúrese de no hacerlo enviamos ninguno para los usuarios confidencial contenido. Aproximadamente en Abril de 2025 nosotros Comencé a trabajar en MCP Puerta de enlace, similar a Modelo de puerta de enlace. Este es el único puerta de entrada para todos herramientas. Tenemos más de 100 tipos de nodos, más de 130 tipos de costillas, y estos son datos actuales a un estado de aproximadamente 3- tiempos antiguos.
-
-</details>
-
-**Gergely Orosz**: 我们将其称之为“白板”（Whiteboard）。从本质上讲，你可以基于它创建自己的独立副本并部署一个分支。那么这套机制服务于什么场景？对于我们一些最复杂、最棘手的平台，我们采用了流量捕获与重放（Capture & Replay）。仅借助中间件软件的辅助，它就能够精准捕获线上的真实生产工作负载流量。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Nosotros Lo llamamos pizarra. En esencialmente, puedes crea el tuyo propio una copia que despliega una rama, sobre ¿Para qué trabajas? Para algunos de nuestros el más difícil plataformas que utilizamos Capture Repetición. Puede para capturar lo real tráfico de trabajo para con la ayuda de solo un intermedio software software.
-
-</details>
-
-**Gergely Orosz**: 与前 AI 时代相比，如今你的软件开发心智模型发生了怎样的变化？在我的整个工程生涯中，在此之前从未见过工作模式发生如此巨大的变革。例如，Uber 的工程师今天究竟使用哪些内部工具来构建和交付软件？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: ¿Cómo está cambiando el tuyo? modelo mental desarrollo de software comparado con la era anterior ¿AI? En todo mi tiempo en ingeniería nunca antes vista No había ninguno tan grande cambios en mi trabajo. Por ejemplo, ¿Cuáles son los internos? herramientas usar Ingenieros de Uber para creación software software ¿hoy?
-
-</details>
-
-**Gergely Orosz**: 在本期节目中，我们将从 Uber 资深工程师之一 Udaya Kiran Mendis Shetty 提供的一手视觉资料中获得独家内幕视角。如今，Uday 负责领导包括 Wisdom 等基础设施在内的大量前沿工作。如果你想深入了解大型科技公司的底层基础设施是如何构建与运转的，那么这一期绝对不容错过。它不仅速度飞快、成本极低，而且具备极强的扩展性。在今天的这期节目中，我们将讨论数十个智能体代理以及辅助编码的工具。工具本身往往是最简单的部分，真正的复杂性在于围绕工具所建立的一整套运行环境与治理体系。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Nosotros lo conseguiremos Vista exclusiva desde adentro en materiales visuales de uno de Ingenieros de Uber de el más veterano, Udaya Kiran Mendis Shetty. Hoy Uday cabezas una grande parte del trabajo en solía hacerlo otros. Fundamentos Wisdom and others. Si usted quiero entender cómo tecnológico infraestructura episodio para ti. Este texto completo . It's fast, cheap and extremadamente escamoso. Episodio de hoy dos docenas agentes. Uno de herramientas para codificación. Las herramientas son La parte fácil. La dificultad radica en todo lo que les rodea.
-
-</details>
-
-### 赞助商介绍：WorkOS Airlock 与智能体权限治理
-
-**Gergely Orosz**: 在这里，我必须特别提一下我们本季度的赞助商 WorkOS。在落地 AI 智能体时，一个始终存在且极其复杂的痛点就是访问权限管理：你是否愿意让智能体永久拥有它所能触及的一切资源的完全访问权？难道你要一直机械地点选批准每个请求，直到彻底懒得阅读它们为止吗？针对这一痛点，WorkOS 专门打造了 Airlock（气闸安全网关）。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Aquí es donde tengo Menciona al patrocinador de nuestra temporada, WorkOS. Una de las constantes problemas complejos con Los agentes son derechos acceso. ¿Quieres? para que el agente tenga acceso permanente a todo lo que hace ¿Puede tocar? Y si tú acabas de aprobar cada solicitud hasta ¿Dejas de leerlos? Empresa WorkOS creado para esto Burbuja de aire.
-
-</details>
-
-**Gergely Orosz**: Airlock 是一个独立的授权与隔离层，它拦截在智能体与其准备调用的各类工具之间，会严格根据智能体的意图以及你预先制定的策略规则来审查每一笔请求。你可以使用自然语言编写这些业务安全规则；智能体自始至终无法窥探你的敏感凭证和账户数据，而且每一个拦截或放行裁决都会完整记录在审计日志中。Airlock 能够与各种编码智能体（例如 Fabric Code 和 Codex）无缝协作。WorkOS Airlock 提供了一条切实可行的途径，让各类智能体既能胜任真实复杂的实际工作，又不会引发权限泛滥的风险。欢迎访问 workos.com/airlock 了解详情。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: La esclusa de aire es un nivel autorización, que se coloca entre sus agentes y herramientas que ellos llaman y Él revisa a todos solicitud de conformidad las intenciones del agente y tus reglas. Tú escribir las reglas en lenguaje sencillo, agentes nunca ver tus cuentas datos y cada uno El veredicto queda registrado. en la revista. Él trabaja con agentes para codificaciones tales como Código de Telas y Códice. WorkOS Airlock —este es el camino, gracias a a quiénes agentes realizar real trabajo sin exceso permisos. Echa un vistazo al workos.com/airlock.
-
-</details>
-
-### 嘉宾欢迎与 Uber 早期经历回顾
-
-**Gergely Orosz**: Uday，欢迎来到我们的播客节目！
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Udacity, bienvenido a podcast.
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 非常感谢你的邀请！我一直都在密切关注你的内容。看到你所产生的深远行业影响力，以及你为所有工程师群体持续发布的精彩技术文章，真的令人惊叹。因此，今天能来到这里与你交流，聊聊我们正在推进的工作，对我来说是非常大的荣幸。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Muchas gracias por eso. invitado. Estoy siguiendo. tu trabajo. Es asombroso verlo, ¿Qué influencia tienes? hecho, y todo eso gran contenido que estás publicando para Todos los ingenieros. Entonces Es un gran honor para mí. estar aquí y hablar con hoy sobre ti, ¿Qué estás haciendo?
-
-</details>
-
-**Gergely Orosz**: 确实，在《The Pragmatic Engineer》创办之前，我们在 Uber 就曾共事过。虽然当时我们没有紧挨在一起并肩工作，但我对你的工作成果一直非常了解。你最初是什么时候加入 Uber 的？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Bueno, trabajamos. juntos antes de la aparición Ingeniero pragmático, todavía en Uber. No de modo que uno al lado del otro, pero también sabía de tu trabajo. Cuando Acabas de unirte ¿A Uber?
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 是的，我是 2015 年 5 月加入 Uber 的。事实上，当初推荐我入职的那两位工程师至今仍然留在 Uber 工作。当时我加入了我们的实时 API（RT API, Real-Time API）团队。那段时期我们正在全力推进将原有的单体架构拆分为微服务集群，而我主要负责我们面向所有移动客户端应用的 API 网关。例如，我深度参与了移动端通信协议的全面改造。自那以后，我陆续在许多不同的核心业务平台工作过：从订单执行履约平台、Uber for Business 企业版，到司机车主注册入驻以及市场动态定价系统。而过去的一整年，我的精力则全面投入到了面向内部用户、技术支持团队以及最终终端用户的 AI 智能体体系中。过去这一年投身该领域的工作节奏，真的宛如坐过山车一般跌宕起伏。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Sí, me uní. Uber en mayo de 2015. De hecho, esos dos ingenieros que me Recomendado, aún Trabajan aquí. Eh, entonces Me uní a nuestro comandos API en tiempo real. Nosotros, Este fue un período en el que nosotros intentó romper nuestros monolitos en microservicios, y yo Trabajamos en nuestra API. una puerta de entrada para todos nuestros aplicaciones móviles. Y , por ejemplo, yo Trabajé en el cambio nuestro móvil protocolo. Desde entonces yo Trabajé en muchos diferentes plataformas empresariales: desde la ejecución pedidos, Uber para empresas, antes de registrarse propietarios y precios en mercado. Y el año pasado fue dedicado IA agente en cuanto a nuestros usuarios, servicios de apoyo, final usuarios, etc. Sí, el año pasado. El trabajo en esto fue real " Americano "sierras".
-
-</details>
-
-### 实时 API（RT API）的设计与协议演进
-
-**Gergely Orosz**: 没错。对于那些当年没有和我们一起在 Uber 共事过的听众朋友们，我们能否稍微回顾梳理一下：究竟什么是“实时 API”（即我们常说的 RT API）？它的底层包含了哪些核心组件？它在整个系统拓扑中为什么具有如此举足轻重的地位？又为什么它需要承担如此庞大的并发流量与系统负载？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Sí, y para aquellos que no lo hacen trabajó allí con nosotros, ¿Podemos tener un poco? recordar qué es API en tiempo real, o API RT, como la llamamos Se le llamó ¿Qué era lo que había dentro? ¿Por qué era importante? ¿Y por qué estaba en sus manos? tan grande ¿carga?
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 回溯到我刚加入 Uber 的时候，整个公司实际上只有两个核心服务。一个叫做调度服务（Dispatch），是用 Node.js 编写的；另一个是 API 服务，是用 Python 编写的。在那个时期，调度服务负责处理乘客端与司机端的所有通信流量，当时使用的通信协议也相当简单直白——即所谓的“4 秒 Ping 轮询协议”，通过周期的轮询心跳来维持系统的正常通信与状态同步。而一旦行程宣告结束，我们便将数据移交给 Python API 服务，由它来集中处理行程结束后的全部后续事务，包括费用结算、账单凭证生成以及其他关联数据流。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Entonces, cuando yo nos hemos unido, tenemos Solo había dos servicios en Uber. Uno se llamaba despacho, escrito en Node.js y la API escrita en Python. En ese tiempo El servicio de despacho se encargó de todo tráfico de pasajeros y conductores y protocolo Entonces fue suficiente simple. Fue así llamado 4 segundos protocolo ping, que siempre que se proporcione en perfectas condiciones sistemas. ¿Y cuándo? El viaje ha terminado, nosotros datos pasados ​​ a la API, que lo procesó todo Después del viaje: pagos, recibos y el resto.
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 正是在这种背景下，RT API（实时 API）应运而生。它的首要目标是将底层的全部内部微服务与上层移动端应用程序彻底解耦并抽象开来；与此同时，我们需要彻底革新通信协议，从原先简陋的 4 秒固定轮询机制，转向一种既具备规范 REST API能力、又支持服务器到客户端双向持久连接的混合通信架构。我们将其称为服务端推送协议（Push Protocol）。之所以必须这样做，是因为我们的出行应用本身高度依赖动态上下文，物理现实世界中任何细微的变化在短短几秒钟内都会频繁发生。因此，只要物理世界出现任何状态变迁并触发更新，我们就必须极度高效地将最新状态实时推送并同步给乘客与司机双端。RT API 是全公司 QPS（每秒请求数）吞吐量最高的核心网关服务之一。最初的许多年里，我们沿用了 Node.js 与 Python 技术栈，因为在那个历史发展阶段这是最自然的工程选型；但随着业务规模扩张，我们随后使用 Go 语言对整个系统进行了彻底重构。直到今天，它依然是整个 Uber 内部吞吐指标最高、承载流量最顶峰的服务之一。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Entonces nació RT API, abstraer todo servicios internos y aplicación móvil y también cambiar protocolo de simple 4- un segundo para tal, donde tenemos tanto una API REST como conexión desde el servidor al cliente. Nosotros Lo llamó empuje- protocolo, porque nuestra aplicación es muy dinámico, y eso es todo. cambia cada unos segundos. Por lo tanto, necesitábamos de manera eficaz estado de actualización aplicación como para pasajeros, así como para conductores, tan pronto como nosotros conseguimos unos nuevos Actualización, solo algo cambios en el mundo físico. Él fue uno de los servicios con el más alto indicador QPS y Durante años nosotros Se utilizó Node.js y Python, porque fue una selección natural En ese tiempo. Pero más tarde lo reescribimos para Ve, y sigue siendo uno de los nuestros servicios con el indicador más alto QPS en Uber.
-
-</details>
-
-### 微服务爆炸、治理挑战与平台化重塑
-
-**Gergely Orosz**: 我想很多听众在听到“2015 年左右 Uber 竟然只有两个服务”时一定会大感意外。毕竟，业界人尽皆知 Uber 是微服务架构浪潮中最著名的代表范例之一，此前 Thuong 也曾做客本播客聊起过这段历程。关于微服务究竟是如何在公司内部如雨后春笋般爆发的，以及站在你的视角来看，服务数量在短时间内呈现几何级数暴增究竟意味着什么，你能否为我们还原当时的场景？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely Orosz**: Creo que los oyentes lo harán Sorprendido de escuchar: " Oh, en 2015 o sobre eso en Uber Solo había dos servicios "Después de todo, Uber es famoso. el auge de los microservicios, y Thuan estaba en él. podcasts. Él es un poco me lo contó, pero ¿podría usted, por favor? recuerda cómo surgieron ¿Estos microservicios? Y con tu punto de vista, que significaba repentinamente para conseguir esto ¿Número de servicios?
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 确实如此，业内有大量的技术博客和讨论都在聚焦这一历史进程。就像我刚才提到的，在我刚入职时，核心就只有那两个庞大的服务。如果回看当年的大环境，公司正处于超高速狂飙突进的超高增长阶段（Hyper-growth Phase）：我们几乎以极高的频次连续进入不同国家的新兴市场，全球业务版图疯狂铺开，出行领域的客运产品线急速扩展，不久后又全力孵化并上线了 Uber Eats 外卖业务，其增长曲线同样异常陡峭。在那种业务背景下，全公司迫切需要一套标准机制，让各个业务研发团队能够以极致的速度独立自主地开发并上线任何功能特性，唯有如此才能匹配业务规模扩张的惊人步伐。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Sí, creo que hay muchos. blogs y muchos La gente está hablando de ello. . Entonces, cuando yo se unió, ya sabes... Como dije, tenemos Solo había dos servicios . Si recordamos aquellos tiempos fase de hipercrecimiento , constantemente entraron en los mercados nuevos países, amplió la cartera productos en el campo transporte y más tarde lanzó Uber Eats, que también se desarrolló. A nosotros era necesario mecanismo para que los equipos podría muy rápidamente crear cualquier funcionalidad. Para responder la escala con la que El negocio creció.
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 因此，在那个阶段，我们在底层服务基础设施上进行了大量重度投资，目的就是让每个业务团队能够极其低门槛地完成服务的快速脚手架搭建、指标采集埋点、链路分布式追踪、事件监听接入、全方位可观测性监控以及自动化持续部署——覆盖整个生命周期的全套基础设施工具。在那个时代，开源社区和商业市场上并没有现成成熟的开箱即用软件方案能够直接支撑如此宏大的业务吞吐规模以及如此剧烈的功能迭代速率。因此，大量底层的支撑工具与平台组件在当时都必须由我们自己从零手写打造。这种工程自治的推力直接促成了一段服务爆发期，我们的服务拓扑在极短的时间内便从最初的区区几个服务，急剧膨胀到了数千个微服务。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: Atrás somos muchos invertido en servicio infraestructura para Los equipos lo tuvieron fácil servicios de construcción, métricas, seguimiento, escucha, observación, despliegue—todos esta gama de tareas. En ese momento no había muchos ya hechos soluciones de software para tal escala y tal velocidad de cambio, que teníamos. Y fue muchas cosas que nosotros entonces fue necesario Constrúyelo tú mismo. Esto creó un período crecimiento rápido, cuando nos mudamos de varios servicios a miles.
-
-</details>
-
-**Uday Kiran Mendis Shetty**: 大约在 2018 到 2019 年期间，我们深刻意识到了无序蔓延的弊端，开始着手全面推行标准化治理。我们将后端编程语言收敛收口，确立以 Go 和 Java 作为全公司的主要核心语言；我们对老旧的技术栈进行了深度的现代化升级，并投入了巨大精力去梳理重塑架构分层，深入思考如何进行真正的平台化沉淀。经过多年持续深耕订单履约平台体系，我们在实践中成功将分散破碎的服务聚合收敛到了几个核心平台中。事实上，即便是今天，我们的微服务总量相比当时已经保持在一个非常稳定且受控的数量级，尽管在此期间 Uber 的整体业务规模与交易量又扩大了整整 10 倍，并且我们孵化并支撑了远比过去丰富多元的产品矩阵。正是得益于长期的平台化战略与持续的技术底座投资，我们今天依然能够以统一的全球化技术栈平稳运行在所有开展业务的国家与地区。我们拥有众多横向贯通的通用技术平台，通过标准统一的协作工具集同时为网约车移动出行（Mobility）与外卖配送（Delivery）等所有业务垂直方向提供稳定高效的支撑；这也赋予了我们极速孵化并上线全新业务垂直领域的核心竞争力，因为这套共享底座已经沉淀得足够深厚。
-
-<details>
-<summary>Original English</summary>
-
-**Uday Kiran Mendis Shetty**: En algún momento entre 2018 y 2019. años nosotros estandarizamos nuestro lenguajes de programación, elegir Go y Java como principal, modernizado pila tecnológica y mucho tiempo dedicado niveles arquitectónicos , pensando en cómo construir una plataforma . A lo largo de los años, trabajando a través de nuestra plataforma cumplimiento de pedidos, en realidad lo somos redujo el número servicios a varios. Incluso ahora tenemos aproximadamente lo mismo número de servicios, Aunque nuestro negocio ha crecido 10 veces, y nosotros creamos significativamente más productos. Gracias a la plataformización y años de inversión, nosotros todavía usar único global pila tecnológica en todos los países donde Estamos trabajando. Hay muchos plataformas que servir a todos direcciones de movilidad y entrega para a través de la articulación herramientas y esto nos permite lanzar nuevos vertical, porque somos muchos
-
-</details>
-
-<!-- chunk 2/12 -->
-
-### 优步工程团队的爆发式增长与全球化布局
-
-**主持人**：……多年来在平台建设方面的投入。您能否讲讲您刚加入优步时，工程团队的规模是怎样的，后来又是如何壮大的？因为对于外界的人来说，似乎直到最后才真正意识到这种增长的惊人规模。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: ...invested in building platforms over the years. Could you tell me when you joined, what the Uber engineering team looked like and how it grew? Because it seems people on the outside didn't fully realize the sheer magnitude of this growth until later on.
-
-</details>
-
-**嘉宾**：我刚加入优步时，全公司大概只有600名工程师，当时整个Marketplace（核心撮合交易平台）团队也只有大约50到60位专家。在接下来的几年里，随着业务的极速扩张和流量的爆炸式增长，我们的工程团队迅速壮大到了数千人。到了2019至2020年，我们开始在全球不同地区大举扩张。现在，我们在全球拥有12个技术研发中心，几乎遍布我们业务开展的每一个大洲。这有助于我们针对超本地化（hyperlocal）市场打造定制产品，其中一些本地创新随后又在全球范围内被推广和落地，扩展到所有能够支持此类功能的市场。我认为这种布局不仅让我们能够吸引来自世界各地的顶尖人才，打造高度本地化的特色产品，同时还能支撑一套统一的全球通用技术底座。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: When I arrived, there were approximately 600 engineers in total, and the entire Marketplace team at that time consisted of about 50 to 60 specialists. Over the following years, driven by business expansion and massive traffic growth, we grew by several thousand engineers, and in 2019–2020 we began expanding into different regions. Now we have 12 global tech hubs across nearly the entire world, on every continent where we operate. This helps us build products for hyperlocal markets, some of which are later scaled globally wherever we can deploy such functionality. I believe this gives us the opportunity to attract talent from all over the world, create specialized local products, and support a single global technology stack.
-
-</details>
-
-**主持人**：说到产品研发和技术栈：您过去一直负责平台工程，现在也依然在平台团队，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: By the way, regarding product development and tech stacks: you worked and are still working on the platform team, right?
-
-</details>
-
-**嘉宾**：是的。至少在我任职的前十年里，我虽然在多个业务线轮转过，但大部分时间都倾注在平台领域：开发者平台、面向工程师的AI Agent、面向公司其他业务部门的AI Agent，在此过程中我也参与了一些面向最终用户的AI项目。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Yes, well, at least during the first 10 years, though I worked across various business lines, I spent most of my time on developer platforms, AI agents for engineers, AI agents for the rest of the company, and along the way I also worked on some user-facing AI initiatives.
-
-</details>
-
-### 自研基础设施的黄金时代：从 RTAPI 到 UOwn 与 M3DB
-
-**主持人**：您能带我们回到2015年，讲讲当时优步内部工具的演进过程吗？因为很多人当时都非常惊讶于优步竟然拥有如此庞大且自成体系的自研工具链。大家都听说过RTAPI，但其实还有很多其他的核心基础设施，比如Morpheus、Edge Gateway等。您能否回顾一下2015到2016年间的情况：如果一名工程师加入优步，他们当时使用的是哪些工具？这些工具又是如何被研发出来的？我这里指的当然不仅是移动端工程师主要使用的工具，还包括更广泛的基础设施。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Can you take us back to 2015 and talk about how internal tooling evolved at Uber? Because people were often surprised seeing just how many proprietary internal tools we had. People talked about RTAPI, but there were other things like Morpheus, Edge Gateway, and more. Could you tell us what it was like in 2015–2016: if an engineer joined Uber, what tools did they use and how were they developed? I don't just mean the primary ones that most of our mobile engineers worked with, of course.
-
-</details>
-
-**嘉宾**：确实如此。我认为在那段时期，考虑到我们所面对的庞大业务规模以及极快的增长速度，市场上几乎没有任何开箱即用的现成商业产品能够满足我们的要求。因此，除了前面提到的RTAPI和Edge Gateway之外，我们还必须自主构建许多系统——比如一个名为UOwn的服务所有权系统，它能让公司内的任何人立即确认某项特定功能或服务的归属负责人。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Yes, definitely. I think back in those days, considering the sheer scale and the speed at which we were growing, there were very few off-the-shelf products that could serve our needs. So besides RTAPI and Edge Gateway which were mentioned, another system we had to build was called UOwn, which allowed anyone in the company to determine who owns a specific feature or service.
-
-</details>
-
-**主持人**：这与服务治理和监控很像，对吧？当工程师处于值班（on-call）状态时，比如一旦线上发生故障，可以立即查出哪个团队负责、谁在值班等等，是这样吗？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: It was similar for services, right? And you could check this while on call—for instance, in the event of an outage or failure, you could immediately find out which team is responsible for it, who is on duty, and so forth, right?
-
-</details>
-
-**嘉宾**：完全正确。而且随着工程团队人数的指数级增长，我们还必须构建一个无缝衔接的一体化系统，把我们所有的工程方案设计、产品规格说明书等技术文档统一汇集到一个地方。同时，我们还必须打通并汇总所有的线上突发事件（incidents）。当时我们极度重视事故的复盘与处理机制，深入分析每一次故障并从中总结改进经验，为此我们自研了许多非常优秀的故障管理工具。
-
-我认为最严峻的技术挑战之一在于指标监控系统。早在2015至2016年，我们每秒需要摄入和处理的高基数监控指标就已逼近5亿条。当时市面上根本没有任何一个成熟的现成时序监控系统能够承受这种级别的吞吐量和基数要求。正是这种极端的业务压力直接催生了M3DB的诞生。后来M3DB全面开源，围绕它甚至成立了一家商业化公司。M3DB使我们拥有了处理如此庞大指标规模的能力。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Yes, definitely. And with the rapid growth rate of engineering headcount, we also had to create a seamless system for our engineering design docs and product RFCs, bringing them all together into a single place. We also had to work on centralizing all of our incidents in one place. We were intensely focused on how we processed incidents and what post-mortem lessons we drew from them, so we built a lot of really solid tools for this.
-
-I think one of the most difficult challenges was metrics. Even back in 2015–2016, we had to handle close to 500 million metrics per second with very high cardinality. There was simply no off-the-shelf metrics system that we could use at that volume. This led to the creation of M3DB, which was later released as open-source software, and an entire commercial company eventually formed around it. It allowed us to build the tooling required to process the massive volume of metrics we had.
-
-</details>
-
-### 从 Michelangelo 到 Cadence：重塑机器学习与工作流编排
-
-**嘉宾**：此外，我们还必须自研端到端的全生命周期机器学习平台，因为我们线上同时运行着数百个各类型的机器学习模型。这个平台需要覆盖从特征工程、模型构建与训练，到模型监控与在线推理服务的整个生命周期。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: We also had to create our own end-to-end machine learning platform, because we had around hundreds of machine learning models in production. It had to cover the complete lifecycle from feature engineering and model training to monitoring and online serving.
-
-</details>
-
-**主持人**：这就是著名的 Michelangelo（米开朗基罗）平台，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: This is Michelangelo, right?
-
-</details>
-
-**嘉宾**：对，就是 Michelangelo。例如就在几个月前，我们还对外开源了我们的深度学习框架以及 Michelangelo 基础设施的一部分组件。正如大家所见，我们在底层构建了大量扎实、强大的核心基础设施积木。
-
-另一个极具代表性的自研工具是 Cadence。当你思考某些长生命周期的业务流程编排时——比如持续多日的司机入驻流程（driver onboarding），或者某种跨周期的CRM营销活动——你会发现许多工程师过去常常针对系统的容错、一致性和状态管理去重复开发各自的Ad-hoc解决方案。为了彻底解决这一通用痛点，Cadence应运而生。它专门用于管理长周期的有状态分布式工作流，后来也完全对外开源了。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Michelangelo, exactly. And for example, just a few months ago, we open-sourced our deep learning platform and parts of the Michelangelo infrastructure. So there you have it: a lot of very good, robust foundational building blocks.
-
-Another very interesting tool is Cadence. If you think about certain long-running workflows—for instance, processes that last several days like driver onboarding or multi-stage CRM campaigns—you could see many engineers implementing their own ad-hoc solutions for reliability and state management. This problem gave birth to Cadence, which orchestrates long-running business processes and was later open-sourced as well.
-
-</details>
-
-**主持人**：我想业界可能较少有人直接熟悉 Cadence，但有非常多的人都知道 Temporal，对吧？Temporal 要么是深受 Cadence 的启发，要么其核心理念完全承袭自 Cadence。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I think fewer people might know Cadence directly, but many know Temporal, right? Which was either inspired by Cadence or inherited most of its core ideas.
-
-</details>
-
-**嘉宾**：我不能百分之百确定它是不是直接由 Cadence 开源演化而来，但两者确实有极大的渊源与共通之处——它就像是 Cadence 在优步外部的技术延伸与商业化演进，解决的正是 Cadence 在优步内部所解决的核心问题。这批创始人敏锐地察觉到了整个行业对这类基础设施的巨大真实需求，于是离开优步并在更大的市场空间中将其扩展开来。
-
-但我想说明的核心模式是：当年在那种极端的规模下，有太多基础设施组件是业界没有现成方案、我们被迫从零自研的。而随着时间的推移，整个外部软件行业也在飞速发展成熟。如今，我们在技术选型上更加灵活：只要看到有独特的内部需求且外部无法满足，我们就自研；只要市面上有成熟优秀的产品，我们就直接采购；而一旦我们研发出了有价值的技术，并且它能对整个软件工程界产生积极影响，我们就会尽可能选择将其开源。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: I'm not even entirely sure if it was a direct fork of open-source Cadence, but they share a tremendous amount in common—it is essentially an external evolution of what Cadence is and does inside Uber. The founders saw that there was a genuine industry-wide need for something like this, so they went out and scaled it well beyond Uber.
-
-The general pattern I want to highlight is that back then, given our scale, there were so many things we had to invent from scratch. Over the years, as the broader industry matured, our strategy evolved. Where we have unique, unmet needs, we build; where third-party solutions exist, we buy; and when we build something novel that is valuable to the rest of the industry, we strive to open-source it whenever possible.
-
-</details>
-
-### 特性开关、多方市场实验与以“城市”为核心的基础设施设计
-
-**主持人**：是的，我认为还有两款工具非常值得一提，因为我刚才正好回想起来：其中一个是 Morpheus。它是专门为优步深度定制打造的，与内部系统深度打通。工程师可以直接进入平台配置并启动实验，实时查看数据反馈。它不仅是一个实验平台，还与移动端各项功能特性紧密结合。在业务迅速扩展到如此多国家的背景下，平台必须提供高质量的配置中心，无论是用来配置后端微服务，还是管理特性开关（feature flags），抑或是支撑大规模科学实验。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yes, and I think two more tools are worth mentioning because I just recalled them: one of them is Morpheus. It was built specifically for Uber and deeply integrated across the board, right? You could go there, launch experiments, and immediately observe results. It was an experimentation platform deeply integrated with mobile features. With operations expanding into so many countries, you truly needed a top-tier configuration platform, whether for configuring backend services, managing feature flags, or driving experimentation.
-
-</details>
-
-**嘉宾**：没错，所有的功能上线都要经过特性开关管控，所有的策略调整都要经过严格实验。由于优步本质上是一个双边乃至三边撮合市场，系统的动态复杂性极高。因此我们的实验绝非简单的单体A/B测试，我们还大量采用了轮替实验机制（switchback experiments）。我们必须构建一整套兼顾实验编排与核心指标度量的严密系统，并且要对数据分析的统计效能进行深度把控，确保分析结果绝对真实可靠，能够直接作为关键业务决策的数据基石。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Exactly, so everything goes through feature flags and through experimentation. Because we operate a two-sided or three-sided marketplace, the dynamics are quite complex. This isn't just simple A/B testing; we also rely heavily on switchback experiments. We had to build an experimentation and metrics platform, as well as rigorous analytical pipelines, so that the conclusions we drew were statistically sound and trustworthy enough to guide major business decisions.
-
-</details>
-
-**主持人**：我记得当年大家总是在讨论，为什么优步非要自己重新造一套特性开关系统？但后来仔细一想：你能找出市面上任何一个将“城市”（city）作为一等公民对待的第三方开关产品吗？在优步的业务哲学与架构设计中，“城市”是一等实体（first-class citizen），其重要性不言而喻。我们的很多工具都是天然以“城市”为维度进行分流和统计的——例如在指标基数方面，每个城市都拥有其独立的指标集合。这时候你就会明白，外界其他公司根本没有遇到过这样奇特而严苛的约束条件，在那种庞大规模下，没有任何外部方案能直接套用。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I remember people always asking why we had to build our own feature flag system. But then you realize: show me a third-party solution that supports cities natively. In fact, cities are first-class objects at Uber; they are critical. Many of our tools use cities, for example, for cardinality—each city has its own metrics—and then you begin to realize that nobody else faced those peculiar constraints. Nobody else encountered them at such a massive scale.
-
-</details>
-
-**嘉宾**：一点没错。“城市”这一维度在我们的技术基础设施中根植得极深。举例来说，对于某些最为核心的系统关键服务，我们甚至直接按照“城市”来进行底层的数据分片与架构隔离（sharding by city）。我们把系统流量按城市进行负载均衡与分级隔离，以便对不同层级的城市施行精细化治理。即使在今天，在我们承接流量的所有区域中，所有城市的流量路由也都是严格映射到特定物理集群的。在发生灾备或异常时，我们可以在任何时刻平滑地将某个城市的全部流量动态切换到另一个可用区域；并且我们在部署层拥有逻辑部署分组，集群入口流量会定向路由到对应的容器组。当然，这种严苛的隔离策略并不是应用在所有服务上，我们只对那些真正需要这种极高分片粒度和极端可用性保障的核心服务实施。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Yes, definitely. The city dimension is quite interesting and deeply embedded in our infrastructure. For instance, for some of our mission-critical services, we even perform sharding by city. We partition and distribute traffic loads by city to handle different tiers of cities, because we need to ensure that across all regions where we serve traffic, cities are routed to specific target regions. We can dynamically re-route a city to another region at any given moment. We also maintain logical deployment groupings where cluster traffic is directed to specific container pools. We don't do this for every single service, but strictly for those critical services where we require this exact level of sharding, isolation, and fault tolerance.
-
-</details>
-
-**主持人**：关于另一个系统我想请教一下，如果我没记错的话，我们当时一直在使用，并且……
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Another system I'd like to ask about, which if I recall correctly we used and which...
-
-</details>
-
-<!-- chunk 3/12 -->
-
-### 从微服务到 Monorepo：DevPod 的诞生与演进
-
-**Host**: 据说 DevPod 大概是在 2017 年研发出来的，在当时这可以说大幅领先于整个行业。它当时是如何出现的？后来又经历了怎样的演变？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Parece ser desarrollado en 2017 año, es DevPods, y en ese momento ella era mucho por delante de la industria. ¿Cómo apareció en? ¿Qué es? ¿Transformado?
-
-</details>
-
-**Guest**: 是的，我想确实是这样。DevPod 出现的背景，与我们之前提到的微服务数量剧增直接相关。最开始的时候，我们采用的是微仓库（micro-repositories）架构，每个微服务都拥有自己独立的代码仓库。而那个时候，业内完全没有任何标准化的构建系统。每个服务都各搞一套，我们内部至少有两到三种构建系统、两到三种测试体系。甚至对于核心基础设施团队来说，想要更新一些通用库都会变得极其困难，因为必须逐个访问所有微服务去挨个执行升级。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí. Mmm, creo que sí. Antecedentes de DevPod está relacionado con el hecho de que ya hablamos de aumento en el número microservicios. Al principio teníamos microrepositorios, donde cada servicio tenía el suyo propio repositorio propio, y en ese momento tenemos no había ningún estándar sistemas de ensamblaje. En cada servicio fue algo propio, teníamos al menos dos o tres sistemas de ensamblaje, dos-tres sistemas pruebas, e incluso equipo central fue muy difícil cuando queríamos actualizar bibliotecas, paseo en todos los servicios y realizar una actualización.
-
-</details>
-
-**Guest**: 因此，大约在 2017 至 2018 年前后，我们转变了策略，全面过渡到了单体代码库（monorepo）。虽然底层依然是微服务架构，但所有这些服务都统一从 monorepo 中进行部署。我们按编程语言各划分了一个 monorepo：一个 Go 仓库、一个 Java 仓库、一个 iOS 移动端仓库、一个 Android 仓库等等。然而，随着代码库的规模越来越庞大，在本地笔记本电脑上拉取、构建并配置整套开发环境变得异常困难，工程师还要频繁去解决各类本地环境配置引发的问题。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Por lo tanto, alrededor de 2017-18 años cambiamos nuestro estrategia de transición a monorepositorios, aunque lo sea microservicios, pero todos se desplegaron los servicios de estos monorepositorios. En solo éramos uno de nosotros monorepositorio en cada idioma, así que tenemos era un monorepositorio para Go, uno para Java, uno para dispositivos móviles iOS, uno para Android, etc. Entonces, cuando la escala este repositorio estaba consiguiendo suficiente grande, era suficiente difícil de empezar colección, así como configurar todos estos sistemas en computadora portátil local, además, era necesario para resolver todo tipo de problemas con ajustes.
-
-</details>
-
-**Guest**: 回过头来看，我们当时构想的 DevPod 本质上就是云端开发环境，而且可以按需任意创建。我们为每个语言的 monorepo 都量身定制了专门的 DevPod。例如，如果我主要在 Java monorepo 中工作，我就会创建一个预先缓存了整套构建系统的 Java 版本 DevPod。这样一来，编译构建速度大幅提升。而且这些环境直接运行在云端服务器上，其性能远比工程师手中的笔记本电脑更加强悍。这就让我们在代码构建和自动化测试的时间上能够提供非常可靠的 SLA 保障，大家也再也不用为环境配置操心，因为我们可以把所有必要的依赖和工具全部预装好。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Atrás asumimos esto algo como DevPod es entornos de nube desarrollos, y pueden ser tener en cualquier cantidad. Tuvimos un DevPod para cada monorepositorio. Entonces si trabajo principalmente en Java-monorepositorios, yo estoy creando una versión Java de DevPod, que almacena en caché todo sistema de ensamblaje. Me hago más rápido colecciones. Esto funciona en máquinas en la nube que incluso más poderoso que portátiles. Así que tú puedes tener mucho buenos acuerdos de nivel de servicio (SLA) en cuanto al tiempo montaje y pruebas, y no necesitamos preocuparse por problemas con configuración, así que ¿qué podemos hacer? Instalar todo necesario herramientas preparadas.
-
-</details>
-
-### AI 时代的新赋能：从开发者工作区到 Mega-DevPod
-
-**Guest**: 更有意思的是，随着人工智能时代的到来，智能体（Agents）同样需要类似的工作空间和云端环境，而我们早已将这套架构落到了实处。我们甚至构建了一个聚合所有仓库的“Mega-DevPod”，让 AI Agent 能够跨不同的代码库无缝创建 PR。它配备了适配各类仓库的所有必要工具，以便智能体在任何仓库中都能准确感知完整的上下文。这同时也促使我们在仓库的根目录下建立了 `agents.md` 和 `cloud.md` 规范，因为我们的构建和测试流程此时已经高度标准化。只要我们在顶层维护好这些配置文件，绝大多数团队就能立刻享受到显著的便利，根本无需深陷到各个具体模块的繁杂配置中。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Y ahora lo interesante es que con el advenimiento de la era inteligencia artificial incluso a los agentes necesito unos similares espacios de trabajo y entornos de nube y lo hicimos usar. Nosotros también creó un "mega-DevPod" con todos los repositorios, para que mis agentes puedan crear PR para diferentes repositorios. Lo tiene todo herramientas para trabajar en cualquier repositorios para ver el contexto en cualquiera de ellos. Él también nos ayudó crear agents.md y cloud.md en la carpeta superior repositorio, porque ahora tenemos estandarizado montaje y pruebas. Tan pronto como lo hagamos archivos de configuración nivel superior, la mayoría de los equipos recibir significativo benefíciese de inmediato. A ellos no hay necesidad para profundizar en cada configuración módulo.
-
-</details>
-
-**Guest**: 此外，在云端开发环境中，所有 AI 开发相关的 Pod 工具都是默认预装好的。当你登录进入开发环境时，甚至完全不需要手动安装 Cloud Code、Code X 或其他开源工具，它们早已开箱即用。这极大地方便了非工程技术人员，任何人在公司内部都能秒级拉起一个 DevPod，并立即上手使用 Cloud Code 或 Code X 开展工作。早期在云端开发环境上的战略布局确实带来了巨大的红利。多年来在基础平台上的持续投入，有力地支撑了我们今天在 AI Agent 技术上的演进；我们过去为了减轻工程师负担而打造的基础设施，如今也自然而然地简化了 AI Agent 的执行任务。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Y en entorno de desarrollo todas las herramientas del pod de desarrollo la IA se instala mediante por defecto. Por lo tanto, puedes ir a tu entorno de desarrollo. Tú incluso no hay necesidad instalar Cloud Code, Código X o código abierto. Ellos ya está en tu entorno desarrollos. Esto es significativamente simplificado incluso para no ingenieros en empresas de creación de desarrolladores cápsula y arranque instantáneo trabajar con Cloud Code o Code X. Sí, creo que sí. La presencia de nubes entornos de desarrollo en una etapa temprana ayudó mucho. Creo que los años inversión en las plataformas también son muy nos ayudó en desarrollo de agentes tecnologías, porque poder usar todo creado por nosotros para hacer el trabajo más fácil ingenieros, así es auto-simplificante tareas para nuestro agentes.
-
-</details>
-
-### 探索当下的技术架构：Uber 的 AI 基础设施演进
-
-**Host**: 在我们继续深入探讨当前现状之前，我想顺着这个话题多聊几句，因为很多技术脉络是环环相扣的。你们为基础平台和工具链做了大量开创性的建设，其中许多还是专门为 Uber 量身定制的。聊完了这些历史背景，现如今整体的架构版图又是怎样的？目前的开发生态是什么形态？你们主要使用哪些工具？能否为我们概括介绍一下你们专门为 AI 铺设的基础设施底座，详细讲讲你们究竟构建了什么，以及背后的核心动因？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Me gustaría un poco para hablar de ello, antes de continuar hasta el día de hoy, porque creo que mucho las cosas están conectadas entre sí tú solo. Fue creado tantas cosas para plataformas y herramientas, a menudo específicamente para Uber. Pero, habiendo discutido esto, ¿qué tal se ve todo hoy? ¿Qué aspecto tiene? ¿Desarrollo actual? ¿Qué herramientas utilizas? Tal vez podrías danos un breve resumen inspección de cimientos, que pusiste específicamente para IA y dime exactamente qué tú lo creaste y por qué.
-
-</details>
-
-**Guest**: 首先，特别是在人工智能领域，我们在非常早期就清楚地意识到：行业技术格局变化极快，底层硬件供给与前沿模型都在以惊人的速度迭代。因此，我们希望投资构建一组正确的基础积木，使其不绑定于任何特定的硬件架构或具体的模型厂商。这样无论外部环境如何变迁，我们都能极其轻松地在不同模型以及硬件解决方案之间自由切换。例如，在 2022 年底至 2023 年初 ChatGPT 刚问世时，我们便迅速启动了模型网关（Model Gateway）的研发。我们打造的这款模型网关，对外提供与 OpenAI 或 Anthropic 完全兼容的统一 API。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: En primer lugar, especialmente en en el mundo de la IA, estamos muy al principio entendió que el paisaje está cambiando rápido, hardware provisión y los modelos también son rápidos están actualizados. Nosotros quería invertir en construcción correcta bloques que no son depender de equipo o modelos específicos. De modo que, independientemente de cualquier cambio que podría fácilmente cambiar entre diferentes modelos y soluciones de hardware. Nosotros, por ejemplo, comenzó a trabajar en puerta de enlace del modelo tras la aparición de ChatGPT a finales de 2022—en principios de 2023. Entonces creamos puerta de enlace modelo, que proporcionado por OpenAI-compatible o API compatible con Anthropic.
-
-</details>
-
-**Host**: 抱歉打断一下，那是在 2023 到 2024 年期间，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Lo siento, eso fue ¿2023-2024, verdad?
-
-</details>
-
-**Guest**: 没错，是在 2023 年并一直延续到 2024 年初。当 ChatGPT 以及一系列 GPT 模型发布之后，我们迅速明确了目标：必须让全公司内部的所有业务团队都能以最低门槛接入模型、构建智能体。因此，我们推出了模型网关，它将底层的全部复杂性彻底封装起来，并在全局统一注入了企业的安全审计、合规策略以及端到端的全链路可观测性。这样一来，工程师只需指定组织 ID 或项目编号，就能在不同的模型版本或不同供应商之间任意切换，亦或是直接访问各类开源模型。其机制表现为一个路由选择层，请求统一打到网关，再由网关动态分发至目标系统——无论是彼时的 ChatGPT 还是其它同类模型。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, en 2023 y más allá principios de 2024, cuando ChatGPT y modelos lanzados GPT, somos rápidos entendimos lo que queremos para que sea más fácil para todos a los equipos de la empresa uso y creando agentes en basado en estos modelos. Así que teníamos una puerta de entrada modelos, que escondió todo complejidad, proporcionando con estas son todas nuestras actividades seguridad y política, y también completo visibilidad de los procesos. Así que podrías cambiar entre diferentes modelos o diferente proveedores de estos modelos, solo usando ID organizaciones o proyecto para obtener acceso a cualquiera de modelos abiertos. Esto funcionó como opción modelos que rumbo a la puerta modelos, y él ya dirigió la solicitud a el sistema requerido— ya sea ChatGPT en ese tiempo u otro similar modelos.
-
-</details>
-
-### 基于 Michelangelo 的生成式 AI 平台与 AI Guard
-
-**Guest**: 值得一提的是，这个系统完全是构建在 Michelangelo 平台之上的。在此之前，我们基于 Michelangelo 开发了专门的生成式 AI（Gen AI）产品套件。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, y lo fue construido sobre la base de el mismísimo Miguel Ángel. Atrás creamos un producto Gen IA basada en Miguel Ángel.
-
-</details>
-
-**Host**: 噢，Michelangelo，这就是 Uber 著名的机器学习平台，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Oh, Miguel Ángel, esto es de ellos plataforma de máquina aprendizaje, ¿verdad?
-
-</details>
-
-**Guest**: 没错。现在 Michelangelo 已经成为了全公司生成式 AI 的核心底座。你在 Michelangelo 上创建一个生成式 AI 项目，完成各项配置，并挑选所需的模型。随后你会获得一个唯一的项目 UID，将其直接注入到你的 Agent 中即可。因此，你能直接复用 Michelangelo 成熟的基础设施，在同一套坚实底座上开展 AI 模型评估及各项扩展能力的构建。回过头来看，这是一项非常具有前瞻性的早期投资，后来为我们带来了巨大的战略红利。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, y ahora en la plataforma de Miguel Ángel es set de base para IA generativa. Estás creando un proyecto Gen AI en Miguel Ángel, configurarlo y elige el que necesitas eres una modelo. Entonces tú obtienes algo único el UID del proyecto que puede uso para sus agentes. Por lo tanto, tú tienes el mismo infraestructura Miguel Ángel para empezar crear específico para la IA calificaciones y otras cosas en el mismo cimientos. Mirando hacia atrás, yo creo que eso fue todo bastante temprano inversión que luego trajo beneficio significativo.
-
-</details>
-
-**Guest**: 关于 Model Gateway，我可以再简要梳理一下它的演进过程。那是在 2023 年底，随着第一批大语言模型（LLM）集中涌现，我们敏锐地察觉到公司内部各个业务团队都渴望在不同场景中应用这些技术，因此我们希望最大程度地简化他们的接入流程。于是我们将其作为 Michelangelo 平台上的一个新组件来实现，供各团队进行灵活定制。需要说明的是，Michelangelo 这套机器学习平台早在 2015 至 2016 年间就已经诞生了，也就是说它的建立远远早于大语言模型时代的到来。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: ¿Qué es Model Gateway? Puedo hacerlo una breve descripción general de lo que creamos. Él fue a finales de 2023 año en que apareció primer conjunto de LLM. Nosotros rápidamente se dio cuenta de que muchos internos los equipos quieren usa esto para diferentes propósitos, y nosotros quería maximizar simplificar su trabajo. Esto se construyó sobre plataforma de Miguel Ángel como otro componente donde ellos pueden personaliza el tuyo. Y Miguel Ángel, para para recordarte, esto la plataforma de aprendizaje automático creada alrededor de 2015-2016 años. Es decir, ella fue creado mucho antes de la llegada del LLM.
-
-</details>
-
-**Host**: 确实如此。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Así es.
-
-</details>
-
-**Guest**: 是的。目前我们在 Michelangelo 内部已经沉淀了一整套生成式 AI 组件。尽管目前我们正在研发的大量前沿能力尚未对外开源，但我们正在积极针对生成式 AI 领域开展多项技术演进。而 Model Gateway 正是这一系列成果中的先驱产品。在最开始的初始版本中，我们还没有健全的中介软件和拦截组件，绝大部分能力都是在最近一到两年内逐步补齐的。但对于公司内的任何团队而言，整体接入体验非常统一：他们只需创建客户端，传入在 Michelangelo 中初始化好的项目标识符以及认证凭证，其余的事情就全由平台搞定。我们对外暴露与 OpenAI 或 Anthropic 完全兼容的统一接口，无论是闭源商业模型还是各类开源模型，全部统一收敛在这一网关之后。而在今年，我们率先上线了一项名为 AI Guard 的防护机制。所谓 AI Guard，其核心目标就是严格确保我们绝不会向最终用户泄漏任何敏感机密数据。由于所有流量都必须经过网关这一单一入口，我们得以在这里注入这套中间件，对所有交互请求进行标准化的安全审查与防护拦截。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Y ahora en tenemos un conjunto componentes de IA de generación dentro de Miguel Ángel, y ahora estamos construyendo más muchas otras cosas aún no en la versión con código abierto. Pero estamos trabajando activamente durante muchos desarrollos para el mundo IA generativa. Pero Model Gateway fue el primero tal producto. En la versión inicial en no todos éramos así programas intermedios y componentes, y nosotros parte creada de ellos en el último año-dos. Pero para cualquier equipos en la empresa la experiencia se ve así: ellos crean cliente, proporcionar identificador el proyecto que ellos inicializado en Miguel Ángel, entonces símbolo desafío, y eso es todo. Nosotros proporcionamos una API, compatible con OpenAI o Antrópico. Entonces, todos modelos de todos proveedores, con abierto o escalas cerradas, están detrás de esto puerta. Este año nosotros el primero en añadir eso lo llamamos guardia de IA. ¿Qué es AI Guard? En esencia, queríamos asegúrese de no hacerlo enviamos al usuario ninguno confidencial contenido. Era uno de los caminos, el único el punto de entrada donde nosotros podría agregar esto programa intermedio, que podemos sucesivamente referirse a todos.
-
-</details>
-
-<!-- chunk 4/12 -->
-
-### 统一接入点与开发环境配置管理
-
-**Speaker A**: 这些项目……安全团队有机会参与到所有项目中，制定专门的安全策略或一整套通信规则。针对延迟约束，我们推出了一系列机制，这带来了极大的帮助，确保我们所有的项目在基础层面都遵循相同的标准。因为每个人都需要为每个用户或客户端进行归因。随后，在这一年的开发过程中，我们跟踪了项目和用户的成本。通过建立围绕它的这套基础设施，所有请求都经由它流转，避免了绕过管控的情况发生。这为我们提供了一个统一的入口点，不仅可以做路由，还可以用来做账单跟踪之类的事情。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: los proyectos. Equipo de seguridad tuvo la oportunidad trabajar en todos especial política de seguridad o todo un conjunto de reglas comunicación. Tenemos se lanzan para restricciones de retardo . Esto fue de gran ayuda. Asegúrese de que todos nuestros proyectos tienen mismo estándar niveles básicos. Porque todos realizar atribución para cada usuario or client. Después, desarrollo durante el año, nosotros costos de los proyectos and users. Y pasar por uno infraestructura alrededor de esto. Todos Estoy pasando por esto. lo cual no pasaría Debido a esto. Esto nos da un único punto de entrada para también puedes seguimiento de facturación, cosas así.
-
-</details>
-
-**Speaker B**: 确实如此。能够跟踪账单情况、缓存命中率以及其他任何指标。而且现在，在我们继续推进的过程中，关于模型路由等方面的讨论也很多。我认为这可能是一个非常好的切入点供我们使用，因为我们所有的模型调用都会经过它。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Así es. Poder seguimiento de facturación, nivel de caché y cualquier otro indicadores. Y ahora, cuando nos mudemos Además, están pasando muchas cosas. discusiones sobre enrutamiento modelos, etc. creo Esto podría ser bueno el punto de entrada que nosotros podemos usar, porque todos nuestros modelos pasar a través de él.
-
-</details>
-
-**Speaker A**: 我觉得方向完全正确。为了让工程师能够更轻松地在不同模型之间切换，接下来的关键一步就是简化在不同工具与工作流环境之间的切换。例如，如果我平时使用 Cloud Code，之后又切换到 Codex，我就需要把所有的配置、技能、工具以及插件全部迁移过去。
-
-因此在公司内部，我们将所有这些工具打包封装进一个名为 AI FX（AI 基础组件）的外壳中。它会预先安装在云端开发环境（dev pods）中，也可以安装在本地计算机上，并且我们引入了“角色画像（personas）”的概念。这些角色画像自带了一整套标准插件和技能包，因此任何工程师都无需自行安装繁琐的配置——他们开箱即用，就能获得一套立即可用的技能组合。
-
-正因为我们对所有东西进行了统一封装，所有的配置都由中央集中管理。所以无论你在本地还是在 dev pod 中使用其中哪款工具，配置都是完全同步的。由此，我们能够以中心化的方式维护一套通用配置并推送到所有用户，同时用户特定的个性化参数也会在所有环境中保持同步。这极大简化了日常工作，我们现在拥有了一个统一的工具配置切入点。此外，我们还添加了一行状态提示，用于提供智能建议，并实时跟踪你在当前工具和会话内的消费支出。工程师完全无需手动进行任何显式配置，就能自动享受到所有这些附加能力。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Creo que voy por buen camino. con el fin de Fue más fácil para los ingenieros. cambiar entre modelos, siguiendo el paso fue simplificación alternando entre herramientas (durezas) . Por ejemplo, si yo Yo uso Cloud Code y Luego paso a Códice, lo necesito para transferir todos sus ajustes, habilidades, herramientas, todos los complementos. Entonces, nosotros internamente Vamos a envolver todo esto herramientas en una cáscara llamada IA FX (Fundamentos de IA), que previamente instalado en entornos de desarrollo (pods de desarrollo) o tal vez instalado en local computadora, y tenemos concepto de personas. Entonces, estas personas vienen con un montón complementos estándar y habilidades, así que sea qué ingeniero Ni siquiera es necesario No hay nada que instalar —ellos consiguen conjunto de artículos listos para usar habilidades que pueden ser usar inmediatamente. Porque nosotros Envolvemos todo, a todos. ajustes son guiados centralizado. Entonces incluso si tú usar cualquiera ¿Cuál de las herramientas? localmente o en dev- podi, configuración sincronizado. Por lo tanto podemos centralizado gestionar uno un conjunto de configuraciones, que se extiende a todos los usuarios y cualquier específico para el usuario parámetros sincronizado entre todos entornos. Y de nuevo bueno, eso es muy simplifica el trabajo, por lo tanto que ahora tenemos uno punto de entrada para traspuesta herramientas, y nosotros también añadió una línea indicar dónde podemos brindar asesoramiento y realiza un seguimiento de tu gastos dentro herramienta y sesión. Así que todos estos son cosas adicionales que podríamos agregar sin cualquier explícito configuración desde el lateral ingenieros.
-
-</details>
-
-### 预算层级体系与负责任的资源使用
-
-**Speaker B**: 太棒了。关于支出跟踪，你们现在具体是怎么设计的？作为一名刚入职的工程师，或者假设作为一名资深工程师，我需要关心费用成本吗？这里的成本控制逻辑是什么样的？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Perfectamente. Y sobre seguimiento de gastos, ¿Cómo te acercas? ¿Esto ahora? Como ingeniero, ¿tengo que...? preocuparse si Me acabo de unir, Digamos que, como un anciano ingeniero, ¿debería? conocer los costos, ¿Sobre el costo? ¿Qué hay aquí? ¿lógica?
-
-</details>
-
-**Speaker A**: 你看，我们的初衷是让工程师能够顺畅访问任何可用的工具，同时我们设计了“支出层级（expense tiers）”的概念。在默认情况下，你会获得一定的基础额度，上面还有若干更高的层级。当你接近当前层级的额度上限时，你可以直接提交升级到下一层级的申请，而且只需要团队主管进行一次简单的审批即可。
-
-这样一来，你就可以和项目的成本预算负责人讨论资金使用情况，比如你是如何分配和消耗预算的。这实质上是一次关于负责任使用计算资源的透明对话，对吧？我们绝不想限制工程师的创造力，如果他们正在进行一个合理的重点项目，他们应该能够根据实际需要消耗算力，因为归根结底，我们的目标是最大化业务收益。但与此同时，也必须保证资源被负责任地使用。
-
-因此，我们尽量减少在层级切换过程中的繁文缛节与文书审批工作。工程师可以在我们提供的任何工具中随时查看自己当前层级内的花费以及总体消耗情况。此外，针对不同的受控自主 Agent，我们还划分了不同的层级。对于所有人机交互式的会话层级，我们设定了固定的支出上限；而对于某些后台自主运行的代码编写 Agent，它们则归属于独立的单独层级。通过这种分层机制，我们确保了整个体系的额度与成本能够被轻松治理。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Verás, queremos Los ingenieros tuvieron acceso a cualquier disponible herramientas, y nosotros Tenemos el concepto de niveles. gastos. Entonces para predeterminado usted obtienes una cierta Hay muchos niveles superiores. Cuando te acercas hasta el límite de tu nivel , puedes enviar solicitud para mudarse a siguiente nivel y solo necesitas aprobación simple gerente. Entonces tú puedes discutir con gestor de reembolsos proyecto, por ejemplo, ¿Cómo gastas tu dinero? fondos, y es sencillo conversación sobre responsable usando recursos, ¿verdad? Pero no queremos restringir ingenieros , incluso si ellos están trabajando en algo el proyecto correcto, deben tener capacidad de gastar cuanto necesario, porque al final queremos maximizar Benefíciate de esto. Pero también quieres para asegurarnos de que el uso es responsable. Entonces estamos intentando minimizar cantidad de papel trabajo requerido para cambiar entre niveles, y ellos se verá en cualquier ¿Cuál de nuestros herramientas, ¿Cuántos son? gastar dentro este nivel y en general. Y nosotros también tenemos diferentes niveles para varios controlados agentes. Así que para todos niveles interactivos tenemos un cierto límite gastos. Para algunos nuestros antecedentes agentes de codificación en estamos separados nivel independiente. Por lo tanto, garantizamos, que pueden fácilmente para gestionar todo esto.
-
-</details>
-
-**Speaker B**: 是的，我觉得这非常合情合理。即使我做自己的项目，我也能在限定的额度内清晰感知到各项开销。我理解这套机制的核心思想是避免把 token 浪费在无意义的琐事上，或者在毫不知情的情况下意外消耗掉大量额度。它建立了一种即时的反馈连接，提醒大家这些模型资源并非毫无代价。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, pero creo que esto tiene sentido, incluso si Yo los hago yo mismo. proyectos, lo sabré sobre sus propios gastos en dentro de cualquier el límite que tengo. Y lo entiendo correctamente. que la idea es para no gastar fichas en tonterías que no tienen sentido, o por casualidad no los quemes, sin siquiera saberlo él. Así de simple dar retroalimentación conexión que estas cosas no son son gratis.
-
-</details>
-
-**Speaker A**: 没错。我认为这种正向反馈是非常有益的。我们还有一个名为“成本控制（Cost Control）”的插件，它会在你的整个工作会话期间持续运行，并根据你的实际使用习惯给出个性化的优化建议。它会主动提醒：“嘿，看这里，你在这个项目以及当前会话中已经消耗了这么多费用；这里有一些实用的优化建议，采纳它们可以进一步优化你的成本画像。”
-
-我认为这种机制在管理者与工程师之间促成了非常良性的沟通氛围，工程师也能收到切实有用的反馈，明确了解自己如何更高效地使用预算。在理解上下文窗口控制、合理选择模型尺寸方面，这为我们在实时工作中的探索提供了极大帮助，让工程师能够真正适应这个新时代的开发节奏。我们同样绝不希望看到无效率的算力浪费。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Así es. Creo la presencia de tales comentario útil, y también tenemos Hay un complemento llamado " control de costos", que trabajará durante todas tus sesiones y dará personalizado consejos basados ​​ en su uso. Él dice: "Oye, aquí ¿Cuántos sois? gastar en esto proyecto y esta sesión." Aquí tienes los consejos que necesitas puedes usarlo, para que aún más mejora tu perfil de costos". Y yo Creo que eso es todo. crea un buen discusión entre gerentes y ingenieros y ingenieros también recibir útil reseñas sobre cómo son eficaces están gastando dinero. Creo que es muy nos ayudó con estudiando en tiempo real respecto a contexto, elección tamaño del modelo a ingenieros estaban al tanto del trabajo en esta nueva era. Nosotros nosotros tampoco queremos gasto ineficiente.
-
-</details>
-
-### 构筑 MCP 网关与 API 工具生态自动化
-
-**Speaker B**: 那么，你们基于 MCP 网关（MCP Gateway）在 AI 基础设施方面具体构建并发展了哪些底座？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: ¿Y qué fundamentos tienes? construido o desarrollado con IA a través de ¿Puerta de enlace MCP?
-
-</details>
-
-**Speaker A**: 噢，好的。我想另一个重要的背景是：在 2025 年初的某个节点，随着 Cursor 开始迅速风靡，我们将其接入了内部系统；而 MCP（模型上下文协议）也大约在同一时间作为一项规范问世。我们当时迅速意识到：“嘿，如果我们能以简单标准的形式把所有内部工具完全开放出来，就能够真正指数级释放 AI 的威力。”而且我们不仅可以将它应用于辅助编程，更可以拓展至各类软件工程任务中。
-
-因此，在 2025 年 4 月左右，我们开始着手研发 MCP Gateway——其架构类似于模型网关，是一个面向所有工具的统一接入网关。当时我们所有内部微服务已经拥有非常完善的 IDL 注册中心（IDL Registry），涵盖了无论是使用 Thrift 还是 Protocol Buffers 的服务。由于我们拥有全量的 IDL 规范，我们就可以自动为任意微服务生成对应的 MCP 规范。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Oh sí. Creo que uno más El fondo era En algún momento a principios de 2025 año en que Cursor comenzó marcar popularidad, nosotros Lo conectó, y MCP —esta es una especificación, que fue creado aproximadamente al mismo tiempo tiempo. Y rápidamente entendido: "Oye, nosotros Realmente podemos aumentar potencia IA, abriendo todo nuestro interno herramientas en de forma sencilla". Y entonces podríamos potencialmente usa esto no solo para programar . Pudimos usa esto para todo tipo tareas de software ingeniería. Por lo tanto, alrededor de abril de 2025 año en que comenzamos trabajar en MCP Gateway, ya sabes, como modelos de puerta de enlace. Él una única puerta de enlace para todos herramientas. Nosotros ya tuve uno bueno Registro IDL para todos nuestros servicios, independientemente de si ¿usan? Son Thrift o Proto. Dado que tenemos Especificaciones IDL, nosotros automáticamente generar Especificaciones MCP para cualquier servicio.
-
-</details>
-
-**Speaker B**: 我想向大家确认一下：你们的各个微服务对外发布接口契约时，采用的要么是 Thrift，要么是 Protobuf，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Y yo solo quería La gente sabía: tu Se publican los servicios o Ahorro, o Proto- amortiguadores como contratos, ¿No es así?
-
-</details>
-
-**Speaker A**: 是的。起初我们只使用 Thrift，后来引入了对 Protobuf 的支持。但在过去几年里，所有新增的新服务全部基于 Protobuf 构建；而几年前创建的那些老服务则大多使用 Thrift。当老服务进行架构重写时，各个团队通常都会迁移到 Protobuf。
-
-但无论底层是 Thrift 还是 Protobuf，由于所有 IDL 都统一收录在一个注册中心内，我们便可以直接利用该注册中心为它们自动生成标准的 MCP 规格描述。这样一来，公司内的任何员工都可以进入 MCP Gateway 这一工具平台，查看所有由我们自动化生成的 MCP 服务器。
-
-当你进入其中任何一个服务时，都能查看到基于现有 API 自动生成的所有工具列表。换言之，这些服务的 API 被无缝包装并呈现为了 MCP Tools。我们不仅能自动生成请求、响应结构体和描述文档，之后还会基于这些元数据，为 API 及其字段生成专门针对大语言模型优化过的 LLM 适配描述，从而避免让单个工具占用 3000 到 4000 个 token 的庞大开销。借助这种方式，我们可以面向大模型的消耗效率进行高度优化。
-
-工程师只需要调整一下配置与安全策略，就可以直接启用这些工具，完全无需对底层业务代码进行任何改动。如果团队需要某种定制化的 MCP，我们内部也提供了一套构建框架，他们可以通过 MCP Gateway 轻松路由并接入自己的定制 MCP 工具。另外还有一个非常有意思的特性，我们……
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí. Primero nosotros usado únicamente Ahorro, y más tarde añadió Compatibilidad con Protobuf. Pero todos los nuevos servicios para los últimos años —Todos están en Protobuf. Aquellos, que fueron creados hace unos años, Todo en Thrift. Y cuando ellos pasan por reescritura, Los equipos suelen están cambiando a Proto. Pero independientemente de si ¿Es Thrift o Proto? ya que todos los IDL que tenemos en un registro, nosotros podría usa esto regístrese para generar especificación típica MCP es para ellos. Así sea ¿Quién en la empresa puede? para entrar en esto herramienta, MCP Gateway y ver todos los servidores MCP que generamos automáticamente. Y si entrarás en cualquier ¿Cuál eres tú? puedes ver todo herramientas, creado sobre la base de esta API existente. Entonces, estos podrían ser API de aquellos servicios que presentado como Herramientas MCP. Nosotros automáticamente generar estructura solicitud, respuesta y descripciones. Más tarde nosotros también basado en Generamos descripciones de API optimizado para LLM descripciones para API y campos, para que no tengamos que ver herramientas por 3000-4000 tokens. Entonces podemos optimizar esto para modelo de consumo. Este es solo un cambio. configuraciones y políticas de seguridad y ellos pueden hacerlo encender. Ellos no deben ser ingresados No se han realizado cambios en el código. Si quieren alguno -qué MCP personalizado, en tenemos un marco para creación de tal instrumento, y ellos puede dirigir Su MCP personalizado a través de MCP Gateway. Otro algo interesante que tenemos lo
-
-</details>
-
-<!-- chunk 5/12 -->
-
-### 第三方工具的 MCP 网关化与 CLI 投影
-
-**Uber 工程师**：我们所做的是：将我们所有的第三方工具——无论是 Google 还是 Slack——都通过 MCP（Model Context Protocol，模型上下文协议）网关统一开放出来。这极大地减轻了管理和维护配置的负担，正如之前讨论 AIFX 时所提到的那样，对吧？因此，我无论如何都可以非常便捷地设置其中的任何工具，无论是内部工具还是外部的 MCP 工具。
-
-在过去的几个月里，我们还将所有这些 MCP 工具全部转换为了命令行接口（CLI）形式。这样一来，你就能够像调用普通命令行程序一样启动并运行任何一个 MCP 工具。因此，如果有任何智能体（Agent）系统想要将其作为命令行工具来使用，它完全可以直接通过 CLI 来调用；如果它们希望使用传统的 MCP 协议交互方式，也完全可以直接继续使用 MCP。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: hicimos: todos nuestros herramientas de terceros, ya sea Google, Slack, también abierto a través de Puerta de enlace MCP. Esto es significativamente reducido cargar en gestión configuraciones, ya que ya habló sobre AIFX, ¿bien? Entonces, yo podría establecería cualquier ¿Cuál de estos? herramientas de todos modos, ya sea interno o herramientas externas MCP. En los últimos meses también Convirtieron todos estos MCP en las interfaces interfaz de línea de comandos (CLI). Para que puedas lanzar cualquier MCP como CLI. Entonces, si algún agente el sistema quiere úsalo Como una interfaz de línea de comandos, puede hacer esto hacer. Si ellos desear usar MCP tradicional, ellos poder usar MCP.
-
-</details>
-
-**主持人**：我的理解没错吧？这一切之所以能够实现，是因为你们底层的 API 系统最初要么是由代码自动生成的，要么是高度标准化的——实际上大部分都是自动生成的——而且你们在公司内部早已经拥有了一套非常成熟完备的 API 平台基座。因此，在此基础上增加对 MCP 的支持，在某种程度上可以说是水到渠成、相对轻量的。当然，这其中肯定仍然需要大量的工程开发工作，但你比我更清楚这背后的架构优势。而现在，将它们创建为 CLI 命令行接口同样是一件相对自然的事情，因为在生成式 AI 浪潮来临之前，你们就已经奠定了极其坚实的 API 基础设施底座，对吗？
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: ¿Y estoy en lo cierto? Entiendo que eso es todo se hizo posible, por lo tanto ¿Qué es el sistema API? fue originalmente o generado, o escrito—mucho qué sucedió generado—y usted tiene Ya existía una plataforma para API. Así que añade MCP fue, bueno, hasta cierto punto trivial. Eso es, Por supuesto, había trabajo, pero entiendes, acerca de que yo. Y ahora La creación de CLI también es bastante trivial, porque tenías una base Antes de la IA, ¿verdad?
-
-</details>
-
-**Uber 工程师**：是的，完全正确。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Sí.
-
-</details>
-
-**主持人**：而现在，当你拥有了这些基础设施之后……这也是我开始在 Uber 身上看到的典型特征：你们在 2022 年之前就已经搭建好了一整套成熟的技术栈，所以在现有的技术积累之上，为它们叠加并接入 AI 基础设施就变得相当顺畅和高效。
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Y ahora, cuando tienes esto...esto es lo que yo Estoy empezando a ver en Uber: creaste una pila cosas para 2022, y podría ser bastante fácil añádeles IA infraestructura.
-
-</details>
-
-### 从内部 API 网关到 MCP 网关的架构迁移
-
-**Uber 工程师**：是的。而且负责开发我们 API 网关的正是同一个核心团队，他们顺理成章地承接了 MCP 网关的研发工作。也就是说，这批工程师在构建高并发、企业级 API 网关方面早已有极其深厚的实战经验。他们非常清楚如何进行各种协议之间的转换，也深谙各类 API 网关的核心机制与边缘场景。因此，我们团队能够以极快的速度将其落地构建出来。
-
-我认为最显著的成效是在我们将 Google Workspace 以及所有的内部 Slack 工具完全集成进来的那一刻；它为整个公司催生出了令人难以置信的、高自动化的智能体工作流。工程师和业务人员几乎可以自动化任何他们想要处理的事情，对吧？在那一瞬间，从 Slack、Google 到 Jira、Linear，甚至任何平时看来较为特殊或边缘的内部工具与微服务，全部都可以直接通过一行 CLI 命令行调用轻松唤起。
-
-这也是我们在思考这个技术领域时所确立的另一套基础设施基石：所有这些能力都属于平台无关、供应商中立的底层积木块。在我们看来，无论外部环境或技术选型如何演变，这套积木都是企业必须独立构建的核心资产，因为无论哪种智能体（Agent），最终都需要一个统一、标准且安全的通道来访问和操作你的实际业务工具。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Sí. Y el mismo equipo trabajando en nuestro puerta de enlace API también Trabajé en la puerta de enlace MCP. Es decir, ellos ya estuvieron involucrados en la creación pasarelas API. Entonces ellos saber cómo realizar cualquier protocolo transformaciones, cualquiera ¿Qué son las pasarelas API? Por lo tanto nosotros Pudimos hacerlo bastante rápido construirlo. Creo Fue especial notablemente cuando nosotros Espacio de trabajo de Google integrado y todos los nuestros Herramientas de Slack; él creó increíble trabajadores de agencia procesos. La gente podría automatizar eso lo que sea, ¿verdad? En ese momento, de Slack a Google, Jira, Linear, cualquiera Qué extraño herramienta o servicio interno estuvo disponible a través de una llamada a la interfaz de línea de comandos. Otro conjunto de fundamentos, sobre lo cual comenzamos pensar en esto espacio, compuesto de porque todas estas cosas pertenecer a categorías de independientes del proveedor y plataformas bloques de construcción, lo cual, en nuestra opinión, tendrá que crear independientemente de circunstancias, porque Los agentes necesitan forma de acceder tus herramientas.
-
-</details>
-
-### 单一代码库（Monorepo）中的 Agent Skills 体系与统一评估
-
-**Uber 工程师**：接下来的另一个重要维度就是“技能”（Skills）。我们在今年年初就全面启动了这项工作。因为我们在工程上一直有非常成熟的单一代码库（Monorepo）理念和实践，所以我们建立了一个集中式的 Skills Monorepo（技能单一代码库）。这里面既包含了由中心化平台团队打造的核心通用技能，也容纳了各个独立业务团队根据自身场景专门开发的特定领域技能。
-
-这些技能在形式上就像是包含独立能力定义的文件夹，类似于插件机制，能够被各种开发环境和工具无缝复用。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: El siguiente aspecto Había habilidades. Nosotros asumió esto principios de año. Como ya teníamos concepto monorepositorios, nosotros creó una especie de monorepositorio habilidades, que incluyen todas las habilidades básicas, que crean central equipos de plataforma, y todos los específicos habilidades que pueden desarrollar por separado equipos. Y estas habilidades son igual que las carpetas con habilidades, como complementos que pueden ser uso para ¿Código en la nube, etc.?
-
-</details>
-
-**主持人**：就像在云端开发环境（Cloud Code）等场景中使用的插件那样，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: ¿Código en la nube, etc.?
-
-</details>
-
-**Uber 工程师**：没错，正是如此。我们拥有插件和技能模块，它们可以在所有的开发环境与智能体运行时中通用运行。接着，我们制定了适用于所有人的统一质量与规范标准。我们让这些技能具备了跨所有开发环境的高度可移植性。
-
-你只需要借助我之前提到的那套 AIFX 工具套件，就可以统一对它们进行配置管理。只要你在系统中新增了一个插件或技能，AIFX 就会自动在所有的开发环境中同步更新相应配置，无论你当前正在使用的是哪一个具体环境。因此，即便工程师在不同的开发环境之间频繁切换，这些插件和技能也会自动配置就位，你完全不需要担心手动重新配置或环境不一致的问题。
-
-此外，由于所有的技能底层都是通过我们的 MCP 网关来调用工具的，因此所有这些技能在访问任何内部或外部工具时，都拥有唯一且统一的标准访问机制。
-
-目前我们正在研发一系列辅助工具，工程师可以在其中挑选并评估自己的技能。该工具会为工程师提供全方位的分析与改进建议，帮助他们持续优化技能代码。紧接着我们正在推进的下一项工作，就是从各个运行环境中实时收集追踪数据（Traces），并基于实际调用表现自动生成针对技能的补丁，这样我们就能基于真实世界的运行反馈不断演进和改进技能。
-
-之所以如此重视这一点，是因为业界关于智能体技能的质量、评估标准以及如何实现持续迭代改进，存在着非常热烈的讨论。当你初次编写一个智能体技能时，它往往是不完善、甚至是粗糙的，因此必须具备一套让技能得以持续进化与打磨的长效闭环机制。我认为，无论是 MCP 还是 Skills 体系，都给我们带来了巨大的技术与业务红利。如果你观察最近几周的运行指标，我们每天的技能调用执行次数已经接近 30,000 次。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Así es. Entonces, hay complementos y habilidades, que puede ser uso en en todos los entornos. Luego creamos criterios uniformes cualidades que pueden referirse a todos. Y lo hicimos su portátil para todos los entornos. Entonces tú los configuraste por con la ayuda del mismo Kit de herramientas de efectos de IA, que ya mencioné. Y si añades complemento o habilidad, él actualiza configuraciones en todos entornos, independientemente de si ¿Lo usas? Miércoles ahora o No. Mm. Así que incluso si tú cambiar entre entornos, estos complementos se están estableciendo automáticamente. No lo haces no hay necesidad de preocuparse sobre ellos reconfiguración etc. Y puesto que todos habilidades usar herramientas de MCP- puerta de enlace, también tenemos estándar único mecanismo de acceso cualquier herramientas para todas estas habilidades. Actualmente estamos trabajando en herramientas donde los ingenieros pueden Elige tu habilidad. Ella se los proporcionará todo tipo de consejos sobre mejorando su habilidades. Próximo, en qué estamos trabajando— Así es como se recolecta rastreo con entornos y crear parches para mejorar habilidades, para que podamos siempre mejorarlos en basado en lo obtenido conocimiento. Porque Están pasando muchas cosas discusiones en torno a la calidad de las habilidades, sus evaluación y que ¿Qué tan constante es esto? mejorar. Cuando tú creando por primera vez habilidad, ella puede no ser perfecto, por lo tanto necesario mecanismo para ello permanente mejorar. I Creo que tanto MCP como las habilidades nos dieron muchas ventajas y si miras los últimos semanas, luego está cerca 30.000 lanzamientos de habilidades por día.
-
-</details>
-
-### 技能规模化运营与 CLI 模板的 Token 优化
-
-**主持人**：这对我来说非常值得关注。因为如果你对外宣称：“哦，我们搭建了一个‘技能代码库’（Skills Repo）”，许多初创公司的人可能会轻描淡写地认为——我指的不是 Uber 这样的大厂，而是外界初创公司的常见反应——“哦，不就是在 Git 里建个代码仓库，往里面扔一堆技能定义，建几个文件夹，仅此而已吗？”但显然，真正的企业级工程落地要比这复杂艰巨得多，对吧？
-
-之所以复杂得多，是因为你们需要服务和支持如此庞大体量的工程师群体？还是因为你们必须持续不断地进行自动化评估、清洗维护这些技能，并严密监控它们到底有没有被实际使用等类似的问题？
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Esto me resulta interesante para mirar, porque si Le dijiste a alguien: "Oh, creamos "repositorio de habilidades". La mayoría de las personas en Las startups pensarían, ¿verdad? No estoy hablando de Uber, pero más bien: "Oh, solo crear un repositorio Git, pon un montón allí habilidades, solo un conjunto carpetas, y eso es todo." Pero Está bastante claro que esto es mucho Más difícil, ¿verdad? ¿Es más difícil porque...? número de personas y ingenieros, que necesidad ¿apoyo? O porque tú también realizar una evaluación constantemente limpio estas habilidades o seguimiento si se utilizan lo son o no, y por lo tanto ¿similar?
-
-</details>
-
-**Uber 工程师**：是的，确实如此，这几方面的原因都存在。我认为现在借助任何最新一代的模型，想要生成一个技能的初始 V0 原型版本其实非常简单。但要想打造一个在各种复杂的实际生产场景下都能稳定、高质量运行的成熟技能，难度是极高的。
-
-正因为如此，我们必须确保有一个统一的平台和机制，能够对所有这些技能进行持续的更新与升级。事实上，当我们完成架构演进并向所有 MCP 开放 CLI 投影支持时，仅仅几位工程师借助 AI 的辅助，就快速更新了整个仓库中所有技能的底层实现层，将它们全面迁移并采用 CLI 模板。而之所以这么做，是因为 CLI 模式在 Token 消耗效率上要远远优于传统全量 MCP 模式。
-
-因为试想一下，如果每个技能在运行时都声明：“我需要 MCP 工具 ABC，同时还需要 MCP 工具 DEF”，那么一旦我同时安装或挂载这两个插件，当前大模型的上下文窗口中就会无条件始终驻留六个完整的 MCP 架构描述，这会给上下文窗口带来巨大的负荷与冗余，对吧？随后我们将所有的技能调用统统替换为 CLI 模板的形式。这一转变极大地提升了我们使用大模型时的 Token 利用效率。
-
-另外，由于我们自动为公司内的所有开发者预装了这个技能市场，这就直接帮大家省去了一道繁琐的手动配置流程。得益于这种中心化设计，工程师查找、配置和管理技能都变得格外轻松，我们也有能力围绕整个技能生态构建起一整套自动化的评估、检索和流水线输送体系。虽然目前在 Uber 内部仍有个别团队保留着自己的独立代码仓库，但公司绝大部分的智能体技能都在通过这个中心化平台进行流转与使用。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Sí, definitivamente. I Creo que ahora con cualquier ¿Cuál de estos más nuevos? modelos muy fácilmente crear V0 inicial- versión de la habilidad. Muy Es difícil hacerlo muy alta calidad para todo tipo de escenarios usando. Y exactamente así que queremos para asegurarnos de que tenemos un lugar donde puede actualizar todo estas habilidades. De hecho cuando cambiamos y Proyección CLI abierta Para todos nuestros MCP, sólo pocos ingenieros, utilizando IA, Actualizado todo el nivel de habilidades este repositorio, para usar Plantilla CLI porque más eficaz en términos de fichas. Porque, si cada habilidad dice: "Necesito MCP ABC, MCP DEF", entonces si yo Instalaré estos dos complementos, tengo Siempre habrá seis MCP en contexto, y esto es contexto amplio Carga, ¿verdad? Y luego reemplazamos Todas las habilidades en CLI- plantilla. Así que esto también es tuvo un impacto significativo en nuestra eficiencia uso de tokens. Y también, puesto que nosotros automáticamente nosotros instalamos esto mercado de habilidades Para todos, esto elimina incluso un paso configuraciones. Gracias a esto facilita la búsqueda, configuración y administración, y nosotros pudieron construir alrededor de todo esto una serie de cintas transportadoras evaluación y búsqueda. EN Todavía tenemos equipos, que tienen los suyos propios repositorios, pero la mayoría de las habilidades Estoy pasando por esto.
-
-</details>
-
-### Uber 上下文图谱（Context Graph）与智能体心智模型
-
-**Uber 工程师**：在我看来，我个人最钟爱的一项突破其实是上下文图谱（Context Graph）。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Mi favorito es gráfico de contexto.
-
-</details>
-
-**主持人**：嗯。那么，到底什么是上下文图谱呢？
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Ejem. Oh, ¿qué es un gráfico contexto?
-
-</details>
-
-**Uber 工程师**：这背后的业务背景是这样的：早在去年 12 月，我们的一位工程师开发了一个 AI 问答助手，任何人都可以向它提问——我们在内部称之为 Cortana。你可以在网页端或者在 Slack 里面直接向它提出任何关于公司代码库的问题。它当时以智能体（Agent）的方式运行：在接收到问题后，它会自主检索我们所有的代码仓库，然后给出针对性的解答。
-
-当时我们观察到，大家向它提出了形形色色的各种问题。有的是为了做技术调研，有的是询问“这条查询语句应该如何执行”，还有的是问“这项业务数据的数据源到底在哪里”、“这个模块的负责人到底是谁”，或者是“你能不能针对这次线上故障做一份根因分析（RCA）报告”。大家在上面抛出了极其繁杂的日常软件工程任务。
-
-而当我们深入复盘和审视其中的一部分执行追踪（Traces）时，我们非常清晰地意识到：模型在获取基础背景知识时所消耗的交互步骤和推理轮次，实际上存在着巨大的优化空间。因为在 Uber 这样的大型企业内部，我们存在着太多的子系统——从历史上看，这些系统彼此之间都是高度孤立的孤岛，对吧？比如一名工程师为了排查一个问题，不得不分别进入任务工单管理系统、查看内部值班调度面板、再去翻阅我们前面提到过的 UON 监控仪表盘。
-
-于是我们当时就思考：既然如此，我们能不能把所有这些孤立的系统节点与信息关联，为智能体融合出一张统一的‘心智地图’（Mental Map）呢？
-
-就在刚刚过去的短短几个月里，我们真正把这个想法落地实现了，而且它具备令人惊叹的可视化效果，我们称之为‘Uber 上下文图谱’（Uber Context Graph）。目前在这张图谱中，我们拥有超过 100 种不同的实体节点类型，以及超过 130 种不同维度的关联关系。而且图谱中的数据是实时鲜活的，比如就是我们三天前的最新企业快照。在图谱里，如果你随意点击任何一个代表‘员工’的实体节点，你就能立刻查阅到该员工名下负责管理哪些数字资产、曾经撰写过哪些系统架构设计文档，等等。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: El contexto es el siguiente: aún en diciembre uno de ingenieros crearon IA- asistente de quien Puedes contactarnos La llamamos Cortana— puedes ir a Internet o en Slack y poner cualquiera ¿Alguna pregunta? base de código. Entonces él trabajó como agente: buscado todos los nuestros repositorios y respondió a pregunta. Y nosotros vieron cómo la gente poner la más diversa pregunta. Esto podría ser investigación, o por ejemplo, como ejecuta esta consulta, o donde se encuentra la fuente de datos ¿para esto? OMS ¿Quién es el dueño de esto? O ¿Puedes hacer un RCA? ¿para esto? Montón tareas de software ingeniería. Y cuando nosotros miró algunos de los estos rastros, había Es bastante obvio que podemos optimizar número de pasos, modelos requeridos recibir conocimientos básicos, porque tenemos mucho sistemas—históricamente todos ellos eran aislado, ¿verdad? Por ejemplo, un ingeniero Tengo que entrar en la plataforma gestión de tareas, a nuestro panel turnos, o en nuestro Panel de control de la UON, sobre el cual Hablamos. Entonces nosotros tal: bueno, como nosotros combinar todo esto en un mapa mental ¿Para agentes? Entonces solo durante los últimos meses, y eso es genial visualización, Guau. que nosotros creamos. Nosotros lo llamamos grafo de contexto Uber, tenemos más de 100 tipos de nodos y más 130 tipos de conexiones. Y esto datos actuales, digamos, a partir del 3 Hace días. Si usted haga clic en cualquiera ¿Qué tipo de nodo humano eres? descubrirás qué ella administra activos, qué documentos de diseño escribió, Guau.
-
-</details>
-
-**主持人**：哇，这太震撼了。
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Guau.
-
-</details>
-
-<!-- chunk 6/12 -->
-
-### 上下文图谱：连接企业实体与降低智能体推理开销
-
-**Uday**: ……关于他参与了哪些功能模块的开发、执行了哪些配置变更、处理了哪些故障排查与突发事件，以及在 Jira 中创建了哪些任务项。如果你提取图中的任意一个节点，它都会与系统中所有其他相关节点建立连接。这究竟能为我们带来什么价值？正如我刚才提到的，我们所构建的这款 AI 助手，正是以这张上下文知识图谱作为底层认知基础的。因此，当用户提出任何工程或业务问题时，它首先会利用这张图谱来建立上下文定位：搞清楚这个人究竟在问什么、属于哪个业务领域。一旦它获取了这一底层事实基准（例如该问题涉及特定业务线或某一组微服务集群），它就可以进一步深入检索，调取并阅读更具体的底层设计文档或相关工程资料。这一机制极大地缩减了智能体自主执行任务所需的探索范围和思考步数，而这些步数原本是提供高质量回答所必不可少的。我们已经在多种提问类别中观察到显著收益：回答质量持续提升，Token 消耗成本大幅下降，推理延迟也显著降低。而我们目前仅仅触及了充分发挥这套图谱工具潜力的冰山一角，整个团队对未来基于它构建更多能力充满期待。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: ...sobre qué funciones obras en las que tomó el mando participación, qué cambios configuración realizada ¿Qué incidentes? ¿Qué eventos se procesaron? creado en Jira. Y si tomas alguno un nodo, tiene conexiones con todos los demás nodos. ¿Y qué significa esto para nosotros? da—ahora el mismo el asistente del que estoy hablando dicho, utiliza esto gráfico de contexto como base. Entonces, si usted poner cualquiera pregunta, él usaremos primero esto, para que orientarse: sobre ¿Qué es exactamente lo que pregunta? ¿hombre? Tan pronto como él obtiene la base, por ejemplo, ¿qué es esto? preocupaciones de cierta industria o conjunto servicios, él puede para profundizar y leer otros documentos o materiales. Él reduce la ejecución tareas por el agente y número de pasos, necesario para proporcionar buenas respuestas. Y ya vemos que en muchos categorías de preguntas La calidad está aumentando, el costo disminuye y El retraso disminuye . Y todavía estamos solo en inicio de uso pleno potencial de esta herramienta. Nosotros muy emocionado respecto a todo lo que podemos construir basado en esto en futuro.
-
-</details>
-
-**主持人**: 那么这些图谱中的节点代表的是具体的人吗？还是指各种工程工具？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: ¿Entonces estos nodos son personas? ¿Son estas herramientas?
-
-</details>
-
-**Uday**: 这实际上是对整个工程组织与资产架构的多维立体可视化呈现。在公司内部，每个人都拥有一个独立的实体节点：我有一个节点，每位雇员也都有各自对应的节点。不仅如此，这些人员节点与系统中的各类工程实体之间都存在关联拓扑——举例来说，我所创建的每一个 PR（拉取请求 / Pull Request）都会生成专属的实体节点，并且与我之间连接着明确的关系边，标明：“Uday 创建了该 PR”、“Uday 是该代码资产的负责人”、“我当前正在参与该产品功能的开发”，或者“我对这份系统架构设计文档做出了贡献”。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: Esto es una visualización planes. Cada persona en La empresa tiene su propia nodo: hay un nodo para yo, un nodo para todos los empleados. Y tiene conexiones con Todas las entidades: por ejemplo, cada PR, que yo creo, tendrá su propio nodo. Y hay un enlace que indica: Uday creó esta solicitud de extracción. Uday está a cargo de esto activo. Estoy trabajando en esta función producto. Hice contribución a este documento del diseño.
-
-</details>
-
-**主持人**: 也就是说，节点既囊括了组织内部的团队成员，也涵盖了各类工程资产与代码产物。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Entonces, los nodos relacionarse con la gente, pero así como los activos.
-
-</details>
-
-### 从图拓扑到 Cypher 查询：复杂数据分析的高效定位
-
-**Uday**: 没错，完全正是这样。这里我可以举一个直观明了的实际场景：假设有人提出这样一个问题：“在整个全球出行移动业务线中，有多少笔行程订单是通过现金方式完成支付的？”以往要回答这个问题，你首先必须梳理清楚相关数据究竟存放在哪几张底层数据库表里、表结构中包含哪些字段列。同时你还得去打听：之前是否有其他同事编写过类似的复杂查询脚本？他们是属于总部的核心数据科学团队，还是归属于移动端业务数据科学组？而在当下，所有这些零散的信息与资产全部实现了图谱化互联。你可以直接在图谱中快速核查过去 30 天内是否有人提交过类似的数据分析请求、现存的核心数据表有哪些，并顺藤摸瓜探索关联的字段定义。因为从本质上讲，这一切资产和知识都是深度关联交织的。这样一来，智能体就能够极其迅速地定位到经过生产验证的历史查询模板，并快速生成此类复杂高难度问题的精准答案。如果没有这套图谱支撑，智能体就不得不盲目翻阅海量文档、触发大量无序的外部工具调用。可以说，图谱让整个推理定位流程变得无比高效。对于人类工程师而言，手工编写复杂的 Cypher 图数据库查询语句往往非常繁琐耗时，但智能体却极其擅长在图结构中自主巡航导航，就像在操作一套经过精心编排的文件系统一样轻松自如。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: Sí, exactamente. Aquí Ejemplo sencillo: Digamos que tú hacer las cuestiones, cuántos viajes a en el campo de la movilidad el mundo entero era ¿Pagado en efectivo? Primero necesitas comprender cuál hay mesas que Hay columnas. ¿Hay otros personas que ya han escrito ¿Tales peticiones? ¿Are de? ¿Equipo científico? O ellos son del equipo ¿Ciencia móvil? Ahora todos estos datos interconectados. Tú ¿Puedes comprobar si? Hubo otras solicitudes para los últimos 30 días con respecto a esto, y qué tablas ¿existir? Explorar estas columnas, porque, de nuevo De todos modos, todo esto interconectados. Entonces podrás ir rápidamente a nuestro probado solicitudes y suficientes responder rápidamente a preguntas tan difíciles. De lo contrario tendrías que procesar mucho documentos y hacer un montón llamadas herramientas. Él hace que el proceso sea muy eficaz. A nosotros mucho más difícil escribir manualmente todos estos Consultas Cypher, pero Los agentes son geniales se orientan en el gráfico, como en el archivo sistema que utiliza intento.
-
-</details>
-
-**主持人**: 这听起来确实极具未来感，而且令人印象深刻。但我推测，单单维持这样一张图谱就需要吞吐极其庞大的数据量，毕竟在 Uber 这样规模的企业中，轻松汇聚了超过一万名员工和浩如烟海的微服务工程资产。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Esto me parece muy bien. futurista, pero Bastante genial. Y yo Supongo que esto es enorme volumen datos para almacenamiento, solo porque en Uber funciona fácilmente más de 10 000 personas.
-
-</details>
-
-**Uday**: 确实如此。不过值得庆幸的是，正如同我们边缘网关 API 团队在推进 MCP（Model Context Protocol）项目时所采用的跨部门协作模式一样，公司内部负责运营拥有数十亿节点工作流图谱的 Condes 平台团队也参与了这张图谱的共建。因此，与 Condes 长期支撑的庞大工作拓扑规模相比，我们当前的上下文图谱规模实际上要小得多，所以在图数据库扩容与大规模工程扩展方面，对平台团队而言早已不再是不可逾越的瓶颈挑战。此外，正如我们之前讨论过的全能 AI 助手 Cortana，它成功将所有上下文图谱、底层工具和专业技能无缝衔接在一起，并且全面渗透集成到了工程师常用的 Slack 工作区、Web 控制台和 CLI 命令行终端中。这意味着公司内的任何一位员工——哪怕是驻扎在某个具体海外国家的一线业务运营人员——都可以随时向它发起咨询：“这套系统是怎么搭建起来的？具体部署在什么位置？当前由谁负责维护？它的底层演进历史是怎样的？”而 Cortana 能够精准串联并摄取所有关联的工程元数据、Google Docs 团队设计文档以及最新发布记录，从而迅速给出条理极为清晰的高质量解答。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: Por lo tanto, Sí, buenas noticias en porque es como cómo nuestro equipo La API de la puerta de enlace perimetral funcionó en el proyecto MCP, nuestro comando de plataforma Condes, que gobierna nuestro gráfico de trabajo con miles de millones de nodos, también ayudó Construye este gráfico. Entonces, comparado con nuestro gráfico de trabajo, Este es mucho más pequeño. Así que para ellos ya no es es un desafío con respecto a escalada. Sí, y También ya hablamos Acerca del asistente de IA Cortana, que conecta todo el contexto de los gráficos herramientas, habilidades, y él omnipresente en Slack, la web y CLI. Entonces, cualquiera en empresas, incluso empleado departamento de operaciones en algún país, tal vez poner cualquiera pregunta: "¿Cómo es esto? ¿construido? ¿Dónde es esto? ¿Dónde se encuentra? ¿Quién está arriba? ¿Esto funciona? Qué ¿La historia de esto? Y él capaz de tomar todos estos Datos, todos nuestros Documentos y fechas de Google Se ven muy bien. responder.
-
-</details>
-
-### 打破部门信息壁垒与严格的权限风控控制
-
-**主持人**: 它实质上彻底打破了不同业务部门之间长期存在的信息孤岛与沟通壁垒，对吧？终端用户不仅能够完全实现自主自助服务、随时针对任何疑问发起提问，甚至还能按需调用任何同事开发构建的特定领域定制技能。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Él destruye informativo barreras entre departamentos, ¿verdad? Los usuarios pueden para servirse a sí mismos tú mismo, pregúntate qué lo que sea, hazlo cualquier creado la habilidad de alguien.
-
-</details>
-
-**主持人**: 我猜想，为了实现这种级别的全局感知，AI 助手自身必定具备访问底层各类基础数据源的能力，至少能够调取与相关服务直接挂钩的核心基础设施指标，比如系统运行日志（Logs）、链路监听指标（Tracing / Listeners）等这一类底层的可观测性诊断数据。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Y supongo que él debe tener acceso a fuentes de datos, al menos para personas pertinentes a él podía elegir cosas , tales como registros y escucha, esas cosas.
-
-</details>
-
-**Uday**: 是的，它完全具备读取运行日志、监听指标和监控链路的能力。你完全可以直接询问它：“某某微服务当前的实时运行健康状况如何？”它能够瞬间透视该服务的所有上下游依赖关系、当前挂载的底层持久化存储集群配置，并对所有历史及实时调用请求进行聚合分析，最终为你输出一份关于该生产资产的完整体检状态报告。更为关键的一点在于，我们全流程严格继承了用户现有的企业级访问控制权限（ACL / IAM）。换句话说，AI 助手在代表我查询时，仅能触及我本人原本就已通过审批、具备合法访问授权的资源与数据；如果某项数据对我而言本身属于未授权范围，系统就会严格执行权限隔离，AI 助手绝不会越权调取并返回给我。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: Sí, tiene registros y escucha. Puede preguntar: "¿Cuál es la condición de ¿Este servicio? Él puede ver todo sus dependencias, que sistemas de almacenamiento él usa, cumplir con todas las solicitudes y para brindarle una solución completa informe de estado sobre esto activo. Y nosotros todos llevamos permisos existentes usuarios. Entonces, yo Solo tengo acceso a lo que tenía que hacer acceso anticipado. De lo contrario diciendo, estos datos no estará disponible.
-
-</details>
-
-**主持人**: 明白，因为我过去也在 Uber 工作过，对这套合规体系深有体会。我记得当时内部有一套严格的“紧急破窗机制”（Break-Glass），即当你遇到突发生产故障、紧急需要访问某个日常未授权的关键系统时，必须走规范的审批流，获取直属经理、总监乃至更高层技术负责人的紧急授权签字。据我所知，在 Uber 的工程文化中，对数据访问合规与特权凭证管理一直保持着极高的审慎度与严格关注。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Sí, porque estoy en Uber. Lo recuerdo. se llamaba "descanso" vidrio, cuando tú Se necesitaba permiso al sistema en el que te encuentras no tenía acceso. Tú pasar por el proceso aprobación a través de tu gerente, director o alguien otro. Pero sé que en Uber cuando estoy allí funcionó, esto ya está prestó mucha atención mucha atención.
-
-</details>
-
-**Uday**: 是的，千真万确。因此在系统立项之初，我们首要确保的就是安全与鉴权底座的绝对稳固，而现在我们正稳步推进更多创新能力的研发。虽然我们目前仍在持续探索和验证一些更具长远前瞻性的未来构想，但必须承认，正是这些扎实落地的底层核心要素，真正推动了我们内部 AI 智能体体系的演进飞跃——让我们成功将 AI 的赋能版图，从最原初单纯的日常代码辅助编写，全面拓展延伸到了涵盖整个软件生命周期与全维度的工程协同任务之中。
-
-<details>
-<summary>Original English</summary>
-
-**Uday**: Sí, definitivamente. Entonces, Creo que era seguro lo básico, y ahora nosotros Estamos trabajando en otros nuevos. Todavía estamos considerando algunos más futurista opciones usando. Pero algunos de estos básicos elementos realmente nos ayudó en desarrollo de nuestro agentes, pasando del uso solo para programación para todo tipo de ingeniería tareas.
-
-</details>
-
-### 赞助商速递：Turbo Buffer V3 存储引擎重构与 Linear 差异审阅
-
-**主持人**: 这段分享让我深切联想到 Uber 是如何在夯实 AI 基础设施底座的同时，持续向更宏大的前沿工程发起进军的；而在现代基础设施演进这条道路上，依然有着极其广阔的深耕空间。我们的本期赞助商 Turbo Buffer 显然对这一点有着独到而深刻的洞察。他们当前正在对底层的数据存储引擎架构进行彻头彻尾的从零重构，其核心目标是让各类型的检索查询在大规模并发与海量数据集下变得更加敏捷高效、具备更显著的成本优势以及更极致的系统可靠性。目前，他们代号为 Turbo Buffer V3 的全新一代存储系统虽然尚未正式投入通用生产环境，但其工程代码已经全面通过了持续集成（CI）流水线的严格测试验证。当然客观而言，新引擎目前的端到端吞吐与响应表现尚未全面反超当前的成熟 V2 版本。为此，工程团队正集中精力深度优化底层的查询执行计划（Query Plans），力求使其性能全面追平乃至彻底碾压 V2。他们全程以公开透明的形式推进这一进程，详尽记录并公开发布 V3 迈向最终正式发布前的每一次性能调优与技术攻关细节。例如我们近期看到，该团队通过引入创新的批量顺序读取策略（Batch Reading），直接将全文检索的整体吞吐性能提升了整整 9 倍之多。其中相当一部分工作属于极为硬核的底层基础设施攻坚，而在接下来的数周内，他们还将陆续对外揭晓更多令人瞩目的系统级工程突破。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Acabo de recordar cómo en Uber está trabajando en los fundamentos de la IA, pero Todavía queda mucho por delante. seguir trabajando infraestructura. Nuestro El patrocinador Turbo Buffer lo sabe No se parece a ningún otro. Están reconstruyendo su arquitectura almacenamiento de datos con cero. Ellos hacen esto, para hacer diferentes tipos de búsqueda más rápidos, más barato y más confiable en escala. Nuevo sistema llamado Turbo Buffer V3 aún no está disponible. producido, pero ya Aprueba CI. Eso no es menos, todavía lo es no funciona tan rápido, como la versión actual V2. Por lo tanto, el equipo ahora optimiza los planes solicitudes para que ellos se convirtió en lo mismo rápido o Más rápido que V2. Ellos lo hacen públicamente, documentar cada etapa de promoción productividad hasta Lanzar V3. Por ejemplo, vemos cómo el equipo aumentó productividad texto completo buscar 9 veces por lotes lectura. Grande parte de esto— trabajo básico, pero en las próximas semanas compartirán mucho interesante sistémico logros.
-
-</details>
-
-**主持人**: 不过稍等一下，究竟是什么驱动着该团队下定决心展开如此彻底的底层架构重写？核心根源在于整个数据检索领域正在经历深刻演进，而 Turbo Buffer 也在顺应趋势完成自我蜕变。在早期，它主要作为一套专注向量搜索的 Vector Database 存在；但时至今日，它早已超越了单纯向量数据库的狭窄范畴，全面进化成为一款兼具卓越吞吐与高度可查询性的通用型高性能分析数据库。在全新的 V3 架构中，团队彻底摒弃了以单一向量索引为主导的传统路径，转而将所有核心索引体系全面迁移构建在现代化的列式存储（Columnar Storage）系统之上。每一个查询请求都将借助向量化执行算子（Vectorized Execution Primitives）进行底层加速——这种架构设计在传统通用搜索引擎中极为罕见，但它却能在保障极致亚毫秒级检索响应的同时，赋予底层数据库无与伦比的通用数据分析与高吞吐处理能力。Turbo Buffer 团队在官方站点保持着持续更新的公开工程日志，大家可以通过访问 turbobuffer.com/v3 跟踪他们的最新研发动态。能够亲眼见证一套世界级基础设施引擎在公开透明的环境下逐步锻造成型，确实是一种非同寻常的工程享受。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Pero Esperar. Por qué El equipo está haciendo todo lo posible. ¿Reescritura? Atrás esa búsqueda está cambiando, Y también Turbo Buffer. Más temprano era una base vectorial datos, pero ahora es Ya no es fácil base de datos de vectores. Ella evolucionó en altamente productivo base de datos consultable . V3 se niega a vector principal índice y todos índices utilizará una columna sistema de almacenamiento. Cada solicitud se realizará el vectorizado movimientos que son raros encontrado en motores de búsqueda, pero Esto garantizará ambos búsqueda muy rápida, y generalmente rápido Operación de base de datos. El equipo de Turbo Buffer está liderando tu diario de trabajo progresar, y puedes síganlo en turbobuffer.com/v3. Él verdadero placer —mira cómo es se está creando.
-
-</details>
-
-**主持人**: 与此同时，我也想向大家重点推介我们本季度的另一位核心赞助商——Linear 公司。Linear 如今已经发展成为人机协同与多智能体工作流编排领域的首选协同枢纽，为人类工程师与 AI 智能体之间的任务调度与协作提供了极其优秀的承载平台。对于我们广大的软件开发人员而言，当下技术范式最深刻的剧变之一，莫过于伴随着 AI 辅助编码的普及，日常所需审阅的代码体量呈现出了爆发式的指数级膨胀。为此，Uber 内部自研了专门的辅助审查工具体系，而 Linear 同样给出了自己的优雅解法——他们推出了一项名为“Linear Diffs”（代码差异对比与内联审查）的全新功能，直接允许软件工程师在 Linear 的任务看板与工作流界面中无缝查看并审查 PR 代码差异。我个人非常中意这项能力，因为在 Linear Diffs 中，代码的具体改动对比能够与当前项目中的对应 Issue 任务完全并列陈列于同一工作空间内，这让工程师能够极其轻松地在单一视图中纵览完整的产品背景与需求上下文，从而透彻领会每次代码提交背后的根本动因，再也无需在各种互不相通的开发工具链之间来回疲于切换。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yo también Quiero recordar nuestro patrocinador temporada, empresa lineal —lugar para coordinación del trabajo tanto personas como agentes. Uno de los los mayores cambios para nosotros, los desarrolladores software provisión, hay enorme volumen el código que necesitas para revisar. Uber creado especial herramientas para Esto, pero también lineal. Él se llama Diferencias lineales y esto permite ingenieros ver PR directamente en Lineal. Me gusta mucho. como en Diferencias lineales esa comparación El código está ubicado junto a la tarea en proyecto, tan muy fácil ver todo contexto en uno lugar y comprender la razón de los cambios, no alternando entre diferente herramientas.
-
-</details>
-
-**主持人**: 对于那些动辄涉及数千行代码的大型托管 PR，其内置的引导式审阅能力（Guided Reviews）能够帮助工程师迅速抓住改动的核心要脉，精确阐释哪些核心业务逻辑被重构或变更。此外，引导式审阅功能还会智能地对辅助性支撑代码、类型重构以及边缘修饰性变更进行独立分组归类。这些改动虽然看似微小零碎，但正是这类井井有条的结构化归集，才让原本令人望而生畏的大体量复杂 PR 变得一目了然，甚至在第一遍通读审阅时就能轻松把握全局脉络。不仅如此，该功能还进一步支持……
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Para grandes relaciones públicas gestionadas Las reseñas ayudan para entender cambios importantes, explicando qué exactamente fue cambiado. Reseñas guiadas también por separado grupo auxiliar código y ediciones relacionadas. Son pequeños, pero cambios importantes ¿Acaso no hacen siquiera eso? gran relaciones públicas comprensible para una visita. Y también Soportes
-
-</details>
-
-<!-- chunk 7/12 -->
-
-### Linear 堆叠 PR 与代码审查演进
-
-**Speaker A**: Linear 推出了堆叠 PR（Stacked PRs）。如果你已经在使用堆叠 PR，就会知道这是一种拆分复杂、繁重工作的绝佳方式；如果还没有尝试过，在试用之后大概率会喜欢上它。当前代码审查流程正在经历持续的变化，因为各类 AI Agent 正在承担越来越多的日常工作。Linear 带来的这些令人兴奋的更新，有助于我们工程师更深入地理解代码审查。同时我也期待 Linear 能持续演进代码差异对比（diffs）功能，以更好地契合并响应我们与 AI Agent 协同工作日益深入的全新模式。如果想要了解更多详情并获取 6 个月的 Linear 优惠折扣，请访问 linear.app/pragmatic。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Linear Stack PR. Si ya usado Pila de PR, luego Sabes que eso es genial. forma de dividir trabajo difícil, y si aún no—tú, Probablemente te encantarán, habiéndolo intentado. Proceso revisión de código en constante cambio, porque los agentes de IA asumir todo más trabajo. Estos actualizaciones interesantes de Lineal nos ayuda, ingenieros, mejor comprender las revisiones de código, y espero Lineal desarrollará diferencias para para responder a cómo cada vez somos más Trabajamos con agentes de IA. Para averiguarlo más y obtener seis meses usando Lineal con descuento, adelante en linear.app/pragmatic.
-
-</details>
-
-### Uber 内部的 PRD 与 ERD：构建单一事实来源
-
-**Speaker A**: 让我们把话题转回 Uber。在深入探讨今天的内容之前，先来看看企业内开发者使用的工具视角下的功能创建流程。这涉及 PRD 和 ERD。对于不太了解的人来说：PRD 指的是产品需求文档（Product Requirement Document），而 ERD 则是工程需求文档（Engineering Requirement Document），对吧？对于不熟悉 Uber 内部流程的听众，可以把它理解为产品的技术规范以及具体的工程方案。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Volvamos a Uber y antes de hoy La creación se ve como funciones desde el punto de vista herramientas que usar desarrolladores en empresas. PRD y ERD. Aparentemente, para quienes no lo sepan: PRD— Estos son documentos de requisitos del producto, y ERD es ingeniería requisitos, ¿verdad? Es como especificaciones técnicas para producto y plan de ingeniería para aquellos que no están familiarizados con interno Procesos de Uber.
-
-</details>
-
-**Speaker B**: 是的，我们审视了一些 AI 的基础概念。现在当你重新思考整个功能的生命周期时，核心问题变成了：我们如何运用恰当的 AI 技术来切实改进其中的每一个阶段，并真正面向 AI 时代重新思考我们的内部工具？在某些领域我们已经取得了长足的进展，而在另一些领域我们仍处于早期探讨阶段。
-
-例如，我认为即使是制定一份由 Agent 与工程师协同迭代完成的联合规划（joint plan），这个理念本身也是完全正确的。我们正处于推进的过程中……虽然脑海中涌现出了许多极具吸引力的想法，但目前大体上处于这样一种探索状态。
-
-如你所知，我们拥有各种各样的 Agent 能力来配合处理你项目中的任何文档。正如我之前提到的，无论是产品设计文档、工程技术方案、初创项目评审（startup reviews）、XP 评审，还是上线生产准备度评审（production readiness reviews），所有这些都被归集到了同一个地方。我过滤掉了一些旧项目，以便大家能够清晰查阅。现在大家可以明确知道谁在负责推进这些工作，并实时追踪具体的流转状态。
-
-所有这些数据同时也整合进了时间线与规划表中，因此我们拥有完整的上下文历史：哪些文档是权威的单一事实来源（source of truth）、当前的审批状态如何、由谁负责跟进。并且，每一个项目文档都与 Jira 或 Linear 深度关联绑定，使我们能够全程追溯方案最终是如何付诸实践落地的。这为人类工程师和各类 Agent 共同构建了一套“单一事实来源”，确保 Agent 能够透彻理解每个项目的规格说明与设计要求。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, lo consideramos algunos conceptos básicos de IA y Ahora que lo piensas sobre el ciclo de vida funciones, ¿cómo podemos? mejorar realmente cada etapa de la misma utilizando la correcta tecnologías de IA y repensar herramientas para la era AI. ¿Dónde estamos? han avanzado mucho adelante, y en algún lugar todavía estamos en las primeras etapas discusión. Por ejemplo, creo que, que incluso la idea un plan conjunto, sobre qué agentes y los ingenieros pueden trabajar juntos iterativamente, es correcto. Estamos en proceso...Hay muchas ideas interesantes, pero es algo así como... ya sabes, nosotros también tenemos todo tipo habilidades de agente para trabajar con cualquier tu proyecto documentos. Y, como yo Ya lo dije, independientemente de si es documento de diseño producto, ingeniería proyecto, reseñas startup, reseñas de XP o preparación para producción, todo esto recogido en uno lugar. Lo filtré proyectos antiguos para que podamos podría verlos, y ahora definitivamente lo eres Sabrás quién está arriba trabaja con ellos y podrás realizar el seguimiento su estatus. Todos estos datos también encajar en el horario, así que tenemos un completo historia: cuál Los documentos son la fuente verdad, estado aprobación y quién está trabajando en ellos. Cada uno de ellos tiene enlace a Jira o Lineal para que podamos rastrear cómo esto el proyecto fue implementado en práctica. Esto crea sistema de "único" "fuentes de verdad" como para las personas, así como para agentes para que ellos conocía las especificaciones para cada proyecto.
-
-</details>
-
-### 物理世界的复杂性与前置规划
-
-**Speaker A**: 是的，我认为前期规划依然至关重要，特别是对于那些绝非微不足道的小任务——比如需要深入推敲的提案或短期关键项目。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, y creo que aún en planificación sigue siendo muy importante, especialmente para lo que no es trivial tareas como una sugerencia o proyecto corto.
-
-</details>
-
-**Speaker B**: 没错，正是如此。考虑到 Uber 涵盖了极其丰富的业务产品形态并覆盖海量国家和地区，我们需要极为严肃地推敲所有潜在的边缘异常情况（edge cases），而绝不能仅仅停留在考虑最理想的“正常路径”（happy path）。你必须全面考虑各类非标场景以及系统该如何妥善处理。而且因为我们的业务深深植根于物理世界，这类现实边缘情况的数量只会更加庞大复杂。
-
-你必须认真审视：“如果遇到这种情况该怎么处理？如果异常状态持续下去会发生什么？这种情况下客服支持请求应该如何流转响应？我们具体该怎样解决？”这或许听起来不言而喻，但我还是想特意强调一下，因为很多人可能并没有切身感受：Uber 在全球极多国家和城市运营，即便在两个看似相近的城市之间，现实情况也会存在巨大差异——用户的预期完全不同，日常出行与消费习惯不同，方方面面都有所区别。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, exactamente. Y dado que hay un gran variedad productos y países, necesito seriamente pensar en todo posible casos extremos y no solo sobre "feliz" por". Debes piensa en todo tipo no estándar situaciones y cómo debe resolverse. Y porque trabajamos en el mundo físico, número de tales Los casos se están volviendo más Más grande, ¿verdad? Tú debe seriamente pensar: "Oh, qué ¿Sucederá si esto? ¿Continuará? Qué ¿Sucederá si esto? ¿Continuará? ¿Cómo debemos manejarlo? solicitud de servicio apoyo en tal caso ¿caso? ¿Cómo lo hacemos? ¿resolver?" Esto probablemente sea innecesario. agregar, pero aún así Lo diré porque podría ser No es demasiado obvio: Uber funciona en muchos países y ciudades, y incluso entre dos realidad de las ciudades puede variar: diferentes expectativas, diferentes hábitos de las personas y etcétera.
-
-</details>
-
-**Speaker A**: 是的，确实如此。我认为这就是为什么必须提前制定出清晰严密的方案。有了明确的方案，工程师与 Agent 才能基于这一共识，进一步将其拆解、分块并稳步落地执行。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, absolutamente. I Creo que por eso. es importante pensar en el plan correcto por adelantado, que lo hará más fácil ya que ingenieros y Los agentes tienen la oportunidad toma este plan, descompóngalo y ejecutar.
-
-</details>
-
-### Minion：后台自主编码 Agent 的演进
-
-**Speaker B**: 当我们拥有了清晰的规划，接下来的核心步骤就是如何将其转化拆解为具体的代码实现。现在我们转向内部称之为 Minion 的系统。这是我们专门用于编写代码的后台 Agent。目前 Uber 内部大约有 15% 的 PR（Pull Requests）是由 Minion 参与或生成完成的。
-
-本质上，工程师在处理很多 PR 时更倾向于通过交互式的方式亲自动手编写，但对于那些拥有明确技术规范、或者所需人工管控极小的工作任务，我们希望最大程度地简化流程，直接将其委托给 Minion 处理。
-
-我们对此经历了数轮迭代。目前的最新版本被称为 Minion V2。它既支持通过 Web 界面访问，也可以直接在 Slack 中使用。你可以选择开启规划模式（planning mode）让其在后台自主推导工作，或者在任务非常直接明确时，直接下达单次指令让它在后台默默执行。
-
-Minion 通过挂载 Mega DevPod 获得了访问全部代码库的权限，因此它能触达我们内部所有的仓库和完整的代码底座。它可以跨多个不同的仓库协同工作，并依据你设定的执行方案和资源预算，自动化生成单个或多个代码提交与 PR。
-
-刚起步的时候，Minion 主要用于一些代码维护和辅助类工作。随着我们自研能力的演进，我们在 Minion 的运行环境中接入了越来越多的工具，现在它已经能够自主在 Web 端、移动端应用以及服务端 API 上对其生成的改动执行验证与测试。我们的长期目标是随着时间的推移，不断扩大工程师能够委托给 Minion 完成的任务范围与比例。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Cuando en Tenemos un plan, a continuación paso es cómo transformarlo, romperse en pedazos y darse cuenta. Ahora nosotros Pasemos a que somos internamente Lo llamamos Minion. Esto es nuestro agente de antecedentes para escribir código. Ahora alrededor del 15% de todos Los trabajadores de relaciones públicas pasan vía Minion. En esencia, bueno, ya sabes, hay un montón solicitudes de extracto, que Los ingenieros quieren Hazlo de forma interactiva, pero también queremos máximo simplificarlo para tareas donde hay buenas especificación o mínimo requerido control para que yo pueda Delegar esto a Minion. Y nosotros, de nuevo, creó varios iteraciones. Esta es la última. iteración, nosotros Lo llamamos Minion V2 y puede ser usar como a través de la web, así como a través de Flojo. Puedes elegir modo de planificación y permítele que para trabajar en fondo, o simplemente dar una solicitud y permítele que trabajo en segundo plano, si la solicitud es sencilla. Él tiene acceso, usando Mega Dev Pod, para que tenga acceso a todos nuestros repositorios y toda la base de código, que tenemos. Él puede trabajar con diferentes repositorios y crear uno o varias solicitudes de extracto basado en tu plan y presupuesto. Cuando nosotros acaba de empezar, Minion principalmente utilizado para tareas de apoyo código. En la medida de nuestras posibilidades desarrollo, añadimos cada vez más herramientas en Entorno de Minion, donde Él puede hacerlo él mismo para comprobar su trabajar en internet, móvil aplicaciones o API del servidor. Nuestro objetivo—con el tiempo aumentar la lista tareas que las personas puede desempeñarse para usando Minion. Aumentar la participación tareas a lo largo del tiempo.
-
-</details>
-
-### Slack 深度集成与即时故障修复
-
-**Speaker B**: 我觉得我们也可以看看它是如何在实际工作中配合协作的。由于它深度集成了 Slack，你的交互方式非常自然：只需在群聊或讨论串中直接 @Minion。你随时 @Minion，它就会实时向你汇报执行状态。你完全不需要跳出上下文切换到浏览器中，直接在 Slack 对话流里即可全程驱动它。
-
-比如，你可能正在 Slack 讨论串里与研发主管或业务产品经理探讨某些轻量级的设计改动。大家在对话中完成了讨论并达成了一致，这时你只需要在讨论串里直接回复：“嘿 @Minion，请读取这个讨论分支，为我们生成对应的代码变更与 PR 吧。”Minion 就会自动解析该 Slack 线程的完整上下文，并精准创建出对应的 PR。
-
-事实证明，这一集成在我们的运维支持与排障频道中表现得尤为出色：当有人在频道中上报 Bug 时，值班人员可以直接询问 Minion：“你能分析一下这里的问题出在哪吗？”Minion 会迅速排查并回复：“这是导致故障的根本原因。”此时如果改动看起来相对简单直接，我们就可以决定：“那好，现在就把它修复掉吧。”Minion 就会当场生成代码修复补丁并提交。这样一来，完全不需要经历繁琐的“排入待办列表、延后排期处理”等冗长流程，当场就能完成即时修复。随着 Minion 能力的不断增强，我们看到越来越多这样的敏捷落地案例。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Creo que nosotros también podemos ver cómo él, como él, eh. Porque él integrado en Slack, usted puedes simplemente recuérdalo. Tú escribe @Minion o lo que quieras ¿Estás haciendo esto? Puedes escribir @Minion, y él te lo mostrará estado, tú tampoco necesito ir a navegador, puedes para conducirlo directamente a Flojo. Tal vez tengas Hilo de Slack con gerente de desarrollo o comestibles gerente, usted puede discutir el diseño cosas sencillas. Tú solo discutan y estar de acuerdo en todo eso, y entonces dices, "Oye, @Minion, sigue a este rama, ¿puedes? crear una solicitud para ¿Extracto? Y luego él tomará el contexto de Ramas de Slack y creará para su solicitud de extracto. Resultó que muy útil incluso en nuestros canales apoyo: cuando alguien reporta un error, El asistente le pregunta a Minion: ¿Puede ver? ¿Cuál es el problema y Minion? Respuesta: "Aquí está." "la causa principal." Oh, esto se ve bonito simplemente. Vamos Vamos a arreglarlo ahora mismo, y él está Lo arreglaré. Eso es No existe este ciclo agregando a la lista de tareas pendientes o aplazamiento entonces, puedes Arréglalo de inmediato en el lugar. Así que nosotros cada vez vemos más tales casos, porque Minion también se vuelve más poderoso.
-
-</details>
-
-### 云端 DevPod 与秒级 Bazel 构建环境
-
-**Speaker A**: 这确实把整个构建与发布链条都打通了。我们此前也讨论过 DevPod，从那时起它又有了不少演进吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Por lo tanto , creo que nosotros recorrió el escenario colecciones. Nosotros también Ya se había hablado de ello DevPod. Ha mejorado desde entonces En aquel momento, ¿verdad?
-
-</details>
-
-**Speaker B**: 是的，没错。这里展示的正是我的所有 DevPod 实例。因为我目前处于图形化界面环境中，你可以直观看到它们。如果你需要创建一个全新的 DevPod，只需挑选对应的版本。针对 Minion，我们专门提供了一种定制化的 DevPod 配置，其中预装了全量仓库，并专门为与 Minion 协同工作进行了深度性能优化。而在工程师需要手动介入的交互式开发场景下，DevPod 也可以在短短数秒之内完成创建并准备就绪。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, sí, aquí mismo Todos se muestran mis DevPods. Porque yo Estoy trabajando en un gráfico. contexto, ya ves él. Pero si quieres crear un nuevo pod de desarrollo, tú eliges necesitas versión. Para Minion Hay una opción de pod de desarrollo, que contiene todo repositorios. Pero él también optimizado para usar con Esbirro. Para trabajo interactivo crea un pod de desarrollo mediante En cuestión de segundos y tú Ya lo tendrás lanzado.
-
-</details>
-
-**Speaker A**: 仅仅需要数秒钟，这确实令人印象深刻。我相信你们在底层采用了非常巧妙的技术机制，比如对环境进行常驻“预热”（warm-up）或者准备好预先构建完成的镜像供快速复制。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Oh, eso es impresionante, para En cuestión de segundos. I Estoy seguro de que Haz cosas inteligentes. cosas, sosteniendo todo " "calentado" o preensamblado para copiar.
-
-</details>
-
-**Speaker B**: 是的，机制正是这样运作的，这也是专为开发者打造的生产力基础设施。我们利用独立的云端环境和 Kubernetes 集群，所有资源均已提前预置妥当。因此当你发起创建请求时，系统只需快速克隆一份预先组装好的快照镜像，其中已经内置了各层构建缓存、所有的代码仓库以及必要的依赖项。换句话说，一切都已经就绪，你可以立即开启编译构建。
-
-值得一提的是，我们在全量代码仓库中统一采用 Bazel 作为构建系统。工程师可以直接拉取代码进入仓库并秒级触发 Bazel 构建。无论哪位工程师想要提交代码变更，都可以在瞬息之间拉起自己的独立开发 Pod——这是支撑起整个高效研发流程的核心支柱。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, funciona, así que ¿Cuáles son las herramientas para? desarrolladores. Nosotros utilizamos nube separada entornos, clústeres Kubernetes, donde todo está ya por adelantado preparado. Entonces cuando usted realiza una solicitud, Simplemente clonamos preensamblado imagen donde ya hay cachés colecciones, todas repositorios y todo lo demás otro. Es decir, todo listo para ti podría comenzar el ensamblaje. Quiero decir que nosotros usamos albahaca para todos nuestros repositorios como sistema de ensamblaje. I pudo entrar repositorio, lanzamos Basil y nosotros pasó por este proceso para una cuestión de segundos, donde cualquier ingeniero, Si quieres contribuir cambios en el código, crea El pod de desarrollo en un momento. Él la única manera
-
-</details>
-
-<!-- chunk 8/12 -->
-
-### 构建命令与云端 Agent 的统一
-
-**Speaker A**: ……能够构建任何模块，而且团队里的每个人都清楚这一点。现在，Agent 同样掌握了这些知识。在某种程度上，确实如此，对吧？云端的 Agent 清楚如何利用这些统一的构建命令，去构建或测试任何代码仓库中的任何模块。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: ...recoger cualquier módulo, y todo el mundo lo sabe este equipo. Y ahora Los agentes también lo saben. ¿De qué manera, verdad? Agentes En la nube saben cómo para recolectar o para probar cualquier qué módulo en cualquier qué repositorio, usando esos los propios equipos.
-
-</details>
-
-**Speaker B**: 是的，我认为这涵盖了代码生成的核心任务，这些任务既可以交互式完成，也可以通过 Minion 异步执行。接下来的问题是：假设你已经生成了一个 Pull Request（PR），接下来该做什么？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, Creo que esto cubre tareas principales con generación de código, que puede realizarse como de forma interactiva y vía Minion. Próximo pregunta: supongamos, Tienes relaciones públicas [PRs]. ¿Qué hacer más?
-
-</details>
-
-### 自愈型 CI 与内部循环提速
-
-**Speaker A**: 那么，也许我们首先应该探讨一下具备自愈能力的 CI（Self-healing CI）。我们意识到，我们的 PR 总量每年都在递增。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Entonces, eh, tal vez primero Consideremos el CI, que autorreparable. Entendimos que El volumen de nuestras relaciones públicas está creciendo cada año.
-
-</details>
-
-**Speaker B**: 确实如此。显而易见，它呈现出爆发式的增长。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Oh sí. Aparentemente, él creció de forma explosiva.
-
-</details>
-
-**Speaker A**: 是的，没错。关注一下我们的 P50 和 P90 周期时间——从内部循环的角度来看，你手头有一个 PR，想要把它调整到可用状态，创建远程 PR，在 PR 创建之后，需要获取人工审查并跑通所有的 CI 检查。我认为，正如在其他任何公司一样，代码审查和检查已经成为了巨大的瓶颈，而且我们看到这种压力年复一年地加剧。因此，我们高度聚焦于此，剖析每一个环节，并在 AI 时代对其进行深度优化。
-
-首先，我们做的是将大量此前在 PR 创建之后才运行的轻量级 CI 任务，直接前置转移到内部循环中，把它们全部打包收敛到一个命令里——类似于来自 AIFX 的统一验证命令（Validate from AIFX）。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, sí. Nuestro tiempo ciclo P50 y P90, en cuanto a ciclo interno, donde tienes relaciones públicas y quieres traerlo a condiciones de trabajo y crear un remoto Relaciones públicas y después creación de relaciones públicas— recibiendo verificación personas y Superando todos los CI. Creo que el cheque se hizo grande "cuello de botella", como en en cualquier otro empresas, y vemos la diferencia de año en año, así que estamos muy enfocado en, para clasificar cada uno aspecto y profundo optimizarlo para la era de la IA. Entonces, primero, lo que hicimos fue Tomé un montón de CI simple- tareas que anteriormente eran lanzado después crear relaciones públicas y Los trasladaron a bucle interior, juntarlo todo un equipo, como- Validar desde AIFX.
-
-</details>
-
-**Speaker A**: 这样一来，当 Agent 创建 PR 时，它能够自动启动并跑通这轮预检查循环。假设你提交了一个 PR，但依然有部分检查项未通过，这时我们的自愈型 CI 便会介入。你可以将该能力应用到所有 PR 上，或者针对特定分支分别配置。
-
-这是 Uber 专门的一套工具链，我们将其集成注入到 GitHub 的每一个 PR 中，方便工程师将其与正在处理的 Issue 关联起来。在这里，你可以清晰地看到哪些检查没有通过，并能配置一整套自动化流程：自动请求审查、自动合并，以及自动修复。归根结底，我们所做的一切都是为了大幅压缩 P50 和 P90 的周期耗时。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Entonces, cuando el agente crea relaciones públicas, él puede comenzar, ellos puede pasar esto ciclo de verificación y Digamos que tú Creé una solicitud de extracción, pero algo más Todavía no funciona. Luego en somos CI, que autorreparable. Puede aplicar esto a todas las PR o por separado a todos. Él Cadena específica de Uber, que añadimos a todas las PR en GitHub para que puedas podría atarlo con un problema que laboral. Puede ver qué comprobaciones No pasar. Poder establecer una pila automatizaciones: solicitud automática para verificación, fusión automática, autocorrección. En esencialmente, todo lo que podemos hacer reducir el tiempo de ciclo P50 y P90.
-
-</details>
-
-### 代码收件箱与风险评估信号
-
-**Speaker A**: 当完成了上述这套流水线后，我们构建了一个类似于“代码收件箱”（Code Inbox）的工作台。这里展示的是测试预览版，任何工程师都可以进入这个页面，一览所有等待自己审查的 PR，以及所有由自己发起、正等待他人评审的 PR。
-
-因此，如果一名工程师提交代码并发起审查，我可以切换到该页面，全盘查看目前为止已经完成的各项校验。这极大地简化了认知负荷：我能够直观看到 AI 代码检查已经顺利通过，并清楚地看到它具体验证了哪些内容。这里包含端到端完整性测试的界面截图，所以我一眼就能把握状态，做到心中有数；你只需快速扫视一眼即可。这里甚至还附带了自动化测试的录屏视频，并且能看到代码构建的结果等等全部细节。
-
-此外，我们还引入了风险评估指标、该 PR 的潜在破坏半径（blast radius）等维度。所有这些信息，都为工程师提供了极佳的辅助信号，帮助他们准确判断该变更是否值得投入合并，以及应当重点关注 PR 的哪些核心部位。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Y cuando todos ustedes Lo harás, lo tenemos algo así como "código-" bandeja de entrada. Se muestra aquí su versión de prueba, donde cualquier ingeniero pueden venir y ver todos los PRs esperando él, y toda la publicidad que él creado y esperando su consideración. Por lo tanto, si un ingeniero envía esto a comprobar, yo Me voy a cambiar a este página. Puedo para ver todo lo que lo hecho hasta ahora. Esto simplifica enormemente Entiendo que esa comprobación de código inteligencia artificial tuvo éxito. Aquí cosas que él comprobado. Esta es una imagen pantalla de prueba en integridad. Así que yo Lo sé, de acuerdo, lo entiendo. Puedes simplemente Echa un vistazo rápido. Aquí También hay un vídeo. Sí, ya veo resultados del ensamblaje y todo lo que. Nosotros también agregar un indicador riesgo, radio derrotar esta PR, etc. Todo esto dará Los ingenieros son geniales señales a para entender si vale la pena implementar esto y ¿Qué partes de las relaciones públicas deberían prestar atención.
-
-</details>
-
-### 应对 PR 洪峰与 CI 红线警报
-
-**Speaker A**: 在这个方向上，我们目前仍在积极推进演进。我们脑海中有很多构想，但当务之急是确保底层架构能够承受住 PR 洪峰的冲击。
-
-事实上，我们此前不得不为内部的 CI 系统拉响“红色代码”（Code Red）警报，因为平台上的 CI 任务量同比翻了一倍甚至更多。因此，我们必须大幅加固底层的基础设施基石，以随时应对大量新增 PR 的持续涌入。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Y entonces, Creo que todavía Estamos trabajando activamente en por la presente. Tenemos mucho ideas, pero queremos para asegurarnos de que listos para la afluencia solicitudes de extracción (PR). De hecho, nosotros tuvo que anunciar "rojo" interno código" para nuestro CI- sistemas, porque número de tareas de CI con se duplicó año tras año o incluso más. Así que tuvimos que fortalecer mucho fundamentos en este en el campo para ser listos para la afluencia nuevos PR.
-
-</details>
-
-**Speaker B**: 是的，而且我认为你也观察到了：工程师们已经无法像过去那样，对每一个 PR 都做到同样细致入微的人工审查了。所以，你们打造这些工具的目的，正是为了高亮提示哪些 PR 值得投入更多注意力，而哪些变更在很大程度上属于低风险变更——无论从影响面还是潜在破坏半径来看都是如此。
-
-关于未来的代码审查，你的长远判断是什么？你认为人类的代码审查会一直不可或缺，还是说在某些场景下它完全可以被取代？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, y creo que tú También ves que Los ingenieros no pueden puede comprobarlo todas las relaciones públicas con el mismo cuidadosamente, como más temprano. Entonces, supongo que tú crear herramientas para para señalar cuál De ellos vale la pena prestar atención más atención, y cuáles puede ser bajo riesgo en en muchos aspectos, tal vez bajo la influencia o radio de daño. ¿Cuál es tu opinión sobre de lo que sucederá en el tiempo ¿Con verificación de código? Como ¿Tú crees? siempre será necesario verificación de código una persona, o para algunas cosas ella ¿Puede desaparecer?
-
-</details>
-
-### 审查安全界限与“绿色通道”
-
-**Speaker A**: 是的，毫无疑问。首先，我们始终把安全性放在首位，因为对于 Uber 而言，线上事故的代价是极其高昂的。因此，即便拥有了所有这些辅助工具，现阶段我们依然严格要求：凡是进入主干的 PR，都必须经过工程师的人工审核。
-
-随着我们对自身风险评估模型的置信度不断提高——我们拥有并深入回溯了过去多年的全量历史数据，对这些历史样本的分析越透彻，同时对 AI 代码自动化检查的信任度越高——未来对于某一类明确判定的低风险 PR，我们完全可能开启所谓的“绿色通道”（Green Corridor），即允许其全自动合并上线。
-
-但在迈向这一步之前，我们必须在各个维度上确保绝对的安全与万无一失。眼下的第一优先级，依然是如何简化工程师的工作，为他们集齐所有关键评估信号，以加速人工审查进程。只要我们把这一步夯实走稳，我相信随着时间的推移，能够自动批准合流的 PR 比例必将逐步提升。但现阶段的 P0 和 P1 核心优先级，始终是将所有审查信号统一收敛到一个集中的地方。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, definitivamente. Por lo tanto, Sí, creo que, en primer lugar, siempre queremos para estar seguros, porque costo del incidente Para Uber es muy alto. Así que incluso con todos estas herramientas, En este momento todavía estamos exigimos que El ingeniero comprobó cada PR que llega. Cuanto más Estamos seguros nos metemos en nuestro evaluación de riesgos, por lo tanto más podemos Échale un vistazo retrospectivo datos de años, o no ¿Sí? Tenemos todos estos datos. Y cuanto más tenemos confianza en nuestras inspecciones código artificial intelecto, tal vez, para una determinada clase PR de bajo riesgo nosotros podemos encender eso, lo que llamamos "corredor verde", es decir, automático implementación. Pero nosotros queremos ser absolutamente seguro de en todos los aspectos, especialmente que pasar a este. Y ahora máxima prioridad— cómo hacerlo más fácil ingenieros recibiendo todo lo necesario señales para Revisión más rápida. Y si estamos bien Nos ocuparemos de esto, yo Estoy seguro de que con el tiempo podremos aumentar porcentaje automáticamente Relaciones públicas aceptadas. Pero este prioridad P1 o P0 es a Primero reúnan todos señales en una lugar.
-
-</details>
-
-### Slate 环境沙箱与端到端手动验证
-
-**Speaker B**: 极好。是的，把代码放在沙箱（“Box”）里跑确实很棒，我很喜欢这种方式。但这正是我们必须面对的问题：比如我该如何验证代码逻辑的正确性？对于不熟悉内部行话的人来说，“校验正确性”本质上就是手动测试（Manual Testing），对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Perfectamente. Sí, pero el código en "En cajas" es bueno. Me gusta. Esto es lo que debemos hacer tocar, por ejemplo, ¿cómo puedo para comprobar para que sea correcto. Y comprobando corrección, para aquellos que ¿Quién no lo sabe? jerga interna —esto es manual ¿Probando, verdad?
-
-</details>
-
-**Speaker A**: 没错，就是手动测试。假设我现在正在开发一个新功能，这个功能横跨并影响了两到三个微服务。我该如何确认这个功能端到端能够正常跑通？
-
-在引入 Agent 之前，工程师们典型的工作流程依托于我们称之为 Slate 的系统。本质上，你可以为自己正在开发的代码分支单独拉起并部署一个专属副本环境。然后，你可以将测试账号的 UID 流量精确导向你所创建的这个副本中。当你向系统发起调用时，请求就会精准命中你分支上的最新代码。
-
-事情就是这样运转的：你处于当前分支上，而其余所有未修改的上游及下游请求，都会自动走回常规的测试过渡环境（Staging）。因此，你可以无缝进行端到端全链路验证，完全不必操心其他区域基础设施的部署负担，而且流量路由会自动覆盖整个微服务拓扑图。
-
-举个例子，你可以在移动端应用中指定：“看，这是一个我用于测试的专属测试账号。”于是调用链路流经各个服务时，只要遇到被修改的目标服务，请求就会自动转入你部署的 Slate 实例上。如果你同时调试两个或三个服务，流量便会在这两三个被测服务间无缝穿梭。也就是说，你甚至可以做到多服务同时联合测试。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, pruebas manuales. Sí, quiero, digamos, Estoy trabajando en algo nueva función. Ella afecta a dos o tres servicios. ¿Cómo lo hago? Averigua si funciona esta función de ¿De principio a fin? Entonces, trabajador típico proceso para ingenieros —esto, digamos, enfoque preagente, Lo llamamos pizarra [Slate]. Esencialmente, puedes crea el tuyo propio una copia que despliega una rama, sobre ¿Para qué trabajas? Y tú ¿Puedes dirigir? tu prueba UID de cuenta en creado por ti Copiar. Entonces cuando entras dentro del sistema, usted ejecutar esta rama. Así es. En curso rama y el resto ascendente y consultas descendentes ve a otros entornos intermedios. Por lo tanto, usted puedes probar de principio a fin, no preocuparse por los demás regiones infraestructura. Y esto se extenderá a todo el gráfico de servicio. Entonces, puedes para decirlo con tus propias palabras aplicación móvil: "Oh, esta es una cuenta de prueba. ¿Cuál quiero? comprobar". Él pasará por otros servicios y cuando afectará al servicio, ¿Qué se está probando? irá a tu Instancia de pizarra [Slate]. Si usted prueba dos o tres, luego pasará a servicio que probado, para todos dos o tres. Así que tú incluso puedes hacerlo probar múltiples servicios simultáneamente.
-
-</details>
-
-### MCP 驱动的自动化 Slate 部署与测试
-
-**Speaker A**: 既然我们已经具备了这套坚实的基础设施，接下来要做的，就是训练 Agent 学会如何部署和使用 Slate。同时，我们向 Agent 开放了所有现存的内部 API，使它们能够自如地在各个微服务之间进行导航和交互。
-
-本质上，以前作为工程师，每当我想做一次校验、想要手动验证自己的改动时，我掌握了一套相当出色的自动化手段。而现在，我只需将这些指令下发给 Agent，它们便能完全自主且安全地沿着整条链路，对你提交的代码变更完成端到端测试。
-
-是的，这里展示的就是它的 Web 端形态。你可以清晰地看到，这实际上复用了我们经过严格审批的标准 CLI 模板。它通过 MCP（Model Context Protocol）接入 Slate 服务，创建出全新的 Slate 隔离环境，并赋予该环境指定的命名标识；紧接着，一旦环境构建完毕，指令便会自动执行，将目标服务部署到该环境中……
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Ahora que teníamos esto, necesitábamos solo agentes de entrenamiento Implementar Slate. Nosotros también les dio todo API existentes que se pueden uso para navegación en cualquier ¿Cuál de los servicios? En esencia, era una situación en la que estoy como El ingeniero quería realizar una inspección, es decir, deseado manualmente para probar tu cambios. Yo tenía forma de hacerlo bastante genial método. Y ahora yo Simplemente puedo dar instrucciones esto es para agentes y ellos podrá hacerlo de forma segura prueba el tuyo cambios a lo largo. Sí, aquí te lo mostramos versión web de esto, y tú puedes ver De hecho, que este es el la misma plantilla CLI que Hemos aprobado. Él utiliza pizarra [Slate] MCP para crear uno nuevo entornos de pizarra, indicando el nombre de este ambiente. Y luego, cuando el entorno creado, dice implementar el servicio en este entorno,
-
-</details>
-
-<!-- chunk 9/12 -->
-
-### 基于 Slate 与 Jaeger 的微服务隔离环境与分布式追踪路由
-
-**主讲人**：在指定了服务名称之后，这是一次针对该服务的测试。现在，它专属的 Slate（沙箱/白板）环境已经生成出来了。在用户界面上可以看到，如果查看这里，你会发现可以固定 UUID、设定针对该副本的测试账号，并且能看到位于该环境下的所有服务，甚至能查看具体的 Git SHA 提交哈希。现在，AI 代理在内部就可以直接调用所有这些技能与工具。
-
-正如你所看到的，它对该 Web 前端组件运行了 A/B 测试。代理在 Slate 环境中打开浏览器，将 `main` 主分支上的效果与我分支上的修改进行对比，并为我自动生成了一份完整变更清单的评估报告。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Indicando el nombre del servicio. Esto es una prueba del servicio. Y ahora apareció en su propio entorno Slate. En la interfaz de usuario, como verás si miras aquí, puedes fijar el UUID, cuentas de prueba para esta copia, y verás todos los servicios ubicados en este entorno. Puedes ver el Git SHA. Y ahora el agente puede internamente usar todas estas habilidades y herramientas.
-
-Entonces, ¿cómo verás? Él dirigió A/B testing de esa web-elemento. Él abrió el navegador agente en ese entorno de Slate con lo que hay en la rama principal (main) y en mi rama. Y me creó un informe para que yo pueda ver la lista completa de cambios.
-
-</details>
-
-**主讲人**：随后我们可以直接查看它生成的报告。该报告清晰地对比了“修改前（before）”与“修改后（after）”的状态，证明没有引入任何功能回归。这对工程师来说极易核验，而且我们还可以直接将屏幕截图和视频补充到 PR（Pull Request）中。我们在 iOS、Android 以及 Web 端都拥有相同的这套能力。如果你想直接测试服务端的 API 接口，同样也可以做到。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Y entonces, ya sabes, después podemos ir al informe que genera. Digamos que él creó un informe que muestra el estado "antes" y "después", muestra que regresiones no hay, y para los ingenieros es muy fácil comprobar, y nosotros podemos añadir capturas de pantalla y vídeos para el PR. Tenemos lo mismo para iOS, Android y web. Y si quieres probar el API del servidor, también puedes hacerlo.
-
-</details>
-
-**对话嘉宾**：我只想补充一点，如果你不在 Uber 工作，可能很难体会到这一点：Slate 极其关键。因为 Uber 内部依然维护着数以千计的微服务（或者有些甚至算不上真正的“微”服务）。要想在某个单一服务中做出修改，同时跑通完整的端到端集成测试，本身就是极其困难的一件事。这就是为什么后来催生并构建出了 Slate。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Solo quiero agregar que hay cosas que puede que no aprecies si no trabajas para Uber, pero Slate es muy importante porque Uber todavía tiene miles de microservicios, o tal vez no del todo micro, así que correr cambios en un solo servicio cuando lo deseas para hacerlo de principio a fin pruebas es bastante difícil, ¿verdad? Por eso a continuación se creó Slate a lo largo de los años.
-
-</details>
-
-**主讲人**：没错，而且不仅如此，你还需要考虑固定测试账号的请求路由机制。比如，什么叫做“固定测试账号”？它指的是同一个测试账号，我希望它发起的请求专门定向路由到我刚部署在测试环境下的那条特性分支上。这绝不是一项简单的任务。
-
-它之所以能够正常运转，是因为我们在 2017 到 2018 年左右构建了另一套核心基础设施——分布式追踪系统 Jaeger。现在它已经完全开源了。在我们内部，所有的微服务都深度集成了 Jaeger Span。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, y se necesita más pensar en enrutamiento de cuentas fijadas, ¿bien? Por ejemplo, ¿y qué es fijo cuentas? Este es el mismo cuenta de prueba que quiero dirigir a mi rama que solo fue desplegado en ambiente de pruebas. Esto es completamente no es trivial tarea.
-
-Entonces, en realidad, esto funciona porque ¿qué más hemos construido? En algún momento de 2017-18, se llama Jaeger, esto es infraestructura de rastreo repartido. Ahora esto es código abierto. Y todos los nuestros servicios tienen tramos de Jaeger.
-
-</details>
-
-**主讲人**：事实上，无论请求在何处被发起，系统都会维持父级 Span（Parent Span），而在调用链的每一个子阶段都会衍生出子级 Span（Child Span）。你可以在追踪链路中附加任意的上下文元数据（Baggage），这些 Baggage 会沿着整个服务调用栈一路透明透传向下扩散。
-
-因此，当你从 Slate 的 Web 界面发起请求时，我们实际上就在 Baggage 中注入了标记：“这里是正在被测试的服务列表，这里是需要定向路由的目标账号”。当该请求穿过我们的服务网格（Service Mesh）时，网格组件能够识别出这些 Baggage 标签，并做出判断：“哦，这个请求不应该走默认环境，而是需要精确路由到对应的 Slate 沙箱环境”。
-
-正是因为我们早已构建了完善的分布式追踪体系并在调用栈中可靠透传，你现在才能真正进行端到端的隔离测试。我们能够放心地把此类测试请求直接引导至所需的目标环境，从而极大地简化了微服务下的测试复杂度。我们花了数年时间才让所有既有服务全面适配这套机制，而后续所有全新的服务在设计之初就天然具备这一能力。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: De hecho, no importa dónde hubo un desafío, hay tramo padre, y en cada etapa es desarrollo infantil, y tú puedes agregar cualquiera equipaje al rastreo que se extenderá a través de la pila de llamadas.
-
-Entonces cuando hagas la solicitud desde esta web-interfaz de Slate, nosotros de hecho indicamos que aquí están estos servicios que se están probando, y aquí está la cuenta que quiero dirigir. Desde la solicitud pasa a través de nuestro malla de servicios, reconoce este equipaje y puedo decir: "Oh, yo quiero enviar esto no a la producción o pregunta general, sino en este entorno de Slate".
-
-Porque nosotros rastreo desarrollado y se propaga a través de la pila, ahora tú de verdad puedes probar, y nosotros podemos confiar en dirigir tales consultas de prueba en los entornos necesitados, lo cual simplifica enormemente las pruebas. Se necesitaron años para asegurarse de que todos los servicios existentes eran adaptados para esto, y totalmente nuevos fueron creados a partir de teniendo esto en cuenta.
-
-</details>
-
-### 数据录制与流量回放机制（Capture and Replay）
-
-**对话嘉宾**：我逐渐体会到一种明显的趋势：在 AI 时代到来的多年前，Uber 就已经在不断打磨与构建这套既方便工程师手动测试、又极易实现自动化的基础设施。如今有了 AI，外界感觉这些功能就像是过去一年里凭空做出来的，但实际上你们是站在了过去多年持续深耕的技术基石之上，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Estoy empezando a sentir la tendencia de que Uber, años antes de la era de la IA, construyó infraestructura que es fácil de probar para personas o fácilmente automatizar. Y ahora con la IA parece que construimos esto durante el último año, pero en realidad tú has construido sobre la fundación que fue creada a lo largo de los años, ¿no es así?
-
-</details>
-
-**主讲人**：正是如此。我可以肯定地说，如果我们没有像 Slate 这样的底层系统支撑，AI 代理生成的代码将极其难以自动核验，也就根本无法落地端到端的自动化。正如你所言，这些既有的技术积累起到了决定性的助推作用。
-
-另外，我还想分享另一个针对 Uber 业务场景非常独特、且极难做好的工程实践。过去我们内部有过许多类似的探索和演进版本，但我认为目前这一版绝对是我们做得最出色的，并且能够切实推广推广至所有团队。其核心理念在于对真实业务“上下文”的把控。
-
-哪怕仅仅看我们最核心的乘客端主 App，其中就包含数百个不同的功能界面。大多数人眼中的“Uber App”通常就是指这款乘客端应用。但实际上，我们涵盖了多种不同的业务线（Lines of Business）、极为丰富的细分产品线、成百上千个不同的运营城市，以及数不胜数的业务维度。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí. Estoy seguro de que si no teníamos esos sistemas como la Slate, los agentes serían muy difícil por tu cuenta ser revisado. Entonces tú no puedes hacer esto automatizar, y así sucesivamente, como dijiste, tales cosas realmente ayudan.
-
-Yo también te contaré sobre otro algo interesante que es muy específico de Uber y muy previamente, sí, y es muy, muy difícil de hacer bien. Tenemos incluso habido muchas versiones de similares desarrollos en el pasado, pero creo que esto probablemente nuestro mejor versión, y podemos escala realista en todos los equipos. Pero esencialmente, la idea en contexto, porque en nosotros, incluso si mira a la aplicación principal para pasajeros, ¿verdad? Tenemos cientos de pantallas. Y esta aplicación es para pasajeros—esto es lo que la mayoría de la gente considera la aplicación Uber, ¿sí? Esta es la aplicación para pasajeros.
-
-</details>
-
-**对话嘉宾**：也就是说，如果要验证一项全新改动，并排查在所有可能的业务组合下是否引入了破坏性回归，如果采用穷举排列组合的方式，你可能需要针对整条技术栈维护并运行成千上万个测试用例。这正是我觉得极为棘手的地方。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, tenemos diferentes negocios, varias líneas de productos, ciudades diferentes, un montón de otras dimensiones. Como probar algo nuevo y descubre si ninguna regresión en absoluto combinaciones posibles. Si estuvieras creando todas las permutaciones, tú tendría que apoyar a miles de pruebas por todas partes de la pila, y esto es exactamente lo que es difícil para mí tarea.
-
-</details>
-
-**主讲人**：正是如此。因此针对部分最复杂的平台，我们采用了所谓的“捕获与重放”（Capture and Replay）机制。本质上，由于我们内部对所有微服务都推行了标准化的服务框架，你只需挂载一层通用的中间件（Middleware），就能轻松接入并直接录制生产环境中的真实线上流量。
-
-该系统不仅能够录制各服务层级的入站（Inbound）与出站（Outbound）请求，还能完整拦截并记录所有向下的下游 API 调用。这些成对的请求与响应都会被固化持久化下来。从某种意义上说，你由此获得了一套包含所有下行依赖调用的完整请求/响应历史快照。
-
-所有捕获到的流量数据都会经过一条处理流水线（Pipeline）。在这条流水线上，平台团队可以配置简单明了的路由与过滤规则：例如，当请求体包含特定字段时，提取该值作为关键维度参数。这样一来，团队就能灵活固化并提取出对其最为关键的各类业务维度。
-
-基于所有捕获的请求与提取的参数维度，系统可以自动聚合出平台当前在线上实际支持的全量组合矩阵。我们称之为“Match Guard”（匹配守卫）。我们直接将其接入到 CI/CD 流程中并在部署前执行：当任何 PR 提交时，系统都会基于这套全量业务组合运行发布合规校验，精准比对变更前后的数据差异。这赋予了工程师极高的发布信心——确保自己的修改绝不会破坏任何隐藏边界，比如在某种特定配置下，针对巴西地区的特定行程缓存策略是否被意外破坏。这种隐蔽场景无论是靠人工测试还是单纯靠 AI 代理，往往都极难全面覆盖。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Por lo tanto, para algunos de nuestros el más difícil plataformas que lo usamos así llamada "captura y reproducción" (capture replay). Esencialmente, tú puedes admirar tienda de comestibles de verdad tráfico utilizando sólo uno intermedio software (middleware), porque ahora tenemos marcos estandarizados para todos servicios. Esto es muy fácil de integrar.
-
-El sistema captura no solo entrantes y tráfico saliente en niveles de servicio, pero también todos llamadas a API inferiores. Estas solicitudes y respuestas también están fijos. Entonces en cierto sentido tú te llenas historial de consultas respuestas, incluyendo todos solicitudes salientes. Todo estos datos capturados pasar por cinta transportadora donde puedes configuración sencilla reglas: si en la consulta tiene dicho campo, entonces este valor para importante parámetro. Entonces, tú ¿puedes arreglarlo? cualquier parámetro importante para el equipo plataformas.
-
-Tener todo consultas y parámetros, se puede generar juego completo actual combinaciones que con el respaldo de la plataforma. A esto lo llamamos "match guard"—puedo ejecuta esto antes desplegado en nuestro CICD, para que para todas las PR en este comprobación de liberación conformidad juego completo combinaciones y ver la diferencia antes y después. Esto da alta confianza: ¿No estoy rompiendo algo? Por ejemplo, caché-viajes a Brasil en esta configuración, eso sería muy difícil probar manualmente ingenieros o agentes.
-
-</details>
-
-### 会话检索、单请求复现与历史工具演进
-
-**对话嘉宾**：所以整个链路的第一步是流量捕获，随后系统会基于捕获到的查询数据自动重放，以检测可用性与潜在的业务回归，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Entonces, el primer paso es captura de datos y entonces su sistema reinicia a consultar disponibilidad regresiones.
-
-</details>
-
-**主讲人**：是的，我带你直接看一个已经开启该功能的业务域界面。在这里你可以浏览所有已被录制捕获的会话（Sessions）。我可以随意点进任意一个具体会话，随即就能查阅到该请求附带的所有元数据和标签信息。实际上系统已经清晰标注：“该请求被标记为 marketplace 类型，子类型为 Eats（餐饮外卖），业务线归属于食品业务，处于某种特定的终态生命周期”。平台完整保存了这条请求的全部原始上下文。
-
-你还可以查阅所有相关的下游出站调用。点击展开后，系统会展示出该出站连接具体的请求报文与下游返回的响应体。在页面顶部，你可以看到对应的 Worker 进程 UUID，或是用于检索的 Slate 沙箱环境名称。
-
-举个实际场景：假设我正在修复一个仅在旧金山特定条件下的 Uber Eats 订单中才会触发的偶发 Bug。我做完代码修改后，可以进入这个界面，直接针对该 Bug 关联的 Slate 沙箱环境发出指令：“把这个线上录制下来的真实请求，单独在我当前分支的 Slate 环境中重新回放一次，并把差异对比展示给我看”。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, voy a seguir adelante uno de los dominios donde esto está activado. Tú puedes verlo todo sesiones capturadas. Puedo ir a cualquier de las sesiones. Siguiente ver todos los metadatos y etiquetas. De hecho, ella dice: "Oh, esta solicitud marcado como mercado, escribe 'come' (Eats). Marcado como línea de negocios de alimentos. Está ubicado en como esto condición terminal". Ella sabe que capturó la consulta completa.
-
-También puedes ver todo fines de semana usados peticiones (downstream requests). Si nosotros hagamos clic en ellos, el sistema mostrará una solicitud y la respuesta para conexiones salientes. Y si lo miras desde arriba, ahí está el UUID del trabajador proceso o nombre de la Slate entorno de búsqueda.
-
-Ejem, entonces digamos que si alguien, si trabajo sobre el error que por alguna razón afecta solo viajes de Uber Eats en San Francisco. Sí. Estoy arreglando esto error, y entonces puedo crear un entorno Slate por este error por mis cambios en ¿Adónde puedo ir aquí y decir: "Juega solo este solicitud en mi entorno de Slate y muéstrame la diferencia aquí"?
-
-</details>
-
-**对话嘉宾**：展示修改前后的差异，然后你期待看到这个 Bug 得到修复或者出现符合预期的业务变更。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Muéstrame la diferencia, y esperas corrección o ciertos cambios.
-
-</details>
-
-**主讲人**：对，我期待看到它被正确修复。由于我预先知晓该请求在修改前后的表现，随后我不仅能在单一维度上复现它，还能结合前面提到的 Match Guard 机制，利用自动生成的全量维度组合，对这些微服务运行完整的端到端自动化测试集；同时，这也为开发人员提供了一种极其简便的手动单点排查手段，帮助你精准聚焦在当前关注的那一种极端特定组合上。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Espero una corrección. Entonces, ya que lo sé consulta antes y después de eso yo estoy esperando... Y luego yo ¿puedo hacer esto por de cierta dimensión o úsalo como... Y también generamos eso, quien mencionó cómo coincide guardia (Match Guard), que está completo un conjunto de posibles medidas para esto. Para que puedas para crear un cierto conjunto de medidas automatizado pruebas para esto equipos, así como forma más fácil prueba manual uno específico una combinación en la que estás concentrado.
-
-</details>
-
-**对话嘉宾**：我在 Uber 的时候系统里还没有这套机制，不过当时有两款名为 Deputy 和 Cerberus 的内部工具，但那些应该算是非常早期的雏形版本了。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Cuando estuve allí, teníamos este no fue el caso, pero había algo llamado Diputado (Deputy) y Cerbero (Cerberus), pero este probablemente eran muy primeras versiones.
-
-</details>
-
-**主讲人**：是的，那确实是底层演进的开端。正是从 Deputy 和 Cerberus 开始沉淀出了流量路由的能力：Deputy 支持将生产环境中的任意指定查询流量无缝路由到你的测试实例上，而 Cerberus 则负责从你的测试环节中……
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, de hecho, eso es lo que permitió al Diputado y a Cerbero—esta es una oportunidad ruta cualquiera lo cual... el Diputado permitió ruta cualquiera qué consulta de productivo entorno a su instancia de prueba y Cerbero—de tu prueba...
-
-</details>
-
-<!-- chunk 10/12 -->
-
-### Slate 与 Capri 在沙盒重放中的协同
-
-**Guest**: ……本地复制回测试服务器。但现在我们有了 Slate 环境，就不一定非得依赖副驾（adjunct）和 Cerberus 了，因为……
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: local copiar de vuelta a servidores de prueba. Pero ahora que tenemos Hay una pizarra [Slate], no la tienes necesariamente usar al adjunto y Cerbero, porque ya...
-
-</details>
-
-**Host**: 你能详细展开说说吗？有了 Slate 环境之后，为什么就不需要使用它们中的任何一个了？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: ¿Puedes expandirte? Entorno de pizarra [Slate], y nosotros No hay necesidad usar Ninguno de ellos.
-
+<details><summary>Original English</summary>
+What kind of internal tools do software engineers at Uber use to build software today? We get an exclusive, insider, and visuals-heavy look from one of Uber's longest-tenured engineers, Uday Kiran Mendesetti. Today, Uday leads much of the work on agentic AI at Uber. In this conversation, we get into internal developer systems Uber has built and used pre-AI like UOwn, M3DB, Michelangelo, Cadence, Morpheus, and others. AI foundational systems the company built like its MCP gateway, AI Guard, and AI FX. Recent systems used by nearly all engineers like Minion, Code in Box, Slate, Shepherd, Wisdom, and others. If you want to understand what AI-native development looks inside of a modern tech company with thousands of engineers like Uber and why it's much easier to retrofit AI on top of battle-tested developer infra, this episode is for you. This episode is presented by TurboPuffer, Vector, and Fulltext Search built on object storage. It's fast, cheap, and extremely scalable. Today's episode is about the close to two dozen internal systems that Uber has built to help engineers ship with AI agents. One of the takeaways will be that production-ready code is far more complicated than just using an AI coding harness. The harness is the easy part. What's hard is all the things around them. This is where I need to mention our season sponsor, WorkOS. One piece that is always a hard problem with agents is permissions. Do you want an agent to have standing access to everything it might touch, or do you just approve every single prompt until you just stop reading the prompts? WorkOS built Airlock for this. Airlock is an authorization layer that sits between your agents and the tools they call, and it judges every single request against the agent's intent and your rules. You write the rules in plain English. Agents never see your credentials, and every verdict is logged. It works with coding agents like Cloud Code and Codex. WorkOS Airlock is how agents do real work without overpermissioning. Check it out at workos.com/airlock.
 </details>
 
-**Guest**: 我只是想强调一下这一点，因为从外部来看可能很难体会到，但实际上搭建这套体系非常困难。因为每一个单独的微服务——而这里有成千上万个微服务——都必须支持这些能力，比如路由支持，从而能够将生产环境的数据分流并进行重放，不是吗？可以想象，这背后涉及了大量的工作。
+### 早年加入 Uber 与微服务演进
 
-<details>
-<summary>Original English</summary>
+Uday，欢迎来到播客。非常感谢邀请我。我一直在关注你的工作，看到你所产生的影响力以及你为所有工程师发布的优质内容，真的很了不起。所以今天能来到这里和你聊聊我们正在做的事情，我感到非常荣幸。嗯，早在《The Pragmatic Engineer》诞生之前，我们就在 Uber 一起工作过——不是严格意义上的直接共事，但我也知道你的工作。你是什么时候加入 Uber 的？没错，我是 2015 年 5 月加入 Uber 的。事实上，当初内推我的两位工程师现在还在这里。我加入的是实时 API（real-time API）团队。当时我们正处于试图将单体应用拆分为微服务的时期，我负责我们所有移动应用的 API 网关，也参与了移动端协议的改造。从那以后，我在许多不同的业务平台工作过，包括履约、Uber for Business、跑腿员入驻（runner onboarding）和市场定价。而过去这一年则全部聚焦于智能体 AI，涵盖面向我们的用户、客户支持、终端用户等方面。所以，过去一年做这些事情就像坐过山车一样。
 
-**Guest**: Solo quiero para enfatizar, porque creo que, que es difícil de ver desde fuera, pero es muy difícil de construir, porque cada individuo servicio—y hay miles de ellos— debe apoyar estas cosas, de enrutamiento, por ejemplo, para deleitar datos productivos y reproducción, o no ¿Sí? Supongo que Fue mucho trabajo.
-
+<details><summary>Original English</summary>
+Uday, welcome to the podcast. Thank you so much for having me. I've been following your work. It's amazing to see the kind of impact you've had and all of the great content you publish for all of the engineers. So I'm super honored to be here and talk to you today about what we're doing. Well, we worked together well before the pragmatic engineer was born back at Uber, not not together, together, but I knew of your work as well. When did you join Uber? Exactly. Yeah, so I joined Uber in May 2015. In fact, like the the two engineers who referred me, they're still here. So I joined in our real-time API team. It was during the period where we were trying to break our monoliths into microservices, and I was working on our API gateway for all of our mobile apps. And like I worked on changing our mobile protocol. Since then, I worked on many different business platforms from our fulfillment, Uber for Business, on our runner onboarding, marketplace pricing. The last one year has been all agentic AI, both for our users, customer support, end users, and so on. So yeah, it's been like a roller coaster last one year on working on this.
 </details>
-
-**Host**: 是的。
 
-<details>
-<summary>Original English</summary>
+对那些当时没和我们一起在 Uber 工作过的人来说，我们能不能简单回忆一下实时 API（我们内部常叫 RT API）是什么，为什么它这么重要，以及为什么它会有那么大的负载？我加入的时候，Uber 只有两个服务：一个叫 Dispatch，用 Node.js 写的；另一个叫 API，用 Python 写的。Dispatch 负责处理当时所有的乘客和司机流量，当时的协议相当简单，是一种我们称之为“四秒 ping”的协议，它会把整个世界的状态返回给你。行程结束后，我们就会交给 API 处理所有行程后的事务，比如支付、收据等等。RT API 就是在那个时候诞生的，用来抽象所有内部服务和移动端，同时把协议从简单的四秒协议改造成既有 REST API、也有服务端到客户端通信（我们称之为推送协议）的架构。因为我们的应用非常动态，每隔几秒所有东西都在变化，所以我们需要一种高效的方式，在收到新更新、物理世界发生变化时，同步更新乘客端和司机端的应用状态。当时它曾是 QPS 最高的服务之一，因为当时我们所有的技术栈只有 Node.js 和 Python，所以那是最自然的选择。不过在随后的几年里，我们把它改写成了 Go，它至今仍是 Uber QPS 最高的服务之一。
 
-**Host**: Sí,
-
+<details><summary>Original English</summary>
+Yeah, and for for those people who didn't work there with us, can can we recall a bit what real-time API or RT APIs we used to call it inside, what it was, and why it was a big deal, and why it had so much load. So when I joined, I like we had just two services at Uber. It was called Dispatch, written in Node.js, and API written in Python. Dispatch just to handle all of the rider and driver traffic at that point in time, and the protocol was pretty simple at that point. It was like a four-second ping protocol we used to call that would give you the entire state of the world. And when the trip is completed, we would hand off to API. It would handle all of the post-trip processing, payments, receipts, and everything. RT API was born at that point in time to abstract all of the internal services and mobile, and also changing the protocol from simple four-second protocol to back like where we have both REST APIs and we also have server-to-client communication. We used to call it push protocol. So we would because so much of our app is very dynamic, everything keeps changing every few seconds. So we needed a way to efficiently update the state of the app across both riders and drivers as and when we get new updates, as and when things change in physical world. So it used to be at that point like one of the highest QPS services, and over the years we kind of because all of our stack was just Node.js and Python, so that was the natural choice at that point. But in the subsequent years, we have converted that into Go, and it's still one of our highest QPS services at Uber.
 </details>
-
-**Guest**: 现在，正如我们为 AI Agent 赋予了访问 Slate 的权限一样，我们同样可以让 Agent 访问 Capri 的全部功能。这样一来，当它们在排查问题时就可以说：“哦，我正在尝试修复这个 Bug。让我调出所有此类请求的会话，看看真实请求到底长什么样。我能不能在自己的 Slate 实例中构造一个类似的请求，来看看问题是否已经修复？如果还没有解决，那我就继续循环调试，直到彻底修好为止。”
 
-<details>
-<summary>Original English</summary>
+我觉得听众听到“哦，2015 年左右 Uber 只有两个服务”可能会很惊讶，因为 Uber 当然以微服务爆发式增长而闻名。Tuan 之前也上过这期节目，稍微聊过一点，但你介意从你的角度回忆一下这些微服务是怎么产生的，以及突然拥有这么多服务意味着什么吗？是啊，我觉得有很多博客和很多人都在谈论这个。我加入的时候，就像我说的，我们只有两个服务。你回想那个年代，我们正处于高速增长阶段，不断向新国家扩张，不断扩展出行领域的产​​品组合，后来又启动了 Uber Eats，它也在不断扩张。我们需要一种机制，让团队能够非常快速地构建各种功能，以匹配业务增长的速度。所以我们在各种服务基础设施上投入了大量精力，让团队更容易构建服务，包括指标、链路追踪、监控、可观测性、部署以及围绕这些的一整套东西。在那个时候，针对我们那样的规模和变化速度，市面上没有多少现成的软件。所以很多东西当时我们都不得不在内部自己构建，这就催生了一轮爆发式增长，我们从两个服务增长到了数以千计的服务。后来大约在 2018、2019 年，我们统一了编程语言，选择了 Go 和 Java 作为主要语言，并对大量技术栈进行了现代化改造。我们花了很多时间思考架构分层，思考如何平台化。这些年来，实际上在我参与一个履约平台的工作时，我们还把其中一些服务精简合并成了少数几个服务。哪怕到现在，尽管我们的业务规模扩大了 10 倍，产品也多了很多，我们的服务数量大致还保持在相近的量级。正是得益于这一系列的平台化和多年投入，我们现在在所有运营的国家里仍然运行着一套统一的全球技术栈。有很多平台使用同一套共享的构建模块来服务所有的出行垂直业务和配送垂直业务，我觉得正是因为这些年我们做了大量的平台化，我们才能够继续构建更多的出行和配送垂直业务。
 
-**Guest**: y ahora creo que igual que nosotros Se proporcionó acceso a Slate agentes, podemos para proporcionar agentes acceso a todo Funcionalidad Capri, para que pudieran comprobación: oh, yo Estoy probando esto para arreglar. Permitir Lo consigo todo sesiones de este tipo y entonces mira cómo Parece una solicitud. O ¿Puedo crear una solicitud este tipo en el mío instancia de Slate y para ver si ¿Se solucionó? ¿No? Déjame dar vueltas en círculos mientras yo No voy a arreglar esto.
-
+<details><summary>Original English</summary>
+And I think for people listening, they're going to be surprised when they hear like, oh, there was only two services in 2015 or around that time at Uber because of course Uber was known for the microservices boom. And Tuan was on this podcast. He talked a little bit about this, but would you mind just recalling how those microservices came to be and from your perspective, you know, like what it meant to suddenly have so many services? Yeah, I mean, I think there's like so many blogs and like so many people talk about that. So I think like when I joined, right, like we were as I said, we were just two services, and there and you also think going back in those days, the kind of hyper growth phase where we were in, we were constantly expanding to new countries, we were constantly expanding our product portfolio across mobility, and later we started Uber Eats, and that also was expanding. We needed a mechanism for teams to really build all kinds of functionality very quickly to match up to the scale at which the business was growing. So we have invested a lot in all kinds of service infrastructure, making it easy for teams to build services, metrics, tracing, monitoring, observability, deployment, the whole bunch of stuff around that. And there's not much off-the-shelf software for these things at that point at the scale and rate of change that we had. And there's a lot of stuff that we had to build in those days internally, and that created a boom cycle of a lot of we went from like two services to order of thousands of services. Then around 2018, 2019 was when we standardized on our languages. We picked Go and Java as our primary languages. We modernized a lot of our tech stack. We spent a lot of time in thinking about the layers of our architecture. How do we platformize? And over the years, in fact, when I worked on one of our fulfillment platform, we actually reduced some of the services to few services. Even now, we are kind of in the similar ballpark of number of services, even though our business is 10 times larger, we are doing way many many more products, and this whole bunch of platformization and years of investment that has gone into it, like we are still running one single global tech stack across all the countries we operate in. There's many many platforms that serve all of the mobility verticals and all of the delivery verticals using one shared building block, and I think that kind of allows us to build more mobility verticals, more delivery verticals because we have platformized a lot over the years.
 </details>
-
-**Host**: 对，对！而且现在 Agent 就算无法直接“肉眼观察”，它也能通过比对变更差异（delta）来理解当前状态，比如发现“什么都没有改变”。因此，它就获得了一个闭环的反向反馈回路。
 
-<details>
-<summary>Original English</summary>
+你介意告诉我们，你加入的时候 Uber 的工程团队有多大，后来又是如何随时间增长的吗？因为我觉得外面的人可能意识不到那种增长有多庞大。我加入的时候，我大概是前 600 名工程师之一，实际上当时整个市场（marketplace）团队大概也就 50 到 60 名工程师。接下来的几年里，随着业务和流量的扩张，我们的工程师数量增长到了几千人。大约在 2019、2020 年，我们也开始向不同地区扩张研发站点。现在我们在全球拥有 12 个技术研发站点，几乎覆盖了我们运营的每一个大洲。实际上，这帮助我们为那些超本地化市场构建产品，其中一些产品随后会被推广到全球所有可以上线该功能的市场。我觉得这让我们能够利用全球人才、构建细致的本地化产品，同时也帮助我们维护一套统一的全球技术栈。说到构建产品和技术栈，你现在仍然在平台团队工作，对吧？是的，至少在最初的 10 年里，我都在不同的业务平台团队工作；而过去这一年，我把更多时间花在了我们的开发者平台上，做面向工程师的智能体 AI、面向公司其他部门的智能体 AI，在此过程中我也参与了一些面向用户的 AI 项目。
 
-**Host**: Sí, sí, y ahora agente, incluso si no ve, puede ver delta y entender, por ejemplo, que nada no ha cambiado. Por lo tanto, él puede recibir ciclos inversos comunicación.
-
+<details><summary>Original English</summary>
+Would you mind telling us when you joined, how big was Uber's engineering team and how did it grow over time? Because I don't think people from the outside appreciate just how big that growth was. So when I when I joined, I was around the first 600 engineer, and in fact, the whole of marketplace team at that point used to be like maybe 50, 60 engineers. And over the next few years, as we scaled our business, as we scaled our traffic, like the number we we grew to a few thousands of engineers, and around 2019, 2020, we started also expanding across different sites. Now we have 12 global tech sites across the world in almost every continent we operate in. In fact, and that helps us build like products for those hyper local markets, and some of those products are then rolled out globally across all the markets where we could roll out that that kind of functionality. So I think that gives us a lot of ability to like you know tap into talent globally and also build nuanced local products, and that also helps us build like one global tech stack. And speaking of building products, tech stacks, you worked, you still work on on the platform team, right? Yeah, so at least like until my first 10 years, I worked on business different business platform teams, and in the last one year, I'm more spending my time on on our developer platform, on our agentic AI for engineers, agentic AI for rest of the company, and in in the process, I've also worked on some user-facing AI initiatives as well.
 </details>
-
-**Guest**: 没错，完全正确。我认为这极具帮助。现在 Agent 还可以在 Slate 中针对上述任意场景进行录制与流量回放。
 
-<details>
-<summary>Original English</summary>
+### AI 之前的内部工具与 DevPods
 
-**Guest**: Así es. Así es. Creo que es muy ayuda. Ahora el agente también puede para registrar y reproducción en Slate con cualquiera de estos.
+你能带我们回到 2015 年，讲讲 Uber 的内部工具是怎么演变的吗？因为我也在那里待过，当时真的非常惊讶我们居然有那么多自研工具。我们聊到了 RT API，但还有像 Morpheus、Edge Gateway 以及其他很多东西。你能不能讲讲 2015、2016 年左右，如果一名工程师加入 Uber，他们会使用哪些工具，以及这些工具后来是如何演变的？我当然是指绝大多数后端和移动端工程师在 Uber 都会接触到的主要工具。没问题。我觉得在那个年代，鉴于我们的扩张方式，市面上没有多少现成的产品可以直接拿来用。我们聊到了 RT API 和 Edge Gateway，其他一些我们不得不自己构建的系统包括一个叫 UOwn 的系统，它能让公司里的任何人查明特定资产（比如服务）归谁所有，对吧？比如在值班（on call）遇到故障时，你可以查出是哪个团队负责这个服务、谁在值班之类的，对吧？没错。而且随着工程团队规模扩大，我们也不得不把工程设计文档、产品设计文档统一端到端地放到一个地方；还要把所有的事故管理（incident manager）统一到一个地方。我们对如何处理事故以及从中总结经验教训非常执着，所以围绕这方面构建了很多非常好的工具。我觉得还有一些更复杂的系统，比如我们的指标系统：即使早在 2015、2016 年，考虑到基数（cardinality），我们每秒可能就已经会产生大约 5 亿个指标，市面上根本没有现成的指标系统能用。这就催生了 M3DB，后来还开源了，甚至围绕它诞生了公司，它让我们能够处理当时的那种指标体量。我们也不得不构建自己的端到端机器学习平台，因为当时我们有数百个 ML 模型，涵盖从创建特征、构建模型、监控到服务的整个生命周期。这就是 Michelangelo，对吧？对，Michelangelo。就在几个月前，我们刚刚开源了深度学习以及 Michelangelo 基础设施的一部分。我觉得那里有很多非常扎实的基础构建模块。另一个有意思的是 Cadence：如果你想到有些工作流会跨越好几天，无论是司机入驻还是某个 CRM 营销活动，你会看到很多工程师都在自己写容错机制、自己做状态管理，于是这就催生了 Cadence——一个持久化工作流引擎，后来它也开源了。我觉得知道 Cadence 的人可能不多，但很多人知道 Temporal，对吧？据我理解，Temporal 要么是受 Cadence 启发，要么很多理念都源于它。我甚至不确定它是不是 Cadence 的开源版本，但它有点像是 Cadence 在 Uber 之外的外部版本。是的，我想那些人看到了这方面的真实需求，然后能够把它进一步扩展到 Uber 之外。不过我想说明的模式是：在那个年代，为了应对我们当时的规模，有一整套东西我们不得不自己发明；而这些年来，随着行业也逐渐成熟，现在对于某些有独特需求的领域我们会选择自研，有些会选择采购，如果我们自研的东西对行业其他人也有价值，我们就会尽可能开源。
 
+<details><summary>Original English</summary>
+Can you take us backside 2015 on how Uber's internal tooling changed? Because again, from I was there and I was really surprised to see just how much custom tooling we had. We talked about RT API, but there was things like Morpheus Edge Gateway and other things. Would you mind talking through like back in 2015, 2016, if an engineer joined Uber, what kind of tools did they use and how did those evolve? I'm talking obviously, you know, the the the main that the main ones that most engineers back and their mobile engineers touch at Uber. Yeah, absolutely. I think like in those days, given the way in which we were scaling, there's not many off-the-shelf products that we could tap into, and like so, I think we talked about RT API and Edge Gateway. Some of the other stuff that we had to build was a system called UOwn that will that will enable anyone in the company to identify who owns specific assets, like like it was like like services, right? And and you could look at during on call if there's outage, you could figure out which team owns it, who's on call for that kind of stuff, right? Yeah, absolutely. And as the engineering size grew, we also had to build like end-to-end like our engineering design docs, product design docs, getting all of those into one single place. We had to work on getting all of our incident manager into one single place. We are like really obsessed about how we handle our our incidents, all the learnings from that. So we we built a lot of really good tooling around that. I think there were some of the more complex ones was our metrics, like even back in 2015, 2016, we used to probably have around like 500 million metrics emitted per second with with the cardinality, and there's not there's no off-the-shelf metric system that we could use, and that gave rise to M3DB, which was open sourced later, and like there's even companies formed around that, and that enabled us to build like the kind of so like handle kind of metrics volume that we had. We also had to build our own end-to-end machine learning platform because we used to have like hundreds of ML models, and if you take the whole lifecycle from creating the features, building the models, monitoring, serving. This this is Michelangelo, right? Michelangelo, and like we recently just a couple of months ago, we open sourced our deep learning and like part of the Michelangelo infrastructure. So I think there's a lot of like really good solid foundational building blocks there. The other interesting one is also Cadence, which is if you think about some of the workflows, right, like they they span across multiple days, whether it's driver onboarding, whether it could be some CRM campaign, you could see a lot of engineers doing their own resiliency stuff, their own like state management, and that gave rise to Cadence, which is a durable workflow engine, and later even that got open sourced. I think not many people know Cadence, but a lot of people know Temporal, right? Which which was as I understand either inspired by Cadence or a lot of the ideas came from there. I'm not even sure it was the open source version of Cadence, but it had a lot of like it's kind of the external version of whatever Cadence is for Uber or used to be. Yeah, and I think those folks like they saw like you know there's there's a real need for something like this, and they were able to go and like you know build like scale it even further beyond Uber. But I think that the pattern that I'm trying to say is like there's a whole bunch of things that we had to like invent in those days for the scale that we had, and over the years, then we are like now as the industry also mature, like now we have few few products that we build, some where we we think there's some unique need, we buy, and if we build anything, if we think that it's interesting for rest of the industry, then we try to open source wherever possible.
 </details>
-
-### Edge 网关与分布式依赖拓扑
-
-**Host**: 我们之前已经讨论过了 Edge 网关。Edge 网关其实很简单，它就是 Uber 的内部 API 网关，对吧？它以前叫 RT API（Real-Time API），但现在被称为 Edge。它是 Go 语言重写版本，如果我没记错的话？
 
-<details>
-<summary>Original English</summary>
+我觉得还有两个工具值得一提，因为我刚想起来。一个是 Morpheus，它基本上是专为 Uber 打造的，但深度集成到了各处，对吧？你可以在里面跑实验、立即看到结果，它几乎就像是集成了移动端功能开关的功能开关与实验平台。我记得在 Uber 内部，它就是和一大堆工具都集成在一起，对吧？是的。因为我们也在向那么多国家扩张，所以你需要一个非常好的配置平台，无论是用于配置后端服务，还是拥有功能开关系统和实验平台。Uber 是一家非常数据驱动的公司，所有东西都会通过功能开关，所有东西都会通过 XP 实验。而且由于我们是双边市场和三边市场，有些实验非常复杂，不只是简单的 A/B 测试，我们还有切换实验（switchbacks），所以我们必须构建非常深入的实验系统，嵌入到所有工具里，它能自动生成分析结果，比如 p 值是多少、该用哪些指标，这也促使我们在指标基础和数据基础上投入了大量精力，以确保从这些指标中生成的任何分析都是可信的，能够支撑我们的业务决策。是啊，我记得我以前总在想，为什么我们要有自己的功能开关系统？但后来一想，哪个供应商的功能开关方案支持“城市”这个概念？实际上，在 Uber 内部城市是一等公民，因为城市实在太重要了，我们很多工具（比如在基数方面，每个城市都有自己的指标）都把城市作为核心维度。然后你就会意识到，很少有现成工具能满足 Uber 在这种规模下所面临的一系列特殊约束，对吧？确实如此。城市这个概念非常有意思，它非常深地嵌入到了我们的基础设施中。比如，对于一些关键平台服务，我们还会按城市进行分片（sharding by city）——哦，按城市分片——因为这样我们还可以跨不同层级的城市进行观测。因为我们需要确保，即使到现在，在我们提供流量的所有区域里，我们也会把一个城市分片到某个特定区域。我们还可以随时将该城市在跨区域之间进行故障转移，甚至我们还有逻辑部署组（logical deployment groups），将一组城市路由到一组容器。这只针对少数服务，我们不会对所有服务都这样做，只针对那些需要这种级别分片和可靠性的服务。
 
-**Host**: Nosotros Ya se habló de la puerta de enlace Borde [Edge]. Puerta de enlace perimetral: es simple. La API interna de Uber, ¿verdad? Anteriormente era RT API, API en tiempo real, pero ahora él llamado Edge. Él Versión Go, esta es reescrito en Go versión si yo ¿Lo recuerdo bien?
-
+<details><summary>Original English</summary>
+Yeah, I think two more tools that I think is worth mentioning because I just remember them as one is Morpheus, or it's basically launched directly for Uber, but it was way more integrated into everywhere, right? Like you could you could go in there and run experiments, you could see the results immediately. It was almost like feature flagging and experimentation, but integrated into mobile feature flags, and it was like I remember inside Uber, like all of these integration, it was just integrated into a bunch of tools, all of them, right? Yeah, and and it would and since I was since we were also expanding to so many countries, like you need a really good configuration platform, whether it's for like configuring our backend services or also having feature flag system and also experimentation, and Uber is a very data-driven company, and like everything goes through a feature flag, everything goes through an XP experiment. So then and and since we have also it's not and since we are two-sided marketplace and three-sided marketplace, some of the experiments are also not like really complex. It's not just simple AB. We also have switchbacks, and like we have to build like really deep experimentation that's baked into like all of our tools, and it can automatically generate analyses and like what are the p-values, what metrics to use, and that also led to like working a lot on our metrics foundations, data foundations, so that whatever analysis that we generate from these metrics are trustworthy, and we can make business decisions based on that. Yeah, and I remember I was always wondering why do we have our own feature flag system, but then I was thinking like like show me a feature flagging solution from a vendor that supports cities. In fact, cities are first-class citizens because inside Uber, like I think cities were so important, and like a lot of our tools had cities as for example for cardinality, like every city had its own metrics, and and then you start to realize like oh, very few things treat like Uber had a bunch of interesting constraints, right? Like that no one else had at this scale. Yeah, absolutely. Yeah, yeah, I think the the city one is an interesting one. It's like so deeply baked into like our infrastructure, like for example, some of our like critical platform services, we also do sharding by city, oh, sharding by city, yeah, because then we can also like observe across different tiers of cities, because like we we need to make sure like even now like across all of the regions where we serve traffic, we shard a city to a specific region. We can also at any point in time fail over that city to across regions, and even and we also have like a you know logical deployment groups where a group of cities are routed to a group of containers, and this is for few services. We don't do it for all the services. We do it for some of the services that are where we need that level of that level of sharding and that level of reliability.
 </details>
-
-**Guest**: 没错，它是用 Go 编写的，现在支持大量不同类型的端点：标准 REST API、gRPC、Webhooks、GraphQL。同样地，所有 API 请求都穿过这样一个统一入口，我们就能在上面构建一整套完善的监控、观测与报警工具栈。
-
-而且除了这些可靠性特性之外，Edge 网关自身也具备录制与回放功能，类似于 Capri。实际上它在幕后直接复用了 Capri 的底层能力。
-
-如果你想验证某个组件的可靠性，我们可以直接调出完整的全局服务依赖拓扑图，明确指出哪一个节点可能处于亚健康状态、需要重点关注。得益于这种全链路端到端分布式追踪方案，我们能够极其精准地掌握各个微服务之间的依赖关系。我们甚至会自动标注出哪些依赖调用是强依赖（强制必需），哪些是弱依赖（可选容降）。
 
-所以这些元数据也都是立即可用的。因此，当我们排查报警和进行故障诊断时，所有这些极其丰富的上下文不仅能帮助工程师，也能让 AI Agent 以快得多的速度完成系统配置与问题定位。
+另一个我想问你的系统是 DevPods，我记得自己用过，当时应该是在 2017 年左右开发的，它让人感觉在当时非常超前于行业。它是怎么发展起来的，后来又变成了什么？嗯，DevPod 的背景故事其实还是回到我们之前聊过的微服务增长。最初我们用的是微仓库（micro repos），每个服务都是自己独立的仓库，而且当时我们没有统一的构建系统。每个服务都有自己的一套，我们至少有两三套构建系统、两三套测试系统，哪怕中央团队想要做库升级，也得遍历所有服务去做升级，非常困难。所以大概在 2017、2018 年，我们改变了策略，转向了单体仓库（mono repos）——虽然架构上仍然是微服务，但所有服务都从单体仓库部署。每种语言一个单体仓库：Go 一个，Java 一个，移动端 iOS 一个，Android 一个，以此类推。后来一旦仓库规模变得足够大，在本地笔记本电脑上运行构建和配置好所有系统就变得非常困难，你还会遇到各种环境配置问题。于是我们就做了 DevPod，它就像是云端开发机，你可以拥有任意多台。我们针对每个单体仓库都有一种 DevPod，所以如果我主要在 Java 单体仓库里工作，我就创建一个 Java 版本的 DevPod，它里面缓存了所有的构建系统，构建速度更快，而且运行在比笔记本电脑强悍得多的云端机器上。这样我们就能在构建时间、测试时间上给出非常好的 SLA，也不用担心环境配置问题，因为我们可以预先安装好正确的工具。而现在有意思的地方在于，随着我们进入 AI 时代，智能体同样需要类似的工作空间和云端开发机，我们直接就衔接上了，并且还创建了包含所有仓库的 mega DevPod，这样我的智能体就能跨仓库创建 PR，拥有在任何仓库工作和跨仓库查看上下文所需的全部工具。这也帮助我们在顶层文件夹创建了 agents MD 和 cloud MD 文件，因为我们有标准化的构建和测试。只要把顶层文件配置好，大多数团队就能开箱即用地获得很好的效果，不需要再针对每个模块单独配置。而且在 DevPod 上，所有的 AI 工具都是默认安装好的，所以你拿到一台新的 DevPod，甚至不需要自己去安装 Cloud Code、Codex 或 OpenGo，它们都在 DevPod 里了。这使得公司里的非工程师也能非常容易地创建一个 DevPod，开箱即用地开始使用 Cloud Code 和 Codex。是的，所以我想很早就拥有云端开发环境帮了大忙。没错，我觉得所有那些年的平台化押注，在我们拓展智能体之旅时也帮了大忙，因为你可以复用我们构建出来让工程师生活更轻松的所有东西，它们同样也让我们的智能体变得更轻松。
 
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, está escrito en Go ahora es compatible un montón de tipos puntos finales: API estándar, GRPC, webhooks, GraphQL. De nuevo Sí, todas las API pasan a través de un punto entrada donde podemos construir una pila herramientas para monitoreo y notificaciones. Y aun con todas estas funciones fiabilidad, Edge también tiene su propio récord y reproducción, similar a Capri. Él utiliza Capri para entre bastidores. Y si tú quiero comprobar confiabilidad de algo, nosotros Veamos el gráfico completo servicios y decimos, qué nodo potencialmente poco saludable y Necesita atención. Gracias a la solución integral Somos precisos en el rastreo conocemos las dependencias servicios. Nosotros también automáticamente marcado cuál La adicción es obligatorio, y cuál— opcional. Así que estos metadatos también disponible. Por lo tanto, cuando estamos revisando notificaciones y nosotros los diagnosticamos, todo este rico contexto realmente ayuda como ingenieros y agentes más rápido conducta configuración.
-
+<details><summary>Original English</summary>
+One other system I want to ask you about that I remember using and and it was being developed in 2017, I believe, which is DevPods, and it felt really ahead of the industry at the time. How did that come along, and what did it turn into? Yeah, so I think the backstory for DevPod is because we already talked about the growth of microservices. Initially, we had micro repos where every service was its own repository, and we didn't have a standard build system at that point. Each service had their own like and we had at least two, three build systems, two, three testing systems, and it was very hard for even for a central team when we wanted to do library upgrades, go across all the services and do upgrades. So around 2017, 18, we we then changed our strategy to getting to mono repos, even though they're microservices, but all of the services were deployed from the mono repos. We had one lang one mono repo per language, so we had a mono repo for Go, one for for Java, one for mobile iOS, one for Android, and so on. Then once the scale of that repository was pretty big enough, then like it was pretty hard to run the build and like getting all of those systems set up on your local laptop also. Then you have to like go through all kinds of setup issues. So we took on this thing of like DevPod, which is like cloud developer boxes, and you can have any number of them. We had one DevPod per mono repo, so if I'm working primarily in Java mono repo, I create the Java version of the flavor of the DevPod, and it has all the build system cached. I can have faster builds. It's working on cloud machines, as beefier than even the laptops. So then you could have like we could have really good SLAs on your build time, on your test time, and we don't have to worry about the setup issues because we can we can install the right tools in place. And now the interesting part is as we got to the AI era, like even the agents need the similar workspaces and cloud boxes, and we are able to kind of latch on to that, and we also created like now a mega DevPod with all of the repositories because then I can have my agents create PRs across the repositories. It has all the tools it has to work in any repository to look at context across any repository. This also helped us to create the agents MD, cloud MD at the top repo at the top folder because we have standardized build, standardized testing. Once we set up the top level files, most teams will get like really good value out of the bat. They don't have to like really go into per module setup, and like on the DevPod, all of the AI tools are installed by default, so you can get a new DevPod. You don't have to go through even installing like Cloud Code, Codex, OpenGo. They're all there in the DevPod, so this made it really easy even for non-engineers in the company to create a DevPod and start playing with Cloud Code, start playing with Codex out of the bat. Yeah, so I guess like having cloud development environments just like really early helped a lot. Yeah, like I think all of those years of platformization bets also helped a lot as we expanded on our agentic journey because you could use all the things that we built, making the life easier for engineers, and it makes it easy for our agents as well.
 </details>
-
-### 代码库演化工具：Shepherd 与 Fox
-
-**Host**: 是的，我们之前也聊过实验系统。接下来我们要聊的最后一件重要工具，就是被我们称为 Shepherd（牧羊犬）和 Fox（狐狸）的系统。当初迁移到 Monorepo 单体大仓之后……之所以迁移，是因为以前跨仓库升级依赖库实在太痛苦了，对吧？
 
-<details>
-<summary>Original English</summary>
+### Model Gateway 与 AI Guard
 
-**Host**: Sí, lo somos. Ya se ha hablado de ello experimentos. Lo último que hicimos Consideremos, esto es lo que Llamamos Pastor [Shepherd] y Zorro [Fox]. Después de que cambió a monorepositorio y Nos mudamos porque actualizar La biblioteca era muy Es difícil, ¿verdad?
+是的，我想在聊今天的情况之前先铺垫一下这些，因为我觉得很多事情都是相互关联的，对吧？比如以前为平台和工具构建了那么多往往是针对 Uber 定制的东西。既然前面已经聊得够多了，那今天的情况是什么样的？如今的开发是什么样子？你们用什么样的工具？也许你可以给我们简单介绍一下你们专门为 AI 搭建的基础设施，以及你们构建了什么、为什么构建。首先是 AI 领域里的一个特点，我们很早就意识到：因为行业格局变化非常快，编程框架（harness）变化非常快，模型变化也非常快，所以我们想要投入构建一组与框架（harness）和模型解耦的构建模块，这样无论这些东西怎么变，我们都能轻松地在不同的模型和框架之间迁移。所以我们做了一些投入，比如从 ChatGPT 最初发布时（口误为 2013 年末、2014 年初）就开始着手做我们的 model gateway。当时我们就有了 model gateway，会暴露出兼容 OpenAI 或兼容 Anthropic 的 API。抱歉，你是说 2023 年、2024 年吧？对，2023 年、2024 年初，ChatGPT 和 GPT 模型刚发布的时候。我们很快就注意到，我们想让公司里任何想要利用并基于这些模型构建智能体的团队都能轻松上手，所以我们建了一个 model gateway，把背后的复杂性都抽象掉，在里面加上了我们所有的安全和策略防护以及可观测性。这样你就可以在不同的模型或不同的供应商之间切换，只需要有组织或项目的 ID，就可以使用任何暴露出来的模型。
 
+<details><summary>Original English</summary>
+Yeah, and I wanted to talk a little bit about before we we we got into what's on today because I think a lot of things are connected, right? So like there was so many things being built for platforms for for tools often custom for Uber, but having talked enough about that, what does it look like today? What does development look like today? What kind of tools do you use, and maybe you could give us a little bit of like a primer of like the foundations that you put in place specifically for AI and what you built and why. First thing is especially in the AI world, one thing we realized very early on was because the landscape is changing pretty quickly, harnesses are changing pretty quickly, models are changing pretty quickly. We wanted to invest in the right set of building blocks that are harness and model agnostic, so that no matter any of these things change, we can easily port across different models, different harnesses. So few things that we invested like so we started working on our model gateway from the initial introduction of ChatGPT, like late 2013, early 2014. So we had a model gateway back then, which would expose you know OpenAI compatible API or Anthropic compatible. Sorry, so like this is 2023, 2024, right? Yeah, so 2023, 2020, early 2024, when ChatGPT was first launched and GPT models were first launched, and we quickly noticed, you know, we we wanted to make it easy for any teams in the company who want to like leverage and build agents with these models, and so we had a model gateway that could abstract all of the complexity behind where we had all of the our security and policy guards in place, we had all of the visibility in place, so you could switch across different models or different vendors for these models, and you could just have your the the ID for the organization or the project, and then you can you can use any of the models exposed.
 </details>
 
-**Guest**: 是的，跨分散在各处的代码仓库去升级，确实非常困难。
+所以你们只是把它暴露成一个模型选择器，接到 model gateway 上，然后它就会路由到当时对应的模型，不管是 ChatGPT 还是 Opus 之类的模型，对吧？是的，而且它本身就是构建在 Michelangelo 之上的，所以我们做了一个 Michelangelo GenAI 部分。哦，Michelangelo，但那不是 ML 平台吗？对，现在 Michelangelo 平台上多了一组 GenAI 基础设施。所以你去 Michelangelo 上创建一个 GenAI 项目或智能体 AI 项目，配置好项目，选择你想要的模型，然后就会拿到一个唯一的项目 UID 供你的智能体使用。这样我们就能复用同一套 Michelangelo 基础设施，在同样的基础之上开始构建面向 AI 的评估（evals）之类的东西。现在回头看，我觉得这是一项非常早期的投入，后来带来了非常高的回报。
 
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, en todos los diferentes repositorios, sí.
-
+<details><summary>Original English</summary>
+So this was you just expose it as like a model selector and it piped into the model gateway and it would it routed to the right you know may that be ChatGPT at the time or Opus at the time that kind of those models yeah like and and it was built on Michelangelo itself so we create a Michelangelo GenAI para oh Michelangelo but that's that's that's ML platform right yeah and then now there's a GenAI set of foundations on Michelangelo platform like so then you go to create a GenAI project or agent AI project on Michelangelo then you can set up the project you can select the model that you want you can you can then you'll get a unique project UID that then you can use for your agents so then you have all of the same like we're able to use the same Michelangelo infrastructure then to start building on AI specific evals and like stuff on the same on the same foundations looking back I think that was pretty like like pretty early investment that like paved that that paid that gave a lot of ROI later
 </details>
-
-**Host**: 没错。但当你把一切都合并进单一 Monorepo 之后，现在又变成了：必须有人去把这个大仓库里成百上千个模块中所有使用该依赖库的地方逐一进行升级更新。那么，我们该如何将其自动化呢？
-
-<details>
-<summary>Original English</summary>
 
-**Host**: Así es. Entonces tú ir a monorepositorio, pero Ahora alguien tiene que entrar y actualización uso de este bibliotecas en todas módulos de este repositorio. Entonces, ¿cómo nosotros esto ¿automatizar?
+什么是 model gateway？我可以快速介绍一下我们构建的东西。这始于 2023 年底首批 LLM 发布的时候，我们很快就意识到内部有一大批团队想在不同场景中使用它，我们想让这件事变得非常简单。它是构建在 Michelangelo 平台之上的一个组件，大家可以在里面配置。稍微回顾一下，Michelangelo 就是从 2015、2016 年开始构建的 ML 平台，比 LLM 早了很久。没错。现在 Michelangelo 里也包含了一组 GenAI 或智能体 AI 的组件，而且我们现在还在积极构建很多面向智能体 AI 领域的新功能——这些还没有进入开源版本，但我们正在全力开发。model gateway 是最早的一个组件。最初的版本并没有现在所有的这些中间件和组件，它们是我们在过去一两年里逐步建起来的。但对公司里的任何团队来说，体验就是：创建一个客户端，传入他们在 Michelangelo 中初始化的项目 ID，再加上调用方 token，就完事了。我们对外暴露的是一个统一的兼容 OpenAI 或兼容 Anthropic 的 API，所有供应商的模型——无论是开源权重还是闭源权重——都在这个网关后面。我们往里加的第一个东西叫 AI Guard。什么是 AI Guard？本质上，我们想确保不会把任何敏感内容返回给用户，所以这里是添加中间件的唯一入口，可以在所有项目中一致地强制执行。安全团队能够围绕 AI Guard 不断迭代各种专用模型，无论是内容合规、安全策略还是各种沟通策略——他们在那里构建了五个不同的微调模型，在严格延迟护栏下对每一个请求和每一个响应进行检测。这极大地帮助我们确保了所有项目都具备同样的标准基线。而且因为每个项目都在这里被追踪，我们就能实现按用户、按调用方的归因；随着今年晚些时候的演进，我们还能为项目和用户设置消费层级（spend tiers）。由于所有请求都经过同一个地方，我们还可以加入审计日志、会话链路追踪以及围绕它的一整套基础设施。Uber 的每一个模型请求都会经过这里，没有任何模型请求不走这里，这让我们在所有模型之上拥有了单一入口。我猜你们也可以直接追踪账单、成本之类的东西？没错，追踪账单、缓存命中率以及各种指标。而且现在随着大家越来越多地讨论模型路由（model routing），我觉得这里也会是一个很好的切入点，因为我们所有的模型都经过这里。
 
+<details><summary>Original English</summary>
+what is model gateway I can show like a quick primer into like you know what we had built and this was late 2023 when the first set of LLMs were launched and we quickly realized that we had a whole bunch of internal teams wanting to use it for different use cases and we wanted to make it really easy for them and this was built on top of the Michelangelo platform and one more component inside that they can set up there and Michelangelo just to recap that's the ML platform that was built from like 20 2015 2016 so it was built a long time before before LLMs exactly and now we have like a GenAI or agent AI set of components also inside Michelangelo and we're also building a lot more right now that that we that those are not in the open source version yet but we are actively building a lot of stuff for agent AI world but my model gateway was the first such one and the initial version we didn't have all of these middleware and components and we had built some of this over the last one two years but what the experience for any team in the company is you know they they create a client they give their project ID which they initialized in Michelangelo and then the caller token and that's all and we expose one OpenAI compatible API or Anthropic compatible API so and all of the models across all the vendors open weight or closed weight they're all behind behind this gateway and over the and we the first thing we added there was what we call AI guard what is AI guard essentially like you know we wanted to make sure we are not any sending any sensitive content back to the user so this was one way where one one entry point where we could add this middleware that we can enforce consistently across all the projects and security team had ability to like you know then they could iterate on all of the AI guard specific models whether it's on content whether it's on safety policy whether it's on like whole bunch of comms policy we're like five different set of fine tuned models that they built there which would which runs on every request and every response with strict latency guardrails this helped a lot to make sure that all of our projects have same standard baselines and then because every project is tracked here we could have like per user per caller attribution we could have like then as as we progressed later this year we were able to add spend tiers for projects spend tiers for users and since all the requests go through one place we could also add like audit logging session traces and a whole bunch of infrastructure around this every model request at Uber goes through this so there's no model request that doesn't go through this so that gives us like one single entry point for across all the models and I assume like you can just try billing as well like costs and all all of those things exactly like in the track billing cache trade and all kinds of things and now you know as we progress into like there's a lot of discussion of like you know model routing and all of that I think this this could be like a good entry point that we can leverage because all of our models go through this
 </details>
 
-**Guest**: 所以最开始，我们尝试使用 OpenRewrite 这类开源重写规则策略。我们的思路是：“好吧，如果改动相对简单，例如单纯修改函数签名，你就可以把规则写在 OpenRewrite 策略文件中。”随后，Shepherd 会自动分析出各个受影响的独立模块分别归属于哪些团队，并针对每一个模块全自动生成对应的 Pull Request。
+### AI FX 与成本管理
 
-而当人工智能浪潮到来后，我们得以将 Shepherd 接上 AI 能力底座。举个例子，假设我想在全公司所有微服务中统一修复上下文传递（Context Propagation）逻辑，以使分布式追踪的效果更上一层楼。我就可以编写一组专项提示词准则和技能（Prompts & Skills），让 AI Agent 顺次遍历检视各个模块，并极快地在全量微服务中自动修补问题。
+我觉得在“让工程师轻松切换模型”的同一条演进路径上，接下来就是如何让工程师轻松切换编程框架（harness）——比如我原本在用 Claude Code，切换到 Codex 时需要把我的所有设置、技能（skills）、工具和插件都带过去。所以我们在内部用一个叫 AI FX（AI Foundations）的包装层把所有框架都包了起来。它预装在 DevPods 上，也可以装在本地机器上。我们引入了“角色（personas）”的概念，每个角色自带一整套默认插件和技能，这样工程师不需要自己安装就能开箱即用一堆默认技能。因为我们包装了所有东西，所有的配置都是集中管理的，无论你在本地、某个 DevPod 还是其他任何 DevPod 上使用哪款框架，配置都会自动同步。这样我们就能在中央统一管理一套配置并下发给所有用户，而任何用户专属配置也会在他们的所有环境之间同步。同样，这使得切换框架和切换工具变得非常容易，因为现在只有一个统一入口。我们还在状态栏（status line）里加入了提示信息，可以在当前会话和框架内追踪你跨框架的花费，所有这些附加能力都不需要工程师做任何显式配置就能拥有。
 
-因此，这涵盖了各类超大规模的代码改造需求，无论你想要的是完全确定性的规则替换，还是基于 Agent 智能分析的模块内部改造。多年来，它支撑我们平稳推进了大量架构迁移工作，我们将每一次这样的集中迁移称之为一次“战役”（Campaign）。
-
-如果你去观察从 JUnit 4 迁移到 JUnit 5 的完整过程，你就会看到：一个统一的 YAML 策略配置文件、为每个模块批量派发的海量 PR，以及战役负责人对全局推进状态的看板监控与集中审查。这极大简化了超大规模技术迁移的管理成本。
-
-就在几个月前，我们基于这一套平台架构，又衍生扩展出了一项全新的核心功能。我们意识到，团队不应该只满足于单次孤立的技术迁移，我们更希望将这个流程常态化，追求代码库的持续、主动进化与自洁。假设我想做常态化的代码保养维护——
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Por lo tanto, primero nosotros intentó usar políticas de reescritura abiertas, diciendo: "Está bien, si es algo simple, por ejemplo, simplemente cambia firmas, puedes escribe esto en "política de reescritura abierta" y entonces Pastor [Shepherd] descubre cuál módulos únicos pertenecen a diferentes equipos y crea automáticamente Relaciones públicas para cada uno de estos módulos. Cuando Apareció artificial inteligencia, pudimos agregar Shepherd a la base de datos IA, donde, digamos, si yo Quiero arreglarlo compartir contexto en todos los servicios, para que El rastreo funcionó mejor. Puedo crear un conjunto consejos y habilidades, que el agente podrá entonces referirse a cada módulo y arreglar todo rápidamente problemas en todos servicio. Entonces, esto es tipo de gran escala cambios, independientemente de ya sea que lo desee cambios deterministas, o cambios de agente en dentro de los módulos. Él nos permitió para muchos años para llevar a cabo muchas migraciones y cada uno de ellos nosotros Lo llamamos campaña. Y si miras sobre la transición de Junit 4 a JUnit 5, entonces verá YAML- archivo de política, un montón de PR creadas para cada módulo y propietario de la campaña puede rastrear su estatus y revíselos. Entonces Esto realmente simplifica gestión de tales migraciones. Espadín Hace meses tomamos la misma plataforma y añadió otro función. Nosotros también queremos simplificar proceso, queremos mejora constante base de código, no realizar una única migración. Suponer, Quiero mantenimiento del código.
-
+<details><summary>Original English</summary>
+I think on the same journey of like being able to make it easy for engineers to switch across models the next thing was how do we make it easy for engineers to switch across harnesses like if I'm using Claude code then if I switch to Codex then I need to like carry forward all of my settings all the skills all the tools all the plugins so we internally wrap all of the harnesses with a wrapper called AI FX AI Foundations and this is pre-installed on dev pods or you can install on your local machine and we have a concept of personas so then that personas comes with whole bunch of default plugins and skills so that you don't even have to install like any engineer they get whole bunch of default skills that they can use out of the bat since we wrap everything all of the settings are managed so even if you're using any of the harnesses on your local or on dev pod or any of your dev pod the settings are synced so then centrally we can manage one set of settings that we can propagate across all the users and any user specific settings they're synced across all of their environments and again this makes it really easy because now we have one entry point for switching the harnesses switching the tools and then we also made it like there's a status line where we can give tips where we can have tracking of your spend across harnesses within that harness in that session so all of those additional things that we could we could add without any explicit setup from the engineers
 </details>
-
-**Host**: 是的，日常维护保养代码。
 
-<details>
-<summary>Original English</summary>
+不错。说到追踪花费，你们现在是怎么看待这件事的？假设我刚作为一名高级工程师加入 Uber，我需要关注花费和成本吗？这背后的思路是什么？你看，我们希望确保工程师能用上所有可用的工具。我们引入了消费层级（spend tiers）的概念：默认情况下你会获得某个层级，后面还有很多更高的层级。一旦你快触达当前层级，就可以提交申请升到下一级，只需要简单的经理审批即可。这样你就可以和经理讨论那个项目的 ROI、你是怎么花钱的，围绕“负责任地使用”展开一次对话。但我们并不想限制工程师——如果确实是用在正确的项目上，他们需要花多少就应该能花多少，因为归根结底我们想最大化这方面的收益。同时我们也想确保大家是负责任地使用，所以我们尽量把跨层级审批的流程降到最低。他们可以在任何工具里看到自己当前框架内以及跨所有框架的花费。我们还为不同的托管智能体设置了不同的层级，比如所有交互式框架有一个消费层级，后台编程智能体有另一个独立的层级，方便他们轻松管理。是啊，我觉得即使是我自己做业余项目，也会关注自己在额度内的花费。我猜这种思路是不是就是：别把 token 浪费在毫无意义的蠢事上，或者别在自己不知道的情况下不小心狂烧钱——也就是给个反馈，让大家意识到这些东西不是免费的？完全正确。我觉得只要有这样的反馈就很有帮助。我们还有一个叫 cost check 的插件，它会在你的所有会话中运行，根据你的使用情况给出个性化建议，比如“嘿，你在某个项目和这个会话上花了这么多钱，以下是你可以进一步优化成本的建议”。我觉得所有这些都能在经理和工程师之间促成很好的对话，工程师自己也能看到关于花钱效率的良好反馈。而且带有上下文的实时指导也有助于模型选型（model sizing），让工程师在这个新时代有这种意识——我们也不希望出现低效的浪费。
 
-**Host**: Sí, servicio código.
-
+<details><summary>Original English</summary>
+nice and then speaking of of tracking spend how do you approach that right now like as an engineer at Uber if I just join as a you know like a senior engineer somewhere like do I need to be aware of spend of costs what's the thinking there see we want to make sure engineers have access to all like any of the tools that are available and we have this notion of spend tiers so by default you get certain certain tier and then then we have many levels of tiers once you once you are close to that tier then then you can raise a request to go to the to the next tier and you you just need a simple manager approval so then you can discuss with the manager the ROI for that project like how are you spending and that is there's a conversation around responsible use of this right but we don't want to restrict engineers like even if they like if if they're working on like some if it's going to the right project use they should be able to spend whatever they need because ultimately we want to maxim we want to maximize the gain from this but we also want to make sure there's a responsible use so we try to do the minimum minimal amount of like you know paperwork needed to like cross the tiers and they will see like the the the across any of our tools how much they're spending within that harness and across all the harnesses and we also have different tiers for different managed agents so like like then for all of the interactive tiers interactive harnesses we have some spend tier for some of our background coding agents we have a separate independent tier so we make sure like they can easily manage across all of these yeah but but I guess it just makes sense even if I do my side projects I will be aware of my own spend on my whatever limit I I have and I guess I guess do I sense it correctly that the thinking is just don't use tokens on stupid stuff that is that makes no sense or or accidentally you know you might be just burning and you don't know so like just just get that feedback like these things are not free exactly like I think just having that feedback and we also have like a a plugin called cost check that will run across all of your sessions and give you personalized tips based on your usage to say hey like this is the kind of thing this much you're spending on this project and this session this these are the tips that you can use to further improve your cost profile and I think all of this creates a good conversation like for between managers and engineers but also engineers will also see like good feedback into like how they are efficiently spending across I think and that helped us a lot with like you know like all of the real time coaching with context helps model sizing and like so that engineers are also aware of working in this new age like we also don't want like you know like inefficient spend
 </details>
-
-**Guest**: 没错，于是我们打造了 Fox（狐狸）。从本质上讲，我们希望构建出一套能够“自我改良”的代码库。既然我们内部已经沉淀出了一整套开箱即用的 Agent 技能库，Uber 旗下的任何微服务团队都可以接入该系统，按需为自己的服务订阅注册不同的技能项。
 
-例如他们可以勾选：“我想接入代码坏味道清理（Code Cleanup）”、“我想做运行时性能分析与优化”，或者是“我想自动检测并修复泛滥冗余的无用日志”。系统提供了一整套丰富的技能货架供团队按需接入启用。
+### MCP Gateway、CLI 投影与技能仓库
 
-<details>
-<summary>Original English</summary>
+你们还构建了哪些与 AI 相关的基础设施？MCP gateway。哦对，另一段背景是大约在 2025 年初，随着 Cursor 开始流行，我们启用了 Cursor，而 MCP 规范也是在那个时候出现的。我们很快就意识到，通过一种简单的方式把我们所有的内部工具暴露出来，可以大幅提升 AI 的能力，让我们不仅能把它用在写代码上，还能用在各种软件工程任务上。所以在 2025 年 4 月左右，我们开始做 MCP gateway——和 model gateway 类似，这是所有工具的统一网关。我们的做法是：因为我们在所有服务上都已经有了完善的 IDL 注册中心（无论是使用 Thrift 还是 Proto），有了 IDL 规范，我们就可以为任何服务自动生成 MCP 规范。稍微补充一下，可能有人不知道，Uber 的服务要么输出 Thrift 要么输出 Protocol Buffers 作为强契约，对吧？是的，最初我们只用 Thrift，后来也支持了 protobuf。过去几年所有新服务都是 protobuf，几年前创建的旧服务都是 Thrift，重写的时候团队通常会切到 proto。但无论是 Thrift 还是 proto，只要所有 IDL 都在同一个注册中心里，我们就能用它来生成默认的 MCP 规范。这样公司里的任何人都可以打开 MCP gateway 这个工具，看到我们自动生成的所有 MCP server；点进任意一个，就能看到从现有 API 生成的所有工具——也就是那些服务的 API 被投影成了 MCP 工具。我们自动生成请求规范、响应规范和描述，后来还基于 API 描述生成针对 LLM 优化的 API 和字段描述（因为我们看到有些工具光描述就有 3000 到 4000 个 token），方便模型消费。只需要改一行配置和安全策略就能启用，不需要改任何代码。如果团队想要自定义 MCP，我们也有一套框架可以创建自定义 MCP，并通过 MCP gateway 进行代理。另一件有意思的事是，我们所有的外部供应商工具（无论是 Google 还是 Slack）也都通过 MCP gateway 暴露出来，这大大减轻了配置管理的负担。既然刚才提到了 AI FX，我可以以同样的方式安装任何工具，无论是内部 MCP 工具还是外部 MCP 工具。而且在过去几个月里，我们还把所有这些 MCP 投影成了 CLI，所以你可以像调用 CLI 一样执行任何 MCP。这样如果某个智能体 AI 框架想用 CLI 方式调用就可以用 CLI，想用传统 MCP 就可以用 MCP。我理解这一切之所以能做到，是因为这些 API 一开始就是生成出来的，而且你们早就有一套 API 平台，所以加上 MCP 某种程度上挺简单（当然还是要做些工作），现在生成 CLI 也挺简单，因为你们在 AI 之前就已经打好了基础，对吧？是的，我在 Uber 身上开始看到的就是这一点：你们在 2022 年之前建了一大堆东西，现在就能挺轻松地把 AI 基础设施叠加上去。没错，而且负责做 MCP gateway 的就是负责做 API gateway 的同一个团队。他们本来就是做 API gateway 的，懂得各种协议转换，所以很快就把这个建起来了。尤其是当我们把 Google Workspace 和所有 Slack 工具也接进来之后，它催生出了各种令人惊叹的智能体 AI 工作流，大家当时什么都能自动化了，从 Slack 到 Google、Jira、Linear，任何供应商工具或内部服务，只需要一次 CLI 调用就能搞定。
 
-**Guest**: Entonces, nosotros Lo llamamos Zorro [Fox]. En En esencia, queremos crear bases de código, Qué superación personal. Dado que ya tenemos todo un conjunto de agentes habilidades, de hecho, ser -¿Qué servicio de Uber puede ofrecer? ven aquí y regístrese servicio para diferentes habilidades. Ellos pueden decir: quiero esto limpieza de código. Quiero ¿Es limpieza de código, o análisis productividad, o corrección troncos excesivos. HAY un conjunto completo de estos habilidades que usted Puedes conectarte.
-
+<details><summary>Original English</summary>
+and what other foundations did you build related to AI MCP gateway oh yeah I think the the other backstory was around like I think early 2025 we started like as cursor kind of picked up like we enabled cursor and MCP was was any was a spec that was like created around that time and we quickly realized that hey the power of we can really increase the power of AI by exposing all of our internal tools in a easy way crossing so then then now we could potentially leverage this beyond just coding we could leverage it for all kinds of software engineering tasks so around April of 2025 we started working on like MCP gateway like you know similar to model gateway this is one gateway for all of the tools so what we did was because we already had good IDL registry across all of our services whether they're using Thrift or Proto since we have the IDL specs we auto generate the MCP specs for any of the services and just to add I guess for those who don't know like Uber services either emit Thrift Thrift or proto proto buffers as strong contracts right yeah and like we initially we are just Thrift and later we added support for proto buff as well but all of the new services in the last few years they're all proto buff the ones that were created like few years back they're all in Thrift and as they go through rewrites usually like teams switch to proto but whether they are in Thrift or proto like we we would have we since we have all of the IDLs in the in one single registry we could use that registry to generate a default MCP spec for them so they could anyone in the company they can go to this tool MCP gateway they can see all of the MCP servers that we auto generated and if you go to any of that you could see all of the tools that were generated from that existing API so these might be the APIs from those services that are projected as MCP tools and we auto generate we auto generate the request pack response pack the descriptions later we also based on the API descriptions you generate LLM optimized descriptions for the APIs and fields so that we can like we don't like there we saw some tools with like 3 000 4 000 tokens so then we can optimize it for model consumption and it it is just one single config and and security policy change and then they can enable it they don't have to do any code changes if they want any custom MCP they can always lose we have like a framework for creating a custom MCP and and proxy their custom MCP also through MCP gateway the other interesting thing we did was even all of our vendor tools whether it's Google Slack all of them are also exposed through MCP gateway this reduced a lot of you know burden on configuration management since we already spoke about AI FX right like so I could install any of the tools in the same manner whether it's internal MCP tools or external MCP tools in the last few months we also projected all of these MCPs as CLIs so you could execute any MCP as a CLI so then if some agent AI harness wants to use it as CLI they can use it as CLI if they want to use traditional MCP they can use MCP and and do I understand that this all comes because the APIs to start with were already either generated or written in like a lot of them were generated the UI had a platform for the APIs so adding MCP was somewhat I mean trivial I mean of course it's work but you know what I mean and now generating CLIs is also somewhat trivial because like you you had a foundation before AI right yeah and and so when you have it I yeah that's what I'm starting to see with Uber that like you built a bunch of stuff before 2022 and you could just kind of add AI infra pretty easily on it yeah and and the same team that works on our API gateway also worked on MCP gateway like so they're already in the business of building API gateway so like they they they know how to do proto any kind of protocol transformations any kind of any kind of API gateways so it was like we were able to pretty quickly build this so I think this was probably like especially once we got our Google Workspace and all of our Slack tools also into this it kind of like created all kinds of like amazing agent AI workflows people could automate anything right at that point like from Slack to Google Jira linear like any any tool vendor tool or any internal service is we are at a CLI call away
 </details>
-
-**Host**: 噢，这个设计太精妙了！
 
-<details>
-<summary>Original English</summary>
+我觉得所有这些基础设施都属于“与供应商无关、与框架无关的构建模块”——无论未来怎么变，你都得做这些事，因为智能体总是需要某种方式来访问你的工具。另一块是围绕技能（skills）的建设。我们在今年早些时候切入了这一块：既然我们已经有单体仓库的概念，我们就建了一个技能单体仓库（skill monorepo），里面既有中央平台团队构建的核心技能，也有各个团队构建的专属技能。这些技能就是像 Claude、Codex 之类可以用的那种 skills 文件夹和插件吗？没错，就是跨所有框架通用的插件和技能。我们配了一套统一的质量门禁（quality gates），并让它们跨所有框架可移植。你用我刚才提到的 AI FX 工具来安装，只要执行 plugin add 添加那个技能，它就会更新所有框架的配置——不管你当时有没有在用那个框架——这样哪怕以后你切换了框架，这些插件也已经自动装好了，不用担心重新安装和重新配置。而且因为所有技能都使用来自 MCP gateway 的工具，所有技能访问工具的机制也是统一的。现在我们也在做一些工具，工程师可以选中自己的技能，系统会给出各种改进建议。接下来正在进行的一项工作是：如何从框架中收集执行链路追踪（traces），并为技能生成改进补丁，这样我们就能根据经验教训持续改进技能。因为大家现在讨论很多技能质量、技能评估以及如何持续改进——刚写出一个技能时它未必完美，需要某种机制不断迭代优化。我觉得 MCP 和技能这两块都给我们带来了巨大的收益，最近几周的数据显示，每天大概有 30000 次技能执行。这对我来说挺有意思的，因为如果你跟一家初创公司里的人说“我们要建一个技能仓库”，大多数人会觉得“哦，不就是建个 Git 仓库，里面放一堆技能文件夹嘛”，但显然远比那复杂。之所以这么复杂，是因为你需要支持的工程师数量太多？还是因为你还要跑评估（evals）、持续清理技能、追踪它们有没有被使用之类的？完全正确。我觉得在今天这些最新模型的帮助下，做出一个 v0 版本的技能非常容易，但要把它做得在各种场景下都非常好用却非常难。这就是为什么我们想确保有一个统一的地方可以更新所有技能。事实上，当我们为所有 MCP 暴露出 CLI 投影后，仅靠两名工程师借助 AI，他们就把这个仓库里的所有技能都更新成了 CLI 模式，因为那样更省 token。如果每个技能都说“我要 MCP ABC、我要 MCP DEF”，那我装两个插件就得一直把六个 MCP 塞在上下文里，上下文负载太重了。换成 CLI 模式之后，对 token 效率也有很大提升。另外，因为我们为所有人自动安装了这个技能市场，少了一步配置，所以发现、安装、配置和管理都很容易，我们还可以围绕它构建一整套评估流水线和发现流水线。虽然也还有团队拥有自己的仓库，但绝大多数技能都走这里。
 
-**Host**: Oh, eso es inteligente.
-
+<details><summary>Original English</summary>
+and then the other set of foundations as we like started thinking about the space was see I think all of these go in this camp of like vendor neutral harness neutral building blocks that we think like you know as like you would have to do this irrespective of what happens because you would need agents need some way to access your tools then the other thing was around skills like you know we jammed onto this earlier this year since we already have this notion of monorepos we created a skill monorepo in some sense that has all of the core skills that central platform teams build and all of the team specific skills individual teams can build and are these skills these are just like the the skills folders like the plugins that you can use for for Claude Codex etc exactly like so then it's plugins and skills that you can use across all the harnesses then we had like one single like quality gates that can run across all of them and we made it portable across all of the harnesses so you install with the same AI FX tooling that I mentioned and like if you do plugin add that that skill it will update the configurations across all of the harnesses whether you are at that point using that harness or not so that even if you switch across harnesses you have these plugins auto installed so you don't have to worry about like reinstalling them and reconfiguring them and so on and since all of the skills are using the tools from the MCP gateway we also have one standard mechanism for all the skills to access any of the tools now we are working on like you know some tools where engineers can go select their skill it will tell them all kinds of tips to improve their skills the next thing that in in flight that we're working is how do we then collect the traces from the harnesses and generate improvement patches for the skills so that we can continuously improve the skills based on learnings because there's a like there's a lot of discussion around the skill quality skill evals and how do we improve that continuously like when when you first build the skill they might not be perfect and you need some mechanism to continuously improve that I think both the MCP and skills this this gave us like lot of like benefits and like if I look at with like in the last few weeks there's around probably 30 000 skill executions per day this is kind of interesting for me to see because if if you told someone like oh we're building a skills repo like what most people would think inside a startup right I'm not talking about Uber but like oh you just do get just a repo and you have a bunch of skills there just a bunch of skill folders and and that's kind of it but it's pretty clear that it's more complex right is is it more complex because of how many people engineers you need to support is it because you're also running evals because you you keep cleansing these skills or like tracking if they're used or not used those kind of things yeah absolutely I think see it's like now in the now with any of these latest models it's very easy to create like a v0 version of the skill it's very hard to make it really good across all kinds of use cases and that's why we want to really make sure like you know we have one one place we can like update all of the skills in fact when we exposed the CLI projection for all of our MCPs just couple of engineers using AI they were they updated all of the skills in this repository to use the CLI pattern because it's more token efficient because if every skill says I want MCP ABC MCP DEF then if I install these two plugins I'm going to have like six MCPs across these two always in my context and there's so much context load right and like then we replaced all the skills with the CLI pattern so that that had it like lot of impact on our like token efficiency as well and the other thing is because we auto install this skill marketplace for everyone it reduces one more step of configuration and so then like this the discoverability is easy the setup and configuration and management is easy and we could build whole bunch of like eval pipelines around that discoverability pipelines around that we still have teams that have like their own repositories but majority of the skills go through this
 </details>
-
-**Guest**: Fox 的运行机制是：每周一（更确切地说是在每周日夜间，因为此时 CI 持续集成集群的负载最低），它会基于团队订阅的清理与优化技能，针对这些微服务自动生成优化 PR。
 
-比如它会自主巡检：“这里有几处遗留废弃代码，我能帮忙精简重构吗？”、“这里的热点路径我能提升一下执行效率吗？”或者“这里是不是有大量刷屏的噪音日志，我能统一治理一下吗？”
+### Context Graph
 
-这是一种全自动化的代码库常态优化机制，我们只是向你展示了……
+我最喜欢的是 context graph。什么是 context graph？背景故事是在去年 12 月，有一位工程师建了一个我们叫 Cortana 的 AI 助手，你可以去网页端或 Slack 向它提任何代码库相关的问题，它会作为智能体搜索我们所有的仓库并回答问题。后来我们看到大家问各种各样的问题，可能是调研、怎么跑某个查询、数据源在哪里、谁负责这个东西、能不能帮忙做个根因分析（RCA），涵盖了一大批软件工程任务。当我们查看其中的一些执行链路追踪（traces）时，很明显能看出来我们可以优化模型获取基础上下文（grounding）所需的轮数。因为从历史上看，我们有那么多相互孤立的系统——工程师得去任务管理平台、去值班看板、去我们之前聊过的 UOwn 看板。于是我们就想，怎么把所有这些系统接进同一张心智地图里给智能体用？就在过去几个月里，工程师们做出了一套很酷的可视化，他们称之为 Uber context graph：包含 100 多种节点类型和 130 多种边类型，而且这是大概三天前左右的实时数据。如果你点开任何一个人员节点，就能看到他们管理哪些资产、写了哪些设计文档、在做哪些功能、处理过哪些值班事件、做了哪些配置变更、管理过哪些事故、以及相关的 Jira 事件。点开任意一个节点，它都有指向所有其他节点的关联关系。这样一来，我刚才提到的那个助手现在默认就以 context graph 作为基础上下文（grounding）。当你问任何问题时，它会先用它来导航：“哦，这个人在问什么？”一旦锚定到“这是关于某个领域和某组服务”，它就可以深入去读其他文档、查其他东西。这减少了智能体的执行链路和给出好答案所需的轮数，而且我们已经在一大批问题类别中看到了效果。
 
-<details>
-<summary>Original English</summary>
-
-**Guest**: Y lo que hace Fox es todos los lunes y más precisamente todos los domingos, cuando no tenemos eso carga pesada en CI, genera nueva PR para esto servicio, usando esto limpieza de código. Por ejemplo: oh, ¿puedo? Limpio algo de código. ¿ ¿Puedo mejorar? el desempeño de este ¿ ¿Puedo arreglarlo? ¿Hay algún tronco ruidoso? Entonces este es un tipo de automatizado mejora del código bases, y nosotros solo te mostramos cómo puedes puede...
-
+<details><summary>Original English</summary>
+my favorite is like context graph um what what is context graph the backstory is back in December like one of the engineers built a AI assistant that you can go to like we call it Cortana like you can go to web or you can go to Slack and ask any question from any codebase so it would do agent it would like search across all of our repositories and answer questions and then we and then we saw people asking all kinds of questions like it could be research it could be like what is how to run this query like where what is the data source for this who owns this like can you do RCA for this whole bunch of software engineering tasks and when we're looking at some of these traces like it was clearly obvious that you know we could optimize the number of turns it takes for the models to get grounding because we have so many systems like historically all of these are like siloed systems right like engineer has to go into like the the task management platform engineer has to go to our like on call dashboard has to go to like our U on dashboard that we talked about then we're like okay how do we plug all of that into one mental map for the agents then just in the last few months like this is a cool visualization what the engineers built like they call it Uber context graph like we have 100 plus node types like 130 plus edge types and this is live data as of like say like like three days ago if you click on any person node like you know know what assets they manage what design docs they wrote what features they're working on what on call events they like worked on what are the configuration changes what incidents they managed what Jira events and if you take any node it has relationships to all other nodes and what this allows us is now the same assistant I talked about it has the context graph as a default grounding so if you ask any question it will first use this to like navigate okay like what is this person asking about once you get grounded into oh like this is about this domain this set of services then it can go deep and like read other documents read other things so it it reduces your execute your your agent traces and the amount of turns it needs to give you a good answer and we already see like in a whole bunch of categories of questions.
 </details>
-
-**Host**: 我非常喜欢这个设计！因为我听说很多外部团队也在尝试类似的玩法：他们搭建一个基于 Claude Code 或者 Codex 的 AI 自动化循环任务，下发指令说“去帮我巡查代码库中可以改进的地方”，然后配置成每晚或每周定时跑一次。但听你这么一讲，你们这套体系远比单纯的任务脚本要成熟得多、经过了深度的全流程工程优化。
-
-而且我尤其欣赏“代码库自主注册”的机制，因为在 Uber 内部，每一段代码、每一个微服务背后都有明确的负责人——要么是具体的工程师，要么是对应的业务团队，对吧？
 
-<details>
-<summary>Original English</summary>
+<!-- chunk 2/3 -->
 
-**Host**: Yo, yo, yo esto Me gusta porque escuché que la gente hace esto cosa: están configurando IA- un bucle como Cloud Code o Códice, diciendo: "buscar formas de mejorar mi código base", y Hazlo funcionar todas las noches o una vez por semana. Pero suena como Es mucho más que eso, no. Lo sé, optimizado. Y Me gusta eso puede registrarse tu base de código, porque cada base de código tiene un dueño— ingeniero o equipo ¿En Uber, verdad?
-
+质量在提升，成本在下降，延迟也在下降，而且我们才刚刚起步，仍处于挖掘其全部潜力的早期阶段。对于接下来能在此基础上构建的所有东西，我们感到非常兴奋。那么这些节点是人，还是工具？这是架构可视化。公司里的每个人都会有——你知道，比如有一个我的节点，每个员工都有一个节点，然后它会与所有实例建立关系。比如我生成的每一个 PR，都会有一个对应的节点，而且会有一条连线说明：好，是谁创建了这个 PR？是谁管理这个资产？我参与这个产品功能。我为这篇设计文档做出了贡献。所以，这些节点既是人，也是资产。是的，完全正确。举个简单的例子，假设你问这样一个问题：“全球有多少出行行程是用现金支付的？”你首先需要了解存在哪些表、哪些列。有没有其他人写过这些查询？他们来自科学团队吗？他们来自出行科学团队吗？现在所有这些数据都是互相关联的。你可以去查：哦，过去 30 天内有没有关于这个的其他查询？存在哪些表？去探索那些列，因为所有这些都是相互关联的。然后你就能很快找到我们已有的 blushed 查询，并且很快回答这类甚至很复杂的问题。否则，你得翻阅很多很多文档、做很多很多工具调用。这让它变得非常高效。让我们手动写所有这些 cipher 查询要难得多，但代理非常擅长在图中导航，就像它们非常擅长用 bash 导航文件系统一样。这在我听来很有未来感，但真的很酷。而且我猜这要存储海量数据，因为 Uber 轻轻松松就有 10,000 多名员工在那里工作。所以……是的，好消息是，就像我们的 API edge gateway 团队参与了 MCP gateway 项目一样，我们负责管理图谱或我们拥有数十亿节点的生产图谱的图平台团队，也帮忙构建了这个图谱。所以和我们的生产图谱相比，这个要小得多。因此对他们来说，这已经不是一个规模上的挑战了。对，我们也谈到过——我已经提到过 AI 助手 Cortana，它接入了上下文图谱的部分工具和技能，而且它无处不在，存在于 Slack、网页端和 CLI 中。所以公司里的任何人，甚至某个国家运营团队的人，都可以问任何问题，比如：哦，这是怎么构建的？这位于哪里？谁负责这个？这背后有什么历史？它能够获取所有这些数据、我们所有的 Google 文档，然后给他们一个非常好的答案。而且它打破了跨组织的信息孤岛，对吧？他们能够自助服务，问任何人建的任何技能都能执行。而且我猜它肯定能访问数据源，至少对有权限的人来说是这样，这样它就可以查看日志、监控之类的东西。是的，它有日志和监控。你可以问：好，这个服务的健康状况如何？它可以去查看它的所有依赖项、它使用什么样的存储系统，运行所有查询，然后给你一份关于该资产的 360 度健康报告。而且我们延续了所有现有的用户权限。所以如果我只能访问我原本有权限访问的东西，否则我们就无法访问那些数据。对，对，因为在 Uber 内部，我记得以前有个叫“break glass”的机制。当你为自己没有访问权限的系统申请权限时，你要走一个审批流程，经过经理或总监之类的审批。但我知道我在的时候，Uber 就已经非常重视这个了。是的，绝对如此。所以我认为这些就是其中一些基础建设。是的，我们还有更多东西在筹备中。我们在思考一些更具未来感的用例。但你知道，这些构建模块确实帮助了我们的代理化（agentic）之旅，帮助我们将它从单纯用于编码扩展到各种工程任务。
+<details><summary>Original English</summary>
+The quality goes up, the cost goes down, the latency goes down, and we have just, we are still in early in harnessing the full potential of this, and like we are super excited about like all, all of the things that we can build on top of this going forward. And then the nodes are they people, are they tools? This is the schema visualization. So every person in the company will have like, you know, like there's a node for me, node for like every employee, and then it will have relationships to all of the instances. Like every PR that I generate, there will be a node for that, and there's a link saying, okay, who did I created this PR? Who did I manages this asset? I work on this product feature. I contributed to this design doc. So, so then the nodes are both people, but they're also assets. Yeah, exactly. Like one simple example is, let's say if you ask any question like, how many mobility trips around the world are with cash payment type? Like you first need to understand what tables exist, what columns exist. Are there other people who wrote these queries? Are they from science team? Are they from mobility science? Like now all of this data is interconnected. Like you can go and check, oh, are there other queries that were done in the last 30 days around this? And what kind of tables exist? Go and explore those columns because again, all of this is interlinked. Then you can quickly get to like the blushed queries that we have and answer these kind of even complex questions pretty quickly. Otherwise, you would have to like go through many, many docs, many, many like tool calls. This makes it really efficient. Like it's much harder for us to manually write all of these cipher queries, but agents are really good at navigating the graph. Like how they're really good at navigating file system with bash. Seems very futuristic to me, but it's pretty cool. And I assume it's a ton of data to store, just because Uber has like 10, 000 plus people working there easily. So. Yeah, the good part is, you know, similar to how our our API edge gateway team worked on MCP gateway effort, our graph platform team that manages graph or our production graph with billions of nodes, they also helped build this graph. So this is in compared to our production graph, this is much smaller. So this is like we're so it's not like a scale challenge for for them anymore. Yeah, and we also talked, I already talked about like the the AI assistant Cortana, which um which kind of plugs uh some of all of the context graph tools skills, and it's omnipresent in Slack, web, CLI. So anyone in the company, like even someone in Ops in some country, they can ask any question about, oh, how is this built? Where is this located? Who who works on this? What was the history behind this? And like it is able to take all of this data, all of our Google documents, and then and then give them like a really good answer. And it breaks on kind of the information silos across orgs, right? Like they're able to like self serve, ask anything, execute any skill anyone has built. And I guess it must have like access to data sources to for at least for the right right people, so it can go into like things like logs and and yeah monitoring those kind of things. Yeah, it has logs monitoring. You can ask, okay, how what is the health of this service? It can go look at all of its dependencies, what kind of storage systems it uses, run all the queries and give you like a 360 degree health report for that asset. And we carry forward all of the existing user permissions. So like so then if I'm only able to I'm only able to access the stuff that I had access to. Otherwise, we will that data is not accessible. Yeah, yeah, because inside Uber, I remember it used to be called break glass. When you added a permission for a system, you didn't have access to. You go through an approval flow, which goes through either a manager or director or whatnot. But I know Uber was was really big at my time. They were really big on this already. Yeah, absolutely. So I think those were like some of the foundations. Yeah, like we have some more in in in the workings. Like we are thinking about some like few more even more futuristic use cases. But you know, some of these building blocks really helped us in our like agentics journey and helping it take it from just pure using it for just coding to all kinds of engineering tasks.
 </details>
-
-**Guest**: 没错，正是如此。正因为我们目前正处于快速演化和推广扩量期，现阶段依然采用团队自主自愿接入的机制。而随着我们对各项技能的成熟度和效果持续打磨提升，未来我们会将其中一部分核心治理技能转为“默认强制开启，但保留明确退出（Opt-out）选项”的推进模式。
-
-但我必须指出，只要你的微服务接入了这套机制，每周一早晨你都会收到若干份意图明确、真正言之有物的自动合并请求（PR）。这完全是一个由 AI Agent 驱动闭环的自主演进循环，根本无需人类工程师周复一周地手动进行机械繁琐的局部修补。
-
-从深层次意义来说，我们从工程师日常工作中剥离消除的机械化繁文缛节越多，他们就能把更多宝贵的时间集中投向真正驱动业务的核心功能研发上。
 
-所以我们内部始终在思考：如何为工程师铲除更多重复机械的体力活？如何将这些琐碎事务全部沉淀进自动化系统中？我们经常深入研究各类与技术维护相关的合并请求（PR），并不断自我审视：我们是否应该针对这类痛点开发一个全新的 Agent 技能？或者是否应该优化现存的某项技能，从而让这一整类重复提单改造，都能全面并入这个自动化的闭环管理周期中？
+### 赞助商口播：TurboPuffer 与 Linear
 
-<details>
-<summary>Original English</summary>
-
-**Guest**: Sí, así es. Y tú ¿Ves eso porque...? somos rápidos estamos escalando, todos lo estamos haciendo seguimos en etapa voluntaria conexión. Cuando nosotros vamos a mejorar algunas cosas habilidades, nosotros tradzascamos parte de ellos en fase obligatorio usar con la posibilidad de rechazo. Pero, quiero decir, en cuanto te conectes habilidades de servicio, cada semana estás en un determinado ya entiendes el significado creó una solicitud para fusión (PR). Es como agente gestionado ciclo. Así que no lo hagas necesito esto constantemente mejorar manualmente. EN en cierto sentido, que más rutinario nosotros eliminar, cuanto más Los ingenieros de tiempo pueden gastar en real seguir trabajando funcional. Así que nosotros constantemente pensamos: cómo eliminar más rutinas en ingenieros y cómo automatizar todas estas cosas. Nosotros constantemente miramos todo tipo solicitudes de fusión que relacionarse con técnico servicio. O necesitamos crear uno nuevo ¿habilidad? ¿Es necesario? Necesitamos mejorar esto habilidad para que esta clase Las solicitudes podrían ser agregar a esto automatizado ¿Ciclo controlado?
-
+我刚才是不是提到 Uber 已经完成了 AI 基础工作，但还有更多基础工作即将到来？我们的冠名赞助商 TurboPuffer 对此再清楚不过了。他们正在从第一性原理出发重建他们的存储架构。他们这样做是为了在大规模下让更多类型的搜索变得更快、更便宜、更可靠。新系统叫做 TurboPuffer V3，目前还没有上线生产环境，但它已经通过了 CI。不过，它的性能还远不及当前的生产版本 V2。因此，TFO 团队目前正在对查询计划进行极致性能优化（perf maxing），直到它们达到甚至超过 V2 的速度。他们是公开进行这项工作的，一直记录着他们如何提升性能直至 V3 正式上线。例如，我们可以看到该团队如何通过批量读取将全文搜索性能提升了 9 倍。目前其中很多还是基础性的底层工作，但他们在接下来的几周内将会分享一些非常酷的系统级工作。不过等等，为什么这个团队要进行完全重写呢？因为搜索正在发生变化，TurboPuffer 也是如此。TFO 最初是一个向量数据库，但它不再只是一个向量数据库了。它已经演变成一个用于搜索的高性能数据库。V3 丢弃了向量主索引，所有索引都将共享同一个列式存储系统。每个查询都将在向量化查询引擎上运行，这在搜索数据库中通常看不到，但它既会带来极快的搜索速度，也会带来总体上极快的数据库性能。TurboPuffer 团队正在记录他们这一旅程的工作日志，你可以访问 turbopuffer.com/v3 关注进展。看着它是如何被构建出来的，真是太过瘾了。我还想提一下我们的本季赞助商 Linear，这是一个人与代理协作工作的地方。对我们软件工程师来说，最大的变化之一就是我们需要审查的代码量激增。Uber 为此构建了定制工具，Linear 也一样。它叫做 Linear diffs，允许工程师直接在 Linear 内部审查 PR。我非常喜欢 Linear diffs 的一点是，diff 就放在项目里 issue 的旁边，所以在一个地方就能看到所有上下文，知道为什么会有这些改动，不需要在不同的工具之间跳来跳去。对于大型 PR，引导式审查（guided reviews）会带你浏览核心改动，并解释发生了什么变化。引导式审查还会把胶水代码（glue code）和辅助性编辑单独分组。这些虽小但很重要的改动，让一个大型 PR 可以在一次阅读中轻松看完。而且 Linear 还支持堆叠 PR（stack PRs）。如果你用过堆叠 PR，你就会知道它们是拆分复杂工作的绝佳方式。如果你还没用过，试用之后你可能会爱上它们。随着 AI 代理承担越来越多的工作，我们做代码审查的方式也在不断变化。Linear 推出的这些很棒的改动帮助我们工程师更好地理解代码审查，也可以期待 Linear 继续演进 diffs，以跟上我们与 AI 代理更多协作的方式。想了解更多信息并获得 Linear 六个月的免费优惠，请访问 linear.app/pragmatic。说完这些，让我们回到 Uber，看看如今在公司里，就开发者使用的工具而言，构建一个功能是什么样的。ERD 和 ERD——我猜对于不了解的人来说，产品需求文档（PRD）和工程需求文档（ERD），对吧？就像对于不熟悉 Uber 内部的人来说，就是产品规格说明和工程计划。
+<details><summary>Original English</summary>
+Would I just mention how Uber wrapped up AI foundations work, but already more foundations work is to come? Our presenting sponsor TurboPuffer knows this all too well. They are rebuilding their storage architecture from first principles. They are doing this to make more types of search faster, cheaper, and more reliable at scale. The new system called TurboPuffer V3 is not yet in prod, but it already passes CI. Still, it's not nearly as performant as the current production version V2. And so the TFO team is now perf maxing query plans until they are as fast or faster than V2. They're doing this in public, documenting how they increase performance all the way up to the V3 production launch. For example, we can see how the team increased full text search performance nine x by batching reads. A lot of this is basic foundation work right now, but they will be sharing some very cool systems work over the next few weeks. But hang on, why is the team doing a full rewrite? It's because search is changing, and so is TurboPuffer. TFO started as a vector database, but it is no longer a vector DB. It has evolved into a high performance database for search. The V3 discards the vector primary index, and all indices will share the same columnar storage system. Every query will run on vectorized query engines, which is something you don't usually see in search databases, but which will result in both very fast search and just generally a very fast database. The TurboPuffer team is keeping a work log of their journey, and you can follow along at turbopuffer.com/v3. It's a blast to see how it's being built. I also want to mention our season sponsor Linear, the place according to work between humans as well as agents. One of the biggest changes for us software engineers is the sheer amount of code that we need to review. Uber has built custom tools to deal with this, but so has Linear. It's called Linear diffs, and it lets engineers review PRs right inside of Linear. One thing I really like about Linear diffs is how a diff sits next to an issue inside a project, and so it's super simple to see all of the context in one place and know why the changes happen without needing to jump through different tools. For large PRs, guided reviews walk you through the core change with an explanation of what has changed. Guided reviews also group the glue code and the supporting edits separately. These small but important changes make a large PR readable in one sitting. And Linear also supports stack PRs. If you view stack PRs, you'll know that they're a great way to break up complex work. And if you've not yet used them, you'll probably love them when you try them out. How we do code reviews keeps changing as AI agents take on more of the work. These neat changes coming from Linear help us engineers understand code reviews more and expect Linear to evolve diffs to keep up with how we work more with AI agents. To learn more and to get six months off of Linear, head to linear.app/pragmatic. With this, let's get back to Uber and how building a feature looks like today in terms of tools used by devs at the company. ERD and ERD, I guess for those who don't know, product requirements documents and ERD was engineering requirements documents, right? Like it's like the product spec and engineering plan for those not familiar inside Uber.
 </details>
-
-### 众包与自动化诊断体系：Wisdom
-
-**Host**: 太棒了，我非常认可。最后，我还听说过一个叫 Wisdom 的系统，Wisdom 到底是做什么的呢？
 
-<details>
-<summary>Original English</summary>
+### 功能生命周期与 Minion 后台编码代理
 
-**Host**: Esto es genial. A mí Me gusta. Y Finalmente, oí hablar de la sabiduría [Wisdom]. ¿Qué es la sabiduría?
-
+是的，我觉得我们已经介绍了一些 AI 基础建设，那么现在，如果我们思考一个功能的生命周期，我们该如何用合适的 AI 基础建设真正提升生命周期中的每一个环节，并且也为 AI 时代重新思考这些工具？有些方面我们走得比较靠前，有些方面还在早期讨论中。比如，我觉得哪怕是一个让代理和工程师可以迭代协作的联合计划的概念，我们也有很多很酷的想法，而且我们还有各种用于处理任何设计文档的代理技能。正如我之前说的，无论是产品设计文档、工程设计文档、上线评审、XP 评审还是生产就绪评审，所有这些都在一个地方。我过滤掉了一些非常旧的项目，以便我们可以浏览它们，但你会确切地知道谁在做这些项目，跟踪它们的状态，而且所有这些数据也会进入图谱中，这样我们就知道完整的历史：什么是事实来源、设计文档、审批状态、谁在做这些，而且每个项目也都有 Gera 链接或 Linear 链接，这样我们就能追溯这个项目的执行是如何转化的。这为人类和代理提供了一个事实来源系统，来了解每个项目的规格说明。是的，我猜规划仍然非常重要，尤其是对于那些不是简单的一句提示词或一次性搞定的项目。对，完全正确，而且因为我们的产品异质性和国家异质性太强了，我们需要真正思考各种边缘情况，而不只是理想路径。需要思考各种边缘情况以及它们可能如何存在。而且由于我们也在物理世界中运营，边缘情况的数量甚至更多，对吧？需要真正思考：哦，如果发生了这个怎么办？如果发生了那个怎么办？我们怎么处理这个支持案例？我们怎么处理……是的，虽然可能不用说，但我还是补充一下，因为这可能没那么明显：Uber 在那么多国家和城市运营，即使在两个城市之间，现实情况也可能不同，或者有不同的期望，或者人们习惯了不同的东西，等等。是的，绝对如此。我认为这就是为什么提前想好正确的计划变得非常重要，而且这也会让工程师或代理更容易拿这个计划去拆解和执行。
+<details><summary>Original English</summary>
+Yeah, so I think we went through some of the AI foundations, and like now, if we think about the lifecycle of a feature, then how can we truly uplevel each of those lifecycle with the right set of AI foundations, and also rethinking those tools for the AI era? And some we are more farther ahead, some we are early in the discussion. Like I think even the notion of a combined plan that agents and engineers can iteratively work to work together, we like there's like a lot of cool ideas, but this is kind of like you know, we also have like all kinds of agentic skills for working with any of your design documents. And as I was saying before, like whether it's a product design doc, engineering design doc, launch reviews, XP reviews, production readiness reviews, all of those things are in one place. I'm like filtering some really old projects so that we can like look through them, but like you'll know exactly like who is working on them, track the status of that, and all of this data also goes into the graph as well, so that we know like full history of what are the sources of truth, design docs, approval status, who works on them, and each of these also have like the Gera link or the linear link, so then we can trace from from this project how was the execution translated to. This gives like a source of truth system for both humans and agents to know the specs for every project. Yeah, and I guess I guess planning is still really important, especially for like something that is not just a trivial, you know, like one prompt or one shot project. Yeah, exactly, and because we need to like there's so many with the kind of product heterogeneity and like country heterogeneity, like we need to like really think about all kinds of corner cases more than like they know the the happy path. Need to think about all kind of corner cases and like how they should exist. And since we also operate in physical world, the number of corner cases are like even more right. And really think about oh what happens if this goes on? What happens if this goes on? How do we handle the support case for this? How do we handle? Yeah, and I guess just needless to add, but I'll just add it because it might not be as obvious, but Uber operates in so many countries and cities, and even between two cities, the reality might be different, or might be different expectations, or people are used to different things, and so on. Yeah, absolutely. I think and that's why it really becomes important to think about the right plan upfront, and this will also make it easy for both the engineers or agents to take that plan and decompose and execute on that.
 </details>
-
-**Guest**: 噢，是的！我们在内部广泛使用 Wisdom。在 Uber，我们全体员工日常都在主动“吃自己的狗粮”（Dogfooding），亲自测试我们自己的各类产品。因此，当你使用我们的乘客端 App 或司机端 App 遇到任何故障或异常时，都可以直接在 App 内一键提交 Bug 反馈。
-
-如今，我们内置了各种 AI 自动化路由工具，能够根据上报提交的丰富数据，自动将该工单精准直派给负责相应模块的具体工程团队。
-
-而且，因为员工都是通过专用的员工 Beta 版客户端上报问题，我们在上报时能够自动附带收集极为详尽的上下文日志与底层遥测数据（Telemetry）。这为负责修复该特性的业务团队提供了极大的便利。
 
-举个例子，在这类场景中有一个非常强大的内部特权功能：如果你想测试某项功能在其他国家或地区的表现，你可以直接在设备上任意模拟切换地理位置。因此，一旦有人上报了某个定位或跨国相关的疑难 Bug，摆在工程师面前的首要核心难题，往往是如何精确复现它——尽管在以往……
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Oh sí. Entonces, nosotros usamos la Sabiduría [Wisdom], porque todos nuestros Los empleados se están haciendo pruebas nuestros productos por sí solos. Entonces si tú utilice nuestro solicitud para pasajeros o conductores y ver alguno error, puedes para denunciarlo directamente desde la aplicación. Ahora tenemos todo tipo de herramientas de AI que automáticamente directo mensaje el equipo adecuado en basado en estos datos. Y cuando usted informa sobre el error, porque Esto está sucediendo a través de aplicaciones beta para los empleados, podemos recolectar un montón de troncos y telemetría, que es significativa facilita al equipo que es responsable de esto función, su corrección. Por ejemplo, en este este caso es interno función: esencialmente, si quieres para probar cualquier ¿Qué función en otro país, puedes cambiar geolocalización en el dispositivo. Entonces si alguien informó este problema, en primer lugar La pregunta es cómo reproducir, aunque solía
-
+一旦我们有了计划，下一步就是怎么把它转化、拆解并执行？现在我们就来到了我们内部称为 Minion 的东西。这是我们的后台编码代理。目前大约有 15% 的生产 PR 是通过 Minion 完成的。本质上，有一大堆 PR，其中一些 PR 工程师希望交互式地完成，但我们也想让它变得非常简单：一旦你有了非常好的规格说明，或者我想做最少的引导，我就可以把这个任务交给 Minion。而且我们经历了多次迭代。最新版本我们称之为 Minion v2？但你可以从网页端使用它，从 Slack 使用它，你可以使用计划模式（plan mode）然后让它在后台执行，或者如果是个简单的提示词，你可以给它一次提示词就让它在后台执行。它使用的是 Mega DevPod，所以它可以访问所有的代码库、我们所有的代码。它能够跨代码库工作，并根据你的计划和规格说明在多个代码库中生成一个或多个 PR。我们刚开始的时候，主要是把维护类的任务交给 Minion。随着我们在这个旅程中不断推进，随着我们往 Minion 环境中添加越来越多的工具，Minion 可以在网页、移动端或后端 API 中自我验证它的工作。我们的目标是随着时间的推移，增加人们可以用 Minion 完成的任务类型，提高这些任务的比例。我觉得我们会看到它是如何运作的。它集成在 Slack 里。你可以直接 @ 它。你是 @minion 还是说什么？你可以 @minion，然后它会给你显示状态。而且你不需要去网页端，你可以直接在 Slack 上引导它。也许你和 EM、PM 有一个 Slack 讨论串，你们在迭代设计。如果是个简单的事情，你就在那里迭代并达成一致，然后说：“嘿，@minion，关注这个讨论串，你能创建一个 PR 吗？”然后它就会获取 Slack 讨论串的上下文，然后为你创建一个 PR。所以它一直非常有用，甚至在我们的支持频道里也是如此。我看到有人报告了一个 bug，值班人员（on call）问 Minion：“嘿，你能看看是什么问题吗？”然后 Minion 就会回复：“哦，这是根本原因。”“哦，这看起来够简单了。我们直接在这里修了吧”，然后我们就修了。不再有那种加到积压列表（backlog）、放到下一步再做的循环，你可以直接在那里修复它。所以随着 Minion 变得越来越强大，我们看到越来越多这样的案例。
+<details><summary>Original English</summary>
+Like once we have the plan, then the next thing is how do you convert that into decompose that and execute? Now we're kind of going to what we call minion internally. So this is our background coding agent. So around 15% of all of the production PRs go through go through minion right now. Essentially, you know, this whole bunch of PRs that some PRs engineers want to do interactively, but we also want to make it really easy. Once you have for the tasks that have really good spec or I want to do minimal steering, I can hand off that to to a minion. And we had again we had divided multiple iterations. Is the latest iteration we call it minion v2? But like you can use it from web, you can use it from Slack, you can do a plan mode and then let it execute behind the scenes, or you give one, you can give the prompt once and let it execute behind the scenes if it's like a simple simple prompt. And it has access to this is using the Mega DevPod, so then it has access to all of the repositories, all of the codebase that we have. It can work across repositories and and generate one PR or multiple PRs across repositories based on the plan and spec that you have. When we initially started, mostly maintenance kind of tasks used to be offloaded to minion. As we progress on this journey, as we are adding more and more tools into the minion environment, where minion can self-validate its work in in web or mobile or or backend APIs. Our goal is we can we can increase the kind of tasks people can do with minion over time, increase the percentage of tasks over time. I think we're going to like see like how it's how it. It's integrated in Slack. You can just mention. Do you mention minion at minion or what do you say? You can do at minion, and then it will show you the status. And you can also like you don't need need to go to the web. You can steer it on Slack itself. Maybe you have like a Slack thread with the with the EM with the PM. You can iterate on the design. If it's a simple thing, you are just iterating and get alignment there, and then say hey at minion, follow this thread and can you can you create a PR and then it will take the Slack thread context and then create a PR for you. So it's been really useful, even in our support channels. I'd see like someone reports a bug, the on call ask minion, hey like can you see what is the issue? And then minion will come back with oh this is the root cause. Oh this looks simple enough. Let's just fix it right there, and then we would like fix it. Like there's no then loop of like adding it to backlog, doing in the next next thing like you're able to fix it right there. So we see like more and more cases of that as minion gets powerful as well.
 </details>
-
-<!-- chunk 11/12 -->
 
-### 调试助手与代码编写 Agent Minion 的联动闭环
+### DevPod、自愈 CI 与 Code Inbox
 
-**Uber 工程师**：这过去一直是个极其庞大且棘手的问题。但现在不同了，我们能够精确知晓用户所经历的屏幕交互序列，因为这一切都清晰完整地记录在日志中。我们因此能够为工程师提供极其详尽的重现步骤、预期的系统行为以及实际观测到的异常情况。这样一来，工程师便能迅速切入问题核心，直达故障发生的症结所在。
-
-不仅如此，我们在应用程序中收集到的所有遥测数据和全量日志，你现在都可以在一个统一的地方集中查看。例如产品分析埋点数据、底层网络请求记录、各种功能特性开关（feature flags）的状态等等。这些信息为排查问题提供了海量且极为丰富的上下文背景。
-
-正是在拥有了如此全面的上下文信息的基础上，我们构建并部署了一个受管的 AI Agent，命名为“调试助手”（Debugging Assistance）。这位调试助手会全方位分析上述所有遥测与日志上下文，并结合相关代码库进行深度比对推理，竭力精准推断出 Bug 的真正根本原因（root cause），并梳理出一套影响该故障的完整事件时间线。
-
-当我确认它所找出的真正根本原因无误后，就可以直接将这一结论无缝递交给 Minion——也就是我们之前深入讨论过的那个专门用于编写代码的 Agent。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: ser un problema enorme . Entonces, ahora nosotros conocemos la secuencia pantallas que pasaron usuario, porque tenemos está en los registros y podemos proporcionar ingenieros pasos de reproducción, comportamiento esperado y de hecho observado. Entonces podemos rápidamente para llegar al punto problemas. Y todo telemetría que nosotros recopilado de la aplicación, todos los registros, puedes ver en uno lugar. Por ejemplo, análisis, red solicitudes, varias indicadores de función. Él también proporciona mucho contexto. Y ahora, tener todo esto contexto, creamos agente gestionado llamado Asistencia de depuración, ¿Quién analiza todo esto? junto con el código base y lo intenta determinar la causa raíz, así como cronología de los acontecimientos, Eso la influyó. Cuando entiendo que esto verdadera primera causa, yo Puedo pasárselo a Minion, del que hablamos . Sí, el agente de escribir código.
-
+所以我觉得我们已经讲完了构建步骤。我们之前也谈到过 DevPod。它之后有改进，不是吗？是的，是的。这里展示的是我所有的 DevPod。因为我在做 context craft，所以你能看到那个，但如果你想创建一个新的 DevPod，你会看到可以选择你想要哪种配置（flavor）。对于 Minion，有一种 DevPod 配置包含了所有代码库，并且针对 Minion 的使用进行了优化。但对于交互式使用，它会创建一个 DevPod，在几秒钟内就能运行起来，这很令人印象深刻。几秒钟，我确定你们肯定做了一些巧妙的事情，比如让东西保持预热（warm）或者预构建，这样就可以直接复制之类的。是的，因为这是开发者基础设施，我们用了多个独立的云来跑这个，它是 Kubernetes 集群，所有东西都已经预热好了。所以当你请求它时，我们可以直接从预构建的镜像克隆，它里面已经有构建缓存、所有代码库都已经克隆好了，随时可以构建。因为我们在所有代码库中都使用 Basil 作为构建系统，所以我可以进入一个代码库，直接运行 Basil，而且就在几秒钟的量级内完成——任何工程师如果我想在这里做代码改动，几秒钟内就能创建 DevPod。构建任何模块都有一种统一的方式，而且每个人都知道这个命令。现在代理也知道同样的用法了，对吧？在 Cloud MD / agents MD 里，它们知道如何构建测试任何代码库中的任何模块，并且能够使用完全相同的命令。
+<details><summary>Original English</summary>
+So I think we like we we kind of went through like the build step. We also before talked about DevPod. It's improved since, hasn't it? Yeah, yeah. So like this is showing all of my DevPods. Since I'm working on context craft, like you see you see that, but yeah, as you if you if you want to create a new DevPod, you'll see like which flavor you want. For for minion, there is a DevPod flavor that has all of the repositories, but and optimized for minion usage. But for interactive, like it will create a DevPod, and within a matter of seconds, you will you will you will have that running, and that's impressive. Seconds, I'm sure you do some clever stuff like having things warm or or pre-built so you can copy those kind of things. Yeah, it's like it's it's running on all of this is because this is developer stuff. Like we have like a separate multiple clouds that we are using for this, and it's like Kubernetes cluster and like everything is warmed warmed up. So then when you ask it, like we are able to just clone from the pre-built image, and it has build caches, everything repositories, everything already cloned, like it's ready for you to build. So I'm I'm since we use Basil across all of our repositories for build system. So I'm I was able to go into a repository like run Basil for that, and then just like we went we went through this in the order of this like you know seconds where any engineer like if they if I want to make a code change here, like within order of seconds, I create DevPod. It's one single way to build any module, and then anyone knows this command. And now agents also knows the same way, right? In the Cloud MD agents MD, they know how to build test any module in any repository, and they're able to use the exact same commands.
 </details>
-
-**Uber 工程师**：这正是定位出的根本原因，逻辑看起来完全正确。那么，为什么不直接基于此创建一个代码合并请求（Pull Request / PR）呢？Minion 会直接获取我们目前所拥有的全部上下文信息与分析结论。它会自动编写修复代码并创建 PR，并将该 PR 自动关联到 Jira 上的对应任务工单中。
-
-在 Jira 工单内部，同样也会完整记录下本次故障的根本原因分析报告。这样一来，团队中任何参与该任务的开发人员，都能一目了然地看到这份根本原因分析。
 
-如果后续有工程师在评论区中修正或更新了根本原因认知，亦或是重新手动创建了一个新的 PR——所有这些反馈与变更数据都会被我们捕获并沉淀下来。这使我们能够清晰地理解：我们该如何进一步优化和提升调试助手的定位能力？我们又该如何改进 Minion 的代码生成质量？当前究竟是因为调试助手给出的根本原因分析有偏差，还是因为 Minion 基于分析生成的 PR 存在错误？借助这些闭环数据，我们能够对这两个系统进行持续的双向迭代与优化。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Esta es la causa principal Parece correcto. ¿Por qué no lo haces? ¿Crear una solicitud de extracción para esto? Minion se llevará todo esto el contexto que tenemos . Él creará relaciones públicas. Él agregaré esta PR a tareas en Jira. EN Las tareas de Jira también contiene análisis causas fundamentales. Entonces todos los que trabajan en Esto, lo sabe el análisis causas fundamentales. Si alguien actualizó la causa raíz en comentarios o creó un nuevo PR—todo estos son los datos que podemos entender, Cómo mejorar la asistencia del depurador . ¿Cómo podemos mejorar Minion? ¿ Recibimos análisis incorrecto causas raíz o Relaciones públicas erróneas en base de este análisis. Siempre podemos mejorar ambos.
-
+是的，我觉得这基本上涵盖了代码生成阶段你需要做的事情。你可以使用交互式框架，也可以通过 Minion。下一步是：好，你现在有了 PR，之后该做什么？也许先讲讲自愈 CI（self-healing CI）。我们意识到的一件事是，因为我们的 PR 数量年年都在增长。哦，对，肯定暴增了吧。是的，是的。我们的 P50 周期时间、P90 周期时间，无论是内循环（inner loop，就是你有了 PR，想让它达到通过状态并创建远程 PR），还是 PR 创建之后，获取人工审查、让所有 CI 检查通过。我觉得审查成了一个很大的瓶颈，就像其他任何公司一样。而且我们看到年复一年的变化差异，我们真的专注于拆解这其中的每一个方面，以及如何深入下去为 AI 时代优化它。所以我们做的第一件事是，把一大堆以前在创建 PR 之后才运行的简单 CI 任务移到了内循环，并且把所有这些都放在一个单独的命令后面，比如 AI FX validate。这样当代理创建 PR 时，它可以运行 linter、覆盖率规则、构建规则、模板规则等所有这些东西，这样这个 PR 状态良好的概率就会提高。然后我们接入了视觉验证的能力，我可以启动模拟器来测试它，我可以启动网页端来测试它，我可以启动预发布（staging）环境，把改动部署上去，运行 API 并测试它。现在 Minion 甚至我的交互式框架，这些代理都知道如何掌握这些技能，所以它们可以走完这个验证循环。而且假设你创建了 PR 但还是有什么失败了，我们有自愈 CI。你可以把它应用到所有 PR 或者单个 PR。这是我们添加到所有 GitHub PR 中的一行 Uber 专属内容，你可以链接到你正在做的 issue。你可以看到哪些检查失败了。你可以有一大堆自动化操作：自动请求审查、自动合并、自动修复。本质上，就是一切我们能用来缩短 P50、P90 周期时间的手段。一旦你完成所有这些，我们还有一个叫 Code Inbox 的东西。这里展示的是它的一个模拟版本，任何工程师都可以进去，看到所有等待他们审查的 PR，以及所有他们创建的正在等待审查的 PR。所以如果工程师把这个发过来审查，我就去这个页面。我能看到到目前为止我们做的所有事情。所以我很容易就能看到：哦，AI 代码审查通过了。这些是它检查的内容。这是冒烟测试（sanity test）的截图。所以我知道，好，我可以快速看一眼。你还有一个视频。是的，我可以看到构建检查之类的所有内容，而且我们还在添加风险评分、这个 PR 的影响范围（blast radius）等等。所有这些都会给工程师提供非常好的信号，让他们判断：好，这个可以合入了吗？我应该重点看 PR 的哪几个部分？我觉得我们仍在积极地推进我们所有的这些想法，但我们想确保随着我们为涌入的 PR 做好准备，我们实际上不得不为 CI 系统拉响了内部红色警报（code red），因为 CI 任务的数量年年都在翻倍甚至不止翻倍。所以我们也不得不在这方面大力加强基础设施，以便为新 PR 的涌入做好准备。
+<details><summary>Original English</summary>
+Yeah, so I think that covers kind of like you know what the kind of stuff that you have to do in code generation. So you can do interactive hardness, you can do like through minion. The next thing is okay, like you have the PR. What do you do after that? Then maybe go through self-healing CI first. One thing that we realized is because our PR volume has gone up year over year. Oh yeah, it must have exploded. Yeah, yeah. Our P50 cycle time, P90 cycle time, both for inner loop where like you know you are get your you have the PR and you want to get it to a green state and create the remote PR, or once you have your PR created, getting the human review, getting all the CI things to pass. I think reviews become a big bottleneck, same as like any other company. And we see year over year the delta, and we want to like real we are like really focused on like breaking down every aspect of this and like how can we go really deep and optimizing it for the AI era. So first thing that we did was we took a whole bunch of like simple CI jobs that used to run once you create the PR and we moved it to inner loop, and we kept all of this behind one single command, like AI FX validate. So then when agent creates a PR, it can run the linter, the coverage rules, the build rules, the template rules, like all of these things, so that the probability of this PR in a is in a good condition like goes up. Then we hooked on ability to do visual validation, where I can spin up emulator and test it. I can spin up like a web and test it. I can spin up like a staging environment where I can deploy this change, run the APIs and test it. And now minion or even my interactive hardnesses, they know these agents know how to like have the skills for this, so then they can go through this verification loop. And let's say you create the PR and still something fails, then we we have like a self-healing CI. You can apply to all the PRs or per PR. So we this is like a Uber specific line that we add to all GitHub PRs that you can link to the issue that you're working on. You can see which checks are failing. You can have a whole bunch of automations, auto request review, auto merge, auto fix. Essentially, everything that we can we can do to reduce the P50 P90 cycle times. And once you do all of this, then we have this thing called code inbox. This is showing a mock version of that where it will any engineer can go. They can see all the PRs that are waiting for them, all the PRs that they created that they're waiting for reviews. So if engineer send this for review, I go to this page. I I can see all the things that we did so far. So it makes it really easy for me to get oh the AI code review passed. These are the things it checked. This is the sanity test screenshot. So I know okay, I know. You can just quickly take a look. You have a video as well. Yeah, I can see the the build checks and all of that, and we're also adding risk score, blast radius of this PR, and so on. So all of this will give engineers really good signals to figure out okay like is it good to land and which parts of the PR I should focus on. And yeah, I think we are still like we are aggressively like working on this whole bunch of ideas that we have, but we want to make sure like you know as we are ready for the influx of PRs, we in fact had to like add internal code red for our CI system because year over year the number of CI jobs also doubled or more than doubled. So we had to like also like beef up whole bunch of foundations in this space so that we can we can be ready for the influx of new PRs.
 </details>
-
-### 简化 Bug 复现：员工反馈与流量回放机制
 
-**访谈者**：那么，我这么理解对吗：你们现在记录和复现各类 Bug 的过程，比起以往变得容易得多了，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Entonces, ¿tengo razón? Entiendo que puedes mucho más fácil registro y reproducir errores , ¿bien?
-
+是的，而且我猜你们也看到了，工程师不可能再像过去那样用同样的严谨程度去审查所有的 PR。所以我猜你们正在构建工具，来提示哪些需要多加注意，哪些在很多方面可能是低风险的，比如影响面、影响范围。你怎么看代码审查未来的走向？你觉得永远都会有人工代码审查吗，还是有些东西可能会取消人工审查？是的，绝对会。对我们来说，第一点是我们总是希望偏向安全的一侧，因为 Uber 发生一次事故的成本非常高。所以即使有了所有这些工具，目前我们仍然要求每个合入的 PR 都要有工程师审查。一旦我们对自己的风险评分有了更多信心——而且我们还可以用多年的数据进行回测，对吧？我们有所有这些数据——并且我们对 AI 代码审查有了更多信心，那么也许对于某类低风险 PR，我们可以启用我们称之为“绿色通道”（green lane）的机制，也就是自动合入（auto landing）。但在走到那一步之前，我们希望非常非常确定我们所需要的所有维度。不过目前的首要任务是，如何让工程师非常容易地获得更快审查所需的所有信号？如果我们在这一点上做得好，我相信随着时间的推移，我们可以提高自动合入 PR 的比例。但那是 P1，P0 是先把所有信号放在正确的位置。不错，不过 Code Inbox 挺好的，我喜欢。
+<details><summary>Original English</summary>
+Yeah, and and I guess like you're also seeing that there's no way engineers can review all PRs with the same rigor as we did in the past. So I guess you're you're building tools to signal when which ones to pay more attention to which ones might be low risk in so many ways, maybe an impact, maybe in blast radius. What is your take on where what will happen with code review over time? Do you think there will always be human code review, or for some things it might go away? Yeah, absolutely. So see, I think one is for us like we we want to err always on the safer side because the cost of an incident for Uber is like really high. So even with all of this tooling, we like right now we still require an engineer to review every PR that that goes that goes in. Once the more confidence we get in our risk scoring, and we can also backtest it with years of data, right? We have all of this data, and the more confidence we have in our AI code reviews, then maybe for some class of low risk PRs, we could enable we call it green lane, like auto landing. But we want to be really really sure about all of the dimensions that we want before we go there. But right now the main priority is how do we make it really easy for engineers to get all the signals they need to review faster? And if if we do a good job there, then I'm sure like you know we can increase the percentage of like auto land PRs over time. But that's kind of P1 P0 is like first getting all the signals in right place. Nice, yeah, but code inbox is nice. I like it.
 </details>
-
-**Uber 工程师**：是的，我们还进一步新增了一项非常强大的能力。因为对于员工内部上报的所有 Bug，我们都保留了完整详尽的运行日志。我可以随手拿起你的测试设备，然后让系统去模拟和回放当时那位上报 Bug 的员工在手机上所经历的一切真实感受。
 
-具体来说，当我输入该 Bug 的唯一标识符（UID）时，系统基本上能够在测试设备上完全重现当时上报者遇到问题时所接收到的所有真实网络响应。这样一来，我便能够在自己的设备上、在应用中切身体验到一模一样的故障表现。
+### Slate 端到端测试与 Jaeger 分布式追踪
 
-我能直接看到：这个问题是否确实存在？修复之后是否真正解决了问题？并亲眼观察修复后的实际运行效果。这使得整个 Bug 复现与验证的过程变得异常轻松和高效。
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Sí, también añadimos posibilidad, porque para todos los errores, sobre quienes informan empleados, tenemos todos los registros. Puedo tomar tu prueba dispositivo y preguntar imitarlo es ¿Qué sintió? empleado. Entonces, cuando yo Introduzco el UID del error, nosotros esencialmente podemos dar la misma red las respuestas que estaban en la persona que presentó el informe, para que yo también pueda sentir el mismo problema en aplicación en su dispositivos. Sí, lo sé. ¿Se solucionó esto? y veo el resultado que hace que el proceso reproducción en efecto fácil.
-
+还有一件事我们应该提一下，就是我该如何做冒烟测试（sanity testing）。对不了解内部术语的人解释一下，冒烟测试就是手动测试，对吧？对，手动测试。比如我在做一个新功能，它涉及两三个服务。我怎么知道这个功能端到端是否正常工作？在代理化之前的世界里，工程师的典型工作流是我们称之为 Slate 的东西。本质上，你可以创建自己的实例来部署你正在处理的分支，然后你可以把你的测试账号 UID 路由到你创建的实例上。所以当你登录时，你执行的就是那个分支。没错，执行那个分支，而其余的上游和下游都走其他预发布环境配置。这样你就可以进行端到端测试，不用担心基础设施的其他部分，而且这会沿着服务图谱传递下去。所以你可以在移动应用里说：哦，这是我要测试的测试账号。它会经过其他服务，当触及被测服务时，就会路由到你的 Slate 实例。如果你在测试两三个服务，它就会在这两三个被测服务上都路由过去，所以你甚至可以用它做多服务测试。现在我们有了这个，我们只需要教代理如何部署 Slate，同时也把所有用来验证任何服务的历史 API 都给它。基本上，这原本是一个我作为工程师想做冒烟测试——也就是手动测试我的改动——的非常酷的方法，现在我们直接把它交给代理，它们就可以以安全的方式端到端地测试自己的改动了。是的，这里我们展示的是它的网页版，你实际上可以看到我们走过的 CLI 模式。它在使用 slate MCP 创建新的 Slate 环境，它说这是环境名称，一旦环境创建好，它就说把服务部署到这个环境并给出服务名称。这是一个测试服务，现在它就有了自己的环境。这是 Slate 的 UI，如果你看这里，你可以把测试账号 UID 固定（pin）到那个特定实例上，然后你会看到该特定环境中的所有服务。你可以看到 GitSHA，现在内部的代理可以使用所有这些技能和工具。如果你看它做了什么，它对那个网页东西做了 AB 测试。它在该 Slate 环境中使用代理浏览器（agent browser）分别运行了 main 分支上的内容和我分支上的内容，并生成了一份报告供我审查发生的所有改动，然后我们就可以去看它生成的报告。它生成了一份展示前后对比的报告，告诉我没有回归（regression），这让工程师验证起来非常容易，而且我们可以把一些截图和视频附在 PR 上。我们在 iOS、Android、网页端都有同样的东西，如果你想测试后端 API，也可以测试后端 API。
+<details><summary>Original English</summary>
+This is a like thing that we should touch upon is like maybe how I can do sanity testing. And sanity testing, just for those who don't know the internal lingo, that's the manual testing, right? Yeah, manual testing. Yeah, I want to do. Let's say I'm I'm working on some new feature. It touches two two or three services. How do I know if this feature is working end to end? So then typical workflow for engineers is like pre-agentic world is we call it slate. Essentially, you can it can you can create your own instance that deploys the branch that you are working on, and you can route your test account UID to the instance that you created. So when you log in, you are executing that branch. Exactly, execute that branch, and rest of the upstream and downstream goes to the other staging setups. So that way you you can test end to end without without worrying about other parts of the infrastructure, and this will carry forward across the service graph. So you can you can say from your mobile app, oh this is the test account I want to test. It will go through other services, and when it touches the service under test, then it will go to your slate instance. If you are testing two or three, then it will go to the service under test across all two or three, so you can do even multi-service tests with this. Now that we had this, we we had to just teach agents how to deploy slate, and we also gave it all of the past APIs that that you can use to validate any of the services. Basically, this was a thing where I as an engineer wanted to sanity test, meaning I want manual test of my changes. I had a way to do this in a pretty cool way, and now we can just give it to agents and they can actually test their own changes end to end in a safe way. Yeah, so here we are showing a web version of that, and you can see in fact like the this is like the CLI pattern we went through. It's using slate MCP create new slate environment, and it's saying oh this is this the environment name, and then once it creates the environment, it's saying deploy service to this environment and giving the service name. This is a test service, and now it had like it it has its own environment. This is like the slate UI, and it has like you know and if you see here, you can pin test account UIDs to that particular instance, and you will see all the services that are in that particular environment. You can see the GitSHA, and now like the the agent internally can like use all of these skills and tools. So it it if you see like what it did was it did AB testing of that web thing. It ran agent browser in that slate environment with what is on main and what is on my branch, and it created like a report for me to review the full set of changes that happened, and so then like you know after this we can go to the like a report that it generates. Like say generated a report that shows before and after, and showing me like all the there's no regressions, and this is very easy for like you know engineers to validate, and we can attach some of the screenshots and videos to to the PR. And the same thing we have for iOS, Android, web, and if you want to do backend APIs, then you can also test like backend APIs.
 </details>
-
-### 应对海量机会与系统工程瓶颈
-
-**访谈者**：我非常喜欢这种思路。能够完整捕捉并输入当时正在发生的真实运行情况，这真的是极其关键且重要的一环。即使在 Web 开发领域，要把这套机制做好也绝非易事，你必须自己研发专门的配套工具链；而在移动端应用中，你们能把这套体系真正构建出来并落地，真的非常出色。这种机制在提高可复现性以及探寻真实的根本原因方面，提供了巨大的助力。
-
-那么，你们构建了所有这些系统，尤其是在过去这一年里，似乎涌现出了大量全新的系统来支撑各项工作——例如保障代码质量的系统、Agent 的自我评估与自我监管体系等等。在你看来，Uber 内部软件工程师与程序员的工作模式正在发生怎样的深刻变革？借助所有这些层出不穷的新工具，你自身又在学习和领悟些什么？感觉你自己也在这个过程中不断进化。
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Me gusta mucho. como la entrada de lo que está sucediendo , porque esto es, bueno, esto Realmente importante, ¿verdad? Incluso en la web es hacer lo suficiente No es fácil. Tú necesidad de crear herramientas propias, si quieres crear un sitio web, pero Es genial que hagas esto hecho. Sí, creo que es muy ayuda en reproducibilidad y buscar lo real causas fundamentales. Entonces, creaste todo estos sistemas, especialmente durante el último año, parece que es mucho nuevos sistemas que hazlo trabajo, por ejemplo, calidad del soporte código, agentes mismos Se controlan a sí mismos. Como, en tu opinión, El trabajo está cambiando ingenieros- programadores en Uber y ¿Qué estás estudiando? gracias a todo esto ¿Nuevas herramientas? Parece que tú mismo Estás aprendiendo.
 
+我想补充一点，如果你不在 Uber 内部，你可能体会不到这一点，但 Slate 非常重要，因为 Uber 直到今天实际上仍有数千个微服务——或者也许不是“微”服务——所以当你想做端到端测试时，只在一个服务上运行改动是很困难的，对吧？这就是为什么 Slate 一开始花了好几年才建起来。是的，而且你还要考虑固定账号的路由，对吧？当把固定账号——“这是我想让你路由到我刚部署在预发布环境里的分支的测试账号”——路由过去时，这根本不是件简单的事。事实上，它的工作原理是这样的：我们在大概 2017、2018 年构建了一个叫 Jaeger 的东西，它是一个分布式追踪基础设施，现在已经开源了。我们所有的服务都有 Jaeger span。本质上，无论调用从哪里发起，都会有一个父 span，每一跳都有一个子 span，而且你可以在这个追踪上添加任何 baggage，它可以沿着调用栈传播。所以当你从这个 Slate 网页端固定账号时，我们本质上是在说：这些是被测服务，这是我想路由的账号。当它经过我们的服务网格（service mesh）时，服务网格知道这个 baggage，它就会说：哦，我想把这个请求路由到这个 Slate 环境，而不是那个环境。因为我们建好了追踪系统，而且它沿调用栈传播，现在你就可以真正地进行测试，我们可以可靠地把这类测试请求路由到正确的环境，让测试变得非常容易。花了好几年时间才确保所有现有服务都改造支持了这个功能，而且所有新服务在构建时都考虑到了这一点。所以我开始感受到一个趋势：Uber 在 AI 之前花了好几年构建的东西，只是为了让人容易测试或容易自动化，而现在有了 AI，看起来好像“哦，你们过去一年才建了这些”，但实际上你们是建在经过多年构建的基础设施之上的，对吧？是的，我确信。我觉得如果我们没有像 Slate 这样的系统，代理就很难自我验证。那样你就没法自动化这件事，正如你所说，这类东西真的很有帮助。
+<details><summary>Original English</summary>
+I just want to add like you know like one of the things that again you might not appreciate if you're not inside of Uber, but slate is so important because Uber literally it's still today still has thousands of microservices or maybe not not micro, but so to run a change on just one service when you want to do end to end, that's just difficult, right? Like this is why slate took years to build to start with. Yeah, and you also have to think about like the routing of the pinned accounts, right? Like and and when the pinned accounts like this this is the test account that I want you to route to my to my branch that is just deployed in a staging environment. That's not trivial at all. So like in fact how this works is one of the things that we in that we built like back in maybe 2017 18, like it was it's called Jaeger, which is a distributed tracing infrastructure. It's open source now. So and all of our services have Jaeger spans. Essentially, like whenever wherever the call originates, there's a parent span, and at every hop there's a child span, and there is a you can add any baggage on that trace, which can be propagated across the call stack. So when you pin from this late web, we are essentially adding saying that like for these are the services under test, and this is the account that I want to route. So as it is going through our service mesh, service mesh knows this baggage, and then it can say oh I want to route this request not to this environment, but to this late environment. So because we had tracing built out, and because it's like propagated across the stack, now you could actually test, and we can reliably route these kind of test requests to the right environments, so that it makes it really easy to test. This thing took like years to add all to make sure that all existing services were retrofitted with this, and all new services were built with this in mind. So like I'm I'm starting to sense a trend where like Uber built stuff over years pre AI, just infrastructure that is easy easy to test for like you know humans or or easy to automate, and now with AI, it seems like oh you just built this like the last like year, but actually you built on top of foundations that was built for years, right? Yeah, I'm sure. I think if we did not have like system like slate, it would have been really hard for agents to self-validate. Like then like you cannot automate this thing, and like as you said, like this kind of stuff really helps.
 </details>
 
-**Uber 工程师**：你知道的，在某种程度上，如果你身处由 Agent 驱动的 AI 新时代，你所做的就是不断地去寻找系统中的下一个瓶颈，并全力消除它；思考如何通过结合前沿 AI 技术与坚实的系统工程能力，来一步步打破这些瓶颈与限制。
+### 流量捕获回放（Capri）与 Match Guard
 
-归根结底，我们的终极目标是：最大限度地提升我们能够为旗下所有产品发布的优质功能数量。而要达成这一点，就必须对整个软件开发的完整生命周期进行深度剖析。我们必须重新思考：面对这个全新的 AI 世界，我们应该如何重新配置这一生命周期？我们究竟需要打造哪些配套工具？
-
-我认为这将是一段漫长而持续的探索旅程。现在业界有很多人都在讨论所谓“机会过剩”（Opportunity Surplus）的概念，即大家普遍感受到，即便在当下，最新前沿大模型已经展现出了极多的潜在应用场景与可能性，但我们现有的编排调度框架、工程工具链或执行运行环境，却远远不足以充分释放和利用好这些大模型的能力。
-
-我深切地感受到，我们在工程基建和工具化上突破得越多、投入得越深，我们就越能把这些大模型的潜力彻底挖掘出来。我们所能交付和发布的高价值功能也就越多，进而能够释放出更为巨大的生产力。我们目前正在努力对所有这些环节进行精准度量，不断深思熟虑：为了让工程师和各类 AI Agent 能够更加高效顺畅地协同工作，我们下一步还需要打下哪些最坚实的基础设施底座？
-
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Ya sabes, hasta cierto punto, si estás en el mundo agente IA, tú constantemente intentando encuentra el siguiente cuello de botella y eliminarlo, averiguar cómo reducirlo limitación, utilizando como IA, y sistémico ingeniería. Para, En definitiva, nuestro objetivo es... maximizar número de funciones, que podemos liberación para todos nuestros productos y esto nos requiere análisis de todo ciclo vital. Como necesitamos reconfigurar ¿Esto es para el nuevo mundo? Y ¿Qué herramientas necesitamos? ¿Necesitas crear? Y Creo que será Es un largo camino, ¿verdad? ¿Sí? Y mucho están hablando de el concepto de "excedente" oportunidades", donde se siente como incluso ahora hay tantas cosas para que podría ser usar los últimos modelos, pero no tenemos suficiente oportunidades para orquestaciones, herramientas o entornos para bien usa estos modelos. siento que cuanto más superamos esto cuanto más trabajamos, más podemos revelarlo. Cuantas más funciones tengamos podemos liberar, así que mayor productividad podemos revelar y estamos intentando medir todo esto, pensando constantemente en ¿Cuáles son los siguientes? Necesitamos lo básico acostarse de manera que hacer el trabajo más fácil ingenieros y agentes.
-
+我还要讲一件非常有意思的事情，它非常有 Uber 特色，而且非常非常棒。而且这很难做对，我们过去其实有过很多类似的版本，但我觉得这可能是我们最好的版本，而且我们可以真正把它推广到所有团队。本质上，这个想法就是上下文：即使只看我们的核心乘客端应用（rider app），对吧？我们有几百个界面。乘客端应用就是大多数人认为的 Uber 应用，对吧？对，正是 Uber 应用。我们有不同的业务、不同的产品线、不同的城市，还有一大堆不同的维度。如果我想测试任何新东西，我怎么知道这些维度的每一种组合都没有回归？如果你要针对这些维度创建所有排列组合，你得在整个技术栈里维护成千上万个测试，这本身就是一个非常难的问题。所以对于我们最复杂的一些平台，我们称之为流量捕获回放（capture replay）。本质上，你只需要一个中间件就能捕获真实的生产流量，因为现在我们在所有服务上都有标准化的语言框架，接入它非常容易。它不仅会捕获该服务层的入站和出站请求，还会捕获该服务调用的任何下游 API。那些请求和响应也会被捕获。从某种意义上说，你拥有了完整的请求响应，以及所有出站请求响应的捕获数据。
+<details><summary>Original English</summary>
+And I'll also like talk about like one more like pretty interesting thing, which is so Uber specific and it's very very happy. Yeah, and this is like very very hard to get right, and like we had like even many versions of build like this in the past, but I think this is probably our best version, and we can like really scale it to all the teams. But essentially, the idea is like context, like because we have even if you look at our core rider app, right? Like we have hundreds of screens. We have and the rider app is what most people think as Uber app, right? Yeah, Uber app exactly. Like yeah, like we have different business, different product lines, different cities, different like whole bunch of dimensions. Like if I want to test any new thing, how do I know every combination of these has no regression? And if you were to like create all permutations across this, you would have to maintain thousands and thousands of tests across the stack, and that alone is like again really hard problem in itself. So for some of our most complex platforms, like we we call it capture replay. Like essentially, you can capture real production traffic with just one middleware, because now we have standardized language frameworks across all the services, it's very easy to hook this into, and it will capture not just the inbound and outbound at that service layer, but also any of the downstream APIs that service calls. Those requests and those responses are also captured. So in some sense, you have like full request response, and all of your outbound request responses captured.
 </details>
-
-### 重新定义研发效能度量：从代码行数到端到端交付价值
-
-**访谈者**：你刚才提到了“生产力”（研发效能）。关于工程团队的生产力，你是怎么思考的？回想起我还在 Uber 的时候——那是 2020 年左右——我们做工程管理者的，通常会关注某些量化指标。虽然那些指标并不是最核心的，但我们确实会看一些数据，比如某个工程师提交的代码变更（Diffs）数量，以此排查是否有人连续两周没有任何代码贡献，那时候就会想：“嗯？这家伙最近在干什么？”或者如果有人完成了大量的代码审查（Code Review），这确实也是我们当时非常重视和鼓励的行为。
-
-但现在听起来，单纯看代码产出或代码工件本身的多少，其重要性似乎大不如前了。那么在你看来，当下的 Uber 或者在你的团队里，究竟怎样才算是一名高效、高产出的工程师？
 
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: Mencionaste sobre productividad. Qué vas a pensamiento en ingeniería ¿productividad? Atrás que cuando estaba en Uber, fue, de nuevo, a 2020, nosotros, los gerentes , miró ciertos indicadores. No lo fue. lo principal, pero nosotros miró esas cosas , a medida que aumenta el número de cambios ( diferencias) para un ingeniero, solo para ver, ¿Había alguien sin? contribución dentro de 2 semanas, y era como: " "Hmm, ¿qué haces aquí?" O si alguien lo hiciera muchos controles código, esto es realmente lo que lo que queríamos notar . Pero suena así, Me gusta mucho esto. Bueno, ya sabes, un día libre. código, artefactos de código— potencialmente menos importante. Sabes, quién es ingeniero productivo en tu opinión ahora en Uber o en tu ¿equipo?
-
+现在，所有这些捕获到的请求都会经过一个流水线，然后你可以构建简单的规则，说：“哦，如果你在请求中看到这种字段，这就是那个维度的值。”这样你就能捕获该平台团队关心的各种维度。一旦你有了所有请求和所有维度，从某种意义上说，你就可以生成该平台当前支持的全部线上维度和线上组合的集合，我们称之为 Match Guard。我可以在 CI/CD 的部署前阶段运行它，它会针对这次部署包含的所有 PR，用该平台支持的全部组合集合进行验证，并展示前后的差异。这样你就能获得非常高的信心，比如判断：我这个配置是不是把巴西的现金行程给弄坏了？这种事情让工程师手动测试或者让代理手动测试都是非常难的。所以第一步是捕获你想要捕获的东西，然后你有一个系统会重新运行它，检查有没有回归。是的。我现在进入了一个启用了此功能的领域，你可以看到它捕获的所有会话。我可以进入任何一个会话，看到所有的元数据和标签。本质上，它在说：“哦，这个请求被标记为市场类型 eats。它被标记为业务线 eats。它处于这种终止状态。”它知道捕获的所有请求。你还可以看到它使用的所有出站请求。如果我们点击它，它还会显示出站请求的请求和响应。如果你看顶部，有 Slate 工作流 UID 或搜索环境名称。所以假设有人——比如我正在修复一个出于某种原因只影响旧金山 Uber Eats 行程的 bug。对。我修复了这个 bug，然后我可以针对这个 bug 的代码改动创建一个 Slate 环境。我可以来到这里，然后说：“只在我的 Slate 环境上回放这一个请求，并在这里给我看差异。”给我看差异，而且你预期会有一个修复或某种变化？是的，我预期会有修复。因为我知道之前的请求、之后的请求，然后我可以针对特定维度来做，或者我也可以使用我们刚才提到的 Match Guard，它是该平台所有可能维度的完整集合。这样从某种意义上说，你就可以为那个团队创建一套自动化测试套件，同时也能更轻松地手动测试你当前关注的某一个特定组合。我在的时候，我们还没有这个，但我们有一个叫 Deputy 和 Cerberus 的东西，不过我猜那些是非常早期的版本。是的。事实上，Deputy 允许你把任何来自生产的请求路由到你的测试实例，Cerberus 允许你从本地测试实例路由回预发布服务器。但现在我们有了 Slate，我们不一定非要用 Deputy 和 Cerberus 了，因为你可以直接部署一个 Slate 环境，我们不需要用它们了。我想强调一下，因为从外部很难看出来，但要构建这个真的很难，因为你同样有数千个服务，它们全都得支持这些东西，比如从路由到捕获生产流量再到回放，对吧？我猜这工作量很大。是的。而且现在，就像我们把 Slate 暴露给代理一样，我们可以把所有 Capri 功能都暴露给代理，这样代理就可以检查：哦，我正试着修复这个。让我获取所有这种类型的会话，然后看看请求长什么样。我能不能在我的 Slate 实例上构造一个这种类型的请求，看看它修好了吗？哦，没修好吗？让我继续循环直到修好。对对，而且现在代理虽然看不到，但它能看到差异，它能分辨出比如没有任何变化。所以它能得到反馈闭环。完全正确，完全正确。我觉得这帮助很大。现在同样地，代理也可以在 Slate 上用任何这些功能做捕获回放。
+<details><summary>Original English</summary>
+Now, with all of these captured requests, they go through some pipeline, and then you can build simple rules that says, "Oh, if you see this kind of field in the request, this is the value for that dimension." So then you can capture all kinds of dimensions that that platform team cares about. And once you have all the requests and all the dimensions, you can, in some sense, generate the full set of live dimensions and live combinations that that platform is currently supporting, which we call it Match Guard. That I can run pre-deploy in our CI/CD that shows for all of the PRs that are going in this deploy, let me validate against the full combinatorial set of like combinations this platform supports and show the delta before and after. So then you get really high confidence if am I breaking maybe cash trips only in Brazil with this configuration, which would have been really hard for engineers to manually test or agents also to manually test. So the step one is you capture what you want to capture, and then you have the system that will rerun it, check that there's regressions. Yeah. So like then I'm I'm going to one of the domains that has this enabled, so you can see all the sessions that it captures. I can go to any of the sessions, then you can see all of the metadata and tags. So essentially, it's saying, "Oh, this request is tagged as marketplace type eats. It's tagged as line of business eats. It is in this kind of terminal state. It knows captured all the requests. You can also see all of the outbounds that it used. If we click on that, it will also show you the the request and response for the outbounds. And if you see at the top, there is slate workflow UID or search environment name. So then, let's say if someone, if I'm working on a bug that's only affecting for some reason San Francisco Uber eats trips. Yep. I I fix that bug, then I can create a slate environment for that bug for for my code changes. I can go here and then say replay just this request on my slate environment and show me the delta here. Show me the difference, and you're expecting a fix or some change? Yeah, I'm expecting the fix. So because I know the before request, after request, what what I'm and then I can do it for a specific dimension, or I can use it like then the and then we also generate what we mentioned like Match Guard, which is the full set of dimensions possible for that. So then you can create like a in some sense a testing automated testing suite for that team, and also like more easy way to manually test one specific combination that you're that you are focused on. When I was there, we didn't have this, but we had something called Deputy and Cerberus, but those were, I guess, very early versions. Yeah. So in fact, like what Deputy and Cerberus allowed was ability to route any what Deputy allowed was ability to route any request from production to your testing instance, and Cerberus allowed from your local testing instance back to the staging servers. But now that we have Slate, you don't we don't necessarily have to use Deputy and Cerberus because like it's already like you can deploy a slate environment, and we don't need to use any of them. I just want to stress because I think it's hard to see from the outside, but that's really hard to build this because every single again you have thousands of services, all of them have to support these things from routing, for example, to to capturing production to replaying, right? Like this was a lot of work, I assume. Yeah. And now I think same like similar to how we exposed like slate to agents, we can expose all of the Capri functionality to agents, so agents can check. Oh, I'm trying to fix this. Let me get all of the sessions of this type, and then see what request looks like. Can I compose a request of that type on my slate instance and see did it fix? Oh, did it not fix? Let me go in a loop until I fix this. Yeah, yeah, and and and and now the agent can, even though cannot see, but it can see the delta and it can tell that nothing has changed, for example. So it it can get feedback loops. Exactly. Exactly. I think that that that that helps a lot. Now, like the same, it can agent can also do capture replay on slate with any of these.
 </details>
-
-**Uber 工程师**：是的，我认为在 AI 时代到来之前，我们度量效能的方式，正如你所熟知的那样，主要依赖于一套非常标准化的指标，比如代码的吞吐量（Throughput）等等，这些都是较为初级和表层的指标。与此同时，我们每隔几个月还会面向内部开发者做一次深入的体验问卷调研，查看开发者净推荐值（NPS），跟踪各类主观与客观指标。此外，我们还会严密监控代码质量参数，比如每个开发者引入的生产事故数量、单元测试代码覆盖率等等，通过这一整套度量衡来评估。
-
-而到了当下，随着 AI 的深度介入与全面应用，我们拥有了一整套全新的可能性与工具集，使我们能够将关于研发效能的探讨推向更深层次。
-
-现在我们在公司内部讨论效能时，已经绝不仅仅停留在单纯的研发编码速度或者功能交付速度上了。例如，我们会重点探究：通过引入 AI 所带来的所有这些额外生产力提升，究竟有多少比例被真正转化为了解锁和交付全新的业务特性？我们又该如何革新自身的组织流程与协作架构，以切实缩短一个功能从立项到上线的平均周期时间（Cycle Time）？
-
-因为你完全可以在短时间内堆出 100 天的工作量，但如果这些工作并没有转化为真正可用的功能特性，那么它就未必能给最终用户带来实际的业务价值，对吧？
-
-举例来说，我们所做的一项关键实践，就是对我们所有的 PR 进行了全方位的细粒度标签化分类：不仅按实现难度与复杂度进行分级，还明确标注出该 PR 究竟是用于构建全新功能、修复线上 Bug、日常系统维护升级、编写测试用例，还是补充技术文档。令人欣慰的是，至少就目前的数据来看，我们用于交付新特性的 PR 占比正在显著上升，而单纯用于系统维护杂务的 PR 占比则在逐步下降。这无疑给了我们一个非常强烈的积极信号，表明我们的工程方向是完全正确的，并且我们也确实观察到整体交付的功能数量在稳步增长。
-
-此外，我们在产品需求文档（PRD）和工程技术方案设计文档（RFC / Design Doc）与具体任务工单的关联绑定上投入了大量精力。过去，要精确、可靠地度量所有功能特性端到端的全生命周期时间是相当困难的。而现在，我们利用 AI 来对这些文档与任务进行自动化聚类、关联对齐，并自动补全缺失的映射关系。借助于此，我们能够极其精准、可靠地测算出过去 2 到 3 年间，每个半年周期内针对不同复杂度功能特性的 P50 交付发布周期。
 
-在此基础上，我们便能展开极为深刻的归因分析：当前的交付瓶颈究竟是卡在 PRD 需求评审阶段、上线发布阶段，还是具体的技术实现阶段？在那一阶段究竟发生了什么阻碍？我们又需要在哪些核心环节进行工程投资与流程重构，以进一步提升我们在每个半年度能够成功交付的产品功能总量？
+### Edge Gateway、Shepherd 与 Fox
 
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Sí, creo que antes de la era Medimos la AI, bien ya sabes, los estándar cosas como un pase capacidad de código y demás otro. Y esto más simple indicadores. Y nosotros también cada pocos meses Estamos realizando una encuesta. en cuanto a la experiencia desarrolladores. Nosotros mirando el NPS, bueno ya sabes, con ganas de todo tipo indicadores. Nosotros miramos parámetros de calidad código: cantidad incidentes en desarrollador, cobertura código y todo esto métrica. Mmm, creo que sí. ¿Y ahora, cuándo? La IA ha aparecido, podemos usa uno nuevo un conjunto de posibilidades, para hacer esto debate más profundo. Para ahora estamos adentro No hablamos con empresas. definitivamente simple sobre la velocidad desarrollos y sobre velocidad implementación de funciones . Por ejemplo, cuál parte de todo esto adicional La productividad va para desbloquear nuevas características. ¿Y nosotros cómo estamos? podemos cambiar nuestra organizativo procesos para reducir tiempo medio Implementación de la función. Porque puedes crear 100 días, pero si no lo es días funcionales, entonces tal vez no lo sea necesariamente aumenta valor para usuarios, ¿verdad? Por ejemplo, uno de de las cosas que hicimos, —esto es etiquetar a todos nuestras PR para diferentes categorías: por nivel de dificultad, o Esta es una solicitud de extracción para una nueva función, corrección de errores, servicio, pruebas, documentación, y nosotros Afortunadamente, al menos ahora veo que nuestro Porcentaje de PR para nuevos las funciones aumentan y servicio- caídas. Entonces esto nos da una buena señal de que nosotros mudándose la dirección correcta . Bien, ya vemos que funciones también aumenta. Nosotros invertimos mucho porque documento de diseño producto y proyecto de ingeniería a un específico tarea. Por lo tanto se convierte en un poco más difícil medir de forma fiable tiempo de ciclo de extremo a extremo para todas las funciones. Entonces, ahora nosotros Utilizamos IA para automático agrupamiento de estos cosas y designaciones elementos faltantes, para que podamos confiar determinar velocidad Lanzamiento de características P50 para diferentes complejidad de las funciones por cada semestre en los últimos 2-3 años. Y luego nosotros podemos analizar: ¿hay? etapa de cuello de botella PRD, fase de lanzamiento o ¿Etapa de implementación? Qué Sucede allí y en ¿Qué necesitamos? invertir para acelerar el número funciones que nosotros podemos liberar para medio año.
-
+我们已经聊过 Edge Gateway 了。Edge Gateway 就是 Uber 的内部 API 吧？以前叫 RTA API，实时 API，但现在叫 Edge。如果我没记错的话，它是用 Go 重写的。是的，是用 Go 写的，而且现在支持一大堆端点类型。所以无论是 GRPC、webhook 还是 GraphQL，所有 API 都经过一个统一的入口点，我们可以在它周围构建一大堆工具，包括监控、告警，甚至包括所有的可靠性特性。Edge 也有自己类似于 Capri 的捕获回放功能，底层用的就是 Capri。如果你想查看任何东西的可靠性，我们可以查看该服务的整个服务图谱，告诉你哪个节点可能是需要关注的不健康节点。有了 Jaeger 追踪，我们确切地知道服务依赖关系。我们还自动标记了哪些是必需依赖，哪些是可选依赖。所以那些元数据也在那里。因此，即使我们在查看和诊断告警时，所有这些丰富的上下文都能真正帮助工程师更快地调试，也能帮助代理更快地调试。
+<details><summary>Original English</summary>
+We all we already talked about like the edge gateway. Edge gateway, that's just the kind of Uber's internal API, right? Like we just we it used to be RTA API, real time API, but now it's called Edge. It's a it's a go versus it was a rewrite and grow, if I remember right. Yeah, it's a didn't go, and now it supports whole bunch of endpoint types. So there's additional API, whether it's GRPC, webhooks, GraphQL. So like again, all APIs go through one single entry point where we can build whole bunch of tooling around that on monitoring, on alerting, and like even there is like a like whether it's all the reliability features, the edge also has its own capture replay similar to the Capri. It's using Capri behind the scenes, and like if you want to look at reliability of anything, it can like we look at the entire service graph for that service and tell you what is the potential unhealthy node that we need to look at. The with Jaeger tracing, we know exactly the service dependencies. We've also automatically tagged which is a required dependency, which is an optional dependency. So that metadata is also there. So as we are even when we are look looking at alerts and diagnosing alerts, all of this rich context really helps both engineers to debug faster and also agents to debug faster. Yeah.
 </details>
-
-### 工程师角色的心智模型转变与实践重塑
-
-**访谈者**：那么，与 AI 技术和这些现代化工具诞生之前相比，你个人对于“软件开发”这一行为的心智模型（Mental Model）发生了怎样的转变？这就是全部的变化吗？你的日常工作本质上依然如故，还是说一切都已经彻底改变了？
 
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: ¿Y cómo cambia el tuyo? modelo mental desarrollo de software software en comparación con el tiempo anterior el surgimiento de la IA y estos ¿herramientas? Eso es todo. ¿Sigues teniendo el mismo trabajo? O ¿Han cambiado las cosas?
-
+我们已经聊过实验系统了。最后我们要讲的可能是我们称之为 Shepherd 和 Fox 的东西。在我们迁移到 Monorepo 之后——我们迁到 Monorepo 是因为以前升级库非常难，对吧？在所有不同的代码库里，对。完全正确。然后迁到了 Monorepo，但现在需要有人去那个代码库的所有模块里升级这个库的用法。所以我们该怎么自动化呢？我们最初尝试使用 Open Rewrite 策略，说：“好，如果只是一个简单的签名改动，你可以写在 Open Rewrite 策略里，然后 Shepherd 知道不同团队拥有的各个独立模块，它会自动为每个模块创建 PR。”当 AI 出现后，我们就添加了一个基于 AI 的 Shepherd，比如：如果我想修复所有服务中的上下文传播问题，让追踪更好地工作，我可以创建一组提示词和技能，然后让代理在每个模块上运行，更快地修复每个服务中的所有问题。这就是我们做大规模改动的方式，无论是确定性的改动还是跨模块的代理式改动，这让我们多年来通过它完成了大量迁移，我们把每一次都叫做一个 campaign。如果你看 JUnit 4 到 JUnit 5，会有一个包含策略的 YAML 文件，你会看到为每个模块创建了一大堆 PR，campaign 负责人可以跟踪它的状态并推进下去，所以管理这些迁移变得非常容易。几个月前，我们在同一个平台上又加了一个功能。我们还想要一种简单的方法来持续改进代码库，而不只是一次性迁移。比如我想……就是代码维护。对，代码维护。所以我们把它叫做 Fox。本质上，我们想创建自我改进的代码库，因为我们已经有一大堆代理技能了。Uber 的任何服务都可以去这里，为他们的服务注册不同的技能。他们可以说：“我想要代码清理、死代码清理、性能分析或者 noisy logs 处理。”有一大堆这样的技能可以接入。哦，真聪明。Fox 的做法是每周一——其实就是每周日，我们 CI 负载没那么高的时候——它会使用死代码清理技能为这个服务生成一个新的 PR。就像在问：“哦，我能清理一些代码吗？我能提升这个的性能吗？我能修掉一些 noisy logs 吗？”所以这是一种自动化的代码库改进。我喜欢它，因为我听说有人会这样做：他们在 Cloud Code 或 Codex 里设置一个 AI 循环，说“寻找改进我代码库的方法”，然后每晚或每周执行一次。但听起来你们这个要优化得多。而且我喜欢你可以注册你的代码库，因为在 Uber，每个代码库都是由一名工程师或一个团队负责的，对吧？是的，完全正确。而且你可以看到，因为我们在快速扩展，目前还处于自愿加入（opt-in）阶段。等我们改进了一些技能之后，我们会把其中一些改成默认开启、可退出（opt-out）阶段。但只要你为某个服务接入了一个技能，从某种意义上说，每周都会自动创建一个 PR。它就像一个托管的代理循环。这样你就可以持续改进它。从某种意义上说，我们减少的繁琐工作（toil）越多，工程师就能把越多的时间花在真正的功能开发上。所以我们一直在思考：好，我怎么才能帮工程师消除更多繁琐工作，把这些事情都自动化？所以我们不断查看各种属于维护类别的 PR，思考我们需不需要创建一个新技能？需不需要改进那个技能，以便把那一类 PR 也接入到这个自动化的托管循环里？这很棒，我喜欢。
+<details><summary>Original English</summary>
+We already talked about experiments. The last thing maybe we'll cover is like what we call Shepherd and Fox. After we moved to Mono repo, like then we moved to Mono repo because upgrading libraries was very hard, right? Yeah. On on all the different repos, yeah. Exactly. Then you move to Mono repo, but then now you need to someone has to like go and upgrade this library usage across all of the modules in that repository. So how do we automate that? So we first took a stab at like using Open Rewrite policies, saying, "Okay, if it's a simple like you know just the signature change, you can either in Open Rewrite policy, and then Shepherd knows what are the unique modules owned by different teams, and then it automatically creates PR for each of those modules. When AI came into picture, then we could add like a AI based Shepherd where okay, if I want to do fix context propagation across all the services so that tracing works better, I can create set of prompts and skills that then agent can run across every module and fix all the issues in every service faster. So this is kind of our large scale changes, whether you want deterministic changes or whether you want like agentic changes across the modules that gave us like we were able to do a lot of migrations over the years through this, and we call each one as a campaign. And if you see J unit four to J unit five, there will be a YAML file with the policy, and you'll see whole bunch of PRs created for each module, and you can campaign owner can track it, the status of that, and and go through that, so it makes it really easy to manage these migrations. Few months ago, then we took the same platform and added like one more feature. We also want to make it easy way. We want to continuously improve the code base, not one time migrations. Let's say I want to so like code maintenance. Yeah, code maintenance. So we call it Fox. Essentially, we want to create self-improving code bases since we already have whole bunch of agent skills. Essentially, any service at Uber, they can go here, enroll their service into different skills. They can say, "I want code cleanup, I want dead code cleanup, or performance analysis, or noisy logs." There's like whole bunch of these skills that you can onboard to. Oh, smart. And what Fox does is every Monday or essentially every Sunday, it will create it will when we don't have that much CI load, it will generate a new PR for this service using dead code cleanup. Like says, "Oh, can I clean up any code? Can I improve the performance of this? Can I fix any noisy logs?" So it's kind of automated then code base improvement. Then in like yeah, this showing you how you can like I I like it because I heard people do this thing where they would like set a AI loop, let's say in Cloud Code or Codex, saying you know like look for ways to improve my code base, and they would execute it every every night or once a week. But sounds like this is just a lot more I don't know like optimized. And I I love that you can enroll your code base because everyone like a code base is owned by an engineer or team at Uber, right? Yeah. Exactly. And and like you can see, like I mean, because we are rapidly scaling, we have we have still in the opt in phase. Once we improve some of the skills, we'll move some of them to opt out phase. But when any time you obtain a scale for a service, then every week, in some sense, you are getting a PR created. It's like a managed agentic loop. So then you don't have to like you are continuously improving this. In some sense, the more toil we reduce, the more amount of time engineers can spend on the true feature work. So like constantly thinking of okay, how do how do I eliminate more toil from engineers and like and automate all of these things, and so we constantly look at all kinds of PRs with maintenance category PRs. Do we need to create a new scale? Do we need to improve that skill so that that class of PRs can be onboarded to this this automated managed loop? This is nice. I like it.
 </details>
-
-**Uber 工程师**：我想说的是，至少在我过往的全部工程师职业生涯中，我对日常工作的思考方式与实践范式，还从未经历过如此翻天覆地的剧烈变革。
-
-举个例子，在 Uber，我们一直强调这样一种工程师文化：Uber 的所有工程师都必须深入一线，投身于 Hands-on（亲力亲为的技术实操）工作。即便是在 Uber 级别最高、声望最显赫的顶尖杰出工程师（Distinguished Engineers），也必须保持 Hands-on，亲自编写代码并创建 PR（代码合并请求）。
 
-在过去，我一直自认为自己是一个极具实干精神的一线实操工程师。然而随着这几年的演进，我对“Hands-on（实操）”这一定义的理解，已经被彻底重塑了。甚至就我个人而言，我现在每年亲自创建并提交的 PR 数量，都比前几年要显著多得多。
+### Wisdom 与 Debug Assist
 
-<details>
-<summary>Original English</summary>
-
-**Uber Engineer**: Me refiero a eso al menos para todos los míos Experiencia laboral ingeniero, mi enfoque nunca trabajar experimentó tales cambios. Por ejemplo, decimos: que todos los ingenieros de Uber están involucrados en trabajo práctico. Incluso los más destacados ingenieros en Uber están involucrados en trabajo práctico. Crean relaciones públicas ( solicitudes de fusión de código ). Solía ​​ pensar que yo un ingeniero en ejercicio, pero mi definición trabajo práctico con durante años completamente cambió. Yo incluso Yo personalmente sí significativamente más PR que Lo hizo el año
-
+最后，我听说过 Wisdom。Wisdom 是什么？哦，对。因为我们所有员工都会试用自己的产品（dogfood），所以我们用 Wisdom。如果你在用我们的乘客端应用或司机端应用（earner app），看到了任何 bug，你就可以在应用内直接报告那个 bug。我们现在有各种 AI 功能，它会根据具体情况自动把 bug 路由给正确的团队。而且当你报告 bug 时，因为它是来自员工测试版应用，我们可以捕获周围的一大堆日志和遥测数据。这让负责该功能的团队非常容易修复它。比如在这个案例里，它是一个内部功能。本质上，如果你想测试不同国家的功能，你可以在设备上模拟位置。如果有人报告了这个问题，第一件事是：好，现在你怎么复现它？以前复现是个大问题。现在我们知道用户经过了哪些界面，因为日志里有记录，然后我们可以给工程师列出复现步骤、预期行为和实际观察到的行为，这样我们就能快速定位问题。而且我们从应用中收集的所有遥测数据、所有日志都可以在一个地方看到，无论是分析数据、网络请求还是各种特性开关（feature flag），这都提供了大量上下文。既然有了所有这些上下文，我们构建了一个叫 Debug Assist 的托管代理，它会查看所有这些数据，查看代码库，并尝试准确定位根本原因以及与之相关的影响证据时间线。一旦我觉得：好，这就是正确的根本原因。我就可以把它交给前面提到的 Minion：“嘿，这个根本原因看起来不错。不如你为这个创建一个 PR 吧？”Minion 就会拿走我们所有的上下文，创建一个 PR，并把那个 PR 关联到 Jira 任务上。Jira 任务上也有根本原因分析。所以任何参与的人都知道根本原因分析。如果有人在评论里更新了根本原因，或者创建了一个新的 PR，同样地，所有这些都是数据，我们可以用来搞清楚：好，我们该如何改进 Debug Assist？我们该如何改进 Minion？是我们没得到正确的 RCA，还是没能从 RCA 生成正确的 PR？两者都能持续改进。那我理解得对吗：你们捕获和复现 bug 变得容易多了，对吧？是的。而且我们还增加了一项能力：因为员工报告的 bug 我们有所有日志，我可以拿起我的测试设备，让它模拟那位员工经历过的情况。一旦我输入那个 bug UID，我们本质上就可以返回与当时提交者相同的网络响应，这样我在自己的测试设备上也能经历同样的问题。这样一来，我就知道了，修好之后我就能看到：哦，这确实修好了，复现起来非常容易。我喜欢这种录制功能，因为那太重要了，对吧？哪怕在网页端都很难做，你想弄一个网站的话还得自己造定制工具，但你们做到了，真棒。是的，我觉得这在可复现性和找到正确根本原因方面帮助很大。
+<details><summary>Original English</summary>
+And then finally, I I heard about wisdom. What is wisdom? Oh yeah. So the we use wisdom for because we we all of our employees dog food our products. So if you're using our rider app or earner app, and if you see any bug, then you can from the app report that bug. We now have all kinds of AI stuff where like it will automatically route it to the right team based on the stuff, and then when you report a bug because it's from the employee from the employee like beta apps, we can capture whole bunch of logs and telemetry around that. That makes it really easy for the team owning that feature to fix it. So like in this case, it's like an internal feature. It's essentially like if you want to test any feature in different country, you can mock the location on the device. So if someone reported that that that issue, the first thing is okay. Now, how do you reproduce that? Before it is it used to be a huge problem to reproduce. So now we know the the set of screens the user has gone through because we have that in the logs, and then we can give the engineers like this is the reproduction steps, and this is the expected behavior, and this is the observed behavior, and so that we can boil down to the issue quickly, and all of the telemetry that we collected from the app, you can see all the logs in one place. So like whether it's analytics, network requests, all kinds of feature flags, so that also gives a lot of context. And now now that we have all of this context, we built a managed agent called Debug Assist that looks all of this, looks at the code base, and it will try to pinpoint what is the root cause and like what is the impact evidence timeline around that. Now I once I think okay, this is the right right root cause. I can hand off this to Minion that we talked about. Yeah. Hey, like this root cause looks good. Like why don't you create a PR for this? Minion will take all of that context that we have. It creates a PR. It will attach that PR to the Jira task. The Jira task also has the root cause analysis. So anyone who's working, they know the root cause analysis. If someone updated the root cause on the comments or like create a new PR, again, all of that is data that we can then figure out. Okay, how do we improve the debug assist? How do we improve Minion? We didn't get the right RCA, or where didn't we get the right PR from the RCA? Like both will be able to continuously improve. And then so do I understand correctly that you can capture and reproduce bugs so much easier, right? Yeah. And we also added ability to because we for the employee reported bugs, we have all the logs. I can take take my test device and I ask I can ask it to simulate what that employee has experienced. So then once I give the bug UID, we can essentially serve the same network responses that we served to the person who filed, so that I can experience the same issue in my test device app too. So that way, I know. Okay. Then once you fix it, then I can see. Okay, this actually got fixed, and then it makes it really easy to reproduce. I I love the recording of of the thing because that's I mean so important, right? Like it's hard enough to do even on the web. You need to build like custom tools for yourself if you want to do a website, but that's awesome that you did it. Yeah. I think this helps a lot. Like then in repro in reproducibility and like getting to the right root cause.
 </details>
-
-<!-- chunk 12/12 -->
-
-### 上下文工程与多任务处理能力
 
-**Speaker A**: 在过去，把所有这些事情整合在一起做会容易得多，对吧？而且我能探索的想法数量也比过去多得多。但作为一名工程师的工作……从某种意义上说，这正是你如何为智能体（Agent）构建恰当上下文的方式，以便让它们能够稳定、可靠地输出结果。在某些方面，你需要真正成长为上下文工程（Contextual Engineering）领域的专家。我过去总是带着某种上下文去完成特定的任务，所以现在我常常在思考：“好吧，如果我想把这部分工作交由智能体来做，我该如何调整并提供正确的上下文，让它能够胜任这项工作？”因此，除了构建恰当的上下文之外，你还必须变得非常精通于如何为智能体提供精准的规范说明与约束条件。
+### 工程生产力与软件工程师角色的演变
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Es más fácil hacer todo esto todo junto, ¿verdad? Y puedo explorar un número mayor ideas que yo podría hacer en el pasado. Pero el trabajo de un ingeniero... Esto es, en cierto sentido, la forma en que creas contexto correcto para que los agentes emitió un confiable resultado. En algunos necesitas para convertirse verdaderamente experto en contextual ingeniería. Yo solía trabajó con cierta contexto para finalización de la tarea, Así que siempre pienso: "De acuerdo, si quiero traducir parte este trabajo para un agente ajustar correcto contexto para que sea podría hacer esto ¿trabajar? Entonces tú debería volverse muy experto en cómo proporcionar la correcta especificaciones y restricciones para agentes, excepto creación correcto contexto.
-
+你们构建了所有这些系统，尤其是去年，似乎有那么多全新的系统在维护代码质量，代理也在自我验证。你觉得 Uber 内部软件工程师的工作正在发生怎样的变化？你们从所有这些新工具中学到了什么？看起来你自己在学习。你知道，从某种意义上说，如果你身处代理式 AI 的世界，你就是在不断寻找下一个瓶颈，并试图消除它，思考如何同时利用 AI 和真正的系统工程来减少那个瓶颈，因为我们最终的目标是在所有产品中最大化能交付的功能数量，而这要求我们审视整个生命周期。我们如何为新世界重构它，以及我们需要构建什么样的工具？我觉得这将是一个持续的旅程，对吧？而且现在有很多关于“能力过剩”（capability overhang）这个概念的讨论——感觉甚至就在现在，有很多事情我们本可以利用最新的模型来做，但我们没有足够的编排能力，或者周围没有合适的框架（harnesses）或工具，来在正确的地方以正确的方式利用这些模型。感觉我们在这方面投入越多，就能解锁越多可交付的功能，解锁越多的生产力，我们正在尝试衡量一大堆东西，并且不断思考接下来需要构建哪一套基础建设，让工程师工作更轻松，也让代理工作更轻松。
+<details><summary>Original English</summary>
+So you you built all of these systems, and especially last year, it seems so many brand new systems that are just doing things like you know they're maintaining the the code quality. Agents are are validating themselves. How do you think the job of software engineers inside of Uber is changing, and what are you learning from all of these new tools? It seems like you're learning yourself. You know, like in some sense, like if you're in the agentic AI world, like you're constantly trying to find the next bottleneck and trying to like remove that and figuring out how can you can like both using AI and both using like both actual systems engineering like reduce that bottleneck because ultimately our goal is to maximize the number of features that we can ship across all of our products, and that will require us to look at the entire lifecycle. How do we rewire that for the new world, and what kind of tools that we need to build? And I think this is going to be like an ongoing journey, right? And there's a lot of discussion of you know this concept called capability overhang, where feel like even right now, like there's so many things that we could leverage the latest models for, but we don't have the sufficient orchestrating capabilities or like the harnesses or the tools around that to be to leverage those models in the right places in the right way. Feel like the more we work on this, the more we can unlock the more features we can ship, the more productivity that we can unlock, and like we are trying to measure whole bunch of this and like constantly think about like what is the next set of foundations that we need to build to make it easy for engineers to work and to make it easy for agents to work.
 </details>
-
-**Speaker A**: 此外，多任务并发处理能力变得至关重要。早些时候，一个人需要花费大量时间，至少要全力以赴地高度聚焦在单一一件事上。但现在，你处于不断在诸多事项之间切换的状态。因此，你必须学会在所有工作会话中统筹全局，弄清楚如何界定工作体量、跟踪任务执行性能，以及如何极速验证各项输出结果。因为如果你无法审查智能体产出的工作并敏锐察觉到其中的任何“代码坏味道（Code Smells）”，事情就会变得异常艰难；否则你最终就会把某种劣质产物推向生产环境并不得不返工，对吧？因此，上下文工程能力、多任务切换与并发处理能力，以及快速审视和验证结果的能力，在当下变得愈发举足轻重，因为你能够以远超以往的规模去高度并行化地开展工作。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: Además, multitarea se volvió realmente importante. Más temprano, tanto tiempo para al menos máximo centrado en esto. Pero ahora estás constantemente cambiar entre muchas cosas. Así como tú, tienes que aprender todas las sesiones, averiguar cómo determinar el volumen trabajo, como síguela rendimiento y cómo muy comprobar rápidamente resultados. Porque si no eres capaz revisar el trabajo y notar cualquier "olores de código" de agente, entonces es difícil; luego envías a algún tipo de producción Reciclaje, ¿verdad? Así que contextual ingeniería, capacidad a la multitarea, capacidad ver y verificar los resultados se convirtieron mucho más importante ahora, porque puedes paralelizar el trabajo mucho más que más temprano.
-
+你提到了生产力。你怎么看待工程生产力？因为我在 Uber 的时候——那还是 2020 年之前——我们经理确实会看一些东西，虽然不是主要的，但我们确实会看像每个工程师的 diff 数量这样的指标，只是为了看看如果有人两周没贡献，就会问“你在这里干嘛呢”，或者如果有人做了很多代码审查，那确实是我们想注意到的。但听起来很多那样的东西，就是代码产出、代码产物，可能没那么相关了。在你看来，现在在 Uber 内部或者在你团队内部，什么才算是一个高产的工程师？是的。我觉得在 AI 世界之前，我们衡量的是标准的东西，比如代码吞吐量之类的。那些很容易衡量，然后我们每隔几个月也会做一次开发者体验调查。我们看 NPS，看各种维度的情绪反馈。我们看代码质量维度，比如每名开发者的事故数、代码覆盖率，以及所有这些指标，对吧？我觉得现在进入 AI 时代后，我们可以利用这套新能力，让这个讨论变得更细腻，因为现在我们内部讨论的不再一定只是开发速度（dev velocity），而是功能速度（feature velocity），也就是这些额外的吞吐量中有多少真正用于解锁新功能，以及我们甚至可以如何改变我们的组织流程，来缩短 P50 功能交付时间。因为你可以创建 100 个开发，但如果他们不是都在做功能开发，那可能并不一定在增加我们能提供给用户的价值，对吧？举个例子，我们做的一件事是给所有的 PR 打上不同类别的标签，比如复杂度级别，以及它是功能 PR、bug 修复、维护、测试还是文档等不同类别，我们可以看到年复一年这个比例是如何变化的。幸运的是，至少目前我看到我们的功能 PR 占比在上升，维护 PR 占比在下降。这给了我们很好的指示：好，我们在往正确的方向走。好，我们看到代码量在上升，而且功能相关的 PR 占比也在上升。然后我们投入了很多精力，因为以前即使我们有 U plan 工具，有时也可能没有从这个产品设计文档到这个工程设计文档再到这个特定任务的正确追踪。所以在所有功能上可靠地衡量端到端周期时间变得有点难。现在我们正在用 AI 自动对这些东西进行聚类，并标记任何缺失的内容，这样我们就能可靠地得出过去两年、三年每个半年里，不同复杂度功能的 P50 功能速度。然后我们就可以深入查看：好，瓶颈是在 PRD 阶段？瓶颈是在上线阶段？瓶颈是在灰度发布（rollout）阶段？那里发生了什么？我们需要投入什么来加速我们每个半年能够交付的功能数量？
+<details><summary>Original English</summary>
+You mentioned productivity. How do you think about engineering productivity? Because when I was at Uber, this was again in like up to 2020. Us managers did look at things. It wasn't the main thing, but we did look at things like diffs per engineer just to show you know if someone didn't contribute for like two weeks, it was like what are you doing here, or if someone did a lot of code reviews, that's actually we wanted to notice. But it sounds like a lot of those things, the you know the code output, the code artifacts are less relevant potentially. You know what what is a productive engineer in your mind right now inside of Uber or inside of your team? Yeah. So I think like before the AI world, like we were measuring you know like the standard stuff like code throughput and stuff like that. Those are the easy ones, and then we would we also have like every few months we do the developer experience surveys. We look at NPS, you know, like sentiment across all kinds of dimensions. We look at our code quality dimensions, what's our incidents per dev, what's our code coverage, and all of these metrics, right? I think now once you got to like AI, I feel like we can leverage like the new set of capabilities to get more nuance into this discussion, like because because because now we are internally talking about not necessarily just dev velocity, but feature velocity, like how much of all of this additional throughput is going towards unlocking new new features, and how can we even change our organizational processes so that we can reduce the p50 feature time, because like you can create 100 devs, but if they are not all feature devs, then like maybe it's not necessarily increasing the value that we can provide to the users, right? So like one for for example, one of the things we did is tagging all of our PRs to different categories, like on complexity level, and is it a feature PR, bug fix, maintenance, testing, documentation on different categories, and we could see year over year how is that mix changing. Luckily, like at least like right now, I can see our feed our percentage of feature PRs is going up, our percentage of maintenance PRs is going down. So that gives us good indication that okay, we're in the right direction. Okay, we see the code volume go up, and the percentage of PRs that for features going up. Then we are investing a lot because before, even though we had the U plan tool, sometimes you might not have the right tracing from this product design dog to this engine design dog to this particular task. So it becomes a bit harder to measure what is the cycle time end to end reliably across all the features. So now we are using AI to like automatically cluster these things and like tag any missing things so that we can reliably get what is the p50 feature velocity for different complexity of features for every half over the last two years, three years, and then we can go into okay, is the bottleneck in the PRD phase? Is the bottleneck in the launch phase? Is the bottleneck in the rollout phase? What is going on there, and what kind of things we need to invest to accelerate the number of features that we can ship per half?
 </details>
-
-### 从编写代码到构建“元级别”验证系统
-
-**Speaker B**: 我注意到的一件事是，也许这是一种全新的视角：过去我们开发软件，思考的是“我该如何编写这段软件？我自己又该如何验证它？”而现在你所面对的核心问题，往往变成了：“我该如何配置智能体，让它既能自主创建软件，又能自主完成验证？”这几乎上升到了一个元级别（Meta-level）的维度。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: Una cosa que noto es, tal vez nuevo notamos: solíamos software desarrollado software, Pensando: ¿Qué hay de mí? crear software y cómo lo hago ¿Lo revisaste? En cambio ahora la pregunta que estás haciendo dicho, a menudo suena Sí: ¿y yo? configurar el agente, para que él pudiera hacerlo crear y ¿verificar? Así que esto es casi como un metanivel.
-
+和 AI 之前、这些工具出现之前相比，你对软件工程的心智模型发生了怎样的变化？它还是同一份工作吗？事情变了吗？至少在我整个工程职业生涯里，我的工作方式从来没有发生过这么大的变化。比如，我们说 Uber 所有的工程师都是动手的（hands on）。甚至 Uber 的杰出工程师（distinguished engineers）也是动手的，他们也创建 PR。我以前以为自己是个动手型工程师，但我对“动手”的定义年复一年地彻底改变了。甚至我个人，现在做的 PR 数量也比去年多得多。今天做所有这些事情都更容易了，对吧？而且我能够探索的想法数量比过去多得多。但工程的工作从某种意义上说，变成了你该如何为代理构建正确的上下文，好让它们产生可靠的输出？也就是说，你需要在“上下文工程”（context engineering）方面变得非常擅长。以前我是在某种上下文中完成任务，所以我总是在想：好，如果我想把这部分工作交给代理，它需要什么样的上下文？我该如何用正确的上下文来搭建环境，让它能产出这份工作？其次，除了构建正确的上下文之外，你还得非常擅长给代理提供正确的规格说明和约束条件。然后多任务处理（multitasking）真的变成了一项重要技能。以前创建一个 PR 要花很长时间，所以你至少能全神贯注地盯着那一件事，但现在你不断地在很多事情之间切换。所以你需要在所有会话之间非常擅长多任务处理，弄清楚怎么界定工作范围、怎么跟踪工作、怎么非常快速地验证工作。因为如果你不能验证工作，不能发现代理代码里的异味（code smells），那就麻烦了，你就会把一些回归问题发布到生产环境里，对吧？所以就是上下文工程、多任务处理能力，以及审查和验证输出的能力。
+<details><summary>Original English</summary>
+And how is your mental model changing of software engineering compared to pre AI and pre these tools? Is is it still the same job? Have things changed? I mean, at least in my total tenure as in engineering, there's never been this much change to how I work. Like for example, like you know we say like all the engineers at Uber are hands on. Like even even distinguished engineers at Uber, like are hands on. They like they create PRs, and I used to think I was hands on engineer, but my hands on definition year over year has completely changed. I'm like even personally, I'm doing like way more PRs than what I was doing last year. Like it's more easy to do all of these things, all of these things today, right? And I'm able to like explore more number of ideas than what I could possibly do in the past. But the job of the engineering is you know in some sense how do you build the right context for the agents to produce reliable output? Like in some sense, like you need to get really good at context engineering. Before I was operating with some context to do some task, so I'm always thinking about okay, if I want to offload some of this work to an agent, what kind of context it would need, and how do I set up the environment with that right context so that it can produce that work? Then you have to become really good at like you know how do you give the right specs, right constraints for the agents apart from building the right context. Then multitasking has become really like a thing. Before, if you're like it would take so much time to create a PR, so like at least laser focused on that, but now you're constantly switching between so many things. Like so you need to become really good at multitasking across all the sessions, figuring how do you scope the how do you scope the work, how do you track the work, how do you verify the work really quickly? Because if you're not able to verify the work and like pick any code smells from the agent, then then that's hard. Then you're shipping like some like some regressions into production, right? So like the context engineering, ability to multitask, ability to like review and like verify the outputs.
 </details>
-
-**Speaker A**: 确实如此，现在的焦点更多落在了这里，对吧？我可以分享一个非常有趣的实际例子。我曾与我们客户支持团队的一些工程师共事。我们正在推行让 AI 智能体来处理我们部分客户支持政策的工作。这个业务流程最初是由人类客服代表按照特定的简报指引一步步操作的。基于这份操作指南，工程师需要梳理一整套步骤逻辑，构建出可供 AI 智能体遵循的策略规则。这时你就必须去思考：好吧，这里存在哪些动态变化的要素？我需要调用哪些 API 接口？如何获取这些数据？我需要提取并使用哪些字段属性？接下来，我需要配置系统、调整一系列参数设置，在正式上线前先执行人工评估，上线后再持续跟进评估。而在过去这几个月里，我们成功将所有这些繁琐的中间步骤都精简掉了。
 
-<details>
-<summary>Original English</summary>
+<!-- chunk 3/3 -->
 
-**Speaker A**: Así es. Parece que es más sobre esto, ¿verdad? Sí, daré una interesante ejemplo. Yo trabajé con algunos ingenieros que trabajando en nuestro equipo de soporte clientes. Nosotros nos estamos dirigiendo hacia para que los agentes de IA procesamos algunos de nuestros políticas de apoyo clientes. Este proceso comenzó con el hecho de que en estás seguro sesión informativa, que seguidos por agentes humanos. Y sobre la base de esto informándote Revisar la pila pasos para crear una política que puede Sigue al agente de IA. Entonces debes pensar: Vale, aquí hay algunos elementos dinámicos. ¿Qué API necesito entonces? necesito llamar, ¿Cómo obtener estos datos? ¿Qué atributos tengo? es necesario usar ¿ Entonces necesito configurar el sistema, cambiar la pila configuraciones, entonces realizar estimaciones manuales antes del lanzamiento, un luego gastar evaluaciones continuas después del lanzamiento. Y y luego, por último unos meses, nosotros pudieron eliminar todo estos pasos.
-
+这些事情现在变得重要得多，因为你现在能比以前实现更大程度的并行化。我捕捉到的一个新基本概念可能是：我们过去构建软件时，会思考“我该如何构建这个软件，以及该如何验证它”；而现在，你提到的问题往往是“我该如何设置一个代理（agent），让它能够构建这个东西并能够验证它”。所以这有点像一个元（meta）层面的东西。确实如此。听起来这种事情现在更多了，对吧？
+<details><summary>Original English</summary>
+These things have become like much more important now because you can because you're able to parallelize a lot more than before. One thing I'm picking up is maybe a new primitive is is we used to like build software thinking how do I build the software and how do I verify it. Whereas now the question that you said is often how do I set up an agent to be able to build this and to be able to verify it. So it's kind of like almost a meta like. Exactly. It sounds like there's more of that, right?
 </details>
-
-**Speaker A**: 那么具体是怎么做到的呢？现在只需把所有上下文背景以及我希望采用的全部策略转换原则输入给系统，直接训练智能体去执行这一过程，就能生成高质量的 V0 版策略规则，这一切智能体都能自主搞定。如此一来，你就能将所有的系统配置、手动测试、寻找匹配的 API 与属性以便接入动态要素等一系列工作全自动化。以往这类工作往往需要耗费数周时间，而现在几天之内就能完成。因此，与其完全依赖手工评估，你不如思考如何利用以往积累的全部经验来构建合成评估（Synthetic Evals），从而极大地加速交付部署与敏捷验证的流程。实际上，这正是我们一直在探讨的核心所在，对吧？现在你不再仅仅是单纯地埋头完成某项具体工作，而是要思考如何构建出恰当的工具和机制，将整个工作流彻底自动化。当然，在各个验证阶段以及人工介入环节，我们依然需要设置严密的熔断与防护保障（Safeguards/Fusibles），但你的重心已经转变为设计一个自身具备这种闭环能力的系统，而不是在每一步都依赖大量的手工操作。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Vale, ¿cómo? ahora toma todo contexto y todo los principios que quiero para usar transformación política y enseñar agentes para hacer esto, para obtener calidad versión de la política V0, que puede crear agente. Entonces tú automatizar todo ajustes configuración, manual pruebas, búsqueda las API correctas y propiedades para que podamos podría conectarse a Esto es necesario elementos dinámicos. De nuevo, ¿qué? Solía tardar semanas, ahora para cualquier varios días. Entonces en lugar de manual evaluación, ¿cómo lo haces? puedes usar todos los anteriores experiencia para crear estimaciones sintéticas, acelerar proceso, despliegue ¿Y una comprobación rápida? En realidad, de eso se trata. Estamos hablando, ¿verdad? Así que ahora no lo eres solo haz esto funciona, pero ¿crees que cómo? crea los correctos herramientas y mecanismos para automatizar flujo de trabajo. Por supuesto, necesitamos fusibles adecuados etapas de verificación y persona, pero tú diseñar un sistema, ¿Quién es capaz de hacer esto? ella misma, en lugar de confiar en un montón de cosas hechas a mano en cada paso.
-
+是的，我举一个很有意思的例子。我一直在和负责客服团队的一些工程师一起合作。我们正在推进让 AI 代理来处理我们的一些客服策略。那个流程原本是这样：你有一份供人工客服遵循的运行手册（run book），然后基于那份运行手册，你要经过一大堆步骤来创建一份 AI 代理可以遵循的策略。接着你得思考：好，这里面有一些动态元素，那我需要调用哪些 API 来获取那些数据，需要使用哪些属性。然后我需要配置系统，改动一堆配置项。接着在上线前我需要做人工评估，上线后还要做持续评估。而在过去几个月里，我们能够把所有这些步骤都压缩下来：现在该如何把我用于策略转换的所有上下文和原则教给代理，让代理能够创建一个质量非常不错的 V0 策略？然后你把所有的配置搭建、人工测试、查找正确 API、查找正确属性以便接入正确的动态元素这些工作都自动化。同样地，这过去需要好几周，现在对于任何一条策略来说，大概只需要几天的时间。然后，不再做人工评估，而是思考如何利用所有过去的上下文在其上创建合成评估（synthetic evals），从而让你能够加速部署并快速验证。这本质上就是我们刚才讨论的，对吧？也就是说，现在你不是亲自去做那些工作，而是思考如何在这上面构建合适的工具和运行框架（harnesses），从而将工作流自动化。显然，你需要在中间设置合适的护栏（guardrails）和人工验证步骤，但你是在设计一个能够完成这些事情的系统，而不是在所有这些步骤中都依赖如此多的人工工作。
+<details><summary>Original English</summary>
+Yeah, I'll I'll give an interesting example. I was working on like the with the with some of the engineers that work on our customer support team. Um, like we are going through the journey of having AI agents handle some of our customer support policies. That process would go from oh, you have some run book that human agents would follow. Um, so then from that run book, you are going through a whole bunch of steps to create a policy that AI agent can follow. Then you have to think about okay, there is some dynamic elements here. Then which APIs I need to call call to get that data, which attributes I need to use. Then I need to configure my system, change bunch of configurations. Then I need to do manual evals before launching. Then I do do like continuous evals post launch. And then like in the last few months, we're able to like take down all of these steps. Okay, like how do I now take all of the context and all of the principles that I want to use for the policy conversion and teach agents to be able to do that so that I have a really good V zero policy that that an agent can create. Then you automate the all of the configuration setup, manual testing, finding the right APIs, finding the right properties so that we can hook the right dynamic elements into this. Again, like that used to take weeks, now it's like order of days for any policy. Then instead of doing like manual evals, then how can you like use all of the past context to create synthetic evals on top of that so that you can like you can accelerate, you can deploy this and then verify this quickly. Like essentially what we were discussing, right? Which is now you are not instead of doing that work. Okay, how how can you build the right tools and hardnesses on top of this so that you can automate the workflow? Obviously, you need the right guardrails and human verification steps in between, but you're designing a system that can do these things instead of like relying on so much manual work across all of these steps.
 </details>
-
-### 工具演进与个人 Agent 的应用
-
-**Speaker B**: 是的，而且看来这当中有许多需要学习的东西，因为这些都是全新涌现的概念，你正在实际使用并在整个组织落地推广的过程中边做边学。我完全理解你所说的“需要更多培训、更多 PR 审查交流”的含义了。最后我还想请问，你平时最喜欢使用哪款工具？无论是数字工具还是非数字工具都可以，只要是对你很有帮助的东西就行。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Sí, y parece que tú Se aprende mucho, porque estos son nuevos conceptos que usted actualmente usando y aprender en el proceso calarse organizaciones. I Entiendo lo que tienes. ¿A qué te refieres con "más"? entrenamiento, más relaciones públicas ". Y finalmente, ¿Qué herramienta necesitas? como usar ¿mayoría? Esto puede ser digital o no digital herramienta, algo que que te resulte útil.
-
+嗯，听起来你学到了很多东西，因为这些都是你现在正在使用的新概念。你在学习它们，也在做实现。是新的东西。我明白你说的“更多的学习，更多的 PR”是什么意思了。最后，有什么你非常喜欢用的工具吗？可以是数字工具，也可以是非数字工具，只要是你觉得有帮助的。
+<details><summary>Original English</summary>
+Yeah, it sounds like you're learning a lot by because these are all new concepts which you're now using. You're learning about it. You're doing implementations. New. I I see what you mean by you know like more learning, more PRs. And as closing, what is a tool that you really like using? This this can be a digital tool. This can be a non digital tool. Something you find helpful.
 </details>
-
-**Speaker A**: 在最近这些日子里，我彻底迷上了各种个人智能体助手（Personal Agents），比如 Instinct、Mewes、Grok 以及其他类似的 Bot。我正在尝试把它们全部体验一遍。它们在我的个人生活工作中帮我自动化掉了海量的日常重复性事务，在某种程度上，我只需要负责跟踪监督整个流程本身：为任务执行提供所需的一切完备上下文、获取输入数据，并在事后亲自检查和把关最终成果。这极大地帮助我将所有这些繁杂的个人手动工作实现了自动化。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, los últimos días en los que me enganché agentes personales, como Instinct, Mewes, Grok y otros bots similares. Estoy experimentando con todos. Ellos ayuda automatizar un montón trabajo rutinario en mi personal vida, y puedo, hasta cierto punto, simplemente para seguir eso el proceso en sí: para proporcionar todo contexto necesario para ejecución tarea, obtener datos de entrada y luego para comprobar personalmente y completo asunto. Esto es muy ayuda automatizar todo este manual personal trabajar.
-
+嗯，最近几天我一直沉迷于一些个人代理，比如 Insta Muse、Grokbot 这类工具。我把它们都玩了一遍。它们帮我自动化了个人生活中的一大堆手动工作。而且在某种意义上，我可以遵循完全相同的流程：把完成任务所需的所有上下文都给它，把所需的输入都给它，然后我可以加一个人在回路（human in the loop）的验证步骤来完成那个任务。不过它确实在自动化所有个人手动工作方面帮了大忙。
+<details><summary>Original English</summary>
+Yeah, you know the last few days I've been hooked to like some of the personal agents like Insta Muse, Grokbot of the world. I'm playing around with all of them. It's helping automate whole bunch of manual work that that I do in my personal life. And I can in some sense just follow the same process. Give it all of the context it needs to do that task for me. Give me all of the inputs I need. Then I can have human in the loop verification step and do that do that task. But it's helping a lot to do all of the manual to automate all of the manual personal work.
 </details>
-
-### 回顾 Uber 基础设施演进：从微服务洪流到回放系统 Capri
-
-**Speaker B**: 太棒了。非常感谢你向我们全面介绍了 Uber 内部所使用的各项工程工具。这真的极其精彩，尤其是因为我已经很久没有见过如此完整透彻的内部工具体系分享了。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Perfectamente. Finjo, mucho. Gracias por decírmelo. sobre todo lo interno herramientas que utilizado en Uber. Era extremadamente interesante, especialmente porque no lo hago no vio nada ya basta de esto largo.
-
+太棒了，Uday，非常感谢你带我们深入了解 Uber 内部正在使用的所有这些东西。我觉得超级有意思，尤其是我已经好长一段时间没看到这些了。是的，非常感谢你给我们这个机会。我觉得我们在这件事上还处于非常早期的阶段。还有很多工作要做，还有很多东西要构建，我们非常兴奋能踏上这段旅程，去构建正确的东西，看看软件工程会如何变化，以及归根结底如何通过做正确的事为公司、为我们的业务释放价值。
+<details><summary>Original English</summary>
+Awesome, Uday, thank you so much for walking through all of all of the internals that are being used at Uber. I I found it super interesting, especially I haven't seen this for quite a while. Yeah, you know, thank you so much for giving us the opportunity. You know, we are I feel like we're still pretty early in this. There's so much to work on. There's so much to so much to build, and then we're super excited like to be on this journey to to build the right stuff and to see how you know the software engineering changes and how at the end of the day unlock the value for the company, value for our business by working on the right set of things.
 </details>
-
-**Speaker A**: 是的，非常感谢能给我们提供这样一个交流的机会。你知道的，我感觉我们目前其实仍然处在非常早期的探索阶段。我们还有大量的事情要做，很多系统需要去构建。我们感到无比荣幸能走在这条道路上，去打造正确的产品机制，亲眼见证软件工程交付方式的演变，并最终看到它如何为整个公司和我们的各项业务持续创造价值，助力解决各项关键任务。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Sí, gracias por eso. nos dio tal posibilidad. Ya sabes, yo Siento que todavía estamos en la etapa inicial. Todavía tenemos mucho más por hacer. necesito hacerlo, mucho construir. Y nosotros extremadamente feliz estar en este camino, crea los correctos cosas y ver cómo software provisión y cómo, Finalmente, revela valor para empresa y nuestra negocios, trabajando en necesario tareas. Espero que
-
+### 结语与回顾
+希望你和我一样喜欢这次对 Uber 工具体系的探访。距离我离开 Uber 已经六年了，所以 Uday 向我展示的很多工具对我来说也是全新的。十年前，Uber 以拥有约 2,000 名工程师却运行着约 5,000 个服务而闻名。但自那以后，公司开始将服务整合成规模更合理的服务，如今它的微服务数量比十年前更少了。现在大概在 4,500 到 5,000 个左右，尽管这些服务不再那么“微”，而是规模更合理了。
+<details><summary>Original English</summary>
+I hope you enjoyed this look into Uber's tooling as much as I did. It's now been six years since I left Uber, so a lot of the tooling that Uday showed me was also new to me. Uber was known for having about 5, 000 services with about 2, 000 engineers ten years ago. But since then, the company started to consolidate services into well sized services, and today it has fewer microservices than they did a decade ago. Today, it's in the ballpark of 4, 500 to 5, 000, even though these services are not as micro and they're much more well sized instead.
 </details>
-
-**Speaker B**: 我也是同感。距离我离开 Uber 已经过去了整整 6 年，因此 Uday 向我展示的许多工具对我来说都是全新的。大约十年前，Uber 曾因为在只有 2000 名工程师的规模下就狂飙出大约 5000 个微服务而声名大噪。但自那时起，微服务开始逐步整合，如今微服务的数量已经比十年前有所精简，目前大约维持在 4500 到 5000 个之间，而且每个微服务的粒度和规模都合理得多了。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Igual que yo. Ya han pasado 6 años, desde que dejé Uber, tantos herramientas que Uday me lo mostró, eran nuevos en a mí. Diez años Por eso Uber se hizo famoso al tener alrededor de 5.000 servicios para 2000 ingenieros. Pero desde entonces consolidar servicios en más hoy Los microservicios se convirtieron en menos de diez hace años que. Hoy su número es aproximadamente de 4500 a 5000. Aunque estos tener mucho mejor tamaño.
-
+有一个我非常喜欢的软件是 Capri，也就是那个事件捕获和回放软件。回想我在 2016 年到 2020 年间在 Uber 的时候，我们有两个分别叫 Deputy 和 Cerberus 的工具，它们能做一定程度的生产数据回放，但用起来并不那么容易，而且一开始就很难捕获到真正的基础数据。而有了 Capri，捕获会话再回放它们变得简单得多，这在复现 bug 以及测试某个修复是否真正解决了特定 bug 方面效果非常好。在像 Uber 这样运行着接近 4,500 或 5,000 个服务的环境里，构建 Capri 这样的系统是极其复杂的。
+<details><summary>Original English</summary>
+One piece of software that I really liked is Capri, the event capture and replay software. Back in my time at Uber between 2016 and 2020, we had two tools called Deputy and Cerberus that could do some level of production data replay, but it wasn't all that easy to use and it was just really hard to capture really base to start with. With Capri, it's far more trivial to capture sessions than replay them, and this works really well to reproduce bugs and also to test that a fix worked for a certain bug fix. Building a system at Capri is especially complex when you have closer to 4, 500 or 5, 000 services running like Uber has.
 </details>
-
-**Speaker B**: 其中一个让我印象尤为深刻的系统是 Capri——这是一款用于流量与事件录制及回放（Capture and Replay）的软件平台。在 2016 年到 2020 年期间，Uber 内部曾有两款分别名为 Deputy 和 Cerebrus 的工具，它们虽然也能执行部分录制回放功能，但非常难用，想要初始化并跑通流量捕获与回放基准库极其繁琐困难。自从有了 Capri，会话记录与流量回放变得容易太多了，这真是项了不起的成就。它不仅在故障排查与 Bug 复现方面大放异彩，也非常适用于验证针对特定 Bug 的修复方案是否真正生效。在像 Uber 这样跑着四五千个庞大微服务集群的环境中，构建出像 Capri 这样的全链路回放系统，其技术挑战是极其艰巨的。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Uno programa que yo —Esto es Capri, software provisión para captura y repetición de los eventos. Por Uber, entre 2016 y 2020 años, tuvimos dos herramientas para llamados Deputy y Cerebrus, quién podría actuar algunos pero ellos eran No es tan fácil para usar, y fue muy difícil de empezar captura y reproducción de bases. Desde Capri registro y sesiones de repetición se volvió mucho Es más fácil y es genial. trabaja para reproducción de errores, y también para comprobar que la corrección algún error Funcionó. Crear tal sistemas como Capri son particularmente difícil, cuando lo tengas en marcha alrededor de 4500 o 5000 servicios como Uber.
-
+另一件有意思的事是，我们正在看到代码审查（code review）的发展方向。它在各处都在慢慢消亡，但看看 Uber 围绕代码审查和 code inbox 构建的工具：每个 PR 仍然是在人类工程师决定它已准备好之后才会被合并。但 Uber 正在构建大量自动化检查，其中很多都使用了 AI，以提供更多关于变更风险程度以及 AI 代理对其质量的评估信号。这样一来，工程师最终就能更容易地决定哪些 PR 应该花时间深入查看，而哪些可以放心地用一个简单的 LGTM 批准——也就是说，你可能会决定不去逐行阅读代码。
+<details><summary>Original English</summary>
+Another thing that was interesting is how we're seeing where code review is headed. It's it's slowly dying everywhere, but looking at the tooling Uber built around code review with code inbox, every PR still gets merged after a human engineer decides that it's ready to do so. But Uber is building a lot of automated checks. Many of them are with AI to give more signal about the riskiness of the change and the quality that AI agents make of it. And so in the end, it's a lot easier for engineers to decide which PRs they should spend time looking at it in depth versus ones that are safe to approve with a simple LGTM, aka you might decide you're not going to read the code.
 </details>
-
-**Speaker B**: 另一个十分有意思的观察是代码审查（Code Review）流程的演进走向。在许多地方，传统的纯人工代码评审正在逐步弱化。但纵观 Uber 通过 Code Inbox 等工具构建的代码审查工具链，每个 PR 的把控依然取决于工程师本人的专业判断，看其是否合格；与此同时，Uber 引入了大量的自动化审查，充分利用各类辅助信号与智能体能力。最终，关于是否还需要人类逐行细看代码的争论或许会继续，但整体上我得到的强烈感受是：Uber 在过去数年里对开发者生产力工程（Developer Productivity Engineering）的大量投入，如今在 AI 浪潮来临时终于迎来了丰厚的回报。例如早在 2017 年搭建的各项基础设施，如今几乎都能直接无缝复用到 Minions 等各类智能体平台上；同理，成熟完善的软件工具链和安全沙箱环境，也让智能体能够直接调用并安全通信。回首来看，这一切令人赞叹不已。想要深入了解 Uber 卓越工程文化与技术沉淀的观众，这期内容可以说是当下的绝佳范例。如果你喜欢本期视频，请务必分享给你的朋友们。非常感谢大家的收看，我们下期再见！
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Todavía Una cosa interesante es adónde va proceso de verificación código. Él gradualmente está muriendo en todas partes. Pero, mirando a conjunto de herramientas, que Uber fue creado para comprobaciones de código por usando Code Inbox, Cada PR es igual cómo el ingeniero La persona decide qué es. adecuado. Sin embargo, Uber automatizado inspecciones. Muchos de se utilizan señales sobre agentes. Eventualmente, necesidad code in general. Finalmente, Lo logré. la impresión de que productividad desarrolladores durante dar fruto AI. For example, back in 2017 reutilizar casi todos los míos infraestructura para Minions. Lo mismo software seguro los agentes pueden úsalos comunicación. Atrás uno tiene la impresión Uber. Necesariamente Encuentra más cultura de la ingeniería Uber. Uber is probably resaltado hoy. Si usted me gustó este Cuéntame sobre él. amigos. Gracias y nos vemos en
-
+最后，我有一种感觉，Uber 多年来在开发者生产力上的投入，正在通过他们的 AI 集成获得实实在在的回报。例如，他们早在 2017 年就构建了名为 DevPods 的云端开发环境。Uber 在构建名为 Minions 的云端代理时，几乎复用了全部的基础设施。对于用来验证软件并安全发布的现有系统也是如此，现在代理可以把这些系统作为工具或反馈循环来使用。所以感觉上，从 AI 中获益最多的公司，往往也是在 AI 时代之前就拥有开发者平台团队的公司——至少在 Uber 的案例中是这样。请务必查看节目说明（show notes），了解更多 The Pragmatic Engineer 关于 Uber 工程文化的深度文章。Uber 可能是我迄今为止报道得最详尽的公司之一。如果你喜欢这期播客，请给我们打个分，并推荐给你的同事和朋友。谢谢，我们下期见。
+<details><summary>Original English</summary>
+Finally, I had the sense that Uber investing tempest years in developer productivity is really really paying off with their AI integrations. For example, they built cloud development environments called DevPods back in 2017. Uber got to reuse almost all of its infra in building out their cloud agents called Minions. The same is true for existing systems to validate software to safely roll them out, and now agents can use these as tools or as feedback loops. So it feels like companies that are getting some of the most benefit from AI are the ones that have had developer platform teams pre AI as well, at least in the case of Uber. Do check out the show notes for more the pragmatic engineer deep dives on Uber's engineering culture. Uber is probably one of the companies I have covered in the most detail so far. If you've enjoyed this podcast, please do give it a rating and tell your colleagues and friends about it. Thanks, and I'll see you in the next one.
 </details>
