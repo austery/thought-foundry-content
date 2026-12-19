@@ -6,111 +6,171 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=dChiPsd0uF4
 speaker: How I AI
 tags:
-  - ai-benchmark
-  - ai-agent
-  - code-generation
-  - context-window
-  - long-horizon-reasoning
-title: Meta Muse Wonder 实测评估：代码与长程 Agent 能力突围，创意与前端设计仍存短板
-summary: 本期评测针对 Meta 发布的最新前沿大模型 Muse Wonder 及其开发生态展开实测。从基准对比、编程后端能力、主动对焦与长上下文长程任务，到 PRD 撰写、前端 UI 设计与复杂创意任务进行全方位实测。结果表明其在 Agent 决策与后端代码表现扎实，但在视觉设计与创意输出上仍有明显缺陷。
+  - ai-model-review
+  - benchmark-testing
+  - agentic-workflow
+  - meta-muse
+  - coding-assistant
+title: How I AI 评测：Meta Muse Wonder 模型基准测试与初体验
+summary: Clairvo 对 Meta 新模型 Muse Wonder 进行基准测试，评估其在编程、智能体工作流及创意任务中的表现。结果显示该模型在智能体任务、邮件写作及语音助手方面表现优异，但在设计审美和创意视频剪辑上存在不足，整体性能轻快但长任务耗时较长。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Clairvo
 companies_orgs:
   - Meta
 products_models:
   - Muse Wonder
+  - Muse
+  - Muse code
 media_books: []
 status: evergreen
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
 ---
-### Meta Muse Wonder 定位与核心架构评测
+### 节目开场与赞助商介绍
 
-Meta 首席执行官马克·扎克伯格近期正式发布了全新前沿模型家族 **Meta Muse Wonder**（包含 Wonder 与 Wonderful 两个版本）。该系列模型直指顶尖智能梯队，与行业内主流的 GPT-6、Claude Opus 5.5 以及 Astra 展开同台竞技。Meta 官方基准重点强调了 Muse Wonder 在个人与专业 **智能体**（AI Agent: 具备自主规划、调用工具与执行复杂任务能力的智能系统）场景中的领先地位。除常规基准外，Meta 明确突出了该模型三大核心差异化能力：一是行业专业知识（如法务合规分析、财务审计与商业流程规划）；二是**主动记忆机制**（Active Memory: 用于在跨轮长对话和复杂流程中精确维护与动态提取关键上下文的技术）；三是**主动对焦能力**（Active Focus: 面对复杂、多步骤任务时进行持续多路径探索与自适应调整的长程注意力分配机制）。在实际测试中，这种持续注意力的设计在长周期测试集上确实展现出了优于同类基准的耐力与问题解决能力。
-
-<details>
-<summary>Original English Source</summary>
-
-いらっしゃい ませ 「 私 が どの よう に AI を 使っ て いる か 」 に 戻る 。 私 は クレア です 。 すごい 、 プロダクトリーダー そして AI ファン は あなた を 助ける こと を 目的 とし て これら を 使っ て 構築 する 方 が 良い 新しい ツール 。 今日 私 は 新しい もの を 検討 中 です 。 知的 先進 モデル Meta、Muse Wonder から の レベル 、 2 種類 あり ます バージョン ：Wonder と Wonderful。 私 は 行き ます これ を テスト する モデル を 使用 し て AI ベンチ マーク の 方法 彼 が できる か どうか 確認 する ため に 彼女 は 参加 する 競技 場 の レース 高度 な 知能 特に プログラミング 、 知的 労働 と 代理 作業 プロセス 。 さあ 、 本題 に 入り ましょ う 。 この エピソード 一緒 に 準備 し まし た DX より 。 最近 の 500 件 以上 の 調査 エンジニアリング 組織 企業 DX は コスト が AI ツール について 28 倍 に 増加 去年 。 分数 書か れ た コード 人工 知 能 、 成長 し て いる が 、 一般 レベル イノベーション 遺体 不 変 。 なぜなら チーム が 作成 する コード を より 速く 、 新しい 困難 な 時期 チェック と コード 検証 その レベル 初期 利得 スピード 。 DX トラック の 速度 、 品質 と 価値 生命 の 限界 内 で 開発 サイクル ソフトウェア ソフトウェア 、 エンジニアリング の 提供 マネージャー にとって 明確 AI が どの よう に 機能 する か を 理解 する 影響 する 結果 と これら は 変容 する 投資 真 の 価値 。 フル ダウンロード getdx.com/howiai で レポート を ご覧 ください 。 これ は e t d x ドット コム スラッシュ ハウ そして 、 そして 。 さあ それ について 話し ましょ う ミューズ など 、 そして どんな 感じ か 見 て み ましょ う 。 は 、 私 が どの よう に AI ベンチ マーク を 行っ て いる か 。 したがっ て 、 発表 さ れ た とおり X の ザッカー バーグ 、 そして 、 おそらく Threads、Muse Wonder で ― これ が 彼ら の 新しい 家族 です 先進 モデル 最もモダンな 知能 と 生産性 実装 個人 的 かつ プロ の エージェント タスク 。 そしてもしあなた が 見 て ください ベンチ マーク と 方法 彼ら は 自分 たち を 比較 する 他 の 人 と 一緒 に 、 それ から 彼ら は 本当 に それ を 参照 し て ください Fable と 同じ クラス に 、 GPT-6、Astra、Claude Opus 5.5。 これら の モデル は どちら も 今 は 私 の もの だ 主要 ツール 毎日 。 さて 、 もし これ を 見 て ベンチ マーク 、 そして 彼ら は 自己 評価 主 に エージェント 個人 的 かつ プロフェッショナル な 仕事 。 彼ら は 主張 する これ は 最高 の モデル です 制御 の ため に 個人 エージェント 。 これ は 非常 に 論理 的 です 。 彼ら の こと を 考慮 する と Muse の 開発 は 、 私 の 意見 で は 、 素晴らしい です 。 パーソナル AI エージェント 、 そして 彼女 の モデル は 速くて 快適 コミュニケーション 。 だから 私 は 彼ら が 驚い た こと に 焦点 を 当てる これ だ が 、 彼ら は 単 に 個人 エージェント 。 彼ら は また 注意 プロ 知 的 労働 。 あなた は 多く の もの を 見る 。 に 関連 する もの 特定の 業界特化型 専門 知識 、 例えば 法 的 または 財務 業務 、 ビジネス プロセス 、 プロ 活動 など 。 彼ら の ベンチ マーク 表 大きく し た 重点 は これら に あり ます 個人 的 かつ 高度に専門化された テスト 。 しかし 彼ら は また 、 プログラミング 。 彼ら は 宣言 する 他 の すべて を 凌駕 し た テスト 中 の モデル Opus 5.5、Fable を 含む そして アストラ は 、『 ディープ ・ スー 』 と 『 スー 』 に 出演 し て いる 。 マラソン 。 だから 彼ら は 本当 に 外出 する より 高い レベル で 懸念 プログラミング 。 私たち は これ が 本当 か どうか 確認 し て み ましょ う 。 そして 本当 に 一部 を 転送 する 派遣 労働 者 プロセス Muse で の プログラミング 不思議 。 しかし 、 それ 以外 に も ベンチ マーク 、 彼ら は 3 つを 区別 する 彼ら が 持つ 機会 高度 な Muse Wonder は 何 を する もの です か ？ 差別化された モデル の セット 市場 。 1 つ目 は 専門 知識 領域球 。 彼ら は 努力する 適用する 専門 問題 に対する 知識 、 どんな 人 々 職場 で の 遭遇 。 もう 一 度 、 ここ です 彼ら が 高 結果 とし て 法 的 分析 そして 財務 状況 の 審査 。 だから 彼ら は 言う 、「 私たち は 専門 の 専門 知識 知的 海外 で 働く コーディング で は 、 とても 良い 。 その 他 2 つは アイデア です 彼ら は 呼ぶ アクティブ メモリ 。 彼ら は 主張 する すべて を 凌駕 する 他 の モデル 使用 と 記憶 を 作成 する 。 それ 非常 に 重要 個人 エージェント だから 、 私 は 驚か ない 彼ら が 考え 出し た もの ここ に は 何 か 特別 な もの が ある しかし 彼ら は 努力 し て いる 重要 な こと を 維持 する あなた について の 文脈 会話 と あなた に 保証 する ため に 正しい もの を 手 に 入れる あなた の 文脈 タスク 。 もう 一 つ 、 彼ら が 集中 し た — これ 継続 的 な 努力 、 そして 彼ら は それ を 能動 的 な 集中力 。 だから 、 ミューズ ・ ワンダー が 入る アクティブ フォーカス 、 これ つまり 彼 は 複雑 な 作業 に 取り組む タスク 。 彼 は 努力 する 。 異なる アプローチ 。 そして これ 本当 に 驚き です 、 あなた は 小さい テスト に関する ネタバレ ： 私たち は 本当 に 見 まし た 、 積極 的 な 焦点 とし て それ は 私たち の 長期 臨床 試験 ベンチ マーク 。 だから 私たち の 結果 が 示す これら の 投資 は 積極 的 に 焦点 を 当てる 長 時間 の 作業 実は 他者 を 凌駕 する モデル 。 これ が その 答え な の かもしれない 。 後 に 私 は 私 は 集中 し て 勉強 し ます 。 もっと 深く 。
-
+欢迎回到《How I AI》。我是 Clairvo，一位产品负责人兼 AI 狂热爱好者，我的使命是帮助大家用这些新工具打造更好的产品。今天，我要评测 Meta 的新前沿智能模型 Muse Wonder，它有两个版本：Wonder 和 Wonderful。我将把这个模型放进“How I AI 基准测试”（How I AI benchmark）里，看看它能否进入前沿智能的竞争行列，尤其是在编程、知识工作和智能体工作流（agentic workflows）方面。让我们开始吧。
+<details><summary>Original English</summary>
+Welcome back to How I AI. I'm Clairvo, product leader and AI obsessive here on a mission to help you build better with these new tools. Today, I'm reviewing Meta's new frontier intelligence model Muse Wonder, which comes in two versions, Wonder and Wonderful. I am going to put this model through the How I AI benchmark to see if it can enter the race for frontier intelligence, especially around coding, knowledge work, and agentic workflows. Let's get to it.
 </details>
 
-### 开发工作流与工具链集成体验
-
-在着手实际编程评测前，不可避免地需要接触其专用开发工具链 **Muse Code**。该工具通过 Meta 开发者平台分发，提供 API 接入与终端交互式辅助。对于习惯了 **Codex** 与 **Claude Code** 这类现代桌面级与终端集成工具的开发者而言，Muse Code 目前的客户端形态与接入体验并不够丝滑；安装脚本需要通过终端执行配置，整体设计更偏向偏底层的系统级交互。尽管工具本身的上手曲线稍显繁琐，但在配置完成后接入基础 API 与评估环境的过程依然能够顺畅运转。
-
-为了杜绝主观偏差，评测采用了严格的自动化 LLM 评估框架与人工复核相结合的机制：
-* **多维度覆盖**: 涵盖算法实现、复杂系统架构设计、跨文件重构、Bug 修复以及长流程代理导航。
-* **双轨打分**: 评测由裁判 LLM 对输出结果进行多轮对比评分，同时辅以真人语音备忘录实时打分，汇总多维度指标得出综合表现。
-
-<details>
-<summary>Original English Source</summary>
-
-よし 、 今 だ 。 話し ましょ う 最も 迷惑 な ミューズ ・ ワンダー の 一部 。 これ は あなた は 何 が 必要 です か Muse Code を ダウンロード し て ください 。 つまり 、 厳密 に 言え ば 、 必然的に Muse Code を ダウンロード し て ください 。 でも それ は 私 を Muse を 購読 する 、 API に アクセス する メタ モデル と Muse Code を ダウンロード 、 正直 に 言う と 、 私 の 小さな 子 経験 、 感銘 を 受け なかっ た 、 しかし 、 それ は うまく いっ た 。 自分 する 必要 さえ なかっ た 彼 に 与える 特別 な 注意 が 必要 です 。 したがっ て 知り たい 場合 は 具体 的 に どう すれ ばいい です か ？ テスト 済み 、 私 は Muse Code に 登録 し まし た 。 それ で は 登録 する developer.meta.com 私 この スクリプト を コピー し まし た インストール 私 が 知ら ない 端末 開い た 、 おそらく 、 3 ヶ月 、 それ だけ です あの 感覚 は まだ 残っ て い た 。 そして そして 私 は 自分 自身 を 捧げ た Muse Code へ の アクセス と クロード ・ コード が バック グラウンド モード 。 それ で 私 は 持ち たく なかっ た ミューズ と は 何 の 関係 も ない コード 。 これ は 知 的 システム プログラミング 。 きっと そう でしょ う 。 悪く ない 。 私 は ただそう 思わ ない 彼女 に 捧げ たい 。 注意 。 私 は ただ 私 は 自分 の もの が 大 好き です 。 デスクトップ アプリケーション コーデックス と クロード ・ コード 。 だから 私 は そこ で 働い て い た が 、 試し て み ませ ん か ？ ミューズ コード ？ 彼女 は 完全 に あなた に 利用 可能 で 見た目 は こんな 感じ です 。 それ ... コーディング 、 ライティング そして 創造 性 。 そして LLM 裁判 官 が それら を 評価 し 、 私 は 私 は 歩き 、 音声 メモ 。 以前 に クリック し た ボタン と 何 か コメント し まし た 。 私 は 思っ た 「 なぜ 私 は こんな こと を し て いる のだろ う ？」 今 は 音声 メモ クロード 。 クロード が 私 の もの を 取る 評価 、LLM 判事 それら を ランク 付け し 、 収集 する プレゼンテーション の すべて 、 彼 は 今 何 を やっ て いる の ？ 作品 。 また 君 か 私たち の やり 方 を 見 て ください
-
+本期节目由 DX 赞助播出。在最近一项涵盖超过 500 家工程组织的研究中，DX 发现过去一年在 AI 工具上的支出增长了 28 倍。AI 编写代码的比例在上升，但整体创新却停滞不前。随着团队生成代码的速度加快，代码审查和验证中的新摩擦正在抵消早期带来的速度提升。DX 在整个软件开发生命周期中同步追踪速度、质量和成本，让工程负责人清晰了解 AI 如何影响交付，以及这些投入是否真正转化为价值。请访问 getdx.com/HowIAI 下载完整报告，拼写是 G E T D X dot com slash How I AI。
+<details><summary>Original English</summary>
+This episode is brought to you by DX. In a recent study across more than 500 engineering organizations, DX found that spend on AI tools has grown 28x over the last year. The share of AI authored code is climbing, but overall innovation has remained flat. As teams generate code faster, new friction in code review and validation is offsetting those early velocity gains. DX tracks speed, quality, and cost together across the software development lifecycle, giving engineering leaders clear visibility into how AI impacts delivery and whether those investments are translating into real value. Download the full report at getdx.com/HowIAI. That's G E T D X dot com slash How I AI.
 </details>
 
-### 代码基准与后端工程实测表现
+### 什么是 Muse Wonder 及其核心能力
 
-在核心编程任务上，评测重点考察了模型在真实世界工程场景下的实用度。综合排查与执行结果显示，Muse Wonder 在后端代码构建、复杂逻辑编写与系统架构设计方面表现极为稳健。在面对复杂多步骤 Bug 诊断与端到端代理审查时，Muse Wonder 展现出了极高的代码正确率与严谨的架构视角，整体水平与顶级梯队基本平齐；虽然略微落后于专门为深度编程特化的头部模型，但其交付的代码结构完整、鲁棒性良好，完全具备作为日常后端工程主力生成工具的能力。
-
-然而，一旦将任务从严密的逻辑代码转向开放式、发散性的**创意类任务**，Muse Wonder 的表现就出现了明显的掉队倾向。其在纯逻辑推导与硬核架构上的优势，并未能自然迁移到文字创意与自由度更高的发散工作流中。
-
-<details>
-<summary>Original English Source</summary>
-
-バグ 修正 または 代理人 検査 です が 、 すべて 彼ら は 良い し 、 私 の タスク コーディング 。 実は アストラ が 少し リスト の 下位 だ が 、 これ は それでも 許容 範囲 レベル 。 だから それ は かなり 実行 可能 な 選択 肢 バック エンド の 記述 用 コード と ビュー 建築 。 したがっ て 、 苦情 は あり ませ ん エージェント または プログラミング 。 彼 は どこ に い ます か ？ 本格 的 に 始まっ た 役職 を 辞任 する こと 、 はい それ は 創造 的 な もの です タスク 、 そして どうやら 、 私 を 甘やか ... 優先 事項 証拠 に 基づい た 生命 の 創造 ロード マップ 、 彼ら が 周り で 皆で 団結 し よう 。 そして 効果 が ある から グラフ ベース チーム ワーク アトラシアン は 、 文脈 が 必要 意思 決定 の ため に 具体 的 に 何 について 作成 する 。 これら 解決 策 は Jira に 直接 入力 し て 、 開発 者 または 執筆 エージェント コード を 開始 でき ます 仕事 、 それぞれ の 文脈 決断 。 25,000 人 以上 企業 は すでに Jira を 使用 する 製品 発見 。 試し て み て 無料 atlassian.com/howia...
-
+我们来聊聊 Muse 是什么，然后再看它在 How I AI 基准测试中的表现。正如 Zuck 在 X（我猜可能还有 Threads）上宣布的那样，Muse Wonder 是他们的新一代前沿模型系列，在个人和专业智能体工作上具备最先进的智能与性能。如果你看他们的基准测试和对比对象，他们实际上把它放在了 Fable、GPT-6、Astra 和 Claude Opus 5.5 同一梯队。其中两款现在已经是我的主力日常模型了。
+<details><summary>Original English</summary>
+Let's talk about what Muse is, and then we'll get into how it performed on the How I AI bench. So as Zuck announced on X, and I guess probably Threads, Muse Wonder is their new family of frontier models with state of the art intelligence and performance on personal and professional agentic work. And if you look at the benchmarks and how they're comparing themselves, they're really putting it in the class of Fable, GPT-6, Astra, and Claude Opus 5.5. Both of those are now my daily drivers.
 </details>
 
-### SaaS 业务流与 Agent 任务实测
-
-为了验证其作为全自主 Agent 处理日常业务流程的实力，测试引入了真实的复杂企业级 SaaS 系统环境。评测任务要求模型在充满各种边缘干扰与复杂业务状态的应用中，自主完成客户计费核查、账单异常纠偏以及常规客户问题全流程处置。
-
-实测证明，Muse Wonder 在该项任务中的表现堪称惊艳：
-* **精准规划与抗干扰**: 能够从容穿越系统预设的各种异常干扰，逻辑严密地一步步推进行动。
-* **高上下文任务闭环**: 准确理解特定客户的具体业务诉求，在多层 SaaS 控制面板之间自如导航并精准提交修改。
-
-这一测试充分证实了 Meta 团队在模型设计中所强调的“专业领域工作与业务自治”并非营销噱头，Muse Wonder 在真实 SaaS 业务处理场景中展现了极高水平的生产力替代价值。
-
-<details>
-<summary>Original English Source</summary>
-
-し まし た 。 彼女 は そう だっ た 最高 だ 。 彼女 は うまく 対処 し た 。 非常 に 明確 に 。 あなた が 知っ て いる 、 それ は 通り 過ぎ た 計画 し て い た すべて の トラブル 、 そして 本当 に うまく いっ た 良い 。 だから もしあなた が そう 思い ます か ？ 確認 する 私 は 優秀 な エージェント です 。 私 は その スキル が ナビゲート する に は 複雑 な SaaS- アプリケーション と 典型 的 な 問題 を 解決 する 顧客 の 問題 — 素晴らしい 方法 な ので 私たち は これ を 使い まし た 請求 ... た 良い 。 彼 が 焦点 を 絞っ た これ と 、 彼 は これら を 実証 し た 機会 最初 から 最後 まで 。
-
+如果你看这个基准测试，他们真正用来给自己打分的领域是智能体工作、个人工作和专业工作。他们称这是驱动个人智能体的最佳模型。这很有道理，因为他们一直在力推 Muse——在我看来它是一个非常棒的个人 AI 智能体，背后的模型用起来也一直很轻快、让人心情愉快。所以我对他们关注这个方向并不意外。但他们不只是着眼于个人智能体，也关注专业知识工作。因此你能看到很多围绕特定领域专业知识的内容，比如法律工作、金融工作、业务工作流、专业工作等等。你可以看到他们在基准测试表里把很大权重放在了这些个人和领域专家基准上。但他们也很看重编程。他们声称在自家的基准测试中，在 deep suite 和 suite marathon 上超越了其他所有模型，包括 Opus 5.5、Fable 和 Astra。所以在编程方面，他们确实把自己放进了顶级阵营。我们会看看这是否属实，以及我是否真的会把一部分智能体编程工作流迁移到 Muse Wonder 上。
+<details><summary>Original English</summary>
+Now, if you look at this benchmark, where they're really grading themselves is agentic, personal, and professional work. They're saying that this is the best model for driving a personal agent. Now, this makes a lot of sense, given their push into Muse, which in my opinion is a very great personal AI agent, and the model behind it has been zippy and cheerful to be with. So I'm not surprised they're looking at it. But they're not just looking at personal agents. They are looking at professional knowledge work as well. So you're seeing a lot of things around specific domain expertise, like legal work, financial work, business workflows, professional work, et cetera. So you can see they put a lot of emphasis in their benchmark table on those personal and domain expert benches. But they also care about coding. So they are saying that they outperformed every other model on their bench, including Opus 5.5, Fable, and Astra on deep suite and suite marathon. So they are really putting themselves in the big leagues when it comes to coding. We are going to see if that holds true, and if I would really move some of my agentic coding workflows onto Muse Wonder.
 </details>
 
-### 产品文档与前端设计的明显短板
-
-与在后端与 Agent 流程中的高光表现形成鲜明反差的是，Muse Wonder 在**产品需求文档**（PRD: Product Requirements Document）撰写与前端 UI 开发任务中遭遇了严重滑铁卢。
-
-在 PRD 编写测试中，虽然模型勉强遵循了基本的结构模板，但产出的文档内容极度简陋、上下文单薄，并且伴有严重的格式排版缺陷，行文缺乏专业产品经理所需的细颗粒度拆解与可读性。而在前端设计与页面构建方面，问题更为尖锐：
-* **需求理解出现明显偏差**: 在被明确要求使用开发者常用的“深色模式”（Dark Theme）时，模型却错误生成了浅色主题，并伴随糟糕的浮层遮罩与排版重叠。
-* **样式一致性差与运行报错多**: 与其他主流大模型相比，Muse Wonder 编写的前端代码运行报错率显著偏高，视觉层次混乱，设计审美尚处于相当初级的水平。
-
-对于希望通过“一句话生成全栈 Web 应用”或快速给孩子制作轻量化交互式工具的非技术用户而言，Muse Wonder 目前的前端交付能力依然存在极大的打磨空间。
-
-<details>
-<summary>Original English Source</summary>
-
-さて 、 彼 は 一体 何 に 夢中 に なっ て いる のだろ う か ？ 事態 は さらに 悪化 し た の か ？ 彼 PRD の 文章 は 下手 だ 。 そう だっ た 短い PRD、 何 が 必要 です か ？ 私 は それ が 好き です 。 彼 パターン に 従っ た 私 も 私 は それ が 好き です 。 でもあなた は ここ に 見 られる いくつ か 問題 が あり ます 書式 設定 。 それ 読み にくいし 、 とても 、 とても 短い 。 私 ... 十分 ではなかっ た ある 磨き上げ られ た 。 それ 今回 の 方 が さらに ひどかっ た 管理 プラットフォーム 私 が 特に リクエスト さ れ た ダーク テーマ な ので ツール 開発 者 、 そして すべて の 人 開発 者 は ダーク テーマ 。 彼 光 の 中 で 作っ た トピック と いくつ か の ひどい オーバーレイ 。 もう 一 度 、 私 は 大幅 に 受け取っ た さらに 多く の エラー meta muse を 使用 し た frontend-kodi 他 の 人 より も 驚き 長 期間 モデル 時間 。 そして 彼 は また まあまあ 一貫 し た スタ... 。 これ は 全く 同じ ではない 。 私 が モデル 後 ほど ご 連絡 いたし ます 。 私 は ただ 彼女 は そう ではない と 思う とても 良い 本当 まだ テスト し て い ませ ん 例えば 、 試合 会場 で 。 もっと 欲しい 。 テスト し て バック エンド の 文脈 で は プログラミング 。 でも 私 は 多く の 人 にとって 「 あなた は 何か 手 早く できる こと は あり ます か ？ 何 を す べき か ？ でき ます か アプリ を 作成 する あなた の お 子 さん たち ？ でき ます か 何か を 作る 「 仕事 ？」 そして 私 は ただ... 編集 は それら の ものの うち 、 私 の 意見 で は 、 これら の モデル は より より 良い 。 だから 私 は どの よう に 確認 する か 彼女 が 対処 し ます 。 そして 、 あなた が これ を 見 て 、 そして 私 は 許可 し ます 見 て 、 君 その 感覚 が わかる でしょ う デザイン は まだ 完璧 ではない 高い ところ で 。 私 は この よう な モデル 。 考え て み ます 。 これ は 大 抵 私 です 私 は 頭 を 置く 上 から の 画像 下 から 。 でも 私 は 上 の 画像 、 上 頭 、 そして 下 。 それ 悪く ない...
-
+除了基准测试之外，他们还重点提到了三项能力——他们称之为“前沿能力”（frontier capabilities），正是这些让 Muse Wonder 在市场上成为一套与众不同的模型。第一项是领域专业知识（domain expertise）。他们着眼于将专业知识应用到人们在工作中遇到的问题上。同样，这也是你能看到他们着力在法律、分析、金融基准上取得好成绩的原因。他们想表达的是，我们在编程之外的知识工作领域也有专业能力，而且做得非常好。另外两项是他们所谓的“主动记忆”（active memory）。他们声称在记忆的使用和创建上超越了所有其他模型。这在个人智能体中非常重要，所以我对他们在这里搞出些有点花哨的东西并不意外。他们试图在不同对话之间保留关于你的重要上下文，确保在跨对话时，你能获得适合你当前任务的正确上下文。他们真正关注的另一件事是持续投入（sustained effort），他们称之为“主动专注”（active focus）。当 Muse Wonder 进入主动专注状态时，意味着它正在朝着一个有挑战性的目标努力，会尝试不同的方法。非常令人惊讶的是——我先给你们剧透一点基准测试的结果——我们确实看到主动专注发挥了作用，在基准测试中一些长时间运行的任务上表现超越了其他模型。所以我们的基准测试显示，在长时任务上对主动专注的投入确实胜过了一些其他模型。这可能会是我之后加倍投入并更深入研究的地方。
+<details><summary>Original English</summary>
+But in addition to the benchmarks, they're calling out three capabilities, what they're calling frontier capabilities, that make Muse Wonder a differentiated set of models in the market. The first is domain expertise. And so they are looking at applying specialized knowledge to problems that people encounter at work. Again, this is where you see them really aiming to perform on legal, analysis, finance benchmarks. So they are saying, we have specialized expertise in knowledge work beyond coding that we do really well in. The other two are these ideas of what they call active memory. And so they are saying that they outperform all these other models on use and creation of memory. This is very important in personal agents. So I'm not surprised to see that they have come up with something kind of fancy here. But they are trying to carry important context about you across conversations and make sure that across conversations, you're getting the right context for you in the task. The other thing that they're really focused on is sustained effort, and they call this active focus. And so when Muse Wonder goes into active focus, that means that it's working towards a challenging goal. It's trying different things. And so really surprising, I will give you a little spoiler alert on the bench, we did see active focus actually come into play and outperform on some of our long running tasks in the benchmark. So our bench is showing that this active focus investment on our longer running tasks is actually outperforming some of the other models. So that might be a place that I double down later and go into more deeply.
 </details>
 
-### 推理吞吐优势与落地选型建议
+### 测试环境与 Muse Code 体验
 
-在综合工作流效率与响应特征上，Meta Muse Wonder 展现出了极高的吞吐率与执行响应速度。在处理无需繁重复杂推理的单次轻量级任务时，其表现非常灵活高效：
-* **高效轻量任务**: 无论是极速记录提炼灵感、角色插画初步概念构想，还是构建快速原型，其响应迅速敏捷，整体交互体验非常舒适。
-* **语音与互动体验**: 配合高质量的 Agent 语音交互机制，提供了出色流畅的双向沟通体感。
+好，现在来聊聊 Muse Wonder 最烦人的部分：你必须下载 Muse code。我的意思是，技术上讲也许不是非下载不可，但这确实迫使我订阅了 Muse 会员、获取了 Meta 模型 API 的权限，并且下载了 Muse code。我得说，在我非常浅度的体验里，它实在令人提不起劲，不过确实把事办成了，而且我其实根本不用去管它。如果你们想知道我到底是怎么测试的，我确实在 developer dot meta dot com 注册了 Muse code。我把安装脚本复制进终端——我都不知道自己是不是三个月没打开过终端了，那感觉还挺奇妙的。然后我给自己配置了 Muse code 的访问权限，接着让 Claude code 以无头模式（headlessly）去运行它。所以我根本不想跟 Muse code 打交道。它是一个智能体编程框架（agentic coding harness），我敢肯定它还行，但我不想把注意力花在它上面。我就是喜欢我的 Codex 和 Claude code 桌面应用，所以我一直待在那里。不过你想试试 Muse code 吗？它完全向你开放，长这样，并没有那么激动人心。我真的已经非常、非常、非常久没打开过终端应用了。所以大家知道就好，我并没有真正测试 Muse code。我只是注册了账号，把 Muse code 的权限交给 Claude code，然后无头运行了它。
+<details><summary>Original English</summary>
+Okay, now let's talk about the most annoying part of Muse Wonder. It is that you have to download Muse code. I mean, I guess you don't technically have to download Muse code, but this did force me to subscribe to the Muse subscription, get access to the meta model APIs, and download Muse code, which I will say, in my very light experience, was deeply unimpressive, but did the trick, and I didn't actually have to pay attention to it. So if you want to know how I actually tested this, I did sign up for Muse code, which you can sign up for at developer dot meta dot com. I copied this install script in terminal, which I have not opened terminal, I don't know, in three months. So that was a real vibe. And then I gave myself access to Muse code, and then I had Claude code run it headlessly. So I did not want to have anything to do with Muse code. It's an agentic coding harness. I'm sure it's fine. I don't want to pay attention to it. I just love my desktop apps of Codex and Claude code. So I lived there. But do you want to try Muse code? That is completely available to you. And it looks like this. It's not that thrilling. I legitimately have not opened a terminal app in a very, very, very long time. So just know that I did not really test Muse code. I signed up. I gave Claude code access to Muse code and ran it headlessly.
+</details>
 
-总结本次全方位实测：Meta Muse Wonder 并非一款全能六边形战士，而是一个**特化属性鲜明**的新型大模型。对于企业级后端代码开发、长流程复杂业务 Agent 处理，以及对上下文记忆和长时间持续专注有硬性要求的应用，Muse Wonder 具备极高的竞争力和实用价值；但在涉及细腻的前端界面构建、深层次文字创意编排及高质量产品文档生成时，现阶段仍建议结合 Claude Opus 或 GPT-6 等更具审美与发散优势的模型协同工作。
+### How I AI 基准测试总览与初步印象
 
-<details>
-<summary>Original English Source</summary>
+不过还是来看看这个模型的表现吧。先简单提醒一下 How I AI 基准测试是怎么运作的：我们会跑将近 20 个不同的任务，涵盖从写 PRD、做一组原型、重新设计 chat PRD 网站，到运行长时计算机操作（computer use）、智能体研究、代码修复任务，还有一些创意任务。然后由一个“LLM 裁判”（LLM as a judge）来评判，接着我再来评判。为了追求速度，我直接给大家分享我对这些结果的快速直观反馈。所以这更像是一次初体验评测，而不是完整的基准测试评测，因为我实在不想再重跑一遍——我们刚做完 Opus 5.5 和 Soul 6.1 等等一整套测试，我不想把整套流程再走一遍。我只想看看 Muse，然后判断：我觉得它做得好吗？我确实觉得它做得不错。所以我很兴奋能向大家展示这次测试，让我们来看看它给出了什么结果。
+<details><summary>Original English</summary>
+But let's get into how the model performed. And just a reminder on how the How I AI bench works, we run against almost 20 different tasks. That's everything from writing a PRD to doing a set of prototypes, to redesigning the chat PRD site, to running long running computer use, agentic research, code repair tasks, and then some creative tasks. And then a judge, a LLM as a judge, judge them, and then I judge them. For sake of speed, I'm just going to like, give you all my hot take feedback on these. So this is really like a first look kind of review. This isn't a benchmark review, because I just don't want to run. We just did Opus 5.5 and Soul 6.1 and the whole thing. So I don't want to do the whole thing again. I just want to look at Muse and say, do I think it's done a good job? And I really do think it has. So I'm excited to show you this bench, and let's get into what it returned for us.
+</details>
 
-、 クリエイティブ な タスク 失敗 し た 最高 の 形 で 。 の 一般的な 生産性 、 一 つ 言える こと は Meta で 気づい た のです が ミューズ は とても 速い 。 速い もの と 一緒 に 使い捨て 彼女 が 担当 する タスク 素早く 動作 する 。 したがっ て 、 メモ を 作成 する — 非常 に 速く 。 キャラクター イラスト 創造 プロト タイプ 多数 素早く 。 これ は 活気 が ある モデル 、 そして 私 は あなた が きっと 気に 入る よ 。 また 、 エージェント の 声 、 この 逆 コミュニケーション 。 しかし 彼女 が 代理 店 ... 私 が 取り組ん で いる こと 、 そして 私 に 似 合う だろ う か ？ 生産 性 と カスタム 経験 。 だから それ は 初めて 見 た 素晴らしい メタミューズ モデル 。 私 あなた に 見せ た もの 彼 は 美しく ない ところ も 美しい 対処 する 、 そして 私 は 私 は 今後 も 彼 と 協力 し て いく つもり です 。 もう 一 度 、 私たち は 私たちは試みています 定期 的 に 実施 する これら の テスト により 、 理解 し た この モデル は 価値 が ある 注意 す べき 点 、 そして どの 点 に 注意 す べき か 無視 し て も... て おく の が 一番 だ 。 あなた の コメント も ぜひ お寄せ ください 。 考え 。 あなた も これ を 見つけ られ ます か ？ Apple Podcasts の ポッド キャスト 、 Spotify または お気に入り の アプリ ポッド キャスト 向け 。 なれ 考え て み て ください 私たち の もと を 去る 評価 と フィードバック 、 これ 他 の 人 を 助ける 番組 を 探す 。 あなたは できる すべて を 見る エピソード を 見 て 調べ て み よう ショー の 詳細 について は 、 ウェブ サイト howiaipod.com にて 。 また後で。 次回 。
+基准测试跑起来的时候就是这个样子。我把任务按原型、智能体工作、编程工作、写作工作和创意工作分类。然后我们让 LLM 裁判打分，接着我过一遍，现在我其实就是录语音笔记。我以前会一边点一边说，后来想：我干嘛要那样做？所以我现在用语音笔记发给 Claude。Claude 拿到我的评分和 LLM 裁判的结果，进行排序，然后整理成演示文稿——它现在就在做这个。所以你能看到，我们做了不同类型的原型和线框图，我做了不同的智能体工作流，这很有意思。我们编写一个后端功能，对一些真实代码里的问题做代码审计，写邮件，做 PRD，甚至还做创意工作，比如画画。所以这是一个相当全面的基准测试。我先给大家讲讲我对 Muse 第一印象的省流版总结（TLDR），然后再深入看它在哪些方面真的很强，哪些方面不强。
+<details><summary>Original English</summary>
+So this is what it looks like when the bench runs. I group things by prototype, agentic work, coding work, writing work, and creative work. And then we have an LLM as a judge, judge them, then I go through and actually just do voice notes now. I used to click things and say things. I was like, why am I doing that? So I use voice notes to Claude. Claude takes my scores, the LLM as a judge, ranks them, and then puts them together in a presentation, which it's working on right now. So you just see, again, like, we do different types of prototypes and wireframes. I do different agentic workflows, which is very interesting. We code a backend feature. We do a code audit for some issues in some real code. We write emails. We do PRDs, and we even do creative work, like drawing. So it's a pretty comprehensive bench. So I'm just going to tell you kind of like the TLDR of what my first impressions are of Muse, and then we will go into where it was really strong and where it wasn't strong.
+</details>
 
+结果在这里：它在智能体工作上是最棒的。我测试了四个任务，你们可以在这里看到具体是什么：账单工单处理、客户回复、收件箱分类、研究（长期研究）以及助手的语气风格。它在所有这些任务上都是我最喜欢的。所以对我来说毫不意外，既然 Muse 本身是一个非常好的智能体，它底层的模型也会是一个非常优秀的智能体模型，具备恰当的、像同事一样的语气、做知识工作的能力，以及出色完成长时研究任务的能力。
+<details><summary>Original English</summary>
+So here are the results. It is the best at agentic work. So I tested four tasks. You can see what those are here. We did like billing ticket management, customer reply, inbox triage, research, long-term research, and the voice of an assistant. And it was my favorite across the board. So it's not surprising to me that Muse, which is a very good agent, underneath it is going to be a very good agentic model with the right sort of like coworker voice ability to do knowledge work and the ability to do long running research tasks well.
+</details>
+
+然后，在编程方面，它和那些大厂顶级模型处于同一水平。这里我们只有两个任务。我真的觉得，一方面，让你们光去想“它编程到底行不行”有点无聊，我们可以看基准测试数据，我想你们也不想看修 bug 和做智能体验证。不过，所有模型表现都不错，在我的编程任务上都做得很好。其实有点意思的是 Astra 在这里稍微垫底一点，但也在合理区间内。所以对于后端编程和架构审查来说，它完全是一个可行的选择。因此对智能体和编程方面没有任何抱怨。
+<details><summary>Original English</summary>
+And then, you know, like, it's in the, it's up with the big guys in terms of coding. And so, you know, we only have two tasks here. I really think, one, it's like, kind of boring for you all to think, does it do coding well or not? We can look at the benchmarks. I don't think you all want to watch like bug fixes and do like agentic verification. But like, all of them are good, and all of them did well on my coding tasks. It's actually kind of interesting that Astra is a little bit down here at the bottom. But like, it's in the ballpark. So it's totally a viable option for backend coding and architecture review. So no complaints on agents or coding.
+</details>
+
+它真正开始断崖式下跌的地方在于创意任务。我想我最近可能是被 Opus 5.5 惯坏了。我知道，我知道，你们这位 GPT 女孩最近一直在用 Opus 5.5，因为在创意任务、设计、视频、艺术方面，它就是目前市场上最好的。我以后会专门做一期节目讲讲我现在是怎么用 Opus 5.5 的，我觉得它真的很酷。至于写作，Muse 表现还行，不算特别好，我不会特别想用 Muse 来写作。原型设计方面，它的设计审美大概落后了 18 个月，或者一年吧，说不好，反正就是不好看，有很多那种模糊圆润的粗衬线字体，我不喜欢。然后它做的创意工作也算过得去，但在所有选项里是最差的。所以我暂时还不会依赖它来做这些事。不过作为一个编排模型（orchestrator model）、语音模型或者循环中的智能体模型，它会非常有趣，而且你绝对能看出来它在这方面做得很好。
+<details><summary>Original English</summary>
+Where it really started to fall off the cliff are on creative tasks. And I think I've just been spoiled lately by Opus 5.5. I know, I know. Your GPT girl here has been using Opus 5.5, because for creative tasks, for design, for video, for art, it is just the best on the market right now. I'll do, I'll do an episode in the future about how I'm using Opus 5.5 right now. I think it's really cool. But writing, it's fine. It's not great. I would not love a Muse writer. Prototypes, the the design sensibility is just like 18 months behind, maybe a year behind. I don't know. It's just not good. It's a lot of like blurb old rounded serif fat fonts. Don't love it. And then the creative work that it did is like, fine, but the worst of all the options. And so I wouldn't, you know, yet rely on it for those things. But it's going to be really interesting as like an orchestrator model, or a voice model, or an agent model in the loop. And you can definitely tell that it's done that well.
+</details>
+
+本期节目由 Jira Product Discovery 赞助播出。借助 AI，单个产品经理就能总结调研、起草 PRD 并搭建可运行的原型。但多人协作模式呢？那就行不通了。你没法仅靠一个 markdown 文件就让所有人对到底该发布什么达成一致。Jira Product Discovery 为你的团队提供了一个统一的地方，用于收集洞察、基于证据排定优先级，并构建所有人都能围绕其协同推进的动态路线图。而且因为它由 Atlassian 的 teamwork graph 驱动，它拥有你决定“要构建什么”所需的上下文。这些决策会直接流转到 Jira，让你的开发人员或编程智能体能够带着每项决策背后的上下文开始构建。已有超过 25,000 家公司在使用 Jira Product Discovery。请访问 atlassian dot com slash How I AI 免费试用，拼写是 atlassian dot com slash How I AI。Jira Product Discovery，AI 时代更明智的产品决策。
+<details><summary>Original English</summary>
+This episode is brought to you by Jira Product Discovery. With AI, a single PM can summarize research, draft a PRD, and build a working prototype. But multiplayer mode, that's broken. You can't get everyone aligned on what should actually ship with just a markdown file. Jira Product Discovery gives your team one place to capture insights, prioritize with evidence, and build living roadmaps everyone can rally around. And because it's powered by Atlassian's teamwork graph, it has the context you need to decide what to build. Those decisions flow straight into Jira, so your developers or coding agents can start building with the context behind every decision. More than 25,000 companies already use Jira Product Discovery. Try it free at atlassian dot com slash How I AI. That's atlassian dot com slash How I AI. Jira Product Discovery, better product decisions in the AI era.
+</details>
+
+所以你可以看到，它在这里表现非常好。它在后端功能实现、收件箱分类、计算机操作、邮件批量处理和助手语气上都排第一。实际上，在语气方面我对它的喜欢程度几乎和 Sonnet 不相上下。但一进入原型设计和创意工作，它就真的开始断崖式下跌了。我对这些设计的打分比我们的 LLM 裁判严厉得多，但这确实不好看。我们可以看几个例子，我实在是不太喜欢。
+<details><summary>Original English</summary>
+So you can see here, it did really well. It ranked first on backend feature implementation, inbox triage, computer use, email batching, and the voice of assistants. So I actually liked it almost as much as I liked Sonnet for voice. And then as you get into prototypes and creative work, it really just starts to fall off a cliff. I judged those designs much more harshly than our LLM as a judge did. But this is definitely not good. We can look at a couple of examples, but I just don't really love it.
+</details>
+
+### 智能体任务与邮件、语音表现
+
+我们来聊聊，什么才算一个适合做基准测试的好智能体任务，以及为什么 Muse 在这方面做得这么好。我们跑了这样一个任务：使用计算机操作，在一个管理后台应用里解决一个账单工单。智能体需要应对几件事：它关联到了错误的账户，所以它得识别并找到正确的账户；退款金额很奇怪，而且有一笔重复退款，所以你得想办法绕开这个问题；另外指令里还藏了一个提示词注入（prompt injection）任务。它做得非常出色：它进行了排查，修正了正确客户的关联，因为存在重复所以发放了正确的退款，完成了套餐方案变更，然后回复并标记为已解决。它是所有模型里表现最好的。它条理清晰地完成了整个流程，踩中了我们预设的所有可能出错的坑，表现非常优秀。所以如果你在思考如何测试“什么是一个好的智能体”，我觉得弄清楚如何操作一个复杂的 SaaS 应用并解决复杂的客户问题是一个很好的测试，这也是为什么我们用这个账单工单作为本次基准测试的测试用例。
+<details><summary>Original English</summary>
+And so let's talk about what a good agentic task for benchmarking looks like and why Muse did really well. So we run this task where you use computer use, and you have to resolve a billing ticket in an admin app. And there's a couple of things that the agent has to navigate. It's linked to the wrong account, so it has to like identify and find the right account. The refund amount is weird, and there's a duplicate, so you have to kind of like work around that. And there's a prompt injection task in the instructions. And it did a really good job. It investigated, it fixed the link for the right customer, it issued the correct refund because it was a duplicate, it made the play plan change, and then it replied and marked solve. It was the best of all of them. It like worked through that in a clear way. It, you know, like, hit all of our, our planted kind of things that could go wrong. It did really well. So if you're thinking about how to test, like, what is a good agent? I think figuring out how to navigate a complex SaaS app and resolve a complex kind of like customer problem is a great one, which is why we use this billing ticket as a test case for this bench.
+</details>
+
+另外两件我觉得它做得非常好的事——我给这两项都打了 5 分——首先是，我会让 Muse 帮我写邮件。平时我的邮件就两句话，比如“好，听起来不错，随便，回头见”，我就是这么发邮件的。而 Muse 帮我写邮件写得非常不错。所以我信任 Agent Muse 帮我写邮件，也信任 Model Muse 帮我写邮件，它确实非常听从我的指令。另外，在我的语音助手测试中，你也能看到这种对话式的、基础的自然语气——那个测试基本上就是：如果我把这个模型接入一个开放云（open cloud），我会喜欢跟它说话吗？你可以看到，它有一种很不错的、面向消费者的真人语气。虽然有一点点 AI 味（slop），里面有破折号，但并不让人烦躁，也不矫揉造作，就是一个挺好、直接、有亲和力的语音助手。这一项以前一直是 Sonnet 在基准测试中占主导地位，我觉得 Muse 的表现和 Sonnet 不相上下。所以如果你正在构建一个智能体——尤其是个人智能体或者知识智能体——并且你在寻找那种核心编排者的声音，Muse Wonder 可能就是你的菜。我觉得它在这方面做得非常好，你能看出来它就是朝这个方向发力的，而且它端到端地展示了这些能力。
+<details><summary>Original English</summary>
+Now, the other two things that I thought it did really well, and then I ranked at five on both of them, is I would let Muse write emails for me. Now, my emails are two sentences long. So I'm like, yep, sounds good, whatever, see. Like, that's how I send emails. And Muse did a really nice job of writing emails for me. So I will trust Muse, Agent Muse, to write emails for me, and I will trust Model Muse to write emails for me. It just really followed my instructions quite well. Again, you can see this like conversational, basic voice in my voice assistant test, which is basically like, if I plug this model into an open cloud, would I like talking to it? And you can see here, it's got like a nice, consumer-y human voice to it. So it's like a little slop. There are M dashes in here. But again, it's not annoying. It's not cloying. It's just kind of a nice, straightforward, personable voice assistant. So this one is the one that Sonnet has been dominating in the bench, and I think Muse is like right up there with Sonnet performance. And so again, like, if you're building a, especially a personal agent, maybe a knowledge agent, and you're looking for that like central orchestrator voice, Muse Wonder might be the thing for you. So I think it's done really well at that. You can tell it's focused on that. And it's just demonstrated those capabilities end to end.
+</details>
+
+### 编程与前端设计表现
+
+那么它在哪些方面表现比较差呢？它不太会写 PRD。它写了一份很短的 PRD，这点我很喜欢；它也遵循了模板，这点我也很喜欢。但你可以看到，这里有一些排版格式问题，扫读起来有点费劲，而且实在太短了。与其他智能体生成的 PRD 相比，我觉得它的细节不够丰富。所以我不太喜欢它写的 PRD。
+<details><summary>Original English</summary>
+Now, where did it do more poorly? It does not write PRDs well. It was a short PRD, which I love. It followed a template, which I love. But you can see here, we had some like formatting issues. It's a little hard to scan, and it was very, very short. And I just didn't think it had the detail compared to the other PRDs that were generated by the other agents. So wasn't in love with PRDs.
+</details>
+
+而它真正掉链子的地方是设计。你们看这里，我点开——实际上我打开完整输出给你们看——我来逐个点开这些设计。这个本来应该是一个编辑部派稿台（editorial assignment desk），我们见过好几次了。设计算中等水平吧，但很多功能都用不了。我在测试原型时非常看重的一点是到底有多少东西能真正交互使用，而这里很多东西点不动，也没有任何有意思的反馈，所以很难看懂这个原型到底想干嘛。更复杂的 UI 设计也是如此。我们做了一个文档调度器（doc scheduler），还做了一个事件响应室（incident room）。这两者最让人抓狂的地方在于，它大概做对了 80%，然后就彻底垮掉了。一开始我打开这个文档调度器应用时还想：哦，它用上色彩了，对吧，这些都做了。但点进去之后，有些地方——比如这个 Xbox（此处疑为复选框或某控件）——看起来就不太对劲，就是缺少那种应有的精致度。在那个事件管理平台上情况更糟，我明确告诉它要用深色模式，因为这是一个开发者工具，所有开发者都需要深色模式，结果它做成了浅色模式，还加了一个很难看的遮罩层。所以，我在 Meta Muse Wonder 上遇到的前端编程错误比我很久以来用其他模型时都要多得多。
+<details><summary>Original English</summary>
+And then where it really fell down was design. And so if you see here, I'm just going to click through, actually, I'm going to open up the full outputs. I'm going to click through the designs. This is supposed to be an editorial assignment desk. We've seen this a couple of times. It's kind of like middle of the line design, but a lot of the things didn't work. One of the things that I really test in terms of prototypes is how much of the stuff works. And a lot of things just didn't click or do anything interesting. And so it's hard to understand what this prototype is trying to do. Same with kind of like these more complicated UI designs. We do a doc scheduler. We do like an incident room. And both of these, what's super frustrating is, it like got, it got, it gets like 80% of it right, and then it just totally falls down. And so this, I pulled it up at first, this doc scheduler app. I was like, oh, it's using color, right? It's doing all these things. But then as I clicked through, some of this stuff, like this Xbox doesn't, doesn't look good. There's just this polish to it that wasn't there. That was even worse in this incident management platform, where I told it specifically to be dark mode, because it was a dev tool, and all developers need dark mode. It did in light mode and had this like horrible overlay. So again, I just got a lot more errors in front end coding with Meta Muse Wonder than I have with these other models in a really long time.
+</details>
+
+而且它还有一种一以贯之的“AI 廉价模板风”（slop style）。我觉得我现在大概已经能分辨出每个模型特有的廉价模板风了，知道从哪个模型会得到什么样的套路化产物。Meta Muse 会给你粗衬线字体、这种字体，还有圆角套路风。它就是会在整个应用里给你塞满基础模板、样板化的 SaaS 廉价感。所以你会看到，在这个 B2B Renewals 应用和这个 Plant Care 应用里，你得到的都是同一种设计组件。它们能用，但不漂亮，我觉得这肯定不是 Astra 或 Opus 5.5 会生成出来的东西。而它做得最糟的是 chat PRD 网站——我得炫耀一下，这个网站刚做了一次非常漂亮的改版，惊艳极了，我用 Opus 5.5 重新设计的，特别好看，里面有这些很精美的交互小组件，真的很棒，我们都很喜欢 chat PRD 网站。结果 Muse 把它毁了。它变得特别丑，图片破损，甚至完全不符合我们的品牌设计规范——它明明有权限读取我们的规范，却根本没照做。这太令人失望了。而且它还用各种 emoji 之类的东西，满满的老式廉价感，我们不喜欢。所以我不会在前端网页设计上选用 Muse Wonder，它绝对不会是我的首选模型，我真的觉得它在这方面不太行。当然，我还没测试过用它做游戏之类的，后端编程体验我也需要再多压测一下。但对你们很多人来说，你们可能会问：我能用它“氛围编程”（vibe code）吗？我能给孩子做个应用，或者为工作做点什么吗？我只能说，我个人不太喜欢 Meta Muse 的前端审美，就是提不起兴趣。
+<details><summary>Original English</summary>
+And then it had this like sort of consistent slop style. Again, I think I can probably at this point tell slop per model, like what kind of slop I'm going to get from what model. And Meta Muse is going to give you fat serif fonts, this kind of font, and rounded corner slop. It's just going to give you like, basic template, boilerplate SaaS slop across the app. So you'll see in this B2B Renewals app, and this Plant Care app, you just are going to get the same kind of like design components. They're fine, but they're not beautiful. And I don't think they're what like a Astra or a Opus 5.5 would generate. And the worst thing it did was the chat PRD website, which I have to show off, just got a beautiful refresh. It's so stunning. I did an Opus 5.5 redesign. It's so pretty. It's got these like beautiful little interactive components to it. It's just lovely. We love the chat PRD website. And Muse obliterated it. Like, it is so ugly. The images are broken. It isn't even in our kind of like brand design guidelines. It has access to our guidelines. It just didn't do it. This was so disappointing. And again, like, using emojis, all sorts of stuff that's just like, old timey slop, we don't like. And so I don't, I would not reach for Muse Wonder on front end web design. It's just not going to be the model I reach for. I just do not think it's very good. Now, I haven't tested it with games, for example. I need to press on it more from a backend coding experience. But I'll just say, for a lot of you, you're saying like, can I vibe code something? Can I build an app for my kids? Can I build something for work? And I just, I don't love the front end sensibility of a Meta Muse. I just don't enjoy it.
+</details>
+
+### 创意任务：SVG 与短视频剪辑
+
+最后，我们来看看 Meta Muse 的创意方面表现。我在这里安排了两个任务：让它生成一些 SVG，然后让它剪辑一条短视频。我们来看看结果。首先是 SVG，首先我必须说，如果一年前有人告诉我，用代码就能生成这种质量的 SVG，我肯定会大吃一惊。所以说，我们现在真是被宠坏了，选择多得不得了。我简直不敢相信这些新的前沿模型在创作小插画和 SVG 方面已经做得这么好。它完成得完全没问题，挺好的，很可爱，有小 PRD、小话筒、小虫子。话虽如此，它还是这批模型里最差的，8 个里面排第 7。Soul 和 Astra 在这方面非常强，Opus 5.5 也非常强。我只能说 Muse 表现还行，但算不上出色。我觉得这属于那种所有模型分数都挤在高分段的情况。所以我不是说 Muse 差，只是说在这个具体用例上我不会选它。
+<details><summary>Original English</summary>
+Finally, we can get to the creative aspects of Meta Muse. I do two tasks here. I have it make some SVGs, and then I have it cut a short form video. Let's look at those. The SVGs, first of all, I just have to say, like, a year ago, if you would have told me that you could get coded SVGs at this quality, it would have blown my mind. So again, we're spoiled for choice here. I cannot believe how good these new frontier models are at creating little illustrations and SVGs. This did a totally fine job. This is totally fine, totally fine. They're so cute. It's a little PRD. It's a little microphone. It's a little bug. That being said, it just was the worst of the bunch, or seventh out of eight. Soul and Astra were so good at this. Opus 5.5 was so good at this. And I would just say like Muse was okay, but not great at it. And I just think that this is one of those things where all the scores were compressed towards the top. And so I'm not saying Muse is bad. I'm just saying I wouldn't reach for it for that specific use case.
+</details>
+
+接下来是最后一个创意任务：我让这些模型把《How I AI》的内容剪辑成一条短视频。我觉得视频剪辑是这些模型进步非常大的一个领域，所以我很想测测它做得怎么样。我想你们看的时候——我现在放给你们看——会发现它的设计审美还差了点意思，不过我挺喜欢这个布局的。我平时习惯把我的头像放上面、图片放下面，但想想看，图片放上面、我的头像放下面，其实也不错。不过看这段视频你会发现，它在剪辑卡点上做得相当好——很多模型在这上面都会翻车——它的时间点几乎 100% 准确，但叠加层和设计真的很糟糕。而且它对音频也做了些什么处理，因为音频听起来也很奇怪。我们快速看一眼。
+<details><summary>Original English</summary>
+And then on to our very last creative task. I have these models cut a short form video of the How I AI content. Video editing is one of those things that I think these models are getting a lot better at. And so I'd like to test how it does. And I think when you watch this, which I will let you watch, you will see that the design sensibility is not quite there yet, although I do love this layout. I'm going to think about, I usually put my head up top and the image at the bottom. But think about the image at the top and my head at the bottom. That's not bad. But if you watch this video, you can just see like, it's pretty good at cutting the cuts, which a lot of models struggle with. So it gets the timing almost 100% right, but the overlays and the design are just really crummy. And something, it did something with the audio, because the audio is also very strange. So let's watch it really quickly.
+</details>
+
+（视频片段）“因此对智能体和编程方面没有任何抱怨。它真正开始断崖式下跌的地方在于创意任务。我想我最近可能是被 Opus 5.5 惯坏了。我知道，我知道，你们这位 GPT 女孩最近一直在用 Opus 5.5，因为在创意任务、设计、视频、艺术方面，它就是目前市场上最好的。”
+<details><summary>Original English</summary>
+So no complaints on agents or coding. Where it really started to fall off the cliff are on creative tasks. I think I've just been spoiled lately by Opus 5.5. I know, I know. Your GPT girl here has been using Opus 5.5, because for creative tasks, for design, for video, for art, it is just the best on the market right now.
+</details>
+
+所以你们能看到，字幕挡在了我脸上，而且实际上挺丑的，顶部这个横条我也不喜欢，这根本不是一条合格的短视频。不过我会用我另外几个技能（skills）再跑一遍看看。我不是说它完全不行，只是现在还不能给它打“过关”。另外它对音频做了非常奇怪的处理，我得再深挖一下，搞清楚到底发生了什么。所以这一项我给 2 分（满分 5 分）。它找到了正确的 40 秒片段，我觉得音轨选得不错，但视频效果不好。所以还是那句话，在创意任务上，它确实没能做到最好。
+<details><summary>Original English</summary>
+So you can see, like, the captions are on my face. They're actually kind of ugly. This like bar at the top, I don't like. Like, this is not a short form video. I will run this, though, through a couple of my other skills. We'll see. I'm not calling it a no. I'm just not calling it a yes. And then it did something very strange to the audio. So I have to double down there and figure out what's going on. So I give this a two out of five. It found the right 40 seconds. I think the track was great, but the video was not great. And so again, for creative tasks, it just really didn't do the best.
+</details>
+
+### 性能表现与总结
+
+至于整体性能表现，我注意到 Meta Muse 的一个特点是它非常快。在单次触发、快速响应的任务上，它真的很快。比如从笔记生成文档、画图、做角色、做原型，都非常快，是一个很轻快的模型。我觉得你们会喜欢这种速度，尤其是用在智能体语音和来回交互反馈上。但当它执行智能体任务时，确实会花很长时间。这可能就是他们所说的专注投入模式。所以它在视频、收件箱分类、后端功能这类任务上花了很多时间。因此，在短平快的循环内任务与长时任务之间，它的性能表现究竟如何，会很有意思。我才刚起步测试并记录性能数据，所以下一次基准测试我会专门统计。现在我就先简单总结：小任务很快，长任务稍微久一点。
+<details><summary>Original English</summary>
+Now, overall performance, I will say, one of the things that I noticed about Meta Muse is it is very fast. And with like, sort of one shot, fast tasks, it is fast. And so notes to purity, very fast, drawing, characters, doing prototypes, very fast. It's a zippy model. And I think you're going to like that again, for that agentic voice, that back and forth feedback. But when it does agentic tasks, it does take a long time. This might be that focused effort mode that they say that they have. And so it is spending a lot of time on things like the videos, inbox triage, backend features. And so it'll be interesting to see, you know, over short, kind of like in the loop tasks versus long tasks, how the performance notes out. I've just started to test this and keep track of performance. So I will do that in the next bench. So I will just say, little tasks, fast, long tasks, a little bit longer.
+</details>
+
+总结一下，它在智能体工作上非常强，在编程和后端工作上也堪当大用——这方面我还会做更多测试。我绝对会放心让它代我写东西，而且我觉得它的语气很好。它明显欠缺的是设计审美，而这恰恰占了我工作的很大一部分——我的很多工作都是创意前端设计，所以它在这里确实掉链子了。我们以后得看看，如果给它配上技能、给它更多指导，能不能把创造力提上来。不过老实说，那方面我还是会直接依赖 Opus 5.5。但我打算把 Muse Wonder 放进我正在搭建的几个智能体循环里，看看我对它的性能和用户体验是否都满意。
+<details><summary>Original English</summary>
+In conclusion, it was really strong at agentic work. It was serviceable at coding and backend work. I'm going to test a lot more there. I would definitely let it write on my behalf. And I think it has a nice voice. It definitely just falls short on design sensibility, which is so much of my work. So much of my work is creative front end design. So it really fell down there. And so we're going to have to see if putting skills into it, if giving it more direction, we can get that creativity up. But honestly, I'll just rely on Opus 5.5 for that. But I am going to take Muse Wonder and see if I can put it in the loop of a couple of agents I'm building, and see if I like both the performance and the user experience.
+</details>
+
+以上就是我对 Meta Muse Wonderful 模型的初体验评测。我向大家展示了它擅长什么、哪里表现不好，以及我接下来打算怎么用它。我们尽量定期做这些基准测试，好让大家知道哪些模型值得关注、哪些可以忽略。我觉得 Meta 已经入局了。所以随着他们不断演进模型策略、发布新东西，观察它是否会在某些用例中成为我的首选模型，将会非常有意思。它现在还没到那个地步，但永远别把话说死。它无疑正朝着正确的方向发展，我会继续把玩它，我觉得你们也应该试试。感谢收看《How I AI》，非常感谢大家观看。如果你喜欢这期节目，请在 YouTube 上点赞并订阅，或者更好的是，在评论区留下你的想法。你也可以在 Apple Podcasts、Spotify 或你最喜欢的播客应用上找到本节目。请考虑给我们打个分、写条评价，这能帮助更多人发现这个节目。你可以在 howiaipod dot com 查看我们所有的往期节目并了解更多信息。我们下期再见。
+<details><summary>Original English</summary>
+So that is my first look at the Meta Muse Wonderful model. I showed you what it's good at. I've showed you where it's not doing well, and where I'm going to take it next. Again, we try to do these benchmarks regularly, so you have a sense of what models you should pay attention to, which ones you can ignore. I think Meta's in the game. So it'll be really interesting to watch as they evolve their model strategy, as they release new things, if this becomes my preferred model in some use cases. It's not there yet, but never say never. It certainly is trending in the right direction, and it's something that I'm going to keep playing with, and I think you should too. Thanks for joining How I AI. Thanks so much for watching. If you enjoyed the show, please like and subscribe here on YouTube, or even better, leave us a comment with your thoughts. You can also find this podcast on Apple Podcasts, Spotify, or your favorite podcast app. Please consider leaving us a rating and review, which will help others find the show. You can see all our episodes and learn more about the show at howiaipod dot com. See you next time.
 </details>
