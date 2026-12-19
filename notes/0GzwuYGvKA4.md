@@ -6,1994 +6,2301 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=0GzwuYGvKA4
 speaker: The Pragmatic Engineer
 tags:
-  - code-generation
-  - storage-architecture
-  - vertical-scaling
-  - ai-tooling
-  - system-design
-title: 从手动编码到AI辅助的软件开发历程与架构演进
-summary: 文章回顾了从早期手动编写代码到利用AI辅助生成高质量代码的转变，重点探讨了软件开发中的技术里程碑（如纠删码），以及在数据存储架构重构、垂直扩展测试和利用AI作为新型建筑材料进行系统构建方面的思考与实践。
+  - ai-programming
+  - distributed-databases
+  - software-engineering
+  - productivity
+title: Cockroach Labs CTO Peter Mattis 谈 AI 时代的高产编程与分布式数据库
+summary: Cockroach Labs CTO Peter Mattis 分享其利用 AI 工具实现数据库级高质量代码产出的经验，回顾从 Gimp 到分布式系统的职业生涯，并探讨 B 树等数据结构的重要性及 AI 对软件工程的影响。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
-companies_orgs: []
-products_models: []
+people:
+  - Peter Mattis
+companies_orgs:
+  - Cockroach Labs
+  - Gimp
+  - Gmail
+  - TurboBuffer
+products_models:
+  - Cockroach DB
+  - Gimp
+  - GTK
+  - TurboBuffer
+  - B-tree
 media_books: []
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Peter Mattis
+    role: guest
+    evidence: we built up this program that a lot of people know of called the Gimp.
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: Peter Mattis
+    role: guest
+    evidence: this is where we're at today with Cockroach DB.
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '2'
+    name: Peter Mattis
+    role: guest
+    evidence: It takes quite a while to build a distributed database
+    source: inferred
+  - part: 4
+    label: '1'
+    name: Peter Mattis
+    role: guest
+    evidence: And we're seeing that inside Cockroach Labs or seen it elsewhere.
+    source: inferred
+  - part: 4
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/8 -->
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Host
+> - Part 1 Speaker 2 → Peter Mattis (Guest): "we built up this program that a lot of people know of called the Gimp."
+> - Part 2 Speaker 1, 3 → Host: "And then you started to work with some folks on the Go team too." "This is where I need to mention our season sponsor Linear"
+> - Part 2 Speaker 2 → Peter Mattis (Guest): "this is where we're at today with Cockroach DB."
+> - Part 3 Speaker 1 → Host
+> - Part 3 Speaker 2 → Peter Mattis (Guest): "It takes quite a while to build a distributed database"
+> - Part 4 Speaker 1 → Peter Mattis (Guest): "And we're seeing that inside Cockroach Labs or seen it elsewhere."
+> - Part 4 Speaker 2, 3 → Host: "this was also one of the reasons I was really excited to talk to you" "One reason I was excited to talk to Peter"
 
-### 序言与精彩回顾
+<!-- chunk 1/3 -->
 
-**Host**: 在本期节目的精彩片段中，我们将聊到一些令人惊叹的经历。比如谷歌创始人拉里·佩奇（Larry Page）和谢尔盖·布林（Sergey Brin），当时他们其中一人联系并面试了彼得。那是在谷歌刚成立三年的时候，而彼得当时拒绝了谷歌的录用邀约。
+### 开场与本期内容简介
 
-<details>
-<summary>Original English</summary>
-
-**Host**: In today's preview: Larry and Sergey from Google. Somehow one of them reached out for an interview at Google. Google was three years old. Three years in, and I rejected them. You'd agree that's quite something.
-
+**[Speaker 1]**: 他在大学期间开发了图像编辑器 Gimp，设计了 Gmail 背后最初的存储系统，还构建了许多其他大型、复杂且被广泛使用的系统。他就是 Cockroach Labs 的联合创始人兼 CTO Peter Mattis。在我们坐下来聊之前，Peter 告诉我：过去三十年里，我一直是个高产的程序员，但我现在的产出有点疯狂了。而且这些不是靠氛围编程（vibe-coded）出来的垃圾，而是配得上数据库级别的高质量、高性能代码，这要归功于与强大的编程模型协作。今天，我们会聊到为什么 B 树在构建数据库时如此重要，以及为什么 Peter 在整个职业生涯中一次又一次地求助于这种数据结构；他在 AI 之前如何每年写出十万行生产代码，为什么在 2022 年到 2024 年间停止了编程，以及现在为什么又回来了；为什么他觉得 AI 智能体在测试方面很懒，以及为什么这个问题比看起来更容易解决，还有更多内容。如果你对分布式数据库、分布式存储系统感兴趣，或者想知道 Peter 是如何用 AI 产出异常高质量且可用于生产的代码的，这一期就是为你准备的。本期节目由 TurboBuffer 赞助，这是一个可扩展性极强、速度快且价格便宜的混合搜索引擎，由一个我在接触后非常喜欢的工程团队构建在对象存储之上。TurboBuffer 工程团队正在做一件非常非常酷的事情。他们正在从第一性原理出发彻底重新设计自己的存储架构，以便在大规模场景下让搜索更快、更便宜、更可靠。如果你关注 TurboBuffer，你就会知道他们的存储架构是他们早期成功的巨大组成部分。重新设计一个已经成功的架构是一件大事。让你的查询计划通过单元测试是一回事；让每一个查询计划在生产环境中保持正确性和可靠性的同时，达到同等甚至更高的性能，则是另一回事。酷的地方在这里。TurboBuffer 正在把整个过程记录下来。他们的新存储架构被称作 T plus V three，这需要一些硬核的系统工程，而他们正在公开构建，随着发布分享设计决策和基准测试结果。他们正在为这一过程记录工作日志，第一篇文章今天刚刚发布。请前往 turbopuffer.com/v3 关注。地址是 turbopuffer.com/v3。Peter，欢迎来到播客。
+<details><summary>Original English</summary>
+**[Speaker 1]**: He built the Gimp image editor while at college, designed the original storage system behind Gmail, and built many more large, complex, and widely-used systems. This is Peter Mattis, co-founder and CTO of Cockroach Labs. Before we sat down to talk, Peter told me, for the last thirty years, I've always been a prolific coder, but my current output is a bit insane. And this isn't vibe-coded junk, but database-worthy, high-quality, high-performance code, thanks to working with strong coding models. Today, we cover why B-trees are so important when building databases, and why Peter kept reaching for the data structure over and over throughout his career. How he wrote a hundred thousand lines of production code per year pre-AI, stopped coding between 2022 and 2024, and why he is back now. Why he thinks AI agents are lazy about testing, and how this is an easier fix than it looks, and many more. If you're interested in distributed databases, distributed storage systems, or knowing how Peter manages to use AI to produce unusually high-quality and production-ready code, this episode is for you. This episode is presented by TurboBuffer, a ridiculously scalable, fast and cheap hybrid search engine, built on top of object storage by an engineering team I've really gone to like after spending time with them. The TurboBuffer engineering team is doing something really, really cool. They're completely redesigning their storage architecture from first principles to make search faster, cheaper, and more reliable at scale. If you follow TurboBuffer, you know that their storage architecture was a massive part of their early success. Redesigning a winning architecture is a big deal. It's one thing for your query plans to pass unit tests. It's another to bring each query plan to performance parity, or better, while maintaining correctness and reliability in production. Here's the cool part. TurboBuffer is documenting the whole thing. Their new storage architecture, which they're calling T plus V three, demands some hardcore systems engineering, and they're building it in public, sharing design decisions and benchmark results as they ship. They're keeping a work log of their journey, and the first post just dropped today. Follow along at turbopuffer.com/v3. That is turbopuffer.com/v3. Peter, welcome to the podcast.
 </details>
 
-**Peter Mattis**: 我一直以来都是一个极高产的程序员。翻看我在 GitHub 上的公开记录，在巅峰期的一年里，我大概手写了十万行代码。
+**[Speaker 2]**: 你好，我很高兴来到这里。太棒了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Hello, I'm happy to be here. This is awesome.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 接触编程与大学转专业
 
-**Peter Mattis**: I have always been a very prolific programmer. Looking at what was published on my GitHub, in my peak year, I probably wrote something like 100,000 lines of code a year.
+**[Speaker 1]**: 我想问一下，你最初是怎么进入科技行业的？你什么时候发现计算机很有意思？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I want to get into, how did you get into tech originally? When did you figure out computers are interesting?
+</details>
 
+**[Speaker 2]**: 我大概是在小学、高中的时候发现的。像很多其他软件工程师一样，对我来说，打游戏有点像是入门的“诱因”。我记得早期我妈妈曾经在 IBM 做过编程，我甚至从来没太搞清楚她具体做什么，但我们家里一直都有电脑，比如 Apple two plus、Apple two GS。我是从那个年代一路过来的，去书店里找一本关于 BASIC 的书或者杂志，把里面的程序敲进去，完全不知道它在干什么，但我就是上瘾了。就是那种，你可以往这些电脑里输入东西，然后它们能吐出有意思的东西。后来我上了大学，我当时觉得做计算机赚不到钱。我对此一无所知。我跟随我爸爸的脚步，一开始学的是机械工程。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I figured that out in kind of elementary school, high school. Gaming was a little bit of a gateway drug for me as a software engineer, as many other people. I remember, like, early on, my mom did programming at IBM at some point. I'm never even quite sure what she did, but we had computers always around our house, like Apple two plus, Apple two GS. I'm from that era on up, and you know, go to the bookstore, I'd find a book on BASIC or a magazine, type in programs, no idea what it was doing, but you know, just kind of like, I was addicted. Like, you can produce, put stuff into these computers, and you get interesting stuff out. And then I got to college, and I was like, I didn't think there was any money in computers. I didn't know anything about it. I started as a mechanical engineer, following the footsteps of my dad.
 </details>
 
-**Host**: 那可是在 AI 出现之前，对吧？这完全是你一行一行纯手动写出来的代码。看着这些，我只能由衷地赞叹并感到不可思议。我们后面还会聊到他们完成纠删码（erasure coding）的历程，那是一个相当巨大的技术里程碑。比如将数据切分成 9 个分片，只需要任意 5 个分片就能重建完整数据；这意味着你即使丢失了 4 个副本，依然能够完整恢复数据。在你看来，回顾四年前 AI 崭露头角之前的软件开发状态，与今天的软件开发相比，有什么不同？我们的雄心壮志是否应该进一步提升？
+**[Speaker 1]**: 你一开始把机械工程当作你的专业（socialization）？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You started mechanical engineering as your socialization?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，那是我的专业（major），没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it's my major, yeah.
+</details>
 
-**Host**: And that's before AI came along, right? This is you doing it manually by hand. Looking at this, I can only shake my head in awe. We also talk about the course on erasure coding they completed. That was a pretty big milestone: having nine shards of data where any five shards can be used to reconstruct them, meaning you could lose four copies and still recover their data. In your opinion, looking at software development four years ago before AI compared to software development today, should ambition grow?
+**[Speaker 1]**: 专业。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Major.
+</details>
 
+**[Speaker 2]**: 后来我进去以后，我之前是接触过一些计算机的东西的。这么干其实挺傻的，但机械工程第一学期做那些家庭作业，简直糟透了，一道题要写六页纸。而且我碰巧同时修了一门计算机科学课程，觉得太简单了。结果机械工程那边我差点挂科。我就想，我选错领域了，我选错领域了。我得转专业。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And I got in there, and I was like doing, like, I'd done some computer stuff before. It was a real foolish move to do this, but first semester of doing these homework assignments in mechanical engineering, they were god-awful, like, six pages for a single problem. And I happened to take a CS course at the same time, and it was so easy. And then I really almost was failing it. I'm like, I'm in the wrong, I'm in the wrong field. Let me switch.
 </details>
 
-**Host**: 今天的嘉宾在大学期间就创建了著名的图像编辑软件 GIMP，后来为主导 Gmail 底层的基础架构开发了开创性的数据存储系统，并在其职业生涯中构建了众多庞大、复杂且被广泛应用的系统。他就是 Cockroach Labs 的联合创始人兼首席技术官（CTO）彼得·马蒂斯（Peter Mattis）。彼得告诉我：“在过去的 30 年里我写了无数代码，但最近发生的事情简直不可思议。不仅写出了各种风格的代码，而且在强大编码模型的辅助下，竟然能产出适用于高性能数据库的高质量代码。”今天，就让我们一同走进他多次在职业生涯中从 B- 跃升至顶尖水平的历程，探寻他是如何持续写出卓越系统的。如果你对如何利用人工智能打造极其强大的软件感兴趣，那么这一期播客绝对不容错过。
+**[Speaker 1]**: 然后你就转了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then you switched.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 然后我就转了，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Then I switched, yeah.
+</details>
 
-**Host**: He created the GIMP image editor while studying in college, developed the original storage system that Gmail was based on, and has built many other large-scale, complex, and widely used systems. This is Peter Mattis, co-founder and CTO of Cockroach Labs. As Peter told me: "Over the past 30 years... but my current results are a little crazy. From writing throwaway vibes to high-quality, high-performance database-ready code with powerful coding models." Today, let's explore how he repeatedly leveled up throughout his career and how he built diverse systems. If you're interested in successfully using artificial intelligence to build production-ready systems, this episode is for you.
+### 大学期间开发 Gimp 与 GTK
 
+**[Speaker 1]**: 你构建的第一个让你觉得“好吧，这个软件我挺自豪的，它是一个完整的软件”的作品是什么？应该是在大学期间吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: What was the first software that you built, either at college, it must have been at college, that you were like, all right, this is a piece of software that I'm kind of proud of. That's a complete piece of software.
 </details>
 
-### 赞助商 Turbobuffer 介绍
+**[Speaker 2]**: 嗯，我做的那件大事，是和我的大学室友一起做的，当时我们有门课，是不是编译原理课？我也不太确定了。那是差不多三十年前的事了，我们对那门课有点无聊。所以我们想在课外做点有趣的东西。我高中高二、高三的时候做过新闻社团的东西，对计算机图形学了解一点，想做一个像 Adobe Photoshop 一样的东西。于是就开始折腾，我们做出了一个很多人都知道的程序，叫 Gimp。连同 Gimp 一起，我还做了很多图形库 GTK 的工作。从那以后它已经演变得非常庞大了。挺有意思的，因为毕业后我就算退出了。大学毕业后第一年没多久我就没怎么再参与了，但人们确实还是知道我，而且它还给我职业生涯带来了一些其他有趣的事。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I mean, the big thing that I did, along with my roommate in college, we had this course, was it a compilers course? I'm not quite sure anymore. This is like thirty years ago, and we were kind of bored with it. So we wanted to do something like kind of fun on the side. And I'd done journalism in high school, my senior, junior, senior year. I knew stuff about kind of computer graphics and wanted to do something like Adobe Photoshop. So started just kicking the tires, and we built up this program that a lot of people know of called the Gimp. And along with the Gimp, I did a lot of the graphics library, GTK. This has since evolved just massively since then. It's kind of interesting, because after college, I kind of stepped away from it. Didn't really stay involved much past my first year out of college, but definitely people still know me, and it led to other some interesting events in my career.
+</details>
 
-**Host**: 在深入对话之前，先向大家介绍本期的赞助商 Turbobuffer。我和他们团队的技术人员聊过，他们正在做的事情非常酷。他们从第一性原理出发，彻底重构了存储架构，使得搜索在大规模场景下变得更快、更具成本效益且更可靠。如果你一直在关注 Turbobuffer，就会知道其底层的存储架构是他们早期成功的关键基石。
+**[Speaker 1]**: 开始做 Gimp 的时候，是不是就是你觉得，好吧，我想做个像 Photoshop 一样的东西，能有多难呢？然后这些东西并不是你在大学课堂上学到的，对吧？而是你自己摸索怎么去构建图形引擎、渲染、绘图、数据结构等等，所有这些东西，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And it was like starting Gimp, it was just you saying, all right, I wanted to do something like Photoshop. How hard could it be? And then you just, this wasn't through what you learned in college, right? This was like you figuring out how to build, you know, like a graphical, I guess, engine, rendering, drawing, data structures, all of that stuff, right?
+</details>
 
-重新设计核心架构绝非易事：一方面要求业务层请求通过完备的单元测试，另一方面必须证明新架构与旧系统完全平齐，甚至在吞吐量、延迟和可靠性上全面超越生产标准。最令人兴奋的是，Turbobuffer 正将这一过程完全公开。对于他们称之为 T-Puff V3 的全新存储架构，他们不仅应对了复杂系统的各项演进挑战，还将设计决策与测试结果毫无保留地分享出来。他们正在撰写公开工程日志，第一篇博文刚刚发布。欢迎访问 turbobuffer.com/v3 关注最新动态。
+**[Speaker 2]**: 所有这些东西，都是自己摸索出来的。我记得当时还试图看一些论文。我室友也在看论文，我们就是自己把一切弄明白。而且做这种事，你几乎需要带点天真才能开始。因为如果你知道这会有多难，你就永远不会开始了。所以我坚信有这么个道理：如果你对要付出的努力看得非常通透，你大概永远不会入局；但一旦你开始了，它就会像滚雪球一样越滚越大。它会走得越来越远，然后到了某个节点，你会觉得，哇，这真的太棒了。不过我们做 Gimp 的时候还有个挺有意思的小插曲，有点人知道这事。我想我们以前也聊过。它真的很迷人：当时我们快到了觉得“我们应该把这个公开发布出去”的时候。那时候还有 Usenet 新闻组，人们会在上面发东西，有一个是关于图形学的。我记得就在我们准备发布 Gimp 第一个版本的前几周，有另一个人跑上去发帖说：“我一直在做一个图形程序”，而且它能做到 Gimp 的一切功能，每一项都能做到，甚至还多出一些。我们当时就想，哦，真倒霉。算了，我们还是继续做吧，反正挺好玩的。后来我们发布了 Gimp，再也没听过那个人任何消息。我从中学到了一个小教训：总会有别人在做你的想法。如果他们提前宣布了，你不能因此泄气，那往往根本不会有什么下文。你可能会听到一些这背后的营销造势，我是说，我不知道我们是不是抢了他的风头，我甚至不确定到底发生了什么，从来没去查过，但这确实是个教训。
+<details><summary>Original English</summary>
+**[Speaker 2]**: All that stuff, figured it all out. I remember trying to look at some papers back then. My roommate was looking at papers, we're just figuring it all out. And it's one of these things, you almost kind of need to be a little bit naive to start anything like that. Because if you know how hard it's going to be, you would never start it. So I think there's this, like, you have to have this level of, like, if you're really truly wise about the effort, you like to never get into it, but then when you get going, it just keeps on snowballing. It gets far further and further along, and then at some point, you're like, wow, this is really awesome. But there's an interesting little tidbit associated with our work on the Gimp, which is kind of a little bit known. I think we've talked about this before. But it's just kind of fascinating, where we were getting to the point where we're like, we should release this to the public. And back then, there was Usenet news groups where people would post stuff, and there's one on graphics. And remember, like, just a couple of weeks before we were going to release our first version of the Gimp, someone else came on there, like, I've been working on this graphics program, and it did everything the Gimp did, every last thing, and then some. And we're just like, oh, that sucks. I guess we'll just keep on working on it. It's been fun. And then we released the Gimp, never heard from this other guy again. And I just kind of took a little lesson from that. There's always going to be someone else working on your idea. You can't get dissuaded if they pre-announce it, nothing ever comes of it. And a lot of the marketing behind some of that stuff that you might hear is like, I mean, I don't know if we, like, we stole his thunder. I'm not even sure what happened. Never traced down what happened, but there's a real lesson there.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 所以存在这样一种可能的未来：你看到那个公告，有人说我要把这些东西全做出来，然后你想，啊，有人做出来了，然后你就退回去做别的事了，Gimp 就永远不会诞生了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So there's a possible future where you read this announcement where someone's saying, I'm going to build all of this thing, and you go like, ah, you know, someone did it, and you kind of go back and just do something else, and the Gimp never happens.
+</details>
 
-**Host**: In this episode—I really enjoyed spending time with them—the engineering team at Turbobuffer is doing something genuinely cool. They completely redesigned their storage architecture from first principles to make search faster, cheaper, and more reliable at massive scale. If you follow Turbo Buffer, their storage architecture was critical to their early success. Redesigning a winning architecture is no small feat: one business requirement is passing all unit tests, and the other is proving parity or superior performance and production reliability. But here is the most interesting part: Turbo Buffer is documenting all of this. Their new storage architecture, which they call T-Puff V3, tackles complex systemic challenges, and they are publicly sharing design decisions and benchmark results as they release them. They are keeping a development log, and the first post was published today. To follow the updates, visit turbobuffer.com/v3.
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's right.
+</details>
 
+**[Speaker 1]**: 哇。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Wow.
 </details>
 
-### 编程启蒙与转向计算机科学
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**Host**: 彼得，欢迎来到播客！
+**[Speaker 1]**: 我觉得尤其是放在今天的创业公司身上，这听起来就像是：只管做你自己的事，至少先把它放出来，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I guess especially with today with startups, you know, this sounds like just do your thing, put it out there, at the very least, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 我给别人的建议是：你可能有一个独特的想法，但很有可能世界上有十几个人也有同样的想法。其中可能有几个人正在做，但很多人甚至根本没动手。不管什么原因，他们没法把自己的想法启动起来。所以如果你听说有别人在做同样的想法，我一点也不会担心。情况很可能就是这样。我们现在的公司也在做一些很酷的东西，我敢保证，外面有其他竞争对手也在做同样的事。你只要知道这是一场比赛就行了，你得享受其中的这一面，而不是害怕它。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The advice I give people is like, you might have a unique idea, but most likely, there's like a dozen people out in the world who've had the same idea. And there might be a couple of them working on it, but a lot of people don't even work on it. There is, like, whatever, they can't get going on their idea. So, you know, I wouldn't be concerned at all if, like, you hear someone else working on your same idea. That's probably the case. You know, we're working on some cool stuff now at my current company. I guarantee you, there's other competitors out there working on the same thing. And just know, it's like, it's a competition. You got to enjoy that aspect of it, not be afraid of it.
+</details>
 
-**Host**: Peter, welcome to the podcast.
+### 拒绝又加入 Google，以及 Gmail 早期开发
 
+**[Speaker 1]**: 那 Gimp 还带来过哪些有趣的事呢？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And what were some fun things that the Gimp let to?
 </details>
 
-**Peter Mattis**: 谢谢，非常高兴来到这里！
+**[Speaker 2]**: 嗯，我对图形学有点厌倦了，这就是为什么我大学毕业后就离开了这个领域。我进入了存储系统领域，到处转了转，曾在早期的一家搜索引擎公司工作，后来又去了另一家创业公司。在那段时期，在我做的第一家创业公司里，我认识了 Google 的 Larry 和 Sergey。因为事实证明，Larry——我想也许是 Sergey，不太确定——Google 最早一版的 Logo 是用 Gimp 做的，所以他们知道我们。不知怎么的，他们中的一个找到我，叫我去 Google 面试。2001 年我去了，然后——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, you know, I got kind of tired with graphics, and that's why I kind of moved away from it after college. I got into storage systems, and I bounced around, you know, I worked at one of the early search engine things to me, and then I got over to another startup. And I'd met through that time period, in that first startup I was doing, met Larry and Sergey from Google. Because it turns out that Larry, I think it was maybe Sergey, I'm not quite sure. The very first version of the Google logo was done in the Gimp, so they knew of us. Somehow, one of them, you know, looked me up, asked me to come interview with Google. I did, back in 2001, and
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 那时候 Google 才成立三年。
+<details><summary>Original English</summary>
+**[Speaker 1]**: This is when Google was three years old.
+</details>
 
-**Peter Mattis**: Oh, I'm glad to be here.
+**[Speaker 2]**: 对，三年，而且我拒绝了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, three years old, and I said no.
+</details>
 
+**[Speaker 1]**: 你没有吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You did not.
 </details>
 
-**Host**: 很高兴你能来。我们先从头聊起吧，你是如何进入科技领域的？最初是什么时候意识到计算机如此吸引人的？
+**[Speaker 2]**: 我拒绝了。真的，当时我脑子里的盘算是这样的：Google 在山景城（Mountain View），我住在旧金山，我不想通勤。所以我去另一家创业公司干了一年。干了一年后，我觉得那家公司没什么前途了。然后 Google 又给我打了电话，问我：“嘿，你想再面试一次吗？”我说好啊。他们说：“我们没办法再给你之前那么多股票期权了。”我说行吧，我记不清当时是多少了，现在也还是记不清第一次他们给我开了多少。但如果我第一次就接了，我大概会赚多得多得多的钱。不过我过得也还行，我不是在抱怨，但就是那种……现在回想起来，我觉得很多好事都是从中衍生出来的。期间有一次 Red Hat 上市，他们实际上在 IPO 时给很多人提供了亲友股。我们也拿到了，我从中赚了一点钱，不算多，但那时刚大学毕业，在当时其实相当可观了，你知道吗？所以说，确实有不少好事是从那儿来的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I said no. Yeah, no, here's the calculation in my mind. I was like, Google's down in Mountain View. I was living up in San Francisco, and I didn't want to do the commute. So I went and worked at another startup for a year. And that one, after a year, I like, I saw it wasn't going anywhere. And they called me back up, and they said, hey, do you want to interview again? I was like, sure. Like, we're not going to be able to offer you the same stock options you got before. I'm like, okay, I can't remember what it was, and I still can't remember what they offered me the first time. But I probably would have made a lot more money if I had taken that first. But I did all right. I'm not like complaining, but it's one of these things like, yeah. Now, I think back about that, I'm like, oh, a lot of good stuff came out of it. Some point along the line, Red Hat was going public. They actually offered friends and family stock during their IPO to a lot of people. We got offered, I made a little bit of money off that, not a lot, but it was like, just after college. It was actually quite significant at the time, you know? So, I mean, there's a number of good things that kind of came out of that, that
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 我也用过 Gimp，当时我买不起 Photoshop，然后就找到了 Gimp，它能做这么多事。所以我敢说一定有很多人因为能用到它而受到你的积极影响。而且我特别喜欢的一点是，它是免费的，但我并没有觉得自己在偷别人的软件。你明白我的意思吧？在那个年代，免费软件不像今天这么普遍。自由软件和开源软件也没有今天这么主流。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And I also used the Gimp as a, you know, I was looking for like, oh, I can't afford Photoshop, and here's the Gimp, and it did so many things. So like, I'm sure there's so many people, like, you had a positive impact of being able to use this thing. And the nice thing that I, what I really liked about it, is it was free, but I wasn't like, stealing any software from anyone. You see what I mean? This was at a time where free software was not as common as today. Free and open source was not as mainstream as it is today.
+</details>
 
-**Host**: It's perfect. I'd love to dive in. How did you get started in technology? When did you realize computers were interesting?
+**[Speaker 2]**: 对。还有一件从很多人那儿听到的很酷的事，因为人们还是会提起，“哦，我用过它”。然后有些软件工程师会说，“我是通过看你的代码学会编程的”。我就觉得，哇，那是我三十年前写的代码，那时候我作为软件工程师的水平远远不如现在。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So And then the other cool thing I've heard from a lot of people, because people still, like, I mentioned this, like, oh, I've used it. And then some people, you know, software engineers, like, I learned how to program by looking at your code. And I'm just like, wow, that was the code I wrote thirty years ago, and I wasn't nearly as good as a software engineer as I am now.
+</details>
 
+**[Speaker 1]**: 然后第二次你进了 Google？你答应了？你一开始做什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then you got into Google second time around? You said yes? What did you start to work on?
 </details>
 
-**Peter Mattis**: 我其实在小学和高中时代就感受到了这种吸引力。对我和许多其他软件工程师来说，游戏往往是最初的引路人，就像一种独特的“成瘾剂”。另外，在我成长的早期阶段，我母亲曾在 IBM 担任程序员。虽然我当时并不完全清楚她具体从事什么工作，但家里一直都有电脑，比如 Apple II Plus 和 Apple II GS。
+**[Speaker 2]**: 对，我进去以后，他们跟我说：“嘿，这是早期，2002 年 4 月 1 日，挺吉利的日子。”（主持人：你的入职日期？）对，2002 年 4 月 1 日。我进去以后他们说：“哦，我们其实打算做电子邮件，Google 邮箱。”当时还不叫 Gmail，内部有个代号，叫 Caribou。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, I got in there, and they said like, hey, you know, this was early days, 2002, it was April first, auspicious date. Your start date? Yeah, April first, 2002. And I got in there, and they're like, oh, well, you know, we're going to actually build email, Google email. And it wasn't called Gmail at the time. There's a codename internally. It's called Caribou.
+</details>
 
-不过，后来当我进入大学时，我的最初想法是：“我不能靠电脑来谋生，我想成为一名机械工程师”，想要继承我父亲的事业。
+**[Speaker 1]**: Caribou。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Caribou.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，我进去就开始做这个，我的任务是负责后端的邮件线程（threading）、消息存储和索引系统。头一年半我干得非常拼命。其实我在上面前前后后干了大概三年，一直到它上线，上线日子恰巧也是 2004 年 4 月 1 日。你还记得吗？当时它还被当成愚人节玩笑呢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, and got in there, started working on it, and I was kind of tasked with working on the backend threading and message storage and indexing system, and worked on that. You know, pretty hardcore for the first year and a half. Actually, I was on to, I think it was three years on it through the launch, which actually happened to be April first, 2004. Do you remember this? There is a, it was like, consider an April Fool's joke.
+</details>
 
-**Peter Mattis**: I realized this back in elementary school and high school. Gaming was, for me as well as for many other software engineers, the gateway drug. Well, in my early years, my mother programmed at IBM. I didn't entirely understand what she was involved in, but we always had computers at home, like the Apple II Plus and Apple II GS. But then, when I entered college, I thought, "I'm not doing computers to make money. I'm going to be a mechanic," following my father.
+**[Speaker 1]**: 嗯，我记得。如果我说错了请纠正我，当时发布时说 Gmail 提供 1 GB 存储空间，还是说无限空间加个星号标明 1 GB，我不太确定了。但那时候大多数免费邮箱服务商只给你大约 10 MB 的存储空间，然后你可以花钱买个 50 MB 或 100 MB，但非常贵。这次发布看起来就像个愚人节玩笑，因为谁能免费提供一个存储空间是别人二十倍、五十倍甚至一百倍的邮箱服务呢？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I remember. So correct me if I'm wrong, but the launch said Gmail was one gigabyte of storage, or something, infinite storage, and I like star one gigabyte. I'm not sure what it was. But back then, most email providers would give you about ten megabyte of storage, the free email providers. And then you could pay for maybe fifty megabytes or a hundred megabytes, but that was really expensive. This launch, it looked like an April Fool's joke, because who could possibly give you a free email service with twenty to fifty times or a hundred times more storage?
+</details>
 
+**[Speaker 2]**: 我们内部聊过这个。这对整个行业来说有点像是“震慑行动”。我想当时 Hotmail 或 Yahoo 邮箱其实只有 4 MB，然后你就看到了这个。不仅如此，我们不光存储空间大得多，而且索引速度还非常快。所以你搜东西几乎能瞬间返回结果。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We were talking about this internally. It was like kind of a shock and awe campaign for the industry. I think it was actually four megabytes for like Hotmail or Yahoo email, and then you had this. And not only that, we had so much more storage, but it was indexed really fast. So, you know, you could do a search, you know, come back almost instantaneously.
 </details>
 
-**Host**: 专攻机械工程？
+**[Speaker 1]**: 但你能说说内部的情况吗？当项目刚启动说“好，我们要为 Google 做邮箱”的时候，你和团队是怎么走到“好，我们要提供这么多存储空间，而且还要做得快”这一步的？因为如果回到那个年代，我记得硬盘当时还是很贵，相对也比较慢，我说的是机械硬盘 HDD，不是 SSD，如果我没记错的话。你能带我们回到当时看看是什么情况、有什么限制，然后你们又是怎么创新，做到一件前所未有的事情的吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: But can you tell, can you tell me internally, like, when the project started, okay, we're going to do email for Google? How did you and the team arrive to the point of like, okay, we will offer all this storage, and we'll do it fast? Because this was at a time, if you can take us back, but what I remember is hard drives were still expensive. They were relatively slow. We're talking HDD. We're not talking necessarily about SSD, if I remember. But if you can take us, can you take us back of what, what it was like, what the constraints were like? And then how you innovated, like, to actually like do something that's never been done before?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，当时 Google 内部有一个叫 GFS（Google File System）的大型分布式文件系统。我们基本上是看着数据盘算，觉得“行，我们可以在这个之上构建”。他们对如何做搜索和检索已经有很多积累了。最初他们拿了一些现有的搜索和检索系统在上面搭了原型，但后来完全重写了。我参与的就是这个阶段，因为我进去的时候已经有一个原型了，然后它被彻底重写。所以我负责邮件线程那边。我们从一开始就决定要做邮件线程（message threading），这也挺创新的，那时候邮箱系统里并不常见。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. So at the time, Google internally had this large distributed file system called GFS, Google File System. Yeah. And we were like, basically looking at numbers and being like, yeah, we think we can build on top of this. They had a lot of knowledge about how to do search and retrieval. It ended up being that, like, some of the existing systems they had for search and retrieval, they started building the prototype on there, and then that was completely rewritten. That was actually what I got involved in, because I got in there, and there's already a prototype, and then it was completely rewritten. So I was on that, you know, threading side. We decided to have message threading right from the get-go, which is also kind of innovative. That wasn't common in email systems.
+</details>
 
-**Host**: Majoring in mechanical engineering?
+**[Speaker 1]**: 而做邮件线程，我猜后端需要数据结构，还需要存储、摸清读取密集度之类的东西。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And threading, that do have the message thread, which I assume needed data structures on the back, and it needed, like, you know, storage and figuring out the read intensity, those kind of things.
+</details>
 
+**[Speaker 2]**: 对，里面用到了不少 B 树。那大概是我第二次实现 B 树，我现在大概已经实现过十几次了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, you know, there's some B-trees involved in that. I think that might have been the second time I implemented B-trees, and I think I've implemented them like a dozen times now.
 </details>
 
-**Peter Mattis**: 是的，那是我的专业。虽然我之前就有计算机背景，但我当时心想这太傻了，直到我选修了一门计算机科学课程。那门课对我来说简直太轻松惬意了，而其他所有工科课程却让我备受折磨、不堪重负。我当时意识到：“这不对劲，我不适合那个行业，我得转专业。”
+**[Speaker 1]**: B 树和电子邮件线程有什么关系？
+<details><summary>Original English</summary>
+**[Speaker 1]**: How do B-trees relate to email threads?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 就是你得在里面存点东西，比如你有一个线程 ID，一封消息进来后你得去查。当时是用搜索索引把主题或者消息 ID 匹配到对应的线程里。而且 B 树里还做了些别的事，因为我们还要跟踪线程里的未读计数之类的。我现在连所有细节都记不清了，那是老黄历了，2004 年的事。现在是哪一年，2026 年？二十二年前了，记忆都模糊了。但肯定用到了 B 树，还有倒排索引。所有这些代码后来都完全重写了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's just like, you have to, you know, have some storage there, where you have a thread ID, a message comes in, you have to look up. It was using the search index to match actually the subject or the message ID into the thread. And there are some other things taking place in the B-tree as well, because we were keeping track of the unread counts of threads and whatnot. So, you know, I can't even remember all the details now. This is ancient history. This is 2004. What are we in, 2026? Twenty-two years ago, so it's like, left my memory. But there was definitely B-trees. There was also this, you know, inverted index taking place there. All this code has since been completely rewritten.
+</details>
 
-**Peter Mattis**: That specialty, yes. I had done computer stuff before. It felt really silly until I took a computer science course, and it was so easy. Meanwhile, everything else was completely overwhelming. I felt like: "I am not myself here. I don't belong in that industry. Please let me switch."
+**[Speaker 1]**: 经济账是怎么算的？团队里肯定算过提供免费邮箱的经济账——我敢肯定你们算过怎么补贴它，至少别亏得太惨吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What were the economics? Like, in the team, you must have done the economics of being able to offer free email, which, of course, I'm sure you did some maths of like how it could be subsidized, but to like not make a terrible, terrible loss?
+</details>
 
+**[Speaker 2]**: 对对对。我们当时确实在琢磨各种点子。其中一个后来冒出来的点子是：“嘿，也许我们可以在里面放广告。”说起来挺疯狂的，这件事我没参与，是 Paul Buchheit 做的——他后来去 FriendFeed 和 Facebook 做了些很酷的事，我想最后还成了 Y Combinator 的合伙人。但有一天晚上他就觉得，“不，我觉得我可以把我们现有的广告功能抽出来整合进去。”结果效果好到爆，从中长出了一个巨大的业务，真是不可思议。所以我觉得很多时候就是你大概能感觉到什么事能做成，比如：“哦，我们觉得这东西每个用户每年大概会花掉几美元，怎么变现呢？”而且我们不想为此收费。当然最终他们还是收费了，因为有了整套 Google Workspace。但当时我们想得更多的是：“啊，我们能免费做这个吗？哦，看起来经济上能算得过来。”这确实需要一点跃出舒适区的信念。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, yeah. No, I mean, we were kind of kicking around ideas. And, you know, one of the ideas that did come up at some point was, hey, maybe we can put ads on this. And it was one of these crazy things, so I didn't, wasn't involved in this. This is Paul Buchheit, went on to do some cool stuff at FriendFeed and Facebook, and ended up, I think, partnered with Combinator at some point. But he just like, one night, he's like, no, I think I can just take out some of our existing ad functionality and incorporate it in there. And it just went like gangbusters, and there's a huge business that, you know, kind of grew up from that, which is kind of incredible. So, I mean, I think there's a lot of things that it's just like, you kind of have a sense of what could be done. Like, oh, we think this is going to cost, you know, per user, a couple of dollars per year. How do we monetize that? And, you know, we didn't want to charge for it. Eventually, they did charge for it, because you have the whole Google Workspace stuff. But at the time, it was more like, ah, can we do this for free? Oh, it looks like it can be economical, and it took a little bit of a leap of faith.
 </details>
 
-**Host**: 于是你就转到了计算机科学专业。
+**[Speaker 1]**: 那你还记得上线时的情况吗？我之所以问，是因为我记得它是个邀请制系统，不是每个人都能进。我猜这肯定是为了控制预期中的需求，因为你们免费提供了一个以前要收费的东西，很明显会有海量需求。你们当时是怎么考虑的，怎么监控需求、决定放多少人进来？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And do you remember the launch? The reason I'm asking, because I remember that it was an invite-based system, like, not everyone could get in. And I assume that must have been to control the expected demand, because again, you were, you're offering something for free that was paid before, and it was kind of pretty obvious that there would be massive demand. How did you think about it, kind of monitor demand, decide how many people to onboard?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 说实话，那是团队的功劳，我没参与那部分。不过确实，我记得大家当时很担心负载会扛不住。然后有人提出了“嘿，我们应该搞个邀请制系统”的主意。而且这东西还起了双重作用：既限制了增长速度，又激发了大家的兴奋感——“哦，能给我弄个 Gmail 邀请码吗？”我记得当时有人问我，我就说：“行啊，你要多少个 Gmail 邀请码我都给你弄。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: Honestly, this is a team effort, and I wasn't involved in that. I mean, yeah, do you remember being worried about like the load that would happen? And then someone came up the idea of like, hey, we should do an invite-based system. And this also had, like, a pretty dual role, so it kind of constrained the growth, but it also kind of drummed up this excitement. Oh, can get me a Gmail invite. I remember people asking me at the time, it was like, yeah, I can get you as many Gmail invites as you want.
+</details>
 
-**Host**: And so you switched.
+### Google 构建系统：从 Google 2 到 Blaze/Bazel
 
+**[Speaker 1]**: 那做完这个系统之后，你转去做什么了？你的下一个项目是什么？是构建系统吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then after, after you built the system, where did you move on to? What was your next project? Was it build system?
 </details>
 
-**Peter Mattis**: 是的，转系了。
+**[Speaker 2]**: 嗯，是有构建系统。不过我脑子里这些时间线有点搅在一起了，因为做 Gmail 的时候我也在兼职弄那个。Google 当时其实已经有一个庞大的单体代码仓库（monorepo）了，我想他们现在应该还在用。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, there was the build system. I mean, that was kind of all muddled in my mind, because I was kind of doing that part-time when I was doing Gmail as well. At some point, you know, Google actually had this large monorepo. I think they actually still have the monorepo.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 他们现在还在用那个 monorepo。
+<details><summary>Original English</summary>
+**[Speaker 1]**: They still have the monorepo.
+</details>
 
-**Peter Mattis**: Then I switched, yeah.
+**[Speaker 2]**: 他们最初是从 Google 1 仓库开始的，那在我来之前。后来迁到了 Google 2，我刚进 Google 时就是 Google 2。到了某个阶段，我们看到了 Google 2 的吃力之处，它就是一个庞大的单一 Makefile。我想里面可能也有一些子 Makefile，但整体上就是个极其庞大、难以维护的 Makefile。有人来找我说：“我觉得我们能做点什么。”我对构建系统一直挺有兴趣，于是我就为 Google 3 搭了基础。后来有一大群人参与进来，我算是在 Google 3 上做了些初期工作。Google 3 最初的洞见是：“嘿，手写 Makefile 太难受了。”我们引入了叫 build file 的东西，我决定用它来做。它就是一种精简版的 Python 语言，不过当时还是 Python。最后 Gconfig 输出的仍然是一个庞大的 Makefile，但你不需要手写它了。随着时间推移，这东西演变成了 Google 内部的 Blaze。现在里面又关联了一些其他系统，我都不知道变得多复杂了，好久好久没看过了。后来在外部它变成了 Bazel（原文 Basil），还有 Buck，有些人去了 Facebook 之后觉得：“在 Google 那东西太棒了。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: And they started out with the Google one repo. That was before my time. Then they moved on to Google two. That was what was there when I got to Google. And at some point, we saw the strains of Google two, and Google two was just one single monolithic make file. I think it actually had some sub-make files, but it was this, like, really large unwieldy make file. Someone came to me and was like, I think we could do something. I'd had some interest in the build systems. And I, you know, kind of put the foundation in for Google three. There was a bunch of people involved. I was kind of doing like kind of the initial work on Google three. And Google three, the initial insight was like, hey, make files kind of suck to write. We introduced this thing called build files, and I decided to do it. It's just this stripped-down kind of Python language, but it was still Python at that point. And what Gconfig spit out at the end was a monolithic make file, but when you didn't have to write. Over time, this evolved. It became Blaze internally. There's some other systems associated with now. I don't even know how complicated it's got. I haven't seen it for a long, long time. Then that became Basil externally. It became Buck. There's some other, you know, people went to Facebook, and they're like, that was awesome at Google.
+</details>
 
+**[Speaker 1]**: Makefile 或者 make 当时行不通的原因是什么？我们说的是构建性能，还是可维护性、可读性？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What was the reason that make, make files or make didn't really work? Was it, are we talking about build performance? Are we talking about maintainability or readability?
 </details>
 
-### 大学时光与 GIMP 的诞生
+**[Speaker 2]**: 对，我觉得 make 本身用来声明依赖还行，但它有点像汇编语言。你肯定不想用汇编语言去写所有的依赖关系。而且如果你不太清楚自己在干什么，很容易犯错、漏掉依赖之类的。所以 build file 背后的想法是：嘿，你需要表达这些依赖关系，但要在一个更高的抽象层次上，配上更清晰的语义。然后从那里编译成“汇编语言”。后来大家又觉得：“哦，不用编译成那个了，我们可以直接实现那个依赖更新引擎。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, so like, I think make itself is like, it's okay in declaring dependencies, but it's a little bit like kind of assembly language. And you didn't want to write, you know, all your dependencies in assembly language. And if you didn't know what you were doing, it was easy to make a mistake and miss dependencies and whatnot. And so the kind of my, the thought behind the build files is like, hey, you need to express these dependencies, but at a higher level, and just like kind of cleaner semantics associated with it. And from that, you can compile down into the assembly language. And then eventually, folks were like, oh, you don't have to compile down to that. We can just kind of implement, you know, the dependency kind of update engine directly.
+</details>
 
-**Host**: 你在大学时期打造的第一个真正意义上的软件是什么？是在哪个阶段你意识到：“这才是一个真正拿得出手的、令我自豪的完整软件项目”？
+**[Speaker 1]**: 性能提升也就是从那儿来的。因为到了 Google 这种规模——一般来讲我的理解是，Bazel 和 Buck 在大型代码库里之所以这么受欢迎，就是因为它能帮你提升构建性能。它给了你更多可以调节的杠杆，从缓存、智能缓存生成，到显然还有纯粹的性能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then that's where the performance improvements were able to come in. So like, because I Google scale, like, when you have a large read, in general, like, my understanding is that the reason Basil and Buck are so popular for large code bases is it can help you improve your build performance. It gives you a lot more lovers to play around with, from caching, from being smart about cache generation, to obviously just raw performance.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，完全正确。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, that's exactly it. Yeah.
+</details>
 
-**Host**: What was the first software you built in college where you thought, "Okay, this is real software that I'm proud of, a serious software project"? Must have been during your college days.
+### 分布式文件系统 Colossus 与纠删码
 
+**[Speaker 1]**: 所以你当时算是顺手弄了下 build file，做完之后别人接手了。那你下一个主要精力放在哪儿？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you kind of just dabbled and like, okay, I'll make this build file, did that, people took that over. But what was your next main focus?
 </details>
 
-**Peter Mattis**: 那肯定是大学时代。当时我和大学室友选修了一门课，好像是编译原理之类的课程吧，时间过去整整 30 年了，记太不真切了。当时我们觉得那门课程有点枯燥。由于我在高中的最后一年曾做过校刊出版方面的工作，懂得一些电脑图形学排版知识，很想做一个类似于 Adobe Photoshop 那样的软件。
+**[Speaker 2]**: 嗯，我刚才提到了 GFS（Google File System），到了某个节点我们意识到 GFS 有一些局限性，也就是可扩展性瓶颈。因为我一直做 Gmail 的存储系统，其实还顺手弄过另一个没下文的研究型存储系统，就因为做这些，我被邀请加入了 Colossus 的创始团队——Colossus 就是 GFS 的继任者。据我所知，Colossus 现在还在。它在 Google 经历了好几次迭代，算是第二代分布式文件系统。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, so I mentioned GFS or their Google File System, and at some point, we realized that there were some limitations in GFS, scalability bottlenecks, because I've been working on the storage system for Gmail. I actually dabbled in another storage system, you know, kind of a research thing that never went anywhere. But because we're working on that, got invited to participate in like the founding team of Colossus, which was the successor to GFS. And as far as I know, Colossus still exists. It's gone through multiple iterations at Google, but it's like the second generation, you know, distributed file system.
+</details>
 
-于是我们便开始动手实验，最终做出了一个大家都耳熟能详的项目——那就是 GIMP。在开发 GIMP 的过程中，我完成了大量的图形界面工作，并构建了 GTK 图形库，后来它演变成了一个极其庞大的生态系统。
+**[Speaker 1]**: 那 Colossus 是什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So what is Colossus?
+</details>
 
-非常有趣的是，大学毕业后我就彻底放手了这个项目，大学第一年后我就基本没有再深入参与过它的维护。但直到今天，人们依然因为 GIMP 而认识我，这成了我职业生涯中一段极为奇妙的印记。
+**[Speaker 2]**: 对，当我说分布式文件系统时，在外部你可能会想到像 S3 那样的东西。有点像对象存储（blob storage）。它是扁平命名空间，有点像 S3，你给它起名字，有一点点层级结构，但非常有限。但它不像 POSIX 文件系统，没有完整的目录树，甚至没有完整的权限系统。很多那些东西都是后来才加的，文件也不是存在你本地机器上的，外面有一个服务存着所有文件。它们把数据写到硬盘上，或者现在是 SSD，你的客户端去访问它。而且一切都是有副本的，所以就算有什么崩溃之类的，你也不会丢数据。我不知道 S3 是什么时候开始用纠删码（erasure coding）的，我们在 Colossus 里就用了纠删码，那算是个挺大的突破。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, so when I say distributed file system, externally, you might think of something like S3. Kind of blob storage. It had a flat namespace, kind of like S3, you give names, and there's like a minor hierarchy there, but it's like very limited. But it's not like a POSIX file system. So you don't have the full directory hierarchy. You didn't even have the full kind of permission system. A lot of that stuff got added later, but the files are not stored on your local machine. There is a, you know, kind of a service out there that has all the files. They're writing it down to their hard drives, or now SSDs, and your client can access that. And it's all replicated, so if there's any crashes and whatnot, you're not losing your data. I don't know when, at some point, S3 got erasure coding. We did erasure coding in Colossus. That was kind of a big breakthrough.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 用的是哪种编码？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What, which coding?
+</details>
 
-**Peter Mattis**: Well, it had to be college. I had this course with my roommate in college. What was it—a compiler course? I don't quite remember, it was 30 years ago. We were a bit bored with it. I had worked on high school journalism in my senior year and knew about computer graphics, and I wanted to make something like Adobe Photoshop. So we simply started experimenting, and we built what many people know today: it was called GIMP. With GIMP, I did a ton of work on the GTK graphics library. From there, it evolved dramatically. What's very interesting is that after college, I walked away from it. I was not very actively involved after that first year out of college, yet people still know me for it, which has been an interesting recurring theme throughout my career.
+**[Speaker 2]**: 我们用的是 Reed-Solomon（原文 Rees-Solomon）。对于不熟悉纠删码的听众来说，你可以这样想：我想存副本。硬盘里有个叫 RAID 的东西，就是我其实不需要存完整的副本——如果拿 A 和 B 做异或（原文 X form），我就能得到第三份这样的数据，而且还有越来越复杂的版本。Reed-Solomon 算是——我想现在应该有更好的编码了，但它是比较著名的一种方法。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We used Rees-Solomon. So for the audience who's not familiar with erasure coding, you might think of like, I want to have replicas. And there's this thing in hard disks called RAID, where it's like, I don't actually have to have full replicas. I can actually, you know, if you take A plus, A and B, you can X form together, and then you can have this kind of third kind of version. And there's more and more complicated versions of that. Rees-Solomon is kind of, you know, I think there's actually better codes now, but it's like one of the known ways to do this.
+</details>
 
+**[Speaker 1]**: 著名的方法之一，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: One of the known ways, yeah.
 </details>
 
-**Host**: 当你着手开发 GIMP 时，你心里想的是：“好吧，我要做一个类似 Photoshop 的工具”，你当时是否抱着一种初生牛犊不怕虎的执拗？那时你并没有在大学系统学过图形学，对吧？完全是凭自己的摸索：如何构建渲染引擎、绘图系统、数据结构等等，全靠你自己搞清楚？
+**[Speaker 2]**: 对，而且我们得在内部开创性地摸索：怎么才能让它在分布式文件系统里真正跑起来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, and we had to, you know, kind of pioneer internally, like, oh, how are we going to actually make this work in distributed file system?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 你们当时关注的是延迟，还是更高效地存储数据？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Were you focused on latency, on being able to store data more efficiently?
+</details>
 
-**Host**: When you started GIMP, thinking "I'm going to make something like Photoshop," were you being as stubborn as possible? That wasn't what you were learning in college classes, right? It was just you figuring out how to build a graphics rendering engine, drawings, data structures, and all that kind of stuff, right? You had to figure it all out.
+**[Speaker 2]**: 是更高效地存储。在 GFS 里有不同的成本考量，你不是存一份或者两份，而是存三份，三副本（triplication），也就是得用三倍的存储空间。用了 Reed-Solomon 之后，你可以把这个开销降得低很多。我随口记不清我们当时用 Reed-Solomon 具体是什么参数了，我想大概本质上是两倍，但你同时还获得了冗余度。所以它既更小，冗余度又更高。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's storing it more efficiently. So in GFS, and there's varying costs, where it's like, well, you're not storing two copies, or one copy of your data, or two copies, storing three, tripllication. Three times as much storage you're having to use. And with Rees-Solomon, you can get that down quite a bit lower. I can't remember offhand exactly what are, what we use for Rees-Solomon. I think it was like essentially two X, but you get that with also the redundancy too. So it's like, it's smaller and redundancy is higher.
+</details>
 
+**[Speaker 1]**: 因为最朴素的做法是，如果你说“好，我想把数据在三个地方存副本”，那你就拿三个节点、三台物理机器，然后说“副本一、副本一、副本一”，三个地方都有了。太好了，炸了一台我还有两台。而你的意思是，这个算法可以让你不用存三倍的数据，而是存两倍的数据，巧妙地切分到各个机器上，或者也许还能更低，但依然能做到“哦，其中一台炸了，我还有全部数据”，因为切分得足够好。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So because, because I guess the naive thing, if you're saying, all right, I want my data to be replicated at three places, you take three nodes, three machines, physical machines, and you say like, copy one, copy one, copy one, I have it three places. Great, if one explodes, I still have two. Wonderful. And then you're saying that the, you know, the algorithm here is you could take not three X of data, but two X of data, split it smartly across machines, or maybe you could take it to the lower, and you still have the thing where like, oh, one of them explodes, I still have all my data, because it's split enough.
 </details>
 
-**Peter Mattis**: 是的，全靠自己摸索。我记得当时尝试翻阅了各种能找到的技术文档，我和室友一起通读论文和参考书，努力把所有机制都搞明白。这正是那种“如果你预先知道有多难、要付出多少代价，你根本就不会开始”的事情。
+**[Speaker 2]**: 完全正确。如果你想从高层次上理解一个心智模型，本质上就是：你可能想说“我想给这份数据留八份副本”，或者我想——随口记不清了——S3 可能用的是九份，他们公开讲过这个。你有九块数据，但其中任意五块都能用来重建出完整数据。这意味着你可以丢掉任意四份，依然能把数据重建出来。而且很多时候，前五块就是原始的副本，另外四块是校验块（parity）。有些细节我忘了，从脑子里溜走了，但大概就是这么个思路。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's exactly right. And like, kind of the mental model, you know, if you just want to understand at a high level, which is essentially, you might want to say like, I want to have eight replicas of this data. Or I think, I can't remember offhand, I think S3 might use nine. They've actually talked about this publicly. You have kind of nine chunks of data, but any five of those chunks can be used to reconstruct it. And what this means is you can lose any four copies, and you can still reconstruct your data. And oftentimes, it's more like, you know, the first five chunks are exact replicas, and the other four are kind of parity ones. I've kind of forgotten some of the details. It's escaped my mind, but it's along this line.
+</details>
 
-要达到那种工程复杂度，如果你一开始就清楚知道需要跨越多少难关，你可能早就被吓退了。但一旦你启动了它，它就会像滚雪球一样不断壮大，越做越多。有时回头看，会感叹“这真的太酷了”。
+**[Speaker 1]**: 但一旦你想出了一个算法，你就能证明这个算法是管用的，对吧？我知道在软件工程里数学和算法现在有点不时髦了，但在这个场景下这真的很重要，因为一旦你能证明这个算法管用，它就真的管用。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But, but when you come up with an algorithm, you can then prove that this algorithm will work, right? Like, this is a little bit like, I know in software engineering, like, maths and algorithms are a bit out of fashion. But in this case, this is really important, because once you, once you can prove it that this algorithm works, it will work.
+</details>
 
-不过这里还有一个鲜为人知的有趣小插曲。我以前可能提到过，当时我们开发到了一个阶段，决定正式对外发布代码。在那个年代，大家都在 Usenet 新闻组里交流发帖，讨论各种图形学和开源项目。我记得就在我们计划发布 GIMP 第一个版本的前几周，突然有人在新闻组里发帖说：“我正在开发一个全新的图形处理软件”，并且列出了功能清单，其能力几乎与 GIMP 不相上下，甚至列出了更多高级功能。
+**[Speaker 2]**: 它确实管用，而且背后的数学是伽罗瓦域（Galois fields），比如 GF2 之类的东西。我甚至不懂那个，我从来没真正完全理解过它背后的数学。我一直后悔大学里没多学点数学，但你其实不需要自己去推导。Reed 和 Solomon 已经证明了这东西怎么工作，对吧？我想那是上世纪七十年代的事，跟通信网络有关。所以你只要拿来用，借助那方面的专业知识，然后去做背后的所有工程实现，让它在存储系统里跑起来就行了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It will work, and, you know, it's like, the math behind here is like Galois fields over like GF2, something like that. I don't even know that. I never actually understood the full math behind it. I always regretted not doing more math in college, but you didn't have to. You like, read in Solomon, proved how this worked, right? I think it's like back in the 1970s, something associated with like communication networks. So you just take that and, you know, kind of use that expertise, but leverage that and have to do all the engineering behind it to make it work in a storage system.
+</details>
 
-我们当时看到那个帖子，心都凉了半截，心想：“糟糕，被抢先了，太让人沮丧了。”但转念一想，我们已经倾注了这么多心血，而且过程非常享受，那就还是坚持把我们的版本发布出去吧！
+**[Speaker 1]**: 那构建像 Colossus 这样的分布式存储系统时，除了“好，你想以一种有韧性又高效的方式存储数据”之外，还有哪些需要解决的问题？我想到的是比如分片和再分片，或者元数据很重要之类的事情。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then when building a distributed storage system like Colossus, what were other things beyond, okay, you want to store data in a resilient but efficient way? What were other things that, problems that you needed to solve? I'm thinking things potentially like sharding and resharding, or metadata being important, those kind of things.
+</details>
 
-于是我们正式发布了 GIMP。而出人意料的是，从那之后，新闻组里的那个竞争者就彻底销声匿迹、音信全无了。
+**[Speaker 2]**: 尤其是对于 Google 想要运营的规模来说，GFS 有个可扩展性上限。我记得是一个 GFS 集群里能有一千台机器，算是——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Particularly for the scale that Google wanted to operate at, GFS kind of had this scalability limit. I believe it was like, you know, you could have a thousand machines in a GFS cluster and a kind of
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 这听起来已经挺大了，不过放到今天又显得小得离谱，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Which I guess sounds big until, until like today, it's kind of ridiculously small, right?
+</details>
 
-**Peter Mattis**: Exactly. I remember trying to read whatever documents we could find back then. My roommate and I reviewed docs, and we were just trying to figure it all out. It's one of those things where, if you knew beforehand how much effort it would take, you never would have started. To take on that level of work, if you truly understood what it entailed, you wouldn't touch it. But once you start, it grows like a snowball, getting bigger and bigger, and at times you think, "This is truly amazing." But there's an amusing, little-known story. I might have mentioned it before, but it's simple: we reached a point where we decided we should release it publicly. Back then, there were newsgroups where people posted about various topics, including graphics. A couple of weeks before we planned to release the first version of GIMP, someone else showed up and said, "I'm working on this graphics program," and described what it could do—matching GIMP and claiming even more. We were just like, "Oh, this is terrible." But we decided to keep going and finish our work because it was fun. Then we released GIMP, and after that, complete radio silence from that other guy.
+**[Speaker 2]**: 对大多数人来说听起来很大。但 Google 说：“不行，我们需要扩展到一万台机器。”而且有一些瓶颈：GFS master 是个单节点，有点成瓶颈了。我们就想：“啊，我们需要一个分布式 master 来存储所有对象的元数据。”而 Google 当时恰好有一个叫 Bigtable 的系统，所以 Colossus 把这些元数据存在了 Bigtable 里。我既有点自豪又有点尴尬的一个设计选择——但后来确实行得通——就是我们当时决定用 Bigtable 来存 Colossus 的元数据。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It sounds big for most people. And then Google was like, no, we need to have the scale up to 10,000 machines. And there's some bottlenecks. There's this GFS master as a single node, and it was a bit of a bottleneck. We're like, ah, we need to have a distributed master to store the metadata for all the objects. And Google at the time happened to have this system called Bigtable. And so Colossus stored this metadata inside Bigtable. And one of the things that I'm kind of proud and like, kind of like, also, you know, a little bit embarrassed by, one of the design choices I went down, but actually worked out, is we wanted to use Bigtable for the metadata for Colossus.
+</details>
 
+**[Speaker 1]**: 元数据呢，照顾一下我们这些不太懂分布式系统的人，分布式文件系统里的元数据是什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And the metadata, just for those of us not as into distributed systems, what is the metadata in a distributed file system?
 </details>
 
-### 创业者的心智模型：直面竞争与执行力
+**[Speaker 2]**: 就是文件名，还有每个文件——文件会被切分成块（chunk），当时是多大来着，64 MB 一块？——你得记录每个文件对应的块列表。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it's like the names of the files, and for each of the files, the files are broken into chunks. What were they, sixty-four megabyte chunks? And then you have to have the list of chunks for each file.
+</details>
 
-**Peter Mattis**: 我从这件事中汲取到了一个极其重要的教训：在任何时候，世界上总会有其他人在做着和你相同的构想。你绝不能因为别人抢先发表了声明或概念，就放弃自己的项目。仅仅口头宣传是产生不了任何实际成果的。
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
 
-在商业和市场营销中，我们经常听到类似的焦虑：“要是别人抢先一步夺走了所有的荣光怎么办？”我其实至今都不知道那个发帖者身上到底发生了什么，但这个教训深深烙印在我的脑海中。
+**[Speaker 2]**: 然后 master 得定期扫描这些信息，做修复工作。当然元数据不止这些，但大概就是这么回事。所以我们想让 Colossus 用一个可扩展的服务 Bigtable 来存元数据。而 GFS 最大的用户就是 Bigtable，所以我们又想让 Bigtable 跑在 Colossus 之上。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And then you have to periodically, you know, the master has to be scanning over this and doing repair, repair work. And, you know, but there's more metadata in that, but that's in a nutshell. So we wanted Colossus to have this, you know, kind of scalable, you know, service, Bigtable, to store its metadata. The biggest user of GFS is Bigtable, so we want Bigtable to work on top of Colossus.
+</details>
 
-哪怕你未来看到各种宣传通告，看到有人高喊“我正在做这个全套系统”，如果你心里犯嘀咕：“有人已经在做了，那我还是回去做点别的吧”，那么 GIMP 就永远不会诞生了。
+**[Speaker 1]**: 所以你们遇到了循环依赖？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you had the circular dependency?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，就是个自举（bootstrapping）的问题，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, there's a bootstrapping thing, right?
+</details>
 
-**Peter Mattis**: I took away a valuable lesson from that: someone else is always working on your idea. You shouldn't be discouraged or back off just because they announce it ahead of time. Nothing came of his announcement. In marketing, you often hear worries like: "What if they steal our thunder?" I never found out what actually happened to him, but the lesson stuck with me. If you read an announcement where someone claims, "I'm doing all of this," and you think, "Someone's already done it, I'll go do something else," then GIMP never happens.
+**[Speaker 1]**: 自举，对哦，没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Bootstrapping, yeah. Oh, yes.
+</details>
 
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
 
-**Host**: 说的太对了。尤其在审视当今的初创生态时，这种现象随处可见。无论你的点子听起来多么新颖，你总会遇到竞争。
+**[Speaker 1]**: 先启动哪一个？你得在什么地方先 mock 一下，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Which one starts up? Like, you need to mock something somewhere, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，当时实际的运作方式是这样的——后来他们已经替换掉了，因为这只是用来起步、利用现有东西的办法，最终总会摆脱掉——当时有一个基础版的 Bigtable，那个 Bigtable 不用 Colossus；然后 Colossus 用那个 Bigtable；再然后普通的 Bigtable 跑在 Colossus 之上。这套东西稳定运行了好多年，我甚至不知道他们什么时候把它去掉的，总之在某个时间点去掉了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, no, I mean, the way it actually worked at the time, and they've since replaced this, you know? Because this is like the way to get started and leverage what you have, and eventually you kind of get rid of it. But there is the kind of a foundational Bigtable. That Bigtable didn't use Colossus. There's the Colossus using the Bigtable, and then there's the normal Bigtable sitting on top of Colossus. And it all worked for years, so I don't even know when they got rid of that. They got rid of it at some point, but that was
+</details>
 
-**Host**: That's right. Especially looking at startups today, that's exactly how it feels. Whatever you want to do, explain it, right?
+**[Speaker 1]**: 不过听起来你可以做一些能用很久的“临时补丁”（hacks），明知道它们是补丁，但它们能让你先跑起来，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: But I guess it sounds like you can make like hacks that go really long, knowing that they're hacks, and they get you off the ground, right?
+</details>
 
+**[Speaker 2]**: 能让你先跑起来，对吧？因为如果当时我们非得从头实现那层 Bigtable，只会拖慢 Colossus 建成的进度。
+<details><summary>Original English</summary>
+**[Speaker 2]**: They get you off the ground, right? Because if we had to like, you know, implement that kind of Bigtable layer from the get-go, would it just delay how long it took to get, you know, Colossus built?
 </details>
 
-**Peter Mattis**: 我给很多创业者的建议也是如此：在这个世界上，任何看似独一无二的想法，几乎在同一时刻都有十来个人也想到了；甚至可能已经有几个人开始着手推进了。但绝大多数人仅仅停留在想法阶段，根本无法跨越执行的鸿沟。
+### 硬件演进、延迟与“光速数字”
 
-所以，当你听说别人正在做着和你一模一样的事情时，很可能确实如此。我们现在公司做的一些非常酷的技术方向，我敢肯定市场上绝对有竞争对手也在暗中探索。关键在于坦然理解并接受竞争，享受竞争带来的推动力，而不是陷入恐惧。
+**[Speaker 1]**: 像 Colossus 这样的系统让我印象深刻的一点是，它承诺——虽然这是 Google 内部的，但即便是外部的分布式文件系统也会承诺——高吞吐、高可用和低延迟。对我来说这总有点矛盾：以我有限的知识，我觉得自己大概也能搭一个分布式文件系统，要么高吞吐但高延迟，因为每次写东西都要写到所有副本上。你刚才已经提到了一种技术，但你们是怎么调和的？怎么在有复制机制的情况下，同时实现低延迟和高吞吐？
+<details><summary>Original English</summary>
+**[Speaker 1]**: One of the things that strike me about a system like Colossus is it promises, or this was internal to Google, but even distributed file systems that are external, they will promise high throughput, high availability, and low latency. And to me, it's always a bit conflicting of like, well, it's pretty easy to, I guess, build a distributed file system with my limited knowledge. I could probably do something where I have either high throughput but high latency, because whenever I write something, I write it out to all the replicas. You already like, like, mentioned one technique of doing it, but how did you kind of reconcile? Like, how did you get like low latency while you have high throughput, while you also have a replication going on a file system?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 嗯，这些分布式文件系统的延迟其实并不是超级低。尤其是当它们跑在机械硬盘上的时候——当时 Colossus 就是，S3 也是——你确实能感觉到延迟。所以像 S3 是个高性能系统，Google GCS（Google 的竞品，建在 Colossus 之上）也是高性能、吞吐量惊人，但首次读取的延迟大概在 20 到 30 毫秒，这受限于硬盘延迟。如果你把它放在 SSD 上，延迟会更接近 SSD 的延迟，但其实还达不到最先进的 SSD 延迟。这正是我们行业里一直在发生的疯狂事情：硬件变快了多少。从机械硬盘读取，现在大概 5 到 10 毫秒，我们根本不碰机械硬盘了。通过 NVMe 从 SSD 读取，30 微秒、50 微秒。微秒啊，1 毫秒等于 1000 微秒，所以差距巨大无比。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I mean, these distributed file systems, I mean, the latency isn't super low. In particular, when they're running on hard disks, which Colossus was doing at the time, which S3 does, you actually notice the latency. So like, S3 is a high-performance system, Google GCS, the competitor from Google, which is built on top of Colossus. It's high performance, has incredible throughput, but the latency is like twenty to thirty milliseconds for first read, and that is bounded by your hard disk latency. If you put it on SSD, it gets down to closer to SSD latencies, but not actually kind of the state of art SSD latencies, which is kind of the crazy thing that's been happening in our industry. It's just like, how much faster the hardware's been getting. Reading it from a hard drive, maybe five to ten milliseconds nowadays, and we never touch hard drives. Reading from SSD over NVMe, thirty microseconds, fifty microseconds. So that's a microseconds, there's a thousand microseconds in one millisecond, so we're talking like a huge, huge difference.
+</details>
 
-**Peter Mattis**: The advice I give people is: as unique as you think you are, in this world there are roughly a dozen people thinking the exact same thing. And probably a few of them are actively working on it. But most people never execute beyond the idea phase; they just can't bring it to life. So when you hear that someone else is working on your exact idea, they probably are. We're working on some very cool things at my current company, and I can guarantee competitors are working on them too. You just have to know what competition feels like, embrace that aspect, and enjoy it rather than fear it.
+**[Speaker 1]**: 嗯，现在有一些创业公司或基础设施公司开始利用这一点，加一层 NVMe，不管是不是预测性地把数据拉上来。但就像你说的，当物理现实改变时，你可以在它上面构建应当充分利用它的系统。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, there are now startups or infrastructure companies that are starting to take advantage of the fact that they can, they can have an NVMe layer. And they, they, they pull things up either predictively or not. But as you say, like, when the physical reality changes, you can build systems on top of it that should take advantage of it.
+</details>
 
+**[Speaker 2]**: 是的，绝对如此。不管怎样，SSD 让磁盘快了太多，网络也快了太多。Google 或 Amazon 数据中心里的可用区内（intrazone）延迟低得简直疯狂。我们建 Colossus 的时候可不是这样，我甚至记不清具体数字了，那时候一次网络往返得要几毫秒？现在同一个可用区内已经降到 100 微秒了？我看着这些数字就觉得，天哪，做硬件的家伙们干得真不错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, absolutely. Anyhow, the disks are so much faster with SSDs, the networks are so much faster. I mean, just kind of crazy how fast like the intrazone latencies are at a Google or Amazon center. And it wasn't like that, but when we were building Colossus, you know? I can't even remember what the numbers were, but milliseconds to do a network round trip? And now it's down in, you know, a hundred microseconds within a zone? I mean, I just look at these things, and I'm like, holy crap, you know, the hardware guys have really done a good job.
 </details>
 
-### 初遇谷歌与拒绝早期录用
+**[Speaker 1]**: 对，有时候我觉得我们的软件应该感觉起来干脆利落得多。确实有些软件很利落，但有时候我忍不住怀疑，我们是不是对各种抽象层太自满了，或者甚至没做过这种“餐巾纸估算”。TurboBuffer 的 Simon Erickson 讲过这个“餐巾纸估算”（napkin math），就是说，好，这是硬件的理论极限——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, sometimes I feel that our software should feel way more snappy. And there are some snappy software, but sometimes I almost wonder if we're getting too complacent with all the abstractions, or we're not even doing this like napkin maths. Simon Erickson at TurboBuffer talks about this napkin math word, like you, it was like, all right, here's the theoretical limitation of the hardware.
+</details>
 
-**Peter Mattis**: 大学毕业后不久，我加入了另一家初创公司。当时谷歌的拉里·佩奇或者谢尔盖·布林——我记得大概率是谢尔盖——甚至早期版本的 Google 徽标都是用 GIMP 制作的。所以他们很早就知道我们的存在。
+**[Speaker 1]**: ——从 SSD 读取大概是，我不知道，30 微秒。然后怎么去构建一个尽可能接近这个极限的系统，而不是反过来想：“好吧，人类能察觉到 20 毫……100 毫秒，我们就围绕那个来建。”
+<details><summary>Original English</summary>
+**[Speaker 1]**: Reach from SSD might be, I don't know, thirty microseconds. And then like, how can I build a system that is as close to this as possible as opposed to the other way around saying, okay, like, you know, a human will notice like twenty milli- like a hundred milliseconds, let's build around that.
+</details>
 
-不知通过什么渠道，他们找到了我的联系方式，并邀请我到谷歌面试。那是在 2001 年，当时谷歌才刚刚创立三年。然而，在拿到录用机会后，我却说了“不”。
+**[Speaker 2]**: 对对对。有时候你做架构设计时确实需要考虑人类可感知的延迟。但很多时候，当你处理存储系统层——我认识在 TurboPuffer 工作的 Simon，他们那儿干得很棒——你得考虑机器的规模和机器的速度，那比人类感知快得多。比如人类大概能容忍 100 毫秒的延迟，或者如果你打游戏，可能需要每 4 毫秒一帧的帧率。但机器想要的速度比那快得多得多。Simon 叫它“餐巾纸估算”，我叫它“光速数字”（speed of light numbers）。而且有时候真的是光速在卡你的脖子：跨可用区延迟、跨地域延迟，那是光纤里的光速。想听一个有点疯狂的事实吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. And sometimes like when you're architecting something, you need to think about the human kind of perceptible latencies. But oftentimes, when you're dealing with the storage system layer, you know, I know Simon working at TurboPuffer, they're doing great stuff over there. You have to think about the machine scale and the machine speed, which is a lot faster than human perception. Like a human can tolerate maybe a hundred milliseconds of delay, or if you're playing a game, maybe you need to have like, you know, frame rates of like every four milliseconds. But the machine wants much, much faster than that. Simon says napkin math, I call this speed of light numbers. And like sometimes it's literally the speed of light bottlenecking you. The cross zone latencies between zones, cross region latencies, it's speed of light and fiber. You want to hear a kind of crazy fact?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 我最爱听疯狂的事实了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I love hearing crazy facts.
+</details>
 
-**Peter Mattis**: So, a bit after college, I was at another startup. Larry and Sergey from Google—I'm pretty sure it was Sergey—in fact, early versions of the Google logo were made using GIMP. So they knew of us. Somehow, one of them tracked me down and invited me for an interview at Google. This was back in 2001, when Google was about three years old. And I said no.
+**[Speaker 2]**: 把数据包传遍全球最快的办法，是把它发到太空里。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The fastest way to send packed data across the globe is to send it into space.
+</details>
 
+**[Speaker 1]**: 是因为光速在真空中更快吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Is it because the speed of light is faster in vacuum?
 </details>
 
-**Host**: 你竟然拒绝了？你当时完全可以顺理成章地加入啊。
+**[Speaker 2]**: 快不少。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Quite a bit faster.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 或者说，那也不是完全的真空。不会吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Or, well, it's not full vacuum. No way.
+</details>
 
-**Host**: You didn't have to say no! You said no?
+**[Speaker 2]**: 真的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
+**[Speaker 1]**: 所以你能覆盖更远的距离。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So, so you cover a higher distance.
 </details>
 
-**Peter Mattis**: 是的，我拒绝了。当时我脑子里的盘算是这样的：谷歌的办公室在山景城（Mountain View），而我住在旧金山市区，我实在不想每天长途通勤去那里上班。于是我选择留在了旧金山的一家初创公司工作了一年。
+**[Speaker 2]**: 对，我觉得具体做法是你把它笔直往上发。然后用星链（Starlink），你笔直往上发，在星链卫星之间弹来弹去，再发到另一边下来。所以你要尽快让它飞出大气层。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, you actually, I believe the, the way to do this, you send it straight up. And then with Starlink, you send it straight up, you bounce it around between Starlink, you send it down to the other side. So you want to get it out of the atmosphere as quickly as possible.
+</details>
 
-后来那家初创公司发展陷入停滞，根本走不通。就在那时，谷歌再次给我打来了电话，问我：“嘿，你愿意重新回来面试聊聊吗？”我回答说：“当然可以。”
+**[Speaker 1]**: 但如果我们谈到光速，这里面还有数字化转换的过程，你得计算那个系统处理和执行要花多久。可你的意思是，就算考虑进去，只要做得好，它还是比通过光纤发射更快。光纤会减慢光速，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: But now, if we're ever talking with speed of light, this will also go, there's like a digital transformation happening. So you would need to calculate how long it takes for that system to, to process and do it. And, and but you're saying that even if you do this like really well, it will be faster than beaming it through an optical cable. And an optical cable slows down the speed of light, right?
+</details>
 
-但他们当时告诉我：“我们无法再为你提供像三年前那样丰厚的原始股票期权待遇了。”我说：“没问题，我明白。”
+**[Speaker 2]**: 对对对。光速只有在真空中才是光速，在任何其他介质里都会变慢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, yeah. The speed of light is, is only the speed of light in vacuum. In every other medium, it's slower.
+</details>
 
-虽然我已经记不清具体差了多少倍，但我至今依然清晰地记得第一次面试时他们开出的期权数字。如果我一开始就接受了，那笔财富无疑会极其惊人。
+**[Speaker 1]**: 我之前深入研究过对冲基金行业，他们没告诉我具体细节。他们说确实用到了卫星、微波之类的一些东西，但不会告诉你详情，因为那是他们的看家本领。不过我怀疑他们可能找到了更快的办法，而且我觉得这大概也算半公开的秘密，只是细节他们不会透露。所以他们大概就是在往太空里弹信号。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I was talking, I did a deep dive on the hedge fund industry and they didn't tell me exactly. They said that they do use satellites and microwaves and some of these things that they will not tell you because, you know, this is their thing. But I had a suspicion that they might have found a faster way. And I think this is like somewhat well known, but the, the details they're, they're not going to get into because again, that, but like, yeah. So they're probably bouncing stuff in space.
+</details>
 
-不过话说回来，我后来的回报也已经相当不错了。我不是那种怨天尤人的人，但这段往事每每回想起来，都会感叹人生选择的奇妙。
+**[Speaker 2]**: 对对。高频交易里他们做的一件事，比如在纽约和芝加哥之间，距离其实还没远到值得发上太空，他们在那儿用的是微波束。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. So I mean, one of the things that they do in the high frequency trading is like between New York and Chicago. It's actually not far enough distance wise to make it worthwhile to send it in space. They were doing microwave beams there.
+</details>
 
-在更早的时候，红帽（Red Hat）上市时，由于 GIMP 的开源贡献，他们实际上给许多开源社区贡献者提供了定向配售股票（Friends and Family IPO allocation）。这让我赚到了人生的第一桶金。虽然数额绝对值不算天文数字，但对于刚走出大学校门的我来说，那是一笔极其关键的资金支持。因此，我在大学刚毕业那段日子过得非常体面。我也正是借着开发 GIMP 赚到的这点底气，买下了自己想要的东西，开启了后续的工程师生涯。
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 不过如果你真想更快，就得在它们之间建个真空管道来发信号，也许他们就在这么干呢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: But I mean, if you really want to get faster, you need to build like a vacuum to you between them and it's like send a, and maybe they're doing that.
+</details>
 
-**Peter Mattis**: Yes, I said no. Here was my calculus at the time: Google was down in Mountain View. I lived in San Francisco and didn't want the commute to work. So I went and worked at another startup for its first year. As it turned out, that company went nowhere. Then Google called me back and asked, "Hey, would you like to re-interview?" I replied, "Of course." They warned me: "We can't offer you the same stock options we offered before." I said, "Understood." I don't recall the exact math now, but I still remember the numbers from the initial offer. Obviously, it would have amounted to significantly more money if I had joined at the start. But I still did very well. I'm not one to complain, but whenever I recall this, I think, "Yeah, that turned out to be quite a story." Similarly, when Red Hat went public, they offered a Friends and Family IPO share allocation to many open source contributors. We were offered shares, and I made some money. While it wasn't a massive fortune, right after graduating college, it was a meaningful cushion. So I came out quite well, and working on GIMP made me realize: "Oh, I can actually afford things."
+**[Speaker 1]**: 也许他们真在这么干。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Maybe they're doing that.
+</details>
 
+**[Speaker 2]**: 对。不过我觉得现在的性能之所以这么让人着迷，是因为你在性能方面得关注的层级太多了，这个兔子洞深不见底。你几乎肯定是在多线程系统上跑程序，对吧？然后你会想：“哦，我需要一个多线程程序，我需要在里面做同步。”其实如果你能尽量避免同步，就能拿到最好的性能。一部分是无锁编程，但另一部分是把结构安排好，让你根本不需要锁。你还需要关心处理器缓存。CPU 上面有一整套缓存体系，你可以把寄存器也当成缓存，然后有 L1、L2、L3，一直到内存再到磁盘。你得关注所有这些层级。如果你这么做了，性能就会好得多；如果你忽略它，觉得“哦，我不管什么缓存访问，我就到处乱访数据”，你的程序就会慢得多得多。有些人对此极其关注，比如高频交易行业，他们整天都在研究这个；而很多其他地方根本没人管，于是你就看到硬件或软件的性能在一点点退化。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. But I mean, the thing that I think is like just kind of awesome about performance nowadays is, I mean, there's so many layers you have to be paying attention to in terms of performance. That the rabbit hole just goes so deep there. You're almost certainly running on multi-threaded systems, right? And you're like, oh, I need to have a multi-threaded program. I need to have synchronization in there. Well, you get the best performance if you just kind of avoid the synchronization. And part of this is lock-free programming, but part of it is arranging so you don't need locks at all. You need to carry about your processor caches. And there's this whole like kind of setup of caches above the CPU. Like you can think of registers as a cache and you have L one, L two, L three, even your memory and onto disk. And there's just, you have to pay attention to all those levels. And if you do, your performance is way better. And if you ignore it, and you're like, oh, I'm not worrying about kind of, kind of, you know, kind of the cache accesses, I'm just accessing data all over. Your program will just be way, way slower. And some folks pay a ton of attention to this, the high frequency trading. I mean, they do this all day long and, and so many other places, like no one pays attention to it. And you get this kind of gradual degradation of the, the performance of the hardware or the software.
 </details>
 
-<!-- chunk 2/8 -->
+### 底层数据结构：用 B 树替代 STL map
 
-### 加入 Google 与 Caribou 项目：Gmail 的秘密诞生
+**[Speaker 1]**: 我还想再多聊一点底层的话题，不是光速，而是底层数据结构和编程语言特性。你对标准库做过一些贡献，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I did want to talk a bit more about low level stuff, but not about the, the speed of light, but low level data structures and programming language features. You made some contributions to the standard library, right?
+</details>
 
-**主持人**: 像 Photoshop 和 GIMP 这样的工具，能为人们带来积极正面的影响，能够使用它们是一件非常棒的事。这就是它的本质——面向所有人的免费软件。回想那个时候，我是谁？当时的软件生态和今天完全不同，如今免费和开源软件已经非常普及了。
+**[Speaker 2]**: 嗯，做过一两个，算不上完全的标准库。我就是一直对数据结构特别着迷。这真的很酷。我觉得一般的算法也很酷，比如排序算法，它们就很棒，你大概能把插入排序解释给所有人听。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I've done a couple, not quite standard libraries. So, uh, I mean, I just like have been always fascinated by data structures. It's kind of awesome. I mean, I, I think just the algorithms in general, you just like sorting algorithms, they're just kind of awesome. You could probably explain, you know, insertion and sort and, you know, to kind of every.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 那你能把快速排序也解释清楚吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Could, could you explain quick sort as well?
+</details>
 
-**Interviewer**: Tools like Photoshop and GIMP, and things like that—I was really into using this opportunity to make a positive impact. That was the essence of it: free software for everyone. You know, back then, who was I? Software at that time versus today was so different; free and open source is common today.
+**[Speaker 2]**: 快速排序稍微难一点。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Quick sort's a little bit harder.
+</details>
 
+**[Speaker 1]**: 对，就是这个道理。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right, that's the thing.
 </details>
 
-**Guest**: 是的，没错。而且更重要的是，我学会了编程，如今成为了一名优秀的软件工程师与程序员。之后，我第二次加入了 Google。
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 不不，但它挺巧妙的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: No, no, but, but it's a smartphone.
+</details>
 
-**Guest**: Yes, yes. And furthermore, that was where I learned how to program, becoming a good engineer and programmer now. And then I joined Google for the second time.
+**[Speaker 2]**: 对。然后你就会到达这种层面：“哦，等等，有某个非常聪明的人想出了这个。”我以前在 Google 顺手做过的一件事是：有位同事来找我说：“你知道吗？我们到处都在用 STL map 结构。”而 STL map 结构是一棵平衡二叉树——我记不清是红黑树还是很多计算机系大学生实现过的其他平衡算法了。他来找我说：“我觉得我们能做得更好，因为这里其实有缓存问题。你每往下遍历一个节点，就会跳到一条不同的缓存行。”他当时在考虑用别的东西，比如跳表（skip list），那也是个非常非常棒、大家都应该了解的数据结构。但到了某个节点我觉得，其实这更像是 B 树。我之前已经实现过几次 B 树了，于是我就琢磨出怎么实现一个几乎满足 STL map 所有语义的 B 树。它没法做到百分之百完美，原因是往 B 树节点里插入数据时你得移动元素，所以拿不到指针稳定性，这是本质决定的。但如果你的使用场景不需要那个，你其实能塞进更多数据。讲 B 树其实特别简单：假设你只有一小撮元素，比如 8 个。如果你想按排好序的方式快速访问，最好的存储办法就是直接排好序，对吧？对于 8 个元素来说，根本不需要树。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And then you get to these levels of like, you know, it's like, oh, wait, someone really smart came up with this. So one of the things I worked on, just as a little bit of a side at Google at some point, was a colleague came to me and he was like, you know what? We're using the STL map structure all over the place. And the STL map structure is a balanced binary tree. I can't remember if it was red, black trees or one of these other balancing algorithms that many CS college students implement. And he came to me, he's like, I think we could do better because, you know, there's actually a cache problem here. Every time you, every node you're traversing down, you're going to a different cache line. And he was thinking about using something else, a skip list to do this, which that's another awesome, awesome data structure everybody should kind of look at. But at some point I was like, actually, this feels more like a B tree. So I'd implemented B trees a couple of times before and figured out like, how, how to implement a B tree that implemented almost all the semantics of the STL map. It couldn't quite do it perfectly. And the reason is, uh, when you insert into a B tree node, you have to shift stuff around so you don't get pointer stability. This is just kind of fundamental. But if you can, you know, you don't need that for your use case, you actually can pack more data in. So the thing about a B tree, like the, the, the real easy way to describe this is like, you just have a small list of items, like eight items. The, the best way to store that, if you want to, you know, kind of fast access in sorted order, is just to sort the items, right? Literally not to have a tree at all.
+</details>
 
+**[Speaker 1]**: 对，对于大概 8 个元素来说，就放在一个非常简单的列表里。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. For like eight items. Just have it in a very simple list.
 </details>
 
-**主持人**: 当时他们对你说：“好，那你具体负责做什么呢？已经开始着手工作了吗？”
+**[Speaker 2]**: 非常非常简单的数组，给数组排个序，然后你既可以线性扫描，也可以二分查找，而且很多时候线性扫描还更快。接着你再往下想：“如果我想存超过 8 个元素，我可以一个节点存 8 个元素，然后再有另一个节点，再弄一个父节点把它们连起来。”本质上你可以自底向上地去想怎么构建它：一开始只有一个装 8 个元素的节点。“哦，我需要插入第 9 个东西了。”那就把它劈成两半，一半 4 个，另一半 5 个，然后弄个父节点指向它们。接着递归下去就行了。这就是 B 树算法的精髓。大家都可以去实现一下。其实大家现在都不该再自己实现这个了，因为现在我们有现成的库，里面已经做完了所有优化。B 树上能做的优化实在太多了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Very, very, just an array, sort the array, and then you can either do a linear scan over, you can do a binary search. And oftentimes linear scan is faster. And then you think about that, I'm like, well, if I want to store more than eight items, I could just have one node that has eight items. And then I have another node, and then you have a parent node that connects them together. And that is essentially like the, you know, you build it, you think about building it bottom up. You start with just one node of eight items. Oh, I need to insert the, the ninth thing. I'll split into two chunks and the two chunks, one will have four, the other will have five. And then you have a, a parent node that points to them. And then you just kind of recurs on that. The, that's the B tree algorithm in a nutshell. Everybody go implement it. Actually, nobody should implement this anymore because nowadays we, we have something else that will implement this in all the optimizations. Cause there's a crap ton of optimizations that you can do on a B tree.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 不过我还是想回到刚才那个点：map 当时已经有现成实现了，然后你同事看了代码说“我觉得我们能做得更好”。我想搞明白的是——站在圈外，我没参与过这些库或数据结构的构建——我以前总觉得，当然这可能很天真，是一群非常聪明的人坐下来，研究了最先进的技术，把它实现出来，那就不可能再更快了。事实上我以前还跟人争论过，比如“哦，我们来写个更快的排序吧”，我觉得“那肯定已经是最快的了”。但你能带我们了解一下内部实际是怎么发生的吗？像你和你同事这样的人是怎么说出“哦，我们试试别的怎么样”的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: But, but I just want to go back to this, like there was already existing implementation for maps. And then, so your, your colleague looked at the code and said, we, I think we can do better. I, what, what I want to figure out is like, in my mind, like someone sitting outside of, you know, I'm not involved then in how some of the, these libraries are, or data structures are built. I always thought, and again, this is might be naive, but really smart people sit down, they kind of look at the state of the art, they implement it. And there's no way it can be faster. In fact, I've had arguments in the past saying like, oh, let's, let's write a faster sorting thing. Like it's surely, it is the fastest. But if, if you could bring us a little bit of like how, like you, you've been inside, how it actually, how it happens and how other people like yourself and, and your colleague can say like, oh, what, what if we, what if we try something else?
+</details>
 
-**Interviewer**: And they said, "Okay, what are you doing? Have you started working?"
+**[Speaker 2]**: 对对。我记得当时他正在做一个内部的大系统，好像叫 Gaia，负责处理登录时的映射——你有你的用户 ID，得去查它。他们当时把所有从用户 ID 和邮箱之类的到用户元数据的映射都存在 STL map 里。然后你就发现这里内存占用很大，在性能分析（profile）里冒出来了。接着我们就想：“嗯，我们能怎么做得更好呢？”事情就是这么开始的。他刚好在做那个系统，又刚好跟我合作，我们就开始琢磨这个问题：“哦，我们能不能做得更好一点？”不像现在 Google 我觉得有专门的一整支团队负责内部基础库，那时候更多是大家各自做自己的系统，然后往共享的基础代码里做贡献。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. So I mean, my recollection here is he was working on this kind of the big internal system. I think it was called Gaia that actually had the mapping from, you know, you, you log in, you have your user ID and you have to look this up. And they were storing, you know, all, all like this, the map from user ID and email to whatnot, to the metadata about the user in STL maps. And you just know it's like, well, there's a lot of memory usage here and it shows up on profiles. And then we're like, well, what can we do to do better? And that was kind of the genesis of it. And, you know, he happened to be working on it and he happened to be working with me. And like, we just started kind of noodling on this problem, like, oh, can we do something better? And it's not one of these things like, I think now with Google, they have a whole team working on their kind of internal libraries. At the time, it was more of like, you know, everybody working on their own systems and contributing to a shared base.
+</details>
 
+**[Speaker 1]**: 不过这还是回到了你刚才说的：往下挖一层，试着去理解。如果有什么地方说不通，比如突然出现内存占用爆炸，就问一句“为什么会这样？”如果有能力或者恰好有机会，就想想“我们能不能做点什么”，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: But, but I guess it still goes back to what you were just saying of like, just go down the layers, try to understand. And if something just doesn't add up, like suddenly like, oh, there's this big explosion memory usage, like, you know, just ask the questions, why, why is this? And if you're able to, or you happen to be like, oh, can we do something about it, right?
 </details>
 
-**Guest**: 是的，当我到了那里之后，他们对我说：“嘿，你知道的……”那是在 2002 年初。具体来说是 2002 年 4 月 1 日，那可真是一个吉利的日子——愚人节。
+**[Speaker 2]**: 而且他早期观察到的另一件事是，好像那是一个从整数 ID 映射到其他东西的 map。如果你看红黑树，每个节点里除了你存的值之外，还有两个指针。你的整数 ID 可能只有 4 或 8 个字节，然后配两个指针——
+<details><summary>Original English</summary>
+**[Speaker 2]**: And, and one of the things that, you know, he observed earlier on, I, I think part of one of the things was, it was like a map from integer ID to something else. And like, if you look at red, black tree, every node, you have your kind of value that you're storing in the map. And then you have two pointers. You might have an integer ID that's like for eight bytes and then two.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 太浪费了，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's a waste, right?
+</details>
 
-**Guest**: Yes, yes. When I arrived there, they said something like, "Hey, you know..." It was in early 2002. It was April 1st, an auspicious day.
+**[Speaker 2]**: 你一看就会觉得：“哦，这开销好像挺大的。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: And you look at it and you're like, oh, that seems like a lot of overhead and you're like.
+</details>
 
+**[Speaker 1]**: 可以用个……
+<details><summary>Original English</summary>
+**[Speaker 1]**: You could use a bit.
 </details>
 
-**主持人**: 哈哈，你是在愚人节那天入职开始工作的。
+**[Speaker 2]**: 嗯，B 树的空间局部性其实好得多，这就是它更快的原因。而且它同时也更小，因为涉及的指针更少。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, the B tree actually has a lot better, it has better spatial locality and that's what made it faster. But it was actually smaller as well at the same time, because you had less pointers involved.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 哈希表与对 Go 的贡献
 
-**Interviewer**: Well, you started on April 1st, 2002.
+**[Speaker 1]**: 你后来也给 Go 做过贡献，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You also contributed to go, right?
+</details>
 
+**[Speaker 2]**: 对，不过那是后来的事了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. Well, that came later.
 </details>
 
-**Guest**: 没错，2002 年 4 月 1 日。我到了之后，他们对我说：“好，我们要开发一款电子邮件服务，叫‘Google Mail’。”不过那时候它还不叫 Gmail，内部代号叫做“Caribou”（北美驯鹿）。
+**[Speaker 1]**: 对对，那是很久之后的事了。但我们能聊聊吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah. It came a lot later. But can we talk about that?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 可以。我就是会关注那些新数据结构的研究论文，比如哈希表。哈希表是你在大学数据结构课上最早学到的东西之一：当顺序不重要时，怎么把键映射到值？这时候就轮到哈希表登场了。最早的做法——我实现过好多次哈希表——就是把你的键（可能是个字符串）扔进一个函数里，吐出一个整数，再把它映射到一个桶数组里。如果有多个东西映射到了同一个桶，你就得弄个链表——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. I just want these other things, you know, I, I pay attention to like, you know, when there's research papers coming out about new data structures and like hash tables. Hash tables are like the, the, one of the earliest things you've learned about in college and data structures. Like how do I map keys to values where the ordering is unimportant? That's when hash tables come in. And there is like, you know, the, the very earliest ways to do this, I've implemented hash tables multiple times. It's like, you take your key and it might be a string and you, you put it through a function and it spits out an integer. And then you map that into an array of buckets. And if multiple things map to the same bucket, you have to have a link.
+</details>
 
-**Guest**: Yes, April 1st, 2002. And I arrived there, and they were like, "Yeah, well, you know, we're going to build an email service, 'Google Mail'." At that time, it wasn't called Gmail yet; internally, the codename was Caribou. Caribou.
+**[Speaker 1]**: 弄个链表。对，这就是朴素实现，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You have a link list. Yeah, that, this is naive implementation, right?
+</details>
 
+**[Speaker 2]**: 朴素实现，用得挺频繁的。随着时间推移，人们发现了好得多的方法来实现哈希表。刚才那种叫链地址法（chaining）。还有一种技术叫开放寻址法（open addressing），它不是挂链表，而是再哈希一次继续往下走，或者顺着后面的桶/槽位往下找，看你该待在哪儿。我记得后来读到过一种新技术——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Naive implementation, used quite frequently. And over time, people discovered like a lot better ways to do hash tables. There's very, like, that's called a chaining of your hash. There's another technique called open addressing, where instead of actually having a linked list, you just kind of hash it again and move on. Or kind of walk down to subsequent buckets to find out like, or subsequent slots to find out where you should be. And I remember reading about this new technique.
 </details>
 
----
+<!-- chunk 2/3 -->
 
-### 构建海量邮件存储流与 B-Tree 索引架构
+**[Speaker 2]**: 它出自 Google 的一些人之手，我记得是出自他们的瑞士办公室，因为它叫 Swiss Tables。我觉得这个名字就是这么来的。我不是百分之百确定，但我记得读到过。后来我做了很长时间的 Go，Go 有一个内置的 map 结构。它是一个哈希表，一个优化得非常厉害的哈希表，因为 Go 团队、Go runtime 团队非常厉害。有不少人尝试过给 Go 做一套 Swiss table 的实现。
 
-**Guest**: 是的，我接下了这个任务，开始投入工作。我被分配负责消息流处理系统、底层存储以及索引构建。在最初的一年半时间里，我全力以赴攻关，那是一段相当艰苦的高强度开发期。实际上，在这个项目正式发布之前，我前后大约投入了三年时间。最终，它在 2004 年 4 月 1 日正式发布。你还记得那次发布吗？因为选在 4 月 1 日，很多人甚至以为这只是一个愚人节玩笑。
+我测试了其中一些，当时觉得 Swiss Tables 的做法挺有意思的——我待会儿再解释它怎么工作的。但我看了看之后觉得，runtime 的性能真的很难打败。runtime 本来就做得非常好。我在这个问题上琢磨了一阵子。后来我刚好要去印度出差，去班加罗尔。所以我坐了一趟很长的……
+<details><summary>Original English</summary>
+**[Speaker 2]**: It came out of some folks at Google, I believe it came out of their Swiss office, because it was called Swiss Tables. I believe that's where the naming came from. I'm not a hundred percent sure about that, but I remember reading about it. And then I was working on Go for a long period of time and Go has this built-in map structure. And it's a hash table, it's a very highly optimized hash table. Because the Go team is very competent, the Go runtime team. And various folks have taken an attempt at like, you know, putting together a Swiss table implementation for Go.
+And I tested some of them and I was like, this is kind of fascinating what Swiss Tables do. And I'll explain how it works in just a second. But I looked at it, it's like, well, it's really hard to beat the performance of the runtime. The runtime was really good. And I kept on, I noodled on this for a little while. And eventually I ended up having to take this business trip to, uh, to India, to Bangalore. And so I was on a long.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 长途飞行？不会吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Long flight? No.
+</details>
 
-**Guest**: Yes, so I started this work, and I was tasked with working on the message flow processing, storage, and indexing system. And I ended up working on this intensely during the first year and a half. In fact, I worked on it for maybe three years up until launch, which actually dropped on April 1st, 2004. Do you remember this? People thought it was an April Fools' joke.
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
+**[Speaker 1]**: 这种事总是这样开始的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It always starts like this.
 </details>
 
-**主持人**: 是的，我印象非常深刻！如果我记错了请纠正我：当时 Gmail 发布时直接承诺提供 1GB 的海量存储空间，或者几乎说是无限存储，打出的标号就是 1GB。要知道在那个年代，绝大多数免费网络邮箱服务商（比如 Hotmail 或 Yahoo Mail）只给用户提供 2MB 到 4MB、至多 10MB 的存储空间；如果付费，或许能升级到 50MB 或 100MB，但费用极其昂贵。结果 Google 突然宣布推出免费邮箱，而且容量直接翻了 20 倍、50 倍甚至 100 倍！我们在业内激烈讨论，这在当时的整个行业引发了巨大的震动。
+**[Speaker 2]**: 我当时就想着，我就试着往下挖挖看吧。结果挖得够深，真让我把一部分基准测试跑得更快了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And it's just like, I'm just going to try to pull on this. I pulled on it sufficiently that I could get some of the benchmarks to be faster.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 哇。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Wow.
+</details>
 
-**Interviewer**: Yes, I remember. Correct me if I'm wrong, but at launch time, Gmail came out offering 1GB of storage capacity—or something like virtually unlimited storage, starring 1GB. Back then, most webmail suppliers offered you only 10MB or even 4MB of free storage, like Hotmail or Yahoo Mail. And to pay for maybe 50MB or 100MB was super expensive. This launch showed someone could provide a free email service offering 20 to 50 or 100 times larger storage. We discussed this internally; it was a shocking and reverent campaign for the industry.
+**[Speaker 2]**: 然后我就想，这玩意儿对工程师来说简直像猫薄荷一样——我能不能让它全部都变快？把剩下的问题全搞定？我还得到了 runtime 那边一些人的帮助。Go 的 issue tracker 上有一个 issue，其他人在那儿也一直在尝试这件事。因为有人提议说：“嘿，咱们用 Swiss Tables 吧”，然后得到的回应是：“我们还不完全了解所有细节，你们得把这些、那些问题都处理好。”
 
+那里有一些想法，我把它们结合到一起，最后做出了一个相对完整的实现，在大部分基准测试上都更快了。不是全部，但大部分都更快了。后来 Go 那边的人最终接手了这件事，并把它推过了终点线。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And then I'm like, you know, that like is kind of like catnip for an engineer, like can I make it all faster? Figure all the rest of it, you know? Got some help from the runtime folks. There's a, an issue on the Go issue tracker that, you know, where other people have been attempting this. Cause people proposed like, hey, let's use Swiss Tables and like, like, well, you know, we don't quite know all the details. You're going to have to navigate this and that.
+And there were some ideas there that combined them together and got to the point where it had kind of a complete implementation that was faster on, on most benchmarks. Not quite all of them, but most of them. And then the Go folks eventually picked this up and pushed it over the finish line.
 </details>
 
-**Guest**: 没错，Hotmail 和 Yahoo Mail 当时普遍只有 4MB 左右。而且我们的优势不仅是容量大，更关键在于所有邮件都能被极其迅速地建立索引。所以你在里面执行全文搜索时，搜索结果几乎是瞬间返回。
+**[Speaker 1]**: 所以是你带着这个想法，做到能够展示一个实现、证明部分基准测试确实更快了。然后你也开始跟 Go 团队里的一些人合作。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then so you, you know, like you came with the idea, you, you got to the point where you were able to show an implementation that showed how some of the benchmarks were faster. And then you started to work with some folks on the Go team too.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 嗯，我没……不完全是那样。我做出了一个实现，最后在我们公司用了起来。它适合我们的使用场景，但要真正把它放进 runtime 里，完全是另一个层面的事情了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I didn't, I, it wasn't quite that. I, I came up with an implementation that we ended up using at my company. It was good for our use case, but actually putting it into the runtime is a whole other, you know, kind of level.
+</details>
 
-**Guest**: I think so. It was actually 4MB in the case of Hotmail or Yahoo Mail, and then you had this. And not only was there much more storage, but it was indexed very fast, so running a search returned results almost instantaneously.
+**[Speaker 1]**: 但你就是把这套实现展示出来了，然后他们从中吸取了灵感和想法。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But, but then you just showed like, here is this implementation. And then they, they, they kind of took the inspiration and the ideas.
+</details>
 
+**[Speaker 2]**: 对。他们觉得，这太棒了，我们想把所有的……他们一直在找办法让 runtime 变得更快。然后还有……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. They're like, well, this is great. We want to make all, they, they always are looking for ways to make your runtime faster. And there's like, you know.
 </details>
 
-**主持人**: 能跟我们讲讲内部的技术细节吗？当团队启动这个项目、决定做一款 Google 邮箱时，你们是如何看待存储和检索速度的？毕竟在那个时代，磁盘还是相当昂贵的，而且当时用的完全是机械硬盘（HDD），甚至还根本没有现代意义上的固态硬盘（SSD）。如果把你带回那个时刻，当时的硬件限制到底有多严苛？你们究竟是如何实现这种前所未有、从未有人做过的技术创新的？
+**[Speaker 1]**: 等等，所以你做这个贡献的时候，已经是你离开 Google 很多年以后了，对吧？也就是说这是从外部贡献的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh wait, and then so, so you did this in, in this contribution, this was a lot years after you left Google, right? So this was from, from the outside.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是从外部贡献的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: This is from the outside.
+</details>
 
-**Interviewer**: But tell us internally: when the project started for Google Mail, how did the team address storage and speed? Because disk storage was still expensive back then, and we are talking about HDDs, definitely not SSDs if my memory serves me right. If you can take us back, what were the constraints, and how did you implement an innovation that had literally never been done before?
+**[Speaker 1]**: 太厉害了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Awesome.
+</details>
 
+**[Speaker 2]**: 是啊。其他人也会从外部贡献东西。我们还有另一位同事，他贡献了一个 CRC 实现，改编了一些东西。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And other people contribute stuff to the outside as well. You know, we had another colleague, he contributed one of the CRC implementations, you know, adapting some stuff.
 </details>
 
-**Guest**: 是的。关于这一点，当时 Google 内部已经有了大规模分布式文件系统，也就是大家熟知的 Google 文件系统——GFS（Google File System）。我们在估算数字后认为：“是的，我们完全有能力开发出这样的系统。”团队在如何利用已有搜索系统进行检索和数据抓取方面积累了极其深厚的知识。早期有人做过一个原型，但后来被彻底重写了——实际上，正是我完成了彻底的重写工作。当我接手时，现有的原型已经在那儿了，但我把它推倒重来，全面重写了数据流系统。
+**[Speaker 1]**: CRC？
+<details><summary>Original English</summary>
+**[Speaker 1]**: CRC?
+</details>
 
-我们从一开始就确立了“消息流”（Message Streams）架构，这在当时是一项极具颠覆性的创新，而如今已成为各大邮件系统中的通用范式。在消息流架构下，底层数据端需要专门的数据结构来承载存储空间，并且要能应对高并发的读取吞吐。这正是 B-Tree（B 树）发挥核心作用的地方。在我的职业生涯里，这已经不是我第一次实现 B 树了，我之前大概已经亲手写过十几次 B-Tree。
+**[Speaker 2]**: 呃，循环冗余校验和（cyclic redundancy checksum）。Intel 发表过一些论文，讲怎么用汇编把 CRC 做得非常快，他就贡献了其中一个实现。你会看到不少这样的例子，大家就是从外部做贡献。老实说数量不算多，我其实也不知道全部细节，但确实一直有人在定期给这些项目做贡献。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Uh, cyclic redundancy checksum. You know, Intel published some papers about here's how to do the CRC in assembly very fast and contribute one of the implementations. You see a number of those things where, you know, people just like are contributing externally. It's not a lot, honestly. I mean, I actually don't know the full details, but you know, people are regularly contributing to these things.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 赞助商口播：Linear 与 WorkOS
 
-**Guest**: Yes. At that time at Google, there was the large-scale distributed file system named GFS, the Google File System. We looked at the numbers and thought, "Yes, we can develop it." They had a wealth of knowledge on how to execute search and retrieval from existing search systems. They had started creating a prototype, and then it was completely rewritten. That was actually exactly what I did: when I started, a prototype already existed, but then I completely rewrote it from the stream side. We decided from the beginning to implement message streams, which was quite innovative. This is a common phenomenon in mail systems today. And in the stream, the message flow required specific underlying data structures for storage, and you needed high read throughput. This is where B-trees were involved. I had already implemented B-trees about a dozen times before.
+**[Speaker 3]**: Peter 刚刚讲述了 Swiss Table 的工作是如何通过 Go tracker 上的一个 issue tracker、由不同的人共同贡献，最后由 Go 团队推过终点线的。说到这里，我得提一下我们本季的赞助商 Linear，它是一个用来协调人类与 agent 共同工作的地方。我注意到，现在我们大多数人跟 agent 合作的方式，其实挺“单人游戏”的：你打开一个终端 UI，跟 agent 来回对话，最后通常会产出一个 PR。
 
-</details>
+但你团队里的其他人根本不知道那段对话里发生了什么，除非你告诉他们，或者把整段历史记录复制粘贴过去。当团队里每个人都这么干的时候，就有大量工作是在团队其他人看不见的地方进行的。Linear 的观点是，agent 的工作应该是团队协作。哪怕在今天，团队也已经在用 Linear 来定义待办工作了。现在 Linear 已经可以把一个 issue 委派给编码 agent。这个 agent 可以是 Linear 集成的 AI agent，比如 Codex 或 Cursor，也可以是 Linear 自己的 agent，或者是自定义 agent。无论哪一种，委派任务的工程师依然要对结果负责。
 
-**主持人**: B 树在 Gmail 的邮件流处理中具体扮演了怎样的角色？它是如何与邮件流对接的？
+我非常喜欢 Linear 的一点，是它让工作保持可见。你的队友可以跟进 agent 的会话、查看它产出的 PR 并参与评审。我们就这样从单人模式进入了与 agent 一起工作的多人工程协作。哦，Linear 还有一点我也很喜欢，就是它注重成本。Linear agent 的自动路由会为任务选择最合适的模型。团队还可以查看用量、设置上限、追踪使用情况。这样你就能用上能力很强的 agent，同时又不会让成本失控飙升。欢迎访问 linear.app pragmatic 了解体验。
 
-<details>
-<summary>Original English</summary>
+Peter 之前还提到过 Gaia，也就是 Google 内部用来把登录账号映射到用户的系统。Google 什么系统都是自己定制开发的，包括这个也不奇怪，但我们大多数人不会去自建内部版的 Gaia。这就引出了我们本季的另一位赞助商 WorkOS。你可以把 WorkOS 看作是给普通人用的 Gaia——否则你得花上好几个季度自己搭的身份基础设施。WorkOS 包含单点登录（single sign-on）、skim 目录同步、审计日志、基于角色的访问控制，基本上涵盖了大客户安全团队会要求的一切，全部以一组简洁的 API 提供。
 
-**Interviewer**: How were B-trees connected with the stream in email?
+这就是公司如何从“我们有登录功能”走到“我们能卖给财富 500 强”，而不用自己搭建一套内部身份平台。而且 WorkOS 已经在为下一代 agentic 授权问题做准备了。他们最新的产品是 Airlock，面向 AI agent 的授权层。想想看，当你交给 agent 一个任务，比如清理我们销售管道里的销售机会，你最不想看到的就是它拥有常驻权限、想删什么就删什么。Airlock 位于你的 agent 和它调用的工具之间。
 
+它会根据 agent 的意图和你的规则评估每一个请求，然后决定是允许、拒绝，还是转交给人类审批。你用平实的语言写下策略，agent 永远看不到你的凭据，而且每一次调用和判定都会被记录下来。它支持 Claude Code 和 Codex 这样的编码 agent，也支持 MCP 网关。所以如果你正在琢磨怎么让 agent 在生产环境里干真活，同时又不过度授权，可以去 workos.com/airlock 看看 WorkOS Airlock。好了，接下来我们回到 Peter，聊聊他在做完 Colossus 之后为什么离开了 Google。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Peter just described how the Swiss Table work came together using an issue tracker in the Go tracker with different people contributing to the work. And then the Go team pushing all of this over the finish line. This is where I need to mention our season sponsor Linear, which is a place to coordinate work between humans as well as agents. One thing I've noticed about how most of us work with agents is how it's a pretty single player thing. You open a terminal UI, go back and forth with an agent, and it usually produces a PR.
+But the rest of your team has no idea what happened in that chat unless you tell them or copy the whole history. And when everyone in the team works like this, a lot of work happens that's invisible to the rest of the team. Linear's take is that agent work should be teamwork. Even today, teams already use Linear to define the work to be done. Now Linear can already delegate an issue to a coding agent. This agent could be an AI agent that Linear integrates with like Codex or Cursor, or Linear's own agent, or a custom agent. Either way, the engineer delegating stays responsible for the outcome.
+What I really like about how Linear works is how the work stays visible. Your teammates can follow the session of the agent, check out the PR producers and join the review. We've gone from single player work to multiplayer engineering work with agents. Oh, and one more thing I like about Linear, a focus on costs. Linear agents auto routing chooses a model that is the best suited for the task. Teams can also inspect usage and set limits, track usage. So you can use capable agents without having cost balloon out of control. Hop on board at linear.app pragmatic.
+Peter also previously mentioned Gaia, Google's internal system that mapped logins to users. It's not surprising that Google custom-built all systems, including this one, but most of us won't build our internal Gaia. This brings us to our season sponsor, WorkOS. You can think of WorkOS as something like Gaia for the rest of us, identity infrastructure you've otherwise spent quarters building yourself. WorkOS includes single sign-on, skim directory sync, audit logs, role-based access control, basically everything a big customer's security team asks for, delivered as a handful of clean APIs.
+It's how companies go from, we have a login to, we can sell to a Fortune 500 without standing up their own internal identity platform. And WorkOS is already building for the next version of the agentic authorization problem. Their newest product is Airlock, the authorization layer for AI agents. Think about what happens when you hand an agent a task like clean up the sale opportunities in our pipeline. The last thing you want is for this thing to have standing permission to delete whatever it likes. Airlock sits between your agent and the tools they call.
+It evaluates every request against the agent's intent and your rules. And then it allows it, denies it, or routes it to a human for approval. You write down the policies in plain language, the agent never sees your credentials and every call and verdict gets logged. It works with coding agents like Claude Code and Codex and with MCP gateways. So if you're working out how to let agents do real work in production without over permissioning them, take a look at WorkOS Airlock at workos.com/airlock. And with this, let's get back to Peter and why he left Google after building Colossus.
 </details>
 
-**Guest**: 具体来说，每当一封新邮件到达时，它都带有特定的会话线程 ID（Thread ID），系统必须在存储中快速定位。它利用搜索索引匹配对应的主题，并将邮件唯一标识符归入讨论线程中。此外底层还有很多并发处理逻辑，因为我们必须实时追踪每个会话分支中的未读邮件数量等等。
+### 离开 Google 与创立 Viewfinder
 
-如今回想起来，这些细节恍若古代史一般遥远。那可是 2004 年的事，距离今天（2026 年）已经过去 22 年了！所以凭借我的记忆，当时在底层不仅实现了 B 树，还构建了倒排索引（Inverted Index），所有这些底层代码当时都是从零重新编写的。
-
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 你当时在 Google，在做 Colossus，做分布式文件系统，老实说你那时候大概是在做这个星球上最大的系统。你为什么还会考虑离开？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You were at Google, you're building Colossus, distributed file systems, you're at this point probably working on probably the largest system on the planet, honestly. Why did you even consider leaving?
+</details>
 
-**Guest**: Well, for specific storage with thread IDs of incoming messages, you have to look them up. It used search indexing to match topics and associate the message identifier with the discussion thread. A lot of other things were happening under the hood because we were tracking the number of unread messages across discussion branches, and so on. Looking back, I can recall all these details now—it feels like ancient history. This was 2004. Here we are 22 years later. So from my memory, B-trees and inverted indexes were used there, and all this code was completely rewritten from scratch.
+**[Speaker 2]**: 嗯，做完 Colossus 之后，我其实在另一个叫 Google Goggles 的项目上浅尝了一阵子。还记得那些 glass holes 吗？对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Well, after Colossus, I kind of dabbled in this other project called Google Goggles for a little while. Remember the glass holes? Yeah.
+</details>
 
+**[Speaker 1]**: 顺便说一句，这个想法一直在卷土重来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It keeps coming back, the, the idea, by the way, so.
 </details>
 
----
+**[Speaker 2]**: 是啊，现在它依然还在。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Now it's still here, present.
+</details>
 
-### 商业模式博弈、Paul Buchheit 与邀请制策略
+**[Speaker 1]**: 看起来 Google 当时走得太早了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Seems like Google was early.
+</details>
 
-**主持人**: 提供如此庞大的免费容量，你们内部肯定做过精密计算吧？难道当时不担心这会带来难以承受的巨额亏损吗？
+**[Speaker 2]**: 是啊。我觉得那是超前于时代的技术。当时还不具备做它的条件。而且看起来，真正把眼镜做出来要难得多。我们当时用来驱动它的 Android 手机算力也不够。然后我就有点“想出去闯荡”的感觉了，觉得自己待在这里可能会陷入停滞——这么说挺奇怪的，但其他人也有这种感觉。于是我决定出去，再试一次创业。那次没做成。
 
-<details>
-<summary>Original English</summary>
+我们被 Square“Aqua hired”（为了人才而收购，即人才收购）了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. And, you know, I, I think that was a technology before its time. I don't think it was ready to, to do at that point. And it looks like the, uh, actually doing the glasses is quite a bit harder. You know, the Android phones we were trying to power it on were, you know, not powerful enough. And then, you know, I just kind of got wanderlust, you know, like, you know, I might just kind of stagnate in here, which is a strange thing to say, but you know, some other people feel it as well. And decided to go off and try my hand in another startup. That didn't work out.
+We got Aqua hired by Square.
+</details>
 
-**Interviewer**: Offering this for free—surely you calculated the economics. Wasn't there a risk of terrible, massive losses?
+**[Speaker 1]**: 我想暂停一下。这家公司叫什么名字？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So, yeah, I want to pause for a second. So this company, what's the company name?
+</details>
 
+**[Speaker 2]**: 我们创立的这家公司叫 Viewfinder。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The company that we founded is called Viewfinder.
 </details>
 
-**Guest**: 是的，绝对有过这方面的担忧。但在某个阶段，团队里诞生了一个构想：“嘿，也许我们可以在界面中展示相关的文本广告。”在当时，这被很多人视作一个天马行空的离奇想法。
+**[Speaker 1]**: Viewfinder，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Viewfinder, yeah.
+</details>
 
-其实我个人并没有直接参与广告商业化这部分。主导这项创新的是保罗·布赫海特（Paul Buchheit）——他后来创办了 FriendFeed，并在加入 Facebook 后大放异彩，最终成为了 Y Combinator 的合伙人。当时某天晚上，保罗说：“不，我可以在现有的广告功能基础上搞点突破，把它直接集成进邮箱界面里。”结果很快就做出来了，并最终演化成一门难以置信的庞大商业帝国。
+**[Speaker 2]**: 对。做的是移动端照片分享领域，听起来很耳熟吧，就是 Instagram、Snapchat 那一类。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. It was in the mobile photo sharing space, which it sounds familiar. This is like Instagram, this is like Snapchat.
+</details>
 
-所以回顾起来，必须先从经济可行性上算清账。例如，“我们算过，每位用户每年会消耗我们几美元的成本。我们究竟该如何实现商业变现？”我们打定主意不想向普通用户收费。虽然后来在企业级 Google Workspace 中有付费版本，但在当时，大家的核心焦点是：“我们真的能做到完全免费开放吗？从经济模型上算得过来吗？”这确实需要冒巨大的商业与工程风险。
+**[Speaker 1]**: 那是在 2012 年。
+<details><summary>Original English</summary>
+**[Speaker 1]**: This was in 2012.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**Guest**: Yes, yes, absolutely. At one point, the idea emerged: "Hey, maybe we can serve ads here." And this was considered one of those wild, crazy ideas. I wasn't personally involved in that part; that was Paul Buchheit, who later went on to build FriendFeed, do great things at Facebook, and eventually become a partner at Y Combinator. But one evening, he said, "No, I can take some of our existing advertising capabilities and integrate them right into the interface." It happened very quickly, and this grew into an unbelievable, massive business. So it comes down to understanding what is economically possible: "We know this costs a few dollars per user per year. How do we monetize it?" We didn't want to charge users for it. Eventually, there was pricing for Google Workspace, but at that time the question was: "Can we do this for free? Is it economically viable?" Taking that risk took real courage.
+**[Speaker 1]**: 正好是 Instagram 他们开始起飞的时候。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right as, as Instagram and all the more, we're taking on.
+</details>
 
+**[Speaker 2]**: 对对对。我们就在那个赛道里，只是没有找到合适的市场切入方式（go-to-market），比如怎么吸引用户、怎么实现病毒式增长。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. No, we were right there in the play and we just didn't have the, the right go-to-market kind of like, how, how to attract the users, how to get viral growth kind of thing.
 </details>
 
-**主持人**: 你还记得当时的上线过程吗？之所以问这个，是因为我记得 Gmail 最初采用了非常严格的“邀请制”（Invite System）。并不是任何人想注册就能直接注册的。这么做是为了控制激增的访问需求吗？毕竟你们把原本市场上极其昂贵的存储直接免费提供，显然会引发井喷式的巨大需求。你们当时是如何监测服务器负载并决定放量的？
+**[Speaker 1]**: 因为从外面看，我当时查这个故事的时候会觉得：“哦，你联合创立了一家初创公司，被 Square 收购了，太棒了。”但听起来你当时有更大的野心，这个结果算体面，但不是梦想中的结果，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Cause from the outside, like what I read, when, when I, when I checked, you know, the story, I just like, oh, you know, like you, you, you co-founded a startup. It got acquired by Square. Hooray. Like, it sounds like you had bigger ambitions and this was a decent outcome, but not, not the, the dream, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是啊，一点也不是梦想中的结果。所以我用了 Aqua hired 这个词。有些时候公司被收购，是为了他们的知识产权、产品或业务。另一些时候，纯粹就是为了人才。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. No, it wasn't a dream at all. So the term I used was Aqua hired. So sometimes a company will get acquired, get bought for, you know, their IP, for their product, for their business. And other times they get bought just for the talent.
+</details>
 
-**Interviewer**: Do you remember the launch? The reason I ask is because I remember it was based on an invitation system. Not just anyone could get in. Was that done to control the anticipated demand? Again, offering something for free that was previously paid was obviously going to create huge demand. How did you think about monitoring demand and making decisions?
+**[Speaker 1]**: 为了人。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The people.
+</details>
 
+**[Speaker 2]**: 为了人。我们纯粹是为了人才被买下来的。他们收购了 IP，但我觉得 Square 后来根本没拿它做过什么，那不在他们的业务方向上。但我们建起了一支技术很强的团队，他们要的就是这支团队。我记不清具体细节了，我们当时融了一小笔钱，最后能把投资人的钱还回去，让他们保本。也许他们稍微亏了一点点，又或者其实还赚了一点点，但反正就是……
+<details><summary>Original English</summary>
+**[Speaker 2]**: The people. And we got bought just for the talent. They acquired the IP, but I don't think Square ever did anything with it. It wasn't kind of like where they were working. But we built up a kind of strong technical team and that's what we were hired for. And, you know, like, I can't remember the details. We'd raised a small amount of money, we were able to pay our investors back, make them whole. Maybe they got a little bit of a haircut, but maybe they actually got a little bit of a, but it was, it was.
 </details>
 
-**Guest**: 说实话，这是一个跨团队紧密协作的成果，我没有直接主导邀请制的运营，因为我主要负责底层的负载与性能支撑。当时提出“基于邀请注册”的机制承担了双重使命：一方面，它在工程上起到了一定程度的流量控制与削峰限流作用，防止服务器瞬间被挤爆；另一方面，它在市场上引发了极其强烈的病毒式渴望与话题发酵。哈哈，你应该能理解当时大家对拿到一枚 Gmail 邀请码有多么痴迷吧？大家都在到处求邀请码。
+**[Speaker 1]**: 听起来他们还好。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Sounds like they were okay.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 基本上他们把钱拿回去了。作为创始人，投资人都是成年人了，他们习惯了亏钱，但你要是让他们亏很多钱，自己心里还是会挺不好受的。所以能把钱还给他们，心里会好受一点。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Essentially, they got their money back, which is like, you, like, you know, as a founder, you, uh, you know, investors are big boys. They're used to losing their money, but you kind of feel bad if you lose a lot of money for them. So, you know, getting them paid back kind of makes you feel a little bit better.
+</details>
 
-**Guest**: Honestly, this was teamwork. I didn't directly run that; I was primarily focused on handling the system load. The idea of "invite-only" served a dual role: to some extent, it throttled hyper-growth to manage capacity and prevent overload, but at the same time, it generated immense buzz and social heat. You know what it felt like when people were desperate for Gmail invites back then, right? People wanted them so badly.
+### 分布式存储 vs 分布式数据库，创立 Cockroach Labs
 
+**[Speaker 1]**: 对。然后你在收购你们的公司 Square 待了一段时间。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah. And, and then you, you spent a little time at the company that acquired you, which is Square.
 </details>
-
----
 
-### 从单体 Makefile 到 Google3 与分布式构建系统 Blaze
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**主持人**: 在 Gmail 之后，你的工作重心转移到了哪里？当时的工程代码库与构建环境是怎样的？
+**[Speaker 1]**: 然后你又开始有点心痒痒了？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then you started itching that a little bit again?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是啊。因为我们之前一直都在做这些分布式文件系统和存储系统，比如 Colossus。Colossus 有一个算得上是姐妹项目的东西，叫 Spanner。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, yeah. Cause you know, we've been working on these, you know, distributed file systems and storage systems, you know, Colossus. Uh, one of the kind of sister projects to Colossus is Spanner.
+</details>
 
-**Interviewer**: And after dealing with Gmail, where did you move on to? What was the codebase and build collection like?
+**[Speaker 1]**: 那 Spanner 和 Colossus 有什么不同？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And how, how was Spanner different to Colossus?
+</details>
 
+**[Speaker 2]**: Spanner 本质上是一个分布式数据库，Colossus 是一个分布式存储系统。我对分布式存储系统和分布式数据库区别的理解是这样的——你可能会想，哦，它们不都是在存数据吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, Spanner is a essentially a distributed database. Colossus is a distributed storage system. And the, the way I think about the difference between distributed storage system and distributed database, you might think, oh, they're both storing data.
 </details>
 
-**Guest**: 当我刚加入 Google 时，公司内部的代码库刚从早期的历史版本迁移到了所谓的“Google2”。但在运行了一段时间后，Google2 暴露出了严重的问题——整个工程竟然是由一个巨大的、单体的 Makefile 来组织的。虽然其中包含了一些分散的子 Makefile，但整体上就是一个结构极其庞杂臃肿的单体构建脚本。
+**[Speaker 1]**: 我正想这么问呢。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I, I was about to ask.
+</details>
 
-当时有人找到我对我说：“我觉得在构建工程这一块，我们大有可为。”而我本身对构建与编译系统（Build Systems）一直抱有浓厚兴趣。于是，我作为核心主力之一，为后来的“Google3”构建架构打下了基石。当然，许多优秀的工程师都参与其中，而我负责前期的架构探索与初始设计。
+**[Speaker 2]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah.
+</details>
 
-在 Google3 的早期工作中，核心痛点是：“大家写这些复杂的 Makefile 体验实在太糟糕、太痛苦了。”因此，我提出了一套全新的描述方案：通过在各目录下定义专门的构建文件（BUILD 文件），用声明式的方式列出文件依赖。我决定采用一种高度精简的 Python 方言来定义规则，因为 Python 语法非常清晰易读。这一演进在经历了一系列迭代后，演变成了后来的 Gconfig 与 Blaze——在工程层面，开发者再也不需要手写痛苦复杂的 Makefile 命令，构建逻辑与源码解耦并标准化。
+**[Speaker 1]**: 因为分布式数据库到头来也得是个存储系统嘛。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Because a, a distributed database will at some point be a storage system.
+</details>
 
-随着时间推移，这套内部被称为 Blaze 的构建系统在工业界催生了深远的影响。开源社区的 Bazel 就是它的外部开源实现，Facebook 也根据相同理念开发了 Buck 构建工具。
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Right, right.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 那区别在哪儿呢？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So what's the difference?
+</details>
 
-**Guest**: When I arrived at Google, it was prior to my arrival that they moved forward to Google2. At a certain point, we saw the consequences of Google2: Google2 was essentially driven by a single, monolithic Makefile. I think there were actually a few sub-makefiles, but it was really this huge, heavyweight Makefile. Someone approached me and said, "I think there's something we can do here." I was interested in assembly and build systems, so I laid the foundation for Google3. Many people were involved, but I was doing the initial design work on Google3. The initial insight for Google3 was: "Look, writing these makefiles is somehow terrible." I presented this concept based on declaring file collections. I decided to make it a simplified Python language, keeping the syntax clean. Subsequently, instead of a monolithic build file, you didn't have to write low-level build scripts like that anymore. Over time, this evolved internally into Blaze. Externally, Bazel was open-sourced from it, and Buck at Facebook came from people who worked on this.
+**[Speaker 2]**: Colossus 针对的是大文件，巨大的只能追加写入（append-only）的文件，不能更新。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So for Colossus, you know, it was targeting large files, large append-only files. You can't update.
+</details>
 
+**[Speaker 1]**: 只能追加，对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Append-only, yeah.
 </details>
 
-**主持人**: 这对工程维护和开发体验来说真是一次巨大跃升。当时手写依赖关系到底有多痛苦？它给开发生产力带来了怎样的改变？
+**[Speaker 2]**: 对，巨大的只能追加的文件，大小大概 64 MB，甚至可能到 GB 级别。但如果你是数据库，你想存的是小东西——如果你用 SQL 或者关系型数据，你可能会有成百上千亿行（billions or billions of rows）的表。这些行又被拆成列，列是有类型的。这对数据库来说，工程挑战的性质跟分布式存储系统非常不一样。
 
-<details>
-<summary>Original English</summary>
+通常分布式数据库是实现在某种分布式存储系统之上的，它们就是这种关系。Spanner 就是构建在 Colossus 之上的。而且 Spanner 里的一些设计决策，直接就是从 Colossus 文件的 append-only 特性推导出来的。你不能原地更新文件，所以你必须把数据库里的文件做成不可变的（immutable）。这就是 log structure ministries（原文如此）发挥作用的地方。
 
-**Interviewer**: Did it significantly improve convenience and maintenance? Was defining dependencies before like writing assembly language?
+它们不是在 Google 发明的，但 Google 通过 LevelDB 真正把它们普及了，LevelDB 源于 Big Table 和 Spanner 的工作，后来又普及成了 RocksDB。我随后重新实现过一个这样的东西，也就是我们在 Cockroach Labs 用的，叫 Pebble。所以我对它的内部实现非常熟悉，但这一切都基于同一个想法：数据存储在不可变的文件里。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. Large append-only files. So, you know, sixty-four megabytes, maybe up to gigabytes in size. But if your database, you want to be storing like kind of small, like, you know, kind of, you know, if you're using SQL or like the relational data, you, you might have table, you know, billions or billions of, you know, rows. Those rows are broken up into columns, the columns are typed. That just has a very different nature to the engineering challenge for a database than it does for a distributed storage system.
+And usually distributed databases are implemented on top of some kind of distributed storage system. And that was the, the relationship. So Spanner was implemented on top of Colossus. And some of the design decisions in Spanner kind of directly fell out of the append-only nature of the files in Colossus. You can't update a file in place, so you have to, you know, make the files immutable in your database. And this is where like, you know, log structure ministries, you know, come into play.
+And they weren't invented at Google, but Google really popularized them with LevelDB, which emerged out of the work on Big Table and Spanner. That got popularized into RocksDB. I subsequently re-implemented one of these things and this is what we use at Cockroach Labs, it's called Pebble. So I'm very familiar with the internals of that, but it's kind of all based on this idea that the, the data is kind of stored in immutable files.
+</details>
 
+**[Speaker 1]**: 那你们是怎么决定创立 Cockroach Labs 的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So how did you decide to found Cockroach Labs?
 </details>
 
-**Guest**: 是的，以前管理依赖关系就如同手写汇编语言一样晦涩且极易出错。谁也不希望在刀耕火种的原始配置中手动声明复杂的构建依赖。一旦遗漏或写错某条依赖链，整个编译就会崩溃。而通过引入声明式的抽象规则，开发人员只需要声明“我的组件依赖什么”，底层系统便会自动解析整个依赖图并执行增量编译。
+**[Speaker 2]**: 我们在 Square 工作的时候，我和我的联合创始人——其实是三个人，我们都在 Square。其中一个是 Spencer，我之前提过，他之前做过 Gimp，是我大学室友。还有……
+<details><summary>Original English</summary>
+**[Speaker 2]**: While we were working at Square, my co-founder and I, it was actually three of us, we were all at Square. And one of them, Spencer, I mentioned earlier, he was working on the Gimp, he's my college roommate. And, uh.
+</details>
 
-这为工程生产力带来了质的飞跃。在 Google 庞大的单一代码库（Monorepo）环境中，清晰规范的依赖结构让数万名工程师能够高效协同，构建流程变得极其干净、模块化且高可靠。大家自发地迅速拥抱了这套新体系。
+**[Speaker 1]**: 他以前也在 Google。
+<details><summary>Original English</summary>
+**[Speaker 1]**: He was also at Google.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 他以前也在 Google。另一个人叫 Ben Darnell，以前也在 Google，他加入我们做了 Viewfinder，最后也一起去了 Square。我们当时就是在琢磨要做什么项目。其实早在 Viewfinder 的时候我们就有了这个设计——当时我们四处找一个数据库来构建 Viewfinder，但都不太满意市面上的东西。Google 内部的技术看起来更好，我们有 Big Table、Spanner 之类的。
 
-**Guest**: Yes, exactly. It was like dealing with dependencies in assembly language. Nobody wanted to write their dependencies in assembly language where a single mistake meant missing something. Instead, you express dependencies declaratively, and from this, the build system handles the direct compilation and dependency tree. This brought massive productivity improvements. In Google's massive repository, a clean codebase structure helps improve productivity, making builds demonstrably simpler, cleaner, and faster. So we experimented, created these build files, and people enthusiastically adopted them.
+我们四处看了看，当时已经有 each base（原文如此）了，但我不太满意。还有一些其他的系统，比如 React（原文如此）之类的。在某个时候我们就想出了 Cockroach 的一个初始设计。我当时说：“不不，伙计们，我们做的是移动端照片分享网站，不该去造分布式数据库。”于是就把它先搁置了。我觉得那时候这么做绝对是对的——也许吧。或者看后来的结果，也许我们那时候就该转型放弃做移动端照片分享网站。
 
+后来到了 Square，我们看到他们在数据存储系统上也遇到了一些同样的问题。Spencer 非常擅长说服人，他说服了部分管理层：“嘿，能不能让我们兼职做一下这个？”看看这个设计到底有没有生命力。然后他就把我和 Ben 也拉进来了。最终它开始受到外部的关注。我们就想：“嘿，我们能不能把它拆分出来，独立成立一家公司？”事情最后就是这样发展的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: He was also at Google. This other guy, Ben Darnell, who was also at Google, he joined us at Viewfinder, ended up at Square. We, you know, like, we're kind of just noodling on a project to do. And we'd, we'd actually had this design back in Viewfinder, we're like, ah, we didn't, we had looked around for a database to be using in order to build Viewfinder on top of. We didn't really like the things that were out there. The technologies inside Google looked better. We had the Big Table, we had Spanner and whatnot.
+We were looking around and, you know, like each base existed, but I wasn't quite happy. And there's some other systems like React and others. And, you know, at one point we're just kind of like, you know, came up with a design for Cockroach to be an initial design. And I was like, no, no, guys, we're doing a mobile photo sharing site. We shouldn't build distributed, you know, database. So we, we put it on the back burner, which I think was absolutely the right thing, maybe. Or maybe we should have pivoted away from doing the mobile photo sharing site, given the way things worked out.
+And then we got to Square and we saw some of the same problems that they were experiencing with data storage systems. And Spencer is very convincing, he was convinced some of the management that like, hey, can you just work on this part-time? And to see if it had life behind the, the design. And then he kind of conscripted Ben and I into it. And eventually it started gaining, you know, attention externally. And we're like, hey, can we go and spin this off into a company? And that's what ended up happening.
 </details>
 
----
+**[Speaker 1]**: 然后你们成立了公司，但我理解你们一开始没有拿风投（VC）的钱，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so you started a company, but I understand you didn't raise VC funding initially, right?
+</details>
 
-### 下一代分布式存储：从 GFS 到 Colossus 的架构演进
+**[Speaker 2]**: 那是 Viewfinder 的情况。在 Viewfinder，我们有意避开了风投的钱。事后来看，我不建议这么做。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That was the case at Viewfinder. At, uh, we did it differently. At Viewfinder, we kind of eschewed the VC money. And, you know, in hindsight, I wouldn't recommend that. But.
+</details>
 
-**主持人**: 在做完构建系统之后，你又将精力聚焦到了什么方向？
+**[Speaker 1]**: 你不建议？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You wouldn't recommend?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是的，我建议拿风投的钱。因为以我的经验，VC 们非常非常聪明，能帮你应对很多挑战。我觉得有时大家会有一种印象，认为 VC 会把你推向各种方向——也许外面确实有一些糟糕的 VC 会这样。但我接触过的 VC，就是我见过的最敏锐的一批人。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I would recommend taking the VC money. Cause my experience, the VCs are very, very intelligent. They can help you navigate a lot of challenges. You know, I think sometimes there's this perception, you know, the VCs will push you into various areas. And maybe there's some bad ones out there that do. The VCs I've had experience with, just like some of the sharpest people, you know, I've ever met. And.
+</details>
 
-**Interviewer**: What did you focus on next?
+**[Speaker 1]**: 所以基本上就像是团队里多了个帮手。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you kind of have like an extra like, like person helping you on the team, pretty much.
+</details>
 
+**[Speaker 2]**: 给你做指导、提供建议、告诉你他们看到了什么。他们会给你意见，告诉你他们在市场上看到了什么、事情往哪个方向走，这对创始人来说有时候很难看到。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Mentoring you, giving you guidance, telling you what they're seeing. They give you advice, seeing what they're seeing in the market, where things are going, that is very hard for, sometimes for a founder.
 </details>
 
-**Guest**: 我之前提到了 Google 早期的分布式文件系统 GFS。随着公司业务规模呈指数级膨胀，在某个时间节点，我们清醒地意识到 GFS 遇到了严重的物理瓶颈和单 Master 节点的可扩展性瓶颈。
+**[Speaker 1]**: 尤其是作为技术创始人，对吧？你的精力都放在工程上了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Especially as a technical founder, right? That you're, you're focused on the engineering part.
+</details>
 
-因为我之前长期负责 Gmail 的端到端海量存储架构，在此期间我也自主实验探索过多种新型存储引擎，这些预研探索为下一代架构积累了关键的经验。因此，当 Google 决定启动 GFS 的下一代继任者项目时，我受邀成为了创设团队的核心成员——这个下一代分布式存储系统就是后来广为人知的“Colossus”。
+**[Speaker 2]**: 对对对。其实我们在 Cockroach Labs 是一开始就拿了钱的。几乎一离开 Square，我们就在湾区做了一轮小范围的路演，很快就有人感兴趣，立刻就拿到了投资。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Yeah, no, we actually took money right away for Cockroach Labs. It was almost like as soon as we left, we got, did a little roadshow, you know, kind of in the, the Bay area. And got some interest and, you know, got an investor right away.
+</details>
 
-据我所知，Colossus 至今仍然作为 Google 云端最核心的基础设施在运转。多年来它经历了多次重构与迭代，作为 Google 的第二代分布式文件系统，它彻底解决了元数据瓶颈并支持了前所未有的集群规模。
+**[Speaker 1]**: 不过我得问问这个名字。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I have to ask you about the name though.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**Guest**: Well, I mentioned GFS earlier. At a certain point, we realized GFS had severe limitations and bottlenecks in scalability. Because I had worked across the entire storage layer for Gmail, I had actually experimented with alternative storage systems—research that laid the groundwork. So we worked on this, and I was invited to join the founding team for Colossus, the successor to GFS. Colossus is still running today, having gone through multiple iterations at Google. It is the second-generation distributed file system.
+**[Speaker 1]**: Cockroach（蟑螂）这个名字是怎么来的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: How, how did the name of Cockroach?
+</details>
 
+**[Speaker 2]**: 嘿，你知道的，我们当年给 Gimp 起过名。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Hey, I, so, you know, we named the Gimp.
 </details>
 
-**主持人**: 那么，对于外部的工程师和架构师来说，Colossus 究竟是一个怎样的系统？从系统架构的外部视角来看，它该如何理解？
+**[Speaker 1]**: 是。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yes.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 那是我的主意，大学那会儿《低俗小说》（Pulp Fiction）刚上映，我们要给这个新的图像处理程序（image manipulation program）起名，我当时就觉得“哦，Gimp，太显而易见了”，结果就这么留下来了。后来在某个时候，我们刚在捣鼓这个新数据库，你总得给它起个名字，不能老说“我们在做这个分布式数据库”。Spencer 就说：“哦，Cockroach DB，蟑螂杀不死啊，我希望这个数据库也杀不死。”
 
-**Interviewer**: So what exactly is Colossus? When you describe the system from an external architectural perspective, how should we think about it?
+你知道，蟑螂在核末日里都能活下来。名字就是这么诞生的，然后就一直沿用了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That was, uh, that was mine, Pulp Fiction come out in college and like, which we named this thing, the new image manipulation program. I think we were thinking image manipulation program initially. And I'm like, oh, Gimp, it's obvious. And it just stuck. And at some point, you know, we're newly on the, this new database and you kind of want to give things a name. You can't just say, oh, we're, we're working on this distributed database. You kind of need something. And Spencer was like, oh, Cockroach DB, like cockroaches are unkillable. I want these things, this database to be unkillable.
+You know, and Cockroach is going to survive the nuclear apocalypse. So that, that was where the genesis was and just stuck.
+</details>
 
+**[Speaker 1]**: 对，不管多少个节点挂了，这东西还能一直跑着。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, we're, we're, whatever a bunch of our nodes goes down, this thing will still be up.
 </details>
+
+**[Speaker 2]**: 对对对。而且今天的 Cockroach DB 确实做到了这一点。我经常会指着说：“天哪，这也太棒了。”你杀掉一个节点——我们去年专门搞了整个宣传活动，其实就是为了证明它本来就有的能力，活动叫“逆境下的性能”（performance under adversity）——你可以对着它跑负载，杀掉一个节点，有时候甚至可以杀掉整个区域（region），系统依然能继续运行。这是我们在市场宣传上讲的故事。
 
-**Guest**: 是的。当我们在宏观上审视这套系统时，从外部抽象视角来看……
+但我们从客户那里也听到同样的事。他们的数据中心着过火，其他所有数据系统全挂了，只有 Cockroach DB 还在跑。我就觉得，太棒了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. And, you know, this is where we're at today with Cockroach DB. It's like one of the things that I point out, I'm like, holy crap, this is awesome. You kill a node, we, we did this whole campaign last year, which was really just to prove out something that had already been present. The campaign was performance under adversity, but just like you can run a workload against it, you can kill a node, you can sometimes kill a whole region and the system keeps on going. And it's like stories like that, you know, like what we did on the marketing side there.
+But also we hear this from our customers too. They've had fires in data centers and all the other data systems go down and Cockroach DB keeps on going. I'm like, that's awesome.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 谁需要分布式数据库？
 
-**Guest**: Yes. When talking about the system and thinking from the outside...
+**[Speaker 1]**: 你们刚开始的时候，都是哪些公司、哪些初创公司想用 Cockroach DB？后来又是怎么变化的？打个比方，我创立一家小的初创公司，需要一个数据库，我通常会选 Postgres，对吧？因为它免费，大家都在用，我就跑在单个节点上。你觉得通常科技公司在什么节点上会觉得：“好吧，单节点不够我用了”——是因为它会挂掉？
 
+还是因为业务规模超出了它的承载能力？我想了解的是，公司通常在什么时刻会跟自己说：“我们需要一个分布式的数据库”？
+<details><summary>Original English</summary>
+**[Speaker 1]**: When you started out, who, who were companies, startups that who wanted to use Cockroach DB? And, and how has it changed since? Cause you know, like just making the case like, okay, I'm, I'm starting a startup. It's a small startup, like I will need a database and I'll, I don't, I'll split them. I'll typically choose a Postgres, right? Cause it's free, everyone's using it, I, I'm running it on node. At what point did you see that typical, typically tech companies are like, okay, like this is not enough for me that it's running on a node either because it can go down?
+Or because I'm outgrowing it, what was it, they're outgrowing like, I'm, I'm trying to get a sense of like, at what point did companies say like, tell themselves like, we need something distributed?
 </details>
 
-<!-- chunk 3/8 -->
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-### 对象存储演进与纠删码引入
+**[Speaker 1]**: 在数据库方面。
+<details><summary>Original English</summary>
+**[Speaker 1]**: In a database.
+</details>
 
-**Colossus 工程师**：你看类似 S3 这样的系统，它属于一种对象存储（Blob Storage）。当时拥有的是一个扁平命名空间（flat namespace），就像 S3 那样，每个对象都有名字，但它的能力其实非常受限。它并不是一个 POSIX 文件系统。因此在目录层面，甚至都没有一套完善的权限体系，其中很多功能都是后来才补充添加进去的。然而文件实际上是存放在离你很近的物理机器上。整个系统就是一个庞大的服务器集群（机房车队），承载着此类服务，里面存放着所有文件。客户端在访问时，系统会把数据写入磁盘，如今则更多采用 SSD。所有这些数据都需要进行副本复制，以防故障发生。
+**[Speaker 2]**: 是啊。很多时候，公司是在遭遇了灾难之后打电话给我们的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. I mean, oftentimes we have companies calling us up after they've had a disaster.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 所以就是，节点挂了或者硬盘坏了之类的事。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So, so it's like, yeah, a node went up or a hard, hard drive failed, that kind of stuff.
+</details>
 
-**Colossus Engineer**: みてください S3 のようなもの。BLOB ストレージの一種彼が持っていた物フラットネームスペース、S3 のようなもので、名前があり、しかし彼女はとても限定。えっと、でもこれはファイルシステムではない POSIX。だから、カタログには、完成すらしていなかった許可制度。その多くは後から追加されました。しかしファイルは保存先お近くの車。全体がある公園だよ、君のねそういう種類のサービスすべてのファイルが含まれています。彼らはそれを書き留めるか、今は SSD に搭載されています。クライアントはアクセス。そしてこれらすべてが複製するためもしそれらが起こるなら。
+**[Speaker 2]**: 你知道，我们倒不完全像“追救护车的律师”，但如果你看到某家公司出了大故障，我们有时会试着去敲敲门。不过他们自己也会打给我们。比如有一家非常大的银行，现在是我们的客户，我觉得我不能点名，但你可以去查，他们曾经因为天气事件发生过一次非常严重的故障。在那之后……
+<details><summary>Original English</summary>
+**[Speaker 2]**: You know, we, it's not quite like we're ambulance chasers, but if you see an outage, like a big outage from some, you know, company, you know, it's like, we'll sometimes be trying to knock them up. But also they, they will call us, you know, and being like, there is a very big bank who's now a customer. Don't think I can name them, but you can go read, they had a very serious outage due to a weather event. And after that.
+</details>
 
+**[Speaker 1]**: 我猜那次大概把一整个区域或者数据库给打挂了，或者是光缆还是树倒在什么上面了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Which probably knocked down, I'm, I'm assuming a region or a database or an operating cable or tree fell on something.
 </details>
 
-**Colossus 工程师**：虽然我不确定具体是什么确切时间，但后来 S3 逐步引入了纠删码（Erasure Coding）。而在 Google 内部，我们也在 Colossus 中实现了纠删码。这在当时算得上是一项重大的技术突破。
+**[Speaker 2]**: 它打挂了整个区域，是一次区域性的停电，整个区域都瘫痪了。然后 CEO 就下了死命令：“不行，我们必须能够扛住这种事。”这个命令就一路往下压。你也能在别的地方看到这种情况，比如我们早期的一个客户，他们跑在 AWS 上，刚好达到了单个 Ror 实例（原文如此）能跑的最大规格。通常到了这个时候，你就得给数据库分片（shard）了。这是非常标准的做法。
 
-<details>
-<summary>Original English</summary>
+你把你的单节点数据库拆成 10 个、20 个或者 100 个分片。Google 当年也曾这么干过一段时间。但这对应用开发者来说是个非常沉重的负担。我们一向是这么形容的：到了那个地步，应用开发者就变成了数据库开发者，而且干得很糟糕。他们得自己去实现分布式事务、索引之类的东西。我们觉得，这份负担应该由数据库开发者来承担。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It knocked down a whole region, you know, it was a region-wide power outage, knocked down the region. And there's a mandate from the CEO. It's like, no, we just have to, you know, be able to survive these things. And that gets pushed down all the way. And you, you see this in other places where, you know, one of our early customers, they're running on AWS and they just got to the maximum size you can run in a Ror instance on. And then what would typically happen at that point is then you have to shard your database. You know, this is very standard practice.
+You, you take your, your single node database, you create ten or twenty or a hundred shards. And this is what Google done for some period of time. And that's a, a heavy burden on the application developer. And the way we always phrase this is like, I mean, the application developer is becoming a database developer at that point, and they're doing it poorly. You know, they're trying to implement distributed transactions or indexes and whatnot. We felt the burden for that belongs on the database developer.
+</details>
 
-**Colossus Engineer**: いつなのかはわかりませんが、時々 S3 エンコーディングを受信しました消去、私たちはエンコードコロッサスにおける消去。それある種の大きな突破口。
+### 自动分片与 B 树
 
+**[Speaker 1]**: 我们能不能聊聊自动分片（automatic sharding）？我觉得大多数人应该都知道什么是分片，但我们不如先从手动分片开始聊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Can we talk about automatic sharding? I think it's safe to say some, most of us will know what, what sharding is when, when you're, but actually let, let's start from like manual sharding.
 </details>
 
-**主持人**：等一下，这具体指的是什么编码技术？
+**[Speaker 1]**: 然后再聊聊怎么实现自动分片。如果你能告诉我们，像 Cockroach DB 这样的数据库有哪些策略可以真正把这份负担从你身上卸下来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then how you can implement automatic sharding. And if you can tell us like, you know, tactics that a database like Cockroach DB can can do to actually just take that load off of you.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 好的。我觉得最基本的分片形式有点像哈希表。比方说你有固定数量的分片，比如就是 100 个分片。你的数据模型是一个有很多数据的用户。你直接拿用户去映射，哦，他映射到其中一个分片。你可以靠哈希函数来获得比较均匀的分布。但这的问题在于，到某个时候，你的某个分片会满，你就得重新分片（re-shard）。那是一个非常非常繁重的大工程。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. So I I think the the very basic form of sharding is a little bit like the hash table. Let's say, you know, you have a fixed number of shards, like, let's say it's just a hundred shards. Your data model is a user with a lot of data, say, with the user. You just take the user and you say like, oh, they map into one of the shards. And, you know, you you can just rely on the hash function to get like fairly even distribution. The problem with this is at some point, you know, one of your shards will get full and you have to kind of re-shard. And that's a very, very onerous project.
+</details>
 
-**Host**: 何、何のエンコーディングですか？
+**[Speaker 1]**: 我猜重新分片说白了就是，比如每个节点就是一个硬盘，你往里写用户数据，它满了，你就得想办法把它拆开、搬走、重新映射，还得更新知道这些数据住在哪里的元数据，诸如此类的事。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then re-sharding, I guess, a simple way to do is like, if it was just a hard drive, I don't know, per per node, where you write the user data, it gets it gets full and you're like, okay, well, I now need to split it somehow. I need to move it. I need to remap it. I need to reject my metadata, which knows where this data lives, that kind of stuff.
+</details>
 
+**[Speaker 2]**: 对，而且这取决于你具体是怎么把用户 ID 或者分片键映射到分片的。你可能得把它们全部重新映射一遍，对吧？这很常见。所以……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, and depends on exactly how you're doing that mapping from like, you know, the user ID or whatever your shard key is to the shard. You might have to remap them all, right? This is very typical. So
 </details>
 
-**Colossus 工程师**：哈哈，我们采用的是里德-所罗门算法（Reed-Solomon Algorithm）。
+**[Speaker 1]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 哈希表里也会这样：通常为了扩容哈希表，你基本上得建一个新的哈希表，大小翻倍，然后把所有数据拷过去。这算是非常基础、直白的办法。在这之上你可以加各种复杂度，其中一种叫一致性哈希（consistent hashing），有好几种技术可以实现它，它们的工作原理都挺有意思的。在一致性哈希里，你可以新增一个节点，然后只需要从每个分片里搬一小部分数据过去就行。
 
-**Colossus Engineer**: ハァ。私たちは使用済みリードのアルゴリズムソロモン。
+有很多系统这么做，我记得这就是 Winter Lies Cassandra（原文如此）的做法。Cockroach DB 的做法更接近 Big Table、Spanner、H Base：我们不做哈希，而是把系统里所有的键（key）——在任何系统里都可以这么看——想象成一个巨大的连续键空间（contiguous key space）。然后你把连续的区间（contiguous spans）切分出来。接着你得在这些连续的区间之上建立一个索引。我刚才描述的东西，听起来其实非常像 B 树（B tree）。
 
+所以顶层有一个这样的索引，它会给你做映射：“我需要这个区间，它在哪个节点上？”这有点像 B 树，你稍微眯起眼睛看，我觉得只要你眯起眼睛看，所有东西要么是 B 树，要么是哈希表，就是那种索引结构。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So and this happens in hash tables where, you know, oftentimes in order to grow the hash table, you just have to essentially create a new hash table, double the size and copy all the data over. Now, that's kind of like the very basic straightforward way. And there's various levels of complexity you add on it. One of them is called consistent hashing. And there's various techniques to do this. It's kind of fascinating like how they all work. But in system hashing, you can add an additional node and then it only moves a fraction of the data from each shard over there.
+There's various systems to do that. And I believe this is like Winter Lies Cassandra. The way Cockroach DB does is more into big table, more into spanner, more into H base, where instead of actually hashing, we actually take, you know, you can imagine all your keys in a system. And this is always true in any system. They can imagine that just in one big contiguous key space. And then you kind of partition contiguous spans of that. And then you have to build up an index on top of those contiguous spans. And you, what I just described there actually sounds a lot like a B tree.
+So there's this index on top that is like that that maps you from, you know, like, I need to have this range, which node is it on? And this is a little bit like a B tree, you know, he kind of squint, you know, it's like, I think you squint and everything's either a B tree or it's a hash table and, you know, that index structure.
 </details>
-
-**主持人**：说到这里，听众听到纠删码时会联想到什么吗？比如有人会说“我想要多条冗余校验”，或者类似 RAID 阵列那种机制？
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 现在我开始明白了。我记得以前读过一篇讲 B 树的文章，可能是维基百科上的，上面说这是数据库里最常用的数据结构。现在我想起来了，当时我没太往心里去，因为我不是做数据库的。但现在我们聊着聊着，就自然地一次又一次碰到 B 树了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But it's now I'm starting to make sense because when I remember when I read, it might have been the Wikipedia article on B trees. It's it said, this is the data structure that is frequently used in databases. It's now coming back to me because I I didn't think too much of it. I'm not a date. I'm not not someone who builds databases. But now that we're talking, we just like organically keep touching on B trees again and again.
+</details>
 
-**Host**: えっと、それで、聴衆が消去によって、何か思いつきますか？例えば「私は欲しい線がある」、ええと、そしてそのようなもの、ええと、RAID と呼ばれる。
+**[Speaker 2]**: 是啊。它在数据库里出现的另一个地方——刚才说的是分布式数据库里的用法，其实从来没人真的叫它 B 树，只是我偶尔眯起眼睛看，发现它其实挺像 B 树的——另一个地方就是索引。如果你有一张表，在电子邮箱地址上建了个索引，并且想按顺序扫描这些邮箱地址，那数据库底层用的就是 B 树。你有的任何索引通常都会提供排好序的顺序。
 
+当然也有哈希索引，但很多时候都是 B 树索引。它们在数据库里无处不在。其实有一篇论文就叫《无处不在的 B 树》（The Ubiquitous B Tree），基本就是指出了这一点。我记得那篇论文是八十年代写的，而今天它们依然无处不在。它们是单节点数据库的基石，我做过的几乎每一个数据系统在某个地方都用到了 B 树。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And the other place that it comes up in databases. So this is where it kind of comes up in distributed databases and no one ever really calls it a B tree. I just kind of squint sometimes and I see like, actually kind of a B tree. But the other place it comes up in databases is for your indexes. So if you have a table and you have like an index on your email address, and you want to be able to scan over those email addresses in order, that's a B tree under the hood in a database. And, you know, like any kind of index you have usually provides sorted order.
+There are hash indexes, but oftentimes it's the B tree index. And they are ubiquitous in databases. There's actually a paper called the Ubiquitous B Tree. And, you know, basically, like, just identify that. I think that paper was written back in the eighties and they're still ubiquitous today. They are the foundations of single node databases and pretty much every data system I've worked on has had B trees at some point in place in them.
 </details>
 
-### Reed-Solomon 纠删码与存储成本优化
+### 强一致性与 Raft 共识
 
-**Colossus 工程师**：对我来说，传统完全多副本机制并不是绝对必需的。如果采用更高级的方案，如今这种方法也变得越来越普及。在当时，我们不得不强制让分布式文件系统支持这种机制。我们的关注点在于，如何获得更高效的数据存储机会。相比传统的全量副本存储，纠删码要高效得多。在老一代的 GFS（Google File System）中，存在各种各样的开销。过去为了保证可用性，往往不是存两份或者单副本，而是必须存三份数据副本。而引入里德-所罗门算法之后，存储开销大幅削减。我虽然记不清最初采用里德-所罗门的确切细节，但它实质上节省了近两倍的冗余开销。
+**[Speaker 1]**: 我想问问强一致性（strong consistency）。Cockroach DB 提供强一致性。对于刚接触分布式系统的新手，我们能不能聊聊各种一致性模型，以及为什么强一致性很重要、为什么实现它很难？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I want to ask about strong consistency. So Cockroach DB offers strong consistency. Now, for people who are a bit more newcomers to distributed systems, can we talk about the consistency models and then why strong consistency is important and why it's hard to implement it?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 切入这个问题的方式有很多。如果你用过数据库，大概听说过事务（transactions）。事务就是一种把一堆修改操作原子性地（atomically）执行的方式。所以数据库会谈原子性（atomicity）、一致性（consistency）、隔离性（isolation）、持久性（durability）。持久性很好理解：我往数据库里写东西，它必须被持久地写下来，这样万一崩溃了，数据还能回来。原子性就是说我想做一堆修改，我希望它们同时全部提交，或者同时全部中止。
 
-**Colossus Engineer**: 私はあまり完全必須レプリカ。私はできる A プラスを取るなら、.そしてますます今はあると思います。方法によっては、そうですね。はい。And we had to, uh- 強制的にそれは働くことです分散型ファイルシステム？あなたは集中していましたね。保留、保留機会より効果的データストレージ。それは彼らよりも効果的ストレージ。つまり、GFS では、ええと、さまざまな費用があります。保存しない場所 2 部または 1 部データのコピーまたは 2 部、3 回保存になるだろう使用。そしてリード・ソロモン大幅にそれを減らす。私はそうではない最初から覚えている私たちが用途リード＝ソロモンだが、それは実質的に 2 倍。
+我不希望出现只做了一半的操作。为什么这很重要？因为原子性让应用可以做一串操作，如果中间出错了，它全部都会回滚，这样开发模型就简单多了。然后还有一致性和隔离性，这两个概念经常被混在一起。隔离性指的是事务之间的隔离。
 
+我不想一次只跑一个事务——那样做起来很容易，对吧？我想并行跑很多个事务。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So I mean, there's multiple ways to kind of approach this, but, I mean, if you've used a database, you've probably heard the of transactions. And transactions are a way to perform a whole bunch of mutations atomically. So databases talk about atomicity, consistency, isolation, durability. The durability is really easy. It's like when I write to the database, it has to be durably written. So if anything crashes, it comes back. The atomicity is just referring to the fact I I want to do a whole bunch of changes. I want them all committed or all aborted at the same time.
+I don't want to have like some kind of partial operation. And why is this important? And why is the atomicity important? Well, the atomicity is what gets you to the point where it's like, as an application, I can do a bunch of operations. And if there's an error in, an error occurs, it all kind of gets rolled back and it's a much simpler development model to work within. And then there's the consistency and isolation, which kind of get, you know, kind of muddled. The isolation is referring to isolation between transactions.
+I don't just want to run one transaction at a time. That's easy to do, right? I want to run a lot in parallel.
 </details>
 
-**Colossus 工程师**：不过，采用这种方式也是带有保留条件的。虽然表面上看开销减少了，但背后需要技术权衡。对于未经深思的天真想法，通常会说：“好的，我的数据要在 3 个位置做副本”，也就是 3 个节点、3 台物理机器。然后你说：“这里一份拷贝，那里一份拷贝，总共 3 处拷贝。非常完美。如果其中一台机器故障爆炸了，我还剩下两份完整的拷贝，完好无损。”但是纠删码算法并不是傻傻地存储 3 倍数据，而是通过聪明的数学方法把原本 2 倍左右容量的数据切分打散到多台机器上。即使其中某些机器离线或损坏，数据依然完好保留，因为它已经被智能分片了。
+**[Speaker 1]**: 哦，是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 而且要让它们在并行运行时尽可能并发。但你又希望在尽可能并发运行的同时，从外部看起来像是存在某种串行顺序。这就是整个技巧所在：隔离性的黄金标准叫线性一致性（linearizability），不用太纠结这个词。比它低一档的叫可串行化（serializability），字面意思就是让你的事务有一个串行顺序。
 
-**Colossus Engineer**: でもあなたはあなたもこれを受け取ります留保付きで。それで、少ないように見えるが、上記の予約について。だからこそ、私は思うのですが、世間知らずは世間知らずだあなたが言うとこうなります：「はい、私は私のデータは 3 つの複製場所」3 つのノード、3 つのマシン、物理的な機械、そしてあなたはこう言います。「1 つのコピー 1 つのコピー、コピー 1 つ。私は３箇所。完璧です。もしそのうちの 1 つが爆発する、私はすべてを持っている 1 つは 2 つのまま残る、完璧に。そしてあなたはアルゴリズムはあなたなのいいえ 3 倍のデータ、そしてデータ量は 2 倍に賢く分割するそれらを機械間で、または、もしかしたらあなたはそれらを取り上げて下げてください。例えば、それらは爆発するだろう、私は私のデータはすべてまだ残っています。分割されているため半分に。右。
+但你必须在尽可能并发执行的前提下把这种顺序构造出来。可串行化的好处同样在于，它给应用程序提供了非常简单的模型，开发者不用担心程序里出现诡异的缺陷。可能发生的经典例子是银行，对吧？比如我有一个操作，先读取看我银行账户里有没有 100 美元可以转给别人。
 
+在较弱的隔离级别下，你可能会把那 100 美元扣掉两次。这就很糟糕了，对吧？我们希望准确跟踪你的银行账户余额，或者购物车里有什么东西——这类用例数不胜数。要是这里搞错了，就会出现非常严重的 bug。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And make it so that when they're running in parallel, they are running as concurrently as possible. But you want to have the appearance when they're running as concurrently as possible, that there is kind of a serial order to them. So this is like kind of the whole trick that the kind of the gold standard for isolation is called linearizability. Don't worry about that. There's a step down from that is called serializability. And that literally refers to having a serial order of your transactions.
+But you're having to construct that in a way that you're doing everything as concurrently as possible. And the benefit of this, the serializability is again, it's a very simple model for the application program. They don't have to worry about weird kind of defects occurring in the program. And some of the ones that can occur is like the classic description is of a bank, right? Where I might want to read, you know, like have an operation that reads and says like, do I have a hundred dollars in my bank account to transfer somewhere else?
+And you could like arrange for lesser isolation levels that you might be able to subtract that hundred dollars twice. And that's bad, right? You know, you we want to keep accurate, you know, track of your bank account. Or, you know, what's in your shopping cart? Or, you know, it's kind of like the the use cases are endless there. And you do this wrong and you have very egregious bugs.
 </details>
 
-**Colossus 工程师**：为了在高层次上理解这一点，你可以建立这样一个心智模型：假设你想要 8 份或 9 份数据碎片。Google 官方在公开场合也介绍过这种架构。比如总共有 9 个数据分片，只要其中任意 5 个分片存在，就可以完整重建出原始数据。这就意味着你即使丢失了多块磁盘或机器，依然能恢复数据。很多时候的典型配置是：前面 5 个分片是精确的数据载荷，剩下的 4 个分片是奇偶校验分片（Parity）。具体的参数细节我有些淡忘了，但核心原理就是这样。
+**[Speaker 1]**: 不过现在回到弱一致性和强一致性上。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But now going back to to to weak consistency and strong consistency.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 任何低于线性一致性或可串行化的模型，都可能被看作弱一致性。但我们也会说强一致性和最终一致性（eventual consistency）。最终一致性就是，有时我做了一个操作，但我可能没法立刻看到所有的更新。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Anything less than linearizability or serializability might be considered kind of weak consistency. But there's also like, you know, kind of strong consistency and eventual consistency. So the eventual consistency is like, sometimes I can do an operation and it might not be immediately, I might not be able to see all the the updates.
+</details>
 
-**Colossus Engineer**: あなたも使用メンタルモデル、もしあなたがただ望むならこれを理解する高レベル、つまり次のように言うことができます。「私は 8 人欲しい。このデータのコピー。」または、私には無理だと思います。使用九。彼らはすでに公の場で発言したこれについて。持っていますか約 9 データの断片だが、これらのうちどれか 5 つ断片は彼らのために使う再建。それつまり、失う君ならできるデータ。多くの場合、これはむしろ、ほら、最初の 5 人断片は正確ですレプリカ、その他 4 部パリティ。私は少し詳細をいくつか忘れていました。以上です。
+**[Speaker 1]**: 读到的结果不会立刻给我当前的更新。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The read results will not as they give me the current update.
+</details>
 
+**[Speaker 2]**: 但它们会在某个时间点回来——我写进去了一部分，剩下的会在某个时候出现。而且很多时候你……
+<details><summary>Original English</summary>
+**[Speaker 2]**: But they'll come back, you know, at some point, you know, I've written part of it and the rest of it will show up at some point. And oftentimes when you're
 </details>
 
-**Colossus 工程师**：你能从数学上证明这个算法到底可行还是不可行。这种可证明性非常关键，也是它能迅速落地应用的原因。它在工程上确实能够完美运转。至于背后的数学推导，坦白讲我并没有完全搞懂背后的所有高深数学。我有时挺后悔大学时没能多学点数学，但对于构建系统来说，其实并不需要你重新发明数学。里德-所罗门编码早在 1970 年代通信网络领域就已经被发明出来了。所以工程团队要做的是直接吸纳这项已有理论经验，并结合顶尖的系统工程能力，把它真正在大规模分布式存储系统中实现并稳定运行起来。
+**[Speaker 1]**: 最容易想到的例子就是你的信用卡余额，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: easiest thing is your credit card balance, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对对对。而且那样做更快，就系统能达到的性能而言更快。但同样，这对应用来说会更难处理一点。在分布式数据库或任何带复制（replication）的数据库里，经常会出现这种情况：我往主副本（primary replica）写了数据，然后从从副本（secondary）去读，结果数据还没到呢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Yeah. And it's faster to do it that way, faster in terms of just what the performance you can get out of the system. But again, it's a little bit harder for the application to deal with. One of the places this often comes up in in distributed databases or databases that have any sort of replication is that I could write to the primary replica and then I read from the secondary and it's not there yet.
+</details>
 
-**Colossus Engineer**: でも、あなたはそれを証明できますこのアルゴリズムうまくいくか、それともうまくいかないか？はい？これは少し非常に重要な理由できるだけ早くうまくいくでしょう。うまくいくよ。そして、そんな感じ。私はわからない、私は私には全く理解できませんでした。すべての数学背後にいるのは私いつも後悔していたそれ以上はしなかった数学大学ですが、そうではありませんそれは必要だった。あなた、どのように読書と飛行、改良版どのように機能したか、そうですよね？これはそれは 1970 年代のいつ頃だったか何か関連のあるコミュニケーションネットワーク。だからあなたはこれを取ってあなたが知っている、これを使っていますか？経験はありますが、使ってみてそしてあなたはすべてをしなければならない優れたエンジニアリングこのため、これがシステム内で作業しましたデータストレージ。
+**[Speaker 1]**: 这就是最终一致性。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That's eventual consistency.
+</details>
 
+**[Speaker 2]**: 对，这就是最终一致性。你通常可以想办法绕开它，但这会给应用开发者增加更大的负担，因为你得时刻留意这件事。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, that's eventual consistency. And you can often work around this, but just like puts bigger burden on the application developer because you have to pay attention to that.
 </details>
 
-### GFS 扩展瓶颈与 Bigtable/Colossus 循环依赖
+**[Speaker 1]**: 而在 Cockroach DB 里，你有强一致性，也就是说你一写进去，再去读数据库的时候，立刻就能拿到你刚刚写入的值。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then with Cockroach DB, you have strong consistency, meaning as soon as you're writing it, when you're reading from the database, you already get the written value back.
+</details>
 
-**主持人**：在构建类似 Colossus 这种既要保证数据高可靠、又要追求极致效能的分布式存储系统时，当时还需要解决哪些核心问题？
+**[Speaker 2]**: 你拿到的就是你写入的值，你写什么就读到什么。不管你是从写入的那个节点读，还是从另一个节点读，你拿到的依然是刚刚写入的数据。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You get the written value back, you know, it's like you, you read whatever you wrote. It doesn't matter if you're reading from the same, you know, node you wrote it to. If you read it from another node, you still actually get the data you just wrote.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 按逻辑来说，这里的权衡是不是延迟会更高？因为显然要实现强一致性，用最朴素的做法，你得写入所有副本，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Is the trade off logically enough that you would have higher latency? Because clearly to implement strong consistency, you would somehow need to, in the naive approach, you would need to write all replicas, right?
+</details>
 
-**Host**: そして、あなたが作成する分散システムデータストレージ、コロッサスなど、まだ物事は、普通だよ、君保存したいデータは安定しているが、効果的な方法で？他に何か問題はありますか？それは必要だった解決する？
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
+**[Speaker 1]**: 你们在 Cockroach 内部是怎么做的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What are you doing inside Cockroach?
 </details>
 
-**Colossus 工程师**：我认为关键问题集中在分片（Sharding）、动态重新分片（Re-sharding）以及元数据管理（Metadata）上。特别是在早期，Google 依赖 GFS 支持业务，但 GFS 面临着极其严峻的可扩展性限制。我记得当时的上限大概只能支撑约 1000 台机器构成的集群。从现在的角度来看可能觉得有趣，觉得这怎么可能够用呢？但在 2004 年那个时期，1000 台服务器已经是极其庞大的集群规模了。然而 Google 的业务发展迅猛，系统迫切需要扩展到能够支撑 10,000 台机器的规模。
+**[Speaker 2]**: 对啊，我们就是在往所有副本里写。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Well, we are writing to all the replicas, so.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 哦，好吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, yeah.
+</details>
 
-**Colossus Engineer**: 私は思う潜在的に重要シャーディングのようなもの再シャーディング、またはメタデータ、そういったこと。ええと、特に Google が GFS で働きたいこの制限があった拡張性。私あれが全てだったと思います。千人かもしれない車、そしてそれは何かどのような、どうやらこれは面白いそれだけでは足りないですよね？2004 年にしてはかなり多いように聞こえる年。そしてグーグル「いいえ、私たちはそれは必要だった最大 10,000 まで拡張可能機械」
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
+**[Speaker 1]**: 所以你们就是把它做得很快。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you're just doing it fast.
 </details>
 
-**Colossus 工程师**：随之而来的就是严重的系统瓶颈。在 GFS 架构中，GFS Master 节点陷入了巨大的困境。系统需要一个能够支撑海量对象的分布式主元数据存储系统。当时 Google 已经有了名为 Bigtable 的系统。于是 Colossus 选择将自身的文件元数据全部存储在 Bigtable 内部。这也是我个人引以为傲的解决方案之一。但实际上，我们将文件拆分为一个个分布式的 64MB 数据块分片（Fragments of 64MB），每个文件都是如此，并且配套了自动修复机制（Repair Work）。简而言之，这就是整体机制。因此，为了让 Bigtable 正常工作，Bigtable 需要运行在 Colossus 之上；而 Colossus 的元数据又存放在 Bigtable 中。
+**[Speaker 2]**: 就是把它做得很快、很高效。我觉得软件行业最让我着迷的一点就在这里：我们不断找到越来越精妙的方法，既让应用写起来更简单，又能保持非常高的性能。这些年来我们在这方面已经做得非常非常好了。数据库是我最熟悉的领域，但其实到处都在发生同样的事。比如我就特别惊叹于图形技术发展得有多快。
 
-<details>
-<summary>Original English</summary>
+我刚入行的时候，你literally是一个像素一个像素往外写的。而现在你有 GPU，每秒能处理几十亿个三角形——不管现在最新的数字是多少。无论你看计算机科学的哪个领域，都渗透了如此高的复杂度与精妙程度。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You're just doing it fast and making that efficient. I I think this is one of the things that kind of also fascinates me about the software industry is we keep on finding ways to be more and more sophisticated in order to provide, you know, like, do you do things that make it easier to write the applications, but do it in a very high performance way? And we've gotten, you know, very, very good at this over over the years. And this is the area I know about the databases. This is happening everywhere. Like, I'm just fascinated by how fast graphics have gotten.
+Where when I entered the industry, like you were literally like writing out each individual pixel. And now you have these GPUs that are doing like billions of triangles per second, whatever the current numbers are. And just like kind of standard, like how much sophistication I've got has gotten into every area of computer science, wherever you look at it.
+</details>
 
-**Colossus Engineer**: そしていくつかボトルネック。こんなのがあった GFS マスターノード、ちょっと窮地に立たされている。必要分散型メインノードメタデータストレージ for all objects. そしてシステムと呼ばれるビッグテーブル。コロッサス彼はメタデータ内部 Bigtable. そして、その一つは、私はそれを誇りに思っていますし、解決策の一つしかし実際は私たちは分散型分散型断片。これは一体何ですか？だった？Fragments of 64 メガバイト。そして各ファイル。はい。そして, repair work. そして That's it for short. したがって、最大の Bigtable なので、私たちは、Bigtable を動作させるにはコロッサスの頂上。
+**[Speaker 1]**: 关于 Cockroach DB 我还想再问一个东西，就是 Raft 共识（Raft consensus）。什么是 Raft 共识？
+<details><summary>Original English</summary>
+**[Speaker 1]**: One more thing on Cockroach DB I want to ask about is Raft consensus. What is the Raft consensus?
+</details>
 
+**[Speaker 2]**: 嗯，说到共识协议，最初的共识协议叫 Paxos，出了名地难实现。你可以把 Raft 看作 Paxos 的一个变体，它有点像是 Paxos 的替代方案，不过在我今天看来……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. I mean, consensus protocols, the the original consensus protocol is called Paxos and it was famously hard to implement. Raft was, you might think of it as a variant of Paxos. It was kind of like an alternative to Paxos, but in my mind today.
 </details>
 
-**主持人**：也就是说，这里形成了一个环状概念，就像韦恩图（Venn diagram）中的交集循环，对吧？数据加载时，它到底是怎么启动运行的？肯定需要某个地方来为这种依赖关系建模吧？
+**[Speaker 1]**: 然后这个算法就是你有一组节点，比如三个或者更多。那你怎么让它们达成一致？通常是对什么达成一致？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And and then because this is algorithm being that you have like a number of nodes, like three to a lot more. And then how do you get them to agree on? What what do you typically agree on?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，你们是对“写入已经发生”达成一致。你可以这样理解共识：假设你想复制数据，你往主节点写一份，往从节点写一份。但当你只有两个副本的时候，其实是不可能达成共识的。原因在于，如果发生崩溃然后我重启了：如果我在从节点上，我怎么知道主节点上有没有写入？如果我在主节点上，我又怎么知道从节点上有没有写入？
 
-**Host**: つまり、円の概念、見てくださいベン図、お分かりですか？ええ、まあ、読み込み中ですよね？はい、読み込み中です。ああ、そうだね。はい。どれか動いていますか？のように、どこかが必要何かをモデル化するということですよね？
+对吧？你永远会处在这种糊涂的状态里，要么得回滚一点，要么就丢数据。共识至少需要三个副本，当然也可以跨越超过三个副本达成共识。共识的思路是，我往三个地方写。平时你做读取的时候，其实不需要从多个副本里读。但如果发生了崩溃、我需要做恢复，那我就可以读三个里的任意两个。
 
+然后我就知道自己可以确定之前发生了什么。通常只有在恢复的时候，你才会真正去做这种共识读。所以平时读取一般只读一个副本；写入必须写全部三个，而在发生崩溃那类故障时，才会进行共识读。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. So you agree that the write occurred. So like the way to think about consensus. So you might think I want to replicate data and I I I write it to a primary and write to a secondary. And you you can't actually have consensus when you only have two replicas. And the reason you can't have consensus is if there's a crash and I come up, like if I'm on the secondary, how do I know if something was written to the primary? If I'm on the primary, how do I know it was written on the secondary?
+Right? And you're always going to be in this kind of confusing place where it's like, you either have to roll back a little bit or like, you know, you lose some data. And consensus requires at least three, but you can have consensus across more than three replicas. And the idea with consensus is I'm going to write to three places. And normally you don't actually, when you're doing a read, you don't read from a multiple of them. But if there's a crash, I have to do recovery, then I'm reading, oh, I can read from two of the, any two of the three.
+And I know I can like kind of determine what had happened previously. And it's usually just on the the recovery time that you're actually doing that consensus read. So reads are typically just happening from one replica. You have to write to all three and on a crash through that kind of failure is when the consensus read occurs.
 </details>
-
-**Colossus 工程师**：其实既是又不是。事实是在当时那个阶段，这种做法确实能够正常工作。虽然后来团队对这个架构进行了替换改造，但在一开始起步阶段，你必须利用手头现有的系统组件。尽管最终我们会消除这种循环，但早期 Bigtable 确实是构建在 Colossus 之上的，而 Colossus 又使用 Bigtable 来保存元数据，Bigtable 实例就常驻在 Colossus 顶层。这就是当时的实际架构，而且它稳定运行了很多年。我记不清他们具体是哪一年彻底重构移除这种依赖的。但在系统演进过程中，这种务实的工程 Hack 起到了决定性作用，它帮助团队走出了停滞不前的死局，让系统能够向前迈进。因为如果我们非要在最底层重新实现一套独立于 Bigtable 的元数据存储层，从零开始的话，那势必会造成巨大的工程延期，拖累 Colossus 整体系统的面世进程。
 
-<details>
-<summary>Original English</summary>
-
-**Colossus Engineer**: はい、いいえ。つまり本当のところは当時働いていた、そしてそれ以来彼らは交換したんだよ、なぜならそれは始め方とそれを使うには、あなたが持っているもの、そして最後にあなたは取り除くこれだが、いくつか Bigtable 財団は、 Bigtable はコロッサスを使用しました。巨像があり、 Bigtable を使用し、そしていつものように大型テーブル（立ち見）コロッサスの頂上。私が言っているのはこのことです。そして、すべてうまくいった。何年も前から、だから私はそれらがいつのものかは分かりません。これを処分しました。彼らはこれを削除しました一瞬だけど、えーと…えっと、あれは…でも、私は…そう思うのですが…何が作れるのか進行中のハッキング長い間、これらはハッキングであり、あなたを助けています死者から蘇るポイントですよね？移動ど真ん中ですよね？はい？なぜなら、もし私たちがそうしなければならなかったんだ、ほら、このようなことを実施する Bigtable レイヤーは、始めれば、簡単だろう遅延時間、必要コロッサスの創造。
+**[Speaker 1]**: 在 Cockroach DB 内部，你们给共识选几个副本？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And inside Cockroach DB, how many replicas do you choose for the consensus?
+</details>
 
+**[Speaker 2]**: 通常是三个。对于一些系统表，可能是五个。客户也可以自己控制。在数据库级别，你可以选五个、七个——如果你非常担心数据持久性，你可能会用五个。但写得越多，速度就会变慢，占用的存储空间也越多。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's typically three. For some system tables, it can be five. And then customers also have control of this. At the database level, you can write to five, seven, five is like, you know, if you're really concerned, you know, about the data durability, you might use five. But there's a slowdown, you know, the more you're writing to, it's like the more store space that.
 </details>
 
-### 存储硬件演进与 NVMe 的低延迟革命
+**[Speaker 1]**: 而且显然，我们刚才说的是节点之间的变慢，但如果它们是跨区域分布的，现在你对地震、停电之类的故障有了强得多的韧性，但同时你也会有额外的延迟——就是光速的基本物理限制，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And and obviously, like, we're talking like a slowdown with nodes, but of course, if they're like between regions, there's now you have a lot more resilience for, let's say, an earthquake or power outage or whatever. But now you will have additional latency, just speed of light basics, right?
+</details>
 
-**主持人**：在类似 Colossus 这样的分布式文件系统中，最令人震撼的是它们对外所承诺的性能指标——无论是在 Google 内部还是业界的分布式文件系统中，它们都承诺高吞吐能力、高可用性以及极低延迟。但在我看来，这一直是存在争议的技术权衡。在我有限的认知里，构建一个高吞吐或高容量的分布式系统可能不算太难，但每一次操作都要经过多条网络线路传输，这必然会带来高延迟。正如你刚才所描述的架构，分布式文件系统到底如何才能在保证高吞吐的同时，把访问延迟压到极低？
+**[Speaker 2]**: 光速延迟，没错。如果是跨全球的话，那是几十毫秒、上百毫秒，甚至更高。所以你在设计查询架构的时候，必须非常小心这一点。分布式数据库里有一个普遍规律，就是你不希望有太多的来回交互。你希望把所有读取放在一批并行读取里一次性发出去、拿回来，然后再做写入，对吧？
 
-<details>
-<summary>Original English</summary>
+但如果你做的是串行操作——读一行、写一行、读一行、写一行——那延迟就会一直累加起来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Speed of light latency, right? And it's, you know, tens, you know, or up to hundreds of milliseconds or even higher if you're going across the globe. So, you know, you have to be very careful with that in terms of how you architect your queries. And one of the things that is just a general truth, some of distributed databases, is you don't want to have a lot of back and forth. You want to kind of like do all your reads in one kind of parallel read set, get them back, then do your writes, right?
+But if you're doing like kind of serial operations where I read a row, I write a row, I read a row, I write a row, I mean, the latency is just add up.
+</details>
 
-**Host**: 私がシステムの中で衝撃的、コロッサスと同様に、彼女が約束すること、あるいは少なくともこれ約束されるだろう、それは Google 内部では、しかし、分散ファイルシステムは外部の、彼らは約束する高スループット能力、高いアクセシビリティと低遅延。そして私にとってはいつもやや物議を醸す、例えば、そうですね、私は思うこれはとても簡単です建てる分散ファイルシステムシステム。私の限られた知識おそらくできるでしょう。何かをする私は高い容量、しかしレイテンシーが高く、なぜなら毎回 This is for all the lines. あなたすでに述べたもの方法だが、どのように例えば、同意する、低くなる方法遅延、高スループット能力、また起こっているファイルシステム？
+### 关键任务系统与公司发展
 
+**[Speaker 1]**: 我们聊了创立 Cockroach DB，那公司后来发展得怎么样？今天到什么规模了？
+<details><summary>Original English</summary>
+**[Speaker 1]**: We talked about founding Cockroach DB, but how how has the company grown and where are you today?
 </details>
 
-**Colossus 工程师**：其实早期这些分布式文件系统的绝对延迟并没有想象中那么低。在机械硬盘为主的时代，不论是 Colossus 还是 AWS S3，你都能非常明显地感知到延迟。作为生产级系统，AWS S3 以及 Google 的竞争产品 GCS（Google Cloud Storage），在架构上都是优先针对带宽吞吐做优化。单次机械硬盘读取的延迟通常在 20 到 30 毫秒之间，这个延迟很大程度上直接受限于机械硬盘的物理寻道时间。即使后来部署到了普通 SSD 上，虽然延迟有所下降，但也受限于当时的 SSD 控制器架构。
+**[Speaker 2]**: 嗯，我们正在支撑关键任务型（mission critical）应用。这是我们的看家本领。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. I mean, we're being used in like, we're powering mission critical applications. This is our bread and butter.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 顺便问一下，你能不能解释一下什么叫“关键任务型”？因为……
+<details><summary>Original English</summary>
+**[Speaker 1]**: But by the way, can can you elaborate on mission critical? Because it's like, uh,
+</details>
 
-**Colossus Engineer**: つまり、これらの分散型ファイルシステム遅延はそれほど大きくない低い。つまり一生懸命にコロッサスが作った円盤今のところ、何をしているのでしょうか S3、あなたは本当に遅延に気づきます。非常に生産的システム、Google、うーん、GCS、 Google の競合相手、を基盤として構築された帯域幅、読書は 20～30 ミリ秒、そしてそれは限られている遅らせるハードディスク。もしインストール先 SSD、レイテンシーは SSD ですが、実際にはそうではありません最もモダンな SSD のレイテンシは、私たちの産業、単にどれだけ速く機器になった。
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
+**[Speaker 1]**: 在这个行业里你当然知道什么意思，但从外面看，有时候很难界定什么是关键任务型。我那个用来展示东西的 SaaS 算关键任务型吗？大概不算。
+<details><summary>Original English</summary>
+**[Speaker 1]**: if you're not, you are in the industry where you know what this means, but from the outside, it can feel hard to put a thumb on what is mission critical? Is is is is my sass that is like showing as a mission critical? Probably not.
 </details>
 
-**Colossus 工程师**：在整个存储行业中，硬件设备性能的飙升是革命性的。传统机械硬盘的读取耗时大约在 5 到 10 毫秒，我现在基本上都不会再去碰机械硬盘了。而现在通过 NVMe 接口从现代高速 SSD 读取数据，仅需 50 微秒（50 µs）。50 微秒是什么概念？1 毫秒等于 1000 微秒！两者之间的速度差距足足有几个数量级。现在涌现出许多新兴的初创公司与底层基础设施团队，他们敏锐地抓住了这个技术转折点。他们利用 NVMe 存储层，重塑并拉升了整个存储系统的性能表现。正如你所看到的，当底层物理硬件现实发生质的改变时，软件架构也必须做出相应变革。
+**[Speaker 2]**: 是的。在我看来，关键任务型指的是那种——我们也会叫它们核心层级的应用，就是维持一家公司运转的“皇冠上的明珠”。比如交易系统，你的交易系统不能挂。如果交易系统挂了，那就是个非常严重的问题。或者运行交易系统的机构，比如银行系统。不过我们也跟 DoorDash 合作——可能有些人觉得把他们的墨西哥卷饼送到手不算关键任务系统。
 
-<details>
-<summary>Original English</summary>
+但对 DoorDash 来说，它当然是，对吧？要是那套系统挂了，问题就大了。我们还支撑着购物车之类的系统——如果购物车挂了，那家公司每小时就会损失几十万、上百万美元。这就是我们所说的关键任务型。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So mission critical to my mind is like these kind of, the other term of our dis tiers, their applications, the ones that are like just the the core crown jewels of what's running a company. You know, like a trading system, you know, your trading system can't go down. If the trading system goes down, this is kind of a critical problem. Or the firm that is running the trading system, you know, banking systems. But also, you know, like, we work with DoorDash, you know? Like, some people might think that delivering their burrito is a kind of a mission critical system.
+It certainly is for DoorDash, right? You know, if that goes down, it's problematic. We power shopping carts. You know, other stuff like this where it's like, well, if the shopping cart goes down, you know, that company is losing, you know, hundreds of thousands, millions of dollars per hour. So that that's kind of the critical you think about.
+</details>
 
-**Colossus Engineer**: ハードドライブから読み込んでいますディスクは現在使用中です 5～10 ミリ秒、つまり、私は私は決して触らない。ハードドライブ。 NVMe 経由で SSD から読み込む 50 マイクロ秒かかります。 50 マイクロ秒。これはマイクロ秒、1 ミリ秒 1000 マイクロ秒。だから私たちは私たちが話しているのは大きな違いだ。さて、今はスタートアップ企業がありますまたはインフラストラクチャ企業が始めるそれを使え彼らができるという事実 NVMe レイヤーがあり、彼ら、彼ら、彼ら物を引き上げる、または予想通り、あるいは予想外だが、おっしゃる通り、例えば、物理的現実変更すれば、システムを作成する使用すべきここに。
+**[Speaker 1]**: 对，当然他们会亏钱，但同时他们的客户也已经习惯了它就像自来水一样一直能用。一旦不能用了，就像水电断了一样，对吧？停水停电你死不了，但这不是你预期的样子。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I I guess, of course, that they're losing, but but this is like when the other their customers are also like, they're used to this just working like running water. And then when it's not the same thing as when your utility breaks, right? Your water electricity is out, you'll survive, but it's not what you expected.
+</details>
 
+**[Speaker 2]**: 对对对，大家都会想：“我们活在什么年代了，居然还会停电？”我们在 Google 的时候脑子里就被刻进了这个观念：Gmail 不能挂，大家都在……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah, yeah. And everybody's like, what, how, what age are we living in that the electricity goes out? We were kind of had this ingrained into our heads at Google. It's like Gmail cannot go down. People are, you know, relying
 </details>
 
-**Colossus 工程师**：毫无疑问，改用 SSD 之后磁盘速度获得了极大的提升。在 Google 或 Amazon 的同可用区（Zone）数据中心内部，延迟表现快得惊人。但是回想我们当年刚开始做 Colossus 时，数据中心可用区内跨机数据交换的耗时依然是毫秒级别的。回想起来，我常常感慨系统居然真的能够把如此高吞吐的服务稳定交付给上层。有时候我们会认为软件应该做得更快，甚至有些软件过于复杂了，我们往往依赖层层封装而忽视了底层开销。
+**[Speaker 1]**: 依赖它。
+<details><summary>Original English</summary>
+**[Speaker 1]**: relying on it.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 搜索不能挂，要是挂太久，人们就会跑去用别的系统了。在某种意义上，搜索好像不算那么“关键任务”，但等等，每一次搜索背后都是广告收入，你真的能看到营收曲线抖了一下。而且不只是营收抖一下，声誉也会受损。我觉得真正会把公司毒死的是这个——如果你的银行挂了很长一段时间，那声誉上的打击会惨烈到极点。
 
-**Colossus Engineer**: はい、もちろん、あなたもいいですか、それはディスクが SSD を使うとずっと速くなります。もっと早く。つまりそれはまさに狂気だ、どれくらい速いかゾーン内 Google センターの遅延 or Amazon. それははい、しかし私たちがコロッサスを創造し、それらが何だったか覚えている。ミリ秒データ交換、そしてゾーン。つまり、私はこれらのことを考えます。「本当に提供「うまくいった。」はい、時々私はソフトウェアはるかにより速く、そしていくつかのソフトウェア。時々私は多すぎる私たちは皆に頼っています私たちはそのようなことは一切しません。
+而且我们经常会说：“哦，然后老奶奶交不起房租，就会被赶出家门。”你必须非常非常认真地对待这份责任。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Search cannot go down, you know, if this goes goes down too long, people are going to move to other systems. And it's not like, you know, like in some ways, search isn't as mission critical, except, oh, wait, every single search is add dollars behind it. And you can actually notice the blip in the revenue. And it's not just the blip in the revenue, it's the blip in reputation as well. I mean, I think that's the one that really poisons companies is like, if your bank is down for a serious amount of time, the reputational damage there will be horrifically bad.
+And, you know, like we often talk about like, oh, and then grandma won't be able to pay her rent and she'll get evicted. You have to take this like responsibility really, really seriously.
+</details>
 
+**[Speaker 1]**: 而且说到 Gmail 是关键任务，就在刚才来这儿的路上，我们后来才交换了电话号码，之前一直都是用邮件联系——我跟你说我到哪了，你回邮件说你到了。我一秒钟都没想过它可能会挂掉。而且我觉得我们差不多是 30 秒内就互相回复的，对吧？我就是默认它肯定在，压根没费心去建第二条联络渠道。
+<details><summary>Original English</summary>
+**[Speaker 1]**: No, but also like just Gmail being mission critical, just on the way here, we only exchanged numbers later, but we were communicating over email like, oh, I'm, I was telling you that that you were telling me that you're here, I emailed. And I never for a second thought that it it could go down. And I think we were like responding within 30 seconds, right? And it's just, I just know it's it's there. Like, I I didn't like bother setting up a secondary communication line, so.
 </details>
 
-### 物理极限思考：光速、光纤与跨地域网络
+**[Speaker 2]**: 是啊。当你和用户之间建立起那种程度的信任时，你必须去维护它、投入它。但这反过来也给了用户一种自由，你不用去担心它——它就是能用。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. It's like when people just like, when you have that kind of level of of trust with your users, you got to maintain it and invest in it. But then it leads to this kind of freedom for the user as well, where you just don't think about like, I don't have to worry about it. It's just going to work.
+</details>
 
-**主持人**：这就像 Simon Eskildsen（Turbopuffer 创始人）经常提及的“餐巾纸数学估算”（Napkin Math Analysis）。从理论角度来审视硬件物理极限与软件设计的边界：从高速 SSD 读取数据与构建整体分布式系统之间存在巨大差异，人们往往会忽视物理层面的硬性约束。有时我们不仅要考虑人为软件栈带来的开销，更要直面底层存储系统的物理规律。在 Turbopuffer，他们在这方面做得极其出色。
+**[Speaker 1]**: 那公司规模方面，你们大概有多少工程师？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then in terms of the the company, like, how many engineers do you have roughly?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 我们有几百人。我其实不知道精确的工程师人数，110 个左右，但整个研发部门可能有 150 人。除了工程师之外还有其他角色，我被归为工程经理，工程经理其实也是工程师。我们一直在稳步增长。造一个分布式数据库要花挺长时间的，不适合心脏不好的人。所以花了好几年时间。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We have some hundreds. I don't actually know the precise engineering number, 110, but there might be 150 in R and D overall. There's other folks besides just engineers, I'm declared as engineering managers, those are engineers as well. And then, you know, like, we've been growing steadily. It takes quite a while to build a distributed database, not for the faint of heart. So it took a couple of years.
+</details>
 
-**Host**: ナプキンのようにサイモン・エリクソンとターボ Buffer はこれについて話しているナプキン数学的解析、つまり、こう思ったでしょう。「さて、理論はこうだ。ハードウェアの制限ソフトウェア; SSD からの読み取りはシステムを構築する、とは異なりええと、人は気づくだろう、私たちは、これ。はい、はい。そして時には、例えば、考える必要がある人為的な遅延もありますが、多くの場合、レベルに対処するストレージシステム Turbo  Popper では、彼らはそこで素晴らしいことをしている。もの。
+**[Speaker 1]**: 你还干了好几次呢。
+<details><summary>Original English</summary>
+**[Speaker 1]**: A couple of times.
+</details>
 
+**[Speaker 2]**: 对啊，我做过分布式存储系统，也做过分布式数据库，这真的不适合心脏不好的人。要把它做到一定程度的稳定性，然后在稳定性的基础上再提升质量、把 bug 全修掉，接着继续创新、榨出更高性能、加功能以便更好地集成到企业里，这些都需要大量的工作。我们的营收这些年一直在稳步增长，现在也处在一个能看到未来成功路径的位置上。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. Uh, yeah. Well, I did distribute a storage system. I did distribute a database. It's not for the faint of heart, right? So there's a lot of work getting it to a a level of stability, then a level of kind of quality beyond that level of stability, getting all the bugs out. And then continue to innovate and put more performance into the system, adding functionality to integrate better within within enterprises. Our revenue has been, you know, kind of steadily growing over the years. And, you know, it's at this place now where we we see a path to future success as well.
 </details>
 
-**Colossus 工程师**：你需要站在机器与人类感官差异的尺度上来思考速度。机器处理与传输的速度远远超出了人类的感知范围。例如，普通人类能够耐受的操作延迟大约在 100 毫秒左右；如果你在玩即时竞技游戏，可能感知到的帧时间在 4 毫秒左右。但机器对低延迟的渴望与要求远比这严苛得多。正如 Simon Eskildsen 用纯粹的数学数字向我们揭示的那样：跨数据中心可用区之间、跨地理区域之间的物理延迟，最终不可避免地会撞上物理学的天花板——光速在光纤网络中的传播速度。你想听一个令人惊叹的冷知识吗？
+### 编码习惯、管理转型与回归 AI 编程
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 我想问问你的编码习惯。你联合创立公司的时候，头几年自己写了多少代码？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And I want to ask about your coding habits. So when you co-founded the company, how much code did you write for the first few years?
+</details>
 
-**Colossus Engineer**: あなたには規模について考えてみよう車とスピードはるかに機械人間より速い感知。例えば、ある人が耐えることができる約 100 の遅延ミリ秒、またはあなたはゲームをプレイしています、もしかしたらあなたにはフレームレート約 4 ミリ秒ですが、車はたくさん欲しいそれよりも。サイモンは言う：「数学数字で、そして時には文字通りあなたを…ゾーン間の遅延、間の遅延地域、これ光速と fiber optics. 欲しいですかいくつか聞く驚きの事実？
+**[Speaker 2]**: 写了很多。我一直是个很高产的程序员。早期我写了大量代码——那时候我们三个都是技术联合创始人，Ben、Spencer 和我，都在写大量代码，我也不例外。我回头看自己的 GitHub 产出，巅峰年份大概一年能写十万行代码。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I wrote a lot. So I've always been a very prolific coder. I wrote a lot of code at early days. And early days, I mean, I was a kind of, we were all technical co-founders, Ben Spencer and I. And we were already a lot of code and I was no exception. But, you know, it's like, I look back at my GitHub output and, you know, it's like kind of peak years, maybe a hundred thousand lines of code in a year.
+</details>
 
+**[Speaker 1]**: 一年？
+<details><summary>Original English</summary>
+**[Speaker 1]**: In a year?
 </details>
 
-**主持人**：我很乐意听，请讲讲这个令人惊奇的冷知识。
+**[Speaker 2]**: 真的很多。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Which is a lot.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
 
-**Host**: 聞くのが好きです。驚きの事実。
+**[Speaker 2]**: 对，那是……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, no. So, uh,
+</details>
 
+**[Speaker 1]**: 我们说的还是 AI 之前。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We're talking pre-AI.
 </details>
 
-**Colossus 工程师**：在物理世界中，向远方发送数据包速度最快的方式，实际上是把信号发射到太空中去传播。为什么？因为光在真空中的传播速度要远远快于光在玻璃光纤中的速度。光纤并不是真空，光在光纤玻璃介质中的速度只有真空中光速的约三分之二左右。所以在更长地理距离上，通过太空自由空间激光或无线传输，能够覆盖更远的距离并获得更低的网络延迟。
+**[Speaker 2]**: 对，AI 之前！全是纯手敲的。在某个时候——我们一开始用的是一个叫 Rocks DB 的系统，它是一个 LSM。我记得是 2019 年，它遇到了局限性，我决定重写一个，于是猛推了一把，那部分大概写了四五万行代码。后来有一批其他人加入进来帮忙。回头看那个产出，我都在想：“天哪，要同时在脑子里装这么多东西真不容易。”光是要敲出十万行代码就已经很多了。
 
-<details>
-<summary>Original English</summary>
+行业里常说的平均值是一个工程师一个月 3,000 行代码，乘下来一年大概 36,000 行，这就算不错的了。所以我当时确实写了很多。不过回头看，你脑子里一次能装下的东西是有上限的。虽然从我刚入行到现在，工具好了很多，调试和测试技术都更好了，但那个量依然相当惊人。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Pre-AI, right? This is when you're back doing this manually, right? You know, at some point, you know, we started out using a system called Rocks DB, which is an LSM. At some point, I think it's back in 2019, you ran limitations with it. I decided we want to rewrite it and did a big push to, you know, right, that might have been like 40, 50,000 lines of code. And then a bunch of other people have come up and helped and like, you kind of look at that output. I'm just like, oh, my goodness, that was a lot to keep in your head. It's a lot just to type, you know, 100,000 lines of code.
+The average kind of like the industry talks about is 3,000 lines of code from an engineer in a month. And so if you multiply that out, maybe 36,000 in a year, that's good, right? So I was doing a lot. You know, I I kind of look at that and it's like, there's kind of a max that you can hold in your head at a time. The tools have gotten a lot better since I first entered the industry. We got better debugging techniques, better testing techniques, but still quite significant.
+</details>
 
-**Colossus Engineer**: 最速の方法荷物を送る弾丸を発射する彼を宇宙へ連れて行った。これは速度が真空中の光はより高い？はるかに速い。いや、正確には、まだ完成していない。真空。とんでもない。はい。だから、あなたはもっとカバーする距離。はい。
+**[Speaker 1]**: 你从一开始就是 CTO，联合创始人兼 CTO。但大概在 2022 年前后，你决定稍微退居幕后、少亲自动手一点，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And you were CTO from from from the beginning, co-founder and CTO. But there was a time sometime around like 2022 when you decided to kind of be a bit more hands off, right?
+</details>
 
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah.
 </details>
 
-**主持人**：是的，那在工程实践中，这具体到底该怎么实现呢？
+**[Speaker 1]**: 能跟我聊聊那段时间吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Can you tell me about that?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对工程领导者来说，一般的经验法则是：你得有自己的团队，你得管理团队。我们虽然有工程副总裁，但我当时也走到一个节点，在想：“好吧，我写代码的日子是不是结束了？我是不是该在更高的层面做指导了？”这个建议我听过很久了，以前一直顶着没听，但到某个时候我还是妥协了。我觉得那时候这个建议是对的，我不是说它当时错。
 
-**Host**: ええと、実際には、どうやってやるの？
+但从大概 2022 年到 2024 年，我的代码产出确实下降了。我记得 Swiss tables 那个事其实就是在那段时间做的，但我没怎么碰核心……
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, the general rule of thumb for engineering leaders is, well, you got to have your team, you had to manage your team. And we had VP of Engineering, but I was kind of getting to the point of like, okay, is my, are my coding days done? You know, like I just direct from a higher level. And, you know, I've got this advice for a long period of time and I pushed back on it, but, you know, I kind of acquiesced at some point. And I think it was the right advice. I'm not saying that the advice was wrong at the time.
+But there's time for it from about 2022 to 2024, where it's like my my output declined. I think I actually did the Swiss tables thing in that time period, but I wasn't doing much on the the core.
+</details>
 
+**[Speaker 1]**: 核心业务。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The the business.
 </details>
 
-<!-- chunk 4/8 -->
+**[Speaker 2]**: 对，核心业务。我偶尔会进去做点东西，但如果你整天都在开会，还要写代码真的很难。我觉得这就是核心矛盾所在。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, the the core business, you know, I would get in there and do some work, but like, it's really hard that if you're in meetings all day, to also do coding. I mean, I think this is the fundamental tension, if like.
+</details>
 
-### 空间通信与微波传输的物理瓶颈
+**[Speaker 1]**: 所以你接下了那种开会的负担、协调的负担，如果我理解得没错的话，以前你的脑子大多扎在代码里，现在大多放在代码之上了——业务、工程组织、客户之类的事情。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you kind of took on the kind of the meeting burden, the coordination burden, the
+</details>
 
-**Speaker A**: 请你把它发过去。
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: ……
+<details><summary>Original English</summary>
+**[Speaker 1]**: the the the stuff that was, if I'm reading correctly, before you spent a lot of your head in the code and now you're spending a lot of your head like above the code, the business, the engineering, the or the whatever customers, that kind of stuff.
+</details>
 
-**Speaker A**: Send it over, exactly that.
+**[Speaker 2]**: 客户，还有作为一名高管的职责。所以很难同时戴好所有这些帽子。后来我又重新回来写代码了，因为 AI 开始出现了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The the customers and just being an executive as well, you know? So very hard to wear all those hats simultaneously. And then I got back into it because AI started to emerge.
+</details>
 
+**[Speaker 1]**: 那你是什么时候开始用 AI 的？什么时候开始觉得它在写代码方面真有用的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So how, when did you get, when did you start using AI? When you start to find it useful or in terms of coding?
 </details>
 
-**Speaker B**: 确实就是这样。发送之后，Starlink 会将其传输到地球另一端降落接收。也就是说，你需要尽可能快地将信号送出大气层，同时完成数模转换。所有这些环节都需要时间。如果你能做到这一点，传输速度甚至会超过光纤电缆在介质中减速后的传播速度，我说得对吗？
+**[Speaker 2]**: 挺有意思的，最早出来的那些版本有点像“高级自动补全”……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, it's interesting because, you know, those initial versions of like kind of glorified autocomplete came out and
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 说的是 GitHub Copilot、早期的 Cursor 那些。
+<details><summary>Original English</summary>
+**[Speaker 1]**: we're talking with the GitHub Copilot, the cursor, the early
+</details>
 
-**Speaker B**: That's right. After that, Starlink transmits it, sending it down on the opposite side. That is, you want to get it out of the atmosphere as quickly as possible, plus the digital conversion. All that takes time. If you do this well, transmission can end up being faster than optical cable where the speed slows down in the medium, right?
+**[Speaker 2]**: 那就是我最早接触的。我们当时试过 Cursor，但它们都像是高级自动补全。不过你刚敲个开头，它就把函数剩下的部分填上了，你一看还觉得“等等，它居然猜对了，太疯狂了”，这挺神奇的。我们也在鼓励工程师们去用它。在某个时候——我记不清是我的主意还是联合创始人或者谁说的了——反正就是觉得：
 
+要想真正指导别人怎么用这东西，你自己必须得是个使用者。我觉得工程管理总的来说也是这样：你想管理工程师，就得懂得怎么当一名工程师。如果你不知道怎么当一个好工程师，就很难管好其他工程师。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That was the one I I had the first exposure to you. We dabbled with cursor at the time, but they're all like kind of glorified autocomplete. And it was kind of crazy that you could just start typing something, you know, like, fill in the rest of the function. You look at it and you're like, wait, I kind of got that right. This is crazy, right? And, you know, we're trying to encourage our engineers to use this. And at some point, you know, I can't remember if this is my idea or my co-founders or someone basically like, you know, like
+in order to like really guide people about how to use it, you have to be a user yourself. You know, I I think this is true of like engineering management in general, like you want to like manage engineers, you have to know how to be an engineer. Like, if you if you don't know how to be a good engineer, it's like really hard to manage other engineers.
 </details>
 
-**Speaker A**: 在任何其他物理介质中，传播速度都会变慢。我深入了解过这方面的讨论，有人提到使用卫星和微波链路，但他们并没有把这些方案提供给你使用。
+**[Speaker 1]**: 我觉得至少你很难跟他们产生共鸣。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I feel you'll have a hard time like just relating to them at the very least.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 完全正确。所以我就重新上手了。其实很早就看得出来，这东西肯定能成点气候，但当时还不清楚它能走多远、走多快。开始浅尝之后我觉得：“嗯，还不太够用，但不管怎样，我先重新开始写代码吧。”结果非常快地，你就看到它开始焕发生机了，比如 Opus 模型出来了。最先是 Sonnet，然后是 Opus。
 
-**Speaker A**: In any other medium, it's slower. I had discussions; I went deep into it. They talked about using satellites and microwaves, but they don't offer those to you.
+你看它们的时候会觉得：“哦哇，它们好像能干不少活了，虽然代码还是不太好。”但紧接着就是持续不断地进步。我开始大量用 Sonnet，后来开始用 Opus。然后我就迎来了和所有人一样的那个顿悟时刻——就在去年，去年十一月。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly, exactly. So kind of took on, I mean, like now, I mean, this is like, it was clear very early on, like, this is probably going to go somewhere. But it wasn't quite clear how far, how fast it would go. And you start dabbling this and I was like, oh, okay, well, it's not quite good enough. It's not quite good enough, but you know, let me start getting back into the coding. Very rapidly, you know, you started seeing the signs of life, like, you know, kind of the Opus models coming out. It was Sonnet first, then the Opus.
+And you're like, you're looking at these and you're like, oh, wow, okay. Well, they seem to be able to do quite a lot, but, you know, the code is still not great. But then it was just like the, just this cadence of continuing improvements. And, you know, I was starting to do a lot with Sonnet and then starting to use Opus. And, you know, I had that same moment everybody else did. And this was last year, last November.
+</details>
 
+**[Speaker 1]**: 十一月、十二月，寒假那会儿，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: That went November, December, winter break, right?
 </details>
 
-**Speaker B**: 但他们很可能会这么做。是的，没错。所以他们使用的高频波段其实波长并不够大，无法在自由空间中随心所欲地传播，因此他们必须依赖微波束。
+**[Speaker 2]**: 对，是感恩节。我记得特别清楚，因为……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it was Thanksgiving. I distinctly remember it because, you know.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 你没在休息，你在写代码，对不对？你在用 agent。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You were not chilling. You were coding, weren't you? You were agenting.
+</details>
 
-**Speaker B**: But they probably will. Yes. Yes. So what they do is, high frequency is not actually big enough to transmit through space freely, so they use microwave beams.
+**[Speaker 2]**: 我跟其他人一样在用 agent。在 Cockroach DB 上有一件事我一直想做很久了，就是我想在各种配置下测试 Cockroach DB——不同的纵向扩展，比如一个节点上有多少 CPU、有多少存储/磁盘，系统里有多少个节点——跨一整个庞大的配置矩阵去做测试。这种事一直很难排上优先级，因为它从来不显得有多紧急。
 
+但我一直有种直觉，这里面肯定能挖出东西来。然后在那四天的时间里，代码就在我眼皮底下凭空“具象化”出来了。我记得当时用的是 Opus 4.7 还是 4.5，具体版本号记不清了。我以前打字算挺快的，但我清楚记得当时那种感觉：代码就是在我眼前直接长出来的。你只需要提出要求——我都改掉了亲手打字的习惯，你只要提个需求，它就自己冒出来了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I was agenting just like everyone else. Yeah, I had this thing I wanted to do for a long period of time on Cockroach DB, which is like, I wanted to like test like all these configurations of Cockroach DB across like, you know, different vertical scaling, like how many CPUs you have on a node, how many stores you, disks you have on a node, how many nodes you have in the system and test across all this huge matrix of it. This is one of these things that couldn't ever quite get prioritized appropriately because it never seemed like kind of critical.
+But I've like, I always had this intuition, there was something there. And then over this like four day span, the code just like materialized as I was using. I think that was Opus four, seven or four, five, whatever the number was, like the recollection I had is, you know, like a pretty fast typer. And then I just remember having this feeling of like, well, the code is just like materializing before my eyes. You know, you would ask for these things. I got out of the habit of actually typing and you just kind of like ask for something, materializes.
 </details>
 
-**Speaker A**: 没错。但如果你真想达到极致的速度，就必须在它们之间建立某种真空管道之类的东西来进行传输……也许他们将来真会这么干。
+<!-- chunk 3/3 -->
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 如果你看过那种电影，里面会有这样一种典型桥段：一个软件工程师坐到键盘前开始打字，镜头切到屏幕，上面刷出来的速度远超人类极限。而且画面还来回切，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: If you've ever seen like some of those, you know, a movie where they they had this kind of archetype of a a software engineer gets in front of the keyboard and they start typing, show the screen, it's just like, it's going way beyond human speed. And then it was it was gone back, right?
+</details>
+**[Speaker 1]**: 我觉得作为软件工程师，我们以前总嘲笑这些桥段，我到现在还记得《剑鱼行动》（Swordfish）里的那个
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like, it was, we, I think a software engineer is like, we used to laugh at these, like, I I still remember Swordfish, the
+</details>
+**[Speaker 2]**: 哦，对，对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Oh, yeah, yeah.
+</details>
+**[Speaker 1]**: 桥段，他们把运行的东西或者出现的代码可视化，你看到那个人在打字，然后屏幕上一大行代码出来。软件工程师都在笑，因为现实根本不是那样，但那种效果真的太疯狂了，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: thing when they're visualizing the things are going or the code appearing, you know, you're seeing that the person's typing and then it's a big line. And a software engineer is like, we're laughing because it's not how it is, but but it's crazy that like that effect, right?
+</details>
+**[Speaker 2]**: 是啊，是啊。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah.
+</details>
+**[Speaker 1]**: 但现在，现在真是这样了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But now, now it is.
+</details>
+**[Speaker 2]**: 甚至比那个效果还要强，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's even better than that effect, right?
+</details>
+**[Speaker 1]**: 因为这一次它真的能跑起来了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Because it actually works this time.
+</details>
+**[Speaker 2]**: 而且相比之下，那电影里还算慢的。它生成出来的速度比那快多了。比如我们可以真的说，我们一直在聊 B 树（B-tree）。过去一个月里我又实现了一个 B 树。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And it's that's slow in comparison. It it materializes faster than that. Like you can literally go like, we've been talking about B trees a whole bunch. I implemented another B tree in in the past month.
+</details>
+**[Speaker 1]**: 你当然会的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Of course you did.
+</details>
+**[Speaker 2]**: 是啊。而且大概只花了 30 分钟就实现了可能一万行高度优化的 Rust 代码。我的意思是，这简直让人难以置信。我们回头应该查一下，一万行简直是个疯狂的量。你在物理上根本不可能打字打那么快。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And it took about 30 minutes to implement probably 10,000 lines of highly optimized Rust. I mean, it's just like, it boggles the mind. I mean, I, we should look up later, 10,000 lines is like a crazy amount. You physically cannot type that fast.
+</details>
+**[Speaker 1]**: 你重新开始写代码了，我们说的是那种 vibe coding 做原型，还是说你真的开始贡献正式的、可投入生产的、达到你在 Cockroach DB 所做水准的代码？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You you started getting back to coding, like, are we talking about kind of vibe coding prototyping? Or are we actually talking, you started to contribute like proper production ready code that is up the level of what you're doing at Cockroach DB?
+</details>
+**[Speaker 2]**: 嗯，最开始是做一个类似基准测试的工具，用来测试这个矩阵。我是 CTO，我下面有 CTO 办公室（office of the CTO）。CTO 办公室的职责就是创新。我当时在找我们可以创新的地方。我们想创新的领域之一，就是 Cockroach DB 集群更好的自动扩缩容（auto scaling）。大概在一月份的时候，我想出了一个，你可能会称之为研究突破的东西。
 
-**Speaker A**: Yes. But if you really want to be faster, you need to build something between them, like a vacuum tube to send it through... Maybe they will actually do that.
+这源自于我当时在这个领域里随便摸索，就只是和模型一起工作，试着去理解它。它们不仅擅长写代码，还擅长帮你探索设计思路。我觉得最迷人的地方在于，你得跳出“我完全清楚自己要做什么”的思维定式，而是更像：“嘿，我们有这么个问题，一起聊聊，当我的搭档吧。”然后
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, it started with this tool that was like this kind of benchmarking tool that tested this matrix. I am the CTO, I have an office of the CTO. The office of the CTO's mandate is to innovate. And I was looking for places like we can have innovation. And one of the things that we want to innovate in was, you know, better auto scaling of a Cockroach DB cluster. And kind of in the January timeframe, I came up with like, what I would think is like kind of a a research breakthrough, you might say.
 
+And it came about because I was dabbling in this area and just working with the models, trying to understand it. And they're not just going to coding, they're also good at like helping you explore design ideas. And I think this is kind of the fascinating thing where it's, you have to get out of the mindset of like, I know exactly what I'm going to build. But more like, hey, we have this problem, talk through it, be a partner with me. And
+</details>
+**[Speaker 1]**: 可以当个陪练搭档。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Could be a sparring partner.
 </details>
+**[Speaker 2]**: 当个陪练搭档，你可能听过这个建议：如果你卡在某个问题上，你应该去跟“小黄鸭”聊聊，去
+<details><summary>Original English</summary>
+**[Speaker 2]**: Be a sparring partner, you know, like there's this advice you might have heard that like, you know, if you're stuck on a problem, you should go yellow duck it, go
+</details>
+**[Speaker 1]**: 橡皮鸭调试法（Rubber duck）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Rubber duck.
+</details>
+**[Speaker 2]**: 橡皮鸭。我好像听说过叫小黄鸭，就是去对着某个东西说话，甚至不需要它回应。现在你可以对着这个系统、这个智能体说话，它会给你反馈。而且它并不总是对的。这就是关键，即使在今天，这些模型都很棒。Fable 很棒，Astro 也很棒。它们不总是对的，但它们知道的太多了，简直是百科全书式的。你可以极其快速地探索想法，然后指出：“嗯，这个听起来不太对啊。”
 
-**Speaker B**: 也许真的会。是的。
+然后它就会说：“哦，对，你完全正确”，你知道的，我讨厌那种阿谀奉承（原文为 sick fancy）。真是受不了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Rubber duck it. I think I've heard it as yellow duck, you know, go, just go talk to something. You don't even need to respond. Now you can talk to the system, this intelligence, and it will give you back stuff. And it's not always right. I mean, this is the thing, even today, these models are fantastic. Fable's fantastic, Astro's fantastic. And they're not always right, but they they kind of like, they know so much. It's just encyclopedic. And you can explore ideas super, super fast and then be pointing out, well, well, that doesn't sound right to me.
 
-<details>
-<summary>Original English</summary>
+And it'll be like, oh, yeah, you're absolutely right, you know, like, I hate that sick fancy. It's like, it kills me.
+</details>
+**[Speaker 1]**: 或者“你提出反对是对的。你按下那个按钮是对的。”那是新的一集了，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Or you're you're right to push on back. You were right to push the button. That's a new episode, right?
+</details>
+**[Speaker 2]**: 是啊。尽管如此，还是能取得如此快的进展。我觉得这简直不可思议。很快就从做点边缘的事情、搭点小工具之类的，发展到——基本上在过去八个月里，从一月份开始——我们一直在为一个新的发布做准备。很多东西都是这么产出的，由工程师们温和地推动着（原文为 gently powered engineers），现在整个公司都参与进来了，我觉得大概 100% 的工程师都在或多或少地使用它。
 
-**Speaker B**: Maybe they might. Yes.
+产出了大量代码。而且我觉得代码质量非常高。这些模型在测试方面做得不够充分。它们对性能的关注也不够仔细。但如果你能以正确的方式引导它们，我觉得这其实是个巨大的优势。任何做过管理的人都会觉得，这有点像当一个大团队的管理者，你不会去看每一行代码，但你肯定在帮忙架构这个系统。我觉得这两者之间有非常强的类比关系。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And yet like just able to make such fast progress. And I I I find it absolutely incredible. So quickly moved from just doing kind of side things, building up some tools and whatnot to building, you know, essentially over the last eight months, it's January, we've been building towards a, you know, a new launch. And, you know, like a lot of that has been produced, gently powered engineers and like the entire company has got on board with this now, where I think it's like probably 100% of engineers are using it to a greater or lesser degree.
 
+And a lot of code is being produced. And I think it's very high quality code. These models not test things adequately. They don't look quite intently enough about performance. But if you're like, you can guide them in the right way. And I think there's actually a huge advantage. Anybody who's done management before, it's a little bit like being a manager of people where you're a manager of a large group, you're not looking at every line of code, but you're definitely kind of helping architect the system. I think there's a very strong analogy there.
 </details>
+**[Speaker 1]**: 我有时会反对这个类比，因为我当过工程经理。我的看法是，和这些 agent 合作不像管理，因为管理有很多“人”的事务。作为经理，我回想自己处理过的一堆事，都是关于人的方面：人与人之间的冲突、绩效评估、开会等等。而这里完全没有这些。你确实需要编排（orchestration），这几乎像一种非常……
 
-### 深入底层：消除同步与多级缓存层次
+非常天真的管理方式，比如它们不会反驳，会直接开始干活。有时它们不太可靠，但我更愿意用“编排”这个词，因为我觉得管理涉及的东西要多得多。这更像是一个没有管理职责的技术负责人（tech lead），手下有一群实习生，但不需要管他们的绩效或其他任何事。如果你懂我的意思，我觉得更接近那种感觉。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I sometimes push back on this analogy, reasoning I I was an engineering manager. My take is that working with these agents, it's not like management, because management has so much of the human stuff. The like, as a manager, when I think of all this, a bunch of stuff I dealt with, which was the people's side of things, the conflicts between people, the performance reviews, the meeting, et cetera. And you have none of that. You do have the orchestration, like, again, this this is like, almost like, I guess, a really
 
-**Speaker A**: 在我看来，如今系统的极致性能之所以如此惊人，正是因为你在许多抽象层之上必须为吞吐与延迟付出代价。这是一个非常深的无底洞。你几乎肯定是在一个多线程系统上进行开发，对吧？然后你可能会想：“既然我在写多线程程序，我就必然需要同步机制。”然而，要想获得最顶级的性能，最好的办法其实是尽可能避免同步。这一方面是靠无锁编程技术，但另一方面更依赖于精细的数据排布，使得根本不需要锁。你必须时刻关注处理器架构。
-
-<details>
-<summary>Original English</summary>
+like naive way of management where like, you know, they don't push back, they they start to do it. Sometimes they're like unreliable, but you know, I almost like to use like orchestration a bit more because I feel management is is so much more involved. Like, I think this is the thing where like a tech lead who has no management responsibilities, but they have a group of interns, but they don't need to do what their performance, with their anything. Like, it's a lot closer to that, if you know what I mean.
+</details>
+**[Speaker 2]**: 对，我同意。我用“工程经理”只是个简称，实际上它更像是为一个 30 或 40 人的组织当技术负责人。或者当架构师。我觉得“架构师”这个词让我有点反感，但如果你是一个同时也在一线的架构师呢。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I I do agree. I I use the engineering manager shorthand, but it's really about being a tech lead for like a 30 or 40 person organization. You know, or being an architect for one. I I think the the term architect gives me a little bit of a distaste, but if you're an architect, he's also on the ground.
+</details>
+**[Speaker 1]**: 亲自动手的架构师（hands on architect）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: A hands on architect.
+</details>
+**[Speaker 2]**: 亲自动手的架构师。而且你不需要操心任何管理事务，这既是福也是祸。但你能把这些东西拉起来运行，这很了不起。如果它们犯了错，你可以不断纠正它们，直到它们做对为止。我们在人那边一直也能这么做，但现在我可以做得更快。我觉得对我来说最终的结果是
+<details><summary>Original English</summary>
+**[Speaker 2]**: Hands on architect. And you don't have any of the management stuff, which is a blessing and curse. But it's kind of remarkable that you can spin these things up. If they make a mistake, you can keep on correcting them until they get it right. We've always been able to do that on the human side and I can do it faster. I think the ultimate result for me is
+</details>
+**[Speaker 1]**: 你只需要对自己做的每件事都抱有更大的野心。你可以产出更多、性能更高、质量更高、更安全。所以我们的野心必须提高。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You just have to be more ambitious about everything you do. You can produce more, higher performance, higher quality, more secure. So our ambitions have to raise up.
+</details>
+**[Speaker 2]**: 你还提到在 AI 方面，大家都在用，你们也在做一些东西。而且在 Cockroach DB 里，你们现在也在构建一些与 AI 相关的东西。能聊聊这个吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: You also mentioned that with AI, like you're, everyone's using and you're building stuff. But also with Cockroach DB, you're now building something that is also related to AI. Can you talk about that?
+</details>
+**[Speaker 1]**: 是的，是的，我们在构建好几样东西。我的意思是，AI 就是未来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, we're building multiple things. I mean, AI is the future.
+</details>
+**[Speaker 2]**: 嗯，它肯定不会走了，我觉得这一点毫无疑问。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, it's here to say, I think that's for sure.
+</details>
+**[Speaker 1]**: 对，我是说，我们的论点之一——这并不疯狂——是未来的每一个应用程序都将由 AI 编写。当然，我觉得还是会有一些定制软件、手工打造的软件。我们会看到它继续存在，就像现在依然有人在写汇编语言一样。但它的规模会不断缩小。所以，由 AI 编写的软件占比会渐近地趋近于百分之百。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I mean, like, you know, one of our thesis, which is not crazy. Every application in the future is going to be written by AI. You know, I think there will be some kind of bespoke software, you know, handcrafted software. We will see that continue to exist just as people write assembly still, you know. But it's going to be diminishing size. So, you know, asymptotically approaching hundred percent of software will be written by AI.
+</details>
+**[Speaker 2]**: 生成，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Generated, right?
+</details>
+**[Speaker 1]**: 对，很难说人类作为主体——提供背后的能动性（agency）和愿景——这件事什么时候会结束。我觉得这可能还会存在很多很多年。但我认为代码从根本上会由 AI 来写。而且我觉得我们会看到应用程序的大爆发。我们在 Cockroach Labs 内部已经看到了，在别处也看到了。今年早些时候，我们推出了一个内部平台，让非工程师可以编写迷你应用程序。
 
-**Speaker A**: But I mean, in my opinion, performance today is just incredible, exactly because of how many layers you have to pay for performance. This rabbit hole goes extremely deep. You are almost certainly working on a multi-threaded system, right? And you think: "Oh, I need a multi-threaded program, so I need synchronization." To get the best performance, you just avoid synchronization. Part of this is lock-free programming, but part of it is layout so that locks aren't needed at all. You have to pay attention to the processor.
+我是说，你肯定也听说其他公司有类似情况，我们做了同样的事。结果在短短几个月内，就有了五百个、一千个应用程序。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's hard to say if like, when it's going to end, where the humans are the agent, you know, kind of like supplying the agency and the vision behind it. I think that might exist for many, many years. But like, I think the code will like fundamentally be written by the AI. And I think we're going to just see this explosion of applications. And we're seeing that inside Cockroach Labs or seen it elsewhere. Earlier this year, we kind of rolled out this internal platform where non engineers could write kind of mini applications.
 
+I mean, this is like, you're hearing this at other companies, we did the same thing. And over the course of just a couple of months, you know, five hundred applications, a thousand applications.
 </details>
+**[Speaker 2]**: 由非工程师写的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: By by non engineers?
+</details>
+**[Speaker 1]**: 由非工程师写的，主要是他们。我觉得这太棒了，比如我们的 HR 团队正在做这些小应用程序，说“这是我一直梦想着做的事情”。以前从来没人满足过他们的需求，各家公司的 CFO 都一样，我们的也不例外，他们现在能做出以前从来没法做的仪表盘。我觉得这非常赋能。我结婚了，我妻子需要软件，她自己做不了。我其实从来没帮她做过那个软件，这是我自己的失职。
 
-**Speaker B**: 没错，处理器之上还有整套完整的缓存体系。比如 L1、L2、L3 缓存，然后才是主内存和磁盘。要榨取极致性能，你就必须考虑这些层级。如果你优化了对缓存行的访问，程序的性能就会获得成倍的提升。有些人全天候都在死磕这种极高频的优化，还有许多其他维度的考量。如果你忽视这些，软件的运行效率就会一步一步衰退。
+但我觉得在未来的世界里，她能得到，每个人都将拥有为自己定制的软件。而且你还会看到每家公司都在打造越来越棒的应用程序和更高质量的系统。
+<details><summary>Original English</summary>
+**[Speaker 1]**: By non engineers, primarily by non engineers. And I thought it was awesome, like our HR team is building like these little applications, like this is the thing I've always dreamed about doing. And like, they were never serviced, like your CFOs all over the place and ours is no exception. Producing dashboards that they can never created before. And I think it's very empowering. I'm married, I have a wife, she needs software, she cannot produce that software on her own. And I have never actually helped her produce the software, which is my own failing.
 
-<details>
-<summary>Original English</summary>
+But I think there's a world in the future where she gets, like, everyone's getting custom software built for them. And you're just going to also see greater and greater applications and higher quality systems being produced by every company as well.
+</details>
 
-**Speaker B**: And there is a whole system of caches above the processor: L1, L2, L3, memory, and to disk. You need to work with these levels. If you optimize access to the cache, performance will be massively improved. Some people focus heavily on this all day. There are many other aspects, like this focus. You also get gradual degradation of software performance if you ignore it.
+### 工具栈与 Agent 使用方式
 
+**[Speaker 2]**: 今天你的技术栈是什么？在 harness、模型方面你用什么？你怎么运行 agent，是一个还是多个？你用什么终端？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Today, what is your stack? What do you work with in terms of harness, model? How you run agents, is it one agent, is it multiple? What kind of terminal do you use?
 </details>
+**[Speaker 1]**: 是的，它随时间演变过。我最开始重新接触 AI 的时候，用的是 GitHub Copilot。我用了二十多年的 Emacs，被说服转到了 VS Code。但那些现在都过去了。在某个时间点，我转用了 Claude Code。不知怎么的，我就开始用它了，在终端里跑 Claude Code。最近我是混着用的。我就说说我现在的配置。我用 Claude Desktop 应用，通过 Claude Desktop 应用来用 Claude Code。非常棒，Anthropic 干得好。
 
-### B-树对决标准库红黑树：从缓存行颠覆 STL Map
+我有时也用 Codex Desktop 应用，这样我就有个备选模型可以求助。对于我们正在做的一些非常关键的东西，我会让其中一个模型——有时候是最好的模型。我经常用最好的模型，比如 Fable。我最近开始用它，有时候是 Astra，有时候是其他的。但你可以让一个模型出设计方案，让另一个模型说：“嘿，这是我同事做的，你能把它批驳得体无完肤吗？”进行对抗性审查（原文为 adversary will review it）。它不总是完美的，对吧？
 
-**Speaker A**: 我们再深入聊聊编程和库的构建吧。你构建过好几个底层数据结构，那些设计堪称精妙绝伦。我觉得大众通常只把排序算法当成某种神奇的技术，你能不能简单讲讲？或者它其实要复杂得多？
+但对于特别特别关键的东西，我觉得这很有用。我们很快就要发布了，正在冲刺终点线。我告诉团队里的同事，特别是非常资深的人，现在就该用最好的模型。是的，这样做很值得。我一般就是直接用最好的模型。部分原因是，我其实不确定自己是不是真的从中获得了多得多的智能，但我不想有那种逐案决定用哪个模型的认知开销。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, it's evolved over time. So, you know, like when I first started dabbling the AI stuff again, it was, you know, GitHub Copilot. I was an Emacs user for like twenty something years, I convinced to move to VS Code. But that's all gone now. At some point, I moved to using Claude Code. That was the thing that, whatever reason, I just got started using it, it's Claude Code in the terminal. Of late, I use a mixture. So I'll just grab my current setup. I use the Claude Desktop app, Claude Code via the Claude Desktop app. It's fantastic. Good job, Anthropic.
 
-<details>
-<summary>Original English</summary>
+I also sometimes use the Codex Desktop app, just so I have an alternative model to turn to. For some very critical things we're working on, I will get, you know, one of those models, sometimes like the best model. Oftentimes, I'm using the best model like Fable. You know, I've recently started using that, sometimes it's Astra, sometimes it's the other ones. But you like, you have one producer design, you have the other one being like, hey, my colleague produces, can you kind of tear it up? You know, adversary will review it. And it's not always perfect, right?
 
-**Speaker A**: Let's talk a bit more about programming. You built several libraries, data structures that are quite brilliant. I mean, generally, people just think sorting algorithms are fascinating. Can you explain sorting simply, or is it much more complex?
-
-</details>
-
-**Speaker B**: 我懂你的意思，这些结构确实非常精巧。当你深入到这些底层细节时，就会惊叹：“等等，竟然有人能发明出如此聪明的点子！”以前我在 Google 做兼职时做过一件事，当时有位同事走过来对我说：“你知道吗？我们在代码库里到处都在使用 STL map 结构。”而标准库的 STL map 底层是一棵平衡二叉树，不管它是红黑树还是大学计算机科学专业教给学生的其他平衡树算法。他找到我并提出：“我觉得我们可以把这个做得更好。因为你看，现有的实现存在非常严重的 CPU 缓存命中问题。每次你在二叉树中遍历一个节点，几乎都会跳到一个全新的缓存行（cache line）上去。”
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: I know. I know all of this. Yes. And you look at it and go: "No, no, but this is clever..." Yes, you reach these levels where you say: "Oh, wait. Someone invented a really clever idea here." So, one thing I worked on when I did some part-time work at Google: a colleague came up to me and said: "You know what? We use the STL map structure everywhere." And the STL map is a balanced binary tree—whether red-black trees or whichever balancing algorithm they teach computer science students at university. And he came to me saying: "I think we can do better, because look, here is actually an issue with cache. Every time you traverse a node, you cross into another cache line."
-
-</details>
-
-**Speaker A**: 于是他就开始构思用别的数据结构来替代单纯的指针链表遍历？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: And he thought about using something else instead of pointer paths to do this, some wonderful data structure that everyone should pay attention to?
-
-</details>
-
-**Speaker B**: 是的。当时我想了一下，觉得这实际上非常接近 B-树（B-tree）。在此之前我已经亲手实现过好几次 B-树，非常清楚如何去构建它，而且它几乎可以完整承载 STL map 的全部语义。它之所以能做到这一点，是因为当你向 B-树节点插入数据时，虽然节点内的数据可能需要挪动以腾出位置，从而破坏了直接的指针稳定性，但只要使用场景允许，它就能容纳更多密集排布的数据。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: But for a moment I thought: "Actually, this is close to a B-tree." I had already implemented B-trees several times and understood how to build one that preserves almost all the semantics of STL map. It can do this cleanly, though when you insert data into a B-tree node, you may have to shift data around, so you don't get pointer stability. If that's acceptable for your use case, it actually packs much more data together.
-
-</details>
-
-**Speaker A**: 在现实世界中的 B-树也是同样的道理吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: So the thing is, in the real world, a B-tree works just like that to explain this?
-
-</details>
-
-**Speaker B**: 没错。比如如果你只有很短的一组元素，比方说 8 个元素，想要最快地访问它们，最简单的做法就是对这 8 个元素进行排序存储。此时你根本不需要任何树形指针结构，就是一个极其扁平简单的有序数组，直接在上面做二分查找就行。在很多情况下，这种扁平结构要快得多。你可以设想这样来构建它：从一个拥有 8 个元素的连续节点开始；当需要插入第 9 个元素时，就把它分裂成两半，一部分是 4 个，另一部分是 5 个，然后由一个父节点指向它们。然后你就可以递归地运用这种逻辑。简而言之，这就是 B-树算法的核心。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Exactly. Because if you have a small list of elements, say 8 elements, the best and fastest way to access them is just a sorted set of elements, right? Literally, you have no tree pointers at all. A simple list, a very simple sorted array, and you do binary search. Often that is way better. Think about building it like this: start with one node of 8 elements. Oh, I need to insert a 9th element? I split it into two parts—one with 4, one with 5—and then a parent node points to them. Then you just apply this recursively. That is the B-tree algorithm in a nutshell.
-
-</details>
-
-**Speaker A**: 听起来在工程实现上，其实并没有太多人真正把它彻底优化到位。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: In practice, almost no one implements it all the way through like that today, even though there are so many optimizations you can perform on B-trees?
-
-</details>
-
-**Speaker B**: 确实，能在 B-树上进行的底层优化极其丰富。但回到当时的情况，当时已经有现成的 map 实现了，而你的同事看了一眼代码就说：“我觉得我们可以把它做得更好。”作为一个局外人，我以前总觉得那些基础库和核心数据结构肯定都是由最顶尖的大神坐在一起反复推敲构建出来的，现状必然已经是极限，不可能有更快的实现方式了。过去我也经历过类似的争论，比如总有人声称“这是绝对最快的排序算法”。但你能否具体讲讲在工业界内部究竟是怎样的？像你和你的同事们是怎样打破思维定势，提出“如果我们尝试点不一样的方案会怎样”的？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: There are a lot of optimizations you can perform on B-trees. But coming back to this: there was an existing map implementation, and your colleague looked at the code and said: "I think we can do better." From the outside, you don't know how these libraries or data structures were built; I used to assume, perhaps naively, that really smart people had sat down, evaluated the state of the art, implemented it, and there was no way it could be faster. I've had disputes in the past where people claimed: "This is definitively the fastest sorting system." But tell us a bit about what actually happens inside, and how people like you and your colleagues end up saying: "Oh, what if we tried something else?"
-
-</details>
-
-### 从 Gaia 内部系统到缓存局部性的暴击
-
-**Speaker B**: 当时他正在负责一个庞大的内部核心系统，我记得那个系统的名字叫 Gaia。相对而言，它的逻辑看似简单：当用户登录时，系统必须根据用户标识符去查询对应的身份认证数据。系统需要比对用户 ID 以及邮件相关的元数据，而这些信息在内存中全部存储在 STL map 结构里。当你打开内存分析器观察性能热点时，这些 map 操作赫然排在最前列。我们当时就在思考：“我们能不能改进它？”这就是整个项目的开端。于是他和我一起开始着手解决这个瓶颈。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: He was working on a huge internal system called Gaia, if I recall. In comparison, when logging in, you have an identifier you need to look up. It compares the user identifier and email metadata stored in STL maps in memory. You look at where memory goes, and this shows up prominently in profiles. And we asked: "Can we improve this?" That was the beginning. He and I started tackling this problem: "Let's build our own internal library." At that point, working on our own system, he contributed it back to the shared codebase.
-
-</details>
-
-**Speaker A**: 这正是在复杂软件抽象层中常常会遇到的情况——某天内存消耗或者延迟突然出现爆炸式增长，你就必须刨根问底：为什么会变成这样？我们能不能对此做点什么？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: That happens when managing layers. Everything seems fine, and suddenly there's a huge explosion in memory usage. You simply have to ask: "Why is this happening, and is there anything we can do about it?" Right?
-
-</details>
-
-**Speaker B**: 没错。他在早期阶段就敏锐地发现了一个问题：在那个 map 中，键（key）通常只是一个整数标识符，映射到某些数据结构上。但在传统的红黑树中，每一个树节点除了你要存的键值对之外，本身还需要维护左右子节点指针以及父节点指针等额外开销。你的整数 ID 可能只有 4 到 8 个字节，但每个节点挂着的指针开销却达到了十几个甚至几十个字节，对吧？当你仔细审视它时就会意识到：“天啊，这里的内存开销太惊人了！”而如果换成 B-树，不仅空间局部性（spatial locality）大幅改善，CPU 缓存命中率显著提高，整体查询遍历的速度也会快得多。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Right. In the early stages, he realized that in a map mapping integer identifiers to something else, look at a red-black tree: each node stores pointers in addition to your data. You might have an integer identifier of 4 or 8 bytes, and then multiple pointers... right? You look at that and think: "Oh, this is a massive overhead." And with a B-tree, you get much better spatial locality, which makes it significantly faster.
-
-</details>
-
-**Speaker A**: 但同时，这在后来也促成了对 Go 语言生态的重要贡献，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: But at the same time, that led to contributions to Go later on, right?
-
-</details>
-
-**Speaker B**: 是的，那都是后来的事情了，我们稍后可以深入聊聊这个。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Yes. Well, that came later. Can we talk about that in a moment?
-
-</details>
-
-### 哈希表演进史与 Google Swiss Tables 的突破
-
-**Speaker A**: 好的，另外我还注意到一个事实，那就是哈希表（Hash Table）的研究演进。哈希表是你不需要按顺序存储元素时最常用的核心数据结构。随着时间的推移，构建哈希表的技术不断涌现，从最早的拉链法哈希链（hash chain），到各种开放寻址重哈希探查（re-hashing），再到沿着桶数组向下查找合适槽位来存放数据。我记得曾读到过一项革命性的新技术，是由 Google 的工程师团队研发出来的，似乎正是诞生于他们的瑞士苏黎世办公室，因此得名“Swiss Tables”（瑞士表）。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Yes. Okay, another thing I pay attention to is research into hash tables. Hash tables are the data structure when order doesn't matter. Over time, ways to create hash tables evolved: using an array of segments, things called hash chains, or re-hashing and probing down segments to find an empty slot where you belong. I remember reading about this new technique that originated from Google engineers, apparently in their Swiss office, which is why it's called Swiss Tables.
-
-</details>
-
-**Speaker B**: 是的，确实如此。据说这就是该名字的由来，我相信毫无疑问源于瑞士团队。后来当我使用 Go 语言进行开发时，Go 语言内置了 map 结构。那本身就是一个高度优化过的哈希表，因为 Go 运行时团队非常顶尖优秀。当时社区里有很多人尝试为 Go 语言移植并实现 Swiss Tables 算法。我当时看了几个开源实现，心里直犯嘀咕：“他们搞的这个 Swiss Tables 看起来很有意思，我稍后会解释它是如何做到如此高效的。但我看了他们的实现后发现，想要在纯 Go 层面击败精心打磨的 Go 运行时内置哈希表，难度极其巨大，因为官方运行时的原生实现已经极其出色了。”
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Yes, exactly. That seems to be why it got that name. I believe that's where the name came from. Later, when I was working with Go, Go had a built-in map structure. It's a hash table, an extremely optimized hash table, because the Go team has very talented engineers working on the runtime. Different people tried writing Swiss Tables implementations for Go. I looked at some of them and thought: "It's very interesting what they are doing with Swiss Tables—and I'll explain in a moment how it works—but looking at this, it's really hard to outperform the Go runtime." The runtime execution is already so good.
-
-</details>
-
-**Speaker A**: 所以你当时也按捺不住想要亲自上手试一试了？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: I continued pondering this for a while, and eventually you decided to take on the challenge?
-
-</details>
-
-**Speaker B**: 我心里琢磨了这事好一阵子。直到后来我有一次去印度班加罗尔出差，在路上犹豫了很久，最终决定：“行，我也来动手写一个试试看。”我写了非常详尽严谨的基准测试（benchmarks）。对于工程师来说，这种挑战就像猫薄荷一样让人欲罢不能——你会忍不住想：“我也能写出这种东西吗？我能让它跑得比现有一切都更快吗？”很多人都曾尝试把 Swiss Tables 应用到 Go 语言中，但连很多 Go 语言的专家都会警告你：“这里的坑非常深，你必须巧妙绕过各种运行时机制和边界……”
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: I kept thinking about this for a while. Eventually, I had a business trip to India, to Bangalore. After hesitating for a long time, I thought: "Okay, let me try to build one." I set up solid benchmarks. It's like catnip for an engineer: "Can I do all this? Can I make it faster than everything else out there?" People had tried using Swiss Tables, and Go experts would say you have to navigate through this and that hurdle...
-
-</details>
-
-<!-- chunk 5/8 -->
-
-### Go 运行时贡献与外部参与
-
-**Peter**: 那时其实提出过一些思路，正是这些想法把大家凝聚在了一起。至于具体的实现，包括基准测试以及在多数场景下的确切验证，后来都是由 Go 核心团队成员在时机成熟时独立构思并落地的。
-
-对我所在的公司来说，我们原本那套实现完全够用；但在 Go 语言的运行时环境层面，它属于截然不同的工程级别。
-
-我们当时所做的，就是把原型实现展示给官方看，他们从中获得了启发并给出了反馈：“太棒了，这正是我们一直想做的方向……”Go 团队始终在寻找让运行时运行得更快的方法。他们看后立即表示：“等等，先别急，我们来梳理这个方案。”经过后续数年的持续贡献，整个方案才逐步演变成型。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: There were a few ideas, and that's kind of what brought them together. And then the implementation, the benchmarks, exactly the quorum, and then the idea came from someone on the Go team once they were able to.
-
-Well, mine was accurate for my company. It worked well for us to use, but actually the implementation at the runtime environment, that's a totally different level.
-
-You just showed them, here's an implementation, and they took inspiration and gave ideas: "Yes, that's great. We want to do everything..." They're always looking for ways to make the runtime faster, and they just said, "Oh, wait." And you made this with many contributions over the years.
-
-</details>
-
-**Gergely**: 你当时其实已经离开 Google 好几年了吧？所有这些贡献，都是你作为外部人员从外部完成的，这确实非常了不起。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: You left Google years ago, right? Yeah? That's all done from the outside. This is from the outside. That's great.
-
-</details>
-
-**Peter**: 是的，而且不仅是我，还有其他外部开发者也在做类似的贡献。比如我们有位前同事，他就为 Go 贡献了 CRC 的一种底层实现。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, and other people are contributing from the outside. You know, we had another colleague. He contributed one of the CRC implementations.
-
-</details>
-
-**Gergely**: 是指对 CRC 算法所做的改动吗？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Some changes to CRC?
-
-</details>
-
-**Peter**: 嗯，也就是循环冗余校验码（Cyclic Redundancy Check）。当时英特尔发表了几篇利用汇编指令超高速执行 CRC 计算的论文，他就基于这些成果向 Go 官方提交了一版高性能汇编实现。
-
-在 Go 社区里，经常能看到这种完全来自外部贡献者的优秀代码。虽然我不敢说自己了解所有细节，但一直以来，社区成员都在源源不断地向运行时和核心库贡献成果。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Um, checksum, cyclic redundancy check. Hmm. Yeah, Intel published some articles on doing very fast CRC in assembler, and he contributed one of the implementations from that. You see a lot of these things where people just contribute from the outside. This is not unusual. I mean, I don't really know all the details, but people regularly contribute to these things.
-
-</details>
-
----
-
-### 节目赞助：Linear 与团队 AI Agent 协作
-
-**Gergely**: 彼得刚刚讲述了 Go 语言中 Swiss Tables（瑞士表）的演进过程——从最初在 Go 问题追踪器上的 issue 讨论，到各方开发者共同参与，再到 Go 团队最终将其推向终点线。
-
-说到工程协同，这里也顺便向大家介绍本季的赞助商之一：Linear。他们正在致力于构建人类开发者与 AI Agent 之间的工作协同体系。
-
-我观察到的一个普遍现象是：现在大家与 AI Agent 的协作基本还停留在“单人游戏”阶段。你打开一个终端窗口，与 Agent 进行对话，最后生成了一个 PR。但团队里的其他成员完全不知道这个会话里发生了什么，除非你逐字逐句把聊天记录复制给他们。如果每个人都这样各自为战，大量的工程上下文就会沦为团队看不见的盲区。
-
-Linear 的核心理念是：AI Agent 应当成为具备透明协作能力的团队一员。
-
-在日常研发流中，当你在 Linear 中梳理好需求并确定需要执行的任务时，可以直接将工单指派给编码 Agent。无论这个 Agent 是 Linear 原生集成的工具、来自 Codex 体系，还是自定义配置的 Agent，负责委派任务的工程师始终对交付质量把关。
-
-我非常赞赏 Linear 贯彻的设计原则：让协作过程始终处于可视化状态。团队成员可以实时跟进 Agent 的工作会话，检查它所生成的 PR，并无缝参与代码审查。这让我们真正从单人单机的局部敲代码，跨越到多角色并发协作的软件工程形态。
-
-此外，Linear 在成本管理上的考量也格外实用。Linear Agent 内置了智能模型路由机制，能够自动针对特定任务匹配最具性价比的模型；团队也能清晰追踪用量并设置调用预算上限，从而在充分赋能工程师使用 Agent 的同时，将基础设施开支稳稳控制在合理范围之内。欢迎访问 linear.app/pragmatic 了解更多详情。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Peter just described how the work on Swiss Tables came out of tracking Go tracker issues, with different people participating in the work, and then the Go team taking it all across the finish line.
-
-Here's a reminder about our season sponsor Linear, which is about work coordination between people and agents.
-
-One thing I've noticed is that, like most of us working with agents, it's pretty much a single-player game. You open a terminal interface, talk to an agent, and that usually results in a PR. But the rest of your team has no idea what happened in that chat unless you tell them and copy the whole history. And when everybody on the team works like that, a lot of work happens invisibly to the rest of the team.
-
-Linear's perspective is that an agent's job is to be a team player. Even today, you decide what work needs to be done. Now in Linear, you can already delegate an issue to an agent coder. This agent can be a Linear integrated agent, for example from Codex, or whatever agent you prefer. In either case, the engineer who delegates the task remains responsible for the outcome.
-
-What I really like about Linear's operating principle is how visible the process remains. Your teammates can monitor the agent's session, check the PRs it creates, and jump into reviews. We've moved from single-user work to multiplayer engineering work with agents.
-
-Oh, and another thing I like about Linear is the focus on costs. Linear Agent's auto-routing chooses the most suitable model for the task. Teams can also check usage and set limits, tracking usage so they can empower developers to use agents without letting costs spiral out of control. Join at linear.app/pragmatic.
-
-</details>
-
----
-
-### 节目赞助：WorkOS 与企业级权限隔离
-
-**Gergely**: 前面彼得还提到了 Gaia——Google 内部用来验证用户身份与权限的核心登录系统。Google 在基础设施方面构建的技术确实令人惊叹，各项服务井然有序。但对绝大多数团队而言，我们不可能去从头研发一套属于自己的内部 Gaia。
-
-这就引出了我们的另一位当季赞助商：WorkOS。它正是为广大开发者所打造的企业级“Gaia”。如果全靠自主研发，类似的基础设施往往需要耗费几个季度的工程人月。WorkOS 提供了单点登录（SSO）、SCIM 目录同步、审计日志记录、基于角色的权限控制（RBAC）等企业客户所严苛要求的全套能力，并将其封装为简洁优雅的 API。借助 WorkOS，处于成长期的企业无需搭建繁琐的自研认证平台，即可快速拿下财富 500 强级别的客户订单。
-
-不仅如此，WorkOS 还在积极布局下一代身份与权限验证方案。他们最新推出的产品是针对 AI Agent 的授权与隔离网关：WorkOS Airlock。
-
-试想一下：当你将具有数据清理权限的任务指派给一个自动化 Agent 时，最忌讳的就是赋予它毫无约束的长效凭证，否则一旦失控它可能会误删关键业务数据。
-
-Airlock 运行在你的 AI Agent 与其调用的具体工具之间。它能够对 Agent 的调用意图进行精准拦截与审查，进而决定是放行、阻断，还是转交人工审批。简而言之，Agent 永远无法直接接触到底层凭证，每一次函数调用与审批判定都会被完整记录。Airlock 现已无缝适配 Claude Code、Codex 等主流代码编写 Agent 以及 MCP 协议网关。
-
-如果你的团队正在构建并期望将 AI Agent 投入生产环境执行严肃任务，同时又不想授予它们过大权限，不妨访问 workos.com/airlock 详细了解 WorkOS Airlock。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Peter earlier mentioned Gaia, the internal system Google uses for user login and authentication. What Google built is amazing; all the systems, including this one, are neatly ordered, but most of us don't have our own internal Gaia.
-
-That brings us to our seasonal sponsor: WorkOS, which is kind of like Gaia for the rest of us. It provides the infrastructure you'd otherwise spend quarters building yourself. WorkOS has single sign-on, SCIM directory sync, audit logs, role-based access control—virtually everything major enterprise security teams ask for—delivered through clean APIs. This way, companies can move beyond basic login and sell to Fortune 500 customers without having to build their own internal identity platform.
-
-And WorkOS is already developing the next version of authentication and authorization. Their latest product is authorization for AI agents: WorkOS Airlock.
-
-Think about what happens when you give an agent a task, like the ability to clean up our sales pipeline. The last thing you want is to give it permanent, wide-open permissions where it could delete everything if something goes wrong.
-
-Airlock sits between your agent and the tools it calls. It evaluates the agent's intent, and then allows, denies, or redirects it to a human for approval. Simply put, the agent never sees your credentials, and all calls and verdicts are registered. It works with coding agents like Claude Code and Codex, as well as via MCP gateways.
-
-So if you're working on ways to let agents actually do production work without giving them excessive permissions, check out WorkOS Airlock at workos.com/airlock.
-
-</details>
-
----
-
-### 离开 Google 的初衷：探索新边界与 Viewfinder 创业
-
-**Gergely**: 好的，让我们重新把话题切回彼得。在主导构建完 Colossus 之后，你究竟为何选择离开 Google？当时你身处 Google，打造了 Colossus 这种可能是全人类工程史上规模最庞大的分布式文件系统。老实说，在那个时间点，绝大多数人根本不会产生离开的念头，你当时是怎么想的？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Now let's get back to Peter and why he left Google after creating Colossus. You're at Google, building the Colossus distributed file system. You were probably working on what is honestly one of the largest systems on Earth. Why did you even think of leaving?
-
-</details>
-
-**Peter**: 确实是这样。其实在 Colossus 项目告一段落之后，我有相当一段时间是在做其他项目，比如 Google Goggles（谷歌护目镜）。不知道你是否还记得那款产品？
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, yeah. Well, after Colossus, I spent some time busy with other projects, like Google Goggles. Do you remember that?
-
-</details>
-
-**Gergely**: 是指后来的 Google Glass 智能眼镜项目吗？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: The glass hole project?
-
-</details>
-
-**Peter**: 对。智能眼镜这类形态的想法一直周期性地重回大众视野，直到今天依然有人在探索。Goggles 是 Google 早期尝试计算机视觉与穿戴结合的项目之一。
-
-但在当时，客观硬件技术还没有真正成熟。不仅专用穿戴设备在技术储备上尚不具备条件，即使我们尝试将其移植并在 Android 智能手机上运行，那时的手机芯片算力也远远不够强大。
-
-经历那段探索之后，我内心想要去外部闯一闯的冲动愈发强烈。在 Google 待久了，虽然这里汇聚了最顶尖的事物，但很多人心中其实都有一种相同的渴望：想要走出去，在一家全新的初创企业里检验一下自己的能力极限。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah. These ideas always come back, and they're still around today. This was one of Google's early projects. And yeah, it was technology whose time hadn't quite come. I don't think it was ready for the moment. Apparently, actually creating the glasses was far more difficult. You know, on Android smartphones, we tried to launch this, but it just wasn't powerful enough. After that, you know, a desire to travel and explore rose up in me. You know, I was standing there at Google—it's the weirdest thing to say, but other people feel it too: you want to test your strength in another startup company.
-
-</details>
-
-**Gergely**: 那次创业最终似乎没有完全达到预期，后来被 Square 收购了对吧？我们稍微停下来聊聊这段经历，那家初创公司叫什么名字？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: That didn't work out. It was acquired by Square. So, yeah, for a moment I'd like to stop there. What was this company?
-
-</details>
-
-**Peter**: 我们创立的公司叫做 Viewfinder。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Well, what we founded was called Viewfinder.
-
-</details>
-
-**Gergely**: Viewfinder，好的。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Viewfinder, yeah.
-
-</details>
-
-**Peter**: 是的，我们切入的赛道是移动端照片交换与共享。听起来是不是很熟悉？整体概念既有点像 Instagram，又有点像 Snapchat，那是在 2012 年前后。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, it was in the space of mobile photo sharing. Sounds familiar. It was like Instagram; it was kind of like Snapchat. In 2012.
-
+You know, but I think there is utility, especially for something that's super, super critical. We're pushing towards a launch really soon and kind of rushing towards the finish line. I'm telling folks on the team, it's like, you know, especially our very senior folks, like you should use the best model right now. Yeah, it's worthwhile to do that. I'm generally just using the best model. And part of the reason is, I don't actually know that I'm getting a lot more intelligence from it. But I don't want to have the cognitive overhead of deciding on a case by case basis.
 </details>
-
-**Gergely**: 正值 Instagram 全面崛起的时代。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Yeah, just as Instagram was taking off.
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-**Peter**: 没错。但遗憾的是，我们当时始终没有摸索出门道——怎样找到真正契合的商业模式（Go-to-Market），如何高效获取并留存用户，以及怎样触发病毒式的爆发增长。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, yeah. No, we didn't figure out the right go-to-market, how to attract users, how to achieve viral growth, anything like that.
-
+**[Speaker 1]**: 我该用 Sonnet 吗？该用 Opus 吗？该用 Fable 吗？该用 Sol 还是 Astra？如果我真的需要速度，我可能会做这个决定。但很多时候，我是并行做事情的。所以你问我同时拉起多少个 agent？这得看情况。通常可能同时有几个会话（session）。我发现目前认知开销的上限大概是五到十个会话。但有时候这些会话下面会有很多子 agent（subagent）在干活。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Should I use Sonnet? Should I use Opus? Should I use Fable? Should I use Sol or Astra? And I think, you know, maybe if you, like, I really need the speed, I would make that decision. But oftentimes, I'm like, I'm doing things in parallel. So you're asking how many agents I'm spinning up? Well, it depends. Like oftentimes, there's like a certain number of sessions you might be using. I find like cognitive overhead is about five to ten sessions currently. But sometimes those sessions will have many subagents doing things.
 </details>
-
-**Gergely**: 从局外人的角度来看，你作为联合创始人创立了这家公司，随后它被 Square 收购。虽然你肯定怀揣着更大的野心，这个结局可能算不上最初梦寐以求的巨大商业成功，但也绝不算失败。
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: From the outside, reading up on it, I see that you're a co-founder of a startup that got acquired by Square. You probably had bigger ambitions, and while this wasn't a bad outcome, it wasn't the ultimate dream either.
-
+**[Speaker 2]**: 对，它们会长时间运行。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, they'll be long running.
 </details>
+**[Speaker 1]**: 是的，取决于我在做什么。比如我来这里的路上，在火车上，我拉起了一个任务去做点调研，那个可能就用了三个子 agent。其他时候，可能会有二十个子 agent。Anthropic 有动态工作流（dynamic workflows），我记不清 Codex 那边叫什么了，但它们有各种方式拉起 agent 图谱并执行它们。我觉得有时候我可能用了上百个子 agent，其他时候可能只有五个。看当时在发生什么。
 
-**Peter**: 这里的关键在于“收购”的具体内涵。在创业领域，公司被收购有时是为了其核心知识产权、产品或既有商业模式；但很多时候，收购的唯一目的仅仅是为了吸纳这支技术团队——也就是所谓的人才收购（Acquihire）。
+有时候我根本不用这些 agentic 的东西，因为我在思考别的事情。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it'll depend on what I'm doing. So as I was coming here, I was on the train, I spun up something to do a little bit of research. And that was just probably using three subagents. Other times, it might be twenty subagents. You know, with Anthropic has dynamic workflows. I can't remember what the Codex thing is called, but they have various ways of spinning up kind of graphs of agents and prosecuting them. I mean, I think it's sometimes I'm probably using a hundred subagents, others it's only like five. It depends on what's happening.
 
-我们那次基本上就属于纯粹的人才收购。Square 确实买下了相关的知识产权，但我甚至怀疑他们后来是否真正投入使用过。毕竟那与 Square 自身的主营业务相距甚远。但 Viewfinder 拥有一支技术实力极其强悍的工程师团队，这才是 Square 决定收购的核心原因。
-
-具体的财务数字我现在有些记不清了。当时我们融的资金量相对较少，收购后我们得以把投资款基本全额退还给投资人，大家对这个结果还算满意。投资人可能在微观上承受了一点折损，但绝大部分资金都安全收回了。创业者要明白，早期投资人都是阅历丰富的专业人士，他们早就习惯了投资亏损；但如果你让他们损失了大量本金，大家心里难免会沉重，而能够把绝大部分本金退还给他们，作为创始人心里终归会踏实许多。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: So, the term I used was "purchased." Sometimes a company is acquired for their intellectual property, their product, their business, and sometimes they're bought just for the talent. The people. And for us, they really just bought us for the talent. They purchased the IP, but I doubt Square ever did anything with it. That wasn't what they were working on. But we had a very strong technical team, and that was exactly why we were acquihired.
-
-And, well, I don't remember all the details. We raised a small amount of money. We were able to return the capital to our investors, so they were reasonably satisfied. Maybe there was a slight haircut on the funds, but they essentially got their money back. I mean, as a founder—investors are adults, they're used to losing money, but if you lose a ton of their money, it weighs on you. So returning their capital makes you feel a bit better.
-
+And sometimes I'm not doing any of that agentic stuff because I'm off thinking about something else.
 </details>
-
----
-
-### 分布式文件系统与分布式数据库的本质分野：从 Colossus 到 Spanner 与 Pebble
-
-**Gergely**: 随后你在 Square 工作了一段时间，后来内心的探索欲是不是又开始萌生了？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: Yeah. Yeah. And you stayed for a while after the Square acquisition, and then you started to get that itch again?
-
+**[Speaker 2]**: 既然你用了二十年 Emacs，一直是使用终端的，对吧？或者说 Emacs，那你怎么转到 agent 的图形界面了？很多人现在还在用终端 UI 呢？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Since you were an Emacs user for twenty years, you know, using the terminal, right? Or well, Emacs, but how come you moved to graphical interface with agents? So a lot of people still use terminal UIs?
 </details>
+**[Speaker 1]**: 对，我是从 Emacs 转到 VS Code 的。当时有个同事说：“嘿，这些 IDE 真的很好，你得试试。”我说：“Emacs 就是个 IDE。”后来我还是转了，有些东西确实更无缝。Emacs 总是在追赶，感觉总是落后六个月到一年。而且每次有新版本，我的配置就会坏掉，我厌倦了。所以我转到了 VS Code，但后来我会在 VS Code 里开很多终端。
 
-**Peter**: 哈哈，是的。这就回到了我们一直在深耕的领域：分布式文件系统与底层分布式数据存储架构，也就是 Colossus 那一派的体系。
+我的配置总是 VS Code 标签页里的终端，开个八个左右。然后它们开始接管一切，以前就是在终端里跑 Claude Code。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, well, I, so I moved from Emacs to VS Code. And I was just like, a colleague was like, hey, these IDs are really good, you need to try them out. I was like, Emacs is an ID. And then I, I kind of moved and like, you know, some of the stuff is just more seamless. And like Emacs keeps on catching up, it always feels a little bit, you know, six months to a year behind. And like every time they have a new version, my setup would break and I just got tired of that. So I moved to VS Code, but then I was like, I have many terminals open in VS Code.
 
-在 Colossus 体系之上孵化并蓬勃发展的核心项目之一，正是 Spanner。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, yeah. Because, you know, we work on these distributed file systems and distributed data storage systems, like Colossus. And one of the flagship projects built on top of Colossus is Spanner.
-
+My setup would always be like terminals in VS Code tabs, the terminals and tabs, you know, have like eight of them open. And then they started taking over, it used to be like just Claude Code in the terminals.
 </details>
-
-**Gergely**: 那么，Spanner 与 Colossus 之间的根本区别究竟在哪里？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: And how is Spanner different from Colossus?
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-**Peter**: 本质上讲，Spanner 是一个分布式数据库，而 Colossus 是一个底层分布式文件存储系统。
-
-初看起来，两者之间的边界容易让人困惑：“既然它们都是用来存数据的，到底有何不同？”
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Well, Spanner is fundamentally a distributed database. Colossus is a distributed storage system. And considering the difference between a distributed storage system and a distributed database, someone might think, "Oh, they both store data."
-
+**[Speaker 1]**: 对，然后大概六周前，有个同事说：“你最近试过 Claude Desktop 应用了吗？真的很好用。”我说：“没有，我现在挺满意的。”但我还是切换过去了，刚开始有点别扭，然后突然间我觉得：“天哪，这太棒了。”
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and then, you know, just some point recently, it's like six weeks ago, a colleague was like, well, if you tried out the Claude Desktop app recently, it's really good. I was like, yeah, no, I'm very, very happy. And I made the switch and it was a little bit awkward at first and then suddenly I'm like, holy crap, this is awesome.
 </details>
-
-**Gergely**: 我正想问这个问题。因为任何分布式数据库，最终的落脚点不都得落在一个分布式存储系统之上吗？
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: I was just about to ask that. Because any distributed database eventually has to rely on a data storage system.
-
+**[Speaker 2]**: 你可以更好地管理 agent，会话更方便？
+<details><summary>Original English</summary>
+**[Speaker 2]**: You can like manage the agents a bit better, easier sessions?
 </details>
-
-**Peter**: 没错，但它们的工程关注点与设计哲学截然不同。
-
-对 Colossus 而言，它聚焦的是海量的大文件，并且这些大文件仅支持追加（Append-Only）写入。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: Yeah, yeah. For Colossus, you see, it's focused on huge files, and those huge files are append-only.
-
+**[Speaker 1]**: 会话就在侧边栏那里，从某种意义上讲它们有点像标签页。而且 Anthropic 做的整个集成，OpenAI 现在也在做同样的事情。顺便说一句，我不是在贬低 Cursor、Factory 和 Cognition，它们都在推同样的东西。这些系统现在创新和演进的速度令人难以置信。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You have the sessions there, the sessions and down the side, you know, and it's like, they're kind of like tabs in some regard. And shit, but the whole integration that Anthropic's been doing, OpenAI is doing the same thing now. By the way, like, I'm not dissing Cursor and Factory and Cognition, they're all pushing the same thing. It's incredible how fast these systems are innovating right now and evolving.
 </details>
-
-**Gergely**: 也就是说，不能直接在文件中就地进行随机修改（In-place Update）？
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: 不能随机覆写，只能在文件末尾追加。
-
-Colossus 针对的是巨大的文件块，单文件尺寸通常在 64MB 以上，甚至可以达到数 GB。
-
-但数据库面对的完全是另一类场景。比如对于关系型数据，一张表内可能包含数十亿行记录，每行被划分为不同的列，有具体的类型与索引。数据库工程的核心难点与底层分布式文件系统存在质的鸿沟。
-
-常规的分布式数据库往往搭建在底层的分布式文件系统之上，两者是分层支撑的关系——Spanner 正是构建在 Colossus 的基础之上的。
-
-正因如此，Spanner 中的许多核心设计决策，直接受制于 Colossus 仅支持追加写这一现实：你无法在底层文件中执行原地更新，这就倒逼上层数据库必须依靠不可变文件（Immutable Files）来管理数据状态。
 
-而这正是日志结构合并树（LSM-Tree，Log-Structured Merge-tree）大显身手的领域。LSM-Tree 并不是 Google 发明的，但 Google 确实通过 LevelDB 以及后来的 Spanner，将其真正推向了工程主流应用。后来 RocksDB 更是将这一架构发扬光大。
+### AI 时代的代码质量、测试与 Code Review
 
-再后来，我自己也重新独立实现过一套 LSM-Tree 存储引擎，这也正是我们在 CockroachDB（红眼蟑螂实验室）内部所使用的组件，它的名字叫做 Pebble。它的全部底层核心机制，都建立在“将数据保存在一系列只读的不可变文件中”这一原则之上。
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: You cannot update in place? You can only append, yeah. Yeah. Huge files that are append-only—meaning they are 64 megabytes, maybe up to gigabytes in size. But if you look at a database—for example, relational data—you could have a table with billions of rows. Those rows are divided into columns and representations. This is a completely different engineering challenge in nature: database systems versus distributed storage systems.
-
-Usually, a distributed database is implemented on top of distributed storage systems. That was the connection: Spanner on top of Colossus. Some of the design decisions in Spanner arose directly from the fact that Colossus files are append-only. You cannot update them in place, so you have to work with immutable files in the database. And that's where Log-Structured Merge-trees (LSM-trees) come in.
-
-Google didn't invent LSM-trees, but Google really popularized them through LevelDB, and by extension, Spanner. Later, they became extremely popular with RocksDB. Later on, I re-implemented one of these engines myself, which is what we use at Cockroach Labs today; it's called Pebble. It's the internal storage engine. But everything rests on that principle: data is stored in immutable files.
-
+**[Speaker 2]**: 你觉得与四年前没有 AI 相比，今天的“好软件工程”是什么样子的？它变了吗？“好”的标准变了吗，还是其实没变？
+<details><summary>Original English</summary>
+**[Speaker 2]**: What do you think good software engineering looks today compared to like, you know, four years ago before we had AI? Has it, has it changed? Has good changed or that's not really changed?
 </details>
-
----
-
-### 诞生 CockroachDB：告别 Square 与重聚创业
-
-**Gergely**: 那么，你们后来究竟是如何下定决心创办 Cockroach Labs（红眼蟑螂实验室）的？
-
-<details>
-<summary>Original English</summary>
-
-**Peter**: 当时我们还在 Square 工作。我和我的几位联合创始人……
-
-<details>
-<summary>Original English</summary>
-
-**Gergely**: So how did you decide to start Cockroach Labs?
-
-**Peter**: When we were working at Square, my co-founders and I...
-
+**[Speaker 1]**: 对，我觉得野心必须提高。我觉得质量必须更高，安全性必须更高。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I, I think the ambition has to increase, you know. I think quality has to be higher, security has to be higher.
 </details>
-
-<!-- chunk 6/8 -->
-
-### CockroachDB 的雏形与创立缘起
-
-**Spencer Kimball**: 最初我们总是三个人。我们当时都在 Square，其中一个是 Spencer——正如我之前提到的，他曾经参与过 GIMP，也是我大学宿舍的室友；还有 Peter Mattis；另外还有 Darnell，他也曾在 Google 工作过，后来跟我们一起去了 Square。那时我们就在业余项目中尝试摸索，完全基于实际的使用需求来评估技术。当时现有的开源方案我们其实都不太满意。Google 内部的 Bigtable、Spanner 等系统看起来非常出色，但离开 Google 之后，我们对外界现有的系统并不满意。在某个时刻，我们其实已经构思出了 CockroachDB 的最初设计草案。但当时我想：不行，伙计们，我们现在正在做的是一个移动应用（Viewfinder），我们不应该分心去开发一个全新的分布式数据库。所以我们把那个计划暂时搁置了。不过在我看来，这反倒成了一件好事，我们当时专注于做照片应用，一切推进得都很顺利。后来当我们去到 Square 时，看到那些业务场景和痛点，越发坚定了这种需求。管理层甚至对我们说：“嘿，你们可以每周花一天时间来做这个，看看这个设计方案是否可行。”之后这个想法终于引起了广泛的关注，大家都在问：“嘿，我们要不要以此成立一家公司？”事情就是这样，时机终于成熟了。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: It was always the three of us. We were all at Square, and one of them, Spencer, as I mentioned, GIMP, he was my roommate in college dorms. Darnell also, he had worked at Google and ended up at Square with us. We were, you know, just playing around with side projects based on actual use cases. We didn't really like the available options. Having seen Bigtable and Spanner, I wasn't completely satisfied with other systems out there. At a certain point, we came up with what became the initial design of CockroachDB. And I thought: no, no, guys, we're building a mobile app, we shouldn't be building a distributed database right now. So we postponed that plan for another time. Which, in my opinion, was definitely the right call; focusing on photos worked out well all things considered. Then we got to Square and saw some of those use cases, and they were so compelling. Management even said, "Hey, why don't you work on this part-time, one day a week, and see if there's a viable design?" Eventually, it started getting so much traction that people asked, "Hey, should we start a company around this?" And that's exactly what happened. The time had finally come.
-
+**[Speaker 2]**: 我很高兴你提到了质量。我们能聊聊这个吗？因为我在整个行业里看到质量在下滑，你不能完全归咎于 AI。但很多时候，是人们推出越来越多的东西，却没有注意这里那里的小回归（regressions）。再说，你做的是数据库。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I'm glad you mentioned quality. Can we talk about that? Because I'm seeing across the industry, just quality declines, which you cannot fully put your finger on AI. But oftentimes, it is people pushing out more and more and just not paying attention to just small regressions here and there. Again, like you're, you're building a data base, like.
 </details>
-
-**Host**: 也就是说，你们最终成立了公司。据我了解，在 Viewfinder 时期你们就接触过风险投资，是吗？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: So you founded the company. But from what I understand, did you raise venture capital funding back then, right?
-
+**[Speaker 1]**: 是的，是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah.
 </details>
-
-**Spencer Kimball**: 在 Viewfinder 的时候确实是这样。我们拿了风险投资的钱。现在回过头来看，我非常推荐创业者接受风险投资。风投机构中有很多非常聪明的人，他们能提供巨大的帮助，协助你克服很多创业路上的挑战。我知道外界有时对风投有偏见，认为他们在各个领域过度施压，或许某些情况下确实存在这种情况。但在我的经历中，我遇到的一些风险投资人非常优秀。他们就像团队的一员，会告诉你他们在市场上看到了什么，尤其是对于技术型创始人来说，他们能帮你理清方向，让你清楚当前应该把精力聚焦在哪里。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: That was the case with Viewfinder. We took venture capital money. And looking back, I definitely recommend it. Accepting venture capital funding brings people who are very, very smart and can help you overcome a lot of challenges. You know, I think sometimes there's a negative perception that venture capitalists push you too hard in different directions, and maybe in some cases that happens. But the venture capitalists I've worked with and met were incredible. You're part of a team, and they share what they are seeing across the market with technical founders, helping you figure out what to focus on right now.
-
+**[Speaker 2]**: 你有注意到或者收到过任何关于质量回归的反馈吗？如果没有，那是为什么？因为这就像基本物理定律一样，这是一个观察到的现象：当你开始有更多产出、提高部署频率时，你经常——不是总是，但经常——会出现更多回归和更多 bug。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Have you noticed any or have you gotten feedback of any quality regressions? Or, or if not, like, how come? Because like, when, like, this is just basic, you know, like, we talk about the law of physics. This is an observed thing that when you start to have more output, you increase your deployment frequency. You often, not always, but you often have like more regressions and more bugs.
 </details>
-
-**Host**: 是的。后来对于 Cockroach Labs，你们是不是很快就融到了资金？
-
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 如果你写出一定行数的代码，你大概率会有一定数量的每行缺陷率。现在你能写出更多行代码，所以你可能会有更多缺陷，对吧？但能对抗这一点的是，你可以告诉这些 agent——你必须对它们采取相当强硬的态度。这是我希望模型提供商能听到的。你必须对它们管得很严。它们在测试方面会有点懒惰。
 
-**Host**: Right. And for Cockroach Labs, did you raise funding right away?
+你必须确保测试是全面的，而且它们使用了所有的测试技术。市面上有很多测试技术，我们关于如何做好测试有很多知识。你知道吗？agent 懒惰，人类也有点懒惰。所以让人类真正非常自律地做测试也很有挑战性。我觉得用 agent 反而更容易做到。你可以把这种自律灌输进去，给它们配置好，给它们指导。
 
-</details>
+使用基于属性的测试（property based testing），使用蜕变测试（metamorphic testing），使用这些高级测试技术、确定性仿真测试（deterministic simulation testing）。你可以用上一种又一种技术。而人类总是……我自己也懒，我在测试自律方面算相当不错了，但到了某个点，你就会说：“行了，够了，发布吧。”而现在你可以变得更严格、更强硬一点。我觉得在安全性和性能方面也是一样的道理。
 
-**Spencer Kimball**: 是的，事实上我们很快就为 Cockroach Labs 筹集到了资金。当时我们在旧金山湾区，反响非常热烈，投资人立刻就理解了这个方向的价值。
+我的意思是，在 Cockroach 和整个行业里，我们一直都知道安全编码实践。
+<details><summary>Original English</summary>
+**[Speaker 1]**: If you produce a certain number of lines of code, you're probably going to have a certain number of defects per line of code. And now you can produce more lines of code, so you probably would have more defects, right? But the thing that pushes against that is that you can be telling these agents, you have to give them kind of firm handed this. This is a thing that I hope the model providers are listening to. But you need to give them quite a firm hand. They kind of get a little bit lazy on the testing side.
 
-<details>
-<summary>Original English</summary>
+And you have to make sure the tests are comprehensive, but also they're using all the tech testing techniques. And there's a lot of testing techniques out there. We have a lot of knowledge about how to do testing well. And you know what? The agents are lazy, humans are a little bit lazy. So getting the humans to actually be very disciplined about their testing is also challenging. And I think it's actually easier with agents. You know, you can kind of instill that, you can get them set up, you have to give them the guidance.
 
-**Spencer Kimball**: Yes, we actually raised money right away for Cockroach Labs. We were in the San Francisco Bay Area, and there was immediate interest and understanding.
+Use property based testing, use metamorphic testing, use like these advanced testing techniques, deterministic simulation testing. You know, there's like technique after technique you can use. And humans have always like, I'm lazy myself, like, I'm pretty good about being disciplined about testing. At some point, you're just like, okay, that was enough, forgot ship. And like, now you can get a little bit like, you know, a little bit stricter and firmer. I think the same thing applies over on the security side, the performance side.
 
+I mean, we've always had at Cockroach in the industry, we know security coding practices.
 </details>
-
-### 项目命名的由来与生存韧性
-
-**Host**: 不过我必须问你一个关于名字的问题。“Cockroach”（蟑螂）？为什么叫这个名字？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: But there is one thing I have to ask you: about the name. "Cockroach"? Why that name?
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yep.
 </details>
-
-**Spencer Kimball**: 哈哈，是的。这有点像当年 Spencer 命名 GIMP 一样，当时他在想：“我该给这个处理图像的新程序起什么名字呢？”后来那个名字就根深蒂固了。在构思这个新数据库的某个时刻，起名字一直是个难题。当时我们说：“我们正在做一个分布式数据库，需要一个能体现其特性的名字。”然后有人提议叫“Cockroach”（蟑螂）。因为蟑螂是杀不死的（impossible to kill），具备极强的生命力。分布式系统需要具备这种打不死、永远在线的韧性。所以大家觉得：“这个名字很贴切，就用它吧！”
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yeah, exactly. It's kind of like GIMP back then—Spencer was wondering, "What should I call this new image manipulation program?" And then it just took root. At a certain point when designing this new database, finding a name was tough. We were like, "We're working on this distributed database, we need something." And the suggestion came: "Cockroach." Cockroaches are impossible to kill; they are unkillable, you know. And it just worked.
-
+**[Speaker 1]**: 你可以真的让每一次提交（commit）的每一行代码都由安全专家来审查。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You can literally have every single line of code on every commit reviewed by a security expert.
 </details>
-
-**Host**: 确实如此。那么如今 CockroachDB 发展到了哪个阶段？它的核心特性是什么？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: That's great. And where are we today with CockroachDB? What is the main focus?
-
+**[Speaker 2]**: 通过……做对抗性安全审查？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Doing like an adversarial security review by?
 </details>
-
-**Spencer Kimball**: 这正是我们一直着重证明的一点。除了在恶劣故障条件下保持高性能之外，你可以对它施加极高的工作负载，即便随机杀死节点，甚至杀死整个可用区或数据中心，整个系统依然能够不受中断地持续运行。这就是我们的核心卖点与愿景。在实际客户中我们也反复验证了这一点：有客户的数据中心发生火灾，其他所有传统数据处理系统全部瘫痪中断，而 CockroachDB 依然在正常提供服务。每当听到这样的消息，我都觉得：“这太棒了。”
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: This is what I always pay attention to and what we set out to prove. Beyond increasing productivity under adverse conditions, you can run heavy workloads against it, kill nodes, kill an entire datacenter region, and the system continues to work. That has been our core marketing point and vision. But we've also seen this with real customers: they had a fire in a datacenter, and while other data processing systems failed, CockroachDB kept running without missing a beat. When that happens, I just think: "That's amazing."
-
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
-
-### 从手动分片到自动化分布式架构
-
-**Host**: 当你们刚起步时，使用 CockroachDB 的都是些什么样的公司？初创企业会用吗？从那时到现在，用户群体发生了怎样的变化？因为如果是小型创业公司，数据量不大，他们可能直接用单机开源数据库就行了，为什么需要分布式架构？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: When you started, what kinds of companies were using CockroachDB? Were startups using it? How has that evolved since then? Because for a small startup, they might just say, "I have simple data, why do I need this until I outgrow it?"
-
+**[Speaker 2]**: 一个 agent 还是多个 agent？
+<details><summary>Original English</summary>
+**[Speaker 2]**: An agent or multiple agents?
 </details>
+**[Speaker 1]**: 或者多个 agent，对吧？现在行业里正经历一段艰难时期，有各种黑客攻击和安全泄露什么的。软件里的 bug 数量毕竟是有限的。我觉得我们在安全性和质量方面都能解决这个问题。而且我说的质量不只是 bug，还包括一些小细节，比如：“哦，那个 UX 元素不对。”现在没有借口再留着它了，修好它太容易了。
 
-**Spencer Kimball**: 是的，很多公司往往是在遭遇了灾难性故障之后才找到我们，就好像我们是处理故障的急救车一样。在恶劣的天气条件或极端区域性网络断联面前，很多部署在单可用区或普通云数据库（比如单一 Aurora 实例）上的服务无法抵御这些灾难。通常在业务增长后，开发者不得不面对数据拆分的问题。正如大家所知，很多团队往往被迫手动将数据切分成 10 个、20 个甚至 100 个分片（shards）。过去在 Google 内部有很长一段时间也是如此，而这给应用层开发者带来了极其沉重的包袱。在这个阶段，应用开发者被迫去扮演数据库开发者的角色，试图自己在业务层实现分布式事务、全局二级索引等机制，这往往非常痛苦且容易出错。
+我们还开始看到这样的演变：设计师用 Figma。我觉得那现在应该成为过去式了。我们的设计师现在直接处理 HTML、CSS 和 JavaScript，有时候甚至直接提 pull request（PR），她很喜欢这样。我们都很喜欢，所有人都很开心，完全没有以前那种瀑布流了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Or multiple agents, right? And we're going through a tough time in the industry right now with like kind of hacks and security leaks and whatnot. There's only a limited number of bugs that can be in software. I think we'll get it, you know, out of on the security side and on the quality side. And then also just on the, when I say quality, it's not just bugs, but it's also like, you know, just little things. It's like, oh, that UX element is wrong. And there's no excuse for that right now, like fixing it is so, so easy.
 
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yeah, companies often call us after a disaster, almost like calling an ambulance. Under severe weather conditions or broad regional outages, typical setups like standard Aurora instances can't survive. And normally, what people end up having to do as they scale is sharding their data into 10, 20, or 100 shards. Google went through a period of this too, and it placed an immense burden on application developers. At that stage, application developers are forced to act like database developers, trying to implement distributed transactions, cross-shard indexing, and so on. It gets messy fast.
-
+And what we're also starting to see evolve is like, you know, designers using Figma. Well, I think that should be a thing of the past right now. Our designer just deals with HTML and CSS and JavaScript directly. And sometimes is even just producing pull requests, you know, PRs, which she loves. We all love, everybody's happy with this, there's not any of this waterfall.
 </details>
-
-**Host**: 我们能深入聊聊自动分片（Auto-sharding）与手动分片吗？我想大部分工程师都知道分片的大致概念，但我们不妨先从手动分片讲起，它是如何实现的？像 CockroachDB 这样的数据库又是如何彻底免除手动分片负担的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Can we talk about automatic sharding versus manual sharding? I think most people know generally what sharding is, but let's start with manual sharding: how does it work, and how does a database like CockroachDB remove that burden?
-
+**[Speaker 2]**: 所以她是直接往生产代码库提 pull request？
+<details><summary>Original English</summary>
+**[Speaker 2]**: So she's producing pull requests for the production codebase?
 </details>
-
-**Spencer Kimball**: 最简单的分片方式有点类似于哈希表。假设你划分了 100 个分片，数据模型里有很多用户记录，如果使用哈希函数对用户 ID 进行取模，理论上可以得到相对均匀的分布。但核心难题在于数据的再平衡（rebalancing）和再分配。当某个分片过载，或者需要新增节点时，你必须把部分用户迁移到新节点上，这意味着你需要重构整个映射关系，甚至可能要重新分配所有数据。为了解决这个问题，业界引入了一致性哈希（Consistent Hashing）等技术。一致性哈希在添加新节点时，只需要迁移一小部分数据。像 Cassandra 这类系统很大程度上就是基于一致性哈希来工作的。
-
-而在 CockroachDB、Bigtable、Spanner 以及 HBase 这类系统中，设计哲学则有所不同。在这些系统中，整个键空间可以被想象成一条连续有序的巨大空间，系统将其按范围切分成很多相邻的连续区间（Ranges）。然后，系统在这些区间之上构建一个稀疏索引，结构在本质上非常类似于一棵 B 树（B-tree）。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yes. The simplest approach is somewhat like a hash table. For example, say you have 100 shards. Your data model has many users; if you apply a hash function to the user identifiers, you get a reasonably even distribution. The problem is rebalancing and redistribution. When you need to move data or add capacity, how do you handle moving subsets of users? Do you have to rehash everything? That's why consistent hashing was developed. With consistent hashing, when you add a node, only a fraction of the data needs to migrate. Systems like Cassandra rely on that model.
-
-CockroachDB works more like Bigtable, Spanner, or HBase. Rather than purely hashing keys across arbitrary buckets, you can visualize the entire keyspace as one giant contiguous ordered space that is partitioned into contiguous range slices. Then you build an index over those adjacent ranges, which in practice is conceptually very similar to a B-tree.
-
+**[Speaker 1]**: 对，对。当然这是在 UX 方面，不是核心数据库。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah. And you know, this is on UX side, not on the core database.
 </details>
-
-### B 树索引的统一抽象与分布式演进
-
-**Spencer Kimball**: 在这套架构的最顶层存在着这样一个范围索引，它能够告诉你：特定的键范围位于哪个节点上。如果退一步、眯起眼睛抽象地看，这其实就是一棵宏观层面的 B 树。无论是哈希表还是 B 树索引，在宏观抽象上殊途同归。随着思考的深入，我意识到很多经典的计算机论文早就在单机数据库中确立了以 B 树为核心的数据结构。过去我们可能不会直接把分布式架构归结为 B 树，但在分布式数据库的设计中，底层逻辑依然反复体现着 B 树的思想——虽然没有人天天把“这就是一棵分布式 B 树”挂在嘴边，但本质上它就是。而在单机引擎内部，数据和二级索引也是通过 B 树组织的，比如对用户邮箱进行范围扫描、排序等操作，底层引擎依然依赖 B 树或其变体。这些概念早在 1980 年代就被提出并写入经典文献，历经几十年，它们依然是单机数据库乃至现代分布式数据系统的坚固基石。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: So at the top level, you have this index that maps which node holds a given range. If you squint at it, it really is like a giant B-tree. Whether it's a B-tree or an indexed hierarchy, this structure governs routing. It started making total sense when I recalled early papers on data structures frequently used in databases. Over and over again, in single-node databases and distributed databases alike, that pattern emerges organically. Nobody explicitly says "this distributed architecture is just a B-tree," but if you look closely, that's what it is. And within single nodes, your secondary indexes—like scanning email addresses in sorted order—are powered by B-trees under the hood. Hash and B-tree indexes are everywhere. Those papers written back in the 80s laid down principles that still serve as the foundation of single-node engines and every distributed system I've worked on.
-
+**[Speaker 2]**: 当然，但那是她负责的领域，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Of course, but this is the area that, like, she owns, right?
 </details>
-
-### 强一致性与 ACID 事务保障
-
-**Host**: 我想深入请教一下关于强一致性（Strong Consistency）的问题。CockroachDB 主打强一致性。在现代分布式系统中，存在着各种一致性模型。为什么强一致性如此重要？为什么在分布式环境下实现它如此具有挑战性？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I'd like to ask about strong consistency. CockroachDB provides strong consistency. In distributed systems, there are various consistency models. Why is strong consistency so crucial, and why is it so difficult to implement?
-
+**[Speaker 1]**: 对，她很喜欢，大家都很喜欢。没有任何坏处。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's just, I mean, she loves it, everybody loves it. I mean, there's no downside.
 </details>
-
-**Spencer Kimball**: 如果你使用过数据库，肯定听说过事务（Transaction）。事务是一种将多次数据修改合并为一个原子操作的方法，也就是大家熟知的 ACID 特性：原子性（Atomicity）、一致性（Consistency）、隔离性（Isolation）和持久性（Durability）。持久性很容易理解，即数据写入数据库后，即使系统崩溃重启，修改也不会丢失；原子性保证所有操作要么全部成功生效，要么全部回滚。而隔离性则负责处理并发事务之间的相互影响。现实中我们不可能让所有事务排队一个个串行执行，我们必须支持高并发。但并发执行时，系统必须表现得如同这些事务是按某种线性顺序先后发生的一样，这就是所谓的线性一致性与隔离级别保障。这样做的最大好处是让上层应用开发者不必在业务代码中去处理复杂的竞态条件。如果隔离级别过低，可能会发生这样的情况：一个操作读取账户说“账户里有 100 美元，准备转账”，另一个并发操作同时读取也是 100 美元，结果导致这 100 美元被扣减了两次，这在金融场景下是绝对无法容忍的。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: If you've used a database, you've likely heard of transactions. A transaction is an atomic way to perform multiple mutations. The classic ACID properties stand for Atomicity, Consistency, Isolation, and Durability. Durability is straightforward: once written, if a crash occurs, the changes are retained. Atomicity ensures all operations either commit completely or abort cleanly. Isolation deals with concurrent transactions. We can't just run one transaction at a time serially; we want to launch many transactions in parallel. But under concurrency, the system must guarantee that operations behave as if they occurred in a strict linear order. The primary advantage of this is that application developers don't have to worry about race conditions in their business logic. With weak isolation levels, a transaction could read an account balance of $100 and initiate a transfer, while another concurrent operation reads the same $100 and also transfers it, subtracting that $100 twice. And that would be catastrophic.
-
+**[Speaker 2]**: 这不是什么新鲜事。
+<details><summary>Original English</summary>
+**[Speaker 2]**: This is not new.
 </details>
-
-<!-- chunk 7/8 -->
-
-### 一致性模型与系统吞吐的权衡
-
-**Spencer Kimball**: 在某些业务场景下，系统必须极其精确地追踪数据状态，比如你的银行账户余额、信用评分，或者是购物车中的加购与结算结账。在这些核心场景中，可选的架构方案并不是无限宽泛的。如果一旦做出了错误的选择，系统就会暴露非常明显且严重的错误。不过，现在让我们回到一致性模型的话题。在强一致性、线性一致性（Linearizability）之下，还有许多可供考量的一致性级别；但最终一致性（Eventual Consistency）与强一致性有着本质不同。对于最终一致性而言，你可能会执行某项操作，例如执行一次数据更新或续期（renewal），但系统更新在某些时刻并不立即可见。等到某个特定时间点之后它们才会重新同步回来。如果在这一过程中你去查询信用卡余额，查出来的状态可能就是错误的。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: You know, we have to precisely track things like your bank score or, you know, adding purchases to a cart. In those cases, the choices and options you can use there aren't infinite. And if you make a mistake, you're going to have very obvious errors. But now, getting back to consistency—below linearizability, or other conceivable levels, there is strong consistency versus, you know, eventual consistency. With eventual consistency, sometimes you perform an operation, like a renewal, but it won't reflect immediately. They will come back eventually, you know, at some point later. But in the meantime, if you check your credit card balance, is it wrong?
-
+**[Speaker 1]**: 对，肯定。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, for sure.
 </details>
-
-**主持人**: 是的，没错。但采用最终一致性往往是为了追求更高的速度。你可以从系统中压榨出更多的生产力和吞吐量。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yes, yes. Yes, and this is done to do things faster. You can get more productivity and throughput out of the system.
-
+**[Speaker 2]**: 对。那代码审查（code review）呢？你对代码审查怎么看？我觉得这个话题现在开始有点争议了，它还会保留吗？因为这是一个存在了很久的实践，你想想，你在 Google 工作过，Google 对代码审查非常看重。据我了解，Google 有两道代码审查，对吧？领域专家审查一次，然后语言专家审查一次。你经历过那套流程。你以前怎么看它，现在又怎么看它？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. What about code review? What's your take on code review? I think it's pretty, it's starting to get a bit controversial, like, is it going to stay or not? Because there's been a practice that's been around, like, think about, I mean, you, you worked at Google. Google has been so big on code review. As I understand, there are two code reviews, right? The, the, the main expert reviews it, and then there's a language expert reviews it. So you, you went through that. How did you think of it and how are you thinking of it now?
 </details>
-
-**Spencer Kimball**: 但归根结底，这也取决于程序的设计。在分布式数据库中，情况绝非如此简单。不能一概而论地说“这就是最终一致性，事情到此为止”。因为追求吞吐往往会带来额外的系统负载，你必须对此保持警惕。在强一致性系统中，一旦写入完成，数据就被确切地持久化记录下来了。如果数据刚刚写入，那么读取它时得到正确结果完全是合乎逻辑的。为了实现这一点，系统无论如何都需要副本（replicas），对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: But once again, this depends on how the program is designed. In a distributed database, it's not simply a matter of saying "no, this is just eventual consistency, and that's the end of it." That approach can create much more load on the system, so you really have to be careful with this. In strong consistency, when you get a write done, it's recorded—there is no problem, this was recorded. If you just recorded it, it's only logical that you should be able to read it back. And to achieve that, somehow you need replicas, right?
-
+**[Speaker 1]**: 我以前是……我是 C++ 编码规范委员会的早期成员之一。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I used to be part of the, I was one of the early members of the C++ coding.
 </details>
-
-**主持人**: 是的。那你们在 CockroachDB 内部具体是怎么做的呢？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yes. What are you doing inside CockroachDB?
-
+**[Speaker 2]**: 我问对人了，好，你肯定有很强的观点，说说看。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I'm asking the right, okay, you will have strong opinions, tell me.
 </details>
+**[Speaker 1]**: 是的。我觉得在 AI 时代之前，代码审查是相当必要的。但现在我们正走到这样一个阶段：我仍然在审查和查看 agent 产出的大部分代码。但是，你不会给它同样程度的审视，对吧？一直以来都是这样。如果你收到一个初级工程师的 pull request，你得比收到最资深工程师的更仔细地审视。你问任何技术负责人、工程经理或软件工程师，他们都会这么说。
 
-**Spencer Kimball**: 我们会将数据记录并同步到所有的副本上，所以……
+对于初级工程师或者刚接触代码库的人，你就是得更仔细地看。而我发现 agent 正在变得越来越好，你需要投入的审视越来越少。但有些东西你还是得审视。就像我说的，测试可能不完整，也许它们没遵循安全规范，也许出现了性能回归。我觉得关键在于确保系统上有某种约束，让它们很难做错事。
 
-<details>
-<summary>Original English</summary>
+我怀疑，不知道是今年还是明年，我们实际上会停止看代码，就像我们不再看汇编语言一样。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah. I mean, I, I see that code review, I think, was fairly essential before the age of AI. But now we're getting to the point where I'm reviewing and looking at code. I, I look at most of the code that the agent's producing still. And yet, it's like, you're not giving it the same level of scrutiny, right? And this has always been the case. If you get a pull request from a junior engineer, you have to give it more scrutiny than if you get it from your most senior engineer. And you ask any, you know, tech lead, any engineer manager, any software, they'll, they'll say, yeah, yeah.
 
-**Spencer Kimball**: Yeah, we record everything across replicas, so...
+So the junior engineer or someone new to the codebase, you know, you just have to give it more scrutiny. And what I'm finding is the agents are getting better, you're having to give less and less scrutiny. And you do still have to give scrutiny to some things. It's like I said, it's like the testing will be incomplete. And maybe they didn't follow the security stuff, maybe, you know, like there was a performance regression. And I think it's like, you know, ensuring there's kind of constraints on the system, so it's hard for them to do the wrong thing.
 
+I suspect that, you know, I don't know if it's going to be this year or next, that we're materially going to stop looking at the code in the same way that we don't look at assembly anymore.
 </details>
-
-**主持人**: 啊，明白了。所以你们追求的是极其迅速地完成这一过程，并且以非常高效的方式执行。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Oh, I see. Yes, yes. So you just do it quickly. You've been making it fast and doing it effectively.
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-**Spencer Kimball**: 我认为这正是软件行业令人兴奋的地方。我们总能不断发现应对日益复杂需求的方法。在构建程序和软件工程时，我们能够让它们变得极其高产且高效。多年来，整个软件行业都在朝着这个方向演进。在我所熟悉的数据库领域是这样，在其他领域也随处可见这种进步。比如图形学处理也是如此，过去人们逐个像素地去处理画面，而现在的图形处理器（GPU）能在一瞬间处理数十亿个多边形三角形。在当代硬件与算法出现之前，那样的吞吐量是不可想象的。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: I think this is what makes software so exciting in our industry. We are constantly discovering ways to handle things that become increasingly complex, allowing us to build programs and deliver software with immense productivity. And as you know, this has evolved over many years. This is true in the database industry that I know well, and it happens everywhere else too. Look at graphics: early on, you were literally manipulating individual pixels. And now graphics processors can process billions of triangles in a split second. None of that was possible with previous figures before you saw today's architectures.
-
+**[Speaker 1]**: 比如，你会……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like, you will.
 </details>
-
-### Raft 共识协议与副本容灾机制
-
-**主持人**: 另一个问题是关于 Raft 共识算法的。起初众所周知 Paxos 非常难以实现，而 Raft 作为 Paxos 的一种变体被提出。在我看来，现在大家在构建分布式系统时几乎都在普遍采用它。你是否认同 Raft 已经成为一种标准的共识机制？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Another question is about Raft consensus. What happened there was that the original Paxos was known to be notoriously difficult to implement, and Raft came along as a Paxos variant. In my view, today practically everyone uses it. Would you agree that it has become the standard consensus protocol?
-
+**[Speaker 2]**: 我们信任编译器能生成相当不错的汇编。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We, we trust the compiler to produce pretty good assembly.
 </details>
-
-**Spencer Kimball**: 是的，确实如此。共识协议的核心目的，就是为了让集群对某次写入操作已经成功记录达成一致。关于共识机制，假设你想对数据进行副本次级复制，你在生产中绝对不能只配置两个副本。为什么不能只有两个副本？原因在于，如果主节点发生故障，你根本无法判定到底发生了什么，也无法在两个节点间形成多数派仲裁。所以你通常必须保证至少拥有 3 个副本，分布在 3 个不同的位置。在通常情况下执行读操作时，只需要从其中部分节点读取即可。但一旦发生故障节点崩溃，系统需要执行恢复操作时，只要从任意两个副本中读取，就能根据多数派共识获知之前发生过什么确切的写入历史。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yes, yes. So you reach consensus that the recording actually took place. That is what consensus is about. If you want to replicate secondary copies, you really cannot have just two replicas. And the reason why you can't is: what happens if the main node fails? How do you figure out what happened? You can't, right? So you always have three or more replicas across three locations. Normally, when performing reads, you read from some of them. But if a failure occurs and I need to execute recovery, then I can read from two out of the three replicas, and because of consensus, I know what happened previously.
-
+**[Speaker 1]**: 我们信任编译器能生成好的汇编。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We trust the compiler to produce good assembly.
 </details>
-
-**Spencer Kimball**: 通常在故障恢复阶段，系统正是通过这种基于共识的仲裁读取来完成状态确认的。在常规状态下，读请求通常只会在单个副本上发生；只有在面临节点宕机或故障切换时，基于共识的读机制才会介入以保障无缝衔接。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: And normally, recovery performs this consensus-based quorum read. So under normal circumstances, reading only happens on one replica, but during failure modes and outages, this consensus-based reading is what guarantees correctness.
-
+**[Speaker 2]**: 除非你是那种对这个特别在行的人，比如游戏开发者之类的，你会去看一下。但这样的人越来越少了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Unless you're one of those people where it's really important, you're, you're maybe a game developer or, or someone and you look at it. And but there's fewer and fewer of those folks.
 </details>
+**[Speaker 1]**: 对，而且即便如此，我觉得我们接下来会迁移到：为什么非得由人类去看汇编？应该让 AI 去看汇编啊？比如我现在正在做一个东西，我想要一个零开销抽象（zero overhead abstraction），在测试时执行，在生产环境编译掉。它们帮我搭了一个小系统，会真的去看反编译后的代码，以验证只多了几条额外的指令。
 
-**主持人**: 那么在 CockroachDB 中，你们通常为共识组配置多少条副本线路或节点数？
+我自己绝不会去搭那个东西，但现在它有了这个护栏（guardrail），每次修改这里，它都能验证没有回归。我觉得我们会看到越来越多这样的做法，就是把护栏设置好。我觉得模型也挺喜欢这样，因为它可以在那个护栏内工作。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and even then, I think what we'll be migrating to is why, why does the human have to look at the assembly? The AI should look at the assembly? Like, I'm doing something right now where I want to have a zero overhead abstraction. You know, for doing something that is done at test time and when it's in production is compiled out. They will set up for me a little system where it actually looks at the decompiled code to verify, like, that there's only a few extra instructions put in place.
 
-<details>
-<summary>Original English</summary>
-
-**Host**: Inside CockroachDB, how many lines or nodes do you select for consensus?
-
+I never would have put that in place, but now it has this guardrail, that every time it changes this, it can verify that there's no regression. And I think you're going to see more and more of this, where you kind of put guardrails in place. I think the model kind of likes it because it can work within that guardrail.
 </details>
-
-**Spencer Kimball**: 通常是 3 个副本。对于某些关键的系统级元数据表，可能会配置为 5 副本甚至 7 副本。如果你对容灾特别敏感或者极其担忧故障，你完全可以选择 5 副本。但配置的副本越多，系统速度就越慢，占用的存储空间也成倍增加。我们这里讨论的是节点通信延迟对系统整体速度的拉低。特别是如果机房遭遇地震等灾难，或者跨地域分布时存在网络延迟。这在物理上受限于光速，光在光纤中传播的速度是有限的，对吧？当副本跨越几百公里甚至全球多地部署时，网络延迟会成倍放大。因此，用户在根据自身业务场景设计多副本与网络请求拓扑时，必须格外审慎。分布式数据库的一个普遍真理就是：数据在节点间来回传输是需要成本的。你是否希望系统在极高的网络往返开销下运行？这完全取决于你的架构权衡。
-
-<details>
-<summary>Original English</summary>
 
-**Spencer Kimball**: Usually it's three. For certain system tables, you might record across five or seven replicas. Five is there if you're really concerned about resilience; you can use five. However, the more replicas you have, the more it slows down the nodes, and the more storage space it consumes. We're talking about nodes slowing down due to communication latency. And of course, if you're guarding against earthquakes or dealing with delays across regions, it comes down to physics—the speed of light, right? Light travels at a finite speed, and when data traverses hundreds of miles or spans across the globe, latencies increase. So you have to be very careful with how you design your requests. One of the universal truths in distributed databases is that data has to travel back and forth. Do you really want to pay that penalty in a single round-trip? It depends on your needs.
+### 专注状态、类比与专家放大器
 
+**[Speaker 2]**: 过去二十多年里，你写了那么多代码。我确定你肯定进入过那种“心流”（in the zone）状态，记得沉浸其中不断产出的感觉。你写过很多生产级别的代码。现在你用 AI 写代码，还能进入心流吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Now, for what, like twenty plus years, you were writing so much code. Like, I'm sure you were in the zone, you remember being in the zone and just turning it out. You wrote a lot of like production ready code. Now that you're coding with AI, like, do you get into the zone?
 </details>
-
-### 关键业务系统与数据基础设施的责任
-
-**主持人**: 那么在当今的工业界，我们是否能够界定哪些属于真正关键的任务型应用程序？毕竟数据库是企业赖以生存的业务命脉。你能否为我们深入剖析一下，怎样的系统才称得上是真正“生死攸关”的？或者说，我开发一个普通的 SaaS 平台，甚至只是展示广告的系统，它算得上是关键任务系统吗？可能不算吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Where are we today with this? I mean, using critical applications—databases are our daily bread. Could you tell us what actually qualifies as mission-critical? Or is my SaaS product, or an ad platform, considered critically important? Probably not, right?
-
+**[Speaker 1]**: 能，绝对能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, absolutely.
 </details>
-
-**Spencer Kimball**: 确实存在差别。我认为深刻理解这一区别非常关键，这几乎是现代商业企业最底层的基石逻辑。对于核心商业系统而言，系统绝不能发生灾难性宕机。如果一个金融交易系统挂掉了，那直接关乎企业的生死存亡。你可能会觉得，有些人在手机外卖 App 上订购一份墨西哥卷饼（burrito），这种配送履约系统能算得上什么至关重要的系统吗？但如果你这么想就错了。如果该系统发生问题，购物车交易中断，对平台而言每一分钟都意味着以美元计价的真金白银在流失。商业基础设施必须像自来水管道一样稳定运行，如果水龙头断了水，整个公共市政服务就相当于瘫痪了。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yes, exactly. It can be tricky to define what is truly mission-critical. Is an ad service critical? Probably not. But I think understanding this distinction is fundamental—it's like zero-level operational secret for running a company. Look at commercial systems, for instance. You know a system cannot just fail and go down. If a transactional system fails, that company is dead. Some people might look at ordering and delivering a burrito and ask whether that is really a critical, important system. Is it wrong to care? Well, if there's a problem, you have a shopping basket converting to dollars every hour. It has to work continuously like running tap water. And if it stops, that public utility service simply vanishes, right?
-
+**[Speaker 2]**: 那种心流状态怎么样？是一样的还是不一样？
+<details><summary>Original English</summary>
+**[Speaker 2]**: And how, how, how is that zone? Is it the same? Is it different?
 </details>
-
-**主持人**: 是的，完全没错。所有人都在环环相扣的链条上，人们完全依赖于这些基础设施。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yes, absolutely. Everyone depends on it in sequence. People rely on it, as you know.
-
+**[Speaker 1]**: 感觉肯定有点不一样。可能没那么紧张剧烈，但你在认知上同时管理着更多的事情。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It feels, it definitely feels a little bit different. It's maybe a little bit less intense, but you're managing more things cognitively.
 </details>
-
-**Spencer Kimball**: 搜索引擎是绝对不能崩溃的，你明白吗？如果搜索系统中断了，你不仅会眼睁睁看着收入断崖式暴跌，更致命的是，公司的商业声誉会遭受急剧崩塌。这种负面影响会极为深远，会在漫长的时间里演变成一场灾难。最终，相关负责人甚至会被直接开除出局。因此，系统必须以极高的敬畏心来维护这些不可妥协的核心价值。只要系统一宕机，追责邮件立刻就会接踵而至。当你坐在那里，想到自己写的一行代码可能会让整个线上系统崩溃瘫痪，那种心理压力是难以言喻的。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Search cannot break, you understand? If that system goes down, not only do you notice a sudden, steep drop in revenue, but you also suffer a sharp decline in reputation. It leads to terrible, long-lasting consequences. People get evicted over this. You have to behave responsibly toward these critical values. Immediately afterwards, the emails start flooding in: "You're responsible here." Just thinking that a line of code I wrote might break the entire system—you know what that feels like? And I just knew: what is that? I wasn't just writing extra lines of communication; it carries immense weight.
-
+**[Speaker 2]**: 能给我描述一下，你现在进入心流时是什么感觉吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: And like, can you describe me, like, what is it right now when you're in the zone?
 </details>
-
-**主持人**: 是的，完全理解。当用户喜爱并信赖某个产品时，平台必须全力保障系统的稳定运行，并持续对其进行研发投入。而对用户而言，他们期望获得的是免于忧虑的自由，用户根本不希望被迫去关心底层可能发生的问题，他们只期望系统无论如何都能顺畅运行。
+**[Speaker 1]**: 嗯，我会想到一些平时需要花一周时间才能实验的想法。我会想到好几个这样的实验，然后同时把它们都发出去跑。接着我会审视，在那些任务完成之前我还能做点什么？有时我会查看它们给我的进度更新，比如：“哦，嘿，这个结果出来了，我们看到了这些东西。”我就会说：“嗯，这听起来不太对。嘿，这个怎么样？或者我们这一步做对了吗？”
 
-<details>
-<summary>Original English</summary>
+可能我本来有个设计，但它没有完全按设计实现。我会有一种感觉，虽然我没当过大学教授，但感觉如果我是一个大学教授，手下有一大群研究助理，他们各自去做事，然后结果源源不断地回来，而且回来得特别快。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, well, I'm thinking of ideas that normally would have taken me a week to experiment with. And I think of multiple of these experiments and then I fired them off all simultaneously. And then I'm kind of like reviewing, like, what else should I do while that's, that's being complete? Sometimes I'm kind of reviewing, like, they'll be giving me progress updates of like, oh, hey, this is coming in, we're seeing this stuff. And I'll be like, well, that doesn't sound right. Hey, what about this? Or do we do this, you know, correctly?
 
-**Host**: Yes, exactly. That's when people truly love a product. Users expect you to support it and invest in it. But the ultimate freedom for users is not having to worry about what I hate worrying about. It just has to work seamlessly anyway.
-
+You know, maybe I had design and it's not implementing the design quite perfectly. But I have this little feeling that, you know, I haven't been a college professor, but maybe I was a, you know, if I was a college professor and I had a whole swarm of research assistants and they're all got off doing things, and it's coming back, it's coming back just really rapidly.
 </details>
-
-### 从高产代码编写到技术管理转型
-
-**主持人**: 那么你们现在有多少工程师？团队规模大概是怎样的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: And how many engineers do you have?
-
+**[Speaker 2]**: 非常快，你不用等几个月或者几周。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Really rapidly, you're not waiting months or weeks.
 </details>
-
-**Spencer Kimball**: 我们大约有 100 名左右的工程师。具体的研发与工程团队精确人数我没有精确掌握，但大体在这个量级。我们花费了大量的心血和时间来构建底层的分布式数据系统。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: We have around 100 engineers. I don't know the exact count between research and engineering, but, you know, we spent an immense amount of time building the database.
-
+**[Speaker 1]**: 我不用等几个月或者几周。然后我就不断迭代，“哦，那个失败了，没关系”，你得学会放手。这就是我构建的那类软件的本质。我觉得还有另一类东西，比如随手搭个网站，不需要这种程度的审视，你可以非常快地搞定。但我对这个有很多类比……
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'm not waiting months or weeks. And then I'm iterating, I'm like, oh, that one failed, that's fine, you know, you just got to let go. And this, this is the nature of the software I build. I think there's other pieces where it's like, you just whip out a website, you can whip out something that doesn't have this level of kind of scrutiny, you know, very quickly. But I, I talk about this in a, I have a whole bunch of analogies about like the.
 </details>
-
-**主持人**: 这可不是几个人能在短期内做成的事，这项工程持续了好多年，历经多次迭代吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: This is not something a few people do overnight. It took several years, through multiple iterations, right?
-
+**[Speaker 2]**: 我们聊聊 agent 吧，关于使用 AI 或者 AI，你有哪些类比？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Let's talk about agents, what analogies do you have about, about using AI or AI?
 </details>
+**[Speaker 1]**: 我去年年底和今年一直在提倡两个类比。一个是：AI 正在朝我们走来，它已经来了，对吧？做软件就像走在路上。有时候有人会超过你，他们在跑，步态很高效之类的。但大家都是靠自己的双腿走。而这些 agentic 编程工具的出现，就像一辆车停在了你旁边。
 
-**Spencer Kimball**: 是的，确实经历了很多年与多次架构演进。数据库工程正是如此，为了达到工业级的稳定性，必须经历漫长的时间磨砺。只有具备了坚实的稳定性并修复所有的历史缺陷，团队才能在此基础上持续推陈出新，不断提升系统生产力，最终赢得未来的成功。
+你坐进车里，你不知道怎么开，不懂那些操作杆，但你得上车，发动起来，你可能忘了油门怎么踩，车冲出去撞到了树上。但你必须学会开车，对吧？我觉得使用所有这些编程工具，不是自然而然就会的，它就像学开车。我觉得我们现在可能正处于“F1 赛车手”的时代，真正厉害的人能把这些系统开得比刚上手的人狠得多、快得多。
 
-<details>
-<summary>Original English</summary>
+如果你从来没用过 agentic 编程工具，一个真正精通它们、知道它们会在哪里出问题并加以注意的人，和一个刚上手的人之间，差距是巨大的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The, the one I was, you know, advocating for, I had kind of two that I was advocating for, like, late last year and this year, which is, you know, AI is coming for us. It's here, right? And it's like, you know, you're producing software, you're like walking down the road. And sometimes, you know, someone will pass you, they're running, they got an efficient gate and whatnot. But everyone's in their own locomotion. And these agentic coding agents came and it was like a car pulled up next to you.
 
-**Spencer Kimball**: Oh yeah, we definitely did. Building a database requires a certain high level of stability. You need that stability: fixing all the errors, and then continuing to innovate and boost productivity for future success.
+You get into the car, you don't know how to drive, you don't understand the controls, but you got to get in, you start, you might forgot the gas pedal and it takes off and crashes into a tree. But you have to learn how to drive, you know? I think using all these coding tools, it just isn't, doesn't just happen naturally, it's learning how to drive. I think we might be in the era of F1 driver right now, which is like, the really good people can drive these systems a lot harder, a lot faster than people who are just picking them up.
 
+If you've never used an agentic coding tool, there's a vast difference between someone who's like really expert in them, knows where they break, can pay attention to that versus someone who's just picking it up for the first time.
 </details>
-
-**主持人**: 我还特别想问问你个人在编程方面的经历。作为联合创始人，在公司创立最初的几年里，你写了多少代码？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: And I wanted to ask you about your own programming. As a co-founder, during the initial period of those first few years, how much code did you write?
-
+**[Speaker 2]**: 我听过一个类比，我们以前常聊“10 倍工程师”，你记得吧？这曾经争论了很久，到底存不存在。但现在我听到的是“100 倍工程师”。
+<details><summary>Original English</summary>
+**[Speaker 2]**: One analogy I've heard is, we used to talk about ten X engineer, you remember? Like, this, this used to be a debate for a very long time, is it or is it not? But now what I'm hearing is the hundred X engineer.
 </details>
-
-**Spencer Kimball**: 那段时期我写了海量的代码，当时我绝对称得上是一名极其高产的程序员（a prolific coder）。在公司刚刚起步的最初阶段，核心开发人员就只有 Ben Spencer 和我两个人。那是一段极度专注且非凡的特殊时期。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: I wrote a tremendous amount of code back then. I was a truly prolific coder. At the very beginning, it was just Ben Spencer and me. And that period was truly exceptional. But, you know, I wrote so much.
-
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
 </details>
-
-**主持人**: 是的，那段初创期可以说是技术孵化与产出最为密集的黄金时期。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yes, exactly. That was essentially the most fertile incubation period.
-
+**[Speaker 2]**: 所以你是说你看到了一些人，也许我们不用“100 倍工程师”这个词，而是像“F1 赛车手”这样特别擅长的人。你会怎么描述你见过的这种人？是那种工程基础极其扎实、又积极拥抱这些工具的人吗？还是说他们是什么样的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: And so you're saying that you are seeing some folks who, maybe let's not use the term hundred X engineer, but like this, like F1 driver, who was just really, really good at it. Like, how would you describe a person who, who you've seen this? Is, is it just like rock solid engineering basics and they picked up, they lean into using these tools or what do they like?
 </details>
-
-**Spencer Kimball**: 就在那个阶段，正如大家所知，我们底层使用了基于 LSM 树架构的 RocksDB。但在特定领域遇到了一些性能与架构限制后，我几乎是将那部分存储引擎层进行了彻底重写。在那次重构攻坚战中，我个人大概写了四万到五万行代码。在那之后，另一批工程师团队陆续加入进来协助开发。大家看到这个成果时都惊叹不已，说代码量太惊人了。甚至有人调侃说：“你写了十万行代码吧！”而行业的平均基准指标显示，一个软件工程师平均一年大概产出 3.6 万行代码。所以从代码产出量来看，这确实是相当惊人的体量，我们在极短时间内完成了巨大的工作量。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: This was when, as you know, we were using RocksDB, which is an LSM-tree storage engine. In certain areas there were limitations, so I ended up rewriting parts of it. That was a huge push where I wrote probably around 40,000 to 50,000 lines of code. Later on, another group came in to help, and people looking at the output were like: "Wow, that's an enormous volume of code!" People would just dial up numbers like, "You know, 100,000 lines of code!" When industry average metrics suggest something like 36,000 lines a year, that was clearly a massive amount of output. We got an incredible amount done.
-
+**[Speaker 1]**: 是的，确实有相当强的方向性——前提是他们以前就是好的软件工程师。我有时觉得，每个人都在软件工程能力的某个光谱上。而这就好比把那条线拉长了。虽然不完全准确，它对某些人的帮助确实比其他人更大，但感觉就是把它拉开了。所以你原有的能力现在被放大了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, I mean, there is quite a bit of a, it feels like, you know, it's directional that if they're good software engineering before. I mean, I sometimes think it's like, you know, everyone's in this kind of spectrum of capability of software engineering. And this is just like, you know, taking that line and spread it out. And it's not quite true, you know, I think it's helped some people more than others, but you know, it feels like it's just stretched it out. So, you know, your ability before is now amplified.
 </details>
-
-**主持人**: 听到这里，很多人估计都会一边赞叹一边难以置信地摇头。这远远超越了业内常态。你们从公司创立伊始就拥有了最出色的技术带头人。但随着公司壮大，你从早期联合创始人兼 CTO 逐渐转向了更高层面的管理角色，是吗？你能跟我们讲讲这段心路历程吗？这意味着你必须去管理团队，在更高维度的公司战略层面思考。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Hearing that, anyone in the industry would shake their head in amazement. That is far better than normal industry output. You had top-tier leadership right from the beginning. But as co-founder and CTO, and eventually moving up to higher leadership, could you tell us about that transition? You had to manage your teams and operate at a higher level, right?
-
+**[Speaker 2]**: 我一直觉得挺有意思的，比如 Boris Cherny、OpenAI 的 Thibault，他们以前都是非常非常优秀的软件工程师。Boris 写过最早的 TypeScript 书籍之一，O'Reilly 的第一本 TypeScript 书。他构建过一些庞大的系统，Thibault 也一样。现在你看到他们在做所有这些工具并不断创新，你会觉得：“嗯，他们本来就很厉害。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: I'm always interested to learn that, for example, Boris Cherny, Thibault at OpenAI, they both have been really, really good software engineers. Boris wrote one of the first TypeScript books, the first TypeScript book for O'Reilly. He built some massive system, same, same with Thibault who built it. And now you're kind of seeing, oh, these people are building all these tools and innovating, like, yeah, they were really good before.
 </details>
-
-**Spencer Kimball**: 当时有人劝我放下键盘专注于管理，我当时接受并听取了这个建议。回过头来看，我认为在当时那个阶段，转向管理确实是正确的建议。但从个人编程生产力的角度而言，我离开一线编程后，个人的直接技术产出自然就下降了。我当时非常忙碌，主营业务和日常管理工作占据了全部精力。我曾以为自己这辈子可能再也不会真正动手写程序了，毕竟管理工作本身就像是处于持续的高压电环境中。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Yes, exactly. I was told I needed to step back and manage the team at a higher level. I agreed at that moment, and in retrospect, I think it was the correct advice for the company. But my personal programming productivity decreased dramatically. I was extremely busy with the primary business responsibilities. I honestly thought that was it for me and coding—it was all high-voltage executive management.
-
+**[Speaker 1]**: 嗯，我还有另外两个关于使用 AI 是什么感觉的类比。你肯定听说过“结对编程”（pair programming）这个词。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, I mean, this is, I mean, I have two other analogies to give you about like the, what it feels like in AI. You've undoubtedly heard about the term pair programming.
 </details>
-
-### 人工智能编码革命与重返代码一线
-
-**主持人**: 你是否有这种感觉：公司投入了大量的资金与精力去推动各项业务，而你却不得不远离了自己最热爱的代码？直到后来人工智能（AI）开始崭露头角，你才重新回到了编程领域。你从什么时候开始认真考虑把人工智能引入到日常编码当中的？毕竟早期的 AI 编程工具，比如最初在 GitHub 社区引起热议的初版 Copilot，大家第一次接触它时，感觉它更像是一个升级版的智能自动补全（Autofill），只是单纯地帮你把剩下的半句函数或代码块填满而已。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Did you feel that? You spend all this money and effort running everything, and then you stepped away. But then artificial intelligence started to emerge, and you came back to coding. When did you start seriously considering using AI for programming? Because early versions, like the famous early GitHub Copilot that everyone talked about, felt very basic when encountered for the first time. It looked just like glorified autofill, merely filling out the remainder of a snippet. When you watched it, didn't you wonder if it was slightly crazy?
-
+**[Speaker 2]**: 结对编程？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Pair programming?
 </details>
+**[Speaker 1]**: 对，结对编程，就是两个人共用一个键盘、一个显示器，一个在敲键盘，另一个坐在旁边看着屏幕给指导。我觉得有那么点感觉——我甚至让 ChatGPT 画过一张图，图里是一个机器人（Android）坐在电脑前打字，你就在那儿发号施令。但那可能是一年前的感觉了。我觉得现在感觉有点不一样了。
 
-**Spencer Kimball**: 确实如此。最初我们只是偶尔尝试一下，或者看着别人使用。当时业界甚至还在争论，觉得有必要专门去教育用户和工程师如何使用所谓“提示词工程”（prompt engineering）。如果你不是专业工程师，你就必须去专门学习该如何跟 AI 对话。但随着技术演进，事情变得非常清晰：AI 的能力必将迎来爆发。起初人们看到它时可能会想：“好吧，这东西看起来不错，但还谈不上彻底颠覆，这真的值得让我重返编程一线吗？”然而，随着模型不断迭代，这种持续的飞速改进打破了大家的预期。在去年年底，大约是在 11 月或者 12 月的时候，我真正开始重度使用它编程。
+我最近刚开始说的另一个类比是，我觉得领域专家——那些本来就很强的人——现在被极大地放大了。你看到最近出来的那些数学方面的东西了吗，那些疯狂的证明？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, pair programming, you know, and the, the idea behind pair programming is it's good to just like, you know, have one keyboard, one monitor and two engineers at it, one at the keyboard and the other one sitting beside them, kind of like looking over the shoulder and giving guidance. And I think there's an aspect of that feeling where I actually got ChatGPT to do a little image of this, where, you know, it's like the Android is at the computer typing and you're just there giving instructions. But that was maybe the way it felt like a year ago. I think it feels a little bit different now.
 
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: Exactly. At some point we, or others, tried it out, and people were basically trying to teach users prompt engineering: "Here is how you should talk to it if you're not an engineer." But it was clear that rapid progress was coming. Initially you look at it and go: "Okay, this is neat, but it's not necessarily game-changing. Should I really start getting back into coding?" But then this relentless, permanent improvement happened. And as you know, I started diving back into it late last year, around November or December.
-
+The one I, I've just started recently saying is that I feel like the domain experts, the people who were really strong before are now massively amplified. Have you seen all this mathematical stuff coming out, like the crazy proofs?
 </details>
-
-**主持人**: 非常感谢你的分享，我完全理解。现在你感觉自己就像是拥有了一个全能的自主代理（Agent），所有其他人也都在感受着同样的震撼。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Thank you, I completely understand. You know, you basically became an agent, and everyone else is seeing this shift too.
-
+**[Speaker 2]**: 我看不懂，不过我……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I don't understand it, but I.
 </details>
-
-**Spencer Kimball**: 是的，长期以来我内心一直渴望能够重新写代码。如今借助 AI 编程代理，我终于能够……例如像你所看到的那样，重新以极高的效率投入到创造当中。
-
-<details>
-<summary>Original English</summary>
-
-**Spencer Kimball**: But yes, deep down I had wanted to do this for a very long time. I mean, now you can, for instance...
-
+**[Speaker 1]**: 我也看不懂。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I don't understand them either.
 </details>
-
-<!-- chunk 8/8 -->
-
-### 垂直扩展测试与直觉验证
-
-**Speaker A**：看，各种各样的垂直扩展（Vertical Scaling）：比如，使用了多少个处理器节点，代码仓库的数量，磁盘节点（Nodes）的数量，系统内部节点的数量——需要测试整体性能的矩阵非常庞大。这从来都不是能轻松理清优先级的事情，它虽然看似从来没有到达过危机边缘，但我心里总凭直觉感到，这里面肯定有文章。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: ほら さまざま な 垂直 スケーリング ： 例えば 、 いくつ お使い の プロセッサ ノード 、 リポジトリ の 数 ディスク に は 結び目 、 結び目 の 数 システム 内 に は 、 全体 を テスト する この 巨大 な 行列 。 これ は 決し て 適切 に 優先 順位 を つける の は 、 彼女 は 決し て 危機 的 状況 に 見え た 、 でも 私 は いつも 直感 的 に 、 何 か ある 。
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-**Speaker A**：后来大约过了4个小时，我真的实现了。我记得当时用了大概47个作品（或任务），或者是45？不管那个具体数字是多少。就我而言，我还记得很清楚，我打字速度其实相当快（I type quickly）。然而就在那一刻，那种感觉就像是神秘的代码符文凭空在我的眼前具象化（materializes）了一样。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: その後 約 4 時間 実現 し た 、 私 が 使用 済み 、 確か 作品 47 だっ た と 思う 。 or 45? それ が 何 で あれ 数 値 。 私 として は 覚え てる よ 、 私 は かなり I type quickly. そして それ から 私 は ただ 暗号 の よう な 感覚 単に 具体化 し た 私 の 目 の 前 で 。
-
+**[Speaker 1]**: 是的，我跟你说过我数学不太好，学得不完整，我大一就不学了，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, so I told you I wasn't very good at math, you know, it's not complete. I just was like, I stopped in the freshman year of college, right?
 </details>
-
-**Speaker B**：关于那种感觉，确实就像无意识的习惯一样，请打印出来，请呈现出来，然后它就真真切切地具象化（materializes）了。对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: そう いっ た こと について 。 私 無意識 の 習慣 印刷 し て ください 。 あなた お願い し ます 、 materializes. うん うん
-
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-### 黑客帝国般的编码幻觉与万行Rust代码
-
-**Speaker A**：对，对。如果设想一下，比如程序员坐到工位上，坐在键盘前开始敲击、打印，那种极高的敲击速度。然后就变成了那种效果，对吧？工程师们……我脑海里依然有这种电影画面，还记得电影《剑鱼行动》（Swordfish）吗？大家在电影里看到的黑客敲代码是什么样子的？你知道的，屏幕上不断跳出别人飞速输入的内容，各种特效疯狂闪烁，对吧？
-
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 但我一直在关注这些进展。陶哲轩（Terrence Tao），他可能是当今在世最著名的数学家，超级天才。他发了一个对话记录，关于最近的一个突破，叫雅可比猜想（Jacobian conjecture）。我甚至不知道那是什么意思，但他发了一段他和 ChatGPT 互动的记录——我觉得是 ChatGPT。你能看到他在和这个智能体互动。太疯狂了，因为他是在把它当成同行同事一样对话。
 
-**Speaker A**: もし あなた が 例えば 、 プログラマー は 席 に 着く 。 キーボード の 前 に 印刷 を 開始 し ます 。 スピード 。 そして これ そう です よ ね ？ エンジニア は 私 は まだ この タイプ を 持っ て い ます 「 ソード フィッシュ 」 を 覚え て いる 。 彼ら が 何 か が どの よう に 見える か わかり ます か ？ 分かり ます か 、 人 が 入力 し た 内容 、 そして この 効果 、 です よ ね ？
+它也在回应他，老实说我鼓励大家都去查一下，那看起来简直像一门外语。感觉他的领域专业知识正在被他互动的这个系统放大。你能看到他在极其快速地学习和探索想法。现在关于 AI 数学有很多争议，但我脑海里浮现的类比是：领域专家有点像他们特定领域里的巫师（sorcerers）。
 
-</details>
+你知道，有土系巫师、水系巫师之类的。如果你知道魔法咒语——知道在正确的顺序下说出正确的词——你真的能得到某种神奇的东西。如果你不知道，你得到的就只是一些闪闪发光但里面空无一物的东西。你大概不太了解分布式数据库。如果你去问 Fable 或 Astra：“给我建一个像 Cockroach DB 那样的分布式数据库。”你会得到一个东西，但里面终究是空洞的。
 
-**Speaker B**：是的，没错，哈哈。但你看，这次不同的是，它在现实中是真正起效的。
+但如果你是数据库专家，你要求建一个分布式数据库，并且你能指出分布式数据库需要知道的所有各种事情：存储层要注意什么、网络层要注意什么、有哪些数据结构、内部运行时是什么样。你就能非常非常快地从它那里得到相当神奇的东西。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But, you know, I kind of like watched along with these advancements. And, you know, Terrence Tao, he's like probably the most famous living mathematician, you know, super genius. He actually posted this session, there's this recent breakthrough, it's called the Jacobian conjecture. I don't even know what it meant, but he posted this ChatGPT session where he's interacting, I think it was ChatGPT. And you could see him interacting with this intelligence. And it was crazy because he's talking to it as a peer colleague.
 
-<details>
-<summary>Original English</summary>
+It's responding and literally, it honestly looks like, I'd encourage everyone to go look this up. It looks like, you know, almost a foreign language. It's like his domain expertise is getting amplified by the system he's interacting with. And you can see how he's like kind of learning and exploring ideas just really rapidly. Now, there's all this controversy about AI mathematics, but I feel like the analogy that comes to mind to me, though, is the domain experts, they're a little bit like sorcerers in their particular domain.
 
-**Speaker B**: はい 、 はい 。 でも ほら 、 なぜなら 今回 は 本当に 効果 が あり ます 。 比較的 。
+You know, you have the earth sorcerers, the earth wizards, the water ones and whatnot. And if you know the, the magic incantations, the right words to say the right order, you actually get something kind of magical. And if you don't, you just get sparkly stuff that doesn't have anything there behind it. You know, you would probably make, you don't know much about distributed databases. If you're going to ask Fable or Astra, build me a distributed database like Cockroach DB. You will get something out, but it'll kind of be ultimately hollow inside.
 
+But if you're an expert in databases and you ask to build a distributed database and you can point out all the various things you have to know about distributed database. Here's what you have to worry about, the storage layer, the networking layer, here's the various data structures, runtime inside. You can actually get something quite magical, very, very rapidly out of it.
 </details>
-
-**Speaker A**：相比之下，过去你可能需要花费整整一个月的时间。可现在你搞定了，只用了短短几分钟。一万行（10,000 lines）高度优化的 Rust（さび）代码！也就是说，这真的太令人震撼了。嗯，那可是一万行代码（for 10,000 rows/lines）啊，这简直是一个疯狂的数量（a crazy amount）。
 
-<details>
-<summary>Original English</summary>
+### 给工程师的建议与结语
 
-**Speaker A**: それ それ より も 。 あなた は できる 月 。 やっ た ね 。 分 。 10,000 lines 高度 に 最適化 さび 。 つまり 、 これ は 本当に 素晴らしい 。 うーん 、 私 は for 10,000 rows. それ a crazy amount.
-
+**[Speaker 2]**: 那你会给中级到高级工程师什么建议呢？他们一直在摸索如何写代码，想在这个 AI 时代成为强有力的工程师。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So what would your advice be for, advise before engineers with like mid level to, to senior level, who, you know, who have been figure out how to do coding to become strong engineers in this, I guess, age of AI?
 </details>
-
-### 探索CockroachDB自动扩缩容与架构思考
+**[Speaker 1]**: 嗯，首先，你手边随时都有一位最了不起的导师。我在整个职业生涯中一直会做一件事——现在我有点不做了，原因马上就会很明显——那就是我总是会去看别人的代码。我早期在 Google 工作。你大概听说过 Jeff Dean，Jeff Dean 是个了不起的程序员。他的同事 Sanjay Gemawat 也是个不可思议的程序员。我会去看他们的 pull request，去看他们的改动。
 
-**Speaker B**：你重新回归并开始动手写代码了。
+在 Google 不叫 pull request，有另一个名字。但我会去看……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, the first off is, you have the most amazing tutor kind of readily at hand. And I mean, one of the things that I would always do, you know, throughout my career. And now I've kind of stopped doing it, but it's like, the reason why is going to become obvious, which is like, I would always look at other people's code. So I was at, you know, Google early on. You probably heard of Jeff Dean, Jeff Dean was an amazing coder. His colleague Sanjay Gemawat, also just an incredible coder. And, you know, I would be looking at their pull requests, I'd be looking at their changes.
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: あなた あなた が 始め た 戻る コーディング 。
-
+It wasn't called pull requests at Google, there's a different name for it. But I'd be looking at my.
 </details>
-
-**Speaker A**：我们现在所谈论的，是我们真正开始投入生产环境的过程，而这一切都是从这个工具开始的。在我们公司设有一个专门的技术总监办公室，而技术创新正是核心命脉。我也一直坚信，我们必须不断创新。我们当时迫切希望实现的一件事是——有没有更好的方法，来实现 CockroachDB 集群的自动弹性扩缩容（Auto-scaling CockroachDB cluster）。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: 私 たち は 私 たち が 話し て いる の は 私 たち は 本当に 始め た 生産 へ 、 すべて は ここ から 始まっ た この ツール は 、 道具 弊社 に は オフィス が あり ます 。 技術 ディレクター 技術 ディレクター イノベーション こそ が 鍵 と なる 。 そして 私 は 、 私 たち は 革新 。 そして 、 私 たち が 欲しい もの 実装 する こと は 、 そうですね 、 もっと いい 方法 が あり ます 、 自動 スケーリング CockroachDB クラスター 。
-
+**[Speaker 2]**: CL，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: CL, right?
 </details>
+**[Speaker 1]**: 对，CL。用的是 P4，另一个版本控制系统。但我会去看他们的改动，心想他们是怎么做到的，对吧？看着他们的代码，“天哪，Sanjay 的代码总是那么优雅。Jeff 的性能这么高，他是怎么做到的？”几乎就像是通过耳濡目染（osmosis）去吸收。但现在你不仅可以通过耳濡目染，你可以真的——我会鼓励你，如果你是初级工程师
 
-**Speaker A**：而在1月份左右，依我看，只要能打破某种研究层面的瓶颈，就能迎来转机。事情就这样发生了。因为当时我一直在尝试与大模型协作，努力理解并打通这套逻辑。它们不仅擅长给出答案，还能极其出色地协助我们探索架构与设计思路（help explore design ideas）。我觉得这就已经足够强大了。
+而且你知道附近有高级工程师，你可以问他们是怎么做的，但你也可以直接让 AI 去剖析他们做的东西，用各种不同的层次给你解释。比如：“这段代码是怎么工作的？它在做什么？给我画个图，像我五岁一样给我解释，像我十岁一样给我解释，用法语给我解释”，随你喜欢。从根本上说，在某种程度上，AI 就是一个翻译工具。
 
-<details>
-<summary>Original English</summary>
+它把东西从它所在的任何语言或理解层次翻译出来，你可以不断追问，直到它加深你的理解。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, CL. This is P4, it's a different version control system. But I'd be looking at their changes, be like, how did they do what they did, right? Be looking at their code, oh my goodness, Sanjay's code is really always very elegant, you know? Jeff's is high performance, how's he doing that? You know, like, how's he going about it? And it's almost just like you acquire via osmosis. But now what you can do is not just acquire via osmosis, but you can literally like, I mean, I would be encouraging, if you're a junior engineer
 
-**Speaker A**: そして 1 月 頃 私 の 意見 で は 、 一つ あり ます 研究 の 種類 突破 すれ ば 、 言う 。 そして それ は 起こっ た 。 なぜなら 私 は ただ 試し て い た だけ だっ た から モデル と 仕事 を し 、 試し て いる これ を 理解 し て ください 。 そして 彼ら は 良い だけ で なく ヘルプ 探検 する design ideas. そして これ で 十分 だ と 思い ます 。
+and you know there's a senior engineer nearby, like, you could ask them how they're doing what they're doing, but you can just ask the AI to dissect what they've done and explain it to you and explain it to you at various different levels. Like, how does this code work? What is it doing? Give me a diagram, explain it to me like I'm five, explain it to me like I'm ten, explain it to me in French, whatever like you want. Like, I mean, fundamentally, to some degree, AI is a translation tool.
 
+They translate it from whatever, you know, kind of language or understanding it's in and keep on interrogating it till it gets it, you know, increases your understanding.
 </details>
-
-### 从小黄鸭调试法到实时对练伙伴
+**[Speaker 2]**: 你刚才说领域专家会被极大地放大。我想作为软件工程师，一个策略显然是成为出色的软件工程师并把它当作工具。你可以快得多，你可以学习分布式系统。比如我完全不是分布式数据库专家，但我用 AI 提前给我解释了一些东西，非常有用，以前这要花我长得多得多的时间。
 
-**Speaker A**：这里面最有趣的一点在于，你必须彻底抛弃那种“我必须单枪匹马创造一切”的心态。与其闭门造车，不如转变为这种态度：“嘿，我这里遇到了一个棘手问题，我们一起来讨论讨论吧。来做我的搭档（Be my partner）。”嗯，于是它就成了我日常切磋与推敲方案的对练伙伴（sparring partner）。
+但我想知道是不是还有另一面：作为软件工程师，你可以用它让你在所在的领域成为更专业的领域专家。如果在支付公司，那就用它去学习支付知识，这样你就能帮助业务、帮助团队，老实说，你也能学到更多，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: You were saying how domain experts are very much amplified. I guess one strategy as a software engineer is like, obviously become a great software engineer and use it as a tool. You can get a lot faster, you can get at distributed systems. Like, I'm not a distributed databases expert at all. But I, I use AI to explain a few things for me to understand upfront, which was very helpful. And it would have taken me a lot longer time beforehand, so I can use this.
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: それ は 興味深い こと です 取り除く 必要 が ある まるで 私 が 私 は 創造 する つもり だ 。 ふーむ だが 、 むしろ 「 ねえ 、 問題 が 発生 し まし た 。 それ について 話し合っ て みよ う 。 なれ 私 の パートナー 。 」 ふーむ 。 そして 私 は スパー リング を する パートナー 。
-
+But I wonder if there's another part of like, as a software engineer, you can use it to become more of a domain expert, wherever you're working. If it's a payments company, I mean, use it to learn about payments as well. So you can help the business, you can help your team and honestly, you'll just learn more, right?
 </details>
+**[Speaker 1]**: 是的，我觉得我会鼓励每个人，你得有一点好奇心，对吧？不要被局限在你当前工作的领域里，去探索外面的东西。我以前做 Gmail，但我很好奇 Google 主搜索引擎是怎么工作的。我很好奇 Bigtable 的内部原理，尽管我并不直接做 Bigtable，就是去探索，去看看那些东西。
 
-**Speaker B**：一个共事的伙伴。你看，以前当你卡在某个难题里毫无头绪时，你只能去找橡皮鸭（Rubber Ducking）。小黄鸭调试法，桌上摆着一只黄色小鸭子。去吧，尽管对着它自言自语，找人倾诉。但那时候你需要的实质问题是无法被解答的。可是现在，你能直接和它对话交流了，对吧？
+现在容易太多了，因为你有这个超级先进、充满耐心的智能体在那里给你解释：“你觉得为什么是这么设计的？”一旦你成为专家，你就可以追问：“嗯，我看到它是这么做的，我们为什么不改一下？这样会有帮助吗？”这就是你从单纯学习走向真正回馈贡献的过程。我觉得每个人都必须有这种个人能动性（personal agency）。如果你只是坐在那里等别人来教你怎么做，现在会很难。
 
-<details>
-<summary>Original English</summary>
+因为任何进来教你如何使用 AI 或如何成为更好软件工程师的人，很快就会过时，对吧？你得亲自下场，自己一直使用这些工具，用它来学习。我觉得我过去一年——甚至可能就是这一年——学到的东西，比之前五年加起来还多，这挺奇怪的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, I, I think, you know, I would encourage everyone, you have to have a little curiosity, right? Don't, don't be bound in by, you know, the area you're working on, explore outside of it, you know? I was working on Gmail, but I was fascinated about how like the, the main Google search engine worked. I was fascinated by like how the internals of Bigtable worked, even though I wasn't directly working on Bigtable, just explore in, look at those things.
 
-**Speaker B**: パートナー 。 ほら 、 ある ん だ よ あなた は 行き 詰まっ て い ます 問題 、 あなた は ゴム 製 の アヒル 。 ゴム 製 の アヒル 。 が ある 、 黄色い アヒル だ よ 。 行け 、 とにかく 行け 。 誰 か に 相談 し て ください 。 あなた は それ は 必要 で ある 回答 し まし た 。 しかし 今 は 話せ ます か ？
+And now it's so much easier because you have this super advanced patient intelligence there to explain to it, like, why do you think it was done this way? And then like, I mean, once you become an expert, you can be interrogating, well, I see it's done that way, why don't we change this? Would this be helpful? And, you know, that's where you go from just kind of learning to actually contributing back. I think everyone has to have the personal agency to do this. You know, if you're just sitting there waiting for someone to educate you on how to do this, it's going to be really hard right now.
 
+Because anyone who's coming in explaining how to use AI or explain how to be a better software engineer, they're going to be out of date, right? You just got to get in there, be using these tools all the time yourself and using it like, use it to learn. I feel like I've learned more in the past, probably even year, than the previous five years combined, which is weird.
 </details>
-
-**Speaker A**：对，这一点在今天依然极其重要。现在的这些模型太惊艳了。无论是 Fable 还是 Astra，表现都棒极了（Fable is fantastic. Astra is fantastic）。它们无所不知，上手又极其简单，就像一本随叫随到的动态百科全书。它能为你提供无数灵感和构思。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: 右 。 私 は 着 て いる これ は 関連 性 が ある 今日 でも 。 これら モデル は 素晴らしい 。 Fable is fantastic. アストラ 素晴らしい 。 そして 彼ら は 知る 。 簡単 だ 。 百科 事典 の よう に 。 あなた も アイデア 。
-
+**[Speaker 2]**: 考虑到你的履历和你的工作环境，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Given, given your trajectory and, yeah, yeah, given the environment you were working in, right?
 </details>
-
-**Speaker B**：以前我可绝不敢想象会达到这种程度，对吧？而且它给出的反馈往往会是：“完全正是如此。”
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: その後 私 は そう は 思わ ない 。 右 。 And it will be something 「 全く その 通り です 。 」
-
+**[Speaker 1]**: 我是说，在行业里待了一段时间的人都是这样，我肯定比以前写代码更好了。十年前我比刚入行时写得好。每隔十年回头看，我都能意识到自己进步了很多。而我觉得过去这一年我进步得特别多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I mean, I, like, everybody's been in the industry for a while, like, I'm definitely a better coder. I was a better coder ten years ago than when I first got in the industry. It's like, I can look back every decade and realize like, I got a lot better. And I feel like I just got a lot better over this past year.
 </details>
-
-**Speaker A**：看，我当初也总觉得这不过是天方夜谭的科幻狂想。但现在这就是实实在在的现实。这感觉太震撼了，简直具有颠覆性的杀伤力（It's like killing）。或者说，正如你所见的那样，是的，事实正是如此。
-
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 这也是为什么我非常兴奋能和你聊聊。因为我们刚开始发消息的时候，我问你最近怎么样，你第一件事就跟我说：“你绝对不敢相信，我的代码产出高得离谱，而且质量很高，是数据库级别的质量。”这些是我平时不太常见的。我平时看到的是：“好吧，我产出的代码多了，但都是垃圾（slop）。”
 
-**Speaker A**: 「 ほら 、 私 は 思っ た ん だ 、 ファンタジー 。 これ は 私 です 。 It's like killing. または あなた 右 。 はい 、 以上 です 。
+但对我来说，这有点像一种激励，就像：“看，你可以用这些工具来放大自己作为软件工程师的能力。”你就是一个例子，对吧？希望未来会有更多。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And, and this was also one of the reasons I was really excited to talk to you, because when we started to just exchange messages, the first thing you wrote to me and I asked you like, hey, you know, how, how are things going? You said like, you wouldn't believe, but my coding output is insane and it's high quality and it's database quality level. And those were the things I don't really usually see it. I usually see, okay, I'm not producing more code, but it's slop.
 
+But again, like, to me, this is a bit of an inspirational, like, look, like, you can use these tools to just like amplify yourself as a software engineer. Like, you are one example, right? Hopefully with a many.
 </details>
+**[Speaker 1]**: 是的，而且在 Cockroach Labs 里不止我一个，还有其他人也在这么做。我觉得这非常令人兴奋，虽然现在有点让人筋疲力尽，但真的很令人兴奋。我当初做软件工程是因为我喜欢造东西。我现在可以造得更快，过去你可能需要妥协的东西，现在可以去掉一些妥协了。你在现在出来的软件的 UX 上就能看到这一点，我觉得 UX 水平高了很多。
 
-### 组织管理变革与AI建筑材料
+你会看到各种花哨的网页动画之类的，但那只是表面，它往下的延伸要深得多得多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, no, and I'm not the only one in Cockroach Labs, we have other people doing this as well. I find it very exciting, you know, it's a little bit exhausting right now, but it's very exciting. Like, I got into software engineering because I like building stuff. I can build stuff faster, you know, the, the stuff you might have had compromise on the, in the past, and you can take away some of those compromises. I mean, you see this in the UX of software coming out, I think the UX is a lot higher.
 
-**Speaker A**：为了实现这一目标，技术正在取得不可思议的飞速进展。嗯，这绝对令人难以置信。是的，工程师要想上手并多多少少运用到一定程度，门槛其实很低。代码就这样被源源不断地生成出来。但单纯依靠这些模型本身还是不够的（These models are not enough on their own），我们必须极其审慎地审视真正的生产力。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: これ を 実現 する ため に 急速 な 進歩 。 えーっと 絶対 に 信じ られ ない 。 はい 実行 は 簡単 エンジニア これ を 使う 多かれ 少なかれ ある 程度 は 。 そして それ は 創造 さ れる コード 。 These models are not それ だけ で は 不十分 だ 注意深く 見 て い ます 生産性 。
-
+You see all the fancy, you like web animations and whatnot, but that's only just like the surface level, it just extends way, way below that.
 </details>
-
-**Speaker A**：关键在于要引导它们走向正确的方向。事实上，过去任何从事过管理岗位的人，都能深刻体会到这种方式——引导、校准、明确意图。但你的观点很对，它确实极大地帮助了我们精细化地重塑工程体系。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: しかし 彼ら に 指示 する 正しい 方向 実際 は 誰 でも 以前 婚約 し て い た 管理 。 これ は ちょっと どの よう に でも あなた の 言う 通り です 助け て 精巧 な エンジニア 。 私 の コンポーネント 。
-
+**[Speaker 2]**: Peter，这次对话太棒了，感谢你来做客播客。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Peter, this was awesome, thanks for coming on the podcast.
 </details>
-
-**Speaker B**：作为效率提升的反面，许多人其实心存抵触（are resisting）。如果让大家更多地去使用它，我感觉大家反而能更加深度地参与到核心创造中去（more involved）。而那些没有管理经验的人，往往会担心……或者理解成别的东西。但如果你能理解我的意思，这实际上让开发者与架构本质离得更近了。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: として 効率 、 are resisting. 彼ら は の よう に 使用 もっと 私 が 私 は そう 感じ ます more involved. 私 持っ て い ない 人 管理 . . . 何 か 別 の こと 。 それ より 近い もし あなた が 私 の 言っ て いる こと が 分かる よ ね 。
-
+**[Speaker 1]**: 是的，非常棒，谢谢你邀请我。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, this is wonderful, thanks for having me.
 </details>
+**[Speaker 3]**: 我非常兴奋能和 Peter 对话，原因之一是他在 AI 时代之前就是一位非常知名且高产的工程师，在生产环境中构建了一些最具弹性的分布式系统。Cockroach DB 以其弹性著称，即使有几个节点被摧毁，数据库仍能继续运行（原文为 with a data loss）。基本上，它像蟑螂一样难以消灭，名字也由此而来。我们对话中一个有趣的部分是 Peter 如何构建出比标准代码库更高效的数据结构。
 
-**Speaker A**：是的，我完全赞同。即使你是一位系统架构师，脱离了实操，很多蓝图也只是空中楼阁。如果任由问题堆积，他们根本不会主动去修（They won't fix them）。但有了这种协作模式，我们自己就能迎刃而解。比起过去，我们能做到的远不止于此。
+这多亏了他和同事们关注到代码库中看起来很慢的部分。他在 C++ STL map 上做过，后来又在 Go 的 switch table 实现上做过。我觉得这两个故事都很好地提醒我们：你可以改进现有的库甚至语言本身，特别是当你去测量哪些部分感觉很慢的时候。这次对话我喜欢的另一部分是 Peter 如何绕了一圈回到原点。他以前每年写十万行代码，是一位非常高产的工程师和 CTO。在 2022 到 2024 年间，他并没有为了指导工程师而停止写代码（原文为 He didn't stop writing code aiming to coach engineers between 2022 and 2024）。
 
-<details>
-<summary>Original English</summary>
+然后他又重新开始写代码，因为有了 AI 工具，他想更好地指导他的工程师，但如果你自己不用这些工具，就很难做到这一点。现在他发现自己变得极其高产。而且这一次，他身边的团队也同样高产。我们说的不是 vibe coding 出来的软件，而是配得上数据库标准的、高质量的代码，生成并提交到了生产环境。Peter 确信 AI 会放大现有的专业知识。这也是为什么他觉得自己过去一年用 AI 构建东西学到的，可能比之前五年加起来还多。
 
-**Speaker A**: はい 、 私 も 同感 です 。 私 それ を について でも もし あなた が また 、 建築家 。 実用的 あり ませ ん もの 。 もし 彼ら が 続ける こと が でき ます They won't fix them. 私 たち は 私 なら できる 。 それ より も 。
+我觉得这是一个很有价值的提醒：学习和在软件工程中建立深厚的专业知识是非常有价值的。最后，我很欣赏 Peter 说他不仅感到兴奋，也感到筋疲力尽。有很多东西要学，但确实很累人，无论是他还是我认识的任何人都无法幸免。所以如果你也对 AI 领域发生的一切感到筋疲力尽，请记住你并不孤单。请查看节目简介，获取更多关于 Google 工程文化和分布式系统的《实用工程》（Pragmatic Engineering）深度内容。
 
-</details>
+如果你喜欢这一期，请确保在你的播客播放器里订阅，如果能留个评分那就特别感谢了。谢谢，我们下期见。
+<details><summary>Original English</summary>
+**[Speaker 3]**: One reason I was excited to talk to Peter is because he's been a very high profile and productive engineer pre-AI, building some of the most resilient distributed systems in production. Cockroach DB is known for its resilience and how even if several nodes are destroyed, the database still operates with a data loss. Basically, it's as hard to get rid of as cockroaches are, hence the name. One interesting part of our conversation was how Peter built more efficient data structures than the standard coding libraries had.
 
-**Speaker A**：在我看来，最根本的最终结果在于，既然你现在能更安全、更从容地施展能力，为什么不去尝试做更多原本不敢想的事情呢？你可以安全地推进重构与演进。正因如此，我们的系统和业务才能蓬勃生长。另外，正如你刚才所提到的，将人工智能（AI）作为一种全新的底层“建筑材料”来构建系统——我们真的能做到吗？
+Thanks to him and colleagues paying attention to parts of the library that seemed slow. He did it for the C++ STL map and then go for the switch table implementation. I found both stories a good reminder that you can improve the existing library or even the language, especially if you measure which parts feel slow. Another part of this conversation that I liked was how Peter came a bit of a full circle. He used to write a hundred thousand lines of code per year, being a very productive engineer and CTO. He didn't stop writing code aiming to coach engineers between 2022 and 2024.
 
-<details>
-<summary>Original English</summary>
+And then he started to code again because with AI tools, he wanted to coach his engineers better, but it's hard to do if you don't use the tools yourself. And now he finds himself being extremely productive. And this time, the team around him is productive as well. And we're not talking about vibe coded software, but database worthy, high quality code generated and committed to production. Peter is convinced that AI amplifies existing expertise. And this is one reason why he probably learned more this last year, building with AI, than the previous five years combined.
 
-**Speaker A**: 私 は 思う 最終 結果 私 にとって は なぜなら あなた は ただ もっと 何 し てる の ？ あなた は できる 安全 に 。 だ から 、 私 たち の 育つ 。 また 、 あなた は 次 の よう に 述べ まし た 。 新しい もの を 使う 建築 材料 AI 。 でき ます か ？
+And I find it a valuable reminder that learning and building deep expertise in software engineering, this is very valuable. And as closing, I appreciated that Peter said that not only is he excited, but he's also exhausted. There's a lot to learn, but it's tiring and neither him nor anyone I know is immune to this. So if you're also exhausted with all of the things going on with AI, know that you're not alone. Check the show notes for more of the pragmatic engineering deep dives on Google's engineering culture and on distributed systems.
 
+If you liked this episode, please make sure you're subscribing to your podcast player and a special thank you if you leave a rating. Thanks and I'll see you in the next one.
 </details>
