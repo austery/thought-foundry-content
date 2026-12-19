@@ -6,492 +6,861 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=Q8yFrGwIftE
 speaker: a16z
 tags:
-  - ai-education
-  - premature-optimization
-  - autonomous-company
-  - curiosity-driven-learning
-title: 重构AI时代的青年认知：从反叛探索、自律组织到长期品格
-summary: Replit CEO Amjad Masad深度剖析AI时代青年成长路径。对话借《城市与群星》隐喻批判现代大学对异端思维的压制，提倡以兴趣与项目为核心的反向学习，警惕创业领域的过早优化，并阐述真实人际信任与深厚好奇心在智能化未来的决定性价值。
+  - higher-education
+  - youth-role
+  - organizational-change
+  - first-principles
+  - ai-agents
+title: 重新思考大学与年轻人的作用：质疑、实验与“自动驾驶公司”
+summary: 演讲者认为年轻人的核心作用是质疑根深蒂固的观念并成为“异端”，批评当前大学体系磨灭跳出框架的想法。文章探讨了理想大学应鼓励实验与第一性原理思维，并预测公司未来将演变为由AI辅助的“自动驾驶”模式，强调倾听内心冲动与深入钻研的重要性。
 insight: ''
 draft: true
 series: ''
-category: career-development
-area: work-career
+category: philosophy-wisdom
+area: society-thinking
 project: []
 people: []
-companies_orgs:
-  - Replit
-products_models:
-  - Replit
+companies_orgs: []
+products_models: []
 media_books:
   - The City and the Stars
+  - Silo
+  - Fallout
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Amjad Masad
+    role: guest
+    evidence: when Rappler Agent came out, before vibe coding as a term was was was coined
+    source: inferred
+  - part: 1
+    label: '2'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '1'
+    name: Amjad Masad
+    role: guest
+    evidence: I see it in our company where I've changed how I run the company.
+    source: inferred
+  - part: 2
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-### 破除温室沉沦：异端精神与《城市与群星》的隐喻
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Amjad Masad (Guest): "when Rappler Agent came out, before vibe coding as a term was was was coined"
+> - Part 1 Speaker 4 → Host
+> - Part 2 Speaker 1 → Amjad Masad (Guest): "I see it in our company where I've changed how I run the company."
+> - Part 2 Speaker 2 → Host
 
-年轻一代真正的核心价值，在于有勇气对长期固化的教条信仰提出质疑，敢于成为体制外的**异端者**。然而，当今绝大多数正规大学的运转逻辑恰恰相反——它们建立在标准化考核与规训之上，形成了一种系统性压制非共识与外部创新思维的沉闷氛围。我们需要的是一个能够包容离经叛道者的世界：允许年轻学生选择一条与众不同的道路，即便这种探索初期显得怪异非常，但最终却可能缔造不可思议的突破性成果。当今科技产业的底层范式已经彻底改写，企业组织形式与行业边界发生了根本性颠覆，传统高等教育的刻板框架早已无法适应时代需求。
-
-这种被既定系统高度驯化的困境，令人联想到科幻作家亚瑟·克拉克（Arthur C. Clarke）的经典小说**《城市与群星》**（The City and the Stars: 描绘高度自动化人类文明陷入封闭停滞的科幻经典）。在小说构建的未来世界中，**通用人工智能**（Artificial General Intelligence, AGI: 能够匹敌并超越人类所有领域智力活动的AI系统）已经接管了人类社会运转的方方面面，解决了战争、疾病与匮乏，甚至赋予了人类近乎永恒的寿命。人类的记忆被高度压缩、存储并在生物重塑中心循环载入，看似生活在衣食无忧、肆意从事千年艺术创作的乌托邦中，实则沦为精神僵化、彻底丧失探索欲的温室囚徒。
-
-然而，机器系统的偶然偶发扰动孕育出了一个全新的“纯粹个体”（Unique）——他不受既往压缩记忆与规则的束缚，开始对周遭麻木的一切产生巨大困惑，进而发出了“封闭穹顶之外究竟存在什么”的终极追问。当前的传统教育机构就如同这座封闭的机械都市，用可预测的平庸指标消磨学生的锐气；而在AI正在迅速接管确定性技能的当下，唯有那些像小说主人公那样抱持天生困惑、敢于跨越系统边界探索未知的异质人才，才能打破群体平庸的舒适圈，叩开星辰大海的大门。
-
-<details>
-<summary>Original English Source</summary>
-
-最終的に若者たち真の価値は長い間固い信仰に疑問を提起そして、異端児になるのにあります。
-しかし今日の大学は正反対です。
-むしろ外部的思考抑圧する雰囲気です。
-私は学生です他人とは違う道を進んで、少し珍しいですが結果的としては途方もない成果を収めたかもしれないことをする許容される世界を夢見てください。
-企業の未来は変わるだろうし、業界全体がすでに変わっていますしました。
-技術の観点も完全に変わりました。
-私は何を学ぶべきかを強制しない大学に行くしたいです。
-私が作りたいを達成するためにどのような技術を学べるかによってやる気を受けます。
-アカデミーの核心原則のうち一つはまさにこの問題を完全に解決します。
-卒業するかどうか重要ではありません。
-成績度なく、試験もありません。
-学生が克服すべき負担これははるかに減少します。
-本当に感銘を受けて、「この人と時間を過ごしたい」この持ち上がる18歳の青年に会った時、その若者が何かがあなたの関心をひきつけたのか気になりました。
-物語分かち合ううち、以前読んだSF小説が思い出されました。
-「都市と星（TheCityandtheStars）」という小説なのに、人工一般知能（AGI）が支配する未来街についての話です。
-私たちはAGIを発明しました私たちの生活のすべてを支配そして、すべての問題、すべて人間の問題を解決します。
-戦争もなく、病気もなく、みんな永遠に生きています。
-人々銀千年の芸術プロジェクトやあらゆる種類の雑多なことしながら時間を過ごしましょう。
-しかし、突然の知識と記憶あまりにも蓄積して頭の中に入れておく難しくなる問題が生じたええと。
-だから研究室で記憶を圧縮する技術発明しました。
-今日の人工知能に使用する記憶圧縮と同様の方法です。
-彼らすべての記憶を圧縮した後、ブートキャンプで生涯の再教育受け取ります。
-だから彼らは新しい誕生方式を作る出したわけですが、基本的に全く新しい人になるそうではありません。
-まだ同じ人であり、ただ記憶を編集するだけです。
-ところでシステム、このマシンのエラーできて全く新しい人生まれます。
-そして彼はすぐに問題を引き起こす始めましょう。
-ブートキャンプで彼は奇妙な行動をする始めて、みんなが「と、あれ狂った。そうしないでください。私たちはそうしません。」と言います。
-彼はとても混乱した存在になります。
-そして、彼らが街に出よう彼は「私の外には何があるのか​​？」と尋ねます。
-「外に何があるのか​​？なぜ誰も外に出てみようとしませんか？」と尋ねると、人々は「あ、外はない。外に出る必要はない」と言います。
-彼らは街が世界全体だと思います。
-しかし、彼は継続的に質問を投げ、最終的に街の外に出て、街の外の他の世界を発見します。
-そして外に出て、彼が街に人々が持っているよりもはるかに人間的な感情と真の人生の目的を発見するプロセスを扱っています。
-タイトルは「都市と星」な理由もそのためです。
-外に出て初めて、星があることがわかります。
-私が若者たちから見たいのがまさにそれです。
-私たちはAIの世界に住んでいて、AIの世界にさらに深く陥るでしょう。
-システムはますます完璧になり、私たちに必要なすべてを提供します。
-しかし、私たちが何か人間的なものを探求し、追求したいのであれば、私たちは機械の外に出なければなりません。
-そして、私たちは世界を探索し、星を探索しなければなりません。
-それはまさに私が彼から見た姿であり、他の多くの若者からも発見したい姿です。
-既存のシステムに挑戦し、さらに新しいものを探求しようとするその精神です。
-それは本当に美しい姿だと思います。
-はい、同意します。
-システムがより完璧になるほど、その外に出る人はより珍しくなります。
-なぜなら、システムが提供する利便性と安定性が大きすぎるからです。
-その快適さをあきらめて危険を冒そうとする人は本当に珍しいです。
-しかし、まさにそのような人々が世界を変える人々です。
-彼らがまさに星に向かって進む人々です。
-はい、そうです。
-だから私たちはそのような若者を支援し、彼らが自由に探索できる環境を提供する必要があります。
-アカデミーが目指す方向もまさにそれです。
-彼らがシステムの外に出て自分だけの道を見つけることができるように支援することです。
-はい、そうです。
-そして、彼らが失敗してもまた立ち上がることができるように支援しなければなりません。
-失敗は探求の過程で避けられない部分だからです。
-本当に重要なポイントです。
-失敗を恐れたら、システムの外に出ることはできません。
-だから私たちは失敗を容認し、むしろそれを学習の機会と見なす文化を作らなければなりません。
-はい、完全に同意します。
-そのような文化が定着したとき、若者たちは真の革新を成し遂げることができます。
-そして彼らは世界をより良い場所に変えるでしょう。
-本当に意味のある対話でした。
-
+**[Speaker 1]**: 归根结底，年轻人的作用就是质疑根深蒂固的观念，成为“异端”。而在如今的大学里，情况恰恰相反，它某种程度上把任何跳出框架的想法都从他们身上磨灭了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Ultimately, the utility of young people is to question deeply held beliefs, is to be heretics. And in today's college, and actually the opposite, it kind of beats any outside thought out of them.
 </details>
 
-### 逆转传统教育：兴趣牵引与项目制的反向学习闭环
-
-在破除对既有体系的迷信之后，重构教育范式的前提是厘清学习动力的原初起点。如果为18至22岁年轻人量身设计面向未来的理想大学，首要原则就是**彻底废除标准化课程表与强制灌输机制**。传统大学最荒谬的弊端在于本末倒置：它要求学生在缺乏真实语境的情况下，被动坐在教室内接受枯燥抽象的学科灌输（如机械地背诵编程语法或推导数学公式），不仅磨灭了原始的好奇心，更导致知行严重脱节。真正高效的学习逻辑必须完全颠倒——**让终局愿景倒逼技能习得**（Goal-driven Backward Learning）。
-
-这一重塑的核心架构由以下关键要素构成：
-* **以创造物为导向（Artifact-driven Motivation）**：让年轻人依据自己内心深处的渴望，自主决定想要创造的实体（例如制造一台无人机、训练一个垂直模型、或开发一款全新的自动化工具）。
-* **按需即时获取（Just-in-Time Knowledge Acquisition）**：为了实现目标创造物，学生在实战推进中自然会遭遇算力不足、物理力学瓶颈或算法缺陷，此时再去针对性学习Python底层逻辑、微积分或硬件工程，知识便获得了鲜活的生命力与明确的落脚点。
-* **零负担探索环境**：取消GPA绩点、强制期末考试和繁重的论文指标，将学生从应对行政考核的无谓焦虑中彻底解放出来。
-
-教育界长期以来普遍认可**个性化定制教育**（Personalized Curriculum: 根据学习者特质动态调整节奏与内容的教学模式）的优越性，过去这一理念因高昂的师资边际成本而沦为空想。然而在当今大语言模型普及的技术奇点之下，这种教育悖论已被彻底粉碎。AI原生工具能够以极低的成本充当随叫随到的专属苏格拉底式导师，精准解答学生在具体项目阻滞中的微观技术疑问。既然技术支撑已经就绪，高等教育如果依然固守工业时代的批量流水线模式，不仅是制度层面的懒惰，更是在实质性浪费青年探索者的黄金创造期。
-
-<details>
-<summary>Original English Source</summary>
-
-もし今日18歳で、授業参加頻度、プロジェクト、深い学習、専攻など理想的な大学生活を直接設計できると想像してみてください。
-2026年に18歳から22歳までの人生生きていれば、どんな原則原則を追加したい行きますか？
-私は何より、学生が自分でやりたいことを見つけることができる環境を作りたいです。
-何を学ぶべきかを誰かが決めてくれるのではなく、自分が本当に情熱を持っている分野を直接探求できるようにするのです。
-例えば、学生がゲームを作りたい場合は、ゲーム制作を通じてプログラミング、グラフィックデザイン、ストーリーテリングなどを学ぶことができます。
-またはロボットを作りたい場合は、ロボット工学、物理学、数学などを自然に学ぶことができます。
-このように、自分が作りたいものを通じて知識を習得する方式がはるかに効果的だと思います。
-はい、同意します。
-興味から始まる学習は、強制的な学習とは比較できないほどのモチベーションを提供します。
-そして、実践を通じて学ぶとき、その知識は完全に自分のものになります。
-はい、そうです。
-だから私は伝統的な講義式の授業を減らし、プロジェクト中心の学習を大幅に増やしたいです。
-学生がチームを組んで実際の実際の問題を解決するプロジェクトを進行し、教授はメンターやアドバイザーの役割を果たすのです。
-そして、評価方式も完全に変えたいです。
-試験を見て点数をつけるのではなく、学生が作成したプロジェクトの結果物とその過程を評価するのです。
-どれだけ創造的だったか、どれだけ深く探求したか、どれだけ失敗を克服したかなどを総合的に見るのです。
-そうすれば、学生は成績に対するストレスから解放され、より自由に実験し、挑戦することができます。
-はい、本当に素晴らしいアイデアです。
-そのような環境では、学生は失敗を恐れずに挑戦し、真の学習を経験することができます。
-そして、多様な分野の人々と交流できる機会も重要だと思います。
-工学、人文学、芸術など、異なる分野の学生が集まって意見を共有し、協力できる空間が必要です。
-そうすれば、革新的なアイデアが生まれる可能性がはるかに高くなります。
-はい、完全に同意します。
-融合とコラボレーションは、未来の社会で最も重要なスキルの一つです。
-異なる視点が出会ったときに新しいものが生まれます。
-だから私は学生がキャンパス内外の多様なコミュニティに参加できるように奨励したいです。
-また、世界的な視座を持つことも重要です。
-海外の学生と協力したり、グローバルな問題について一緒に悩んだりする機会を提供したいです。
-そうすれば、学生はより広い視野を持ち、グローバルなリーダーとして成長することができます。
-本当に理想的な大学の姿ですね。
-要約すると、自己主導的な学習、プロジェクトベースの教育、柔軟な評価、多様な分野の融合、そしてグローバルな視座を提供する大学ですね。
-はい、そうです。
-もし私が再び18歳に戻ったら、そのような大学に通いたいです。
-そのような環境なら、私の可能性を最大限に引き出すことができると思います。
-学生の生まれた関心を活かして今後必要な知識を俳優に導くという点よ。
-教育界、特に教育分野の学界では、完全に同意している私は皆知っています。
-すべて学生にカスタマイズされたカリキュラム提供するのがどれほど良いのかみんなよく知っています。
-アルファスクールのジョレマン代表もいつもこの話をするじゃないですか。
-問題は現実的に不可能です。
-見えるということです。
-しかし、今状況は完全に逆転できました。
-できないだけではなく、むしろそうしないない理由がないほどです。
-特に私の考えにアカデミー例として、コーディングを学ぶコースでは、単にPythonクラス聞くだけではなく、Pythonとして自分は本当に興味があるプロジェクトを実装できるように支援します。
-はい、まさにそれです。
-学生が本当に作りたいものがあるとき、学習速度は信じられないほど速くなります。
-私たちがしなければならないことは、彼らの情熱に火をつけ、適切なリソースとガイダンスを提供することだけです。
-AIツールの発展により、これがはるかに容易になりました。
-今、学生は自分のペースに合わせて学習し、疑問が生じたときはいつでもAIチューターに尋ねることができます。
-これにより、以前は不可能だった完全に個人化された学習が可能になりました。
-はい、そうです。
-だから私は現在の教育システムが根本的に変わらなければならないと信じています。
-古い方式にとどまる理由はありません。
-私たちは新しい技術を受け入れ、教育のパラダイムを完全に変えなければなりません。
-そして、その変化はすでに始まっています。
-アカデミーのような新しい試みが世界中で行われており、多くの学生がその恩恵を受けています。
-これは非常に励みになる変化です。
-はい、未来の教育は本当にエキサイティングなものになるでしょう。
-学生はもはや受動的な学習者ではなく、能動的な創造者として成長するでしょう。
-そして、彼らが作る未来は今よりもはるかに素晴らしいものになるでしょう。
-はい、私もそう期待しています。
-私たちは彼らに道を開いてあげなければなりません。
-
+**[Speaker 2]**: 我只是真的很想看到这样一个世界：如果你想去开启一段“支线任务”，去做一些有点怪异、但如果成功了可能会非常了不起的事情，那也是完全可以的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I just really want to see a world in which it's okay if you want to go on a side quest and go do something that's kind of oddball, but also might end up being super amazing if it works out.
 </details>
 
-### 警惕过早优化：为年轻人保留低成本试错与探索期
-
-确立了以自我愿景为牵引的学习范式后，青年创业者必须警惕实践层面最具诱惑力的致命陷阱——**过早优化**（Premature Optimization: 软件工程中指在未明确系统全貌前盲目进行局部微调反致全局溃败的行为）。在当前浮躁的初创生态中，“过早优化”已成为无数年轻创业者的万恶之源。许多刚满18岁的技术新星由于过早跻身特定社交圈层，目睹同龄人迅速拿到数百万美元风险投资、成为媒体标榜的“独角兽企业”，从而被强烈的嫉妒心与功利焦虑所驱使。这种源于虚荣心与攀比的负向驱动力，诱使他们在心智尚未成熟、认知边界模糊的阶段，就将生命绑定在并不真正热爱的点子上。
-
-过早商业化与资本绑定给年轻人带来的隐性毁灭在于：
-1. **沉没成本的高额剥夺**：一旦接受机构融资，年轻创始人便被迫承担起长达数年乃至十年的受托责任。为了满足投资人的增长报表，他们不得不牺牲宝贵的认知试错窗口，陷入日常杂务的无限泥潭。
-2. **探索维度的严重收窄**：18至22岁本应是人生中沉没成本最低、最具备发散潜力的黄金期。此时过早确立赛道并进行商业化优化，实际上扼杀了发现自身非共识天才与冷门热情的可能性。
-3. **动机异化与创造力枯竭**：为了迎合外部资本设定的虚假指标而工作，会迅速榨干内在探索冲动，让原本充满生命力的技术黑客蜕变为疲于奔命的平庸管理者。
-
-在年轻阶段，**毫无心理负担的肆意探索期**（Unconstrained Exploration Phase）是不可替代的战略资产。Amjad Masad结合自身经历指出，他在青年时期虽然很早就萌生了商业野心，但他用整整四到五年的时间随性翻阅各种书籍、实验开源代码、不带任何商业预设地涉猎冷门领域。当不存在“必须商业变现”的达摩克利斯之剑时，人才能纯粹为了理解事物的本质而深潜。年轻探索者务必抵御过早宣布成功的诱惑，唯有赋予自己随时推倒重来、中途放弃而无需向任何人解释的特权，才可能沉淀出支撑未来几十年的深厚底层壁垒。
-
-<details>
-<summary>Original English Source</summary>
-
-プログラミングでは、最適化」という概念あります。
-'早期最適化はすべての悪の源」という言葉あります。
-人々が早期最適化をどれだけ悪く考えるするか分かる部分です。
-すでに完成プログラムを最適化し始めるすると問題が発生するですね。
-結局、関連性もなく重要な結果ではありません。
-まあ、そして私の考えにたくさんスタートアップ創業は時期尚早の最適化だと思います。
-最近子供たちはグループに属しています友達が投資をたくさん受けますユニコーン企業になるのを見ると嫉妬心に魅了されるケース多いです。
-肯定的な動機ではなく、本当に否定的なやる気ですね。
-だから興味ないアイデアに事前に投資し、資金を集めて、まだ到達していない段階に達するために熱を上げるようになります。
-しかし、彼らは事実そのアイデアに情熱がありません。
-ただ成功したい、お金を稼ぎたい、有名になりたいだけです。
-これは非常に危険な道です。
-なぜなら、スタートアップを運営することは非常に困難で苦痛なプロセスだからです。
-本当の情熱がなければ、困難に直面したときに簡単に諦めてしまいます。
-そして、たとえ成功したとしても、自分が本当にやりたかったことではないため、空虚感を感じることになります。
-はい、完全に同意します。
-他人の成功に嫉妬して始めたことは、決して良い結果を生み出すことができません。
-真の成功は、自分自身の情熱と問題意識から始まります。
-はい、そうです。
-だから私は若者が時期尚早の最適化に陥らないように警告したいです。
-急いでスタートアップを創業したり、投資を受けようとする必要はありません。
-それよりもまず自分が本当に好きなこと、自分が解決したい問題を見つけることがはるかに重要です。
-18歳の時にビジネスをしたい考えはあったが、何年もの間探索して俳優ながら負担なしで過ごすのは本当によかったです。
-その間、私は様々なプロジェクトを試み、多くの失敗を経験しました。
-しかし、そのすべての経験が現在のReplitを作る上で大きな資産になりました。
-もし私がその時急いでスタートアップを創業していたら、おそらく失敗したでしょうし、今の私はいなかったでしょう。
-はい、探索と試行錯誤の時間は絶対に無駄ではありません。
-むしろ、将来の大きな成功のための必須の基盤です。
-しかし、18歳で10年プロジェクトをしなければならない圧迫感はほとんどの人に余裕が難しいです。
-10年後の未来を予測することは誰にとっても不可能であり、そのような圧迫感はむしろ創造性を阻害します。
-だから私は若者たちがより短い単位でプロジェクトを進行することを推奨します。
-数ヶ月、あるいは1年単位で小さく始め、徐々に規模を拡大していくのです。
-そうすれば、負担を減らしながらも着実に学び、成長することができます。
-はい、それは賢明なアプローチです。
-小さな成功を積み重ねながら自信を得て、自分の方向性を調整していくことができます。
-アジャイルなアプローチですね。
-スタートアップだけでなく、個人の成長にも同じ原理が適用されます。
-はい、そうです。
-自分自身を一つのスタートアップと見なし、継続的に反復し、ピボットするのです。
-そうすれば、変化する世界により柔軟に適応することができます。
-特にAI時代にはこのような柔軟性がさらに重要になります。
-技術と環境があまりにも速く変化するため、一つの計画に固執することは危険です。
-常に開かれた心で新しい可能性を探求しなければなりません。
-はい、変化を受け入れ、適応する能力が未来の最も重要な競争力になるでしょう。
-そして、その能力は、負担のない探索と試行錯誤の経験から生まれます。
-だから私たちは若者たちにそのような機会を提供しなければなりません。
-
+**[Speaker 1]**: 公司的未来将会发生改变。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The future of companies is going to change.
 </details>
 
-### 纯粹好奇心驱动：从象棋大模型到自律运行的组织范式
-
-当技术人员摆脱了急功近利的商业绑架，他们便能回归最本真的动力之源——**纯粹的好奇心**。以深度钻研国际象棋为例，许多顶级思考者对复杂游戏产生着迷，并非为了将之转化为某种企业盈利业务，而是源于对智力边界与逻辑推演机制的纯粹痴迷。当大语言模型的基准跑分如火如荼、业界普遍宣称其无限逼近人类通用智能时，一个显而易见的悖论却暴露无遗：如此强大的模型在进行常规国际象棋对弈时，往往会因为**幻觉**（Hallucination: 大语言模型生成看似合理但脱离事实或规则的错误输出）而走出荒谬绝伦的违规棋步。
-
-正是出于解决这一荒谬现象的智力较量冲动，Amjad亲自投入到棋局大模型的微调与训练中，探究模型表征空间的深层盲区。这种看似“不务正业”的底层把玩，往往会无心插柳地反哺严肃的工程架构。正是在这种高度敏锐的技术探索中，Replit正在酝酿并践行组织层面的底层剧变——**自律运行公司**（Autonomous Company: 由多智能体协同流水线驱动日常运维，实现组织自适应迭代的新型企业范式）。随着**AI智能体**（AI Agents: 具备环境感知、自主规划与工具调用能力的软件代理）的成熟，企业的日常运转与生产链路正在被全面解构。
-
-在全新的自律生产体系下：
-* 无论是使用Replit部署原型、借助Claude与ChatGPT生成复杂的商业推演报告，还是驱动多Agent协同排查底层代码Bug，人类工程师的角色正在从“日常操作工”跃迁为“系统协调者”。
-* 这一变革的速度是惊人的，传统企业庞大臃肿的人员冗余正在被极度精简、高度自动化的智能闭环所取代。
-* 如果年轻一代依然仅仅停留在学习如何按部就班地撰写业务代码，很快就会面临系统性淘汰；他们必须从高阶系统视角出发，学会编排和驱动自律化工作流，在人机协同的全新组织架构中占据生态顶端。
-
-<details>
-<summary>Original English Source</summary>
-
-例えば、最近私は私がチェスに落ちた。
-チェスを置くこと自体が本当に楽しいです。
-しかし、単にゲームを楽しむだけでなく、チェスの背後にある数学的、戦略的原理を理解することがより興味深いです。
-通常チェスは6歳くらいに落ちるじゃない。
-6歳の息子もすぐにチェスに陥ると思います。
-おそらく私に勝つかもしれません。
-しかし、なぜチェスに興味があるのかあなたが持っていたかどうかはわかりません。
-ただ興味がありました。
-だからチェスの問題を解くプログラム作り始め、モデルトレーニングも始めました。
-それからふとChatGPTのようなLLMモデル入りチェスなぜこれができないのだろうかしました。
-ああ、そうですか？
-はい。
-だから考えました。
-AGI(人工知能）スコアがどんどん上がる時代に、これらのモデルはほとんどAGIに近いのになぜチェスはできませんか？
-幻覚で数を置くやるのにね。
-だからLLMモデルを訓練してチェスを置いてみることにしました。
-チェスのルールを学習させ、有効な手を置くようにファインチューニングを進行しました。
-その結果、モデルははるかに優れたチェスを置くことができるようになりました。
-このプロジェクトを通じて、私はLLMの限界と可能性について多くのことを学びました。
-単にチェスをするプログラムを作ったのではなく、AIの推論能力とパターン認識についての深い洞察を得たのです。
-そして、この経験はReplitの製品開発にも大きなインスピレーションを与えました。
-はい、それはまさに好奇心が導いた真の学習の例ですね。
-誰かがさせるのではなく、自分自身の疑問を解決するために深く掘り下げたとき、最も意味のある結果が得られます。
-はい、そうです。
-たとえば、チェスを置くと、「ああ、これがReplitの新事業ラインにつながるでしょう」と思うにはを経なければなりませんか？
-まったくそうではありませんでした。
-ただ純粋な好奇心から始めたことです。
-しかし、結果としてビジネスにも役立つ洞察を得ることができました。
-イノベーションはしばしばこのように予期しない場所から始まります。
-だから私たちは効率性と実用性だけを追求してはいけません。
-時には無駄に見える好奇心にも時間とエネルギーを投資する必要があります。
-はい、完全に同意します。
-遊びと探求の中から真の創造性が生まれます。
-まだこの部分について完全に整理された考えはありませんが、私は会社の運営方法を変えた当社ではそんな姿を見ています。
-我々は、このアイデアを'自律走行会社」と呼びます。
-結局会社が自ら運営されるそうです。
-はい。
-はい、実はこれからどうやってなるかは私もよくわかりません。
-しかし、明らかに変化するだろうわかりました。
-そうですか？
-今私たちやっていることはすべて違う感じになるじゃないですか。
-はい。
-そしてアカデミーを始めるしながら時間をたくさん使った。
-Replitによるプレゼンテーション資料を作成し、ClaudeとChatGPTも使用しました。
-このようなサービスを活用して仕事のスピードを上げることができます。
-以前なら数週間かかった作業が、今では数日で、あるいは数時間で完了します。
-これは企業の運営方法を完全に変えています。
-AIエージェントがルーチンなタスクを処理し、人間はより戦略的で創造的な決定に集中することができます。
-私たちは今、その変曲点に立っています。
-自律走行会社という概念は本当に魅力的ですね。
-AIが日常的な業務を自動化し、企業がより俊敏かつ効率的に運営される未来が期待されます。
-はい、そうです。
-しかし、これには新しいスキルとマインドセットが必要です。
-AIツールを効果的に活用し、自律的なシステムを監督し、導くことができる能力が求められます。
-若者たちはこのような変化に備えなければなりません。
-単に技術を学ぶだけでなく、技術を使って問題を解決し、価値を創造する方法を学ばなければなりません。
-
+**[Speaker 3]**: 整个行业都变了。从技术角度来看，这是一次彻底的重置。
+<details><summary>Original English</summary>
+**[Speaker 3]**: The whole industry has changed. It's a complete reset on a technology perspective.
 </details>
 
-### 打破虚假共识：现实世界的信任沉淀与规则边界认知
-
-在沉浸于自动化技术飞跃的同时，科技从业者容易陷入数字世界的封闭象牙塔，忽视了现实物理世界真正的运转基石。技术精英必须主动走出硅谷特有的信息回音室，将视野投向真实社区。以投身地方基层政治志愿服务为例，这一举动看似远离高利润的商业与技术核心，却揭示了极度深刻的社会学规律：**任何高阶经济协作的终极杠杆，均建立在社会整体的信任基底之上**。在缺乏人际信任的环境中，每一项决策都需要支付极其昂贵的防范、契约签署与官僚监管成本；而一旦建立了深厚的人际信任网络，社会资源的运转效率将呈指数级跃升。
-
-与此同时，这种在真实世界碰撞中积累的经验，深刻关乎年轻人在探索中如何把握“打破规则”的伦理界限。早期的硅谷黑客文化推崇打破条条框框，例如马克·扎克伯格（Mark Zuckerberg）在哈佛大学宿舍创立**Facemash**（Facebook早期雏形，抓取学生照片进行外貌评分的网站，曾引发严重侵犯隐私伦理争议）的事迹曾被津津乐道。然而，必须清醒区分**建设性的黑客反叛**与**破坏性的违法逾矩**：
-* **容忍良性试错**：年轻人为了验证技术边界，对系统漏洞进行探查或挑战既有陈规是创新的必要代价，社会应当建立类似白帽黑客悬赏机制的宽容通道，引导其将能量转化为保护性防御。
-* **守死绝对红线**：涉及性骚扰、恶意侵害他人尊严、触犯刑事犯罪或系统性欺诈的行为，绝不能假借“极客创新”之名予以美化或脱罪。
-
-真正的卓越探索者绝非肆意践踏公序良俗的虚无主义者。恰恰相反，他们深知信任是世间最难以重建的无价资产。年轻人在走向真实社会的过程中，必须学会尊重具体的人，在法律底线与道德红线之上展现出建设性的破坏力，唯有如此，其技术创造力才能获得文明社会的广泛护航与持久托举。
-
-<details>
-<summary>Original English Source</summary>
-
-彼らは大丈夫です。
-考えて、結果を得る聞きましょう。
-どういう意味か知ってるそうですか？
-それは私がバレー文化を好きなもう一つの理由です。
-人々は...だから私は最近レジャー時に地域の政治奉仕をしています。
-ああ、申し訳ありません。
-地域政治よ。
-はい。
-本当に興味深いです。
-確かに付随的な活動です。
-なぜ関係あるかと思ったりします。
-しかし、実際には事業いろいろと役に立ちました。
-経験したものは双方向活用度がとても高いです。
-しかし、最も興味深い点のうち一つは信頼がどれほど大切です気がついたということです。
-社会全体の信頼基盤があれば、今後進む方法がどのくらい変わるのか分かりました。
-地域政治でも同じです。
-人々が互いに信頼しているコミュニティでは、問題がはるかに迅速かつ円滑に解決されます。
-しかし、信頼がない場合、些細なことにも膨大なコストと時間がかかります。
-ビジネスの世界でも同じです。
-投資家、従業員、顧客間の信頼が確固たる企業は、危機の時も揺らぎません。
-はい、信頼は社会と経済を動かす見えない資本です。
-最近のように分極化が進む時代には、信頼の価値がさらに高まります。
-はい、そうです。
-だから私は若者たちに信頼を築く方法を学ぶことが非常に重要だと強調したいです。
-約束を守り、透明にコミュニケーションし、相手を尊重することから信頼が始まります。
-そして、時にはルールを破る勇気も必要ですが、その限界をよく知らなければなりません。
-必然的に問題の息子出来上がりですから。
-何かを壊すのと同じです。
-例えば、そのカバーは彼が有名です作ったフェイスマッシュみたいです。
-本当に議論が多かったです。
-まあ、私は私たちのアカウントをハッキングやりましたが、誰かがそれを持っていますあるかもしれません。
-どのように思いますか？
-まあ、もちろん犯罪の線を越える行動があるが、ああ、もちろんです。
-はい、明らかに言い換えれば、どこかに行をどうすればいいですか？
-だから、セクハラ防止方針に違反や、みんなの前で誰かにひどく失礼に稼ぐような行動は当然容認できません。
-ルール持っていなければならないのは当然です。
-私たちは信頼と肯定的な結果を生み出す必要があります。
-犯罪や他人に害を及ぼす行為は、革新ではなく単なる害悪です。
-私たちは善意のハッカーと悪意の犯罪者を区別しなければなりません。
-若い才能が彼らの能力を肯定的な方向に発揮できるように導くことが大人の役割です。
-はい、同意します。
-自由には常に責任が伴います。
-既存の慣行に挑戦することは良いことですが、基本的な倫理と法律を守らなければなりません。
-彼らが安全に実験できるように、バグバウンティプログラムのような制度的装置を活用することも良い方法です。
-失敗しても許容される安全な枠組みを提供することですね。
-はい、そうです。
-
+**[Speaker 1]**: 我想去一所不对我学什么做硬性规定的大学。激励我的问题是：它能给我什么技能，让我去实现我想打造的东西？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'd want to go to a college that's not prescriptive about what I learn. I'm motivated by what skills can it give me in order to achieve what I want to build?
 </details>
 
-### 告别神话幻觉：在失败与实践中淬炼真实的判断力
-
-在理解了规则边界与人际信任后，创新者必须面对的核心挑战是如何培养**辨别力**（Discernment: 在复杂、模糊且动态变化的现实场景中准确拿捏分寸与方向的高阶智慧）。世间没有任何现成的教科书或死板教条能够提供完美的行动指南；所有既有的经验法则在特定情境下都会发生动态偏移。获得辨别力的唯一途径，就是**亲身下场犯错并承担真实后果**（Skin in the game: 具有切身利益与真实暴露度的实践体验）。长辈与导师能给予年轻人的最大支持，并非为其扫清所有障碍，而是建立允许其跌倒受挫的保护垫，放手让他们在一次次自我纠偏中沉淀直觉。
-
-伴随这一成熟过程的，是科技界对过去病态文化范式的全面清算。在很长一段时间里，硅谷与风投界沉迷于一种病态的叙事神话——将某种“性格缺陷”、“社交无能”甚至“边缘人格”浪漫化为所谓**孤僻天才**（Autistic Genius Myth: 将反社会行为误读为超凡智力的文化刻板偏见）。例如**红杉资本**（Sequoia Capital: 全球顶级风险投资机构）早期曾在官方博客上对FTX创始人SBF（Sam Bankman-Fried: 曾被硅谷奉为天才交易神童、后因世纪金融诈骗罪名锒铛入狱的加密货币交易平台创始人）大加赞美，将其边开投资会边打电竞的傲慢失礼包装成“超凡智力的天真表象”。事实证明，这套刻意营造的神话最终沦为一场席卷数百亿美元的道德灾难。
-
-今天的商业与技术环境已经发生了根本性转向：
-* **硅谷文化的制度化**：硅谷早已告别了早年反叛叛逆的边缘黑客时代，自身已演化为全球核心既得利益体制的一部分。
-* **傲慢叙事的全面失效**：那种靠伪装自闭、漠视他人感受与社会准则的投机式人设已彻底破产。
-* **健全人格的时代回归**：真正的顶尖领袖不再是沉溺于自我封闭幻觉的技术极客，而是能够深度融入现实社会、具备高情商沟通协调能力与健全同理心的成熟个体。
-
-<details>
-<summary>Original English Source</summary>
-
-はい。
-もちろんです。
-はい。
-当然です。
-または学生他の学校や会社で運営する賞金プログラムに参加するよう奨励することもできます。
-ほとんどの会社では賞金プログラムがあるからです。
-はい。
-はい、当然です。
-まあ、面白いですね。
-だから、先輩聞くときはいつ信頼しなければなりませんかいつイノベーションが必要なのかについてあなたの話に戻る見ると、本当に大切なこと分別力という一般的な傾向あると思います。
-すべてのルールそして経験的推論は状況にあります変わりますからね。
-そして識別力を得る方法は経験です積むのです。
-そして学生この自分で失敗し、決定を降りて、それから学ぶように信じるんです。
-このポッドキャストを聴いている親や教育者もこれを記憶する必要があります。
-子供たちを過保護にすることは、彼らから分別力を学ぶ機会を奪うことです。
-彼らが直接経験し、転び、立ち上がることを許さなければなりません。
-はい、子供たちを温室の中の花草のように育てることは、彼らの未来にとって決して良くありません。
-風雨を経験してこそ、根が深くしっかりとした木に成長することができます。
-人々ロビンウィリアムズの映画『死んだ詩人の社会」を思い出す祈りでも、なんとか、18歳になると大人になっていく過程のようにあります。
-はい、その映画のように、若者たちが自分だけの声を見つけ、自分の人生を主導できるように助けなければなりません。
-そして、その過程で必要なのがまさに分別力です。
-いつルールを守るべきか、いつルールを破るべきかを知る知恵です。
-はい、そうです。
-また、社会によく適応する人になることも重要します。
-何人かの人々しばらく自閉症のある天才のように行動することもあります。
-そして多分ある時点にはそれが効果を発揮することもあります。
-以前セコイアのブログに掲載された記事これを思い出します。
-SBF、それは本当に金のような資料でしたね。
-削除されました。
-archive.orgから見つけることができるでしょう。
-まあ、そして私はもうそうではありません方法が通じないと思うそうです。
-シリコンバレーはもはやシリコンバレー特有の反抗的な雰囲気ではないじゃないですか。
-一種の制度になったんです。
-とにかく既得権層の一部できました。
-そして私たちは世界です。
-だから、社会的に孤立したり、他人の感情を無視する行動はもはや通用しません。
-優れた技術的能力だけでなく、優れた対人関係技術と共感能力が求められます。
-チームと協力し、多様な人々とコミュニケーションできる能力が真の成功を左右します。
-はい、完全に同意します。
-いわゆる「天才的な変人」神話はもはや幻想に過ぎません。
-本当のリーダーは、人々を団結させ、共通の目標に向かって導くことができる人です。
-だから私は若者たちにコミュニケーション能力とリーダーシップを育てることを強調したいです。
-技術は学ぶことができますが、品性と人間性は簡単に作られません。
-はい、本当に重要なポイントです。
-品格と人間性が伴わない技術は、むしろ危険な凶器になることがあります。
-私たちは技術だけでなく、人間を中心とした教育をしなければなりません。
-
+**[Speaker 2]**: 这所学院的核心宗旨之一就完全绕开了这个问题。我们不在乎你毕不毕业。我们没有成绩，没有考试。需要顶住的压力应该会小很多。
+<details><summary>Original English</summary>
+**[Speaker 2]**: One of the core tenants of the academy sidesteps this problem entirely. We don't care if you graduate or not. We don't have grades. We don't have tests. The amount of weight to push against should be a lot less.
 </details>
 
-### 重塑核心竞争力：长期主义者的内在驱动与深度对话
+### 什么样的人才是真正激励你的年轻人
 
-在去除了“自闭天才”的光环之后，究竟怎样的新生代人才才能在智能化时代脱颖而出、真正打动资深科技领袖？答案并不在于夸夸其谈的商业辞藻，而在于一种纯粹且近乎偏执的**深度内驱力**（Intrinsic Motivation: 由对事物本身的发自内心的热忱与好奇驱动的行为倾向）。绝大多数平庸之人极易感到厌倦，习惯于在不同的热门概念之间浅尝辄止，永远遵循着既定轨道重复毫无建设性的日常惯性。
+**[Speaker 4]**: 当你看到一个让你觉得很受鼓舞的18岁年轻人，让你觉得“我一定要花时间和这个人待在一起”时，他们正在做什么吸引了你的兴趣？
+<details><summary>Original English</summary>
+**[Speaker 4]**: When you see an eighteen year old that is really inspiring to you, that you're like, I gotta spend time with this person, what are they doing that is capturing your interest?
+</details>
 
-真正令人肃然起敬的年轻人才具备以下核心特征：
-* **极端垂直的深潜能力**：能够凭一己之力沉浸于某个外界看来晦涩甚至枯燥的垂直领域，并能够将其中的精微机理、核心难点与底层逻辑条分缕析地教授给行业前辈。
-* **不计即时回报的长期韧性**：在缺乏短期物质刺激与外部掌声的情况下，凭借纯粹的好奇心耐得住寂寞，从始至终贯通完成一个复杂的系统工程。
-* **去虚荣化的真诚谦逊**：聪明绝顶的年轻人极易陷入将周遭人皆视作愚笨之徒的傲慢陷阱；而顶级人才懂得平等待人，具备极其扎实真挚的人际交往能力（Interpersonal Skills），绝不矫揉造作。
+**[Speaker 1]**: 我觉得第一点是，刚才我们聊天的时候，我想起我曾经读过的一本科幻小说，叫《城市与群星》（The City and the Stars），讲的是一个由 AGI 统治的未来城市。我们算是发明了 AGI，它现在统治着我们所有的生活，解决了所有问题，所有人类的问题。没有战争，没有疾病，每个人都长生不老。人们把时间花在像长达千年的艺术项目上，或者做各种各样随机的事情来打发时间。但他们遇到了一个问题：他们积累了太多的知识和记忆，以至于越来越难把这些全都装在脑子里。于是他们发明了一种技术，走进某种实验室里把记忆压缩，有点像我们今天用 AI 时做的上下文压缩。他们把所有记忆过一遍然后压缩，接着去参加一个训练营，重新训练自己去适应生活。所以他们发明了一种新的“出生”方式，但你并不是一个根本上全新的人，你还是同一个人，只是编辑了自己的记忆。
 
-任何高阶同行都渴望扶持那些怀揣真挚热忱的良善之人。当一个年轻人在交流中，能够毫无保留地以闪闪发光的眼神，激情四射地拆解一个未知却充满无限可能的前沿议题时，那种纯粹的智力感染力与感染他人的真诚品格，才是穿透一切算法噪音、构筑未来不可替代竞争壁垒的终极凭证。
+但这个系统、这台机器里出了一个故障，于是诞生了一个从根本上全新的人。他立刻就开始制造麻烦。在训练营里，他开始做一些奇怪的事、新的事，所有人都觉得，哇，这也太疯狂了，你不应该那样做，我们不是那样做事的。他变得非常有颠覆性。后来当他们走进那座城市时，他开始问一些问题，比如：外面有什么？群星之中有什么？我们城市边界之外是什么？大家就说，啊，我们不谈论城市边界之外的事。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think the first thing is that they, as we were talking, I remember this sci fi story that I read once. It's called The City and the Stars, and it's about this future city that's governed by AGI. We sort of invented AGI. It's now governs all of our lives. It solves all problems, all human problems. There's no wars. There's no disease. Everyone lives forever. And people spend their time working on like a thousand year art projects and doing all sorts of random things to fill up their time. But they they found this problem where they accumulate so much knowledge and memory, it becomes like harder to keep it all in their heads. So they invented this technology where they go into some kind of laboratory and they compress their memory, sort of like context compression that we do with AI today. They go through all the memories and they compress them, and then they go through a bootcamp to like retrain them for for for their life. So they invented a new way to be born, but it is you're not fundamentally new person. You're still the same person. You're just editing your memory. But there's a glitch that happens in this system, in this machine, and there's a new person that is fundamentally born new. And he immediately starts causing problems. In the bootcamp, he starts doing weird things, new things, and everyone was like, whoa, that's that's crazy. Like, you shouldn't be doing that. That's not how we do things. It becomes very disruptive. And then when they go out into into this like city, he starts asking questions like, what's out there? What's in the stars? What's outside our city borders? They're like, ah, we don't talk about outside our city borders.
+</details>
 
-<details>
-<summary>Original English Source</summary>
+**[Speaker 2]**: 听起来有点像《羊毛战记》（Silo）。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Sounds like silo a little bit.
+</details>
 
-18歳、20歳、または16歳若者の中で本当に感動与える人に会ったとき、」と、その人と時間を過ごすまたは何らかの方法でしたい」と思います敵はいますか？
-」やっています、まあ、あなたの興味を捕まえるのですか？
-または若い人材から何をお探しですか？
-私が見るには、まず彼らがある分野に深く没頭して私に何かを教えるできることが最大の魅力だと思います。
-はい。
-まあ、そして私は何でも興味を持っています感じられると思います。
-場合は、任意のプロジェクトに深く掘り下げて話を解放できれば、それは本当に印象的だと思いますそうです。
-ほとんどの人はそんな面が足りません。
-ほとんどの人は簡単退屈して、いつもやってた通りだけそうです。
-しかし、あなたは最初から最後まで一つの流れをフォローしましたか？
-それは本当にすごく、いい靭性見せてくれるものでもあります。
-はい。
-忍耐、内的動機、そしてあなたは好奇心に沿って何かをしているかもしれません。
-たぶんすぐに報酬がなくてもそうです。
-まあ、私はそれがまさにあなただと思います。
-「はい、おっしゃったように、反対意見を出すこと、本当に重要意見があるのはいいけど、スマートそして若者はすべて人を愚かに考えやすいじゃない。
-はい。
-私も同じです。
-例えば、若い人たちが私に私が何も知らないように言うのを見れば。
-しかし、私は相手を尊重します大事だと思います。
-良い対人関係技術を持つことも重要です。
-そうでなければ人々はあなたと一緒にいますしたくないでしょう。
-それが大事だと思います。
-完全に同感します。
-はい、私思考にはどの分野に飛び込む持ち上げることを恐れないことも重要です。
-多くの人これらすべてに手を差し向けますが、どちらにも優れているできなくて困るじゃないですか。
-しかしその分野を最後まで押し出してどれだけうまくいくかあることを確認することも重要ですそうです。
-それでもある程度の基本基を備えることも重要です。
-対人関係技術やちょうど好感に行く人なることが重要です。
-はい。
-好感を与える人になるべきですでも、飾ったようだったり意識的ではなく、本物あるはずです。
-人々はいい人を支えたいですから。
-しかし、最も魅力的なのは未知だが面白い分野について情熱的に話すことができるということです。
-はい、素敵ですね。
-私はジョーです。
-招待してくださいありがとうございます。
+**[Speaker 1]**: 外面大概很危险吧。对，有点像《羊毛战记》，也有点像《辐射》（Fallout）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Probably dangerous out there. Yeah, a little bit like silo, a little bit like Fallout.
+</details>
 
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 而且，我不想剧透太多，但最终正是因为他有如此强烈的动力去改变现状、去探索群星——这就是为什么它叫《城市与群星》——故事就这样展开，他在外面发现了各种各样有趣的东西。我之所以想起这个故事，是因为我们在聊什么是大学、它是用来干什么的，我觉得一个相关的问题是：年轻人在社会中的作用是什么？
+
+我认为归根结底，年轻人的作用就是质疑根深蒂固的观念，成为“异端”。而在如今的大学里，情况恰恰相反，它某种程度上把任何跳出框架的想法都从他们身上磨灭了，对吧？它告诉你，你很愚蠢，我们已经把一切都搞明白了，你需要学习我们的方法，我们需要为你进入外面的世界做准备，这样你才能找到一份工作，成为一个完美的公民，去结婚、生子、买房买车，从此过上幸福的生活。
+
+那个世界已经不复存在了。你在大学里成绩可以非常优秀，但依然可能背负巨额债务却找不到工作。不仅如此，我认为真正错失的文明机遇，正是《城市与群星》里的那个人。需要一个故障，才能出现一个头脑清醒、能够质疑根深蒂固观念的人。而且，我们每个人、整个社会大概都有盲点。我们在硅谷也有很多盲点。有很多想法在硅谷是产生不了的，因为这里存在一种单一文化，有一种特定的思维方式。某种程度上，每一种文化都是单一文化，哪怕像硅谷这样最激进的文化也是如此。
+
+那么你需要年轻人做什么呢？你需要他们去实验。你需要鼓励他们去尝试不可能的事情。时不时地，他们就会取得突破——那些我们曾经认为不可能的事，现在突然变得可能了，因为技术变了，某些东西变了。所以大学归根结底应该是关于这个的：让我们找到这些头脑清醒、拥有禅宗心态、拥有第一性原理思维的人，鼓励他们去质疑那些根深蒂固的观念。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And in, you know, I don't want to get into the spoilers too much, but eventually that's what he has so much drive to change things and go discover the stars. That's why it's called The City and the Stars. He in in in the story unfolds in that way, and he finds all sorts of interesting things out there. And I'm reminded of this because as we're talking about what is college and what is it, what is it for? And I I think a related question is like, what is the utility of young people in society? And I think ultimately, the utility of young people is to question deeply held beliefs, is to be heretics. Yeah. And in today's college, and actually the opposite, it kind of beats any outside thought out of them, right? It it it it tells you, you're stupid. We've figured everything out. You need to learn our way, and we need to prepare you for the outside world so you can get a job and be a perfect citizen and go get, you know, get married, have kids, and get a house and a car and live happily ever after. That world doesn't exist anymore. You can do really well in college and you can still be unemployed with a huge debt. But not only that, I think the the the real civilizational missing opportunity is is that is is that person in the city of the stars. It took a glitch to get someone with a clear mind to be able to question deeply held beliefs. And, you know, every one of us, we probably have a blind spots in society. We we have a lot of blind spots in Silicon Valley. There's a lot of ideas that don't come out of Silicon Valley because there's a monoculture here. There's a certain way of thinking. Every culture is somehow a monoculture, even the most radical cultures like Silicon Valley. And so what what do you need from young people? You need them to to experiment. You need to encourage them to do, to try impossible things. And every now and then, they're going to have a breakthrough that once we thought was impossible, and now it's now it's suddenly possible because the technology changed, something changed. So college ultimately should be about that. Let's get these these people with clear minds, Zen mindsets, first principles mindsets, and encourage them to go question the deeply held beliefs.
+</details>
+
+### 如果在2026年重新设计18到22岁的大学体验
+
+**[Speaker 4]**: 是的，我觉得说得太好了。我是说，想象一下如果今天你18岁，你有能力去设计自己理想的体验，比如上多少课、做什么项目、进行什么样的深度学习、想学什么。如果你能重过一次18到22岁，但背景是在2026年，你会往里面加入哪些原则？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, I think that's well said. I mean, imagine if you were eighteen today and you were had, you know, were able to design your ideal experience in terms of, you know, how much you go to class, to what projects you work on, to what kind of deep study you would engage into, what you'd want to study. What are some principles or, you know, that you would add to that in terms of how you wish, if you could redo, you know, eighteen to twenty two, but in twenty twenty six?
+</details>
+
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 4]**: 你是怎么想的？
+<details><summary>Original English</summary>
+**[Speaker 4]**: How do you think about it?
+</details>
+
+**[Speaker 1]**: 是的，我想去一所不对我学什么做硬性规定的大学。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I I I'd want to go to a college that's not prescriptive about what I learn.
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我想处在一个有很多不同路径的环境里。比如，有一门课讲的是我完全没想过的东西，它就在我的世界之外，对吧？我们聊过 Steve Jobs 的这个故事。他最鼓舞人心的演讲之一就是斯坦福大学的毕业演讲，他在里面谈到了“把点连起来”（connecting things backwards）。所以我认为 Steve Jobs 对待大学的方式就是理想的大学体验：他去了里德学院（Reed College），但负担不起学费，于是他退学了，但还是继续去旁听不同的课。其中一门是书法课。在书法课上，他不知道自己为什么对此感兴趣，他只是去上了、去学了。后来，当他们在发明 Mac、发明用户界面时，他们觉得，哦，我们应该有等比例间距的字体，我们应该有特定的字体，人们应该能够选择字体。而这直接呼应了他大学时代学习字体和书法之类的经历。所以这种现代社会认为有点“无用”的漫游（meandering），我认为实际上是大学里最有用的东西。比如，你能不能选一门课，因为你发现了某个全新的、在你世界之外的东西，从而改变你的人生方向？这是第一点。我希望能有足够的自由去选择我想学的东西。
+
+另一件事是，如果我正全神贯注地打造某样东西，请给我空间和时间去做。我上大学时觉得很痛苦的一件事是我们要考勤。比如他们会点名，如果你缺勤大概六次，就会被禁止参加考试（banned）。所以我觉得，如果我去上学，做着各种不同的事，认识有趣的人，然后我有了一个想法，开始疯狂地、非常努力地工作，请给我空间去做这件事，不要把我开除。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I want to be, I I want to be in an environment where there's a lot of different paths. Like, you know, there is, there's a class about something totally, I haven't even thought about it. It's it's outside my world, right? We're talking about this story with Steve Jobs. One of the most inspiring speeches he gave is the Stanford commencement speech. And he talked about connecting things backwards. And so the way Steve Jobs approached college, I think is the ideal experience of college, where he's like, he went to Reed College, but he couldn't afford it, so he dropped out, but kept dropping into different classes. One of them was calligraphy. And in the calligraphy class, he didn't know why he was interested in it, and he just did it and learned it. Later on, when they were inventing the Mac, inventing user interfaces, they're like, oh, we should have proportionally spaced fonts. We should have certain font, people should be able to select fonts. And that was a direct kind of call back to his college days, learning about fonts and calligraphy and things like that. And and so this like meandering that I think, you know, modern society thinks is sort of useless, I think is actually the most useful in college. Like, can you take a class that would like change the direction of your life because you discovered something totally new and outside of your world? So so that's one. I would, I would, I would like to have enough freedom to select the kind of things I want to study. The other thing is, if I am engrossed in building something, give me the space and time to do it. One of the things about my college that was really hard is we had attendance. Like you, they counted attendance, and if you if you if you didn't attend for like six classes, you're banned. And so I think if, you know, I'm going to school, I'm doing all these different things, I'm meeting interesting people, and then I have an idea, and I'm like manically working really hard, give me the space to do it. Don't like, you know, expel me.
+</details>
+
+**[Speaker 2]**: 别扫我的兴（Don't yuck my yum）。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Don't yuck my yum.
+</details>
+
+**[Speaker 1]**: 对，没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, exactly.
+</details>
+
+**[Speaker 2]**: 确实。
+<details><summary>Original English</summary>
+**[Speaker 2]**: For sure.
+</details>
+
+**[Speaker 1]**: 没错。最后一点是人的质量。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly. And finally, the the quality of people.
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我觉得如果你周围都是循规蹈矩的人，最终你也会变得循规蹈矩。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like, I think if you're around conventionally minded people, eventually you'll be conventionally minded.
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 如果你处在一个鼓励人们去质疑那些根深蒂固观念的环境里，我觉得你就能做到这一点。
+<details><summary>Original English</summary>
+**[Speaker 1]**: If you're in an environment that encourages people to question those deeply held beliefs, I think you will be able to do that.
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 2]**: 是的，我上的是加州大学伯克利分校（UC Berkeley），Bears 加油，我在那儿确实过得很开心。但我真正喜欢的一点是，在大多数情况下，其实并没有强制要求去上课。所以有很多个学期，我一个学期同时打三份工。而且经常，我需要去上班的时间和上课时间重叠。于是我就会提前看一个学期的期中考试时间表，然后说，好，这就是我的两次期中考试。嘿，老板，这两天我可以请假吗？除此之外，我都在工作。
+
+但这很有意思，因为现在回想起来，我确实很享受那段经历，但很多时候我看着那段经历会想：如果当时的环境支持这样做会怎样？因为说实话，我觉得今天当我和学生们交谈时——毕竟已经过去二十多年了——今天的学生们全都在这样做。过去我这种行为算很怪异，现在却正在变成常态。但奇怪的是，它至今仍然没有得到鼓励，仍然是不被允许的。所以对我个人而言，我只是真的很想看到这样一个世界：如果你想去开启一段“支线任务”，去做一些有点怪异、但如果成功了可能会非常了不起的事情，那也是完全可以的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I my, I I went to UC Berkeley, go Bears, and I I did enjoy it a lot. But one of the things that I really enjoyed was that there was actually no expectation of attending class for most situations. And so I had many semesters where I had, I had like three jobs in one semester. And often, the time that I was expected to be at work overlapped with my class. So I just looked at my midterm schedule, the semester, you know, in advance, and I said, okay, these are my two midterms. Hey, boss, can I take those two days off? And otherwise, I was working. But it's like, interesting, because now I look back and I I I did enjoy that, but I feel oftentimes I look at that experience and say, well, what if the environment was supportive of this? Like, what what would happen if, because honestly, I think today, when I talk to students, you know, it's been twenty years plus. Like, when I talk to students today, they all do this. This is like, this used to be odd, my behavior, and now it's become, becoming the norm. And the thing that's weird, though, is that it's not encouraged yet. It's still not allowed. And so for me personally, I just really want to see a world in which it's okay if you go, want to go on a side quest and go do something that's kind of oddball, but also might end up being super amazing if it works out.
+</details>
+
+**[Speaker 1]**: 你应该能够使用学校的资源。你应该能够使用计算机实验室、算力、生物实验室，无论是什么。
+<details><summary>Original English</summary>
+**[Speaker 1]**: You should be able to use the college resources. You should be able to use the computer lab, the compute, the bio lab, whatever it is.
+</details>
+
+**[Speaker 4]**: 你不应该是在逆流而行。学校应该是在积极地鼓励你。
+<details><summary>Original English</summary>
+**[Speaker 4]**: You shouldn't be going against the grain. It should be like actually actively encouraging you.
+</details>
+
+**[Speaker 2]**: 对，事实上，如果你这样做了，他们应该给你带来更多资源。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, actually, they should be bringing resources to you more if you do it.
+</details>
+
+**[Speaker 1]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 所以比如，如果你有一个疯狂的想法而且正在起飞，你不应该向你的学校隐瞒它。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So like, if if you have a crazy idea that's taking off, like the college, you shouldn't be hiding it from your college.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 2]**: 他们应该跑过来说，天哪，这太棒了，让我们给他们更多支持。
+<details><summary>Original English</summary>
+**[Speaker 2]**: They should be coming like, oh, my God, like, this is amazing. Let's give them more.
+</details>
+
+### 兴趣驱动与项目制学习
+
+**[Speaker 4]**: 完全同意。有个叫 Eric 的孩子，我想他是 Richard 的朋友，他不得不在厕所里接投资人的电话，因为他在学校里得藏着掖着。学校本应该辅导他度过这个过程，或者以某种方式赋能，比如办个投资人路演日（demo day）之类的。
+
+我还有两点想法。第一点，回到你刚才说的关于书法的事情，人们会有这些看似随机的兴趣，它可能确实是随机的，但在其他方面又可能以意想不到的方式联系起来。我认为学校其实有办法去引导和培养——毕竟很难强迫产生自然兴趣。举个例子，我小时候对篮球非常着迷。但我也是那种会问数学老师“学这个有什么用？帮我解释一下”的孩子。如果她当时能向我解释清楚，也许我就会对数学感到兴奋了。如果她能说：“嘿，你这么迷篮球，那你得懂工资帽（salary cap），或者其实篮球现在非常依赖数据分析，人们用统计和数据来评估球员。所以如果你不懂这个，你就成不了一个真正懂球的人。”那肯定会让我非常兴奋。这就是为什么我对 Alpha School 如此兴奋。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Totally. There's this kid, Eric, I think he's Richard's friend, who has to take like investor calls from the bathroom because he's like hiding in the in the school. They should be like, you know, coaching him through it or, yeah, enabling it in some way, bringing investor demo day or something, this kind of thing. A couple of comments. One is, going back to your thing around like calligraphy, you know, people get these interests that that will, you know, might seem random and it might be random, but in other ways might tie back in other ways. And I think there are actually ways in which the school can sort of develop, like, it's hard to force natural interest. And so, for example, I was obsessed with basketball as a kid. But I was also the kid who would ask my math teacher, like, what's the point of this? Like, help explain it to me. And if she could have explained it to me, maybe I would have got excited about it. If she would say, hey, you know, you're obsessed with basketball, you need to understand the salary cap, or you actually basketball is very analytical now in terms of like, people are using stats and data to evaluate players. And so if you don't understand this, you're not going to be a good student of the game. That would have got me really excited. That's why I'm so excited about Alpha School.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 4]**: 就是他们利用人们天生的兴趣，从中引导他们去学习未来需要掌握的知识。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Is is the way that they take people's natural interests and get them to learn, you know, things they're going to need to know over time out of that.
+</details>
+
+**[Speaker 2]**: 最难的一点在于，我们都知道，教育界、学术界或者说教育行业，其实完全认同这一点。他们完全理解如果每个学生都能有一套定制化的课程该有多好。Alpha School 的 Joe Lemon 就一直在谈论这个。问题在于，在现实操作中这似乎是不可能的。但实际上，我认为现在正是局势完全反转的时刻——不仅不再是不可能，甚至让人无法想象为什么不这样做。
+
+具体来说，对我而言，如果我想到这所学院，在学院里，如果你要学编程，我不希望你只是去上一门 Python 课。不，去用 Python 打造一个你超级兴奋的东西吧，把它作为工具来学习这门语言。而今天最棒的地方在于，有了 AI，每一个学生都可以自己去做这件事，他们不需要别人发给他们一份定制的教学大纲或练习题。他们只需要自由和信心，有人对他们说：“是的，你被允许这样做。是的，完全可以，我们对此超级兴奋。”
+<details><summary>Original English</summary>
+**[Speaker 2]**: The thing that's so hard is we all know, like, the education sort of academic, the the industry of education, if you will, or the academic canon of education is completely on board with this. Like, they totally understand that it would be great if every student could have a customized curriculum. You know, and Joe Joe Lemon of Alpha School talks about this all the time. The problem is that practically, it seems impossible. But actually, I think now is the moment when it's completely reverted, and it's not just impossible. It's actually impossible to imagine why you wouldn't do that. Specifically, like for me, if I think about the academy, right? In the academy, if you are going to learn coding, I don't want you just to take a class on Python. No, like, go build something that you're super excited about in Python, you know? Use it as a tool to learn the language. And the great thing about today, you know, with AI is every single student can go and do that on their own, and they don't need a customized syllabus or exercise given to them. They just need the freedom and confidence to say, yes, you're allowed to do this. Yes, absolutely. We're super excited about it.
+</details>
+
+**[Speaker 1]**: 是的，我是说，现在有个流行词叫“项目制学习”（project based learning）。本来不应该有这样一个流行词，因为这本就应该是标准做法。你学一样东西却不知道它有什么用，我觉得这是非常现代的发明。在社会中出现这种事真的很奇怪：你走进一节统计学课，却从来没学过你可以把它用在篮球上，或者用在你的其他兴趣上。所以在很长一段时间里，我们学习东西的方式是颠倒的。
+
+就是说，你去学了一些东西，却完全不知道：它的用处是什么？在现实世界中怎么应用它？而对于像我这样的人，我想对于很多更务实的人来说，我完全不是被纯粹追求知识所激励的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I mean, this, you know, the buzzword for it is like project based learning. There shouldn't be a buzzword for it because that should be the standard. The idea that you're learning something and you don't know the utility of it, I think is a very modern invention. It's a very weird thing to have done in society that you would go into a statistic, statistist class, and you would never learn that you could use it for basketball, or you could use it for some of your other interests. And so there was this inversion for a long time of how we learn things. Like, you would go and you you would learn some of the things, and you had no idea. What is the utility? How would you apply it in the real world? And and for someone like me, and I think for a lot of people that are more pragmatically minded, I I'm not motivated at all by by by a pure pursuit of knowledge.
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我是被技能激励的。它能给我什么技能，好让我实现我想打造的东西、实现我的梦想？而时不时地，你会遇到一位能这样教你的老师——
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'm motivated by skills. What what skills can it give me in order to achieve what I want to build and achieve my dreams? And every now and then you find a teacher that is able to
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 告诉你这一点，能通过告诉你学了这个能获得什么技能来激发你的学习动力。
+<details><summary>Original English</summary>
+**[Speaker 1]**: tell you that, that's able to motivate your learning by telling you what kind of skills you can acquire because of it.
+</details>
+
+### 过早职业化与“过早优化”的陷阱
+
+**[Speaker 4]**: 完全同意。这很有意思，因为我们正在回应和解决一种批评，那就是：某些学校环境里几乎学不到实用技能，或者即使他们声称如此，也没有为之后的现实世界做准备。但同时还有另一种截然相反的批评，我很好奇你们怎么看、我们如何平衡这一点——那就是：有些人过早地职业化了，没有童年之类的，或者没有花时间在智识上或作为一个人去自我培养。另外，有些人认为在大学这样的经历里，还有一种难以言喻的特质，比如你在那里认识新朋友、去参加派对，或者研读经典名著等等。对于除了创立公司或去公司上班所需的纯粹技术技能之外的这些收获，你们怎么看？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Totally. Well, it's interesting because there is, you know, the critique that we're addressing that, you know, we're solving for, which is, hey, there's there's certain schooling environments where there's very little practical skills gained, or you don't train for the real world afterwards, even in the claim to. But then there's this also this opposite critique, and I'm curious if you guys, how we balance this, which is, hey, some people are sort of professionalizing way too soon and not having childhoods or something, or not, or not spending time to cultivate intellectually or or as a person. Otherwise, there's still kind of this sort of ineffable quality that some people think you get at an experience like college where you're sort of, you know, with, meeting new people, getting new friends, you know, sort of going to party. I don't know, what could be far as grabbing you, exactly. Studying the great books, et et et cetera. What do you think about sort of the this the stuff that's gained beyond just the technical skills of of building a company or working at a company?
+</details>
+
+**[Speaker 2]**: 我觉得如今很多年轻人面临着一个极其不公平的选择：要么去读四年制大学，那里对你该做什么有大量条条框框，你必须去上课、做作业、考试、拿成绩，所有这些；要么是另一个选择，你可以去创办一家初创公司，明天就会有人给你五万美元去启动。
+
+但我看到的问题是——听着，我觉得依然有很多人会去上大学并且热爱大学生活，对吧？我也认为确实有一些16、17岁的年轻人就应该去创业。但我觉得还有一大群非常了不起的人——我不知道你们怎么样，但对我来说，当我17、18岁的时候，我知道自己想进入商界，但能有几年时间去探索、去学习、没有压力，真的太好了，对吧？所以我个人认为，走投资人融资那条路应该被大幅减少使用。只有极少数的青少年应该去融资。相反，顺便说一句，资助金（grants）就很棒，对吧？做一些临时性的事情，明确它是临时性的，这没问题。但在18岁就背负一个十年承诺的压力，并不适合大多数人。而大学的条条框框也同样不适合所有人。
+
+所以对我来说，这个中间地带——有两年的时间，你可以真正去探索，想做什么就做什么，没有压力，而硅谷会向你走来，为你提供你需要的所有信息和资源，当你有了一个酷点子，就是“再来点、再来点、再来点”——这让我觉得超级兴奋。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I I think there's this like huge unfair choice that a lot of young people are provided today. It's either go and get a four year, go to a four year school where there's a lot of structure around what you should be doing. You're going to have to attend classes. You're going to have to do homework and tests and grades and all of that. And then there's another option, which is you can go and start a startup and someone will give you fifty thousand dollars tomorrow to start it. And the problem that I see is Look, I think there's lots of people who are still going to go to college and love it, you know? And I think there are lots of, there are young people, even at sixteen, seventeen, who should be starting a startup. But I think there's an amazing, massive group of people who, I don't know about you guys, but certainly for me, when I was seventeen or eighteen, I knew I wanted to enter business, but it was so nice to have a couple of years to explore and learn and like, no pressure, you know? And so personally, I think the investor track should be way underutilized. Like, like, only a very small number of teenagers should be raising money. Instead, and by the way, grants are great, right? Do something temporary. Make it clear it's temporary. It's fine. But the pressure of making your a ten year commitment at eighteen isn't for most people. And then the the structure of college isn't for everybody either. And so for me, this middle ground of having two years where you can really explore and you can do whatever you want without the pressure, and Silicon Valley will come to you and provide you with all the information and the resources that you need. And when you have a cool idea, it's just like more, more, more. That's super exciting to me.
+</details>
+
+**[Speaker 1]**: 是的，我是说，在编程里我们有个概念叫“过早优化”（premature optimization）。有句话说，过早优化是万恶之源，可见它能把人坑得多惨——你开始优化一个最终其实无关紧要、没有影响的程序。我觉得现在很多创业就是过早优化。我在很多孩子身上看到这种情况：他们在一个圈子里，很多朋友都在融大钱，其中一些人成了独角兽，于是他们的动机就变成了嫉妒，变成了一种非常负面的动机，而不是正面的。然后他们预先绑定在一个自己甚至不感兴趣点子上，为此去融资，相当于在自己还没真正到达那一步之前，就为某条路径做了过早优化，对吧？
+
+所以这也是为什么我总是回到“好奇心”这个概念上。真正驱动你的是什么？一旦你找到了那个你愿意奉献一生、或者奉献未来十年的想法，它会有一种巨大的引力，让你无法回避，对吧？拿我来说，我当时是试图不去创办 Rappler（注：此处疑似指 Replit，下同）的，真的是主动不想去创办，但它自己就爆发成了一家初创公司，对吧？你应该得到的就是这种感觉，几乎就像是“我猜我非做不可了”，因为背后有那么大的势能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I mean, I think, you know, in in programming, we have this concept of premature optimization. And the idea, I think the saying is premature optimization is the root of all evil. That's how bad people can get. Where you where you sort of start optimizing a program that is not eventually relevant or consequential. And I think a lot of starting startups is premature optimization. And I see in a lot of kids now where they're part of a group and a lot of their friends are raising a lot of money and some of them are becoming unicorns and they get, and it just becomes, the motivation is envy and really negative motivation as opposed to positive. And then they pre-commit to an idea they're not even interested in, and they raise money for it, and they are kind of pre-optimizing for some path that that they haven't really reached yet, right? And so that's why I always come back to this idea of curiosity. Like, what is actually driving you? What is, you know, once you find that idea that you want to dedicate your life to or dedicate the next ten years to, it's going to have such gravity, you're not going to be able to avoid it, you know? I mean, for me, you know, you know, I I tried not to start Rappler, like actively not to start it, but it kind of exploded into a startup on its own, right? And that's, that's the feeling you should get. It's almost like, I I I guess I have to do it, right? Because it's it's like, there's so much momentum
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我觉得现在还有一种掠夺性的现象：我听说风投会去找斯坦福的学生，甚至不是给5万美元，而是在他们连想法都还没有（pre-idea）的时候就给一百万美元。就像你刚开始有一个想法，就已经有了股权结构表（cap table）。我觉得这有点像音乐行业，Kanye 以前经常谈到这一点——它有多么具有掠夺性：你找到一个年轻艺人，把他们锁进一份合同里，而他们甚至都看不懂那份合同。幸运的是，我觉得在硅谷我们有 SAFE（简单未来股权协议），
+<details><summary>Original English</summary>
+**[Speaker 1]**: behind it. And I think there's, I think a predatory thing that happens right now where I've heard that VCs go to Stanford students and they give them like a million dollars, not even fifty K, fifty K is like a million dollars pre-idea. And it's like, the moment you start your idea, you know, you already have a cap table. I think that's sort of like the music industry. And you're like, you know, Kanye talked a lot about this, where it's like how predatory it is, where you you find a young artist and you kind of lock them into a contract, and they don't even understand that contract. Like, luckily, I think in Silicon Valley, we have the safes,
+</details>
+
+**[Speaker 4]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
+
+**[Speaker 1]**: 那是 YC 和 Paul Graham 的伟大贡献。但即便如此，它仍然有点掠夺性，因为你把这个年轻人拉进来，让他们过早地承诺了一件他们本不该承诺的事情。
+<details><summary>Original English</summary>
+**[Speaker 1]**: which are, you know, a great contribution by by by Y C and Paul Graham. But the, but it's still somewhat, you know, somewhat predatory because you're taking this young person, you're pre-committing them to something they shouldn't have committed to it.
+</details>
+
+### 务实建设与智识好奇心的结合
+
+**[Speaker 4]**: 是的。这真的很有意思，因为把你请到这个播客以及更广泛地请到这所学院来，你本身就是一个很有意思的人：你既是一个创业者、建设者、黑客和修补匠，非常务实；但同时你也是一个知识分子，你非常好奇，广泛涉猎历史、经济、文化和政治。而且你在梗图（memes）上也花了很多时间，你在那里追寻自己的兴趣。所以回到刚才那个批评，你既没有脱离现实的经济世界，但你也不是一个只顾着赚钱的机器（automaton），对吧？有些人太以职业为导向了，脑子里唯一想的就是怎么赚更多的钱，或者怎么把这件事做成功。所以我认为就像 Goggan 说的那样，有时候人们会被漏斗式地赶进这两种路径之一。我很好奇你是怎么看待这一点的——这一直是你天性使然吗？还是说，人们作为年轻人，要如何既在职业上非常务实，又能留出时间、空间或兴趣去追随自己的智识好奇心，哪怕它看起来很随机、或者与职业毫不相干？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah. It's really interesting because you're an interesting person to bring on this podcast and the academy more broadly because you're both an entrepreneur and a builder and a hacker and a tinkerer and very pragmatic, but you're also an intellectual. You also, you know, very curious, you know, why they read across, you know, history and economics and culture and politics. And, you know, you spend a lot of time on memes, like, you know, like you're, you sort of pursue your interests there. So going back to this critique, you're neither sort of divorced from the, you know, economic real world, but you're neither, you're neither that nor a automaton, you know? Like, there are some people who are so career focused that really that's just like the only thing they think about is how to make more money or or how to make this thing successful. And so I I think to your point, Goggan, sometimes people are funneled into these, you know, either of these paths. And I'm curious how you've thought about, is that something that you've always been just naturally? Or how can people both be like very pragmatic in their career, you know, as as young people, and yet also make time or make space or make interest for following their intellectual curiosity, even if it might seem, you know, random or, you know, alien from that?
+</details>
+
+**[Speaker 1]**: 是的，我觉得我往往会在“有冲动去打造某个东西”和“有冲动去大量阅读、探索外面有什么有趣的东西”之间来回摆动。而且它们是相辅相成的。这是一种递归的过程：我从所有探索过的东西里积累了足够的知识和想法，现在我就真的很想用它们去打造点什么，对吧？举个例子，最近我非常迷国际象棋，在这个年纪才开始迷上国际象棋其实挺晚的，通常人们六岁就开始下棋了。我自己的孩子今年六岁，他很快也要开始学棋了，估计很快就会赢我。但我当时并不知道自己为什么对它感兴趣。我就是感兴趣了，然后开始写程序来解国际象棋，接着开始训练模型。我就想，为什么大语言模型（LLM）——比如 ChatGPT——下国际象棋其实很烂？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I I think that I I sort of tend to oscillate between having an itch to build something and having an itch to like read a lot and explore a lot and see what's what's out there, what's interesting. And they feed on each other. It's a sort of a recursive process where I accumulate enough knowledge and ideas from all the things I've explored that I really want to go build something with it now, right? And and so, like, you know, for example, recently, I got, I got really into chess, which is like very late in life to get into chess. Like, usually you get into chess when you're six years old. And my kid, actually, is six years old. He's getting into chess pretty soon. It's going to be beating me. But but I I didn't know why I was interested in it. I got interested in it. And then I started writing programs to like solve chess, and then started training models. And I was like, why L L M's? Like, ChatGPT actually sucks at chess.
+</details>
+
+**[Speaker 2]**: 哦，真的吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Oh, really?
+</details>
+
+**[Speaker 1]**: 是的。我就想，ARC-AGI 的分数都在往上涨，这些模型都快接近 AGI 了，但为什么它们下棋这么差？它们会胡乱走棋（产生幻觉）之类的。于是我开始训练一个 LLM 来下国际象棋。我花了很多时间——在这之前我从来没训练过模型——花了很多时间探索如何训练模型。然后我意识到，现在有些人称之为 RSI（递归自我改进，curse of love improvement 疑似 ASR 误识），大概就是指 AI 能够自己做机器学习（ML）的一个流行词。我意识到 AI 现在实际上已经能够做机器学习了。
+
+所以在2024年，当 Rappler Agent 出来的时候，在“vibe coding”这个词被发明出来之前，智能体突然就能够写代码了，对吧？从那以后，编程发生了根本性的改变。我认为我们在机器学习领域也正处于一个类似的时刻。你可以称之为“vibe research”，也可以称之为“auto research”，我想那是 Karpathy（原文作 Karpothe）的词。但我在这个领域花了很多时间。而现在，我正在 Rappler 上做一些东西，想把它带给世界，让任何人都能成为机器学习研究员，或者让任何拥有数据的企业主都能微调一个模型来解决某个特定问题。所以当我开始下国际象棋时，你需要经过多少步跳跃才能想到“哦，这会引导我为 Rappler 打造一条新的业务线”？这根本是不可能的，但我只是追随了自己感兴趣的东西，结果它就促成了某件事。对我来说总是这样，哪怕是梗图和文化也是如此。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. And I was like, well, you know, where the arc AGI score is getting up there, you know, these models are, you know, almost AGI, but why are they bad at chess? They hallucinate moves and and all of that. And so I went into training and L L M to to play chess. And I spent a lot of time, I've never trained a model before that. I spent a lot of time kind of exploring how to train models. And I realized, you know, some people are now called R S I or curse of love improvement. So it's sort of a buzzword for AI being able to do M L. I realized that AI is actually now capable of doing M L. So the moment we were in like twenty twenty four, when Rappler Agent came out, before vibe coding as a term was was was coined, suddenly agents were capable of like coding, right? And in in coding fundamentally changed since then. I think we're at a similar moment when it comes to machine learning. I think machine learning, where, you know, you could call it vibe research, you could call it auto research. I think it has Karpothe's term. But I spent a lot of time in that world. And then now, like, I I'm I'm working on something on Rappler to to to bring that to to the world, like where anyone can become a machine learning researcher or like any business owner who has data can like find to a model to kind of solve a certain problem. And so when I started playing chess, like, what are the hops you need to make to understand that? Oh, that's going to lead me to build a new business line for for Rappler. It's just impossible, but I just followed something that I was interested in, and it kind of resulted in in in something. In invariably, it does, at least for me, but even memes and culture.
+</details>
+
+**[Speaker 1]**: 我会对互联网上的某个随机亚文化产生兴趣，然后我学到了关于这个世界的一些东西，学到了关于社会、关于市场、关于世界走向的一些东西，于是我就有了超额收益（alpha）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I, you know, I get interested in some random subculture in the internet. And I learned something about the world. I learned something about society. I learned something about markets. I learned something about where the world is headed. And I have alpha.
+</details>
+
+**[Speaker 2]**: 你心里有个痒处，你就去倾听它；有时候这个痒处是想打造点什么，有时候只是想学点什么，而很多孩子身上的这种痒处都被磨灭了。因为随着时间的推移，他们学会了忽视、再忽视，只为了去钻那些条条框框的圈套。学会如何去应付那些条条框框是有用的，但学会如何倾听内心的冲动也同样有用。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You have an itch and you listen to the itch and sometimes the itch is build something that is just learn something and a lot of kids get the itch beaten out of them. Because they, you know, they learn, they over time to ignore, ignore, ignore in favor of, you know, going through these hoops. And it's helpful to learn how to go through hoops, but it's also helpful to learn how to listen to it.
+</details>
+
+**[Speaker 1]**: 真的有用吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Is it helpful to?
+</details>
+
+**[Speaker 2]**: 我的意思是，不是比现在人们做得更多，但我觉得总的来说，为了能够领导，学会如何服从也是有帮助的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, not, not more than people do currently, but I think generally it's like in order to lead, it's also helpful to know how to follow.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
+
+**[Speaker 2]**: 但我觉得人们把整个高中、而且往往还有大学的时间，都花在了学习如何服从上——别人说什么，你就做什么。我觉得这样……
+<details><summary>Original English</summary>
+**[Speaker 2]**: But I think people spend their entire high school and, you know, and often college, just learning how to follow, just learning how to, you know, someone says something, you do it. And I think it'd be, yeah.
+</details>
+
+### 公司的未来与“自动驾驶公司”
+
+**[Speaker 1]**: 我的信念是，公司的未来将会发生改变。我觉得在硅谷，人们做过很多实验，试图改变公司的本质和运作方式。如果你还记得的话……
+<details><summary>Original English</summary>
+**[Speaker 1]**: My belief is that the future of companies is going to change. Like I think, you know, in Silicon Valley, there's been so many experiments to try to change the nature of firms of how companies work. If you remember.
+</details>
+
+**[Speaker 3]**: 合弄制（Holacracy）。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Holacracy.
+</details>
+
+**[Speaker 1]**: 合弄制，Medium 就试过。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Holacracy, Medium did that.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: GitHub 试过“无经理制”（no managers）。结果它们都以相当壮观的方式失败了。但我认为那其实是个技术问题。我觉得现在，你可以让智能体在这些组织内部充当粘合剂，让官僚体系变成在后台由机器处理的隐形存在。然后人们就拥有了真正的自主权，去研究他们觉得最有趣的事情，而 AI 可以某种程度上评估你的影响力。关于这一点我还没有完全成熟的思考，但我在我们公司里看到了这种变化，我已经改变了管理公司的方式。我们把这种想法称为“自动驾驶公司”（self-driving company）。最终，公司将会自己运转起来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: GitHub did like no managers. They all kind of blew up in like spectacular ways. But, but I think it was a technology problem. Like I think now, like you can have agents kind of function as the glue within these organizations. And like have the bureaucracy be this invisible thing that's happening by machines in the background. And then people have true autonomy to work on the things that they find like most interesting and AI can sort of judge your impact. It's, I don't have fully formed thoughts about this, but I see it in our company where I've changed how I run the company. And we call this idea of like a self-driving company. Eventually, like the company will like run itself.
+</details>
+
+**[Speaker 3]**: 是的，是的。说起来挺有意思，因为我真的对它会走向何方没有什么预设观点。但我知道它一定会改变，对吧？我知道我们现在所做的一切，感觉都太不一样了。在创办这所学院的过程中，我一直都在用 Replit（原文作 repl it）做融资演示文稿（pitch deck）——谢谢你。而且我一直在用 Claude 和 ChatGPT。我把所有这些服务都当作加快工作速度的工具。再想象一下，这会如何改变整个组织。我想我所知道的、我非常确定的一件事是：这一切都将改变，而且改变的速度会比你想象的快得多。如果你不能原生性地理解它，就会很难办，要完成这种转变就会很困难。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. Yeah. You know, it's funny because like I genuinely don't have an opinion about where it's going to go. But I know it's going to change, right? I know that, that everything we're doing now is just feels so different. And in starting the academy, I've been spending all this time, you know, I've built the pitch deck and repl it. Thank you. And I've, you know, been using Claude and ChatGPT. Like I'm using all of these services as a way to speed up my work. And imagining how that changes an entire organization. And I guess the thing that I know, the thing I feel very certain about is it's all going to change. It's going to change a lot faster than you think. And if you're not like natively understanding of it, it's going to be hard. It's going to be hard to make that shift.
+</details>
+
+**[Speaker 1]**: 对，对。或者如果你还在学过去的那套方法——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. Yeah. Or, or, or if you're learning the ways of the past.
+</details>
+
+**[Speaker 3]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Correct.
+</details>
+
+**[Speaker 1]**: 那你就会被锁定在一种思维方式和工作方式里，而这实际上会让你在未来处于根本性的劣势。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Then you're kind of locked into a, a way of thinking and way of working that actually will put you at a fundamental disadvantage in the future.
+</details>
+
+**[Speaker 3]**: 是的。回到刚才关于“服从”的观点，我确实认为学会如何服从是非常重要的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. Back to that following point, I, I, I do think learning how to follow is very important.
+</details>
+
+**[Speaker 2]**: 让我换个方式来表达吧。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Let me, let me phrase it in a different way.
+</details>
+
+**[Speaker 3]**: 好。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 2]**: 也就是你需要有足够的“不合群”（disagreeable），这样你才会有有趣的想法、成为逆向思考者，才不会只是走过场，而是去追随自己的好奇心。但我们都知道，有些人事事都要唱反调，结果根本没法跟任何人共事。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Which is you want to be disagreeable enough such that you have interesting ideas, you're contrarian, you're, you're not just going through the motions, you're following your own curiosity. But we both know, all know people who are so disagreeable that they can't work with anybody.
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 2]**: 那太让人疏远了。所以如果把“服从”说得更广义一点，也许另一种理解方式是：你需要学会如何与人共事，你需要学会如何在体制中周旋，你需要学会如何得到你想要的，或者实现最优的结果。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That there's just so alienating to people. So maybe another way of following, if you're just saying following it is more broader is you, you need to learn how to work with people. You need to learn how to navigate systems. You need to learn to, you know, get what you want or get what is the optimal outcome.
+</details>
+
+**[Speaker 1]**: 是的，是的。我觉得有一点很重要，就是某种程度上要尊重前辈，但同时也要真正明白，他们并没有把一切都搞明白。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. Yeah. I think there is this important thing of respecting the elders in a way, but, but also not not fundamentally, truly understanding that they haven't figured everything out.
+</details>
+
+**[Speaker 3]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我确实认为尊重非常重要。比如进入一家公司，你应该尊重他们已经建立起来的东西，但你也应该觉得还有很多东西是不够好的，并尽可能多地去改变它们。所以在 Replit（原文作 Raplet），我用我们行业——计算机科学和科技界——伟人的名字来命名所有的会议室。我们有一个 Marc Andreessen 室，显然，你大概知道他是浏览器的发明者。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I, I do think respect is very important. Like going into a company, you should respect what they've already built, but you should also feel like that a lot of things are inadequate and go change as many things as, as you can. So at Raplet, I, I named all the conference rooms after the the greats in our industry in computer science and tech. We have a Marc Andreessen room, obviously, the inventor of the browser, you might know.
+</details>
+
+**[Speaker 3]**: 当然。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Of course.
+</details>
+
+**[Speaker 1]**: 除此之外，我们还有 Linus Torvalds（原文作 Linus Torvald）、Robert Noyce 等等所有这些人。我试图向公司里的人传达的是：我们尊重过去，但我们将毫不愧疚地去改变它。而且人们会生我们的气。比如，我不知道你记不记得2025年，我因为说“你们不应该再学写代码了”而遭到抵制（canceled）。而现在我跟人聊天——
+<details><summary>Original English</summary>
+**[Speaker 1]**: But yeah, we have like Linus Torvald, you know, Robert Noyce, all these people. And what I try to tell people with the company is like, we respect the past, but we're unapologetically going to change it. And people are going to be mad at us. Like, I don't know if you remember like 2025, I was like canceled for, for saying you shouldn't learn how to code anymore. And now I, I talk to.
+</details>
+
+**[Speaker 3]**: 哇，那才是一年前的事。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Wow. That was only a year ago.
+</details>
+
+**[Speaker 1]**: 一年前。而现在当初指责我的那些人，他们会说：“哦，我不再读代码了，我就直接用提示词（prompt）生成代码。”
+<details><summary>Original English</summary>
+**[Speaker 1]**: A year ago. And now the same people that were like pointing against me, they're like, oh, I don't read code anymore. I just like prompted by code.
+</details>
+
+### 硅谷的信任文化与“惹麻烦”的边界
+
+**[Speaker 3]**: 是的。我是说，令人惊讶的是，我有多少次看错或者看对，都是提前了5年、10年。我觉得我喜欢硅谷的一点在于，人们只会向前看。他们能接受这些观点，你懂我的意思吗？这也是我喜欢硅谷文化的另一件事。我想大家知道，我现在会花一点空闲时间在地方政治里做志愿者。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. I mean, it's amazing how many things I've been wrong about or right about that, you know, five, 10 years early. And I think the thing that I love about Silicon Valley is people just move forward. They're okay with it. They accept the takes. You know what I mean? And that's the other thing that I love about the culture of the valley. I think people know, so I spent a little bit of time, my free time now volunteering in local politics.
+</details>
+
+**[Speaker 1]**: 哦，真遗憾（笑）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, I'm sorry.
+</details>
+
+**[Speaker 3]**: 是啊，这真的很有趣。这肯定算是一段“支线任务”，对吧？它怎么可能跟商业有任何关系呢？但实际上，我觉得它在很多方面都帮助了我的生意，这些技能在两个方向上都是极其通用的。但最有趣的一点是，你会体会到“信任”有多么宝贵。如果整个社会都有信任的基础，它会极大地改变你向前推进的方式。
+
+举个地方政治里简单的例子，我们来聊聊非营利组织。如果你在运营一个非营利组织，你向某人筹款，你跟他们谈话，他们说：“我给你5万美元。”这5万美元最终落到你银行账户里的概率，大概在20%到50%之间——这还是在他们口头承诺之后，对吧？所以口头承诺没什么分量。而在硅谷，我觉得这个概率大概是75%到100%，取决于你在跟谁谈、你是谁。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. It, it, it's really interesting. It's a side quest for sure, right? It's a side quest. Like, why would it be relevant at all? And actually I think it's, it's helped me in so many ways in business. The, the skills are extremely transferable in both directions. But one of the most interesting things is appreciating how valuable trust is. And if you have a foundation of trust throughout a society, how much it changes the way that you can move forward. You know, in local politics, you know, as a simple example, let's talk about nonprofits. If you're running a nonprofit and you raise money from someone and you have a conversation with them and they say, I'll give you $50,000. The percent likelihood that that $50,000 will land in your bank account is somewhere in the 20 to 50% range. After they've committed verbally, right? So verbal commitments don't have weight. In Silicon Valley, I think it's probably 75 to 100%, depending on who you're talking to, who you are.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 这在你的运作方式上造成了巨大的差异：如果我知道钱肯定会到账，我就可以自信地继续推进我的业务，等到你把支票送来的时候，我已经取得了六个星期的进展，对吧？结果六周之后，你的支票反而变得更有价值了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And the difference in how you operate, like I can confidently continue to move forward on my business. If I know that the money's coming and then by the time you've delivered that check, I've made like six weeks of progress, right? And now all of a sudden your check is more valuable six weeks later.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
+
+**[Speaker 3]**: 反过来也一样。如果你没有信任，突然之间你就会想：“万一这个捐赠者对这件事不高兴怎么办？我还是换个做法吧”，诸如此类。你就无法专注地履行你的使命，你会担心，对这件事感到焦虑和压力。所以我认为，这就是硅谷所能提供的、可以应用到学校里的东西。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And the reverse is also true. If you do not have trust, then all of a sudden you're like, well, what if this donor is upset about this thing? Let me do this thing differently, blah, blah. And you're not fulfilling your mission. You're worried. You have anxiety and stress about this thing. And so I think that is something that Silicon Valley offers that can be applied to school.
+</details>
+
+**[Speaker 1]**: 在哪方面？
+<details><summary>Original English</summary>
+**[Speaker 1]**: In what way?
+</details>
+
+**[Speaker 3]**: 信任学生去做他们想做的事、去追随他们想追随的线索，我认为这是我们能够独特提供的东西。我认为硅谷是一个这样的地方：一个有独特想法或不同做事方式的人，通常能够被接纳并被允许去尝试。当然，有一些社会规则，比如你不能到处对每个人都很刻薄，或者撒谎，它不是那么纵容无度的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Trusting students to do what they want to do and follow the threads they want to do is something that I think we can uniquely offer. I think that Silicon Valley is a place where someone who has a unique idea or a different way of doing things can generally be accepted and allowed to do it. Now, there are some social rules, like you can't just go around being mean to everyone or lying or it's, it's not that, you know, it's not that permissive.
+</details>
+
+**[Speaker 1]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 但如果我们开始信任年轻的孩子和年轻人，让他们去追随自己想做的事，然后赋能给他们——哪怕我们觉得他们在做的事情很疯狂——那么他们就会建立起你所说的那个未来。他们会找出真正行得通的下一代合弄制。
+<details><summary>Original English</summary>
+**[Speaker 3]**: But if we start trusting young kids and, and, and young adults to go and do, follow what they want, and then we empower them, even if we think what they're doing is crazy, then they're going to build that future you're talking about. They're going to figure out the next version of holacracy that actually works.
+</details>
+
+**[Speaker 1]**: 让我问你一个问题，可能有点棘手：你们打算怎么处理那些“惹麻烦的人”？因为不可避免地，总会有一些人去搞破坏，比如 Zuck 著名的 Facemash，当时就非常有争议，比如“我黑进了……”
+<details><summary>Original English</summary>
+**[Speaker 1]**: Let me ask you a question. It might be tricky, but what are you going to do with the troublemakers? Like invariably, there's going to be people that are going to be like breaking things like, you know, Zuck famously built like face mash, which was like really controversial. Like I hacked into.
+</details>
+
+**[Speaker 2]**: 差点因此被开除。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Someone might almost get it spelled.
+</details>
+
+**[Speaker 1]**: 对。你怎么看这种事？我是说，显然有些事情真的越过了犯罪的红线，但……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. What do you, what do you think of that? I mean, obviously there are things that really cross some kind of red line on criminality, but like.
+</details>
+
+**[Speaker 3]**: 哦，当然。我是说，明确一下，你总得在某个地方划出一条底线，对吧？这毫无疑问。比如如果你违反了我们的性骚扰政策，或者当着所有人的面对某人极其刻薄，那当然会有规则，因为我们必须创造一种信任和正和博弈（positive sum）的文化。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Oh, for sure. Yeah. I mean, just to be clear, like you have to draw a line somewhere, right? So there's no question. Like if you do something like violate our sexual harassment policy or, you know, you are super mean to someone in front of every, you know, like there are going to be rules, of course, like we have to create a culture of, of trust and positive sum.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
+
+**[Speaker 3]**: 与此同时，我认为学院的核心宗旨之一完全绕开了这个问题。我们没有成绩，没有考试。学生需要顶住的压力应该会小很多。因此，很多这样的挑战、人们做的这些事，就变成：你想做 Facemash，那就去做吧。我是说，谁在乎呢，对吧？我愿意捍卫你做这件事的权利。如果有人在播客上问我，我也很乐意说：“是啊，那是个挺怪的想法，我不知道那孩子当时在想什么，我也不太喜欢，但你知道吗？他们得做自己想做的事。”人们本来就是这样的。所以我想说的是，如果你创造了一个信任的环境，如果你允许这种情况发生，并且你在设计上让他们不会产生一种“反权威”的心态，那么我认为你就能释放出巨大的创造力和大量的机会。
+<details><summary>Original English</summary>
+**[Speaker 3]**: At the same time, I think that one of the core tenants of the academy sidesteps this problem entirely. We don't have grades. We don't have tests. The sort of amount of weight to push against should be a lot less. And so therefore a lot of these challenges, these things that people do, it's like you want to build face smash, go for it. Like, I mean, who cares? Right? Like I'm willing to defend your right to do that. And I'm also happy if someone asked me on a podcast to say, yeah, that was a weird idea. Like, well, I don't know what that kid was thinking. I didn't love it, but you know what? They got to do what they got to do. And that's how, that's how people are going to be. And so I'd say the same thing is if you create an environment of trust and if you allow that to happen and you design it so that they don't have a sort of like anti-authoritarianism mindset, then I think you open up a lot of creativity and a lot of opportunity.
+</details>
+
+**[Speaker 1]**: 是的。我也认为有机会把这种试探边界的冲动引导到一条健康的轨道上。前几天我读到一篇报道，讲一个孩子黑进了某个政府系统，结果被判了大约两年监禁。他在一次采访中谈到自己是在 Roblox 上学会黑客技术的。显然现在有很大一股趋势，人们在 Roblox 上学编程、学黑客技术。我和 Roblox 的 Dave（此处原文为 Dave, the fantasy of Roblox，疑似创始人）聊过，觉得如果能有某种沙盒让这些人去玩，然后发现人才，再把他们引导到网络安全岗位上，那会非常酷。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. I also think that there's an opportunity to funnel that drive to test the boundaries in a, in a, in a healthy way. I was reading this story the other day about, about a kid that hacked into some government thing and is like getting like two years in prison. And he was on a, on an interview talking about how he learned to hack on, on Roblox. And apparently there's like, like a big trend where people learn programming, hacking on Roblox. I was talking to Dave, the fantasy of, of Roblox. It was like, it'd be really cool to have a, some kind of sandbox for these people to play in and then discover talents and then funnel that into cybersecurity jobs.
+</details>
+
+**[Speaker 3]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 甚至政府也是，与其把这些孩子送进监狱，不如把他们带到 NSA（美国国家安全局）或者什么地方去工作——我们现在正需要网络安全人才。为什么要把他们关进监狱呢，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Or even the government, instead of like sending these kids to jail, like take them to work at the NSA or work at like some, we need cybersecurity talent right now. Like, why are you like putting them in jail? You know?
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 3]**: 是的。而且确实有一条界线，有些搞黑客的孩子做的事情，我可能不会觉得自在。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. And there's a line, like, you know, there are kids who are hacking, who are probably doing things that I, I wouldn't be comfortable with.
+</details>
+
+**[Speaker 1]**: 当然。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Of course.
+</details>
+
+**[Speaker 3]**: 但也有一些孩子，他们这样做的原因和方式说实话完全没问题。如果我们能稍微多一点宽容度，我觉得我们就能为他们创造多得多的机会。
+<details><summary>Original English</summary>
+**[Speaker 3]**: There's also kids who are doing it for reasons and ways that are honestly fine. Like, and, and if we can just have a little bit more permissiveness, I think we can create a lot more opportunity for them.
+</details>
+
+**[Speaker 2]**: 并且像你提到的那样，把那份天赋重新引导到有用的地方。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And repurpose that talent, as you mentioned.
+</details>
+
+**[Speaker 1]**: 是的。我成长过程中非常喜欢一个叫 Hack the Site 的网站，网址是 hackthesite.org，不知道现在还在不在。它是一个专门内置了漏洞的网站，就像黑客的夺旗赛（CTF）一样，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. I mean, one, one site I was really into growing up called Hack the Site. It was hackthesite.org. I don't know if it's still around. It's like a website that has vulnerabilities built in. Like, it's like hacker's flag, right?
+</details>
+
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 1]**: 所以，虽然我们有点深入到了某一个具体细节，但你们可以在学院（原文作 R C D）里搞一个漏洞赏金项目（bounty program）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so like, I mean, I, I think we're kind of digging deep into one, one aspect of it, but like you, you can have a bounty program in the R C D.
+</details>
+
+**[Speaker 3]**: 对，当然。绝对可以。或者我可以鼓励学生们去参加所有其他学校的漏洞赏金项目——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, for sure. Yeah, absolutely. Or I can encourage the students to go, you do the bounty programs at all the other schools.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
+
+**[Speaker 3]**: 或者所有其他公司的，因为大多数公司都有漏洞赏金项目。
+<details><summary>Original English</summary>
+**[Speaker 3]**: If, or all the other companies, because most companies have a bounty program.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yes.
+</details>
+
+**[Speaker 3]**: 绝对的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, absolutely.
+</details>
+
+### 价值观的培养：超越技术技能的成人礼
+
+**[Speaker 2]**: 嗯，这很有意思。回到你刚才说的什么时候该信任前辈、什么时候该去颠覆。这其中有一种普遍的趋势：真正重要、需要获得的是“判断力”（discernment）。因为所有的规则和经验法则，其实都很看重具体语境和具体情况，而获得判断力的方法就是通过大量的“重复练习”（reps），并且信任学生，让他们自己去失败、做决定，并从中学习。
+
+你在这个播客上创造了“技术批评”（techno criticism）这个词。我也要造一个词，叫“meta retard maxing”——什么时候该全力冲刺、全凭直觉，什么时候这会把你带进沟里。我觉得这真的和何时存在“非对称上行空间”与“非对称下行风险”有关，但你确实需要大量的实战次数。我认为项目制学习、或者仅仅是给人们更多掌控自己时间的权力，很大程度上就是为了给他们更多机会去选择一条路、成功、失败，并从中学习。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The, yeah, it's interesting. I mean, I think going back to your thing around, you know, when to trust the elders versus when to disrupt. It's kind of, there's this general trend in terms of like, what's really important to gain is discernment. Cause all like, you know, rules and heuristics, it's like, it really matters that the context and case back in the way to get discernment is by having reps. And, and be trusting the students to sort of fail on their own, to make decisions, to, to learn from it. It's, you, you coined, you know, techno criticism on this podcast. The thing I'll coin is meta retard maxing. When to retard max versus when, like when to go on pure instinct versus when, when to sort of like, when that will drive you into, into trouble. And I think it really relates to like when there's asymmetric upside versus asymmetric downside, but you kind of need reps. And, and I, I think that's a lot of what project-based learning or just giving people more control over their time is the idea of, of just giving them more opportunities to choose a path, succeed, fail, learn from it.
+</details>
+
+**[Speaker 3]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
+
+**[Speaker 2]**: 这是我的最后一个问题。有些人会这样说，比如还记得彼得·蒂尔（原文作 Teal）当年推出他的奖学金项目时，很多人很生气，他们说：“在大学里，你学习如何成为一个好人。”也就是说，这超越了这些技术技能，甚至超越了智识层面——人们脑海里想象的是罗宾·威廉姆斯演的《死亡诗社》（Dead Poets Society）。我不知道，但确实存在这样一种说法：18岁的时候，你正在成长为一个独立的人。所以我很好奇，你能否谈谈在湾区这样一个既高度职业导向、又高度智识化的环境里，关于价值观、道德、伦理的培养，或者说只是“成为一个成年人”这件事，我们该怎么看？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Here's my last question. There, there's some people who would say something like, hey, you know, you know, remember when Teal launched his fellowship and a lot of people were mad at, they were like, college, you learn how to be a good person. Like it's, it's something beyond this, in this technical, you know, skill set, but even beyond this intellectual, you know, people imagine like Robin Williams, Dead Poets Society. I don't know. But there's sort of this like cultivate, you know, we're 18 year, you're becoming a person. And so I'm curious if you could talk a little bit about how we see sort of in the Bay area, you know, in this environment that is both, you know, hyper career oriented, but also, you know, hyper intellectual, but what is this sort of cultivation of values or morals or ethics or, or just like becoming an adult? What, what do you, what do we say about that?
+</details>
+
+**[Speaker 3]**: 是的，这其实挺有意思的。我走遍了全世界。我想说，我去过难民营，也去过亿万富翁的豪宅，我见过各种各样的人。我想说，我见过的最善良、最体贴、最脚踏实地的人，有一些就在硅谷。当然不是所有人。外面也确实有一些赚了很多钱的真蠢货，别误会，我并不是尊重每一个赚了钱的人，那不是事实。但这种正和博弈、高信任度的生态系统，实际上确实孕育出了非常了不起的人。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, it's, it's, it's actually interesting. So I've traveled all over the world. I've, I, I would like to think, you know, I've been to refugee camps. I've been to, you know, billionaires, billionaires' houses. I have met people from every, I've been. I, I would say that some of the kindest, most thoughtful, most grounded people I've ever met are here in Silicon Valley. And it's not everyone. I mean, there are, there are some real idiots out there who've made a lot of money. Like, don't get me wrong. I don't have respect for everyone who's made money. That's not the truth. But the positive sum, high trust ecosystem, actually I think breeds really amazing human beings.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+
+**[Speaker 3]**: 人际交往能力绝对是这所学院的一大支柱。我们希望我们的毕业生、学员或研究员——无论我们最终怎么称呼他们——我们希望来学院的人能成为对社会、对世界产生积极影响的人。我认为这也是学院的使命之一：创造一个正和博弈的世界。所以我确实相信，你花两年时间在这里，你会作为一个人得到成长。你会遇到其他人，而我们将创造一个环境，让你能看到这种文化的益处——我觉得很多人没有注意到这种文化，但它在旧金山是实实在在存在的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And interpersonal skills is an absolute pillar of the academy. Like we want, we want our, you know, graduates or attendees or fellows or whatever we're going to end up calling them. We want the people who attend the academy to be positive influences on society and the world. And I think that that's like one of the missions of the academy is to create a positive sum world. So I actually think we absolutely believe in a two-year, you know, you're going to spend two years and you're going to grow as a human being. You're going to meet other people and we're going to create an environment where you can see the benefits of the culture that I think many people don't pay attention to, but is very much here in, in, in San Francisco.
+</details>
+
+**[Speaker 1]**: 我觉得在这里拥有“好人”的名声实际上非常有价值。人们会放心地把钱交给你，人们会放心地把公司治理交给你，等等。我认为在大学里培养这种意识非常重要。而且我认为成为一个心智健全、适应良好的人（well-adjusted person）也很重要。有一段时间，有些人会扮演那种“自闭症天才”的角色，也许在某个时期这确实管用。比如我记得有一篇关于 SBF 的著名博客文章（原文作 Quay block post），写得简直是黄金级别，后来他们删掉了，你可以在 archive.org 上找到。但我认为这招现在已经行不通了。我认为硅谷不再是过去那种叛逆的边缘地带了。我们在很多方面已经成为了一种建制（institution），是主流建制的一部分。我们也必须与世界打交道，对吧？人们需要明白我们肩负着责任，我们不只是在自己小圈子里自说自话。就像 Bernie Sanders 读了 Dwarkesh（原文作 Dwarke's）的博客文章，我当时就批评了 Dwarkesh 的措辞，因为对于不理解这项技术的人来说，在我看来，那篇博客文章并没有增进他们的理解，如果你不懂技术，反而可能会从中得出完全错误的教训。所以我认为非常重要的是，这所学院培养出的是心智健全的成年人，他们不仅能说圈内行话——这很重要——而且最终也能站在国会面前发言。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I, I, I think having a reputation of being a good person here actually is, is, is very valuable. And people trust you with their money. People trust you with governing your company and, and, and so on, so forth. And I think developing that, that sense in the university is, is very important. And I think being a well-adjusted person is, is important. I think that, you know, for, for a while, like, you know, I, I, I think, you know, some people play the role of being like this autistic genius person. And maybe at some point it paid off. Like I remember there's a Quay block post about SBF. That's like gold. They deleted it. You can find it in archive.org. And I don't think, I don't think it works anymore. I think Silicon Valley is no longer this sort of renegade thing. We're kind of, it's, it's an institution. It's part of the establishment in many ways. And we also have to interface with, with the world, right? And people need to understand that we have a responsibility, that we're not just talking amongst ourselves. And what we're saying, like, you know, Bernie Sanders read Dwarke's Block List. And I, I criticized Dwarke's for kind of the language and, and it's like people who don't understand this technology are, they're, they're going to, they're not, they, that block post, in my opinion, did not create more understanding in them. It actually, it probably, if you don't understand it, probably could, you know, you, you, you learned the law, wrong lessons of, from, from that, that thing. And so so I, I think it's important that we create, this academy creates well-adjusted adults that not can only speak the in-group language, which is important, but can, you know, can eventually be in front of Congress.
+</details>
+
+**[Speaker 2]**: 最后关于价值观的培养，或者“成为一个好人”这个概念，你还有什么想说的吗？你觉得学校或学校环境在这方面能做出什么贡献？还是说我们已经谈得差不多了？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Is there anything, is lastly, you want to say about sort of like cultivation of, of values or like the sort of the idea of be, you know, being a good person? Like, is there anything there that you feel school or school environment contributes to? Or do you think we spoke about?
+</details>
+
+**[Speaker 1]**: 我们刚才提到了经典名著（great books）。教一些这方面的东西会很好。比如我自己花了很多时间自学伦理学和道德哲学。
+<details><summary>Original English</summary>
+**[Speaker 1]**: We mentioned like the great books. It'd be good to like teach some of these things. Like I spent a lot of time studying ethics and morality on my own.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 我读了很多，比如功利主义的大量文献，最后我拒绝了它。我不认为世界是那样运转的。但我通过广泛阅读和自我反省，找到了自己的道德罗盘，并真正得出了关于我想如何在这个世界上行事的某些结论。最终，如果让我描述自己，也许最接近的是亚里士多德的“美德伦理学”（virtue ethics）。其核心理念是：我应该以一种让自己感到自豪的方式行事——
+<details><summary>Original English</summary>
+**[Speaker 1]**: I read, you know, a lot of the, for example, a lot of the utilitarian kind of corpus of, and I ended up kind of rejecting that. I don't think that's the, the way of the world. But I sort of like found my moral compass by reading widely and introspecting. And truly kind of like coming to certain conclusions about how I want to act in, in the world. And ultimately like the way I would describe myself, perhaps it's like closest to like virtue ethics. From Aristotle and then, and, and the idea is that I actually don't like, I should act in a way that that I would be proud of.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 无论谁在看着，或者没人在看着，也不管结果如何。而且我觉得以一种奇妙的方式来说，如果你是有美德的、如果你有某些原则，其净效应反而是实现了效用最大化。我认为只要你有正确的原则——当然你也需要随着时间推移而改变，需要弄清楚世界正走向何方，并确保自己以正确的方式融入其中。但说到底，我认为人文学科（liberal arts）是有价值的，去读一些这样的东西，试着去理解自己对于“想如何行事、想如何展现自己”的真实感受。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Regardless of who's watching or who's not watching or regardless of the, of the impact. And I think in a weird way, if, if you're virtuous and if you have certain principles, the net effect of that is that you are utility maximizing. I think if you have the right principles and you need to also change over time and you need to kind of figure out where the world is headed and, and make sure you're fitting in it and, and the right way. But all of this to say is that I think there is, there, there is value in, in the liberal arts and kind of reading some of this stuff and, and trying to understand how you feel about how you want to act and how you want to present yourself.
+</details>
+
+**[Speaker 2]**: 嗯，让我对任何“公理化”的论点都更有共鸣的一点是：这个世界变化得如此剧烈，以至于在一个不断变化的世界里，很难拥有僵化的原则或者一套僵化的哲学。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, when they just made me more sympathetic to you, to, to, to any argument in terms of it being like axiomatic is that the world is changing so much that it's hard to have rigid principles in a, in a world that is, you know, or, or a whole philosophy that, that is rigid.
+</details>
+
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yes.
+</details>
+
+**[Speaker 2]**: 在一个不断变化的世界里。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You know, in a world that is, that is changing.
+</details>
+
+**[Speaker 1]**: 对。而且奇怪的是，反过来也成立：当我们正在进入奇点时，你也没法做一个后果主义者或功利主义者（consequentialist/utilitarian，原文作 consequential seritarian），因为你根本无法真正预测未来，而那套理论恰恰是建立在预测未来的基础上的。所以这确实是一个艰难的时代。我认为你需要拥有随时间演变的原则。你需要有一些你珍视的基本原则、基本真理，而且它们应该尽可能地公理化、尽可能地精简。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right. And weirdly, the opposite is true as well, where you can't be a consequential seritarian when we're entering the singularity and you can't really predict a future because that's based on predicting the future. And so it, it is a tough time. I think you need to have principles that are evolving over time. I think that's you have some like ground principle, ground truths that you hold dearly and, and they should be as, as axiomatic as small as possible.
+</details>
+
+### 结语：我们在年轻人才身上寻找什么
+
+**[Speaker 2]**: 是的。在结束之际，我们非常感谢你对学院的支持。我们也很兴奋未来能看到大家在 Replit 上开发项目，甚至可能去 Replit 实习，或者获得你的资助。那么作为最后一个问题，当你看到一个18岁、20岁或者16岁的年轻人真正让你感到鼓舞，让你觉得“哦，我一定要花时间和这个人待在一起，或者以某种方式参与到他们的事情中”，他们究竟在做什么吸引了你的兴趣？你在年轻人才身上寻找的是什么？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. In closing, we're grateful for your support of the academy. We're excited to have people building on repl it, potentially interning repl it, potentially being, being funded by you. And so maybe as, as a last question, when you see an 18-year-old or 20-year-old or 16-year-old that is really inspiring to you, that you're like, oh, I gotta, you know, spend time with this person or, or, you know, be involved with them in some capacity, what are they doing that, that is, you know, capturing your interest or what, what are you looking for in, in young talent?
+</details>
+
+**[Speaker 1]**: 我觉得第一点是，他们在某件事上钻研得非常深，他们能教我一些东西。而且我对任何事都可能感兴趣。我觉得如果你能讲出一个关于你所做过的某个项目的故事，而且你在里面钻研得非常、非常深，这总是能让人印象深刻——因为大多数人都不是这样的。大多数人很容易感到无聊，大多数人只做传统的事情。但你是否真的把一条线索一路追随到底？这总是非常令人印象深刻，而且它展现出各种各样优秀的性格特质：
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think, I think the first thing is that they dove really deep in something. They can teach me something. And, and I, I'm interested in, like, I, I think I can be interested in anything. I think if you're able to tell a story about some project you've done and you've gone really, really deep in it. I think that's always impressive because that's what most people are. Okay. Most people get bored easily. Most people, you know, do the traditional thing. But did you actually follow a thread all the way through? That's always really impressive and that shows all sorts of good personality traits.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 坚持不懈、内在驱动力。你做的事情可能真的只是在追随自己的好奇心，而且也许并没有立竿见影的回报。而且我也认为，就像你说的，做一个逆向思考者，拥有真正重要的观点。但如果你又年轻又聪明，很容易觉得其他人都是蠢货。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Persistence, intrinsic motivation. You might be doing something that is really, you're following your curiosity and, and maybe doesn't have an immediate reward. And and and I, I think that you know, like you said, I mean, being contrarian, having really important opinions. But it's, it's very easy, if you're smart and if young and smart, to think everyone's an idiot.
+</details>
+
+**[Speaker 2]**: 嗯。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
+
+**[Speaker 1]**: 包括我在内，我就见过一些年轻人，他们跟你说话的时候就好像我什么都不懂一样。但我认为尊重与你交谈的人、拥有良好的人际交往能力是很重要的。否则人们不会想待在你身边。我觉得这很重要。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Including me, like, you know, I'll see young people. It's like, it's like they'll talk to you like I don't understand anything. But I think it's important to respect respect to the, the person that you're talking to, having good good interpersonal skills. I think it's important. Otherwise people don't want to be around you. I think, I think that's important.
+</details>
+
+**[Speaker 2]**: 完全同意。是的，我觉得既要敢于在某件事上做到极致（spike in something）——很多人只是因为涉猎太广，但没有一件事真正做得特别出色——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Totally. Yeah. I think it's, it's both not being afraid to spike in something like, you know, a lot of people just show up because they're too, you know, broad in everything, but not really amazing at anything.
+</details>
+
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
+
+**[Speaker 2]**: 并且一路追随到底，看看自己能把它做到多好。但同时也要具备基本的人际交往能力，或者说就是……
+<details><summary>Original English</summary>
+**[Speaker 2]**: And, and just follow, follow that to its conclusion, see how good you can get at it. But, and while also having a baseline of sort of like interpersonal skills or just sort of like the.
+</details>
+
+**[Speaker 1]**: 讨人喜欢。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Be likable.
+</details>
+
+**[Speaker 2]**: 对，讨人喜欢，而且不是那种刻意装出来的或者虚假的，而是真正真诚的，因为人们都愿意支持好人。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. Be, be, be likable and, and in a way that's not like contrived or fake or, you know, they're just like, you know, it's truly authentic because people want to support people who are good people.
+</details>
+
+**[Speaker 1]**: 不过最让人觉得可爱的一点，还是你能在一个冷门又有趣的话题上彻底“极客”一把（nerd out）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But the most endearing thing is you can nerd out on something obscure and interesting.
+</details>
+
+**[Speaker 2]**: 对，完全同意。太棒了。我是 John，谢谢你……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, totally. Yeah. Awesome. I'm John. Thanks for.
+</details>
+
+**[Speaker 1]**: 非常感谢，谢谢邀请我。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Thanks so much. Thanks for having me.
 </details>
