@@ -6,518 +6,605 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=JEUboZzZGM4
 speaker: All-In Podcast
 tags:
-  - preventative-healthcare
-  - early-disease-detection
-  - body-scan
+  - entrepreneurship
+  - business-model
   - health-tech
-  - scaling-laws
-title: 专访 Daniel Ek：从创立 Spotify 到用 AI 重塑预防性医疗（Neko Health）
-summary: Spotify 联合创始人 Daniel Ek 做客 All-In 播客，详述创办 Spotify 破局音乐版权体系的历程、退居幕后创立深度科技孵化器 Prima Materia 的思考，以及创办全身健康扫描公司 Neko Health 的初衷。他剖析了美国医疗体系在激励机制上的根本性扭曲，分享了依托传感器与 AI 筛查心血管疾病、糖尿病与黑色素瘤的突破性数据，并深入探讨了算力规模定律、开源 AI 与播客生态的未来。
+  - startup-history
+title: Spotify 联合创始人丹尼尔·埃克访谈：回顾创业历程与 Neco 健康业务
+summary: Spotify 联合创始人丹尼尔·埃克在访谈中回顾了 2006 年创立 Spotify 的历程，包括应对音乐盗版、与唱片公司谈判及全球扩张。他还介绍了其新创办的医疗健康公司 Neco，阐述了其垂直整合的商业模式、500 美元定价策略及扩张计划，并提及了早期创业经历及 Prima Materia 的投资愿景。
 insight: ''
 draft: true
 series: ''
-category: ai-application
-area: tech-engineering
+category: business-entrepreneurship
+area: finance-wealth
 project: []
 people:
-  - Daniel Ek
+  - 丹尼尔·埃克
+  - 马丁
+  - 沙克
 companies_orgs:
   - Spotify
-  - Neko Health
+  - Neco
   - Prima Materia
-products_models: []
+  - Index Ventures
+  - Sequoia
+  - Creative Planning
+  - Northwest Registered Agent
+products_models:
+  - N-E-K-O
+  - Startall
 media_books: []
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Daniel Ek
+    role: guest
+    evidence: I started Spotify in 2006. I was 23 at the time.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: David Freiber
+    role: host
+    evidence: But at what point did you start thinking about doing other things, Daniel?
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: Daniel Ek
+    role: guest
+    evidence: But I'm still spending time with Spotify. I'm exec share there.
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-### All-In 播客开场与嘉宾介绍
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Host
+> - Part 1 Speaker 2 → Daniel Ek (Guest): "I started Spotify in 2006. I was 23 at the time."
+> - Part 1 Speaker 3 → David Freiber (Host): "But at what point did you start thinking about doing other things, Daniel?"
+> - Part 2 Speaker 1 → Host
+> - Part 2 Speaker 2 → Daniel Ek (Guest): "But I'm still spending time with Spotify. I'm exec share there."
+> - Part 2 Speaker 3 → Host
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 好的，大家请安静。欢迎回到 **All-In** 访谈专栏。在 All-In 播客中，我们通常会花上一小时，与我们这个时代最杰出的思想家和创造者展开深度对话，今天自然也不例外。今天做客我们节目的是 **Daniel Ek（丹尼尔·埃克）**。大家对他都很熟悉，他是 **Spotify** 的联合创始人。Spotify 成立于 20 年前，在过去二十年波澜壮阔的历程中，他始终掌舵领航，带领公司走到了今天的辉煌成就：拥有超过 7 亿活跃用户、3 亿多付费订阅用户。然而就在今年 1 月 1 日，他完成了角色转变，升任执行董事长。今天与我一同主持的还有 **David Friedberg（大卫·弗里德伯格）**。Daniel Ek，你好，先生！非常欢迎来到我们的节目。
+<!-- chunk 1/2 -->
 
-<details>
-<summary>Original English</summary>
+### 开场与 Spotify 的早期历程
 
-**Jason Calacanis**: De acuerdo, por favor, todos. Por favor, regrese a programa de entrevistas All In, donde nosotros, el podcast All In, dedicamos una hora algunos prominentes pensadores, creadores de nuestro tiempo, y hoy no es será una excepción. Con nosotros Daniel Eck. Sabes él, cofundador Spotify, ¿qué es? fundada hace 20 años y él la dirigió durante estos dos Hace décadas estado de emergencia cosas hoy. Encima 700 millones activos usuarios, más de 300 millones de primas suscriptores, pero 1 Enero de este año él cambió y se convirtió presidente ejecutivo conmigo y David Friedberg hoy. Daniel Eck, ¿Cómo está usted, señor? Bienvenido a programas.
-
+**[Speaker 1]**: 好的，各位，欢迎回到《All In Interview Show》，在这里，我们《All In Podcast》会用一小时的时间，专访当代一些伟大的思考者和创造者。今天也不例外。丹尼尔·埃克（Daniel Eck）来到了我们节目。大家都认识他，他是 Spotify 的联合创始人，他在 20 年前创办了这家公司，并在这二十年里将其带到了今天非凡的高度：拥有远超 7 亿的活跃用户，超过 3 亿的付费订阅用户。但在今年 1 月 1 日，他转型成为了执行董事长。今天和我一起的还有大卫·弗莱伯（David Freiber）。丹尼尔·埃克，您好！欢迎来到节目。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Alright, everybody, welcome back to the All In Interview Show where we, the All In Podcast, dedicate an hour to just some of the great thinkers, creators of our time. And today will be no different. Daniel Eck is with us. You know him, the co-founder of Spotify, which he started 20 years ago, and he ran it for those two decades to an extraordinary state of affairs today. Well over 700 million active users, over 300 million premium subscribers. But on January 1st this year, he shifted and became the executive chairman with me and David Freiber today. Daniel Eck, how are you, sir? Welcome to the program.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 非常感谢你们邀请我，很高兴能与你们共聚一堂。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Bueno, muchas gracias, que me invitaron. Es un placer estar contigo.
-
+**[Speaker 2]**: 非常感谢邀请我。很高兴能上节目。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, thank you so much for having me. It's good to be on.
 </details>
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 是的，见到你非常高兴。我们彼此认识有二十年了。我还清楚地记得，当年在一次互联网峰会上，一位有些拘谨的伙伴俯身对我说：“嘿，听听这个。”然后他向我展示了 Spotify。但在那个时代，根本没有任何人愿意为订阅付费。今天，我们肯定要重点聊聊你在医疗健康领域创立的那家令人难以置信的全新初创公司——**Neko Health**。不过，我们还是先回到当年推出 Spotify 的起点：这一切究竟是如何发生的？在当时要打入音乐产业是何等艰难？众所周知，音乐唱片巨头被称为全世界上最难打交道的商业伙伴之一。
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Sí, encantado de verte. Nos conocemos. Durante 20 años. I Recuerdo cómo el primero El compañero de Shaky se inclinó a mí en internet cumbre o en algún lugar de allí y dijo: "Oye, escucha" esto". Y lo demostró Tengo Spotify. Pero lo fue en un momento en que ninguno quien no fue atendido suscripciones. Por lo tanto, hoy nosotros Hablemos del tuyo una nueva empresa emergente que es increíble en el campo cuidado de la salud. Pero volvamos a lanzar Spotify y eso ¿Cómo sucedió esto? [ __ ]. Y Entonces, qué difícil fue para abrirse paso en la industria musical industria, que también conocido como el más difícil socios en el mundo. Voy a toda máquina.
-
+**[Speaker 1]**: 是啊，很高兴见到你。我们认识 20 年了。我记得第一次的时候，你的合伙人沙克（Shaq）在一次互联网峰会还是什么活动上凑过来对我说：“嘿，看看这个。”然后他给我展示了 Spotify。但那是在还没有人做订阅服务的时代。今天我们要聊聊你在医疗健康领域的新创业公司，非常了不起。不过先带我们回到 Spotify 创立之初，那个疯狂的想法是怎么开始的？以及要突破音乐行业有多难——他们也被称为世界上最难打交道的合作伙伴。
+随着你的财富增长，你有没有注意到在投资、税务策略和遗产规划之间，事情变得多么复杂？管理这一切本身就是一份你并不想要的全职工作。Creative Planning 可以帮到你。他们由投资经理、注册会计师和关联遗产律师组成的协同团队可以承担大部分繁重的工作，让你不必亲力亲为。Creative Planning，让财富协同运作。请访问 creativeplanning.com/AllIn。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's good to see you. We've known each other for 20 years. I remember the first Shaq, your partner leaned into me at a internet summon or something and said, hey, check this out. And he showed me Spotify. But this was at a time when nobody had a subscription service. So we're going to talk today about your new startup, which is incredible in the healthcare space. But take us back to the launch of Spotify and how that crazy idea got started. And then how hard it was to break through with the music industry, which are also known as the hardest partners in the world.
+As your wealth grows, have you noticed how much more complex things get between investments, tax strategy, and estate planning? Managing it all is a full-time job that you didn't ask for. Creative Planning can help. Their coordinated team of investment managers, CPAs, and affiliated estate attorneys can do much of the heavy lifting, so you don't have to. Creative Planning, where wealth works together. Go to creativeplanning.com/AllIn.
 </details>
 
-### 商业赞助：Creative Planning 财富管理
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 你是否意识到，随着在投资、税务策略和遗产规划之间的事务愈发繁杂，处理这一切正在变成一项占用你全部精力的全职工作，而这根本不是你原本想要承担的？**Creative Planning** 能够提供帮助。他们由投资经理、注册会计师（CPA）以及遗产规划律师组成的协同团队，可以替你承担绝大部分繁重的琐碎工作，让你高枕无忧。Creative Planning，让财富通力协作。详情请访问 creativeplanning.com/allin。接下来我们全速推进。
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: O ¿Te diste cuenta? hasta volverse más difícil cosas entre inversiones, impuesto estrategia y planificación patrimonial ¿ Gestionarlo todo se convierte en un trabajo en jornada completa, ¿Algo que no pediste? La planificación creativa puede ayuda. Su coordinado equipo inversión gerentes, contadores públicos certificados y asociado abogados sobre temas la herencia puede realizar una tarea significativa parte de lo pesado trabajo, para que no lo hagas tendrá que hacerlo. Planificación creativa donde funciona la riqueza juntos. Ir a creativeplanning.com/allin. Voy a toda máquina.
-
+**[Speaker 2]**: 是啊，每当有人问起这个故事，我通常都会这么开头：我开始做这件事的时候还有头发，而到最后，我显然变成了光头。所以你可以看出这不是一段轻松的旅程。玩笑归玩笑，为了铺垫一下背景，我在 2006 年创办了 Spotify。当时我 23 岁，世界看起来有点不一样。那是在 iPhone 出现之前，Facebook 当时是存在的，但仅限于大学校园；YouTube 还没有出现。这有点暴露我的年龄，但那确实是在我们如今习以为常的这一切出现之前。
+当时的世界和音乐行业正处于自由落体般的下滑中，因为音乐盗版非常猖獗。当时有 Napster、Kazaa 等各种平台。还有一个叫 RIAA 的组织，四处去起诉美国非法下载音乐的个人消费者。那时我坐在瑞典，心里想：这太狂野、太疯狂了，已经不可能把魔鬼装回瓶子里了。我和我的联合创始人马丁（Martin）当时就坐在一起，漫无边际地讨论创业点子。
+马丁问我：“如果你可以做任何你想做的事，你会做什么？”我说：“我真正的热情是音乐，但那听起来像个非常愚蠢的主意。”他问：“为什么是个愚蠢的主意？”我就告诉他，这真的很难，因为你必须和唱片公司谈成各种交易，然后你必须解决授权和版权问题，还有各种各样不同的事情要处理。他说：“那如果你这么做呢？”然后他不断提出各种“如果……会怎样”的问题。
+最后我再也找不出反驳的理由了，我说：“好吧，我想也许可以做点什么。如果真能做成，感觉就像把全世界的音乐都掌握在指尖一样。”他说：“听起来挺不错的。”我说：“好吧，那我们试试看。”我们开始尝试获取音乐授权。最初的想法是从第一天起就走向全球，当时我们这么说的时候，所有人都在嘲笑我们。但我算是有运气，因为事实证明，世界上最糟糕的音乐市场之一正是我的祖国瑞典。
+它之所以成为世界上最糟糕的音乐市场之一，部分原因是我们从 21 世纪初就有了超高速宽带。所以我们某种程度上生活在未来，人们的带宽连接快到几乎想下载什么就能下载什么。于是大家都在这么做，而且 iTunes 当时在市场上根本不可用。所以字面意义上没有任何合法选择。我想音乐行业当时大概损失了 80% 左右的收入。
+所以这就像是各种巧合和事件交织在一起，我们想出了一个办法：我和我的合伙人基本上拿出了我们之前创业赚到的所有钱，对唱片公司说：“如果我们向你们保证，明年你们基本上能保住奖金，也能完成明年的预算，怎么样？如果这事真像你们想的那么糟，那一年后你们就把它关掉，但你们依然拿到了奖金。
+而如果这事真的行得通，你们也赢。所以无论如何你们都赢。”他们觉得：“好吧，这听起来像是个挺有意思的主意。”最终，经过几年的谈判，他们同意了。于是我们在 2008 年底上线，立刻大获成功。接着我们把它带到了英国，在那里也大获成功。然后在 2011 年，也就是 15 年前，我们在美国上线。是的，剩下的就成了历史。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, I usually start off by sort of saying whenever anyone asks me about the story, it's like, well, I had hair when I began this. And by the end of this, I obviously ended up being bald. So you can see that it wasn't an easy journey. All jokes aside, I mean, just to kind of set the scene, I mean, I started Spotify in 2006. I was 23 at the time. And the world looked a little bit different. So this is pre iPhone, pre I mean, Facebook existed, but it was college only. YouTube didn't exist. So just like that kind of dates me, but this is before all the things we now take for granted. And and the world at that time and the music industry at that time was in freefall. Because music piracy was kind of rampant. So we had Napster, we had Kazaa, we had all these things. And there was an organization called the RIAA that went around and actually sued individual consumers in the US for illegally downloading music. And so I was sitting in Sweden and I was thinking to myself, you know, this is, this is wild and this is crazy. There's no way to put the genie back in the bottle. And me and my co-founder Martin, we were kind of sitting and spitballing startup ideas at the time. And, and you know, Martin asked me like, well, you know, if you could do anything you'd like to do, what would you do? And I said, well, you know, my real passion is music, but that seems like a really stupid idea. And he's like, well, why is that a stupid idea? And I kind of told him about, you know, it's really hard because you have to do all these deals with the record companies. You have to then figure out how to do licensing and copyright. And you have to do all of these different things. And he said, well, what if you did this? And then he kept asking these what-if questions. And eventually I ran out of reasons to say, I said, well, I guess you could do something. And if you did something, it would feel like you had all the world's music at your fingertips. And he's like, well, that sounds pretty good. And I said, well, okay, well, let's give it a try. We started trying to license music. Originally, the idea was to try to go global from day one, and everyone was just laughing at us when we were originally saying that. But I sort of lucked out because it turned out that one of the worst music markets in the world was my home country, Sweden. And part of the reason why it was one of the world's music markets was because we had super fast broadband already from the early 2000s. So we were kind of living in the future where people had such quick bandwidth connections that they could download pretty much whatever they wanted. So they were doing it and iTunes actually wasn't even available in the marketplace. So there was literally no legal options. So I think the music industry had lost like 80% or something of its revenues. And so it was like, it was kind of this crazy of, you know, coincidence and kind of all of these things, the conflicts, events where we figured out, you know, that me and my partner, we basically took all of our own money that we had made from prior startups. And we said to the record labels, what if we would guarantee you that basically you'd keep your bonus for the next year and you'll make your budget for next year? You know, if this really is as bad as you think it is, then you just shut it down after a year, but you still made the bonus. And if this actually works, you win as well. So you win no matter what. And they're like, okay, well, this seems kind of like an interesting idea. And eventually, after a few years of negotiation, agreed to it. So we launched in late 2008. And it instantly became a huge hit. We then took it to the UK and made a huge hit there. And then in 2011, 15 years ago now, we launched in the US. And yeah, I mean, and the rest is sort of a history.
 </details>
 
-### 创立 Spotify 的开端与瑞典盗版时代
-
-**丹尼尔·埃克 (Daniel Ek)**: 好的。对于这段往事，我通常会先自我调侃一句：当年刚开始干的时候我满头黑发，而到了最后，显而易见，我彻底秃顶了。由此可见这究竟是一条多么艰辛的道路。言归正传，为了交代一下当时的背景：我是在 **2006 年**创立 Spotify 的。那年我才 23 岁，当时的世界与今天完全不同。那是 iPhone 问世之前的时代；当时虽然已经有了 Facebook，但它还仅仅局限在大学校园的大学生之间；而 YouTube 甚至才刚刚冒头。那是一个在我们如今习以为常的现代数字生活出现之前的时代。
-
-当时的世界，特别是整个音乐唱片工业，正经历着前所未有的自由落体式崩塌，因为音乐盗版在当时极度猖獗泛滥。我们先后经历了 **Napster**、**Kazaa** 等一系列 P2P 软件的冲击。当时还有一个名为 **RIAA（美国唱片业协会）** 的组织，四处把美国普通个人消费者告上法庭，起诉他们非法下载音乐。
-
-我当时坐在瑞典，心里暗想：这简直是疯了，这种做法太荒谬了。潘多拉魔盒一旦打开，没有任何办法能把精灵重新塞回瓶子里。当时我和我的联合创始人 **Martin Lorentzon（马丁·洛伦松）** 坐在一起探讨创业点子。Martin 问我：“如果你能做任何想做的事情，你究竟想做什么？”我回答说：“我内心真正的热爱始终是音乐，但这似乎是个极其愚蠢的想法。”他追问：“为什么会是愚蠢的想法？”我向他解释说这太难了，因为你必须与所有唱片巨头签署海量复杂的授权协议，必须理清如何处理版税、著作权许可等千头万绪的问题。
-
-然而 Martin 却不断用“如果……会怎样？”来反问我。在他连珠炮似的追问下，我最终没有了退路。我对他说：“如果我们真能做成这件事情，用户体验到的感觉就好像‘世界上所有的音乐都在你的触手可及之处’。”他听了之后说：“听起来非常棒，那我们放手一搏试试看吧。”于是我们便一头扎进了音乐版权许可的深水区。
-
-最初我们的设想是从第一天起就进军全球市场，但当我们向外界说出这个想法时，所有人几乎都在嘲笑我们。但在某种程度上我也十分幸运，因为事实证明，当时全世界音乐产业环境最恶劣的市场，恰恰是我的祖国——瑞典。之所以如此，是因为早在 2000 年代初，瑞典就已经普及了超高带宽的宽带接入。我们生活在一个超前的未来世界里：人们拥有极高网速的带宽连接，几乎可以随意下载他们想听的任何音乐。甚至连 iTunes 当时在瑞典都没有正式上线运营。市场上可以说完全没有任何正版合法的数字音乐选项。正因如此，当时的瑞典音乐产业损失了大约 80% 的收入。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Sí, bueno, eh, yo Normalmente empiezo con lo que yo diga, lo que sería No me preguntaron. sobre esta historia, Dicen que yo tenía cabello cuando yo lo empezó y al final Obviamente, eh, me convertí calvo. Entonces, eh, tú ya ves lo que era un camino difícil. Chistes en broma, solo para para aclarar un poco situación, yo fundado Spotify en 2006. Yo Tenía 23 años entonces, y El mundo parecía un poco de lo contrario. Y eso fue todo. al iPhone, antes, En realidad, existía Facebook. pero fue solo para estudiantes. YouTube, mmm, más no existía. Bueno, esto Conóceme un poco, pero eso fue antes de todo lo que somos ahora lo percibimos como pendiente. Y, eh, y el mundo en ese momento, hmm, y industria musical en Estaba pasando por ese momento. caída libre, porque, hmm piratería musical fue suficiente común. Entonces, tenemos Estaba Napster, teníamos Kazaa, teníamos todo esto, y era una organización bajo nombrada en honor a la RIAA, que presentó ante el tribunal en particular consumidores en los EE. UU. para ilegal descarga de música. Y entonces, estaba sentado en Suecia y pensó en tú mismo, ya sabes, es una locura, Esto es una locura. Ninguno forma de regresar El genio ha vuelto a la botella. Y estamos con el mío cofundador Martin, eh, entonces se sentó y ideas discutidas para startups y ya sabes, Martin me preguntó algo como: "Si pudieras hacer todo lo que lo que quieras ¿hizo? Y yo dije: " Mi verdadero la pasión es música, pero esto Parece muy estúpido idea." Y él es así: " "¿Por qué es una idea estúpida?" Y Le dije que era Es realmente difícil porque, eh, es necesario poner todos estos acuerdos con grabación sonora empresas, entonces necesito averiguar cómo organizar licencias y derechos de autor y para hacer todas estas cosas diferentes cosas. Y él dijo: "A ¿Y si hicieras esto? ¿Eso? Y entonces él continuó apostando estas preguntas "¿Qué, ¿y si?", y finalmente en Se me acaba el tiempo. razones para decir esto. Entonces dije: "Bueno, Creo que podrías hacer algo. para hacer, y si lo haces, y si lo haces hizo algo, entonces sentiría como si todo La música del mundo está contigo cerca de la mano". Y él así: "Bueno, eso suena bien" "Bastante bien." Y yo dijo: "De acuerdo, "Intentémoslo." Empezamos Licencia de música. Primero la idea Consistía en el hecho de que intenta salir mercado mundial con el primer día, y todo simplemente se rieron de nosotros cuando dijimos eso. Pero hasta cierto punto yo afortunado porque Resultó que uno de lo peor mercados musicales en El mundo era mi hogar país, Suecia. Y en parte era uno de los mercados musicales mundo, debido a A principios de la década de 2000 ya tenemos fue súper rápido banda ancha acceso. Así que vivimos en un futuro donde la gente tuvo una tan rápida, eh, conexión con ancho de banda que podría para descargar prácticamente todo lo que buscado. Así son iTunes lo hizo, y iTunes también. en realidad ni siquiera estaba disponible, eh, en mercado. Literalmente no había ninguno opciones legítimas. Entonces, creo que musical la industria perdió alrededor del 80% de sus ingreso.
-
+**[Speaker 1]**: 这难道不令人惊叹吗？弗莱伯，在实验室里打磨了五年才进入美国市场，真是相当漫长的旅程，经历了很多痛苦和煎熬。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I mean, isn't that amazing? Freiber, five years in the laboratory just to get to the, to the, to the US market is quite a, quite a journey. That's a lot of pain and suffering.
 </details>
 
-### 唱片巨头谈判与流媒体模式破局
-
-**丹尼尔·埃克 (Daniel Ek)**: 这可以说是极其离奇而巧合的一系列事件交织在一起。我和 Martin 实际上拿出了之前在其他初创公司赚到的全部个人积蓄来投入这个项目。当时唱片公司高管的心态是：“既然我们已经损失了 80% 的收入，眼看就要彻底完蛋了，不妨死马当活马医，跟这两个狂妄的年轻疯子签个一年的试运营授权协议吧。如果一年后彻底失败关门大吉，反正他们给的前期保底版税我们已经揣进兜里了。”
-
-这就是当年我们得以撕开缺口的契机。随后我们将产品推向了英国，并在那里取得了巨大的成功。那成了我们通往全球舞台的跳板。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Y aquí está. fue algo así como, eh -eh, fue así loco, eh, ya sabes, coincidencia y todo eso, un conjunto de eventos cuando lo entendimos, ya , nosotros, nosotros, de hecho, tomamos todo nuestro propio dinero que ganamos en startups anteriores y lo pusimos en este proyecto. Y los sellos discográficos pensaron: "¿Qué piensas entonces? simplemente ciérralo un año después, pero todo ¿Seguirás recibiendo una bonificación? Así que cerramos este trato de un año. Luego trajimos él al Grande Gran Bretaña, eh, y ¿Lo hizo? Sí, fue un gran éxito.
-
+**[Speaker 2]**: 是啊，但疯狂的是，我现在又踏上了同样的旅程。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, but, but you know, you know, the crazy thing is I'm on the same journey now again.
 </details>
 
-**大卫·弗里德伯格 (David Friedberg)**: 我记得后来 **Sean Parker（肖恩·帕克）** 也参与了进来，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Quiero decir, ¿no es así? ¿Sean Parker se involucró en ese momento?
-
+**[Speaker 1]**: 对，现在就是这样。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, here we are.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 没错。在英国站稳脚跟后，整个故事才真正迎来了质的飞跃。肖恩·帕克联系了我，并亲自写了一封长信向 **Mark Zuckerberg（马克·扎克伯格）** 极力推荐我们。后来他飞到瑞典，成了我们的第一位美国知名投资人和倡导者。再后来，我们便全力向美国进军。
-
-打入美国市场遭遇的阻力可想而知：史蒂夫·乔布斯（Steve Jobs）和苹果公司在数字音乐下载领域占有绝对统治地位，他们最初坚信用户想要“拥有”音乐而非“租用”流媒体。但我们的信念始终没有动摇：极速响应、零缓冲、随点随到的流媒体体验，其便捷程度超越了盗版和下载。最终事实证明，订阅制流媒体彻底拯救并重构了全球音乐产业。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Sí, así es. Cuando estuvimos en el Reino Unido, Sean Parker se puso en contacto conmigo. Escribió una carta increíble a Mark Zuckerberg sobre Spotify, vino a vernos a Suecia y se convirtió en un gran defensor e inversor. Luego vino la batalla por entrar en Estados Unidos, con Steve Jobs y Apple dominando las descargas digitales de música. Pero seguimos adelante porque sabíamos que una experiencia de streaming instantánea y sin fricción superaría a la piratería. Y al final, el modelo de suscripción transformó y rescató toda la industria de la música.
-
+**[Speaker 2]**: 说起来挺疯狂的，Neco 这家公司我们其实在八年前的 2018 年就创办了，2023 年在瑞典正式启动。所以我们花了五年时间研发产品，在瑞典试水，在瑞典验证成功之后，我们把它带到了英国并在那里落地，而现在我们正从那里出发，在美国上线。所以这完全是又一次套用 Spotify 的打法，只不过这次是在医疗健康领域。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Neco, actually, as crazy as it is, we started the company eight years ago in 2018. And we started it in Sweden in 2023. So it took us five years to develop the product. Tried out in Sweden. And then once we proven it in Sweden, we took it to the UK and did it there. And then from there on, now we're launching in the US. So it's an exact Spotify playbook again, but this time in healthcare.
 </details>
 
-### 从 Spotify CEO 到全职创业：Prima Materia 的诞生
+### 创业与投资：为什么亲自下场做 Neco
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 那么 Daniel，你是在什么时候开始把目光投向音乐之外的其他领域的？你在过去十几年里全神贯注地担任 Spotify 的 CEO。你是如何开始涉足其他项目和投资的？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Pero cuando tú empecé a pensar en ¿Alguna otra cosa, Daniel? Tú invierte activamente en Spotify durante durante muchos años como Director ejecutivo ¿ Los negocios de la música requerían toda tu atención. ¿Cómo empezaste para lidiar con estos ¿Otros proyectos? ¿Cuál exactamente?
-
+**[Speaker 3]**: 伟大企业家的“通病”之一就是天生爱折腾创业，对吧？你就是停不下来。
+<details><summary>Original English</summary>
+**[Speaker 3]**: One of the afflictions of great entrepreneurs is you're entrepreneurial, right? I mean, you just can't stop.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 在整整 12 到 13 年的时间里，我几乎把 100% 的精力都扑在 Spotify 上，在那期间我根本没有在外界做过任何其他实质性投资。后来我和一些朋友聊天时，也曾尝试做过一点点早期天使投资。然而我很快就发现，自己从骨子里热爱的是“亲手从零构建业务（Building）”，而不是坐在看台上指手画脚的“投资（Investing）”。
-
-当时 Chamath（查马斯）也得出了完全相同的结论。对我而言，以纯粹投资人的身份坐在一旁看着别人做决策，会让我感到极其痛苦和被动。这促使我与几位合伙人联合创立了深度科技投资与孵化机构 **Prima Materia**。我们决定把欧洲乃至全球那些最艰难、最复杂的宏观难题作为攻坚目标，尤其是那些需要 10 年以上长期资本投入的深科技领域。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Sí, bueno, pasé la mayor parte de 12-13 años antes de que yo comenzó a invertir en otra cosa. Y entonces, hmm, Sabes que estamos contigo. Lo hablamos, hmm, para cenar una semana o algo así, pero mmm, ya sabes, lo haré más tarde. lo intenté un poco invertir. yo ya luego lanzó, eh, Neko, y acabo de darme cuenta, lo que me gusta construir mucho más que invertir y por lo tanto ahora Chamat llegó al mismo conclusión. Me duele muchísimo. observa cómo otros toman decisiones. Así que creamos Prima Materia para abordar problemas científicos y tecnológicos realmente difíciles a largo plazo.
-
+**[Speaker 2]**: 或者也许我只是对痛苦的忍耐力比较高。我不确定是哪一种。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Or maybe I just have a high pain tolerance. I'm not sure which one.
 </details>
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 那大概是哪一年？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: ¿Qué año fue?
-
+**[Speaker 3]**: 是啊，一旦事情步入正轨，你就得重新投入折腾。不过丹尼尔，你是什么时候开始考虑做其他事情的？你在 Spotify 担任 CEO 的那些年里，有积极做天使投资吗？当时业务不断壮大，拥有数亿用户，上市成功，增长势头良好，你也有一支很棒的管理团队——这些年来我们显然见过你团队里的很多人。你是怎么开始做这些其他项目——我知道你还有几个别的项目——并把重心放到 Neco 上的？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, once things got smooth, you had to get back into it. But at what point did you start thinking about doing other things, Daniel? Were you like actively angel investing at Spotify over the years as CEO? The business is building, hundreds of millions of users, public, successful. Things are growing nicely. You've got a great leadership team. We've obviously met a lot of your team over the years. How did you start to do these other projects? I know you've got a few others and focus on Neco.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 大概是在 2018 到 2019 年前后。在那段时间里，我开始深度反思，如果我要把接下来几十年的生命投入到除了 Spotify 之外的某项事业中，那这项事业必须对人类社会产生巨大的、根本性的积极影响。这也是我为什么最终全身心投入创办了 **Neko Health**。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Eso fue alrededor de 2018 o 2019. Fue en ese momento cuando comencé a pensar en qué quería hacer que tuviera un impacto masivo en el mundo más allá de la música, y ahí es donde comenzó el viaje de Neko Health.
-
+**[Speaker 2]**: 是啊，挺疯狂的。我本来都忘了，但我的团队最近给我看了一份资料，我显然在 2012 年或 2013 年左右做过一次《金融时报》的午餐专访（Lunch with the FT），就在 Spotify 美国上线之后不久，当时我就已经在谈论医疗健康了。所以我专门思考医疗健康问题已经非常非常久了。我觉得很多人总是谈论世界上所有变糟的事情，但我的看法是，其实大多数事情都进展得相当不错，
+在技术曲线上也是呈右上角上升趋势，我们正获得各种各样的成果。但我试着把注意力放在那些进展没那么好的问题上，而医疗健康恰好就是其中之一。所以我一直对这个问题很感兴趣：为什么我们在医疗健康上花的钱越来越多，结果却越来越糟？我们能对此做些什么？正是这些促使我进入了这个领域。我觉得医疗健康非常独特，也很特别。
+老实说，在 Spotify 上市之前我根本没钱，所以我并不是一个多产的天使投资人。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it's kind of crazy. I'd forgotten about it, but, but my team now showed me very recently, like I apparently did this lunch with the FT interview in, I think, 2012 or 2013 or something. Just after the US launch of Spotify, where I was talking about healthcare already back then. So I've been thinking about healthcare specifically for a very, very long time. And it's just been, you know, I think a lot of people just talk about sort of all the stuff that's going bad in the world. But my view is that actually most things are going pretty well. And it's kind of up and to the right on the technology curve and all the things that we're getting. But I try to focus on the problems that aren't going that well. You know, one of those happens to be healthcare. So I've been kind of interested about this. It's like, you know, how is it that we're spending more and more money on healthcare, but getting worse and worse outcomes? And what can we do about it? And so that really kind of got me into the space. I think healthcare is kind of unique and kind of special. I honestly didn't have any money until Spotify went public. So I wasn't a prolific angel investor.
 </details>
 
-### 医疗保健的系统性失灵与预防医学的空白
-
-**大卫·弗里德伯格 (David Friedberg)**: 那么 Daniel，你能否详细聊聊这一切究竟是如何萌芽的？你为什么会专门挑选医疗保健这个公认最复杂、最受重度监管且体制极其僵化的赛道？你是怎么锁定这个具体切入点的？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Entonces, Daniel, tal vez... Sí, ¿Y cómo llegaste a...? Esta idea, ¿verdad? ¿Cómo llegaste a esto? ¿Una idea específica? ¿Por qué la atención médica?
-
+**[Speaker 3]**: 那是哪一年？
+<details><summary>Original English</summary>
+**[Speaker 3]**: What year was that?
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 当我开始审视全球重大难题时，我调研了从新药研发到癌症治疗的各个环节。但当你退后一步看宏观全景时，你会发现一个令人震惊的事实：以美国为例，医疗支出占到了全美 **GDP 的 18%**。而在欧洲，这一比例也在 10% 到 12% 之间，并且还在以不可持续的速度逐年飙升。
-
-更荒谬的是，我们今天所称的“医疗保健（Healthcare）”，在本质上根本不是“保健”，而是彻头彻尾的“被动生病治疗（Sick Care）”。现在的系统只有当你已经出现了明显症状、感到身体不适、器官发生实质性器质病变时，你才会走进医院。而到了那个阶段，治疗成本极其昂贵，患者饱受折磨，临床预后往往非常差。
-
-于是我和后来的联合创始人 **Hjalmar Nilsonne（亚尔马·尼尔森）** 开始深入讨论一个根本性问题：为什么我们不能在疾病最初萌芽、完全没有任何临床表征的潜伏阶段，就提早捕获它？
-
-当你在不同学科专家之间求证时，往往会听到各种分歧。但我们得出的核心认知非常简单明了：**所有精准预测的前提，都始于获取最好、最全面的纵向数据**。在现有医疗体制下，一个普通人几年才做一次几分钟的走马观花式体检，抽几管血，医生看一眼就完事了。你根本没有任何关于自身身体的纵向（Longitudinal）高精度数据追踪。如果你没有基线，你怎么可能在早期发现微小的异常偏离？
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Y por eso yo comenzó a investigar todo desde medicamentos hasta, eh, ¿Sabes si es posible? crear ¿Medicamentos más eficaces? O Esto tiene que ver con el cáncer y básicamente comenzó con con el fin de en qué concentrarse, ¿Cuál es el problema fundamental? Estados Unidos, eh, gastan el 18% de sus PIB para la protección salud. Y la mayor parte de ese dinero se gasta en lo que en realidad es "atención a la enfermedad" y no en salud preventiva. Solo actúas cuando alguien ya tiene síntomas o está gravemente enfermo. Y luego Surge entonces la pregunta: ¿por qué? no estamos detectando nada ¿En una etapa temprana? Y mi cofundador Hjalmar Nilsonne y yo dijimos: todo comienza con obtener los mejores datos longitudinales. Si tienes datos continuos y completos a lo largo del tiempo, la probabilidad de hacer diagnósticos predictivos y preventivos aumenta exponencialmente.
-
+**[Speaker 2]**: 我们是 2018 年上市的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That was 2018, we went public.
 </details>
 
-### Neko Health 的诞生理念：构建全身多维扫描仪
-
-**丹尼尔·埃克 (Daniel Ek)**: 于是我们反思：过去二十年里硬件和技术领域发生的最重大变革是什么？毫无疑问，智能手机的爆炸式发展带动了各种工业级传感器、高清摄像头、激光雷达以及计算芯片的极致小型化与廉价化。
-
-我们设想：如果我们不再依赖传统医院那些庞大、缓慢、昂贵且互不连通的单项检查设备，而是自主设计并全栈垂直整合一台拥有数百万传感器的“全身三维多模态扫描仪”，会发生什么？
-
-在 **Neko Health**，我们花费了数年时间研发专门的定制扫描硬件舱与人工智能图像识别算法。当用户走进扫描舱时，数千个高清传感器与激光雷达会在短短几分钟内，完成对人体表面乃至皮下浅层组织的微米级三维建模，同时结合无创心血管血流动力学分析、心电图、微循环检测及代谢指标。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Y entonces dijimos: bueno, Vale, ¿qué te parece si lo hacemos? Pensamos en lo que sucedió en los últimos 20 años: la revolución de los sensores en smartphones. Hay cámaras de alta resolución, radares, sensores térmicos que son increíbles y accesibles. ¿Qué pasaría si construyéramos una cabina de escaneo de cuerpo entero completamente integrada que pudiera recopilar millones de puntos de datos sobre la piel, el sistema cardiovascular y el metabolismo en cuestión de minutos? Eso fue lo que construimos en Neko Health: una integración vertical de hardware y software para capturar la imagen completa de la salud de una persona.
-
+**[Speaker 3]**: 对，没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right, yeah.
 </details>
 
-### 临床检测流程与三大慢病早期预警
-
-**大卫·弗里德伯格 (David Friedberg)**: 那么目前有哪些临床证据表明，这种早期的观察性多模态数据能够真正逆转或改变严重疾病的进程？你们重点聚焦筛查哪些严重疾病？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: O Hoy existen pruebas que algunos de estos temprano de observación los datos pueden para influir en los resultados? Qué otra cosa ejemplos de serios enfermedades que podemos detectarlo por adelantado, Claro, ¿verdad?
-
+**[Speaker 2]**: 是的。所以我大概是在 2018 年开始做一点投资，但在此之前我没钱。所以字面意义上，在长达 12、13 年的大部分时间里，我都全心全意专注于 Spotify，之后才对其他任何事情进行过投资。而且，就像我们大概一周前在晚宴上聊过的，我后来试着做了一点投资——其实当时我已经创办了 Neco——然后我意识到，比起投资，我更热爱建造。所以现在就是这样。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So I probably started doing a little bit of investing in 2018, but I had no money before then. So, you know, it was literally just kind of all in, focus on Spotify for, I guess, you know, the better part of 12, 13 years before I made any investing in, in anything else. And then, you know, you and I, we were talking about it at this dinner like a week ago or something. But, you know, I then tried to do a little bit of investing. I'd actually already started Neco at that time. And I kind of just realized that I loved building way more than I loved investing. And, and so right now.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 现代人类面临的最大健康杀手和医疗支出黑洞主要集中在三大领域：第一是**心血管疾病**（如冠心病、动脉硬化、心肌梗死和中风）；第二是**代谢类疾病**（主要是 2 型糖尿病及其并发症）；第三则是**癌症**，特别是发展极快且表征明显的**恶性黑色素瘤（皮肤癌）**。
-
-在 Neko Health 的实际流程中，整个体验耗时大约一小时。在全方位非侵入式扫描完成后，用户会立刻与现场的注册执业医师坐在一起，在一块巨大的全高清可视化屏幕前，逐项分析刚刚生成的个人健康全景报告。
-
-对于心血管，系统通过光电容积描记术（PPG）及动脉脉搏波传导速度（PWV）测量动脉血管壁的硬化程度和内皮功能。对于糖尿病，我们结合无创糖化血红蛋白预警与身体成分代谢风险评估。而对于皮肤癌，我们的高清光学阵列能自动识别并追踪用户全身平均多达数百甚至上千颗痣的尺寸、颜色、不对称性及边缘轮廓演变。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: En el mundo actual, las principales causas de mortalidad y gasto médico son las enfermedades cardiovasculares, la diabetes y el cáncer, en particular el melanoma. Con Neko, en una sesión de una hora que cuesta unos 500 dólares, el paciente pasa por el escaneo y luego se sienta inmediatamente con un médico. Revisamos la rigidez arterial mediante la velocidad de la onda de pulso (PWV), los riesgos metabólicos para la diabetes tipo 2 y realizamos un mapa dermatológico completo del cuerpo entero.
-
+**[Speaker 1]**: 弗莱伯也得出了同样的结论。看着自己投资的公司被糟糕地管理而你却无能为力，实在太痛苦了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Freiber came to the same conclusion. It's so painful to watch companies you invest in.
 </details>
 
-### 10 万次身体扫描的早期发现与数据洞察
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 在完成这多达数万次甚至十万次扫描的过程中，你们从数据中发现了什么从未预料到的新情况？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Qué Descubriste algo nuevo, Daniel, ¿qué no hacemos? ¿Lo has visto antes? Tienes ya una gran cantidad de escaneos realizados. ¿Qué te ha sorprendido?
-
+**[Speaker 3]**: 嗯，这就是我们那天晚上整个晚餐聊的话题。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, this was our whole dinner conversation the other night.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 目前我们已经完成了超过 **10 万次**全身深度健康扫描。虽然这在整个人口基数中仍属于早期样本，但数据揭示的结果令人震撼：
-
-在所有前来扫描的普通无症状人群中，我们有明确的临床随访数据证明，大约有 **1% 的受检者**被当场发现了此前完全不知情、未被确诊的严重潜在疾患。比如完全无感知的严重动脉瘤、隐匿性房颤、未察觉的心脏结构畸形，或是处于极早期、尚未转移的恶性黑色素瘤。对于这 1% 的人而言，这次体检直接挽救了他们的生命，避免了日后突发猝死或晚期恶化。
-
-而更为普适的好消息在于，其余绝大多数参与者都是身体基本健康的普通人。对于他们来说，Neko 的价值在于帮助他们清晰认知自身当前的健康拐点。很多处于亚健康边缘的人，其指标异常主要与长期的慢性压力、不良膳食结构和严重睡眠不足直接相关。
-
-过去医生只会对病人空洞地说“你该多运动、少吃点糖”，病人出门就抛在脑后。但在 Neko，当用户亲眼在屏幕上看到自己动脉硬化的真实图像，看到那条由数十万真实人口数据拟合出的“心血管生理年龄曲线”，并发现自己 35 岁的身体血管年龄居然相当于 50 岁时，那种视觉冲击所带来的行为重塑动力是极其惊人的。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Ya hemos realizado más de 100.000 escaneos, y estamos en el tercer año de seguimiento de resultados de salud. Aproximadamente el 1% de nuestros participantes tiene enfermedades o anomalías potencialmente mortales que descubrimos de forma temprana y que no habían sido diagnosticadas previamente, como aneurismas, arritmias graves o melanomas tempranos. Para ese 1%, esto les cambia la vida o directamente se la salva. Y para la gran mayoría que está sana, la capacidad de tener una visualización clara y longitudinal de su salud es un motivador increíble para cambiar hábitos de dieta, sueño y ejercicio antes de que desarrollen una enfermedad crónica.
-
+**[Speaker 1]**: 被管理得一团糟，你却干不了什么。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Get mismanaged and you can't do it.
 </details>
 
-### AI 赋能临床医生：从 950 颗痣到全面风险评估
-
-**大卫·弗里德伯格 (David Friedberg)**: 这确实非常震撼。从医学实践来看，如果在传统的诊所体检中，医生只有短短 15 分钟时间，他根本不可能有精力把你全身的每一寸皮肤都仔细查看一遍。
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Exacto. En una visita médica tradicional de 15 minutos, ¿qué probabilidad hay de que un médico revise meticulosamente los cientos o 950 lunares que puedas tener en el cuerpo? Es humanamente imposible.
-
+**[Speaker 3]**: 是啊，你还要花时间在董事会上，这就是为什么我现在不再加入董事会了。你坐在董事会上，给 CEO 提建议，他们不听你的，你急得抓狂：“换作是我就会采取不同的做法，你为什么不这么做？”而如果他们真的听你的，你实际上就成了在指挥他们该做什么，这同样行不通，因为那样就不是他们在领导公司了。所以我非常认同这个理念：你找到出色的创业者、创始人兼 CEO，给他们钱，然后就再也不要去管它，这样通常会比管着更好。
+而另一方面，如果这真的是你热爱的事业，并且你有行动力或主导权，那就亲自下场自己做。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, you spend time on boards. That's why I don't join boards anymore. You're sitting on a board. You advise a CEO and they don't listen to you and you pull your hair out like, I would have done something different. Why didn't you do this? And, you know, and if they are listening to you and you're effectively instructing them on what to do, it also doesn't work because they're not leading. And so I became pretty committed to this idea. Like you find amazing entrepreneur, founder CEOs. Give them money and never look at it again and you'll be fine, generally better than not. And then, you know, the flip side is if that's really what you're passionate about and you're, you have the activity or the agency, it's to step in and do it yourself.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 你说得太对了。一个普通人体表往往分布着 **500 到 950 颗痣**。在传统的皮肤科门诊中，没有任何一位医生能在肉眼观察下，记住并对比你背部某颗只有两毫米大小的黑痣在六个月内是否发生了细微的形态变化。
-
-而在 Neko，计算机视觉算法会替医生完成所有繁重的机械性比对。AI 会标记出那 2 到 3 颗存在形态异型性或边缘增生的可疑痣，并将它们放大高亮呈现给现场医生。医生不需要把精力耗费在逐一排查上，而是专注于关键决策与病理判断。
-
-这就是我们心目中**人工智能在医疗领域的绝佳落地范式**：AI 并不是要盲目取代执业医师，而是作为认知增强外脑，消除误诊盲区，将医生从低效的体力劳动中解放出来，让他们能够把时间真正投入到与患者的共情沟通和诊疗决策中。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Exactamente. Si lo piensas, un ser humano promedio puede tener 950 lunares. Ningún médico puede medir y recordar cada uno de ellos entre visitas. Pero nuestro sistema de visión por computadora puede rastrear cada lunar a nivel submilimétrico, comparar cambios a lo largo del tiempo y señalar al médico los dos o tres que requieren atención. Este es el caso de uso perfecto para la IA en medicina: no sustituir al médico, sino eliminar la carga cognitiva y dotarlo de superpoderes diagnósticos para que pueda centrarse en el cuidado del paciente.
-
+**[Speaker 1]**: 是啊，他们越需要别人手把手指导，成功的机会可能就越小。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, the more instruction they need, probably the less chance they're going to succeed. Yeah.
 </details>
 
-### Neko 的商业模式与垂直整合优势
+### Neco 的理念与产品体验
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 那么目前公司的管理架构是怎样的？Daniel，你现在是全职担任 CEO，还是以董事长的身份指导业务？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: ¿Y tú gestionas esto activamente como Director Ejecutivo, Daniel, o trabajas a tiempo parcial? ¿Cómo se dividen las responsabilidades?
-
+**[Speaker 3]**: 那么丹尼尔，也许你可以给我们大概介绍一下 Neco，它是什么样的……
+<details><summary>Original English</summary>
+**[Speaker 3]**: So Daniel, maybe you could just give us the overview on Neco, kind of what the
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 我拥有一位无与伦比的联合创始人兼 CEO——**Hjalmar Nilsonne**。他是一位极其出色的技术领袖和连续创业者，负责全盘日常运营。而我作为联合创始人兼董事长，把核心精力聚焦在战略顶层设计、产品哲学、组织文化以及全球扩张布局上。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Tengo un cofundador y socio increíble, Hjalmar Nilsonne, que es el CEO operativo y un auténtico genio construyendo empresas de ingeniería. Yo participo intensamente como cofundador y presidente, ayudando en la estrategia, el producto, la visión y la expansión internacional.
-
+**[Speaker 1]**: 对，还有你是怎么想到这个主意的，对吧？是的，你是怎么产生这个具体想法的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, and how you came, and how you came to that idea, right? Yeah. How did you come to this specific idea?
 </details>
 
-**大卫·弗里德伯格 (David Friedberg)**: 我们来算一笔经济账。每位受检者每年的费用大约是 500 美元（在欧洲约合 299 英镑/欧元）。如果把这个模式推广到全体美国人，全美 3.3 亿人口每年在这项预防扫描上的总支出大约是 1600 亿美元，这只占到目前美国每年近 4.5 万亿美元医疗总开支的 3% 到 4%。你们做过这方面的宏观测算吗？它对降低国家整体医疗赤字会产生怎样的深远影响？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Hablemos de los costos. A unos 500 dólares al año, si todos los estadounidenses se hicieran este escaneo anualmente o cada dos años, representaría entre el 4% y el 8% del gasto médico total de Estados Unidos. ¿Habéis calculado el impacto que tendría esa inversión preventiva en reducir el coste astronómico de los tratamientos hospitalarios tardíos?
-
+**[Speaker 2]**: 我在很久很久以前就开始研究这个领域了。也许先给观众做个快速背景介绍：美国目前将 GDP 的 18% 用于医疗健康，这是目前预算中最大的单一支出项。如果单看心脏病这一项，仅在美国，每年花在这一类疾病上的资金就高达数千亿美元。这简直太疯狂了，光这一类疾病的支出就超过了《财富》前 10 强公司的营收。所以正如我提到的，这是一个极其庞大的问题。
+于是我开始研究方方面面，比如药物——能不能制造出更高效的药物？是不是癌症的问题？我基本上开始追问：到底是什么真正的原因导致了如今这种局面？我觉得最终的结论是，原因有很多，不止一个，但我们看到了几个非常核心的方面。心脏病学或者说心脏健康是一个主要方面，皮肤癌、黑色素瘤是另一个大类。所以有几类主要疾病占比过高。
+但最主要的其实是整体上的慢性病。当你去了解慢性病时，会发现一件很疯狂的事：如果你能及早发现这些问题，它们是完全可预防的，而且处理它们的成本非常低，给患者及其家庭、社区带来的痛苦也很小。所以关键在于，如果你能及早发现问题，其实就没事了。那么问题来了：为什么我们没能及早发现问题呢？原因恰好在于我们没有足够的数据。所以整个医疗健康行业的所有人
+都一致认为，我们必须把医疗从被动治疗转向预防性健康。但紧接着，所有的分歧就从这里开始了——也就是“该怎么做”？我和我的联合创始人亚尔默（Yalmer）的观点是，一切都始于拥有更好的数据。如果你有更好的数据，就能更容易地发现问题；而这本身又让你有机会更早地发现这些问题，从而形成一个改变医疗健康的良性飞轮。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I started researching the space a very, very long time ago. And maybe just as a quick primer for the audience, the US is spending 18% of its GDP on healthcare. It's the single largest line item in the budget right now. And if you take heart disease alone, it's in the hundreds of billions of dollars that are being spent on that disease group alone in the US alone. I mean, it's just insane. It's larger than Fortune 10 companies revenues, just one disease group. So it's, it's a gigantic problem, as I mentioned. And so I started looking into everything from like, you know, drugs to, you know, can you make more efficient drugs? Is it about cancers? And, and basically started like targeting like, what are the, the real reasons why it looks that way? And I think that the, the real conclusion ended up being there's lots of reasons, not one, you know, we see, but we see a few really big ones. Cardiology or heart health is a major one. We see skin cancer, melanoma is being another big one. So there's a few sort of major groups of illnesses that is over representative. But the major one is really chronic disease overall. And the crazy thing about chronic disease, when you read about it, is that if you discover these things early, they're totally preventable and the cost of dealing with them is very small and the suffering for the person, you know, that are having it in their family and community is very small too. So the key thing is if you discover things early, you're actually good. And so then the question is, well, why don't we discover things early? And it, it happens to be that we don't have enough data. So everyone in the entire healthcare industry is in agreement that we have to take healthcare from reactive to preventative health. And, but then, you know, there, now all the disagreement starts, which is how do you do that? And, and our view, my co-founder Yalmer and I, our view is, is really that it all starts with having better data. If you have better data, you're going to be able to discover things much more easily. And that in itself then leads you to have a chance of discovering those things much earlier, which then creates this virtuous flywheel of them changing healthcare.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 答案是极其惊人的。现阶段 500 美元的年费对很多人来说依然是一笔实质性的开销，但我们之所以能够把高精度的全身扫描压低到这个价位，核心秘密就在于**全栈垂直整合（Vertical Integration）**。
-
-传统医疗体系的仪器设备往往由通用电气（GE）、西门子或飞利浦等巨头层层分包制造，中间叠加上医院采购的暴利回扣与繁琐的保险审批流程，做一次全身磁共振或断层扫描动辄需要数千甚至上万美元。而 Neko 坚持自主研发传感器主板、自主编写算法、自建诊所并自行雇佣培训医护人员。
-
-这种高度整合使我们能够彻底砍掉中间商的水分。我们现在的单体诊所从财务模型上看已经实现了**全面盈利**。随着硬件生产规模从千台级向百万台级迈进，我们的单次硬件摊销和运营边际成本还将继续呈现摩尔定律式的断崖式下降。我们坚信，未来的预防性全身健康检查，完全可以变得像手机年费套餐一样普惠可及。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Absolutamente. La gran ventaja de nuestra integración vertical es que diseñamos y construimos todo nosotros mismos: el hardware, el software y la experiencia en la clínica. Eso elimina todos los márgenes abusivos de los intermediarios médicos tradicionales. Hoy en día nuestras clínicas ya son rentables con esa tarifa de 500 dólares al año. Y a medida que escalemos la fabricación de las cabinas y optimicemos la automatización mediante IA, esos costos unitarios seguirán bajando drásticamente. El ahorro que supone detectar a tiempo una cardiopatía o un cáncer antes de que requiera cirugía abierta o quimioterapia hospitalaria de cientos de miles de dólares es monumental para todo el sistema económico.
-
+**[Speaker 3]**: 也就是说，是预测性数据，让你能够对未来不良的健康结果做出预测，并提前纠偏。
+<details><summary>Original English</summary>
+**[Speaker 3]**: So predictive data that allows you to be predictive about future adverse health outcomes and course correct ahead of time.
 </details>
 
-### 美国医疗工业复合体的根深蒂固扭曲
-
-**大卫·弗里德伯格 (David Friedberg)**: 既然经济逻辑如此清晰，那为什么以美国为代表的现有医疗体制会病入膏肓到这种地步？在急诊室缝两针为什么敢收 15,000 美元？生产成本只要 30 美元的胰岛素或普通药物，转手为什么能卖出 20,000 美元的天价？即便一位主治医师年薪只有 20 万美元，为什么门诊看病 8 分钟，保险公司账单上却敢列出 6,000 美元的费用？如果你有幸成为一天的“美国医疗总监”，拥有无上权力，你会开出怎样的改革药方？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Si miras el sistema estadounidense, el costo del servicio en urgencias es de 15.000 dólares por unos puntos. Una medicina que cuesta 30 dólares fabricar se factura a 20.000 dólares. Si un médico gana 200.000 dólares al año, una visita de 8 minutos le cuesta a la aseguradora 6.000 dólares. ¿Por qué está tan roto este complejo médico-industrial y qué harías tú si fueras el emperador de Estados Unidos por un día para arreglarlo?
-
+**[Speaker 2]**: 对，达到那个地步就是终极目标（holy grail）。基本上我们的看法是，要实现这一点，你需要比今天多得多的数据——不仅是在你采集数据的每一种模态中，而且要跨多种模态，并且你需要纵向数据，也就是跨时间维度的数据。如果你拥有多得多的数据，并且是长期积累的数据，你就能以高得多的概率做出那种预测性分析。接着我们就问：好吧，那我们该怎么做呢？
+如果你想想过去 20 年真正发生的事情，最大的创新之一当然是智能手机。我们把越来越多的传感器塞进了智能手机里，因此我们能用上越来越多廉价的传感器和廉价的电子元件。所以我们的想法是：好吧，我们应该能够利用这一点，打造出比以往多得多的传感器。另外一件事——我们起步时还没有大语言模型（LLM）之类的东西，当时还叫机器学习，
+但今天我们称之为 AI——我们应该拥有好得多的智能。如果我们拥有所有这些海量数据集，我们就应该能做出非常好的预测。而且，这显然也和我们在 Spotify 学到的完全一样：我们能够收集的数据越多，就越能为你精准预测下一首该播放什么歌。现在你在医疗健康领域需要做的也是完全一样的事情，只不过显然要跨越多种模态，并且跨越纵向数据集。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, that's, that's the holy grail is to get to that point. And, and essentially our view is that the way you get there is that you need a lot more data than you have today, both from each modality that you gather data, but also across multiple modalities and you need it longitudinally. So you need it over time. So if you, if you had a lot more data and you had it over time, you'd be able to have a lot higher likelihood of doing those kind of predictive analysis. And then what we then said was, well, well, okay, how do we do that? And it so happened to be that if you think about really what's happened in the last 20 years, one of the biggest innovations, of course, is the smartphones. And we've had more and more sensors packed into those smartphones. So there's more and more cheap sensors and cheap electronics that's available to us. So our view was like, okay, well, we should be able to utilize this to build a lot more sensors than what's been able to be built before. And then the other thing, you know, we started pre the LLMs and everything like that, but it was then called machine learning. But today we talk about it as AI. We should have a lot better intelligence. So if we have all these massive data sets, we should be able to make really good predictions about it. And obviously, again, similar to that, this is exactly what we learned with Spotify too. The more data we are able to gather, the better predictions we're able to give you about what song to play next. And so this is exactly the, the same thing that you now need to do in healthcare, but obviously it's across multiple modalities and now across longitudinal data sets as well.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 根本问题在于**激励机制的彻底倒错（Misaligned Incentives）**。现在的医疗保险与医院体系本质上是建立在“按服务项目收费（Fee-for-Service）”的模式之上的。简单来说：你做的检查越多、开的药越贵、病人在重症监护室（ICU）住得越久，医院和相关利益集团赚到的钱就越多。健康的人无法为这个庞大的机器创造利润，只有生病的人才能成为产生现金流的资产。
-
-另一个鲜为人知的致命漏洞在于**商业保险的投保人流动周期**。在美国，平均一名雇员每隔 2 到 3 年就会更换工作，进而更换医疗保险公司。假设 UnitedHealthcare 或 Aetna 今天为你投入 500 美元做预防性筛查，帮你改善了身体指标，防止你在 10 年后突发心肌梗死；但 10 年后你早就跳槽换成了另一家保险公司。换句话说，当期投入预防成本的保险公司承担了费用，而享受节约大笔医疗赔付收益的却是另一家竞争对手！这种极其短视的结算机制，导致没有商业保险机构愿意为长期的预防医学买单。
-
-这也是为什么 Neko 选择绕开错综复杂的传统医保报销体系，直接面向终端消费者（Direct-to-Consumer）。同时，我们坚持将每一年的临床筛查数据进行去标识化汇总，主动向全社会公开发布年度健康白皮书。唯有把透明真实的数据晒在阳光下，让全社会清楚看到早期干预带来的真实生命获益，我们才能倒逼这个僵化的体制走向变革。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: El problema central es que los incentivos están completamente desalineados. Todo el sistema médico tradicional opera bajo el modelo de "pago por servicio" (fee-for-service): los hospitales y las farmacéuticas ganan dinero cuando estás enfermo y recibes tratamientos caros, no cuando te mantienes sano. Además, en Estados Unidos la gente cambia de aseguradora cada 2 o 3 años debido al cambio de empleo. Si una aseguradora invierte hoy 500 dólares en tu prevención, los beneficios financieros de evitar un infarto ocurrirán dentro de diez años, cuando probablemente estés en otra aseguradora distinta. Por eso no existe ningún incentivo económico en el sistema para invertir en prevención a largo plazo. Por eso nosotros fuimos directos al consumidor y publicamos nuestros datos anualmente de manera transparente: para demostrar con hechos que la prevención funciona y cambia vidas.
-
+**[Speaker 3]**: 目前是否有证据表明，这些早期的观察性数据能够影响最终的健康结果？我是说，我能理解这在代谢类疾病上的作用，比如与运动消耗率、血糖和睡眠相关的指标，但最终的纠偏手段通常也就是饮食和运动。还有哪些其他重大疾病的例子，是我们可以提前发现并纠偏的？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Is there evidence today that some of this early observational data can affect ultimate health outcomes? I mean, I can see this working for metabolic conditions, things related like exercise depletion rates and blood sugar and sleep. But ultimately, the correction there is typically diet, exercise. What are some other examples of major diseases that we can kind of identify ahead of the curve, course correct?
 </details>
 
-### 伦敦与斯德哥尔摩人群健康数据对比
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 你们目前在瑞典斯德哥尔摩和英国伦敦都开设了旗舰诊所。在分析这两个完全不同都市的人群数据时，你们观察到了哪些有趣的异同？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Tenéis clínicas en Estocolmo y en Londres. ¿Qué diferencias o patrones habéis aprendido al comparar las poblaciones de esas dos grandes ciudades?
-
+**[Speaker 1]**: 也许还可以顺便向不了解的人解释一下 NICO（Neco）是什么。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And maybe just explaining what NICO is for people who don't know.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 这两座城市的人群生活方式差异非常显著，并在生理指标上得到了直接映射。斯德哥尔摩的人群普遍拥有较高的户外活动习惯、更为均衡的饮食作息以及较低的日常心理压力，因此在血管弹性及心血管基础指标上表现更为优异。
-
-相比之下，伦敦作为一个节奏极快、高压力的国际金融枢纽，受检人群的心血管生物学指标普遍呈现出较高的皮质醇压力特征，微循环阻力较大，动脉脉搏波硬化指标偏高的比例明显更频繁。通过跨区域的大规模多模态数据比对，我们可以极具说服力地向都市人群证实：长期的城市生存压力与生活节律失衡，是如何在器质性病变发生前，就已经在人体的血管与细胞层面上留下了清晰可辨的生理烙印。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: La comparación entre Estocolmo y Londres es fascinante. En Estocolmo vemos una población con estilos de vida más activos al aire libre, mejores hábitos de descanso y niveles de estrés basal más bajos, lo que se refleja en una mejor salud arterial. En Londres, con el ritmo implacable de una metrópoli financiera global, observamos una prevalencia significativamente mayor de marcadores de estrés cardiovascular, rigidez vascular temprana y alteraciones en el sueño. Los datos demuestran de manera irrefutable cómo el estrés crónico urbano deteriora la biología humana mucho antes de que aparezcan los primeros síntomas clínicos.
-
+**[Speaker 2]**: 好，好。也许我先从这里说起，然后再深入细节。简单来说，今天第二代（Gen 2）Neco 的体验是这样的：价格是 499 美元。它是一个从零开始彻底重构的医疗健康体验，垂直整合。从建造我们自己的诊所设施，到聘请我们自己的在职护士和医生，再到制造我们自己的诊断设备以及独立开发所有软件，全都是我们自己做。所以它真的是一个我们从零开始设计的端到端解决方案。
+我们设计它的目标，是创造“你在健康上能投资的最有价值的一小时”。这就是我们的使命，也是我们每天来上班工作的动力。具体体验是这样的：你走进来，通常会做的第一件事就是抽血，我们会检测 53 项血液指标。然后你会进入我们的皮肤扫描设备（skin rig），那里有一套摄像头系统，会在你全身拍摄超过 6,000 张超高分辨率图像，把每一颗痣、每一处病变以及
+你可能有的所有皮疹和红斑都建立索引。接着我们会检查你的心脏和血液循环，检测握力，以及所有那些我们已有充分科学证据表明在评估健康时非常有价值的传统指标。最后，在这场持续约一小时的就诊结束时，你会有一段不受打扰的时间与临床医生面对面交流。在那一个小时内，你们会过一遍所有的检查结果，包括血液检测报告。所以你可以得到一套完整的数据，并在那一小时内和医生一起查看你的各项数值。
+医生会回答你任何疑问。同时，你也会和这位临床医生坐下来，一起查看结果，讨论你在健康方面甚至可能想要改善的地方。这就是我们今天在美国纽约推出的体验。当然，在接下来的几个月里，我们还会在美国更多地方推出。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, yeah. Maybe I'll start there and then we can get into it. So in a very simple way, the experience of Neco today and in Gen 2 is, it's $499. It is a reinvented healthcare experience from the ground up, vertically integrated. We do everything from building our own facilities to having our own nurses and doctors on staff to building our own diagnostic equipment and doing everything on our own on the software side. So it's, it's really kind of an end-to-end solution that we've designed from the ground up. And we designed it with the goal of creating the most valuable hour you can invest in your health. That's the mission that we have. And that's where we're coming to work to do, you know, every day of the, the, every day really at work. The experience is really you come in, the first thing you typically tend to do is that you draw blood from us. So we then measure 53 blood markers. You then go through our skin rig where we have a camera system that takes over 6,000 super high-res images across your body, where we index every mole and lesion and all of the possible rashes and rednesses you may have as well. That gets indexed. We then look into your heart and blood circulation. We look at grip strength, all those sort of traditional markers that we have very good scientific evidence are valuable indicator as you think about sort of health. Then at the end of this visit that lasts for about an hour, you get uninterrupted time with a clinician. And you go through all of the results, including the blood works during that hour. So you have a complete set where you can go through your values within that hour with your doctor. And the doctor will answer any questions you may have. But you will also with that clinician, sit down and go through results, you know, about things you may even want to improve as well when it comes to your health. So that's the, that's the experience that we're launching with today in New York, in the US. And obviously we'll, we'll launch in many more places across the United States over the next coming months.
 </details>
 
-### 穿戴设备与临床级多模态扫描的互补性
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 很多人手上戴着 Apple Watch，手指上戴着 Oura Ring 或 Whoop 手环。你们未来是否打算自己推出 Neko 品牌的穿戴式硬件？你如何看待穿戴设备与你们全身扫描舱之间的关系？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Mucha gente usa Apple Watch, Whoop o anillos Oura hoy en día. ¿Tiene sentido que Neko cree sus propios dispositivos portátiles o cómo encajan con vuestra cabina de escaneo?
-
+**[Speaker 3]**: 那关于提前发现问题呢？因为我听说过其他一些公司，比如 One Medical、Forward。以前也有过一些尝试，想打造这种整合中心，让你进去用他们自己的仪器做预防性体检。我想我以前听过类似的论点。丹尼尔，你们发现了哪些过去没见过的新颖之处？
+<details><summary>Original English</summary>
+**[Speaker 3]**: And just the identification of things ahead of the curve? Cause I, I've heard of other, there was a one medical, there was Forward. I mean, there were a few other kind of attempts at making these integrated centers where you go in and get preventative checkups with their own instrumentation. And, and I think I've heard the thesis a little bit before. What have you identified that may be novel, Daniel, that we, that we haven't seen in the past?
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 我们非常推崇这类消费级穿戴设备。但我们自己**绝对不会去重复造轮子做手环**。
-
-两者的定位是高度互补的。消费级穿戴设备的核心价值在于“连续的高频趋势监测（Continuous Trends）”——比如你每晚的睡眠分期、静息心率变异性（HRV）以及每日步数。但受限于体积、电量和传感器原理，穿戴设备无法提供深度的临床级诊断依据。你不可能指望一块手表能看清你后背微米级的恶性黑色素瘤，也不可能测出深层内脏脂肪分布或全身动脉管壁的精准硬化常数。
-
-Neko 提供的是“**极高分辨率的年度黄金基准线（High-Resolution Annual Baseline）**”，而穿戴设备则是“日常的纵向高频脉搏”。两者结合，才能构成对一个人健康全景的完整数字孪生（Digital Twin）。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Me encantan esos dispositivos, pero nosotros no tenemos ninguna intención de construir hardware portátil. Cumplen propósitos distintos y complementarios. Los wearables son fantásticos para capturar tendencias diarias de alta frecuencia: cómo dormiste anoche, tu variabilidad de la frecuencia cardíaca (HRV) o tus pasos. Pero un reloj no puede medir la rigidez de tus arterias con precisión clínica ni hacer un mapeo dermatológico submilimétrico de tu cuerpo entero. Neko proporciona la línea base de alta resolución y grado clínico una vez al año, y los wearables complementan ese cuadro con el seguimiento diario.
-
+**[Speaker 2]**: 我觉得首先最重要的一点是，正如我提到的，我们在 2018 年就创办了这家公司，所以它已经存在了八年。我们已经完成了超过 10 万次扫描。我们实际上每年都会发布数据，刚刚发布了第三年的年度数据调研报告，梳理了我们会员的健康结果。在我们的会员中，大约有 1% 的人存在未确诊的严重潜在健康问题，被我们发现了。
+当然，好消息是我们的许多会员都很健康，我们只是在讨论如何改善他们当前的健康状况。正如你准确指出的，其中很大一部分最终都围绕着压力、饮食、睡眠这些方面。但我们现在连续三年做这些研究后，发现的最令人鼓舞的事情是：健康状况最差的人，恰恰是改善幅度最大的人。事实证明，能够清晰、直观地了解自己目前在健康旅程中所处的位置，
+并且有一位临床医生坐下来为你解释现状和可能的补救措施，这会成为促使人们开始改善生活方式的巨大推动力。我们看到有些会员在参加 Neco 体检并把健康放在首位后，从一年前还在抽烟变成戒了烟。当然，我们也看到患有严重潜在疾病的人，从发现问题到接受治疗，最终整体健康状况大大改善。所以这涵盖了各个层面。但我给你举一个非常具体的例子，以皮肤科为例：今天在 Neco 体检的普通人，平均有 950 颗痣。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I think first and foremost, the important thing to mention is, as I mentioned, we started this in 2018. So this company's been around for eight years. We've done more than 100,000 scans already. So we've actually published data every year. So we've just published our third year data survey where we go through the health outcomes that we have across our members. And around 1% of our members have a serious underlying medical situation that is undiagnosed that we discover. So, you know, again, the, the good news is many of our members are healthy and we're just talking about improving their current health status. And as you correctly pointed out, a lot of that ends up coming around stress, around diet, around sleep and those things. But the most encouraging thing we're finding now, as we've done these studies for three years in a row, is that the people with the worst health status are the ones that are improving the most. So it turns out that this ability of, of having a clear visual understanding of where you are in your health journey currently today and having a clinician that sits down with you explaining the, the situation and possible remedies to that is a huge benefactor for getting people to start improving things around lifestyle. So we've seen members that have gone from a year where they've been smoking to not smoking as part of then having to do this Neco and prioritizing their health. We've obviously seen people with severe medical underlying illnesses that have gone from discovering those and then treating them and having much better overall health as a result. So it's really kind of all across the base. But I'll give you a very concrete example. So take dermatology as a great example. The average person at Neco today has 950 moles.
 </details>
 
-### 人工智能演进：模型前沿、算力定律与安全边界
-
-**大卫·弗里德伯格 (David Friedberg)**: Daniel，让我们把视野稍微拉宽一些，聊聊整个科技行业以及目前处于风口浪尖的人工智能。你如何看待前沿基座模型的发展趋势？目前关于大语言模型是否即将撞上算力或数据墙的争论不绝于耳，你对此有何见解？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: Daniel, ampliando el foco a toda la industria tecnológica: ¿cómo ves la evolución de la inteligencia artificial en este momento? Hay mucho debate sobre los modelos de frontera, si estamos llegando a un límite de escala o hacia dónde se dirige el futuro. ¿Cuál es tu perspectiva?
-
+**[Speaker 3]**: 普通人平均有 950 颗痣？
+<details><summary>Original English</summary>
+**[Speaker 3]**: The average person has 950 moles?
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 很多人在讨论 AI 时往往过度关注单一的基准测试分数。但根据我的观察，真正的核心关键始终在于**计算总量的规模定律（Compute Scaling Laws）**。
-
-让我惊讶的是，很多人似乎还没有充分意识到模型训练与推理背后的总算力消耗对模型能力涌现的决定性作用。如果一个系统调动了 10 万张先进图形处理器（GPU）进行海量合成数据微调与深度推理链（Chain-of-Thought）强化学习，它所展现出的推理深度和逻辑稳健性，是那些轻量级模型完全无法企及的。
-
-同时，我们正在从单一文本模式加速迈向**真正的原生多模态（Native Multimodal）与环境语音交互（Ambient Voice）时代**。在不久的将来，人机交互的范式将被彻底颠覆。你不再需要对着键盘打字，你可以随时随地与能够实时观察周围环境、理解多模态传感器信号的超高智力系统进行自然流畅的语音对话，而医疗诊断、科学发现等垂直深水区将成为这项技术释放最大社会价值的主战场。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Creo que muchas veces la discusión pública se pierde en detalles superficiales. Para mí, la métrica fundamental sigue siendo el volumen total de cómputo invertido en el entrenamiento y en el tiempo de inferencia. Cuando despliegas 100.000 GPUs optimizadas para razonamiento continuo y datos sintéticos avanzados, las capacidades emergentes son asombrosas. Además, la transición hacia la voz ambiental y el procesamiento multimodal nativo cambiará por completo la interfaz de usuario: interactuar con la IA de manera fluida y conversacional en tiempo real se convertirá en la norma. Y las ciencias aplicadas, como la biología y la medicina, serán las grandes beneficiarias de esta capacidad de cálculo.
-
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yes.
 </details>
 
-### 开源与闭源 AI 的竞争格局
-
-**大卫·弗里德伯格 (David Friedberg)**: 那么在开源（Open Weights）与闭源（Proprietary API）AI 模型的路线之争上，你持有怎样的立场？
-
-<details>
-<summary>Original English</summary>
-
-**David Friedberg**: ¿Y cuál es tu postura respecto al debate entre la inteligencia artificial de código abierto frente a los modelos propietarios cerrados?
-
+**[Speaker 1]**: 这太疯狂了。我猜这里的关键是，其中有一定比例是你肉眼看不出来的，它们是人眼无法察觉的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: That's insane. Some percentage you can't tell, I guess, is the punchline here. They're like not detectable by the human eye.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 回顾整个计算机工业的技术演进史，开放生态与封闭体系始终处于一种既博弈又共生的动态平衡之中，比如 Linux 与 Windows、Android 与 iOS。历史从未出现过非此即彼的绝对零和结局。
-
-开源模型对于保障全球技术民主化、防止寡头技术垄断、激发开发者社区的底层创新以及保障国家级技术主权至关重要。但与此同时，前沿尖端模型的研发需要动辄数百亿美元的基础设施资本开支与极其严密的国家安全审查边界。
-
-我认为两者的共存不仅不可避免，而且对生态系统的长远健康大有裨益。前沿闭源实验室不断推高智力上限的天花板，而开源社区则以极快的速度跟进，将成熟的技术架构普惠到千行百业的每一个应用边缘。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: La historia de la tecnología siempre ha sido una danza pendular entre lo abierto y lo cerrado: Linux coexistiendo con Windows, o Android con iOS. No creo que vaya a haber un ganador único. El código abierto es esencial para la soberanía técnica, la privacidad y la innovación descentralizada de los desarrolladores. Al mismo tiempo, los laboratorios propietarios que invierten decenas de miles de millones en supercúmulos de cómputo seguirán empujando la frontera absoluta de la inteligencia artificial. Ambos modelos coexistirán y se retroalimentarán mutuamente.
-
+**[Speaker 2]**: 嗯，如果你真的把全身皮肤仔细检查一遍，你会惊讶地发现自己有多少颗痣。当然，个体差异很大，有些人有好几千颗，有些人有 500 颗。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, if you really went through your skin, you'd be surprised how many you'd find. I mean, it's a big dispersion. Some have, you know, many, many thousands and some of them have 500.
 </details>
 
-### 播客生态的开放性与平台化演变
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 谈到开放生态，Spotify 作为全球最大的音频流媒体巨头，同时也是全球播客消费的核心分发平台。但行业内始终存在一种争论：究竟是应该坚持传统基于 RSS 的开放分发协议，还是应该像 YouTube 或某些应用那样，把内容和受众锁在自己的专属围墙花园之内？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Hablando de sistemas abiertos, Spotify es un gigante indiscutible en la distribución de podcasts. Pero siempre hay debate sobre si los podcasts deben seguir basados en estándares abiertos de RSS o si plataformas como Spotify y YouTube deben crear ecosistemas cerrados. ¿Cuál es vuestra visión sobre el futuro del podcasting?
-
+**[Speaker 3]**: 这显然是 AI 的绝佳应用场景。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Perfect AI application for AI, obviously.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: Spotify 从创立的第一天起，就坚决拥抱开放标准。直到今天，无数创作者依然是通过标准开放的 RSS 协议，使用我们的托管工具将节目一键分发到全球所有其他播客客户端。
-
-我们从来没有把自己视作封闭的垄断孤岛。我们的核心哲学在于：创作者拥有自由选择的权利。如果你希望使用开放协议全网分发，我们提供最强大的开放支持工具；如果你希望利用 Spotify 的原生交互能力——比如高清视频播客、即时评论互动、精准动态广告变现和粉丝付费订阅——我们便为你提供超越传统 RSS 限制的下一代沉浸式平台体验。
-
-开放标准保证了生态的自由与多样性底线，而平台级创新则探索了用户体验与商业变现的上限。这两者从来都不是非黑即白的对立面。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: En Spotify siempre hemos creído firmemente en los estándares abiertos. A través de nuestras plataformas de creadores permitimos que los podcasters distribuyan sus contenidos a cualquier otro lugar mediante RSS abierto. Creemos que ambos mundos pueden y deben coexistir. El estándar abierto garantiza la libertad y la universalidad del medio, pero si los creadores quieren monetizar mejor, tener video interactivo, encuestas o comentarios en tiempo real, nosotros les brindamos esa infraestructura avanzada dentro de Spotify.
-
+**[Speaker 2]**: 没错。你想想在一次正常的门诊中，医生有多大可能把你身上的 950 颗痣全部检查一遍？这是不可能发生的。通常在正常看病时，你可能会说“你看，我这儿有颗痣”，或者医生看到后说“嘿，我们来看看那颗痣，它看起来有点怪”，然后他们拿出工具检查。如今他们通常有软件来检测这颗痣，用相机在许多不同频率下拍摄，从而发现这颗痣的大小、纹理等等。我们做的正是这件事：我们首先有一个 AI 系统来标记潜在的风险因素，然后由人类临床医生逐一复核。如果到那一步我们真的发现了什么，我们还有多位在职的资深皮肤科专家，再次复核这些结果。这还只是一次就诊中发生的事情。
+但现在假设我们有多次就诊的数据：也许某一年我们其实什么也没发现，但由于我们把每一颗痣都编目并建立了索引，我们现在就可以在纵向上把它们从一年到下一年进行对比，看看它是否正在异常生长。你想想，哪怕是世界上最顶尖的医生，也不可能记住你的某颗痣去年长什么样。所以回到你的观点，这正是 AI 的完美应用，对吧？
+但我们认为，这更是未来医疗健康应有的完美形态：它应该无缝地结合 AI 和优秀的临床医生，提供出色的整体体验。这基本上就是我们在 Neco 努力在做的事情。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly. So if you think about it across a normal doctor's visit, how likely is it that that doctor will check out all the 950 moles that you may have? It's not going to happen. So normally what happens in a normal doctor visit would be you may say, look, I have a mole or the doctor sees, hey, let's take a look at that mole. It looks a little bit funky. And then they bring out their, their tool where they inspect it. They usually these days have a software that checks against whether this mole, they take a camera across many different frequencies to then discover both the, the size of this mole, but also the texture of the mole and so on and so forth. We literally do that. And we first have an AI system that flag possible risk factors. And then we have a human clinician that then goes through and reviews those as well. And should we even at that point find something? We then have expert dermatologists on staff, multiple of them, that then also reviews that results. So that's just one indicator of like what happens in one visit. But let's now presume the scenario that we'd have multiple visits and maybe one year, it's actually, we don't discover anything. But because we've catalogued and indexed every single one, we can actually now in a longitudinal base, look at them from one year to the next year. So it may be growing abnormally. These are things that if you think about it, even the best doctors in the world can't possibly remember how your mole may have looked like from one year to another. So again, back to your point, this is a perfect application of AI, right? But we look at this as like, this is a perfect application of how healthcare should look like. It should seamlessly be both AI and amazing clinicians in a great package experience. So that's essentially what we're trying to do with, with Neco.
 </details>
 
-### 早期创业经历与 Stardoll 岁月
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: Daniel，回顾你的个人经历，你在二十出头的时候还曾在 **Stardoll** 担任过高管，经历过早期的互联网摸索。回首当年那段经历，你学到的最宝贵教训是什么？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Mirando hacia atrás en tu carrera, cuando tenías 20 o 22 años trabajaste como CTO o asesor en Stardoll y otras empresas antes de Spotify. ¿Qué lecciones fundamentales aprendiste de esos primeros años como joven tecnólogo?
-
+**[Speaker 3]**: 太棒了。丹尼尔，你现在是作为 CEO 亲自在运营这家公司吗？还是兼职参与？
+<details><summary>Original English</summary>
+**[Speaker 3]**: That's great. And are you actively running it as CEO, Daniel? Or are you operating part-time? Yeah.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 那些早期的实战经历是极其残酷却无价的财富。在 Stardoll 期间，面对数千万狂热的年轻用户涌入，我亲身体会到了什么叫真正的系统高并发瓶颈与产品网络效应。
-
-但我学到的最核心的一课，其实是关于**产品与用户的同理心（Empathy）**。作为一个年轻的技术狂热分子，你很容易陷入纯粹的技术执念中，认为写出最优雅的代码就等于成功。然而现实会狠狠给你上一课：技术的唯一价值在于它究竟以多低的门槛、多优雅的交互，解决了真实世界中普通人的真实痛点。无论当年的音乐流媒体，还是今天的 Neko Health 全身预防扫描，底层的逻辑如出一辙：把极其复杂的技术和工程留在看不见的冰山之下，把极致简单、直观且充满人文关怀的体验交付给用户。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Aprendí que la tecnología en sí misma no es nada si no está al servicio de una experiencia de usuario transformadora. Cuando eres joven e ingeniero, te enamoras de la arquitectura del código o de la infraestructura técnica. Pero en Stardoll y en las primeras empresas aprendí que la clave de cualquier producto exitoso es la empatía humana: cómo hacer que algo enormemente complejo por detrás se sienta completamente invisible, mágico y sencillo para el usuario final. Esa misma filosofía es la que aplicamos en Spotify y la que ahora guía cada detalle en Neko Health.
-
+**[Speaker 2]**: 不是。和现在 Spotify 有两位出色的 CEO 一样，我有一位很棒的联合创始人兼合伙人亚尔默，他才是 Neco 真正的缔造者。大部分工作都是他在做，尽管我现在坐在这里把大部分功劳都揽在了自己身上。但没错，他才是真正的核心大脑。
+<details><summary>Original English</summary>
+**[Speaker 2]**: No. So similar to Spotify these days where I have two great CEOs. I have an amazing co-founder and partner, Yalmer, who's really the brainchild of Neco. And he's the one who's doing most of the work, even though I'm sitting here and taking most of the credits at this point. But yeah, he is the real brain.
 </details>
 
-### Neko Health 扩展计划与全篇结语
-
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 那么对于我们广大收听节目的听众，如果大家想要预约 Neko Health 的全身扫描，目前应该去哪里？你们在美国有具体的落地开设计划吗？
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Para todos los oyentes que nos están escuchando y quieran experimentar el escaneo de Neko Health, ¿dónde pueden apuntarse? ¿Cuándo estaréis disponibles en Estados Unidos?
-
+**[Speaker 3]**: 太好了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Great.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 大家可以直接访问 **Nekohealth.com**，加入我们的全球候补名单（Waitlist）。
-
-我们在欧洲目前依然处于供不应求的状态，数万人正在排队预约。但让大家感到振奋的是，我们目前正在全力筹备进军美国市场。我们在纽约市的休斯顿街（Houston Street）已经选定了第一家美国旗舰诊所的地址，施工与审批正在紧锣密鼓地推进中。在接下来的 12 到 24 个月内，我们不仅会正式点亮纽约诊所，还将陆续向美国更多核心城市全面铺开。
-
-<details>
-<summary>Original English</summary>
-
-**Daniel Ek**: Cualquiera puede visitar Nekohealth.com e inscribirse en nuestra lista de espera. Actualmente tenemos una gran demanda acumulada en Europa, pero nos estamos preparando activamente para expandirnos a Estados Unidos en los próximos 12 a 24 meses. Ya hemos elegido la ubicación de nuestra primera clínica en Nueva York, en Houston Street. Estamos muy emocionados de traer este nuevo paradigma de salud preventiva a Norteamérica.
-
+**[Speaker 1]**: 你知道最让我震撼的是什么吗？它的费用太便宜了，只要 499 美元。另外还有 Function Health 和 Superpower 这两项很棒的服务，大概 350 到 400 美元，他们只做血液检测。但如果我们看看支出情况——现在医疗健康排第二，社会保障排第一，而增长最快、你最“喜欢”的利息支出就要超过我们的医疗健康支出了。如果让每个美国人每年或每两年来这里做一次检查，只需要我们医疗总支出的 4% 或 8%。
+我很好奇，你预计人们会每年做一次，还是每两年做一次？如果每个美国人每年、每两年，甚至每三年（那样只占我们预算的 2%）都做一次这样的检查，你认为这会对未来的预算和支出产生什么影响？你们做过这类测算吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You know what I'm struck by? The cost of this is so cheap, $499. You also have function health and superpower to other great services, about 350, 400. They just do blood work. But if we look at the spending, right, and it's right now, it's healthcare number two, social security number one, and fast, your favorite coming up is the interest payments. Freiber will overtake our healthcare spend. You could actually have folks come to this every year or every other year for four or, oh, every American, four or eight percent of the cost of the total we spend on healthcare. And I'm, I'm curious, is this something you expect people to do yearly or something every other year? And what impact do you think an investment of every American getting this done every year or every other year, or maybe every three years even, which would be down to 2% of our budget? What impact would that have on the forward-looking budget and the forward-looking spend? And have you done those kind of calculations?
 </details>
 
-**杰森·卡拉卡尼斯 (Jason Calacanis)**: 纽约休斯顿街，那可真是个传奇的好地方。当年很多伟大的先锋工作室就在那附近。非常祝贺你们取得的卓越进展。所有人请记住访问 Nekohealth.com 并注册候补名单。Daniel，非常感谢你今天的坦诚分享，期待下次再会。
-
-<details>
-<summary>Original English</summary>
-
-**Jason Calacanis**: Sí, eso es genial, justo en Houston Street, una zona con tanta historia. Enhorabuena por todo el éxito, Daniel. Visiten Nekohealth.com y regístrense en la lista de espera. Muchas gracias por acompañarnos, nos vemos la próxima vez. Adiós. Voy a apostarlo todo.
-
+**[Speaker 2]**: 是的，我们当然有自己的看法，但我觉得现在下结论还为时过早。所以我不想坐在这里说我们已经确切知道会发生什么。不过我们确实建议会员尽量每年做一次。我通常这样打比方：今天我们大多数人都会尽量每年看一次牙医，但出于某种原因，我们大多数人却不做年度全面体检。所以对我来说，这应该像看牙医或做其他日常保健一样成为常态，而且它应该是一种很棒的体验。
+正如我所说，我们在这里真正践行的使命，就是努力创造“你在健康上能投资的最有价值的一小时”。我们知道很多人都很忙，所以我们想极度高效地利用大家的时间。其实，如果你没有什么问题要问，只是想完成检测并拿结果，大概 30、40 分钟就能搞定。所以我们谈论的并不是要花很多时间。当然，500 美元对很多人来说依然是一笔不小的钱，
+但我确实认为，如果你负担得起，这是一笔非常值得的投资。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I mean, look, we obviously have a view, but I think it's too early to say. So I don't, I want to sit here and say that we know conclusively what will happen. But I think that the, what we do recommend our members is to try to do this on an annual basis. And the way I kind of make this analogy is most of us today are trying to go to a dentist on a yearly basis. For some reason, we don't do an annual health checkup, most of us, on an annual basis. So for me, this, this should be as, as regular as going to the dentist or doing anything else like, and it should be an amazing experience. This should be, you know, again, as I said, what we're really doing is a mission here is, is trying to create the most valuable hour you can invest in your health. And, and, you know, we know a lot of people are busy, so we want to be brutally efficient with people's time. So you can actually, if you don't have any questions and you're just interested in really doing the test results, you can probably get by in 30, 40 minutes and do it. So we're not talking about a lot of time to do that. And obviously, $500 is still a lot of money for people. But I do think it's a great investment if you can afford it to do.
 </details>
 
-**丹尼尔·埃克 (Daniel Ek)**: 感谢大家，再见。
+**[Speaker 1]**: 创业通常意味着要同时应付一堆不同的服务，只为了看起来像一家正规公司。现在不用了。有了 Northwest Registered Agent，你可以在一个地方获得完整的企业身份：商业地址、域名、网站、电话号码等等，而且从第一天起就内置隐私保护。不要在那些可以从 Northwest 免费获取的服务上花几百甚至上千美元了。立即访问 northwestregisteredagent.com/AllInFree，开始使用免费资源打造你的企业吧。
+那 500 美元，你们是每次就诊都亏钱还是刚好盈亏平衡？然后利润是来自后续的增值服务吗？给我们讲讲这里的经济模型，以及它将如何运作。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Starting a business usually means juggling a bunch of different services just to look legit. Not anymore. With Northwest Registered Agent, you get a complete business identity all in one place. A business address, domain, website, phone number, and more. With privacy protection built in from day one. Don't spend hundreds or thousands on services you can get from Northwest reprieve. Visit northwestregisteredagent.com/AllInFree and start using free resources to build your business today.
+That $500, you lose money on every visit or break even? And then like there's some profit that comes from maybe the upsells? Take us through the economic model here and then how that will work.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 在美国这个如此失灵的“保险工业复合体”下。
+<details><summary>Original English</summary>
+**[Speaker 1]**: With the insurance industrial complex as dysfunctional as it is here in America.
+</details>
 
-**Daniel Ek**: Hasta luego. Adiós.
+**[Speaker 2]**: 是的，垂直整合的好处在于我们能够自己制造所有东西，这意味着我们也能以相当大幅度的方式削减成本。所以在每年 500 美元的定价内，我们的单位经济效益是正的。我们今天已经在运营的诊所就已经实现了盈利。所以我们认为这是一个很好的切入价格，因为它能为人们提供极高的价值。但由于所有事情都是我们自己做的，我们依然能够让它在经济上可行，
+从而打造出一门好生意，并能够继续成长和投入，把这种服务推广到更多地方。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, well, so the benefit of of being vertically integrated is that we've been able to build, you know, everything ourselves, which means we can also cut costs in a pretty dramatic way. So within that five hundred dollars a year, we are, the unit economics are positive. And we have clinics today that are profitable that we're operating already today. So so we think this is a good price point to enter in because it's a great value for people. But because we do all the things ourselves, we're able to still make this, you know, economically viable for us to to create a great business and to be able to grow and invest in that business so that we can spread it to more places as well.
+</details>
 
+**[Speaker 3]**: 那么丹尼尔，你是全神贯注于这个项目，还是也在做其他事情？
+<details><summary>Original English</summary>
+**[Speaker 3]**: So Daniel, are you focused exclusively on this project? You have other stuff you're working on?
+</details>
+
+**[Speaker 2]**: 我并没有把全部精力只放在这一个项目上，但它显然是我花大量时间的事情之一，而且理应如此，因为这是世界上最大的问题之一。但我依然在 Spotify 花时间，我是那里的执行董事长，所以它依然是我的“孩子”，尽管我不再参与日常运营。此外，我们通过 Prima Materia 还拥有其他几家公司——这是我与你之前提到的沙克一起创办的公司，我们真正想做的就像我之前说的那样，
+就是如何将这份幸运传递下去，几乎就像是成为你能找到的最棒的联合创始人。这就是 Prima Materia 的愿景。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I'm not exclusively focused on it, but it's obviously one of the things that are taking a lot of my time and rightfully so. It's one of the biggest problems in the world. But I'm still spending time with Spotify. I'm exec share there. So that's still, you know, my baby, even though I'm not involved in it on an everyday basis. And we have a few other companies with Prima Materia, which is a company I I created together with Shaq that you mentioned earlier, where we're trying to really do, you know, what I mentioned before, which is like, how do we how do we pay it forward and kind of almost be like the greatest co-founder you could possibly find? That's that's what the ambition of Prima Materia.
+</details>
+
+### 美国医疗体系的结构性问题与数据规模
+
+**[Speaker 3]**: 医疗健康这件事真的让我很困惑。我看了看现在美国民众在生活负担能力上最大的几个问题：买房、应对教育成本，然后医疗健康成本就是前三大之一。我觉得我们可以通过调整某些被扭曲的市场激励机制来解决教育成本和住房成本，但医疗健康要复杂得多。当你审视美国医疗体系时，除了预防性护理之外，在医院里治疗病人的成本——
+比如，为什么在急诊室缝几针要花 1.5 万美元？为什么一种制造成本只要 30 美元的药要卖 2 万美元？为什么医生一年赚 20 万美元，但医生给我看病 8 分钟，我的保险公司却要支付 6,000 美元？我是说，在你看来，除了提前解决那些积重难返的问题之外，美国医疗体系在结构上到底出了什么问题？
+如果你能当一天的“美国皇帝”，想做什么都可以，你认为我们还缺少哪三件最关键的事情——也许 Neco 目前不一定能解决，但你建议我们去修复的？
+<details><summary>Original English</summary>
+**[Speaker 3]**: The healthcare thing really perplexes me. I kind of look at the the biggest issues for affordability for people in the U. S. Right now, it's, you know, buying a home, dealing with your educational costs, and then healthcare costs is one of the top three. I feel like we can solve education costs and we can solve home costs with certain market incentives that have been distorted. But healthcare is much more complex. As you look at the U. S. System, beyond just kind of preventative care, the cost for servicing patients in a hospital, like, why is it fifteen thousand dollars to get stitches at an E. R.? You know, why is it twenty thousand dollars to get a drug that costs thirty bucks to make? You know, why, when the doctor is making two hundred grand a year, does the doctor seeing me for eight minutes cost my insurance company six thousand dollars? I mean, what is going on from your view that extends beyond like get in front of all of the catch-up problems and so on? But what's structurally going on with the healthcare system in the U. S.? And if you were emperor of the U. S. For a day and you got to say you could do anything you wanted, what are the top kind of three things that were missing that maybe Neco doesn't necessarily address today, but are kind of things that you would recommend we fix?
+</details>
+
+**[Speaker 2]**: 嗯，再说一次，我绝对不是美国医疗体系的专家。但对我来说，这就像“告诉我结果，我就能指出背后的激励机制”——这是那些经典问题之一。如果你现在真的仔细想想，整个体系是建立在——而且整个医疗体系也是围绕着——我们当年应对传染病的那个时代而建立的。医疗体系就是那样建立和运转的。所以所有的激励机制都围绕着那一点，这意味着只有当出现大量症状时，我们才会对你进行急性治疗。
+所以我们必须走向预防性的医疗体系，这意味着它必须比今天着眼于长远得多。我举一个现存的问题：因为通常你的医疗保险是与你的工作以某种形式绑定的，而平均每份工作的任职时间并不长，这意味着你可能在一家雇主那里只待两三年就跳槽了。当你跳槽时，你的保险公司也跟着换了。那么问题来了，如果你是那家保险公司，你会去投资一个
+可能需要 10 年、15 年或 20 年才能收回成本的项目吗？这些就是激励机制方面的问题，比如：我们该如何看待那些可能要到 10 年、15 年、20 年后才见效的投资回报率（ROI）？又由谁来承担这些投资？这些都不是容易回答的问题，我也不敢说自己拥有所有答案。但我们正尝试做的一件事，就是努力把成本降下来，这样就不需要保险行业或雇主抱着“数据寥寥无几，指望 20 年后回本”的心态去投机性地投入数百万美元。
+我们的看法是：如果我们把成本降下来，它可能不需要 100 万美元，而是——我随便说个数字——几万美元。即使回本时间还是 10 年或 20 年，我认为大家采用它的意愿和可能性也会高得多。其次，我们显然还在努力向这个体系中加入更多数据。
+如果我们有更多数据，那么借助这些多模态纵向数据集，我们就更有可能真正看清这些措施随时间推移的实际效果。顺便说一句，这也是为什么我们投入精力每年发布我们发现的数据，这样人们就能看到整个 Neco 人群的整体变化——这也很酷，因为通常在医疗体系中，数据都是高度特定于单个国家的，对吧？而这是少数几家
+虽然还不是全球性、但至少一上来就跨多国体系的医疗公司之一。所以这也非常有趣，比如：我们在英国发现的情况，和美国有哪些相似或不同之处？这将会非常精彩。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I I mean, again, I'm definitely not an expert on the U. S. Healthcare system. But for me, it is like the show me the outcome, I'll show you the incentive. It's it's one of those classical problems. And if you really, really think about it at the moment, the entire system is predicated on and the healthcare system was built around a time when we were dealing with infectious disease. That was how the healthcare system was built and and dealt with. So all the incentives are really around that, which means we're fixing you acutely when there's massive amounts of symptoms. So where we have to go is we have to go to the healthcare system being preventative. That means it has to be way more long term today. So I'll just mention one of the problems that exists is because normally your healthcare is tied to your employment in in one shape or form, and because the average tenure of your employment is not that very long, it means that you may have only two, three years at one employer, and then you switch. And when you switch, you switch insurers too. So one of the questions then, if you're that insurer, should you invest in something where the payback time may be ten or fifteen or twenty years to do that? Those are just some of those sort of incentive things, like, how do we how do we look at the R. O. I. Of some investments that may be ten, fifteen, twenty years into the future? And who takes those investments? These are not easy things to answer, and I don't claim to have all the answers to them. But one of the things we're trying to do with that, because we're just trying to bring the cost down so that the R. O. I. Doesn't have to be that we we have to invest or the insurance industry have to invest or employers have to invest millions of dollars speculatively, hoping to get it back in twenty years' time with very little data. So our view is like, if if we lower it, so it may may not be a million dollars. It may be, you know, I make it up, tens of thousands of dollars. Even if that payback time was ten or twenty years, I I think that there will be a higher propensity and likelihood for a pickup on that. And then the second thing we're trying to do, obviously, is we're trying to add more data to the system. And if we had more data, then it's much more likely with these multimodal longitudinal data sets to be able to kind of actually see, well, what's the efficacy of these things over time? This is also part of the reason, by the way, why we are investing in in releasing our data every year of what we're finding, so that people can see, okay, well, what happens both on an aggregate Neco population, which is also super cool, because normally in healthcare systems, you they're very country specific, right? Like, and and so this is one of the few healthcare companies that are are it's not global, but at least multi-country systems straight away. So that's also super interesting. Like, what are we finding in the U. K. That may or may be similar or dissimilar to the U. S. That's going to be super.
+</details>
+
+**[Speaker 1]**: 你们在斯德哥尔摩和英国之间发现了什么差异？我可以猜一下，我猜瑞典人健康得多，而英国可能心血管疾病和糖尿病更多。对，就是这两项。弗里德伯格（Friedberg），如果我说得对的话你告诉我，这两项是不是医疗支出中最大的两项？我想糖尿病排第一。我可能说错了，但心血管疾病和糖尿病似乎是两大支出项。那么你们在这两个人群之间学到了什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What did you find between Stockholm and the U. K.? I mean, I can take some guesses, but I'm guessing people in Sweden were much more fit in the U. K. You probably had more cardiovascular disease and diabetes. Yeah, and those are the two. I believe, you tell me if I'm right, Friedberg, aren't those like the two biggest spends in terms of healthcare spending? I think diabetes is number one. I could be wrong, but cardiovascular diabetes seems to be the big two. So what did you learn between the two populations?
+</details>
+
+**[Speaker 2]**: 嗯，现在确实还很早期，而且基数依然相对较小，正如我之前提到的，目前是 10 万次扫描。所以我不知道我们是否已经准备好去谈论人群层面的健康结果。但随着 Neco 的成长，我想我们会的，而且那会非常酷。此外，我们今天已经在开展大量临床试验了：我们已经完成了 4 项，有 2 项正在进行，还有另外 4 项即将启动。所以我们也在围绕我们今天已经拥有的以及明天将收集的更多数据集，与科研界展开深度合作。
+我想说的是，对于科技界的人来说，医疗健康体系中实际存在的数据量其实并不大——数据集并没有那么庞大，这才是最疯狂的地方。因此我认为可以相当稳妥地说，如果我们能把可用数据量扩大 10 倍甚至 100 倍，我们就能从中得出极其有趣的结论，不仅是对 Neco，而且是对整个医疗健康体系。这正是我们下的赌注。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I I mean, it's really early and it's still on relatively small base. It's a hundred thousand scans, as I mentioned before. But I I so I I don't know that I think we're ready to speak about sort of population level health outcomes. But as we grow in Neco, I I think we will, and and that's going to be super cool. And then, you know, we're we're already today doing lots of clinical trials. We've done four already. We have two underway. We have another four we're going. So we're partnering with the research community as well, deeply around these data sets that we already have today and that we will gather more on tomorrow too. And I think my my point with all of this is really just to say, look, we actually, it's for for for people in tech, the amount of data that exists in the healthcare system is actually not as the data sets are not that large. That's the crazy part. And so, you know, I I think it's a pretty safe set that if we can ten X or a hundred X the amount of data that comes available, we're going to be able to draw super interesting conclusions about that, not just Neco, but the whole healthcare system. That's really the bet we're making.
+</details>
+
+**[Speaker 1]**: 再把可穿戴设备加进去，Oura、Whoop、Fitbit、Apple Watch 这些都会非常有趣。你开始把这些数据与血液检测结果关联起来。我注意到 Whoop 现在通过 Quest 提供实验室检测，我想也许你可以把你的 Oura 数据和其中一些同步，但我从来没见过这样的数据——我们有睡眠、有恢复、有心率，但我认为还没有人把血液检测和这些数据结合在一起。再加上你们的系统，如果我们能把这些关联起来，这真的可能会彻底改变医疗健康。
+也许你可以谈谈你认为可穿戴设备会产生什么影响。你觉得你们会和他们合作，还是干脆自己做一个 Neco 可穿戴设备，最终把它作为 9.95 订阅的一部分？因为我确定其中基础的 80% 已经商品化了。你对此有什么看法？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Put in the wearables in there. It's going to be really interesting with the auras, the whoops, the Fitbits. You start with Apple Watches. You start correlating that data with the blood work. I noticed Whoop offering labs now through Quest, and I don't think, maybe you can sync, you know, your aura with some of those, but we don't. I've never seen any data. You know, we have sleep, we have recovery, we have heart rate, but I don't think anybody's put the blood work together with that. And then your system, I mean, this could really change everything in terms of healthcare if we can correlate that. Maybe you could speak to the impact you think wearables are going to have. And do you think you partner with them or you just have a a a Neco wearable? You eventually just make part of this subscription at nine ninety-five because it does seem like there's, these are commodified for the basic eighty percent of it, I'm sure. So what are your thoughts there?
+</details>
+
+**[Speaker 2]**: 其实现在我们就已经支持你导入 Apple Health 数据了。所以如果你有可穿戴设备的数据，我们会接收。很多主流设备如 Oura、Whoop、Fitbit 也都允许你把大量数据写入 Apple Health，这只是一个例子。所以，是的，我们当然非常希望能拥有更多数据，因为这同样能让临床医生在与你坐下来交流时，对你当前的健康状况给出一个更加 360 度全方位的视角。这是我们鼓励的做法之一。
+但我也想说，我觉得这只是我们今天推出的服务。在这个领域里，通常当你开发一款诊断产品时，常规做法是花几年时间做研发，然后接下来的十年就只卖那一个东西，这本身非常普遍。而 Neco 在推出后的这三年里——现在登陆美国——我们已经用上了第二代（Gen 2），也就是说我们已经升级了我们的诊断基础设施。
+所以我认为大家对 Neco 可以期待的是：我们今天推出了一项服务，但我们会不断增加越来越多的价值，不断加入更多有价值的诊断项目，并把它们纳入这个价格体系中。这就是我们的目标。所以这仅仅是个开始，目标显然是让它变得更有价值，从而实现我们的使命——为你提供“在健康上能投资的最有价值的一小时”。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, already today, we we do allow you to import your Apple Health data. So if you do have wearable data, we will take that. So anyone who and a lot of the big aura whoop bits that are do allow you to write a lot of that to Apple Health as well. That's just one one sort of example of that. So, yeah, we would we would love to have, of course, more data, because that enables us to, again, when the clinician sits down with you, to be able to give you a much more three sixty perspective about your current health status. So that's one of the things that we encourage. But I do want to say also that I think that this is just like the the the service that we're launching today. It is very rare in itself that, you know, when you create a diagnostic product, normally the normal way of doing that in this space is you created that, spend X amount of years doing R. And D. For that thing, then you literally spend the next ten years selling exactly that thing. And with Neco, within this three year, when we launched and now launching in the U. S., we're on Gen two. So we've already upgraded our diagnostic infrastructure. And so I think what you should expect with Neco is that we're launching with one thing today, but we're going to keep adding more and more and more value, and we keep adding more and more, you know, valuable diagnostics that we can find and we can put in at the price point. You know, so so that's kind of the goal. So this is just the beginning. And and the goal is obviously to make this even more valuable so that we can deliver against our mission of having the most valuable hour you can spend on your health.
+</details>
+
+### AI 发展节奏、开源模型与算力监管
+
+**[Speaker 3]**: 丹尼尔，我们要不要退一步，聊聊整个科技行业目前正在发生的事情？以及 AI——你对 AI 的发展节奏有什么看法？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Daniel, do you want to take a step back and talk about what's going on broadly in the tech industry right now? And A. I. You know, what's your view on pacing?
+</details>
+
+**[Speaker 1]**: 我很想听听这些问题的回答。是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I want to hear these questions. Yes.
+</details>
+
+**[Speaker 3]**: 我们需要控制前沿技术的发展节奏吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Do we do we need to pace the frontier?
+</details>
+
+**[Speaker 2]**: 我感触很深的一点是，如果我们看看这个世界，尤其是过去几年，我总是说，我们一进入新冠疫情，每个人就都成了病毒学家；霍尔木兹海峡第一艘油轮卡在某个地方后，我们突然就都成了供应链专家；然后乌克兰战争爆发，我们又都成了军事专家。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I'm struck by the fact that if if we kind of look at the the the world and certainly over the last few years, I I kind of always always say, you know, we're walking into Covid and every one of us became a virologists. We were all of a sudden supply chain experts after the first, you know, oil tanker in the Hormuz Strait got stuck somewhere, you know. And then with Ukraine war broken out, we were all military experts and military.
+</details>
+
+**[Speaker 3]**: 你现在是在说《All In Podcast》吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Are you talking about the All In Podcast right now?
+</details>
+
+**[Speaker 2]**: 啊，我只是随便说说。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Ah, you know, I'm just talking.
+</details>
+
+**[Speaker 1]**: 其实我们已经把它改名为《All In 实验室播客》（All In Laboratory Pod）了。它是 All In Lab，因为我们只是一个实验室。我们应该被监管，因为我们的观点太危险了，说不定 Spotify 的播客平台可以监管我们。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's actually the we we renamed it the All In Laboratory Pod. It's the All In Lab because we are just, we're we're just a lab. We need to be regulated because our opinions are so dangerous. You know, that maybe Spotify's podcasting could regulate us.
+</details>
+
+**[Speaker 2]**: 是啊，我的意思是，每个人都极其自信地表达这些看法，但结果大多数时候我们最后都大错特错，甚至连最顶尖的专家也是如此。所以我不太确定自己能补充多少有价值的观点，只能说我相信我们仍处于可以改变这些技术使用方式及其影响的阶段。我的看法是，每一项伟大的技术都有极端的积极面和极端的消极面，现在真正取决于我们如何将其引导向我们想要的结果。
+我觉得展开这些辩论是好事，但老实说，对于我们是否应该控制节奏，我个人并没有强烈的倾向。我只知道，当我审视医疗健康，审视我们在 Spotify 所做的事情时，它真的令人惊叹。我是说，完美的音乐产品——我描述过很多次，而且我觉得我们现在越来越接近它了，这太棒了——就是现在你自己整理的歌单可能比系统推荐的更好，
+但在未来，我们可以用一种惊艳的方式为你生命中的每一刻配乐，让你感受更深。好音乐的力量就在于能让你感受更深：如果你开心，你会觉得更开心；如果你正沉浸在悲伤中，那一刻你会更深切地感受到那种情绪。而这都要归功于 AI。再看看我们刚才聊到的皮肤科例子，比如 950 颗痣，能够长期追踪它们、保障你的安全——
+这些都是 AI 带来的积极、惊人的例子。然而我们谈论这件事时，往往只去放大负面部分，但我希望能看到更多 AI 的积极案例。我认为我们作为一个行业，在宣传我们可以用 AI 做的那些真正造福所有人的、极其积极的事情方面，做得太糟糕了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, my my point is just like, everyone expresses these things with such extreme confidence. And it turns out, most of the time, we ended up being completely wrong, even the biggest experts. So I'm not sure I have much value to add, except to say that I believe that we're still in the innings where we can alter the impact for how to use these technologies. And, you know, my view is that the every great technology has extreme positives and extreme negatives, and it's really up to us now to steer this towards the outcome that we want. I think it's great that the debates are being had, but honestly, I have no sort of strong opinion one way or the other, if we should pace it or if we should not. I I just know that if I look at healthcare and I look at what we're doing at Spotify, like, it is truly amazing. I mean, the the perfect music product is one that, you know, I I've described this many times, and I think we're getting closer to it now, which is which is awesome, is right now, you know, you can put together a better playlist yourself than what the system could do. But I think in the future, downrightly, we can soundtrack every moment of your life in an amazing way, where you just feel more. Like, the the power of great music is that you will feel more. If you're happy, you'll feel happier. If you're, you know, wallowing and feeling sad, you know, you'll feel feel feeling more wallowing and sad in that moment. And, you know, that that's thanks to A. I. And then if I look at, you know, the example we talked about with dermatology, like, you know, nine hundred and fifty moles, being able to track them over time, keeping you safe, like, these are positive, amazing examples with A. I. And yet, we talk about this thing as as we we tend to amplify that, but I want to see more positive examples of A. I. I I think we, as an industry, have done a terrible disservice of not talking about all the really, really crazy positive stuff that we can use A. I. For that actually greatly benefits everyone.
+</details>
+
+**[Speaker 3]**: 从这个意义上说，你是否也思考过开源 AI、开放权重模型的好处和价值？现在你可以看到每百万 token 的输出成本降到了 13 美分，而不是 30 美元。这是一个巨大的差异，它让这项技术得以在广大的企业和个人中普及，不会让价值或财富集中在少数几家企业或个人手中。如果我们真的能让这些开放权重和开源模型广泛传播……
+但显然，这种监管讨论可能会限制开源和开放权重模型的扩展。你对这方面的重要性有什么看法？
+<details><summary>Original English</summary>
+**[Speaker 3]**: And in that sense, do you also think about the benefit and the value of open source A. I., open weight models, where I think you can now look at like a thirteen cent per million token output cost versus thirty dollars? That's an incredible difference that unleashes this technology across a broad spectrum of businesses and individuals, that there is no, you know, concentration of value or wealth amongst a handful of businesses or individuals. And if we can really make these open weights and open source models proliferate. But obviously, this regulatory conversation may restrict the expansion of open source and open weight models. And if you have a view on kind of the importance there?
+</details>
+
+**[Speaker 2]**: 我觉得技术向来都是在开放与封闭之间来回摆动，对吧？比如第一代我们有 Windows 对阵 Linux，后来有 iOS 对阵 Android。我们见过这种情况上演太多次了，而最终的结果往往是两者并存。就我个人的看法而言，我之前一直非常积极地倡导开源模型，以后也会继续这样做，因为我认为这能带来大量创新，对整个生态系统也非常有帮助。
+所以我完全同意你的看法，大卫。如果你看看现在的情况，以 Spotify 为例，我们显然在使用大量前沿模型，但我们自己也有一堆微调过的模型，而且我们倾向于两者并用。这实际上让我们更具创新力，让我们能够做到一些用前沿模型做不到的事情——有时是出于成本和效率的原因，有时只是因为我们无法按照自己想要的方式去微调它们。
+所以我个人认为，未来会是两者并存。但有一件事我以前没听过别人从这个角度谈过——当然我也不是这方面的专家——但我很惊讶人们没有讨论“算力规模”。你想想，对我而言，这不仅仅是单个模型本身的智能程度，而是你所使用的算力规模
+能够说明一些问题，对吧？比如，如果我用 10 万块 GPU 来做某件事，它可能会比我在家用 PC 上跑一个开源模型强大得多。我在家用 PC 上跑一个开源模型，几乎不可能搞出什么大规模的网络攻击事件。当然，如果大公司拥有能够自我保护的 mythos 级别模型，我在家用 PC 上用开源模型就更难造成多大破坏了。所以我只是觉得，去思考有没有办法把算力规模也作为
+其中的一个考量因素，是一件很有意思的事情。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I think technology has always gone between open and closed, right? Like, we had Windows versus Linux in the first iteration, you know, I. O. S. Versus Android. Like, we've seen this play out so many times. And where we tend to net out is we tend to have both. And, you know, to the extent that I have a view about it, I've very positively advocated for open source models before, and I will keep on doing that because I think that that brings a lot of innovation that will be really helpful for the ecosystem as well. So I completely agree with you, David, that I think that, you know, if you if you look at these now and certainly what we're seeing, you know, at the, let's take Spotify as an example. We're we're obviously using a lot of the frontier models, but we we have a bunch of fine-tuned models ourselves too, and we tend to do both. And that is actually making us more innovative, and that's actually allowing us to do certain things that we couldn't do with the frontier models, either because of cost and efficiency reasons or sometimes because we just couldn't tune them the way we want it. And so I I I personally think it's like, it's going to be both. But one of the things I heard that that is a perspective I haven't heard before, that maybe I would encourage people, not that I am sort of an expert on all these things, but I I'm I'm surprised that people haven't talked about sort of the amount of computes. So if you think about it, it's for me, this isn't about just the intelligence itself of a single model, but it's still, you know, of the basis of, you know, the amount of computes you're doing can indicate something, right? Like, so if if I'm using a hundred thousand G. P. U. S. For something, that's probably going to be a lot more powerful than if I'm running an open source model on my home P. C. It it's probably very unlikely that I'm going to be able to do an enormous cyber thing. Certainly, if if if the companies have mythos class models to to try to, you know, protect themselves, that I should be able to, with an open source model on my home P. C., do a lot of damage. So, you know, I I just find it to be a fascinating thing to just think about if there's a way of of of looking at the amount of computes as well and and as one sort of factor in that.
+</details>
+
+**[Speaker 3]**: 对。假设模型能力相当，算力就是防御能力的关键指标。这样我们就可以真正开始围绕“谁能获得最多算力”以及“如何针对算力而非软件进行认证”来建立护栏。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right. Assuming assuming model equivalency, compute as a key metric of defensibility, and that's really where we can start to build guardrails around who can have access to the most compute and how do you get certified for compute as opposed to certified for software?
+</details>
+
+**[Speaker 1]**: 大概两年前，最初限制这个的概念之一，不就是看多少 teraflops（万亿次浮点运算）或者多少块 GPU 吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Wasn't that the original, like, two years ago, that one of the original concepts of limiting this was how many teraflops or how many G. P. U. s?
+</details>
+
+**[Speaker 3]**: 不，他们当时是那样起草监管模型的法律的——他们基本上设定了一个标准，即模型是在多少 teraflops 上训练的。那是加州……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, no, what they did, that that was how they wrote the regulatory laws around regulating models. So they basically set a model that was trained on X number of teraflops. And it was like, this was like a California.
+</details>
+
+**[Speaker 1]**: 这是静态的，比如……
+<details><summary>Original English</summary>
+**[Speaker 1]**: This is static, like.
+</details>
+
+**[Speaker 3]**: 加州那群天才议员聚在一起说：“我们想明白了，我们知道怎么给可怕的模型和坏模型分类了。”
+<details><summary>Original English</summary>
+**[Speaker 3]**: California's genius assembly got together and said, we figured it out. We know how to classify, you know, scary models and bad models.
+</details>
+
+**[Speaker 1]**: 用数据中心里有多少根以太网线来作为衡量标准？
+<details><summary>Original English</summary>
+**[Speaker 1]**: How many ethernet cables are in your data center as a proxy for how far?
+</details>
+
+**[Speaker 3]**: 制造这个模型用了多少瓦的电力？不过我确实认为你提出的“把算力作为关卡”是个很好的观点。以前就是这样的。你记得 Cray 超级计算机刚问世的时候吗？当时它的使用权限受到严格限制，被视为一种安全风险，你必须经过批准才能使用 Cray 超级计算机，因为你可以用它来设计核武器，也可以用它来破译密码。
+<details><summary>Original English</summary>
+**[Speaker 3]**: How many watts of power went into making this model? But I do think your point of compute as a roadblock is probably a good one. This is what it used to be. You you remember when Cray supercomputers came out? And there was a limited access, and they were considered like a security risk, and you had to get approved in order to get access to a Cray supercomputer because you could use them to design nuclear weapons and you could use them to crack codes.
+</details>
+
+**[Speaker 1]**: 还要做背景调查，是吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: And do the background check too, is that?
+</details>
+
+**[Speaker 3]**: 对。而今天，一台 Cray 超级计算机的算力我想比一台洗衣机或者我们厨房里可能有的某种电器还要低。不过丹尼尔，这确实是个很棒的观点，因为在模型能力相当的前提下，如果你部署了强大的算力作为防御能力，你就会拥有巨大的优势。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, today, a Cray supercomputer, I think, is less power than a washing machine or something, some some product we probably have in our kitchen. It is a really great point, actually, Daniel, because if you've got strong compute installed as a defense capability, assuming model equivalency, you're going to be hugely advantaged.
+</details>
+
+**[Speaker 2]**: 至少我在辩论中还没见过有人提这一点，我挺惊讶的，不过也许是我漏掉了什么。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I haven't seen it in the debate at least, and and I'm surprised, but maybe it's something I'm missing, so.
+</details>
+
+### Spotify 的播客开放标准与 Stardoll 往事
+
+**[Speaker 1]**: 嘿，在让你走之前，我还有两个问题想问你，你可以按自己喜欢的顺序回答。第一个是关于我们深切关心的一个领域——播客。Spotify 对播客的战略和看法是什么？播客是建立在开放标准上的，而你们已经成为其中的重要玩家。开放标准在朝一个方向发展，而 Spotify 有很多专有技术。我跟你和你的几位团队成员聊过这件事，比如：“嘿，我们能继续支持开源部分吗？”
+第二个问题是，大家可能不知道，曾经有一家非常了不起的公司叫 Star Doll。它是瑞典斯德哥尔摩最早获得美国风投融资的公司之一。如果我没记错的话，你在那里当了几年 CTO，还是实习生？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Hey, before we let you go, I guess, two questions for you. Take them whichever order you want. What's the strategy, strategy and how does Spotify look at something we care about deeply, podcasting, which is, you know, built on open standards, and you guys have become a major player in it? Open standards are kind of moving one direction, and Spotify has got a lot of proprietary stuff. I've talked to you about this, and some of your team members, like, hey, can we keep supporting the open source part? And then the second piece, people don't know this, but there was this incredible company, Star Doll. It was one of the first companies in Stockholm, Sweden, to ever get funding from American V. C. s. You were the C. T. O., if I remember, or the intern for a couple of years?
+</details>
+
+**[Speaker 2]**: 啊，我当时是“实习生 CTO”之类的吧，大概就是其中一种。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Ah, well, I was the intern C. T. O., whatever. It was probably one of those.
+</details>
+
+**[Speaker 1]**: 大家不知道，这家公司在很多方面都非常具有创新性，比如数字商品、订阅制等等。所以也许你可以聊聊这两个问题中的一个或两个，因为如果我们在吃晚饭，这就是我最想听你讲的两个私人话题。
+<details><summary>Original English</summary>
+**[Speaker 1]**: People don't know, this was an incredibly innovative company in terms of, you know, many variables, like digital goods and subscriptions, all that stuff. So maybe take us through either both of those questions, because that's just, you know, two personal things that I would love to hear about if we were at dinner.
+</details>
+
+**[Speaker 2]**: 是的，就像我刚才说的，我认为开放和封闭这两件事会长期并存。所以今天 Spotify 有趣的地方在于：一方面，我们当然是一个巨大的播客平台，我们有自己的内容目的地。我们正在做的某些事情，普通播客可能做不到，比如我们处理评论的方式等等，这些都是平台特有的功能。但实际上我们确实也有相关工具——很多人不知道的是，我们也
+通过我们的平台把播客聚合並分发到许多其他播客平台上。所以有一大群播客主正在使用我们的工具，然后分发到其他一些平台。显然，我们是通过开放标准来做到这一点的。所以我认为对我们来说，答案不是非此即彼，我们认为两者可以共存。但显然，如果你想在某个标准内进行创新，关键在于让其他人也同意那个标准，而这有时会花更长的时间。
+因此创新可能会更难。所以 Spotify 的做法一直是：让我们同时支持这两者。就是这样，然后……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I mean, I mean, look, again, as I said, I think the the open and closed are going to be two things that are going to exist side by side. So the interesting thing about Spotify today is like, on the one hand, of course, we're a huge platform in podcasting, and we have a destination. There are certain things that we're doing that general podcasts may or may not be doing. You know, one of those will be how we're handling comments and so on that are specific to the platform. But we actually do have tools. So what a lot of people don't know is that we also, through our platform, aggregate and distribute podcasts onto a lot of the other podcasting platforms. So there's a bunch of podcasters that are using our tools to then distribute to some of the other platforms too. And we're obviously doing that through open standards. So I don't think the answer for us is like one way or the other. We think both can coexist. But obviously, if you're if you want to innovate within a standard, then the key is to have other people agree to that standard, and that can sometimes take you longer. So it might be harder to innovate. So Spotify's approach has been, let's support both in tandem. So that's that, and then.
+</details>
+
+**[Speaker 1]**: 嗯，那有两个功能我一定要问问你。一个是关于“直播”（going live），这是新标准的一部分：在我们的页面上加上这个功能，这样当我们开始直播时，它实际上会遵循 RSS 订阅源并把通知发出去。另一个叫做“价值与捐赠”（Value and Donations），如果有人在某个平台上接受捐赠，或者通过 PayPal 捐赠，地下播客圈的元老们（OGs）
+真的很希望 Spotify 能支持这两个功能。我只是在尽我的本分，代表一个做了 17 年的播客主发声。如果你觉得值得做的话，请加上或支持这两个功能。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, then there's two features. I'm just wanted to make sure I ask you about. There's one for going live, so this is part of the new standard. So having that on our page, so when we go live, it actually respects the R. S. S. Feed and sends that note out. And then there's another one called Value and Donations, where the person who has like, you know, if they happen to be doing donations on whatever platform or they do them through PayPal, those two, the like podcast O. G. s in the underground really want Spotify to support. So I'm just doing my job and representing as a seventeen-year podcaster. Please add those two or support those two if you think it's worthy of doing.
+</details>
+
+**[Speaker 2]**: 好吧。我得说这不再是我一个人能决定的了，但我一定会……
+<details><summary>Original English</summary>
+**[Speaker 2]**: All right. Well, it's no longer my decision alone, I should say, but I will certainly.
+</details>
+
+**[Speaker 1]**: 趁着他在线，我直接找董事长提需求。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I'm going right to the chairman while I got him on the line.
+</details>
+
+**[Speaker 2]**: 是的，当然，当然。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, of course, of course.
+</details>
+
+**[Speaker 1]**: 然后跟我们讲讲 Star Doll 吧。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And then tell us about Star Doll, yeah.
+</details>
+
+**[Speaker 2]**: 我一定会把这个功能请求带给团队的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I I'll definitely bring the feature request to the team.
+</details>
+
+**[Speaker 1]**: 跟我们讲讲 Star Doll 吧。我们就在这里收尾好吗？你在 20 岁、21 岁、22 岁的时候在 Star Doll 学到了什么？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Tell us about Star Doll. Will you will you wrap up here? What did you learn there when you were twenty years old, twenty-one, twenty-two, whatever it was, Star Doll? Yeah.
+</details>
+
+<!-- chunk 2/2 -->
+
+**[Daniel Ek]**: 是的，你知道，那是一段很棒的经历。那算是一种，你知道，它让我重温了往事。我在创办 Spotify 之前做了 Startall。当时有一位名叫 Matthias 的创业者，他算是瑞典生态圈里元老级的创业者之一，从互联网泡沫时期起就在这个圈子里了。他当时有个项目，最初是一个叫 Paper Doll Heaven 的网站，偏偏是在芬兰的 Turko，由一位老太太和她的儿子创办的。Index Ventures 投资了这个项目，并拿下了某种程度上的多数股权来帮忙推进这件事，因为他们完全不知道怎么把这个网站做大。
+
+实际上，Index 和 Matthias 当时带着把它重新包装并打造成 Startall 的想法走了进来。于是有一天他们找到我，四处打听有没有懂技术、技术能力足够强的人来帮忙搭建。而我当时已经决定要去创办 Spotify 了，但 Danny Reimer 非常擅长说服别人去做事。所以，出于帮他一个忙，也某种程度上希望他之后能来投资 Spotify——顺便说一句，这事后来并没有发生——我算是答应了，说好吧，行，我帮你们大概六到十二个月，差不多就是那样。
+
+于是我去了芬兰实地看了一下。那场面挺疯狂的，因为我记得当时页面的平均加载时间大概要四分钟。渲染一个简单的页面就要花四分钟。所以基本上服务器当时已经完全崩溃了，看起来是这样。我当时就想，天哪，这也太疯狂了。如果你们真的能把它优化得流畅起来，流量能做到多大啊。于是我们基本上重新设计了网站的架构。我雇了一支全新的技术团队，把加载时间降到了一秒以内，很明显，流量爆发了，红杉（Sequoia）也投了进来。你知道，然后我就说，好吧，我已经完成我的部分了，谢谢。接着我就离开去创办 Spotify 了。
+<details><summary>Original English</summary>
+**[Daniel Ek]**: Yeah, you know, it was a great experience. It was, it's kind of a, you know, it brings me back memory lane. You know, I I did start all just before I started Spotify. So there was a entrepreneur called Matthias, who was kind of one of the O. G. Entrepreneurs in the Swedish ecosystem. He'd been around since the dot com bubble. And he had, it was originally the site called Paper Doll Heaven in Turko, Finland, out of all places, by this old lady and her son. And Index Ventures had invested in it and taking kind of a majority stake to help doing this because they had no idea of scaling this site. And actually, you know, and and and Index and Matthias kind of came in with with the idea of rebranding it and building it into Startall. And so they came to me one day and they they sort of asked around for people who knew tech and could be technical enough to help build it. And I had already decided I wanted to go build Spotify, but Danny Reimer is very good at convincing people to do things. And so as a favor to him and sort of me hoping that he would come and fund Spotify, which, by the way, didn't end up happening, but, you know, I I kind of said, okay, fine, I'll help you for, I think it was six to twelve months, something like that. But so I went over to Finland and I checked it out. It was kind of wild and crazy because I I think the average page load time at that time was like four minutes. So it took four minutes to render a simple page. So it was basically the server was completely breaking down by it seems. I was like, holy, this is crazy. I wonder how much more traffic you could do if you actually made this work like in a snappy way. And so we basically re-architected the website. I hired an entirely new technical team and brought it down to under a second of load time, and obviously, the traffic exploded, Sequoia invested. You know, and I said, okay, well, I've done my part. Thank you. And then I went off and built Spotify.
+</details>
+
+**[Speaker 1]**: 太不可思议了，这些创业起源故事，比如在正事发生之前究竟发生了什么，总是让我觉得很有意思。听着，Daniel，祝你继续成功。如果大家想体验 Neco（N-E-K-O），他们可以去哪里？
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's amazing, these origin stories, like what happened right before the thing is always interesting to me. Listen, Daniel, continued success. If people want to try Neco, N. E. K. O., where can they go?
+</details>
+
+**[Daniel Ek]**: 我们在 Lafayette 300 号开了第一家门店。大家可以去 nicohealth.com 上登记候补名单，我们会尽力尽快安排大家。
+<details><summary>Original English</summary>
+**[Daniel Ek]**: So we launched the first one at three hundred Lafayette. So go sign up on nicohealth.com waitlist, and we'll try to get to you as soon as possible.
+</details>
+
+**[Speaker 1]**: 这家店在纽约，Lafayette 街 300 号。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And this is in New York, three hundred Lafayette street.
+</details>
+
+**[Daniel Ek]**: 目前为止只有纽约有，但我们正在快速扩张，包括增加我们在纽约的门店数量。我们也要在佛罗里达州开设，就在迈阿密，还会在华盛顿特区开设。而且我们打算在未来 12 到 24 个月内尝试拓展到全美各地。
+<details><summary>Original English</summary>
+**[Daniel Ek]**: So only New York so far, but we're expanding quickly, both the number of venues we have in New York. We're launching in Florida as well, in Miami, and we're launching in D. C. And we're going to try to launch all over the U. S. In the coming twelve to twenty-four months.
+</details>
+
+**[Speaker 1]**: 是的，很棒，就在 Houston 街上。这么说吧，当年 Sudo 还有他们的大工作室时，就在你们拐角处，真是聊到往事了。好的，祝你继续成功。大家快去 nicohealth.com 登记候补名单吧。我们下期再见。拜拜。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's great, right on Houston street. Let's say, back in the day when Sudo had their big studios, they were right around the corner from you while talking about memory lane. All right, continued success. Everybody go to nicohealth.com and sign up for the waitlist. We'll see you next time. Bye-bye.
 </details>
