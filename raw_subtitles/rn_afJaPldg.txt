@@ -830,15 +830,3 @@
 [Speaker 2]: Yeah, we'll keep sending them your way.
 [Speaker 1]: Excellent. Thank you.
 [Speaker 2]: Thanks.
-[Speaker 1]: Thanks for listening to this episode of the A16Z Podcast.
-[Speaker 1]: If you liked this episode, be sure to like, comment, subscribe, leave us a rating or review
-[Speaker 1]: and share it with your friends and family.
-[Speaker 1]: For more episodes, go to YouTube, Apple Podcasts and Spotify.
-[Speaker 1]: Follow us on X at A16Z and subscribe to our Substack at A16Z.substack.com.
-[Speaker 1]: Thanks again for listening and I'll see you in the next episode.
-[Speaker 1]: As a reminder, the content here is for informational purposes only,
-[Speaker 1]: should not be taken as legal, business, tax or investment advice
-[Speaker 1]: or be used to evaluate any investment or security
-[Speaker 1]: and is not directed at any investors or potential investors in any A16Z fund.
-[Speaker 1]: Please note that A16Z and its affiliates may also maintain investments in the companies discussed in this podcast.
-[Speaker 1]: For more details, including a link to our investments, please see A16Z.com/disclosures.
