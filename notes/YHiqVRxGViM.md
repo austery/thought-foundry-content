@@ -6,13 +6,12 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=YHiqVRxGViM
 speaker: Latent Space
 tags:
-  - materials-science
-  - experimental-ai
-  - superconductivity
-  - robotics-automation
-  - computational-chemistry
-title: Periodic Labs访谈：AI驱动的材料科学探索与室温超导愿景
-summary: 本期节目探讨了Periodic Labs如何利用AI与自动化实验结合，突破纯数字智能的局限，在物理材料领域进行探索。嘉宾们分析了从比特到原子的挑战，强调了实验数据校准计算模型的重要性，并展望了通过超级智能加速超导材料等前沿科学发现的潜力。
+  - reinforcement-learning
+  - materials-discovery
+  - high-throughput-experimentation
+  - ai-research
+title: Periodic 访谈：AI 驱动的材料发现与合成超级智能
+summary: Periodic 联合创始人 Liam 和 Doj 探讨将 AI、物理模拟与高通量实验结合的“合成超级智能”理念。他们强调在真实物理实验室的高噪声和不确定性环境下进行强化学习的重要性，并指出通过自动化大规模尝试材料组合（如超导材料）来增加发现概率的路径。
 insight: ''
 draft: true
 series: ''
@@ -20,1275 +19,1835 @@ category: ai-ml
 area: tech-engineering
 project: []
 people:
-  - Anjney Midha
-  - Liam Fedus
-  - Ekin Doğuş Çubuk
+  - Liam
+  - Doj
+  - Abhijit Gangan
+  - Alex Mueller
+  - Harold Huang
 companies_orgs:
-  - Periodic Labs
+  - Periodic
   - OpenAI
   - Google
   - Bell Labs
-  - Stanford University
+  - Stanford
 products_models:
+  - PyMe Chian
   - Materials Project
-  - Custodian
-  - Jackson MD
-  - Superdome
+  - custodian
+  - Torch Sim
+  - Jax MD
+  - SG Lang
+  - Megatron
 media_books: []
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Liam
+    role: guest
+    evidence: that Doj and I thought when we were building this
+    source: inferred
+  - part: 1
+    label: '3'
+    name: Doj
+    role: guest
+    evidence: The other thing Liam and I have been talking about
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '4'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '3'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '4'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '5'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '2'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 5
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 5
+    label: '2'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 5
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 5
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 6
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 6
+    label: '2'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 6
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 6
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 6
+    label: '5'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 7
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 7
+    label: '2'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 7
+    label: '3'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 7
+    label: '4'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+prompt_versions:
+  scout: 4dc08c54bfd3
+  writer: e96633ed4f30
+  extractor: 587b1f17434a
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/7 -->
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Host
+> - Part 1 Speaker 2 → Liam (Guest): "that Doj and I thought when we were building this"
+> - Part 1 Speaker 3 → Doj (Guest): "The other thing Liam and I have been talking about"
+> - Part 1 Speaker 4 → Host
+> - Part 2 Speaker 1 → Guest
+> - Part 2 Speaker 2 → Host
+> - Part 2 Speaker 3 → Host
+> - Part 2 Speaker 4 → Guest
+> - Part 3 Speaker 1 → Guest
+> - Part 3 Speaker 2 → Host
+> - Part 3 Speaker 3 → Host
+> - Part 3 Speaker 4 → Guest
+> - Part 3 Speaker 5 → Host
+> - Part 4 Speaker 1 → Host
+> - Part 4 Speaker 2 → Guest
+> - Part 4 Speaker 3 → Guest
+> - Part 4 Speaker 4 → Host
+> - Part 5 Speaker 1 → Host
+> - Part 5 Speaker 2 → Guest
+> - Part 5 Speaker 3 → Guest
+> - Part 5 Speaker 4 → Host
+> - Part 6 Speaker 1 → Host
+> - Part 6 Speaker 2 → Guest
+> - Part 6 Speaker 3 → Guest
+> - Part 6 Speaker 4 → Host
+> - Part 6 Speaker 5 → Host
+> - Part 7 Speaker 1 → Guest
+> - Part 7 Speaker 2 → Host
+> - Part 7 Speaker 3 → Guest
+> - Part 7 Speaker 4 → Host
 
-### 引言与开场致谢
+<!-- chunk 1/3 -->
 
-**主持人（Anjney Midha）**: 但我们也必须思考，即便是第7期节目，其水准也可能非常完美、平稳，并且比今天做得更好。这毫无疑问需要巨大的投入，需要付出极高的实验与验证代价，而这一切都是为了换取扎实的结果。同样，这正是机器学习为何能取得如此丰硕成果的原因——明确目标并全力达成。但显而易见的是，这一切都是为了探索未知的可能。正因如此，无论开源还是闭源模型，都能在现实世界中得到广泛应用。因为我们坚信，这能让更多此前无法企及的实验与探索成为现实，包括在“终极极限”下探索宏伟的室温超导体研发。
-
-<details>
-<summary>Original English</summary>
-
-**Host (Anjney Midha)**: Аха ҳаргьы ҳхәыцуеит Ажәабжь 7 акәзаргьы иҟалоит даара Инаӡоу, еиҟароу Иахьа аасҭа еиӷьуп, Уи хьаас имаӡам Ахарџь аҭаххоит Аԥышәарақәа рзы Адкылара алҵшәа. ИАРА УБАС Уи зыхҟьо убри ауп изакәызеи амашьынатә ҵара даара алҵшәа амоуп уи аҟны , изакәу иазыҟаҵоу. Аха ари, еилкаарала, иазыҟаҵоу. Убри азоуп ҳара Ма иаарту ма иарку амоделқәа ирылшон Урҭ рхархәара адунеи, избан акәзар ҳара ҳакәӡам Ҳара агәра ҳгоит уи ҟалар шалшо аԥышәара. Убасҵәҟьа, "нҵәарала", аԥҵара Амҩангага ду ауада атемпература.
-
+**[Speaker 1]**: 好的，我们现在在 Periodic。今天我们和来自 Periodic 的 Liam 和 Doj 在一起。欢迎，也感谢你们接待我们。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay, we're here at Periodic. We're here today with Liam and Doj from Periodic. Welcome and thanks for having us at yours.
 </details>
-
-**主持人（Anjney Midha）**: 在正式进入本期节目之前，我想对各位听众朋友说几句话。感谢大家一路以来的支持！我们此前未能尽早制作并推出视频版本，但现在只要大家喜欢，就可以随时观看我们的完整视频录像。我们的赞助商也几乎定期向我们提出申请，希望我向所有观众转达：收听和观看节目完全是免费的，唯一的请求就是希望大家点击订阅。我想对大家说的唯有一点：我们每周都会如约为大家带来新内容。只要大家持续关注，我向你们保证，我们的节目一定会越来越精彩！好的，今天我们非常荣幸能与 Liam 和 Doğuş 一同坐在这里交流，非常感谢二位的到来！
-
-<details>
-<summary>Original English</summary>
-
-**Host (Anjney Midha)**: Ԥхьаҟа ҳцаанӡа Аепизод, исымоуп ахәыҷы Ацҳара азы listeners. Иҭабуп. Ҳара иҟаҳҵон аиқәыршәара рылымшеит агәырҿыхага, уара убас Иубарц уҭахуп авидеонҵамҭақәа рыхәаԥшра. Есымша шамахамзар ҳара ҳахь унеиуеит Аспонсорцәа арзаҳалқәа ҟарҵоит Зегьы шәахь аҳәара. Зынӡаск ихы иақәиҭуп аҟаҵара, ауп агәыҵха ақәыӷәӷәа " аҽҭаҩра". Уи Акы заҵәык иуасҳәарц исҭаху you every week. Уара Уара иҟауҵоит, ажәа усҭоит. ари ашоу еиҳагьы еиӷьуп. аусқәа. ИБЗИОУП. Ҳара ара ҳаҟоуп абра Лиами Догеи рыцны Иҭабуп шәахьшәыдышәкылаз азы.
 
+**[Speaker 2]**: 是的，很高兴来到这里，也谢谢你们过来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, great to be here and yeah, thanks for coming in.
 </details>
 
-**Liam Fedus**: 很高兴能来到这里，非常感谢你的邀请！
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Ааи, ҳаигәырӷьоит ара ҳахьыҟоу, насгьы Иҭабуп шәахьааиз.
-
+**[Speaker 1]**: 我想从你们网站上我非常喜欢的一句话开始。上面写着：“智能是必要的，但并不充分。当想法被发现与现实一致时，新知识才会被创造出来。”这看起来很直白，但为什么它并非显而易见？
+<details><summary>Original English</summary>
+**[Speaker 1]**: I want to start off with one of these quotes that I love from your website. It says, "Intelligence is necessary but not sufficient. New knowledge is created when ideas are found to be consistent with reality." It seems so straightforward, but why is it non-obvious?
 </details>
-
-**Ekin Doğuş Çubuk**: 没错，非常荣幸，我也很期待今天的讨论。
-
-<details>
-<summary>Original English</summary>
-
-**Ekin Doğuş Çubuk**: Даара исгәаԥхоит. Исгәаԥхоит.
 
+**[Speaker 2]**: 我觉得这就是 Doj 和我在创办 Periodic 时所想的核心论点和前提，那就是你不能光靠空想得出解决方案。宇宙如此复杂，以至于为了真正推动知识前沿、取得进展，你需要提出这些猜想，然后实际去看看它是否成立。无论把那本教科书或论文重读多少遍，无论怎么躲进房间里苦思冥想，都无法让你把所有可能的实验结果——无论是预期的还是出乎意料的——都想清楚。你真的需要这种迭代过程。这就是我们把这些结合在一起的核心信念。也正因如此，从一开始我们就觉得，我们需要拥有 AI 系统、物理世界的模拟，同时也要建立物理上的高通量实验。我们认为，从中会涌现出一种不同类型的智能。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I think that's sort of the thesis and premise behind Periodic that Doj and I thought when we were building this, which is you can't just think your way to a solution. The universe is so complicated that in order to actually push the frontier of knowledge and to make progress, you need to create these conjectures and then actually see whether or not it holds. No amount of rereading that textbook or paper and just thinking and disappearing into a room is going to allow you to think through all possible experimental outcomes, expected and unexpected. And you really need this iterative process. And that's our core belief for putting this together. And that's why from the very beginning, we're like, we need to have the AI systems, the simulations of the physical world, but then also to build up the physical high-throughput experiment. And we think a different type of intelligence emerges from that.
 </details>
 
----
-
-### Periodic Labs 的创立初衷：突破纯数字智能的界限
-
-**主持人（Anjney Midha）**: 人们常说：“单纯的数字智慧固然必要，但它远远不够。”创办 Periodic Labs 的核心理念究竟是什么？当初究竟是什么促使你们下定决心，去走一条前人未曾走过、充满未知的探索之路？若要在现实世界中真正拓展人类知识的边界、推动实质性的科学进展，绝不能依赖凭空想象。在实验室里，你无法坐在空荡的房间里凭空获得成果，必须全方位考虑现实中可能发生的一切意外与实验反馈。面对未曾预料的变数，科学探索本质上就是一个不断试错、循环往复的迭代过程。这也正是我们最为核心的信念所在。
-
-<details>
-<summary>Original English</summary>
-
-**Host (Anjney Midha)**: Уа Иаҳәоит: «Аҟәышра Иаҭахуп, аха изымхо. Аҿыц ? Апериодик, зыӡбахә ҳамоу Уи иазхәыцит иан иаԥиҵеит: уара иузыҟаҵомызт азхәыцра" амҩа аӡбара. Адунеи Адырра аҳәаақәа рышьақәыргылареи рынагӡареи Апрогресс, иаҭахуп дара. Hmm, none. аномер ауада, урҭ ирышьҭуам Зегьы уазхәыцроуп иҟалар алшоит, ум, алҵшәа аԥышәарақәа, иззыԥшуи Узқәымгәыӷӡоз, уара аитеративтә процесс. ИАРА УБАС Ари ҳара ҳзы ихадароу Агәрахаҵарақәа, избан ҳара ари иаԥиҵеит, нас уи ауп
-
+**[Speaker 1]**: 我觉得还有一点也很值得注意，比如在 OpenAI 和 Google 这样的大实验室里，你没有那些资源。就像你们必须出来自己干，因为你们有点像是在边走边发明自己的打法。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think it's also notable, like with OpenAI and Google, you don't have that resources in those big labs. Like you had to come out and do your own thing because you are kind of inventing your own playbook as you go along.
 </details>
-
-**Liam Fedus**: 没错。从一开始我们就清楚地认识到，我们所追求的目标并非单纯构建一套数字维度的通用智能系统，更不是仅仅在计算机里模拟物理世界，而是要直接深入物理现实本身进行探索与研发。我们深信，唯有直面物理世界，才能孕育出全新维度的科学智能。
 
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Убри аҟнытә ахаҭа инаркны Ҳара алагамҭазы иҳаӡбеит, Иаҳҭахузеи амаҭәашьартә ҟәыӷара асистемақәа Аинтеллект, асимуляциа афизикатә дунеи, аха Аҿиарагьы афизикатә аԥышәа. Ҳаргьы Ҳара агәра ҳгоит абри аҟынтә Даҽа хкык цәырҵуеит аҟәышра.
-
+**[Speaker 3]**: 是的，我觉得像这样的团队以前从未存在过。我们试图把固态化学家（原话 cell-state chemists）、固态物理学家（原话 cell-state physicists）、实验学家、理论学家、硬件工程师、LLM 专家、计算机科学家聚到一起。其中一些技术非常新，比如高通量实验、机械臂，大概也就最近三年才开始尝试。力场（force field）方面的专业知识，其中一些力场也很新。但确实，我们觉得拥有一个实验室非常重要。保持这种专注、把所有这些人聚在一起共同工作非常重要。我想历史上最接近的例子可能是像 Bell Labs 这样的地方，在那里，出色的理论学家、实验学家和化学家一起工作，取得了了不起的成就。所以我们在这里也在尝试做同样的事情，是的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, a team like this has never existed, I think. We tried to bring together cell-state chemists, cell-state physicists, experimentalists, theorists, hardware engineers, LLM experts, computer scientists. And some of these technologies are very recent, like the high-throughput experimentation, the robotic arms have only been tried in the last three years or so. The force field expertise, some of these force fields are also very recent. But yeah, we felt like having a lab is very important. Having this focus and bringing all these people together to work together is very important. And I guess like the closest examples from history are places like Bell Labs, where incredible theorists and experimentalists and chemists worked together and achieved incredible things. So we're trying to do the same here, yeah.
 </details>
-
-**主持人（Anjney Midha）**: 在像 OpenAI 或 Google 这样的科技巨头面前，作为初创团队，你们并没有那些巨型工业实验室无尽的硬件与算力资源。换句话说，你们必须另辟蹊径，跳出既有的游戏规则，走出一条全新的道路。
 
-<details>
-<summary>Original English</summary>
+### 实验室中的 AI 与不确定性
 
-**Host (Anjney Midha)**: Сгәанала, аригьы џьашьахәыла, аҟны еиԥш OpenAIи Googleи рҭагылазаашьа, Уара акгьы умаӡам урҭ рҟны аресурсқәа Алабораториа дуқәа . Даҽакала иуҳәозар, иуҭахын Уцаны ухатәы ҟаҵа акы, ум, избанзар уара Ухы иҭуҵаауашәа Ахәмарра ахатә ԥҟарақәа аныҟәара.
-
+**[Speaker 4]**: 我待会儿想聊聊力场，但在此之前——对，它们到底是什么？在聊那个之前，我想先铺垫一下背景：我们的一部分听众是 AI 工程师，另一部分是科学家。所以先快速跟工程师们聊聊，这有什么区别？如果你之前在 OpenAI 这样的大实验室工作，那里做的事和这里有什么不同？我觉得你们刚才已经有所暗示了，但能不能更明确地说说，你的思维方式需要怎么重构？
+<details><summary>Original English</summary>
+**[Speaker 4]**: I want to talk about force fields in a bit, but before we get to that, yeah, like what are they? Before we get to that, I think one of the, just for context, one of the biggest differences between, you know, some of our audience are AI engineers and some of the audience is scientists. So let's go and talk to the engineers real quick and say like, what is the difference? If you've been working at OpenAI as a big lab, what's the difference between what you do there and what is here? I think you've already hinted at this, but maybe explicitly, what's the, how do you have to reframe your thought process?
 </details>
-
-**Ekin Doğuş Çubuk**: 是的，这正是我一直想表达的。此前这样的架构与跨学科范式在行业内根本不存在。我们竭尽全力将各个领域的顶级人才汇聚一堂：固态化学家、凝聚态物理学家、硬件工程师、机械臂与自动化专家、大语言模型专家以及计算机科学家。其中许多技术与实验手段都是极其前沿的，例如利用机器人自动化操作平台进行精确实验。能够把这一整套多元的顶尖团队与物理设施结合在一起，对于解决这个领域的难题具有决定性意义。在我看来，当今真正具备这种跨学科综合攻坚能力的地方，恐怕只有类似贝尔实验室（Bell Labs）这样的科研圣地了。
-
-<details>
-<summary>Original English</summary>
 
-**Ekin Doğuş Çubuk**: Ааи, уи ауп исҳәарц исҭаху адҵа еиԥшу Сгәанала, ари ахаангьы иҟалом. did not exist. Ҳара Ҳара ҳҽазаҳшәоит Ахимикцәа реидкылара- ацәеижь ӷәӷәақәа, Аҭагылазаашьа ӷәӷәа афизикцәа ацәеижьқәа, анџьнырцәа Ахардвер апрограмматә еибыҭа, LLM аекспертцәа, акомпиутер аҭҵааҩцәа. Um, and some Абарҭ атехнологиақәа рҟынтә даара ҿыцқәа, иаҳҳәап, аԥышәарақәа, Аманипуляторцәа иалагеит уи иазкны. Аԥышәа Ари амазаара даара акраҵанакуеит Абарҭ ауаа зегьы рзы акыр зҵазкуа. Ум, насгьы сгәы иаанагоит иҟоуп Белл Лабс еиԥш иҟоу аҭыԥқәа,
-
+**[Speaker 2]**: 嗯，我觉得一个有趣的地方是，现在我们的强化学习环境字面意义上就源自真实环境，源自我们的物理实验室。我们的数据来自我们的物理实验室。这就是我们的某种终极真相。仅仅针对论文或教科书里已知的答案做优化是不够的，因为我们要超越那些。我觉得这是最大的区别之一。但与此同时，也会有比如在不确定性下做决策的问题。你在针对数学做优化时，精度是很高的。你不太需要处理方差、不确定性或者异常测量值，但在我们的流程里这非常关键。举个例子，当我们在做材料发现闭环时，东西从炉子里出来并不是贴好标签的，对吧？甚至打标签的过程本身也可能是随机且充满噪声的。有时不同机器之间还会出现偏差。也许我们的遥测数据也不充分——我们以为自己是在这个温度下跑的，但实际上温度偏离了某个 delta。而一种能够接收这些带噪声的数据、像科学家一样做出明智决策的智能，用到的是一套不同的推理策略。所以我认为两者有很多共通之处：标准的中期训练强化学习、构建会使用工具的智能体、方差缩减、确保基础设施在训练和推理之间没有失配。但我们必须走得更远，真正思考：当存在高度不确定性时，怎么把工作做准确？怎么极其高效地利用有限的数据集？我们正在大幅扩展规模，但它仍然和数字环境非常不同——在数字环境里你可以随意增加更多环境或更多 rollout。我们没有那种能力。所以样本效率是另一个关键点。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I mean, I think like one interesting thing is now our reinforcement learning environments literally derive from the environment, from our physical labs. Our data comes from our physical labs. And this is sort of our ultimate truth. It's not enough just to do optimization against some answers that were known in some papers or textbooks because we're going beyond that. And I think that's one of the biggest differences. But along with that, there's issues of, say, decision-making under uncertainty. So when you're doing optimization against math, there's a high precision to it. You're not really dealing with, you know, kind of variance or uncertainties or aberrant measurements, whereas that's very key to our process. Like, for example, when we are doing materials discovery loop, things don't come off the, out of the furnace labeled, right? Even the labeling process can be stochastic and noisy. And sometimes you'll have aberrations between different machines. Maybe we'll have insufficient telemetry. So we thought we ran it at this temperature, but really the temperature was, you know, some delta away. And an intelligence that can take in this noisy data and make intelligent decisions like a scientist would is a sort of a different set of reasoning strategies. So I think there's a huge amount of commonalities. So the standard mid-training reinforcement learning, the construction of tool-using agents, variance reduction, you know, making sure infra doesn't have mismatches between like training and inference. But we have to go beyond that and really think about how do you do accurate work when there's a high amount of uncertainty? How do you make really incredibly efficient use of a limited set of data? So we're scaling things up significantly, but still, it's very different than a digital environment where you can arbitrarily add more environments or more rollouts. We don't have that same capacity. So sample efficiency is another key thing.
 </details>
-
----
-
-### 现实世界的物理闭环与纯代码推理的根本差异
-
-**Liam Fedus**: 没错，我想和世界上最顶尖的研究者们一起探讨这个课题：这里的核心差异究竟在哪里？到底发生了什么本质变化？我认为大家现在已经看得越来越清楚了：我们的核心数据并非来自互联网文本，而是直接来源于我们的物理实验室，这正是我们赖以立足的基石与真理。单纯依靠现有文献或教科书中的结论来完成前沿材料的优化设计是根本行不通的，因为我们正在探索的领域早已跨越了人类已知文献的边界。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Ааи. Сара исҭахуп акы Алацәажәара Иреиҳау руак аҭҵааҩцәа. Убри азын, Излеиԥшымзеи Иҟалазеи араҟа? Сгәанала, уара уажәнатә иҟалап еиҳа еилыкка: ишԥа Уара иухәҭоуп Ааи, ус ауп исҳәарц исҭаху . Uh, our data Ҳара ҳҟынтә иаауа Афизикатә лабораториақәа , насгьы ари ҳара ихадоу аҵабырг. Имариам адгалара Аоптимизациа аҭакқәа ирыбзоураны Астатиақәа рҟынтә еилкаау мамзаргьы арҵага шәҟәқәа, избан акәзар ҳара ҳара урҭ аҳәаақәа ҳарҭысуеит.
 
+**[Speaker 4]**: 这对我来说听起来有点抽象。而且这个主题在科学类播客里也聊过一阵子了，但我觉得在谈到实验不确定性时，如果能解释一下你们实际做实验的具体流程是什么样的，会很有帮助。比如人类会怎么处理这个问题？在我们跳到 AI 那一侧之前，你们有没有一个具体的例子——比如你们做的某种材料——以及在这个过程中你们会遇到什么样的测量不确定性？
+<details><summary>Original English</summary>
+**[Speaker 4]**: This seems a little bit abstract to me. And it is a theme which has been on the science pods for a bit, but I think it might be helpful when you talk about experimental uncertainty to explain like what would a specific process that you were doing experimentally look like? And like what would a human, how would a human approach this problem? Before we jump into how do you go into the AI side? Do you have like a specific example of a type of material you make? And like what sort of uncertainty in the measurements you would experience in the process?
 </details>
 
-**主持人（Anjney Midha）**: 我完全赞同，这是整个范式中最关键的区别。但随之而来的问题是：现实反馈往往伴随着极大的不确定性。在纯数学优化或纯软件算法中，计算结果具有确定性和极高精度（high accuracy）。然而在我们的物理研发闭环中，一旦引入物理实验与开放材料环境，一切就变得截然不同——闭环操作并非每次都能产生确定性的预期输出，对吧？
-
-<details>
-<summary>Original English</summary>
-
-**Host (Anjney Midha)**: ИАРА УБАС Сгәанала, ари иреиуоуп Зегьы иреиҳау аиԥшымрақәа. Аха азҵаарақәа цәырҵуеит, Иаҳҳәап адкылара ақәымгәыӷра. Убри азын, Аоптимизациа аҟны аматематика, уи иамоуп high accuracy. Уара Азнеира амц Ҳара ҳпроцесс аганахьала ари ахадоуп. Иаҳҳәап, ҳара Ацикл аус адулара Аартратә маҭәахәқәа , акы ҭыҵӡом ус акәӡами?
-
+**[Speaker 3]**: 我觉得这有很多维度。其中之一是，我认为每一个科学实验都必须做某种降维。这和写代码或做数学非常不同。你做数学或写代码时，所有的上下文都可以摆在人或 LLM 面前：就是一堆公理、别人推导出来的一些推论，或者一堆函数和 API 调用。你推理所需要的一切都在那里，你只需要非常聪明地把它解出来。但在物理学里，你知道，我们一开始面对的原子数量，比我们永远能存进计算机里的还要多。所以显然，我们必须从代表一个系统的原始维度和比特数，降到计算机能装得下的比特数。你知道，我想这就是热力学最初的前提。人们一开始对蒸汽机怎么工作非常困惑，但后来发现只要找到五个、四个、六个热力学变量，就能相当好地解释发生了什么，这太不可思议了。这就是物理学的美。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I think there are many dimensions to this. So one of them is, I think every scientific experiment has to do some dimensionality reduction. And this is very different than coding or math. So when you're doing math or coding, all the context could be available to the human or the LLM. It's a bunch of axioms, some corollaries, people have derived from them. It's a bunch of like functions and API calls. So everything you need to reason through is available to you. And then you just have to be very smart and like figure it out. In physics, as you know, we start with more atoms than we could ever store on a computer. So clearly we'll have to go from the original number of dimensions and bits that represent a system to the number of bits we can fit in the computer. And you know, this was, I guess, the original premise of thermodynamics. They were originally really confused about how steam engines worked, but then turns out you can find like five, four, six thermodynamic variables that explain what's going on pretty well, which is incredible. That's the beauty of physics.
 </details>
-
-**Ekin Doğuş Çubuk**: 没错。在物理材料合成与表征过程中，整个流程本质上具有随机性且充满了噪声与误差。有时候，即便在不同设备之间，也会产生难以忽略的读数漂移与测量偏差。我们必须允许并处理一定程度的不确定性（a certain amount of uncertainty）。因此，核心决策在于你们如何设计底层推理与实验探索策略。
-
-<details>
-<summary>Original English</summary>
-
-**Ekin Doğuş Çubuk**: Уи адагьы Ахҵара апроцесс иҟалар ҟалоит стохастикатәи ииашам. Зны-зынлагьы ажәҩан Абжьара ацәхьаҵра еиуеиԥшым амашьынақәа. Иҟаҳҵоз џьшьа a certain amount. ИАРА УБАС Аӡбара, ишԥаҟашәҵеи Ахәыцратә стратегиақәа .
 
+**[Speaker 4]**: 就像你有一个装满原子的房间，里面有 10 的 23 次方或者 10 的 27 次方个原子。但你只需要温度、压强这些简单的变量，就能告诉你一切，或者在大多数情况下告诉你大部分需要知道的信息，对吧？比如假设你做了一种材料，你可以去看它的 X 射线结构。但这东西是一个损失很大的投影，对吧？它其实不是结构本身，或者它并没有告诉你真正的结构，只告诉了你其中的一些主成分。那么人类会怎么拿这些简单的主成分去进行推理？然后你们又怎么把它推广到 AI 上？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Like you have a room full of atoms and there are, you know, 10 to the 23 or 10 to the 27. There's something atoms in this room. And yet you need temperature and pressure and, you know, simple variables. And that tells you everything. It tells you mostly what you need to know for most cases, right? So like, let's say you make a material and you could do something like look at an X-ray structure. And this thing is a very lossy projection, right? It's like not actually a structure or it doesn't tell you the true structure. It tells you some, some principal components of that. So how would a human take these simple principal components? And then kind of reason about them? And then how do you extend that to an AI?
 </details>
 
-**Liam Fedus**: 是的，我认为这正是在通用探索空间、常规机器学习工具以及现实物理验证之间架起桥梁的关键。但我们必须直面这种高度的不确定性。如何才能最有效地利用每一次宝贵的实验机会？我们必须依靠更具针对性、更高效的物理迭代（iterations）。我们深知这是一个当下最受关注的核心议题。正如你所探讨的：在面对未知的材料空间时，人类科学家究竟是如何思考与决策的？真实的科学探索逻辑到底是什么？
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: So I think that between еицырзеиԥшу амҽхак. Истандарту аҵара ахрахәара аинструментқәа, Уи агәаҭара . But we have to go. Аҩаӡара ҳарак uncertainty? Ас еиԥш иҷыданы Еффективла ахрахәара амш? We are much , уахьуҭаху iterations. Ҳара иҳамаӡам Сгәы иаанагоит ари уажәнатә иҟоу темоуп Уара узлацәажәо еилыркаа: изеиԥшраз Ауаҩы дышԥаизнеиуаз Уара уаԥхьа аԥҵара, насгьы иарбан ииашаҵәҟьаны ?
-
+**[Speaker 3]**: 在理论物理这一侧，我们认为能量——能量的平均值和涨落——非常重要，很多热力学都是由此推导出来的。然后我们又意识到反应势垒也很重要，动力学非常重要。所以人类会试图通过提出一些降维的描述符（descriptors），来对这个极其复杂的系统进行推理。人们也非常喜欢原子尺度的图像，比如你会思考局域环境长什么样，它们是八面体还是四面体？而这在化学上尤其有帮助。好，这是理论这一侧。在实验这一侧，你会尽量多收集数据，比如拿一本实验记录本，把看到的一切都写下来等等。当然，你也明白自己会漏掉很多东西。就像 Liam 提到的，会出现各种各样的问题。例如，你的炉子会随着时间退化，因为你在用炉子烤东西时，有些东西会蒸发并覆盖在加热元件上。所以每次用完炉子，它都会变得越来越差。另一个问题是，虽然你有炉子，但温度并不是完全均匀的，所以你把东西放在炉子的哪个位置会影响结果。我们目前还没有遇到下面这个问题，但也许以后会遇到：光学仪器受振动影响非常大。每次有人走动都会影响。我记得我读博的时候，有个实验室就遇到一个大问题，有时候他们的结果会和其他时候非常不同。最后查出来，是在晚上的某个时间，楼上会有人走动，那种振动影响了激光装置。所以是的，科学非常难，但这正是它特别的地方，对吧？我和 Liam 一直在聊的另一件事是，目前很多进展都集中在数学、写代码和理论计算机科学上，因为这对 LLM 来说更容易。但在现实生活中，大多数需要智能的事情其实更像科学——充满了不确定性、噪声和缺失的上下文，而你必须作为智能体去弄清楚下一步该做什么。
+<details><summary>Original English</summary>
+**[Speaker 3]**: So on the theoretical physics side, right? We've decided that energy, the average value of energy and the fluctuations of energy is very important. So a lot of thermodynamics has been derived from this. And then we realized reaction barriers are also very important. The kinetics is very important. So a human kind of tries to reason through this extremely complex system by coming up with some, you know, reduced dimensionality descriptors. People also really like atomistic picture. Like do you think about what the local neighborhoods look like? Whether they're from octahedra, tetrahedra? And that especially chemically benefit from that? Okay, so that's on the theoretical side. And on the experimental side, you would try to collect as much data as possible. So you'd have a lab notebook and you'd write everything you see, et cetera. But with the understanding, of course, that you'll miss a lot. So like as Liam mentioned, there are all these issues that come up. For example, your furnace will degrade over time because as you're using the furnace, some of the things you're baking will evaporate and cover the heating element. So every time you use a furnace, it gets worse and worse. Another issue is like you have a furnace, but the temperature isn't perfectly uniform. So where you put in the furnace will affect the result. We don't have this issue yet, but we will maybe someday. The optical instruments suffer a lot from vibrations. So like every time somebody walks. Like I remember when I was doing my PhD, one lab had this big issue because sometimes their results will be very different than other times. And they brought it down to, at a certain time in the night, upstairs, somebody will be walking. And that vibration affected the laser setup. So yes, science is very hard, but that's what makes it special, right? The other thing Liam and I have been talking about is a lot of the current improvements focus on math and coding and theoretical computer science because it's easier for LLMs. But in real life, most things that require intelligence are actually more like science. Like there's all the uncertainty, there's all the noise, there's all the missing context, but you have to be the intelligent being and figure out what to do next.
 </details>
-
-**Ekin Doğuş Çubuk**: 我认为这里存在诸多根本性的挑战与误区。其中之一就是人们误以为科学实验可以像纯数学或纯计算机编程那样被完美形式化。但现实绝非如此，两者存在巨大鸿沟。当你编写代码时，所有的上下文都可以被完整封装在人类语言或大模型已有的上下文窗口内。代码环境拥有明确的公理系统，所有的逻辑、函数调用以及 API 接口都是确定的。在这种封闭体系下，一切都在控制之中，你的双手不需要触碰任何物理实体，逻辑清晰易辨。
-
-<details>
-<summary>Original English</summary>
-
-**Ekin Doğuş Çubuk**: Сгәанала, араҟа ирацәаҩуп. ашәарақәа. Урҭ руаӡәк уи аума, Сара сгәанала, зегьы Аҭҵаарадырратә ԥышәара инаигӡароуп иалкаау Армаҷра ашәагаақәа. Аригьы Даара еиԥшым Апрограммаркра аҟынтә мамзаргьы аматематика. Убри азын, Уанбаҟауҵо Апрограммаркра, Аконтекст зегьы иалшоит Иҟазарц Ауаҩы ма абызшәа модельқәа. Ари еизакуп аксиома, џьоукы ауаа ирызцәырҵуа алҵшәақәа афункциақәеи ааԥхьарақәеи APIs. Ус анакәха, иуҭаху зегьы азы иаҭахуп азхәыцрақәа, ҵаҟа иҟоума анапы, уара Даараӡа иҟазароуп ҟәышны ари еилкаа.
 
+**[Speaker 2]**: 我觉得在此基础上一个很有趣的补充点是：用来做数学、做理论计算机科学这类事情的最优推理策略，可能并不是用来做科学的最优推理策略。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I think like a really interesting point to build on that too is the optimal reasoning strategies to do math, to do theoretical computer science, to do these types of things may not be the optimal reasoning strategies to do science.
 </details>
 
----
+### 强化学习奖励函数与材料表征
 
-### 从比特到原子：热力学规模与真实实验室的物理噪声
-
-**Liam Fedus**: 但在物理世界中，正如大家所熟知的，我们面对的是原子数量级的宏观体系，其复杂度远远超越了单台计算机能够穷举或精确模拟的范畴。正因如此，我们必须将真实系统的测量规模与信息比特紧密结合。你知道吗？这正是热力学第一定律以及统计物理的核心命题所在。最开始我们可能只能通过极少数宏观状态变量来描述体系，但这些宏观变量远远无法完整刻画系统微观状态的无限复杂度。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Афизикаҿы, ишыжәдыруа еиԥш , ҳара ҳалагоит Еиҳаны ахыԥхьаӡара ԥаса аасҭа атомқәа ҳара иҳалшоит аиқәырхара акомпиутер. Убри азы, Ицар акәхоит ашәарақәа рхыԥхьаӡара абитқәа рыхцәажәара асистема, ахыԥхьаӡарахь абитқәа ҳара иҳалшо Иудыруама, ари ҟалап раԥхьатәи акәын Аԥхьатәи аҭахра атермодинамика. Раԥхьа урҭ ракәын фба аҽеиҭакқәа зынӡа ибзианы иҳаилнаркаауеит зеиԥш ыҟам. Абри ауп.
-
+**[Speaker 4]**: 当你的输出是一个带噪声的晶体结构，或者某种数量不定的集合变量（collective variables）之类的东西时，你们怎么定义 RL 奖励函数？
+<details><summary>Original English</summary>
+**[Speaker 4]**: How do you define a RL reward function when your output is a noisy crystal structure or some number of, I don't know, like collective variables or something?
 </details>
-
-**Ekin Doğuş Çubuk**: 确实如此。比如体系中包含多达 $10^{23}$ 甚至 $10^{27}$ 量级的微观粒子，而在实验中你往往只能控制环境温度、宏观状态以及少数简化的外界变量。换言之，在绝大多数物理条件下，微观状态的组合空间是天文数字。如果仅仅依靠直觉或纯理论假设，预测往往会出现严重偏差。现实中晶体结构的生成往往依赖极为微妙的动力学路径（kinetics），我们必须搞清楚如何去扩展这些微观结构。我们深刻意识到，状态路径的动态演化对于最终相态具有决定性影响，动力学控制至关重要。
-
-<details>
-<summary>Original English</summary>
 
-**Ekin Doğuş Çubuk**: Иаҳҳәап, шәара ишәымоуп , урҭ 10 ыҟоуп 23-тәи мамзаргьы 10 27-тәи амчрахь, аха шәара аҳауа аԥхарреи аҭагылазаашьеи, насгьы имариоу аԥсахгақәа, зегьы. That is, he says еиҳарак аҭагылазаашьақәа рҿы, ус акәӡами? Иаҳҳәап уара агәаԥхара ииашам? Ари ииашаҵәҟьаны structures. Нас ишԥа насгьы уи шҳарҭбаатәу Ааи? We decided that уи аҽеиҭакрақәа даара акрызҵазкуа. Абри аҟынтә Иеиликааит уи акрызҵазкуа. Kinetics даара акраҵанакуеит. Убри азы аҽазкра Ари аилкаара .
-
+**[Speaker 2]**: 也许我挑闭环里的一个环节深入讲讲。作为材料发现闭环的一部分，我们首先得弄清楚要做什么材料。这涉及到原子组合在一起的稳定性，以及我们是否预期它具有我们想要的性能。我们不只是想要一个新奇的原子排列，我们想要的是它们组合在一起后能具备我们感兴趣的性能。下一步是怎么合成它，怎么真正把这个东西做出来。这也很不简单。即使你知道某种东西能稳定存在，到底用什么工艺条件把它做出来，也是极不简单的。但同样，做完这两步、做出东西之后，它出来时并没有贴标签。所以你实际上得对它进行表征，弄清楚你到底做出了什么。在这种情况下，与其去想“我们启动一个实验，等几天，然后就‘你有没有找到室温超导体（原话 room temperature supernect）’来做一次更新”，那样是完全不可行的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Maybe I'll give one part of the loop and I'll just kind of dig into that. So as part of the materials discovery loop, we have to first figure out what to make. So that's the stability of the atoms together as well as do we expect it to have the properties we want? So we don't just want a novel configuration of the atoms. We want them, when put together, to have the property of interest. Next is how do you synthesize it? How do you actually make the thing? That's also non-trivial. So even if you know something will hold together, the process of actually, you know, what are the processing conditions to actually bring that forth is highly non-trivial. But again, like the thing, once you've done those two steps and you've made something, it doesn't come off labeled. So you actually have to characterize it and figure out what you made. So in that case, rather than thinking about the RL environment of we're just going to kick off an experiment, wait a couple of days and try to do like an update on like, did you find a room temperature supernect or not? That's completely infeasible.
 </details>
-
-**Liam Fedus**: 人们在研究四面体（tetrahedra）配位以及各类复杂的晶体化学时，往往容易陷入纯理论推导。但科学不仅需要理论构想，更需要尽可能在真实世界中采集高保真的实验数据。你在实验室里拥有实验记录本，详细记录所观察到的一切现象。但显然，这其中依然有大量隐性变量被遗漏了。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: People are also very агәаԥхара атетраедрақәа, насгьы ахимиа абри. So, this is from атеориатә ган, насгьы Иахьынӡазалшо аизгара еиҳаны адыррақәа. Убри аҟнытә Уара алабораториа умоуп ажурнал, уара иуҩуеит иубо зегьы, уҳәа убас иҵегьы. Аха еилкааны , уи, ҳәарада, ирацәоуп Иуцәыӡуазеи?
-
+**[Speaker 4]**: 我刚想问这个呢，对，你总不能让 GPU 空等一个星期之类的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: I was gonna ask that, yeah. Like you can't leave your GPU sitting for a week or something.
 </details>
-
-**Ekin Doğuş Çubuk**: 正如 Liam 所提到的，现实物理实验中存在各种意想不到的工程挑战与扰动。举个具体的例子：随着实验时间的推移，你的高温炉加热管和内壁材料会逐渐老化、性能衰退，反应腔体的温区均匀性会越来越差（worse and worse）。另一个普遍难题就是炉膛内部温度场的不均匀分布，不同放置位置的反应物所承受的热历史存在显著差异。此外，还有光学读数和精密仪器的环境震动与漂移问题。我记得有一次，经过反复排查，我们最终发现竟然是因为有人在夜间走动，其脚步引发的地面微震直接干扰了超高精度仪器的读数。这些在纯软件或理论计算机科学中从未遇到过的现实物理噪声，在真实物理世界中无处不在。
-
-<details>
-<summary>Original English</summary>
 
-**Ekin Doğuş Çubuk**: Убри аҟнытә, Лиам ишазгәеиҭаз еиԥш, Абарҭ зегьы цәырҵуеит ауадаҩрақәа. Ҿырԥштәыс иаагоуп, Аамҭа цацыԥхьаӡа уҟәаҟәа иаԥсахоит, избанзар аамҭазы Ахәҭа ахархәара аматериалқәа уара апроцесс, иԥсыҽхоит насгьы Иаҵанакуеит . So every time, Адуховка, уи зегьы ҟалоит worse and worse. Егьы Апроблема избан акәзар аҳауа аԥхарра ауниформа. Шьҭахьҟа Уара уахьыҟоу аҭыԥ алҵшәа. Уажәраанӡа иҳамоуп Иҟалап знымзар-зны ааԥшуеит. Аоптикатә адрыдрыларақәа. I remember, Аус анызуаз Аҵыхәтәаны еилыркааит Аӡәы уахынла дныҟәон. Адырдырра анырра аиуеит Аиӷьтәрақәа азҿлымҳара Апрограммаркреи Атеориатә акомпьютертә ҭҵаарадырра, избан акәзар уи анаука. There is a solid анаҩс иҟаҵатәу. Атеориатә Ааи.
-
+**[Speaker 2]**: 是的，完全不可行，因为你没有足够的智能体来充分降低方差。而且 rollout 时间还包括在不同仪器之间等待的过程，再加上实验本身在物理上就是有时间限制的，比如实际的合成时间或炉烧时间。所以它太慢、噪声也太大了。因此，我们看待 AI 计划的方式，基本上是围绕我们产出的这组数据来构建智能体。所以在表征这个环节，你要找的 RL 环境，是去奖励对实际存在的相（phases）的准确识别。你能不能——
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, it's completely infeasible because you don't have enough agents to reduce the variance sufficiently. The rollout time is going between the different instruments you're waiting. There's just some physics limits of the experiments for like the actual synthesis or furnace time. So it's just too slow, too noisy. So the way we think about the AI program is basically constructing agents around this set of data that we've produced. And so in the case of characterization, you're looking for RL environments that are rewarding the identification of the phases actually present. Are you able to?
 </details>
-
----
-
-### 材料合成的深层循环与自主实验室迭代机制
-
-**Liam Fedus**: 没错，这是一个具有极其重大意义的闭环。让我们深入剖析材料探索的具体环节：首先是根据目标性能构思候选材料；紧接着的核心难题在于——如何在现实中把这种目标材料合成出来（synthesize it）？这要求你必须极其深刻地掌握具体工艺参数和严苛的反应条件，其合成难度堪称地狱级别。退一步说，即便完成了合成前两个步骤，制备出了样品，样品表面往往缺乏明确的表征标签，你必须进行极其严谨复杂的结构与物理特性表征，才能确定自己合成出来的究竟是什么物质。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: зыбжьы дуу Ҿырԥштәыс иаагоуп. ацикл ахәҭак насгьы Маҷк иҵауланы иҭысҵаап лара лтәы. So, as part of аԥҵара. Иара Агәҭынчымрақәа аҟазшьақәа. Ҳара ҳахь иаҭаху аҟазшьақәа. Next—how synthesize it? Ас еиԥш this object? Аригьы Уара иудыруеит аиҿартәышьа закәу аус адулара аҭагылазаашьақәа Даараӡа иуадаҩуп . But then again, Абарҭ анухыркәшалак Ҩ-шьаҿакгьы акы иаԥҵоуп, уи иамаӡам адыргақәа, ус анакәха уара Иаҭахуп ахарактеристика аҭара Узакәыҵәҟьоу еилкаа иҟаҵоуп.
 
+**[Speaker 1]**: 给定原始实验数据，有效地去拟合它。我们做的办法是向材料发射 X 射线。X 射线的频率或波长大致与原子间距相当，所以你能得到很好的衍射图样，有点像晶体结构的指纹。而识别出实际存在什么东西是非常不简单的。所以我们早期的一部分 AI 工作，基本上就是在构建做这件事的系统。这也能让我们推进得快得多，因为如果你在跑那么多实验，很快就会受限于你理解产出物的能力。但同样，现在这个强化学习环境就相当直接了：你会奖励对存在相的识别，惩罚虚假的相或者没有任何真实化学合理性的东西。所以这就是一个简明的小环节，你可以对不同的环节都这样做。当你把这些拼在一起时，就是端到端的发现闭环。也许另一块是，随着我们积累起一大批实验数据，你可以想到另一件事，就是给世界状态打时间戳。你可以说：在这个日期，这就是我们到那一刻为止的实验证据。然后你可以构建强化学习环境，问：“好，给定那批实验证据以及给定这些选项，科学家做的下一个选择是什么？”或者“那个实验的结果是什么？”这也很有意思，因为它让我们能做在外部更难做的计划——因为如果预训练模型已经记住了其中一些数据，你再去对它做强化学习，如果它已经知道答案，而你构建的强化学习任务又依赖那个答案，它就可以作弊（fake work）。因为它会想“哦，我早就知道答案了”，于是就不需要真的去做困难的物理推理，不需要真的去做计算模拟。它直接得到正确答案，然后你强化了那个策略，提高了那些推理策略的权重，但那些推理策略并不能泛化到新系统上，对我们没有用。但随着我们积累实验数据、把东西串起来、拥有整个过程的谱系（lineage），这就让我们有能力构建在其他地方根本不可行的新型环境。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Given the raw experimental data, fit that effectively. So the way we do this is we'll shoot X-rays at the material. X-rays have a frequency or a wavelength roughly measurable commensurate to the spacing between atoms. So you get nice diffraction patterns and kind of give a fingerprint of the crystal structure. And doing this identification of what actually is present is highly non-trivial. And so some of our early AI work has been on basically producing systems to do this. And this allows us to move much more quickly too, because if you're running so many experiments, you really quickly become bottlenecked on your ability to understand what was produced. But again, now the reinforcement learning environment is fairly straightforward, which is you're going to reward the identification of the phases present. You're going to penalize spurious phases or things that don't have any like real chemical plausibility. So that's like a little succinct thing where you can kind of do this for the different pieces. And when you stitch this together, that's the end-to-end discovery loop. Maybe like another piece would be as we build up a large basket of experimental data, you can think of another thing of basically like timestamping the state of the world. So you could say, at this date, this was our experimental evidence up until that point. And you can construct reinforcement learning environments where you say, okay, given that body of experimental evidence and given the choices, what was like the next choice that the scientist made? Or what was an outcome of that experiment? And this is really interesting too, because this allows us to do types of programs that would be harder externally, because if the pre-trained model has already memorized some of this data and then you try to do reinforcement learning on that, if it already knows the answer and you construct reinforcement learning tasks that depend on that answer, it can fake work. So and then because it's like, oh, well, it already knows the answer. So it doesn't actually have to do the hard physics reasoning. It doesn't have to actually do the calculation simulations. And it gets to the right answer and then you reinforce that policy and you upweight those reasoning strategies. Those reasoning strategies will not generalize to novel systems. So it's not useful to us. But as we build up baskets of experimental data and like stitching things together, having the lineage through the whole process, that gives us the ability to construct new types of environments that are just not plausible elsewhere.
 </details>
 
-**Liam Fedus**: 在这种复杂现实情境下，绝不能把强化学习与材料探索当成虚构的黑盒——我们投入一批材料进行物理合成与烧结，等待几天时间，然后通过仪器仔细检测样品是否具备我们所渴望的室温超导特性（room-temperature superconductor）。这绝非一蹴而就的魔法，许多人会好奇地问：难道不能直接在工作站的 GPU 集群上挂机跑上一周算力模拟来解决吗？绝不可能！因为如果没有物理实验提供真实的数据流，单靠数字模拟根本无法收敛出真实的物理规律，分散性（dispersion）与累积误差会彻底吞噬计算结果。每一次现实实验的任务分发与物理合成，都需要借助各类精密自动化工具与机械设备来协同完成。
+### 物理定律已经够用了吗？
 
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Ус анакәха, уи аҭагылазаашьаҿы, аҭыԥан Азхәыцра аҵаратә ҭагылазаашьа Арӷәӷәара ацны Ҳара акы иазкны Иалаҳгоит Аԥышәара, ҳара ҳазыԥшуп мышқәак рышьҭахь Ҳара ҳҽазаҳшәоит Ирыԥшаазар аилкааразы Ҳара ҳсупермҩангаҩуп ауада temperature or not? Иара зынӡа иҟамло. Сара сҵаар сҭахын. абри атәы. Ааи, ус акәӡам. Уара утәы аанужьыр улшоит Аусуратә GPU мчыбжьык ма убас еиԥш иҟоу акы. Ари хымԥада ҟалашьа амам, избан акәзар Уара узхом Агентцәа Армаҷразы иазхоит dispersion. Аамҭа Адҵара анырхуеит Аиҭныԥсахлара акы еиԥшым аинструментқәа.
-
+**[Speaker 2]**: 我想问一个问题，但我担心会带偏话题。我还是直接问吧，因为同样，我不是科学家出身，我是工程出身。我熟悉 ML 那一侧，不熟悉物理那一侧。这个问题有几种问法，但我觉得基本问题是：难道大部分物理定律我们不是已经弄明白了吗？那为什么我们还没有完美的模拟器？
+<details><summary>Original English</summary>
+**[Speaker 2]**: I want to ask my question, but I'm worried that I'm taking it off the rails. I'm just going to go for it because again, I come from the non-scientists, but engineering. I'm familiar with the ML side, but not the physics side. Okay, there's a few versions of this, but I think the basic question is, don't we have like most of the laws of physics worked out? And like, how come we don't have perfect simulators already?
 </details>
-
-**Ekin Doğuş Çubuk**: 仔细观察真实的物理与化学实验，比如实时监测晶体相变以及各类极端反应条件，过程极其漫长且充满了不可控的物理噪声与宏观变数。因此，我们对待 AI 系统的方式，是将其视为与物理实验环境无缝联结的自主智能代理（AI Agents）——它们深入我们所构建的高质量实验数据流，并置身于由真实物理反馈驱动的强化学习闭环之中。唯有通过与真实物理环境反复对抗与相互印证，AI 模型才能真正学会材料科学的深层直觉，从而推动人类在这一领域取得真正的颠覆性突破。
 
-<details>
-<summary>Original English</summary>
-
-**Ekin Doğuş Çubuk**: Уара Уааԥшы. Иҟоуп афизикатә Аԥкра аԥышәарақәа, ҿырԥштәыс иаагозар, аамҭа ишиашо аҟәардәқәа. Убри аҟнытә ари ирацәоуп Ашьшьыҳәа, насгьы мыцхәы абжьы ӷәӷәала. Убри аҟнытә ҳара Апрограмма ҳахәаԥшуеит АИ аԥҵара аҳасабала Агентцәа уи акәша-мыкәша Ҳара иҳамоу адатасет иоуит. And in case Уара уҟазшьа змоу Акәша-мыкәша аԥшаара Аҟынтәи аҵара арӷәӷәарақәа, урҭ Иҟаҵәҟьоу Амла
-
+**[Speaker 3]**: 好问题。
+<details><summary>Original English</summary>
+**[Speaker 3]**: That's a great question.
 </details>
-
-<!-- chunk 2/7 -->
 
-### X射线晶体学与多相合成的现实挑战
-
-**Ekin Dogus Cubuk**: 拥有这些数据并且能够有效地将其推导出来吗？我们所做的其实是这样的：我们把X射线照射到材料样品上。X射线在材料内部的原子之间发生散射。这样一来，你就能解析出其晶体结构。同样，理解这背后到底意味着什么至关重要：这就是为什么从我们最初发表的研究工作开始，就专门为此开发了自动化解析系统。过去需要经历大量的尝试和反复摸索。虽然眼前呈现出的数据看似被解析了出来，但再次强调，材料合成中往往同时存在多种共存相（phases present）。如果你稍不注意，就可能把特征错误地归因于不正确的相，或者得出缺乏材料有效性（material validity）的错误结论。利用算法优化和稳定这个解析过程本身就非常具有挑战性。
-
-<details>
-<summary>Original English</summary>
-
-**Ekin Dogus Cubuk**: To have this data and effectively work it out? What we do is essentially this: we direct X-ray beams onto the material. The X-rays scatter between the atoms. That way, you can deduce and understand the crystal structures. That is also why, from some of our earliest papers, we developed specialized systems for this. A lot of effort and trial went into it. What sits before you is obtained, but again, there are multiple phases present. You might assign peaks to incorrect phases or make claims lacking material validity. Utilizing and optimizing this process is fundamentally demanding.
-
+**[Speaker 2]**: 这问题很基础吧。他就像在说“哈哈真可爱”。但老兄，我书架上全都是物理书，你什么意思？什么叫我们还没搞完？
+<details><summary>Original English</summary>
+**[Speaker 2]**: This is like very basic. And he was like, ha, ha, that's cute. But like, dude, like, I have all these physics books. So what do you mean? What do you mean we're not done?
 </details>
-
-**Liam Fedus**: 没错。当元素组合在一起时，你可以将其视为一个根据物理世界状态随时间演进的映射函数。因此，在某个特定日期，你拥有了这些可见的实验观测数据。接着，你可以结合强化学习来构建一个学习环境，在这里你会说：‘好，既然我们有了这个实验数据集，那么，你知道的，下一步科学家应该选择进行哪一项实验，或者我们能从那次实验中获得什么结果？’这同样非常引人入胜，因为它使得我们不必仅仅依赖外部预先编写好的传统计算程序。因为以前的做法往往是模型只记住了特定知识片段，然后你试图让它去匹配模式并给出答案；而现在，你是在为它构建一个能够通过与实验对照来学习任务的环境。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: Right. As elements come together, you can treat this as an evaluation function over the state of the physical world over time. Thus, you can say: on this date, we had these experimental observables. And you can create learning environments with reinforcement learning, where you say, 'Okay, given this array of experimental data, what is the next step a scientist should choose, or what was the outcome from that experiment?' This is also extremely interesting because it allows us to avoid relying solely on hardcoded external programs. Previously, a model might just recall a memorized chunk of knowledge, and you would try to make it produce an answer. Here, you are structuring tasks through comparison with reality.
-
+**[Speaker 4]**: 是的，这里有几件事。首先我觉得，我们在任何物理定律上都绝对还没有搞完。比如即使——
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, so there are a couple of things going on here, right? So I think first of all, we're definitely not done with any of the laws of physics. Like even the
 </details>
-
-**Liam Fedus**: 这就涉及到了模型的工作与现实实验结果的对比。传统模型只是在生成一个静态答案，由此得出某种推理，但这并不符合真正的科学发现流程。科学并不只是给出一个看似合理的论断就算完成，而是必须形成正确的假说策略，并在真实实验中验证这些策略。如果你的论点无法在全新构建的系统中立足，那么对于实际科研来说就是毫无用处的。但当我们面对真实物理实验时，那些看似简单的假设边界往往会彻底崩溃。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: This directly relates to evaluating model performance against actual work. A model produces an answer, and people might say, 'Oh, it generated a reasonable conclusion.' But it does not work that way in nature. What is truly required is proposing accurate hypotheses, obtaining the results, and then establishing sound strategies based on whether those hypotheses hold up under empirical weight. Purely theoretical arguments do not survive when tested in entirely new physical systems. Hence, they are useless for what we care about. But when we run real experiments, simplistic boundary assumptions completely break down.
-
+**[Speaker 2]**: 像量子尺度，好吧；还有非常非常大的尺度，也许吧。但在人类尺度、在材料尺度上，还有什么没搞完的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Like at quantum scale, okay. But and like maybe like, you know, very, very large scale. But like at human scale, at like, you know, material scale, we're like, what's left?
 </details>
-
-### 还原论的局限：从狄拉克方程到复杂化学
-
-**Nathan Labenz**: 这引出了一个我一直想请教的问题，尽管我有点担心自己会偏离主题。作为一个非物理学出身的工程师，我常常思考：从根本上说，我们在物理学上不是早就已经把基本规律搞清楚了吗？那么为什么还需要这么费劲？难道我们现在还没有一套完善且终极的物理理论吗？这是一个很好的问题，也是一个非常核心的疑问。很多人会打趣说：‘哈哈，是啊，既然基本定律都有了，你们现在还没解决的问题到底是什么？’也就是说，我们明明在微观层面掌握了基本方程，为什么在复杂材料层面仍然无法直接计算出一切？
 
-<details>
-<summary>Original English</summary>
-
-**Nathan Labenz**: This brings up a question, though I am wary of digressing too far from the main topic. As an engineer rather than a physicist, I still wonder: fundamentally, haven't we already figured out the underlying physics? If so, why is this so hard? Could it be that we still lack a complete theoretical framework? It is a great question, and quite fundamental: 'Haha, yes, that is sweet—what is it that we haven't resolved yet?' In other words, if we have the equations, why haven't we definitively conquered materials at scale? Why did we leave so much behind? It is a genuinely great question: we haven't finished it yet, have we?
-
+**[Speaker 4]**: 这真是个很好的问题。为什么我们还没搞完，这非常有意思。有一个大家常讲的故事：Dirac 在 1920 年代末研究量子力学时，写了一本关于量子力学的教科书，他有点把它描绘成一切都搞定了。然后有一句大家喜欢引用的话——我不确定到底准不准确——但据说 Dirac 说：“剩下的都是化学。”意思是他能解氢原子了。
+<details><summary>Original English</summary>
+**[Speaker 4]**: It's a really good question. It's very interesting why we're not done yet, right? So there's a very common story people talk about. Like when Dirac was figuring out quantum mechanics, like late 1920s, he wrote a textbook about quantum mechanics and he kind of framed it as it's all done. And then there's a phrase people like to quote. I'm not sure actually how accurate it is, but apparently Dirac said, the rest is chemistry. The idea being like he could solve the hydrogen atom.
 </details>
-
-**Ekin Dogus Cubuk**: 嗯，关于这一点，科学史上流传着一个非常著名的典故。当保罗·狄拉克（Paul Dirac）奠定非相对论量子力学的基础时，他曾给出过一段著名的论述，仿佛一切基本的物理规律都已经尘埃落定。人们非常喜欢引用狄拉克的那句名言。虽然我不敢百分之百确证原话的每一个字，但大意是狄拉克宣称：‘大部分物理学以及全部化学所必需的底层数学定律已完全明了，剩下的困难只在于这些方程过于复杂而难以求解。’很多人由此开玩笑说：‘剩下的工作全归化学家了。’当时的乐观想法是，既然他能精确求解氢原子的一切性质，那所有问题就应该都能迎刃而解。
 
-<details>
-<summary>Original English</summary>
-
-**Ekin Dogus Cubuk**: Um, well, there is a famous historical perspective on that. When Dirac formulated quantum mechanics, he made an assertion that seemed to imply that everything essential was essentially done. People love quoting this famous line. I'm honestly not sure how historically precise every nuance is, but Dirac essentially remarked that the underlying physical laws necessary for the mathematical theory of a large part of physics and the whole of chemistry are thus completely known, and the rest is just chemistry. The intuition was that because he could solve the hydrogen atom analytically, everything else would follow.
-
+**[Speaker 2]**: 把所有东西组合起来就行了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Just compose everything.
 </details>
-
-**Ekin Dogus Cubuk**: 是的，也许在纸面上确实可以这么说。但实际上，你或许可以求解一个极其简单、孤立的系统，比如一维链状排列的几个氢原子，但我们根本无法从第一性原理精确求解稍微复杂一点的真实体系——比如让氢原子与含氮化合物或者其它多种元素相互作用。物理学家喜欢研究高度对称、没有外在干扰的单原子或极简模型，在真空中计算完美球形对称体系，就像物理学笑话里说的‘真空中的球形奶牛’。可过去一百年的科学进展让我们清醒地认识到，真实世界完全不是那么简单的。仅仅把对氢原子的理解向外推演一步，就极其艰难。而且这绝不仅仅是化学层面的复杂性，它直接触及了物理学本身的深层未解之谜。
 
-<details>
-<summary>Original English</summary>
-
-**Ekin Dogus Cubuk**: Yes, perhaps in principle. You can solve a very simple toy system, like a 1D chain of hydrogen atoms, but we could not solve realistic, complex interactions—say, binding hydrogen with a nitrogen compound or complex reagents. That is where pure simplicity gives way to messy chemistry. Physicists genuinely love pristine, unadorned, isolated atoms—systems so simple that they can be solved analytically, like the proverbial spherical cow. But what we have learned over the last 100 years is that it is simply not that easy. Expanding beyond our basic understanding of hydrogen proved exceedingly difficult. And this is not merely a matter of chemistry; it represents deep, unsolved physics.
-
+**[Speaker 4]**: 对，他也许能解一维氢原子链，但他当时解不了比如说氮和氧的相互作用。不过没关系，那只是化学。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, he could maybe solve like a chain of one D hydrogen atoms. But then he cannot currently solve, say, nitrogen interacting with oxygen. But that's okay. That's just chemistry.
 </details>
-
-### 超导之谜与“多者异也”的涌现法则
-
-**Liam Fedus**: 事实上，这里面蕴含着大量的现代物理问题。我想指出的其中一个至今我们仍未能从根本上理解的现象，就是高温超导性（superconductivity）。很多人会问：你们所谓的‘高温’到底有多高？是175开尔文，还是200开尔文？当人们谈论‘高温超导’时，指的往往是非常规超导（unconventional superconductivity）。在常规超导中，电子配对主要是通过晶格振动的声子介导机制来完成的，这可以通过同位素效应（isotope effect）在实验中得到验证——当你改变原子的同位素质量时，超导转变温度会发生可预测的规律性偏移。但在高温非常规超导体中，物理学家至今未能建立起一个普适公认的微观理论。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Indeed, there is an enormous amount of genuine physics here. To give you one clear example that we still do not fundamentally understand today: superconductivity. And when you ask what 'high temperature' means to people—is it 175 Kelvin, 200 Kelvin? When we say 'high-temperature superconductivity', we are often discussing unconventional superconductivity. In conventional superconductors, pairing is predominantly phonon-mediated. In those cases, you observe the isotope effect: as you substitute different atomic masses, you observe a direct shift in critical temperature. But in unconventional superconductors, they do not obey these standard rules, and physicists still lack a unified, predictive theory.
 
+**[Speaker 3]**: 是的，物理学家真的很喜欢单原子这种特别简单的系统。那也是你唯一能解的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, physicists really love single like atom, really simple systems. And that's all you can solve.
 </details>
 
-**Liam Fedus**: 不仅如此，我们根本无法确信我们掌握了预测非常规超导体的理论工具。现有理论在解释某些特定效应时或许有用，但面对复杂强关联体系时却常常束手无策。我们需要在真实物理世界中去探寻答案。这就是为什么把人工智能与实验理论相结合来进行材料发现显得如此关键。人们常常忽略了自然界的一个核心规律，正如诺贝尔物理学奖得主菲利普·安德森（Philip Anderson）在那篇著名的论文中所写道的那样：‘多者异也’（More is Different）。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Furthermore, we cannot reliably predict new superconductors. And superconductivity is just one prominent example among many phenomena we don't understand. We have partial theories, but there are countless systems where theoretical tools fail to capture many-body interactions. What I mean is that there are so many collective effects we urgently need to find out. This is why applying AI in conjunction with theory to explore discovery is vital. People often wonder what creation truly entails. There is that famous quote from Phil Anderson: 'More is different.' It means that even if you understand the fundamental microscopic laws governing individual elements, when you assemble many of them together, they behave in fundamentally novel ways that could not have been deduced by simple reductionism.
-
+**[Speaker 4]**: 球形奶牛。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Spherical cow.
 </details>
-
-**Liam Fedus**: 安德森的核心洞见在于：哪怕你把支配单个组分的微观基本定律研究得一清二楚，一旦你将大量相互作用的元素组合在一起，系统的集体行为就会展现出全新的、质的飞跃。基本定律本身可能是简洁明了的，但多体系统的集体行为却异常复杂，以至于仅凭理论推演几乎无法进行全局仿真。这就是‘涌现’（emergence）与‘普适性’（universality）的力量，它奇妙而深邃。这也正是深度学习模型在模拟复杂多体物理系统时表现出惊人潜力的原因：我们在所有深度模型中看到的大尺度通用能力，恰恰呼应了复杂物理系统中的涌现现象。
-
-<details>
-<summary>Original English</summary>
-
-**Liam Fedus**: Anderson's point was that understanding the elementary microscopic laws is one thing, but when you add diverse elements together, their collective behavior behaves in fundamentally distinct ways that simple reductionist physics cannot trivially extrapolate. How do you understand the behavior of vast numbers of interacting entities? Individual laws look straightforward, but collective behavior is extraordinarily difficult to compute or compare directly. That is emergence and universality; it is truly remarkable. That is also why deep learning models are so fascinating here. We observe power laws and universal behavior across deep architectures, mirroring the emergence and versatility we find in physical systems. A lot of theoretical physics focuses precisely on where emergence originates.
 
+**[Speaker 3]**: 对，球形奶牛。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, spherical cow.
 </details>
 
-### 材料逆向工程与‘材料界的台积电’构想
-
-**Nathan Labenz**: 确实如此。在理论物理领域，关于涌现和复杂系统的探讨浩如烟海。但如果我们从实际的材料工程目标出发——假设你希望获得具有某种特定宏观性能的新材料，你不仅需要设计它，还需要知道如何在物理上合成它。从理想状态下完全逆向工程（reverse-engineer）任意给定性质的材料，到现实中往往只能通过大量繁琐的经验试错，这两者之间究竟有多大差距？将已知数据转化为可以直接生产的合成配方，真的有可行路径吗？
-
-<details>
-<summary>Original English</summary>
-
-**Nathan Labenz**: Certainly. There is a vast body of theoretical literature examining emergence. But turning to the engineering outcome: suppose you want to ensure specific physical properties in a target material. You try to synthesize it, and then you need to figure out how to actually arrive at that desired state. Is that feasible? Can you reverse-engineer arbitrary target states? Does that have practical validity? What often happens is that after endless trials, researchers still don't know precisely what transpired. I think there is a huge gap between attempting to reverse-engineer everything and iteratively improving real material properties.
-
+**[Speaker 4]**: 但事实证明，我觉得我们在过去一百年里学到的是，首先那不是真的。它并不是解氢原子那套方法的简单延伸。而且“剩下的”也不只是化学，里面其实有很多物理。我是说，我想我们至今还没搞清楚的事情之一就是高温超导。不过还有很多其他——
+<details><summary>Original English</summary>
+**[Speaker 4]**: But it turns out, I think what we learned in the last hundred years is first of all, that's not true. It's not like a simple extension of what it was to do is hydrogen. And it's not just, the rest is not just chemistry. There's actually a lot of physics there. I mean, I guess one of the things we still haven't figured out is high temperatures for conductivity. But there are a lot of other
 </details>
-
-**Liam Fedus**: 我认为通往这个目标的路径是存在的。我们之所以难以做到对所有材料进行理想化的逆向工程，是因为材料合成既涉及热力学平衡，又涉及复杂的动力学竞争。在这两者的复杂博弈中，我们常常需要剥离大量干扰因素。好的，试想一下：你从过往的学术论文或者数据库中提取了大量已知数据，但当你尝试进入实验室去重复并制造它们时，你是否能百分之百成功？这就像在探寻一种全新的工业制造范式。我之所以经常思考这个问题，是因为这关乎一家科技公司的长远定位。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: I believe there is. The reason we struggle to cleanly reverse-engineer everything is that material synthesis is an intricate competition between thermodynamics and kinetic pathways. In sorting through those coupled processes, we also have to eliminate endless confounders. Okay, consider this: given all the prior publications and literature data, can you actually replicate those findings when entering a real synthesis workflow? Is it a predictable process or sheer trial-and-error? The reason I frame it this way is that it shapes how we conceptualize the entire enterprise.
-
+**[Speaker 2]**: 你们说的高温是指 175、200 之类的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And high for you is like 175, 200.
 </details>
-
-**Liam Fedus**: 大家都很清楚台积电（TSMC）在半导体领域的定位：它是一家代工厂（foundry），专门负责制造极其精密的半导体芯片，而设计这些芯片的往往是外部设计公司。但台积电之所以拥有不可替代的护城河，是因为它掌握了世界上最顶尖、最可靠的物理制造与工艺流程。我们完全可以把同样的理念引入到先进材料领域：建立一个‘材料界的台积电’。人们来到这里，提出他们想要的材料功能与性质需求，而我们的系统则深入理解底层合成动力学，将其转化为高通量物理制造流程，就像一个物理世界的编译器一样。这听起来有点像《星际迷航》中的复制机，但它正通过自动化实验室与AI的结合逐步变为现实。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: Think about TSMC: TSMC is the premier fabrication foundry for semiconductors, though they don't necessarily design the end-user products themselves. Yet everyone relies on TSMC because they master the intricate, high-yield manufacturing processes. You could imagine becoming the TSMC for materials. Customers and scientists come in with specifications for the properties they desire, and our platform understands the synthesis process and compiles the exact chemical and thermal recipes. It functions like a compiler for the physical world—much like a replicator in Star Trek. That is the long-term vision we are building toward.
-
+**[Speaker 4]**: 人们说高温超导（原话 high temperatures for conductivity）时，指的是非常规超导。有一种常规超导，主要是由电声耦合驱动的。那种情况下你能看到同位素效应：如果你取同一个系统，只把其中一个元素的质量换一下，你会看到超导温度按你预期的速率下降。那是常规超导。但更高温度的超导体，比如铜氧化物（cuprates），大概在 77 开尔文、93 开尔文左右，事实证明它们不遵循那套物理，但我们不知道它们遵循什么物理。它们就是不可思议的超导体。而且不止于此。这当然是个非常热门、我们尚无理论的话题，但还有很多其他我们不理解的东西。比如，即使是简单量子力学系统里的强关联，我们也还无法模拟。密度泛函理论（DFT）是个非常强大的工具，在一些东西上极其准确，但只要存在强电子关联，它实际上就无法捕捉到某些效应。有太多东西需要弄清楚了。所以我对 AI 应用于这个领域非常兴奋。因为在理论、计算和实验上，都有太多东西待解。而我们在这里取得的每一个进步，都应该能改善人类生活，因为我们越理解材料和固态物理，就能做出越好的器件。
+<details><summary>Original English</summary>
+**[Speaker 4]**: When people say high temperatures for conductivity, what they mean there is unconventional superconductivity. So there is the conventional superconductivity that's just mainly driven by electron-phonon coupling. And in that case, you can kind of see the isotop effect. Like if you take the same system, but just different weight for one of the elements, you can see the superconducting temperature drops at the rate you expect. So that one is conventional. But then higher temperatures for conductors like cuprates, like the ones that are about 77 Kelvin, like 93 Kelvin, turns out don't obey that physics, but we don't know what physics they obey. They're just incredible superconductors. But it's not just that. So that definitely is one of these like very popular topics. We don't know the theory for yet, but there's so many other things we don't understand. Like, for example, even strong correlation in simple quantum mechanical systems, we cannot simulate yet. Density functional theory is a very powerful tool. It's incredibly accurate on some things. But as long as, as soon as there's like some strong electron correlation, it actually fails to capture some of the effects. There's so much to figure out. That's why I'm really excited for AI to be applied to this field. Because theoretically, computationally and experimentally, there's so much to figure out. And every improvement we make here should improve human life. Because you know, the better we can understand materials, solid-state physics, the better devices we can make for them.
 </details>
-
-**Nathan Labenz**: 如果我们要满足这种宏观层面的苛刻要求，让AI在浩瀚的原子排布与合成路径中进行搜索，这是否是一个寻找正确构型与相图配置的优化问题？这里面存在明确的目标函数（objective function）吗？还是说物理现实比这要复杂得多？
-
-<details>
-<summary>Original English</summary>
 
-**Nathan Labenz**: If we consider those requirements, is this essentially an optimization problem over crystal configurations and phase space? Is there a well-defined objective function that you can simply plug into an optimizer, or is the reality far more open-ended?
-
+**[Speaker 3]**: Phil Anderson 有句名言叫“More is different”（多者异也），意思基本上是：你可能理解某件事的所有基本定律，但当你把很多东西加在一起时，它们的行为会与简单物理所告诉你的有质的不同。所以理解大量事物如何共同行为，看起来应该很简单——初始定律很简单——但集体行为极其复杂，真的很难建模。
+<details><summary>Original English</summary>
+**[Speaker 3]**: There's this famous quote by Phil Anderson, which is more is different, which is basically you may understand all the basic laws of something, but when you add many things, they behave qualitatively distinctly differently from how the simple like physics should tell you. So understanding how lots of things behave together, it seems like it should be simple. Like beginning laws are simple, but the collective behavior is so complicated that it's really hard to model.
 </details>
-
-**Liam Fedus**: 不，据我所知，这远非一个单一的目标函数所能涵盖。真实物理世界的复杂性要大得多。当人们在谈论通用超级智能（superintelligence）时，往往只关注数字世界；但我们所追求的超级智能，必须能够在物理世界的尺度上拥有敏锐的感知、推理和执行力，必须直面大自然的所有非线性和意外情况。
-
-<details>
-<summary>Original English</summary>
 
-**Liam Fedus**: No, from what I've seen, it cannot be reduced to a single objective function. It is vastly larger and more nuanced than that. When people discuss superintelligence, they often restrict their imagination to purely digital domains. But true synthesis superintelligence must meet the physical world eye-to-eye, confronting nature's nonlinearities and unexpected phenomena directly.
-
+**[Speaker 4]**: 就像涌现性和普适性，这很疯狂。我们在深度学习模型里也看到了这一点，对吧？我们在深度学习里到处都能看到幂律（power laws），我们不理解，但它非常让人想起物理学里的涌现性和普适性。
+<details><summary>Original English</summary>
+**[Speaker 4]**: It's like emergent and universal, which is crazy. And we're also seeing this with deep learning models, right? Like we see power laws everywhere in deep learning. We don't understand, but it's like, it's very reminiscent of physics where there's emergence and universality.
 </details>
-
-### 相变物理学与X射线衍射图谱的现实解析
-
-**Nathan Labenz**: 回到刚才提到的多相共存（phases）。你能展开讲讲相变在材料科学中的意义吗？我理解这与涌现现象有着密切的联系，而且它似乎也是实验室中识别新材料的关键信号。
 
-<details>
-<summary>Original English</summary>
-
-**Nathan Labenz**: Circling back to what you mentioned about phases: could you elaborate a bit more on phases and phase transitions? In my mind, that links directly to emergence, and it serves as a crucial physical signal for identifying novel phenomena.
-
+**[Speaker 3]**: 物理学界已经有很多关于神经网络中涌现现象的理论论文了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: There's been many theory papers in the physics world about emergence in neural networks.
 </details>
-
-**Ekin Dogus Cubuk**: 是的，相变是非常迷人的物理现象。对大多数普通人来说，最直观的例子就是烧开水：当你不断给冰加热，冰会融化成水；继续加热到临界点，水会剧烈沸腾变成水蒸气。这代表着系统从一种凝聚态物理相剧烈跃迁到另一种相。在理论物理和计算机科学中，著名的伊辛模型（Ising model）也是研究相变的经典范例：在自旋系统中，相邻自旋倾向于同向排列（朝上或朝下），在不同温度下，系统会从无序状态自发组织成有序铁磁态。相变使物理学家能够清晰地观测宏观性质如何在微观连续变化下发生突变。
 
-<details>
-<summary>Original English</summary>
-
-**Ekin Dogus Cubuk**: Yes, phase transitions are profoundly captivating. For most people, the classic mental model is boiling water: you apply heat to ice, it melts into water, and at the boiling threshold, it transforms into steam—a stark transition between distinct physical phases. Another quintessential example widely known across physics and computer science is the Ising model. Spins can be oriented up or down, and as temperature changes, they abruptly self-organize from randomness into correlated order. Phase transitions provide a rigorous framework for physicists to investigate emergent phenomena.
-
+**[Speaker 4]**: 绝对是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Absolutely, yes.
 </details>
-
-**Ekin Dogus Cubuk**: 在实验材料学中，我们同样通过改变温度、施加压力或引入不同反应前驱体来诱发反应，促使原子重新排列并形成全新的晶体结构。在这个过程中，X射线衍射（XRD）就成了我们的‘眼睛’。因为当材料内部的原子几何排列发生改变时，X射线衍射的衍射峰位和强度也会随之剧烈改变。但在真实的固相合成实验中，实际情况远比理论复杂：当你第一次尝试合成某种目标材料时，结果从来不是简单的‘成功’或‘失败’（是或否），在反应炉里取出来的产物往往是极其复杂的混合相。
 
-<details>
-<summary>Original English</summary>
-
-**Ekin Dogus Cubuk**: In materials synthesis, we similarly vary temperature or introduce reactive conditions to trigger reactions. The atoms begin reacting and organizing into novel crystal structures. This is directly reflected in the X-ray diffraction patterns: because the atomic geometry has changed, the diffraction peaks shift dramatically. But in practical, real-world materials discovery, when you run an experiment for the first time, the outcome is never a clean binary 'yes' or 'no'. What you obtain is an extremely messy mixture of coexisting phases.
-
+**[Speaker 3]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
 </details>
-
-**Ekin Dogus Cubuk**: 在这个混合相样品中，可能只有极少量的目标产物，或者生成了某种意想不到的二维晶体（2D crystal），而绝大部分则是完全不需要的副产物。传统的物理仿真软件在这里很难精确还原这种复杂的非平衡态动力学。这就需要我们的材料智能系统能够看懂复杂的XRD图谱，并敏锐地判断：‘虽然大部分是杂质，但这里出现了一个微弱的新相特征，让我们调整温度和烧结时间再试一次。’这就是为什么将自动化物理实验与AI闭环连接起来能够产生真正的突破——它不仅替代了人工查阅XRD图谱的耗时过程，更赋予了机器在真实物理世界中自我迭代的科学直觉。
 
-<details>
-<summary>Original English</summary>
+### 合成工艺与材料性质的解耦
 
-**Ekin Dogus Cubuk**: Within that intermediate mixture, you might have tiny traces of the desired phase, or unexpected 2D crystals, along with various precursor phases that you never intended to make. This complexity makes standard simulations inadequate, which is why having an automated physical lab connected to AI is indispensable. A materials scientist or an AI system looking at the XRD can say: 'Wait, there is an interesting trace here; that might not be the primary phase, but let's alter the synthesis parameters and run another cycle.' For our listeners: XRD stands for X-ray diffraction, which illuminates atomic structure. And that is where the real breakthroughs in discovering novel physical phases happen.
-
+**[Speaker 2]**: 我的另一个追问是关于这个过程的——我们姑且叫它“过程”和“最终结果”。比如你想让材料具有某些目标性能，然后你得弄清楚怎么通过工艺达到那里。把这两件事分开值得吗？这样你就可以训练一个模型，给定任何你想要的理论终态，去完美地逆向工程出任何工艺？这有意义吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: And then my other follow-up question was also just on the process of, let's call it the process and the end result. Like let's call it like you want to have these properties that you're targeting for materials. And then you have to figure out the process to get there. Is it worth separating these things so that you can have, like you just train a model that perfectly reverse engineers any process whatsoever, given whatever theoretical end state you want? Is that meaningful?
 </details>
-
-<!-- chunk 3/7 -->
-
-### 相变观察与实验可重复性困境
 
-**Speaker A**: 在任何地方都无法直接观察到相变的确定性边界。它并不会显现出来。这里存在着物理材料层面的某种固有复杂性。利用现有的这些手段，我们正在经历一个不可思议且至关重要的科学探索过程。因为如果去审视这些“存在”与“不存在”的临界状态，就会发现它完全属于疑难复杂问题的范畴。回头来看，你是否能够做出一个完全明确且毫无歧义（unambiguous）的判断？在此处，往往存在着多种截然不同的解释（interpretations）。事实就是如此。难道这不是理所当然的逻辑吗？面对这样一个全新的相态，究竟是什么在困扰着你？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: џьаргьы иҟам афаза азгәаҭара. Лара дыҟаӡам. амаҭәашьартә ҟәыӷара иамоуп Абарҭ шәхы иашәырхәа Уамашәа иубаша акрызҵазкуа аҭҵаарадырратә процесс, избан акәзар арҭ Иҟоуи иҟамзи . ацәгьарақәа рахь иаҵанакуеит ахәаԥшра. Ахынҳәра Уара уоума аҟаҵара Иазгәаҭаз unambiguous. Абра interpretations. Ус ауп. ? Абри ауп логикас иҟоу афаза ҿыц, убри аҟнытә ари Угәы иҵхозеи?
+**[Speaker 4]**: 也许回到我们刚才的对话：因为原子数量超过阿伏伽德罗常数，我们永远不会知道到底发生了什么的确切上下文。我觉得这可能是我们永远无法完美逆向工程一切的原因。但我们只是试图做到足够好的逆向工程，从而基本上能够改善材料的性能。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Maybe going back to the conversation we had about how since there are more than Avogadro's number of atoms, we'll never know the exact context of what happened. I think there might be a reason why we'll never be able to reverse engineer everything perfectly. But we're just trying to reverse engineer sufficiently to be able to improve the performance of the material, basically.
 </details>
-
-**Speaker B**: 依我来看，不确定性始终存在。归根结底，核心问题在于实验的可重复性（replication）。有人可能会问，我们为什么要大费周章去进行实验复现？但我的观点是，这极其困难。整个过程绝非完全确定的（deterministic），不仅如此，还伴随着大量未明确的杂相以及其他物质因素。两种不同的相态甚至可能给出相似的表征图谱，无法得出唯一的定论。因此我认为，单纯依靠现有的系统和化学直觉是远远不够的。在诸多现实条件的限制下，消除这些歧义与无意义的假象极其棘手。既然如此，如果进入到这个领域，你究竟在期待什么？
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Изхысҳәаауа, Иаанхоит ақәымгәыӷра. Нас, Аус злоу арепликациа ауп. Ҳәарас иаҭахузеи, ҳара имҩаԥаҳгоит арепликациа. Аха мап, сара Сгәанала, уи уадаҩуп. Уи нагӡаӡам адетерминисттә, иара убас иҟоуп, ибзиоуп, ԥыҭҩык Еилкаамкәа аҟазаара уҳәа убас иҵегьы амаҭәақәа. Еиуеиԥшым ҩ-фазак Аиашаз илшом акы аҭак аҟаҵара насгьы еиԥшу ахсаала. Убри аҟнытә сара сгәанала асистема даара акраҵанакуеит ахрахәара ахимиатә интуициа Даараӡа иҟалон Аҭагылазаашьақәа ҳасаб рзуны Ацхыраара аныхра аҵакыдара. Ус анакәха, шәара џьара Уҭал арахь Убри инамаданы, Уззыԥшузеи?
+**[Speaker 3]**: 是的。你问的是：有没有一个前向模型，输入一个东西就能预测输出？而且你想创建一个代理模型（surrogate model），它可以——
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. What you're asking is, is there a forward model where you put in an input and you can predict the output? And you want to under, you want to create like a surrogate model which can
 </details>
-
-### 多模态表征与数据先验因子的引入
-
-**Speaker A**: 是的，在我看来，热力学规律难道不是最核心的根本吗？与此同时，先验因子（a priori factor）也起到了决定性的作用。目前它在材料表征方面提供了极大的帮助。我们可以借助 X 射线衍射（XRD）技术，结合电学性能测试，以及电子显微镜（electron microscopy）进行观测和尺寸测量。这些手段确实带来了实质性的帮助（really helps）。计算能力的引入同样关键。但如果让十个人来面对同一个普遍性问题，要给出一个统一的判断依然有点困难（a little difficult）。处理这些计算需要更高的智能水平，甚至如同超级智能一般。它能够指出混淆与冲突的根源所在。长期以来，处理器都在机械地消化数据，但这仅仅是整个数据集的一部分（part of the data）。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Ааи, сгәанала... Атермодинамика Зегь реиҳа ихадоу ииашам? Убасгьы акраҵанакуеит a priori factor. Макьаназы Уи акыр иацхраауеит, ус ауп аҟазшьарба аматериалқәа. Ҳара иҳалшоит анапхгара Арентгентә адифракциа (XRD), уҳәа убас, Ҳаргьы иҳалшоит Афымцатә шәага аҟазшьақәа. Ҳара Аелектронтә microscopy. Нас ашәарақәа. Убас really helps. ИАРА УБАС Аҳасабратә амч. Убри аҟнытә Ауаҩы 10 еиуеиԥшым ииҭа Еицырзеиԥшу азҵаара ақәыргылара a little difficult. Аха азы еиҳау аҟәыӷара аҭахуп. Суперинтеллект еиԥшуп, аҳасабрақәа. Иара илшоит Ҳахьнанагоит аилаӡара Акыр аамҭа уи аҭыԥан Ирҳәоижьҭеи акрааҵуеит избан акәзар адатақәа ус баша апроцессор. Убри аҟнытә part of the data.
+**[Speaker 1]**: 就像输入是那种原子排列的最终状态。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like the input is like the final state of that, this configuration of atoms.
 </details>
-
-**Speaker B**: 不仅如此，由于存在多种不同的测量路径，如果其中某一项数据是错误的该怎么办（Because what if one of is wrong?）？当面对这种矛盾时，你该如何决定采取什么行动（How do you decide what to do?）？作为一名专业研究人员（As a specialist），你如何确立真相？如果仅仅盲目相信模型，认为自己的模型能够研究并解释一切，那是不切实际的。我甚至不知道自己正在面对什么，人们往往只是盲目地敬畏机器。正因如此，我们才不得不对数据持怀疑与回避态度。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: Уи адагьы Еиуеиԥшым амҩақәа Акы еиԥшны ашәара иҵабыргыҵәҟьаны. Because what if one of is wrong? Ус анакәха, ианба Уара иуцәугоит ари адата ? How do you decide what аҟаҵара? As a specialist аиаша? Нас сара ус баша, иудыруама, Сара смодельуп, зегьы ҭысҵаауеит. Сара Сзакәу сыздыруам. Издыруам, насгьы сара Машьынак сыршәуеит. Ааи, ааи. Убри аҟнытә ҳара ҳара адатақәа ҳрыцәцоит.
+**[Speaker 2]**: 然后预测结果是……因为这几乎就像你可以让一个团队做工艺那一侧，另一个团队做性能那一侧，然后把它们接起来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And then the prediction is Because it's about the work almost like you can have one team do the process side. The other team do the property side and then, you know, just raise them.
 </details>
-
-### 上帝视角、AI 代理与麦克斯韦妖假想
-
-**Speaker A**: 在我看来，我们理想中希望拥有一种具备全知视角的上帝能力，使计算机能够洞悉超越人类认知极限的信息，观察到所有的原子（all atoms）。为了实现这一点，必须保存并处理所有数据，而不是像现在这样受到权限与通道的制约。遗憾的是，我们至今收集的数据依然残缺不全，未曾真正触及全部核心信息。在人工智能和模型的探索方向上（model, right?），人们总设想这个模型掌握了所有这些数据（has all this data），宛如上帝掌握一切信息比特那样。但当前的传统智能代理所能重构和接触到的，实际上仅仅只是极小的一个数据子集（subset of data），或者说有限的片段。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: Ум, сара Сгәанала, иҟалап исымазар акәхарын ҵакыс иамоу Анцәа дихәаԥшуан. Еиҳахон ауаа раасҭа адыррақәа ҭанагалар алшоит акомпиутер. Рыцҳарас иҟалаз, ҳара, Ахәаԥшра all atoms. Убри азы Еиқәырхатәуп, ҳара Усҵәҟьа иҳахәҭам анеирҭа. Рыцҳарас иҟалаз, ҳара уажәгьы ҳаҟоуп Иарбан дыррақәоу еизгоу акгьы ҳԥыхӡом. АИ аганахь ала аҽаԥшьгара, —уи, ум, уазхәыцроуп аҭҵаара, ианба еиԥш model, right? Ари амодель has all this data. Убри азын, Анцәа зегьы имоуп. абитқәа ма убас еиԥш иҟоу акы адәылҵырҭа. Убри азоуп уара аинформациа. Уажәы Ари традициатәуп агент- урҭ рҟынтәи аиҭашьақәыргылара ииашаҵәҟьаны Иҟалоит уи иалагӡаны. subset of data. Мамзаргьы абарҭ зегьы.
+**[Speaker 1]**: 是的，我觉得把这些智能体工作流拆分到这些不同领域，能取得很多进展。我觉得在合成预测上我们也能做很多经验性工作。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I think there's a lot of progress we can make in terms of these like, you know, splitting up these agentic workflows to these different areas. I think there's a lot of like empirical work we can make on synthesis prediction as well.
 </details>
 
-**Speaker B**: 是的，早在 19 世纪，人们就在思考系统的熵增规律。当时曾提出过一个著名的思想实验：如果存在一个能够观察每个微观粒子的智能体——正如麦克斯韦妖（Maxwell's demon）那样——去逆转熵增过程，情况会怎样？在我看来，你提出的关于未来的长远展望，就类似于我们要保护和利用如此庞大的微观信息，必须去打破某种常规的限制。毫无疑问，我想表达的正是一种宏观与微观兼顾的全局视野。这让我联想到空调与制冷系统的工作机制，因为它正是这样运行的。但我认为，“这究竟意味着什么”的追问绝非空穴来风：面对世界上所有的这些分子与原子，如果不加节制地倾倒所有参数，而是逐一进行精确测量与控制，我们究竟该如何做到？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Ааи. зааӡа. Сара ииашаҵәҟьаны Ааи, иудыруама, 1800-тәи ашықәсқәа рзы асистема аентропиа иамоуп Иҟан ус ахаҿы иаагаз Аԥышәара: иҟалазеи Ахәаԥшра еснагь ус ҟасҵон, асистема аентропиа, уи Аамҭа ыҟамызт ҳәа сгәы иаанагоит. ҟалоит. Аха аргумент ақәыргылатәуп Аныхра ентропиа аизҳара. Ус анакәха, макьана ҳахьымӡацгьы Убас иаҟароуп Максвелл иџьныш ала, сара Сгәанала, уара утәы Азҵаара даара хара иԥшуа иазкны ԥхьаҟатәи аамҭа, ҳара ҳахь Ҳара иҳахьчап убриаҟара адыррақәа рацәоуп, ҳара Ҳаиԥырҵыр акәхоит аԥыргара. Ааи, мап, ҳәарада, мап. Сара исҳәарц исҭахыз абри аҩыза акәын амҽхакрбага. Ари исгәаланаршәоит Аус сымоуп. аҳауархьшәашәага, избан акәзар Убасҵәҟьа ауп ишус ауеи. Аха саргьы сгәы иаанагоит "Изакәызеи" азҵаарақәа Амала иааумхәан адунеи аҿы иҟоу адаԥаҩқәа зегьы Зегьы мыцхәы иумырҭәын ахархәагақәа, акәымкәа Еишьҭагыланы зегьы рықәҭыхра ". Ишԥаҟаҳҵо уи?
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-### 分布式协作与虚拟会议的局限
 
-**Speaker A**: 确实如此，完全同意。这正是我所考虑的核心问题。要在单个原子的层面上增强可视度与观测精度，目前几乎是不可能的；但如果需要，我们正试图引入更强大的隐藏变量与分析手段。此外，关于协作方式和地理分布的问题：你对加利福尼亚有兴趣吗？还是尼泊尔或者澳大利亚？我们原本有着宏大的国际合作计划，希望能更加开放。然而你当前所处的物理位置和环境成本构成了巨大的限制。就像我们现在这样，通过远程资源进行交流——当前我们正在使用 Zoom 会议系统（This is Zoom），你的物理位置依然会产生直接的影响。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Ииашоуп. Ибзиоуп, ааи. Ибзиоуп, ааи. Ааи, ааи. Ииашоуп. ИБЗИОУП. Ааи, ус сгәы иаанагоит. Ишԥа ҳәа азҵаара Ааи, ус ауп. Уара Алаԥшра аизырҳара хаз-хазы атомқәа Иҟамло, аха ҳара ҳара иацаҳҵоит идуӡӡоу иҵәаху аԥсахгақәа, уҭахызар. Ааи. Ааи, насгьы аинтересқәа: Угәы иҵхо уара Калифорниа? Ибҭахӡами? Непал ма Австралиа ? Ааи, иҳалшон. Уи ыҟоуп Апланқәа ҳамоуп Еиҳаны иаарттәуп Уара умҩақәҵоуп, уахьыҟоугьы ахә. Ааи? Like here, we have Ҳара даара иаҳгәаԥхо уантәи, ҳресурсқәа . Уара ишуҳәаз еиԥш, аиԥшымрақәа ыҟазар ауеит This is Zoom. Сара исымоуп Уахьыҟоу анырра анаҭоит уара. Ааи.
+**[Speaker 1]**: 就是输入那个原子排列，你可以用什么工具？给定这些实验证据、之前的文献、之前的论文，你到底怎么把它做出来？而你最终要测试的是，你到底能不能把它复现出来。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Where it's like, you know, taking in that that configuration of atoms, what tools can you use? How, given this experimental evidence, given prior literature, prior papers, how do you actually get to these things? And you ultimately are testing, you know, are you able to actually replicate it or not?
 </details>
-
-**Speaker B**: 是的，我对此深有体会。实验室是不可替代的实体环境，其实体资源、实验条件和材料样本都受制于物理边界。计算工具与理论方法（Or how）固然能从高层抽象（high level）的角度提供全局洞察，但这两者究竟该如何真正结合？坦率地说，运行计算模拟固然相对简单直接，但若论及真实准确性，实验测量才是真正的基准。真实实验反映的是无可辩驳的客观事实。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Ааи, исымоуп. алабораториа. даҽакы. Убас иҟоу амазаара хымԥадатәиуп алабораториақәа рҳәаа, иара убас аԥышәа мамзаргьы, иаҳҳәап, аматериалқәа. Иҟоуп Еиуеиԥшым аԥкрақәа. Иаҳҳәап, сара сзызҿлымҳауп, Аҳасабратә аинструментқәа? Or how Аҳасабратә Аԥышәарагьы ус акәӡам Хымԥада еиқәшәоит. Hmm, ah насгьы атеориа аҟынтә Аилкааратә хәаԥшышьа high level. Убас, Ишԥаҟало уи зегьы? ҳаицны? Иҟоуп еиҳа имариоугьы еиҳа ииашаны иуҳәозар, анагӡара асимуляциақәа, аха иҟоуп акы, Еиҳа имариоу, еиҳа ииашаоу аԥышәа. Аԥышәарақәа еиҳа ииашоуп иҟамлаз версиа, насгьы амш.
+**[Speaker 2]**: 我这么说，可能也是从公司的角度在想。你知道 TSMC 有点像是半导体的晶圆厂，但他们不设计半导体。你们也许可以成为材料界的 TSMC——别人带着“这就是我想要的”来找你们，然后你们帮他们把工艺弄出来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The reason I say this maybe also is just thinking about it in terms of a company. You know, the way that TSMC is kind of like a fab for semis, but they don't design the semis. You know, you could be the TSMC of materials where like people come to you with like, well, here's what I want. And then like you can figure out the process.
 </details>
-
-### 科恩-沈方程、密度泛函理论与能量凸包
-
-**Speaker A**: 让我举例说明（Um, let me）。回到材料性质的量子力学本质，沃尔特·科恩（Walter Kohn）与沈吕九（Lu Jeu Sham）创立的科恩-沈方程，为这一领域赢得了诺贝尔奖。他们揭示了如何将极其复杂的量子多体相互作用系统简化为电子密度问题。面对庞大的原子体系与构型空间，必须考虑电子密度分布。后退一步来看，因为不同材料的所有性质并非完全孤立。量子力学计算能够让我们逼近并掌握材料的本质特性，而这正是我们筛选材料时所积极利用的工具。具体到这种材料（That is, according to this material?）：如果其形成能高于其他原子组合，它在热力学上就是不稳定的，无法稳定合成。因此所谓的稳定性，在能量凸包（convex hull）图像上表现为低于其他竞争相的能量面。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Um, let me. аҿырԥштәқәа. Ус анакәха, акы ааҭгылара. Иулшома Ииашоуп. Ааи. — ари зегь реиҳа иҟалап ахархәара аматериалқәа. Лара Кәына-Шема, уи азы Кон априз. Уи еиликааит, Изакәызеи акванттә механика Зегьы рзы аҭыԥ Убри аҟнытә, иаҭахуп системақәа. Аҽи акосмос. Уи зегьы Уазхәыцроуп аҵарҭыша аҭаҭынра иазкны, системақәа. Ус анакәха, абри даара имариоуп. Шьҭахьҟа, Еилылкаап ҳәа сгәы иаанагоит. избанзар зегьы аҟазшьақәа зеиԥш ыҟам. Избанзар Астатиа иатәушәа збоит аҳасабра Аквант азааигәатәра Амеханикатә аҟазшьақәа аматериалқәа. ИАРА УБАС Активла Ҳара ари ҳхы иаҳархәоит аматериал. That is, according to this material? Азы ари аенергиа еиҳазар, Егьырҭ раасҭа урҭ атомқәа, уи ҟалашьа амам аԥҵара рылшоит. Убри аҟнытә аҭышәынтәалара уи иаанаго Аконвекс иқәуп Егьырҭ рцәаҩа аматериалқәеи урҭ аенергиақәа. Ҳм, уи аума?
+**[Speaker 1]**: 是的，就像物质编译器（matter compiler）。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's like a matter compiler.
 </details>
-
-**Speaker B**: 这一点显而易见。在实际评估中，我们需要在指数级增长的体系规模与可承受的计算代价之间取得平衡，这就需要建立逼近算法并容忍一定的误差范围。为了以一定的计算成本（for a certain price）换取效率，我们必须付出妥协。希瑟·库里克（Heather Kulik）教授的研究也多次指出，虽然完全精确的解析解目前并不存在，我们并没有完全掌握真实的基准（We don't really know）。因此在实际计算中，密度泛函理论（DFT）普遍依赖各种近似泛函（approximation）。科恩-沈定理表明电子密度决定基态性质，但我们无法精确获知动能泛函（kinetic energy functional）的具体形式，也没有完美无瑕的理想 DFT 计算机。最终在数值计算中，我们只能依赖各种近似展开。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: Еилкаауп, иаԥсоума ҳара ҳахь... Изхысҳәаауа, иҟалап Еиҳа имариоу, азеиԥш алкаа. Убри азын, ашәпара — абри ауп амҩа Иҟоу акы агара Аекспоненциалтә мамзаргьы асистема ашәагаа, насгьы ирмаҷтәуп иааигәаны , гхак аманы, аҩаӡара. Um, so, аҵакқәа рыԥхьаӡара, for a certain price. Ҳәарада, Уи зегь рыла иманшәалоуп, ҳара иҟаҳҵомызт Ари бзиахар алшоит. ахҭыс. Heather Kulik ҳәаақәҵарала, аха иара убасгьы Адыррақәа ыҟаӡам . We don't really Ҳара иаадыруеит урҭ зеиԥшроу , насгьы DFT зегь рыла ҳара Yes, I think so. Сара Иҟазароуп approximation. Атеорема Кәына-Шема иаанарԥшуеит Анеирҭа . And for models, шьаҭас иҟаҵаны аҵарҭыша аҵарра, ҳара иҟаҳҵаӡом Афункционалра kinetic energy. ИАРА УБАС Ҳара иҳамам идеалтәу ДФТ акомпиутер. абри аамҭазы. Аҳасабратә аҵыхәтәан, уара иулшоит зегь раԥхьаӡа иргыланы аԥхьаӡара. Имарианы
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
 
-### 生成模型、变分自编码器与 AI 驱动的材料发现
-
-**Speaker A**: 是的，直到处理更大尺度前，这种计算开销是必须承受的。我想补充说明一点，我早年从事金融领域的量化计算，当时我们受制于单核算力（single core）。从统计与分布的角度来看，当前的变分自编码器（VAE）在数学理念上与之非常契合，都是将复杂高维数据投影到潜空间参数上。但 VAE 涉及到标准差分布，例如一倍标准差（sigma, one sigma）的不确定度度量。计算开销虽然高昂，但这提供了一种极为出色的泛化能力。诚然，单凭我个人无法断言哪种方法绝对最好，但对于预测新型稳定材料而言，这无疑比传统手段优秀得多。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Ааи. Ааи, ааи. But until n- Уара иулшоит иулшоит Сара згәаҭарак ҟасҵоит. , издыруам уара иуҭаху Ари аиҿцәажәара акәу, мамзаргьы? . I came from афинансқәа. Ҳара иҳаман single core. Ари даара доуҳала ВАЕ у еиԥшуп Абарҭқәа аӡәы заҵәык иахь параметр. Издыруама сара стәы. But VAE is sigma, one sigma. Аха Абжьы еиԥшума? Ааи, ааи, ашәпара афаил Макьана иазхоит ахарџь идуӡӡоуп. Ааи. Ииашоу. Уара ухәыҷуп Азеиԥштәра, аха ари даара ибзиоуп. Иара, ииашаҵәҟьаны, Зегь реиҳа ихадоу аамҭа . Акы. Хаҭала сара исыздыруам. зегьы иреиӷьу аметод Апрогнозҟаҵара Аҿыц аҭышәынтәалара аматериал. Иара хымԥада Иидеалтәым, аха Ҳәарада, еиӷьуп даҽа методқәак Исгәалашәоит.
+**[Speaker 1]**: 就是，给定这些需求——
+<details><summary>Original English</summary>
+**[Speaker 1]**: So like, it's like, given these requirements.
 </details>
 
-**Speaker B**: 回顾这些已有手段，在某些特定场景下进行对比确实十分方便，但单纯依靠纯模拟往往难以独立支撑突破。如今，在模拟流水线中融入人工智能（AI）并与实验紧密结合，使得发现周期比以往任何时候都要快得多。相比于在传统实体实验室（laboratories）中进行漫长低效的试错，通过数据驱动与生成模型来发掘新材料要高效得多。以事实和实验数据为基石，结合强大的预测模型，你当前最关注的核心方向正是这个，对吗？好的，让我们继续深入探讨。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Убас, Ахынҳәра урҭ зҳамоу ҳхы иаҳархәоит, Усқәак еиҳа имариоуп аиҿырԥшра аасҭа Урҭ бзиоуп акы. Нас ҳара Ҳара иҳалшоит ари дара рхаҭақәа мацара Асимуляциақәа ахаангьы аха асимуляциатә цәаҳәаҿы , АИ и аекспериментқәа, ԥаса аасҭа еиҳа ирласны. Акы убри акырӡа еиҳа ирласны. Сара исымоуп Еиҳа имариоуп ҿыцқәа раартра аасҭа laboratories. Шәшԥаҟоу? Убас ала шәмодельқәа ииашоу афакт ала Иарбан уара узҿлымҳау? Ибзиоуп,
+**[Speaker 2]**: 非常《星际迷航》。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Very Star Trek.
 </details>
-
-<!-- chunk 4/7 -->
 
-### 材料计算与实验室实验的校准循环
-
-**Speaker A**: 我们拥有计算实验室，在现代材料科学中，你可以通过计算每天运行成百上千乃至上万次模拟。但你真的能完全脱离实体实验吗？我不这么认为。那么，在今天我们究竟还能做到什么？这是真的可以全靠纯模拟吗？
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: We have computation and we also have the laboratory. In modern computational materials science, you can do hundreds or thousands of calculations a day. But can you really do without physical experiments? I don't know about that. And can you really rely purely on simulation today, honestly?
-
+**[Speaker 1]**: 对对对。就是，给定这些需求，这真的是一组合法的构型吗？它真的能存在吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, yeah. But it's like, given these requirements, is this actually like a valid set of configurations? Can this, can this exist?
 </details>
-
-**Speaker B**: 对，这就是我想说明的关键。单纯依靠计算在过去从来都无法完全解决问题。真正的情况是，仅靠密度泛函理论（DFT）等计算方法，往往无法直接准确预测所有材料性质。哪怕运行几百万次计算，仅凭这些算力数据也是远远不够的。因此，我们必须正视现实：单纯依赖模拟是不行的。所以，这里真正的做法是，必须让计算与实验室里实际完成的物理实验紧密结合。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: Yes, that is exactly what I want to say. Pure computation has never been able to do it all alone. In reality, relying solely on DFT calculations fails to capture the true material properties. Even running millions of calculations is not enough. Therefore, we cannot rely solely on simulation. So what really happens is that calculations must be grounded in what is actually carried out in physical laboratories.
-
+**[Speaker 2]**: 它是个好的目标函数吗？我不知道，太大了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Is it a good objective function? I don't know. It's too big.
 </details>
-
-**Speaker A**: 人们现在也在讨论大语言模型（LLM）与材料模拟的结合。这是一种混合架构吗？
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: People are also doing this with LLMs now. Is this a hybrid approach?
-
+**[Speaker 1]**: 是的。我是说，我们某种程度上把我们的使命之一叫做“合成超级智能”（synthesis superintelligence）。所以我觉得这和那个是一致的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. I mean, we kind of talked about like one of our missions as like synthesis superintelligence. So I think it's in line with this.
 </details>
-
-**Speaker B**: 这确实往往是一种混合系统。以长期推进的材料基因组计划（Materials Project）为例，它拥有最顶尖且开源的 DFT 数据库。但实际的科研工作流程是将实验数据与 DFT 相互配合，利用实验基准数据来校准 DFT 模拟。在我们公司内部也是如此：每当我们对某类特定化学性质或材料系统感兴趣时，我们都会在实验室中进行实际的物理实验，并使用实验结果来校准我们的计算模型。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: It turns out to be a hybrid. Take, for example, the long-standing Materials Project, which provides the best open-source DFT databases. In practice, experimental data is used alongside DFT to calibrate the simulations. That is exactly what we do inside our company. When we are interested in a specific chemical property or system, we run experimental tests and use that empirical data to calibrate the models.
-
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-### 生物系统与无机晶体材料的复杂度差异
-
-**Speaker B**: 这就引出了另一个非常关键的对比点。我曾和许多生物学家朋友深入交流过，当他们听说我们在材料科学中所做的事情时，总是感到非常惊讶。他们会问：“在材料科学中，难道你们不能直接看清楚到底发生了什么吗？”因为在结构生物学领域，研究人员可以观察蛋白质折叠结构，并通过 X 射线晶体学衍射（XRD）在埃（angstrom）级的精度上精确重构出分子的三维原子排布。
 
-<details>
-<summary>Original English</summary>
+### 相变、XRD 与多模态表征
 
-**Speaker B**: This is another point. I have talked to many biologist friends, and they are always deeply surprised when we discuss how materials science works. They say: "In materials science, can't you just determine what is happening directly?" Because in biology, you can look at protein structures and reconstruct them down to the exact angstrom level using X-ray diffraction (XRD).
-
+**[Speaker 3]**: 我想深挖一下你刚才说的一个点，你提到了“相”（phases）。我觉得这呼应了 Doja 刚才说的“涌现”。像“相变”这个概念，我觉得很多听众可能并不熟悉。所以你能不能解释一下什么是相变？以及为什么它对于像 RL 环境这样的东西来说是一个有用的信号？
+<details><summary>Original English</summary>
+**[Speaker 3]**: I want to double click on something that you said a little, a little while back, which was you talked about phases. And I think this is, you know, going to Doja's comment about what is like emergence. Like the concept of a phase transition, I think, might be foreign to a lot of the audience. So can you explain what is a phase transition? And then why is this like a helpful signal for something like an RL environment?
 </details>
-
-**Speaker A**: 那么无机材料与生物系统在 X 射线衍射表征上的区别究竟在哪里？在处理生物大分子时，我们会因为投影视角的丢失而损失信息吗？
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: So where is the difference in X-ray diffraction between materials and biology? What information do we lose, and is that due to projection losses? It is hard not to wonder about that question.
-
+**[Speaker 4]**: 相变非常迷人。我觉得生活中人们最容易联想到的例子，大概就是冰融化或者水沸腾。你给冰升温，它看起来还像冰，行为也还像冰，但到了某个温度，它就不再升温了，而是变成了液体——它突然从固相变成了液相。另一个和我们非常相关的例子当然是 Ising 模型，我想计算机科学和数学领域的人也许用不同的名字也在研究它。基本上就是你有朝上和朝下的自旋，如果两个都朝上或者一上一下，它们有不同的相互作用项。温度足够高的时候，它们通常只是随机朝上或朝下，熵占了上风。你降低温度，看起来还是一样；但在某个点上，它们突然开始完美对齐——对，这就是相变。相变非常棒，因为它让物理学家研究某些东西变得更容易了，它们往往还带有某些对我们非常有帮助的空间关联。好，在我们实验室里，相变通常是因为我们把本身是不同晶体的前驱体（precursors）混合在一起，然后升高温度或者做别的事情来促使它们反应。然后原子开始反应，形成这种新的晶体。这会体现在 XRD 图样里，因为通常如果原子的几何结构发生剧烈变化，XRD 图样就会变化很大。但在一次典型的实际材料发现活动中，真正发生的情况是：你第一次尝试的时候，它是行不通的。结果往往不是一个清晰的是或否，而通常是一个非常混合的相。里面通常会有一些前驱体，可能还有一些非晶相，还会有一堆你也许没想做的相。所以这就成了挑战。也正因如此，我们发现把模拟和 AI 结合起来做表征非常困难。模拟总是可以说：“哦，这个相看起来不像我们预测的，但它是预测结果的一个轻微变体，让我现在做个力场计算看看它是否仍然稳定。”或者 AI 可以说：“根据上一个关于这个的实验，这可能不是我们想做的相，所以我们改一下条件。”
+<details><summary>Original English</summary>
+**[Speaker 4]**: Phase transitions are fascinating. I mean, I think the, maybe the one that people can most easily relate to in their life is ice melting probably or water boiling. Like, you know, you increase the temperature of ice and it still looks like ice and it behaves like ice. But there's a certain temperature at which just stops raising its temperature and then turns into liquid. So it suddenly goes from this solid phase to liquid phase. Another one that's very relevant to us, of course, is the Ising model. And I think computer science mathematicians also study this maybe under different names. But basically you can have spins up and down and they have different interaction terms. If they're both up versus one is up, one is down. And at high enough temperature, they're usually just randomly up or down, entropy wins. You lower the temperature, it's still looking the same. But then at some point, suddenly they perfectly start aligning, yeah, the phase transition. Phase transitions are really nice because it makes physicist's life easier for studying certain things. They tend to have certain spatial correlations that really help us as well. Okay, so in our lab, phase transitions come about usually because we mix the precursors that are different crystals, basically. But then we raise the temperature or do something else to encourage them to react. And then atoms start reacting and they form into this new crystal. And this shows up in the XRD pattern because usually if the geometry of the atoms change drastically, the XRD pattern changes a lot. But what really happens in like a typical practical material discovery campaign is when you first try something, it doesn't work. And the outcome isn't just like a clear yes or no, but it's usually like a very mixed phase. It will usually have some of the precursors, it might have some amorphous phase. And then it will have like a bunch of phases that you maybe didn't try to make. So that becomes a challenge. And that's why we found it very difficult to bring together simulations and AI to do the characterization. So the simulations can always say, oh, this phase doesn't look like what we predicted, but it's a slightly variation of it. Let me now do force field calculation and to see if it's still stable. Or like the AI can say, based on the previous experiment on this one, this is probably not the phase we want to make, so let's change the conditions.
 </details>
-
-**Speaker B**: 难道不是这样吗？如果换一种方式来理解，生物大分子的柯尔莫哥洛夫复杂度（Kolmogorov complexity）在某种意义上其实是相对较低的。你可以说生物大分子的序列就像是能够被直接“编译”的代码，具有高度的一致性与规则性。当然，我不是生物学家，不敢断言生物学的一切细节。但在三维超导体或无机材料中，情况完全不同。人们从来无法简单地用一个单一模型来表征这些复杂相态，比如多元非均质晶体，其生长机制和内部形态错综复杂，就像交织的金属键网络。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: But isn't it? If you look at it from another angle, does biology have a lower Kolmogorov complexity in that sense? As we often say, you can think of it as something that can compile along a deterministic sequence. Most people would agree—though I am not a biologist, so I am cautious here. But with 3D superconductors, diamonds, and inorganic crystals, it is completely different. People have never been able to represent them easily. For instance, multi-component crystal lattices and their pathways can be astonishingly complex, like interconnected metal ties.
-
+**[Speaker 2]**: 给听众说明一下，XRD 就是 X 射线衍射，你前面已经描述过了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: For listeners, XRD is X-ray diffraction, which you already described.
 </details>
-
-**Speaker A**: 确实如此，这非常引人入胜。比如在电池电解质的研究中，为什么高性能电池技术如此艰难？问题的症结全都在电解质界面的微观结构与反应机制上。为了追求极高能量密度，电解质在极端工况下极易分解并引发副反应。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: But yes, that is extremely interesting. Have you ever looked closely at electrolytes? Why are high-performance batteries so difficult to crack? Everything hinges right there. Pushing electrolytes to high-energy limits causes degradation and severe parasitic reactions.
-
+**[Speaker 1]**: 是的，有些情况下会出现一个以前从未被记录过的相，它不存在于任何论文或数据库里。所以 AI 实际上得去用这些工具说：“好，什么样的原子排列才能解释这些相？”但这对于指导科学过程变得极其重要，因为假设我们心里有一个目标相，我们真的需要某种“爬山”（hill climb）来获得关于它的更好的测量结果。所以如果它只有 1%，而我们说“其实我们想提高这个相的纯度”，我们就需要对这份实验数据有非常好的测量，才能知道什么存在、什么不存在。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, in some cases, there's like a phase that just hasn't been recorded before. It doesn't exist in any papers or database. And so the AI has to actually go and sort of put, use these tools to say, well, what configuration of atoms would actually explain these, these phases? But this becomes incredibly important for directing the scientific process because let's say we have a phase target in mind. We really need to sort of hill climb that to get better measurements on that. So if it's a 1% and we're like, actually, we want to increase this phase purity. We want to have a very good measurement on this experimental data to say, you know, what is present and what's not.
 </details>
-
-**Speaker B**: 面对这种纳米尺度的复杂演化，对比生物学的发展速度，你觉得材料科学的纳米技术突破为何经历如此漫长的探索？两者的核心区别在于：生物系统是由数百万年的自然进化所塑造出来的精巧自组织系统；而在非生物无机材料中，我们往往要在高温、高压等极端非平衡态条件下，强行将不同的原子与相界面结合在一起。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: When you look at this, how do you think it compares with biology? Progress in nanotechnology and materials has been notoriously difficult over the years. While in biology, evolution over millions of years has produced exquisite self-assembling systems, in inorganic materials under high temperatures, we are forcefully combining distinct atomic phases, where disruptions and boundary defects are everywhere.
-
+**[Speaker 3]**: 所以优势之一是你有了一个明确的可观测变量？回到刚才关于“如何处理不确定性”的说法，似乎你的一部分答案是：让你的可观测特征（observable signature）变得不那么有歧义，不需要再去解读。是这样吗？背后的逻辑是这个吗？还是说你真的就需要定义一个新相，所以这就是你关心的东西？
+<details><summary>Original English</summary>
+**[Speaker 3]**: So one of the advantages is you have just a distinct like variable that you can just observe. Like going back to the statement about how do you deal with uncertainty? One of the, it seems like part of your answer is you make your observable signature somewhat unambiguous. There's no interpretation there. Is that right? Is that like the logic behind this? Or is this like literally you just need to define a new phase? And so this is the thing you care about?
 </details>
-
-**Speaker A**: 在半导体硅基计算领域，我们遵循摩尔定律（Moore's law）实现了算力的爆发。但在材料研发的实验与表征中，是否也能通过工具革新跨越这个鸿沟？
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: In silicon-based computation, we have benefited enormously from Moore's law. But in materials experimentation, can we bridge millions of years of evolution through tool innovations?
-
+**[Speaker 1]**: 我觉得在很多情况下依然存在歧义。比如一个很笨的办法就是做重复实验（replicates），我们当然会做重复实验。但我觉得这依然是个有挑战性的任务，因为它并不是完全确定性的，里面确实存在歧义和其他问题。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I mean, I think there's still ambiguity in a lot of these cases. I mean, like, you know, a very dumb thing is like replicates. We run replicates, of course. But no, I mean, I think there, you know, it's a challenging task because it's not just a fully deterministic. And there are like, well, there are like ambiguities and other things.
 </details>
-
-**Speaker B**: 在我看来，核心在于涌现行为（emergent behavior）的测量。当我们进行 X 射线表征时，我们测得的是能谱信号（spectrum）。但对于复杂的真实无机材料晶体，能谱并不能直接等同于直观的三维微观结构全貌。很多研究者误以为测出一个图谱就能直接反解出完美的空间原子排列，事实并非如此。材料中的缺陷、相变与非晶区构成了极其繁复的行为。生物学中蛋白质遵循相对明确的折叠模板与局部物理化学约束；而在多尺度材料体系中，从微米级的晶界与微观组织结构，到宏观机械与电化学性能，各个尺寸尺度相互耦合，带来了巨大的理论与建模挑战。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker B**: In my view, one of the central problems is understanding emergent behavior. When you take X-ray measurements, you get a spectrum. But for a complex crystal material, that information does not simply equal an obvious structure. People often think: "Isn't it straightforward to deduce the crystal structure?" No, it is far more difficult. In proteins, folding follows certain constrained rules where physics aids structural determination. But in complex materials, emergent phenomena span microstructures across multiple length scales, creating immense modeling difficulties.
-
+**[Speaker 1]**: 两个不同的相实际上不可能与同一个图样一致。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Two different phases can't actually be consistent with the same pattern.
 </details>
-
-### 从算力极限到高价值应用赛道
-
-**Speaker A**: 既然多尺度微观结构给材料计算带来了如此巨大的维度灾难，那么在研究方向的选择上，我们是否应该聚焦在那些经济价值极高、真正能产生重大突破的特殊材料上？比如超导材料、新一代电池，甚至是科幻般的太空电梯高强度纤维？
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Given that microstructures spanning varying length scales make simulation so hard, should we pivot the focus toward high-value materials? When people think of breakthrough materials, things like batteries, superconductors, or space elevators immediately come to mind. What specific categories stand out in your view?
-
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
-
-**Speaker B**: 如果用实际的工业痛点来说话，首先必须提到的是高性能永磁体，特别是如何减少对稀土元素或昂贵过渡金属（例如电池与磁体中的钴）的依赖。从更底层的物理视角来看，我们需要思考计算能力的物理边界。在理论物理中，兰道尔极限（Landauer's principle）定义了每一次计算操作的最小能量耗散。随着计算 FLOPs 数量级随摩尔定律持续攀升，高通量量子模拟的能耗成本也在剧烈上升。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: To speak in direct terms: permanent magnets, and especially minimizing dependence on scarce transition metals such as cobalt in batteries, are paramount. Furthermore, we must consider the fundamental physics of computation. What is Landauer's limit here? Every flop of calculation expends energy, and as calculations scale up, the thermodynamic cost of brute-force computational screening becomes a serious constraint.
-
+**[Speaker 1]**: 所以我觉得，系统利用一些化学直觉非常重要，比如：“好，给定合成条件、给定这些先验知识，这种情况极不可能发生。”然后这就可以用来帮助消除歧义。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And so I think that's why it's really important for the system to use some chemical intuition to say like, okay, well, this would be highly unlikely, given the synthesis conditions, given this prior knowledge. And so that can be used to help disambiguate.
 </details>
-
-**Speaker A**: 没错，10 到 15 年前人们开始大规模尝试高通量材料计算时，往往低估了微观相变所需计算规模与散热问题。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Exactly, that is a profound point. I recall that about 10 or 15 years ago, when large-scale calculations took off, people began encountering these bottlenecks: running massive simulations generates significant heat dissipation and energy consumption.
-
+**[Speaker 3]**: 所以你们在某种程度上是根据预期往里面注入先验？
+<details><summary>Original English</summary>
+**[Speaker 3]**: So you're somewhat injecting priors there based on what you expect?
 </details>
-
-**Speaker B**: 是的，当我们在计算机中模拟接近真实尺度的材料相变时，根据热力学与兰道尔极限，其计算功耗和复杂度会迅速膨胀。如果不结合真实世界的物理约束，单纯依赖盲目的高通量暴力计算，就相当于在没有现实反馈的真空中空转。你不能只建立一个理想化的“完美晶体（perfect crystal）”模型就宣称自己解决了真实世界的问题。在真实的工程场景中，材料往往充满缺陷、杂质和多晶相，现实并不符合理想模型的简单假设。
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Yes. When you perform these intense calculations, heat is generated, and Landauer limits ultimately apply to the efficiency of continuous computation. Computation is massive in theory, but without physical validation, relying only on predictive simulations without empirical checks can lead nowhere. Some people assume you can just model a "perfect crystal" and claim success, but real-world materials possess real defects and disordered boundaries that behave entirely differently.
-
+**[Speaker 4]**: 是的，我觉得热力学是最大的先验，对吧？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, I mean, I think thermodynamics is the biggest prior, right?
 </details>
-
-### 自主化实验室与材料闭环合成
 
-**Speaker A**: 正因如此，很多顶尖的投资者和学者，比如埃拉德·吉尔（Elad Gil）在相关讨论中也指出，单纯的软件与 AI 算法必须与物理世界的实验基础设施相闭环。不能仅仅坐在电脑前做理论预测，而是要加速“合成-表征-反馈”的完整实验周期。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Indeed. One of the most memorable discussions, like conversations with Elad Gil, emphasizes that real impact requires linking algorithms to physical experiments. You cannot just predict in isolation; you have to close the loop through actual experimentation cycles.
-
+**[Speaker 3]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right.
 </details>
 
-**Speaker B**: 我完全同意这一点。光靠漂亮的算法模型不能代替真实的材料制备。很多人引用一句话：“未来的实验室自动化设备就像拥有 140 的智商（IQ 140）。”这句话的真正内核在于：实验室中的自动化设备不再是死板的机械手臂，而是具备感知与实时决策能力的智能代理。
+**[Speaker 4]**: 物理学也是一个很大的先验。另一件让我们在这里受益匪浅的事情，是多模态或者说材料表征。我们可以做 XRD，确实有些相在 XRD 图样上看起来可能很相似，但我们也可以测量它们的电学性质、磁学性质，我们可以测量它们的形貌，比如用某种电子显微镜。然后一些在 XRD 上看起来相似的相，在这些维度上就会看起来不同。这种多模态真的很有帮助。同样，AI 在这里也非常有用，因为人类的上下文和计算能力有限。如果你同时给人 10 种不同的模态，让他们一致地分析所有这些，那有点难。但这对 AI 来说甚至不需要“超级智能”就能做到，非常棒。
+<details><summary>Original English</summary>
+**[Speaker 4]**: And then physics is a big prior. Another one that we really benefit from here is multimodality or materials characterization. So like, we can do XRD, and yes, some phases might look similar on the XRD pattern, but then we can also measure their electrical properties, magnetic properties. We can measure their morphology, like some kind of electron microscopy. And then some of the phases that look similar on XRD will look different in some of these dimensions. And that kind of multimodality really helps. And again, AI is really helpful here because like, humans have limited context and computation power as well. So if you give humans like 10 different modalities at the same time and say, analyze these all consistently, it's a bit difficult. But it's actually not super intelligent for an AI to do it. It's great. Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 是的，它就像超级智能一样，可以做那么多计算，可以查看所有东西。这就回到了那句话——“在不确定性下做更好的决策”：现在它把许多不同仪器上的信号、纵向跨不同实验、跨重复实验地拼接在一起，从而得到底层更好的模型，而不是只过度拟合某一台仪器的某一次测量。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, it's like the super intelligences, it can just do so much calculations. It can look at everything. And this is kind of gets to that phrase about like, this is better decision making under uncertainty, where now it's stitching together the signal across many different instruments, longitudinally, across different experiments, across the replicates, and then kind of getting to this like, underlying better model, rather than just over indexing on one measurement from one instrument.
+</details>
 
-**Speaker B**: I completely agree with that. Predictions alone are not enough; you have to shorten the experiment cycle. People like the quote that "instruments and lab automation should operate with an IQ of 140." What does that really mean? It means the laboratory equipment is not just dumb mechanical arms moving around, but systems capable of intelligent real-time adaptation.
+### 数据保留、麦克斯韦妖与多地实验室
 
+**[Speaker 3]**: 让我确认一下，我觉得你之前也说过，数据量比任何合理的计算机或流程能装下的都要多。所以在某个时刻，你必须丢掉数据，哪怕你有所有这些重复实验，哪怕你有大概 10 种不同的方式去测量同一件事——因为万一你的某个温度传感器坏了呢？那你什么时候把它丢掉？你怎么决定怎么做？作为一个渴求数据的 ML 从业者，我什么都想要，对吧？然后就让模型去学一切。我不知道自己不知道什么，就干脆把机器砸上去。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And let me just like, so you know, you started, I think, a while ago also saying that there's just more data than you can fit in any reasonable computer or process or anything. So at some point, you have to throw out data, even though you have all these replicates, even though you have like, presumably like, 10 different ways to measure the same thing. Because what if one of your temperature things is wrong? So like, when do you throw that out? How do you decide what to do? As a data hungry ML guy, I just want everything, right? And then I just, you know, model, learn everything. I don't know what I don't know, and it's just throw the machine at it.
 </details>
 
-**Speaker A**: 在实现全流程自动化实验的过程中，最初你们遇到了哪些具体的工程瓶颈？
+**[Speaker 4]**: 是的，我们不会丢掉数据。我刚才的意思也许是：如果上帝在观察这个实验，实验里蕴含的数据比人类能装进计算机里的还要多。不幸的是，我们凡人无法观测到所有原子。所以即使数据多到我们存不下，我们实际上也接触不到那些数据。比如我没法追踪所有原子的位置。所以不幸的是，我们仍然处在一个“收集到的任何数据都很珍贵”的阶段，我们不会删掉任何东西。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, so we don't throw away data. I think maybe what I meant was, potentially, like, if God was observing the experiment, there is more data in the experiment than humans can fit in a computer. Unfortunately, us mortals cannot observe all the atoms. So even though there's more data than we could store, we actually can't access that data. For example, I cannot trace all the atom's positions. So unfortunately, we're still in a regime where any data we collect is very precious, and we don't delete any of it.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 也许可以这样理解，和 AI 那边联系起来：想想线性探针（linear probing），比如对一个基础模型做线性探针。这个模型拥有所有这些数据，就像上帝拥有材料在做什么的完整图景。而实验就是这个小小的线性探针，只有大概 8 比特之类的输出。所以你把一个极其庞大的东西粗粒化（coarse graining）成了一点点信息。然后传统的做法是让人来，或者现在让你的智能体来，从这 8 比特信息里重建内部到底发生了什么。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Maybe a way of thinking of it, to connect to the AI side, is like, think about probing, like, linear probing of a foundation model, right? This model has all of this data. So God has this entire picture of what the material is doing. And then the experiment is this little tiny linear probe, which has like, eight bits or something of output. And so you're taking this humongous thing and coarse graining it down to a little bit of information. And then it's now either traditionally a human's job, or now your agent's job to reconstruct from those eight bits of information, what is actually happening inside.
+</details>
 
-**Speaker A**: In your early steps toward automating these lab processes, what were the major bottlenecks you encountered?
+**[Speaker 1]**: 就像一个类比：你没法看到每个参数权重（原话 parameter way）或该输入的每个激活值，你得到的是它的某种子集，或者是整体上的一些粗粒化特征。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like, it's an analog where you can't have full visibility over every parameter way, over every activation for that input. Yeah, you're getting like, some sort of subset on it, or some like, you know, coarse grained features across the whole thing.
+</details>
 
+**[Speaker 4]**: 是的。所以你大概会觉得麦克斯韦妖（Maxwell's demon）的论证非常有意思，因为那有点——
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah. But so you probably find that, you probably do find Maxwell's demon argument very interesting, because that kind of-
 </details>
 
-**Speaker B**: 在最初的阶段，最大的瓶颈在于样品形态的多样性与复杂表征。传统的流程依赖技术员和科学家手动操作电子显微镜：将样品放置到位、调整对焦视野、拍照分析。这种人工操作方式吞噬了海量时间，根本无法实现规模化高通量。因此，我们早期开发了基于机器视觉和自动化控制的自适应程序，让设备能够自主选取扫描区域、对焦并捕获高质量表征图像。如今，这一系统已经演变为完整的自主化实验流：机器能够根据当前数据分析结果，自主决定接下来的合成参数与测量手段，让高通量材料实验室实现全天候不间断的数据采集与迭代闭环。
+**[Speaker 3]**: 你能复述一下吗？他之前提过，但我老是忘。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Can you recite it? Because I don't, he's mentioned it before. I keep forgetting.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 在 19 世纪，人们意识到对于一个孤立/封闭系统，熵必须增加或者保持不变，不能减少，这就是热力学第二定律。然后有个思想实验问：如果有一个非常微小、全知的小妖，它能看着原子，每当一个原子能量较低时就打开门放它进另一个房间，一直这样做从而降低系统的熵，这不就打破了热力学第二定律吗？在很长一段时间里，我觉得关于为什么会这样并没有一个很令人满意的答案。后来在 20 世纪——离我们更近一点——有一篇论文，Landau（原话 Landau）提出了一个论证：删除信息必须消耗能量。麦克斯韦妖在做这件事时会接触到海量信息，以至于它必须删除一部分；而删除信息时它必须消耗能量，这就会确保熵增加。所以尽管我们还没到能成为麦克斯韦妖的水平，我觉得你的问题很有远见，指向了一个我们存储了太多数据、以至于必须删掉一些的未来。
+<details><summary>Original English</summary>
+**[Speaker 4]**: So, you know, in the 1800s, people realized that entropy of a system has to increase or, okay, for a closed system, or stay the same, but it can't go down. It's the second law of thermodynamics. And there was a thought experiment that was asking, what would happen if there was a very tiny, all-knowing demon that could kind of look at atoms, and then whenever an atom had low energy, kind of open a door and let it into this other room, and keep doing this to reduce entropy of the system, which would break second law thermodynamics. And for a long time, I think there wasn't like, a very satisfying answer for why that was the case. But then there was a more recent paper in the 1900s, more recently to us, Landau came up with the argument that you'd have to spend energy to delete information. And Maxwell Zeeman would basically have access to so much information by doing this thing he's doing, that he'd have to delete some. And when he's deleting information, he'd have to spend energy, which would then make sure entropy increases. So even though we're not at the level where we can be Maxwell's demon, I think your question is like, very visionary towards like, a future where we store so much data, we have to delete some.
+</details>
 
-**Speaker B**: In our initial steps, our biggest bottleneck was handling diverse material morphologies. We had technicians and scientists manually operating electron microscopes—searching for regions of interest, adjusting focus, and capturing images. It was extremely slow and unscalable. So we transitioned to automated software that intelligently locates regions, focuses, and acquires micrographs. Now, the machines autonomously synthesize and collect data around the clock, turning the laboratory into a truly scalable, self-driving discovery engine.
+**[Speaker 3]**: 是的，不，我显然没想到那么深。这倒让我想起了空调，空调大概就是这么工作的。但同时，我也就是想问：为什么你们不干脆把世界上所有的传感器都买回来，极其夸张地过度装表、过度做重复实验？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, no, I wasn't, I wasn't obviously going to that extent. It does remind me of the air conditioning. That's kind of how air conditioning works. But also, I think it's just like, a question of like, why don't you just buy every sensor in the world and just like, you know, ridiculously over instrument, over replicate everything?
+</details>
 
+**[Speaker 1]**: 哦，我们就是这么做的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, we do that.
 </details>
 
-<!-- chunk 5/7 -->
+**[Speaker 3]**: 真的吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right?
+</details>
 
-### 实验通量与高带宽控制
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
 
-**Speaker A**: 听到这个真的很让人惊讶。通常大家会觉得缩小规模、关注细节似乎微不足道，但相比之下，那些需要花费数小时运行的实验，是不是更需要更高的通量或更大的带宽支持？当我得知实验周期长达数小时时，确实感到不可思议。
+**[Speaker 3]**: 好吧，行吧。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Okay, yeah, okay.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 是的是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yes, yeah.
+</details>
 
-**Speaker A**: Иџьашьаны Ари уаҳауеит избанзар Аиҵахара хшыҩзышьҭра азҭаразы, Ихәыҷушәа убоит иаҿырԥшны сааҭла инарыгӡоит, ииашоуп? Мамзаргьы Еиҳа ирласны ма Иҳараку Абандҭбаара or something else. Сара иџьеишьеит уи аниаҳа.
+**[Speaker 3]**: 好吧。
+<details><summary>Original English</summary>
+**[Speaker 3]**: All right.
+</details>
 
+**[Speaker 1]**: 是的，我觉得这取决于——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I think it's a matter of like-
 </details>
 
-**Speaker B**: 关键在于，当实验本身确实需要耗费大量时间进行时，在容易出错的关键阶段进行细粒度控制就变得极为重要。换句话说，我们需要更精准、更严格的控制。
+**[Speaker 3]**: 实锤了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Confirmed.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 对，没错。你是想看到单个原子吗？那不可行。但确实，我们加了巨量的遥测，那基本上减少了所谓“隐藏变量”的数量。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, exactly. Are you getting visibility to individual atoms, which is infeasible? But no, we add a huge amount of telemetry, and that basically reduces the number of like, hidden variables, if you will.
+</details>
 
-**Speaker B**: Акраҵанакуа, Аԥышәарақәа ииашаҵәҟьаны Акыр агара Агхара ахьыҟоу астадиақәа аҵакы амазаауеит. Еиҳа ииашоу АКОНТРОЛЬ.
+**[Speaker 3]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah.
+</details>
 
+**[Speaker 5]**: 是的，纯属好奇，你们会担心自己只在加州吗？难道不想去尼泊尔、澳大利亚之类的地方做吗？
+<details><summary>Original English</summary>
+**[Speaker 5]**: Yeah. And just out of curiosity, it is like, do you worry that you're just in like, California? Like, don't you want to do this in like, Nepal and like, Australia?
 </details>
 
-**Speaker A**: 还有另外一点——因为这本质上类似于根本原因数据分析，其边际价值极高。最后，特别是进行专门的 X 射线衍射（XRD）分析测试时，往往需要提前数小时进行准备。而在我看来，真正的处理结果和判定其实只需要几分钟。
+**[Speaker 4]**: 可以啊，我是说，我们确实有计划开更多实验室。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, we could. I mean, we have plans to, you know, open more labs.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 5]**: 因为显然重力、朝向和所处位置都会有影响。
+<details><summary>Original English</summary>
+**[Speaker 5]**: Because obviously, gravity and like, you know, where you face and where you are matters.
+</details>
 
-**Speaker A**: Another thing— избанзар уи еиԥшуп Изыхҟьо данноқәа ранализ, зыхә ҳараку. And, finally, анализ ҷыдала XID- аԥшра аҭахуп 2 Сааҭқәак раԥхьа Алҵшәа, ари, сара сгәанала аминуҭқәа.
+**[Speaker 4]**: 而且专业知识也会不同，对吧？比如在这里，我们有某些特定的专业知识，比如 Stanford 物理系、工程系有某些专业知识，这对我们帮助很大，因为我们可以从那里招人，我们的研究人员可以合作。就像你说的，地理位置可能重要，而不同城市在物理、化学方面也会有不同的专长。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Also, like, expertise can change, right? Like, here, we have certain kinds of expertise. For example, Stanford Physics Department, Engineering Department, has certain kinds of expertise that really helps us, because we can hire from there, our researchers can collaborate. Like, as you said, like, geography can matter, but then different cities can have some differences of expertise, just in physics, chemistry.
+</details>
 
+**[Speaker 3]**: 是啊，那种事我们有 Zoom 就行了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, I mean, we have Zoom for that.
 </details>
 
-**Speaker B**: 噢，当然是这样。没错。而且随着执行的实验数量不断增加，对吧？你们所做的不仅是单一任务。确实如此。这不仅仅是一个孤立的瓶颈工具，而是整个推导与分析链条中的核心环节之一。
+**[Speaker 4]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 就像你的实验会受到你所在位置的影响。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It's like, your experiments are going to be affected by like, where you are.
+</details>
 
-**Speaker B**: О, ҳәарада. Ааи. Нас ԥышәарак еиҳаны анагӡара Ааи? You are performing. Ус ауп. аҩныҵҟа Ари уадаҩрак мацара акәӡам. аинструмент. Ари ус акәӡам алкаақәа рышьҭақәа руак.
+**[Speaker 1]**: 是的。Periodic 的未来不会只是一个单一的实验室。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. Yeah, I mean, the future of periodic is not a single lab.
+</details>
 
+**[Speaker 3]**: 你得联系一下你的好哥们 Jeff，然后上太空之类的，对吧？
+<details><summary>Original English</summary>
+**[Speaker 3]**: I mean, you gotta hit up like, your buddy Jeff, and like, go to space and like, you know?
 </details>
 
-### 人机协同与自动化闭环中的操作权责
+**[Speaker 1]**: 是的，我觉得有必要拥有这样一种实验室网络。而且就像他指出的，基于专业知识、材料限制等诸多约束条件，每个实验室都有其最优的选址。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I mean, I think it's necessary to have this sort of network of labs. And like, yeah, I think, as there's just kind of pointing out, like, there's an optimal place for each of these based on expertise or, you know, materials constraint. There's many different constraints permitting.
+</details>
 
-**Speaker A**: 我明白你的意思。你看，这是为什么呢？我认为正因如此，如果这其中涉及到关键环节，到底由谁来主导这些步骤，谁在实际工作中承担最终职责？
+### 密度泛函理论（DFT）与模拟的定位
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 好，我一直很好奇的一件事是：你们怎么处理计算工具？或者说怎么把计算工具整合进决策工作流里？尤其是当计算和实验不一定吻合的时候。还有高层次理解意义上的理论——这些东西是怎么配合在一起的？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Okay, so one of them is, so one thing I've been curious about is how do you deal with computational tools? Or like, how do you integrate computational tools into a decision-making workflow? Especially when, let's say, computation and experiment don't necessarily, you know, meet. It's also like, theory in terms of like, high-level like, understanding. And yeah, how does that sort of work together?
+</details>
 
-**Speaker A**: Сара еилыскаауеит уара уара иуҳәарц иуҭаху. Уааԥшы, изакәызеи? Сара ус сгәы иаанагоит, and therefore so. Ус анакәха, изакәызеи Уара ухәҭаа урҭ, насгьы дарбан ииашаҵәҟьаны.
+**[Speaker 4]**: 是的，这里非常有帮助的一点是：有些东西在模拟里做更容易、也更准确；有些东西在实验里做更容易、也更准确。当然总体来说实验更准确，但某些测量用实验很难做，做出来的版本很差，数据就不准确。让我举几个例子。一个是，我们用密度泛函理论（DFT）来估计材料的形成熵（formation entropy）——
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, so, I mean, one thing that's really helpful here is, there are certain things that are easier to do in simulation, and more accurate in simulation. There are certain things that are easier to do in experiment, and more accurate in experiment. I mean, in general, of course, experiments are more accurate, but certain measurements are very hard to make with experiment. So you make a bad version of it, so you get inaccurate data. Like, let me just give you some examples. So one of them is, we use density functional theory to estimate formation entropy of materials, and-
+</details>
 
+**[Speaker 2]**: 抱歉，快速打断一下。能解释一下密度泛函理论和形成熵吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Sorry, quick pause. Can you explain density functional theory and formation entropy?
 </details>
 
-**Speaker B**: 好的，是的。我想到的另一点是，这或许也是一种演进。我认为目前仍然是人类科学家在宏观主导方向，而具体的执行路径往往会发生交替。有时我甚至会觉得，什么时候才应该真正放手交给自动化呢？我们必须遵循审慎的评估基准。
+**[Speaker 4]**: 当然可以。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, of course.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，熵。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Entropy, yeah.
+</details>
 
-**Speaker B**: Ибзиоуп, ааи. Даҽакгьы Сара сзызхәыцуа, ари рҿиамҭазар ҟалап Сара ус сгәы иаанагоит ауаа роуп анапхгара зуа, насгьы Амҩақәа Сгәы иалсуеит зны-зынла Ус ауп. Ианба ашьҭыхра Ҳара агәаанагара ҳақәныҟәоит.
+**[Speaker 4]**: 密度泛函理论大概是材料领域最常用的模拟方法。它有点源自 Kohn-Hohenberg 定理（原话 Konn-Honenberg theorem），Kohn（原话 Konn）因此拿了诺贝尔奖。当时他意识到，量子力学确实非常昂贵，因为每个波函数基本上都有一个指数级的希尔伯特空间，所以随着系统尺寸增长，你需要解一个非常困难的问题。Kohn 和 Hohenberg 意识到，事实证明你不需要处理那个指数级空间；至少对于量子力学系统的基态来说，你只需要考虑电荷密度。这个定理其实很简单，我觉得物理系本科生都能理解。它的思想是，量子力学系统基态的所有性质都是电荷密度的泛函。这太惊人了，因为电荷密度只是一个三维对象，而希尔伯特空间和波函数是指数级的。这是一个非常有趣的观察。后来 Kohn 和他的博士后 Sham 又发表了另一篇论文，提出了 Kohn-Sham 波函数（原话 Konn sham wave functions），给出了一种求解材料量子力学性质某种近似的实用方法。今天我们在实验室内部和外部都大量使用它。而形成熵是我们可以做的一种测量，用来理解材料的能量。我们基本上想问：这种材料具有的能量是多少？因为如果那个能量比这些原子能组成的其他材料更高，那么这种材料就不太可能做得出来。所以“稳定”的意思就是，它位于其他材料及其能量的凸包（convex hull）上。这样讲够清楚吗，还是需要再展开？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, so density functional theory is probably the most commonly used simulation method for materials. It kind of comes from Konn-Honenberg theorem, and Konn got a Nobel Prize for this. When he realized that, sure, quantum mechanics is very expensive, because you basically have this exponential Hilbert space for every wave function. So you have to solve this like, very difficult problem, especially as the system size grows. Konn and Honenberg realized that, turns out, you don't need to deal with that exponential space. All you have to do is think about the charge density, at least for the ground state of quantum mechanical systems. So this is, it's actually, the theorem is pretty simple. So even, I think, an undergraduate in physics can understand. But the idea is, all the properties of a quantum mechanical system ground state is a functional of the charge density, which is amazing, because charge density is just this three-dimensional object, whereas the Hilbert space and wave functions are exponential. So that was a really interesting observation. And then Konn published another paper, I think, with his postdoc sham, Konn sham wave functions, kind of had a practical way to solving some approximation of quantum mechanical properties of materials. And today, we use it very much, both in our lab and externally. And then formation entropy is one of the measurements we can make to understand the energy of the material. Like, basically, we want to ask, what is the energy that this material has? Because if that energy is higher than other materials these atoms can come into, then it's unlikely that this material will be able to be made. So stable just means like, it's on the convex hull of other materials and their energies. Was that clear enough, or should we?
+</details>
 
+**[Speaker 2]**: 我觉得可以从一个简单的高层次角度来看：密度泛函理论是一种方法，把一个随电子数或系统尺寸呈指数级困难的问题，通过引入一些误差，近似地降到大概是 $n^3$（原话 incubed）级别的近似。这样你就能计算以前根本算不出来的量，但需要付出一定的代价。好，如果能做得完美，我们就不需要实验室了，但我们做不到。这正好可以呼应我们历史上的第二期节目，Heather Kulik 说过一句名言：材料领域没有 AlphaFold，不只是计算上没有，而是根本不存在真实标签（ground truth）。我们其实并不知道材料晶体结构长什么样。而 DFT 通常是我们最好的途径。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, maybe a simple, like, high-level point. So like, density functional theory is a way of taking something which is exponentially hard in number of electrons, or number, you know, in your system size, and then reducing it approximately with some introduced error to like, maybe usually an incubed approximation. So now you can compute quantities which are, you know, you can now compute things which are just uncomputable, but at some cost. All right, if you could do it perfectly, you would, we wouldn't need a lab. But, you know, we can't. This may be a good callback to our, actually, our second episode ever. Heather Kulik had said, she famously said, there is no alpha fold for materials, not just computationally, but the ground truth just doesn't exist. Like, we don't really know what material crystal structures look like. And DFT is generally our best route towards.
 </details>
 
-**Speaker A**: 澄清一下，你们每天都在执行这样的流程吗？
+**[Speaker 4]**: 是的，我觉得我可能会补充两点：DFT 按定义并不一定是近似的，Kohn-Hohenberg 定理表明它可以是精确的；但我认为正如你指出的，交换关联泛函（原话 exchange correlation function）我们目前还拿不到。而且对于基于电荷密度的模型，我们不知道动能泛函是什么。此外，就算我们有了完美的 DFT，我依然认为我们需要实验室，因为就算有完美的 DFT，我们也无法把 10 的 23 次方个原子放进计算机里。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, I think so. I mean, maybe two things I would add is, DFT by definition doesn't have to be an approximation. Like, the Konn-Honenberg theorem shows that it can be exact. But I think, as you're pointing out, the exchange correlation function, we don't yet have access to. And then for the charge density based models, we don't know what the kinetic energy function is. And then, even if we had perfect DFT, I still think we'd need a lab, because we, even if we have perfect DFT, we cannot fit 10 to the 23 atoms in a computer.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**Speaker A**: Just clarifying. Даҽазнык do it every day.
+**[Speaker 3]**: 你对那个数字真的很执着。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You're very obsessed with that.
+</details>
 
+**[Speaker 2]**: 好吧，好吧。不过随着算力呈指数级增长，你可以争辩说在 $n^3$ 扩展规模下，原则上最终你还是能算出来的，只要等得够久。
+<details><summary>Original English</summary>
+**[Speaker 2]**: You know, okay, okay. Yeah, but with exponentially growing compute, you can argue that in incubed scaling size, eventually, you could in principle calculate things. You just wait till it's long enough.
 </details>
 
-**Speaker B**: 我们非常清楚实际的工作情境。许多实验室确实已经引入了这类自动化机器人。
+**[Speaker 4]**: 巨大的计算机，是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Massive computers, yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 但只要 $n^3$ 是个好的扩展率，你就可以——
+<details><summary>Original English</summary>
+**[Speaker 2]**: But as long as incubed is a good scaling, you can, you can-
+</details>
 
-**Speaker B**: Ҳара Сара издыруеит аҭагылазаашьаҵәҟьа. аусқәа. Аӡәырҩы ауаа ирымоуп абас еиԥш иҟоу ароботқәа.
+**[Speaker 3]**: 作为非科学家，我做个观察，不知道你们要不要接茬。我是从金融过来的。我们有高斯联结函数（Gaussian copula），用来通过相关性把所有东西压缩进单一核函数来给信用违约互换定价。它精神上感觉也和 VAE 很像，就是把所有这些东西浓缩进单一的某种参数里。我就在想，是不是到处都是同一个把戏？你们的听起来比我的维度高一点，VAE 就只有一个 sigma 之类的，但听起来一样吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: As the non-scientist, I will make an observation, which I don't know if you want to throw around or anything like that. So I came from finance. We had the Gaussian copula, which was a way of pricing like, credit default swaps by doing correlations and reducing everything into a single kernel. And it's very, it feels also spiritually similar to the VAE, in terms of like, condensing all these things into like, a single sort of parameter. I wonder if just like, there's like, the same trick everywhere. Yours sounds, you know, a bit more high-dimensional than mine, which, you know, like, VAE is just like, you know, one sigma thing. But like, sounds the same?
+</details>
 
+**[Speaker 1]**: 是的，我猜电荷密度文件还是挺大的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I guess the charge density file is still quite a big file.
 </details>
 
-**Speaker A**: 是的。我认为通过人机协同流程，人们可以极快地解析光谱并启动后续实验，逐一排查变量。因此，例如当遇到非常复杂、令人困惑的实验现象且已经耗费了数月时间时，这种流程能够避免浪费大量宝贵时间。
+**[Speaker 4]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Right.
+</details>
 
-**Speaker A**: Ааи. I think that one апроцессқәа рҟынтәи, ауаа реимадареи Даара ирласны иулшоит Аҭшәа аилкаара Аԥышәаратә апроцесси алагара Аӡәаӡәала иқәгатәуп акы. Убри аҟнытә, ҿырԥштәыс, иҟазар Даара иуадаҩу акы Ауснагӡатә аҟазара, уаҟа ауаа џьашьахәуп, насгьы мызқәак ҵуан, Иаԥсамзар ҟалап аамҭа рацәа.
+**[Speaker 3]**: 你们稍微挥挥手糊弄一下，但够用了。这就是最高阶比特，对。
+<details><summary>Original English</summary>
+**[Speaker 3]**: You hand-wave a bit, but like, it's good enough. Like, this is, this is the highest order bit. Like, yeah.
+</details>
 
+**[Speaker 4]**: 我个人不知道有比它更好的方法来预测新材料的稳定性。它绝对不完美，但它绝对是我能想到的其他方法里最好的。所以回到你的问题，我们用它们的原因是：有些东西模拟比实验更容易，它们彼此互补得很好。然后我们可以把这放进一个闭环里。我们觉得光靠模拟永远不够，但在模拟、AI 和实验组成的闭环里，我觉得我们能比以前更快地取得进展。
+<details><summary>Original English</summary>
+**[Speaker 4]**: I personally don't know of a better method to predict the stability of a new material. It's definitely not perfect, but it's definitely better than other methods I can think of. And yeah, so going back to your question, the reason we use them is, for certain things, easier to simulate than experiment, and they kind of complement each other well. And then we can like, do this in a loop. Like, we feel like simulations will never be enough by themselves. But in the loop of simulations, AI, and experiments, I think we can make progress much faster than before.
 </details>
 
-**Speaker B**: 同样，也有可能出现这样的情况：有时候人们只是在追求特定的极端性能或高带宽通量。但在我们看来，这并不是唯一的方向。系统的实际能力和深度思考同样庞大而关键。一旦超出了这些边界，如果缺乏必要的数据，就寸步难行。很多时候，探寻路径依赖于对实验结果和假设的反复推演与计算。正因如此，我们需要大量的模型支持。
+**[Speaker 2]**: 模拟让你能做的一件事，是快得多地扩展规模。现在上线算力比建新实验室容易多了。
+<details><summary>Original English</summary>
+**[Speaker 2]**: One thing the simulations let you do is scale up much more quickly. I mean, there's now, like, compute is much easier to bring online-
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
 
-**Speaker B**: ИАРА УБАС, иҟалар ҟалоит, Д а Ҳара иаҳҭахӡам ахырхарҭа. Аха иҟоуп даара идууп. Аха урҭ асистемақәа ирылшо Иагьа азхәыцра. Убри азы урҭ аҳәаақәа ранҭыҵ, ианумоу Мамоу. Аӡәы Амҩақәа — ахәаԥшышьала алҵшәара аҳасабрақәа. Убри азын, ирацәаны модельқәа.
+**[Speaker 2]**: ——比建新实验室容易多了。你怎么避免——或者说假设你把 DFT 扩展到很大规模，你怎么避免让模型过度依赖那个，同时依然扎根在“真实世界才是你最终关心的真相”上？如果你——你怎么——
+<details><summary>Original English</summary>
+**[Speaker 2]**: -than bringing in, bringing on new labs. How do you avoid, or let's say you scale up a bunch of DFT, how do you avoid in having your models over index on that, and still be grounded, that the, the real world is ultimately the truth you care about? If you, you know, how do you-
+</details>
 
+**[Speaker 1]**: 嗯，我们还有实验室啊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Well, we still have the lab as well.
 </details>
 
-### 计算资源分配与负对照的重要性
+**[Speaker 2]**: 对，你们还有实验室。但我意思是，以现在的算力，我能想象把 DFT 扩展到几百万、几亿次；而你们的实验室，我猜每天几百、几千次？我不知道，哪怕在真正高通量的情况下，相比之下还是相当受限的，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, you still have the lab. But I mean, you could, I could imagine scaling up DFT to millions, hundreds of millions, given modern compute, whereas your lab, I would imagine, you're hundreds, thousands a day? I don't know. Like, something still like, fairly, even in a really high throughput case, like, you know, you're still fairly live-
+</details>
 
-**Speaker A**: 程序就是这么演化出来的。是的，我也一直在思考这些计算与资源开销。我的意思是，当然，你肯定也认同这一点。最典型的例子就是算力消耗与运算周期的权衡：我们是否真的需要海量的计算资源来支撑高密度的运算？如果一味堆砌算力，这种方式其实并不可持续。对于资源受限的团队来说这更加艰难，因此必须保持高效精简（thrifty）。
+**[Speaker 1]**: 相比之下还是受限的，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Limited by comparison, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是的，一方面是人类，而且 LLM 也相当清楚 DFT 的局限性。举个例子，就算我们能像你说的那样用 DFT 跑一亿次试验，我们也永远没法真正试验它们的微观结构（microstructure）。微观结构的概念是，DFT 通常模拟的是完美晶体，但真实的晶体通常并不是完美的；而它们在中等有序尺度上的结构——即微观结构——会真正影响性能。当然还有其他问题，比如超导温度这类性质就无法轻易用 DFT 模拟。同样，就算你用 DFT 跑一亿次试验也不够。所以我们必须依赖启发式方法、实验等等。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I mean, one thing is the the humans, but also the L L M's are kind of pretty aware of the limitations of D F T. For example, even if we can do, as you said, a hundred million trials with D F T, we could never actually try their microstructure. And microstructure is this idea that like D F T usually simulates the perfect crystal, but crystals usually actually aren't perfect. And their microstructure, which is the structure at like a medium order, can really affect the properties. Other issues, of course, like some properties like superconducting temperature cannot be easily simulated by D F T. Again, like even if you do a hundred million trials with D F T, it won't be enough. So we have to rely on heuristics, experiments, et cetera.
+</details>
 
-**Speaker A**: Убас иҟалеит апрограмма. Ааи, уи сазхәыцуеит. аҳасабрақәа. Сара сгәы иаанагоит, . I mean, of course, Уара абри уақәшаҳаҭхоит. Уи еиҳарак ииашоуп ҿырԥштәыс, аҩаӡара иазкны ашьҭыбжь амш. Ҳара иаҳҭахуп Ахыԥхьаӡара ду Аҳасабратә Ашьҭыбжь рацәа азы аресурсқәа Ари аус ауӡом. Уара узы еиҳа иуадаҩуп избанзар thrifty.
+**[Speaker 3]**: 所以从所有这些计算到真正放进实验室执行，中间有一个巨大的筛选漏斗。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And so there's a huge filter from all those calculations to actually what gets executed in the lab.
+</details>
 
+**[Speaker 4]**: 那是由人来把关，还是 LLM，还是混合的？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Is that human mediated or L L M or a mix?
 </details>
 
-**Speaker B**: 努力获取高质量基准确实至关重要，这是对的。你在其他几个自动化平台上应该也注意到了：往往会出现大量“零结果”（zero results），即材料合成或表征未达到预期；而在像你们这样的系统中，往往依赖全局信号和中位成功率来判定。
+**[Speaker 2]**: 可以是混合的。比如很长一段时间里，最好的开源 DFT 数据库 Materials Project，就对 DFT 使用了实验校准——他们真的会用实验数据去校准 DFT。我们内部也这么做，只要有某个我们感兴趣的化学体系，你拿到实验数据、拿到模拟数据，就可以把它们校准起来。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Can be a mix. Like, for example, for a long time, Materials Project, which was the best open source D F T database, used experimental calibration for D F T. So they would actually use experimental data to calibrate D F T. Uh, we also do this internally here, like whenever there's a certain chemical system we're interested in, you get experiments, you get simulations, and you can calibrate them.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 无机材料 XRD 与蛋白质晶体结构的差异
 
-**Speaker B**: Уаргьы ииашаҵәҟьаны Аиура аҽазышәара Ари иашоуп. Ааи. Уара иазгәоуҭеит даҽа ԥыҭҩык рҿы аплатформақәа. Ас еиԥш Азеро еиԥшуп алҵшәа аматериалқәеи уара ахрахәара, еиҳаракгьы, еиԥш Уара утәы сгәанала Азеиԥш сигнал Ақәҿиара абжьааԥны.
+**[Speaker 1]**: 还有另一件事。我和很多生物学家朋友聊过，当你说“材料不能只靠做一个 XRD 结构就真的知道结构是什么”时，他们总是非常困惑。因为在生物学界，你可以看蛋白质的晶体结构，通常或多或少都能以亚埃级的精度重建出来。材料的实验 XRD 和生物学界相比有什么区别？你丢失了什么信息，为什么它有点像是一个有损投影？
+<details><summary>Original English</summary>
+**[Speaker 1]**: This is another thing. Um, I've talked to a lot of biologist friends and they are always very confused when you say materials, you can't just do an X R D structure and actually know what the structure is. Because if you're in the biology world, you can look at a crystal structure for protein and typically more or less with like sub a, well, the order in from accuracy reconstructed. What is the difference between the materials, X R D, um, you know, X ray just for, uh, X ray, if you, no, uh,
+</details>
 
+**[Speaker 4]**: 衍射（diffraction）。
+<details><summary>Original English</summary>
+**[Speaker 4]**: A diffraction.
 </details>
 
-**Speaker A**: 嗯，确实经常是零结果。产生无产物或失败的结果，恰恰证明了我们最初设定的合成目标与假设在当前条件下并不成立。难道你从一开始就没有考虑过先构建对应的控制结构吗？
+**[Speaker 1]**: 衍射，抱歉。材料的实验 XRD 和比如说生物学界相比，你丢失了什么信息，为什么它像是一种有损投影？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Diffraction, sorry. Experimental X R D for materials versus, let's say, the biology world. Like, what information do you lose and why is this sort of like a lossy projection?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 回答这个问题很难不让自己听起来像个疯子。但你不觉得有机化学和生物学几乎是源于一个 VC 维更低、柯尔莫哥洛夫复杂度（Kolmogorov complexity）更低的模型吗？你几乎可以把它表示成一个一维序列，几乎可以被编译。所以在某种意义上，它在柯尔莫哥洛夫复杂度的意义下更简单。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It it it's hard not to sound like crazy when answering this question. But do you not feel like, um, organic chemistry and biology almost stem from a lower V C dimension, like lower Kolmogorov complexity model? Where like you can almost represent as a one D sequence and it can almost be compiled. So like, there's a sense in which it's a simpler in the Kolmogorov complexity sense.
+</details>
 
-**Speaker A**: Ммм. Ааи, зеро. Алҵшәа ҟалар алшоит Иҳаман ҳәа ауп иаанаго акы аԥҵара агәҭакы ашьақәырӷәӷәарақәа иаҳдырбоит ҳара иаҳшам. Уара зныкыр Аԥҵара угәы иҭаӡам аструкткра?
+**[Speaker 4]**: 一维？
+<details><summary>Original English</summary>
+**[Speaker 4]**: One D?
+</details>
 
+**[Speaker 2]**: 我意思是，就像 DNA 或者 RNA。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, they're like just DNA is like just, uh, or RNA.
 </details>
 
-**Speaker B**: 当然考虑过。是的，很好，你指出了负对照（negative control）的关键性。
+**[Speaker 1]**: 我想大多数人会认为它更偏二维，不过。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I think most people would argue it's more two D, but.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 好吧，我不是生物学家，所以我相信他们是对的。但在无机化学里，简直疯狂，它显然不是来自这么低柯尔莫哥洛夫复杂度的模型，因为那些三维无机晶体可以是金属、绝缘体、超导体、金刚石，差异疯狂到离谱。人们试过，但我们从来没能找到一个一维表示，很难给三维无机晶体找出一个 SMILES 字符串。而且原子之间相互作用的方式非常奇怪，有共价键、离子键、金属键。嗯，但这很有意思。我有时在想，你们有没有看过固态电解质的问题？为什么人们不能用固体替代电池里的液态电解质？因为会形成各种枝晶（dendrites），基本上就是锂会形成一些结构长进固态电解质里然后把它胀裂。你看着那个就会觉得，和生物学比起来这太原始了。在生物学里，这些系统能做到如此复杂的纳米技术级别的进展，而我们甚至连让两个界面好好配合都做不到，因为锂会把它弄坏。不过我想无机材料可以非常耐高温，你可以做航天飞机（原话 space shadows），可以做硅、做算力、做摩尔定律。所以这是个权衡。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Okay, I'm not a biologist, so, you know, I I'm sure they're right. But with inorganic chemistry, virtually crazy, it's clearly not coming from such a low Kolmogorov complexity model because that three D inorganic crystals can host metals, insulators, superconductors, diamond, it's like really crazy different. Like, people tried, but we could never find a one D representation. But it's very hard to find a smile string for three D inorganic crystals. And the the way the atoms interact with each other is quite strange, like covalent bonds, ionic bonds, metallic bonds. Um, but yeah, this is very interesting. Um, I I I wonder sometimes, like, you know, have you ever looked into issues with solid electrolytes? Like, why people cannot replace liquid electrolytes in batteries with solids? Uh, there are all these dendrites that form, like, basically, the lithium will form these structures that go into solid electrolyte and crack it. And you look at that and you think this is so primitive compared to biology. Like, in biology, these systems can do such complex nano technological technological progress, whereas we can't even like make two interfaces work with each other because lithium will break it. Um, yeah, but then I guess inorganic stuff can be very resistant to high temperature. You can make space shadows, you can make silicon, compute Moore's law. So, yeah, it's a trade off.
+</details>
 
-**Speaker B**: Ҳәарада. Ааи. ИБЗИОУП. Уара иухыухуеит негативтә контроль.
+**[Speaker 1]**: 是的，我们和另外几位嘉宾也聊过这个。我觉得在我看来一个很大的区别是，在生物学里我们有一个工具包，你可以直接从数百万年的演化中借用。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, we've we've talked about this with several other guests. I think one of the the big differences in my mind is that biology, we have a toolkit that, you know, that you can basically borrow like from millions of years of evolution.
+</details>
 
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
 
-**Speaker A**: 当然，负对照至关重要。体系中存在各种杂质相、过渡相以及独特的物理化学特征。
+**[Speaker 1]**: 它已经把所有工具都给了我们，我们只需要复现它们。而且演化也限制了比如蛋白质之类的 VC 维，使其相当低。但像细胞这种大规模系统的涌现行为可能会复杂得多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Uh, that has already given us all the tools and we can just reproduce those. But also, evolution also constrains the, yeah, the V C dimension to be fairly low for like proteins and so on. The like emergent beyond behavior of large scale systems like cells can be much more complicated.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是的，还有意识（原话 cautiousness）。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, and cautiousness.
+</details>
 
-**Speaker A**: Ҳәарада. ИБЗИОУП. Ҳәарада. Иҟоуп аҟьашьратә фазақәа, аҟазшьақәа.
+**[Speaker 1]**: 是的是的。不过也许更具体地说，如果你只看一次 X 射线——你有一个完美晶体，对它打一次 XRD，得到了图谱——那仍然不能唯一地告诉你晶体结构是什么，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, yeah. Yeah, but maybe even just like more specifically for, um, like, if you just look at an X ray, you had a perfect crystal and you shoot an X R D at it and you get the, you know, you get the spectrum. That still doesn't actually tell you uniquely what the crystal structure is, right?
+</details>
 
+**[Speaker 2]**: 不能。
+<details><summary>Original English</summary>
+**[Speaker 2]**: No.
 </details>
 
-**Speaker B**: 对，完全没错。确实可能如此，100% 正确。
+**[Speaker 1]**: 所以，这也是一个——
+<details><summary>Original English</summary>
+**[Speaker 1]**: So, and that's something that.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 什么？
+<details><summary>Original English</summary>
+**[Speaker 4]**: What?
+</details>
 
-**Speaker B**: Ааи, ааи. ИБЗИОУП. Ҳәарада. Ари ҟалар алшоит Иҵабыргыҵәҟьаны. 100%.
+**[Speaker 2]**: 它只是平均行为。比如歧化（disproportionation）就是一个非常复杂的事情，有可能你有一块完美晶体，平均来看它的 XRD 很完美，但实际上里面存在某种其他的模式，比如原子稍微向左或向右偏移，但在平均意义上它们在中间。是的，这日子很难过。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's just average, it's just average behavior. But like, for example, disproportionation is a very complicated thing, right? Where it's possible that you're the perfect crystal and on average it looks like this perfect X R D. But in reality, there is some other pattern going on where like atoms slightly shift to the right or left, but on average, they're in the middle. Um, yeah, it it's a difficult life, yeah.
+</details>
 
+**[Speaker 1]**: 而在蛋白质这边，你基本上知道底层存在某种遵循某些规则的蛋白质，所以你可以把一个前向模型结合——
+<details><summary>Original English</summary>
+**[Speaker 1]**: Whereas with proteins, you basically know there's some sort of underlying protein with false some rules. So you can, you can combine a forward model with.
 </details>
 
-**Speaker A**: 许多过往文献中的产物，其先验结构与物相组成在实验前根本是未知的（was not known）。因此，负样本和阴性数据对于训练至关重要。大家过去往往只关注阳性结果。
+<!-- chunk 2/3 -->
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 对，然后你可以逐步转向像是单晶 XRD（single crystal X R D）之类的方法，这会有所帮助。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Right, and then you can kind of move and move towards like, you know, like single crystal X R D and that that can help.
+</details>
 
-**Speaker A**: ИБЗИОУП. Ҳәарада. џьоукы рылҵшәа Ирылшеит Уаанӡа иҟаз аилазаашьа was not known. Убри аҟнытә анегативтә. Ҳара Аҟаҵара дашьҭан.
+**[Speaker 4]**: 我们创办 Science Pod 的时候，里面有各种 AI、科学、数学、物理之类的元素。我们当时有点像在争谁更难。我觉得从科学角度你可以论证材料科学是最难的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: When we started the Science Pod, there were all these like elements of of A I and science, yeah, and math, yeah, and physics and all these things. And we were, there was just like kind of pissing contest, like which is harder? And like, I think like you can make the scientific argument that materials science is the hardest.
+</details>
 
+**[Speaker 3]**: 嗯，我们倒不一定是冲着“最难”去选的。我觉得其实有很多方面它反而更容易。我是说，我们针对一大类材料都有非常好的模拟器。而在生物学里，要对一个细胞、一个器官或者一个完整生物体建模是非常困难的。所以我认为这是一个巨大的优势。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Well, we didn't pick it necessarily for hardness. I think there's actually like a lot of areas where it is easier. I mean, we we have these like great simulators for large classes of materials. Uh, whereas in biology, it's incredibly difficult to model a cell or an organ or a full organism. Uh, so I think that's that's a huge advantage.
 </details>
 
-### 数据合成、文献偏见与工程迭代
+**[Speaker 4]**: 是啊，这不很有意思吗，在最小的尺度上，它是一维或二维的。但随后它在尺度和结构上多了很多数量级，而这实际上引入了复杂性。这很奇怪。相比之下，也许材料的复杂性更多在于微结构。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, that isn't that interesting that it at the smallest level, it is one dimensional or two dimensional. Uh, but then, and then like it just has many orders more scale and structure and like, and that actually introduces the complexity. It's, that's weird. Like, whereas like maybe maybe the complexity of materials is more the microstructure.
+</details>
 
-**Speaker B**: 是的。一般来说，分类算法在学术界往往只使用阳性数据（only positive）进行发表，用于材料合成报告。这在文献中非常普遍，然而这就导致了偏差。此外，我们对晶体结构的认识，是的，问题的关键就在于表征手段的覆盖范围。
+**[Speaker 3]**: 对，我是说，在材料的不同长度尺度上，你依然会看到不同的复杂性。所以没错，微结构以及更往上的尺度都是。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, I mean, I still, you still get like different complexity at the different, uh, length scales for materials as well. So, yeah, microstructure and and beyond.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 梦想中的材料与兰道尔极限
 
-**Speaker B**: Ааи. And also in general, Алгоритм аклассификациа. Аҟны акәзар Убзиахоит only positive. Аригьы Акьыԥхьра synthesis. Зны-зынла урҭ азыманшәалара. Um, and also, we Ҳара иаҳдыруеит акристалл Ус ауп. Yes, the question амҽхакрбага.
+**[Speaker 4]**: 嗯，稍微换个轻松点的话题。从科幻的角度来说，假设你可以发明任何你想要的材料，什么最有价值？我这里有个清单。显然有室温超导体。另外你也提到了电池，我一直觉得电池只要能做得比锂离子电池更好就行，毕竟它已经存在了大约一百年。最后一个是碳纳米管，主要是为了太空电梯。我不知道，这就是我想到的三个。在你们的圈子里，有没有什么大家常聊的、堪称“梦想”的材料？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah. Uh, just sort of like a brief, like sort of palate cleanser. In terms of science fiction, let's let's say you can invent whatever materials that you want. Um, what is more valuable? Um, you know, I have, I have a list here. Uh, there's obviously room temperature superconductors. Uh, but also, you know, you mentioned batteries. I've always thought like batteries, just like do better than lithium ion, you're good. Like, you know, that's that's stood around for like a hundred years. Um, and then the last one is carbon nanotubes, uh, mostly for the space elevators.
 
+I I don't know if like, those are, those are three that come to mind. Are there any that like people talk about in your world? That like are the dream?
 </details>
-
-**Speaker A**: 举例来说，是的。我认为在我们讨论的算法语境下，还有另一个维度。你们是否经历过这样一套流程：通过负向迭代过程不断逼近最终理想的阳性产物？这种材料探索本身极具吸引力，我会将其称之为一种工程化过程。
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 肯定是超导体，还有磁体，尤其是如果你能降低对稀土或像钴这样难以获取的过渡金属的依赖，减少电池中的钴含量。我觉得有一件在根本上非常重要的事是，我们能否在计算能效方面逼近兰道尔极限（Landauer limit）。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Definitely superconductors, um, magnets, especially if you can lower the dependence on rare earth or like transition metals that are hard to source like cobalt, reducing cobalt in batteries. One of the things I think is very fundamentally important is, um, if we can get close to Landauer limit for, uh, compute energy efficiency.
+</details>
 
-**Speaker A**: Ҿырԥштәыс иаагоуп, Ааи. So, um, I think, Ҳара иаҳҳәо аконтекст аҿы алгоритм. Сгәанала, иҟоуп даҽакгьы. Ус еиԥш иҟоу асериа шәымоума? анегативтә апроцесс аитерациақәа уара азнеира ипозитивтәу алҵшәа. Иара даара аинтерес аҵоуп аматериал, сара уи ахьӡысҵон апроцесс инженертә.
+**[Speaker 1]**: 你能解释一下兰道尔极限吗？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Can you explain Landauer limit?
+</details>
 
+**[Speaker 2]**: 好的，如果你看我们每次浮点运算（flop）或计算消耗多少能量，它遵循类似摩尔定律的规律，效率呈指数级提升。所以我们每次浮点运算或计算消耗的能量一直在呈指数级下降。我是说，我最近没查过，十年前是这样的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, so if you look at, um, how much energy we spend per, uh, like flop or compute, it is follow the Moore's law type behavior where it's kind of exponentially more efficient. So we've been spending exponentially less energy per flop or compute. I mean, I haven't checked recently, this was the case ten years ago.
 </details>
 
-**Speaker B**: 确实，当真正的有效结构被创造出来时（was created），其后续优化与演进往往超越了传统教科书中的定式。我们确实具备应对更复杂探索目标的能力，并且正在不断积累这种实证经验。
+**[Speaker 1]**: 对，我记得我刚了解到它、看数据的时候，我们离它差多少来着？十到二十个数量级？我上次看的时候，我们已经近得有点不可思议了，大概只差三四个数量级。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, I remember when I first learned about it, looked at that and we were, what? Like ten, twenty orders of magnitude away from it or something? And the last time I looked, it's, we're weirdly close. Like, we're within a factor of, I don't know, like three or four orders of magnitude away.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
+</details>
 
-**Speaker B**: Um, so, Ииашоу Убасҟак was created. Ум, насгьы уи аиҭаҿиара Иазхар ҟалап Иҟоуп усқәак, иудыруеит, Ашкол аҿы арҵага шәҟәы, аха егьырҭ Аусқәа ииашаҵәҟьаны Ахықә иқәгылоуп алшарақәа ҳамоуп, ҳаргьы убас Ҳара ари еизаҳгоит аԥышәа.
+**[Speaker 1]**: 实际上就像……
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's it's actually like.
+</details>
 
+**[Speaker 3]**: 就是多年来一路指数级演进下来。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I just exponentially rolled out over many years.
 </details>
 
-**Speaker A**: 那么你是否了解，积累了大量未成功的负向数据后，整个事件的走向发生了怎样的变化？
+**[Speaker 1]**: 对，对，多年来呈指数级演进，所以，挺令人印象深刻的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, exponentially over many years, so, uh, yeah, pretty impressive.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 但这就在你的有生之年发生了。
+<details><summary>Original English</summary>
+**[Speaker 4]**: But like in your lifetime.
+</details>
 
-**Speaker A**: Нас Иудыруама, иамоу анегативтә хыԥхьаӡара ишԥанеитәу ахҭыс?
+**[Speaker 1]**: 对，我是说，自从我发现这个概念以来，大概也就十到十五年吧，确实。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, no, like, I mean, yeah, since, just since I discovered this, like, what, ten or fifteen years ago, yeah, I know.
+</details>
 
+**[Speaker 2]**: 而且我们必须做的一件事是散热。因为在这些计算进行时，会产生热量，这是必然发生的，然后我们必须把它散出去。所以如果我们能让计算效率逼近兰道尔极限，这对人类来说太了不起了，对吧？因为计算可能是我们作为人类所做的最根本的事情之一，而且是在能源——宇宙中真正的货币——视角下尽可能高效地进行。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And one of the things we have to do is dissipate heat. Because like as as these, uh, computations are happening, it's producing heat, which has to happen, but then we have to dissipate it. So like, if we can get close to the Landauer limit for how efficiently we do computation, that's amazing for humanity, right? Because that means now we're doing computation is probably one of the most fundamental things we do as humanity, but as efficiently as possible from energy perspective, which is the real currency in the universe.
 </details>
 
-**Speaker B**: 是的，回顾最终结果，如果所有探索都由研究人员独立手动完成，往往只能得到孤立的产物。于是大家开始认识到，光有一次性的阳性结果是远远不够的，真实空间中绝大多数都是未反应或失败的负样本。
+**[Speaker 4]**: 这会受到量子计算的影响吗？我随便问问。理论上那是大规模的、极其容易并行的计算吧？
+<details><summary>Original English</summary>
+**[Speaker 4]**: That get affected by quantum computing? I'm just gonna throw it out there. Um, theoretically, massively, embarrassingly, parallel compute?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 它肯定会受到可逆计算的影响，不过老实说，我不是专家，我不太懂。如果你能做可逆计算，你就不需要真正消耗能量去计算，因为你没有实际删除任何信息，它是可逆的。但我不知道这是否可行，我不知道。至于量子计算，我猜它在某种程度上也得遵守这些定律，因为它们也得遵守热力学定律。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Uh, so it definitely gets affected by reversible computing, but honestly, I'm not an expert, I don't understand. So if you can do reversible computing now, you're not, you don't actually have to spend energy to do computation because you're not actually deleting any information, it's reversible. Uh, but I don't know if that works, I I don't know. Uh, quantum computing, I assume has to obey these laws somehow. Because, uh, they they are so like, they have to obey thermodynamics.
+</details>
 
-**Speaker B**: Ааи, ҳхынҳәны алҵшәа Зегьы ҟауҵар рхала, Шәара шәеиҳараҩык алҵшәа Амала иуиҭоит. Ус анакәха, шәара иалагеит "зынтәи", анегативтә Иазхом ипозитивтәу. Еиҳараӡак анегативтә.
+**[Speaker 1]**: 它是幺正的（unitary），所以是可逆的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It's unitary, so like it's reversible, so.
+</details>
 
+**[Speaker 4]**: 嗯，和 Elad Gil 最难忘的一次对话之一是，他对量子计算其实非常怀疑。他说，就算你今天真造出来了，也没有应用。我当时觉得，哇。我总是说，它能破解、破解安全加密，但也就这样。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Well, one of the most memorable conversations with Elad Gil was like, he actually was a very skeptical person about quantum computing. He's like, even if you had it today, there's no applications. I'm like, whoa. Like, it breaks, it breaks, it breaks security, I always say, like, that's it.
 </details>
 
-**Speaker A**: 我明白了。那么如果将这些数据全面输入到模型中（Such data process into the model），涵盖所有实验条件和对话反馈的高价值全局数据，就能训练出真正顶尖的模型（the best models）。
+**[Speaker 2]**: 我同意这一点。比如，人们常说如果今天有了量子计算机，你就能把东西模拟得好得多。我就问他们，好吧，就算接受这个前提，你要模拟什么呢？你还是在模拟完美晶体吗？就算 DFT 的预测能力做到完美，你依然面临 DFT 本身的那些问题吧？所以我确实觉得大家因为量子计算太令人兴奋而略过了一些事情。如果能用量子逻辑空间而不是经典逻辑来计算，这确实太让人激动了，以至于大家略过了它造出来之后究竟能干什么。也许这也没关系，因为说不定等它真造出来，会做出我们连想都想不到的惊人事情。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I agree with that, like, um, like, for example, people talk about how if you're a quantum computer today, you could simulate things so much better. And I asked them, okay, let's accept that. What would you simulate? Like, you're still simulating perfect crystal? Like, you still have the issues that D F T has if D F T was perfect in its prediction ability? So, yeah, I I do think people are kind of glossing over some things because quantum computing is so exciting. Like, if we can compute in a quantum logic space instead of classical logic,
 
-<details>
-<summary>Original English</summary>
+it's just so exciting that people are glossing over what it would actually do when it's made. Maybe that's fine, because maybe once it's made, it will do amazing things we can't even imagine.
+</details>
 
-**Speaker A**: Аха иҟазар Сара еилыскаауеит. Ус анакәха уара утәы ИБЗИОУП. абӷьааҳәа. Such data process into the model. Убри азы данноқәа, аицәажәарақәа реиԥш, Имҩаԥысит Зегьы реилаҵара зыхә дуу. Ум, насгьы сгәы иаанагоит аҭҵаарадырра алҵшәақәа, а аусушьа. the best models.
+### 实验室自动化与“140 智商的设备”
 
+**[Speaker 4]**: 好的。我想聊到实验室自动化这一块，你们在这里实现了实验闭环。你可以聊聊机械臂，聊聊你们在这里做的一切。我最喜欢你说过的一句话是，你实验室里的每一台设备都要有 140 的智商。好，那是什么意思？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Good, okay. Um, I was gonna move to the automating the lab side, uh, where you've closed the loop on, uh, your experimentation. You can talk, talk about robotic arms, uh, talk about basically, it's just everything you've done here. My favorite quote from you was that every piece of equipment in your lab is gonna have a hundred and forty I Q. Okay, what does that mean?
 </details>
 
-### 物理世界与基础模型的交汇
+**[Speaker 3]**: 早期我们扩大规模的时候，意识到仅仅是操作机器就带来了巨大的瓶颈。比如对于某一套设备，我们需要技术员和科学家去查看，尤其是看形貌（morphology），试着判断：好吧，我们实际做出来的是什么？看看这是否符合我们的预期。随着实验室规模扩大，我们很快遇到了瓶颈，根本跟不上。所以我们开始用一些程序化的方法在 SEM（S E M）上采集数据。但这种非常简单程序产生的数据——就是取一个视野、拍摄、放大、再拍摄——并没有多大用处。它对于我们真正想得到的东西来说有点太“笨”了。于是到了那个节点，直接把 AI 系统构建到机器上、由它们来控制这些设备就变得非常切题了。现在它们拥有关于我们目标的完整上下文：这个实验的意图是什么？我们试图合成什么？还有哪些其他实验证据？然后它直接在机器内部查看并采集那些数据。这一点现在非常有价值，因为我们一直在聊那些隐藏变量以及无法捕捉到一切的问题。但如果你能在实验进行时做更智能的数据采集，那么你为未来 AI 系统和未来计算预测积累的数据就会好得多，你会得到丰富得多的数据集。这就是我们说的实验室里每台设备都必须极其智能，好让数据尽可能有用。大概就是这背后的动机和灵感。
+<details><summary>Original English</summary>
+**[Speaker 3]**: In the early days, as we were scaling things up, we realized that we had huge bottlenecks imposed just by operating machinery. So, um, for one set of machinery, we would have technicians and scientists looking for, um, particularly for morphology and trying to see, okay, what actually were we making? Uh, see if this is consistent with our intentions. And we really quickly, as we scaled up the lab, came into these bottlenecks where it just wasn't keeping up. So we started doing some programmatic approaches to capturing the data on S E M. And
 
-**Speaker B**: 但是，关键区别在于，这些物理世界的材料创造无法单纯靠纯软件式的灵感凭空倒推。虽然相对强度（RSI）等指标可能会更高，但这是否意味着某些推论在现实物理中完全不合逻辑？因为这就是客观规律。
+the data that was being surfaced from this like very simple program where it sort of takes a field of view, captures, zooms in, captures, was just not all that useful. Um, it was a little too dumb for what we really wanted to to get. And so at that point, it was then a really pertinent to build A I systems directly onto the machines to start controlling these things. And now they have the full context as to what we're trying to achieve. So what was the intent of the experiment? What were we trying to synthesize? What were some other experimental evidence?
 
-<details>
-<summary>Original English</summary>
+And it's actually looking, um, in the machine and capturing that data. And this is really valuable now because, you know, like, we've been talking about these hidden variables and not being able to capture everything. But if you can do more intelligent data capture at the time of that experiment, your data for future A I systems and future computational predictions is that much better. You'll, you'll have just a richer set of data. And so that's sort of what we mean by just, you know, everything, everything on the, uh, the lab has to be incredibly intelligent
 
-**Speaker B**: Аха Аха, еиԥшымзаарас иҟоу Уи уаҳа ишымхынҳәуа арҿиара, амаҭәашьартә ҟәышра. Ус анакәха, ари... . Yes, the RSI is higher. Ари ҷыдала иҟоуп Аха уи иаанагома иҟалап, иаҳҳәап, ари логика амаӡам, избанзар уи акоуп.
-
+to just make the data as useful as possible. So that was, that was sort of the motivation and inspiration behind that.
 </details>
-
-**Speaker A**: 是的，这正是我想说的。在充满不确定性的现实决策环境中，当启动 AI 自动化闭环时，人们往往会真正撞上物理世界的硬约束。此外，我认为还有另一个维度：即便目前仍有机遇，前沿实验室此前在某个水平线上可能会停滞不前，而引入像 GPT-4 这样的模型后，大家便会说：“好的，从现在开始我们将实现飞跃式改进。”因此，我们坚信物理科学与工程系统之间正孕育着全新的系统能力。
-
-<details>
-<summary>Original English</summary>
 
-**Speaker A**: Ааи, уи ауп исҳәарц исҭаху Адкылара ыҟоуп аҭагылазаашьақәа рҿы аӡбарақәа ақәымгәыӷрақәа, Еилкаауп, абжьы анго АИ ациклқәа ралагара. Иҟоуп даҽа џьоукы ауадаҩрақәа уанрықәшәо Аиҿцаараҵәҟьа афизикатә дунеи ацны. Уи адагьы, иҟоуп ҳәа сгәы иаанагоит даҽа ганк, иаҳҳәап Иарбан еиҵацалоу Ашансқәа макьана иҟоуп даара акраҵанакуеит. Ҟалозар Алкаа абас иҟан Иазхоуп, зегьы Иԥхьагылоу алабораториақәа Аҩаӡараҿы иаангылон GPT-4 иаҳәоит: "Ибзиоуп, иахьарнахыс ҳара Иҟаҳҵоит Аиӷьтәра Убри аҟнытә, ҳара агәра ҳгоит афизикатә рыбжьара аҭҵаарақәеи аинженериеи ари ҳара ҳҿы Еиуеиԥшым ахкқәа рцәырҵра асистемақәеи алшарақәеи.
+**[Speaker 1]**: 在给每台设备赋予智能方面，目前的最前沿水平是什么样的？
+<details><summary>Original English</summary>
+**[Speaker 1]**: What's the state of the art there in terms of like putting intelligence on every device, right?
+</details>
 
+**[Speaker 2]**: 嗯，我觉得一个有意思的方面是控制那台仪器的延迟是多少。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I think one interesting aspect is what's the latency
 </details>
 
-**Speaker B**: 无论具体模型如何迭代，它所带来的机器学习成果都是极具价值的。从科学认知的角度来说（And scientific），为什么以前人们做不到？正因为我们建立的自动化实验室将数字世界与现实世界深度耦合。我们不仅坚信科学发现与材料验证是可行的，而且单靠软件 AI 是不可能凭空在空房间里造出室温超导体的。
+**[Speaker 1]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Exactly.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 控制那台仪器的延迟。
+<details><summary>Original English</summary>
+**[Speaker 2]**: of controlling that instrument.
+</details>
 
-**Speaker B**: Амодел акәзаргьы Абжьбатәи абиԥара Адкылара алҵшәа. ИАРА УБАС Амашьынатә ҵара ибзиаӡоу иазыҟаҵоу. And scientific еилкаарала, даҽакала иуҳәозар, Избан шәазыҟаҵамыз? . Убри азоуп абарҭ зҳаргыло алабораториақәа, убас ала аҩбагьы Урҭ рхархәара адунеи, избан акәзар ҳара ҳакәӡам Ҳара агәра ҳгоит уи ҟалар шалшо Ибзианы аҟаҵара Аартра, акгьы аԥышәара. Ааи, аӡәгьы илшом супермҩангагак аԥҵара ауада АИ ацхыраарала.
+**[Speaker 1]**: 因为不仅有质量问题，还有设备端算力的问题……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Because there's quality and see, but then there's also device compute, which
+</details>
 
+**[Speaker 2]**: 没错。而且不同的物理过程都有各自对应的时间尺度。如果调用外部 API 之类的方式实在太慢，导致推理量、token 数或工具调用与实际物理过程的延迟不匹配，那它就是不可行的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's right. And then there's sort of a time scale associated with different like physical processes. And if calling out to an API or something is simply too slow, so the amount of reasoning or tokens or tool calls is just not matched to the latency of that actual process, then that's infeasible.
 </details>
 
-**Speaker A**: 对，没人能仅靠一个纯软件 AI 就在房间里凭空制造出超导体。不过大体上就是这样（But that's about it）。在我看来，这对于理解现实世界至关重要。编程与数学虽然强大，但它们与客观物理材料完全是两码事。
+**[Speaker 1]**: 好的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 有点像自动驾驶汽车，对吧？
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's almost like self-driving cars, right?
+</details>
 
-**Speaker A**: Ааи, ааи. Сара исымоуп Адкылара егьы. But that's about it. Ааи, сара сгәанала, уи даара Ихадоуп аилкаара адунеи. Ааи, урҭ ҩ-хҭыск еиԥшым. . Арҭ ҩба даара еиԥшым амаҭәақәа. Исҳәарц исҭаху Апрограммаркреи аматематика.
+**[Speaker 1]**: 抱歉插一句，听到这个我其实挺惊讶的，因为我想象中推理的延迟跟很多一跑就要好几个小时的实验比起来应该很小吧？或者说，也许你们的实验要快得多，或者是高通量之类的。我只是听到这个有点意外。
+<details><summary>Original English</summary>
+**[Speaker 1]**: So I real quick, I just like, I'm actually surprised to hear that because the latency I'd imagine for reasoning seems small compared to a lot of these things take like hours to run, right? Or maybe, you know, maybe, maybe, maybe your experiments are much faster or high throughput or something. I'm just surprised to hear that.
+</details>
 
+**[Speaker 2]**: 归根结底，实验确实需要很多小时甚至很多天，但其中可能有一些特定的步骤，延迟是至关重要的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: So ultimately, the experiments do take many hours, days, but there could be particular steps where latency would matter.
 </details>
 
-### 从原子结构到系统抽象层级
+**[Speaker 3]**: 对，比如你可能想要更精细的控制。另一件事是成本有多高，因为有些模型分析数据慢的同一个原因，也让它们变得非常昂贵。最后还有人的耐心问题，比如如果一个人想分析某个 XRD 图谱，要等两个小时才能拿到好结果，这我觉得和两分钟拿到结果非常不一样。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, like you might want to have finer control. Another thing is how expensive it is because like the same reason some of these models can be really slow in analyzing data also makes them very expensive. And then finally, the human patience, like if a human wants the analysis of a certain XRD pattern and they have to wait two hours before they get a good result, that's very different, I think, than if they can get it in like two minutes.
+</details>
 
-**Speaker B**: 真正的物理突破终将到来。是的，能请你详细展开讲讲吗？
+**[Speaker 1]**: 哦，明白了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, okay.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对。而且推理的时候，你不是只对模型做一次调用，对吧？你可能会消耗很多很多 token 才能摸清这些模式。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. And then the reasoning, it's, you know, you're not doing like a single call to that model, right? Like you're, you're doing potentially many, many tokens to kind of get to these patterns.
+</details>
 
-**Speaker B**: She will come, yes. Ааи, Ааи. О, ааи. Исзаагар сылшома? Унеир улшома?
+**[Speaker 3]**: 比如在循环里跑模拟。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Like run simulations in the loop.
+</details>
 
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly.
 </details>
 
-**Speaker A**: 因此我想回到刚才讨论的层面。从个体的视角来看，是否还有其他层级？比如在你们所观察到的各个层级中，从这个维度出发，你会发现“没错，现在这个环节仍然需要重复验证”。
+**[Speaker 3]**: 深度研究（Deep research）在……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Deep research in
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 这不是单次工具调用，也不是单条推理线程。所以延迟可能会膨胀得很厉害。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's not a single tool call. It's not a single inference thread. So then the latency can blow up quite a bit.
+</details>
 
-**Speaker A**: Убри азы, Сара схынҳәуеит Излацәажәоз акампаниа, хаҭалатәи ауаҩы изкны абри аҟынтә. Are there others? Иаҳҳәап, аҩаӡараҿы шәара игәашәҭо, насгьы Иудыруама, сара Сара ахәыцра сҭахуп. Уи иазкны абри аган ала убара, нас уазхәыц, уи "иашоуп, уажәы абри Уаҳа Алакьысра аҭаххоит ари еиҭа.
+**[Speaker 1]**: 我明白你的意思了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I see what you mean.
+</details>
 
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
 
-**Speaker B**: 至于这一点——不，目前多达 90% 的繁重工作依然需要人工深度参与。我们本希望能有一张现成的、无可争议的完整疆界地图，但现实中并不存在这种捷径。你能列举出具体的几个层级吗？
+**[Speaker 1]**: 你们的延迟有多少来自工具调用？我猜工具调用主要是指 DFT 或计算技术吧。那么来自这些的延迟和实际推理的延迟各占多少？
+<details><summary>Original English</summary>
+**[Speaker 1]**: How much of your latency is tool calls? And I assume tool calls is like largely like DFT or computational techniques. Yeah. So how much of your latency is derived from those versus like actual reasoning?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 这真的取决于具体工艺流程。
+<details><summary>Original English</summary>
+**[Speaker 2]**: It's really process dependent.
+</details>
 
-**Speaker B**: And this one— Ааи, мап, мап, макьана 90% ауаҩы иусура. Иудыруеи, иҟалап Иҳалшон џьара Ахсаала ҭыхтәуп атерриториақәа ҳәа акгьы ыҟам. Иҟоума, мамзаргьы Ухьӡ уасҳәар сылшоит ҩаӡарақәак.
+**[Speaker 1]**: 好的，明白。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay, yeah.
+</details>
 
+**[Speaker 4]**: 我想到的另一件事是，从小做大的思路。我猜通常的诱惑或典型的发展路径是渐进式的：一开始全由人工操作，然后你想办法自动化一部分，再慢慢往上搭。我有时候担心，虽然大家习惯这样演进，但这其实是一个局部最优解。
+<details><summary>Original English</summary>
+**[Speaker 4]**: And then the other thing I think about is also, I guess, building up from small things to bigger things, where I assume that the general temptation or the typical development is incremental, where like everything is human operated. And then you find ways in which to automate it and then you sort of build up from there. I worry that sometimes that that is the way that people evolve things, but that's a local minima optimal.
 </details>
 
-**Speaker A**: 我看到你提出了一个非常切中要害的问题。我有很多系统性的思考与回答，让我们逐一拆解这些层级：第一个层级——最底层的原子与晶体微观结构。这本身是一种抽象，对吧？世界上不存在绝对完全无缺陷的理想结构。
+**[Speaker 3]**: 短视的视角。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Short horizon.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 4]**: 没错。其实你应该直接弄个人形机器人放进去。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Exactly. When like, actually, you should get a humanoid and just put them in there.
+</details>
 
-**Speaker A**: Сара Сара избоит уара Бзиак ҭарҵеит азҵаара. Сара исымоуп Рацәак Асистематә аҭакқәа, аха Ҳаицәажәап ҩаӡарақәак рзы. Акы аҩаӡара — ари атомтәуп аструкткра. Иара абстракциа, ииашоума? Аидеал ыҟаӡам
+**[Speaker 2]**: 我们认为，如果先去解决人形机器人，实际上会拖慢我们达成部分目标的速度。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We, I think we're in the opinion that solving humanoids would actually be slower to kind of getting to some of our goals.
+</details>
 
+**[Speaker 4]**: 我就是确认一下。毕竟你们每天都在做这些，而我们只是看看，不知道实际情况。很多公司都有人形机器人。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Just checking. Again, a lot of this is just like you do this every day. We like see this, but we, I don't know the reality of the situation. A lot of people have humanoids.
 </details>
 
-<!-- chunk 6/7 -->
+**[Speaker 2]**: 对。我觉得有种做法是，通过人类和自动化混合协作，你能非常快地识别出实验流程中的瓶颈在哪，然后逐个去缓解。比如，如果有某个非常棘手的灵巧操作任务，人类非常擅长，但你得花好几个月才能用机器实现自动化，那也许就别在那上面花太多时间。而更有前景的可能是那些非常常规、占用科学家和技术员大量时间、且容易自动化的工作。所以我觉得这里面有一种务实的态度。但归根结底，我们想从实验室得到的是海量的数据、高质量的数据、多样化的数据。这才是我们的目标，而“完全自主”并非目标本身。自动化只是服务于达成数据目标的手段。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. I mean, I think like maybe one, one process is by having like a mix of humans and automation, you can identify really quickly, like what are some of the bottlenecks in the experimental process? And you start alleviating those bottlenecks one at a time. And so, for example, if there's some really tricky dexterity task that humans are excellent at, but you'd have to spend months automating machine, maybe don't spend a ton of time there. And maybe like a more promising thing is something very routine that takes up a huge amount of scientists and technicians' time and it's easy to automate.
 
-### 原子结构近似与连续介质模型
+So I think there's like this pragmatism to it. But I mean, ultimately what we want from the lab is a huge quantity of data, high quality data, diverse data. And that, those are our goals and full autonomy is a non-goal. It's sort of in the service that we use automation in the service of achieving the goals on the data.
+</details>
 
-**Speaker A**: 在我们处理原子结构时，这仅仅是一种近似方法——本质上是一个连续介质模型（continuum model）。换句话说，在这种尺度下不再考虑分立的原子排布，而是将其视作连续的网格。当然，在度量层面，我们必须依赖热力学。比方说，如果你进行无休止的测试，最终的状态会变成什么样？这里还有另一个核心问题：测试过程不可能永远进行下去，因为时间是有成本的。那么，反应究竟能否迅速发生？体系是否具有足够的能量驱动反应？
+**[Speaker 1]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 不过自动化的另一个方面是，机器人在实验室里可能犯的错更少。而且让 AI 系统拥有我们所有数据的全局视角真的很有帮助，因为有时候如果数据里出现了某种置换错误，它能识别出来。比如我们有个步骤一度出现了循环错误，因为其中一台机器装料装错了，导致结果模式前后不一致。AI 通读了这些数据后说，鉴于运行的条件，这不是预期的结果。它纵向查看了这一批数据，然后意识到如果把这个循环置换反过来，一切就都一致了。接着我们回到物理基础设施去排查，发现确实是装料出了错。我觉得管理数据质量是在物理世界做 AI 的根本基础。我们在把这些东西构建进去，这样你就能改进操作流程。但到了那个节点，你也会想，好吧，这又是一个很好的自动化机会——怎么把它做得无比可靠、耐用，让我们再也不会犯这类错误？
+<details><summary>Original English</summary>
+**[Speaker 2]**: But also, I mean, I think another aspect to automation is robots will just be, make fewer mistakes potentially in the lab. And it's been really helpful having AI systems with a full view over all of our data because sometimes if there's like a permutation in data, then it can identify it. So for example, one of our steps at one point had a cyclic error because one of the machines was loaded incorrectly. And the patterns were inconsistent. So the AI was reading through these things and says, well, given what was run, this is not expected. And it's looking at this basket of data longitudinally.
 
-**Speaker A**: In what we do with the atomic structure, this is just an approximation—a continuum model. So, there is no longer a discrete atomic structure, but rather a continuous mesh. Of course, in terms of measurement, there is thermodynamics. Suppose you spend forever testing: what will happen to the final state? And there is another aspect: forever is not an option, so time has a price. So, how quickly will a reaction occur or not, and is there enough energy or not?
+And then it realized if I do this like cyclic permutation and reverse it, everything is consistent. And then we're able to go back to the physical infrastructure and understand that a mistake had been made in the loading. And I think like managing data quality is so foundational to doing AI in the physical world. And, you know, these are the types of things that we're building in. And so you can improve the operating process. But at that point, you're like, okay, this is another great opportunity for automation.
 
+How do you make this just so reliable, so durable that we never have those types of mistakes again?
 </details>
 
-**Speaker B**: 对，这正是我想表达的。关于你对未来理论发展和感知的看法，这完全有可能发生。我的意思是：我们既掌握了这些核心要素，又涵盖了其余各种特性。从一开始，这就是我们的研究本质，因此做决策并不复杂。你不能仅凭某种随机的有用属性来盲目决定该做什么，因为现实研发每天都在发生变化。
-
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 对，我是说，降低实验数据的噪声底（noise floor）我觉得非常重要。文献里大多数实验数据的噪声底都太高了，实际上通常比 DFT 的精度还要差。因为不同的人、不同的实验室、世界不同的地方、不同的时间去做实验，确实会给结果引入极大的波动。所以我们希望通过标准化这些工作流，最大的好处之一就是把噪声底降下来。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, I mean, the reducing the noise floor of experimental data, I think is very important. Most experimental data in literature have such high noise floor that it's actually usually worse than DFT accuracy. Because, you know, when different people do experiments, different labs, different parts of the world, different times, it really introduces so much fluctuation to the result. So we are hoping that by standardizing these workflows, one of the biggest benefits will be that the noise floor will be lowered.
+</details>
 
-**Speaker B**: Yes, that’s exactly what I mean. Regarding your view on future theoretical developments and intuition, that may very well happen. What I want to say is: here we have this, and we also cover all the rest. I mean, from the very beginning, that has been our character, so it is not that difficult. You cannot simply make decisions based on some random useful property, because that is simply how daily reality works.
+### 开源模型、专有数据与阴性结果
 
+**[Speaker 4]**: 你们挺公开地谈过怎么使用开源模型并为这类任务做微调。这样更好吗？我大概能想象这样一种架构：用更“笨”一点的模型去做单一任务并针对该任务优化，然后由一个通用的前沿模型来监督全局。这是一个好的心智模型吗？还是说里面有更多我没想到的阶段？
+<details><summary>Original English</summary>
+**[Speaker 4]**: You've been pretty public about how you use open source models and fine-tune them for stuff like this. Is it better? Is it basically, I can imagine a situation where you have like maybe the Dumber models do one task and then you optimize for that task and then like sort of like a generalist frontier model that like supervises everything. Is that a good mental model to have? Are there more stages to this that I can't think about?
 </details>
 
-### 人工智能与实验维度的扩展
+**[Speaker 2]**: 我们基本上是混合使用开源模型和闭源模型。在模拟这边、搭建 ML 技术栈和模拟技术栈时，我们是这种做法的巨大受益者，不需要在这方面强行往一个方向推。但很多领域延迟太高、成本太高。而在某些情况下，凭借拥有这些数据，我们实际上能突破这些系统哪怕在最高推理强度下所能达到的边界。所以这不一定只是为了成本或帕累托效率，有时当你拥有别人没有的数据时，你能突破这个边界。换个角度来刻画，就是计算效率：拥有这些数据后，相比一些前沿模型，你可以实现高得多的计算效率。这对我们的项目起到了非常关键的作用。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, we basically use a mix of open source models and closed source models. You know, we're huge beneficiaries of this from our simulation side, building up the ML stack, the simulation stack. We don't need to push on that access. But there's a lot of areas where the latency is too high, the cost is too high. But in some cases, we can actually, you know, by having access to this data, we can actually push beyond the frontier of what these systems can do under even some like the highest reasoning efforts.
 
-**Speaker A**: 这里可能还会延伸出一个问题：研究团队是如何协作的？换句话说，在哪些特定节点人类专家的介入最具价值？这难道只是碰巧发生的吗？显然不是。既然要投入研发资金与时间，就必须让所有人高效同频协同。在实验室里，团队成员各司其职，有人推进流程，有人做决策，而重复性的繁琐事务不应耗费核心精力。
-
-<details>
-<summary>Original English</summary>
+And so it's not necessarily just about cost or Pareto efficiency, but in some cases you can push beyond it when you have access to data that no one else has. One way to characterize this is in terms of compute efficiencies. So by having access to this data, you can be that much more compute efficient compared to, you know, some of the frontier models. And that's been able, been like a really instrumental thing in our program.
+</details>
 
-**Speaker A**: There may be an additional question: how do people coordinate? That is, at what specific moments is human involvement most critical? Could this just happen by chance? No, of course not. When you consider the time and money you are spending, it seems essential that everyone works together cohesively. You have people in the laboratory, tasks are moving forward, but you still need human judgment to resolve recurring challenges.
+**[Speaker 4]**: 对，数据质量或数据获取作为算力的权衡——我觉得在花钱买算力和花钱买数据之间存在某种汇率，而我感觉钟摆现在可能正在向数据这一边摆动。显然你会同意这一点。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah, I'm so, data quality or data access as a trade-off of compute, like, you know, I think there's some amount of exchange rate of dollars for compute, for dollars for data that people, I feel like the pendulum might be swinging now towards data. I mean, obviously you would agree with that.
+</details>
 
+**[Speaker 2]**: 是的，尤其是谈到实验数据的噪声底时，我们需要高质量的数据。如果你把海量算力砸在一堆噪声上，是不会涌现出什么好结果的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, especially like, you know, talking about like the noise floor of experimental data, like we need to have high quality data. If you throw a huge amount of compute against a bunch of noise, you're not going to have a good thing emerge.
 </details>
 
-**Speaker B**: 确实如此，而且环境一直在动态变化。我的意思是，整个系统虽然由人主导，但引入人工智能可以将研发能力提升到一个完全不同的层级。时间是关键函数。目前的大语言模型（LLMs）和其他优秀工具为我们提供了强有力的基底。结合这些基础模型与计算工具，我们可以大幅加速结构发现的过程。
+**[Speaker 4]**: 而且对你们来说更难，因为你们还主动追求稀疏性，实际上是想得到零结果（null results）并从中学习。
+<details><summary>Original English</summary>
+**[Speaker 4]**: And it's harder for you because you actively try to be sparse, like you actually try to get like null results and like learn from that and
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: That's right.
+</details>
 
-**Speaker B**: Yes, and it is also constantly changing. I mean, while it is managed by people, bringing artificial intelligence into the picture takes things to another level. Everything is a function of time. From this perspective, there are excellent foundations, such as frontier large language models. By leveraging these tools, we can achieve sufficient capability for finding novel structures.
+**[Speaker 4]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah.
+</details>
 
+**[Speaker 1]**: 你在其他场合也谈过零结果。对材料来说，零结果长什么样？你们怎么有效利用它？尤其是在成功信号通常相当稀疏的情况下。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, you've talked, yeah, you've talked about null results and several other venues. Like what does a null result look like for materials and how do you use that effectively? Especially when I think your overall signal is probably quite sparse usually in terms of success.
 </details>
 
-**Speaker A**: 这一点在半导体行业尤为关键。半导体领域的产业规划与研发逻辑与我们高度契合：发现新结构、扩大规模。在实验室规模化扩展方面，业界有很多巧妙的技术路径。利用丰富且高质量的实验数据，配合复杂的级联分析序列，你可以将通量扩展到数亿量级。
+**[Speaker 2]**: 零结果可以是：我们本来打算制备某种结构，结果所有证据都表明我们没有制备出这种结构。
+<details><summary>Original English</summary>
+**[Speaker 2]**: I mean, a null result could be, we intended to produce some structure and then all of the evidence points to us not producing that structure.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 你们有没有过“故意不制备出某种结构”的时候？
+<details><summary>Original English</summary>
+**[Speaker 1]**: You ever intend to not produce a structure?
+</details>
 
-**Speaker A**: That is enough to make a significant impact. Take the semiconductor industry: the benefits, planning, and underlying thinking are very much aligned with this. For that vision of scaling laboratories, there are all sorts of cool tricks. By using interesting empirical data and complex analysis pipelines, you can scale up to hundreds of millions of evaluations.
+**[Speaker 2]**: 当然。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Of course.
+</details>
 
+**[Speaker 1]**: 对，你们会做阴性对照。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. You do the negative controls.
 </details>
 
-### 强化学习、自动化管道与超导测量瓶颈
+**[Speaker 3]**: 绝对会。比如有一些杂质相会把你要的性能毁掉。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Absolutely. Like there are impurity phases that will kill your property. Yeah.
+</details>
 
-**Speaker B**: 我们能否复用类似的技巧？归根结底，关键在于每次分析的吞吐与耗时。我之前在一篇博文中引用过相关讨论：对于这些高通量实验室，整体耗时究竟如何？在基础线性流程中，如果想要进一步提升速度，能否实现充分的并行化？在这方面是否有秘诀？比如通过引入端到端的强化学习（RL）智能体来全自动调度实验。
+**[Speaker 1]**: 好的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 它们可能是有害的。
+<details><summary>Original English</summary>
+**[Speaker 3]**: It can be toxic.
+</details>
 
-**Speaker B**: Can you use the same tricks across different domains? Ultimately, it comes down to the performance and execution time of each analysis. As I noted in a blog quote: what about the turnaround time in these automated laboratories? In fundamentally linear workflows, if you want more throughput, can you parallelize? Are there specific tricks here—such as deploying an end-to-end RL agent to manage the loop?
+**[Speaker 2]**: 没错，百分之百。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Exactly. 100%.
+</details>
 
+**[Speaker 1]**: 好的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay.
 </details>
 
-**Speaker A**: 在进行大规模计算之前，我们实际上是在运行自动化的计算与合成活动。这为我们创造了独特的计算学习环境与理论推演空间。不管是生物大分子提取还是无机材料合成，比如数千种晶体样品的结晶与筛选，其核心逻辑都是相通的。
+**[Speaker 2]**: 而且有些情况下，阴性结果实际上是：我们本来打算做下面这个东西，结果意外识别出了一种以前从未被发现的新结构。所以在某种意义上它是阴性的——我们本来想做别的——但数据里涌现出了新的东西。
+<details><summary>Original English</summary>
+**[Speaker 2]**: And a negative result, you know, in some cases is actually, you know, we intended to make this the following thing. And then we're actually able to identify a new structure that hadn't previously been identified. So it's negative in some respect, like we intended to do something else, but something else emerged from, from the data.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 是的。而且一般来说，训练机器学习算法时，尤其是在最基础的层面，如果是分类算法，没有负样本的话，全都是正样本你根本没法训练。这在材料科学里是个特别严重的问题，因为大家通常会发表他们成功合成出来的晶体，但一般不会发表合成失败的晶体——有时可能会，但很少。而且我们也永远无法真正确定某个晶体是不是永远不可合成，对吧？
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. And also in general, like when you're training a machine learning algorithm, especially like at a very basic level, if you're just a classification algorithm, if you don't have negative samples, you can't really train if everything is positive. And this is a particularly bad problem in material science because people usually publish crystals they could synthesize. But they usually don't publish if they fail to synthesize a crystal. Sometimes they might. And also like, we never know really if a crystal is not synthesizable ever, right?
+</details>
 
-**Speaker A**: Before running the heavy calculations, we essentially execute automated campaigns. This setup creates valuable learning environments and opportunities for computational discovery. Whether dealing with biological extraction or inorganic materials—such as synthesizing and screening thousands of crystals—the fundamental principle remains identical.
+**[Speaker 1]**: 可能只是技术问题。
+<details><summary>Original English</summary>
+**[Speaker 1]**: It could just be a skill issue.
+</details>
 
+**[Speaker 3]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly.
 </details>
 
-**Speaker B**: 很多人提到，在测量诸如超导电性这类前沿物性时，测量本身往往是最大的瓶颈。与其他高产率测量手段不同，一次精准的超导特性表征可能需要持续数小时。因此，研究人员常常需要从海量候选化合物中进行筛选，在单个代表性样本上进行极其繁重的测试。
+**[Speaker 1]**: 尤其是在文献里。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Especially with the literature.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 比如合成方法、工艺技术问题。所以我觉得，当我们自己做实验、在我们尝试的上下文里得到阴性结果时，这真的很有帮助，至少这样我们就能训练分类算法了。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Like synthesis method issue, technology. Yeah. So I think it truly helps us when we do our own experiments and get negative results in the context of what we tried. So then we can even train a classification algorithm.
+</details>
 
-**Speaker B**: Many people point out that measuring superconductivity is a notorious bottleneck. Unlike high-throughput screening methods, precise superconductivity characterization can take hours for a single measurement. Therefore, researchers often have to evaluate diverse candidate mixtures and run extensive tests on selected specimens.
+**[Speaker 2]**: 我觉得还有另一件很有价值的事：当你有这么一连串阴性结果，最后通过工艺迭代终于得到阳性结果时，这是一组非常有趣的数据，我管它叫“工艺工程类数据”。也就是通过迭代，你究竟是怎么得到那个正确结果的？因为材料科学里关于“某样东西到底是怎么做出来的”有太多模糊之处。所以哪怕是一个已知材料，要复现出来也可能非常不容易。有些东西在高中课本里就能找到，但另一些确实处在前沿，我们也在积累那方面的实操诀窍（know-how），并构建一个系统：在给定这一连串阴性结果的情况下，怎么才能真正走到阳性结果？
+<details><summary>Original English</summary>
+**[Speaker 2]**: I think there's also like another valid thing too of when you have this sort of string of negative results. And then finally, through process iteration, you're able to get to that positive result. It's a really interesting set of, I'll call it like process engineering type data. So it's like through iteration, how did you actually get to that, that correct result? Because so much of material science has this ambiguity in actually how something was made. And so, yeah, and so there's actually, even if there's a known material, it can be highly non-trivial to replicate that.
 
+Some things are, you know, in like a high school textbook, but other things are really at the frontier and, you know, we're building up that know-how as well. And then building up a system that, you know, given this string of negative results, how do you actually get to that positive case?
 </details>
 
-### 实验设计迭代、污染防护与跨领域工程
+**[Speaker 1]**: 回到分类器结果的话题，我几乎会假设，如果你们所有实验都是内部自己做的，大部分结果其实会是阴性而不是阳性，这有点讽刺，因为文献只给你阳性结果。所以如果你是冷启动来做这件事，问题好像刚好反过来了：你们有大量的阴性结果，但阳性结果不够多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And going to the classifier result, I would almost assume that if you are doing everything in-house, most of your results will actually be negative rather than positive, which is kind of ironic because the literature only gives you positive results. So if you were sort of cold starting this, it seems like the problem is actually the reverse, that you have an abundance of negative results and not enough positive.
+</details>
 
-**Speaker A**: 确实如此。有的成分能够成功合成并表现出预期特性，而有的则不行。鉴于需要投入巨额研发资金，我们必须在进入昂贵流程前做好前期验证。我们早早就系统评估了这套研发循环：在扩大实验规模之前，先通过计算优化流程，否则试错成本会极其高昂。
+**[Speaker 3]**: 正如你所说，如果你按单次实验打标签，大部分都会是阴性的。但如果你按整个战役（campaign）来打标签，假设战役在成功时结束，那可能会均衡一些。
+<details><summary>Original English</summary>
+**[Speaker 3]**: And as you said, like if you were doing per experiment labels, it would be mostly negative. But if you were doing per campaign and assuming campaigns and when we succeed, then it could be a bit more balanced.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 明白了。所以你们的推理轨迹（reasoning traces）几乎可以跨越整个战役。
+<details><summary>Original English</summary>
+**[Speaker 1]**: I see. So your reasoning traces could almost be over entire campaigns.
+</details>
 
-**Speaker A**: Exactly, some candidates work out, while others do not. Given the substantial financial investments required, you must validate candidate components early before committing to expensive production runs. We have thoroughly examined this experimental cycle from our first iterations: we refine the process computationally rather than blindly scaling up, because physical trial-and-error is prohibitively costly.
+**[Speaker 2]**: 绝对可以。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Absolutely.
+</details>
 
+**[Speaker 1]**: 好的。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay.
 </details>
 
-**Speaker B**: 比如在实际实验设备中，操作节拍非常紧凑。稍有不慎，测试通道就可能受到污染或出现物理堵塞，从而带来样品交叉污染的严重风险。因此在设备与实验设计中，我们必须重构方案，优化超薄部件的耐用性，并通过降噪技术保障测试数据的纯净度。
+**[Speaker 2]**: 这是最关键的地方。这种类型的数据在别处基本上不存在。我们花了大量时间把科学过程的完整血缘（lineage）输入模型。所以我们会追踪所有这些数据：讨论对话、直觉判断、实验室里实际执行了什么、计算是在哪里跑的、代码是在哪里写的。把所有这些拼接在一起非常有价值。我觉得总体的目标是，我们不是在训练“科学的最终产出”，而是在训练“做科学的过程”。
+<details><summary>Original English</summary>
+**[Speaker 2]**: This is, this is the key thing. This type of data basically doesn't exist anywhere else. And we spend so much of our time getting the full lineage of the scientific process into the model. And so like tracking all this data, like the conversations, the intuitions, what was executed in the lab, where the computations run, where was the code written? Stitching all this together is, is so valuable. And I think like, you know, the overall goal is rather than training on the final output of science, you're training on the process of doing science.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 这听起来非常像你在 RSI 上想做的事——训练一个模型去训练更好的模型。你们现在是训练一个模型去设计更好的实验，区别在于它没有回馈到核心模型里去，所以……
+<details><summary>Original English</summary>
+**[Speaker 1]**: This feels very much like you, what you would try to do with RSI, where you are having a model trained to train better models. You're now having a model trained to make better experiments, but the difference is it's not going back into the core model for, so it's
+</details>
 
-**Speaker B**: Take physical laboratory appliances, for example: operations run at very high speed. Trays or channels can get clogged or contaminated, posing a severe risk of sample degradation. Therefore, in our hardware and experimental design, we re-engineer components, reinforce thin interfaces, and implement noise reduction across our testing campaigns.
+**[Speaker 3]**: 除非你开发的物理模型改进了芯片，而芯片又改进了 AI。这就是更宏观的……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Unless the physics models you're developing are improving chips, which then improve AI. So this is the wider
+</details>
 
+**[Speaker 1]**: 对，更高层面的循环。但这是不是意味着，在 Fable 6 或者 GPT-8 之类的模型里，只要在这些更高阶的推理轨迹上微调过，就有可能……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, the higher level. But does that mean that, is it plausible that in, you know, Fable 6 or something or, you know, GPT-8 could just have a, which has been tuned on these sort of higher order reasoning traces could actually just
 </details>
 
-**Speaker A**: 我们将这些从底层工程中积累的认知沉淀为平台能力，并进行横向扩展。面对多维度的实验需求，我们起初也很惊讶，但很快意识到必须将扎实的工程架构与实验规程深度融合。这不仅需要粉末化学与材料工程的精深积累，还需要底层系统工程师提供坚如磐石的软硬件支撑。
+**[Speaker 1]**: 不靠任何逻辑就做到这一点，因为思考过程差不多是一样的，对吧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Do this without any logic because it's sort of the same thinking process, right?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对，我是说，这确实涉及不确定性下的决策，显然在机器学习里运行 AI 循环也有噪声。但我们确实认为，当你实际与物理世界打交道时，面临的是一组不同的挑战。另外我觉得还有一点，就是把所有东西压缩进权重里依然非常有价值。如果仅靠推理时（inference time）的推理就够了，所有前沿实验室在 GPT-4 的时候就该停止训练了，然后说“好吧，从今往后我们就专门把推理时改进做好”。所以我们认为，由于物理科学和机器学习之间的差异，把这些东西压缩进我们自己的权重里，会带来不同类型的系统和不同类型的能力。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I mean, I think there's decision making under uncertainty, obviously in machine learning, there's there's noise in running like the AI loops. But we do think there's like a different set of challenges when you're actually like interfacing with the physical world. But also I think there's another piece too, which is getting the compression of everything into weights is still really valuable. If inference time reasoning was sufficient, all of the frontier labs would have stopped training at like GPT four.
 
-**Speaker A**: We leverage this deep technical knowledge and scale it systematically. In response to complex operational requirements, we realized early on that success depends on integrating rigorous organizational principles with robust engineering infrastructure. This requires not only hands-on expertise in material powders and synthesis, but also dedicated systems engineers to build reliable pipelines.
+And like, okay, from now on out, we're going to get really good at inference time improvements. And so we think that by, you know, because of the differences between, you know, physical sciences and machine learning, getting that compressed into our own weights will lead to different types of systems and different types of capabilities.
+</details>
 
+**[Speaker 3]**: 而且我们也觉得，就算 Fable 7 变得非常强，比今天还要强得多，它依然必须跑实验才能拿到结果。原因是机器学习非常擅长它训练过的内容，但科学发现几乎按定义就是你没有训练过的内容。这就是为什么我们要建这些实验室，好让无论是开源模型还是闭源模型都能使用这些实验室去和宇宙“折腾”一下。因为我们不觉得不去动手尝试就能做出重大发现。
+<details><summary>Original English</summary>
+**[Speaker 3]**: But also, we feel like even if like Fable seven gets really good at, like even better than what it is today, it will still have to run experiments to get results. And the reason for that is right, like machine learning is really good at what's been trained on. But scientific discoveries, almost by definition, what you haven't been trained on. And that's why we're building these labs so that whether open models or closed models can use these labs to tinker with the universe. Because we don't feel like you can make a big discovery without trying things.
 </details>
 
-### 交叉学科团队与从自主研发到半导体赋能
+**[Speaker 2]**: 对，不会有什么……没人能零样本（zero shot）直接搞出……
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, there's there's not going to be like, no one's gonna like zero shot the
+</details>
 
-**Speaker B**: 建立这样一个连接计算工具与物理世界的闭环系统，是材料科学界长久以来的追求。过去这两类人才往往各自为战，导致工业界缺乏真正打通计算与实验的综合体系。然而，真正推动技术质变的正是一群兼具深厚理论底蕴与硬核工程实践能力的顶尖复合型专家。
+**[Speaker 1]**: 是的，作为一个以前跟湿实验室（wet labs）密切打过交道的人，我对零样本得出科学结果当然比某些人更怀疑。不过我觉得确实可能有些人会这么想。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah, yeah, I mean, as someone who has worked closely with little wet labs before, certainly, I am more skeptical about zero shotting like scientific results than some. But it is something that I think some people might have, so.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 是的，我觉得把我们在数学和理论物理中看到的结果与物理世界区分开来非常重要。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah, I mean, I think it's it's really important to distinguish the results we see in math and theoretical physics from the physical world.
+</details>
 
-**Speaker B**: Building an efficient bridge between computational tools and physical lab cycles has long been missing in the industry. Previously, theoreticians and experimentalists rarely collaborated this closely. But real progress happens when you bring together world-class domain leaders who can directly translate theory into practical execution.
+**[Speaker 3]**: 甚至都还不是理论物理，目前为止主要是理论计算机科学构建和数学。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I'm not even theoretical physics, like so far it's been theoretical computer science building and math.
+</details>
 
+**[Speaker 2]**: 对，没错。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Right, right.
 </details>
 
-**Speaker A**: 确实如此。比如在计算材料学领域，我当年写博士论文时非常敬佩的学者穆拉特·艾科尔（Murat Aykol），也是我们共同的导师克里斯·沃尔弗顿（Chris Wolverton）门下的优秀学者。穆拉特对复杂建模与系统工程有着敏锐的洞察力；我们在麻省理工学院（MIT）的实验室负责人乔（Joe）在合成与实验物理方面造诣极深；团队里还有丹尼尔（Daniel）等出色的研究骨干。
+**[Speaker 3]**: 也许下一个是理论物理。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Maybe theoretical physics is next.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 抽象层级、瓶颈与实验室扩展
 
-**Speaker A**: That is very true. When I was writing my dissertation, one computational materials scientist I deeply admired was Murat Aykol, who defended under our advisor Chris Wolverton. Murat has an extraordinary grasp of modeling and systems. Our lab lead Joe from MIT brings exceptional depth in chemical synthesis and experimental physics, and we also have Daniel and talented doctoral researchers on the team.
+**[Speaker 4]**: 我能要一个关于抽象层级的心智模型吗？比如在自动化方面，我还是在这个话题上——我们谈到了战役（campaign），谈到了单个实验（essays）和运行测试，以及人类在这方面做不好所以我们应该让人类停下来。还有其他层级吗？比如比战役更高一层可能是你在测试的物理理论？那比战役低一层又是什么？我喜欢从这个角度去思考：哦，这一层现在是个 API 调用了，你再也不用碰它了；而这一层呢，不，它还有 90% 需要人工。也许我们可以这样画出一张版图。还有其他层级吗？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Can I get a sort of mental model of the layers, levels of extraction that you can go? So for example, in terms of automation, and I'm just on this theme again, where we talked about the campaign, talk about individual essays and running tests and how their humans are bad at it, so we should stop humans from doing it. Are there others? So for example, one level higher than campaign could be a physics theory that you're testing? Or one level lower than campaign is what?
 
+Like, you know, and like, I just, I like to think about it from that point of view and then think about it from like, okay, well, this is an API call now. Like you never have to touch this again. And this one is, no, no, this is still like 90% human. You know, and maybe we can sort of draw the map of the territory that way. Is there, are there other levels?
 </details>
 
-**Speaker B**: 像这样的跨界复合型人才在团队中还有很多。从神经网络建模、深度化学机理，到曾在 OpenAI 等前沿机构积累前沿 AI 经验的工程师，这种紧密的跨学科基因深植于我们的团队组织中。
+**[Speaker 3]**: 我可以给你说几个层级。我觉得你问了个好问题，我虽然没有一个非常系统的答案，但我们可以聊聊几个层级。一个层级是原子结构，这是一种抽象，对吧？我们做的任何事里都不存在完美的原子结构，但这是一个近似。另一个是连续介质模型（continuum model），它不再是原子尺度的，而是用一个连续网格来表征材料。然后在另一个维度上有热力学，也就是假设你把这个实验永远做下去，最终状态会是什么？还有另一层抽象是动力学，它承认我们不会永远做这个实验，所以时间很重要——即使能量更低，反应到底有多快发生、或者会不会发生？所以有热力学、动力学、原子尺度、连续介质。还有别的吗？还有其他抽象层级吗？
+<details><summary>Original English</summary>
+**[Speaker 3]**: I can tell you some levels. I feel like you asked a good question. I don't have a very systematic answer, but like, let's talk about some levels. So one level is the atomistic structure. This is an abstraction, right? Like there is no perfect atomic structure, anything we do, but it's one approximation. Another one is the continuum model. So this one is like not atomistic anymore, but it's a continuous mesh representing the material. And then in a different dimension, there's the thermodynamics, like assuming you do this experiment forever, what would be the final state?
 
-<details>
-<summary>Original English</summary>
+And then there's another layer of abstraction, which is kinetics, acknowledging that we're not doing this experiment forever, so time matters. So how quickly will a reaction happen or not, even if it's lower energy or not? So thermodynamics, kinetics, atomistic continuum. What else? Are there other levels of traction?
+</details>
 
-**Speaker B**: There are many such examples across our ranks. We have people with deep expertise spanning neural network models, chemical physics, and machine learning backgrounds from places like OpenAI. Having wet-lab experimentalists and AI researchers working side by side defines our core DNA.
+**[Speaker 2]**: 嗯，我觉得你说的也对，比如可能会有一个统领性的新理论突破，能够指导多个战役。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I mean, I think like your point about like, okay, there could be an overarching new theoretical advance that informs multiple campaigns.
+</details>
 
+**[Speaker 5]**: 作为投资人，我就想直接说：伙计们，瓶颈在这里，只要搞定这个，其他全都能搞定。不过我不知道。
+<details><summary>Original English</summary>
+**[Speaker 5]**: Kind of like as an investor, I want to go like, here's the bottleneck, guys. And like, we get this, we get everything else. I don't know.
 </details>
 
-**Speaker A**: 最初，我们开发这一整套自动化计算与实验工具是为了满足自身的研发需求——我们自己就是首位重度客户。而现在，我们正将这些平台工具开放给半导体等高壁垒工业领域的合作伙伴。半导体产业传统上非常封闭且严谨，通过将我们的高精度模型与计算系统直接交付给行业科研人员，他们能够以前所未有的速度达成材料突破与工艺目标。
+**[Speaker 3]**: 从一开始，我们的假设就是最大的瓶颈之一是自动化表征（automatic characterization）。因为把粉末混在一起试试看并不难，但如果你不能表征和分析它，然后智能地决定下一步该做什么，随机混粉末其实没什么好处。所以我们把大量精力放在了自动化表征和与模拟闭环上。因为这样你才能尝试很多东西、做出知情决策，然后决定第二天要做什么。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I mean, from the beginning, our hypothesis has been that one of the big bottlenecks is automatic characterization. Because it's not that hard to mix powders to get to try stuff. But if you can't characterize and analyze it and then decide what the next step should be intelligently, you don't really benefit much from mixing powders randomly. So we focused a lot on automatic characterization, closing the loop with simulations. Because that's how you like try a lot of things, make an informed decision, and then decide to do the next day.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 也许可以追问一句：在这个闭环里，人类处在什么位置？你们会在哪些节点把人类放进去？我猜你们大概……
+<details><summary>Original English</summary>
+**[Speaker 1]**: Maybe there's a follow up question. What is the, how do humans live in this loop? Like, what points do you pull, like drop the human in? I mean, I'm guessing you probably
+</details>
 
-**Speaker A**: Originally, we built all these proprietary tools and computing power to serve our own internal research—we were our own primary customer. Today, we are deploying these mature capabilities to external sectors, with a major focus on the semiconductor industry. Semis have historically been driven by relatively closed environments; by empowering their scientists with our computational platforms and predictive models, our partners can achieve their technical milestones far faster.
+**[Speaker 5]**: 你可以在任何环节随机把人放进去并且都有价值，但你们决定把时间花在哪里？
+<details><summary>Original English</summary>
+**[Speaker 5]**: You could randomly drop in at any part and at values, but like, where do you decide to spend your time?
+</details>
 
+**[Speaker 1]**: 看起来好像各个层级都有，比如实验室里有实际搬运材料的人，也有指导选择哪个战役的科学家，还有……
+<details><summary>Original English</summary>
+**[Speaker 1]**: I mean, it seems like it might be all levels, like you have, you have people in the lab who are physically moving materials. And then you also have scientists who are guiding decisions about what campaign and then you have humans who are
 </details>
 
-**Speaker B**: 这正是这项工作的深远意义所在：我们将深厚的材料科学 know-how、严苛的物理化学第一性原理，与现代高效计算系统紧密融合在一起，让产业界能够真正透彻理解并驾驭复杂的材料化学与物理演变过程。
+**[Speaker 2]**: 百分之百。而且我觉得这也一直在变化。哪怕就说战役的指导，早期完全是人类驱动的，现在越来越多是 AI 驱动和人类驱动相结合。正如 Ders 说的，早期我们识别出表征是个大瓶颈。早期它是人类驱动的，科学家们非常不堪重负。现在这个平衡已经显著转向了 AI 驱动。这让以前把所有时间都花在做这些精修（refinements）上的科学家们，现在可以把工作提升到其他层面去。但我觉得这真的是时间的函数，这些层级上的分工一直在变。
+<details><summary>Original English</summary>
+**[Speaker 2]**: 100%. I think it's always shifting too. So I mean, I think even just using like the guidance of campaigns, in early days, that was fully human driven. Now increasingly, it's a mix of AI driven and human driven. And then Ders was saying, early on, we identified that characterization was a big bottleneck. In the early days, it was human driven and the scientists were very much overwhelmed. And the balance has shifted significantly towards AI driven. And this has allowed the scientists who were previously spending all of their time doing these refinements
 
-<details>
-<summary>Original English</summary>
+to now elevate their work to something else. But I mean, I think we're, it's really sort of a function of time. There's, it's always changing at these levels.
+</details>
 
-**Speaker B**: And that is truly significant. Instead of leaving teams to figure out complex physics and chemistry on their own, we provide the foundational models, engineering standards, and computational infrastructure needed to decipher complex materials behavior for industry partners.
+**[Speaker 4]**: 就通用的搜索方法而言，有没有什么在物理世界表现很好但在另一个世界表现不好，或者反过来的东西？比如进化搜索（evolutionary search）在大语言模型里挺火的，但我估计在这里不太管用。
+<details><summary>Original English</summary>
+**[Speaker 4]**: Yeah. In terms of just general search, are there things that perform well in, let's say, the physical world that don't perform well in the other worlds or vice versa? Like, like evolutionary search is pretty popular in LLMs. I don't imagine it works well here.
+</details>
 
+**[Speaker 3]**: 特别是在模拟领域，人们用进化搜索已经很久了。比如它在结构预测、寻找低能量结构方面挺好用的。另外半导体行业的工艺工程师会做 DOE（实验设计），他们经常用某种零阶优化方法，不管是贝叶斯优化还是进化搜索——我觉得他们不用强化学习，但思路差不多。
+<details><summary>Original English</summary>
+**[Speaker 3]**: So especially in simulations, people have been using evolutionary search, you know, for a long time. Like it's pretty good at structure prediction, for example, finding low energy structures. And then the process engineers in semiconductor industry will do DOE, design of experiments. And they'll often use some kind of zeroth order, like whether it's Bayesian optimization or evolutionary search or I don't think they use RL, but similar idea, yeah.
 </details>
 
-<!-- chunk 7/7 -->
+**[Speaker 4]**: 你总得有某种算法把它找出来。
+<details><summary>Original English</summary>
+**[Speaker 4]**: You have to have some kind of algorithm to figure it out.
+</details>
 
-### 软件研发演进与材料科学的类比
+**[Speaker 3]**: 而且所有零阶优化的行为表现反正都差不多，对吧？
+<details><summary>Original English</summary>
+**[Speaker 3]**: And all zeroth order optimization behaves the same anyway, right?
+</details>
 
-**主持人**: 从这些角色出发……已经有很长一段时间了。好的，好的，我明白了。
+**[Speaker 1]**: 好的，我想回到我之前的一个问题，就是关于规模化（scaling）的问题。我很好奇，你们对扩大实验室规模的愿景是什么？有不同的方式。我来自生物学领域，生物学里有很多很酷的技巧。你可以给东西打标签，可以用 DNA 测序做各种有趣的读出（readouts）。如果你能把复杂的检测映射到测序上，就能一下子扩展到几百万甚至几亿级。你们能用类似这种技巧吗？归根结底，每个检测都有自己的运行时间。我有一篇很喜欢的博客文章，回头我会放在节目笔记里。这些实验室的运行时间大概是什么样的？对材料来说，扩展规模是不是从根本上就是线性的——想做更多就得投入更多资源？还是说你们能用聪明的方法并行化、合并？这里面有没有什么技巧？
+<details><summary>Original English</summary>
+**[Speaker 1]**: Okay, I want to go back to a question I had earlier, which was one of scaling. And so I'm curious, what is your vision for scaling the lab? So there's different ways, and coming from the biology world, there's a lot of cool tricks you can do in biology. You can tag things, you know, you can use DNA sequencing for all sorts of interesting readouts. And if you can map your complicated assay onto sequencing, you can now scale to millions or hundreds of millions or something. Can you do tricks like this? Like ultimately, every assay has its own runtime.
 
-<details>
-<summary>Original English</summary>
+I have a favorite blog post I would want to, I'll quote in the show notes. But like, what does the runtimes look like for these labs? Is it, is your scaling just for materials just fundamentally linear in terms of, you know, you do more, you just need more resources to do more things? Or can you paralyze things in clever ways and combine things? And are there tricks there?
+</details>
 
-**Speaker A**: аҟнытә абарҭ арольқәа роуп. Акыр аамҭа. Ибзиоуп, ибзиоуп, исыздыруам. (So from these roles... It has been a long time. Okay, okay, I don't know.)
+**[Speaker 2]**: 一种思考方式是，强化学习（RL）环境没那么简单——并不是“跑完实验、等智能体完整执行完、做完计算、走完所有仪器流程拿到最终结果”。我们基本上是在所有不同仪器和所有不同战役里产生数据。为机器学习扩展这些数据的一种方式是，现在你可以基于实验战役或计算战役在特定日期的状态来构建强化学习环境。或者你也可以截取仪器的子集，比如“好，我们要仅基于这台仪器来创建强化学习环境”，或者“跨这几台不同的仪器来达到某种奖励状态”。所以这一有限的数据篮子，当从不同角度去看待时，就可以为了训练目的而被扩展。这并不能直接加快实际的实验运行，但从 ML 的角度是可以扩展的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Well, I mean, I think like one way to think about it is the RL environment is not quite trivial. Run the experiment, wait for that agent to fully roll out, you know, doing the calculations, going through all the instruments to the final outcome. We basically start producing data across all the different instruments and all these different campaigns. And one way you can begin to expand that for machine learning is now reinforcement learning environments can be constructed based on, again, like dates for, you know, the experimental campaigns or computational campaigns at that point.
 
+Or you can also start taking subsets of instruments and you're like, okay, we're going to create reinforcement learning environments on the basis of this instrument alone, or maybe it's across these different instruments to kind of get to some reward state. So that's a way where this finite basket of data, when viewed in different ways, can then be expanded for training purposes. So it doesn't get at the actual experiment run, but from an ML perspective.
 </details>
 
-**主持人**: 这是一种模式。在我看来，很多人在谈到你们 Periodic Labs 时，会问这到底是什么。我认为软件开发的发展历程是一个非常恰当的类比：软件工程领域正是经历了类似的演进。
+**[Speaker 3]**: 也许我可以给你几个类似于你举的生物学例子的类比。人们试过的一种方法是组合溅射（combinatorial spuddering），不知道你听没听说过：你用这些溅射靶材创建一个成分梯度。这样看最终产物时，由于每种前驱体都有梯度，它在不同的空间位置上会形成不同的晶体。所以一次就能尝试几百、几千种晶体。这和你的例子挺像的吧？据我所知，这个方法目前为止效果不是很好，因为结果发现存在扩散（diffusivity），东西会到处跑。我们想过但还没做的另一个方法是，超导测量是个瓶颈，因为不像 XRD，没有高通量的超导测量，测一次可能要一个小时。所以大家想过把不同的候选材料全混到一个样品里放进去测。如果它显示出超导性，你就知道其中一个来源有超导，然后再去拆解，有点像大家做新冠检测时那样。所以确实存在这类想法，有的管用，有的不管用。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Maybe I can give you some analogs for the bio examples you gave. So, you know, one thing people have tried is combinatorial spuddering, and if you ever heard of this, like you have these spuddering targets and you create this compositional gradient. So when you look at the final product, because there is gradient from each precursor, it creates different crystals at different spatial locations. So in one go, you maybe try hundreds, thousands of crystals. This is similar, right, to your example?
 
-<details>
-<summary>Original English</summary>
+And as far as I know, this isn't worked very well so far because it turns out like there is diffusivity, so things move around. Another one that we thought about, but we haven't done yet, but a lot of people talk about this is superconductivity measurements are bottleneck. Because unlike XRD, there's no high throughput superconductivity measurement and it can take like one hour per measurement. So people have thought about taking the different candidates, mixing them all into one sample and putting it in.
 
-**Speaker A**: ари модельуп, Сара сгәанала, ауаа Иаҳҳәап, уара Лабс, абри ауп ауаа зыӡбахә рҳәо Иаҳҳәап, изакәызеи Сгәанала, уи даара Аналог бзиа Аҿиара ҟалон апрограмматә еибыҭа апрограмматә еибыҭа. (This is a model, I think people say, like you at Periodic Labs, that's what people talk about, asking what is it. In my opinion, that is a very good analogy: how development happened in software engineering and software development.)
+And if it has superconductivity, you know that one of the sources that, and then you can do, a bit like how people were doing COVID testing too. So there are ideas like this exist. Some of them work well, some of them don't. Yeah.
+</details>
 
+**[Speaker 1]**: 你们好像马上要宣布一轮大融资了。你们打算怎么扩大规模？
+<details><summary>Original English</summary>
+**[Speaker 1]**: So you, I think, are about to announce a big fundraise. How are you thinking about scaling?
 </details>
 
-**嘉宾**: 是的。回看软件工程的早期发展阶段，先是出现了 GitHub Copilot，随后是早期版本的 ChatGPT。人们开始使用这些类 Copilot 工具来协助自己寻找解决方案。不仅如此，随着代码自动化工具（比如 Codex）的普及，现在由工程师纯手工从零编写每一行代码的情况已经大大减少了。我们坚信，同样的变革也会发生在 Periodic Labs 所专注的领域——通过智能化系统加速研究人员、材料科学家的工作。而随着模型智能水平的不断提升，系统不仅能协助探索，更能开始自主评估实验结果，从而助力实现最终的目标状态。
+**[Speaker 2]**: 我们一直在设计自己的实验室。我觉得这些资源能让我们显著扩大实验室规模，同时也扩大算力，包括 AI 侧和计算侧。但同样非常重要的是，我们能建哪些新类型的实验室？我们一直在门洛帕克（Menlo Park）的初始实验室里验证这个闭环，接下来会继续扩展到新类型的实验室，重复同样的过程。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Like, we've been doing our design of our labs for a while. And I think the resources allow us to continue to scale up the labs significantly, but also the compute, both from like the AI side and the computational side. But I think really importantly too, it's what are the new types of labs we're able to build? So I think we've been proving out this loop in our initial labs here in Menlo Park. But we'll be continuing to expand to new types of labs and repeat the same process.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 对，我觉得我们要建的这种实验室，以前从来没有以这种规模或这种方法建过。所以我们从自己目前的建设中学到了很多，这些经验教训会指导我们做下一版、再下一版。然后就像你说的，我们可以扩大规模、提高雄心和仪器质量。有些仪器非常贵。等我们非常清楚哪些东西能带来高回报后，就可以往那些方向加大投入。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah, like the kind of lab we're trying to build, I think, haven't been built before at this scale or at this approach. So we have learned a lot from our own build out so far, and those lessons guide us for the next version and the next version. And then we can, as you said, like increase the scale, the ambition, the quality of instruments. Some instruments are very expensive. As we get a really good understanding for what we get a lot of return from, we can invest into those more.
+</details>
 
-**Speaker B**: Ааи. Ус анакәха, алагамҭазы Аҿиаратә етапқәа апрограмматә еибыҭа иҟан, иудыруеит, ГитХаб Копилот, нас раԥхьатәи аверсиақәа АицәажәараГПТ. Ауаа рхы иадырхәеит абарҭ акопилотцәа реиԥш иҟоу амаҭәахәқәа, Урҭ дрыцхраарц find a solution. ИАРА УБАС избанзар Автоматизациа Ҳара иҳамоуп Кодекс еиԥш иҟоу , ҳара ҳтәқәагьы маҷҩуп анџьнырцәа акод рҩуеит Ԥаса ишыҟаз еиԥшҵәҟьа . And we believe that Еиԥшу аҭагылазаашьа Периодикгьы ҟалар алшоит, асистемақәа рзы Аусура арццакра аҭҵааҩцәа, аҵарауаа- аматериалҭҵааҩцәа, . But as it grows Аҟәыӷареи Уалагар улшоит Алҵшәақәа рыхәшьара . So, help achieve target state. (Yes. So, in the beginning, in the early development stages of software, there was, you know, GitHub Copilot, and then the early versions of ChatGPT. People used these copilot-like tools to help them find a solution. Also because of automation, we have tools like Codex; fewer engineers write code manually from scratch just like before. And we believe that a similar situation can happen for Periodic Labs, for systems accelerating the work of researchers, material scientists. But as it grows in intelligence, you can start evaluating the results, helping reach the target state.)
+**[Speaker 2]**: 而且硬件工程已经变得如此核心。比如早期为了求快，我们会买一些现成的仪器。但随着我们推动实验室规模扩大，
+<details><summary>Original English</summary>
+**[Speaker 2]**: And it makes, hardware engineering has become so core to it. So for example, in the early days, just for speed, we buy some off the shelf instruments. And as we kind of push the scale of the lab,
+</details>
 
+**[Speaker 5]**: 你们就自己造。
+<details><summary>Original English</summary>
+**[Speaker 5]**: You make your own.
 </details>
 
-### 贝尔实验室的启示与资本范式转移
+**[Speaker 2]**: 我们就必须自己造。因为我们会意识到，哦，对于这台仪器，它本身挺快的，这些组件也挺快，但这个称重机实际上成了瓶颈。或者有些细节关乎数据质量：比如这个机械臂的待机位置正好在先前混合好的样品盘上方，这就有污染风险。所以在硬件设计里，我们会重新设计，让待机位置远离那些东西。正是这类微妙的细节，让我们能把实验战役的噪声底压下去。基本上就是吸收这些经验，然后放大规模。
+<details><summary>Original English</summary>
+**[Speaker 2]**: We have to make our own. So we realize, okay, for this instrument, it's pretty fast. These components are actually pretty quick, but this weighing machine actually becomes the bottleneck. Or there can be things pertinent to data quality where, well, the resting position of this robotic arm actually is above the plate of previously mixed things. So there's a contamination risk. So in our hardware design, we're going to redesign it so that the resting position lies away from those things.
 
-**主持人**: 是的。我想表达的是，做这些事情是非常有价值的。试想在大学和学术机构的发展前后，有多少工作能产生真正的商业影响力？如果能吸引更多年轻人、汇聚更多关注，那将是梦寐以求的图景。
+Like, these are the kind of subtle details that allow us to kind of push the noise floor down for our experimental campaigns. So basically, take these learnings and scale it up.
+</details>
 
-<details>
-<summary>Original English</summary>
+### 团队结构、一线专家与商业化
 
-**Speaker A**: Сара Ааи. Исҳәарц исҭаху Абарҭқәа рыҟаҵара ахәарҭа злоу. Ишԥаҟоу еиԥшҵәҟьа ирацәаны аколлеџьқәа раԥхьаи рышьҭахьи. commercial influence. ИАРА УБАС еиҳа азҿлымҳара, аҿар It would be a dream. (Yes. What I want to say is that doing these things is valuable. How many colleges before and after have commercial influence? And also more interest, young people... It would be a dream.)
+**[Speaker 4]**: 大家都说“你交付的就是你的组织架构”，你们有很多团队。我们看你们的招聘页面时挺惊讶的，心想，好吧，我们好像还没完全摸清 Periodic 到底是做什么的。
+<details><summary>Original English</summary>
+**[Speaker 4]**: You know, you ship your org chart, you have many teams. I think that we were surprised when we looked at your jobs page and we were like, okay, we don't think we fully map what periodic does.
+</details>
 
+**[Speaker 2]**: 或许可以用几个组织原则来解释一下招聘页面。我们招聘 AI 研究与基础设施、计算、实验岗位、硬件工程岗位，还有产品岗位。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Maybe some organizing principles, so to kind of make sense of the job page. So we hire for AI research and infrastructure, computational, experimental roles and hardware engineering roles and then product roles.
 </details>
 
-**嘉宾**: 这就引出了一个问题：你看历史上的贝尔实验室，它究竟是真实可复制的奇迹，还是不可再现的个例？他们的突破绝不仅仅是一小部分天才孤立的个人成就，也不是偶然碰运气发生的。当时不仅有太空竞赛等宏观时代背景作为底座支撑，更重要的是，西方电气公司与贝尔电话系统遍布全美的电话线路与通信网络，同最前沿的科研思考紧密交织在一起。
+**[Speaker 3]**: 我们想实现“合成智能”（synthesis for intelligence），对吧？我们觉得为此需要合适的化学专业知识、合适的物理专业知识、模拟理论、薄膜、粉末。还有硬件工程——这些岗位看起来非常五花八门，确实也是，但它们在目标上其实是完全一致的，那就是实现合成智能。这也适用于大模型研究人员、基础设施，甚至产品工程师，因为产品工程师负责确保所有研究成果都被做成实验室里的实验人员能用的产品。
+<details><summary>Original English</summary>
+**[Speaker 3]**: We want to achieve synthesis for intelligence, right? And we feel like for that, we need the right chemistry expertise, the right physics expertise, simulation theory and thin films, powder. So hardware engineering, like these seem like very diverse roles, which they are, but they're all actually coherent in what they're trying to do, which is a synthesis for intelligence. And this also applies to the LLM researchers, the infra, even the product engineers, because the product engineers kind of make sure all the research gets made into a product that the experimentals in the lab can use.
+</details>
 
-回顾人工智能的发展历程：在 2015 年之前的五年周期里，人们所讨论的进展是什么样的？而从 2021 年到 2026 年这五年间，整个局面完全是天翻地覆的差异。真正发生的质变在于：ChatGPT 及类似技术范式的成功彻底重塑了资本版图与资源分配机制。
+**[Speaker 2]**: 对。为了在物理世界里完成端到端的闭环，真的要求你有能力掌控物理世界：去建这些实验室，高效地跑实验战役，针对这些去构建 AI 系统，并让它们善于使用计算工具。这既是 Periodic 的难点，也是它的机会所在。这群人以前从来没有被聚到一起过。这是一个不可简化的多学科问题。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah. So in order to do the end to end loop with the physical world, it really requires your ability to have agency over the physical world to build these labs, to run the campaigns effectively, to create AI systems against that, to make them good users of the computational tools. That's like the difficulty, but also the opportunity of periodic. It's like this group of people has just never been brought together before. It's irreducibly a multidisciplinary problem.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 是的。对我们来说另一个非常重要的指导原则是，我们希望非常……
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. And one other like guiding principle for us that is really important for us is we want the people who are very
+</details>
 
-**Speaker B**: ИАРА УБАС, иудыруама, Белл Лабс ииашаҵәҟьаны ииашам? So, they are not Ирылшеит џьоукы рхатәы зеиԥш ыҟам achievements. Дара, Ус баша иҟамло иҟан Абар акосмостә ҵаҵӷәы. Аха Мрагыларахьтәи еидызкылоз Мраҭашәаратәи аҭелқәа рномерқәа ацәаҳәақәа. Азхәыцра закәу intertwined. Убри азын, Иарбан прогрессу аицәажәара- 2015 шықәсанӡа. five-year period. ИАРА УБАС 2021 инаркны 2026 рҟынӡа аамҭа, Ус анакәха, абри, иудыруама, ажәҩан ауп Адгьыл. (And also, you know, Bell Labs, was it real or not? So, they are not just unique individual achievements. They didn't just happen by accident. Here was the space race as a foundation. But AT&T and Western Electric telephone lines and network infrastructure were intertwined with scientific thinking. For that reason, what progress was being discussed up to 2015, a five-year period? And in the period from 2021 to 2026, it is like heaven and earth.)
+**[Speaker 1]**: 擅长自己所做的事、而且经验丰富的人亲自上手干活。现代生活把我们带到了这样一个境地，尤其是在学术界：当某人在某个领域的研究做得非常出色时，我们会给他塞进太多写基金申请、教学的责任，以至于他再也没有时间亲自做研究。但如果你回顾贝尔实验室（Bell Labs）、IBM 这些取得过巨大进步的机构，里面都是经验非常丰富的人在一线亲自动手。比如 Bardeen（Bardin）虽然是理论家，但每天都在实验室里。Alex Mueller 虽然是实验室负责人，但也在实验室里做实验。所以我们在这里也尽量这么做。我们汇聚了一些各个领域的世界级领军人物，但他们都在亲自动手干活。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Good at what they do and experienced to do it hands on. You know, like the modern life has gotten us to this place where especially in academia. When someone is really good at research in some area, we give them so much responsibility for grant writing, teaching. That they stop having the time to do research in that area hands on. But if you look back at like Bell Labs, IBM. Institutions that made really good progress. It was really experienced people doing hands on work like Bardin was in the lab every day, even though he's a theorist.
 
+Alex Mueller was in the lab doing experiments, even though he was the lab lead. So we try to do that here too. So we have some of the world's leaders in different fields, but they're doing hands on work.
 </details>
 
-**嘉宾**: 这一波技术突破改变了一切底层条件：海量算力、高质量数据以及顶尖人才源源不断汇聚，形成了强大的正向飞轮效应。成功反哺了更大的成功，事实确实如此。因此，前沿技术以前所未有的规模撬动了资本与资源；而现在，我们也同样渴望将这种强大的飞轮机制引入到物理现实世界与硬科技当中。
+**[Speaker 2]**: 你想炫耀一下或者点点他们的名字吗？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Do you wanna brag or just call them out?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 哦，我很乐意。我读博士的时候，我同龄人里最喜欢的计算材料科学家是 Murat Anaykol。他在我们的顾问之一 Chris Wolverton 门下读的博士。他是我们的计算材料科学专家，非常厉害。虽然他做模拟，但有时候他也是个非常好的实验家，他对系统的理解非常透彻。我们的实验室负责人是 Joe Cechowski，他是 MIT 的教授，目前停薪留职全职和我们一起工作。Joe 是位非常棒的物理学家，非常懂超导。而且他曾在日本当过一阵子教授，所以合成和化学也学得很好，尤其是作为一个物理学家来说。我们还有 Daniel Chika，他曾经在 mercury can acidosis group（可能是世界最好的固态化学组）读研，Daniel 是他的合成专家之一，手指灵巧得像个魔术师。类似的例子太多了。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Oh, I would love to. Yeah. So, um, you know, when I was doing my PhD, my favorite computational material scientist, who's kind of from my age group is Murat Anaykol. He did his PhD with one of our advisors, Chris Wolverton. And he is kind of like our computational material science expert. He's incredible. Uh, he's sometimes, you know, a really good experimentalist, even though he does simulations, like he understands systems really well. Uh, our lab lead is Joe Cechowski. Who is a professor at MIT, but he's on leave to work with us full time.
 
-**Speaker B**: What happened is that ChatGPT егьырҭгьы уи иеиԥшу азнеира аиқәшаҳаҭра landscape of capital. Иара аҭагылазаашьа аԥсахуеит Аҳасабратә амчхарақәа, адыррақәа уб егь. Аҟазшьа бзиақәа ргьежь. Ус ауп. Убри аҟнытә ақәҿиара ақәҿиара аанарԥшуеит. Иҵабыргыҵәҟьаны . So, technology Уамашәа иубаша иҭацәны Акапитал иадҳәалоу насгьы аресурсқәа, ҳара Ҳаргьы убасҵәҟьа ҳахьӡарц ҳҭахуп афизикатә дунеи аҿы. (What happened is that ChatGPT and other similar approaches shaped the landscape of capital. It fundamentally changed the conditions: compute power, data, and so on. A virtuous cycle. That is right. Therefore success breeds success, truly. So technology amazingly channeled capital and resources, and we also want to bring that same momentum into the physical world.)
+And Joe is this incredible physicist, understands superconductivity really well. But he also was a professor in Japan for a bit, so learned synthesis and chemistry really well, especially for a physicist. We have Daniel Chika, who was a graduate student in mercury can acidosis group, which is maybe the best solid state chemistry group in the world. And Daniel was one of his like synthesis experts. So he's like a magician with his fingers. Um, I mean, there's so many examples like this.
+</details>
 
+**[Speaker 3]**: 对，我也知道。我觉得 Dima Bahandow（他一直主导我们很多 AI 和大模型的工作）就是神经网络注意力机制（attention）的发明者。
+<details><summary>Original English</summary>
+**[Speaker 3]**: No, I know. I mean, I think like, um, Dima Bahandow, so he's been leading a lot of our AI and LLM efforts. He was the inventor of neural network attention.
 </details>
 
-### 开源软件生态与计算基础设施投入
+**[Speaker 2]**: 哦，Baranow，就是那个 Baranow 注意力机制。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Oh, Baranow, that Baranow attention.
+</details>
 
-**主持人**: 是的。我观察到的一个显著现象是：资金支持正经历从传统学术科研基金向风险投资的重大转移。比如在模型交付方面，你们是直接发布真实运行的模型，还是按照现代软件工程节奏进行定期迭代发布？
+**[Speaker 3]**: 没错。他非常亲力亲为地钻研轨迹、训练分布以及怎么把它和实验室连起来。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly. Yeah, yeah. So very hands on in sort of getting into like, you know, the traces, the training distribution, how to connect it to the lab.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 还有化学、各种报告，他会钻得很深。
+<details><summary>Original English</summary>
+**[Speaker 1]**: The chemistry, the talks, I mean, he'll go deep.
+</details>
 
-**Speaker A**: Ааи. Аӡәы Сара сгәаҭоит, иҟоуп Аҟынтәи аиасра Аҭҵаарадырра афинанстә цхыраара уҳәа убас иҵегьы авенчуртә капитал ахь Иаҳҳәап, аушьҭразы the actual model? Мамзаргьы Иахьатәи аамҭа иақәшәо рҭыжьрақәа. (Yes. One thing I observe is that there is a transition from academic research funding into venture capital. Say, for releasing the actual model? Or regular modern releases?)
+**[Speaker 3]**: 他钻得非常深。他在蒙特利尔的实验室里甚至放着固态合成的书。还有 Ray Nakano，他以前在 OpenAI 担任过部分 operator 工作的技术负责人。他就在实验室里。我们带人参观实验室的时候，一开始还以为“哦，这个新科学家、新技师长得真像 Ray”。结果不是，那就是 Ray 本人，真的在实验室里和科学家们一起做机器自动化。这就是我们需要的 DNA 和我们需要的人才类型，只有这样才能把这件事做成。
+<details><summary>Original English</summary>
+**[Speaker 3]**: He was very deep. Um, he actually has like solid state synthesis books like at his lab in Montreal. Ray Nakano, so he used to tech lead some of the operator work at OpenAI. Uh, he's in the lab. So when we were doing some lab tours, we were initially like, oh, this new scientist, this new technician really looks like Ray. And no, it was literally, this was Ray like actually in the lab with the scientists automating the machines. And it's like, this is sort of the, the DNA and the type of people we need to kind of pull this off.
+</details>
 
+**[Speaker 2]**: 我们还看到你们有前线部署工程（for deployed engineering）岗位。我们刚好在筹备一个关于前线部署工程的播客，因为有很多会做这种工作的工程师，他们可能都不知道 Periodic 还有适合他们的岗位。这个岗位是做什么的？他们怎么和客户合作？
+<details><summary>Original English</summary>
+**[Speaker 2]**: Uh, so we also saw that you have for deployed engineering roles. We happen to be spinning up a for deployed engineering podcast because there's so many engineers that would do that role. They may not necessarily know that there even is a role for them at periodic. What is it? Um, and how do they work with customers?
 </details>
 
-**嘉宾**: 当然。换句话说，这是一整套明确的技术指引与路径。我们积极开发和维护软件工具链，包括 Materials Project、Custodian、密度泛函理论（DFT）自动化运行工具，以及对 Jackson MD 等关键计算框架的深度支持。因此，我们在开源社区做出了大量实质性的贡献，这些开源项目构成了我们核心能力的重要基石。是的，我们在软件研发上非常活跃。同时，我们还资助了多所大学的研究团队，协助他们向 Superdome 超级计算集群方向拓展。这也是我们全局视野中不可或缺的一环。
+**[Speaker 3]**: 我们一直在为自己构建产品、工具、AI 和计算系统，所以我们自己是“零号客户”。现在我们正把这些同样的工具带到不同行业，目前一个巨大的重点在半导体行业。不过为了做到这一点，这些都是非常私密的公司，我们必须能够在一些最安全的环境里运作。所以我们的前线部署工程师和研究人员会实际驻场工作，集成我们的 AI 系统或计算系统，帮助合作伙伴更快达到目标状态。也就是说，我们把自己在做材料发现和材料工程时积累的工具和实操诀窍带到产业界。我们认为这是帮合作伙伴达成目标的最有效方式，而不是把某项技术扔过墙去让他们自己琢磨。这些前线部署工程师还会做本地推理，也能在数据上训练。一旦我们把理解这些不同领域的系统部署下去，就能让它成为客户或合作伙伴自家数据的专家，这样他们就能拥有自己的智能，拥有比调用某个 API 或未经训练的模型有效得多的系统。所以这比通常的前线部署工程岗位范围要大得多，因为它确实需要非常深厚的机器学习专业知识。从数据训练、基础设施的角度你必须极其严谨，同时还得从物理角度理解——因为我们合作的是高度技术性的行业，他们必须理解不同领域的化学、材料科学、甚至部分器件。这些就是我们目前正在组建的岗位。
+<details><summary>Original English</summary>
+**[Speaker 3]**: So we've been building our own products, our own tools, our own AI and computational for ourselves. So we've been customer zero. Now what we're doing is we're taking these same tools to different industries and we're, we have a huge focus right now in the semiconductor industry. However, in order to do this, like these are very, uh, um, private companies. We need to be able to operate within some of the most secure environments. And so our periodic for deployed engineers and researchers will actually be onsite working
 
-<details>
-<summary>Original English</summary>
+and actually integrating our AI systems or computational systems to help our partners get to their goal states more quickly. Uh, so basically the tools, the know-how that we've built in doing our own materials discovery, materials engineering, we're now bringing to industry. And we think this is the, the most effective way to get partners to their end states and to their goals. Rather than just like throwing some technology over the wall and telling them to, to figure it out. Then these for deployed engineers will also do the inference locally, but then also can, uh, train on the data.
 
-**Speaker B**: Ҳәарада. Даҽакала иуҳәозар, амҩақәҵарақәа. Ҳара иҟаҳҵоит апрограмматә еибыҭа Аматериалқәа рпроект, Ахьчаҩ, р DFT рыҩҩы, насгьы Ацәашьы Ҳара ҳтәқәа руак адгыларақәа. Jackson MD, адгыларақәа. Ус анакәха, ҳара Иҟаҳҵо рацәоуп иаарту ахыҵхырҭахь алагалақәа, иаҵанакуа Ааи, ааи. Ҳара даара активтә апрограмматә еибыҭа. Ҳаргьы иҳамоуп Афинансиркра ауниверситет ҳгәанала, агәыԥқәа ахырхарҭа superdome. Аригьы ахәаԥшра. (Certainly. In other words, directions. We build software: Materials Project, Custodian, DFT runners, and we support things like Jackson MD. So we make a lot of open-source contributions, which are integral. Yes, yes. We have very active software development. We also fund university research groups towards superdome compute resources. That is also part of our vision.)
+So again, once we take our system that understands these different areas and we deploy, we can make it expert on the customers or the partners' data so that they can own their own intelligence and have systems that understand this much more effectively than, uh, you know, than just like hitting some API or some untrained model. And so this is a much expanded, um, for deployment engineering role than typical because this really requires some very deep, uh, machine learning expertise.
 
+Uh, you have to be incredibly precise from like a data training perspective, infrastructure perspective, but also physics perspective. So we're working with, you know, highly technical industries. They have to understand, you know, different areas of like chemistries, material science, um, some of the devices. And so that, that, those are the roles we're building out right now.
 </details>
 
-### 超导合成的科学路径与镍氧化物突破
+**[Speaker 2]**: 其中一部分还得愿意在台湾长期驻场。好吧，我知道是哪种客户了。挺有意思的是，这是你们目前主要的变现方式。未来也许会变，但这种模式我觉得大家对纯研究实验室通常不太会想到。因为当你拿自己和贝尔实验室比较时，大家脑海里想的是另一种样子。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Part of it is willingness to spend extended periods onsite in Taiwan. Okay. Well, I know that kind of customer. It's interesting that like you're monetizing, that, that is the primary way that you're monetizing now. But it might change in the future, but like, I mean, you know, and that's, that's like a, a, a, a model that I think people don't really get about a pure research lab. Like, cause when you compare yourself to like a Bell Labs, that's what people are thinking, right? Like, which is.
+</details>
 
-**主持人**: 能看到这样的全景布局非常有意思。好吧，让我们设想一下：假设你们在实验室合成这一侧的各个环节都已经完全走通、万事俱备。但我到现在依然不太理解超导电性的探索路径：其中的核心难点与决策点究竟在哪里？总体而言，到底是缺乏指导性的物理理论，还是主要卡在材料合成能力上？
+**[Speaker 3]**: 我觉得一个很好的类比是软件工程。
+<details><summary>Original English</summary>
+**[Speaker 3]**: I think like a really great analog would be software engineering.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 对。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Right.
+</details>
 
-**Speaker A**: Аинтерес аҵоуп абара Еиҳа абри еиԥшуп Ибзиоуп. Let's imagine Уара уманшәаланы Алабораториатә ииашоуп аспект. Уара зегь умоуп. Уажәгьы ибзианы исзеилкаауам. superconductivity. УА ИҞОУП аӡбара. Иарбан мҩоу? Иааизакны иуҳәозар, иҟам атеориа ма мамзаргьы synthesize. (It is interesting to see... more like this. Okay. Let's imagine you have the lab aspect dialed in, you have everything in place. I still don't fully understand superconductivity. That is the critical decision point: what is the path? Broadly speaking, is there no guiding theory, or is the bottleneck in the ability to synthesize?)
+**[Speaker 3]**: 软件工程早期，我们有 GitHub Copilot，然后有早期版本的 ChatGPT，大家把它们当副驾驶（co-pilots）来帮忙解决问题。随着自动化水平提升，现在我们有了 Codex 之类的东西，很少有工程师还像以前那样写代码了。我们认为 Periodic 也会上演非常相似的事情：你可以有系统来加速研究人员、材料科学家、材料工程师、工艺工程师。而随着自主性、智能和能力的增长，你就可以开始按结果定价——“帮我达到这种目标状态”。我觉得这对我们来说是一个非常有趣的方向。
+<details><summary>Original English</summary>
+**[Speaker 3]**: So in the early days of software engineering, like we have like, you know, GitHub Copilot, then we had early versions of ChatGPT. People were using these things as co-pilots to help them get to their solutions. And as the automation improved, now we have things like Codex and very few of our engineers are writing code the way they used to. And we think a very similar thing could play out for periodic as well, where you can have systems to accelerate the researchers, the material scientists, materials engineers, the process engineers.
 
+But as the autonomy, intelligence and capability grows, you can begin to, um, price outcomes. So help me get to this kind of goal state. Um, and I think that's a, a really interesting area for us.
 </details>
 
-**嘉宾**: 这正是为什么实际材料合成（synthesis）具有决定性意义的原因所在。超导突破往往来自意想不到的合成实验。以镍氧化物（nickelates）为例：研究者们围绕镍、氧等元素展开探索；在此之前，人们深入研究了铜氧化物高温超导（以铜、氧为基础的高温超导材料，这项发现曾荣获诺贝尔物理学奖）。后来大家逐渐意识到，镍氧化物同样具备极佳的超导潜力。在元素周期表上，镍与铜相邻，它们具有非常相似的电子结构排布。
+**[Speaker 1]**: 是的。我们有点觉得，我们对固态物理和科学最好的贡献，可能就是让这些工具和课题变得有利可图。就像 ChatGPT 让大学里的计算机科学和大模型专业在它出现前后变得热门得多一样。我们很希望证明固态物理和材料科学研究可以在商业上产生巨大影响，这样就会吸引更多关注，年轻人会想学物理，那简直是梦想。而且贝尔实验室确实产生过巨大的商业影响，对吧？虽然他们没能把部分惊人的突破商业化，当然也做了一些根本没法商业化的研究，比如宇宙微波背景辐射，但他们确实从连接东西海岸电话线的真空管中获益良多。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. I mean, we kind of feel like our best contribution to solid state physics and science could be if we made these tools and topics profitable. Uh, similar to how ChatGPT made CS and LLM majors way more popular in colleges before and after. We love to show that solid state physics, material science research can make a big impact commercially. And then that will attract more attention. Young people will want to study physics, uh, which will be, uh, a dream. And, you know, Bell Labs did make a huge commercial impact, right? So they failed to commercialize some of their incredible advances.
 
-是的，斯坦福大学的教授们与同行在这方面取得了重大进展，我也正是那时深入了解到：通过制备外延薄膜等精细合成手段，确实有可能在镍氧化物中诱导出超导相。因此，如果我们能建立起由超级智能驱动的实验室自动化合成系统，就能够系统性地探索各个潜在方向。
+They of course did some research that just couldn't be commercialized, like the cosmic, uh, background. But, but they did benefit a lot from like the vacuum tube connecting, uh, east coast to west coast by phone lines.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 3]**: 对。而且我觉得想到技术和资本是如何紧密交织的，也挺有意思。如果你回顾很多年来聊天机器人的进展，想象一下怎么描述 2010 年到 2015 年聊天机器人的进步，我们可能很难说那五年里它们到底改进了多少。而如果你看 2021 年到 2026 年，那简直是天壤之别。发生的变化是 ChatGPT 和其他系统实现了产品市场契合（product market fit），这彻底改变了资本格局，进而改变了招聘、算力、数据等方面的格局。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. And I think it's, it's really also interesting to think that technology and capital are incredibly intertwined. So if you look at what was the progress on chatbots for many years, like imagine recounting, okay, what was the progress from chatbots from, I'll say 2010 to 2015. We'd be kind of at a loss to say, over that five year period, how, how much did they improve? Whereas if you look at the period from, uh, 2021 to 2026, you know, it's, it's night and day. And what happened was ChatGPT and these other systems were able to achieve a product market fit.
 
-**Speaker B**: Убри азоуп synthesis. Иҟалар ҟалоит, супермҩангара. Аиашаз, иара никкелатқәа рыла. Nickel, аксигени егьырҭгьы аус ауит, нас Иҽазишәеит акупратқәа, ус баша аџьаз, аксигени егьырҭгьы Нобель иаԥхьахә. еилыскааит аникелатқәагьы ыҟан хшыҩҵак бзиоуп. Сара исымоуп ҵакыс иамоу аниккелатқәеи Акупратқәа наҟ-ааҟ игылоуп Апериодикаҿы аҭаӡҩырақәа. Ааи. Ааи. Ҳапрофессорцәа Стенфорд, Сара еилыскааит ишсылшоз Аниккелатқәа раԥҵаразы ақәҭых ҵаӷақәа рсахьа змоу супермҩангара. Убри азын, Иҳамазар Алабораториақәа ҟалоит амч ду змоу суперинтеллект азы асинтез нас ҳара иҳалшоит Ахырхарҭақәа рыхә аҽазкра. (That is why synthesis is paramount. It could lead to superconductivity. In fact, look at nickelates: nickel, oxygen and others were studied, and then cuprates—copper, oxygen, which won the Nobel Prize. It turned out nickelates were also a great direction. In my view, nickelates and cuprates sit side by side in the periodic table rows. Yes, yes. Stanford professors and researchers, I realized it was possible to create nickelates in thin film form exhibiting superconductivity. Therefore, if we have laboratories empowered by superintelligence for synthesis, we can systematically explore and evaluate these promising directions.)
+And it changed the capital landscape entirely. This changes the landscape for hiring, um, compute, data, et cetera.
+</details>
 
+**[Speaker 2]**: 良性循环。
+<details><summary>Original English</summary>
+**[Speaker 2]**: The virtuous cycle.
 </details>
 
-**嘉宾**: 这就像三维药物分子研发一样——在这个领域里，有大量激动人心的前沿课题等待攻克。另一个非常值得深入研究的例子是镁化物（magnesium）。众所周知，二硼化镁（MgB2）是在常压/常规环境条件下具有极高转变温度的经典超导体之一。然而在学术界和行业中，很多人往往坚持要先有完美的完备理论指导；但在超导研究的早期历史上，情况从来不是先有完备理论再有发现的，所有重大突破无一例外都是通过大胆实验与合成探索出来的。
+**[Speaker 3]**: 没错。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 2]**: 成功带来成功。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Success be success.
+</details>
 
-**Speaker B**: Like 3D ахәышәтәыга — араҟа уи рацәоуп Аус ацура иҷыданы иблахкыгоу. Иҟалар ҟалоит, Даҽакы аҵара иаԥсоуп magnesium. Ишыжәдыруа еиԥш, Зегьы иреиҳау атмосфератә қәыӷәӷәара. ИАРА УБАС Урҭ аинтерес змоу супермҩангара, насгьы MgB2 was one of them. Аха Адәқьанқәа рҿы ауаа ирҭахуп атеориақәа. Ус акәӡамызт зааӡа. Иара иҟан зегьы. (Like 3D drug discovery—there is so much here that is especially fascinating to work on. Another area worthy of study might be magnesium. As you know, with the highest ambient atmospheric pressure transition temperature, and MgB2 was one of them. But people in the field often insist on having theories first. That was never how it worked early on; it was all about experimental discovery.)
+**[Speaker 3]**: 没错。所以技术和资本以及那些资源是高度耦合的。我们想在物理世界里实现同样的事情。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Exactly. So technology, uh, it's incredibly coupled to the capital and those resources. And we want to achieve the same thing in the physical world.
+</details>
 
+**[Speaker 2]**: 是的。
+<details><summary>Original English</summary>
+**[Speaker 2]**: Yeah.
 </details>
 
-### 登月级愿景与合作收尾
+### 开源贡献与通往超导之路
 
-**主持人**: 所以可以想象，这是一个无比生动的梦想——一项真正的“登月计划”（moonshot）。我们必定能一步步实现这一伟大成就。衷心祝贺你们已经取得的卓越突破！在我看来，你们正处于实现这一历史性目标的绝佳位置。
+**[Speaker 4]**: 我一直看到一个趋势，就是科学资助从政府拨款转向风险投资和私人资金。你们有计划把你们做的任何东西开源吗？比如发布数据集或者实际的模型？未来即使有些模型不是你们最前沿的，也依然可能是很有用的发布。
+<details><summary>Original English</summary>
+**[Speaker 4]**: So one thing I've been seeing is there, there's this move from science being funded from, you know, government grants and so on to, you know, VCs and, uh, private funding. Do you all plan on making anything you're doing, uh, open source, like either releasing data sets or actual models? Is this something like in the future, even, you know, there are many models which may be not well, your, your state of the art, but which could still be, you know, useful releases.
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 当然。我们有几件事在做。我们一直在为开源做贡献，比如 Pyme Chian、Materials Project 的代码库、他们的 DFT 运行器 custodian。Torch Sim 实际上是我们这里一位叫 Abhijit Gangan 的研究人员创建的，现在仍由他维护。Jax MD 也是 Abhijit 在维护。所以我们做了很多开源贡献。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Absolutely. I mean, so, uh, we have a couple of things. So we have been contributing to open source to kind of like Pyme Chian, the materials project, uh, code base, uh, custodian, their DFT runner. Torch Sim was actually created by one of the researchers here, Abhijit Gangan, and he maintains it still. Jax MD, uh, Abhijit maintains it. So we do a lot of, uh, open source contributions.
+</details>
 
-**Speaker A**: So imagine, ибзаӡоуп ԥхыӡҵас иҟоуп, —и ахыҵра амза. We would just аихьӡара. . Ишәыдысныҳәалоит шәара шәзы successes. Сара Уара уҟоушәа убоит абри анагӡаразы, убри аҟнытә Ааи. (So imagine, it is a living dream—a moonshot. We would just achieve it. Congratulations on your successes. I see that you are truly in a position to accomplish this, so yes.)
+**[Speaker 3]**: SG Lang、Megatron 也是。我们一直非常积极地回馈开源社区。
+<details><summary>Original English</summary>
+**[Speaker 3]**: SG Lang, Megatron. Yeah. Yeah. So we've been very active contributors back into open source.
+</details>
 
+**[Speaker 1]**: 另外我们还有一个学术资助计划，给那些我们觉得真正在推动“合成超级智能”（synthesis superintelligence）方向的大学学术团队提供学术赠款（gift grants）。看到这些成果也非常棒，我觉得这笔资助产生的第一篇论文很快就要发表了。所以以后能看到更多这样的论文出来会非常令人兴奋。
+<details><summary>Original English</summary>
+**[Speaker 1]**: And, and we also have an academic grant program where we give academic gift grants to, uh, academic groups in universities that we feel like are really advancing this direction towards synthesis superintelligence. Uh, so that's also been great to see. I think the first paper from this funding is about to come out. So it'll be exciting to just get more papers come out like this. Yeah.
 </details>
 
-**嘉宾**: 是的，非常感谢！真的太感谢了，今天聊得非常愉快。
+**[Speaker 4]**: 好，我们来做个“钢人论证”（steel man）：假设你们成功实现了百分之百的实验室自动化，什么都能做、什么都能正确表征，你们也拥有所有能干一切的智能体。我还是有点不清楚你们到底怎么才能抵达超导。这里面有很多难题要解决。在大多数强关联系统或高温系统都还没有成型理论模型的情况下，路径是什么？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Okay. Um, let's steel man this, say that you've successfully have a hundred percent lab automation, which does everything, characterizes everything correctly. You have all of the fund agents which can do everything. I, I still am somewhat unclear about how you actually get to superconductivity. There's a lot of hard problems to solve. What is the path there when like, there is no sort of like theory for model for most of the like strongly correlated systems or high temperature systems?
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Speaker 1]**: 嗯，我们的观点是，想出可能存在超导的化学空间并不难，真正难的是把它们合成出来。这就是为什么我们如此强调“合成超级智能”。历史上一个例子是 Alex Mueller。当他想到过渡金属氧化物可能是通往超导的好路径时，他其实最先尝试的是镍酸盐（nickelates）——镍、氧和一些阳离子（cadions），但没成功。然后他试了铜酸盐（cooperates），也就是铜、氧和一些阳离子，成功了，并拿了诺贝尔奖。但后来我们知道镍酸盐其实也是个好主意，毕竟镍和铜在元素周期表上挨着。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah. So, uh, I mean, our view is that it's not hard to think of chemical spaces that would host superconductivity. What's really hard is to synthesize them. That's why we're really like emphasizing synthesis superintelligence. So maybe one example to give historically is Alex Mueller. When he thought that transition metal oxide might be a good path to superconductivity, he was actually trying nickelates. The nickel oxygen and some cadions, and that didn't work. And then he tried cooperates, just copper oxygen and some cadions, and that worked. And then he got a Nobel Prize.
 
-**Speaker B**: Ааи. Ибзиоуп, даара иҭабуп. Иҭабуп. Ибзиан. (Yes. Great, thank you very much. Thank you. It was wonderful.)
+But then we know that later on turns out nickelates was a good idea. I mean, nickel and copper are next to the table.
+</details>
 
+**[Speaker 4]**: 两层，对吧？
+<details><summary>Original English</summary>
+**[Speaker 4]**: Two, two layers, right?
 </details>
 
-**主持人**: 确实非常引人入胜。再次感谢！
+**[Speaker 1]**: 毕竟 3D 过渡金属也就那么几种。后来斯坦福的 Harold Huang（这里的一位非常棒的教授）意识到他可以用薄膜形式制备镍酸盐，并展示出了这种超导性。所以我觉得，如果我们在实验室里有了非常好的合成智能，并且能真正把这些东西规模化，我们不会缺乏想法，大模型也不会缺乏关于该尝试什么方向的想法。比如 3D 过渡金属、氧，它们都是非常相关的思路。很多人也一直在尝试钴酸盐（cobalt tates），也就是把铜或镍换成钴。我觉得这非常令人兴奋。还有一个值得研究的历史例子是发现二硼化镁（magnesium diborite）的日本团队。如你所知，那是常压下临界温度最高的常规超导体。而他们就是靠尝试了一大堆材料发现的——我觉得他们试了 30,000 种不同的东西，其中 30 种似乎具有有趣的超导性，而 NGB two（二硼化镁）就是其中之一。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Like there are only so many 3D transition metals. And then Harold Huang, one of our, um, Stanford professors here who's incredible. He realized he can make nickelates in thin film form and show this superconductivity. So, you know, if we have a really good synthesis of intelligence in the lab and we can really scale up these things. I think we won't run out of ideas or the LLM won't run out of ideas about what directions to try. Uh, like 3D transition metals, oxygen, like they're very related ideas here.
 
-<details>
-<summary>Original English</summary>
+Like many people have been trying like cobalt tates, which is like instead of copper or nickel, you try cobalt. So I think that's super exciting. Like maybe one historical example to also study is the Japanese group that discovered magnesium diborite. As you know, that's the highest temperature, ambient pressure, conventional superconductors. And they discovered it by just trying a bunch of materials. I think they tried 30,000 different things. Thirty of them seem to host interesting superconductivity and NGB two was one of them.
+</details>
 
-**Speaker A**: Yes, very interesting. Ааи. (Yes, very interesting. Yes.)
+<!-- chunk 3/3 -->
 
+**[Speaker 1]**: 但在那之前，magnesium diborite 作为一种前驱体在人们的架子上放了几十年。而且 BCS 理论早在 1957 年就已经被发明出来了。所以人们发现这些材料的方式，并不是直接由理论指导的，也不是因为他们直到那时才能够合成出来，只是因为他们尝试了一大堆东西。所以现在想象一下，如果我们有了你所描述的这种听起来像梦一样的完美自动化，然后我们把 Takeito 团队在其职业生涯中尝试过的那 30,000 种放到一个月里去尝试，我们就是真正地扩大了碰上好运的表面积。
+<details><summary>Original English</summary>
+**[Speaker 1]**: But magnesium diborite sat on people's shelves as a precursor for decades before then. And BCS theory had been invented back in 1957. So the way people found these materials wasn't for directed from theory. It wasn't because they couldn't synthesize until then. It was just like they tried a bunch of things. So now imagine if we had this perfect automation that you're describing, which sounds like a dream. And we tried the 30,000, the Takeito group tried in, over his career in a month. We just really increased the surface area for luck.
+</details>
+**[Speaker 2]**: 嗯，不过是啊，你所做的事情非常鼓舞人心。恭喜你取得的所有成功。我觉得你正在创造一个现代版的游乐场。我想对你来说招聘一定超级容易。所以我有点嫉妒，不过，为了走到今天你也付出了很多努力。嗯，就是这样。
+<details><summary>Original English</summary>
+**[Speaker 2]**: No, but yeah, it's very inspiring what you've done. Congrats on all your success. I feel, I feel like you're creating, yeah, the, the modern like playground. I imagine recruiting must be like super easy for you. So I'm just like a little bit jealous, but, uh, you've worked hard for it to get here. So, yeah.
+</details>
+**[Speaker 3]**: 是啊。非常感谢。和你们两位聊天很愉快。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Yeah. Well, thank you so much. Yeah. It's a great chatting with you both.
+</details>
+**[Speaker 1]**: 是啊。
+<details><summary>Original English</summary>
+**[Speaker 1]**: Yeah.
+</details>
+**[Speaker 3]**: 谢谢。
+<details><summary>Original English</summary>
+**[Speaker 3]**: Thank you.
 </details>
