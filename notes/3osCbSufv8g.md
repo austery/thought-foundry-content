@@ -31,16 +31,20 @@ status: evergreen
 
 **>>**: [音乐]
 <details><summary>Original English</summary>
+
 **>>**: [music]
+
 </details>
 
 **>>**: 嗯，我是 Brooke。我是 Coval 的创始人，我们为语音 Agent 构建评测系统。我之前在 Waymo 工作，在 Waymo 领导了评测基础设施团队，负责所有用于启动和运行仿真的开发者工具。你可能会想，这和语音 Agent 有什么关系？其实，自动驾驶汽车和自主语音 Agent 非常相似。你如何确保某个系统可靠地从 A 点到达 B 点，涵盖两者之间所有可能的路径？以及你如何架构众多模型协同工作，以构建一个能够可靠响应和应对现实世界的自主系统？
 
 我们与企业合作，从像 Perplexity 这样快速成长的 AI 公司，到全面的财富 500 强企业，确保他们的语音 Agent 在客户支持、物流等场景中表现良好。
 <details><summary>Original English</summary>
+
 **>>**: Um so I'm Brooke. I'm the founder of Koval and we build evaluations for voice agents. My background's from Waymo, so I led our evaluation infrastructure team at Waymo and my team was responsible for all of our developer tools for launching and running simulations. You might be like, what does that have to do with with voice agents? Well, autonomous vehicles are actually very similar to autonomous voice agents. How do you make sure that something reliably gets from point A to point B, all the possible paths in between, and also how do you architect lots of models working together in order to build an autonomous system that reacts and responds to the world reliably?
 
 Um so we work with enterprises, everyone from really fast-growing AI companies like Perplexity to Fortune 500s across the board, um to make sure that their voice agents are working well for customer support, logistics, etc.
+
 </details>
 
 ### Upstart 贷款核验场景与合规约束
@@ -69,6 +73,7 @@ Um so we work with enterprises, everyone from really fast-growing AI companies l
 
 以上就是我们上线的这个用例的大致情况。
 <details><summary>Original English</summary>
+
 **>>**: Cool, and I'm Shiv. Uh I lead our voice AI at Upstart. Uh for those not familiar with Upstart, we are a fintech company and we primarily do lending.
 
 Okay, cool. So, let me talk about voice a little bit. So, Upstart in general does uh thousands of calls, well, every day. Um
@@ -92,6 +97,7 @@ Um on the other hand, if someone says, "I plan to use the funds to travel to gra
 And lastly, I think the it was very important for my compliance team that when we handle this use case, we just handle this use case, right? A lot of applicants are very eager to know what their status is or when they'll get the money because we can't just say like it'll be up to three business days. We just sort of sidestep the question in a nice and polite way.
 
 Um so that's that's sort of the use case that we launched.
+
 </details>
 
 ### 从表格审计到 LLM Judge 与人工对齐
@@ -114,6 +120,7 @@ Um so that's that's sort of the use case that we launched.
 
 再之后，随着我们开始覆盖更多用例，迎来了下一次大幅提升。我们开始发现评委模型本身也需要改进。最终，我们的一致率从一开始的 33% 攀升到了如今的 92%。
 <details><summary>Original English</summary>
+
 **>>**: Cool. So um So that's the call. Now obviously when we launched this we want to make sure that the agent was doing well what it set out to do. Uh you know, so when we start audit auditing was very important. So every call had to be reviewed by a human.
 
 Um now obviously when this started out well how do you review all these calls? So we started with the humble Google sheet. You know, we start maintaining it. Our operations team that were reviewing these calls started putting in data there.
@@ -133,16 +140,21 @@ Um Cool. So, we talked about LLM as judge and metrics a little bit. So, again, a
 Now, I'll talk about one specific one here which was, you know, adherence to compliance, right? Or compliance violation. So, basically we we score the call. It goes into a queue. A human reviews the output of the of the metric. And then puts in their feedback, right? Why this is important is because we want to make sure that whatever the judge is outputting aligns with humans or experts in that particular area, right? And as you can see here like when we launched a while back, the compliance sort of agreement metric was 33%. That means a human reviewer and a LLM agent or a LLM judge agreed only 33% of the time. Now, well, we don't we we can't get to 100% but we can get like very close, right? So, we really start looking into like what is the gap there and that's where this process of providing feedback by experts sort of really helped, right? And ultimately it came down to a couple of things, right? There was a lot of tribal knowledge when we launched the agent that was not coded as part of the agent. So, we changed that and over time the the metric seems number went up. Then we realized that amongst humans in who are reviewing this call there was disagreement as well, right? Because there was a lot of stuff that was not written or or like tribal knowledge. So, we tried to like encode that.
 
 And then like sort of the next big bump came as we started to like look at more use cases. We started to see that well, the judge itself needed to be improved, right? So, ultimately we went up from like a 33% agreement rate to now today it's at 92%.
+
 </details>
 
 **>>**: [清嗓子]
 <details><summary>Original English</summary>
+
 **>>**: [clears throat]
+
 </details>
 
 **>>**: 我们将具体深入讨论该流程是如何运作的，接下来我交回给 Brooke。
 <details><summary>Original English</summary>
+
 **>>**: Um we'll talk a little bit about how this process works in detail. So, I'll hand it over to Brooke.
+
 </details>
 
 ### 持续改进闭环：指标、监控与语音仿真
@@ -179,6 +191,7 @@ And then like sort of the next big bump came as we started to like look at more 
 
 因此，这些体系化配置既能确保我们的评测指标高度准确（正如 Shiv 刚才所讲，每当你将某个指标标记为判断错误，你就可以将指标调整得更贴合人工判断）；同时如果它确实是一个真实的系统失败，你也可以利用它来自动改进 Agent。
 <details><summary>Original English</summary>
+
 **>>**: Amazing. So, from there what we really implemented was this continuous this complete loop of how you continuously improve the agents. So, I think this is something that Upstart has done really well is actually setting up a process that doesn't allow you to just launch once but allows you Um amazing. I'm super happy this is useful. Um so, everyone taking pictures.
 
 Um but it really allows you to like continuously improve your agent. I think this is something that enterprises get wrong is that they set up how whether the release gate so that we can launch one time but then it makes it very hard to change a model or change a prompt or anything underneath. And so, we go from like um I'll step through all of these processes of how you go from monitoring conversations, defining what your metrics look like, flagging calls, and then using that to constantly improve your agent.
@@ -204,6 +217,7 @@ Um and so our simulations do voice to voice evaluation. We will call your agent 
 And then we can verify that that improvement actually fixed things before it's impacting your users. So once you know that there's an issue like a compliance violation or maybe like a poor user experience, you don't want to launch that again to production to see if it fixed it because you're now risking impact to your users. So we want to shift left to use a devops term. Um we want to detect as many failures as we can in simulation instead of doing that in production. So, here you can see that, you know, we improved um those cases in the report. And so, this finally completes the loop of um we monitor we define what our metrics are based on our product definition. This is honestly where you should spend the most of your time is what does my agent do and what should it not do. Um and then we can monitor and score every live call, um detect those failures, send them for human review, find failure patterns across all of these to prioritize engineering work. And one of the most exciting things is now you can enable the self-healing loop where we can actually have agents that look at all of these evaluations and identify fixes, but we can also use RL pipelines or fine-tuned LLMs in order to make our system even better over time automatically. Um and then actually I have to go back. Okay. Um and then from there we can automate fixes and then prove that this actually is improving things in production through simulation. And all of these things obviously are gated by human review and integrating human review in the loop. Um and so, these defined setups can uh both make sure our metrics are really accurate. So, as I should have talked through, every time you label a feedback every time you label a metric as it was being as it was incorrect, now you can align your metrics to human judgment or it it actually is a true failure, in which case you can use that to automatically improve your agents.
 
 Um
+
 </details>
 
 ### 总结与问答收尾
@@ -218,6 +232,7 @@ Um
 
 所有的变更始终置于 Feature Flag（功能开关）的管控之下。所以当我们说“自愈”或“自我改进”时，并不意味着人类被完全排除在闭环之外。在金融科技领域，这些变更必须受到监控并由相关负责人签字审批。评委模型的改动通常由工程师负责；但如果涉及到合规方面的变动，则必须由合规团队参与审批 Agent 的行为规范。最后，这套方案为我们提供了一套蓝图，使我们能够在满足监管要求的同时安全地上线 Agent，并在此过程中不断提升其性能表现。
 <details><summary>Original English</summary>
+
 **>>**: Cool. Um so, yeah, in conclusion, right? Evals are important. Don't don't skip them.
 
 Uh evals uh sort of help us uh sort of monitor and score the calls, but also determine which calls need attention or which calls need to be like reviewed by a human because humans can't review like thousands of calls a day.
@@ -229,14 +244,19 @@ Um, all this data that we collect ultimately helps improve the agent as well.
 Um, changes are always gated behind a feature flag, right? So, we when we say self-healing or self-improving, it doesn't mean like humans are completely out of the loop.
 
 Uh, with uh, fintech, uh, we we need these, uh, changes to be sort of monitored and and signed on by like someone, right? So, judges usually the engineers do. Uh, but if uh, there was a compliance change, then compliance is involved in approving like, uh, the behavior of the agent. Um, and lastly, like this has served like as a blueprint for us to launch agents safely meeting regulatory requirements and also improving their performance at the same time.
+
 </details>
 
 **>>**: 我认为这也是为什么能够建立真正健全的评测体系决定了产品的高质量。在所有场景下都是如此，但我认为在强监管行业尤为突出：如果没有健全的评测体系为你提供信心，确保你能够以高精度、高稳健性、高可靠性部署自主系统，你根本无法上线心仪的应用，无法打造出真正能够规模化扩展的出色产品。
 <details><summary>Original English</summary>
+
 **>>**: And I think that's why like actually being able to set up really robust evals defines a really high-quality product. Um, in all cases, but I think especially in regulated industries, you just can't, um, deploy the applications that you want to without having really robust evals that give you confidence that you're doing it like deploying these autonomous systems with precision and robust, reliable, um, you know, great products that can actually scale.
+
 </details>
 
 **>>**: 好的。我们的时间快到了。大家可以在 LinkedIn 上与我们建立联系，或者今天在现场看到我们也欢迎随时交流。以上就是我们的演讲内容。
 <details><summary>Original English</summary>
+
 **>>**: Cool. Uh, we are almost at time. So, yeah, feel free to like, uh, you know, connect with us on LinkedIn or you know, just reach out if you, uh, see us, uh, anywhere, uh, today. So, but that's, uh, that's our presentation.
+
 </details>

@@ -104,47 +104,65 @@ prompt_versions:
 
 **[Speaker 1]**: 硅谷传奇人物，传奇投资人 Bill Gurley。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Silicon Valley royalty, legendary investor Bill Gurley.
+
 </details>
 
 **[Speaker 2]**: 他的过往战绩令人惊叹。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Track record is incredible.
+
 </details>
 
 **[Speaker 3]**: 这位支持过 Uber 和 Zillow 的传奇人物，25 年多来亲历了每一个重大的科技周期。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: The legend who backed Uber and Zillow, who's lived through every major tech cycle for over 25 years.
+
 </details>
 
 **[Speaker 2]**: 你不仅仅是个评论员，对吧？你曾经也是一名一线运营者。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You're not just a commentator, right? You've been an operator.
+
 </details>
 
 **[Speaker 4]**: 我很希望能释放这种潜在的人类潜能。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: I'd love to unlock this latent human potential.
+
 </details>
 
 **[Speaker 5]**: 在世界历史上，从未有过像现在这样能让你学得更快的时代。
 <details><summary>Original English</summary>
+
 **[Speaker 5]**: There's been no time in the history of the world where you can learn faster.
+
 </details>
 
 **[Speaker 6]**: 你可以扩大自己碰上好运的表面积。
 <details><summary>Original English</summary>
+
 **[Speaker 6]**: You can increase your surface area for luck.
+
 </details>
 
 **[Speaker 5]**: 我不太喜欢这些反乌托邦的叙事。现在该做的事情，就是拼尽全力往前跑。
 <details><summary>Original English</summary>
+
 **[Speaker 5]**: I'm not a big fan of these dystopian narratives. The thing to do right now is to run as fast as you can.
+
 </details>
 
 **[Speaker 7]**: 有请 Bill Gurley。
 <details><summary>Original English</summary>
+
 **[Speaker 7]**: Please welcome Bill Gurley.
+
 </details>
 
 ### 开场与灾难调查：从瑟夫赛德大楼倒塌说起
@@ -211,6 +229,7 @@ KNKT 是有权检查黑匣子的印尼机构。他们很快就能看出飞行员
 
 于是他打电话给 Rogers 说：“知道吗？把我的名字从报告上拿掉。”当然，他已经在电视上做过那个演示了，他们根本不可能把他的名字拿掉。他们屈服了。报告的附录 F 完整收录了他的全部笔记。现在，我为什么要跟你们讲所有这些灾难、探寻者和阻挠者，以及像黑川清和 Feynman 这样的英雄呢？因为我想和你们谈谈 COVID-19。2019 年 12 月，COVID-19 造成了 1,500 万人死亡。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: It's good to be here again. Three years ago, I gave a talk on regulatory capture and this group was quite kind in how they reacted and how that video was promoted and I'm very happy we got that word out into the public discourse. Obviously today you hear it quite a bit. I have a different topic I'm going to talk to you about today. It's not, I'm not going to talk about AI. It's a serious topic and so there might not be as many fun joke parts in it. But it's something that's been weighing on my mind for the past five or six years.
 
 And I'm thankful that the team here allowed me to come to talk to you about it and I'm hopeful that we can have an impact by getting the word out on this as well. I'm going to start by talking to you about some catastrophes that have happened in the world and how humans normally respond to them. This is the Chamberlain Towers in Surfside, Florida. You may remember in June of 2021 when the building suddenly collapsed, 98 people died. What happened? There were design errors from the very beginning. There was poor maintenance schedule.
@@ -274,6 +293,7 @@ for six months into the future. None of the other commission members did that. A
 where Rogers runs into Neil Armstrong in the bathroom and says Feynman's being a real pain in the ass. The second thing is he staged a stunt on live television. He found some material that was similar to the O-ring and, and in front of everybody, he dipped it in his cold ice water in front of him and picked, pulled it out and cracked it to show the failure. It infuriated the rest of the commission. And then lastly, when he submitted all his notes to the commission, they wrote a final report. They didn't, they really kind of smoothed over everything and he was pissed.
 
 And so he called Rogers and said, "You know what? Take my name off of it." Of course, he'd already done the thing on TV. There's no way they could take their name off of it. They caved. Appendix F to the report is all of his notes included in their entirety. Now, why am I talking to you about all these catastrophes and searchers and blockers and heroes like Kirakawa and Feynman? Because I want to talk to you about COVID-19. In December of 2019, COVID-19 caused 15 million deaths.
+
 </details>
 
 ### COVID-19 溯源：缺失的调查与阻挠者
@@ -300,6 +320,7 @@ COVID 发生三年后，DRASTIC 团队发现了这份文件。它叫做《DEFUSE
 
 这不是党派问题，也本不该成为党派问题。如果你对 COVID 起因的看法取决于你把票投给了谁，请重新考虑一下。我呼吁各大新闻编辑室像 Monica Richardson 那样深入调查。然后，让我们组建一个真正独立的委员会，让我们找到属于我们的黑川清或 Feynman。最后我留给大家一句话，我已经严重超时了。我想留给大家一句据说是柏拉图说过的话，它总结了我在这里一直思考的事情：“如果一个孩子害怕黑暗，我们很容易原谅他；人生真正的悲剧，是当成年人害怕光明。”谢谢大家。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Disrupted every life on the planet and cost our globe forty-five trillion dollars. It was particularly hard on children. You've read about learning loss. My kids were in high school and college and missed three years of the most formative years of your life. I never want to live through this thing again in my life. But guess what? For all the For all the other catastrophes, I told you what root cause is. Six years later, we don't know. So forgive me if I'm unafraid of what some AI guys chatbot is going to do to humanity when you can't tell me what this thing already did.
 
 My, my, my P second COVID is way higher than my P doom. And if their models are so smart, tell me what happened here. Let's get them working on this problem. I want to, I want to put this in perspective. I've added up all the deaths and costs of the five catastrophes I talked, walked through with you. And you get to five thousand deaths and three hundred and forty-nine billion dollars. COVID is three thousand times bigger than that. Feynman in one of the documentaries said, someone was telling him he needed to
@@ -349,89 +370,120 @@ would encourage, if any of you have connections to UNC or know anyone on the boa
 again. Um, I can't tell you that I speak for science like Anthony Fauci did, but I can tell you I speak for scientific inquiry. There's no one that should be telling you you can't search. That makes no sense whatsoever. You're not a bad person if you search. You're a good person if you search. Um, you have to move through and around the blockers. I don't think you want to attack the blockers. I think Rand Paul's making a mistake making it about prosecution. We should make it about root cause and prevention. Um, this isn't
 
 partisan and should have never been. If your view on what caused COVID is because of who you vote for, please reconsider that. Um, I would ask the newsrooms to dive in, be like Monica Richardson. And then let's put a truly independent commission together. Let's find our Kirakawa or Feynman. I'm going to leave you with a quote. I'm way over time. I'm going to leave you with a quote that's attributed to Plato that sums up what I've been thinking here. "We can easily forgive a child who is afraid of the dark. The real tragedy in life is when men are afraid of the light." Thank you.
+
 </details>
 
 ### 现场问答与讨论
 
 **[Speaker 2]**: 哇，我得问你一个问题。别走，留在这儿，不，留在这儿。我要问个问题。又一次全场起立鼓掌。Bill，哇，你在这件事上投入了巨大的心血。我们相识 30 年了，我印象中只见过你动情过两次：一次是在 Jason Isbell 的演唱会上，另一次好像是你的什么东西被伪造了之类的。但这一次对你来说既充满情感又关乎个人。他们对我们的孩子所做的一切显然深深触动了你。也许你可以谈谈，为什么思考这一代人所遭受的伤害如此重要？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Wow. I got to ask you a question. Stay out here. No, no, stay out here. Stay out here. I'm going to do a question. Uh, another standing ovation here. Um, Bill, wow. Uh, you put a tremendous amount of effort into this. Uh, we've known each other for thirty years. I've seen you emotional, I think, two other times. One was a Jason Isbell concert. Another time you, you, you're, you're top set, got counterfeit it or something. But this is emotional and this is personal for you. What they did to our kids is really
 
 clearly impacted you. Maybe you could talk about why it's so important that we consider the damage that was done to this generation?
+
 </details>
 
 **[Speaker 1]**: 嗯，对我来说，一切都归结于预防。你必须阻止这种事情再次发生。我现在完全没有信心，如果明天另一场大流行病爆发，我们会有任何更好的应对方式。我认为我们可能会做得更糟，因为那些虚假信息宣传运动导致了信任的缺失。下一次人们不会听他们的话了，也不会有任何人有能力站出来领导。而且，正如你从我的演讲中看出的那样，其他灾难中探寻者的处境——他们如何被视为英雄——与在这里追寻真相的人所遭受的待遇之间的反差，让我深受触动。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Well, I mean, for me, it's all back to prevention. Like, like you have to stop it from happening again. I have zero confidence right now that if another pandemic started tomorrow, we'd have any better way to navigate it. I think we might do worse because of the, the misinformation campaigns caused a lack of trust. Next time you're not going to listen to them. There's not going to be ability for anybody to lead. And I'm, I'm struck, as you can tell by the presentation, by the difference between the, the attitude
 
 of the people that searched in these other catastrophes, how they were viewed as heroes, and what happened to the people that were looking here.
+
 </details>
 
 **[Speaker 2]**: 是的。而且你反复谈到了新闻业、普利策奖，特别是调查性新闻的力量，这与标题党新闻截然不同。调查性新闻和这类记者身上有着非常高尚的品质。也许你可以谈谈这一点。然后向我们解释一下，为什么这次大家没有去追逐普利策奖，为什么没有投入大量资源，因为这看起来极其可疑。而且我似乎记得 Fauci 获得了赦免，这似乎也是一个你没有提到的危险信号。请谈谈这两个问题。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yes. And it, you repeatedly talk about the power of journalism, Pulitzers, and investigative journalism specifically, which is different than clickbait journalism. There is something very virtuous about investigative journalism and those type of journalists. Maybe you could speak to that. And then explain to us why people didn't go after the Pulitzer here, why they didn't put a large amount of resources to, because that seems incredibly suspicious. And I, I seem to have a recollection of Fauci getting a pardon, which also seems
 
 to be a red flag that you didn't bring up. So take those two issues.
+
 </details>
 
 **[Speaker 1]**: 嗯，是的。关于调查性新闻的部分，我提到所有那些普利策奖的原因之一，正是为了突出这一事实，对吧？如果你对这个话题感兴趣，YouTube 上有一个很棒的视频，是在布鲁金斯学会（Brookings Institute）拍摄的，我刚才展示的三四位女士主持了一场专题讨论会，探讨为什么新闻界错过了这件事。Catherine 和 Emily Kopp 都指出了病毒学专家们搞的虚假信息宣传运动，以及他们如何把真正提出问题变成了一种社交失礼。但考虑到后果的严重程度，发生这种事简直太可怕了。我再次鼓励他们：还有很多工作要做，仍有信息在不断流出，我们正越来越接近真相，请加入进来吧。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Well, yeah. So on the investigative part, I mean, one of the reasons I mentioned all the Pulitzers was just to highlight that fact, right? Um, there is a wonderful video on YouTube, if you're interested in this topic, at the Brookings Institute, three or four of the, of the ladies that I showed led a panel to talk about why the press missed this. And both Catherine and Emily Kopp pointed back to the misinformation campaign by the virology experts and how they kind of made it like a faux pas to actually ask
 
 questions. But considering the scale of the outcome, it's just horrible that that happened. And I would, once again, I would encourage them, like, there's still work to do. There's still information coming out. We're getting closer. Like, come on in.
+
 </details>
 
 **[Speaker 2]**: 是的，这里面确实有非常悲哀的地方：这一次如果你提出问题，就会被打成不信任专家的阴谋论者，甚至因为提问而遭受伤害。这简直是纯粹的恶。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. And there's something really tragic here in that if you asked questions this time, you were put into a conspiracy theorist who didn't trust the, uh, experts and you were the damage for asking questions. This is pure evil.
+
 </details>
 
 **[Speaker 1]**: 这太疯狂了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's crazy.
+
 </details>
 
 **[Speaker 2]**: 我的意思是，把那些只是说“嘿，有没有可能这来自武汉？你们实际上资助了功能获得性研究”的人打压下去，这简直是纯粹的恶。为什么这个问题对他们来说这么难回答？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I mean, it's pure evil to take the people who just say, hey, is it possible this came out of the Wuhan? You guys have, if you, you in fact funded gain of research. Why is that such a hard question for them to answer?
+
 </details>
 
 **[Speaker 1]**: 嗯，我说过，我想行为心理学家会告诉你，为了维持自己的理智，你是有能力欺骗自己的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Well, I said, I, I, I think a behavioral psychologist would tell you, you, you're able to fool yourself to keep your own sanity.
+
 </details>
 
 **[Speaker 2]**: 是的。最后我就用这个问题收尾吧。鉴于你所了解的一切，你在这上面投入了数千个小时，你和我也已经聊了三四年了，这一直是你倾注心血的项目，我非常感谢你与现场观众分享。基于你目前所知，以及你作为那 0.1% 深入了解此事的人，你认为 COVID 最可能的起源情景是什么，我们又能从中学到什么？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. Now, I'll just end with this. Knowing what you've known, you, you've put thousands of hours into this. You and I have been talking about this for three or four years now. And this has been a passion project of yours. And I really appreciate you sharing it with the audience. What do you believe, based on what you know now, is the most likely scenario of how COVID originated and, and what we can learn from it, just based on you being in the point one percent?
+
 </details>
 
 **[Speaker 1]**: 我要告诉你，我在这里特意没有选边站队，因为我们还没有找到根本原因。如果有任何人百分之百确信是动物溢出，并愿意去那里做研究，我都会为他喝彩。我资助过“美国知情权组织”，如果你想去寻找动物宿主，我也会资助你。你应该知道，中国已经检测了 8 万只动物，但没有发现一例跨物种传播。而且如果能找到一例，他们可是有巨大动力去找到的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I would tell you, I intentionally didn't take a side on that here. And because, because we haven't found root cause. And I would celebrate, you know, anyone that, that's a hundred percent convinced it's animal spillover to do research there. I funded US Right to Know. If you want to go search for the animals, I'll fund that too. You should know China has tested eighty thousand animals and not found a single crossover. And, and they're, they have a huge incentive to find one if they could.
+
 </details>
 
 **[Speaker 2]**: 是的，海鲜市场理论绝对能让他们彻底洗清嫌疑。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yes. The wet market theory would be absolutely free them from having fingerprints.
+
 </details>
 
 **[Speaker 1]**: 是的，没错。所以他们有巨大的动力。但如果你想继续找，就去找吧。Fauci 以及这些被披露的文件都承认，在海鲜市场那次超级传播事件之前，就已经出现了多起病例，这也是你必须面对的另一个问题。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And yeah, and yeah, right. So, so there's a massive incentive. Why hasn't, but, but if you want to keep looking, go look. Fauci and these documents that have been uncovered admitted there were multiple cases prior to this spreader event at the wet market, which also is another problem you have to deal with.
+
 </details>
 
 **[Speaker 2]**: 是的。听着，Bill，我觉得这最终可能会成为你一生中最重要的工作。作为你的朋友，我对你的热情和执着感到由衷的敬佩。无论我们能以什么方式支持你，我想在座的每一位以及 All-In 的观众都会很乐意捐款，支持开展更多的研究。我们之后会在推特上发布相关信息。让我们再次把掌声献给 Bill Gurley。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. Uh, listen, Bill, I think this could wind up being the most important work of your life. And as your friend, I'm, I'm just in awe of your passion and your doggedness. And any way we can support it, I, I think everybody here and in the audience that are all in would love to donate to more research being done. So, so we'll tweet that in the future. Let's give it up one more time for Bill Gurley.
+
 </details>
 
 **[Speaker 1]**: 谢谢。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Thank you.
+
 </details>
 
 **[Speaker 2]**: 谢谢你，兄弟。祝贺你。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Thank you, brother. Congratulations.
+
 </details>

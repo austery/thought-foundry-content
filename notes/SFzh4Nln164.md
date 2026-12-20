@@ -721,7 +721,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **主持人/评论员**: And she delivered in rehearsal yesterday. She did really well yesterday in rehearsals.
+
 </details>
 
 ### Yael Kovnikov的演讲：社交媒体与Z世代的政治沟通

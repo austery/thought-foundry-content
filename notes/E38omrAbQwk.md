@@ -1625,6 +1625,7 @@ TVO对2026年安大略省自由党领袖大会的现场报道。
 停止
 
 <details><summary>Original English</summary>
+
 Let
 
 me
@@ -4734,6 +4735,7 @@ the
 voting
 
 stopped
+
 </details>
 
 <!-- chunk 2/22 -->
@@ -7417,6 +7419,7 @@ stopped
 **[>>]**: 岁。
 
 <details><summary>Original English</summary>
+
 yesterday.
 
 >> Yes.
@@ -10552,6 +10555,7 @@ when
 he
 
 became
+
 </details>
 
 <!-- chunk 3/22 -->
@@ -10642,6 +10646,7 @@ became
 
 **[>>]**: 我应该说，她也是一名游泳运动员，并且有一些
 <details><summary>Original English</summary>
+
 leader.
 
  I
@@ -13751,61 +13756,79 @@ enjoy
 has
 
  some
+
 </details>
 
 <!-- chunk 4/22 -->
 
 **[Speaker 1]**: 像……
 <details><summary>Original English</summary>
+
 competitive
+
 </details>
 
 **[Speaker 1]**: 游泳……
 <details><summary>Original English</summary>
+
 swim
+
 </details>
 
 **[Speaker 1]**: 成绩……
 <details><summary>Original English</summary>
+
 times
+
 </details>
 
 **[Speaker 1]**: 像……
 <details><summary>Original English</summary>
+
 like
+
 </details>
 
 **[Speaker 1]**: 如果……
 <details><summary>Original English</summary>
+
 if
+
 </details>
 
 **[Speaker 1]**: 你……
 <details><summary>Original English</summary>
+
 you
+
 </details>
 
 **[Speaker 1]**: 在谷歌上搜索她的名字……
 <details><summary>Original English</summary>
+
 if
 you
 Google
 her
 name
+
 </details>
 
 **[Speaker 1]**: 就像我几个月前做的那样。
 <details><summary>Original English</summary>
+
 as
 I
 did
 many
 months
 ago.
+
 </details>
 
 **[Speaker 2]**: 她在舞台上关于游泳什么都做不了，但橄榄球那件事她确实尝试了一下。我得说，嗯，去查她的游泳成绩对我来说挺让人谦卑的。作为一个也去游泳的人，我只能说，嗯，我……我……在泳池里我短时间内是追不上她的。
 <details><summary>Original English</summary>
+
 >> she
 can't
 do
@@ -13866,10 +13889,12 @@ the
 pool
 anytime
 soon.
+
 </details>
 
 **[Speaker 3]**: 你也是个游泳健将，对吧？
 <details><summary>Original English</summary>
+
 >> You
 are
 a
@@ -13878,33 +13903,41 @@ swimmer,
 too,
 aren't
 you?
+
 </details>
 
 **[Speaker 4]**: 是的。
 <details><summary>Original English</summary>
+
 Yes.
+
 </details>
 
 **[Speaker 3]**: 你每天都去游泳吗？
 <details><summary>Original English</summary>
+
 >> Do
 you
 go
 swimming
 every
 day?
+
 </details>
 
 **[Speaker 4]**: 嗯，大多数早晨。是的。
 <details><summary>Original English</summary>
+
 >> Uh
 most
 mornings.
 Yes.
+
 </details>
 
 **[Speaker 3]**: 真为你高兴。你比我强多了。这是肯定的。好吧。我们已经听到了两位候选人的声音，Leaf Faircluff 和 Dylan。哦，我应该说，这种情况经常发生。加拿大历史上第一位女性内阁部长是来自汉密尔顿的一位名叫 Ellen Fairlo 的女性。她的拼写和 Lee Faircluff 拼写她名字的方式相同，但发音不同，而且她们没有亲属关系。我知道这个问题被问过很多次了，特别是来自汉密尔顿的人，因为汉密尔顿市中心有一栋以这位内阁部长命名的 Ellen Fairlo 大楼，是在 DeFaker 政府时期命名的。
 <details><summary>Original English</summary>
+
 >> Good
 for
 you.
@@ -14015,10 +14048,12 @@ in
 the
 DeFaker
 government.
+
 </details>
 
 **[Speaker 5]**: 你现在正看着我的肩膀。我听到欢呼声，但看不到。发生什么了？嗯，一些不同的候选人开始涌入，他们的团队带着所有的标牌和……和……装备开始走进大厅。所以，嗯，我不知道人们是否能听到，他们把音乐调大了，人群开始进入这个房间。
 <details><summary>Original English</summary>
+
 You're
 looking
 over
@@ -14088,10 +14123,12 @@ to
 enter
 this
 room.
+
 </details>
 
 **[Speaker 6]**: 我们显然比他们……比他们……上线直播早了一点开始广播，所以可以说。我们应该说，“嘿，Tony，Tony，你可以随意切断我们的画面，按照你喜欢的方式拍摄房间，捕捉一些，正如他们所说，安大略省自由党领导人大会有色彩和仪仗。我们只是提醒大家，嗯，我们将在这里待整个下午，直到产生胜者。”
 <details><summary>Original English</summary>
+
 We
 obviously
 started
@@ -14164,10 +14201,12 @@ a
 winner
 is
 crowned."
+
 </details>
 
 **[Speaker 7]**: John Michael McGrath, Steve Pacin，我们是 TVO 上 OnPy 播客节目周五晚间的常规团队。音乐开始轰鸣了。我们将很难听到彼此的声音。但无论如何，我们是在一个周六下午在这里。
 <details><summary>Original English</summary>
+
 John
 Michael
 McGrath,
@@ -14211,10 +14250,12 @@ on
 a
 Saturday
 afternoon.
+
 </details>
 
 **[Speaker 8]**: 很好。我们正在拍摄人们进入会场大厅的画面。他们刚刚打开大门。现在是安大略省省会城市东部时间下午 1 点 20 分左右，自由党代表们前来观看演出。John Michael，可能值得在这里提醒人们，计票工作已经全部完成。是的，
 <details><summary>Original English</summary>
+
 >> Very
 good.
 We're
@@ -14273,10 +14314,12 @@ is
 all
 done.
 Yes,
+
 </details>
 
 **[Speaker 9]**: 人们在过去几周里已经投票了。今天不会再进行投票。没有中间环节的拉票行为，没有那种在代表大会上常见的那些精彩玩意儿。不。人们已经投了票。他们对自己的选择进行了排名。
 <details><summary>Original English</summary>
+
 >> people
 have
 been
@@ -14323,10 +14366,12 @@ They've
 ranked
 their
 choices.
+
 </details>
 
 **[Speaker 10]**: 当……如果……如果第一轮投票中没有人获得 50% 加一分的点数，排名最低的候选人就会退出。他们的选票会根据仍然在竞争中的其他三位候选人进行重新分配，最终他们继续这个过程，直到有人获得……
 <details><summary>Original English</summary>
+
 >> When
 the
 bot
@@ -14375,10 +14420,12 @@ going
 until
 somebody
 gets
+
 </details>
 
 **[Speaker 11]**: 仍然在竞争中。我们不是在处决那些掉出低层级的候选人。竞选活动仍然在进行中。这大概是一个更好的说法。这是一个更好的说法。所以，嗯，正如我们建议的，我们将在这里直到产生胜者。我们预计这会在今天下午 3 点 15 分、3 点 30 分或 3 点 45 分左右发生。嗯，我至今还没有……实际上我早些时候统计了一下。我……我……在我所谓的职业生涯中，我报道过六次安大略省自由党领导人大会有。我报道过八次进步保守党领导人大会有。我报道过三次新民主党领导人大会有。所以，这是我报道的第 18 次安大略省主要政党的领导人大会有。我可以明确地告诉你，我认为从来没有一次是在他们所说的“我们将在某个时间之前出结果”的截止时间内完成的。事情从来不会那样发生。
 <details><summary>Original English</summary>
+
 >> still
 alive.
 We're
@@ -14532,10 +14579,12 @@ never
 happens
 that
 way.
+
 </details>
 
 **[Speaker 12]**: 不。当然，你和我都在 2018 年进步保守党……竞选活动中，当时关于最终点数的分配存在争议。我们提到过，你知道，嗯，Doug Ford 嗯，并没有赢得最多的点数或最多的选区，抱歉，并没有赢得最多的选票或最多的选区，但最终赢得了最多的点数。那是有争议的，并在计票室受到挑战。所以那天晚上比预定的时间更晚才结束。而且，你知道，我……我报道过这些领导权竞选的次数比你少。嗯，我想我……不，我……我在 Kathleen Win 获胜之后才来到 Queen's Park。所以，我没有报道 2013 年……领导权……大会。所以，我报道过……嗯……2021 年 Steven Deluca 的那次。嗯，你和我在 2023 年 Bonnie Crombie 获胜时进行了直播。嗯，我在这里……我报道过……一些……进步保守党的和一些……新民主党的。
 <details><summary>Original English</summary>
+
 >> No.
 And
 of
@@ -14721,10 +14770,12 @@ uh
 New
 Democrat
 ones.
+
 </details>
 
 **[Speaker 13]**: 你报道了 Doug Ford 的那次吗？
 <details><summary>Original English</summary>
+
 >> Did
 you
 do
@@ -14732,10 +14783,12 @@ the
 Doug
 Ford
 one?
+
 </details>
 
 **[Speaker 14]**: 是的。是的，你报道了 Doug Ford 的那次。你报道了他之前那次，Patrick Brown 的那次吗？
 <details><summary>Original English</summary>
+
 >> Yeah.
 Yeah,
 you
@@ -14755,10 +14808,12 @@ the
 Patrick
 Brown
 one?
+
 </details>
 
 **[Speaker 15]**: 不，那次我没有现场报道。嗯，我想我刚到 TVO，他们不太确定我的角色会是什么。
 <details><summary>Original English</summary>
+
 >> No,
 that
 one
@@ -14787,10 +14842,12 @@ my
 role
 would
 be.
+
 </details>
 
 **[Speaker 16]**: 好吧，我们现在知道它是什么了，我很高兴能坐在这里，与你一起报道 2026 年自由党领导人大会有，就在 Metro Toronto 会议中心。我想向你提出一点。
 <details><summary>Original English</summary>
+
 >> Well,
 we
 know
@@ -14827,15 +14884,19 @@ to
 raise
 with
 you.
+
 </details>
 
 **[Speaker 17]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 16]**: 因为我们已经听到了两位候选人的声音。Stephanie Bowman 的竞选团队选择不让我们在他们开始这里的正式节目之前采访她。但我发现有趣的是，当四位候选人都在 TVO 的 Bill Davis 演播室时，对于我们的……我不会称之为辩论，因为他们没有太多分歧。所以让我们称之为讨论。
 <details><summary>Original English</summary>
+
 >> Because
 we've
 heard
@@ -14901,10 +14962,12 @@ call
 it
 a
 discussion.
+
 </details>
 
 **[Speaker 18]**: Stephanie Bowman 打出的牌是，我曾经是加拿大银行的董事会成员。是的。
 <details><summary>Original English</summary>
+
 >> The
 card
 that
@@ -14928,10 +14991,12 @@ Bank
 of
 Canada.
 Yes.
+
 </details>
 
 **[Speaker 19]**: 而我是一个懂数字的银行家，这似乎对 Mark Carney 很有利，如果安大略省人选择我，这对他们也会有利。我觉得这是一个有趣的策略。
 <details><summary>Original English</summary>
+
 >> And
 I
 am
@@ -14966,10 +15031,12 @@ be
 an
 interesting
 strategy.
+
 </details>
 
 **[Speaker 20]**: 不，确实如此。你可以看到……嗯，局势的变化，对吧？我是说，嗯，一年半前，让我们说，嗯，不，一年多以前，嗯，省级自由党一直在尽可能快地摆脱联邦品牌。Justin Trudeau 被广泛视为是套在……党脖子上的一个累赘，而，嗯，不同的领导人，不同的总理，嗯，现在与联邦品牌的关系完全不同，有好有坏，对吧？你知道，我们不久前在节目中提到，嗯，下一个安大略省自由党领导人面临的一个问题，坦率地说，是缺乏人才，因为许多政治人才会看到真正的行动在渥太华。而这正是加拿大政治的本质。对吧。如果渥太华有一个自由党政府，省级政府很难……很难获得那些人才。嗯
 <details><summary>Original English</summary>
+
 >> No,
 it
 is.
@@ -15145,15 +15212,19 @@ of
 that
 talent.
 Uh
+
 </details>
 
 **[Speaker 21]**: 哦。
 <details><summary>Original English</summary>
+
 >> oh.
+
 </details>
 
 **[Speaker 22]**: 是的。不，一些 Nab Deep Baines 的人开始走进这里的大会大厅。也许现在是谈论他的好时机，因为他……他也决定不出现在我们的舞台上，在……他的竞选团队决定在这个时间点有其他事情需要他做。
 <details><summary>Original English</summary>
+
 >> Yeah.
 No,
 some
@@ -15213,10 +15284,12 @@ doing
 at
 this
 time.
+
 </details>
 
 **[Speaker 23]**: Naftdy Baines 再次是一个引人入胜的人物，因为他曾是 Justin Trudeau 时期联邦政府的高级内阁部长，现在正试图复出，因为他离开了联邦政治。他进入了私营部门。他现在正试图在省级层面复出，在一个他并不完全熟悉的政府层级。显然，他的经验是联邦层面的，而且他在 Bill Davis 演播室的那场辩论中诚实地承认，在离开政治 6 年后复出，他身上有很多生疏。
 <details><summary>Original English</summary>
+
 >> Naftdy
 Baines
 is
@@ -15322,10 +15395,12 @@ before
 making
 his
 comeback.
+
 </details>
 
 **[Speaker 24]**: 是的。是的，我是说，我认为……我认为……公众经常看到政治家，认为他们可能是……我不知道，在实验室里构建的，而……事实并非如此。我是说，我们刚刚让 Lee Faircluff 上了……这里的舞台，你知道，我认为她会告诉你，我认为任何人都会告诉你，你知道，她通过这场竞选变得更好了，任何政治家都是如此。我是说，你……
 <details><summary>Original English</summary>
+
 >> Yeah.
 Yeah,
 I
@@ -15426,6 +15501,7 @@ ways
 that
 you
 just
+
 </details>
 
 <!-- chunk 5/22 -->
@@ -15464,6 +15540,7 @@ just
 
 **[Exact source label]**: “下次你见到我时。”
 <details><summary>Original English</summary>
+
 next
 
  time
@@ -15473,10 +15550,12 @@ next
  see
 
  me."
+
 </details>
 
 **[Exact source label]**: 没错。没错。非常感谢，先生们。确实如此。
 <details><summary>Original English</summary>
+
 >> That's
 
  right.
@@ -15494,10 +15573,12 @@ next
  gentlemen.
 
  Exactly.
+
 </details>
 
 **[Exact source label]**: 非常感谢。很高兴见到你们。
 <details><summary>Original English</summary>
+
 >> Thanks
 
  a
@@ -15509,10 +15590,12 @@ next
  seeing
 
  you.
+
 </details>
 
 **[Exact source label]**: 史蒂夫是个相当不错的球员。
 <details><summary>Original English</summary>
+
 >> Steve's
 
  a
@@ -15522,10 +15605,12 @@ next
  good
 
  player.
+
 </details>
 
 **[Exact source label]**: 那是雅各布·西特伦（Jacob Citroen），呃，去谷歌搜索一下他吧。
 <details><summary>Original English</summary>
+
 >> That's
 
  Jacob
@@ -15539,10 +15624,12 @@ next
  Google
 
  him.
+
 </details>
 
 **[Exact source label]**: 西特伦（Citroen）。你现在可以找出他的博客文章在哪里。现在正在发生什么？根据我的……你想现在就请萨布丽娜上来吗？
 <details><summary>Original English</summary>
+
 Cit
 
  R
@@ -15606,10 +15693,12 @@ Cit
  right
 
  now?
+
 </details>
 
 **[Exact source label]**: 我们要请萨布丽娜·南吉（Sabrina Nangie）上来吗？我知道那位记者就在那边。过来吧，萨布丽娜。
 <details><summary>Original English</summary>
+
 >> Should
 
  we
@@ -15643,10 +15732,12 @@ Cit
  over,
 
  Sabrina.
+
 </details>
 
 **[Exact source label]**: 我们要请……
 <details><summary>Original English</summary>
+
 >> We're
 
  going
@@ -15654,10 +15745,12 @@ Cit
  to
 
  get
+
 </details>
 
 **[Exact source label]**: 与此同时，
 <details><summary>Original English</summary>
+
 >> And
 
  in
@@ -15665,10 +15758,12 @@ Cit
  the
 
  meantime,
+
 </details>
 
 **[Exact source label]**: 是的，让我们转到托尼那里，让我们播放视频，然后在那之后我们会请萨布丽娜上来。好的，我们现在在多伦多会议中心（Metro Toronto Convention Center）的现场直播中，我们很高兴欢迎萨布丽娜·南吉（Sabrina Nangi）来到我们的桌前，因为你有幸不得不覆盖这一切，并且一个月接一个月地观看这一切。第一个简单的问题，
 <details><summary>Original English</summary>
+
 >> yeah,
 
  let's
@@ -15814,10 +15909,12 @@ Cit
  first
 
  question,
+
 </details>
 
 **[Exact source label]**: 你觉得这次竞选怎么样？
 <details><summary>Original English</summary>
+
 >> what
 
  do
@@ -15831,10 +15928,12 @@ Cit
  the
 
  race?
+
 </details>
 
 **[Exact source label]**: 嗯，我认为总的来说，相对而言，与我们最近举行的几次竞选相比，这次有点沉闷。嗯，如果你想想邦妮·克罗姆比（Bonnie Cromby）的领导地位胜利，你知道，她跟纳特·斯金·史密斯（Nater Skin Smith）之间有很多政策上的你来我往。在那之前，是斯蒂恩·德尔朱卡（Steen Deljuka）对阵迈克尔·科托（Michael Coto），也有很多不同的政策主张。嗯，这次我听到人们的反馈是，政策方面的内容稍微少了一些。嗯，但归根结底，从你知道的现场氛围来看，呃，我交谈过的许多自由党人似乎觉得最终会在纳夫·贝恩斯（Navd Baines）和李·费尔克罗（Lee Fairclaw）之间决出胜负。
 <details><summary>Original English</summary>
+
 >> I
 
  mean,
@@ -16084,10 +16183,12 @@ Cit
  Lee
 
  Fairclaw.
+
 </details>
 
 **[Exact source label]**: 你知道，我认为我听到的一个共同主题，你刚才也提到了，就是真的缺乏尖锐的交锋，对吧？即使你知道，我们谈到了我们在TBO主持的辩论。在这场竞选中，没有人真的去攻击要害。然而，至少对于自由党党员来说，对于必须报道此事的我们来说，感觉却不同。但你知道，在自由党党员中，我没听到很多人说，哦，我希望他们能更激烈地互相攻击。我是说，你听到的是不同的情况吗？
 <details><summary>Original English</summary>
+
 >> And
 
  you
@@ -16303,10 +16404,12 @@ Cit
  hearing
 
  different?
+
 </details>
 
 **[Exact source label]**: 不。嗯，我知道史蒂夫会很清楚这一点，那就是比尔·戴维斯（Bill Davis），你知道，我在转述他的意思，但他说过“无聊是有效的”，对吧？所以也许“平淡无奇是有效的”，但嗯，“无聊”对我来说可能有点太……太不礼貌了，但你说得对。也许这就是他们这次希望达到的效果，但另一方面，像道格·福特（Doug Ford）这样的人，无论今天谁成为领袖，在下一次我们参加投票时，都有很好的机会让局势脱轨。你知道，面对像他这样的人，我记得是梅丽莎·兰克曼（Melissa Lanceman）说过，道格·福特是一头公牛，走到哪里都自带瓷器店。我很喜欢这句话。这是对他人物特征如此好的描述。所以，我确实想知道，一旦我们获胜，我们是否会开始看到那些尖锐的交锋，甚至是对玛吉·斯泰尔斯（Marge Styles）和道格·福特。但归根结底，他们都是自由党人，对吧？他们都在同一个团队里。我认为你在辩论中已经尽力制造一些争议了，但确实是一场盛会，对吧，
 <details><summary>Original English</summary>
+
 >> No.
 
  And
@@ -16714,10 +16817,12 @@ Cit
  fest,
 
  right,
+
 </details>
 
 **[Exact source label]**: 萨布丽娜？我想知道，是否部分原因在于，在排序投票制度中，你需要人们在选票上把你排在第二或第三，
 <details><summary>Original English</summary>
+
 >> Sabrina?
 
  I
@@ -16763,15 +16868,19 @@ Cit
  the
 
  ballot
+
 </details>
 
 **[Exact source label]**: 百分之百。
 <details><summary>Original English</summary>
+
 >> 100%
+
 </details>
 
 **[Exact source label]**: 来选你第二或选你第三，如果你因为对某人的候选人太强硬而疏远了他们，你就不会得到他们后续的选票支持。所以，我想知道，他们用来选择新领袖的制度，
 <details><summary>Original English</summary>
+
 >> to
 
  pick
@@ -16857,10 +16966,12 @@ Cit
  new
 
  leader
+
 </details>
 
 **[Exact source label]**: 是他们相处得如此融洽的部分原因。
 <details><summary>Original English</summary>
+
 >> is
 
  part
@@ -16888,10 +16999,12 @@ Cit
  damn
 
  well.
+
 </details>
 
 **[Exact source label]**: 是的，这是一个非常好的观点。我认为迪伦·米兰达（Dylan Miranda）已经把自己定位为，嗯，如果你不把他排在第一，也许如果你喜欢李或纳夫，就把他排在第二。所以，无论谁在选票上成为第二选择，最终可能会成为今天下午的“造王者”。
 <details><summary>Original English</summary>
+
 >> Yeah,
 
  that's
@@ -17021,10 +17134,12 @@ Cit
  this
 
  afternoon.
+
 </details>
 
 **[Exact source label]**: 我们在上一次自由党竞选中看到的一件事，而这次没有看到的是，两个候选人之间明确的联盟。在上一次竞选中，我们看到亚瑟·纳克维（Yasser Nakvi）和纳尔·斯金·史密斯（Nerskin Smith）告诉他们的支持者，
 <details><summary>Original English</summary>
+
 >> One
 
  one
@@ -17110,10 +17225,12 @@ Cit
  supporters
 
  like,
+
 </details>
 
 **[Exact source label]**: 你知道，无论你把谁排在第一，就把另一个人排在第二。嗯，你知道，我跟一位候选人交谈过，他说，你知道，那最终对亚瑟或纳尔·史密斯都没有起到作用。所以，我们这次不打算这么做。嗯，但我我想知道，嗯，因为我确实收到了报告，说在幕后，有很多更明确的……也许不是拉拢，但呃，人们在寻求第二选择的投票。
 <details><summary>Original English</summary>
+
 >> you
 
  know,
@@ -17283,10 +17400,12 @@ Cit
  uh
 
  vote.
+
 </details>
 
 **[Exact source label]**: 是的，我认为这可能对这里的持卡会员来说效果不太好，也许他们不想被告诉该投给谁。嗯，但归根结底，我认为我们确实看到，我确实看到迪伦·米兰达和纳夫·贝恩斯彼此之间可能比其他候选人更友好。所以，我交谈过的许多纳夫·贝恩斯的支持者，你知道，他们把迪伦·米兰达排在第二。我认为他在这场竞选中已经崭露头角，成为了一匹黑马。我认为他今天夺冠的可能性很小，但他已经为自己赢得了名声。你知道，他从未担任过民选职务，更多是一个政策幕后人物。嗯，但他确实……他在一些辩论中说出了一些很棒的单句，所以他确实为自己赢得了名声。
 <details><summary>Original English</summary>
+
 >> Yeah,
 
  I
@@ -17632,10 +17751,12 @@ Cit
  for
 
  himself.
+
 </details>
 
 **[Exact source label]**: 你在《女王公园观察家》（Queens Park Observer）工作。所以，我想问你，在过去几个月这些候选人竞选和争取选票的过程中，你观察到了什么，你认为哪位候选人在竞选过程中进步最大？
 <details><summary>Original English</summary>
+
 >> You
 
  work
@@ -17735,10 +17856,12 @@ Cit
  the
 
  campaign?
+
 </details>
 
 **[Exact source label]**: 你知道，我会说是斯蒂芬妮·鲍曼（Stephanie Bowman）。嗯，她进入竞选时，你知道，是在游戏后期。她进来时，她支持罗布·瑟贾尼克（Rob Serjanick），他退出了，然后斯蒂芬妮加入了竞选。嗯，我认为对于她的许多支持者来说，他们把她看作是一种卡尼（Carney）类型的自由党人。她非常……她是一名银行家，你知道，前银行家。她非常关注经济。这显然在联邦层面为自由党人通过马克·哈尼（Mark Harney）取得了成功。我认为这真的反映了安大略省人现在希望在他们的领袖身上看到的东西，特别是考虑到与美国之间的关税战。嗯，但归根结底，我认为她进入竞选太晚了。她在筹款和组织方面做得非常出色。但等她进来的时候，你知道，已经有许多组织者已经选定了团队，许多人已经在计划把他们的支票捐给其他人。嗯，但我会说，我认为她进行了一场非常体面的竞选。
 <details><summary>Original English</summary>
+
 >> You
 
  know,
@@ -18130,10 +18253,12 @@ Cit
  uh
 
  campaign.
+
 </details>
 
 **[Exact source label]**: 我可以……在我们继续之前，我告诉你，这已经是他们第三次播放这个欢迎视频了，根据日程安排，他们应该播放欢迎视频3分钟，然后就结束了。他们现在已经播放了三次。我们现在正式……我们落后日程15分钟了。好吧，13分钟，落后日程13分钟。我15分钟前就告诉过你，我从未参加过按时进行的会议。我认为这次会议将很好地保持这一传统。
 <details><summary>Original English</summary>
+
 >> Can
 
  I
@@ -18331,10 +18456,12 @@ Cit
  very
 
  nicely.
+
 </details>
 
 **[Exact source label]**: 我会取消我所有的晚餐计划。
 <details><summary>Original English</summary>
+
 >> I
 
  will
@@ -18348,10 +18475,12 @@ Cit
  dinner
 
  plans.
+
 </details>
 
 **[Exact source label]**: 你觉得他们现在能协调好吗？这就像我们在这么短的时间内第三次做这件事了。对吧。
 <details><summary>Original English</summary>
+
 >> You
 
  think
@@ -18395,10 +18524,12 @@ Cit
  long.
 
  Right.
+
 </details>
 
 **[Exact source label]**: 完全正确。是的。请继续。你有什么要说的吗？
 <details><summary>Original English</summary>
+
 >> That's
 
  exactly
@@ -18416,10 +18547,12 @@ Cit
  got
 
  anything?
+
 </details>
 
 **[Exact source label]**: 嗯，不。我认为我会关注的一件事，我也很好奇你的看法，就是你知道这个政党如何团结起来。我的意思是，没有人投太多肘击的好处是，我觉得这将更容易达到那种“库巴亚”（kumbaya，意为团结和谐）的时刻，每个人之后都唱着歌走出去。嗯，在过去一年中发生什么会让我们感到犹豫？我的意思是，我认为最让我惊讶的是会员人数。55,000。这基本上是该党在邦妮·克罗姆比（Bonnie Krombi）领导时期的一半。所以，嗯，这对我来说非常令人惊讶。我会非常好奇地看到……
 <details><summary>Original English</summary>
+
 >> Uh,
 
  no.
@@ -18691,12 +18824,14 @@ Cit
  to
 
  see
+
 </details>
 
 <!-- chunk 7/22 -->
 
 **[Speaker 1]**: 投票率究竟是多少，人们参与的热情究竟如何。我最后听到的非官方数字，来自一些竞选团队，是17,000人。嗯，你知道，也许你希望这个数字能再高一点。你希望每个人都能对下一任领导人是谁发表意见。但我认为，由于这次竞选在政策方面相对较少，有很多机会听取成员的声音，听取彼此的声音，听取落选者的诉求，并以此为基础继续前进。
 <details><summary>Original English</summary>
+
 what
 
  turnout
@@ -18876,10 +19011,12 @@ what
  from
 
  there.
+
 </details>
 
 **[Speaker 2]**: 我应该说，我也听到了17,000这个数字，我也问过政党能否确认这一点。他们呃，不，呃，他们说这个数字太低了，而且不幸的是，无论实际数字是多少，很可能只有在今天的直播结束后才会向公众公布。所以，呃，
 <details><summary>Original English</summary>
+
 >> I
 
  should
@@ -19009,10 +19146,12 @@ what
  So,
 
  uh,
+
 </details>
 
 **[Speaker 3]**: 让我们澄清一下，有55,000人有资格在这次选举中投票，但肯定不是所有55,000人都投了票。也许有一半人投了。我是说，这是我们听到的数字。是的。
 <details><summary>Original English</summary>
+
 >> let's
 
  just
@@ -19074,10 +19213,12 @@ what
  hearing.
 
  Yeah.
+
 </details>
 
 **[Speaker 4]**: 反正这类活动都是这样。一半的人懒得去投票。好吧。让我问你刚才那个问题的反面。刚才我问的是，谁进步最大？
 <details><summary>Original English</summary>
+
 >> That's
 
  the
@@ -19163,10 +19304,12 @@ what
  the
 
  most?
+
 </details>
 
 **[Speaker 5]**: 在你看来，谁让你失望了，因为他们在整个过程中进步不大？我是说，如果他今晚赢了，而且他就在那里，我可能会食言。Navdeep Baines 刚刚
 <details><summary>Original English</summary>
+
 >> Who
 
  in
@@ -19248,10 +19391,12 @@ what
  Baines
 
  just
+
 </details>
 
 **[Speaker 6]**: 走过我们的讲台。
 <details><summary>Original English</summary>
+
 >> walking
 
  past
@@ -19259,10 +19404,12 @@ what
  our
 
  riser.
+
 </details>
 
 **[Speaker 7]**: 只是路过。没错。
 <details><summary>Original English</summary>
+
 >> Just
 
  walking
@@ -19272,10 +19419,12 @@ what
  That's
 
  right.
+
 </details>
 
 **[Speaker 8]**: 呃，他带着他的一群人，所以也许这会呃，你知道，削弱我接下来要说的话的一些气势，但我确实认为 Nav Baines，呃，他有一个出色的组织者的声誉，你知道，呃，特别是在905地区。我是说，这是一场加权选举，所以你需要让自由派支持你，就像在Bmpton一样，对吧？但我要说，他的竞选活动在这方面有点安静，就他们获得的注册人数而言。你知道，有多少支持者，有多少选民呃，他们看到已经投票了。所以，我有点，我确实想知道这是否意味着，你知道，也许不像有些人可能认为的那样稳操胜券。他显然是这场选举中公认的头号热门。嗯，但另一方面，我是说，他的筹款能力已经远远超过了他的竞争对手，但仍然远不及 Bonnie Krombi 在2023年所能做到的。嗯，我们必须记住，是的，我们经常听到，他的力量，特别是在南亚社区，组织人员和动员选民的能力是强大的。
 <details><summary>Original English</summary>
+
 >> Uh
 
  he's
@@ -19727,10 +19876,12 @@ what
  is
 
  formidable.
+
 </details>
 
 **[Speaker 9]**: 但如果你在 Capis casing 动员了50人，或者在 Bmpton South 动员了5,000人，
 <details><summary>Original English</summary>
+
 >> But
 
  if
@@ -19766,19 +19917,23 @@ what
  Bmpton
 
  South,
+
 </details>
 
 **[Speaker 10]**: 是一样的
 <details><summary>Original English</summary>
+
 >> it's
 
  the
 
  same
+
 </details>
 
 **[Speaker 11]**: 是一样的点数。
 <details><summary>Original English</summary>
+
 >> it's
 
  the
@@ -19790,20 +19945,26 @@ what
  of
 
  points.
+
 </details>
 
 **[Speaker 12]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 13]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 14]**: 所以，让我们不要夸大在905地区动员成千上万人为你投票的重要性，对吧？因为如果其他人在 Capis casing 或安大略省西南部动员了50或60人，在记分板上也是一样的。
 <details><summary>Original English</summary>
+
 >> So,
 
  let's
@@ -19893,10 +20054,12 @@ what
  the
 
  scoreboard.
+
 </details>
 
 **[Speaker 15]**: 你绝对正确。是的。
 <details><summary>Original English</summary>
+
 >> You're
 
  absolutely
@@ -19904,10 +20067,12 @@ what
  right.
 
  Yeah.
+
 </details>
 
 **[Speaker 16]**: 有趣的是，你知道，我最近呃，可以说两周来，和我交谈过的每一个自由派，都或多或少说了同样的话，即他们对 Baines 竞选活动在这个冲刺阶段的安静感到惊讶。你知道，他们中的大多数人都暗示，你知道，他们认为竞选活动结束时的势头比他们预期的要弱。现在，这些人中的大多数都在为其他竞选团队工作。嗯，但你知道，有一个人说的一件事是，嘿，你知道，也许 Nav 只是一匹工作马，而不是表演马，对吧？他正在做赢得选举所需的一切。他只是没有公开做。所以，这将是另一个我们最终会知道答案的问题，无论何时
 <details><summary>Original English</summary>
+
 >> Funny,
 
  you
@@ -20201,10 +20366,12 @@ what
  eventually
 
  whenever
+
 </details>
 
 **[Speaker 17]**: 我是说，也许这也是从 Bonnie Krombie 那里吸取的教训，因为如果你记得，她的团队有点爱吹嘘，你知道，谈论这将是一场首轮投票的胜利，然后显然事实并非如此，所以这有点削弱了你的优势。所以，你说得对，也许他只是保持冷静，保持低调，嗯，然后只是安静地得意，如果并且当他最终赢得这场选举时。是的，我可以，我可以解释他们让我上这些节目的原因，是因为我可以提供历史类比，因为我已经在这个圈子里很久了，我记得1976年，当 Brian Maloney 第一次竞选进步保守党全国党魁时，他花了一大笔钱，他举办了公开活动，吸引了很多关注，但他没有跑到终点线。他，他，他没有进入最后一轮投票。他在1983年再次参选，那是一次低调得多的竞选。他没有举办大型公开活动，他，他不想搞一个铺张的竞选。他想要一个低调得多的竞选，但他以某种方式做了基础工作，这是他第一次没有做到的。而在那一次，他在第四轮投票中击败了 Joe Clark，地点在渥太华的 Con 或者那是什么？渥太华市政中心，67s队打冰球的体育馆。所以，这个理论是经过尝试、测试和验证的理论。这是肯定的。
 <details><summary>Original English</summary>
+
 >> I
 
  mean
@@ -20744,10 +20911,12 @@ what
  for
 
  sure.
+
 </details>
 
 **[Speaker 18]**: 我可以指出现在是下午1:49。我不想在这上面吹毛求疵，但我们已经落后于日程安排20分钟了，因为这个政党本来要播放一个欢迎视频，然后开始节目。我正在努力想象，鉴于他们为这一天计划了几个月，我正在努力想象那些后台发生了什么错误，使他们已经落后于日程安排20分钟。呃，我可以给观众一点内部消息吗？也许就像是一个个人抱怨。嗯，当我到达这里时，没有给我们这些只用笔记本电脑工作的记者准备的媒体桌。他们以前总是有这些桌子，所以他们很快就设置好了。向他们致敬，但你说的对。我，我认为他们不期望我们这么多记者实际上会出现在这里。
 <details><summary>Original English</summary>
+
 Can
 
  I
@@ -21061,10 +21230,12 @@ Can
  this
 
  thing.
+
 </details>
 
 **[Speaker 19]**: 我是说，这是那种事情之一，其中
 <details><summary>Original English</summary>
+
 >> I
 
  mean,
@@ -21082,10 +21253,12 @@ Can
  things
 
  where
+
 </details>
 
 **[Speaker 20]**: 这是我们现在每年的传统。
 <details><summary>Original English</summary>
+
 >> it's
 
  our
@@ -21095,10 +21268,12 @@ Can
  tradition
 
  now.
+
 </details>
 
 **[Speaker 21]**: 哦，你太残忍了，Sabrina。你太残忍了。明年在耶路撒冷，明年在自由党党魁选举。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  you're
@@ -21130,10 +21305,12 @@ Can
  liberal
 
  leadership.
+
 </details>
 
 **[Speaker 22]**: 让我们看看。你知道，政治的一个伟大技巧，正如我们都知道的，Tony，也许你想看一下地板，因为我即将对地板发表评论。政治中一个经过尝试、测试和验证的技巧是，你得到一个小房间，然后让它挤满很多人，以使其看起来像，哇，我们是不是很受欢迎，而事实上你拥有的只是一个挤满人的小房间。今天在这里。我们在 Metro Toronto Convention Center，这当然是除了 Sky Dome、Roger Center 等之外，城市里最大的空间。
 <details><summary>Original English</summary>
+
 >> Let's
 
  see.
@@ -21381,10 +21558,12 @@ Can
  Center,
 
  whatever.
+
 </details>
 
 **[Speaker 23]**: 你知道，现在有很多椅子没有被占用。
 <details><summary>Original English</summary>
+
 >> And
 
  you
@@ -21414,15 +21593,19 @@ Can
  been
 
  occupied.
+
 </details>
 
 **[Speaker 24]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 25]**: 呃，这很不寻常，鉴于我们不在 Metro Toronto Convention Center 最大的房间里。
 <details><summary>Original English</summary>
+
 >> Uh
 
  that's
@@ -21458,10 +21641,12 @@ Can
  Convention
 
  Center.
+
 </details>
 
 **[Speaker 26]**: 嗯，确实有人仍然站着在过道上交谈。是的，他们仍然在四处走动。呃，有个人在舞台上举着牌子，试图让人们欢呼。这进展得并不顺利，但我认为大厅里的人正在纳闷这里发生了什么。为什么我们已经落后于日程安排了？我们甚至还没有开始。我非常好奇正在发生什么，他们是否在计数方面遇到了困难，或者
 <details><summary>Original English</summary>
+
 >> Um
 
  there
@@ -21629,10 +21814,12 @@ Can
  count
 
  or
+
 </details>
 
 **[Speaker 27]**: 嗯，那是，我是说，那是我的愤世嫉俗的一面，也许，对吧？是的。我是说，2018年进步保守党党魁大会上也发生了这种情况。
 <details><summary>Original English</summary>
+
 >> Well,
 
  that's
@@ -21684,10 +21871,12 @@ Can
  Leadership
 
  Convention.
+
 </details>
 
 **[Speaker 28]**: 是的。我们不得不等了相当长一段时间。
 <details><summary>Original English</summary>
+
 >> Yes.
 
  We
@@ -21703,10 +21892,12 @@ Can
  a
 
  while.
+
 </details>
 
 **[Speaker 29]**: 他们在计数方面遇到了困难，那天晚上他们让我们回家，而我们还不知道谁赢了
 <details><summary>Original English</summary>
+
 >> They
 
  had
@@ -21740,10 +21931,12 @@ Can
  who'd
 
  won
+
 </details>
 
 **[Speaker 30]**: 因为他们对选票提出了太多的挑战。
 <details><summary>Original English</summary>
+
 >> because
 
  they
@@ -21765,10 +21958,12 @@ Can
  the
 
  ballots.
+
 </details>
 
 **[Speaker 31]**: 我想知道是否正在发生这种情况。
 <details><summary>Original English</summary>
+
 >> I
 
  wonder
@@ -21778,10 +21973,12 @@ Can
  that's
 
  happening.
+
 </details>
 
 **[Speaker 32]**: 我交谈过的大多数竞选团队，特别是 Navdeep Baines 和 Lee Fairlo，说他们认为这不会是一场首轮投票。它不会是一场一决胜负的选举。所以，我想知道是否有什么事情与此有关。
 <details><summary>Original English</summary>
+
 >> Most
 
  of
@@ -21869,10 +22066,12 @@ Can
  to
 
  that.
+
 </details>
 
 **[Speaker 33]**: 但，你知道，他们已经知道谁赢了，但投票已经停止了。
 <details><summary>Original English</summary>
+
 >> But,
 
  you
@@ -21898,19 +22097,23 @@ Can
  has
 
  stopped.
+
 </details>
 
 **[Speaker 34]**: 他们应该。对吧
 <details><summary>Original English</summary>
+
 >> They
 
  should.
 
  right
+
 </details>
 
 **[Speaker 35]**: 从昨天下午5:00开始
 <details><summary>Original English</summary>
+
 >> from
 
  yesterday
@@ -21920,154 +22123,212 @@ Can
  at
 
  5:00
+
 </details>
 
 <!-- chunk 8/22 -->
 
 **[>>]**: 投票昨天下午5:01停止了。他们只需要拨动一个开关，就能知道谁赢了。
 <details><summary>Original English</summary>
+
 **[>>]**: The voting stopped yesterday at 5:01 p.m. yesterday. All they had to do was flick a switch and they know who's won.
+
 </details>
 
 **[>>]**: 嗯，这次会议本可以只是一封电子邮件。
 <details><summary>Original English</summary>
+
 **[>>]**: Now, this truly this meeting could have been an email.
+
 </details>
 
 **[>>]**: 嗯，不，但我要说一件事，身份确认过程中出现了一个小插曲，对吧？自由党有一个两阶段流程供人们确认身份。嗯，这至少中断了一些人的投票，但据我们所知，在几个小时内，所有有资格投票的人都去投票了。这是加拿大邮政（Canada Post）验证方面出现的一个混乱。嗯，但他们说这在几个小时内就解决了。
 <details><summary>Original English</summary>
+
 **[>>]**: Um, no, but I will say one thing, there was a hiccup with the identity confirmations, right? The the uh Liberal Party had a two-stage process for people to confirm their identities. Um and and that interrupted at least some people's voting, but as far as we understand, everybody within a couple of hours and everyone who was eligible to vote did go. It was a mixup with the Canada Post verification. Um but they said that was solved within a couple of hours
+
 </details>
 
 **[>>]**: 而且我认为唐纳德·特朗普也插了一嘴，说不要邮寄选票。我相当确定这也发生了。嗯，看，他们只是把欢迎视频播放了第四次。嗯，这不在我的日程表上。根据我的日程表，他们应该只播放一次。嗯，
 <details><summary>Original English</summary>
+
 **[>>]**: and I think Donald Trump weighed in and said no mail in ballots. I'm pretty sure that happened too. Uh look, they just played the welcoming video for the fourth time. Uh that is not on my schedule. According to my schedule, they're supposed to play it once. Um,
+
 </details>
 
 **[>>]**: 我们听说下午2点应该听到领导人发言。我不知道现在是否还会发生。
 <details><summary>Original English</summary>
+
 **[>>]**: we're supposed to be hearing from the leaders at 2 p.m. is what I had heard. I don't know if that's going to happen now.
+
 </details>
 
 **[>>]**: 好吧，如果他们坚持这个日程，其中包含20分钟的开场前内容，对吧？
 <details><summary>Original English</summary>
+
 **[>>]**: Well, if they stick to this schedule, which has got 20 minutes of pre-leers stuff going on, right?
+
 </details>
 
 **[>>]**: 你知道，主持人的欢迎词，原住民长者的开场评论，国歌。在我们听到第一位领导人演讲之前，有20分钟的赛前内容。所以，如果他们打算这样做，他们已经严重落后于日程了。我不知道。我……我希望我没有……我希望我没有在这件事上表现得像个吹毛求疵的怪人，但现实是，我认为有些人观看这些活动时会说，如果你连一个大会都组织不好，我们怎么能信任你管理政府？
 <details><summary>Original English</summary>
+
 **[>>]**: You know, the MC's welcome, the indigenous elder with an opening comment, the national anthem. There were 20 minutes of pregame stuff before we got to the first leader speech. So, if they intend to do that, they're well behind schedule already. I don't know. I I I I hope I'm not I hope I'm not being a sort of like a pedantic putts about this, but but the reality is I think there are people who watch these events and say if you can't organize a convention, how can we trust you to run the government?
+
 </details>
 
 **[>>]**: 确实如此。
 <details><summary>Original English</summary>
+
 **[>>]**: True.
+
 </details>
 
 **[>>]**: 而且，这可能对政党来说是一个不公平的测试，但我认为这有一定道理。如果你能展示你可以举办一个高效、准时的大会，拥有有吸引力的候选人，他们对安大略省人民有很好的吸引力。嗯，选民可能喜欢看这样，而不是一个不断迟到、看起来不知道自己在做什么的大会。我不知道。只是一个想法。
 <details><summary>Original English</summary>
+
 **[>>]**: And I've that may be an unfair uh test to put to parties, but I think there's something to it. If you can show that you can run an efficient convention that runs on time where you have attractive uh candidates uh who who make a good appeal to the people of Ontario. Uh presumably voters like to see that as opposed to a convention that's constantly running behind time and doesn't look like it knows what it's doing. I don't know. Just a thought.
+
 </details>
 
 **[>>]**: 不过我并没有抱怨音乐。我觉得之前有点像泰勒·斯威夫特（Taylor Swift）的风格。所以我……我……我挺乐意坐在这里随着音乐摇摆的，但是
 <details><summary>Original English</summary>
+
 **[>>]**: I'm not complaining about the music though. I think there was like a little bit of Taylor Swift earlier. So I I mean I I'm cool to just sit here and and groove out to it, but
+
 </details>
 
 **[>>]**: 让我问你另一个关于席位的问题。
 <details><summary>Original English</summary>
+
 **[>>]**: let me ask you another question about the seat.
+
 </details>
 
 **[>>]**: 嗯，我……我们都和过去6个月里的许多自由党人交谈过，试图衡量在这个领导权竞选中拥有一个席位有多重要，因为最近两位领导人未能赢得席位。你听到了什么？
 <details><summary>Original English</summary>
+
 **[>>]**: Uh I I've talked to as we all have talked to plenty of liberals over the last 6 months uh trying to get a gauge on how important having a seat is in this leadership race because the last two leaders were unable to win seats. What are you hearing?
+
 </details>
 
 **[>>]**: 是的，这很疯狂。道格·福特（Doug Ford）自就任省长以来，从未在众议院面对过一位常驻的自由党领导人。嗯，从许多党团成员那里，实际上，他们大部分支持李·费洛思（Lee Fairloth），他们说他们需要在众议院有一个席位。嗯，有趣的是，我交谈的一些新民主党人（New Democrats）可能不太喜欢那样，因为那样玛尔·斯泰尔斯（Mar Styles）就不能独自获得所有有趣的问题了。我们实际上看到道格·福特，当他回应“提问时间”（Question Period）的问题时，有时他只回应自由党人。但我交谈的许多人说，这次他们需要在立法机构有一个席位。嗯，但纳维·贝恩（Navi Bane）的支持者告诉我相反的观点，他们认为他应该出去筹款，因为他们认为下一届选举的胜负取决于广告战，他们认为他们需要筹集更多的钱，甚至要接近自由党（PCs）一直在做的水平。我们看到自由党对邦妮·克罗姆比（Bonnie Crombi）和史蒂文·德卢卡（Steven Deluca）进行了猛烈的攻击，他们认为对领导人来说，在竞选活动中能够匹敌这一点比仅仅在“提问时间”获得镜头更重要，除了这个群体之外，我不知道有多少人像我们这样密切关注“提问时间”，但嗯，我意思是，在“提问时间”之后，当他们在围堵记者以获取每日媒体曝光时，要在那里。所以我确实想知道，如果纳维·贝恩斯最终获胜，而许多党团成员要么支持李·费洛，要么甚至支持斯蒂芬妮·鲍曼（Stephanie Bowman），他们自己群体中的某个人……那里会不会有一些紧张关系？我不知道。
 <details><summary>Original English</summary>
+
 **[>>]**: Yeah, it's crazy. Doug Ford has never faced a permanent liberal leader in the House since since being premier. um from a lot of caucus members actually who have you know for the most part supported Lee Fairloth they say that they need a seat in the house um and interestingly some new Democrats that I speak with u maybe wouldn't like that so much because then you know Mar Styles doesn't get all the juicy questions to herself we have seen actually Doug Ford um when he does respond to questions of question period sometimes he'll only respond to liberals uh but a lot of folks that I'm speaking with say this time around they need to have a seat in the legislature uh but Navi Bane supporters tell me the opposite that they think that he should be out fundraising um because they see uh the next election being won or lost on the advertising uh game and and they think that they need to be raising a lot more money at you know to even come close to what the PCs have been doing. We've seen the PCs go really hard against Bonnie Crombi um against Steven Deluca and they think that it's more important for the leader to be able to match that in a campaign rather than just get their clips in question period which outside of this group I don't know how many people are actually watching question period as closely as we are but uh I mean to be there after question period when they're scrumming reporters to get your media hits every day. So I do wonder if Navi Baines ends up winning where a lot of caucus has either backed Lee Fairlo or even Stephanie Bowman someone within their own group um is there going to be some tension there? I I don't know.
+
 </details>
 
 **[>>]**: 剧情越来越复杂了。萨布丽娜，很高兴你能暂时放下职责，今天来这里和我们交谈。祝你今天愉快。这是来自《女王公园观察家》（Queens Park Observer）的萨布丽娜和安吉。非常感谢。
 <details><summary>Original English</summary>
+
 **[>>]**: The plot thickens. Sabrina, it's good of you to spend some time away from your responsibilities to come to talk to us here today. Enjoy the day. That's Sabrina and Angie from the Queens Park Observer. Thanks so much.
+
 </details>
 
 **[>>]**: 感谢邀请我。
 <details><summary>Original English</summary>
+
 **[>>]**: Thanks for having me.
+
 </details>
 
 **[>>]**: 谢谢。很高兴见到你。好的，我们再次倒计时，假设这个活动最终会开始。嗯，根据我的时钟，他们现在落后日程26分钟。我们本应该有……开场致辞。我们看了播放四次的欢迎视频。自由党主席本应该上台。我看到杰西·史密斯·克罗斯（Jesse Smith Cross）现在要加入我们，来自Trillium。杰西，请戴上耳机。首先，让我们找出……你知道他们为什么现在落后日程26分钟吗？
 <details><summary>Original English</summary>
+
 **[>>]**: Thank you. Pleasure. Okay, we are once again counting down to what we assume is going to be the start of this eventually. Uh I note by my clock they are 26 minutes behind schedule right now. We were supposed to have um introductory remarks. We've had a welcome video that's played four times. The Liberal Party president was supposed to come up. I see Jesse Smith Cross is going to join us right now from the Trillium. Jesse, put the headphones on if you would. And let's get let's first of all find out. Do you have any idea why they're running 26 minutes behind schedule right now?
+
 </details>
 
 **[>>]**: 我不知道。
 <details><summary>Original English</summary>
+
 **[>>]**: I do not know.
+
 </details>
 
 **[>>]**: 你会说这是一个糟糕的形象吗？
 <details><summary>Original English</summary>
+
 **[>>]**: Would you say it's a bad look?
+
 </details>
 
 **[>>]**: 这不是一个好形象。每个人都应该在这里。不过，大家都在闲逛，愉快地交谈。有很多八卦。
 <details><summary>Original English</summary>
+
 **[>>]**: It's not a great one. Everybody should be here. Everybody's milling, talking happily, though. Lots of gossip going on.
+
 </details>
 
 **[>>]**: 好的，让我们从这个开始。在竞选过程中，你们当然已经报道过了，在你看来，哪位候选人成长最多？
 <details><summary>Original English</summary>
+
 **[>>]**: All right, let's start with this. During the course of the campaign, which you of course have covered, which candidate in your view has grown the most?
+
 </details>
 
 **[>>]**: 哦，这真的很有趣。我看了李的第一场辩论，心想，“哦，不，你知道，这前景不妙。”嗯，她对政治相当陌生，所以随着辩论的进行，我认为她表现得越来越好了。嗯，迪伦·米兰达（Dylan Miranda）的情况也很有趣。嗯，他起初是一个未知数，就建立声誉而言，我认为他在那里做了很多工作。是的，我认为关于李·埃里克夫（Leaf Ericov），我的意思是，不仅仅是因为她是一名MPP（省议员），而且她自2025年选举以来才成为MPP。所以，你知道，我们说的是从她被宣誓就职到现在可能成为自由党下一任领导人，只有大约18个月，
 <details><summary>Original English</summary>
+
 **[>>]**: Oh, that's really interesting. Now, I watched Lee's first debate and thought, "Oh, no, you know, this doesn't bode well." Uh, she was pretty new to politics and so as the debates went on, I thought she started performing a lot better. Uh, there's also Dylan Miranda's kind of interesting. Uh, he started out as this unknown quantity and as in terms of reputation building, I think he's done a lot of work there. Yeah, I think uh one of the things about Leaf Ericov, I mean, it's not just that she's uh an MPP, but she's only been an MPP since the 2025 election. So, you know, we're talking like 18 months since she was sworn in to now being uh potentially the next uh leader of the Liberal Party and and you know,
+
 </details>
 
 **[>>]**: 她是少数几个可能成为下一任省长的人之一。嗯，所以，在此基础上，关于“进步最多”这个问题，我的意思是，你认为在这场竞选中，自由党人正在看着谁，从你的估计来看，是那个能在下一场竞选中表现最好的人吗？这两个问题不同吗？
 <details><summary>Original English</summary>
+
 **[>>]**: one of only a few uh number of people who could potentially be the next premier. Um, and so I building a bit on this question of of uh most improved, I mean who do you think uh of this uh race, I mean are who are liberals looking at from your estimation uh as uh you know the the person who can perform uh you know perform best in the next campaign? Do you and are those two questions different?
+
 </details>
 
 **[>>]**: 我听到关于李的声音比其他任何候选人都多。我听到很多关于李的热情，也有一些关于迪伦·米兰达的，要公平地说。嗯，我听到人们有一种想法，即她可以应对道格·福特。你一遍又一遍地听到“橄榄球”（rugby）这件事，直到我听够了。嗯，但也有这种想法，如果你把她和他比较，这种对比对大多数安大略省人是有利的。她不像他。嗯，但她以某种方式不同，也许到下一届选举来临时，有些人可能在寻找这种不同。
 <details><summary>Original English</summary>
+
 **[>>]**: I have heard from more liberals about Lee than any other candidate. I I hear a lot of enthusiasm about Lee and some about Dylan Mirando again. be fair. Uh I've heard from people an idea that she can take on Doug Ford. You hear the rugby thing over and over again to the point where I've heard it enough. Uh but there's also this idea that if you compare her to him, the contrast is is favorable to most Ontarians. She is not like him. Uh but she is different in a way that maybe by the time the next election comes out, some people could be looking for.
+
 </details>
 
 **[>>]**: 斯蒂芬妮·鲍曼（Stephanie Bowman）打出了“我像马克·卡尼（Mark Carney）”的牌。我是个银行家。是的。我在董事会任职，中央银行家，不，在加拿大银行（Bank of Canada）的董事会上。这在人群中反响如何？
 <details><summary>Original English</summary>
+
 **[>>]**: Stephanie Bowman has played the I'm like Mike I'm like Mark Carney. I'm a banker. Yeah. I was on the board of director bank central banker no less on the board of d governors of the bank of Canada. How's that playing with the crowd?
+
 </details>
 
 **[>>]**: 嗯，我和一些人谈过，他们对此非常感兴趣。嗯，这些是更偏右的自由党人，他们真的希望有一个知道如何处理省财政账目的人。嗯，我认为有更多政治倾向的自由党人说她会成为一名出色的财政部长。
 <details><summary>Original English</summary>
+
 **[>>]**: Um I have talked to some people about it who are really into to that. Uh these are your more right-leaning liberals who really want to have somebody who knows what they're doing with the province's books. Um I think there are more politicallyincclined liberals who say she'd make a great finance minister.
+
 </details>
 
 **[>>]**: 你提到了偏右的自由党人。我的意思是，我确实认为这是这场竞选中没有怎么“叫”的狗之一。我的意思是，在上一次竞选中，你确实有分裂，比如邦妮·克罗姆比（Bonnie Crombie）说，你知道，她将从右翼领导该党，该党应从右翼执政，那里确实存在真正的分裂。
 <details><summary>Original English</summary>
+
 **[>>]**: You mentioned the the right-leaning liberals. I mean I I I do think that has been one of the um the dogs that hasn't barked as much in this race. I mean, in the last race, you definitely had a schism between like Bonnie Crombie saying that the, you know, she would lead the party from the right, that the party should govern from the right and uh uh a real division in the party there.
+
 </details>
 
 **[>>]**: 她是在回答你的问题时说的，你抓住了那次竞选的时刻。嗯，但这次竞选中，这种分歧并没有那么明显。
 <details><summary>Original English</summary>
+
 **[>>]**: She she said that in answer to your question, you got the moment of that campaign. Um but that has just not been the divide as much in this uh race.
+
 </details>
 
 **[>>]**: 没有分歧。我们已经有这么……
 <details><summary>Original English</summary>
+
 **[>>]**: There hasn't been a divide. We've had so
+
 </details>
 
 <!-- chunk 9/22 -->
 
 **[Unlabeled]**: 没什么好写的。就像在那场竞选活动中，有个性冲突，有侮辱，还有那种“党在哪里？”的质疑。这里一直非常安静，实际上，我们周围的房间现在也变安静了。
 <details><summary>Original English</summary>
+
 little
 
  to
@@ -22137,10 +22398,12 @@ clashing.
  us
 
  now.
+
 </details>
 
 **[Unlabeled]**: 我想知道这是否预示着什么，因为他们刚刚第五次播放了欢迎视频。所以我不知道这是否意味着什么。我发现情况确实如此，当我们有四位候选人在TVO参加那场……我不会称之为自由党领袖辩论的活动时。那更像是一场自由党领袖对话，因为我到最后发现，你们四位其实并没有那么多分歧，这可能不会使比赛非常有趣。你认为这种缺乏火花是否阻碍了该党获得领袖大会通常能获得的关注？
 <details><summary>Original English</summary>
+
 >> I
 
  wonder
@@ -22374,10 +22637,12 @@ that
  normally
 
 gain?
+
 </details>
 
 **[Unlabeled]**: 如果我希望自由党表现良好，我是希望他们有一个更令人兴奋的竞选活动，还是希望他们有一个像这样不会让人们有太多思考空间，但也不会让人们有太多批评对象的竞选活动？我不知道。我的意思是，距离下一次选举还有很长时间，所以也许无论谁获胜，都会一开始就全力以赴，给我们一些可谈论的内容，但我不确定。
 <details><summary>Original English</summary>
+
 >> If
 
  I
@@ -22553,10 +22818,12 @@ give
 don't
 
  know.
+
 </details>
 
 **[Unlabeled]**: 不，但我认为这对该党未来的发展是一个真正的担忧。我的意思是，你知道，无论实际上有多少人参加了这次竞选。似乎很可能这只是上一次竞选的一小部分，当然，也是那些在2013年等竞选中有资格投票的人的一小部分，当时问题是下一任省长会是谁。我认为自由党至少应该稍微担心一下，如果人们不关注，那是因为没人关心，而这对一个政党来说是一个危险的位置。
 <details><summary>Original English</summary>
+
 >> No,
 
  but
@@ -22818,10 +23085,12 @@ for
  to
 
  be.
+
 </details>
 
 **[Unlabeled]**: 这是一个值得寻找的重要数字。我查阅了我们过去的报道。我认为上次大约有22,000张选票投出，所以我们将看看他们是否高于或低于这个数字。现在我们知道这次党员人数更少了。几乎只有上一次的一半。我认为注册过程更繁琐、更困难。政党们说这是问题所在。所以我们不知道有多少人实际上出来投票了，比我知道的还要多。
 <details><summary>Original English</summary>
+
 >> It's
 
  an
@@ -23021,10 +23290,12 @@ more
  this
 
  time.
+
 </details>
 
 **[Unlabeled]**: 当我们报道2012年的自由党领袖选举时，我们都知道Steven Deluca会赢。
 <details><summary>Original English</summary>
+
 >> When
 
  we
@@ -23058,15 +23329,19 @@ going
  to
 
  win.
+
 </details>
 
 **[Unlabeled]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yes.
+
 </details>
 
 **[Unlabeled]**: 当我们报道2023年的自由党领袖选举时，我们都知道Bonnie Crombie会赢。不一定认为需要三轮投票，但我们知道她会赢。
 <details><summary>Original English</summary>
+
 >> When
 
  we
@@ -23136,15 +23411,19 @@ we
  to
 
  win.
+
 </details>
 
 **[Unlabeled]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Unlabeled]**: 你知道今天谁会赢吗？
 <details><summary>Original English</summary>
+
 >> Do
 
  you
@@ -23160,10 +23439,12 @@ we
  win
 
  today?
+
 </details>
 
 **[Unlabeled]**: 我不知道。我认为当我与人交谈时，人们提到一个名字比其他名字更多。这是一个与竞选开始时人们可能会说的不同的名字。
 <details><summary>Original English</summary>
+
 >> I
 
  don't.
@@ -23243,10 +23524,12 @@ at
  the
 
 race.
+
 </details>
 
 **[Unlabeled]**: 无论这是否成真，我不知道。
 <details><summary>Original English</summary>
+
 >> Whether
 
  that
@@ -23264,10 +23547,12 @@ race.
  don't
 
 know.
+
 </details>
 
 **[Unlabeled]**: 哦，请告诉我们。你听到了什么？
 <details><summary>Original English</summary>
+
 >> Oh,
 
  do
@@ -23283,10 +23568,12 @@ know.
  you
 
  hearing?
+
 </details>
 
 **[Unlabeled]**: 我听到比其他人更多的人有信心认为Lee Fairloth会赢，我在竞选开始时听到比其他人更多的人认为会是Deep Faints。我不知道这些是否会成真。这类事情通常实际上很难预测。我们谈论的是一个带有所有这些写作和排名选票的积分系统。我根本不会预测任何东西。我只是谈谈我在与人聊天时听到的，这就是我最近听到的。
 <details><summary>Original English</summary>
+
 >> I
 
  have
@@ -23492,10 +23779,12 @@ I'm
  these
 
  days.
+
 </details>
 
 **[Unlabeled]**: 你知道，我也听到差不多的声音，你知道，我们谈到Lee Farop在结束时比开始时是更强的候选人。她真正融入了竞选。但这确实更有趣，走进这样一个房间，没有强烈的感觉它会如何结束。我的意思是，当他们宣读那些选票时，无论什么时候发生，我们将和房间里的其他人一样惊讶。
 <details><summary>Original English</summary>
+
 >> You
 
  know,
@@ -23723,10 +24012,12 @@ everybody
  the
 
  room.
+
 </details>
 
 **[Unlabeled]**: 但你知道，我希望它仍然是现场委托。
 <details><summary>Original English</summary>
+
 >> But
 
  you
@@ -23754,10 +24045,12 @@ still
  in
 
  person.
+
 </details>
 
 **[Unlabeled]**: 耶。好吧。我妹妹。就是这样。我妹妹。好吧。我第一次报道的这些会议中，是Kathleen Win参加的那一次。
 <details><summary>Original English</summary>
+
 >> Yay.
 
  All
@@ -23811,17 +24104,21 @@ Kathleen
  run
 
  and
+
 </details>
 
 **[Unlabeled]**: 精彩的大会。
 <details><summary>Original English</summary>
+
 >> fantastic
 
  convention.
+
 </details>
 
 **[Unlabeled]**: 到处都是人。Eric Hoskins穿过大厅中间走到她的阵营，我当时作为一个新手记者在那里，想着：“发生了什么？这太迷人了。我爱政治。”
 <details><summary>Original English</summary>
+
 >> Just
 
  people
@@ -23897,10 +24194,12 @@ love
  politics."
 
  But
+
 </details>
 
 **[Unlabeled]**: 我第一次参加的大会，甚至不是作为记者。我在帮助我的父亲，我们之前提到过，他是Queen's Park记者，那是2002年的PC党竞选，每个人都相信Ernie Ees会轻松获胜。他确实赢了。虽然需要多轮投票，在第一轮和第二轮投票之间，有一个混乱的时刻，Jim Flare穿过地板。它是在Shaker Ne's手之前穿过的，混乱是我见过的最疯狂的事情。我亲眼看到一个人坐在轮椅上被混乱的人群撞倒。因为这就是这些活动可以密集的程度。
 <details><summary>Original English</summary>
+
 >> the
 
  first
@@ -24210,19 +24509,23 @@ how
  can
 
  be.
+
 </details>
 
 **[Unlabeled]**: 哦，那很刺激。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  that's
 
  exciting.
+
 </details>
 
 **[Unlabeled]**: 哦，你知道吗，女士们先生们，我想我们要经历一番了。Jesse，非常感谢你过来。获取trillium，每个人。这是一份很棒的出版物。让我们去舞台。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  you
@@ -24288,10 +24591,12 @@ Let's
  the
 
  stage.
+
 </details>
 
 **[Unlabeled]**: 下午好，我是Glenno Farerrell，我们很高兴成为2026年安大略省自由党领袖结果宣布的主持人。今天对党和未来来说是一个激动人心的日子。今天我们将宣布你们选择谁作为安大略省自由党的下一任领袖。
 <details><summary>Original English</summary>
+
 Good
 
  afternoon
@@ -24395,10 +24700,12 @@ to
 Liberal
 
  Party.
+
 </details>
 
 **[Unlabeled]**: 我的页面有点问题。好了。在过去14个月里，我们的党进行了关于谁是最适合领导这个伟大政党的人的热烈对话。我们将宣布谁将面对Doug Ford，为所有安大略省人挺身而出，并将问责、透明、希望和进步带回安大略省。
 <details><summary>Original English</summary>
+
 I'm
 
  having
@@ -24516,10 +24823,12 @@ hope,
  to
 
  Ontario.
+
 </details>
 
 **[Unlabeled]**: 从Fort Severn到Peely Island，从Hawkbury到Canora，以及就在多伦多，安大略省人已经厌倦了Doug Ford。他们累了。他们厌倦了他承诺结束走廊医疗，同时他把他们的税款花在私人飞机和为他的保守党团提供的豪华酒店上。年轻人厌倦了他的削减，特别是对OSAP的削减。我知道我们都厌倦了他的腐败。安大略省人希望有一个为他们带来结果的政府，而不是一个为其富裕的内部朋友服务的政府。安大略省人希望有一个为他们工作的政府，而不是躲在廉价且有时并不廉价的小把戏后面的政府。安大略省自由党准备好成为那个带来真正结果的政府。
 <details><summary>Original English</summary>
+
 From
 
  Fort
@@ -24761,10 +25070,12 @@ be
  real
 
 results.
+
 </details>
 
 **[Unlabeled]**: 在过去两周里，安大略省自由党人投了票，以确定谁将面对Doug Ford并成为安大略省的下一任省长。我们很高兴今天下午与你们分享结果。我们知道你们可能有点急于知道这一点。
 <details><summary>Original English</summary>
+
 For
 
  the
@@ -24870,10 +25181,12 @@ learn
  that,
 
  too.
+
 </details>
 
 **[Unlabeled]**: 但在我们这样做之前，我们安排了一些非常重要的嘉宾参加今天下午的活动，我们希望你们能听到他们的声音。Doug Ford除外。
 <details><summary>Original English</summary>
+
 But
 
  before
@@ -24925,10 +25238,12 @@ Doug
  Ford
 
 exception.
+
 </details>
 
 **[Unlabeled]**: 我们将通过扎根于我们所在的地方并承认我们聚集的土地来开始我们的节目。今天，我们聚集在许多民族的领土上，包括Credit的Missagas、Inishab、Chipua、Hodeni和Wendad人民。多伦多是许多不同的第一民族和Matei社区的家园，我们很感激今天在这片土地上聚集。我们也承认多伦多由与Credit的Missagas签署的条约13和Williams条约覆盖。这一承认只是朝着真相与和解的更广泛方向迈出的一步。作为这片土地上的客人和定居者，我们每个人都有责任尊重原住民权利，支持原住民领导，并以尊重和谦逊的态度前进。
 <details><summary>Original English</summary>
+
 We'll
 
  begin
@@ -25190,10 +25505,12 @@ respect
  and
 
  humility.
+
 </details>
 
 **[Unlabeled]**: 现在被称为多伦多的地方，Tecaranto在莫霍克语中意味着“水中有树站立的地方”。Techoranto
 <details><summary>Original English</summary>
+
 Now
 
  known
@@ -25231,6 +25548,7 @@ water
  language.
 
  Techoranto
+
 </details>
 
 <!-- chunk 10/22 -->
@@ -25359,6 +25677,7 @@ water
 
 **[Speaker 5]**: 你和安大略自由党执行委员会投入精力使今天如此……
 <details><summary>Original English</summary>
+
 is
 
  part
@@ -25374,8 +25693,11 @@ is
  one
 
  spoon
+
 </details>
+
 <details><summary>Original English</summary>
+
 wampam,
 
  a
@@ -25413,8 +25735,11 @@ land
 and
 
  Hodenosu.
+
 </details>
+
 <details><summary>Original English</summary>
+
 As
 
  we
@@ -25466,8 +25791,11 @@ communities
  across
 
  Ontario.
+
 </details>
+
 <details><summary>Original English</summary>
+
 We
 
  are
@@ -25559,8 +25887,11 @@ of
  O
 
  Canada.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Leading
 
  us
@@ -25618,8 +25949,11 @@ you're
  your
 
 hats.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Toronto
 
  Singing
@@ -25637,8 +25971,11 @@ Men's
  Chorus
 
 June
+
 </details>
+
 <details><summary>Original English</summary>
+
 Oh
 
  Canada,
@@ -25652,8 +25989,11 @@ our
  native
 
  land.
+
 </details>
+
 <details><summary>Original English</summary>
+
 True
 
  patriot
@@ -25669,8 +26009,11 @@ in
  us
 
  command.
+
 </details>
+
 <details><summary>Original English</summary>
+
 With
 
  glowing
@@ -25696,8 +26039,11 @@ true
  and
 
  free.
+
 </details>
+
 <details><summary>Original English</summary>
+
 From
 
  far
@@ -25721,8 +26067,11 @@ we
  for
 
  thee.
+
 </details>
+
 <details><summary>Original English</summary>
+
 God,
 
  keep
@@ -25736,8 +26085,11 @@ Glorious
 and
 
  free.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Oh
 
 Canada,
@@ -25753,8 +26105,11 @@ we
 for
 
  thee.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Oh
 
 Canada,
@@ -25770,8 +26125,11 @@ we
 for
 
 thee.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you,
@@ -25797,8 +26155,11 @@ today's
  and
 
  pride.
+
 </details>
+
 <details><summary>Original English</summary>
+
 You've
 
  reminded
@@ -25826,8 +26187,11 @@ unites
  as
 
  liberals.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Today's
 
  leadership
@@ -26007,8 +26371,11 @@ responsibility
  Queens
 
  Park.
+
 </details>
+
 <details><summary>Original English</summary>
+
 We
 
  don't
@@ -26074,8 +26441,11 @@ ready
  him
 
  down.
+
 </details>
+
 <details><summary>Original English</summary>
+
 And
 
  that
@@ -26103,8 +26473,11 @@ Ontario
  already
 
  done.
+
 </details>
+
 <details><summary>Original English</summary>
+
 >> And
 
  so
@@ -26274,8 +26647,11 @@ welcoming
  Katherine
 
 McGary.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Well,
 
  hello
@@ -26299,8 +26675,11 @@ this?
  look
 
  fantastic.
+
 </details>
+
 <details><summary>Original English</summary>
+
 I
 
  am
@@ -26400,8 +26779,11 @@ MPPPS
  municipal
 
  representatives.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you
@@ -26421,8 +26803,11 @@ Thank
  us
 
 today.
+
 </details>
+
 <details><summary>Original English</summary>
+
 I
 
  am
@@ -26486,8 +26871,11 @@ feel
  it
 
  too.
+
 </details>
+
 <details><summary>Original English</summary>
+
 First
 
  though,
@@ -26571,13 +26959,19 @@ ask
  of
 
 silence.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you.
+
 </details>
+
 <details><summary>Original English</summary>
+
 As
 
  we
@@ -26665,8 +27059,11 @@ and
  our
 
  economy.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Change
 
  was
@@ -26800,8 +27197,11 @@ social
  core
 
  services.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Strong
 
  mayor's
@@ -26819,8 +27219,11 @@ divisive
  some
 
  councils.
+
 </details>
+
 <details><summary>Original English</summary>
+
 And
 
  in
@@ -26902,8 +27305,11 @@ They'll
 Conservative
 
  government.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Ford's
 
  scandal
@@ -26949,8 +27355,11 @@ under
  their
 
  watch.
+
 </details>
+
 <details><summary>Original English</summary>
+
 But
 
  voters
@@ -27052,13 +27461,19 @@ positivity
  next
 
  government.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Restoring
 
  trust.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Restoring
 
  trust
@@ -27088,8 +27503,11 @@ again
  four
 
 candidates.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Never
 
  has
@@ -27175,8 +27593,11 @@ priorities,
 and
 
  housing.
+
 </details>
+
 <details><summary>Original English</summary>
+
 And
 
  never
@@ -27218,8 +27639,11 @@ ready
  next
 
  election.
+
 </details>
+
 <details><summary>Original English</summary>
+
 That
 
  means
@@ -27229,8 +27653,11 @@ That
  of
 
  you.
+
 </details>
+
 <details><summary>Original English</summary>
+
 I
 
  am
@@ -27312,8 +27739,11 @@ engaged
  our
 
  members.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you
@@ -27375,8 +27805,11 @@ contributed
  our
 
  party.
+
 </details>
+
 <details><summary>Original English</summary>
+
 I
 
  also
@@ -27462,8 +27895,11 @@ province,
 voting
 
  procedures.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you
@@ -27529,8 +27965,11 @@ many,
 the
 
  candidates.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Thank
 
  you
@@ -27576,15 +28015,21 @@ interim
 caucus
 
  members.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Are
 
  you
 
  ready?
+
 </details>
+
 <details><summary>Original English</summary>
+
 Our
 
 party
@@ -27640,8 +28085,11 @@ paid
  in
 
  full.
+
 </details>
+
 <details><summary>Original English</summary>
+
 And
 
  that
@@ -27665,8 +28113,11 @@ goes
  next
 
  campaign.
+
 </details>
+
 <details><summary>Original English</summary>
+
 With
 
  party
@@ -27774,8 +28225,11 @@ become
  next
 
  premier.
+
 </details>
+
 <details><summary>Original English</summary>
+
 And
 
  I
@@ -27913,8 +28367,11 @@ think
  applause,
 
  please.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Well,
 
  my
@@ -27944,8 +28401,11 @@ find
  as
 
  leader.
+
 </details>
+
 <details><summary>Original English</summary>
+
 It's
 
  now
@@ -27991,8 +28451,11 @@ elect
 next
 
  government.
+
 </details>
+
 <details><summary>Original English</summary>
+
 It's
 
  now
@@ -28074,8 +28537,11 @@ the
  next
 
  election.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Do
 
  I
@@ -28109,8 +28575,11 @@ support
 this
 
  work?
+
 </details>
+
 <details><summary>Original English</summary>
+
 I
 
  sure
@@ -28120,8 +28589,11 @@ I
  I
 
  am.
+
 </details>
+
 <details><summary>Original English</summary>
+
 So
 
  join
@@ -28169,8 +28641,11 @@ everyone
  coming
 
  today.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Okay,
 
  that
@@ -28250,8 +28725,11 @@ the
  Convention
 
  Center.
+
 </details>
+
 <details><summary>Original English</summary>
+
 Let's
 
  get
@@ -28263,8 +28741,11 @@ Let's
  the
 
  podium.
+
 </details>
+
 <details><summary>Original English</summary>
+
 >> You
 
  and
@@ -28286,12 +28767,14 @@ making
  such
 
  an
+
 </details>
 
 <!-- chunk 11/22 -->
 
 **[Speaker 1]**: 对于该党而言，这是一件重要的大事。当我们在地、省、联邦三个层面协同合作时，这一运动的力量最为强大。
 <details><summary>Original English</summary>
+
 important
 
  event
@@ -28329,10 +28812,12 @@ federally.
 a
 
  federal.
+
 </details>
 
 **[Speaker 2]**: 今天，我们也非常高兴能迎来一位来自加拿大自由党的朋友和合作伙伴，她对党内情况了如指掌。事实上，她在2022年曾代表我们参选，而今天我们齐聚于此，正是在她的选区——Spadina Harbor Front。请让我们欢迎来自Spadina Harbor Front的自由党国会议员Chinwin，代表我们的联邦同事致欢迎辞。
 <details><summary>Original English</summary>
+
 >> Today,
 
  we're
@@ -28462,10 +28947,12 @@ Spadina
  Front,
 
  Chinwin.
+
 </details>
 
 **[Speaker 3]**: 听我说，我喜欢这里的这个小台阶。太棒了。下午好。对于安大略省自由党人来说，今天真是个好日子，我说的对吧？是的。对于我尚未结识的朋友们，我叫Chi Wing。我是Spadina Harbor Front选区非常自豪的国会议员。很高兴欢迎大家来到这个选区。你们中有些人曾在2022年我参加Spadina Fort York省选时与我一起挨家挨户敲门。所以，今天能在这里见到你们，意义非凡。和你们中的许多人一样，我也很期待今天揭晓我们的新领导人是谁。我想花一点时间向四位候选人以及他们为竞选所做的工作表示敬意。所以，感谢Dylan、Lee、Navdep和Stephanie。我们这些曾经投身竞选的人都知道，把自己的名字推向前台需要付出怎样的牺牲。作为一名多伦多人和安大略省人，我一直以倡导那些愿意付出努力、为我们争取胜利的领导人而自豪。作为这个社区的国会议员，我非常希望能有一个安大略省自由党政府在Queen's Park与我们合作。参加省选是我目前这份工作的一个相当不错的入门。我仍然花大量时间与公寓楼和共管公寓大楼里的人交谈。无论我是以省选候选人的身份还是作为他们的国会议员在那里，问题大多相同。我如何找到家庭医生？我能在哪里找到托儿名额？如果我们再生一个孩子，我们还能负担得起留在这个社区吗？正是这些对话，让我如此渴望在Queen's Park拥有一个真正的执政伙伴。如果我们想想托儿服务，我们都知道，较低的费用对家庭预算有着切实的影响。但如果你周一就要回去上班，而你的名字仍然在三个等候名单上，那就没什么选择余地了。你必须把孩子送到某个地方。联邦政府已经尽到了它的责任，但我们需要在省级层面更紧密地合作，建立安大略省人可以依赖的更坚实的价值体系。我也想到这里的水滨地区。随着我们建造更多的住房，家庭希望知道当地学校有他们孩子的名额，并且可以依靠这里的交通系统，包括有轨电车，送他们去上班。这些是我希望与省级伙伴更紧密合作以解决的关键服务。在这个房间里，有些人是从联邦竞选起步的，有些人是从省级竞选起步的，还有很多人两者都参与过。我们都是真正意义上的自由派和进步派。我们真诚地相信，政府可以让我们的生活和邻居的生活变得稍微轻松一些。我们愿意花时间去敲门，以实现这一目标。我知道过去几次省选都很艰难。我自己也曾处于败方。但数字在另一个方面也很重要。在上一次选举中，150万安大略省人投票支持了我们的省级团队。这些是真实的人，他们能看到所提出的愿景。感谢每一位帮助赢得这些选票并准备好再次行动的人。我期待今天听到我们新领导人的声音，因为我知道当我们合作时，就能把事情做成。是时候重新出发了。我知道Spadina Harbor Front有几栋楼，我们可以从那里开始。所以，祝大家好运。非常感谢大家。
 <details><summary>Original English</summary>
+
 Listen,
 
  I
@@ -29779,10 +30266,12 @@ today.
  so
 
  much.
+
 </details>
 
 **[Speaker 2]**: 谢谢你，Chi，为我们带来如此温暖的话语，并在这个周末将我们接待在你的选区。我们的下一位发言人对在座许多人来说并不陌生。他是一位第五代多伦多居民，一生都在这座城市安家。2025年，Dawn Valley North的选民选举他成为他们的省议员。今天，他以2026年安大略省自由党党魁选举主席的身份来到这里。Jonathan，请欢迎Jonathan Sao。
 <details><summary>Original English</summary>
+
 Thank
 
  you,
@@ -29934,10 +30423,12 @@ please
  Jonathan
 
  Sao.
+
 </details>
 
 **[Speaker 4]**: 嗯，下午好，欢迎大家参加2026年安大略省自由党党魁选举活动。我是Jonathan Sao。是的，请。房间里充满了激动的自由党人，我能感受到。我叫Jonathan Sao，是Dawn Valley North的省议员，很荣幸能担任今天会议的主席。你们知道，我第一次加入安大略省自由党时只有15岁。从那以后，我有机会从几乎每一个角度体验我们的政党。我是当地PLA的活跃成员，安大略省青年自由党主席。你们是最棒的。我是党执行委员会成员，我志愿参与并管理竞选活动，在Queen's Park担任过工作人员，自己也作为候选人参选过。现在，我有幸作为省议员为我的社区服务，这是一生的荣耀。你们知道，和你们中的许多人一样，我与我们的政党共度了美好时光，也经历了艰难时刻。但让我留在这里的原因很简单。是因为那些因为关心而不断出现的人。你们都知道我指的是谁。是PLA中那个告诉家人这绝对是最后一次竞选，结果六个月后又参加竞选的人。你们知道我在说什么。老实说，我想我们知道这个房间里有一些人会说那样的话。是竞选志愿者，总是愿意多打一个电话或多敲一扇门。是那个总是自愿把家作为家庭中心的人，即使选举结果远未确定。看，这些通常不会在这样的舞台上获得掌声。但如果没有这些，我们都不会在这里。你们知道，在过去几个月里，当我们的政党最需要你们的时候，你们再次出现了。你们参加了全省各地的活动。你们聆听了党魁候选人的发言，你们在提问时也没有对他们手下留情。然后你们投票给了候选人以及所有为他们的竞选工作的人。我感谢你们。你们为我们的成员提供了一场真正的竞赛和许多值得思考的内容。对我们的成员，感谢你们如此认真地对待这一决定。现在，对于年轻的自由党人，我特别高兴看到这么多安大略省青年自由党人在这次竞选中发出声音。你们知道，我知道当你年轻时发现这个政党，并决定成为其中一部分意味着什么，因为你想要成为比自己更大的事物的一部分，并想为你的省份带来改变。当我15岁加入这个政党时，我不知道这会把我带向何方，也不知道沿途会遇到谁。但回首往事，最重要的是人。是我遇到的人和结下的友谊对我意义最大。其中一些人至今仍是我最亲密的朋友。多年来，安大略省自由党对我来说已不仅仅是一个政治组织。它已成为家人。所以，对于在座的年轻人，这是我希望你们每个人都能体验到的。你们的想法、你们的期望，在此刻、在此时此刻更加重要。所以，请继续发声，继续推动我们，当你们取得成就时，请确保为身后的人敞开大门。你们知道，在Queen's Park也能看到变化。在上一次选举中，我们的党团获得了多名新成员，随着这些成员的加入，我们得以恢复政党地位。但学习成为一名有效的省议员并不简单，但我们从愿意与我们分享经验的支助性党团成员那里受益匪浅。很多帮助来自我们的资深党团领袖John Frasier。对于认识John的人来说，这并不意外。John Frasier是你将遇到的最关心人、最有同情心、最善解人意的人之一。对于我们这些新当选的人来说，这在我们努力在Queen's Park站稳脚跟的过程中，让世界……
 <details><summary>Original English</summary>
+
 Well,
 
  good
@@ -31383,23 +31874,30 @@ while
  feet
 
  at
+
 </details>
 
 <!-- chunk 12/22 -->
 
 **[Queens Park. Yes, please. John has always made time for us. He's listened to us. He's offered us advice. And when we've needed someone to turn to, he's always been there. But most importantly, he's given us the opportunity to find our voice and the confidence and reassurance to use it. So once again, John, thank you for stepping up to lead our party in our time of need. Thank you. You know, I've spent almost 25 years of my life in this party, and I can tell you exactly why. It's because I believe in what we stand for as Ontario Liberals. We believe that everyone deserves a fair chance to succeed, no matter who you are, where you were born, or how much money you have. We believe that government can and must be a force for good in society, leading with compassion and integrity. It must be a voice for the unheard, a champion for the unseen, and a protector for the most vulnerable. And we believe that the best days of this province are still ahead of us. That our greatest responsibilities isn't just to challenges of today, but to build a province with even more promise and opportunity for the generations of tomorrow. And that means investing in a public education system that gives every child the tools to achieve their full potential. That means building a public health care system where every Ontarian can get the care they need when they need it. That means building communities where young people can afford to buy a home, raise a family, and enjoy the same opportunities that generations before them had. And it means ensuring that every Ontario, every Ontarian, we make this province better than we found it. And we make sure there is always hope for every generation. These these, my friends, are the liberal values that brought me to this party when I was just 15. They're the values that have kept me here through our victories and our defeats. And they're the values that we will always fight for. Look, Friends, we called this race our choice and in a little while we will find out what that choice was. Some of you will have voted for the person who wins and some of you will have voted for someone else. But all of us are part of what happens next. If we take the energy from this race back to our communities, listen to our neighbors, and do the hard work, we will earn the trust of Ontarians once again. So tomorrow we have a lot of hard work to do, but today let's celebrate what we've accomplished together because no matter who wins this race, this is still our party and the future belongs to every single one of us. Thank you and welcome to our choice.]**: 女王公园。是的，请。约翰一直为我们抽出时间。他倾听过我们，给我们提供过建议。当我们需要有人可以依靠时，他总是都在那里。但最重要的是，他给了我们机会去找到自己的声音，并赋予了我们使用这种声音的信心和安慰。所以再次，约翰，感谢你在这个艰难时刻挺身而出，领导我们的政党。谢谢你。你知道，我在这党里度过了我生命中将近25年的时间，我可以确切地告诉你原因。那是因为我相信我们作为安大略自由党人所代表的东西。我们相信，无论你是谁，出生在哪里，或者有多少钱，每个人都应该有一个公平成功的机会。我们相信，政府能够并且必须成为社会中的向善力量，以同情心和正直来领导。它必须成为无声者的声音，为未见者辩护，保护最脆弱的人。我们相信，这个省最好的日子还在前方。我们最大的责任不仅仅是应对今天的挑战，而是为明天的世代建立一个充满更多希望和机遇的省份。这意味着投资于一个公共教育体系，让每个孩子都有工具去实现他们的全部潜能。这意味着建立一个公共医疗保健体系，让每个安大略人在需要的时候都能得到他们需要的护理。这意味着建设社区，让年轻人能够负担得起买房、养家，并享受与之前世代相同的机会。这也意味着确保，对于每一个安大略人，我们让这个省变得比我们接手时更好。我们确保每一代人都永远有希望。这些，朋友们，就是自由主义价值观，在我15岁时把我带到了这个政党。这些价值观在我们胜利和失败中一直留在这里。这些也是我们将永远为之奋斗的价值观。看，朋友们，我们将这次竞选称为“我们的选择”，过一会儿我们将知道这个选择是什么。你们中有些人会投票给获胜者，有些人会投票给其他人。但我们所有人都是接下来发生之事的一部分。如果我们把这次竞选的能量带回我们的社区，倾听邻居的声音，并做艰苦的工作，我们将再次赢得安大略人的信任。所以明天我们有很多艰苦的工作要做，但今天让我们庆祝我们共同取得的成就，因为无论谁赢得这次竞选，这仍然是我们的政党，未来属于我们每一个人。谢谢你们，欢迎来到“我们的选择”。
 <details><summary>Original English</summary>
+
 **[Queens Park. Yes, please. John has always made time for us. He's listened to us. He's offered us advice. And when we've needed someone to turn to, he's always been there. But most importantly, he's given us the opportunity to find our voice and the confidence and reassurance to use it. So once again, John, thank you for stepping up to lead our party in our time of need. Thank you. You know, I've spent almost 25 years of my life in this party, and I can tell you exactly why. It's because I believe in what we stand for as Ontario Liberals. We believe that everyone deserves a fair chance to succeed, no matter who you are, where you were born, or how much money you have. We believe that government can and must be a force for good in society, leading with compassion and integrity. It must be a voice for the unheard, a champion for the unseen, and a protector for the most vulnerable. And we believe that the best days of this province are still ahead of us. That our greatest responsibilities isn't just to challenges of today, but to build a province with even more promise and opportunity for the generations of tomorrow. And that means investing in a public education system that gives every child the tools to achieve their full potential. That means building a public health care system where every Ontarian can get the care they need when they need it. That means building communities where young people can afford to buy a home, raise a family, and enjoy the same opportunities that generations before them had. And it means ensuring that every Ontario, every Ontarian, we make this province better than we found it. And we make sure there is always hope for every generation. These these, my friends, are the liberal values that brought me to this party when I was just 15. They're the values that have kept me here through our victories and our defeats. And they're the values that we will always fight for. Look, Friends, we called this race our choice and in a little while we will find out what that choice was. Some of you will have voted for the person who wins and some of you will have voted for someone else. But all of us are part of what happens next. If we take the energy from this race back to our communities, listen to our neighbors, and do the hard work, we will earn the trust of Ontarians once again. So tomorrow we have a lot of hard work to do, but today let's celebrate what we've accomplished together because no matter who wins this race, this is still our party and the future belongs to every single one of us. Thank you and welcome to our choice.]**
+
 </details>
 
 **[>> That's Jonathan Sao who is the convention chair, the rookie MPP for Dawn Valley North. And uh even though he is in his early 30s, that guy's got a voice on him, doesn't he? >> A decent speech for a rookie MPP. Absolutely. >> Absolutely. Let's just rerack here. We want to tell you that's John Michael McGrath. I'm Steve Pacin. We're your OnPaly podcast team coming to you live from the Metro Toronto Convention Center in downtown Toronto where probably in about two hours, the Liberals will unveil their next choice to take on Doug Ford for the next election whenever that comes. This party has had an interim leader for a long time. Uh John Fraser has been the interim lead of the party for going on eight years right now. What we're about to see right now are the speeches from the candidates. They're going to have they're going to march into the room. Each of the four people running for the leadership of this party will now have a chance to appeal directly to the people on this floor. In some respects, it doesn't really matter JM because the votes are all cast. This is showbiz at this point. >> Yes, exactly. they they couldn't quite get away without any of the pageantry of a a convention. So, we're going to get speeches, but as we say, the votes are all cast. They've all been counted at this point. Um, but then after the speeches, we are supposed to move relatively briskly into the announcement of who the actual winner is. >> I can tell you because I have the schedule here in front of me. There was supposed to be welcome from the MC's, the president's remarks, that's Katherine McGary, the Liberal Party of Canada representative, that was Chino Yen, the MP for this area that we're in right now. and then the leadership chair and they all blew past their allotted speaking time. Nobody respected the speaking time. Let's see what's going on. Let's go back to the floor for a second.]**: **[]**: 那是乔纳森·绍（Jonathan Sao），他是大会主席，也是丹谷北（Dawn Valley North）的新晋省议员。虽然他才三十出头，但他很有气势，不是吗？ **[]**: 对于一个新晋省议员来说，这是一篇不错的演讲。绝对是这样。 **[]**: 绝对是这样。让我们在这里重新调整一下。我们想告诉你，那是约翰·迈克尔·麦克拉思（John Michael McGrath）。我是史蒂夫·帕辛（Steve Pacin）。我们是你们的OnPaly播客团队，正在从多伦多市中心的梅特勒多伦多会议中心（Metro Toronto Convention Center）为您进行现场报道。大概再过两个小时，自由党将揭晓他们下一位挑战道格·福特（Doug Ford）参加下次选举的人选，无论那次选举何时到来。这个政党已经有很长一段时间由临时领导人领导了。约翰·弗雷泽（John Fraser）目前担任该党的临时领导人已经快八年了。我们现在即将看到的是候选人的演讲。他们将——他们将走进会场。竞选该党领导权的四个人中的每一个现在都将有机会直接向会场内的人发表呼吁。在某些方面，这其实并不重要，JM，因为所有的票都已经投完了。在这一点上，这更像是娱乐表演。 **[]**: 是的，完全正确。他们无法完全摆脱大会的仪式。所以，我们将听到演讲，但正如我们所说，所有的票都已经投完了。在这一点上，所有的票都已经计票完毕。嗯，但在演讲之后，我们预计会相对迅速地进入宣布实际获胜者的环节。 **[]**: 我可以告诉你，因为我手上有日程表。本来应该有主持人的欢迎辞，主席的讲话，那是凯瑟琳·麦加里（Katherine McGary），加拿大自由党代表，那是陈卓（Chino Yen），我们目前所在地区的国会议员。然后是领导权主席，他们都超过了分配给他们的发言时间。没有人尊重发言时间。让我们看看发生了什么。让我们回到现场一会儿。
 <details><summary>Original English</summary>
+
 **[>> That's Jonathan Sao who is the convention chair, the rookie MPP for Dawn Valley North. And uh even though he is in his early 30s, that guy's got a voice on him, doesn't he? >> A decent speech for a rookie MPP. Absolutely. >> Absolutely. Let's just rerack here. We want to tell you that's John Michael McGrath. I'm Steve Pacin. We're your OnPaly podcast team coming to you live from the Metro Toronto Convention Center in downtown Toronto where probably in about two hours, the Liberals will unveil their next choice to take on Doug Ford for the next election whenever that comes. This party has had an interim leader for a long time. Uh John Fraser has been the interim lead of the party for going on eight years right now. What we're about to see right now are the speeches from the candidates. They're going to have they're going to march into the room. Each of the four people running for the leadership of this party will now have a chance to appeal directly to the people on this floor. In some respects, it doesn't really matter JM because the votes are all cast. This is showbiz at this point. >> Yes, exactly. they they couldn't quite get away without any of the pageantry of a a convention. So, we're going to get speeches, but as we say, the votes are all cast. They've all been counted at this point. Um, but then after the speeches, we are supposed to move relatively briskly into the announcement of who the actual winner is. >> I can tell you because I have the schedule here in front of me. There was supposed to be welcome from the MC's, the president's remarks, that's Katherine McGary, the Liberal Party of Canada representative, that was Chino Yen, the MP for this area that we're in right now. and then the leadership chair and they all blew past their allotted speaking time. Nobody respected the speaking time. Let's see what's going on. Let's go back to the floor for a second.]**
+
 </details>
 
 **[You have probably seen my sister and I pop up on your social media feed urging you to vote. For those that haven't, hi, my name is Noni and I'm Nav's eldest daughter. Over the past few months, many of you have had the opportunity to get to know my dad. Whether that be on the road, at events, or at his campaign office, you have seen firsthand the energy, enthusiasm, and passion he brings into a room. I never realized how much I relied on his presence until I was in the ninth grade. My dad came home and found me sulking in the dining room table. And before he could even ask me what was wrong, he took me in the car to go get a milkshake to cheer me up. When I tell my dad about this story now, all he remembers was the fact that the milkshake place was closed and we came back home empty-handed. But what stuck with me was the feeling that I'd always have my dad there no matter what. I share this story with you today because I feel like it encapsulates everything I love about my dad. His care, his compassion, his ability to spring into action when something isn't right, and most importantly, his innate desire to help those around him when they are struggling. So without further ado, it is my honor and pleasure to introduce to you Navd Baines. Oh, look at our team right there. Merci Boku Nani Jador Mafi. Can we get another round of applause for my good Nani? I knew this was going to happen. I had to speak after her and I was so nervous. People are like, "We selected the wrong Baines." But uh kidding aside, it really is an honor and privilege to be here today. And I want to start off by conveying something that Katherine just talked about just a few moments ago. Party unity. Regardless of the outcome, it has been an honor and privilege to campaign along Lee, Stephanie, and Dylan. Can we please give them a round of applause? That's what makes this campaign so amazing because we are unified and we're focused on one goal. Making sure people have an opportunity to get ahead. You heard that from Jonathan right now just a few moments ago. The desire and the ability to succeed. And that's what my campaign has been about. That's what our campaign has been about. Opportunity. Opportunities that were afforded to my parents that came here over 50 years ago. Some of you have met my father. He's uh working in the room still. I told him the votes are done. It's all good. And he arrived here over 50 years ago and he was struggling to find a job and he was, you know, knocking on a lot of doors. Then then he finally bumped into these Italian immigrants and they said, "Young fell, are you looking for a job?" He said, "Absolutely." They go, "Okay, we'll teach you how to make cabinets." And they said, "What's your name?" He said, "My name is Binder." They're like, "Oh, vindor vendor Vincenzo." So, you'll see my dad today, if you call him Vincenzo, you'll see how excited he gets. But he was afforded the opportunity to make cabinets. My mom worked in a factory, the night shift, and they both were able to make ends meet. That was the promise of Ontario. That's what this province is about. No matter who you are, where you come from, you have every opportunity to succeed. Those are the experiences I had growing up. I vividly recall my grade six teacher, Mrs. Oino. You know, when I moved from Jayen Finch to Bmpton, Mrs. Oino said, "Why are you in ESL, English as a second language?" I said, "I have no idea." They took a look at me and they put me in that class. She said, "Don't worry about it. Let me spend some extra time with you." So, every day after school, she spent that extra time to help me improve my reading, my writing, my math skills. That's what it means to have teachers that have small class sizes, that have]**: 你们可能已经在社交媒体上看到我和我姐姐出现，敦促你们去投票。对于还没看到的人，大家好，我叫诺尼（Noni），我是纳夫（Nav）的大女儿。在过去的几个月里，你们中的许多人都有机会了解我的父亲。无论是在路上、在活动现场，还是在他的竞选办公室，你们都亲眼见证了他带入一个房间的能量、热情和激情。直到九年级，我才意识到我多么依赖他的存在。我父亲回家时，发现我正在餐厅的桌子上生闷气。在他甚至还没来得及问我怎么了之前，他就开车带我去买奶昔让我开心起来。当我现在把这个故事告诉我父亲时，他只记得奶昔店关门了，我们空手而归。但留在我心里的是那种感觉，无论发生什么，我父亲总会在那里。我今天分享这个故事，是因为我觉得它概括了我所爱的一切关于我父亲的东西。他的关怀，他的同情心，他在事情不对劲时迅速行动的能力，以及最重要的是，他在周围的人挣扎时，天生想要帮助他们的愿望。所以，不再赘述，我很荣幸也很高兴向大家介绍纳夫·贝恩斯（Navd Baines）。哦，看看我们那边的团队。Merci Boku Nani Jador Mafi。我们能为我亲爱的奶奶（Nani）再鼓掌一轮吗？我知道会发生这种事。我不得不在她之后发言，我非常紧张。人们说：“我们选错了贝恩斯。”但是，开玩笑归开玩笑，今天能在这里真的是一种荣幸和特权。我想从凯瑟琳刚才几分钟前谈到的事情开始。党的团结。无论结果如何，与李（Lee）、斯蒂芬妮（Stephanie）和迪伦（Dylan）一起竞选都是一种荣幸和特权。我们能为他们鼓掌吗？这就是这次竞选如此精彩的原因，因为我们团结一心，专注于一个目标。确保人们有机会前进。你们刚才几分钟前从乔纳森那里听到了这一点。成功的愿望和能力。这就是我的竞选所关于的。这就是我们的竞选所关于的。机会。50多年前来到这里的父母所获得的机会。你们中有些人见过我的父亲。他还在房间里工作。我告诉他投票结束了，一切都很好。他50多年前来到这里，当时他很难找到工作，你知道，他敲了很多门。然后，他最终遇到了这些意大利移民，他们说：“年轻人，你在找工作吗？”他说：“当然。”他们说：“好吧，我们教你怎么做橱柜。”然后他们说：“你叫什么名字？”他说：“我叫宾德（Binder）。”他们说：“哦，文多尔（vendor）文森佐（Vincenzo）。”所以，你今天会看到我父亲，如果你叫他文森佐，你会看到他有多兴奋。但他获得了制作橱柜的机会。我妈妈在工厂上夜班，他们两人都能勉强维持生计。这就是安大略的承诺。这就是这个省的意义所在。无论你是谁，来自哪里，你都有成功的机会。这些是我成长过程中的经历。我清楚地记得我六年级的老师，奥伊诺夫人（Mrs. Oino）。你知道，当我从杰恩·芬奇（Jayen Finch）搬到伯明顿（Bmpton）时，奥伊诺夫人说：“你为什么在ESL（英语作为第二语言）班？”我说：“我不知道。”他们看了看我，就把我分到了那个班。她说：“别担心。让我花点额外时间陪你。”所以，每天放学后，她都花额外的时间帮助我提高阅读、写作和数学技能。这就是拥有小班教学的老师意味着什么，他们拥有
 <details><summary>Original English</summary>
+
 **[You have probably seen my sister and I pop up on your social media feed urging you to vote. For those that haven't, hi, my name is Noni and I'm Nav's eldest daughter. Over the past few months, many of you have had the opportunity to get to know my dad. Whether that be on the road, at events, or at his campaign office, you have seen firsthand the energy, enthusiasm, and passion he brings into a room. I never realized how much I relied on his presence until I was in the ninth grade. My dad came home and found me sulking in the dining room table. And before he could even ask me what was wrong, he took me in the car to go get a milkshake to cheer me up. When I tell my dad about this story now, all he remembers was the fact that the milkshake place was closed and we came back home empty-handed. But what stuck with me was the feeling that I'd always have my dad there no matter what. I share this story with you today because I feel like it encapsulates everything I love about my dad. His care, his compassion, his ability to spring into action when something isn't right, and most importantly, his innate desire to help those around him when they are struggling. So without further ado, it is my honor and pleasure to introduce to you Navd Baines. Oh, look at our team right there. Merci Boku Nani Jador Mafi. Can we get another round of applause for my good Nani? I knew this was going to happen. I had to speak after her and I was so nervous. People are like, "We selected the wrong Baines." But uh kidding aside, it really is an honor and privilege to be here today. And I want to start off by conveying something that Katherine just talked about just a few moments ago. Party unity. Regardless of the outcome, it has been an honor and privilege to campaign along Lee, Stephanie, and Dylan. Can we please give them a round of applause? That's what makes this campaign so amazing because we are unified and we're focused on one goal. Making sure people have an opportunity to get ahead. You heard that from Jonathan right now just a few moments ago. The desire and the ability to succeed. And that's what my campaign has been about. That's what our campaign has been about. Opportunity. Opportunities that were afforded to my parents that came here over 50 years ago. Some of you have met my father. He's uh working in the room still. I told him the votes are done. It's all good. And he arrived here over 50 years ago and he was struggling to find a job and he was, you know, knocking on a lot of doors. Then then he finally bumped into these Italian immigrants and they said, "Young fell, are you looking for a job?" He said, "Absolutely." They go, "Okay, we'll teach you how to make cabinets." And they said, "What's your name?" He said, "My name is Binder." They're like, "Oh, vindor vendor Vincenzo." So, you'll see my dad today, if you call him Vincenzo, you'll see how excited he gets. But he was afforded the opportunity to make cabinets. My mom worked in a factory, the night shift, and they both were able to make ends meet. That was the promise of Ontario. That's what this province is about. No matter who you are, where you come from, you have every opportunity to succeed. Those are the experiences I had growing up. I vividly recall my grade six teacher, Mrs. Oino. You know, when I moved from Jayen Finch to Bmpton, Mrs. Oino said, "Why are you in ESL, English as a second language?" I said, "I have no idea." They took a look at me and they put me in that class. She said, "Don't worry about it. Let me spend some extra time with you." So, every day after school, she spent that extra time to help me improve my reading, my writing, my math skills. That's what it means to have teachers that have small class sizes, that have]**
+
 </details>
 
 <!-- chunk 13/22 -->
@@ -31407,61 +31905,81 @@ while
 **[Nav Baines]**: 这种能力，以及资源和工具，对我的成长产生了巨大的影响。这就是给予我的机会。正因为如此，它为我设定了一条在中学、高中表现优异的道路，使我能够进入本省、在多伦多、在温莎的顶尖大学。但今天这里的现实截然不同。我的小女儿刚刚参加完她的DECA（美国商业教育协会）比赛，就在几分钟前，她告诉我，在这个学期刚开始的化学课上，有39个孩子。想想看。她的班上有39个孩子。我是说，他们花了几个月时间才弄清楚这一点，并拆分了班级。但这不应该是我们孩子的生活体验。这些机会正在消失。当我与一位单亲妈妈交谈时，她告诉我：“看，我的儿子已经失去了希望，因为他已经做了所有他应该做的事，取得了优异的成绩，获得了良好的学位，却待在家里，找不到工作，因为我们在本省拥有最高的青年失业率。所以，朋友们，这必须改变。这就是我参选的原因。我参选是因为我爱这个省，并且有一种真正的紧迫感去扭转局面。我们做到这一点的方式是确保我们有一个会‘到场’的政府，确保我们有一个为你挺身而出、为你创造成功条件的政府。这就是人们所想要的。他们想要成功的机会。这就是我们竞选活动的内容，朋友们。因此，我分享了你们之前从其他人那里听到的同样的乐观情绪。这个省拥有巨大的潜力，巨大的希望，我非常有信心，我们最好的日子还在前方。所以，正如他们所说，让我们卷起袖子，开始工作。Mercibboku，非常感谢你们。
 
 <details><summary>Original English</summary>
+
 **[Nav Baines]**: the ability and the resources and tools. That's made a huge difference with my upbringing. That's the opportunity that was afforded to me. And because of that, it set me down a path to do well in middle school, in high school, and I was able to go to great universities here in this province in Toronto, in Windsor. But the reality here today is very different. My younger daughter just came back from her DECA competition just a few moments ago and she was telling me that in her chemistry class to start off this semester, there were 39 kids. Think about that. 39 kids in her class. I mean, it took a few months for them to figure that out and and split the class. But that shouldn't be the lived experience for our kids. Those opportunities are disappearing. And when I talk to a single mom and she tells me, 'Look, my son has lost hope because he's done everything he's supposed to do, got good grades, got a good degree, is at home, and can't find a job because we have the highest youth unemployment rate in this province. So folks, that's got to change. That's why I'm running. I'm running because I love this province and there's a real sense of urgency to turn things around. And the way we do that is making sure we have a government that shows up. making sure that we have a government that steps up for you and creates the conditions for you to succeed. That's all people want. They want the opportunity to succeed. And that's what our campaign is about, folks. So, I share the same optimism you heard from other folks before me. This province has so much potential, so much promise, and I am so confident that our best days are ahead of us. So, as they said, let's roll up our sleeves and let's get to work. Mercibboku, thank you so very much.
+
 </details>
 
 **[Host/Moderator]**: 这是Nav Baines，他是今天下午在多伦多会议中心（Metro Toronto Convention Center）发言的四位安大略自由党领袖候选人中的第一位。嗯，你们觉得他表现得怎么样？
 
 <details><summary>Original English</summary>
+
 **[Host/Moderator]**: There's Nav Baines, who is the first of four candidates for the Ontario Liberal Leadership to speak here this afternoon at the Metro Toronto Convention Center. Uh, how do you think he did?
+
 </details>
 
 **[Commentator]**: 嗯，还不错。你知道，作为一场演讲来说，稍微有点低调。嗯，你知道，他拿他的女儿是演讲者这件事开了个玩笑。她表现得很棒。
 
 <details><summary>Original English</summary>
+
 **[Commentator]**: Uh, not bad. You know, as a speech goes, a bit bit more subdued. Uh, you know, he joked about his daughter being a speaker. She was good.
+
 </details>
 
 **[Host/Moderator]**: 好了，我们继续。让我们回到现场。Stephanie Bowman。来向大家介绍Stephanie的是她的丈夫Dave Farwell。好吧，请大家加入我们，欢迎Dave Farwell上台。
 
 <details><summary>Original English</summary>
+
 **[Host/Moderator]**: Here we go. Let's go back to the floor. Stephanie Bowman. Here to introduce Stephanie to you is her husband Dave Farwell. Well, please join us in welcoming Dave Farwell to the stage.
+
 </details>
 
 **[Dave Farwell]**: 下午好。我相信我们的下一位候选人已经超过了30年，而且我从未像现在这样如此坚信她。你们看到的那位改变了叙事、在这场整个领袖竞选中全力以赴的女性，正是我们和我们家人所深爱的那位女性。她聪明、坚定、真诚、脚踏实地，有能力穿透噪音，并且确切知道需要完成什么。她……我一直是她的支持者，在她建立非凡职业生涯的同时，我们抚养了两个优秀的孩子，赢得了两次选举，并直面挑战。政治确实是一项团队运动，Stephanie的整个家庭绝对都在她的团队中。但你知道什么让我最自豪吗？关于Stephanie，不是她所取得的成就，而是她是谁。她拥有非凡的头脑和更大的爱心。她相信为他人创造机会，她的道德罗盘从不失灵。她仔细倾听，提出棘手的问题，并有勇气挑战答案。这就是领导力。但还有另一件事，这是现任省长所缺乏的。事实上，Stephanie会做她的功课。她与她的团队一起研究。她与专家交谈，并利用她的现实世界经验来制定解决方案。当Stephanie陈述她的观点时，她改变了人们的心和思想。所以，对于任何认为Doug Ford无法被击败的人，他们肯定没有见过我妻子在行动。加入我吧。让我们向安大略省展示一个他们真正可以相信的自由党。我很荣幸介绍众议院中最强硬的财政批评家，Maddie和Luke的妈妈，我可爱的妻子，Stephanie Bowman。
 
 <details><summary>Original English</summary>
+
 **[Dave Farwell]**: Good afternoon. I've believed in our next candidate for more than 30 years, and I've never believed in her more than I do right now. The woman you've seen change the narrative and give it her all throughout this entire leadership race is exactly the woman we and our family adore. She's smart, determined, genuine, and down to earth and has the ability to cut through the noise and knows exactly what needs to get done. She's um been I've been by at her side as she built a remarkable career as we raised two wonderful children, won two elections, and face challenges head on. Politics is indeed a team sport, and Stephanie's entire family is absolutely on her team. But you know what makes me proudest about Stephanie? It's not what she's accomplished, it's who she is. She has an extraordinary mind and an even bigger heart. She believes in creating opportunities for others and her moral compass never fails. She listens carefully, ask the tough questions, and has the courage to challenge the answers. That is leadership. But there's something else, something that's lacking in the current premier. In fact, Stephanie does her homework. She works it with her team. She talks to experts and uses her real world experience to develop solutions. And when Stephanie makes her case, she changes hearts and minds. So to anyone who thinks Doug Ford can't be beaten, they definitely haven't seen my wife in action. Join me. Let's show Ontario a Liberal they can really believe in. It's my pleasure to introduce the toughest finance critic in the house, Maddie and Luke's mom and my lovely wife, Stephanie Bowman.
+
 </details>
 
 **[Stephanie Bowman]**: 你好。我也爱你们，Luke和Maddie。Dave，谢谢你。在这场竞选中，你一直是不可思议的支持者，就像在过去30年里一样。你知道，在我们的婚姻中，你负责购物，我负责做饭。但在过去几个月里，你也成了一个相当不错的厨师。你，Maddie和Luke，仍然是我做出正确决定的最好证明。在一起，我们是一个惊人的团队。向与我同行在这段旅程中的党团同事和团队成员，感谢你们给予我和这场竞选的一切，因为你们相信我是这个职位的合适人选。向我的自由党家人，投票已经投出。我想谈谈一旦结果公布后我们要做什么。因为今天不仅关乎谁领导这个党。它关乎我们的党将变成什么，以及为安大略省居民提供什么。想想我们需要接触的人。那些为了让孩子不必挨饿而跳过自己一餐的父母。那些被裁员或每天上班都担心自己是否会是下一个的人。那些努力维持营业、等待Doug Ford做点什么、做任何事来保护他们的小企业主。事情变得越来越难，比它们需要更难。安大略省的失业率是所有大省中最高的。家庭在寻找他们负担得起的住房时挣扎。企业厌倦了不确定性。而Doug Ford提供了什么？数百万浪费在党派广告上，OSAP丑闻，移除自行车道，管理不善的医疗保健，同时幻想在401号公路下挖隧道。
 
 <details><summary>Original English</summary>
+
 **[Stephanie Bowman]**: Hello. Love you too, Luke and Maddie. Dave, thank you. During this race, you've been an incredible support, just like during the last 30 years. You know, in our marriage, you've done the shopping and I've done the cooking. But in the last few months, you become a pretty good cook, too. You, Maddie, and Luke remain the best proof that I make good decisions. Together, we are an amazing team. To my caucus colleagues and team members who've been with me on this journey, thank you for all you have given to me and this race because you believe that I'm the right person for the job. To my Liberal family, the votes are in. I want to talk about what we do once the results are announced. Because today is not only about who leads this party. It's about what our party becomes and offers Ontarians. Think about the people we need to reach. The parent who has skipped a meal so their child would not have to. The worker who's been laid off or goes to work every day wondering if they will be next. The small business owner struggling to keep the doors open, waiting for Doug Ford to do something, anything to protect them. Things are getting harder, harder than they need to be. Ontario's unemployment rate is the highest of all large provinces. Families are struggling to find homes they can afford. Businesses are tired of the uncertainty. And what has Doug Ford offered? Millions wasted on partisan ads, an OSAP scandal, removing bike lanes, mismanaging health care, all while fantasizing about a tunnel under the 401.
+
 </details>
 
 **[Audience]**: 羞耻，羞耻，羞耻。
 
 <details><summary>Original English</summary>
+
 **[Audience]**: Shame, shame, shame.
+
 </details>
 
 **[Stephanie Bowman]**: 我对数字略知一二，保守党的数字对不上。我们可以做得更好，好得多。我们可以建立一个有温度的强大经济，使安大略省成为最容易做生意的地方，并投资于重要的事物。医疗保健、教育以及人们依赖的服务。但作为安大略自由党人，我们需要理解一件事。Doug Ford的失败并不等于我们的胜利。安大略省居民不欠我们他们的选票。我们必须赢得他们的信任，并给他们一个选择我们的理由。这就是我参加这场竞选的原因，帮助建立一个能够展示其理解经济、以人为本并且能够获胜的党。我为我的团队提出的雄心勃勃、务实的想法感到自豪，我也为Nav、Lee、Dylan及其团队提出的想法感到自豪。我们的下一个平台需要携带最好的想法前进。在这场竞选中，我遇到了许多厌倦了“他们的最好还不够好”的人。比如一个试图注册她需要以晋升的课程的学习者。一个PSW（个人支持工作者）上双班，有时三班倒，以给她孩子一个更好的未来。家庭试图为父母寻找长期护理。农民和企业因省际贸易壁垒而感到沮丧。这些是努力工作并尽自己责任的人。他们值得一个也尽责任的政府。是的，他们值得。没错。要成为那个政府，我们需要在每个地区出现。我们需要在经济上重新赢得信誉，使生活更可负担，并提供更好的公共服务。如果我们带着分歧离开这里，我们就无法做到任何一点。我想大声说出那部分安静的话。这里这么多人已经为这场竞选付出了你们的夜晚、周末、金钱、精力和爱心。当领导人的名字被宣读时，有些人会失望。当然会。但我要求你们继续出现。继续为我们的党和我们的省工作。没有怨恨。没有人拿走他们的弹珠回家。因为在我们党历史上最好的时刻，是当某人在一场艰难的竞选中输了，第二天早上出现并问：“我能做什么？”安大略省现在需要我们从这里得到这一点。我们作为四个团队进入这个房间。我们必须作为一个整体离开。一面自由党旗帜，一位领导人，一个强大的团结团队。这种承诺不能取决于谁的名字被叫到。无论今天发生什么，我都全力以赴，我也要求你们每个人都全力以赴，因为我们在场边待得太久了，太久地看着Doug Ford将这个省带向错误的方向。现在是安大略自由党再次获胜的时候了。
 
 <details><summary>Original English</summary>
+
 **[Stephanie Bowman]**: I know a thing or two about numbers, and the Conservatives numbers do not add up. We can do better, much better. We can build a strong economy with heart, make Ontario the easiest place to do business, and invest in what counts. Health care, education, and the services people rely on. But as Ontario Liberals, there's something we need to understand. Doug Ford's failures do not equal our victories. Ontarians do not owe us their votes. We have to earn their trust and give them a reason to choose us. And that is why I entered this race, to help build a party that can show it understands the economy, puts people first, and can win. I am so proud of the ambitious, practical ideas that my team brought forward, and I'm proud of the ideas Nav, Lee, Dylan, and their teams brought too. Our next platform needs to carry the best ideas forward. During this race, I met so many people who are tired of their best not being good enough. Like an apprentice who's trying to register for the courses she needs to advance. A PSW working double, sometimes triple shifts to give her child a better future. Families trying to find long-term care for a parent. farmers and businesses frustrated by interprovincial trade barriers. These are people working hard and doing their part. They deserve a government that does its part, too. Yes, they do. That's right. To become that government, we need to show up in every region. We need to earn back credibility on the economy, make life more affordable, and deliver better public services. And we cannot do any of that if we leave here divided. I want to say the quiet part out loud. So many here have given your evenings, your weekends, your money, your energy, and your heart to this race. And when the leader's name is read, some people will be disappointed. Of course they will. But I'm asking you to keep showing up. Keep working for our party and our province. No grudges. No one takes their marbles and goes home. Because the best moments in our party's history came when someone lost a hard race, showed up the next morning and asked, "What can I do?" Ontario needs that from us now. We came into this room as four teams. We must leave as one. One liberal banner, one leader, one strong united team. And that commitment cannot depend on whose name is called. Whatever happens today, I am allin and I am asking every one of you to be allin too because we have spent too long on the sidelines, too long watching Doug Ford take this province in the wrong direction. It is time for Ontario Liberals to win again.
+
 </details>
 
 **[Host/Moderator]**: 没错。是的。我们有人才。我们有想法。我们有决心。很快，我们将知道谁将带领我们进入那场战斗。在这场领袖竞选之后，我站在这里比以往任何时候都更加确信，我们将再次为安大略省领导。让我们为接下来发生的事做好准备。Mercy。
 
 <details><summary>Original English</summary>
+
 **[Host/Moderator]**: That's right. Yes. We have the people. We have the ideas. We have the determination. And very soon, we will know who will lead us into that fight. After this leadership race, I stand here more convinced than ever that we will lead for Ontario again. Let's get ready for what's next. Mercy.
+
 </details>
 
 **[Host/Moderator]**: 那是Stephanie
 
 <details><summary>Original English</summary>
+
 **[Host/Moderator]**: That's Stephanie
+
 </details>
 
 <!-- chunk 14/22 -->
@@ -31559,6 +32077,7 @@ while
 哦，能在这里真是太好了。谢谢你，妈妈，还有泰勒。他们俩都是我们竞选中出色的志愿者。我预计你们中的许多人实际上都收到了我妈妈瓦莱丽的电话或电子邮件。她和我的爸爸，他正在[TRANSCRIPT_CHUNK_END]
 
 <details><summary>Original English</summary>
+
 **[Bowman]**: Bowman.
 
 **[Stephanie]**: Stephanie
@@ -34580,6 +35099,7 @@ dad,
 who
 
 is
+
 </details>
 
 <!-- chunk 15/22 -->
@@ -34639,6 +35159,7 @@ Bonjour（法语：你好）。看到今天这间坐满自由党人的房间，�
 不，不，我确实有一些故事。我必须告诉你们一些故事。让我从开始说起。当我第一次当选时，我遇到的最和蔼、体贴、善于倾听并真正在政治世界中参与对话的人就是吉姆·布拉德利。我记得来自反对派（当时是我们）的人过去与政府交谈……
 
 <details><summary>Original English</summary>
+
 also
 
 here
@@ -37690,6 +38211,7 @@ to
 the
 
 government
+
 </details>
 
 <!-- chunk 16/22 -->
@@ -37699,6 +38221,7 @@ government
 当我成为议长时，吉姆是一个臭名昭著的捣乱者。当我坐在主席台上时，我会转向左边的反对派，开始与某人谈论他们的行为。然后我会听到那个粗哑、沙哑的声音从另一边喊出来。我不会转身，我只会说：“布拉德利先生，该停止了。”我会收到纸条。我不知道你们是否知道这一点，但吉姆·布拉德利是一个发明家。吉姆·布拉德利是一个发明家。如果任何人了解吉姆，你就知道这是什么。我要告诉你们那是什么。在旧时代，你们这些现代MPPs（省议员），你们根本不允许把电子产品带进那个地方，直到沃特卢（Waterloo）的某人发明了黑莓手机，因为它是加密的，你不能从中作弊，对吧？布拉德利发明了白莓（Whiteberry）。他记笔记，他有笔记，我知道戴夫（Dave）可能会证实这一点，我要告诉你们的最后一个真正快速的事情是，嗯，我开了布拉德利的一个玩笑。我说我要去拜访他，因为我总是去参加他的亨利公园（Henley Park）聚会，对于知道那件事的人来说，那是很有名的。你去那里，你会得到一个巨大的汉堡包、玉米和玉米棒，每一个在大约100英里半径内的当选官员都在那里向吉姆致敬。他有最重要的客人，沃尔特·罗斯塔纳克（Walter Rostanac），手风琴之王。他赢得了比世界上任何人都多的格莱美奖。无论如何，沃尔特会说：“那是我的人。”如果你知道有一个手风琴演奏者站在你这边，你就赢了。我会去那里，我说：“我要来你的写作聚会，因为我有一个来自健康与安全的投诉。所以，作为议长，我要出来。”我并不是为了那个目的去那里的，但我设置了这个恶作剧。我想去看看并给他颁发一个30周年的奖项。我让鲍勃·尼克松（Bob Nixon）签了字。所以，我们要去那里交付这个。我走进去，他说：“投诉是什么？投诉是什么？”好吧，说实话，他会完成并填补空白。吉姆，这现在将成为公开的，这是不幸的。他是一个囤积狂。那家伙在房间里堆满了箱子，你只能走一条过道才能到达他在选区办公室的办公室。在女王公园（Queens Park）的办公室里，我派了军械官去告诉他，他有六天时间整理房间，否则他就会被赶出去。最后他有了两个房间。他最后有了一个带有相邻房间的房间。所以，他把所有东西都搬到了相邻的房间，还有女王公园的一个巨大保险箱。他有权访问所有东西。我必须告诉你们这一点，他知道每个箱子里有什么。无论哪里写下的任何东西，吉姆都有。但我必须告诉你们我对吉姆的最后评论。他是我见过的最真诚的人。他关心人们。他倾听人们。我们心中有一个空洞，因为我们失去了这样一个关心他的社区和省份的 wonderful 男人。我非常想念他。上帝保佑你，吉姆。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: side
 
  and
@@ -39460,11 +39983,13 @@ Excuse
  a
 
  sec.
+
 </details>
 
 **[Speaker 2]**: 所以，这不仅仅是一种极其尴尬的方式来携带某人的演讲。它确实有一个故事。正如我们稍微谈到的，你们可能会想知道这个文件盒是关于什么的。嗯，有些人称之为银行家盒。你们中的一些人，嗯，我们一些较年轻的观众，嗯，可能会说：“如果你知道，你就知道。”对于其他不知道的人，吉姆·布拉德利以拥有大量箱子而闻名，或者像我喜欢的称呼，布拉德利盒，数量达数百个，存储在女王公园各处，在各个部委办公室，在他家里，嗯，在圣凯瑟琳斯（St. Cathine's）的办公室里。了解吉姆对布拉德利盒的热爱，这确实让我想到了一个我想与你们分享的虚构场景。我们知道，在吉姆的最后日子里，他有一点时间处理他的临终计划。我想象有代表们来找吉姆，向他展示火化后骨灰盒的选择。我可以看到吉姆坐在那里翻阅目录，青铜、银、金骨灰盒，每一个都比上一个更奢华、更昂贵。我可以看到吉姆推开目录，找不到任何符合他要求的东西。沮丧的代表们会说：“好吧，布拉德利先生，我们必须，我们必须有一个容器，当你去世时。”在那一点上，我可以想象吉姆说，我会用我最好的声音说，嗯，我想我有一个解决方案。所以，所以，为了清楚起见，吉姆·布拉德利不在这个盒子里。然而，我确实觉得这是一个错失的机会。吉姆本可以被放在一个布拉德利盒里，并遗赠给他的前工作人员。这样，我们就可以在吉姆死后像生前服务他一样服务他，携带箱子，开车送他去参加像这样的重要活动。所以，这是一个不可否认的事实。嗯，吉姆会非常不喜欢我们今天这样做。在某个地方，他正在，这让他非常不舒服。他很可能在自言自语，或者也许对他的兄弟泰德（Ted）抱怨。他也在评判我的语法，这是他一直在做的事情，实际上在他成为当选官员50多年前，他教授过这门学科。布拉德利先生不会喜欢他的遗产在没有，正如他们在美国职业棒球大联盟中所说，他的书面同意的情况下被讨论。然而，一个人的遗产不是一个可以在一个人准备好或感到舒适时释放的可包含实体。遗产是关于决定。它是关于地方，最重要的是关于人。吉姆·布拉德利的最终遗产是关于人。直到他2025年去世，那个男人确实没有剩下多少其他事情要做。作为一名立法者，他参与了重大决定，使我们的社区更清洁、更绿色，我们的道路和驾驶员更安全。作为一名倡导者，他为那些反复送他到女王公园或区域委员会为他们而战的人们而战。作为一名阿丹（Ardan）体育迷，他见证了斯坦利杯和曼托杯，对所有级别的官员、裁判和裁判抱怨。我还要指出，这不能是一个巧合，即在吉姆去世后不久，两支他绝对热爱的球队，布法罗军刀队（Buffalo Sabres）和多伦多蓝鸟队（Toronto Blue Jays），都成功进入了各自的季后赛。也值得注意的是，一支他绝对讨厌的球队，多伦多枫叶队（Toronto Maple Leafs），未能进入季后赛。我无法决定的一点是，嗯，那个有利的结果是因为吉姆还是尽管有吉姆。五十多年来，吉姆参与了与居民、企业主、家庭成员、利益相关者、陌生人、朋友、讨厌者无数的个人互动，
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: So,
 
  this
@@ -40792,6 +41317,7 @@ strangers,
  friends,
 
  haters,
+
 </details>
 
 <!-- chunk 17/22 -->
@@ -40799,104 +41325,140 @@ strangers,
 **[David Arbuckle and Dave Levak, former staffer and former MPP colleague with James J. Bradley]**: 支持者等等。吉姆总是能迅速意识到的最重要互动之一，就是他与员工之间的互动。多年来，数十乃至数百名曾为吉姆服务的男男女女——无论你们怎么称呼我们，是“布拉德利帮”还是“布拉德利一伙”——其中涌现出了学者、公务员、社会活动家，甚至宗教领袖。也要特别向我们的民选官员卡里姆·巴迪（Kareem Bardi）致敬，他是卡尼党团（Carne Caucus）的成员。每一个曾为吉姆工作过的人，都对这位先生怀有始终不渝的忠诚，并且有着坚定不移的认识：政府关乎人民，而非权力或政治。当我最初被邀请代表“布拉德利团队”发言时，我本想走上台来，给你们讲述一个又一个关于詹姆斯·约瑟夫·布拉德利（James Joseph Bradley），也就是我们喜欢称呼的JJB的生平故事。老实说，我根本不知道从哪里讲起。我为吉姆工作了五年。在某些语境下，这或许显得很长，但请想一想，这大约只占他公共部门职业生涯的9%。不过，你知道，为吉姆工作有点像老鹰乐队（Eagles）的那首歌《加州旅馆》。你知道，你可以随时入住，但你永远无法离开。看，我周六都在这儿为他工作。他已经去世一年半了。我有许多故事，但它们都远远不足以公正地评价他。我认为，成为“布拉德利一伙”的成员，无疑是我一生中最巨大的荣幸。在某种意义上，我们是一个家庭。需要明确的是，吉姆并不是这个家庭的父亲或祖父。吉姆更像是一位叔叔，他在不知情的情况下通过法院获得了我们的监护权，然后让我们在他的生意里干活，因为他认为这样能磨练我们的品格。我们是一个家庭，每个人都在模仿他，既是在调侃，也是在致敬。我们是一个家庭，共享一种共同的语言和共同的经历。我们是一个家庭，每个人都不得不搬运“布拉德利箱子”，驾驶他的别克（Buick）LaSalle或当时他开的任何车，横跨北美洲的一半去参加体育赛事，一路上听着罗伊·奥比森（Roy Orbison）或猫王（Elvis Presley）的歌，而戴西小姐（Miss Daisy）则坐在后座看报纸。我们是一个家庭，因为我们都共享一种共同的公共服务意识。我们是一个家庭，因为我们都受到一位从未自视为导师的人的指点。那就是吉姆。当我第一次听到吉姆去世的消息时，我实际上并没有哭。我实际上也不感到悲伤。这有点令人惊讶，因为我认为自己会对任何稍微带点情感色彩的事情流泪。我和妻子的即时反应——她对此感到非常惊讶——是我笑了，我心中充满了感激。感激从他那里学到了东西，感激他为我提供的职业起点，感激他引领我认识的人和地方。在写下这些文字时，我真正思考并体验到了生命中某种新的感受。这是我生命中第一次，一位重要的人离世，而我实际上并没有感到失去。我想我可以代表我所有的 former 同事说，我们从这位先生那里学到了太多伟大的教训，拥有太多伟大的故事，心中和脑海中储存着太多美好的记忆。吉姆将永远是我们生活中一个恒定的存在，永远，或者至少直到我们离世，他们把我们全都装进“布拉德利箱子”里。所以，我想感谢你们今天给予的机会，让我们向一位伟大的政治家、一位更伟大的人、一位极好的朋友致敬。谢谢大家。
 
 <details><summary>Original English</summary>
+
 **[David Arbuckle and Dave Levak, former staffer and former MPP colleague with James J. Bradley]**: um supporters, etc. One of the most important interactions which Jim will always be very quick to recognize is the one with his staff. From the dozens and dun dozens of men and women who have served Jim over the years, the Bradley Bratz or the Bradley Bunch, whatever you want to call us, has produced academics, public servants, social activists, uh even religious leaders. Also give a shout out to uh to our elected official Kareem Bardi who uh is a member of the Carne Caucus. Everyone who has worked for Jim carries an unin uninterrupted loyalty to the man and an uncompromised understanding that government is about people, not power or politics. When I was originally asked to speak on behalf of the Bradley crew, I wanted I wanted to come up here and regail you with story after story about the life and times of James Joseph Bradley or JJB as we like to call him. To be honest you with you, I would actually have no idea where to start. I worked for Jim for five years. Um, which might seem like a a long time in in some context, but think about it. It's it's like 9% of his public sector career. Uh although you know working for Jim is kind of like uh the Eagle song Hotel California. You know you know you you you're free to check in anytime or you big you can never leave. Look I'm here on a Saturday working for him already. He's been gone for a year and a half. I have stories but they would just not come close to give doing him justice. Um I would say being a member of uh the Bradley Bunch has easily been the greatest privilege of my life. We are in most sense of the word family. And just to be clear, Jim is not the father or the grandfather of the family. Jim was more like the uncle who unknowingly received custody of us through the courts and then put us to work in his business because he thought it would build character. We are family that all do an impression of him both mocking and paying tribute. We are family that all share a common language and a shared experience. We are a family that have all had the had to carry Bradley boxes, drive his Buick, Lasaber or whatever boat he was driving at the time halfway across North America for sporting events, listening to Roy Orbison or Elvis Presley, all the while while Miss Daisy sat in the back reading newspapers. We are family who all share a common public service sensibility. We are family because we are all mentored by someone who never once considered himself a mentor. That was Jim. When I first heard of Jim's passing, I actually didn't cry. Uh, and I actually wasn't sad. Um, which is a bit surprising because I I consider I cry of most things that are even remotely emotional. My immediate reaction and my wife was very surprised at this is I smiled and I was just full filled with gratitude. grateful for having learned from him, grateful for the places or grateful for the career start that he gave me, grateful for the people and places he led me to. And in writing this, I I really sort of thought and experienced something uh new in my life. It is the first time someone important in my life has passed away and I don't actually feel a loss. I think I can speak to all my for all my former uh colleagues when I can say that we have so many great lessons learned so many great lessons from the man. great stories, great memories stored in our hearts and stored in our minds. The gym will remain a constant presence is in our life forever or at least until we pass away and they put us all in Bradley boxes. So, I'd like you to thank you for the opportunity today to honor um and pay tribute to a great politician, an even greater person, and a tremendous friend. Thank you. David Arbuckle and Dave Levak, former staffer and former MPP colleague with James J. Bradley.
+
 </details>
 
 >> 41年。哦，
 
 <details><summary>Original English</summary>
+
 >> 41 years. Oh,
+
 </details>
 
 >> 戴夫·莱瓦克（Dave Levak）又回来了。等一下。
 
 <details><summary>Original English</summary>
+
 >> Dave Levak's back at it. Hang on.
+
 </details>
 
 >> 吉姆在美国的影响力有多大。
 
 <details><summary>Original English</summary>
+
 >> How influential Jim is in the United States.
+
 </details>
 
 >> 我们，我，我召集了一群家伙，我们说，然后我说：“好吧，我们要去看一场布法罗军刀队（Buffalo Sabres）的比赛。”于是，我们去看了一场布法罗军刀队的比赛，在节间休息时，他们为季票持有者设有一个特别区域，并为所有他们的客人提供免费的自助餐。我们不知道这一点。所以，我们走进去开始往盘子里夹菜，直到终于有人走过来对我们说：“你们在干什么？你们的票呢？”嗯，那个家伙还没到那里去设置好。所以，我们提前溜进去，填满了盘子，然后我看着那个家伙，我说：“嗯，吉姆·布拉德利派我们来的。”然后那个家伙说：“请这边走。这是布拉德利先生的桌子。”布拉德利先生的桌子。于是那个家伙走过来，他说：“布拉德利先生在哪里？”嗯，嗯，他很快就会来。然后吉姆·布拉德利走了进来，他的桌子坐满了人，他说：“那些家伙是谁？”不用说，当他最终看到我时，他说：“哦，哦，他们是我的人。”所以，我们从吉姆·布拉德利那里在美国白吃了一顿饭。我想，如果你是前立法会议长，他们不能轻易宣布你发言无效，而且你也不被允许对这一点进行附议或评论。
 
 <details><summary>Original English</summary>
+
 >> We I I got a bunch of guys together and we said and I said, "Well, we're going to go to a Buffalo Sabres game." So, we went to a Buffalo Sabres game and in between periods there's a special place that they have for seasons ticket holders and they put on a free buffet for all of their people. We didn't know that. So, we went in and started filling our plates until somebody finally came up to us and said, "What are you guys doing? Where's your ticket?" Well, the guy wasn't there to set up yet. So, we snuck early, got in, filled our plates, and then I looked at the guy and I said, "Um, Jim Bradley sent us And the guy said, "Right this way. This is Mr. Bradley's table." Mr. Bradley's table. So the guy comes up and he goes, "Where's Mr. Bradley?" Well, well, he'll be here soon. And in walks Jim Bradley and his tables full and he goes, "Who are those guys?" Needless to say, when he finally saw me, he said, "Oh, oh, they're with me." So we got a free meal out of Jim Bradley in the United States. I I guess if you're the former speaker of the legislature, they can't very well rule you out of order and you're not allowed to second comment on that.
+
 </details>
 
 >> 你自己可以做出那些裁决，
 
 <details><summary>Original English</summary>
+
 >> You get to make those rulings yourself,
+
 </details>
 
 >> 我想。所以，嗯，只是为了让大家知道，我们在多伦多会议中心（Metro Toronto Convention Center）。约翰·迈克尔·麦克拉（John Michael McGrath），史蒂夫·帕辛（Steve Pacin）。今天这里是一个安大略省政治特别节目。自由党将在大约10到15分钟后加冕他们的新领袖。我们还有安大略省自由党临时领袖约翰·弗雷泽（John Fraser）的最后一次演讲，然后理论上我们将在那之后得到首轮投票结果。让我们回到现场。
 
 <details><summary>Original English</summary>
+
 >> I guess. So, uh, just to let everybody know, we're at the Metro Toronto Convention Center. John Michael McGrath, Steve Pacin. It's an onpoly politics special here today. The Liberals are going to crown their new leader in about 10 or 15 minutes. We have one more speech from the interim leader of the Ontario Liberals, John Fraser, and then theoretically we are getting first ballot results after that. Let's go back to the floor.
+
 </details>
 
 >> 今天在这里庆祝他。
 
 <details><summary>Original English</summary>
+
 >> Celebrate him here today.
+
 </details>
 
 >> 但吉姆在他职业生涯的大部分时间里也是一位激烈的反对派批评者，就像我们的下一位演讲者一样。阿德尔·沙姆吉博士（Dr. Adel Shamji）于2022年首次当选，成为东黎明谷（Dawn Valley East）的省议会议员。自加入我们的党团以来，他已成为安大略省医疗改革领域的主要声音。他是福特政府（Ford government）在可负担住房方面失败的直言不讳的批评者，最近，他还站出来反对西尔维娅·琼斯（Sylvia Jones）拒绝为癌症患者提供救命国际疗法这一决定。福特省长……沙姆吉。请加入我们，热烈欢迎阿德尔·沙姆吉议员（MP Adil Shamanji）。
 
 <details><summary>Original English</summary>
+
 >> But Jim was also a fierce opposition critic for much of his career, just like our next speaker. Dr. Adel Shamji was first elected in 2022 as a member of provincial parliament for Dawn Valley East. Since joining our caucus, he has become the leading voice on healthcare reform across Ontario. He's an outspoken critic of the Ford government's failures on affordable housing, and most recently, he has stood up to Sylvia Jones's decision to reject lifesaving international therapies for cancer patients. Governor Fordut Shamji. Please join us in giving a warm welcome to M P Adil Shamanji.
+
 </details>
 
 对于每一个复杂的问题，都有一个听起来清晰简单但却是错误的答案。这是安大略省省长所玩的一个沙盒游戏。担心交通？建一条隧道。担心教育？任命一个督学。提出新奇支票？剪彩？用自我宣传的广告轰炸媒体。阿尔·弗朗斯（Al France）。通过篡改一些法语来换台。但事情是这样的。安大略省不是省长的沙盒。我们省份的状况，不是一个可以玩的游戏。因为在任何一个夜晚，在我们这个伟大的省份里，超过2000人在我们医院的走廊、储物间和浴室里接受护理。数百万人没有家庭医生。还有数百万人有家庭医生，但当他们打电话预约时，被告知如果想尽快看病，就去急诊室或去步行诊所。护士正在被裁减。医院处于赤字状态。居家护理一片混乱。我们甚至还没有触及学校和大学，这实际上可能是我们省长一生中唯一一次得分超过90%的地方。在我们省内的每一个教育工会都被迫投票支持高达98%的罢工授权这一惊人失败之后。让我告诉你们，那些教育工作者正在给我们发出警告。他们告诉我们，我们的学校面临数十亿美元的延迟维护。他们说，我们的班级规模太大，我们的有特殊需要的孩子经常被要求待在家里，因为没有足够的员工来照顾他们。我们的学院和大学，就像我们的医院一样，获得的资金在全国处于最低水平。与此同时，学生援助已经被掏空，教职员工正在被解雇，私营部门的不良行为者正在欺骗道格·福特（Doug Ford）。
 
 <details><summary>Original English</summary>
+
 For every complex problem, there is an answer that sounds clear and simple. but is wrong. This is a sandbox that Ontario's premier plays in. Concerned about traffic? Build a tunnel. Worried about education? Appoint a supervisor. Present novelty checks? Cut ribbons? Carpet bomb the media with self-promotional ads. A Al France. Change the channel by butchering some French. But here's the thing. Ontario isn't the premier sandbox. And the state of our province, it's not a game to play. Because on any given night, over 2,000 people in our great province get their care in the hallways, closets, and bathrooms of our hospitals. Millions don't have a family doctor. Millions more have one, but when they call for an appointment, they get told to go to emerge or go to a walk-in clinic if they want to get seen quickly. Nurses are being cut. Hospitals are in deficit. Home care is in shambles. And we haven't even touched on schools and universities, which may in fact be the only place that our premier has ever scored a mark above 90% in his life. after achieving the remarkable failure of forcing every education union in our in our province to vote for a strike mandate of up to 98%. Let me tell you something, those educators, they're giving us a warning. They're telling us that our schools face billions of dollars in deferred maintenance. They're saying that our class sizes are too big, that our children with special needs, are routinely being told to stay home because there aren't enough staff to look after them. Our colleges and universities, like our hospitals, are funded at the lowest rate in the country. And meanwhile, student assistance has now been eviscerated, faculty are being fired, and bad actors in the private sector are scamming Doug Ford.
+
 </details>
 
 现在情况并非一直如此。安大略省从不缺乏有想象力去做非凡事情的人。因为在安大略省，我们发现了胰岛素和干细胞。我们发明了心脏起搏器和IMAX。我们创造了加拿大臂（Canada arm）和CANDU核反应堆。这一切之所以可能，是因为我们是一个深切关怀人民的省份。深切关怀人民的……
 
 <details><summary>Original English</summary>
+
 Now, it hasn't always been like this. Ontario has never been short of the people with the imagination to do extraordinary things. Because in Ontario, we discovered insulin and stem cells. We invented pacemakers and IMAX. We created the Canada arm and the can do nuclear reactor. That has all been possible because we are a province that cares deeply about people. people who care deeply
+
 </details>
 
 <!-- chunk 18/22 -->
 
 **[Adal Shamji]**: 关于医疗保健和教育。这就是为什么在我们伟大的省份，几十年来，我们一直能够释放每一个男人、女人和孩子的个人潜能。这就是你们所有人都在这里，也是我在这里的原因。我的故事和你们中的许多人相似。我的父母作为移民来到这里。我们最初住在我叔叔家的地下室。后来我们搬进了一间租来的房子，然后买了一栋自己的房子。我有自己的医生。相信这一点。那种认识我的医生。那种在给出建议的同时也给我发棒棒糖的医生。我上了公立学校，那里的老师相信我，为我争取。我仍然记得他们的名字。约翰逊小姐，斯特劳德先生，鲁埃特夫人。我记得他们就像昨天一样，因为他们在我身上看到了我自己看不到的潜力。因此，多亏了他们，像我这样一个来自移民家庭的孩子，凭借奖学金进入了大学，通过OSIP，通过OSAP上了医学院，并开始通过在山洞庇护所、ERS和原住民社区、在北极地区，甚至通过成为MPP来回馈社会。就像你们中的许多人一样，我是安大略省公共医疗保健和安大略省公共教育的产物。这就是安大略省的承诺，一个正在越来越难以企及的承诺。但这就是我们在这里的原因，我们，安大略省自由党人。看，我于2022年当选，说实话，这意味着反对派是我唯一知道的世界。但我要告诉你们，安大略省自由党人，无论我们处于什么位置，我们永远不会是一个反对党。我们是，并且永远将是，一个提出方案、理念、希望、乐观和灵感的政党。我们将永远是倡导医疗保健和教育的政党。这就是为什么我们是第一个起草计划，到2029年为每个安大略省居民提供初级医疗保健，然后道格·福特抄袭了它。这就是为什么我们推动恢复安大略省家庭护理的承诺。这就是为什么我们在提出解决网络赌博问题的方案方面走在前列。这就是为什么我们是唯一一个拥有计划来照顾那些照顾我们的人的政党，通过医疗保健工作者留任计划。该计划得到了OBSU、ONA、安大略省医院工会委员会、QP、RPN和Uniform的支持，最重要的是，得到了基层医疗保健工作者的支持。让我们明确一点，我们将永远不会停止尽我们的一份力量来捍卫和维护《加拿大卫生法》。如果医疗保健保护了我们体面生活的能力，那么教育就保护了我们拥有可能性的能力。这就是为什么我们呼吁在学校中增加10,000多名教育工作者，以便我们可以缩小班级规模，并为最需要帮助的孩子提供专门的支持。这就是为什么我们希望我们的学校得到修缮，并且父母的声音得到恢复，而不是被从女王公园控制的督学推翻。这就是为什么我们坚持不懈地呼吁省长尽快修复OSAP。这就是为什么我们需要他恢复学生助学金，并取消那些惩罚学生并使善意行事的机构陷入瘫痪的一刀切法令。你们中的许多人会注意到，我们的立法机构今年只会召开一个痛苦地短暂的14周。之所以这么短，是因为道格知道，保守派与我们对坐的每一个时刻，安大略省居民都在目睹一场价值观的较量。对他来说，这是一个可怕的想法，因为我们珍视的价值观超越了他吃冰棍或在新闻发布会上倒出一瓶威士忌时创造的短暂 spectacle。希望，我们提供的东西，对于那些依靠恐惧来 clinging 权力的人来说是危险的，这就是为什么我们在医疗保健和教育方面的可信度如此重要。我们相信，你在生活中的起点不应决定你在生活中的终点。我们相信，每一代人应该继承前一代人的机会，加上一个更光明未来的可能性。我们相信，通过在一边是鲁莽的削减，另一边是鲁莽的支出之间找到一个平衡的中间地带，我们可以到达那里。这就是为什么我们是，一直将是，并且永远将是，一个提升、庆祝和倡导医疗保健、教育和无限可能性梦想的政党。但我们最大的希望理由实际上是这个房间里的所有人，就像那位年轻杂货店店员，他一路晋升成为我们党的领袖。站起来，约翰。站起来。就像现在在我们面前的四位领导候选人，迪伦、李、斯蒂芬妮和纳夫，他们并非含着金汤匙出生，却成为了我们的政治领袖、我们的医疗保健英雄和我们毫不歉意的自由党人。是坐在他们身后的团队，是安大略省每个角落的自由党人，知道 spectacle 和修辞不能替代现实。那些每天早上醒来都在问他们能为改善我们的医疗保健、加强我们的学校、使我们的社区更具包容性做些什么的自由党人。安大略省的承诺从来不是关于我们能为少数特权阶层做什么。它始终是关于当我们给每个人一个公平的机会时，我们能共同实现什么。这是值得为之奋斗的。一个更好的安大略省的承诺不仅是可能的。它就在我们的触手可及。但它不会偶然发生。它不会通过 spectacle、口号或对复杂问题的简单答案而发生。但如果我们相信，因为我相信有比我们自身更伟大的东西，它就会发生。因为我们有勇气梦想更大，想象一个我们可以引以为傲的医疗保健和教育体系。它会发生，因为安大略省自由党人有决心为之奋斗。我们有理念。我们有人才。片刻之后，我意识到我正在阻碍你们。片刻之后，我们将有一位新领袖。无论是四位杰出候选人中的哪一位，我知道他们中的每一位都会比道格·福特成为更好的省长。我知道他们中的每一位都会提升安大略省自由党人珍视的价值观和事业。我知道他们中的每一位都会提供我们应得的医疗保健和教育。我知道他们中的每一位都会确保我们仍然是希望、理念和光明未来的政党。因此，安大略省故事的下一章将在片刻之后随着一位新领袖的开始而展开，我们将一起确保这个故事是一个值得生活、值得相信的故事。谢谢。阿达尔·沙姆吉，东谷地区的MPP。
 <details><summary>Original English</summary>
+
 **[Adal Shamji]**: about health care and education. And this is why for decades in our great province, we have been able to unleash the individual potential of every man, woman, and child. And that's that's why all of you are here, and that's why I'm here, too. My story is like many of yours. My parents were here as immigrants. We started out living in the basement of my uncle's home. We moved into a rental and then bought a home. I had my own doctor. Believe that. The kind who knew me. The kind who dispensed the lollipop at the same time he dispensed his advice. I attended public school where my teachers believed in me and they fought for me. I still remember the names. Miss Johnson, Mr. Straoud, Madame Roueter. I remember them like yesterday because they saw potential in me that I didn't see in myself. And so because of them, a kid like me from immigrant parents got into university on a scholarship, went to medical school with OSIP with OSAP and began giving back by practicing medicine in shelters and ERS and indigenous communities and in the Arctic and even by becoming an MPP. Just like so many of you, I'm the product of Ontario's public health care and Ontario's public education. And that's the promise of Ontario, a prom that is slipping farther and farther out of reach. But that is the reason that we are here, us, Ontario's Liberals. Now, look, I was elected in 2022, which truthfully means being in opposition is the only world that I've ever known. But I'll tell you this, Ontario's Liberals, no matter what position we hold, we will never be a party of opposition. We are and always will be a party of proposition, of ideas, of hope, of optimism, and of inspiration. We will always be the party that champions health care and education. This is why we were the first to draft a plan to to deliver primary care for every Ontarian by 2029 and then Doug Ford copied it. It's why we've pushed to restore the promise of Ontario's home care. It's why we've led the way in proposing solutions to combat online gambling. It's why we're the only party with the plan to look after the people who look after us with the healthcare worker retention plan. backed by OBSU, ONA, Ontario CO uh Council of Hospital Unions, QP, we RPN and Uniform, and most importantly, rank and file healthcare workers. And let's be clear on one thing, we will never ever stop doing our part to defend and uphold the Canada Health Act. If health care protects our ability to live with dignity, then education protects our ability to live with possibility. It's why we call for over 10,000 more educators in our schools so we can reduce class sizes and provide specialized supports to the kids who need it most. It's why we want our schools repaired and for the voices of our parents to be restored rather than being overruled by supervisors controlled from Queens Park. It's why we've been relentless in calling for the premier to fix OSAP ASAP. And it's why we need him to restore student grants and remove the blanket decrees that punish students and paralyze institutions acting in good faith. Now, many of you will notice that our legisl legislature will sit for a painfully brief 14 weeks this year. It's this short because Doug knows that for every single moment the conservatives sit across from us, Ontarians are watching a contest of values unfold. And that's a terrifying thought to him because the values we hold dear endure beyond the fleeting spectacle he creates when he eats an ice cream bar or pours out a bottle of whiskey in the middle of a press conference. Hope, that thing we offer, is dangerous to those who depend on fear to cling to power, which is why our credibility in healthcare and education is so important. We believe that where you start in life should not determine where you end up in life. We believe that every generation should inherit the opportunities of the one before it plus the possibility of a brighter future. And we believe that getting there, we can get there by finding a balanced middle ground between reckless cuts on one side and reckless spending on the other. And this is why we are, always have been, and always will be a party that elevates, celebrates, and champions healthcare, education, and the dream of infinite possibilities. But our greatest reason for hope is actually all of the people in this room, like the young grocery clerk who rose through the ranks to become the leader of our party. Stand up, John. Stand up. like the four leadership candidates before us now, Dylan, Lee, Stephanie, and Nav, who were not born with a silver spoon in their mouths, who have become our political leaders, our healthcare heroes, and our unapologetic liberals. It's the team sitting behind them and it's the Ontario Liberals in every corner of this province who know that spectacle and rhetoric are no substitute for reality. The Liberals who wake up every morning asking what they can do to make our health care better, make our schools stronger, and our communities more accessible. The promise of Ontario has never been about what we can do for a privileged few. It's always been about what we can achieve together when we give everyone a fair chance. And that is worth fighting for. The promise of a better Ontario isn't just possible. It's within our reach. But it will not happen by accident. It won't happen through spectacle, slogans, or simple answers to complex problems. But it will happen if we believe because we believe that there is something greater than ourselves. Because we have the courage to dream bigger and imagine a health care and education system we can be proud of. And it will happen because Ontario Liberals have the conviction to fight for it. We've got the ideas. We've got the people. And in moments, I realize I'm holding you back from that. In moments, we'll have a new leader. Whichever of the four brilliant candidates it is, I know that each of them will make a better premier than Doug Ford. I know that each of them I know that each of them will elevate the values and causes that Ontario's Liberals hold dear. That each of them will deliver health care and education that we deserve. And that each of them will make sure that we remain the party of hope, ideas, and a bright future. And so the next chapter of Ontario's story starts in just a few moments with a new leader and together we're all going to make sure that that story is one worth living with worth believing in. Thanks Adal Shamji the MPPP for Dawn Valley East.
+
 </details>
 
 **[Host]**: 屋里还有几个人。我们距离得到一些首轮投票结果大约还有10、15，也许20分钟。也许他们在这里落后了半小时，今天每个上台的人都在远远超过他们的时间。
 <details><summary>Original English</summary>
+
 **[Host]**: Couple of terms in the house. We are about 10 15 maybe 20 minutes away from getting some first ballot results. Maybe they're running half an hour behind schedule here and everybody going up to the podium today is blowing right past their
+
 </details>
 
 >> 很多时候。
 <details><summary>Original English</summary>
+
 >> a lot of times.
+
 </details>
 
 >> 很多时候。是的。似乎没人关心，但，嗯，不管怎样。
 <details><summary>Original English</summary>
+
 >> A lot of times. Yeah. Nobody seems to care about it, but uh whatever.
+
 </details>
 
 >> 是的。你知道，阿德尔·沙姆吉，当然，在上一次领导选举中曾短暂参选。他早早退出了那次选举。最终支持了邦妮·克罗米，但，你知道，他在公共演讲方面做了工作，作为一名MPP，他一直是个努力工作者。所以，显然，你知道，我认为明显的猜测是，在下届自由党政府中担任卫生批评家，那类事情。
 <details><summary>Original English</summary>
+
 >> Yeah. You know, Adidel Shamji, of course, uh was briefly in the leadership race last time around. Uh dropped out of that race early. Uh ended up backing Bonnie Crombi, but still, you know, has has worked uh on both public speaking, has been a hard worker as an MPP. So clearly somebody who you know I think the obvious speculation would be like health critic in the next liberal government that kind of thing.
+
 </details>
 
 >> 我们今天还没有听到声音的那个人，我们现在就会听到，那就是那个在自由党过去十年中三次领导层更迭中担任临时领袖的人。那是约翰·弗雷泽。回到现场。约翰·弗雷泽。在他作为党领袖的最后一次演讲之前，我们为你和他准备了一个惊喜。在我们邀请约翰上台之前，他的妻子琳达想分享她对约翰为她、为我们的党、为渥太华南选区选民以及为所有安大略省居民所做之事的感想。所以，请加入我们，欢迎琳达·胡珀。
 <details><summary>Original English</summary>
+
 >> The one person we have not heard from today we are going to hear from now and that is the guy who's been the interim leader of the Liberal party three times as they have had leaders defeated over the last decade. That's John Fraser. Back to the floor. John Fraser. And before his final speech as party leader, we have a surprise for you and for him. Before we invite John on stage, his wife Linda would like to share reflections on what Jon has done for her, our party, and the constituents of Ottawa South and for all Ontarians. So, please join us in welcoming Linda Hooper.
+
 </details>
 
 **[Linda Hooper]**: 下午好，安大略省自由党人。我叫琳达·胡珀，我是安大略省自由党断断续续的临时第一夫人。我来到这里，是为了介绍这位永恒的临时领袖，我的丈夫，约翰·弗雷泽。我意识到，在加拿大，配偶并不被称为第一夫人。然而，安大略省自由党有一些典范的配偶，我毫不怀疑新领袖将有一位同样支持的配偶伙伴。我牢记那句格言：要真诚，要简短。
 <details><summary>Original English</summary>
+
 **[Linda Hooper]**: Good afternoon, Ontario Liberals. My name is Linda Hooper and I am the intermittent interim first lady of the Ontario Liberal Party. I am here to introduce the perpetual interim leader, my husband, John Fraser. I realize that spouses in Canada spouses are not referred to as firsts. However, the Ontario Liberal Party has had some exemplary exemplary for spouses and I have no doubt that the new leader will have an equally supportive SP partner. I am mindful of the adage be sincere, be brief
+
 </details>
 
 <!-- chunk 19/22 -->
@@ -43846,6 +44408,7 @@ avu
 一个
 
 <details><summary>Original English</summary>
+
 and
 
 be
@@ -46897,6 +47460,7 @@ than
 just
 
 a
+
 </details>
 
 <!-- chunk 20/22 -->
@@ -46904,6 +47468,7 @@ a
 **[Speaker 1]**: 这种感觉……它是一块肌肉，需要得到锻炼。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: feeling.
 
 It's
@@ -46923,11 +47488,13 @@ to
 be
 
 exercised.
+
 </details>
 
 **[Speaker 1]**: 当时我在康科登（Concordia）的犁地比赛现场，我们在EB农场。嗯，那真是一个充满魔力的时刻。我有点偏离稿子了，把提词器操作员搞疯了。他在干什么？但我当时在一个房间里，嗯，我们是在一个谷仓里。大约有40个人在那里，当时是黄昏，那种感觉……它感觉与众不同。我不知道为什么，但确实如此。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So
 
 I
@@ -47095,11 +47662,13 @@ but
 it
 
 did.
+
 </details>
 
 **[Speaker 1]**: 我想，我们的故事，自由党的故事，就是始于这样一个地方——安大略省西南部，农民们在谷仓里聚集，你知道，人们……那是我们的根源，对吧？我们的故事就是这样开始的。提词器操作员，你可以继续了，好的，谢谢。人们聚在一起，谈论他们的家庭，以及他们想要为安大略省构建的未来。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 I
@@ -47229,11 +47798,13 @@ build
 for
 
 Ontario
+
 </details>
 
 **[Speaker 1]**: 169年，我们的党已经团结了169年。想想在这段时间里发生了多少变化。这个省已经成长壮大。新一代人加入了我们。我们的理念受到了挑战、辩论和更新。我们经历了衰退、萧条、战争、伟大的胜利和令人谦卑的失败。而在这一切之中，人们继续将他们的时间和心血奉献给这个党。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: for
 
 169
@@ -47367,11 +47938,13 @@ to
 this
 
 party.
+
 </details>
 
 **[Speaker 1]**: 站在康科登，我想到了那些帮助建设我们社区的农民。我想到了那份工作所需的耐心、关怀，以及在事情艰难、仍有工作要做时继续前行的意愿。我在我们的党员身上看到了这些品质。你们关心这个党。你们不断为社区挺身而出，因为我们身上没有退缩，就像农民一样，因为利害关系实在太重要了。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Standing
 
 there
@@ -47525,11 +48098,13 @@ way
 too
 
 important.
+
 </details>
 
 **[Speaker 1]**: 安大略省各地有需要我们的人。那些努力工作、照顾家庭，却在疑惑为什么生活感觉比应该的要艰难得多的人。那些等待护理时间过长的人。那些担心自己是否能在成长的社区里负担得起未来的人。学生们看到他们指望的支持被夺走。这个政府做出的决定正在伤害诚实、勤劳的人。他们理应拥有一个知道有人在倾听的政府。他们理应拥有一个理解自己对他们所负责任的政府。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: There
 
 are
@@ -47721,11 +48296,13 @@ has
 to
 
 them.
+
 </details>
 
 **[Speaker 1]**: 这让我想起了一个我思考过许多次的时刻。抱歉，又让提词器操作员为难了。嗯，我会告诉你们什么时候开始。嗯，那是2018年，你们中有些人已经听过这个故事了，但那是选举日。我很疲惫。情况看起来不太好。嗯，我敲了这扇门，一位女士开了门。她递给我一个婴儿，那个婴儿最多只有三个月大。那个婴儿非常漂亮。我想他们给她修了眉毛，还有卷曲的睫毛和深色卷发，我现在就像当时一样，开始哽咽，嗯，因为我累了。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 this
@@ -47959,11 +48536,13 @@ because
 I'm
 
 tired.
+
 </details>
 
 **[Speaker 1]**: 然后我意识到，她把她生命中最重要的东西，在那一刻，无声地交到了我的怀里。我想，一切都会好起来的。无论发生什么，如果人们把生命中最重要的东西托付给我，我想我会没事的。你们知道吗？在座的每一位，这就是我们的责任。我们有责任尊重这种信任。当我们为那些感到被遗忘的人挺身而出时，我们承载着这份责任。当我们做出将影响一个我们永远不会见到的家庭的决定时，我们承载着这份责任。我们的新领导人也将承载这份责任。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 then
@@ -48187,11 +48766,13 @@ that
 responsibility,
 
 too.
+
 </details>
 
 **[Speaker 1]**: 致每一位领导候选人，谢谢你们。你们在这场比赛中投入了太多自己。你们走遍了全省，倾听我们党员的声音，并为你们想要构建的未来提出了主张。我知道这需要多少时间和精力。我也知道这对你们的家人、朋友、工作人员和志愿者要求很高。感谢你们所有人。我想……我注视着你们每一个人。是的。为家人们欢呼吧，伙计们。欢呼吧。这很难。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 to
@@ -48377,11 +48958,13 @@ up.
 It's
 
 hard.
+
 </details>
 
 **[Speaker 1]**: 所以，我目睹了你们每个人在这场竞选中的成长，你们每个人都为这场对话带来了重要的东西。你们把人们带入了这个党。你们鼓励党员参与进来，你们建立了我们的党。无论今天的结果如何，我希望你们知道，我为你们中的每一个人感到骄傲。因为你们的工作以及你们团队的工作，我们的党为接下来的事情做好了正确的准备。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So,
 
 I've
@@ -48545,11 +49128,13 @@ what
 comes
 
 next.
+
 </details>
 
 **[Speaker 1]**: 致这个党里的年轻人，我想对你们说些什么。你们选择将你们的时间、精力奉献给自由党，是因为你们相信你们的声音能带来改变。你们是对的。我们需要你们的想法。我们需要你们挑战我们。我们需要你们在做出决定时坐在桌前。这个党已经存在了169年，因为每一代人都在其中找到了自己的位置。现在轮到你们帮助塑造它将变成什么样子了。谢谢。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 to
@@ -48741,11 +49326,13 @@ becomes.
 Thank
 
 you.
+
 </details>
 
 **[Speaker 1]**: 几分钟后，我们将宣布领导权竞选的结果。你们中有些人会庆祝，有些人会失望。当你为某事和某个你相信的人如此努力工作时，这是自然的。花点时间，想想那些站在你身边的人。想想这段旅程。为你们共同取得的成就感到骄傲。然后，让我们再次为彼此腾出空间。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: In
 
 a
@@ -48881,11 +49468,13 @@ each
 other
 
 again.
+
 </details>
 
 **[Speaker 1]**: 我们在这场竞选中进行的对话，你们提出的想法，都很重要。你们结下的友谊也很重要，让我们把它们带入未来的工作中。我们的新……我们的新领导人将需要这个党、每一场竞选、每一个选区协会、每一代人的力量。他们需要那些努力工作、诚实说话、彼此倾听并齐心协力的人。我知道他们可以依靠你们，也可以依靠我。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: The
 
 conversations
@@ -49043,11 +49632,13 @@ count
 on
 
 me.
+
 </details>
 
 **[Speaker 1]**: 致我们的新领导人，我想让你知道，将这份责任交给你是一种荣幸。也有一点如释重负。嗯，抱歉，我不得不这么说，各位。你们正在继承……你们正在继承一个有着悠久历史和充满热心的党。一个充满深切关心安大略省和彼此的人的党。一个相信我们有责任让这个省变得比我们发现时更好的党。你们不会独自完成这一切。看看这个房间。这些就是将与你们并肩站立的人。他们会带来他们的想法，付出他们的时间，告诉你们他们的真相。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And
 
 to
@@ -49281,11 +49872,13 @@ you
 their
 
 truth.
+
 </details>
 
 **[Speaker 1]**: 致这个党的每一位成员，谢谢你们对我的信任。谢谢你们的善意、友谊，以及对我们共同能做到的事情的信念。我为这个党感到骄傲。我为这个房间里的人感到骄傲。我准备好与我们的新领导人并肩站立，开始工作。我们有需要倾听的人，有需要服务的社区，有要共同构建的未来。我们身上没有退缩。谢谢。谢谢。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: To
 
 every
@@ -49447,11 +50040,13 @@ Thank
 you.
 
 Merci.
+
 </details>
 
 **[Speaker 1]**: 当凯瑟琳·温（Kathleen Wynne）在2018年落败时，这个党让约翰·弗雷泽（John Fraser）担任议会领袖。当史蒂文·德卢卡（Steven Deluca）在2020年、2022年无法赢得席位时，约翰·弗雷泽被任命为临时领袖。同样，当邦妮·格罗姆比（Bonnie Grombie）在2025年未能成功时，约翰·弗雷泽再次被任命为临时领袖。这个房间里对这个人充满了喜爱。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: When
 
 Kathleen
@@ -49577,11 +50172,13 @@ for
 this
 
 guy.
+
 </details>
 
 >> 是的。你知道，他显然服务了很长一段时间。我想我们几周前在节目上开玩笑说，他担任领袖的时间比一些正式领袖还要长。而且，坦率地说，这个党本可以做得更糟。你能感觉到房间里的气氛。人们对他为党所做的工作、他为党做的出色工作感激不尽。
 
 <details><summary>Original English</summary>
+
 >> Yeah.
 
 You
@@ -49745,11 +50342,13 @@ for
 the
 
 party.
+
 </details>
 
 >> 他可能还没结束呢。
 
 <details><summary>Original English</summary>
+
 >> he
 
 might
@@ -49761,11 +50360,13 @@ be
 done
 
 yet.
+
 </details>
 
 >> 嗯，这很有趣。我刚才在想，他现在担任的职位，可能不是下一次选举结束后他想继续担任的职位。
 
 <details><summary>Original English</summary>
+
 >> Well,
 
 it's
@@ -49821,17 +50422,21 @@ is
 over
 
 again.
+
 </details>
 
 >> 不，
 
 <details><summary>Original English</summary>
+
 >> No,
+
 </details>
 
 >> 因为那意味着自由党表现还不错。
 
 <details><summary>Original English</summary>
+
 >> because
 
 that
@@ -49849,17 +50454,21 @@ did
 reasonably
 
 well.
+
 </details>
 
 >> 是的。
 
 <details><summary>Original English</summary>
+
 >> Yes.
+
 </details>
 
 >> 嗯，好的。我们正在运行。实际上，不是我们，是他们。他们现在落后日程大约40分钟。根据我们得到的日程安排，在临时领袖发言之后，他刚刚发完言，我们本应让首席返回官员和领导权主席上台，给我们第一轮的计票结果。
 
 <details><summary>Original English</summary>
+
 >> Um,
 
 okay.
@@ -49999,11 +50608,13 @@ first
 ballot
 
 results.
+
 </details>
 
 >> 所以，让我们去现场看看。
 
 <details><summary>Original English</summary>
+
 >> So,
 
 let's
@@ -50021,11 +50632,13 @@ and
 find
 
 out.
+
 </details>
 
 >> 来自2026年安大略自由党领导权竞选主席的发言，M P M P M P
 
 <details><summary>Original English</summary>
+
 >> Hearing
 
 from
@@ -50047,239 +50660,331 @@ Liberal
 Leadership,
 
 M P M P M P
+
 </details>
 
 <!-- chunk 21/22 -->
 
 **[M P M P M P M P M P M P M P]**: 乔纳森（Jonathan）和首席返回官员（Chief Returning Officer）比阿特丽斯·凯勒·拉富尔（Beatrice Keller Rafool）即将带着我们所有人都焦急等待的结果登场。所以，请大家不要离开，留在座位上。乔纳森和比阿特丽斯马上就会上来。
 <details><summary>Original English</summary>
+
 **[M P M P M P M P M P M P M P M P]**: Jonathan and the Chief Returning Officer Beatrice Keller Rafool with the results that I know we have all anxiously been waiting for. So, please don't go anywhere. Stay in your seats. Jonathan and Beatric will be up in just a moment.
+
 </details>
 
 **[>>]**: 好吧，这很有趣。
 <details><summary>Original English</summary>
+
 **[>>]**: Okay, that's interesting.
+
 </details>
 
 **[>>]**: 是的，
 <details><summary>Original English</summary>
+
 **[>>]**: Yes,
+
 </details>
 
 **[>>]**: 我们在这里已经四个半小时了。我们已经在直播三个半小时左右了，
 <details><summary>Original English</summary>
+
 **[>>]**: we've been here, you and I have been here for 4 and 1/2 hours already. We've been on the air for three and a half hours just about,
+
 </details>
 
 **[>>]**: 而他们从昨天下午5点21分起就已经有了这些数字。是的。
 <details><summary>Original English</summary>
+
 **[>>]**: and they have had these numbers since 5:21 p.m. yesterday. Yes.
+
 </details>
 
 **[>>]**: 我不太确定我们在这里到底在等什么。他们怎么没有把这些数字准备好随时发布呢？
 <details><summary>Original English</summary>
+
 **[>>]**: I'm not exactly sure what we're waiting for here. How do they not have these numbers ready to go?
+
 </details>
 
 **[>>]**: 这是一个很公平的问题。我们确实得到了关于投了多少票这个问题的答案。看起来是两万票多一点，
 <details><summary>Original English</summary>
+
 **[>>]**: A a fair question. We did get an answer to the question of how many votes were cast. It looks like uh 20,000 uh votes and change and
+
 </details>
 
 **[>>]**: 55,000人中有20,000人投票。所以，这还不到一半。
 <details><summary>Original English</summary>
+
 **[>>]**: 20,000 out of 55,000. So, it's less than half.
+
 </details>
 
 **[>>]**: 是的，我想大概是37%。所以，这并非我们见过的最糟糕的投票率。嗯，但如果你能的话，你大概希望数字更高一些。
 <details><summary>Original English</summary>
+
 **[>>]**: Yeah, around 37% I think. So, not the worst turnout we've seen. Uh but you probably want higher numbers if you could.
+
 </details>
 
 **[>>]**: 让我们回到讲台，看看他们有什么情况。谢谢。又是同样的信息。他们会来的。负责公布首轮投票结果的那两个人很快就会登上讲台。如果他们把音乐放得这么响，那就意味着他们不会在接下来的30秒内上来。
 <details><summary>Original English</summary>
+
 **[>>]**: Let's go back to the podium, see what they've got. Thank you. Same message again. They will be here. The two people in charge of giving the first ballot results will be up on the podium soon. If they are blasting the music this loud, that means they're not going to be up here in the next 30 seconds.
+
 </details>
 
 **[>>]**: 是的。所以，嗯，我们之前实际上收到了一个来自YouTube聊天区的问题，询问纳夫·贝恩斯（Nav Deep Baines）或迪伦·米兰达（Dylan Miranda）是否实际上是领导人。嗯，他们会在哪里参选？会不会有一名现有的党团（caucus）成员辞职让位，如果是的话，是谁？嗯，你知道，这是一个完全合理的问题。我没有很好的答案给你。我可以想象，嗯，我们刚刚才为约翰·弗雷泽（John Fraser）致了敬。我不知道约翰·弗雷泽是否想参加另一场选举。他可能会让出一个非常安全的自由党席位，让新领导人去那里参选。但我有点怀疑，如果是内德·贝恩斯（Ned Baines），他可能至少会想在伯明顿（Bmpton）或米萨加（Missaga）的某个地方参选，因为他在那里有长期的选举历史。嗯，不幸的是，伯明顿或米萨加的自由党席位中没有人可以退让。嗯，现在补选（bi-elections）也会因为其他原因发生。嗯，你知道，世事难料，以奇怪的方式巧合，虽然不可能，但也不是说纳夫·贝恩斯赢得领导权后，三个月后因为一个完全无关的原因，皮尔地区（Peele region）出现补选，但我们不知道。
 <details><summary>Original English</summary>
+
 **[>>]**: Yeah. So, uh let's go to We had a question actually from I believe the YouTube chat um asking if either Nav Deep Baines or Dylan Miranda is in fact the leader. um where would they run? Would a uh would one an existing member of the caucus uh resign their seat and if so who? Um and you know that's a a a perfectly valid question. I don't have a good answer for you. I could imagine I mean we just had a tribute to John Fraser. I don't know if John Fraser wants to run in another election. He might step aside for a seat that would be a very safe liberal seat that a new leader could run in. But I kind of suspect that if it is Ned Baines, he would probably want to run at least somewhere in Bmpton or Missaga where he has uh you know a long electoral history there. Um and unfortunately there are no liberals in Bmpton or Missaga seats who could step aside. Uh now bi-elections happen for other reasons. uh you know stars align in weird ways and you know it's not impossible that you know Navaj Baines could be win the the leadership and then 3 months from now for an entirely unrelated reason there is a uh a bi-election in Peele region but we don't know
+
 </details>
 
 **[>>]**: 音乐不再播放了，但这并不意味着有人会上台宣布什么。我看到灯光暗了，台上没有人。看，你看，当我们几周前在Poly Podcast上请约翰·弗雷泽做客时，我们问了他关于席位的问题，他的回答是，如果下一任党领导人有一个席位，那显然是一个巨大的优势。如果没有席位，也不是世界末日，他说，但他们需要有一个计划。是的。
 <details><summary>Original English</summary>
+
 **[>>]**: the music is no longer playing but that does not mean anybody is coming to the stage with any announcement to make I'm seeing the lights are down there is nobody up on stage look you you when we had John Fraser on the on poly podcast a couple of weeks ago We asked him about this issue of the seat and his response was the next leader of the party if they have a seat obviously is a big advantage. If they don't have a seat it's not the end of the world he said but they need to have a plan. Yes.
+
 </details>
 
 **[>>]**: 他们需要知道他们可以在哪里参选并获胜。显然，最近两任自由党领导人没有对在哪里参选、何时宣布参选给予足够的关注。邦妮·克罗比（Bonnie Crombie）在2025年选举中。我想在选举发生前仅仅几天，她才决定在米萨加的哪个选区参选。是的。没有足够的时间组织任何事情，她也没有赢。所以，如果今天这两个没有席位的人中的一个赢了，
 <details><summary>Original English</summary>
+
 **[>>]**: They need to they need to know where they can run and win. Clearly the last two liberal leaders did not put enough attention onto the issue of where to run when to announce they were running there. Bonnie Crombie in the 2025 election. I think it was just a matter of days before the election happened that she decided which writing in Missaga she was going to run in. Yes. Wasn't enough time to get anything organized and she didn't win. So if one of the two guys without a seat wins this thing today,
+
 </details>
 
 **[>>]**: 你最好相信，为了重返立法机构，这将是一个A计划。
 <details><summary>Original English</summary>
+
 **[>>]**: you can better believe it's going to be what's plan A in order to get back into the legislature.
+
 </details>
 
 **[>>]**: 不。你知道，我不想在这里过度渲染，但你知道，当我们请迪伦·米兰达做客时，让我感到一种闪烁的红色警报灯般的担忧的是，他说他不想给道格·福特（Doug Ford）关于他将在哪里参选的提前警告。但当然，邦妮·克罗比试图做完全相同的事情。她试图让保守党保持警惕，但这行不通。嗯，我相信我们正在直播中。
 <details><summary>Original English</summary>
+
 **[>>]**: No. And you know, I I don't want to overplay anything here, but you know, one of the the sort of uh uh blinking red alarm lights that I got when we had Dylan Miranda on was him saying that he didn't want to give uh Doug Ford that uh uh advanced warning of what's riding he was going to run in. But of course, Bonnie Crombi tried to tried the exact same place. She tried to, you know, keep the Tories on their toes and it just didn't work. Um I believe we are guest on.
+
 </details>
 
 **[>>]**: 他来了。
 <details><summary>Original English</summary>
+
 **[>>]**: There he is.
+
 </details>
 
 **[>>]**: 开始了。
 <details><summary>Original English</summary>
+
 **[>>]**: Here we go.
+
 </details>
 
 **[>>]**: 请坐，我们的朋友。请戴上耳机。
 <details><summary>Original English</summary>
+
 **[>>]**: Have a seat, our friend. put on the headset if you would
+
 </details>
 
 **[>>]**: 让我们从显而易见的问题开始。首先，你知道为什么这部分没有人能遵守他们的时间吗？他们有多少时间可以发言？让我们从这里开始。
 <details><summary>Original English</summary>
+
 **[>>]**: and let's shall we start with the obvious question here. Do you know why first of all do you know why nobody in this part is capable of sticking to their time of how much a lot of time they have to speak? Let's start there.
+
 </details>
 
 **[>>]**: 我可以告诉你，随着这一切不断拖延，这个房间里的能量已经耗尽了。对我来说不清楚为什么这会花这么长时间，我们就像约翰·弗雷泽今天被介绍了三次一样。
 <details><summary>Original English</summary>
+
 **[>>]**: I can tell you the energy drained out of this room as this just kept dragging on and on. It's unclear to me why it's taking forever and we had like John Fraser was introduced like three times today.
+
 </details>
 
 **[>>]**: 嗯，你知道，首先，让我们先说明一下，艾哈迈德·阿尔布姆（Ahmed Album），你是Polycorner的出版人，这是Queen's Park的一份通讯，所以你已经一直在关注这场竞选，而且你一直拥有出色的消息来源，特别是在米萨加和皮尔地区，所以我很好奇，从GTA的那部分来看，在自由党领导权竞选中，你有时会得到这种印象，即他们可以在GTA地区拉开比分，但这并不是这场竞选的实际运作方式。
 <details><summary>Original English</summary>
+
 **[>>]**: Um, you know, first of all, let's just start off by saying Ahmed Album, you're the uh uh publisher of Polycorner, a Queens Park uh newsletter and uh so you have been following this race and and you have I mean you've always had excellent uh sources particularly in uh Missaga and Peele region and so I'm curious you know where from that uh part of the GTA I mean in terms of these liberal leadership races you you sometimes get this idea that they can like run up the score in the GTA and that's not really the the way this campaign works.
+
 </details>
 
 **[>>]**: 不，这里情况并非如此，因为我们看到的是，北部的选民权重与皮尔地区的任何人一样平等。所以，纳夫·贝恩斯在皮尔地区有很大的基本盘，他可以拥有他想要的票数，而北部的一个选民的权重可以与米萨加的10个选民一样重。所以，我认为最终将取决于谁实际上在较小的社区进行积极的接触，在那里选民的意义比他们的数量更重要。
 <details><summary>Original English</summary>
+
 **[>>]**: No, it's not the case here because what we're seeing is that the the voters up north, they're weighted just as equally as anyone in Peele. So Navdy Baines, who has a big base in Peele region, can have as many votes as he wants and one voter up north can weigh just as much as 10 in in Missaga, for example. So, so I think it'll ultimately come down here to who is actually doing the active outreach in smaller communities where you know the voters kind of mean more than they count more.
+
 </details>
 
 **[>>]**: 他们更重要。没错。所以，是的，
 <details><summary>Original English</summary>
+
 **[>>]**: They count more. That's right. So, yeah,
+
 </details>
 
 **[>>]**: 我们应该解释一下，因为每个选区值100分。
 <details><summary>Original English</summary>
+
 **[>>]**: we should just explain that because every riding is worth 100 points.
+
 </details>
 
 **[>>]**: 没错。
 <details><summary>Original English</summary>
+
 **[>>]**: That's right.
+
 </details>
 
 **[>>]**: 如果你注册了10,000人，
 <details><summary>Original English</summary>
+
 **[>>]**: And if you sign up 10,000 people
+
 </details>
 
 **[>>]**: 是的。
 <details><summary>Original English</summary>
+
 **[>>]**: Yeah.
+
 </details>
 
 **[>>]**: 那就是100分，或者如果你注册了110人，
 <details><summary>Original English</summary>
+
 **[>>]**: that's 100 points or if you sign up 110 people,
+
 </details>
 
 **[>>]**: 你知道，那也可能是100分。你的宇宙是100分。
 <details><summary>Original English</summary>
+
 **[>>]**: you know, that that could be 100 points. Your universe is 100 points.
+
 </details>
 
 **[>>]**: 是的。你知道，在安大略省的一些选区，成千上万的人可能会为某个特定候选人投票，对吧？
 <details><summary>Original English</summary>
+
 **[>>]**: Yes. And you know, there going to be some writings in Ontario where thousands and thousands of people are going to well, maybe hundreds and hundreds are going to vote for a particular candidate, right?
+
 </details>
 
 **[>>]**: 他们将获得与在另一个选区可能获得75票的人相同数量的票数。
 <details><summary>Original English</summary>
+
 **[>>]**: They're going to get the same number of votes as somebody who might have got 75 votes in another writing.
+
 </details>
 
 **[>>]**: 是的。而且我会说，我听到这里很多人对代表制大会（delegated conventions）的怀念。那要戏剧化得多。我从未经历过一次，
 <details><summary>Original English</summary>
+
 **[>>]**: Right. And I and I will say I'm hearing a lot of sentiment from folks here about how they miss delegated conventions. Uh much more dramatic. I've never been around for one,
+
 </details>
 
 **[>>]**: 但我从未经历过一次，但是的，这是
 <details><summary>Original English</summary>
+
 **[>>]**: but I' I've never been around for one, but but yeah, it's it's
+
 </details>
 
 **[>>]**: 我认为人们正在期待一场可能发生的意外或惊喜。嗯，我们一小时前报道说，22,58名有资格的选民实际上投了票。这大约是20%到25%。嗯，与联邦领导权竞赛相比，这个比例差不多。我记得在马克·卡尼（Mark Carney）当选时，联邦层面的投票率是28%。嗯，但请记住，总共有55,000名有资格的选民。所以，如果候选人最终……无论谁赢，最终将取决于谁能拉出他们的选票。嗯，地面游戏（ground game）在这里非常重要。嗯，纳夫·贝恩斯的团队相当有信心，你知道，他们能够做到这一点。嗯，特别是在北部。李·费尔克罗（Lee Fairclaw）希望她在首轮投票中有强劲的表现，这样如果进入第二轮，她可以跃升。嗯。
 <details><summary>Original English</summary>
+
 **[>>]**: I I think folks are folks are anticipating what could be an upset, a surprise. Um we we reported just an hour ago that 22,58 uh allegible voters actually voted. That's around 20 25%. Um that's comparatively with the federal leadership contest pretty much the same margin. I believe it was a 28% turnout federally with Mark Carney's election. Um, but keep in mind there was only 55,000 allegible like voters in total. So if if the candidates ultimately whoever wins, it'll ultimately come down to who was able to to pull out their vote. Um, ground game is really important here. Um, Navdy Baines's team is pretty confident that, you know, they were able to do that. Um, especially up north. Uh Lee Fairclaw is hoping that you know she she has a strong showing on the first ballot so that after the first ballot if this goes to second she can jump up. Um
+
 </details>
 
 **[>>]**: 我觉得李·费尔克罗的母亲在介绍她时有一句很棒的话。
 <details><summary>Original English</summary>
+
 **[>>]**: I thought Lee Faircluff's mother had a great line in introducing her.
+
 </details>
 
 **[>>]**: 是的。
 <details><summary>Original English</summary>
+
 **[>>]**: Yeah.
+
 </details>
 
 **[>>]**: 她说她粗犷而强硬，这就够了。这是李·费尔克罗。
 <details><summary>Original English</summary>
+
 **[>>]**: She said she's rough and tough and that's enough. Here's Lee Faircluff.
+
 </details>
 
 **[>>]**: 没错。
 <details><summary>Original English</summary>
+
 **[>>]**: Right.
+
 </details>
 
 **[>>]**: 我觉得那很不错。
 <details><summary>Original English</summary>
+
 **[>>]**: I thought that was pretty good.
+
 </details>
 
 **[>>]**: 是的。而且这是竞选演讲的一部分，我想对于大多数竞选活动来说都是如此。
 <details><summary>Original English</summary>
+
 **[>>]**: It's Yes. And and that's been part of the campaign speech for uh I think most of the campaign.
+
 </details>
 
 **[>>]**: 没错。嗯，我们时不时地回头看看，是否真的有人要上台。
 <details><summary>Original English</summary>
+
 **[>>]**: That's right. Um, we're just peeking over our shoulders every now and then to see whether anybody's actually coming to the stage.
+
 </details>
 
 **[>>]**: 候选人正在入座。他们刚才被带出房间，被告知结果。所以，他们……是的。
 <details><summary>Original English</summary>
+
 **[>>]**: The candidates are taking their seats. They were pulled out of the room just a bit ago to be told of the results. So, they are Yeah.
+
 </details>
 
 **[>>]**: 所以，他们知道了。视频来了。好的。
 <details><summary>Original English</summary>
+
 **[>>]**: So, they know. And here comes the video. Okay.
+
 </details>
 
 **[>>]**: 带有最终选择的视频来了。然后我要感谢你们来到我们的现场，并与我们进行简短的问答。享受这一天。谢谢。朋友们，让我们切换到在Metro Toronto Convention Center的代表们正在观看的视频，随后是首轮投票结果。
 <details><summary>Original English</summary>
+
 **[>>]**: Here comes the video with the final choice. Then I'm going to thank you for showing up on our set here and doing a little Q&A with us. Enjoy the day. Thank you. And friends, let's cut to the video that the delegates here at the Metro Toronto Convention Center are watching, followed by the first ballot results.
+
 </details>
 
 人们想要一个他们相信的未来
 <details><summary>Original English</summary>
+
 People want a future they can believe
+
 </details>
 
 <!-- chunk 22/22 -->
 
 **[in. A future where hard work pays off, where opportunity is within reach, where communities can thrive, and where tomorrow feels a little brighter than today. Moments like these don't happen often, moments when new ideas emerge, when new voices step forward, and when people come together to shape what comes next. Because the choices we make today help define the future we'll share tomorrow. Progress doesn't happen by accident. It starts with a choice. And for too long, people have felt like they were watching from the sidelines, like their voices didn't matter, like decisions were being made for them, not with them. But that's not how change happens. Change happens when people get involved. When people share their ideas, when people challenge old assumptions, when people choose to be part of something bigger than themselves. This is a chance to imagine what's possible. To hear new ideas, to shape a vision for the future of Ontario, and to choose the leadership that can help us get there. Because the future shouldn't be decided by insiders or a few people behind closed doors. It should be decided by you. People who care, people who participate, and people who believe that Ontario's best days are still ahead. An Ontario that works for everyone. One that's more hopeful, more ambitious, and that begins with a choice. That choice belongs to all of us. A choice to help shape what's next for Ontario. It's our choice.]**: 在一个努力付出会有回报的未来，在一个机会触手可及的未来，在一个社区能够繁荣的未来，在一个明天比今天更明亮的未来。这样的时刻并不常见，当新想法涌现，当新声音站出来，当人们聚在一起塑造接下来的未来。因为我们今天所做的选择，有助于定义我们明天将共同拥有的未来。进步不会偶然发生。它始于一个选择。长期以来，人们一直觉得自己像是在场外观望，觉得自己的声音无关紧要，觉得决定是替他们做的，而不是与他们共同做出的。但变革并非如此发生。变革发生在人们参与进来的时候。当人们分享他们的想法，当人们挑战旧的假设，当人们选择成为比自己更宏大事业的一部分。这是一个想象可能性的机会。去倾听新想法，去塑造安大略省未来的愿景，去选择能够帮助我们到达那里的领导层。因为未来不应该由内部人士或少数人在闭门会议中决定。它应该由你们来决定。由关心的人，由参与的人，由相信安大略省最好的日子仍在前方的人来决定。一个为所有人工作的安大略省。一个更充满希望、更雄心勃勃，并以一个选择开始的安大略省。这个选择属于我们所有人。一个帮助塑造安大略省未来的选择。这是我们的选择。
 <details><summary>Original English</summary>
+
 in.
 
  A
@@ -50767,10 +51472,12 @@ in.
  our
 
  choice.
+
 </details>
 
 **[Well, let's see if we're taking a look there in a second at an empty podium. We do not want to see an empty podium. We want to see somebody actually walk to it.]**: 嗯，让我们看看，稍后我们是否会看到那里有一个空着的讲台。我们不想看到一个空讲台。我们想看到有人真的走到那里。
 <details><summary>Original English</summary>
+
 Well,
 
  let's
@@ -50838,10 +51545,12 @@ Well,
  to
 
  it.
+
 </details>
 
 **[>> And here we go.]**: >> 开始了。
 <details><summary>Original English</summary>
+
 >> And
 
  here
@@ -50849,10 +51558,12 @@ Well,
  we
 
  go.
+
 </details>
 
 **[>> And here we go. First ballot results coming right up.]**: >> 开始了。第一轮投票结果马上公布。
 <details><summary>Original English</summary>
+
 >> And
 
  here
@@ -50872,10 +51583,12 @@ Well,
  right
 
  up.
+
 </details>
 
 **[>> Well, after a long wait and a long campaign, the time has come. Are you ready to hear your new leader to find out who's going to beat Doug Ford in the next election?]**: >> 嗯，经过漫长的等待和漫长的竞选，时刻终于到来。你们准备好听你们的新领导人是谁，看看谁将在下一次选举中击败道格·福特了吗？
 <details><summary>Original English</summary>
+
 >> Well,
 
  after
@@ -50943,10 +51656,12 @@ Well,
  next
 
  election?
+
 </details>
 
 **[>> Beatrice, over to you.]**: >> 碧翠丝，交给你了。
 <details><summary>Original English</summary>
+
 >> Beatrice,
 
  over
@@ -50954,10 +51669,12 @@ Well,
  to
 
  you.
+
 </details>
 
 **[>> Prior to the announcement of the results, please indulge me just a minute while I thank a few people, the OOLP staff. It was all hands on deck for this process, especially from September to now. Let's hear it for our team at OOLP. Simon Tunl, Aaron Strachen, Jonathan Espie, Milton Chan, Devin Gerovi, Leah Fancy, Dave Inis, Alistister Monroe, Cooji Shiramoto, Narman Partardem, Ivan Matias, Dave Petoff, Meline Calca, Nashed, Relle Fado, Gia Sharma, and Phil Parsons. Way to go. And a happy birthday shout out to Devin and Alistister, plus the great team of 15 people that we had manning those phones and computers for two weeks from 9 to 9. Thank you. Thank you. And metna, now the news we've all been waiting for. The total number of points available is 13,255. Alan O premier the first round Dylan Mirando 1,233.37 points. Stephanie Bowman 1,73.37 points. Lee Faircloff with 4,470 points. 005 Navde Deep Baines 5,848.21 21. With no candidate receiving over 50% of the total points, we will proceed to the second round of results. Dylan Mirando. The fourth place candidate, Dylan Miranda, will be eliminated and the votes for that candidate will be redistributed to the remaining candidates based on their second choice votes. The second round results, Stephanie Bowman, 2,86.73 points. Lee Faircloth 560.56 points. Nav Deep Baines 6,17.71 points. a Stephanie Bowman vet elimin. So we were going to a third round and Stephanie Bowman is eliminated and her votes we will will be redistributed to those persons second choice. The final round. In second place, Lee Faircloth with 6,588,000 points and 68 points. Nav deep bangs 6,600.]**: >> 在宣布结果之前，请允许我花一分钟时间感谢几个人，OOLP的工作人员。在这个过程中，所有人都在全力以赴，特别是从九月到现在。让我们为OOLP的团队鼓掌。Simon Tunl, Aaron Strachen, Jonathan Espie, Milton Chan, Devin Gerovi, Leah Fancy, Dave Inis, Alistister Monroe, Cooji Shiramoto, Narman Partardem, Ivan Matias, Dave Petoff, Meline Calca, Nashed, Relle Fado, Gia Sharma, 和 Phil Parsons。干得漂亮。同时向Devin和Alistister送上生日祝福，还有我们那支由15人组成的优秀团队，他们在两周内从早9点到晚9点守着电话和电脑。谢谢你们。谢谢你们。现在，是我们一直在等待的消息。可用的总点数为13,255。Alan O premier 第一轮 Dylan Mirando 1,233.37分。Stephanie Bowman 1,73.37分。Lee Faircloff 4,470分。005 Navde Deep Baines 5,848.21 21。由于没有候选人获得超过50%的总点数，我们将进入第二轮结果。Dylan Mirando。第四名候选人Dylan Miranda将被淘汰，该候选人的选票将根据其第二选择重新分配给其余候选人。第二轮结果，Stephanie Bowman，2,86.73分。Lee Faircloth 560.56分。Nav Deep Baines 6,17.71分。a Stephanie Bowman vet elimin。所以我们将进入第三轮，Stephanie Bowman被淘汰，她的选票将被重新分配给那些人的第二选择。最终轮。第二名，Lee Faircloth，6,588,000分和68分。Nav deep bangs 6,600。
 <details><summary>Original English</summary>
+
 >> Prior
 
  to
@@ -51507,10 +52224,12 @@ Well,
  bangs
 
  6,600.
+
 </details>
 
 **[What are you doing? How are you doing? Something. You miss you. Nothing. You I miss you. Let you know. Do you know? How are you doing? What are you doing? You let it down. Something you do. Let me down. Nothing. Let down. How are you doing? Nothing. You know, I know. Let go. How are you doing? How are you doing? Is it? Do it. How you doing? Let me know. How you doing? Down. Down. Down. Down. Nothing. How are they doing? Down. Let me do it. Something. Nothing. Nothing. You know, I know you What are you doing? Let me know. You know, you feel me? Nothing. How are they doing? Is it? Down. Let down. How are you doing? How are you doing? You see you. How you doing? Nothing. How you doing? I know. I know.]**: 你在做什么？你怎么样？某事。你想念你。没什么。你，我想念你。让你知道。你知道吗？你怎么样？你在做什么？你让它失望了。你做的某事。让我失望。没什么。失望。你怎么样？没什么。你知道吗，我知道。放手。你怎么样？你怎么样？是吗？做吧。你怎么样？让我知道。你怎么样？低落。低落。低落。低落。没什么。他们怎么样？低落。让我做吧。某事。没什么。没什么。你知道吗，我知道你，你在做什么？让我知道。你知道吗，你懂我吗？没什么。他们怎么样？是吗？低落。失望。你怎么样？你怎么样？你见你。你怎么样？没什么。你怎么样？我知道。我知道。
 <details><summary>Original English</summary>
+
 What
 
  are
@@ -51794,4 +52513,5 @@ What
  I
 
  know.
+
 </details>

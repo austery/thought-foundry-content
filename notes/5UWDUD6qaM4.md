@@ -45,71 +45,97 @@ status: evergreen
 
 **[Speaker 1]**: 我们并不处于一个高效的医疗保健市场中。其中的经济机制已经失灵了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: We are not in an efficient healthcare market. The economics are broken.
+
 </details>
 
 **[Speaker 2]**: 医疗保健领域的众多弊端之一，就是它完全缺乏竞争动态。仅仅因为 Cost Plus Drugs 的存在，你实际上就已经迫使在位巨头做出了改变。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: One of the many ills of healthcare is that it completely lacks competitive dynamics. Just merely by the presence of cost plus drugs, you've actually forced change in the incumbents.
+
 </details>
 
 **[Speaker 1]**: UnitedHealth 拥有 3,000 多家子公司，每年的公司间内部转账高达 1,500 亿美元。很多时候，他们会提高保费、提高免赔额，同时强迫你与一家他们早已拥有、而你却不知道归他们所有的公司建立业务关系。最终的使命是颠覆医疗保健行业，让它再次变得人人负担得起。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: UnitedHealth, 3,000 plus subsidiaries, $150 billion in intercompany transfers annually. There's often times when they will increase premiums, increase deductibles, and at the same time, force you into a relationship with a company they already own and you don't know they own them. The ultimate mission is to disrupt healthcare so that it's affordable again.
+
 </details>
 
 **[Speaker 2]**: 有没有哪个领域会让你觉得，为什么没有人在这方面创业呢？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Is there like some area where you're like, why is no one building here?
+
 </details>
 
 **[Speaker 1]**: 现在正是成为创业者的最佳时机。最大的挑战以及我认为 AI 将产生最大影响的领域是……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: There's no better time to be an entrepreneur than right now. The biggest challenge and where AI, I think, is going to have the biggest impact is.
+
 </details>
 
 ### 嘉宾介绍与 Cost Plus Drugs 的市场影响
 
 **[Speaker 3]**: 好的，Mark，欢迎来到播客。非常感谢你的加入。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Well, Mark, welcome to the podcast. Thanks so much for joining.
+
 </details>
 
 **[Speaker 1]**: 谢谢你们邀请我，各位。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Thanks for having me on, guys.
+
 </details>
 
 **[Speaker 3]**: Julie，Mark 在这个领域的贡献给你留下了什么深刻印象？对于 Mark 在 Cosmos Drugs 所做的事情，以及他整体上的作为，你一直觉得最吸引人的是什么？还有，我们为什么邀请他上节目？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Julie, what has struck you about Mark's contributions in the space? What have you always found fascinating about about what Mark's been up to with Cosmos Drugs? And just in general, and why we invite him onto the show?
+
 </details>
 
 **[Speaker 2]**: 我是说，Mark 首先就有勇气踏入医疗保健这片泥潭，而且一出手就引起了如此大的轰动；而过去几十年来，许多同样处于 Mark 这种拥有庞大受众的有利地位的人，却一直对此望而却步。所以我非常喜欢观察市场对 Mark 在医疗保健领域所做之事的反应。我想，Mark，我和你过去聊过这一点，医疗保健就像是一个……它的众多弊端之一，就是它完全缺乏竞争动态、竞争力量、自由市场动态之类的东西。而令人着迷的是，仅仅因为 Cost Plus Drugs 的存在——这只是其中一个例子，我们等下还会聊你做的其他事情——但仅仅因为那个实体的存在，以及你所代表的东西和你在做的事情，你实际上就已经迫使在位巨头做出了改变；否则，几十年来，哪怕有政策、哪怕有各种各样的其他力量，他们也从未改变过。所以这是我认为的其中一点。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I mean, Mark, first of all, just had the courage to enter into the morass that is healthcare in a way that made such a splash and that many, many people who, you know, also are in the privileged position that Mark is in to just have such a huge audience have been intimidated, you know, to do over, over many, many decades. And so I've loved watching the market react to what Mark has done in healthcare. I think, you know, the one thing I know, Mark, you and I have talked about this in the past, but healthcare is like one of the industries, like one of the many ills of healthcare is that it completely lacks competitive dynamics and competitive forces, free market dynamics, all that kind of stuff. And what's been fascinating to watch is just merely by the presence of cost plus drugs, as one example, and we'll talk about others that you've done too. But just merely by that, by the presence of that, of that entity and what you, what you represent and what you're doing, you've actually forced change in the incumbents that otherwise, like even with policy, even with like all sorts of other forces, like never, never changed over the course of many, many decades. So that's, that's one of the things that I think.
+
 </details>
 
 **[Speaker 1]**: 谢谢。是啊，因为我看不到那些情况，我不跟那些人打交道。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Thank you. Yeah. Cause I don't get to see that stuff because I don't talk to those guys.
+
 </details>
 
 **[Speaker 2]**: 而且我觉得正如你所说，即使没有合同，我想人们也从市场的需求端意识到，他们需要向外界展示，人们是有途径获得你的产品的，对吧？所以也许即使没有直接合同，我确实听到人们在谈论把你的解决方案作为他们网络的一部分。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And then I think to your point, like even absent a contract, I think people are recognizing from the demand side of the market that they need to show that there is some pathway for people to get your product, right? And so perhaps even in the absence of a direct contract, you know, I do, I do hear people talking about, you know, your solution as part of their network.
+
 </details>
 
 **[Speaker 1]**: 当三大巨头甚至六大巨头用我们的名字来回应定价方面的要求和讨论时，这真的、完全不让我感到惊讶。因为他们知道我们的价格是公开的，任何人都可以调用我们的 API。稍微有点脑子的大公司每天都在拉取这些数据。他们会说，你们必须击败这个价格。所以我能理解这一点，但你知道，至少有一家公司，甚至可能更多，曾对我说，哦对，三大巨头之一告诉我们，你们是他们网络的一部分，如果你们更便宜，我们就能拿到你们的价格。而实际上，我们跟三大巨头中的任何一家都根本没有任何协议。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It really, it truly does not surprise me when the big three or even the big six use our name as kind of a way to counter the request, you know, you know, and the discussion of pricing. Cause they know that our prices are public, that anybody can take our API. And big companies that have half a brain are pulling that data on a daily basis. And they're saying, you have to beat this price. And so I can see that, but you know, I've had at least one company and probably more that have said, oh yeah, it's, you know, pick, one of the big three has told us that you're part of their network and we get your prices where you're cheaper. And we don't have an agreement at all with any of the big three.
+
 </details>
 
 ### 业务版图盘点：线上药房、制造工厂与直接合同
 
 **[Speaker 3]**: Mark，我们把视角拉远一点，盘点一下你目前的业务进展。你在 2022 年启动时只有几十种药。今年 4 月，你说你们已经扩展到了大约 4,000 种。你还在进军药品制造、医院合同，以及潜在的基于 AI 的医疗服务。不如你稍微盘点一下业务现状？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Mark, let's zoom out and take stock about where you're at with the business. You, you launched in 2022 with a few dozen drugs. In April this year, you said you were up to roughly 4,000. You're getting into manufacturing, hospital contracts, potentially AI based care. Why don't you take stock a little bit of where the business is?
+
 </details>
 
 **[Speaker 1]**: 好的，我给你梳理一下。我们在 2022 年 6 月 19 日……我是说 2022 年 1 月 19 日上线了 costplusdrugs.com。当时有 111 种药物，全是仿制药。我们当时完全不知道会怎样。我走出去开始宣传它，然后它立刻就爆火了，对吧？接着，我们的销量促使制造商扩大了与我们合作的药品组合，我们也得以引入更多制造商。所以现在，正如你所说，我们大概有 4,000 个 SKU。我们的业务每周都在稳步增长。因此我们最大的挑战就是跟上这种增长速度。
@@ -124,6 +150,7 @@ status: evergreen
 
 第一，我会信任医生。除非是非常离谱的情况，否则信任医生。所以你们不需要事前授权，也不会有拒赔。当然，我们曾遇到过一位患有孟乔森综合征（Munchausen's disease）的患者，那确实需要拒赔。但除此之外，只要不是太离谱，我就会按合同约定的价格按时付款。我会承担患者的自付部分责任——要么我来付，要么我来承担患者本身的信用风险，这样你们就不用当次级贷款机构了，明白吗？作为交换，我想要两样东西：我想要更优惠的价格，因为你们相关的行政管理、运营开销和医生时间都大大减少了，你们的收益会更高；我还希望能够把我们签署的这份直接合同发布在 costpluswellness.com 上，让它成为所有这类合同的开源模板，这样任何雇主都可以使用，任何医疗机构也可以发布自己的合同。即使你不想发布或直接使用，也可以在自己的谈判中把它们当作模板。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Sure. I'll give you the rundown. So we launched costplusdrugs.com, June 19th, I mean, January 19th of 2022. 111 medications, purely generic. And, you know, we didn't know what to expect at all. I went out and started talking about it and it immediately blew up, right? And then, you know, our volumes there led the manufacturers to expand their portfolio with us. And we were able to add additional manufacturers. So now, as you said, we have, you know, 4,000 SKUs, give or take. And our business every week is up and to the right. So our biggest challenge is just keeping up with it.
 
 So that's segment number one. Then the obvious response to mail order is, well, I would need to pick things up today. And so we created what's called the team cuban card.com. I did not name it. And it's basically a discount card that allows you to go to any of the 17,000 pharmacies that have affiliated with us and pick up any of our, not any, but most of our drugs locally. Because we pay, I'm a big believer in supporting independent pharmacy. So we pay our affiliate pharmacies $12 bill fee, which means that's going to make us more expensive for the lowest cost drugs.
@@ -147,51 +174,63 @@ I went to them and said, look, I know you hate the delays, the denies, the pre-o
 One, I'm going to trust the doctor. Unless it's something crazy, trust the doctor. So you're not going to need a pre-oss. There aren't going to be denials. Now, we had somebody who had Munchausen's disease that required a denial. But, you know, other than that, if it's something crazy, I'm going to pay the price that we contract for on time. I'm going to take responsibility for the patient out of pocket. Either I'll pay it or I'll, I'll take the credit risk for the patient itself. So you don't, you're not a subprime lender, you know? And in exchange for all that, I want two things.
 
 I want a better price because you're associated administration and overhead and doctor time is much less. Your yield is going to be higher. And I want the ability to take the contract we signed, this direct contract between us and publish it on costpluswellness.com. So it can act as an open source for all of these contracts so that any employer can use them and any provider can post their contract. And even if you don't want to post or use, you can use them as templates in your own negotiations.
+
 </details>
 
 ### 垂直整合的保险巨头与失灵的医疗经济学
 
 **[Speaker 2]**: Mark，我特别喜欢你最后提到的那部分，因为我觉得那就是几周前我发表那篇文章后我们一来一回讨论的起点——我在文章里称之为健康险计划的“大替代周期”（great replacement cycle）。长久以来，如果你这样想，雇主赞助的健康福利是我们国家最大的一类保险。大概有，我想是 1.55 亿美国人被雇主赞助的福利所覆盖，甚至更多。对，更多。但无论如何，这超过了全国人口的一半，占全国的 60%。从历史上看，这一块完全被 BUCAs（大型全国性商业保险公司）垄断了。而且从初创公司的角度来看，这是一个无法触及的市场，对吧？那些关系根深蒂固，你需要这些全国性网络才能入局竞争。所以进入这个竞技场的起步成本对初创公司来说太高了，而且原有关系实在太盘根错节。而现在，保费的涨幅简直荒唐透顶，对吧？比如今年，甚至在我们投资的初创公司里，有些 BUCAs 也在强推高达 60% 的保费同比涨幅，这简直……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Well, I love the last piece, Mark, because I think that was the genesis of our thread back and forth when I published a piece a few weeks ago on what I'm calling like the great replacement cycle of, of health plans. And for, I mean, for so long, so, you know, employer sponsored health benefits is the largest class of insurance in our country, if you think about it that way. So, you know, roughly about, I think, 155 million Americans are covered by an employer sponsored benefit or more. Yeah, more. But in any case, it's more than half the country, 60% of the country.
 
 And historically, it's been completely, you know, monopolized by the bukas, like these national carriers. And, and it's been an unaddressable market from a startup perspective, right? Like it's, the, the relationships were super entrenched. You needed these national networks to, you know, be able to play in the game. And so the like starting cost to sort of enter the arena was, was too high for startups to get into. And, and the relationships were just too entrenched. Now, the premium increases are just freaking ridiculous, right?
 
 Like this year, we're seeing even amongst our startups, some bukas are forcing like 60% year over year increases in premiums. And it's just.
+
 </details>
 
 **[Speaker 1]**: 情况比你想的还要糟，Julie，不是要打断你，因为他们是垂直整合的。UnitedHealth 拥有 3,000 多家子公司，每年的公司间内部转账高达 1,500 亿美元。这足以让他们在美国各州 GDP 排名中排到第 14 位。这就能说明他们有多庞大，而 CVS 和 Cigna 也紧随其后。所以很多时候，他们会提高保费、提高免赔额、提高自付费用，同时把你引导——实际上是强迫你——与一家他们早已拥有、而你却不知道归他们所有的公司建立业务关系。你提到了雇主提供的保险，尤其是那些自保雇主。从公司获得医疗保险的人中，有 60% 是从自保雇主那里获得的。这些雇主需要有人来处理所有的医疗理赔，先不谈药房部分。处理医疗理赔的机构叫做第三方管理人（TPA）。如果它们归大型 BUCAs 所有，就叫做 ASO（仅提供行政服务，administrative services only）。我们经常听到关于 PBM（药品福利管理机构）的问题，以及他们如何赚取价差（spread pricing）。但在医疗理赔这边，情况要糟糕一百万倍，因为……你说什么？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's even worse than you think, Julie, you know, not, not to step in, but because they're vertically integrated. So UnitedHealth, 3,000 plus subsidiaries, $150 billion in intercompany transfers annually. That would make them number 14 in GDP in the United States among states. And so that tells you how big they are and CVS, Cigna are not far behind. And so there's often times when they will increase premiums, increase deductibles, increase out of pocket costs. And at the same time, redirect you or actually force you into a relationship with a company they already own
 
 and you don't know they own them. And you talk about, you know, employer based insurance, particularly those who self insure. 60% of people who get their healthcare from companies get it from self insured employers. And those employers need someone to process all the medical claims, put aside pharmacy. The medical claims, those things are called third party administrators. And if they're owned by the big bukas, they're called ASOs, administrative services only. And those administrators, you know, we hear all the time about the problems with PBMs and how they spread price.
 
 Well, on the medical side, it's a million times worse because as much as. What's that?
+
 </details>
 
 **[Speaker 2]**: 而且相对而言，这也是市场中更大的一块。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's also the bigger chunk of the market relative.
+
 </details>
 
 **[Speaker 1]**: 对，当然。医疗这边要大得多，占 90%，而另一边是 10% 且在增长。他们的做法是，保险计划和医院之间有各自的合同。医院——除非它们在市场上占主导地位——都讨厌 BUCAs 和那些合同。但更重要的是，无论那种关系是什么样的，自保雇主都完全不知道那份关系的条款是什么，对吧？虽说你可以去医院网站上查阅 TiC 文件（transparency files，透明度文件）来了解那种关系和那个计划，但那些文件并不总是准确的。结果就是，自保雇主支付的价格很少与医院收取的金额或实际支付给医院的金额相符。所以那里存在价差。更糟糕的是，那些归 BUCAs 所有的 ASO 让你根本无法核对账目，从而看不出自己是多付了还是少付了。而且他们还搞出一些东西，有所谓的 835 和 837 文件，也就是发送给医院的数据以及针对这些理赔所支付的金额，而雇主根本无权查看。在很多情况下，他们甚至连自己的理赔数据都看不到。正如你所说，Julie，这完全被操纵了，试图把他们移除、去中介化，正是当下医疗保健领域变革的关键和圣杯。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, of course. Yeah. The medical side is much bigger, you know, 10% and growing versus the other 90%. And what they do is the plans and the hospitals have their own contracts. And the hospitals, unless they're market dominant, have the, hate the bukas and those contracts. But more importantly, whatever that relationship is, the self insured employer has no idea what the terms of that relationship is, right? Even though it's possible you can go on the hospital and look up the tick file, you know, the transparency files for that relationship and that plan, they're not always correct.
 
 They're not always right. But what ends up happening is the price that you're, the employer pays, the self insured employer pays rarely matches the amount that was charged or that amount that was paid to the hospital. So there's a spread pricing there. And to make matters worse, those ASOs that are owned by the bukas make it impossible to reconcile the numbers so that you can see if you're paying more or less. And they do things, you know, there's these things called 835 and 837 files,
 
 which is the data that's sent to the hospital and the amount of money that's paid in response to those claims. And the employers have no access to it. And in many cases, they don't even have access to their own claims. It is just so rigged, to your point, Julie, trying to, you know, remove them, disintermediate them is the key, the holy grail to what's happening in healthcare right now.
+
 </details>
 
 ### AI 能否打破合同壁垒与“机器人大战”
 
 **[Speaker 2]**: 是的。我们非常兴奋地看到大量初创公司现在能够进入这个市场。除了所有这些市场力量之外——而且正如你所说，经济账已经算到临界点了——一个重要原因是，AI 能够发挥重要作用，使得全栈式的健康险计划得以在很短的时间内构建起来，并消除你刚才描述的所有这些冗余和猫腻。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. And we're, I mean, we're super excited to see just an influx of startups that are now able to go after this market. A big reason why, in addition to all these market forces, and again, like the economics is getting to a breaking point, is the fact that AI can play a significant role in enabling a full stack like health plan offering to be built in a way that reduces all the craft that you're describing in a very short period of time.
+
 </details>
 
 **[Speaker 1]**: 但这一切最终都归结于谁来承担风险。虽然我非常喜欢 AI，我每天都在用、热爱它，我认为它在临床方面很重要，在运营方面也很重要，但我认为它在短期内最重要的是在合同方面。但现实是，在一个已经失灵的金融体系里，即使你把 AI 引入到已经失灵的经济机制、运营和流程中，你也无法修复它。因为 Julie，你一开始就指出了这一点，你说得百分之百正确：我们并不处于一个高效的医疗保健市场中，经济机制已经失灵了。你可以看到，如果没有价格发现机制，这正是阻碍市场变得高效的原因之一。但更糟糕的是——这也是市场和经济机制真正开始崩溃的地方，也是让 AI 在短期内于运营上（而非临床上）举步维艰的原因——那些合同实在太庞大、太冗长了，BUCAs 通过他们的 ASO 简直成了“合同恐怖分子”。我说的“合同恐怖主义”是什么意思呢？达拉斯市的 PBM 合同——我还没能看到他们的 ASO 合同——足足有 1,335 页。地球上没有任何一群人，哪怕喝再多咖啡，能把他们试图蒙混过关的所有条款都抓出来。因此，无论用什么 AI，一旦你签了合同——当然，希望你能用 AI 来防止自己签下糟糕的合同，我觉得这对每个人来说都是唾手可得的成果——但一旦你签了那份包含你并不完全理解的条款和条件的合同，你甚至无法保护自己，他们就赢了。地球上没有任何 AI 能保护你。当你试图在保险计划上与他们竞争时，听起来不错，我也完全支持 Sidecar 正在做的事情，还有很多其他公司做的也很聪明。但他们遇到了困难，因为是的，确实需要外围网络（wraparound networks），组建一个网络也很难，但那些 BUCAs 拥有太多子公司，他们会在某个地方搞砸你，而你甚至意识不到。这就是终极挑战。这也是为什么我如此大力支持分拆大型医疗集团的法案（breakup big medicine bill），并向这些公司追责。因为我希望这能成为一个开放的市场，让每一位创业者都能以各种可能的方式使用 AI。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: But this all comes down to who takes the risk. While AI, I'm a huge AI fan, live it, love it. I think it's important on the clinical side. I think it's important on the operational side. I think it's most important short term on the contractual side. But the reality is in a broken financial system, even when you introduce AI into the economics and the operations and the processes, when it's already broken, you can't fix it. Because you, you brought the point right at the beginning, Julie, and you're a hundred percent right.
 
 We are not in an efficient healthcare market. The economics are broken. And you see that because if you don't have price discovery, that's one thing that protects you, that keeps you from having an efficient market. But what's even worse, and here's where the market, the economics really start to fall apart. And what makes it tough for AI in the short term, operationally and less so clinically. The contracts are so big and so long, the bukas through their ASOs get to be contractual terrorists. And what I mean by contractual terrorism, the city of Dallas on their PBM contract,
@@ -201,19 +240,23 @@ I haven't been able to see their ASO contract yet, 1,335 pages. There's no group
 And when you try to compete with them on plans, right, that sounds good. And I'm all for, right, what Sidecar is doing and so many others are doing is really smart. But they're having problems because, you know, yes, the wraparound networks are needed. And yes, putting together a network is hard, but those bukas have so many subsidiaries, they fuck with you somewhere and you don't even realize it. And that's the ultimate challenge. And that's why I'm so big on the breakup, big medicine bill and going after these companies.
 
 Because I want, I want this to be an open market for every entrepreneur, you know, to use AI in every way possible.
+
 </details>
 
 **[Speaker 2]**: Mark，你刚才正好说到了我想问的点上：AI 正在发挥作用——无论好坏——的一个领域是，它正在照亮人类设计的底层系统是多么支离破碎，对吧？比如现在保险公司和医疗机构之间正在发生的“事前授权机器人大战”（prior auth bot war），人们都在责怪 AI，但实际上不是的，AI 只是在最大程度上执行现有的按服务收费（fee-for-service）账单系统，并向我们展示了这个系统有多么糟糕。所以我很好奇，你认为这种情况的最终结局会是什么？显然，听起来你的直接合同模式能够减少大量的信息不对称，提高合同透明度等等。这就是最终的解决之道吗？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And so you, you were, you went exactly where I was going to go, Mark, which is one of the areas where AI is playing a role for better, for worse, is that it is, it's just shining a light on how broken the underlying system that humans designed is, right? So the whole like prior off bot war situation that's happening right now between carriers and providers is one of, you know, people blame the AI, but it's actually no, it's like AI is just implementing the existing fee for service billing system to the full extent and showing us how broken that system is.
 
 So I'm curious to like what your take is on what's the end state of that? Like clearly your direct contracting methodology, it sounds like is able to reduce a lot of the information asymmetry and contract clarity and things of that sort. Is that what it's going to take or?
+
 </details>
 
 **[Speaker 1]**: 在理赔、高编（upcoding）和低编（downcoding）方面的“机器人大战”只是短期现象，对吧？那就像，“好吧，我需要减肥，我不吃米饭了，不每天吃 Frosted Flakes 麦片了”，对吧？这在表面上不错，短期内也有效，但它并不能真正改变一切，因为 AI 是一个伟大的均衡器。你的 AI、我的 AI，你的 OpenAI、我的 Anthropic，不管是什么，我们都会互相较量，你可能赢几局，我赢几局，但它们最终会在某种程度上相互抵消。所以我认为长期来看不会有戏剧性的变化。也许如果你是先发者，你能占到一些便宜，当一方有而另一方没有时，你会看到一些诉讼和挑战。但医院这边的营收周期管理（revenue cycle management）已经相当不错了。而在我看来，BUCAs 有一个大问题，因为它们是通过收购成长起来的。我们提到过那 3,000 家子公司，这意味着存在大量孤岛化的数据。即使你可以想办法获取理赔数据和特定信息来让你进行高编——他们也确实在这么做——但对于 BUCA 这边来说，想要成为 AI 原生公司会非常困难。我认为从长远来看，他们会面临严峻的挑战。但所有这一切的起点——我怎么强调都不为过——都在雇主签署合同之前。如果你投资组合里的每一家公司都说：“你知道吗？我要把现有的福利合同拿去跑一遍。如果我有经纪人、有顾问、有 TPA、有 PBM 合同，我要把现有的合同交给 AI 分析。”而且我用提示词只问一个问题：“他们在哪里坑我，我该怎么办？”30 秒之内，你就会看到一连串的问题噼里啪啦全出来。我通过让 AI 跑合同看到了太多东西——让我告诉你我有多喜欢 AI 智能体（AI agents）。我全都在用。我用 Grokbot，Eric 和我都是 NBA 球迷，所以我买了 Luka Doncic 套餐，因为它是 77.69 美元还是多少，我觉得这太绝了，Grokbot 77 美元，Luka 套餐，我懂你。然后我还有 Gemini 套餐、OpenAI 套餐等等。我还用 Instinct 2 和 Dot 这些智能体。我对智能体说：你去帮我找出每一个有公开记录获取机会的州级实体、组织、企业。我要你帮我找出能从这些实体找到的每一份合同、RFP（征求建议书），不管是什么。我要你写好申请信，放进电子邮件，存进我的草稿箱。让我稍微个性化修改一下。弄好了告诉我，我点发送就行。
 
 [Part 2 of 3, starts at 00:20:07. Speaker numbers restart in each part.] 这太神奇了，对吧？那些以前总是排在清单最底部、我一直想做却从来没时间做的事情，现在就这么源源不断地来了。我把这些东西放到 Google Drive 上，每个不同的大语言模型都有权访问它。我告诉它们，每当 Drive 上有新东西上传，你们就去过一遍，告诉我好消息是什么、坏消息是什么、应该怎么做，然后再给我一个简化版，这样我就可以发给那家公司或者学校什么的。噼里啪啦，全搞定了。我就是这样看到 PBM 领域的三大巨头和 ASO 领域的 BUCAs 签署的所有这些合同的。所以我能具体地看到所有这些企业是怎么被宰的。那些学区？天哪。从丹佛到拉斯再到沃思堡的市政府、工会。我是说，如果你仔细想想，再次回到 Julie 你那个绝妙的观点：如果那 67% 的雇主——代表着 67%、超过 1.6 亿美国人——真的只做一件事，就一件事，在签合同之前把合同交给 AI 过一遍，并以此为基础去谈判。大型 BUCAs、大型 PBM 及其所有子公司的整个体系就会崩塌。这个国家的医疗成本会像石头一样直线下降。所以当我去和雇主交谈，当我去和投资者聊他们投资组合里的公司时，他们会问：我们需要立法吗？我们需要这个、那个吗？我说：不需要。你们需要聪明点，做好自己的本职工作，引进一个我称之为“医疗 CEO”或“医疗 CFO”的人，他唯一的工作就是管理合同及所有相关事务。你会发现你们的医疗成本会降下来。然后，等我们把你带到那一步，我们再谈剥离出来签直接合同，以及做所有其他的事情。有几家上市公司我让他们这么做了，他们回来对我说：“天哪，我们完全不知道自己被宰得这么惨。”我求他们在季度财报电话会议上提一嘴，但他们不肯，因为他们还得和那些 BUCAs 做生意，哪怕他们出于某种原因已经离开了其中一家。所以如果我们只做那件事——把合同交给 AI 过一遍——真的，如果你的员工或成员超过 1,500 人，对于那家初创公司或科技公司来说，最快的省钱方法（取决于你被宰得多惨，可能省下数百万甚至更多）就是按我刚才说的去做：把你的合同交给 AI 跑一遍。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: The bot wars in terms of claims and upcoding and downcoding, that's short term stuff, right? That, that's just like, you know, okay, I need to lose some weight. I'm not going to eat, you know, my rice, I'm not going to eat my Frosted Flakes every day, right? It's nice on the periphery and it's good short term play, but it doesn't really change everything because AI is a great equalizer. Your AI, my AI, your, you know, OpenAI, my Anthropic, whatever it is, we're going to battle each other out and you might win a couple innings, I'll win a couple innings,
 
 but they're, they're going to net out at some level. So I don't see dramatic change in the long term. Maybe if you're first in, you can pick up some things and you see some lawsuits and you see some challenges when one side has it and the other side doesn't. But the revenue cycle management on the hospital side is, is pretty darn good. And the bukas have, have a big problem in my opinion because they grew through acquisitions. We mentioned these 3,000 subsidiaries. That's a lot of siloed data.
@@ -233,24 +276,30 @@ that sixty seven percent of the employers representing sixty seven percent, the 
 You need to be smart and do your job and bring in somebody that I call a healthcare C E O or C F O whose only job is to manage the contracts and everything associated with it. And you will find that your healthcare costs will go down. And then, once we get you there, then we can talk about carving out for direct contracts and doing all these other things. Immediately, I like, there's a couple public companies that I told to do this and came back to me or like, oh, my God, we had no idea how badly we were ripped
 
 ripped off. And I'm begging them to mention it on their quarterly earnings conference calls, and they won't do it because they still have to do business with those bookers, even though if they left them for whatever reason. And so if we just do that one thing, run the contract soup, literally, if you have more than fifteen hundred employees, the quickest way for or members, I should say, the quickest way for that startup, that tech company, maybe depending on how bad you ripped off into the millions or more is to just do what I just said, run your contracts through A I.
+
 </details>
 
 **[Speaker 2]**: 是啊。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 ### 宏大愿景：信任、生产舱与结构性变革
 
 **[Speaker 3]**: Mark，也许我们可以把视角再拉远一点，你能多分享一下公司几年后的宏大愿景吗？以及你如何考虑实现这一愿景的步骤顺序？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Mark, maybe maybe zooming out, can you share more about sort of the the grand vision for for the business a few years out? And maybe how you think about sequencing to to get there?
+
 </details>
 
 **[Speaker 1]**: 有几件事。第一，最终的使命是颠覆医疗保健行业，让它再次变得人人负担得起。我是全民医保的支持者，但在拥有准确的数据、让人们能够基于真实数据做决策之前，你是无法实现全民医保的。所以这就是更大的体系，无论它最终朝哪个方向发展，我只想颠覆医疗保健行业，让人们在思考其中的经济账时，能够清楚地知道到底发生了什么。我们如何实现？更多的是靠教育，而不是别的，就像我之前提到的 Cost Plus Drugs 业务。你看，零售网站这边，随时可能有人跑出来说我们要做成本加价 1%。好吧，但信任依然是我们的核心产品。这就是我努力建立的。我们在营销或广告上不花一分钱。刚起步时，所有来自药房行业的人都说：“哦，你们会被干掉的。”我说：“不会。人们会告诉其他人他们省了多少钱，然后他们就会信任我们。”而信任正是整个医疗保健经济中缺失的东西。
 
 因此，一旦我们通过言出必行、完全透明、只收取固定的 15% 加价来赢得他们的信任，就会获得人们的信赖。这在一定程度上能保护我们。但更宏大的愿景，是我刚才跟你们提到的那些售价 2,000 万美元的生产舱。那里面有很好的利润空间，我们认为两年内每年能卖出几百个，五年内每年能卖出几千个。你想想，如果让我以每个 2,000 万美元的价格卖出一千个生产舱，那我们的生意就会做得非常、非常、非常好。而且它会彻底改变医疗保健行业，因为我们可以把这些生产舱串联起来，毫不夸张地说，我们可以用它们在得克萨斯州达拉斯生产仿制药片剂，而且制造成本比我们支付给印度合作制造商的价格还要低。当然，我们不是只找最便宜的，我们找的是最好的制造商，所以我们付的钱会多一点，但即便如此，我们自己生产还是能更便宜。唯一阻碍我们的，是每一种仿制药我们都必须申请一种叫做 ANDA（简略新药申请，another new drug application）的东西。每一份申请都要花费 36.5 万美元外加其他费用。如果你想做一千种药，那就是 3.65 亿美元，再加上所有生产舱的成本。我们想说的是：听着，如果你们真的想把药品制造业带回本土，我们就在这里，而且我们能做到。你们已经在其他领域和我们合作了。所以我们认为这是我们未来业务中很大的一部分。而且我们已经计划好了，在 costplusdrugs.com 上，如果某种药是我们在美国本土制造的，我们就会放上一面小小的美国国旗。但这大概还需要两年时间，因为我们要和 FDA 做大量的工作。但这就是宏伟蓝图。如果我们一年能卖出价值 200 亿美元的生产舱，Elon 可要小心了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So a couple of things. One, I mean, the ultimate mission is to disrupt healthcare so that it's affordable again. And I'm a fan of universal healthcare, but you can't get to universal healthcare until you have correct data and people can make decisions based off of real data. So that's bigger system, whatever direction it ends up going, I just want to disrupt healthcare so that when people think about the economics, it becomes, okay, I know exactly what's going on. How we get there? More education than anything else, like I mentioned before, in terms of the business, the cost plus drugs.
 
 Look, somebody could come along for the retail site and say, we're going to do cost plus one percent. Okay. Trust is still our primary product. That's what I try. We don't spend any money on marketing or advertising. And when we first got started, all the people who came from pharmacy said, oh, you're going to get killed. I'm like, no. You know, people are going to tell others how much money they save, and then they're going to trust us. And that's the one thing missing in all of healthcare economics, trust.
@@ -262,25 +311,32 @@ And it'll completely change healthcare because we can daisy chain those things, 
 And each one of those things costs three hundred sixty five thousand dollars plus other fees. So you want to do a thousand of them, that's three hundred sixty five million dollars plus all the cost of the pods. We're trying to say, look, if we truly want to bring manufacturing and on short for medications, we're here for it and we can do it. You're already working with us in other areas. And so we think we'll get there as a big part of what we'll do. And we've already planned so that on costplusdrugs.com, we'll put a little bit of little American flag
 
 when something is manufactured by us here in the U. S. But that's probably two years away, just because of all the work we have to do with the F D A. But that's the big picture. If we're if we're selling twenty billion dollars worth of pods a year, watch out, Elon.
+
 </details>
 
 **[Speaker 3]**: 所以你的观点是，展望未来几年，无论技术变得多好，它本身都无法独自颠覆医疗保健行业，还需要发生其他更结构性的变革，对吗？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And so is your view that as we look out the the next few years, no matter how good the technology gets, it's not going to sort of disrupt a sort of healthcare on its own, and that there needs to be other more structural changes that need to happen?
+
 </details>
 
 **[Speaker 1]**: 是的。存在监管俘获（regulatory capture），也存在规模俘获（scale capture）。目前在经济层面上，全都是规模俘获。当你听那些大型垂直整合公司的季度财报电话会议，或者读他们的会议纪要时，他们会谈论技术，但他们绝口不提的一件事就是“这会转化为雇主和患者更低的成本”。他们总是说“这会提高我们的盈利”，“我们要向股东返还更多收益”，“我们要回购股票”。但在我能够教育所有这些雇主之前，对吧？他们会继续让这一切几乎成为不可能。这也是为什么——正如 Julie 之前提到 CVS 时我所说的——我们不跟他们中的任何一家直接打交道。我们必须在他们之外运作，否则你就会落入他们的陷阱，被他们的合同玩弄于股掌之间。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah. Yeah, there's regulatory capture and there's scale capture. Right now, on the economic side, it's all scale capture. And when you listen to the quarterly earnings conference calls or read the transcripts for all those big vertically integrated companies, they talk about technology, but the one thing they never say is this is going to translate into lower costs for employers and patients. They always say this is going to improve our earnings, you know, we're going to return more to shareholders, we're going to buy back stock. But until I'm able to educate all these employers, right?
 
 They're going to keep on making it nearly impossible, which is why, you know, when Julie talked about earlier about C V S, why I mentioned, we don't deal with any of them directly. Because we have to work outside of them, because otherwise you fall into their trap and they game you with their contracts.
+
 </details>
 
 ### AI 时代的医疗劳动力、企业赋能与患者赋权
 
 **[Speaker 2]**: Mark，在这一切之中，你谈了很多结构性的问题，但还有一个你早先描述过的现实：AI 将在很大程度上改变这个行业里人们的工作性质。我听你经常谈论如何让我们的年轻人才储备面向未来，以及在这个时代“做好职业准备”是什么样子。你认为这在医疗保健行业会是什么样子？比如，未来五年医疗保健行业的劳动力会是什么样子？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Mark, what do you, in all this, you know, you're talking a lot about structural things, but there is a reality of what you described earlier, like A I will change the nature of people's jobs in this industry quite a bit. What do you think is, I I've heard you talk a lot about, you know, how do we sort of future proof our, you know, young pools of talent and, you know, what is being like sort of career ready look like in this day and age? What do you think that looks like for healthcare? Like, what does the the workforce of healthcare look like in the next five years?
+
 </details>
 
 **[Speaker 1]**: 我觉得它和其他任何行业都一样。你仍然必须雇佣初级员工。因为不管是什么模型，它一经发布就已经落后了，对吧？每个模型都存在延迟（latency）。所以你需要有人了解正在发生的一切，能够构建上下文并与模型打交道，充当“人在回路”（human in the loop），理解后果等等。而且你需要这些人随着时间的推移与组织一起成长，这样当所有这些事情发生变化时，他们见证了实施的历史，就能为组织带来价值。这是第一部分，你不能把所有初级职位都砍掉。第二部分，你必须赋能这些人以及其他所有人——尤其是白领——学会如何使用 AI，因为 AI 不会取代工作，而是会使用 AI 的人取代不会使用 AI 的人。这是第二部分。第三部分则是更宏观的图景。第一步是设法教育高管层（C-suite）了解 AI 到底是如何运作的：教他们智能体如何工作，教他们如何使用模型，教他们了解开源模型和闭源模型的区别以及各自需要做的不同事情，帮助他们理解模型的延迟——比如我们三个人现在进行的这场精彩对话，在任何模型里都不存在，而且在发布之前都不会存在。所以如果我们说出什么大家都能拿去用的东西，所有的模型和 AI 都是滞后的。这是必然的。当然，大语言模型处理的是文本和部分图片，并没有处理视频里正在发生的现实世界的一切。因此，作为 CEO 和高管层，你必须能够理解所有这些因素如何影响你的公司。一旦你很好地掌握了这一点，你就可以开始尽情尝试了，对吧？因为你可以在那里找到新的方式，让有利于客户的事情发生，或者创造新的机会。这就是 AI 的精妙之处，对吧？AI 并不聪明，它也许有点“书本聪明”（book smart），但它没有“街头智慧”（street smart），也没有“创业者智慧”（entrepreneur smart）。你必须有人在那里引导它、帮助它。但在高管层理解它如何运作之前，这对那个组织来说会非常困难。
@@ -289,6 +345,7 @@ They're going to keep on making it nearly impossible, which is why, you know, wh
 
 但就机会而言，回到医疗保健领域，最大的挑战以及我认为 AI 将产生最大影响的领域——除了临床之外——是在患者和消费者端，对吧？让他们能够看懂经济层面上给到他们的东西，比如福利账单，也就是 EOB（福利说明，explanation of benefits）。我认为消费者将在这里获得最大的收益。现在，大概全国一半的人都生活在恐惧中，对吧？全国有 40% 的人拿不出 400 美元的紧急医疗费。所以我总是告诉大家，在任何事情发生之前，打开你最喜欢的 AI 模型说：“帮我列出所有的非营利性医院。”去问问他们有什么财务支持服务，因为所有非营利性医院都必须有财务援助项目（financial assistance programs），而且其中有些项目非常好。对于某些人来说——我不想替大家做决定，但你可以向 AI 提问——与其交保险计划的保费，不如把钱放进货币市场基金赚取利息，因为你已经和当地的非营利性医院沟通过自己的情况，并且彻底了解了他们的财务援助计划。大多数情况下，这些财务援助计划的定价是参照联邦贫困线（federal poverty levels）制定的，但有些可以覆盖到联邦贫困线的 600%，这在某些州对某些家庭来说可能超过 10 万美元。因此，让患者、消费者和家庭了解自己有哪些选择，以及如何从特别是非营利性医院那里获得这些选择，将带来巨大的改变。如果我要在这个领域创办一家公司，我会去每一家非营利性医院，建立一个由我赋能给人们使用的智能体计划：“嘿，如果你担心如何支付自己或家人的账单，而且你银行里没多少钱，或者收入低于 X 美元，把这段话复制粘贴到你的 Muse、Dot 或 Claude Cowork 里，无论是什么，它就会知道来找我们提问。”所以当我跟医院负责人交谈时，我会说：“你们不明白，你们在营销方面烂透了。你们完全依赖 BUCAs 和他们的计划，依赖成为他们网络的一部分来给你们输送病人。这太荒谬了，对吧？如果你们让人们很容易使用你们的财务援助项目，也许可以找当地银行合作，也许可以教大家——针对中小型企业——如何使用止损保险（stop loss）。”他们有太多选择可以用来改善患者的处境，因为这才是真正存在巨大脱节的地方。你可以提供更好的计划，你可以用技术降低价格，并在组建网络时变得更高效。我们也在谈判直接合同，但在终端用户真正接纳并懂得如何使用它之前，挑战依然存在。但我们所有人都在某种程度上经历过这个过程，就像当年我们学会使用电子表格一样，那时我们还觉得它太复杂了。我年纪够大，还记得当年人们觉得电子表格很难，你得给他们解释，而且他们得花 500 美元买 Lotus 1-2-3。现在我们正经历同样的转型期，是的，有很多人反对 AI，但以前也有很多人反对计算器，反对一切新事物。这只是时间问题。但一旦你——让他们克服对 AI 恐惧的方法，就是向他们展示这些东西能如何真正地造福你、保护你，并减少你在遭遇真正严重变故时内心固有的恐惧。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I mean, it looks the same as any other industry. You have to still hire entry level people. Because no matter what the the model is, the minute it's released, that's it, right? It's it's behind, it's behind. And so there's latency associated with every model. And so you need people who can, who are aware of everything that's going on that create context and deal with the models, be the human in the loop, understand the consequences, et cetera. And you need those people to grow with the organization over time so that all as all these things change,
 
 they've seen the history of the implementation and they can bring value to the organization. So that's part one. You can't just get rid of all entry level positions. Part two, you have to enable those people and everybody else, white collar oriented, how to use A I, because A I doesn't replace jobs. People who know how to use A I replace the jobs of people who don't know how to use A I. So that's part two. And then part three is the bigger picture stuff. The first step to that is trying to educate the C suite on how A I even works,
@@ -320,29 +377,37 @@ That's ridiculous, right? You, if you make it easy for people to use your financ
 But all of us at some level, just like we learned to use spreadsheets back in the day when we thought it was too complicated. I'm old enough to remember when people thought spreadsheets were hard, you know, and you had to explain to them and they had to pay five hundred dollars for Lotus one, two, three. But the same thing is happening now as we go through this transition and people, yeah, there's a lot of people who are anti A I. But there are a lot of people who are anti calculators, every anti everything. That's just a matter of time. But once you get the way you get them to overcome A I
 
 is of their fear of A I is to show them how these are the things that can really benefit you and protect you and reduce the inherent fear that you have in the event that something goes really, really wrong.
+
 </details>
 
 ### 前沿实验室、个性化药物与医生角色的未来
 
 **[Speaker 3]**: 是啊。多年前 Aaron Swartz 有句名言：“信息渴望自由”（information wants to be free）。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah. There's this famous Aaron Schwartz quote from many years ago, you know, information wants to be free.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 3]**: 我知道在之前的对话中，你对医疗保健领域能否实现这一点持怀疑态度，因为正如你提到的，那里有很多孤岛化的数据，而且有很多战略原因导致这些数据在某种程度上是他们的优势。我之所以这么问，是想问你，你认为前沿实验室——你知道 OpenAI、Anthropic 在这个领域都有很大的野心——无论是它们还是其他机构，在重塑医疗保健方面最终会产生什么影响？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And I know in healthcare, in a previous conversation, you've been a bit skeptical that that will happen because, as you mentioned, there's a lot of solid data and there's a lot of, you know, strategic reasons why that data is is, you know, that that is their their advantage to some degree. And so I say that to ask you, what do you think the ultimate impact of the frontier labs, you know, open A I, anthropic have have very big ambitions in this space? Either them or others will be in in reshaping healthcare or sort of, you know?
+
 </details>
 
 **[Speaker 1]**: 我可以准确地告诉你。这里我稍微推销一下自己的书。随着模型能力的提升，在审查你的 DNA 并掌握所有相关信息后，为你量身定制一种药物的成本将开始趋近于零，对吧？我们谈论 GPU 以及它们如何变得更快，谈论背后的网络、所需的电力，但真正改变一切并让它们更高效的是算法，对吧？我们甚至不知道算法的改进速度会有多快。但在未来的某个时刻，无论是五年、十年还是二十年，他们会从 Eric、Julie 和 Mark 身上提取一些东西，然后他们会从非处方药开始——因为你想想，对吧？你走进一家药店，买这个，抱歉，不管是 Advil、Tylenol 还是布洛芬（Ibuprofen），我们都以为它对我们每个人的作用方式完全一样。我们必须亲自试验，看看它对自己的身体有什么影响，这完全没有道理。因此，随着前沿模型的处理能力和分析能力变得越来越强，它们将能够真正实现非处方药的个性化，而无需经历你现在为了搞清楚这些而必须忍受的那些折腾。突然之间，这就是我的个人专属布洛芬，这是我的个人剂量或某种非处方药的混合配方，一切就开始改变了。然后你就会进入为你量身定制其他药物的阶段。因为再说一次，从大局来看，我们所有人都吃 Eliquis（艾乐妥），或者在 Eliquis、Xarelto（拜瑞妥）和华法林（warfarin）之间做选择，这根本毫无道理。
 
 所以，能够把这些东西拿来并实现药物的个性化——我曾对两家前沿模型公司说过，如果你们真的想聪明点，等这项服务可用时，你们就把它包含在 20 美元或 200 美元的订阅里。因为在那个时间点，你们做这件事的边际成本——你看，今天为了响应一个请求而必须进行的推理和所有运算，成本高得像这样，但正在迅速下降。同样的事情也会发生在这种个性化医疗上。最初成本会非常高昂，但随着我们对人体、对体内所有变量、对大脑等等的了解越来越深，并且更了解药物，弄清楚如何为每个人实现“N of 1”定制，它就会成为普通订阅服务的一部分，因为没理由不这样——23andMe 现在有多贵？你现在花 99 美元甚至更少就能做一次 DNA 检测。也许我预先支付 99 美元，如果我愿意的话把 DNA 给他们——当然会有隐私方面的顾虑。他们存储起来，然后不断分析。也许你想知道基于你的 DNA 可能会出什么问题，也许你不想知道。但如果真的出了什么问题，他们拥有获取所有这些药物、所有这些机会的途径，并且有能力实时创造它们。再推销一下我的书，我们希望我们的生产舱就在现场，能够制造出这些药物，因为我们是唯一有能力做到这一点的。而且我认为在很长一段时间内，这一点都不会改变。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I'll tell you exactly. I'll tell you exactly. And I'm selling my own book here a little bit. The cost of designing a drug personalized to you after reviewing your D N A and knowing everything that it knows will start approaching zero as the capabilities of models go up, right? We talk about G P U's and how they'll get faster, the networks behind them, the power required. But it's the algorithms that are going to change everything and make them more efficient, right? And we don't even know what the speed of improvement are going to be on algorithms. But at some point in time, whether it's
 
 five years, ten years, twenty years, they're going to take something from Eric, Julie and Mark, and they're going to say, starting with over the counter, because if you think about it, right? You walk into a drugstore, you get this, you know, excuse me, whatever, Advil, Tylenol, right, Ibuprofen. And we all think it's going to impact us the exact same way. And we have to experiment to see how it impacts our body, the body makes no sense whatsoever. And so as the processing power and the analytics power of these models from the frontier models gets better,
@@ -354,31 +419,42 @@ And so being able to take those things and personalize that medicine, and what I
 Initially, it's going to be enormous, but as we understand the human body more and understand all the variables in our body more and our brains more, et cetera, and understand the the medications and figure out how to do the N of one for everybody, it will be part of a normal subscription because there's no reason, it should be, how expensive is twenty three me? You pay ninety nine dollars or less now to get your D N A looked at. And so maybe I pay ninety nine dollars upfront. I give them my D N A if I'm willing to do that, you know, obviously for privacy, privacy concerns.
 
 They store it, they continue to bam, bam, bam, bam, bam, bam. You know, maybe you want to know what could be wrong. Maybe you don't want to know what could be wrong based off of your D N A. But if something does go wrong, they have access to all these drugs, all these opportunities and the ability to create them in real time. And selling my book, we want our pods to be right there to be able to manufacture them because we're the only ones capable of doing it. And I don't see that changing for a long time.
+
 </details>
 
 **[Speaker 2]**: Mark，我认为在这种情况下，人们可能没有充分意识到的一件事是，当这一切发生时——正如你刚才描述的，当药物成为针对国内乃至全球每个人的更好产品时——这实际上是对医疗服务交付（care delivery）最具颠覆性的力量之一，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I think one of the things also, Mark, that people probably don't appreciate as much as they should in that context is that as that happens, is what you just described happens, and as drugs become just better products for like every individual in the country or in the world. That is actually one of the most disruptive forces for care delivery, right?
+
 </details>
 
 **[Speaker 1]**: 哦，那是肯定的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Oh, for sure, right?
+
 </details>
 
 **[Speaker 2]**: 医疗保健中有多少工作其实是医生在帮患者弄清楚为什么某种药对他们不起作用，然后进行校准、调整药物滴定（titration），并改变行为让你的生活去适应药物，而不是让药物来适应你？所以我觉得这是……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: How much of healthcare is actually the job of the doctor helping patients figure out why a drug doesn't work for them? And calibrating and doing metritration and changing behavior to make your your life work for the drug as opposed to the other way around? And so that's something that I think, you know?
+
 </details>
 
 **[Speaker 1]**: 但记住，因为我前面提到的那种延迟，你仍然需要医生。[Part 3 of 3, starts at 00:40:14. Speaker numbers restart in each part.] 如果 Mark 走进医院，我刚试了这种新的个性化药物，然后就开始狂吐不止……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: But remember, because of that latency I mentioned earlier, you're still going to need doctors. [Part 3 of 3, starts at 00:40:14. Speaker numbers restart in each part.] If Mark walks into the hospital and I just tried this new personalized medicine and I just start puking my guts out.
+
 </details>
 
 **[Speaker 2]**: 对，你仍然需要校准。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. You still need calibrating.
+
 </details>
 
 **[Speaker 1]**: 你可以用视频看诊，对吧？你也可以在那里放个机器人问：“Mark，你感觉怎么样？”然后终结者可能会走进来说：“你的时间到了。”我不知道。但我宁愿那里有一个拥有全部五种感官的人类，能够观察情况、提出问题，看到哭泣的母亲或者哭泣的儿子、孩子什么的，并能把这些纳入上下文。所以我认为永远不会取代医生，我们甚至不应该尝试这样做。而且你们也知道技术的普及过程是怎样的，尤其是对这种技术而言，你仍然必须知道该问什么问题。你仍然必须知道哪些变量是重要的，哪些是不重要的。你仍然必须意识到，即使运算成本在未来某个时候希望能降到零，但其中依然存在成本，哪怕那种成本只是时间。所以你需要一个在这些方面都受过教育的人在场。
@@ -387,6 +463,7 @@ Julie，我认为正如你所说，当涉及到医生的角色时，可能发生
 
 再加上在此之上，知识产权（IP）成为了一个被引入这个公式和流程的全新问题。因为直到最近，学术界一直是“不发表就灭亡”（publish or perish）。如果你是一名医生，你创造出了什么东西，你希望每个人都能用上，也许你还能授权并从中赚点钱。但现在，如果你想为某样东西申请专利，每个 12 岁的孩子都会说：“嘿，看看这个专利，稍微改一点，做出我自己的专利。”对吧？或者如果是医疗保健领域的一项新程序，你可能会说：“不，你必须来用我的模型，而且每次访问都必须付我 9,999 美元。”或者要使用推理功能，你就必须使用我指定的软件，因为没有人会免费把知识产权拱手让人。这制造了多得多的问题。我认为很多 AI 创业者的底层逻辑是——回到 Eric 刚才说的——“信息渴望自由”。信息也许渴望自由，但拥有知识产权的人可不这么想。所以这将改变我们与模型交互的方式。我们可以争论由前端来选择哪个模型回答问题成本最低，但如果那个拥有所需知识产权的人不愿将其公开，而这些知识产权又是训练模型、后训练模型或做 RAG（检索增强生成）所绝对必需的，我们还没有讨论过该去哪里寻找这些知识产权。我这么说你们觉得有道理吗？还是你们觉得我是个白痴？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: You can have it on video, right? And you can have a robot there and say, how do you feel, Mark, right? And the Terminator might walk in and say, your time is up. I don't know. But, but I'd rather have a human there with all five senses, being able to take a look and ask questions and see the crying mom or the crying son or child or whatever, and be able to include that in the context. And so I don't think ever that will replace doctors and we shouldn't even try because,
 
 and, and you know, you guys know how adoption of technology is, particularly for this, you still have to know the questions to ask. You still have to know what the variables are that matter versus the ones that don't. You still have to realize that even as processing costs drop towards zero, hopefully at some point in time, that, you know, there's still a cost associated with it, even if that cost is only time. And so, you know, you need somebody there who's been educated in all those pieces.
@@ -400,138 +477,189 @@ But now, you know, if you try to patent something, every 12 year old is saying, 
 have is that, going back to Eric's, the information wants to be free. The information may want to be free, but the person who owns the IP feels differently. And so that's going to change how we interact with models. And, you know, we can argue about, you know, front ends that choose which model is least expensive to answer the question, but we haven't had the discussion on where we find the IP that's needed to either train that model, post-train that model, you know, rag that model, whatever it may be, if that person isn't making it available, but it's absolutely required.
 
 Does that make sense to you guys? Or do you guys think I'm an idiot?
+
 </details>
 
 **[Speaker 2]**: 你知道，我觉得这真的很有意思，因为它还引出了另一个问题：未来医生的角色是什么？首先，我同意事实上我认为未来我们将需要更多的医生，因为随着医疗建议变得越来越丰富，会有更多的人需要医疗保健——也就是现实生活中的医疗服务。所以我们会发现我们实际上需要更多的医生。而且关于你所描述的，如今医生的角色非常机械重复（rote），这一点也很有道理……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You know, I think it's really interesting because it also brings up the point of like, what is the role of the doctor in the future? Number one, I agree that actually I think we're going to need more doctors in the future because as care advice becomes more abundant, more people are going to demand healthcare, actual like real life healthcare services. And so we're going to find we actually need more doctors. And there's something to be said about what you, what you're describing as like the role of the doctor today is very rote, right?
+
 </details>
 
 <!-- chunk 2/2 -->
 
 **[Speaker 2]**: 这有点像，这些就是任务，你必须完成这些质量指标。说实话，在传统医疗环境中，医生被要求做的很多事情几乎不需要动脑。而你描述的是，如果范式转向让医生实际上更像“医生科学家”会怎样，对吧？实际上，他们的工作是掌握我们在人群尺度上可能还不知道的前沿信息，但在个体层面上，他们处于收集新数据、针对人们如何对事物做出反应产生新见解的最前沿。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's kind of like, these are the tasks, you got to do these quality measures. It's like you, you like barely need to use your brain, honestly, for a lot of the things that doctors are asked to do in the traditional healthcare setting. And what you're describing is like, what if like the paradigm moves towards physicians are actually like more physician scientists, right? Like it's actually, their job is to take like the bleeding edge of information that we may not know at population scale yet, but on an individual basis, they're at the tip of the spear of collecting novel data, generating novel insights about how people are reacting to things.
+
 </details>
 
 **[Speaker 1]**: 按定义来说就是新数据。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Novel data by definition.
+
 </details>
 
 **[Speaker 2]**: 对我来说，这是个令人兴奋的职位描述。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Stimulating job description to me.
+
 </details>
 
 **[Speaker 1]**: 是的，是的。因为按定义来说，你完全正确，对吧？新数据就等于个人。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yes, yes. Because by definition, you're exactly right, right? Novel data equals person.
+
 </details>
 
 **[Speaker 2]**: 没错。而且，我们将会有纵向监测，比如血压就是我们经常谈到的例子，这和你说的是同一个道理。我们大概一年才测一次血压，这其实挺荒谬的，因为它是会变化的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Exactly. And with like, you know, we're going to have longitudinal monitoring, you know, like the blood pressure is the one that like we always talk about is where, you know, it's kind of the same principle as what you're saying. The fact that we take our blood pressure like once a year is kind of ridiculous because it changes.
+
 </details>
 
 **[Speaker 1]**: 我可不是。我这儿就戴着这玩意儿呢。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Not me. I got this shit right here.
+
 </details>
 
 **[Speaker 2]**: 你走在最前沿。不过，很快我们就会有可穿戴设备，每天都能实时测量。这样你就能更精确地了解自己对不同治疗干预措施，甚至饮食、运动以及所有这类事情的反应。而且，这将会创造……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You're a cutting edge. And, you know, but soon we're going to have wearables that are just measuring it in real time, like every single day. And like, you'll have a much more precise understanding of how you're responding to different therapeutic interventions and even like diet and exercise and all that kind of stuff. And, you know, that's going to create.
+
 </details>
 
 **[Speaker 1]**: 你关于新信息的观点提得很好，Julie。这对每个人找工作来说都是如此，对吧？对于那些可能跟不上这些事物的人，你将需要 AI 翻译官。就是这个国家或世界上任何地方的普通人，他们只是想过上自己丰足的生活，不管那是什么样的生活。你需要有人来做翻译官，去解释这种具体情况或这个个体有什么新颖之处。以及你如何让它对 AI 有效，又如何让 AI 的输出对这个新情况、对这个个体有效？
 这将是一份工作。而且从个体身上提取 AI 所需的一切信息将会非常困难。我认为你需要有一个人在场来做这件事。也许有人设想会有一个人形机器人来问你这些问题，而且人们会觉得自在。我不这么认为，我不认为那会发生。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: You bring up a good point, Julie, in terms of novel information. And that's everybody in terms of finding jobs, right? You're going to need AI translators for people who may not keep up with these things. You know, regular people that are in wherever in this country or in the world who just, you know, want to live their abundance life, whatever that may be. And you're going to need people who are going to be the translators for what's novel about this circumstance or this individual. And how do you, you know, make it valid to AI and the output of the AI valid to the novel, to the individual? That's going to be a job. And it's going to be very difficult to extract everything from an individual that the AI is going to need. And you're going to have, need to have a person, I think, there to do it. Maybe somebody envisions a humanoid robot that is going to ask you those questions and somebody's going to be comfortable. I don't, I don't think, I don't think that's going to happen.
+
 </details>
 
 ### 电子病历（EHR）公司与医疗支出占比
 
 **[Speaker 2]**: 顺便问一下，Mark，我好像从来没听你谈过另一批根深蒂固的既得利益者，也就是 EHR 公司。在 AI 时代，你对这个市场在未来几年会如何变化、演变，或者不会演变，以及那会是什么样子，有什么看法？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: By the way, Mark, I don't think I've ever heard you talk about another set of entrenched incumbents, which is the EHR companies. What's your, what's your theory of the case there on how that, that market changes or evolves or doesn't in the age of AI and what that looks like in the next few years?
+
 </details>
 
 **[Speaker 1]**: 老实说，我不知道。EHR 市场由 Epic 主导，那是他们的世界，明白吗？所以我基本上就是顺着他们来，尽量专注于我能产生影响的地方，因为我们和他们是合作伙伴。我们认为在医生开具处方的环节提供定价信息，特别是药品定价，在医生给患者提供不同选择时展示出来，是一个很好的起点。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Honestly, I don't know. You know, the EHR is dominated by Epic and it's their world, you know? And so I've just kind of deferred to them and tried to stick where I can have an impact because, you know, we partner with them. We think offering, um, pricing, particularly pharmaceutical pricing at the, the point of script where the doctor is there offering them different options is a good start.
+
 </details>
 
 **[Speaker 2]**: 就是他们刚刚发布的那项新公告，关于……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: That new announcement that they just made about the.
+
 </details>
 
 **[Speaker 1]**: 对，没错，没错。就是和 Epic、Amazon 等合作的那项。所以我认为这是一个很大的加分项，也是很有必要的。但至于他们的实际业务以及哪些地方可以被颠覆，我并不是最有资格谈论这个的人。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, exactly, exactly. With Epic and Amazon, et cetera. Um, so I think that's a big plus and I think that's needed. But in terms of their actual business and where it's disruptable, I'm not really the one qualified for that.
+
 </details>
 
 **[Speaker 2]**: 好的。顺便说一句，我对那个公告的不满在于，我很喜欢他们宣布了这个消息，但接着他们说要到明年五月才能上线。我当时就想，为什么啊？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Okay. My qualm with, by the way, with that announcement was that I love that they announced it. And then they said, it's not going to be available till May of next year. And I was like, why?
+
 </details>
 
 **[Speaker 1]**: 是啊，我懂。那和我没关系。但这在这个行业很常见，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, I know. I had nothing to do with that. But that's typical in this industry, right?
+
 </details>
 
 **[Speaker 2]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 3]**: 你们觉得十年后，医疗保健还会占到 GDP 的五分之一或六分之一左右吗？是不是存在这样一种终局状态，就是需求远远超过我们的供给能力，即使它变得更便捷、更高效，而且随着 GDP 增长——希望到某个时候每年能增长 5%——我们的需求最终还是会稳定在经济总量的五分之一？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Do you guys think that in 10 years, uh, you know, healthcare is still going to be a fifth or a sixth of, of whatever it is now of GDP? And that there's kind of this, just sort of terminal, as a sort of terminal state where there's just, you know, way more demand than, um, than sort of, you know, we can supply and just as it gets easier, as it gets more efficient, we're still, and as GDP grows, you know, even 5% a year, hopefully it's at some point, where our demand is still going to just cap at, you know, one fifth of the economy?
+
 </details>
 
 **[Speaker 1]**: 我觉得会。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I do.
+
 </details>
 
 **[Speaker 2]**: 但我们从这笔支出中获得的价值应该会……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: But the value that we get out of that spend should be.
+
 </details>
 
 **[Speaker 1]**: 嗯，你从人身上获得的价值会增加。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Well, the value you get out of the people will increase.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 因为他们会更健康。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Because they'll be healthier.
+
 </details>
 
 **[Speaker 3]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 所以这是有区别的：一种是像很多人所说的“治病”（sick care），另一种是让人们保持健康，这样他们更有生产力，停工时间更少，而且他们会更聪明，因为学习变得更容易，等等。所以我认为我们会获得更高的生产力，这完全能抵消这笔支出，而我们现在还没有得到这种回报。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So there's a difference when it's help, when it's sick care, right? As a lot of people refer to, versus when it's keeping people healthy and they're more productive and there's less downtime. And, you know, they're, they're smarter because it's easier to learn, et cetera. So I think we'll get greater productivity that'll more than account for it, which we don't get now.
+
 </details>
 
 ### 医疗政策与保险制度改革设想
 
 **[Speaker 3]**: 把视野拉远一点，Mark，我们俩有一位共同的朋友，他是一位非常有名的民调专家。我在这里就不点他的名了，但他相信——或者他做了一些研究显示——如果你去竞选公职，他认为你能赢。当然，你说过你永远不会竞选。所以我们现在只是假设性地聊聊，但如果你是总统，或者你在为下一任总统出谋划策，我很好奇你会怎么想，解决我们医疗挑战最有效的杠杆是什么？然后我还想听听你更广泛的、你最感兴趣的政策立场。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Zooming out a bit, you know, Mark, we both, we have a mutual friend who's a very prominent pollster. I won't out him here, but he, um, he, he, he believes that, or he's done some work to indicate that, um, if you ever ran for office, he thinks you could win. Now, of course, you, you've said you've never, you'll never run. So we're just speaking hypothetically now, but if, if you were president or if you were advising the, the next president, I'm, I'm curious how, how you would, uh, you know, think, what is the leverage to most address sort of our, our healthcare challenges? And then I want to hear your, your broader, uh, sort of, you know, policy positions you'd be most excited.
+
 </details>
 
 **[Speaker 1]**: 这非常简单。这和我在各州作证时告诉他们的话是一样的。第一，把所有拿纳税人钱的机构的合同全部公开。不做任何删减。因为一旦这么做，你就会开始拥有一个高效的市场，成本就会降下来。第二，制定规则，让任何能找到比自己当前医保方案自付额更低价格的人，都能把这笔钱计入免赔额，允许它抵扣免赔额。已经有八个州在某种程度上这么做了。
@@ -540,25 +668,33 @@ Does that make sense to you guys? Or do you guys think I'm an idiot?
 但如果你想参与这个项目，就必须存入这笔钱。然后，如果你遇到了医疗事件或药品事件，对吧？你可以动用那笔钱。如果不够，我们已经和银行谈好了协议，会发生两件事：第一，银行会贷款给你，直到达到止损点（stop loss）——也就是说，我们会从你存的钱里拿出一部分用于购买止损保险。第二，联邦政府或州政府会为你担保这笔贷款，这样医疗服务提供方就不会吃亏。
 而我们仍然会从你的工资里扣除，让你偿还这笔贷款。如果你运气好，从来没有发生过什么医疗事件，当你年满 65 岁转入 Medicare 时，你就能把所有存下的钱以及累积的利息全部拿走。因为你想想，联邦政府会承保或担保你的学生贷款，会担保 SBA 贷款，会担保住房贷款甚至给你提供首付，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's really easy. It's the same thing I tell states, you know, that I've testified for. One, make all contracts with anybody who takes taxpayer money public. No redactions. Because the minute that happens, you start to have an efficient market and the costs go down. Two, make it so that anybody who can find a better price for less than their current out of pocket with their plan, make it apply to the deductible, allow it to apply to their deductible. Eight states do that at some level already. Three, for nonprofit hospitals, require them to publish their entire general ledger down to each detailed entry and all their procurement, um, receipts and, and requirements, right? So that everybody gets to see it. It's our money. We're the taxpayers, right? Four, instead of, um, current insurance plans, the way we have them, 72% of those big carriers' revenue comes from taxpayers. They don't take risk anymore. They off it. Everything's an arbitrage for them. So knowing that, we also have to consider that the one debt we never pay off till the day we die is our insurance premiums. Think about that. Whether it's Medicare, unless you're on Medicaid, right? You're paying till the day you expire. And when you need it, you have to fight for it in the current system and probably foreseeable systems. To me, if we were able to create a program where you just deposited what would be, let's just say, how much you pay for a premium under the, an ACA Silver Plan in your state, and we just went and did a deal with the bank and we said, okay, in Texas for a family of five, it's $2,100 at your income, right? So you just keep on depositing $2,100 and it accrues and you own it. But it has to be deposited if you want to participate in this program. And then if you have a, um, medical incident or pharmaceutical incident, right? You can take that money. If it's not enough, we've worked out a deal with the bank where two things happen. One, the bank will loan you money up until a, a point where stop loss kicks in, which means we're going to take part of that money you deposit and use it for stop loss coverage. And two, the federal government or the state is going to guarantee that loan to you so that the provider is not out. And we're still going to, you know, deduct it from your payroll so that you pay it back. And if, you know, you're lucky and you never have an incident and you get to save all that money when you turn 65 and go on Medicare, you just get all that money and all the accrued interest. Because if you think about it, the federal government will, you know, cover or, um, guarantee your student loans, they'll guarantee SBA loans, they'll guarantee home loans or give you a down payment, right?
+
 </details>
 
 **[Speaker 2]**: 还有第三世界国家。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Third world countries.
+
 </details>
 
 **[Speaker 1]**: 我们什么都担保，甚至农业项目。但唯独在最重要的事情上，也就是保障我们的医疗健康上，祝你好运。你要是出了严重车祸，自求多福吧。我们可能会把你推给医院。他们必须收治你。所以我会制定一个计划，规定你必须存入这笔钱。银行会有担保，就像抵押贷款或其他贷款一样，会借给你这笔钱。然后我们会在超过某个金额（比如 4 万美元，具体多少看情况）后启动联邦止损项目。这样一来，保险公司就拜拜了。
 这样一来，你也不用再据理力争了，因为那是你自己的钱，你想怎么花就怎么花。当然，我们必须设定门槛，规定你在哪里以及如何花费这笔钱。这样你就不会随便拿去给你那个说能帮你治好骨折脚趾的 Billy 表弟，对吧？但在这些约束之内，我认为这样一来我们就有了一个更好的体系。所以如果我在医疗方面提供建议，这就是我会做的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: We'll guarantee all these things, even agricultural things. But the most important thing, you know, covering our healthcare, good luck. You know, you're in a bad accident, good luck to you. And we'll maybe push it off to the hospitals. They have to take you in. So I would create a plan that says you have to, you know, you have to, um, deposit this money. The bank will have a guarantee, just like a mortgage or whatever, will loan you this money. And then we'll have federal stop loss programs above some amount, 40,000, whatever it may be. Now, all of a sudden, bye bye insurance companies. Now, all of a sudden, you're not fighting back because it's your money to spend as you choose. Now we'll have to set thresholds on where and how you can spend it. So you don't just go give it to your cousin Billy who said he's going to fix your, fix your broken toe, right? But within those constraints, I think now all of a sudden we have a better system. So that's what I would do if I was advising, um, in terms of healthcare.
+
 </details>
 
 ### AI 行业、社交媒体算法与数据中心
 
 **[Speaker 3]**: 那关于……你的天赋之一是讲故事和更广义的营销。至于 AI 行业，显然 AI 在美国格外不受欢迎。如果你在为 OpenAI 或 Anthropic 出谋划策，教他们如何扭转这种局面，还有关于数据中心的整个风波，我很好奇你会给整个 AI 行业什么建议。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: What, what about, uh, you know, you, you, one of your gifts is storytelling and, and marketing more generally. What about the AI industry in terms of, obviously AI is, you know, uniquely unpopular in, in, in the US. If you were advising, you know, OpenAI, if you're advising Anthropic on how to sort of change, change those numbers. And then there's a whole sort of data center, uh, sort of saga. I'm, I'm curious what your advice would be to the broader AI industry.
+
 </details>
 
 **[Speaker 1]**: 我和他们聊过这些，对吧？我直接告诉他们，他们就是蠢，明白吗？因为现在几乎控制着这个国家每个人思维方式的，是社交媒体算法。真的，我当时正和一位一起工作的二十二三岁的朋友聊天。我们在谈论政治，讨论昨天我们投了谁的票、怎么投的、为什么投。我说，那你的朋友们呢，其他二十三四岁的年轻人？他们说他们的朋友住在德克萨斯州，甚至都不知道 Ken Paxton 或 James Talarico 是谁。
@@ -569,14 +705,18 @@ Does that make sense to you guys? Or do you guys think I'm an idiot?
 社交媒体，也要教育我们的立法者和不管谁当总统的人了解社交媒体。因为我不认为他们真正理解这种影响：我们不再读同一份报纸、同一本杂志，不再看同一个网站、同一档新闻节目。我们每个人都有自己独特的 TikTok 信息流。你的信息流和我的不一样。比如，了解你孩子最好的方式就是看看他们的社交媒体信息流。像我 17 岁的儿子，里面全是篮球、篮球、篮球。
 现在我开始看到一点政治内容冒出来了，但紧接着又是辣妹、辣妹、辣妹，篮球、篮球、汽车、汽车、汽车。我就想，好吧，这就是典型的 17 岁男孩，对吧？但除非那些大型前沿模型公司彻底明白，他们必须想办法成为每个人信息流的一部分，否则他们发再多的立场文件也都是徒劳。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I've had these conversations, right, with them. And I told them they're idiots, you know? Because what controls how every, pretty much everybody in this country thinks right now, social media algorithms. Literally, I was having a conversation with a 20, 23 year old friend that I work with. And we're talking politics. We're discussing who we voted for yesterday and how and why. And I said, well, what about your friends, the other 23, 24 year olds? And they said that their friends didn't even know, living in Texas, didn't even know who Ken Paxton or James Talarico were. Or are, right? Which is insane in my mind, right? Insane in this person's mind. But it reinforces the fact that you get more of what you seek via algorithms. And if you really have the best AI, you should be able to not only reverse engineer those algorithms, but put together a marketing program, because you sure tell everybody you can do marketing programs through, you know, your, your bots, your bot or dot or whatever, and really start marketing there. Because this applies to politics, it applies to AI, it applies to everything in this country. The divisiveness, we all have our unique AI feed in the social media platforms we use. And those platforms don't give a shit what it feeds you within some minimal constraints. And so everybody looks at the world differently. The days, particularly for younger people of thinking, you know, just buy more ads and ruin our football games and our basketball games and everything's fine. You know, maybe older people vote more and that's maybe why. But it's useless when you're trying to change hearts and minds about AI specifically. Even though the irony of it all, it's that the, it's the AI behind the, the algorithms that's ruining everything. But as long as section 230 is there, we are where we are at. And as long as, you know, unless we take an Australia type approach or some states type approach of 16 and under, then my, what I told them specifically, you need to use your AI to segment everything and figure out the best way to put together marketing promotion and however else you want to do it. Do it like the Russians do it. It doesn't matter, right? Because that's what's at stake for you. But people, you know, data center hate is just a proxy for not being able to understand AI. And not all, know all the pieces. And I don't blame people at all, right? And just like employers have been really dumb with their healthcare benefits, a lot of communities have been really dumb with the, the deals they've negotiated for data centers. You know, and they've fallen for the contractual terrorism in a lot of, a lot of cases. But, you know, to me, educating them about social media and legislate, and educating our legislators and whoever's president about social media. Because I don't think they truly understand the impact that we don't all read the same newspaper, the same magazines, look at the same websites, watch the same news shows. We all have our own unique TikTok feed. Your feed is not like mine. Like, the best way to find out about your kids is to just look at their social media feed. Like my 17 year old son, it's basketball, basketball, basketball. Now I'm starting to see a little bit of politics pop up, but then hot girl, hot girl, hot girl, basketball, basketball, car, car, car. And I'm like, okay, this is typical 17 year old guy, right? But until the, the big, um, frontier models understand completely that they have to figure out how to become part of everybody's feed, they're going to be putting out all these position papers that are useless.
+
 </details>
 
 ### 创业者的空白机会与 AI 使用建议
 
 **[Speaker 2]**: 是啊，Mark，我们完全同意你之前说的，现在是活着以及成为创业者的最好时代。而且，历史上那么多曾经棘手的问题，现在突然之间都可以解决了。话说回来，在市场上有哪个领域——你见过很多创业者，也看到世界各地的人在各个领域创业——有没有哪个领域让你觉得“为什么没有人在这儿创业”？你认为对创业者来说仍然是空白的机会？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, no, I mean, Mark, we agree with you that what you said earlier about this is like the best time to be alive and, and an entrepreneur. And, you know, so many things that again, were intractable, uh, historically are now all of a sudden addressable. Ways, is there an area of the market, and you meet a lot of entrepreneurs and see, you know, sort of people building in all sorts of areas of the world? Are, is there like some area where you're like, why is no one building here? Like that you think is still a white space opportunity for entrepreneurs?
+
 </details>
 
 **[Speaker 1]**: 所有领域都是。说真的，我去和年轻人交流时，我总是告诉他们，未来只会有两种公司：精通 AI 的公司，以及已经倒闭的公司。如果你花时间去学习它——而且在使用 AI 的方式上也有两种人：一种人用 AI 来学习任何东西，另一种人用 AI 是为了自己不用学习任何东西。如果你属于那种用 AI 来学习任何东西的人，并且你意识到哪些类型的公司和问题还没有被 AI 解决，
@@ -586,20 +726,28 @@ Does that make sense to you guys? Or do you guys think I'm an idiot?
 我们还没有看到那种让人觉得“哦，那是什么？他们为什么要那么做？那里的机会是什么？”的公司，然后他们比我们先一步意识到了那个机会，对吧？这有点像 Friendster，你一开始会觉得，“哇，那是什么？”所以如果你正在寻找机会，我认为最核心的一件事就是什么都问。我是说，我一直都在这么做。就是不断问：“你觉得这个怎么样？你觉得这个怎么样？你觉得这个怎么样？”
 我甚至把两部手机并排举在一起，把一个的输出喂给另一个，让它们互相展开对话，我在旁边听着。不要因为使用 AI 做一些让人觉得很不自在、很怪异的事情而感到害羞，因为那种不自在感，很可能就是通往具有突破性和颠覆性事物的道路。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: All of them. You know, seriously, you know, when I go talk to kids, and I always tell them, there's going to be two types of companies, those who are great at AI and those who have gone out of business. And if you take the time to learn it, and then there's two types of people and how they use AI. Those who use AI to learn anything and those who use AI so they don't have to learn anything. And if you're one of those people who uses AI so that you can learn anything and you realize what type of companies and problems aren't being solved by AI, don't be shy to just talk to your AI, you know, and I say this not just to kids, to 50 year old, 60, 70 year old entrepreneurs. The biggest challenge right now with people, entrepreneurs using AI is the comfort level of talking to your AI, whether it's by voice or typing, whatever it is, because it's, there's still a lot of hesitancy. You know, just like back in the day, those first spreadsheets, people still had their 10 key adding machine and they would check it to make sure the spreadsheets were right. You still, you do have to check the output, but you have the opportunity to take the output of Grok and put it into ChatGPT. And the output of, like, when I go through all these contracts I was telling you about, I start with one and said, hey, one of your peers came out and said this about this contract. What do you think? And spend a couple of hours. That's all young entrepreneurs. So when you ask me, is there one thing I truly believe? It's everything. Everything will change. This is the greatest transitional technology we have ever seen. And I'm on, I've been around for all of them, right? And this blows them all away. The hardest part is just going for it. And that's where Silicon Valley and, you know, kids from the, the Bay Area, I think have a little bit of an advantage because they see their parents and friends and the culture there as a little go, go, go, go, go. But I think the rest of the country and the rest of the world, once they get that confidence level, you're going to start to see businesses we never imagined pop up. Because we're not seeing that yet. You know, we're not seeing companies where it's like, oh, what is that? You know, why are they doing that? You know, what is the opportunity there? And then they realized it before we did, right? It's kind of like Friendster, you know, you first like, whoa, what was that? And so I think the biggest thing to focus on if you're, you know, looking for something is ask anything. You, I mean, I do it all the time. It's just like, what do you think about this? What do you think about this? What do you think about this? You know, I've held phones up next to each other and take the output and have them to have a conversation with each other. So I can listen in. Don't be shy about using AI and things that feel really uncomfortable and weird because that uncomfortableness is probably the path to something that is groundbreaking and game changing.
+
 </details>
 
 **[Speaker 2]**: 太棒了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Love it.
+
 </details>
 
 **[Speaker 3]**: 这是一个很棒的收尾。Mark，非常感谢你来参加我们的播客。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: That's a great note to, to wrap on. Mark, thank you so much for coming on the podcast.
+
 </details>
 
 **[Speaker 1]**: 聊得很开心。谢谢大家。谢谢 Julie，谢谢 Eric。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It was fun. Thanks, guys. Thanks, Julie. Thanks, Eric.
+
 </details>

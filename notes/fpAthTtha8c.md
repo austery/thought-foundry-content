@@ -33,24 +33,29 @@ status: evergreen
 
 **>>**: 是啊，我当时就觉得……
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  I
  was
  like
+
 </details>
 
 **>>**: 那一个是我知道的。[音乐]
 <details><summary>Original English</summary>
+
 **>>**: That
  one
  that
  [music]
  I
  know.
+
 </details>
 
 **>>**: 那感觉就像 Corey，我所处的那种处境。
 <details><summary>Original English</summary>
+
 **>>**: That
  feels
  like
@@ -61,25 +66,33 @@ status: evergreen
 
 
 in.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 干杯。
 <details><summary>Original English</summary>
+
 **>>**: Cheers.
+
 </details>
 
 **>>**: 干杯。
 <details><summary>Original English</summary>
+
 **>>**: Cheers.
+
 </details>
 
 **>>**: 大家好，欢迎来到 Latent Space 烹饪系列，在这个系列中我们邀请创始人与研究人员，[音乐] 让他们尽情发挥厨艺。今天我们迎来了一位非常特别的嘉宾，OpenAI 的首席研究官 Mark Chen。[音乐] 欢迎你，Mark。
 <details><summary>Original English</summary>
+
 **>>**: Hey
  guys,
  welcome
@@ -131,18 +144,22 @@ officer
 
 Welcome,
  Mark.
+
 </details>
 
 **>>**: 谢谢你的邀请，Alan。
 <details><summary>Original English</summary>
+
 **>>**: Thanks for
  inviting
  me,
  Alan.
+
 </details>
 
 **>>**: 好的，感谢你的到来。我想，首先这一切源于一个灵感，之前听说过一个故事，Mark Zuckerberg 会做汤试图挖走研究人员，作为回应，你也给研究人员送去了汤。这是真的吗？这事真的发生过吗？起作用了吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  thank
  you
@@ -202,10 +219,12 @@ true?
  Did
  it
  work?
+
 </details>
 
 **>>**: 哦，你知道的，这绝对是个真实的故事。我也确实给我们自己的研究人员送过汤。我认为那件事后来稍微平息了一些。我觉得我们最终占了上风，不过是的，在 AI 涉及的种种疯狂事情中，这依然是一个非常有趣的故事。
 <details><summary>Original English</summary>
+
 **>>**: Oh,
  you
  know,
@@ -266,10 +285,12 @@ craziness
  AI
  is
  involved.
+
 </details>
 
 **>>**: 你平时经常做饭吗？这是你熟悉的事情吗？
 <details><summary>Original English</summary>
+
 **>>**: How
  often
  do
@@ -283,10 +304,12 @@ craziness
 you're
  familiar
  with?
+
 </details>
 
 **>>**: 哎呀，你知道的，我确实喜欢做饭，但我没有经常做饭的奢侈条件。所以我平时工作日每天晚上基本上都有工作晚餐，而且，可能到了后 AGI 时代，这会成为我的爱好吧。我一直开玩笑说，一旦一切尘埃落定，我就要去开个面条摊。
 <details><summary>Original English</summary>
+
 **>>**: Well,
  you
  know,
@@ -363,10 +386,12 @@ once
  it's
  all
  over.
+
 </details>
 
 **>>**: 是啊是啊，后 AGI 时代，希望那个摊位还能在。太好了。我想看着我们面前摆着的这些材料，你大致能猜到我们要做什么吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  yeah,
  you
@@ -415,19 +440,23 @@ an
 
 
 making?
+
 </details>
 
 **>>**: 呃，韩式豆腐汤，也许？
 <details><summary>Original English</summary>
+
 **>>**: Uh
  Korean
  tofu
  soup,
  maybe?
+
 </details>
 
 **>>**: 对，对，大体上就是这个。我们就是从你给研究人员送汤的故事中获得的灵感。所以我们要煮一份韩式豆腐炖汤，而且还有我要煮的大虾。准备好开始了吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  yeah,
  that's
@@ -481,10 +510,12 @@ be
  ready
  to
  go?
+
 </details>
 
 **>>**: 好啊，来吧。我们开始吧。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  let's
  do
@@ -492,10 +523,12 @@ be
  Let's
  do
  it.
+
 </details>
 
 **>>**: 太好了。好的，我们可能应该做的第一件事是先把蔬菜分开，然后切开。基本上，我们想要做的就是把带有泥土的脏部分切掉，然后把它们分开放好。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  Okay,
  so
@@ -551,24 +584,30 @@ then,
  separate
  that
  across.
+
 </details>
 
 **>>**: 这个我知道。
 <details><summary>Original English</summary>
+
 **>>**: that
  I
  know.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 ### 交易员背景与研究能力的培养
 
 **>>**: 好，行。然后就放在那里。你可以切那个。在切的同时，我想顺便多问问你的背景。在过去，你曾经做过交易员。甚至 Sam 我记得去年四月份也发过推文，说如果你是高频交易员，应该考虑加入 OpenAI 来构建 AGI。那么，你认为做交易员和做研究员之间有什么关联吗？还是说这只是一个非常硬核且竞争激烈的领域，能够涌现出很多优秀的员工？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  okay.
  And
@@ -701,10 +740,12 @@ employees
  can
  come
  from?
+
 </details>
 
 **>>**: 我觉得最重要的一点是，有很多研究人员最初并没有接受过机器学习或 AI 研究的正式训练。我们一直非常坚信可以通过培养来让人胜任这项工作。我认为真正困难的事情在于创造性地解决问题以及跳出框架思考的能力。并不一定非得去读个博士，尽管读博确实能带来宝贵的技能。至于交易这个特定行业，我的意思是，我不知道它算不算特别特殊的职业。我的理解是，我们有优秀的数学家加入，也有优秀的物理学家加入，但交易属于那种非常无法投机取巧的事情。[清嗓子] 你无法在现实世界中作弊，对吧？这是一个很难去优化的指标。而且它还具有很多特征，比如在这个领域细节真的非常重要。这是一种极其严酷的优化，要榨干系统中的每一滴汁水。其中的一些技能是可以迁移过来的。
 <details><summary>Original English</summary>
+
 **>>**: I
  think
  really
@@ -978,10 +1019,12 @@ those
  skills
  transfer
  over.
+
 </details>
 
 **>>**: 明白了。对于想要进入研究领域、比如说没有博士学位的人，你认为他们可以通过学习哪些主要特质或事物来培养“研究品味”？因为我认为对于想进入这个领域的人来说，这可能是他们感到非常陌生的一大核心部分。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
  Yeah,
@@ -1054,10 +1097,12 @@ be
  foreign
  to
  them.
+
 </details>
 
 **>>**: 是的，我想说这其实有点被高估了。它确实是需要培养的东西，但我发现培养它的最好途径其实就是复现。你应该挑选那些你非常钦佩的论文，然后尝试去完整复现它。在我的记忆中有很多这样的实践脱颖而出。比如在 2018 年，有像 ResNet、PixelCNN 这样的工作，我仅仅通过尝试完全复现它们的训练曲线，达到论文所提示的精确训练损失或困惑度，就学到了非常多的东西。你会看到很多人们平时不怎么谈论的技巧，但一旦你往下深挖几层，就能掌握那些技巧。而且，最初带我进入这个领域的契机是……
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  I
  mean,
@@ -1279,15 +1324,19 @@ too,
  the
  field
  was
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 当 AlphaGo 与李世乭对弈的时候。我觉得那对很多人来说都是一个转折点。它太令人鼓舞了。我真正全力以赴投入的第一个大项目，就是“我能不能把 DQN 跑通？”
 <details><summary>Original English</summary>
+
 **>>**: when
  AlphaGo
  played
@@ -1352,22 +1401,28 @@ really
 
 
 working?
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 ### 从“第37手”到长程智能体与强化学习边界
 
 **>>**: 是啊，确实如此。我想在那几盘棋里，好像是第 37 手，看着它发生以及见证所有那些进展真是太不可思议了，再看到我们今天所达到的位置，尤其是在研究方面。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Yeah,
  that's
@@ -1423,10 +1478,12 @@ have
 
 the
  research.
+
 </details>
 
 **>>**: 如今在几乎每一个领域都能看到类似“第 37 手”的表现，这难道不是很疯狂吗？数学领域有第 37 手，计算机科学和编程里也有。甚至感觉很多人在今年年初醒来时都惊呼：天哪，智能体已经在我的行业里起效了。他们基本上意识到，这些模型可以为他们完成长程且有意义的工作。
 <details><summary>Original English</summary>
+
 **>>**: I
  mean,
  isn't
@@ -1532,10 +1589,12 @@ long
  work
  for
  them.
+
 </details>
 
 **>>**: 是的，一点没错。看到这些确实非常震撼，我自己工作里也都在用它。好的，我们接下来的步骤很简单，切洋葱就行。这里我们需要做的就是把它切成丁。你认为是否存在某些职业，强化学习（RL）可能更难切入？比如编程可能相对容易，因为无论是通过代码库还是你要完成的任务，大量上下文都是可以直接获取的；但如果要去做初级顾问的工作，所有的背景信息都有些分散，可能就会更困难。你怎么看待这些不同的场景？是否有某种评估正确途径的方法？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  no,
  that's
@@ -1725,10 +1784,12 @@ of
 
 
 approach?
+
 </details>
 
 **>>**: 是的，我认为在传统意义上，当涉及到主观多于客观的领域时，RL 往往会遭遇阻力。如果想找一个例子，那就是创意写作。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  I
  mean,
@@ -1799,15 +1860,19 @@ example
  is
  creative
  writing.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 拿两篇创意写作作品来说，两位专家可能会有截然不同的看法。
 <details><summary>Original English</summary>
+
 **>>**: Where,
  you
  know,
@@ -1833,15 +1898,19 @@ experts
 
 
 opinions.
+
 </details>
 
 **>>**: 确实。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 所以在这些难以评分的领域，RL 直接应用的空间是最小的。我知道很多人正在开发将 RL 应用到这些场景的技术，但就目前而言，只有在存在不容置疑的事实依据的地方，比如数学和计算机科学，你可以明确证明对或错，在那些地方你才会看到它真正腾飞。
 <details><summary>Original English</summary>
+
 **>>**: So,
  it's
  these
@@ -1950,10 +2019,12 @@ kind
  really
  taking
  off.
+
 </details>
 
 **>>**: 是的。这其实引出了一个关于评估这些领域的思考。随着模型变得越来越强大，甚至在诸如解决国际数学奥林匹克（IMO）竞赛题上达到饱和……
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  No,
  that
@@ -2000,16 +2071,20 @@ saturate,
 
 IMO
  questions.
+
 </details>
 
 **>>**: 是的，对。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  yeah.
+
 </details>
 
 **>>**: 你怎么看待评估超人类智能？比如当它变得如此厉害，甚至连前 0.01% 的顶尖人类都难以企及的时候，我们该如何拓展智能的前沿？
 <details><summary>Original English</summary>
+
 **>>**: Um
  how
  do
@@ -2064,10 +2139,12 @@ push
  frontier
  of
  intelligence?
+
 </details>
 
 **>>**: 这确实很不可思议，我觉得很多关键点集中在与真实世界的交互上。过去当我们思考如何超越编程竞赛这类测试时，我们最初采取的主要方向是转向真实世界的研究，对吧？我们看到模型在发现全新定理以及推进硬科学前沿方面做得越来越好了。但即使在今天，这也已经不再令人惊讶了。我们现在几乎觉得模型能解决极其困难的问题是理所当然的，它们能够做出贡献，甚至在不同领域之间建立新颖且深刻的联系。因此，我们把编程协同工作视作一个能检验模型是否能在高上下文环境和真实长程环境中学习的领域。
 <details><summary>Original English</summary>
+
 **>>**: No,
  it's
  kind
@@ -2303,12 +2380,14 @@ high-context
 
 long-horizon
  settings.
+
 </details>
 
 ### 烹饪翻炒与扩展定律信仰
 
 **>>**: 明白了。好的，这很有道理。既然你把所有蔬菜都切好了，我们现在可以进行下一步，也就是翻炒。我们可以用这个脉冲炉，之前见识过，非常强劲。我把它打开。我们倒点油炒一下。把锅放在前面的炉头上，然后……
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
  Okay.
@@ -2378,15 +2457,19 @@ turn
 
 saute
  it
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 **>>**: 加点油。把锅放在前面的炉头上，然后……
 <details><summary>Original English</summary>
+
 **>>**: with
  some
  oil.
@@ -2403,18 +2486,22 @@ the
  burner
  and
  then
+
 </details>
 
 **>>**: 这些炉子真酷。
 <details><summary>Original English</summary>
+
 **>>**: These
  are
  cool
  stoves.
+
 </details>
 
 **>>**: 是的，倒点油进去。倒一大勺就行。完美。然后我们可以打开炉子。按一下，然后转动旋钮。太棒了，完美。等锅热起来的时候，我们可以稍微等一下，[清嗓子] 然后把蔬菜放进去。不过回到对研究的看法上，是否存在一些普遍被接受、但你并不认同的观点？比如“预训练已死”，或者“语言模型永远无法带我们走向 AGI”。外面有许多观点非常含糊，显然也尚未得到证实。从你在 OpenAI 主导研究的角度来看，对于这类观点你怎么看？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  you
  can
@@ -2588,23 +2675,29 @@ leading
  things
  in
  OpenAI.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 比如像那些看法？
 <details><summary>Original English</summary>
+
 **>>**: Like
  things
  like
  those?
+
 </details>
 
 **>>**: 我坚信指数级增长和扩展定律（scaling laws）。所以对于任何看空的论调，我都相当强烈地反对。关于“预训练已死”，有趣的是这种论调在过去一两年左右才开始更广泛地传播开来，对吧？在大语言模型的发展历史中，很多人曾多次说过类似的话。大家总会指出某些瓶颈，说“因为这个瓶颈，你无法再扩大规模了”。但我们总能找到某种技术，无论是更好的工程实践，还是新的研究洞见，帮助我们冲破边界。因此我认为这只是在不断重复同样的事情：更精细的研究工程、更精细的数据工程、更精细的规模扩展。它总能解锁下一步扩展的能力。它已经持续适用了近 10 个数量级，没有任何理由认为它不会继续生效。
 <details><summary>Original English</summary>
+
 **>>**: I
  mean,
  I
@@ -2862,12 +2955,14 @@ reason
  keep
  keep
  holding.
+
 </details>
 
 ### 推理押注与 o1 诞生内幕
 
 **>>**: 是的，非常有道理。在帮助你们实现超越的那些研究押注中，你是否还记得早期的某些具体想法，当时大家都在说“这根本行不通”？
 <details><summary>Original English</summary>
+
 **>>**: Yeah, that's
  a
  very
@@ -2919,10 +3014,12 @@ this
  going
  to
  work?
+
 </details>
 
 **>>**: 是的，我认为推理（reasoning）就是其中最大的例子之一。我们向全世界推出的第一个重大突破是 o1，但要让它启动并不容易，因为在当时我们所处的环境下，“预训练加后训练”给人的感觉是一条如此有前景的范式。
 <details><summary>Original English</summary>
+
 **>>**: Well,
  yeah,
  I
@@ -3011,15 +3108,19 @@ such
  a
  promising
  paradigm.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 因此，即使在像 OpenAI 这样的公司里，人们自然也会质疑：既然眼前已经有一台运转良好的机器，为什么还要去做别的事？从根本上讲，这要归功于 Jakub、Ilya 以及许多在这一领域真正拥有信念和远见的人，我们才开始认真推进这项工作。即便如此，也花费了大量的引导与协调才让整个公司把这作为一项根本性的押注来全力支持。
 <details><summary>Original English</summary>
+
 **>>**: Um
  and
  so,
@@ -3126,23 +3227,29 @@ the
 
 fundamental
  bet.
+
 </details>
 
 **>>**: 明白了。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 ### 研究文化与自下而上的路线图
 
 **>>**: 你是如何培养激励研究人员的能力的？因为我认为做很多押注必然伴随着一些尝试的失败，但依然要在团队中建立信任，让他们知道最终某些押注会产生幂律效应。
 <details><summary>Original English</summary>
+
 **>>**: And
  how
  do
@@ -3211,10 +3318,12 @@ these
 
 
 effects.
+
 </details>
 
 **>>**: OpenAI 非常酷的一点在于，研究氛围让人感觉是一个英才体制（meritocracy）。很多时候，研究管理者本身就是过去做出最顶尖研究的人。所以我认为很多方向指引可以自顶向下推行。比如如果你的经理说：“看，我真的确信这是一条可行的道路”，大家通常都会认真考虑，毕竟这是一个你在研究品味和执行力上敬重了很久的人，而他现在对这个想法非常兴奋，这绝对是大家会重视的因素。所以存在良好的自上而下的引导。同时，OpenAI 另一个非常棒的地方是有自下而上的机制。我们很乐意被证明是我们错了，只要有人能拿出确凿的实证。很多类似的事情最终变成了我们研究路线图的核心部分。那些原本没有人在刻意主导的方向，某个一线研究员对其抱有强烈的信念，看到这样的突破也是一件非常令人欣喜的大事。
 <details><summary>Original English</summary>
+
 **>>**: You
  know,
  what's
@@ -3509,10 +3618,12 @@ big
  delight
  to
  see.
+
 </details>
 
 **>>**: 是的，完全赞同。我最近在你接受的另一次采访中听到，即使在我们见证了模型发展以及其他公司的诸多动向之后，你们内部的研究路线图其实并没有真正改变。你们多长时间重新评估一次，甚至主动做出调整？我想随着周围的一切不断进步，这应该不是很多被动式的决策，但你们是如何思考这一过程的？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  no,
  absolutely.
@@ -3627,10 +3738,12 @@ continues
  to
  get
  better?
+
 </details>
 
 **>>**: 是的，我认为高层次的研究路线图应该是稳定的，人们需要有所依托，需要看到通向我们目标的路径。我很庆幸我们坚持了这个方向相当长的一段时间。但具体的实现细节会随着时间而变化。排期的先后顺序非常重要，相对资源的分配非常重要，一线具体的实施步骤也非常重要。我们会有促使我们重新审视这些问题的时间节点。其中一个例子就是进行算力分配的时候。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  so
  I
@@ -3786,15 +3899,19 @@ example
  we
  do
  compute.
+
 </details>
 
 **>>**: 明白。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 这份工作的一部分就是弄清楚如何给各个项目分配算力。这是一个质疑和反思的时刻：我们是否真的把算力和人力用在了最高优先级的押注上？
 <details><summary>Original English</summary>
+
 **>>**: Um,
  one
  of
@@ -3850,10 +3967,12 @@ use
 
 priority
  bets?
+
 </details>
 
 **>>**: 是的。你能进一步澄清一下你所说的高层次与更具体的实现细节之间的区别吗？比如高层次是指像“AGI 是我们的北极星”这样宽泛，还是比这更具体一些？顺便说一句，我一直在不停加油。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
 
 
@@ -3928,12 +4047,14 @@ more
  granular
  than
  that?
+
 </details>
 
 ### 组织架构与算力分配
 
 **>>**: 在最高层面，我们有专注于预训练的组织，旨在赋予模型大量的世界知识；我们专注于 RL，教模型如何利用这些知识进行推理，把零散的洞见串联起来；最后是对齐和后训练。在这些领域中，我们始终在探索如何扩展主线，同时也在探索从根本上解锁不同扩展属性或更激进扩展属性的新押注。
 <details><summary>Original English</summary>
+
 **>>**: Um
  well
  yeah,
@@ -4064,21 +4185,27 @@ properties
 
 
 properties.
+
 </details>
 
 **>>**: 明白了。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 我听说每隔一到两个月，你们就会梳理大约 300 个可以推进的研究项目？当你决定真正对哪些项目加码、对哪些不加码时，是否有某种方法来磨练决策能力？毕竟肯定有许多才华横溢的研究人员提出了各种可行的研究想法。
 <details><summary>Original English</summary>
+
 **>>**: And
  so
  even
@@ -4174,10 +4301,12 @@ possible
  ideas
  to
  pursue.
+
 </details>
 
 **>>**: 这完全是出于聚焦的精神。你可能听过这样一种说法，我们在 OpenAI 正在高度聚焦我们的押注，同时我们也在尝试进行更有针对性的指令式算力分配。我不喜欢对经理们进行微观管理。我认为赋予他们权力非常重要，直接把大块算力划拨给你想要支持的核心大押注。
 <details><summary>Original English</summary>
+
 **>>**: so
  I
  think
@@ -4285,10 +4414,12 @@ of
 
 
 make.
+
 </details>
 
 **>>**: 这就是你说的指令式分配的意思吗？
 <details><summary>Original English</summary>
+
 **>>**: And
  then
  is
@@ -4301,10 +4432,12 @@ make.
 
 directive
  like
+
 </details>
 
 **>>**: 是的。但同时也给他们灵活的算力池，他们可以自由分配给他们相信的事情，或者根据我们规定的分配进行微调。我认为就是把每个组织少数几个（比如三到五个）押注绑定到核心研究路线图上，然后让经理和部门负责人放手去推进。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  yeah,
  yeah.
@@ -4419,12 +4552,14 @@ leads
  things
  from
  there.
+
 </details>
 
 ### 研究潜质的甄别与研究人员的多样性
 
 **>>**: 明白了，这很有道理。对于有潜力的新生代研究人员，在面试场景中，是否有特定的信号或方法让你识别出“这个人有潜力成为对组织产生特定影响的研究员”？还是主要看他们之前做过的研究，以此来决定他们是否能继续走下去？
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
  Okay,
@@ -4522,10 +4657,12 @@ dictates
 
 continue
  on?
+
 </details>
 
 **>>**: 在一个人来到 OpenAI 之前，这是一个很难判断的问题，确实如此。对于很多优秀的研究经理来说，他们随着时间推移与大量研究人员合作过，会形成一种直觉：比如他们说的话、他们提出的想法，是否切中要害，或者是否与你个人在思考的事情契合？所以存在这种直觉检验：他们的直觉是否与你的直觉一致？但一开始确实很难看准。通常在半年到一年内，谁的发展轨迹最强、谁能产生巨大影响力，就会变得非常清楚。所以老实说，这很难，但在 OpenAI 看到许多人经历研究成长之后，你就会对谁在哪些领域更有活力形成直觉。另外需要提到的一点是，并不是每个研究人员都是一样的，产生影响的方式有很多种。有的人拿到一个明确的想法，能比任何人都更快地落地实现；也有的人会提出那种看似过于疯狂、但其实又有道理的想法，能用全新的视角看待世界或开创完全不同的项目来打动你。产生影响力的方式有很多。
 <details><summary>Original English</summary>
+
 **>>**: Um,
  it's
  a
@@ -4916,10 +5053,12 @@ project.
 make
  an
  impact.
+
 </details>
 
 **>>**: 这很有帮助。进一步展开来说，你认为顶尖工程师与顶尖研究人员之间有相似之处吗？我常听说顶尖工程师（即使在小公司和初创企业）能把一个极其微小的想法一路推进到生产环境。我推测在研究中，是不是指把一个想法一路推进到通过产品交付给最终用户？还是说他们更纯粹地关注研究，而不考虑最终产品形态以及客户如何使用？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  No,
  that's
@@ -5061,10 +5200,12 @@ it's
  by
  the
  customer?
+
 </details>
 
 **>>**: 研究的特点在于很多时候前方的道路是不明确的。区分研究人员的关键在于他们有多频繁地指向正确的方向，以及正如你所说的“品味”。在工程领域，有某些成熟的模式是行之有效的，比如想要构建一个某种形态的产品，工程原则通常非常相似。但对于研究而言，稍有不同的地方在于具备良好的研究品味、能够说服他人相信你所做的事情非常有前景，并将其整合进核心研究路线中。
 <details><summary>Original English</summary>
+
 **>>**: Well,
  I
  yeah,
@@ -5230,23 +5371,29 @@ integrate
 
 room.
  Yeah.
+
 </details>
 
 **>>**: 明白了。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 ### 基准刷榜与评测危机
 
 **>>**: 太好了。看起来我们的蔬菜处理完了，现在需要同时进行多项操作了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  Okay,
  it
@@ -5267,15 +5414,19 @@ with
 
 
 multitask.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 我们要往锅里倒些水，作为汤的底汤。在右上角，对，就是这里。拧开盖子。我往这里倒一些。你也可以倒一些。在汤慢炖、加入蔬菜的同时，我们来煎大虾。好的。
 <details><summary>Original English</summary>
+
 **>>**: So,
  we're
  going
@@ -5354,15 +5505,19 @@ add
 
 
 Okay.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Um
+
 </details>
 
 **>>**: 让我快速清理一下。目前看起来一切顺利。洋葱和蘑菇煎出了一些焦色。把这个打开。一个看起来非常有趣的领域是评测（evals）。具体来说，是否有过这样的情况：仅仅凭感觉测试（vibe checks）觉得模型表现非常好，但在实际基准测试中表现却非常糟糕？还是说这两者高度相关，比如 SWE-bench Verified 分数高，感觉上它处理编程任务的能力也必定非常强？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  so
  let
@@ -5515,10 +5670,12 @@ check
 really,
  really
  high?
+
 </details>
 
 **>>**: 不，不是的，确实存在这种脱节的现象。在内部我们称之为“刷榜”（bench maxing），我不确定外界是否也这么用。你完全可以对某些特定分布过拟合，而这并不能反映真实的泛化能力。因为简单粗暴的做法就是针对基准找出一堆极为相似的样本，在这些样本上进行过度训练。除此以外，该领域另一个令人担忧的问题是，公认的黄金标准基准数量很少。
 <details><summary>Original English</summary>
+
 **>>**: No,
  no.
  I
@@ -5680,15 +5837,19 @@ canonical
 
 
 low.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 我们确实处在一场评测危机中，大家耳熟能详的所有优秀评测，比如 SAT 等等，全部都被彻底饱和了。我们急需找到对模型进行基准测试的好方法。像 Codex 这类工具的一大优势就是极大加快了评测的迭代速度，一个人就能快速搭建出高质量的评测集。此外，将模型实际部署出去也是一种有趣的评测方式，可以在用户使用时直接观察评测效果。在数学、编程和软件工程领域，你可以从这种广泛的实际部署中感知到模型在何处崩溃、能承受多长的任务周期。
 <details><summary>Original English</summary>
+
 **>>**: And
  we
  really
@@ -5804,15 +5965,19 @@ quickly
 
 
 eval.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 另一个有趣之处就在于部署模型带来的直接反馈。在数学和编程这类任务中，你能了解它们执行任务的跨度上限。
 <details><summary>Original English</summary>
+
 **>>**: Um
  another
  kind
@@ -5903,12 +6068,14 @@ very
  broad-based
  deployment.
  So.
+
 </details>
 
 ### 评测团队与模型优化团队的机制隔离
 
 **>>**: 是的，这很有启发。现在把虾放入热油中煎上色。进一步追问一下，你如何在取得优异基准成绩的同时，又不陷入你所说的“刷榜”？因为你希望保持真诚、不投机取巧，但如果得分比竞品低，消费者可能会觉得“你的分数不高，模型可能就没那么好”。你如何平衡这两者的冲突？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  no,
  that's
@@ -6051,10 +6218,12 @@ good."
 
 those
  dichotomies?
+
 </details>
 
 **>>**: 关键在于必须基于具有代表性的混合评测集来运作，并且持续投入创建新的评测。有一种理念是：一个评测一旦公开发布到世界上，它就不再是一个好的评测了。另外一点是与外部机构合作构建评测。在很多高难度的数理评测中，我们与外部组织合作，由他们为我们打造黄金标准。有一种非常有趣的理念，就是把构建评测的团队与负责优化……
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  I
  mean,
@@ -6228,16 +6397,20 @@ the
 
 
 optimizing
+
 </details>
 
 **>>**: 构建，好的。
 <details><summary>Original English</summary>
+
 **>>**: building,
  okay.
+
 </details>
 
 **>>**: ……模型本身的团队彻底分开。这样双方的利益动机就不会混在一起。评测团队的目标就是构建对模型来说极难的评测。这形成了一种天然的对抗机制，避免了自我欺骗，两个团队之间的激励机制得到了正确的对齐。
 <details><summary>Original English</summary>
+
 **>>**: the
  models
  themselves.
@@ -6301,15 +6474,19 @@ you're
 
 
 yourself.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 两个团队之间的激励在某种程度上以正确的方式对齐了。
 <details><summary>Original English</summary>
+
 **>>**: The
  the
  incentives
@@ -6328,10 +6505,12 @@ aligned
 
 
 teams.
+
 </details>
 
 **>>**: 你们也会参与构思、甚至决定应该与第三方合作开发哪些评测吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Yeah.
  do
@@ -6370,10 +6549,12 @@ should
 
 
 develop.
+
 </details>
 
 **>>**: 是的。我和 Jakub 的很多工作也包括引导评测的发展方向。我们会发现某些能力缺陷或我们渴望拥有的能力，而每一种能力的背面都是一项评测：你需要某种评测来衡量是否准确激发了你想要的能力，且激发得足够好。这需要大量的引导，让所有人在评测上达成共识也是一项艰难的工作。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Yeah.
  So,
@@ -6511,12 +6692,14 @@ is
  of
  tough
  work.
+
 </details>
 
 ### 与 Jakub 的协作与“参差前沿”
 
 **>>**: 确实如此。关于 Jakub，你在之前的采访中提到过他是一个非常幽默的人。关于和他共事，你有什么之前没分享过的趣事吗？你说过你们配合得非常默契，在研究上的讨论效率极高，推动前沿时帮助很大。除了幽默之外，还有其他趣事吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  No,
  that's
@@ -6620,15 +6803,19 @@ side
 things
  that
  you're
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 你问到趣事，他昨天跟我讲了个笑话，我觉得非常好笑。在很多方面我们共同管理着研究工作。据说有个研究员来找他说：“感觉我现在手下就像有一支由非常愚蠢的 IOI 形式主义者组成的军队。”Jakub 回复说：“感觉那正是我目前的处境。”
 <details><summary>Original English</summary>
+
 **>>**: You
  you
  asked
@@ -6736,15 +6923,19 @@ that
 
 I'm
  in.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 他就是有着极其犀利的讽刺和幽默感。
 <details><summary>Original English</summary>
+
 **>>**: You're
  like,
  so
@@ -6764,10 +6955,12 @@ just
 
 
 Yeah.
+
 </details>
 
 **>>**: 职场中有幽默感真棒，尤其是在推动重大工作前沿时能起到很好的调节作用。这也让我想起了一种奇怪的现象：模型在 IMO 甚至 IOI 上表现极佳，但在人类能轻松完成的某些日常平淡任务上却表现挣扎。对此你怎么看？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  that's
  great.
@@ -6867,10 +7060,12 @@ easily
 
 
 about
+
 </details>
 
 **>>**: 对模型来说符合直觉的东西，往往对人类并不直观。关于“参差前沿”（jagged frontier）这个比喻讨论得很多，模型天然擅长某些事情，可能是基于它见过的数据，或者基于我们能更容易教会它的东西。我认为这很大程度上也归结为上下文。模型所拥有的上下文并不多。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Yeah.
  I
@@ -7004,15 +7199,19 @@ have
  that
  it
  can
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 当然，视觉对人类来说是更具生物学天然本能的。所以确实存在某些参差的能力是模型比人类更擅长的，反之亦然。但在上下文方面，能够从单一任务中吸取教训并应用到未来的任务中，这种能力是目前很多 AI 从业者正在努力攻克的，而对人类来说这非常自然。
 <details><summary>Original English</summary>
+
 **>>**: Um
  vision,
  of
@@ -7131,22 +7330,28 @@ but
  natural
  for
  humans.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 ### 上下文窗口与上下文压缩
 
 **>>**: 关于上下文这一点，很多人常提到的唾手可得的方案就是单纯扩大上下文窗口，提供更多示例以提升模型表现。但实现它应该存在更多复杂性，因为即便有很大的上下文窗口和大量上下文，也可能会出现臃肿，甚至如大家所说的“上下文腐烂”（context rot）。你们是如何处理这个过程的？
 <details><summary>Original English</summary>
+
 **>>**: And
  on
  the
@@ -7243,15 +7448,19 @@ rot,
  people
  have
  said.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 你们如何经历这个过程……
 <details><summary>Original English</summary>
+
 **>>**: So,
  how
  do
@@ -7263,10 +7472,12 @@ rot,
 
 
 of
+
 </details>
 
 **>>**: 解决超长任务期学习的标准方法，通常就是天真地扩大上下文窗口，这可以理解。但正如你所说，实现长上下文与“把长上下文做好”之间存在很大差异。有许多大海捞针式的评估来衡量这一点。但除此之外，在工程和研究层面上也可以采用许多巧妙的捷径。例如，现在的很多编程产品都具备压缩（compaction）功能，你可以压缩提炼出的洞见或工作状态，这规避了单纯依赖原生超长上下文所需构建的极其困难且昂贵的基础原语。
 <details><summary>Original English</summary>
+
 **>>**: Yes,
  so
  I
@@ -7471,23 +7682,29 @@ that
 
 long
  context.
+
 </details>
 
 **>>**: 明白了。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
+
 </details>
 
 **>>**: 太好了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 ### 喷枪炙烤与通往 AGI 的重大押注
 
 **>>**: 好了，现在我们要进入有趣的部分了。我们稍微调小一点火，往锅里再添一点油，然后用火枪炙烤一下虾，让它增添更多风味。
 <details><summary>Original English</summary>
+
 **>>**: Okay,
  now
  we're
@@ -7545,15 +7762,19 @@ little
  flavor
  in
  there.
+
 </details>
 
 **>>**: 好。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 **>>**: 我先在我的锅里示范一下。
 <details><summary>Original English</summary>
+
 **>>**: So,
  I'll
  first
@@ -7572,32 +7793,42 @@ show
  it
  looks
  like.
+
 </details>
 
 **>>**: 但是……
 <details><summary>Original English</summary>
+
 **>>**: But
+
 </details>
 
 **>>**: 单样本学习（One-shot learning）。
 <details><summary>Original English</summary>
+
 **>>**: One shot
  learning.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 确实。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  indeed.
+
 </details>
 
 **>>**: 等等，我还没倒波旁威士忌呢。
 <details><summary>Original English</summary>
+
 **>>**: Wait,
  I
  I
@@ -7605,15 +7836,19 @@ show
  pour
  any
  bourbon.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 好的，等等。我们倒大约四分之一杯。好的。倒进去，关火，然后用喷枪炙烤。
 <details><summary>Original English</summary>
+
 **>>**: Okay,
  wait.
  So,
@@ -7645,36 +7880,46 @@ And
  then
  torch
  it.
+
 </details>
 
 **>>**: 太棒了。
 <details><summary>Original English</summary>
+
 **>>**: Awesome.
+
 </details>
 
 **>>**: 很好。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: All
  right.
+
 </details>
 
 **>>**: 好了，我觉得我学会了。
 <details><summary>Original English</summary>
+
 **>>**: Okay,
  I
  think
  I
  got
  this.
+
 </details>
 
 **>>**: 行，你想自己试试吗？
 <details><summary>Original English</summary>
+
 **>>**: Okay,
  yeah.
  So,
@@ -7688,17 +7933,21 @@ And
 
 your
  Yeah.
+
 </details>
 
 **>>**: 好啊，来。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  yeah.
  And
+
 </details>
 
 **>>**: 倒大约四分之一杯的一半左右，弄好后我把喷枪递给你。
 <details><summary>Original English</summary>
+
 **>>**: So,
  pour
  it
@@ -7725,15 +7974,19 @@ give
  this
  to
  you.
+
 </details>
 
 **>>**: 完美。
 <details><summary>Original English</summary>
+
 **>>**: Perfect.
+
 </details>
 
 **>>**: 很好。关火了。关火之后你可以再点火。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  So,
  it's
@@ -7753,16 +8006,20 @@ And
 it
  back
  on.
+
 </details>
 
 **>>**: 完美，好的。
 <details><summary>Original English</summary>
+
 **>>**: Perfect.
  Okay.
+
 </details>
 
 **>>**: 现在你拿着这个，按一下这个按钮点火。
 <details><summary>Original English</summary>
+
 **>>**: And
  then
  now,
@@ -7780,24 +8037,30 @@ hold
  press
  this
  button
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 **>>**: 点着它。
 <details><summary>Original English</summary>
+
 **>>**: to
  fire
  it
  up.
  Yeah.
+
 </details>
 
 **>>**: 酷。完美。很好。我正在炙烤它。火稍微有点小，不过挺好。太棒了，然后我们可以重新开火。
 <details><summary>Original English</summary>
+
 **>>**: Cool.
 
 
@@ -7832,15 +8095,19 @@ Great.
 
 
 again.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 然后我们把酒精煮挥发掉。
 <details><summary>Original English</summary>
+
 **>>**: And
  then
  we'll
@@ -7851,40 +8118,50 @@ again.
 
 
 alcohol.
+
 </details>
 
 **>>**: 好的，太棒了。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  Great.
  Great.
  Great.
+
 </details>
 
 **>>**: 太好了。感觉如何？
 <details><summary>Original English</summary>
+
 **>>**: Great.
  How
  How
  are
  you
  feeling?
+
 </details>
 
 **>>**: 你知道的……
 <details><summary>Original English</summary>
+
 **>>**: You
  know
+
 </details>
 
 **>>**: 太棒了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  Great.
+
 </details>
 
 **>>**: 基本上所有东西都快煮好了。
 <details><summary>Original English</summary>
+
 **>>**: Basically
  there
  cooking
@@ -7893,10 +8170,12 @@ alcohol.
 
 
 Okay.
+
 </details>
 
 **>>**: 太棒了。关于研究方向与目标，你认为目前是否仍有大量唾手可得的成果，或者通过对现有工作进行细微优化就能获得很大提升？还是说现在必须做出大量完全全新的研究押注？
 <details><summary>Original English</summary>
+
 **>>**: Awesome.
 
 
@@ -7980,10 +8259,12 @@ new
  that
  people
  take?
+
 </details>
 
 **>>**: 这是个非常好的问题。我觉得会有新的押注，但可能不会很多。从某种意义上说，希望大家能感受到 AGI 很快就要到来了。每个人都看到这些模型变得极其强大。如果认真去想象其背后的影响，我们正越来越接近一个模型能够自主提出更多创新的世界。
 <details><summary>Original English</summary>
+
 **>>**: Um
  yeah,
  that's
@@ -8051,15 +8332,19 @@ getting
  really
  capable,
  and
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 随着更多底层创新的涌现。
 <details><summary>Original English</summary>
+
 **>>**: with
  more
  of
@@ -8067,10 +8352,12 @@ getting
  innovation
  funder
  out.
+
 </details>
 
 **>>**: 是的，如果它们能够进行自我维持的研究，这是我们为研究工作设定的重大组织目标之一。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  if
  they
@@ -8102,15 +8389,19 @@ the
 our
  research
  work.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 所以我认为真正核心的是：在那一刻到来之前，是否存在重大的押注？
 <details><summary>Original English</summary>
+
 **>>**: And
  and
  so
@@ -8138,16 +8429,20 @@ there
 
 
 time?
+
 </details>
 
 **>>**: 明白。
 <details><summary>Original English</summary>
+
 **>>**: Got
  it.
+
 </details>
 
 **>>**: 窗口期很短，但我们仍在尝试一些非常重要的想法。
 <details><summary>Original English</summary>
+
 **>>**: And
  um
  I
@@ -8173,10 +8468,12 @@ significant
  we're
  trying
  out.
+
 </details>
 
 **>>**: 有些研究人员表示，要实现 AGI，我们还需要两到三个重大突破，比如持续学习或其他构想。你赞同这一观点吗？还是认为过程并没有“提出三种完全不同的范式”那么激进？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  I
  mean,
@@ -8260,10 +8557,12 @@ up
 
 
 paradigms?
+
 </details>
 
 **>>**: 我不知道我是否持有同样的认知框架。持续学习确实是一个必须解锁的基本原语。技术路径有很多，我不确定何种程度算作突破，何种不算，但显然有很多射门尝试的机会，我非常确信它们会起作用。
 <details><summary>Original English</summary>
+
 **>>**: Um
 
 
@@ -8304,15 +8603,19 @@ primitive
  to
  unlock.
  Yeah.
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 技术非常多，我们正在测试其局限性。我不知道什么才算作突破，但显然有很多射门尝试的机会，我非常确信它们会起效。
 <details><summary>Original English</summary>
+
 **>>**: Uh
  there's
  so
@@ -8368,10 +8671,12 @@ as
 
 think
  there
+
 </details>
 
 **>>**: 显然有很多射门机会，我很确定它们会成功。
 <details><summary>Original English</summary>
+
 **>>**: clearly
  many
  shots
@@ -8387,21 +8692,27 @@ pretty
  sure
  they'll
  work.
+
 </details>
 
 **>>**: 太好了，好的。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  Okay.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 虾基本煮好了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  Okay,
  so
@@ -8412,15 +8723,19 @@ pretty
 
 
 done.
+
 </details>
 
 **>>**: 太棒了。
 <details><summary>Original English</summary>
+
 **>>**: Awesome.
+
 </details>
 
 **>>**: 你想再炙烤一次让颜色更漂亮吗？
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  So,
  do
@@ -8438,29 +8753,37 @@ thing
  get
  more
  color?
+
 </details>
 
 **>>**: 来吧，好的。
 <details><summary>Original English</summary>
+
 **>>**: Let's
  do
  it.
  Yeah.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 我来……
 <details><summary>Original English</summary>
+
 **>>**: I'll
  I'll
+
 </details>
 
 **>>**: 把火稍微开大一点，我再加点油。
 <details><summary>Original English</summary>
+
 **>>**: Turn
  on
  the
@@ -8478,15 +8801,19 @@ let
  some
  more
  oil.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 **>>**: 是的，因为想要上点深色。我的锅里已经上色了。给。太好了，希望这次能再来一个镜头。好的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  cuz
  you
@@ -8521,16 +8848,20 @@ another
 
 
 Okay.
+
 </details>
 
 **>>**: 完美。稍等一分钟。
 <details><summary>Original English</summary>
+
 **>>**: Perfect.
  minute.
+
 </details>
 
 **>>**: 好的，你想先来吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
 
 
@@ -8543,40 +8874,52 @@ Do
  to
  go
  first?
+
 </details>
 
 **>>**: 额……
 <details><summary>Original English</summary>
+
 **>>**: Um
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 一样多的酒？
 <details><summary>Original English</summary>
+
 **>>**: Same
  same
  amount
  of
  beer.
+
 </details>
 
 **>>**: 对。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 一样的量。
 <details><summary>Original English</summary>
+
 **>>**: Same
  amount.
+
 </details>
 
 **>>**: 我们希望火能烧起来，刚才火候好像不够……是的。
 <details><summary>Original English</summary>
+
 **>>**: We
  could
  hopefully
@@ -8593,10 +8936,12 @@ heat
 
 
 Yeah.
+
 </details>
 
 **>>**: 好的，我觉得可以倒进去了。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  I
  think
@@ -8604,10 +8949,12 @@ Yeah.
  put
  it
  in.
+
 </details>
 
 **>>**: 好的，成了，按按钮。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  I
  think
@@ -8620,36 +8967,46 @@ Let's
  press
  the
  button.
+
 </details>
 
 **>>**: 太棒了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 **>>**: 成了。
 <details><summary>Original English</summary>
+
 **>>**: There
  we
  go.
+
 </details>
 
 **>>**: 出来了。
 <details><summary>Original English</summary>
+
 **>>**: There
  it
  is.
+
 </details>
 
 **>>**: 质感很棒。
 <details><summary>Original English</summary>
+
 **>>**: It's
  good
  texture.
+
 </details>
 
 **>>**: 是的，确实。增添了很好的风味。让我尝尝，味道会很棒的。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
 
 
@@ -8673,15 +9030,19 @@ Here,
  It'll
  be
  good.
+
 </details>
 
 **>>**: 好。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 **>>**: 来看看。太棒了。来看看最终成品会是什么样。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  let's
  see.
@@ -8702,10 +9063,12 @@ All
 
 look
  like.
+
 </details>
 
 **>>**: 哇，成了。好的。
 <details><summary>Original English</summary>
+
 **>>**: Ooh.
 
 
@@ -8716,39 +9079,49 @@ There
 
 All
  right.
+
 </details>
 
 **>>**: 我们进入最后冲刺阶段了。
 <details><summary>Original English</summary>
+
 **>>**: But
  we're
  in
  the
  final
  stretch.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 虾全煮熟了。
 <details><summary>Original English</summary>
+
 **>>**: shrimp
  all
  cooked.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 ### 多模态架构与统一模型
 
 **>>**: 过了火。现在稍微煮一下，然后我们应该把蔬菜加到汤水里。
 <details><summary>Original English</summary>
+
 **>>**: Some
  fire.
  So,
@@ -8779,10 +9152,12 @@ um
  to
  the
  water.
+
 </details>
 
 **>>**: 你的多任务处理能力真让我佩服。我认为这也是我们希望模型能够改进的一点：它应该能够一边处理这样的任务线程，一边还能跟你聊天。
 <details><summary>Original English</summary>
+
 **>>**: I'm
  impressed
  by
@@ -8846,10 +9221,12 @@ have
 
 
 time.
+
 </details>
 
 **>>**: 是的，对。这也让我想起一个问题：你认为图像、音频、视频甚至文本都应该收归在同一个模型之下，还是会分化出专门的音频模型等特定模型？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Yeah.
  Yeah.
@@ -8907,10 +9284,12 @@ specialized
  audio
  model
  or
+
 </details>
 
 **>>**: 对一个研究实验室来说，统合在一个模型之下有很多优势。比如你只需要维护一套基础设施技术栈。同时维护并扩展多套基础设施技术栈的成本是不容低估的。因此只维护一套底层技术栈的好处很多，你在基础架构中所做的核心研究可以直接迁移到任何模态或任务中。所以我们有强烈的倾向，尽可能保持尽量少的基础架构种类。
 <details><summary>Original English</summary>
+
 **>>**: Well,
  yeah.
  I
@@ -9075,21 +9454,27 @@ to
 architectures
  as
  possible.
+
 </details>
 
 **>>**: 明白了。
 <details><summary>Original English</summary>
+
 **>>**: Got
  you.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 **>>**: 太好了。这很有道理，架构确实是一个平时不常被充分考虑的极其重要的因素。另外一个经常出现的词，你之前也提到过的，就是“氛围感研究员”（vibe researcher）。我们当然已经有了“氛围感程序员”（vibe coders）。但对于氛围感研究，你认为终极形态是什么？其核心价值在于提出正确想法的研究品味，还是跟进并落实具体研究的执行力？
 <details><summary>Original English</summary>
+
 **>>**: Great.
 
 
@@ -9239,12 +9624,14 @@ going
 the
  actual
  research?
+
 </details>
 
 ### “氛围感研究员”与模型品味的演进
 
 **>>**: 我觉得我们正非常迅速地迈向这个世界。无论在 OpenAI 还是其他实验室，你开始看到大量工作转变为以编排为中心：研究人员构思想法，而模型已经强大到可以独立完成实施与执行。在构思想法与执行的价值对比上，两者固然都很重要，但我感觉到市场正明显转向只要能提出大量想法、模型就能为你完成具体执行与编排的模式。这将是未来从事研究的常态。正如我们之前谈到的，模型目前还不完全具备良好的品味，所以依然需要研究人员来构思想法。教给模型出色的品味会很难，但就加速研究而言，实实在在的好处已经显现了。
 <details><summary>Original English</summary>
+
 **>>**: Um
  yeah,
  so
@@ -9508,10 +9895,12 @@ research,
 
 benefits
  already.
+
 </details>
 
 **>>**: 你认为模型在研究品味上会有与人类并驾齐驱的一天吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Do
  you
@@ -9531,10 +9920,12 @@ parity
 
 
 models?
+
 </details>
 
 **>>**: 我认为会的。审视我们的三年路线图，我们希望达到的最终目标就是模型可以进行端到端的研究。这个难题的一部分就在于让模型具备出色的品味，你指着某个通用的基准测试，它就能找到正确的解决方案。
 <details><summary>Original English</summary>
+
 **>>**: I
  think
  so.
@@ -9635,10 +10026,12 @@ something
 
 solutions.
  Yeah.
+
 </details>
 
 **>>**: 很有启发。关于 OpenAI 人类研究员所做的研究，当一个研究押注结果不佳时，你们如何进行复盘？毕竟要承担如此多的重大押注，难免会有不顺利的时候。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  no,
  that's
@@ -9712,12 +10105,14 @@ don't
  turn
  out
  well.
+
 </details>
 
 ### 高风险押注、面对失败与经验沉淀
 
 **>>**: 这正是 OpenAI 的超额收益（alpha）的核心组成部分。我们与其他实验室的不同之处在于，我们承担了大量高风险押注，这也是我们能长期持续保持在最前沿的原因。但这同时也意味着部分押注注定不会成功。一个必然的推论是，当一个押注未能如愿时，你不能自欺欺人地认为它迟早会起效，而是必须果断抽身。因此需要做出决断：回头审视并承认“这在当时是个有前景的想法，但实际上没有我们想象的那么重要”，或者“有其他更好的方法”，又或者“我们有了新的发现”。但这些工作中很多也是非常有成果的。我们意识到，即使有时人们在验证某项技术时失败了，他们的书面总结也极其重要，因为那往往是一个非常自然的想法，总结记录可以避免许多人经历同样的痛苦。
 <details><summary>Original English</summary>
+
 **>>**: Well,
  I
  would
@@ -10027,20 +10422,24 @@ a
 
 same
  pain.
+
 </details>
 
 **>>**: 是的，很有帮助。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
 
 
 Well,
  that's
  helpful.
+
 </details>
 
 **>>**: 既然对失败持有这种积极态度，那如何权衡这种情况：如果一个研究人员连续做了多次押注，结果全部落空怎么办？毕竟在某种程度上，相比于一直做出毫无成果的押注，你肯定希望研究员最终能做出真正有益的贡献。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  So,
  I
@@ -10132,10 +10531,12 @@ that
 
 
 space.
+
 </details>
 
 **>>**: 从经验来看，我确实见过有人陷入这种困境。但我也经历过几次这样的情况：押注一个接一个地失败，就在你濒临沮丧的边缘时，突然迎来了一个超级大爆发。这种情况发生过多次，所以关键取决于想法本身是否站得住脚。它们可以雄心勃勃，但必须合乎逻辑。有这样一类人，他们会去尝试很多这类想法，这是可以接受的，因为他们处于风险更高的前沿。这可能很像交易员看世界的视角，但他们只要隔一段时间证明一次其价值就足够了。他们需要带来价值。
 <details><summary>Original English</summary>
+
 **>>**: Just
  through
  experience,
@@ -10283,15 +10684,19 @@ it's
 the
  riskier
  frontier.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 但他们只需要隔一段时间证明一次就合理了，对吧？这可能带有很强的交易视角，但归根结底取决于期望值，他们必须创造价值。
 <details><summary>Original English</summary>
+
 **>>**: But,
  they
  only
@@ -10349,12 +10754,14 @@ right?
  to
  add
  value.
+
 </details>
 
 ### 成果品尝与被低估的研究方向
 
 **>>**: 好的，太棒了。食材基本组装好了，现在做最后润色：你可以尝尝你的汤，如果不够咸就加点酱油；如果太咸，加点水调淡一点。来看看我们的最终成果。味道如何？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  no,
  that's
@@ -10427,32 +10834,40 @@ But,
 How
  is
  it?
+
 </details>
 
 **>>**: 相当不错。
 <details><summary>Original English</summary>
+
 **>>**: It's
  pretty
  good.
+
 </details>
 
 **>>**: 还可以吗？
 <details><summary>Original English</summary>
+
 **>>**: Good?
+
 </details>
 
 **>>**: 我觉得行，我的挺好。
 <details><summary>Original English</summary>
+
 **>>**: I'll
  take
  it.
  Mine
  is
  good.
+
 </details>
 
 **>>**: 我的需要加点水。你能把水递给我吗？
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  mine
  needs
@@ -10469,16 +10884,20 @@ Could
  me
  the
  water?
+
 </details>
 
 **>>**: 没问题，给你。
 <details><summary>Original English</summary>
+
 **>>**: yeah,
  absolutely.
+
 </details>
 
 **>>**: 感觉怎么样？
 <details><summary>Original English</summary>
+
 **>>**: Great.
  So,
  how
@@ -10490,10 +10909,12 @@ Could
 
 
 feel?
+
 </details>
 
 **>>**: 我觉得这是一次学生蒸馏过程。你在做饭上显然比我强多了。
 <details><summary>Original English</summary>
+
 **>>**: Um
  I
  think
@@ -10515,10 +10936,12 @@ than
  am
  at
  this.
+
 </details>
 
 **>>**: 没有没有。[笑声] 我觉得你做得非常好，尤其是虾和棕榈芯的部分。闻起来真香。听起来很不错。更宽泛地讲，我有点好奇，你认为目前有哪些研究或主题是被高估或低估的？你会把什么归入其中？
 <details><summary>Original English</summary>
+
 **>>**: No,
  no,
  no.
@@ -10600,10 +11023,12 @@ would
  you
  categorize
  under?
+
 </details>
 
 **>>**: 如果现在还持有“预训练已死”的世界观，我认为预训练绝对没有死，它是被低估的。坦白说，产品思维、思考最终用途，以及如何将研究中构建的所有原语与真实世界的智能体用例结合起来，这也是被低估的。你绝不能脱离实际、在真空中构建一切而不与实用性挂钩。
 <details><summary>Original English</summary>
+
 **>>**: Um
 
 
@@ -10734,20 +11159,24 @@ everything
 things
  to
  utility.
+
 </details>
 
 **>>**: 很好。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  No,
  that's
  great.
+
 </details>
 
 ### 外部评测与最终盲测裁决
 
 **>>**: 太棒了，我想我们可以品尝了。来试试看？
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Awesome.
  I
@@ -10768,17 +11197,21 @@ taste.
  it
  a
  go?
+
 </details>
 
 **>>**: 开动吧。
 <details><summary>Original English</summary>
+
 **>>**: Let's
  do
  it.
+
 </details>
 
 **>>**: 我们可以把这个移开，应该准备装盘了。你想拿这个盘子过去吗？
 <details><summary>Original English</summary>
+
 **>>**: We can
  move
  this
@@ -10804,15 +11237,19 @@ want
  plate
  over
  here?
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 虾看起来很棒。其他东西都在这里。我们可以直接用这些锅。大虾有了。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  Shrimp
  looks
@@ -10844,15 +11281,19 @@ So,
  have
  our
  shrimp.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Yep.
+
 </details>
 
 **>>**: 你想尝尝吗？干杯。来看看。可能有点甜。有点太甜了。因为我们想办法调补了一下。
 <details><summary>Original English</summary>
+
 **>>**: Do
  you
  want
@@ -10887,20 +11328,24 @@ Cuz
  make
  it
  up.
+
 </details>
 
 **>>**: 对我来说刚好，我喜欢甜食。
 <details><summary>Original English</summary>
+
 **>>**: for
  me.
  I
  like
  sweet
  things.
+
 </details>
 
 **>>**: 很好。Sean，你想过来尝尝我们的豆腐汤吗？
 <details><summary>Original English</summary>
+
 **>>**: It's
  good.
  Okay,
@@ -10919,10 +11364,12 @@ want
  our
  truffle
  soup?
+
 </details>
 
 **>>**: 顺便说一句，味道太棒了。观众闻不到，但是……
 <details><summary>Original English</summary>
+
 **>>**: That
  was
  so
@@ -10939,10 +11386,12 @@ can't
  it,
  but
  um
+
 </details>
 
 **>>**: 我们假装你是一位想要晋升的研究员。
 <details><summary>Original English</summary>
+
 **>>**: We'll
  pretend
  you're
@@ -10957,10 +11406,12 @@ that's
  get
  a
  promotion.
+
 </details>
 
 **>>**: 我是 Zach，他想要……你想拿这边的勺子吗？
 <details><summary>Original English</summary>
+
 **>>**: And
  I'm
  Zach
@@ -10987,10 +11438,12 @@ to
 spoon
  over
  here?
+
 </details>
 
 **>>**: 这碗汤的品质真的会动摇这里的晋升决定。
 <details><summary>Original English</summary>
+
 **>>**: soup
  is
  really
@@ -11007,25 +11460,31 @@ decision
  quality
  of
  soup.
+
 </details>
 
 **>>**: 是的，太好了。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
 
 
 Great.
+
 </details>
 
 **>>**: 我来尝尝。
 <details><summary>Original English</summary>
+
 **>>**: I'll
  do
  it.
+
 </details>
 
 **>>**: 好的，这里的艺术指导方向是什么？
 <details><summary>Original English</summary>
+
 **>>**: All
  right.
  What
@@ -11036,10 +11495,12 @@ Great.
 
 direction
  here?
+
 </details>
 
 **>>**: 艺术指导方向？就是模仿。我认为模仿中有伟大的艺术。
 <details><summary>Original English</summary>
+
 **>>**: Um
  artistic
  direction.
@@ -11058,40 +11519,52 @@ mimicry.
 
 
 mimicry.
+
 </details>
 
 **>>**: 是的，让他们尽情发挥。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Just
  letting
  them
  cook.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 不错。
 <details><summary>Original English</summary>
+
 **>>**: Good.
+
 </details>
 
 **>>**: 哇，是的。
 <details><summary>Original English</summary>
+
 **>>**: Wow.
  Yeah.
+
 </details>
 
 **>>**: 味道很浓郁。
 <details><summary>Original English</summary>
+
 **>>**: Strong.
+
 </details>
 
 **>>**: 我觉得有一点我非常喜欢，就是咸鲜和香辣融为一体，同时还带着海鲜的风味。
 <details><summary>Original English</summary>
+
 **>>**: I
  mean,
  I
@@ -11125,20 +11598,26 @@ the
  of
  sea
  seafoodness.
+
 </details>
 
 **>>**: 嗯。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
+
 </details>
 
 **>>**: 确实很入味。
 <details><summary>Original English</summary>
+
 **>>**: Um
+
 </details>
 
 **>>**: 是的，很好地融入了进去。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Kind
  of
@@ -11146,31 +11625,39 @@ the
  goes
  into
  it.
+
 </details>
 
 **>>**: 太好了。
 <details><summary>Original English</summary>
+
 **>>**: Great.
+
 </details>
 
 **>>**: 好的，我这碗味道非常浓烈。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  Mine's
  mine's
  very
  dominant.
+
 </details>
 
 **>>**: 选出赢家了吗？
 <details><summary>Original English</summary>
+
 **>>**: winner
  or
  what?
+
 </details>
 
 **>>**: 不不不，你得先尝尝然后……
 <details><summary>Original English</summary>
+
 **>>**: No,
  no,
  no.
@@ -11184,60 +11671,78 @@ try
  it
  and
  then
+
 </details>
 
 **>>**: 不，你得选一个赢家。
 <details><summary>Original English</summary>
+
 **>>**: No, you
  do
  pick
  a
  winner.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
+
 </details>
 
 **>>**: 这就像是评测？
 <details><summary>Original English</summary>
+
 **>>**: This
  is
  like
  evals?
+
 </details>
 
 **>>**: 是的。
 <details><summary>Original English</summary>
+
 **>>**: Yes.
+
 </details>
 
 **>>**: 对。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
+
 </details>
 
 **>>**: 代价高昂。
 <details><summary>Original English</summary>
+
 **>>**: So,
  it's
  expensive.
+
 </details>
 
 **>>**: 外部评测。
 <details><summary>Original English</summary>
+
 **>>**: External
  evals.
+
 </details>
 
 **>>**: 我得说，感觉这碗水放得有点多了。
 <details><summary>Original English</summary>
+
 **>>**: Okay,
  I
  got
@@ -11261,10 +11766,12 @@ this.
  like
  the
  the
+
 </details>
 
 **>>**: 我觉得也是锅的原因，[笑声] 因为这是一个大锅。
 <details><summary>Original English</summary>
+
 **>>**: I
  [laughter]
  I
@@ -11281,10 +11788,12 @@ Cuz
  a
  big
  pot.
+
 </details>
 
 **>>**: 是的。等等，好吧。我得选这一碗。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  Wait,
  okay.
@@ -11302,16 +11811,20 @@ have
  go
  for
  this.
+
 </details>
 
 **>>**: 好的。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  Okay.
+
 </details>
 
 **>>**: 尽管你是我们尊贵的客人，但我必须保持客观。
 <details><summary>Original English</summary>
+
 **>>**: Just
  like
  you're
@@ -11326,10 +11839,12 @@ but
  to
  be
  objective.
+
 </details>
 
 **>>**: 当然，当然，那是自然。
 <details><summary>Original English</summary>
+
 **>>**: Of
  course.
  Of
@@ -11337,10 +11852,12 @@ but
  Yes.
  Yes.
  Yes.
+
 </details>
 
 **>>**: 这种浓郁的风味确实……
 <details><summary>Original English</summary>
+
 **>>**: Um
  and
  like
@@ -11355,10 +11872,12 @@ really
  a
  flavor
  really
+
 </details>
 
 **>>**: 我应该加一半的水？一半的水量？
 <details><summary>Original English</summary>
+
 **>>**: I'll
  do
  half
@@ -11366,23 +11885,29 @@ really
  Half
  the
  water?
+
 </details>
 
 **>>**: 大概是这样。
 <details><summary>Original English</summary>
+
 **>>**: Probably.
+
 </details>
 
 **>>**: 好，听起来不错。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  That
  sounds
  good.
+
 </details>
 
 **>>**: 口味这东西其实是非常主观的，对吧？
 <details><summary>Original English</summary>
+
 **>>**: I
  mean
  I
@@ -11393,10 +11918,12 @@ really
 
 
 right?
+
 </details>
 
 **>>**: 是的，口味非常个人化。正如你刚才提到的品味……
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  I
  think
@@ -11412,37 +11939,47 @@ Taste,
  you
  were
  mentioning
+
 </details>
 
 **>>**: 你平时经常做饭吧。
 <details><summary>Original English</summary>
+
 **>>**: You
  do
  a
  lot
  of
  cooking.
+
 </details>
 
 **>>**: 品味。
 <details><summary>Original English</summary>
+
 **>>**: Taste.
+
 </details>
 
 **>>**: 不不不。
 <details><summary>Original English</summary>
+
 **>>**: No.
  No.
  No.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 我就知道几个食谱，而且严格照着做。如果让我稍微做点改变，我完全不知道该怎么弄，会彻底找不着北。
 <details><summary>Original English</summary>
+
 **>>**: Okay.
  I
  know
@@ -11483,32 +12020,40 @@ slightly
 
 completely
  lost.
+
 </details>
 
 **>>**: 对，确实。
 <details><summary>Original English</summary>
+
 **>>**: Right.
  Right.
+
 </details>
 
 **>>**: 忙着做饭。
 <details><summary>Original English</summary>
+
 **>>**: Yeah.
  There's
  busy
  cooking.
+
 </details>
 
 **>>**: GPT 可以教你。
 <details><summary>Original English</summary>
+
 **>>**: GPT
  can
  tell
  you.
+
 </details>
 
 **>>**: 嗯，是的。实话说，我中途确实查了好几次 ChatGPT。
 <details><summary>Original English</summary>
+
 **>>**: Mhm.
  Yeah.
  Yeah.
@@ -11534,15 +12079,19 @@ lie.
 couple
  of
  times.
+
 </details>
 
 **>>**: [笑声]
 <details><summary>Original English</summary>
+
 **>>**: [laughter]
+
 </details>
 
 **>>**: 对你来说那就像是提前做备课。不过……
 <details><summary>Original English</summary>
+
 **>>**: So
  for
  you,
@@ -11555,18 +12104,22 @@ couple
 
 prep."
  But
+
 </details>
 
 **>>**: 没事，不过确实挺有意思。
 <details><summary>Original English</summary>
+
 **>>**: No
  worries.
  But
  yeah.
+
 </details>
 
 **>>**: 非常高兴能邀请到你。你一直以卓越的研究品味引领着这个领域，见证你们的工作非常棒。希望你玩得开心。
 <details><summary>Original English</summary>
+
 **>>**: It
  was
  It
@@ -11609,10 +12162,12 @@ hopefully
  It
  was
  fun.
+
 </details>
 
 **>>**: 是的，非常开心，太感谢了。
 <details><summary>Original English</summary>
+
 **>>**: Yeah,
  a
  lot
@@ -11622,4 +12177,5 @@ hopefully
  you
  so
  much.
+
 </details>

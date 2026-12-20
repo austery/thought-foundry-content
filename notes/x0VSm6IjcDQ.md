@@ -76,6 +76,7 @@ status: evergreen
 **[>>]**: 电子邮件，如果我们发布了新东西的更新日志。结果发现，只有不到10%的用户订阅了电子邮件。所以大多数人甚至不知道我们发布的新功能，这[TRANSCRIPT_CHUNK_END]
 
 <details><summary>Original English</summary>
+
 **[Ki]**: writing this blog post like issue tracking is dead. So like how do you explain to your customers that like hey you know our entire business was issue tracking before and now our CEO just wrote this blog post.
 
 **[>>]**: The great thing about our business is that we're not like so big to like kill ourselves, right? Like [laughter] it's probably really hard if you're Google to like [music] kill the search business, right? And put an AI, you know, box at the top of every search result and maybe no one's going to look at the ads, [music] right? So your entire business is upended and like yes the unit of the issue still [music] exists but we probably shouldn't have a world where people are like manually tracking work. So like that's what's dead right? So in a lot of cases when [music] we were talking to various customers as this you know blog post came out most of our customers were like yeah tracking is dead and by the way like what are you guys what am I buying right [music]
@@ -121,12 +122,14 @@ status: evergreen
 **[>>]**: Um, so it's like, you know, we were doing marketing, but like the only marketing that we were doing was like sending out
 
 **[>>]**: emails if we like had a change log of something new that we released. And it turns out that like less than 10% of users like subscribed to emails. So most people didn't necessarily know even just like the new features we were shipping which was
+
 </details>
 
 <!-- chunk 2/11 -->
 
 **[Speaker 1]**: 很有趣。嗯，然后我们想发一条推文。
 <details><summary>Original English</summary>
+
  interesting.
 
  Um
@@ -146,17 +149,21 @@ status: evergreen
  a
 
  tweet.
+
 </details>
 
 **[Speaker 2]**: 好的。[笑声]
 <details><summary>Original English</summary>
+
 >> Okay.
 
  [laughter]
+
 </details>
 
 **[Speaker 1]**: 比如从创始人的账号发，还是从公司账号发，然后你知道的，创始人们会转发，而且他们自己也有很强的社交媒体影响力。但你知道，基本上也就到此为止了。所以，很多工作其实只是在思考，好吧，我们如何以更好的方式讲述一个更完整的故事，然后我们实际上如何触达我们想要触达的人群。结果发现，实际上我们的很多用户每天都在使用这个应用。所以，为什么我们不直接给他们发送通知，告诉他们产品内部正在发生什么变化，就在他们每天所处的地方，对吧？嗯，所以你知道，只是在思考那些可能很棒的方式，去营销给现有用户，或者营销给那些全新的客户，同时又不让品牌感觉格格不入，对吧？所以我在上面花了很多时间。嗯，其中很大一部分也是关于扩大销售团队。你知道，我觉得很多早期公司，特别是那些以工程驱动、以产品增长为导向的公司，都是那种……你知道，产品应该能自己卖出去，然后大家都会意识到，好吧，这只能让你走到某个阶段。是的。
 <details><summary>Original English</summary>
+
 >> Like
 
  from
@@ -632,10 +639,12 @@ and
  point.
 
  Yeah.
+
 </details>
 
 **[Speaker 2]**: 是的。[笑声] 然后当你想要增长得更快的时候，对吧？嗯，你也需要开始思考，嗯，以不同的方式触达人们，并不是每个人都会自助购买产品，特别是当你选择一个对于产品开发流程如此核心的系统时，而我们的系统正是如此。
 <details><summary>Original English</summary>
+
 >> And
 
  [laughter]
@@ -739,15 +748,19 @@ and
  we
 
  are.
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 2]**: 嗯，很多公司不会在没有与人类建立信任的情况下做出那个决定。嗯，你知道，当我在做试用期工作时，我们只有一个人在做销售，对吧？
 <details><summary>Original English</summary>
+
 >> Um,
 
  a
@@ -823,10 +836,12 @@ and
  sales,
 
  right?
+
 </details>
 
 **[Speaker 1]**: 那不是你自己。[笑声]
 <details><summary>Original English</summary>
+
 >> that
 
  was
@@ -836,10 +851,12 @@ and
  you.
 
  [laughter]
+
 </details>
 
 **[Speaker 2]**: 所以，就像，你知道，只有一个人能做的事情是有限的。
 <details><summary>Original English</summary>
+
 >> So,
 
  it
@@ -877,10 +894,12 @@ and
  one
 
  person.
+
 </details>
 
 **[Speaker 1]**: 他们是有经验的销售人员吗？
 <details><summary>Original English</summary>
+
 >> And
 
  were
@@ -894,10 +913,12 @@ and
  experienced
 
  salesperson?
+
 </details>
 
 **[Speaker 2]**: 是的。是的。是的。是的。嗯，他实际上是我们今天的销售负责人。所以他领导着我们整个销售团队。所以他很棒。嗯，但是，呃，你知道，在当时，我会说这并不完全是他的责任。这更多是公司的责任。就像，我们实际上应该如何思考我们想要如何发展这个团队？对吧？你可以通过很多方式发展销售团队。你可以有很多SDR（销售开发代表）。我们没有任何SDR。现在你可以有前置部署工程师，这非常流行，对吧？我们实际上不做前置部署工程。我们有解决方案工程师，我认为这是不同的，而且在某种程度上是不同的。呃，但我们后来才加入这些。我们真正……
 <details><summary>Original English</summary>
+
 >> Yeah.
 
  Yeah.
@@ -1137,10 +1158,12 @@ and
  We
 
  really
+
 </details>
 
 **[Speaker 1]**: 那是销售工作的一部分。
 <details><summary>Original English</summary>
+
 >> And
 
  that's
@@ -1154,10 +1177,12 @@ and
  sales
 
  work.
+
 </details>
 
 **[Speaker 2]**: 是的。嗯，我们在初期真正优化团队是为了招聘那些有销售技术产品经验的AE（客户经理），因为我们知道，如果你之前卖过给设计师，或者卖过给工程师，我们就不一定需要教你怎么做。我认为，向一个非常挑剔的人销售，他们不想看你的花哨幻灯片，只想进入演示环节，你知道，这与向比如人力资源运营人员或你知道的其他人销售是非常不同的。所以，寻找具有这种非常明确经验的人，然后确保我们能够让他们入职、培训他们，并让他们在产品本身方面真正具备能力。
 <details><summary>Original English</summary>
+
 >> Yeah.
 
  uh
@@ -1421,15 +1446,19 @@ and
  product
 
  itself.
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 2]**: 嗯，因为这是与客户建立信任所必需的，对吧？所以只是在弄清楚，这家公司有什么特别之处，在招聘或扩展方面会有什么不同，你知道，还有创始人们想要以什么方式来做，以及我们能否做到。所以支持是一个有趣的例子。当我面试时，创始人们非常明确地表示，他们不想外包支持服务。而我从未在一家不外包支持服务的公司工作过。[笑声] 所以那就像是……
 <details><summary>Original English</summary>
+
 >> Um
 
  because
@@ -1613,10 +1642,12 @@ and
  was
 
  like
+
 </details>
 
 **[Speaker 1]**: 等等，我以为Stripe是内部处理的，对吧？
 <details><summary>Original English</summary>
+
 >> Wait,
 
  I
@@ -1632,10 +1663,12 @@ and
  internally,
 
  right?
+
 </details>
 
 **[Speaker 2]**: 不，他们外包。
 <details><summary>Original English</summary>
+
 >> No,
 
  they
@@ -1643,17 +1676,21 @@ and
  they
 
  outsource.
+
 </details>
 
 **[Speaker 1]**: 好的，有意思。
 <details><summary>Original English</summary>
+
 >> Okay,
 
  interesting.
+
 </details>
 
 **[Speaker 2]**: 嗯，除非自从我在那里以来有什么变化，但你知道，他们也有内部人员从事支持工作。
 <details><summary>Original English</summary>
+
 >> Um,
 
  unless
@@ -1695,10 +1732,12 @@ and
  support,
 
  too.
+
 </details>
 
 **[Speaker 1]**: 嗯，但他们确实外包。所以，你知道，我认为对我们来说，这是我们真正想要保持的一点，因为我们非常关心提供高质量的体验，提供快速的体验，并且知道在很长一段时间内我们没有销售团队，对吧？所以，因为没有销售团队，我们知道，如果你想和人类交谈，你的第一个接触点通常将是支持服务。所以，支持服务必须很好，对吧？嗯，所以我们仍然能够找到今天扩展团队的方法，嗯，成为一个完全不外包的全球团队。嗯，所以，你知道，我们拭目以待。你知道，对于这些事情，永远不要说永远不可能。嗯，但是，你知道，有某些方式是我们想要做事的方式，我们可能希望尽可能长时间地这样做，只要对业务来说是可行的，并且有意义。
 <details><summary>Original English</summary>
+
 >> Um,
 
  but
@@ -2048,10 +2087,12 @@ and
  makes
 
  sense.
+
 </details>
 
 **[Speaker 1]**: 是的。所以当你刚加入时，我想我从未担任过销售角色，但你需要说，好吧，我们从初创公司开始，我们不能立即去大企业开始销售，我们必须一步一步来，所以你们是否必须说，哦，我们必须先获得中型企业，然后在某个时候我们会进入企业级市场，这如何运作？
 <details><summary>Original English</summary>
+
 >> Yeah.
 
  So
@@ -2213,10 +2254,12 @@ and
  that
 
  work?
+
 </details>
 
 **[Speaker 2]**: 是的。是的。所以当我加入Linear时，我想我们有三个目标，三个公司层面的目标，我想其中之一是向上市场移动，进入企业级市场。然后我们在加入三周后有一次公司团建，我在全公司面前站起来，当时大约有35到40人，我展示了三个目标的幻灯片，我把那个说我们要去争取企业的目标划掉了。好吧，因为当时我们只有一个人。我们字面上只有一个人在做销售，你知道，你不可能用一个人去向上市场进入企业级市场，就像……
 <details><summary>Original English</summary>
+
 >> Yeah.
 
  Yeah.
@@ -2466,10 +2509,12 @@ and
  person
 
  like
+
 </details>
 
 **[Speaker 1]**: 你知道，所以你必须思考，你能够做什么……
 <details><summary>Original English</summary>
+
 >> you
 
  know
@@ -2499,10 +2544,12 @@ and
  of
 
  doing
+
 </details>
 
 **[Speaker 2]**: 嗯，你需要学习什么才能达到那个目标，然后你实际上是否有资源去实现那个目标，对吧？你知道，我认为在那个时期我们没有任何这些东西，对吧？我们赢得的公司主要是因为他们已经成长为成长阶段的企业，或者实际上是中型市场企业，但在那时我们并没有做很多获取全新的中型市场公司的工作。所以，我把那个目标改成了说，不，我们要去争取成长阶段的公司，那将是我们的目标。如果我们能赢得很多处于成长阶段的公司，他们已经有了某种工具，在某种程度上做了我们做的事情，我们必须进去，我们必须说服他们把那个工具拔掉并替换成Linear，那么如果我们能做到这一点，这给了我信心去说，你知道，在一年或两年内，我们将能够去争取企业级客户，但就像我现在没有那样的信心，所以我为什么要把那个设定为团队的目标。嗯，所以完全同意。这真的是关于设定那些小步骤，并确保你正在为你今天能够服务的公司做得非常好，这样当这些公司正在接受来自更大公司的参考电话时，比如“嘿，你喜欢Linear吗？你的体验好吗？”，他们正在说非常积极的话。嗯，这有助于我们获得全新的客户。而且[轻笑]，这在我在Stripe时也以非常相似的方式起作用了。我们并没有赢得很多从竞争对手那里切换过来的全新公司。
 <details><summary>Original English</summary>
+
 >> uh
 
  what
@@ -3170,15 +3217,19 @@ and
  a
 
  competitor.
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Speaker 2]**: 在很长一段时间内。
 <details><summary>Original English</summary>
+
 >> For
 
  a
@@ -3186,10 +3237,12 @@ and
  long
 
  time.
+
 </details>
 
 **[Speaker 1]**: 呃，我们在赢得每一个新创建的业务方面做得很好。所以，比如一个第一次实施支付的初创公司。嗯，然后我们开始赢得那些切换过来的公司。嗯，其中一些事情只是需要时间。这非常……
 <details><summary>Original English</summary>
+
 >> Uh,
 
  we
@@ -3297,6 +3350,7 @@ and
  it's
 
  very
+
 </details>
 
 <!-- chunk 3/11 -->
@@ -3366,6 +3420,7 @@ and
 **[Exact source label]**: 之上。
 
 <details><summary>Original English</summary>
+
 different
 
 to
@@ -3443,6 +3498,7 @@ set
 of
 
 systems.
+
 </details>
 
 **[Exact source label]**: 所以，知道我在像
@@ -3552,6 +3608,7 @@ systems.
 **[Exact source label]**: 的时候。
 
 <details><summary>Original English</summary>
+
 >> So,
 
 knowing
@@ -3721,6 +3778,7 @@ out
 that
 
 team.
+
 </details>
 
 **[Exact source label]**: 是的。
@@ -3772,6 +3830,7 @@ team.
 **[Exact source label]**: 对吧？
 
 <details><summary>Original English</summary>
+
 >> Yeah.
 
 So
@@ -3829,6 +3888,7 @@ issue
 tracker,
 
 right?
+
 </details>
 
 **[Exact source label]**: 是的
@@ -3914,6 +3974,7 @@ right?
 **[Exact source label]**: [笑声]
 
 <details><summary>Original English</summary>
+
 >> Y
 
 or
@@ -4009,6 +4070,7 @@ me
 basically."
 
 [laughter]
+
 </details>
 
 **[Exact source label]**: 是的。
@@ -4242,6 +4304,7 @@ basically."
 **[Exact source label]**: 对吧？
 
 <details><summary>Original English</summary>
+
 >> Yeah.
 
 And
@@ -4533,6 +4596,7 @@ these
 tools,
 
 right?
+
 </details>
 
 **[Exact source label]**: 当
@@ -4628,6 +4692,7 @@ right?
 **[Exact source label]**: 感觉。
 
 <details><summary>Original English</summary>
+
 >> And
 
 when
@@ -4753,6 +4818,7 @@ in
 our
 
 space.
+
 </details>
 
 **[Exact source label]**: 是的。
@@ -4890,6 +4956,7 @@ space.
 **[Exact source label]**: 之前，
 
 <details><summary>Original English</summary>
+
 >> Yeah.
 
 and
@@ -5053,6 +5120,7 @@ they
 get
 
 it,
+
 </details>
 
 **[Exact source label]**: 对吧？
@@ -5768,6 +5836,7 @@ it,
 **[Exact source label]**: 价值。
 
 <details><summary>Original English</summary>
+
 >> right?
 
 Versus
@@ -6631,6 +6700,7 @@ to
 a
 
 company.
+
 </details>
 
 **[Exact source label]**: 是的，
@@ -6678,6 +6748,7 @@ company.
 **[Exact source label]**: 交互。
 
 <details><summary>Original English</summary>
+
 >> Yeah,
 
 that's
@@ -6749,6 +6820,7 @@ with
 the
 
 UI.
+
 </details>
 
 **[Exact source label]**: 我
@@ -6868,6 +6940,7 @@ UI.
 **[Exact source label]**: 最终，
 
 <details><summary>Original English</summary>
+
 >> I
 
 actually
@@ -7023,6 +7096,7 @@ business
 model.
 
 Ultimately,
+
 </details>
 
 **[Exact source label]**: 我
@@ -7082,6 +7156,7 @@ Ultimately,
 **[Exact source label]**: 更好。
 
 <details><summary>Original English</summary>
+
 >> I
 
 think
@@ -7147,6 +7222,7 @@ with
 your
 
 system.
+
 </details>
 
 **[Exact source label]**: 否则，
@@ -7166,6 +7242,7 @@ system.
 **[Exact source label]**: 对吧？
 
 <details><summary>Original English</summary>
+
 >> Otherwise,
 
 there's
@@ -7189,6 +7266,7 @@ your
 tool,
 
 right?
+
 </details>
 
 **[Exact source label]**: 所以
@@ -7324,6 +7402,7 @@ right?
 **[Exact source label]**: 工作
 
 <details><summary>Original English</summary>
+
 >> And
 
 so
@@ -7471,6 +7550,7 @@ half
 the
 
 work
+
 </details>
 
 **[Exact source label]**: 是
@@ -7488,6 +7568,7 @@ work
 **[Exact source label]**: 的
 
 <details><summary>Original English</summary>
+
 >> is
 
 created
@@ -7501,6 +7582,7 @@ entirely
 different
 
 way
+
 </details>
 
 **[Exact source label]**: 呃
@@ -7590,6 +7672,7 @@ way
 **[Exact source label]**: 好的。
 
 <details><summary>Original English</summary>
+
 >> um
 
 than
@@ -7693,6 +7776,7 @@ up
 significantly.
 
 Okay.
+
 </details>
 
 **[Exact source label]**: 是的。
@@ -7894,6 +7978,7 @@ Okay.
 **[Exact source label]**: 对吧
 
 <details><summary>Original English</summary>
+
 >> Right.
 
 Um
@@ -8143,6 +8228,7 @@ for
 agents
 
 right
+
 </details>
 
 **[Exact source label]**: 呃
@@ -8220,6 +8306,7 @@ right
 **[Exact source label]**: 界面
 
 <details><summary>Original English</summary>
+
 >> um
 
 and
@@ -8303,6 +8390,7 @@ about
 the
 
 interface
+
 </details>
 
 **[Exact source label]**: 并且
@@ -8362,6 +8450,7 @@ interface
 **[Exact source label]**: 如何
 
 <details><summary>Original English</summary>
+
 >> and
 
 app
@@ -8423,6 +8512,7 @@ how
 do
 
 you
+
 </details>
 
 **[Exact source label]**: 在
@@ -8614,6 +8704,7 @@ you
 **[Exact source label]**: 对吧？
 
 <details><summary>Original English</summary>
+
 >> work
 
 created
@@ -8823,12 +8914,15 @@ another
 agent,
 
 right?
+
 </details>
 
 **[Exact source label]**: 是的。
 
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Exact source label]**: 呃
@@ -8910,6 +9004,7 @@ right?
 **[Exact source label]**: 针对
 
 <details><summary>Original English</summary>
+
 >> Um
 
 often
@@ -8985,6 +9080,7 @@ like
 coding
 
 against
+
 </details>
 
 <!-- chunk 4/11 -->
@@ -9031,6 +9127,7 @@ against
 
 >> 完全正确。完全正确。然后你把这些经验拿来，说，嗯，我如何为可能还没到那个阶段的用户打包这些内容，对吧？然后，嗯，例如，我们有客户说，哦，是的，如果有一个代理存在，能为我处理所有分类（triage）那不是很棒吗，因为，不，没人想要整理他们的待办事项列表（groom their backlog），对吧？那感觉太过时了，对吧？所以，你知道，我们构建了一个叫做“分类智能”（triage intelligence）的功能，它实际上使进入你分类工作流程的任何内容，如错误报告、功能请求等，能够被自动标记、分配、放入正确团队的队列中，嗯，而你作为人类不需要为此做任何事，对吧？所以，就像你不需要为此构建一个代理。我们可以直接为你做，对吧？所以并不是每件事都需要是一个代理。它只需要是产品的一部分，对吧？所以这既教会了我们……你知道，当然如何教下一个客户如何做事情……
 <details><summary>Original English</summary>
+
 it
 
 for
@@ -12168,370 +12265,515 @@ to
 do
 
 things
+
 </details>
 
 <!-- chunk 5/11 -->
 
 **[Exact source label]**: 更好，
 <details><summary>Original English</summary>
+
 better,
+
 </details>
 
 **[Exact source label]**: 但
 <details><summary>Original English</summary>
+
 but
+
 </details>
 
 **[Exact source label]**: 它
 <details><summary>Original English</summary>
+
 it's
+
 </details>
 
 **[Exact source label]**: 也
 <details><summary>Original English</summary>
+
 also
+
 </details>
 
 **[Exact source label]**: 帮助
 <details><summary>Original English</summary>
+
 helped
+
 </details>
 
 **[Exact source label]**: 我们
 <details><summary>Original English</summary>
+
 us
+
 </details>
 
 **[Exact source label]**: 将
 <details><summary>Original English</summary>
+
 incorporate
+
 </details>
 
 **[Exact source label]**: 这一点
 <details><summary>Original English</summary>
+
 that
+
 </details>
 
 **[Exact source label]**: 整合
 <details><summary>Original English</summary>
+
 into
+
 </details>
 
 **[Exact source label]**: 到
 <details><summary>Original English</summary>
+
 the
+
 </details>
 
 **[Exact source label]**: 产品
 <details><summary>Original English</summary>
+
 product
+
 </details>
 
 **[Exact source label]**: 本身中。
 <details><summary>Original English</summary>
+
 itself.
+
 </details>
 
 >> 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 >> 嗯，然后这就变得……你知道，更容易让……嗯，我们团队里的一个人去销售。
 <details><summary>Original English</summary>
+
 >> Um and then it becomes far more you know, easy for um a person on our team to sell.
+
 </details>
 
 >> 那么，如果……嗯，比如，你们是如何教销售人员使用……嗯，像工程工具这样的东西的呢？哦，嗯，Linear 很棒的一点是，任何人都可以使用它。比如，你知道，如果我想像 GitHub issues 或者……
 <details><summary>Original English</summary>
+
 >> So how does that work if um like how do you teach sales people how to use uh like engineering tools? Oh, well the great thing about linear is that like anyone can use it. Like, you know, if I think about like GitHub issues or something,
+
 </details>
 
 >> 当我进入 GitHub 时，我会觉得，哦，就像……
 <details><summary>Original English</summary>
+
 >> when I go into GitHub, I'm like, ooh, like
+
 </details>
 
 >> 作为一个非工程师的人，我觉得我会搞砸什么。我觉得我不属于这里，对吧？但我认为我们做的事情很棒的一点是，事实并非如此。我们试图创建一个极其易用且设计良好的产品，不仅针对工程师，而是真正针对任何人。
 <details><summary>Original English</summary>
+
 >> as like as you know, someone who's not an engineer, like I'm going to mess something up. Like I don't belong here, right? But I think the great thing about what we do is that's that's not true. like we try to create a product that's like incredibly usable and like well-designed not just for engineers but really for anyone
+
 </details>
 
 >> 对吧，所以现在越来越多地，我们在组织内部全面铺开，你知道，像销售、运营等团队，以及任何想要了解产品路线图或为产品路线图提供输入的人，都在使用我们的产品。
 <details><summary>Original English</summary>
+
 >> right and so now increasingly we're getting rolled out across like you know wallto-wall within organizations so you know teams like sales and ops and like anyone who wants to like know what's on the product roadmap or like be an input into what's on the product roadmap is using our product
+
 </details>
 
 >> 嗯，对他们来说也非常易用，对吧？所以，我认为这让事情变得容易得多，因为它作为一个系统或工具并不那么令人恐惧。嗯，我们的销售人员，你知道，已经学会了……
 <details><summary>Original English</summary>
+
 >> um and it's very usable for them too, right? So, I think that makes things far easier just cuz it's just it's not scary as like a system or a tool. Um, and our sales people, you know, have learned um
+
 </details>
 
 >> 仅仅是在公司里工作。正如你可以想象，我们在 Linear 内部做了很多事情。所以，他们需要了解如何使用它，仅仅是在公司里工作的一般要求。然后，很大一部分在于对你的人员进行很好的培训。我认为我们在赋能方面投入了很多。你实际上必须通过各种课程，才能被认证为可以单独销售 Linear 并独自与客户通话。所以我们真的要求我们的销售代表对产品有大量的了解。
 <details><summary>Original English</summary>
+
 >> that it just in being at the company. We do a lot as you can imagine in linear. So, they need to know how to use it just to be at the company generally. And then again, a a lot of it is in great like training of your people. And I think we've invested a lot in enablement. you effectively have to go through like various coursework effectively in order to be certified to even sell linear and get on a call solo with the customer. So we really require that like our sales reps understand a lot about the product.
+
 </details>
 
 >> 你知道，也许最复杂的工程工作流可能是我们的代码审查产品，或者我们的 GitHub 集成。这些有时会比较复杂，因为你需要设置 GitHub，[笑声] 并且拥有一个演示用的 GitHub 工作区和一个演示用的 Linear 工作区，并确保它们都能协同工作。这可能稍微复杂一点，但你知道，大部分是因为依赖另一个工具以及与其集成的工作流。嗯，但我认为很棒的一点是，现在我们团队里有销售人员在向网站推送文案编辑，我们团队里有市场人员在决定，哦，我们想改变我们存储这些数据的方式，以便我们更好地了解这个营收操作系统的作用，你知道，这些事情现在对每个人都是可及的，我们团队里的工程师只需要审查这个更改，你知道，批准它，嗯，我认为这也让 Linear 这个产品以及我们所做的事情对他们来说更加可及。嗯，但是的，这需要时间。
 <details><summary>Original English</summary>
+
 >> And you know maybe the most like complex engineering workflow would probably be like our code reviews product andor like our GitHub integration. Like those can be somewhat complicated often because you have to set up GitHub and [laughter] and have like a demo GitHub workspace and a demo linear workspace and make sure that they all work together. that can be a little bit more complex but you know most of that is you know in relying on another tool and an integration workflow with it. Um, but I think the great thing is like now we have like salespeople on our team shipping like copy edits to the website and we have marketers on my team who are you know deciding like oh we want to change like how we store this data so that we have like a better sense of like what this revenue operation system does and you know things like that are like now accessible to everyone and an engineer on our team just has to like review that change and you know approve it and uh I think it's also making like just linear the product and what we do far more accessible to them too. Um but yeah, it takes time.
+
 </details>
 
 >> 是的。是的。
 <details><summary>Original English</summary>
+
 >> Yeah. Yeah.
+
 </details>
 
 >> 就像任何事情一样。
 <details><summary>Original English</summary>
+
 >> Like with anything.
+
 </details>
 
 >> 所以，你的……你的团队构成正在改变吗，因为现在你们让不同的团队向网站推送文案更新，而以前你们可能不会这样做。
 <details><summary>Original English</summary>
+
 >> So are your like like is your team composition changing because now you're having like different teams like push copy updates to the website that maybe normally you wouldn't have done that.
+
 </details>
 
 >> 嗯，也许你看到客户团队的构成也在改变，因为也许他们如何使用 Linear，或者仅仅是因为一般的代理式开发？是的，我的意思是，我认为人们今天谈论很多的事情之一是，团队实际上是如何变化的，即它们保持更小、更扁平化等。嗯，我觉得我在很多公司都待过，这些公司试图在一段时间内以这种方式工作，然后它们就……
 <details><summary>Original English</summary>
+
 >> Um and maybe like are you seeing like customer team compositions are changing because of maybe like how they're using linear or just like just agentic development like in general? Yeah, I mean I think one of the things that people are talking about a lot today are is effectively how teams are changing in that they're remaining smaller, flatter, etc. Um I feel like I've been at a lot of companies that like aim to work that way for a period of time and then they just like grow out of it and
+
 </details>
 
 >> 嗯，情况就变了。我认为幸运的是，随着我们领域中的许多发展发生，Linear 已经在以这种方式运作，我认为它继续以这种方式运作，其中很多你知道可以归因于 AI，但我想作为一个例子，其他团队以不同的方式做这件事，我认为我们从来没有 SDRs（销售开发代表），我认为这源于一种信念，即销售人员应该能够写一封外发邮件，我不明白为什么……
 <details><summary>Original English</summary>
+
 >> um and it changes. I think luckily like as a lot of these developments in our space were happening like linear was already operating that way and I think has continued to operate that way a lot of which you know can be due to AI but I think as an example you know other teams do this differently I think we've never had SDRs as an example and I think that that comes from a belief that like a salesperson should be able to like write an outbound email like I don't see why like
+
 </details>
 
 >> 那么 SDRs 通常做什么？
 <details><summary>Original English</summary>
+
 >> so what do SDRs normally do
+
 </details>
 
 >> 通常，他们要么是对新的潜在客户进行外展，试图让他们进入销售管道，要么是在客户进来时对其进行资格筛选。所以他们会进行第一次通话，但不幸的是，第一次通话对客户来说非常……没有用，因为你知道，销售代表只是在问，你们有多大，你们认为你们可能能付给我们多少钱，对吧？嗯，同样，我们的客户会讨厌参加这样的通话。他们会想，你为什么问我问题？你应该给我演示，对吧？[笑声] 就像 [倒吸一口气] 我为什么要在这通电话上浪费 30 分钟，只是为了找到一个能给我演示的人，对吧？嗯，所以你知道，我们没有这个职能，因为我认为这对我们的客户来说效果不好，但也是因为你可以通过创建系统、工具和自动化，使 AE（客户经理）更容易向客户进行外展，对吧？嗯，这感觉像是定制化的和有用的，对吧，并且能够最终达到某种参与点。
 <details><summary>Original English</summary>
+
 >> typically they're like either doing outbound to new prospective customers and trying to get them in the pipeline or they're qualifying those customers as they come in. So they'll do like the first call, but unfortunately that first call is very like not useful to the customer because like you know the rep is just being like so how big are you and like how much money uh do you think you might be able to pay us, right? Um and again like our customer would hate to be on that call. They're like why are you asking me questions? You are supposed to give me a demo, right? [laughter] like [gasps] why am I wasting 30 minutes of my time on this call just to get to a person who can give me a demo right um so you know we don't have that function because I don't think it works well for our customers but also because you can create systems and tooling and automations that make it easier for an AE to do outbound to a customer right um that feels like custom and useful right and is able to like ultimately get to some point of engagement Right.
+
 </details>
 
 >> 所以，你 [清嗓子] 知道，这可能是我们与其他公司之间的一个区别。我认为我们……我认为我们也选择思考业务中我们可以拥有更少员工的领域，对吧？以及你可以用工具来优化什么。所以，嗯，我们的客户体验团队就是一个很好的例子。所以，你知道，我们可以使用哪些工具来……自动起草给客户的回复，嗯，那些给我们写信的客户。你不觉得让 LLMs 给客户写东西……产生垃圾内容……像 AI 垃圾吗？你如何……你如何修复这个问题？
 <details><summary>Original English</summary>
+
 >> So, you [clears throat] know, that's one maybe difference between us and and other companies. I think we've I think we've also opted to think about areas of the business where we can have like fewer employees, right? And and what can you optimize with like tooling? So, um our customer experience team is like a great example. So, you know, what are the tools that we can use to uh automatically draft replies to customers um that write into us? Do you not see that like having LLMs write stuff to customers like produce slop like like AI slop? Like how do you how do you fix that?
+
 </details>
 
 >> 是的，我的意思是，CX 团队……我们的人类……
 <details><summary>Original English</summary>
+
 >> Yeah, I mean the CX team like our humans are
+
 </details>
 
 >> 是质量检查，对吧？所以我们没有让 AI 发送大量……他们……很多公司和其他公司可以这样做，这完全没问题，对吧？不，不，不怪别人，但很多其他公司会说，“嘿，进入我们支持团队的 100% 的问题都将首先由 LLM 回答。”是的。
 <details><summary>Original English</summary>
+
 >> the quality check on that, right? So we do not have AI send mass like they like a lot of companies and other companies can do this and and that's totally fine, right? No, no shame to other people, but a lot of other companies will say, "Hey, like 100% of questions that come into our support team are going to be like answered by an LLM first." Yeah.
+
 </details>
 
 >> 只有当那个客户愤怒地回复时，
 <details><summary>Original English</summary>
+
 >> And only if that customer writes back angrily,
+
 </details>
 
 >> 对吧，人类才会介入，说，“哦，很抱歉。让我给你一个真正的回答，对吧？”嗯，我们只是不相信那种模式，对吧？所以我更愿意让 AI 根据它拥有的知识，针对具体问题起草一个答案，然后人类可以决定那是一个好答案还是不好，但很多时候，天哪，这本来只需要三句话，结果我得到了三段回复，最终并不是最有帮助的，对吧？我们在支持方面收到了很多反馈，人们几乎都在问，这是 AI 吗，因为你的回复太快了。嗯，我们只是，你知道，我们的团队真的很快，所以人们认为它是 AI，因为它来得太快了。
 <details><summary>Original English</summary>
+
 >> right, will a human come in and be like, "Oh, sorry about that. Like, let me give you a real answer, right?" Um, and we just don't believe in that model, right? So I would much rather have AI like draft an answer um to the specific question based on the knowledge that you know it has coming in and then a human can decide like is that a good answer or not but very often it's like gosh this would have taken like three sentences and instead I have like three paragraphs of you know a reply that ultimately is like not the most helpful right and we get so much feedback on support where people were like are almost like either was this AI because your response was so fast. Um, and we just, you know, our our team's really fast, so people think it's AI because it came to them so quickly.
+
 </details>
 
 >> 嗯，然后第二点是，哇，这是我很久以来与支持团队的第一次良好互动。这对于其他工具和产品来说有点悲哀，你知道。但，你知道，对我们来说，这是我们给予团队很多赞誉的事情之一。嗯，因为它有时在客户生命周期的早期就树立了品牌印象，有时你知道他们已经与我们合作多年，第一次乘坐（可能指首次体验某项服务或功能），这让他们真的……你知道，感到自信，他们做出了正确的决定，对吧？所以我认为你可以使用这些工具，它们是工具，我不相信盲目地使用这些工具，以至于损害你的品牌……
 <details><summary>Original English</summary>
+
 >> Um, and then the second being like, wow, this is like the first good interaction I've had with like a support team in a long time. And that's kind of sad, you know, for like other tools and products out there. But, you know, for us, it's one of the things that like we give a lot of kudos to our team for that. um because it like sets a brand impression sometimes early in a customer's life cycle and sometimes you know they've been with us for years and are riding in for the first time and it gets them really you know feeling confident they they made the right decision right so I think you can use these tools they're tools I don't believe in like blindly using these tools in a way that makes your like like compromises your brand
+
 </details>
 
 >> 并最终让你的团队感觉……几乎变得不那么有用或知识渊博，因为它是人类……
 <details><summary>Original English</summary>
+
 >> and ultimately makes your team feel like it's like like almost less useful or less knowledgeable because it's a human
+
 </details>
 
 >> 你提到缩小客户体验团队的规模，所以……
 <details><summary>Original English</summary>
+
 >> you mention like downsizing the customer experience team so
+
 </details>
 
 >> 不是缩小，但我……我认为我们没有像没有这些工具那样增加人员，对吧？所以我认为这些工具中的一些对于使我们不必总是随着业务增长的速度线性地扩大团队非常有帮助，对吧？
 <details><summary>Original English</summary>
+
 >> not downsizing but I I don't think we've ramped it um headcount as we would have without it right so I think some of these tools are are very helpful for enabling us to like not always have to grow teams linearly with like how how fast the business is growing right and
+
 </details>
 
 <!-- chunk 6/11 -->
 
 **[Speaker 1]**: 你知道，我觉得在业务的其它部分，比如营销和其他领域，情况是这样的：好吧，我们可以对客户进行访谈，用于制作客户案例故事，你知道，我们可以使用像 Transcribe 这样的 AI 工具来转录这次访谈，提取出一些最引人注目的片段，但是，我们仍然需要由人来撰写故事，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: you know I think on like other parts of the business like like marketing and and other areas where it's like oh okay we can do interviews with customers for customer stories and you know we can have an AI tool like transcribe this interview pull out like some of the most compelling pieces but like we still have a human write the story right
+
 </details>
 
 **[Speaker 2]**: 所以，只是决定在哪些地方使用它，就像我们不喜欢很多 AI 写作给人的感觉那样。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> so just deciding like where you're going to decide to use it like we don't like the way that a lot of AI writing feels
+
 </details>
 
 **[Speaker 1]**: 嗯，所以你知道，我们一直……我们会用它来帮助我们，你知道，找出我们与客户相处的两个小时中有趣的部分。是的。嗯，但在很多方面，为了让它感觉像我们希望 Linear 呈现的样子，也就是那种定制的、手工打造的感觉，你知道，对于某些类型的事情，我们不应该使用那些工具。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> um so you know we've been like we'll like use it to help us, you know, find the interesting parts of like two hours that we spent with a customer. Yeah. Um, but in a lot of ways for it to feel like how we want linear to feel, which is like, you know, custom and handcrafted, like, you know, we shouldn't use those tools for certain kinds of things.
+
 </details>
 
 **[Speaker 2]**: 嗯，至少直到它们变得更好为止。所以，
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Um, at least until they get better. So,
+
 </details>
 
 **[Speaker 1]**: [笑声]
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: [laughter]
+
 </details>
 
 **[Speaker 2]**: 在写作方面相当不错，我最近注意到了。不过，无论如何，嗯，
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> is pretty good at writing, I've noticed recently. But anyway, um,
+
 </details>
 
 **[Speaker 1]**: 销售工程师是如何融入你们团队的，或者说融入销售团队的？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> how does like how does sales engineers fit into your team into the sales team?
+
 </details>
 
 **[Speaker 2]**: 是的。是的。所以我们有我们所谓的解决方案工程师，但本质上是一样的。他们有点像我们企业客户经理的合作伙伴，大概也覆盖我们增长阶段的高端客户。嗯，所以他们花很多时间与销售人员一起工作，当客户有非常深入的工作流程问题时。嗯，或者他们在思考，嘿，我如何与那边的这个工具进行集成，比如通过非常定制的 API 集成。我如何将其迁移到 Linear？对吧？所以，你是在询问一个有更深技术性问题的人，对吧？嗯，或者我如何执行从遗留工具到 Linear 的 30,000 人的迁移，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Yeah. Yeah. So we have what we call solutions engineers but effectively the the same thing. They are kind of like partners to our enterprise account execs and probably like the upper end of our growth segment. Um and so they're spending a lot of time with sales as a customer has like really deep workflow questions. Um or they're thinking about you know hey I integrate with like this tool over here with like a very custom API integration. How would I move that to linear? Right? So, you're asking someone who has like a deeper technical question, right? Um or how would I perform a migration of 30,000 people from like in a legacy tool to linear, right?
+
 </details>
 
 **[Speaker 1]**: 嗯，所以，嗯，你知道，解决方案工程师可以带着技术思维介入，就像你们知道的，这些人可以……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Um and so, um you know, a solutions engineer can come in with a technical mindset like all of you know, these folks can
+
 </details>
 
 **[Speaker 2]**: 而他们交谈的对象通常是工程师。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> and the person they're talking to is an engineer presumably.
+
 </details>
 
 **[Speaker 1]**: 是的。是的。几乎总是如此。所以，你知道，那个人有非常详细的问题，有时我们团队的人正在构建端到端的完整演示，比如，哦，你想看看我们如何与服务台（ServiceNow）集成，我实际上连夜构建了这个服务台集成，让我展示给你看。嗯，所以这也让客户的许多过渡变得非常容易，因为他们开始看到，哇，这些事情确实可以做得非常快，迁移并不那么难，对吧，因为你知道这个工程师在一天之内就构建了这个快速导入器，对吧？所以有时我们在旅程中帮助客户，我们通常不会以前置部署工程的方式进入他们的系统，[清嗓子] 获得他们系统的访问权限来实施 Linear，我认为这在很大程度上是一种哲学信念，我们相信 Linear 应该足够简单，以便某人能够进行集成。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Yes. Yes. Almost always. And so, you know, that person has very detailed questions and sometimes the people on our team are building like full endto-end demos of like, oh, you wanted to see how we would integrate with service now like I actually built this service now integration overnight and like let me show it to you. Um so it also makes a lot of these like transitions that customers are going through like you know very easy because they start to see like wow like it is possible to do these things like very quickly and like migrating isn't that hard right because like you know this engineer just built this like you know quick importer you know in a day right so sometimes we're we're helping customers along in the journey we're typically not like going into their systems with [clears throat] access to their systems in a forward deployed engineering type of way um to like implement linear and I think a lot of that is like a philosophical belief like we believe linear should be easy enough for someone to integrate.
+
 </details>
 
 **[Speaker 2]**: 是的。[笑声]
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Yeah. [laughter]
+
 </details>
 
 **[Speaker 1]**: 嗯，你知道，我们有竞争对手，他们的管理员整个工作就是管理那个工具，他们是公司内专门负责工具的人员。同样，我认为对于几乎可以无限定制的产品来说，这样运作是没问题的。是的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Um and you know we have competitors that have you know admins where their entire job is just managing that tool and they are dedicated tool people within companies. And again, I think that works fine for products that are like almost infinitely customizable. Yeah.
+
 </details>
 
 **[Speaker 2]**: 没错。但 Linear 不是那样的，对吧？我们更倾向于是一个专用工具。嗯，所以我们在 Linear 内部有相当明确的操作方式，但我也认为这使得代理（agents）更容易理解，对吧？很多人是从其他工具来到 Linear 的，在那里，你知道，对于某个团队，“bug”作为一个标签意味着一件事，而对于另一个团队意味着另一件事。嗯，你可以这样做，因为许多不同的团队可以以完全不同的方式工作，但这意味着数据非常难以辨别。嗯，所以你知道，我们发现使用我们的系统，对于代理来说，阅读、理解和工作起来要容易得多，这是这些因素的結果。所以我认为，结合这一点，然后拥有一个销售人员的技术对应方，通常我们的销售人员在与这样的人合作，你知道，我们在公司内部有一个支持者，他们说 Linear 很棒，但我无法说服另一个人，你能帮我吗，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Right. But linear is not that, right? We tend to be far more of a purpose-built tool. Um, so we have, you know, pretty clear ways of doing things within linear, but I also think that makes things far easier for agents to understand, right? A lot of people are coming to linear from other tools where like you know bug as a label for this one team means something and for another team means something else. Um and you can do that because bunch of different teams can work in like completely different ways but it means that like the data is very difficult to discern. Um and so you know we're finding that with our system it's just far easier for like agents to read and understand and work with um as a result of some of these things. So I think the combination of like having that and then having like a technical counterpart to a salesperson and often like our sales people are working with people who are like you know we have like a champion in the company and they're saying like linear is amazing but I can't convince like this other person can you help me right
+
 </details>
 
 **[Speaker 1]**: 嗯，你知道，IT 人员或采购人员，或者你知道其他通常不每天使用该工具的人，对吧，所以可能不理解这些挑战，而我们的销售人员基本上是该人的倡导者，就像“好吧，我能做些什么来帮助你内部推销”，对吧，你知道，工程师通常不习惯需要向公司内的其他人推销这个工具，对吧，嗯，所以这是一项我们经常可以帮助培养的技能，我们发现我们的销售人员处于你知道相当有趣的位置，嗯，通过其他人来为 Linear 倡导。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> um you know the IT person or the procurement person or you know someone else who's often not in the tool dayto-day right so maybe doesn't understand the challenges and our sales people are basically like advocates for that person and are like okay what can I do to help you sell internally right and you know engineers are often not used to being like I need to sell other people within my company about this tool right um so that's like a learned skill that we can often help with and and we find our sales people are in you know kind of interesting positions um uh helping advocate for linear through other people
+
 </details>
 
 **[Speaker 2]**: 只是好奇，像这样的情况，你们有一个经验法则吗，关于需要多长时间才能让那个客户真正购买，比如当他们需要去找一个有决策权的人时？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> just curious like how long does it like do you have a rule of thumb for how long it takes for like a case like that to you know get that customer to actually buy like when you know they have to go to like I don't know someone who has decision-m authority.
+
 </details>
 
 **[Speaker 1]**: 是的。嗯
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Yeah. Um
+
 </details>
 
 **[Speaker 2]**: 像那个支持者。抱歉。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> like the champion. Sorry.
+
 </details>
 
 **[Speaker 1]**: 是的。当然。我的意思是，我认为有时决策可以从一个人开始。我们见过这种情况。然后他们获得 CEO 的支持，CEO 做出自上而下的决定，就像“我们要在这个周末迁移到 Linear。习惯它或者离开，你知道。” 在决策方面非常独裁，这些决定可以在一个月内发生，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Yeah. Sure. I mean I think sometimes a decision can start from like one person. We've seen this. And then they get the buyin of the CEO and the CEO just makes a top down decision and it's like we're moving to linear over the weekend. Like get used to it or get out, you know. and is very like you know dictatorial around like the decision that's being made and those decisions can happen like in a month right
+
 </details>
 
 **[Speaker 2]**: 而那些情况是，如果你得到……我的意思是，我们在一家 1000 人的公司发生过这种情况。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> and those are like if you get I mean that we had that happen at a 1000 person company
+
 </details>
 
 **[Speaker 1]**: 所以你知道，再次，这就像如果你有一个 CEO 是那种……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> so you know again it's just like if you have a CEO who is like
+
 </details>
 
 **[Speaker 2]**: 你知道，我不太是那种类型的人，如果我认为我的团队应该使用一个工具，我会说“你们为什么不评估一下并自己决定呢”，对吧，嗯，其他公司以非常不同的方式运作，对吧，所以你必须考虑给定组织的政治因素，每个组织在某种程度上都是政治性的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> you know I'm less of that type of person like if I think my team should use a tool I'll be like why don't you all evaluate it and decide for yourselves right um other companies work in very different ways right so you you have to think about like the politics of given organiz organization and every organization is inherently political in some shape or form
+
 </details>
 
 **[Speaker 1]**: 然后你知道，你最终如何以有利于你业务的方式推动这个决策，你知道，然后我们会看到，我们有一家公司的时间可能花了 2 年，2 年半左右，而且并不是他们一直在销售管道中，而是他们进来，哦，我们无法说服 CTO，然后他们你知道，9 个月后又进来，开始在公司内使用它。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> and then you know how do you ultimately like work this decision into a favorable way you know for your business but you know then we'll see like companies we we had one company that probably took 2 years 2 and 1/2 years or something like and and it wasn't that they were in the sales pipeline the whole time it was like they came in oh we couldn't convince the CTO like and then they you know come in again like 9 months starts using it in the company.
+
 </details>
 
 **[Speaker 2]**: 是的。然后 9 个月后另一个人进来，说，我认为我们现在可以说服 CTO 了，对吧？然后，你知道，它只是需要非常长的时间才能最终……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Yeah. And then a different person comes in like 9 months later and is like, I think we can convince the CTO now, right? And then, you know, and it and it just takes like a really long time to finally
+
 </details>
 
 **[Speaker 1]**: 让他们批准并做出决定。有时是预算的问题。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> get them to like approve and like make the decision. Sometimes it's budget.
+
 </details>
 
 **[Speaker 2]**: 就像，哦，我们已经为今年设定了预算，如果这需要更多的支出，那么那将是 2028 年的……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> It's like, oh, we've already set the budget for this year and if this is going to require more spend, well, that's going to be a 2028
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Yeah.
+
 </details>
 
 **[Speaker 2]**: 决定，对吧？有些公司是这样运作的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> decision, right? Some companies operate like that.
+
 </details>
 
 **[Speaker 1]**: 你看到这种情况了吗？比如，因为现在变化如此之快，他们现在运作得快得多，还是仍然没有？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> Are you seeing that? like they're now operating like a lot faster because of the way like things are changing so fast now or not really still.
+
 </details>
 
 **[Speaker 2]**: 嗯
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Um
+
 </details>
 
 **[Speaker 1]**: 也许像这些更传统的公司。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> maybe like these more legacy companies.
+
 </details>
 
 **[Speaker 2]**: 是的，我不认为他们运作得更快，老实说，至少对于这类决策。我会说，对于许多这些公司，帮助他们加快步伐的是，AI 工具实际上已经解除了阻塞，对吧？所以，如果他们相信，特别是工程团队相信这个工具会让他们的表现更好，并且它符合 AI 预算……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> Yeah, I don't think they're operating any faster honestly at least with decisions like this. I would say for a lot of these companies the things that the thing that's helping them move faster is that like AI tools have effectively been like unblocked, right? So if they believe that the engineering team in particular believes that like this tool is going to make them better and it fits in like the AI budget
+
 </details>
 
 **[Speaker 1]**: 对于某些公司，你知道，这可能不是无限的，但确实非常高，无论那个预算是多少……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> for some companies you know that is maybe not infinite but it is very high whatever that budget is
+
 </details>
 
 **[Speaker 2]**: 它就像一个你知道的附加预算，那种必须凭空出现的东西，对吧？我认为这将会改变……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: >> and it was like you know add-on budget that kind of had to come out of nowhere right I think that's going to change
+
 </details>
 
 **[Speaker 1]**: 嗯，对于公司来说它正在开始改变，但在很多方面，如果你能将你的公司纳入那个 AI 预算，那么你就解锁了以前不存在的预算，对吧？所以我认为这使得公司更容易做出决定，因为，哦，有预算。我们发现，我们神奇地发现了以前不存在的预算。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: >> um it's starting to change for companies but in a lot of ways if you can like fit your company into that AI budget then you are unlocked kind of budget that previously didn't exist, right? And so that makes it far easier, I think, for companies to make a decision because like, oh, there is budget. We found, we've magically found budget that didn't previously exist
+
 </details>
 
 <!-- chunk 7/11 -->
@@ -12626,6 +12868,7 @@ itself.
 
 **[Exact source label]**: 我们知道我们会为此收费，因为提供服务很昂贵……试图尽可能透明，你知道，我们希望你们信任我们，对吧？希望像每……
 <details><summary>Original English</summary>
+
 before,
 
  you
@@ -15709,6 +15952,7 @@ and
  like
 
  every
+
 </details>
 
 <!-- chunk 8/11 -->
@@ -15716,6 +15960,7 @@ and
 **[Speaker 1]**: 随着时间推移，当这些事项中的某一项发生时，你正在建立更多的信任。我还想说，我们往往倾向于在开始时让像“ex”（此处可能为ASR误识，保留原词）这样的事物变得更昂贵，然后逐渐降低成本，而不是让事物变得非常便宜，然后发现“哎呀，实际上我们无法以那个价格提供这个产品”，对吧？
 
 <details><summary>Original English</summary>
+
  time
 
  one
@@ -15833,11 +16078,13 @@ and
  cheap
 
  right
+
 </details>
 
 **[Speaker 2]**: 嗯，所以只是以那种方式保持保守，在我们可以为客户降低成本的地方，以便我们获得更高的采用率，我们会这样做。
 
 <details><summary>Original English</summary>
+
 >>
 
  um
@@ -15895,11 +16142,13 @@ and
  we
 
  will
+
 </details>
 
 **[Speaker 1]**: 是的，所以你之前提到，当你加入时，你有一个为期6到12个月的上市计划。你基本上是否严格遵循了那个上市计划，还是你在过程中不得不改变它？然后在2025年，当你们开始构建新的代理（agents）功能时，那又是如何变化的？
 
 <details><summary>Original English</summary>
+
 >>
 
  yeah
@@ -16029,19 +16278,23 @@ and
  agents
 
  features?
+
 </details>
 
 **[Speaker 2]**: 是的。
 
 <details><summary>Original English</summary>
+
 >>
 
  Yeah.
+
 </details>
 
 **[Speaker 1]**: 嗯，我想我大概都做了，我是说，我有一段时间没看过那个计划了，但我想我大概做了所有事情，至少到目前为止肯定是这样。也许我没有在我认为会做的那样在6到12个月的期限内完成所有事情。
 
 <details><summary>Original English</summary>
+
 >>
 
  Um
@@ -16151,11 +16404,13 @@ and
  I
 
  would
+
 </details>
 
 **[Speaker 2]**: 嗯，但其中很多是关于团队建设、招聘，你知道，开始以更稳健的方式思考发布，比如产品发布。你不能只是发布一个东西然后继续下一个功能。你必须持续地教育市场并在一段时间内推广产品。所以我想我们中的很多人已经将这些采纳为团队的新运作方式和做事方法。你知道，我们确实从几乎没有销售团队变成了现在销售团队占公司非常大的比例。所以你知道，我想很多事情最终都已经发布并推出去了。你问题的第二部分是什么？是关于在2025年，当代理功能推出时，你们不得不如何改变那个上市策略吗？是的，我想其中很多只是，你知道，有时候我认为从上市的角度来看，你有一个长期路线图，对吧？当时很多那些东西都是企业级功能和其他一些帮助我们进入市场的东西。嗯，而且2025年也是我们要进军企业市场的一年，对吧？然后我们看到了这个领域发生的一切，我们就像，“哦，我们必须构建一个MCP服务器。哦，我们必须构建一个带有全新API集的代理平台，这样任何人都可以在Linear中构建一个代理。我们必须与像Codecs（此处可能为ASR误识，保留原词）和Cursor以及GitHub Copilot建立合作伙伴关系。所以所有这些代理都在Linear中。”
 
 <details><summary>Original English</summary>
+
 >>
 
  um
@@ -16761,11 +17016,13 @@ and
  in
 
  linear.
+
 </details>
 
 **[Speaker 1]**: 嗯，我们确实做了所有那些事情，但那些事情没有一件是计划好的。就像我们在2025年初并不知道我们要做任何那些事情。[笑声]
 
 <details><summary>Original English</summary>
+
 >>
 
  Um
@@ -16837,11 +17094,13 @@ and
  2025.
 
  [laughter]
+
 </details>
 
 **[Speaker 2]**: 所以这并不意味着我们做了所有那些事情以及我们计划的其他所有事情。这意味着我们计划的一些企业级内容，你知道，没有完成。是的。
 
 <details><summary>Original English</summary>
+
 >>
 
  So
@@ -16915,21 +17174,25 @@ and
  done.
 
  Yeah.
+
 </details>
 
 **[Speaker 1]**: 嗯，所以……
 
 <details><summary>Original English</summary>
+
 >>
 
  Um,
 
  so
+
 </details>
 
 **[Speaker 2]**: 意思是说，有某些你们试图争取的客户，或者……
 
 <details><summary>Original English</summary>
+
 >>
 
  meaning
@@ -16959,11 +17222,13 @@ and
  after
 
  or
+
 </details>
 
 **[Speaker 1]**: 像某些我们想要为特定规模的工作区构建的功能，这些功能本应帮助我们扩展到更大的组织。而且，你知道，同样，其中很多那些事情没有完成，但我看了看，我说，嗯，我们是想落后于所有这些新事物，还是想真正跑在我们认为应该到达的位置前面？我想我们选择了说，不，我们要跑在前面。而且我想我也相信，如果我们那样做并且做得好，那也会为我们赢得新的企业客户，只是不是我们原本以为会赢得他们的方式。
 
 <details><summary>Original English</summary>
+
 >>
 
  like
@@ -17231,21 +17496,25 @@ and
  win
 
  them,
+
 </details>
 
 **[Speaker 2]**: 对吧？[笑声]
 
 <details><summary>Original English</summary>
+
 >>
 
  right?
 
  [laughter]
+
 </details>
 
 **[Speaker 1]**: 这不是关于，你知道，构建子团队和多层工作流，比如跨多个不同团队工作的路线图，如果你是一个大型组织，你可能想要这些，对吧？不，它更多是关于构建那些让Linear与代理配合得非常好的东西。而且，你知道，因为我们构建了这些，而我们的竞争对手，你知道，等了很长时间才做同样的事情。我想我们在某种程度上取得了领先，否则我们不会这样。很多将Linear列入考虑名单的企业，否则是不会这样做的。
 
 <details><summary>Original English</summary>
+
 >>
 
  It
@@ -17461,11 +17730,13 @@ and
  have
 
  otherwise.
+
 </details>
 
 **[Speaker 2]**: 如果你能回到你刚开始在Linear工作的时候，呃，以你现在所知道的，你会对自己说什么？或者你希望你知道什么？我觉得我可能会回去说，你知道，冷静下来。一切都会好起来的。这大概是我会说的。而我的意思是，那实际上指的是，当我在2023年加入Linear时，初创市场状况并不好，对吧？
 
 <details><summary>Original English</summary>
+
 >>
 
  If
@@ -17637,11 +17908,13 @@ and
  well,
 
  right?
+
 </details>
 
 **[Speaker 1]**: 你有GBT（此处可能为ASR误识，保留原词）刚刚发布。
 
 <details><summary>Original English</summary>
+
 >>
 
  You
@@ -17655,11 +17928,13 @@ and
  came
 
  out.
+
 </details>
 
 **[Speaker 2]**: 你有所有这些公司，是的。在2020、2021和2022年，这些公司筹集了巨额融资并且做得很好，你知道，当我们刚从疫情中走出来时，然后在2023年，就像是大洗牌，公司真的无法获得融资。很多公司都在大幅削减成本，试图整合支出。所以在那个环境中，你知道，增长要困难得多，特别是在2023年，我们专注于初创公司，然后稍微关注成长型公司，对吧？所以你知道，我想在很多方面，有时候你进入一个艰难的市场，幸运的是，这对其他人来说也很艰难，所以[笑声]你知道，并不是说……你知道，这在某种程度上是不成比例的，但你知道，它确实影响了业务，而你正在想办法在没有我们原本会获得的那种自然增长的情况下实现增长。
 
 <details><summary>Original English</summary>
+
 >>
 
  You
@@ -18021,11 +18296,13 @@ and
  otherwise
 
  gotten.
+
 </details>
 
 **[Speaker 1]**: 嗯，然后我想，同样地，对于所有的代理开发以及事物变化的方式，你必须采取类似的方法，就是说，信任工程、产品和设计去构建他们希望在这个世界上看到的产品。嗯，我们将围绕那个构建商业模式。是的。没错。预测未来并不是我们的工作。而且我想现在，你知道，我们有一个最多延伸6个月的产品路线图，因为，你知道，谁知道事物会如何变化，对吧？
 
 <details><summary>Original English</summary>
+
 >>
 
  Um
@@ -18231,11 +18508,13 @@ and
  you
 
  know,
+
 </details>
 
 **[Speaker 2]**: 谁知道事物会如何变化，对吧？
 
 <details><summary>Original English</summary>
+
 >>
 
  who
@@ -18255,11 +18534,13 @@ and
  change,
 
  right?
+
 </details>
 
 **[Speaker 1]**: 嗯，而且我认为这真的有助于说，好吧，我们要为现在的世界创造一个故事。我们可以预期，从营销角度来看，那个故事会持续6个月左右。然后它可能会演变和改变。我们不应该害怕说，“哦不，我们有这个本来应该挂上去的广告牌，上面有另一个信息，也许那个信息不再正确了。”就像，是的，你必须只是移动和改变，你知道，一切都会好起来的，对吧？但你没有像旧世界那样有相同的时间来规划信息、规划策略，像完美地执行它。所以我想这个新世界最终奖励的是速度和以非常不同的方式运作。所以，保持与客户紧密联系，关注点，那将是我会回去做的。
 
 <details><summary>Original English</summary>
+
 >>
 
  Um,
@@ -18605,11 +18886,13 @@ and
  go
 
  back.
+
 </details>
 
 **[Speaker 2]**: 你认为这是一个暂时的时刻，还是这就是它现在的样子？就像事物将继续以超级超级快的速度变化。
 
 <details><summary>Original English</summary>
+
 >>
 
  Do
@@ -18681,11 +18964,13 @@ and
  super
 
  fast.
+
 </details>
 
 **[Speaker 1]**: 是的，我认为这就是它现在的样子。
 
 <details><summary>Original English</summary>
+
 >>
 
  Yeah,
@@ -18709,19 +18994,23 @@ and
  to
 
  be.
+
 </details>
 
 **[Speaker 2]**: 是的。
 
 <details><summary>Original English</summary>
+
 >>
 
  Yeah.
+
 </details>
 
 **[Speaker 1]**: 我是说，我说过关于2025年夏天的事情，通常在线性的业务中，夏天会慢下来，因为你的客户去度假了。他们不买东西，他们不进入新的采购流程，对吧？所以，我预计2025年就像2024年那样，但我发现这不是那样。我们全速前进。过去，公司不会在夏天发布产品或举办会议或做任何这些事情。但现在，不，我们只是会在直播上发布一些东西，只有一周的通知，对吧？
 
 <details><summary>Original English</summary>
+
 >>
 
  I
@@ -18981,11 +19270,13 @@ and
  notice,
 
  right?
+
 </details>
 
 **[Speaker 2]**: 嗯，过去重要的是你不应该在周五发布，也不应该……
 
 <details><summary>Original English</summary>
+
 >>
 
  Um,
@@ -19017,12 +19308,14 @@ and
  and
 
  shouldn't
+
 </details>
 
 <!-- chunk 9/11 -->
 
 **[Exact source label]**: 在周一发布。嗯，现在谁在乎呢？你可以在周六发布。真的无所谓。嗯，所以就像所有这些规则，我会说它们已经随着时代过去了，因为发布的内容太多了，发生的变化太多了，我不认为这种情况会在很长一段时间内改变，直到人工智能领域出现某种整合的时刻。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: launch
 
  on
@@ -19142,10 +19435,12 @@ consolidation
  in
 
  AI.
+
 </details>
 
 **[Exact source label]**: 是的。而且，大家总是谈论护城河。作为企业，你的护城河是什么？你会说，也许Linear最初的护城河是什么，现在又是什么？大概是……很棒的设计，很棒的用户体验。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Also,
@@ -19237,15 +19532,19 @@ uh
  great
 
  UX.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah,
+
 </details>
 
 **[Exact source label]**: 我会说，现在它实际上可能是一个很棒团队，而现在……我认为是……一个很棒团队。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> I
 
  would
@@ -19283,17 +19582,21 @@ I'm
  great
 
  team.
+
 </details>
 
 **[Exact source label]**: 是的。[笑声]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah,
 
  [laughter]
+
 </details>
 
 **[Exact source label]**: 我会说是速度。你会说，在某种程度上，仅仅是……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> I
 
  would
@@ -19317,10 +19620,12 @@ in
  way
 
  just
+
 </details>
 
 **[Exact source label]**: 嗯，我认为这很难，因为我认为对于……我们非常在乎质量。我们往往是那个会为了达到某种质量水平而推迟发布日期的公司。所以，我们不是绝对最快的，但这也意味着我们不是最草率的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> I
 
  mean
@@ -19436,17 +19741,21 @@ also
  the
 
  sloppiest.
+
 </details>
 
 **[Exact source label]**: 是的。[笑声]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  [laughter]
+
 </details>
 
 **[Exact source label]**: 在某种程度上。[倒吸一口气] 嗯。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> In
 
  a
@@ -19456,10 +19765,12 @@ also
  way.
 
  Um,
+
 </details>
 
 **[Exact source label]**: 基本上就是走那条细线。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> so
 
  riding
@@ -19471,10 +19782,12 @@ also
  line
 
  basically,
+
 </details>
 
 **[Exact source label]**: 对吧？但就像与那些老牌公司相比，是的，我们很快，对吧？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> right?
 
  But
@@ -19500,10 +19813,12 @@ companies,
  fast,
 
  right?
+
 </details>
 
 **[Exact source label]**: 但是，你知道，这是一个光谱，对吧？所以，我认为在很多方面，对于我们的竞争对手，你知道，在……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> But
 
  like,
@@ -19567,10 +19882,12 @@ know,
 between
 
  like
+
 </details>
 
 **[Exact source label]**: 质量和速度之间，对于每一家公司来说都是不同的，对吧？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> quality
 
  and
@@ -19590,10 +19907,12 @@ that's
  different,
 
  right?
+
 </details>
 
 **[Exact source label]**: 是的。嗯，我认为我们在质量这一端更高，但仍然试图保持快速，并在有意义的地方削减范围。是的。但我认为，我认为商业中的许多护城河已经有点崩塌了。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Um,
@@ -19687,10 +20006,12 @@ have
  crumbled
 
  away.
+
 </details>
 
 **[Exact source label]**: 嗯，现实是，你只需要拥有一个团队，这个团队对即将发生什么、什么在变化有非常好的感觉，非常好的脉搏，并且你在投资你的团队和人员，让他们能够弄清楚这些。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Um,
 
  and
@@ -19784,10 +20105,12 @@ your
  it
 
  out.
+
 </details>
 
 **[Exact source label]**: 是的。嗯，因为你知道，昨天这个模型是最好的，明天另一个模型是最好的。一家两个月前你还没听说过的公司，现在正在以100亿美元的估值融资，对吧？就像……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Um
@@ -19859,10 +20182,12 @@ raising
  right?
 
  Like
+
 </details>
 
 **[Exact source label]**: 嗯，所以一切都可能改变。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> um
 
  so
@@ -19872,10 +20197,12 @@ raising
  can
 
  change.
+
 </details>
 
 **[Exact source label]**: 嗯，这意味着我们在很多方面都应该非常偏执，因为你知道，你拥有的……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Um
 
  which
@@ -19919,10 +20246,12 @@ like
  business
 
  that
+
 </details>
 
 **[Exact source label]**: 你拥有的业务不一定就是未来你拥有的业务。但我认为人们投资的是团队和一种做事的方式，无论未来如何，这都是面向未来的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> you
 
  had
@@ -20012,10 +20341,12 @@ matter
  future
 
  holds.
+
 </details>
 
 **[Exact source label]**: 是的。我……我总是觉得问初创公司这个问题很蠢。这就像，你之所以是初创公司，是因为你试图击败在位者，他们可能回头看时有一个护城河，但如果你刚开始创业，你并没有护城河，对吧，这没有任何意义。嗯，不管怎样，呃，你之前也提到，你们有点像是在逐步推进，你们知道，先卖给初创公司，然后你们说，“哦，我们不能立刻去卖给那些巨大的企业。我们只有一个销售人员。”为什么不直接雇佣，你知道，100个销售人员，直接去攻那些大客户呢？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  I
@@ -20249,10 +20580,12 @@ straight
  for
 
  those?
+
 </details>
 
 **[Exact source label]**: 嗯，那就不符合Linear的哲学或做事方式了，对吧？我认为我们一直秉持“用更少的资源做更多事”的理念。就像，如果你看看大多数处于我们阶段和收入水平的公司，他们的人员规模几乎是我们的两倍。我认为我们能够用更少的资源做更多。这也意味着我们可以比其他公司更灵活，因为你不需要在需要改变方向时移动一艘巨大的船。嗯，但我不认为如果我们有一个比整个公司还大的销售团队，我们会做得好，[笑声] 所以，嗯，你知道，我认为在开始时，我认为这一点在我在Stripe的时候也是真的，当时有一种对销售人员的印象，我认为对于很多科技公司来说，这种印象可能相当负面，对吧？就像，哦，这些人是谁？这些像汽车推销员一样……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Uh
 
  it
@@ -20616,10 +20949,12 @@ who
  car
 
 salesmen
+
 </details>
 
 **[Exact source label]**: 进来卖我们的产品。我从来没有那样想过，我们在Linear也不那样想。但也许那是2010年代科技行业对销售人员的印象，你知道，但我对此的看法非常不同，因为我确实相信销售在帮助需要人际互动的业务方面有很大的力量。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> coming
 
  in
@@ -20761,15 +21096,19 @@ inlect
  human
 
 interaction.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
+
 </details>
 
 **[Exact source label]**: 嗯，还有说服力。我会说，对我们来说，你知道，小规模、稳步地做，建立了组织不同部分所需的信任。所以，工程团队非常信任销售。当我们的销售团队在某个特定领域遇到困难，你知道，与我们的产品经理通话，诸如此类的事情，销售人员真的理解客户的需求，他们在要求什么，有时甚至在必要时帮助提供解决方案，这一点上有很多信任。我认为如果你那样做，你是做不到的。就像，如果我们真的很快雇佣大量人员，我们可能无法特别擅长做到这一点。而且，很多初创公司采取那种做法，但我认为他们可能更多是那种“快招快解”的心态。[笑声] 嗯，我认为在招聘方面，你知道，我们确实会进行试用，这向你传递了什么信号？这个信号告诉你，我们喜欢花时间，真正了解某人是否合适。我们想让他们进入Linear运作的问题范围，并测试他们在别处的优秀经验是否能很好地转化到我们的公司，你知道，所以我认为这是一种哲学上的差异，你知道，每家公司做事的方式都不同，我会说世界上很多伟大的公司都以自己的方式做事，这是有原因的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Um
 
  and
@@ -21299,10 +21638,12 @@ own
  a
 
  reason.
+
 </details>
 
 **[Exact source label]**: 是的。你们会从其他公司那里汲取灵感吗？嗯。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Do
@@ -21324,10 +21665,12 @@ any
  companies?
 
  Hm.
+
 </details>
 
 **[Exact source label]**: 嗯，我是说，我在Stripe待了七年半，当然有一些东西是我从中汲取灵感的。我举个例子，因为我们刚才在谈论招聘。嗯，你知道，在某个时候，我们在Stripe招聘业务人员的速度比招聘工程师、产品人员和设计师要快，你知道，创始人们说，这必须停下来，对吧？[笑声] 嗯，然后就是，嗯，你知道，你想要什么样的比例，对吧？所以然后你退后一步，你会说，是的，我们想要这家公司成为什么？如果我们想要这家公司成为一个由工程和产品驱动的公司，那么至少40%的公司应该是工程、产品、数据等。所以，我们基本上就是，好吧，这就是那个基准线，我们不能……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Um
 
  I
@@ -21641,10 +21984,12 @@ the
  we
 
  can't
+
 </details>
 
 **[Exact source label]**: 那只是一个任意的数字。[笑声] 就像……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> it
 
  was
@@ -21662,15 +22007,19 @@ the
 [laughter]
 
 like
+
 </details>
 
 **[Exact source label]**: 那是40%。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> 40%
+
 </details>
 
 **[Exact source label]**: 40%。而且，我们不能低于这个数字。所以，如果销售想雇佣更多人，就让销售帮助我们招聘工程师，这样销售就可以雇佣更多人了，对吧？我认为，是的，这是一个任意的数字，但我觉得重要的是理解你希望你的公司如何构建，对吧？有很多公司，比如Uber，它们运营很重，但那是因为它们在移动人和物品，对吧？嗯，我们是一种非常不同类型的公司。我们是一个软件业务，对吧？对我们来说，我们不一定需要一个那么大的运营部分，因为我们不处理那种情况。所以，了解你的业务，了解你想成为什么，然后弄清楚什么模式适合你。所以，我们在Linear没有那种硬性规定，比如40%，但我……我关注那个数字。我……我创建了一个人员编制电子表格，这是我做的第一件事之一，把每个人归类到他们所在的职能类别中，计算百分比，你知道，我关注它，然后我就说，我们真的需要在工程招聘上提高水平。招聘工程师总是比招聘销售人员更难。所以，我们要做什么来……
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> 40%.
 
  And
@@ -22208,6 +22557,7 @@ that
  So
 
  a
+
 </details>
 
 <!-- chunk 10/11 -->
@@ -22265,6 +22615,7 @@ that
 **[Speaker 2]**: 以前从未在初创公司工作过，这并不重要，你投资于[TRANSCRIPT_CHUNK_END]
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: lot of it is just like the philosophy and what you want to be and knowing that I've been at companies that like you know want to do things the same way but also you know for example don't want to outsource support or you know want to treat different aspects of the product in a different way. And I think that's the challenge. There are a lot of things that like I get to bring with me from like my previous experience and then at the same time there are a lot of things that I want to do in a new way that I haven't seen anyone else do.
 
 **[Speaker 2]**: Yeah, I was going to ask that next [laughter] like were there like certain things that you specifically did not want to bring over from like Striper Notion?
@@ -22316,12 +22667,14 @@ that
 **[Speaker 1]**: And then also vice versa like what did you learn from being an investor that made you better at you know your current role at at linear? I think I was speaking from like a place of like knowledge and truth and I think a lot of investors have like never worked at a startup before and there's nothing wrong with that. you can be an amazing they're amazing investors
 
 **[Speaker 2]**: who've never worked at a startup before and it doesn't matter like you invest in the
+
 </details>
 
 <!-- chunk 11/11 -->
 
 **[Exact source label]**: 对，人们，再次让他们做他们想做的事，你知道，只要你投资了正确的人，这个策略就行得通，对吧。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: right
 
  people
@@ -22371,10 +22724,12 @@ invest
 works
 
  right
+
 </details>
 
 **[Exact source label]**: 嗯，但你知道，我认为做风险投资（VC）就像销售一样，你是在出售资金。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> um
 
  but
@@ -22406,15 +22761,19 @@ sales
  selling
 
  money
+
 </details>
 
 **[Exact source label]**: [笑声]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: [laughter]
+
 </details>
 
 **[Exact source label]**: 而每一位其他投资者也都有资金可以出售，对吧？所以你在某种程度上是在出售
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> and
 
  every
@@ -22446,10 +22805,12 @@ to
  of
 
 selling
+
 </details>
 
 **[Exact source label]**: 某种意义上的相同产品，但你
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> the
 
  same
@@ -22465,10 +22826,12 @@ selling
  but
 
  you
+
 </details>
 
 **[Exact source label]**: 正在试图将自己作为产品进行差异化。对。就像你试图在资金之外，向那位创始人展示你的独特性。我发现，作为一个曾在一些优秀公司运营过的人，能够去对创始人说“我可以可信地帮助你的业务”要容易得多。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: are
 
  trying
@@ -22584,15 +22947,19 @@ can
  your
 
  business
+
 </details>
 
 **[Exact source label]**: [笑声]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: [laughter]
+
 </details>
 
 **[Exact source label]**: 嗯，也许其他投资者也能做到。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> um
 
  maybe
@@ -22602,10 +22969,12 @@ can
  investors
 
  could.
+
 </details>
 
 **[Exact source label]**: 对于一个从未在公司工作过的投资者来说，他们的推介词会是什么样的？比如，“哦，我有很多引荐机会。我已经投资了很多很酷的公司。这就是他们的卖点吗？”
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> What
 
  would
@@ -22695,10 +23064,12 @@ like
  selling
 
  point?
+
 </details>
 
 **[Exact source label]**: 我认为其中很大一部分是模式匹配，对吧？比如，我一直在这些优秀公司的董事会任职，我见证过从零到一百或什么的成长。嗯，这可能发生过好几次。你知道，也许我可以告诉你什么时候该做X，什么时候该做Y，因为我是通过模式匹配走到这里的。你知道，在很多情况下，你与某些投资者合作，他们拥有非常庞大的规则库。他们认识很多优秀公司里的优秀人才，嗯，你知道，他们可以把你引荐给在某些领域比他们更懂行的人。所以你知道，通常投资者会来找我，说“你能帮助这个正在考虑从零开始建立销售团队的创始人吗？”嗯，关于从零开始建立团队，我可能不太懂，你知道。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> I
 
  think
@@ -23022,15 +23393,19 @@ about
  you
 
  know
+
 </details>
 
 **[Exact source label]**: [笑声]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: [laughter]
+
 </details>
 
 **[Exact source label]**: 嗯，你知道，因为他们了解我，你知道，这就像一个帮助创始人的切入点，对吧？所以我认为，对于每一位投资者来说，这都像是某种不同的东西，但你知道，我现在作为投资者回顾起来，回到公司工作，就像是拥有更多的这种理解。当我在董事会会议上时，你知道，了解投资者在想什么。哦，对。我曾经是投资者，[笑声] 我有一种感觉，知道他们在想什么，想看什么数据，关心哪些指标，如果我们正在考虑进行新一轮融资，我对他们的帮助有什么期望？如果我们需要更多客户，我对他们的引荐有什么期望？我更能感觉到，作为投资者或董事会成员或类似角色，我应该从那个人身上得到什么。嗯，我认为这在很多方面对公司都有帮助。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: um
 
  and
@@ -23406,10 +23781,12 @@ company
  of
 
  ways.
+
 </details>
 
 **[Exact source label]**: 是的。我想你是COO，所以你必须经常与投资者打交道。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  I
@@ -23439,10 +23816,12 @@ like
  a
 
  lot.
+
 </details>
 
 **[Exact source label]**: 是的。是的。是的。你知道，我们和一些很棒的投资者合作，他们非常乐于助人，也引荐了人，但嗯，你知道，在很多情况下，沉默是金。所以如果你不提出要求，他们就不会给你。是的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Yeah.
@@ -23552,10 +23931,12 @@ they're
 Yeah.
 
  So,
+
 </details>
 
 **[Exact source label]**: 所以Linear除了创始人和你之外，没有其他高管吗？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> so
 
  linear
@@ -23581,24 +23962,30 @@ other
  and
 
  you.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yes.
+
 </details>
 
 **[Exact source label]**: 为什么？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Why
 
  is
 
  that?
+
 </details>
 
 **[Exact source label]**: 嗯，这是个很好的问题。我的意思是，我想我们在Stripe很长一段时间内都是这样运作的。所以，再次，我倾向于这种做法，但我认为这实际上对很多公司都是真实的。比如，你可能有一个在业务方面被聘用的执行者，他拥有这个头衔或类似头衔。嗯，我会说，在初期，很多情况下，我的角色就像一个万能角色，对于一家非常小的公司来说，负责很多不同的职能和事务。但我预计这会改变。我不认为这会永远是这样。你知道，如果我们建立了正确的团队，在正确的位置拥有正确的领导力，人们会赢得那个级别头衔。我认为对我们来说，现在，因为我们仍然感觉很小，我们大约有170人。嗯，在很多方面，我们希望保持相当扁平的结构，而不是在我们仍然相当小的时候添加很多层级。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Uh,
 
  it's
@@ -23990,15 +24377,19 @@ when
  pretty
 
  small.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
+
 </details>
 
 **[Exact source label]**: 嗯，我认为到目前为止这对我们很有帮助。嗯，但这并不意味着我们没有提升员工，没有给人们更多的责任、更多的所有权、更大的范围。嗯，但我们倾向于关注像“负责人”这样的头衔，用于广泛的职责领域。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> And
 
  uh
@@ -24100,10 +24491,12 @@ titles
  of
 
  ownership.
+
 </details>
 
 **[Exact source label]**: 是的。是的。我的意思是，这就是我所有的了。还有什么你想谈谈的吗？
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Yeah.
@@ -24147,10 +24540,12 @@ know
  talk
 
  about?
+
 </details>
 
 **[Exact source label]**: 不，不，这是一次很棒的对话。我觉得我们涉及了很多不同的业务领域。所以，谢谢。你的问题很棒。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> No,
 
  no,
@@ -24210,18 +24605,23 @@ business.
  great
 
 questions.
+
 </details>
 
 **[Exact source label]**: 是的。谢谢。
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> Yeah.
 
  Thank
 
  you.
+
 </details>
 
 **[Exact source label]**: [音乐]
 <details><summary>Original English</summary>
+
 **[Exact source label]**: >> [music]
+
 </details>

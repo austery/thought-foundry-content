@@ -87,6 +87,7 @@ status: evergreen
 
 **[Speaker 1]**: 是的。嗯，当然，你知道，在很长一段时间里，共和党是我们所说的中右翼政党，一个由大钱、银行家、企业领袖主导的政党，那是中右翼。特朗普接管了这个政党，将其变成了一个右翼极端主义政党，在某种程度上是一个白人至上主义政党，其目标是为领导人攫取越来越多的权力，一种对领导人的个人崇拜。特朗普说跳，他们就问跳多高。政治往往是种族主义的、分裂的，我们被要求恨那个人，恨那个人，恨加拿大，恨无证移民，恨跨性别者……
 <details><summary>Original English</summary>
+
 If
 
  you
@@ -2922,6 +2923,7 @@ Canada
 hate
 
  trans
+
 </details>
 
 <!-- chunk 2/12 -->
@@ -2982,6 +2984,7 @@ hate
 
 **[Speaker 1]**: 好吧，我可以给你一点那个……但就从法律角度来看，
 <details><summary>Original English</summary>
+
 people
 
 and
@@ -6065,6 +6068,7 @@ point
 of
 
 view,
+
 </details>
 
 <!-- chunk 3/12 -->
@@ -6072,139 +6076,185 @@ view,
 **[Speaker 1]**: 我想说的是，马斯克所做的事情并不违法，而是令人发指。这是一个需要改革的腐败体系。但无论如何，回答你的问题，要通过我所说的“全民医保”（Medicare for all）体系，该体系将保证所有人获得医疗保健。这不是英国的体系，而更像是加拿大类型的体系，你需要应对保险公司和制药公司，华尔街会从这些实体中赚取大量利润。这很难做到。他们分发大量资金。我给你举个例子。在美国，我们为处方药支付世界上最高的价格，对吧？我曾带人去加拿大，他们在那里可以以十分之一的价格买到药。你知道制药公司在华盛顿特区为535名国会议员雇用了多少游说者吗？超过1500人。每位国会议员对应三名游说者。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I'm saying is what Musk did is not illegal. It's outrageous. It is a corrupt system which needs to be reformed. But anyhow, to answer your question, to pass a what I call a Medicare for all system, which would guarantee healthcare to all people. It's not the British system. It's more the Canadian type system, you need to take on the insurance companies and the drug companies and Wall Street will make a lot of money from those entities. That's tough to do. They hand out a lot of money. They have Give you an example. In the United States, we pay the highest prices in the world for prescription drugs. Okay? I've taken people to Canada. They can buy drugs there for onetenth the price. Do you know how many lobbyists, forget campaign contributions, go to lobbyists. Do you know how many lobbyists the drug companies have on Washington DC for 535 members of Congress? Over 1,500. Three lobbyists for every member of Congress.
+
 </details>
 
 **[Speaker 2]**: 你能向我解释一下这具体是如何改变的吗？因为我几乎从十几岁起就一直在关注美国政治，差不多20年了。在四年的选举周期中，我听到过所有这些话。我听到我们要把金钱赶出政治。我听到要为所有人提供医疗保健。我听到所有这些主张。但随后它们似乎都没有发生。这难道不奇怪吗？是的。好吧。那么，这是怎么发生的呢？好吧。我说，“斯蒂芬，祝贺你获胜。[清嗓子] 干得好。你打了一场精彩的竞选。我请你吃晚饭。我们来谈谈。” 看，我只是想提一下，你知道，我们真的……我们爱你。我们支持你所代表的立场。呃，而且我们，你知道，我们准备在你的连任中帮助你。你在众议院。你每两年有一次选举。而且，你知道，我们准备在你的连任竞选中帮助你。我们恰好有一个超级政治行动委员会（super PAC），它帮助了A、B和C候选人。你知道，那些人，我们很乐意与你合作。我只是想说，你做你想做的。这是你的事。你当选了。但让我告诉你我在这里的需求。你知道，我们在这里经营一家……你知道，一家公司。我们只是希望你能考虑到其中一些事情。现在，在极端情况下，这种情况也确实发生，斯蒂芬，众议员斯蒂芬，你知道，我们有知道如何撰写立法的人，而你的工作人员可能无法胜任这项工作。所以，这是我们的需求所在，我们准备为你在这项法案中撰写这一条款。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Can you walk me through how exactly this changes? Because I've been watching US politics almost for 20 years since I was Yeah. since I was a teenager. And in the in the four-year election cycles, I hear it all. I hear we're gonna get money out of politics. I hear medical care for all. I hear all of these things. But then none of them seem to happen. Isn't that something? Yeah. All right. So, how does that happen? Okay. I said, "Congratulations on your victory, Stephen. [clears throat] Great job. You ran a brilliant campaign. Take you out to dinner. Let's talk." Look, I just wanted to mention, you know, we're really we love you. We love what you stand for. Uh, and we are, you know, we're going to prepared to help you out in your re-election. You're in the house. You got an election every two years. And, you know, we're prepared to help you out in your re-election campaign. We just so happen to have a super PAC which helped A, B, and Candidates. You know, those guys and we'd love to work with you. I just want to look, you do what you would want to do. It's your business. You're elected. But let me tell you what my needs are out here. You know, we we're running a, you know, corporation over here and this. We just hope you'll take into consideration some of those things. Now, in the extreme case, which also happens, just so happens, Stephen, Congressman Stephen, you know, we have guys who know how to write legislation and your staff may not be up to the job. So, this is our need here and we're prepared to write this provision in this bill for you.
+
 </details>
 
 **[Speaker 2]**: 伯尼，这种情况发生在你身上过吗？他们向你提出过这些提议吗？
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Has this happened to you, Bernie? Have they made you these offers?
+
 </details>
 
 **[Speaker 1]**: 没有发生在我身上？不。他们曾向你提出过任何提议吗？
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Does not happen to me? No. Have they made you an offer ever?
+
 </details>
 
 **[Speaker 2]**: 不。不。他们不会来我的办公室。我是说，看，我就是我。他们知道这一点。呃，我比较年轻。我是否曾打电话试图拉拢资金，获取资金？不是从富人那里，而是从个人那里。是的，我很久以前这样做过。但事情就是这样运作的。字面上来说，在某些情况下，行业实际上会撰写相当复杂的立法，以符合他们的需求。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: No. No. They don't come into my office. I mean, look, I am who I am. They know that. Uh, I'm younger. Did I get on the phone and try to hustle money, get money? Not from wealthy people but from individuals. Yeah, I did a long time ago. But that's how it works. Literally, in some cases, the industry actually write rather complicated legislation that works to their needs.
+
 </details>
 
 **[Speaker 2]**: 哇。他们撰写正确的……
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Wow. They write the right
+
 </details>
 
 **[Speaker 1]**: 他们撰写条款。是的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: they write the provision. Yeah.
+
 </details>
 
 **[Speaker 2]**: 这不违法吗？
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Is that not legal?
+
 </details>
 
 **[Speaker 1]**: 是的。不，这完全合法。再次强调，所有这些行为都是合法的，但它们是令人发指的。但这又回到了，你知道，这些人拥有巨大的财富和权力，他们想要更多的权力，这就是他们想要控制政治进程的原因。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah. No, it's perfectly legal. Again, all this stuff is legal, but it is outrageous. But it gets back to, you know, these guys have incredible wealth and power and they want more power and that is why they want to control the political process.
+
 </details>
 
 **[Speaker 2]**: 那么，有哪些步骤可以一劳永逸地改变这种状况？
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: So how what are the steps that that change it once and for all?
+
 </details>
 
 **[Speaker 1]**: 我知道有一劳永逸的说法。你知道，斗争是持续的，但在民主党内部的斗争基本上就是：我们是维持现状政治，在边缘处修修补补？我指的是做出一些积极的改变，微小的改变；还是我们直面大钱利益集团，真正带来工薪家庭想要和需要的变革？好吧。例如，最近的民调显示，我，你知道，我走遍全美。美国每个人都明白当前的医疗体系是破碎的。这是一个疯狂的体系。我们的人均支出是其他任何国家的两倍，然而我们却有9000万人没有保险或保险不足。每年有50万人破产。你能想象，例如，在应对癌症的同时，还要担心你的家庭是否会陷入财务困境吗？
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I know there's a once and for all. There's you know there's a constant struggle but the struggle within the Democratic party is more or less do we retain status quo politics nibbling around the edges. By that I mean making some positive changes, little changes or do we confront the big money interests and really bring about the changes that working families want and need? Okay. So for example, polls have recently come out and I, you know, I go all over the country. Everybody in America knows that the current healthcare system is broken. It's an insane system. We're spending twice as much per capita as any other nation and yet we have 90 million people uninsured or underinsured. Half a million people go bankrupt every year. Can you imagine dealing with cancer for example and then having to worry about whether your family is going to be financially ran?
+
 </details>
 
 **[Speaker 2]**: 我想我们在英国几乎把这当作理所当然。我听到很多人谈论NHS（英国国家医疗服务体系）等等。特别是在美国，我觉得这有点……有点政治武器化。但是……
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I think we almost take it for granted in the UK. We we I hear a lot of people on the NHS and whatever. Especially in America, I think it's a bit of a a political weapon. But
+
 </details>
 
 **[Speaker 1]**: 是的……
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: yes,
+
 </details>
 
 **[Speaker 2]**: 只有当我25岁搬到美国，在纽约经营我的生意时，有人对我说，我的英国团队说，“顺便说一下，我们需要为团队的人支付医疗保健费用。” 我当时想，“你们是什么意思？” 他们说，“如果团队……如果一名团队成员生病并得了癌症，他们将不得不支付救护车去医院的费用以及医院的账单。” 我当时想，“什……什么？解释一下。” 对我来说，这就像墙纸一样。我在英国从未注意到它，而且很多人……
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: only when I moved to America when I was 25 years old running my business in New York and someone said to me, my UK team said, "By the way, we need to pay for people the team's healthcare." I was like, "What do you mean?" They were like, "If if the team if a team member gets sick and gets cancer, they'll have to pay for the ambul ambulance to the hospital and the hospital bill." I was like, "Ex what? Explain." I for me it was the it was like wallpaper. I never noticed it in the UK and many
+
 </details>
 
 **[Speaker 1]**: 这是一个不完美的体系。我理解。天哪，我宁愿有一个不完美的体系，也不愿没有体系。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's an imperfect system. I get it. My god, I'd rather have an imperfect system than an absence of one.
+
 </details>
 
 **[Speaker 2]**: 对。至少它的基本前提……
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right. At least the basic premise of it,
+
 </details>
 
 **[Speaker 1]**: 是的……
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: yeah,
+
 </details>
 
 **[Speaker 2]**: 是基于为所有人提供优质的护理。好吧。而这很难做到。好吧。再加上金钱因素。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: is based on providing quality care to all. All right. And that's difficult to do. Okay. Plus money.
+
 </details>
 
 **[Speaker 1]**: 但我们的体系是基于让保险公司和制药公司致富。而且它正在运作。你明白了。体系在运作。它被设计用来做它应该做的事。那么，我们如何改变它？
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: But our system is based on making the insurance companies and the drug companies wealthy. And it's working. You got it. The system is working. It's designed to do what it's supposed to do. So, how do we change it?
+
 </details>
 
 **[Speaker 2]**: 啊，我们如何改变它？我们通过全民医保。而它在第一年所做的……呃，很简单。这是一个四年的过渡期。第一年，我们降低年龄。目前，要获得医保，你必须年满65岁。我们将它降低到55岁。我们包括所有儿童。我们扩大医保范围，涵盖牙科、听力及视力。呃，然后下一年降到45岁，然后到35岁，然后所有人都纳入其中。这就是你要做的。这并不难。难的部分是应对制药公司、保险公司、媒体、企业媒体以及政治建制派的力量，他们会在每一步都抵制我们。但一项又一项民调显示，美国人民希望转向全民医保。所以这基本上是我议程的首要事项。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Ah, how we change it? We pass Medicare for all. And what that does uh in the first year is pretty simple. It's a four-year transition. First year, we lower the age. Right now, to get Medicare, you got to be 65. We lower it to 55. We include all of the children. We expand Medicare to cover dental, hearing, and vision. Uh then we go down the next year to 45, then to 35, then everybody is in. That's what you do. That is not hard. What is the hard part is to take on the power of the drug companies and the insurance companies and the media, corporate media and the the political establishment who will resist us every step of the way. But poll after poll shows that the American people want to move toward Medicare for all. So that's kind of at the top of my agenda.
+
 </details>
 
 **[Speaker 2]**: 我昨晚看了这个视频。它来自一个叫Chimoth的人，他在一个叫做Allin Podcast的播客上。我认为这个播客很棒。我认为他们做得很好。呃，他是一位亿万富翁，他坐在那里，呃，和其他一些非常富有的人一起，他们谈论经济、世界等等。历史上他们一直是特朗普的支持者。他们……我认为他们曾邀请他上过节目，呃，他在中期选举后昨天说了些我觉得非常好奇的话，我想知道你是否同意。那个视频的标题是“我错了，经济已经破碎”，这出自一位亿万富翁之口，很有趣。听听这个。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I watched um this video actually last night. It's from a guy called Chimoth who is on this podcast called the Allin Podcast. The podcast I think is great. I think they do a great job. um he's a billionaire and he sits there with um some other very wealthy people and they talk about the economy, the world, etc. They've historically been Trump supporters. They they I think they've had him on the show um and he said something yesterday following the midterms that I thought was really curious and I wondered if you agreed. That video is titled I was wrong, the economy is broken, which is interesting coming from a billionaire. Give this a listen.
+
 </details>
 
 **[Speaker 3]**: 我完全搞错了。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: I got it totally wrong.
+
 </details>
 
 **[Speaker 2]**: 好吧，展开说说。我认为我没有足够清楚地理解这一点，我认为这次选举已经非常清楚地表明，自……我们已超越了政治意识形态，我想再次强调这一点，我认为民主党人或共和党人并不重要。这是我在这次选举后的真正收获。有一大块人群在为我们时代的首要问题投票。这些人在为什么投票？我认为他们现在正在呐喊，他们试图发出信号，现在他们正在呐喊的是，一种广泛的信念，即经济已完全脱离现实并已经破碎。美国的经济现实是破碎的。有少数人，我们这个播客上的四个人，以及我们所有作为美国资产所有者的朋友。我们在任何天气条件下都受益了。当利率为零时，我们受益，因为我们能够以非常低的资本成本建立我们的业务。当利率高时，我们受益，因为我们拥有定价权。在中间的每一种情况下，我们都设法继续积累和增长资产。但我们人少且分散。然后还有其他人，他们是工资收入者。而美国经济支持和发展工资收入者的结构性能力已经破碎。我认为这与社会主义无关。我认为极左派并没有特别赢得……
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Okay, unpack. What I don't think I understood clearly enough and I think that this election has made extremely clear is that since co we have moved past political ideology and I want to say this again I do not think Democrats or Republicans matter. That is my real takeaway after this election. There is a central block of people that vote the preient issues of our time. What are these people voting for? I think what they are shouting now and they were trying to signal and now they are shouting is a broad-based belief that the economy has completely decoupled from reality and is broken. The economic reality in America is broken. There is a small percentage of people, the four of us on this pod and all of our friends who are the asset owners of America. And we have benefited in every weather condition. When rates were zero, we benefited because we were able to build our businesses with very cheap capital. When rates were high, we benefited because we had pricing power. And in every condition in between, we've all managed to continue to accumulate and grow assets. But we are few and far between. And then there's everybody else who are wage earners. And the structural capacity of the American economy to support and grow wage earners is broken. I don't think this has anything to do with socialism. I don't think the far-left won particularly more than
+
 </details>
 
 <!-- chunk 4/12 -->
@@ -6212,229 +6262,305 @@ view,
 **[Speaker 1]**: 他们本就被预期会获胜。我认为极右翼并没有赢得比预期更多的席位。这完全且彻底地否定了当前的经济状况。
 
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: they were expected. I don't think the far-right won particularly more than was expected. This is a complete and total repudiation about the state of the economy.
+
 </details>
 
 **[Speaker 2]**: 嗯，我同意他最后一点。我使用的措辞是，美国人民知道这个系统是被操纵的。那些像你们这样的人，在过去许多年里，表现得就像强盗一样。他们极其富有。与此同时，工薪家庭却毫无进展，有时甚至倒退。所以，经济是被操纵的。我不认为他说民主党和共和党之间没有区别是完全正确的。这已经不再重要了。但是，他对于经济运作方式的理解——即经济是为他和他那些亿万富翁朋友服务的，而不是为工薪家庭服务的——是完全正确的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Well, I I agree with his last point. The phraseology that I use is the American people know that the system is rigged. That folks like that in you know the last many years have made out like bandits. they are incredibly wealthy. Uh while working families have gone nowhere and sometimes have gone down. So the economy is rigged. Uh I don't think he's quite right in saying there's no difference between Democrats and Republicans. That doesn't matter anymore. Um but certainly his understanding that we have an economy that works for him and his billionaire friends and not for working families is exactly correct.
+
 </details>
 
 **[Speaker 3]**: 当我们深入探讨“被操纵”这个词时，它具体是如何被操纵的？因为这可能意味着很多种情况。我首先听到的观点是，有几个人在决定法律，并借此致富。我理解这部分是被操纵的，但为什么解决这个问题、消除这种操纵并不是一个容易的任务呢？
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And when we zoom in on the word rigged, how exactly is it rigged? because that could mean so many things and I I I first heard the point about there's a couple of people deciding the laws and sort of enriching themselves. I get that part of it being rigged, but why is it the case that it's not not an easy problem to fix to unrig?
+
 </details>
 
 **[Speaker 2]**: 根据兰德公司（Rand Corporation）的数据——你知道，这可不是一个社会主义机构——他们估计，在过去50年里，有8000万财富从底层90%的人口转移到了顶层1%的人口手中。好吧？所以，当这个人谈到被操纵的经济时，这不仅仅是在特朗普时期。在最近几年，甚至几十年来，随着富人变得更富——这在特朗普时期加速了——工薪家庭赚取的工资停滞不前。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: According to the Rand Corporation, which is, you know, not a socialist operation, they estimate that over the last 50 years, there has been an 80 million transfer of wealth from the bottom 90% to the top 1%. All right? So when this guy talks about a rigged economy, it's not just under Trump. And in recent years, for decades now, while the rich have gotten richer, and that's accelerated under Trump, working families are earning wages that are stagn
+
 </details>
 
 **[Speaker 4]**: 我成长在一个工薪阶层家庭。我父亲是一名油漆销售员。他从来没赚过什么钱。我们住在纽约布鲁克林的一个租金管制公寓里。但你知道吗？那时候，一个人，我父亲，一个工薪阶层的人，能够赚到足够的钱，虽然不多，但足以支付所有账单，而我母亲可以留在家照顾两个男孩。明白了吗？你知道有多少工薪家庭能做到一个人就能……那就是我和我的兄弟。天哪。是的。没错，就是这样。这是我的责任（mitzvah）。但我……但这就是重点。所以，你为什么要告诉我这些？
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Okay, I grew up in a workingass home. My dad was a paint salesman. Never made any money. We lived in a rent control apartment in Brooklyn, New York. But you know what? Back then, one person, my dad, working-class guy, was able to earn enough money, not much, to pay all the bills, and my mother could stay home and raise two boys. Got it. How many working-class families do you know where one person can that's that's my brother and me? Oh my god. Yep. And yeah, there we are. It was my mitzvah. And I uh But that's the point. So why you tell me?
+
 </details>
 
 **[Speaker 4]**: 想一想。所有的新技术，对吧？
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Think about it for a moment. All of the new technology, right?
+
 </details>
 
 **[Speaker 3]**: 嗯。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Mhm.
+
 </details>
 
 **[Speaker 4]**: 我们没有电脑。你没有人工智能。你什么都没有。而那时候，一个工薪家庭可以只有一个养家糊口的人。而现在你需要两个。告诉我，进步在哪里？进步在哪里？
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: We didn't have computers. You didn't have AI. You didn't have nothing. And back then, a working class family could have one bread winner. And now you need two. Tell me about the progress. Where's the progress?
+
 </details>
 
 **[Speaker 2]**: 好吧。发生的情况是，财富从工薪家庭向顶层1%发生了大规模转移。而今天在美国，正如一位亿万富翁朋友没有提到的那样，我们拥有美国历史上前所未有的收入和财富不平等。你还记得洛克菲勒和J.P.摩根的镀金时代吗？今天的情况比那时更糟。好吧，这就是现实。非常富有的人过得极好，财富从中产阶级向1%的人群进行了大规模再分配，工薪家庭在挣扎求生。这就是今天的现实，这就是我们必须面对的情况。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: All right. So, what's happened is there has been a massive shift of wealth from working families to the top 1%. And today in America, as it happens, uh, a billionaire friend didn't mention it, we have more income and wealth inequality than we've ever had in the history of America. You remember the guilded age of Rockefeller and JB Morgan? Worse today than it was then. All right, that's the reality. Very rich, doing phenomenally well, massive redistribution of wealth from middle class to the 1% working class families struggling to survive. That's the reality of today and that's what we have to deal with.
+
 </details>
 
 **[Speaker 2]**: 你如何在不扼杀GDP、增长、创业和创新的情况下解决不平等问题？我的意思是，这些不是容易解决的问题，但首先我们要做的是至少承认现实，对吧？然后我们可以进行辩论。我认为我们可以先采取一些措施。我认为，通过全民医保（Medicare for all），并将医疗保健的成本压力从人们身上卸下，将是一个巨大的进步。第二，在亿万富翁阶层过得极好的时候，对他们征收财富税是合适的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And how do you fix the inequality issue without kneecapping GDP and growth and entrepreneurship and innovation? I mean it's this is these are not easy issues but first thing we have to do is at least acknowledge the reality right and then we can have that debate. I think there are things that we can do for a start. I think passing Medicare for all and and taking the stress of the cost of healthcare off the backs of people will be a huge step forward. Number two, at a time when the billionaire class is doing phenomenally well, uh it is appropriate that we uh impose upon them a wealth tax.
+
 </details>
 
 **[Speaker 3]**: 好吧，跟我谈谈这个。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Okay, speak to me about this.
+
 </details>
 
 **[Speaker 2]**: 好吧。我提出的法案是对亿万富翁征收5%的年度税，大约涉及2000个人，并不是很多人。这将每年筹集大约4000亿美元，10年内筹集4万亿美元。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Okay. Now, what that is, the bill that I've introduced is a 5% annual tax just on billionaires, about 2,000 individuals, not a whole lot of people. That would raise approximately 400 billion a year, 4 trillion for 10 years.
+
 </details>
 
 **[Speaker 3]**: 这是针对收入还是资产？他们的财富，他们的……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Is that on income or assets? their wealth, their
+
 </details>
 
 **[Speaker 2]**: 所以，是他们所有的资产。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: so their all their assets.
+
 </details>
 
 **[Speaker 3]**: 是的，完全正确。他们在某一时刻的价值。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yes, exactly. What they are worth at a given moment.
+
 </details>
 
 **[Speaker 2]**: 用这4000亿美元，我们可以做这些事。消除儿童贫困。我们可以提供普遍且免费的托儿服务。我们可以向全国每个收入低于15万美元的工薪个人，在头一年提供3000美元的津贴。我们可以让公立学院和大学免学费。我们可以建造700万套低收入和可负担住房。当你这样做时，这是财富从顶层人群向工薪家庭的转移。我们用这笔钱创造一个为工人服务而不是为顶层人群服务的经济。这就是你可以用这笔钱做的事。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And with that 400 billion, this is what we could do. Wipe out childhood poverty. We could have universal and free child care. We could provide $3,000 stipen in the first year to every working individual working-class individual in the country under 150,000. We can make public colleges and universities tuition free. we could build 7 million units of low-income and affordable housing. So when you do that, it's it's a transfer of wealth from the people on top to working families. And we use that money to create an economy that works for workers and not the people on top. That's what you can do with that.
+
 </details>
 
 **[Speaker 3]**: 关于财富税的想法，我经常听到的一个反驳是，当我们想到初创公司时……我想到的是我的一些朋友，他们在过去两三年内创办了初创公司，由于人工智能的巨大繁荣，他们的初创公司现在价值……在一个案例中，价值100亿美元。我想到一个叫Noah的人，他经营一个叫做Instinct的品牌，他的公司刚刚被估值为100亿美元。现在，在财富税的提案下，假设创始人，我不知道，持有其95%的权益。5%的财富税意味着他每年要支付5亿美元。Noah……Noah没有……Noah没有5亿美元。他……他……他的薪水可能是……我不是说我不认识他，但他的薪水可能只有几十万，而他从未……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: One of the um the rebuttals I often hear with the idea of a wealth tax is when we think about startups like I was thinking about a bunch of my friends who have started a startup in the last two or three years and because there's been this huge boom in AI their startup is now worth honestly in one case $10 billion. I'm thinking about a guy called Noah who runs a brand called Instinct and he his company's just been valued at $10 billion. Now, under the proposal of a wealth tax, say the founder, I don't know, holds 95% of their value in equity. A 5% wealth tax would mean he was paying $500 million a year. Noah Noah doesn't Noah doesn't have $500 million. He he he has his salary might be I don't mean I don't know him personally but his salary might be a couple hundred,000 and he he's never his
+
 </details>
 
 **[Speaker 4]**: 另外，人们看……我可能错了，但我觉得像贝佐斯这样的人，年薪只有8万美元。
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: also people look I could be wrong on this but I think people like Bezos has a salary of $80,000 a year.
+
 </details>
 
 **[Speaker 3]**: 是的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 4]**: 你知道，因为你不希望为你的钱交税。
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: You know because you don't want to pay taxes on your your money.
+
 </details>
 
 **[Speaker 2]**: 好吧。底线是，亿万富翁阶层过得极好。是的，而工薪家庭在挣扎，这种动态意味着他们必须被要求缴纳公平的份额的税款，因为目前，这些家伙中的许多人支付的实际有效税率低于卡车司机或护士，这对我来说毫无道理。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: All right. Look, the bottom line is that the billionaire class is doing phenomenally well. Yeah. while working families struggle and that dynamic they have got to be asked to pay their fair share of taxes because right now many of these guys are paying an effective real tax rate lower than a truck driver or a nurse and it does not make any sense to me.
+
 </details>
 
 **[Speaker 3]**: 我认为……我非常同意这一点。我认为机制是棘手的部分，特别是当人们像我们在加利福尼亚最近看到的那样，在不同州之间跳来跳去，那里有一点财富税的迹象，所以……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: I think um I really agree with that point. I think the mechanism is the tricky part especially when people like hop around different states as we've seen in California recently where there was a sniff of a wealth tax and so
+
 </details>
 
 **[Speaker 2]**: 这不仅仅是迹象。嗯，看起来它仍在推进，对吧？
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: it's more than a sniff. Well, it looks like it's still progressing, right?
+
 </details>
 
 **[Speaker 3]**: 最终，我认为在亿万富翁们花费超过3亿美元试图击败它之后，投票结果将是47%。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: It will end up with, I think, 47% of the vote uh after the billionaires spent over $300 million to defeat it.
+
 </details>
 
 **[Speaker 4]**: 他们中的很多人去了佛罗里达。很多人去了得克萨斯，以逃避这个财富税。
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: And a lot of them went to Florida. A lot of them have gone to Texas to get away from this wealth tax.
+
 </details>
 
 **[Speaker 3]**: 现在，他们要去哪里？在得克萨斯之后……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Now, where are they going to go now? After Texas,
+
 </details>
 
 **[Speaker 4]**: 选举之后，他们必须离开得克萨斯，我想。
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: after the elections, they have to leave Texas, I guess.
+
 </details>
 
 **[Speaker 3]**: 但我猜我想表达的重点是，这可能会扼杀私营企业的创新。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: But I guess the point I'm making is how this might kill innovation in private companies.
+
 </details>
 
 **[Speaker 2]**: 但是，Stephen，让我们退后一步看看。我参与了加利福尼亚的这项财富税。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: But Stephen, let's back that one up. What the guys in I was involved in this wealth tax in California.
+
 </details>
 
 **[Speaker 3]**: 好吧。现在，你会说，好吧，那是一次性的财富税。好的。一次性的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: All right. Now, you would say, all right, what it was was a one-time wealth tax. Okay. One time.
+
 </details>
 
 **[Speaker 2]**: 而钱将用于为那些失去医疗保健的人提供医疗保健。好的。就是这样。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And the money was going to go to provide health care to people who had lost their healthcare. Okay. That was it.
+
 </details>
 
 **[Speaker 3]**: 是的。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 你知道亿万富翁们说了什么吗？他们说：“如果你敢通过这项税，我们将离开加利福尼亚州。”
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And you know what the billionaires said? They said, "If you dare to pass this tax, we're going to leave the state of California."
+
 </details>
 
 **[Speaker 3]**: 嗯。
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Mhm.
+
 </details>
 
 **[Speaker 2]**: 现在，这在某种程度上有点丑陋。你可以就经济学与我争论，对吧？它行不通。这是个坏主意。它可能会扼杀创新。进行那个辩论。这就像我把枪抵在你的头上，不是吗，Stephen？给我你的钱包。我会把你的脑子打爆。如果你们通过这项税，我们就撤了。你们会失去工作。我认为，这就是我们今天看到的来自统治阶层的傲慢，他们认为自己有权拥有一切。所以，你可以研究其中的细节。你提出了一些很好的观点，但归根结底，当少数人拥有如此之多时，他们开始缴纳公平的份额的税款是合适的。而他们今天并没有这样做。
 
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Now, that's kind of ugly in a way. You could argue with me about economics, right? It wouldn't work. It's a bad idea. It could stifle innovation. Have that argument. It's like me putting a gun to your head, isn't it, Stephen? Give me your wallet. I'll blow your brains out. If you guys pass this tax, we're out of here. You're going to lose your job. I think that's kind of the arrogance that we are seeing from a ruling class today that thinks they are entitled to have it all. So, you can work on the details of it. You make some good points, but at the end of the day, when so few have so much, it is appropriate that they start paying their fair share of taxes. And they are not doing that today.
+
 </details>
 
 **[Speaker 3]**: 我发现自己处于一个非常奇怪的位置，我……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: I find myself in this really weird position where I
+
 </details>
 
 **[Speaker 4]**: 你是个亿万富翁。我不想要……[笑声]……多交税。
 
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: You're a billionaire. I don't want [laughter] to pay more in tax.
+
 </details>
 
 **[Speaker 3]**: 不，我非常幸运能够富有。同时，我认为应该有一种机制，使得像我这样的人不能……囤积巨额财富，而其他人却在受苦。所以，我很多……
 
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: No, I'm I'm very privileged to be to be wealthy. And at the same time, I think that there should be a mechanism where people like me shouldn't be able to become what hoard massive amounts of wealth while other people suffer. And so, I think a lot about the
+
 </details>
 
 <!-- chunk 5/12 -->
@@ -6488,6 +6614,7 @@ view,
 **[Speaker 2]**: 所以，你明白了吗？现在，另一个我们没有充分讨论的问题，作为人类，会发生什么？如果孩子们现在花大量时间与机器人伴侣在一起，对吧？嘿，机器人，我的好朋友。我有这个问题。我和男朋友分手了。我该怎么办？我们发现……我不知道你的经历是什么。很想听听你的观点。我雇佣年轻人来……
 
 <details><summary>Original English</summary>
+
 mechanisms.
 
 I
@@ -9642,6 +9769,7 @@ to
 
 **[Exact source label]**: 来自佛蒙特州人的来电，对吧？
 <details><summary>Original English</summary>
+
 answer
 
  calls
@@ -9655,10 +9783,12 @@ answer
  Vermoners,
 
 right?
+
 </details>
 
 **[Exact source label]**: 嗯。你知道，他们会说，“哦，我在社交方面遇到了问题。”我们发现年轻人很难在电话上交流。
 <details><summary>Original English</summary>
+
 >> Mhm.
 
  You
@@ -9708,26 +9838,32 @@ time
  the
 
  telephone.
+
 </details>
 
 **[Exact source label]**: 当然。是的。
 <details><summary>Original English</summary>
+
 >> Of
 
  course.
 
  Yeah.
+
 </details>
 
 **[Exact source label]**: 当然
 <details><summary>Original English</summary>
+
 >> of
 
  course
+
 </details>
 
 **[Exact source label]**: 因为他们一直在发短信。
 <details><summary>Original English</summary>
+
 >> because
 
  they
@@ -9739,15 +9875,19 @@ time
  the
 
  time.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Exact source label]**: 当我们不知道如何彼此相处时，人性会发生什么变化？
 <details><summary>Original English</summary>
+
 >> What
 
  happens
@@ -9777,10 +9917,12 @@ know
  each
 
  other?
+
 </details>
 
 **[Exact source label]**: 但和你交谈时，他们会说，“天哪，我真的紧张。我在和另一个人类说话。让我们发短信吧。我为什么不拿出我的东西呢？我宁愿给你发短信也不愿说话。”对吧。
 <details><summary>Original English</summary>
+
 >> But
 
  talking
@@ -9848,10 +9990,12 @@ been
  talking."
 
  Right.
+
 </details>
 
 **[Exact source label]**: 嗯，我认为我们看到的是越来越少的人进入恋爱关系。他们进入关系的时间更晚了。他们有更多的心理健康问题，
 <details><summary>Original English</summary>
+
 >> Well,
 
  I
@@ -9899,20 +10043,26 @@ They're
 problems
 
  and
+
 </details>
 
 **[Exact source label]**: 完全正确。
 <details><summary>Original English</summary>
+
 >> Exactly.
+
 </details>
 
 **[Exact source label]**: 是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
+
 </details>
 
 **[Exact source label]**: 好吧。然后你想到战争，你知道，曾经有过二战。我是说，可怕的战争。五千万人死了。但你记得那些勇敢的人，他们，你知道，在战斗，而这一切都结束了。战争现在将由某个按按钮的人来执行，对吧？
 <details><summary>Original English</summary>
+
 >> All
 
  right.
@@ -10020,10 +10170,12 @@ going
 button,
 
  right?
+
 </details>
 
 **[Exact source label]**: 你是在说加沙发生的事吗？按个按钮。我们可以轰炸一栋公寓楼。谁将控制战争？那有什么影响？如果我不是，如果我是某地的总统或总理，我不必担心年轻人裹着尸袋回家，那对我关于战争的看法意味着什么，对吧？如果这些还不够大的问题，你还有像杰弗里·辛顿这样的人。你知道辛顿吗？
 <details><summary>Original English</summary>
+
 >> You're
 
  saying
@@ -10177,10 +10329,12 @@ Jeffrey
  Hinton
 
  is?
+
 </details>
 
 **[Exact source label]**: 哦，是的。是的，我采访过他。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  yeah.
@@ -10192,10 +10346,12 @@ Jeffrey
  interviewed
 
  him.
+
 </details>
 
 **[Exact source label]**: 哦，你做了？好吧。你知道他说，AI变得比人类更聪明是有可能的，而且人类将无法控制AI，并且有可能发生可怕的事情，而不仅仅是……这不是一个问题，对吧？那我们该怎么办？好吧，我可以看到你说你想禁止超级智能的开发，并暂停先进AI以防止进一步的黑客攻击。你告诉CBS说，你认为AI的潜在危险大于核武器。当你说禁止超级智能的开发时，你是指永久禁止这项技术的开发吗？如果是，那对地缘政治竞争意味着什么？但这又是另一个……好吧。看，我的同事们对我的反对意见是，“哦，伯尼，你热爱中国。你希望中国成功。”对吧？我和中国科学家谈过。呃，这些人并不愚蠢。其中一些人有和我们一样的恐惧。如果我们在美国有一个理性的政府，他们会和习近平主席通电话。他们会坐下来谈判达成协议。你记得吗？不，你不记得。你太年轻了。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  you
@@ -10639,10 +10795,12 @@ You're
  too
 
  young.
+
 </details>
 
 **[Exact source label]**: 我听说过。那你不能……
 <details><summary>Original English</summary>
+
 >> I've
 
  heard
@@ -10656,10 +10814,12 @@ You're
  you
 
  can't
+
 </details>
 
 **[Exact source label]**: 你听说过。苏联有个叫戈尔巴乔夫的人，有个叫罗纳德·里根的人，他是总统，意识形态非常不同，但他们都理解核战争对任何一个国家都不会有什么好处，对吧？他们呃谈判达成了核协议……
 <details><summary>Original English</summary>
+
 >> You
 
  heard
@@ -10763,10 +10923,12 @@ negotiated
  nuclear
 
  agreement
+
 </details>
 
 **[Exact source label]**: 这就是将要发生的事。但他们仍然都在发展核武器，但在严格的护栏下。我自己的感觉是，我不想发展一种比人类更聪明的技术。好吧。我认为那是对此的禁令，我认为你应该暂停先进AI，直到我们能够开发出足够的护栏来保护人类、工人等等。所以，如果有人想前进并说，“看，这是我们要做的，它将带来A、B和C好事，好的。好吧，也许。但如果你说，哦，我们要这样做，它将抹去2000万个工作岗位。”抱歉，这不是个好主意。对吧？所以，我认为要求这个国家的劳动者说“等一下。呃，慢点。呃，我想要一份工作，我想确保我的孩子健康。呃，我当然不想看到这个星球因为不受控制的AI而经历灾难性的危机”并不过分。所以，基本上，慢下来。
 <details><summary>Original English</summary>
+
 >> and
 
  that's
@@ -11140,10 +11302,12 @@ basically,
  it
 
  down.
+
 </details>
 
 **[Exact source label]**: 你知道，我在这里扮演魔鬼代言人，试图理解我自己的观点。如果美国放慢速度，但假设中国或俄罗斯或朝鲜或英国或欧洲不放慢速度，并且他们能够……就像互联网一样，你知道，这几乎等同于错过互联网。如果美国人仍然在使用纸笔，那最终不会导致美国失去工作机会吗？
 <details><summary>Original English</summary>
+
 >> You
 
  know,
@@ -11301,10 +11465,12 @@ a
  in
 
  America?
+
 </details>
 
 **[Exact source label]**: 是的，看，这不是一个容易的问题。我认为答案是，而且我认为肯定与中国有关，答案是我们必须坐下来制定一项协议，这不仅仅是一个好主意，而是有一个机制来确保协议……呃……得到履行。我听到你说你认为……我想你说政府应该拥有大型AI公司50%的股份。是的。那里的理由是什么？
 <details><summary>Original English</summary>
+
 >> Yeah,
 
  look,
@@ -11476,10 +11642,12 @@ sort
  rationale
 
  there?
+
 </details>
 
 **[Exact source label]**: 我会告诉你理由。主要理由是我一直在说的同一点。我不希望马斯克或贝佐斯或奥特曼或这些人单方面做出影响数千万人生活的决定。通过在信托委员会的一半席位上拥有代表公众的公众人物，这将减缓这一进程。换句话说，他们将负责。这就是背后的逻辑。
 <details><summary>Original English</summary>
+
 >> I'll
 
  tell
@@ -11639,10 +11807,12 @@ That's
  behind
 
  that.
+
 </details>
 
 **[Exact source label]**: 你可能会认为，前Nespresso总裁会是一个很难被说服转向新咖啡公司的人，但只需一口Cometier咖啡就让他投资了。但让我告诉你我成为投资者的原因。所以，一大盒这个产品出现在我伦敦办公室的桌子上。然后，大约在半小时后，我们使用的Slack频道开始爆炸，人们问：“厨房里那个东西到底是什么？”这令人难以置信。所以，与其试图自己在家制作并平衡风味，他们在完美时刻将其闪冻。所以你只需要把它从这里拿出来放进杯子里，倒上热水，它的味道就像你以前从未尝过的一样。你也可以制作美味的冰咖啡饮料。只需倒入即可。没有机器，没有用塑料冲泡等所有那些糟糕的东西。你可以在cometier.com/stephven上获得首单30美元的优惠。今天是cometier.com/stephven。
 <details><summary>Original English</summary>
+
 You'd
 
  think
@@ -12012,10 +12182,12 @@ today.
  That's
 
  cometier.com/stephven.
+
 </details>
 
 **[Exact source label]**: 我们很多人真正想要的就是一夜好眠。而这是无法包装的。大约三分之一的美国成年人每晚睡眠不足7小时。所以，你的名单上很可能有一个人是其中之一。我意识到，这实际上是我生活中我所关心的一切的基础。如果我的睡眠受到影响，我在生意上表现更差。如果我的睡眠受到影响，我在健身房表现更差。如果我的睡眠受到影响，我在人际关系中表现更差。所以，也许一夜好眠是圣诞节一个人能送给别人的最好的东西。而我的赞助商Eight Sleep在这个播客上有一个叫做Pod的产品，我认为这正是那个东西。它是一个智能床垫套，套在你已有的床上，所以没有什么需要更换的。床的每一侧独立工作。他们的新Pod 6现在有单人尺寸，所以第一次，它是送给独自睡觉的人的合适礼物。它学习你的睡眠周期，并通过温度和其他方式调整自己，让你拥有深度、安宁的睡眠。你有30天时间试用，如果你不喜欢，你可以退货。但我相信，就像我一样，你会使用我的代码stephven8.com/stephven，在11月30日之前，Pod最高可享受400美元的优惠。
 <details><summary>Original English</summary>
+
 The
 
  one
@@ -12507,10 +12679,12 @@ for
  of
 
  November.
+
 </details>
 
 **[Exact source label]**: 几年后我们将有选举。我问你的问题是，我看到，你知道，我看到你在中期选举期间和谁一起竞选，你在支持谁，为谁倡导。我看到，你知道，你经常和谁在一起。我这里有一张AOC的照片。
 <details><summary>Original English</summary>
+
 We
 
  have
@@ -12618,10 +12792,12 @@ with
  of
 
 AOC.
+
 </details>
 
 **[Exact source label]**: 我认识她。是的。
 <details><summary>Original English</summary>
+
 >> I
 
  recognize
@@ -12629,10 +12805,12 @@ AOC.
  her.
 
  Yeah.
+
 </details>
 
 **[Exact source label]**: 对于你想要的那个你认为对美国人民最好的美国，在2028年人们去投票时，你是否清楚你认为哪位候选人最能代表美国？如果我问你，我知道在这些时刻，人们常常被鼓励坐在篱笆上，或者不给我一个直接的答案，但我想知道你是否能给我那个问题的诚实回答。诚实的
 <details><summary>Original English</summary>
+
 >> For
 
  the
@@ -12798,12 +12976,14 @@ that
  The
 
  honest
+
 </details>
 
 <!-- chunk 7/12 -->
 
 **[Unlabeled]**: 答案是，媒体在关注选举时，并没有很好地服务于我们的国家。这是两年后的诚实回答。
 <details><summary>Original English</summary>
+
 answer
 
 is
@@ -12859,10 +13039,12 @@ years
 from
 
 now.
+
 </details>
 
 **[Unlabeled]**: 在主流媒体中，选举往往变成了选美比赛。哦，你喜欢亚历山大吗？你喜欢罗恩吗？你喜欢这个吗？你喜欢那个吗？这不是个好主意。我们需要聚焦重点。我知道我听起来很保守、很老派。
 <details><summary>Original English</summary>
+
 Too
 
 often
@@ -12956,10 +13138,12 @@ conservative
 and
 
 old-fashioned.
+
 </details>
 
 **[Unlabeled]**: 你必须确定，美国人民必须确定他们对医疗保健的看法。他们要改造我们的医疗体系吗？他们在人工智能方面打算怎么做？这些问题。好吧。你不知道亚历山大的观点是什么，或者呃，其他人的观点。我们必须进行这种讨论，然后领导力将基于人们如何感受这些候选人的回应而产生。这是我的观点。
 <details><summary>Original English</summary>
+
 You
 
 have
@@ -13111,10 +13295,12 @@ That's
 my
 
 view.
+
 </details>
 
 **[Unlabeled]**: 实际上在现实中是这样运作的吗？
 <details><summary>Original English</summary>
+
 >>
 
 Is
@@ -13132,10 +13318,12 @@ works
 in
 
 reality?
+
 </details>
 
 **[Unlabeled]**: 不，它并不是这样运作的。
 <details><summary>Original English</summary>
+
 >>
 
 No,
@@ -13149,10 +13337,12 @@ not
 work
 
 though.
+
 </details>
 
 **[Unlabeled]**: 因为我记得当你作为民主党的一部分竞选总统时，我记得在我看来，选民、草根支持是在你身后的，但随后民主党推出了希拉里·克林顿。他们基本上支持她，看起来是这样。当时我看着民调和所有这些东西，我当时很年轻，但我记得我在想，“哦，伯尼要……他要成为……他将成为候选人。” 看起来像是建制派，民主党建制派不希望这种情况发生。再次，本着诚实和透明的原则，民主党是否阻碍了人民的意志？他们是否进行了干预？把手放在了天平上。
 <details><summary>Original English</summary>
+
 >>
 
 Cuz
@@ -13420,10 +13610,12 @@ on
 the
 
 scale.
+
 </details>
 
 **[Unlabeled]**: 他们干预了吗？绝对没有。
 <details><summary>Original English</summary>
+
 >>
 
 Did
@@ -13435,10 +13627,12 @@ interfere?
 Absolutely
 
 not.
+
 </details>
 
 **[Unlabeled]**: 他们怎么做到那点的？
 <details><summary>Original English</summary>
+
 >>
 
 How
@@ -13452,10 +13646,12 @@ they
 do
 
 that?
+
 </details>
 
 **[Unlabeled]**: 嗯，好吧，这不仅仅是民主党，媒体也是如此。你知道，在你竞争的每一个州，领先的民主党人，州长和市长们都有他们自己的政治机器。当时情况就是这样。现在也是真的。我们几乎没有得到建制派市长或州长的支持。我不记得我竞选时得到过任何州长的支持，我可能记错了。我得到了像我这样的同事的支持，不，实际上是一个，杰夫·梅凯利。我有一位美国参议员支持我。好吧。所以，这是一个开始。然后你还要面对企业媒体，呃，他们也不太同情。这是很多要对抗的东西，以及所有进来的资金等等。
 <details><summary>Original English</summary>
+
 Um
 
 well,
@@ -13743,10 +13939,12 @@ comes
 in,
 
 etc.
+
 </details>
 
 **[Unlabeled]**: 为什么他们对你不友好？媒体……
 <details><summary>Original English</summary>
+
 Why
 
 were
@@ -13764,10 +13962,12 @@ you?
 The
 
 media
+
 </details>
 
 **[Unlabeled]**: 媒体很有趣。你知道，唐纳德·特朗普认为不喜欢他的人都是假新闻，对吧？所有这些记者都是糟糕的骗子，诸如此类。但这绝对不是我的经历。我认为大多数记者都在努力做好他们的工作。问题在这里，斯蒂芬。媒体越来越多地，一直如此，但越来越多地被非常富有的人拥有。好吧？所以，如果我是个亿万富翁，我拥有一份报纸，我雇了你，好吧，你出去，你谈论收入和财富不平等，你知道，你在采访人们，你在写社论，说亿万富翁应该缴纳公平的税款。我是你的老板。你怎么想？如果我通过药品公司或保险公司的广告赚了很多钱，而你开始谈论我们必须摆脱这些保险公司和药品公司，这不会让我高兴。好吧。我想让你……我不知道你在美国看多少电视。你经常看电视吗？
 <details><summary>Original English</summary>
+
 media
 
 is
@@ -14139,10 +14339,12 @@ watch
 much
 
 TV?
+
 </details>
 
 **[Unlabeled]**: 呃，看一点。
 <details><summary>Original English</summary>
+
 >>
 
 Uh
@@ -14152,10 +14354,12 @@ a
 little
 
 bit.
+
 </details>
 
 **[Unlabeled]**: 好吧。好吧。大多数美国人认为我们应该转向全民医保。这是民调显示的。好吧。我们花的钱是其他国家的两倍。是唯一一个不向所有人保证医疗保健的国家。你在ABC、CBS、NBC或福克斯上见过多少关于美国医疗体系为何崩溃的节目？天哪。从未见过。难以置信。嗯，你没看到那个的原因是因为你忙着看一个讨论收入和财富不平等的节目。在CBS上，他们在谈论，哇，埃隆·马斯克拥有的财富比美国底层53%的人还要多。看看经济上发生了什么。你得到了什么？你根本看不到那个。好吧？所以，这并不使记者成为骗子。他们不是。是我们控制了允许讨论的问题。一个令人兴奋的事情，不是为了取悦你或其他播客。我认为随着互联网和播客，我们某种程度上正在打开这个局面。我们在讨论主流企业媒体不想讨论的其他问题。我同意你的观点，呃，那里有一些不可思议的杰出记者，而且有趣的是，我认为播客主持人通常被设定为反对主流媒体。我认为这是……这是被假设的，因为我们被看作是……我不知道，我们被视为叛逆者，是打破规则的人，诸如此类。但我……我遇到了梅雷迪思，她是《纽约时报》的首席执行官，我发现她的视角非常诚实和认真，我觉得她非常令人印象深刻，她对高质量新闻的执着非常非常令人印象深刻。但我也在过去几年里有一些开眼界的时刻，我不知道，有记者联系我，说哦，我们试图写一篇关于你的故事，我就像说哦，为什么，你们为什么要做……他们说，哦，我的编辑刚刚告诉我，我必须写关于你的故事，我在想，哦，这就是在涉及有这种……一个人，在编辑之上，报纸的所有者，他们告诉编辑或首席执行官，你需要写一个关于这个的故事，所以整个报纸采取这种视角，但实际上起源于金字塔顶端的一个人说，让我们把这个变成一个议题，或者让我们不要把这个变成一个议题。
 <details><summary>Original English</summary>
+
 >>
 
 Okay.
@@ -15043,10 +15247,12 @@ this
 an
 
 issue
+
 </details>
 
 **[Unlabeled]**: 这就是重点，正是如此。
 <details><summary>Original English</summary>
+
 >>
 
 that's
@@ -15058,19 +15264,23 @@ point
 that's
 
 exactly
+
 </details>
 
 **[Unlabeled]**: 这很疯狂。
 <details><summary>Original English</summary>
+
 >>
 
 it's
 
 crazy
+
 </details>
 
 **[Unlabeled]**: 嗯，这并不疯狂。
 <details><summary>Original English</summary>
+
 >>
 
 well
@@ -15080,10 +15290,12 @@ it's
 not
 
 crazy
+
 </details>
 
 **[Unlabeled]**: 这只是……你知道，并不是所有报纸都这样运作。
 <details><summary>Original English</summary>
+
 >>
 
 it's
@@ -15109,10 +15321,12 @@ work
 like
 
 that
+
 </details>
 
 **[Unlabeled]**: 但困难在于，当我们谈论为什么在欧洲、在美国，人们感到如此疏离，他们环顾四周，他们负担不起生存，现在有没有人在谈论他们的生活？这场讨论是因为你问我关于选举的问题而开始的，对吧？我持批评态度，说不要太担心那个。担心影响绝大多数人的问题。让候选人谈论它。一年后，人们会说，“你知道吗？那个候选人真的……我喜欢那个。我喜欢那个回应。” 但我们不能允许这些选举变成选美比赛。哦，某人有非常好的口号，或者某人非常机智。你知道我的意思吗？这个国家面临着，我们讨论过其中一些，极其困难的问题。当你看向世界，伯尼，其他经济体以及它们如何处理我们描述的所有问题，你会更喜欢哪个经济体或国家？呃，斯堪的纳维亚国家可能做得最好。它们在消除贫困方面做得最好。它们在为所有人民提供高质量教育方面做得最好。在这些国家中的许多，上大学或研究生院几乎是免费的。医疗保健几乎是免费的。他们的竞选……呃，体系不像我们的那样腐败，在金钱购买权力的意义上。它们更民主，用小写的d。所以我认为这些国家中的一些在创造更平等的社会、更高的生活水平和比我们更少的不平等方面有很多值得骄傲的地方。
 <details><summary>Original English</summary>
+
 >>
 
 but
@@ -15654,10 +15868,12 @@ the
 Arab
 
 states.
+
 </details>
 
 **[Unlabeled]**: 他们创造了同样水平的创新吗？我不知道，GDP增长？
 <details><summary>Original English</summary>
+
 >>
 
 Have
@@ -15691,10 +15907,12 @@ know
 GDP
 
 growth?
+
 </details>
 
 **[Unlabeled]**: 好吧。哦，GDP增长。是的。
 <details><summary>Original English</summary>
+
 >>
 
 All
@@ -15708,10 +15926,12 @@ GDP
 growth.
 
 Yeah.
+
 </details>
 
 **[Unlabeled]**: 好吧。外面那个现在每周工作50小时的人……
 <details><summary>Original English</summary>
+
 >>
 
 All
@@ -15739,10 +15959,12 @@ hours
 a
 
 week
+
 </details>
 
 **[Unlabeled]**: 为了养活他的或她的家庭，并不担心GDP增长。
 <details><summary>Original English</summary>
+
 >>
 
 to
@@ -15768,10 +15990,12 @@ about
 GDP
 
 growth.
+
 </details>
 
 **[Unlabeled]**: 好吧。[清嗓子]
 <details><summary>Original English</summary>
+
 >>
 
 All
@@ -15779,17 +16003,21 @@ All
 right.
 
 [clears throat]
+
 </details>
 
 **[Unlabeled]**: 是的。
 <details><summary>Original English</summary>
+
 >>
 
 Yeah.
+
 </details>
 
 **[Unlabeled]**: 好吧。所以，让我回到我刚才提出的一个观点。当我还是个孩子的时候，我们没有钱，但我妈妈可以独自抚养两个孩子。你得到了所有的GDP增长，所有伟大的技术。所以，让我把它抛回给你。我是说，所有这些技术应该做什么？它只是为了让富人更富吗？我们拥有所有的……
 <details><summary>Original English</summary>
+
 >>
 
 All
@@ -15949,6 +16177,7 @@ have
 all
 
 the
+
 </details>
 
 <!-- chunk 8/12 -->
@@ -16005,6 +16234,7 @@ the
 
 >> 这是否塑造了你对事物的看法，比如当我听到你谈论医疗保健和最脆弱的人群时，他们是工人阶级，从来没有很多钱，然后他们都生病了，并且相当……嗯，结果发现我母亲有严重的心脏问题，她最终得了当时处于早期阶段的……我怀疑她的病情现在可能可以相当容易地治疗，但那是回到那个时候。我家里的某人认识某人，她最终去了一个地方，那里的护理实际上非常好，而且是免费的。它是免费的，我不知道我们当时能否负担得起其他任何东西。所以那是我们需要的时刻，她……你知道，她在手术后几天去世了，但她得到了尽可能好的护理，
 <details><summary>Original English</summary>
+
 sophisticated
 
  technology?
@@ -19046,12 +19276,14 @@ the
 care
 
  as
+
 </details>
 
 <!-- chunk 9/12 -->
 
 **[Exact source label]**: 当时是有的。所以，美国每个人都……
 <details><summary>Original English</summary>
+
 was
 
 available
@@ -19069,10 +19301,12 @@ everybody
 in
 
 America
+
 </details>
 
 **[Exact source label]**: 这如何塑造了你自那以来的使命，在你这场斗争中？
 <details><summary>Original English</summary>
+
 >> and
 
 how
@@ -19098,10 +19332,12 @@ in
 your
 
 fight?
+
 </details>
 
 **[Exact source label]**: 嗯，那是因为我不仅在我的家庭中看到了这一点。嗯，我看到了……你知道，我……我去了美国的每一个州，多年来我与成千上万的人交谈过……[叹气] 还有 [清嗓子] 人们告诉我，你知道，人们病得很重，甚至不想告诉他们的配偶，因为他们担心疾病的财务影响，人们负担不起他们需要的处方药，该去看医生时却去不了。太可怕了。你能想象吗？
 <details><summary>Original English</summary>
+
 Well,
 
 it
@@ -19287,10 +19523,12 @@ Can
 you
 
 imagine?
+
 </details>
 
 **[Exact source label]**: 我是说，我之前提过，有人得了癌症，你得想办法怎么治好？我得应对放疗、化疗，所有那些东西。然后我还得担心我要花掉几十万美元，而我的家庭根本拿不出这些钱。这太疯狂了。那只是额外的负担。所以，是的，我认为我母亲的经历，你知道，影响了我对医疗保健作为人权的看法。
 <details><summary>Original English</summary>
+
 I
 
 mean,
@@ -19448,10 +19686,12 @@ a
 human
 
 right.
+
 </details>
 
 **[Exact source label]**: 当我们最初开始 DEO 时，我想我们无法想象会有如此多精彩的对话发生。我们一直想帮助你充分利用你一路学到的所有东西。所以，如果你生活中此刻有特别担心的事情，或者是一个挑战、一个机会，或者是创业，无论是什么，去这个目录，DVO 目录，搜索你感兴趣的主题，它会显示所有谈论过该主题我们的嘉宾。你可以点击观看那些集数，点击观看片段，或者阅读完整文字记录。还有一家公司叫 Lovable，我投资了它，它也是这个播客的赞助商，他们帮助我最终能够为你们所有人建立这个信息库。
 <details><summary>Original English</summary>
+
 When
 
 we
@@ -19747,10 +19987,12 @@ of
 you
 
 ourselves.
+
 </details>
 
 **[Exact source label]**: 我们在 Lovable 上所做的，这就像魔法一样，就是描述我们想要创建什么。Lovable 与我们一起规划、设计、构建并迭代了整个项目。我们几乎在瞬间从一个想法变成了一个上线的产品。无论你是这个播客的新听众，还是从第一天就陪伴我们的老听众，总有一些你尚未发现的价值。你可以在 doac directory.loable.app 查看这个目录。就是 doac directory.lovable.app。
 <details><summary>Original English</summary>
+
 All
 
 we
@@ -19922,10 +20164,12 @@ That's
 doac
 
 directory.lovable.app.
+
 </details>
 
 **[Exact source label]**: 有五个小窍门，每天都能给我节省时间。它们就藏在这个小钱包里。我经常谈论商业中的 1% 改进，但我也将同样的原则应用到我的个人生活中。尤其是当我旅行时。打字很慢，所以我选择说话。我没有太多时间坐下来阅读，所以我在健身房时经常听有声书。我最大的 1% 改进之一，就是这个小东西，我每天都带着它。我与 Extter 合作制作了它。它叫 1% 卡包 Pro。像这样点击一下，我所有的卡片都会弹出来。里面有一张 1% 追踪卡，连接到 Apple Find My 或 Google Find Hub。所以，你再也不会像我一样把卡包落在飞机上了。
 <details><summary>Original English</summary>
+
 There
 
 are
@@ -20227,10 +20471,12 @@ plane
 ever
 
 again.
+
 </details>
 
 **[Exact source label]**: 作为额外奖励，里面还有五个我每天用来优化日子的 1% 窍门。只需扫描背面的二维码，你就会找到保护时间和精力的方法。前往 extra.com，使用代码 doc 可享受该系列 10% 的折扣。我想你会喜欢的。顺便说一句，这也是个很棒的礼物，尤其是圣诞节，如果有人比较杂乱无章的话。
 <details><summary>Original English</summary>
+
 And
 
 as
@@ -20368,10 +20614,12 @@ if
 someone's
 
 unorganized.
+
 </details>
 
 **[Exact source label]**: 我……我现在 33、34 岁了。我想我们谈论的很多内容都回到了一个核心观点：人们认为美好的生活是什么样子的，感觉如何。有些人说，你知道，那是做我想做的任何事的自由。有些人说，也许这比完全不受限制、不受监管的自由，更多是一种集体责任。
 <details><summary>Original English</summary>
+
 I'm
 
 um
@@ -20521,10 +20769,12 @@ uncapped,
 unregulated
 
 freedom.
+
 </details>
 
 **[Exact source label]**: 如果你要给一个 34 岁的年轻人关于如何过美好生活的建议，伯尼·桑德斯，你可能会给我什么建议？
 <details><summary>Original English</summary>
+
 If
 
 you
@@ -20572,10 +20822,12 @@ impart
 on
 
 me?
+
 </details>
 
 **[Exact source label]**: 不要花你的一生去试图成为亿万富翁。如果你擅长经商，如果你要赚钱，与你的员工创造一个工作环境，让他们感到自己是这个过程的一部分，对吧？不要反工人。他们……他们在为你赚钱。参与其中。尽可能多地给他们责任。要慷慨。嗯，并利用你此刻的钱，试着……你知道，去接触其他人，试着改善他人的生活，但不要成为一个特朗普式的人，认为你会根据你拥有的美元数量来被评判。那就是我的建议。
 <details><summary>Original English</summary>
+
 Don't
 
 spend
@@ -20799,10 +21051,12 @@ be
 my
 
 advice.
+
 </details>
 
 **[Exact source label]**: 你之前提到了埃隆·马斯克。他……他……他代表了很多，因为你知道，他是一个非常突出的人物。嗯，你尊重他吗？
 <details><summary>Original English</summary>
+
 >> Someone,
 
 you
@@ -20856,10 +21110,12 @@ you
 respect
 
 him?
+
 </details>
 
 **[Exact source label]**: 在某种程度上，我尊重他。嗯，他是一个狂热努力工作的的人。嗯，他显然非常聪明。嗯，他要求事情必须完成。他不容忍……他想把它做完，我尊重这类特质。另一方面，我不知道马斯克这些年发生了什么。我一生中只和他谈过一次，那是很久以前的事了。嗯，这是一个曾关心气候变化的人，你知道，也许是推动创建电动汽车的主要声音之一，对吧，特斯拉等等。
 <details><summary>Original English</summary>
+
 >> In
 
 one
@@ -21063,10 +21319,12 @@ and
 so
 
 on
+
 </details>
 
 **[Exact source label]**: 嗯，我知道，我想他当时与奥巴马关系很近。
 <details><summary>Original English</summary>
+
 >> uh
 
 I
@@ -21086,10 +21344,12 @@ close
 to
 
 Obama
+
 </details>
 
 **[Exact source label]**: 你知道，所以我不知道最后发生了什么，但眼下，嗯，他拥有非凡的权力，在我看来，远远太多，太多的权力。嗯，他拥有 X，在机器人领域影响巨大，嗯，在 AI 领域也是如此，而且他正在投入巨额资金，嗯，不仅投入美国选举，还投入世界各地的右翼政党，嗯，那些糟糕的政党，而他发布的一些内容绝对是种族主义且不可接受的。所以，你知道，我可以尊重他作为一个聪明且进取的商人。但我无法以任何方式、任何形式尊重他在政治上所做的。嗯，他在特朗普政府中扮演的角色，随意地将数以万计的联邦员工赶出街头。
 <details><summary>Original English</summary>
+
 >> you
 
 know
@@ -21347,10 +21607,12 @@ on
 the
 
 street.
+
 </details>
 
 **[Exact source label]**: 我一直好奇，对于像埃隆这样的人，嗯，他是一位伟大的创新者和就业创造者，你知道，在自动驾驶汽车、太空以及所有这些方面推动了人类进步，还有现在的 Neuralink，正因为如此，以及因为当前的体系，意味着他所持有的股权价值现在使他成为了万亿富翁。所以，就像是你想要那一部分。你想要新想法，想要创新。你想要那些不再使用燃料的汽车。但要小心你想要什么。
 <details><summary>Original English</summary>
+
 >> I've
 
 always
@@ -21556,10 +21818,12 @@ want.
 Everything
 
 newh
+
 </details>
 
 **[Exact source label]**: 并不一定是好的。[清嗓子]
 <details><summary>Original English</summary>
+
 >> is
 
 not
@@ -21569,15 +21833,19 @@ necessarily
 good.
 
 [clears throat]
+
 </details>
 
 **[Exact source label]**: 嗯。
 <details><summary>Original English</summary>
+
 >> Mhm.
+
 </details>
 
 **[Exact source label]**: 好的。你知道，他谈论的是，斯蒂芬，你不再需要工作了。AI 会做所有事情。那么，如果你不需要工作，你的生活会有什么样子？你喜欢工作，对吧？
 <details><summary>Original English</summary>
+
 >> All
 
 right.
@@ -21663,19 +21931,23 @@ enjoy
 working,
 
 right?
+
 </details>
 
 **[Exact source label]**: 我喜欢它。
 <details><summary>Original English</summary>
+
 >> I
 
 love
 
 it.
+
 </details>
 
 **[Exact source label]**: 好的。你不必做它。嗯，其他人，一个机器人会做这个。他们只能做这个。他们比你聪明。你可以字面意义上地打理你的花园。字面意义上。那是你想要的世界吗？我不这么认为。所以，我们必须小心。一个人可以是创新的。如果有人站出来说，“哇，我们创造了癌症的治愈方法。上帝保佑你。”对吧？太棒了。阿尔茨海默病，很好。但有时，为了创新而创新，并不一定是好事。
 <details><summary>Original English</summary>
+
 >> All
 
 right.
@@ -21847,10 +22119,12 @@ not
 necessarily
 
 good.
+
 </details>
 
 **[Exact source label]**: 我同意。我觉得这有很多细微之处。而 AI 这个话题，真的，我是说，每天我醒来都像是……哦我的天，有趣的是，我采访了很多这些 AI 专家，杰弗里·辛顿，安全专家，首席执行官们，正如你所说，他们只是对未来没有共识，但当我浏览他们过去 10 到 15 年的引言时，他们几乎都指向一个令人不安的高概率的坏结果。
 <details><summary>Original English</summary>
+
 >> I
 
 agree.
@@ -22026,10 +22300,12 @@ a
 bad
 
 outcome.
+
 </details>
 
 **[Exact source label]**: 是的。所以，深呼吸，想想我们在干什么？难道不伟大吗，我们得到了……哦，顺便说一下，它可能会摧毁整个星球。那可不伟大。我们可以对此达成一致。所以，我们不应该……我是说，这就是为什么，你知道，我想让它慢下来，但更重要的是，这回到了你之前问的问题。我们想生活在什么样的世界？是的。
 <details><summary>Original English</summary>
+
 >> Yeah.
 
 So
@@ -22183,10 +22459,12 @@ to
 live?
 
 Yeah.
+
 </details>
 
 **[Exact source label]**: 我们想如何彼此相处？所以，谁需要赢？就像，好吧，
 <details><summary>Original English</summary>
+
 >> In
 
 how
@@ -22220,6 +22498,7 @@ win?
 Like,
 
 okay,
+
 </details>
 
 <!-- chunk 10/12 -->
@@ -22282,6 +22561,7 @@ okay,
 
 **[Speaker 2]**: 是的，罗很棒。我认识罗很多年了，还有其他人，你不知道谁会崛起。我想说的重点是……
 <details><summary>Original English</summary>
+
 so
 
  let's
@@ -25369,12 +25649,14 @@ The
  that
 
  I'm
+
 </details>
 
 <!-- chunk 11/12 -->
 
 **[Speaker 1]**: 正如我之前提到的，我不喜欢你们在这里做的事情，对吧？我支持的是：这里有哪些问题？候选人打算如何解决这些问题？人们会做出决定。
 <details><summary>Original English</summary>
+
 making
 
  is,
@@ -25452,10 +25734,12 @@ People
  will
 
  decide.
+
 </details>
 
 **[Speaker 2]**: 好的。那么另一种问法是，你知道，当你听到他们的演讲，听到他们的价值观，并且你在幕后见过他们之后，在我提到的人当中，谁的价值观最符合你的价值观？嗯，我们刚刚经历了一场竞选。我们选出了阿卜杜勒·阿尔-赛德（Abdul al-Sed），他表达极其清晰，极其聪明，却遭受了数千万美元丑陋广告的攻击。明尼苏达州的佩吉·弗拉尼甘（Peggy Flanigan）也不得不对抗建制派。特洛伊·杰克逊（Troy Jackson）是个好人。我认识特洛伊很多年了。他是个工人阶级出身的人，是第五代伐木工人。他将为国会带来一种视角。格雷格·哈扎尔（Greg Khazar）是德克萨斯州进步党团的主席，他做得非常出色。来自华盛顿州的普里米拉·吉波勒（Primila Gyipole）也很棒。目前，我们刚刚选出了一大批年轻的进步派人士。所以我想，他们中有多少人有意竞选总统？我完全不知道。但重点在于，让我们不要把这变成一场选美比赛。让我们就美国面临的重要问题进行深思熟虑的讨论，看看候选人的表现如何，然后由你们公众做出决定。
 <details><summary>Original English</summary>
+
 >> Okay.
 
  Another
@@ -25881,10 +26165,12 @@ come
  the
 
 decision.
+
 </details>
 
 **[Speaker 2]**: 我最后想谈的一点是，世界上正在发生如此多的冲突。几周前，我坐在这里与辛斯基总统（President Sinsky）会面。而且，你知道，我一直在关注伊朗正在进行的战争。我们经常谈论国内政治、经济、财富不平等等等，但当我们放眼世界时，我们如何解决这些问题？这些并不容易，但正是这些问题我们必须去思考。我想我刚才提到过，如果你考虑美国在外交政策中的角色，越南战争，仅在这个国家就有59,000人死亡，亚洲数百万人死亡，都是基于谎言。伊拉克战争基于谎言。或者在伊朗，也是基于谎言。
 <details><summary>Original English</summary>
+
 >> Last
 
  thing
@@ -26194,10 +26480,12 @@ based
  a
 
  lie.
+
 </details>
 
 **[Speaker 1]**: 在伊朗，那个谎言是什么？
 <details><summary>Original English</summary>
+
 >> What
 
  was
@@ -26209,10 +26497,12 @@ based
  in
 
  Iran?
+
 </details>
 
 **[Speaker 2]**: 哦，那个，那个，那个伊朗政府准备攻击我们。这是一个谎言。
 <details><summary>Original English</summary>
+
 >> Oh,
 
  that
@@ -26242,19 +26532,23 @@ It's
  a
 
  lie.
+
 </details>
 
 **[Speaker 1]**: 他们并没有准备。
 <details><summary>Original English</summary>
+
 >> They
 
  weren't
 
  prepared.
+
 </details>
 
 **[Speaker 2]**: 不，他们不仅没有准备，在他们心中？为什么会这样？不。答案是肯定的。这是一个谎言。
 <details><summary>Original English</summary>
+
 >> No,
 
  not
@@ -26294,10 +26588,12 @@ yes.
  a
 
  lie.
+
 </details>
 
 **[Speaker 1]**: 那么，为什么会发生这种情况？
 <details><summary>Original English</summary>
+
 >> So,
 
  what
@@ -26311,10 +26607,12 @@ yes.
  happen?
 
 [clears throat]
+
 </details>
 
 **[Speaker 2]**: 嗯，这发生了，我认为给出我自己的观点可能不是100%正确的。我认为40年来，内塔尼亚胡一直试图让美国……他从中东地缘政治的角度看待伊朗，将其视为他的主要对手，他试图 destabilize（ destabilize/ destabilize 原文为 destabilize，此处保留原意“使不稳定”）伊朗。我记得曾作为国会代表团的一部分在以色列，我不记得是20年还是25年前，那时他们就在谈论伊朗，所以他一直在试图让一个接一个的总统对伊朗发动战争，使伊朗不稳定，使伊朗变得比现在更弱。你知道，伊朗是一个专制社会，他们犯下了恐怖主义行为。他们不是好人。但是，你知道，内塔尼亚胡有他自己的理由，他让特朗普这么做了。所以我认为，在我看来，这场战争的主要原因是以色列迫使特朗普发动这场战争，以使伊朗不稳定。
 <details><summary>Original English</summary>
+
 >> Well,
 
  it
@@ -26620,10 +26918,12 @@ Israel
 destabilize
 
  Iran.
+
 </details>
 
 **[Speaker 1]**: 这是一个有趣的主张，即以色列可能在某种程度上控制着特朗普总统。“傀儡”（troll leaf 原文如此，可能为 puppet 的误听或特定表达，此处保留原词音译或意译，根据上下文“troll leaf”极可能是“puppet”的ASR错误，但根据规则不修正，保留原词或音译，这里处理为“troll leaf”或根据语境理解为某种控制关系，但规则要求不猜测，故保留原词或直译）这个词可能不太准确，但我认为，你知道，人们可能会不同意我的看法，但我认为很多人会认为这就是我们卷入其中的方式。
 <details><summary>Original English</summary>
+
 >> It's
 
  interesting
@@ -26733,10 +27033,12 @@ that
 in
 
  this.
+
 </details>
 
 **[Speaker 1]**: 很难从中脱身。我是说，我曾与专家坐在一起，他们谈论当炸弹开始落下时，地面政治发生变化，以及整个霍尔木兹海峡（Hormuse 原文如此，应为 Hormuz）的事情，现在我们正在思考，这会不会成为美国的又一场“永远战争”？比如，你如何……你有解决方案吗？
 <details><summary>Original English</summary>
+
 >> Hard
 
  to
@@ -26856,10 +27158,12 @@ solutions?
  Do
 
  you
+
 </details>
 
 **[Speaker 2]**: 我不……看，你说得对，这很复杂，现在不是时候。如果我有解决方案，我也不会告诉你们。但是，你知道，这些是复杂的事情，人们必须去谈判。但我认为，美国人民出于十二个不同的原因已经表明了他们的立场。他们希望这场战争结束。我希望这场战争结束。
 <details><summary>Original English</summary>
+
 >> I
 
  don't
@@ -26997,10 +27301,12 @@ an
 this
 
  war.
+
 </details>
 
 **[Speaker 1]**: 看起来这对中期选举产生了巨大影响。
 <details><summary>Original English</summary>
+
 >> And
 
  it
@@ -27020,10 +27326,12 @@ this
 the
 
  midterms.
+
 </details>
 
 **[Speaker 2]**: 是的。当你不……你知道，当你不是参议员伯尼·桑德斯，没有写我这里的这些书，一整个图书馆的书，你写的书，你平时做什么消遣，伯尼？
 <details><summary>Original English</summary>
+
 >> Yes.
 
  when
@@ -27101,10 +27409,12 @@ for
  fun,
 
  Bernie?
+
 </details>
 
 **[Speaker 2]**: 我是一个非常幸运的人。我有四个非常、非常可爱的孙辈，我的妻子以美丽、美丽的方式维系着这个家庭。孩子们经常过来。我有机会与我美丽的孙辈们共度时光。对我来说，这是很多乐趣。我也偶尔看电影。所以，前几天在播客上，有人对我说，他们说，嗯，斯蒂芬，你得想象你躺在那里。他们说，为了澄清生活中什么最重要。想象这是你生命的最后一天。你躺在那里，在那一刻你在乎什么？其中一个真正揭示性的答案是，我不在乎播客。我不在乎车或别的什么。我在乎的只是谁站在我床边，他们怎么看我，他们怎么看他们的父亲或丈夫。
 <details><summary>Original English</summary>
+
 >> I
 
  am
@@ -27432,10 +27742,12 @@ their
  their
 
  husband.
+
 </details>
 
 **[Speaker 1]**: 你有几个孩子？
 <details><summary>Original English</summary>
+
 >> How
 
  many
@@ -27449,10 +27761,12 @@ their
  have
 
  kids?
+
 </details>
 
 **[Speaker 1]**: 我还没有孩子，正在尝试中。我想知道那个问题对你来说意味着什么，比如，如果你在这里存在的最后一天，如果你躺在那里，什么对你来说重要？
 <details><summary>Original English</summary>
+
 >> I
 
  don't
@@ -27546,10 +27860,12 @@ know,
  laying
 
  there?
+
 </details>
 
 **[Speaker 2]**: 天哪，你问我所有这些。怎么回答？我想我会希望人们觉得我是一个体面的人，我是诚实的，我试图让这个世界变得好一点，我爱我的妻子，我也爱我的孩子，你知道，你希望被尊重，我想，也被感激。
 <details><summary>Original English</summary>
+
 H
 
  God,
@@ -27705,10 +28021,12 @@ think,
  appreciated.
 
 [snorts]
+
 </details>
 
 **[Speaker 2]**: 希望能给你一个更深刻的回答，但大概就是这样。我确实认为你做得很好。
 <details><summary>Original English</summary>
+
 >> Wish
 
  I
@@ -27748,10 +28066,12 @@ I
 that
 
  well
+
 </details>
 
 **[Speaker 1]**: 你继续这样做，谢谢你成为我巨大的灵感来源。你知道，有些问题我同意所有政治家的看法，有些问题我觉得需要更多的细微差别。但多年来，自从我大约15年前第一次发现你以来，我确定的一件事是，你非常关心人们，在我看来，你做事的动机纯粹得不能再纯粹。我认为对我来说，这是最重要的。实际上，想法是可以辩论的，但一个人的本质和做事的原因，我认为真的非常重要，在你身上，我看到了一个真实的、你做事的原因。
 <details><summary>Original English</summary>
+
 >> and
 
  you
@@ -28065,28 +28385,34 @@ authentic
  you
 
  do.
+
 </details>
 
 **[Speaker 2]**: 你太客气了。
 <details><summary>Original English</summary>
+
 >> You're
 
  very
 
  kind,
+
 </details>
 
 **[Speaker 1]**: 但这是真的。
 <details><summary>Original English</summary>
+
 >> but
 
  it's
 
  true.
+
 </details>
 
 **[Speaker 2]**: 非常感谢。
 <details><summary>Original English</summary>
+
 >> Thank
 
  you
@@ -28094,10 +28420,12 @@ authentic
  very
 
  much.
+
 </details>
 
 **[Speaker 1]**: 是的。而且，你知道，情况并不总是这样。所以我感谢你的这一点。但我们有一个结束的传统。
 <details><summary>Original English</summary>
+
 >> Yeah.
 
  And
@@ -28143,10 +28471,12 @@ we
  closing
 
  tradition.
+
 </details>
 
 **[Speaker 1]**: 嗯，我是说，你知道我的团队得到了什么吗？我的团队给你买了这些作为礼物。
 <details><summary>Original English</summary>
+
 >> Well,
 
  I
@@ -28184,10 +28514,12 @@ got
  a
 
  present.
+
 </details>
 
 **[Speaker 1]**: 他们给你买了一些达里亚手套（daria mittens，原文如此，可能为特定品牌或物品，保留原词）。
 <details><summary>Original English</summary>
+
 >> They
 
  got
@@ -28203,10 +28535,12 @@ got
  you.
 
 [laughter]
+
 </details>
 
 **[Speaker 1]**: 我觉得这很合适，因为在就职典礼上有一张著名的照片走红网络。我们确实有一个结束的传统，最后一位嘉宾为下一位嘉宾留下一个问题，而不知道他们是为谁留下的。这是一个罕见的问题。之所以罕见，是因为昨天坐在那里的那位嘉宾是一位在华尔街和投资等领域深度参与的绅士，他说：“哦，你明天请了谁？”“哦，伯尼·桑德斯要来。”然后他写了一个问题，他知道那是给你的。所以他留给你的问题是：如果你明天停止所有的人工智能数据中心，你是否意识到美国经济将立即陷入衰退？实际上，我意识到了。我对他的回应是，也许他们在投入大量资金到一项技术之前应该考虑过这一点，而这些公司的领导人正在字面意义上告诉我们，他们不知道……
 <details><summary>Original English</summary>
+
 which
 
  I
@@ -28562,6 +28896,7 @@ companies
 don't
 
  know
+
 </details>
 
 <!-- chunk 12/12 -->
@@ -28574,6 +28909,7 @@ don't
 
 YouTube 有一个新的疯狂算法，它根据人工智能和你所有的观看行为，确切地知道下一个你想看什么视频。算法说，这个视频是为你量身定做的完美视频。对于此刻正在观看的每个人来说，它都是不同的。看看这个视频，我敢打赌你可能会喜欢它。
 <details><summary>Original English</summary>
+
 where
 
  it's
@@ -28783,4 +29119,5 @@ this
 love
 
  it.
+
 </details>
