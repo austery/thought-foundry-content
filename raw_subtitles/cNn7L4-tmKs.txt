@@ -1,0 +1,3255 @@
+[Speaker 0]: 啊，
+[Speaker 0]: 小红书同学们好，
+[Speaker 0]: 我们今天来到了直播间，
+[Speaker 0]: 我把等下，
+[Speaker 0]: 我把小红书的链接什么都发一下。
+[Speaker 2]: 呃，
+[Speaker 2]: super linear cademy 要开吗？
+[Speaker 0]: super linear 它是就是进这里了，
+[Speaker 0]: 它是一个就是对以前的那个大，
+[Speaker 0]: 大家从那个链接直接进到这里边来。
+[Speaker 0]: 所以其实哎就不可两全。
+[Speaker 0]: 就是这样在 super 影里边不是一个特别原生的体验，
+[Speaker 0]: 但是我们可以得到一个比较高清的 drecording。
+[Speaker 0]: 我我先给大家都发一下那个就是各种。
+[Speaker 2]: 那如果听众有反馈，
+[Speaker 2]: 比如说发弹幕和评论的话，
+[Speaker 2]: 我们在哪里能看见呢？
+[Speaker 0]: 呃，
+[Speaker 0]: 他们因为 super linear 来的是 river side 自己的原生直播间，
+[Speaker 0]: 所以说在这个 chat 里边是有的。
+[Speaker 0]: 就是你看这个点右边的那个 chat 就有一个 public chat，
+[Speaker 0]: 然后 youtube 的呃评论会直接 cass 过来。
+[Speaker 0]: 所以说就是大家如果在 youtube 发的那个链接的话，
+[Speaker 0]: 它会直接默 ch 到这里边。
+[Speaker 0]: 但是因为这个 river side 不原生支持 b 站和小红书，
+[Speaker 0]: 所以说小红书 b 站不行。
+[Speaker 0]: 但是假设我们在 linking 和 x 也直播的话，
+[Speaker 0]: 他也会 cass 过来。
+[Speaker 2]: 好的好的，
+[Speaker 0]: 哎，
+[Speaker 0]: 就是这样子我觉得应该有一个中国的 river 那个 river 夏季派对，
+[Speaker 0]: 然后我去 youtube 上，
+[Speaker 1]: 我看看怎么打开在这里，
+[Speaker 0]: 这是 youtube，
+[Speaker 3]: 然后收到。
+[Speaker 0]: 然后 b 站。
+[Speaker 0]: 好，
+[Speaker 0]: 我还请了那个 v two AGI 去呃，
+[Speaker 0]: 帮我们就是在抖音上转播一下。
+[Speaker 0]: 第一次搞这么大阵仗啊，
+[Speaker 3]: 没有有没有没有对，
+[Speaker 0]: 去看你最近是做什么事情为主。
+[Speaker 0]: 上次我记得你聊，
+[Speaker 0]: 你是有一个这个，
+[Speaker 0]: 我我我我看了我看了你在那个社区，
+[Speaker 0]: 就是 AIE 上讲的东西，
+[Speaker 0]: 就是商业模式决定你做的是什么东西嘛。
+[Speaker 0]: 我觉得那个其实是蛮有道理。
+[Speaker 5]: 好的，
+[Speaker 5]: 嗯，
+[Speaker 6]: 呃对我我们还是老样子，
+[Speaker 6]: 我们这么多年也是媒体加 FA，
+[Speaker 6]: 加上也做点投资啊，
+[Speaker 6]: 其实确实可能跟你有点像，
+[Speaker 6]: 对吧？
+[Speaker 6]: 我我知道你也做些投资啊什么的，
+[Speaker 0]: 没有没有没有没有像像像沃尔卡，
+[Speaker 0]: 这个完全是就是一个偶然。
+[Speaker 0]: 就是我我的投资，
+[Speaker 0]: 我我总共投了两个加我呃四个，
+[Speaker 0]: 但是但是那些其实全都是支持朋友，
+[Speaker 0]: 就是另外三个全都支持朋友，
+[Speaker 0]: 然后瓦卡这个是支持朋友友，
+[Speaker 0]: 同时我也特别看好他们的公司，
+[Speaker 0]: 然后就觉得应该应该赶紧投一下啊。
+[Speaker 0]: 然后确实就是因为有这个学费的关系，
+[Speaker 0]: 所以投进去了，
+[Speaker 0]: 就是挺挺不容易的。
+[Speaker 6]: 但是对他们发展的很好啊，
+[Speaker 0]: 所以非常好是啊我我没有一个真正的跟很多 VC，
+[Speaker 0]: 或者说跟很多 FA 有联系的这样的情况。
+[Speaker 0]: 那那你那边公司多少人呢？
+[Speaker 6]: 啊，
+[Speaker 6]: 我们很少，
+[Speaker 6]: 我们就几个人啊，
+[Speaker 6]: 嗯嗯非常 ompetic，
+[Speaker 0]: 我们也是我和鸭哥，
+[Speaker 0]: 就呃就是我我和鸭哥是合伙人，
+[Speaker 0]: 然后还有两位做内容同学和半个做社训营的同学就完了。
+[Speaker 6]: 亚克是从来没露过脸是吧，
+[Speaker 0]: 露过露过对吧？
+[Speaker 6]: 哦，
+[Speaker 6]: 录过是吧？
+[Speaker 2]: 录过直播一般是这样，
+[Speaker 6]: OKOK，
+[Speaker 6]: 我还以为是那个非常极客的风格呢。
+[Speaker 0]: 他是就是比如说西雅图这边有什么线下活动，
+[Speaker 0]: 然后别人说亚哥来不来，
+[Speaker 0]: 我说不用，
+[Speaker 0]: 从来不来。
+[Speaker 0]: 是的，
+[Speaker 0]: 我说线下是合理，
+[Speaker 0]: 就是有有一次我去给他送我们的那个 slack，
+[Speaker 0]: 就是来了一个就是蝴蝶，
+[Speaker 0]: 然后鸭哥把他哼的豆子给我，
+[Speaker 0]: 结果最后没没有见面，
+[Speaker 0]: 我是把 slack 放到他的门口，
+[Speaker 0]: 他把他把他的豆子放在那交接仪式是 ok 对对对对啊，
+[Speaker 6]: 我们我们最近主要还在看那个 AI 安全这一块。
+[Speaker 6]: 对我觉得鸭鸭哥这风格万一看到什么有意思的，
+[Speaker 6]: 也可以随时交流。
+[Speaker 6]: 对，
+[Speaker 2]: 好的好的，
+[Speaker 0]: 对，
+[Speaker 0]: 这边你们确实有很多，
+[Speaker 0]: 不妨大家现在就交流一下。
+[Speaker 6]: 呃，
+[Speaker 6]: 你刚刚亚哥说什么没没太听清啊？
+[Speaker 2]: 我说最近确实有很多很有意思的发展，
+[Speaker 2]: 比如说 GBT extra 啊各种当然这个未必是传统的数码上面的安全了。
+[Speaker 2]: 但是让我想到一件事情就是做安全。
+[Speaker 2]: 比如说密码学好好破解方法是把它密文全部录下来。
+[Speaker 2]: 然后回头等到未来有更好的破解的时候，
+[Speaker 2]: 你再回去把以前的密文破解，
+[Speaker 2]: 这个是最有效的攻击方法。
+[Speaker 6]: 嗯嗯，
+[Speaker 0]: 是静静，
+[Speaker 0]: 我来给他靠一下，
+[Speaker 0]: 我猜都说不定在什么客户会议上，
+[Speaker 0]: 你给他发了 calendar，
+[Speaker 7]: 再来一下哦，
+[Speaker 0]: 挂了说明，
+[Speaker 3]: 起码是那个没事，
+[Speaker 6]: 不着急，
+[Speaker 6]: 你也可以先随便聊聊。
+[Speaker 0]: 嗯嗯，
+[Speaker 0]: 你平时听 acquired 吗？
+[Speaker 6]: 你偶尔哦，
+[Speaker 0]: 他们最近有一个十周年的那个就是找了 michael lewis，
+[Speaker 0]: 然后和他们对话十周年的对话。
+[Speaker 0]: 然后就他们就讲就是在这个做 acquired 过程中，
+[Speaker 0]: 一直在想要不要要做的更大一是不是自己做做保持这么小，
+[Speaker 0]: 是一个就是他叫什么来着？
+[Speaker 0]: 为什么汪汪子还是什么东西？
+[Speaker 0]: 反正就是小弄，
+[Speaker 0]: 就就就就是是有点就是有点怂的感觉吧。
+[Speaker 0]: 然后后来找了一个特别有名的投资人，
+[Speaker 0]: 那个投资人没说。
+[Speaker 0]: 但是他他以为那个投资人会跟他们说，
+[Speaker 0]: 你们要去追求自己的大目标啊。
+[Speaker 0]: 但是那个投资人就跟他说了，
+[Speaker 0]: 就是说啊他其实觉得这些人这两个人应该保持 potake potick 的形式啊。
+[Speaker 0]: 因为这个投资人见到的绝大多数成功的人呢，
+[Speaker 0]: 他们都是在自己的被自己的成功编制了一个牢笼吧，
+[Speaker 0]: 是吧？
+[Speaker 6]: 感觉嗯哼嗯对我我们经常聊很多创始人，
+[Speaker 6]: 我也经常创，
+[Speaker 6]: 很多人还是尽量不要创业。
+[Speaker 6]: 对我觉得很多人觉得创业是是是一种怎么讲，
+[Speaker 6]: 就听起来很有趣的一种生活体验。
+[Speaker 6]: 反正其实他他意远不只是一个生活体验，
+[Speaker 6]: 还是有非常多的困难在里面的啊。
+[Speaker 6]: 但但是美国我觉得美国的呃你你算是人在美国做算算是自媒体吗？
+[Speaker 6]: 你我不知道你的定义是什么？
+[Speaker 0]: 其实我自媒体我一直觉得是我的。
+[Speaker 0]: 第二属性就是我之前第一属性是大厂打工人，
+[Speaker 0]: 对吧？
+[Speaker 0]: 现在第一第一属性可能是这个 AI 培训，
+[Speaker 0]: AI 教育和那个社区。
+[Speaker 0]: 然后自媒体呢，
+[Speaker 0]: 他现在就是就是大家看到我一般都是通过自媒体看到我的，
+[Speaker 0]: 但是我一直会觉得自媒体是我的第二属性，
+[Speaker 0]: 哎，
+[Speaker 0]: 已经来了。
+[Speaker 0]: 嗯，
+[Speaker 0]: 哎 hello hello 青青，
+[Speaker 0]: 哎，
+[Speaker 0]: 有关系系，
+[Speaker 0]: 就是超忙超忙。
+[Speaker 0]: 我们在那个 youtube b 站，
+[Speaker 0]: 小红书都已经开了，
+[Speaker 0]: 我们现在要直接开始。
+[Speaker 8]: 嗯，
+[Speaker 8]: 好好呀，
+[Speaker 0]: 那直接开始的话，
+[Speaker 0]: 你就上 demo 吧，
+[Speaker 0]: 我我稍稍做一下自我介绍吧。
+[Speaker 0]: 这个这个这个这个这个节目的介绍啊，
+[Speaker 0]: 然后嗯那个大家都是谁？
+[Speaker 0]: 然后就开始呃欢迎大家来到我们这次这个邀请。
+[Speaker 0]: 沃尔卡的 CEO 青青蓝青青来给我们分享一下。
+[Speaker 0]: 一方面沃尔卡怎么使用啊沃尔卡的产品哲学啊，
+[Speaker 0]: 更重要的呢是跟大家有关的，
+[Speaker 0]: 就是通过呃晶晶的分享，
+[Speaker 0]: 我们来看一下就是这些 AI 高手们到底是怎么用 AI 的。
+[Speaker 0]: 呃，
+[Speaker 0]: 因为沃卡卡他从这个产品做出 er 就是为了服务这些 AI 的 power user。
+[Speaker 0]: 我们上一个视频，
+[Speaker 0]: 下底下很多人当时在骂来着，
+[Speaker 0]: 就是说么可以一下子用几百个 agents。
+[Speaker 0]: 那你是不是就是你要你要造火星吗？
+[Speaker 0]: 还是这个就是对，
+[Speaker 0]: 是的是的，
+[Speaker 0]: 大家大家觉得无法想象。
+[Speaker 0]: 但是但是那个时候是九月份恶发的吧，
+[Speaker 0]: 现在已经十二月了，
+[Speaker 0]: 呃，
+[Speaker 0]: 反而沃尔卡的热度是越来越高。
+[Speaker 0]: 然后很多人呢也意识到了沃尔卡的用法是什么样子。
+[Speaker 0]: 但是与此同时呢，
+[Speaker 0]: 其实还是有很多的这个争议，
+[Speaker 0]: 或者说是嗯大家不理解的地方。
+[Speaker 0]: 所以说我们也希望这次请静晶来跟我们就是展示一下他看到的这些人是怎么样一次 UAI 的。
+[Speaker 0]: 为什么要使用尔卡这样一个看上去很重很复杂的工具，
+[Speaker 0]: 就是我觉得呃一个一个事情。
+[Speaker 0]: 另外呢，
+[Speaker 0]: 那我们请来了四十二章经的助理人是叫助理人，
+[Speaker 0]: 可以吗？
+[Speaker 0]: 徐凯可以可以可以，
+[Speaker 6]: 没问题。
+[Speaker 0]: 对，
+[Speaker 0]: 徐凯徐凯是在那个我是看了他的非常非常多的节目啊，
+[Speaker 0]: 他在国内也是采访了各个的创业者，
+[Speaker 0]: 然后是自己的在这里边的洞见也是非常的深，
+[Speaker 0]: 而且他也是做了很多呃 AI 方面的投资，
+[Speaker 0]: 也会关注这里边的技术进展。
+[Speaker 0]: 所以说他不光是一个采访者，
+[Speaker 0]: 他是更多的是就是了解这里边的 foundation，
+[Speaker 0]: 然后去进行对话啊，
+[Speaker 0]: 我就请因为我自己投了这个晶晶嘛，
+[Speaker 0]: 我觉得我有一些这个 conflict of interest。
+[Speaker 0]: 所以请曲凯来问一些 business 方面的问题，
+[Speaker 0]: 就是从他的角度，
+[Speaker 0]: 他可能感兴趣的话题就是硅谷这边的呃这个发展啊，
+[Speaker 0]: 或者说卡这家公司的发展等等。
+[Speaker 0]: 另外一个鸭哥是我的技术合伙人，
+[Speaker 0]: 我们的 ora i 课程主要就是鸭哥来教的。
+[Speaker 0]: 鸭哥是哥伦比亚大学的博士，
+[Speaker 0]: 他在前 AI 时代吧，
+[Speaker 0]: 就是每年手写几十万行代码，
+[Speaker 0]: 然后读上千篇论文，
+[Speaker 0]: 嗯，
+[Speaker 0]: 自己也发了四十多篇论文，
+[Speaker 0]: 所有的 ID 汇都发过。
+[Speaker 0]: 他是一个就是做图像识别，
+[Speaker 0]: 然后后来做呃包括 infer 和这个呃各种 AI 都做很多。
+[Speaker 0]: 呃，
+[Speaker 0]: 他现在和我一起在教 AI，
+[Speaker 0]: 他也是一个非常深度的 AI 使用者。
+[Speaker 0]: 呃，
+[Speaker 0]: 很久很久以前吧，
+[Speaker 0]: 就是呃得几几十亿 token 这样去使用。
+[Speaker 0]: 呃，
+[Speaker 0]: 他呃也发了文章，
+[Speaker 0]: 而且这个文章我前几天不是还那个还出了一个视频去讲嘛，
+[Speaker 0]: 就是他不认为使用这么多多个 agents 是一个使用 AI 的有效方式。
+[Speaker 0]: 所以说我们也邀请亚哥呃来来做一个 critical 的声音吧，
+[Speaker 0]: 就是替观众做一些呃嘴替，
+[Speaker 0]: 就是问一些观众可能会问的，
+[Speaker 0]: 或者说在脑子里边的问题啊，
+[Speaker 0]: 所以说我们这次的对话呢也是为什么要做直播？
+[Speaker 0]: 就是希望给大家来一个最真实的对吧？
+[Speaker 0]: 然后是不绕弯子的直白的方式，
+[Speaker 0]: 直接的告诉大家，
+[Speaker 0]: 就是真实的情况是什么样子。
+[Speaker 0]: 我们不需要去粉饰任何东西。
+[Speaker 0]: 然后对啊，
+[Speaker 0]: 那已经是一个够长的开始了。
+[Speaker 0]: 我们要不就请金经理理给我们做一下呃 demo 吧，
+[Speaker 0]: 就 share 一下你的桌面。
+[Speaker 0]: 我这边想的是想先请你跟大家展示一下，
+[Speaker 0]: 就是第一次使用卡的人是怎么用的，
+[Speaker 0]: 就是一个新手的体验。
+[Speaker 0]: 然后再就是你是怎么样子去使用的，
+[Speaker 0]: 我们可以先从这开始。
+[Speaker 8]: 嗯，
+[Speaker 8]: 可以可以。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 其实我呃我也有一些就是大概的那个怎么说那个大概的呃可以讨论的话题。
+[Speaker 8]: 然后呃刚刚听到你的问题，
+[Speaker 8]: 可以把两者相结合一下。
+[Speaker 8]: 对，
+[Speaker 0]: 好，
+[Speaker 0]: 太好了，
+[Speaker 0]: 太好了。
+[Speaker 0]: 对，
+[Speaker 0]: 就是我们大家都非常欢迎，
+[Speaker 0]: 就是就是都提我们这是一个圆桌啊，
+[Speaker 0]: 就是我虽然是个主持人，
+[Speaker 0]: 那我只是传一下大家非常欢迎去聊自己想聊的。
+[Speaker 0]: 行，
+[Speaker 8]: 呃，
+[Speaker 8]: 能看到我的屏幕吗？
+[Speaker 5]: 嗯，
+[Speaker 8]: 可以的可以的好啊，
+[Speaker 8]: 等一下我把这个我们的对话挪到另外一个桌面，
+[Speaker 8]: 这样我两边都能看到。
+[Speaker 8]: ok 啊，
+[Speaker 8]: 好，
+[Speaker 8]: 所以呢呃其实我我之前准备了一个呃小小的话题吧，
+[Speaker 8]: 然后呃就是 orker team 是怎么 build orker 的。
+[Speaker 8]: 呃，
+[Speaker 8]: 然后呃我我是用英文写的，
+[Speaker 8]: 但是我会用就是中文把每一个呃就是流程给走一遍啊。
+[Speaker 8]: 然后刚刚聂正也说到，
+[Speaker 8]: 就是第一个就是一个新的用户，
+[Speaker 8]: 他是怎样用 orker 的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 就呃我要不我们就直接从第二个开始吧。
+[Speaker 8]: 因为我第一个当时想的是就是四百个 agents，
+[Speaker 8]: 我可以解释一下我们的四百个 agent，
+[Speaker 0]: 你先解释，
+[Speaker 0]: 你先解释，
+[Speaker 0]: 我觉得这个确实是大家很很好奇的问题，
+[Speaker 0]: 你就从你的这个第一个来吧。
+[Speaker 8]: 哦，
+[Speaker 8]: 好的好的，
+[Speaker 8]: 嗯，
+[Speaker 8]: 对我就记得就是我们当时那个文章火了之后嘛，
+[Speaker 8]: 然后就有蛮多质医生嗯，
+[Speaker 8]: 讲那个四百个 agent 啊。
+[Speaker 8]: 其实我呃我觉得他我当时说的那句话，
+[Speaker 8]: 他还挺有时效性的啊，
+[Speaker 8]: 为什么呢？
+[Speaker 8]: 因为呃这里我写了一点，
+[Speaker 8]: 就是四百个 agent 啊，
+[Speaker 8]: 当时是九月份吧，
+[Speaker 8]: 我记得我们当时是九月份吧啊那个视频发出的时候啊，
+[Speaker 8]: 当时我确实是同时会跑四百个 agent 啊，
+[Speaker 8]: 为什么呢？
+[Speaker 8]: 因为我非常喜欢有一种叫呃 LM council 的呃一种流程，
+[Speaker 8]: 那个是 android capacity 提出的啊。
+[Speaker 8]: 他的意思就是说你跑三到五个 LLM，
+[Speaker 8]: 然后呢就三到五个，
+[Speaker 8]: 他都做同一件一模一样的一件事情。
+[Speaker 8]: 然后他们之间互不干扰啊，
+[Speaker 8]: 然后呢最后的话，
+[Speaker 8]: 然后你有一个这个 council，
+[Speaker 8]: 一个 president 就是一个委员会委员会有一个主席，
+[Speaker 8]: 然后呢主席就收集呃三呃这三到五个 council 的那个呃他们的方案。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 他就让这三到五个那个委员会又互相忙打分。
+[Speaker 8]: 然后这样最后呢在就收集他们总的方案加互相的盲打分。
+[Speaker 8]: 然后委员会呢他他不做评判，
+[Speaker 8]: 他就只把这个根据打分结果，
+[Speaker 8]: 然后告诉你，
+[Speaker 8]: 哎，
+[Speaker 8]: 这个是我评出来的最好的结果。
+[Speaker 8]: 所以我当时是非常呃就是 all in 这个 council 这这这种方式的啊，
+[Speaker 8]: 为什么呢？
+[Speaker 8]: 因为它 council 的话，
+[Speaker 8]: 其实你做一个数学的分析就可以看出。
+[Speaker 8]: 比如说平均每个 l 码每家不同的最顶尖的 LM，
+[Speaker 8]: 它大概比如说准确率是百分之啊八十左右。
+[Speaker 8]: 然后如果你加上一个 council 的话，
+[Speaker 8]: 你其实是能把把它的准确率提高到百分之九十的。
+[Speaker 8]: 因为它可以就是互相的盲盲不一样，
+[Speaker 8]: 以及同一个 l man，
+[Speaker 8]: 它不同的 round，
+[Speaker 8]: 它的不同的跑的那一次，
+[Speaker 8]: 它的盲点也不一样。
+[Speaker 8]: 这样的话就是我做为了一个数的分析析的概率率是能。
+[Speaker 8]: 比如说从平均的百分之八十能够提升到每一步，
+[Speaker 8]: 百分之九十就相当于我在没有这个新的最优的模型出来的时候，
+[Speaker 8]: 我已经做了一个最优的模型。
+[Speaker 8]: 但它的它就是一个比较 agent heavy。
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以呢我就平均每一步我都跑跑三到五个 council。
+[Speaker 8]: 这样一下来呢，
+[Speaker 8]: 其实啊我算了一下，
+[Speaker 8]: 然后我同时我因为 orker 的功能比较多，
+[Speaker 8]: 我呃比如说一这功能也会检查五个不同的那个呃区域吧。
+[Speaker 8]: 比如说这个 windows 上面兼不兼容，
+[Speaker 8]: 这个 linux 上面兼不兼容。
+[Speaker 8]: 然后这样一相乘起来，
+[Speaker 8]: 就基本上以每一个 feature 就要十五到二十五个 agent 同时跑。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 差不多你平摊下来，
+[Speaker 8]: 四百个也就十六个 feature。
+[Speaker 8]: 其实你如果看我们 orker 的 shift now 里，
+[Speaker 8]: 其实看到我每天就是也呃就是也是几十个 feature 的 ship。
+[Speaker 8]: 所以这是九月份当时的有没有一个嗯这样的一个算法啊？
+[Speaker 8]: 很有趣的是我现在其实卖了一个小关子，
+[Speaker 8]: 就是呃现在是十二月份了。
+[Speaker 8]: 我们其实我我的 a 线总数其实同时跑了，
+[Speaker 8]: 已经减少了，
+[Speaker 8]: 很少呃不少。
+[Speaker 8]: 我可以说大概就是一百个，
+[Speaker 8]: 呃，
+[Speaker 8]: 这个其实有点反常识的。
+[Speaker 8]: 呃，
+[Speaker 8]: 但有原因是因为呃我跟你解释一下，
+[Speaker 8]: 就是因为就是最近的一些更加 frontier 的 model，
+[Speaker 8]: 比如说六点三 extra，
+[Speaker 8]: 它总体来说价性价比非常高，
+[Speaker 8]: 然后呢它的准确率也很高。
+[Speaker 8]: 呃，
+[Speaker 8]: 我发现基本上它能跟我之前，
+[Speaker 8]: 比如说跑那么多轮的 council 持平，
+[Speaker 8]: 就是说绝大多数的任务它并不需要我每一步都跑那么多 council 一个就可以了啊，
+[Speaker 8]: 甚至他也不需要跑那么多轮，
+[Speaker 8]: 以前可能要跑上五轮，
+[Speaker 8]: 他才会就是叫 converge 吧，
+[Speaker 8]: 就跑五轮他就没有问题了。
+[Speaker 8]: 现在基本上一两轮他就已经能够 converge 到一个比较好的地方了啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我现在唯一跑的 council 就是在最后那一个就是要提交 PR 的时候，
+[Speaker 8]: 然后我还是不放心吧。
+[Speaker 8]: 然后我说那就 feeble，
+[Speaker 8]: 那那 exstra 加那个量，
+[Speaker 8]: 再加一个 opops，
+[Speaker 8]: 这样我来跑一个 council，
+[Speaker 8]: 就这样都还不放心，
+[Speaker 8]: 那就没有办法了。
+[Speaker 8]: 对，
+[Speaker 8]: 所以呢啊所以我总的 a 型数量其实是减少了很多的。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 而且 model 他因为现在比较的啊，
+[Speaker 8]: 怎么说他比较的聪明呢？
+[Speaker 8]: 呃，
+[Speaker 8]: 就是以前我会手动的给他就是分区，
+[Speaker 8]: 就说哎这几个区域你必须得检查，
+[Speaker 8]: 你仔细检查。
+[Speaker 8]: 现在 model 他自己就知道他大概会影响到哪些区。
+[Speaker 8]: 然后非常智能的，
+[Speaker 8]: 就相当于一个 model 能把很多的事情给啊解决了。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 所以我大概算了一下，
+[Speaker 8]: 可能我现在比如说跑的那个 agent，
+[Speaker 8]: 就是平均每小时吧，
+[Speaker 8]: 大概就可能就是从四百减少到了一百个。
+[Speaker 0]: 嗯，
+[Speaker 0]: 压哥，
+[Speaker 0]: 你这儿没有问题，
+[Speaker 0]: 我这儿有一个问题先打断一下啊。
+[Speaker 0]: 就是你这个一百个 agents 肯定不是 all equal，
+[Speaker 0]: 对吧？
+[Speaker 0]: 不是 all agents per equal，
+[Speaker 0]: 那所以说就是一百个 agents 由你你能不能大概分个类，
+[Speaker 0]: 就是给大家一个直观的理解。
+[Speaker 0]: 这一百个 agents 你会怎么把它们分类，
+[Speaker 0]: 然后你会怎么样子去理解这一百个 agents。
+[Speaker 8]: 行。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 我一般的话，
+[Speaker 8]: 你看我这里写的，
+[Speaker 8]: 我大概是呃这一百个 agents 由几个 boss 和我来管理的的。
+[Speaker 8]: 大部分份的话是这种呃，
+[Speaker 8]: 怎么说 boss 他先就是他先管理这些所有的 agent，
+[Speaker 8]: 然后到最后一步让我来 review。
+[Speaker 8]: 然后如果我觉得不合格的话，
+[Speaker 8]: boss 就接接过去重新管理。
+[Speaker 8]: 嗯，
+[Speaker 8]: 怎么分类的话，
+[Speaker 8]: 大概是我想一下呃呃，
+[Speaker 8]: 是按流程分类的吧，
+[Speaker 8]: 第一步我还是会走，
+[Speaker 8]: 我看嗯怎么说。
+[Speaker 8]: 第三，
+[Speaker 8]: 这里可以写很奇怪，
+[Speaker 8]: 突然一下不能写了，
+[Speaker 8]: 我不知道是不是。
+[Speaker 8]: 因为我刚才接了一个 sky dive，
+[Speaker 8]: 我让 sky dive 来试一下这个呃 excatable draw。
+[Speaker 8]: 然后现在他让我不能写了。
+[Speaker 8]: 哎，
+[Speaker 8]: 生气啊，
+[Speaker 0]: 你点一下有那个就是上面那个文字的图标呢，
+[Speaker 8]: 还是部分没有办法写？
+[Speaker 0]: interesting 可能。
+[Speaker 8]: 对，
+[Speaker 8]: 因为我刚刚就是我我我在想，
+[Speaker 8]: 我能不能就是拿 demo 一个用 sky dive 来做这个。
+[Speaker 8]: 呃，
+[Speaker 8]: 怎么说这个 excherible 作为比较酷，
+[Speaker 8]: 然后刚刚试了下，
+[Speaker 8]: 确实可以，
+[Speaker 8]: 但是不知道为什么现在就没法写啊。
+[Speaker 8]: 没没事，
+[Speaker 8]: 我我口述就是呃大概的话还是按职能呃划分的。
+[Speaker 8]: 第一就是有一个 design 啊，
+[Speaker 8]: design 的那个他他会做一轮 design，
+[Speaker 8]: 然后呢呃一般 design 会用就是最 smart agent 啊，
+[Speaker 8]: 如 fabble 和 extra，
+[Speaker 8]: 基本看看我哪个有 usage，
+[Speaker 8]: 我就会用哪个。
+[Speaker 8]: 然后如果是非常非常难的 design，
+[Speaker 8]: 我一般会 feeble extra 也是用 council approach 同时的嗯 design。
+[Speaker 8]: 然后完了之后呢，
+[Speaker 8]: 一般就是用呃 opens 或者那个 HY 的那个量啊，
+[Speaker 8]: 有时候也会用 extra 来做那个 implement 啊。
+[Speaker 8]: 然后呢再完了之后就会做就是几轮的那个 review。
+[Speaker 8]: 现在 review 的话就把 council 基本上减少的很少了，
+[Speaker 8]: 基本上就是一个 feeble 或者一个呃 extra，
+[Speaker 8]: 就是能能能做完大部分的 review。
+[Speaker 8]: 然后到了最后一步就会呃一个还是回到那个 council 的 proach。
+[Speaker 8]: 然后同时几个 review 之后，
+[Speaker 8]: 然后给我 PR 啊，
+[Speaker 8]: 差不多就是这样的分工。
+[Speaker 2]: 呃，
+[Speaker 2]: 所以我理解一下，
+[Speaker 2]: 在整个并行的过程中，
+[Speaker 2]: 最关键的是使用多个 agent 进行 design 和进行 review。
+[Speaker 2]: 至于 implement，
+[Speaker 2]: 它可能是更多的是串行的，
+[Speaker 2]: 是这个意思吗？
+[Speaker 1]: 嗯，
+[Speaker 8]: 对对，
+[Speaker 8]: 并行呃，
+[Speaker 8]: 对，
+[Speaker 8]: 并行用的最多的是在做决定的那几个。
+[Speaker 8]: 因为呃基本其实大家都能看到，
+[Speaker 8]: 基本上现在 AI 写代码是没有问题的。
+[Speaker 8]: 但是你让他 design 一个很好的呃那个 system 或者 UIUX，
+[Speaker 8]: 或者是呃怎么说那种跟跟你的那个你你你你的产品的一些啊 taste 比，
+[Speaker 8]: 就是品味比较相结合的 AI 还是 struggle。
+[Speaker 8]: 所以基本上那那个时间我们都会用上那个索这种 approach 理解。
+[Speaker 2]: 然后嗯在这里面我们很容易能看到有一个瓶颈，
+[Speaker 2]: 就是在这里面百分之六十的情况是 human 加上 but 人和 but 之间的沟通是一个非常大的瓶颈。
+[Speaker 2]: 我的理解是，
+[Speaker 2]: 我们是通过 council 的概念来解决这个瓶颈的。
+[Speaker 2]: 比如会有一个汇总的 agent，
+[Speaker 2]: 把它变成成容易理解的方式。
+[Speaker 2]: 然后人跟那个这一个 agent 的对话，
+[Speaker 2]: 它再去把它 dispatch 再进行并行修改，
+[Speaker 2]: 是这样吗？
+[Speaker 8]: 是的，
+[Speaker 8]: 嗯，
+[Speaker 8]: 这个的话其实很有意思，
+[Speaker 8]: 我们做了很多比较新颖的尝试吧。
+[Speaker 8]: 这就是也是我们呃想要讲的第二个话题，
+[Speaker 8]: 就是我们怎么来啊 review 这个 AI output。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 第一的话就是就像你说的有一个汇总的，
+[Speaker 8]: 其实 but 它也本身就算一个汇总的，
+[Speaker 8]: 就是比如说我这个 but 它是是哎大家知道决定的，
+[Speaker 8]: 就是我当时就写他做，
+[Speaker 8]: 我 but 就是说哎这个能不能影响一下爸的 bupersonal，
+[Speaker 8]: 现在觉得自己很聪明。
+[Speaker 8]: 对，
+[Speaker 8]: 然后啊他自己就这个呃我就 orcard but 和其他 but 不一样的，
+[Speaker 8]: 就是我其实可以点开看一下啊，
+[Speaker 8]: 我这里有很多个呃 orcar 威，
+[Speaker 0]: 你刚刚用的那个软件是 badorcar 自带的 canvas，
+[Speaker 0]: 对吧？
+[Speaker 0]: 呃，
+[Speaker 8]: 评论区 orca 带的那个 x caable draw，
+[Speaker 8]: 就是 orcar 有很多插插件，
+[Speaker 8]: 因为 orcar 你可以装很多插件，
+[Speaker 8]: 然后你可以在这里收。
+[Speaker 8]: so 那个 examable draw 插件，
+[Speaker 8]: 这应该是最受欢迎的插件之一吧。
+[Speaker 8]: 然后也带有 spreadad sheet 啊，
+[Speaker 8]: 嗯还有什么 microsoft world，
+[Speaker 8]: 还有很多 video editing 的都有在我盘里。
+[Speaker 0]: 对，
+[Speaker 0]: 简直是一个操作系统。
+[Speaker 8]: 对，
+[Speaker 8]: 全靠社区。
+[Speaker 8]: 你可以看这些都是社区呃就是社区写的插件，
+[Speaker 8]: 然后我们经过一些安全评审，
+[Speaker 8]: 然后可以上上线我们的插件 store。
+[Speaker 8]: 对啊，
+[Speaker 8]: 然后回到这里呃，
+[Speaker 8]: 刚刚的 jeff 定这里。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 第一个就是说每个其实在 boorwork 里面，
+[Speaker 8]: 它已经是一个汇总的一个呃怎么说 agent 呢？
+[Speaker 8]: 因为你其实看到呃，
+[Speaker 8]: 可以看一下，
+[Speaker 8]: 找一个这个对你呃这个其实可以很清楚的看到 bot 它是不直接自己工作的。
+[Speaker 8]: 呃，
+[Speaker 8]: 比如说 jeff dean，
+[Speaker 8]: 他就他就是呃他来就是掌控全局。
+[Speaker 8]: 但是他至于具体的话，
+[Speaker 8]: 他是会给下面的一些呃，
+[Speaker 8]: 我们叫 worker 啊，
+[Speaker 8]: 就是 worker 去做的。
+[Speaker 8]: 比如说我找一个有没有一个 worker，
+[Speaker 8]: 对这里对哦 OK sound like 这个 worker time 已经结束了任务，
+[Speaker 8]: 所以我们已经把他的那个工作数给删除了。
+[Speaker 8]: 但是呃一般的话，
+[Speaker 8]: 他会给下面的 worker 来来做。
+[Speaker 8]: 然后做完了之后呢，
+[Speaker 8]: 他自己会做很多很多的汇总。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 最后如果他需要我的话，
+[Speaker 8]: 呃，
+[Speaker 8]: 在 workabout 里面有这样一个概念叫需要你啊，
+[Speaker 8]: 然后呢这些都会统一的，
+[Speaker 8]: 就是汇总到一个信息中心。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 他会啊就是比如说他会把那些结果啊提供给我。
+[Speaker 8]: 至于这个结果是以什么样的方式提供给我的话，
+[Speaker 8]: 这个你可以自己跟就是写你的那个 bot 的那个指令。
+[Speaker 8]: 比如说我就我会经常跟他说给我那个 HTL 的 before after。
+[Speaker 8]: 呃，
+[Speaker 8]: 比如说我看这个 bot 这个 team UIUX，
+[Speaker 8]: 呃，
+[Speaker 8]: 对，
+[Speaker 8]: 像这个 UIUX 的这个吧，
+[Speaker 8]: 我经常说你要找我的话，
+[Speaker 8]: 你要把那个他的那个 before after。
+[Speaker 8]: 对，
+[Speaker 8]: 就是在不同的什么模式里面啊，
+[Speaker 8]: 然后支持我们。
+[Speaker 8]: 因为我们支持不同的 them 嘛，
+[Speaker 8]: 就每个 seme 里面还有什么简体中文啊，
+[Speaker 8]: 它的那个就是前后对比。
+[Speaker 8]: 比如说这个是我们一个功能，
+[Speaker 8]: 因为我觉得这个不是很明显嘛，
+[Speaker 8]: 我就说能不能让它更明显一点，
+[Speaker 8]: 然后我就让那个 AI 给我 mock up。
+[Speaker 8]: 好，
+[Speaker 8]: 然后呢我就直接可以评审，
+[Speaker 8]: 就说啊他就问我，
+[Speaker 8]: 你要不要就是直接 implement g 那我就呃也没有记 refined，
+[Speaker 8]: where is g refined？
+[Speaker 8]: 嗯，
+[Speaker 8]: 那我可以问他 where is g refined？
+[Speaker 8]: 对，
+[Speaker 8]: 然后又就又把这个活给打回给他了。
+[Speaker 8]: 呃，
+[Speaker 8]: 然后另外一个就是除了就是让 AI 来管理的话，
+[Speaker 8]: 我们也做了一个比较创新的一个设计吧。
+[Speaker 8]: 就是一个这个 AI 活动中心啊。
+[Speaker 8]: 如果你到这里来的话，
+[Speaker 8]: 你其实可以看到，
+[Speaker 8]: 就像我们看 slack message 一样。
+[Speaker 8]: 然后呢呃每个 AI 它就会把这个 OKGG refines here 啊，
+[Speaker 8]: 就比如说我就说哎那就行，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我就再看下一个，
+[Speaker 8]: 然后我再看下一个，
+[Speaker 8]: 然后我再看下一个。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 基本上这就是我呃我跟那个我们 boat 和 boat 他下面管的一些 worker 的那个一个呃怎么说互动的方式吧。
+[Speaker 0]: 哎，
+[Speaker 0]: 我这儿可以给大家就稍稍解释一下背景啊，
+[Speaker 0]: 就是你给我们看的是就是你自己的卡，
+[Speaker 0]: 然后对，
+[Speaker 0]: 就是我自己的卡。
+[Speaker 0]: 未读信息都是你现在正在发生的未读信息。
+[Speaker 8]: 对，
+[Speaker 8]: 对我刚我今天已经扫了一轮了，
+[Speaker 8]: 然后但是还没扫完嘛，
+[Speaker 8]: 也所以其实也积攒了不少的。
+[Speaker 8]: 然后呃我我其实也呃怎么说，
+[Speaker 8]: 我每天啊现在不仅是就是工程的一些行程吧，
+[Speaker 8]: 然后我每天也会有很多其他的一些会议。
+[Speaker 8]: 因为呃之后我会提到嘛，
+[Speaker 8]: 因为就是我们也有一些就是 enterprise 的呃怎么说企业级的用户，
+[Speaker 8]: 所以我有些时间也会花在跟用户的沟通交流上。
+[Speaker 8]: 啊，
+[Speaker 8]: 所以我相对来说我我清理这个呃，
+[Speaker 8]: 包括我 review agent 的速度，
+[Speaker 8]: 没有我们 team 的其他人。
+[Speaker 8]: 嗯，
+[Speaker 8]: 快，
+[Speaker 8]: 我相信我们其他 team 上的其他人，
+[Speaker 8]: 他的这个活动的清理速度就是应该是 inbox zero 吧，
+[Speaker 8]: 就是可能也会比较接近呃，
+[Speaker 8]: 没有未读信息，
+[Speaker 8]: 像我一已经积攒了不少了。
+[Speaker 8]: 对，
+[Speaker 0]: 嗯嗯，
+[Speaker 2]: 我有一个可嗯亚哥，
+[Speaker 0]: 我就是少就是小红书的同学们，
+[Speaker 0]: youtube 同学们，
+[Speaker 0]: b 站同学们，
+[Speaker 0]: 你们的呃就是问题我都在看啊，
+[Speaker 0]: 我会就是综合一下一起来问的。
+[Speaker 0]: 好压哥，
+[Speaker 0]: 你先继续，
+[Speaker 2]: 我有个比较新手的问题，
+[Speaker 2]: 就是这个和 code code 比如说有什么区别呢？
+[Speaker 2]: 比如说我在 cot code 里面可以手工开十个对话，
+[Speaker 2]: 每个对话呢他可以自己起十个 subficagent，
+[Speaker 2]: 然后他也会每个对话好了，
+[Speaker 2]: 他会弹出来让我去做决策。
+[Speaker 2]: 我可以一个 review，
+[Speaker 2]: 然后给他用语音识别给他 feedback。
+[Speaker 2]: 至少从表面上来看，
+[Speaker 2]: 他和 orker 是一样的。
+[Speaker 2]: 那是不是里面产品哲学方面有什么不一样的地方呢？
+[Speaker 8]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 有几个不一样的吧。
+[Speaker 8]: 就是说呃第一呃回到那个之前说的 orker，
+[Speaker 8]: 其实是有两种模式的。
+[Speaker 8]: 第一个就是这个 boat 的模式啊，
+[Speaker 8]: 就是说然后第二个呢有这个叫 work 呃 work space 的这个模式。
+[Speaker 8]: 这个可能跟你刚才说的那个 clock 比较相似啊。
+[Speaker 8]: 比如说我来关掉这个。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我就直接跟那个一个 model 聊，
+[Speaker 8]: 然后 model 它也可以管理 sub agent。
+[Speaker 8]: 然后呢呃在 orker 里面一个 model，
+[Speaker 8]: 它还可以，
+[Speaker 8]: 比如说叫其他那个 harneest model，
+[Speaker 8]: 比如说 codex 他可以叫那个 clock 的 model 啊，
+[Speaker 8]: 这个可能跟你刚才说的比较像啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: but but 它的不一样的跟就是 self clock 不一样的。
+[Speaker 8]: 就是它有呃他他有两个特性，
+[Speaker 8]: 一个就是说他有那个 self learning 的，
+[Speaker 8]: 有有一个 so 他有一个 memory，
+[Speaker 8]: 呃，
+[Speaker 8]: so 的的就是说他的使命感比较强，
+[Speaker 8]: 就是他他不是为了就是专门做这一个 task 而生。
+[Speaker 8]: 你像我比如说我要做这种很集中性的 task，
+[Speaker 8]: 我也会用 work tree，
+[Speaker 8]: 我做完就把这个 work tree 给丢了。
+[Speaker 8]: 比如说啊我就啊删除，
+[Speaker 8]: 但是 boss 它是长期至少在在我的使用方式中，
+[Speaker 8]: 它是长期在那里的。
+[Speaker 8]: 然后啊 jefting 它的使命，
+[Speaker 8]: 就是说我要把那个就是所有的这个晶晶的那个 task 给清空。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我要把啊就是卡 ora 做成就是最好的啊 ADE 产品啊，
+[Speaker 8]: 对他会他会有一个 proactivity，
+[Speaker 8]: 他会呃报起一个功能，
+[Speaker 8]: 就是说主动去找任务啊，
+[Speaker 8]: 所以大概每每每隔十五分钟，
+[Speaker 8]: 他可以就是根据你的那个给他的做的 go，
+[Speaker 8]: 他会就是看你的，
+[Speaker 8]: 给他看你的 slag，
+[Speaker 8]: 然后就说唉你要不要做这个。
+[Speaker 8]: 然后呢呃在他经验很充足的时候，
+[Speaker 8]: 他甚至会就主动去推那个啊第二点就是那个嗯组理协作吧。
+[Speaker 8]: 比如说我们这个 team UX bot，
+[Speaker 8]: 你看到我们有很多 team 的 bot，
+[Speaker 8]: 他就是在我们的 slack channel 里面。
+[Speaker 8]: 然后就是就是所有的人都可以啊一起来操控这个 bot 啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 比如说我做到一半的活，
+[Speaker 8]: 如果我啊不想就说我今天可能把我在开会，
+[Speaker 8]: 然后我们 team made 也可以随时捡起来。
+[Speaker 8]: 然后我们 team it 也可以就是操操控，
+[Speaker 8]: 就是修改这个啊 bot 它的 soul 以及他的那个 memory 等等的啊，
+[Speaker 8]: 所以他可能有这两个优势的差别。
+[Speaker 8]: 啊，
+[Speaker 8]: 最后我想补充一个，
+[Speaker 8]: 就是说啊第三就是 worker 本身是一个跨啊 harness，
+[Speaker 8]: 跨那个各个模型厂商的一个协作系统啊，
+[Speaker 8]: 就我们加了很多其他的功能。
+[Speaker 8]: 比如说如果你你现在在跟 code x 对话，
+[Speaker 8]: 但是你可能 code x 没有 subscription 了。
+[Speaker 8]: 然后你可以就是啊一键切换到我们，
+[Speaker 8]: 就说那个 HY 吧。
+[Speaker 8]: 对啊，
+[Speaker 8]: 所以就是我们在跨 harness 的写作方面做的比会比这种啊模型本身好。
+[Speaker 8]: 因为它没有这个啊动力去做这件事情。
+[Speaker 0]: 我我觉得鸭哥，
+[Speaker 0]: 我我理解鸭哥刚才的问题，
+[Speaker 0]: 还有关于你的 activation center 和 cloud coat 的那个就是小小小红小点有什么区别？
+[Speaker 0]: 因为你刚刚说这是一个比较创新的功能嘛，
+[Speaker 8]: 哦创新的功能是它呃怎么说，
+[Speaker 8]: 它的每一件其实都是呃在这里 track 的，
+[Speaker 8]: 就是你不会丢失它 i see。
+[Speaker 8]: 对，
+[Speaker 8]: 就相当于我们做了一个那个 agent 自带的一个 test management system。
+[Speaker 8]: 对，
+[Speaker 8]: 因为哦刚刚不哦，
+[Speaker 0]: 我我就在想我我我就想说就是 clark a code 这样，
+[Speaker 0]: 现在还是 session 呃为主的啊，
+[Speaker 0]: 但是你们其实是更更多的是 yeah，
+[Speaker 0]: 就是这个 activity center 是一个怎么说呢？
+[Speaker 2]: 就有点像是 coltex 内部，
+[Speaker 2]: 他们会用 linear 做 project management。
+[Speaker 8]: 是的是的是的对，
+[Speaker 8]: 因为我其实我们用上这个 activity center 之后，
+[Speaker 8]: 我们拎 linear 的使用其实已经减少了不少。
+[Speaker 8]: 嗯，
+[Speaker 8]: 因为以前可能就是嗯每每样的活，
+[Speaker 8]: 你得 track stack 到 linear 才有人 pick up 进来。
+[Speaker 8]: 现在我们我们 slack 的使用反而增加，
+[Speaker 8]: 我们直接在 slack 里面啊，
+[Speaker 8]: 我是发一条信息。
+[Speaker 8]: 然后因为我们是 slack channel，
+[Speaker 8]: 会有在呃那个主动的用那个 web hoook 来听。
+[Speaker 8]: 然后 boook 马上就就把这个活给 pick up 了，
+[Speaker 8]: 然后他也会就是自己在这里就是啊怎么说，
+[Speaker 8]: 观察他的进展，
+[Speaker 8]: 然后我也可以在这里，
+[Speaker 8]: 我们 team 都可以，
+[Speaker 8]: 就是在那个 team boat 里面观察进展。
+[Speaker 2]: 那我的理解是，
+[Speaker 2]: 奥卡卡似乎可以分成两代。
+[Speaker 2]: 第一代是类似于 session based，
+[Speaker 2]: 它的优势是跨 harness，
+[Speaker 2]: 第二代是 bot based，
+[Speaker 2]: 它的优势是 productivity 和 ambient，
+[Speaker 2]: 可能还加上 slack colcolabororation proproject management。
+[Speaker 8]: 对，
+[Speaker 2]: 理解了。
+[Speaker 0]: 嗯，
+[Speaker 0]: 除了哥刚刚说的这些，
+[Speaker 0]: 还有没有别的插件眉笔哦，
+[Speaker 8]: 你说我们和那个 cloud 差别吗？
+[Speaker 0]: 嗯，
+[Speaker 0]: 对呃，
+[Speaker 8]: 我们和 cloud 差别呃，
+[Speaker 8]: 还有一个就是呃怎么说吧？
+[Speaker 8]: 呃，
+[Speaker 8]: 我我对首先我想强调就是说呃我就是我们的那个 philosophy 和那个这种 clall 和 cogus 的呃最大差别就是我们是跨跨 agent quarharness 的合作的。
+[Speaker 8]: 啊。
+[Speaker 8]: 因为这个说起来比较 trivial，
+[Speaker 8]: 就是比较呃听起来比较小的一个问题，
+[Speaker 8]: 但其实是很大的一个问题啊。
+[Speaker 8]: 因为呃就是我之前跟逆正的那个访谈也说了，
+[Speaker 8]: 因为他的模型这种厂商，
+[Speaker 8]: 他一般呃我认识很蛮多的朋友，
+[Speaker 8]: 都在这些大就是模型大厂工作，
+[Speaker 8]: 他们真的是 unlimited token，
+[Speaker 8]: 就是无限的 token。
+[Speaker 8]: 所以他们做很多就是产品设计或者选择的时候，
+[Speaker 8]: 他们是真的没有想到就是一个一个比较实际的一个工程团队，
+[Speaker 8]: 一个个个人是怎么能最大化利用 AI 的反呃，
+[Speaker 8]: 但是我觉得这个跨跨那个模型，
+[Speaker 8]: 新的合作，
+[Speaker 8]: 对于一个就是我们这种怎么说普通的呃那个团队或者一个普通的个人来说，
+[Speaker 8]: 其实是一个呃可能说最大呃 leverage 英文叫 leverage，
+[Speaker 8]: 中文叫就是杠杆杠杆的一个机会。
+[Speaker 8]: 所以我觉得这个不能被忽视。
+[Speaker 8]: 就是说这我我可以就是说说比较夸夸张一点，
+[Speaker 8]: 是我我们他功功假假设跟跟一模一样。
+[Speaker 8]: 但是我们就是能让你跨那个模型，
+[Speaker 8]: 不是跨那个就就我们加上一个 token management，
+[Speaker 8]: 能让你就说比如说三个 cloud 的那个 subs，
+[Speaker 8]: 就是自动切换以及 cld。
+[Speaker 8]: 完了你切换成 antigravity 啊，
+[Speaker 8]: 我觉得这个都已经是一个非常非常大的理由用了。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 在他之外，
+[Speaker 8]: 当然我们还有很多其他产品上的就是呃优化和不一样的 orcolphilosophhy 吧。
+[Speaker 8]: 所以我觉总总体来说，
+[Speaker 8]: 这就是一个呃我们和谈那个产品的定位。
+[Speaker 0]: 那我又要来灵魂追问了。
+[Speaker 0]: 就是那这样的情况下，
+[Speaker 0]: 你们和 t three coat 和 multica 和其他的有好多个鸭哥，
+[Speaker 0]: 应该还有几个就是这种支持大家跨 harden 使用的这种竞品主要区别是什么呢？
+[Speaker 8]: 对我现在说 TC code 嘛，
+[Speaker 8]: 呃就因为我发现就是 orker 和 teacher code 肯定是被对比的最多的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 相对 TC code 的话，
+[Speaker 8]: orker 怎么说，
+[Speaker 8]: 我觉得更嗯更适合于呃专业性的用户啊，
+[Speaker 8]: 对我觉得待会这个肯定我我我我我知道会是一个问题，
+[Speaker 8]: 就是说 orka 适不适合新手小白？
+[Speaker 8]: 呃，
+[Speaker 8]: 一一开始我们在设计 orka 的时候，
+[Speaker 8]: 其实是给就是比较专业的。
+[Speaker 8]: 呃，
+[Speaker 8]: 怎么说就是那你我我们的，
+[Speaker 8]: 你看我网站上写的是 one hundred x builder 啊，
+[Speaker 8]: 就是说你我们当时心里构想的是一艺人，
+[Speaker 8]: 一个就能就是啊对抗对抗一个公司的那样的就是厉害的一个 builder，
+[Speaker 8]: 就是我们当时的一个 personal。
+[Speaker 8]: 所以你看我们很多的呃独有的概念，
+[Speaker 8]: 比如说呃 work tree 以 work tree 为为主的。
+[Speaker 8]: 呃，
+[Speaker 8]: 而比如说像 t three chat 它比较好上手，
+[Speaker 8]: 就是以那个 session 就是跟 codex clock code 很像 session 为主的。
+[Speaker 8]: 但是当你可能就是同时并行的要要管理的那个功能，
+[Speaker 8]: 很多的时候，
+[Speaker 8]: 你可能得把你的那个 AI 的一些功能给分区啊，
+[Speaker 8]: 所以卡 ora 跟他们就是一开始的 DNA 可能有一些这样的差异吧。
+[Speaker 8]: 嗯，
+[Speaker 8]: 但是我觉得现在的一个好问题就是说那卡适不适合就是更加走向大众呢啊，
+[Speaker 8]: 我觉得是适合的啊，
+[Speaker 8]: 我可以举个比较好的例子。
+[Speaker 8]: 其实一开始你看克拉克啊，
+[Speaker 8]: 克拉克他呃在他没有出来之前，
+[Speaker 8]: 大家可能还是比较习惯于这种 chat 的 base 的方式。
+[Speaker 8]: 因为它比较简单嘛，
+[Speaker 8]: 但它 clock code 一出来。
+[Speaker 8]: 大家会发现哦，
+[Speaker 8]: 原来你可以用这个 agent harness 这样一个概念，
+[Speaker 8]: 它可以做这样 powerful。
+[Speaker 8]: 呃，
+[Speaker 8]: 一开始也是属于比较那种呃呃 pro user，
+[Speaker 8]: 就是 power user 呃使用的。
+[Speaker 8]: 但后来我发现我身边的朋友，
+[Speaker 8]: 他可能我认识一个朋友，
+[Speaker 8]: 他是历史系专业的，
+[Speaker 8]: 然后还有一个经济系系专业的，
+[Speaker 8]: 还有一些就是做呃 URUX。
+[Speaker 8]: 记得后来他们都转向了克拉克。
+[Speaker 8]: 然后我就发现一个啊主要你的工具它是工具，
+[Speaker 8]: 它能就是达到就是能让你产出最后的结果。
+[Speaker 8]: 达到 maximum 的话啊，
+[Speaker 8]: 你其实是可以吸引到很很多就是不同啊就是 scale level 的用户。
+[Speaker 8]: 并且呢他的那个呃克和我们一样，
+[Speaker 8]: 就是他也会进行那个产品的迭代。
+[Speaker 8]: 我们现在 cloorker 迭代的一些方向，
+[Speaker 8]: 就是说让我们的那个一开始的呃上手能够降低难度啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 一开始 orka 其实是非常 terminal focus 的，
+[Speaker 8]: 现在是我们两种方式都支持的非常好。
+[Speaker 8]: 所以你可以看到我们的 codex 啊或者 clck 克。
+[Speaker 8]: 你可以是以呃终端启动的方式，
+[Speaker 8]: 就是我们一开始的极客方式啊，
+[Speaker 8]: 或者是现在的这种更怎么说更适合大众的一些方式。
+[Speaker 8]: 对，
+[Speaker 0]: 好好呀，
+[Speaker 0]: 我的这段没问题，
+[Speaker 0]: 去开，
+[Speaker 0]: 你看看你有没有什么就是好奇的地方。
+[Speaker 6]: 对我我刚才听你们讲了很多啊，
+[Speaker 6]: 我总结一下，
+[Speaker 6]: 就是一听整体听起来都有点复杂啊。
+[Speaker 6]: 嗯就是因为你们聊的过程，
+[Speaker 6]: 其实本身体现了这个产品的复杂性。
+[Speaker 6]: 所以我我我其实第一个想问的一个问题，
+[Speaker 6]: 就是他你觉得他到底是怎么火起来的这里面最核心的一些原因是什么？
+[Speaker 6]: 就是说你正好在那个品上，
+[Speaker 6]: 大家有某种诉求，
+[Speaker 6]: 还是你正好切中了那个人群，
+[Speaker 6]: 他那那群人其实不觉得有复杂，
+[Speaker 6]: 他就很喜欢。
+[Speaker 8]: 呃，
+[Speaker 8]: 这个我想一下，
+[Speaker 8]: 其实呃这应该是我做的。
+[Speaker 8]: 第第二个第三个访谈，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们大部分时间都是比较专注在那个 build，
+[Speaker 8]: 就是呃做产品的。
+[Speaker 8]: 所以对于火没有火不火，
+[Speaker 8]: 我其实很多时候没有预期，
+[Speaker 8]: 也没有概念啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我我觉得可能让我我的猜想就是说，
+[Speaker 8]: 我们从一开始到现在最呃最专注的就是呃用户的留存，
+[Speaker 8]: 就是给我们已有的用户，
+[Speaker 8]: 让怎么让他们很开心。
+[Speaker 8]: 对啊，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 因为就是非常专注这个，
+[Speaker 8]: 所以可能就是嗯我我们怎么说？
+[Speaker 8]: 因因为我们一开始 target 的用户也是属于怎么说，
+[Speaker 8]: 就是比较呃从从各方面的那个呃 AI scale 啊，
+[Speaker 8]: 以及是呃他们的这个影响力来说，
+[Speaker 8]: 比较算先行者的一群用户吧。
+[Speaker 8]: 然后就是这群先行者的用户，
+[Speaker 8]: 他们呃就是找到了使呃使用 worker 的方法，
+[Speaker 8]: 然后呢并且跟给了我们很多反馈，
+[Speaker 8]: 让我们就是能帮他们更加的就是呃成为先行者。
+[Speaker 8]: 然后我觉得这样是一个这样的好的正反馈，
+[Speaker 8]: 然后呢在可能有些社群里面形成了呃一些有机的怎么说影响力吧。
+[Speaker 8]: 啊，
+[Speaker 8]: 我觉得呃我可能平时看或者大家看 x 或者小红书比较多，
+[Speaker 8]: 可能会看到 orker，
+[Speaker 8]: 呃，
+[Speaker 8]: 可能是这样莫名的火起来吧。
+[Speaker 8]: 嗯，
+[Speaker 8]: 但其实我们之之前很很很很时间都没有专注于这方面。
+[Speaker 8]: 哦，
+[Speaker 8]: 我们呃其实最先火起来。
+[Speaker 8]: 我想说的，
+[Speaker 8]: 可能大家没有察觉的是在各个公司各个企业里面啊，
+[Speaker 8]: 然后就呃因为我在旧金山嘛，
+[Speaker 8]: 我会就是去不同的各各种的活动。
+[Speaker 8]: 然后我会就有朋友跟我说，
+[Speaker 8]: 这个啊你知道我们公司有好多人在呃，
+[Speaker 8]: 就是想办法推你们，
+[Speaker 8]: 我说啊我都不知道。
+[Speaker 8]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 所以总结一下，
+[Speaker 8]: 就是我们就很专注于用户的留存，
+[Speaker 8]: 以及就是这群啊 AI 先行者他们的使用题有没有？
+[Speaker 6]: 嗯嗯，
+[Speaker 6]: 然后你看这几年大家从最早的像那个 long chain 到 DV 到 n 八 n 对吧？
+[Speaker 6]: open en law 到 hermes，
+[Speaker 6]: 然后再到今天的本身有 clock tag 啊等等各种各样的产品。
+[Speaker 6]: 嗯，
+[Speaker 6]: 包括你看从二级市场的反馈来讲，
+[Speaker 6]: 大家普遍觉得说哎 AI coding 这条线好像是基本当大家当做结束了，
+[Speaker 6]: 对吧？
+[Speaker 6]: 大家在找下一条线。
+[Speaker 6]: 呃，
+[Speaker 6]: 我特别好奇，
+[Speaker 6]: 在这个节点，
+[Speaker 6]: 你你觉得呃你怎么看这个市场的一些机会，
+[Speaker 6]: 然后包或你们产品未来的一些走向会是怎么样？
+[Speaker 8]: 嗯，
+[Speaker 8]: 好的，
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 就是在嗯确保我就是明白你的问题。
+[Speaker 8]: 就是现在啊就是 AI coding 已经火了很多年了嘛。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 如果是从那个投资人的角度上来说，
+[Speaker 8]: 他们会觉得这个市场已经见顶了。
+[Speaker 8]: 嗯，
+[Speaker 6]: 哼对对对对对对，
+[Speaker 6]: 差不多这个思思。
+[Speaker 8]: 是的是的啊，
+[Speaker 8]: 其实我我还我还对我还特别，
+[Speaker 8]: 我对这个话也特别感兴趣我。
+[Speaker 8]: 呃，
+[Speaker 8]: 我非常不同意这件事啊，
+[Speaker 8]: 因为我觉得就是呃怎么说吧，
+[Speaker 8]: 我觉得有这市场分两种投资人，
+[Speaker 8]: 一个是有远见的，
+[Speaker 8]: 一个是没有远见的啊。
+[Speaker 8]: 然后呃当然也不能说没有远见的投资人，
+[Speaker 8]: 他不他做的不是正确的事嘛。
+[Speaker 8]: 因为投资人他就是比较看重 ROI，
+[Speaker 8]: 就是那个投资回报嘛。
+[Speaker 8]: 嗯，
+[Speaker 8]: 从投资回报上来说，
+[Speaker 8]: 确实呃好像现在有很多不确定性啊，
+[Speaker 8]: 因为你你永远没法理解一个你不知道的事情。
+[Speaker 8]: 但是如果你是一个就是相信未来相信呃一个比较有远见的投资人，
+[Speaker 8]: 你会你你不会把现在看成 AI coding，
+[Speaker 8]: 你到底呢？
+[Speaker 8]: 呃，
+[Speaker 8]: 你会看成我们刚刚是在那个 AI，
+[Speaker 8]: 能让人类呃这种一个物种成为就是越来越成为一个神这样一个存在的概念的那个可能性的一个起点啊。
+[Speaker 8]: 就是说啊其实你看 ethropic，
+[Speaker 8]: 你看 open AI 都能看得出来啊，
+[Speaker 8]: acopic 它的主主旨一直就是说啊 accoding 就是能 is the key to 来 soort everything 这个呃 coding 呃，
+[Speaker 8]: 就他就是相当于你对事呃那个把事间的逻辑总结成一系列的怎么说的。
+[Speaker 8]: 那个 to 你可以用，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 然后以这种机器的方式把它给产出出来。
+[Speaker 8]: 嗯，
+[Speaker 8]: 如果你这种思维来看的话，
+[Speaker 8]: 你会发现哎世界上的很多未解的东西，
+[Speaker 8]: 比如说生物啊，
+[Speaker 8]: 呃就是医疗。
+[Speaker 8]: 比如说嗯怎么说嗯，
+[Speaker 8]: 攻克癌症，
+[Speaker 8]: 以及就是怎样快速的进行制造业，
+[Speaker 8]: 甚至就是怎么快速的制造芯片，
+[Speaker 8]: 让 AI 它自己能够自己解决呃，
+[Speaker 8]: 它的那个瓶颈。
+[Speaker 8]: 这些基本上可以说是百分之零点零一的 soft 啊。
+[Speaker 8]: 所以我觉得你看像 orker 这样的 two，
+[Speaker 8]: 你其实不是看它是不是作为以前的那个 sars 的那个呃 coding 的那个 market cap，
+[Speaker 8]: 而是看它作为一个就是让嗯人类和 AI 一起来 build 的这样的一一个很大的未知的一个 market cap。
+[Speaker 8]: 啊，
+[Speaker 8]: 比如说现在我们知道我们的用户就蛮多用，
+[Speaker 8]: 也也不叫蛮多吧。
+[Speaker 8]: 因为没有这样这么多的公司，
+[Speaker 8]: 就是我们用户会用尔卡做各种各样的呃事情。
+[Speaker 8]: 比如说有用户用尔 orora 做很多那个生物的那个分子医药的设计，
+[Speaker 8]: 也有用户用卡做芯片的设计。
+[Speaker 8]: 啊，
+[Speaker 8]: 所以就是呃我们看到就是这个 orbuilding 的市场，
+[Speaker 8]: 它其实是在以非常快的速速度增加。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 所以我们就会看我们和其他的一些错的的作作为这样一个的那个怎么说吧？
+[Speaker 8]: 啊，
+[Speaker 8]: 这是一个小小的帮大家抛砖引玉的一个工具。
+[Speaker 6]: 嗯，
+[Speaker 6]: 明白，
+[Speaker 6]: 哎，
+[Speaker 6]: 正好接着你刚才讲的一个点，
+[Speaker 6]: 就是我看到网上有很多人在讨论和使用 foker 的时候，
+[Speaker 6]: 其实有不同的用法，
+[Speaker 6]: 有非常多不同的用法。
+[Speaker 6]: 有的人说就是我拿它当特别好的一个 coding 的工具，
+[Speaker 6]: 然后也有一个人会说你你把它当做一个 coding 工具，
+[Speaker 6]: 那其实是本身是小看了他了，
+[Speaker 6]: 对吧？
+[Speaker 6]: 他还有非常多其他的一些报道和功能啊什么的。
+[Speaker 6]: 就我不知道你你现在你们自己实际上是如何定义欧卡，
+[Speaker 6]: 或者者未未来是他应该是个什么样的东西呢？
+[Speaker 6]: 我我觉得甚至于它有这么多报的，
+[Speaker 6]: 我我甚至于它可以被定义成一个 personal agent。
+[Speaker 6]: maybe 啊嗯哼对，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们比较还是比较那个怎么说专注很多的就是 one hundred x builder，
+[Speaker 8]: 就是呃这个它的定义一直在不同的变。
+[Speaker 8]: 因为每个可能每每一年，
+[Speaker 8]: 大家呃 build 的东西就是可能不一样啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 现在的王杭州 x 并不代表明年的王就 hle x 所以但是我们的那个呃基本上的呃专注点可能还是对以对在倾向于这个 AI 的怎么说，
+[Speaker 8]: 领领路人的呃这样一个群体。
+[Speaker 8]: 所以其实你看到我看大家会说呃，
+[Speaker 8]: 迭代非常快。
+[Speaker 8]: 然后呢呃可能会有极少数用户说，
+[Speaker 8]: 我们可能那个产品的那个变化可能太快了。
+[Speaker 8]: 呃，
+[Speaker 8]: 但是我呃我我可能我们会继续继续延迟这样一个路线。
+[Speaker 8]: 因为呃因为就是在外外部环境，
+[Speaker 8]: 就是各个 model 它本身的性能啊，
+[Speaker 8]: 以及就是怎么么最好使用这个 model 的方式，
+[Speaker 8]: 以及很多就是包括它的商业的呃一些呃因素都在变化。
+[Speaker 8]: 比如说今天这个 model，
+[Speaker 8]: 它会呃这个 sub 它会 sub 呃并不支持这样，
+[Speaker 8]: 明天这个 sub 它会支持那样。
+[Speaker 8]: 它这样的一个前提下，
+[Speaker 8]: 其实是有很多呃可以创新和迭代的机会。
+[Speaker 8]: 所以呢呃基本上我们的那个 vision 会 focus 在呃以我们的最大努力，
+[Speaker 8]: 呃，
+[Speaker 8]: 让那个 one hundred x 的 builder 继续成为啊 one hundred x builder。
+[Speaker 8]: 不管它是什么领域的，
+[Speaker 6]: 嗯嗯，
+[Speaker 6]: 嗯明白我我这儿，
+[Speaker 0]: 然后我啊你说啊全那我那我邀请亚哥来问一个问题啊，
+[Speaker 0]: 就是这个 hundred x builder 到底是什么？
+[Speaker 0]: 因为亚哥好，
+[Speaker 0]: 我记得他也翻了，
+[Speaker 0]: 就是尔 ora 从一开始的 remme 到后面整个的历史。
+[Speaker 0]: 嗯，
+[Speaker 0]: 你们好像在定义这个 a hundred x builder，
+[Speaker 0]: 嗯，
+[Speaker 0]: 一开始呢可能大家会觉得 hundred x builder 呢就是我能同时操控很多个 agents 的这样子。
+[Speaker 0]: 但是我们刚刚的对话似乎觉得好像并不完全是历史。
+[Speaker 0]: 嗯嗯，
+[Speaker 0]: 那你那正好可能大家感兴趣的也是这个这个这个东西，
+[Speaker 0]: 就是呃你在硅谷看到的那些真正的 hundred x builder，
+[Speaker 0]: 你到底是怎么定义的，
+[Speaker 0]: 和他们的 behavior 是什么样子？
+[Speaker 8]: ok 是这是个我问题。
+[Speaker 8]: ok 行，
+[Speaker 8]: 呃，
+[Speaker 8]: 其实这这是个好问题啊，
+[Speaker 8]: 其实我跟我们组里我也会说很多，
+[Speaker 8]: 就是我们怎么腾 x room 字嘛，
+[Speaker 8]: 杭者 x 啊，
+[Speaker 8]: 我觉得可能第一呃第一成为为王航 x view 的人要素，
+[Speaker 8]: 就是做正确的决定。
+[Speaker 8]: 有没有？
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 因为在当当你在一个如果你是一个无限的资源的一个情况下，
+[Speaker 8]: 那你可以就说啊我不想我就干干脆呃各各个各个方向都试一下。
+[Speaker 8]: 但是大家肯定都是资源有限的啊，
+[Speaker 8]: 所以就是你你如果都是同样多的资源，
+[Speaker 8]: 比如说我同样有那个几个五个啊那个所同那个呃 AI provider 的那个 subscription，
+[Speaker 8]: 我怎么最大化我的那个 return 这呃这个五个 subscription 的 return 啊，
+[Speaker 8]: 所以就做正确的决定。
+[Speaker 8]: 呃，
+[Speaker 8]: 包括我自己会用 worker 的很多方式，
+[Speaker 8]: 就是让他来帮我就是收集信息。
+[Speaker 8]: 呃，
+[Speaker 8]: 我的很多 boss，
+[Speaker 8]: 我有一个叫 PM 的 bots，
+[Speaker 8]: 然后呢我也有，
+[Speaker 8]: 我们也会有一些呃各种 monitoring 的 bots。
+[Speaker 0]: 对，
+[Speaker 0]: 我们感觉直播间我看到 b 站、
+[Speaker 0]: 小红书和 youtube 都有很多多在那。
+[Speaker 0]: 那希希望看更多演示。
+[Speaker 0]: 要不你可以先再看看你的那个的使使，
+[Speaker 0]: 就是你在讲的时候候，
+[Speaker 0]: 大大家看一看后，
+[Speaker 0]: 我再去看呃，
+[Speaker 0]: 讲讲你的那个观察，
+[Speaker 8]: 行，
+[Speaker 0]: 再打开你的界面看一看。
+[Speaker 0]: 就是甚至你甚至可以给我们稍稍解展示一下你的一天。
+[Speaker 0]: 现在你们团队有几个人啊，
+[Speaker 0]: 还是四个人吗？
+[Speaker 8]: 没有，
+[Speaker 8]: 我们最近刚刚招了一个五个变五个人了。
+[Speaker 0]: 好的，
+[Speaker 0]: 你可以给大家展示一下，
+[Speaker 0]: 就是你的一天是怎么度过的，
+[Speaker 0]: 给大家一个直观的感受。
+[Speaker 0]: 因为我觉得就是光描述呢很多人还觉得抽象，
+[Speaker 0]: 或者说很多人就觉得啊你哪有那么多需求可以让我去做这些事情。
+[Speaker 0]: 呃，
+[Speaker 0]: 但是其实嗯嗯就给大家说说你的 typical 的一天是怎么度过的，
+[Speaker 0]: 可能给大家一个直观的感受。
+[Speaker 8]: 好，
+[Speaker 8]: OK 嗯，
+[Speaker 8]: 我的一天呃，
+[Speaker 8]: 我们的组我们现在是四个人，
+[Speaker 8]: 然后哦五个人。
+[Speaker 8]: 然后我们一般早上会有一个 stand up 啊，
+[Speaker 8]: 就是晨会。
+[Speaker 8]: 然后下午会有一个怎么说 stand down 啊，
+[Speaker 8]: 一般在晨会和非晨会的时候，
+[Speaker 8]: 我们都会有啊，
+[Speaker 8]: 我可能就是因为一些呃早早上几点上班，
+[Speaker 0]: stand up 开多久，
+[Speaker 0]: 晚上几点下班，
+[Speaker 8]: 早上，
+[Speaker 8]: 这就是早上早上十点，
+[Speaker 8]: 早上十点。
+[Speaker 8]: 对啊，
+[Speaker 8]: 我我们我们九九六我们九九六肯定的对，
+[Speaker 8]: 你看我们给 harb，
+[Speaker 8]: 你会发现我们就是像像我昨天晚上工作到两点吧。
+[Speaker 0]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我们有一个叫 ttry age 的报哦，
+[Speaker 8]: 具体内容我可能没办法分享给大家。
+[Speaker 8]: 因为会有一些啊就是呃因为一些 legal 原因，
+[Speaker 8]: 我我们没没有办法把所有东西都展展示出来啊，
+[Speaker 8]: 但是呃就是我们这是个 team 的 traat bar，
+[Speaker 8]: 他每天早上在我们晨会之前，
+[Speaker 8]: 他就会呃把那个我们的 twitter，
+[Speaker 8]: 他会用 grock 去去听我们 twitter 上面的那些大家的呃反馈。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 还有我们 get up issue，
+[Speaker 8]: 还有我们自己 slack，
+[Speaker 8]: 我们自己组里面 slack 也会就是呃互相反馈一些 bug 信息，
+[Speaker 8]: 他会汇总，
+[Speaker 8]: 然后排一个序，
+[Speaker 8]: 就说这个是 p zero。
+[Speaker 8]: 然后今天的话话，
+[Speaker 8]: 你们必须得先就把 p zero，
+[Speaker 8]: 今天必须呃那个下一个 release 之前解决。
+[Speaker 8]: 所以这是我们一一一开始的一天，
+[Speaker 8]: 我们首先讨论当天的 p zero。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢呃我可以举个例吧，
+[Speaker 8]: 比如说当当 antigravity 当时才火起来的时候，
+[Speaker 8]: 然后当时的 p zero，
+[Speaker 8]: 比如说每天的 p zero，
+[Speaker 8]: 就是说怎么和那个呃怎怎么来那个好好的更好的支持 antigravity。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 因为我们其实跟那个 antigravity team 也有呃也有有很多的那个链接啊互动。
+[Speaker 8]: 然后在在他们的指导下，
+[Speaker 8]: 怎么啊确保我们用户不会被败啊，
+[Speaker 8]: 对，
+[Speaker 8]: 当天的 p zero 每天都是会变化的。
+[Speaker 8]: 等等。
+[Speaker 0]: 这个 p zero 是谁定的是 AI 给定的啊，
+[Speaker 8]: AI 给定。
+[Speaker 8]: 但是这是一个 tebot，
+[Speaker 8]: 他会跟我说，
+[Speaker 8]: 他说这是我们的第一版 p zero 啊，
+[Speaker 8]: 不好意思，
+[Speaker 8]: 我现在呃没办法 share，
+[Speaker 8]: 但是嗯嗯但是就这个报他会他会定，
+[Speaker 8]: 然后我会跟他就是反复的沟通交流。
+[Speaker 0]: 对对，
+[Speaker 0]: 因为这个定的很好啊，
+[Speaker 0]: 就是很多人反馈就是首先首先沃尔卡确实就是弥补了 antigravate 很多短板，
+[Speaker 0]: 包括 remote，
+[Speaker 0]: 包括人生 app。
+[Speaker 0]: 然后他也确实能帮助大家就是去 access access 更好。
+[Speaker 0]: 所以说我觉得这 PCR 定的其实还是就是你因为你刚刚说到这个呃决策是很重要的嘛，
+[Speaker 0]: 然后这个定团队优先级可以是最重要的角色之一。
+[Speaker 0]: 但是这里边定的还是不错的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 是的是的，
+[Speaker 8]: 我在想我们给大家看一个例子，
+[Speaker 8]: 我再看一下这个因因为我不想去分屏，
+[Speaker 8]: 因为有些有很多是 legal 里不能分享的呃内容。
+[Speaker 8]: 但是啊我在想看一下，
+[Speaker 8]: suck 可以 pop up 一个。
+[Speaker 8]: 哎，
+[Speaker 8]: 这个可以分享图片吗？
+[Speaker 1]: 这里直接分享图片哦，
+[Speaker 8]: 等一下就这样吧。
+[Speaker 8]: 好，
+[Speaker 8]: 我刚刚截了一个图，
+[Speaker 0]: 大家能看到能放大一点吗？
+[Speaker 0]: 就是你这整个桌面放大一点，
+[Speaker 0]: 这样可以可以可以哦。
+[Speaker 8]: 对对，
+[Speaker 8]: 但这个的话我们随时都还在 tune。
+[Speaker 8]: 他就是比如说今天呃呃刚才我说到那个报他会自己那儿嘛，
+[Speaker 8]: 然后呃我就会说哎，
+[Speaker 8]: 这个我我觉得他优先级不应该是这样的。
+[Speaker 8]: 因为一开始其实他优先级定的很差，
+[Speaker 8]: 他不会说 antigravity 是优先级，
+[Speaker 8]: 他他就会他会嗯把一个就是非常非常就是可能大家就都都呃我觉得这基本上没有用户会用的一个功能吧。
+[Speaker 8]: 然后呃可能是几个月前我们当时加的，
+[Speaker 8]: 然后就说唉这个是今天的 p zero 啊，
+[Speaker 8]: 然后呢把真正的比如说 antigravity 的 issue 它会掩盖。
+[Speaker 8]: 但是现在我就是在我们全组的人给他的很多反馈，
+[Speaker 8]: 然后他也沉淀的好了一个非常好的那个就是知道我们的那个呃 business 的 use case，
+[Speaker 8]: 它的那个定义还是挺好的，
+[Speaker 8]: 打回去。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 然后呢 PCL 以外呢就有呃基本上每天会有几百个 p one p one 啊，
+[Speaker 8]: 然后可能呃一一另外几百个 p two 吧，
+[Speaker 0]: 我这也就是正好插插插一下说啊就是很多人我看直播间很多人在说提要求，
+[Speaker 0]: 就是尤其有很多人在提。
+[Speaker 0]: 你们为什么 totorio 做的这么不好呀，
+[Speaker 0]: 怎么都是 youtube 上别的人给人家做 totory 啊啊，
+[Speaker 0]: 或者说这个教程做的不不好啊等等。
+[Speaker 0]: 嗯，
+[Speaker 0]: 是我就可能觉得就是以起码以我在这个创创公司的经历，
+[Speaker 0]: 我们上次之前那个创创公司五十个人，
+[Speaker 0]: 后来都招了一百个人。
+[Speaker 0]: c 在后来被我被收收购的吧，
+[Speaker 0]: 确实就是很难做啊。
+[Speaker 0]: 因为大家就是忙着往前做做事情，
+[Speaker 0]: 然后能有资源去做这个 tutorial 其实是个非常奢侈的事情，
+[Speaker 0]: 然后就不容易不容易就是照顾的大佬。
+[Speaker 8]: 哦，
+[Speaker 8]: 对对，
+[Speaker 8]: 呃，
+[Speaker 8]: 我呃 ok 对我我可可能我个人觉得是嗯最好是不需要普通人，
+[Speaker 8]: 就是这个产品本身更简单直白。
+[Speaker 8]: 呃，
+[Speaker 8]: 所以我其实大家如果看我左边的工作区，
+[Speaker 8]: 这是我真正的工作区。
+[Speaker 8]: 我们在做很多呃嗯呃比如说 mobile activity view 啊，
+[Speaker 8]: 大家说我们的 mobile 很混淆。
+[Speaker 8]: 然后呢我们就在做很多 UI 的改进，
+[Speaker 8]: 然后 bought 的 grouping，
+[Speaker 8]: 嗯，
+[Speaker 8]: 最好可能就是让产品本身就很直白上手，
+[Speaker 8]: 以至于不需要。
+[Speaker 8]: 所所以如果我们团队可当天每精力有限的话，
+[Speaker 8]: 我们会把这可能就是百分之九十的时间都花在嗯让产品本身更好用。
+[Speaker 8]: 嗯，
+[Speaker 8]: 然后呢剩下百分之十的的功夫能嗯就是找社社区里面大家做做做的比较好的来分享啊。
+[Speaker 8]: 我们可能在 tututorix 上面这件事情做的比较好。
+[Speaker 8]: 基本上如果 x 上面有很多写的很好的，
+[Speaker 8]: 我们都会分享给呃其他的我们的 tutx follower。
+[Speaker 8]: 嗯，
+[Speaker 8]: 我觉得中文社区这个我们可以做的更好。
+[Speaker 8]: 就是我因为我看到中文社区超级多，
+[Speaker 8]: 非常好的嗯，
+[Speaker 8]: tutorial，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们应该把它整理出来。
+[Speaker 8]: 然后呢呃一个是原装分享给给大家。
+[Speaker 8]: 另外个个我们也可以借鉴呃这个 tutor 的格式，
+[Speaker 8]: 做一些跟官方的 tutour。
+[Speaker 8]: 这个我是统一的对对，
+[Speaker 0]: 尤其你们其实本身是个开源社区，
+[Speaker 0]: 所以说大家可以提，
+[Speaker 0]: 一是我我这稍稍差一个，
+[Speaker 0]: 就是我之前一个在腾讯的 GM，
+[Speaker 0]: 他是一个纯粹 marketing 出身的，
+[Speaker 0]: 做营销的呃光梳，
+[Speaker 0]: 然后他给黑说化做营销，
+[Speaker 0]: 然后他都给你们提了一个这个一是也本来说哎你投 k 卡可不可以请你提，
+[Speaker 0]: 我说可以吧，
+[Speaker 0]: 然后说说哎呀，
+[Speaker 0]: 不对，
+[Speaker 0]: 感觉这是一个中国人的做法。
+[Speaker 0]: 所以说他在 k up 给你们提了一下，
+[Speaker 0]: 就是你们确实还是版出去，
+[Speaker 0]: 他自己很喜欢啊。
+[Speaker 0]: 但是我我我们在这继续回答回回答这个问题啊，
+[Speaker 0]: 就是大家还是多多看一些谷谷高具，
+[Speaker 0]: 具体怎么用 AI 的，
+[Speaker 0]: 所以说你继续呃 stand up，
+[Speaker 0]: 然后你的 charsh 给给你呃，
+[Speaker 0]: 给你就是提了一堆 bop zero，
+[Speaker 0]: 然后大家开始埋头干活了。
+[Speaker 0]: 接下来比如说你是打开 work tree 呢，
+[Speaker 0]: 然后还是打开这些。
+[Speaker 0]: but 呢你是直接坐在那里跟 boss 说话，
+[Speaker 0]: 然后就说去给我的这些所有的 AI 小兵的 air worker man 分分活吧。
+[Speaker 0]: 还是你自己开始就是打开开些些东去做做，
+[Speaker 0]: 你只在 ata 里边干所有的事情就行了吗？
+[Speaker 0]: 还是就是你还会去别的地方等等等等，
+[Speaker 0]: 我们继续多就多给大家讲讲细节。
+[Speaker 8]: 对我觉得呃我我其实不同的天做的事情非常不一样。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 每每天有不同的优先级。
+[Speaker 8]: 比如说你可以看到我昨昨天的优先级，
+[Speaker 8]: 就是都是我昨天真正的，
+[Speaker 8]: 我已经删了几个。
+[Speaker 8]: 呃，
+[Speaker 8]: 优先级，
+[Speaker 8]: 就是我们的 mobile 的那个怎么说，
+[Speaker 8]: 分区比较混乱。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我昨天基本上呃属于不是广撒网的那种，
+[Speaker 8]: 就是我可能两个都有吧。
+[Speaker 8]: 就是呃我如果我随手看到的一个呃怎么说一个小的东西可以修改，
+[Speaker 8]: 那我就马上丢给 boat，
+[Speaker 8]: 他就帮我呃做就好了。
+[Speaker 8]: 但是如果我发现这是一个我们结构性的，
+[Speaker 8]: 就是 orker 它的本身一个非常大的一个东西需要修改的话，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们还是会做非常深度的，
+[Speaker 8]: 就是人工参与的一些呃修改。
+[Speaker 8]: 啊。
+[Speaker 8]: 比如说我这个 mobile，
+[Speaker 8]: 我就其实是把它他跟我的那个手机连在一起。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 就是我在手机上试，
+[Speaker 8]: 然后我会给 AI 呃一些那个口头的 feedback 啊，
+[Speaker 8]: 所以每天做的事情不一样。
+[Speaker 8]: 如果当天的当天呃呃比比如说我们呃有有一段时间大家的反馈是我们的那个给他 PR 积 r 积攒的比较多。
+[Speaker 8]: 那我们当天的那个就变成了。
+[Speaker 8]: 嘿大家今天一起来把我们的 PR 给那个给给解决，
+[Speaker 8]: 然后我就会开一个呃，
+[Speaker 8]: 我会看很多 but 或者是很多的这个并行的 worktree，
+[Speaker 8]: 就说哎用同样的方式给我那个 PR 的 before after，
+[Speaker 8]: 然后呢让我来 review。
+[Speaker 8]: 呃，
+[Speaker 8]: 所以这篇比较灵活吧。
+[Speaker 8]: 然后我可以嗯如果大家想看的话，
+[Speaker 8]: 可以展示一些例子。
+[Speaker 0]: 对，
+[Speaker 0]: 可以啊可以啊。
+[Speaker 0]: 然后我在这一部分也设置说多邀请鸭哥来问一下问题，
+[Speaker 0]: 就是嗯就是看到有意思的东西啊，
+[Speaker 0]: 或者想那个更更深的去看一看的，
+[Speaker 0]: 你也可以就是打断提问。
+[Speaker 2]: 好的好的，
+[Speaker 8]: 行好。
+[Speaker 8]: 嗯，
+[Speaker 8]: 那就，
+[Speaker 8]: 那我继续就我的一天吧。
+[Speaker 8]: 所以就是我们一般开会的时候会告告诉我们的这个呃怎么说呃，
+[Speaker 8]: 优先级别。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我们还在开会的时候，
+[Speaker 8]: 还会讲了一个东西比较多的。
+[Speaker 8]: 就是说我们的 release 呃，
+[Speaker 8]: 我们有一个 but 叫 release manager。
+[Speaker 8]: 呃，
+[Speaker 8]: 我可以给大家截一个那个 slack 的屏。
+[Speaker 8]: 嗯，
+[Speaker 1]: 等一下呃，
+[Speaker 8]: 我们在那个开会的第二个讨论的项目，
+[Speaker 8]: 就是今天的那个呃 release 的计划，
+[Speaker 8]: 就是版本更新的计划啊。
+[Speaker 8]: 因为这个其实呃因因为大家一般会觉得啊你 build 就就够了。
+[Speaker 8]: 但其实呃因为我们有这么多的用户，
+[Speaker 8]: 我们就是每天的版本发布就是哪些呃，
+[Speaker 8]: 怎么确保这个版本没有那个呃怎么说，
+[Speaker 8]: 没有更重大的 regression，
+[Speaker 8]: 其实是一个呃还还是专门的一个要呃一个火把啊，
+[Speaker 1]: 我看一下。
+[Speaker 8]: 嗯，
+[Speaker 8]: 好，
+[Speaker 8]: 就就在这里随意打开一个图片，
+[Speaker 8]: 大家能看到吗？
+[Speaker 0]: 可以的可以的对。
+[Speaker 8]: 好，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们是轮值当那个 release manager，
+[Speaker 8]: 就是我们组里的人。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 呃这个 boss 他其实是主的 release manager，
+[Speaker 8]: 他每天的呃任务就是说每一个小时他会把我们那个那一个小时的看，
+[Speaker 8]: 就是 check 的 cp r 的做一个非常详细细的 scan。
+[Speaker 8]: scan 是包括跑测试和那个在做呃非常非常详细的 code review。
+[Speaker 8]: 然后 code review 会比呃，
+[Speaker 8]: 理论上来说，
+[Speaker 8]: 他他跟那个我们那个 check in 就是呃 merch PR 之前的 code review 是一样的。
+[Speaker 8]: 但是呃因为因为每个人他用 AI 的方式不一样嘛，
+[Speaker 8]: 我们得有一个就是全组统一的一个标准。
+[Speaker 8]: 所以这个这个 bout release manager，
+[Speaker 8]: 他的那个 PR check 就是一个全组统一的标准，
+[Speaker 8]: 就会看呃这会不会呃两个导致什么移动端和那个电脑端，
+[Speaker 8]: 他们之间并不 compare，
+[Speaker 8]: 并不呃 compatible 啊，
+[Speaker 8]: 以及这个会不会导致什么 clarcode 或 codex 他们的一些 compatibility 的原因啊，
+[Speaker 8]: 所以他每每一个小时，
+[Speaker 8]: 我们就会跑一个这个 release can。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 如果有发现 release blocking 啊，
+[Speaker 8]: 他会我们会 track a linear。
+[Speaker 8]: 然后呢 linear 我们组上每个人都会有一个 linear 的 listener，
+[Speaker 8]: 嗯，
+[Speaker 8]: 也是一个 worker。
+[Speaker 8]: but 然后比如说我的那个 jefting 的 bus 就会 listen 到那个 linear。
+[Speaker 8]: 如果这个发现的是我的一个 blocker er 就是 checheck king 的 back PR 啊，
+[Speaker 8]: 这个是在还没有 release 给用户之前，
+[Speaker 8]: 我的 jefting 就会收到一个 alart。
+[Speaker 8]: 就说哎你这个 PR 不行，
+[Speaker 8]: 赶紧修，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 他就会马上开始修复。
+[Speaker 8]: 好，
+[Speaker 8]: 这样到了就是可能我我们需要 release 的时候，
+[Speaker 8]: 呃，
+[Speaker 8]: 就可以随时从那个呃怎么说一个好的 branch 开始 cut 一个 release 啊。
+[Speaker 8]: 然后你也可以看到，
+[Speaker 8]: 我们会讨论一些，
+[Speaker 8]: 就是哎这个是今天必须加入 release 的。
+[Speaker 8]: 就说呃呃如说谁的 boat 或者谁在 work on 这个 issue，
+[Speaker 8]: 那就赶紧的这个盯着他，
+[Speaker 8]: 要不是你的 but 去盯他，
+[Speaker 8]: 我我经常会用 bot 来盯我，
+[Speaker 8]: 经常会给 bot 说给我设一个那个定时，
+[Speaker 8]: 就是说得那个一一个小时之后聘一下这个人，
+[Speaker 8]: 或者聘一下你自己或者聘一下我。
+[Speaker 8]: 对啊，
+[Speaker 8]: 因为很多的衣秀他是没有那么紧急的，
+[Speaker 8]: 就是我今天和明天加入都差不多，
+[Speaker 8]: 我就可以让 but 他比较自由的推进。
+[Speaker 8]: 但是有一些 bot 是真正非常紧急的啊，
+[Speaker 8]: 就是就需要一个还是需要一个盯的这个密呃那个方式。
+[Speaker 8]: 对，
+[Speaker 0]: 嗯，
+[Speaker 0]: 鸭哥有没有问题。
+[Speaker 0]: 然后我去直播间问有人想看你的 soul，
+[Speaker 0]: 想看你的 but soul 可以看吗？
+[Speaker 8]: 呃，
+[Speaker 8]: 这个我看一下，
+[Speaker 0]: 我想一下那个鸭哥自己的同时也可以帮大家就是解读一下。
+[Speaker 0]: 我觉得今天讲的就是和就是我们直播间观众的水平吗，
+[Speaker 0]: 参差不齐，
+[Speaker 0]: 有的人就觉得哇好爽，
+[Speaker 0]: 听到了很很那个有的人就是说有有点听不懂。
+[Speaker 0]: 鸭哥，
+[Speaker 0]: 要不要给大家就是就是 paraphse 一下，
+[Speaker 0]: 然后提一下问题，
+[Speaker 2]: 我现在能看看到几个设计的基本原则。
+[Speaker 2]: 嗯，
+[Speaker 2]: 哼一大原则是尽量降低人和 but 的沟通成本以及决策的成本。
+[Speaker 2]: 那具体来看，
+[Speaker 2]: 我能看见两个手段。
+[Speaker 2]: 第一个手段是定时巡检，
+[Speaker 2]: 就以前可能要人记得我去聘这个人人要记得我去干件件事，
+[Speaker 2]: 现完全全从人的脑子中间移走了。
+[Speaker 2]: 由 but 每小时自动去干这些事情。
+[Speaker 2]: 第二件事情呢是 agent 和 agent，
+[Speaker 2]: 或者 but 和 but 之间可以直接沟通。
+[Speaker 2]: 比如我们的 release agent 发现了一个问题，
+[Speaker 2]: 他可以直接跟跟 draft ting，
+[Speaker 2]: 就是和你的 boat 说话，
+[Speaker 2]: 而不用先经过你，
+[Speaker 2]: 你再考给 boat，
+[Speaker 2]: 就这一步把人给移走了。
+[Speaker 2]: 那经过这两个手段之后，
+[Speaker 2]: 很多体力活就可以从我们的脑子里面移出去了。
+[Speaker 2]: 我们只要做最后的审批就可以了。
+[Speaker 2]: 这个是我目前看见的一个设计原则。
+[Speaker 8]: 嗯，
+[Speaker 8]: 哼你们呢？
+[Speaker 8]: 是的对，
+[Speaker 8]: 是的是的，
+[Speaker 8]: 就基本上呃能能就就就和人工作就是怎么撞到一个 team 的原理是一样的。
+[Speaker 8]: 就是说能够呃什么用人不疑疑疑不用，
+[Speaker 8]: 就是你相信信然，
+[Speaker 8]: 你用开开开始用 AI 或者用，
+[Speaker 8]: but 就要就是全新的相信他。
+[Speaker 8]: 然后呢啊就如果如果有什么理由没办法相信他的话，
+[Speaker 8]: 就找到那个理由，
+[Speaker 8]: 然后解决掉，
+[Speaker 8]: 然后之后就开始相信这个 AI。
+[Speaker 8]: 对啊，
+[Speaker 8]: 我可以给大家看一个呃，
+[Speaker 8]: 搜哦，
+[Speaker 8]: 我看一下。
+[Speaker 8]: 嗯，
+[Speaker 0]: 与此同时牙哥有什么其他的补充，
+[Speaker 0]: 也可以补充一下先。
+[Speaker 2]: 与此同时其实我有个问题啊，
+[Speaker 2]: 但是我我觉得可能再往后问一些比较好，
+[Speaker 0]: 你问吧，
+[Speaker 0]: 你问吧，
+[Speaker 0]: 你问吧。
+[Speaker 0]: 嗯，
+[Speaker 2]: 我的问题是我觉得产品哲学中间有一些矛盾的地方。
+[Speaker 2]: 举个例子啊，
+[Speaker 2]: 在我们刚才说的两点里面，
+[Speaker 2]: 非常强调的一点就是对细节的也不能说掩盖吧，
+[Speaker 2]: 就至少让人不要直接去接触各种技术细节而去消费由 but 产生的更加高层的直觉。
+[Speaker 2]: 这个是一个非常好的，
+[Speaker 2]: 我觉得是正确的设计原则。
+[Speaker 2]: 但与此同时，
+[Speaker 2]: 我们也看见，
+[Speaker 2]: 卡 ora 的一大特征是说，
+[Speaker 2]: 我必须要把底层的记录细节暴露出来。
+[Speaker 2]: 比如说 worktory worktory，
+[Speaker 2]: 它是一个特别底层的技术细节。
+[Speaker 2]: 但是卡卡就选择了说，
+[Speaker 2]: 我一定要把它作为一个一等公民，
+[Speaker 2]: 放在界面非常显眼的地方。
+[Speaker 2]: 至少从我的角度来看，
+[Speaker 2]: 我觉得这两二者之间似乎是矛盾的那为什么选了 orworktory 作为透明度的一个把它拎上来的一个东西，
+[Speaker 2]: 而把其他的东西给它按下去了呢？
+[Speaker 8]: 第二个嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 这是好问题。
+[Speaker 8]: 其实这也是这是 worker 本身的一个演化的经历。
+[Speaker 8]: 其实如果你看 worker 的最最开始的版本，
+[Speaker 8]: 它是一个 work 完全 wortree based。
+[Speaker 8]: 因为当时那是最好的，
+[Speaker 8]: 就是能够跑并行 AI 的一一种方式吧。
+[Speaker 8]: 啊，
+[Speaker 8]: 然后呢 bot 其实是我们一个月之前加的功能。
+[Speaker 8]: 呃，
+[Speaker 8]: 就就像我之前说的，
+[Speaker 8]: 我们的产品呃，
+[Speaker 8]: 可能公司的哲学就是说呃我们对方式它本身没有很多偏见。
+[Speaker 8]: 呃，
+[Speaker 8]: 也甚至你会看到我们同时支持大家很多的方式。
+[Speaker 8]: 呃，
+[Speaker 8]: 因为我们相信不你做不同的任务，
+[Speaker 8]: 就同一个人做不同的任务，
+[Speaker 8]: 或者呃一个公司，
+[Speaker 8]: 他不同的那个员工，
+[Speaker 8]: 可至不同公司，
+[Speaker 8]: 他的那个需求确实是会有一点不一样的。
+[Speaker 8]: 他的文上是 x 是有一点不一样的。
+[Speaker 8]: 我们可能就是采取就是怎么说比较好的几种方式，
+[Speaker 8]: 呃，
+[Speaker 8]: 几种比较好的英文叫 primitive 或者底底层逻辑。
+[Speaker 8]: 然后我们呃支持啊，
+[Speaker 8]: 其实很多用户现在包括我自己在某些天啊，
+[Speaker 8]: 我其实是把这个项目就是 world tree，
+[Speaker 8]: 完全给那个关掉的对。
+[Speaker 8]: 其实我呃很多时候我都没有看过，
+[Speaker 0]: 怎么怎么怎么把 worky 完全关掉？
+[Speaker 0]: 我现在只能去开一个，
+[Speaker 0]: 就是直接开一个东西，
+[Speaker 0]: 但是你这个功能可以直接关掉吗？
+[Speaker 8]: 呃，
+[Speaker 8]: 没办法直接关掉，
+[Speaker 8]: 那你可以折叠啊，
+[Speaker 8]: 但是是好好好的问题。
+[Speaker 8]: 因为确实我们现在听到好多人说，
+[Speaker 8]: 我已经很久没有看过 work tree 了。
+[Speaker 0]: 我们就是而且对我来说其实上手是个巨大的成本。
+[Speaker 0]: 就是嗯我我直接就是对我来说百分之九十的时候是在用 colde 这样的东西嘛。
+[Speaker 0]: 我对 work tree 这样的呃就架构是呃不了解的。
+[Speaker 0]: 所以说我要先学习是什么，
+[Speaker 0]: 然后才决定就是今天不听你说的话，
+[Speaker 0]: 我都不知道是不是我用错了这种感觉。
+[Speaker 0]: 对，
+[Speaker 0]: 所以说就是带来了极大的理解成本。
+[Speaker 8]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 其实我们还有一个新的，
+[Speaker 8]: 就是的我我觉得最好的就是 box 和 world tree 和这个 thread。
+[Speaker 8]: 我们新的概念叫 thread 跟你们，
+[Speaker 8]: 就是跟大家用的那个 codex 的那个就是单单条的对话，
+[Speaker 8]: 它非常相似。
+[Speaker 8]: 所以呢就是这三个，
+[Speaker 8]: 其实我们可以自由选择。
+[Speaker 8]: 我们现在 boss 是你可以把它关掉，
+[Speaker 8]: 完全关掉啊，
+[Speaker 8]: 我们会加就是你可把这个个 d ree 也可以完全关掉，
+[Speaker 8]: 然后或者把那个 thres 也可以完全关掉。
+[Speaker 8]: 就就是我们的三个三个概念吧，
+[Speaker 8]: 就 boss 他管理项目，
+[Speaker 8]: 然后每个项目里面有很多这种 threads，
+[Speaker 8]: 但是你可以就是随意选择，
+[Speaker 8]: 就是你要跟哪一个 level 啊，
+[Speaker 8]: 哪一个层级那个互动啊。
+[Speaker 0]: 对呃话说话说评论区已经吵起来了，
+[Speaker 0]: 就很多人说别别别，
+[Speaker 0]: 一定要保留 work tree。
+[Speaker 0]: 我们说的不是说要删掉，
+[Speaker 0]: 我们只是说就是增加一个可以把它隐藏的选项啊，
+[Speaker 8]: 可以隐藏的选项。
+[Speaker 8]: 对对对对对啊，
+[Speaker 8]: 其实因为你看到我其实因为我做各种非常不不同步多样的活嘛，
+[Speaker 8]: 然后我什么都干，
+[Speaker 8]: 然后基本上我我是各各种方式都会用。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 然后呢这右边呃，
+[Speaker 8]: 呃，
+[Speaker 8]: 所所以就是回答亚哥刚刚说的那个产品比较矛盾的那个。
+[Speaker 8]: 对，
+[Speaker 8]: 因为嗯我们就这叫选择性灵活性。
+[Speaker 8]: 对，
+[Speaker 8]: 包括我们我们组里也是一样，
+[Speaker 8]: 就是我们组里的 neal，
+[Speaker 8]: 他是一个他现在还用终端，
+[Speaker 8]: 所以他就是他能保证我们终端的体验也是非常的好。
+[Speaker 8]: 然后呢啊我是什么都混着用。
+[Speaker 8]: 然后我们呃我我们有一些 team，
+[Speaker 8]: 他就只用 chat UI 啊，
+[Speaker 8]: 有些人只用 boss，
+[Speaker 8]: 所以就一个我觉得我们 team 还是蛮就是折射出就是一一一个真正的一个大一点的公司。
+[Speaker 8]: 其实你去呃我是他们不同我们组持大家的工工具的，
+[Speaker 8]: 或者是各种工作方式，
+[Speaker 8]: 还是比较呃各式各样的。
+[Speaker 0]: 我我在这儿就觉得有一个东西，
+[Speaker 0]: 我想稍稍就是延伸去讲一下，
+[Speaker 0]: 然后也想邀请曲凯来，
+[Speaker 0]: 一起讨论一下。
+[Speaker 0]: 就是这种你刚刚说了一个关键词，
+[Speaker 0]: 选择性灵活性这个词有点绕。
+[Speaker 0]: 但是大概什么意思呢？
+[Speaker 0]: 就是自己的身段特别柔软，
+[Speaker 0]: 因为做工具的人就身段特别柔软，
+[Speaker 0]: 自己没有一个说这是正确的方式，
+[Speaker 0]: 然后强调一起所有人。
+[Speaker 0]: 大家如果大家每个人觉得自己的工作方式，
+[Speaker 0]: 特别觉得呃就是有有有有有这个 opinion。
+[Speaker 0]: 就是有有观点的话，
+[Speaker 0]: 可能你在评论区也看到了，
+[Speaker 0]: 就是有的人是什么时候 worktree。
+[Speaker 0]: 然后有的人是说不要 work tree，
+[Speaker 0]: 有的人说一定要要 worktree，
+[Speaker 0]: 对吧？
+[Speaker 0]: 就是大家的感觉是不一样的。
+[Speaker 0]: 那这个时候作为一个这个工具产品，
+[Speaker 0]: 你既要能适配所有人的需求。
+[Speaker 0]: 同时你要是又是一个有自己有个性的，
+[Speaker 0]: 或者说自己有观点的东西，
+[Speaker 0]: 呃，
+[Speaker 0]: 就会比较难。
+[Speaker 0]: 呃，
+[Speaker 0]: 我我的体验呢是反而是我在国内工作的时候，
+[Speaker 0]: 会觉得国内的这个产品到最后都长成一个样子啊。
+[Speaker 0]: 就是你打开携程，
+[Speaker 0]: 打开这个美团什么东西，
+[Speaker 0]: 你看几乎没没区别。
+[Speaker 0]: 呃，
+[Speaker 0]: 但是美国的这些产品呢呃就感觉反正就是每个人最后会发展出来自己不同个性。
+[Speaker 0]: 所以说我这个时候想邀请就是呃就是去开帮我们看看你觉得是为什么。
+[Speaker 0]: 然后晶晶，
+[Speaker 0]: 你觉得就是你的这个选择性灵活性，
+[Speaker 0]: 就是我们希望通过这个对话吧，
+[Speaker 0]: 不一定能得到答案，
+[Speaker 0]: 但是希望给大家一些信息，
+[Speaker 0]: 就是呃这怎么回事呢？
+[Speaker 0]: 呢就是这个选择性灵活性，
+[Speaker 0]: 你是个什么东西呢？
+[Speaker 8]: 嗯，
+[Speaker 6]: 哼对，
+[Speaker 6]: 那我我我先讲一下我的看法啊，
+[Speaker 6]: 对我觉得这个是一个很好的观察啊，
+[Speaker 6]: 就是呃国内我觉得很多时候大家去追求的是那个最大公约数啊，
+[Speaker 6]: 就是我希望做一个产品，
+[Speaker 6]: 让最广泛的人群都能用起来。
+[Speaker 6]: 呃，
+[Speaker 6]: 它的潜在的问题就是每个人都觉得这不是给我做的啊，
+[Speaker 6]: 就是它不是一个特别 sharp 的一个切入点啊。
+[Speaker 6]: 我觉得我我自己的观察是美国的产品，
+[Speaker 6]: 很多时候它是从自身需求出发。
+[Speaker 6]: 然后他打一个可能先是一个很小众的人群，
+[Speaker 6]: 然后很务实。
+[Speaker 6]: 就是我 deliver 这个东西，
+[Speaker 6]: 重点是他能做什么，
+[Speaker 6]: 而不是他看起来长什么样子，
+[Speaker 6]: 或者 PR 起来长什么样子。
+[Speaker 6]: 嗯，
+[Speaker 6]: 这个是我觉得可能的一个原因。
+[Speaker 8]: 嗯，
+[Speaker 8]: 我呃我倒没有我想一下啊，
+[Speaker 8]: 嗯我我觉得可能还还是跟之可可能跟之前的那个嗯我我觉得可能跟两个地区用户的付费习惯不一样吧。
+[Speaker 8]: 可能就是嗯特特别是从企业的工具来说，
+[Speaker 8]: 这边的企业还蛮蛮愿意为就是一个比较特殊功能功能的一个工具付费吧。
+[Speaker 8]: 嗯，
+[Speaker 8]: 然后呢呃因为我我因为我没有在国内作为做做过什么企业的，
+[Speaker 8]: 就是采购吧，
+[Speaker 8]: 我也不是说完全清楚。
+[Speaker 8]: 但我这边之前可能会看到说，
+[Speaker 8]: 呃，
+[Speaker 8]: 在国内就是企业的就是采购难度会比就是通过采购的难度会比在美国大很多啊，
+[Speaker 8]: 所以可能就是如果你的那个功能做的太太小了，
+[Speaker 8]: 或者是太专一的，
+[Speaker 8]: 可能那个他的那个采购员还是采购部门，
+[Speaker 8]: 会觉得那我们干脆自己做一个好了。
+[Speaker 8]: 嗯，
+[Speaker 8]: 对啊，
+[Speaker 8]: 所以可可能是因为这个购买的那个消费端，
+[Speaker 8]: 它的那个影响了，
+[Speaker 8]: 就是最后那个 build der，
+[Speaker 8]: 它 d der 的西不一样。
+[Speaker 6]: 对对嗯对，
+[Speaker 6]: 然后我我在我看这个问题啊。
+[Speaker 6]: 对，
+[Speaker 6]: 他在忙。
+[Speaker 6]: 可能我在补充一个问题啊，
+[Speaker 6]: 我我其实刚才就一直很好奇的，
+[Speaker 6]: 就是你你一上来最开始的时候，
+[Speaker 6]: 你其实讲的说你从四百个 agent 现在到了一百个，
+[Speaker 6]: 对吧？
+[Speaker 6]: 然后而后面你好像又画了个线，
+[Speaker 6]: 是说可能会再回到四百是吗？
+[Speaker 6]: 往那个图上写。
+[Speaker 6]: 是的是的对，
+[Speaker 6]: 是的。
+[Speaker 6]: 所以我我想问的也是跟这个相关的。
+[Speaker 6]: 就是你觉得未来大家就我再补充一个信息，
+[Speaker 6]: 就是我这两天刚看到一个报道说 YC 现在里面的 solo founder 是特别多的。
+[Speaker 6]: 这个以前其实是他们是反对 solo founder，
+[Speaker 6]: 所以你觉得未来到底一个公司应该是几个人，
+[Speaker 6]: 然后大家是每个人要怎么用这些 agency？
+[Speaker 6]: 嗯，
+[Speaker 8]: 对呃，
+[Speaker 8]: 其实哎这个蛮有意思的。
+[Speaker 8]: 我觉得 YC 也是在一个 YC，
+[Speaker 8]: 在一个这种曲线的那个呃过程中，
+[Speaker 8]: 呃，
+[Speaker 8]: 也我我觉得未来还是会回到呃人越多越好。
+[Speaker 8]: 对啊，
+[Speaker 8]: 因为这是上次上次跟那个例正那个采访也说了，
+[Speaker 8]: 我还比较我我其实挺看好人类的。
+[Speaker 8]: 呃，
+[Speaker 8]: 我我就是嗯为为为什么呢？
+[Speaker 8]: 因为嗯就是就是出呃我我们当然觉得 AI 能帮我们替代很多就是比较繁琐的一些事情。
+[Speaker 8]: 比如说我们刚才那个 release bot 啊，
+[Speaker 8]: 还有我们的一些 UI 呃，
+[Speaker 8]: 那个 enterone test 就是都有。
+[Speaker 8]: but 帮我们解决决后后及这种数据处呃量处理比较大的这种啊，
+[Speaker 8]: 但是我觉得嗯他他就能给我们足够多的空间来人做那种更加创新的一些呃决定。
+[Speaker 8]: 以及就是说就回到我刚才那个 one 杭，
+[Speaker 8]: 就 x 最重要的就是做做做好决定啊，
+[Speaker 8]: 我觉人人的这种呃怎么说灵活性对人的灵活性以及人的创造性啊，
+[Speaker 8]: 以及人人与 AI，
+[Speaker 8]: 它智力毕竟是不同的。
+[Speaker 8]: 呃，
+[Speaker 8]: 我我觉得 AI 很智力很高，
+[Speaker 8]: 但是人人的智力可能说不不一样的维度吧。
+[Speaker 8]: 呃就说未来还是需要很多人来就给给那个其他人和 AI 指明方向。
+[Speaker 8]: 所以我觉得呃在可能有现在是处于有一部分人通过 AI 有一部分公司，
+[Speaker 8]: 然后呢他可能是有走在了前面，
+[Speaker 8]: 以至于他觉得呃那那我可能少一些人，
+[Speaker 8]: 然后呢我我我都能达到同样的我的效果呢，
+[Speaker 8]: 我就少一些。
+[Speaker 8]: 但是后来就是跟那种嗯怎么说呃，
+[Speaker 8]: 跑步机还是什么原理一样的，
+[Speaker 8]: 就是后来大家都都在同一条传送带上，
+[Speaker 8]: 大家都越跑越快，
+[Speaker 8]: 所以对你的期待又很高。
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以你又回到了就是说哎我发现我又又又得跟大家一起对比，
+[Speaker 8]: 我就是呃竞争的时代，
+[Speaker 8]: 然后我又得需要很多人来管理这些 AI。
+[Speaker 8]: 所以其实我我包括看 YC，
+[Speaker 8]: 我也会我会发现其实 YC 在经历了一个 solo founder 呃撑场子的一个时代，
+[Speaker 8]: 现在又回到了还是要看一个就是就是放 founding team，
+[Speaker 8]: 就是呃就是人够不够多多，
+[Speaker 8]: 以及他们产就是能不能有人去做 sales，
+[Speaker 8]: 能不能有人去做 marketing。
+[Speaker 8]: 然后有有人就是专心 build，
+[Speaker 8]: 基本上跟就是没有 AI 之前的那种结构啊差不多了。
+[Speaker 8]: 对，
+[Speaker 6]: 怎么样立阵，
+[Speaker 6]: 这你。
+[Speaker 0]: 嗯，
+[Speaker 0]: 好呀好呀，
+[Speaker 0]: 那我们继续，
+[Speaker 0]: 就是那咱们你你的一天我们可以稍稍快一点的。
+[Speaker 0]: 再过一下，
+[Speaker 0]: 就是刚刚我们讲到了，
+[Speaker 0]: 你把这些东西就是收到了收到了海量的需求，
+[Speaker 0]: 然后把它排可能几个 p 零大家做掉。
+[Speaker 0]: 然后几百个 p 一呢，
+[Speaker 0]: 大家看着做之后呢，
+[Speaker 0]: 会有这个 release。
+[Speaker 0]: but 然后去按照就是你设计事先设计好的人和 AI 的分工，
+[Speaker 0]: 去把这些东西给这个发布。
+[Speaker 0]: 呃，
+[Speaker 0]: 接接下来的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 接下来的话我呃我想一下呃，
+[Speaker 8]: 我会做很多不同的事情吧。
+[Speaker 8]: 然后呢嗯我可以分享一下，
+[Speaker 8]: 刚才说有人说要看，
+[Speaker 8]: 想看那个嗯怎么说，
+[Speaker 8]: so 对，
+[Speaker 8]: so 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 这是一个嗯，
+[Speaker 8]: 这个是一个。
+[Speaker 8]: so 其实这我想说，
+[Speaker 8]: 这是我第一天看他，
+[Speaker 8]: 我一般都是跟他在那个对话里面，
+[Speaker 8]: 就是以及他自己那个每天那个 dredream 的时候啊，
+[Speaker 8]: 对，
+[Speaker 8]: 然后基本上就是这个是做那个 UIUX 的 designed 啊。
+[Speaker 8]: 我我知道大家的很多反馈是我们 UIU 做的不够好，
+[Speaker 8]: 确实是以前不够好。
+[Speaker 8]: 以前没有以前没有这个报 t，
+[Speaker 8]: 这个是最近有的差不不多了。
+[Speaker 8]: 对对对，
+[Speaker 8]: 所以之后的很多 URUX 会好很多。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 这个 URUX 八它呃基本上你可以看到就是 HTMLHTL 出现了很多次，
+[Speaker 8]: 然后呢嗯能大一点。
+[Speaker 1]: 嗯，
+[Speaker 8]: 呃然后还还有一个比比较重要的，
+[Speaker 8]: 就是我一般跟 AI 就说呃我我不相信他提出的一种方案，
+[Speaker 8]: 就是说一一般来说不管是 UIUX 也好，
+[Speaker 8]: 哪怕是后端啊是做什么事都好啊，
+[Speaker 8]: 必须得有几种方案。
+[Speaker 8]: 然后他得告诉我，
+[Speaker 8]: 就是为什么你要最后选的那个方案。
+[Speaker 8]: 如果因为他不告诉我这几种方案，
+[Speaker 8]: 我就没有信心。
+[Speaker 8]: 就是说他真正的做了一个非常全的那种收集吧。
+[Speaker 8]: 我觉得这是我个人就是绝对不能让步的一件事事。
+[Speaker 8]: 就是说个人也好啊，
+[Speaker 8]: 跟跟我们组员也好好。
+[Speaker 8]: 就是每次呃有人提出一个这个就是哎我们要不要这么做？
+[Speaker 8]: 我说哎那那你得告诉我有没有其他方法做，
+[Speaker 8]: 为什么你最后选了这一个。
+[Speaker 0]: 嗯，
+[Speaker 0]: 对，
+[Speaker 0]: 有个 why。
+[Speaker 8]: 对对对好。
+[Speaker 0]: 嗯，
+[Speaker 0]: 我我我稍微说一下，
+[Speaker 0]: 就是小红书上说大家有没有就是管没管小红书评论有的，
+[Speaker 0]: 我一直在看，
+[Speaker 0]: 然后有有相关问题会问的。
+[Speaker 0]: 然后有其他的同学会说，
+[Speaker 0]: 就是呃这次聊的大家会觉得就是那个奥斯曼不清晰，
+[Speaker 0]: 我也说一下，
+[Speaker 0]: 因为心经是很忙很忙的。
+[Speaker 0]: 你看到他每天要做多少事情，
+[Speaker 0]: 就是他产品他有更多的时间，
+[Speaker 0]: 他产品可以花十倍的时间去做。
+[Speaker 0]: 我们能请到他也是占用了他的一个非常宝贵的时间。
+[Speaker 0]: 如果说大家觉得就是回头想要一个更就是呃 organize 什么？
+[Speaker 0]: 更更更更有结构的或者更清晰的梳理的话，
+[Speaker 0]: 我们也会发到这个创业型学院里边。
+[Speaker 0]: 我们今天是希望用这个经济有限的有限的时间给我们回答更多的重要的问题。
+[Speaker 0]: 然后如果大家一时觉得啊就是哦还没有听懂，
+[Speaker 0]: 或者说是觉得这个东西要缺乏一些上下文。
+[Speaker 0]: 我我们回头把这些东西补补上，
+[Speaker 0]: 然后会给大家来一些更多的解读。
+[Speaker 0]: 所以说大家放心，
+[Speaker 0]: 到时候会去看那个呃就是回放和解读的话，
+[Speaker 0]: 就会看懂更多的东西。
+[Speaker 0]: 但是我可以跟大家说，
+[Speaker 0]: 就是们们个人和就是大家如果在评论区里面去看的话，
+[Speaker 0]: 会看到很多人是看到了他们想看看的东西。
+[Speaker 0]: 只不过家如果想看看东东是是不一样的，
+[Speaker 0]: 所以说不可能就是今天这直直满满足一个就是每一个人的就是从头到尾的需求。
+[Speaker 8]: 嗯，
+[Speaker 8]: 不好不好意思，
+[Speaker 0]: 大家没没没没有很好啊啊你我们再打开你的那个，
+[Speaker 0]: 就是你你给大家准备的那个奥特兰，
+[Speaker 0]: 看看你有什么还就是就是提前准备的想跟大家分享的东西。
+[Speaker 8]: 好呀。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 我看一下是在 ok 再分享一下屏幕。
+[Speaker 0]: 然后我还是想请鸭哥也从呃就是你你你先分享，
+[Speaker 0]: 你先分享完了以后呢，
+[Speaker 0]: 我想请鸭哥就是帮大家再进行一个 country x 的这个讨论论。
+[Speaker 0]: 然后这个讨论我觉得对大家来说可能是最重要的一个话题。
+[Speaker 0]: 就是这底什么是刚刚说的是 decision 和怎么成为一个和你看到的这些人和呃，
+[Speaker 0]: 就是他们是一些什么样的特质，
+[Speaker 0]: 他们出现在什么样公里边边，
+[Speaker 0]: 呃，
+[Speaker 0]: 然后他每天的时间是怎么花的等等等等啊。
+[Speaker 0]: 然后因为因为其实我和亚哥今天干的就是这件事吧，
+[Speaker 0]: 就就培培大大成成为这 hung x。
+[Speaker 0]: 所以说我们特别希望就是在这里边多做一些呃，
+[Speaker 0]: 就是尤其包括硅谷的一些像你身边的 founder 朋友啊，
+[Speaker 0]: 或者说是一些其他的人，
+[Speaker 0]: 他们是怎么识别的。
+[Speaker 0]: 就是他们看到了什么样的特质，
+[Speaker 0]: 会觉得这个人很厉害。
+[Speaker 0]: 我特别想招过来，
+[Speaker 0]: 我特别想花一两万元把他招过来。
+[Speaker 0]: 这可能是很多人感兴趣的话题。
+[Speaker 4]: 嗯，
+[Speaker 8]: 好行好嘞，
+[Speaker 8]: 啊那那就先那我就先就是呃非常快速的过一下今天呃准备的内容啊。
+[Speaker 8]: 第一就是大家刚才回答了四百个 agent，
+[Speaker 8]: 就是说我们现在又回到了从四百又回到一百个，
+[Speaker 8]: 然后现在正处于一个 train 这个 boat 的时间。
+[Speaker 8]: 如果我们把 boat 相当于让他的理解，
+[Speaker 8]: 我们想要干的事情，
+[Speaker 8]: 干的更好的，
+[Speaker 8]: 我们相信他能够到就就管管理更多的 enent 的那个呃就是一月份我们的目标。
+[Speaker 8]: 然后呢呃第二个第二个想说就是我们就是工作的流程是呃就就你可能刚刚大家就是比较碎片化的看到了我呃又用 bout，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我就是比较集中的一些活，
+[Speaker 8]: 我也会用那个 work space 和 work tree 啊。
+[Speaker 8]: 然后呢同时我们的那个 work 呃会会从各个地方出发。
+[Speaker 8]: 比如说我在 slack，
+[Speaker 8]: 我我们经常会在 slack 里面就 tag 一个 bot，
+[Speaker 8]: 他就开始干活了。
+[Speaker 8]: 呃，
+[Speaker 8]: 然后呢我有时候也会就是呃用语音来干活，
+[Speaker 8]: 我我我个人还特别喜欢，
+[Speaker 8]: 就是就是一个 comon e，
+[Speaker 8]: 然后就语语音让他呃给我。
+[Speaker 8]: 比如说我可以说嗯 give me HTML 啊，
+[Speaker 8]: file that explains，
+[Speaker 8]: you know what happened in the entire PR。
+[Speaker 8]: it must be very clearly like visual indicator of the whole design as well as what user will visually see。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 基本上我们派活就很快的这样一个嗯，
+[Speaker 8]: 然后呢第三个当时想讲的就是怎么来 review 这个 AI 的 up。
+[Speaker 8]: 可能大刚刚大家也看到了一些，
+[Speaker 8]: 一个是从从这个 activity center 里面 review 啊，
+[Speaker 8]: 然后呢一个是让 AI 它本身 review 啊。
+[Speaker 8]: 另外一个我我可能当刚才没有呃，
+[Speaker 8]: 就是没有展示到的，
+[Speaker 8]: 我看一下这个能不能分享就是嗯嗯对呃我们还会有一些就是有 UI 的 review skill，
+[Speaker 8]: 就是就是我们整个 team 分享的。
+[Speaker 8]: 呃，
+[Speaker 8]: 因为大家最近对我们的 UI 反馈很多嘛。
+[Speaker 8]: 然后我们就比如说有呃有一天我会给一个 AI 一个 prompt，
+[Speaker 8]: 就说哎大家说我们的那个 UI 不够精致等等等等。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 你们能不能帮我们看一个区域，
+[Speaker 8]: 就说比如说我们那个 bot 呃 UI 不够精致，
+[Speaker 8]: 然后呢你就想办法让他变得更精致，
+[Speaker 8]: 然后呢他就会然后把你的结果给我们一个这种汇总，
+[Speaker 8]: 然后我可以就啊直接在上面就是怎么说那个呃标注我的决定。
+[Speaker 8]: 好，
+[Speaker 8]: 然后呢他他会让我很直观的看到，
+[Speaker 8]: 哎，
+[Speaker 8]: 这个是不是更好？
+[Speaker 8]: 哎，
+[Speaker 8]: 其实也想听听评论区，
+[Speaker 8]: 大家觉得这是更好吗？
+[Speaker 8]: 还是不是更好？
+[Speaker 0]: 大家评论区里边可以打打字啊，
+[Speaker 0]: 就是觉得这个功能怎么样，
+[Speaker 0]: 而且我觉得他有点哦，
+[Speaker 0]: 对对，
+[Speaker 0]: 这就是你们呃一方插一方的功能还是三方插件啊，
+[Speaker 8]: 第一方的功能，
+[Speaker 0]: 一方功能。
+[Speaker 8]: 对啊对，
+[Speaker 8]: 这然后我们有时候开就是组里开会的时候，
+[Speaker 8]: 我们也会就是让这个我们就会一起来过一下这个 AI 做的 proposal。
+[Speaker 8]: 因为很多时候他不一定是好的啊，
+[Speaker 8]: 然后呢我们啊这个我觉得可太不好了吧啊。
+[Speaker 8]: 对，
+[Speaker 8]: 这个就直接呃 skip。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢这就是我们 review 的一种方式吧。
+[Speaker 8]: 就大家可以比较呃有创意，
+[Speaker 8]: 就是一些我相信就是呃呃可可能不管前端后端都都有一一种，
+[Speaker 8]: 就是能让他很直观的就是呃可能人还是一个视视觉的一动动物。
+[Speaker 8]: 就说呃后端的话可以就是 review 他的那个 architecture 嗯等等的然。
+[Speaker 8]: 然后前端的话就这种 UI 的 review 方式啊，
+[Speaker 8]: 我们还就是会用蛮多这种的方式。
+[Speaker 8]: 好，
+[Speaker 8]: 然后呢嗯啊最后一个就是这就是我本来计划的最后一个内容。
+[Speaker 8]: 就是呃大家很好奇，
+[Speaker 8]: 就这么让 AI 狂奔的话，
+[Speaker 8]: 那个 token 和 machine 怎么解决的话，
+[Speaker 8]: 嗯，
+[Speaker 8]: token 的话我们就是是有各种不同的 subscription 啊，
+[Speaker 8]: 具体就嗯我就不用说多少个了，
+[Speaker 8]: 反正我们就是有有超级多的不同的 subscription 啊，
+[Speaker 8]: 每个 subscription 也是如果在允许的情况下啊，
+[Speaker 8]: 尽量的多啊。
+[Speaker 8]: 因为嗯因为如果你有足够多的 subscription，
+[Speaker 8]: 基本上就相当于你的 API cost，
+[Speaker 8]: 每个月都是就是至至少是几万美元的 API cost。
+[Speaker 8]: 就是一个可能是就像刚才说最大杠杆的一个一个东西。
+[Speaker 8]: 然后呢，
+[Speaker 8]: oker 有那个自动切换，
+[Speaker 8]: 就是当你的那个 subscription 一个用完了，
+[Speaker 8]: 它会切换到另外一个。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我们还要再加了一个，
+[Speaker 8]: 就是说可以在两个不同的 subscription 切换。
+[Speaker 8]: 比如说 code x 用完了，
+[Speaker 8]: 它就可以切换到那个 coar code 啊，
+[Speaker 8]: 这这个还挺重要的。
+[Speaker 8]: 因为我们其实在没有这个自动切换的那个 subscription 之前，
+[Speaker 8]: 我的 boat 它基本上每天都会可能每一两个小时还会挂一次挂了。
+[Speaker 8]: 然后我要手动去切换，
+[Speaker 8]: 然后手动切换完了，
+[Speaker 8]: 我给他说哎，
+[Speaker 8]: 继续继续。
+[Speaker 8]: 那现在就是毫无感觉，
+[Speaker 8]: 它就一直自己的在那里动。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢呃第二个就说那个呃如果跑有时候跑的那个 boss 比较多，
+[Speaker 8]: 特别是呃它会进行一些什么呃 type script server 啊啊或者 doarker server，
+[Speaker 8]: 呃，
+[Speaker 8]: 它会就是让整个机器的机器来。
+[Speaker 8]: 然后我一般啊你可以看到我我有几台机器连连接在一起的后呢，
+[Speaker 8]: 我们社区还有人做做一个非非常好插插件，
+[Speaker 8]: 就是能让你看你的那个每每个不同的远程的机器的那个随时的内存啊等等的啊。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以我就会跟 AI 说，
+[Speaker 8]: 就是你会你要监监测那个呃机器的那个怎么说它的呃 CPU 和内存啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 看看情况，
+[Speaker 8]: 你就把呃就是每个 worker about 它的那个 worker，
+[Speaker 8]: 它其实是可以在任意一台就是你相连的机器。
+[Speaker 8]: 然后那个 boat 我就说你监测它，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 你你的那个 o worker，
+[Speaker 8]: 你就把它拍在那个内存，
+[Speaker 8]: 没有那么紧张的那台机器上面，
+[Speaker 8]: 内存和 CPU。
+[Speaker 8]: 对啊，
+[Speaker 0]: 哎话说我们这儿我发现有还有三分钟，
+[Speaker 0]: 但是我想问可不可以拖个堂啊？
+[Speaker 0]: 因为应该还有不少问题，
+[Speaker 0]: 包括刚刚说的这个 hundred x engineer，
+[Speaker 0]: 然后曲凯这边还有一些就是创业啊和这个公司发展，
+[Speaker 0]: 或者说是就是 AI 趋势。
+[Speaker 0]: 然后观众有有些一些问题，
+[Speaker 0]: 我们拖个三十分钟。
+[Speaker 0]: 可以啊，
+[Speaker 0]: 太好了。
+[Speaker 0]: 好，
+[Speaker 0]: 可以谢。
+[Speaker 0]: 因为知道你这这时间间好，
+[Speaker 0]: 继续继续好好，
+[Speaker 0]: 同时你家哥也欢迎随时啊行行好。
+[Speaker 8]: 呃，
+[Speaker 8]: 最后一个就是说呃可可能还还有一个非常重要的，
+[Speaker 8]: 就说即使有这么多 token 和 machine，
+[Speaker 8]: 呃，
+[Speaker 8]: 也我觉得就是项目本身也要就是代码要进行一些优化，
+[Speaker 8]: 才能不浪费这些。
+[Speaker 8]: 比如说我们呃我们就啊怎么说，
+[Speaker 8]: 我们会不停的删那个 tests。
+[Speaker 8]: 呃，
+[Speaker 8]: AI 他特别喜欢加 test，
+[Speaker 8]: 但是就是有有人做了一个那个呃 email，
+[Speaker 8]: 就是说大大部分加的 test，
+[Speaker 8]: 它其实并没有任何作用。
+[Speaker 8]: 所以我们就我我们有一个 boat，
+[Speaker 8]: 它的它的功能不是加 test，
+[Speaker 8]: 它的功能是 shine text。
+[Speaker 8]: 因因为就是每个 PRAI 它自自然而然，
+[Speaker 8]: 它就会加很多 test。
+[Speaker 8]: 就是其实我们告诉他不要加，
+[Speaker 8]: 他也会加，
+[Speaker 8]: 然后呢就有有个单独的 shine test 啊，
+[Speaker 8]: 以及呢我们把我们的 lintest 就呃换成了那个呃呃那个 OX。
+[Speaker 8]: link 现在就 llink 的话也会快很多。
+[Speaker 8]: 然后它相对对你的那个机器的那个怎么说内内存啊等等的压力都会少很多啊。
+[Speaker 8]: 所以就是嗯呃就是定期呃，
+[Speaker 8]: 就我看那个 potato to 就土豆姐它也有很多那个 prompt，
+[Speaker 8]: 就帮你定期就是检查一下你的项目是不是有多余的 agents 到 MD，
+[Speaker 8]: 呃，
+[Speaker 8]: 多余的各种各样的 MD，
+[Speaker 8]: 以及你你本身跑的那些是不是啊 scriplarge script 就是并不需要的这些都会呃就是损失就是是的，
+[Speaker 8]: 就损失 sur subscription 或者你的那个 machine 的 time。
+[Speaker 8]: 对，
+[Speaker 0]: 嗯，
+[Speaker 0]: 我我我是用鸭哥的那个就是 context infrastructure 的第二课，
+[Speaker 0]: 它里边有很多就是教大家怎么样去系统性的总结。
+[Speaker 0]: 你要做的东西，
+[Speaker 0]: 然后删掉不该有的东西。
+[Speaker 0]: 我自己的一个痛苦经历是我那个问问例证嘛。
+[Speaker 0]: 然后总共花了可能不到两百美元，
+[Speaker 0]: 其中一百多美元是他一次 test，
+[Speaker 0]: 然后花掉的就是所有用户加起来用了不到一百美元，
+[Speaker 0]: 然后剩下的他一次 test 用了一百，
+[Speaker 0]: 所以说这个很重要。
+[Speaker 0]: 然后我刚刚看到评论区好多的问题啊，
+[Speaker 0]: 就是其中你在展示控制 remote computer 的时候，
+[Speaker 0]: 评论区说啊，
+[Speaker 0]: 原来还有这个功能。
+[Speaker 0]: 然后这个自动切换 subscription 的时候，
+[Speaker 0]: 评论区发出说爱好这个功能。
+[Speaker 0]: 那从你这个创神的角度来说的话，
+[Speaker 0]: 你如果说给大家说几个你觉得 worka 很重要。
+[Speaker 0]: 但是可能很多第一次的用户不知道的功能的话，
+[Speaker 0]: 比如说刚才那个控制控制控制电脑的，
+[Speaker 0]: 我觉得其实就是一个呃其中之一。
+[Speaker 0]: 你给大家讲几个功能呗。
+[Speaker 8]: 哦，
+[Speaker 8]: 行，
+[Speaker 8]: 呃，
+[Speaker 8]: 我分享一下屏幕。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 可能第一个就是说呃大家在看到呃，
+[Speaker 8]: 我我们有一个插件 store，
+[Speaker 8]: 可能现在大家已经知道了，
+[Speaker 8]: 就是插件 store 里面可以找到很多很好的呃就是设设设来来来来，
+[Speaker 0]: 你说几个你喜欢的插件啊，
+[Speaker 8]: 我主题我特别喜欢主题，
+[Speaker 8]: 我每天就是会就是尝试不同的主题吧。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 还有就是语言就是啊这个当然可能编程的可能会用的比较多，
+[Speaker 8]: 然后呢呃你可看到语言在不同的不停的完善。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 这个有很多就是远程虚拟机的这个，
+[Speaker 8]: 然后比如说 install box 他们也比较火，
+[Speaker 8]: 就是呃这个功能可能大家不知道。
+[Speaker 8]: 就是啊你如果用 orka 新增一个那个主机，
+[Speaker 8]: 就是新新建一个工作数啊，
+[Speaker 8]: 你是可以添加就是嗯不仅是这种远程的电脑，
+[Speaker 8]: 你其实可以添加一个远程的云服务器。
+[Speaker 8]: 对，
+[Speaker 8]: 然后这种远程的云服务器的话，
+[Speaker 8]: 你你呃你你我没有，
+[Speaker 8]: 我们现在没有我们自己的云服务器，
+[Speaker 8]: 所以你就可以从这种啊怎么说远程的各种虚拟机的这种提供商，
+[Speaker 8]: 他们都呃写了他们自己的就是跟 orka 能衔接的比较好的一个呃 recipe。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 你说他这个插件，
+[Speaker 8]: 你你得有一个他们的那种啊，
+[Speaker 8]: 怎么说账号，
+[Speaker 8]: 然后你就可以在 orka 里面的每一个就是每一个 work tree 都可以跑在一个不同的云云云机器上。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 你你完了之后的一个云机器，
+[Speaker 8]: 它可以自动关闭。
+[Speaker 8]: 对啊，
+[Speaker 8]: 我觉得这个是一个非常非常怎么说呃，
+[Speaker 8]: 更更高阶的一个用法吧。
+[Speaker 8]: 对，
+[Speaker 8]: 就我们蛮蛮多 enterprise 呃，
+[Speaker 8]: 企业的用户，
+[Speaker 8]: 他们是这样用的。
+[Speaker 8]: 因为他们有他们自己企业内部的那个呃云机器没有没有嗯，
+[Speaker 0]: 还有没有，
+[Speaker 0]: 或者就是嗯介绍完了以后，
+[Speaker 0]: 我们可以直接到那个 hundred x engineer 的话题。
+[Speaker 8]: 行，
+[Speaker 8]: 我看还有一个应该是我想找视频编辑。
+[Speaker 8]: 就是说这里其实有很多视频编辑的小插件，
+[Speaker 8]: 我我觉得还蛮惊喜的，
+[Speaker 8]: 我非常推荐大家去看一下。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 其他的功能就是对呃，
+[Speaker 8]: 一定要一定要用我们的这个账户管理和切换，
+[Speaker 8]: 真的特别好用。
+[Speaker 8]: 就是说呃我觉得有有它之后，
+[Speaker 8]: 你呃给有有一种，
+[Speaker 8]: 你实现了 AI 那个自由的错觉吧。
+[Speaker 8]: 对，
+[Speaker 8]: 还有一个比较好用的东西，
+[Speaker 8]: 就是那个呃 worker 的那个 artifacts，
+[Speaker 8]: 就是我可以看一下是哪个对，
+[Speaker 8]: artifax。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 这这个就是你你可以在那个嗯设置里面搜索，
+[Speaker 8]: 然后它就相当于呃我我知道 clore 它本身有 RT facx，
+[Speaker 8]: 但是呢需要就是你的 t mate，
+[Speaker 8]: 他也是那个可有一个的账号。
+[Speaker 8]: 如果你的那个组员啊或者你想分享的人没有这个账号的话啊，
+[Speaker 8]: 你可以试下那个 clouorker 的这个就是直接直接给他分享链接。
+[Speaker 8]: 他就可以看到你的那个嗯嗯分享的这个 HTL，
+[Speaker 8]: 就对我们组之间的就组员之间的协作还挺方便的对行，
+[Speaker 8]: 嗯，
+[Speaker 8]: 我觉得差不多就这些吧。
+[Speaker 8]: 大家可能呃如果如果大家想看的更多，
+[Speaker 8]: 就去那个设置里面其实有很多嗯各种各样的功能。
+[Speaker 8]: 比如说呃其实是我看到浏览器也比较好，
+[Speaker 8]: 浏览器是可以有那个啊我看一下。
+[Speaker 8]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 你可以自带你的那个 chrome 的插件。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 如果你要做 UI 设计的话，
+[Speaker 8]: 你你的那个不管是 local host 还是你的远程的网站上，
+[Speaker 8]: 你都可以就是直接抓取这个元素元素，
+[Speaker 8]: 然后给 AI 啊。
+[Speaker 8]: 然后并且你可以在那个这个上面绘图，
+[Speaker 8]: 然后绘完了之后，
+[Speaker 8]: 同样的你就给 AI 啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我们还有一个视频的标注功能，
+[Speaker 8]: 然后有就是在你跟那个在 chat 里面，
+[Speaker 8]: 如果你那个 AI 有一个视频，
+[Speaker 8]: 你可以直接在视频上面每一帧标注就说哎我要你这样，
+[Speaker 8]: 我要你那样，
+[Speaker 8]: 然后统一把标注发给 AI 啊。
+[Speaker 8]: 就是嗯大家可以看一下我们的那个呃官网上的文献在这。
+[Speaker 8]: 好，
+[Speaker 8]: 那大概就这样。
+[Speaker 0]: 嗯，
+[Speaker 0]: 好呀，
+[Speaker 0]: 接下来我就呃等等。
+[Speaker 0]: 刚刚还有一个就是我发现在 b 站和呃 youtube 经常问的协作，
+[Speaker 0]: 而且好像大家去说就是我没有用过卡卡。
+[Speaker 0]: 所以说我不知道就是大家说毛利卡的协作，
+[Speaker 0]: 团队协作是比较好用的卡的团队协作这个支持吗？
+[Speaker 0]: 或者说是好用吗？
+[Speaker 0]: 或者说未来打算更多的用吗？
+[Speaker 0]: 嗯，
+[Speaker 8]: 呃对，
+[Speaker 8]: 我们呃我们现在呃那个 boat，
+[Speaker 8]: 它是带团队协作的，
+[Speaker 8]: 就是你可以管理谁，
+[Speaker 8]: 可以就是 access 那个 boat。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 之后我们还有下一版的一个 boat，
+[Speaker 8]: 就是说呃每个 boat 你可以就是分区的看到那个组员的那个对话啊，
+[Speaker 8]: 你嗯然后还有就是呃我们有更多的团队协作功能会加入。
+[Speaker 8]: 呃，
+[Speaker 8]: 比如说刚才那个 artifans 之后的话，
+[Speaker 8]: 是可以那个团队在上面标注标注完了，
+[Speaker 8]: 你的 AI 还是可以读到的一个团队在上面的标注啊。
+[Speaker 8]: 所以因为呃因为我开始也说了嘛，
+[Speaker 8]: worker 有有蛮多的那个企业级用户。
+[Speaker 8]: 然后对对企业级用户其实写写作是他们一个特别特别看重的一个呃那个方向。
+[Speaker 8]: 所以我们也会在这方面就是做更多的支持。
+[Speaker 0]: 好的好的好的，
+[Speaker 0]: 就这这些功能都很棒。
+[Speaker 0]: 然后在这个 hundred hundred x engineer，
+[Speaker 0]: 就是这个 a 锁 AI 高手的这个地方，
+[Speaker 0]: 我想请佳哥来个 brigap 啊，
+[Speaker 0]: 这个 brish 一个 gap 是我觉得我就是就是观众。
+[Speaker 0]: 观众想象的就是 a hundred x engineer 和真实的 hundred x engineer 其实是不一样的，
+[Speaker 0]: 或者说就是观众的想象。
+[Speaker 0]: 很多观众想象的 hundred x engineer 呢是黑客帝国对吧？
+[Speaker 0]: 打字飞快，
+[Speaker 0]: 然后就是这边开很多个屏幕，
+[Speaker 0]: 然后这边啪啪啪是三十个 agents 那边一百个 agents，
+[Speaker 0]: 然后这边就是对吧？
+[Speaker 0]: 复杂的界面，
+[Speaker 0]: 然后就是呃好好多个电脑，
+[Speaker 0]: 然后就是可以同时调读很多个 AI，
+[Speaker 0]: 同时做很多事儿。
+[Speaker 0]: 呃，
+[Speaker 0]: 起码鸭哥不认为不是这个样子的那我就想请鸭哥去描述一下他心中的 hundred x engineer 是什么样子。
+[Speaker 0]: 然后再请就是晶晶你来描述一下。
+[Speaker 0]: 然后我觉得曲凯如果你愿愿意描述的话，
+[Speaker 0]: 也请你描述一下。
+[Speaker 2]: 对，
+[Speaker 2]: 这是一个我也一直都有的问题。
+[Speaker 2]: 我现在也确实需要把一个 gap 给填上，
+[Speaker 2]: 就是一头是 orca。
+[Speaker 2]: 关于 a hundred and 呃 x engineer 的愿景，
+[Speaker 2]: 比如说我们需要去提升人类的决策质量。
+[Speaker 2]: 另外一头是卡 ora，
+[Speaker 2]: 为了实现这个目标所做的事情。
+[Speaker 2]: 从刚才的讨论来看，
+[Speaker 2]: 基本上从历史上包括历史可以分成三件事，
+[Speaker 2]: 第一件事是多 agent，
+[Speaker 2]: 多订阅阅，
+[Speaker 2]: 很相拓展。
+[Speaker 2]: 第二件事是提升技术透明度，
+[Speaker 2]: 比如说 work tree，
+[Speaker 2]: 第三件事是利用 but 来隐藏实现细节。
+[Speaker 2]: 那其实这二者之间我没有看到一个特别大的关联。
+[Speaker 2]: 我的理解是，
+[Speaker 2]: 如果我们把它看成一个三层的金字塔的话，
+[Speaker 2]: 最顶上的金字塔是提升决策质量。
+[Speaker 2]: 最底层深的三条线中间我会期待一件事情是说让人有选择的做事。
+[Speaker 2]: 就是我我如果想要实现一百倍的效能提升，
+[Speaker 2]: 我必需要放弃很多很多的东西。
+[Speaker 2]: 我只专注在非常有限的几个点上面。
+[Speaker 2]: 但是目前我这是让我比较困惑的，
+[Speaker 2]: 我没有看到奥卡尔他需他是怎么做出这个选择的。
+[Speaker 2]: 或者说也许我们我的这个观点本身就是有缺陷的，
+[Speaker 2]: 我就非常感兴趣。
+[Speaker 2]: 晶晶对这个的看法。
+[Speaker 2]: 这三层，
+[Speaker 2]: 比如说我们到底应该填什么？
+[Speaker 2]: 嗯，
+[Speaker 8]: OK 就说你看现在看到了一个从呃 bought work tree 啊，
+[Speaker 8]: 然后以及 agent 这这几个几个层面。
+[Speaker 8]: 然后呃然后我刚才也提到了，
+[Speaker 8]: 就是呃要做要做一百 x 从要从那个决定开始。
+[Speaker 8]: 然后那你觉得就是这中间有个跳跃性，
+[Speaker 8]: 对吧？
+[Speaker 2]: 是这个意思是或者我再用一句话概括一下，
+[Speaker 2]: 呃，
+[Speaker 2]: 最终的目标是一百 x 是做出高质量决策。
+[Speaker 2]: orker 选择的路线是呃多半横向拓展，
+[Speaker 2]: 嗯，
+[Speaker 2]: 更好的技术透明度，
+[Speaker 2]: 比如 work 退和利用 boss 隐藏实现细节。
+[Speaker 2]: 嗯，
+[Speaker 2]: 哼这二者之间我感觉中间好像跳了一个步骤，
+[Speaker 2]: 我就想请晶晶把这个联系一下，
+[Speaker 2]: 为什么奥克尔选了这三条路来实现这个目标？
+[Speaker 8]: OK？
+[Speaker 8]: 好，
+[Speaker 8]: 行嗯，
+[Speaker 8]: 对嗯，
+[Speaker 8]: 第一嗯嗯，
+[Speaker 8]: 第一个就是说呃首先为什么 work tree 被选择了。
+[Speaker 8]: 嗯，
+[Speaker 8]: 这个嗯怎么说？
+[Speaker 8]: 这个我们当时选择 work tree 的时候，
+[Speaker 8]: 是呃我我们确实是从 curser。
+[Speaker 8]: 其实我们在自己做 worker 之前，
+[Speaker 8]: 我们是那个 curse 和 cock code 的用户。
+[Speaker 8]: 呃，
+[Speaker 8]: 因为大家可能记得大概十二月份的，
+[Speaker 8]: 就去年十二月份的时候，
+[Speaker 8]: cursor 还是比较火的。
+[Speaker 8]: 呃，
+[Speaker 8]: 当时的话呃就是嗯就是大家回忆一下，
+[Speaker 8]: 可能还在那个 VS，
+[Speaker 8]: 就是 curse 嘛，
+[Speaker 8]: 也算 VS code 的一个呃差不多的一个版本嘛。
+[Speaker 8]: 然后呃基本上是你就一一同时一个时候一个 feature，
+[Speaker 8]: 就是就就整个这个页面。
+[Speaker 8]: 现在你看到左边有很多 feature，
+[Speaker 8]: 但之前那个 curser 是一个 feature 啊。
+[Speaker 8]: 然后呢呃基本上一年之前大家还是这样的一个一个工作方式啊。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 呃我我们之前也做了尝试，
+[Speaker 8]: 就是我们当时还没有 orer 之前，
+[Speaker 8]: 我们就同时开三个呃 curse 的 window。
+[Speaker 8]: 然后当时 curser 它是每个 window 都带了一个 LSP，
+[Speaker 8]: 就叫那个 language server，
+[Speaker 8]: 基本上 language server 是非常的呃，
+[Speaker 8]: ram intensive。
+[Speaker 8]: 呃，
+[Speaker 8]: 就说我我基本上开了三个 orcar 所那个 cursor 的窗口，
+[Speaker 8]: 我的电脑就不行了。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呢，
+[Speaker 8]: 我也根本看不过来三个窗口啊，
+[Speaker 8]: 后来我们用上拉克，
+[Speaker 8]: 就在 clghosting 里面呃，
+[Speaker 8]: ghosty 它也是没有原生的那个 work tree。
+[Speaker 8]: 呃，
+[Speaker 8]: 所以基本上我的那个呃我要同时做五件事的话，
+[Speaker 8]: 我得管理那个就是 work 呃，
+[Speaker 8]: 就是 work tree 的那个 life cycle。
+[Speaker 8]: 啊。
+[Speaker 8]: 所以就是为什么我们一开始的创新是 work tree，
+[Speaker 8]: 是因为呃其实是一个很现实的创新。
+[Speaker 8]: 就是说呃你没没有 work tree，
+[Speaker 8]: 你就没办法同时推进这么多的那个功能。
+[Speaker 8]: 比如说我要 review PR 来，
+[Speaker 8]: 我要 review 二十个或者一百个 PR，
+[Speaker 8]: 同时然后每个 PR 我要跑一个 deat server 来 validate 它。
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以可能这个呃现在看起来好像 work tree 就很莫名其妙，
+[Speaker 8]: 对吧？
+[Speaker 8]: 就是为为什么 work tree 是一个 primitive。
+[Speaker 8]: 但就是当时 worwork 的历史是呃从那个 curser 到那个那个 clock aggosity 以及到呃那个 work tree，
+[Speaker 8]: 对我们来说是一个非常大的 one hundred x 的 unlocker。
+[Speaker 2]: 嗯这啊哎，
+[Speaker 2]: 我注意到里面提了一个很有意思的东西，
+[Speaker 2]: 是说 work tree。
+[Speaker 2]: 它为什么要把它作为一等公民，
+[Speaker 2]: 是为了支持我们能够高效的推进和 review 二十到一百个 PR。
+[Speaker 2]: 那这我的问题是为什么高效的 review 二十到一百个 PR 是 hundred x 或者说这里面似乎有个隐含的前提。
+[Speaker 2]: 我 review 的 PR 越多，
+[Speaker 2]: 我的效率就越高，
+[Speaker 2]: 这是一个。
+[Speaker 2]: 那大家发现高手都是这么用的吗？
+[Speaker 2]: 还是说是呃嗯对呃，
+[Speaker 8]: 我觉得我们现在处在一个过渡的期呃过渡期吧。
+[Speaker 8]: 就是说我们不是最近最近一个月推出的 boat 嘛，
+[Speaker 8]: 就是呃我觉得这一个月之这一个月其实发生了很多事情。
+[Speaker 8]: 就这两个月吧，
+[Speaker 8]: 就是第一我们看到 grop boat，
+[Speaker 8]: 呃，
+[Speaker 8]: 我们其实是看到了 space team，
+[Speaker 8]: 他们就是将 boat 作为一个他们主要的一个 development 的方式。
+[Speaker 8]: 其实相信很多人也会 follow 那个土豆解 potato。
+[Speaker 8]: 呃，
+[Speaker 8]: 然后我我们是是也是从 space x 这样先进的一个团，
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 他们身上学到了很多东西啊，
+[Speaker 8]: 所以呃然后第第二个事就是两个月发生生就，
+[Speaker 8]: 就我们现在有了更好的更多的 model 啊，
+[Speaker 8]: 所以我觉得我们是在处于一个从 work tree 向这个 boss 啊的这种呃一个阶段的一个过渡。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 在没有这个很好的 AI model，
+[Speaker 8]: 或者没有那个呃就是 boss 这样就是更更就是这么 deaf boat 这种一个 focus。
+[Speaker 8]: the primitive 之前啊 work tree，
+[Speaker 8]: 就是基本上就是我们作为并行的一个那个一个颗粒度吧。
+[Speaker 8]: 就是呃如果你是一个 engineer 的话，
+[Speaker 8]: 那确实你要往 hundred x 就是说我能不能呃看看你干的活不一样嘛。
+[Speaker 8]: 你如果你是非常 design intensive，
+[Speaker 8]: 那可能你一天就专注把这一件事干好就行了。
+[Speaker 8]: 但如果就是你的你的任务是把这个就是你的那个呃 giaba 或者 era a 或者这个 ticket 给清空。
+[Speaker 8]: 那就是怎么样让你高效的清空，
+[Speaker 8]: 它就是把 ticket 给转化，
+[Speaker 8]: 为了一个 PR。
+[Speaker 8]: 那对对这样一个群体来说，
+[Speaker 8]: 它就是王杭州 x 的一个方式。
+[Speaker 8]: 对，
+[Speaker 0]: 压哥没有 follow up，
+[Speaker 0]: 我已经听到了好多点，
+[Speaker 0]: 我觉得我想帮大家弥补一些东西。
+[Speaker 0]: 对对，
+[Speaker 0]: 大哥，
+[Speaker 0]: 你有没有 follow up 的问题？
+[Speaker 0]: 呃呃，
+[Speaker 2]: 丽正，
+[Speaker 2]: 你先来吧，
+[Speaker 0]: 你你你先问，
+[Speaker 0]: 你先问，
+[Speaker 0]: 因为我想一起总结啊。
+[Speaker 2]: 嗯这边我想做的一个 follow up 是说那为什么不去做 evaluation 呢？
+[Speaker 2]: 就是我我我的想象是如果做好了 evaluation，
+[Speaker 2]: 这个 evaluation 未必是呃 unitest 未必是 integration test，
+[Speaker 2]: 而而是可以是一个 LM。
+[Speaker 2]: 他去 drive 这个东西，
+[Speaker 2]: 按照既定的原则去做 test，
+[Speaker 2]: 去操纵，
+[Speaker 2]: 去验收。
+[Speaker 2]: 是这样，
+[Speaker 2]: 如果就是我们的钱，
+[Speaker 2]: 我们想解决的问题是这样，
+[Speaker 2]: 我们想提效一百倍。
+[Speaker 2]: 呃，
+[Speaker 2]: 那他有两种可能的方法。
+[Speaker 2]: 一种是我们把用把 AI 本身提效一百倍。
+[Speaker 2]: 比如说你开发加速一百倍，
+[Speaker 2]: 但是我个人的观点是瓶颈可能不在 AI 上瓶瓶或者者说在在开发上而验验收上。
+[Speaker 2]: 这是为什么？
+[Speaker 2]: 刚才我们也提到，
+[Speaker 2]: 如果一个人能够 review 七十个一百个 PR，
+[Speaker 2]: 那确实的的效可以有七十个一百倍的提升。
+[Speaker 2]: 嗯，
+[Speaker 2]: 那我的问题是为什么我们要做这么机械的改动，
+[Speaker 2]: 而不是去把 review 做好呢？
+[Speaker 8]: 哦，
+[Speaker 8]: 对啊，
+[Speaker 8]: 这是个好问题。
+[Speaker 8]: 因为其实我们其实 orca 的呃母公司叫 stability AI。
+[Speaker 8]: 我们 stably AI 以前就是做用那个 AI testing 来帮大家更好的 review 这个产出啊。
+[Speaker 8]: 为什么我们后面转向为 orca 的原因是因为呃我们觉得嗯就说你你刚才提到的就是说唉能不能让 AI 把它做的更好。
+[Speaker 8]: 我觉得那应该是 AI model nap 做的事情。
+[Speaker 8]: 就是因为我们之前做 stable AI，
+[Speaker 8]: 就相当于我们可能会花一两年，
+[Speaker 8]: 然后不停的 turn prompt，
+[Speaker 8]: 不停的就是甚至 find to 这个 model 等等等等，
+[Speaker 8]: 最后做的很多很多努力。
+[Speaker 8]: 到了最后就发现唉，
+[Speaker 8]: 其实下一个 model 它变得更好了。
+[Speaker 8]: 他他他的那个 review 你甚至都不需要人 review 了等等等等。
+[Speaker 8]: 所以我我们在做 ork 的时候，
+[Speaker 8]: 呃，
+[Speaker 8]: 之前跟丽正那个采访也说到，
+[Speaker 8]: 我们就非常非常的那个呃特意的选择了。
+[Speaker 8]: 就是嗯怎么说你这种看起来非常机械啊，
+[Speaker 8]: 怎么说非常嗯呃怎么看起来比较 trivial，
+[Speaker 8]: 就是嗯不太宏大小事儿，
+[Speaker 8]: 就是小比较微小的些细节。
+[Speaker 8]: 因为我觉得这是我们嗯这样一个比较嗯怎么说嗯，
+[Speaker 8]: 接地气的一个团队做的一件事情。
+[Speaker 8]: 对，
+[Speaker 0]: 使用主义，
+[Speaker 0]: 我对我我我我觉得我是是是时机，
+[Speaker 0]: 我来总结一下，
+[Speaker 0]: 我听到的东西，
+[Speaker 0]: 我觉得我打通了任督二脉。
+[Speaker 0]: 我来我来总结一下啊，
+[Speaker 0]: 然后你们两个来一个呃三三位嘉宾来跟我看看，
+[Speaker 0]: 我是说的对不对？
+[Speaker 0]: 我说观众和观众心中的想象和真实的呃，
+[Speaker 0]: hundred and x engineer 之间有一个 gap，
+[Speaker 0]: 鸭哥的这个生活的现实呢和静心生活的现实也有一个这个 gap，
+[Speaker 0]: 这个是个什么现实呢？
+[Speaker 0]: 鸭哥的这个现实是什么问题，
+[Speaker 0]: 他自己都可以解决，
+[Speaker 0]: 就是什么都是举举一个具体的例子。
+[Speaker 0]: 就是鸭哥的车库有一个就是他想在车库里边增加一个图像识别的功能，
+[Speaker 0]: 让他反正就是可以自动化一个东西。
+[Speaker 0]: 那鸭哥呢就是搞了一个单片机，
+[Speaker 0]: 然后搞了一个就是很省电的这个摄像头，
+[Speaker 0]: 然后自己串了一个图像识别算法，
+[Speaker 0]: 然后去让这个车库自动化了。
+[Speaker 0]: 然后他说啊这个这个方案实在是太简单了，
+[Speaker 0]: 这个方案就是成本又低，
+[Speaker 0]: 然后动作又快。
+[Speaker 0]: 我也只不过是跟人家说说话，
+[Speaker 0]: 然后人家就帮我搞定了，
+[Speaker 0]: 普通人根本就不会这么想。
+[Speaker 0]: 然后鸭哥就把这个东西做成了他的一个 solution，
+[Speaker 0]: 所以说这是鸭哥的现实。
+[Speaker 0]: 那我跟着鸭哥去学习呢，
+[Speaker 0]: 我就会发现哦，
+[Speaker 0]: 我用了鸭哥这个做出来的 context infrastructure 非常爽，
+[Speaker 0]: 用了鸭哥做出来那个这个 skills 就非常爽，
+[Speaker 0]: 然后我也解决了很多问题。
+[Speaker 0]: 但问题是呢，
+[Speaker 0]: 就是鸭哥以为那个东西门槛不高，
+[Speaker 0]: 但是其实那个东西的门槛就是就是你真的去做了门槛不高，
+[Speaker 0]: 但是实际的门槛是很高的。
+[Speaker 0]: 所以鸭哥才会出来这个问题，
+[Speaker 0]: 就是说你何不把 evaluation 这个问题给解决了，
+[Speaker 0]: 他这个这个这个是个解决不了的问题。
+[Speaker 0]: 就是 evaluation 呢，
+[Speaker 0]: 它是一个就是就是鸭哥看到任何的 evaluation，
+[Speaker 0]: 他都是能想出来，
+[Speaker 0]: 就是在现在的技术条件下怎么样解决的更好，
+[Speaker 0]: 且模型越厉害，
+[Speaker 0]: 他的这个 evaluation 就会就会就会越有效的。
+[Speaker 0]: 但是这个我不觉得是一个就是大众可以做的，
+[Speaker 0]: 或者说有一个 general solution 的事情。
+[Speaker 0]: 或者说可能也许对于创业公司来说，
+[Speaker 0]: 最 general 的 solution 就是依赖模型的呃提高。
+[Speaker 0]: 对，
+[Speaker 0]: 所以说有这么一个 gap，
+[Speaker 0]: 这个是亚哥说的那条路径是理论上成立，
+[Speaker 0]: 但是他一定是对小部分人理论上成立。
+[Speaker 0]: 那沃尔卡他的这个设计哲学呢，
+[Speaker 0]: 以我的这个听呢，
+[Speaker 0]: 对对对，
+[Speaker 0]: 确实就是一个非常 pragmatic，
+[Speaker 0]: 就是非常实用主义的一个东西。
+[Speaker 0]: 这个实用主义就是我打开三个 cursor，
+[Speaker 0]: 然后我就卡死了。
+[Speaker 0]: 然后我看十个 clouclocode 的这个 session，
+[Speaker 0]: 我管不过来了，
+[Speaker 0]: 那我怎么把它变到一个窗口里边，
+[Speaker 0]: 怎么样子降低内存使用。
+[Speaker 0]: 然后怎么样子去啊把我的这个收到的这些 tickets 啊变成 PR，
+[Speaker 0]: 对吧？
+[Speaker 0]: 然后怎么样子让我每天可以就是从交十个 PR，
+[Speaker 0]: 变成交一千个 PR，
+[Speaker 0]: 而且是十一千个 PR，
+[Speaker 0]: 质量还都不错啊，
+[Speaker 0]: 都是可以进 production 的。
+[Speaker 0]: 啊。
+[Speaker 0]: 这个里边呢可能就是最好的路径是像压格说的是把这个以外六位 tion 给做好。
+[Speaker 0]: 我相信亚贝龙教会很多人去做好这件事儿。
+[Speaker 0]: 但是就是对于绝大多数人来说，
+[Speaker 0]: 真正实用的呢是我压榨我的脑力，
+[Speaker 0]: 然后压榨我的这个手上的工具去把这件事完成了。
+[Speaker 0]: 然后就是我觉得直播间的很多观众，
+[Speaker 0]: 呃，
+[Speaker 0]: 我知道今天你有这个想想补充的东西啊，
+[Speaker 0]: 我一会儿要谢你一起补充。
+[Speaker 0]: 我有一个东西我觉得还挺重要。
+[Speaker 0]: 说的就是直播间前的观众去想象这个个 x engineer 的时候，
+[Speaker 0]: 和金星看到的东西很不一样的，
+[Speaker 0]: 是什么呢？
+[Speaker 0]: 就是是呃我们大多数人没有那么多事干，
+[Speaker 0]: 我们没有一天接要要要收要就是基本十个 p 零，
+[Speaker 0]: 然后几百个几百几百个 p 一，
+[Speaker 0]: 大多数人是我拿着 AI，
+[Speaker 0]: 我不知道要干嘛的这种情况。
+[Speaker 0]: 那你在这种情况下，
+[Speaker 0]: 就很难想象你的生产力怎么样子提高一百倍了，
+[Speaker 0]: 是吧？
+[Speaker 0]: 你要提高一百倍的话，
+[Speaker 0]: 你要先就提高你有一百个这个输输入或者说要干的事情，
+[Speaker 0]: 然后你才能去提高自己的生产力。
+[Speaker 0]: 所以说这种种产产力工具呢呢不能无中生有的的帮你生生产出来需求啊，
+[Speaker 0]: 所以说哦就是这这是大家要注意的点。
+[Speaker 0]: 就是如果你是忙不过来的状况下，
+[Speaker 0]: 你可能用尔 ora 就会发现啊，
+[Speaker 0]: 用的好爽啊。
+[Speaker 0]: 就是我原来就是有很多这个小摩擦，
+[Speaker 0]: 对吧？
+[Speaker 0]: 然后我可以去一下子就解决了这些摩擦，
+[Speaker 0]: 我可以呃让手机上干很多事，
+[Speaker 0]: 我可以自动的干很多事，
+[Speaker 0]: 我我可以 but 干很多事。
+[Speaker 0]: 然后我可以呃就是呃收集很多模型，
+[Speaker 0]: 干很多事儿。
+[Speaker 0]: 但是如果说我天天打开 code x 知道干啥的话，
+[Speaker 0]: 我可能觉得卡这个东西真的让能让我一百倍生产力吗？
+[Speaker 0]: 不是的，
+[Speaker 0]: 你前面还有一步啊，
+[Speaker 0]: 这是我想补充的东西。
+[Speaker 8]: 嗯，
+[Speaker 8]: 我也说的非常有道理。
+[Speaker 8]: 对，
+[Speaker 8]: 呃，
+[Speaker 8]: 我刚刚想到一个就是忘记补充的，
+[Speaker 8]: 就是呃为什么我们没有做 evaluation 的原因是呃我们呃就是 orka 其实已经算做了一部分吧，
+[Speaker 8]: 就是我们提供了一个就是那个底层的一些工具。
+[Speaker 8]: 比如说 orka 自带的 orchestration，
+[Speaker 8]: 这也是 orker 这个名字的来源叫 orchestration for agents 啊，
+[Speaker 8]: 就是那个编排工具啊。
+[Speaker 8]: 如果其实通过这个编排工具，
+[Speaker 8]: 你就可以调用就是不同的那个嗯那个 a agent harness，
+[Speaker 8]: 然后你可以写你自己己的一个 EL 的 workflow 嗯等等。
+[Speaker 8]: 呃，
+[Speaker 8]: 然后呢呃然后还有一个原因就是呃我们为什么不做 e vl？
+[Speaker 8]: 呃，
+[Speaker 8]: 这也是我们在做 stability 的时候，
+[Speaker 8]: 学到的一个就是每个每个组每个公司他的那个自己的一些呃商业需求，
+[Speaker 8]: 呃，
+[Speaker 8]: 和他的技术技术的那个流程都是不一样的啊。
+[Speaker 8]: 就说我们可以就是提供越底层越基础的这样一个呃小的一个组件，
+[Speaker 8]: 让他自己去组建他的 email l 流程。
+[Speaker 8]: 而不是说呃就刚呃可能之前大家也提到了什么 matt power 的那个 skill，
+[Speaker 8]: 或者 PPS step 这种这种都算一个比较有呃自己的怎么说呃，
+[Speaker 8]: 偏见也不叫偏见吧，
+[Speaker 8]: 就自己的一个意见的一个框架。
+[Speaker 8]: 这样的话，
+[Speaker 8]: 他不一定是 perspective，
+[Speaker 8]: 他不一定适合所有的组。
+[Speaker 8]: 因为就是 orker 的用户是我刚才讲的，
+[Speaker 8]: 有各种呃就各行各业各个部门都有，
+[Speaker 8]: 因为他太呃就是广泛了，
+[Speaker 8]: 呃，
+[Speaker 8]: 呃，
+[Speaker 8]: 所以我们就倾向于就找最呃又接地地气。
+[Speaker 8]: 但同时呢又比较冷啊，
+[Speaker 8]: 就是支持大家的灵活度的这样一个呃组件。
+[Speaker 8]: 所以我们的编排呃其实是一个蛮重要的。
+[Speaker 8]: 呃，
+[Speaker 8]: 就是在你如果自己写 email 也能用上的一个工具。
+[Speaker 0]: 对哦，
+[Speaker 0]: 对，
+[Speaker 0]: 这个 orchestration 非常的重要。
+[Speaker 0]: 呃，
+[Speaker 0]: 我这儿想邀请鸭哥，
+[Speaker 0]: 就是呃就是你如果要给一个 constructive feedback，
+[Speaker 0]: 呃，
+[Speaker 0]: 在 orka 现在的这个界面之上，
+[Speaker 0]: 或者说是这种 foundation 之上，
+[Speaker 0]: 让 orka 能更好的做 verification。
+[Speaker 0]: 我觉得评论区当 youtube 评论区有一个人很好的出来了，
+[Speaker 0]: 就是牙哥说的是 verification，
+[Speaker 0]: 不是简单的以往所同意，
+[Speaker 0]: 就是就是可以帮助 orka 能让大家的决策质量更高。
+[Speaker 0]: attention 这种有限的资源得到好的使用的话，
+[Speaker 0]: 你会提什么样的建议？
+[Speaker 2]: 或者说对我可能短期内没办法提出有效的建议。
+[Speaker 2]: 原因是刚才晶晶的回答特别有启发。
+[Speaker 2]: 在这里它不仅仅是如何让 verification 更高效。
+[Speaker 2]: 它有另外一个非常大的前提是如何让它具有适当的抽象度，
+[Speaker 2]: 或者说颗粒度，
+[Speaker 2]: 让它又能作为最基本的，
+[Speaker 2]: 像乐高积木一样搭出大家能用的东西，
+[Speaker 2]: 又能保持足够的灵活性。
+[Speaker 2]: 这件事情是特别特别难的，
+[Speaker 2]: 需要对领域有非常真的了解才可以。
+[Speaker 2]: 所以我能给出的回答只能是，
+[Speaker 2]: 这是很难的一个问题，
+[Speaker 2]: 但是暂时可能没有太精确的答案。
+[Speaker 0]: 那如果不是增就是提提升 verification，
+[Speaker 0]: 你觉得有什么东西特别值得做吗？
+[Speaker 2]: 目前我对克 ora 最大的痛点是我其实花了很长时间去调研它的。
+[Speaker 2]: 不论是历史、
+[Speaker 2]: 产品、
+[Speaker 2]: 哲学、
+[Speaker 2]: 网上宣传的文章，
+[Speaker 2]: 想去理解有怎样的场景，
+[Speaker 2]: 能让我最快的体验到它的魅力。
+[Speaker 2]: 嗯，
+[Speaker 2]: 包括我自己也现在老实说啊，
+[Speaker 2]: 我已我已经是奥克卡的众多用户了，
+[Speaker 2]: 我每天基本上只用这一个呃 agent，
+[Speaker 2]: 但是是我是花了很长的时间才大致理解哦，
+[Speaker 2]: 它的好处在这些方面。
+[Speaker 2]: 而且在经过今天的对谈之后，
+[Speaker 2]: 这个理解又整个也不能说推翻，
+[Speaker 2]: 但是有了很大的深化。
+[Speaker 2]: 所以我觉得至少在用户教育方面，
+[Speaker 2]: 奥卡是是还是进步步空空间的，
+[Speaker 2]: 最好能有一个特别直观的方式来让我知道第一一什么情况况下好用。
+[Speaker 2]: 第二，
+[Speaker 2]: 它能让如何进行效效率提升。
+[Speaker 2]: 第三，
+[Speaker 2]: 它它和周围的竞品差差异在哪里？
+[Speaker 2]: 如果实现现这三点，
+[Speaker 2]: 我觉得会特别有用。
+[Speaker 8]: 嗯，
+[Speaker 8]: 我觉得这个说的非常好，
+[Speaker 8]: 我呃这个非常赞理。
+[Speaker 8]: 我觉得在在那个呃不管是 x 还是我们 reddit，
+[Speaker 8]: 反正就是还有我们的，
+[Speaker 8]: 反正就各个地方的社区，
+[Speaker 8]: 呃，
+[Speaker 8]: 基本上可能我们最大的对我们最大的那个 critical feedback，
+[Speaker 8]: 就是我们的上手难度太高了。
+[Speaker 8]: 我非常同意，
+[Speaker 8]: 我觉得没有必要这么高。
+[Speaker 8]: 呃，
+[Speaker 8]: 我可以跟大家讲一下背景，
+[Speaker 8]: 就是呃刚刚才李总说了，
+[Speaker 8]: 我为什么火起来？
+[Speaker 8]: 呃，
+[Speaker 8]: 这，
+[Speaker 8]: 我们我没有火不火的，
+[Speaker 8]: 还是没有火不火的概念，
+[Speaker 8]: 就是是可能最最多的概念。
+[Speaker 8]: 是是说唉今天火突然这起来。
+[Speaker 8]: 对，
+[Speaker 8]: 然后呃呃我其实大概可能两个月之前，
+[Speaker 8]: 我就说哎，
+[Speaker 8]: 我说我们这个 on boarding 就是的用用户新手入门是不是太复杂了。
+[Speaker 8]: 然后我要不要就是重新呃做一个，
+[Speaker 8]: 然后当时心里在想的时候，
+[Speaker 8]: 然后突然一下呃，
+[Speaker 8]: 反反正每每天就是不知道为什么，
+[Speaker 8]: 然后突然一下 p zero 就 p 零又来了。
+[Speaker 8]: 就比如说我刚才举到了一个例 AAAAGY 嘛，
+[Speaker 8]: 然后当然看到就是 ant gravity，
+[Speaker 8]: 他们就是就是又有一个新的模型，
+[Speaker 8]: 一个新的那个为什么可用？
+[Speaker 8]: 我们非常高兴嘛，
+[Speaker 8]: 但是可能就是突然一下，
+[Speaker 8]: 然后感觉每每每每周或者每天都有一个就是突发状况。
+[Speaker 8]: 然后就呃为了支持大家。
+[Speaker 8]: 呃，
+[Speaker 8]: 我刚才也说了，
+[Speaker 8]: 我们现在是比较偏向于就是呃一定要全力支持我们的已有用户。
+[Speaker 8]: 所以每天就是处于就啊已有用户，
+[Speaker 8]: 怎么让他们就是呃用的更好的一个阶段。
+[Speaker 8]: 然后以至于我们的那个新用户的上手的被耽搁了很久。
+[Speaker 8]: 所以这也是我们做的非常不好的地方。
+[Speaker 8]: 呃，
+[Speaker 8]: 我希望希望这个周末一切顺利。
+[Speaker 8]: 人我们可以把那个新用户上手做的非常简单。
+[Speaker 8]: 然后我看到我们就是之前群里有小伙伴说他他在给他的那个他给他小孩，
+[Speaker 8]: 甚至就是我们有有些群友在给他们小孩说啊，
+[Speaker 8]: 就是他们 by coding 的。
+[Speaker 8]: 第一第一个入门的，
+[Speaker 8]: 然后用 worker，
+[Speaker 8]: 嗯，
+[Speaker 8]: 然后既然也成功了。
+[Speaker 8]: 所以这这这些用户场景让我觉得唉，
+[Speaker 8]: 其实其其实我其其实我们可以把那个那个 on bording 做的更好，
+[Speaker 8]: 让让更多人就是嗯也能够提升效率。
+[Speaker 8]: 对，
+[Speaker 0]: 好呀好呀，
+[Speaker 0]: 我觉得技术方面我们时间有限啊，
+[Speaker 0]: 聊到这里吧。
+[Speaker 0]: 嗯我多给去开一些时间来问一些。
+[Speaker 0]: 然后但是我这个 transition 我觉得一个特别好的 transition 就是 PMF 为什么会投头而开？
+[Speaker 0]: 就是因为一看就有 PMF 是什么，
+[Speaker 0]: 有 PMF 的呃，
+[Speaker 0]: 特质是什么呢？
+[Speaker 0]: 就是你这个产品特别难用，
+[Speaker 0]: 但是大家还求着你用这个时候就是所有的这个早期的 PMF 产品是这种感觉。
+[Speaker 0]: 所以说我觉得难用，
+[Speaker 0]: 反而是让我对这个产品更有信心。
+[Speaker 0]: 因为真的要把体验做好的话，
+[Speaker 0]: 呃，
+[Speaker 0]: 在一定程度上是嗯怎么说呢？
+[Speaker 0]: 就是如果团队真的把这个事儿当成一个事情去解决的话，
+[Speaker 0]: 它是比较快的可以做好的。
+[Speaker 0]: 啊，
+[Speaker 0]: 反而是那些核心的东西，
+[Speaker 0]: 你要取悦那些真正的硬核用户是很难的。
+[Speaker 0]: 早期的 PC 啊，
+[Speaker 0]: 早期的就是各种东西，
+[Speaker 0]: 包括互联网等等，
+[Speaker 0]: 都是那个样子。
+[Speaker 0]: 就是特的价值如此之大，
+[Speaker 0]: 以至于这个界面还不是那么好用的情况下，
+[Speaker 0]: 大家都是重度使用了。
+[Speaker 0]: 然后就大家自来水这个奥尔卡非常符合这个特征，
+[Speaker 0]: 以及其实我和亚哥在讨论的时候，
+[Speaker 0]: 每们去分析啊，
+[Speaker 0]: 就是说尔卡它是怎么出圈的。
+[Speaker 0]: 然后有的时候解读，
+[Speaker 0]: 大家就会觉得说这个尔卡是做了呃搭上这波营销，
+[Speaker 0]: 搭上那波营销。
+[Speaker 0]: 但是以我的了解，
+[Speaker 0]: 就是不是搭赏的是这个营销的自自然找上来的这种感觉。
+[Speaker 0]: 呃，
+[Speaker 0]: 这是我的一些这个观察。
+[Speaker 0]: 然后接下来就是咱们把时间给去开，
+[Speaker 0]: 给聊老业业啊，
+[Speaker 0]: 这个长长或或者说是就是对中的创业业者没有什么借鉴啊等等的东西有没有啊？
+[Speaker 6]: 对我我看时间其实也也挺有限的。
+[Speaker 6]: 我们其实聊了蛮久了，
+[Speaker 6]: 我我就问一个问题啊，
+[Speaker 6]: 对，
+[Speaker 6]: 但这个问题可能发挥空间会比较大对。
+[Speaker 6]: 我就想说一下，
+[Speaker 6]: 就是我理解今天你其实是就是在那个湾区那边一线嘛，
+[Speaker 6]: 你看起来近近湾区市大大的一个情情是怎么样的。
+[Speaker 6]: 你觉得马多多讨论论关注点点在哪里？
+[Speaker 6]: 以及因马马上就是七年了嘛，
+[Speaker 6]: 你你觉得年年会发生什么事？
+[Speaker 6]: 对，
+[Speaker 6]: 大家可能能够够前前关关注的一些东西是什么？
+[Speaker 6]: 为为因为最近几周其实 open AI 什么的发了非常多又很爆的东西嘛，
+[Speaker 6]: 大家又会觉得说变化又特别快，
+[Speaker 6]: 但有点摸不到头脑的感觉。
+[Speaker 8]: 嗯嗯，
+[Speaker 8]: 行行，
+[Speaker 8]: 呃，
+[Speaker 8]: 我可以就是分享一个呃大大的方向吧。
+[Speaker 8]: 一个就是大家可能体感到就是 s thropical open AI 他们可能在就是走的方向越来越不一样。
+[Speaker 8]: 呃，
+[Speaker 8]: 就嗯当是 coding 或者 enterprise，
+[Speaker 8]: 就这部分他们两我肯定都不会放弃的。
+[Speaker 8]: 就是 open AI 也会非常抓 enterprise 呃，
+[Speaker 8]: 那个 atroppe 也是 enterprise，
+[Speaker 8]: 基本上是他们收入的大头嘛。
+[Speaker 8]: 但是 etropy 的话，
+[Speaker 8]: 你可以看他们最近发布，
+[Speaker 8]: 他们都是比较朝那个生物医学呃呃医医医医药药方方看看。
+[Speaker 8]: 然后就像像最近比火的一一 start up，
+[Speaker 8]: 他们就做了叫 whet lalab。
+[Speaker 8]: 就是说呃呃这嗯怎怎么解释呢？
+[Speaker 8]: 就是你呃你的那个代码实验室，
+[Speaker 8]: 线下的生物实验室。
+[Speaker 8]: 对对啊，
+[Speaker 8]: 对，
+[Speaker 8]: 然后甚至有些 wetlanap，
+[Speaker 8]: 他是说我用不上的机器人，
+[Speaker 8]: 帮你们就是把那个这个呃 PD 是就是那个培养你啊什么挪伯去挪过来等等等等的，
+[Speaker 8]: 自动化的那个这一套。
+[Speaker 8]: 呃，
+[Speaker 8]: 所以这这是一个新的方向吧。
+[Speaker 8]: 就是可能因为 athropic 带火的呃这样一个赛道帮你后，
+[Speaker 8]: 他本身它的盘子撒的比较广，
+[Speaker 8]: 呃，
+[Speaker 8]: 他什么都都都有做。
+[Speaker 8]: 嗯，
+[Speaker 8]: 就 robotics 吧，
+[Speaker 8]: open i 还蛮看重了 robotics 和那个怎么说硬件，
+[Speaker 8]: 就他也在做自己的那个操作系统嘛啊但是主主体就是说他们两个正在正在找那个就是分化，
+[Speaker 8]: 就是因因为之前他们那个 coding 方面来说，
+[Speaker 8]: 相相当相当于比较同质化了。
+[Speaker 8]: 然后现在的话可能他们就是两两个那个公司的 CEO 都会有就是不同的看法吧，
+[Speaker 8]: 这是第一个。
+[Speaker 8]: 嗯，
+[Speaker 8]: 第二个就是说大家的呃可能就我我之前刚才也说了，
+[Speaker 8]: 就是大家的期待就是对对任何东西的期待也会就是都是在水水涨船高的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以我我觉得呃如果从就业来说的话，
+[Speaker 8]: 我个人觉得我相信会有更多的就是嗯就呃怎么说之之前可能前几个月会听到比较多的，
+[Speaker 8]: 甚至呃就是有有些投资人如果你听他们的 poccts，
+[Speaker 8]: 他会说啊以后会没有人就一个人指挥一群 agent 就就行了。
+[Speaker 8]: 但是我觉得现在我我看到的还是就是大家都在疯狂招人。
+[Speaker 8]: 没有对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 就是嗯就就像我刚才说的，
+[Speaker 8]: 就是因为大家期待也很高。
+[Speaker 8]: 就是说以前觉得啊我我一个人用上了一百个 a 卷，
+[Speaker 8]: 那我可牛逼了。
+[Speaker 8]: 然后我我盈利很高，
+[Speaker 8]: 然后你发现周围的人都是一个人用上了一百个 a 卷，
+[Speaker 8]: 然后你就跟大家一样了。
+[Speaker 8]: 然后突然一下的投资人对你的期待就越来越高了。
+[Speaker 8]: 因为他们现在都会把任何一个 starp 和 and ropic 给那个就是对齐。
+[Speaker 8]: 就是以前觉得啊我做成了 one billion two billion 可牛逼了。
+[Speaker 8]: 现在就是你你能不能你能不能达达到王 training，
+[Speaker 8]: 就是王春联是多少一万亿一万亿。
+[Speaker 0]: 对，
+[Speaker 0]: 这样吧，
+[Speaker 0]: 看上去就这样了吧。
+[Speaker 8]: 对对，
+[Speaker 8]: 又又好疯狂啊。
+[Speaker 8]: 因为以前就是啊我十十亿公司 billion 嘛就就行了。
+[Speaker 8]: 然后呃可能前两年就说啊，
+[Speaker 8]: 你你必须得是百亿公司，
+[Speaker 8]: 然后现在你比得千亿呃，
+[Speaker 8]: deep six 千亿公司嘛。
+[Speaker 8]: 然后现在就是投资人就是说你不是你不是 x ropic 的话，
+[Speaker 8]: 那我不投了。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 0]: 行，
+[Speaker 0]: 那只能说感谢卡卡带我拿大，
+[Speaker 0]: 结果没有没有 orover 觉。
+[Speaker 8]: 我卡啊，
+[Speaker 8]: 我觉得还是呃我我觉得这是怎么说，
+[Speaker 8]: 这这这突然让大家看到了上限能有多高吧。
+[Speaker 8]: 但是我我觉得就是不不管是投资人来说，
+[Speaker 8]: 还是就是普普通人来说，
+[Speaker 8]: 就是嗯这这个突然的区间会被拉到很大。
+[Speaker 8]: 就其实对我们来说，
+[Speaker 8]: 我们就觉得就中间有很大的一个区间啊，
+[Speaker 8]: 就没有必要就说哎要么你就什么都没有，
+[Speaker 8]: 要么你就是万亿公司啊。
+[Speaker 8]: 我觉得这中间就是对大家个人来说，
+[Speaker 8]: 公司来说其实发挥的空间就就超级的多啊。
+[Speaker 8]: 但但但是我想说的就是说嗯嗯的就总总体来说还是一个比较呃积极的一个市场吧。
+[Speaker 8]: 嗯，
+[Speaker 8]: 还有什么嗯去看，
+[Speaker 0]: 欢迎你来问，
+[Speaker 0]: follow up。
+[Speaker 6]: 呃，
+[Speaker 6]: 对，
+[Speaker 6]: 就是那对于那个 builder 来讲，
+[Speaker 6]: 你觉得明年大家应该往哪个方去做些事情？
+[Speaker 6]: 可能是比较有机会呃，
+[Speaker 6]: 就是小公司或者 builder 吧。
+[Speaker 8]: 嗯这是个好问题。
+[Speaker 8]: 嗯，
+[Speaker 8]: 我记得之前我跟立正聊的是我说的是硬件和软件结合啊以及 consumer。
+[Speaker 8]: 呃，
+[Speaker 8]: 我现在可能没有有，
+[Speaker 8]: 嗯，
+[Speaker 8]: 如果让我选过，
+[Speaker 8]: 现在可能跟选就是硬件和软件结合吧。
+[Speaker 0]: 哦，
+[Speaker 0]: 那我这正好是一个机会插入广告，
+[Speaker 0]: 我们在我们办了 AIE 上海嘛，
+[Speaker 0]: 然后 AIE 深圳会在明年四月份的时候办，
+[Speaker 0]: 然后就是办硬件软件，
+[Speaker 0]: 结合 AI 硬件这些东西就是还没有宣布啊，
+[Speaker 0]: 还没有官宣，
+[Speaker 0]: 我们还在讨论中，
+[Speaker 0]: 但是基本上会去做这个。
+[Speaker 0]: 欢迎到时候大家感兴趣的话去关注我们这个要要做的时候就会请很多美国的人。
+[Speaker 0]: 然后硬件这要深圳嘛，
+[Speaker 0]: 中国硬件之都啊去做一些些这个实际的讨论和 demo，
+[Speaker 0]: 应该也会非常精彩。
+[Speaker 8]: 是的是的啊，
+[Speaker 8]: 非呃希望有时间的也能加入。
+[Speaker 8]: 对啊，
+[Speaker 0]: 待会嗯你说没有没有非常欢迎会，
+[Speaker 0]: 非常增色的，
+[Speaker 0]: 希望到时候有机会给取。
+[Speaker 8]: 对呃，
+[Speaker 8]: 刚才说到硬件软件结合，
+[Speaker 8]: 比如我想到一个很好的场景，
+[Speaker 8]: 就是因为我现在觉得 AI 的软件，
+[Speaker 8]: 就是特别是大家看到 sky dive 嘛，
+[Speaker 8]: 就是因为软件就是到了一个非常好的地步了。
+[Speaker 8]: 就是把它的如如果就明年我觉得 AI 的那个 all 和 latency，
+[Speaker 8]: 呃，
+[Speaker 8]: 就是如果能把算力这个问题解决了，
+[Speaker 8]: 就是 cost latency 都能就是解决下来。
+[Speaker 8]: 啊，
+[Speaker 8]: 那这样的话其实有很多就是可穿戴的一些那个 AI 的一些东西可以实现。
+[Speaker 8]: 比如说我我我我就觉得像 matter，
+[Speaker 8]: 他们有那个呃叫什么 ribbon，
+[Speaker 8]: 就是 meter 那个 glass 嘛。
+[Speaker 8]: 呃，
+[Speaker 8]: 其实我当时想，
+[Speaker 8]: 哎，
+[Speaker 8]: orka 是不是也可以放在那个 mata glass 上面呢？
+[Speaker 8]: 对你想呃不一定是 orka 嘛，
+[Speaker 8]: 但是你你的那个 AI 其实就可以各种各样的形式存在于你的生活中。
+[Speaker 0]: 我我记得鸭哥还是拿着那个微 sion pro 去开好多个屏幕，
+[Speaker 0]: 然后去 web coding 在起。
+[Speaker 0]: 起码在一年前，
+[Speaker 0]: 我不知道现在还是不是这么干的，
+[Speaker 0]: 也欢迎许愿一下。
+[Speaker 0]: 硬件亚哥现在还是会这么干，
+[Speaker 2]: 但我用的 open code，
+[Speaker 2]: 因为自己可以写客户端，
+[Speaker 2]: 但是我我确实应该试一下奥卡能不能在 apple vision pro 上跑起来。
+[Speaker 0]: 对，
+[Speaker 0]: 欢迎反馈。
+[Speaker 8]: 对对对，
+[Speaker 8]: 欢迎反馈。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: 所以我可能因为就是我我现在听到的，
+[Speaker 8]: 可可能国国内的蛮多朋友也更都都很了解。
+[Speaker 8]: 就是大家现在都都在想办法把那个算力紧缺这件事情给解决。
+[Speaker 8]: 呃，
+[Speaker 8]: 一个当然就是疯狂的囤那些硬件啊什么，
+[Speaker 8]: 就就有各种 chips 的算力。
+[Speaker 8]: 但是呃大家很多人都在那个软件，
+[Speaker 8]: 就是这个 influence stack 啊上面就是极大的提升性能。
+[Speaker 8]: 然后包括这个 sky 大也也是 open a 他们就是专门写了一个非常好的 infrence stack，
+[Speaker 8]: 呃，
+[Speaker 8]: 就告诉了大家可能性吧。
+[Speaker 8]: 我觉得像这种大公司，
+[Speaker 8]: 一般就是他们们会告诉大家什么，
+[Speaker 8]: 他们有那个足够够的个研研经费费，
+[Speaker 8]: 尝尝新兴的东东西后，
+[Speaker 8]: 告诉诉家什么是可可能。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 就会看到很多创业者把他们的可能性变得更加推广。
+[Speaker 8]: 所以呃我我个个人是非常乐观，
+[Speaker 8]: 就觉得明年那个 AI 的那个 atency 和价格都会下来，
+[Speaker 8]: 会有很多不一样的产品体验的对 OK。
+[Speaker 6]: 好呀，
+[Speaker 6]: 对我我这边没什么问题的，
+[Speaker 6]: 看看我看那成那个评论里，
+[Speaker 0]: 我我们我们再拿十分钟的时间问一下观众的问题吧。
+[Speaker 0]: 呃，
+[Speaker 0]: 我这 b 站的有一个观众问，
+[Speaker 0]: 就是之前跳过的一个问题，
+[Speaker 0]: 就是硅谷投资人怎么或者说是就是一线公司是怎么判断这个人的？
+[Speaker 0]: 就是是不是一个 hundred x engineer 的，
+[Speaker 0]: 或者 a hundred x anything 就是 marketer 啊，
+[Speaker 0]: 这个运营啊等等 OK。
+[Speaker 8]: 呃，
+[Speaker 8]: 我可以简单讲一下。
+[Speaker 8]: 呃，
+[Speaker 8]: 对，
+[Speaker 8]: 听现在反正大家招人都挺难的，
+[Speaker 8]: 就是不不知道怎么 interview 人我我见的比较多的就是 trial。
+[Speaker 8]: 现在就是呃至少硅谷这边 tritrial 比较流行，
+[Speaker 8]: 就是呃大公司我不知道，
+[Speaker 8]: 我说的是小公司，
+[Speaker 8]: 那小公司就是在各个渠道上就是找人 game up 上面或者 x 上面。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 呃如果聊得拢的话，
+[Speaker 8]: 就是试两周。
+[Speaker 8]: 嗯，
+[Speaker 8]: 然哦包括我们招的 engineer，
+[Speaker 8]: 也是这样的方式找到的。
+[Speaker 8]: 然后这嗯嗯在在这两周之中，
+[Speaker 8]: 基本上你就要 expect，
+[Speaker 8]: 他可能就可能两第二天、
+[Speaker 8]: 第三天，
+[Speaker 8]: 基本上就是能能能当一个就是完全全职的一个啊工作人员呢啊这是第一就是试用期，
+[Speaker 8]: 现在很普遍。
+[Speaker 8]: 第二就是嗯基本上大家的那个嗯就要就要会找活。
+[Speaker 8]: 嗯，
+[Speaker 8]: 就以前以前因为没有 AI 嘛，
+[Speaker 8]: 所以就是每个人可以就是那就会有那种可以接受派活，
+[Speaker 8]: 然后就可以嗯怎么说，
+[Speaker 8]: 就相当于呃每每天的工作时间就是嗯不协助协助那个组员完成活。
+[Speaker 8]: 但现在基本上就要像上本 sale。
+[Speaker 8]: 他们 CEO 就亲自说的，
+[Speaker 8]: 就是他现在要找的每一个人都是他可以自己单独当那个 CEO 的一个人啊。
+[Speaker 8]: 就说如果你做 marketing，
+[Speaker 8]: 那你就得把 marketing 统计，
+[Speaker 8]: 就是搭那个怎么说。
+[Speaker 8]: 嗯，
+[Speaker 8]: 那个一一个那个 pipeline，
+[Speaker 8]: 就是 tracking 啊那个呃那个 ads 的转化和那个创意，
+[Speaker 8]: 以及真正的把这个实现，
+[Speaker 8]: 然后跑成一个飞轮。
+[Speaker 8]: 嗯，
+[Speaker 8]: 对，
+[Speaker 8]: 一整套你得得自己做好，
+[Speaker 8]: 就不是说我只做一一部分，
+[Speaker 8]: 然后呢还要去主动的去外面找点子。
+[Speaker 8]: 就基本上就是一个人可以当当成一个 CEO 的这样的呃人才啊，
+[Speaker 8]: 所以就这两个吧，
+[Speaker 8]: 就他们在找一个可以当 CEO 的人去招。
+[Speaker 8]: 然后呢同时嗯就是招的过程，
+[Speaker 8]: 他们会通过这种两周的一个试用期来做评测。
+[Speaker 0]: 呃，
+[Speaker 0]: 小红书上有同学问 orker 走开源路线，
+[Speaker 0]: 未来是什么营收计划？
+[Speaker 8]: 哎，
+[Speaker 8]: 这是好问题。
+[Speaker 8]: 嗯，
+[Speaker 8]: 其实呃呃我们如果大家去我们网站的话，
+[Speaker 8]: 你呃 dash h dash deasash enterprise 啊，
+[Speaker 8]: 你可以看到我们其实一直都有一个企业版的。
+[Speaker 8]: 所以这是我们的第一个营收计划。
+[Speaker 8]: 其实可以直接说英文。
+[Speaker 8]: 我我刚刚看到了一个评论，
+[Speaker 8]: 我我刚刚点开评论，
+[Speaker 8]: 刚刚看到一条说可以直接说英文了，
+[Speaker 8]: 不好意思，
+[Speaker 8]: 我的普通话不好。
+[Speaker 8]: 呃，
+[Speaker 8]: 我是四川长大的，
+[Speaker 8]: 我就我我说话非常川朴，
+[Speaker 8]: 对我就你可以听到我的那个平翘舌在反复的那个纠结当中。
+[Speaker 8]: 对，
+[Speaker 8]: 嗯，
+[Speaker 8]: OK 回到那个就是怎么盈利啊？
+[Speaker 8]: 第一就是卖那个企业的那个 license。
+[Speaker 8]: 呃，
+[Speaker 8]: 因为企业他对他对那个合规性啊，
+[Speaker 8]: 以及他的管理的要求还挺高的。
+[Speaker 8]: 嗯，
+[Speaker 8]: 比如说呃就大家用 orker，
+[Speaker 8]: 你可以不用登录那个 orker 账户，
+[Speaker 8]: 你你想用什么 agent harness 都可以。
+[Speaker 8]: 但企业基本上都是他要一定要管理，
+[Speaker 8]: 每个人用了哪些 agent harness 嗯，
+[Speaker 8]: 以及就是哪些功能。
+[Speaker 8]: 就是 mobile 如果要开通的话，
+[Speaker 8]: 你得通过他企业的那个他的那一套的那个呃叫 device management 的呃那个模式开通。
+[Speaker 8]: 所以这这对我们来说也是额外的一些工作啊，
+[Speaker 8]: 所以这是就企业它也需要付费才能使用，
+[Speaker 8]: 就是这个企业版。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 嗯嗯另外的盈利方式就是我们其实也会上线一个叫 orker cloud 的呃功能。
+[Speaker 8]: 呃，
+[Speaker 8]: 其实嗯大家可以看到，
+[Speaker 8]: 我刚才说到你可以在 orker 上面直接选各种的云的 VM 啊，
+[Speaker 8]: 然后我们有但是也有收到用户反馈，
+[Speaker 8]: 就是说他已经有 orker 账号了。
+[Speaker 8]: 他可能觉得去注册其他多家啊都比较困难。
+[Speaker 8]: 所以我们就相当于把其他很多家的这个 VM 给集成起来。
+[Speaker 8]: 然后我们自己有一个就是应对，
+[Speaker 8]: 相当于给大家最优价格的一个 VM 吧。
+[Speaker 8]: 但这都是非常 optional 的啊，
+[Speaker 8]: 就没有必要选用卡的。
+[Speaker 8]: 只是有用户问到。
+[Speaker 8]: 然后我们就是其实最主要目标还是说怎么样，
+[Speaker 8]: 大家使用比较简单一点吧。
+[Speaker 8]: 就是现现在说说就这个个利利方式式，
+[Speaker 8]: 其他还有各种各样的盈利方式式吧。
+[Speaker 8]: 看就比如说像像 orfree 吧，
+[Speaker 8]: 我不知道大家听过一个这个公司没有，
+[Speaker 8]: 他们有一个就是广告盈利的方式啊，
+[Speaker 8]: 这个呃我们不是非常确定呃，
+[Speaker 8]: 就呃 free bus 他的方式就是说你可以呃在他的那个 harness 里面看广告。
+[Speaker 8]: 然后看了广告之后，
+[Speaker 8]: 你可以免费用他的一些 token 啊，
+[Speaker 8]: 我觉得这个这是一个蛮有意思的一个盈利方式吧。
+[Speaker 8]: 我我不是说我们一定要用，
+[Speaker 8]: 但是就是各种呃各种各样，
+[Speaker 8]: 我们都可能会尝试。
+[Speaker 8]: 但无论什么方式，
+[Speaker 8]: 我觉得就最重要的还是就是要 open source，
+[Speaker 8]: 要 open 啊，
+[Speaker 8]: 这个我们是怎么都不会改变的。
+[Speaker 8]: 因为我们呃呃还是很感激这个整个对我们社区的支持，
+[Speaker 8]: 其实没有这个社区，
+[Speaker 8]: 我们什么都不是。
+[Speaker 8]: 然后嗯在就是这几个月和大家一起那个 build 的过程中，
+[Speaker 8]: 我觉得非常的开心。
+[Speaker 8]: 然后呢就看到了就是我们大部分的功能都是来自于那个 open source 的那个 contributor 的点子。
+[Speaker 8]: 所以我觉得这这个这个市场这么大，
+[Speaker 8]: 然后我们就是嗯也没有特别大的 monnotization 的追求。
+[Speaker 8]: 所以就只要嗯怎么说，
+[Speaker 8]: 保持那个社区的那个呃 open source 的版本，
+[Speaker 8]: 呃，
+[Speaker 8]: 一直是会是我们的主要目标。
+[Speaker 8]: 然后呢，
+[Speaker 8]: 同时也能够有机的通过企业版和这种额外的服务呃，
+[Speaker 8]: 盈利的话，
+[Speaker 8]: 我们会觉得就已经非常好的一个方式了。
+[Speaker 8]: 嗯，
+[Speaker 0]: 好好好呀，
+[Speaker 0]: 非常感谢。
+[Speaker 0]: 我看这个直播时间已经是两个多小小时。
+[Speaker 0]: 嗯，
+[Speaker 0]: 啊就是这个这就非非常感谢你的这个时间。
+[Speaker 0]: 然后大家如果想去联系你的话，
+[Speaker 0]: 应该就是在 x 上是最方便的对吧？
+[Speaker 8]: 啊，
+[Speaker 8]: 对，
+[Speaker 0]: 嗯，
+[Speaker 0]: 我的娃在这里。
+[Speaker 0]: 嗯，
+[Speaker 0]: 对对对，
+[Speaker 8]: 好可爱呀，
+[Speaker 8]: 好可爱，
+[Speaker 0]: 是一个两岁半的娃。
+[Speaker 0]: 然后然然后我觉得就在这里就就非常的好。
+[Speaker 0]: 因为我们讲到了就是这个开源的初心。
+[Speaker 0]: 其实在这个年代我们也讲过，
+[Speaker 0]: 就是创业本身又很难，
+[Speaker 0]: 做 AI 运维也很难，
+[Speaker 0]: 然后做开源软件也很难。
+[Speaker 0]: 我前段时间马上要发的一个刚刚剪好的是采访那个 les DB 的呃 founder。
+[Speaker 0]: 然后他就说你如果要做开源软件呢，
+[Speaker 0]: 其实要做两个 home run。
+[Speaker 0]: 第一个就是你的这个产品产品的 home run。
+[Speaker 0]: 第二个是你这个开源的 home run，
+[Speaker 0]: 你想去达成一个都很难了。
+[Speaker 0]: 但是你要达成两个就是难上加难。
+[Speaker 0]: 他虽然这么说啊，
+[Speaker 0]: 但是他们还是做开源的沃尔卡，
+[Speaker 0]: 在这种情况下做了一个这么好的大家怎么喜欢的产品。
+[Speaker 0]: 今天直播间这么多人，
+[Speaker 0]: 也是因为这个产品本身的吸引力带来的，
+[Speaker 0]: 然后还要给大家去做这个开源。
+[Speaker 0]: 我觉得真的是非常的不容易。
+[Speaker 0]: 那我们非常感谢晶晶，
+[Speaker 0]: 感谢这个嘉宾们，
+[Speaker 0]: 我希望这期的这个访谈对大家有所收获。
+[Speaker 0]: 然后我知道这里边我们的新信息量是非常非常大的。
+[Speaker 0]: 我们也会逐步在社区和我们的整个的这些频道上去给大家进行更多的解读啊，
+[Speaker 0]: 希望可以帮助大家了解尔卡的设计理念。
+[Speaker 0]: 然后我刚刚听到的啊，
+[Speaker 0]: 就是这个周末之后，
+[Speaker 0]: 沃尔卡的呃这个新人的上手上手上手的这个体验有可能就会有一个特别大的提高。
+[Speaker 0]: 那我们就非常期待我们尔卡真的是每天一个大的。
+[Speaker 0]: 我我马马就要要蛋了，
+[Speaker 0]: 我马上二蛋了，
+[Speaker 0]: 就说你二蛋了吗？
+[Speaker 0]: 就是那尔卡真的是日新月异。
+[Speaker 0]: 所以说我们今天看到奥尔卡我相信和一个月之后看到尔卡就会是有一个非常非常不一样的耶耶对尔卡非常不一样的产品。
+[Speaker 0]: 那我们感谢感谢金晶九九六对吧？
+[Speaker 0]: 给我们做出这么好的东西，
+[Speaker 0]: 然后还给给我开始。
+[Speaker 8]: 感谢大家，
+[Speaker 8]: 感谢大家，
+[Speaker 8]: 谢谢。
+[Speaker 8]: 首首先感谢就是呃就是我们社区的各种贡献者，
+[Speaker 8]: 不管是提 PR 还是一休也好，
+[Speaker 8]: 真的呃就都感觉每我我我觉得我有时间的话，
+[Speaker 8]: 其我宁愿每天就混在那个我们的群里和那个 PR 里面，
+[Speaker 8]: 感觉大家就是超级多的好点子。
+[Speaker 8]: 然后第二就是谢谢丽珍和鸭哥，
+[Speaker 8]: 还有凯哥你们的邀请啊，
+[Speaker 8]: 今天聊的很愉快，
+[Speaker 8]: 然后呢呃大家可以去呃 x 上面来找我。
+[Speaker 8]: 然后我们的那个呃好像我们我们有个微信群，
+[Speaker 8]: 大家可以去我们的 ghaa rier 上面找那个微信群，
+[Speaker 8]: 扫码进群。
+[Speaker 8]: 对，
+[Speaker 0]: 好的，
+[Speaker 0]: 那非常感谢今天的观众，
+[Speaker 0]: 我们先就到这儿，
+[Speaker 2]: 拜拜好感，
+[Speaker 2]: 谢谢拜。
