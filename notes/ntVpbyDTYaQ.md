@@ -40,6 +40,7 @@ status: evergreen
 
 在继续之前，我们先做一个简短的自我介绍。我是 Audible 的资深软件工程师，负责那里的部分机器学习/人工智能基础设施。同时我也在撰写一本名为《大规模 LLM 推理》（LLM inference at scale）的开源手册，目前已经收获了 300 多个 star。此外，我还在维护一个名为 agentship 的开源框架，帮助大家以极快的速度交付可靠且安全的智能体运行时（agentic harnesses）。Perv，你要自我介绍一下吗？
 <details><summary>Original English</summary>
+
 **Hershel Jan**: Good morning everyone. My name is Hershel Jan and I have here with me Pearl. Today we are going to talk about saying no. It's called as admission control. How our system decides which request to get in when your coding agents overwhelm the LLMs you host yourself.
 
 Uh before we move on a quick intro about us.
@@ -49,15 +50,18 @@ So I am a senior software engineer at Audible where I lead some of the MLAI infr
 Uh I am also writing an open-source handbook called as LLM inference at scale. It has received over 300 plus stars by now.
 
 I am also maintaining an open-source framework called agentship which helps you ship reliable and secure agentic harnesses in an ultra fast speed. Uh perv would you like to introduce yourself?
+
 </details>
 
 >> 当然可以。大家好，我是 Perv。我是 SAP 的资深软件开发工程师，主要负责云应用与 LLM 基础设施。我编写过一份 LLM 微调指南，也是 agentship 的贡献者。目前我正在构建 task tracker，这是一个面向你和你的智能体的本地任务看板。
 
 除了这些之外，如果你想与我们建立联系，幻灯片上附有我们的 LinkedIn 二维码。现在把麦克风交还给 Hershel。
 <details><summary>Original English</summary>
+
 >> Sure. Hi everyone. I'm Perv. I'm a senior software developer at SAP. I work on like cloud application and LLM infrastructure. I wrote an LLM fine-tune guide. I contribute to agentship and I'm like building a task tracker which is a local post task board for you and your agent.
 
 Uh apart from this if you would like to connect with us our LinkedIn QR codes are right there on this slide. Now back to you Hershel.
+
 </details>
 
 **Hershel Jan**: 太好了。这是我们今天的议程：首先，我们会从动机讲起，剖析为什么任何服务技术栈接纳流量的能力都是有限的；其次，我们将深入探讨准入控制，看看“说不”的决策位于何处以及它需要读取哪些信号；第三，我们将梳理一些经过验证的成熟策略，即系统做出准入决策的各种不同方式；第四，我们将深入基准测试（benchmarking），带大家学习如何证明你的准入策略是否真的有效。
@@ -72,6 +76,7 @@ Uh apart from this if you would like to connect with us our LinkedIn QR codes ar
 
 请在脑海中保留这幅架构图。这里的每一个模块都会做出某些决策，但其中缺失了一个关键决策，我们稍后就会揭晓。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: Great. So here is the plan. We are going to start with understanding the motivation why any serving stack can admit so much of a traffic.
 
 Second, we try to dive into admission control where the decision to say no lives and what it needs to see. Third, we will go through some of the proven strategies, the different ways a system can actually make the admission decision. And fourth, we will try to dive into the benchmarking where you will learn how to prove that your policy for admission is working or it's not working.
@@ -87,6 +92,7 @@ So a model never sits on the internet itself. Every request travels through a sh
 It actually serves your model uh and it loads the model weights into your GPUs. It groups many requests into one batch so the GPU stays busy and for every request it keeps something called as a KV cache. In plain words, the KV cache is the memory the request builds up when it try when its answer is being written. Longer the answer, bigger this memory gets.
 
 Keep this picture in your head. Every box here makes some decision but one decision is missing and we will find it out in the few minutes.
+
 </details>
 
 **Hershel Jan**: 首先，一个引擎到底能承载多少负荷？每一次部署都有其上限，这源于三个相互拉扯的目标：质量（Quality，即模型规模的大小与精确度）、延迟（Latency，即首个 token 及后续每个 token 的到达速度），以及吞吐量（Throughput，即 GPU 同时能服务的请求数量）。常言道“多快好省，三者不可兼得，你只能选其二”，这里也是一样的道理。你无法同时兼顾或优先考虑全部三项目标，因此每个产品都必须做出取舍。例如，对于交互式聊天，你会倾向于选择质量和延迟，因为用户对此更加敏感，如果质量下滑或延迟飙升，用户立刻就能察觉；对于异步智能体，你则希望获得更高的吞吐量与质量，因为若质量不达标，你就必须重新执行任务，而对于这类后台异步任务来说，重试的代价非常高昂；至于自动补全这种大流量实时系统，则往往倾向于兼顾延迟和吞吐量而牺牲质量，因为运行自动补全并不需要昂贵的大模型。
@@ -97,6 +103,7 @@ Keep this picture in your head. Every box here makes some decision but one decis
 
 现在我们来看看两家团队在事后制定的下一步改进措施。没有任何一方表示“我们需要更快的推理引擎”。OpenAI 的后续改进是做优雅的降级丢载（graceful load shedding），Anthropic 的则是更早地检测容量上限。两者的核心思想完全一致，只是措辞不同：更早地对请求做出裁决，以确定放行哪些请求。我们在附录中链接了更多相关事故报告，有兴趣的观众务必深入阅读。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: First, how much an engine can actually hold.
 
 Every deployment has a ceiling and it comes from the three targets that pull against each other. Quality is how big your and precise your model is. Latency is how fast the first token arrives and every token after it. Throughput is how many requests your GPUs can serve at a same time. You know the old saying good, fast, cheap, but you have to pick two. It's the same here. You cannot pick all the three. You cannot prioritize all the three. So you can't So every product has to pick two. For an example like an interactive chat, you would want to go with the quality and the latency because users are more sensitive to that. It's quite obvious to the users if the quality is down or the latency is high. For something like an async agents, you would want to go with a higher throughput as well as quality. If quality is less, you will have to redo the task and redoing is very very expensive because these are the background and the asynchronous tasks. And the high volume real-time systems such as the autocompletes they would try to favor latency as well as and the throughput in favor of the quality because you don't need an expensive model for doing the autocompletes for you. But whichever corner you give up there is still a maximum load you can carry while hitting your SLO your service level objective. Let's say that on this deployment it's eight requests at once. In a normal minute, you never notice that limit. Now, picture the 40 requests arriving in the same two seconds.
@@ -114,6 +121,7 @@ Open AI's followup is graceful load shedding. Enthropics is detecting capacity l
 It's the same idea in the different words which is decide on your request sooner
 
 to make sure which request gets in. And there are more incidents which we have linked in the appendix. If you are interested definitely go and read through them.
+
 </details>
 
 **Hershel Jan**: 如果从这些后续措施逆推，它们全都指向同一个位置：系统的前门（front door）。我们再次展示这条流水线，并将缺失的环节补齐：现在我们有了客户端、准入层（admit layer）、队列路由器（Q router），然后才是引擎。客户端绝不能直接与引擎对话，也不能直接与队列对话，中间必须有一个准入阶段。
@@ -132,6 +140,7 @@ to make sure which request gets in. And there are more incidents which we have l
 
 这就是具体的场景还原：你让智能体“修复一个报错的测试”。它会尝试触发多次工具调用，比如读取约 14 个文件、运行约 10 个测试，单次上层任务最终可能会组合出 40 到 50 次模型调用。而所有这 40 多次请求都需要打到 LLM 并获取响应。在这些请求中，有些是长耗时请求，有些是短提示词请求，我们必须有效地决定放行哪些、搁置哪些。这就是为什么我们必须关注准入控制，关注如何在整个推理生态中以正确的方式处置流量。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: So if you walk backward from those follow-ups, they both point at the same place, the front door. Here is the pipeline again with the missing step filled in.
 
 We have a client, we have an admit layer, the Q router, and then the engine.
@@ -165,6 +174,7 @@ On top of and on top of that like the traffic arriving at the door has also chan
 And this is exactly that visualization. You ask your agent that fix an o test. It runs all your it tries to run multiple tool calls that is reading of the files like around there could be like 14 files. There could be like around 10 tests that it has to run and it would combine together to make 40 50 calls for just one request and all these 40 requests they require like reaching out to the LLM getting back the response. Uh and in between some of these requests would be long running some of the requests would be short prompt request. So we need to decide effectively where which one to pick and which one not to pick.
 
 Yeah. And that was the like reason why we need to worry about admission control. Why we need to worry about handling the traffic right way across our infancy ecosystem.
+
 </details>
 
 ---
@@ -181,6 +191,7 @@ Yeah. And that was the like reason why we need to worry about admission control.
 每一层都在做决策。但现在如果我们向其中的每一层抛出同一个问题：“系统还有没有余量来接纳这个请求？”
 智能体会说：“这不是我的工作”；网关会说：“我看不到系统内部状态”；路由器会说：“这不归我管”；而引擎则会表示：“我只有在已经答应接纳（say yes）之后，才能发现装不装得下”。这就是为什么我们流水线中间缺失了一个专门的准入模块。
 <details><summary>Original English</summary>
+
 >> Okay. So this brings us to the admission control.
 
 Uh now moving on to the next slide. Uh that is slide number 18. So in this slide we will be covering three questions. Where does this decision from? which request to admit and which to reject sits back at your stack and the another question is what does it need to see to make a good call or judgment on the request and what does it returns back to the client. Moving on to the next slide. So here uh we see the pipeline again which each layer's jobs is written out. The agent sees its own call and decides when to retry.
@@ -192,6 +203,7 @@ So every layer decides something. Now ask each of them one question. Is the room
 The agent says not my job. The gateway says I cannot see it. And the router say not my job and the engine says I only find out when I have already said yes.
 
 The admission box is missing in in between.
+
 </details>
 
 >> 把这个决策点放置在何处，会改变它所能获取的视野以及系统运行的成本。业界有三个可选的位置：
@@ -201,11 +213,13 @@ The admission box is missing in in between.
 
 后两个位置确实能拥有更深度的运行时视野，但这意味着你必须修改引擎调度器。也就是说，你需要维护一套自行魔改的 vLLM 或 SGLang 分支，并且要在上游官方每次发布更新时疲于同步。因此，只有入口层（ingress）能够直接与完全原生的官方引擎配合工作。这也是我们今天接下来的分享所聚焦的位置。
 <details><summary>Original English</summary>
+
 >> So now moving on to the next slide. Um so where to put this decision change what it can see and what it cost you to run. So there are three possible moments. The first is an invoice right in front of the engine. Here the policy sees the request itself plus whatever metrics the engine exposes. All you need is proxy or gateway. The engine stays exactly as it is. The second one is the Q boundary. Now the decision happens inside the engineuler as it picks the next batch to run. The third is during decoding when the scheduleuler can pause a request or take back its cache halfway through an answer. Those later movement can see more but they mean changing the engineuler.
 
 That means keeping your own modified copy of BLLM or SG lang and updating it every time original changes forever. So an ingress is the only movement that works with the engine exactly as it ships.
 
 So that's where we will stay for the rest of the talk. So now moving on to the next slide.
+
 </details>
 
 >> 那么，入口层里到底运行着什么？你可以把它抽象为一个函数：它输入已知关于该请求的元数据以及系统的当前状态，然后返回三种结果之一：
@@ -220,6 +234,7 @@ So that's where we will stay for the rest of the talk. So now moving on to the n
 在引擎侧，需要了解：KV cache 的剩余容量、最老请求在队列中的等待时长、提示词命中的前缀缓存比例（cached prefix），以及各个副本池的负载水位。
 回顾刚才的技术栈：网关只掌握左侧（请求）的信息，引擎只掌握右侧（运行时）的信息，两者都无法通盘掌握，这就是为什么准入必须作为一个独立的层级存在。
 <details><summary>Original English</summary>
+
 >> Uh so what actually sits in ingress, right? Uh so you you you can think of it as a function. It can take in what it knows about the request and current state of the system and it returns one of the three answers like if we have to admit the request. So the admit is the request enters the engine now and memory is committed for this moment. If it's deferred with a time we can call toao hold on like uh hold on and come back after some time and there is another decision which is with uh reject with a code that no here is the reason why and until the policy says admit the request cost you nothing. It holds no GPU memory at all.
 
 Now moving on to the next slide.
@@ -227,6 +242,7 @@ Now moving on to the next slide.
 uh to make the call well the policy needs two views at the same time from the request and from the engine. So from the request how long the input is, which client or tenant sends it, which agent session it belongs to, and a deadline. And from the engine point of view, how long uh KV cache is, how long the oldest request has been waiting in the queue, how often the prompt is already cached, and how how loaded each pool of replica is. Now look back at the ST. The gateway has left side and the engine has the right side. Nobody has the both.
 
 And that's really why admission has to be its own layer. Now moving on to the next slide.
+
 </details>
 
 >> 这里我们将这 8 种信号转化为清晰的规则。每一项信号都会与阈值进行比较，一旦跨过阈值，就会触发对应的动作：
@@ -243,9 +259,11 @@ And that's really why admission has to be its own layer. Now moving on to the ne
 
 这里有一条经验法则：优先挑选能在“秒级”发生变化的动态信号（例如队列排队时长），而不要依赖一分钟的平均值。因为编码智能体可以在 2 秒内打出 40 次调用，一分钟平均值在面临这种瞬时冲击时根本来不及反应。
 <details><summary>Original English</summary>
+
 >> Here are those eight signals turned into simple rule. Each one is compared to threshold and when it crosses it pushes towards the outcome in the colored pale from the request side.
 
 If the input is too big to fit in the memory headroom just refer it. If a client or tenant is over it share reject it with 429. If one agent session has too many calls in flight defer with extras. If waiting would make a request miss its deadline anyway reject it from the engine side. Uh you can see at the bottom half of bottom half side. While KB cache is under high water mark admit it. When the oldest request has waited longer than your target defer it. If the prompt is already cached admit it first because it's cheap to serve. And when every pool is full, reject it with 529. One rule of thumb, pick the signal that changes in second, like a QH, not a one minute average. A coding agent sends 40 calls in 2 seconds. A minute average won't even notice. So that's what the policy reads. Now what does it say back? Now moving on to the next slide.
+
 </details>
 
 >> 我们逐一解析这三类反馈结果，并分别从服务端行为和客户端应对两个视角进行拆解。
@@ -271,6 +289,7 @@ If the input is too big to fit in the memory headroom just refer it. If a client
 - 收到 529 时，盲目加大力度重试只会让局势雪上加霜。此时应该延长等待时间、切换至其他备用模型提供商，或者直接将当前任务挂起留待后延。
 - 无论面对哪一种拒绝，都必须设立重试预算（retry budget），采用指数退避（exponential backoff）加抖动机制；若连续多次尝试均告失败，则应如实告知最终用户当前状况。因为收到拒绝后依然全速重试，正是我们在开篇提及的那些系统复盘事故的罪魁祸首。
 <details><summary>Original English</summary>
+
 >> We will take the three answers one at a time and look at each from both sides. What the server sends and what your agent should do with it. First, yes, the server sends back a 200 and the response starts streaming. At that moment, three things happens inside the engine. It commits KV cache from the whole prompt and the request joins the running batch and decode one token per step alongside everyone else and it holds that memory until it finishes or until the client disconnects.
 
 That's the commitment from part one just in the form of an HTTP response which is why the admission decision has to happen before 200 never after it.
@@ -296,6 +315,7 @@ Now uh handling a reject. So how should agent react on 429? Reduce your own load
 And on 529 retrying harder only makes this worse. Waiting longer switching to different model provider or park the task for later. and one either and on either one keep a retry budget. Use expansion exponential back off with jitter which means waiting longer after each failed try and after few tries tell the user what's going on because a reject that gets retrieded at full speed is how you end up in one of the postmodm from the talk at we described at the starting.
 
 Now over to you Hershel
+
 </details>
 
 ---
@@ -308,6 +328,7 @@ Now over to you Hershel
 
 在代理层设置固定在途并发上限（fixed cap）会稍微近一步，它统计每个副本上正在处理的在途请求数。但问题在于，一个简短的提取任务和一个长耗时的复杂规划工具调用，在计数器里被等同视之；然而 GPU 的实际承载能力在每一个批次中都在动态变化。因此在实践中，这种做法大多会导致队列积压，最终全凭客户端超时来被动拒绝。无论是网关还是代理，都不知道打进来的 40 次调用到底是轻量级还是昂贵消耗。而具备成本感知（cost-aware）的策略则能结合引擎当前的实时状态，预估每个请求在 KV 显存与 token 上的真实成本，在请求真正侵占显存之前果断说不。一言以蔽之：数量（count）并不等同于成本（cost）。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: three.
 
 Thank you P. Uh so this is the module three where we will try to learn about the different strategies uh that have been rolled out for the admission control. So far we have seen that no layer in the today's stack asks where uh whether there is a room and that layer is ours to add and now we give it a brain. So we will look at why counting requests isn't enough. Breaking a policy down into four different choices. See what four different research paper chose and finish with a decision tree that you can use onto your own ecosystem.
@@ -317,6 +338,7 @@ So let's start with what most team already have which is counting. Yes. Counting
 Neither one knows whether our 40 calls are cheap or expensive.
 
 The cost of air policy does though and it estimates each request will actually cost what each request will cost in the KV memory and the tokens using the live state from your engine. And it says no before the request actually takes up the memory. So the short version is count is not a cost.
+
 </details>
 
 **Hershel Jan**: 如何构建你自己的策略？这里包含四个选择维度：
@@ -347,6 +369,7 @@ The cost of air policy does though and it estimates each request will actually c
 
 现在对比一下成本与我们的场景：智能体在 2 秒内打出 40 次调用，耗时 5 秒的优化器在排队决策还没算完时，现场早就过时了。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: How do you build your own policy? So there are four choices here. The first is the unit which tells you what you are actually admitting. Are you admitting a single request? Are you admitting an agent session or are you admitting a tenant? The two second is the signal which means what is that the policy is watching for taking an admission decision. This could be as simple as your memory pressure which is your KB pressure. It could be your Q depth. It could be your deadline slack. That means whether your request is able to meet your SLOs's or not.
 
 And whatever it is, it has to actually move when the system gets busy. So three is the rule which means how does the signal gets turned into a decision. So rule is used for that and that can be anything from a simple threshold that takes microscond to a full optimizer that takes seconds.
@@ -378,6 +401,7 @@ Third is an optimizer which solves like one big planning problem across all the 
 And the fourth is the formal bound uh which does the math on the worst case. Can this request still meets its deadline? The example is the Kronos on which uses the like time to first token and it uh provides you like a microcond level latency.
 
 And now hold that cost column up against our agent. It sends 40 calls in 2 seconds. A 5-second decision shows up after every party is over.
+
 </details>
 
 **Hershel Jan**: 来看这四篇学术论文的具体做法：
@@ -399,6 +423,7 @@ And now hold that cost column up against our agent. It sends 40 calls in 2 secon
 
 这自然引出了第四部分：当你拥有了一套策略后，该如何进行严谨的基准评测？接下来交还给 Perv。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: So what the four papers did as the complete policy fluid weight admits single request uses the threshold on your KV use and reports 10 to 25% improvement. Conqueror is the one that admits your VO agents. It uses your dual gate and reports four to 4x uh the throughput of the SG lang but it was tested offline. Uh QLM admits the request plans across the W feed and reports 40 to 90% gains at about 5 seconds per decision. Kronos admits requests against their deadline slack with a formal bound and takes deadline misses from 99% down to zero. Definitely very amazing accomplishments.
 
 So each purper used a different model engine and a workload. So please don't read this as a leaderboard.
@@ -416,6 +441,7 @@ If there is no deadline requirement, the second question that you can ask is doe
 And that gets us to the benchmarking like once you have a policy, how do you benchmark?
 
 So I will be handing it over to pop.
+
 </details>
 
 ---
@@ -436,6 +462,7 @@ So I will be handing it over to pop.
 
 为什么分母必须包含被拒绝的请求？试想一下极端情况：拒绝掉 95% 的流量，只把剩下的 5% 伺候得极其完美。如果你只统计被接纳的请求，你的 SLO 达标率高达 100%，看起来令人惊叹，仿佛可以直接上线；然而在“准入约束下的有效吞吐”指标下，实际得分只有 5%。如果只计算保留下来的请求，丢载（shedding）看起来毫无代价，但事实并非如此。
 <details><summary>Original English</summary>
+
 >> Thank you. So now moving on to part four which is benchmarking. As we just saw no publish policy fit a coding agent cleanly. So you are going to adopt one or you you will have to build your own and then you have to prove if it's actually working or not. So to now moving on to the next slide you would have to test your policies right so for that you need four things first is your cluster your policy and trace and score. So let's dig deeper into each. So your cluster of the first measure it it is capacity with no admission control at all. The load your replica can sustain on their own. Every load level at after this is described as multiple of your number like multiple of that number and uh about the policy u which signals it reads what limit it uses and what it does when it says no. The third one is trace which is a record of real traffic that you replay using code coding agent traffic ramping from half your capacity up to twice your capacity.
 
 Four is a score. Then they run the same trace twice. Once with the policy and once without and then you can compare your result. The score is where the most people go wrong. So let's look look at that. Now moving on to the next slide which is uh how how you score. The score we recommend is called goodput under admission. So you can see the formula on the screen. The top of the fraction is the request that met their SLO their latency target. That means the answer started on time and it never stalled for too long between tokens.
@@ -443,6 +470,7 @@ Four is a score. Then they run the same trace twice. Once with the policy and on
 The bottom of the fraction is every request that arrived including the one which got rejected. Why does the bottom matter so much?
 
 So try this. Uh refuse 95% of your traffic and serve the remaining 5% perfectly. If you only count what you admitted, your SLO attainment is 100%. Looks amazing, right? Just ship it. But no like good put under admission says 5%. Shedding looks three when you only account the request you kept. It isn't.
+
 </details>
 
 >> 第二个必须做对的事情是工作负载（workload）。基准测试只有在尽可能贴近真实流量特征时才有参考价值：
@@ -462,6 +490,7 @@ So try this. Uh refuse 95% of your traffic and serve the remaining 5% perfectly.
 
 这并不是要求大家推翻评估体系，而是要求大家坦诚透明地记录自己的测试条件。我们在阅读学术论文以及评测自身策略时，都应将其作为检查清单。手工逐项记录这七点极为繁琐，因此我们打造了一款默认自动记录全部七项要素的开源工具：**admit-perf**。
 <details><summary>Original English</summary>
+
 >> So moving on to slide 42.
 
 The second thing to get right is the workload. A benchmark only tell you something if it looks like your real traffic.
@@ -483,6 +512,7 @@ Signal liveless which is no paper report.
 How many times you repeated the run and how much the result varied not one lucky run. Where each parameters comes from, turned on this setup, borrowed from somewhere else or left at the default.
 
 Whether the rejected request count in a good put denominator and the full configuration and the full configuration is model, engine, version, hardware, workload, SLOs's and baseline. None of this ask anyone to change how they evaluate. It just ask them to say what they did. Use it as a checklist when you read on on a paper and when your benchmark and when you benchmark your own policy. Doing all seven by hand is painful. So we built a tool that records all of this uh as as a default.
+
 </details>
 
 >> **admit-perf** 是集成在同一个代码库中的双模工具：
@@ -498,6 +528,7 @@ Whether the rejected request count in a good put denominator and the full config
 
 我们将资源置备与基准测试特意拆分为独立命令。因为加载模型需要数分钟，所有策略必须在完全相同的部署环境下面对检验。如果在切换策略时重新置备环境，就会引入环境变量干扰。部署环境保持恒定，策略才是唯一的变量。
 <details><summary>Original English</summary>
+
 >> So uh the tool is admin perf and it's it it's two things in one repository. So in production if you see it's a library you put in front of VLLM or SG lang it decides admit defer or reject for every request that's ingress layer from part two.
 
 So if you also see we on the right side uh it's uh in in a benchmark it's a harness that runs any policy against a real engine on a real GPU and reports what the policy cost both sides calls the same function policy decide. So the policy you benchmark is exactly the policy you deploy.
@@ -513,6 +544,7 @@ Uh and so now provisioning and benchmarking are separate commands on purpose. Lo
 If you are reprovisioned between policy, you would change the very thing you are trying to hold a constant.
 
 The deployment is constant. The policy is variable.
+
 </details>
 
 >> 此外，策略必须显式声明它所读取的信号，这是 admit-perf 破解前面提到的盲区陷阱的方式。
@@ -530,6 +562,7 @@ The deployment is constant. The policy is variable.
 
 大家今天就可以直接上手体验 admit-perf，无需拥有昂贵 GPU。代码库内置了一个轻量级的仿真引擎（fake engine），它完整实现了生产所需的三个接口，在承受负载时能够模拟真实运行负载。你可以直接在笔记本电脑上完成整个流程的测试。如果你将自研策略打包成独立模块，admit-perf 会自动发现并加载，无需改动工具库本身。欢迎大家踊跃贡献新的策略实现、工作负载模型、引擎适配器或指标定义。
 <details><summary>Original English</summary>
+
 >> So now uh here a policy must declare the signal it reads. This is how admit perf deals with the trap I just showed you. Every policy has to declare the signal it needs. This KV cache threshold policy says I require KV used correction which is the share of the KV cache in use. If the engine cannot report that signal, the run stops at the startup with an error. You can actually read without the check a missing signal reads as a zero and KV cache threshold that always sees zero admits everything. It's quietly turned into the no admit baseline while your results looks completely normal. So policy that cannot see its signal should fail loudly and not just fail silently.
 
 Um so here what we did is every decision is recorded with the state it saw. Every run leaves behind a folder you can open inspect. There would be four files as you can see on the screen. Those are manifest JSON summary JSON decision JSON and uh out outcome JSON. So what each does is uh you can take a look deeply once you run the results. Now we we will be looking at the shading cut. So shade shading 37% cut tail latency. So here are the four results how they will look like on a real GPU. The setup small model we used quen 2.5 uh and it's a half billion model on a A10 GPU. The engine was kept out at four sequ sequences at a time. Eight request at 14 per second two repeats.
@@ -537,6 +570,7 @@ Um so here what we did is every decision is recorded with the state it saw. Ever
 If you look at the first row with no admission control, the P95 time to first token was about two two and two and a half around 2 and a half seconds and P 45 sorry P95 means 95% of the requests were faster than that and it swung by about 700 milliseconds either way. Now the last row if you see with a queue up policy that allows at most two request waiting 60 63% of requests were admitted and the P95 dropped to about around 1 second that's 2.5 times better with the exact the good same put now if we look at the signal matter more than the threshold but this This is the result I love most. Same run. KV cache usage peaked at half a percent. The queue got 24 requests deep on a small model. KV cache is huge compared to the four short sequences. So it never comes close to filling. All of the pressure showed up in the queue. Instead, a KV cache pressure policy would have botched a flat line and admitted everything. that that's the row of choice from two. So
 
 now here and you you can try it today. You don't need a GPU. There is a small fake engine that speaks the three endpoints admit puff uses and it gets busy under load just like a real one. So you can test the whole setup on your laptop. If your right policy is your own package, admit perf discovers it automatically. No change to the repo and contribute contributions are very welcome. New policies, workload, engine adapter or matrices.
+
 </details>
 
 ---
@@ -549,6 +583,7 @@ now here and you you can try it today. You don't need a GPU. There is a small fa
 
 最后，进入总结环节。非常感谢大家的耐心与宝贵时间。这里附上了我们的两个开源项目。这一切始于我们在编写《大规模 LLM 推理》手册时的思考，在调研行业现状时发现了这些空白，进而打造了 admit-perf。上面附有源码链接，欢迎大家亲自体验、提交 issue、贡献代码。核心目标在于帮助大家构建准入策略、完成科学基准评测，并确保推理集群长治久安。谢谢大家。
 <details><summary>Original English</summary>
+
 **Hershel Jan**: Okay.
 
 So if you want to remember like one slide just make it this one that when you are accepting the request in your inference clusters you need to have a mechanism to say no early something that works at the ingress something before saying yes to the request before that request goes into the GPU before that request takes up your memory.
@@ -556,14 +591,19 @@ So if you want to remember like one slide just make it this one that when you ar
 and per added clearly. There are a couple of error codes that your admission policies return. You need to handle those requests and those errors.
 
 And with that we would like to come to the closure. We would like to thank you all for your patience, for your time. And here are like two of our projects. It all started as part of the LLM inference at scale handbook. We and when we were doing the survey, we found the gaps and we prepared admit puff. So here is the source code for it. Feel free to go to it and like experiment with it. Raise the issues, contribute to it. idea is to build your admission policies, benchmark them and be confident that it uh helps you keep your cluster stable. Yeah.
+
 </details>
 
 >> 谢谢大家。
 <details><summary>Original English</summary>
+
 >> Thank you everyone.
+
 </details>
 
 >> 谢谢大家。
 <details><summary>Original English</summary>
+
 >> Thank you everyone.
+
 </details>

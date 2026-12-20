@@ -1025,7 +1025,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **采访者**: Now he could because he had a hunch. He had an intuition that there was something here. He let agents run with it and the number of PRs that like all right we fixed this we fixed this I think total the PR the P1 project I maybe misremember but I think it was like 12 PRs like just fixing all sorts of things where I look at the single PRs I'm like yeah actually okay yeah makes sense I look at the total sum of it you've changed 2500 lines of code you're like you've done that in a few days
+
 </details>
 
 **采访者**: 这真是，我从未听过有人做**P1优化**，因为它感觉像是一个虚荣的体验，完全没有商业意义。这不是真的，对吧？因为所有东西都会累积起来。但你知道我的意思，对吧？
@@ -1663,4 +1665,5 @@ status: evergreen
 <summary>Original English</summary>
 
 **采访者**: This was a fascinating conversation and I love the energy that David has. I hope some of this energy that is obvious in person also came across to you. I really appreciated that David was open that his stance did not change about AI because his philosophy changed. It's just that the tools became good enough to do useful stuff. AI for autocomplete was annoying for experienced developers. AI agent that can produce pretty good working code by themselves on the other hand are now pretty useful. And yet David kept coming back to taste, judgment, and craft. He wasn't just saying just let the model write whatever. It's the opposite. He has a very high quality bar and he wants the output to be code that he would actually be proud to merge. It feels like AI might make good judgment even more valuable than before. I also really liked how David thinks about the importance of design. At 37 Signals, designers help figure out what should be built, how it should work, and increasingly even decide how it gets implemented. I wonder if 37 signals is a step ahead of the industry in thinking about designers a bit like developers as well and developers a bit like designers as well. Finally, I found David's take that we might have hit peak software engineer an interesting argument. David thinks we'll produce more software than ever. But his observation is that we might be nearing the end of the time when developers could command high compensation simply because they were the bottleneck. My two cents is that there will surely be high demand for professionals who can build profitable software. But this will mean software engineers who are not only good at coding or using AI to generate code, but can oversee building complex systems have taste and business sense as well. If you'd like to hear more from David, check out a bonus episode with him linked in the show notes. Also, check out the show notes for related to pragmatic engineering deep dives on software craftsmanship and practical ways of building software. If you enjoyed this podcast, please do subscribe on your favorite podcast platform and on YouTube. And a special thank you if you also leave a rating on the show. Thanks and see you in the next
+
 </details>

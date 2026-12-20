@@ -317,6 +317,7 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Rachel Abrams**: and they're getting added because the government realized that we should not be refereeing the minutes of air time on a news broadcast because a news broadcast should be dictated based on what is newsworthy.
 
 </details>
@@ -915,7 +916,9 @@ status: evergreen
 
 **Daniel Sur**: The factchecking seems so egregiously one-sided.
 
-</</details>
+</
+
+</details>
 
 **Jim Rutenberg**: **特朗普**说：“他们在俄亥俄州斯普林菲尔德吃猫吃狗。”主持人打断他进行事实核查。他们没有核查**卡玛拉·哈里斯**。辩论结束后，特朗普非常愤怒，他说他们应该吊销**ABC**的许可证，因为我想提醒大家的是，在特朗普的第一任期，他经常说的一句话就是：吊销他们的许可证。吊销他们的许可证。
 

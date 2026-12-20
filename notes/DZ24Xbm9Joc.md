@@ -37,17 +37,23 @@ status: evergreen
 
 **>>**: 大家好。我们今天在这里探讨如何构建能够跨整个网络运行的金融智能体（financial agents）。希望大家今天在纽约过得愉快。我是 Jay。
 <details><summary>Original English</summary>
+
 **>>**: Hello. Hello everyone. We are here to talk about how to build financial agents that work across the entire web. I hope you've been having a great day so far in New York. I am Jay.
+
 </details>
 
 **>>**: 我是 Amarik，我认为最适合开始的地方是：究竟什么是浏览器智能体（browser agent），对吧？如果仔细想想——首先如果回到上一张幻灯片，大家快速举个手，今天在场谁正在构建智能体？请举手。好的，我们来对地方了。
 <details><summary>Original English</summary>
+
 **>>**: I'm Amarik and I think the place to start is what even is a browser agent, right? So if we think about it and first if we want to go back to the previous slide, quick show of hands, who is building agents today? Show of hands. Okay, we're in the right place.
+
 </details>
 
 **>>**: 那有谁是从事金融运营相关工作的？我听说今天有相关的会议在进行。有做金融的吗？好的，现场多是工程师。如果大家在演讲过程中想向我们提问，可以扫描这个二维码，随时提问。
 <details><summary>Original English</summary>
+
 **>>**: And who works on like finance operations? I heard about some conference going on today. Anyone in finance? Okay, couple more engineers. If you also want to ask us any questions throughout, you can scan this QR code and you'll be able to ask away.
+
 </details>
 
 **>>**: 太棒了。回到正题。那么什么是浏览器智能体？如果你深入思考一下，当一个智能体需要访问网络、与网络互动、从网页读取信息、在网页上执行操作时，它就需要一个浏览器。无论它是订机票、规划你和你妻子的约会之夜，还是获取竞争对手的定价信息，它通常都需要一个浏览器，以便访问那些最难触达、既没有 API 也没有 MCP 的网站。简而言之，只要是需要在网络上完成的任务，你的智能体就应当具备名为“浏览器”的工具。
@@ -60,6 +66,7 @@ status: evergreen
 
 于是，浏览器智能体登场了。再次强调，我们是 Ramp 的深度用户。我来参加这次会议的机票就是用我的 Ramp 卡预订的。用那张 Ramp 卡完成订票后，Ramp 立刻启动了一个浏览器智能体。该智能体前往达美航空（Delta），登录账户，抓取收据，并将其与交易记录进行匹配。一旦他们做到这一点，一切看起来都很美好；但当你进行大规模操作时，必然会遇到防机器人机制。那么，你该如何减少这种摩擦？如何避免被网站拦截？
 <details><summary>Original English</summary>
+
 **>>**: Cool. Back to the show. So what is a browser agent? An a browser agent if you think about it, if an agent needs to access the web, interact with the web, read information from the web, take action on the web, it needs a browser. Whether it is booking a plane ticket, booking a flight, planning a date night for you and your wife, getting some pricing information on a competitor, it typically needs a browser to be able to access those hardest to reach sites that don't have an API or don't have an MCP. And so in a nutshell, anything that you need to do on the web, your agent should have the tool called the browser.
 
 Show of hands, who knows these three companies? Ramp, Bill, Stripe. They familiar with the crowd? Cool. When you think about what these three companies have in common, well first they're all financial institutions, they're dealing with highly sensitive information, but when you think about it for like Ramp, Bill, and Stripe, a lot of this information lives on the hardest to reach parts of the web, whether that is behind a portal where you need to log in, whether it's on a website that is heavily protected by antibot. It is extremely challenging to get access to this information, and the answer is using browser agents. So, if we want to start off, we'll go with Ramp first.
@@ -69,6 +76,7 @@ So, Ramp, I'm sure everyone in this room is familiar with Ramp. We actually are 
 They didn't know about the browser agent. So, instead, they're like, let's just put together a team of humans, and they will log onto these portals, and they'll go fetch these receipts. Well, that can that can be good for a series A, series B company, but when you start growing and scaling to the to the masses that uh Ramp is at, you need a more efficient way. You can't continue to hire humans. You're just going to be bottlenecked by the limitation of scale.
 
 So, in comes browser agents. And now, again, we are big users of Ramp. I booked my flight to this conference using my Ramp card. Immediately after booking my flight on that Ramp card, Ramp spins up a browser agent. That browser agent goes to Delta. It logs in. It captures that receipt, and it matches it to the transaction. Um so, once they do that, that's that's all good and dandy, but when you're doing it at scale, you're going to run into things like antibot. So, how do you reduce that friction? How do you eliminate getting blocked?
+
 </details>
 
 ### 从笔记本到数据中心：Chromium 分叉与反指纹
@@ -117,6 +125,7 @@ So, in comes browser agents. And now, again, we are big users of Ramp. I booked 
 
 我想请大家扫描这个二维码，系统会从这 100 个网站中随机为你分配一个。有谁看到浏览器界面的话请告诉我一声。我想向大家证明，这些浏览器运行在我们的云端，并且你可以直接访问。谁的页面加载完成了请喊一声。
 <details><summary>Original English</summary>
+
 **>>**: And to understand this, I really want to go back to how does the browser work on your laptop? Think about Chromium or Safari or dear. Chromium allows you to access the web. It's an executable binary. And right now from this slide we can see that we are booking a flight to New York. And in the background, your browser has an entire fingerprint. It knows your browser version, uh there's OS, there's fonts, there's screen size, and even time zone. The website also sees a familiar visitor. Maybe you visit the site before, maybe you've got some cookies. You've logged in or you've booked too many trips on the same account. There's a familiar pattern as well. Each request will go through a net You've got a network reputation. And all the navigation, you are clearly a human. And now the problem comes when you try and put that same version of Chromium into a data center.
 
 And that's when we scale beyond the laptop. We need to replicate it. For companies like Ramp, they are not going to have thousands of laptops open running a different human version of Chromium. They're not going to have one person with a cron job running this either. They need scaled infra that lets them get to sites reliably. The problems start to appear though when you put that same Chromium in the data center.
@@ -130,18 +139,23 @@ So we forked it. And I could go on forever on how many changes we made to the Ch
 So, why don't we put it to the test? We've got a snippet here and I'm going to ask Aric, can we launch a browser? Okay. And bear in mind the Wi-Fi has been terrible today. So, it's launch is going to take a second to render and we are now looking at an iframe of a live view of a hosted browser on BrowserStack. That's great. We can go to Rome. Okay, nothing special. Let's stop that. And let's go to the next slide. Why don't we launch 100 browsers? Do the exact same thing but we'll launch them concurrently. Okay. And to the next slide. Um now what's going to happen in the background is I'm calling the same thing with a bunch of different websites and you will be able to Aric scroll through the um some of the sites and we're not automating at the moment. We're just going and visiting the sites as 100 browsers.
 
 Now I'm going to try something for the next minute. Um I set this up very quickly and the Wi-Fi is a little sucks a little bit. And it's all through an Engrok portal on my laptop. So, if it doesn't work, uh we'll move on. Um I want everyone to scan this QR code and you will be able given a random website out of one of these 100. Um someone tell me if they can see a browser. I'm trying to prove to you that these browsers in our cloud and you have access. Someone shout out when they're when it's loaded.
+
 </details>
 
 **>>**: 希望演示之神眷顾我们。
 <details><summary>Original English</summary>
+
 **>>**: Hopefully the demo gods are with us.
+
 </details>
 
 **>>**: 看到浏览器了吗？太棒了。还有其他人打开了吗？很好。太酷了。漂亮。实际上你还可以与它交互——通过 iframe，你可以点击、控制、移动并执行各种操作。这引出了我的下一个话题。我先把它停掉。谢谢，Eric。
 
 这就带出了下一个问题：控制。我们该如何控制这些浏览器？
 <details><summary>Original English</summary>
+
 **>>**: Yeah, you got a browser? Awesome. Yeah? Got another one? Great. Cool. Sweet. Nice. You can actually interact with this as well. Um through the iframe you can click, control, move and do things. And that takes me on to the next thing. I'm going to uh stop that now. Thanks, Eric. Um Um let's take me on to the next thing is control. How do we control these browsers?
+
 </details>
 
 ### 控制层面：开源 SDK Stagehand 与 DOM 降维
@@ -152,19 +166,25 @@ Now I'm going to try something for the next minute. Um I set this up very quickl
 
 对此的解决方案依然是能够使用浏览器的智能体。对 Bill 来说，核心概念在于：我们如何构建一个能够与数千个不同门户网站交互并执行操作的单一智能体？一个智能体，数千个不同门户。
 <details><summary>Original English</summary>
+
 **>>**: And just to sum this up, Ramp now can deploy thousands of browser agents. They have saved north of 30,000 manual hours in data entry that is done that used to be done by humans that is now done by agents, and their scale has gone up 5x. So, just by switching from humans to agents, they were able to accelerate their business and save a bunch of those hours, which now they can dedicate to other initiatives across Ramp.
 
 When we talk about Bill, so Ramp scale and access. Now, it's about control. Everyone's familiar with Bill. Um Bill, you know, processes a ton of payments across thousands of different vendors. When you think about using agents to do that, the biggest challenge is well, every portal Next slide, please. Every portal is different. The checkout flow is different. The process to fill out the payment is different. The UI changes. So, in reality, the way Bill thinks about this is it's impossible to automate with agents. That's why we need a team of humans to go click through portals and do this on behalf of our customers. Um and again, the answer to this is an agent that can use a browser. Um and so, for Bill, the notion was how can we build a single agent that can interact and act upon thousands of different portals. One agent, thousands of different portals.
+
 </details>
 
 **>>**: 这就引出了 Stagehand。Stagehand 是我们开源的 SDK，让你能够控制浏览器。可以把它想象成构建在 Playwright 之上的高级工具。
 <details><summary>Original English</summary>
+
 **>>**: Um that brings us to Stage Hand. Stage Hand is our open-source SDK that lets you control a browser. Think about Playwright, but built way on top of it.
+
 </details>
 
 **>>**: [发出嗤笑声]
 <details><summary>Original English</summary>
+
 **>>**: [snorts]
+
 </details>
 
 **>>**: 你的智能体将使用 Stagehand 来控制浏览器。我稍后会向大家展示它是如何工作的。请看下一张幻灯片。
@@ -193,6 +213,7 @@ Stagehand 会获取网页的 DOM 和无障碍树（accessibility tree）以及�
 
 当你把这两者结合起来：浏览器端提供规模化支撑，Stagehand 提供控制能力。接下来我们将向大家展示一个同时运用这两者的例子。
 <details><summary>Original English</summary>
+
 **>>**: Your agent will sit and use Stage Hand to control the browser. I'm going to show you a little bit how. Go to the next slide.
 
 I want to start with understanding again what is wrong with Playwright. Playwright's great. I first learned how to code by using Selenium and beautiful soup and writing Playwright scripts by hand. This was before AI. Now, I can't remember last time I coded. And so, with Playwright, what the problem is is as soon as that website changes, the button moves, the text box changes like from first name to just name. In the in the back, like when you're looking for that XPath in Playwright or you're trying to click on an element or a selector, your script's also going to break. And now, that's fine if you're doing one-off tasks and you're running everything locally, but when you try to scale like a company like Ramp or Bill, you need reliability every single time. The reason we like built Stage Hand was because we wanted to give the ability to agents to navigate the web and control them. Next slide.
@@ -202,6 +223,7 @@ So, how does it actually know? What's different? Well, if you play play Sorry. W
 Now, you may be thinking it might get expensive, but that's where we have our excellent engineers behind Stage Hand. And to demonstrate this quickly, Eric, if you could hit that compare button. If you were to use an agent with playwright, you'd be sending everything on the left. Uh, that's 122k tokens. And that's a raw HTML. And you ask your agent, "Where do I click? Where do I go to?" What Stage Hand does before it hits that agent is it shrinks the DOM to a really cool accessibility tree, where we're only sending like 4,000 tokens for this same example. And it'll give direct selectors. So, Stage Hand will go, "Click that." Save a lot of money on um the amount of tokens that you're sending, but also reduce the context and get quicker results.
 
 And if we go next, another reason why we use um Stage Hand and with Browser Base is because there's fewer net There's fewer round trips. Let's say we are currently controlling a browser in a data center. We've got to talk back. We send the HTML back and forth every single time. What we do at Browser Base is we put Stage Hand next to the browser. And that What that means is Stage Hand is a Chrome extension on a hosted browser. So, those actions become a whole lot quicker, and there's no round trip latency from those actions and those like instructions from the agent of where to click and where to go next. And so, when you bring these two things together, you need scale from the browsers, Stage Hand gives you the control, and we're going to show you an example that use both.
+
 </details>
 
 ### Stripe KYC 案例与 Stagehand 三大核心原语演示
@@ -210,7 +232,9 @@ And if we go next, another reason why we use um Stage Hand and with Browser Base
 
 现在看 Stripe。在座的各位对 Stripe 都很熟悉。Stripe 每月、每季度、每年都要入驻数千乃至数万家商户。同样，他们清楚要获取信息以验证这些企业是否真实存在、是否是合规的合作对象，唯一的途径就是通过浏览器。而在浏览器智能体出现之前，他们只能依靠人工团队打开浏览器，逐一访问各州州务卿（Secretary of State）门户网站来获取信息。因此，一个快速的转变就是使用浏览器智能体去自动化执行这一 KYC（了解你的客户）验证流程。
 <details><summary>Original English</summary>
+
 **>>**: This is our last example. So, with Ramp, we saw that browser agents solve the issue of scale and access to heavily protected sites. With Bill, it was adaptive automation. How can browser agents enable you to interact with thousands of of different portals with ha- without having to manage thousands of different playwright scripts. Now, with Stripe, everyone's familiar with Stripe in this room. Stripe onboards thousands, tens of thousands of merchants on a monthly, quarterly, quarterly, yearly basis. And again, they knew that the only way to access the information to verify that these businesses were real and they were the right business to work with is through a browser. And this was before the age of browser agents. So, they had a team of humans going on and going to Secretary of State portals and using the browser to get that information. So, a quick switch is being able to use the browser agent to go and automate this KYC verification.
+
 </details>
 
 **>>**: 我们再深入了解一下 Stagehand。除了像 Bill 那样直接使用完整的智能体，你还可以使用 `act`、`extract` 和 `observe`。这三者是 Stagehand 向开发者开放的关键原语。
@@ -265,6 +289,7 @@ Stagehand 让我们无需人工盯盘就能完成导航。
 
 好的，非常感谢大家。这就是我们的分享。
 <details><summary>Original English</summary>
+
 **>>**: Um let's dig a bit more into Stage Hand here. Um so, we have instead of using a direct agent like Bill, you could use act, extract, and observe. Those [snorts] are three key primitives that Stage Hand we give we expose to you as developer. Um one is observe, find the learn more button. Um this is taking action. Next slide. Act, click the login button. Next slide. And then the extract. Now, this is my favorite one because you can extract anything into a Zod schema, which is great for engineers because we're taking really messy unstructured data on the web and converting it to a really easy-to-use data and readable and send it to an agent.
 
 Next slide. Now, I'm going to show a couple more demos. We're going to start with one company website and we're going to go to Chipotle and find out what it sells using Stage Hand. Um and next slide then. Okay. So, this browser will now spin up on a hosted browser and browse page and it's going to use Stage Hand um extract to extract it. And there we go. We've got Chipotle Mexican Grill. Um it's selling some lime chips. Cool. Uh if we press stop. Now, this is where it's going to get fun. Let's go for the next one. And now we're going to research four different sources for Chipotle. We're going to go to their website, investor page, SEC filing, and New York Stock Exchange listing.
@@ -274,9 +299,12 @@ Okay? So, we're running and all right, you can also scroll once they load. Okay,
 Okay, cool. Let's stop that. And let's go to the next one. Now, we're going to do 20 companies for the same three sources. And we're going to hit run. And bear in mind, this is the same code that's running on every single website. Then, we go to the next slide. And we can see Chipotle will come up at the top. I'm getting hungry now. Um JP Morgan. Um there we go. All right, keep on scrolling. Let's see what else is there. Golden Sachs. Going and doing the same tasks across every single site without interruption, unblocked, all using Stage Hand as well. And it's really cool cuz it's a verified browser that I mentioned at the very start, which means that you don't get hit with as many CAPTCHAs. And if you do, we solve them. And the Stage Hand allows us to navigate without anyone looking at this.
 
 Okay? And we can stop there. And I think we can see some results on the right-hand side. Um next slide. Okay, cool. We've got some of the results here. Um SEC filing data. Keep on scrolling. I honestly have no idea what the SEC stuff means. I'm not a finance guy. But, hopefully it's useful. Cool. Um let's go to the next slide. And so, that SEC template I was something I built a while ago. If you want access to that particular, just the SEC one, you can do. Um, but we also have if you want to get started with anything browser-based or anything I showed, we have if you go to our website, we have a copy prompt which you just send it to your agent and that'll do a lot of the work as well. Uh, next slide. Okay. Thank you so much. That's our talk.
+
 </details>
 
 **>>**: [掌声]
 <details><summary>Original English</summary>
+
 **>>**: [applause]
+
 </details>

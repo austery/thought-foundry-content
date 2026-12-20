@@ -32,7 +32,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: From the New York Times, it's the headlines. I'm Tracy Mumford. Today's Tuesday, December 30th. Here's what we're covering.
+
 </details>
 
 **Tracy Mumford**: 《纽约时报》获悉了上周美国在**委内瑞拉**发动的一次袭击的最新细节，这次袭击是**特朗普总统**一直大肆宣扬的。
@@ -41,14 +43,18 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Unknown Speaker**: There was a major explosion in the dock area where they load the boats up with drugs. They load the boats up with drugs. So, we hit all the boats and now we hit the area.
+
 </details>
 
 **Tracy Mumford**: 据向《纽约时报》简报的人士称，**CIA** 使用了一架**无人机**袭击了一个港口设施，美国官员认为该设施是**Trend Ara** 帮派储存**毒品**以及可能准备将毒品运上船只的地方。虽然美国几个月来一直在海上拦截船只，声称它们走私毒品，但这次码头袭击标志着美国首次在**委内瑞拉**境内采取行动。这表明特朗普政府已对其针对该国总统**尼古拉斯·马杜罗**的施压行动开启了激进的新阶段。白宫声称马杜罗与 Trende Aaragua 关系密切，尽管美国自己的**情报机构**对这些说法表示怀疑。就马杜罗政府而言，尚未直接评论此次码头袭击。但昨天，委内瑞拉内政部长谴责了数月来的所谓“帝国式的疯狂、骚扰、威胁、袭击、海盗行为和谋杀”。
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: People briefed on the strike tell the Times that the CIA used a drone to hit a port facility where US officials think the gang Trend Ara was storing narcotics and potentially preparing to move drugs onto boats. While the US has been targeting vessels at sea for months, claiming they're smuggling drugs, the dock strike marks the first known American operation inside Venezuela. It suggests the Trump administration has launched an aggressive new phase of its pressure campaign against the country's president Nicholas Maduro. The White House has alleged that there are close ties between Maduro and Trende Aaragua even though the US's own intelligence agencies have cast doubt on those claims. For its part, Maduro's government has not directly commented on the dock strike. But yesterday, Venezuela's interior minister denounced months of quote imperial madness, harassment, threats, attacks, piracy, and murders.
+
 </details>
 
 ### 美军东太平洋打击行动
@@ -57,7 +63,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: Meanwhile, the US military carried out another deadly strike yesterday against alleged drug traffickers, hitting a boat in the Eastern Pacific. Pentagon officials said Defense Secretary Pete Hegath directed the attack, which killed two people. They said the boat was traveling along a quote known narot trafficking route. It was the 30th attack of its kind announced by the military since early September. The strikes, which have killed at least 107 people, have been condemned by legal experts and members of Congress who have called them extrajudicial killings.
+
 </details>
 
 ### 俄乌无人机事件与和平谈判
@@ -68,7 +76,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Unknown Speaker**: It's one thing to be offensive because they were offensive. It's another thing to attack his house.
+
 </details>
 
 **Tracy Mumford**: 特朗普总统表示，他对所谓的袭击感到非常愤怒，尽管俄罗斯尚未提供确凿证据证明袭击发生。
@@ -77,14 +87,18 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Unknown Speaker**: Find out. I mean, you're saying maybe the attack didn't take place. It's possible to, I guess. But President Putin told me this morning it did.
+
 </details>
 
 **Tracy Mumford**: 俄罗斯的指控是在特朗普接待了**弗拉基米尔·泽连斯基**讨论结束乌克兰战争的可能协议之后提出的。泽连斯基称袭击的说法是“完全捏造”，并表示俄罗斯捏造此事是为了破坏谈判。俄罗斯官员现在发出了一个严厉的威胁，表示将采取更强硬的立场进行和平谈判，并称他们对结束战争的先前协议的立场将被“修改”。在 2 年前的一次事件中，乌克兰否认发射了两架在克里姆林宫普京住所上空爆炸的无人机，但美国官员认定乌克兰很可能就是幕后黑手。
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: Russia's accusation came just after Trump hosted Blloimir Zilinski for talks about a possible deal to end the war in Ukraine. Silinski called the claims of an attack a complete fabrication and said that Russia had invented it as a pretext to undermine the negotiations. Russian officials have now issued a dramatic threat to harden the country's stance in peace talks and said that their position on previously reached agreements about ending the war would be quote revised. In an incident 2 years ago, Ukraine denied sending a pair of drones that exploded over Putin's residence in the Kremlin, but US officials determined the country was likely behind it.
+
 </details>
 
 ### 联合国援助项目资金危机
@@ -93,7 +107,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: The Trump administration has announced that it will provide an initial $2 billion for United Nations aid programs in the coming year. That will likely keep the US as the biggest international aid donor, even as President Trump has drastically scaled back funding. Over the last decade, the US regularly used to cover a third or more of the UN's total humanitarian efforts. This year that dropped to about 15%. Trump has frequently criticized foreign aid as wasteful and rife with fraud. And the new pledge came with a stark warning for the UN. The State Department told the organization it must cut out what the US called bureaucratic overhead and ideological creep and said individual UN agencies will need to adapt, shrink or die. Across the globe, international relief agencies are facing a funding crisis as many other Western governments make cuts, too. One former UN humanitarian aid official told the Times, quote, "Never has the gap between recorded need and available funding been so severe.
+
 </details>
 
 ### 青少年体育的压力与倦怠
@@ -108,14 +124,18 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Unknown Speaker**: Why do these kids have three full sets of uniforms complete with camo gradients and metallic lettering like they're in the MLB All-Star game? For some families in the US, youth sports have become allconsuming. Listen, a 6 a.m. youth sports tournament on a Saturday will have you starting to root against your kids' team. There are demanding schedules, weekendl long tournaments, even cross-country flights on top of huge financial investments. The nearest I can figure we're spending about 25 grand a year on the, you know, a little over two grand a month on these sports. And I
+
 </details>
 
 **Tracy Mumford**: 虽然体育运动已被证明有助于孩子建立自尊和自信，但越来越多的研究也表明，孩子们正在迅速“烧尽”。研究表明，来自过度严厉的**教练**和**家长**的压力会损害儿童的情感福祉，而过度训练年轻运动员则会导致伤病。要求过高的教练和在场边尖叫的家长显然不是新鲜事，但随着越来越多的青少年体育联赛开始以营利性企业的方式运营，这种压力只会不断升级。为了应对这种新强度，现在出现了一个广泛的运动，旨在加强对教练的培训，使他们能更好地了解**心理健康**问题。据一位专家告诉《纽约时报》，过去几年里，已有七个州开始要求教练接受心理健康培训。一些联赛也开始自己采取行动，聘请顾问来与家长谈论他们在潜在倦怠问题中的作用。一位曾是 MLB 球员并进行此类讲座的人士告诉《纽约时报》：“很多家长是体育迷，他们想看青少年体育比赛的方式就像看职业体育比赛一样。”他说，家长需要退一步，帮助减轻这种压力。
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: and while sports have been shown to help kids build self-esteem and confidence, a growing body of research also shows that kids are burning out fast. Studies have shown that pressure from overbearing coaches and parents can stunt children's emotional well-being and that overtraining young athletes is leading to injuries. Demanding coaches and parents screaming on the sidelines aren't new, obviously, but the pressure has only ramped up as a growing number of kids sports leagues are now being run as for-profit businesses. In response to the new intensity, there's now a broad movement to increase training for coaches so they're more informed on mental health issues. In the last few years, one expert told the Times, seven states have begun requiring coaches to receive mental health training. And some leagues are taking it into their own hands, bringing in consultants to talk to parents about their role in the potential burnout. One former MLB player who gives these talks told the Times, quote, "You have a lot of parents who are sports fans that want to watch youth sports the same way they watch pro sports." He said parents need to take a step back and help turn down the pressure.
+
 </details>
 
 ### 测量山峰高度的工程项目
@@ -124,12 +144,16 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: And finally, years ago, two mountain climbers who are twin brothers set out to climb the highest peak in every state. Once that was done, they started looking at the highest peak in every country. But they had questions about the data. The more mountains they climbed, the more they wondered if the peaks had been measured correctly. They now run a project called country high points where they check for themselves. And in a recent paper, they established new high points in five countries. To make their measurements, they along with a few other collaborators climb with not just food, water, and first aid, but also advanced surveying equipment. Basically, more accurate versions of the GPS installed in smartphones. Where the find my phone dot can be accurate down to a few feet, this equipment measures down to the inch. It probably helps that the two brothers are mechanical engineers. Their project has now helped fill in or correct the topographical record in Gambia, Usuzbekiststan, Togo, Guineasau and more. Of course, getting any maps officially updated is a whole other feat. There can be peerreview processes and different countries have different standards, but the brothers are publishing their info as they collect it. They told the Times, "Our goal in all this is to find the truth."
+
 </details>
 
 **Tracy Mumford**: 以上是今日头条新闻。我是 Tracy Mumford。明天再见。
 
 <details>
 <summary>Original English</summary>
+
 **Tracy Mumford**: Those are the headlines. I'm Tracy Mumford. We'll be back tomorrow.
+
 </details>

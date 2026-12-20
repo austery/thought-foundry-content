@@ -37,6 +37,7 @@ status: evergreen
 
 **JACK DORSEY**: 现在我们能够把所有的信息、所有的工作产物都整合到一个界面中，任何人都可以在任何时间查询，任何人都可以在任何时间基于这些信息采取行动，这切实降低了对沟通层级结构的需求。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Now we can
 organize all the information,
 all the working artifacts
@@ -48,22 +49,28 @@ information at any time,
 and it really diminishes the
 need for the communication
 hierarchy.
+
 </details>
 
 **ALISON BEARD**: Jack，非常感谢你能来这里。
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Jack, thank
 you so much for being here.
+
 </details>
 
 **JACK DORSEY**: 感谢你们的邀请。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Thanks
 for having me.
+
 </details>
 
 **ALISON BEARD**: 好的。让我们先回顾几年前。在2024年，你围绕职能而不是业务部门对Block进行了重组。为什么这是为你们现在推行的智能驱动创新奠定基础的重要第一步？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah.
 So let's start by
 going back a few years.
@@ -75,6 +82,7 @@ important first move
 to set the stage for the
 intelligence-driven innovation
 that you're pursuing now?
+
 </details>
 
 **JACK DORSEY**: 这更多是回到我们最初的起点。2009年创立公司时，我们就是按工程、设计等专业学科进行组织的，当时我们并没有料到会催生出Cash App这样一条全新的业务线。我们最初做的是Square。在Square运营大约五年后，Cash App增长得相当迅速。我们上市时的S-1招股书中只有两处提到了它。但随后它便迅速爆发，于是我们决定尝试在这个大业务内部运行一个独立的业务。
@@ -85,6 +93,7 @@ that you're pursuing now?
 
 因此，我们现在在全公司范围内推行统一的标准，这让部署相似的工具集、政策和文化变得容易得多。过去每个业务都有不同的文化，使用不同的工具。这造成了大量不必要的重复，尤其是当我们更多地开始使用AI工具时，AI为我们规范了许多流程，并让我们更快地推进工作，因为我们不需要再去挑选各种不同的供应商和工具。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: It was more
 getting back to how we started.
 We were organized by discipline,
@@ -150,12 +159,14 @@ to just move faster
 because we weren't choosing
 all these different vendors
 and tools.
+
 </details>
 
 ### 领导颠覆性变革与承担信任成本
 
 **ALISON BEARD**: 是的。你当时承认最初的举措具有颠覆性且让人感到不安，最近转向围绕智能进行组织的调整也是如此，其中包括了今年的裁员。那么，你如何动员你的员工去接受一场将彻底改变他们的角色、并可能消除他们部分工作的变革？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah.
 So you acknowledged back
 then that that initial move
@@ -170,6 +181,7 @@ to embrace a change that's going
 to radically shift their roles
 and might eliminate
 some of their work?
+
 </details>
 
 **JACK DORSEY**: 我想在我的职业生涯中有过很多次，我必须习惯于在别人眼里显得不够可信，习惯于他们觉得——比如我正在做出自己坚信的决定，而这些决定可能显得不够可信，或者不是整个业务体系内大家想要的决定。
@@ -180,6 +192,7 @@ some of their work?
 
 接下来就是确保我始终在沟通这一点。这其实就是解释：我们为什么要做这件事？为什么它很重要？为什么它为我们的未来奠定基础？并不是每个人都会赞同，并不是每个人都会立即相信，但我的职责就是尽可能快地去证明它。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I think there's
 many times in my career where
 I had to be comfortable with
@@ -233,12 +246,14 @@ Not everyone's going to
 believe it immediately.
 But it's my job to prove
 it as quickly as I can.
+
 </details>
 
 ### 将公司塑造成一个智能体
 
 **ALISON BEARD**: 好的，那么现在核心问题来了：把一家公司转变成一个“智能体”究竟意味着什么？在实践中，这如何改变公司的结构方式、运营方式，尤其是创新方式？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah.
 OK, so now the big
 question, what exactly
@@ -250,6 +265,7 @@ that the company is
 structured, how it operates,
 and most particularly,
 how it innovates?
+
 </details>
 
 **JACK DORSEY**: 我的意思是，我认为我们通常不会这样思考，因为这听起来有点奇怪，但公司本身就是一种技术。我们组织的方式、划分部门的方式、开会的方式、构建沟通与协作的方式——我们不一定将其视为一种技术，因为我们习惯将技术等同于电子产品，但它其实是服务于分发信息、分配任务和问责的技术。
@@ -272,6 +288,7 @@ how it innovates?
 
 在我看来，这就是未来的公司结构。它扁平得多，更多围绕任务分派而非指挥控制来组织，而且每个人都在平等的起跑线上接触到公司的核心数据与智能。我们还可以基于对公司的了解构建系统，帮助我们预测公司下一步应该采取的行动。然后我们根据所看到的一切，决定是否真的要采取行动。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I mean, I don't
 think we often think about it
 because it sounds
@@ -424,12 +441,14 @@ And then we get to
 decide if we actually
 want to do that or not based on
 everything that we're seeing.
+
 </details>
 
 ### 人类作为边缘：对齐战略与判断力
 
 **ALISON BEARD**: 我想这正好引出了我的下一个问题。有了所有这些自下而上的创新，你如何确保每个人的工作都契合公司的长期战略？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: I think that
 gets at my next question.
 So with all of this
@@ -438,6 +457,7 @@ how do you ensure that
 the work everyone's
 doing is adhering to the
 company's long-term strategy?
+
 </details>
 
 **JACK DORSEY**: 我认为人类处于边缘节点，正是他们负责进行对齐。公司内部拥有代表我们所做一切的核心中央智能，而在边缘节点则是人类，他们不断根据我们想成为什么样的人、根据我们的价值观、宗旨以及我们对战略意义的判断来进行对齐。
@@ -448,6 +468,7 @@ company's long-term strategy?
 
 因此，就像有人在构建AI系统或通用人工智能时，需要人类不断地将其对齐到特定方向、目标或结果一样，我认为这与你在管理一家公司时的做法没有太大区别。再次强调，如果你仔细观察，公司本身就是一项技术，它本身就已经是一个智能体，只是它过去不像今天这样具有高度的可读性。现在我们可以让它几乎达到完全透明可读的程度，这让我们能极佳地洞悉我们身处何处，以及我们想要走向何方。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I think
 humans are the edge
 and they're the ones
@@ -511,12 +532,14 @@ And that gives us a lot of
 great insight on where we are
 and where we need--
 where we want to go.
+
 </details>
 
 ### 探索前沿：世界模型与行为预测
 
 **ALISON BEARD**: 是的。说到你想走向何方，你和你的高管团队是如何紧跟对业务可能有用的最新AI进展的？毕竟这个领域发展太迅速了。
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah.
 Speaking of where you
 want to go, how are you
@@ -525,6 +548,7 @@ of the latest developments in AI
 that might be useful
 for your business?
 It's developing so rapidly.
+
 </details>
 
 **JACK DORSEY**: 我每天早晨留出三个小时。我打开一个叫arXiv的网站，上面全是物理学、生物学、工程学、数学方面的研究论文，我会读两到三篇论文，有时因为想深入某个主题而只读一篇。这让我能以不同的方式思考。
@@ -539,6 +563,7 @@ It's developing so rapidly.
 
 因此，通过每天探索前沿的边界，督促自己使用这些工具并每天发现新东西，我觉得自己相当超前于该领域目前的现状。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I dedicate
 three hours in my morning.
 I open this site called
@@ -616,12 +641,14 @@ and see something
 new every single day,
 I feel fairly forward of
 where the field is right now.
+
 </details>
 
 ### 开源代理工具与商业化
 
 **ALISON BEARD**: 预测下一步行为而不是下一个词，这确实很酷。你们开发了几款开源的代理AI工具，Goose和Buzz就是其中两个名字。你们的团队在使用它们，现在也正把它们推广给其他公司。你如何知道一个内部的开源工具何时可以商业化？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Predicting
 the next, not the next word,
 but the next behavior
@@ -636,6 +663,7 @@ to other companies.
 How do you know when an
 internal open source tool
 is ready to be commercialized?
+
 </details>
 
 **JACK DORSEY**: 就Goose而言，在一个月内，像Stripe这样的许多公司就立即Fork了代码供自己使用。如果有意愿通过Fork来打造属于自己的版本，那么也就存在让我们围绕它建立业务的潜力。
@@ -648,6 +676,7 @@ is ready to be commercialized?
 
 因此，链条中存在一些能够最终为客户节省时间的有价值环节。我认为最容易实现的价值交换，就是通过付费来为自己赢回时间。我认为这正是我们的开源产品，尤其是这些机器智能工具大有可为的地方。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Well, with
 Goose, within a month
 we had a number of
@@ -718,15 +747,18 @@ think we can play
 with our open source offerings,
 especially these machine
 intelligence tools.
+
 </details>
 
 ### 衡量成功与洞察用户真实意图
 
 **ALISON BEARD**: 在所有这些举措中，你如何衡量成功？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: With all
 of these initiatives,
 how do you measure success?
+
 </details>
 
 **JACK DORSEY**: 看客户是否使用它们并珍视其价值。如果他们使用得更多，并为其发现了有趣的新用例，那就说明他们认可其价值。我是克莱·克里斯坦森（Clay Christensen）以及“待办任务”（Jobs to Be Done）理论的忠实拥趸，这种理念认为真正的创新来自于你推出某项产品，然后看到客户以你未曾预料的方式使用它，接着你顺水推舟给予支持并稍微走在前面一点。
@@ -739,6 +771,7 @@ how do you measure success?
 
 因此，我当然会关注核心指标，但也会关注客户试图向我们表达“我们应该做些什么”的潜在信号。再次强调，如果你把公司视为一个智能体，他们其实每天都在告诉你这些，只是过去极难被洞悉。现在我们对于他们试图用我们的工具和系统做什么拥有了更敏锐的洞察，并且能更快地采取行动。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: If customers
 use them and value them.
 And they value them
@@ -814,12 +847,14 @@ they're trying to do
 with our tools and
 our systems that we
 can act upon much faster.
+
 </details>
 
 ### 安全、开源与权力集中的风险
 
 **ALISON BEARD**: 我们一直在谈论AI近期的进步所带来的所有机遇。显然，其中也潜藏着许多风险。最近有很多关于失控代理、网络攻击的新闻。那么，你最担心的情况是什么？对于Block或更广泛的行业中AI可能出现的偏差，什么会让你夜不能寐，你又是如何防范的？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: So
 we've been talking
 about all the
@@ -837,6 +872,7 @@ going wrong at Block or
 in the broader industry
 and how do you
 protect against it?
+
 </details>
 
 **JACK DORSEY**: 我不知道自己是否有最坏的设想，因为我是一个乐观主义者。而且我认为即使在安全领域，所有这些事情都是一场竞赛。你永远无法构建出一个绝对安全的系统，你只能比对手和敌对活动领先10步。
@@ -851,6 +887,7 @@ protect against it?
 
 但事实证明，我们一直有能力做到这一点。这仅仅取决于走向更加去中心化的决定，以及将越来越多的力量赋予更多的人，尤其是在涉及智能的时候。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I don't know if
 I have a nightmare scenario
 because I'm an optimist.
@@ -933,17 +970,20 @@ more decentralized and giving
 more and more of that power to
 more people, especially when it
 comes to intelligence.
+
 </details>
 
 ### 算力边界与低资源语音模型Dessa
 
 **ALISON BEARD**: 当你围绕AI构建更多Block业务时，这一战略在多大程度上依赖于廉价且唾手可得的算力？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: And as you
 build more of Block around AI,
 how much does that strategy
 depend on cheap, readily
 available computing power?
+
 </details>
 
 **JACK DORSEY**: 我认为大语言模型目前极其低效，消耗了大量能源和算力。我不认为这是唯一的路径。在机器学习和深度学习领域，围绕世界模型的研究有着悠久的历史，世界模型效率要高得多，消耗的资源也少得多。
@@ -952,6 +992,7 @@ available computing power?
 
 因此，对我而言，能够将所有这些算力去中心化并加以利用显得更加有趣。我们目前甚至还没有达到这些模型能够被训练和运行的有效边界。所以我不相信在这个领域必须拥有海量的算力和能源才能做出有意思的成果，Dessa毫无疑问地证明了这一点。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I think the LLMs
 are extremely inefficient right
 now, and they require a lot
@@ -994,12 +1035,14 @@ and power to do something
 interesting in the space
 and Dessa proved
 it without a doubt.
+
 </details>
 
 ### 前线工程与自主代理模式的演进
 
 **ALISON BEARD**: 太棒了。我想转向一些观众提问，因为收到了很多问题。CGI的技术咨询副总裁Simon提问道：针对目前非常扎根于指挥控制的“全面前线部署”（forward-deployed everything）模式，你怎么看？你如何看待这种模式向Block正在实践的、更以智能为主导的团队小组（pod）演进？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Great.
 Well, I want to turn to
 some audience questions
@@ -1016,6 +1059,7 @@ and control, how do
 you see that evolving
 to be more intelligence-led
 team pod as Block's doing?
+
 </details>
 
 **JACK DORSEY**: 我认为很多——比如我们放置在控制框架（harness）中的所有东西，例如Claude Code或Codex，甚至是前线部署工程师（forward-deployed engineers）——都是为了弥补模型本身能力的不足。我认为模型会变得越来越强大，届时这些东西会变得不再那么必要，甚至外围框架本身也是如此。
@@ -1026,6 +1070,7 @@ team pod as Block's doing?
 
 但我认为这不需要前线部署工程师或大量的指挥与控制，因为个体拥有极大的自主权。对于一个组织而言，问题变成了：我们如何对齐所有这些能量？再次强调，对我来说，这一切的核心都回到了对齐上。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I think a
 lot of, like everything
 we have in a harness,
@@ -1080,12 +1125,14 @@ it's like, how do we
 align all that energy?
 Like, again, it all comes
 back to alignment for me.
+
 </details>
 
 ### 专业深度与通识能力的平衡
 
 **ALISON BEARD**: 是的，这在个体自主权方面是一脉相承的。日立（Hitachi）的全球设计与战略主管Reema表示，听到你们按专业学科划分的组织架构非常棒。鉴于当今现有的AI工具，你如何看待这种架构？目前有讨论认为产品人员可以做设计，设计人员可以做工程，诸如此类。
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah, so this
 is along the same lines
 in terms of individual agency.
@@ -1101,6 +1148,7 @@ There are discussions that
 products can do design,
 design can do
 engineering, et cetera.
+
 </details>
 
 **JACK DORSEY**: 所有这些学科都有不同的思维方式，工程思维与设计思维截然不同。虽然他们可以完成非本学科的任务，但解决问题的能力和面对问题的方法是非常不同的，而且我认为是互补的。
@@ -1111,6 +1159,7 @@ engineering, et cetera.
 
 因此，我赞赏每个学科的深度，因为这本质上关乎他们如何面对问题和解决问题。现在他们拥有了工具去观察同一项工作的不同侧面，但精通这些不同的侧面完全是另一回事，我不认为这种专业深度会消亡。我希望在某一学科上扎得极深，同时对其他所有领域有足够的了解以展现威力和行动力。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: All
 these disciplines
 have different ways of thinking,
@@ -1171,12 +1220,14 @@ I want to be very
 deep in one discipline
 and know enough to be
 dangerous in everything else.
+
 </details>
 
 ### 年轻员工的技能精通与认知树模型
 
 **ALISON BEARD**: 既然年轻员工现在能够使用这些工具并让工作变得更轻松，你认为他们现在有能力达到精通的境界吗？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: And do you think
 that younger employees have
 the ability to
@@ -1184,6 +1235,7 @@ develop mastery now
 that they do have
 access to these tools
 and make those jobs easier?
+
 </details>
 
 **JACK DORSEY**: 噢，当然。因为洞悉更多的能力提升了——在过去我的职业生涯中，如果我面对一个问题，我把它想象成一棵树的树根，我挑选其中一条路径。最初选择这条路径会花费我极长的时间，而且我必须对这条路径八九不离十地选对，因为我要深入钻研下去。然后我意识到：噢，等等，走错方向了。我不得不退回来，重新开始。
@@ -1192,6 +1244,7 @@ and make those jobs easier?
 
 因此，体验更多事物的成本被彻底抹平了。我认为真正的品味和判断力正是来自于你经历大量的事物、形成自己的观点，并在所有事情之上构建出独立的视角。在我看来，这才是真正的超能力。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Oh, yeah.
 Because the ability
 to see more--
@@ -1232,12 +1285,14 @@ lot and forming an opinion on it
 and developing that point
 of view above all else.
 That's the superpower to me.
+
 </details>
 
 ### 传统业务负责人的习惯养成与心智转变
 
 **ALISON BEARD**: 我很喜欢这个视觉化的比喻，有助于我理解。换个话题，根据你的创业经历，对于一位为家族办公室管理两家投资组合公司、习惯于采用保守传统策略推动业务而非采用能带来10倍跃进的蓝海战略的首席运营官（COO），你有什么建议？你如何让传统商业人士采纳你这种思维模式？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: I like
 that visual analogy.
 That helps me understand it.
@@ -1259,6 +1314,7 @@ How do you get traditional
 business people
 to adopt the kind of
 mindset that you have?
+
 </details>
 
 **JACK DORSEY**: 我的意思是，我认为你不可能强求他们去这么做。我认为你必须向他们展示什么是可能的。而我发现改变思维模式的唯一方法，就是把工具放到人们面前，让他们用这个工具去做他们能想到的最简单的事情。
@@ -1273,6 +1329,7 @@ mindset that you have?
 
 再次强调，关键在于建立起行为和习惯。然后你可以扩展到10分钟、15分钟甚至一个小时，随你所愿。在我看来所有技能都是如此。花两周时间，每天用一分钟探索这个工具。强制自己不超过一分钟。两周后你可以花15分钟，不管最终变成什么样。但首先建立起那个习惯、固化那种行为，我认为才是最关键的部分。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I mean, I don't
 think you can ask them to do it.
 I think you show
@@ -1350,28 +1407,34 @@ But getting that habit, getting
 that behavior ingrained,
 I think is the most
 critical part first.
+
 </details>
 
 **ALISON BEARD**: 这让我想起了詹姆斯·克利尔（James Clear）的《掌控习惯》（Atomic Habits）。很棒的建议。
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: That reminds me
 of James Clear's Atomic Habits.
 Good advice.
+
 </details>
 
 **JACK DORSEY**: 我的这种做法正是从那里学来的。他阐述得太透彻了。我刚才忘了书名，谢谢你提出来。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: That's where
 I got that practice from.
 He laid that out so well.
 I was forgetting the name
 of the book, but thank you.
+
 </details>
 
 ### CEO职责与扁平化组织中的决策机制
 
 **ALISON BEARD**: 好的。PRS for Music的转型总监Andrew希望更深入探讨一下“人在回路中”（human in the loop）或人类决策者的理念。他问到，在更为扁平的组织中，你如何确保并非每个决定都要上报到最高管理层，从而保持创新的步伐并敢于承担风险？你把那些决策者安排在什么位置？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Yeah, yeah, yeah.
 So Andrew, who's the Director of
 Transformation at PRS for Music,
@@ -1389,6 +1452,7 @@ to encourage the pace of
 innovation and embracing risk?
 Where are you slotting
 in those decision makers?
+
 </details>
 
 **JACK DORSEY**: 我想这大概始于我管理Twitter大概三年的时候。我以前没有当过CEO，这切实迫使我去思考：我的工作到底是什么？我在这里到底应该做什么？我曾是一名工程师，习惯于构建东西，所以我给出的答案是，我认为我有三项职责：
@@ -1405,6 +1469,7 @@ in those decision makers?
 
 因此，有了这些工具，这些实践会变得更加强大，因为你可以提供更多全公司范围的上下文。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: I think that kind
 of started with maybe three
 years into running Twitter.
@@ -1509,12 +1574,14 @@ stronger with these tools
 because you can
 provide even more
 context that's company-wide.
+
 </details>
 
 ### 从自身做起：AI实践的最终建议
 
 **ALISON BEARD**: 好的，在观众休息之前提最后一个问题：对于领导者，尤其是那些科技行业之外的领导者，你对他们现在如何在组织中最有效地运用AI有什么建议？
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: OK, so one
 last question before we
 give our audience a break, what
@@ -1525,6 +1592,7 @@ about how to most
 effectively put
 AI to work in their
 organizations right now?
+
 </details>
 
 **JACK DORSEY**: 必须从你自己开始。让它为你所用。去构建一些东西。构建一个能为你赢回时间的系统，构建一个能帮你学到东西的系统，但一定要构建一个系统。
@@ -1537,6 +1605,7 @@ organizations right now?
 
 再次强调，这些都是你可以做出的决定：你可以被它削弱，你可以忽视它，你也可以被它放大赋能。这全凭决定，全在于你自己的主观能动性。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Got to
 start with yourself.
 Put it to work for you.
@@ -1582,18 +1651,23 @@ You can ignore it.
 You can be amplified by it.
 It's all decision.
 It's all your agency.
+
 </details>
 
 **ALISON BEARD**: 太精彩了。Jack，非常感谢你的加入，非常感激。
 <details><summary>Original English</summary>
+
 **ALISON BEARD**: Terrific.
 Well, Jack, thank you
 so much for joining us.
 I really appreciate it.
+
 </details>
 
 **JACK DORSEY**: 谢谢大家，非常感谢。
 <details><summary>Original English</summary>
+
 **JACK DORSEY**: Thank you all.
 Appreciate it.
+
 </details>

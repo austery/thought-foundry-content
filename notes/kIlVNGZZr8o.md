@@ -48,6 +48,7 @@ status: evergreen
 
 我叫 Amol Kapoor。我是一家名为 Noriagentech 的公司的 CEO。我们构建云端 Agent，今天我们将讨论如何使用云端 Agent 以及通用的 AI，来让管理、记录和审计一家公司的投资变得更容易。特别是，一家公司的证券主数据库（security master database）。现在谈谈我的背景，实际上我一直从事 AI 领域。我做 AI 工程师大约有 12 年了。呃，其中有四年半是在 Google 度过的。所以有意思的是，我并不是解释什么是证券主数据（sec master）的最佳人选。但是，我非常荣幸能与我的 CTO 兼联合创始人 Cliff 一起同台，他确实在金融后台业务领域工作过一段时间，由他在我们深入探讨 AI 如何解决这些问题之前，来向大家稍微介绍一下什么是证券主数据。
 <details><summary>Original English</summary>
+
 **>>**: Hi
  everybody.
  It's
@@ -1049,6 +1050,7 @@ is
 
 those
  problems.
+
 </details>
 
 ### 什么是证券主数据库（SecMaster）
@@ -1127,6 +1129,7 @@ those
 
 代码 Agent 越来越擅长编写代码，如果你拥有关于公司业务关键数据的黄金标准本体作为源头，
 <details><summary>Original English</summary>
+
 **>>**: Great.
  So,
  I
@@ -2206,11 +2209,14 @@ about
 
 your
  company,
+
 </details>
 
 **>>**: [嗤笑]
 <details><summary>Original English</summary>
+
 **>>**: [snorts]
+
 </details>
 
 ### 私募资产带来的映射断裂
@@ -2245,6 +2251,7 @@ your
 
 而扩展证券主数据本身的负担也在持续增加。
 <details><summary>Original English</summary>
+
 **>>**: AI
  can
  enable
@@ -2542,6 +2549,7 @@ Master
  is
  constantly
  increasing.
+
 </details>
 
 ### 云端 Agent 的引入与财富 200 强资管案例
@@ -2586,6 +2594,7 @@ Cliff 提出了一个非常好的观点。私募资产在管理上是十足的�
 
 Agent 在这方面非常、非常、非常擅长，而人类在这方面表现相当差。所以，如果大部分时间只是在搜集拼凑事实依据，那么你就可以把曾经需要花费一小时的事情，变成仅需 5 分钟的人工工作。
 <details><summary>Original English</summary>
+
 **>>**: Great.
  So,
  I'll
@@ -3776,6 +3785,7 @@ make
  of
  human
  work.
+
 </details>
 
 ### 通用 Agent 架构与企业级落地启示
@@ -3824,6 +3834,7 @@ Agent 获取信息的方式与新入职的分析师完全相同：通过书面�
 
 第二，如果你对云端 Agent、软件工厂、Agent 化后台、证券主数据库等所有这些不同的方向感兴趣，呃，欢迎与我们联系。在此之后，Cliff 和我马上会在会场走廊交流区等候大家。呃，当然，你也可以通过 noriagentic.com 了解我们。非常感谢大家。
 <details><summary>Original English</summary>
+
 **>>**: But,
  wait.
  It's
@@ -5150,4 +5161,5 @@ noriagentic.com.
  you
  so
  much.
+
 </details>

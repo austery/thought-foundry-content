@@ -111,27 +111,37 @@ prompt_versions:
 
 **[Speaker 1]**: 我觉得在人生中，如果你从“什么是有可能的”出发，你不可能做出任何伟大的事情。你必须从“什么是正确的”出发。嘻哈没那么大。就像，创造这种艺术形式的人并没有那么多。所以，为什么我们不能向他们致敬呢？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I think in life it's impossible to do anything great if you start with what's possible. You have to start with what's right. Hip hop's not that big. Like, the guys who made the art form are not that many. And so, why can't we honor them?
+
 </details>
 
 **[Speaker 2]**: 认可并颂扬这群人，然后把他们聚在一起，这是这个行业很久以前就应该做的事情。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Acknowledging and celebrating and then bringing this group of people together is something that the industry should have done a long time ago.
+
 </details>
 
 **[Speaker 3]**: 当人们看到我、看到我的热情时，会觉得：“这个哥们还有两下子。”他还在做，是因为我不得不做。嘻哈没有社会保障。你必须工作。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: When people see me and they see my passion, this nigga still got it. He's still doing it because I have to. Hip hop don't have social security. You have to work.
+
 </details>
 
 **[Speaker 4]**: 嘻哈的全部意义就是要成长，要变得更好。我觉得我们正在活出我们的歌词。我们得到了应有的回报（paid in full）。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: The whole thing about hip hop is about to grow, to be better. And I think we are living our lyrics. We're paid in full.
+
 </details>
 
 **[Speaker 2]**: 我想让全世界每个人都知道Grandmaster Kaz长什么样，颂扬他，为这个男人的所作所为鼓掌，并颂扬Roxanne、Melly、the DOC以及所有其他取得这些成就的人。关键在于荣誉。关键在于把你放在你应得的光芒之中。如果你正在看这个，那就去爱嘻哈吧。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I want everybody to know around the world what Grandmaster Kaz looks like and to celebrate him and applaud this man for what he's done and celebrate Roxanne and celebrate Melly and the DOC and everybody else who's had these achievements. The thing is the honor. The thing is putting you in the light that you deserve to be in. If you're watching this, then love hip hop.
+
 </details>
 
 ### 开场：Payton Full基金会的缘起
@@ -140,19 +150,25 @@ prompt_versions:
 
 而Kaz分享了这种认可对他意味着什么——从他在嘻哈历史上的地位，到Payton Full如何帮助改变了他的生活。所以这是这群人第一次聚在一起公开谈论Payton Full基金会。各位，欢迎来到播客。
 <details><summary>Original English</summary>
+
 **[Speaker 5]**: Hip hop changed music, fashion, language, and culture. But many of the people who built it never received the recognition or financial rewards that matched their impact. In this episode, Ben Horo and I sit down with Nas, Grandmaster Kaz, and Steve Stout to tell the story behind the Payton Full Foundation and its mission to honor hip hop's pioneers. We discuss why the foundation pairs financial support with recognition, what happens when generations of hip hop artists come together, and why giving these artists their flowers is about more than an award.
 
 And Kaz shares what that recognition has meant firsthand, from his place in hip hop history to how Payton Full helped change his life. So this is the first time this group has gotten together to publicly talk about the Payton Full Foundation. Guys, welcome to the podcast.
+
 </details>
 
 **[Speaker 1]**: 谢谢。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Thank you.
+
 </details>
 
 **[Speaker 5]**: 那么Ben，为什么不介绍一下这个基金会呢？也许我们可以聊聊它的起源故事，你想追溯到多早都可以，讲讲它是怎么诞生的。
 <details><summary>Original English</summary>
+
 **[Speaker 5]**: So Ben, why don't you introduce the foundation? And maybe let's get into the origin story, as far back as you want to go as to how this came to be.
+
 </details>
 
 **[Speaker 1]**: 好的，Payton Full是一个旨在纪念创造了史上最重要的音乐艺术形式之一——嘻哈——的人们的遗产的组织，并确保他们在经济上、精神上和文化上都得到充分回报（paid in full）。这个想法大概是从我、Steve和Nas开始的。我一直很介意一件事：我花了10美元买了《Payton Full》这张专辑。而在我的职业生涯中——你知道，科技圈的人都知道这一点——我大概从那张唱片中获得了至少价值500万美元的东西，但没有办法回报它，而它需要得到回报。
@@ -163,6 +179,7 @@ And Kaz shares what that recognition has meant firsthand, from his place in hip 
 
 于是我们当时就有了这个想法：“好吧，我们来办一个大型颁奖典礼，为嘻哈真正的伟大人物设立Grandmaster Award，然后邀请所有人来向这些家伙致敬。”我们从两位史上最伟大的艺人Scarface和Rakim开始。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, so Payton Full is an organization meant to honor the legacy of the people who created one of the most important musical art forms of all time, hip hop, and make sure that they're paid in full financially, spiritually, and culturally. And the idea kind of started with me, Steve, and Nas. So it always bothered me that I bought Payton Full, the album, for $10. And I got, you know, in my career, and you know, people in tech know this, I probably got at least $5 million worth of value out of that record, but there was no way to pay it back, and it needed to be paid back.
 
 And so, I had the idea originally, and I called Steve. Steve and I have been friends for many, many years. And I said, "Steve, I have this idea. What do you think?" And he said, "Well, it's not only a good idea, but it's a very timely idea because people are talking about this right now, but they're not doing anything." So if you listen to the podcast, people are saying, "Oh, these rappers, these old guys, they don't have any money. They're dusty, they're this, they're that," and all these kinds of things. And these are very, very important guys, but nobody's doing anything.
@@ -170,164 +187,221 @@ And so, I had the idea originally, and I called Steve. Steve and I have been fri
 And so, I thought, "Well, let's do something." And then, the next call I made was to Nas. And Nas had a great insight because a lot of the concept, our dear friend, all of our friend Quincy Jones, had a thing called the Jazz Foundation, where he would get money to the old jazz guys. And I told it to Nas, and Nas said, "That's not gonna work that way in hip hop because in hip hop, you can't just give somebody money. It has to be more than that. It has to be a recognition of what they did and who they are."
 
 And so, that's when we got the idea of, "Well, let's have a big award show, have this idea of the Grandmaster Award for the true greats of hip hop, and then invite everybody to honor these guys." And we started off with two all-time greats, Scarface and Rakim.
+
 </details>
 
 **[Speaker 2]**: 如果你不介意的话，我补充一下。甚至在我们办第一场演出之前，这件事也很及时，因为Scarface当时正经历健康问题。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Well, I'll just add to that, if you don't mind. Before we even got to the first show, it was also timely because Scarface was going through a medical condition.
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yes.
+
 </details>
 
 **[Speaker 2]**: 我记得当时我在法国南部，我打电话给他，他需要做肾移植，从他儿子那里获取肾脏。但当时没有合适的医生，显然这件事本来就有很多担忧和关切，但更具体的是钱和做手术的医生。我打电话给他，我认识Scarface很多年了，但当我6月份从法国南部打电话给他，告诉他我们要做什么时，他震惊了。
 
 我是说，想象一下，一个两年没跟你说过话的人突然打来电话，问起你的健康状况，还告诉你在经济上我们挺你，我们要帮你。我记得打完那个电话后我给Ben打电话说：“听着，我跟Scarface聊过了，老兄。”他简直不敢相信。事实上，早期人们太不敢相信了，他们不相信这是真的。我们当时很难。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And I remember, I was in south of France, and I called him, and he needed to get his kidney, to get his kidney from his son, a kidney transplant. And it wasn't the right doctors, and obviously, there's a lot of care and concern on that anyway, but more specific was the money and the doctor who was performing the surgery. And I called him, and I've known Scarface for years, but like, when I called him, literally from the south of France in June, and he got that phone call from me about what we were gonna do, he was in shock.
 
 I mean, just imagine, the phone call come randomly from a guy you hadn't spoken to in two years, and I'm calling you about your medical condition, and I'm telling you that we got you financially, we're gonna help you. And I remember calling Ben after that and saying, "Look, I spoke to Scarface, man," and he was in disbelief. In fact, early on, people were in such disbelief, they didn't believe that it was real. And we had a hard time.
+
 </details>
 
 **[Speaker 1]**: 他们以为是骗局。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: They thought it was a scam.
+
 </details>
 
 **[Speaker 2]**: 我们实际上很难帮到人，因为他们不相信。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: We had a hard time actually helping people because they didn't believe it.
+
 </details>
 
 **[Speaker 1]**: 对，我这儿还有一些相关的故事，我都不知道能不能提。我们确实有些人因为以为是骗局，结果真的没去领奖。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, well, I have some stories on that of, I don't even know if I can mention them. So we had people who literally didn't get the award because they thought it was a scam.
+
 </details>
 
 **[Speaker 2]**: 对。他们就是不想招惹这事。而这其实强化了这样一种信念：如果你是在颂扬这位艺人，并且不让他们觉得你是在给他们某种赔偿，而是你真的在颂扬他们，给他们应得却没有妥善得到的荣誉和尊严，那么这种方式就会被接受和颂扬。直到我们办了第一场之后才改变。而且你知道，我们像任何其他初创企业一样，是用胶带凑合着的，对吧？不管怎样，先把它做起来。但我们请到了Scarface和Rakim。
 
 然后显然，还有董事会的支持，以及Nas加入董事会，这些都很有帮助。然后消息开始在社区里传开。真的有事情正在发生，就是从那时起它开始奏效了。但最初的电话和最初的联系真的是让人难以置信，像是：“为什么会有人这么做？”他们被坑了这么久，就是这种感觉。像是：“为什么现在会有人来找我们、想帮我们？”
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah. They just, they didn't want to mess with it. And that's actually what reinforced the belief that if you celebrated the artist and it didn't feel like you were giving them something like reparations, but you were actually celebrating them and give them the honor and dignity they deserve that they had not received properly, then that would be the way that it would be accepted and celebrated. And it wasn't until we did the first one. And it was, you know, we, like any other startup, you duct tape and, right? Whatever we gotta do to get this thing going. But we had Scarface and Rakim.
 
 And then, obviously, the support of the board and having Nas on the board, and that all helped. And then, it started to go through the community. There is something that's happening, and that's when it worked. But literally, it was disbelief from the initial phone calls and just initial reach out, like, "Why would anybody do this?" That's how fucked they've been for so long. Like, why would anybody come look and try to help us now?
+
 </details>
 
 **[Speaker 4]**: 还有说唱社区一直有多糟糕——不表达爱意，如此分裂，表现得像是人人只顾自己。你知道，说唱是有竞争性的，但在某个时刻，你得把它带回它本该在的地方。而且很有趣的是，像这样的事情以前从未存在过。当你跟我聊起这件事时，我心想：“为什么以前没有发生过这种事？”我就在对的圈子里，和一群人聊着对的事。而我们居然做这样的事，几乎像是一种大胆之举。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: And how fucked the rap community has been, like, to not show love, to be so divided, to act like it's every man for himself. You know, rap is competitive, but at some point, you gotta bring it around to where it's supposed to be. And it was funny, like, nothing like this ever existed. It's sort of like, when you were talking to me, I was like, "Why hasn't this happened?" Like, I'm in the right circle of people to be talking about the right thing. And it was almost like it was daring for us to even to do something like this.
+
 </details>
 
 **[Speaker 1]**: 是的。这就是那种我觉得在某个时刻总得有人站出来的事。而且总的来说，历史就是这样，人们表现得好像事情是必然的，但其实不是。总得有人去做点什么。一旦做成了，一切就显得显而易见，但在有人站出来之前，它不会发生。其实我大概在第一年左右在纽约见过Kaz。我记得我们聊得很愉快，但后来回过头重新理解Kaz有多重要时，我问：“Steve，让我问你一个问题。
 
 在不同的环境下，在不同的时机里，像Kaz这样的人会变得多红？”
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah. Well, it's one of those things where I think somebody gotta step up at some point. And that's the thing about history in general is, people act like things are inevitable, but they're not. Somebody's gotta do something. And that's been the thing that's, you know, once it's done, it's very obvious, but until somebody steps up, it doesn't happen. And actually, I met Kaz in New York, kind of right around the first year. And I remember, we had a great conversation, but then, kind of going back and re-understanding how important Kaz was, like, "Steve, let me ask you this.
 
 In a different circumstance, in a different kind of timing, how big would a Kaz been?"
+
 </details>
 
 **[Speaker 2]**: Kaz，我见了你之后就一直提起你。我谈到你时，说的是你现在依然如此有魅力。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Kaz, I talked about you after I met you. I speak about you, the fact that you are so charismatic, still, right now.
+
 </details>
 
 **[Speaker 1]**: 就是现在。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Right now.
+
 </details>
 
 **[Speaker 2]**: 你心里没有一丝怨恨，而且你展现出来的就是一个明星。我是说，这很明显。如果你晚12年——算了，别提了。顺便说一句，如果你从一开始就得到了你应得的认可，我们甚至不用快进12年。我只是想说，当你走进一个房间时，气场就变了。你有那种存在感、才华和明星魅力。所以我认为这绝对是超越时代的。但让我震惊的是，大家都知道Kaz遭遇了什么。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: That you hold no bitterness in your heart, and you present yourself as a star. I mean, it's clear. If you would have been, I mean, 12 years later, I mean, just forget it. By the way, if you would have actually just got the credit you deserve from the beginning, in the beginning, we wouldn't even have to fast forward it 12 years. But I'm just saying that when you walk into a room, it shifts. You have that level of presence and talent and star power. So I think it's definitely ageless, the time period. But it was shocking to me that, again, everybody had known what had happened to Kaz.
+
 </details>
 
 **[Speaker 1]**: 他是嘻哈最初的核心。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's the original center of hip hop.
+
 </details>
 
 **[Speaker 4]**: 不过，同时知道的人还不够多。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Not enough people knew, though. At the same time.
+
 </details>
 
 **[Speaker 2]**: 知道的人不够多，但对的人知道，行业里的人知道。音乐产业里的人知道。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Not enough people knew, but the right people knew, the industry knew. In the music industry knew that.
+
 </details>
 
 **[Speaker 1]**: 百分之百。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: 100%.
+
 </details>
 
 **[Speaker 2]**: 音乐产业知道。我是说，Kaz写了后来成为《Rapper's Delight》的韵脚。我是说，那是他的歌词。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: The music industry knew. I mean, Kaz wrote the rhyme that became "Rapper's Delight." I mean, those were his rhymes.
+
 </details>
 
 **[Speaker 1]**: 里面还有他的名字。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: With his name.
+
 </details>
 
 **[Speaker 2]**: 歌词里还有他的名字。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: With his name in the rhymes.
+
 </details>
 
 **[Speaker 1]**: 第一首热单。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: The first hit.
+
 </details>
 
 **[Speaker 2]**: 而且它被偷了。第一首嘻哈热单从他手里被偷走了，他没有得到他应得的。每个人都知道，但从来没人对此做过什么，从来没人说过什么，根本不在乎。在我们开董事会电话会议、思考我们要向谁致敬时，有这么一群人一起看案例、决定把奖颁给谁，这是我们的荣幸之一。你提到某些人的名字，结果是全票通过。就像大家都在说“是”，然后大家开始争论为什么自己的“是”比别人的更“是”。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And it was stolen. The first hip hop hit was stolen from him, and he didn't get what he deserved. And everybody knew it, but no one ever did anything about it, never said anything about it, didn't give a fuck about it. When we were having our board calls and we were thinking about who we were gonna honor, I mean, one of the privileges of having this group of people looking at the cases and deciding who we're gonna give the award to. You say certain people's names, and it's unanimous. It's like, it's like, it's like, everybody, it's like, yes, and then, everyone's arguing
 
 why their yes is more yes.
+
 </details>
 
 **[Speaker 4]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Right.
+
 </details>
 
 **[Speaker 2]**: 就像是：“哟，Kaz，赞成。”但你不明白我为什么这么说。因为大家都太高兴我们选对了人。然后你见到本人，当他们走进房间时，那一幕太美好了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's like, "Yo, Kaz, yes." But you don't understand why I said that. Because everybody's so delighted that we nailed the person. And then, you meet the person, and then, it's so beautiful when they walk in the room.
+
 </details>
 
 **[Speaker 4]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Right.
+
 </details>
 
 **[Speaker 2]**: 而且我们很幸运能够向这样的人致敬：他们不仅当之无愧，而且当他们接到电话时，他们没有带着“早该如此”之类的能量进来。他们微笑着、明亮地、容光焕发地走进来。你知道，我一想到这些就会想到Kaz和Shante，就是那种容光焕发。当Roxanne拿到奖时，她说她的孩子曾经问过她：“妈妈，你看到所有这些女说唱歌手拿了这么多奖，你难道从来不觉得怨恨，或者对此有什么感觉吗？”她说：“不，我不想要那个奖。我想要对的奖。”
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And I, like, we've been blessed to have honored people who not only deserve it, but when they got the phone call, they didn't come in with about time or, you know, any of that kind of energy. They came in smiled, bright, glowing. You know, I think about Kaz and Shante when I, when I just think about, you know, that, like, just glowing. When Roxanne got the award, and she said, you know, her child ever said, her mother, a child never said, you know, "Mom, you see all these rappers, these female rappers getting all these awards, don't you ever feel bitter about that, or you don't feel
 
 anything about that?" She's like, "No, I didn't want that award. I wanted the right award."
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: Paid in full。当时我就觉得：“太棒了。我们能够做到这一点，能够现在就给这些艺人这种认可，太棒了。”而且，让这些艺人也参与投票选出未来的获奖者，对吧？所以Kaz现在是获奖者，同时他也是投票选举未来获奖者的委员会成员。这就是这个基金会持续传递的礼物。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Paid in full. And I was like, "Yeah, that's awesome. That's awesome that we were able to do that and to be able to give these artists that recognition right now." And then, having the artists be a part of voting for the future recipients, right? So Kaz is now a recipient, and he's part of the committee who's voting for future recipients. And that's the gift that keeps giving about this foundation.
+
 </details>
 
 **[Speaker 4]**: 而Shante是我来到这里的原因之一。你知道，她来自我的街区，同一个街区。当她在1984年、1985年发行《Roxanne's Revenge》时，她还是个孩子，比我大，但还是个孩子。当我看到她能在电台上说唱、反击男人们时，她就像个活动家，把他们打败了。她就像个活动家，一个女权活动家，你知道吗？因为在嘻哈里那简直闻所未闻。当我看到她如此大胆，挑战整个成名的说唱团体，并改变了这一切的走向时，对我来说，那是难以置信的鼓舞，你知道吗？所以让她成为这件事的一部分，对我来说依然很疯狂，你知道吗？我太喜欢了。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: And Shante is one of the reasons I'm here. You know, she's from my neighborhood, same neighborhood. And when she, she released Roxanne's Revenge back in 1984, 1985, she was a kid, older than me, but a kid. And when I saw that she could be on the radio, rapping, and going after men, it was like, it was like she was like an activist and beating them. She was like an activist, a woman's activist, you know? And because that was unheard of in hip hop. And when I saw her be that bold and to challenge a whole established rap group and change
 
 the course of this whole thing, for me, that was incredibly inspiring, you know? So to have her be a part of this, you know, to me, it's still, it's still crazy, you know? I love it.
+
 </details>
 
 ### 社区重聚与行业对先驱的亏欠
@@ -342,6 +416,7 @@ the course of this whole thing, for me, that was incredibly inspiring, you know?
 
 所以这不仅仅是——Payton Full这件事是一种让我们说服自己“我们可以聚在一起”的方式，我们可以聚在一起，而不只是远远地谈论它。我们可以真正地和Kaz交谈，可以真正地和Rakim待在同一个房间里。它不再是那么分散的东西，它把我们聚到了一起。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: For me, when I, I was kind of brought in, you know what I mean? You know, I had no idea what was going on. I just know somebody that I know from a while back reached out to me I hadn't heard from in years, and that was Quincy, QD3. And I'm like, "Q, what's up, yo, this and that, such and such," like this and that. He was pretty vague, but he was like, "I want you to come downtown," and, you know what I mean, this and that. And that's when I met Ben and everybody, and I really didn't, wasn't, wasn't fully, you know what I mean? But I was being vetted to some degree, you know what I mean?
 
 We want, we want this guy. Let's see what his, you know, let's see where his head is at. Let's see where his attitude, because I've seen or heard about, you know, other people who deserve, but don't, you know what I mean? I just, I just came just with my spirit. And the fact that so many people, these guys had alluded to earlier, had brought this up earlier, or brought up the subject, "Yo, we should give the old school dudes, you know, a million dollars," you know? I mean, I think Swiss Beast really made it public. Shout out to Swiss. Not to interrupt you, but I just did, sorry.
@@ -351,100 +426,137 @@ But I had to say it. When you were saying that, you reminded me of something. I 
 Me and Ben will analyze the album to death. Ben got with you and sent me a video of your conversation and about Sugar Hill Gang and everything. I couldn't believe that you cared so much, being from the Bay, about the origin story of some of the greatest hip hop history ever, but I shouldn't have been surprised. But it was just like, the care that we have for the culture is the same. Like Kaz, like, I talk to you about history. Every time I approach you, I'm stalking you about what happened this year and that year and the other.
 
 So it's not just, the Payton Full thing is like a, it's a way that we convinced ourselves that we can be together, and we can get together and not just talk about it from afar. We could actually talk to Kaz. We could actually be in a room with Rakim. And it's not just this thing that's so spread out, it's bringing us together.
+
 </details>
 
 **[Speaker 2]**: 感觉就像同学聚会一样。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It feels like a, like a class reunion.
+
 </details>
 
 **[Speaker 3]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yes.
+
 </details>
 
 **[Speaker 2]**: 去年，当Dr. Dre听说Payton Full并决定来的时候，他问我“能不能帮他介绍给Kumo D，他以前从没见过他”，我当时震惊了。我心想：“这真是……”首先，我压根儿想不到——Dr. Dre以前居然没见过Kumo D？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And last year, when Dr. Dre heard about Payton Full and decided to come, I was in shock that he asked me, "Could I introduce him to Kumo D? He never met him before." And I was like, "This is..." First of all, I would never even think of that. You know, not that, that Dr. Dre never met Kumo D before?
+
 </details>
 
 **[Speaker 3]**: Dre在拉斯维加斯也对我说过同样的话。他说：“能不能帮我介绍给Slick Rick？他以前从没见过他。”
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: So Dre did this to me too, in Vegas. He said, "Could I introduce him to Slick Rick? He never met him before."
+
 </details>
 
 **[Speaker 1]**: 哦，我的天。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Oh, my God.
+
 </details>
 
 **[Speaker 2]**: 这太疯狂了，居然要靠这个基金会才能把这些人聚在一起。而且那种羁绊是如此强烈。强烈到过了25年、30年，Dr. Dre带着他所有的荣耀和成功，还会说：“老兄，你能不能帮我介绍给Slick Rick和Kumo D？”但与此同时，也确实需要这样一场盛会，才能把这些传奇人物聚到同一个房间里。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's just a wild, it's wild that it took this foundation to bring these type of people together. And the bond is that strong. The bond is so strong that 25, 30 years removed, Dr. Dre, with all of his glory and success, is like, "Man, could you, could you please introduce me to Slick Rick and Kumo D?" But at the same time, that it took this celebration in order to bring these legends together in the same room.
+
 </details>
 
 **[Speaker 3]**: 同意。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Agreed.
+
 </details>
 
 **[Speaker 2]**: 去创造那个时刻。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: To create that moment.
+
 </details>
 
 **[Speaker 3]**: 是的。我觉得这个行业本身就在把我们分开，按成功程度、地位，谁火、谁签约了之类的。所以我这些年如果见到Nas，都是碰巧之类的，相互尊重，但我不会经常见到他。如果他联系我，就像过去那样做个项目，说：“哟，Kaz，我想让你参与”，我就直接上，自动参与。我不需要见他之类的，只要说一声，我就在那儿。
 
 现在我每年都能见到他。我可以给他打电话。Steve Stout，你听说过Steve Stout，大商人，他让这个那个发了财。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah. I think the industry itself, like, separates us, you know, by success, status, you know what I mean? Who's hot, who's signed, who this and that, you know what I mean? So I haven't, if I see Nas, it's like by happenstance or something, all these years, you know what I mean? Mutual respect, you know what I mean? But I don't see him all the time. If he reaches out or something, as he's did in the past, and done a project and say, "Yo, Kaz, I want you to be a part," I'm on it, automatic. I ain't gotta see him or none of that. Just say it, and I'm there, you know what I mean?
 
 Now, I see him every year. I can call him on the phone. Steve Stout. You hear about Steve Stout, big business man, he done made this person rich, he done pay.
+
 </details>
 
 **[Speaker 2]**: 这是一个每年都在成长的特别时刻。它每年都在成长。而且就Kaz刚才说的，把艺人分开这件事，我不确定为什么会发生。我不确定是行业故意这么做的，还是因为说唱被分成了老派、新派之类的，所以他们就是没有联系。但事实是，真正的艺人都尊重那些海报曾经贴在他们墙上的人。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's a, it's a, it's a special moment that is growing every year. It's growing every year. And to Kaz's point, this idea of separating artists, I'm not sure why that happened. I'm not sure if it was the industry doing, the industry's doings on purpose, or was it just the fact that rap was broken into like old school, new school, this, that, and the third? So they just, it was just no connection. But the truth of the matter is that the real artists have respect for the person that they had their poster on their wall.
+
 </details>
 
 **[Speaker 3]**: 绝对的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Definitely.
+
 </details>
 
 **[Speaker 2]**: 他们买的第一张CD，或者买的第一盘磁带。而那种启发了作为商人的我、作为艺人的Nas或者作为商人的Ben的尊重，永远不会消失，就像体育英雄一样。它永远不会消失。所以基金会认可、颂扬然后把这群人聚在一起，是这个行业很久以前就应该做的事情。之前也有过一些尝试，比如VH1的那个。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: The first CD they bought, or the first CD, the first tape that they bought. And that respect that inspired either me as a businessman, or Nas as an artist, or Ben as a businessman, whatever it is, that'll never, ever go away, like sports heroes. It never goes away. And so, the foundation acknowledging and celebrating and then bringing this group of people together is something that the industry should have done a long time ago. And like, there's been attempts, like the VH1 thing.
+
 </details>
 
 **[Speaker 3]**: 对，《Hip Hop Honors》。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah, the Hip Hop Honors.
+
 </details>
 
 **[Speaker 2]**: 《Hip Hop Honors》。那挺酷的。但它只是把光打在这些艺人身上，没有往他们口袋里放任何东西。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Hip Hop Honors. And it's cool. It's not, it's putting a light on it, on these artists, but it's not putting anything in their pockets.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 它没有投资在这些艺人身上，没有让他们觉得自己的所有贡献都得到了认可。重点在于两件事：创办Payton Full，以及Ben投资United Masters。当时的想法是：你怎么可能在文化上贡献这么多，但经济上的回报却如此微不足道？你怎么可能投入这么多，得到的却这么少？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: It's not, it's not investing in the artist. It's not making them feel like they've gotten acknowledged for everything that they contributed. That was, that was a point, it was two things. It was starting Payton Full, but also Ben investing in United Masters. The idea was like, how do you contribute so much culturally, but yet, the financial take is so meaningless? How does, how do you pour so much in and get so little out?
+
 </details>
 
 **[Speaker 3]**: 没得到尊重，我告诉你。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: No respect, I'll tell you.
+
 </details>
 
 **[Speaker 2]**: 你知道，每个人都对那个想法习以为常了。他们直接接受了：“哦，事情就是这样。”“事情就是这样。”与此同时，你在改变人们的穿着方式，你在改变方言，你在改变世界上那么多东西，然而你的银行账户或者对你贡献的认可却根本不成比例，账对不上。这不鼓舞人心，也不激励创造力。它什么也不激励。它只会让人觉得自己被抢劫了、被偷了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You know, and, and everybody became comfortable with that idea. They just accepted it as, "Oh, that's just the way it is." That's just the way it is. Like, meanwhile, you're changing the way people are dressing, you're changing dialect, you're changing so much in the world, and yet, your bank account or acknowledgement for what you've contributed is not even part, it doesn't add up. It's not, that's not inspiring, and it doesn't incentivize creativity. It doesn't incentivize anything. It incentivizes people to feel like they've been robbed and stolen from.
+
 </details>
 
 **[Speaker 3]**: 对，对。不是要打断你，在嘻哈歌词里，我们说的是完全相反的事情。我们说的是打破障碍，说的是改变体制，说的是爱，说的是当企业家、把这件事掌握在自己手里并保持真实。但是“保持真实”的行动在录音棚之外并没有发生。你放一张唱片，这家伙听起来像是史上最真实的人，然后你见到他，他不跟你说话。你见到他，他站在那儿也不理你。
@@ -453,88 +565,120 @@ Now, I see him every year. I can call him on the phone. Steve Stout. You hear ab
 
 我们说：“我们是嘻哈，我们是真实的。”然后行动却没有发生。难道它只能留在唱片里吗？它不能只留在唱片里。嘻哈的全部意义就是要成长，要变得更好。我觉得我们正在活出我们的歌词。我们得到了应有的回报（paid in full）。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Right, right. And not to cut you off, in the lyrics of hip hop, we speak about the total opposite. We speak about breaking down barriers. We speak about changing the system. We speak about love. We speak about being entrepreneurs and taking this thing into our hands and keeping it real. But then, the action of keeping it real didn't, wasn't happening outside the studio. You play a record, this dude sounds like he's the realest ever, then you see him, he won't speak to you. You see him, he's, you know, he's posted up and he's not talking to you.
 
 You see him, you could be like, "Yo, I need some help." He's looking at you, he's laughing at you. You know what I'm saying? It's a competitiveness to no, to the max. And it doesn't round off being like what the lyrics said. You hear the lyrics of rap since the beginning, since Kaz was talking what he was talking and inspiring and putting his DNA into this thing, and bigger groups would come from Kaz, and bigger solo was, and the rap game would be shifted with what Kaz put down. And the lyrics represent one thing, but how are we, how are we gonna be real?
 
 And we say, "We're hip hop, we're real," and then the actions are not happening. It's just gonna be on record? It can't just be on record. The whole thing about hip hop is about to grow, to be better. And I think we are living our lyrics. We're paid in full.
+
 </details>
 
 **[Speaker 2]**: 这需要Ben和他的妻子Felicia以及那个基金会的勇气。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And it takes the courage of Ben and his wife, Felicia, and that foundation.
+
 </details>
 
 **[Speaker 3]**: 绝对的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Definitely.
+
 </details>
 
 **[Speaker 2]**: 拿出钱来匹配这些贡献，去资助这样的事情。我是说，你本来会以为，或者你会希望，这件事应该来自一个从中获得经济利益的组织。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: To put the money up to match the contribution, to be able to fund something like this. I mean, you would think that, or you would hope that it would come from an organization that benefited financially from it.
+
 </details>
 
 **[Speaker 3]**: 对，应该是唱片公司。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: You would write the labels.
+
 </details>
 
 **[Speaker 2]**: 人们会猜——当然，如果让你说“你觉得谁会帮这些人？”你肯定会说：“哦，绝对是唱片公司。”
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: One would guess, one would guess, of course, if you just to say, "Who do you think will help these guys?" And you'd be like, "Oh, definitely the record company."
+
 </details>
 
 **[Speaker 3]**: 某某某。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: So and so.
+
 </details>
 
 **[Speaker 2]**: 不，是这个人、那个人。需要有一个人。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: No, this person, that person. It takes somebody.
+
 </details>
 
 **[Speaker 1]**: 我连卖他一张票都难。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It is hard for me to sell him a ticket.
+
 </details>
 
 **[Speaker 3]**: 他是个疯狂的说唱粉丝。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: It's a crazy rap fan.
+
 </details>
 
 **[Speaker 2]**: 那太疯狂了。一个疯狂的说唱粉丝。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: That's crazy. A crazy rap fan.
+
 </details>
 
 **[Speaker 3]**: 还有Felicia。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And Felicia.
+
 </details>
 
 **[Speaker 2]**: 他是一位企业家，有着深沉的灵魂和对创造力尊重的信念，他把帮助解决这个问题、确保对的人得到妥善表彰和应有的尊重作为自己的使命之一。我觉得今年对这个组织来说将是关键的一年。这是我们的第四年，我们有一套非常非常棒的阵容。制作非常精良。不像第一年，幸好你没去。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Who is an entrepreneur, who has deep soul and belief in what, in respect for creativity that made this one of his missions to help solve this and make sure the right guys get properly awarded and the respect they deserve. And I think this year, I think this year is gonna be a pivotal year for the organization. This is our fourth year, and we have a great, great, great lineup. It's very well-produced. Like, you don't walk in, first year, lucky you wasn't there.
+
 </details>
 
 **[Speaker 1]**: 那是在Rubo Center。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That's the Rubo Center.
+
 </details>
 
 **[Speaker 2]**: 我们当时在摸索，有点拖沓，有点这样那样的问题。但像其他事情一样，我们学习、改进、变得更紧凑、更聪明。我觉得到了第四年，我们已经做好了，今年会是我们规模最大的一年。而且希望，我相信这场演出制作得这么好，我们可以把它推广得更广。与此同时，我想让全世界每个人都知道Grandmaster Kaz长什么样，颂扬他，为这个男人的所作所为鼓掌，并颂扬Roxanne、Melly、the DOC以及所有其他取得这些成就、为文化做出巨大贡献的人，让他们有机会在自己尊重的平台上看到自己的英雄。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: We were feeling our way through, it was a little long, it was a little this, that, and the third. But we learned, like anything else, we learned, refined, got tighter, got smarter. And I think we got it now in year four, where it's gonna be our biggest year. And hopefully, this thing, I believe that as well as produced as this show will be, that it's something that we could take wider. At the same time, I feel like I want everybody to know around the world what Grandmaster Kaz looks like and to celebrate him and applaud this man for what he's done and celebrate
 
 Roxanne and celebrate, you know, Melly and the DOC and everybody else who's, you know, had these achievements, these achievements that they've done and contributed so much to their culture that they get a chance to see their heroes on the platform that they respect.
+
 </details>
 
 **[Speaker 3]**: 我觉得当你做了一件又大又重要的事情时，不仅在嘻哈领域，在任何领域，人们都会效仿，都会想跟进。如果他们看到一个行之有效的公式——Ben，你就是证明——看到一个行之有效的公式，你就会想加入，就会想试着做点什么。而且很多人丢了面子之类的，因为这些事情之前还没人做过。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: I think when you do something big and important, not only in hip hop, but in anything, people are gonna emulate. People are gonna wanna follow. If they see a formula that works, Ben, you're a testament to this. See a formula that works, you want in, and you're gonna wanna try to, you know, do something. And a lot of people lost, I don't know, face or whatever, because all of these, nobody did it yet.
+
 </details>
 
 **[Speaker 1]**: Steve和我经常聊这类事情，但我觉得在人生中，如果你从“什么是有可能的”出发，你不可能做出任何伟大的事情。你必须从“什么是正确的”出发。如果你从“什么是正确的”出发，那它也许不可能，但至少你有机会做出一些伟大的事情。所以我一直都是这么看待它的。我说：“看，我们应该能想出办法来。”嘻哈没那么大，创造这种艺术形式的人并没有那么多。所以为什么我们不能向他们致敬呢？
@@ -543,6 +687,7 @@ Roxanne and celebrate, you know, Melly and the DOC and everybody else who's, you
 
 如果我受到抵制，或者有人说坏话，我根本听不见。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And I, Steve and I have conversations about this kind of thing all the time, but I think in life it's impossible to do anything great if you start with what's possible. You have to start with what's right. And if you start with what's right, then you have a, it may not be possible, but at least you have a chance to do something great. And so, you know, that's always how I came at it. I was like, "Look, we ought to be able to figure this out." It's not, hip hop's not that big. Like, the guys who made the art form are not that many. And so, why can't we honor them?
 
 Like, it just, it didn't make any sense to me. And then, by the way, I mean, you guys were very kind, saying, you know, "I wasn't a beneficiary." I'm a big beneficiary of Kaz and Nas and Rakim in that they were, you all were the inspiration to my career and one, what got me through like a very, very difficult times in business, so hard that I wrote like a bestselling book about how hard it was. And in the book, you know, I had the rap lyrics, which, in Silicon Valley, I actually got a lot of criticism for it because like, "What are you doing with hip hop?
@@ -550,130 +695,179 @@ Like, it just, it didn't make any sense to me. And then, by the way, I mean, you
 You know, is that some kind of gimmick and so forth?" And I was like, "No, this is credit where credit is due." The ideas that I had in business came from those lyrics, and that's why the chapters, that's why the idea started with the lyric, because that's where the idea started. And it was just credit where credit is due. And so, it was my, you know, my chance to, in my mind, just do what was right and pay it back. And, you know, look, I'm an entrepreneur. I know how to build things. So, you know, building a foundation didn't seem that hard. Yeah, no, I haven't.
 
 If I got pushed back or like people talked about it bad, I don't, I can't even hear it.
+
 </details>
 
 **[Speaker 2]**: 不，他根本听不见。而且你所做的，是把那些可能对这个话题毫无兴趣的人邀请过来。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: No, he doesn't, he doesn't hear it. And what you do, you bring people, you invite people who would probably be like, have no interest in this topic.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 你把他们带到那儿。你知道他们会怎样吗？我亲眼看到他们被转化了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And you, and you bring them there. And you know what they do? I've seen it convert.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 他们去了那儿，心想：“我给Ben面子去一下。”不管怎样，“我为Ben去的。”结果到了那儿他们就说：“哦，天哪，我以前根本不知道这个，不知道那个。”它把很多点连了起来，显然也产生了很多共情。你怎么可能不对一个发明了某种东西的人产生共情呢？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Where they go there and they're like, "I'll go, I'll go for Ben." I mean, whatever, "I'll go for Ben." It's Ben. Then they go there and they're like, "Oh, shit, I didn't even even know this, that, I didn't know that." And it connects a lot of dots, and there's obviously a lot of empathy. How do you not feel empathy for somebody who's invented something?
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Right.
+
 </details>
 
 **[Speaker 2]**: 却没有得到应得的？但那一晚的主题并不是那个。主题不是“得到你应得的”。那是底层的基本真相。在此之上，我们庆祝的是你现在正在得到你应得的。你正在以正确的方式获得认可，由一群尊重你、而你也愿意让他们这么做的人把聚光灯打在你身上。拜托，老兄。去年，我认识我兄弟Grand Poobah这么久了，看到Poobah站在台上。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And didn't get what they deserved? And, but we don't, the theme of the night isn't that. The theme of the night isn't "Get what you deserve." That's the underlying foundational truth. And on top of that, we celebrate the fact that you are getting now what you deserve. You are getting the acknowledgement, you, and the light put on you in the right way by a bunch of people who respect you and that you would chose to do it. I mean, come on, man. Last year, I know my man Grand Poobah for so long, to see Poobah out there.
+
 </details>
 
 **[Speaker 1]**: 那让我感到非常自豪——为什么会那样？你很容易就会跳过它。很容易就说：“哦，不，别弄那个。”但你请来了Grand Poobah。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That made me feel so proud to have a, you know, like, why would, you will skip that. It's easy to skip it. It's just like, oh, no, not that. And you got Grand Poobah.
+
 </details>
 
 **[Speaker 2]**: 在某个时期，他是最伟大的说唱歌手。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: At one point, the greatest rapper.
+
 </details>
 
 **[Speaker 1]**: 哦，顺便说一句，他跨越了三个不同的时代——说唱很有趣，我不知道你是不是也这么看，所谓“时代”，不像几十年，可能四年就是一个时代。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Oh, by the way, did it over three different, it's funny about rap, it, it, I don't know if you, eras. Like, it's not like decades, but eras could be four years.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right.
+
 </details>
 
 **[Speaker 1]**: 可能四年就彻底变了。如果你不在其中，你甚至意识不到它变化有多快，对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It could be a four year where it just changed. And if you don't even, if you're not part of it, you don't even realize how fast it changes, right? So.
+
 </details>
 
 **[Speaker 2]**: Masters of Ceremony，Brand Nubian。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Masses of ceremony, Brand Nubian.
+
 </details>
 
 **[Speaker 1]**: Poobah。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Poobah.
+
 </details>
 
 **[Speaker 2]**: 个人生涯。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Solo career.
+
 </details>
 
 **[Speaker 1]**: 对，个人生涯。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, solo career.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 三个时代，他跨越了三个时代。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Three eras, three, he went through three eras.
+
 </details>
 
 **[Speaker 2]**: 太疯狂了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Crazy.
+
 </details>
 
 **[Speaker 1]**: 并且穿过去了，到了另一边。很少有艺人能做到这一点。而且那段时期的变化是剧烈的。很多我们最喜欢的艺人都跨不过那道栅栏，被困在了另一边。然后突然之间，你就被认为是老派了，或者被认为是过气了，或者不再酷了，不管是什么说法。而Grand Poobah做到了。没有其他人会坐下来看这个男人走上舞台接受他的赞誉。
 
 没有其他人会那么做。也没有其他人会花时间去找懂得这种细微差别的人。开一张支票很容易。人们给各种事情开支票，然后在清单上打个勾。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And got through that and got to the other side. Very few artists had done that. Um, and those changes during that period of time were drastic. Like, it was like, you were out there, a lot of our favorite artists couldn't jump that fence. And they got stuck on the other side. And then you, all of a sudden, you're considered old school, or you're considered washed, or considered not dope anymore, whatever the thing was. And Grand Poobah did that. No one's gonna sit and then to turn around and watch this man go on stage and get his props?
 
 No one else is gonna do that. And no one else is gonna put the time in to have the people that understand that nuance. It's easy to write a check. You have people write checks to things and they, they check that box.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right.
+
 </details>
 
 **[Speaker 1]**: 不是。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: No.
+
 </details>
 
 **[Speaker 2]**: 是爱。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Love.
+
 </details>
 
 **[Speaker 1]**: 我们确实在开支票，同时我们也花了很多时间，确保我们把这件事做对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It's, it's, it's, we're, we're, the check is being written and there's so much time going into making sure we get it right.
+
 </details>
 
 ### Quincy Jones Award与现场氛围
@@ -682,378 +876,522 @@ No one else is gonna do that. And no one else is gonna put the time in to have t
 
 你在接受教育。而且我们刚才说到我们的好友Quincy Jones，他去世前我和Ben花了很多时间陪他，还有QD3也在那儿。我们在这里看到了Quincy Jones Award的诞生。因为如果Quincy还在，他也会是这一切的一部分。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, because of the love. And in the room, there's love. Even if you didn't think you'd be walking in a room like that, you think it's gonna be like some type of typical award show or something like that. It's genuine love. It's no egos. Nobody's putting their chest out in front of nobody. It doesn't matter if it's a billionaires over there and over here. At that table, on that table, everybody's here on, on a real, uh, uh, thing of learning, what's happening on the stage.
 
 You're get, you're be, you're being educated. And then we're talking about our, our man Quincy Jones, who I spent a lot of time with, with Ben. Uh, before he passed and then Q D three being there. And we're getting to, to see a Quincy Jones Award happen through this. Cause Quincy, had he been here, he would have been a part of this.
+
 </details>
 
 **[Speaker 1]**: 肯定的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: For sure.
+
 </details>
 
 **[Speaker 2]**: 对吧？去年George Clinton去了，他把母舰（mothership）都搬来了。他为我们做了一个母舰的表演，看到他背诵Rakim的《Follow the Leader》歌词简直太震撼了。那可是George Clinton，那个来自外太空的家伙，那个改变了音乐的人。83岁的他在台上背诵Rakim的歌词，这简直是另一个层面的充满爱的房间。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right? And, and we get this, last year, George Clinton went, he did, he brought the mothership. He did, he did a mothership thing for us and it was just mind blowing to see him reciting Rakim's lyrics to follow the leader. This is George Clinton. He is the out of space guy. He is the, the guy who shifted music. And then him reciting at eighty three years old, Rakim's lyrics on stage. This is like, this is a room of love on another level.
+
 </details>
 
 **[Speaker 1]**: 好吧，我来说说Quincy Jones Award。Quincy Jones，显而易见的传奇，传奇中的传奇，三重元老（triple OG），一切的基石。无意冒犯，但格莱美把他的致敬搞砸了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Well, let me, to, to, to, to the Quincy Jones Award. Quincy Jones, obvious legend, the legend of legends, the triple O G, the, you know, the, the foundation of it all. No disrespect, but the Grammys botched his.
+
 </details>
 
 **[Speaker 2]**: 搞砸了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Botched it.
+
 </details>
 
 **[Speaker 1]**: 把他的致敬搞砸了。设立Quincy Jones Award的想法，完全是因为格莱美办得太糟糕了。并不是我们觉得必须打个勾。我们简直不敢相信他们把那件事搞砸了。他们没有妥善地向这个男人致敬。糟糕到他儿子QD3都说：“我们自己来做吧。”现在这成了我们基金会每年活动的一部分。这就是爱。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Botched his celebration. The idea for the Quincy Jones Award was literally because of how bad the Grammys did it. It wasn't like we thought we had to check that box. We couldn't believe they got that wrong. They didn't, they didn't, they didn't pay tribute to this man properly. To the point that his son was like, Q D three was like, let's do this. And now it's part of what we do in the foundation on an annual basis. That's love.
+
 </details>
 
 **[Speaker 2]**: 我们能说出新一届Quincy Jones Award的获奖者是谁吗？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Can we say who the new, uh, recipient of the Quincy Jones Award is?
+
 </details>
 
 **[Speaker 3]**: 我们得让Steve来说。她为此付出了那么多心血。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: We had to let Steve say it. She worked so hard on it.
+
 </details>
 
 **[Speaker 1]**: 不，不。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: No, no.
+
 </details>
 
 **[Speaker 3]**: 真是个有趣的故事。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Such a funny story.
+
 </details>
 
 **[Speaker 1]**: 我们就不深入那个故事的细节了，不过……
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: We're not, we're not gonna get into the detail of that story, but, um.
+
 </details>
 
 **[Speaker 2]**: 我是说，但那是谁？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I mean, but who?
+
 </details>
 
 **[Speaker 1]**: 是Nile Rodgers，老兄。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Nile Rodgers, man.
+
 </details>
 
 **[Speaker 2]**: 耶。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yes.
+
 </details>
 
 **[Speaker 2]**: 怎么能不是Nile Rodgers呢？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: How do you not Nile Rodgers?
+
 </details>
 
 **[Speaker 1]**: 是的，是的。太棒了。Nile Rodgers，他——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yes, yes. It's great. Nile Rodgers, who
+
 </details>
 
 **[Speaker 2]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yes.
+
 </details>
 
 **[Speaker 1]**: 创作了一段被使用过无数次的吉他乐句。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Came up with a, a guitar lick that's been used, that's been used.
+
 </details>
 
 **[Speaker 2]**: 无数次。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Times.
+
 </details>
 
 **[Speaker 1]**: 顺便说一句，我是说嘻哈——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: By the way, I mean, hip hop.
+
 </details>
 
 **[Speaker 2]**: 嘻哈的联系。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Hip hop connection.
+
 </details>
 
 **[Speaker 1]**: 那就是他和嘻哈的联系。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That's his hip hop connection.
+
 </details>
 
 **[Speaker 2]**: Chic，看看所有的——
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Sheik, look at all the
+
 </details>
 
 **[Speaker 1]**: 哦，天哪。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Oh, God.
+
 </details>
 
 **[Speaker 2]**: Sister Sledge，拜托，看看他制作过的那些歌——
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Sister Sledge, look, I mean, come on, go down the, the
+
 </details>
 
 **[Speaker 1]**: 所有的，所有的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Everything, everything.
+
 </details>
 
 **[Speaker 2]**: 他制作的歌。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Songs he, he's produced.
+
 </details>
 
 **[Speaker 1]**: 一直到《Get Lucky》。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: All the way up to Get Lucky.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 给Daft Punk制作的，他就是那个人，你懂我意思吧？所以棒极了，我们今年让Nile Rodgers获得了Quincy Jones Award。显然我们所做的，就是在我们的范围内，无论是老派嘻哈，还是本该在格莱美得到更妥善致敬的Quincy Jones，我们都要做出贡献，确保把它做对。我们要对自己负责，把事情做对。这显然是一件大事，因为有家庭、遗产管理机构、其他艺人都在看着。
 
 用那种怀疑的眼光看着：“这是真的吗？”
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: For Daft, I mean, the Daft Punk, he's that guy. You know what I'm saying? So boom, so we got Nile Rodgers this year, getting the Quincy Jones Award. So what we're doing is obviously, we're making sure within our purview, whether it's old school hip hop, or, you know, Quincy Jones, who should have gotten celebrated a little bit more properly with his Grammys. That we're making a contribution to make sure we get it right. We're holding ourselves accountable to get it right. This is obviously a big thing to do. Because you got families, estates, uh, um, other artists looking at this.
 
 Do, you know, a side eye, like, are these, are these, is this real?
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right.
+
 </details>
 
 **[Speaker 1]**: “这很快就会消失吗？这是另一个幌子吗？他们背地里在卖什么？他们肯定在后备箱里卖T恤吧？”对吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Is this going away anytime soon? Is this another facade? What are they selling on the back of this? They must be selling T-shirts out the trunk. Right?
+
 </details>
 
 **[Speaker 2]**: 哟，我打电话给Fat Boys的Koo Rock Ski，说：“哟，老兄，我们想让你参与进来。”我觉得有一瞬间他不觉得这是真的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yo, I called Koo Rock Ski from the Fat Boys and like, yo, man, we want you in this. And I think for, for a second, he didn't think it was real.
+
 </details>
 
 **[Speaker 1]**: 是的，我听说了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, I heard.
+
 </details>
 
 **[Speaker 2]**: 我不骗你，他去年在现场。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I ain't gonna lie to you, he was there last year.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 他当时不认为这是真的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: He won't didn't think it was real.
+
 </details>
 
 **[Speaker 1]**: 他走下舞台的时候还不相信这是真的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: He walked off the stage not thinking it was real.
+
 </details>
 
 **[Speaker 2]**: 对，对，对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right, right, right.
+
 </details>
 
 **[Speaker 1]**: Guji rap怎么说？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: What did Guji rap say?
+
 </details>
 
 **[Speaker 2]**: 你打电话给Guji rap了吗？Guji rap非常非常感激。我打电话给他时，他非常感激。我是说，你可是史上最伟大的MC之一，老兄，我最大的灵感来源之一。然后当人们来到现场时，再说一次，那是爱，老兄。那是真正的爱，你知道，这是你的时刻，这是你的舞台，我们是为你而来的。我觉得让他们感到惊讶的是，就像你说的，我们不是在后面卖T恤，这不是为了我们自己。做这件事给了我们快乐。
 
 但看到这些人出现，受到赞赏和爱戴，真是太美好了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You call Guji rap? Guji rap was very, very appreciative. Guji rap, I called him, he was very appreciative. Um, I mean, you're one of the greatest MCs of all time, man. One of my biggest inspirations. Um, and then when people come, again, it's love, man. It's, it's real love, you know, it's, it's your time, it's your show. We're here for you. And I think it's, it's surprising for them to feel like, it's no, it's nothing like, like you said, we're not selling shirts out in the back. We're not, this is not for us. It gives us joy that we, we're, we're doing this.
 
 But it's, it's beautiful to see these people show up and, and be appreciated and, and shown the love.
+
 </details>
 
 **[Speaker 1]**: Nas，你刚才说到自我膨胀（ego）的事。当然有。首先，到最后你在麦克风上都疯了，对吧？我是说你和Moe D去年。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So Nas, you just talked about the ego thing. Of course it is. I mean, first of all, at the end, you start going crazy on the mic, right? I mean, you and Moe D last year.
+
 </details>
 
 **[Speaker 2]**: 哦，对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Oh, yeah.
+
 </details>
 
 **[Speaker 1]**: 对，对，对。你们在麦克风上疯起来了。所以那部分还在。我们要说清楚，这是一场庆祝，但街头派对（part jam）那部分哪儿也不会去。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, yeah, yeah, yeah. Y'all go crazy on the mic. So that's still there. Let, let's, let's be clear. It's a celebration, but that part, the part, the part jam part is not going anywhere.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 但是因为说唱里有太多的自我膨胀，至少在这一刻、在这个房间里，它到了这样一个地步：两年前Ice Cube来了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: But like, because there's so much ego in rap, at least in this moment, in this room, it comes down to the point where Ice Cube came two years ago.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 对。然后他说，他在听完Scarface怎么说之前，根本不会发专辑。你记得他说这话吗？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah. And he says, I wouldn't even put out an album until I listen to what Scarface had to say. I knew, you remember when he said this?
+
 </details>
 
 **[Speaker 2]**: 对，当然记得。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, hell yeah.
+
 </details>
 
 **[Speaker 1]**: 他说：“我知道在发任何东西之前，我得确认这家伙在说什么。”
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: He's like, I knew before I dropped anything, I'd have to make sure what this guy was saying.
+
 </details>
 
 **[Speaker 2]**: 而且Scarface是在Cube之后出来的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And Scarface came after Cube.
+
 </details>
 
 **[Speaker 1]**: 对，Scarface是在Cube之后出来的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah, Scarface came after Cube.
+
 </details>
 
 **[Speaker 2]**: 但是当Scarface出来的时候。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: But, but when Scarface came.
+
 </details>
 
 **[Speaker 1]**: 哇。看到Scarface和Rakim相互认可对方的写作技巧，哦。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Whoa. And to watch Scarface and Rakim acknowledge each other's writing skills, oh.
+
 </details>
 
 **[Speaker 2]**: 哟，老兄，那简直——
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yo, dude, that's like
+
 </details>
 
 **[Speaker 1]**: 如果你爱嘻哈——顺便说一句，如果你爱嘻哈，如果你正在看这个并爱嘻哈，你必须知道，让Rakim和Scarface以一种真实、纯粹的方式探讨写作和彼此的尊重，你谈论的是任何领域中最伟大的两位作家之一。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: If you love hip hop, if you, by the way, if you love, if you love hip hop. If you're watching this and love hip hop, you gotta know to have Rakim and Scarface have a conversation about writing and respect. That they have for each other in a real, pure way is, you're talking about two of the greatest writers in anything.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 我不在乎是什么领域。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I don't give a fuck what it is.
+
 </details>
 
 **[Speaker 3]**: 是的，任何领域。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yes, anything.
+
 </details>
 
 **[Speaker 1]**: 在任何领域，进行一场真正的讨论——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: In anything, having a real discussion about.
+
 </details>
 
 **[Speaker 3]**: 世界上每一个嘻哈人都会承认你说的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And every hip hop guy in the world before a sense would acknowledge what you said.
+
 </details>
 
 **[Speaker 1]**: 根本没人会质疑，嘻哈史上最伟大的一些作家，Scarface和Rakim，毫无疑问，没什么好讨论的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Nobody would even, some of the greatest writers of all, in hip hop, Scarface and Rakim, like, not even a question, nothing to discuss.
+
 </details>
 
 **[Speaker 3]**: 没什么好讨论的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Nothing to discuss.
+
 </details>
 
 **[Speaker 1]**: 而他们是第一次在Paid in Full上讨论这个。这个房间就是这么特别。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And they're discussing it for the first time at Paid in Full. That's how special this room is.
+
 </details>
 
 ### 基金会对Kaz与先驱们的影响
 
 **[Speaker 3]**: 好了，让我打个广告。PaidinFullFoundation.org。你可以来参与其中。我和Felicia会按二点五比一的比例匹配每一笔捐款，这意味着你所有的钱都会流向艺人。基金会没有受薪员工，一切都是志愿的。所以如果你想参与、想捐款，就去PaidinFullFoundation.org。这是我的广告。然后我想问Kaz。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Okay, let me give the plug. PaidinFullFoundation.org. You can come and be a part of it. And, uh, Felicia and I match every donation two and a half to one, which means that all your money goes to the artist. There are no paid employees at the foundation. Everything is volunteer. Uh, and so, you know, if you want to be part of it, if you want to contribute, uh, PaidinFullFoundation.org. Um, and that's my plug. And I want to ask Kaz.
+
 </details>
 
 **[Speaker 1]**: 说得真不错。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That was pretty good.
+
 </details>
 
 **[Speaker 3]**: Kaz，我们一直在聊这个，但作为获奖者，从荣誉的角度、从经济的角度来看，这对你意味着什么？它如何影响了你？从那一边给我们讲讲吧。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Kaz, we've been talking about it, but like, being a recipient, what did it, what has it meant to you from an honor standpoint, from a financial standpoint? Like, how did it affect you? Um, you know, tell us from, from, from that side.
+
 </details>
 
 **[Speaker 2]**: 对，我确实打算在某个时候说说这个，因为它不是具体的什么，你懂我意思吧？不是说这个拿多少、那个拿多少。它有点像是你获得了一笔资助（grant），分五年发放。它帮助改变了我的生活。我当时正走在自我提升的道路上，几年前LL Cool J打电话给我说：“哟，是时候了，我想让你上电台。”
 
 但当Paid in Full打电话给我时，那就像是：“哟，现在这真的要改变你的生活了。”我买了一栋房子。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, I definitely was gonna address that at some point because it's not specifics, you know what I mean? Like, yo, this and that, this one gets that, this one gets that. It's like, you get, you get a, a, a grant, you know what I mean? So to speak. And it's over a five year period. And it's, it's helped change my life. You know what I mean? I was on, on a path to, you know, for self improvement and trying to get things that, you know, LL Cool J called me a few years back and was like, yo, it's time. I want you on the radio, you know what I mean?
 
 But when Paid in Full called me, you know what I mean? It was like, yo, now this is gonna change your life. I bought a house.
+
 </details>
 
 **[Speaker 3]**: 哇。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Wow.
+
 </details>
 
 **[Speaker 2]**: 我搬出了公租房（projects）。我一辈子都住在布朗克斯（Bronx）。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You know what I mean? I moved out to projects. You know what I'm saying? And I've lived in the Bronx all my life.
+
 </details>
 
 **[Speaker 3]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 我只在加州待过三年，但一辈子都住在布朗克斯。我以为我永远都会在那儿终老。在过去的十年、十五年里，我脑海里最后的念头就是：我不想死在公租房里，我不想在这里结束。现在没有了，也不会了。我在宾夕法尼亚州有了一栋漂亮的房子，我和我妻子。我的生活有了巨大的改善。我有了一种舒适感，有了一个以前从未有过的缓冲垫。以前一切都是过一天算一天，一切都是跑来跑去、拼命打拼。当人们看到我、看到我的热情时，会觉得：“这个哥们还有两下子。”他还在做，是因为我不得不做。嘻哈没有社会保障，嘻哈没有医疗保险之类的东西。你必须工作，你得一直在外面跑。至少对我来说，我得不停工作。
@@ -1064,6 +1402,7 @@ But when Paid in Full called me, you know what I mean? It was like, yo, now this
 
 在Ben的书里，他引用了一些启发他的歌词。这些事情很重要，因为如果我们忘记了，如果我们把一切都扫到地毯下面——如果你不知道Poobah把Hilfinger带到了另一个高度，如果你不知道……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: I only did a three year stint in Cali for a while, but I, I lived in the Bronx all my life. And I thought I would always, I would end up here. And my, my, my, the last thoughts in my head for the last like ten, fifteen years, I don't want to die in the projects. I don't want to, I don't want to end here. I don't want it to end here. And, um, it, it didn't. And it's not, you know what I mean? I got a nice house in Pennsylvania, you know what I'm saying? Me and my wife. And, um, my life has improved drastically. I, I got a comfort, you know, I got like a, a cushion.
 
 That I, that I never had, you know what I mean? Everything was day to day, everything was run out, grind, hustle. And when people see me and they see my passion, they see my, you know what I mean? This nigga still got it. He's still doing it because I have to. I, I didn't have no, no, you know what I mean? Hip hop don't have social security, you know what I mean? Hip hop don't have no, um, uh, health benefits or none of that. You have to work. You gotta stay out there. For me, anyway, I gotta keep working.
@@ -1075,106 +1414,147 @@ I know one thing I want to say, and I don't want to say which person, but we was
 And I gotta salute LL Cool J for that too, you know what I mean? He, he put us, me, he put Sha Rock on the radio when, um, he didn't have to. He didn't have to. And he created a whole lane. He like, nah, that's y'all, go, Monday through Friday, y'all on the air, you know what I mean? So that kind of recognition, it resonates. And when people see important people giving you your props, they feel obligated, like. Yo, I gotta say, what this does is what, how you just ended it, is it brings recognition. And that's the gift that keeps giving because it's, it's, it's done out of love.
 
 And it, it kind of inspires more people to think that, you know, we can do things like this too. We can, we gotta remember, let's take care of each other. I'll say this. I was getting reached out to by a few hip hop artists for a while. I probably the later end of the nineties on, and I would do things for different artists. And won't say it, I won't even mention the names, even up to someone who passed away recently. Um, a musical hip hop, uh, producer, whatever, like, I was there. And, you know, I wonder how many more of us were doing that, but it's on the low. This is on the high.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Right.
+
 </details>
 
 **[Speaker 2]**: 这在明面上，而且是在一个更大的层面上。你可以向全世界展示：“我们在照顾自己人。我们在照顾曾经照顾过我们的东西。”在Ben的书里，他引用了一些启发他的歌词。这些事情很重要，因为如果我们忘记了，如果我们把一切都扫到地毯下面——如果你不知道Poobah把Hilfinger带到了另一个高度，如果你不知道……
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: This is on the high on a even bigger level. And that, that it's, you can show it, you can show the world. We're taking care of our own. We're taking care of the thing that took care of us. With, in Ben's book, he has pieces of lyrics, uh, in one of his books, he has pieces of lyrics, um, that inspired him. These things are important because if we forget, if we, if we sweep it all under the rug, if you don't know that Poobah took Hillfinger to another level. If, if you don't know.
+
 </details>
 
 **[Speaker 3]**: 雪碧（Sprite）？
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Sprite?
+
 </details>
 
 **[Speaker 2]**: 雪碧。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Sprite.
+
 </details>
 
 **[Speaker 1]**: 没错，是吧？
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Son, right?
+
 </details>
 
 **[Speaker 2]**: 他，那个，怎么说来着。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: He, what, what, say this.
+
 </details>
 
 **[Speaker 1]**: 时尚，整个时尚界。顺便说一句，那正是我写《The Tanning of America》的原因，专门就是为了记录嘻哈创造的所有东西。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Fashion, the fashion industry, period. By the way, that, that, that's exactly why I wrote The Tanning of America. It was specifically so that all of the things that hip hop created.
+
 </details>
 
 **[Speaker 2]**: 在你的书里，你说到在Run D C演唱会上。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: In your book, when you talk about at the concert, when, at the Run D C concert.
+
 </details>
 
 **[Speaker 1]**: 我从——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: I go from
+
 </details>
 
 **[Speaker 2]**: 大家都举起自己的阿迪达斯（Adidas）时，那对阿迪达斯产生了什么影响。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: When everybody holds up their Adidas, what that did for Adidas.
+
 </details>
 
 **[Speaker 1]**: 那对阿迪达斯产生了什么影响，当他——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: What it did for Adidas, when he
+
 </details>
 
 **[Speaker 3]**: 阿迪达斯当时有点死气沉沉了。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Adidas was kind of dead at the time.
+
 </details>
 
 **[Speaker 1]**: 死了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Dead.
+
 </details>
 
 **[Speaker 2]**: 哦，对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Oh, yeah.
+
 </details>
 
 **[Speaker 1]**: 在美国只有2%的市场份额。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Two percent market share in America.
+
 </details>
 
 **[Speaker 3]**: 2%。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Two percent.
+
 </details>
 
 **[Speaker 1]**: 在美国2%的市场份额，而那2%的四分之三来自东北部地区。他们只知道：“为什么那儿的每个人都在买这一个特定的SKU，而且为什么他们要把鞋带扔掉？”
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Two percent market share in America and three quarters of that two percent was coming from the Northeast region. And all they knew is that, why is everybody up there buying this one specific SKU and why are they throwing away the shoelaces?
+
 </details>
 
 **[Speaker 2]**: 嘻哈，宝贝。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Hip hop, baby.
+
 </details>
 
 **[Speaker 1]**: 还有Poobah，“Obey your thirst”是他的词。“First things first, obey your thirst”，那是他们的广告语。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: But the, uh, but Poobah, obey your thirst is his line. First things first, obey your thirst. That's his line. That's their tagline.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 从来没人会去注意这些事。这些人远远超越了嘻哈本身，他们是先驱。他们创造了围绕音乐并延续至今的文化——时尚、语言、那些因为他们的贡献才得以存在的品牌。我爱Tommy Hilfiger，他人很棒，他和艺人合作做了很多事。他应该参与向Paid in Full捐款。如果没有嘻哈，他肯定早就完蛋了。他们当时在卖领带。
@@ -1183,106 +1563,146 @@ And it, it kind of inspires more people to think that, you know, we can do thing
 
 他就是在那里灵机一动，决定做内裤，像Calvin Klein那样用上——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Like, no one would ever pay attention to these things. These, these guys are pioneers above and beyond hip hop. They created the culture around the music that lives on to this day. The fashion, the language, the brands that have, uh, only exist as a result of their contribution. I love Tommy Hilfiger. Tommy Hilfiger's a great guy. He's done a lot, um, with, uh, artists. He should be part of, you know, contributing to Paid in Full. If it wasn't for hip hop, for sure, he was dead in the water. They were selling ties.
 
 I mean, he, he, he, he says that. They were actually, he was selling ties. He was trying to be Ralph Lauren. And they were like, you're not Ralph Lauren, dawg. And on his way, and listen, on his way home, cause he lived in Greenwich. When you leave the, when you live this, uh, leave the city, you can obviously, you can get to Greenwich by the traditional way, taking the highway. Or you can cut through Harlem and get up to Westchester. So he's cutting through Harlem. And he's seen everybody wearing their pants low and their Calvin Klein, top of the Calvin Klein brief show.
 
 And literally that's where he got the idea to make underwear and use that way with Calvin, the, the, the
+
 </details>
 
 **[Speaker 2]**: Tommy。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Tommy.
+
 </details>
 
 **[Speaker 1]**: 顶边，对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Top, yeah.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 把Tommy写在那里，就是内裤最上面的那个地方。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Tommy there, where, the, the, the top of the underwear, whatever the, the shit is going.
+
 </details>
 
 **[Speaker 2]**: 对，那个——
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, the, the
+
 </details>
 
 **[Speaker 1]**: 松紧带。他把Tommy Hilfiger印在那里，把腰带做得更大、更厚，让你能清清楚楚地看到它。整个事情就是这么开始的，说真的。他自己也讲过，是开车穿过哈莱姆时看到的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: The elastic, the elastic band. And he put Tommy Hilfiger there and made the waistband bigger, thicker. So that you could, you know, it was, you could really see it. And that's how the whole thing got going, seriously. That's literally, and he talks about, and he'd seen it driving through Harlem.
+
 </details>
 
 **[Speaker 2]**: 太疯狂了。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: That's crazy.
+
 </details>
 
 **[Speaker 1]**: 就是从那时起，这个品牌起飞了，从卖不动的领带变成了如今卖街头服饰——世界上最火的时尚潮流，路易威登（Louis Vuitton）都在卖的、由Skateboard P设计的街头服饰，还有愿上帝保佑的Virgil。这些都是这些人参与贡献的东西。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And that's, and that's when the brand took off and went from, you know, selling ties that wasn't working to now selling streetwear. The hottest fashion trend in the world, streetwear that Louis Vuitton sells, designed by Skateboard P. You, you know what I'm saying? God bless and Virgil. Like, and these, these are the things that these guys have been a part of contributing.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right.
+
 </details>
 
 **[Speaker 1]**: 而他们从未得到过公平的份额。顺便说一句，我们正在做的只是想带动势头，我们并不是想解决——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That they never got their fair share of. And by the way, what we're doing is us, we're just trying to get momentum. We're not trying to solve
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right.
+
 </details>
 
 **[Speaker 1]**: 整个世界的问题。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: the, the world's problem here.
+
 </details>
 
 **[Speaker 2]**: 对，对，对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Right, right, right.
+
 </details>
 
 **[Speaker 1]**: 我们需要其他人来给我们这个组织捐款，这是肯定的。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: We need others to either come and donate to the organization for sure.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 或者创办其他有同样动机的组织，去帮助、颂扬、回馈那些曾为你的生意做出贡献的人，还有说真的，那些启发了你的人。带着爱与尊重去做。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Or start other organizations that also have the same motive to help, celebrate. Give back to the guys who have helped contribute to your business. Also, real shit. Inspire you. That's like, you know, some real, with, with love and respect.
+
 </details>
 
 **[Speaker 2]**: 是的。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yes.
+
 </details>
 
 **[Speaker 1]**: 带着爱与尊重。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: With love and respect.
+
 </details>
 
 **[Speaker 2]**: 是的，先生。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yes, sir.
+
 </details>
 
 ### Felicia的关怀与结交之始
@@ -1293,209 +1713,287 @@ And literally that's where he got the idea to make underwear and use that way wi
 
 无论如何她都致力于照顾他们。不管什么奖项、不管什么具体合同之类的，她都会去做那份工作。这创造了整件事的文化，这就是为什么在颁奖礼上的那种感觉如此不同。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: And a, actually, on that, I want to tell a story because the, the love and respect part goes beyond even the award. So Scarface, um, had a heart condition. Um, and, you know, look, he comes from a place where people don't even really go to the doctor, let alone go in for open heart surgery, which is what he needed. And, uh, he was on the phone with my wife Felicia and she knew he was scared. And she flew out to Houston, uh, to see him, you know, before he went to the doctor and he didn't want to go in.
 
 And he's like, no, I don't want to go to the doctor. I'm not going to the doctor. And she said, nah. And he calls her the bully. She's about five feet tall, weighs maybe a buck o five. And she says, no, I'm taking you to the doctor right now. And right as they got into the doctor, his aorta burst. And they got him in just in time and saved his life. And that doesn't happen without her caring so much about him. And a lot of what, uh, the foundation is about, cause she runs it, she's the president, is how much she cares about these artists.
 
 And how much, uh, you know, she's committed to taking care of them regardless, regardless. Like, forget the award, forget what the actual contract is and all that kind of thing. She's gonna do that work. And that, that creates the whole culture of the thing, which is why that feeling at the award is so different.
+
 </details>
 
 **[Speaker 2]**: 同意。我必须说一句，绝对要向Felicia致敬。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Agreed. I have, I have to say that. And I have to, you know, definitely kudos to Felicia.
+
 </details>
 
 **[Speaker 1]**: 没有比这更严肃认真的事了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: None more serious than that.
+
 </details>
 
 **[Speaker 2]**: 她让这一切充满爱意。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: She makes it, she makes it, you know, like, it's love involved here.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 而且它超越了奖项，超越了支票，你懂我意思吧？它不会就此结束。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And like, it's like beyond the award, beyond the check, you know what I mean? It's not over.
+
 </details>
 
 **[Speaker 1]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Right.
+
 </details>
 
 **[Speaker 2]**: 你会接到电话：“你过得怎么样？你妻子还好吗？”“哦，她生病了？把她的地址给我。”第二天花就送到了，第二天Dior眼镜就送到了。Felicia就是这样的人。而且跟发生什么事没关系，她会随机给你打电话，只是问候你一下，看看一切是不是都好。这就是它与我经历过的任何奖项、资助、基金会之类的东西的区别——那种爱，真诚的爱。
 
 我对即将到来的活动——下一届Hip Hop Grandmaster Awards——怎么赞美都不为过。那将是里程碑式的。如果你一直没关注Paid in Full的动态，一定要关注起来，好吗？看看今年，再回头看看我们过去四年所做的，好吗？然后加入进来，别掉以轻心，坚持下去。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: You'll get a call, how are you doing? How's your wife? You know what I mean? Oh, oh, she's sick? Just give me her address. She sent, the next day, flowers come, you know what I mean? The next day, like some glasses from some Dior glasses come. That's how Felicia is. And it's not about what's going on. She'll randomly call you just to check on you and see if everything's good. And that's the difference between this and anything I've ever experienced. In an award, uh, grant, found it, or anything like that, you know, the love, the genuine love.
 
 I don't know, I just can't speak enough about the event that's coming up, the next, uh, Hip Hop Grandmaster Awards. Um, it's gonna be monumental. And if you haven't been abreast of what's going on with Paid in Full, definitely check in, okay? He this year. And then look back at what we've done in the past four years, all right? And then get on board. Don't play with it. Stay with it. Yeah.
+
 </details>
 
 **[Speaker 3]**: 是的，先生。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yes, sir.
+
 </details>
 
 **[Speaker 4]**: Nas、Steve，我很好奇你们能不能聊聊，是什么时候你们知道自己和Ben会成为一辈子的朋友的？
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Uh, Nas, Steve, I'm, I'm curious if you could talk about, when was the moment you knew that you and Ben were gonna be friends for life?
+
 </details>
 
 **[Speaker 2]**: 几年前Steve邀请我去参加一个晚宴。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Uh, Steve invited me to a dinner years ago.
+
 </details>
 
 **[Speaker 3]**: 太疯狂了。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: That's crazy.
+
 </details>
 
 **[Speaker 2]**: 在哪儿来着，哦对，那里有一群很有意思的人，对吧？他组了一个很棒的局，很棒的餐厅。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: And, uh, where, oh, yeah, it was an interesting room of people, right? It's, he put together a great room, great restaurant.
+
 </details>
 
 **[Speaker 1]**: 是市中心的Mr. Charles。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: It was Mr. Charles downtown.
+
 </details>
 
 **[Speaker 3]**: Mr. Charles，让我……（听不清）
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Mr. Charles, have my pretty.
+
 </details>
 
 **[Speaker 2]**: 那个局太酷了，对吧？他组的局。我之前通过他听说过Ben，然后在那儿见到了Ben。我们对音乐的热爱和对美食的热爱——
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: So this room was dope, right? And he put this together. And I heard about Ben through him. And I met Ben right there. And, you know, just our love for music and, and love for food.
+
 </details>
 
 **[Speaker 3]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 在那时把我和Ben连接在了一起。然后我们就一直很投缘。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Was, uh, was a thing that kind of, that connected me, me and Ben at that point. And, um, we just, we've just been cool.
+
 </details>
 
 **[Speaker 3]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 3]**: Yeah.
+
 </details>
 
 **[Speaker 2]**: 从那以后就一直如此。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Since then.
+
 </details>
 
 <!-- chunk 2/2 -->
 
 **[Host]**: 对，我们，我最棒的一些时光就是和 Nas 一起听 Rakim。顺便说一句，Nas 在 Rakim 的歌里能听到别人都听不到的东西。那真是难以置信。然后还有听 Prince，我们一起听 Prince。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah, we're, uh, some of my best times listening to Rakim with Nas. By the way, Nas hears things in Rakim's songs that nobody else hears. It's, it, it's like unbelievable. And then listening to Prince, we listen to Prince together.
+
 </details>
 
 **[Speaker 2]**: 对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah.
+
 </details>
 
 **[Host]**: 然后还有做——
 <details><summary>Original English</summary>
+
 **[Host]**: And then doing
+
 </details>
 
 **[Speaker 2]**: 好啊。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Down.
+
 </details>
 
 **[Host]**: 对，还有一起去拜访 triple O G Quincy Jones，但就是，你知道，就是些音乐迷，Nas 就是那样，他作为一个艺术家有多伟大，他作为一个音乐迷就有多伟大。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah, and going to visit triple O G Quincy Jones together, but, uh, just, you know, music fans who just, Nas is like, as great an artist as he is, he's that great a music fan.
+
 </details>
 
 ### 拜访 Quincy Jones 与《紫色》试镜录像
 
 **[Speaker 1]**: 顺便说一句，Quincy 刚搬进那栋房子的时候，我去过他家。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: By the way, I was at Quincy's, Quincy's house when he just moved into the, the house.
+
 </details>
 
 **[Host]**: 对。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 或者更确切地说，是重新装修了房子。当时有我和 Chris Tucker。然后他去给我们放了……排练录像，就是……的试镜录像。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And, or redecorated the house, rather. And it was me and Chris Tucker. And he goes and he shows, he was showing us the, um, the rehearsal tape, the, the, the casting tapes for, um.
+
 </details>
 
 **[Speaker 2]**: 《紫色》（Color Purple）？
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Color Purple?
+
 </details>
 
 **[Speaker 1]**: 对，《紫色》（Color Purple）。他放给我们看。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Color Purple, right? He's showing us.
+
 </details>
 
 **[Host]**: 对。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 里面有 Whoopi Goldberg。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And there was, uh, Whoopi Goldberg.
+
 </details>
 
 **[Host]**: 对。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 她就在说话，她就这么对着镜头说话，说这个说那个的。然后她开始读剧本，接着不到一秒钟就哭了出来。我当时觉得，天哪，那是我第一次见识到演技。我当时想，哦，我是说，我确信无疑。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: And she's talking, she's just talking to camera like this, whatever, whatever. And then she starts reading the script and then within a second starts crying. I was like, holy, it was the first time I seen acting. And I was like, oh, I mean, I knew for a fact.
+
 </details>
 
 **[Host]**: 对。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 这他妈是一种超乎寻常的本事。她当时就像平常一样正常说话。然后他说，好了，而 Steven Spielberg 正拿着摄影机。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: This is fucking a skill that is beyond. She was like, like regular, normal talking. And he said, all right, and Steven Spielberg's holding the camera.
+
 </details>
 
 **[Host]**: 对。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah.
+
 </details>
 
 **[Speaker 1]**: 就是这样。然后砰的一下，她就哭了起来。总之呢。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: This is that. And boom, she just starts crying. So anyhow.
+
 </details>
 
 **[Host]**: 是啊，她那个角色演得真棒。
 <details><summary>Original English</summary>
+
 **[Host]**: Yeah, she was great in that role.
+
 </details>
 
 ### Olu Dara 与家族音乐传承
@@ -1504,94 +2002,128 @@ I don't know, I just can't speak enough about the event that's coming up, the ne
 
 我当时觉得，我操。我是说，我知道 Nas 的爸爸显然是个爵士乐传奇。但我不知道这帮人混的是什么级别。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Yeah. So she just starts crying. So anyhow, um, Chris Tucker, we all were blown away by just like that, the fact that she did that. And we started talking about a bunch of different shit. And I talked about, bring up Nas. And Nas' dad, Olu Dara, yo, this guy gets up. And Quincy Jones, at, at that age, was still moving very quickly. Like, he, he was like a very, like a quick guy, quickly went and go grab, went to a, a bunch of vinyls and came back. With pictures. And he showed me a picture of Nas, of him with Nas' dad in Saint-Tropez in the sixties.
 I was like, holy shit. Like, I knew Nas' dad was, like, obviously a jazz legend. But I didn't know at what level it was that these guys were running around.
+
 </details>
 
 **[Speaker 2]**: 他会跟我说，他过去会跟我讲那些跟他打过交道的人的故事，但我没听进去。我就说，啊，行吧，老爸。对，我老爸跟我提过 M Tumi，《Juicy》这首歌出来的时候。他说，对，那是我哥们。我说，得了吧，你可能只是顺道见过他，你懂我意思吧？我根本没当回事。那是哪一年？83 年、84 年左右吧？我进了说唱圈，见到了 M Tumi，他说，哟，你爸是我哥们。我说，你知道吗，他跟我说的时候我还不信。
 
 倒不是说他在撒谎什么的，但我不知道你们居然是那种关系。他说，那是我铁哥们，兄弟。我说，哟，你不明白，《Juicy Fruit》当时是世界上最火的歌。所以我当时怎么可能相信？我还是个小孩。我不知道。我以为他只是想哄我开心什么的。但，他认识，他认识很多人，哪怕在他更年轻的时候。而 Quincy 是，Quincy 认识所有人。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: He tells me, he would tell me stories of people he'd been around, but I didn't listen. I'm like, ah, yeah, okay, pop. Yeah, my pop told me about M Tumi, the song Juicy came out. He's like, yeah, that's my man. I'm like, come on, you probably met him in passing, you know what I'm saying? I ain't thinking nothing about it. What year was that? Eighty three, eighty four or something? I got into the rap game and I met M Tumi and he's like, yo, your dad is my man. And I said, you know, I didn't believe him when he told me that.
 Not that he's a liar or anything, but I didn't know it was like, y'all were like that. He was like, that's my guy, man. I was like, yo, you don't understand, Juicy Fruit was the biggest song in the world. So I, how could I believe that at the time? I'm a kid. I don't know. I think he's just trying to make me feel good or something like that. But, uh, he, he knows, he knew a lot of people, he, even when he was younger, man. You, and Quincy was, Quincy knew everybody.
+
 </details>
 
 **[Speaker 1]**: 那将会是——
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: That's gonna be
+
 </details>
 
 **[Host]**: 所有人。
 <details><summary>Original English</summary>
+
 **[Host]**: Everybody.
+
 </details>
 
 **[Speaker 1]**: 不，不，不，那肯定会是他。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: No, no, no, that's definitely gonna be him.
+
 </details>
 
 **[Speaker 2]**: 所有人，所有人都知道，你的孩子，对，我们知道。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Everybody, everybody know, your kids, yeah, we know.
+
 </details>
 
 **[Speaker 1]**: Olu 这件事，现在你得明白，就像其他任何事一样，你知道基因这回事，对吧？你爸爸是个著名的橄榄球运动员，对吧？那儿子就……我不知道，我是说，显然我知道 Nas 是个杰出的艺术家。我完全没想到其中的联系是他爸爸也杰出到了那种程度。我以为他爸爸……我不知道，我不知道他杰出到了那种程度，以至于 Quincy Jones 在一秒钟内就去找出了一张他们的合照。我当时想，这帮人 60 年代在 Saint-Tropez 干他们的事呢？
 
 整件事对我来说很深刻，那个从《紫色》聊到 Olu Dara 的整个晚上。然后反思 Nas 来自这样伟大的才华传承。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: The fact that Olu, now, you, you gotta understand, like, like in anything else, you know, the DNA thing, right? Your, your, your dad's a famous football player, right? The son, this. I didn't know, I mean, obviously I know Nas is a brilliant artist. I had no idea the connection was that his dad was that level of brilliant. I thought his dad, I didn't know, I didn't know it was that level of brilliant, that Quincy Jones, within a second, go find a picture of them together. And I'm like, these guys were in Saint-Tropez in the sixties doing their thing?
 The whole thing was like, uh, profound to me, that whole evening of going from the Color Purple to, to Olu Dara. And then reflecting on the fact that Nas comes from this great lineages of lineage of talent.
+
 </details>
 
 **[Speaker 2]**: 对，他们来自密西西比州，我老爸。他来自密西西比州的 Natchez，他的父亲曾在一个乐队里。音乐就是这样在家族里流传。对。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Yeah, they come from Mississippi, my pops. He comes from Natchez, Mississippi, and his dad was in a, a band. And it, it just, it just, music in the family. Yeah.
+
 </details>
 
 **[Speaker 1]**: 太不可思议了。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Crazy.
+
 </details>
 
 **[Host]**: 太不可思议了。
 <details><summary>Original English</summary>
+
 **[Host]**: It's crazy.
+
 </details>
 
 ### Paid in Full 基金会
 
 **[Speaker 1]**: 那么再说一次，Paid in Full。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: So one more time, Paid in Full.
+
 </details>
 
 **[Host]**: PaidinFullFoundation.org。你们所有的钱都会直接给到艺术家手里。
 <details><summary>Original English</summary>
+
 **[Host]**: PaidinFullFoundation.org. All your money goes directly to the artists.
+
 </details>
 
 **[Speaker 1]**: 两倍半。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Two and a half times.
+
 </details>
 
 **[Speaker 2]**: 把钱拿出来。
 <details><summary>Original English</summary>
+
 **[Speaker 2]**: Put up that bread.
+
 </details>
 
 **[Host]**: 我们提到过是二点五比一。而且去过的每个人都会告诉你，这是世界上最棒的慈善活动。没有什么能比得上它。我保证，从来没有人去过之后不觉得玩得非常开心的。而且这段时光会成为你一辈子的回忆。
 <details><summary>Original English</summary>
+
 **[Host]**: We mentioned two and a half times to one. And it is, um, everybody who's ever been to it will tell you, it's the greatest charitable event in the world. Like, there's nothing like it. It's, you will, I guarantee, nobody's ever gone and not had a great time. Uh, and, and a time that's, will be a memory for the rest of your life.
+
 </details>
 
 **[Speaker 1]**: 噢，噢，噢，对。好了，散场吧。
 <details><summary>Original English</summary>
+
 **[Speaker 1]**: Ooh, ooh, ooh, right. All right, leave.
+
 </details>
 
 **[Speaker 4]**: 谢谢你们，各位。太棒了。
 <details><summary>Original English</summary>
+
 **[Speaker 4]**: Thank you, guys. That was great.
+
 </details>

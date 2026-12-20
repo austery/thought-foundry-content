@@ -1624,7 +1624,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **主持人**: How do you think about what to expand in next? Like what goes into that decision? What are the factors, the variables that you're thinking about in your head as you're looking towards the road map the next 10 years? There's all these things we could do. How do we allocate what we are going to do next?
+
 </details>
 
 **Vlad Tenev**: 是的。嗯，我认为我们的**北极星目标**实际上就是**最大化股权所有权**，嗯，全球散户的直接股权所有权，对吧？你知道，这就是我们所追求的。我们如何让更多人投资**公开股票**？嗯，我们能从更年轻的时候开始吗？嗯，这就是为什么我们对 **Invest America** 等倡议以及 **Trump 账户**感到兴奋。我们能否让美国以外的人也参与进来，并尽可能方便？嗯，我们能否进入人们无法进入的**私人市场**？我认为，嗯，如果我们**最大化股权所有权**，以及实际上由散户直接持有的股权百分比，我们将最终建立一个更稳定和繁荣的社会，嗯，这是一个我更有信心的未来。所以，嗯，我们就是这样思考的，这就是为什么我们如此关心 **Robinhood Ventures** 和 **Trump 账户**。嗯，我一直在谈论**多代金融服务**。我们如何让 **Robinhood** 很好地为你服务，嗯，为你的整个家庭服务，以及如果你的配偶、父母或孩子也在 **Robinhood** 上，如何让它更好地运作？嗯，我认为，嗯，将会有**巨大的财富转移**。所以，超过 120 万亿美元的财富将易手，从老一代转移到年轻一代。我认为这是一个巨大的机会，可以真正加速我们的目标。而且我认为如果我们这样做，**Robinhood** 本身作为一家企业也应该受益，嗯，就像我们的客户受益一样。

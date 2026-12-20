@@ -693,7 +693,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Rosie Garren**: I'm not trying to create work for you and I'm not trying to drop a spoiler for anyone. There's no plans of a sequel to this piece. If there were, I want to know what the next step in this reporting is. What are the questions you still have you weren't able to get answered? What happens to the stuff that doesn't get resold? What happens to the stuff that doesn't end up in this liquidation? And where is it all going?
+
 </details>
 
 **Rosie Garren**: 是的，这可能是个问题。我不想就此结束。我确实想以最后一个问题结束。通常**Kyra**会问节目的最后一个问题，每一集都是如此。她通常会问人们最近买的什么东西是他们真正喜欢的。考虑到这一集的特定主题，我想知道你最近退回了什么东西，以及你为什么退回它？

@@ -255,49 +255,65 @@ Rufo 是曼哈顿研究所（Manhattan Institute）的高级研究员兼批判�
 **Speaker A**: ……或者它所针对的目的本身是否真实。当不真实的政治宣传激发出强烈的狂热——这本身是件坏事——你会怎么看待这种情况？
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: or not the end it is aimed at is true. How do you think about when you have untrue propaganda unleashing intense passions that's bad
+
 </details>
 
 **Speaker B**: 如果它是为了一个真实的目的？
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> towards a true aim?
+
 </details>
 
 **Speaker A**: 是的。听着，我、我不认为那是件好事。我、我认为，呃，亚里士多德在他的《修辞学》一书里有句很好的话，他说，真理有一种获胜的倾向。我很喜欢这句话。我喜欢它是因为这就像……
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Yeah. Look, I I don't think that that's good. I I think that um Aristotle has a great line in his book on rhetoric where he says the truth has a tendency to prevail. I love that. I love that because it's like
+
 </details>
 
 **Speaker B**: 真理并不总是获胜。我们可以回顾历史，我们可以看看历史上的……你知道的。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> the truth doesn't always prevail. We can look through history. We can look at history uh you know
+
 </details>
 
 **Speaker A**: 有时候谎言会获胜。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> and sometimes lies prevail.
+
 </details>
 
 **Speaker B**: 呃，我认为在2020年到2024年的“觉醒”（woke）时代，许多谎言确实获胜了。但这句话之所以如此有趣，在于“真理有一种获胜的倾向”。我从中得出的是，因此你永远希望站在真理这一边。即便是为了你自己的实用主义政治目的，你也永远希望站在真理的一边。所以，你看，左翼和右翼肯定都有不真实的元素……或叙事。我、我、我认为，一个政治运动要取得成功，必须要有纪律和正直……去、去追求它……但也要始终记住，如果真理有一种获胜的倾向，那就是你应该站的位置。然后，你的文章引出了这样一个观点，即：为了实现政治的最终承诺，还必须有更高的东西，一个tilos（古希腊语），意思是类似最终目的的东西。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Uh I think in 2020 uh to 2024 during the woke era many lies prevailed. But what is so interesting about that line is the truth has a tendency to prevail. What I take from it is that therefore you always want to be on the side of the truth. Even for your own pragmatic political ends you always want to be on the side of the truth. And so look, certainly there are untrue elements uh or narratives on the right and on the left. I I I think a political movement to succeed has to have the discipline and integrity um to to go after it um but always to remember that if the truth has a tendency to prevail, that's where you want to be. And then your piece builds to this idea that quote in order to realize the ultimate promise of the political, there also must be something higher, a tilos, which is the Greek word for something like an ultimate end,
+
 </details>
 
 **Speaker A**: 一个最终因。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> a final cause.
+
 </details>
 
 **Speaker B**: 一个最终从句（clause）。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> A final clause.
+
 </details>
 
 ### 政治工作的最终目的
@@ -305,67 +321,89 @@ Rufo 是曼哈顿研究所（Manhattan Institute）的高级研究员兼批判�
 **Speaker A**: 所以，我之所以一直关注这篇文章，是为了理解你工作的方式，以及你的工作到底是什么。那么你的“tilos”（最终目的）是什么？
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> So one reason I've been focusing on this piece is to understand the way you do your work and what your work is. So what is your tilos?
+
 </details>
 
 **Speaker B**: 好吧，在政治意义上来说，比方说，我们就把它限定在政治层面上。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Well, politically speaking, let's say, let's leave it at that.
+
 </details>
 
 **Speaker A**: 对。我指的不是你的家庭和……
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Yeah. I don't mean your family and
+
 </details>
 
 **Speaker B**: 对。对。我的意思是，我、我认为我想实现我们共和国原则的复兴。因此，如果你在思考我们的共和国，你就会思考那些在过去250年中偏离了的指导原则。呃……我想实现那种复兴。所以，我、我经常回头审视建国时期，试图更好地理解它，并理解如何将这些原则带到现在。因此，你希望拥有自由和平等的原则。你希望拥有一个……一个运转良好、健康的共和国。呃，你还希望拥有一种根据美德来组织的文化。嗯，特别是，你知道，我们西方盎格鲁-美利坚文明的美德。通过我在世界各地的个人观察以及对过去的研究，我认为盎格鲁-美利坚文明，以及在过去250年中赋予我们共和国生命力的原则，依然是……呃，我们能期望的最好的东西。所以从那个角度来看，我们现在处于唐纳德·特朗普第二个任期的第17个月。是不是就是这一切……
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Yeah. Yeah. I mean, I I think I want to have a restoration of the principles of our republic. And so, if you're thinking about our republic, you're thinking about those guiding principles where they have strayed over the last 250 years. Um, uh, I want to have a restoration of that. And so, I I'm constantly looking backward at the founding and trying to understand it better and understand how to bring those principles forward. And so, you want to have the principles of liberty and equality. You want to have a a functioning healthy republic. Uh and you want to have a culture that is organized according to virtue. Um and in particular, you know, the virtues of our western Anglo-American civilization. And through my personal observations around the world as well as my study of the past, I think the Anglo-American civilization, the principles that have animated our republic for the last 250 years are still uh the best that we could hope for. So from that perspective, we're 17 months into Donald Trump's second term. Is is that all
+
 </details>
 
 **Speaker A**: 感觉时间更长。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> it feels like longer.
+
 </details>
 
 **Speaker B**: 可不是嘛。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Tell me about it.
+
 </details>
 
 **Speaker A**: 对你们来说感觉时间可能更长。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> It feels like longer for you guys probably.
+
 </details>
 
 **Speaker B**: 这届政府正在建设你想要看到的那种国家吗？
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Is this administration building the kind of country you want to see?
+
 </details>
 
 **Speaker A**: 是的，我想是的。我来告诉你我会怎么……我来告诉你，我会如何根据第二条（宪法第二条）中的要素来评估它。所以，在行政权力方面，我认为唐纳德·特朗普已经做了他能做的一切。政府里那些优秀的人已经做了他们能做的一切……呃，来推进这种对国家的愿景。嗯，而且……
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Yeah, I think so. And here's how I would here's how I would assess it on the elements within article 2. So the executive power I think Donald Trump has done almost everything he could do. great people with the administration have done almost everything they could do uh to advance this kind of vision of the country. Um and
+
 </details>
 
 **Speaker B**: 自由，平等，美德。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> liberty, equality, virtue.
+
 </details>
 
 **Speaker A**: 是的。而且，呃，而且我认为第一年势头很强劲。我认为在第二年势头减弱了。而且你知道，这会不会是因为行政部门失去了一些活力？是的。呃，会不会是因为，你知道，公众舆论已经……已经、已经软化了？是的。有没有可能是因为一些海外冒险，或者说是灾难性冒险（取决于你跟谁交谈），分散了注意力？我认为是的。但归根结底，问题在于总统在国会中拥有多数席位，但在参议院中却没有60票。因此，我想要看到的那种根本性的、变革性的立法是不可能的。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Yes. And uh and I think that the momentum was strong year one. I think it's trailed off in year two. And you know, could that be the executive has lost some of its energy? Yes. Uh could it be that you know, public opinion has has has has softened? Yes. Could it be some of the foreign adventures or misadventures depending on who you talk to have distracted focus? I think yes. But ultimately the problem is that the president has a majority in Congress but not 60 votes in the Senate. And so fundamental transformative legislation that I would like to see is impossible.
+
 </details>
 
 ### 特朗普与美德的回归
@@ -373,43 +411,57 @@ Rufo 是曼哈顿研究所（Manhattan Institute）的高级研究员兼批判�
 **Speaker B**: 请向我论证，唐纳德·特朗普正在恢复美德。这可是个很难的论点，因为你接下来会说，特朗普在他的私人生活里并没有展现出那种基督教美德，对吧？呃，我……
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Make the case to me that Donald Trump is restoring virtue. This is a hard case because what you're going to say is that Trump does not exhibit the kind of Christian virtues in his personal life, right? Uh I
+
 </details>
 
 **Speaker A**: 我甚至都没有考虑他的私人生活。我考虑的是他的公众生活。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> I'm not even thinking about his personal life. I'm thinking about his public life.
+
 </details>
 
 **Speaker B**: 好吧。那，你、你、你来告诉我。呃，呃……
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Okay. Well, you you you tell me. Uh uh
+
 </details>
 
 **Speaker A**: 我、我并没有宣称他展现了美德。所以你……你说……你说他们在恢复，呃，自由、平等和美德方面做得相当不错。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> I I didn't claim he exhibits virtue. So you you said you said that they are doing a pretty good job bringing back uh liberty, equality, and virtue.
+
 </details>
 
 **Speaker B**: 没错。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Correct.
+
 </details>
 
 **Speaker A**: 请向我论证。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Make the case to me.
+
 </details>
 
 **Speaker B**: 当然。我会向你论证，而且我、我会、我会通过一个我最熟悉的具体例子来论证。所以，在过去的几年里，我参与的重大运动之一就是致力于废除DEI（多元、平等和包容）。所以，DEI这个理念，它已经在……在……在90年代、2000年代萌芽，但在2020年之后，随着大多数大型机构普遍采用，它真正爆发进入了公众生活。它的理念非常简单，嗯……即：由于我们国家的历史现实，美国存在压迫者群体和被压迫者群体。因此，为了实现……呃……为了走向平等的结果，你必须根据个人的群体身份，不平等地对待他们。而总统在上任第一天，呃，就发布了一项行政命令，这与我们一直在做的工作非常一致，嗯……去消除、去根除整个联邦政府中的DEI官僚机构。因此在这种情况下，我认为你可以辩称，就像我们之前讨论的那样，平等和公正的原则……嗯……已经得到了恢复。没、没完全恢复。我们在底层的成文法上仍然面临一些问题。呃，就在最近的……在过去的几周里，司法部对所谓的“差别影响”（disparate impact）原则进行了严厉打击。一样的理念：如果存在不平等的结果，那根据定义就一定是歧视造成的。因此，你必须通过不平等地对待人们来补救它。所以在这个案例中，我认为，你知道，由于这是我一直致力于并且……呃……并且充满热情的议题，我认为你可以论证，自由、平等、美德……呃……已经被恢复了。还有其他问题吗？当然有。我们已经完全达成目标了吗？没有。嗯，但在我个人关心、我个人一直致力的议题上，呃，我认为这个国家处于一个比两年前好得多的境地。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Sure. I'll make you the case and I'll I'll I'll make it through the the particular example that I'm most familiar with. So, one of my big campaigns the last couple years was the fight to abolish DEI. And so, DEI was this idea that had been kind of germinating in the in the in in the '9s, in the 2000s, but really exploded into public life with universal adoption by most large institutions after 2020. And it was this idea that was very simple um that there are oppressor groups and oppressed groups in the United States because of the historical realities of our country. And therefore to achieve uh to to move towards equal outcomes, you have to treat individuals uh unequally according to their group identity. And the president on day one uh issued an executive order that was very much in line with the work that we have been doing um to to go and kind of wipe out the DEI bureaucracy throughout the federal government. And so in that case, I think that you could argue that the principle of equality and impartiality as we were discussing earlier um had been restored. Not not totally. We still have some problems with the underlying statutory law. Uh just recently in the in the last couple of weeks, the Department of Justice has taken a buzzsaw to so-called disperate impact doctrine. Same idea. If there are unequal outcomes, it must therefore by definition be because of discrimination. Therefore, you have to remedy it by treating people unequally. And so in this case, I think, you know, and because this is the issue I've worked on and uh and have been passionate about, I think that you can make an argument that liberty, equality, virtue uh have been restored. Are there other problems? Of course. Are we all the way there? No. Um, but on the issues that I personally care about, that I personally have worked on, uh, I think the country is in a much better place than it was, uh, two years ago.
+
 </details>
 
 ### 关于特朗普政府的腐败与商业利益
@@ -417,13 +469,17 @@ Rufo 是曼哈顿研究所（Manhattan Institute）的高级研究员兼批判�
 **Speaker A**: 我想，当我想起唐纳德·特朗普和美德时，我想到的一件事是腐败。所以，我看到特朗普乘坐了来自卡塔尔的……呃，豪华飞机。我看到他的家族卷入了各种各样的加密货币计划，在这些加密货币计划中，许多投资者似乎是那些对这个家族有业务诉求、对这个国家有业务诉求的人。呃，《纽约客》杂志好像做了一个，我认为是非常保守的估算，计算了特朗普家族和特朗普本人赚了多少钱，或者他们的净资产增加了多少——而这些增加是与总统职位相关的。这个数字在这个任期内大约是40亿美元。当我看着这些的时候，它看起来并不怎么符合美德。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> I guess one thing I think about when I think about Donald Trump and virtue is corruption. So I see Trump taking uh, luxury aircraft from cutter. I see his family getting involved in all kinds of crypto schemes where the investors in their crypto schemes in many cases seem to be people who have business before the family, business before the country. Uh the New Yorker sort of did a I think a quite conservative tallying up of how much money the Trump family and Trump have made or how much their net worth has increased that has been connected to the presidency. The number was about $4 billion in this term. It doesn't when I look at it look virtuous.
+
 </details>
 
 **Speaker B**: 是的。听着，嗯，这、这是我的总体观点，而且、而且我会尽可能诚实地向你阐述。嗯……有些议题是我正在致力于的，我对此充满热情，我觉得我对这些有一定控制力或影响力，但也有些议题我无法掌控。我认为，在那些我认为政府做得很差的领域，我已经非常直言不讳了。而且当然，这种观感——随着时间推移，我们拭目以待，我确信会有……呃……你知道的，针对这些商业企业的质询、调查等等——这种观感是糟糕的。你无法让我去为它辩护。我非常乐意去指出……呃……那些我认为政府偏离或犯错的地方。嗯，而这就是其中之一。我是说，我记得那个……那个加密货币的首发。那大概是在过渡期期间，我想他们推出了特朗普币（Trumpcoin），对吧？我就觉得，我不喜欢这样。我不想看到这种事。他们不应该那么做。嗯，是的，你无法让我去为它辩护。
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Yeah. Look, um here's here's my general perspective and and I'll lay it out to you as honestly as I can. Um there are the issues that I work on that I'm passionate about that I feel like I have some control over or influence over and there are the issues that I don't. And I think I've been very straightforward in the areas where I think the administration has fallen short. And certainly the perception and we'll see over time I'm sure that there will be uh you know inquiries, investigations, etc. into these business enterprises um is bad. You're not going to get me to defend it. I'm perfectly happy calling out uh the administration where I think it's strayed or aired. Um and this is one of those places. I mean I remember the the crypto launch. It was during the transition I think where they launched the Trumpcoin, right? And it's like, I don't like this. I don't want to see this. They shouldn't be doing that. Um, and yeah, you're not going to get me to defend it.
+
 </details>
 
 ### 右翼媒体的现状
@@ -431,13 +487,17 @@ Rufo 是曼哈顿研究所（Manhattan Institute）的高级研究员兼批判�
 **Speaker A**: 好吧，我在这里想探讨的一件事是，我一直在看你的节目，我看到你对如今右翼某些部分的现状，表现出了日益增长的不安。
 <details>
 <summary>Original English</summary>
+
 **Speaker A**: >> Well, one of the things I'm I'm touching into here is I've been watching your show and I see a growing vein of discomfort from you on at least what parts of the right are becoming.
+
 </details>
 
 **Speaker B**: 当然。所以他在十二月发推文说：“右翼的媒体机构就是右翼教导其追随者如何思考的方式，而它目前正被阴谋论、心理剧和八卦冲突所吞噬。如果不加以遏制，它将把……”
 <details>
 <summary>Original English</summary>
+
 **Speaker B**: >> Sure. So in December he tweeted, "The right's media apparatus is how the right teaches its followers how to think, and it's currently getting consumed by conspiracy, psychodrama, and tabloid conflicts. If left unchecked, it will turn the
+
 </details>
 
 <!-- chunk 3/15 -->

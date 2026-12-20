@@ -34,12 +34,16 @@ status: evergreen
 
 **>>**: 好的，大家好，感谢大家的到来。我是 Turbo Puffer 的 CTO Nick Hill。
 <details><summary>Original English</summary>
+
 **>>**: All right. Hello, everyone. Thank you all for coming. I'm Nick Hill, CTO of Turbo Puffer.
+
 </details>
 
 **>>**: 我是桥水基金（Bridgewater Associates）的产品工程负责人 Aaron Linsky。
 <details><summary>Original English</summary>
+
 **>>**: And I'm Aaron Linsky, the head of product engineering at Bridgewater Associates.
+
 </details>
 
 **>>**: 我们今天来这里是想和大家聊聊，如何构建一个能够“保守秘密”的 AI 分析师。接下来我会稍作解释这究竟是什么意思。
@@ -56,6 +60,7 @@ status: evergreen
 
 但在深入探讨之前，我先将发言权交给 Aaron，让他来谈谈为什么这些私有信息对桥水基金的 AI 分析师至关重要。
 <details><summary>Original English</summary>
+
 **>>**: And we're here to talk to you today about how you build an AI analyst that can keep a secret. And I'll explain a bit more about what that means.
 
 Here.
@@ -71,6 +76,7 @@ But the information internal to your organization looks very different. Every em
 And you can see here, we've got different colors here reflecting the fact that every document in that private data set has a different set of permissions. And this is a classically hard problem in information retrieval, and it's something we explicitly designed Turbo Puffer to solve.
 
 But before I get into that, I'm going to hand it over to Aaron to talk about why this private information is so important to Bridgewater's AI analyst.
+
 </details>
 
 ### 桥水基金的投资研究演进与 Vault 数据库
@@ -126,6 +132,7 @@ But before I get into that, I'm going to hand it over to Aaron to talk about why
 
 我们找到了 Turbo Puffer 并对其进行了测试，他们给出了一个解决方案，Nikhil 现在就来为大家做详细介绍。
 <details><summary>Original English</summary>
+
 **>>**: Great. Thank you. Oh. There we go. So, first I'm going to go talk a little bit about what who Bridgewater is, what we do, and then we get into how how we're using Turbo Puffer and and the needs there.
 
 So, for the past 50 years, we at Bridgewater have pursued the best understanding of how markets and economies work. We then encode that systematically with logic into a system that we can then stress test over time.
@@ -165,6 +172,7 @@ Um and there's a set of all of our documents where it could be either um uh perm
 And then, here we have the actual code of us going ahead and creating a query to try to look for some data with whatever that query vector was that matches the viewers and groups. And so, this is simple in one way. And actually, when we first implemented this without Turbo Buffer, we thought it worked fine. Um but then, pretty quickly, as we started to add more and more documents to the vault, it fell over um tremendously. And so, what I did then was I looked for other possible providers.
 
 We found Turbo Buffer, tested them out, and they had a solution which Nikhil is going to go over right now.
+
 </details>
 
 ### TurboPuffer 的架构与搜索成本估算
@@ -197,6 +205,7 @@ We found Turbo Buffer, tested them out, and they had a solution which Nikhil is 
 
 当然，我刚才给出的还只是内存中的数据。那还只是在缓存处于热态的情况下。如果这些数据存放在 S3 上，要从 S3 拉取这些数据需要一分钟甚至更久。因此，在桥水基金的业务规模下，这种做法根本行不通。
 <details><summary>Original English</summary>
+
 **>>**: Awesome. Thank you, Aaron.
 
 Let me very quickly talk about what Turbo Buffer is. We are an extremely fast, extremely scalable, extremely cheap search engine built entirely on top of object storage. And what that means is we write directly to S3 or GCS or Azure Blob storage, whatever your hyperscaler provides.
@@ -224,6 +233,7 @@ Once you get up to 100 million docs, that's going to take 5 seconds. And for mos
 So the naive solution here does not work. If you've only got 10K docs, great. That's going to take half a millisecond. Turbo Puffer can do literally anything and it will be fast enough. But as you get to scale, once you're at 10 million or 100 million, you really need to start thinking about how you represent your data so that you're not crunching through all of that.
 
 And of course, I gave you the the numbers for memory here. That's only if the cache is hot. If that data's on S3, you're looking at a minute or more to pull that data off S3. So, this just isn't viable at the scale that Bridgewater operates.
+
 </details>
 
 ### 向量索引原理与权限过滤困境
@@ -236,6 +246,7 @@ LLM 可以将其转换为这种数值向量。在这里我只展示了两个维�
 
 现在，我们实际上并不知道这些维度代表什么，但同样，你可以将其想象为大小和颜色。然后你可以在坐标系上标绘出来。因此，“红鞋”可能与“栗色凉鞋”一起位于左上方，而“混凝土块”则会位于右下方。
 <details><summary>Original English</summary>
+
 **>>**: So, step one in Turbo Puffer is to build a vector index. And this is something that we handle under the hood for you. When you store vectors in Turbo Puffer, we automatically build this index behind the scenes once you get enough data to to justify it.
 
 Vector embeddings, if you're not familiar, are the internal numeric representation of concepts in LLM space. And we like to use this example of red shoes and maroon sandals. You as a human know that these are very similar concepts and much more similar to one another than concrete block is. And maybe you're thinking about shape and size and texture and and weight.
@@ -243,11 +254,14 @@ Vector embeddings, if you're not familiar, are the internal numeric representati
 The LLM can translate that into this numeric vector. Here, I've only got two dimensions shown so that we can think two-dimensionally, but in practice, there's often thousands of dimension. 1024 dimensions is a very common size. Thinking multi-dimensionally like that is very hard. So, for the sake of example, we're just going to imagine that there are two dimensions here.
 
 Now, we don't actually know what those dimensions represent, but again, you can think of it as like size and color. And then you can plot that on a coordinate system. So, red shoes might be at the top left along with maroon sandals, and then concrete block is going to be down at the bottom right.
+
 </details>
 
 **>>**: [嗤笑]
 <details><summary>Original English</summary>
+
 **>>**: [snorts]
+
 </details>
 
 **>>**: 接下来我要做极其粗略的简化，但在二维空间中，一个非常可行的向量索引就是把事物标绘在图表上。然后你可以放大查看。如果你在寻找“红鞋”——也就是此图中的 Q——你把它标绘在这个二维图表上，放大，并寻找它周围的向量。由于这些向量是由 LLM 创建的方式，彼此相近的向量代表相似的概念，代表应该返回的良好搜索结果。
@@ -256,16 +270,20 @@ Now, we don't actually know what those dimensions represent, but again, you can 
 
 这为我们节省了大量时间。我们不必搜索整个向量空间。我们可以直接聚焦到与查询相关的文档上。因此，刚才那番粗略估算就可以忽略了。我们在这里可能只需要查看 10,000 个向量，并且我们知道这在 1 到 2 毫秒内就能完成。
 <details><summary>Original English</summary>
+
 **>>**: And I'm going to simplify wildly here, but a very workable vector index in two dimensions is just to plot things on a graph. And then you can zoom in. If you're looking for red shoes, that's the Q on this diagram, you plot that on this two-dimensional graph, and you zoom in, and you look for the vectors around it. And because of the way these vectors are created by the LLM, vectors that are near each other represent similar concepts, represent good search results to return.
 
 So, if we were just doing similarity search, great. We look in our two-dimensional coordinate grid, we find some nearby vectors, we return them, and life is good.
 
 And this saves us a lot of time. We don't have to search the whole vector space. We can zoom right in to the documents that are going to be relevant to the query. So, that napkin math from earlier, we can we can ignore. We're maybe only looking at 10,000 vectors here, and we know we can do that in a millisecond or two.
+
 </details>
 
 **>>**: [嗤笑]
 <details><summary>Original English</summary>
+
 **>>**: [snorts]
+
 </details>
 
 **>>**: 问题在于，当你引入这些权限设置时，对于给定的查询，并非所有最相关的文档都符合这些权限。大家可以在这张图表中看到，减号表示不符合权限，而加号表示符合权限。
@@ -288,6 +306,7 @@ Turbo Puffer 会为所有符合过滤条件的文档构建索引。因此，Aaro
 
 但如果 Aaron 拥有 Vault 中 1 亿份文档中 5000 万份的访问权限呢？现在我们又回到了原点。我们又回到了那个粗略计算的问题中：需要耗费数秒甚至数分钟才能处理完全部数据。我们实际上并没有利用到向量索引。如果大家看这里，就会发现我们只是找出了所有匹配过滤器的文档，然后按顺序依次扫描它们。所以，这种做法效果也很差。
 <details><summary>Original English</summary>
+
 **>>**: The problem is when you add in these permissions, not all of the documents that are most relevant for a given query are going to match those permissions. And you can see in this diagram here, the minuses don't match the permissions, while the pluses do match the permissions.
 
 So, our vector index is not immediately helpful to us. And we've invested a lot of time and energy at Turbo Puffer into solving this problem.
@@ -307,6 +326,7 @@ Turbo Puffer builds an index of all of the documents that match the filters. So,
 And then Turbopuffer can scan over all of those documents and see which of them are closest to the query vector.
 
 But what if Aaron has access to 50 million out of the 100 million documents in the vault? Now we're back to square one. We're back in that napkin math problem where it's going to take multiple seconds, if not minutes, to get through all of that data. We're not actually using the vector index. If you look here, you can see we're just finding all the docs that match the filters and then scanning through them sequentially. So, this also doesn't work very well.
+
 </details>
 
 ### 原生过滤方案与大规模检索表现
@@ -341,6 +361,7 @@ Turbo Puffer 针对所有这些级别的隔离都提供了解决方案。因此�
 
 谢谢大家。
 <details><summary>Original English</summary>
+
 **>>**: And the trick to doing well on this problem is to do both.
 
 So, Turbopuffer's vector index automatically clusters similar vectors. So, you can see there's a group of documents here that are similar labeled five and another group labeled zero and another group labeled one.
@@ -372,9 +393,12 @@ Turbo Buffer has solutions for all of those levels of isolation. So, permission 
 So, that's all we got. That's how Turbo Buffer and Bridgewater work together to do fast isolation-native search at 100 million scale.
 
 Thank you, everyone.
+
 </details>
 
 **>>**: [掌声]
 <details><summary>Original English</summary>
+
 **>>**: [applause]
+
 </details>

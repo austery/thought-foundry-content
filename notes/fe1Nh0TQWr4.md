@@ -127,7 +127,9 @@ status: evergreen
 
 <details>
 <summary>Original English</summary>
+
 **Speaker**: Yeah, across the street. And so apparently it blew in here and it just accumulated all around the circle. This circle driveway, which I love, became a big catch.
+
 </details>
 
 **发言人**: 那它看起来像什么？
