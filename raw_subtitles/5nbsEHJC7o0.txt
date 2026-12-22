@@ -1,0 +1,405 @@
+[Speaker 0]: 没有了 on alvanta。
+[Speaker 1]: this is the poll forforship arto leus go indicates that the vehicle should continued to return to ongside。
+[Speaker 1]: no go indicates that the vehicle should tumble prior to land over flight。
+[Speaker 1]: we've didn't preparing for it for so long，
+[Speaker 1]: and we've done so much analysis。
+[Speaker 1]: it says it's going to be okay。
+[Speaker 1]: but when it's actually happening in the momultititely tely，
+[Speaker 1]: i'm just looking at this dot on the map after the the rocket guest are orbit，
+[Speaker 1]: it's autonomomous 我嗯 provide your or go go no go status when pult flapto in flaps or go structues go eroheroes go operators have pulled go for land overflooat。
+[Speaker 0]: 我讲一下 flight fifteen is going to be are attempt at not only going orbital again，
+[Speaker 4]: but attempting to catch booooter back at the logsite and then having ship in tenuon on orbit and also bring that catching it back at the lunch side is，
+[Speaker 4]: well，
+[Speaker 4]: twenty four hours later。
+[Speaker 0]: the so for five life，
+[Speaker 5]: fifteen will be doing a much longer coast on the order of，
+[Speaker 5]: you know，
+[Speaker 5]: like eighteen ninety more hours。
+[Speaker 5]: and we had previously。
+[Speaker 5]: this is higher actually than any other vehicle is that we're done a long coast with thraugonics on board。
+[Speaker 5]: so one of the big things that we're preparing for is the longer warin spface for the warmer，
+[Speaker 5]: the propelent temperatures are going to be。
+[Speaker 5]: so a lot of work has gone in from a unn of different teams to make sure that we are still able to do that。
+[Speaker 5]: the urbour burn successfully even with that warmer，
+[Speaker 6]: propelent temperatures boozership had differ and that boozers almost all automated。
+[Speaker 6]: there's one operator command to be go for catch，
+[Speaker 6]: but a board from that everything is evaluated real time on the vehicle in the vehicle，
+[Speaker 6]: decides whether not to take in a board gate or to go for catch wattry。
+[Speaker 3]: just girl for watch to mastand。
+[Speaker 3]: nine，
+[Speaker 3]: eight，
+[Speaker 3]: seven，
+[Speaker 3]: six，
+[Speaker 3]: six，
+[Speaker 2]: five，
+[Speaker 2]: four，
+[Speaker 3]: three，
+[Speaker 2]: two，
+[Speaker 2]: one，
+[Speaker 0]: 不到，
+[Speaker 0]: 三十，
+[Speaker 7]: boost ernship，
+[Speaker 7]: a biononicpopower。
+[Speaker 7]: and eleelemeary ary ominal，
+[Speaker 6]: the mission for boosters about seven minutes long total flight，
+[Speaker 0]: and then ships going to be twenty two hours and see thing。
+[Speaker 2]: they look cross studium。
+[Speaker 7]: yeah，
+[Speaker 7]: i agree，
+[Speaker 7]: but the public is good。
+[Speaker 9]: i didn't seem being in the field leader by as t bec tower style。
+[Speaker 9]: you go for catch yesterday。
+[Speaker 7]: we're over here。
+[Speaker 3]: good strenge shift from ulttradegory stage separation，
+[Speaker 0]: you have thirty two enginons after boose bks boooobacks start of shi broak her chainer pressure omenal。
+[Speaker 3]: i'm pat one verters in a healthy day ate per catch start，
+[Speaker 3]: a boost backberard showdown。
+[Speaker 3]: i don't only one acknowledin additional booster alerts booster down rangeabboard ideo face of py shsht down range board IGG，
+[Speaker 3]: and see we sht down down push back early unfuelmasswork to go offshore this。
+[Speaker 2]: you will be targeting offshore landing。
+[Speaker 2]: this is a nominal mission profile。
+[Speaker 3]: it feels up start copy。
+[Speaker 3]: thank you for the update。
+[Speaker 3]: boost rail landing burn sara ocambusty transition hiiled control for catron。
+[Speaker 0]: there is a low shft at is the return and catch up。
+[Speaker 0]: wow，
+[Speaker 3]: wowas right there。
+[Speaker 3]: landing burn，
+[Speaker 0]: shot down。
+[Speaker 3]: this is ter confirmed on the water。
+[Speaker 6]: so we had a successful mission up until boost back。
+[Speaker 6]: we had an early boost back aboard。
+[Speaker 6]: so let's go when you stopped doing boost back，
+[Speaker 6]: you want the vehicle to come to the pad。
+[Speaker 6]: if you end the burn short as an run out of fuel，
+[Speaker 6]: you're not going to make it all the way there，
+[Speaker 6]: and then the groudfants can't make up and travel the distance，
+[Speaker 6]: get the us of the way we protected the bad。
+[Speaker 6]: we've protect the the tower。
+[Speaker 6]: we don't come back under a high risk situation，
+[Speaker 6]: and we've cleared the way for ship to come home。
+[Speaker 6]: god speech ship，
+[Speaker 3]: all of like ronalyou two，
+[Speaker 2]: this，
+[Speaker 2]: this is gogo，
+[Speaker 2]: no go。
+[Speaker 3]: paul to perform burnt to the orbit provider staszone pole stage tube。
+[Speaker 3]: the states is go wrapper，
+[Speaker 3]: too。
+[Speaker 0]: ship isent terminal guidance should wughters shut down nminal urbit insertion downstairs。
+[Speaker 10]: we set up a whole bunch of the thermal hardarriies just watching the data，
+[Speaker 10]: trying to figure out what got lost and where doing a best job to give ourselves a go or no go shhe's only a little bit。
+[Speaker 2]: nerve racking is gentlemen，
+[Speaker 10]: i know how we doing not good，
+[Speaker 10]: not good。
+[Speaker 10]: i kind，
+[Speaker 10]: not not good。
+[Speaker 2]: i was hard to tell，
+[Speaker 10]: but like this hile sort of is right in the middle。
+[Speaker 10]: yeah，
+[Speaker 10]: we have a toil out。
+[Speaker 10]: this is a location where multiple seems over lap in a spot in the cavity where you expect high heating to occur like the bonded ones，
+[Speaker 10]: we would be a hard nogo。
+[Speaker 10]: and the thing that makes me have a glimmer of hope here that it seems to be well far away from the bondds and iccan。
+[Speaker 10]: stephen，
+[Speaker 10]: you guys could start rewatching the footage，
+[Speaker 0]: make sure you go through like quarter speed draraby frarame these things as we know can hide 没有 didn't。
+[Speaker 10]: could you start looking into the area that we lost that one tile in allter detail？
+[Speaker 10]: and quadrrupal check that the scens are actually where we think they are。
+[Speaker 10]: we're within like a three tile airabandonthe moment。
+[Speaker 2]: i think it's not about it。
+[Speaker 10]: it's not the pentoil you're gotta。
+[Speaker 10]: be kidding me。
+[Speaker 2]: is that that like the release fucking？
+[Speaker 0]: okay，
+[Speaker 10]: ay gogot to be very sure ous。
+[Speaker 10]: it looks like titile number twenty six is the lost tile，
+[Speaker 10]: and it is not in ogo jerdin。
+[Speaker 10]: a pretty close count this way。
+[Speaker 10]: daniel repeating it with a different video spicy，
+[Speaker 10]: but seeing you're okay。
+[Speaker 2]: i'm t's，
+[Speaker 12]: i'm getting well，
+[Speaker 2]: we got six hours until l chillaladate。
+[Speaker 1]: that's what we're got to have a real decision coin for this one。
+[Speaker 10]: i feel pretty good ah。
+[Speaker 0]: okay，
+[Speaker 2]: thank you。
+[Speaker 2]: yeah，
+[Speaker 2]: of course，
+[Speaker 2]: where you get through all three monthers already，
+[Speaker 10]: he requested a many fridge。
+[Speaker 0]: i told them them II can bring you more for n to some had one，
+[Speaker 3]: even that toour team。
+[Speaker 3]: they go to do the preplanned inspections on the tower ACC。
+[Speaker 9]: to tell our on eeebec。
+[Speaker 9]: we still want to bring the top six down to the heartstop for inspections before ship catch。
+[Speaker 9]: and we also want to meet the cuity arm to investigate or othe heshhmid issues。
+[Speaker 13]: what we're going to do this hit of main touch critical systems on the jompsack winch that uh and i listen to some dedicated fixes that eat has a wake on on the controls um to get us like into to redumn and say，
+[Speaker 13]: china hit this and about an hour hloours out and hso needs to be quick。
+[Speaker 13]: let's go。
+[Speaker 12]: the therard team is responsible for very rapidly。
+[Speaker 12]: make sure the structure is safe。
+[Speaker 12]: the intenent is to do it before where they deal of it burn。
+[Speaker 12]: so we can go and and try and confirm that like those structures are like good to go。
+[Speaker 2]: it's some my some kind of is open over there。
+[Speaker 13]: i have some water in them。
+[Speaker 2]: just knote it。
+[Speaker 2]: yeah，
+[Speaker 2]: i did。
+[Speaker 2]: i got a picture。
+[Speaker 2]: well，
+[Speaker 2]: i member to go hit the topsticks，
+[Speaker 12]: the chop six catch the，
+[Speaker 12]: the ship ship after it atters formard it。
+[Speaker 12]: we have the like local arresting system on arms themselves that take that initial shock from impact that's trends。
+[Speaker 12]: ted it back to the rest，
+[Speaker 12]: the structure we're talking about hundreds and hundreds of tons of force。
+[Speaker 12]: we have a lot of brddancy。
+[Speaker 12]: we try and build in and stoling about to keep proceeding through the mission，
+[Speaker 12]: but the margers are ite titight。
+[Speaker 12]: we have to make sure are fully covered。
+[Speaker 8]: we should do it whenever you send people back on to the totower。
+[Speaker 8]: there's chchance might might change the configuration of some system，
+[Speaker 8]: but we decided it was worth the risk because it's conceivable that something could be damaged in a way that not of our sensors tell us，
+[Speaker 8]: but could result in a catastropfic outcome。
+[Speaker 8]: we haven't done very many catches and zero we，
+[Speaker 8]: until today。
+[Speaker 8]: on tower two，
+[Speaker 8]: we thought it was smart to get eyes on all the hardware。
+[Speaker 12]: i'm doing quite confident in the overall exstructure the terror。
+[Speaker 12]: i think the team is in pretty exhaustive and trying to think of every corncase scenario that come come up。
+[Speaker 13]: boy，
+[Speaker 14]: everything works good，
+[Speaker 13]: let's go。
+[Speaker 10]: it is a new record like the least number of things that have other fall l，
+[Speaker 10]: all starship。
+[Speaker 10]: it seems like it's just that one tile。
+[Speaker 10]: we can't find anything else wrong。
+[Speaker 10]: we're going to double triple called triple al check，
+[Speaker 10]: but fh was supposed that。
+[Speaker 10]: yeah，
+[Speaker 10]: i think so and so far，
+[Speaker 10]: no ipop either，
+[Speaker 10]: but we have to like triple check check that one too。
+[Speaker 10]: you can't come，
+[Speaker 10]: but they don't always felt see there's anything where of that，
+[Speaker 10]: what do get to do it and go everyway it。
+[Speaker 10]: i got got this。
+[Speaker 10]: what is one in twenty thousand is point，
+[Speaker 10]: oo five percent failure ates。
+[Speaker 4]: alright，
+[Speaker 4]: we are two hours and fourteen minutes for next next，
+[Speaker 4]: ate for the two。
+[Speaker 4]: let's continue a lot of systems for this overnight shift。
+[Speaker 4]: we pulling ling，
+[Speaker 4]: go go go go to past and two，
+[Speaker 4]: a twenty minutes part of that gate。
+[Speaker 4]: so will keep our in the systems and you ready for that poll before then，
+[Speaker 4]: have we shift during long coast，
+[Speaker 4]: one of things that we're going to be monitoring very closely are the propellent temperatures and how they're trending and flight。
+[Speaker 1]: it's so called from i'm croght to the other concern is that there's the thing happened to the boost ter。
+[Speaker 1]: don't don't you understand，
+[Speaker 1]: but access consumption propellent。
+[Speaker 1]: and if that's common with the ship，
+[Speaker 1]: it's possible that it will need more more than these one of the species on the landing buone。
+[Speaker 10]: we don't think that's a deal risks。
+[Speaker 10]: we have enough extra fuel el。
+[Speaker 1]: try it。
+[Speaker 1]: yeah，
+[Speaker 10]: that would be an unpleasant surprise right at the end this pose。
+[Speaker 10]: yeah。
+[Speaker 1]: but it will be a question of plaing numbers to it。
+[Speaker 2]: i so sweat drops，
+[Speaker 10]: not getting a lot asleep tonight them。
+[Speaker 4]: starship uses crageotic propellent for us tooperate raptor，
+[Speaker 4]: and we must buy a rapter for us to be able to deorbit and raptraacture requires e specic c temperature ranangof of propelelent and it to successly light operate。
+[Speaker 4]: so throughout long coast，
+[Speaker 4]: when we're not actually using the raptor，
+[Speaker 4]: one of the jobs of operators on council is to monitor the temperatures of our crogeotic propellent when we are making a decision to continue on orbit。
+[Speaker 4]: and when we say we're going to be go to past mate tueli and continue totods ds RTLS attempt。
+[Speaker 4]: we're saying that we know that these prop temperatures are still going to be able to successfully be used by raptor for the overburn，
+[Speaker 10]: ten hours from now looks like one one of the unscizes。
+[Speaker 10]: and i think up，
+[Speaker 1]: i'm sound of thing。
+[Speaker 2]: ice in the tank is bad。
+[Speaker 10]: i in the tek is bad。
+[Speaker 0]: the okay。
+[Speaker 10]: so plana action here is will maintain the duty cycle we are holding now one minute cycle。
+[Speaker 10]: every eight minutes，
+[Speaker 10]: we expect to pick up roughly a quarter of a calvin over the course of the long coast。
+[Speaker 10]: so i think as long as we see a steady offset with the current plan will stick this，
+[Speaker 10]: and i have things started degrade further。
+[Speaker 10]: let's blog it in a valuway。
+[Speaker 0]: what to do this this stage，
+[Speaker 10]: sherman on only and two were good for chilly，
+[Speaker 2]: passing chilly。
+[Speaker 2]: sorry for the confusion。
+[Speaker 2]: you tried like four roadtle purch，
+[Speaker 10]: and it's space this girds。
+[Speaker 10]: i think it ok for temperatures are good。
+[Speaker 1]: yeah，
+[Speaker 1]: close close on the dust，
+[Speaker 1]: like a small performance shortfall，
+[Speaker 1]: make many times and difference in the lmingbone。
+[Speaker 1]: but with the shape，
+[Speaker 1]: you just got the crop for the ling bone and the，
+[Speaker 1]: the other bone in the head is。
+[Speaker 1]: so what happens on a scand is less yeyear less sensitive to。
+[Speaker 10]: it's just give this some way to update the softwware to save the vehicle。
+[Speaker 10]: i'll make it down，
+[Speaker 10]: you know，
+[Speaker 10]: safer or something。
+[Speaker 10]: we don't want it not have had that ability。
+[Speaker 2]: yeah，
+[Speaker 2]: especially on one gradifinistion。
+[Speaker 10]: yeah，
+[Speaker 10]: yes。
+[Speaker 10]: why would want to creay？
+[Speaker 1]: wedstarship is on orbit。
+[Speaker 1]: we're looking at data on the ground。
+[Speaker 1]: if we don't explicly give the goal to the rocket，
+[Speaker 2]: it will fail safe to an ocean landy。
+[Speaker 1]: it's only if it explicity gets that go。
+[Speaker 1]: that says the tower is ready。
+[Speaker 1]: the range is clear。
+[Speaker 0]: that's when the rockey will proceed to returns to launchlolow RT ls means return to launch sites。
+[Speaker 8]: and in general，
+[Speaker 8]: it's the architecture of a space vehicle coming back to its home base。
+[Speaker 8]: and it's the the best possible architecture，
+[Speaker 8]: you can have a rapid reuse。
+[Speaker 8]: so in late twenty twenty twenty，
+[Speaker 8]: we were playing with many different potential catch architectures。
+[Speaker 8]: and definfintely isn't the first time people have thought out out problem problem。
+[Speaker 8]: there's a legendary thagh food truck and hoththering and a bunch of us we're playing with a chopsticks and some pad tie，
+[Speaker 8]: and it seemed like such a natural way to grip，
+[Speaker 8]: uh large，
+[Speaker 8]: but fragile vehicle。
+[Speaker 0]: so that inspired the chopsticks name 嗯，
+[Speaker 8]: flate five verers probably a crazist mission i've ever been involved in going into the mission。
+[Speaker 8]: there were so many things we were worried about that could go wrong。
+[Speaker 8]: it seem like success was a relatively low probability，
+[Speaker 8]: but we had done everything。
+[Speaker 8]: we possibly could think of the terms of analysis testing。
+[Speaker 8]: so we went for it。
+[Speaker 8]: i so cite ly believe it worked，
+[Speaker 8]: but all of our catches so far that three，
+[Speaker 8]: the tower one has done have been right down the middle。
+[Speaker 8]: overall，
+[Speaker 8]: the chopsticks are designed for boosed your loading，
+[Speaker 8]: and then ship just kind of gets what it gets。
+[Speaker 8]: so making the chopsticks work with two different rockets is a huge challenge，
+[Speaker 8]: and haping。
+[Speaker 8]: a ship will look a lot more exciting，
+[Speaker 8]: because them will all happen very quickly。
+[Speaker 5]: the we have not have a raptor relight after ten plus hours in orbit。
+[Speaker 5]: so there is just a lot of unknowns that we've try to buy down with a lot of testing。
+[Speaker 5]: but overall，
+[Speaker 5]: it's very complex system that has to basicbly work perfectly。
+[Speaker 11]: okay，
+[Speaker 0]: six montes ago，
+[Speaker 11]: starting internal leakage purchase。
+[Speaker 11]: why are spin pressure yourself，
+[Speaker 11]: dear of it？
+[Speaker 0]: scargle do your vitut down first，
+[Speaker 0]: you're everyver and twenty two hours for twenty hhours 是 on l van two。
+[Speaker 1]: this is the poll forshiship。
+[Speaker 1]: are you？
+[Speaker 1]: let's go indicates that the vehicle should continue to return to launchside。
+[Speaker 1]: no go indicate that the vehicle should tumble prior to land over flight proviviyour gogo gogo s status went hold flaps in flats。
+[Speaker 1]: aggo strutches go era aeroes go operators have polld go for land overflight for awarenessly last opportunity to tumble the vehicle before land overflight will be in approximately nine minutes。
+[Speaker 1]: operators，
+[Speaker 1]: please keep reviewing and speak up。
+[Speaker 1]: if any，
+[Speaker 1]: reasreaswhy，
+[Speaker 5]: we should cancel l overoverfat thought tombl tion tion reserved for pretty ty catastrophic structural events。
+[Speaker 5]: like if we had problems with the heat，
+[Speaker 5]: she all that we have problems，
+[Speaker 5]: the vehicle integrity than we'd want to tumble and steset of overblind humans。
+[Speaker 0]: 嗯，
+[Speaker 1]: now will be in two five minutes until the last opportunity at times，
+[Speaker 1]: we will be flying over the continent on the way back from west to east towarard，
+[Speaker 1]: starbuys and sin，
+[Speaker 1]: the the first time，
+[Speaker 1]: will that win to overflowing people？
+[Speaker 1]: and that puts pressure on that big decision。
+[Speaker 0]: 嗯嗯，
+[Speaker 5]: one of the things that we i was remember is to do the right thing for humanity。
+[Speaker 5]: and that doesn't just mean the humans in the far of future when we've like figured out how to get some mars，
+[Speaker 5]: but it's also themes that are on earth right now that we have to fly over。
+[Speaker 5]: and you know，
+[Speaker 5]: the orbit safely away from。
+[Speaker 5]: and i think that puts a lot of pressure on our team to make sure that we are absolutely going to make the right calls。
+[Speaker 5]: and like do right by the world，
+[Speaker 5]: from a sense of duty ty i'like to think that we abfabe able to focus on the things that matter，
+[Speaker 5]: we needs to be thereful about what decisions we make one minute。
+[Speaker 1]: so we talted we'll be looking at all that data。
+[Speaker 1]: and i will make the most critical decision we've made in micch control at spacex，
+[Speaker 0]: which is go for return to launslow 嘿嘿嘿 starships in an iopp overland。
+[Speaker 1]: we are committed to overflight。
+[Speaker 1]: we have eight minutes until the gulf gates，
+[Speaker 1]: if operators us have any reason to go to the gulf instead of pursuding to the tower to his review and speak up hepresmanman。
+[Speaker 3]: that's gorgeous。
+[Speaker 2]: think that's a good irn。
+[Speaker 0]: it's good luck three minutes ter。
+[Speaker 1]: the golcake。
+[Speaker 0]: the starship is starting exturn to final approach like this sfine。
+[Speaker 0]: oh oh，
+[Speaker 2]: my god，
+[Speaker 0]: 做不成的东西，
+[Speaker 3]: you can sern up all free。
+[Speaker 2]: oh no，
+[Speaker 0]: it's too far。
+[Speaker 0]: 上海 top six person，
+[Speaker 2]: come on，
+[Speaker 2]: come on，
+[Speaker 0]: 我到了好险。
+[Speaker 0]: 嗯嗯，
+[Speaker 0]: woothly，
+[Speaker 0]: i better better ying just loading out of a cloud trailing fire。
+[Speaker 0]: 好怪，
+[Speaker 0]: 好怪。
+[Speaker 15]: what's so great about today is up in many ways。
+[Speaker 15]: this is sof like the end of the beginning。
+[Speaker 15]: and today，
+[Speaker 15]: we were to return the launch site。
+[Speaker 15]: and rought the ships back。
+[Speaker 15]: and it's just so great to see that。
+[Speaker 15]: and it shows that the architecture of starship works end to end。
+[Speaker 14]: it's always scary when there's a cloud cover because you can't see anything until it actually breaks through。
+[Speaker 14]: when you see it flip over the tarnein here，
+[Speaker 0]: like h my god，
+[Speaker 14]: all the systems worked exactly how we wanted them。
+[Speaker 14]: honestly，
+[Speaker 0]: the team killed it。
+[Speaker 8]: the thing was amazing about this was it was right down the pipe。
+[Speaker 8]: you know，
+[Speaker 8]: in terms of simulation from what we attracted to happen instever。
+[Speaker 8]: that's awesome。
+[Speaker 8]: the thing we got to say perteronant about is that it was right down the pipe。
+[Speaker 8]: there's still lot of quarterers the boxy II mit。
+[Speaker 8]: yeah，
+[Speaker 8]: like just the act of hanging。
+[Speaker 0]: i memean like we have a ship hhing in here。
+[Speaker 1]: can i want i going to that thing was moving twenty five times to speed of silds。
+[Speaker 1]: i'm when it touched down，
+[Speaker 1]: it's that like four miles an hour。
+[Speaker 1]: it's just how we take something that big，
+[Speaker 1]: translated across the planet and then touch it down with that leveler precision。
+[Speaker 1]: everyone here has had a part to make it work that so much work is represented by their rocket。
+[Speaker 8]: you know，
+[Speaker 8]: ws，
+[Speaker 8]: why reasonability the holy grail is because there's so much time and effort and energy and labor and value tied up in these things that to never see them again when they leave the pad。
+[Speaker 8]: it's comforting to see it there like ssagod。
+[Speaker 8]: it's actually bad。
+[Speaker 15]: humans have never brought back all the pieces of an orginal vehicle before，
+[Speaker 15]: while the booster might be a few hundred meters off，
+[Speaker 15]: like we brought them all back，
+[Speaker 15]: we don't throw anything away。
+[Speaker 15]: we're going to reise every piece of it。
+[Speaker 15]: and that's gonna。
+[Speaker 15]: let us build lots of rockets，
+[Speaker 15]: buy them many times and really take people to the other planets in our solar system。
+[Speaker 1]: the next next monch's in a month。
+[Speaker 1]: and i think i means i got twenty nine days of sleep，
+[Speaker 1]: and i guess we'll do it again。
