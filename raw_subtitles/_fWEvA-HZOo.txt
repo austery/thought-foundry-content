@@ -1,0 +1,701 @@
+Last September, the 2025 Pisa Global
+Student Test results came out and
+oh boy, they were not good.
+All around the world,
+average student scores in math, reading
+and science have all declined since 2012.
+And that's even when correcting for poorer
+countries.
+Joining Pisa and rich countries
+like Finland, Canada, Australia,
+which used to be role models,
+have all lost an average of 34 points.
+And that's roughly similar
+to a year of schooling that was lost.
+So what's going on?
+Why are teenagers all around the world
+suddenly getting worse at everything?
+After digging through the latest research
+reports, we found three
+main theories competing theories,
+if you will.
+And each of them has major strengths
+blind spots
+and none of them
+tell the whole story on their own.
+Most Puzzlingly of all, some countries
+like Singapore
+and England have actually bucked
+the trend.
+Their students are still as good
+today as they were in 2012.
+So what is their secret and can the world
+learn from them
+to turn this worrying trend around?
+To understand what's really going
+on, we first need to understand
+what the world's most important school
+scores actually measure
+and if they can be trusted.
+In other words,
+what do Pisa scores actually mean?
+Okay. Pisa is run by the OECD.
+Every two years.
+Its test is sample of 15 year
+olds in math, reading and science.
+Crucially, the test checks
+whether students can actually use
+what they learned at school
+on real world problems, like, for example,
+reading a bus timetable,
+interpreting a chart,
+or spotting a weak argument.
+And this makes it really valuable
+for researchers for two reasons.
+First, it helps compare learning outcomes
+across different countries, who of course
+all have different curriculums and tests.
+Second, it measures
+what students actually genuinely remember
+and can use in practice.
+Unlike most tests,
+Pisa is actually very difficult
+to prepare for through memorization.
+The weeks prior to it, and since Pisa
+does not count for their grades.
+Students also do not have an incentive
+to prepare much for it
+anyway,
+so it's seen as a really pure test.
+But that design also opens the door
+to two common critiques,
+which could invalidate the entire
+trend of falling student skills.
+Critique.
+Number one not every student takes a test.
+You see,
+Pisa is supposed to test a representative
+sample of 15 year olds in every country.
+But countries can exclude some students,
+like kids with special
+needs or kids who just arrived
+and don't speak the language yet.
+But while the OECD says you cannot exclude
+more than 5% of students, countries
+like Sweden go
+well over that,
+excluding about 11% of its students.
+In 2018 and its results
+were still accepted by the OECD.
+And that could have real consequences.
+For example, Canadian Pisa scores.
+Canada has a reputation
+as an educational superpower for context.
+Well, their scores only covered
+about half of their 15 year olds,
+compared to around 90% in Finland,
+Japan and South Korea.
+So is Canada's education system
+really better than that of the US?
+Is Sweden actually better than Norway?
+Based on Pisa test scores?
+We cannot be completely sure.
+But this problem cannot really explain
+why test scores all around
+the world
+started dropping at the same time.
+On the other hand, critique number two,
+which is that the PSA test changed
+format in 2015,
+could have made a difference, you see.
+In 2015, Pisa moved its tests
+from paper to computers,
+and some teenagers have a harder time
+concentrating in front of a screen
+which could have
+artificially pulled down the average.
+However, that could explain a one time
+drop between 2012 and 2015,
+but it cannot explain why students
+take the test on a computer in 2018
+did better than those taking a test
+on a computer in 2025.
+So while the PSA test is far from perfect,
+especially when comparing countries,
+we did not find that these issues
+could explain why students
+were suddenly getting worse and worse
+and worse at math, reading and science,
+especially since
+the decline is also documented
+in other national tests.
+Therefore, to really understand
+what was going on,
+we had to dive
+deep into the scientific literature,
+which mainly discusses
+three potential causes.
+The first of these is the Covid pandemic.
+Okay, let's have a close
+look at the falling Pisa scores again.
+Well, you could say that
+scores clearly started dropping in 2012.
+That initial drop
+was actually fairly small.
+The real big drop
+far away from the previous trend
+was in the 2022 testing round.
+So what happened in between?
+Exactly the Covid pandemic.
+During Covid lockdowns, students
+lost hours of teaching overnight.
+Sure, there was remote teaching,
+but it's been well documented
+that this was a poor substitute.
+After all, when teaching over
+zoom, teachers had a far
+more difficult time
+seeing who was feeling lost.
+On top of that, students
+who did not have a laptop or a quiet room
+or a supportive parent at home
+obviously fell off the radar.
+On top of that, Covid broke routines
+and sitting at home
+significantly reduced motivation
+for many students.
+Not surprisingly, comparative
+international studies have found that
+the longer students were out of school due
+to lockdowns, the less they learned.
+Yet while there is plenty of evidence
+that Covid did real damage,
+it is unlikely to be the only explanation
+for the collapse of the Pisa scores.
+For two reasons.
+First,
+while the Covid drop was the biggest,
+it does appear to be part of a trend
+rather than the start of a trend.
+Especially for science and reading scores.
+Second,
+if Covid was the whole story, scores
+would have started to recover by 2025.
+But they didn't.
+Reading fell another 14 points,
+even more than during the pandemic itself.
+Now, you could argue that
+this is just delayed damage to teenagers
+who took the test in 2025 or around ten
+when schools closed.
+Maybe they never caught up.
+And studies do find that part of the loss
+of Covid remains a problem today.
+But if that was the main reason,
+we should see
+a clear rebound in countries
+that kept our schools open, right?
+Sweden did exactly that.
+And with its primary schools,
+a study of 97,000
+young pupils found no learning loss
+in reading.
+And yet, between 2022 and 2025, Swedish
+teenagers then lost 21 points in reading.
+Even worse than the OECD average.
+So Covid
+clearly is not the only explanation.
+So what if instead 2012, not 2020,
+was actually the starting point of this
+trend?
+In that case,
+the obvious suspect is digital devices.
+Now, to understand the damage
+digital devices can do to learning,
+we have to look at learning
+as a lasting change in what you know
+or in what a student can do.
+To learn, a student needs three things.
+Number one, attention
+to take information in.
+Number two,
+effort to process that information.
+And number three rest to retain
+what was learned.
+Digital devices can distort learning
+at each of these three stages.
+Let's start with attention.
+Replacing student physical notebooks
+with laptops or tablets
+might at first seem harmless or even good,
+since at work
+you also use a computer as well.
+However, unlike a physical notebook,
+a digital notepad on a laptop
+is also just one click away
+from everything else on the internet.
+At West Point Military Academy
+in the US, researchers found, for example,
+that laptops significantly reduced
+learning when they randomly assigned
+economics classes
+to either allow computers or to band them.
+Students in the laptop rooms scored
+significantly worse on the final exam,
+even when they were only allowed
+to use tablets
+lying flat on the desk
+to prevent distractions.
+In a separate study, ECD also found
+that this distraction is contagious.
+In 2022, students
+who reported getting distracted
+by their classmates digital devices
+whether phones, tablets or laptops,
+they scored 15 points lower in math
+than those who did not feel distracted.
+So digital
+devices reduce attention
+to take information in.
+But do they also mess with the effort
+needed to process information?
+Well, with the introduction of AI, it
+increasingly looks that way.
+That is, in the new study,
+the OCD specifically found that students
+who use chat bots to summarize text scores
+score around 20 points lower in science.
+Of course, this could partially be because
+struggling students rely on AI more.
+We do not have randomized trials yet,
+but it's worrying none the less.
+But there's more.
+Even outside the classroom,
+digital devices may have disrupted
+learning
+because they disrupt rest as well.
+That is, kids who use devices before
+bed are about twice as likely to sleep.
+Too little showing
+up, tired to class in turn.
+Then, of course, it reduces a student's
+ability to actually retain information.
+Now, unlike the Covid explanation,
+the digital devices explanation
+fits our timeline actually quite well.
+Smartphones hit mass adoption
+among teens in the early 20 tens, right
+when reading scores across the OECD peaked
+and then began their steady slides.
+And since then, platforms have only gotten
+better at capturing attention.
+Between 2022 and 2025 alone.
+The share of students spending over
+an hour a day on social media
+jumped across all countries
+by almost 6% points.
+So this could also explain
+why test scores have kept getting worse.
+And there was not just a one off worsening
+when smartphones were introduced.
+The kids who use screens
+the most also tend to score lower.
+Students who spend up to an hour
+a day on the screen
+for fun at school,
+they actually get the best science scores.
+But beyond that, single hour scores
+fall fast.
+Even when you compare kids
+from similar backgrounds.
+And since 2018, the share of so-called
+hasty readers that is, students
+whose schematics and get the answer wrong,
+well, that's here has almost doubled.
+On top of that reading, the skill
+that demands the longest interrupted
+stretch of focus
+is also the one falling the fastest.
+So can digital devices
+explain the drop entirely?
+Not quite.
+That is, if phones were the main culprit.
+Banning them in schools
+should have produced massive
+learning gains in those schools, right?
+But while some studies
+find significant improvements,
+these are often quite modest.
+So they were statistically significant.
+Meanwhile, quite a few other studies
+find no improvements from banning phones
+at all.
+Still, screens
+remain the leading theory for why
+reading started falling around 2012
+and kept falling after the pandemic.
+What researchers still don't know
+is exactly how much damage they did.
+And what could be done about it.
+And speaking of everything
+our phones do to us,
+it's not just about attention or sleep.
+They also spread our personal information
+all over the internet.
+For example,
+if you Google your full name entity,
+it's pretty likely that you will find
+your address, phone number,
+or even relatives cities names on sites
+that you've never heard of.
+And that is the handiwork of so-called
+data brokers.
+They quietly build profiles
+to sell to advertisers, insurers,
+or scammers, which in turn enables
+AI powered scams and identity theft.
+There are thousands of these data brokers,
+and opting out
+manually would,
+of course, take hundreds of hours.
+And this is why this part of the video
+is sponsored by incognito.
+If you sign up to incognito, you give them
+permission to act on your behalf
+and they automatically send removal
+requests to well over 420 data brokers.
+Crucially, incognito
+will keep doing this again and again.
+Since data brokers
+love to realist your info again and again.
+And if you want to go beyond those
+for an end, 20 Brokers
+Incognito Unlimited plan includes
+an exposure scanner.
+It hunts down where your info is exposed
+across the wider web,
+and you just click a button
+for them to handle it all.
+And even if, despite all of that,
+you ever stumble across a random
+site yourself, you can just drop them
+a link through custom removals
+and their privacy team
+just takes care of it from there.
+They cannot harm you
+if they cannot find you.
+And given that incognito is the first data
+removal service to have its claims
+independently verified by Lloyd,
+and it comes with a 30 day money back
+guarantee, there's really no reason
+not to head over to incognito, Mega-money
+Makro and use Code Money Macro
+at checkout for 60% off an annual plan.
+Or of course, use the link at the top
+of the description or first comment below.
+Okay, so far
+we have seen how Covid and phones
+did play some role
+on the global decline of Pisa scores,
+but Covid and phones are both stories
+about the same students learning less.
+There is another possibility
+that we also need to check,
+which is that the students taking the test
+today are not the same students
+as those in 2012, particularly
+in much of Europe, Canada and the US.
+The classroom of 2025 looks very different
+from the classroom of 2012,
+mainly due to immigration over the past
+two decades,
+much of the Western world has received
+large inflows of immigrants,
+and especially in Europe, many of those
+were from disadvantaged backgrounds.
+And this is a real challenge for schools,
+because many of these students
+have parents with little formal education
+and who do not speak the language
+fluently yet.
+This could be important
+because average across the OECD
+immigrants students score
+significantly below nonimmigrant students,
+even though the gap does get smaller
+once we account for socio
+economic disadvantage,
+and it even reverses for some countries.
+So could it be that falling average Pisa
+test scores were not about the existing
+student population getting worse,
+but rather that there were simply more
+and more disadvantaged students
+in OECD classrooms?
+At first glance, it sounds plausible,
+but two details
+keep this from explaining the big picture.
+First, immigration to Europe is a decades
+long trend, whereas
+the steepest drop in Pisa
+happened between 2022 and 2025,
+when the share of immigrants students
+barely changed.
+Second, immigration flows
+vary wildly across the OECD, and countries
+with almost no immigration like Bulgaria
+still also saw their scores full.
+Indeed,
+when you actually run numbers, immigration
+explains
+very little of the global Pisa drop.
+Reading scores across the OECD
+fell by 25 points between 2018 and 2025,
+and the growing share
+of immigrant students only explained
+about 1.5 points out of these 25.
+Sure, in some countries, immigration
+mattered more and Sweden explains
+about a fifth of the drop
+between 2018 2022 and then Portugal,
+where the share of immigrant students
+grew much faster than on average.
+It explains about a 10th, yet big picture.
+These are small percentages,
+not enough to truly explain the drop.
+So in conclusion,
+we believe that there is enough evidence
+to say that all of these three trends
+played a role.
+But the evidence and timeline
+match strongest for the introduction
+of digital devices
+smartphones, laptops and now I.
+And then there is clear evidence
+that Covid played a role
+in the particularly large drop
+observed in 2022.
+And finally immigration
+played a small role as well.
+Yet there is still one mystery remaining.
+These trends affected all nations.
+Yet some countries,
+most notably Singapore, Japan,
+Estonia, in England,
+have actually bucked the trend.
+So why did these countries
+do so much better than the rest?
+The exceptions to the rule.
+Indeed, as you can see here,
+a small group of countries
+has held up much better than the rest.
+Teenagers in Singapore, Japan, Estonia
+and England have smartphones as well.
+And in the UK, the share of students
+with an immigrant background
+went from 20 to 28% in just seven years.
+So what are these countries
+doing differently?
+Well, a lot of small things, of course,
+but in our analysis,
+two lessons in particular kept coming up
+that could really help countries
+turn this trend around.
+The first one sounds almost too obvious.
+The governments in these countries
+were much more clear
+about what children should learn
+and in what order.
+In England, this was particularly pressing
+because student
+reading scores were held back
+by the difficulty of the English language
+that the same letters
+can sound completely different.
+Something that's even troubling
+foreign adults like my wife, who I often
+make fun of
+because she cannot say stuff like
+the sheep are very cheap.
+She will say that cheap or very cheap,
+or there are three trees
+instead of three trees.
+Anyway, this effect likely meant English
+speakers had a significant disadvantage
+compared to Spanish or Finnish kids
+through their 2012 school reforms.
+England
+decided to tackle this problem head on.
+Instead of letting kids
+guess words from the picture
+or the context, English schools
+now teach them
+which sound goes with
+which letters, step by step.
+And that's called phonics.
+And this approach can explain
+why English reading
+held steady
+while that of many others fell.
+But sounding out a word is not the same
+as understanding it.
+If you've never been taught
+what a volcano is,
+a text about volcanoes
+won't make much sense.
+Kids need to know a lot of things
+to be able to read with understanding.
+So England rewrote its curriculum
+as a list of things
+that every child has to learn in history.
+For example,
+primary schools must teach the Romans,
+the Anglo-Saxons, and the Vikings.
+Estonia the best in Europe in math
+and science, does this approach as well.
+Its curriculum talks a lot about skills,
+but it also names
+the Faroes, for example, that every child
+at least should know.
+On the other hand, Scotland, Wales,
+Northern Ireland and Finland
+went down a completely different route,
+shifting away from established curricula
+and towards
+more broadly defined learning outcomes.
+For example, while England tells
+primary schools to teach you
+digestive system at, you know, eight
+and the circulatory system
+at ten, in Scotland,
+the goal is to investigate
+some body systems,
+which is of course much more vague
+and leaves much more up to the school.
+Could this vagueness by Scotland
+have been a major mistake in hindsight?
+In 2012, Scottish and English teenagers
+were at the same level in math
+and the Scots
+were slightly ahead in reading.
+But today Scotland is nine points behind
+in reading and 25 points behind in math.
+Roughly a full year of school,
+sure, English students
+barely improved, but Scottish students
+got significantly worse.
+But the curriculum,
+you know, it may not be the only reason,
+of course.
+Still, it's difficult to completely ignore
+this massive difference
+between these nations inside the UK.
+Now, the second ingredient
+that kept coming up in our research
+is the teacher,
+the person in front of the class.
+The system that held steady.
+Like Singapore and Japan, well, they were
+pretty picky about who gets to teach.
+For example, in Singapore,
+the main teaching degree has accepted
+fewer than 1 in 5 applicants
+in recent years.
+In Japan, back in 2000, there were more
+than 12 candidates
+for every primary school job,
+and many of those great candidates
+that were hired all the way back then
+are, of course,
+still teaching kids in schools today.
+And when researchers compared teachers
+their own math and reading skills in 31
+countries, Japan became very high
+on the list, only second to Finland.
+So you need high quality teachers.
+That may sound obvious,
+but it's actually not
+where the political debates usually goes.
+These days.
+Instead, parents and teachers
+love another idea much more,
+which is smaller classrooms,
+fewer kids equals
+more attention for each kid, right?
+Makes sense.
+However, the evidence for that
+is surprisingly underwhelming.
+A review of studies from 41 countries,
+for example, found that smaller classes
+have at best a small effect on reading
+and no clear effect on math.
+And of course,
+smaller classes are very expensive
+because you need more classrooms
+and more teachers who all need a salary.
+And interestingly, hiring
+more teachers can actually backfire.
+For example, in the 1990s, California cut
+its early primary classes
+by about a third.
+So smaller classes.
+And they did help a little at first, but
+schools had to hire so many new teachers
+so quickly that many had no experience
+or full certifications.
+And in some schools,
+those underqualified teachers
+then wiped out the gains
+from smaller classrooms completely.
+Of course, at a much higher cost.
+Meanwhile, Japan, which held steady in
+the Pisa rankings, made the opposite bad.
+Its average lower secondary class
+now has 32 students,
+against 23 in a typical rich country.
+And unlike most countries,
+Japan's reading, math and science scores
+did not drop.
+So if you can only spend money once,
+which is typically the case
+in the education sector,
+spending it on a great teacher
+in front of 30 kids
+seems to beat spending it
+on several average teachers
+that are in front of smaller classes.
+So in conclusion, why are students
+getting worse and everything?
+We believe that the best explanation
+is that digital devices,
+especially in classrooms,
+have disrupted learning at all stages.
+Second, the Covid
+pandemic was a major hit in 2022.
+And finally, immigration
+may have played a small role as well
+in some European countries especially.
+But the good news is that the trend can
+probably be stopped.
+Based on our research, we would advise
+governments to be very careful
+with digital devices
+in and around classrooms.
+And on top of that, we actually think they
+could learn a lot of the great lessons
+from education leaders like England,
+Estonia, Japan and Singapore,
+specifically focusing on a clear knowledge
+based curriculum.
+And second, prioritizing grade
+teachers, even if that's the real lesson.
+Even if that comes at the cost of slightly
+bigger classrooms.
+But yeah, that is our take.
+What do you think?
+Let us know in the comments below.
+And of course, don't forget
+to check out our advertising sponsor
+incognito for 60% off
+right now using the link below.
