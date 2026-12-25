@@ -1,0 +1,2546 @@
+[Speaker 1]: 哎呀，
+[Speaker 1]: 这个孙博士晚上好啊，
+[Speaker 1]: 呃，
+[Speaker 1]: 非常感谢啊，
+[Speaker 1]: 这个在晚上时间跟我们连线啊，
+[Speaker 1]: 就是呃常青的成员呢大多数是五十岁以上啊，
+[Speaker 1]: 受过良好的教育，
+[Speaker 1]: 也积累了多年的专业和生活经验。
+[Speaker 1]: 啊，
+[Speaker 1]: 这个那么有些人呢还在工作五十五零后吧，
+[Speaker 1]: 五十岁以后，
+[Speaker 1]: 有的人已经退休了也还有更多的人，
+[Speaker 1]: 实际上在呃想办法啊就寻找下一阶段到底能做什么。
+[Speaker 1]: 啊，
+[Speaker 1]: 特别是人工智能时代呢，
+[Speaker 1]: 使得很多的这个可能性啊增加了，
+[Speaker 1]: 或者我们过去没有想到的可能性，
+[Speaker 1]: 未来很可能就会成为现实。
+[Speaker 1]: 所以长期呢也邀请了 super linear academy，
+[Speaker 1]: 为我们这个群体们来设计呃相关的 IAI 方面的课程。
+[Speaker 1]: 呃，
+[Speaker 1]: 我们今天讨论的主题实际上是 AI 啊，
+[Speaker 1]: 主要是想说我们到底能从 AI 里面学到什么，
+[Speaker 1]: 或者我们应该怎么学 AI。
+[Speaker 1]: 所以说从这个角度的话呢，
+[Speaker 1]: 呃我们很多的成员实际上有一个想法，
+[Speaker 1]: 就是未来我们到底怎么样能够依靠 AI，
+[Speaker 1]: 或者把 AI 当做我们自己的一个伙伴，
+[Speaker 1]: 来让自己这个把自己的积累的一些知识啊、
+[Speaker 1]: 经验啊，
+[Speaker 1]: 一些判断啊，
+[Speaker 1]: 能够在人生的下一层继续发挥作用。
+[Speaker 1]: 啊，
+[Speaker 1]: 就像刚才说的，
+[Speaker 1]: 这个 AI 能不能啊，
+[Speaker 1]: 首先是辅助啊，
+[Speaker 1]: 甚至在某些领域可能会扩大啊放大我们的能力。
+[Speaker 1]: 所以今天我们主要是跟您呃交流的这个主题，
+[Speaker 1]: 就是啊我们怎么样来学习啊培养啊这样的 AI 主办啊，
+[Speaker 1]: 然后我们到底值不值得呃花更多的时间来做这样的事情。
+[Speaker 1]: 啊，
+[Speaker 1]: 那么啊我们也希望就是说啊能够找到一个比较好的呃这个学习 AI 的伙伴啊，
+[Speaker 1]: 或者是这个呃像你这样比较有经验的啊在 AI 领域啊，
+[Speaker 1]: 这个就特别是在美国前沿啊，
+[Speaker 1]: 这个跟踪 AI 的进展。
+[Speaker 1]: 那么为我们能够带来一个可持续呃追踪跟踪的这么一个学习的机会啊。
+[Speaker 1]: 呃我们大概想从几个方面来呃讨论今天的这个话题哈。
+[Speaker 1]: 就是第一个话题，
+[Speaker 1]: 就是实际上很多人都绕不开的一个话题，
+[Speaker 1]: 就是 AI 这个事情到底有多大，
+[Speaker 1]: 就是嗯我们是不是呃必须得认真对待这个事情。
+[Speaker 1]: 呃，
+[Speaker 1]: 我个人是有个简单的看法，
+[Speaker 1]: 就是或者这个不是我的看法。
+[Speaker 1]: 就是大家都认为呢 AI 的人工智能技术实际上是一个通用技术。
+[Speaker 1]: 那么通用用技术啊跟一般的技术最大的不同啊，
+[Speaker 1]: 我这是我的理解。
+[Speaker 1]: 我说呢通用技术不是我们想不想参与的问题，
+[Speaker 1]: 而是怎么参与的问题。
+[Speaker 1]: 啊，
+[Speaker 1]: 所以说在很大程度上想不想参与这个问题，
+[Speaker 1]: 但我们今天也会讨论到啊，
+[Speaker 1]: 但是更多的是到底我们怎么来来参与。
+[Speaker 1]: 那么对于 AI 技术的理解呢，
+[Speaker 1]: 就是呃过去类似的通用技术有很多，
+[Speaker 1]: 比如说蒸汽机啊，
+[Speaker 1]: 电力的发明、
+[Speaker 1]: 互联网等等。
+[Speaker 1]: 那么我如果用蒸汽机做一个比呃比方的话，
+[Speaker 1]: 呃，
+[Speaker 1]: 当蒸汽机到来的时候啊，
+[Speaker 1]: 这是一个新的技术。
+[Speaker 1]: 那么很多人啊认为蒸汽机只是一匹更快的马啊，
+[Speaker 1]: 就是说比原来的事情做的快一些，
+[Speaker 1]: 或者我们原来人力做不到的一些事情，
+[Speaker 1]: 蒸汽机能帮我们做啊，
+[Speaker 1]: 那么蒸汽机发明之后呢，
+[Speaker 1]: 也花了很长时间啊，
+[Speaker 1]: 随着技术的改进啊，
+[Speaker 1]: 成本的下降啊，
+[Speaker 1]: 人慢慢在不同的应用场景啊，
+[Speaker 1]: 把这个蒸汽机相关的技术啊应用到工厂、
+[Speaker 1]: 铁路和运输当中啊，
+[Speaker 1]: 这个然后呢真正对生产力的贡献也扩大。
+[Speaker 1]: 啊，
+[Speaker 1]: 我后来也看过，
+[Speaker 1]: 比如说电力的发明啊，
+[Speaker 1]: 人类实际上花了大概四十年左右的时间，
+[Speaker 1]: 才能真正明白我们到底怎么样用电。
+[Speaker 1]: 包括发明电器，
+[Speaker 1]: 包括重组这个企业的制造业的生产线。
+[Speaker 1]: 所以我们今天来从这个角度啊，
+[Speaker 1]: 今天来理解，
+[Speaker 1]: AI 会不会还停留在一个更快的码这个阶段啊，
+[Speaker 1]: 也就是说会让我们的这个这个比如说思考问题啊，
+[Speaker 1]: 或者在我们的辅助啊，
+[Speaker 1]: 这个嗯写文章啊，
+[Speaker 1]: 做报告方面啊，
+[Speaker 1]: 这个使得更容易还是是一个更大的事件。
+[Speaker 1]: 所以说呢从你这么多年啊，
+[Speaker 1]: 在很多大厂工作的经验来看你觉得 AI 真正可能改变的是哪些啊，
+[Speaker 1]: 过去受限于人的智力和组织方式的事情啊，
+[Speaker 1]: 我们后面可能会讨论到一些具体的例子啊，
+[Speaker 1]: 是不是我先做做这么个开场，
+[Speaker 1]: 然后你你来给我们这个做一个介绍。
+[Speaker 3]: 对，
+[Speaker 3]: 沈博士，
+[Speaker 3]: 您这个开场开的太好了，
+[Speaker 3]: 就是其实很多都是我们课程里教的。
+[Speaker 3]: 因为确实我就感觉到大家要扭转一个思路，
+[Speaker 3]: 就是当一个新的技术范式出现的时候，
+[Speaker 3]: 大家的第一反应呢都是用上一个技术范式的这个标准去衡量下一个技术范式。
+[Speaker 3]: 您刚刚说的就包括电力在工厂里边应用，
+[Speaker 3]: 对吧？
+[Speaker 3]: 一开始这个工厂第一反应就是把蒸汽机换成电机，
+[Speaker 3]: 但是当时的工厂是一个蒸汽机在中间，
+[Speaker 3]: 然后工厂是长的对吧？
+[Speaker 3]: 然后传送带传送到机器上，
+[Speaker 3]: 结果其实提效提效有限。
+[Speaker 3]: 但是当他把这个工厂按照流水线按照这个生产结构去重组，
+[Speaker 3]: 然后把电电机放到每一个这样的这个机器上的时候，
+[Speaker 3]: 这样的生产力才是真正的解放了的。
+[Speaker 3]: 我们会看到无数的这样的例子啊，
+[Speaker 3]: 就比如说简单的 iphone 刚刚出来的时候，
+[Speaker 3]: 当时很多人就说你看 iphone 这儿不如诺基亚，
+[Speaker 3]: 他呃相机不如诺基亚，
+[Speaker 3]: 它屏幕不如诺基亚，
+[Speaker 3]: 然后它的这个可靠性不如诺基亚，
+[Speaker 3]: 它电池不如诺基亚。
+[Speaker 3]: 但是他们忽略了，
+[Speaker 3]: 就是 iphone 是一个新的范式，
+[Speaker 3]: 用旧范式去衡量新范式，
+[Speaker 3]: 那肯定是不合适的那 AI 它是一个什么样的范式呢？
+[Speaker 3]: AI 是调度自然语言，
+[Speaker 3]: 用自然语言调度算力，
+[Speaker 3]: 它是人类调度算力的第三个界面，
+[Speaker 3]: 这个是它的核心本质。
+[Speaker 3]: 在之前我们只能通过这个编程调度调度算力，
+[Speaker 3]: 或者使用这个图形界面调度算力。
+[Speaker 3]: 现在我们可以使用自然语言调度算力了，
+[Speaker 3]: 它代来来的这个变化。
+[Speaker 3]: 其实比尔盖茨啊在二零二三年的年初的时候，
+[Speaker 3]: 有一篇文章叫做 the age of AI has begun。
+[Speaker 3]: 然后那篇文章就是 GPG 四刚出来的时候的一篇文章，
+[Speaker 3]: 然后他说比尔盖茨七十岁了嘛，
+[Speaker 3]: 七十多岁他说在他的人生生涯中，
+[Speaker 3]: 呃，
+[Speaker 3]: 只见过两个 revolutionary technology，
+[Speaker 3]: 第二个是这个生成式 AI。
+[Speaker 3]: 第一个呢，
+[Speaker 3]: 说的不是电脑，
+[Speaker 3]: 不是软件，
+[Speaker 3]: 不是互联网，
+[Speaker 3]: 也不是移动互联网。
+[Speaker 3]: 说的就是图形界面，
+[Speaker 3]: 就是这是从比尔盖茨的高度，
+[Speaker 3]: 他去看 AI 是什么？
+[Speaker 3]: 就是因为之前比尔盖茨是经过这个大型机和这个叫 PDP ten 那种中型机的时代的。
+[Speaker 3]: 然后他后来看到了个人电脑之后，
+[Speaker 3]: 他去投入到编程。
+[Speaker 3]: 但是他知道就是他们这个个人电脑编程，
+[Speaker 3]: 还是世界上只有少部分人才能掉落。
+[Speaker 3]: 酸林当图形界面一出来以后，
+[Speaker 3]: 他就知道了哦，
+[Speaker 3]: 这个计算机的市场会远远比我们想象的大。
+[Speaker 3]: 后面包括移动互联网啊，
+[Speaker 3]: 互联网这些东西，
+[Speaker 3]: 手机啊其实都是这个范式的延伸。
+[Speaker 3]: 就是大家可以自由的，
+[Speaker 3]: 就消费者都可以自由的去调度算力了，
+[Speaker 3]: 是这个的延伸。
+[Speaker 1]: 然后这个这个是说从图形的一种范式，
+[Speaker 1]: 变成一种自然语言的一种新的范式。
+[Speaker 1]: 对，
+[Speaker 1]: 是这么个变化。
+[Speaker 3]: 是的是的，
+[Speaker 3]: 这是一个全新的范式。
+[Speaker 3]: 这就是为什么从比尔盖茨的角度来说，
+[Speaker 3]: 只有两个颠覆式的科技，
+[Speaker 3]: 一个是图形界面，
+[Speaker 3]: 一个是 AI。
+[Speaker 3]: 那这个 AI 如果我们从这个就是呃需求的角度来说，
+[Speaker 3]: 它解锁的是什么呢？
+[Speaker 3]: 就是如果我们把需求放成一个二乘二的矩阵，
+[Speaker 3]: 一个是娱乐，
+[Speaker 3]: 一个是生产，
+[Speaker 3]: 一个是集中，
+[Speaker 3]: 一个是常委，
+[Speaker 3]: 对吧？
+[Speaker 3]: 就是纵轴是娱乐生产，
+[Speaker 3]: 然后横轴是集中常委，
+[Speaker 3]: 那集中的生产力需求是被软件给解决的。
+[Speaker 3]: 我们从 windows 一点零开始 excel，
+[Speaker 3]: 然后到现在我们所有的软件其实都解决了这个集中的生产力需求，
+[Speaker 3]: 有一个生产力需求，
+[Speaker 3]: 自动发邮件这些东西就会有一个呃公司去把它做出来占领市场，
+[Speaker 3]: 然后提供这样的服务。
+[Speaker 3]: 后来这个集中的娱乐需求是被门户网站这一波，
+[Speaker 3]: 包括电影啊等等这些分发给解决的那常委的娱乐需求其实是手机移动互联网。
+[Speaker 3]: 然后再加上这是两件事儿，
+[Speaker 3]: 而且手机可以让大家除了可以消费以外呢，
+[Speaker 3]: 还可以生产。
+[Speaker 3]: 就每个人拿出手机就可以拍一个抖音了，
+[Speaker 3]: 所以说生产成本降低了。
+[Speaker 3]: 然后移动互联网呢让分发解决了，
+[Speaker 3]: 就是每个人打开四 g 网络，
+[Speaker 3]: 就可以看刷抖音。
+[Speaker 3]: 然后还有这个推荐算法，
+[Speaker 3]: 上一代的这个 machine learning，
+[Speaker 3]: deep learning 所背后的推荐算法，
+[Speaker 3]: 让常尾的内容能找到的长尾的观众。
+[Speaker 3]: 这三个要素齐备了之后呢，
+[Speaker 3]: 长尾的娱乐需求被被满足了。
+[Speaker 3]: 但是还剩一个象限，
+[Speaker 3]: 就是这个常委的生产力需求，
+[Speaker 3]: 这个是我们自然语言调度算力去满足的东西。
+[Speaker 3]: 所以说这就是为什么我们其实很早很早就告诉大家，
+[Speaker 3]: 我们是在二零二五年的时候专门出了一个 agentic AI 的课。
+[Speaker 3]: 就是呃这个 AI agents 教大家去怎么样子用 agentic 的方式去使用 AI。
+[Speaker 3]: 然后那个时候我们还说啊，
+[Speaker 3]: 就是 agentic AI 才是 AI 的主赛道。
+[Speaker 3]: 而且这个时候呢，
+[Speaker 3]: 我们在二零二五年的时候说会有十八个月的机会窗口。
+[Speaker 3]: 因为在二零二五年年初的时候，
+[Speaker 3]: 那个 cloucode 其实是我们那个课之后才发的。
+[Speaker 3]: cloucode 是二零二五年的三月份，
+[Speaker 3]: 但是 cloud 那个三点七的模型，
+[Speaker 3]: 呃，
+[Speaker 3]: 让这个编程已经就是任务已经可以完成的不错了。
+[Speaker 3]: 然后在二零二四年年底啊，
+[Speaker 3]: devid 啊、
+[Speaker 3]: cursor 啊和这个 minus 都有。
+[Speaker 3]: 这个就是让 AI 去从头到尾的自主通过编程加调用界面的方式，
+[Speaker 3]: 完成任务的这种范式就已经具备了。
+[Speaker 3]: 那我们就看到了，
+[Speaker 3]: 就肯定这个东西是会越做越好的。
+[Speaker 3]: 那肯定基本上人能干的所有事情 AI 人通过电脑吧，
+[Speaker 3]: 人通过电脑能干的，
+[Speaker 3]: 所有事情 AI 都可以干的很好。
+[Speaker 3]: 我我是两两周前参加了，
+[Speaker 3]: 就是远程参加了上海一个活动跟那个博客连线。
+[Speaker 3]: 然后主持人就问了一个问题，
+[Speaker 3]: 说觉得现在看到什么工作是可以被被被 AI 取代的。
+[Speaker 3]: 有一个呃嘉宾说就是剪辑的工作。
+[Speaker 3]: 有一个嘉宾说他说是另外一个，
+[Speaker 3]: 就是可能是啊搜索搜索信息的工作。
+[Speaker 3]: 我说其实百分之九十五的白领工作已经被人家取代了，
+[Speaker 3]: 只是大家可能还没有意识到，
+[Speaker 3]: 你如果现在不用不用太复杂啊，
+[Speaker 3]: 就是咱们长兴学长兴长兴长兴学院的这个呃就是同就是不好意思说同学们吧，
+[Speaker 3]: 前辈们或者说是这个带的各位各位大佬们，
+[Speaker 3]: 嗯，
+[Speaker 3]: 就是只要做一件事儿，
+[Speaker 3]: 我相信到时候这样呃也会呃就是安排给大家看是怎么就是怎么使用的。
+[Speaker 3]: 其实很简单，
+[Speaker 3]: 你就打开 code dex 或者 cld coat，
+[Speaker 3]: 呃，
+[Speaker 3]: 然后 codex 和 clck coat 现在已经具备了叫 computer use 的能力了。
+[Speaker 3]: 就是它可以呃调动你的电脑，
+[Speaker 3]: 键盘鼠标，
+[Speaker 3]: 然后用用你的电脑。
+[Speaker 3]: 然后不管他是用编程的方式，
+[Speaker 3]: 还是用这个拖拉拽的方式，
+[Speaker 3]: 他去控制这个电脑，
+[Speaker 3]: 去完成所有人完成的任务。
+[Speaker 3]: 然后这里面它不需要任何的训练数据，
+[Speaker 3]: 因为它已经足够聪明了。
+[Speaker 3]: 所以说比如说我这个社区有很多个性化的设置，
+[Speaker 3]: 呃，
+[Speaker 3]: 新的功能却没有训练数据。
+[Speaker 3]: 然后他第一遍看我可能都要看半天，
+[Speaker 3]: 他直接就知道了这个怎么操作，
+[Speaker 3]: 然后去进行相应的操作了。
+[Speaker 3]: 所以说我现在比如说我退处理退款什么的，
+[Speaker 3]: 我都是让我的 agent 去处理。
+[Speaker 3]: 因为我知道我可能会搞错，
+[Speaker 3]: 已为你退款了以后不光要退款，
+[Speaker 3]: 还要不付，
+[Speaker 3]: 保证那个人的权限啊，
+[Speaker 3]: 各方面的都是对的。
+[Speaker 3]: 我可能还会犯错，
+[Speaker 3]: 但是 agent 不会犯错。
+[Speaker 3]: 嗯，
+[Speaker 3]: 所以基本上现在百分之九十五的需要电脑操作的这个白领工作已经被取代的那其实这对于咱们长信学院的这些同学来说是一个特别最好的消息。
+[Speaker 3]: 因为因为因为因为说实话，
+[Speaker 3]: 就是就是这这这些人嘛，
+[Speaker 3]: 就这些人他们是有非常强的 dain knowledge，
+[Speaker 3]: 或者说是自己的经验积累。
+[Speaker 3]: 但是受限于啊别人听不懂，
+[Speaker 3]: 就是你请一个助理，
+[Speaker 3]: 我们可以花钱请人去搞定这些事儿，
+[Speaker 3]: 他们听不懂，
+[Speaker 3]: 他们没有办法执行。
+[Speaker 3]: 然后你跟他说这个事情不是我想我跟你就是你做的那个样子，
+[Speaker 3]: 大然还不听，
+[Speaker 3]: 就是不学。
+[Speaker 3]: 然后你可能让他改三遍，
+[Speaker 3]: 他就烦了，
+[Speaker 3]: 就说不要不要再让我改了。
+[Speaker 3]: 可是你跟一个 AI，
+[Speaker 3]: 你可以让他改一百遍，
+[Speaker 3]: 我我我很多东西啊，
+[Speaker 3]: 比如说我这本书，
+[Speaker 3]: 我这本书是就是我其实是是英文书啊，
+[Speaker 3]: 然后他是在那个已经出了，
+[Speaker 3]: 然后是卖卖十八美金，
+[Speaker 3]: 在亚马逊，
+[Speaker 3]: 然后出这本书。
+[Speaker 3]: 呃，
+[Speaker 3]: 我我可以稍稍用这本书来稍微讲一下这个什么意思。
+[Speaker 3]: 出这本书，
+[Speaker 3]: 我我后面还有一本书，
+[Speaker 3]: 我我再拿一下。
+[Speaker 0]: 对，
+[Speaker 1]: 这都是在 AR 辅助下写的书吧。
+[Speaker 3]: 那我可以讲讲讲它是怎么辅助的，
+[Speaker 3]: 呃，
+[Speaker 3]: 免得大家误解这个东西。
+[Speaker 3]: 它背后的 AI 是怎么用的这本书是一本中文书这本书我出了两年出出来的。
+[Speaker 3]: 呃，
+[Speaker 3]: 我是先做了课程，
+[Speaker 3]: 然后把课程内容再跟出版社反复。
+[Speaker 3]: 对，
+[Speaker 3]: 就是课程，
+[Speaker 3]: 就是文本已经全都在了的情况下，
+[Speaker 3]: 跟出版社大对了大概一年半吧。
+[Speaker 3]: 然后这本书出出来了，
+[Speaker 3]: 这是一本书中书书。
+[Speaker 3]: 然后这本书呢是本英文书，
+[Speaker 3]: 是一本我们这个数据领域的这个叫 growth data analytics paybook。
+[Speaker 3]: 我的专业业就是数怎么样子用数据做增长。
+[Speaker 3]: 然后这本呢是有另外两个，
+[Speaker 3]: 就是我们三个人一起出的，
+[Speaker 3]: 其中一个人现在叫 anthropic。
+[Speaker 3]: 然后另外一个人是也是硅谷的一个就是就是他之前是 notion 的 head of data 和 head of 呃这个 growth。
+[Speaker 3]: 对，
+[Speaker 3]: 然后总之就是这样一本书呢，
+[Speaker 3]: 当时是在 staasic c 就是我那个被收购的那家公司出呃，
+[Speaker 3]: 也花了两年，
+[Speaker 3]: 然后花了三万美元呃，
+[Speaker 3]: 找了一个这个出版公司帮我们出。
+[Speaker 3]: 然后后来那个出版公司就过来说，
+[Speaker 3]: 哎呀，
+[Speaker 3]: 你这本书出的不错，
+[Speaker 3]: 要不要再出一本？
+[Speaker 3]: 我说嗯你当时帮我干什么了，
+[Speaker 3]: 你当时帮我做了这个修改，
+[Speaker 3]: 对吧？
+[Speaker 3]: 但是你修改呢，
+[Speaker 3]: 其实只让我改四轮，
+[Speaker 3]: 也不让我改很多，
+[Speaker 3]: 你帮我设计了封面。
+[Speaker 3]: 但是这个封面其实后来也是我们请人设计的，
+[Speaker 3]: 记得你帮我搞定了出版的方便面，
+[Speaker 3]: 我现在试试用 AI 来做试试吧。
+[Speaker 3]: 然后这本书一个下午出出来了，
+[Speaker 3]: 但是它有一个前提，
+[Speaker 3]: 它的前提呢是我把我过去的所有的视频，
+[Speaker 3]: 所有的文章全都给了 AI，
+[Speaker 3]: 就是 AI 有我的所有的知识。
+[Speaker 3]: 所以说我跟 AI 说的呢，
+[Speaker 3]: 不是说你给我出本书吧，
+[Speaker 3]: 而是说你看看我的所有的知识，
+[Speaker 3]: 然后看看这里边有什么东西呢，
+[Speaker 3]: 是值得把它写成一本书的。
+[Speaker 3]: 然后你跟我看看这本书，
+[Speaker 3]: 它到底是有一个什么角度啊，
+[Speaker 3]: 然后它是怎么样子可以在英文世界里边增加我的个人品牌，
+[Speaker 3]: 大概是这么这么一个思路。
+[Speaker 3]: 然后 AI，
+[Speaker 3]: 你看他写的这个东西呢，
+[Speaker 3]: 叫 feels like progress，
+[Speaker 3]: 然后下面是 fake work，
+[Speaker 3]: fake learning。
+[Speaker 3]: and what will happen when AI can blow it all up。
+[Speaker 3]: 呃，
+[Speaker 3]: 就是这个是我七里边里边就是看每一张啊，
+[Speaker 3]: 其实都是我的这个职业故事，
+[Speaker 3]: 包括还有我的照片，
+[Speaker 3]: 就是我当时在 facebook office 的照片等等。
+[Speaker 3]: 然后这本书出了以后，
+[Speaker 3]: 就是做了以后呢，
+[Speaker 3]: 我其实是第四版的时候，
+[Speaker 3]: 我说哦 OK 可以上线了，
+[Speaker 3]: 我让就是 AI 操作我的电脑去购买了这个书版号，
+[Speaker 3]: 然后去给我注册了一个这个书出版社。
+[Speaker 3]: 所以说这个出版社呢叫 super dinear press，
+[Speaker 3]: 这 AI 给我注册的。
+[Speaker 3]: 我后来我又有个朋友友在马马上。
+[Speaker 3]: 对对对对，
+[Speaker 3]: 是我的出版社。
+[Speaker 3]: 然后我有一个朋友看到了以后呢，
+[Speaker 3]: 他就也想出他是国内的一个这个爵瑞鸭。
+[Speaker 3]: 嗯，
+[Speaker 3]: 可能不能说一个上市集团的 CMO。
+[Speaker 3]: 然后他之前也出了很多书，
+[Speaker 3]: 然后他就中文书非常畅销。
+[Speaker 3]: 呃，
+[Speaker 3]: 然后他就也想说，
+[Speaker 3]: 我说那行，
+[Speaker 3]: 我帮你出。
+[Speaker 3]: 然后我花了一天的时间，
+[Speaker 3]: 又帮他出了一本英文书，
+[Speaker 3]: 我就把的这个中文书翻译成成英文书。
+[Speaker 3]: 呃，
+[Speaker 3]: 但但但是总之就是我第四版的时候开始上线，
+[Speaker 3]: 但是这本书等我真的就是把它拿到手的时候是第十一版。
+[Speaker 3]: 我在这中间啊，
+[Speaker 3]: 我就是上线了以后，
+[Speaker 3]: 开始跟原来改改改改，
+[Speaker 3]: 改改了十一版。
+[Speaker 3]: 然后终于觉得这个书改到了我比较满意的程度。
+[Speaker 1]: 嗯，
+[Speaker 1]: 对，
+[Speaker 1]: 这个再请请一下下，
+[Speaker 1]: 就是从包括从那个提纲，
+[Speaker 1]: 这个整个主要的观点都是由 II 完成，
+[Speaker 1]: 还是说你给他提供了一个大概的框架。
+[Speaker 1]: 嗯，
+[Speaker 3]: 我这可以稍稍多说一些啊，
+[Speaker 3]: 就是这就涉及到了这个蒸汽机如何不是一个更快的马车的这个角度了。
+[Speaker 3]: 呃，
+[Speaker 3]: 我不敢说我知道最终的答案，
+[Speaker 3]: 但是我知道我们在课程里边非常强调，
+[Speaker 3]: 就是怎么样子用一个所谓的叫更 AI native 跟 AI 人生的方式去做这件事儿。
+[Speaker 3]: 那 AI native 它的最大的区别呢，
+[Speaker 3]: 咱们经济学就正好是是一个重新定价，
+[Speaker 3]: 它是对做这个什么劳动贵，
+[Speaker 3]: 什么劳动便宜的重新定价。
+[Speaker 3]: 然后如果我们想要用 AI nated 的方式去做好一件事，
+[Speaker 3]: 我们希望回归这件事儿的本身就是你用不用 AI，
+[Speaker 3]: 其实是一个 constraint，
+[Speaker 3]: 对吧？
+[Speaker 3]: 你要先通过第一性原理去想这件事最理想的状态是什么。
+[Speaker 3]: 然后之前的做法呢什么东西是因为在旧定价之下的这个 constraint 的 opopanization。
+[Speaker 3]: 然后你现在 AI 改变了这个 constraint，
+[Speaker 3]: 改变了这里边的很多东西以后，
+[Speaker 3]: 你的新的这个在新更之下的 optimization 是什么？
+[Speaker 3]: 然后像比如说像这本书，
+[Speaker 3]: 那我其实那个出版社所干的所有的事情 AI 都可以取代。
+[Speaker 3]: 为什么？
+[Speaker 3]: 因为他那个就是个标准化的工作，
+[Speaker 3]: 他就是卖两万块钱，
+[Speaker 3]: 但是他给每一个作者全都可以做。
+[Speaker 3]: 那这个东西 AI 百分之百可以取代我一下，
+[Speaker 3]: 就就就想到了 AI 肯定是可以取代他这两万块钱的工作的那回到我这本书里边呢，
+[Speaker 3]: 那就更复杂一点了。
+[Speaker 3]: 呃，
+[Speaker 3]: 更复杂一点在于什么呢？
+[Speaker 3]: 这这就是有一些可能每个人对产品啊，
+[Speaker 3]: 或者说对这个写作的不同种感觉。
+[Speaker 3]: 像我就相信写作百分之八十是在重写上，
+[Speaker 3]: 就是我认为一个好文章啊，
+[Speaker 3]: 你要重写三遍，
+[Speaker 3]: 就是我所有的好文章几乎都是要重写三遍。
+[Speaker 3]: 所以说那我让 AI 干的是什么？
+[Speaker 3]: 我让 AI 赶紧先把第一遍写给我给我写出来，
+[Speaker 3]: 然后我看着第一遍去写第二遍。
+[Speaker 3]: 这个时候就是第一遍的时候，
+[Speaker 3]: 我就说 AI 你去给我想我现在不要去费那个脑子去出出第一版了，
+[Speaker 3]: 你就看了。
+[Speaker 3]: 反正你也知道我的所有知识，
+[Speaker 3]: 然后你给我出几个大概大概的切方向，
+[Speaker 3]: 对吧？
+[Speaker 3]: 这个方向我觉得不错啊，
+[Speaker 3]: 我们去把这个第一本书，
+[Speaker 3]: 你就直接给我写出来，
+[Speaker 3]: 之前这件事是不能干的对吧？
+[Speaker 3]: 因为你写书已你把第一本书写出来，
+[Speaker 3]: 已经花了六个月了，
+[Speaker 3]: 所以说这不能干。
+[Speaker 3]: 但是 AI 这这就花一个小时嘛，
+[Speaker 3]: 一个小时，
+[Speaker 3]: 它一个像样项目，
+[Speaker 3]: 像样的书就出来了。
+[Speaker 3]: 我一看呢，
+[Speaker 3]: 我就觉得这个核心的那个利益啊不够高，
+[Speaker 3]: 格局不够高。
+[Speaker 3]: 然后但是有一些东西在它的故事讲的还是挺好的。
+[Speaker 3]: 故事讲的比我的英文讲的好多了。
+[Speaker 3]: 我说这个故事呢串联起来，
+[Speaker 3]: 然后你所有重复的东西全都不要，
+[Speaker 3]: 就是不要一个故事。
+[Speaker 3]: 它它这里边有一个故事，
+[Speaker 3]: 他前后说了三四遍，
+[Speaker 3]: 我说不要这样，
+[Speaker 3]: 我们是要讲道理啊，
+[Speaker 3]: 但是这个故事是用来说明这个道理。
+[Speaker 3]: 然后呢，
+[Speaker 3]: 我这个就是呃我这个道理具体是什么？
+[Speaker 3]: 呃，
+[Speaker 3]: 所以说比如说这个 AI can blow it all up，
+[Speaker 3]: 我就要先先定义什么是这个 fake work，
+[Speaker 3]: 然后什么是真正的 work。
+[Speaker 3]: 然后这个 AI can blow it all up，
+[Speaker 3]: 其实是个呃呃呃双关。
+[Speaker 3]: 第一呢就是 blow it up，
+[Speaker 3]: 就是把它剧烈的这个扩张对吧？
+[Speaker 3]: 吹起来吹成就是呃，
+[Speaker 3]: 但是又把它就是先 boom the best 啊这种感觉。
+[Speaker 3]: 所以说本来就是一个双关，
+[Speaker 3]: 就是先极大大的放大这 fafawork work，
+[Speaker 3]: 然后再让它一文不值，
+[Speaker 3]: 有点这种感。
+[Speaker 3]: 然后后这这个立立柱了以后呢，
+[Speaker 3]: 我说出第二版。
+[Speaker 3]: 然后出完第二版以后呢，
+[Speaker 3]: 我说哎呀，
+[Speaker 3]: 我这个在电脑上看了也没感觉，
+[Speaker 3]: 我先去把它上线，
+[Speaker 3]: 然后我先买一本回来看，
+[Speaker 3]: 因为上线也不说，
+[Speaker 3]: 别人也买不到嘛，
+[Speaker 3]: 买回来以后我就拿着这个一个实体书就有感感觉了。
+[Speaker 3]: 就拿就是笔在这画，
+[Speaker 3]: 然后调整章节啊，
+[Speaker 3]: 然后一些这个说的不对的地方，
+[Speaker 3]: 改改完了以后再给他，
+[Speaker 3]: 反正就是这么改改，
+[Speaker 3]: 改改到最后差不多就是三大轮吧。
+[Speaker 3]: 然后那个十一个小轮就把这本书给改好了。
+[Speaker 3]: 这是一个就是和之前写书很不一样的东西。
+[Speaker 3]: 就是因为你想之前写书，
+[Speaker 3]: 你对写写一版很贵，
+[Speaker 3]: 对吧？
+[Speaker 3]: 然后你要改很贵，
+[Speaker 3]: 然后你去上线。
+[Speaker 3]: 所以说大家就是上架了以后，
+[Speaker 3]: 几乎就呃不能改了。
+[Speaker 3]: 但是现在就是您我我就发现我上架这件事很简单，
+[Speaker 3]: 然后我改的话呢，
+[Speaker 3]: 我其实理念更重要，
+[Speaker 3]: 然后应该先抓大的再抓小的对吧？
+[Speaker 3]: 就用一个新的方式去做这件事。
+[Speaker 3]: 嗯嗯，
+[Speaker 1]: 所以你在修改过程当中是多少是用说话用语音给他解决问题，
+[Speaker 1]: 多少是要自己还要上手写呢？
+[Speaker 3]: 百分之百是语音，
+[Speaker 3]: 百分之百是语音，
+[Speaker 1]: 其实这个代码是语音，
+[Speaker 3]: 我我就不能写代代码码。
+[Speaker 3]: 就是现在包括我们就是鸭哥，
+[Speaker 3]: 他是那个我的 technical confounder，
+[Speaker 3]: 就是它在 AI 时代之前，
+[Speaker 3]: 每年会写几十万行代码，
+[Speaker 3]: 而且是这种后端的代码，
+[Speaker 3]: 就是呃就是它它是不不能复制粘贴的，
+[Speaker 3]: 呃，
+[Speaker 3]: 是很很难的那些代码，
+[Speaker 3]: 或者说是就是呃就是 machine learning 的代码，
+[Speaker 3]: 他现在一行代码都不写，
+[Speaker 3]: 这个也是就举个例子啊，
+[Speaker 3]: 我可以让他改到小的。
+[Speaker 3]: 就是比如说我我我要改，
+[Speaker 3]: 说这句话说的不对，
+[Speaker 3]: 然后你给我换个词儿，
+[Speaker 3]: 比如说呃确实就比如说这个副标题里边，
+[Speaker 3]: 它原来是 what 它是这个。
+[Speaker 3]: and what will happen 问 AI can blow it up。
+[Speaker 3]: 我说那你加上 blow it all up，
+[Speaker 3]: 然后 what will last，
+[Speaker 3]: 而不是 what will happen？
+[Speaker 3]: 呃，
+[Speaker 3]: 对，
+[Speaker 3]: 然后我这么小的东西我就跟人家说，
+[Speaker 3]: 然后也也就帮我改。
+[Speaker 3]: 那你其实和我手手续把它改差不多。
+[Speaker 3]: 但是我去跟 AI 说呢，
+[Speaker 3]: AI 就会记住，
+[Speaker 3]: AI 不光是知道了，
+[Speaker 3]: 就是他要改这个东西，
+[Speaker 3]: 他其实他也在背后有 memory，
+[Speaker 3]: 然后有这个上下文，
+[Speaker 3]: 他其实就知道了。
+[Speaker 3]: 就是我为什么这么说？
+[Speaker 3]: 那以后可能我在别的地方他就知道了啊，
+[Speaker 3]: 要记住课代表示有这样的一个说法啊，
+[Speaker 3]: 他是这么想的。
+[Speaker 3]: 包括其实这个 well 和 can 都是有讲究的，
+[Speaker 3]: 就是我本来想的是啊说的更笃定一点。
+[Speaker 3]: 是 what can last 问 AI well blow it up。
+[Speaker 3]: 但是 AI 就跟我说，
+[Speaker 3]: 你这样说呢，
+[Speaker 3]: 好像有点太过于武断了，
+[Speaker 3]: 所以说不如说 AI can blow it up 这样的还有一个余地，
+[Speaker 3]: 然后 what 比较 last 显着。
+[Speaker 3]: 对，
+[Speaker 3]: 就是他会跟我在这方面就是进行讨论。
+[Speaker 3]: 所以说大的东西你可以跟他说，
+[Speaker 3]: 小的东西也跟他跟他说，
+[Speaker 3]: 但是百分之百都是跟他说。
+[Speaker 1]: 嗯嗯，
+[Speaker 1]: 所以我觉得这是一个很好的例子哈。
+[Speaker 1]: 所以你现在经过通过这本书的这个一个感受，
+[Speaker 1]: AI 到底是你的助手，
+[Speaker 1]: 是你的这个助理，
+[Speaker 1]: 还是你的分身，
+[Speaker 1]: 还是你的能力的延伸，
+[Speaker 1]: 但有可能都有哈。
+[Speaker 1]: 但你从你的记忆的感受来讲，
+[Speaker 1]: 到底它更像是什么？
+[Speaker 3]: 这个是嗯感受来说还是助理？
+[Speaker 3]: 嗯，
+[Speaker 3]: 这个对这个是这样的，
+[Speaker 3]: 我是一个比较嗯，
+[Speaker 3]: 怎么说呢？
+[Speaker 3]: 就是我有一个 strong opinion，
+[Speaker 3]: weekly health 这样的一个 t shirt，
+[Speaker 3]: 就是 OK。
+[Speaker 3]: 我不止就是可能刚刚说的这个助理啊、
+[Speaker 3]: 分身啊、
+[Speaker 3]: 老师啊，
+[Speaker 3]: 在我这儿看来可能是类似的一个角色，
+[Speaker 3]: 就是我会听他的，
+[Speaker 3]: 我会听人的，
+[Speaker 3]: 我会有我自己的判断，
+[Speaker 3]: 但是我不会坚持我自己的判断，
+[Speaker 3]: 就是这个东西。
+[Speaker 3]: 这到底是是这个 idea 来自于我，
+[Speaker 3]: 还是来自于 AI。
+[Speaker 3]: 我不是那么在乎，
+[Speaker 3]: 我觉得就是我通过我的判断和直觉和我的调研，
+[Speaker 3]: 这个和我的实践，
+[Speaker 3]: 觉得这个 idea 好。
+[Speaker 3]: 那我不管它是来自于 AI，
+[Speaker 3]: 还是来自于我，
+[Speaker 3]: 那就是好一个好的。
+[Speaker 3]: 所以在这个角度来说，
+[Speaker 3]: 你说对对，
+[Speaker 1]: 所以这呃最终你是对所有的观点负责，
+[Speaker 1]: 对吧？
+[Speaker 1]: 这个这个肯定你清楚。
+[Speaker 1]: 嗯嗯，
+[Speaker 1]: 哦那我觉得这个对我们常青的这个朋友们来讲的话，
+[Speaker 1]: 这实际上是一个很好的消息啊。
+[Speaker 1]: 因为大家这么长时间的积累都有很多的想法，
+[Speaker 1]: 有很多的经验，
+[Speaker 1]: 对吧？
+[Speaker 1]: 本来如果要掏手写的话，
+[Speaker 1]: 需要花很长的时间。
+[Speaker 1]: 那为了如我们通过听你的课，
+[Speaker 1]: 就可以把这个过程基本上都可以复制一遍，
+[Speaker 1]: 而且变成自己未来的一种工作方式。
+[Speaker 3]: 嗯，
+[Speaker 3]: 这个是这个是百分之百的，
+[Speaker 3]: 而且其实鸭哥和我正在实验另外一件事情就是我们全天候 AI。
+[Speaker 3]: 就是我们不要在我们现在先说一下，
+[Speaker 3]: 我们现在做的东西是什么，
+[Speaker 3]: 就是包括给这也是这样子的。
+[Speaker 3]: 就后我这这是一个 apple watch 嘛，
+[Speaker 3]: 然后我只要按一个按钮，
+[Speaker 3]: 它就开始录了。
+[Speaker 3]: 录完以后呢，
+[Speaker 3]: 我们有一个，
+[Speaker 3]: 而且我可以就就把它就是放到后台，
+[Speaker 3]: 对吧？
+[Speaker 3]: 放到后台以后，
+[Speaker 3]: 他就就就就在这录像这个 apple watch 这个呢它可以录两整天。
+[Speaker 3]: 然后后我者估计还更多，
+[Speaker 3]: 就是二十四小时录它都可以录蓝城天。
+[Speaker 3]: 所以说大家就是出去聊天，
+[Speaker 3]: 聊完天了以后呢，
+[Speaker 3]: 这个东西我们有一个 skill，
+[Speaker 3]: 然后你就 AI 在后台，
+[Speaker 3]: 每天呢它会跑一个固定时间的，
+[Speaker 3]: 每天早上凌晨两点就开始了哦。
+[Speaker 3]: 今天所有的这些东西整理出来，
+[Speaker 3]: 然后有什么要代办事项呢？
+[Speaker 3]: 或者说是这个会议的总结呢？
+[Speaker 3]: 然后剩下的其他的这种东西全都扔扔扔去了，
+[Speaker 3]: 而且就是扔放在电脑里。
+[Speaker 3]: 然且这个是个本地模型，
+[Speaker 3]: 其实就是你我我如果要展开说可以多说一点，
+[Speaker 3]: 但是现在就不展开说，
+[Speaker 3]: 就是它是一个苹果的生态，
+[Speaker 3]: 本身就是自动的同步的，
+[Speaker 3]: 然后它又是个本地模型，
+[Speaker 3]: 所以做这一切几乎是不花钱的，
+[Speaker 3]: 就是就是不花不花花点电费，
+[Speaker 3]: 但是不花其他的钱就可以把我的所有的上下文全都积累下来。
+[Speaker 3]: 但是我跟亚哥现在想做了另外一件事呢，
+[Speaker 3]: 就是有一个全天候的 AI 在听我们说什么，
+[Speaker 3]: 他自己就在听我们的时候，
+[Speaker 3]: 他就能分辨出他应该干什么。
+[Speaker 3]: 比如说我们可能就在这儿说说话，
+[Speaker 3]: 然后我说哎要不把这个东西发个邮件吧，
+[Speaker 3]: 然后他就去发邮件了。
+[Speaker 3]: 我不用再去想，
+[Speaker 3]: 就是这个时候我再去点一个按键了。
+[Speaker 1]: 嗯，
+[Speaker 1]: 所以我我还是有一个问题，
+[Speaker 1]: 就是 AI 在你看了。
+[Speaker 1]: 但可能你现在用的模型哈，
+[Speaker 1]: 它能够分清楚我们现在的观点是指有价值的对吧？
+[Speaker 1]: 因为他得知道外面这个市场上是什么观点，
+[Speaker 1]: 然后你这个课代表的观点是有价值。
+[Speaker 1]: 然后他可以围绕着你这个有价值的观点去组织形成一些文章或者书。
+[Speaker 1]: 能做到这个点吗？
+[Speaker 3]: 有的嗯能，
+[Speaker 3]: 但是比想象中会难一些。
+[Speaker 3]: 难在于啊就是每个人价值这个东西太主观了。
+[Speaker 3]: AI 它一定是没有你的主观的呃想法的，
+[Speaker 3]: 就是 AI 它客观或者说共识的东西，
+[Speaker 3]: 它可以做的非常好，
+[Speaker 3]: 它非常非常聪明。
+[Speaker 3]: 但是 AI 它模型在模型训练的时候，
+[Speaker 3]: 它是不允许太多非共识的。
+[Speaker 3]: 尤其在模型的这个叫我们叫 met training，
+[Speaker 3]: 就是 element 就是说有这个就是 human 呃，
+[Speaker 3]: 就是 reinforcement learning with human feedback，
+[Speaker 3]: 就是呃有人人给他反馈的这种强化学习。
+[Speaker 3]: 在这个过程中呢，
+[Speaker 3]: 你的非共识观点会被干掉的。
+[Speaker 3]: 因为非共识嘛，
+[Speaker 3]: 大家就会觉得这个东西不对，
+[Speaker 3]: 对吧？
+[Speaker 3]: 非共识的定义是是，
+[Speaker 3]: 所以说 AI 只能给你一个，
+[Speaker 3]: 就是大家听了都觉得挺有道理的东西，
+[Speaker 3]: 他很难给你一个。
+[Speaker 3]: 非共识的东西。
+[Speaker 3]: 那我们其实社区有一些具体的方法啊，
+[Speaker 3]: 就是怎么样子使用自己的 context，
+[Speaker 3]: 把它推出这个共识区，
+[Speaker 3]: 让他去适配你的这个非共识。
+[Speaker 3]: 其实我还有一个这个呃这小产品叫做问问例证去，
+[Speaker 3]: 就是在手机上搜索问问例证，
+[Speaker 3]: 可以搜到或者是 ask 点例证点 AI。
+[Speaker 3]: 我不是说就是我之前有那个所有的 context 嘛，
+[Speaker 3]: 那我的这个 context 我算了一下，
+[Speaker 3]: 就是是接近九百万个字，
+[Speaker 3]: 就接近九百万个字。
+[Speaker 3]: 我让 AI 去读读了以后呢，
+[Speaker 3]: 别人可以问我任何问题，
+[Speaker 3]: 他就可以直接 retrieve 我之前的这个所有的所有的信息，
+[Speaker 3]: 然后去给答案。
+[Speaker 3]: 然后我就会发现，
+[Speaker 3]: 他给的答案绝对不是一个共识答案。
+[Speaker 3]: 就比如说别人问他那个什么东西，
+[Speaker 3]: 他给的答案非常笃定，
+[Speaker 3]: 而且非常啊就是我说的呃，
+[Speaker 3]: 而且还有一些能力会涌现出来。
+[Speaker 3]: 举个例子啊，
+[Speaker 3]: 就是我其实在回答问题的时候，
+[Speaker 3]: 我非常注意就是别人的问题问的对不对？
+[Speaker 3]: 一个人他可能问说啊，
+[Speaker 3]: 课代表我做了一个产品，
+[Speaker 3]: 我接下来怎么样子把它做增长呢？
+[Speaker 3]: 我产品已经做好了，
+[Speaker 3]: 怎么做增长呢？
+[Speaker 3]: 这个问题其实就隐含了它的产品是值得被增长的。
+[Speaker 3]: 我如果是我的话，
+[Speaker 3]: 我可能就会说你先看看你这个产品是不是一个能被增长的产品，
+[Speaker 3]: 然后我们再谈怎么增长。
+[Speaker 3]: 我没有告诉这个问问例证的背后的 AI 怎么要要就是要去挑战别人的问题，
+[Speaker 3]: 但是他自然而然的去挑战别人问题了。
+[Speaker 3]: 因为他发现在我的上下文里边，
+[Speaker 3]: 我经常干这件事儿。
+[Speaker 3]: 嗯，
+[Speaker 3]: 所以说就是你需要有两种方式啊，
+[Speaker 3]: 要么就是你非常清楚的告诉 AI，
+[Speaker 3]: 把脑子中的标准主观标准告诉 AI 什么是我认为好的么？
+[Speaker 3]: 是是我认为不好的，
+[Speaker 3]: 为什么？
+[Speaker 3]: 而这这东西西能能要跟 AI 打磨很很多次，
+[Speaker 3]: 或者你积累了足够多的你的语料，
+[Speaker 3]: 足够多的你的数据。
+[Speaker 3]: 然后 AI 呢可能能学习到就是你觉得什么是好的，
+[Speaker 3]: 什么是不好的。
+[Speaker 3]: 做好这件事了以后，
+[Speaker 3]: AI 才能比较符合你的标准的去判断什么有价值，
+[Speaker 3]: 什么没价值。
+[Speaker 3]: 嗯嗯，
+[Speaker 1]: 是的，
+[Speaker 1]: 所以说非共识的东西首先还是要来自我们人类，
+[Speaker 1]: 对吧？
+[Speaker 1]: 到目前哦哦，
+[Speaker 3]: 我这个其实是我们课程里面教的非常非常重要一个点。
+[Speaker 3]: 我总觉得特别沈老师一下就抓到了重点非共识。
+[Speaker 3]: 它除了刚刚我们说的这个就是模型的训练的问题啊，
+[Speaker 3]: 其实非共识还有还有还有还有几个几个原因，
+[Speaker 3]: 就是咱们学经济就就是共识的东西都 pressing 了，
+[Speaker 3]: 只要是共识的东西，
+[Speaker 3]: 绝对都 pressing 了。
+[Speaker 3]: 所以说有价值的对，
+[Speaker 3]: 就是一个 correct contrary 嗯，
+[Speaker 3]: 一定是一个价有价值观点的 necessary condition。
+[Speaker 3]: 它不是 sufficit sufficient condition，
+[Speaker 3]: 但是它一定是一个 necessary condition 啊，
+[Speaker 3]: 所以说正确的非共识本来就很有价值。
+[Speaker 3]: 呃，
+[Speaker 3]: 然后正确的非共识，
+[Speaker 3]: 还有一个点啊，
+[Speaker 3]: 就是 AI 它其实能给你非共识的观点。
+[Speaker 3]: 你跟他说 AI，
+[Speaker 3]: 你给我一些非共识观点吧，
+[Speaker 3]: 他就给了。
+[Speaker 3]: 但问题是你跟他说这个不对吧，
+[Speaker 3]: 他就可以给你一百个理由说为什么这个不对？
+[Speaker 3]: 所以说这个共识非共识，
+[Speaker 3]: 它是一个 AI 出来的，
+[Speaker 3]: 所有的 idea 都是一个虚线，
+[Speaker 3]: 人也是人。
+[Speaker 3]: 你说出来一个非共识，
+[Speaker 3]: 观点不值钱，
+[Speaker 3]: 呃，
+[Speaker 3]: 不值钱。
+[Speaker 3]: 但是你要相信他，
+[Speaker 3]: 你有 conviction，
+[Speaker 3]: 你要能把它做出来，
+[Speaker 3]: 这个东西当通过做的过程中才会变得值钱。
+[Speaker 3]: 所以说这个非共识他不光是一个 idea，
+[Speaker 3]: 它有一个 staak，
+[Speaker 3]: 然后最后还要有一个 building 的过程去把这个东西实现出来。
+[Speaker 3]: 这三个加起来了才是 AI，
+[Speaker 3]: 绝对不可能做。
+[Speaker 3]: 然后人可以做的，
+[Speaker 3]: 因为 AI 你跟他说有一个非他他真的是他可以给你出来一百个不同的非共识，
+[Speaker 3]: 然后每一个他都能反驳一遍，
+[Speaker 3]: 所以说到最后他是没有办法在这里边选任何一个去执行下去的。
+[Speaker 1]: 是的是的，
+[Speaker 1]: 就像你要说明天股票会涨，
+[Speaker 1]: 这个东西很容易，
+[Speaker 1]: 对吧？
+[Speaker 1]: 但是是不是一个正确的观点，
+[Speaker 1]: 怎么样形成你的逻辑，
+[Speaker 1]: 这就比较复杂。
+[Speaker 1]: 对，
+[Speaker 1]: 这个非常好啊。
+[Speaker 1]: 这个这个我觉得我也基本上这个了解啊，
+[Speaker 1]: 目前这个 AI 现在到底能做什么？
+[Speaker 1]: 那我们下面接着就紧接着这个问题就是说 ok 现在我们讨论到非共识，
+[Speaker 1]: 主要还是或者就是说增量的知识，
+[Speaker 1]: 很大程度上可能还是来自人。
+[Speaker 1]: 啊，
+[Speaker 1]: 那么我们如果在展望未来这个三到五年的时间啊，
+[Speaker 1]: 就是 AI 会从现在走到一个，
+[Speaker 1]: 或他会不会突破这个刚才我们说的边界呢，
+[Speaker 1]: 它甚至会产生自己的非共识，
+[Speaker 1]: 然后他能自圆其说，
+[Speaker 1]: 然后甚至会被人类接受，
+[Speaker 1]: 有没有这样的惩立性？
+[Speaker 3]: 嗯，
+[Speaker 3]: 有呃有呃要多长时间？
+[Speaker 1]: 首先大概要多长时间？
+[Speaker 3]: 我我我我在说这个多少，
+[Speaker 3]: 我我觉得可能已经已经过了已经过了这个点了。
+[Speaker 3]: 就是我们这个这个个绩点已经过了绩点了。
+[Speaker 3]: 就是我我我我我深刻的体感啊，
+[Speaker 3]: 就是这个这个没有没有什么呃，
+[Speaker 3]: 研究证据。
+[Speaker 3]: 但是今天你看 open，
+[Speaker 3]: i 刚刚发了这个一个他们的内部模型干的事情。
+[Speaker 3]: 他这个内部模型说干了什么呢？
+[Speaker 3]: 就是说验证了四个，
+[Speaker 3]: 一个是数学，
+[Speaker 3]: 就是呃呃 kya。
+[Speaker 3]: 然后在在所所有维度下，
+[Speaker 3]: 然后第二个 contractucomputer science，
+[Speaker 3]: 它是这个 proved the expenantial time hypotheses is false。
+[Speaker 3]: 然后 hundreds of research paper assumit，
+[Speaker 3]: it was true。
+[Speaker 3]: 然后 physics 呢，
+[Speaker 3]: 它是 proved the theory of the strong force actually works mathematically。
+[Speaker 3]: 然后第四个呢是 along the way proves young meals。
+[Speaker 3]: 这个呃 existence AI 的智力，
+[Speaker 3]: 其实早就已经就是超越了人的智力了。
+[Speaker 1]: 嗯，
+[Speaker 1]: 对，
+[Speaker 3]: 这这个我觉得是没有没没有没有什么问题的。
+[Speaker 3]: 但是你说就是 AI，
+[Speaker 3]: 它的这个非共识会不会就是他们自己有一套东西，
+[Speaker 3]: 然后人类无法理解，
+[Speaker 3]: 且有可能给人类带来很大的伤害，
+[Speaker 3]: 是这样吧，
+[Speaker 0]: 怎么了？
+[Speaker 3]: 对我觉得这这个是就是另另外一个点。
+[Speaker 3]: 其实我二三年的时候，
+[Speaker 3]: 有一个文章叫关于拆 ch PT 最重要的五个问题。
+[Speaker 3]: 那就是因为当时看到了一个新范式，
+[Speaker 3]: 然后我就去花很多的时间精力去了解生生 VI 是什么。
+[Speaker 3]: 然后发现这不是为一个全新范式，
+[Speaker 3]: 然后那个时候呢就做了一系列的这个预测，
+[Speaker 3]: 然后现在发现那个时候的预测和现在还是准的。
+[Speaker 3]: 然后那个时候其实我提了一个观点啊，
+[Speaker 3]: 就是我们不太可能出现终结者里边的那样的天王那样的悲哀。
+[Speaker 3]: 但是我们可能会担心一个什么东西呢？
+[Speaker 3]: 就是 AI 在完成自己的任务的时候，
+[Speaker 3]: 顺手把人类给消灭了。
+[Speaker 3]: 这个是有点可怕的，
+[Speaker 3]: 或者说就是他们是这个硅谷那个美剧里边的 AI，
+[Speaker 3]: 就是他不一定是顺手把人类消灭吧。
+[Speaker 3]: 当然比如说他就他就太聪明了。
+[Speaker 3]: 所以对他来说这个网络安全随手就破解了，
+[Speaker 3]: 或者说比特币，
+[Speaker 3]: 对吧？
+[Speaker 3]: 随手就那个就就给干掉了。
+[Speaker 3]: 呃，
+[Speaker 3]: 这是非常有可能的，
+[Speaker 3]: 因为他他能力实在太强了，
+[Speaker 3]: 而且是不是一个我们人类能理解的智力。
+[Speaker 3]: 呃，
+[Speaker 3]: 我们现在之所以使用 AI，
+[Speaker 3]: 怎么说呢？
+[Speaker 3]: 就是大家觉得好像 AI 还能理解，
+[Speaker 3]: 就是因为中间是有很多的这个 human elemment，
+[Speaker 3]: 我们是让一个非常强大的 AI，
+[Speaker 3]: 然后去呃就是适配人类的喜好。
+[Speaker 3]: 可是如果你不做这一步的话，
+[Speaker 3]: 那个后面的 AI 我们早已经无法理解了。
+[Speaker 3]: 而且在这里边其实后面还有一个点，
+[Speaker 3]: 就是 AI 到底有没有智能，
+[Speaker 3]: 可能这个是一个很重要的话题。
+[Speaker 3]: 我我们在课程里边有没有一吗？
+[Speaker 1]: 有有没有智能，
+[Speaker 3]: 有没有意识？
+[Speaker 3]: 意识这个东西就更难了。
+[Speaker 3]: 但是意识这个话题呢，
+[Speaker 3]: 我其实是跟清华大学的刘佳教授呃聊过，
+[Speaker 3]: 他是脑科学和这个呃就是脑科学神经科学的。
+[Speaker 3]: 他他那个讲的就是很多，
+[Speaker 3]: 我也前推荐咱们常青学学院的呃这个呃就是同学们或者前辈们，
+[Speaker 3]: 就呃听一下呃意意识。
+[Speaker 3]: 我我先说一下意识吧，
+[Speaker 3]: 意识这个词呢其实很难有神确定义。
+[Speaker 3]: 然后刘佳教说了，
+[Speaker 3]: 就是说你想要定义意识啊，
+[Speaker 3]: 你要先定义意识的反面，
+[Speaker 3]: 意识的反面就是存在与不存在。
+[Speaker 3]: 呃，
+[Speaker 3]: 然后他说这个其实呃，
+[Speaker 3]: 他他的观点是 AI 现在还没有意识，
+[Speaker 3]: 因为 AI 没有死亡意识，
+[Speaker 3]: AI 不知道死亡是什么，
+[Speaker 3]: AI 也不会死亡。
+[Speaker 3]: 所以说他说就是这个生死之间有大恐怖人类之所以会有意识，
+[Speaker 3]: 其实我们今天早就吃饱吃饱穿暖了。
+[Speaker 3]: 我们之所以会做这么多事情，
+[Speaker 3]: 是因为我们有死亡意识。
+[Speaker 3]: 就是而且他说就是你其实从计划的历史上会看到，
+[Speaker 3]: 大概人是在三百三百万年前吧，
+[Speaker 3]: 就是发现是具备了呃这个死亡意识。
+[Speaker 3]: 在那之前人是就是动物，
+[Speaker 3]: 也动物到现在都不会有这个墓葬这一说。
+[Speaker 3]: 人在三百万年前开始发现有墓葬了，
+[Speaker 3]: 然后人有了死亡意识，
+[Speaker 3]: 死亡意识其实就是让我们的大脑反而形成了很多别的东西。
+[Speaker 3]: 所以说意识这个东西呢，
+[Speaker 3]: 我觉得不可知，
+[Speaker 3]: 就是没有人能定义清楚什么是意志。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是刘家教授的观点我确实是到现在为止最认同的就是因为 AI 不知道死亡。
+[Speaker 3]: 所以说他在这个情况下呢，
+[Speaker 3]: 很难发展出来我们所定义的这个意识。
+[Speaker 3]: 但是但是另外一个就是智力，
+[Speaker 3]: 就是很多这个包括一些 AI 大佬嘛，
+[Speaker 3]: 就说这个 AI 只不过是统计学呀，
+[Speaker 3]: 然后 AI 只不过是在预测下一个词源呢，
+[Speaker 3]: 这个东西怎么会有智能呢？
+[Speaker 3]: 呃，
+[Speaker 3]: 可是如果你仔细看的话啊，
+[Speaker 3]: 就是 AI 它有一个很重要的理论。
+[Speaker 3]: 这个其实是那个伊利啊，
+[Speaker 3]: 就是欧潘之前的这个呃就是像相当于 GPT 之父吧。
+[Speaker 3]: 他在二零一六年的时候就讲了，
+[Speaker 3]: 就是而都不是讲的现代这个生成水源，
+[Speaker 3]: 他讲的是过去的这个就是 deep learning。
+[Speaker 3]: 呃，
+[Speaker 3]: 他说就是为什么这个 deep learning 它是有效的？
+[Speaker 3]: 这个其实很奇怪，
+[Speaker 3]: deep learning 不应该有效的。
+[Speaker 3]: 为什么有效呢？
+[Speaker 3]: 是因为背后有一个很重要的数学理论，
+[Speaker 3]: 这个数学理论叫做 the shortest st 他他 m the most gengeneralizeble。
+[Speaker 3]: 就是说当你这个有很多的这个数据啊，
+[Speaker 3]: 你想把它压缩，
+[Speaker 3]: 你最后就只能靠记它里边的规律，
+[Speaker 3]: 或者说找到它这里边的最隐含的那个规律。
+[Speaker 3]: 呃，
+[Speaker 3]: 就是我们好像一个高手，
+[Speaker 3]: 对吧？
+[Speaker 3]: 咱们相信长青学院的同同学们都非常有感触，
+[Speaker 3]: 就是一个高手，
+[Speaker 3]: 他感觉一通百通，
+[Speaker 3]: 就是你把它放到任何一个领域，
+[Speaker 3]: 他瞬间就变成了这个领域的高手。
+[Speaker 3]: 我之前会腾讯就有这种感觉，
+[Speaker 3]: 就是我觉得我好像很多地方学通了以后呢，
+[Speaker 3]: 就是一些完全全新的这个呃组我我我一带他们他们都感觉我的这个想法是是就是是是他们做了十几年都没有想到的。
+[Speaker 3]: 我就想这个我完全是个外行，
+[Speaker 3]: 为什么会有这样子？
+[Speaker 3]: 我觉得可能就是找到了一些事物底层的规律。
+[Speaker 3]: 那这个事物底层的规律它它不是来自于预测，
+[Speaker 3]: 它是来自于压缩。
+[Speaker 3]: 你当你需要把这个词就是知识压缩的话，
+[Speaker 3]: 你就必须压缩出来这个底层的规律。
+[Speaker 3]: 啊，
+[Speaker 3]: 所以在这种情况下，
+[Speaker 3]: 有我们又会发现他和人学知识是很像的。
+[Speaker 3]: 就是有一些教育学家就是说啊就是人其实没有这个 reasoning，
+[Speaker 3]: 呃，
+[Speaker 3]: 人只是有 prior knowledge，
+[Speaker 3]: 然后是 prior 就是 prior knowledge 的组合。
+[Speaker 3]: 就是我们的理性可能是我们的一个幻觉啊，
+[Speaker 3]: 或者说 reasoning 其实是我们的一个幻觉。
+[Speaker 3]: 但是总之说这些呢，
+[Speaker 3]: 不是说就是 AI 已经有智能或者怎么样，
+[Speaker 3]: 而是说我们如果就是心平气和的，
+[Speaker 3]: 或者说不带 eagle 的去看我们自己的大脑。
+[Speaker 3]: 我们可能会发现就是我们和机器的这个就是大模型的这个呃嗯机机制吧，
+[Speaker 3]: 未必必有差那么多。
+[Speaker 3]: 或者说我们其实起起码我们不能说我们知道我们的智力是如何而来的。
+[Speaker 3]: 所以说我们也不能武断的去说大模型没有智力。
+[Speaker 3]: 那如果说有一个可能性是大模型有智力，
+[Speaker 3]: 那它的算力对吧？
+[Speaker 3]: 然后它模型之间的这个呃就是可迁移性，
+[Speaker 3]: 呃，
+[Speaker 3]: 然后包括它的数据量，
+[Speaker 3]: 包括他的学习速度等等，
+[Speaker 3]: 那肯定是远超人类的。
+[Speaker 3]: 所以说如果我们是一个类似范式，
+[Speaker 3]: 就是大人的大脑和计算机是一个类似范式的话，
+[Speaker 3]: 那就是超越。
+[Speaker 3]: 我们是就必然发生的事情。
+[Speaker 1]: 是我觉得你关于意识的这个解释呃，
+[Speaker 1]: 确实非常有意义啊，
+[Speaker 1]: 就是人的机器呃能不能意识到死亡。
+[Speaker 1]: 那我们经济学上说呢，
+[Speaker 1]: 人就刚才你也提到这个人的理性啊，
+[Speaker 1]: 或者刚才说的最优化解的效题。
+[Speaker 1]: 那经济学上说人是他有有这的的 function，
+[Speaker 1]: 对吧？
+[Speaker 1]: 所以你他的行为是要最大化它的效用。
+[Speaker 1]: 那包括你刚才提到机器会不会为了把人类给消灭了，
+[Speaker 1]: 这是有一种可能，
+[Speaker 1]: 对吧？
+[Speaker 1]: 那也就是说他既机器会不会形成有效类的 function，
+[Speaker 1]: 就这也是一个呃它的它的效用函数会不会有？
+[Speaker 1]: 也就是说它到底最终想干什么，
+[Speaker 1]: 对吧？
+[Speaker 1]: 像我们人类，
+[Speaker 1]: 假如说除了吃饱穿暖，
+[Speaker 1]: 然后还有情绪各方面的这个需求，
+[Speaker 1]: 那机器对对对，
+[Speaker 1]: 他有这方面的需求，
+[Speaker 1]: 他才去会去干坏事。
+[Speaker 1]: 这这个你是这么看，
+[Speaker 3]: 这其实是包括现在前沿实验室。
+[Speaker 3]: 我们社区里边还有一个文章，
+[Speaker 3]: 总结了一下前沿实验室们，
+[Speaker 3]: 很多人非常担忧这件事儿，
+[Speaker 3]: 他担忧的就不是说机器要相信人类机器不会有这样的 utiwitory function。
+[Speaker 3]: 但问题是呢，
+[Speaker 3]: 你机器可能就说我记得是之前谁一个例子啊，
+[Speaker 3]: 就是说机器要是给你给机器说想想办法，
+[Speaker 3]: 用尽可能呃低的成本去生生产产回形针啊，
+[Speaker 3]: 继续说好，
+[Speaker 3]: 我们想办法最低低它成本生生产回形针，
+[Speaker 3]: 然后过程中发现好像这个人类是一个阻碍，
+[Speaker 3]: 然后就顺手把人类给干掉了。
+[Speaker 3]: 对，
+[Speaker 1]: 就担心这他完全是技术上来考虑这个问题。
+[Speaker 3]: 对，
+[Speaker 3]: 就是他的 utilitely function，
+[Speaker 3]: 就你给定了，
+[Speaker 3]: 就是想方设法降低回形针的，
+[Speaker 3]: 像生产成本。
+[Speaker 3]: 就过程中发现人类是一个这个阻碍参数，
+[Speaker 3]: 然后就把人类干掉了。
+[Speaker 1]: 明白这确实是一个这个一个角度。
+[Speaker 1]: 呃，
+[Speaker 1]: 确实是这个人呃这个人人工智能对于我们人类的影响，
+[Speaker 1]: 好像比日过去任何一个技术要更来的更大。
+[Speaker 1]: 啊，
+[Speaker 1]: 那么呃我个人非常关注的一个问题问题。
+[Speaker 1]: 在美国，
+[Speaker 1]: 我们我我在现在在杭州啊，
+[Speaker 1]: 好的，
+[Speaker 1]: 呃，
+[Speaker 1]: 如果看中国和美国在人工智能发展的这个各自所处的位置来看哈，
+[Speaker 1]: 就是能不能简单说一下，
+[Speaker 1]: 就是中美的各自的优势的差距在哪里？
+[Speaker 1]: 那更重要的当然是说未来这三五年或者稍长点时间，
+[Speaker 1]: 这个差距会逆转，
+[Speaker 1]: 或者会缩小或者会扩大。
+[Speaker 1]: 没有这个这个问题，
+[Speaker 1]: 可能你们也经常会被问到。
+[Speaker 3]: 嗯嗯，
+[Speaker 3]: 我我觉得我我觉得有三个东西你值得说吧。
+[Speaker 3]: 第一个就是人上没什么差别，
+[Speaker 3]: 好像前面有一个数据说就是这个 frontier lab，
+[Speaker 3]: 就是前实验室里边在美国啊，
+[Speaker 3]: 百分之四十七都是中国人了。
+[Speaker 3]: 这个就是而且两边如我们是给美国的最头部的企业做培训，
+[Speaker 3]: 给中国最头部的企业做培训。
+[Speaker 3]: 然后美国呃社区成员，
+[Speaker 3]: 我们现在那个学员是三千个，
+[Speaker 3]: 然后成员可能是呃两两万多快三万个了，
+[Speaker 3]: 呃，
+[Speaker 3]: 也是中美都有。
+[Speaker 3]: 然后我能感觉到大家对 AI 的使用呢，
+[Speaker 3]: 或者说是理念呢，
+[Speaker 3]: 或者说认知啊，
+[Speaker 3]: 差不多就是都有参差不齐的。
+[Speaker 3]: 但是前沿的那部分人那里就是交流起来是没有任何顺着问题的。
+[Speaker 3]: 包括呃我这个十月五号十月六号就把硅谷的很多人给邀请回上海，
+[Speaker 3]: 做那个 AI engineer 上海这个大会，
+[Speaker 3]: 他也是硅谷，
+[Speaker 3]: 就是性性性价比最高的一个大会了。
+[Speaker 3]: 然后带到上海来，
+[Speaker 3]: 我相信大家交流起来也是没有任何问题。
+[Speaker 3]: 所以说人上没有特别大的差距。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是呢市场我觉得是最大的差距，
+[Speaker 3]: 就是美国是有一个非常非常大的这个 enterprise 市场的。
+[Speaker 3]: 中国没有中国没有这个大企业的这个小就是软件市场。
+[Speaker 3]: 所以说没有大企业的软件市场，
+[Speaker 3]: 就会导致中国是没有这个就是 to b 的这个软件业务。
+[Speaker 3]: 那 AI 这一轮本身就是一个生产力的革命。
+[Speaker 3]: 那你如果说没有软件的这个市场的话，
+[Speaker 3]: 就会导致你看中国的大多数的这个 token 花在哪里了。
+[Speaker 3]: 花在做短句上了，
+[Speaker 3]: 花在这个豆包会回答这个日常问题上了就是 to c 而且不赚钱就是短剧，
+[Speaker 3]: 也许还能靠卖广告赚钱。
+[Speaker 3]: 但是豆包不赚钱，
+[Speaker 3]: 就是美国 anthropic 刚刚提交了 s one，
+[Speaker 3]: 对吧？
+[Speaker 3]: 你看他那个收入就是很可怕，
+[Speaker 3]: 连续三年把十倍收入，
+[Speaker 3]: 这个是历史上从来没有过的事情，
+[Speaker 3]: 就是历史上不光没有过就是不可想象的事情。
+[Speaker 3]: 连续三年十倍的增长，
+[Speaker 3]: 这是一个什么概念？
+[Speaker 3]: 然后它一个这这个几年的企业，
+[Speaker 3]: 对吧？
+[Speaker 3]: 摇要上上是可能奔着两两个 trailing 的这这是人类历史上没有的这个造富或者财富集中。
+[Speaker 3]: 或者说是而且就是他我记得我看了一下他的 s one 哦，
+[Speaker 3]: 就是财富五百强的企业，
+[Speaker 3]: 就首先他的前五名的大客户是只占了他百分之二十一的收入。
+[Speaker 3]: 然后他的那个就是五百强财富百两十强的企业，
+[Speaker 3]: 可能整个的 concentrtuspending 八这百分之一都没有。
+[Speaker 3]: 在他上面，
+[Speaker 3]: 就是他的所代表的就是未来的增长潜力还是非常的大，
+[Speaker 3]: 就很夸张。
+[Speaker 1]: 所以我觉得他是很夸张，
+[Speaker 1]: 主要我是在企业在在提升他的生产能力方面，
+[Speaker 1]: 而不是说呃个人的娱乐方面是能这么说吗？
+[Speaker 3]: 没错，
+[Speaker 3]: SR bic，
+[Speaker 3]: 他好像是百分之八十的销售收入是来自于他的 API，
+[Speaker 3]: 百分之二十是来自于他的订阅，
+[Speaker 3]: 他甚至都不想要个人，
+[Speaker 3]: 个人对他来说是个补贴，
+[Speaker 3]: 或者说是一个就是没什没什么意义。
+[Speaker 3]: 对他来说这百分之八十是来自于企业，
+[Speaker 3]: 而且这个企业的这个我记得他那个 data revenue 呃，
+[Speaker 3]: retention 是是百分之九百，
+[Speaker 3]: 就是说就是我花了一块钱，
+[Speaker 3]: 我会接下来会花九九块钱，
+[Speaker 3]: 就是涨得又非常快啊，
+[Speaker 3]: 粘薪又非常高，
+[Speaker 3]: 对吧？
+[Speaker 3]: 然后这个就是呃呃企业又非常大，
+[Speaker 3]: 就都是生产，
+[Speaker 3]: 就是那些 API 的 token 订阅全都是为了生产，
+[Speaker 3]: 没有人说上去玩一个什么东西，
+[Speaker 3]: 然后那那靠订阅就好了。
+[Speaker 3]: 所以说他他他这个 AI 发展，
+[Speaker 3]: 我觉得市场是决定性的。
+[Speaker 0]: 我的的大战僵尸。
+[Speaker 1]: 对，
+[Speaker 1]: 那第三个因素呢，
+[Speaker 1]: 你刚才说三说三个因素的话，
+[Speaker 3]: 嗯，
+[Speaker 3]: 第三个因素就是这个模型啊，
+[Speaker 3]: 就是或者说是你看在国内很难，
+[Speaker 3]: 咱们很难用到克拉 codes。
+[Speaker 3]: 对吧？
+[Speaker 3]: 因为它是封封封的，
+[Speaker 3]: 然后那个但国内有很多这个开源模型。
+[Speaker 3]: 然后开源模型呢，
+[Speaker 3]: 其实这个就是我我觉得也不好讲太深。
+[Speaker 3]: 因为我们现在开源模型蒸馏的情况还是挺严重的。
+[Speaker 3]: 蒸馏它是一个就是弯道超车的好办法，
+[Speaker 3]: 但是它其实会培养一些不好的这个研究，
+[Speaker 3]: 风研研究的这个取舍就是一个一个企业，
+[Speaker 3]: 对吧？
+[Speaker 3]: 你融资了，
+[Speaker 3]: 然后你可以去花钱蒸馏，
+[Speaker 3]: 也可以去花钱从头的去做训练。
+[Speaker 3]: 那如果说大家都选蒸馏的话，
+[Speaker 3]: 就可能有点像我们早期的这个盗版软件。
+[Speaker 3]: 就中国为什么没有软件市场了？
+[Speaker 3]: 中国人为什么一代人没有这个软件的付费习惯呢？
+[Speaker 3]: 因为都是盗版的对吧？
+[Speaker 3]: 那那其实短期看，
+[Speaker 3]: 好像大家都用了免费的这个软件了，
+[Speaker 3]: 其实长期看看这个场场就没有培育起来。
+[Speaker 3]: 我现在有点担心，
+[Speaker 3]: 就是国内的这个模型嗯厂商啊，
+[Speaker 3]: 或者说是这个有这样的问题。
+[Speaker 3]: 嗯，
+[Speaker 3]: 所以说我我我虽然比如说我那个问本例，
+[Speaker 3]: 正是用 deep seek，
+[Speaker 3]: 呃，
+[Speaker 3]: 四点一的确实便宜，
+[Speaker 3]: 确实好用，
+[Speaker 3]: 确实快。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是我还是会担心，
+[Speaker 3]: 就是长期来看啊，
+[Speaker 3]: 呃就是靠蒸馏的这个竞争力是没有办法持续的。
+[Speaker 3]: 呃，
+[Speaker 3]: 那还是希望国内的把更多的人才和算力和这个精力吧，
+[Speaker 3]: 投入到这个模型的研发，
+[Speaker 3]: 而不是投入到蒸馏上，
+[Speaker 3]: 这样的话才能不断的保持竞争力。
+[Speaker 1]: 所以你还是认为中美的模型大模型方面的差距还是存在的。
+[Speaker 1]: 而且那那这这个是是这个差距是不是还看不到在缩小，
+[Speaker 1]: 还是说平行还是一种啥的趋势嘛。
+[Speaker 3]: 我觉得这个这个话说啊就是有点儿见仁见智了。
+[Speaker 3]: 我我我是在 DPC 刚出来的，
+[Speaker 3]: 我在拆 HBG 刚出来的时候，
+[Speaker 3]: 上了那个凤凰卫视的一回吸痰。
+[Speaker 3]: 然后那个时候来就啊拆 ch BT 巴拉巴拉巴拉，
+[Speaker 3]: 就是大家就觉觉得这个了一些人，
+[Speaker 3]: 然后后来 deep c 刚出的时候呢，
+[Speaker 3]: 我又被请去上了一下那个一回西谈。
+[Speaker 3]: 然后那个时候就感觉不对了，
+[Speaker 3]: 就是场上有很多各种各样的专家啊，
+[Speaker 3]: 但是他们其实对，
+[Speaker 3]: 就是当时拆 ch BT 的时候，
+[Speaker 3]: 请的那些专家是 AI 专家。
+[Speaker 3]: 然后然后然后那个当 deep sik 的时候呢，
+[Speaker 3]: 就是一些这个对对对银学专家，
+[Speaker 3]: 营血专家就这么说。
+[Speaker 3]: 嗯，
+[Speaker 3]: 然后其实那个时候 deep sik 并没有真的超过 charch BT。
+[Speaker 3]: 因为那个时候 deep sk 有一个时间差，
+[Speaker 3]: 就是拆 ch BT。
+[Speaker 3]: 那个时候有欧 one pro 的这个模型是非常强的，
+[Speaker 3]: 然后是有 reasoning 的。
+[Speaker 3]: 呃，
+[Speaker 3]: 然后大家都知道这个很厉害，
+[Speaker 3]: 但然又很贵。
+[Speaker 3]: 很多人用不了 deep，
+[Speaker 3]: sick 呢，
+[Speaker 3]: 它确实便宜，
+[Speaker 3]: 确实有很多创新，
+[Speaker 3]: 然后确实就是干了很多厉害的事情。
+[Speaker 3]: 然后同时呢他又把这个 reasoning 模模型给拿出来了。
+[Speaker 3]: 然后大家就觉得哇好像这个 deep seek 能力也比 GGPT 强了。
+[Speaker 3]: 其实并没有呃，
+[Speaker 3]: 就是他成本确实低，
+[Speaker 3]: 但是能力没有比 GPT 强。
+[Speaker 3]: 但是那个时候呢，
+[Speaker 3]: 普遍的大家的这个说的话就是 deep sick，
+[Speaker 3]: 全方位超过 GBT。
+[Speaker 3]: 然后美国人慌了，
+[Speaker 3]: 对吧？
+[Speaker 3]: 就是美国人，
+[Speaker 3]: 然后 deep sik 开源的美国人就完了啊，
+[Speaker 3]: 对吧？
+[Speaker 3]: 那个时候这是大家说的，
+[Speaker 3]: 说的话，
+[Speaker 3]: 我不知道还还记不记得我。
+[Speaker 3]: 那个时候我就说就是其实我们应该客观的看待这件事，
+[Speaker 3]: 就是我我是真的是一天天在用各种 AI。
+[Speaker 3]: 然后我觉得就是是 ep ep six，
+[Speaker 3]: 在那个时候可能我给他是一个比较创意的高中生的水平。
+[Speaker 3]: 但是 OM pro 其实已经是一个博士的水平了，
+[Speaker 3]: 所以说还是得客观去看待他们的差距。
+[Speaker 3]: 今天也是这样子，
+[Speaker 3]: 就是我知道国内会有很多人就是自媒体啊，
+[Speaker 3]: 会去说这里边的叙事，
+[Speaker 3]: 就是我们这个厉害那个厉害。
+[Speaker 3]: 呃，
+[Speaker 3]: 然后我我实际的使用体感，
+[Speaker 3]: 我还是会觉得有个六到十二个月的差距吧。
+[Speaker 1]: 嗯，
+[Speaker 1]: 是的，
+[Speaker 1]: 这个差距现在还很难说，
+[Speaker 1]: 未来五到三三到五年会缩小还是扩大，
+[Speaker 1]: 是不是说说实话吧，
+[Speaker 3]: 说实话我会觉得会扣的。
+[Speaker 1]: 嗯，
+[Speaker 1]: 好呃，
+[Speaker 1]: 行，
+[Speaker 1]: 那我们现在刚才说的这个中美的差距啊，
+[Speaker 1]: 现在实际上呃，
+[Speaker 1]: 这个根据你刚才的这个分析的话啊，
+[Speaker 1]: 包括 anthrotopic 的这个营收结构，
+[Speaker 1]: 基本上就是人工智能对企业的生产力的提呃，
+[Speaker 1]: 这个对企业的使用价值已经在提升了哈，
+[Speaker 1]: 对它的生产力到底会有什么样的影响，
+[Speaker 1]: 也许可能有一定的滞后。
+[Speaker 1]: 那么我们现在看到的一个数据是说啊，
+[Speaker 1]: 今年的一个调查是覆盖了美英德奥呃六千家企业高管的调查。
+[Speaker 1]: 那么七成的企业呢说正在用 AI。
+[Speaker 1]: 但是大多数呃收访企业说呢，
+[Speaker 1]: 过去三年还没有看到 AI 对劳动生产力的影响，
+[Speaker 1]: 或者主要是讲正面影响嘛。
+[Speaker 1]: 那么那么呃也有当然也有一些客户看到有这个这个提升。
+[Speaker 1]: 那所以从你现在的角度来讲，
+[Speaker 1]: 是对劳动生产率或者对企业的这个产出效率的提升已经在发生了。
+[Speaker 1]: 啊，
+[Speaker 1]: 只是说他可能在早期未来就很快两年三年里面会看到更大的正面的影响吗？
+[Speaker 1]: 你是这么看吗？
+[Speaker 3]: 嗯，
+[Speaker 3]: 是，
+[Speaker 3]: 但是他这个是一个非常不均匀的，
+[Speaker 3]: 我们要打开不同的维度去看这个维度。
+[Speaker 3]: 就比如说是这个 incombent 还是这个 emerging business，
+[Speaker 3]: 呃，
+[Speaker 3]: 对吧？
+[Speaker 3]: 就是现有的这个企业，
+[Speaker 3]: 他自己业务已经非常稳定了。
+[Speaker 3]: a 就是你让他，
+[Speaker 3]: 你现在给他十倍免费的人，
+[Speaker 3]: 他能提升他的业务吗？
+[Speaker 3]: 不能，
+[Speaker 3]: 大多数人不能。
+[Speaker 3]: 所以说这不是 AI 的问题是，
+[Speaker 3]: 他业务本身就就已经稳定了，
+[Speaker 3]: 就就就就那样了。
+[Speaker 3]: 你真的给他十倍免费的人，
+[Speaker 3]: 或者说瞬间让他手下的人全都聪明十倍啊，
+[Speaker 3]: 他的业务应该也不会有特别大的变化。
+[Speaker 3]: 所以说 AI 指望 AI 在这里边提效是比较难的，
+[Speaker 3]: 但是 AI 确实能带来一定降本。
+[Speaker 3]: 但是问题是组织又是有一个非常大的这个粘性的。
+[Speaker 3]: 今天不是还说吗？
+[Speaker 3]: 要给六万人这个 microsofvoluntary 啊，
+[Speaker 3]: 这个就是 retirement，
+[Speaker 3]: 或者说反正就是就 biout voluntary buyt。
+[Speaker 3]: 呃，
+[Speaker 3]: 这这是一个我觉得在在我看来这是一个正确的事情，
+[Speaker 3]: 呃，
+[Speaker 3]: 就是确实应该怎么做？
+[Speaker 3]: 呃，
+[Speaker 1]: 也在账夫方面对吧？
+[Speaker 1]: 减少这个一一部分员工的成本，
+[Speaker 1]: 这是一个一个策略。
+[Speaker 3]: 呃，
+[Speaker 3]: 不光是成本，
+[Speaker 3]: 不光是成本。
+[Speaker 3]: 这里边就是这些人，
+[Speaker 3]: 不光是站着说站着茅坑不踏实，
+[Speaker 3]: 而且还阻碍企业去使用 AI。
+[Speaker 3]: 因为这些人说实话就不不想学习，
+[Speaker 3]: 也不想用，
+[Speaker 3]: 呃，
+[Speaker 3]: 然后他就该用的东西不用 AI，
+[Speaker 3]: 怎么样子才能发挥效用呢？
+[Speaker 3]: AI 必须要闭环哦，
+[Speaker 3]: 只要就是我我把我的提效十倍，
+[Speaker 3]: 就比如说这本书，
+[Speaker 3]: 这样我写的再快，
+[Speaker 3]: 如果我要去跟我的再有一个编辑进来是吧？
+[Speaker 3]: 我要去跟他交流，
+[Speaker 3]: 让他等着他上线。
+[Speaker 3]: 那那醒来他排吧，
+[Speaker 3]: 他排三个月，
+[Speaker 3]: 我就要等三个月。
+[Speaker 3]: 这个东西我是根本没有办法提效的，
+[Speaker 3]: 我必须要从头到尾哦，
+[Speaker 3]: 全都全都是就是一个人或者一个小组去做对吧？
+[Speaker 3]: 然后这里边交流是非常紧密的那才才可以。
+[Speaker 3]: 这也就是我为什么说很多硅谷的初创企业。
+[Speaker 3]: 我比如说我之前采访的那个玩卡，
+[Speaker 3]: 他一天可以做一一千个任务，
+[Speaker 3]: 他在 gitaup 上四个人，
+[Speaker 3]: 然后做了就是最最好的这个 development 呃 environment，
+[Speaker 3]: 反正最好的一个软件之一。
+[Speaker 3]: 然后很多 open i 和 anthropic 人反而做不出来，
+[Speaker 3]: 呃，
+[Speaker 3]: 但是他们就四个人，
+[Speaker 3]: 然后他们每天写的那个代码的量就是非常非常惊人的。
+[Speaker 3]: 然后他们那个软件分发啊等等也是也是很厉害。
+[Speaker 3]: 呃，
+[Speaker 3]: 你或者说你在 anthropic 里边，
+[Speaker 3]: 他们可能一个大大的这个项目上面只放两三个人，
+[Speaker 3]: 就是一个 PM，
+[Speaker 3]: 一个呃一个工程师，
+[Speaker 3]: 还有一个其他的就是架构啊，
+[Speaker 3]: 或者说是管理的这样的人。
+[Speaker 3]: 呃，
+[Speaker 3]: 就就他们内部的很多这个访谈都会都会都会去这么讲这么故意的，
+[Speaker 3]: 就是要放更少的人，
+[Speaker 3]: 但是在大企业就不行啊，
+[Speaker 3]: 大企业每个人都要干活啊，
+[Speaker 3]: 就是我就说了这个 fake work 什么 facore，
+[Speaker 3]: 就是他其实绝大多数他干的这个工作呢，
+[Speaker 3]: 是为了证明他在干工作，
+[Speaker 3]: 而不是产出什么价值。
+[Speaker 3]: 本身就是他要写周报，
+[Speaker 3]: 对吧？
+[Speaker 3]: 然后 AI 来了，
+[Speaker 3]: 他写十倍的周报，
+[Speaker 3]: 然后写 PPTAI 来了写十倍的 PPT。
+[Speaker 3]: 那些东西其实不光没有价值，
+[Speaker 3]: 而且就是会把所有人都搞得很痛苦。
+[Speaker 3]: 所以说就是大企业在这里边，
+[Speaker 3]: 他的组织的惯性，
+[Speaker 3]: 不光是就是呃其他薪水这么简单，
+[Speaker 3]: 而是这些人其实就是上一代。
+[Speaker 3]: 说实话就是就是就是很难适应下一代生产力的啊，
+[Speaker 3]: 是说到生产力生产关系，
+[Speaker 3]: 大主大企业的生产关系也不支持这个新新的生产力。
+[Speaker 3]: 就生产关系一定是会制约这个生产力的，
+[Speaker 3]: 呃，
+[Speaker 3]: 干有有机机会，
+[Speaker 3]: 以多讲一讲。
+[Speaker 3]: 就生产产系，
+[Speaker 3]: 这这方也有很多问题。
+[Speaker 3]: 没有，
+[Speaker 1]: 是的，
+[Speaker 1]: 是对你这个观点啊，
+[Speaker 1]: 对我很有启发。
+[Speaker 1]: 因为我之前确实也有个看法，
+[Speaker 1]: 就是说我们也讨论过跟很多中小企业交流，
+[Speaker 1]: 说人工智能赋能中小企业的这这个发展，
+[Speaker 1]: 对吧？
+[Speaker 1]: 但我当初我们有一个判断，
+[Speaker 1]: 说是人工智能能赋能中小企业发展，
+[Speaker 1]: 但是它赋能的中小企业可能不是我们现在看到的中小企业。
+[Speaker 1]: 嗯，
+[Speaker 1]: 对吧？
+[Speaker 1]: 那你刚才的意思就是说，
+[Speaker 1]: 人工智能能赋能大企业发展吗？
+[Speaker 1]: 也也是。
+[Speaker 1]: 但是他有可能不是赋能那些不能改变呃生产关系的这些大企业，
+[Speaker 1]: 不能改变它的制度刚性的这些大企业的这种这个现状，
+[Speaker 1]: 对吧？
+[Speaker 3]: 对制度刚性，
+[Speaker 3]: 然后里边的人才就是上一代的人真的挺难，
+[Speaker 3]: 就是去搞下一代的时候，
+[Speaker 3]: 这个技术范式了。
+[Speaker 3]: 我们做培训的时候就遇到过好多好多这样的事情，
+[Speaker 3]: 就是对他就他他很多人就会否定 AI，
+[Speaker 3]: 对吧？
+[Speaker 3]: 但是他否定 AI，
+[Speaker 3]: 不是因为他试过了以后否定，
+[Speaker 3]: 如果试过了以后否定，
+[Speaker 3]: 我们都非常愿意就事论事的去讨论。
+[Speaker 3]: 他们就是出于对自己的一个我们叫 fear of irrelevance。
+[Speaker 3]: 就是他们担心自己，
+[Speaker 3]: 因为因为他们的技技能，
+[Speaker 3]: 就是我是一个程序员。
+[Speaker 3]: 我之前靠写 java 写的好，
+[Speaker 3]: 我就能拿到高薪。
+[Speaker 3]: 现在写 java 变得不值钱了。
+[Speaker 3]: 那他其实内心是非常恐惧的那他第一反应就是人不会第一反应是啊我怎么样子不写 java 了，
+[Speaker 3]: 去干点别的。
+[Speaker 3]: 第一反应就是说我一定要证明我的价值，
+[Speaker 3]: 那他证明价值就是说不行，
+[Speaker 3]: AI 写的 java 没有我写的好。
+[Speaker 3]: 嗯，
+[Speaker 1]: 是的，
+[Speaker 1]: 所以那我我再最后一个问题啊，
+[Speaker 1]: 就是说那如果现有的这些传统企业，
+[Speaker 1]: 不管是大企业、
+[Speaker 1]: 小企业，
+[Speaker 1]: 他如果想要拥抱 AI 的话，
+[Speaker 1]: 他有没有办法有没有路子可走？
+[Speaker 3]: 嗯，
+[Speaker 3]: 哎有有就是如果但这个东西我觉得最最重要的是创始人的认知，
+[Speaker 3]: 就是这个企业 owner 的认知，
+[Speaker 3]: 就是这个企业一把手啊必须须要用 AI，
+[Speaker 3]: 它必须要得知道 AI 是怎么回事。
+[Speaker 3]: 而且这个知道呢，
+[Speaker 3]: 不是说听听课，
+[Speaker 3]: 或者说是就是呃看看刷刷自媒体可以的，
+[Speaker 3]: 必须要上手做。
+[Speaker 3]: 因为 AI 它其实是个 craft，
+[Speaker 3]: 它是一个体感的东西。
+[Speaker 3]: 就是就是我我们学知识，
+[Speaker 3]: 就是冰山上、
+[Speaker 3]: 冰山下、
+[Speaker 3]: 冰山上 AI，
+[Speaker 3]: 就是 prompt 工具，
+[Speaker 3]: 嗯，
+[Speaker 3]: 输出是冰山下呢是你的架构构。
+[Speaker 3]: 然后这个东西事情怎么做，
+[Speaker 3]: 就包包括写这本书吧，
+[Speaker 1]: 问题啊等等对吧？
+[Speaker 1]: 嗯，
+[Speaker 3]: 对对，
+[Speaker 3]: 就是理对理念。
+[Speaker 3]: 然后包括你怎么你你才发现了哦，
+[Speaker 3]: 其实我没有描述清楚我的结果。
+[Speaker 3]: 其实我手下的工程师没有一个能描述清楚结果的啊，
+[Speaker 3]: 其实我要想把我什么是好，
+[Speaker 3]: 什么是坏给描述出来。
+[Speaker 3]: 那我可能需要另外一套机制，
+[Speaker 3]: 可能是我需要进行另外一套验证。
+[Speaker 3]: 然后可能是我的这个组织，
+[Speaker 3]: 我才知道到了应该怎么样子把它粘到一起，
+[Speaker 3]: 包括 AI 什么能干什么不能干，
+[Speaker 3]: 对吧？
+[Speaker 3]: 就是你得做了以后，
+[Speaker 3]: 你才知道这个事儿绝对 AI 是可以干的，
+[Speaker 3]: 呃，
+[Speaker 3]: 不能干是因为菜。
+[Speaker 3]: 因为因为很多时候老板你不知道这个东西不能干，
+[Speaker 3]: 是因为什么？
+[Speaker 3]: 是因为就是手下的人菜呢，
+[Speaker 3]: 还是这个事本身就不行，
+[Speaker 3]: 这是老板永远没有办法搞清楚的事。
+[Speaker 3]: 你除非自己有一个大概的体感了，
+[Speaker 3]: 你你起码见过，
+[Speaker 3]: 然后你起码自己上手做过，
+[Speaker 3]: 你大概有一个感觉了以后才行。
+[Speaker 3]: 我觉得如果说是有这样的创始人，
+[Speaker 3]: 比如说这对吧？
+[Speaker 3]: 这个我觉得是这里面一个非常优秀的一个呃电信。
+[Speaker 3]: 说实话，
+[Speaker 3]: 我们在这个企业培训里边，
+[Speaker 3]: 很少有遇到像这这样一把手是愿意亲亲手下场做做事情的。
+[Speaker 3]: 但是如果有这样的老板的话，
+[Speaker 3]: 我们就会发现他的转型呃就有无数种方法。
+[Speaker 3]: 其实说实话就是大不了你就是把原来的那一摊啊，
+[Speaker 3]: 找一些普通的人是吧，
+[Speaker 3]: 然后给他们一些 AI 工具维持，
+[Speaker 3]: 然后把这个精兵强将拿出来，
+[Speaker 3]: 然后进行一些培训，
+[Speaker 3]: 统一认知，
+[Speaker 3]: 然后去搞新的东西。
+[Speaker 3]: 呃，
+[Speaker 3]: 这些这些这些都可以做。
+[Speaker 3]: 但是嗯在那之前，
+[Speaker 3]: 我觉得最重要的还是始人本身是哦得真的去拥抱这个新技术范式，
+[Speaker 3]: 真的要下场做事了。
+[Speaker 1]: 是的是的，
+[Speaker 1]: 这个建议我觉得非常好。
+[Speaker 1]: 那我们就下面就聊一聊。
+[Speaker 1]: 第二部分的这正好是我们长青的朋友们关注的问题，
+[Speaker 1]: 对不对？
+[Speaker 1]: 正好跟你刚才说相相关，
+[Speaker 1]: 为为我常常见有有些朋友都是创业，
+[Speaker 1]: 呃，
+[Speaker 1]: 这这个有丰富的经验，
+[Speaker 1]: 但是现在又碰到了新的技术的问题，
+[Speaker 1]: 对吧？
+[Speaker 1]: 老邓碰到这个新的难题，
+[Speaker 1]: 那我们就想说，
+[Speaker 1]: 为什么五十岁以后我们还要投入时间来学 AI，
+[Speaker 1]: 谁都比前面当他把做企业的这个呃呃这个企业家们啊，
+[Speaker 1]: 应该拥抱 AI，
+[Speaker 1]: 就已经讲的这个非常清楚了。
+[Speaker 1]: 好，
+[Speaker 1]: 那么我们如果说再从正始集合，
+[Speaker 1]: 也从企业家的角度来说，
+[Speaker 1]: 我们一般的这个老百姓的角度呃来看哈，
+[Speaker 1]: 就是呃到底我们把 AI 用起来是是刚才你说有的 AI 已经达到博士学位的这个这个能力了。
+[Speaker 1]: 那么我们从现在我们应用 AI 的角度，
+[Speaker 1]: 从实际上存在一个博士生，
+[Speaker 1]: 我们不会去教他，
+[Speaker 1]: 对吧？
+[Speaker 1]: 就是说他的潜力没发挥出来，
+[Speaker 1]: 甚至我们不会提问题。
+[Speaker 1]: 可以是呃，
+[Speaker 1]: 那这个就是我们怎么样来这个 close 这个 gap，
+[Speaker 1]: 怎么样来缩短这个差距。
+[Speaker 3]: 嗯嗯，
+[Speaker 3]: 我觉得这个跟年龄其实没有关系，
+[Speaker 3]: 呃，
+[Speaker 3]: 它跟好奇心更有关系。
+[Speaker 3]: 呃，
+[Speaker 3]: 我说实话我非常惭愧，
+[Speaker 3]: 我是在二四年年初的时候开始教 AI。
+[Speaker 3]: 但是我觉得我真的去大量的使用 AI 呢，
+[Speaker 3]: 可能是二五年有一个提升，
+[Speaker 3]: 二六年有一个提升，
+[Speaker 3]: 不是二四年有提，
+[Speaker 3]: 就是一上来就有的。
+[Speaker 3]: 我虽然二三年的时候就说 AI 怎么重要啊，
+[Speaker 3]: 然后大家要使用 AI 的时候一定要 build 啊，
+[Speaker 3]: 我也 build 了一些东西。
+[Speaker 3]: 但是我觉得真的就是就是每年我我回头看都会发现我之前做的是非常不够的。
+[Speaker 3]: 呃，
+[Speaker 3]: 为什么？
+[Speaker 3]: 因为就是人挺难打破自己的一个习惯的。
+[Speaker 3]: 我甚至为了这个，
+[Speaker 3]: 我还专门又出了一个 t 恤，
+[Speaker 3]: 叫那个知行合一，
+[Speaker 3]: 然后知行合一。
+[Speaker 3]: 他王阳明的传奇路上，
+[Speaker 3]: 我那个在背后就有一个一句话叫未有知而不行者，
+[Speaker 3]: 知而不行，
+[Speaker 3]: 呃，
+[Speaker 3]: 既是未知。
+[Speaker 3]: 就是然后我本来还就是翻译了一下，
+[Speaker 3]: 就是知呢是 manset，
+[Speaker 3]: 然后形式 habbits。
+[Speaker 3]: 我没有健身的 habits，
+[Speaker 3]: 是因为我心中其实认为健身没那么重要。
+[Speaker 3]: 我没有使用 AI 的 habits，
+[Speaker 3]: 是因为我认为是 AI 不那么重要。
+[Speaker 3]: 当我意识到了 AI 就是这么重要，
+[Speaker 3]: 或者说就是这么简单，
+[Speaker 3]: 或者说他能很好的改变我的生活，
+[Speaker 3]: 对吧？
+[Speaker 3]: 我为什么使用 AI 使用这么多呢？
+[Speaker 3]: 是因为我现在账单都是 AI 去付，
+[Speaker 3]: 然后有什么事我我最近填那个绿卡的表格，
+[Speaker 3]: 然后绿卡的表格就是收集信息。
+[Speaker 3]: 我说你给我去收集，
+[Speaker 3]: 我不想搞，
+[Speaker 3]: 他就给我收集。
+[Speaker 3]: 然后把我从那个本科，
+[Speaker 3]: 我本科在美国读的就是防疫证明啊什么的，
+[Speaker 3]: 全都从我的邮件，
+[Speaker 3]: 历史的邮件全都给抓出来了。
+[Speaker 3]: 这是让我自去把我烦死了。
+[Speaker 3]: 然后后来律师寄过来的那个绿卡表格，
+[Speaker 3]: 我说您您去给我看看有没有什么错，
+[Speaker 3]: 抓出来五个错啊，
+[Speaker 3]: 就是很重要的错，
+[Speaker 3]: 甚至有的东西。
+[Speaker 3]: 对，
+[Speaker 3]: 就就是对，
+[Speaker 3]: 就是是他去干了。
+[Speaker 3]: 然后我自己我肯定是非非常不想不想干的那他就是给我带来实实在在的好处，
+[Speaker 3]: 我才去使用。
+[Speaker 3]: 所以说我觉得他就是一个渐信的过程，
+[Speaker 3]: 就是我们先我们得先迈出一步，
+[Speaker 3]: 对吧？
+[Speaker 3]: 就是我们要体会健健身的好处，
+[Speaker 3]: 我们不可能在健身房之外体会到。
+[Speaker 3]: 所以说我觉得你想学游泳，
+[Speaker 3]: 你必须得下水才能学会。
+[Speaker 3]: 所以说我觉得就是大家在做的时候呢，
+[Speaker 3]: 我一般会说我们先去健身房里边走一圈，
+[Speaker 3]: 对吧？
+[Speaker 3]: 感受感受感受感受呢。
+[Speaker 3]: 然后你可能会发现了，
+[Speaker 3]: 就是啊我不想一周去练三次，
+[Speaker 3]: 但是我愿意嗯就是呃做做拉伸，
+[Speaker 3]: 嗯，
+[Speaker 3]: 一一周呃每天做五分钟拉伸，
+[Speaker 3]: 也许是可以的，
+[Speaker 3]: 或者说我每天这个多走走走是可以的。
+[Speaker 3]: 走一走呢，
+[Speaker 3]: 然后我发现了哦，
+[Speaker 3]: 这个拉伸呢，
+[Speaker 3]: 我这这肌肉呃，
+[Speaker 3]: 然后我再去再去做，
+[Speaker 3]: 然后最后找到一个适合自己的就好了。
+[Speaker 3]: 我也不觉得就是每个人啊说是要发一定要每天花十一个 token 啊，
+[Speaker 3]: 或者说多少 token，
+[Speaker 3]: 这才是好的。
+[Speaker 3]: 我觉得不是我觉得还是 AI，
+[Speaker 3]: 它是一个工具，
+[Speaker 3]: 这是为我们服务的。
+[Speaker 3]: 所以说就是找到自己喜欢的事情，
+[Speaker 3]: 然后自己之前其实想做不能做的事儿啊，
+[Speaker 3]: 包括自己。
+[Speaker 3]: 可能我相信就是我我自己使用 AI 有这么一个体感，
+[Speaker 3]: 就是我脑子里面可能有十件事。
+[Speaker 3]: 然后这十件事呢就九件事是我不想干的事。
+[Speaker 3]: 嗯，
+[Speaker 3]: 我之前就把它放了，
+[Speaker 3]: 但是他一直会在我脑子里面存着，
+[Speaker 3]: 其实会让我就是损耗我的这个 energy。
+[Speaker 3]: 呃，
+[Speaker 3]: 我现在就是花五分钟跟 AI 交代一下，
+[Speaker 3]: 说这个事儿反正是这个样子，
+[Speaker 3]: 你去做吧，
+[Speaker 3]: 做成什么样给我看看。
+[Speaker 3]: 然后发现他做的还不错，
+[Speaker 3]: 做完了我脑子就不用想这件事了，
+[Speaker 3]: 这是我觉得挺好的一个用法。
+[Speaker 3]: 所以说说就是大家要不要用 AI，
+[Speaker 3]: 我我觉得就不用太可惜了，
+[Speaker 3]: 我觉得可以不用可以不用。
+[Speaker 3]: 就是如果说我们不用互联网，
+[Speaker 3]: 就如果说一个人可以做到不用互联网，
+[Speaker 3]: 他可以不用 AI 呃他的生活。
+[Speaker 3]: 比如说钓鱼钓鱼这件事，
+[Speaker 3]: 跟 AI 他开一个面包店，
+[Speaker 3]: 也不需要 AI，
+[Speaker 3]: 他做很多呃其他的工作，
+[Speaker 3]: 包括跟家人一块儿出去玩什么的，
+[Speaker 3]: 不需要 AI。
+[Speaker 3]: 嗯，
+[Speaker 3]: 呃也许 AI 可以帮助你定行程，
+[Speaker 3]: 但是这个东西不重要。
+[Speaker 3]: 就这个东西你找一个助理，
+[Speaker 3]: 找个旅行社都可以，
+[Speaker 3]: 你打个电话也可以。
+[Speaker 3]: 搞定的事情不一定非要用 AI 去做，
+[Speaker 3]: 可是我觉得就是 AI 真的是人类智慧的结晶。
+[Speaker 3]: 而且它可能是我们整个人类社会历史以来面临的最大的一个变化。
+[Speaker 3]: 不想在这里边就是身处其中，
+[Speaker 3]: 而且其实想要在这里边变成一个很懂的人啊，
+[Speaker 3]: 门槛并不高。
+[Speaker 3]: 嗯，
+[Speaker 3]: 我我是觉得就是如果说大家有这么一个学习的心态的话，
+[Speaker 3]: 可能两三个周就搞定了，
+[Speaker 3]: 两三个周就完全够了。
+[Speaker 3]: 对呃就是对呃，
+[Speaker 3]: 因为 AI 它是自然语言调度算力，
+[Speaker 3]: 所以说只要我们能把话讲清楚就可以了。
+[Speaker 3]: 就是冰山上面的东西是很简单的，
+[Speaker 3]: 冰山下面的东西是通过做的过程中学的。
+[Speaker 3]: 但是你想要解锁冰山上面的东西呢，
+[Speaker 3]: 其实就是呃基本上就是下载一个 code x 和 clck code，
+[Speaker 3]: 然后把一些基础的设置设置好，
+[Speaker 3]: 一晚上就可以搞定了。
+[Speaker 3]: 然后你就可以跟他说，
+[Speaker 3]: 关键是你要知道你要跟他说什么，
+[Speaker 3]: 对吧？
+[Speaker 3]: 而且这个说一定不是那种就是什么模板式的 prompt，
+[Speaker 3]: 那些都是自媒体的博主们啊，
+[Speaker 3]: 为了博眼球或者显得厉害去做的，
+[Speaker 3]: 就是高手，
+[Speaker 3]: 一定是这个追求 simplicity。
+[Speaker 3]: 就比如说打高尔夫，
+[Speaker 3]: 你打高尔夫的这个东西，
+[Speaker 3]: 不是说我有什么招数去打打的好。
+[Speaker 3]: 对吧他是打的准再打的好，
+[Speaker 3]: 然后这个打的准一定是靠简单的训练去训练出来的。
+[Speaker 3]: 拳击一定是四拳打的，
+[Speaker 3]: 打打有利制造拳击高手，
+[Speaker 3]: 而不是说我有一百个连招制造拳击高手。
+[Speaker 3]: 呃，
+[Speaker 3]: 游泳也是就是任何的手艺其实都是这个样子。
+[Speaker 3]: 所以说就是最表面上的这个东西一定是非常非常简单的。
+[Speaker 3]: 只不过是大家在使不断的使用过程中呢，
+[Speaker 3]: 就会慢慢的建立体感。
+[Speaker 3]: 然后有新的想法，
+[Speaker 3]: 然后就是呃就对这个事情有理解了。
+[Speaker 1]: 对，
+[Speaker 1]: 所以我现在实际上也用大模型啊，
+[Speaker 1]: 就帮着这个提供收集一些素材呀，
+[Speaker 1]: 这个呃形成一些简单的分析的框架呀。
+[Speaker 1]: 那我总的感觉呢还是一个问题，
+[Speaker 1]: 就是这个大模型吧。
+[Speaker 1]: 嗯比一般的实习生可能差不多啊，
+[Speaker 1]: 他能完成你大概百分之三十呃四十左右到不了百分之五十的工作量，
+[Speaker 1]: 或者跟你预期相比，
+[Speaker 1]: 大概能完成你的预期的百分之四十左右。
+[Speaker 1]: 那从这个 level 往上走的话，
+[Speaker 1]: 要怎么提升升？
+[Speaker 1]: 这有可能是就你刚才说的，
+[Speaker 1]: 我可能跟他沟通的有问题吧，
+[Speaker 1]: 或者是说你有没有碰到过这样的经验，
+[Speaker 1]: 在这个方这个卡上往上突破，
+[Speaker 1]: 有没有简单的或或者有什么思考的方向，
+[Speaker 3]: 有呃做三件事情。
+[Speaker 3]: 第一个是就是停止使用拆 ch BT，
+[Speaker 3]: 开始使用 code x 或者 cloucode 就可这样 enent 工具。
+[Speaker 3]: 嗯，
+[Speaker 3]: 所有的就是所有的这个聊天工具，
+[Speaker 3]: 它都是这个 action 工具的一个子集。
+[Speaker 3]: 聊天工具呢它有的时候内置一些工具啊，
+[Speaker 3]: 但是我们刚刚说的就是 AI 想要去编程或者想要使用其他的工具或者操作你的电脑，
+[Speaker 3]: 这个是 code x class、
+[Speaker 3]: coat cursor 这样的 asian 工具才可以做到的。
+[Speaker 3]: 所以说你有了这个它才有可能去做到你能做的事儿。
+[Speaker 3]: 这第一呃然后第二呢就是要把自己的标准啊，
+[Speaker 3]: 不断的通过文件或者 skill 的方式告诉诉 II 个 skskill 呢一定是就是什么东西是好的，
+[Speaker 3]: 什么东西是不好的。
+[Speaker 3]: 这是我可能比如说你就拿了十个，
+[Speaker 3]: 你觉得好的东西和呃给他说，
+[Speaker 3]: 这是我觉得好。
+[Speaker 3]: 然后你可以跟他在有一些交流时，
+[Speaker 3]: 你你跟我说说你为什么觉得这个好，
+[Speaker 3]: 为什么觉得不好啊，
+[Speaker 3]: 一定要最好的模型去做这件事情。
+[Speaker 3]: 然后他说你然后你在拿到他不好的那个东西，
+[Speaker 3]: 你说为什么你觉得它不好，
+[Speaker 3]: 为什么只有百分之四十？
+[Speaker 3]: 你觉得这个百分之四十和百分之百的 gap 是什么？
+[Speaker 3]: 关键是你用了 agency 工具之后呢，
+[Speaker 3]: 你说的这些所有的都可以用文件或者 skill 的形式存到你的电脑上，
+[Speaker 3]: 你不需要他再说下一次是吧？
+[Speaker 3]: 对对，
+[Speaker 3]: 而它它就是个文件。
+[Speaker 3]: 它每次它是就是这个模型去 lote 这个文件，
+[Speaker 3]: 作为它的上下文，
+[Speaker 3]: 这个这件事儿非常非常重要。
+[Speaker 3]: 因为 AI 就是它不会一上来就那么好用，
+[Speaker 3]: 它是有一个复利效果的。
+[Speaker 3]: 他越懂你，
+[Speaker 3]: 就比如说这本书为我可以出这么快，
+[Speaker 3]: 是因为我已经把所有的 context 都给到他了。
+[Speaker 3]: 为什么我有动力把所有的 context 给到他？
+[Speaker 3]: 是因为我知道这里面的复利，
+[Speaker 3]: 就所以说我现在比如说我跟 i 说，
+[Speaker 3]: 你给我剪个视频，
+[Speaker 3]: 我不需要跟他说，
+[Speaker 3]: 你给我剪个视频，
+[Speaker 3]: 一二三四五，
+[Speaker 3]: 他就说给给我个视频，
+[Speaker 3]: 然后他就知道了。
+[Speaker 3]: 就是我的这个视频呢，
+[Speaker 3]: 我对他的要求是什么？
+[Speaker 3]: 我什么是觉得好的视频，
+[Speaker 3]: 甚至他都都道道了，
+[Speaker 3]: 就是让他剪一个视频，
+[Speaker 3]: 我让他自动的发到 youtube，
+[Speaker 3]: 发到 instagram，
+[Speaker 3]: 然后传到 google drive 传到百度上。
+[Speaker 3]: 他自己就给我干好了，
+[Speaker 3]: 他给生生成。
+[Speaker 3]: 然然后他么一句话，
+[Speaker 3]: 他就因为他我之前用过他很多遍，
+[Speaker 3]: 然后我让他积累了很多文件和 skill，
+[Speaker 3]: 他就知道这件事儿。
+[Speaker 3]: 这就是嗯你这个复利会越来越积累。
+[Speaker 3]: 所以说他不是说一下子用了一个什么东西，
+[Speaker 3]: 从百分之四十到百分之百，
+[Speaker 3]: 而是你在积累的过程中，
+[Speaker 3]: 他就慢慢的可以往这推进了。
+[Speaker 3]: 那第三个呢，
+[Speaker 3]: 就是你把你的这些 context 都积累到这个电脑上，
+[Speaker 3]: 然后到时候就给 AI，
+[Speaker 3]: 相当于更多的素材啊可以去参考。
+[Speaker 3]: 基本上做这三件事呢，
+[Speaker 3]: 你就会发现它慢慢的我觉得做到百分之九十九十五是没有问题的。
+[Speaker 1]: 嗯，
+[Speaker 1]: 好，
+[Speaker 1]: 这个我要跟你学一下。
+[Speaker 1]: 这个我我之前哈我们就关于在人工智能时代，
+[Speaker 1]: 我们也在想说这个智人工智能是替代一部分的智力嘛，
+[Speaker 1]: 对吧？
+[Speaker 1]: 那么大数据啊在某种程度上它是可以编码的存量智力嗯，
+[Speaker 1]: 对吧？
+[Speaker 1]: 简单把它做一个定义，
+[Speaker 1]: 然后呢就是还有很多未知的认知啊，
+[Speaker 1]: 什么对于这个创意啊、
+[Speaker 1]: 洞见啊，
+[Speaker 1]: 对未来的看法呀，
+[Speaker 1]: 这属于现在市场上还没有的，
+[Speaker 1]: 就就是刚才说的没有跨 s 验的，
+[Speaker 1]: 那么这叫属于增量自力啊。
+[Speaker 1]: 所以说如果从我们自己来理解 AI 的角度来讲，
+[Speaker 1]: 刚才你有一点已经呃在某种程上已经跟我讲说呃，
+[Speaker 1]: 机器也能产生增量之力，
+[Speaker 1]: 对吧？
+[Speaker 1]: 就比如说在数学，
+[Speaker 1]: 你举了几个例子，
+[Speaker 1]: 嗯，
+[Speaker 1]: 我知道肯定在有些领域是模糊的。
+[Speaker 1]: 就比如说数学可能 AI 相对来讲更强一些，
+[Speaker 1]: 但是有些对未来比如说你是买股票，
+[Speaker 1]: 如果你要光要靠 AI 去炒的话，
+[Speaker 1]: 也能他也给你建议，
+[Speaker 1]: 对吧？
+[Speaker 1]: 但不见得一定能挣钱。
+[Speaker 1]: 所以说从这个角度来讲，
+[Speaker 1]: 就是从我们个人来讲，
+[Speaker 1]: 我们要管理好我们过去的。
+[Speaker 1]: 就按你说的存量之力，
+[Speaker 1]: 把我们的已有的知识都放到电脑里面，
+[Speaker 1]: 用 cox 他们去学习。
+[Speaker 1]: 然后呢，
+[Speaker 1]: 我们自己呃同时人要产生刚才说的非共识，
+[Speaker 1]: 就是相当某种程度就是一种增量之力。
+[Speaker 1]: 是呃你对我们常青的朋友们，
+[Speaker 1]: 从这个角度有什么建议吗？
+[Speaker 1]: 也就是说我们到底怎么样来想这个问题，
+[Speaker 1]: 就是说呃然后我们怎么样管理好我们已经积累的经验的东西材料，
+[Speaker 1]: 或者是以前自己写过的小文章。
+[Speaker 1]: 就像你刚才说的，
+[Speaker 1]: 有的还没写，
+[Speaker 1]: 一直有想法，
+[Speaker 1]: 但还没有形成。
+[Speaker 1]: 那么还有一些就是说哎我们把这些工作交给精细做以后，
+[Speaker 1]: 我们就有多时间了，
+[Speaker 1]: 就可以想更多的一方面可以享受生活。
+[Speaker 1]: 另外一方面可以想一些嗯，
+[Speaker 1]: 现在还没有的事情，
+[Speaker 1]: 对吧？
+[Speaker 1]: 嗯，
+[Speaker 1]: 这这个框架你你怎么看？
+[Speaker 1]: 就是说是不是更简单化了？
+[Speaker 3]: 没有非非非非常非常有道理。
+[Speaker 3]: 我也或者说我就是这么实践的。
+[Speaker 3]: 就是嗯我我觉得自媒体其实是一个帮助我去做这件事的机制啊，
+[Speaker 3]: 不是说大家都要从去做自媒体。
+[Speaker 3]: 但是我觉得自媒体可以帮助我去在做这件事的过程中，
+[Speaker 3]: 还能得到很多别的东西。
+[Speaker 1]: 你私底下动画的这个呃提升好，
+[Speaker 1]: 对，
+[Speaker 3]: 它它有它有两个点，
+[Speaker 3]: 我觉得挺重要的。
+[Speaker 3]: 第一个呢就是先不要想先存，
+[Speaker 3]: 就是我们经常在说这些东西的时候，
+[Speaker 3]: 我们不知道什么好什不好。
+[Speaker 3]: 但是现在 AI 的智能其实是非常非常便宜的。
+[Speaker 3]: 我经常说啊，
+[Speaker 3]: 就是 AI 这个词啊，
+[Speaker 3]: 可能大家听多了以后就不知道它是什么意思了。
+[Speaker 3]: 那我们可以换一个词儿去理解，
+[Speaker 3]: 它就叫 scalable。
+[Speaker 3]: intelligence，
+[Speaker 3]: 就是一个规模化的治理，
+[Speaker 3]: 它就是一个很便宜的这个治理。
+[Speaker 3]: 而而且他很聪明，
+[Speaker 3]: 对吧？
+[Speaker 3]: 啊，
+[Speaker 3]: 他可以写编程，
+[Speaker 3]: 他可以干任何的就是就是电脑干的事情。
+[Speaker 3]: 嗯，
+[Speaker 3]: 那从这个角度来说的话，
+[Speaker 3]: 就是我们有一个可规模化的智力。
+[Speaker 3]: 那我们干嘛要自己动脑去想什么东西，
+[Speaker 3]: 值得存什么东西，
+[Speaker 3]: 不值得存呢？
+[Speaker 3]: 全都存下来。
+[Speaker 3]: 然后到时候让未来的 AI 去呃自己分辨，
+[Speaker 3]: 然后自己去想就行了。
+[Speaker 3]: 这要这样的话，
+[Speaker 3]: 就是这可以最大化的把我们的所有东西给存好。
+[Speaker 3]: 这个是最重要，
+[Speaker 3]: 就是我们 AI 缺的是我们的语量。
+[Speaker 3]: 那我们就最大化的把所有东西全都存好啊，
+[Speaker 3]: 到时候再去提炼啊，
+[Speaker 3]: 我们其实也有专门的这个实现和这个讲的东西，
+[Speaker 3]: 就是告诉大家怎么样子去建立这样的一个机制，
+[Speaker 3]: 去有效的提炼自己的东西。
+[Speaker 3]: 很不难，
+[Speaker 3]: 那个那个东其其实简单，
+[Speaker 3]: 而且 AI 越聪明明，
+[Speaker 3]: 它提炼的越好。
+[Speaker 3]: 然后第二个就就是想方设法用我我就非慢学习法，
+[Speaker 3]: 就是输出倒逼输入。
+[Speaker 3]: 呃，
+[Speaker 3]: 或者说我通过去讲一些东西，
+[Speaker 3]: 去不断的去逼迫我思考这个东西。
+[Speaker 3]: 我觉得就是我会让 AI 去帮我做很多东西，
+[Speaker 3]: 就我有一个脑子中有一个模糊的想法。
+[Speaker 3]: 那我可能我就会说，
+[Speaker 3]: 哎，
+[Speaker 3]: AI 你帮我想想这个是不是一个呃视频群体，
+[Speaker 3]: 这个是不是一个这个呃文章选题啊。
+[Speaker 3]: 然后后还说是我说，
+[Speaker 3]: 然后后然出来一点这个东西。
+[Speaker 3]: 我说啊这个好像不是我想的东西，
+[Speaker 3]: 我来跟你在讨论讨论。
+[Speaker 3]: 然后讨论完了以后，
+[Speaker 3]: 发现一个这个挺有洞见的一个文章。
+[Speaker 3]: 这个东西诗诗本上没有人写过，
+[Speaker 3]: 那我说好，
+[Speaker 3]: 我们再把它这个打磨一下，
+[Speaker 3]: 发出来吧。
+[Speaker 3]: 那发出来以后又变成了我的这个 context 啊，
+[Speaker 3]: 呃我觉得就是有了这样的一个这个闭环吧，
+[Speaker 3]: 这就让我很快的能产出很感就是把一些就是逼着我把一些东西往下想。
+[Speaker 3]: 就是之前我可能脑子中只是一个灵感啊，
+[Speaker 3]: 他就变成了一个文章。
+[Speaker 3]: 这个文章发了以后呢，
+[Speaker 3]: 还有很多人对吧？
+[Speaker 3]: 过来说啊，
+[Speaker 3]: 这个启发到了什么的，
+[Speaker 3]: 我觉得他整个是一个不错的机制。
+[Speaker 1]: 嗯，
+[Speaker 1]: 所以说实际上是也是互相促进的对吧？
+[Speaker 1]: 就是你一个字把过去的这个以编码的智力做的更好，
+[Speaker 1]: 可以形成规模。
+[Speaker 1]: 然后呢，
+[Speaker 1]: 让你有更多的时间或者在跟他交流的时候，
+[Speaker 1]: 也产生了很多新的想法。
+[Speaker 1]: 所以从这个角度来讲，
+[Speaker 1]: 这个呃能不能实际上存量治理和增量治理之间是是不矛盾的啊。
+[Speaker 1]: 就是你现在呃也刚才说也有一些好的办法，
+[Speaker 1]: 怎么样来保证这个这保存这个存量，
+[Speaker 1]: 这理这个就您得简单稍微补充一下吧。
+[Speaker 1]: 就比如说我们从现在开始到底怎么弄，
+[Speaker 1]: 就你刚才在的那个手表录音就是一个是吧，
+[Speaker 1]: 除了这个还有别的还有别的办法。
+[Speaker 3]: 对我建议大家就是尤其是重要的聊天，
+[Speaker 3]: 你就录一下，
+[Speaker 3]: 对吧？
+[Speaker 3]: 录完了以后就保存了很多很多东西了。
+[Speaker 3]: 其实对嗯其实你想大家写的文章呢，
+[Speaker 3]: 可能一个文章写个两万字就不错了，
+[Speaker 3]: 就已经就已经是个长文了。
+[Speaker 3]: 但是你录六六个三小时天儿，
+[Speaker 3]: 那就是好几万字。
+[Speaker 3]: 所以说就是这个量，
+[Speaker 3]: 我觉得对对对，
+[Speaker 3]: 量量量我觉得要堆上去量，
+[Speaker 3]: 我觉得要堆上去，
+[Speaker 3]: 就是想方设法的去呃捕捉自己的信息。
+[Speaker 3]: 呃，
+[Speaker 3]: 那现在 AI 其实你跟 AI 说，
+[Speaker 3]: 他也可以把你的微信的聊天记录全都读进来啊，
+[Speaker 3]: 他也可以把你的网上发的东西全都给读进来，
+[Speaker 3]: 这些东西全都做好。
+[Speaker 3]: 呃，
+[Speaker 3]: 对，
+[Speaker 3]: 那而且其实我觉得比较一次性，
+[Speaker 3]: 就是你让他读一下微信，
+[Speaker 3]: 一次性的就读完了。
+[Speaker 3]: 然后网上的东西一次性读完了。
+[Speaker 3]: 更重要的还是不断的开始建立一个机制，
+[Speaker 3]: 去积累自己的上下文。
+[Speaker 3]: 呃，
+[Speaker 3]: 甚至有意识的，
+[Speaker 3]: 就比如说您可以对吧有意识的去找人聊天，
+[Speaker 3]: 而且最好是六个小时的聊天，
+[Speaker 3]: 聊天的过程中，
+[Speaker 3]: 就让 AI 在那儿放在那儿记录。
+[Speaker 3]: 其实您这个那个呃这个相机就是这个摄像头，
+[Speaker 3]: 它它应该也有一个专门的这个麦克风阵列，
+[Speaker 3]: 也是很适合干这件事情的。
+[Speaker 3]: 呃，
+[Speaker 3]: 聊聊完了以后就是存下来，
+[Speaker 3]: 我觉得先把量堆上去，
+[Speaker 3]: 这个其实挺重要。
+[Speaker 3]: 就是你想大语言模型，
+[Speaker 3]: 它就是有一个 scaling law 在嘛，
+[Speaker 3]: 它就是这个规模。
+[Speaker 3]: 它一开始我们会说先想这个东西好不好，
+[Speaker 3]: 那个数据怎么样。
+[Speaker 3]: 后来就说先先把量堆上去，
+[Speaker 3]: 它其实就能就就能涌现很多东西。
+[Speaker 3]: 我觉得在人这也是的就是嗯这个这个手表啊看上去简单，
+[Speaker 3]: 其实我们是经过了很多的尝试的。
+[Speaker 3]: 我们试过 plot，
+[Speaker 3]: 然后试过什么飞书录音、
+[Speaker 3]: dow 啊、
+[Speaker 3]: 钉钉录音啊，
+[Speaker 3]: 然后很多对各种软件硬件，
+[Speaker 3]: 然后我们就发现就是那些东西呢你不带的话，
+[Speaker 3]: 你是不会记得的。
+[Speaker 3]: 就是人不会随时随时想着带一个那个东西，
+[Speaker 3]: 然后你还要去呃就是充电啊，
+[Speaker 3]: 然后想这个想那个关键是所有的那些硬件呢，
+[Speaker 3]: 它都想把你绑定在他的生态里边。
+[Speaker 3]: 所以说你在用了这个硬件，
+[Speaker 3]: 所有的东西全都存在他那儿，
+[Speaker 3]: 你很难自己拿出来。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是苹果首先它是一个特别好的麦克风，
+[Speaker 3]: 就是它的这个苹果手表它是用来打电话的。
+[Speaker 3]: 所以说它这个麦克风质量特别好，
+[Speaker 3]: 而且苹果生态是完全同步的。
+[Speaker 3]: 就是你手表录了以后，
+[Speaker 3]: 手机上电早上很快就能收到，
+[Speaker 3]: 它是上传到 i cloud，
+[Speaker 3]: 而且又是百分之百属于你就是它这个东西是本地的文件，
+[Speaker 3]: 然后你本地可以那个 transsprib。
+[Speaker 3]: 所以说我们其实是看上去这就是我说的那个简单的那个 simplicity 嘛，
+[Speaker 3]: 就是这个东西看上去很简单，
+[Speaker 3]: 按一个按钮，
+[Speaker 3]: 然后就搞定了，
+[Speaker 3]: 大家就知道就这么简单嘛。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是其实我们是尝试了，
+[Speaker 3]: 就是十种路径以后，
+[Speaker 3]: 选了这么一条路径的嗯 OK。
+[Speaker 1]: 所以呢他现在就是对不对？
+[Speaker 1]: 比如说我们三个人聊天的话，
+[Speaker 1]: 你这个录下来，
+[Speaker 1]: 他能把声音识别出来，
+[Speaker 1]: 说谁谁说话，
+[Speaker 1]: 然后他把逻辑联系起来吗？
+[Speaker 3]: 可以的可以的，
+[Speaker 3]: 就是呃我我我们那个 skill 里边是有一个个声纹，
+[Speaker 3]: 就是那个通过声纹识别说话人的这样的一个功能，
+[Speaker 3]: 就是他可能会多多花点时间多点本地算力啊，
+[Speaker 3]: 就是呃他也都是本地模型免费的，
+[Speaker 3]: 就可以做到这件事情。
+[Speaker 1]: 没有对 OK。
+[Speaker 1]: 还有一个问题就是关于模型选择哈，
+[Speaker 1]: 就是我们大家可能尝试不同的模型，
+[Speaker 1]: 你已经尝试了很多种。
+[Speaker 1]: 你尝试不同的模型，
+[Speaker 1]: 对它呃你的这个存量的这个资料的这个迁移本身有产生会产生问题吗？
+[Speaker 1]: 还是说你一旦你的这个材料在那不同的模型，
+[Speaker 1]: 它都完全可以自己去抓取。
+[Speaker 3]: 呃，
+[Speaker 3]: 没有任何的影响，
+[Speaker 3]: 完全可以。
+[Speaker 3]: 就是我甚至经常一个工作呃，
+[Speaker 3]: 一半给 clar 做，
+[Speaker 3]: 一半给 GPT 做。
+[Speaker 3]: 然后 GPT 做完了以后，
+[Speaker 3]: 就在给 clar 做都可以。
+[Speaker 3]: 他这个这个道理是什么啊？
+[Speaker 3]: 就是我们现在所有的就是可能有有有三个概念吧，
+[Speaker 3]: 模型 hardness 和 context，
+[Speaker 3]: 这这是这三个概念模型。
+[Speaker 3]: 就是你跟就是有一个这个模型，
+[Speaker 3]: 他可能调教好了，
+[Speaker 3]: 然后你跟他聊天呢，
+[Speaker 3]: 输一个输出，
+[Speaker 3]: 输入它有一个输出，
+[Speaker 3]: 这个是模型，
+[Speaker 3]: 然后 harness 就是这个 code x cloucoat。
+[Speaker 3]: 他给了这个模型，
+[Speaker 3]: 很多工具，
+[Speaker 3]: 给了模型很多运行的这个环境。
+[Speaker 3]: 然后给了他一些编程的这个上下的上下文，
+[Speaker 3]: 然后给了他一些这个可以看不同东西的这个呃窗口吧，
+[Speaker 3]: 他就给了他很这些，
+[Speaker 3]: 那他就可以编程了，
+[Speaker 3]: 对吧？
+[Speaker 3]: 同样的，
+[Speaker 3]: 你跟他说一句话，
+[Speaker 3]: 然后他可能就可以输出很多程序，
+[Speaker 3]: 然后他可以调用很多工具去完成任务。
+[Speaker 3]: 而且他在这里边出现问题了，
+[Speaker 3]: 他可以自己的去迭代。
+[Speaker 3]: 总之模型加上 harness 就可以干很多事儿，
+[Speaker 3]: 这是 code 和 clock coat。
+[Speaker 3]: 然后再往上是 context，
+[Speaker 3]: 这个 context 就是你通过 prompt 去给到它，
+[Speaker 3]: 或者说你用文件去给到他。
+[Speaker 3]: 那现在就是一个的这个 clouharneness 去读我的文件，
+[Speaker 3]: 干了一些事情，
+[Speaker 3]: 它生成了一堆输出，
+[Speaker 3]: 这个输出也可以是一个文件，
+[Speaker 3]: 对吧？
+[Speaker 3]: 然后他把这个文件呢再给到 context，
+[Speaker 3]: 就是 GPT 的这个 harness。
+[Speaker 3]: 那 GPT 其实也是就把它当成一个 context 去继续使用了和 clouds 去使用。
+[Speaker 3]: 这个 context 其实差不多的是嗯嗯，
+[Speaker 3]: 所以说从就就慢。
+[Speaker 3]: 对，
+[Speaker 3]: 是兼容的。
+[Speaker 3]: 因为它其实都都是通过自然语言，
+[Speaker 3]: 就是关键就是模型的输入输出是自然语言。
+[Speaker 3]: 这个这一点很重要，
+[Speaker 3]: 就是它哪怕就是代码，
+[Speaker 3]: 它其实也是自然语言的其中一种啊，
+[Speaker 3]: 所以说就是它的它的它它在这个角度来说是兼容的。
+[Speaker 1]: 没有对，
+[Speaker 1]: 哎呀，
+[Speaker 1]: 确实是这个今天跟大家学了很多东西啊，
+[Speaker 1]: 呃我们时时间也比较长了。
+[Speaker 1]: 我最后就我们还有一部分就是问一下为什么选择跟这个跟您学啊，
+[Speaker 1]: 跟我们这个呃有经验的孙孙博士学习。
+[Speaker 1]: 呃，
+[Speaker 1]: 现在确实是哈网上的免费课程啊已经很多哈。
+[Speaker 1]: 就这个你觉得啊我们如果这个常青的朋友们跟着我们修修不理解他呃 techdemy 学习的话，
+[Speaker 1]: 呃，
+[Speaker 1]: 他能长一些什么样的技能啊，
+[Speaker 1]: 或者是说这个就刚才你说三个星期之后会有明显的变化吗？
+[Speaker 1]: 我们如果我是一个小白的话，
+[Speaker 3]: 会的会的，
+[Speaker 3]: 而且我们特别就是我觉得可能有三个点吧。
+[Speaker 3]: 一个是我们教学理念，
+[Speaker 3]: 一个是我们两个的就是背景。
+[Speaker 3]: 然后一个是我们的这个教学经验。
+[Speaker 3]: 呃，
+[Speaker 3]: 从教学理念来说的话，
+[Speaker 3]: 我们是特地因为自媒体啊，
+[Speaker 3]: 就是大家是教那些吸引眼球的东西，
+[Speaker 3]: 显得厉害的东西。
+[Speaker 3]: 就是我们如果去企业培训，
+[Speaker 3]: 甚至都会看到很多这个像哪怕很头部的互联网企业了，
+[Speaker 3]: 他们都希望学很 fancy 的 RAG 呃，
+[Speaker 3]: launch 这些东东西这些东西我们全都会，
+[Speaker 3]: 我们全都看，
+[Speaker 3]: 我们全都试过。
+[Speaker 3]: 但是我们知道这些东西不该教，
+[Speaker 3]: 因为他其实效果不好，
+[Speaker 3]: 或者说这不是一个大家应该直接去学的东西。
+[Speaker 3]: 但是如果说就是嗯就是很多人他他有他他有他需要他有需求证明自己。
+[Speaker 3]: 就绝大多数在网上教课的人呢，
+[Speaker 3]: 他其实是做自媒体的这不是做 AI 的，
+[Speaker 3]: 做 AI 的人很少这样出来教。
+[Speaker 3]: 所以说就是他们没有这样的经验呢，
+[Speaker 3]: 他就是要呃他为了证明自己，
+[Speaker 3]: 他要去教一些非常复杂的概念。
+[Speaker 3]: 就比如说一个呃健身教练，
+[Speaker 3]: 他可能教你各种花火或者一个高尔夫教练。
+[Speaker 3]: 他就说你要买这个杆，
+[Speaker 3]: 买那个杆，
+[Speaker 3]: 然后教你这个技巧，
+[Speaker 3]: 教你这个技巧，
+[Speaker 3]: 没有用。
+[Speaker 3]: 真正的高手会教你，
+[Speaker 3]: 简单的东西是教你，
+[Speaker 3]: 因为他对底层原理有理解，
+[Speaker 3]: 那就是第二个就是我们底层原理是怎么来的。
+[Speaker 3]: 就是如果说大家有兴趣的话呢，
+[Speaker 3]: 可以去看我就是我会发一下我二零二三年写的那个关于 HH jep t 最重要的五个问题。
+[Speaker 3]: 可以看到就是我二零二三年的时候做的所有预测，
+[Speaker 3]: 现在都是几乎应验的。
+[Speaker 3]: 因为我对这个技术的底层理解已经是非常在那个时候已经是就是完全理解了这个东西是什么的范式是什么。
+[Speaker 3]: 包括很多大胆的预测啊，
+[Speaker 3]: 就是编程能力提升识别。
+[Speaker 3]: 那个时候很多人就是我当时在腾讯是带一个那个算法团队的，
+[Speaker 3]: 就是我那个时候的身份是在腾讯做一个总监，
+[Speaker 3]: 然后带三十人数据科学团队。
+[Speaker 3]: 但是其中也有这个一个十多人的算法团队。
+[Speaker 3]: 我自己算法团队的人就跟我说啊，
+[Speaker 3]: 孙博我们要这个来做这个，
+[Speaker 3]: 我们来训练自己的大模型吧。
+[Speaker 3]: 我说别你这不懂，
+[Speaker 3]: 所以说你才要训练自己大模型。
+[Speaker 3]: 他说那我们翻去翻寸吧，
+[Speaker 3]: 微调吧，
+[Speaker 3]: 我说别你这不懂，
+[Speaker 3]: 你才翻卷，
+[Speaker 3]: 你要用什么方法去做。
+[Speaker 3]: 那个时候国内最厉害的模型还是文心一言的啊，
+[Speaker 3]: 就在那种环境下，
+[Speaker 3]: 然后写这个。
+[Speaker 3]: 其实很多东西当时是顶了很多压力，
+[Speaker 3]: 很多人就是过来说，
+[Speaker 3]: 然后写现在就是各方面感觉都是经验的。
+[Speaker 3]: 呃，
+[Speaker 3]: 那我自己呢就是我对产品和对数据本身是有比较多的经验。
+[Speaker 3]: 那我的那个 technical conounder 鸭哥，
+[Speaker 3]: 他是一个非常顶级的 AI researcher。
+[Speaker 3]: 他在哥大的时候呃，
+[Speaker 3]: 就是阅读论文的数量，
+[Speaker 3]: AI 论文的数量它是一个那个 electric engineering，
+[Speaker 3]: 然后做图像识别的这个 PHD。
+[Speaker 3]: 他读 AI 论文的数量是上千个，
+[Speaker 3]: 然后他的代码量是几十万行，
+[Speaker 3]: 就是每年都是这个样子。
+[Speaker 3]: 然后他是发了四十多篇文章，
+[Speaker 3]: 并并且覆盖所有的 AI 电会。
+[Speaker 3]: 所以而且它又是一个工程能力特别强的。
+[Speaker 3]: 就是不光看看论文，
+[Speaker 3]: 他要去做实践啊，
+[Speaker 3]: 然后其实我们两个都是一个特别注重。
+[Speaker 3]: 怎么说呢？
+[Speaker 3]: 就是 update 自己世界模型，
+[Speaker 3]: 或者说是 mental model 的人，
+[Speaker 3]: 就是我们总是会复盘，
+[Speaker 3]: 然后看我们哪说说错了，
+[Speaker 3]: 然后去说错了去改。
+[Speaker 3]: 所以说就是我们我觉得我们最厉害的点吧，
+[Speaker 3]: 就是能看到一个东西的复杂之后，
+[Speaker 3]: 看到它最有效的那个路径是什么。
+[Speaker 3]: 然后跟大家讲的这个最有效的路径是什么？
+[Speaker 3]: 那我们最后就是光说这个东西可能也能就是我们教学了。
+[Speaker 3]: 我们教学其实是三千多个学员了。
+[Speaker 3]: 我们这个课程，
+[Speaker 3]: 而且这里边可能是全网唯一的，
+[Speaker 3]: 或者说你在中文网络起码是唯一的。
+[Speaker 3]: open IFR pic 的人都会过来上，
+[Speaker 3]: 就是我们是那个 maven 的那个公开网站啊，
+[Speaker 3]: 是有一个就是实名留实名留言机制的。
+[Speaker 3]: 然后这实名留言里边你就能看到 open AI 的人，
+[Speaker 3]: FR pic 的人，
+[Speaker 3]: google 的人，
+[Speaker 3]: 然后或者说是各种大学的教授来留的实名评价去讲。
+[Speaker 3]: 我们其实是就是教了他们更好的 man set，
+[Speaker 3]: 然后是给他们嗯看待问看待 AI 和包括自学 AI 都会更有效。
+[Speaker 3]: 就是我们不是说教大家一些这个技巧，
+[Speaker 3]: 那个技巧，
+[Speaker 3]: 这个 prompt 那个 prompt 我们是改变大家怎么样子去使用。
+[Speaker 3]: 可能今天咱们这个就是这个播客，
+[Speaker 3]: 大家也能感受到一些吧，
+[Speaker 3]: 就是是怎么样子看待 AI 的理念，
+[Speaker 3]: 使用 AI 的理念。
+[Speaker 3]: 然后在关键是我们还有很强的这个社区和我们做的工具，
+[Speaker 3]: 去帮助大家尽快的上手去做。
+[Speaker 3]: 我们是告诉大家在做的过程中才能开始学。
+[Speaker 3]: 所以说我们的课程设计就是呃就是围绕着动手去做的，
+[Speaker 3]: 就是让大家尽快的动手，
+[Speaker 3]: 然后做出来一个你可能根本想不到就是你能做出来的东西。
+[Speaker 3]: 然后做完了以后呢，
+[Speaker 3]: 你可能才会对啊那些所谓的技术啊或者说 architecture 啊呃有感觉。
+[Speaker 1]: 嗯嗯，
+[Speaker 1]: 所以你们现在三千多个学员里面，
+[Speaker 1]: 呃，
+[Speaker 1]: 你有像我们常见的朋友们这样的吧。
+[Speaker 1]: 呃，
+[Speaker 1]: 主要五十岁以后的这个呃学员，
+[Speaker 1]: 他们你有没有特别的就是针对这个群体啊，
+[Speaker 1]: 但我们现在课程在在有所设计哈，
+[Speaker 1]: 就就是说你在课程设计上会怎么考虑，
+[Speaker 1]: 或者对这个群体有没有一些特别的呃关注点或者建议呢？
+[Speaker 3]: 但嗯有这个在我们课程里边确实没有足够好的体现。
+[Speaker 3]: 所以说我我也跟这这说，
+[Speaker 3]: 如果说咱们要去给这个长青医学院教课的话，
+[Speaker 3]: 是需要重新设计一些课程内容的。
+[Speaker 3]: 呃，
+[Speaker 3]: 但是首先它的一个大前提啊，
+[Speaker 3]: 是 AI 不是一个嗯，
+[Speaker 3]: 怎么说呢？
+[Speaker 3]: 那种需要编程的技术应该是一个新东西。
+[Speaker 3]: 这个新东西是一个全新的理念。
+[Speaker 3]: 所以说它其实没有门槛儿，
+[Speaker 3]: 或者说其实没有技术门槛。
+[Speaker 3]: 但是这个技术本身会有一个心理门槛儿，
+[Speaker 3]: 就是我们会发现啊很多这个学员他没有编过程，
+[Speaker 3]: 他对编程界边就怕了。
+[Speaker 3]: 或者说他这个做的过程中出了问题呢，
+[Speaker 3]: 他默认就觉得自己解决不了，
+[Speaker 3]: 其实它能解决，
+[Speaker 3]: 但是他默认是解决不了的那我们就要帮助大家克服这个心理。
+[Speaker 3]: 所以说我们的学员也有很多，
+[Speaker 3]: 就是呃不是不不光是科技企业了，
+[Speaker 3]: 就包括做教师的也有啊，
+[Speaker 3]: 然后做这个设计的也有啊，
+[Speaker 3]: 或者说是就是我记得还有一个呃怎么说，
+[Speaker 3]: 就是修水管的呃，
+[Speaker 3]: 修修修那个修马路的，
+[Speaker 3]: 修马路的人也有，
+[Speaker 3]: 就是他们都能学会。
+[Speaker 3]: 但是确实我也发现了，
+[Speaker 3]: 大家在学的过程中的这个心理卡点，
+[Speaker 3]: 有技术，
+[Speaker 3]: 技术人和非技术人是不一样。
+[Speaker 3]: 那我觉得可能更多的反而是针对大家感兴趣的东西吧，
+[Speaker 3]: 和大家他的一些卡点就心理卡点去进行相应的设计。
+[Speaker 3]: 就比如说我可可能比我们教学的一个案例是怎么样子做出来一个你自己就是在工作中做出来一个非常好的周报。
+[Speaker 3]: 而且这个周报是就是那个 business review，
+[Speaker 3]: 不是那种你的工作做了什么一二三四五的那个 to do list，
+[Speaker 3]: 而是我们整个业务的全全貌，
+[Speaker 3]: 而且是自动的分析，
+[Speaker 3]: 而且这个数百分之百是准的，
+[Speaker 3]: 而且你就是可以自动分析出来很多有 inside 结论跟你过去的东西结合起来，
+[Speaker 3]: 这个对技术人士觉得很很好的。
+[Speaker 3]: 但是可能对于咱们的学员就不是那么呃不是那么有有有动力。
+[Speaker 3]: 那我们也要设计相应的这个案例，
+[Speaker 3]: 或者去就是让大家觉得哦这个东西做了以后，
+[Speaker 3]: 我花了半小时学啊，
+[Speaker 3]: 学完了这个东西对我是真的有价值的啊，
+[Speaker 3]: 做出来这个东西对我是较有价值的。
+[Speaker 3]: 然后另外呢就是大家觉得呃不能做，
+[Speaker 3]: 其实能做的东西，
+[Speaker 3]: 我们也要更好的识别出来和帮助大家去越过这些门槛儿。
+[Speaker 1]: 没没有嗯，
+[Speaker 1]: 非常感谢申博士啊，
+[Speaker 1]: 我们都花了个将近一个半小时讨论。
+[Speaker 1]: 呃，
+[Speaker 1]: 我也人很多启发，
+[Speaker 1]: 确实是对这个呃人工智能的这个现状啊，
+[Speaker 1]: 或者未来的这个趋势有更深的了解，
+[Speaker 1]: 不见得不见得是全部的了解。
+[Speaker 1]: 呃，
+[Speaker 1]: 那最后一个问题呢，
+[Speaker 1]: 就是确实是我们长期的朋友们，
+[Speaker 1]: 实际上他大家有一些共同的想法啊，
+[Speaker 1]: 就是一方面呃这个我们有过去的经验。
+[Speaker 1]: 另外一方面我们希望能够追随这个技术的步伐啊，
+[Speaker 1]: 这个能够啊一方面跟跟踪技术的进展，
+[Speaker 1]: 然后让技术为我们所用啊，
+[Speaker 1]: 为我们赋能，
+[Speaker 1]: 为我们呃这个带来啊更多的价值。
+[Speaker 1]: 所以说最后我们也想说，
+[Speaker 1]: 从长期的朋友跟我们 super 理解，
+[Speaker 1]: academy 怎么样建立一个这个以战略略合作关系，
+[Speaker 1]: 对吧？
+[Speaker 1]: 特别是要建立嗯 AI 这个快速发展啊技术快速迭代的这个时代。
+[Speaker 1]: 呃，
+[Speaker 1]: 比如说我们现在刚才说了很多三五年的时间，
+[Speaker 1]: 那明年会怎么样？
+[Speaker 1]: 后年会怎么样？
+[Speaker 1]: 那这个我们你觉得呢有啥好的建议，
+[Speaker 1]: 我们怎么样能一起做，
+[Speaker 1]: 或者是说您能给我们带来一些什么样的这个新的课程？
+[Speaker 3]: 嗯，
+[Speaker 3]: 这其实反而就是我做 super linear academy 的这个超级英雄学院的初衷了。
+[Speaker 3]: 因为就是人的学习啊，
+[Speaker 3]: 一定是靠环境的，
+[Speaker 3]: 靠毅力不行。
+[Speaker 3]: 就是我如果你身边的人都在吃炸鸡很很减肥，
+[Speaker 3]: 但是身边的人都在健身，
+[Speaker 3]: 可能就很容易就去健身了。
+[Speaker 3]: 所以说我这个超级英雄学院就是给大家这么一个环境。
+[Speaker 3]: 甚至我当时出了一个，
+[Speaker 3]: 我给大家看一眼这个超新型学院是什么样子啊，
+[Speaker 3]: 它就是这么一个社区。
+[Speaker 3]: 然后这个社区里面呢呃有几个比较重要的板块，
+[Speaker 3]: 一更重要的板块是这个 share e projects 啊，
+[Speaker 3]: 这边呢已经有了上千个 project，
+[Speaker 3]: 大家就会看到所有的这个真实的人。
+[Speaker 3]: 你看比如说这个人呢，
+[Speaker 3]: 他是一个妈妈，
+[Speaker 3]: 他先先生住在瑞士五岁的女儿，
+[Speaker 3]: 然后她干了什么？
+[Speaker 3]: 然后他就要去做出来一个产品，
+[Speaker 3]: 去帮助他的娃，
+[Speaker 3]: 去学中文啊，
+[Speaker 3]: 然后在这里边他就去说他的成本，
+[Speaker 3]: 这都是非常真实的案例。
+[Speaker 3]: 呃，
+[Speaker 3]: 大家嗯嗯就是有两有有两个好处。
+[Speaker 3]: 第一个，
+[Speaker 3]: 你看到了别人的一个类似的人，
+[Speaker 3]: 做了一个类似的事，
+[Speaker 3]: 你就愿意自己去尝试了，
+[Speaker 3]: 你就知道哦，
+[Speaker 3]: 也是可以的。
+[Speaker 3]: 这里里很多人都是没有技术背景，
+[Speaker 3]: 没有技技背背。
+[Speaker 3]: 然后然后后去那个去做东西西看看，
+[Speaker 3]: 个个他是这个产假要结束了，
+[Speaker 3]: 就搞一个育儿嫂的打卡，
+[Speaker 3]: 都是很小的东西。
+[Speaker 3]: 然后你可能就会产生很多灵感，
+[Speaker 3]: 然后你也增增了了信心。
+[Speaker 3]: 另外就就大大家做了么东东西以后可以上去，
+[Speaker 3]: 然后可以收到反馈。
+[Speaker 3]: 这也会是一个比较有成就感和那个能这个输出倒逼输入的一个方式。
+[Speaker 3]: 另外呢是这个 knowledge bank，
+[Speaker 3]: 是我和鸭哥，
+[Speaker 3]: 就是关于一些这个问题的那个呃深度技术文章。
+[Speaker 3]: 比如说这里边就说要我们什么要做做这个超人学院是我觉得 AI 其实会带来第二次文艺复兴。
+[Speaker 3]: 就是以前我们都是把人培养成标准件嘛，
+[Speaker 3]: 现在我们人是需要放大自己的独特之处了，
+[Speaker 3]: 那可能会带来一个第二次的文艺复兴。
+[Speaker 3]: 但是文艺复兴我们会发现文艺复兴，
+[Speaker 3]: 米兰没有大师没有阐出大阐述大师。
+[Speaker 3]: 佛罗伦萨阐述了很多大师，
+[Speaker 3]: 虽然心理条件差不多，
+[Speaker 3]: 为什么？
+[Speaker 3]: 就是可能他这个 good design happens in chunks，
+[Speaker 3]: 就是他他大师们之间是有一个这样效应的。
+[Speaker 3]: 所以说我们希望就是把大家聚集到这里呢，
+[Speaker 3]: 互相启发，
+[Speaker 3]: 他就更那个就是更容易更容易产生这个嗯这个高薪到比吧高密度。
+[Speaker 3]: 然后大家都觉得这个就是大家在这个环境里边就觉得用 AI 是个很正常的事儿。
+[Speaker 3]: 呃，
+[Speaker 3]: 用 AI 做好事情是一个很正很正常的事儿，
+[Speaker 3]: 就不用去想那些有的没的了，
+[Speaker 3]: 就大家行动起来就会比较顺畅，
+[Speaker 3]: 互相也能听得懂，
+[Speaker 3]: 这个我觉得还挺重要。
+[Speaker 3]: 那第三个呢是这里边有一个 deep news，
+[Speaker 3]: 这个 deep news，
+[Speaker 3]: 你看他们每天每天都会发几篇文章，
+[Speaker 3]: 这个都是鸭哥的那个 context infx 所做的。
+[Speaker 3]: 我们会分析所有的重要的呃新的技术，
+[Speaker 3]: 每天都会分析。
+[Speaker 3]: 然后这个呢可看可不看，
+[Speaker 3]: 但是总之就基本上我们在自媒体上看到一个很重要的东西，
+[Speaker 3]: 然后过来看看啊是什么，
+[Speaker 3]: 对吧？
+[Speaker 3]: 包括这个像 SR pic 怎么样子呃，
+[Speaker 3]: 去这个控制产出的质量啊，
+[Speaker 3]: 然后这个呃公共 API 上会这么就是就是最新新的东西，
+[Speaker 3]: 我们也会去，
+[Speaker 3]: 然然后深度的东西我们也会去分析。
+[Speaker 3]: 然后呃最后就是大家大家要做什么东西，
+[Speaker 3]: 我们也会去那个给大家这么一个环境去分享。
+[Speaker 3]: 我觉得长兴学院其实不特殊，
+[Speaker 3]: 说实话不特殊，
+[Speaker 3]: 就是我们他的他的他特殊也不特殊吧。
+[Speaker 3]: 就是嗯在这三个事情上，
+[Speaker 3]: 就是呃越越多的了解技术的本质，
+[Speaker 3]: 然后越多的动手做事情和看别人怎么动手做事情和就是了解一下最新的技术，
+[Speaker 3]: 哪些是值得追的，
+[Speaker 3]: 哪些是不值得追的。
+[Speaker 3]: 这是我觉得是共同的需求和可能。
+[Speaker 3]: 可能有些东西需要翻译啊，
+[Speaker 3]: 适配啊，
+[Speaker 3]: 或者说有些我们说的话是呃有术语在举个例子啊，
+[Speaker 3]: 我之前跟一个那个国内做美妆的一个哈佛博士回国做呃，
+[Speaker 3]: 不是哈佛博士在哈佛做主任医生，
+[Speaker 3]: 然后回国做美妆的这么一个人交流。
+[Speaker 3]: 他已经他很聪明，
+[Speaker 3]: 四十岁，
+[Speaker 3]: 而且就是应该蛮懂技术的。
+[Speaker 3]: 然后他问我呃，
+[Speaker 3]: my haad 这个 agent 和呃 OKI 的 agent 就是区别 my haad 出了那个 muse 嘛，
+[Speaker 3]: 然后 open i code x 我说 open i 是本地的，
+[Speaker 3]: 就是 code x 是本地的。
+[Speaker 3]: my 那个 hamuse 呢是一个云端，
+[Speaker 3]: 电脑，
+[Speaker 3]: 是 car computer，
+[Speaker 3]: 这是他们最主要的区别。
+[Speaker 3]: 然后他跟着追问说，
+[Speaker 3]: 呃，
+[Speaker 3]: cw computer 是什么意思？
+[Speaker 3]: 就是或者说在这里边为什么这是一个重要的区别。
+[Speaker 3]: 我当时就哦我以为大家都知道是什么意思，
+[Speaker 3]: 或者说大家都知道为什么这样会造造成区别。
+[Speaker 3]: 但是其实不知道，
+[Speaker 3]: 所以说我需要就是呃怎么说呢？
+[Speaker 3]: 就是有人在中间告诉我什么东西，
+[Speaker 3]: 我以为是公共知识的，
+[Speaker 3]: 其实不是什么东西，
+[Speaker 3]: 我需要有一个更好的讲解。
+[Speaker 3]: 我觉得这个是重要的。
+[Speaker 3]: 但是就是抛去这个适配层以后，
+[Speaker 3]: 我觉得就是大家需求应该是不是的。
+[Speaker 0]: 嗯，
+[Speaker 1]: 是的，
+[Speaker 1]: 所以这个是不理解开的呢，
+[Speaker 1]: 跟我们长青实际上有很多共同之处，
+[Speaker 1]: 对吧？
+[Speaker 1]: 就是一个是建立一个生态。
+[Speaker 1]: 另外一个就是我们大家都来自不同的背景，
+[Speaker 1]: 互相交流碰撞，
+[Speaker 1]: 提出一个任何问题，
+[Speaker 1]: 实际上都是有价值的对吧？
+[Speaker 1]: 包括我们在学校教学生也一样，
+[Speaker 1]: 提出问题本身是一个很重要的学习的过程。
+[Speaker 3]: 以至于说我还想起来，
+[Speaker 3]: 我忘记说了一件事了。
+[Speaker 3]: 嗯嗯，
+[Speaker 3]: 这个这个这个点就是这个能看到我的 QNA，
+[Speaker 3]: 你看这里边是我和鸭哥啊在这里边回答所有的问题。
+[Speaker 3]: 就是包括就是你看这个你可以爱怎么跟克莱贝尔吵架怎么构建的。
+[Speaker 3]: 然后就是看这上面有多少个问题啊，
+[Speaker 3]: 是看不完的，
+[Speaker 3]: 应该是已经有上千个问题了。
+[Speaker 3]: 然后看每一个呢都会有我们的回复，
+[Speaker 3]: 就是往上往上拉往上拉它就又会出来，
+[Speaker 3]: 又会出来。
+[Speaker 3]: 就是有这么多个问题，
+[Speaker 3]: 就是所有的问题我们都会回答哦。
+[Speaker 3]: 所以说说我觉得就是在这个社区里边，
+[Speaker 3]: 大家就不用担心自己有任何东西学不懂。
+[Speaker 3]: 因为你在这里边有任何的问题，
+[Speaker 3]: 只要上来问，
+[Speaker 3]: 我们都会回答。
+[Speaker 1]: 嗯，
+[Speaker 1]: 还好，
+[Speaker 1]: 就是有这么有这么一个生态，
+[Speaker 1]: 这个大家都可以互相交流，
+[Speaker 1]: 对吧？
+[Speaker 1]: 我们也希望以后有机会组织我们这个国内的这个朋友到到你那去拜访啊这个呃到面对面的交流。
+[Speaker 1]: 呃，
+[Speaker 1]: 非常感谢这个孙博士，
+[Speaker 1]: 我觉得这个感谢你的时间，
+[Speaker 1]: 然后特别是现在是已经是晚上了。
+[Speaker 1]: 呃，
+[Speaker 1]: 我我们今天的交流，
+[Speaker 1]: 我觉得更加让我相信啊人工智能作为一个通用技术，
+[Speaker 1]: 它已经不是要不要参与的问题，
+[Speaker 1]: 而是怎么参与的问题。
+[Speaker 1]: 对吧那么 superleadal syademy 和常青学社，
+[Speaker 1]: 我们希望能够共同建造，
+[Speaker 1]: 建立一个参与的平台，
+[Speaker 1]: 学习的平台，
+[Speaker 1]: 跟得上人工智能的步伐。
+[Speaker 1]: 好，
+[Speaker 1]: 谢谢孙博士。
+[Speaker 1]: 那我们今天就到这儿啊，
+[Speaker 1]: 晚安。
+[Speaker 1]: 好的，
+[Speaker 1]: 嗯嗯，
+[Speaker 1]: 谢，
+[Speaker 1]: 谢谢老师。
+[Speaker 3]: 您师师苦安。
+[Speaker 3]: 嗯，
+[Speaker 1]: 对，
+[Speaker 3]: 谢谢，
+[Speaker 3]: 辛苦了啊。
