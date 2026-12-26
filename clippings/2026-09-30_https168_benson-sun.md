@@ -29,35 +29,18 @@ draft: true
 status: evergreen
 ---
 
-# 
+這輪迎接長牛：BTC/黃金的相關性升至歷史極值，BTC 主升段尚未觸發，山寨只做已經跑出來的主線 ZEC、HYPE、UNI、NEAR
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Benson Sun：比特幣正在黃金化！主升段還沒開始
-
-### 這輪迎接長牛：BTC/黃金的相關性升至歷史極值，BTC 主升段尚未觸發，山寨只做已經跑出來的主線 ZEC、HYPE、UNI、NEAR
-
-168X
-
-and
-
-Mr. Z
-
-Sep 30, 2026
-
-Share
+<https://www.youtube.com/watch?v=ScXtp6F4dpM>
 
 2026 年 9 月 29 日，星期二下午 2 點。沈寂數月後，Benson 重新回到 168X。過去幾個月他把大量時間留給家庭，交易上也以放貸、套利為主，直到最近市場重新出現“牛初”的跡象，他才開始重新增加方向性交易。
 
-本期 168X 請回 CoinKarma（@coinkarma_）的 Founder Benson（@BensonTWN）。這是他經歷的第 4 輪 Crypto 牛市，但這一次他的判斷和過去完全不同：比特幣正在從“高波動科技股 Beta”逐漸轉向真正的 Digital Gold；這輪牛市可能不會是一根衝天炮，而是更長的大週期裡不斷嵌套小週期。BTC 理想情景看 20 萬美元上下，但真正的主升段還沒出現；山寨也不再適合到處挖“隱藏 Alpha”，而是應該直接買已經被價格確認的主線。
+本期 168X 請回 CoinKarma（[@coinkarma_](https://x.com/coinkarma_)）的 Founder Benson（[@BensonTWN](https://x.com/BensonTWN)）。這是他經歷的第 4 輪 Crypto 牛市，但這一次他的判斷和過去完全不同：比特幣正在從“高波動科技股 Beta”逐漸轉向真正的 Digital Gold；這輪牛市可能不會是一根衝天炮，而是更長的大週期裡不斷嵌套小週期。BTC 理想情景看 20 萬美元上下，但真正的主升段還沒出現；山寨也不再適合到處挖“隱藏 Alpha”，而是應該直接買已經被價格確認的主線。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化主持人：Mr. Z（@168MrZ）& 來賓：Benson（@BensonTWN）收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Benson（[@BensonTWN](https://x.com/BensonTWN)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
 
 # 本文目錄
 
@@ -307,52 +290,8 @@ Benson：對，這兩件事情完全不衝突。該自己體面離場的時候�
 
 Mr. Z：所以這一集最後其實可以收斂成幾個很簡單的判斷：第一，BTC 正從高波動科技股 Beta 往 Digital Gold 走；第二，這輪可能不是幾個月的衝天炮，而是更長的大週期；第三，山寨不要到處幻想自己能挖到沒人發現的 Alpha，直接做已經被價格確認的主線；第四，真正的主升段看 ETF 資金，而真正的頂部要看機構流動性有沒有跟上。牛市最重要的不是永遠預測對，而是牛初敢下注、主升段敢坐住、所有人最興奮的時候還記得自己最後要下車。感謝 Benson 再次來到 168X！
 
-Subscribe
-
 ## 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

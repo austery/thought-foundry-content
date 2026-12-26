@@ -35,31 +35,13 @@ draft: true
 status: evergreen
 ---
 
-# 
+美國經濟正在進入由 AI CapEx 驅動的新基建週期，AI 商業化則剛開始兌現過去一年投入的算力
 
-Subscribe
+> 內地身分 5 分鐘極速開戶 BIT [@BITstocks_CN](https://x.com/BITstocks_CN) 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅
+> 透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！
+> 👉 立即註冊：[https://www.bit.com/zh/register?invite_code=BMDMP4](https://www.bit.com/zh/register?invite_code=BMDMP4)
 
-Sign in
-
-Translate
-
-# Qinbafrank：AI 商業化才剛開始！11/9 後小心 Anthropic 吸血，Crypto 等流動性回歸
-
-### 美國經濟正在進入由 AI CapEx 驅動的新基建週期，AI 商業化則剛開始兌現過去一年投入的算力
-
-168X
-
-and
-
-Mr. Z
-
-Nov 04, 2026
-
-2
-
-Share
-
-> 內地身分 5 分鐘極速開戶 BIT @BITstocks_CN 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！👉 立即註冊：https://www.bit.com/zh/register?invite_code=BMDMP4
+<https://www.youtube.com/watch?v=8N1Ytn3Sap8>
 
 2026 年 10 月 29 日，168X 第四次邀請 Qinbafrank（@qinbafrank）。這場對話從 FOMC、美伊戰爭、油價與通脹一路展開到 Microsoft、Google、Anthropic、AI CapEx 回報、Cloud、Agent、AI for Science，再到 Crypto 的 TGA 流動性、合規融資與 Tokenization。
 
@@ -67,9 +49,10 @@ Share
 
 所以 AI 沒有結束，但已經進入下半場。未來不是所有 AI 股票一起漲，而是要開始回答：誰真的把 CapEx 變成 Revenue？誰擁有企業入口？誰能在 Token 越來越便宜以後拿走更多利潤？
 
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 主持人：Mr. Z（@168MrZ）& 來賓：Qinbafrank（@qinbafrank）👉 收聽訪談：Spotify | YouTube
-
-Subscribe
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+K9xcQ2oSWBhiMjVl)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Qinbafrank（[@qinbafrank](https://x.com/qinbafrank)）
+> 👉 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/@168X_Fortune)
 
 # 本文目錄
 
@@ -453,48 +436,4 @@ Mr. Z：這一集最後，我把 Qinbafrank 的框架收斂成 6 個判斷。
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-2
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

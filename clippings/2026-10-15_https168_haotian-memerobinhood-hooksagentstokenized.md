@@ -36,27 +36,9 @@ draft: true
 status: evergreen
 ---
 
-# 
+流動性正在回歸，但市場仍處於高 PVP 的非共識牛初；Robinhood 第一波靠 Meme 與 Launchpad 引流，第二波要看 Hooks、Agent Trading 與 Tokenized Stock DeFi，二級則回到 PMF、新趨勢與新共識。
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Haotian：牛市初期別只追 Meme！Robinhood 下一棒是 Hooks、Agents、Tokenized Stock DeFi
-
-### 流動性正在回歸，但市場仍處於高 PVP 的非共識牛初；Robinhood 第一波靠 Meme 與 Launchpad 引流，第二波要看 Hooks、Agent Trading 與 Tokenized Stock DeFi，二級則回到 PMF、新趨勢與新共識。
-
-168X
-
-and
-
-Mr. Z
-
-Oct 15, 2026
-
-Share
+<https://www.youtube.com/watch?v=MsmGCbYAu8Q>
 
 2026 年 10 月 14 日，168X 邀請 Amber Group Advisor Haotian（@tmel0211）聊了一場 Robinhood Chain 與新一輪山寨行情。
 
@@ -66,9 +48,10 @@ Haotian 的判斷：牛市可能已經開始，但現在仍然是一個流動性
 
 而二級市場也在發生類似變化。上一輪靠高 FDV、VC 背書和遙遠 Roadmap 就能獲得溢價的模式正在失效，新的篩選方式反而更簡單：有沒有 PMF？是不是新趨勢？市場有沒有新的共識形成？
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化主持人：Mr. Z（@168MrZ） & 來賓：Haotian（@tmel0211）收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)） & 來賓：Haotian（[@tmel0211](https://x.com/tmel0211)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
 
 ## 本文目錄
 
@@ -288,52 +271,8 @@ Haotian：我覺得現在市場最需要的，恰恰不是更多情緒，而是�
 
 Mr. Z：這一集最後，我會把 Haotian 的框架收斂成 4 個判斷。第一，現在仍然是高 PVP、流動性試探性回歸的牛市初期，所以“牛市來了”不等於所有 Alt 都會普漲；第二，Robinhood 第一階段靠 Meme 和 Launchpad 完成了引流，但第二階段真正要驗證的是 Hooks、Agent Trading，以及能夠沉澱真實 Tokenized Stocks 的 DeFi；第三，二級市場的篩選標準已經從 VC 背書和高 FDV，轉向 PMF、新趨勢和新共識，Privacy、PerpDEX、AI、Post-Quantum 是目前最值得持續跟蹤的幾條線；第四，這一輪最容易虧錢的，可能不是看錯方向，而是在正確方向裡太早 FOMO。先找到趨勢，再確認 Product 和 Value Accrual，最後才決定什麼時候下注。感謝 Haotian 來到 168X！
 
-Subscribe
-
 ## 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

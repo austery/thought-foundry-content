@@ -36,39 +36,21 @@ draft: true
 status: evergreen
 ---
 
-# 
+Robinhood 正把股票變成可組合資產：發行權、流動性和路由權同時重估，$AI、$PONS 只是第一階段，真正的大機會在 RWA DeFi
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Alu：Robinhood Chain 正在爆發！$AI、$PONS 之後，下一輪財富效應在 RWA DeFi
-
-### Robinhood 正把股票變成可組合資產：發行權、流動性和路由權同時重估，$AI、$PONS 只是第一階段，真正的大機會在 RWA DeFi
-
-168X
-
-and
-
-Mr. Z
-
-Oct 03, 2026
-
-1
-
-Share
+<https://www.youtube.com/watch?v=APpGGHXXaVY>
 
 2026 年 9 月 30 日，星期三晚上 7 點。Crypto 牛市重新有了溫度，168X 也開始把更多注意力重新放回鏈上，而這一輪我們第一個重點研究的生態就是 Robinhood Chain。它主網上線只有幾個月，卻已經從單純的“股票代幣”迅速長出 Launchpad、幣股配對、LP、Treasury、Agent、Meme、DeFi 和各種新的流動性機制。
 
-本期 168X 請來獨立鏈上研究員 Alu（@alu1337）。他從 Robinhood Chain 上線第一天就開始追蹤生態，早期參與過 DELTA、HOOKR、PROLOGUE，後來又提前佈局 Solana 上的 STONK。這一集我們從 Robinhood 為甚麼可能衝擊主流公鏈 Top 3 開始，一路拆 LONG、PONS 兩套完全不同的 Launchpad 模型，再深入聊 $AI、 $SHROOM、 $OPEN、 $BUN、 $PAID（Solana 生態）、 $UBIK、 $HOOKR、 $ZZZ，以及下一階段真正可能打開估值空間的 RWA＋DeFi。
+本期 168X 請來獨立鏈上研究員 Alu（[@alu1337](https://x.com/alu1337)）。他從 Robinhood Chain 上線第一天就開始追蹤生態，早期參與過 DELTA、HOOKR、PROLOGUE，後來又提前佈局 Solana 上的 STONK。這一集我們從 Robinhood 為甚麼可能衝擊主流公鏈 Top 3 開始，一路拆 LONG、PONS 兩套完全不同的 Launchpad 模型，再深入聊 $AI、 $SHROOM、 $OPEN、 $BUN、 $PAID（Solana 生態）、 $UBIK、 $HOOKR、 $ZZZ，以及下一階段真正可能打開估值空間的 RWA＋DeFi。
 
 Alu 的判斷是：股票上鏈只是第一步，真正大的機會是把股票變成 Crypto Native 的可組合資產。未來誰掌握發行、流動性、路由和規則，誰才真正控制 Robinhood Chain 的價值。
 
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 加入 Robinhood 中文討論群，獲取 Robinhood 生態最前沿資訊主持人：Mr. Z（@168MrZ）& 來賓：Alu（@alu1337）收聽訪談：Spotify | YouTube
-
-Subscribe
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 加入 [Robinhood 中文討論群](https://t.me/robinhood_chain_zh)，獲取 Robinhood 生態最前沿資訊
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Alu（[@alu1337](https://x.com/alu1337)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/APpGGHXXaVY)
 
 # 本文目錄
 
@@ -312,54 +294,8 @@ Alu：這一輪不是不能買 Narrative，而是你要知道自己到底在買�
 
 Mr. Z：這一集最後，其實 Robinhood 的邏輯可以收斂得很簡單：Robinhood 自己最大的 Moat 是合規入口、零售 Distribution 和 RWA；LONG、PONS 分別代表內化和外化兩條發行路線；$AI、$SHROOM、$HOOKR、$UBIK 這些項目，則是在搶流動性、規則、路由和 Agent Infrastructure。更大的 Alpha 可能還不在今天這些 Meme，而是在股票真正變成可組合資產以後長出來的 RWA DeFi。牛市初期最重要的，也不是掃遍每一個新幣，而是找到真正能夠形成正向飛輪的少數項目，然後給 Winner 足夠的時間。感謝 Alu 今天第一次來到 168X，把 Robinhood 生態完整拆了一遍！
 
-Subscribe
-
 # 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-1
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

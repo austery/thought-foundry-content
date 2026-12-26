@@ -47,25 +47,13 @@ draft: true
 status: evergreen
 ---
 
-# 
-
-Subscribe
-
-Sign in
-
-Translate
-
-# Rick：別猜 V、U 還是 W，留在場內等 AI 再加速
-
-168X
-
-Oct 29, 2026
-
-Share
-
-> 內地身分 5 分鐘極速開戶 BIT @BITstocks_CN 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！👉 立即註冊：https://www.bit.com/zh/register?invite_code=BMDMP4
-
 Frontier AI 正從賣 Subscription、API 和 Token，走向直接出售科研與商業結果；算力軍備競賽不會因為短期 ARR 放緩停止，但 Alpha 正從“所有 AI 都漲”收斂到 Storage、Fab、Equipment 與 Bio
+
+> 內地身分 5 分鐘極速開戶 BIT [@BITstocks_CN](https://x.com/BITstocks_CN) 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅
+> 透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！
+> 👉 立即註冊：[https://www.bit.com/zh/register?invite_code=BMDMP4](https://www.bit.com/zh/register?invite_code=BMDMP4)
+
+<https://www.youtube.com/watch?v=dO2b_WmTl5c>
 
 2026 年 10 月 28 日，168X 再次邀請 Rick（@rickawsb），從 Anthropic IPO 開始，一路聊到 Frontier Model、AI for Science、Recursive Self-Improvement、Hyperscaler CapEx、半導體、Memory、Neocloud，以及 Crypto 正在面對的新風險。
 
@@ -73,9 +61,10 @@ Rick 這次最核心的判斷，比單純“繼續 Long AI”更進一步：市�
 
 這也改變了他的資產選擇。Rick 已經減掉大部分 NVIDIA，更偏好擁有製造、認證、設備與不可壓縮時間壁壘的公司；Storage 仍然是其最大倉位，之後是 Chip、Bio 與 Equipment。Crypto 則剛好相反，他長期比過去任何時候都更看好 Agentic Economy on Crypto，卻因為 AI 對數學、Cryptography 與 Quantum 的加速，選擇先把 BTC 基本清掉。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 主持人：Mr. Z（@168MrZ）& 來賓：Rick（@rickawsb）👉 收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+K9xcQ2oSWBhiMjVl)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Rick（[@rickawsb](https://x.com/rickawsb)）
+> 👉 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/@168X_Fortune)
 
 # 本文目錄
 
@@ -353,46 +342,4 @@ Mr. Z：這一集最後，我把 Rick 的框架收斂成 5 個判斷。第一，
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

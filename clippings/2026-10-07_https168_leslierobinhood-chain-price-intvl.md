@@ -42,39 +42,22 @@ draft: true
 status: evergreen
 ---
 
-# 
+先看 $AI、$PONS、$SHROOM、$HOOKR、$ORBIO，再看 $ZRO、$WLD、$NEAR：這一輪山寨不是只講故事，而是 Revenue、Mindshare 和新敘事一起定價
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Leslie：Robinhood Chain 還遠沒 Price In！TVL 看 100 億，Revenue Altseason 才剛開始
-
-### 先看 $AI、$PONS、$SHROOM、$HOOKR、$ORBIO，再看 $ZRO、$WLD、$NEAR：這一輪山寨不是只講故事，而是 Revenue、Mindshare 和新敘事一起定價
-
-168X
-
-and
-
-Mr. Z
-
-Oct 07, 2026
-
-Share
+<https://www.youtube.com/watch?v=pX1CK2lP4js>
 
 2026 年 10 月 6 日，星期二晚上 7 點。Robinhood Chain 上線只有幾個月，TVL 已經來到約 10 億美元，鏈上交易、Launchpad、Stock Token、LP、AI Agent 和 DeFi Infrastructure 也開始同時生長。第一波“股票上鏈”的故事已經被市場看到，但這一輪 Alpha 到底 Price In 了多少？
 
-本期 168X 請來 Leslie（@lesliewins_）。Leslie 過去曾參與 Origin Protocol、Aave 與 Berachain 生態，對 DeFi、Money Market 與鏈上流動性有長期研究，也因為 Berachain 開發者開始遷移 Robinhood，對這條新生態持續追蹤。
+本期 168X 請來 Leslie（[@lesliewins_](https://x.com/lesliewins_)）。Leslie 過去曾參與 Origin Protocol、Aave 與 Berachain 生態，對 DeFi、Money Market 與鏈上流動性有長期研究，也因為 Berachain 開發者開始遷移 Robinhood，對這條新生態持續追蹤。
 
 這一集我們從 Robinhood Chain 的真正護城河開始，聊到官方 Distribution 為什麼反而可能是現在最大的短板，再直接拆 $AI、$PONS、$SHROOM、$HOOKR、$ORBIO、$INDEX、$BONER、$MCD，以及 Robinhood 之外的 $ZRO、$WLD、$NEAR。
 
 Leslie 的判斷是：這一輪 Altseason 還是會來，但遊戲規則已經變了。過去有故事就能漲，現在 Fundamental 是入場券，Revenue 是底盤，Mindshare 決定溢價，而真正能跑出大行情的資產，必須同時滿足“有東西”和“有故事”。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化主持人：Mr. Z（@168MrZ）& 來賓：Leslie（@lesliewins_）收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Leslie（[@lesliewins_](https://x.com/lesliewins_)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/pX1CK2lP4js)
 
 # 本文目錄
 
@@ -294,52 +277,8 @@ Mr. Z：Robinhood 第一階段把“大股票”搬上鏈，下一階段真正�
 
 Mr. Z：這一集最後我覺得可以收斂成 4 個判斷。第一，Robinhood Chain 現在 10 億美元 TVL 遠不是終局，這一輪有機會往 70 至 100 億美元走；第二，現在生態最值得看的不是更多 Meme，而是 $AI、$PONS 這樣的入口，加上 $SHROOM、$HOOKR、$INDEX 的流動性基礎設施，以及 $ORBIO 這種有 Externality 的新資本市場；第三，這輪 Altseason 的估值方式已經徹底改變，Fundamental 是入場券，Mindshare 和新故事決定溢價；第四，Robinhood 真正的大機會還在後面，當股票可以被自由 Tokenize、借貸、抵押、做 LP，再和 Meme 與 AI Agent 組合，它才會真正變成一個鏈上資本市場。感謝 Leslie 第一次來到 168X！
 
-Subscribe
-
 # 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

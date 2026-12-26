@@ -42,35 +42,19 @@ draft: true
 status: evergreen
 ---
 
-# 
+AI 需求仍旺盛，宏觀壓著市場：中期選舉一過，年底行情才開場
 
-Subscribe
-
-Sign in
-
-Translate
-
-# qinbafrank：AI 需求旺盛！年底行情才開場
-
-### AI 需求仍旺盛，宏觀壓著市場：中期選舉一過，年底行情才開場
-
-168X
-
-and
-
-Mr. Z
-
-Sep 01, 2026
-
-Share
+<https://www.youtube.com/watch?v=1dWWCub02P4>
 
 台北時間 2026 年 8 月 31 日，週一晚上 7 點。上週五沃許在 Jackson Hole 把對通脹的鷹派立場講到了明處，10 年美債 4.7%、30 年 5.2%，油價在 90 上下震盪；另一邊，比特幣在 8 月 19 號之後一路突破 7 萬、短暫站上 8 萬，半導體 SOX 的估值卻回落到接近去年關稅戰的低點。基本面很硬，宏觀也很硬，兩股力量撞在一起，市場到底在什麼位置？
 
 本期 168X 戰情室第三次請回 qinbafrank（@qinbafrank）：6 月 11 號在直播裡喊比特幣進入配置區間，7 月 2 號看到 Meta 出售算力的報道就減倉，7 月 8 號寫下 CSP 價值重估。這一集他把年底前的地圖攤開來講：長債收益率的三條腿是油價、赤字和 AI 發債，10 年美債 4.6% 以下之前市場困在估值摩擦區；CSP 靠開源模型和中等模型改寫成本結構，三季度財報會非常驚豔；「下一個 coding 在哪」這個問題本身就錯了，coding 正在成為所有非 coding 工作流的鋪路技術；Anthropic IPO 光是路演階段就可能吸走 3,000 億美金的流動性；比特幣 9 月中下旬到 10 月有回踩，11 月之前把子彈打完。留給投資人的一句話：儘量低買不追高，牛回速歸的時候，減一減是對的！
 
-Subscribe
-
-> 👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈本文為 168X（@168X_Fortune）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界主持人：Mr. Z（@168MrZ）& 來賓：qinbafrank（@qinbafrank）收聽訪談：Spotify | YouTube👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+> 本文為 [168X](http://168x.club/)（[@168X_Fortune](https://x.com/168X_Fortune)）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：qinbafrank（[@qinbafrank](https://x.com/qinbafrank)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
 # 本文目錄
 
@@ -292,56 +276,12 @@ qinbafrank：我的思路一直是儘量不追高，但抄底一定要敢抄，�
 
 Mr. Z：這一集從 7 月 2 號的減倉警訊講到 10 年美債 4.6% 的拐點，從 CSP 的成本結構講到 coding 怎麼給非 coding 鋪路，再從 Anthropic 的 IPO 吸血講到合規 ICO 2.0。168X 是幣圈跟 AI 美股的談話性節目：行情好，認真聊行情；行情不好，大家抱團取暖。非常感謝 Frank 哥今天跟大家聊了這麼多。下一集，9 月 2 號星期三上午 11 點香港時間，請來 3x Long Labubu。每週平日晚上，我們不見不散！
 
-Subscribe
+👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
-👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
-
-👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
 
 # 關於 168X
 
-168X 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 Mr. Z 主持
+[168X](https://168x.club/) 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 [Mr. Z](https://x.com/168MrZ) 主持
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

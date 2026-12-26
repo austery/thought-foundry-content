@@ -44,35 +44,19 @@ draft: true
 status: evergreen
 ---
 
-# 
+低垂的果實已經摘完：Alpha 正從敘事轉向現金流、分發、PMF
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Lao Bai：這是 Crypto 最後一輪像樣的牛市！RWA、Perp、Privacy 三條主線
-
-### 低垂的果實已經摘完：Alpha 正從敘事轉向現金流、分發、PMF
-
-168X
-
-and
-
-Mr. Z
-
-Sep 24, 2026
-
-Share
+<https://www.youtube.com/watch?v=TqTPYaVTFIA>
 
 2026 年 9 月 23 日，星期三晚上 7 點。Crypto 重新回暖，Robinhood、Perp DEX、Privacy、RWA 一批資產開始重新吸引資金，但這輪市場最明顯的不同，是大家已經很難再找到一個像 2017 年 ICO、2020 年 DeFi Summer、隨後 NFT 和 GameFi 那樣完全陌生的新故事。容易摘的果實越來越少，市場開始從“講甚麼故事”，轉向“誰真的找到了 PMF”。
 
-本期 168X 請回老朋友 Lao Bai（@Wuhuoqiu）。最近他的主要精力都放在 Robinhood，用他的話講，就是“去魚多的地方打魚”。這一集從 BTC、ETH、HYPE、BNB、SOL，一路聊到 Robinhood、股票代幣、AI Agent、GPU RWA、Fomo、Perp DEX、HIP-3，再往後拆到 Crypto 一級市場為甚麼幾乎死掉。最後他就一個結論：如果現在是牛初，這可能是 Crypto 最後一輪“像樣的牛市”，這一輪的主線只有三條，分別是 RWA、Perp、Privacy。
+本期 168X 請回老朋友 Lao Bai（[@Wuhuoqiu](https://x.com/Wuhuoqiu)）。最近他的主要精力都放在 Robinhood，用他的話講，就是“去魚多的地方打魚”。這一集從 BTC、ETH、HYPE、BNB、SOL，一路聊到 Robinhood、股票代幣、AI Agent、GPU RWA、Fomo、Perp DEX、HIP-3，再往後拆到 Crypto 一級市場為甚麼幾乎死掉。最後他就一個結論：如果現在是牛初，這可能是 Crypto 最後一輪“像樣的牛市”，這一輪的主線只有三條，分別是 RWA、Perp、Privacy。
 
-Subscribe
-
-> 👉  訂閱 168X Substack 👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化168X 是專注 AI、半導體、Web3 的華語科技媒體主持人：Mr. Z（@168MrZ）& 來賓：Lao Bai（@Wuhuoqiu）收聽訪談：Spotify | YouTube
+> 👉 訂閱 [168X](https://open.substack.com/users/486142332-168x?utm_source=mentions) Substack
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Lao Bai（[@Wuhuoqiu](https://x.com/Wuhuoqiu)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
 
 # 本文目錄
 
@@ -224,7 +208,7 @@ Mr. Z：Fomo 最近很熱。我自己的感覺是，它最厲害的地方就是�
 
 Lao Bai：這個總結我認同。但我覺得 Fomo 真正贏的地方不只是 Apple Pay，而是 Social Trading。你可以看到你 Follow 的那些車頭，他們在買甚麼、甚麼時候買，而且這個資訊是即時的。
 
-Lao Bai：以前比如說你關注大宇（@BTCdayu），他買了一個幣，可能過一段時間才在 X 上發觀點。你看到以後還要理解他的邏輯，再打開交易平台，再自己下單。Fomo 把這個時間差幾乎全部壓掉了。他買入的一瞬間，你手機直接彈出來“大宇買入了 20 萬美元某個 Token”，你可以馬上跟。
+Lao Bai：以前比如說你關注大宇（[@BTCdayu](https://x.com/BTCdayu)），他買了一個幣，可能過一段時間才在 X 上發觀點。你看到以後還要理解他的邏輯，再打開交易平台，再自己下單。Fomo 把這個時間差幾乎全部壓掉了。他買入的一瞬間，你手機直接彈出來“大宇買入了 20 萬美元某個 Token”，你可以馬上跟。
 
 Lao Bai：未來甚至可以直接做 Copy Trading。這個體驗和“我看完他的推特以後自己驗證，再去下單”，完全不是一個量級。我覺得 Fomo 真正贏的是這一點。
 
@@ -304,56 +288,12 @@ Lao Bai：AI 方向，我會把 VVV 和 Bittensor 放進觀察名單。Bittensor
 
 Mr. Z：所以最後總結，這輪不是沒有 Alpha，只是 Alpha 已經從“誰能編出下一個新故事”，變成“誰真的跑出 PMF、誰真的賺錢、誰能把價值回流給 Token”。如果這一輪真的是最後一輪像樣的牛市，最重要的可能不是找 100 個幣，而是把真正有魚的幾個池子看得足夠深。感謝 Lao Bai 今天再次來到 168X，我們這一集真的聊了非常多，也希望大家都能從裡面找到自己這一輪最值得盯的機會。
 
-Subscribe
+👉 推特追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，每天更新 AI、半導體與 Web3 前沿資訊
 
-👉 推特追蹤 @168X_Fortune，每天更新 AI、半導體與 Web3 前沿資訊
-
-👉 加入 168X 研究討論群，交流各大資產最新變化
+👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流各大資產最新變化
 
 # 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

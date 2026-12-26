@@ -34,43 +34,26 @@ draft: true
 status: evergreen
 ---
 
-# 
+看好一個生態，不等於現在就能選出最終贏家
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Alvin：Robinhood 的下一隻龍頭可能還沒出現
-
-### 看好一個生態，不等於現在就能選出最終贏家
-
-168X
-
-and
-
-Mr. Z
-
-Nov 10, 2026
-
-Share
-
-內地身分 5 分鐘極速開戶 BIT 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅
+內地身分 5 分鐘極速開戶 [BIT 證券](https://x.com/BITstocks_CN)｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金｜Non-CRS 交易免稅
 
 透過 168X 註冊並完成核驗，即可加入 168X Trading Room，取得 BIT 獨家研報！
 
-👉 立即註冊：BIT Securities
+👉 立即註冊：[BIT Securities](https://www.bit.com/zh/register?invite_code=BMDMP4)
 
-本期 168X 再次邀請幣研創辦人 Alvin，從香港金融科技週的現場觀察，聊到傳統資金為什麼仍在等待、反彈條件、Robinhood 有沒有機會複製 Solana，以及研究者如何在不斷變化的生態裡尋找早期機會。
+<https://www.youtube.com/watch?v=j2voY9YdAc8>
+
+本期 168X 再次邀請幣研創辦人 [Alvin](https://x.com/Alvin0617)，從香港金融科技週的現場觀察，聊到傳統資金為什麼仍在等待、反彈條件、Robinhood 有沒有機會複製 Solana，以及研究者如何在不斷變化的生態裡尋找早期機會。
 
 這次對話裡，我們對 Robinhood 的分歧很直接：沒有原生代幣，投資者應該透過什麼資產捕捉生態成長？官方願意投入多少資源？如果真的出現一輪生態行情，今天最受關注的項目，會不會根本不是最後的贏家？
 
 Alvin 的回答沒有把這些問題一筆帶過。他一方面看好生態繼續成長，另一方面也強調早期項目更替很快，大額投入必須了解團隊。他最值得記住的一句話是：一條鏈的 Beta，也可以成為整個市場的 Alpha。 但前提是，你選對生態，也參與得夠早。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 主持人：Mr. Z & 來賓：Alvin👉 收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 [加入 168X 研究討論群](https://t.me/+K9xcQ2oSWBhiMjVl)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 主持人：[Mr. Z](https://x.com/168MrZ) & 來賓：[Alvin](https://x.com/Alvin0617)
+> 👉 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/watch?v=j2voY9YdAc8)
 
 # 本文目錄
 
@@ -256,52 +239,4 @@ Alvin：對，差別很大。我們現在回頭看 Solana，會覺得它後來�
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for
-
-writing,
-
-podcasting,
-
-and
-
-media founders.
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

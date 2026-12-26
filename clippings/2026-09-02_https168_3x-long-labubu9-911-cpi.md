@@ -46,33 +46,19 @@ draft: true
 status: evergreen
 ---
 
-# 
+減少交易，就是最好的交易
 
-Subscribe
-
-Sign in
-
-Translate
-
-# 3X Long Labubu：9 月全是雷！9/11 CPI 之後就空手
-
-### 減少交易，就是最好的交易
-
-168X
-
-and
-
-Mr. Z
-
-Sep 02, 2026
-
-Share
+<https://www.youtube.com/watch?v=rTjC-zso-yA>
 
 2026 年 9 月 2 日週三早上 11 點，四重利空疊在同一張桌上：10 年期美債殖利率站上 4.8%，2025 年 1 月以來最高，30 年期逼近 5.3%；Jackson Hole 上沃許放出鷹派發言；Anthropic 的 ARR 傳聞低於預期；美國政客開始阻撓 Data Center 建設，伊朗與美國的衝突又起。8 月賺到的錢，很多人這幾天全數吐了回去。
 
 本期 168X 戰情室請回 3X Long Labubu（@labubu_trader），AI Infra 出身、橫跨科技股與宏觀事件交易的 Trader。這一集他把 9 月的地圖攤開：一切資產以利率為錨，長端下不來，是因為 CSP 發債搶的就是美債的錢；沃許不能再模糊不清，只要把路徑講清楚，加息反而可能是利多；做多黃金，本質是做空美國的信用；Anthropic 的 ARR 650 億是 IPO 前的蹲低跳高，上市前吸血、上市後解放。至於操作，他只有一句：這個神經病市場裡，減少交易就是最重要的事，CPI 之後不動作，留一手 2028 年的 leap call！
 
-> 👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈本文為 168X（@168X_Fortune）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界主持人：Mr. Z（@168MrZ）& 來賓：3X Long Labubu（@labubu_trader）收聽訪談：Spotify | YouTube👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+> 本文為 [168X](http://168x.club/)（[@168X_Fortune](https://x.com/168X_Fortune)）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：3X Long Labubu（[@labubu_trader](https://x.com/labubu_trader)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
 # 本文目錄
 
@@ -222,56 +208,12 @@ Mr. Z：最後有沒有什麼想跟大家提勉的？
 
 Mr. Z：一場訪談，從 4.8% 的 10 年期講到阿拉巴馬的聽證會，把 9 月每一顆雷都標在了地圖上。168X 是幣圈跟 AI 美股的談話性節目：行情好，認真聊行情；行情不好，大家抱團取暖。這集跟 Herman 的 1998 論、鐵柱的保美債論放在一起看，長端利率這條線就全通了。每週平日晚上，我們不見不散！
 
-Subscribe
+👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
-👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
-
-👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
 
 # 關於 168X
 
-168X 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 Mr. Z 主持
+[168X](https://168x.club/) 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 [Mr. Z](https://x.com/168MrZ) 主持
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168x_fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

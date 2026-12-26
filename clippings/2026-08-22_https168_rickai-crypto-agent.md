@@ -41,35 +41,19 @@ draft: true
 status: evergreen
 ---
 
-# 
+AI 把 GDP 的天花板掀了，Crypto 的引擎剛點火，你還在問泡沫在哪裡？
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Rick：AI 沒泡沫！這輪 Crypto 押美股上鏈和 Agent 經濟
-
-### AI 把 GDP 的天花板掀了，Crypto 的引擎剛點火，你還在問泡沫在哪裡？
-
-168X
-
-and
-
-Mr. Z
-
-Aug 22, 2026
-
-Share
+<https://www.youtube.com/watch?v=fa430LYYOP8&t=81s>
 
 2026 年 8 月 21 日中午 12 點，美股空頭的論據越堆越高：存儲漲太兇、資本開支太瘋、40 萬億美債懸在頭上。但同一天，JP Morgan 最新預估 Q3 NAND 漲價 50%，顯卡租金與消費級顯卡的價格漲到「以後買電腦要貸款」；前一天，Moderna 的 mRNA 黑色素瘤疫苗報捷，公告裡明寫 AI 加速了疫苗的發現。價格信號與基本面，一起站在了多頭那邊。
 
 本期 168X 再度請回我們的老朋友 Rick（@rickawsb）。上一集挖掘機老師把悲觀講到明處，這一集 Rick 把多頭邏輯講到根上：範式轉移不是每個月在發生，是每天在發生：一個碼農都能用 AI 做出抗癌疫苗，token 是 3 塊還是 300 塊一百萬，完全不重要；40 萬億美債會被 AI 拉起來的 GDP 增速輕鬆跑贏；宏觀已死，唯一的宏觀是 AI 產業本身的資金需求；Anthropic 值 2 萬億不貴，4 萬億都沒問題；人形機器人是一個錯誤，但機器人的 GPT-3.5 時刻已經非常近。散戶與創業者該做什麼？他只留一句話：Boil the Ocean，直接去做那件不可能的事！
 
-Subscribe
-
-> 👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈本文為 168X（@168X_Fortune）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界主持人：Mr. Z（@168MrZ）& 來賓：Rick（@rickawsb）收聽訪談：Spotify | YouTube👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+> 本文為 [168X](http://168x.club/)（[@168X_Fortune](https://x.com/168X_Fortune)）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Rick（[@rickawsb](https://x.com/rickawsb)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/fa430LYYOP8)
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
 # 本文目錄
 
@@ -177,56 +161,12 @@ Rick：分享一個看市場、看世界的方法論。YC 的老闆 Gary Tan 專
 
 Mr. Z：一場訪談，從 NAND 漲價講到抗癌疫苗，從 40 萬億美債講到 Agent 挖礦，最後停在 Boil the Ocean。168X 是幣圈跟 AI 美股的康熙來了，談話性節目：行情好，認真聊行情；行情不好，大家抱團取暖。歡迎回顧前兩天與 AI 產業挖掘機、陳桂林的兩場對談：三種完全不同的視角放在一起看，才是 168X 想給你的東西。下週起，鐵柱與貝格先生也將先後做客，每週平日晚上，我們不見不散！
 
-Subscribe
+👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
 
-👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
-
-👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
 
 # 關於 168X
 
-168X 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 Mr. Z 主持
+[168X](https://168x.club/) 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 [Mr. Z](https://x.com/168MrZ) 主持
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168x_fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

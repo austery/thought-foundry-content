@@ -36,25 +36,11 @@ draft: true
 status: evergreen
 ---
 
-# 
+Crypto 沒有消失，但已經從 Wild West 進入 Fintech 時代：真正的大機會收斂到“萬物上鏈”與“美元進入一切”
 
-Subscribe
+<https://www.youtube.com/watch?v=fRefKEbzs7I>
 
-Sign in
-
-Translate
-
-# Jason Kam：Crypto VC 會消失！下一輪別再找 100x 新故事，直接買贏家
-
-### Crypto 沒有消失，但已經從 Wild West 進入 Fintech 時代：真正的大機會收斂到“萬物上鏈”與“美元進入一切”
-
-168X
-
-Oct 22, 2026
-
-Share
-
-本篇由 BIT @BITstocks_CN 贊助播出。透過 168X 專屬連結註冊 BIT：https://invest.bitappshare.com/uni/zh-tw/h5/us-invitation?invite_code=BMDMP4&source=us_stock；10/22 起，168X 每天抽出 1 位成功透過該連結註冊的使用者，送出 $30！
+本篇由 [BIT @BITstocks_CN](https://x.com/BITstocks_CN) 贊助播出。透過 168X 專屬連結註冊 BIT：[https://invest.bitappshare.com/uni/zh-tw/h5/us-invitation?invite_code=BMDMP4&source=us_stock](https://invest.bitappshare.com/uni/zh-tw/h5/us-invitation?invite_code=BMDMP4&source=us_stock)；10/22 起，168X 每天抽出 1 位成功透過該連結註冊的使用者，送出 $30！
 
 2026 年 10 月 21 日，168X 邀請 Jason Kam，Folius Ventures 的 Founder，聊了一場橫跨 Crypto VC、Bitcoin、AI、半導體與中國科技股的對話。
 
@@ -62,9 +48,10 @@ Jason 的變化本身就是這一輪市場最值得觀察的信號。Folius 從 
 
 原因不是“Crypto 又出現了一個新 Narrative”，恰恰相反。Jason 的判斷是，過去幾輪能夠講的故事基本都已經試完，真正跑出 PMF 的賽道正在快速收斂。未來贏家可能不再來自“尋找下一個沒人聽過的新幣”，而是在已經被驗證的巨大市場里，找到真正能夠長期佔據份額的 Winner。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 主持人：Mr. Z（@168MrZ）& 來賓：Jason Kam（@MapleLeafCap），Folius Ventures Founder👉 收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 主持人：[Mr. Z](https://x.com/168MrZ)（@168MrZ）& 來賓：[Jason Kam](https://x.com/MapleLeafCap)（@MapleLeafCap），Folius Ventures Founder
+> 👉 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/@168X_Fortune)
 
 # 本文目錄
 
@@ -346,46 +333,4 @@ Mr. Z：這一集最後，我把 Jason 的框架收斂成 5 個判斷。第一�
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

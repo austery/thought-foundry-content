@@ -37,29 +37,9 @@ draft: true
 status: evergreen
 ---
 
-# 
+Cards 已經搶下 Agent 支付，Crypto 真正的價值轉向隱私、金融自主權與 Agentic UX；Hyperliquid 在擴張市場而非單純蠶食 CEX，Robinhood Chain 還要證明 RWA 與開發者生態
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Dragonfly’s Haseeb：Agents 不需要 Crypto，人類才需要！
-
-### Cards 已經搶下 Agent 支付，Crypto 真正的價值轉向隱私、金融自主權與 Agentic UX；Hyperliquid 在擴張市場而非單純蠶食 CEX，Robinhood Chain 還要證明 RWA 與開發者生態
-
-168X
-
-and
-
-Mr. Z
-
-Oct 15, 2026
-
-2
-
-Share
+<https://www.youtube.com/watch?v=nMNxVvB0OS4>
 
 2026 年 10 月 12 日，星期一下午 2 點。168X 再次請來 Dragonfly Managing Partner Haseeb Qureshi（@hosseeb）。距離我們上一次在香港見面已經過去大半年，Crypto 市場經歷了一輪明顯回撤，又重新開始恢復溫度。Crypto 今年有點無聊，但他覺得 Bull Market 正在回來。
 
@@ -69,9 +49,10 @@ Share
 
 這場我們從 AI Agents、Privacy、Agentic Finance，一路聊到 Robinhood Chain、Hyperliquid、HIP-3、Equity Perps、Dragonfly 下一階段，以及為什麼 Haseeb 認為未來甚至可能不再有「Crypto VC」這個分類。
 
-Subscribe
-
-> 👉 追蹤 168X，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化主持人：Mr. Z ＆ 來賓：Haseeb Qureshi收聽訪談：Spotify | YouTube
+> 👉 追蹤 [168X](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：[Mr. Z](https://x.com/168MrZ) ＆ 來賓：[Haseeb Qureshi](https://x.com/hosseeb)
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](http://youtube.com/watch?v=nMNxVvB0OS4&feature=youtu.be)
 
 # 本文目錄
 
@@ -271,54 +252,8 @@ Haseeb：永遠是 Founders。我想認識正在 Build 新東西、有新 Idea �
 
 Mr. Z：這一集最後，我覺得可以收斂成 4 個判斷。第一，AI Agents 沒有像年初市場想像的一樣把 Crypto 當成預設 Payment Rail，Cards 更快拿下了大量 Consumer Payments；第二，AI × Crypto 真正的機會反而可能更大，Agent 會重寫 Crypto UX，而 Privacy 會成為 AI 時代保護個人自主權的重要 Infrastructure；第三，Hyperliquid 目前更像是在創造新的 Market，而不是單純從 CEX 搶 Volume，同時 HIP-3 本身也不會自動創造一家偉大的公司；第四，Crypto 正在從一個獨立產業變成整個金融和科技世界的底層 Infrastructure，最後甚至連「Crypto VC」這個分類都可能失去意義。感謝 Haseeb 再次來到 168X！
 
-Subscribe
-
 # 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-2
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

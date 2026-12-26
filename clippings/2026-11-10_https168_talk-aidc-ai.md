@@ -34,35 +34,24 @@ draft: true
 status: evergreen
 ---
 
-# 
+資料中心審批延後，不等於 AI 需求消失；供給放緩，反而可能提高現有算力的價值
 
-Subscribe
+> 本篇由 BIT [@BITstocks_CN](https://x.com/BITstocks_CN) 贊助播出｜內地身分可線上申請 BIT 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金
+> 透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！
+> 👉 [立即註冊 BIT Securities](https://www.bit.com/zh/register?invite_code=BMDMP4)
 
-Sign in
+<https://www.youtube.com/watch?v=scktOhDCeRM>
 
-Translate
-
-# 投資 Talk 君：別把 AIDC 審批放緩交易成 AI 需求崩盤
-
-### 資料中心審批延後，不等於 AI 需求消失；供給放緩，反而可能提高現有算力的價值
-
-168X
-
-Nov 10, 2026
-
-Share
-
-> 本篇由 BIT @BITstocks_CN 贊助播出｜內地身分可線上申請 BIT 證券｜美股、港股真實股票 + 港股打新｜支援 USDT / USDC 入金透過 168X 註冊並完成核驗，即可加入 168X Trading Room，獲取 BIT 獨家研報！👉 立即註冊 BIT Securities
-
-2026 年 11 月 6 日，168X 邀請投資 Talk 君（@TJ_Research），從美國期中選舉後的市場反應，聊到資料中心審批、雲端業者與 Neocloud 的融資、GPU 與 HBM 的連鎖影響，以及 Intel、Meta、Google 和下一階段的資產配置。
+2026 年 11 月 6 日，168X 邀請投資 Talk 君（[@TJ_Research](https://x.com/TJ_Research)），從美國期中選舉後的市場反應，聊到資料中心審批、雲端業者與 Neocloud 的融資、GPU 與 HBM 的連鎖影響，以及 Intel、Meta、Google 和下一階段的資產配置。
 
 這場訪談最重要的是把市場混在一起交易的事情拆開：已經批准的專案，與未來的新審批不是一回事；投資延後，與需求消失不是一回事；GPU 出貨、HBM 配置、PC 成本和雲端業者現金流，也不應該用同一個方向解釋。
 
 投資 Talk 君保留了兩個判斷：產業邏輯未必像價格反映得那麼悲觀，但如果市場失去信心，融資鏈條也可能把價格下跌傳回真實需求。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化👉 主持人：Mr. Z（@168MrZ）& 來賓：投資 Talk 君（@TJ_Research）👉 收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+K9xcQ2oSWBhiMjVl)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 👉 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：投資 Talk 君（[@TJ_Research](https://x.com/TJ_Research)）
+> 👉 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/@168X_Fortune)
 
 # 本文目錄
 
@@ -392,52 +381,4 @@ Mr. Z：這場訪談最值得留下的，是一套拆解市場的順序：先分
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for
-
-writing,
-
-podcasting,
-
-and
-
-media founders.
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

@@ -38,37 +38,21 @@ draft: true
 status: evergreen
 ---
 
-# 
+牛初最怕不在車上：ETF 資金回流、RWA 接管主線，爆點可能在 AI Agent
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Alvin：牛市已經回來了！BTC 看 15 至 20 萬，RWA 是主線，AI Agent 是下一棒
-
-### 牛初最怕不在車上：ETF 資金回流、RWA 接管主線，爆點可能在 AI Agent
-
-168X
-
-and
-
-Mr. Z
-
-Sep 23, 2026
-
-Share
+<https://www.youtube.com/watch?v=vcDecqT_yk8&t=3s>
 
 2026 年 9 月 21 日，星期一晚上 6 點。比特幣重新站上 8 萬美元，沉寂大半年的 Crypto 市場突然有了“牛初”的味道。但這一次的牛市，已經和 2017 年的 ICO、2021 年的 NFT 與 GameFi 完全不同：Robinhood 把股票代幣、RWA 和 DeFi 重新接到一起，現貨 ETF 資金重新流入，Perp DEX 正在機構化，Privacy 也開始從邊緣敘事變成機構資金關注的方向。
 
-本期 168X 請回幣研（@CryptoWesearch）創辦人 Alvin（@Alvin0617）。他從 Robinhood、ETF 與宏觀三個信號解釋為什麼自己判斷牛市已經回來，並進一步拆解這一輪應該把注意力放在哪裡：BTC 他看 15 至 20 萬美元，ETH 應該突破前高；Perp DEX 與 Launchpad 仍是最賺錢的兩門生意；Hyperliquid 的優勢已經不只是產品，而是機構資源與生態；Fomo 這類 Social Trading 背後，則藏著散戶很少看到的 KOL 激勵機制。
+本期 168X 請回幣研（[@CryptoWesearch](https://x.com/CryptoWesearch)）創辦人 Alvin（[@Alvin0617](https://x.com/Alvin0617)）。他從 Robinhood、ETF 與宏觀三個信號解釋為什麼自己判斷牛市已經回來，並進一步拆解這一輪應該把注意力放在哪裡：BTC 他看 15 至 20 萬美元，ETH 應該突破前高；Perp DEX 與 Launchpad 仍是最賺錢的兩門生意；Hyperliquid 的優勢已經不只是產品，而是機構資源與生態；Fomo 這類 Social Trading 背後，則藏著散戶很少看到的 KOL 激勵機制。
 
 而他最後給出的主線非常明確：RWA 已經是明牌，AI Agent 還沒有真正爆發。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新👉 加入 168X 研究討論群，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈本文為 168X（@168X_Fortune）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界主持人：Mr. Z（@168MrZ）& 來賓：Alvin（@Alvin0617）收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，AI 與資本的最前線：頂級投資人訪談、產業一手情報，每天更新
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流學習各大資產最新變化，橫跨美股、港股、A 股、台股、私募市場、幣圈
+> 本文為 168X（[@168X_Fortune](https://x.com/168X_Fortune)）節目精華摘要：連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)）& 來賓：Alvin（[@Alvin0617](https://x.com/Alvin0617)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/vcDecqT_yk8)
 
 # 本文目錄
 
@@ -180,7 +164,7 @@ Alvin：如果問我現在 Crypto 哪些商業模式最值得關注，我會先�
 
 Alvin：理由很簡單，它們是真的在賺錢。DeFiLlama 這些公開數據都能看到協議 Revenue、Holders Revenue 到底是誰長期排在前面。你會發現，不管市場怎麼換敘事，真正能夠長期產生收入的，來來回回還是那幾個團隊。
 
-Alvin：比如 Pump.fun，這輪經歷了這麼多競爭，到現在盈利能力仍然很強，所以我不會因為市場上突然出現一個新 Launchpad，就馬上判斷老玩家會死。
+Alvin：比如 [Pump.fun](https://pump.fun/)，這輪經歷了這麼多競爭，到現在盈利能力仍然很強，所以我不會因為市場上突然出現一個新 Launchpad，就馬上判斷老玩家會死。
 
 Alvin：我自己研究項目的時候，會先問：這個平台的錢到底從哪裡來？它有沒有持續收入？這個生態裡面誰正在賺錢？ 這些東西對我來說，比先看 Token 今天漲了多少更重要。
 
@@ -288,56 +272,12 @@ Alvin：這輪牛市不會像以前一樣滿地都是故事，但我反而覺得
 
 Mr. Z：所以這輪的玩法已經很清楚：BTC 和 ETH 先確認大週期，RWA 和 Perp DEX 找確定性，Launchpad 看真實收入，Privacy 看機構資金，AI Agent 等下一次真正的產品突破。Wild West 少了，但市場沒有死，只是從“誰都能講故事”，變成了“誰真的能賺錢、誰真的有資源、誰真的能留下來”。感謝 Alvin 今天重新回來 168X，把牛初最值得看的線索一次講清楚！
 
-Subscribe
+👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，每天更新 AI、半導體與 Web3 前沿資訊
 
-👉 追蹤 @168X_Fortune，每天更新 AI、半導體與 Web3 前沿資訊
-
-👉 加入 168X 研究討論群，交流各大資產最新變化
+👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流各大資產最新變化
 
 # 關於 168X
 
-168X 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 Mr. Z 主持
+168X 是一個連接東方智慧與西方創新的對話平台，聚焦 AI、區塊鏈、機器人與太空科技，探索技術與資本如何重塑全世界，節目由 [Mr. Z](https://x.com/168MrZ) 主持
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

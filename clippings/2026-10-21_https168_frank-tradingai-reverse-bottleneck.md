@@ -51,39 +51,22 @@ draft: true
 status: evergreen
 ---
 
-# 
+AI 產業沒有結束，但過去 4 年 AI 股票最舒服的主升段可能已經進入尾聲；供給追上需求後，Alpha 將從「誰都受益」重新回到真正的龍頭
 
-Subscribe
+> 本篇由 BIT（[@BITstocks_CN](https://x.com/BITstocks_CN)）贊助播出。透過 [168X 專屬連結註冊 BIT](https://invest.bitappshare.com/uni/zh-tw/h5/us-invitation?invite_code=BMDMP4&source=us_stock)；10/21 起，168X 每天抽出 1 位成功透過該連結註冊的使用者，送出 $30！
 
-Sign in
+<https://www.youtube.com/watch?v=qOWPmSi6Qzk>
 
-Translate
-
-# Frank Trading：AI 牛市到尾聲！Reverse Bottleneck 做空二線半導體，下一棒看 India、Edge AI
-
-### AI 產業沒有結束，但過去 4 年 AI 股票最舒服的主升段可能已經進入尾聲；供給追上需求後，Alpha 將從「誰都受益」重新回到真正的龍頭
-
-168X
-
-and
-
-Mr. Z
-
-Oct 21, 2026
-
-Share
-
-> 本篇由 BIT（@BITstocks_CN）贊助播出。透過 168X 專屬連結註冊 BIT；10/21 起，168X 每天抽出 1 位成功透過該連結註冊的使用者，送出 $30！
-
-2026 年 10 月 20 日，168X 再次邀請 Frank Trading（@Franktradinglog），復盤這一輪 AI 與半導體交易正在發生的拐點。
+2026 年 10 月 20 日，168X 再次邀請 Frank Trading（[@Franktradinglog](https://x.com/Franktradinglog)），復盤這一輪 AI 與半導體交易正在發生的拐點。
 
 Frank 的核心判斷並不是「AI 完了」。相反，他依舊認為 AI 是一輪足以改變人類生產方式的產業革命。但產業長期向上，不代表股票可以永遠向上。在他看來，從 2023 年延續至今的 AI 股票大牛市，最順暢的一段可能已經在 2026 年 Q3、Q4 進入尾聲。
 
 他的交易也因此從做空 AI Beta，進一步轉向 Reverse Bottleneck Trade：當供給不足時，落後供應商也能靠缺貨和訂單外溢賺錢；當供給追上需求，客戶重新比較性能、成本、功耗與可靠性，真正的 Winner 和「缺貨受益者」才會開始分化。
 
-Subscribe
-
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化 主持人：Mr. Z（@168MrZ） & 來賓：Frank（@Franktradinglog）收聽訪談：Spotify | YouTube
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)） & 來賓：Frank（[@Franktradinglog](https://x.com/Franktradinglog)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://www.youtube.com/@168X_Fortune)
 
 ## 本文目錄
 
@@ -271,52 +254,8 @@ Frank：可以相信 AI，但不要信仰任何一隻股票。
 
 Mr. Z：這一集最後，我會把 Frank 的框架收斂成 4 個判斷。第一，AI 作為產業革命遠沒有結束，但 AI 股票過去 4 年最順暢的 Bull Market 可能已經進入尾聲；第二，下一階段最重要的是 Reverse Bottleneck，當供給追上需求，真正的 Leader 和過去靠缺貨紅利吃飯的二線廠會被重新定價；第三，Open Source 正在打破模型能力稀缺性，AI Profit Pool 未來可能從 Datacenter 繼續往 Edge 遷移；第四，Macro 從 Goldilocks 轉向 Recession / Stagflation 的風險正在升高，所以 Cash、Pair Trade、India 與 Relative Value，可能比繼續追 AI Beta 更值得研究。感謝 Frank 再次來到 168X！
 
-Subscribe
-
 ## 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)

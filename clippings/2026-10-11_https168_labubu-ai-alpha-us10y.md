@@ -33,37 +33,20 @@ draft: true
 status: evergreen
 ---
 
-# 
+AI Fundamental 仍強，但最舒服的主升段已經走過；長端利率一旦穩定回落，資金可能轉向 BTC 與被高利率壓制最久的 Losers
 
-Subscribe
-
-Sign in
-
-Translate
-
-# Labubu：別急著追 AI！下一輪 Alpha 等 US10Y 見頂
-
-### AI Fundamental 仍強，但最舒服的主升段已經走過；長端利率一旦穩定回落，資金可能轉向 BTC 與被高利率壓制最久的 Losers
-
-168X
-
-and
-
-Mr. Z
-
-Oct 11, 2026
-
-Share
+<https://www.youtube.com/watch?v=73O_4qyr9_M>
 
 2026 年 10 月 7 日，星期三早上 10 點。距離 Labubu 上次來到 168X 約一個月，市場已經發生明顯變化：Fed 升息 25 bps，AI 多頭依然強勢，但長端美債收益率卻一路往上，市場 Breadth 越來越差。9 月 FOMC 後，Labubu 曾經滿倉、滿槓桿做多一輪；到了現在，他反而明顯降低倉位，開始 Sell into Strength，等待一個更乾淨的 Risk-on Trigger。
 
-本期 168X 再次請回 Labubu（@labubu_trader）。這次我們不只聊 AI，而是從整個市場最重要的變量 US10Y 開始，一路聊 MOVE Index、KRE、IWM、RKT、XLU、BTC、TLT，再回到 OpenAI、Google、AI for Science、Memory、CPU、Optical、Semicap。
+本期 168X 再次請回 Labubu（[@labubu_trader](https://x.com/labubu_trader)）。這次我們不只聊 AI，而是從整個市場最重要的變量 US10Y 開始，一路聊 MOVE Index、KRE、IWM、RKT、XLU、BTC、TLT，再回到 OpenAI、Google、AI for Science、Memory、CPU、Optical、Semicap。
 
 Labubu 現在的判斷很清楚：AI Fundamental 沒有壞，甚至敘事正在變得更好；但這一輪最舒服的 AI 主升段已經賺過了。接下來真正值得等的，是 10 年美債收益率與債市波動見頂以後，市場從擁擠的 Winner 向高利率時代的 Loser 做一次真正的 Catch-up。
 
-> 👉 追蹤 @168X_Fortune，168X 是專注 AI、半導體、Web3 的華語科技媒體👉 加入 168X 研究討論群，交流美股、台股、AI、半導體與 Crypto 最新變化主持人：Mr. Z（@168MrZ） & 來賓：3X Long Labubu（@labubu_trader）收聽訪談：Spotify | YouTube
-
-Subscribe
+> 👉 追蹤 [@168X_Fortune](https://x.com/168X_Fortune)，168X 是專注 AI、半導體、Web3 的華語科技媒體
+> 👉 加入 [168X 研究討論群](https://t.me/+jG1X_sdDMZo4YjI9)，交流美股、台股、AI、半導體與 Crypto 最新變化
+> 主持人：Mr. Z（[@168MrZ](https://x.com/168MrZ)） & 來賓：3X Long Labubu（[@labubu_trader](https://x.com/labubu_trader)）
+> 收聽訪談：[Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [YouTube](https://youtu.be/VIDEO_ID)
 
 # 本文目錄
 
@@ -335,52 +318,8 @@ Labubu：所以現在我自己的態度就是：AI 繼續保持信心，但保�
 
 Mr. Z：這一集最後可以收斂成 3 個判斷。第一，真正決定下一輪 Risk-on 是 US10Y 與 MOVE 有沒有真正見頂；第二，AI Fundamental 仍然強，但主升段之後繼續追半導體的 Risk/Reward 已經明顯下降；第三，如果長端穩定回落，BTC 可能是第一順位，而 KRE、IWM、RKT、XLU 會是最值得觀察的 Catch-up Basket。感謝 Labubu 再次來到 168X！
 
-Subscribe
-
 # 關於 168X
 
 168X 是專注 AI、半導體、Web3 的華語科技媒體
 
-Website | X | YouTube | Apple Podcasts | Spotify | Substack
-
-Share
-
-#### Discussion about this post
-
-Comments
-
-Restacks
-
-Top
-
-Latest
-
-Discussions
-
-No posts
-
-### Ready for more?
-
-Subscribe
-
-© 2026 168X
-
-·
-
-Privacy
-
-∙
-
-Terms
-
-∙
-
-Collection notice
-
-Start your Substack
-
-Get the app
-
-Substack
-
-is the home for great culture
+[Website](https://168x.club/) | [X](https://x.com/168X_Fortune) | [YouTube](https://www.youtube.com/@168X_Fortune) | [Apple Podcasts](https://podcasts.apple.com/us/podcast/168x/id1829536080) | [Spotify](https://open.spotify.com/show/033R0KnbsShPkuA7mlWS26) | [Substack](https://168xclub.substack.com/)
