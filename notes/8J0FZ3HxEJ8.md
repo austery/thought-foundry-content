@@ -6,116 +6,113 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=8J0FZ3HxEJ8
 speaker: 超級歪 SuperY
 tags:
-  - connective-labor
-  - ai-ethics
-  - automation
-  - future-of-work
-title: 10年内毁灭人类？学者揭示AI失控下人类无法被替代的最后工作
-summary: 本期对话聚焦AI对人类工作的冲击，结合社会学前沿研究《The Last Work of Humans》，探讨AI自动化浪潮下人类最后的护城河——“关系劳动”（Connective Labor）。深入剖析为什么机器无法提供真正的互相看见与情感联结，以及过去40年新自由主义管理对关系劳动的侵蚀与重塑。
+  - ai-automation
+  - emotional-labor
+  - human-connection
+  - social-impact
+  - work-alienation
+title: 连结性劳动：AI时代人类最后的工作
+summary: 基于《人类最后的工作》一书，探讨AI自动化背景下“连结性劳动”（建立情感连结与提供情绪价值）的核心价值。文章指出，尽管AI可模拟部分互动，但无法取代人类特有的“读空气”与共情能力；随着新自由主义管理导致工作去人化，连结性劳动或将沦为富人奢侈品，社会需反思如何构建具人性的连结体系。
 insight: ''
 draft: true
 series: ''
-category: ai-application
-area: tech-engineering
+category: philosophy-wisdom
+area: society-thinking
 project: []
-people:
-  - Geoffrey Hinton
+people: []
 companies_orgs: []
 products_models: []
 media_books:
-  - The Last Work of Humans
+  - 人类最后的工作
 status: evergreen
+prompt_versions:
+  writer: 6200b936573e
+  extractor: 587b1f17434a
 ---
-### AI毁灭人类的末日预警
+近期AI公司Anthropic的一位研究员宣布离职，他在网络上说，他之所以离职，是因为如果照现在的方式继续开发下去，AI在十年内杀死全人类的几率高达10%。You believe that AI could kill us all by the end of the decade? Yeah, so the precise scenario sounds a little bit like science fiction. It sounds like something that's not real, but I think it is frighteningly real.
 
-**主持人**: Recently, a researcher at Company A announced his resignation, stating online that he left because, if development continues as it is now, there is a 10% chance AI could kill all of humanity within 10 years. "You believe that AI could kill us all by the end of the decade?" "Yeah." "So the precise scenario sounds a little bit like science fiction." "It sounds like something real, but I think it's frighteningly real."
+这个估计也得到了AI教父Geoffrey Hinton的证实，在网络上引发了一阵恐慌。A 10% chance seems not a not an unreasonable estimate to me, but nobody really knows how to give a sensible estimate. Right, but you just said 10% doesn't seem an unreasonable estimate that AI could kill all humans. Yes. Wow. Oh my God. Yes.
 
-This estimate was also confirmed by AI godfather **Geoffrey Hinton**, sparking a wave of panic online. "A 10% chance seems not an unreasonable estimate... nobody really knows how to give a sensible estimate, right? But you just said 10% doesn't seem an unreasonable estimate... that could kill all humans."
+今天这支影片我们要带大家退一步，看看社会科学界的最新研究，怎么理解AI带来的冲击。这本《人类最后的工作》荣获2025年美国社会学会的杰出学术著作奖，这本书来告诉我们，AI自动化后，人类最后的工作将会是什么？各行各业被AI自动化后，人类最后的工作会是什么？
 
-**嘉宾**: Yes.
+## 连结性劳动
 
-**主持人**: Oh my god.
+作者认为有一种没办法被AI取代的活动，叫做连结性劳动，就是与他人建立情感连结、提供情绪价值的劳动。只要工作中涉及与他人互动的，都会涉及到连结性劳动，像是服务业、心理治疗师、教练、经理、护理师、老师、媒体记者、田野工作者，这些工作都有一个共同点，你必须付出努力，让另一个有自我意识的人觉得被看见、被认可，这件事本质上就是AI无法取代的。
 
-**嘉宾**: Yes.
+2015年芬兰的一份实验研究，要求两组人跟对方说故事，同时测量他们皮肤的电流变化，结果发现，如果听故事的一方刻意表现出点头、赞同的反应，说故事的人情绪就会比较稳定，仿佛是说话者跟听话者调整到了相同频率上，用行动表现出“我听见你了”，帮对方分摊情绪的负荷，这种和对方调整成同一个频率的能力，就是连结性劳动。
 
-### 人类最后的不可替代工作
+德文里有一个字可以精确掌握这种劳动，叫做Hearthensbildung，意思是训练心灵能够同理他人，看见他人的人性。一直以来，我们都太把这件事视为理所当然，没有注意到人类其实是靠着连结性劳动，才变得越来越有人性。直到近年AI大举进军各行各业，许多人才惊觉，连结性劳动如果被AI取代，人类将会丧失人性。就算AI自动化可以提高产能，代价却是切断人与人之间的连结。
 
-**主持人**: In today’s video, we want to take a step back and see how the latest social science research understands the impact brought by AI. The book ***The Last Work of Humans*** won the 2025 American Sociological Association's Distinguished Scholarly Book Award. It tells us: after AI automation, what will be the last work left for humans?
+原本过往一直被隐形的连结性劳动，现在终于浮上台面了。为什么说它被隐形了呢？因为上班打卡只能记录你的工作时数，但工作中耗费的连结性劳动做出的努力，却很难被量化。比如说连结性劳动需要花很多时间才能建立，员工要花大把时间跟客户博感情，公司就可能觉得这些时间被浪费掉了。但有趣的是，很多工作真正的成效，其实就是取决于这种无法量化的连结性劳动。
 
-Once various industries are automated by AI, what will be the remaining work for humans? The author believes there is an activity that cannot be replaced by AI, called **connective labor** — labor that builds emotional connections with others and provides emotional value. Any job that involves interaction with others involves connective labor, such as service work, psychotherapists, coaches, managers, nurses, teachers, journalists, and field workers. These jobs all have one thing in common: you must put in the effort to make another self-aware person feel seen and validated. This is fundamentally something AI cannot replace.
+许多实证研究发现，连结性劳动就像是职场上的润滑剂，可以让工作效果更好。例如研究发现，如果下属感觉到上司看见他、理解他，下属的工作表现会提升，整体工作氛围也会变好。或是愿意建立连结、有同理心的医师，会影响医病关系，进而影响病人的健康状况。因为病人会感觉到这位医生真的在乎我的病痛，也就更愿意遵照医生的指示。相反的，有些病患得了绝症，一心想死，这时候如果医师只是一味要求病人服药，反而无法建立信任关系。这时候医师就必须做出连结性劳动，才能取得信任。
 
-A 2015 study in Finland asked two groups of people to tell each other stories while measuring their skin conductance. The study found that if the listener deliberately showed nodding or approving reactions, the storyteller would have more stable emotions. This means that when we share personal experiences, having an empathetic, attentive listener who nods and affirms us makes us feel cared for and validated. In contrast, if the other person shows no reaction, ignores us, or is visibly distracted, we instantly feel uncomfortable.
+在教育现场也是一样，当学生发现自己的学习状况真正被老师看见时，就会跟老师产生连结，学习时也会更专注。例如在下课时间跟学生先聊他们的近况，这种看似不起眼的互动，也不会列入上课时数，却往往是师生建立连结的关键。很多问题学生后来之所以走向正途，就是因为他们遇到了愿意付出连结性劳动的老师，让他们愿意对学校多一点信任。
 
-This dynamic exists everywhere in our lives. When we talk with friends and they suddenly pull out their phone, our urge to keep sharing instantly drops, because deep down we crave mutual emotional connection. We need the other person to actively see and understand us. This psychological experience of mutual recognition is the core definition of connective labor. It cannot be generated purely from one's own imagination. It requires the effort of another conscious person to help create that connection.
+当然，这种连结性劳动也可能对劳工造成心理压力。例如做服务业的人，在服务客人时常常遇到傲客，却必须压抑自己的愤怒。当你在压抑这些愤怒时，你其实也是在做连结性劳动，因为你是为了维持当下气氛和谐，保持人际连结。海绵宝宝，现在你要章鱼哥，我刚才在办公室里念报表，你终于买假发了。
 
-Connective labor differs fundamentally from general emotional labor. Emotional labor only asks employees to present a specific emotional state to customers during interactions, like a flight attendant maintaining a smile or a restaurant server acting enthusiastically. Emotional labor is a one-way performance to satisfy customers. Connective labor, however, is a reciprocal emotional exchange. Its purpose is not merely to please the other person, but to make both parties feel seen and understood in the interaction.
+## 去人化危机
 
-For example, when a psychotherapist works with a client, the counselor must actively feel the other person’s emotions and use tone, eyes, and body language to convey "I hear you," making the client feel they are being listened to. Or take teachers: a good teacher not only imparts knowledge, but also discovers a student's strengths and potential. Germany has a special pedagogical term called **Bildung**, which refers to cultivating students' critical thinking and potential, helping them understand how to grow into a self-aware, independent individual, rather than just an exam machine that scores well.
+但如果AI普及后，这些工作都被去人化，人跟机器的互动，能不能够产生类似连结的经验？我们如果被机器肯定、赞美，并不会觉得获得了情绪价值，因为情感经验是在人跟人之间互动产生的。所以真正的问题不是AI会取代哪些工作，而是当AI取代了连结性劳动，人类可能会遭遇去人化危机。
 
-### 人机互动的去人性化危机
+因为自动化本质上是一种去人化的过程，不需要人类的介入，就可以自动完成工作。但是这样一来，原本由真人来满足人渴望连结的需求就空出来了。像是连结性劳动会让从业人员获得满足感、目的感，觉得我做的事情是有意义的。但是把工作都自动化，人就丧失了可以从连结性劳动中获得的目的感。所以问题不只是丧失工作那么简单，而是劳动中所获得的连结、意义感。
 
-**嘉宾**: But if AI becomes widespread and these jobs are dehumanized, can the interaction between humans and machines create a similar experience of connection? If we are affirmed or praised by a machine, we don't feel like we've gained emotional value, because emotional experiences are generated through interactions between people. Therefore, the real question isn't which jobs AI will replace. It's that when AI takes over connective labor, humans may face a **dehumanization crisis**, because automation is inherently a process of dehumanization.
+AI看似让生产力大幅提升，但结果可能让社会孤立的问题越来越严重。研究发现，缺乏社会连结对健康的伤害，等同于一天吸十五支烟。这里所说的社会连结不需要是长期的，心理学家发现，光是那些跟咖啡店店员交谈的顾客，就可以比其他顾客更容易感到幸福。所以AI会取代哪些工作，其实不是真正关键的问题，关键的问题是人性中渴望透过劳动来建立连结、目的感的那个部分，在AI时代中要如何得到满足？
 
-Even if AI's computing power improves and its responses become more articulate, it cannot replace the genuine connection between people, because algorithms will never truly understand what it feels like to be human. However, someone might counter: "Not necessarily; human connection can be handed over to AI too."
+## 三派支持AI的看法
 
-### 拥抱AI派的三种反驳观点
+听到这里，有人可能会说，不会啊，人际连结当然也可以交给AI，我们不用去看真人智商了，现在都有AI智商，也不用交真人女友了，买一个AI女友就好。这款女性外观的机器人U1，不止外表如真人，功能更是打破大家对传统机器的刻板印象，实现个人化互动，也会判断使用者的语气、表情，评估当下对方的情绪，给出带有同理心的互动。
 
-**主持人**: Now, let's hear the perspective of the opposing side. One group believes AI can outperform humans, and that even **relational labor** can be replaced. They argue we shouldn't think of humans as so special, as if we have something irreplaceable. They see it as mere human arrogance; for instance, AI can be designed to be even more empathetic than a real person. I think as the personalization loop kicks in and the AI just starts to get to know you better and better, I think that will just be really compelling.
+所以现在我们来听一下反对派的看法。第一派人认为，AI可以更胜于人类，连结性劳动也可以被取代，不要把人类想得太特别，好像人类有什么不可取代的地方，这只是身为人类的傲慢幻想而已。例如AI可以被设计成比真人更具有同理心。I think as the personalization loop kicks in, and the AI just starts to get to know you better and better, I think that will just be really compelling. We will find the vocabulary as a society to be able to articulate why that is valuable and why the people who are doing these things are like why they are rational for doing it, and like and how it is adding value for their for their lives.
 
-Their second argument is that AI won't judge you like a real person does. For example, if you ask a "stupid" question in class, you might be mocked by teachers or peers. That’s why many students prefer asking AI in private rather than speaking up in class. Many language-learning AI apps have risen in popularity precisely because people are afraid of making mistakes. AI language platforms avoid that awkwardness because you no longer have to interact with real people. Language learners don't have to fear making mistakes, and psychological counseling is the same. People often lie or withhold their thoughts during real counseling, whether out of shame, fear of being judged, or fear of societal stigma. They worry the counselor might view them differently, so they dare not speak truthfully. But if it's an AI counselor, you don't have to worry about being judged or your secrets leaking out, allowing people to speak their minds more freely.
+AI不会像真人一样评断你啊，像是如果上课的时候问笨问题，你可能会被同学、老师嘲笑，所以很多学生宁可自己私下问AI，也不愿意上课时间发问。很多语言学习的AI应用程式之所以可以崛起，就是因为许多人学语言时怕讲错话，但是AI语言学习平台就避免了这样的窘境，因为你不用再跟真人互动了，学语言的人不用怕犯错，或是心理智商常常受到污名化，美国很多有心理创伤的军人，不愿意去做心理智商，但是如果是AI的心理治疗，就可以避开这样的问题，因为你不用担心遇到真人的智商时。
 
-**嘉宾**: You know, that "QQ sister" thing you just mentioned.
+另一派支持AI的人认为，就算AI无法取代连结性劳动，但至少可以做到很接近，这样就够了。因为现实世界中，很多连结性劳动早就失为了，大家都太忙了，就算是服务业聘雇真人，也很少提供情绪价值啊。一杯什么？就是你刚刚讲那个QQ妹妹那个。讲出来。所以被AI取代不会真的比较差，可能反而会更好。
 
-**主持人**: Go ahead and say it.
+早在2009年，波士顿医疗中心的实验就发现，在办理出院手续时，虚拟的护理师可以解释的比真人更清楚，还会为病患提供情绪价值。竟然有高达74%的病人说，比起真人护理师，他们更喜欢虚拟护理师，因为医护人员都太忙了，平均只有七分钟的时间可以照顾每位病人，但是AI系统可以给每个病人一小时的时间详细解释，所以AI可以提供比真人更好的连结性劳动，而且还比真人更便宜。像是许多社会弱势、比较没有钱的家庭，可以用低廉的价格就买到AI的智商服务。美国许多州因为教育经费不足，许多幼儿园就开始提供低收入户家庭AI线上课程。
 
-**嘉宾**: So, being replaced by AI won't necessarily be worse; it might even be better. Back in 2009, an experiment at **Boston Medical Center** found that during discharge procedures, a virtual nurse could explain things more clearly than a human and even provide patients with emotional support. Surprisingly, up to 74% of patients said they preferred the virtual nurse over a human one, because medical staff are too busy, with only an average of 7 minutes to care for each patient. However, an AI system can give each patient an hour of detailed explanation, meaning AI can provide better relational labor than humans, and at a lower cost too. For example, many disadvantaged or lower-income families can access AI counseling services at an affordable price. In many U.S. states, due to a lack of educational funding, many preschools have started offering AI online courses to low-income families.
+第三派是AI企业最爱用的说法，相辅相成论。AI可以增强人类的工作，让人类工作效率更佳。例如研究发现，AI社交机器人在病房里提供儿童情绪支持，能在儿童打疫苗、接受医疗程序时，显著降低儿童的疼痛、焦虑，也帮助减轻护理师的负担。所以你不用担心工作被取代，AI不是来抢你工作的，而是来减轻负担的。
 
-The third perspective is the one favored by AI companies: the **complementary theory**. AI can augment human work and make our work much more efficient. For instance, research shows that AI social robots providing emotional support to children in hospital wards can significantly reduce pain and anxiety during vaccinations or medical procedures, while also helping to lighten the nurses' workload. So, you don't need to worry about being replaced; AI isn't here to steal your job, but to lighten your burden.
+作者在一个旧金山的实验学校做田野研究，这所学校是美国最早引入AI的学校之一，他们用线上课程平台搭配AI资源，提供个人化、客制化的知识教学。因为每个学生的资质都不一样，要学的教材难度也不同，如果有真人教师来客制化几十份不同的教材，太花时间了，不如让AI来做，可以节省老师的时间。资质比较好的AI会直接帮你跳级，学习更高年级的课程，还会帮忙监督你每天有没有完成目标作业。老师原本的教学工作被取代后，就可以改成专门负责做连结性劳动，负责跟孩子建立关系、人际连结，让他们产生归属感。早上的上课时间交给AI，让学生自主学习，下午再有老师跟学生互动，提供AI无法提供的连结性劳动，这样就可以打造双赢的局面，很可能是未来AI时代学校教育的新模式。
 
-Researchers conducted a field study in San Francisco at a school that was among the first in the U.S. to introduce AI. They used online platforms combined with AI resources to provide personalized, customized instruction, since every student has a different aptitude and requires different material difficulty. If a human teacher had to customize dozens of different sets of materials, it would be too time-consuming. It’s better to let AI do it, which saves the teacher time. For those with better aptitude, AI will directly help you skip ahead to higher-grade coursework. It also helps monitor whether you have completed your daily homework. Once the teachers' original instructional duties are replaced, they can shift their focus specifically to relational labor — building relationships with children, fostering human connections, and helping them develop a sense of belonging. Leave morning class time to AI, allowing students to learn autonomously. In the afternoon, teachers can interact with students, providing the relational labor that AI cannot. This creates a win-win situation and is likely the new model for AI education in the future.
+## 为什么AI无法取代连结性劳动
 
-After reviewing these three schools of thought, we find they are all overwhelmingly in favor of AI, but the author argues that no matter how much AI advances, relational labor remains irreplaceable by AI. Let’s take one example: real people have the ability to "read the room," sensing the atmosphere and detecting the meaning behind subtle body movements. For instance, counselors need to use their physical senses and eye contact to capture the atmosphere. In family therapy, counselors often experience a sense of tension in the air when two factions of a family are speaking past each other. Even if the two sides don’t say it explicitly, the counselor can feel that they want the counselor to take a side. This ability to sense that "smell of gunpowder" is a form of relational labor that AI cannot perform. AI can pull up all sorts of counseling theories from big data to provide explanations. Yet, it cannot perceive the atmosphere of the counseling session. The success of the relationship often depends on whether the counselor can detect these subtle signals and make the client feel heard and seen.
+通整完这三派的论述，我们会发现，他们其实都一面倒的支持AI。但是作者认为，不管AI发展再怎么进步，连结性劳动还是具有无法被AI取代的地方。我们来举一个例子就好，真人具有读空气的能力，能读出当下的氛围，察觉微小身体举动背后的意涵。例如心理智商师需要用身体感觉、眼神接触去捕捉现场的氛围。在家族治疗的现场，智商师常常有一种经验，家族两派人马各说各话时，空气中会有一股火药味。两个人虽然没有明讲，但智商师可以感觉得到，他们希望智商师选边站。这种嗅出火药味的能力，就是AI做不到的连结性劳动。AI可以从大数据里搬出各种智商理论来解释，却无法觉察当下智商师的氛围。但是智商关系的好坏，往往就取决于这个智商师能不能觉察个案发出的这种难以名状的讯号，让个案觉得被听见、被看见。
 
-The same applies to school teachers; many have developed an ability to read the room, noticing when students aren't paying attention — merely pretending to listen while their minds are already elsewhere. It is hard to imagine how AI could achieve this. How could AI distinguish between someone pretending to listen while being distracted and someone who is genuinely listening but just looks vacant? Visually, these two scenarios look the same. Because AI lacks a "being-present" chip.
+学校老师也是一样，很多老师已经训练出一种读空气的能力，能够觉察到学生是不是根本没有在专心，只是假装在听，其实心思早就飘走了。我们很难想象AI要如何办到这件事，AI要如何分辨一个人只是假装在听，但其实已经走神了，还是真的有在听，只是看起来眼神呆滞，这两种情况在视觉上来看都是一样的，因为AI没有一个在场的身体去感受当下的气氛。I've got some microchips. I apologize Anita, that was my husband trying to be funny. Finally, someone to laugh at my jokes. Besides you, me. Anita, you can stop now.
 
-**主持人**: I apologize, that was my husband trying to be funny.
+这种感知氛围的能力，需要的是一个有自我意识的人，还有常年累积的经验，才有可能觉察得到。
 
-**嘉宾**: Finally someone to laugh at my jokes, besides you.
+## 过去四十年的工作演变
 
-### 40年管理异化铺平AI替代之路
+现在我们把视野扩大一点，看看过去四十年来工作的演变，我们就会发现，当今AI之所以这么容易取代我们的工作，其实是因为早在AI出现之前，许多连结性劳动早就慢慢衰退了。为什么呢？因为过去四十年来，新自由主义的管理体系席卷全球，世界各国都开始推行在职场中引入标准化SOP来提升工作效率，变成只看KPI，每个月的业绩要达到多少。这种转变其实帮AI铺平了道路，让人类的工作更容易被取代。
 
-**主持人**: This kind of atmosphere perception requires a self-aware person, combined with years of accumulated experience, to be able to detect it. Now, let’s broaden our perspective and look at the evolution of work over the past 40 years. We will find that the reason AI is currently so easily replacing our jobs is that, long before AI appeared, much of this relational labor had already been in decline.
+例如许多行业都出现了关系的脚本化，给员工一套指导手册可以按表抄课，照着脚本做就不用怕讲错话、做错事，宣称这样可以降低工作负担、减少负荷。像是线上客服会被公司要求照着一套脚本流程走，工作非常制式化、单调又无聊。从公司的角度来看，脚本流程固定是为了避免浪费客服通话时间，节省人力成本。但是在AI出现后，这种制式的工作就很容易被取代，因为你把同一套脚本拿去给AI学习，AI就知道要怎么当线上客服了，那何必需要请真人客服？当连结性劳动被拆解成一步步的SOP，那人类就只是在按照一套写好的脚本演出而已。这个脚本越明确，越容易复制，AI就越容易学习，也就更能取代原本只有人类才能做的连结性劳动。
 
-Why is that? Because for the past 40 years, the **neoliberal management system** has swept across the globe, and countries everywhere have begun introducing standardized SOPs in the workplace to increase efficiency. It has shifted to focus solely on KPIs and meeting monthly sales targets. This transformation actually paved the way for AI, making human jobs even easier to replace.
+但是真人提供的连结性劳动依然有价值。2016年一份大型研究分析危机热线15000笔的对话，发现如果智商师在回复简讯时，避开制式的罐头回复，而是用更有创意的方式回复，在沟通结束后，想自杀的念头更有可能好转，因为这更有人情味。Having somebody there to listen to them can be so healing. 如果你已经想不开，打电话去求助，结果电话另一头的人却给你回复罐头讯息，这时候你应该会更想死才对。
 
-For example, many industries have seen the "scripting" of relationships, giving employees a manual to follow so they don't have to worry about saying or doing the wrong thing. They claim this reduces work burden and pressure; for instance, online customer service agents are required to follow a scripted process, making their work highly mechanical, monotonous, and boring. From a company's perspective, standardized scripts are meant to avoid wasting call time and to save on labor costs. However, since the emergence of AI, this type of robotic work is easily replaced, because once you feed the same script to an AI, it learns how to be an online customer service agent. So why bother hiring human agents? When relational labor is broken down into a rigid SOP, humans are merely acting out a pre-written script. The clearer and more replicable this script is, the easier it is for AI to learn, thereby replacing the relational labor once performed only by humans.
+过去四十年来，新自由主义也推崇可量化的绩效指标来衡量工作，这让连结性劳动越来越不受重视，因为连结性劳动本来就很难换算成具体的指数，取而代之的是顾客满意度、学生满意度。学校开始引入教学评鉴、学术产出评量，这样一来就可以评比每所学校来做全球大学排名。医疗体系则开始引入电子病历，越来越多人类资料都被数位化。原本这些绩效指标是为了帮助管理人员辨识工作效率，但是实施了几十年下来，却造成连结性劳动的衰退。许多大学为了追求排名，要求教授拼发表，做一堆浪费时间的行政工作，结果反而更少时间可以拿去教学、跟学生相处。许多美国医师也抱怨，电子病历已经成为医师职业倦怠的原因。美国医生每花一小时跟病人相处，就要花两小时在电脑前写电子病历，这些时间原本可以用来跟病人建立连结，所以行政管理其实阻碍了医师的连结性劳动。
 
-Yet, the relational labor provided by humans remains valuable; a major 2016 study analyzing 15,000 crisis hotline conversations found that when counselors avoided canned responses and replied more creatively, the caller's suicidal ideation was more likely to improve. If you're already feeling hopeless and call for help, only to receive canned responses, you would probably feel even worse.
+最后是零工经济的出现，其实也是在无形中把连结性劳动给打断，因为在平台接单都是一次性的关系，以前的商家都有固定的外送员，外送员遇到常客就有机会建立连结，但是现在大家都用外送平台，每次外送员都不一样，根本就不可能建立连结。
 
-Over the past 40 years, neoliberalism has promoted the use of quantitative performance metrics to measure work. This has caused relational labor to be increasingly undervalued, because relational labor is inherently difficult to convert into concrete metrics. In its place, we have customer satisfaction, student satisfaction, teaching evaluations, and academic output assessments, which are then used to rank universities globally. The medical system has introduced electronic health records, with more and more human data being digitized. These performance indicators were originally intended to help managers identify work efficiency. However, after decades of implementation, they have caused a decline in relational labor, as many universities prioritize rankings and force professors to focus on administrative busywork, leaving less time for teaching and interacting with students.
+我们现在之所以会有AI取代人类工作的焦虑，是因为过去四十年来，资本主义的制度不断把各行各业的工作都变成一套固定的SOP，宣称这样会让工作更有效率，但却导向了去人化的互动方式，让人类的工作变得越来越不需要人类来做。所以我们一直在担心AI会变得越来越像人类，取代人类，但事情其实是反过来的。过去四十年来资本主义的发展，已经让许多工作都去人化，让人类被打造成像是机器人一样。
 
-Many American physicians also complain that electronic health records have become a cause of professional burnout. For every hour American doctors spend with patients, they spend two hours in front of a computer writing electronic records. This time could have been used to build connections with patients. Therefore, administrative management actually hinders the relational labor of physicians.
+## 连结性劳动会变成奢侈品
 
-Finally, the rise of the gig economy has implicitly disrupted relational labor, as platform orders are purely transactional. Previously, businesses had regular delivery drivers who could build connections with repeat customers, but now everyone uses platforms, the drivers change every time, making it impossible to establish any connection.
+但是即便许多工作都已经去人化，其实还是有许多个人化服务瞄准高消费的客群，像是私人健身教练、个人理专、私人医师，这些服务都瞄准社会金字塔顶端的人。所以说自动化让未来人类工作消失，其实是不正确的说法，比较正确的说法是，连结性劳动在未来将变成一种奢侈品，社会顶层的人享受底层人民提供的真人服务，但是底层人民只能使用AI自动化提供的服务，只有有钱的人才负担得起连结性劳动，保有被他人认可的人性，这才是AI即将带来的冲击。
 
-The anxiety that AI will replace human jobs stems from the fact that, for the last 40 years, capitalism has turned every profession into a set of fixed SOPs. They claimed this would increase efficiency, but it led to dehumanized interactions, making human labor increasingly redundant. We worry about AI becoming more human-like and replacing us, but the reality is the opposite: the last 40 years of capitalism have already dehumanized work, turning humans into robots.
+如果说连结性劳动在未来将变成一种奢侈品，那么我们现在应该问的就不是哪些工作会被AI取代，而是如何在AI时代打造出一种社会架构，让连结性劳动可以蓬勃发展，而不是变成富人的专利。
 
-Yet, even with this dehumanization, many personalized services still target specific consumer groups. Services like personal trainers, private financial advisors, and private doctors are all aimed at those at the top of the social pyramid. So, saying automation will cause human jobs to vanish is incorrect. A more accurate view is that relational labor will become a luxury in the future, with the elite enjoying the human-to-human service provided by those below them. However, the masses will only have access to AI-automated services. Only the wealthy will be able to afford relational labor and retain the humanity of being recognized by others. This is what AI is really bringing us.
+作者就提到了教育学里的校长效应，学校的校长通常很少亲自去上课，但却能深刻影响学生的学习状况。研究发现，一位好的校长可以影响学生的程度高达25%。如果把表现低于平均的校长换成高于平均的校长，学生平均每年会多学习三个月的时间。为什么呢？校长不是直接影响学生，而是影响这所学校里老师的投入程度。关键不是学习方法，而是在组织层面，要有人主动关心员工之间的连接状况。
 
-If relational labor becomes a luxury, the question shouldn't be what jobs AI will replace, but how we can build a social structure around AI that allows relational labor to flourish instead of becoming a privilege for the rich.
+作者比较了美国几所中学，发现学校在应征老师的时候，如果优先考虑的是能够看见学生需要什么的能力，而不是老师的学历、教学能力，反而会对学生有更正面的影响。这不是说学经历就不重要了，而是说建立连接的能力也必须在清单上考量。AI未来可能取代老师的教学能力，但无法取代老师跟学生建立连接的能力。
 
-The author mentions the **principal effect** in educational credentials. Principals rarely teach classes themselves, yet they profoundly influence how students learn. Research shows that a good principal can impact student achievement by as much as 25%. If a below-average principal is replaced by an above-average one, students gain an average of three extra months of learning per year. Why is that? The principal doesn't influence students directly; they influence the teachers' dedication. The key isn't the teaching method, but the organizational need for someone to actively care about the connections between staff. The author compared several US middle schools and found that when schools prioritized a teacher's ability to see students' needs over their academic credentials or teaching skills, it had a more positive impact on the students. This doesn't mean education and experience don't matter, but that the ability to build connections must also be on the checklist. AI may replace a teacher's instructional capacity in the future, but it cannot replace the ability to build connections with students.
+## 超商的历史
 
-If we look back at the history of supermarkets, we realize that people only start missing human interaction after relational labor disappears. A century ago, supermarkets were actually places where customers provided their shopping lists to clerks. Then, the convenience store clerk would find the items and hand them to the customer. During this process, you are bound to interact with the customer. Local merchants usually remember their regulars, making it easy to build connections. However, starting in 1916, the world’s first self-service supermarket, **Piggly Wiggly** in Memphis, allowed customers to find items themselves. This eliminated the need for interaction with clerks, saving companies a massive amount in labor costs. Store clerks only needed to stand at the counter to process payments. But this shift made the cashier's job increasingly robotic, repeating the same actions and phrases over and over in one spot.
+如果我们回顾一下超商的历史，我们就会发现，人们总是在连接性劳动消失后才开始怀念。一个世纪以前的超市，其实是由顾客提供采买清单，然后由超商人员去把货品找出来交给客人。在这个过程中，你一定会跟顾客互动，所以当地的商家通常都会记住常客，也就容易建立连接。但是从1916年开始，美国出现全世界第一家自助式超市——孟菲斯的Piggly Wiggly，让客人自己在超市里找商品。这样一来，客人就不用跟店员互动，对公司来说是省下了一大笔的人力成本。超商店员只需要站在柜台收银结账就好。但这项转变导致收银员的工作变得越来越像机器，一直在原地重复同样的动作，说同样的话。请支援收银。
 
-**嘉宾**: Please open another register.
+一百年后的今天，出现了无人超市，连收银员的工作都被机器取代了。在资本主义的发展来看，这是节省人力成本，是资本的一大胜利。但是从人性的发展来看，其实是不知不觉中让人类的连接性劳动消失。在2019年，荷兰政府就发起了对抗孤独感的运动，在荷兰的超市里设计一个双系统，让消费者可以选择要跟收银员聊天的聊天结账，还是自助结账。
 
-### 构建有温情连接的未来社会
+未来的学校、医院、企业，会不会也跟超市的命运一样，变成完全自助式的？当连接性劳动被一点一点自动化，我们应该自问的是，我们想要打造怎样的社会？我们想不想要活在一个多数工作都被去人化的世界？只有有钱人才请得起真人，其他人只能被AI服务。这个问题已经不是人类会不会失去工作，而是无止境的追求去人化，本身就忽视了人类是渴望打造连接的物种。如果AI已经势不可挡，我们就必须思考，如何在AI时代打造具有人性的连接性社会。
 
-**主持人**: A hundred years later, we have unmanned supermarkets, where even the cashier’s role has been replaced by machines. From the perspective of capitalist development, this labor cost saving is a major victory, but from the perspective of human development, it unconsciously causes human "relational labor" to vanish.
-
-In 2019, the Dutch government launched a campaign to combat loneliness. Dutch supermarkets designed a dual system, allowing customers to choose between a "chat checkout" to talk with a clerk or a self-checkout. Will future schools, hospitals, and businesses share the same fate as supermarkets, becoming fully self-service?
-
-As relational labor is automated piece by piece, we should ask ourselves what kind of society we want to build. Do we want to live in a world where most jobs are dehumanized? Where only the wealthy can afford human service, while everyone else is served by AI? The issue is no longer whether humans will lose their jobs, but that the endless pursuit of dehumanization ignores the fact that humans are a species that craves connection. If AI is unstoppable, we must think about how to build a humane, connected society within an AI-driven world.
-
-Leave a comment and share this video post for a chance to win ***The Last Human Job***. You can also use Super Thanks or join our channel membership to watch exclusive content.
+留言加分享本集的影片贴文，就可抽《人类最后的工作》一本。也欢迎你使用超级感谢，或是加入频道会员，就可以观赏会员专属影片。
