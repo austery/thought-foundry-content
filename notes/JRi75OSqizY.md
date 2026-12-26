@@ -1,467 +1,249 @@
 ---
-area: "society-thinking"
-category: psychology
-companies_orgs:
-- Chinese Communist Party
+author: 超級歪 SuperY
 date: '2025-02-24'
-draft: true
 guest: ''
-insight: ''
 layout: post.njk
-media_books:
-- The Pit
-- Circle of Power
-- Journal of Psychiatry
-- Neon Genesis Evangelion
-- Fight Club
-- lgat-course
-products_models: []
-project: []
-series: ''
 source: https://www.youtube.com/watch?v=JRi75OSqizY
 speaker: 超級歪 SuperY
-status: evergreen
-summary: 本文深入剖析了在亚洲广受欢迎的“心靈成長課程”（LGAT，即“三階段課程”）的真实历史。从其在美国1960年代起源于传销骗局，到演变为利用心理操控技巧进行“个人成长”训练，再到在欧美遭遇抵制后转战亚洲市场。文章揭示了这些课程如何通过特定机制影响学员，以及其在全球各地引发的争议、诉讼和对社会心理的深远影响。
 tags:
-- dynamic
-- information-asymmetry
-- personal-growth-industry
-- psychological-manipulation
-title: 揭秘心靈成長課程：從美國傳銷騙局到亞洲的心理操控史
+  - psychological-manipulation
+  - cult-criticism
+  - personal-growth
+  - mental-health
+title: 三阶段心灵课程的历史与争议：从传销雏形到亚洲市场的心理操控
+summary: 文章追溯三阶段课程起源于1960年代的多层次传销，由无心理学背景者设计，经改良后在欧美因引发精神伤害与诉讼被调查，后利用资讯落差转战亚洲。内容揭露其通过剥夺睡眠、羞辱与“受害者心态”进行心理操控，并引用内部人士证言与媒体调查，质疑其合法性与安全性。
+insight: ''
+draft: true
+series: ''
+category: psychology
+area: society-thinking
+project: []
+people:
+  - William Penn Patrick
+  - Ben Gay
+  - Wilma Earhart
+  - Margaret Singer
+  - Robert Chen
+companies_orgs:
+  - Holiday Magic
+  - Est
+  - Lanmark
+  - Lifespring
+  - 奥姆真理教
+products_models:
+  - 三阶段课程
+  - Large Group Awareness Training
+media_books:
+  - The Pit
+  - Circle of Power
+  - 斗阵俱乐部
+status: evergreen
+prompt_versions:
+  writer: 6200b936573e
+  extractor: 587b1f17434a
 ---
-### 心靈課程爭議的緣起與現狀
+<!-- chunk 1/2 -->
 
-三個月前，鍾大加寧的一段影片在台灣YouTuber圈引發了一場風暴，探討了加入心靈成長課程是否等同於誤入邪教的議題。許多YouTuber紛紛分享了他們參與心靈課程的經驗。近期，錫蘭又發布了一段影片，揭露了「三階段課程」的內幕，這進一步引發了廣泛討論，甚至促使衛生福利部介入調查。
+三个月前，重量级佳年的一支影片掀起了台湾YouTuber圈的一场风暴，怀疑是不是有加入邪教还是心灵成长课程，许多YouTuber又出来分享自己加入心灵课程之后的心得。近期席兰又拍了一支影片揭露三阶段课程的内幕，掀起更大一波的讨论，引发会服部介入调查。这个议题重要的是，大众开始讨论，司法机关开始审视，这种使用不同心理工具，但导师却没有心理师执照的课程，是否是合法的？
 
-在這些爭議中，支持課程的論點通常有幾種。首先，有人認為儘管部分人出現了精神崩潰，但也有許多人從中受益，心理脆弱者可能不適合這類課程。然而，這類討論往往流於各說各話，難以形成共識。其次，當這些課程被揭露為無牌經營或缺乏知情同意時，它們會強調自己並非心理諮詢，而是「個人成長」，刻意遊走在法律灰色地帶。還有論點指出，錫蘭所揭露的只是極端案例，並非所有三階段課程都如此，不能以偏概全。
+在这些争议中，常常有几种拥护课程的论点。第一种是说，虽然有人精神崩溃，但也有很多人上了课觉得有效啊，那些心理比较脆弱的人，可能本身就不适合上这种课。我是在这个课程中里面，我自己去察觉到我内在到底是怎么样，有什么的信念在影响着我，我才愿意去做一个不同的选择。这样讨论就永远是各说各话，无法聚焦。
 
-的確，心靈課程存在多種變體。要看清事物的本質，必須追溯其源頭，了解其發展歷程，才能理解為何今日台灣會出現這些爭議。目前，中文世界關於這些課程的資訊仍不甚清晰。事實上，同樣的三階段課程在過去50年間已在全球各地銷售，包括美國、歐洲、香港、中國、日本和馬來西亞，其所使用的心理操控手法也曾多次被揭露。
+第二种论点是，当这些课程被揭露，没有心理智商执照，没有知情同意时，他们就会强调，这个课程不是心理智商，而是个人成长，刻意游走在法律模糊地带。从头到尾都已经讲了，不是什么心理治疗，心理治疗要心理医师才有办法执业，本来就不是一样的东西。
 
-這些心靈課程究竟從何而來？是誰在推銷這些東西？它們引發了哪些爭議？為何在歐美被揭露後，如今又在亞洲國家盛行？深入了解這個議題，我們會發現現實往往比想像更離奇。今天的影片，我們將探討心靈成長課程背後不為人知的歷史。
+还有一种论点会说，席兰举的只是极端案例，不是所有三阶段课程都长这样，不能一竿子打翻整条船。没错，心灵课程有很多变种，所以要看到事情的本质，我们就必须追查这一切的起源。只有知道这一切是怎么开始的，我们才能知道为什么当今的台湾会出现这场争议。
 
-### 心靈課程的起源：從傳銷到「人本潛能」
+目前中文世界关于这些课程的资讯都还不透明。其实过去五十年来，同样的三阶段课程被贩售到世界各地，美国、欧洲、香港、中国、日本、马来西亚，同样的心理操控内幕也早就被多次踢爆。到底这套心灵课程是从哪冒出来的？是谁在贩卖这些东西？又引发过哪些争议？为什么在欧美被踢爆后，现在要在亚洲国家窜红？更深入认识这个议题，我们就会发现，现实往往比想象更离奇。今天这支影片，我们就要来谈谈心灵成长课程背后不为人知的历史。
 
-要了解心靈課程的來龍去脈，我們需要從另一個故事說起。1964年，美國商人威廉·P·派翠克（William P. Patrick）偶然發現鄰居正在清倉一批有機水果製成的護膚品，便將其全部買下，創立了自己的公司Holiday Magic。他四處打廣告，以高薪招募銷售員推銷護膚品。然而，護膚品只是個幌子，其真實目的是招募下線成員，從事多層次**傳銷**（Multi-level marketing / Pyramid scheme: 一種通過發展下線成員銷售產品或服務以獲取報酬的商業模式），也就是俗稱的「老鼠會」。
+刚好我也有接触一个东西叫三阶段。成员指控课程中有人受伤，但机构从未对此回应。还不止这样，我们还有讨论，是冒着被告的风险，我也要分享一些东西。
 
-但僅靠拉下線賺錢速度太慢，是否有更快的方式呢？1960年代，嬉皮文化在美國加州盛行，其中一個分支被稱為「**人本潛能運動**」（Human Potential Movement: 1960年代在美國興起的一種思潮，強調開發人類未被充分利用的潛能）。該運動認為人類只使用了10%的能力，其餘90%的潛能尚未被激發。當時的年輕人會嘗試迷幻藥、死藤水等，希望能進入常人無法達到的意識狀態。
+## 起源：Holiday Magic 与课程雏形
 
-在這股精神狂熱中，被譽為人本潛能運動之父的亞歷山大·艾佛瑞特（Alexander Everett）為白領階層設計了一套心靈課程，他的培訓機構名為Mind Dynamics，直譯為「心靈動力」。威廉·派翠克看到心靈課程的興起，靈機一動，邀請該機構為企業設計一套心靈課程。這樣既可以向員工收取學費賺錢，又能提高員工忠誠度，讓他們更服從公司，可謂一舉兩得。
+要知道心灵课程从哪冒出来的，我们要先从另一个故事开始讲起。一九六四年，一位美国商人William Penn Patrick看到邻居在清仓大量的有机水果制造的保养品，就把他们全部买下来，自己开了一家公司Holiday Magic，到处打广告，开高薪征求卖保养品的业务员。但是保养品其实只是个幌子，实际上是要拉下线，搞多层次传销，也就是俗称的老鼠会。但是只是拉下线赚太慢了，有没有更快的赚钱方法呢？
 
-他規定，員工若想升職，必須參加為期四天的培訓課程，地點在加州帕羅奧圖的一家酒店，每位學員需繳納1000美元學費。一位參與學員將課程內容詳細記錄在《深淵》（The Pit）一書中，該書後來被改編成電影《權力圈》（Circle of Power）。
+当时六零年代，美国加州流行CP文化，其中一个分支叫做人类潜能运动，认为人类其实只用到自己十趴的能力，其他九十趴的潜能都还没有被激发出来。所以当时的年轻人会去尝试迷幻药死藤水，希望进到一般人达不到的意识状态。在这股追求灵性的热潮下，人类潜能运动之父Alexander Avery就设计了一套给白领阶级的心灵课程。他的培训机构名字叫做My Dynamics，直翻就是新动力。
 
-### 早期心靈課程的操控手法
+看到心灵课程崛起，William Patrick就突发奇想，请这家机构来帮忙设计一套给企业的心灵课程，这样既能够跟员工收学费，赚更多钱，又能够提高员工的忠诚度，更服从于公司，根本是一举两得。他规定员工如果要升迁，就必须先上为期四天的培训课程，在加州Palo Alto的某间饭店里进行，每人要付一千美金的学费。
 
-在《權力圈》中，我們可以看到當前大多數心靈課程的原型。首先，上課期間不允許上廁所，因為上廁所被視為逃避課程的藉口。
+一位参与过的学员把课程内容详细记录在The Pit这本书里，后来被翻拍成电影Circle of Power。在这里，你可以看到大部分当今心灵课程的雏形。首先是上课时间不能去上厕所，因为上厕所被视为一种逃避课程的借口。Yeah, we have to go to the bathroom. Don't worry. Whenever there's something you people don't want to feel, you look for ways to distract yourselves. Your entire repertoire is nothing but an excuse to keep your minds off the painful truth about yourselves.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「我要去廁所。」</font>
-<font color=#F9FF00FF>「坐下，老兄。」</font>
-<font color=#F9FF00FF>「每當你們不想感受什麼的時候，你們就會尋找分散注意力的方法。」</font>
-<font color=#F9FF00FF>「你們的全部行為不過是個藉口，讓你們不去面對關於你們自己的痛苦真相。」</font>
+再来是要揭露你的隐私，把你原本的人格给否定掉，声称这样才能面对真实的自己。Enjoy being a housewife. On the whole, yes. You're lying. Do you come every time you fuck? For real? It's my business. You have no business other than what I tell you for as long as you're here. So-called privacy is a shield against letting others know who we really are.
 
-接下來是揭露個人隱私，否定學員原有的個性，聲稱這是唯一能面對真實自我的方式。
+如果你抗拒，就会被说成是不愿为自己的生命负责。Not my fault. You agreed housewife and mother, not just as long as it's convenient, you have a responsibility.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「你滿意當個家庭主婦嗎？享受當個家庭主婦嗎？」</font>
-<font color=#F9FF00FF>「總體來說，是的。」</font>
-<font color=#F9FF00FF>「你在撒謊。」</font>
-<font color=#F9FF00FF>「你每次做愛都有高潮嗎？」</font>
-<font color=#F9FF00FF>「你每次做愛都高潮嗎？」</font>
-<font color=#F9FF00FF>「你認真的嗎？」</font>
-<font color=#F9FF00FF>「真的嗎？」</font>
-<font color=#F9FF00FF>「這不關你的事。」</font>
-<font color=#F9FF00FF>「這是我的事。」</font>
-<font color=#F9FF00FF>「只要你待在這裡，除了我告訴你的，你沒有任何事。」</font>
-<font color=#F9FF00FF>「所謂的隱私是防止別人了解我們真實面貌的盾牌。」</font>
+学员把自己的心理创伤公开后，导师又会温柔的称赞你，说你很勇敢，愿意把自己的创伤讲出来，其他成员都会上来拥抱你，让你感觉被接住，不是一个人。最后带领信心喊话，高喊你要成功。
 
-如果學員反抗，就會被指責不願為自己的人生負責。
+课程里最骇人听闻的是把人放进棺材里活埋，在棺材里睡一个晚上。他们说，要身体验过死亡，被囚禁，被放出来后，你才会懂得珍惜生命，珍惜身边的人。许多被虐待的学员后来告上了法院，美国政府才禁止了这件事。所以在当代版本中，已经没有这项挑战了，而是改成了救生艇游戏。你是一个没有被救上船的人，要想象自己死后被装进了棺材。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「這不是我的錯。」</font>
-<font color=#F9FF00FF>「你同意做家庭主婦和母親，不是只要方便就好。」</font>
-<font color=#F9FF00FF>「你有責任。」</font>
+随着Holiday Magic拉越来越多下线进来，知名度越来越高，越来越多人开始意识到，这家公司其实是老鼠会，最后在一九七三年被踢爆，被美国政府取缔。当时英国黑人社群中有二十六人的钱全部被骗光，最后自杀。整体事件号称是美国七零年代最大的金字塔骗局。
 
-在學員們揭露心理創傷後，導師會輕聲讚揚他們勇敢，願意談論自己的創傷。其他成員會上前擁抱，讓學員感覺自己並不孤單。最後，導師會給予信心喊話，讓學員高喊自己想要成功。
+那这里面的心灵成长课程到底是怎么想出来的？这个课程的主要设计人叫做Ben Gay，他其实是一位精神虐待狂，没有任何心理学专业背景。后来负责人Alexander Avery被问到这件事情时，他的回应是Ben Gay是个虐待狂，他把整个培训机构的搞砸了。所以我们今天在讲的心灵课程，你以为是心理学家设计的，其实是一个有精神病态的人设计的。这还只是课程的雏形而已。
 
-課程中最令人震驚的環節是將人關進棺材活埋，讓學員在棺材裡睡一晚。他們聲稱必須先體驗死亡和囚禁，獲釋後才會懂得珍惜生命和身邊的人。許多受虐的學員後來將此事告上法庭，美國政府因此禁止了這種做法。因此，在當代版本中，這個挑戰已不復存在，被改為「救生艇遊戲」，讓學員想像自己是船上未被救起的人，或想像自己死後躺在棺材裡。
+## Est 与三阶段课程的成形
 
-隨著Holiday Magic吸引越來越多下線成員，知名度不斷提高，越來越多人意識到這家公司實際上是個老鼠會。最終，它在1973年被揭露，並被美國政府禁止。當時，英國黑人社區有26人被騙光所有錢財，最終自殺。整個事件被稱為1970年代美國最大的金字塔騙局。
+Holiday Magic结束营运后，心灵成长课程的故事现在才要开始。在Holiday Magic公司解散后，原本的那一群培训讲师并没有跟着解散，而是把原本的课程改良成更不容易犯法的版本。既然直销可能触法，那干脆不卖产品，直接卖课程不是更好？这些讲师开始到美国各地开公司，把心灵成长课程普及到各地。
 
-那麼，這裡的心靈成長課程是如何產生的呢？這個課程的主要設計者是本·蓋伊（Ben Gay），他實際上是一個施虐狂，沒有任何心理學背景。當負責人亞歷山大·艾佛瑞特後來被問及此事時，他的回應是本·蓋伊是個施虐狂，他搞砸了整個培訓系統。所以，我們今天談論的心靈課程，你以為是由心理學家設計的嗎？它實際上是由一個精神病患者設計的。這只是課程的原型。在Holiday Magic停止運營後，心靈成長課程的故事才真正開始。
+其中最有名的是Wilma Earhart所创立的公司Est，他把课程改良成更符合大众需求，利用当时流行的新时代运动元素，结合了卡内基、禅宗、催眠，还有海德格哲学。每堂课收两百名学生，号称可以让人们从过去的自己解放，得到蜕变重生。His personal transformation training called Est and its successor the Forum helped define the 70s and 80s. It was all about seizing control of your life, taking responsibility. Millions swore by Earhart's technique.
 
-### 心靈課程的演變與傳播
+就这样，LGBT课程从原本的白领阶级变成了畅销大众版本，也就是我们现在看到的三阶段课程。Earhart的课程变成许多名人的朝圣地，小野洋子、穷爸爸富爸爸的作者清奇都曾参加过Earhart的三阶段课程。Personal thanks, a very private one to someone who's profoundly influenced my life, Werner Earhart.好莱坞还把这个人的故事翻拍成喜剧电影。Assholes! You're all assholes, every one of you. Why can't we go to the bathroom if we have to? Because you can't.
 
-Holiday Magic解散後，原先的培訓導師團隊並未解散，而是將原有課程修改成一個較不容易觸法的版本。既然直銷可能違法，那就不賣產品，直接賣課程不就好了嗎？這些講師開始在全美各地開設公司，普及心靈成長課程。其中最著名的就是沃納·艾哈德（Werner Erhard）創立的EST公司。
+那这门课到底有什么魅力，让这么多人都想去上呢？在新版的三阶段课程中，Earhart自创了一套他特有的哲学，叫做你就是一切的源头。首先他会让学生谈论自己的生命困境，接着就会骂他们不懂得觉察现实跟诠释的不同。你的自我价值感受源自于你如何诠释自己的人生，这其实是从海德格哲学抄来的，但是Earhart把它转变成心理操控的技术。It was clearly implied from what's what's up on that board. Frank, it's only clearly implied from your point of view. Yes, exactly. Yes. Now wait. So now look, my friend, you are the guy creating that notion, not me.
 
-他修改了課程，使其更能滿足大眾需求，利用當時流行的「**新紀元運動**」（New Age Movement: 1970年代後在西方興起的一種涵蓋精神、宗教、哲學、自我提升等領域的思潮）元素，結合了卡內基、禪宗、催眠和「**海德格爾哲學**」（Heidegger's philosophy: 德國哲學家馬丁·海德格爾的思想，強調存在、解釋與此在等概念）。每班200名學員，聲稱能讓人們擺脫過去的自我，實現轉變與重生。他稱之為EST的個人轉化訓練及其繼任者The Forum：
+不管你讲出什么生命困境，都是因为你自己把它诠释成坏事，把现实当成只是自己的诠释，让Earhart可以导出第二个概念。既然是我的观点，创造出我会这样看事情。但当我感觉受伤、受创时，那都是因为我的受害者情节在作祟，只是在逃避，不想对自己的人生负责。这让导师可以当众羞辱那些有心理创伤的人，说被性侵、受创都是他们自己的选择。When I was a little girl, my parents put me in an orphanage several times. And is that beautiful? Now if you were going to write a movie, is that a good start? No, it doesn't hurt. You make it hurt. What's the payoff for being hurt? People to care. So you got to give up pretending you don't want that. Confront your own goddamn scenario, your own goddamn soap opera.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「這些課程塑造了七八十年代。」</font>
-<font color=#F9FF00FF>「它關乎掌控你的生活，承擔責任。」</font>
-<font color=#F9FF00FF>「超過一百萬人相信艾哈德的心靈成長技巧。」</font>
+这种受害者心态理论，让他可以导出第三个结论，不要假装自己是受害者，要为自己百分百的承诺负责。这个负责包瓜，不被上厕所的需求给支配。当你克服上厕所的感觉，你就掌控了自己的人生。You have been seven whole hours without having peeing run your life. You have transcended peeing.
 
-至此，「**LGAT**」（Large Group Awareness Training: 大型团体觉察训练）課程已從白領階層的課程演變成面向大眾的普及版本，這就是我們現在看到的三階段課程。艾哈德的課程成為許多名人的朝聖地，小野洋子和《富爸爸窮爸爸》作者羅伯特·清崎（Robert Kiyosaki）都曾參與艾哈德的三階段課程。
+所以就算路上发生了车祸意外，导致你迟到，那也是你自己的选择。抱歉，有心累，那你不要自己找出来。OK. OK什么啦？那就面对你迟到，气如心呐。每个结果都是你创造的。还要检讨吗？没有检讨你，谁那么无聊检讨？你有够受害。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「個人感謝，非常私密的感謝，獻給一位深刻影響我生命的人，沃納·艾哈德。」</font>
+培训结束后，学员会感受到一种我就是一切的源头的自我感。三二一，起立！我是受害者，我是受害者，我是受害者，我是唯一的受害者，三二一，起立！我是受害者，我是受害者，我是受害者，我是唯一的受害者，我是唯一的受害者。
 
-好萊塢也將這個人的故事翻拍成喜劇電影。
+学员开始承诺要为自己的人生负责，这听起来好像很正向，没什么问题。但这种训练其实有更深一层的目的，只要在学生心中植入我就是一切的源头这个想法，未来遇到问题时，学生就只会检讨自己，而不是课程本身有问题，导师的绝对权威就不会被挑战。只要你敢挑战，就会被反问，你为什么会这样诠释？Vous avez eu des personnes qui vous demandaient alors que vous avez inscrit alors que vous avez inscrit non j'ai aussi quelqu'un qui m'a téléphoné pour me demander si j'avais un problème. Une autre qui a demandé je ne sais plus quoi. D'accord. Mais je veux dire quand vous avez dans la même semaine trois, peut-être quatre appels, vous êtes saturé. D'accord, mais vous appelez ça du harcèlement? Oui, j'appelle ça du harcèlement. Est-ce que c'est du harcèlement? Ah oui. C'est parce que vous l'interprétez comme ça. Vous pouvez aussi l'interpréter autrement. Comment? Alors ça vient des gens qui vous appellent pour vous soutenir parce qu'ils sont engagés à ce qui se passe quelque chose pour vous.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「一群屎蛋。」</font>
-<font color=#F9FF00FF>「你們都是混蛋。你們每一個人都是。」</font>
-<font color=#F9FF00FF>「我們為什麼不能上廁所？」</font>
-<font color=#F9FF00FF>「如果我們必須上廁所，為什麼不能去？」</font>
-<font color=#F9FF00FF>「因為你不能。」</font>
+如果课程让你感觉不舒服、被骚扰，那也只是你的诠释，不是客观现实。只要你质疑自己被骗了，就会被说在扮演受害者。他曾是工作人员，也是学员，指控讲师多次骚扰，向负责人反映，却被要求交出手机删除相关对话记录。我的脑袋已经被洗脑成就是这是女生自己的错，自己吸引人家来侵犯我，所以我一直在检讨我自己。
 
-那麼，這個課程的魅力何在？為何這麼多人趨之若鶩？
+三阶段课程也会故意设计成长时间，让学生不会有体力跟时间去质疑批判。到了课程尾声，导师会突然变成慈眉善目，鼓励你去帮助他人。怎么帮呢？Earhart一开始成立了一个Hunger Project组织，号召大家来当志工，承诺要在一九九七年以前终结全球的饥饿问题。但是人们很快就发现，这个慈善组织只是一个噱头，其实根本没在做事。背后真正的目的是要勾起人们乐于助人的念头。导师会跟他们说，帮助人的感觉很棒，对吧？如果你想帮助身边的人，就应该拉他们来上课啊。也就是我们现在听到的，要去拯救海星，拯救他们上岸。
 
-### 艾哈德的「你是萬物之源」哲學與心理操控
+因为拉人是出于自愿，不会得到佣金，所以公司就不用担心被说成是直销在拉下线，也就可以避免以前被美国政府取缔的事情再次发生。这大概是资本主义史上头一次，有盈利企业的老板可以不用付薪水请劳工来工作，劳工还会自愿掏钱给老板。Shut up and take my money.
 
-在新的三階段課程中，艾哈德創造了自己獨特的哲學，稱為「你是萬物之源」。首先，他會要求學員講述自己的人生困境，然後斥責他們不懂得區分現實與詮釋的差異。你的自我價值和感受，都來自於你如何詮釋自己的人生。這實際上是抄襲了海德格爾的哲學，但艾哈德將其轉化為一種心理操控技巧。
+但是别忘了，很多会来上这种课的，都是跟自己亲朋好友的关系破裂的人。所以Earhart的另一个创新，就是在课程中加入原本没有的修复关系的桥段，叫你打给自己的亲朋好友去关心他们。Je vais juste m'entretenir avec maman juste trois minutes. C'est la réponse.课程中会挑战你跟原生家庭的对话，然后也会出功课，让你试着去跟你的家人和解，去与家人找到更好的相处方式。其实第一阶段我觉得是比较温和的。那时候还打电话跟我的亲朋好友，就是说说我的改变，然后我说也谢谢他们一直陪在我身边，他们也就觉得说，哇，我的改变怎么那么大？这就让家人朋友感觉，哇，你上了课之后，真的变得更关心人了。学员也会更捍卫这些课程的正当性。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「根據你剛才告訴我們的，這似乎很明顯。」</font>
-<font color=#F9FF00FF>「不，法蘭克，這只在你的觀點中是明顯的。」</font>
-<font color=#F9FF00FF>「是沒錯。」</font>
-<font color=#F9FF00FF>「是的，沒錯。」</font>
-<font color=#F9FF00FF>「所以，現在看。」</font>
-<font color=#F9FF00FF>「我的朋友，你是創造這個概念的人，不是我。」</font>
+## 批评、心理学界的调查与诉讼
 
-無論你講述什麼人生困境，都歸因於你將其詮釋為壞事。將現實視為僅僅是自己的詮釋，這讓艾哈德得以引申出第二個概念：既然是我的觀點創造了我看待事物的方式，那麼當我感到受傷、遭受創傷時，這都源於我的受害者情結，我只是在逃避自己人生的責任。這使得導師可以公開羞辱那些有創傷的人，聲稱被性侵和遭受創傷是他們自己的選擇。
+就这样，三阶段课程在美国风行了二十年，为许多LGBT企业带来庞大商机。据估算，截至一九九四年，至少有一百三十万美国人参与过这种LGBT课程。但是随着课程知名度越来越高，有越来越多人出来批评课程有问题。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「我小時候，我父母把我送進孤兒院好幾次。」</font>
-<font color=#F9FF00FF>「這不是很美嗎？」</font>
-<font color=#F9FF00FF>「這不是很美嗎？」</font>
-<font color=#F9FF00FF>「如果你能從這個故事開始寫電影劇本，那不是很好嗎？你要寫一部電影，這不是一個好的開始嗎？」</font>
-<font color=#F9FF00FF>「不，這不痛。」</font>
-<font color=#F9FF00FF>「你讓它痛。」</font>
-<font color=#F9FF00FF>「你讓自己受傷想得到什麼？」</font>
-<font color=#F9FF00FF>「受傷有什麼好處？」</font>
-<font color=#F9FF00FF>「人們會關心。」</font>
-<font color=#F9FF00FF>「所以你必須放棄假裝你不想要那個。」</font>
-<font color=#F9FF00FF>「面對你自己的該死情境，你自己的該死肥皂劇。」</font>
-
-受害者心態理論讓他得以引申出第三個結論：不要假裝自己是受害者，要百分之百地為自己的承諾負責。這種責任包括不被上廁所的需求所支配。當你克服上廁所的衝動時，你就掌控了自己的人生。
-
-旁白引用電影片段：
-<font color=#F9FF00FF>「你已經整整七個小時沒有讓小便支配你的生活了。」</font>
-<font color=#F9FF00FF>「你已經超越了小便。」</font>
+首先，这位Earhart并没有心理学专业背景，他只是读了一些大众心理学的书籍，在利用早期在My Dynamics公司的经验，就自己出来开课。但是许多宣传三阶段课程的公司，就会谎称这些课是心理学家设计的，具有科学实证基础。If you look at the latest neuroscience studies, it actually proves that the impact of language is inescapable on how we view our lives and how we interact with life.
 
-所以，即使路上發生車禍導致你遲到，那也是你的選擇。
+课程上也会故意挪用一些心理学的概念，像是冰山理论、内在小孩、潜意识，让你误以为这套课程是有心理学专业基础。What made you yell out that remark? You just wanted to express yourself, yes? I do what I feel like. That's marvelous. I I couldn't have put it better myself. I do what I feel like. People, this young man here is the inner child I've been talking about. What?
 
-訓練結束後，學員會產生一種「我是萬物之源」的自我感覺，開始承諾為自己的人生負責。這聽起來很積極，似乎沒有什麼問題。但這種訓練實際上還有更深層的目的：只要「我是萬物之源」的觀念被植入學員心中，未來遇到問題時，學員只會反省自己，而不會認為課程本身有問題，導師的絕對權威也不會受到挑戰。只要你敢挑戰，就會被反問：「你為何會這樣詮釋？」
+没有心理学专业的这件事情被揭穿后，这些机构又会快速聘请几位心理学专业人士来做担保。TOP那时候被起诉之后，我就听他们讲说，他们赶快去找了一个有心理师执照的人来当做就借执照就对了，因为这样子就安全了嘛。
 
-旁白引用訪談片段：
-<font color=#F9FF00FF>「導師：又不是十個人叫你報名下一階段，叫你報名。」</font>
-<font color=#F9FF00FF>「沒有，可是有人打電話來問我說有沒有什麼問題。」</font>
-<font color=#F9FF00FF>「然後又有人打電話來問。」</font>
-<font color=#F9FF00FF>「可是當你三通四通電話進來的時候，會很煩。」</font>
-<font color=#F9FF00FF>「可是你把這叫做騷擾？」</font>
-<font color=#F9FF00FF>「對，我把這叫做騷擾。」</font>
-<font color=#F9FF00FF>「可是這就是騷擾嗎？」</font>
-<font color=#F9FF00FF>「當然。」</font>
-<font color=#F9FF00FF>「那是因為你這樣詮釋，你也可以有不同的詮釋。」</font>
-<font color=#F9FF00FF>「什麼？」</font>
-<font color=#F9FF00FF>「那些人打電話給你，是為了幫助你、支持你。」</font>
+等等，如果说三阶段课程不是心理学家设计的，那Earhart怎么会想出这种东西？这个人原本其实是一名汽车销售员，原名叫做John Rosenberg，出了某些事后，才改名换姓搬到加州去当心灵讲师。他的销售经验让他得出一个结论，现实中他如果不主动拼业绩，他就赚不到半毛钱。所以一切都取决于我自己。这也是为什么许多业务保险公司的老板，会把员工送去上这种心灵课程，让他们有追求业绩的正确心态。说白了，三阶段课程本质上是业务员的精神喊话。
 
-如果課程讓你感到不舒服或被騷擾，那只是你的詮釋，並非客觀現實。只要你懷疑自己被騙，你就會被指責在扮演受害者。曾有一名工作人員，同時也是學員，指控講師多次騷擾，向負責人舉報後，卻被要求交出手機，刪除相關對話記錄。三階段課程也刻意設計了成長時間，讓學員沒有精力與時間去質疑和批判。
+而他在美国的火红，就引起了心理学界的关注。一九八一年，美国心理学家Jennings Hacken跟社会学家Richard Adams卧底潜入Lifespring公司的心灵课程，想看看这些课到底是在干嘛。他们把参与过程发表在精神医学期刊上，标题叫做自我成长成了一种病态。上完课的人的确可以感觉到更有力量，活在当下，对自己的人生负责。但这是透过病态的手段达到的。
 
-課程結束時，導師會突然變得和藹可親，鼓勵你幫助他人。如何幫助呢？艾哈德創辦了一個名為Hunger Project的組織，號召大家做志工，承諾在1997年前結束世界飢餓。但人們很快發現，這個慈善機構只是個噱頭，實際上什麼都沒做。其背後的真正目的是激發人們幫助他人的心。導師會告訴他們：「幫助人感覺很好對吧？如果你想幫助身邊的人，就應該邀請他們來上課。」這就是我們現在聽到的「拯救海星」的比喻，把他們救到岸上。由於招募人是自願行為，不會收到佣金，因此公司無需擔心被指控透過直銷招募下線成員，這也避免了當年被美國政府禁止的事情再次發生。這或許是資本主義史上首次，營利企業的老闆可以不支付工資就僱用員工，而員工還會自願掏錢給老闆。
+学员玩的信任游戏、红黑游戏、废墟心理剧，背后的心理学原理是这样的，在这些游戏中，导师会一直斥责你、否定你，让学员产生一种无助感。这种无助感其实是在重演人类幼儿期的状态，儿童无法自己做理性思考判断，必须仰赖大人。他就是用打压这种模式，然后来告诉我们自己我们有多糟糕啊，多怎么样？确实我们每个人都有糟糕的一面啊，但我觉得我们不应该被责备，但但是当下呢，我觉得就是从众效应。他当时就是让我们陷入自我怀疑，自我怀疑的时候，自我怀疑极端痛苦又没有救援的时候，那么我们唯一的就是把这个救赎放在这个课程上去，去依赖他，去信任他，然后就是用他的话就叫打开自己，爆空自己。
 
-但別忘了，許多來上這類課程的人，都是與親友關係破裂的人。因此，艾哈德的另一項創新，就是在課程中加入了原本沒有的「修復關係」環節。要求學員打電話給親友關心他們。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「我想跟我媽通電話。」</font>
-<font color=#F9FF00FF>「三分鐘就好，如果她有時間。」</font>
-<font color=#F9FF00FF>「課程會挑戰你去跟你的原生家庭對話。」</font>
-<font color=#F9FF00FF>「然後會有功課，讓你試著去跟你的家人和解。」</font>
-<font color=#F9FF00FF>「去找到一個更好的方式去跟你的家人相處。」</font>
-<font color=#F9FF00FF>「其實我覺得第一階段是比較溫和的。」</font>
-<font color=#F9FF00FF>「那時候我也打電話給我的親朋好友。」</font>
-<font color=#F9FF00FF>「就是說我的改變。」</font>
-<font color=#F9FF00FF>「然後我說謝謝你們一直陪伴我。」</font>
-<font color=#F9FF00FF>「他們也覺得，哇，我怎麼改變這麼多。」</font>
-
-這讓家人和朋友感覺：「哇，你上完這個課真的變得更會關心人了。」學員也會因此更維護這些課程的合法性。就這樣，三階段課程在美國風靡了20年，為許多LGAT公司帶來了巨大的商機。據估計，截至1994年，至少有130萬美國人參加過LGAT課程。
+这时候导师在突然转变成关爱者，这样导师就会被认同为父母的角色。到后面呢，他会很像一个拯救者，还会开始跟我们说，其实我们很棒，我们要接受自己啊这些。当下呢，我真的觉得干这个课程真的太棒了，就是他让我知道我这么差，但是我还是值得被爱的。
 
-### 歐美揭露與心理學界的批判
+几天下来，学生跟导师的关系就会变成像是小孩跟权威型的父母。这些课程最喜欢说的就是这是一个大家庭，这其实非常高明的心理控制，因为以后只要有任何批评的声音出现，都会激起你的心理防御机制，感觉别人是在批评你的家人。
 
-然而，隨著課程越來越出名，批評的聲音也越來越多。首先，艾哈德並沒有心理學背景。他只是閱讀了一些流行心理學書籍，並重複利用早期在Mind Dynamics的經驗，就出來自立門戶教學。但許多推廣三階段課程的公司，卻會謊稱這些課程是由心理學家設計，具有科學依據。
+为什么这种心理操控是病态的呢？因为他在短期内消耗一个人的内在自我，几乎到了跟现实脱节的地步，不知道会对身心灵造成什么伤害，这才是最可怕的地方。就像吸毒后带来短暂的自我亢奋，你跑去推荐给亲朋好友，却不知道之后会产生什么副作用。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「如果你看看最新的神經科學研究，它實際上證明了語言的影響在我們如何看待生活，以及我們如何與生活互動方面是不可避免的。」</font>
-
-課程中也刻意運用了一些心理學概念，例如「**冰山理論**」（Iceberg Theory: 一種心理學模型，比喻人的意識只佔一小部分，大部分潛意識隱藏在水面之下）、「**内在小孩**」（Inner Child: 心理學概念，指人内心深處未被滿足的童年情感和需求）和「**潛意識**」（Subconscious: 心理學概念，指人類意識中不被直接察覺但影響行為和思想的部分），讓人們誤以為這個課程有專業的心理學基礎。
-
-旁白引用電影片段：
-<font color=#F9FF00FF>「你為什麼這樣大叫？是什麼讓你喊出那句話？」</font>
-<font color=#F9FF00FF>「……？」</font>
-<font color=#F9FF00FF>「你只是想表達自己，對吧？」</font>
-<font color=#F9FF00FF>「我隨心所欲。」</font>
-<font color=#F9FF00FF>「太棒了。」</font>
-<font color=#F9FF00FF>「那真是太棒了。」</font>
-<font color=#F9FF00FF>「我說得再好不過了。」</font>
-<font color=#F9FF00FF>「『我隨心所欲。』」</font>
-<font color=#F9FF00FF>「各位，這位年輕人就是我一直在說的內在小孩。」</font>
-<font color=#F9FF00FF>「供三小？」</font>
-<font color=#F9FF00FF>「什麼？」</font>
-
-在沒有心理學專業背景的事實被揭露後，這些機構會迅速聘請幾位心理學專業人士充當擔保人。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「POP被提告之後，我就聽他們講，他們就趕快找一個有執照的心理師來當，就借牌。」</font>
-<font color=#F9FF00FF>「因為這樣比較安全。」</font>
-
-如果三階段課程不是由心理學家設計的，那艾哈德是如何想出這些內容的呢？這個人其實是一名汽車銷售員，原名約翰·羅森伯格（John Rosenberg）。在發生一些事情後，他改名並搬到加州成為心靈講師。他的銷售經驗讓他得出一個結論：在現實中，如果他不主動爭取業績，就一分錢也賺不到，所以「一切都取決於我」。這也是為何許多企業和保險公司老闆會派員工參加這類心靈課程，給他們灌輸追求業績的正確心態。說白了，三階段課程本質上就是一套針對銷售員的心靈喊話。
-
-它在美國的流行引起了心理學界的關注。1981年，美國心理學家珍妮絲·哈肯（Janice Haaken）和社會學家理查德·亞當斯（Richard Adams）臥底滲透LifeSpring的心靈課程，想了解這些課程的內容。他們在《精神病學雜誌》（Journal of Psychiatry）上發表了他們的參與經驗，題為《自我成長已成為一種病態》。文章指出，完成課程的人確實會感到更有力量，活在當下，為自己的人生負責，但這是透過病態的方式實現的。
-
-學員們會玩信任遊戲、紅黑遊戲、廢墟和心理劇。其背後的心理學原理是：在這些遊戲中，導師會不斷斥責和否定學員，讓他們感到無助。這種無助感實際上是在重演人類嬰兒時期的狀態，兒童無法自行做出理性判斷，必須依賴成年人。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「他用這種打壓的方式，然後來跟我們講我們自己，我們有多糟糕。」</font>
-<font color=#F9FF00FF>「我們有多麼的，我們每個人都有糟糕的一面這是真的。」</font>
-<font color=#F9FF00FF>「可是我覺得我們不應該被這樣對待。」</font>
-<font color=#F9FF00FF>「可是到現在呢，我覺得就是羊群效應。」</font>
-<font color=#F9FF00FF>「他就是讓我們自我懷疑，當你自我懷疑，極度的自我懷疑的痛苦的時候。」</font>
-<font color=#F9FF00FF>「沒有任何的救援的時候，那我們唯一的一個就是，把這個救援放在這個課程上面。」</font>
-<font color=#F9FF00FF>「去依賴他，去相信他，然後用他的話來講就是叫做打開你自己。」</font>
-<font color=#F9FF00FF>「清空你自己。」</font>
-
-此時，導師突然轉變為關懷者，這樣導師就會被認可為父母。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「那後面呢，他就會像一個救世主一樣，他就會開始跟我們講，其實我們很棒。」</font>
-<font color=#F9FF00FF>「我們要接受自己，現在，我真的覺得，做這個課程真的很棒。」</font>
-<font color=#F9FF00FF>「是他讓我了解到我有多糟糕，可是我還是值得被愛。」</font>
+事实上，三阶段课程发展到一九八零年代，出现了接二连三的丑闻，有的人精神崩溃，有人送医，有人自杀，累积了多达六十件的诉讼案。东窗事发后，Earhart就关闭了Est公司，另起炉灶改名为Lanmark。之后只要遇到风波争议，这些心灵课程就会再改名来避风头。因为学员很难证明心理伤害是由课程造成的，公司最常用的说辞是，但是其他学员上的都很有效啊。当时不像现在可以手机录影，很难收证。
 
-幾天後，學員與導師的關係就會變得像孩子與權威父母一樣。許多人最喜歡這些課程的一點是：「這是一個大家庭」。這其實是非常巧妙的心理控制，因為未來若有任何批評，都會觸發你的心理防禦機制，感覺像是在批評你的家人。
+所以在一九八三年，美国联邦法院就派伯克莱大学的心理学家Margaret Singer亲自去参与这些课程，调查看看这些课程是否构成伤害。Margaret Singer上完六加三阶段课程，采访了数十位学员后的结论是，LGBT课程涉及到思想改造，是现代企业版本的心理操控技术，让人们在不知情的情况下被操弄。这正是我反对邪教的原因。
 
-為何這種心理操控是病態的？因為它在短期內消耗一個人的內在自我，幾乎與現實脫節，不知道會對自己的身心靈造成什麼樣的傷害。這是最可怕的地方，就像吸毒後短暫的自我興奮，你將其推薦給親友，卻不知道會產生什麼副作用。
+没想到Singer的书出版后，因为收录了这个案例，就被Lanmark公司提告，说竟把他们描述成邪教。后来Singer的电脑被骇客入侵，凌晨两点有人站在他家门口，有人到家中放死老鼠，最后甚至收到死亡威胁。在这一连串要挟下，双方最后达成和解。Singer发表声明说，Lanmark的课程并不是邪教。
 
-### 課程醜聞與轉戰亞洲市場
+另一家三阶段课程公司Lifespring也被诉讼缠身，最后被迫关门。有学员在课堂中哮喘病发，当场死亡，最后赔偿给家属四十五万美金。还有学员上完课后精神永久受创，法院获赔八十万美金。
 
-事實上，三階段課程發展到1980年代，醜聞層出不窮。有人精神崩潰，有人被送醫，有人自殺，總共提起了60多起訴訟。事件發生後，艾哈德關閉了EST（1985年），另起爐灶並改名為Landmark Forum。此後，每當風波或爭議出現時，這些心靈課程就會改名以避風頭。由於學員難以證明心理傷害是由課程造成的，公司最常使用的說法是：「但對其他學員來說非常有效。」當時不像現在可以用手機錄影，難以取得證據。
+<!-- chunk 2/2 -->
 
-因此，1983年，美國聯邦法院派加州大學柏克萊分校的心理學家瑪格麗特·辛格（Margaret Singer）親自參加這些課程，調查這些課程是否會造成傷害。瑪格麗特·辛格完成了六個三階段課程，並採訪了數十名學員，結論是：LGAT課程涉及「**思想改造**」（Thought Reform: 心理學和社會學概念，指通過系統性方法改變個人信仰、態度和行為的過程，常與“洗腦”相關），是現代企業版的心理操控技術，讓人們在不知不覺中被操控。這也是她為何反對邪教的原因。
+对三阶段课程最致命的一集，是2004年法国电视台的一档节目。法国本身是具有深厚精神分析传统的国家，这种心灵课程自然就引发很多关注。有位法国记者带针孔摄影机去偷拍上课内容，在电视上揭露，现场找了当事人分享经验，再由律师、心理学家当面对质。
 
-不料，辛格的書出版後，因為將此案例納入，Landmark公司控告他們將其描述為邪教。後來，辛格的電腦被駭客入侵，凌晨兩點有人站在她家門口，有人在她家裡放了死老鼠，最終她甚至收到了死亡威脅。在這一系列威脅下，雙方最終達成和解，辛格發表聲明稱Landmark的課程並非邪教。
+Et simplement que d'avoir vécu ces trois jours, mon expérience me dit oui, c'est une secte. C'est une secte parce que c'est un endroit, à mon avis, où on nous prend pour des pantins ou des marionnettes. Pas si loin que ça. Vous avez toujours un gourou, vous avez toujours une structure pyramidale, vous avez toujours un discours qui vous sépare de votre milieu familial et de la société, et vous avez toujours le recours à l'argent des gens qui vous sont offerts en victime.
 
-另一家三階段課程公司LifeSpring也捲入訴訟，最終被迫關閉。一名學員在課堂上因哮喘發作當場死亡，家屬最終獲得45萬美元賠償。一些學員在課程結束後遭受永久性創傷，法院判賠80萬美元。
+这家电视台厉害的是，竟然连三阶段课程的导师讲稿都拿到了。原来上课讲师的每一步骤、每个台词、每个走位，都是事先安排好的剧本，这让学员听了都惊呆了。
 
-對三階段課程最致命的一擊，是2004年法國的一個電視節目。法國本身是一個具有深厚精神分析傳統的國家，這類心靈課程自然引起了廣泛關注。一名法國記者帶著隱藏攝影機秘密拍攝課程，並在電視上揭露。節目邀請當事人分享經驗，然後由律師和心理學家與他們當面對質。
+À la page un, par exemple, on remarque que la présentation de début, elle ne doit faire pas plus de deux minutes. À la page deux, on note que il faut inscrire des mots clés sur le tableau. À la page seize, on note que il faut bouger la chaise sur la droite. À la page vingt-deux, qu'il faut bouger la chaise sur la gauche. Il y a même les réponses possibles des participants pour que l'animateur puisse répondre et sache exactement quoi répondre. Est-ce que vous vous en êtes rendu compte de ça, vous, Jocelyn? Ah ben, décidément, je suis suffoqué. On va y continuer.
 
-旁白引用訪談片段：
-<font color=#F9FF00FF>「我會簡單地說，在參加了三天的課程之後，我的經驗告訴我這是一個邪教。」</font>
-<font color=#F9FF00FF>「這是一個邪教，因為這個地方把你當成一個傀儡。」</font>
-<font color=#F9FF00FF>「這跟邪教沒有什麼不同。」</font>
-<font color=#F9FF00FF>「你總是有一個團體，一個金字塔結構。」</font>
-<font color=#F9FF00FF>「總是有各種說辭來把你跟社會分開。」</font>
-<font color=#F9FF00FF>「總是有這種『從受害者身上賺錢』的元素。」</font>
-
-這家電視台甚至取得了三階段課程講師的講稿。原來，講師的每一步、每一句台詞、每一個動作，都是預先安排好的劇本。這讓學員們震驚不已。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「例如在第一頁，它寫著開場白不應超過兩分鐘。」</font>
-<font color=#F9FF00FF>「在第二頁它寫著：你需要把關鍵字寫在白板上。」</font>
-<font color=#F9FF00FF>「在第10頁它寫著：你需要把椅子移到右邊。」</font>
-<font color=#F9FF00FF>「在第22頁它寫著：把椅子移到左邊。」</font>
-<font color=#F9FF00FF>「講稿甚至寫明：學員可能會問的問題。」</font>
-<font color=#F9FF00FF>「這樣你就能更好地知道如何回答。」</font>
-<font color=#F9FF00FF>「你知道整個課程都是預先安排好的嗎？」</font>
-<font color=#F9FF00FF>「呃……我完全震驚了。」</font>
-
-電視台甚至爆料，Landmark機構花費4.5萬歐元，請精神科醫生幫助背書，證明他們不是邪教。但當電視台當面對質時，醫生又否認了。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「我沒有說這不是邪教。」</font>
-<font color=#F9FF00FF>「我沒有寫是或否，我沒有採取任何立場。」</font>
-<font color=#F9FF00FF>「我對三階段課程技術的批評是，它沒有得到適當的控制。」</font>
-<font color=#F9FF00FF>「沒有心理學家監督，他們也不交換信息，對這些技術也沒有反思。」</font>
-<font color=#F9FF00FF>「這些人沒有接受過培訓，但第二天他就像心理諮詢師一樣開了店。」</font>
-<font color=#F9FF00FF>「這令人震驚。」</font>
-
-節目中的律師也指出，在營利企業中幫助招募人賺錢，卻沒有勞動合同和薪資，這實際上違反了法國勞動法。這集節目播出後，法國電視台被起訴，要求撤下偷拍影片。因此，這集節目之前並未在網路上流傳，直到2019年才被公開。由於電視台的揭露破壞力太大，心靈成長課程在法國銷聲匿跡。
-
-在歐美多次被揭露後，這些課程甚至成為脫口秀主持人的笑柄。
-
-旁白引用脫口秀片段：
-<font color=#F9FF00FF>「每個人都被催眠，回憶過去的童年創傷。」</font>
-<font color=#F9FF00FF>「在最後一天，領導者用Landmark的教義重建你。」</font>
-<font color=#F9FF00FF>「所以你可以像他們一樣看待世界。」</font>
-<font color=#F9FF00FF>「我的一個朋友，突然給我發短信。」</font>
-<font color=#F9FF00FF>「她問我是否聽說過Landmark的課程。」</font>
-<font color=#F9FF00FF>「她說：『你聽說過Landmark這個東西嗎？』」</font>
-<font color=#F9FF00FF>「哦不……」</font>
-<font color=#F9FF00FF>「我的天啊。」</font>
-<font color=#F9FF00FF>「我說：『是的，那是一個邪教。』」</font>
-<font color=#F9FF00FF>「她說：『你真有趣。』」</font>
-<font color=#F9FF00FF>「總之，我想給你這個絕佳的機會。」</font>
-<font color=#F9FF00FF>「她就一直給我發短信。」</font>
-
-### 心靈課程在亞洲的發揚光大
-
-你以為這就是結束了嗎？在歐美國家被揭露後，心靈成長課程將在下一個地方重生。三階段課程自1980年代以來一直飽受爭議和訴訟，但當時網路不發達，資訊不流通，亞洲國家的人們其實並不知道歐美發生的這些醜聞。因此，當時的講師們認為，何不利用這個資訊落差，在亞洲開拓新市場呢？艾哈德離開美國，將「心靈成長課程」帶到了日本。
-
-旁白引用電影片段：
-<font color=#F9FF00FF>「所以我想推動我。」</font>
-<font color=#F9FF00FF>「你看到你被困住了。」</font>
-<font color=#F9FF00FF>「你看到我正在控制你嗎？你看到我擁有你嗎？」</font>
-<font color=#F9FF00FF>「你看到你沒有自由。」</font>
-<font color=#F9FF00FF>「我把你的整個生命都鎖住了。」</font>
-<font color=#F9FF00FF>「是的，那是你丈夫。」</font>
-<font color=#F9FF00FF>「他擁有你的生命。」</font>
-
-1990年代，日本正處於泡沫經濟破裂後的「失落的十年」，許多人尋求心靈自助、宗教團體的幫助，奧姆真理教就是在這個時期崛起。1995年，奧姆真理教發動東京地鐵沙林毒氣恐怖襲擊，造成日本社會恐慌。同年播出的《新世紀福音戰士》（Neon Genesis Evangelion）的最終章，當時作者因資金問題被迫提前結束電視版，雖然他沒有參與任何心靈成長課程，但日本對心靈課程的巨大需求卻啟發了他創作最終章。
-
-旁白引用動畫片段：
-<font color=#F9FF00FF>「你覺得現實很糟糕，所以你感到厭惡。」</font>
-<font color=#F9FF00FF>「是你的心顛倒了現實和真相。」</font>
-<font color=#F9FF00FF>「只要從稍微不同的角度看待現實，你的心就會有很大的改變。」</font>
-
-「人類補完計畫」就像一個青少年，經歷了三階段課程的體驗，主角的個性先被摧毀，然後重生，最終所有親友都來參加他的畢業典禮，為他鼓掌。
-
-旁白引用動畫片段：
-<font color=#F9FF00FF>「恭喜。」</font>
-
-但隨著三階段課程在日本越來越受歡迎，醜聞也日益增多。1997年，一名曾上過課的記者鹽谷朋美（Tomomi Shiotani）寫書揭露，稱三階段課程是一種精神強姦。日本心理學家中村和彥（Kazuhiko Nakamura）仔細研究這些三階段課程，統計參加課程的人中，有8%經歷了嚴重的心理傷害。一名大阪男子參加日本ASK公司的三階段課程，第三天昏倒，送醫後死亡。還有藥廠新進員工被公司要求參加「覺察與行為改革訓練」，課程結束後不堪重負自殺。
-
-同樣的事情不僅發生在日本。艾哈德於1991年抵達日本後，他的學生們也紛紛外出傳播，在亞洲各國建立據點。他的學生克里斯·詹特利（Chris Gentry）創辦了AsiaWorks，主攻東南亞市場。另一位學生羅伯特·懷特（Robert White）則到香港創辦了Life Dynamics，不到四年就招募了超過7000名學員，其中許多是中國大陸和台灣人。完成培訓後，三階段課程也傳播到中國大陸和台灣。1995年，課程甚至加入了「走火」環節，訓練學員克服內心恐懼。
-
-旁白引用訪談片段：
-<font color=#F9FF00FF>「它會有一條很長的火，然後全部都是用炭燒的。」</font>
-<font color=#F9FF00FF>「然後讓你跑過去，還是有很多人被燒傷。」</font>
+电视台甚至踢爆，Landmark机构花了4万5千欧元来请精神科医师帮忙背书，他们不是邪教。但是电视台当面质询时，这位医师又否认了这件事。
 
-2000年，香港理工大學甚至開設了「青雲路訓練獎學金」，由學校提供90%的補助，讓學生參加心靈課程，完成課程後可獲得課外活動學分。但為何學校會撥款讓學生參加心靈課程呢？2005年《壹週刊》（Next Magazine）揭露，原來理工大學的副校長，同時也是一家心靈培訓公司的董事，利用學校的錢補助學生參加心靈課程，錢最終又回到了自己的口袋。
-
-在過去20年間，亞洲的三階段課程醜聞不斷，包括要求女學員裸奔，涉嫌性騷擾。幾年前，中國大陸一家公司的總經理在心靈課程中昏倒，送醫後死亡。在台灣，早在2005年，心動力公司就因違法招生被教育部開罰。
+Alors que j'écris que c'est pas une secte, c'est pas vrai. Je n'ai ni écrit que c'était une secte ni écrit que c'était pas une secte. Je me suis pas prononcé là-dessus. C'est bon, c'est des, c'est des techniques qui sont pas du tout maîtrisées. C'est pas du tout sous contrôle, contrôle de psychologue. Il n'y a pas de retour d'information. Il n'y a pas de, il y a, il n'y a pas de contrôle technique vrai. Et on donne ça à des mecs qui sont pas formés, donc c'est comme si vous donnez, vous installez comme psychanalyste, quoi, je veux dire. Ça, c'est le truc de frapper.
 
-這些心靈成長課程究竟何時進入台灣？這與心理學逐漸興盛的時期相吻合，人們開始對心理學有了一些基本認識，渴望更多地了解自我成長。為了增加這些機構的公信力，他們喜歡找網紅和公眾人物加入推廣課程。
+节目中的律师更指出，在盈利企业里帮忙拉人赚钱，却没有劳动契约领薪水，这其实已经违反了法国的劳基法。这集节目播出后，法国电视台就被告，要求下架偷拍的影片，所以这集节目之前都没有流传在网络上，一直到2019年才又被公诸于世。因为电视台的揭露杀伤力太大，心灵成长课程在法国已经销声匿迹，在欧美多次被踢爆后，这些课程甚至变成脱口秀演员的笑柄。
 
-旁白引用訪談片段：
-<font color=#F9FF00FF>「我要再次謝謝ASK，因為我有一個很好的態度去溝通。」</font>
+Everyone is hypnotized to remember past childhood traumas, and on the very last day, the leader rebuilds you with the landmark teachings so you can see the world as they do. I had a friend of mine who texted me out of nowhere, and she's like, oh, have you heard of this thing called Landmark? Oh no, Jesus Christ! And I go, yeah, it's a cult. And she's like, ahaha, you're so funny. Anyway, I wanted to give you this great opportunity, and she just kept texting me. doesn't
 
-值得注意的是，LGAT課程的英文名稱中並沒有「心靈」這個詞，而是「個人成長」（Personal Growth）。但將這個課程帶到亞洲的人，卻刻意選擇了「心靈成長」這個詞。或許是因為亞洲金融危機後，許多人需要一些心靈寄託。
+## 转战亚洲
 
-將三階段課程帶到亞洲的原班人馬中，有一位重要的幕後推手名叫羅伯特·陳（Robert Chaen）。他與羅伯特·懷特和克里斯·詹特利一同將三階段課程引入亞洲。他為何重要？因為在2017年，他決定在網路上揭露這些課程的真相。現在，讓我們來聽聽這位將三階段課程帶到亞洲的講師的真實告白。
+你以为这样就结束了吗？在欧美国家被踢爆后，心灵成长课程将在下一个地方重生。三阶段课程从1980年代以来就不断有争议官司，但是当时的网络还不发达，资讯不流通，亚洲国家的人其实不知道欧美发生了这些丑闻，所以当时的导师就想到，何不利用这个资讯落差，到亚洲开辟新市场？亚洲人还不知道什么是三阶段啊，Airho就离开美国，把心灵成长课程带到日本。
 
-旁白引用羅伯特·陳訪談片段：
-<font color=#F9FF00FF>「作為首批在亞洲推廣LGAT的先驅推廣者之一，我覺得我有充分的權力批評這類邪教。」</font>
-<font color=#F9FF00FF>「他們似乎給你愛和尊重，以及歸屬感，但實際上你必須付出沉重的代價。」</font>
-<font color=#F9FF00FF>「為什麼會持續這麼長時間，從晚上10點到晚上10點，甚至到午夜？」</font>
-<font color=#F9FF00FF>「所以你說為什麼時間這麼長，從10點到10點，甚至到午夜？」</font>
-<font color=#F9FF00FF>「因為他們進行的是一場心理戰。」</font>
-<font color=#F9FF00FF>「他們試圖把胖子丁丁推到牆邊，給他們壓力，施壓他們。」</font>
-<font color=#F9FF00FF>「但問題是胖子丁丁可能會摔倒並摔破頭。」</font>
-<font color=#F9FF00FF>「所以我看到很多人情感上受到創傷，他們需要很多諮詢。」</font>
-<font color=#F9FF00FF>「我自己也諮詢過很多來自這類團體的人。」</font>
-<font color=#F9FF00FF>「所以長時間的工作是為了消耗參與者，讓他們不再反抗，只會聽從。」</font>
-<font color=#F9FF00FF>「讓我告訴你大型團體覺察訓練最黑暗的一面。」</font>
-<font color=#F9FF00FF>「它實際上是硬核銷售。」</font>
-<font color=#F9FF00FF>「就像我說的，他們教的一些概念是有益的，這毫無疑問。」</font>
-<font color=#F9FF00FF>「但是，最大的但是是這個。」</font>
-<font color=#F9FF00FF>「教練們有一種非常欺騙性的方式來偽裝硬核銷售。」</font>
-<font color=#F9FF00FF>「他們實際上將其呈現為一個扭曲的概念，稱為『招募技巧』。」</font>
-<font color=#F9FF00FF>「然後他們會悄悄地做這件事，他們會繞著房間詢問招募人數。」</font>
-<font color=#F9FF00FF>「他們會一個一個地問。」</font>
-<font color=#F9FF00FF>「沒有人能逃脫。」</font>
-<font color=#F9FF00FF>「他們會問：『你呢？多少人？』」</font>
-<font color=#F9FF00FF>「會有一個小組長記錄所有數字，他們會讓你遵守。」</font>
-<font color=#F9FF00FF>「這就是團體壓力所在。」</font>
-<font color=#F9FF00FF>「如果你落後於公開宣布的數字，他們會給你壓力，讓你實現它。」</font>
-<font color=#F9FF00FF>「在最後，比如說，在90天內，你沒有實現。」</font>
-<font color=#F9FF00FF>「在他們眼中，任何低於100的都是失敗。」</font>
-<font color=#F9FF00FF>「他們會確保你感受到這一點。」</font>
-<font color=#F9FF00FF>「所以，這些LGAT教練是我們培訓行業的恥辱。」</font>
-<font color=#F9FF00FF>「因為培訓師不是這樣的。」</font>
-<font color=#F9FF00FF>「我真的反對這種卑鄙的行為。」</font>
-<font color=#F9FF00FF>「這種LGAT硬銷招募的卑鄙做法。」</font>
-<font color=#F9FF00FF>「你不必告訴人們你改變了多少，也不必宣揚你的信仰。」</font>
-<font color=#F9FF00FF>「你的生活應該是你如何轉變的見證。」</font>
-<font color=#F9FF00FF>「人們會說：『我想知道她在吃什麼。』」</font>
-<font color=#F9FF00FF>「『我想知道他有什麼，我也想加入。』」</font>
-<font color=#F9FF00FF>「你的生活應該有這樣的吸引力來吸引人們加入。」</font>
+I want you to push against me. Can you see that you're trapped? No,あなたがこうやっては何にハマっている見えますか自分には全然今自由がないのが見えますか？That I got your whole life locked in. Yeah, that's your husband. He owns your life.
 
-### 反思心靈課程的深層問題
+1990年代的日本正值泡沫经济，日本人陷入失落的十年，许多人求助于心灵自助成长、宗教团体，著名的奥姆真理教就是在这个时期崛起的。1995年，奥姆真理教在东京地铁发布恐怖攻击，造成日本社会人心惶惶。同年刚好播出《新世纪福音战士》的完结篇，当时作者因为经费问题，被迫提前结束电视版。虽然他没有参加过心灵成长课程，但是日本人对于心灵课程的大量需求，却启发他写下了完结篇。
 
-好的，讓我們將整個事件脈絡化。LGAT課程起源於1960年代，由一群經營金字塔騙局的人為了吸引更多人而設計，其主要設計者是一個施虐狂精神病患者。在被美國政府禁止後，一群商人將其改良成一個較不違法的版本，利用美國嬉皮運動和年輕人對心靈救贖的渴望大賺一筆。自1980年代以來，美國心理學界介入調查，認為這些課程是病態的，具有邪教的一些特徵。在被揭露有學員精神失常甚至自殺後，這些公司利用資訊落差，轉向亞洲市場。最終，就發生了我們今天在台灣聽到的這些事情。
+現実を悪く嫌だと捉えているのは君の心だ。現実を真実に置き換えている君の心さ。現実を見る角度、置き換える場所、これらが少し違うだけで心の中は大きく変わるわ。
 
-回顧過去半個世紀，我們會發現心靈成長課程的歷史，其實就是學員不斷出事，公司不斷改名，以及不斷與各國政府交戰的歷史。那麼，為何仍有這麼多人受害？誰會加入這個課程呢？美國曾就這個問題進行全國性調查，50%的受訪者表示，他們會參加心靈課程，是因為生活中遇到了巨大的變化和困難，許多人正處於人生的低谷。當你去那裡聽到其他人分享他們破碎的家庭、悲慘的人生故事時，你會感覺自己沒那麼悲慘。這本身就會產生一種療癒效果。換句話說，心靈課程提供了一種安慰劑效應，讓這些人彼此取暖，抓住一些可以相信的東西，即使這種信念是建立在剝削的基礎上。
+人类补完计划，就如同一位青少年参加三阶段课程的经历，主角的人格先是被摧毁，再重生，最后所有亲朋好友都来参加他的毕业典礼，为他鼓掌。
 
-旁白引用訪談片段：
-<font color=#F9FF00FF>「有些人似乎從未在生活中找到錨點。」</font>
-<font color=#F9FF00FF>「你知道，那些從一種思維方式漂流到另一種思維方式的人。」</font>
-<font color=#F9FF00FF>「我認為這些組織運作的許多方式，不一定都是壞的。」</font>
-<font color=#F9FF00FF>「是他們為孤獨的人提供了一種社區感。」</font>
+おめでとう、おめでとう、おめでとう。
 
-這或許也是為何這些人寧願參加心靈課程，也不願去看心理醫生。因為這些課程可以在短期內提供群體的陪伴。所以，僅僅批評這些課程並不能觸及問題的根源，也就是社會如何為人們提供群體的歸屬感，以滿足那些人生發生巨大變化的人的心理需求。如果這些需求得到滿足，那麼這些心靈課程自然就無法影響這些人。
+但是随着三阶段在日本越来越盛行，丑闻也越来越多。1997年，亲自上过课的一位记者岩谷智美出来写书揭露，说三阶段课程是一种心灵强暴。日本心理学家中村和彦仔细研究了这些三阶段课程，统计出参加课程的人里有8%经历了严重的心理伤害。一位大阪男子参加了日本的ASK公司的三阶段课程，在第三天的时候昏倒，送医不治死亡。还有药厂新进员工被公司要求参加意识与行为改革培训，在课程结束后精神不堪负荷而自杀。
 
-另一個問題是，心理學家不會給你一個確定的答案，你可能需要十幾次諮詢才能看到一些效果。但有些人就是希望有權威人士能給他們一個快速的答案，告訴他們如何改善生活。這些心靈課程會承諾，上完課你的人生就會成長，似乎他們掌握了某種秘方。所以我們應該反過來問：為何有些人會認為上一個星期的課，就能解決人生中的疑難雜症？為何有些人會相信，只要順從一個權威，就能引導自己人生的方向？是否因為台灣從小到大的家庭教育和學校教育，潛移默化中也鼓勵了這種對權威的服從？
+同样的事情不止发生在日本。1991年Airho到日本后，他旗下的学生出去开枝散叶，到亚洲各国建立据点。他的学员Chris Drenchy创立了亚洲行，专攻东南亚市场。另一位学员Robert White则到香港创办生命动力，不到四年时间就累积了超过7000名学员。这些学员里有不少是中国人、台湾人，受训完成后又把三阶段课程传播到中国、台湾。1995年时的上课内容，甚至包括在火上行走，训练学员克服内心的恐惧。
 
-事實上，心理學家羅伯特·利夫頓（Robert Lifton）發現，心靈課程中使用的「**思想改造**」技術，並非完全是美國人的發明，它其實具有東方淵源，可以追溯到韓戰時期。許多被中國共產黨俘虜的美國戰俘，都曾被進行思想改造，先是虐待他們，然後突然轉變為關愛。許多洗腦技術與後來心靈課程中的手法如出一轍。「**洗腦**」（Brainwash: 源自中文“洗腦”，指通過強制性灌輸和心理操控改變他人思想的過程）這個詞，其實是1950年代一位美國記者在將韓戰期間發生的事情翻譯成英文時發明的，這個詞源自中文的「洗腦」。所以，台灣人現在上的三階段課程，本質上與中國大陸的思想改造是相同的洗腦技術。
+他会有那个很长很长的一段火堆，然后上面全部都是木炭烧过的，然后让你跑过去，那还有很多还蛮多人烫伤的。
 
-### 《鬥陣俱樂部》：一場心靈課程的逃脫寓言
+2000年时，香港的理工大学甚至开设青云路培训奖学金，由校方提供九成补助，让学生去上心灵课程，完成课程后还可以抵课外活动的学分。但是校方为什么拨款叫学生去上心灵课程呢？2005年一周刊踢爆，原来理工大学副校长本人，同时身兼心灵课程公司的董事，用学校的钱补贴学生去上心灵课程，钱最后又进到了自己的口袋里。
 
-最後，讓我們以一個小故事來結束這一集。1989年，一名27歲的年輕人參加了Landmark的三階段課程。下課後，他意識到自己陷入了一個巨大的陷阱。在他閱讀了心理學家辛格的書後，他發現自己上過的三階段課程是如此詭異。這位年輕人決定將自己的故事寫成小說，並拍成電影。這個年輕人的名字叫恰克·帕拉尼克（Chuck Palahniuk），這部電影的名字叫《鬥陣俱樂部》（Fight Club）。
+过去二十年内，亚洲地区的三阶段课程陆续爆发出各种丑闻，要求女学员裸跑、涉嫌性骚扰。前几年还有中国企业的总经理在心灵课程中昏倒，送医不治而死。而在台湾，早在2005年，新动力公司就曾因非法招收学员而被教育部罚钱。
 
-《鬥陣俱樂部》意外地加入了一場三階段課程，最終的逃脫故事。首先，要進入課程，必須遵守保密規則。
+这些心灵成长课程进到台湾的时间点，刚好对应到心理学逐渐兴盛的时期，民众开始对心理学有一些基本概念，想要进一步学习自我成长。这些机构为了增加公信力，最喜欢找网红、公众人物加入推广课程。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「鬥陣俱樂部的第一條規則是，你不能談論鬥陣俱樂部。」</font>
-<font color=#F9FF00FF>「鬥陣俱樂部的第二條規則是，你不能談論鬥陣俱樂部。」</font>
+我要再次谢谢ASK，因为我有一个非常好的心态去沟通，所以。
 
-課程中會有一個權威導師，告訴你要百分之百地為自己負責，不能找藉口。它還會教你信守承諾的重要性。
+值得注意的是，原本Lgate课程的英文里是没有“心灵”这两个字的，Personal Growth是个人成长，但是把这套课程带到亚洲的人，刻意选了“心灵成长”这四个字，可能就是看准了亚洲金融风暴后，许多人需要某种心灵寄托，把三阶段课程带入亚洲的原班人马中，有一位重要的幕后推手叫做Robert Chen，他跟Robert White还有Chris Drenchy一起把三阶段课程带到亚洲。为什么他很重要呢？因为在2017年时，他决定在网络上揭露这些课程的真相。现在就让我们来听听看，把三阶段课程带入亚洲的这位导师的真实告白。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「你打破了你的承諾。」</font>
-<font color=#F9FF00FF>「你他媽的跟她談論我。」</font>
-<font color=#F9FF00FF>「發生了什麼事？到底發生了什麼事？」</font>
-<font color=#F9FF00FF>「我只要求你一件事。」</font>
+Being one of the first Asian pioneer promoters to promote large group awareness training, I feel I have the full authority to critique this cult category. They appear to give you love and respect and a way of belonging to a group, but actually you have to pay a heavy price. So why the long hours you say is like 10 to 10 or even to midnight? Why? Because it's a very psychological warfare they do. They're trying to put Humpty Dumpty on the wall, push them to the wall, stress them, pressure them. But trouble is Humpty Dumpty may fall and break his head. So I've seen many people emotionally bruised that they need a lot of counselling. I myself counsel many people from this type of groups. So the long hours to wear down the participant so that they won't resist anymore and they will just listen. Let me tell you the most dark side of large group awareness training is actually the hardcore selling. Like I said, there are some beneficial concepts they teach. I mean that's no doubt. But the big but is this: coaches have a very deceptive way of camouflaging the hardcore selling, and they actually present it as a twisted concept called enrolling skills. And then they slip in this thing that they go around the room asking for enrollment figure. They'll go one by one. No one escapes this. They'll go, you, how many? There will be a small team leader that will be marking all the figures, and they will hold you to it. This is where the group pressure is, and if you're behind the publicly declared figure, they will pressure you to achieve it. And in the final say, in the 90 days, you do not achieve it, anything that's less than 100 is a failure in their eyes, and they'll make sure you feel that. So these large group awareness training coaches are a disgrace to our training profession because this is not how trainers are. I really against this despicable act, this despicable practice of LGAT hard sell enrollments. You don't have to tell people how much you have changed and broadcast your your belief. Your life should be a testimonial of how transformed your life is, and people will go like, I want to know what she's eating. I want to know what he has that I want to join. Your life should be such an attraction to attract people to join this.
 
-它會故意羞辱你，打破你原有的個性。
+## 总结与为什么有人受害
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「你太老了，胖子。」</font>
+好，让我们来统整一下整件事的来龙去脉。Lgate课程起源于1960年代，一群搞老鼠会的人为了拉更多的下线，由一位心理虐待狂设计出来的。被美国政府取缔后，一群商人改良成了更不容易犯法的版本。趁着美国嬉皮运动，年轻人渴望心灵救赎的时候大赚一笔。1980年代开始，美国心理学界介入调查，认为这些课程是病态的，符合邪教的某些特征。被爆出许多学员精神失常，甚至自杀后，这些公司利用资讯落差，转攻亚洲市场，最后才发生我们今天在台湾所听到的这些事情。回顾过去半个世纪，我们会发现心灵成长课程的历史，其实就是学员不断出事，公司不断改名，不断转战其他国家的历史。
 
-課程會教你突破恐懼，要求你克服恐懼去做一些危險的事情。
+那么为什么有这么多人受害呢？到底哪些人会加入这种课程？美国曾经对这个问题做了一次全国调查，有50%的受访者表示，会去参加心灵课程，是因为生命中出现巨变困境。很多人都是处在人生谷底。当你到现场听其他人分享他们破碎的家庭、悲惨的人生故事，你就会觉得自己没那么惨了，这本身就会达到一种疗愈的效果。换句话说，心灵课程提供了某种安慰自己的效应，让这些人可以互相取暖，去抓住一个可以相信的东西。即便这种相信是建立在被剥削的基础上。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「沒有痛苦，沒有犧牲，你將一無所有。」</font>
+Some people that never seem to find an anchor in life, you know those, they kind of drift from one way I think into another, they kind of drifted. I I think a lot of ways these organizations work, and it's not necessarily all bad, is that they provide lonely people a sense of community.
 
-克服恐懼的人才能進入下一個階段。導師摧毀你之後，會突然變成一個溫暖有愛的父親，給你打雞血。
+这可能也是为什么这些人宁可参加心灵课程，也不愿意去找心理咨商师，因为这些课程可以在短期内提供团体的陪伴力量，所以只是去批评这些课程，并不会触及到根本问题，也就是社会如何提供人们团体的归属感，来满足这些生命遭逢巨变的人的心理需求。如果这些需求被满足了，那么这些心灵课程自然也就没办法对这些人下手。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「我們的大戰是一場精神戰爭。」</font>
-<font color=#F9FF00FF>「我們的大蕭條是我們的生活。」</font>
+另一个问题是，心理咨商师不会给你一个确切的标准答案，你可能要做十几次咨商，才能看到一点效用。但是有些人就是渴望某个权威，给他快速的解答，告诉他怎么做，他的人生才能够改善。这些心灵课程都会承诺，上完课就可以让你的人生获得增长，好像他们有什么秘密的特效药。所以我们应该反过来问，为什么有些人会认为去参加一周的课程，就能够解开人生的某个困难关卡？为什么有些人会相信，只要服从于一个权威，就可以指引我的人生方向？是不是台湾从小的家庭教育、学校教育，骨子里也在鼓励这种对权威的顺从？
 
-你還會學到三階段課程的哲學：你是萬物之源。
+事实上，心理学家Robert Lifton就发现，心灵课程所使用的思想改造技巧，不完全是美国人发明的，它其实有一个东方的起源。最早可以追溯到韩战的时候，许多被中共抓走的美军战俘被进行思想改造，先是虐待他们，再突然转变成关爱。许多洗脑的技巧，就跟后来的心灵课程如出一辙。Brainwashing这个英文字，其实是一九五零年代的美国记者，把韩战发生的事情翻译成英文时所发明出来的，字源就是源自于中文的洗脑。所以台湾人现在在上的这种三阶段课程，本质上跟中国做的思想改造是同一套洗脑技巧。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「我是傑克的竊笑復仇。」</font>
+## 《斗阵俱乐部》
 
-如果人生中有任何創傷，都是你造成的。隨著時間的推移，日常工作和生活對你來說不再有意義，只有心靈課程才是你歸屬感的來源。許多學員會自願擔任免費志工。一旦你完全沉浸在這個課程中，導師就會開始佈置作業，要求你到外面去拉人。
+最后让我们用一个小故事来结束自己的影片。1989年，有一位27岁的青年参加了Landmark的三阶段课程。上完课后，他意识到自己陷入了一个大圈套。他去读了心理学家Singer的书后，发现原来他曾上过的三阶段课程是这么的邪门。这位青年决定把他的故事写成小说，拍成电影。这个青年的名字叫做Chuck Palahniuk，而这部电影的名字叫做《斗阵俱乐部》。斗阵俱乐部就是一出意外加入三阶段课程，最终逃离出来的故事。
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「這週，你們每個人都有一個家庭作業。」</font>
-<font color=#F9FF00FF>「你們要出去。」</font>
-<font color=#F9FF00FF>「你們要和一個完全陌生的人打架。」</font>
+首先要进入课程的人都要遵守保密守则。
 
-課程規模越來越大，全國各地都有分部。學員們不會意識到，他們潛意識中已經完全認可了導師。
+The first rule of Fight Club is you do not talk about Fight Club. Second rule of Fight Club is you do not talk about Fight Club.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「一點一點地，你只是讓自己變成……泰勒·德頓。」</font>
+课程内会有一位权威型的导师，告诉你要为自己百分百负责，不能找理由，还会教你遵守承诺的重要性。
 
-直到有一天你發現課程開始產生災難性的後果，當你想退出時，老師會告訴你不要逃避。
+You broke your promise. You fucking talk to her about me. Like what the fuck is going on here? I ask you for one thing.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「但這太多了。我不要這個。」</font>
-<font color=#F9FF00FF>「承擔一些責任。」</font>
+会刻意羞辱你，来打碎你原有的人格。
 
-這些情節，是不是很熟悉？但最終，《鬥陣俱樂部》描繪了獲得解放的可能性：你身邊仍然會有清醒的人，可以幫助你看清真相。
+You're too old, fat man.
 
-旁白引用電影片段：
-<font color=#F9FF00FF>「你有非常嚴重的感情問題，根深蒂固的問題，為此你應該尋求專業幫助。」</font>
+课程内会教你突破恐惧，要你克服自己的恐惧，去做一些危险的事。
 
-直到有一天，你不再依賴那個短暫的、虛假的愛之共同體，你就會看清，你為這一切付出了多麼巨大的代價。
+Without pain, without sacrifice, we would have nothing.
+
+克服了自己恐惧的人，才能进到下一阶段。导师在摧毁你后，又会突然变成温馨的慈父，给你来一场励志演说。
+
+I'm ready for the spiritual war. Our great depression is our lives.
+
+你也将学到三阶段课程的哲学，你就是一切的源头。
+
+I am Jack's smirking revenge.
+
+如果人生有任何受创，那都是你自己造成的。久而久之，日常的工作生活对你都不再有意义，只有心灵课程是你归属感的来源。还有许多学员会自愿来当免费志工。当你完全深陷这门课程后，导师就会开始出作业，要你到外面拉人。
+
+This week, each one of you has a homework assignment. You're going to go out. You're going to start a fight with a total stranger.
+
+课程规模越扩越大，到全国都有分布，学员们也不会意识到，他们潜意识里已经完全认同了导师。
+
+Little by little, you just let yourself become Tyler Durden.
+
+直到你有天发现，课程开始出现灾难性的后果，想要退出时，老师却会叫你不要逃避。
+
+But this is too much. I don't want this. Take some responsibility.
+
+这些情节是不是看起来都很熟悉呢？但是最终，斗阵俱乐部为我们描绘出了解放的可能性。你周围依然会有清醒的人，可以帮你看清真相。
+
+You have very serious emotional problems, deep-seated problems for which you should seek professional help.
+
+直到有天你不再寄托在那个短暂的虚构的爱的共同体，你就会看到，你曾经为这一切付出了多么巨大的代价。
+
+本集影片由频道会员赞助播出，也欢迎您使用超级感谢，或是加入频道会员，支持超级Y创作更多影片。
