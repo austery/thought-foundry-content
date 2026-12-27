@@ -29,29 +29,7 @@ draft: true
 status: evergreen
 ---
 
-# 雪中滚雪球
-
-订阅
-
-登录
-
-Translate
-
-# 老黄回归，NVDA暴涨35%! 事件回顾和后续操作
-
-### 英伟达股东们的坚持是有意义的
-
-雪中滚雪球
-
-11月 23, 2026
-
-25
-
-1
-
-3
-
-分享
+英伟达股东们的坚持是有意义的
 
 今天上午我还发post嘲讽本森特改口的事儿，没想到晚上就迎来了超级反转！不知道卢比奥以后的政治生涯会不会因此而改变，但纽约时报这种小丑媒体必定会名声扫地，拿没有实际证据的事情，天天头条发布，完全是自毁信誉。
 
@@ -63,25 +41,33 @@ Translate
 
 #### 对黄仁勋突然辞职事件的个人看法
 
-雪中滚雪球
+[雪中滚雪球](https://substack.com/profile/516839571-96ea4e2d6eda)
 
 ·
 
 Nov 13
 
-阅读完整文章
+[阅读完整文章](https://xuezhonggunxueqiu.substack.com/p/e41)
+
+<https://xuezhonggunxueqiu.substack.com/p/e41>
 
 之后也继续发文，在马斯克转发的请愿网站上签名，希望董事会对股东负责，如下文：
 
+![与马斯克一起为Jensen请愿](https://substackcdn.com/image/fetch/$s_!fGom!,w_140,h_140,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8a6f736-7b6d-436c-ae60-d17a85d8f64a_1179x2556.png)
+
 #### 与马斯克一起为Jensen请愿
 
-雪中滚雪球
+[雪中滚雪球](https://substack.com/profile/516839571-96ea4e2d6eda)
 
 ·
 
 Nov 14
 
-阅读完整文章
+[阅读完整文章](https://xuezhonggunxueqiu.substack.com/p/jensen)
+
+<https://xuezhonggunxueqiu.substack.com/p/jensen>
+
+[![](https://substackcdn.com/image/fetch/$s_!QlmB!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cf330f3-97a0-42fd-a5c3-c9a92da4a98e_936x1219.png)](https://substackcdn.com/image/fetch/$s_!QlmB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6cf330f3-97a0-42fd-a5c3-c9a92da4a98e_936x1219.png)
 
 我当时认为，这种外部的请愿主要的作用是：
 
@@ -97,15 +83,19 @@ Nov 14
 
 这是我在他被免职半天前所发的分析文章：
 
+![黄仁勋很大概率被董事会免职，需要清仓避险吗？突发事件个人看法](https://substackcdn.com/image/fetch/$s_!9exj!,w_140,h_140,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec03bb85-e7a8-4ca0-8e7a-e2ac7d0a64b4_1672x941.png)
+
 #### 黄仁勋很大概率被董事会免职，需要清仓避险吗？突发事件个人看法
 
-雪中滚雪球
+[雪中滚雪球](https://substack.com/profile/516839571-96ea4e2d6eda)
 
 ·
 
 Nov 12
 
-阅读完整文章
+[阅读完整文章](https://xuezhonggunxueqiu.substack.com/p/711)
+
+<https://xuezhonggunxueqiu.substack.com/p/711>
 
 可见下图，我当时就判断如果黄仁勋真被免职，股价会跌到110-130附近，然后涨回190-250区间，所以完全不需要卖掉股票，等一年股票会回到200以上，目前来看我的判断是正确的，当然当时并不知道黄仁勋真的会被免职，以及他还能再回来。只是根据公司的业绩的分析，冷静，独立的得出的我的判断，而不是去看什么华尔街的分析。
 
@@ -113,9 +103,17 @@ Nov 12
 
 以下为文章内容的截图：
 
+[![](https://substackcdn.com/image/fetch/$s_!shsd!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2cf3fe-7443-432f-b00a-008b88334113_882x828.png)](https://substackcdn.com/image/fetch/$s_!shsd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd2cf3fe-7443-432f-b00a-008b88334113_882x828.png)
+
 二、华尔街机构的操作回顾
 
 我翻了以下前几天的新闻，可以看到各大基金和华尔街机构面对飞来横祸也都是措手不及，焦头烂额，纷纷跟风下调评级，然后今天又开始纷纷上调，如笑话一般。所以我一直在说金融机构发的消息，看看就行了，没必要他们稍微发个什么就拿来问我怎么看，我不在意他们说了什么和他们的看法，因为他们也没对过几次，都是马后炮，不如我自己下判断，对自己的资产负责。
+
+[![](https://substackcdn.com/image/fetch/$s_!GYKc!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10cc7d1d-59d4-4fda-a527-da96473ead1a_1179x2556.jpeg)](https://substackcdn.com/image/fetch/$s_!GYKc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10cc7d1d-59d4-4fda-a527-da96473ead1a_1179x2556.jpeg)
+
+[![](https://substackcdn.com/image/fetch/$s_!UXRv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f4fc4d8-aa80-4c02-84dd-e65c76a15c23_1179x2556.jpeg)](https://substackcdn.com/image/fetch/$s_!UXRv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f4fc4d8-aa80-4c02-84dd-e65c76a15c23_1179x2556.jpeg)
+
+[![](https://substackcdn.com/image/fetch/$s_!LiCI!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a7c206f-496d-40fe-852f-2f9ef31e0f1f_1179x2556.jpeg)](https://substackcdn.com/image/fetch/$s_!LiCI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a7c206f-496d-40fe-852f-2f9ef31e0f1f_1179x2556.jpeg)
 
 三、后续操作
 
@@ -123,84 +121,12 @@ Nov 12
 
 以下为加仓截图:
 
+[![](https://substackcdn.com/image/fetch/$s_!74t2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c739ed9-2e5c-4776-b219-8bbb98d62317_1179x842.jpeg)](https://substackcdn.com/image/fetch/$s_!74t2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c739ed9-2e5c-4776-b219-8bbb98d62317_1179x842.jpeg)
+
 黄仁勋领导的英伟达一直就是我最信任，最喜欢的公司，从2024年开始写文章以来也是不断提及，常年占我仓位20-35%，在英伟达上的收益也是仅次于美光的。
 
 黄仁勋的回归，终于可以让我不需要在明知不可能找到比英伟达更好的公司的情况下，还要去痛苦的寻找一个替代品。我可以安心的持有英伟达，耐心等待公司成长到十万亿市值。当然这是很长期的目标，到明年年底的保守估值是在300-350美元美股。
 
-详情可见我之前写的分析文章：英伟达又创新高，仍维持六个月前所分析的估值：看好股价涨到358$
-
-Thanks for reading！免费订阅即可接收新文章并支持我的创作。
-
-订阅
+详情可见我之前写的分析文章：[英伟达又创新高，仍维持六个月前所分析的估值：看好股价涨到358$](https://xuezhonggunxueqiu.substack.com/publish/post/219105469)
 
 请大家免费订阅，并帮我多多分享！
-
-25
-
-1
-
-3
-
-分享
-
-上一项
-
-#### 关于这篇文章的讨论
-
-评论
-
-Restacks
-
-DI
-
-43m
-
-点赞，继续持有达子
-
-Like
-
-回复
-
-分享
-
-热门
-
-最新
-
-讨论
-
-### 准备好继续了吗？
-
-订阅
-
-© 2026 雪中滚雪球
-
-·
-
-隐私
-
-∙
-
-条款
-
-∙
-
-合集通知
-
-创建 Substack
-
-获取 App
-
-Substack
-
-是
-
-写作者、
-
-播客创作者
-
-和
-
-媒体创业者
-
-的家园。

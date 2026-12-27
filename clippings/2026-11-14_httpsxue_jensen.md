@@ -27,25 +27,7 @@ draft: true
 status: evergreen
 ---
 
-# 雪中滚雪球
-
-订阅
-
-登录
-
-# 与马斯克一起为Jensen请愿
-
-### 个人已经签署
-
-雪中滚雪球
-
-11月 14, 2026
-
-6
-
-2
-
-分享
+个人已经签署
 
 Stand with Jensen.
 
@@ -63,62 +45,10 @@ Jensen has played an extraordinary role in building NVIDIA into what it is today
 
 请愿书签署链接：
 
-https://standwithjensen.com
+[https://standwithjensen.com](https://standwithjensen.com/)
+
+[![](https://substackcdn.com/image/fetch/$s_!fGom!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8a6f736-7b6d-436c-ae60-d17a85d8f64a_1179x2556.png)](https://substackcdn.com/image/fetch/$s_!fGom!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8a6f736-7b6d-436c-ae60-d17a85d8f64a_1179x2556.png)
+
+[![](https://substackcdn.com/image/fetch/$s_!7bMl!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d2c4104-ef19-407c-8a87-1e3b588849d8_1179x2556.png)](https://substackcdn.com/image/fetch/$s_!7bMl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d2c4104-ef19-407c-8a87-1e3b588849d8_1179x2556.png)
 
 my caption
-
-6
-
-2
-
-分享
-
-上一项
-
-#### 关于这篇文章的讨论
-
-评论
-
-Restacks
-
-热门
-
-最新
-
-讨论
-
-### 准备好继续了吗？
-
-订阅
-
-© 2026 雪中滚雪球
-
-·
-
-隐私
-
-∙
-
-条款
-
-∙
-
-合集通知
-
-创建 Substack
-
-获取 App
-
-Substack
-
-是
-
-写作者、
-
-播客创作者
-
-和
-
-媒体创业者
-
-的家园。

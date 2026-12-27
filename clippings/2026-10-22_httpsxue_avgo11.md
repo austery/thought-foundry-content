@@ -46,39 +46,13 @@ draft: true
 status: evergreen
 ---
 
-# 雪中滚雪球
-
-订阅
-
-登录
-
-Translate
-
-# 博通（AVGO）1.1万字长篇分析、估值
-
-### 此文写了1.1万字，13页word文档，期望大家多多分享，点赞，关注。之后一两周会出MRVL的分析。
-
-雪中滚雪球
-
-10月 22, 2026
-
-113
-
-3
-
-7
-
-分享
+此文写了1.1万字，13页word文档，期望大家多多分享，点赞，关注。之后一两周会出MRVL的分析。
 
 最近在研究多个芯片和光通信公司，包括博通，迈威尔，Lumentum, CRDO, Coherent, 这些公司大部分我以后会写文章分析一下，这是第一篇博通的分析。分析之后我是看好博通的，当然博通和Mrvl哪个更具潜力，我初步判断Mrvl作为挑战者正在进行业务上的转型，在快速进入一些新的领域，所以业绩增速长期来看会更快，但这个初步判断是否正确还是要等我把迈威尔也详细分析完之后再做判断。
 
 博通凭借定制AI加速器和网络芯片上的技术积累形成了技术和规模的优势，收入与利润都在快速增长。同时有三个问题在影响它的盈利结构和风险：外购内存和整机部件在收入中的比重上升，导致了毛利率的下降；未来两年的增量集中在OpenAI和Anthropic这两家火爆但需要外部融资的未盈利公司；而且不仅是提供产品，博通自己也开始为这些客户安排和支持融资。
 
 说明：　全文估值包括FY2026、FY2027和FY2028三个完整财年。博通财年大约在每年11月初结束，目标价对应各财年结束时。FY2026为前三季度实际加Q4指引，后两年是我的预测，或用管理层收入或盈利指引算出的价格。除注明的GAAP净利润外，盈利统一用公司公布的调整后口径。
-
-Thanks for reading! This post is public so feel free to share it.
-
-Share
 
 一、 目前业绩情况
 
@@ -91,6 +65,8 @@ Share
 FY2026 Q3收入295.91亿美元，同比增长86%；AI半导体收入约167亿，增长221%；软件收入87.52亿，增长29%。调整后每股盈利3.32美元，自由现金流136.65亿。公司给出的Q4指引是总收入348亿、AI收入217亿，分别同比增长约93%和236%，调整后毛利率73%、经营利润率66%。前三季度实际加Q4指引，FY2026全年收入约1058.9亿；管理层在Q3电话会上把全年AI收入指引从560亿提高到约580亿。
 
 如果把最近八个季度连起来看，增长先放慢、再重新加速。收入同比增速从FY2024 Q4的51%降到FY2025 Q1的25%和Q2的20%，此后依次回升到22%、28%、29%、48%，FY2026 Q3达到86%。调整后净利润增速在同一时期依次为44.8%、48.9%、44.4%、37.3%、39.5%、30.2%、55.1%，Q3跳到94.8%。但毛利率却在下降：调整后毛利率从FY2025 Q2的79.4%一路降到FY2026 Q3的75.0%，调整后净利率却从FY2024 Q4的49.6%升到55.3%。
+
+[![](https://substackcdn.com/image/fetch/$s_!uo7Y!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a57b68c-f533-431e-8389-4d436b2c33eb_629x374.png)](https://substackcdn.com/image/fetch/$s_!uo7Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9a57b68c-f533-431e-8389-4d436b2c33eb_629x374.png)
 
 毛利率下降和利润加速能同时发生，原因在费用。Q2到Q3，收入增长约33%，调整后毛利金额仍增长约30%；研发、销售和管理费用却从21.81亿美元降至20.96亿美元。已有的研发成果、客户关系和管理体系支持了更大的交付规模，费用没有随收入同比例增加。于是，毛利率下降2.12个百分点，费用率下降2.75个百分点，经营利润率反而提高约0.63个百分点。
 
@@ -176,6 +152,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 
 我把FY2022 Q1到FY2026 Q3可以直接对应的16个季度（未纳入FY2024 Q1至Q3）逐一比较，16个季度都略超最初的收入指引，平均超出约1.03%，中位数约0.73%，其中11个季度不到1%。AI收入也多次略超指引：FY2026 Q1指引82亿、实际84亿，Q2指引107亿、实际108亿，Q3指引160亿、实际167亿；FY2024全年指引120亿、实际122亿。但在2019年下调过全年指引、2020年撤回了全年指引。
 
+[![](https://substackcdn.com/image/fetch/$s_!ynUa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13be478d-e4dc-44d6-a4b1-80f37bef9f30_609x306.png)](https://substackcdn.com/image/fetch/$s_!ynUa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13be478d-e4dc-44d6-a4b1-80f37bef9f30_609x306.png)
+
 薪酬方面，Hock FY2025的总薪酬约2.05亿美元，主要是覆盖未来多年的股票授予。其中按AI收入考核的部分，看FY2028到FY2030之间任意连续四个季度的最高AI收入：600亿以下拿不到，900亿拿100%，1050亿拿200%，1200亿以上封顶300%，股票要到FY2030末才归属，他也已同意至少任职到2030年。所以如果管理层的最新展望成立，FY2028的AI收入会远超1200亿的封顶线。但需要注意这项绩效考核仍然只看收入，不看利润和收款。而且在2026年4月的股东大会上，高管薪酬议案的支持率只有约66.4%，大型公司的这一比例通常在九成左右，说明相当多的股东对薪酬规模有意见。
 
 财务负责人今年也进行了交接。任职多年的CFO Kirsten Spears退休，原Alphabet副总裁、首席会计官Amie Thuener从6月12日起接任。她有财务报告和AI相关交易的经验，接手时正是博通融资安排最复杂的阶段，她的经验可能可以帮助博通对大模型公司的融资提供帮助。
@@ -222,6 +200,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 
 再看之后两年。按Q3季报的债务到期表，FY2027没有合同到期本金，FY2028到期51.27亿美元。前面22.52亿美元归属FY2026剩余到期额，其中15亿已在季后偿还，不放进2027。假设其余现有债务按期偿还、不新增借款，也不提前偿还其他长期债务，按各笔票息和存续时间估算如下。
 
+![](https://substackcdn.com/image/fetch/$s_!f_bp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca42f4dd-b0e7-4224-a9ff-f5ce11e0b2bc_655x163.png)
+
 现金利息计入费用，也已包含在经营现金流中。Q3另有0.65亿美元非现金利息，按四个季度约2.6亿美元；参考这一规模，利息费用分别取27亿、26亿美元。
 
 八、 我的盈利预测
@@ -237,6 +217,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 按这个假设，FY2027四个季度的经营利润率分别为64.68%、63.39%、62.12%、60.88%；FY2028分别为59.66%、58.47%、57.30%、56.15%。公司未披露这两年的季度收入，计算时将各年收入平均分配，得到全年经营利润率62.77%和57.89%。
 
 然后利息费用取前文计算的27亿、26亿美元。暂不另计利息收入或投资收益。税率取18%，略高于Q4指引16%；摊薄股数取50亿、50.5亿股，较Q4约49.4亿股略增。FY2026每股盈利仍按前三季度实际加Q4指引计算，约11.61美元。
+
+[![](https://substackcdn.com/image/fetch/$s_!k2p8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aa7228f-9fad-477e-9639-427f069d4ed2_646x511.png)](https://substackcdn.com/image/fetch/$s_!k2p8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8aa7228f-9fad-477e-9639-427f069d4ed2_646x511.png)
 
 整体经营利润已经包含软件利润。按80%计算，软件两年的经营利润为284亿、315.20亿美元；从整体利润扣除后，半导体经营利润为773.60亿、1354.43亿美元，对应半导体经营利润率约58.17%、54.39%。这也体现了半导体业务自身的利润率压力。计算净利润时，直接用整体经营利润扣除利息和税。以FY2028为例，1669.63亿扣除26亿利息，再按18%缴税，得到净利润1347.77亿美元，除以50.5亿股，每股盈利约26.69美元。
 
@@ -258,6 +240,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 
 以下的主要估值先不计算博通的客户融资损失情况，按正常经营的每股盈利乘市盈率计算。
 
+![](https://substackcdn.com/image/fetch/$s_!PCya!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2b4fc2b2-9769-4d47-bff5-28489f360018_647x214.png)
+
 客户融资损失极端估值：
 
 420亿美元借款全部损失。
@@ -265,6 +249,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 420亿美元对应的是Anthropic的一项可转换借款额度，用于支付TPU租赁费用。它覆盖五年期租赁承诺的一部分，未来两年具体提款多少、博通亲自出资多少，尚未明确；但我就极端的假定博通这笔借款会在未来两年全部损失掉。假设额度全部由博通承担并用完，最终本金全部损失。2027每股扣8.40美元，2028扣8.32美元。
 
 这只是极端情况下的计算方式，实际上如果anthropic的这部分投资全损，等于说这个公司倒闭了，说实话在刚上市，手握大把现金，然后再两年内倒闭这种情况可能性极低。
+
+![](https://substackcdn.com/image/fetch/$s_!g2r7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe4f2593f-7546-41b1-85ec-54bf9cdb0d3c_660x180.png)
 
 这一情景保持收入和市盈率不变，只测算借款本金损失本身。
 
@@ -276,88 +262,8 @@ Q3基础设施软件分部收入增长29%，有相当一部分是因为收入确
 
 我近期多次加仓买入了，今晚也加仓了一些。MRVL我认为也是具有潜力的公司，所以也一并买入了一些，但这两家公司都是刚开始加仓，合计占我仓位不到4%。等把MRVL完整分析完，我还会从中二选一。
 
+[![](https://substackcdn.com/image/fetch/$s_!o6Pw!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8847c00e-5936-4b81-8e71-56a37e10ddff_485x364.png)](https://substackcdn.com/image/fetch/$s_!o6Pw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8847c00e-5936-4b81-8e71-56a37e10ddff_485x364.png)
+
 需要说明的是我最看好的公司与我持仓占比相同，之前在substack发过多次了，美光，英伟达，台积电这三家看好的程度远超博通和MRVL；如果买入，应设定合理仓位，分批，多次低价买入，才合理。
 
 此文写了1.1万字，13页word文档，期望大家多多分享，点赞，关注给予支持。之后一两周会出MRVL的分析。
-
-Thanks for reading! This post is public so feel free to share it.
-
-Share
-
-113
-
-3
-
-7
-
-分享
-
-上一项
-
-下一步
-
-#### 关于这篇文章的讨论
-
-评论
-
-Restacks
-
-DI
-
-Oct 23
-
-获 雪中滚雪球 赞
-
-终于找到机会买美光了
-
-回复
-
-分享
-
-DI
-
-Oct 23
-
-获 雪中滚雪球 赞
-
-长文，点赞
-
-回复
-
-分享
-
-还有 1 条评论…
-
-热门
-
-最新
-
-讨论
-
-暂无文章
-
-### 准备好继续了吗？
-
-订阅
-
-© 2026 雪中滚雪球
-
-·
-
-隐私
-
-∙
-
-条款
-
-∙
-
-合集通知
-
-创建 Substack
-
-获取 App
-
-Substack
-
-是优秀文化的家园

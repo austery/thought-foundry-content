@@ -35,27 +35,9 @@ draft: true
 status: evergreen
 ---
 
-# 雪中滚雪球
-
-订阅
-
-登录
-
-Translate
-
-# 重要仓位调整，买入AVGO, 计划买入MRVL
-
-雪中滚雪球
-
-10月 12, 2026
-
-28
-
-1
-
-分享
-
 卖出Cohr，买入Avgo，Mrvl等待好价格买入。
+
+[![](https://substackcdn.com/image/fetch/$s_!u7_A!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b9bf302-92da-422f-9f25-e397a07d749c_1179x1293.jpeg)](https://substackcdn.com/image/fetch/$s_!u7_A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b9bf302-92da-422f-9f25-e397a07d749c_1179x1293.jpeg)
 
 我最近一直在研究芯片和光通信相关公司，包括LITE、CRDO、COHR、MRVL和博通（AVGO）。工作量实在太大，光是电话会议，每天看几个小时，连续看了好几天还没看完。一边上班一边研究，时间是真的不够。以后如果哪天不上班了，只专心做研究，效率会高很多，也就能尽量先给大家发出分析文章，再进行买卖操作。
 
@@ -86,57 +68,3 @@ SGOV（短期美债ETF，用于现金管理）：20%
 台积电：5%
 
 博通：不到1%
-
-感谢阅读！免费订阅，接收新文章并支持我的创作。
-
-订阅
-
-28
-
-1
-
-分享
-
-上一项
-
-下一步
-
-#### 关于这篇文章的讨论
-
-评论
-
-Restacks
-
-热门
-
-最新
-
-讨论
-
-暂无文章
-
-### 准备好继续了吗？
-
-订阅
-
-© 2026 雪中滚雪球
-
-·
-
-隐私
-
-∙
-
-条款
-
-∙
-
-合集通知
-
-创建 Substack
-
-获取 App
-
-Substack
-
-是优秀文化的家园
