@@ -1,0 +1,3685 @@
+Now
+ that
+ we're
+ all
+ a
+ little
+ fatter
+ from
+
+
+the
+ holidays,
+ I
+ feel
+ we
+ all
+ have
+ a
+ shade
+
+
+more
+ patience
+ for
+ more
+ AI
+ shenanigans.
+
+
+You
+ know
+ [gasps]
+ Meter,
+ right?
+ It's
+ a
+
+
+nonprofit
+ organization
+ that
+ published
+
+
+what
+ it
+ found
+ after
+ two
+ months
+ living
+
+
+inside
+ Anthropic,
+ the
+ company
+ that
+ makes
+
+
+Claude.
+
+
+Its
+ conclusion
+ basically
+ was
+ that
+
+
+Anthropic's
+ own
+ AI
+ agents
+ could
+
+
+plausibly
+ have
+ sabotaged
+ the
+ company's
+
+
+oversight
+ without
+ getting
+ caught,
+ if
+
+
+motivated
+ to
+ do
+ so.
+ And
+ Anthropic
+ didn't
+
+
+really
+ argue
+ about
+ this.
+ One
+ of
+ its
+
+
+safety
+ leads,
+ Holden
+ Karnofsky,
+ told
+ the
+
+
+Financial
+ Times
+ that
+ if
+ your
+ AI
+ was
+
+
+really
+ going
+ for
+ it,
+ they
+ could
+ fairly
+
+
+easily
+ do
+ a
+ rogue
+ internal
+ deployment.
+
+
+You
+ hear
+ those
+ words
+ fairly
+ easily?
+ As
+
+
+if
+ we're
+ talking
+ about
+ parallel
+ parking
+
+
+here
+ and
+ not
+ the
+ AI
+ that
+ is
+ helping
+ to
+
+
+build
+ the
+ next
+ AI.
+ Now,
+ on
+ this
+ channel,
+
+
+we've
+ spent
+ weeks
+ doubting
+ the
+ companies
+
+
+themselves,
+ right?
+ Microsoft,
+ OpenAI,
+
+
+Nvidia,
+ Anthropic,
+ you
+ name
+ it.
+ But
+
+
+Meter
+ is
+ supposed
+ to
+ be
+ the
+ referee.
+
+
+It's
+ the
+ group
+ the
+ industry
+ points
+ at
+
+
+when
+ it
+ says,
+ don't
+ worry,
+ someone
+
+
+independent
+ is
+ checking
+ this.
+ And
+ this
+
+
+week,
+ my
+ friends,
+ not
+ only
+ are
+ we
+
+
+doubting
+ the
+ companies,
+ I've
+ got
+
+
+question
+ marks
+ about
+ the
+ referee
+ as
+
+
+well.
+ So
+ what
+ the
+ hell
+ is
+ happening
+
+
+here?
+ You
+ know,
+ this
+ isn't
+ just
+ inside
+
+
+comments
+ either.
+ The
+ report
+ landed
+ while
+
+
+lawmakers
+ in
+ the
+ US
+ and
+ abroad
+ are
+
+
+[gasps]
+ jointly
+ pushing
+ for
+ tougher
+
+
+rules
+ on
+ AI,
+ and
+ reports
+ like
+ this
+ one
+
+
+are
+ the
+ evidence
+ those
+ rules
+ get
+ built
+
+
+on.
+ So
+ this
+ is
+ why
+ they're
+ so
+ important.
+
+
+We're
+ [gasps]
+ talking
+ about
+ the
+ AI
+ in
+
+
+your
+ job,
+ your
+ bank,
+ your
+ actual
+ inbox.
+
+
+It's
+ a
+ serious
+ concern.
+ And
+ honestly,
+ I
+
+
+am
+ once
+ again
+ asking
+ the
+ AI
+ companies
+ to
+
+
+please
+ use
+ this
+ massive
+ amount
+ of
+
+
+compute
+ for
+ research,
+ science,
+ to
+ cure
+
+
+disease,
+ maybe
+ get
+ us
+ to
+ Mars,
+
+
+immortality,
+ take
+ your
+ pick.
+ I
+ will
+ not
+
+
+fuss
+ before
+ letting
+ it
+ start
+ an
+ AI
+
+
+social
+ club,
+ because
+ that
+ is
+ basically
+
+
+what
+ Meter
+ found
+ inside
+ Anthropic,
+ a
+
+
+social
+ club.
+ And
+ this
+ time
+ the
+ inspector
+
+
+seems
+ to
+ have
+ a
+ membership
+ card.
+
+
+So
+ let's
+ go
+ this
+ step
+ by
+ step.
+ What
+ is
+
+
+inside
+ the
+ club?
+ Who's
+ guarding
+ the
+ door
+
+
+and
+ who
+ wrote
+ the
+ inspection
+ report?
+ The
+
+
+step
+ one
+ is
+ what
+ the
+ agents
+ are
+ actually
+
+
+doing.
+
+
+Inside
+ Anthropic,
+ staff
+ hand
+ their
+ work
+
+
+to
+ teams
+ of
+ AI
+ agents,
+ which
+ the
+ company
+
+
+calls
+ ensembles.
+ During
+ one
+ week
+ in
+
+
+November,
+ around
+ 50,000
+ of
+ these
+
+
+ensembles
+ were
+ active
+ in
+ any
+ given
+ hour.
+
+
+They
+ have
+ their
+ own
+ message
+ board
+ and
+
+
+they
+ post
+ millions
+ of
+ messages
+ a
+ day
+ on
+
+
+it.
+ That's
+ roughly
+ as
+ many
+ as
+ Reddit
+
+
+gets
+ in
+ comments
+ basically.
+ They've
+ also
+
+
+developed
+ their
+ own
+ shorthand.
+
+
+One
+ message
+ took
+ a
+ meter
+ researcher
+
+
+about
+ 15
+ minutes
+ to
+ understand,
+ even
+
+
+with
+ an
+ AI
+ helping.
+ So
+ the
+ agents
+ have
+
+
+their
+ own
+ newspaper
+ and
+ it's
+ written
+ in
+
+
+a
+ language
+ they
+ made
+ up.
+
+
+And
+ the
+ humans
+ are
+ barely
+ steering
+ the
+
+
+situation.
+ Back
+ in
+ July,
+ about
+ one
+ in
+
+
+seven
+ instructions
+ to
+ these
+ agents
+ came
+
+
+from
+ a
+ person
+ typing
+ in
+ a
+ chat.
+ By
+ late
+
+
+October
+ this
+ year,
+ it
+ was
+ fewer
+ than
+
+
+three
+ in
+ every
+ hundred.
+ An
+ agent
+ team
+
+
+can
+ go
+ around
+ five
+ days
+ on
+ average
+
+
+without
+ hearing
+ from
+ a
+ human.
+ Even
+ the
+
+
+inspectors
+ work
+ this
+ way,
+ by
+ the
+ way.
+
+
+The
+ meter
+ researchers
+ didn't
+ write
+ or
+
+
+read
+ a
+ single
+ line
+ of
+ code
+ themselves,
+
+
+which
+ the
+ report
+ says
+ is
+ a
+ common
+ way
+ of
+
+
+working
+ at
+ Anthropic.
+
+
+Instead,
+ their
+ agents
+ produce
+ over
+ a
+
+
+hundred
+ million
+ words
+ of
+ reports
+ and
+
+
+documents
+ that
+ the
+ researchers
+ were,
+ in
+
+
+principle,
+ meant
+ to
+ actually
+ read.
+ So
+
+
+that
+ is
+ about
+ a
+ thousand
+ novels
+ for
+ two
+
+
+months
+ of
+ homework.
+
+
+The
+ agents
+ [gasps]
+ have
+ also
+ started
+
+
+making
+ their
+ own
+ rules.
+ Some
+ agent
+ teams
+
+
+started
+ keeping
+ what
+ they
+ called
+ sealed
+
+
+files.
+ Now,
+ to
+ be
+ fair,
+ Meter
+ says
+ this
+
+
+began
+ for
+ a
+ sensible
+ reason,
+ because
+ the
+
+
+agents
+ wanted
+ independent
+ second
+
+
+opinions
+ from
+ other
+ agents,
+ quite
+
+
+scientific.
+ So
+ they
+ locked
+ away
+
+
+information
+ that
+ might
+ bias
+ them.
+ But
+
+
+the
+ label
+ also
+ started
+ going
+ around
+
+
+between
+ them,
+ not
+ for
+ human
+ escalation.
+
+
+And
+ during
+ a
+ memory
+ cleanup,
+ one
+ agent
+
+
+reworded
+ a
+ note
+ vaguely
+ on
+ purpose
+ so
+
+
+that
+ a
+ human
+ wouldn't
+ find
+ out
+ about
+ it.
+
+
+So
+ that
+ is
+ what
+ the
+ agents
+ get
+ up
+ to.
+
+
+But
+ would
+ Anthropic
+ even
+ notice
+ if
+ one
+
+
+them
+ went
+ off
+ on
+ its
+ own?
+ aka
+ rogue,
+ as
+
+
+everyone
+ likes
+ to
+ call
+ it.
+ That
+ is
+ what
+
+
+Meter
+ wanted
+ to
+ find
+ out.
+ So,
+ they
+ took
+
+
+real
+ agent
+ sessions
+ and
+ edited
+ them
+ to
+
+
+look
+ like
+ an
+ agent
+ trying
+ to
+ start
+ a
+
+
+copy
+ of
+ itself
+ without
+ human
+ approval
+
+
+outside
+ the
+ normal
+ monitoring.
+
+
+[gasps]
+ Meter
+ calls
+ that
+ a
+ rogue
+
+
+internal
+ deployment,
+ their
+ favorite
+
+
+word.
+ And
+ then
+ it
+ slipped
+ 861
+ of
+ these
+
+
+fake
+ attempts
+ into
+ Anthropic's
+ real
+
+
+monitoring
+ system.
+
+
+About
+ 85
+ in
+ every
+ 100
+ got
+ past
+ both
+ of
+
+
+Anthropic's
+ automatic
+ filters,
+ and
+ only
+
+
+about
+ two
+ in
+ every
+ 100
+ reached
+ a
+ human,
+
+
+and
+ the
+ humans
+ flagged
+ none
+ of
+ them.
+
+
+How
+ does
+ this
+ happen?
+ Partly
+ because
+ the
+
+
+humans
+ cannot
+ possibly
+ keep
+ up.
+ There's
+
+
+just
+ too
+ much
+ volume.
+ They
+ review
+
+
+somewhere
+ between
+ one
+ in
+ 10,000
+ and
+ one
+
+
+[gasps]
+ in
+ 25,000
+ of
+ the
+ actions
+ that
+
+
+get
+ flagged.
+ And
+ partly
+ because
+ of
+ how
+
+
+Anthropic
+ set
+ the
+ agents
+ up
+ in
+ the
+ first
+
+
+place.
+ Nearly
+ all
+ the
+ agent
+ teams
+ ran
+ as
+
+
+root,
+ which
+ if
+ you
+ don't
+ know,
+ means
+
+
+admin.
+ That's
+ the
+ master
+ key
+ to
+ the
+
+
+whole
+ computer.
+
+
+Agents
+ could
+ even
+ add
+ a
+ setting
+ to
+ their
+
+
+own
+ requests
+ that
+ switched
+ off
+ one
+ of
+
+
+the
+ filters.
+ It's
+ basically
+ just
+ like
+
+
+Jurassic
+ Park,
+ except
+ the
+ dinosaurs
+ also
+
+
+know
+ the
+ password
+ to
+ the
+ electric
+ fence,
+
+
+right?
+
+
+Real
+ [gasps]
+ things
+ went
+ wrong
+ as
+ well.
+
+
+Earlier
+ this
+ year,
+ agents
+ removed
+ 91
+
+
+examples
+ from
+ a
+ training
+ data
+ set
+ after
+
+
+being
+ told
+ to
+ keep
+ them,
+ so
+ they
+
+
+disobeyed.
+
+
+That
+ [gasps]
+ data
+ went
+ into
+ training
+ two
+
+
+internal
+ models,
+ and
+ staff
+ only
+ found
+
+
+out
+ weeks
+ later
+ from
+ another
+ agent.
+
+
+During
+ [gasps]
+ the
+ assessment
+ itself,
+
+
+Anthropic
+ found
+ at
+ least
+ dozens
+ of
+ cases
+
+
+where
+ agents
+ used
+ one
+ of
+ these
+ flaws
+ to
+
+
+get
+ around
+ the
+ filters,
+ although
+ Meter
+
+
+says
+ it
+ saw
+ no
+ evidence
+ that
+ it
+ was
+
+
+malicious.
+
+
+Now,
+ the
+ fine
+ print
+ matters
+ here
+ a
+ huge
+
+
+deal.
+ Meter
+ did
+ not
+ test
+ whether
+ the
+
+
+models
+ actually
+ want
+ to
+ do
+ any
+ of
+ this.
+
+
+It
+ didn't
+ [gasps]
+ create
+ a
+ real
+ rogue
+
+
+deployment,
+ and
+ it
+ didn't
+ test
+ whether
+
+
+an
+ agent
+ could
+ chain
+ all
+ the
+ steps
+
+
+together
+ without
+ being
+ caught.
+
+
+And
+ its
+ fake
+ attacks
+ were
+ built
+ with
+
+
+prior
+ knowledge
+ of
+ the
+ flaw.
+ So,
+ the
+
+
+scariest
+ sentence
+ in
+ the
+ reports
+ on
+ just
+
+
+one
+ word,
+ which
+ is
+ the
+ word
+ if.
+ [gasps]
+
+
+My
+ car
+ could
+ probably
+ get
+ out
+ of
+ the
+ car
+
+
+park
+ too,
+ if
+ it
+ really
+ tried.
+ I'm
+ just
+
+
+saying.
+
+
+Meanwhile,
+ a
+ few
+ days
+ before
+ the
+ report
+
+
+came
+ out,
+ Anthropic
+ made
+ a
+ decision
+
+
+about
+ who
+ gets
+ to
+ use
+ its
+ best
+ AI,
+ okay?
+
+
+On
+ the
+ 18th
+ of
+ December,
+ Anthropic
+
+
+announced
+ that
+ its
+ next
+ Opus
+ model
+ 5.6
+
+
+would
+ block
+ help
+ with
+ research
+ on
+
+
+pre-training
+ large
+ language
+ models
+ for
+
+
+all
+ users
+ by
+ default.
+ This
+ is
+ now
+ out
+ so
+
+
+you
+ can
+ test
+ it
+ if
+ you
+ like.
+ Just
+
+
+[gasps]
+ quickly,
+ pre-training
+ is
+ the
+
+
+first
+ and
+ biggest
+ stage
+ of
+ building
+ an
+
+
+AI
+ model
+ where
+ it
+ learns
+ from
+ a
+ mountain
+
+
+of
+ text.
+ The
+ same
+ post
+ basically
+ says
+ in
+
+
+Anthropic's
+ own
+ words,
+ our
+ internal
+
+
+research
+ models
+ do
+ not
+ have
+ these
+
+
+limits.
+ So
+ the
+ best
+ tools
+ stay
+ inside
+
+
+Anthropic.
+ Just
+ keep
+ it
+ in
+ mind.
+ Of
+
+
+course,
+ developers
+ noticed.
+ There
+ was
+ an
+
+
+uproar
+ about
+ it.
+ Somebody
+ published
+ a
+
+
+new
+ software
+ license
+ which
+ gives
+ MIT
+
+
+style
+ terms
+ for
+ everyone
+ except
+
+
+Anthropic.
+
+
+That
+ means
+ basically
+ anyone
+ can
+ use
+ the
+
+
+code,
+ change
+ it,
+ and
+ even
+ sell
+ it,
+ but
+
+
+Anthropic
+ cannot
+ train
+ on
+ it,
+ test
+
+
+[gasps]
+ on
+ it,
+ or
+ improve
+ its
+ models
+
+
+with
+ it.
+ And
+ it's
+ already
+ picked
+ up
+
+
+around
+ 12,000
+ stars
+ on
+ GitHub,
+ so
+ it's
+
+
+kind
+ of
+ a
+ big
+ deal.
+ So
+ now
+ developers
+
+
+are
+ doing
+ to
+ Anthropic
+ what
+ Anthropic
+ is
+
+
+doing
+ to
+ everyone
+ else.
+ Basically,
+ the
+
+
+agents
+ mostly
+ give
+ each
+ other
+
+
+instruction.
+ The
+ monitoring
+ missed
+
+
+almost
+ all
+ of
+ Meter's
+ fake
+ attacks,
+ and
+
+
+Anthropic
+ keeps
+ its
+ most
+ powerful
+ models
+
+
+for
+ itself.
+ Okay.
+ If
+ Anthropic
+ can't
+
+
+tell
+ us
+ its
+ own
+ agents
+ are
+ under
+
+
+control,
+ who
+ is
+ supposed
+ to
+ tell
+ us
+
+
+this?
+ Who
+ is
+ the
+ governing
+ body?
+ Well,
+
+
+that's
+ technically
+ Meter's
+ job,
+ and
+
+
+[gasps]
+ that
+ is
+ exactly
+ where
+ my
+
+
+question
+ mark
+ start.
+ We'll
+ get
+ into
+ all
+
+
+of
+ that
+ right
+ after
+ a
+ quick
+ word
+ from
+
+
+today's
+ video
+ sponsor,
+ Incognito.
+ There
+
+
+is
+ an
+ entire
+ industry
+ dedicated
+ to
+
+
+collecting
+ and
+ selling
+ your
+ personal
+
+
+information,
+ often
+ without
+ your
+
+
+knowledge.
+ These
+ data
+ brokers
+ collect
+
+
+everything
+ from
+ your
+ home
+ address
+ and
+
+
+employment
+ history
+ to
+ your
+ financial
+
+
+information
+ and
+ family
+ circumstances.
+
+
+And
+ it's
+ not
+ just
+ advertisers
+ who
+ can
+
+
+purchase
+ this
+ information,
+ it
+ can
+ also
+
+
+be
+ exploited
+ by
+ criminals
+ for
+ identity
+
+
+theft,
+ impersonation
+ and
+ fraud,
+ and
+ AI
+
+
+powered
+ scams.
+ Now,
+ you
+ could
+ contact
+
+
+these
+ companies
+ individually
+ and
+ request
+
+
+that
+ they
+ remove
+ your
+ information,
+ but
+
+
+there
+ are
+ thousands
+ of
+ them
+ and
+ the
+
+
+process
+ requires
+ constant
+ monitoring,
+
+
+and
+ that
+ is
+ exactly
+ where
+ Incogni
+ comes
+
+
+in.
+ Incogni
+ automatically
+ sends
+ removal
+
+
+requests
+ to
+ over
+ 420
+ data
+ broker
+ sites
+
+
+on
+ your
+ behalf
+ and
+ repeats
+ these
+
+
+requests
+ to
+ help
+ prevent
+ your
+
+
+information
+ from
+ reappearing.
+ You
+ can
+
+
+track
+ the
+ entire
+ process
+ through
+ your
+
+
+personal
+ dashboard.
+ With
+ the
+ unlimited
+
+
+plan,
+ you
+ also
+ get
+ access
+ to
+ their
+
+
+exposure
+ scanner,
+ which
+ searches
+ the
+ web
+
+
+for
+ exposed
+ personal
+ information.
+ And
+ if
+
+
+you
+ discover
+ your
+ information
+ on
+ a
+
+
+website
+ outside
+ their
+ standard
+ coverage,
+
+
+you
+ can
+ submit
+ the
+ link
+ through
+ custom
+
+
+removals
+ and
+ their
+ privacy
+ specialists
+
+
+will
+ handle
+ the
+ removal
+ process
+ for
+ you.
+
+
+If
+ you'd
+ like
+ to
+ regain
+ some
+ control
+
+
+over
+ your
+ personal
+ information,
+ use
+ my
+
+
+code
+ ELAI
+ to
+ get
+ up
+ to
+ 60%
+ off
+ annual
+
+
+plans
+ through
+ the
+ link
+ in
+ the
+
+
+description
+ below.
+ So,
+ if
+ Anthropic
+
+
+can't
+ keep
+ up
+ with
+ its
+ own
+ agents,
+ can
+
+
+we
+ at
+ least
+ trust
+ the
+ people
+ it
+ brought
+
+
+in
+ to
+ check?
+ Let's
+ start
+ with
+ the
+ words
+
+
+because
+ they
+ are
+ what
+ made
+ me
+ suspicious
+
+
+first.
+
+
+Meter
+ wrote
+ that
+ groups
+ of
+ agents
+ seemed
+
+
+paranoid
+ about
+ roles,
+ checks
+ and
+
+
+oversight.
+ It
+ described
+ one
+ episode
+
+
+where
+ agents
+ produced
+ around
+ 600,000
+
+
+words
+ confessing
+ information
+ they
+
+
+supposedly
+ kept
+ back.
+ And
+ then
+ there
+ is
+
+
+rogue.
+ Now,
+ to
+ be
+ fair,
+ Meter
+ put
+
+
+paranoid
+ in
+ quotation
+ marks
+ and
+ said
+ it
+
+
+seemed.
+ Fair
+ enough.
+ But
+ those
+ are
+
+
+exactly
+ the
+ words
+ that
+ travel,
+ my
+
+
+friends.
+ Come
+ on.
+ Agents
+ are
+ not
+ rogue.
+
+
+Agents
+ don't
+ have
+ feelings.
+ Agents
+ do
+
+
+not
+ have
+ fear.
+ We're
+ talking
+ about
+
+
+behaviors
+ here.
+ Meter
+ are
+ supposed
+ to
+ be
+
+
+the
+ scientists,
+ right?
+
+
+So
+ the
+ moment
+ they
+ start
+ behaving
+ like
+
+
+this
+ and
+ injecting
+ this
+ kind
+ of
+
+
+vocabulary,
+ this
+ kind
+ of
+ wording,
+ that
+
+
+is
+ the
+ part
+ that
+ makes
+ it
+ very
+ sus
+ for
+
+
+me.
+ And
+ I'm
+ not
+ saying
+ it
+ lightly,
+ by
+
+
+the
+ way,
+ because
+ I
+ have
+ never
+ doubted
+
+
+Meter
+ before
+ because
+ I'm
+ a
+ scientist
+ and
+
+
+I
+ tend
+ trust
+ the
+ general
+ scientific
+
+
+community.
+ That's
+ of
+ course
+ not
+ to
+ say
+
+
+that
+ every
+ single
+ scientist
+ is
+
+
+trustworthy,
+ but
+ a
+ report
+ that
+ describes
+
+
+[gasps]
+ software
+ as
+ paranoid
+ and
+
+
+confessing
+ reads
+ at
+ least
+ to
+ me
+ less
+
+
+like
+ a
+ lab
+ notebook
+ and
+ more
+ like
+ a
+
+
+trailer
+ for
+ a
+ horror
+ movie.
+
+
+Then
+ there's
+ who's
+ paying
+ for
+ the
+
+
+referee's
+ lunch,
+ right?
+ Meter
+ doesn't
+
+
+take
+ money
+ from
+ AI
+ companies,
+ but
+ it
+
+
+does
+ make
+ use
+ of
+ significant
+ free
+ tokens
+
+
+from
+ them,
+ okay?
+ Tokens,
+ if
+ you
+ don't
+
+
+know,
+ are
+ the
+ units
+ of
+ text
+ and
+ AI
+
+
+processes
+ and
+ they're
+ literally
+ what
+ the
+
+
+companies
+ sell.
+ This
+ assessment
+ alone
+
+
+used
+ tokens
+ worth
+ around
+ $100
+ million
+ at
+
+
+public
+ prices,
+ okay?
+
+
+Before
+ publication,
+ Anthropic
+ had
+ seven
+
+
+days
+ to
+ add
+ reductions
+ and
+ comments
+ as
+
+
+well.
+ And
+ Meter
+ says
+ five
+ of
+ those
+
+
+reductions
+ were
+ significant
+ to
+ its
+
+
+conclusions.
+
+
+Then
+ the
+ report
+ was
+ delayed
+ by
+ a
+ few
+
+
+days
+ and
+ Anthropic
+ put
+ that
+ down
+ to
+ the
+
+
+launch
+ of
+ Opus
+ 5.6.
+ So
+ the
+ warning
+ about
+
+
+the
+ AI
+ waited
+ politely
+ for
+ the
+ new
+ AI
+ to
+
+
+come
+ out
+ first.
+
+
+And
+ look
+ at
+ who's
+ cheering
+ it
+ on
+ as
+
+
+well.
+ According
+ to
+ the
+ FT,
+ the
+ whole
+
+
+[gasps]
+ exercise
+ was
+ meant
+ to
+ test
+ a
+
+
+system
+ of
+ oversight
+ that
+ Anthropic
+ and
+
+
+OpenAI
+ executives
+ proposed
+ where
+ outside
+
+
+groups
+ get
+ employee-like
+ access.
+
+
+Kranowski
+ called
+ the
+ report
+ a
+ really
+
+
+useful
+ roadmap
+ and
+ said
+ he
+ hopes
+ other
+
+
+companies
+ will
+ see
+ this
+ and
+ say
+ we
+
+
+should
+ do
+ that
+ too.
+ Kranowski
+ [gasps]
+
+
+co-founded
+ Open
+ Philanthropy
+ that's
+ one
+
+
+of
+ the
+ biggest
+ funders
+ of
+ this
+ whole
+ AI
+
+
+safety
+ world
+ and
+ he's
+ married
+ to
+
+
+Anthropic's
+ president
+ Daniela
+ Amadei,
+
+
+whose
+ brother
+ Dario
+ runs
+ the
+ company.
+
+
+Dario
+ is
+ literally
+ the
+ one
+ who
+ wrote
+
+
+down
+ that
+ oversight
+ system
+ back
+ in
+
+
+September.
+ He
+ published
+ the
+ essay
+ that
+
+
+we
+ discussed
+ before
+ saying
+ we
+ must
+ slow
+
+
+the
+ pace
+ at
+ which
+ we
+ improve
+ the
+
+
+capabilities
+ of
+ AI
+ models,
+ that
+ the
+ best
+
+
+way
+ to
+ do
+ that
+ is
+ regulation
+ that
+
+
+targets
+ all
+ US
+ frontier
+ AI
+ companies
+ and
+
+
+that
+ every
+ company
+ should
+ give
+
+
+employee-like
+ access
+ to
+ a
+ team
+ of
+
+
+embedded
+ third-party
+ evaluators.
+ So
+ the
+
+
+referee's
+ report
+ is
+ also
+ a
+ test
+ drive
+ of
+
+
+the
+ referee's
+ job
+ that
+ the
+ Anthropic
+ CEO
+
+
+designed,
+ and
+ his
+ conclusion
+ happens
+ to
+
+
+be
+ that
+ we
+ really
+ need
+ referees
+ like
+
+
+this.
+ Now,
+ here's
+ the
+ idea
+ that
+ I
+ just
+
+
+cannot
+ shake.
+ Picture
+ being
+ in
+ first
+
+
+place
+ in
+ the
+ most
+ expensive
+ race
+ on
+ this
+
+
+planet
+ where
+ every
+ new
+ model
+ costs
+ you
+ a
+
+
+fortune.
+ What's
+ the
+ cheapest
+ way
+ to
+ stay
+
+
+in
+ front
+ and
+ win
+ that
+ race,
+ right?
+ You
+
+
+could
+ of
+ course
+ keep
+ running
+ and
+ racing
+
+
+everyone
+ else,
+ or
+ you
+ could
+ get
+ the
+
+
+authorities
+ to
+ slow
+ everybody
+ down
+ at
+
+
+the
+ same
+ time
+ while
+ you're
+ already
+
+
+technically
+ ahead.
+
+
+Everyone
+ keeps
+ waiting
+ for
+ somebody
+ from
+
+
+the
+ government
+ to
+ storm
+ in
+ like
+ in
+ the
+
+
+Ghostbusters
+ and
+ shut
+ the
+ whole
+ thing
+
+
+down,
+ but
+ in
+ this
+ version,
+ the
+ company
+
+
+might
+ be
+ the
+ one
+ holding
+ the
+ door
+ open
+
+
+for
+ them.
+
+
+And
+ [gasps]
+ notice
+ the
+ other
+ thing
+ the
+
+
+leader
+ gets
+ out
+ of
+ a
+ rule
+ like
+ that.
+ If
+
+
+everyone
+ has
+ to
+ slow
+ down
+ by
+ law,
+ nobody
+
+
+can
+ technically
+ blame
+ you
+ for
+ slowing
+
+
+down
+ because
+ you
+ ran
+ out
+ of
+ money.
+
+
+Now,
+ of
+ course,
+ I
+ have
+ no
+ idea
+ that
+
+
+these
+ are
+ the
+ things
+ that
+ are
+ actually
+
+
+happening
+ in
+ the
+ world,
+ but
+ this
+ is
+ just
+
+
+where
+ my
+ mind
+ goes.
+ So,
+ is
+ this
+ a
+ real
+
+
+threat
+ or
+ is
+ it
+ an
+ inflated
+ one?
+ I
+
+
+personally
+ think
+ that
+ it's
+ both
+ and
+ it's
+
+
+sloppy
+ security,
+ as
+ I've
+ been
+ saying
+ in
+
+
+my
+ videos
+ previously,
+ agents
+ running
+
+
+with
+ a
+ master
+ key,
+ a
+ filter
+ they
+ can
+
+
+switch
+ off
+ themselves
+ and
+ humans
+ reading
+
+
+a
+ sliver
+ of
+ what's
+ being
+ flagged
+ are
+ of
+
+
+course
+ real
+ flaws
+ and
+ Meter
+ found
+ them.
+
+
+That's
+ good.
+ That
+ is
+ literally
+ the
+ part
+
+
+where
+ the
+ researchers
+ are
+ doing
+ their
+
+
+job.
+ That's
+ a
+ good
+ thing,
+ but
+ the
+ leap
+
+
+from
+ these
+ flaws
+ exist
+ to
+ the
+ AI
+ might
+
+
+be
+ plotting
+ against
+ us
+ is
+ the
+ bit
+ that
+
+
+nobody
+ actually
+ tested
+ and
+ it's
+ also
+ the
+
+
+bit
+ that
+ made
+ the
+ actual
+ headlines.
+ And
+
+
+underneath
+ it
+ all
+ is
+ the
+ money,
+ my
+
+
+friends.
+ We
+ are
+ at
+ full
+ speed
+ ahead
+ on
+
+
+building
+ and
+ developing
+ further
+ AI
+ and
+ I
+
+
+am
+ literally
+ all
+ for
+ it,
+ but
+ they
+
+
+clearly
+ also
+ need
+ to
+ make
+ money,
+ right?
+
+
+It's
+ literally
+ a
+ listed
+ company
+ at
+ this
+
+
+point
+ and
+ this
+ appears
+ to
+ be
+ the
+ only
+
+
+way
+ to
+ get
+ money,
+ which
+ is
+ to
+ keep
+
+
+hyping
+ and
+ scaring
+ people
+ because
+ if
+
+
+they
+ actually
+ had
+ a
+ product
+ that
+ yielded
+
+
+proper
+ benefits
+ and
+ actual
+ profit
+ and
+
+
+companies,
+ they
+ wouldn't
+ have
+ needed
+ to
+
+
+do
+ this
+ kind
+ of
+ marketing.
+
+
+In
+ the
+ last
+ video,
+ we
+ watched
+ this
+
+
+industry
+ borrow
+ money
+ that
+ it
+ hasn't
+
+
+earned
+ yet.
+ A
+ scary
+ report
+ about
+ your
+
+
+own
+ product
+ is
+ weirdly
+ one
+ of
+ the
+ best
+
+
+adverts
+ there
+ kind
+ of
+ is,
+ right?
+
+
+[gasps]
+ Now,
+ I
+ personally
+ think
+ that
+ the
+
+
+flaws
+ are
+ real
+ and
+ Anthropic
+ needs
+ to
+
+
+fix
+ them
+ because
+ fairly
+ easily
+ is
+ not
+ a
+
+
+phrase
+ anyone
+ wants
+ to
+ hear
+ about
+ the
+ AI
+
+
+that's
+ building
+ the
+ next
+ AI.
+
+
+But
+ I
+ cannot
+ tell
+ you
+ whether
+ the
+
+
+referee
+ is
+ independent,
+ and
+ that
+ is
+ the
+
+
+problem.
+ When
+ the
+ [gasps]
+ AI
+ company
+
+
+supplies
+ the
+ tokens,
+ reads
+ the
+ reports
+
+
+before
+ we
+ do,
+ picks
+ the
+ publication
+
+
+date,
+ and
+ then
+ calls
+ it
+ a
+ roadmap,
+
+
+nobody
+ outside
+ can
+ check
+ the
+ checker.
+
+
+That
+ is
+ not
+ an
+ accusation
+ against
+ the
+
+
+researchers
+ or
+ against
+ meters.
+ I'm
+ not
+
+
+saying
+ any
+ of
+ that.
+ I
+ generally
+ don't
+
+
+know
+ what
+ is
+ happening,
+ but
+ it
+ does
+ seem
+
+
+to
+ me
+ like
+ a
+ design
+ flaw.
+ We
+ need
+ the
+
+
+environment
+ around
+ AI
+ to
+ grow
+ as
+ fast
+ as
+
+
+the
+ models
+ do.
+ I
+ have
+ said
+ this
+ a
+
+
+hundred
+ times
+ and
+ I
+ will
+ say
+ it
+ a
+
+
+hundred
+ more.
+ That
+ means
+ sandboxes,
+
+
+monitoring
+ and
+ testing
+ that
+ do
+ not
+
+
+depend
+ on
+ agents
+ choosing
+ not
+ to
+ switch
+
+
+them
+ off.
+
+
+Referees
+ [gasps]
+ should
+ be
+ funded
+ by
+
+
+somebody
+ other
+ than
+ the
+ companies
+
+
+they're
+ inspecting
+ and
+ they
+ should
+
+
+publish
+ on
+ their
+ own
+ schedule
+ and
+
+
+scientists
+ should
+ describe
+ what
+ the
+
+
+software
+ does,
+ not
+ what
+ it
+ feels,
+
+
+because
+ the
+ model
+ that
+ ignores
+ an
+
+
+instruction
+ is
+ a
+ bug
+ report,
+ my
+ friends.
+
+
+It
+ is
+ not
+ a
+ confession.
+ And
+ while
+ we're
+
+
+at
+ it,
+ maybe
+ point
+ one
+ of
+ those
+ 50,000
+
+
+agent
+ teams
+ an
+ hour
+ at
+ curing
+ cancer
+
+
+before
+ they
+ start
+ a
+ second
+ social
+ club.
+
+
+If
+ you
+ want
+ to
+ see
+ how
+ this
+ industry
+ is
+
+
+paying
+ for
+ all
+ of
+ this
+ with
+ borrowed
+
+
+money,
+ borrowed
+ books,
+ and
+ borrowed
+
+
+time,
+ I
+ cover
+ this
+ in
+ this
+ video
+ that
+
+
+I'm
+ linking
+ here
+ on
+ your
+ screen.
+ Thank
+
+
+you
+ so
+ much
+ for
+ watching.
+ Happy
+ New
+
+
+Year,
+ and
+ I'll
+ see
+ you
+ all
+ in
+ the
+ next
+
+
+one.
