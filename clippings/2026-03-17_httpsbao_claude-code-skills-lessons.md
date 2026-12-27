@@ -27,31 +27,16 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-17
-
-Translated on 2026-03-17
-
-# 构建 Claude Code 的经验：我们如何使用 Skills
-
-原文：
-
-Lessons from Building Claude Code: How We Use Skills
+原文：[Lessons from Building Claude Code: How We Use Skills](https://x.com/trq212/status/2033949937936085378)
 
 作者：
 
 Thariq
 
-# 构建 Claude Code 的经验：我们如何使用 Skills
+![构建 Claude Code 的经验：我们如何使用 Skills](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-001-HDl2jn9a0AAZkyz.jpg)
 
 作者：Thariq Shihipar
-
-原文：Lessons from Building Claude Code: How We Use Skills
+原文：[Lessons from Building Claude Code: How We Use Skills](https://x.com/trq212/status/2033949937936085378)
 
 > 译者导读
 > 本文作者 Thariq Shihipar（@trq212）是 Anthropic 的 Claude Code 团队工程师，也是 Skills 功能的核心推动者之一。在加入 Anthropic 之前，他在 MIT Media Lab 读研期间联合创建了开源学术发布平台 PubPub，后来参加了 Y Combinator（W20 批次）。他在 X 上经常分享 Claude Code 的一手使用经验和新功能动态。
@@ -66,17 +51,19 @@ Skills 已经成为 Claude Code 中使用最广泛的扩展点（extension point
 
 ## 什么是 Skills？
 
-如果你还不了解 Skills，建议先看看我们的文档或最新的 Skilljar 上关于 Agent Skills 的课程，本文假设你已经对 Skills 有了基本的了解。
+如果你还不了解 Skills，建议先看看[我们的文档](https://code.claude.com/docs/en/skills)或最新的 [Skilljar 上关于 Agent Skills 的课程](https://anthropic.skilljar.com/introduction-to-agent-skills)，本文假设你已经对 Skills 有了基本的了解。
 
 我们经常听到一个误解，认为 Skills“只不过是 markdown 文件”。但 Skills 最有意思的地方恰恰在于它们不只是文本文件——它们是文件夹，可以包含脚本、资源文件、数据等等，智能体可以发现、探索和使用这些内容。
 
-在 Claude Code 中，Skills 还拥有丰富的配置选项，包括注册动态钩子（hooks）。
+在 Claude Code 中，Skills 还拥有[丰富的配置选项](https://code.claude.com/docs/en/skills#frontmatter-reference)，包括注册动态钩子（hooks）。
 
 我们发现，Claude Code 中最有意思的那些 Skills，往往就是创造性地利用了这些配置选项和文件夹结构。
 
 # Skills 的类型
 
 在梳理了我们所有的 Skills 之后，我们注意到它们大致可以归为几个反复出现的类别。最好的 Skills 清晰地落在某一个类别里；让人困惑的 Skills 往往横跨了好几个。这不是一份终极清单，但如果你想检查团队里是否还缺了什么类型的 Skills，这是一个很好的思路。
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-002-HDlvMmubEAIzF-N.jpg)
 
 ## 1. 库与 API 参考
 
@@ -190,21 +177,27 @@ cost-investigation — “我们的存储/出口带宽费用为什么突然涨�
 
 # 编写 Skills 的技巧
 
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-003-HDoKg58bEAAL1bw.jpg)
+
 确定了要做什么 Skill 之后，怎么写呢？以下是我们总结的一些最佳实践和技巧。
 
-我们最近还发布了 Skill Creator，让在 Claude Code 中创建 Skills 变得更加简单。
+我们最近还发布了 [Skill Creator](https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills)，让在 Claude Code 中创建 Skills 变得更加简单。
 
 ## 不要说显而易见的事
 
 Claude Code 对你的代码库已经非常了解，Claude 本身对编程也很在行，包括很多默认的观点。如果你发布的 Skill 主要是提供知识，那就把重点放在能打破 Claude 常规思维模式的信息上。
 
-frontend design 这个 Skill 就是一个很好的例子——它是 Anthropic 的一位工程师通过与用户反复迭代、改进 Claude 的设计品味而构建的，专门避免那些典型的套路，比如 Inter 字体和紫色渐变。
+[frontend design 这个 Skill](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) 就是一个很好的例子——它是 Anthropic 的一位工程师通过与用户反复迭代、改进 Claude 的设计品味而构建的，专门避免那些典型的套路，比如 Inter 字体和紫色渐变。
 
 ## 建一个踩坑点章节
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-004-HDlwEG1bEAUdmcV.jpg)
 
 任何 Skill 中信息量最大的部分就是踩坑点章节。这些章节应该根据 Claude 在使用你的 Skill 时遇到的常见失败点逐步积累起来。理想情况下，你会持续更新 Skill 来记录这些踩坑点。
 
 ## 利用文件系统与渐进式披露
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-005-HDlwhSjbEAIJSc9.jpg)
 
 就像前面说的，Skill 是一个文件夹，不只是一个 markdown 文件。你应该把整个文件系统当作上下文工程（Context Engineering）和渐进式披露（progressive disclosure）的工具。告诉 Claude 你的 Skill 里有哪些文件，它会在合适的时候去读取它们。【注：上下文工程（Context Engineering）是 2025 年由 Andrej Karpathy 等人提出并广泛传播的概念，指的是精心设计和管理输入给大语言模型的上下文信息，以最大化模型的输出质量。渐进式披露（progressive disclosure）借用了 UI 设计中的概念，意思是不一次性把所有信息塞给模型，而是让它在需要时再去读取，从而节省上下文窗口空间。】
 
@@ -218,7 +211,11 @@ frontend design 这个 Skill 就是一个很好的例子——它是 Anthropic �
 
 Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强，你需要注意不要把指令写得太具体。给 Claude 它需要的信息，但留给它适应具体情况的灵活性。例如：
 
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-006-HDlwurvbEAM5ZNu.jpg)
+
 ## 考虑好初始设置
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-007-HDlw1mYbEAY-Bul.jpg)
 
 有些 Skills 可能需要用户提供上下文来完成初始设置。例如，如果你做了一个把站会内容发到 Slack 的 Skill，你可能希望 Claude 先问用户要发到哪个 Slack 频道。
 
@@ -230,7 +227,11 @@ Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强�
 
 当 Claude Code 启动一个会话时，它会构建一份所有可用 Skills 及其描述的清单。Claude 通过扫描这份清单来判断“这个请求有没有对应的 Skill？”所以 description 字段不是摘要——它描述的是何时该触发这个 Skill。【注：这条建议经常被忽略。很多人写 description 时会写“这个 Skill 做什么”，但 Claude 需要的是“什么情况下该用这个 Skill”。好的 description 读起来更像 if-then 条件，而不是功能说明。】
 
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-008-HDlw5ULbEAQOqtJ.jpg)
+
 ## 记忆与数据存储
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-009-HDoImh1bEAU-mMI.jpg)
 
 有些 Skills 可以通过在内部存储数据来实现某种形式的记忆。你可以用最简单的方式——一个只追加写入的文本日志文件或 JSON 文件，也可以用更复杂的方式——比如 SQLite 数据库。
 
@@ -244,7 +245,11 @@ Claude 通常会努力遵循你的指令，而由于 Skills 的复用性很强�
 
 例如，在你的数据科学 Skill 中，你可以放一组从事件源获取数据的函数库。为了让 Claude 做更复杂的分析，你可以提供一组辅助函数，像这样：
 
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-010-HDlxbtkbkAAOse7.jpg)
+
 Claude 就可以即时生成脚本来组合这些功能，完成更高级的分析——比如回答“周二发生了什么？”这样的问题。
+
+![](https://s.baoyu.io/imgs/2026-03-17/trq212-2033949937936085378/img-011-HDlxfEIb0AA2E7l.jpg)
 
 ## 按需钩子
 
@@ -264,7 +269,7 @@ Skills 最大的好处之一就是你可以把它们分享给团队的其他人�
 
 把 Skills 提交到你的代码仓库中（放在 ./.claude/skills 下）
 
-做成插件，搭建一个 Claude Code 插件市场（Plugin Marketplace），让用户可以上传和安装插件（详见文档）
+做成插件，搭建一个 Claude Code 插件市场（Plugin Marketplace），让用户可以上传和安装插件（详见[文档](https://code.claude.com/docs/en/plugin-marketplaces)）
 
 对于在较少代码仓库上协作的小团队，把 Skills 提交到仓库中就够用了。但每个提交进去的 Skill 都会给模型的上下文增加一点负担。随着规模扩大，内部插件市场可以让你分发 Skills，同时让团队成员自己决定安装哪些。
 
@@ -284,7 +289,7 @@ Skills 最大的好处之一就是你可以把它们分享给团队的其他人�
 
 ## 衡量 Skills 的效果
 
-为了了解一个 Skill 的表现，我们使用了一个 PreToolUse 钩子来在公司内部记录 Skill 的使用情况（示例代码在这里）。这样我们就能发现哪些 Skills 很受欢迎，或者哪些触发频率低于预期。
+为了了解一个 Skill 的表现，我们使用了一个 PreToolUse 钩子来在公司内部记录 Skill 的使用情况（[示例代码在这里](https://gist.github.com/ThariqS/24defad423d701746e23dc19aace4de5)）。这样我们就能发现哪些 Skills 很受欢迎，或者哪些触发频率低于预期。
 
 # 结语
 
@@ -293,9 +298,3 @@ Skills 是 AI 智能体（AI Agent）极其强大且灵活的工具，但这一�
 与其把这篇文章当作权威指南，不如把它看作我们实践中验证过有效的一堆实用技巧合集。理解 Skills 最好的方式就是动手开始做、不断试验、看看什么对你管用。我们大多数 Skills 一开始就是几行文字加一个踩坑点，后来因为大家不断补充 Claude 遇到的新边界情况，才慢慢变好的。
 
 希望这篇文章对你有帮助，如果有任何问题欢迎告诉我。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

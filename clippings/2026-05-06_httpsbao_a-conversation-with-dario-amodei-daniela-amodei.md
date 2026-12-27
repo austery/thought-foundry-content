@@ -28,19 +28,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-06
-
-# Anthropic 兄妹 Dario Amodei 和 Daniela Amodei 最新对话：Claude 为什么一直限速？
-
 作者：
 
 宝玉
+
+![Anthropic 兄妹 Dario Amodei 和 Daniela Amodei 最新对话：Claude 为什么一直限速？](https://s.baoyu.io/imgs/2026-05-06/cover.png)
 
 在 5 月 6 日的 Code with Claude 旧金山场上，Anthropic 兄妹 Dario Amodei 和 Daniela Amodei 一起坐到了台上。这是 Anthropic 第二届开发者大会，同一天，Anthropic 刚刚宣布与 SpaceX 签下 Colossus 1 数据中心的全部算力（超过 300 MW、22 万张 NVIDIA GPU）。
 
@@ -48,7 +40,9 @@ Published on 2026-05-06
 
 下面是这场约半小时对话的整理，原视频来自 Anthropic 官方 Code with Claude 系列。
 
-原始视频：https://www.youtube.com/watch?v=7xco5Qd2Oo8
+![](https://s.baoyu.io/imgs/2026-05-06/cover.jpg)
+
+原始视频：[https://www.youtube.com/watch?v=7xco5Qd2Oo8](https://www.youtube.com/watch?v=7xco5Qd2Oo8)
 
 ## 要点速览
 
@@ -64,14 +58,15 @@ Published on 2026-05-06
 
 六，Dario 最期待未来六个月的能力变化，是组织级 AI。AI 不再只是替一个人做完很多人的事，而是在一群人组成的组织里把这件事重复做很多次。
 
+![指数曲线上的 Anthropic 核心信号](https://s.baoyu.io/imgs/2026-05-06/01-infographic-core-signals.png)
+
 ## 【1】80 倍的年化增速，是什么体感
 
 Ami 一开场就抛出了个灵魂拷问：你们俩是真正切身感受这条指数曲线的人，这种增长是什么感觉？
 
 Daniela 接话先用了一个公司内部的梗。Anthropic 的 Slack 里有一个“过山车”的表情包，斜率突然垂直拉起来的那种。她说自己和 Dario 像分别坐在车头和车尾，“看你坐哪头，得到的鞭甩感不一样”。她接着补了一句让台下笑出声的话：
 
-> 我们是有点不太确定，开过山车的那个操作员，是不是一个心智状态可疑的、暑假来打工的 15 岁小孩。
-> （“We're not totally sure that the operator of the roller coaster isn't like a 15 year old who's doing a summer job of like questionable level of sound mind.”）
+> 我们是有点不太确定，开过山车的那个操作员，是不是一个心智状态可疑的、暑假来打工的 15 岁小孩。 （“We're not totally sure that the operator of the roller coaster isn't like a 15 year old who's doing a summer job of like questionable level of sound mind.”）
 
 Dario 的回答更“理科”。他说自己和几位联合创始人十多年前就是通过 scaling laws（规模化定律，即模型能力随训练算力呈可预测的增长）写下了这条曲线，预测过“先花 1000 美元一个月，然后 1 万、10 万，一直到几千亿，模型在这个任务和那个任务上会做到什么程度”。所以从纸面上看，眼前发生的一切其实是预测之内。
 
@@ -79,8 +74,7 @@ Dario 的回答更“理科”。他说自己和几位联合创始人十多年�
 
 但他说，把曲线写在纸上和亲眼看见这条曲线变成现实，是两回事。他用了《星际穿越》里那个著名的场景做类比：飞船降落在一个靠近黑洞的星球，星球上的浪有 2000 英尺高。
 
-> 我以前是物理学家，广义相对论里物质能被剪切到什么程度，公式我都懂。但你真的在人类尺度上看见这一幕，是另一种深层的、令人不安的怪。Anthropic 内部每一年都是这种感觉。
-> （“I was a physicist, I know the math, the general relativity, how much things can be sheared. But actually seeing it on human scale, there's something deeply, it's kind of deeply strange and unsettling about seeing it actually happen.”）
+> 我以前是物理学家，广义相对论里物质能被剪切到什么程度，公式我都懂。但你真的在人类尺度上看见这一幕，是另一种深层的、令人不安的怪。Anthropic 内部每一年都是这种感觉。 （“I was a physicist, I know the math, the general relativity, how much things can be sheared. But actually seeing it on human scale, there's something deeply, it's kind of deeply strange and unsettling about seeing it actually happen.”）
 
 Dario 接着把“指数曲线”具象化到了三个数字上。
 
@@ -92,15 +86,15 @@ Dario 接着把“指数曲线”具象化到了三个数字上。
 
 第三，这就是为什么 Anthropic 一直在限速。Dario 用了“道歉式”的语气：
 
-> 80 倍太疯狂了，是真的扛不住，我希望它能回到正常一点的数字，比如就 10 倍。
-> （“I hope the 80x growth doesn't continue 'cause that's just crazy and it's too hard to handle. I hope for some more normal numbers, a mere 10x.”）
+> 80 倍太疯狂了，是真的扛不住，我希望它能回到正常一点的数字，比如就 10 倍。 （“I hope the 80x growth doesn't continue 'cause that's just crazy and it's too hard to handle. I hope for some more normal numbers, a mere 10x.”）
 
 他随后把话题接到了今天的另一条新闻：
 
-> 你们今天看到 SpaceX 的算力交易了，我们在尽全力把更多算力拿到手，会在我们能力允许的范围内尽快传递给你们。
-> （“As you saw today with the SpaceX compute deal, we're working as quickly as possible to provide more compute than we have in the past.”）
+> 你们今天看到 SpaceX 的算力交易了，我们在尽全力把更多算力拿到手，会在我们能力允许的范围内尽快传递给你们。 （“As you saw today with the SpaceX compute deal, we're working as quickly as possible to provide more compute than we have in the past.”）
 
 > 注： Anthropic 在 5 月 6 日同步公布的新闻是，与 SpaceX 签订协议，使用 Colossus 1 数据中心（位于田纳西州孟菲斯，原属 Elon Musk 旗下的 xAI）的全部算力，“一个月内”上线超过 300 MW、22 万张以上 NVIDIA GPU。Anthropic 的其他算力交易包括：与 Amazon 高达 5 GW 的协议（其中近 1 GW 在 2026 年底前上线）、与 Google + Broadcom 的 5 GW 协议（2027 年开始上线）、与 Microsoft + NVIDIA 的 300 亿美元 Azure 算力战略合作。Musk 此前曾多次公开批评 Anthropic 和 Dario，但在 5 月 6 日同步发推称，自己上周和 Anthropic 高层接触后“留下了好印象”。这桩交易公告本身就是这场访谈“算力是真实瓶颈”叙事的最直接背书。
+
+![80 倍增长打穿 10 倍算力规划](https://s.baoyu.io/imgs/2026-05-06/02-infographic-80x-compute-whiplash.png)
 
 ## 【2】为什么 Anthropic 把开发者放在用户金字塔最上面
 
@@ -112,8 +106,7 @@ Daniela 说得很直接：在很多意义上，开发者就是 Claude 最重要�
 
 其次，开发者社区给的反馈是真诚的。做过产品的人都明白这有多稀缺：
 
-> 你做出一个产品，看几个数字觉得“还不错”，但开发者社区跟你互动的那种实在感，完全是两码事。
-> （“You build a product and you're like I see some numbers like those are nice but...the genuineness with which the developer community I think engages with us is something that is so special.”）
+> 你做出一个产品，看几个数字觉得“还不错”，但开发者社区跟你互动的那种实在感，完全是两码事。 （“You build a product and you're like I see some numbers like those are nice but...the genuineness with which the developer community I think engages with us is something that is so special.”）
 
 最后，Anthropic 从第一天起就“主要为开发者和企业”做产品，Daniela 觉得这在 AI 圈里其实不太常见。
 
@@ -129,8 +122,7 @@ Dario 接着把“开发者”这条线引向一个具体赌局。他说大约�
 
 Dario 当时的回答是 2026 年。如今还剩七八个月。台下笑了。Dario 半开玩笑半认真地补充：
 
-> 在指数曲线上，七八个月已经是一辈子了。
-> （“That's eternity on the exponential.”）
+> 在指数曲线上，七八个月已经是一辈子了。 （“That's eternity on the exponential.”）
 
 他透了个底：已经出现两人估值 10 亿美元、用 AI 起家的公司，也出现单人估值数亿美元的案例，但严格意义上“一个人 10 亿美元”还没兑现。在他看来，这件事真正的含义不是“省人工成本”，而是单个有想法的个体或极小团队，第一次有可能用几年才能积累起来的资源量级，去做出他们想象中的事。
 
@@ -138,21 +130,21 @@ Dario 当时的回答是 2026 年。如今还剩七八个月。台下笑了。Da
 
 > 注： Mike Krieger 是 Instagram 联合创始人，2024 年加入 Anthropic 任首席产品官，2026 年 1 月转去新成立的 Anthropic Labs 担任技术员，专注实验性产品孵化（最有名的当下项目就是后文提到的 Mythos），由 Ami Vora 接任 CPO。Dario 在那场对话里给出的概率是“70%-80% 会发生”。这场赌局的终点是 2026 年 12 月 31 日。不过他没有给出“两人公司十亿美元”的具体案例名称，这个说法目前无法独立验证。
 
+![一人十亿美元公司的赌局](https://s.baoyu.io/imgs/2026-05-06/03-infographic-tiny-team-billion-dollar.png)
+
 ## 【4】单 Agent 走向多 Agent，下一个瓶颈是验证
 
 Ami 顺势问 Dario，开发者使用 Claude 的方式接下来会怎么变。Dario 给出几条相互咬合的趋势。
 
 第一条，从单 Agent 走向多 Agent。一个开发者手上不再是一个 Claude，而是一群 Claude，可能还构成层级关系，上层 Claude 把任务再分包给下层 Claude。Dario 用了一个他经常用的比喻：
 
-> 我们正在朝“数据中心里的天才之国”走。现在还在“一屋子聪明人”这个阶段，正在往上爬。
-> （“We're gradually making our way to the country of geniuses in the data center. We're starting with a team of smart people in a room or something.”）
+> 我们正在朝“数据中心里的天才之国”走。现在还在“一屋子聪明人”这个阶段，正在往上爬。 （“We're gradually making our way to the country of geniuses in the data center. We're starting with a team of smart people in a room or something.”）
 
 第二条，Claude Code 目前主要在帮“个人”提效，但 Anthropic 越来越多在思考“整个团队、整个组织”的提效，让一群人加上一群 Claude 的整体产出超过简单相加。
 
 第三条，也是 Dario 反复强调的：要看 Amdahl's law（阿姆达尔定律）。当某一段被加速到极限时，瓶颈会跳到没被加速的那一段。
 
-> 你提到 PR 数量，如果你在一个组织里，能写 3-4 倍的 PR，你会立刻意识到，原来还有一堆别的东西在拖着你。如果只把这一段跑得飞快，其他没跟上，反而会出事。
-> （“If you're living in a world where you can, within an organization, write three or four times as many PRs as you could previously, you start to understand there are all these other things that are holding you back or that will go wrong if you speed up just that and not everything else.”）
+> 你提到 PR 数量，如果你在一个组织里，能写 3-4 倍的 PR，你会立刻意识到，原来还有一堆别的东西在拖着你。如果只把这一段跑得飞快，其他没跟上，反而会出事。 （“If you're living in a world where you can, within an organization, write three or four times as many PRs as you could previously, you start to understand there are all these other things that are holding you back or that will go wrong if you speed up just that and not everything else.”）
 
 他点出这些“其他东西”具体是什么：安全、验证、code review、设计质量。Anthropic 接下来要做的，不是单点再提速，而是把这一整圈瓶颈一起抬起来，让加速能“平稳、可靠地”释放出来。
 
@@ -170,12 +162,13 @@ Dario 的回答有两层。
 
 但软件工程里还有一大块东西不可验证：
 
-> 这段代码“真的对吗”？能不能找到错误？有没有安全问题？这些就没那么容易验证了。
-> （“Is this thing really right? Can we find errors? Are there security issues? Not quite as verifiable.”）
+> 这段代码“真的对吗”？能不能找到错误？有没有安全问题？这些就没那么容易验证了。 （“Is this thing really right? Can we find errors? Are there security issues? Not quite as verifiable.”）
 
 这里面的道理很直接：训练效率取决于验证的容易程度。代码能跑测试，对错一目了然，所以训练进步快；安全分析和设计判断没有这种自动验证机制，进步就慢。一旦 Anthropic 在这些“半主观”任务的训练上取得突破，受益的就不只是软件工程，写作、科研等领域也会跟着受益。
 
 他用 Amdahl 定律重新概括了这件事：在软件工程内部，那些“软的、主观的”能力，因为是当前的瓶颈段，反而会变得不成比例地重要。
+
+![Amdahl 定律下的验证瓶颈](https://s.baoyu.io/imgs/2026-05-06/04-infographic-amdahl-verification-bottleneck.png)
 
 ## 【6】使命：在快速发布和负责任发布之间走钢丝
 
@@ -199,6 +192,8 @@ Daniela 说，Anthropic 想做的事，是把这两端“等量齐观”地处�
 
 > 注： Claude Mythos Preview 是 Anthropic 2026 年 4 月发布的预览版模型，在网络安全任务上展现了跨代能力，在多个主流操作系统和浏览器中发现了大量零日漏洞。Project Glasswing 是配套的防御安全联盟，联合数十家关键基础设施组织使用 Mythos 扫描和修复漏洞。正因为这些安全风险，Mythos 被限制在极小范围内发布。转录稿中的“Glassman”疑为“Glasswing”的语音识别错误。
 
+![光与影并举的发布取舍](https://s.baoyu.io/imgs/2026-05-06/05-infographic-light-and-shade.png)
+
 ## 【7】指数曲线下的产品观：为 AI 做产品 vs. 用 AI 做产品
 
 谈到产品，Daniela 先调侃了一下 Ami。她说“你刚刚说我和 Dario 在产品上'leaned in a lot'，翻译成人话就是：你俩天天插手我业务，能不能让我安静干活”。
@@ -215,8 +210,7 @@ Dario 接着把这个话题拆得更具体。他说有两件事要分开来看�
 
 他给了一个亲历的例子：
 
-> 我们 2022 年其实试过类似 Claude Code 的东西。当时挺挫败的，理念是对的，但模型太傻，根本榨不出价值。我从 2015 年开始就在训练这些模型，他们是真的，是真的傻。
-> （“If we had tried to do Claude Code in 2022, it wouldn't have worked because the models wouldn't have been strong enough...I've been training these models since 2015. They were really dumb.”）
+> 我们 2022 年其实试过类似 Claude Code 的东西。当时挺挫败的，理念是对的，但模型太傻，根本榨不出价值。我从 2015 年开始就在训练这些模型，他们是真的，是真的傻。 （“If we had tried to do Claude Code in 2022, it wouldn't have worked because the models wouldn't have been strong enough...I've been training these models since 2015. They were really dumb.”）
 
 第二，AI 时代里，产品的饱和点是被模型变得太强而推到的。Dario 说 chatbot 形态已经接近饱和，市场仍然很大，但模型继续变聪明，对 chatbot 形态的边际增益已经不明显。今天每一档新能力，更多体现在 Claude Code 这种 agentic（智能体）形态上。
 
@@ -224,8 +218,7 @@ Dario 接着把这个话题拆得更具体。他说有两件事要分开来看�
 
 第四（也是回到 Amdahl 定律），用 AI 做产品时，他在公司内部观察到一个现象：发布速度被加速了 2 倍、4 倍、5 倍，但接下来“系统性的债”开始浮现。
 
-> 用 AI 加速发布，是真的可以做到一年前做不到的产能；但你也会以惊人的速度积累技术债。然后你被迫问：能不能也用 AI 来还这些债，或者至少帮我们盯住债是什么？再然后你会发现，团队不得不用一种完全不同的方式协作。这些事每个月都会冒出新的认知。
-> （“It's possible to accumulate an extraordinary amount of internal technical debt when you ship that fast. And so then you have to say, well, can we also use the AI models to undo that technical debt or keep track of what it is that we're doing?”）
+> 用 AI 加速发布，是真的可以做到一年前做不到的产能；但你也会以惊人的速度积累技术债。然后你被迫问：能不能也用 AI 来还这些债，或者至少帮我们盯住债是什么？再然后你会发现，团队不得不用一种完全不同的方式协作。这些事每个月都会冒出新的认知。 （“It's possible to accumulate an extraordinary amount of internal technical debt when you ship that fast. And so then you have to say, well, can we also use the AI models to undo that technical debt or keep track of what it is that we're doing?”）
 
 也因此，AI 时代不只是发布节奏更快，“连'你怎么做事'本身都被迫高频升级”。
 
@@ -237,10 +230,11 @@ Ami 让 Dario 用一句话回答：未来六个月，模型能力上最让你兴
 
 Dario 给了个跨维度的答案：从“个人级 AI”跃迁到“组织级 AI”。
 
-> 让我兴奋的是这个想法：AI 不只是替一个老板做完很多人的事，而是 AI 在一群人组成的组织里，把很多人的事重复做很多次。
-> （“AI is not just doing the work of many people working for one person, but that it does the work of many people many times over by operating within an organization of humans.”）
+> 让我兴奋的是这个想法：AI 不只是替一个老板做完很多人的事，而是 AI 在一群人组成的组织里，把很多人的事重复做很多次。 （“AI is not just doing the work of many people working for one person, but that it does the work of many people many times over by operating within an organization of humans.”）
 
 他把这条线索和“一个人 10 亿美元公司”的赌局连了起来：那个赌局可能反而被低估了。真正会发生的更可能是“一群人加上 AI，把以前几百几千人的工作做完”，而不是“一个人独立创业撑起一个 10 亿”。
+
+![从个人级 AI 到组织级 AI](https://s.baoyu.io/imgs/2026-05-06/06-infographic-organization-ai.png)
 
 ## 【9】最打动他们的 Claude 用例
 
@@ -297,9 +291,3 @@ Dario 关于 Amdahl 定律的反复引用，是整场对话的关键分析框架
 至于“一人 10 亿美元公司”的赌局，距离 2026 年结束还有七八个月。Dario 在台上已经在修正它：真正的命题可能是“一群人加上 AI 干以前几百人的活”。如果这个修正是对的，“一人独角兽”反而会成为这个故事里相对没意思的一部分。
 
 原视频来源：Anthropic Code with Claude 旧金山场，2026 年 5 月 6 日，“A conversation with Dario Amodei & Daniela Amodei”。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

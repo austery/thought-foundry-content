@@ -28,25 +28,19 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-04
-
-# 陶哲轩最新演讲：AI 不是来抢数学家蛋糕的，是来把蛋糕做大的
-
 作者：
 
 宝玉
+
+![陶哲轩最新演讲：AI 不是来抢数学家蛋糕的，是来把蛋糕做大的](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/cover.png)
 
 陶哲轩办公室有 6 块黑板，他说绝不放弃。但他刚带 50 个人用 AI 和代码解决了 2200 万道数学题。
 
 这位 Fields 奖得主在 2026 年 2 月的 SAIR 基金会“AI for Science: Kickoff 2026”活动上，用 17 分钟讲了一件事：数学这个几百年没变过工作方式的领域，正在被新技术撬动。 而撬动它的关键，不是 AI 本身，而是一个大多数人没听说过的东西。
 
-原始视频链接：https://www.youtube.com/watch?v=mS9Lr43cIB4
+![](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/ytcover.jpg)
+
+![陶哲轩在 SAIR 基金会演讲现场](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-title.png) 原始视频链接：[https://www.youtube.com/watch?v=mS9Lr43cIB4](https://www.youtube.com/watch?v=mS9Lr43cIB4)
 
 要点速览：
 
@@ -68,8 +62,9 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 陶哲轩在演讲开头展示了一本 1826 年 Cauchy 写的数学教科书。
 
-> 除了是用法语写的、不是用现代排版工具排的，跟我们今天给研究生用的几乎一模一样。
-> （“Other than it's in French rather than English and it's not typeset using a modern computer language... it's completely usable today.”）
+![1826 年 Cauchy 的教科书与《Do Not Erase》数学家黑板摄影集](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-cauchy-textbook.png)
+
+> 除了是用法语写的、不是用现代排版工具排的，跟我们今天给研究生用的几乎一模一样。 （“Other than it's in French rather than English and it's not typeset using a modern computer language... it's completely usable today.”）
 
 这种 200 年的连续性是数学的力量。勾股定理是两千多年前的成果，陶哲轩说他自己的研究中经常使用。但代价是：数学家极度保守，几乎是最不愿拥抱变化的学术群体。
 
@@ -79,12 +74,13 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 而陶哲轩自己呢？
 
-> 我办公室有 6 块黑板。我爱它们。我不会放弃的。
-> （“I have six blackboards in my own office. I love them. I will not give them up.”）
+> 我办公室有 6 块黑板。我爱它们。我不会放弃的。 （“I have six blackboards in my own office. I love them. I will not give them up.”）
 
 ## 为什么数学不能像其他科学那样搞大规模协作
 
 陶哲轩展示了一张各学科论文平均作者数的变化图。其他科学领域的协作人数在爆炸式增长，数学呢？从 1.5 人缓慢爬到了 2.5 人。
+
+![各学科论文平均作者数变化：数学远远落后](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-collaboration-chart.png)
 
 他自嘲说，不是因为数学家反社会，或者说“不只是因为反社会”。真正的原因有三个：
 
@@ -92,14 +88,15 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 第二，正确性要求极端。 如果你众包一个证明，100 份贡献里有 1 份是错的，整个证明就废了。
 
-> 如果你尝试众包一个证明，100 个贡献中有一个是错误的，就毁掉了整个证明。
-> （“If you try to crowdsource a proof and there's 100 contributions and one of them is incorrect, you destroy the whole proof.”）
+> 如果你尝试众包一个证明，100 个贡献中有一个是错误的，就毁掉了整个证明。 （“If you try to crowdsource a proof and there's 100 contributions and one of them is incorrect, you destroy the whole proof.”）
 
 第三，工作流没法扩展。 数学家的核心工作方式是两三个人站在黑板前讨论，这没法 scale 到 100 人在线协作。
 
 但其他科学已经在这样做了，而且蓬勃发展。
 
 数学是不是错过了什么？
+
+![数学协作的三大壁垒](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/01-infographic-math-collaboration-barriers.png)
 
 ## 从一次一题到一次百万题
 
@@ -111,10 +108,11 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 至于 AI？陶哲轩的措辞很有意思：
 
-> 我们发现了很多使用机器学习和 AI 的错误方式，但才刚开始从这些工具中获得一些有用的价值。
-> （“We've discovered lots of incorrect ways to use machine learning and AI, but we're just beginning to get some useful mileage out of these tools.”）
+> 我们发现了很多使用机器学习和 AI 的错误方式，但才刚开始从这些工具中获得一些有用的价值。 （“We've discovered lots of incorrect ways to use machine learning and AI, but we're just beginning to get some useful mileage out of these tools.”）
 
 而让这一切成为可能的，有一个”秘密武器”。
+
+![新技术正在改变数学的工作方式，形式验证是关键](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-new-workflows.png)
 
 ## 秘密武器：形式验证
 
@@ -126,9 +124,13 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 > 注： 目前数学形式化领域最活跃的工具是 Lean，由微软研究院开发的证明助手语言。它不仅能验证证明对不对，还能像 IDE 一样在写证明过程中实时提示哪一步出了问题。
 
+![形式验证：从信任人到信任系统](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/02-framework-formal-verification.png)
+
 ## 2200 万道代数题，50 个人，三个月
 
 陶哲轩花了最多篇幅讲这个案例：Equational Theories Project（等式理论项目）。
+
+![等式理论项目概览](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-etp-overview.png)
 
 他在 UCLA 发起了这个项目，共 50 位协作者参与。但这些人大多数他从未见过面，是通过项目才认识的；大多数也不是专业数学家，而是计算机科学家、研究生、本科生，他说甚至可能有高中生。
 
@@ -138,8 +140,7 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 单独来看，每道题可能一个代数方向的研究生花一小时就能解。但 2200 万道？
 
-> 我可没有 2200 万个研究生。
-> （“I don't have 22 million grad students.”）
+> 我可没有 2200 万个研究生。 （“I don't have 22 million grad students.”）
 
 你可以说“那就众包吧”，但谁来批改 2200 万道题？以前同类型的研究最多处理过 20 个问题。
 
@@ -153,6 +154,8 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 第一是模块化。 2200 万个问题天然地拆分成子任务，每个人可以认领一批来做。有人专写人类证明，有人专做 Lean 翻译，不需要理解项目全貌就能贡献。他类比说，”就像现代软件开发项目”。
 
+![项目的模块化协作：GitHub 上的 Lean 代码和 Zulip 上的讨论](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-etp-modularity.png)
+
 第二是有一个明确的指标。 在项目第 16 天，2200 万个蕴含关系中只剩 888 个未解决。这个数字就是所有人的目标，把它往下推。有些想法一次能消掉一大批，有些没那么成功。但不需要全局协调，每个人都在自发地把数字往下推。陶哲轩说，参与者的自发行动“看着真的很有趣”。
 
 第三，也是最关键的：形式验证打破了信任壁垒。
@@ -163,10 +166,11 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 整个项目中，虽然也用了自动化定理证明器之类的 AI 工具，但陶哲轩坦言：
 
-> 实际上起作用的是更平凡的技术，就是 GitHub 和 Zulip 这些基本的协作平台，它们简直太有用了。
-> （“Actually it was the more mundane technologies, things just like GitHub and this discussion group at Zulip. Basic collaboration platforms were just incredibly useful and essential.”）
+> 实际上起作用的是更平凡的技术，就是 GitHub 和 Zulip 这些基本的协作平台，它们简直太有用了。 （“Actually it was the more mundane technologies, things just like GitHub and this discussion group at Zulip. Basic collaboration platforms were just incredibly useful and essential.”）
 
 > 注： Zulip 是一个开源的群组讨论平台，类似 Slack 但有独特的”话题线程”功能，特别适合技术讨论。Lean 数学社区的主要交流平台就是 Zulip。
+
+![等式理论项目数据一览](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/03-infographic-equational-theories.png)
 
 ## LLM 能解奥赛题，但连乘法都会算错
 
@@ -174,20 +178,27 @@ AI 对数学最大的价值不是替代数学家攻克最难的问题，而是�
 
 LLM 越来越强大了，能解数学奥赛题，有时能回答很深的数学问题。但它们会犯错误，而且经常是非常基础的错误。陶哲轩展示了一个例子：某 LLM 被问 7×4+8×8 等于多少，算错了。被指出后道歉，然后给出了正确答案。
 
+![陶哲轩演示 LLM 连简单算术都会出错](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-llm-unreliability.png)
+
 每个数学家都试过用 LLM。结论呢？
 
-> 每个数学家最终都发现，不可靠性是一个太大的问题。
-> （“Every mathematician has tried using these and has eventually found that the unreliability is too great of an issue.”）
+> 每个数学家最终都发现，不可靠性是一个太大的问题。 （“Every mathematician has tried using these and has eventually found that the unreliability is too great of an issue.”）
 
 但如果把不可靠的 LLM 输出和一个验证器结合起来呢？让 LLM 生成数学输出，验证器检查是否正确；正确就保留，不正确就把错误信息反馈给 LLM 让它纠正。这个“生成→检验→反馈→纠正”的循环，有时候能跑通。
 
 陶哲轩正在跟 Google DeepMind 合作他们最新的工具 AlphaEvolve。这个工具不只是 LLM，底层还有遗传算法。
 
+![AlphaEvolve 的核心机制：LLM 生成 + 验证器检查 + 进化算法](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-alphaevolve-architecture.png)
+
 > 注： AlphaEvolve 是 Google DeepMind 开发的”进化式编程智能体”，结合 LLM（Gemini）的代码生成能力和进化算法，通过不断提出、测试、优化代码方案来解决数学和科学问题。2025 年 5 月公开宣布，同年 11 月陶哲轩等人在 arXiv 发表了使用 AlphaEvolve 攻克 67 个数学问题的论文。
 
 他举了一个例子：如果你有 11 个正六边形，能装进去的最小正六边形多大？以前有人类找到的最优记录，AlphaEvolve 通过让 LLM 不断尝试、获取反馈、进化代码，打破了这些记录。
 
+![AlphaEvolve 在六边形堆叠问题上打破了人类记录](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/slide-hexagon-packing.png)
+
 但这些只是测试案例。堆叠问题本质上是有限维优化，只是数学家关心的问题的一个很小的子类。陶哲轩透露，他们在无穷维优化问题上也有了新进展，但”很遗憾，暂时还不能说更多。请关注，几周后我们会发论文。”
+
+![LLM + 验证器循环](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/04-flowchart-llm-verifier-loop.png)
 
 ## 不是来抢蛋糕的，是来把蛋糕做大的
 
@@ -205,22 +216,16 @@ AI 是很好的“万能翻译器”，帮助数学家跟公众和其他学科�
 
 但要获得更高级的应用，必须依赖严格的验证。AI 单独辅助个体数学家有一定帮助，但和更广泛的协作体系结合时效果最大，它能填补协作中缺失的环节。
 
-> 我们只能在信任 AI 输出的范围内使用它，或者至少能检查它。超出这个范围就太冒险了。
-> （“We can only use the AI as far as you can trust its outputs, or at least check them. Any further and it's just too risky.”）
+> 我们只能在信任 AI 输出的范围内使用它，或者至少能检查它。超出这个范围就太冒险了。 （“We can only use the AI as far as you can trust its outputs, or at least check them. Any further and it's just too risky.”）
 
 然后他提出了一个和常见想象不同的观点。大家最容易想到的 AI 用途，是用 AI 替代数学家做他们最擅长的事，用创造性的新技术攻克难题。但有一个“正交”的用途，至少在中期内会更有生产力。
 
 数学中存在一条巨大的“中等难度问题长尾”，就像那 2200 万道代数题。人类没有人力一个个去做，但可以让 AI 先跑一遍，把简单的都解决掉，然后把真正难的上报给人类专家。
 
-> AI 不应该跟人类已经在做的工作竞争，而应该把蛋糕做大，创造出更多任务，让更多目标在经济上变得可行。
-> （“AI should be used to not compete with the pie of work that humans already do, but to enlarge the pie and create more tasks — make more objectives economically feasible.”）
+> AI 不应该跟人类已经在做的工作竞争，而应该把蛋糕做大，创造出更多任务，让更多目标在经济上变得可行。 （“AI should be used to not compete with the pie of work that humans already do, but to enlarge the pie and create more tasks — make more objectives economically feasible.”）
 
 他最后补充：这些应用都非常依赖具体场景，不是即插即用的。得知道什么时候该用、怎么用。
 
-完整演讲视频：https://www.youtube.com/watch?v=mS9Lr43cIB4
+![不是抢蛋糕，是做大蛋糕](https://s.baoyu.io/imgs/2026-03-04/terence-tao-mathematics-in-the-age-of-ai/05-infographic-enlarge-the-pie.png)
 
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整演讲视频：[https://www.youtube.com/watch?v=mS9Lr43cIB4](https://www.youtube.com/watch?v=mS9Lr43cIB4)

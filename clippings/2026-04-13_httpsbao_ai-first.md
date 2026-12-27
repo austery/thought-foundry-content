@@ -32,21 +32,15 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-13
-
-# 为什么你的"AI 优先"战略可能大错特错？
-
 作者：
 
 宝玉
 
+![为什么你的"AI 优先"战略可能大错特错？](https://s.baoyu.io/imgs/2026-04-14/ai-first/cover.png)
+
 今天刷到《Why Your”AI-First”Strategy Is Probably Wrong》这篇文章（原文翻译我放到下面）几次，说点不一样的。与其说 AI First，不如说软件工程 First。
+
+![AI First？软件工程 First！](https://s.baoyu.io/imgs/2026-04-14/01-infographic-ai-needs-engineering-foundation.png)
 
 这篇文章看着在讲 AI，底下全是软件工程。
 
@@ -76,6 +70,8 @@ AI 时代，人成了瓶颈。 PM 花几周做需求，AI 两小时就能实现�
 
 这几条里如果有做不到的，就得靠人去补。补不上，AI First 就只是一句口号。
 
+![AI First 落地五大前提](https://s.baoyu.io/imgs/2026-04-14/02-infographic-five-prerequisites.png)
+
 ## 什么场景适合，什么不适合
 
 但假设你全做到了，就能 AI First 了？
@@ -94,6 +90,8 @@ UI 密集的产品。 自媒体天天喊前端已死，但你让 AI 做个复杂
 
 安全性要求高的场景。 银行系统、在线交易平台，AI 代码出个差错，那可不是回滚能解决的。
 
+![AI First 适用场景 vs 不适用场景](https://s.baoyu.io/imgs/2026-04-14/03-comparison-suitable-scenarios.png)
+
 ## AI First 的真正终点
 
 AI First 的方向没有错，它代表的是一种意识的转变：每做一个决策的时候，想一想这件事能不能让 AI 来做，如果不能，缺什么条件，怎么把条件补上。
@@ -106,8 +104,7 @@ AI First 的方向没有错，它代表的是一种意识的转变：每做一�
 
 ## 为什么你的“AI 优先”战略可能大错特错【翻译】
 
-作者：Peter Pang
-原文：Why Your “AI-First” Strategy Is Probably Wrong
+作者：Peter Pang 原文：[Why Your “AI-First” Strategy Is Probably Wrong](https://x.com/intuitiveml/article/2043545596699750791)
 
 我们 99% 的生产环境代码都是由 AI 编写的。上周二早上 10 点，我们上线了一项新功能，中午进行了 A/B 测试，结果下午 3 点就把它砍掉了，因为数据表现不佳。下午 5 点，我们又发布了一个优化后的版本。如果放在三个月前，这样一个完整的迭代周期至少需要六个星期。
 
@@ -121,6 +118,8 @@ OpenAI 在 2026 年 2 月发布了一个新概念，完美总结了我们一直�
 
 ### “AI 优先”不等于“使用 AI”
 
+![Image](https://s.baoyu.io/imgs/2026-04-14/img-002-HFwEVlnbkAAYtWM.jpg)
+
 大多数公司只是把 AI 强行塞进现有的工作流里。工程师打开 Cursor 辅助写代码，产品经理用 ChatGPT 帮写需求文档，测试团队 (QA) 尝试用 AI 生成测试用例。整个工作流程还是老样子。效率确实提升了 10% 到 20%，但本质上的结构没有任何改变。
 
 这顶多叫“AI 辅助” (AI-assisted)。
@@ -128,6 +127,8 @@ OpenAI 在 2026 年 2 月发布了一个新概念，完美总结了我们一直�
 真正的“AI 优先” (AI-first)，意味着你要基于“AI 是主力构建者”这一核心假设，彻底重新设计你的流程、架构和组织。 你要停止问“AI 能怎么帮助我们的工程师？”，转而问“我们该如何重构一切，让 AI 去做构建工作，而工程师只负责指引方向和判断好坏？”
 
 这两种思路带来的差距，是指数级的。
+
+![AI 辅助 vs AI 优先](https://s.baoyu.io/imgs/2026-04-14/diagram-01-ai-assisted-vs-first.png)
 
 我看到很多团队自称“AI 优先”，却依然在跑原来的敏捷冲刺周期，用着一样的 Jira 任务看板，开着一样的每周站会，还要经过一样的 QA 验收签字流程。他们只是把 AI 强加进了现有的循环里，而没有重新设计这个循环。
 
@@ -157,7 +158,11 @@ OpenAI 在 2026 年 2 月发布了一个新概念，完美总结了我们一直�
 
 我们需要把 AI 深度贯穿到三个系统中：如何设计产品、如何实现产品、以及如何测试产品。如果其中任何一个环节依然靠纯人工，它就会拖垮整个流水线。
 
+![三大瓶颈](https://s.baoyu.io/imgs/2026-04-14/diagram-02-three-bottlenecks.png)
+
 ### 一个大胆的决定：统一架构
+
+![Image](https://s.baoyu.io/imgs/2026-04-14/img-003-HFwEjnpbEAAXeFc.jpg)
 
 我得先拿代码库开刀。
 
@@ -205,6 +210,8 @@ AI 代码审查：Claude
 
 自愈反馈循环
 
+![自愈反馈闭环](https://s.baoyu.io/imgs/2026-04-14/04-infographic-self-healing-loop.png)
+
 这是整个体系的灵魂。
 
 每天早上（UTC 时间 9:00），自动化健康检查工作流准时启动。Claude Sonnet 4.6 会查询 CloudWatch，分析所有服务的错误模式，并生成一份系统健康执行摘要，发送到团队的聊天群里。这都不需要任何人主动去吩咐。
@@ -214,6 +221,10 @@ AI 代码审查：Claude
 系统还会自动去重。如果现有的工单已经涵盖了同类错误，它会更新那个工单。如果以前解决过的问题又出现了，它会敏锐地检测到倒退 (Regression) 并重新打开工单。
 
 当工程师提交修复代码时，同样的流水线会接管一切。Claude 会进行三轮审查，CI 进行验证。六阶段部署流水线将其推送到各个环境并进行测试。部署完成后，分诊引擎会再次检查监控数据。如果原先的错误解决了，工单就会自动关闭。
+
+![自愈反馈环路](https://s.baoyu.io/imgs/2026-04-14/diagram-03-self-healing-loop.png)
+
+![Image](https://s.baoyu.io/imgs/2026-04-14/img-004-HFwUNbua4AA65-z.jpg)
 
 每个工具只负责一个阶段。没有哪个工具试图包揽一切。这个日常循环创造了一个“自愈闭环”：以最少的人工干预，完成错误的检测、分诊、修复和验证。
 
@@ -228,6 +239,8 @@ Graphite 负责管理代码分支：合并队列会重新跑一遍验证，只�
 Sentry 报告所有服务的结构化异常，再由分诊引擎将其与监控数据结合。Linear 则是面向人类的界面：自动创建带有严重程度评分和调查建议的工单，后续验证通过后自动关闭。
 
 ### 一个功能如何从想法走向生产环境
+
+![Image](https://s.baoyu.io/imgs/2026-04-14/img-005-HFwUDbna8AAQ8_F.jpg)
 
 新功能开发路径
 
@@ -261,7 +274,11 @@ Claude 分诊引擎评估严重程度，自动创建一个包含完整排查上�
 
 这两条路径用的是完全同一套流水线。同一个系统，同一个标准。
 
+![功能与 Bug 修复共用同一套流水线](https://s.baoyu.io/imgs/2026-04-14/diagram-04-feature-to-production.png)
+
 ### 成果如何
+
+![Image](https://s.baoyu.io/imgs/2026-04-14/img-006-HFwUohKbcAAi0cm.png)
 
 在过去 14 天里，我们平均每天进行 3 到 8 次生产环境部署。在旧模式下，这整整两周的时间里，我们连一次发布都做不出来。
 
@@ -270,6 +287,8 @@ Claude 分诊引擎评估严重程度，自动创建一个包含完整排查上�
 很多人以为我们是在牺牲质量换取速度。恰恰相反，用户参与度上升了，付费转化率也上升了。我们做出了比以前更好的产品，因为反馈闭环变得极短。每天发布一次你能学到的东西，绝对比每个月发布一次要多得多。
 
 ### 全新的工程组织架构
+
+![架构师 vs 操作员](https://s.baoyu.io/imgs/2026-04-14/05-infographic-architect-vs-operator.png)
 
 未来只会存在两种类型的工程师。
 
@@ -392,9 +411,3 @@ OpenAI、Anthropic 以及许多独立团队都在向着同样的原则靠拢：�
 我们扛下了这些代价。两个月后，数据说明了一切。
 
 我们构建了一个智能体平台。而这个平台，正是我们用智能体建起来的。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

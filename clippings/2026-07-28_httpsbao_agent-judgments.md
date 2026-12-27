@@ -23,25 +23,19 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-07-28
-
-# 关于 Agent 的几个判断
-
 作者：
 
 宝玉
+
+![关于 Agent 的几个判断](https://s.baoyu.io/imgs/2026-07-28/agent-judgments/cover-agent-judgments-20260728.png)
 
 @cellier_ 昨天发了一条帖子，谈了他对 Agent 的三个判断：
 
 > 一是，通用 Agent 会吃掉垂直 Agent。Codex、Claude Cowork、WorkBuddy 这些通用型选手，配合 Skill 和 MCP，就能搞定大部分专业任务。很多 AI-native 应用创业，本身就是个伪命题。
 > 二是，更开放的会吃掉更封闭的。模型能力趋同之后，会变成可路由的基础设施。Agent 应该让用户自由选择模型，甚至支持本地部署和自由迁移。
 > 三是，更下沉的会吃掉更傲慢的。Codex、Claude、DeepSeek 背后的团队都以 AGI 为目标，不太愿意做脏活累活，这就给了草根团队做精细化运营的机会窗口。
+
+![Cellier 关于 Agent 的三个判断](https://s.baoyu.io/imgs/2026-07-28/agent-judgments/cellier-agent-judgments.webp)
 
 我觉得这是个很好的话题，也说说我的几个判断。
 
@@ -106,9 +100,3 @@ AI Agent 不会替代你，但它可以替你完成很多电脑上的重复工�
 管理能力，尤其是工程管理能力，会越来越重要。因为普通人也需要管理 Agent，而管理 Agent 和管理项目，本来就有很多相似之处。
 
 有条件的话，换一台 Mac 电脑。它是 Agent 的最佳搭档。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

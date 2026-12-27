@@ -25,19 +25,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-27
-
-# 从写代码到管 Agent：斯坦福首门 AI 软件开发课的讲师说，大多数工程师还没准备好
-
 作者：
 
 宝玉
+
+![从写代码到管 Agent：斯坦福首门 AI 软件开发课的讲师说，大多数工程师还没准备好](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/cover.png)
 
 Mihail Eric 在斯坦福开了一门课，CS146S“The Modern Software Developer”，2025 年秋季首次开设，全美第一门把 AI 贯穿整个软件开发流程的大学课程。开放选课几小时，超过 100 名学生抢着报名。
 
@@ -45,7 +37,9 @@ Mihail 同时在旧金山一家早期创业公司担任 AI 负责人，之前在
 
 在 EO 频道“The Thinking Mode”系列的访谈中，他用 14 分钟谈了几个问题：初级开发者正在遭遇什么、顶尖工程师如何管理 Agent、什么样的代码库对 Agent 友好、以及为什么初级工程师的“无知无畏”在 AI 时代反而是优势。
 
-原始视频链接：https://www.youtube.com/watch?v=wEsjK3Smovw
+![](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/ytcover.jpg)
+
+原始视频链接：[https://www.youtube.com/watch?v=wEsjK3Smovw](https://www.youtube.com/watch?v=wEsjK3Smovw)
 
 ## 要点速览
 
@@ -75,6 +69,8 @@ Mihail 从一个故事讲起。他认识一个刚从 Berkeley 毕业的人，投
 
 Mihail 认为，当前这一代进入职场的初级开发者会是”AI 原生转型”的第一代。他们必须同时具备扎实的传统基本功和完整的 AI 原生能力，缺一不可。
 
+![初级开发者面临的三重风暴：裁员潮、毕业生暴涨、AI 替代效应](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/01-infographic-triple-storm.png)
+
 ## 不要因为别人跑 10 个 Agent 就觉得自己也该跑 10 个
 
 在 Mihail 看来，AI 原生工程师的核心定义是：传统编程、系统设计、算法思维的底子要扎实，同时要非常擅长使用 Agent 工作流（agentic workflows）。
@@ -91,8 +87,9 @@ Mihail 认为，当前这一代进入职场的初级开发者会是”AI 原生�
 
 第一个跑顺了，加第二个。第二个也稳了，再加第三个。不是 10 个一起上。
 
-> 真正学会管理多个 Agent，就像通关游戏的最终 Boss。能做到这一点的人，即使在今天也是最顶尖的那 0.1%。
-> （”Knowing how to properly handle multiple agents is like the last boss in a game. If you can do that really, really well then you are literally the top top 0.1% of users.”）
+> 真正学会管理多个 Agent，就像通关游戏的最终 Boss。能做到这一点的人，即使在今天也是最顶尖的那 0.1%。 （”Knowing how to properly handle multiple agents is like the last boss in a game. If you can do that really, really well then you are literally the top top 0.1% of users.”）
+
+![Agent 编排进阶路径：从 1 个逐步增加，而非直接 10 个](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/02-flowchart-agent-progression.png)
 
 ## 上下文切换：管 Agent 的真正难点
 
@@ -120,8 +117,7 @@ Mihail 提出了一个概念：Agent 友好的代码库（agent-friendly codebas
 
 测试是定义软件正确性的合约。如果你的测试覆盖不够，就等于没有给 Agent 立规矩。
 
-> Agent 只能基于显式定义的合约来运作。如果你没有足够的测试覆盖，你就没有给你的软件定义合约。
-> （“Agents only can operate on contracts, like explicitly defined contracts of software.”）
+> Agent 只能基于显式定义的合约来运作。如果你没有足够的测试覆盖，你就没有给你的软件定义合约。 （“Agents only can operate on contracts, like explicitly defined contracts of software.”）
 
 ### README 和代码要一致
 
@@ -141,12 +137,13 @@ Mihail 提出了一个概念：Agent 友好的代码库（agent-friendly codebas
 
 但 Mihail 补了一句：
 
-> 如果我走进你的代码库，看到两种不同的做法，我也会问自己：该用哪个？我不知道，两种都在用，我大概率会去问一个同事。
-> （“If I were walking to your codebase and saw the two different ways of doing it, I would also ask myself: should I do one or two?”）
+> 如果我走进你的代码库，看到两种不同的做法，我也会问自己：该用哪个？我不知道，两种都在用，我大概率会去问一个同事。 （“If I were walking to your codebase and saw the two different ways of doing it, I would also ask myself: should I do one or two?”）
 
 Agent 友好的代码库，其实就是对人也友好的代码库。
 
 好的工程实践没有变，只是在 Agent 时代变成了硬性要求，而不是”最好这么做”的建议。
+
+![Agent 友好代码库的四大支柱：测试、文档一致、防止错误复合、设计模式统一](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/03-framework-agent-friendly-codebase.png)
 
 ## 品味：功能性软件和卓越软件的分界线
 
@@ -154,14 +151,15 @@ Agent 友好的代码库，其实就是对人也友好的代码库。
 
 在他的课堂上，每个项目有基础要求，比如必须实现五个不同的功能流程。大多数人完成要求就停了。但有些学生不一样，他们已经拿到了满分，还在继续打磨、扩展功能、让应用更健壮。
 
-> 品味的培养发生在最后一公里。
-> （“The taste building happens in that last mile.”）
+> 品味的培养发生在最后一公里。 （“The taste building happens in that last mile.”）
 
 区别在于谁更想解决问题本身，而不只是拿到分数。
 
 Mihail 说，课上表现最好的学生，现在有的已经在围绕课程项目创业了。课程结束了，但他们还在继续做同一个东西，因为他们觉得还有更多值得做的。
 
 顶尖工程师不会在完成任务时停下来，他们在发现可能性时加速。
+
+![品味对比：功能性软件完成即止步，卓越软件在最后一公里加速](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/04-comparison-taste-last-mile.png)
 
 ## 连 Anthropic 都在边做边学
 
@@ -179,10 +177,11 @@ Mihail 指出，资深开发者往往是对 AI 工具最抗拒的人。写了 20
 
 而第一次进入行业的人完全不一样。他们像海绵一样，一切对他们来说都是新的，一切皆有可能。他们还没有被行业的种种困难“吓到过”。他们不知道医疗行业有多难，不知道金融监管有多严。他们只是看到一个问题，然后说：为什么我不去试试呢？
 
-> 年轻人有一种“好的无知无畏”，这对创业者来说是完美的品质。
-> （“There's like a good naivety to how young people think, which is perfect for a startup founder.”）
+> 年轻人有一种“好的无知无畏”，这对创业者来说是完美的品质。 （“There's like a good naivety to how young people think, which is perfect for a startup founder.”）
 
 Mihail 认为，即便就业市场确实在变难，但那些最早掌握 AI 原生技能的人，恰恰就是这些初级工程师，最终会成为最灵活、学习最快的一批人。
+
+![初级工程师 vs 资深开发者：无知无畏的开放心态 vs 20 年习惯的围墙](https://s.baoyu.io/imgs/2026-02-27/from-writing-code-to-managing-agents/05-comparison-junior-vs-senior.png)
 
 ## “开发者的傲慢”与过度工程化的陷阱
 
@@ -192,8 +191,7 @@ Mihail 还谈到了 CS 教育的本质。他认为软件开发教的是如何用
 
 但这种傲慢在 AI 时代有了新的风险。你让 Claude 做一个东西，再让 Codex 做一个东西，然后不断加功能。一个月过去了，你造出了一个精美绝伦、过度工程化的产品，上线之后发现没人要。
 
-> 你造出了最精美的软件，工程过度得离谱，然后你发布了，没人想要它。
-> （“You've built the most beautiful piece of software, it's crazy overengineered, and then you launch and nobody wants it.”）
+> 你造出了最精美的软件，工程过度得离谱，然后你发布了，没人想要它。 （“You've built the most beautiful piece of software, it's crazy overengineered, and then you launch and nobody wants it.”）
 
 AI 让构建变得太容易了。 容易到你可能忘了先验证有没有人需要你做的东西。
 
@@ -225,10 +223,4 @@ AI 原生工程师需要在传统功底之上叠加 Agent 编排能力；
 
 Mihail 没有给出答案，但他的课程和实践本身，就是对这个问题的一种探索。按照他自己的逻辑，答案大概率也在不断变化。
 
-完整访谈视频：https://www.youtube.com/watch?v=wEsjK3Smovw
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=wEsjK3Smovw](https://www.youtube.com/watch?v=wEsjK3Smovw)

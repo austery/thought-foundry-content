@@ -22,25 +22,17 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-08-28
-
-# Warp 如何让 Agent 自我进化
-
 原文：
 
 作者：
 
 宝玉
 
-Claude 新的一篇博文 《How Warp builds self-improving agents on Claude》，看了后还是挺有收获，它解决的是 Skill 的进化问题。
+![Warp 如何让 Agent 自我进化](https://s.baoyu.io/imgs/2026-08-28/warp-self-improving-agents/cover-warp-self-improving-agents-20260828.png)
 
-这个问题我以前也研究过，我写了一个反编译 JS 代码的 Skill（GitHub），每次 Agent 反编译的时候遇到新的场景解决了就自己更新自己的 Skill，效果还不错，能一直优化，就是 Skill 文件越来越大。
+Claude 新的一篇博文 [《How Warp builds self-improving agents on Claude》](https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude)，看了后还是挺有收获，它解决的是 Skill 的进化问题。
+
+这个问题我以前也研究过，我写了一个反编译 JS 代码的 Skill（[GitHub](https://github.com/JimLiu/decode-)），每次 Agent 反编译的时候遇到新的场景解决了就自己更新自己的 Skill，效果还不错，能一直优化，就是 Skill 文件越来越大。
 
 我还研究过写作的自我进化 Skill，那个就一言难尽，因为它其实没有自己统一的标准，经常负优化，越写越糟糕。
 
@@ -59,6 +51,8 @@ Claude 新的一篇博文 《How Warp builds self-improving agents on Claude》�
 ## 两个 Skill，加上人类反馈
 
 所以他们搞了个解决方案，一个基础 Skill 负责做代码审查，一个改进 Skill 负责定期收集人类工程师在代码审查时的评论，尤其是对 Agent 审查结果的评论，根据人类工程师的评论去更新代码审查的 Skill。
+
+![Warp 的 Skill 自我改进循环](https://s.baoyu.io/imgs/2026-08-28/warp-self-improving-agents/illustration-01-feedback-loop-20260828.png)
 
 换句话说，它不是依赖于模型自己去改进自己，而是 Agent 根据人类对模型结果的标注（人类对代码审查的评论），去改进技能。
 
@@ -96,6 +90,8 @@ Claude 新的一篇博文 《How Warp builds self-improving agents on Claude》�
 
 把改进 Skill（也就是前面提到的一个代码审查 Skill、一个改进 Skill）做好，收益不只限于眼前这套 Agent 循环，因为改进 Skill 在不同用例之间具有很高的复用性。除了领域专用知识这一部分，它其实是一套相当通用、可复用的机制。代码审查 Agent 的改进 Skill，也可以应用到其他 Skill 的改进上。
 
+![让 Skill 持续进化的六条原则](https://s.baoyu.io/imgs/2026-08-28/warp-self-improving-agents/illustration-02-six-principles-20260828.png)
+
 ## 如果反馈本身是错的呢？
 
 可能有人会担心：如果反馈本身是错的呢？
@@ -103,9 +99,3 @@ Claude 新的一篇博文 《How Warp builds self-improving agents on Claude》�
 Warp 的做法是永远不让 Agent 盲目接受反馈。给它足够的上下文来做基本的合理性检查，限制谁的反馈有权影响技能更新（不是所有人的意见都同等重要），最后始终保留人在循环中审核改动。
 
 对于那些有明确标准答案的领域，比如代码是否通过了测试、部署是否成功，可以先建一个验证基准，让 Agent 自己对着基准跑。没有标准答案的领域，比如代码风格、文档质量，就靠领域专家的判断，不要开放给所有人随意反馈。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

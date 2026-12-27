@@ -24,19 +24,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-18
-
-# 用 Claude Code 的 Hook + Skill，实现每次提交后自从 commit 提交变更
-
 作者：
 
 宝玉
+
+![用 Claude Code 的 Hook + Skill，实现每次提交后自从 commit 提交变更](https://s.baoyu.io/imgs/2026-02-13/claude-code-auto-commit/cover.png)
 
 我用 Git 管理所有写作内容，文章、素材、提纲、草稿，全在仓库里。问题是我经常忘记提交。写完一篇文章，润色完，发布了，然后就去忙别的了。过几天一看 git status，十几个文件的变更堆在那里，完全不记得哪次改了什么。Git 本来是用来追踪每一步修改的，结果变成了一个大杂烩的快照工具。
 
@@ -50,8 +42,8 @@ Claude Code 支持 Hook 机制，在特定事件（会话开始、工具调用�
 
 我在项目的 .claude/settings.local.json 里配了一个 Stop Hook，每次 Claude Code 准备结束任务时触发：
 
-```
-<code class="language-json">"hooks": {
+```json
+"hooks": {
   "Stop": [{
     "hooks": [{
       "type": "command",
@@ -59,22 +51,20 @@ Claude Code 支持 Hook 机制，在特定事件（会话开始、工具调用�
     }]
   }]
 }
-</code>
 ```
 
 脚本做的事很简单：检查工作区有没有未提交的变更（新文件、修改、删除），如果有，就阻止 Claude Code 停下来，告诉它“你还有活没干完，去提交”。
 
 核心逻辑就这几行：
 
-```
-<code class="language-bash">if git diff --quiet && git diff --cached --quiet && \
+```bash
+if git diff --quiet && git diff --cached --quiet && \
    [ -z "$(git ls-files --others --exclude-standard)" ]; then
   exit 0  # 没变更，正常结束
 fi
 
 # 有变更，拦住它
 echo '{"decision": "block", "reason": "检测到未提交的变更，请调用 /commit 技能提交更新。"}'
-</code>
 ```
 
 还有个细节：提交本身也会触发“任务结束”，不处理就无限循环。脚本用 stop_hook_active 标志跳过二次触发。
@@ -98,10 +88,9 @@ Skill 是 Claude Code 的技能模块，放在 .claude/skills/ 目录下，用 S
 这样 git log 里看到的是：
 
 ```
-<code>42257b3 添加 Amodei NYT 访谈整理文章
+42257b3 添加 Amodei NYT 访谈整理文章
 c4eee96 添加 Peter Steinberger OpenClaw 访谈整理文章
 e2a01da 润色 Suleyman FT 专访文章
-</code>
 ```
 
 每条都说得清楚这次改了什么，不是那种“update files”或者“misc changes”的垃圾信息。
@@ -114,8 +103,8 @@ e2a01da 润色 Suleyman FT 专访文章
 
 文件路径：.claude/hooks/auto-commit.sh
 
-```
-<code class="language-bash">#!/bin/bash
+```bash
+#!/bin/bash
 # Stop hook: 任务完成后自动检测未提交变更并触发 commit skill
 
 INPUT=$(cat)
@@ -139,15 +128,14 @@ fi
 cat <<'EOF'
 {"decision": "block", "reason": "检测到未提交的变更，请调用 /commit 技能提交更新。"}
 EOF
-</code>
 ```
 
 ### Commit Skill
 
 文件路径：.claude/skills/commit/SKILL.md
 
-```
-<code class="language-markdown">---
+```markdown
+---
 name: commit
 description: 提交当前未 commit 的修改。自动分析变更内容，生成规范的 commit message，支持按目录分组提交或一次性提交所有修改。
 ---
@@ -228,15 +216,14 @@ git log --oneline -3
 - .DS_Store - macOS 系统文件
 - node_modules/ - 依赖目录
 - .r2-upload-map/*.json - 通常随文章一起提交，除非单独要求
-</code>
 ```
 
 ### Hook 配置
 
 文件路径：.claude/settings.local.json（相关部分）
 
-```
-<code class="language-json">{
+```json
+{
   "hooks": {
     "Stop": [{
       "hooks": [{
@@ -246,11 +233,4 @@ git log --oneline -3
     }]
   }
 }
-</code>
 ```
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

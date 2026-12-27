@@ -24,21 +24,7 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-26
-
-Translated on 2026-02-04
-
-# 驾驭工程：在「智能体优先」的世界里借力 Codex
-
-原文：
-
-Harness engineering: leveraging Codex in an agent-first world
+原文：[Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)
 
 作者：
 
@@ -74,7 +60,7 @@ Ryan Lopopolo
 
 具体来说，我们要采取“深度优先”的策略：将大目标拆解为更小的积木（设计、编码、评审、测试等），通过提示词 (Prompting) 引导智能体构建这些积木，再利用它们解锁更复杂的任务。当任务失败时，修复办法绝不是“再试一次”。既然推进工作的唯一途径是让 Codex 动手，人类工程师总要介入并反问：“缺少什么能力？如何让这种能力对智能体既可读又可执行？”
 
-人类几乎完全通过提示词与系统交互：工程师描述任务，运行智能体，让它提交 PR。为了完成 PR，我们指示 Codex 在本地评审自己的变更，请求特定的云端或本地智能体复审，响应人类或智能体的反馈，并循环迭代直到所有智能体评审员都满意（本质上就是个 Ralph Wiggum 循环）。Codex 直接使用我们的标准开发工具（gh、本地脚本和仓库内置技能）获取上下文，无需人类在 CLI 中复制粘贴。
+人类几乎完全通过提示词与系统交互：工程师描述任务，运行智能体，让它提交 PR。为了完成 PR，我们指示 Codex 在本地评审自己的变更，请求特定的云端或本地智能体复审，响应人类或智能体的反馈，并循环迭代直到所有智能体评审员都满意（本质上就是个 [Ralph Wiggum 循环](https://ghuntley.com/loop/)）。Codex 直接使用我们的标准开发工具（gh、本地脚本和仓库内置技能）获取上下文，无需人类在 CLI 中复制粘贴。
 
 人类可以评审 PR，但非必须。随着时间推移，我们将绝大部分评审工作都推给了“智能体对智能体”的互评模式。
 
@@ -84,7 +70,11 @@ Ryan Lopopolo
 
 例如，我们让应用支持在每个 Git Worktree 中独立启动，这样 Codex 就能为每次变更启动并驱动一个实例。我们还将 Chrome DevTools 协议接入智能体运行时，并创建了处理 DOM 快照、截图和导航的技能。这使得 Codex 能够重现 Bug、验证修复并直接推理 UI 行为。
 
+![](https://images.ctfassets.net/kftzwdyauwt9/2CTNTcnsYAMhiNd1wGzV2g/c4201b91fbb0b92027cee3ce09fff9ed/OAI_Harness_engineering_Codex_drives_the_app_with_Chrome_DevTools_MCP_to_validate_its_work_desktop-dark.png?w=3840&q=80&fm=webp)
+
 在可观测性工具上也如法炮制。日志、指标和链路追踪都通过一个本地的可观测性栈暴露给 Codex，该栈对每个 Worktree 都是临时的。Codex 在一个完全隔离的应用版本上工作——任务完成后，相关的日志和指标也会随之销毁。智能体可以用 LogQL 查询日志，用 PromQL 查询指标。有了这些上下文，像“确保服务启动时间低于 800ms”或“这四个关键用户路径中的链路跨度不超过 2 秒”这样的提示词就变得易于处理 (Tractable) 了。
+
+![](https://images.ctfassets.net/kftzwdyauwt9/1YmCUDeUATM4fvaKq4czT2/bb131b95452dbd6557b9d344d49ad7d2/OAI_Harness_engineering_Giving_Codex_a_full_observability_stack_desktop-dark.png?w=3840&q=80&fm=webp)
 
 我们经常看到单次 Codex 运行持续处理一个任务长达六个多小时（通常是在人类睡觉的时候）。
 
@@ -104,8 +94,8 @@ Ryan Lopopolo
 
 仓库的知识库主要存在于结构化的 docs/ 目录中，这里被视为“单一事实来源”。注入上下文的 AGENTS.md 很短（约 100 行），主要作为一张地图，指向其他更深层的真相。
 
-```
-<code class="language-plaintext">AGENTS.md
+```plaintext
+AGENTS.md
 ARCHITECTURE.md
 docs/
 ├── design-docs/
@@ -134,14 +124,13 @@ docs/
 ├── QUALITY_SCORE.md
 ├── RELIABILITY.md
 └── SECURITY.md
-</code>
 ```
 
 仓库内知识库的目录结构
 
-设计文档会被编目和索引，包含验证状态和定义“智能体优先”操作原则的核心信念。架构文档 提供了领域和包分层的顶层地图。质量文档则对每个产品领域和架构层级进行评分，并追踪随时间推移的差距。
+设计文档会被编目和索引，包含验证状态和定义“智能体优先”操作原则的核心信念。[架构文档](https://matklad.github.io/2021/02/06/ARCHITECTURE.md.html) 提供了领域和包分层的顶层地图。质量文档则对每个产品领域和架构层级进行评分，并追踪随时间推移的差距。
 
-“计划”被视为一等公民。临时的轻量级计划用于小变更，而复杂工作则记录在 执行计划 (Execution Plans) 中，包含进度和决策日志，并签入仓库。活跃计划、已完成计划和已知的技术债务都被版本化并放在一起，让智能体无需依赖外部上下文即可操作。
+“计划”被视为一等公民。临时的轻量级计划用于小变更，而复杂工作则记录在 [执行计划 (Execution Plans)](https://cookbook.openai.com/articles/codex_exec_plans) 中，包含进度和决策日志，并签入仓库。活跃计划、已完成计划和已知的技术债务都被版本化并放在一起，让智能体无需依赖外部上下文即可操作。
 
 这实现了渐进式披露：智能体从一个小的、稳定的入口点开始，被教导下一步去哪里看，而不是一开始就被信息淹没。
 
@@ -155,21 +144,25 @@ docs/
 
 在智能体看来，凡是无法在运行时从上下文中获取的信息，实际上都不存在。存储在 Google Docs、聊天记录或人们脑子里的知识，系统是访问不到的。它只能看到仓库本地的、版本化的工件（如代码、Markdown、Schema、可执行计划）。
 
+![](https://images.ctfassets.net/kftzwdyauwt9/BJsaOI7x4AO9jSnUG9r0i/32090f4d14fe0c43f4484d86da21c1e1/OAI_Harness_engineering_The_limits_of_agent_knowledge_desktop-dark.png?w=3840&q=80&fm=webp)
+
 我们意识到，必须随着时间推移将越来越多的上下文推入仓库。比如团队在 Slack 上对某个架构模式达成的共识，如果不让智能体可发现，那就像新员工入职三个月后还不知道这件事一样无效。
 
 给 Codex 更多上下文，意味着组织并暴露正确的信息，让智能体能够基于此进行推理，而不是用临时的指令淹没它。就像你向新队友介绍产品原则、工程规范和团队文化（甚至包括表情符号的偏好）一样，给智能体提供这些信息能带来更一致的产出。
 
 这种框架澄清了许多权衡。我们更倾向于那些可以在仓库内完全内化和推理的依赖项和抽象。那些常被称为“枯燥”的技术，往往因为可组合性强、API 稳定且在训练集中出现频率高，而更容易被智能体建模。某些情况下，让智能体重新实现部分功能，比绕过公共库中不透明的上游行为成本更低。例如，我们没有引入通用的 p-limit 类包，而是实现了自己的带并发控制的 map 辅助函数：它与我们的 OpenTelemetry 仪表盘紧密集成，拥有 100% 的测试覆盖率，并且行为完全符合我们运行时的预期。
 
-将更多系统部分转化为智能体可以直接检查、验证和修改的形式，不仅增加了 Codex 的杠杆作用，也惠及了其他在代码库上工作的智能体（例如 Aardvark）。
+将更多系统部分转化为智能体可以直接检查、验证和修改的形式，不仅增加了 Codex 的杠杆作用，也惠及了其他在代码库上工作的智能体（例如 [Aardvark](https://openai.com/index/introducing-aardvark/)）。
 
 ## 强制架构与“品味”
 
-光靠文档无法保持一个完全由智能体生成的代码库的连贯性。通过强制执行不变性 (Invariants)，而不是微观管理实现细节，我们让智能体在不破坏地基的前提下快速交付。 例如，我们要求 Codex 在边界解析数据形状，但不规定具体怎么做（模型似乎喜欢 Zod，但我们并没有指定这个库）。
+光靠文档无法保持一个完全由智能体生成的代码库的连贯性。通过强制执行不变性 (Invariants)，而不是微观管理实现细节，我们让智能体在不破坏地基的前提下快速交付。 例如，我们要求 Codex [在边界解析数据形状](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/)，但不规定具体怎么做（模型似乎喜欢 Zod，但我们并没有指定这个库）。
 
-在拥有严格边界和可预测结构的环境中，智能体最为高效。因此，我们围绕严格的架构模型构建应用。每个业务领域被划分为固定的层级，具有严格验证的依赖方向和有限的允许边缘。这些约束通过自定义 Linter（当然也是 Codex 生成的！）和结构测试进行机械化强制。
+在拥有[严格边界和可预测结构](https://bits.logic.inc/p/ai-is-forcing-us-to-write-good-code)的环境中，智能体最为高效。因此，我们围绕严格的架构模型构建应用。每个业务领域被划分为固定的层级，具有严格验证的依赖方向和有限的允许边缘。这些约束通过自定义 Linter（当然也是 Codex 生成的！）和结构测试进行机械化强制。
 
 下图展示了这一规则：在每个业务领域（如应用设置）内，代码只能“向前”依赖于一组固定的层（Types → Config → Repo → Service → Runtime → UI）。横切关注点（认证、连接器、遥测、功能标志）通过唯一的显式接口进入：Providers。其他任何依赖都被禁止，并由机器强制执行。
+
+![](https://images.ctfassets.net/kftzwdyauwt9/4uyQwBBa2ydXtNVikOqnKc/f33a0782408f25523a03f9761b7763c0/OAI_Harness_engineering_Layered_domain_architecture_with_explicit_cross-cutting_boundries_desktop-dark.png?w=3840&q=80&fm=webp)
 
 这种架构通常要等到你有数百名工程师时才会实施。但对于编码智能体来说，这是早期的先决条件：正是这些约束使得我们在保持速度的同时，避免了腐化或架构漂移。
 
@@ -267,10 +260,4 @@ CI 配置和发布工具
 
 我们现在最艰巨的挑战集中在设计环境、反馈循环和控制系统上，以帮助智能体实现我们的目标：大规模构建和维护复杂、可靠的软件。
 
-随着像 Codex 这样的智能体承担起软件生命周期中更大的部分，这些问题将变得愈发重要。我们希望分享的这些早期经验能帮助你思考应该在何处投入精力，以便你只管去创造 (just build things)。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+随着像 Codex 这样的智能体承担起软件生命周期中更大的部分，这些问题将变得愈发重要。我们希望分享的这些早期经验能帮助你思考应该在何处投入精力，以便[你只管去创造 (just build things)](https://openai.com/codex/)。

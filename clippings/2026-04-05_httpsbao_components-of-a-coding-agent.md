@@ -29,30 +29,15 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-05
-
-Translated on 2026-04-04
-
-# 编程智能体的核心组件【译】
-
-原文：
-
-Components of A Coding Agent
+原文：[Components of A Coding Agent](https://magazine.sebastianraschka.com/p/components-of-a-coding-agent)
 
 作者：
 
 Sebastian Raschka
 
-# 编程智能体的核心组件【译】
+![编程智能体的核心组件【译】](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/cover.png)
 
-原文：Components of A Coding Agent https://magazine.sebastianraschka.com/p/components-of-a-coding-agent 
-
+原文：Components of A Coding Agent [https://magazine.sebastianraschka.com/p/components-of-a-coding-agent](https://magazine.sebastianraschka.com/p/components-of-a-coding-agent)
 作者：Sebastian Raschka, 博士
 
 ### 编程智能体如何在实践中利用工具、记忆和代码仓库上下文，让大语言模型发挥更大威力
@@ -67,6 +52,8 @@ Sebastian Raschka
 
 大家可能对 Claude Code 或 Codex CLI（CLI 即命令行界面，一种让用户在终端中通过敲代码输入指令来操作计算机的工具）已经很熟悉了。简单定个基调：它们本质上都是智能体化的编程工具。它们把大语言模型包裹在一个应用层（也就是我们说的 Agent harness）里，从而在处理编程任务时更加顺手，表现也更好。
 
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/026fa9a1-0419-45fd-b43e-be566602277e.png)
+
 图 1：Claude Code CLI、Codex CLI，以及我自己写的极简版编程智能体。
 
 编程智能体是专门为软件开发打造的。在这里，重头戏可不仅仅是你选了哪个模型，更在于外围的配套系统——包括代码仓库的上下文（Repo Context）、工具的设计、提示词缓存的稳定性、记忆能力，以及能够应对长时间连续工作的连贯性。
@@ -80,6 +67,8 @@ Sebastian Raschka
 智能体（Agent） 则是盖在模型上面的一层，你可以把它理解为一个围绕模型运转的“控制循环”。通常情况是这样的：你给出一个目标，智能体层（或者说 Harness）就会替模型做决定：接下来要检查什么？该调用哪个工具？怎么更新当前的状态？什么时候算是大功告成可以停下来？
 
 打个不太恰当但很直观的比方：LLM 就像是一台普通的发动机；推理模型是一台经过爆改、马力更强劲的发动机（当然，也更费钱）；而 Agent harness，则是帮助我们更好地驾驭这台发动机的整车系统。虽然我们也可以直接在聊天界面或 Python 代码里单拎出 LLM 和推理模型来用，但我希望这个比喻能把它们的关系说明白。
+
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/fddabad8-788e-43aa-af06-f99a7e861c60.png)
 
 图 2：常规大语言模型、推理大语言模型（或推理模型）与包裹在 Agent harness 中的大语言模型之间的关系。
 
@@ -103,6 +92,8 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 当然，LLM 和推理模型光靠自己（不用任何 Harness）也能解决一些编程问题。但是，真实的写代码可不仅仅是“预测下一个词”。开发工作中有很大一部分精力耗费在浏览代码仓库、搜索文档、查找函数、应用代码差异（Diff）、跑测试、排查报错，以及在脑子里把所有这些信息串联起来。（程序员朋友们肯定深有体会，这绝对是个极其耗费心神的脑力活，这也是为什么大家在专注敲代码时最讨厌被打断 :)）。
 
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/cb449771-c214-46f2-b920-23545981bae5.png)
+
 图 3：一个 Coding harness 融合了三层结构：模型家族、智能体循环以及运行时支撑。模型提供了“发动机”，智能体循环驱动迭代式的解题过程，而运行时支撑则提供了必要的基础管道。在这个循环里，“观察”负责从环境收集情报，“审查”负责分析这些情报，“选择”决定下一步该怎么走，“执行”则负责落地行动。
 
 这里的核心要点是：一个优秀的 Coding harness，能让模型（无论是不是推理模型）用起来感觉比在简陋的聊天框里强大无数倍，因为它帮你把上下文管理等脏活累活全干了。
@@ -117,18 +108,22 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 这里我大胆猜测一下：如果我们把最新、最强的开源模型（比如 GLM-5）塞进一个同样优秀的 Harness 里，它的表现很可能跟 Codex 里的 GPT-5.4 或者 Claude Code 里的 Claude Opus 4.6 不相上下。话虽如此，专门为了适配 Harness 做一些后训练（Post-training）肯定还是有好处的。比如，OpenAI 过去就会专门维护 GPT-5.3 和专门写代码的 GPT-5.3-Codex 两个不同的版本。
 
-在下一节，我将用我手搓的一个开源项目“迷你编程智能体（Mini Coding Agent）”为例，带大家深入了解 Coding harness 的具体细节和核心组件。项目地址：https://github.com/rasbt/mini-coding-agent。
+在下一节，我将用我手搓的一个开源项目“迷你编程智能体（Mini Coding Agent）”为例，带大家深入了解 Coding harness 的具体细节和核心组件。项目地址：[https://github.com/rasbt/mini-coding-agent](https://github.com/rasbt/mini-coding-agent)。
+
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/f63d01eb-b374-453a-b4a4-9ca600792057.png)
 
 图 4：将在后续章节中探讨的编程智能体/Coding harness 的核心功能模块。
 
 顺便提一句，为了阅读流畅，本文中我会交替使用“编程智能体”和“Coding harness”这两个词。（严格来说，智能体是由模型驱动的决策循环，而 Harness 是提供上下文、工具和执行环境的外围软件脚手架。）
 
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/5ec02827-d513-415e-a14c-f104a6113087.png)
+
 图 5：极简但五脏俱全、纯手工打造的 Mini Coding Agent（纯 Python 实现）。
 
-废话不多说，下面就是编程智能体的六大核心组件。如果你想看具体的代码实现，可以去翻翻我用纯 Python 从头编写的 Mini Coding Agent。代码里也用注释标出了这六大组件：
+废话不多说，下面就是编程智能体的六大核心组件。如果你想看具体的代码实现，可以去翻翻我用纯 Python 从头编写的 [Mini Coding Agent](https://github.com/rasbt/mini-coding-agent/blob/main/mini_coding_agent.py)。代码里也用注释标出了这六大组件：
 
-```
-<code class="language-markup">##############################
+```markup
+##############################
 #### 六大智能体组件 ####
 ##############################
 # 1) 实时代码仓库上下文 -> WorkspaceContext
@@ -137,7 +132,6 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 # 4) 上下文瘦身与输出管理 -> clip, history_text
 # 5) 完整对话记录、记忆与恢复 -> SessionStore, record, note_tool, ask, reset
 # 6) 任务委派与受限子智能体 -> tool_delegate
-</code>
 ```
 
 ## 1. 实时代码仓库上下文 (Live Repo Context)
@@ -150,7 +144,7 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 另外，Git 的分支、状态和提交记录（Commits）也能提供丰富的背景信息，告诉模型当前正在做哪些修改、重点应该放在哪里。
 
-图 6：Coding harness 首先会生成一份简短的工作区摘要，并将其与用户的请求合并，从而为模型提供更多的项目上下文。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/40043fc0-353f-4b16-a465-d59f8ca6eaa8.png) 图 6：Coding harness 首先会生成一份简短的工作区摘要，并将其与用户的请求合并，从而为模型提供更多的项目上下文。
 
 所以这里的精髓在于：在动手干活之前，编程智能体会先去收集情报（把这些“稳定的事实”打包成一份工作区摘要）。这样一来，在面对你的每一次提示时，它都不是在没有任何上下文的“零基础”状态下盲目启动。
 
@@ -162,7 +156,7 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 一个“聪明”的 Harness，绝对不会在每一轮对话时，都把所有东西揉成一团巨大的提示词重新扔给模型。这就如下图所示：
 
-图 7：Coding harness 会构建一个稳定的提示词前缀，拼上不断变化的会话状态，然后把这份合并后的提示词喂给模型。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/270db6bf-defc-4b3e-bd56-ece272f5c1b7.png) 图 7：Coding harness 会构建一个稳定的提示词前缀，拼上不断变化的会话状态，然后把这份合并后的提示词喂给模型。
 
 和第 1 节不同：第 1 节讲的是如何收集代码库的情报；而这一节关注的是，如何把这些情报高效地打包和缓存起来，方便模型在无数次调用中反复使用。
 
@@ -182,11 +176,11 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 工具调用的完整流程如下：
 
-图 8：模型输出一个结构化的动作，Harness 对其进行验证（需要的话还会请求人工批准），然后执行该动作，最后把受控的执行结果传回给循环系统。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/d6a323a0-2d9c-4b76-b201-ebf2c0b0788f.png) 图 8：模型输出一个结构化的动作，Harness 对其进行验证（需要的话还会请求人工批准），然后执行该动作，最后把受控的执行结果传回给循环系统。
 
 为了更直观，我用我的 Mini Coding Agent 跑了个例子给大家看。在用户视角下，它是长这样的。（界面虽然没有 Claude Code 或 Codex 那么炫酷，毕竟它是用纯 Python 写的极简版本，没有任何外部依赖。）
 
-图 9：Mini Coding Agent 弹出工具调用审批请求的界面示例。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/596b0864-1b64-4e27-9bc0-976eb23a6e98.png) 图 9：Mini Coding Agent 弹出工具调用审批请求的界面示例。
 
 在这个环节，模型必须从 Harness 认识的动作里挑一个，比如：列出目录文件、读取文件、全局搜索、运行 Shell 命令、写入文件等。同时，它提供参数的格式也必须规规矩矩，方便 Harness 进行拦截校验。
 
@@ -214,7 +208,7 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 概念上，编程智能体的上下文压缩机制可以总结为下图。简单来说，这是对上一节图 8 中“裁剪（clip，步骤 6）”环节的放大特写。
 
-图 10：超长的输出会被暴力裁剪，早期读取的重复文件会被剔除，而完整的对话记录在重新塞入提示词之前会被大幅压缩。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/7922bd10-4c0b-47a4-88c5-375a9857be93.png) 图 10：超长的输出会被暴力裁剪，早期读取的重复文件会被剔除，而完整的对话记录在重新塞入提示词之前会被大幅压缩。
 
 一个及格的极简 Harness，至少会用两招来对付这个问题。
 
@@ -240,7 +234,7 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 完整记录（Full transcript）： 涵盖了用户的所有请求、所有工具的输出日志，以及 LLM 的每一次回答。
 
-图 11：产生的新事件会被追加到完整记录中，同时其核心信息会被总结进工作记忆里。硬盘上保存的会话文件通常是 JSON 格式。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/8621f90f-bdfc-459d-bb38-6c123c2e34dc.png) 图 11：产生的新事件会被追加到完整记录中，同时其核心信息会被总结进工作记忆里。硬盘上保存的会话文件通常是 JSON 格式。
 
 上图展示了这两个主要的会话文件，它们通常以 JSON 格式躺在你的硬盘里。如前所述，完整记录保存了事无巨细的所有历史，就算你把智能体关了，下次打开依然能无缝恢复。而工作记忆则是提纯后的精华，只留当下最要紧的信息（这跟前面提到的“精简版对话”有点像）。
 
@@ -260,7 +254,7 @@ Coding harness (编程运行框架): Agent harness 的“特化版”，专门�
 
 所以，这里最考验设计的难点，不仅仅是怎么“生”出一个子智能体，更在于怎么给它套上“紧箍咒” :)。
 
-图 12：子智能体继承了足以干活的上下文，但它的运行边界比主智能体要严格得多。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/ac6d6af4-30a7-4f55-a807-ee0868a60689.png) 图 12：子智能体继承了足以干活的上下文，但它的运行边界比主智能体要严格得多。
 
 这里的精妙之处在于：子智能体既要继承足够的上下文以便干活，又必须受到严格的约束（比如：只能只读访问文件，绝不允许乱改代码；并且限制它再往下摇人的深度，防止无限递归）。
 
@@ -270,9 +264,9 @@ Claude Code 很早之前就支持子智能体了，Codex 最近也补上了这�
 
 上面的内容尽量涵盖了编程智能体的所有核心组件。就像之前说的，在真正的代码实现里，它们其实是盘根错节、深度交织的。不过，我还是希望通过这种抽丝剥茧的拆解，能帮你建立起一个全局的心智模型：深刻理解 Coding harness 到底是怎么运作的，以及为什么有了它，大语言模型会比以前那个干巴巴的多轮聊天机器人好用无数倍。
 
-图 13：前面各节讨论的 Coding harness 的六大核心功能。
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/6e8df754-88ac-4a95-8e6e-6802b7bbf1f7.png) 图 13：前面各节讨论的 Coding harness 的六大核心功能。
 
-如果你手痒了，想看用极其干净、极简的 Python 代码是怎么实现这些概念的，强烈建议去逛逛我的 Mini Coding Agent。
+如果你手痒了，想看用极其干净、极简的 Python 代码是怎么实现这些概念的，强烈建议去逛逛我的 [Mini Coding Agent](https://github.com/rasbt/mini-coding-agent)。
 
 ## 这和 OpenClaw 比起来有啥区别？
 
@@ -296,6 +290,8 @@ OpenClaw 更像是一个本地运行的通用智能体平台（只是恰好它�
 
 这可能是我迄今为止野心最大的一本书。我整整肝了 1.5 年，在里面塞进了无数的实验。无论是投入的时间、精力还是打磨的程度，这都是我倾注心血最多的一部作品，真心希望大家能喜欢。
 
+![](https://s.baoyu.io/imgs/2026-04-04/components-of-a-coding-agent/cf0ac07d-a38a-410a-a3ce-62b655543cca.jpeg)
+
 在 Manning 和亚马逊上可以找到《从零构建推理模型》。
 
 本书的核心干货包括：
@@ -312,14 +308,8 @@ OpenClaw 更像是一个本地运行的通用智能体平台（只是恰好它�
 
 现在圈内都在热炒 LLM 的“推理（Reasoning）”能力。而在我看来，要想真正搞懂 LLM 语境下的“推理”到底是个什么鬼，最硬核、最透彻的办法就是——从零开始，亲手敲代码搓一个出来！
 
-Amazon 亚马逊 （可预购）
+[Amazon 亚马逊](https://amzn.to/4aAKiFY) （可预购）
 
-Manning 出版社 （抢先体验版已包含完整内容，排版正在收尾，共 528 页）
+[Manning 出版社](https://mng.bz/Nwr7) （抢先体验版已包含完整内容，排版正在收尾，共 528 页）
 
-来源：https://magazine.sebastianraschka.com/p/components-of-a-coding-agent
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+来源：[https://magazine.sebastianraschka.com/p/components-of-a-coding-agent](https://magazine.sebastianraschka.com/p/components-of-a-coding-agent)

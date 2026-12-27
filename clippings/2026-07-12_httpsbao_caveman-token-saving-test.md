@@ -22,19 +22,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-07-12
-
-# “母病速归”式 AI：号称省 65% Token，实测只有 8.5%
-
 作者：
 
 宝玉
+
+![“母病速归”式 AI：号称省 65% Token，实测只有 8.5%](https://s.baoyu.io/imgs/2026-07-12/caveman-token-saving-test/cover-caveman-token-saving-20260712.png)
 
 我把那种号称能省 Token、要求 AI 尽量少说话的 Skill，叫做“电报体 Skill”。
 
@@ -56,7 +48,7 @@ Published on 2026-07-12
 
 ## 一个让 AI 像原始人说话的 Skill
 
-GitHub 上有个叫 Caveman 的项目，做的事情极其简单：给 Claude Code、Codex 等 AI 编程工具加一段提示词，让 Agent 像原始人一样说话。
+GitHub 上有个叫 [Caveman](https://github.com/JuliusBrussee/caveman) 的项目，做的事情极其简单：给 Claude Code、Codex 等 AI 编程工具加一段提示词，让 Agent 像原始人一样说话。
 
 删掉冠词，删掉客套，删掉连接词，只保留技术要素。
 
@@ -78,7 +70,7 @@ GitHub 上有个叫 Caveman 的项目，做的事情极其简单：给 Claude Co
 
 ## 号称省 65%，实测只有 8.5%
 
-JetBrains 最近专门做了一次测试，文章标题就叫：《Does Speaking to Agents Like Cavemen Really Save 65% of Tokens? We Test》。
+JetBrains 最近专门做了一次测试，文章标题就叫：[《Does Speaking to Agents Like Cavemen Really Save 65% of Tokens? We Test》](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/)。
 
 他们用 Claude Code 跑 SkillsBench 里的 86 个真实编程任务，安装 Caveman 和不安装各跑一遍。两边使用相同任务、相同模型、相同配置和相同预算。
 
@@ -95,6 +87,8 @@ JetBrains 最近专门做了一次测试，文章标题就叫：《Does Speaking
 输出 Token：从约 59.2 万降到 54.2 万
 
 有效配对任务：82 组
+
+![宣传节省 65% 与实测节省 8.5% 的对比](https://s.baoyu.io/imgs/2026-07-12/caveman-token-saving-test/illustration-01-token-saving-gap-20260712.png)
 
 因为每次回复都被强制压缩，这个 8.5% 已经接近天花板。日常使用时，Skill 还要自己判断是否触发，实际节省通常只会更少。
 
@@ -129,6 +123,8 @@ diff、报错信息和测试日志
 Caveman 主要压缩的是工具调用之间那几句自然语言说明。代码不能乱改，命令不能缩写，错误信息要原样保留，工具参数更不能写成原始人语法。
 
 它优化的那部分，在整张账单里本来就是零头。
+
+![Agent Token 账单的主要组成](https://s.baoyu.io/imgs/2026-07-12/caveman-token-saving-test/illustration-02-agent-token-bill-20260712.png)
 
 这就像一家公司要压缩差旅费，机票、酒店和打车一项没动，先把员工每天 2 块钱的矿泉水取消了。
 
@@ -200,14 +196,10 @@ Token 很可能也会走同一条路。
 
 选择合适的模型。 简单任务用便宜模型，复杂任务用更可靠的模型，少一次返工往往比省几句说明更值钱。
 
+![真正有效的 Agent 成本优化优先级](https://s.baoyu.io/imgs/2026-07-12/caveman-token-saving-test/illustration-03-real-cost-optimization-20260712.png)
+
 Caveman 当然可以用。你喜欢简洁的回复，或者受够了 Agent 的客套话，它是个有趣而且基本无害的风格插件。
 
 但别把风格优化误当成成本革命。
 
 真正昂贵的从来不是 Agent 多说了几句话，而是它读了太多没用的东西，又把同一件事做了两遍。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

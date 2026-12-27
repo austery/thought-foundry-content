@@ -25,19 +25,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-05
-
-# 我用 AI 翻译的三个阶段：提示词时代 → 推理模型时代 → Agent 时代
-
 作者：
 
 宝玉
+
+![我用 AI 翻译的三个阶段：提示词时代 → 推理模型时代 → Agent 时代](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/cover.png)
 
 我做 AI 翻译这件事，前前后后折腾了快两年。从最早手写提示词，到现在用 Agent 自动分块、并行翻译、审校润色，中间踩了不少坑，也攒了不少经验。最近把这些经验整理成了一个可复用的翻译 Skill，这篇文章聊聊这个 Skill 是怎么一步步迭代出来的。
 
@@ -46,6 +38,8 @@ Published on 2026-03-05
 太长的内容模型处理不了或者效果变差，需要分块，分块了又不好保证前后一致。这些问题不是一次想清楚的，是一轮轮迭代踩出来的。
 
 ## 我用 AI 翻译的三个阶段
+
+![我用 AI 翻译的三个阶段](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/00a-infographic-three-stages.png)
 
 第一个阶段是推理模型出来之前。
 
@@ -60,6 +54,8 @@ Published on 2026-03-05
 第三个阶段是 Agent。
 
 到了 Agent 时代，翻译工作流可以做得更精细。之前所有决策都是我做的：要不要分块、分多大、用什么术语表、翻译质量够不够好。现在很多决策可以交给 Agent，但关键节点由人来确认。
+
+![Agent 翻译工作流](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/00b-infographic-agent-workflow.png)
 
 具体来说，我的 Agent 翻译工作流是这样的：
 
@@ -90,6 +86,8 @@ Agent 翻译不一样，差别在三个地方。
 第三，Agent 可以启动子 Agent 并行工作。 传统提示词翻译，一个模型从头翻到尾。Agent 可以起十个子 Agent，每个只拿共享的提示词文件加自己负责的那一块，独立翻译。速度提升好几倍，每个子 Agent 的上下文负载还更低，因为它只需要关注自己的那一块。
 
 这三个能力组合在一起，让翻译从”写一条好提示词”变成了”设计一套翻译系统”。后面的内容就是这套系统怎么一步步迭代出来的。
+
+![Agent 翻译 vs 提示词翻译对比](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/01-comparison-agent-vs-prompt.png)
 
 ## Skill 怎么创建和迭代
 
@@ -132,6 +130,8 @@ Agent 翻译不一样，差别在三个地方。
 
 这里有个用户体验的考虑：默认是普通模式。你不需要提前判断自己需要什么级别的翻译质量。大多数时候普通模式就够了，看完觉得需要更好，回复”继续润色”就能无缝升级到精细模式。所有中间结果都保存成文件，升级模式时不用重跑前面的步骤。
 
+![三种翻译模式对比](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/02-comparison-three-modes.png)
+
 ## 从串行到并行，解决一致性问题
 
 最初分块翻译是串行的。一个子 Agent 按顺序翻译所有块，上一块的结果放到下一块的上下文里，保证前后连贯。
@@ -146,6 +146,8 @@ Agent 翻译不一样，差别在三个地方。
 
 分块本身也有讲究。最开始按空行分段，会把表格、代码块、列表切断，后续处理很麻烦。后来改成用库做 Markdown AST 解析，只在结构安全的地方切割，比如段落边界、标题之后。
 
+![从串行到并行翻译](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/03-flowchart-serial-to-parallel.png)
+
 ## 提示词传递的四次重构
 
 这部分是迭代次数最多的。
@@ -157,6 +159,8 @@ Agent 翻译不一样，差别在三个地方。
 第三版，把组装好的提示词保存成文件。子 Agent 读这个文件就行。提示词本身成了一个可追溯的中间产物，你可以打开看看生成的提示词对不对，甚至手动改。
 
 第四版，实际测试时发现一个问题：提示词文件里包含了分块列表，子 Agent 看到所有块的信息会混淆，因为它只负责翻译一个块。于是把提示词拆成两部分，共享上下文（背景、术语表、翻译原则）保存为文件，任务指令（翻译哪个文件、保存到哪里）作为调用参数单独传入。
+
+![提示词传递的四次重构](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/04-timeline-prompt-refactor.png)
 
 ## 所有产物都保存成文件
 
@@ -177,6 +181,8 @@ translation.md —— 最终翻译
 某个块翻译质量不好？单独重翻那一块。想看看分析报告有没有遗漏？直接打开 01-analysis.md。想手动调整翻译提示词？改 02-prompt.md 就行。普通模式翻译完想升级到精细模式？前面的文件都在，直接从审校步骤开始。
 
 并行翻译也因此可行，提示词已经是文件了，多个子 Agent 共享同一个文件，天然一致。
+
+![翻译产物文件结构](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/05-infographic-file-artifacts.png)
 
 ## 让 Agent 自己发现问题
 
@@ -201,6 +207,8 @@ Agent 分析出了几个核心模式：隐喻要解读意图而不是直译字�
 然后 Agent 在三个层面做了优化。分析阶段新增了隐喻映射，要求对每个隐喻分析作者意图、直译风险、目标语言处理策略。翻译原则里加了“翻译意图不翻译字面”、“保留情感色彩”。审校阶段专门检查直译隐喻和情感扁平化问题。
 
 整个过程我做的就是：发现问题、提供对比样例、指明方向。具体怎么改 Skill，让 Agent 自己来。
+
+![让 Agent 自己发现问题的迭代循环](https://s.baoyu.io/imgs/2026-03-05/i-built-a-translator-skill/06-flowchart-agent-self-improve.png)
 
 Agent 比你更懂怎么写好提示词，但你要告诉它方向。 你不需要去写 Skill 的具体规则，你需要做的是发现问题、提供好坏的标准，然后让 Agent 自己分析和优化。你测试，你指挥，它执行。
 
@@ -236,16 +244,10 @@ Skill 里设计了一个 EXTEND.md 文件，用户可以设置自己的默认目
 
 从“把这段话翻译成中文”到一个完整的翻译 Skill，这中间的距离比我预想的大。翻译提示词确实简单，但一个好用的翻译工具要处理的问题远不止翻译本身：输入格式、分块策略、术语一致性、质量分级、中间产物管理、个性化配置。这些问题没有一个能靠一条提示词解决，但也没有一个需要你自己从零写代码。你的价值在于判断质量好坏、发现问题、指明方向。具体怎么优化，让 Agent 来。
 
-项目地址：https://github.com/JimLiu/baoyu-skills
+项目地址：[https://github.com/JimLiu/baoyu-skills](https://github.com/JimLiu/baoyu-skills)
 
 安装方法：
 
-> npx skills add https://github.com/jimliu/baoyu-skills --skill baoyu-translate
+> npx skills add [https://github.com/jimliu/baoyu-skills](https://github.com/jimliu/baoyu-skills) --skill baoyu-translate
 
 小龙虾🦞和 Claude code 都可以用。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

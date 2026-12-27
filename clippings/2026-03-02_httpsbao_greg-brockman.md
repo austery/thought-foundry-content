@@ -38,25 +38,17 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-02
-
-# Greg Brockman（OpenAI 联合创始人）把“那场宫斗”讲完整了：董事会、请愿书、马斯克与控制权
-
 作者：
 
 宝玉
+
+![Greg Brockman（OpenAI 联合创始人）把“那场宫斗”讲完整了：董事会、请愿书、马斯克与控制权](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/cover.png)
 
 Greg Brockman 做客 Rick Rubin 的 Tetragrammaton 播客，录了一期超过三小时的长谈。Brockman 是 OpenAI 联合创始人兼总裁，但他不是那种典型的科技公司高管。他至今还在写代码，亲自设计数据中心架构，Fortune 杂志称他为 OpenAI 的"builder-in-chief"（首席建造者）。
 
 这期播客之所以特别，是因为 Rick Rubin 不是科技记者。他是传奇音乐制作人，提问视角完全不同。他不追技术细节，而是追动机、追情感、追意义。结果是 Brockman 展现了科技高管极少展示的一面：面对背叛时的决策逻辑、和马斯克谈判的完整内幕、以及一个北达科他州小镇少年如何走到 AI 最前沿。
 
-原始视频链接：https://www.youtube.com/watch?v=mI30_ueZ7CU
+原始视频链接：[https://www.youtube.com/watch?v=mI30_ueZ7CU](https://www.youtube.com/watch?v=mI30_ueZ7CU)
 
 以下是要点速览：
 
@@ -84,8 +76,7 @@ Brockman 说 2025 年一个明显趋势是人们开始把 ChatGPT 用在非常�
 
 他总结了一个规律：如果某个应用现在“凑合能用”，那一年后你应该期待它变得出色。
 
-> 在 OpenAI，你活在未来。
-> （“That's one of the amazing things about working at OpenAI—is you live in the future.”）
+> 在 OpenAI，你活在未来。 （“That's one of the amazing things about working at OpenAI—is you live in the future.”）
 
 ## “Sam 被世界严重误解了”
 
@@ -93,8 +84,7 @@ Rubin 说 Sam Altman 似乎在外界引发了很强烈的反应，问 Brockman �
 
 Brockman 的回答非常明确：Sam 是一个好人，而这种善良反而成了被攻击的把柄。
 
-> 每一种指控都是一种自白。
-> （“Every accusation is a confession.”）
+> 每一种指控都是一种自白。 （“Every accusation is a confession.”）
 
 意思是批评者把自己不安全的东西投射到了 Sam 身上。
 
@@ -111,6 +101,8 @@ Brockman 先交代了背景：在那之前一年到一年半，OpenAI 内部一�
 然后他讲述了那一天的经过。
 
 他正在写代码，准备提交一个他兴奋了很久的改动。收到邀请他加入视频通话的消息。他进入 Google Meet 预览屏，看到在线的是董事会成员，但 Sam 不在。他立刻觉得不对，点了加入。
+
+![Brockman 发现 Sam 不在视频通话中的震惊瞬间](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/01-scene-boardroom-shock.png)
 
 董事会告诉他：Sam 被解雇了，Mira Murati 是临时 CEO，他被撤出董事会。他们说他对公司很重要，是一个“能把事情做成的人”，希望他留下。而且这甚至不是在问他愿不愿意留，而是直接在通知他“这是你的新角色”。
 
@@ -130,16 +122,19 @@ Rubin 问是不是毫无预兆。Brockman 说是的，非常震惊。但因为�
 
 她说："走。"
 
+![Brockman 告诉妻子股权可能归零，妻子坚定回答"走"](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/02-scene-wife-decision.png)
+
 他们一直在推迟要孩子，就是为了让他能全力以赴做 OpenAI。为此投入了八年。但他们都相信 AI 造福人类的使命。
 
 他打电话给 Sam。Sam 说：“我大概去开个新公司吧。”
 
 Brockman 说："不，Sam，我们一起开。"
 
+![Brockman 和 Sam 的电话：决定一起重新开始](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/03-scene-call-sam.png)
+
 当天辞职。
 
-> 使命大于公司实体。
-> （“The mission is bigger than the corporate entity.”）
+> 使命大于公司实体。 （“The mission is bigger than the corporate entity.”）
 
 ## 72 小时“革命”：10% 的概率夺回 OpenAI
 
@@ -165,6 +160,8 @@ Brockman 他们在一天之内把原本容纳小团队的“救生艇”方案�
 
 那天晚上，员工自发组织了一封请愿书给董事会，要求撤回决定。编辑的人太多，Google Docs 崩溃了——不得不指定专人负责往文档里添加签名。最终 95% 的员工签了。
 
+![770 名员工的请愿书让 Google Docs 崩溃，95% 签名](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/04-scene-petition-crash.png)
+
 Brockman 很晚才睡，一直在安慰那些不知道该怎么办的人。凌晨五点他醒了，刷 Twitter。
 
 他看到了 Ilya Sutskever 的帖子。
@@ -176,6 +173,8 @@ Brockman 很晚才睡，一直在安慰那些不知道该怎么办的人。凌�
 “解雇发生的时候，我只感到一种距离感。就是那种——你怎么能这样对我？”
 
 "但在那个早晨，看到 Ilya 的帖子，我感到了宽恕。"
+
+![凌晨五点，Brockman 在手机上看到 Ilya 的帖子，感到宽恕](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/05-scene-forgiveness-dawn.png)
 
 又花了大约两天来谈判回归。核心是组建一个新董事会——旧董事会能接受的、他们也能接受的一套人选。
 
@@ -225,6 +224,8 @@ Brockman 和 Ilya 认真考虑了这个方案。然后他们做了一个思想�
 
 答案是不安心。所以他们要求某种否决机制——至少在其他所有人都投反对票的情况下，可以推翻控制者的决定。但双方无法达成一致。他们说了不。
 
+![马斯克要求绝对控制权，Brockman 和 Ilya 坚定拒绝](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/06-scene-musk-negotiation.png)
+
 Rubin 问是否以不愉快收场。Brockman 说那个谈判失败的瞬间非常痛苦。这轮谈判持续了五到六周，期间没做任何实际工作，全在谈条件。“非常情绪化地消耗人。”他以为一切都完了。
 
 ## Tesla 合并方案与 ICO 插曲
@@ -266,6 +267,8 @@ Brockman 团队不愿意。原因很简单——不同的业务、不同的文�
 > OpenAI 相对 Google 的成功概率是 0%，不是 1%。如果不在资源和执行上发生剧变，就是 0%。
 
 Brockman 说他被这封邮件打击了整整一天。
+
+![度假中的 Brockman 收到马斯克"0% 成功概率"邮件](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/07-scene-zero-percent-email.png)
 
 Rubin 说：我觉得他发这封邮件就是因为他真的觉得你们注定失败。Brockman 同意，说这确实是马斯克那一年的主旋律。"
 
@@ -322,6 +325,8 @@ Rubin 问有没有什么他以为 AI 擅长但实际不擅长的，或者反过�
 Rubin 问他是否还在写代码。是的。 对于他这个职位的人来说很不寻常。
 
 Brockman 说他知道正确方向的方式就是从前线领导。”这个领域变化太快了。有时候正确的决定是公司战略层面的，有时候就是非常细微的，比如这个 API 应该怎么设计、这段软件应该怎么架构。你必须亲身去感受。”
+
+![Brockman 在屏幕前写代码——Fortune 称他为 builder-in-chief](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/11-scene-coding-frontline.png)
 
 他举了一个例子：做 API 产品的过程。他们有 GPT-3 这个“找问题的技术”（通常产品开发是反过来的，先有问题再找方案）。2020 年 1 月他开着车在旧金山到处找愿意试用的公司。“有些朋友纯粹看在面子上才接了会。”然后三月全世界因为 COVID 停摆了。
 
@@ -419,6 +424,8 @@ Brockman 说这已经发生了。
 
 教授的反应是："这是第一次，我觉得这个系统在思考。"
 
+![物理教授看到 AI 推翻了学界共识，震惊不已](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/12-scene-physics-discovery.png)
+
 相关论文已经提交发表。
 
 Rubin 追了一个更尖锐的问题：如果企业为了避免争议而限制 AI 做这种事，“它不能做它能做的事——这才是我对 AI 最大的担忧”。
@@ -485,6 +492,8 @@ Brockman 在北达科他州长大。从 Fargo 往北开一小时到 Grand Forks�
 
 > 我不会走任何一条路。我会在树林里自己开辟道路。
 
+![少年 Brockman 在北达科他雪地中选择自己开路](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/10-scene-north-dakota-path.png)
+
 ## 化学奥林匹克：天赋 vs. 努力
 
 化学奥林匹克的故事是全场最有教育意义的一个。
@@ -505,6 +514,8 @@ Brockman 在北达科他州长大。从 Fargo 往北开一小时到 Grand Forks�
 
 > 它永远不会变容易，你只是变快了。
 
+![化学奥赛：从第一年被碾压到第二年逆袭夺银](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/09-scene-chemistry-olympiad.png)
+
 ## Stripe 的第四号员工
 
 Brockman 从哈佛转学到 MIT，后来从 MIT 辍学加入 Stripe。
@@ -516,6 +527,8 @@ Brockman 从哈佛转学到 MIT，后来从 MIT 辍学加入 Stripe。
 在 MIT 期间他收到了一封邮件，来自一个在做支付的创业公司。他飞去见了 Patrick Collison（Stripe 联合创始人），两人一见如故——一样的 Kinesis 分体键盘，都用 Dvorak 键盘布局，聊防火墙、聊内核。
 
 关键的认知冲击是：Patrick 和他同龄（21 岁），已经在做创业了。"我们两个人中有一个是错的。我很想知道是谁。"
+
+![Brockman 与 Patrick Collison 初次见面，同款键盘一见如故](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/13-scene-stripe-meeting.png)
 
 他在四天内决定加入。当时 Stripe 只有四个人。
 
@@ -540,6 +553,8 @@ Brockman 从哈佛转学到 MIT，后来从 MIT 辍学加入 Stripe。
 Brockman 说他有这张翻转图表的照片。“这实际上就是 OpenAI 过去十年一直在做的事。”
 
 2016 年初，OpenAI 正式在 Brockman 的客厅开工。一张黑色椭圆木桌、几张沙发、一台大屏电视。第一天没有白板——两个研究员想写东西的时候才发现这个问题，Brockman 立刻出去买了一块。”我觉得自己从第一天起就在创造价值。”
+
+![2016 年初，OpenAI 创始团队在 Brockman 客厅的起点](https://s.baoyu.io/imgs/2026-03-01/greg-brockman/08-scene-living-room-founding.png)
 
 客厅里的创始团队：Sam Altman、Ilya Sutskever、Wojciech Zaremba、Vicki Cheung、Pam Vagata、John Schulman、Andrej Karpathy。
 
@@ -601,10 +616,4 @@ Brockman 在这次三小时的对话中反复回到三个主题。第一， AGI 
 
 值得持续关注的信号： OpenAI 的 Agent-first 目标能否在 2026 年 3 月如期实现；AI 推翻物理假设的那篇论文是否得到同行验证；以及当算力成为个人生产力的核心要素时，供应链瓶颈何时能缓解。
 
-完整播客请收听：https://www.tetragrammaton.com/content/greg-brockman-part1
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整播客请收听：[https://www.tetragrammaton.com/content/greg-brockman-part1](https://www.tetragrammaton.com/content/greg-brockman-part1)

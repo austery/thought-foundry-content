@@ -23,19 +23,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-07-11
-
-# 一文看懂ChatGPT、Codex、Work 的差别
-
 作者：
 
 宝玉
+
+![一文看懂ChatGPT、Codex、Work 的差别](https://s.baoyu.io/imgs/2026-07-11/chatgpt-work-codex-guide/cover-chatgpt-codex-work-20260711.png)
 
 很多人搞不清楚 ChatGPT、Work、Codex 到底有什么区别，也不知道它们的额度是独立的还是共享的。
 
@@ -47,37 +39,11 @@ Published on 2026-07-11
 
 ## Chat、Work、Codex，一句话说清区别
 
-模式
-
-主要用途
-
-读取的内容
-
-交付的结果
-
-Chat
-
-快速问答、讨论、生成内容
-
-当前对话和你提供的材料
-
-一段回答或内容
-
-Work
-
-跨应用完成知识工作
-
-邮件、文档、聊天记录、日历、业务系统
-
-文档、表格、幻灯片、网页应用等成品
-
-Codex
-
-在代码仓库里完成开发任务
-
-项目文件、代码、测试和 Git 上下文
-
-代码变更、diff、测试结果、PR
+| 模式 | 主要用途 | 读取的内容 | 交付的结果 |
+| --- | --- | --- | --- |
+| Chat | 快速问答、讨论、生成内容 | 当前对话和你提供的材料 | 一段回答或内容 |
+| Work | 跨应用完成知识工作 | 邮件、文档、聊天记录、日历、业务系统 | 文档、表格、幻灯片、网页应用等成品 |
+| Codex | 在代码仓库里完成开发任务 | 项目文件、代码、测试和 Git 上下文 | 代码变更、diff、测试结果、PR |
 
 打个比方：
 
@@ -86,6 +52,8 @@ Chat 是你问“番茄炒蛋怎么做”，它告诉你步骤。
 Work 是你说“帮我准备一桌晚餐”，它自己去冰箱找食材、炒菜、摆盘。
 
 Codex 是你说“这个菜谱 App 有 bug”，它打开代码自己修。
+
+![OpenAI 官方展示的 ChatGPT Work 桌面端模式选择](https://s.baoyu.io/imgs/2026-07-11/chatgpt-work-codex-guide/official-chatgpt-work-desktop.webp)
 
 图：OpenAI 官方发布页中的 ChatGPT Work 桌面端界面。
 
@@ -96,6 +64,8 @@ Codex 是你说“这个菜谱 App 有 bug”，它打开代码自己修。
 Work 的目标不一样。你先把日常工具接进去：Slack、Gmail、Google Drive、SharePoint、Teams、日历、CRM、项目管理工具都可以。OpenAI 把这些连接能力称为 plugins。
 
 接好以后，你只需要告诉它想要什么结果。它会去不同应用里拉取数据、整合信息，最后生成可以直接交付的成品。你也可以在提示词中用 @ 加应用名，明确指定它从哪里找资料。
+
+![OpenAI 官方展示的 ChatGPT plugins 目录](https://s.baoyu.io/imgs/2026-07-11/chatgpt-work-codex-guide/official-chatgpt-work-plugins.webp)
 
 图：OpenAI 官方展示的统一 plugins 目录。
 
@@ -122,6 +92,8 @@ Virgin Atlantic 的数字产品负责人用它做竞品对标，让 ChatGPT 调�
 收到新反馈时，自动更新演示文稿。
 
 这些任务可以在后台运行。桌面端还能使用内置浏览器查资料，并通过 Computer Use 操作电脑上的其他应用。
+
+![OpenAI 官方展示的 Scheduled Tasks](https://s.baoyu.io/imgs/2026-07-11/chatgpt-work-codex-guide/official-chatgpt-work-scheduled.webp)
 
 图：OpenAI 官方展示的 ChatGPT Scheduled Tasks。
 
@@ -153,6 +125,8 @@ Work 已经开始在网页和手机端上线，Pro、Enterprise 和 Edu 优先�
 
 Codex 模式只能在桌面端选择。手机上不能直接进入 Codex 模式，但可以通过 ChatGPT App 的 Remote 标签，远程查看桌面上正在运行的 Codex 任务。
 
+![OpenAI 官方展示的 ChatGPT Work 网页端与移动端](https://s.baoyu.io/imgs/2026-07-11/chatgpt-work-codex-guide/official-chatgpt-work-web-mobile.webp)
+
 图：OpenAI 官方展示的 ChatGPT Work 网页端与移动端入口。
 
 需要注意的是：网页或手机端的 Work 对话与桌面端 Work 对话目前不互通。云端是云端，本地是本地；Chat 对话则可以在网页和桌面端之间同步。
@@ -173,33 +147,14 @@ Work 和 Codex 使用另一个池子，OpenAI 称为“智能体用量”（agen
 
 Work 不是独立付费产品。它与 Codex 共用智能体额度，包含在现有的 ChatGPT 订阅中。所有计划都能使用，从免费版到企业版，区别主要是额度。
 
-计划
-
-价格与定位
-
-Free
-
-可以试用 Work 和 Codex，额度非常有限；美国地区有广告
-
-Go
-
-8 美元/月，额度约为免费版的 10 倍；桌面端可有限使用 GPT-5.6 Terra；没有 Deep Research 和 Agent Mode；有广告
-
-Plus
-
-20 美元/月，第一个无广告且功能完整的档位；包含 Deep Research、Codex 和 Agent Mode
-
-Pro
-
-100 或 200 美元/月；100 美元档额度约为 Plus 的 5 倍，200 美元档约为 20 倍，面向重度用户
-
-Business
-
-20 美元/月/人起，按年付；月付 25 美元；至少 2 人，包含 SSO 和合规控制，数据默认不用于训练
-
-Enterprise
-
-定制报价，150 人起
+| 计划 | 价格与定位 |
+| --- | --- |
+| Free | 可以试用 Work 和 Codex，额度非常有限；美国地区有广告 |
+| Go | 8 美元/月，额度约为免费版的 10 倍；桌面端可有限使用 GPT-5.6 Terra；没有 Deep Research 和 Agent Mode；有广告 |
+| Plus | 20 美元/月，第一个无广告且功能完整的档位；包含 Deep Research、Codex 和 Agent Mode |
+| Pro | 100 或 200 美元/月；100 美元档额度约为 Plus 的 5 倍，200 美元档约为 20 倍，面向重度用户 |
+| Business | 20 美元/月/人起，按年付；月付 25 美元；至少 2 人，包含 SSO 和合规控制，数据默认不用于训练 |
+| Enterprise | 定制报价，150 人起 |
 
 额度计费从 4 月开始改成按 Token 消耗。更强的模型和 Fast 模式会消耗更多。Plus 与 Pro 用户在额度用完后，可以购买额外 credits 继续使用。
 
@@ -207,29 +162,11 @@ Enterprise
 
 GPT-5.6 有三个子型号：
 
-型号
-
-定位
-
-API 价格（每百万 Token，输入/输出）
-
-Sol
-
-能力最强，适合复杂推理和高难度编程
-
-5 / 30 美元
-
-Terra
-
-能力与成本居中，适合作为日常默认选择
-
-2.5 / 15 美元
-
-Luna
-
-最快、最便宜，适合简单任务或对速度敏感的场景
-
-1 / 6 美元
+| 型号 | 定位 | API 价格（每百万 Token，输入/输出） |
+| --- | --- | --- |
+| Sol | 能力最强，适合复杂推理和高难度编程 | 5 / 30 美元 |
+| Terra | 能力与成本居中，适合作为日常默认选择 | 2.5 / 15 美元 |
+| Luna | 最快、最便宜，适合简单任务或对速度敏感的场景 | 1 / 6 美元 |
 
 Free 和 Go 用户只能使用 Terra。Plus 及以上可以选择三个型号，也能调节 effort 级别。
 
@@ -301,20 +238,14 @@ Claude Cowork 的跨设备同步目前走得更靠前：同一个会话可以在
 
 ## 参考资料
 
-原始 Thread 第一条
+[原始 Thread 第一条](https://x.com/dotey/status/2075652538058109385)
 
-原始 Thread 第二条：ChatGPT Work 与 Claude Cowork 对比
+[原始 Thread 第二条：ChatGPT Work 与 Claude Cowork 对比](https://x.com/dotey/status/2075654589022437728)
 
-OpenAI：ChatGPT is now a partner for your most ambitious work
+[OpenAI：ChatGPT is now a partner for your most ambitious work](https://openai.com/index/chatgpt-for-your-most-ambitious-work/)
 
-OpenAI 帮助中心：ChatGPT Work and Codex
+[OpenAI 帮助中心：ChatGPT Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)
 
-OpenAI Codex Pricing
+[OpenAI Codex Pricing](https://developers.openai.com/codex/pricing)
 
-ChatGPT Pricing
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+[ChatGPT Pricing](https://chatgpt.com/pricing/)

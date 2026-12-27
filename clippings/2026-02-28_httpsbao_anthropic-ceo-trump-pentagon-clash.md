@@ -29,19 +29,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-28
-
-# 被封杀当晚，OpenAI 拿到了相同条款——Amodei 首次专访揭开 Anthropic 与五角大楼冲突内幕
-
 作者：
 
 宝玉
+
+![被封杀当晚，OpenAI 拿到了相同条款——Amodei 首次专访揭开 Anthropic 与五角大楼冲突内幕](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/cover.png)
 
 2026 年 2 月 27 日，对 Anthropic 来说是漫长的一天。
 
@@ -49,9 +41,11 @@ Published on 2026-02-28
 
 当晚，Anthropic CEO Dario Amodei 接受了 CBS News 的独家专访。这是事件发生后他第一次面对镜头。在近 30 分钟的对话中，他谈到了与五角大楼谈判破裂的始末，包括 3 天最后通牒、充满模糊法律术语的“妥协”条文，以及他为什么坚持两条红线不可让步。他将政府的行动定性为“报复性和惩罚性的”，并表示将在法庭上挑战供应链风险认定。
 
-原始视频链接：http://www.youtube.com/watch?v=MPTNHrq_4LU
+![](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/ytcover.jpg) 原始视频链接：[http://www.youtube.com/watch?v=MPTNHrq_4LU](http://www.youtube.com/watch?v=MPTNHrq_4LU)
 
 以下是访谈核心内容。
+
+![2月27日事件时间线](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/01-timeline-feb27-events.png)
 
 ## 要点速览
 
@@ -77,6 +71,8 @@ Amodei 的回答从一个可能出乎许多观众意料的事实开始：Anthrop
 
 > 在保卫自己免受外部威胁的同时，我们必须以捍卫民主价值观的方式来做这件事。
 > （”As we defend ourselves against our adversaries, we have to do so in ways that defend our democratic values and preserve our democratic values.”）
+
+![98% 共识 vs 2% 红线](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/02-infographic-98vs2-redlines.png)
 
 ## 【2】两条红线：技术超前于法律，AI 让此前不可能的事变成了可能
 
@@ -107,6 +103,8 @@ Amodei 首次披露了谈判细节。五角大楼给了 Anthropic 3 天最后通
 他引用了五角大楼首席发言人 Sean Parnell 在截止日前一天的推文作为佐证——Parnell 重申了五角大楼的立场：“我们只允许所有合法用途（all lawful use）。” 这恰恰是他们从一开始就在坚持的措辞，与所谓的“原则上同意”形成了鲜明矛盾。
 
 【注：Sean Parnell 是特朗普政府任命的五角大楼首席发言人暨国防部长高级顾问。在谈判期间，另一位关键角色是国防部研究与工程副部长 Emil Michael（前 Uber 高管），他曾在社交媒体上公开称 Amodei 是”骗子”，并指控他有”上帝情结”（God complex），试图”亲自控制美国军队”。】
+
+![3天谈判破裂过程](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/03-flowchart-negotiation-breakdown.png)
 
 ## 【4】回应特朗普”自私”指控：即使被封杀也承诺帮助过渡
 
@@ -229,6 +227,8 @@ Amodei 说，供应链认定的实际影响范围远没有 Hegseth 推文暗示�
 
 这与 Anthropic 被惩罚的理由完全相同。
 
+![同一晚上的两种命运](https://s.baoyu.io/imgs/2026-02-28/anthropic-ceo-trump-pentagon-clash/04-comparison-anthropic-vs-openai.png)
+
 多家媒体指出了这个矛盾。CNN 报道称“目前不清楚 OpenAI 的协议与 Anthropic 想要的有什么不同”。Fortune 的分析更加尖锐：关键区别可能在于措辞方式——Anthropic 试图在合同中明确写出这些限制，而 OpenAI 同意五角大楼可以将其技术用于“任何合法目的”，同时 Altman“也说将这些限制写入了协议”。两者如何同时成立，“不得而知”。
 
 Axios 的报道提供了另一个视角：一位知情人士透露，OpenAI 协议中的限制“反映的是现有美国法律和五角大楼的政策”，意图不是“发明新的法律标准”。而 Anthropic 的核心关切恰恰在于——现有法律已经跟不上 AI 的能力了。
@@ -247,10 +247,4 @@ OpenAI 在同一个晚上获得了包含相同限制的合同，连五角大楼�
 
 Amodei 选择了说“不”。代价是一份 2 亿美元的合同、一个“供应链风险”的标签，以及总统在社交媒体上的点名攻击。他说 Anthropic 会没事的。时间会告诉我们答案。
 
-完整访谈视频：http://www.youtube.com/watch?v=MPTNHrq_4LU
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[http://www.youtube.com/watch?v=MPTNHrq_4LU](http://www.youtube.com/watch?v=MPTNHrq_4LU)

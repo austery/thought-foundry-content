@@ -28,25 +28,19 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-28
-
-# Notion 联合创始人 Simon Last：我从去年夏天起就没写过一行代码了
-
 作者：
 
 宝玉
+
+![Notion 联合创始人 Simon Last：我从去年夏天起就没写过一行代码了](https://s.baoyu.io/imgs/2026-03-28/from-note-taking-app-to-ai-workspace-the-simon-last-interview/ytcover.jpg)
 
 Simon Last 是 Notion 的联合创始人，也是 Notion AI 背后的核心推动者。他和另一位联合创始人 Ivan Zhao 在 2013 年创办 Notion，目前平台用户超过 1 亿。在这期访谈中，Simon 讲了 Notion AI 从 2022 年墨西哥全员大会上的 GPT-4 初体验开始，经历写作助手、语义搜索、通用 Agent 三四次失败，到最近发布 Custom Agent 的完整历程。他还分享了自己怎么用编码 Agent 工作（个人纪录：一个 Agent 连续跑了 13 天），以及 Notion 的使命如何从“帮人做事的工具”变成“帮人管理 Agent 的工具”。
 
 访谈来源：No Priors 播客第 153 期，2026 年 3 月 12 日，主持人 Sarah Guo
 
-原始视频：https://www.youtube.com/watch?v=1dYThQgOyZU
+![](https://baoyu.io/blog/imgs/ytcover.jpg)
+
+原始视频：[https://www.youtube.com/watch?v=1dYThQgOyZU](https://www.youtube.com/watch?v=1dYThQgOyZU)
 
 ## 要点速览
 
@@ -70,12 +64,13 @@ Sarah 问 Simon，听说 Notion 第一次接触 GPT-4 是在墨西哥的公司�
 
 Simon 说那是 2022 年。他一直在关注 AI 领域的进展，但直到拿到 GPT-4 的测试权限，事情才变得“非常、非常真实”。当时他和 Ivan 都拿到了一个类似 ChatGPT 的早期界面，两人立刻发现了两件事：一是这个模型够聪明，能理解比较复杂的指令，能帮你写东西、改东西；二是它的知识面极深极广。
 
-> 当我们试用之后，对我们俩来说立刻就很清楚：现在就是开始思考怎么应用它的时候了。它只会越来越好。
-> （“When we played with it, it became just instantly clear to both of us, okay, the time is now to start thinking about how to apply this. It's only going to get better.”）
+> 当我们试用之后，对我们俩来说立刻就很清楚：现在就是开始思考怎么应用它的时候了。它只会越来越好。 （“When we played with it, it became just instantly clear to both of us, okay, the time is now to start thinking about how to apply this. It's only going to get better.”）
 
 他们立刻形成了一个短期计划和一个长期计划。短期很明显：文档里的写作助手，选中文本让 AI 帮你改写或生成。团队组了一个突击小队，两三个月后就发布了。长期计划更大胆：做一个通用 Agent，给它 Notion 里所有人类能用的工具，让它能自己创建数据库、写文档、做搜索，把这些串起来完成更长链条的任务。
 
 短期计划很快就上线了。长期计划那时候根本跑不通。
+
+![Notion AI 演进时间线：从 2022 年 GPT-4 初体验到 2026 年 Custom Agent](https://s.baoyu.io/imgs/2026-03-28/01-timeline-notion-ai-evolution.png)
 
 【注：Simon 和 Ivan 通过 Twitter 上的 Tools for Thought（思维工具）社区认识，2013 年创办 Notion。Notion 2024 年达到 1 亿用户，2025 年 ARR 约 6 亿美元，估值约 110 亿美元。】
 
@@ -107,10 +102,11 @@ Simon 说这已经成了内部的一个梗了。大概每六个月重写一次�
 
 他认为这是很多公司犯的一个关键错误：做了一版就固定下来不动了。你必须时刻关注模型和技术的最新状态，然后围绕当前状态深度设计整个系统和产品。这意味着每六个月就得重写。
 
-> 我觉得这挺好玩的。这是流程的一部分。你可以重新开始，重新思考。
-> （“I find it pretty fun. It's part of the process. You get to restart and rethink it.”）
+> 我觉得这挺好玩的。这是流程的一部分。你可以重新开始，重新思考。 （“I find it pretty fun. It's part of the process. You get to restart and rethink it.”）
 
 他说他们马上要发布新版 harness，同时已经在想下一版了。
+
+![AI harness 重写循环：约每六个月设计、构建、推倒、重来](https://s.baoyu.io/imgs/2026-03-28/02-flowchart-harness-rewrite-cycle.png)
 
 ## 【4】编码 Agent 改变了一切
 
@@ -120,10 +116,11 @@ Simon 说完全正确。他 2025 年 4 月左右开始用 Claude Code，从此�
 
 他把编码 Agent 的演化分了几个阶段：先是 Tab 自动补全的时代，然后是能帮你插入和改写一些代码，但真正的转折是 Agent 开始能端到端地实现、验证和维护代码。
 
+![编码 Agent 能力演化：从 Tab 补全到 Agent 管理者](https://s.baoyu.io/imgs/2026-03-28/03-timeline-coding-agent-stages.png)
+
 关键在于：你需要认真思考架构和验证循环。不是“凭感觉编程”（vibe coding），不是随口说一句你想要什么就完事了。你得想清楚“我要做什么改动？怎么验证它是对的？怎么安全部署？”然后让 Agent 帮你执行这个过程。
 
-> 用得好的话，你可以做比以前更雄心勃勃的事情，而且比人写的更健壮。用得差的话，产出全是垃圾。
-> （“If you do it well, you can be much more ambitious about what you're building and also make it much more robust than you could have done with humans writing it. And then the flip side is, if you do it badly, it's all slop.”）
+> 用得好的话，你可以做比以前更雄心勃勃的事情，而且比人写的更健壮。用得差的话，产出全是垃圾。 （“If you do it well, you can be much more ambitious about what you're building and also make it much more robust than you could have done with humans writing it. And then the flip side is, if you do it badly, it's all slop.”）
 
 他还提到了 Notion 内部的一个有趣变化。设计团队做了一个叫 Design Playground 的 git 仓库，就是一个简化版的 Notion，里面有一堆 UI 基础组件和一个内置 Agent。所有设计师都可以快速搭建高保真、可部署的原型。以前讨论设计方案是指着一张静态图说“这个会长什么样？”，现在设计师直接给你一个可以打开的 URL。
 
@@ -143,8 +140,7 @@ Simon 说核心变化是：每个人的产出上限都大幅提高了，而产�
 
 Sarah 追问：普通工程师和那些特别会用工具的工程师之间，差距会不会越来越大？
 
-> 差距更大了。如果你现在会用这些工具，你可以成为 100 倍甚至 1000 倍工程师。最低门槛没变，但上限极大地提高了。
-> （“You can be a 100 or 1,000x engineer if you're using the tools right now. The minimum bar has not changed, but the maximum bar has extremely increased.”）
+> 差距更大了。如果你现在会用这些工具，你可以成为 100 倍甚至 1000 倍工程师。最低门槛没变，但上限极大地提高了。 （“You can be a 100 or 1,000x engineer if you're using the tools right now. The minimum bar has not changed, but the maximum bar has extremely increased.”）
 
 ## 【6】三四次失败之后，Agent 终于上线了
 
@@ -168,8 +164,9 @@ Simon 说他最兴奋的一个方向是让 Agent 能从一个初始内核出发�
 
 Sarah 确认：所以 Notion 的 Agent 是那种更广义的定义，写代码也是一种工具？
 
-> 编码 Agent 就是 AGI 的内核。AGI 就会是一个编码 Agent。代码是表达确定性逻辑非常好的原语。
-> （“I think of coding agents as the kernel of AGI. AGI will be a coding agent, and code is just a really useful primitive for representing deterministic logic.”）
+> 编码 Agent 就是 AGI 的内核。AGI 就会是一个编码 Agent。代码是表达确定性逻辑非常好的原语。 （“I think of coding agents as the kernel of AGI. AGI will be a coding agent, and code is just a really useful primitive for representing deterministic logic.”）
+
+![编码 Agent 是 AGI 内核：从代码能力出发自我扩展能力边界](https://s.baoyu.io/imgs/2026-03-28/04-framework-agi-kernel.png)
 
 Simon 认为这对知识工作 Agent 特别有意义：它可以自己”长出”新能力。集成不存在？自己建。需要连接新数据源？自己接。
 
@@ -207,6 +204,8 @@ Sarah 总结：所以你们在做用户研究，只不过用户是 Agent。
 
 Simon 笑着说：对，而且这个”用户”随时可以聊天，你有无限的访问权限，还能写脚本批量测试。
 
+![Notion API 重设计：从冗余 JSON 到 Markdown 方言 + SQLite](https://s.baoyu.io/imgs/2026-03-28/05-comparison-api-redesign.png)
+
 ## 【10】13 天不间断
 
 Sarah 问到 Simon 个人的 Agent 工作流。
@@ -217,8 +216,7 @@ Simon 说他正在做一个新原型，同时跑着好几个 Agent。他的日�
 
 Sarah 说：那就是胜利。
 
-> 对，那就是胜利。我的个人纪录是一个编码 Agent 连续跑了 13 天没停过，一直在按任务列表工作。
-> （“My personal record is that I've had a coding agent running for, I think it was 13 days straight, without stopping and just basically working through tasks.”）
+> 对，那就是胜利。我的个人纪录是一个编码 Agent 连续跑了 13 天没停过，一直在按任务列表工作。 （“My personal record is that I've had a coding agent running for, I think it was 13 days straight, without stopping and just basically working through tasks.”）
 
 Sarah 承认自己这周也多次半夜醒来检查 Agent 是不是还在跑。Simon 说他也是，每天睡前都要最后确认一遍它还在转。
 
@@ -234,6 +232,8 @@ Simon 说他在最初会检查 Agent 学到的规则是否合理，但一旦信�
 
 他的通用模式是：先做原型，放在审批模式下密切观察，跑几轮之后确认它在正常工作，然后完全放手。
 
+![Simon 的多 Agent 并行工作模式：人休息，Agent 不停](https://s.baoyu.io/imgs/2026-03-28/06-scene-agent-workflow.png)
+
 ## 【11】从“做事的工具”变成“管 Agent 的工具”
 
 Sarah 提到 Simon 和 Ivan 最初是在 Tools for Thought 社区认识的。经过这几年的 AI 变革，Notion 的核心定位变了吗？
@@ -244,8 +244,9 @@ AI 之前，Notion 的目标是为人类创造最好的直接执行工作的工�
 
 现在的目标是为人类创造最好的管理 Agent 来替你工作的工具。
 
-> 之前的目标是创造最好的工具让人直接做事。现在的目标是创造最好的工具让人管理 Agent 替你做事。这是一个很大的转变。
-> （“Before AI, our goal was to create the best tool for humans to directly perform their work. And then now the goal is to create the best tool for humans to manage agents to do the work for them. That's a big shift.”）
+> 之前的目标是创造最好的工具让人直接做事。现在的目标是创造最好的工具让人管理 Agent 替你做事。这是一个很大的转变。 （“Before AI, our goal was to create the best tool for humans to directly perform their work. And then now the goal is to create the best tool for humans to manage agents to do the work for them. That's a big shift.”）
+
+![Notion 使命转变：从人直接做事到人管理 Agent 做事](https://s.baoyu.io/imgs/2026-03-28/07-comparison-mission-shift.png)
 
 但他接着说了一个重要的发现：Notion 之前构建的所有原语，在 Agent 时代依然非常有用。文档依然需要，Agent 很喜欢写 Markdown。数据库依然需要，结构化数据依然是刚需。如果你有 100 个后台编码 Agent 在同时工作，你不会想要 100 个聊天窗口，你会想要一个看板。 跟以前一样。
 
@@ -271,20 +272,15 @@ Simon 说他们定期做内部 workshop 和 hackathon。一个月前他刚跟人
 
 ## Q&A
 
-Notion 的 AI harness 多久重写一次？为什么？
-大约每六个月一次。因为模型和技术进步太快，系统必须紧贴当前状态设计，做完一版就不动是常见错误。
+Notion 的 AI harness 多久重写一次？为什么？ 大约每六个月一次。因为模型和技术进步太快，系统必须紧贴当前状态设计，做完一版就不动是常见错误。
 
-编码 Agent 对团队规模有影响吗？
-个人产出上限大幅提高，但 Notion 的团队规模没有显著缩小。小团队一直更好，这一点在 AI 前后没有本质变化。
+编码 Agent 对团队规模有影响吗？ 个人产出上限大幅提高，但 Notion 的团队规模没有显著缩小。小团队一直更好，这一点在 AI 前后没有本质变化。
 
-Notion 怎么为 Agent 设计 API？
-页面读写用 Markdown 方言，数据库用 SQLite。设计方法是经验主义试错加第一性原理推演：既看 Agent 实际表现，也想模型训练数据的先验。
+Notion 怎么为 Agent 设计 API？ 页面读写用 Markdown 方言，数据库用 SQLite。设计方法是经验主义试错加第一性原理推演：既看 Agent 实际表现，也想模型训练数据的先验。
 
-Custom Agent 和 Personal Agent 有什么区别？
-Personal Agent 跟用户有相同权限，被动响应用户请求。Custom Agent 默认无权限需要授权，可以按计划或触发器在后台自主运行。
+Custom Agent 和 Personal Agent 有什么区别？ Personal Agent 跟用户有相同权限，被动响应用户请求。Custom Agent 默认无权限需要授权，可以按计划或触发器在后台自主运行。
 
-Simon 认为 AGI 会长什么样？
-AGI 就是一个编码 Agent。代码是表达确定性逻辑的最好原语，而能写代码的 Agent 可以不断自我扩展能力。
+Simon 认为 AGI 会长什么样？ AGI 就是一个编码 Agent。代码是表达确定性逻辑的最好原语，而能写代码的 Agent 可以不断自我扩展能力。
 
 Simon 在这次对话里反复传递的核心信息有三个：第一，AI 系统必须跟着模型能力持续重写，不能做一版就停；第二，编码 Agent 不只是开发者的效率工具，它是 Agent 自我进化的关键能力；第三，生产力软件的定义正在从“人用的工具”变成“人用来管理 Agent 的工具”。
 
@@ -292,10 +288,4 @@ Simon 在这次对话里反复传递的核心信息有三个：第一，AI 系�
 
 另一个悬而未决的点：如果 AGI 真的是编码 Agent，那模型厂商自己做的 Agent 跟 Notion 的 Agent 会是什么关系？“模型的瑞士”这个定位，在模型厂商也想做平台的时代，能维持多久？不过 Simon 自己给出了一个方向：管理 100 个 Agent 的人需要什么？不是 100 个聊天窗口，是一个看板。如果这个判断成立，Notion 十多年积累的协作基础设施就不是包袱，而是壁垒。
 
-原始视频：https://www.youtube.com/watch?v=1dYThQgOyZU
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频：[https://www.youtube.com/watch?v=1dYThQgOyZU](https://www.youtube.com/watch?v=1dYThQgOyZU)

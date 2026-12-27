@@ -28,19 +28,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-06
-
-# Claude Code 省 Token 指南：慎用 1M 上下文，不开新会话或者总是开新会话都不对
-
 作者：
 
 宝玉
+
+![Claude Code 省 Token 指南：慎用 1M 上下文，不开新会话或者总是开新会话都不对](https://s.baoyu.io/imgs/2026-04-12/claude-code-token-optimization/cover.png)
 
 最近社区里怨声载道：配额烧得太快了。Max 用户一周的额度，有人两天就用完。有人在 AWS Bedrock 上算了一笔账，一个会话的真实成本超过 134 美元，而 Pro Max 5x 订阅一个月才 100 美元。Anthropic 的订阅本身就是亏本在卖。
 
@@ -64,6 +56,8 @@ Published on 2026-04-06
 
 前两部分在同一个会话里几乎不变，但模型每次都要重新"读"一遍。聊了 20 轮之后，每条新消息可能要带上 10 万个 Token 的"旧行李"，既慢又贵。
 
+![LLM 每次从头读取三层输入结构](https://s.baoyu.io/imgs/2026-04-12/01-infographic-reading-from-scratch.png)
+
 ## 提示缓存：把"笔记"存起来
 
 每次都从头翻那本 500 页的书，任谁都受不了。解决办法很直接：把笔记提前做好，下次只翻笔记本。
@@ -86,6 +80,8 @@ Published on 2026-04-06
 
 在同一个活跃会话里，前缀天然一致，每一轮只是在尾部追加新内容，缓存命中率很高。但如果你开了一个新会话，前缀从零开始，之前积累的缓存全部用不上。
 
+![提示缓存工作原理：首次全量计算，后续命中缓存](https://s.baoyu.io/imgs/2026-04-12/09-flowchart-cache-mechanism.png)
+
 第二，缓存有存活时间。 根据 Claude Code 团队的说明，主智能体的缓存窗口是 1 小时，子智能体是 5 分钟。API 用户默认只有 5 分钟（可以付费开启 1 小时，但更贵）。每次缓存命中都会刷新计时器，只要你保持交互频率，缓存可以一直活着。
 
 Claude Code 团队的原话：
@@ -93,6 +89,8 @@ Claude Code 团队的原话：
 > "Claude Code 是缓存利用率最高的框架。"
 
 但缓存未命中的代价，随上下文长度增大而急剧增加。一个 200K 的缓存未命中和一个 1M 的缓存未命中，完全是两个量级的开销。
+
+![缓存命中 vs 缓存未命中成本对比](https://s.baoyu.io/imgs/2026-04-12/02-comparison-cache-hit-miss.png) ![前缀匹配决定缓存是否命中](https://s.baoyu.io/imgs/2026-04-12/10-infographic-cache-visualize.png)
 
 ## 三个反直觉的省钱策略
 
@@ -115,6 +113,8 @@ Anthropic 员工 Lydia Hallie 说的"闲置约一小时的大型会话，建议�
 ### 长内容给路径，别往对话里贴
 
 比起控制输出长度，更有效的是控制输入质量。不要把 10000 行日志复制粘贴到对话里让 Claude 自己找错误，直接把日志文件路径发给它。Claude Code 会自己用 grep 之类的工具去检索需要的信息，只把相关内容拉进上下文。最便宜的 Token，永远是根本没进上下文的 Token。
+
+![三个反直觉的省钱策略](https://s.baoyu.io/imgs/2026-04-12/03-infographic-three-strategies.png)
 
 ## 继续聊还是开新会话：一张决策表
 
@@ -142,6 +142,8 @@ Anthropic 员工 Lydia Hallie 说的"闲置约一小时的大型会话，建议�
 
 社区里有人反馈，一个会话只做一件事的工作方式，几乎不会触发配额问题。
 
+![继续聊 vs 开新会话决策流程](https://s.baoyu.io/imgs/2026-04-12/04-flowchart-session-decision.png)
+
 ## 1M 上下文窗口：慎用
 
 从 2026 年 3 月起，Max、Team、Enterprise 计划默认使用 Opus 4.6 的 1M 上下文窗口。Anthropic 取消了长上下文的 2 倍价格溢价，1M 窗口和 200K 同价。
@@ -158,25 +160,27 @@ Anthropic 员工 Lydia Hallie 说的"闲置约一小时的大型会话，建议�
 
 如果你想禁用 1M 上下文，在 ~/.claude/settings.json 中添加：
 
-```
-<code class="language-json"><span class="hljs-punctuation">{</span>
-  <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"CLAUDE_CODE_DISABLE_1M_CONTEXT"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"1"</span>
-  <span class="hljs-punctuation">}</span>
-<span class="hljs-punctuation">}</span></code>
+```json
+{
+  "env": {
+    "CLAUDE_CODE_DISABLE_1M_CONTEXT": "1"
+  }
+}
 ```
 
 如果你想设置自动压缩上下文的阈值：
 
-```
-<code class="language-json"><span class="hljs-punctuation">{</span>
-  <span class="hljs-attr">"env"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"CLAUDE_CODE_AUTO_COMPACT_WINDOW"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"200000"</span>
-  <span class="hljs-punctuation">}</span>
-<span class="hljs-punctuation">}</span></code>
+```json
+{
+  "env": {
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "200000"
+  }
+}
 ```
 
 上下文接近 20 万 Token 时自动压缩摘要化，既保留上下文连续性，又防止成本失控。
+
+![1M 上下文窗口缓存过期风险](https://s.baoyu.io/imgs/2026-04-12/05-infographic-1m-context-risk.png)
 
 ## 六条操作规则
 
@@ -210,21 +214,23 @@ GitHub 的 gh 命令行工具比 GitHub MCP 服务器消耗的 Token 少得多�
 
 没有索引的代码库会迫使模型通过文件搜索来寻找上下文，效率极低。在 .claude/settings.json 中用 permissions.deny 严格限制模型可读取的范围，比如排除 node_modules、构建产物、大型数据文件：
 
-```
-<code class="language-json"><span class="hljs-punctuation">{</span>
-  <span class="hljs-attr">"permissions"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
-    <span class="hljs-attr">"deny"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
-      <span class="hljs-string">"Read(./.env)"</span><span class="hljs-punctuation">,</span>
-      <span class="hljs-string">"Read(./.env.*)"</span><span class="hljs-punctuation">,</span>
-      <span class="hljs-string">"Read(./secrets/**)"</span><span class="hljs-punctuation">,</span>
-      <span class="hljs-string">"Read(./node_modules/**)"</span><span class="hljs-punctuation">,</span>
-      <span class="hljs-string">"Read(./build)"</span>
-    <span class="hljs-punctuation">]</span>
-  <span class="hljs-punctuation">}</span>
-<span class="hljs-punctuation">}</span></code>
+```json
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./secrets/**)",
+      "Read(./node_modules/**)",
+      "Read(./build)"
+    ]
+  }
+}
 ```
 
 匹配这些模式的文件会被排除在文件发现和搜索结果之外，读取操作也会被直接拒绝。模型有时候会陷入长达 5 分钟以上的代码库搜索循环，即便你指明了文件路径，它仍可能在背景中反复读取不相关文件。permissions.deny 能从源头减少这种浪费。
+
+![六条操作规则速查](https://s.baoyu.io/imgs/2026-04-12/06-infographic-six-rules.png)
 
 ## 把部分工作委派出去
 
@@ -238,9 +244,11 @@ Codex 插件：如果你同时有 OpenAI 订阅，社区里有人用 openai/code
 
 安装方式：
 
+```bash
+claude mcp add codex -- npx -y @openai/codex-plugin-cc
 ```
-<code class="language-bash">claude mcp add codex -- npx -y @openai/codex-plugin-cc</code>
-```
+
+![主会话、子智能体与智能体团队的委派关系](https://s.baoyu.io/imgs/2026-04-12/07-framework-delegation.png)
 
 ## 一些被澄清的误解
 
@@ -252,6 +260,8 @@ Codex 插件：如果你同时有 OpenAI 订阅，社区里有人用 openai/code
 
 > "我们在认真对待这件事，仍在持续调查。我们没有盲目相信内部指标。"
 
+![三大流言与官方澄清对比](https://s.baoyu.io/imgs/2026-04-12/08-comparison-myth-busting.png)
+
 省 Token 的核心思路就一句话：让缓存尽可能多地被命中，让上下文尽可能少地装无关内容。
 
 开新会话是手段，理解了提示缓存之后你会发现，"在活跃会话里继续工作"才是默认策略，"开新会话"是特定条件触发的优化操作。
@@ -259,9 +269,3 @@ Codex 插件：如果你同时有 OpenAI 订阅，社区里有人用 openai/code
 社区里很多人在比较 Claude Code、Codex、Cursor 的配额谁更慷慨。但配额收紧可能是个行业趋势，有人说我们正处在"补贴算力时代的末期"，类似当年 Uber 3 美元打车的阶段。与其赌哪家补贴更久，不如搞清楚成本结构，把钱花在刀刃上。
 
 你们平时一个会话大概多长？有没有因为不敢继续聊而频繁 /clear 的习惯？
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

@@ -30,21 +30,15 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-12
-
-# AI 时代到底该怎么管一个工程团队
-
 作者：
 
 宝玉
 
+![AI 时代到底该怎么管一个工程团队](https://s.baoyu.io/imgs/2026-05-12/running-an-ai-native-engineering-org/cover.png)
+
 Fiona Fung 在 Anthropic 大会上讲了 28 分钟，聊了聊 AI 时代到底该怎么管一个工程团队。
+
+![Fiona Fung 演讲标题页](https://s.baoyu.io/imgs/2026-05-12/slide-02-title-stage.jpg)
 
 她做这套幻灯片时，Anthropic 还没有推出 Routines 功能。
 
@@ -52,7 +46,11 @@ Fiona Fung 在 Anthropic 大会上讲了 28 分钟，聊了聊 AI 时代到底�
 
 Fiona Fung 是 Anthropic 旗下 Claude Code 和 Cowork 两条产品线的工程与产品负责人。她之前在微软干了十二年（从 Visual Studio 做起），后来去 Meta 带过 Facebook Marketplace 和 Instagram 的工程团队，在 2025 年 9 月加入了 Anthropic。这次演讲不到三十分钟，主题听起来很普通：“AI 时代怎么管一个工程团队”，但她讲的全是这一年来在 Claude Code 团队踩过的坑、砸碎的旧规则，以及还没想明白的现实挑战，一点也不讲抽象的空话。
 
-视频原链接：https://www.youtube.com/watch?v=igO8iyca2_g
+![Fiona Fung 演讲封面](https://s.baoyu.io/imgs/2026-05-12/cover.jpg)
+
+视频原链接：[https://www.youtube.com/watch?v=igO8iyca2_g](https://www.youtube.com/watch?v=igO8iyca2_g)
+
+![演讲议程](https://s.baoyu.io/imgs/2026-05-12/slide-03-agenda.jpg)
 
 ## 要点速览
 
@@ -74,39 +72,57 @@ Fiona Fung 是 Anthropic 旗下 Claude Code 和 Cowork 两条产品线的工程�
 
 ## 【1】二十年里，行业被重塑了两次
 
+![瓶颈已经转移](https://s.baoyu.io/imgs/2026-05-12/slide-04-bottlenecks-moved.jpg)
+
 演讲一开始，Fiona 把时间线拉回了 2000 年代初。她当时在微软做 Visual Studio 2005——全球主流的开发工具之一。那会儿软件还是靠 CD 发行的（再早点是软盘）。因为软件要送到流水线上刻盘、装盒、铺货到店里，每个版本都有雷打不动的发布主线。
 
 后来互联网来了，把发行方式从 CD 变成了在线分发，工程节奏随之被颠覆。现在轮到 AI，但这次变的不只是发行节奏，而是“写代码”这件事本身。
 
-> 过去管用的老经验，现在未必行得通了。
-> （“What served you prior may not serve you any longer.”）
+> 过去管用的老经验，现在未必行得通了。 （“What served you prior may not serve you any longer.”）
 
 她在演讲里反复回到这一句。多年来工程节奏围绕一个假设搭建：写代码贵、写测试贵、重构贵。从瀑布到敏捷，每一种方法论都是在分配这块稀缺资源。
 
+![过去工程带宽是昂贵资源](https://s.baoyu.io/imgs/2026-05-12/slide-05-engineering-bandwidth-expensive.jpg)
+
 去年她还在抱怨 vibe coding（凭感觉编程，由 OpenAI 联合创始人 Andrej Karpathy 在 2025 年初提出）：“为什么到处用常量，工程实践不好。”一年之后，模型变得能干太多。这种突破已经远超单纯的“提速”范畴，而是整体的吞吐量直接跃升了一个数量级。
+
+![在 Claude Code 团队，编码很少再是慢的部分](https://s.baoyu.io/imgs/2026-05-12/slide-06-coding-rarely-slow.jpg)
 
 ## 【2】当编码不再是瓶颈，新的卡点出现在哪里
 
 Claude Code 团队现在的瓶颈是验证、评审、跨职能协作、安全。
 
+![瓶颈从编码转向周边环节](https://s.baoyu.io/imgs/2026-05-12/slide-07-new-bottlenecks.jpg)
+
 代码量提升后，她被其他工程负责人问得最多的问题是：“这些代码人怎么审得过来？”她也想知道维护成本怎么算。生成代码的成本几乎为零，但维护成本不会跟着归零。
+
+![瓶颈搬家了：编码变快后，验证、评审、协作和安全成为新瓶颈](https://s.baoyu.io/imgs/2026-05-12/01-infographic-bottleneck-shift.png)
 
 > 注： 演讲提到的“用 Claude Code 构建 Claude Code”是 Anthropic 公司层面的公开做法。Boris Cherny 此前在多次访谈中讲过，自己用 Claude Code 在 10 天内构建了 Cowork 这个面向非技术用户的桌面 Agent。这是工程现实，不是修辞。
 
 她列出了一份“正在悄然失效”的旧流程清单：长达半年的产品路线图、繁琐的排期会议、对代码的所有权划分、马拉松式的代码评审会议、按部就班的传统团队结构、知识库分享、以及漫长的新人入职培训（onboarding）。这些统统都是因为当初“开发成本太高”而被现实倒逼出来的历史产物。
 
-> 流程极少会自然消亡。我们习惯的做法是不断地往上叠加新流程。
-> （“Rarely do processes kill themselves, we tend to just layer more and more and more processes on.”）
+![旧流程开始悄悄失效](https://s.baoyu.io/imgs/2026-05-12/slide-08-old-processes-stop-working.jpg)
+
+> 流程极少会自然消亡。我们习惯的做法是不断地往上叠加新流程。 （“Rarely do processes kill themselves, we tend to just layer more and more and more processes on.”）
 
 她举了个痛点例子：之前在某个团队，SLA（服务级承诺）多到需要拉个大表格强制排序，工程师才能弄清楚哪条需要优先响应。她早就觉得这种过度堆砌该清理了，但真正下决心动手，还是到了 Anthropic 之后。
+
+![流程清理路径：砍掉、Claude 化，或保留但变轻](https://s.baoyu.io/imgs/2026-05-12/02-flowchart-process-pruning.png)
+
+![Claude Code 团队重建的五类规范](https://s.baoyu.io/imgs/2026-05-12/slide-09-five-norms.jpg)
 
 ## 【3】少做什么：六个月路线图、设计文档、产品评审
 
 刚加入 Claude Code 时她还在问：“不需要做六个月路线图吗？”
 
+![规划和技术辩论如何变化](https://s.baoyu.io/imgs/2026-05-12/slide-10-planning-technical-debates.jpg)
+
 写出来了，前三个月还能用，过完新年再看，已经变了大半。她现在用一个词：jit planning（即时规划），借编程概念里的 just-in-time 编译，意思是什么时候需要再做什么，因为原型成本已经趋零，“提前规划”的杠杆消失了。
 
 设计文档也大量减少。Claude Code 团队的默认讨论媒介从“先写一份 doc”换成了“先发一个 PR”，有想法直接做出来。产品评审会同样开得少，因为产品形态变化太快，与其评审 mock，不如把内部版本推给 Anthropic 全员（她管这个叫 ant-fooding，因为公司名 Anthropic 含“ant”），再推给外部用户，听他们怎么用。
+
+![减少设计文档仪式，增加验证投入](https://s.baoyu.io/imgs/2026-05-12/slide-12-reduced-doubled-down.jpg)
 
 ## 【4】多做什么：验证，把质量保障往源头推
 
@@ -122,8 +138,9 @@ Claude Code 团队现在的瓶颈是验证、评审、跨职能协作、安全�
 
 下一秒她马上意识到，其实完全可以让 Claude 同时搓出三个版本的 PR，直接对比完整的代码实现，甚至能拉出对所有调用方的影响。白板上可画不出这么直观的全局视角，但代码可以。
 
-> 当写代码变得轻而易举，无休止的争论就显得极其昂贵。
-> （“When building is cheap, arguing is expensive.”）
+![技术辩论里，代码胜出](https://s.baoyu.io/imgs/2026-05-12/slide-11-code-wins.jpg)
+
+> 当写代码变得轻而易举，无休止的争论就显得极其昂贵。 （“When building is cheap, arguing is expensive.”）
 
 抛出这个判断时，她的语气尤为严肃。她随即提醒听众：正因为生成代码的成本趋于零，团队文化和底线共识反而变得越发关键。
 
@@ -133,11 +150,17 @@ Claude Code 团队现在的瓶颈是验证、评审、跨职能协作、安全�
 
 Cat Wu 在大会上午的 keynote 已经讲了 Claude 自动评审 PR 的能力。Fiona 这里的视角更具体：什么交给 Claude，什么继续留给人。
 
+![如何跟上代码评审](https://s.baoyu.io/imgs/2026-05-12/slide-15-code-reviews.jpg)
+
 > 注： Cat Wu 是 Claude Code 的产品负责人，与 Boris Cherny 同台主理 Claude Code 产品方向。
 
 交给 Claude 去做的：风格检查、lint 去重、回应代码评审意见、抓常规 bug，以及补全单元测试。她说 Claude 现在非常擅长“打理”PR，通常在人工接手之前就把大部分脏活累活干完了。
 
 依然需要人工介入的有三类：法律和合规层面的审核，因为涉及风险口径；安全敏感代码的边界确认，因为出漏洞的代价太高；针对产品体验的 sense（直觉）和品味，这也是当前大模型相当难跨越的一道门槛。
+
+![代码评审的新边界：Claude 先打理，人类最后把关](https://s.baoyu.io/imgs/2026-05-12/03-comparison-review-boundary.png)
+
+![人类仍然需要评审的地方](https://s.baoyu.io/imgs/2026-05-12/slide-16-human-review.jpg)
 
 第三类她讲了个轻松的例子。她有个小爱好：按节日装饰 Claude 的终端形象。圣诞节那次她想把 Claude 变成雪人，让 Claude 用 ASCII 字符画。她把结果发给设计师同事征求意见，对方一句话：“你把它画成了 Mr. Peanut。”
 
@@ -149,13 +172,23 @@ Cat Wu 在大会上午的 keynote 已经讲了 Claude 自动评审 PR 的能力�
 
 在 Claude Code 团队，几乎所有的 PR 都有 Claude 参与。“这段代码到底是谁写的？”这个问题正在变得荒诞甚至没有意义。
 
+![这是谁做的修改](https://s.baoyu.io/imgs/2026-05-12/slide-13-who-made-this-change.jpg)
+
 Fiona 建议不要纠结于这种表象，而是深挖你真正想搞懂的是什么：是谁的修改引爆了 bug？谁有足够的背景上下文去跟客户解释技术细节？谁对这块代码模块的来龙去脉更清楚？如果你问的是后面细分的这几个问题，就会发现往往有更好的自动化路径来回答。比如她原来有个习惯：每天早上泡一杯咖啡，用 Claude Code 对接客户反馈频道去跑一遍信息汇总摘要；现在这个动作已经被编排进了 Routines 自动化任务里，连手动敲命令都省了。
+
+![追问真正的问题](https://s.baoyu.io/imgs/2026-05-12/slide-14-root-question.jpg)
 
 > 注： Routines 是 Claude Code 的一项功能，可以设置定时或触发式的自动化任务。Fiona 在准备这个演讲的一个月期间，这个功能才刚上线，连她自己的幻灯片内容都因此需要更新。
 
 这种角色的模糊化是双向发生的。一面是非技术出身的人员也开始卷起袖子写代码，Claude Code 团队里的 PM 就在实打实地提交 PR。另一面则是让工程师跳出自己的一亩三分地，去抢传统上属于其他岗位的活儿。Fiona 拿自己举了个例子：她原本想优化一下 Claude Code 的用户问卷调查，又找不到内容设计师。过去她可能要拉着内容团队的人反复抠文案字眼，现在她直接用 Claude 作为文案搭档。她自嘲作为一个典型的工程师，“在把文案写得精炼这件事情上可谓是一塌糊涂”。
 
+![Claude 填补跨职能空白](https://s.baoyu.io/imgs/2026-05-12/slide-19-cross-functional-gaps.jpg)
+
 在招聘上，Claude Code 团队重点看两类人。一类是有产品感觉的创意建造者：好奇心强，看到问题就想做产品来解决，会反复打磨体验。另一类是深度系统专家：团队搭建 Claude Code Remote 时发现缺少有分布式系统经验的人。她不再看重的是原始编码吞吐量，模型已经把这部分拉平了。
+
+![团队构成应该怎样变化](https://s.baoyu.io/imgs/2026-05-12/slide-17-team-makeup.jpg)
+
+![Fiona 更看重的两类工程师](https://s.baoyu.io/imgs/2026-05-12/slide-18-two-profiles.jpg)
 
 ## 【8】组织形态：尽量扁平，经理从 IC 做起
 
@@ -165,31 +198,45 @@ Anthropic 招她进 Claude Code 时，对方默认按“10 个 IC 配 1 个经�
 
 她还坚持一条：Claude Code 团队里所有经理都要先做 IC（individual contributor，一线工程师）。
 
+![没有 10:1 配比，经理先从 IC 做起](https://s.baoyu.io/imgs/2026-05-12/slide-20-no-10-1-ratio.jpg)
+
 招聘官最初的反应是“你疯了”，意思是没有经理愿意先做 IC。
 
-> 我希望 Claude Code 团队的每个经理都从 IC 起步，这是我对团队的期望，不接受就早点分开。
-> （“This is what dogfooding on the Claude Code team's about, this is what I expect and if someone's not interested it's better for us to do earlier separation.”）
+> 我希望 Claude Code 团队的每个经理都从 IC 起步，这是我对团队的期望，不接受就早点分开。 （“This is what dogfooding on the Claude Code team's about, this is what I expect and if someone's not interested it's better for us to do earlier separation.”）
 
 这一条对她自己也是。她的上一次 push 代码到生产环境是 2017 年，加入 Anthropic 之后才重新写起代码。她说自己在 Meta 时每年还试着提交一次 PR，但内部工具变得太快，一年学一个命令第二年就过期了。
 
-> 现在我连 git 命令都不记得了，全靠 Claude 帮我搞定。
-> （“Nowadays I don't even remember git commands, I just always ask Claude to help me out with all of that.”）
+> 现在我连 git 命令都不记得了，全靠 Claude 帮我搞定。 （“Nowadays I don't even remember git commands, I just always ask Claude to help me out with all of that.”）
 
 ## 【9】从文档退位，让代码成为“唯一事实来源”
 
+![知识共享的新源头](https://s.baoyu.io/imgs/2026-05-12/slide-21-knowledge-sharing.jpg)
+
 Claude Code 团队现在把代码视作最终的 source of truth（唯一事实来源）。比如 Fiona 现在是怎么答复技术客诉的？她会直接启动桌面版 Claude Code，挂载本地 repo 后让大模型直接从代码找逻辑去回答。这种做法彻底干掉了软件行业的一个千年遗留问题：开发文档总是不和代码同步。
+
+![代码就是真理的源头](https://s.baoyu.io/imgs/2026-05-12/slide-22-code-source-of-truth.jpg)
 
 但她特意补充说明：这条经验并不是放之四海而皆准的。如果你们团队业务要求必须有完备的需求文档，那就顺理成章把 spec 也提到代码库里，让 Claude 交叉校验一下最后跑出来的代码跟文档写的是否吻合。
 
 在推行这些变化时，Fiona 区分了“必须统一”和“交给小组”两层。必须统一的几条核心准则：每个团队成员都要用 Claude Code（包括跨职能伙伴，Cowork 也是）；尽可能把能自动化的工作 Claude 化（团队内部叫“claudify everything”）；明确允许杀掉已经不服务于人的旧流程。
 
+![这套规范如何推广](https://s.baoyu.io/imgs/2026-05-12/slide-23-rollout.jpg)
+
+![核心原则统一，小组保留适配空间](https://s.baoyu.io/imgs/2026-05-12/slide-24-core-principles.jpg)
+
 最后一条她给了个具体例子。Claude Code 团队曾经搞过站会，团队变大后改成在共享表格里填周进度。某天她看着这张大表觉得索然无味：因为信息明明都在 Claude 能读到的地方，其实让 Claude 写个总结脚本丢在那里，任何人随时去拉一下其他人的状态摘要，这不比催人填表高到不知道哪里去了。
 
 不过给小组自行拿捏的空间也非常清晰：诸如 bug 的 triage（分诊）机制、排期的节奏、谁值班怎么值，乃至哪些工作流优先级较高需要率先上 Claude，统统放权让小组自己说了算。
 
+![Fiona 优先抓的三件事](https://s.baoyu.io/imgs/2026-05-12/slide-25-priorities.jpg)
+
 ## 【10】三个可观察的指标，和一个警告
 
+![这些变化真的有效吗](https://s.baoyu.io/imgs/2026-05-12/slide-26-does-it-work.jpg)
+
 她没透露具体数字，但点了三个方向：
+
+![六个月内应该变化的三个指标](https://s.baoyu.io/imgs/2026-05-12/slide-27-metrics.jpg)
 
 新人爬坡时间显著下降。工程师、设计师、PM 在新团队产生有效产出的速度明显更快。
 
@@ -197,12 +244,15 @@ PR 所需的周期明显变短了。她顺带一提，这其实是个值得深�
 
 Claude 介入提交的覆盖比例越来越高。在 Claude Code 团队的氛围里，每一次 commit 带上 Claude 才是被默认的常规操作：
 
-> 我已经差不多四个月没看到一次非 Claude 辅助的提交了。
-> （“I don't think I've seen a non-Cloud assisted commit probably in the last four months or so.”）
+> 我已经差不多四个月没看到一次非 Claude 辅助的提交了。 （“I don't think I've seen a non-Cloud assisted commit probably in the last four months or so.”）
 
 但她在指标这一段明确加了警告：不要只看“代码有多少由 AI 生成”。各家公司新闻稿里这个比例越说越高，但吞吐量本身不是目的，要回头看你究竟在解决什么问题、产品质量和可靠性还守不守得住。
 
+![AI-native 工程组织飞轮：吞吐不是终点，质量和可靠性才是目标](https://s.baoyu.io/imgs/2026-05-12/04-framework-ai-native-flywheel.png)
+
 ## 【11】她自己也没想清楚的三件事
+
+![审计自己的工作流](https://s.baoyu.io/imgs/2026-05-12/slide-28-audit-efforts.jpg)
 
 Fiona 在演讲最后承认，有三个问题她还没答案：
 
@@ -212,17 +262,14 @@ Fiona 在演讲最后承认，有三个问题她还没答案：
 
 第三，角色模糊之后，怎样让所有人感觉同样有产出感。当工程师能做内容、PM 能写代码、设计师能修 bug，传统的产出归属变模糊了，公平感的设计是新课题。
 
+![Fiona 还在思考的三个问题](https://s.baoyu.io/imgs/2026-05-12/slide-29-three-questions.jpg)
+
 她给听众的最后建议其实非常朴素直接：
 
-> 挑出极其折腾人、尤为啰嗦的那条工作流，重新审视一下它到底还在为谁干活。
-> （“Pick your noisiest workflow … is it still really serving, what's the purpose of there.”）
+> 挑出极其折腾人、尤为啰嗦的那条工作流，重新审视一下它到底还在为谁干活。 （“Pick your noisiest workflow … is it still really serving, what's the purpose of there.”）
 
 她拿自己的亲身经历当了反例。以前在带某个团队时有个雷打不动的周例会，五十多号人挤在一个大屋子里。但 Fiona 细看发现，除了被点到名字起来汇报状态的人会假装抬一下头，其他人全都不约而同在低头敲键盘。后来她只问了一句“我们到底图什么还在开这破会”，瞬间全票通过顺带原地解散了。
 
-视频原链接：https://www.youtube.com/watch?v=igO8iyca2_g
+![挑出特别折腾人的工作流](https://s.baoyu.io/imgs/2026-05-12/slide-30-noisiest-workflow.jpg)
 
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+视频原链接：[https://www.youtube.com/watch?v=igO8iyca2_g](https://www.youtube.com/watch?v=igO8iyca2_g)

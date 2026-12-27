@@ -26,25 +26,13 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-12
-
-Translated on 2026-04-10
-
-# “多智能体协作指南：五种主流模式怎么选、怎么用？”
-
-原文：
-
-“Multi-agent coordination patterns: Five approaches and when to use them”
+原文：[“Multi-agent coordination patterns: Five approaches and when to use them”](https://claude.com/blog/multi-agent-coordination-patterns)
 
 作者：
 
 宝玉
+
+![“多智能体协作指南：五种主流模式怎么选、怎么用？”](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/cover.png)
 
 在之前的一篇文章中，我们探讨了多智能体 (Multi-agent) 系统何时能发挥最大价值，以及什么时候只用单个智能体 (Agent) 其实更好。这篇文章则是为那些已经决定采用“多智能体”路线的团队准备的：面对手头的问题，到底该选哪种协作模式？
 
@@ -60,11 +48,15 @@ Translated on 2026-04-10
 
 共享状态 (Shared-state)：适用于需要高度协作、智能体之间需要互相参考别人发现的场景。
 
+![五种多智能体协作模式全景图——从简到繁，按需升级](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/01-framework-five-patterns-map.webp)
+
 ## 模式一：生成 - 验证者 (Generator-verifier)
 
 这是最简单的多智能体模式，也是目前落地应用最广泛的模式之一。在我们之前的文章中，曾将其称为“验证子智能体模式”，这里我们使用更宽泛的“生成 - 验证者”来称呼它，因为这里的“生成者”不一定非得是个指挥全局的调度者。
 
 ### 它是如何运作的
+
+![生成 - 验证者模式：任务→生成→验证→循环修改→输出，关键在于设置最大循环次数限制](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/02-flowchart-generator-verifier-loop.webp)
 
 生成者 (Generator) 接到一个任务后，会先给出一版初步结果，然后把它传给验证者 (Verifier) 去评估。验证者会检查这个结果是否符合规定的标准。如果符合，就盖章通过；如果不符合，验证者会把具体的修改意见（反馈）打回去。生成者拿着这些反馈再重新修改一版。这个“修改 - 审核”的循环会一直进行，直到验证者满意，或者达到了系统设定的最大修改次数限制。
 
@@ -88,9 +80,11 @@ Translated on 2026-04-10
 
 ### 它是如何运作的
 
+![调度 - 子智能体层级架构：调度者专注大方向，子智能体消化细节，关键细节在汇报中的瓶颈风险](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/03-framework-orchestrator-subagent.webp)
+
 主导的调度者 (Orchestrator) 收到任务后，会先思考该怎么动手。它可以自己解决一部分，把剩下的指派给不同的子智能体。等小弟们把活干完、交上结果后，调度者再把这些碎片拼成一份完整的最终答案。
 
-Claude Code 用的就是这种模式。主智能体自己负责写代码、改文件、跑命令，但当它需要在庞大的代码库里大范围搜索，或者需要调查一些独立问题时，它就会在后台派发给子智能体。这样主线工作不会停，搜索结果也会源源不断地送回来。每个子智能体都在自己独立的上下文窗口 (Context window) 里工作，只返回精炼后的调查结果。（注：这就好比老板的脑子（上下文）只需专注于大方向，而查资料等繁杂信息都在员工的大脑里消化，从而保证老板的思路不被琐事塞满。）
+[Claude Code](https://code.claude.com/docs/en/overview) 用的就是这种模式。主智能体自己负责写代码、改文件、跑命令，但当它需要在庞大的代码库里大范围搜索，或者需要调查一些独立问题时，它就会在后台派发给子智能体。这样主线工作不会停，搜索结果也会源源不断地送回来。每个子智能体都在自己独立的上下文窗口 (Context window) 里工作，只返回精炼后的调查结果。（注：这就好比老板的脑子（上下文）只需专注于大方向，而查资料等繁杂信息都在员工的大脑里消化，从而保证老板的思路不被琐事塞满。）
 
 ### 它在何时最好用
 
@@ -109,6 +103,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 当一份大工作可以被拆成多个并行的子任务，而且这些任务需要花很长时间独立完成时，“组长派活”的层级制就会显得太死板了。
 
 ### 它是如何运作的
+
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-agent-teams.png)
 
 一个协调者 (Coordinator) 会创建出多个作为独立进程运行的团队成员 (Teammates)。这些成员会从一个共享的任务队列里自己“抢单”，接单后自主完成多步操作，干完再举手示意。
 
@@ -134,6 +130,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 
 ### 它是如何运作的
 
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-message-bus.png)
+
 智能体只靠两个基本动作交流：发布 (Publish) 和订阅 (Subscribe)。智能体会订阅自己关心的“话题”，一个路由器 (Router) 会把相关的消息精准推给它们。（注：这就好比在一个大型公司群里，有人在群里发需求，相关部门的人看到了自动领走，你根本不需要知道具体是谁接了单。） 如果未来有了新功能的智能体加入，它们只要订阅相应的话题就能直接上岗，完全不需要改动现有的网络线路。
 
 ### 它在何时最好用
@@ -151,6 +149,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 路由器的分发准确性也至关重要。如果路由器把消息分错了类，或者干脆漏发了，系统就会陷入“静默崩溃”——它不报错，没死机，但就是什么也不干。基于大语言模型 (LLM) 的路由器虽然能在理解语义上更灵活，但也带来了 LLM 特有的失灵风险（比如理解偏差或幻觉）。
 
 ## 模式五：共享状态 (Shared state)
+
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-shared-state.png)
 
 在前几种模式里，无论是调度者、协调者还是路由器，本质上都在充当信息流的“中间商”。而共享状态 (Shared state) 模式则彻底干掉了中间商，它让所有智能体共同面对一个持久化的存储区（比如数据库、文件系统或文档），大家可以直接从中读取信息、写入结果。
 
@@ -178,6 +178,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 
 ### 调度 - 子智能体 vs. 智能体团队
 
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-orch-vs-teams.png)
+
 两者都有一个“分配工作”的协调者。怎么选？问自己：干活的智能体需要长时间保留记忆（上下文）吗？
 
 选调度 - 子智能体：如果子任务短平快，目标集中，且输出明确。代码审查系统就适用，因为每次检查都是单次的：跑分析、出报告，直接交差。子智能体不需要在多次任务间保留记忆。
@@ -187,6 +189,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 当子智能体需要在多次被唤醒之间记住以前的状态时，智能体团队是更好的选择。
 
 ### 调度 - 子智能体 vs. 消息总线
+
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-orch-vs-bus.png)
 
 两者都能处理多步工作流。怎么选？问自己：你的工作流程是可以提前预测的吗？
 
@@ -198,6 +202,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 
 ### 智能体团队 vs. 共享状态
 
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-teams-vs-shared.png)
+
 两者里的智能体都是自主干活的。怎么选？问自己：智能体之间需要互相对答案、抄作业吗？
 
 选智能体团队：如果大家各人自扫门前雪，互不干涉。代码库迁移中，每个人负责自己的服务，最后统一合并就行。
@@ -207,6 +213,8 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 一旦团队成员们不再仅仅是交差时汇总结果，而是需要在干活途中频繁互通有无，那赶紧换成共享状态模式吧，它会让交流顺畅得多。
 
 ### 消息总线 vs. 共享状态
+
+![](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/remote-bus-vs-shared.png)
 
 两者都擅长处理复杂的多智能体协作。怎么选？问自己：任务是像流水线一样一个个解决事件，还是为了慢慢攒出一个知识库？
 
@@ -218,50 +226,27 @@ Claude Code 用的就是这种模式。主智能体自己负责写代码、改�
 
 另外，如果你的消息总线系统里，大家发布消息主要只是为了“共享情报”而不是为了“触发别人的动作”，那说明你选错了，这活儿更适合共享状态模式。
 
+![多智能体模式选择决策指南：四个关键问题帮你找到最合适的协作模式](https://s.baoyu.io/imgs/2026-04-12/multi-agent-coordination-patterns/04-comparison-pattern-decision-guide.webp)
+
 ## 新手指南
 
 在真实的商业环境（生产环境）中，我们往往会混搭使用这些模式。一种常见的组合是：大方向的工作流用调度 - 子智能体，而在某个需要大量协作的子任务里套用共享状态。还有的系统会用消息总线来分发事件，而在处理每类事件的末端挂上一个个智能体团队。这些模式本质上是积木，并非水火不容。
 
 下表总结了各种模式的适用场景：
 
-适用场景
-
-推荐模式
-
-看重输出质量，且有明确的评估标准
-
-生成 - 验证者 (Generator-Verifier)
-
-任务拆解清晰，子任务边界分明且短平快
-
-调度 - 子智能体 (Orchestrator-Subagent)
-
-工作量可并行，且子任务独立、需要长时间运行
-
-智能体团队 (Agent Teams)
-
-事件驱动的流水线，智能体生态系统还在不断增长
-
-消息总线 (Message Bus)
-
-协作式研究，智能体之间需要频繁共享新发现
-
-共享状态 (Shared State)
-
-绝对不允许出现单点故障导致系统瘫痪
-
-共享状态 (Shared State)
+| 适用场景 | 推荐模式 |
+| --- | --- |
+| 看重输出质量，且有明确的评估标准 | 生成 - 验证者 (Generator-Verifier) |
+| 任务拆解清晰，子任务边界分明且短平快 | 调度 - 子智能体 (Orchestrator-Subagent) |
+| 工作量可并行，且子任务独立、需要长时间运行 | 智能体团队 (Agent Teams) |
+| 事件驱动的流水线，智能体生态系统还在不断增长 | 消息总线 (Message Bus) |
+| 协作式研究，智能体之间需要频繁共享新发现 | 共享状态 (Shared State) |
+| 绝对不允许出现单点故障导致系统瘫痪 | 共享状态 (Shared State) |
 
 对于绝大多数刚刚起步的需求，我们强烈建议从“调度 - 子智能体 (Orchestrator-subagent)”开始。 它能以极低的协调成本搞定最广泛的问题。先用它跑起来，观察系统在哪里卡了脖子，然后再根据具体痛点进化到其他模式。
 
-在接下来的文章中，我们将结合生产级别的实际案例，深入探讨每种模式的具体落地做法。如果你想回顾“我们到底什么时候值得投入多智能体系统”，请参阅：《构建多智能体系统：何时及如何使用它们》。
+在接下来的文章中，我们将结合生产级别的实际案例，深入探讨每种模式的具体落地做法。如果你想回顾“我们到底什么时候值得投入多智能体系统”，请参阅：[《构建多智能体系统：何时及如何使用它们》](https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them)。
 
 ## 致谢
 
 本文由 Cara Phillips 撰写，Eugene Yang, Jiri De Jonghe, Samuel Weller 以及 Erik Schluntz 亦有贡献。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

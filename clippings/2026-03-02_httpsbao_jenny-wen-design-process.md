@@ -29,26 +29,17 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-02
-
-# 设计流程已死：Anthropic 设计负责人 Jenny Wen 谈 AI 时代的设计变革
-
 作者：
 
 宝玉
+
+![设计流程已死：Anthropic 设计负责人 Jenny Wen 谈 AI 时代的设计变革](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/cover.png)
 
 Jenny Wen 是 Anthropic 的 Claude 设计负责人，目前主导 Claude Co-work 的设计工作。加入 Anthropic 之前，她是 Figma 的设计总监，主导了 FigJam 和 Slides 两个产品从概念到发布的全过程。更早之前在 Dropbox、Square 和 Shopify 做设计。
 
 这期 Lenny's Podcast 聊了五件大事：传统设计流程为什么走到了尽头、在 AI 实验室做设计是什么感受、AI 会不会取代人类的品味和判断力、Co-work 是怎么做出来的、以及现在招什么样的设计师。
 
-来源：Lenny's Podcast，2026 年 3 月 1 日
-原始视频：https://www.youtube.com/watch?v=eh8bcBIAAFo
+来源：Lenny's Podcast，2026 年 3 月 1 日 原始视频：[https://www.youtube.com/watch?v=eh8bcBIAAFo](https://www.youtube.com/watch?v=eh8bcBIAAFo)
 
 ## 要点速览
 
@@ -68,19 +59,21 @@ Lenny 开场第一个问题：AI 时代，设计流程怎么变了？
 
 Jenny 的回答很直接：
 
-> 设计师们被教导的那套设计流程，我们曾经把它当圣经一样遵循，现在基本已经死了。
-> （“This design process that designers have been taught—we sort of treat it as gospel—that's basically dead.”）
+> 设计师们被教导的那套设计流程，我们曾经把它当圣经一样遵循，现在基本已经死了。 （“This design process that designers have been taught—we sort of treat it as gospel—that's basically dead.”）
 
 她指的是经典的双钻石模型，先做调研和发散，再收敛，再发散，再收敛。
 
+![双钻石模型](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/01a-infographic-double-diamond.png)
+
 这套方法论在 AI 之前就已经有点撑不住了，但当工程师可以同时开 7 个 Claude 实例去造功能时，设计师就彻底没法用老流程来工作了。
+
+![设计流程已死](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/01b-comparison-process-death.png)
 
 Jenny 2025 年 9 月在柏林的 Hatch Conference 做了一场叫“Don't Trust the Design Process”（别信设计流程）的演讲，引发了巨大反响。但那场演讲才过了三四个月，她自己就觉得内容过时了。尤其是 Opus 4.6 发布、大量人在假期期间发现了 Claude Code 之后，设计流程的变化比她预期的还要快。
 
 她把现在的设计工作分成两类。第一类是支持执行，工程师在高速出活，任何人都可以提一个想法然后让工程师（或 AI）做一个粗糙版本出来试试，设计师更多是顾问角色，而不是先画设计稿再交付。第二类是做愿景和方向，但形态也变了：过去可以做 2 年甚至 10 年的设计愿景，做出精美的故事化演示文稿；现在的愿景通常只能看到 3-6 个月后，形式有时候就是一个能指方向的原型。
 
-> 你最好别挡着他们，让他们放手干。
-> （“You're better off not blocking that, letting them cook.”）
+> 你最好别挡着他们，让他们放手干。 （“You're better off not blocking that, letting them cook.”）
 
 Lenny 追问：这种变化是所有公司都在经历，还是只有 AI 实验室才这样？
 
@@ -96,8 +89,7 @@ Lenny 问了一个很直观的问题：在 AI 实验室做设计，日常到底�
 
 Jenny 说她花相当多时间在“跟上节奏”上。Anthropic 内部任何时候都有很多团队在做原型、试验新想法，各种代号项目在推进。
 
-> 我们的 Slack 是一座金矿。
-> （“Our Slack is a gold mine.”）
+> 我们的 Slack 是一座金矿。 （“Our Slack is a gold mine.”）
 
 从模型能力进展到行业走向的内部辩论，她都想跟上。这些信息对她的工作直接有用：她需要预判下一步可能出现什么，才能提前为设计做准备。
 
@@ -108,6 +100,8 @@ Jenny 说她花相当多时间在“跟上节奏”上。Anthropic 内部任何�
 几年前：60-70% 做设计稿和原型，20% 和工程师配合，10% 开协调会
 
 现在：30-40% 做设计稿和原型，30-40% 和工程师直接配合，还多了一块——自己写代码实现
+
+![设计师时间分配巨变](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/02-comparison-time-allocation.png)
 
 和工程师合作时，她的重点是解释“为什么”。不是说“按钮不该放这里”，而是说“我觉得应该有个按钮，因为用户研究显示不是所有人都知道可以用提示词触发这个功能”。她也会尽量引导工程师用设计系统里现成的组件，因为 Claude 写代码时并不总是会自动使用设计系统。
 
@@ -125,6 +119,8 @@ Jenny 说在用，而且认为 Figma 仍然重要，但原因跟以前不太一�
 
 另一个价值是精细的视觉微调。不同的排版、字体、样式方向，放在画布上并排比较，比在代码里反复切换高效得多。
 
+![Figma 在 AI 时代的价值](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/03-infographic-figma-value.png)
+
 Lenny 观察到一个有趣的现象：在工程领域，IDE 正在被命令行和 Agent 取代，工程师觉得 IDE“不酷了”。但对设计师来说，IDE 反而变成了有用的工具，因为有时候直接改一个 CSS 样式比跟 Claude 描述快多了。也许 IDE 正在变成设计师和产品经理的工具，而工程师已经往前走了。
 
 ## 构建软件最难的部分，不是构建它
@@ -137,10 +133,11 @@ Lenny 引用 Lex Fridman 的说法问 Jenny：当 AI 越来越聪明，人类大
 
 Jenny 认为 AI 在品味和判断上会越来越好，“我们可能在这一点上执念过深了”。但她指出了一个更根本的问题：
 
-> 构建软件最难的部分，其实不是构建它本身。
-> （“A lot of the hard parts of building software are actually, like, not building it.”）
+> 构建软件最难的部分，其实不是构建它本身。 （“A lot of the hard parts of building software are actually, like, not building it.”）
 
 回想你工作中最难的时刻，往往不是技术实现，而是你和另一个人在争论”这个功能到底该不该做””该做成什么样”。这种人与人之间的决策分歧，AI 可以提供参考意见，但不能替你解决。
+
+![构建软件最难的部分](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/04-infographic-hardest-part.png)
 
 就像 Claude 现在可以帮工程师写代码，但工程师仍然要为“这段代码对不对”“放在产品里合不合适”负责。设计和产品决策也一样，决策和责任仍然落在人身上。
 
@@ -156,6 +153,8 @@ Jenny 认为未来会是两者结合：可点击的图形界面加对话。Claud
 
 但聊天这个范式打开了一扇巨大的门，它让你有无限多种方式来和计算机交流。所以聊天不会消失，但对于特定任务，UI 仍然更直接。未来的趋势可能是：越来越多的 UI 由模型动态生成，而不是工程师逐个手写。
 
+![未来界面：聊天 + 动态 UI](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/05-infographic-chat-gui-fusion.png)
+
 Lenny 提到 Kevin Weil 的一个观点：语言是一种跨越所有智能水平的界面，你可以和 IQ 200 的人聊天，也可以和不那么聪明的人聊天，语言都适用。所以随着模型越来越聪明，对话仍然有效。
 
 【注：Kevin Weil 是 OpenAI 的首席产品官，此前在 Instagram 和 Twitter 担任高管。】
@@ -163,6 +162,8 @@ Lenny 提到 Kevin Weil 的一个观点：语言是一种跨越所有智能水�
 ## 从总监回到 IC：这一年教会我什么
 
 Jenny 在 Figma 管过 12-15 人的设计团队加上几个设计经理，是正儿八经的设计总监。但她去 Anthropic 的时候选择了做 IC（Individual Contributor，个人贡献者）。
+
+![从总监到 IC 的选择](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/06-timeline-ic-journey.png)
 
 她一方面是想在 AI 时代亲手感受工具和流程的变化。另一方面，她对中层管理的未来有真实的焦虑，在 AI 改变工作方式的背景下，管理角色是不是会持续存在？
 
@@ -180,13 +181,14 @@ Boris Cherny 在 Lenny 的节目上说 Co-work 是 10 天做出来的，这个�
 
 Jenny 纠正了这个印象：10 天是从内部版本到外部发布的冲刺时间。在此之前，团队在不同的 Agent 框架上做过大量原型和探索，待办列表怎么展示、多选问题用什么形式、怎么教用户理解使用场景，都试过很多种方案。
 
+![Co-work 的真实开发故事](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/07-timeline-cowork-story.png)
+
 > 这个想法一直在反复出现，然后突然之间，时机到了，感觉就像一直都这么显而易见一样。但走到那一步的旅程很长很长。
 > （“The idea kept coming back, and then all of a sudden, it's the right moment, and it feels like it was so obvious all along. But there was a long, long journey to get there.”）
 
 关于发布策略，Jenny 说 Co-work 发布时并不完美，但团队在内部用了很多，确信有真实价值，值得让外部用户也体验到。关键在于发布之后要兑现承诺。
 
-> 真正损害品牌的，是发布了早期版本后什么都不做。
-> （“The way that you really lose trust around quality... is if you release it early and then nothing ever happens.”）
+> 真正损害品牌的，是发布了早期版本后什么都不做。 （“The way that you really lose trust around quality... is if you release it early and then nothing ever happens.”）
 
 Lenny 把这种理念概括为"通过速度建立信任“（building trust through speed）。Jenny 补充说不只是速度，还有让用户觉得”我的反馈被听到了、被用上了"。Anthropic 每次发布新版本后，团队成员在 Twitter 上回复用户反馈，快速修复问题，公开展示进展。
 
@@ -213,6 +215,8 @@ Jenny 说首先要有韧性和适应性，愿意试新方法、学新工具，�
 第二种：深 T 型专家。 T 的竖杠比绝大多数人长得多，在某个领域排到行业前 10%。可能是技术极强、基本等于半个工程师的设计师，也可能是视觉设计或图标设计的顶尖高手。在所有人都能用 AI 做出“还行”的东西时，深度专长才能做出差异化。
 
 第三种：有匠心的应届生。 早期职业阶段，但成熟度超过年龄，学东西快，没有固化的流程思维。大多数公司都在抢资深人才，但恰恰因为规则在变，一个白纸状态的快速学习者可能比满脑子旧流程的资深人更有优势。
+
+![三种最想招的设计师](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/08-framework-three-designers.png)
 
 给年轻设计师的建议：多做东西，别被“经验少”限制住。Jenny 提到了母校滑铁卢大学的 Socratica 社区，一个学生造物者社区，每周线下共同工作，做项目然后展示。有人造了 Claude 驱动的机器人，有人往波士顿的公交车上贴了卡通眼睛。这种“我就是要做点什么”的行动力，是让人脱颖而出的东西。
 
@@ -248,6 +252,8 @@ Jenny 很直接：现在还不够格。Claude 不符合她提到的三种原型�
 
 【注：Evan Tana 是 SPC（South Park Commons，硅谷创业社区和基金）的合伙人。】
 
+![可读性矩阵](https://s.baoyu.io/imgs/2026-03-01/jenny-wen-design-process/09-framework-legibility-matrix.png)
+
 Jenny 把这个框架用在了日常工作中：她在 Anthropic 的 Slack 里浏览各种内部原型时，就是在找那些“不可读”但有能量的东西。
 
 一个具体案例。去年 Anthropic 内部有人做了一个叫“Claude Studio”的原型，界面非常密集和复杂，建在某种 Agent 框架上。Jenny 第一眼看到时觉得“我不知道这是什么”。但她注意到研究团队和内部用户对它非常兴奋。她没有忽略这个信号，而是选择深入了解。最终，那个原型里的核心概念，比如 Skills 框架（用 Markdown 文件指导 Claude 如何完成特定任务），以及展示 Claude 的计划和待办事项的 UI，都被提取出来放进了 Co-work 的设计中。
@@ -276,10 +282,4 @@ Jenny 整期播客的核心线索只有一条：变化不是从设计界内部�
 
 Anthropic 设计团队正在招人。如果“设计流程已死”这件事让你感到兴奋而不是恐惧，Jenny 说 welcome。
 
-完整访谈视频：https://www.youtube.com/watch?v=eh8bcBIAAFo
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=eh8bcBIAAFo](https://www.youtube.com/watch?v=eh8bcBIAAFo)

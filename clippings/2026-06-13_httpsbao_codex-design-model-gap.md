@@ -23,21 +23,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-06-13
-
-# 为啥 Codex 还不推出类似 Codex Design 的产品？
-
 作者：
 
 宝玉
 
-# 为啥 Codex 还不推出类似 Codex Design 的产品？
+![为啥 Codex 还不推出类似 Codex Design 的产品？](https://s.baoyu.io/imgs/2026-06-13/codex-design-model-gap/cover-codex-design-model-gap-v2-20260613.png)
 
 Anthropic 最近推出了 Claude Design，是我除了编程之外用得最多的 Agent，也推荐过很多次。效果真的好：你用一句话描述想要的 App，它直接给你生成一个可交互的原型，点哪哪都有反应，不仔细看还以为在操作真实的 App。
 
@@ -53,11 +43,13 @@ Claude Design 和 Codex 是"产品层"，业界叫 Harness，包括提示词、�
 
 打个比方：Harness 是厨房，里面有锅碗瓢盆（工具）和菜谱（Skills），模型是厨师。同一套厨房，换个厨师，做出来的菜完全不一样。
 
+![Agent 的两层：模型和 Harness](https://s.baoyu.io/imgs/2026-06-13/codex-design-model-gap/illustration-01-model-harness-layers-20260613.png)
+
 理解了这个区分，后面的事情就好说了。
 
 ## 【2】Harness 不是门槛
 
-Claude Design 的 Harness 层技术上不复杂。花点心思逆向一下，提示词、工具代码几乎都可以拿到。我已经做过了，成果在 baoyu-design（https://github.com/JimLiu/baoyu-design），可以借助 Skill 把 Claude Design 在其他模型上运行。工程上没秘密。
+Claude Design 的 Harness 层技术上不复杂。花点心思逆向一下，提示词、工具代码几乎都可以拿到。我已经做过了，成果在 baoyu-design（[https://github.com/JimLiu/baoyu-design），可以借助](https://github.com/JimLiu/baoyu-design%EF%BC%89%EF%BC%8C%E5%8F%AF%E4%BB%A5%E5%80%9F%E5%8A%A9) Skill 把 Claude Design 在其他模型上运行。工程上没秘密。
 
 真正拉开差距的是背后的模型。
 
@@ -70,6 +62,8 @@ Claude Design 这个名字容易让人误解，以为交付的是 Figma、Photos
 举个例子。我要做一个类似 X/微博的客户端。让模型画一个好看的静态界面，很多模型都做得到。但要让这个界面能交互就复杂了：切换不同 Timeline，展示不同类型的推文（文本、图片、视频），点赞要变红心，删推要从列表消失，从列表点进详情再返回，状态还要保持住。
 
 要做到这些，模型必须在动手画 UI 之前，先把整套数据结构和状态管理想清楚：tweet 长什么样、timeline 有哪几种、每个按钮当前是什么状态、状态之间怎么联动。这是系统架构设计的活，不是画 UI 的活。
+
+![高精度可交互原型，难在模型](https://s.baoyu.io/imgs/2026-06-13/codex-design-model-gap/illustration-02-state-architecture-prototype-20260613.png)
 
 Claude Design 对模型的要求，是同时具备优秀的 UI/UX 设计能力和系统架构设计能力，缺一个效果就大打折扣。这也是为什么我之前反对只产出纯 HTML 的设计稿，那只是静态的 UI 设计，没有融合 UX 交互。
 
@@ -89,6 +83,8 @@ Claude Opus 4.8 显然在设计和架构这类场景上做了大量训练和优�
 
 设计产物本身就是代码（React、CSS、JSON），不是 Figma 或 PSD，任何开发者拿到都能直接看出按钮的圆角、主色、间距，照着自己的技术栈实现就行。后续设计变更？git diff 一看就知道改了什么。设计和开发之间的沟通损耗降到了最低。
 
+![产出物就是代码](https://s.baoyu.io/imgs/2026-06-13/codex-design-model-gap/illustration-03-design-as-code-20260613.png)
+
 说得不严谨，应该说设计 Agent 和开发 Agent 之间的沟通损耗很低了。现在都是人在指挥 Agent 去设计，人指挥 Agent 写代码了。
 
 ## 【5】怎么用好 Claude Design
@@ -102,9 +98,3 @@ Claude Opus 4.8 显然在设计和架构这类场景上做了大量训练和优�
 回到最初的问题。Codex 不推类似的设计产品，是因为 GPT-5.5 还扛不住这个活。画个好看的界面很多模型都行，难的是在动手之前把数据结构、状态管理、交互逻辑都想清楚，然后一次性交付一个完整的可交互原型。
 
 目前只有 Claude 的模型做到了。至于能领先多久，就看 OpenAI 或者其他家后面模型的进化速度了。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

@@ -35,29 +35,22 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-23
-
-# Cat Wu 面试了几百个 PM 候选人，几乎没人答对一个问题：AI 产品经理到底应该干什么？
-
-原文：
-
-Building AGI-pilled products with Cat Wu, Head of Product for Claude Code
+原文：[Building AGI-pilled products with Cat Wu, Head of Product for Claude Code](https://www.youtube.com/watch?v=PplmzlgE0kg)
 
 作者：
 
 宝玉
 
+![Cat Wu 面试了几百个 PM 候选人，几乎没人答对一个问题：AI 产品经理到底应该干什么？](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/cover.png)
+
 Cat Wu 是 Anthropic Claude Code 和 Cowork 的产品负责人，和 Boris Cherny 搭档，带着团队把产品功能的交付周期从半年压到了一天。在 Lenny's Podcast 最新一期中，Cat 聊了 Anthropic 内部的速度文化、PM 角色的剧变、源代码泄露的善后，以及那个让开源社区炸锅的 OpenClaw 封堵决定。
 
-原始视频：https://www.youtube.com/watch?v=PplmzlgE0kg
+![](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/ytcover.jpg)
+原始视频：[https://www.youtube.com/watch?v=PplmzlgE0kg](https://www.youtube.com/watch?v=PplmzlgE0kg)
 
 ## 要点速览
+
+![AI PM 从路线图到发布加速器的手绘信息图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/01-infographic-ai-pm-speed-shift.png)
 
 大多数 PM 候选人仍然在用 6-12 个月路线图的思维找工作，Anthropic 的节奏是一周甚至一天发布一个功能
 
@@ -75,6 +68,8 @@ Anthropic 成功的核心：统一使命让团队愿意牺牲自己的 KR 去服
 
 ## 1. 与 Boris Cherny 搭档：80% 心灵感应，20% 各干各的
 
+![Cat 和 Boris 的 80% 心灵感应协作图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/02-infographic-cat-boris-mind-meld.png)
+
 Lenny 开场就问 Cat 和 Boris 是怎么分工的。Boris 是 Claude Code 的创造者和技术负责人，在播客界已经是明星级人物，Lenny 说他的那期节目是播客史上最受欢迎的一集。
 
 Cat 说自己和 Boris 的关系用 “80% mind-meld” 来形容。Boris 擅长的是方向感，他会说三个月后、六个月后产品应该长什么样，那个最 AGI pilled 的版本是什么。Cat 的角色则是把这个愿景翻译成执行路径：从现在到那个愿景之间，每一步怎么走？同时她花更多时间在跨职能协调上，确保市场、销售、财务、容量等团队都认同计划，不会在功能准备好之后才发现有障碍。
@@ -84,6 +79,8 @@ Cat 说自己和 Boris 的关系用 “80% mind-meld” 来形容。Boris 擅长
 > 编者注： Boris Cherny 是 Anthropic Claude Code 技术负责人，也是 O'Reilly 出版的《Programming TypeScript》一书的作者。他在 2024 年 9 月加入 Anthropic 后构建了 Claude Code 的第一个终端原型。AGI pilled 源自互联网俚语 red pilled（出自电影《黑客帝国》），指对 AGI 即将到来持极其乐观甚至狂热的态度。在 AI 行业内部，这个词既有正面含义（敢于为更强的模型设计产品），也有警告意味（可能脱离当下模型的实际能力）。
 
 ## 2. 面试几百个 PM 后的发现：大多数人还活在旧世界
+
+![旧世界 PM 与 AI 原生 PM 的对比图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/03-infographic-old-new-ai-pm.png)
 
 Lenny 提到一个有趣的现象：想去 Anthropic 当 PM 的人多到他快收到三十亿美元 ARR 的“介绍费”了。Cat 面试了几百人，她觉得大多数人对 AI PM 角色的理解方向不对。
 
@@ -95,6 +92,8 @@ Lenny 提到一个有趣的现象：想去 Anthropic 当 PM 的人多到他快�
 > （“The PMs who do the best on AI native products are the ones who can figure out: How can I shorten the time from having this idea to actually getting the product in the hands of users.”）
 
 ## 3. 怎么做到一天出一个功能
+
+![一天发布一个功能的流水线信息图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/04-infographic-one-day-launch-loop.png)
 
 Lenny 追问具体怎么做到这么快。Cat 讲了三件事。
 
@@ -110,6 +109,8 @@ Cat 说得很明确：搭建这套发布流水线，就是 PM 该干的事。
 
 ## 4. PRD 没死，但活法不同了
 
+![PRD 新活法的信息图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/05-infographic-prd-new-life.png)
+
 Lenny 问 PRD 还写不写。Cat 说他们做了两件替代的事。
 
 第一是每周做严格的 metrics readout，整个团队一起看数据，确保每个人都深度理解业务的各个面、关键目标、趋势和驱动因素。
@@ -120,6 +121,8 @@ PRD 并没有完全消失。对于特别模糊的功能，Cat 还是会写一页
 
 ## 5. 不是 Mythos 让他们变快的
 
+![Mythos 与组织速度来源的对比图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/06-infographic-not-mythos-speed.png)
+
 Lenny 注意到 Anthropic 还没正式发布的 Mythos 模型引发了外界的关注，问他们内部是不是在用这个模型来加速开发。
 
 Cat 的回答很直接：他们已经快了好几个季度了，Mythos 不是核心原因。 Mythos 很强大，他们确实在内部使用模型，这多少加速了开发，但不足以解释速度提升的主要部分。更大的原因是流程和团队的期望设定：每个人都觉得自己有权力也有责任把想法在一周内变成现实。
@@ -127,6 +130,8 @@ Cat 的回答很直接：他们已经快了好几个季度了，Mythos 不是核
 > 编者注： Mythos（内部代号 Capybara）是 Anthropic 的最新前沿模型，2026 年 4 月 7 日以研究预览形式限量发布，主要用于 Project Glasswing 网络安全项目。最初在 3 月 26 日因 CMS 配置错误提前曝光，Fortune 等媒体拿到的草稿描述它是一款比 Opus 更大、更强的模型。Anthropic 称该模型在代码、推理和网络安全方面能力大幅超越此前所有模型，已发现数千个零日漏洞。
 
 ## 6. 源代码泄露：定性为流程失败
+
+![Claude Code 源码泄露流程失败图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/07-infographic-source-leak-process.png)
 
 2026 年 3 月底，Claude Code 的完整源代码通过 npm 包泄露。Lenny 问 Cat 发生了什么。
 
@@ -138,6 +143,8 @@ Lenny 追问了一个尖锐的问题：这个人还在 Anthropic 吗？Cat 的�
 
 ## 7. 封堵 OpenClaw：容量管理还是生态围墙？
 
+![OpenClaw 容量管理与生态围墙张力图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/08-infographic-openclaw-capacity-wall.png)
+
 Lenny 问到了另一个争议话题：Anthropic 禁止订阅用户通过第三方工具（特别是 OpenClaw）使用 Claude。开源社区反应很大。
 
 Cat 的解释是：Claude 的需求量很大，他们一直在努力扩展基础设施，同时也在优化 harness 的 token 效率。订阅计划不是为第三方产品的使用模式设计的，这类产品给系统带来了不成比例的压力。他们花了很多时间想最平滑的过渡方案，最终决定给每个用户随订阅附赠一些额度，但核心决策是优先保障自有产品和 API。
@@ -148,6 +155,8 @@ Cat 的解释是：Claude 的需求量很大，他们一直在努力扩展基础
 > 编者注： Cat 的回答只覆盖了这个争议的一个面。完整的时间线是这样的：OpenClaw（原名 Clawdbot，2026 年 1 月因 Anthropic 担心商标混淆改名）是奥地利开发者 Peter Steinberger 创建的开源 AI Agent 框架，在 2026 年初迅速走红，GitHub 累计 24.7 万颗星，是开源史上增长最快的项目之一。2 月 14 日，Steinberger 宣布加入 OpenAI，OpenClaw 移交开源基金会。2 月 20 日，Anthropic 更新条款明确禁止订阅 OAuth token 用于第三方工具。3 月底 Anthropic 自己的 Cowork 上线了 Claude Dispatch 等功能，和 OpenClaw 最受欢迎的能力高度重合。4 月 4 日正式封堵生效，给用户的通知不到 24 小时。Steinberger 批评 Anthropic“先复制热门功能到自己的封闭 harness 里，再把开源锁在门外”。Boris Cherny 则在 X 上表示团队“是开源的大粉丝”，他本人还给 OpenClaw 提交过改善提示缓存效率的 PR。这些举动和实际政策之间的温度差，用户感受得到。一个 $200/月的 Max 订阅用户如果通过 OpenClaw 跑全天自主 Agent，可能消耗相当于 $1,000-$5,000 的 API 成本，从经济角度看 Anthropic 的决定有合理性。但这个决定的时间节点和 Cowork 功能扩展的巧合，仍然是社区争议的核心。
 
 ## 8. PM 团队的全貌
+
+![Anthropic PM 团队分布地图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/09-infographic-pm-team-map.png)
 
 Cat 说 Anthropic 大约有 30-40 名 PM，分布在几个团队：
 
@@ -163,14 +172,15 @@ Claude Code 团队：做核心产品
 
 ## 9. 角色融合：工程师、PM、设计师的界限在消失
 
+![工程师 PM 设计师角色融合维恩图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/10-infographic-role-fusion.png)
+
 Lenny 问了那个所有 PM 都在焦虑的问题：PM 未来还需要吗？
 
 Cat 的观察是所有角色都在融合。PM 在写代码，工程师在做产品决策，设计师在做 PM 的活也在提交代码。她说有两条路可以走：要么大量招有产品品味的工程师，要么维持工程师数量不变、多招 PM 来引导。Anthropic 选的是前者——大量招有产品品味的工程师。
 
 她说团队里很多工程师完全能独立完成从“在 Twitter 上看到用户反馈”到“周末发布功能”的全流程，几乎不需要 PM 参与。这是最高效的模式。
 
-> 当代码变得越来越便宜，真正变得更有价值的是决定写什么。
-> （“As code becomes much cheaper to write, the thing that becomes more valuable is deciding what to write.”）
+> 当代码变得越来越便宜，真正变得更有价值的是决定写什么。 （“As code becomes much cheaper to write, the thing that becomes more valuable is deciding what to write.”）
 
 Cat 自己就是工程师出身。她之前在 Scale AI 做产品工程师，在 Dagster Labs 做工程经理，然后去了 Index Ventures 做风投。团队里几乎所有 PM 要么曾经是工程师，要么在 Claude Code 上直接写代码。设计师也都做过前端工程师。
 
@@ -182,6 +192,8 @@ Cat 自己就是工程师出身。她之前在 Scale AI 做产品工程师，在
 > （“Product taste is still a very rare skill to have, and we'll pretty much hire anyone who we feel has demonstrated this strongly.”）
 
 ## 10. “恰好正确程度的 AGI 信仰”
+
+![恰好正确的 AGI 信仰仪表图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/11-infographic-right-agi-pilled.png)
 
 谈到 PM 需要什么新技能，Cat 给出了全场最有洞察力的回答。
 
@@ -200,11 +212,15 @@ Cat 自己的做法是把 30% 的时间花在故意把 Cowork 推到极限，和
 
 ## 11. 模型暂时还不懂的东西
 
+![模型暂时不懂的人际隐性地图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/12-infographic-human-gap.png)
+
 Lenny 问：在模型变得超级聪明之前，人脑在哪些地方还有用？
 
 Cat 的回答指向常识和情商。任何一次产品发布都有一千个细碎环节，模型还不能很好地判断谁是关键的利益相关方、他们之间的关系、他们的偏好、应该用什么沟通场合让他们保持在状态里。这种隐性的人际判断仍然是人的领地。她相信模型会越来越擅长这些，但目前缺口还在。
 
 ## 12. P0 到 P0000：混乱中怎么保持理智
+
+![P0 到 P0000 的优先级混乱图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/13-infographic-p0-priority-chaos.png)
 
 Lenny 问如何在这种节奏下保持理智。Cat 笑着说他们的团队都是享受混乱的人。面对每一个挑战都带着笑容，因为如果你对任何事情太紧张，就会燃尽。
 
@@ -214,6 +230,8 @@ Lenny 问如何在这种节奏下保持理智。Cat 笑着说他们的团队都�
 
 ## 13. 速度的代价：功能重叠，用户困惑
 
+![速度带来的功能重叠与用户困惑图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/14-infographic-speed-consistency-cost.png)
+
 Lenny 问为了速度牺牲了什么。Cat 说最大的代价是产品一致性。
 
 传统做法是仔细规划产品套件里每个产品的关系、每个产品的场景、它们怎么整合。现在 Anthropic 有时候会同时推出功能重叠的东西，因为内部有两种方案都不错，他们想让外部用户来告诉他们哪个更好。
@@ -221,6 +239,8 @@ Lenny 问为了速度牺牲了什么。Cat 说最大的代价是产品一致性�
 代价是新用户可能不知道完成某件事的最佳路径是什么。她承认需要做更多教育工作来帮用户理解核心功能和最佳实践。
 
 ## 14. Anthropic 为什么能赢：使命和聚焦
+
+![使命和聚焦如何加速组织决策的信息图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/15-infographic-mission-focus.png)
 
 Cat 说了两个因素。
 
@@ -232,6 +252,8 @@ Cat 特别强调了使命的具体含义：它意味着团队愿意做出牺牲�
 > （“Mission means that teams are willing to make sacrifices that hurt their own goals and their own KRs in service of Anthropic's goals and Anthropic's KRs.”）
 
 ## 15. Claude Code、Desktop、Cowork：什么时候用哪个
+
+![Claude Code Desktop Web Mobile Cowork 产品入口地图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/16-infographic-claude-product-map.png)
 
 这部分 Cat 给了一个清晰的分类。
 
@@ -247,13 +269,19 @@ Cat 特别提到，要让 Cowork 发挥最大作用，第一步是连接所有�
 
 ## 16. 自定义应用：每个人的个人 SaaS
 
+![每个人的个人 SaaS 自动化流程图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/17-infographic-personal-saas.png)
+
 Cat 讲了一个例子。Claude Code 销售团队里有个人，发现自己反复做同样类型的演示文稿。他用 Claude Code 做了一个 web 应用，内置了效果好的 deck 模板，可以从 Salesforce 和 Gong 拉取客户数据，自动生成针对特定客户的定制 deck，比如会标注这个客户是用 Bedrock 还是 Claude Code for Enterprise，对应不同的功能集。
 
 ## 17. Token 花费在涨，但仍低于薪资
 
+![Token 成本上涨但仍低于薪资的图表](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/18-infographic-token-cost-rising.png)
+
 Lenny 提到一个热门话题：token 花费超过员工薪资。Cat 确认了趋势但没给具体数字。她说每次模型升级或产品大幅改进后，人们会把更多任务交给 AI，花更多时间在 Claude Code 和 Cowork 里，单个工程师或知识工作者的 token 成本确实在增长。但目前仍然远低于工程师薪资，只是占比在持续上升。
 
 ## 18. Claude 的性格是护城河
+
+![Claude 性格护城河特质卡](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/19-infographic-claude-personality-moat.png)
 
 Cat 说 Claude 的一个核心差异化是性格。用户经常提到 Claude 让人觉得“轻松有趣但又极其能干”。
 
@@ -267,6 +295,8 @@ Cat 把这比作同事关系。回想你合作过的所有人，总有一些人�
 
 ## 19. 产品愿景：从单任务到 Agent 矩阵
 
+![从单任务到 Agent 矩阵的路线图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/20-infographic-agent-matrix.png)
+
 Cat 用 “building blocks” 来描述长期路线。核心构建单元是单个任务的成功率：你给一个清晰的 prompt，它能不能持续产出可接受的输出？
 
 随着模型变强，单任务成功率上升，用户自然开始做多任务并行。2025 年底 multi-coding 成了大趋势，现在更加普遍。
@@ -274,6 +304,8 @@ Cat 用 “building blocks” 来描述长期路线。核心构建单元是单�
 Cat 的推演是：一个任务成功了，然后六个任务同时做。再往后，也许同时跑 50 个 Claude，或者上百个。这条路线从单兵作战走向 Agent 矩阵。
 
 ## 20. 闪电轮：攀岩、Waymo、和一万块巨石的退休生活
+
+![Cat Wu 兴趣偏好信号图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/21-infographic-cat-focus-signals.png)
 
 Cat 推荐了两本书：
 
@@ -289,6 +321,8 @@ Cat 推荐了两本书：
 
 ## Q&A 速览
 
+![Q&A 速览便签信息图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/22-infographic-qa-cheat-sheet.png)
+
 Anthropic 的 PM 团队有多大？ 大约 30-40 人，分研究、开发者平台、Claude Code、企业和增长五个团队。
 
 PM 还需要写 PRD 吗？ 大部分功能不需要。每周 metrics readout 和 team principles 替代了常规 PRD。特别模糊或需要大量基础设施投入的项目仍然有一页纸的 PRD。
@@ -301,6 +335,8 @@ Claude Code 源代码泄露后相关人员被开除了吗？ 没有。Cat 定性
 
 ## 编辑手记：三个值得关注的矛盾
 
+![编辑手记的三个矛盾张力图](https://s.baoyu.io/imgs/2026-04-23/building-agi-pilled-products-cat-wu-head-of-product-claude-code/23-infographic-three-tensions.png)
+
 这期访谈整体是一次相当友好的对话，Lenny 没有在敏感话题上深追，Cat 也把控得很好。但几个有意思的矛盾值得关注。
 
 第一个是速度文化和安全承诺之间的缝隙。 Cat 用了大量篇幅讲“一天出一个功能”“降低发布承诺”“让工程师自主发布”的速度文化，但 Anthropic 同时是那家把“安全”写在公司名片上的 AI 实验室。一周内两次信息外泄（Mythos CMS 错配 + Claude Code 源码 source map），Cat 的解释都是“人为失误，已加防护”。这两次失误的性质已经超出了单个 PR 的范围。对速度文化本身是否加剧了这类风险，她没有任何反思。
@@ -311,10 +347,4 @@ Claude Code 源代码泄露后相关人员被开除了吗？ 没有。Cat 定性
 
 接下来值得观察的信号：Anthropic 承诺的安全防护措施是否真正起效，OpenClaw 封堵后开发者生态的走向，以及这套“永久 beta”的 research preview 模式能持续多久，用户的忍耐度有没有上限。
 
-原始视频：https://www.youtube.com/watch?v=PplmzlgE0kg
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频：[https://www.youtube.com/watch?v=PplmzlgE0kg](https://www.youtube.com/watch?v=PplmzlgE0kg)

@@ -48,23 +48,13 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-26
-
-# 在中国 AI 生态圈摸底了两周，我学到了什么
-
-原文：
-
-What I Learned from Two Weeks Inside China's AI Ecosystem
+原文：[What I Learned from Two Weeks Inside China's AI Ecosystem](https://x.com/ZeMariaMacedo/status/2036779960598163864)
 
 作者：
 
 宝玉
+
+![在中国 AI 生态圈摸底了两周，我学到了什么](https://s.baoyu.io/imgs/2026-03-26/what-i-learned-from-two-weeks-inside-china-s-ai-ecosystem/img-001-HEQK1xRa0AAXItp.jpg)
 
 > 译注：关于作者
 > José Maria Macedo（若泽·马里亚·马塞多），Delphi Ventures 创始合伙人、Delphi Labs 创始人兼 CEO。Delphi Digital 成立于 2018 年，是加密货币和数字资产领域最具影响力的独立研究机构之一，旗下 Delphi Ventures 管理着超过 200 个投资组合项目。Macedo 本人在加密货币行业深耕多年，曾就读于布鲁塞尔国际学校，学习政治、哲学与经济学（PPE），在校期间就创办了多家盈利企业，并获得过约克公爵青年企业家奖等荣誉。近年来，Delphi Ventures 的投资触角正从 Crypto 延伸到 AI 和深度科技领域，本文正是 Macedo 在中国进行 AI 生态实地考察后写的观察总结。
@@ -141,45 +131,14 @@ What I Learned from Two Weeks Inside China's AI Ecosystem
 
 到了中后期，这些估值数字就更难自圆其说了：
 
-公司
+| 公司 | 估值 | ARR | 估值/营收倍数 |
+| --- | --- | --- | --- |
+| MiniMax | ~400 亿美元 | <1 亿美元 | ~400x |
+| 智谱（Zhipu） | ~250 亿美元 | ~5000 万美元 | ~500x |
+| OpenAI（对比） | 融资顶峰 | — | ~66x |
+| Anthropic（对比） | — | — | ~61x |
 
-估值
-
-ARR
-
-估值/营收倍数
-
-MiniMax
-
-~400 亿美元
-
-<1 亿美元
-
-~400x
-
-智谱（Zhipu）
-
-~250 亿美元
-
-~5000 万美元
-
-~500x
-
-OpenAI（对比）
-
-融资顶峰
-
-—
-
-~66x
-
-Anthropic（对比）
-
-—
-
-—
-
-~61x
+![](https://s.baoyu.io/imgs/2026-03-26/what-i-learned-from-two-weeks-inside-china-s-ai-ecosystem/img-002-HEQYU9abgAA1Gyn.jpg)
 
 像月之暗面这样的非上市模型公司，正是利用这些公开市场的可比估值（comps），在短短几个月内以 60 亿、100 亿甚至 180 亿美元的估值进行融资。币圈（Crypto）的投资人对这种套路绝对不陌生：投资人正在用非上市公司的估值，去对标一个解锁前的公开市场标价。此外，支撑智谱和 MiniMax 维持在如此高位的另一个原因是，目前它们是投资人押注“中国 AI 叙事”仅有的渠道，这种稀缺性自然带来了溢价。但随着更多公司进入市场稀释份额，这种情况将会改变。最后，IPO 的窗口期向来是说关就关、毫无征兆的——你根本无法确定，在你用来对标的那个价格暴跌之前，你能不能顺利完成套利（arb）。
 
@@ -187,7 +146,7 @@ Anthropic（对比）
 
 人形机器人（humanoid）领域的情况也如出一辙。中国大约有 200 家人形机器人公司，其中约 20 家融资金额超过 1 亿美元，有几家甚至高达数十亿美元——几乎所有这些公司都还未产生收入（pre-revenue），大部分都计划在 2026 或 2027 年赴港 IPO。如果这个市场真的存在，中国在硬件领域的绝对优势会让长期的竞争格局变得非常清晰。但商业化的落地时间，很可能会比当前这疯狂的融资节奏所预期的要漫长得多。而且，我非常怀疑香港股市能否承接得住目前排着队等待上市的这么多估值几十亿美元的人形机器人公司。所以我目前选择观望。
 
-video
+[video](https://www.google.com/search?q=videos/video-001-4kR5KuxbPoBDn_ED.mp4)
 
 ## 值得关注的“不对称性” (The Asymmetry Worth Paying Attention To)
 
@@ -199,10 +158,4 @@ video
 
 特别感谢 @woutergort 向我们分享了他强大的中国关系网，感谢 @PonderingDurian 组织了这次行程，也感谢 Claude 耐心地润色了我在飞机上的这些碎碎念。
 
-原文：What I Learned from Two Weeks Inside China's AI Ecosystem https://x.com/ZeMariaMacedo/status/2036779960598163864
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原文：What I Learned from Two Weeks Inside China's AI Ecosystem [https://x.com/ZeMariaMacedo/status/2036779960598163864](https://x.com/ZeMariaMacedo/status/2036779960598163864)

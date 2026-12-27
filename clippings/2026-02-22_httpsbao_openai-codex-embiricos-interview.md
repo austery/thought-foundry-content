@@ -29,26 +29,19 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-22
-
-# OpenAI Codex 产品负责人：代码不再由人类编写，但我们会有更多构建者（Builder）
-
 作者：
 
 宝玉
+
+![OpenAI Codex 产品负责人：代码不再由人类编写，但我们会有更多构建者（Builder）](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/cover.png)
 
 Alexander Embiricos 是 OpenAI Codex 的产品负责人。在加入 OpenAI 之前，他在 Dropbox 做过产品经理，后来创办了协作工具 Multi（前身为 Remotion），做了五年结对编程方向的创业，2024 年被 OpenAI 收购。他亲历了 AI 编程工具从“辅助补全”到“全权委托”的转变。Codex 自 2025 年 8 月以来增长了 20 倍，刚在 2026 年 2 月的一周内密集发布了 macOS 独立应用、GPT-5.3 模型、超级碗广告，并向免费用户开放。
 
 这期访谈覆盖了几个核心话题：AI 编码的现状与工程师的未来、人类为什么是 AGI 的真正瓶颈、OpenAI 内部怎么用 Codex、开放标准与竞争策略，以及 SaaS 行业和 Agent 市场的终局。
 
-来源：20VC with Harry Stebbings，2026 年 2 月 21 日
-原始视频：https://www.youtube.com/watch?v=S1rQngjpUdI
+来源：20VC with Harry Stebbings，2026 年 2 月 21 日 原始视频：[https://www.youtube.com/watch?v=S1rQngjpUdI](https://www.youtube.com/watch?v=S1rQngjpUdI)
+
+![](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/ytcover.jpg)
 
 ## 要点速览
 
@@ -68,12 +61,13 @@ OpenAI 自认工作不是“Codex 的成功”而是 “智能的分发”，训
 
 Embiricos 同意 LLM 在编码领域确实很强，但 “自动化”是个很重的说法。他举了几个历史类比：当我们从汇编语言转向高级语言时，没人说“编码被自动化了”，我们只是能写更多代码，结果是对代码的需求反而爆炸了，需要更多软件工程师。
 
+![编码演变：每次自动化后需求反而爆炸，构建者更多](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/01-infographic-coding-evolution.png)
+
 他又提到了”computer”一词的起源。在 Bletchley Park（二战时期英国的密码破译中心），有大量人力负责打孔卡、做制表运算。最早的电子表格软件也脱胎于类似场景：一间办公室里，桌子按网格排列，每个人做一部分计算，然后把工作表传给下一个人。这些具体任务都被自动化了，但每次自动化之后，对产出的需求都出现爆炸式增长。
 
 【注：Embiricos 对“computer”一词起源的描述不完全准确——“computer”作为人类职位的称呼早于 Bletchley Park，最早可追溯到 17 世纪，后来 NASA 的女性数学计算员也被称为 computers。】
 
-> “You still need software engineers today. You still need designers. I'm a PM. Do you need PMs? I don't think you need them.”
-> （你现在仍然需要软件工程师、设计师。我是 PM。你需要 PM 吗？我觉得不需要。）
+> “You still need software engineers today. You still need designers. I'm a PM. Do you need PMs? I don't think you need them.” （你现在仍然需要软件工程师、设计师。我是 PM。你需要 PM 吗？我觉得不需要。）
 
 五年后会有更多工程师还是更少？Embiricos 说会有更多“构建者”。但他观察到一个趋势：人才栈在压缩。几年前前端和后端还是两种人，现在至少在 Codex 团队内部，工程师越来越全栈化。
 
@@ -85,8 +79,7 @@ Embiricos 同意 LLM 在编码领域确实很强，但 “自动化”是个很�
 
 Embiricos 没有直接回答，而是反问。他先问 Harry 每天用 AI 多少次，答案是 30 多次。然后问如果零成本使用，AI 每天能帮你多少次？答案是无限。
 
-> “I think AI should be helping us tens of thousands of times per day.”
-> （我认为 AI 应该每天帮助我们数万次。）
+> “I think AI should be helping us tens of thousands of times per day.” （我认为 AI 应该每天帮助我们数万次。）
 
 他说在 OpenAI 内部，工程师已经到了“Codex 一直开着，如果开会时它没在跑任务，就觉得浪费了时间”的状态。但管理这些 Agent、确保它们一直在干活，本身就是大量工作。
 
@@ -102,8 +95,9 @@ Embiricos 认为是，但不是马上就做到。他给出了一个三阶段路�
 
 第二阶段，意识到 Agent 要更广泛地有用，就需要能操作计算机，而代码恰恰是 Agent 操作计算机的最佳方式。
 
-> “All agents are actually coding agents because coding is just the best way for an agent to use a computer.”
-> （所有 Agent 本质上都是编码 Agent，因为代码是 Agent 操作计算机的最佳方式。）
+> “All agents are actually coding agents because coding is just the best way for an agent to use a computer.” （所有 Agent 本质上都是编码 Agent，因为代码是 Agent 操作计算机的最佳方式。）
+
+![AI瓶颈与三阶段路线图：30次/天 vs 数万次/天](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/02-infographic-bottleneck-roadmap.png)
 
 第三阶段，观察什么有效后，做高度产品化的功能。他说“我们会在接下来几个月内快速跑完这三个阶段”。
 
@@ -121,14 +115,15 @@ Embiricos 承认如果要从零到一部署一个完整的 workflow 自动化系
 
 他打了个比方：想象你是客服人员，AI 正在自动化你的大部分工作，但你自己从来没用过 ChatGPT。在这种情况下你对 AI 完全没有直觉，面对自动化只会感到无力。但如果你同时在用 ChatGPT 处理日常工作，你会对 AI 的能力有理解，也更有掌控感。
 
+![企业AI部署：自上而下 vs 自下而上两条路径](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/03-infographic-tool-first.png)
+
 那数据安全问题怎么办？他指出，每个工具、每个 workflow 最终都落到某个员工的浏览器或本地文件系统上。这就是为什么 OpenAI 在建 Atlas 浏览器。
 
 【注：ChatGPT Atlas 是 OpenAI 于 2025 年 10 月推出的浏览器，基于 Chromium 构建，内置 ChatGPT 功能。它可以理解用户正在浏览的网页内容，并支持 Agent 模式在浏览器中直接执行任务。】
 
 通过自建浏览器并端到端控制，OpenAI 可以为企业构建安全的 Agent 浏览体验，让 Agent 访问那些尚未被实施工程师打通的系统。
 
-> “For me the most exciting future with AI is one where everyone just feels like a superhuman, just like empowered by AI.”
-> （对我来说，AI 最令人兴奋的未来是每个人都觉得自己像个超人，被 AI 赋予了力量。）
+> “For me the most exciting future with AI is one where everyone just feels like a superhuman, just like empowered by AI.” （对我来说，AI 最令人兴奋的未来是每个人都觉得自己像个超人，被 AI 赋予了力量。）
 
 ## 【4】从配对编程到委托——OpenAI 内部的工作方式变革
 
@@ -136,15 +131,15 @@ OpenAI 内部有多少代码是由 Codex 生成的？
 
 Embiricos 没给具体百分比，但说大多数他认识的人已经不再打开编辑器。
 
-> “The code itself is not being written by humans anymore.”
-> （代码本身已经不再由人类来写了。）
+> “The code itself is not being written by humans anymore.” （代码本身已经不再由人类来写了。）
 
-> “The vast majority of code is written by AI and I would say that now probably most people are not even opening IDEs.”
-> （代码的绝大部分由 AI 编写，而且我认为现在大多数人甚至不打开 IDE 了。）
+> “The vast majority of code is written by AI and I would say that now probably most people are not even opening IDEs.” （代码的绝大部分由 AI 编写，而且我认为现在大多数人甚至不打开 IDE 了。）
 
 这个变化是阶跃式的。拐点发生在 2025 年 12 月的 GPT-5.2 Codex：模型在长时间运行、端到端处理任务、管理上下文和遵循指令方面有了巨大提升。
 
 【注：GPT-5.2 Codex 于 2025 年 12 月发布。2026 年 2 月 5 日，OpenAI 又发布了 GPT-5.3 Codex，号称是“迄今为止最强的 Agent 编码模型”，比前代快 25%，也是第一个被用来参与自身训练和部署的模型。】
+
+![从配对编程到委托：GPT-5.2 带来的工作方式阶跃](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/04-infographic-pair-to-delegate.png)
 
 在 GPT-5.2 之前，AI 编码辅助主要是 tab 补全或配对编程，你得坐在电脑前，手放在键盘上。GPT-5.2 之后，工作方式变成了：跟 Agent 讨论一个计划，确认 spec（规格），然后“let it cook”（放手让它干）。
 
@@ -166,6 +161,8 @@ Embiricos 说他们反而刻意让用户更容易切换。Codex 的核心 harnes
 
 【注：agents.md 是一个跨工具的 AI Agent 配置标准。OpenAI 推出了 agents.md（复数），Amp/Sourcegraph 推出了 agent.md（单数），后来 Quinn Slack 在社交媒体上提出统一命名，促成了行业标准化。到 2025 年底已有超过 6 万个开源项目采用，GitHub Copilot 也宣布支持。该标准已由 Linux 基金会旗下的 Agentic AI Foundation 管理。Claude Code 则使用自有的 CLAUDE.md 格式。】
 
+![开放标准生态：agents.md 的采用与唯一缺席者](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/05-infographic-open-standards.png)
+
 但他也指出，这种容易切换的状态是暂时的。当前的编码任务是“单集式”（episodic）的：你有一个通用的 agents 文件，任何 Agent 都能读；Agent 写代码，产出一个 patch（补丁），进入 git。任务的两端都是厂商中性的。
 
 一旦 Agent 开始对接外部系统，比如跟 Sentry（错误监控服务）对话或操作 Google Docs，粘性就会大幅增加。让企业信任一个 Agent 有权访问这些系统、同时确保有安全的沙箱和控制措施，这是一个不想重复做的决定。
@@ -178,12 +175,13 @@ Embiricos 说他们正是基于这个预判来构建 Codex 的。Codex 采用了
 
 Harry 用 Hamilton Helmer《七种力量》的框架追问如何建立竞争壁垒。Embiricos 说 OpenAI 的使命是“确保安全地将 AGI 的好处带给全人类”，Codex 团队的工作本质上不是 Codex 的成功，而是 “智能的分发”。
 
-> “We put all this effort into training these models and then we serve these models to our competitors.”
-> （我们投入巨大精力训练这些模型，然后把模型提供给我们的竞争对手。）
+> “We put all this effort into training these models and then we serve these models to our competitors.” （我们投入巨大精力训练这些模型，然后把模型提供给我们的竞争对手。）
 
 Harry 直接说：“这对我作为风险投资人来说太难理解了。”
 
 Embiricos 解释说这是长期博弈。竞争对手变好，OpenAI 也能学习。即使竞争对手是闭源的（暗指 Anthropic），也能从竞品的产品设计和创意中获得灵感。他举例说自己当天早上还在推特上转发了 Warp（一款终端工具）的新功能，里面有关于“Agent 同时在云端和本地工作”的好想法。整个行业“都在不可避免地达到相同的结论”。
+
+![智能的分发：训练模型并服务给竞争对手的长期博弈](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/11-infographic-intelligence-distribution.png)
 
 那 Codex 的真正优势是什么？他列了几个：ChatGPT 的巨大分发优势、自研模型在自家 harness 中的能力优势（没人能提前拿到他们的新模型），以及模型和产品的协同优化。
 
@@ -213,10 +211,11 @@ Embiricos 不太认同。他说在一个人人都能构建产品的世界里，�
 
 去年首发的云端 Agent 想法很好，给 Agent 自己的云端电脑、可以并行处理多个任务，但“说实话效果不如后来发布的版本”。2025 年 8 月 GPT-5 之后他们转向交互式编码，进入了竞争最激烈的市场，增长了 20 倍。2025 年 12 月 GPT-5.2 Codex 上线成为又一个转折点，“12 月到现在又翻了一倍”。
 
+![Codex 增长里程碑：从 GPT-5 到 GPT-5.3，增长 20 倍](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/06-infographic-codex-milestones.png)
+
 然后是 2026 年 2 月的集中爆发：GPT-5.3 Codex 巩固了模型智能的领先；Codex App 发布（首周超百万下载）解决了用户体验的短板；超级碗广告做了品牌宣传；向免费用户开放扩大了覆盖。
 
-> “Even our biggest critics are converted.”
-> （连我们最大的批评者都转变了。）
+> “Even our biggest critics are converted.” （连我们最大的批评者都转变了。）
 
 他还不忘调侃竞争对手：有个模型比我们早发布了大约 20 分钟——“说这话可能有点毒舌，但它只当了 20 分钟的 SOTA（state of the art，最先进水平）。”
 
@@ -240,6 +239,8 @@ Embiricos 的回答是”是，但要分两层看”。他说科幻电影是很�
 
 所以未来的模式是：聊天做通用入口，搭配针对特定领域的功能性 GUI。他自己用聊天做播客准备，但看代码还是要打开 Codex App 深入研究。营销人员用聊天问产品问题，但看广告数据要用专门的分析界面——他们不会为了问个产品问题去下载 Codex App。
 
+![聊天+专业GUI：两层界面模型](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/07-infographic-chat-gui-layers.png)
+
 他还提到一个有意思的发现：在构建 Codex 的过程中，他们发现对 Agent 最好用的界面，往往也是对人类最好用的界面。比如测试框架默认会输出所有测试结果，人类要在成千上万行里找到失败的那一个，很痛苦；AI 也一样痛苦。但如果你只输出失败的测试，对人和 Agent 都更好。这意味着 Agent 和人类之间的交接点可以共用同一套界面设计。
 
 ## 【9】Agent 市场终局——少数通用 Agent 会赢
@@ -254,6 +255,8 @@ Embiricos 认为最终只有少数提供商会捕获大部分价值。他的逻�
 
 到了那个时候，你不会想在公司里配 12 个 Agent，让员工自己去找对的那个——因为他们不会对任何一个达到”熟练”状态。不熟练就不会主动把自动化拉入自己的工作流。 但如果只有一个 Agent，入职培训就是”有任何问题找它”，人们会形成肌肉记忆，它会成为工作的重心。团队之间会分享使用技巧、办黑客马拉松来探索新用法，整个组织围绕它运转。
 
+![Agent 市场终局：碎片化 vs 引力效应](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/08-infographic-agent-endgame.png)
+
 这跟他在 Dropbox 看到的一模一样。Slack 崛起之前，Dropbox 的文档协作功能其实更高效——你可以在视频的精确时间戳上留言，在文档的特定段落上标注。但人们就是涌向 Slack。没人想去文档上写评论，大家只想在 Slack 里直接 @ 你。效率更低，但引力效应更强。 Agent 市场会重演同样的故事。
 
 他认为 ChatGPT 做这件事有天然优势，它已经是很多人的通用 AI 入口。
@@ -266,13 +269,13 @@ Embiricos 认为最终只有少数提供商会捕获大部分价值。他的逻�
 
 Embiricos 的回答很直接：编程数据已经够了。他们”有足够多的数据来构建非常好的编码模型”，这不是瓶颈。
 
+![数据护城河：编程数据充足 vs 知识工作数据稀缺](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/12-infographic-data-moat.png)
+
 真正有意思的数据缺口在知识工作领域。为什么？
 
 因为编码有一个天然的数据宝库，GitHub 上海量的开源代码，代码怎么写、怎么改、怎么审查，全都有迹可循。但知识工作完全不同：没有人把自己怎么处理一封邮件、怎么准备一场会议、怎么做一个决策的完整过程记录下来放到网上。这类数据在互联网上几乎不存在，而且知识工作任务的分布比编码复杂得多，编码任务相对标准化，但知识工作千人千面。
 
-获取这类数据的路径需要创新。Embiricos 提了两个思路：
-一是付钱请人模拟做任务，记录完整的操作轨迹作为训练数据；
-二是收购一些不再运营但积累了大量工作流数据的创业公司，他举的例子是”比如某个 Slack 类的产品”，这些产品里存着大量真实的团队协作、决策沟通的记录。
+获取这类数据的路径需要创新。Embiricos 提了两个思路： 一是付钱请人模拟做任务，记录完整的操作轨迹作为训练数据； 二是收购一些不再运营但积累了大量工作流数据的创业公司，他举的例子是”比如某个 Slack 类的产品”，这些产品里存着大量真实的团队协作、决策沟通的记录。
 
 Harry 问到跟外部数据公司（Turing、Invisible 等）的合作会不会加大投入。Embiricos 说他们追求的是尽快推进，自建数据采集团队对小团队来说太耗时间，大规模数据采集通常会找外部公司合作。
 
@@ -289,6 +292,8 @@ Embiricos 说关键问题是：这家 SaaS 公司到底拥有什么？
 第二，它是否拥有重要的记录系统（system of record）——企业的核心数据存在它那里。
 
 如果占了其中一样，它可能不会消亡，甚至这两样东西在 AI 时代比以往更重要。
+
+![SaaS 生存判断框架：客户关系和记录系统 vs 胶水层](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/09-infographic-saas-framework.png)
 
 但如果一家 SaaS 公司只是个 "glue layer"（胶水层），夹在用户和数据之间做连接和搬运，既不拥有客户关系也不拥有核心数据，那就比较危险了。这类公司本质上是"中间商"，而 AI Agent 天然擅长的就是打通系统、搬运数据，正好替代它们的核心功能。
 
@@ -314,14 +319,15 @@ Embiricos 的回答出乎意料地乐观。他说从未有比现在更好的时�
 
 但他话锋一转：对能力应该乐观，但真正的问题是怎么拿到那份工作。构建变容易后，稀缺的东西变了。
 
-> “Because it's never been easier to build things, the thing that becomes scarcer is agency, taste, and quality.”
-> （因为构建东西从未如此容易，变得稀缺的是主动性、品味和质量。）
+> “Because it's never been easier to build things, the thing that becomes scarcer is agency, taste, and quality.” （因为构建东西从未如此容易，变得稀缺的是主动性、品味和质量。）
 
 Agency（主动性）：不是等别人告诉你做什么，而是自己发现问题、主动去解决。
 
 Taste（品味）：在无数种实现方式中选择最优雅的那个，知道什么该做什么不该做。
 
 Quality（质量）：当 AI 能帮所有人写出 80 分的代码，你靠什么脱颖而出？靠那最后 20 分的打磨。
+
+![工程师黄金时代：Agency、Taste、Quality 三个稀缺要素](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/10-infographic-scarce-traits.png)
 
 他的具体建议是：构建东西，然后分享出去。OpenAI 收到大量的求职申请，无论是通过官网投递还是社交媒体私信。但真正能引起他注意的，不是一份漂亮的简历，而是有人带着有趣的想法和一个项目链接来找他。这个项目本身就能展示你的主动性、品味和质量，比任何学历背景都有说服力。
 
@@ -337,6 +343,8 @@ Harry 提到 Dropbox 校友群体在硅谷的影响力很大，问 Embiricos 从
 
 但现实是：人们就是涌向了 Slack。 没人想去文档上写评论，大家只想在 Slack 里直接 @ 你。效率更低，但 Slack 是人们交流的重心，引力效应太强了。Dropbox 的协作功能就这样被碾压了。
 
+![Dropbox 教训：参与系统的引力效应](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/13-infographic-dropbox-lesson.png)
+
 他把这个教训直接应用到了 Codex 的产品策略上：如果 Agent 只做 workflow 自动化（工作流程自动化），推广就像”拔牙”一样痛苦，你得雇 Accenture 这样的咨询公司进场，部署实施工程师（FTEE），一套流程走下来既慢又贵。
 
 但如果你做出一个人们真心喜欢用的工具，哪怕一开始只用它完成部分任务，用户会越来越擅长使用它。随着使用加深，工具会逐渐连接更多系统，自动化就自然而然地被拉入工作流，不是你推给用户的，是用户自己拉进来的。这就是”参与系统”和”自上而下部署”的根本区别。
@@ -346,6 +354,8 @@ Harry 提到 Dropbox 校友群体在硅谷的影响力很大，问 Embiricos 从
 Agent 带来的第一波生产力提升，一定是从用户的电脑端开始，先用用户手边已有的东西工作，不需要任何前期部署。如果他是 Dropbox，会利用桌面软件专长来做生产力 Agent，在用户的电脑上构建一个协作层。
 
 ## 【14】快问快答
+
+![快问快答精华：Embiricos 的关键判断](https://s.baoyu.io/imgs/2026-02-22/openai-codex-embiricos-interview/14-infographic-quick-takes.png)
 
 人才竞争有多激烈？ Embiricos 说极其激烈。OpenAI 品牌强大，能吸引很多人才，但即使如此也要花大力气说服心仪的候选人加入。对于 PM 岗位，他们极度挑剔，如果不是完美匹配，可能弊大于利。
 
@@ -365,8 +375,7 @@ Agent 带来的第一波生产力提升，一定是从用户的电脑端开始�
 
 5 年后回看会觉得荒谬的事： 手动编辑代码。还有手动管理部署和监控。未来创业的方式可能是：先找一个 Agent，让它构建东西，再加更多 Agent，然后才加入联合创始人。你的主要沟通工具可能就是 Agent 沟通工具，而不是手动管理 CI（持续集成）和部署流程。
 
-> “The way you start a company is you start by getting an agent and just asking it to build things.”
-> （创业的方式是先找一个 Agent，让它开始构建。）
+> “The way you start a company is you start by getting an agent and just asking it to build things.” （创业的方式是先找一个 Agent，让它开始构建。）
 
 10 年内最期待的事（他说可能用不了 10 年）：让 AI 帮到所有人，不只是科技圈的人。他说加入 OpenAI 时就觉得模型的能力远超产品化的程度，像他这样的人比他奶奶从 AI 中获益多得多。他的愿景是把 Agent 加入家庭 WhatsApp 群，它就自然而然地开始帮忙，不需要任何人多想。
 
@@ -392,10 +401,4 @@ AI 代码审查和质量控制的进展（他认为这是当前被低估的瓶�
 
 agents.md 等开放标准能否真正成为行业共识，目前 Claude Code 仍然是最大的缺席者
 
-完整访谈视频：https://www.youtube.com/watch?v=S1rQngjpUdI
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=S1rQngjpUdI](https://www.youtube.com/watch?v=S1rQngjpUdI)

@@ -28,19 +28,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-24
-
-# 同样的模型，为什么 Cursor 跑不过 Claude Code？
-
 作者：
 
 宝玉
+
+![同样的模型，为什么 Cursor 跑不过 Claude Code？](https://s.baoyu.io/imgs/2026-02-23/claude-code-vs-cursor/cover.png)
 
 有网友问为什么 Claude Code 比 Cursor 好？
 
@@ -55,6 +47,8 @@ Cursor 最大的卖点是它把 AI 塞进了 IDE。你习惯了 VSCode，切过�
 但 IDE 带来的问题是：它要帮你维护太多跟当前任务无关的上下文。你打开了哪些 Tab、选中了哪些代码、侧边栏展示了什么，这些信息都会被塞进和模型交互的上下文里。你以为它在帮你，其实它在分散模型的注意力。
 
 Claude Code 是命令行工具（CLI），它只关心文件本身。没有 Tab 状态，没有 UI 元素，上下文干干净净。这不仅省 Token，更重要的是让 Agent 能聚焦在你给它的任务上。
+
+![IDE 上下文污染 vs CLI 干净上下文](https://s.baoyu.io/imgs/2026-02-23/claude-code-vs-cursor/01-comparison-context.png)
 
 ## 场景：当 Agent 成为中心，IDE 退居二线
 
@@ -71,6 +65,8 @@ Claude Code 已经不只是一个“编程助手”了，它是一个可以嵌�
 场景还在继续扩展。已经有很多人用 Claude Code 做编程之外的事情：批量处理文件、生成报告、操作数据库、甚至辅助视频剪辑。当你的 AI 工作流是以命令行为入口的时候，编程只是它能做的事情之一。
 
 包括 Anthropic 也推出了针对办公场景的 Cowrok，可以满足很多办公需求，甚至于不需要打开办公软件可以生成不错的 PPT。这些都是相同的趋势，人会越来越多的以 Agent 为中心，去指挥 Agent 操作软件，而不是直接打开软件，这个变化正在发生。
+
+![Agent 为中心的多场景工作模式](https://s.baoyu.io/imgs/2026-02-23/claude-code-vs-cursor/02-infographic-agent-center.png)
 
 ## 数据飞轮：自家模型 vs 第三方集成
 
@@ -92,14 +88,10 @@ Cursor 的商业模式是赚差价：用户付月费，它去调 API，中间的
 
 这也是为什么同样的模型，Cursor 的表现不一定比得上 Claude Code。
 
+![数据飞轮 vs 赚差价模式](https://s.baoyu.io/imgs/2026-02-23/claude-code-vs-cursor/03-flowchart-flywheel.png)
+
 ## 最后
 
 我得申明下，我有一段时间没怎么用 Cursor 了，上面这些对 Cursor 的判断是有滞后的，更多是一年前的 Cursor 印象。Cursor 也在做 CLI 工具，也在往 Agent 方向走。两者的形态边界在模糊。
 
 但核心逻辑不会变：当编程的主要方式从“人写代码”变成“人指挥 Agent 写代码”，IDE 的重要性就会持续下降。 原生为 Agent 设计的 CLI 工具，天然比从 IDE 里长出来的 Agent 功能更有优势。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

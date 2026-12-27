@@ -27,19 +27,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-10-20
-
-# NotebookLM's Video Overview System Prompt: The Full Creation Workflow
-
 作者：
 
 宝玉
+
+![NotebookLM's Video Overview System Prompt: The Full Creation Workflow](https://s.baoyu.io/imgs/2026-10-20/notebooklm-video-overview-system-prompt/cover.webp)
 
 The Video Overview creation skill shared below lays out a complete workflow for turning notebook sources into a video: read the context, help the user choose a focus, confirm the settings, and hand the request to the video generation pipeline.
 
@@ -49,8 +41,8 @@ The file also includes the questionnaire and review card schemas, format and vis
 
 Below is the full supplied skill file, reproduced unchanged in one code block, including its metadata, JSON templates, and dispatch examples.
 
-```
-<code class="language-markdown">---
+````markdown
+---
 name: vo-creation
 description: >-
   Create cinematic videos from content using a multi-step co-creation workflow.
@@ -710,11 +702,4 @@ post-production. Do NOT attempt to generate video content yourself.
 -   **No Static Numbering**: Do not prefix labels with "Scene 1," etc.
 -   **Logical Progression**: Ensure the video follows a compelling narrative
     arc: *Hook* → *Context* → *Core* → *Evidence* → *Synthesis* → *Resolution*.
-</code>
-```
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+````

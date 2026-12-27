@@ -32,25 +32,17 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-19
-
-# Notion CEO：不能被 Agent 用的产品没有未来
-
 作者：
 
 宝玉
 
-Ivan Zhao 是 Notion 联合创始人兼 CEO。Notion 年收入超过 6 亿美元，估值约 110 亿美元，正从协作工具转型为 AI Agent 平台。他 2025 年底发表的文章《钢铁、蒸汽机与无限大脑》提出了“无限心智的管理者”概念，后来被微软 CEO Satya Nadella 在达沃斯论坛上引用。
+![Notion CEO：不能被 Agent 用的产品没有未来](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/cover.png)
+
+Ivan Zhao 是 Notion 联合创始人兼 CEO。Notion 年收入超过 6 亿美元，估值约 110 亿美元，正从协作工具转型为 AI Agent 平台。他 2025 年底发表的文章《[钢铁、蒸汽机与无限大脑](https://baoyu.io/blog/ai-new-era-reconstructive-power-future-organizations)》提出了“无限心智的管理者”概念，后来被微软 CEO Satya Nadella 在达沃斯论坛上引用。
 
 这期 Access Podcast 里，Ivan 聊了不少内容：他怎么用 Agent 接管了邮件、为什么雇了一个 16 岁的高中生做程序员、Notion 正在推进的定价模式转型，以及他对 SaaS 行业未来的判断。
 
-原始视频链接：https://www.youtube.com/watch?v=vR39zcMWY0I
+原始视频链接：[https://www.youtube.com/watch?v=vR39zcMWY0I](https://www.youtube.com/watch?v=vR39zcMWY0I)
 
 ## 要点速览
 
@@ -78,13 +70,13 @@ Ivan 认为精神上是相通的。当年说的是“让普通人也能做软件
 
 但 Notion 要做的不一样。OpenClaw 是给极客自己玩的单人工具，而 Notion Custom Agents 要解决的是：企业级的多人协作场景，带权限管控，7×24 小时运行。Ivan 把它比作“你可以创建一个工厂，让一批 Agent 在里面日夜工作”。
 
-> “What is OpenClaw spirit — asynchronous, can do almost everything you can do with a computer — but make it multiplayer, make it collaborative, with enterprise-grade permission and security.”
-> （OpenClaw 的精神是异步、几乎能做你电脑上的一切，但如果让它变成多人协作、企业级权限和安全，那就是我们在做的事。）
+> “What is OpenClaw spirit — asynchronous, can do almost everything you can do with a computer — but make it multiplayer, make it collaborative, with enterprise-grade permission and security.” （OpenClaw 的精神是异步、几乎能做你电脑上的一切，但如果让它变成多人协作、企业级权限和安全，那就是我们在做的事。）
 
 Custom Agents 的三个核心场景：一是回答重复性问题，从知识库中检索答案；二是分类和转发工单、待办事项，以前大量 PM 和工程经理的日常就是把问题从一个 Slack 频道转到另一个；三是撰写状态报告和周报。
 
-> “Those three types of use cases, what we consider busy work... agents can do them pretty well, in sometimes superhuman level.”
-> （这三类我们认为是”忙活”的事……Agent 做得相当好，有时候是超人类水平。）
+> “Those three types of use cases, what we consider busy work... agents can do them pretty well, in sometimes superhuman level.” （这三类我们认为是”忙活”的事……Agent 做得相当好，有时候是超人类水平。）
+
+![Custom Agents 三大核心场景：回答重复问题、分拣转发任务、撰写状态报告](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/01-infographic-custom-agents-3-use-cases.png)
 
 ## AI 省的时间是”横向的”
 
@@ -96,8 +88,9 @@ Ramp 的销售团队遇到一个典型痛点：产品迭代太快，销售跟不
 
 但 Ivan 对 AI 节省时间的形态有一个观察：
 
-> “The shape of the time saving is very horizontal, it's not very vertical — meaning it's five minutes, ten minutes here and there for everyone, versus the entire role, the entire job done by agents.”
-> （AI 节省时间的形态是横向的，不是纵向的，是每个人这里省 5 分钟、那里省 10 分钟，而不是某个完整岗位被 Agent 替代。）
+> “The shape of the time saving is very horizontal, it's not very vertical — meaning it's five minutes, ten minutes here and there for everyone, versus the entire role, the entire job done by agents.” （AI 节省时间的形态是横向的，不是纵向的，是每个人这里省 5 分钟、那里省 10 分钟，而不是某个完整岗位被 Agent 替代。）
+
+![AI 省时间的两种形态：横向每人省一点 vs 纵向整个岗位替代](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/02-comparison-horizontal-vs-vertical-time.png)
 
 目前还看不到结构性的组织变化。每个人的日子都好过了一点点，但没有哪个岗位被完全取代。如果你问 Notion 团队“我们要把 Custom Agent 收回去”，会引发内部起义；但它还没有对应到任何人的全部职责。
 
@@ -113,8 +106,7 @@ Ivan 补充说，这不只是产品的问题，模型能力还需要提升，权
 
 他的做法是设置一个 Custom Agent 来管理邮件，给这个 Agent 提供“他在做什么”和“他关心什么”的上下文。然后通过对话界面与这个 Agent 交互，而不是打开邮箱一封封地看。他可以直接告诉 Agent：“把今天我认为不重要的邮件归档。”
 
-> “I basically don't check my inbox like a normal person anymore. I largely talk to the custom agent that runs my inbox.”
-> （我已经不像正常人一样查收件箱了。我基本上是跟管理我收件箱的 Custom Agent 对话。）
+> “I basically don't check my inbox like a normal person anymore. I largely talk to the custom agent that runs my inbox.” （我已经不像正常人一样查收件箱了。我基本上是跟管理我收件箱的 Custom Agent 对话。）
 
 还有一个“超级版”Agent 连接了 Notion 的 Snowflake 后端数据仓库，让 Ivan 可以用自然语言查询公司内部的几乎任何数据，结合 Slack 对话、Notion 文档和邮件的上下文。他把这个形容为"口袋里的数据科学团队"。
 
@@ -136,8 +128,7 @@ Ivan 很意外：“你怎么知道的？”
 
 这个 16 岁的孩子现在是 Notion 的工程师，正在负责一个尚未公开的新产品的“很大一块”开发工作。Ivan 说这个产品预计在 5 月发布。
 
-> “A lot of experience doesn't matter anymore. You just have to be good, ask the right questions.”
-> （很多经验已经不重要了。你只需要够优秀、会问对的问题。）
+> “A lot of experience doesn't matter anymore. You just have to be good, ask the right questions.” （很多经验已经不重要了。你只需要够优秀、会问对的问题。）
 
 Ivan 的逻辑是：过去 10-15 年有互联网伴随成长的人，学习速度的复利效应就已经不同了。而最近几年从小就有 ChatGPT 陪伴的人，又是一个不同的复利速率。
 
@@ -153,10 +144,11 @@ Ivan 说他不是研究者，即使倒回 5-10 年也不会去做 AI 研究。�
 
 Ivan 说吸引他创办 Notion 的、吸引他接触计算机的，始终是工具和界面那一边。
 
-> “What drew me to start Notion... it's the interface, the tool side — create the shape of something that you can hold in your hand that hopefully amplifies what makes us human.”
-> （吸引我创办 Notion 的……是界面，是工具那一面，创造一种你可以握在手中的东西，希望能放大人之所以为人的那些特质。）
+> “What drew me to start Notion... it's the interface, the tool side — create the shape of something that you can hold in your hand that hopefully amplifies what makes us human.” （吸引我创办 Notion 的……是界面，是工具那一面，创造一种你可以握在手中的东西，希望能放大人之所以为人的那些特质。）
 
 他认为现在是一个特殊的时刻：AI 变得如此强大，如何用这种力量创造全新的工具形态，是一个还没有人真正回答好的问题。
+
+![计算机科学两大流派：东海岸 AI 学派 vs 西海岸 HCI 学派](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/03-comparison-ai-vs-hci-schools.png)
 
 Ivan 提到，看板（Kanban board）又回来了，人们用了一两年的 IDE 来管理 Agent，结果发现管理多个 Agent 最好的方式还是看板。Ellis 拿出了他收藏的 SimCity 2000 原版包装盒，说管理 Agent 的感觉就像当模拟城市的市长。Ivan 顺着说，也许更像《文明》（Civilization）游戏，因为你最终要管理的不是一个而是多个“城市”。
 
@@ -168,20 +160,19 @@ Ivan 承认“SaaS 是否已死”是当下讨论很多的问题，但他认为�
 
 核心论点：软件公司不再只是在为人类构建产品，也要为 AI 模型和 Agent 构建。
 
-> “If your product cannot be used by agents, I don't think the future is really promising for you.”
-> （如果你的产品不能被 Agent 使用，我不认为你的未来会很光明。）
+> “If your product cannot be used by agents, I don't think the future is really promising for you.” （如果你的产品不能被 Agent 使用，我不认为你的未来会很光明。）
 
 但这不只是威胁，也是机遇。Ivan 算了一笔账：过去 15 年科技行业主要是卖工具，以 SaaS 按人头订阅的方式。但更大的市场不是卖工具，而是卖工作本身，那个市场大约是工具市场的 10 倍。
 
-> “For the longest time, tech mostly selling tools... but the larger market is not just selling tools, it's selling the work and services — that's about 10 times the market.”
-> （一直以来，科技公司主要在卖工具……但更大的市场不只是卖工具，而是卖工作和服务，大约是 10 倍的市场规模。）
+> “For the longest time, tech mostly selling tools... but the larger market is not just selling tools, it's selling the work and services — that's about 10 times the market.” （一直以来，科技公司主要在卖工具……但更大的市场不只是卖工具，而是卖工作和服务，大约是 10 倍的市场规模。）
 
 有些公司会很难转型。Ivan 没有点名，但暗示了一个标准：如果一个产品界面上有上千个按钮（他暗示的是那些 90 年代和 2000 年代早期的企业软件），Agent 很难理解怎么使用它。如果 Agent 不能用你的产品，而未来大部分知识工作由 Agent 完成，那你就会丢市场份额。
 
 他还观察到：当整个 SaaS 行业在封闭数据和 API 端点时，Notion 选择了反其道而行。
 
-> “When the entire software market sort of closes down their data, it's a time to actually embrace open, embrace developers, embrace getting coding agents to access your data.”
-> （当整个软件市场都在封锁自己的数据时，恰恰是该拥抱开放、拥抱开发者、让编码 Agent 能访问你数据的时候。）
+> “When the entire software market sort of closes down their data, it's a time to actually embrace open, embrace developers, embrace getting coding agents to access your data.” （当整个软件市场都在封锁自己的数据时，恰恰是该拥抱开放、拥抱开发者、让编码 Agent 能访问你数据的时候。）
+
+![卖工具 vs 卖工作：Agent 时代 10 倍市场规模的转型方向](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/04-infographic-tools-vs-work-market.png)
 
 Ivan 说 Notion 历史上不算一个很”开发者中心”的公司，但这即将改变。Custom Agents 发布后的几周和几个月内，还会有更多面向开发者的功能推出。
 
@@ -195,8 +186,7 @@ Custom Agents 是 Notion 第一个基于用量计费的产品。Ivan 说他们�
 
 Ivan 提到，目前在知识工作领域，还没有一家软件公司成功地规模化实现从卖工具到卖工作的转型（开发者工具除外）。所有人都在互相观望。
 
-> “Not a single software company has done this, has scaled yet, outside developer tools.”
-> （除了开发者工具之外，还没有一家软件公司成功规模化这种转型。）
+> “Not a single software company has done this, has scaled yet, outside developer tools.” （除了开发者工具之外，还没有一家软件公司成功规模化这种转型。）
 
 这直接关系到 Notion 的 IPO 时间表。Ivan 说得很明确：IPO 的前提是先把 usage-based 商业模式跑通。他们选择在私有状态下完成这个转型，这样可以承受更大的风险，动作更快，同时观察公开市场的反应。他认为这可能需要“下一个两到三个季度”。
 
@@ -224,12 +214,13 @@ Ivan 说原始计划是“建自己的管道”，拥有邮件和日历数据的
 
 Notion 要占的位置是：从一开始就为多人协作和企业场景设计，坐在云端，模型中立。
 
-> “There's a value to be neutral, there's a value to be a Switzerland of all the model providers.”
-> （保持中立有价值，做所有模型提供商的“瑞士”有价值。）
+> “There's a value to be neutral, there's a value to be a Switzerland of all the model providers.” （保持中立有价值，做所有模型提供商的“瑞士”有价值。）
 
 【注：瑞士自 1815 年以来一直奉行永久中立政策，不参与任何军事联盟或对外战争，在两次世界大战中均保持中立。因此英文中常用“Switzerland”比喻在竞争各方之间保持中立、不选边站的角色。Ivan 这里的意思是 Notion 不绑定任何一家 AI 模型提供商，而是同时支持所有主流模型，让客户自由选择。】
 
 实操层面，当 OpenAI 或 Anthropic 发布新模型时，Notion 次日甚至当天就接入。客户想用哪个模型就用哪个。这种中立性在企业客户眼里是有价值的。
+
+![Notion 的 Agent 时代定位：多人协作、企业级、模型中立的"瑞士"](https://s.baoyu.io/imgs/2026-02-19/notion-ceo-agent-future/05-framework-notion-agent-positioning.png)
 
 加上 Notion 已有 5 年以上的协作产品积累、文档和项目管理工具、完整的企业权限体系，这些构成了一个在当前市场还没有太多竞争对手的定位。Ivan 说他们要在接下来几个季度“钉死”这个位置。
 
@@ -237,7 +228,7 @@ Notion 要占的位置是：从一开始就为多人协作和企业场景设计�
 
 主持人问 Ivan 被 Satya Nadella 在达沃斯世界经济论坛上引用是什么感受。
 
-【注：2026 年 1 月，微软 CEO Satya Nadella 在达沃斯与前英国首相 Rishi Sunak 对话时，引用了 Steve Jobs 的“思维的自行车”和 Bill Gates 的“指尖上的信息”之后，说“All of us are going to be managers of infinite minds”，这个短语来自 Ivan Zhao 在 2025 年 12 月发表的文章“Steam, Steel, and Infinite Minds”。】
+【注：2026 年 1 月，微软 CEO Satya Nadella 在达沃斯与前英国首相 Rishi Sunak 对话时，引用了 Steve Jobs 的“思维的自行车”和 Bill Gates 的“指尖上的信息”之后，说“All of us are going to be managers of infinite minds”，这个短语来自 Ivan Zhao 在 2025 年 12 月发表的文章“[Steam, Steel, and Infinite Minds](https://baoyu.io/blog/steam-steel-and-infinite-brains)”。】
 
 Ivan 说很受宠若惊。微软是他尊敬的公司，它实现了“每张桌上、每个家里都有一台个人电脑”的愿景。Steve Jobs 是他进入科技行业时仰望的人。而 Satya 是一个“真正懂产品的人”，他是从 Excel 等产品一路做上来的。
 
@@ -259,10 +250,4 @@ Ivan Zhao 在这次对话中的核心立场可以概括为三点：第一，Agen
 
 值得继续关注的信号：Custom Agents 正式发布后的企业采纳速度、usage-based 定价的具体方案和客户反馈、5 月预计发布的由 16 岁工程师参与开发的新产品，以及 Notion 独立 Agent 聊天应用的推出时间。
 
-完整访谈视频：https://www.youtube.com/watch?v=vR39zcMWY0I
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=vR39zcMWY0I](https://www.youtube.com/watch?v=vR39zcMWY0I)

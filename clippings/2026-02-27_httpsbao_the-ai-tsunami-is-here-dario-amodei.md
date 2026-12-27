@@ -30,19 +30,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-27
-
-# Anthropic CEO Dario Amodei：海啸已在地平线上，但没人在看
-
 作者：
 
 宝玉
+
+![Anthropic CEO Dario Amodei：海啸已在地平线上，但没人在看](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/cover.png)
 
 Dario Amodei，Anthropic 的 CEO、Claude 背后的人，本科物理、博士生物物理，原本想做教授去治病。从 OpenAI 出走创业四年多，公司估值已达 3800 亿美元，年化收入 140 亿美元。
 
@@ -50,8 +42,9 @@ Dario Amodei，Anthropic 的 CEO、Claude 背后的人，本科物理、博士�
 
 Dario 一边说“AI 海啸已经到了地平线上”，一边承认“我对权力集中感到不安”；Nikhil 一边展示自己用 Claude Code 写金融程序的经历，一边追问“你不会拿走我平台上创业者的收入吗”。
 
-原始视频：https://www.youtube.com/watch?v=68ylaeBbdsg
-节目：People by WTF，2026 年 2 月 24 日
+![](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/ytcover.jpg)
+
+原始视频：[https://www.youtube.com/watch?v=68ylaeBbdsg](https://www.youtube.com/watch?v=68ylaeBbdsg) 节目：People by WTF，2026 年 2 月 24 日
 
 ## 要点速览
 
@@ -87,6 +80,8 @@ Dario 的起点不是计算机科学，而是生物学。本科学物理，博�
 
 他差点走上另一条路。原本打算当教授，在斯坦福医学院做博士后时仍在瞄准学术界。但 AI 研究需要大量算力，这些资源主要集中在工业界。"但我想我内心深处可能还是个教授。"
 
+![Dario Amodei 的职业之路：从生物学家到 AI](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/01-timeline-dario-journey.png)
+
 ## 离开 OpenAI：技术上说服了，理念上没说服
 
 Nikhil 追问：离开 OpenAI 是因为理念分歧吗？
@@ -101,8 +96,7 @@ Dario 说有两个核心信念驱动了他们创办 Anthropic。
 
 最终他选择离开，而不是留下来争论。
 
-> 不要去跟别人的愿景争论。如果你有一个强烈的愿景，而且你和几个人分享这个愿景，你就应该自己去做。这样你要为自己的错误负责，不需要替别人的错误买单。
-> （“Don't argue with someone else's vision... if you have a strong vision and you share that vision with a few other people, you should just go off and do your own thing.”）
+> 不要去跟别人的愿景争论。如果你有一个强烈的愿景，而且你和几个人分享这个愿景，你就应该自己去做。这样你要为自己的错误负责，不需要替别人的错误买单。 （“Don't argue with someone else's vision... if you have a strong vision and you share that vision with a few other people, you should just go off and do your own thing.”）
 
 > 注：Dario 提到的 GPT-2 发布于 2019 年，当时 OpenAI 最初因担心滥用而选择延迟发布完整模型，但其语言生成能力已经引起业界关注。
 
@@ -114,12 +108,13 @@ Nikhil 请 Dario 用最简单的方式解释 scaling laws。
 
 Dario 用了一个化学反应的比喻：如果你想让一个化学反应产生氧气或者生火，需要不同的原料，少了任何一种反应就停了。AI 的“原料”是数据、算力和模型规模。按比例投入这些原料，产出的就是智能。
 
-> 智能是化学反应的产物。
-> （“Intelligence is the product of a chemical reaction.”）
+> 智能是化学反应的产物。 （“Intelligence is the product of a chemical reaction.”）
 
 跟五年前有什么区别？Dario 直接举了一串例子。5 年前你不能问电脑一个问题然后让它写一页论文。不能让它在代码里实现一个功能。不能生成图像。不能生成视频。
 
 他强调了一个关键区别：这不只是在互联网上匹配已有的文本。"你可以给它一个假设，比如'如果让猴子抛的不是球而是棒呢'，这种信息不存在于任何地方，但模型能自己思考，给出一个答案。"
+
+![Scaling Laws：智能是化学反应的产物](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/02-infographic-scaling-laws.png)
 
 ## 权力集中：“一夜之间、几乎偶然发生的”
 
@@ -129,12 +124,13 @@ Dario 先试图分散焦点，指出产业链上有很多层，芯片制造商�
 
 但他承认：
 
-> 我公开说过，我对 AI 领域正在发生的权力集中感到不安。这种集中几乎是一夜之间、意外发生的。
-> （“I'm at least somewhat uncomfortable with the amount of concentration of power that's happening here, almost overnight, almost by accident.”）
+> 我公开说过，我对 AI 领域正在发生的权力集中感到不安。这种集中几乎是一夜之间、意外发生的。 （“I'm at least somewhat uncomfortable with the amount of concentration of power that's happening here, almost overnight, almost by accident.”）
 
 他给出了两个制衡方案。一个是 Anthropic 特有的 LTBT（Long-Term Benefit Trust，长期利益信托），一个由与公司没有经济利益关系的人组成的独立机构，最终将有权任命 Anthropic 多数董事会成员。另一个是政府监管，他一直在推动“明智的、不减缓技术发展的”AI 监管。
 
 > 注：LTBT 目前由 5 名受托人组成，背景涵盖 AI 安全、国家安全和公共政策。其权力正在分阶段”激活”，到 2024 年底已可选任 5 名董事中的 3 名。不过，外部分析者曾质疑 LTBT 的实际约束力，认为股东可能有权修改或推翻 Trust 的条款。
+
+![AI 权力治理框架：LTBT 信托与政府监管双轨制衡](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/03-framework-governance.png)
 
 ## 安全承诺：“不是看你说了什么，而是看你做了什么”
 
@@ -160,8 +156,7 @@ Nikhil 不买账。他换了个角度：这不就是有钱人说资本主义不�
 
 Dario 接住了这个类比，但重新定义了它。他说自己不是在说“AI 不好”，而是在说 AI 需要引导：
 
-> 我们正在把这辆车开向一个好地方，但路上有树、有坑洞。我们需要绕开它们，偶尔可能需要减速。
-> （“We're steering this car towards a good place but also there are trees, there are potholes... we might need to occasionally slow down a bit.”）
+> 我们正在把这辆车开向一个好地方，但路上有树、有坑洞。我们需要绕开它们，偶尔可能需要减速。 （“We're steering this car towards a good place but also there are trees, there are potholes... we might need to occasionally slow down a bit.”）
 
 更准确的类比不是“有钱人说资本主义不好”，而是“有钱人说资本主义总体是好的，但它需要调节，需要处理污染和不平等之类的问题”。
 
@@ -183,8 +178,9 @@ Dario 拆成了两个维度。
 
 社会悲观方面：
 
-> 在我看来，这些模型离达到人类智能水平已经非常近了，但社会似乎没有更广泛地意识到即将发生什么。就好像海啸正朝我们涌来，我们离得很近，已经能在地平线上看到它了，但人们还在编造各种解释说“啊那不是真的海啸，那只是光线的错觉”。
-> （“It's as if this tsunami is coming at us and it's so close we can see it on the horizon and yet people are coming up with these explanations for oh it's not actually a tsunami, that's just a trick of the light.”）
+> 在我看来，这些模型离达到人类智能水平已经非常近了，但社会似乎没有更广泛地意识到即将发生什么。就好像海啸正朝我们涌来，我们离得很近，已经能在地平线上看到它了，但人们还在编造各种解释说“啊那不是真的海啸，那只是光线的错觉”。 （“It's as if this tsunami is coming at us and it's so close we can see it on the horizon and yet people are coming up with these explanations for oh it's not actually a tsunami, that's just a trick of the light.”）
+
+![海啸已在地平线上](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/04-scene-tsunami-horizon.png)
 
 他总结说：技术安全工作比预期好一点，社会认知比预期差一点，"大致抵消"，所以他的整体感受跟几年前差不多。
 
@@ -196,10 +192,11 @@ Nikhil 分享了自己使用 Claude 的经历。他不是程序员出身，但�
 
 Dario 讲了一个他的联合创始人的故事。这位联合创始人写了一本个人日记，记录了自己的想法和恐惧，然后把它喂给了 Claude。Claude 说："这是你可能有但还没写下来的一些恐惧。“结果 Claude 说的大部分都是对的。”这真的给人一种诡异的感觉，就好像模型了解你、超级了解你。"
 
+![AI 了解你：天使还是恶魔？](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/05-comparison-angel-demon.png)
+
 一个超级了解你的东西，可以是你肩上的天使，帮助你成为更好的自己。但它也可以利用对你的了解来操纵你、替某个议程服务、或者把你的数据卖给别人。
 
-> 如果你不是在为产品付费，你本身就是产品。
-> （“You're not paying for the product, like you're the product.”）
+> 如果你不是在为产品付费，你本身就是产品。 （“You're not paying for the product, like you're the product.”）
 
 “在广告模式下，一个深度了解用户的 AI 就会变成用各种不正当方式利用这种信息的工具。这是我们不喜欢广告的原因之一。”
 
@@ -229,14 +226,15 @@ Dario 说这是他第二次来印度（上一次是 2025 年 10 月），他见�
 
 他强调 Anthropic 的定位跟其他 AI 公司不同：
 
-> 很多公司来这里把自己当消费公司，把印度当市场、当获取消费者的地方。我们看法不同——我们想跟印度的公司合作，把工具提供给它们，帮它们更好地做自己的事。
-> （“Many other companies come here as themselves a consumer company and they see India as a market... We actually see things a little bit differently.”）
+> 很多公司来这里把自己当消费公司，把印度当市场、当获取消费者的地方。我们看法不同——我们想跟印度的公司合作，把工具提供给它们，帮它们更好地做自己的事。 （“Many other companies come here as themselves a consumer company and they see India as a market... We actually see things a little bit differently.”）
 
 印度公司比 Anthropic 更了解印度市场，无论是做咨询、系统集成还是 IT 工具，它们在本地市场都做得更好。Anthropic 的角色是把 AI 加到它们已有的能力上，增强而非替代。
 
 具体数据：自 2025 年 10 月他上次访问以来，Anthropic 在印度的用户数和收入翻了一番，"也就是大概三个半月的时间"。
 
 > 注：Anthropic 于 2026 年 2 月正式在班加罗尔开设办公室，这是其在亚太地区的第二个办公室（第一个在东京）。Anthropic 表示印度是 Claude 使用量的全球第二大市场，近一半的印度 Claude 使用量用于编程和技术任务。同期，Dario 出席了在新德里举行的 AI Impact Summit 2026，并与印度总理莫迪会面。
+
+![Anthropic 的印度战略：赋能本地企业](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/06-infographic-india-strategy.png)
 
 ## 工作会被取代吗：阿姆达尔定律与放射科医生
 
@@ -258,11 +256,15 @@ Dario 承认："长远来看，AI 会不会在基本上一切事情上都比我�
 
 但他说我们需要”一步步来”，用实证科学的方式观察 AI 实际做了什么，然后适应。”让我们先看看 AI 今天能做什么，去适应它，然后再看接下来会发生什么。”
 
+![阿姆达尔定律与工作替代：瓶颈变成新护城河](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/07-framework-amdahl-jobs.png)
+
 ## 创业者的机会：可能性球体每 2-3 个月扩大一次
 
 Nikhil 替他的印度创业者观众问：AI 领域具体有什么机会？
 
 Dario 说应用层有大量机会。Anthropic 每 2-3 个月发布新模型，每次都意味着一批之前不可能实现的事情变得可能了。”有人说 API 模型不可行或者会被商品化，但他们没看到的是，AI 能做什么的范围在不断扩大。”这不是一个静态市场，而是一个不断膨胀的可能性球体。
+
+![可能性球体：每 2-3 个月扩大一次](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/08-infographic-opportunity-sphere.png)
 
 Nikhil 追问：Anthropic 估值 3800 亿美元，融了 350 亿美元，收入 150 亿美元还在快速增长。如果一个印度班加罗尔的创业者在 Claude 上面建了一个应用碰巧成功了，Anthropic 不会来拿走这个收入吗？他用法律 AI 公司 Harvey 的例子，Harvey 建在 OpenAI 上面，但不知道 OpenAI 什么时候会自己做这个功能。
 
@@ -291,6 +293,8 @@ Dario 给了三个方向。
 关于写代码和软件工程，他做了一个区分：写代码（写代码的具体动作）会先被 AI 替代，但更广泛的软件工程（系统设计、理解用户需求、管理 AI 团队）需要更长时间。即便如此，他认为这也终将发生。
 
 但他补充了一个反直觉的观点：即使你只做任务的 5%，因为 AI 做了另外 95%，你的产出被放大了 20 倍。"比较优势出奇地强大。"
+
+![年轻人的三个方向：以人为中心、物理世界、批判性思维](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/09-infographic-three-directions.png)
 
 ## 去技能化：“如果部署不当，人类会变笨”
 
@@ -338,6 +342,8 @@ Dario 果断拒绝了个股推荐（“我了解太多上市公司的内部信�
 
 CAR-T 等细胞疗法：从患者体内取出细胞，进行基因工程改造使其攻击特定癌症，然后放回体内
 
+![生物科技文艺复兴：AI 驱动的肽类药物与 CAR-T 细胞疗法](https://s.baoyu.io/imgs/2026-02-26/the-ai-tsunami-is-here-dario-amodei/10-infographic-biotech-renaissance.png)
+
 Nikhil 问干细胞疗法管不管用，他上周刚花了一整周在医院做雾化吸入和静脉注射干细胞。Dario 笑着说他不了解干细胞疗法的最新进展，”你得问一个现在还在执业的生物学家”，但重申了对肽类疗法的信心。
 
 ## 学会使用 AI：“钢琴不是坐下来就能弹的”
@@ -354,8 +360,7 @@ Nikhil 最后问：你知道什么是其他人不知道的？
 
 Dario 说他知道的大多数事情现在其实已经是公开信息了。但他有一个过去十年反复验证的经验：
 
-> 人们总有一种诱惑去相信“那不可能发生，变化太大了，太疯狂了”。但一次又一次，简单地外推曲线，或者从第一性原理推理，就会得到几乎没人相信的反直觉结论。你几乎可以免费预测未来，只需说“从逻辑上推断……”
-> （“You can predict the future for free just by saying 'well it stands to reason that...'”）
+> 人们总有一种诱惑去相信“那不可能发生，变化太大了，太疯狂了”。但一次又一次，简单地外推曲线，或者从第一性原理推理，就会得到几乎没人相信的反直觉结论。你几乎可以免费预测未来，只需说“从逻辑上推断……” （“You can predict the future for free just by saying 'well it stands to reason that...'”）
 
 他补充说，纯逻辑推理是另一种错误。你需要的是"少量经验观察“加”第一性原理思考"的正确组合。这种能力是公开的，任何人都应该能做到，但做到的人少得惊人。
 
@@ -373,10 +378,4 @@ AI 从“替代写代码”到“替代软件工程”的实际时间线
 
 以及 Dario 预言的“AI 海啸”到来时，社会是否已经做好了准备，或者仍在说“那只是光线的错觉”
 
-完整访谈视频：https://www.youtube.com/watch?v=68ylaeBbdsg
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=68ylaeBbdsg](https://www.youtube.com/watch?v=68ylaeBbdsg)

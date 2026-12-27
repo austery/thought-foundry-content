@@ -37,29 +37,23 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-17
-
-# 两小时激辩：黄仁勋为什么不怕 TPU、不怕华为、不怕出口管制？
-
 作者：
 
 宝玉
 
+![两小时激辩：黄仁勋为什么不怕 TPU、不怕华为、不怕出口管制？](https://s.baoyu.io/imgs/2026-04-17/jensen-huang-dwarkesh-interview/cover.png)
+
 黄仁勋最近接受了 Dwarkesh Patel 长达两个小时的高密度专访。这场访谈没有客套寒暄，只有密集的观点碰撞。如果你没时间看完，那就记住这一句话——掌控全球 AI 基础设施命脉的老黄，用这样一句话定义了 Nvidia 的使命：
 
-> “输入是电子，输出是 Token，中间是 Nvidia。”
-> （“The input is electron, the output is tokens. That is in the middle, Nvidia.”）
+> “输入是电子，输出是 Token，中间是 Nvidia。” （“The input is electron, the output is tokens. That is in the middle, Nvidia.”）
+
+![从电子到 Token：Nvidia 的核心使命](https://s.baoyu.io/imgs/2026-04-17/01-infographic-electron-to-token.png)
 
 整场对话的气氛激烈又直白。主持人 Dwarkesh 在每个话题都紧追不放，尤其涉及中国芯片出口时，两人更是直接“杠”了整整二十分钟。老黄强烈反对把 AI 芯片当作武器的类比，而 Dwarkesh 则紧盯着刚发布不久、网络攻击能力惊人的 Anthropic Claude Mythos 模型，穷追猛打。
 
-访谈来源：Dwarkesh Patel Podcast（2026 年 4 月初）
-原始视频：YouTube 链接
+![](https://s.baoyu.io/imgs/2026-04-17/ytcover.png)
+
+访谈来源：Dwarkesh Patel Podcast（2026 年 4 月初） 原始视频：[YouTube 链接](https://www.youtube.com/watch?v=Hrbq66XqtCo)
 
 ## 要点速览
 
@@ -81,8 +75,7 @@ Nvidia 收购 Groq 不是因为自家 GPU 架构不行，而是因为推理市�
 
 老黄干脆直接把问题推翻重来：“把电子转化成 Token，这事儿本身几乎没法被商品化。”因为这个转化过程不仅复杂，而且远未被充分理解。他强调 Nvidia 的哲学是：
 
-> “做必要的事情，越少越好。”
-> （“We should do as much as needed, as little as possible.”）
+> “做必要的事情，越少越好。” （“We should do as much as needed, as little as possible.”）
 
 这句话贯穿了整个访谈，解释了 Nvidia 为什么不自己做云，不偏向某个赢家，也不搞竞价分配 GPU。
 
@@ -92,14 +85,15 @@ Nvidia 收购 Groq 不是因为自家 GPU 架构不行，而是因为推理市�
 
 老黄总结道：“今天智能体还不擅长使用这些工具，未来要么工具公司自己开发智能体，要么智能体自动变聪明，学会高效使用工具。这两个过程会同时发生。”
 
+![AI 智能体使用软件工具的爆发式增长](https://s.baoyu.io/imgs/2026-04-17/02-infographic-agent-explosion.png)
+
 ## 【2】当供应链“布道者”：老黄如何推动整个产业链？
 
 访谈中，Dwarkesh 直接戳中了 Nvidia 看似牢不可破的护城河——他援引了最新财报里的千亿美元采购承诺，以及 SemiAnalysis 更高的 2500 亿美元估值，质疑 Nvidia 是不是靠“买空市场”卡住了竞争对手。
 
 老黄没否认这点，但强调事情没这么简单。Nvidia 敢砸出这么多钱的根本原因，是下游需求足够大，给了供应商十足信心去扩产：
 
-> “需求多 → 上游敢投 → 产能增 → 市场更大 → 需求更多”，
-> 这是 Nvidia 背后真实运转的飞轮。
+> “需求多 → 上游敢投 → 产能增 → 市场更大 → 需求更多”， 这是 Nvidia 背后真实运转的飞轮。
 
 但这飞轮并不是自动转起来的。老黄形容自己花了大量精力做供应链“布道者”，挨个儿向上下游 CEO 讲清楚 AI 大潮为什么会来、什么时候来、以及将有多大：
 
@@ -112,6 +106,8 @@ Nvidia 收购 Groq 不是因为自家 GPU 架构不行，而是因为推理市�
 老黄把 Nvidia 每年举办的 GTC 大会，定义为产业链上下游的集体“思想升级”：
 
 > “有人总跟我说『Jensen，你演讲有时像在上课』，但这正是我要做的事。我希望产业链上的所有人，都能像我一样清晰地看到 AI 即将到来的巨大机会。”
+
+![Nvidia 供应链飞轮效应](https://s.baoyu.io/imgs/2026-04-17/03-flowchart-supply-chain-flywheel.png)
 
 ## 【3】产能瓶颈？不存在的
 
@@ -130,6 +126,8 @@ Nvidia 收购 Groq 不是因为自家 GPU 架构不行，而是因为推理市�
 但老黄强调，真正让他担忧的并非这些硬件瓶颈，而是下游能源政策：
 
 > “没能源，你什么产业都建不了，更别提再工业化美国了。芯片、电动车、机器人、AI 工厂，这些都吃能源，而能源问题可不是两三年就能解决的。”
+
+![短期瓶颈 vs 长期能源制约](https://s.baoyu.io/imgs/2026-04-17/04-comparison-bottleneck-vs-energy.png)
 
 ## 【4】GPU vs TPU：F1 赛车还是凯迪拉克？
 
@@ -155,21 +153,19 @@ Dwarkesh 显然对这个解释不买账。他代表一些 AI 研究者指出，T
 
 而 Nvidia 自己就拥有这种专业的“驾驶技术”——用 AI 自动生成最优计算内核，帮客户轻松将性能提升 2 倍甚至更多。“考虑到现在 Hopper 和 Blackwell 在全球的装机量，这 2 倍的性能提升，直接等于客户收入翻倍。”
 
+![GPU vs CPU：F1 赛车与凯迪拉克](https://s.baoyu.io/imgs/2026-04-17/05-comparison-f1-vs-cadillac.png)
+
 ## 【5】CUDA：生态便利还是技术锁定？
 
 访谈中 Dwarkesh 再次犀利提问：如果 Nvidia 60% 的收入都来自少数几个巨头客户，而这些客户完全有资源自己写内核，那 CUDA 到底还有多大优势？Anthropic 和 Google 已经开始主推自己的芯片，连依赖 Nvidia GPU 的 OpenAI 都开发了 Triton 框架，让内核编程不再依赖 CUDA。
 
 面对这个问题，老黄一口气给出了三个层面的答案：
 
-第一，是生态的丰富程度。
-CUDA 已经支持了几乎所有主流框架，从 OpenAI 的 Triton，到 vLLM、SGLang，再到最新的强化学习框架 Verl 和 NeMo RL。Nvidia 自己也积极参与 Triton 的底层开发，这意味着如果出了问题，你至少明确知道问题出在自己代码上，而不是无底洞般的底层实现。
+第一，是生态的丰富程度。 CUDA 已经支持了几乎所有主流框架，从 OpenAI 的 Triton，到 vLLM、SGLang，再到最新的强化学习框架 Verl 和 NeMo RL。Nvidia 自己也积极参与 Triton 的底层开发，这意味着如果出了问题，你至少明确知道问题出在自己代码上，而不是无底洞般的底层实现。
 
-第二，是庞大的装机规模。
-“作为开发者，你最在乎什么？当然是用户装机量！”
-Nvidia 在全球拥有数亿块 GPU，从老旧的 A10 到最新的 Blackwell，横跨各个云平台、每个垂直领域。无论你是做云服务还是机器人，你都希望自己的代码随时随地能跑起来，而 CUDA 就能保证这一点。
+第二，是庞大的装机规模。 “作为开发者，你最在乎什么？当然是用户装机量！” Nvidia 在全球拥有数亿块 GPU，从老旧的 A10 到最新的 Blackwell，横跨各个云平台、每个垂直领域。无论你是做云服务还是机器人，你都希望自己的代码随时随地能跑起来，而 CUDA 就能保证这一点。
 
-第三，是跨云平台的自由。
-Nvidia 是唯一一个能同时存在于 Google、Amazon、Azure 和 OCI 等所有主流云服务上的芯片公司。AI 公司无法确定自己未来会选哪家云服务，因此 Nvidia 能提供最大的灵活性和安全感。
+第三，是跨云平台的自由。 Nvidia 是唯一一个能同时存在于 Google、Amazon、Azure 和 OCI 等所有主流云服务上的芯片公司。AI 公司无法确定自己未来会选哪家云服务，因此 Nvidia 能提供最大的灵活性和安全感。
 
 但 Dwarkesh 还是不依不饶：这些优势对那些顶级客户真的有那么重要吗？当 AI 越来越擅长自己写高效内核时，Nvidia 会不会变成单纯拼性能和价格的芯片商？到那个时候，Nvidia 还能维持超过 70% 的高毛利率吗？
 
@@ -179,8 +175,9 @@ Nvidia 是唯一一个能同时存在于 Google、Amazon、Azure 和 OCI 等所�
 
 他甚至公开喊话 TPU 和 Trainium 等竞争对手：“我鼓励他们站出来，用 Inference Max 这种公认的基准测试证明自己的推理性能。但现实是，他们根本不敢来。”
 
-最后，老黄指出了一个容易被忽视的重要细节：
-虽然 Nvidia 60% 的收入确实来自几家超大型云厂商，但这些 GPU 大部分最终服务于外部客户。云厂商愿意大规模采购 Nvidia，是因为 Nvidia 本身带来了最多的客户。这才是 Nvidia 真正的生态护城河。
+最后，老黄指出了一个容易被忽视的重要细节： 虽然 Nvidia 60% 的收入确实来自几家超大型云厂商，但这些 GPU 大部分最终服务于外部客户。云厂商愿意大规模采购 Nvidia，是因为 Nvidia 本身带来了最多的客户。这才是 Nvidia 真正的生态护城河。
+
+![CUDA 生态三层护城河](https://s.baoyu.io/imgs/2026-04-17/06-framework-cuda-ecosystem.png)
 
 ## 【6】Anthropic 的芯片选择：老黄承认了一个错误
 
@@ -218,6 +215,8 @@ Dwarkesh 提到了 Anthropic 刚宣布的与 Google 和 Broadcom 总计 3.5GW �
 
 > “我足够谦逊地知道，不要去挑选赢家。要么大家自己想办法活下去，要么我们干脆照顾好所有人。”
 
+![Anthropic 被迫选择的芯片之路](https://s.baoyu.io/imgs/2026-04-17/07-flowchart-anthropic-chip-choice.png)
+
 ## 【7】GPU 定价哲学：不涨价、不竞标的理由
 
 访谈中，Dwarkesh 又抛出了一个让人直觉上觉得“这才合理”的问题：“GPU 紧缺时，为什么不直接卖给出价最高的人？”
@@ -241,6 +240,8 @@ Dwarkesh 提到了 Anthropic 刚宣布的与 Google 和 Broadcom 总计 3.5GW �
 他带着骄傲地总结道：
 
 > “你放眼全球，有哪家 ASIC 团队敢拍胸脯承诺：每年稳定推出新架构、每年 Token 成本持续下降一个数量级？只有 Nvidia 能做到，我们像钟表一样准时可靠。”
+
+![Nvidia 定价哲学：不涨价、不竞标、可预测](https://s.baoyu.io/imgs/2026-04-17/08-infographic-pricing-philosophy.png)
 
 ## 【8】对华出口管制：老黄全场最激烈的交锋
 
@@ -304,6 +305,8 @@ Dwarkesh 激烈地质问老黄，这种说法是不是一种“输家心态”�
 
 > “没有人说要么全部开放、要么全封闭。美国必须永远领先，拥有最好的技术。但同时我们也应该积极参与全球竞争并赢下市场。这两件事是完全能同时做到的。世界从来不是非黑即白的。”
 
+![对华出口管制：老黄 vs Dwarkesh 的激烈交锋](https://s.baoyu.io/imgs/2026-04-17/09-comparison-export-debate.png)
+
 ## 【9】收购 Groq 背后：推理市场进入分层时代
 
 访谈最后阶段，Dwarkesh 将话题从敏感的地缘政治拉回到技术上，问老黄：“Nvidia 为什么不尝试不同的芯片架构？比如 Cerebras 那种晶圆级芯片，或者像 Dojo 那样的大封装结构，甚至推出完全不依赖 CUDA 的版本？”
@@ -324,6 +327,8 @@ Dwarkesh 激烈地质问老黄，这种说法是不是一种“输家心态”�
 
 > “理论上可以这么做，但经济上完全不划算。我们能承担得起向前发展，但负担不起向后退步。每一代新架构的进步，不仅仅是制程，还有封装、堆叠技术、数值精度和整体系统架构的革新。除非有一天真的再也无法提高产能，否则我们绝不会往回走。”
 
+![推理市场分层时代](https://s.baoyu.io/imgs/2026-04-17/10-infographic-inference-tiers.png)
+
 ## 【10】假如 AI 革命从未发生，Nvidia 还会做什么？
 
 访谈的尾声，Dwarkesh 提出了一个假设性的、稍显哲学的问题：“如果深度学习革命从来没有发生，今天的 Nvidia 会做什么？”
@@ -338,24 +343,23 @@ Dwarkesh 激烈地质问老黄，这种说法是不是一种“输家心态”�
 
 但老黄最后也坦率承认了自己内心深处的一点小情绪：“但如果世界上真的没有 AI，我会感到非常伤心。”
 
+![假如 AI 革命未发生：加速计算的广泛领域](https://s.baoyu.io/imgs/2026-04-17/11-infographic-accelerated-computing.png)
+
 ## 最后的快问快答
 
-Q：Nvidia 会不会变成商品化公司？
-Jensen：不会。因为从电子到 Token 的转化本身非常复杂，工程和科学问题还远未被理解透彻。AI 智能体的爆发还会为软件工具带来巨大的需求增长。
+Q：Nvidia 会不会变成商品化公司？ Jensen：不会。因为从电子到 Token 的转化本身非常复杂，工程和科学问题还远未被理解透彻。AI 智能体的爆发还会为软件工具带来巨大的需求增长。
 
-Q：CUDA 最大的价值到底是什么？
-Jensen：不是技术锁定，而是全球数亿块 GPU 的装机量、极其丰富的生态系统，以及跨每一家云平台的便捷性。此外，Nvidia 的工程师还能帮客户轻松实现 2-3 倍的性能提升。
+Q：CUDA 最大的价值到底是什么？ Jensen：不是技术锁定，而是全球数亿块 GPU 的装机量、极其丰富的生态系统，以及跨每一家云平台的便捷性。此外，Nvidia 的工程师还能帮客户轻松实现 2-3 倍的性能提升。
 
-Q：Anthropic 为什么选择 TPU 而不是 GPU？
-Jensen：因为 Nvidia 早年缺乏财务能力，没有及时投资 Anthropic，导致他们不得不依靠 Google 和 AWS 的芯片生态。这是一个特例，而不是长期趋势。
+Q：Anthropic 为什么选择 TPU 而不是 GPU？ Jensen：因为 Nvidia 早年缺乏财务能力，没有及时投资 Anthropic，导致他们不得不依靠 Google 和 AWS 的芯片生态。这是一个特例，而不是长期趋势。
 
-Q：Nvidia 应不应该向中国出售 AI 芯片？
-Jensen：应该。中国已经有了充足的 7nm 芯片产能和丰富的能源，出口限制只会加速中国自主生态的建立。美国需要在所有技术层面积极竞争，而不是通过牺牲市场来“赢”。
+Q：Nvidia 应不应该向中国出售 AI 芯片？ Jensen：应该。中国已经有了充足的 7nm 芯片产能和丰富的能源，出口限制只会加速中国自主生态的建立。美国需要在所有技术层面积极竞争，而不是通过牺牲市场来“赢”。
 
-Q：Nvidia 为什么自己不做云服务？
-Jensen：“因为如果我们不做，总有人会做。”Nvidia 的哲学是只做那些如果我们不做，就没人能做的事情。而云基础设施显然不属于这一类。
+Q：Nvidia 为什么自己不做云服务？ Jensen：“因为如果我们不做，总有人会做。”Nvidia 的哲学是只做那些如果我们不做，就没人能做的事情。而云基础设施显然不属于这一类。
 
 ## 老黄的自相矛盾与现实考验
+
+![老黄的四大矛盾与现实考验](https://s.baoyu.io/imgs/2026-04-17/12-framework-contradictions.png)
 
 这场近两个小时的访谈，呈现出了几个值得持续关注的矛盾与悬念。
 
@@ -369,10 +373,4 @@ Jensen：“因为如果我们不做，总有人会做。”Nvidia 的哲学是�
 
 接下来 Vera Rubin 架构的实际量产进度与性能表现、Groq 3 LPX 在真实推理任务中的表现，以及中国自研芯片在未来几个月的真实部署规模，都将是检验老黄此次访谈诸多观点的最佳指标。
 
-完整访谈视频：Dwarkesh Patel Podcast
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[Dwarkesh Patel Podcast](https://www.youtube.com/watch?v=Hrbq66XqtCo)

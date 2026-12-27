@@ -31,29 +31,21 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-05
-
-# Boris Cherny：Claude Code 之后，写代码正在变成“管理 Agent”
-
-原文：
-
-Boris Cherny: Why Coding Is Solved and What Comes Next
+原文：[Boris Cherny: Why Coding Is Solved and What Comes Next](https://www.youtube.com/watch?v=SlGRN8jh2RI)
 
 作者：
 
 宝玉
 
+![Boris Cherny：Claude Code 之后，写代码正在变成“管理 Agent”](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/cover.png)
+
 Boris Cherny 是 Anthropic 内部 Claude Code 的创建者，从一个三人小团队的孵化项目做起，把“在 IDE 里按 Tab 自动补全一行代码”这件事彻底升级成“让 Agent 把整个项目写完”。Claude Code 在 2026 年初已经超过十亿美元年化营收，被 Anthropic 自己称为“史上从研究预览到十亿美元产品最快的一次”。
 
 这次访谈来自 Sequoia 2026 年的 AI Ascent 大会，主持人是红杉合伙人 Lauren Reeder。
 
-原始视频：https://www.youtube.com/watch?v=SlGRN8jh2RI
+![](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/ytcover.jpg)
+
+原始视频：[https://www.youtube.com/watch?v=SlGRN8jh2RI](https://www.youtube.com/watch?v=SlGRN8jh2RI)
 
 ## 要点速览
 
@@ -70,6 +62,8 @@ Anthropic 内部已经没有手写代码：所有 SQL、所有产品代码都由
 他给出的最重要历史类比是印刷术，认为软件构建会像识字一样普及，最合适写会计软件的是会计师而不是工程师，因为编程是简单部分，懂业务才是难的部分。
 
 Anthropic 的真正领先不在技术，在组织流程：模型大家都能用，但内部组织怎么改造、Claude 怎么互相沟通、整个公司怎么把所有手写代码替换掉，这才是产品差距。
+
+![从写代码到管理 Agent 的核心变化](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/01-infographic-agent-manager.png)
 
 ## 【1】Claude Code 是怎么从一个三人孵化项目做出来的
 
@@ -88,6 +82,8 @@ Boris 描述他当时为什么想做编程这件事，用的是 Anthropic 内部
 > 我们其实是在做一个初期完全不具备 PMF 的东西。我们很清楚它前六个月不会有 PMF，因为我们是在为下一代模型做开发。我们从始至终就是这个思路。
 
 > 注： PMF 是 Product-Market Fit，产品市场匹配。Anthropic 整个产品逻辑就是赌“模型能力会涨到一个点”，提前把那个点对应的产品做出来，这和典型 SaaS 的“先验证需求再做产品”是反着的。
+
+![Claude Code 的产品悬置与模型能力时间线](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/02-infographic-product-overhang.png)
 
 ## 【2】“编程已经被解决”，但这是 Boris 个人的版本
 
@@ -121,6 +117,8 @@ Boris 说他六个月前在 Twitter 上分享过一次个人工作流，发的�
 
 > 注： CI 是 Continuous Integration，持续集成。Boris 描述的这套工作流核心其实很简单：更早地放弃“亲自下指令”。他做的事情是让一群 Claude 不停地干活，而他自己只在 Slack 上接收报告。从产品视角看，Routines 把 Loop 从客户端模式变成 Anthropic 自己托管的服务，调度本身要开始消耗他们的服务器资源，定价模型迟早要变。
 
+![Boris 用手机和 Loop 调度几百个 Agent 的工作流](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/03-infographic-loop-workflow.png)
+
 ## 【4】通才崛起：团队里每一个角色都在写代码
 
 Boris 说他的判断是 “通才会比今天多得多”。
@@ -134,6 +132,8 @@ Boris 说他的判断是 “通才会比今天多得多”。
 他没有展开“为什么这是好事”，但暗含的逻辑是：当写代码的边际成本接近于零，那些原本被排除在工程之外的角色（财务、设计、研究）就有了直接出工程产物的能力，分工的边界自然会模糊。
 
 > 注： 这个判断在创业公司里很容易验证，但放在大型企业里就麻烦得多。一个 5000 人的银行 IT 部门有合规、风控、变更管理、审计追踪等等约束，这些不是“我会写代码”就能跨过去的。Boris 谈的是 Anthropic 自己这样规模较小、流程很轻的公司，迁移到其他规模和行业之前，需要打个折扣。
+
+![Claude Code 团队里跨角色写代码的通才化趋势](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/04-infographic-generalists.png)
 
 ## 【5】SaaS 的终结：哪些护城河会被 AI 抹平，哪些还留着
 
@@ -158,6 +158,8 @@ Boris 的判断是 AI 会把其中两种护城河抹平：
 > 接下来 10 年里，能颠覆原有市场的初创公司数量大概会比过去 10 年多 10 倍。因为现在你可以做一家很小的公司，做出和大公司一样有价值的产品，然后正面竞争。大公司要改业务流程、要重新培训员工、内部还会一堆抵抗，但你不需要，你是从一张白纸开始的。
 
 > 注： Boris 关于切换成本会被抹平的判断有结构性争议。模型确实能帮你迁数据，但企业 SaaS 的真正切换成本另在他处：合规审计、合同条款、组织里的“使用习惯”和供应商认证。Salesforce 和 SAP 的护城河靠的从来是这套审批和惯性，技术本身只占很小一部分。Anthropic 自己的 Cowork 已经在挑战这一点，但市场反应（2026 年 2 月软件股蒸发 2850 亿美元市值）说明投资人在押注他的判断成立。这是一笔很大的赌注，未必很快收敛。
+
+![AI 可能抹平与仍然保留的 SaaS 护城河](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/05-infographic-saas-moats.png)
 
 ## 【6】产品 vs 模型：模型变强了，产品的价值还剩多少
 
@@ -195,6 +197,8 @@ Boris 的推论是，软件也会经历同样的过程，时间会比 50 年快�
 
 这个判断背后的潜台词也很清楚：未来一段时间最容易被取代的岗位，是那种“只会写代码、不懂任何垂直领域业务”的纯技术工程师。
 
+![从印刷术到软件大众化的类比](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/06-infographic-printing-press.png)
+
 ## 【8】真正的内部领先在组织流程，而非技术
 
 观众问：之前有人说你们这种公司是“活在未来”，因为你们能用到模型和产品的最早版本。Claude Code 在外发之前是内部工具。Anthropic 的工程实践和外面的差距，是一个月、三个月、还是六个月？这个差距在变大还是变小？
@@ -210,6 +214,8 @@ Boris 的答案是模型层基本没差距：内部用的就是 Mythos 和 Opus 
 他的结论是：领先的关键在组织怎么改造自己。 技术大家都能拿到，但要把整个公司从手写代码切到模型生成代码，要让员工的 Claude 之间通过 Slack 互相问问题，要让所有 SQL 都不用自己写，这是组织行为的改造，比技术本身慢得多。
 
 > 注： “我们没有任何手写代码”是个大胆的表述，可能不完全字面准确（基础设施代码、合规代码、安全敏感代码大概率还是手写），但方向上反映了 Anthropic 对工程组织的激进重塑。这也回答了一个常见困惑：很多公司接入了 Claude API 但没看到生产力变化，问题往往出在组织没跟着重组，模型其实已经够强了。Mike Krieger 在另一个采访里给过类似口径：“Claude 现在写 90-95% 的代码，瓶颈不在工程，在决策。”
+
+![Anthropic 的领先来自组织流程改造](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/07-infographic-org-process.png)
 
 ## 【9】并行 Agent 与本地模型：用户不该操心这些事
 
@@ -303,10 +309,6 @@ Boris 关于安全机制将变得不重要的预测，也需要对照现实来�
 
 值得关注的两个具体信号：第一，Routines 和 Loop 把“调度 Agent”这件事从客户端搬到 Anthropic 服务器之后，Claude 的定价模型会怎么变；第二，2026 年下半年到 2027 年，会不会有第一家“非工程师创立、用 Claude Code 自建全部技术栈”的公司做到独角兽估值。如果有，Boris 的“印刷术类比”就从修辞变成事实。如果没有，这个时间表得往后推。
 
-原始视频：https://www.youtube.com/watch?v=SlGRN8jh2RI
+![Boris 预测接下来需要观察的三个信号](https://s.baoyu.io/imgs/2026-05-05/anthropics-boris-cherny-why-coding-is-solved-and-what-comes-next/08-infographic-future-watchlist.png)
 
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频：[https://www.youtube.com/watch?v=SlGRN8jh2RI](https://www.youtube.com/watch?v=SlGRN8jh2RI)

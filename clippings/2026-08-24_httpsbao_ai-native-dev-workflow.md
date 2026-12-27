@@ -25,19 +25,13 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-08-24
-
-# 我的 AI 原生开发流程：一个真实案例的完整复盘
-
 作者：
 
 宝玉
+
+![我的 AI 原生开发流程：一个真实案例的完整复盘](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/cover-ai-native-dev-workflow-20260824.png)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-001-HQhT70VXYAAFD1T.jpg)
 
 很多人对 AI 开发的理解停留在"让 AI 帮我写代码"。
 
@@ -59,9 +53,13 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 
 打个比方：你从一线程序员升级成了技术总监。你不再写每一行代码，但你要决定做不做、怎么做、做得对不对。
 
+![AI 原生开发中人和 Agent 的角色转变](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/illustration-01-role-shift-20260824.png)
+
 这听起来好像没什么大不了？但当你真正跑通一遍完整流程，你会发现效率提升是数量级的。
 
 ## 需求从哪来
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-002-HQhSiBCX0AA9veu.jpg)
 
 这个功能起源于一个 GitHub Issue。有用户给我的字幕转录翻译 App（BaoCut）留言，问能不能加上远程转录功能。
 
@@ -88,6 +86,10 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 技术角度：技术上能不能做到？成本是不是可控？
 
 这次产品层面我已经判断了——值得做。所以我只需要聚焦在技术可行性上。
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-003-HQhSqiaXwAENcu7.jpg)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-004-HQhSuB_WAAAWB4a.jpg)
 
 我把用户的原始需求发给 Claude Code，让它结合项目现状做一个可行性分析。它分析完给出了判断：可行，并列出了几个技术方案。
 
@@ -119,6 +121,10 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 
 换句话说，文档是 AI 原生开发中的"记忆载体"。
 
+![文档连接人类与不同 Agent Session](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/illustration-02-document-bridge-20260824.png)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-005-HQhS2ywXAAApScB.jpg)
+
 我这里让写的设计文档是产品设计和技术设计的混合体——描述清楚需求是什么、架构怎么设计、接口怎么定义。目的是把这些信息固化下来，让后续实施的 Agent 有明确的参照，也让人类有一个可以检查方向的锚点。
 
 理想状态下，每个阶段结束时都应该生成一份可以留档的交付物，如需求文档、设计方案、原型设计、代码和测试。并且这些产出物要和 git 这样的版本管理工具结合起来，跟踪所有变更，那么这些交付物本身还可以作为审计记录：谁提的需求、Agent 产出了什么、谁批准了它。
@@ -137,11 +143,21 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 
 这在以前是不可行的，成本极高——你不可能要求一个人同时具备产品思维、交互设计和 UI 设计的能力，就算有，做一个高保真原型也要好几天。但现在，一个 AI Agent 加上一个好的 Design Skill（首推 Claude Design，也可以用我的 baoyu-design，只要在对话中说"原型设计"就能自动触发），就能快速产出高精度原型。
 
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-006-HQhTCneX0AA0Qz6.png)
+
 我的 App 有一个配套的原型设计页面，每次增加或修改功能，都会先更新原型。有了设计文档做基础，原型设计就会相对顺利，第一个版本就有不错的效果，它在设置页面里添加了一个新的选项卡，可以开启转录服务、发现网络上的其他节点。
 
 但原型出来了不代表就完事了。原型设计阶段的修改成本相对很低，而做出真正的产品后再改成本就很高了。 所以这个阶段值得花时间反复打磨。
 
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-007-HQhTIlkWsAAaYgX.jpg)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-008-HQhTP-ZWEAA-XMa.jpg)
+
 我在原型上反复调整了很多次。先是把布局从列表改成了 Tab，把"开启服务"和"访问其他节点"分开，在我看来这是两个不同的使用场景，混在一起用户会困惑。然后加上了图标来显示服务状态，让用户一眼就知道服务是开着还是关着。
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-009-HQhTU78XwAAbAyf.jpg)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-010-HQhTdp4X0AACrT8.jpg)
 
 后来我又发现把这个功能放在设置页面里并不方便，用户需要频繁查看服务状态，埋在设置里太深了。所以又把它挪到了主界面。来来回回好几轮，终于觉得差不多了。
 
@@ -152,6 +168,10 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 ## 第四关：实现——代码已经不是瓶颈
 
 如果你走到这一步，手上已经有了设计文档和确认过的高精度原型，那么让 Agent 写代码，对于现在的模型来说，是一件非常简单的事情。
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-011-HQhTi8cXMAAakFm.jpg)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-012-HQhTlMRXQAI9lRe.jpg)
 
 我配合 /goal 命令，把设计文档和原型一起发给 Claude Code（Fable 5），让它按文档里规划的里程碑一个个去实现。它会自己规划实现顺序，自己写代码，自己运行测试，还会自己截图验证结果。
 
@@ -165,9 +185,13 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 
 瓶颈转移到了代码两侧：左边是设计和确认，右边是测试、验证和部署。 这些环节仍然在以人类速度运行，它们才是现在需要优化的地方。
 
+![AI 原生开发的瓶颈转移到代码两侧](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/illustration-03-bottleneck-shift-20260824.png)
+
 这也是为什么我在前面的可行性分析、设计文档、原型设计上花了那么多篇幅——在 AI 原生开发中，这些"代码之前"的工作反而是最重要的。
 
 ## 第五关：测试——把自己当普通用户
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-013-HQhTrUQWYAA8gxK.jpg)
 
 虽然 Agent 会帮你写测试、跑测试、验证结果，但这不代表你可以完全信赖它。接下来你需要自己动手试一试。
 
@@ -178,6 +202,10 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 所以你要做的是：打开 App，假装自己第一次看到这个功能，凭直觉去用它。看看提示够不够清楚，交互够不够自然，出错了有没有合理的引导。
 
 发现的问题直接扔给 Agent，让它去修。几轮下来，功能就差不多可用了。
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-014-HQhTzZ8XQAAumhn.jpg)
+
+![](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/img-015-HQhT1nlXIAA2kUP.png)
 
 看最终成品：远程转录功能已经完整可用了。
 
@@ -190,8 +218,7 @@ AI 原生开发，本质上还是传统的软件开发流程——可行性分�
 回过头看整个流程：
 
 ```
-<code>可行性分析 → 设计文档 → 原型设计 → 编码实现 → 测试验证
-</code>
+可行性分析 → 设计文档 → 原型设计 → 编码实现 → 测试验证
 ```
 
 这不就是传统的软件开发流程吗？确实是。
@@ -236,6 +263,8 @@ AI 原生开发不是发明了一套新流程，而是用新的方式跑旧的�
 
 当然文档也会带来新的问题，就是如果版本没有及时更新，反而会产生错误的上下文。
 
+![AI 原生开发的三个本质变化](https://s.baoyu.io/imgs/2026-08-24/ai-native-dev-workflow/illustration-04-three-changes-20260824.png)
+
 ## 关于 Skills 的一个反直觉的观点
 
 最后说一个很多人关心的话题：你用了什么 Skills？需不需要装很多开发类的 Skills 来增强 Agent 的编码能力？
@@ -261,9 +290,3 @@ AI 原生开发不是发明了一套新流程，而是用新的方式跑旧的�
 AI 原生开发的精髓也在于此：开发流程还是老样子，但人的角色变了。你从写代码的人，变成了管理 Agent 的人；产出不再是代码，而是一个个判断和决策。
 
 我知道放下对代码的执念不容易，尤其是写了很多年代码的人，不看每一行就合并，心里总有点不踏实。我也是一步步才走到今天这种"只做黑盒测试"的状态。但趋势摆在那里：模型的编码能力只会越来越强，人的价值会越来越集中在代码两侧。越早完成这个角色转换，你从 AI 手里拿到的杠杆就越大。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

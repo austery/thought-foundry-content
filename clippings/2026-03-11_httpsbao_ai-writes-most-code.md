@@ -36,29 +36,17 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-11
-
-Translated on 2026-01-07
-
-# 当 AI 写了几乎所有代码，软件工程会怎样？
-
 作者：
 
 Gergely Orosz
 
-# 当 AI 写了几乎所有代码，软件工程会怎样？
+![当 AI 写了几乎所有代码，软件工程会怎样？](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/cover.png)
 
 作者：Gergely Orosz
 
 ### 不再是假设性问题，这是一场即将冲击科技行业的大趋势
 
-今年冬假是开发者们从日常工作中抽身、捣鼓个人项目的好时机，其中也包括用 AI 智能体（AI Agent）把那些做了一半的点子补完。至少我是这么干的：有几个功能我想做好几个月了，但 2025 年一直没腾出手——一个是给大公司用的自助团体订阅功能，另一个是我给 The Pragmatic Engineer 定制的后台管理面板。
+今年冬假是开发者们从日常工作中抽身、捣鼓个人项目的好时机，其中也包括用 AI 智能体（AI Agent）把那些做了一半的点子补完。至少我是这么干的：有几个功能我想做好几个月了，但 2025 年一直没腾出手——一个是给大公司用的[自助团体订阅](https://api.pragmaticengineer.com/newsletter_signup)功能，另一个是我给 The Pragmatic Engineer 定制的后台管理面板。
 
 没想到，像 Opus 4.5 和 GPT 5.2 这样的大语言模型在我布置的中等规模任务上表现惊人：我最终往生产环境推了几百行代码，整个流程就是提示 LLM、审查输出、确认测试通过（包括我让它写的新测试也通过了！），再提示它做点最后的微调。
 
@@ -84,22 +72,22 @@ Gergely Orosz
 
 过去几周，一些资深软件工程师分享了他们的亲身体验，讲述 AI 工具已经强大到可以生成他们日常大部分代码的程度。
 
-Google 首席工程师 Jaana Dogan 对 Claude Code 的进步印象深刻：
+Google 首席工程师 Jaana Dogan 对 Claude Code 的进步[印象深刻](https://x.com/rakyll/status/2007239758158975130?s=20)：
 
 > "我不是在开玩笑，这一点都不好笑。我们从去年开始就在 Google 尝试构建分布式智能体编排系统。各种方案并存，大家也没达成共识等等。我给 Claude Code 描述了一下这个问题，它一小时内就生成了我们去年才做出来的东西。
 
 > 还不完美，我还在迭代，但这就是我们现在所处的阶段。如果你对编程智能体持怀疑态度，试试在你擅长的领域用一下。从零开始构建一个复杂的东西，你自己来当裁判。"
 
-Amp 的软件工程师 Thorsten Ball 在博客中反思（粗体为原文强调）：
+Amp 的软件工程师 Thorsten Ball 在[博客中反思](https://registerspill.thorstenball.com/p/joy-and-curiosity-68)（粗体为原文强调）：
 
 > "十五年来，我一直以为自己热爱写代码，热爱一个字一个字地敲出代码，热爱 Gary Bernhardt 说的那种'打字的节奏感'——坐在编辑器前，手指在键盘上噼里啪啦。
 > 现在，我不太确定了。
 
-> 2025 年是我深刻反思自己与编程关系的一年。以前我偶尔也会冒出'我要不要去当个 Lisp 信徒？'这样的想法；但从来没想过'我到底还喜不喜欢亲手敲代码？'
+> 2025 年是我深刻反思自己与编程关系的一年。以前我偶尔也会冒出'我要不要去当个 [Lisp](https://en.wikipedia.org/wiki/Lisp_%28programming_language%29) 信徒？'这样的想法；但从来没想过'我到底还喜不喜欢亲手敲代码？'
 
 > 这一年下来我认识到，亲手敲代码这件事，现在让我感到烦躁。"
 
-Vercel 的 CTO Malte Ubl 说：
+Vercel 的 CTO [Malte Ubl](https://www.linkedin.com/posts/malteubl_its-been-a-crazy-holiday-period-i-built-activity-7413979798030585856-Qpcs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAIk0KwBsmE3oBadWSg2ettxmEyKbqZKG34) 说：
 
 > "这个假期太疯狂了：我搞了两个大型开源项目（一个还没发布，另一个是用 TypeScript 给 AI 智能体做的完整 bash 环境实现）。
 > 我开始写一本书
@@ -109,17 +97,17 @@ Vercel 的 CTO Malte Ubl 说：
 
 > 我不想说得太夸张，但你们真的得抛弃过去的认知了。软件生产的成本正在趋近于零。"
 
-老读者可能还记得 Malte，他之前分享过软件工程 20 年生涯的反思，其中 11 年在 Google。
+老读者可能还记得 Malte，他之前分享过[软件工程 20 年生涯的反思，其中 11 年在 Google](https://newsletter.pragmaticengineer.com/p/20-years-of-software-engineering)。
 
 你可能会说，上面这些人所在的公司都在卖 AI 开发工具，他们当然要这么说。但跟任何厂商都没利益关系的工程师，也给出了类似的观察：
 
-Ruby on Rails 的创始人 David Heinemeier Hansson（DHH）描述了他对 AI 的态度如何180 度翻转：
+Ruby on Rails 的创始人 David Heinemeier Hansson（DHH）描述了他对 AI 的态度如何[180 度翻转](https://x.com/dhh/status/2007503687745490976?s=20)：
 
 > "你不能因为那些粗制滥造和让人尴尬的 AI 输出就否定 AI 本身的了不起。这是自从我们把计算机联网以来，最让人兴奋的事。如果你 2025 年一直在对 AI 悲观或怀疑，为什么不在 2026 年带着乐观和好奇心重新开始呢？
 
 > 就在去年夏天，我还在 Lex Fridman（知名科技播客主持人）的节目上说不让 AI 直接写代码，但事后看来，那部分抵触其实是因为当时的模型还不够好！我花在改写 AI 代码上的时间比自己从头写还多。现在彻底反过来了。"
 
-Tailwind CSS 的创始人 Adam Wathan 说：
+Tailwind CSS 的创始人 Adam Wathan [说](https://x.com/adamwathan/status/2007490890059919371?s=20)：
 
 > "现在每次不得不自己手敲精确的语法（而不是用 AI），都感觉像是一件苦差事。让我意外又欣慰的是，编程依然有趣，甚至比以前更有趣了。
 
@@ -135,7 +123,7 @@ Tailwind CSS 的创始人 Adam Wathan 说：
 > 他们不愿意正视这一点，也许是在忙着融资什么的。我不知道怎么回事，但我们就是处在这么一个尴尬的中间阶段。模型确实很厉害，但还需要大量的打磨。
 > 目前来说，自动补全对我最好使。但有些代码我还是会用 LLM 智能体来写。"
 
-两个月后，这个看法被彻底修正了。Karpathy 在 12 月 26 日写道（粗体为原文强调）：
+两个月后，这个看法被彻底修正了。Karpathy 在 12 月 26 日[写道](https://x.com/karpathy/status/2004607146781278521)（粗体为原文强调）：
 
 > "我从来没有像现在这样觉得自己作为程序员落伍了。
 
@@ -148,13 +136,15 @@ Tailwind CSS 的创始人 Adam Wathan 说：
 > 显然，一件强大的外星工具被分发到了众人手中，只不过没有附带使用手册，每个人都得在九级地震中自己摸索怎么拿稳、怎么操作。
 > 撸起袖子干吧，别掉队了。"
 
-Claude Code 的创造者 Boris Cherny 回应说，他上个月提交的所有代码都是 AI 写的：
+Claude Code 的创造者 Boris Cherny [回应](https://x.com/bcherny/status/2004626064187031831?s=20)说，他上个月提交的所有代码都是 AI 写的：
 
 > "上个月是我作为工程师第一次完全没有打开 IDE。Opus 4.5 写了大约 200 个 PR，每一行代码都是它写的。软件工程正在发生根本性的变化，即使对于像我们这样的早期采用者和实践者来说，最难的部分也是不断重新调整自己的预期。而这仍然只是一个开始。"
 
-The Pragmatic Engineer 之前做过一期深度报道，和 Boris 以及团队的其他创始成员聊了 Claude Code 是怎么做出来的。
+The Pragmatic Engineer 之前做过一期深度报道，和 Boris 以及团队的其他创始成员聊了 [Claude Code 是怎么做出来的](https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built)。
 
 ## 2. 为什么是现在？
+
+![AI 编程能力拐点 - 三大模型时间线](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/01-infographic-model-tipping-point.png)
 
 十一月和十二月的模型发布似乎就是 AI 编程能力真正变强的拐点：
 
@@ -164,23 +154,23 @@ Opus 4.5（Anthropic，11 月 24 日发布）：该公司最强的编程模型�
 
 GPT-5.2（OpenAI，12 月 11 日发布）：驱动着 Codex，表现与搭载 Opus 的 Claude Code 不相上下
 
-Opus 4.5 和 GPT-5.2 我都用过，两者在编程方面都非常能打，这也不是什么小众看法。Peter Steinberger 是有约 20 年经验的软件工程师，也是 PSPDFKit（知名 PDF 处理框架）的创始人，他在博客中分享了对 GPT-5.2 的印象：
+Opus 4.5 和 GPT-5.2 我都用过，两者在编程方面都非常能打，这也不是什么小众看法。Peter Steinberger 是有约 20 年经验的软件工程师，也是 PSPDFKit（知名 PDF 处理框架）的创始人，他在博客中[分享了](https://steipete.me/posts/2025/shipping-at-inference-speed)对 GPT-5.2 的印象：
 
 > "从 GPT 5/5.1 到 5.2，跨度巨大。GPT 5.2 出来之后，我需要用到自己做的 CLI 工具 'oracle'（用来在智能体卡住时帮它脱困）的情况少了很多。我偶尔还是会用 GPT 5 Pro 做研究，但让模型去'问 oracle'的次数从每天好几次变成了每周几次。
 
 > 我不觉得可惜；做 oracle 本身就很有意思，我学到了很多关于浏览器自动化和 Windows 的知识，也终于花时间研究了 skills 这个功能，之前一直没当回事。这件事说明的是 5.2 在很多实际编程任务上进步有多大：我丢给它的东西，它几乎都能一把搞定（one-shot）。"
 
-Simon Willison 是一位在大语言模型领域我一直关注的独立软件工程专家，他指出了同样的观察：
+Simon Willison 是一位在大语言模型领域我一直关注的独立软件工程专家，他[指出](https://x.com/simonw/status/2007904766756880848?s=20)了同样的观察：
 
 > "在我的感受中，十一月发布的 GPT-5.2 和 Opus 4.5 确实代表了一个拐点——就是模型的增量进步突然越过了一条看不见的能力线。一下子，一大批更难的编程问题变得可以解决了。
 
 > Gemini 3 Pro 也许应该被归入这个行列，但我还没有从那些见多识广的资深工程师那里看到和另外两个模型同等程度的惊叹。"
 
-The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分：给软件工程师的 AI 工具，不带炒作的那种——Simon 一直在践行这种态度。
+The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分：[给软件工程师的 AI 工具，不带炒作的那种](https://newsletter.pragmaticengineer.com/p/ai-tools-for-software-engineers-simon-willison)——Simon 一直在践行这种态度。
 
 ### 一个疯狂的预言成真了？
 
-一个当时很多人——包括我——都不以为然的预测，来自 Anthropic 的 CEO Dario Amodei。去年三月，他说：
+一个当时很多人——包括我——都不以为然的预测，来自 Anthropic 的 CEO Dario Amodei。去年三月，他[说](https://www.businessinsider.com/anthropic-ceo-ai-90-percent-code-3-to-6-months-2025-3)：
 
 > “我认为三到六个月内，AI 就会写 90% 的代码。再过 12 个月，我们可能就生活在一个 AI 写几乎所有代码的世界里了。”
 
@@ -190,7 +180,7 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 即使是我很熟悉、可以在 IDE 里自如操作的代码，我也发现用智能体做编辑至少和我手动操作一样快，甚至更快。不过，我还是会时不时打开 IDE，因为我想确认自己有能力亲手完成这些工作。
 
-就我个人的使用场景而言——技术栈是 TypeScript、Node/Express、React 和 Postgres——“AI 能生成 90% 的代码”这个说法基本属实。据我了解，Go、Rust 以及其他有大量训练数据的主流语言和框架，情况也越来越类似。有趣的是，LLM 写 C 代码似乎也相当不错，Redis 的作者 Salvatore Sanfilippo 就观察到了这一点。
+就我个人的使用场景而言——技术栈是 TypeScript、Node/Express、React 和 Postgres——“AI 能生成 90% 的代码”这个说法基本属实。据我了解，Go、Rust 以及其他有大量训练数据的主流语言和框架，情况也越来越类似。有趣的是，LLM 写 C 代码似乎也相当不错，Redis 的作者 Salvatore Sanfilippo 就[观察到](https://x.com/antirez/status/2007948928252105182?s=20)了这一点。
 
 本文后续内容基于一个假设：AI 编程工具将在今年达到能为很多开发者和团队生成约 90% 以上代码的水平。 最有可能率先实现这一点的是正在寻找产品 - 市场契合（product-market fit）的初创公司——对它们来说，试错性的工作本来就无所谓——以及全新项目开发（greenfield development），即不需要理解已有代码库就可以从零构建的项目。
 
@@ -200,9 +190,13 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 ## 3. 坏消息：专业知识的价值在下降
 
+![正在贬值的技能](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/02-infographic-declining-skills.png)
+
 过去被视为高价值的一些能力，将越来越多地被交给 AI：
 
-原型开发。 Lovable 和 Replit 这类平台明确把自己定位为帮助非技术人员构建软件的工具。在最近的一则广告中，Replit 请来了 NBA 传奇球星奥尼尔（Shaquille O'Neal），让他用凭感觉编程（Vibe Coding）的方式做了一个“史上最佳 5000 条搭讪金句”的 App：
+原型开发。 Lovable 和 Replit 这类平台明确把自己定位为帮助非技术人员构建软件的工具。在最近的一则[广告](https://www.youtube.com/shorts/fbDJ6JXtoFQ)中，Replit 请来了 NBA 传奇球星奥尼尔（Shaquille O'Neal），让他用凭感觉编程（Vibe Coding）的方式做了一个“史上最佳 5000 条搭讪金句”的 App：
+
+![](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/05-replit-vibe-coding-shaq.png)
 
 奥尼尔零开发经验凭感觉编程。做出来的 App 充其量算是原型。来源：Replit
 
@@ -226,7 +220,7 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 需要仔细审查生成的代码吗？看情况。 AI 生成的代码可能很啰嗦，或者重复造轮子而不是复用已有的抽象。但有些时候这完全可以接受，比如做概念验证，或者程序性能并不重要的场景。
 
-软件工程师 Peter Steinberger 在做全新项目，他说自己已经不怎么看 AI 生成的代码了：
+软件工程师 Peter Steinberger 在做全新项目，他说自己已经[不怎么看](https://steipete.me/posts/2025/shipping-at-inference-speed) AI 生成的代码了：
 
 > "现在我已经不怎么读代码了。我会看着代码流过去，偶尔关注一下关键部分，但老实说，大部分代码我不看。我知道各个组件在哪儿、整体结构是什么样、系统是怎么设计的——通常这就够了。
 
@@ -236,7 +230,9 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 ## 4. 好消息：软件工程师比以前更值钱
 
-开发者不会把所有时间都花在写代码上——至少大多数职场是这样。Atlassian 的 2025 年开发者体验报告（3,500 人参与调查）发现，开发者平均每周只有 16% 的时间在写代码，其余都花在了行政事务上。回想我在 Microsoft、Skyscanner 和 Uber 的日子，这个比例很真实：我要帮助同事、做代码审查、讨论设计和 Bug、参加规划会、团队会、全员会、做招聘、联系各方人员，等等。
+![AI 时代软件工程师核心能力框架](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/03-infographic-engineer-value.png)
+
+开发者不会把所有时间都花在写代码上——至少大多数职场是这样。Atlassian 的 [2025 年开发者体验报告](https://www.atlassian.com/teams/software-development/state-of-developer-experience-2025)（3,500 人参与调查）发现，开发者平均每周只有 16% 的时间在写代码，其余都花在了行政事务上。回想我在 Microsoft、Skyscanner 和 Uber 的日子，这个比例很真实：我要帮助同事、做代码审查、讨论设计和 Bug、参加规划会、团队会、全员会、做招聘、联系各方人员，等等。
 
 所以即使 AI 在 2026 年写了所有代码，也只是解放了工作周中的一小部分时间。而且显然，要让 AI 写出对的代码，首先得给它正确的提示。
 
@@ -262,13 +258,13 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 在更多初创公司，“有产品思维”可能也会成为基本要求。 当 AI 生成越来越多的代码，明确做什么就变得越来越重要。已经有一些敏捷的初创公司在招“产品工程师”（product engineer）——他们能自己发现要做的事情，同时兼具迷你产品经理和软件工程师的角色。
 
-采用产品工程师模式的初创公司包括 WorkOS——那里大约 80 个工程师只配一个产品经理，每个人都是产品工程师——以及 Linear，它成立头几年完全没有产品经理。如今这家公司招的也是产品工程师。
+采用产品工程师模式的初创公司包括 WorkOS——那里大约 80 个工程师只配一个产品经理，每个人都是产品工程师——以及 [Linear](https://newsletter.pragmaticengineer.com/p/linear)，它成立头几年[完全没有产品经理](https://newsletter.pragmaticengineer.com/i/86186964/the-first-hires)。如今这家公司招的也是产品工程师。
 
 做出好的架构决策变得更加重要。 代码生成得越快越多，就越需要明确软件的结构。你要把软件做成单体应用，还是独立的、可测试的服务？接口和边界是什么，怎样让各个部分可测试，有没有端到端测试、Mock、Fake？这个清单很长。
 
 这些都是你需要明确指示 AI 去遵循的决策，而不能让它自由发挥。否则，你就会被难以维护的软件困住——即使有 AI 也救不了你。
 
-追踪和处理技术债（tech debt）会受到更多重视。 代码越多，技术债就越多，需要追踪和处理的就越多。经验不足的工程师不会注意到所有问题，可靠性挑战、性能退化、更多 Bug 都会悄悄积累，修改代码而不破坏别的东西也会越来越难。我们之前的技术债偿还指南在 AI 大量生成代码的时代更加适用！
+追踪和处理技术债（tech debt）会受到更多重视。 代码越多，技术债就越多，需要追踪和处理的就越多。经验不足的工程师不会注意到所有问题，可靠性挑战、性能退化、更多 Bug 都会悄悄积累，修改代码而不破坏别的东西也会越来越难。我们之前的[技术债偿还指南](https://newsletter.pragmaticengineer.com/p/paying-down-tech-debt)在 AI 大量生成代码的时代更加适用！
 
 能够构建可靠、高性能、可扩展和安全的系统，将是一项极为珍贵的技能。 当谁都能生成一个“差不多能用但随时可能崩”的软件时，能产出始终稳定可靠的高质量代码的工程师将更加抢手。
 
@@ -276,7 +272,9 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 做一个扎实的软件工程师，而不仅仅是“写代码的”，会比以前更受追捧。 把上面说的总结一下：构建软件中“工程”的部分变得更加重要。我们会生成更多的代码，要让这些代码可靠运行，工程方法必须靠谱，反馈回路必须紧密。
 
-去年，凭感觉编程在非技术圈迅速流行，很多人很快就发现：就算用了超级 AI 来生成代码，要构建一个真正能用的软件其实很难。半年前，我在 LinkedIn 上做了一张关于这个话题的 meme：
+去年，凭感觉编程在非技术圈迅速流行，很多人很快就发现：就算用了超级 AI 来生成代码，要构建一个真正能用的软件其实很难。半年前，我在 LinkedIn 上做了一张[关于这个话题的 meme](https://www.linkedin.com/posts/gergelyorosz_people-outside-tech-are-starting-to-realize-activity-7344168546744098816-AWez?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAIk0KwBsmE3oBadWSg2ettxmEyKbqZKG34)：
+
+![](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/06-vibe-coding-meme.png)
 
 快速写代码并不是创造高质量软件的瓶颈
 
@@ -284,17 +282,21 @@ The Pragmatic Engineer 播客的第一期嘉宾就是 Simon，标题恰如其分
 
 更多代码和更多资源消耗 = 更多问题？ 使用 AI 的工程师会提交更多 PR、产出更多代码，已经有证据了。下面是 Michael Novati 在 2024 年（几乎不用 AI）和 2025 年（大量使用 AI）的 GitHub 活跃度对比：
 
+![](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/07-michael-novati-activity.png)
+
 用 AI 后 PR 数量翻倍。来源：Michael Novati
 
-Michael 在 Meta 工作时是那里最高产的开发者，Meta 的“Coding Machine”（编码机器）标签就是因他而设。我们做过一期播客节目邀请了 Michael。
+Michael 在 Meta 工作时是那里最高产的开发者，Meta 的“Coding Machine”（编码机器）标签就是因他而设。我们做过[一期播客节目邀请了 Michael](https://newsletter.pragmaticengineer.com/p/the-coding-machine-at-meta)。
 
-而他之后也丝毫没有放慢脚步：去年，他以每月 400-600 次提交（每天 15-25 次！）的节奏，在他全职开发的创业平台上贡献了超过 1,500 个新功能和 800 多个 Bug 修复。他分享了一份更详细的总结。
+而他之后也丝毫没有放慢脚步：去年，他以每月 400-600 次提交（每天 15-25 次！）的节奏，在他全职开发的创业平台上贡献了超过 1,500 个新功能和 800 多个 Bug 修复。他分享了一份[更详细的总结](https://www.linkedin.com/posts/michaelnovati_2025-year-in-review-formation-platform-engineering-activity-7412705416805019650-B_xp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAIk0KwBsmE3oBadWSg2ettxmEyKbqZKG34)。
+
+![代码大爆发的连锁反应](https://s.baoyu.io/imgs/2026-01-07/ai-writes-most-code/04-infographic-code-explosion.png)
 
 显而易见，代码越多，Bug、安全漏洞和其他问题的滋生空间也越大。这也可能带来更多的资源消耗——开发者和团队在不断构建更复杂的服务、存储更多数据、消耗更多算力，等等。
 
 代码质量更粗糙。 可以预见，大多数使用 AI 生成更多代码的团队，质量标准并不会随之提升——至少在初期不会。工程师以前审查的是少量小型 PR，现在要用同样的标准审越来越多、越来越大的 PR，根本不现实。
 
-早期数据表明，推向生产环境的代码质量正在下降：Cortex 2026 基准报告调研了 50 多位工程负责人，发现变更失败率（change failure rate，即导致故障或回滚的部署比例）上升了 30%。
+早期数据表明，推向生产环境的代码质量正在下降：[Cortex 2026 基准报告](https://www.cortex.io/post/ai-is-making-engineering-faster-but-not-better-state-of-ai-benchmark-2026)调研了 50 多位工程负责人，发现变更失败率（change failure rate，即导致故障或回滚的部署比例）上升了 30%。
 
 薄弱的软件工程实践会更快暴露问题。 那些缺乏自动化测试文化、不遵循编码规范、或可观测性（observability）基础设施薄弱的团队，将会有更多回归缺陷被推上生产环境，甚至可能遭遇更多线上故障。原因很简单：交付节奏加快了，那些“坏东西”撞上生产环境的频率和速度都在提高。
 
@@ -302,7 +304,7 @@ Michael 在 Meta 工作时是那里最高产的开发者，Meta 的“Coding Mac
 
 工作与生活的边界更难守住？ 我有种预感，2026 年将是 AI 智能体在远程虚拟沙箱中运行成为主流的一年。这意味着作为开发者，你可以通过浏览器甚至手机来下达指令、验证结果、部署代码——完全不需要工作电脑。这种变化就像当年 Slack 等通讯工具上了手机端一样：开发者随时随地都能被找到，在任何有网络的地方都能修 Bug。
 
-这可能会成为一个问题。前 Datadog 工程师 Donovan Dicks 指出：
+这可能会成为一个问题。前 Datadog 工程师 Donovan Dicks [指出](https://www.linkedin.com/feed/update/urn:li:activity:7413221937377787904?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7413221937377787904%2C7413269048878125057%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287413269048878125057%2Curn%3Ali%3Aactivity%3A7413221937377787904%29)：
 
 > "我担心的是，移动端体验的提升可能会进一步侵蚀员工个人生活与职业责任之间的边界。很多人已经在为手机上装 Slack、Teams 等软件、随时被雇主联系到而承受压力了，而且在正常工作时间之外做的事情根本没有额外报酬。让工程师在离开键盘（AFK）的时候也能干更多的活，只会让他们面临更多被雇主压榨的风险。
 
@@ -332,9 +334,9 @@ Michael 在 Meta 工作时是那里最高产的开发者，Meta 的“Coding Mac
 
 计算机科学教育会成为新人入行的刚需？ 如果我是一个招聘经理，要招一个应届生，我需要的是一个理解“高级”概念的人。他们需要在零年行业经验的情况下，就懂软件架构模式、自动化测试、以及技术债的概念和重要性。哦，他们大概还得有在团队里用 AI 工具做过项目的经验。这要求看起来确实很高。
 
-但事实上，一些大学的课程体系已经能提供这些了。在 3-5 年的学制中，它们兼顾理论和实践，并组织团队项目。与此同时，像哈佛这样的顶尖学府已经在开设大语言模型相关的课程。其他大学肯定也会迅速跟上。
+但事实上，一些大学的课程体系已经能提供这些了。在 3-5 年的学制中，它们兼顾理论和实践，并组织团队项目。与此同时，像哈佛这样的顶尖学府已经在[开设](https://harvard-iacs.github.io/2025-AC215/schedule/)大语言模型相关的课程。其他大学肯定也会迅速跟上。
 
-在一个写代码不再那么值钱、但软件工程的其他部分更加值钱的世界里，以软件工程和计算机科学为核心的学术教育可能会成为进入这个行业不可逾越的门槛。大学还充当着“垃圾过滤器”的角色：当 AI 生成的申请塞满了招聘通道时，与本地高校直接合作能让雇主更有把握确认候选人是真人。
+在一个写代码不再那么值钱、但软件工程的其他部分更加值钱的世界里，以软件工程和计算机科学为核心的学术教育可能会成为进入这个行业不可逾越的门槛。大学还充当着“垃圾过滤器”的角色：当 [AI 生成的申请塞满了招聘通道](https://newsletter.pragmaticengineer.com/p/ai-fakers)时，与本地高校直接合作能让雇主更有把握确认候选人是真人。
 
 代码和软件的大爆发，总得有人为此负责。 如前所述，我们几乎可以肯定会看到更多代码被生成、更多软件被交付、更多的维护工作需要完成！这对基础设施提供商来说无疑是利好——云服务商、基础设施工具商、以及软件正确性验证工具都将从中受益。
 
@@ -350,7 +352,7 @@ Michael 在 Meta 工作时是那里最高产的开发者，Meta 的“Coding Mac
 
 我还预期工程团队会变得更小更高效，告别过去那种更为正式的交接模式——比如产品经理写一份产品需求文档（PRD）扔给工程团队去实现新功能。
 
-Linear 联合创始人 Karri Saarinen 这样描述这种转变——“中间层软件工作”正在消失，也就是那个曾经占据大量时间的“写代码”环节：
+Linear 联合创始人 Karri Saarinen [这样描述](https://x.com/karrisaarinen/status/2007534281011155419)这种转变——“中间层软件工作”正在消失，也就是那个曾经占据大量时间的“写代码”环节：
 
 > "纯编码智能体工作流现在能够根据目标、上下文和任务直接产出可用代码。它们运行得更加独立，你需要碰代码的时候越来越少，对 IDE 的依赖也越来越小。IDE 正在从一个编写工具变成一个代码浏览器。
 
@@ -399,9 +401,3 @@ Linear 联合创始人 Karri Saarinen 这样描述这种转变——“中间层
 变化能创造更好的职业机遇、开辟新的成功路径，同时也带来大量的兴奋与忐忑。我估计五年后，市场对软件专业人才的需求会比今天更高，部分原因正是 AI 创造的软件数量大爆发。有了这些更强大的新工具，我们正在摸索——在这个未来，世界级的软件工程到底意味着什么。
 
 你怎么看更强大的 AI 工具可能给我们这个职业带来的变化？欢迎在下方留言。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

@@ -20,31 +20,18 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-12
-
-Translated on 2026-05-12
-
-# 为什么资深开发者讲不清自己的专业能力
-
-原文：
-
-Why senior developers fail to communicate their expertise
+原文：[Why senior developers fail to communicate their expertise](https://nair.sh/guides-and-opinions/communicating-your-expertise/why-senior-developers-fail-to-communicate-their-expertise)
 
 作者：
 
 Tuhin Nair
 
+![为什么资深开发者讲不清自己的专业能力](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/cover.png)
+
 # 为什么资深开发者总是无法传达他们的专业价值
 
 作者：Tuhin Nair
-
-原文：Why senior developers fail to communicate their expertise
+原文：[Why senior developers fail to communicate their expertise](https://nair.sh/guides-and-opinions/communicating-your-expertise/why-senior-developers-fail-to-communicate-their-expertise)
 
 你对下面这句话有什么感觉？
 
@@ -100,6 +87,8 @@ Tuhin Nair
 
 这是第一个循环圈；市场营销人员、销售人员、产品经理以及 CEO，他们都生活在这个圈里：
 
+![中文手写信息图：第一个循环用速度消除不确定性，想法推向市场后获得反馈，再把学习带回下一次尝试。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-001-image.png)
+
 第一个循环：业务团队通过快速尝试、市场反馈和学习，持续降低不确定性。
 
 这个循环的核心目标是尝试与学习。企业想要把产品推向市场，然后获取反馈，看看他们搞出来的东西到底有没有价值。
@@ -113,6 +102,8 @@ Tuhin Nair
 但是，当一家公司开始拥有客户时，会发生什么呢？
 
 啊哈，现在，我们的第二个循环圈登场了。人们开始为服务付费了。
+
+![中文手写信息图：第二个循环用克制守住稳定性，付费客户使用现有服务，资深开发者抵御复杂性。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-002-image.png)
 
 第二个循环：付费客户依赖现有服务，资深开发者通过控制复杂性来维持长期稳定。
 
@@ -136,19 +127,27 @@ Tuhin Nair
 
 因为一旦你有了客户，这两个循环圈就会同时运转。一家公司既需要探索新的可能性，又必须同时服务好现有的客户。
 
+![中文手写信息图：一家公司同时运行探索循环和服务循环，左边要快，右边要稳。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-003-image.png)
+
 有客户之后，公司必须同时探索新可能，也必须守住现有客户。
 
 好了，现在你可能已经猜到我对文章标题那个问题的答案了。
 
 根据你把时间主要花在哪一个循环圈里，你对问题的认知框架是完全不同的（这也就是为什么我认为开发者在对待 AI 的观点上会产生分歧；有些人更多地在第一个循环里工作，而另一些人则在第二个循环里）。
 
+![中文手写信息图：同一个新增功能需求，在业务视角里是减少不确定性，在开发者视角里是增加复杂性。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-004-image.png)
+
 同一个需求，两种解读：业务看到更快验证，开发者看到更多代码路径和维护成本。
 
 在第一个循环圈里的人，他们的故事是这样的：
 
+![中文手写信息图：业务端的故事是需求涌入后快速实验，用真实反馈决定继续、调整或放弃。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-005-image.png)
+
 业务端的故事：他们要的不是代码本身，而是更快知道答案。
 
 但在第二个循环圈里的资深开发者，他们的故事却是这样的：
+
+![中文手写信息图：开发者的故事是每个新增需求都可能增加复杂性，资深开发者需要把复杂性翻译成更快的验证方案。](https://s.baoyu.io/imgs/2026-05-12/why-senior-developers-fail-to-communicate-their-expertise/img-006-image.png)
 
 开发者的故事：真正的专业价值，是用更少复杂性换来更快确定性。
 
@@ -195,9 +194,3 @@ Tuhin Nair
 唉，话虽如此，但有一件事 AI 至今还做不到，而这也正是资深开发者依然在坚持做的事。
 
 承担责任 (Take responsibility)——背锅。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

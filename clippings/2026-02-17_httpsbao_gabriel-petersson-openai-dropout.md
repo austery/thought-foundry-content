@@ -27,21 +27,15 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-17
-
-# 高中辍学生靠 ChatGPT 自学成才成了 OpenAI 的研究科学家
-
 作者：
 
 宝玉
 
+![高中辍学生靠 ChatGPT 自学成才成了 OpenAI 的研究科学家](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/cover.png)
+
 Gabriel Petersson 是 OpenAI Sora 团队的研究科学家，负责视频生成模型的研发。在这个通常要求博士学位的岗位上，他没有高中文凭，没有大学学历，靠 ChatGPT 自学了数学和机器学习。
+
+![High School Dropout to OpenAI Researcher - Gabriel Petersson Interview (Extraordinary)](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/ytcover.png)
 
 他出生在瑞典中部一个叫 Vaggeryd 的小镇，17 岁辍学加入创业公司，19 岁当过瑞典最大云厨房的临时 CTO，此后在 Dataland、Midjourney 做工程师，2024 年 12 月加入 OpenAI。他拿的是 O-1 杰出人才签证，申请材料之一是 Stack Overflow 上的技术回答帖。
 
@@ -135,9 +129,13 @@ Gabriel 把这个过程总结为**"递归知识空白填补"（recursive gap fil
 
 > "追逐这些 click，让它们尽可能频繁地出现，这就是你的目标函数。"
 
+![递归知识空白填补：从实际问题出发，逐层追问直到 Click](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/02-flowchart-recursive-learning.png)
+
 他对比了一下：
 
 > "学扩散模型，自上而下三天。自下而上学？要六年才能接触到。"
+
+![自上而下 vs 自下而上：两种学习路径对比，3 天 vs 6 年](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/01-comparison-learning-paths.png)
 
 六年里你要学微积分 1、微积分 2、线性代数，然后机器学习入门……而且六年前你怎么知道自己想学扩散模型？这才是大学的问题所在。你要用三年才能发现自己选的方向是不是真的喜欢。
 
@@ -195,6 +193,8 @@ Sigil 追问这种区分。Gabriel 说他要的是**"走捷径去理解所有基
 
 > 他的表亲曾经说他"浪费时间回答 Stack Overflow 上的问题"。Gabriel 当时说："你不知道说不定以后用得上。"结果真的用上了。
 
+![Gabriel Petersson 职业时间线：从 17 岁辍学到 OpenAI Sora 研究科学家](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/03-timeline-career-path.png)
+
 ## 【6】没有学历怎么找工作——Demo 方法论
 
 Sigil 问：如果你是个无名小卒，从天涯海角来，怎么向重要的人展示自己的价值？
@@ -214,6 +214,8 @@ Gabriel 给出的回答是：做一个 demo。
 “面试官问你做过什么，你说'我优化了流程提升了 30% 效率'。好吧，我还是不知道你能不能做这个工作。你去了哈佛成绩很好？我还是不知道。你是辩论冠军？我还是不知道。”
 
 他说这些东西之所以受重视，仅仅是因为没人能直接证明自己能做事。既然看不到真本事，那就只好看学历、看履历、看奖项，拿这些间接标准来猜一个人行不行。
+
+![Demo 求职法：用作品说话，而不是用简历说话](https://s.baoyu.io/imgs/2026-02-17/gabriel-petersson-openai-dropout/04-infographic-demo-method.png)
 
 接着他做了一个很有趣的分析：谁最依赖这些间接标准？
 
@@ -297,26 +299,14 @@ Sigil 最后的评价是：“你可能是世界上最擅长用 AI 学习的人�
 
 ## Q&A
 
-问：Gabriel 的核心学习方法是什么？
-答：“递归知识空白填补”。从实际问题出发，用 AI 逐层追问，每遇到不懂的就继续深挖，直到真正理解。核心技能是识别自己的知识盲区，以及感知何时真正“click”了。
+问：Gabriel 的核心学习方法是什么？ 答：“递归知识空白填补”。从实际问题出发，用 AI 逐层追问，每遇到不懂的就继续深挖，直到真正理解。核心技能是识别自己的知识盲区，以及感知何时真正“click”了。
 
-问：没有学历怎么找到好工作？
-答：做一个让人 3 秒内理解你能力的 demo，直接找创业者或决策者展示，提议免费试工一周。绕过招聘经理，因为他们的激励是不犯错，而不是找到最好的人。
+问：没有学历怎么找到好工作？ 答：做一个让人 3 秒内理解你能力的 demo，直接找创业者或决策者展示，提议免费试工一周。绕过招聘经理，因为他们的激励是不犯错，而不是找到最好的人。
 
-问：他怎么拿到美国签证的？
-答：先在 Midjourney 积累了足够的行业影响力，然后申请 O-1 杰出人才签证。用 Stack Overflow 上的高质量技术回答代替传统的“学术发表”标准。
+问：他怎么拿到美国签证的？ 答：先在 Midjourney 积累了足够的行业影响力，然后申请 O-1 杰出人才签证。用 Stack Overflow 上的高质量技术回答代替传统的“学术发表”标准。
 
-问：他在 OpenAI 具体做什么？
-答：Sora 团队研究科学家，日常工作是观察视频生成结果、修改模型架构或训练数据、训练模型、评估效果，循环往复。大量使用 AI 辅助但坚持理解每行代码。
+问：他在 OpenAI 具体做什么？ 答：Sora 团队研究科学家，日常工作是观察视频生成结果、修改模型架构或训练数据、训练模型、评估效果，循环往复。大量使用 AI 辅助但坚持理解每行代码。
 
-问：他认为大学完全没用吗？
-答：不是。他认为大学是有趣的体验，能交朋友、学到东西。但教学方式效率低，而且大学不再是获取基础知识的唯一途径。对于有强烈职业野心的人，他建议尽快进入真实工作场景。
+问：他认为大学完全没用吗？ 答：不是。他认为大学是有趣的体验，能交朋友、学到东西。但教学方式效率低，而且大学不再是获取基础知识的唯一途径。对于有强烈职业野心的人，他建议尽快进入真实工作场景。
 
-原始视频来源：Extraordinary 播客，Gabriel Petersson 专访
-https://www.youtube.com/watch?v=vq5WhoPCWQ8
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频来源：Extraordinary 播客，Gabriel Petersson 专访 [https://www.youtube.com/watch?v=vq5WhoPCWQ8](https://www.youtube.com/watch?v=vq5WhoPCWQ8)

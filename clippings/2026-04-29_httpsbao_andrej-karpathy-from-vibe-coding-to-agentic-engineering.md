@@ -30,19 +30,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-29
-
-# Karpathy 最新访谈：Vibe Coding 只是开始，真正重要的是 Agentic Engineering
-
 作者：
 
 宝玉
+
+![Karpathy 最新访谈：Vibe Coding 只是开始，真正重要的是 Agentic Engineering](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/cover.png)
 
 Andrej Karpathy 说，他已经记不清上次修改 AI 生成的代码是什么时候了。
 
@@ -50,7 +42,7 @@ Karpathy 参与创建了 OpenAI，在 Tesla 领导过 Autopilot 视觉团队，�
 
 2026 年 4 月，Karpathy 在 Sequoia Capital 的 AI Ascent 现场接受合伙人 Stephanie Zhan 的访谈。这场 30 分钟的对话覆盖了他对编程范式剧变的亲身感受、Software 3.0 的实质、AI 为什么在某些地方极强而在另一些地方离谱地弱，以及“凭感觉编程”之后更严肃的下一步是什么。
 
-原始视频：https://www.youtube.com/watch?v=96jN2OCOfLs
+![](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/ytcover.jpg) 原始视频：[https://www.youtube.com/watch?v=96jN2OCOfLs](https://www.youtube.com/watch?v=96jN2OCOfLs)
 
 ## 要点速览
 
@@ -90,6 +82,8 @@ Karpathy 说两者都有。
 
 过去程序员的速度主要取决于他能写多少代码、记住多少 API、怎样调试。现在，速度越来越取决于他能否正确地指挥一组强大但会犯错的 Agent。
 
+![2025 年 12 月：程序员的投降](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/01-infographic-december-turning-point.png)
+
 ## 【2】Software 3.0：给 Agent 复制粘贴一段文字，这就是编程
 
 Zhan 问：你说 LLM 是一种新计算机，不只是更好的软件。如果一个团队真的相信这一点，它会怎样不同地构建产品？
@@ -109,6 +103,8 @@ context window 可以理解为模型一次调用中能看到的全部信息：�
 > 现在的问题变成：哪一段文字应该复制给你的 Agent？这就是新的编程范式。
 
 这句话的重点不是“程序员以后只需要写提示词”。Karpathy 要表达的是，程序边界扩大了。过去的程序是代码文件。现在，程序可能是一段说明、一个上下文窗口、一组工具权限、一个测试环境，外加模型内部已经学到的大量统计结构。
+
+![Software 3.0：上下文就是程序](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/02-infographic-software-3-context.png)
 
 ## 【3】MenuGen：这个 App 不应该存在
 
@@ -136,6 +132,8 @@ Karpathy 进一步说，这种变化不只发生在代码里。传统代码擅�
 
 > 更令人兴奋的不是把已有东西做得更快，而是那些以前根本不可能存在的东西。
 
+![MenuGen：App 被模型吞掉](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/03-infographic-menugen-swallowed.png)
+
 ## 【4】神经计算机：CPU 变成协处理器
 
 Zhan 问：把这种进展外推到 2026 年，什么是今天大部分人还没建出来、回头看会觉得理所当然的东西？
@@ -149,6 +147,8 @@ Karpathy 提出了一个更大胆但也更不确定的设想：未来可能出�
 他也很快给这个判断加了限制：这种外推看起来很怪，具体路径仍然 TBD，不会一夜之间发生，而会一块一块地到来。
 
 “神经网络成为主进程”不是一个已经发生的产品事实，更像是他用来解释方向感的心智模型。
+
+![神经计算机：主进程换人](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/04-infographic-neural-computer.png)
 
 ## 【5】LLM 能重构 10 万行代码，却让你走路去洗车
 
@@ -178,6 +178,8 @@ Karpathy 说，现在更好的例子是洗车题：我要去 50 米外的洗车�
 
 这对使用者的要求很高。你不能因为模型在代码上很强，就默认它在所有工程判断上都强。你也不能因为它犯了洗车题这种错误，就断定它整体没用。更准确的做法是：探索它的能力边界，找出哪些任务在“能力高峰”里，哪些任务在“断崖”旁边。
 
+![锯齿状智能：高峰和断崖](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/05-infographic-jagged-intelligence.png)
+
 ## 【6】能力不是自然进化，和实验室的数据决策相关
 
 Karpathy 提到一个细节：从 GPT-3.5 到 GPT-4，国际象棋能力提升非常大。很多人以为这是能力的自然进化，但实际上是因为有人在 OpenAI 决定把大量国际象棋数据加进了预训练。数据进了分布，能力就跟着上去了。
@@ -187,6 +189,8 @@ Karpathy 提到一个细节：从 GPT-3.5 到 GPT-4，国际象棋能力提升�
 > 某种程度上，我们完全受制于实验室给模型喂了什么数据。如果你的场景刚好落在 RL 训练覆盖的“能力回路”里，模型就会带你起飞；但一旦超出了这个数据分布，它就会觉得极其吃力。
 
 实操含义：如果你的应用场景在覆盖的能力回路里，开箱即用；如果在外面，你需要自己做微调，不要指望 LLM 一上来就会。
+
+![能力来自数据决策](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/06-infographic-data-decisions.png)
 
 ## 【7】创业机会：找一个还没被 RL 覆盖的可验证领域
 
@@ -207,6 +211,8 @@ Karpathy 的回答没有给出具体赛道，但给出了一种找机会的方�
 他还补了一句更激进的话：几乎所有事情，最终都可能在某种程度上变得可验证。写作、设计这类看似主观的任务，也可以想象用一组 LLM judges，也就是模型评审团，形成某种近似评价。
 
 这句话需要谨慎理解。Karpathy 并不是说所有任务都能被完美自动验证。他说的是“程度”和“难易”。数学和代码比较容易，因为答案或测试相对明确。写作、审美、战略判断则要困难得多。
+
+![创业机会：找未覆盖的可验证领域](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/07-infographic-rl-opportunity.png)
 
 ## 【8】Vibe Coding 抬高下限，Agentic Engineering 保住上限
 
@@ -230,6 +236,8 @@ Karpathy 还提到一个更强的判断：过去软件行业喜欢说“10x engi
 
 真正熟练的人，能把多个 Agent、工具、测试和上下文组织起来，产出速度会被放大得更厉害。
 
+![Vibe Coding 抬下限，Agentic Engineering 保上限](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/08-infographic-floor-ceiling.png)
+
 ## 【9】AI-native 工程师：不是会刷题，而是能把大项目做安全
 
 Zhan 问：如果观察两个使用 AI coding 工具的人，一个普通，一个真正 AI-native，区别会是什么？
@@ -245,6 +253,8 @@ Karpathy 先说，AI-native 工程师会充分利用可用工具，并投资自�
 > 面试本该是这样的：甩给候选人一个极大的项目，比如做个给 Agent 用的 Twitter 仿盘，要求做得绝对安全。然后，我挂上 10 个 Cursor 当作“红队”，放开手脚去攻击你做出来的这个网站。
 
 这套评估方式的核心，不是看候选人能不能手写某个算法，而是看他能不能：把模糊目标变成清晰规格；指挥 Agent 完成大规模实现；识别安全和架构风险；设置测试与验证；在模型生成的大量代码里保持质量判断；让最终系统经得起外部攻击和压力。
+
+![AI-native 工程师怎么面试](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/09-infographic-ai-native-interview.png)
 
 ## 【10】Agent 能写代码，但还会把付款绑到错误邮箱上
 
@@ -270,6 +280,8 @@ Karpathy 举了 MenuGen 的一个实际问题。用户用 Google 账号登录，
 
 这给“什么值得学”提供了一个非常具体的答案：细节可以外包，理解不能外包。API 名称可以忘，但概念结构不能丢。
 
+![Agent 会写代码，人要负责规格](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/10-infographic-human-spec.png)
+
 ## 【11】模型写出的代码能跑，但有时“很丑”
 
 Zhan 追问：taste 和 judgment 会不会随着模型进步而越来越不重要？
@@ -285,6 +297,8 @@ Karpathy 没有把话说死。他希望模型会进步，也认为没有什么�
 > 我不断地让 LLM“再简化一点”，它就是做不到。你能感觉到你在 RL 回路之外。就像在拔牙。
 
 Karpathy 的解释是，这个任务可能走出了模型被 RL 覆盖的能力回路。模型擅长生成常见工程形态，却不擅长极简、克制、优雅的抽象压缩。
+
+![能跑，不等于好](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/11-infographic-taste-gap.png)
 
 ## 【12】我们不是在造动物：Karpathy 说我们召唤的是“幽灵”
 
@@ -303,6 +317,8 @@ LLM 不是这样。今天的前沿 LLM，首先来自大规模预训练：模型
 > 如果你对它大吼，它不会因此工作得更好或更差，也没有任何影响。
 
 Karpathy 也承认，“幽灵”框架有哲学化的一面。他没有说它能直接产出五条系统优化建议。它更像一种防止误用的提醒：不要笼统地问“AI 聪不聪明”，要问它在哪些训练分布里强，哪些奖励信号塑造了它，在哪些任务上可能出现锯齿状断崖。
+
+![动物 vs 幽灵：两种智能来源](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/12-infographic-animals-ghosts.png)
 
 ## 【13】Agent-first 基础设施：一句话构建并部署 MenuGen
 
@@ -323,6 +339,8 @@ Karpathy 又回到 MenuGen。他说，做 MenuGen 最麻烦的部分其实不是
 他希望未来的测试标准是：给 LLM 一句 Build MenuGen，它不仅能写代码，还能完成部署，上线到互联网，配置好依赖服务，而且整个过程不需要人去一个个菜单里操作。
 
 更远一点，他设想每个人、每个组织都可能有自己的 Agent representation。以后安排会议、处理细节、协调事项，可能变成“我的 Agent 和你的 Agent 去谈”。
+
+![Agent-first 基础设施](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/13-infographic-agent-first-infra.png)
 
 ## 【14】智能变便宜后，最贵的是理解
 
@@ -352,22 +370,19 @@ Agent 可以帮你思考很多方案，但人要知道目标是否值得做。
 
 所以，智能变便宜之后，学习不是不重要了，而是学习的重心变了。更少时间花在机械记忆和低层执行上，更多时间花在系统理解、问题定义、质量判断、因果关系和领域直觉上。
 
+![智能便宜后，最贵的是理解](https://s.baoyu.io/imgs/2026-04-29/andrej-karpathy-from-vibe-coding-to-agentic-engineering/14-infographic-understanding-bottleneck.png)
+
 ## Q&A 速览
 
-问：2025 年 12 月发生了什么？
-答：最新模型生成的代码不需要修改了，可靠性在持续的项目中也保持住了。
+问：2025 年 12 月发生了什么？ 答：最新模型生成的代码不需要修改了，可靠性在持续的项目中也保持住了。
 
-问：Software 3.0 和以前有什么不同？
-答：以前的代码处理结构化数据，现在你可以处理任意信息。以前做不了的东西现在可以了。这不是加速，是新的可能性。
+问：Software 3.0 和以前有什么不同？ 答：以前的代码处理结构化数据，现在你可以处理任意信息。以前做不了的东西现在可以了。这不是加速，是新的可能性。
 
-问：为什么最先进的 AI 模型在简单任务上犯低级错误？
-答：能力分布取决于 RL 训练覆盖的领域和实验室的数据选择。可验证的领域能力飙升，其余领域可能很弱。
+问：为什么最先进的 AI 模型在简单任务上犯低级错误？ 答：能力分布取决于 RL 训练覆盖的领域和实验室的数据选择。可验证的领域能力飙升，其余领域可能很弱。
 
-问：Vibe Coding 和 Agentic Engineering 的区别？
-答：Vibe Coding 是提升所有人的下限，Agentic Engineering 是保持专业标准的前提下利用 Agent 加速。
+问：Vibe Coding 和 Agentic Engineering 的区别？ 答：Vibe Coding 是提升所有人的下限，Agentic Engineering 是保持专业标准的前提下利用 Agent 加速。
 
-问：什么时候人的品味和判断会不重要？
-答：可能会，但前提是实验室把审美奖励纳入 RL 训练目标。目前 Agent 的代码经常“能跑但很难看”。
+问：什么时候人的品味和判断会不重要？ 答：可能会，但前提是实验室把审美奖励纳入 RL 训练目标。目前 Agent 的代码经常“能跑但很难看”。
 
 ## 【最后】
 
@@ -389,10 +404,4 @@ Agent-first 的基础设施（部署、auth、payments）会不会有第一波�
 
 模型的下一代更新是否包含审美和代码质量相关的 RL 目标
 
-原始视频：https://www.youtube.com/watch?v=96jN2OCOfLs
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频：[https://www.youtube.com/watch?v=96jN2OCOfLs](https://www.youtube.com/watch?v=96jN2OCOfLs)

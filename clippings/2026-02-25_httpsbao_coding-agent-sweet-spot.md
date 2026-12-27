@@ -30,29 +30,23 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-25
-
-# Coding Agent 有个甜蜜点，多数人直接跳过了
-
 作者：
 
 宝玉
+
+![Coding Agent 有个甜蜜点，多数人直接跳过了](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/cover.png)
 
 有两个 Vibe Coding 项目让我印象很深。
 
 一个是 Simon Willison（Django 框架的联合创始人），他一边陪家人装饰圣诞树、看电影，一边用 Codex CLI + GPT-5.2，把 Emil Stenström 的 JustHTML（一个纯 Python 的 HTML 解析库）迁移成了纯 JS、零依赖的版本，跑过了 9200 多个 html5lib-tests 用例，产出大约 9000 行代码、43 次提交。整个过程他自己只发了 8 条左右的提示词。
 
-> 《I ported JustHTML from Python to JavaScript with Codex CLI and GPT-5.2 in 4.5 hours》https://simonwillison.net/2025/Dec/15/porting-justhtml/
+> 《I ported JustHTML from Python to JavaScript with Codex CLI and GPT-5.2 in 4.5 hours》[https://simonwillison.net/2025/Dec/15/porting-justhtml/](https://simonwillison.net/2025/Dec/15/porting-justhtml/)
 
 另一个是 Cloudflare，一个工程经理带着 AI，用不到一周时间，在 Vite 上重新实现了 Next.js 的 API，做出了 vinext 这个项目。1700 多个单元测试、380 个端到端测试、覆盖 Next.js 94% 的 API，已经有客户跑在生产环境了。总花费大约 1100 美元的 Token。
 
-> 《How we rebuilt Next.js with AI in one week》https://blog.cloudflare.com/vinext/
+> 《How we rebuilt Next.js with AI in one week》[https://blog.cloudflare.com/vinext/](https://blog.cloudflare.com/vinext/)
+
+![两个 Coding Agent 成功项目对比](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/01-comparison-two-projects.png)
 
 这两个项目的规模和复杂度都不低，但 Coding Agent 的完成质量出奇地好。为什么？
 
@@ -69,6 +63,8 @@ Cloudflare 的 vinext 项目看起来更复杂，但底层逻辑一样。Next.js
 第一个条件：给 Agent 一个明确的参照物。 不管是一个已有的开源项目、一份 API 文档、还是你之前写过的旧版本代码，都可以当参照物。让 Agent 做翻译而不是创造，成功率会高很多。
 
 在你自己的工作中，动手之前先问一句：有没有现成的东西可以参考？一个开源实现、一段竞品代码、甚至一份伪代码，都能让 Agent 的表现跨一个台阶。
+
+![翻译 vs 创造：Agent 的两种工作模式](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/02-comparison-translate-vs-create.png)
 
 ## 有自动化验证：让 Agent 能自己验证对不对
 
@@ -92,6 +88,8 @@ Cloudflare 那边也一样。Next.js 仓库里有几千个端到端测试，团�
 
 给 Agent 的自动验证工具越多，它能自我修复的能力就越强。
 
+![智能体闭环：自动化验证反馈循环](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/03-flowchart-agentic-loop.png)
+
 ## 有架构蓝图：让 Agent”填空”而不是”作文”
 
 Agent 受上下文窗口的限制，一次任务能处理的信息量是有上限的。你把一个复杂项目的整个代码库扔给它，它消化不了。你让它从头到尾一口气做完一个大功能，它做到后面就忘了前面。
@@ -103,6 +101,8 @@ Simon 的做法很聪明。他的第一条提示词不是让 AI 写代码，而�
 Cloudflare 团队的做法更系统。工程经理先花了几个小时和 Claude 反复讨论架构方案，定好整体蓝图，然后按模块拆任务。每个任务的边界清晰，AI 写完一个模块就能独立测试，不用等整个项目做完才能验证。
 
 你不需要是架构大师才能做这件事。哪怕是花 10 到 30 分钟和 AI 聊一下你打算怎么做，让它帮你列个实现计划，再按计划分步执行，效果都会好很多。先设计再实现，这个道理对人类程序员适用，对 Agent 同样适用，甚至更适用。
+
+![架构蓝图：让 Agent 填空而不是作文](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/04-framework-task-decomposition.png)
 
 ## 有人把控方向：Agent 执行，人来决策
 
@@ -117,6 +117,8 @@ Simon 让 Agent“commit and push often”（频繁提交代码），这样他�
 这两个项目的操作者都不是新手。Simon 是 Django 的联合创始人，Cloudflare 那位是工程经理。他们知道怎么把一个大问题拆成 AI 能消化的小问题，知道什么时候该介入，什么时候该放手。
 
 你不需要是他们那样的高手，不需要盯着 Agent 写的每一行代码，但也需要在关键节点检查方向对不对。给 Agent 一个太大的任务然后自己走开，通常不会有好结果。小步快跑、阶段性验收，是目前最靠谱的协作方式。
+
+![Agent 执行，人来决策](https://s.baoyu.io/imgs/2026-02-25/coding-agent-sweet-spot/05-infographic-human-agent-collab.png)
 
 这四个条件不是什么高深的理论，回头看都是常识：有参考、能自测、有规划、有人管。但正是因为它们太像常识，很多人在使用 Agent 时直接跳过了。
 
@@ -133,9 +135,3 @@ Cloudflare 团队自己说，几个月前这事还做不了，不完全是因为
 建立反馈闭环。 Simon 的做法很典型：配好 CI，每次提交自动跑测试。Agent 写代码、提交、CI 报错、Agent 读日志、修复、再提交。人只需要在关键节点介入。这个闭环跑起来之后，Agent 的产出效率会远超你坐在那里一行行审代码。
 
 知道什么时候 Agent 不行。 不是所有项目都在舒适区里。没有明确规范的探索性项目、需要大量领域知识的业务逻辑、涉及复杂人际沟通的需求梳理，这些 Agent 做不好。识别边界和利用优势同样重要。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

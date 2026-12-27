@@ -21,19 +21,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-07-29
-
-# 从 TL 到 EM：我终于不再盯着 AI 写代码了
-
 作者：
 
 宝玉
+
+![从 TL 到 EM：我终于不再盯着 AI 写代码了](https://s.baoyu.io/imgs/2026-07-29/coding-agent-em-shift/cover-coding-agent-em-shift-20260729.png)
 
 今年以来，我在使用 Coding Agent 方面有一个很大的变化，就是从 TL（Tech Lead）的角色变成了 EM（Engineering Manager）的角色。
 
@@ -45,6 +37,8 @@ Published on 2026-07-29
 
 这样虽然质量更有保障，但是人会成为 Agent 的瓶颈，很多事情需要人去决策，细节需要人去掌握。
 
+![TL 与 EM 两种 Coding Agent 协作方式对比](https://s.baoyu.io/imgs/2026-07-29/coding-agent-em-shift/illustration-01-comparison-tl-em-20260729.png)
+
 ## 转折点：Fable 5 之后，我开始相信结果
 
 转折点在 Fable 5 前后，我发现 AI 写的代码质量已经相当可以了，只要稍加验证就不会有太大偏离，所以我越来越少的去干预 AI 写代码，而是会更站在全局去看一个项目：
@@ -52,6 +46,8 @@ Published on 2026-07-29
 决定项目怎么做，去验收好结果。
 
 这极大的释放了 Agent 的生产力，大部分时候我想好要做什么功能，先和 Agent 一起做一个技术方案，然后确认方案没问题后，用 /goal 加上方案，让 Agent 去执行，写代码和自动化测试，等做好再去验收下功能，代码不怎么细看。
+
+![从功能目标到结果验收的 Coding Agent 协作闭环](https://s.baoyu.io/imgs/2026-07-29/coding-agent-em-shift/illustration-02-flowchart-agent-loop-v3-20260729.png)
 
 有 Bug 了就是把 Bug 描述给 Agent 让它自己去重现解决，并且让 Agent 补上相关测试覆盖，修复了后人再去验证一下。
 
@@ -73,12 +69,6 @@ Published on 2026-07-29
 
 ## 真正的瓶颈，从写代码变成了想清楚
 
-通过这样的模式我在开发 BaoCut 的时候，基本上可以每天一个小版本迭代。https://baocut.app/releases/
+通过这样的模式我在开发 BaoCut 的时候，基本上可以每天一个小版本迭代。[https://baocut.app/releases/](https://baocut.app/releases/)
 
 这两天速度慢下来了，是因为需要构思新的大版本，这时候人就又成了瓶颈了：如果人没想清楚该做什么，Agent 再厉害也帮不上。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

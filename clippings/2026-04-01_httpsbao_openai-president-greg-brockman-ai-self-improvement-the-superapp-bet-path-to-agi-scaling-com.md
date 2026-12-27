@@ -29,19 +29,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-01
-
-# OpenAI 总裁 Greg Brockman：AI 自我改进、Super App 豪赌、通往 AGI 之路、算力扩张
-
 作者：
 
 宝玉
+
+![OpenAI 总裁 Greg Brockman：AI 自我改进、Super App 豪赌、通往 AGI 之路、算力扩张](https://s.baoyu.io/imgs/2026-04-01/openai-president-greg-brockman-ai-self-improvement-the-superapp-bet-path-to-agi-scaling-compute/cover.png)
 
 Greg Brockman 坐进 Big Technology Podcast 的演播室时，OpenAI 刚做完三件大事：砍掉 Sora，收到 1100 亿美元融资，完成下一代模型 Spud 的预训练。砍一个明星产品、拿一笔天价融资、押注一个新模型，三件事同时发生，每一件都需要解释。接下来 90 分钟里，这位 OpenAI 联合创始人兼总裁要完成一项高难度任务：把每一个看似被动的决策重新包装为前瞻性的战略选择。
 
@@ -49,7 +41,9 @@ Greg Brockman 坐进 Big Technology Podcast 的演播室时，OpenAI 刚做完�
 
 Brockman 过去 18 个月主要负责公司的“规模”（Scale）部门，管 GPU 基础设施、数据中心和供应链。这场访谈覆盖的话题跨度极大：从 Sora 为什么被砍，到 Super App 长什么样，到下一代模型能做什么，到 1100 亿美元怎么花，到他为什么给 MAGA Inc 捐了 2500 万美元。
 
-原始视频：https://www.youtube.com/watch?v=J6vYvk7R190
+![](https://s.baoyu.io/imgs/2026-04-01/ytcover.jpg)
+
+原始视频：[https://www.youtube.com/watch?v=J6vYvk7R190](https://www.youtube.com/watch?v=J6vYvk7R190)
 
 ## 要点速览
 
@@ -85,6 +79,8 @@ Kantrowitz 又问：Google DeepMind 的 Demis Hassabis 认为最接近 AGI 的�
 
 Brockman 说这是真实的风险：”绝对是的。在这个领域你必须做选择，必须下注。” 但他话锋一转，说 OpenAI 之所以有信心，是因为”已经看到了通往 AGI 的路径”。他举了一个例子：一位物理学家把一个长期未解的问题交给 OpenAI 的模型，12 小时后拿到了解答，那位物理学家说这是他第一次觉得 AI 在”思考”。不过 Brockman 没有透露具体是哪位物理学家和哪个问题，这一案例无法独立验证。【注：公开信息中，数学家 Terence Tao 在 2026 年 3 月发表了一篇由 ChatGPT Pro 完成核心证明的论文，但那属于数学领域，与此处描述不直接对应。】
 
+![Sora vs GPT：两条技术路线的命运](https://s.baoyu.io/imgs/2026-04-01/01-comparison-sora-vs-gpt.png)
+
 ## Super App：愿景宏大，但谁来回答微软问题？
 
 砍掉了视频生成，OpenAI 把赌注押在了另一个方向。Kantrowitz 问 Super App 到底是什么。
@@ -98,6 +94,8 @@ Brockman 说：把 ChatGPT（聊天）、Codex（编程 Agent）和浏览器整�
 但 Brockman 说用户看到的界面只是“冰山一角”。更重要的是底层技术的统一：过去两年 AI 的发展已从“只看模型”变成“看整个系统”，模型如何获取上下文、如何连接外部世界、能执行什么操作。这些东西 OpenAI 内部曾有多套实现，现在要收归一统，形成一个通用“AI 层”。一般情况下用户不需要专门的金融 AI 或法律 AI，Super App 足够通用。这个愿景如果实现，确实有可能重新定义 AI 产品的形态。
 
 问题在于，微软 365 Copilot 已经在做几乎一模一样的事，把 AI 嵌入工作流、统一入口、连接各种工具。OpenAI 既是微软的模型供应商又要做微软的直接竞品，这个张力怎么化解？Kantrowitz 没问，Brockman 自然也没答。加上 Sora 刚刚证明了 OpenAI 做消费者产品的记录并不光彩，”几个月内交付”的时间线值得打个问号。
+
+![Super App 架构蓝图](https://s.baoyu.io/imgs/2026-04-01/02-framework-super-app.png)
 
 ## Codex：从程序员到所有人的路还有多远
 
@@ -120,6 +118,8 @@ Brockman 承认 OpenAI 过去在编程领域一直有最好的竞赛成绩，但
 第三方数据呈现的画面并不相同。据 Synergy Research 等机构报道，Anthropic 的企业市场份额从 2023 年的低位升至 2025 年底的约 40%，而 OpenAI 从 50% 降至约 27%。Claude Code 在软件工程师群体中获得了极高的口碑。Brockman 说“已经追上”时到底在比什么，模型能力还是市场份额？他巧妙地把战场限定在了前者。
 
 更大的变化在内部。Brockman 说 OpenAI 过去把研究和部署当成”几乎分开的两件事”，现在要整合成一个流程，做研究时就想着产品怎么用。这或许是整段话里最有实质信息量的一句，它暗示 OpenAI 此前的组织架构确实有问题。
+
+![企业 AI 市场份额：Anthropic vs OpenAI](https://s.baoyu.io/imgs/2026-04-01/03-comparison-anthropic-vs-openai.png)
 
 ## “我们赢了”是最可怕的时刻
 
@@ -209,6 +209,8 @@ Brockman 的回应是：“我不同意。我们一直非常深思熟虑，是�
 
 关于是否还需要做更大规模的预训练，Brockman 的立场明确：改进预训练会让所有下游步骤都更容易。但他也说过去 24 个月有一个重要转变：不再只追求原始能力，开始同时考虑推理效率，目标是找到”智能 × 成本”的最优解。
 
+![$1100 亿融资拆解：钱从哪来，够花多久](https://s.baoyu.io/imgs/2026-04-01/04-infographic-funding-breakdown.png)
+
 ## 安全与公众信任
 
 谈到 AI 风险，Brockman 提出了“韧性”（resilience）框架：很多参与者共同开发技术，同时建立社会基础设施来确保技术走向正确。他拿电力做类比：很多人生产电力，电力也有危险，但我们围绕它建立了安全标准、监管、检查员等一整套体系。
@@ -225,6 +227,8 @@ Brockman 的回应是：“我不同意。我们一直非常深思熟虑，是�
 
 拆解 Brockman 在这场访谈中构建的叙事，可以看到 OpenAI 正面对三层压力。
 
+![OpenAI 的三层压力：产品、表达、规模](https://s.baoyu.io/imgs/2026-04-01/05-framework-three-pressures.png)
+
 第一层是产品压力。 砍 Sora 确实止了血，ChatGPT 仍然是全球用户量最大的 AI 产品，但下一个赌注 Super App 面临的竞争环境比 Sora 更残酷。微软 365 Copilot 在企业端、Anthropic 在开发者端、Google 在消费者端，OpenAI 要在三者的夹击中做一个“统一入口”。Brockman 对此的回应是“几个月内交付”，但 Sora 的前车之鉴说明，有技术不等于能做好产品。
 
 第二层是表达困境。 整场访谈中，Brockman 在被问到最硬的问题时，反复用感性语言代替数据。Spud 的能力靠“闻”，AGI 的进度靠“氛围”，追上 Anthropic 的证据是未公开的内部对比。这反映了 OpenAI 当前的一个结构性矛盾：作为一家刚融完 1100 亿美元的公司，它需要向投资人证明技术领先，但又不能在产品发布前泄露具体指标。于是“感觉”成了唯一安全的表达方式。问题是，感觉不能替代事实，尤其当竞争对手在用 benchmark 和市场份额说话的时候。
@@ -233,10 +237,4 @@ Brockman 的回应是：“我不同意。我们一直非常深思熟虑，是�
 
 Brockman 给 AI 怀疑者的建议是“先试试再说”。但 1100 亿美元的赌注正确与否，不是个人试用体验能回答的问题。接下来 6 个月，Spud 是否兑现承诺、Super App 能否在微软和 Anthropic 的夹击中交付，将决定这套叙事究竟是远见还是话术。
 
-原始视频：https://www.youtube.com/watch?v=J6vYvk7R190
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+原始视频：[https://www.youtube.com/watch?v=J6vYvk7R190](https://www.youtube.com/watch?v=J6vYvk7R190)

@@ -20,29 +20,16 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-03
-
-Translated on 2026-05-02
-
-# 大多数公司根本没有为 AI 做好准备
-
-原文：
-
-Most Companies Aren't Anywhere Near Ready for AI
+原文：[Most Companies Aren't Anywhere Near Ready for AI](https://danielmiessler.com/blog/most-companies-arent-ready-for-ai)
 
 作者：
 
 宝玉
 
-作者：Daniel Miessler
+![大多数公司根本没有为 AI 做好准备](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/img-001-HHVtOmHaIAAa8nz.jpg)
 
-原文：Most Companies Aren't Anywhere Near Ready for AI
+作者：Daniel Miessler
+原文：[Most Companies Aren't Anywhere Near Ready for AI](https://danielmiessler.com/blog/most-companies-arent-ready-for-ai)
 
 并不是公司不想用 AI，而是他们根本用不了。
 
@@ -62,6 +49,8 @@ AI 的核心优势在于“执行”。如果它不知道到底要执行什么�
 
 大家都在谈论“公司还没有为 AI 做好准备”，但我认为，大家根本没意识到这个问题到底有多严重。这根本不是什么技术成熟度的问题，它的根源要深刻得多。
 
+![AI 需要清晰指令](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/01-infographic-ai-needs-clear-instructions.png)
+
 ## 混乱黑盒无法规模化
 
 很大一部分公司，其实是“糊里糊涂”就成功了的。他们自己都不太清楚到底想实现什么目标，或者具体是怎么做到的。他们只是恰好掌握了几个碰巧管用的“绝招”，而且执行得还凑合，所以才能活到现在。
@@ -79,6 +68,8 @@ AI 的核心优势在于“执行”。如果它不知道到底要执行什么�
 > 问得好。我们马上多开几个会，好好琢磨琢磨这个问题。
 
 在这类公司里，AI 几乎毫无用武之地。而不幸的是，这意味着许多（甚至可以说是大多数）公司都是如此。
+
+![混乱黑盒无法规模化](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/02-infographic-chaotic-black-box.png)
 
 ## 真正被 AI 帮到的公司
 
@@ -110,6 +101,8 @@ AI 的核心优势在于“执行”。如果它不知道到底要执行什么�
 
 最关键的是，这些真正“拎得清”的公司，无论是在不同的季度还是不同的年份，对这些问题的回答都能保持高度的一致性。
 
+![AI 就绪公司自检表](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/03-framework-ai-ready-company-checklist.png)
+
 ## 混乱公司的典型信号
 
 相反，一个公司陷入混乱的明显标志是：各个部门总是在花费大量的时间，声称自己有明确的答案——但这答案每个季度都在大变样，因为所有事情都在不停地变动。结果就是，员工们只是把那些能让自己表面上看起来干得不错的东西写在报告里。他们花了好几周时间精心准备，几个星期后又全盘推翻，再次从头开始走这套折磨人的流程。
@@ -117,6 +110,8 @@ AI 的核心优势在于“执行”。如果它不知道到底要执行什么�
 对于这种公司，AI 基本上帮不上任何忙。不仅如此，AI 甚至可能会把局面搞得更糟——因为它会让员工们的“瞎忙活”看起来更加高大上。比如，用 AI 自动生成更多花里胡哨的幻灯片、更复杂的图表、还有一大堆没用的花架子。(就像给一台出故障的发动机外壳镀上一层金，看着很华丽，但解决不了任何动力问题，反而掩盖了真正的隐患)
 
 你可能会问：“既然他们这么烂，怎么还没倒闭呢？”答案很简单：因为他们的大多数竞争对手也一样烂。
+
+![瞎忙循环](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/04-flowchart-quarterly-flailing-loop.png)
 
 ## 企业真正该问的问题
 
@@ -136,10 +131,6 @@ AI 的核心优势在于“执行”。如果它不知道到底要执行什么�
 
 在这场变革的最初阶段，决定谁输谁赢的因素里，AI 占的比重其实极小。AI 更像是那些最终胜出者在“新世界”里互相搏杀的武器。而现在的游戏规则是：先看清楚谁有资格拿到进入新世界的门票。
 
+![公司配得上 AI 帮忙吗](https://s.baoyu.io/imgs/2026-05-03/danielmiessler-status-2050666594188304484/05-infographic-ai-readiness-gate.png)
+
 作为一个企业，你现在最该问自己的第一个问题，不是“AI 能为我做什么”，而是“我的公司现在的状态，配得上让 AI 来帮忙吗？”如果答案是否定的，那你必须不遗余力，尽快让公司达到那个状态。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

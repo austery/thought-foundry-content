@@ -55,25 +55,21 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-25
-
-# 92.6% 开发者每月使用 AI 编码助手，但每周节省时间只有 4 小时
-
 作者：
 
 宝玉
 
+![92.6% 开发者每月使用 AI 编码助手，但每周节省时间只有 4 小时](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/cover.png)
+
 Laura Tacho 是 DX 公司 CTO，Core 4 开发者生产力框架的联合作者，手里握着 12 万开发者、450 多家公司的真实数据。2 月 11 日在旧金山 Pragmatic Summit 上，她做了一场 30 分钟的主题演讲，用最新行业基准数据回答一个问题：AI 到底有没有让组织变好？
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/3cbe4a75-d2a5-47a1-b4ac-eb4eab6098ca.png)
 
 【注：Pragmatic Summit 是 The Pragmatic Engineer 创始人 Gergely Orosz 于 2026 年 2 月举办的首届线下峰会，约 500 名工程领导者参加。DX 是一家帮助企业度量和改善工程效率的开发者体验平台公司。】
 
-原始视频链接：https://www.youtube.com/watch?v=LOHgRw43fFk
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/92b1d806-24a0-4212-8b1d-7896406481bd.png)
+
+原始视频链接：[https://www.youtube.com/watch?v=LOHgRw43fFk](https://www.youtube.com/watch?v=LOHgRw43fFk)
 
 要点速览：
 
@@ -97,17 +93,25 @@ Martin Fowler 闭门研讨会的核心判断：AI 不解决组织系统问题，
 
 Laura 带来了一组首次公开的行业基准数据。样本量是 121,502 名开发者，覆盖 464 家公司，数据采集时间从 2025 年 11 月到 2026 年 2 月 1 日。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/1bb9319c-b333-4977-9944-d6c39015b14e.png)
+
 先看采用率：92.6% 的开发者每月至少使用一次 AI 编码助手。其中 44.1% 每天使用，30.3% 每周使用，18.2% 每月使用，只有 0.8% 从来不用。这里的“AI 编码助手”，大部分开发者将其定义为 Cursor、Codex、Copilot、Claude 这类工具，不一定包括 ChatGPT。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/5d93a796-050f-4f0b-981b-0bbef2e45aa0.png)
 
 再看时间节省。在 95,301 名开发者的样本中，自报每周因 AI 工具节省约 4.08 小时。按使用频率细分，每天使用的人节省最多（约 4.8 小时/周），每周使用的约 4 小时，每月使用的约 3.6 小时。这个数字和 2025 年 Q2 差不多，和 Q4 的 3.67 小时也接近，一直在 4 小时左右徘徊。Google 在 2025 年发表的一项研究称约 10% 的生产力提升，DX 的数据基本印证了这个量级。
 
 但这个数字没有随着工具迭代而明显增长。模型在变强，工具在变好，每周节省时间就是卡在 4 小时附近。Laura 没有解释原因，但数据本身就是一个信号：仅靠加速编码任务的优化空间，可能已经接近天花板。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/cfab9536-5eb4-4137-a857-eca4986b9209.png)
 
 变化最快的指标是 AI 编写代码（AI authored code） 的比例。在 42,644 名开发者的样本中，26.9% 的生产代码由 AI 编写，基本未经大幅修改就通过代码审查并进入生产环境。上一季度这个数字是 22%，季度环比增长近 5 个百分点。每天使用 AI 的开发者，这个比例已经突破 30%。
 
 ## 【2】AI 让新人入职时间减半，且效果持续两年
 
 Laura 一直有个直觉：AI 会是入职（onboarding）的利器，能帮新人更早地接触到项目信息。她用数据验证了这个直觉。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/5a7842ed-19e6-4076-a86d-27c5011371e3.png)
 
 在 35,594 名 2024 年 1 月后入职的开发者样本中，从 2024 年 Q1 到 2025 年 Q4，入职时间缩短了一半。衡量标准是达到第 10 个合并 PR 的天数，这是行业普遍认可的入职里程碑。从图表看，2024 年 Q1 大约需要将近 100 天，到 2025 年 Q4 降到了不到 50 天。把这个曲线和 AI 使用率的增长曲线放在一起，走势高度吻合。
 
@@ -125,17 +129,21 @@ Laura 补充说，这不仅适用于公司新员工，也适用于转项目的�
 
 Laura 展示完行业均值后，话锋一转：
 
-> 均值不等于典型体验，不等于会发生在你身上的事。
-> （“Average does not mean typical, it does not mean what is going to happen to you.”）
+> 均值不等于典型体验，不等于会发生在你身上的事。 （“Average does not mean typical, it does not mean what is going to happen to you.”）
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/a908b567-2f78-4be9-87ff-a8d8bcc766a1.png)
 
 她用大爆炸做了个比喻。AI 进入组织就像一场大爆炸，释放了巨大的能量，但冲击波把不同的组织推向了完全不同的方向。组织绩效是多维的，AI 作为加速器和放大器，正在把这些维度上的差异拉得越来越大。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/83562766-c854-4b43-80d6-46cdfbc81ecb.png)
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/3a71f318-89bd-4de0-9efa-5b649e4a770a.png)
 
 质量维度上，差距最大。在 67,084 名开发者的样本中，有些公司的客户端事故增加了一倍，而同一时间段内，另一些公司的事故减少了 50%。
 
 Laura 说：
 
-> 本来就运转不良的组织，现在更加运转不良了。而且是以更快的速度运转不良。
-> （“Organizations that were dysfunctional already, now they're more dysfunctional. They're dysfunctional and dysfunctional faster.”）
+> 本来就运转不良的组织，现在更加运转不良了。而且是以更快的速度运转不良。 （“Organizations that were dysfunctional already, now they're more dysfunctional. They're dysfunctional and dysfunctional faster.”）
 
 那些已有健康系统的公司，AI 放大了它们的优势，让它们更快、质量更高、变更信心更强。而那些本就有问题的公司，AI 放大了问题，制造了更多事故，更快地把代码推到了不该推的地方。
 
@@ -147,12 +155,13 @@ Laura 引用了 MIT 在 2025 年 7 月发布的研究《The GenAI Divide: State 
 
 【注：该研究由 MIT 的 Project NANDA 团队发布，基于 52 次高管访谈、153 份高管调查和 300 多个公开 AI 项目的分析。】
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/65b87a26-4aa2-44ea-8885-2823ba4eebfc.png)
+
 PPT 上的图表显示：80% 的组织调研过通用大语言模型，但只有 50% 进入了试点阶段，最终成功实施的只剩 40%。嵌入式或任务专用的 GenAI 更惨，从 60% 调研到 20% 试点再到 5% 成功实施，漏斗极其陡峭。从试点到生产再到利润，每一步都有大量掉队者。
 
 这背后有一个 Laura 观察到的规律：那些曾经放弃云转型的组织、放弃敏捷转型的组织，现在也在放弃 AI 转型。转型需要组织直面自身的问题，而这件事本身就令人不适。
 
-> 采用不等于影响。
-> （“Adoption doesn't mean impact.”）
+> 采用不等于影响。 （“Adoption doesn't mean impact.”）
 
 Laura 的 PPT 里引用了 MIT 的一句话：“这些工具主要提升了个人生产力，而非损益表（P&L）表现。” 当 AI 仅被用来加速一个人在电脑前敲代码的环节，生产力提升的天花板很低。如果想要组织级的成果，就必须在组织层面思考 AI 的应用，而不是停留在编码任务层面。
 
@@ -160,23 +169,39 @@ MIT 研究还揭示了一个错配：超过 50% 的 AI 预算被投向了销售�
 
 还有一个正在快速扩大的“影子 AI 经济”：只有 40% 的公司购买了官方 LLM 订阅，但超过 90% 的公司里，员工在工作中定期使用个人 AI 工具。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/debfabe5-ffe3-4698-ad3c-ce48927c5ac4.png)
+
 PPT 上直接列了三步：“1. 用 AI 做实验 → 2. ??? → 3. 利润！”。中间那个“???”才是真正困难的部分，它叫组织变革管理。
 
 ## 【5】Agentic 工作流在扩展可能性的边界
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/9b19dfea-9025-4718-965e-bf50621388e5.png)
+
 Laura 用宇宙膨胀来比喻 agentic 工作流的兴起：我们的宇宙正在变大，炒作在变多，但可能性也在变大。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/b881552d-ed08-488b-8df7-7a862bee0641.png)
 
 她把 1969 年人们对月球殖民地的幻想和 2026 年的 Gas Town 放在一起做对比。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/09f18e92-93d3-4a42-a94f-80759272b15d.png)
+
 Gas Town 是一个实验性的 AI 编程工具，PPT 的插图标着“Vibe Coding Floor: Throughput Over Precision”（凭感觉编程车间：吞吐量优先于精度），一群水獭在混乱的工厂里搬运标着“Features”、“Bugs”、“Reviews”的桶。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/d655f6f0-266c-4b68-9f7c-7db3ced91324.png)
 
 Laura 形容 Gas Town“完全疯狂”，PPT 列了几条使用警告：“如果你不能同时运行至少 5 个 Claude Code，别用 Gas Town”、“如果你在乎钱，别用 Gas Town”、“别用 Gas Town”。
 
 【注：Gas Town 是 Steve Yegge 开发的实验性 AI 编程代理工具，同时并行运行多个 AI 编码代理完成任务，以激进的自主性和极高的 token 消耗著称。】
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/f0a15564-4500-4f6e-bd9e-1fc401017c42.png)
+
 这些工具让构建变得更有趣，但 Laura 很清醒：自己在美甲沙龙用 AI 做一个指甲油配色 App，和一家跨国银行靠 AI 改变营收，是完全不同的事。她类比登月：我们没有住在月球上，但太空探索带来了太阳镜、条形码、石英手表。实验和探索本身有价值，Agent 同样在扩展我们能做什么、怎么做、为谁做的边界。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/97639e2d-8326-4356-8f32-caae9a4853b6.png)
+
 Agentic 使用的具体数据来自一个较小的样本：6 家先行公司的 2,920 名开发者。在这些公司中，50.5% 每天使用 agentic 工作流，30.2% 每周使用，11.7% 每月使用。Laura 提醒，这些公司走在行业前沿，已经为 agentic 工作流部署了遥测（telemetry），不能代表行业平均水平。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/e68a1d61-005f-49f2-84a7-3b7937efc53f.png)
 
 关于 Codex，Laura 分享了一组数据：Codex 桌面版在 2 月 2 日发布后一周内超过 100 万下载，上周用户增长了 60%。OpenAI 内部每周处理数万亿 token，95% 的 OpenAI 开发者在用 Codex。上周四（约 2 月 6 日）还发布了 GPT 5.3 Codex。使用 Codex 的开发者比使用其他 AI 工具的开发者每周多提交约 60% 的 PR。
 
@@ -186,6 +211,8 @@ Laura 对这个数字的态度很审慎：这是一个数据点，不是唯一�
 
 ## 【6】企业实战：Haven 医疗、Cisco、JP Morgan
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/03202050-3f51-4eaa-81d1-049a8fffd85e.png)
+
 Laura 介绍了一家非 AI 行业的公司：Haven Headache and Migraine Center，一家位于旧金山的虚拟远程医疗创业公司，专注头痛和偏头痛。Haven 的核心问题很朴素：能不能通过 Zoom 解决头痛问题？事实证明可以。
 
 在医疗领域，Laura 强调了一个关键区分：用 AI 生成的代码是“耐用代码”（durable code） 还是“一次性代码”（disposable code）。Haven 作为一个医疗场景的小型创业公司，两种都在做。
@@ -193,6 +220,8 @@ Laura 介绍了一家非 AI 行业的公司：Haven Headache and Migraine Center
 在开发层面，Haven 用 Ralph loops 快速搭建全新患者门户的原型。PPT 展示了完整的工作流链路：(Linear + Figma) → PRD → JSON → Claude Code。产出不是一次性垃圾代码，而是高质量的原型，迭代速度更快，文档更清晰。
 
 在临床层面，Haven 训练了一个 HIPAA（美国医疗隐私法规）合规的模型，处理数十万条历史患者消息。模型对消息进行分类、路由和工作流自动化：是需要续药还是需要预约随诊。结果是客户满意度达到行业平均的 3 倍，患者的头痛天数和严重程度都有了实质性下降。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/915223ac-112a-455b-add0-ef5e9252975c.png)
 
 大型企业也在动。Cisco 有 18,000 名工程师每天都在使用 Codex，主要用于复杂的代码迁移和代码审查，代码审查时间减少了 50%。JP Morgan Chase 发表了一篇关于 MAFA（Multi-Agent Framework for Annotation，多智能体标注框架）的论文：多个专业化智能体独立标注客户交互数据（意图、实体、FAQ 分类），然后由一个“评判智能体”通过共识和置信度评分来聚合和重新排序结果。
 
@@ -210,16 +239,21 @@ AI 不解决组织的系统问题。 只有当你主动把 AI 应用到系统问
 
 Kent Beck 见证了软件行业过去 30 年的每一次“银弹”承诺，Steve Yegge 在 Google 和 Amazon 经历过大规模工程组织的现实，Laura 手里有跨 450 家公司的实际数据。三个人从不同角度看到了同一件事。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/ea071e40-a6a8-4bc3-984e-a9ce075822ed.png)
+
 PPT 上放了一张 Laura 和一位参会者的合影，旁边是贴满便签纸的讨论板，议题涵盖生产力度量、编程语言的未来等。Laura 说，她和 Kent Beck、Steve Yegge 在会议间隙的走廊里聊了一阵，总结出了这样一段话：
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/161ef781-5e27-4dc9-8635-a5c7d2c11baf.png)
 
 > 组织受制于人和系统层面的问题。我们对任何声称可以在不先解决这些人和系统层面约束的情况下改善组织绩效的技术，保持怀疑。我们保持怀疑，我们也保持为人。
 
 > （“Organizations are constrained by human and systems-level problems. We remain skeptical of the promise of any technology to improve organizational performance without first addressing human and systems-level constraints. We remain skeptical and we remain human.” — Kent Beck, Laura Tacho, and Steve Yegge）
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/cd9d6fd3-061e-4fa3-b5ec-3710d834bcca.png)
+
 Laura 用太空类比收束。PPT 展示了一幅火星上堵车的漫画，火星表面到处是垃圾、废弃卫星和排着长队的汽车，地球在远处的天空中。
 
-> 如果我们不解决系统层面的问题，我们只会把它们一起带到太空去。
-> （“If we don't address the systems level problems, we will just take them to space with us.”）
+> 如果我们不解决系统层面的问题，我们只会把它们一起带到太空去。 （“If we don't address the systems level problems, we will just take them to space with us.”）
 
 有人问 Martin Fowler：是不是该写一个新的宣言了？Fowler 的回答是：不，太早了。人们还在实验想法。他说他对宣言本身没什么兴趣，大多数宣言被大多数人明智地忽略了，只不过敏捷宣言碰巧是个例外。
 
@@ -228,6 +262,8 @@ Laura 用太空类比收束。PPT 展示了一幅火星上堵车的漫画，火�
 在研讨会和大量数据分析的基础上，Laura 总结了四个她反复看到的成功模式。
 
 第一，有目标，有度量。 “撒网祈祷”（spray and pray）不奏效，就是给所有开发者发 AI 工具许可证，然后祈祷好事发生。Laura 说她有大量证据证明这行不通。赢的组织会把 AI 创新对准一个具体问题，设定可衡量的目标，然后跟踪进展。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/1a858739-b15c-499c-935f-7f49bff5592d.png)
 
 为此她和 DX CEO Abi Noda 联合发布了一个 AI 度量框架：
 
@@ -245,15 +281,15 @@ Laura 用太空类比收束。PPT 展示了一幅火星上堵车的漫画，火�
 
 Laura 说：
 
-> 把你原来要跟领导层谈的“开发者体验”改名叫“智能体体验”，你就能拿到预算了。
-> （“Just call it agent experience and you'll get money for it.”）
+> 把你原来要跟领导层谈的“开发者体验”改名叫“智能体体验”，你就能拿到预算了。 （“Just call it agent experience and you'll get money for it.”）
 
 好的反馈循环、清晰的服务定义、完善的文档、快速的 CI（持续集成），这些开发者体验的基本功，喊了几十年，一直拿不到预算。到了 AI 时代，同样的东西换了个名字，管理层突然愿意投资了。因为好的测试实践、好的文档，恰恰是 agentic 工作流能跑起来的基础。
 
 Laura 说：
 
-> 我们为开发者体验呼吁了几十年，一直在为几毛钱乞讨。不愿意为人类工程师花这个钱，但为机器人工程师花钱就没问题了。这让人有点心寒，但策略上，抓住这个机会。
-> （“We have been screaming about this for decades... It is disheartening that we didn't want to spend the money when it came to human engineers but when it comes to robot engineers we're okay with it.”）
+> 我们为开发者体验呼吁了几十年，一直在为几毛钱乞讨。不愿意为人类工程师花这个钱，但为机器人工程师花钱就没问题了。这让人有点心寒，但策略上，抓住这个机会。 （“We have been screaming about this for decades... It is disheartening that we didn't want to spend the money when it came to human engineers but when it comes to robot engineers we're okay with it.”）
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/80b4969f-5227-464c-96fd-e6cc72ffc37e.png)
 
 PPT 展示了一张来自 134,085 名工程师的调查图表，按年化时间分布排列各工作流阶段对开发者时间的影响。排在最前面的是“会议密集日”和“中断频率”，远超“AI 时间节省”。构建和测试等待时间、开发环境繁琐度、审查等待时间、代码理解、信息搜索排在后面。
 
@@ -262,6 +298,8 @@ AI 节省的每周 4 小时，无法弥补糟糕的会议文化和频繁的中�
 第三，把 AI 当作组织问题而非个人问题。
 
 如果你想要营收、损益表、上市时间这样的组织级成果，就必须在组织层面思考 AI 的应用。AI 需要跨越整个价值流的工作流。
+
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/3d6b43aa-faed-4b5f-bd19-840d488d4901.png)
 
 MIT 研究展示了组织层面 AI 采用的障碍排名：
 
@@ -279,6 +317,8 @@ MIT 研究展示了组织层面 AI 采用的障碍排名：
 
 第四，通过解决真实客户问题来做实验。
 
+![](https://s.baoyu.io/imgs/2026-02-25/laura-tacho-ai-pragmatic-summit/b40bb855-a22e-4978-983b-856e8162b781.png)
+
 去火星探险很酷，但不能让整个组织都去探险。成本太高，对核心业务干扰太大，也不服务于客户。实验要继续，但实验也可以精准地对准实际的客户问题。这才是看到组织级成果的路径。
 
 ## 【最后】
@@ -295,11 +335,4 @@ Laura 用 Carl Sagan 的话结束了演讲：“某处，某个不可思议的�
 
 > 保持脚踏实地，保持怀疑，保持人性，保持务实 (stay grounded, stay skeptical, stay human, stay pragmatic)
 
-完整演讲视频：https://www.youtube.com/watch?v=LOHgRw43fFk
-Slides: https://docs.google.com/presentation/d/1WQMMBfHDBg5xeUWmQPQ86tlBatk_OEV0EsbVDf9sHPo/edit?usp=sharing
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整演讲视频：[https://www.youtube.com/watch?v=LOHgRw43fFk](https://www.youtube.com/watch?v=LOHgRw43fFk) Slides: [https://docs.google.com/presentation/d/1WQMMBfHDBg5xeUWmQPQ86tlBatk_OEV0EsbVDf9sHPo/edit?usp=sharing](https://docs.google.com/presentation/d/1WQMMBfHDBg5xeUWmQPQ86tlBatk_OEV0EsbVDf9sHPo/edit?usp=sharing)

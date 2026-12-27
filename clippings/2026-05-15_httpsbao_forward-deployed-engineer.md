@@ -29,29 +29,27 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-15
-
-# Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？
-
 作者：
 
 宝玉
+
+![Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/cover.png)
 
 ## 一场 AI 岗位的“军备竞赛”
 
 先看看最近 AI 圈的一个关于新职位 Forward Deployed Engineer（FDE）的新闻。
 
-Google 正在 FDE 岗位上加倍投入，并且大幅简化了面试流程。Google Cloud 的 CEO 托马斯·库里安（Thomas Kurian）宣布，他们在市场营销（Go-To-Market）团队下成立了一个全新的、以 AI 为核心的部门，并且正在为此疯狂招募 FDE。
+Google 正在 FDE 岗位上加倍投入，并且大幅简化了面试流程。Google Cloud 的 CEO 托马斯·库里安（Thomas Kurian）[宣布](https://www.linkedin.com/posts/thomas-kurian-469b6219_today-we-announced-a-new-ai-focused-organization-share-7460023646418489344-5xWp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAIk0KwBsmE3oBadWSg2ettxmEyKbqZKG34)，他们在市场营销（Go-To-Market）团队下成立了一个全新的、以 AI 为核心的部门，并且正在为此疯狂招募 FDE。
 
-听说，他们的面试流程已经被大幅压缩，从过去长达数周、多达 4-6 轮的面试，缩短到了仅仅两天内的两轮面试。看来 Google 对填补这些空缺不仅是渴望，简直可以说是迫不及待了。
+![Thomas Kurian 关于 Google Cloud 扩招 FDE 的 LinkedIn 动态截图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/06-screenshot-google-linkedin-news.png)
 
-就在周一（5 月 11 日），OpenAI 宣布成立了“OpenAI 部署公司”（The OpenAI Deployment Company）。这是一家由私募股权基金投资 40 亿美元成立的独立实体，估值高达 140 亿美元，投资方包括 TPG、Advent 等。看起来 OpenAI 本身并不是直接的投资方，而是扮演着合作伙伴的角色。
+听说，他们的面试流程[已经被大幅压缩](https://x.com/sanjeed_i/status/2054418365159178371)，从过去长达数周、多达 4-6 轮的面试，缩短到了仅仅两天内的两轮面试。看来 Google 对填补这些空缺不仅是渴望，简直可以说是迫不及待了。
+
+![Google FDE 面试流程压缩传闻截图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/07-screenshot-google-fde-x-news.png)
+
+就在周一（5 月 11 日），OpenAI [宣布](https://openai.com/index/openai-launches-the-deployment-company/)成立了“OpenAI 部署公司”（The OpenAI Deployment Company）。这是一家[由私募股权基金投资 40 亿美元](https://openai.com/index/openai-launches-the-deployment-company/)成立的独立实体，估值高达 140 亿美元，投资方包括 TPG、Advent 等。看起来 OpenAI 本身并不是直接的投资方，而是扮演着合作伙伴的角色。
+
+![OpenAI 部署公司官方公告截图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/08-screenshot-openai-deployment-news.png)
 
 公告特别提到了 FDE，并表示他们的职责是“与业务领导者、运营人员和一线团队紧密合作，精准定位 AI 能产生最大价值的领域，并围绕 AI 重新设计组织的基础设施和关键工作流程，最终将这些收益转化为持久稳定的系统”。
 
@@ -59,7 +57,9 @@ Google 正在 FDE 岗位上加倍投入，并且大幅简化了面试流程。Go
 
 与此相关的一个动态是，OpenAI 收购了 Tomoro。这是一家总部位于英国、成立于 2023 年的 AI 公司，在英国、亚洲和澳大利亚拥有 150 名 FDE。这也是“OpenAI 部署公司”成立以来的第一笔收购。
 
-Anthropic 也在如法炮制，创建属于自己的独立 FDE 咨询公司。上周一（5 月 4 日），Anthropic 发布了一份极其含糊的公告，宣布了这项新业务，但连名字都没透露，投资细节也寥寥无几。
+Anthropic 也在如法炮制，创建属于自己的独立 FDE 咨询公司。上周一（5 月 4 日），Anthropic 发布了一份[极其含糊的公告](https://www.anthropic.com/news/enterprise-ai-services-company)，宣布了这项新业务，但连名字都没透露，投资细节也寥寥无几。
+
+![Anthropic 企业 AI 服务公司官方公告截图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/09-screenshot-anthropic-enterprise-news.png)
 
 已知的投资方包括 Anthropic 本身、黑石（Blackstone）、Hellman & Friedman 以及高盛（Goldman Sachs）。这家新公司的使命是与“各行各业的中型企业合作，将大语言模型（LLM）Claude 引入他们最重要的业务运营中”。
 
@@ -77,6 +77,8 @@ Anthropic 的算盘似乎和 OpenAI 打得一模一样：拉外资建个独立�
 
 如果要给具体的比例，大概是：25% 写代码，50% 集成和调试，25% 开会和沟通。实际上，真正安静写代码的时间可能更少。
 
+![FDE 岗位职责比例示意图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/01-infographic-fde-role.png)
+
 ## 其实，Palantir 才是鼻祖
 
 说起 FDE，这其实不是 AI 时代新冒出来的，而是 Palantir 在 2010 年代就玩熟的招数。
@@ -87,6 +89,8 @@ Palantir 做数据分析平台，早期服务的全是美军和情报部门，�
 
 到 2016 年，Palantir 的 FDE 已经比普通工程师还多了，真正定义了这个岗位。
 
+![Palantir FDE 现场反馈环示意图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/02-framework-palantir-loop.png)
+
 ## 同样押注 FDE，三家公司走了三条不同的路
 
 OpenAI 最猛。成立 OpenAI Deployment Company，TPG、麦肯锡、贝恩、凯捷全来了，连估值都搞到 140 亿美元，直接买了一家英国公司，150 名 FDE 到位即用。承诺 17.5% 的最低回报率，更像在投基建。
@@ -95,39 +99,26 @@ Anthropic 稳一些。找了黑石、高盛、Apollo 等华尔街巨头成立合
 
 Google 最传统。自己雇人，FDE 岗位分布全球，薪资还不低——在美国高阶的总包能到 40 万美元以上。但最大的区别是，Google 的 FDE 拿的是 Google 股票，OpenAI 和 Anthropic 的 FDE 则在独立公司，跟母公司利益没直接关系。
 
+![OpenAI Anthropic Google 的 FDE 路线对比](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/03-comparison-three-paths.png)
+
 ## 给你翻译一下 Google FDE 招聘启事背后的“人话”
 
 企业招聘启事这种东西，经常让人看不懂，咱们翻译一下：
 
-原文
+![Google FDE JD 原文截图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/10-screenshot-google-jd.png)
 
-翻译
-
-“你是客户环境中的嵌入式建设者”
-
-“你要去客户公司里坐着写代码。”
-
-“不同于传统咨询，你是创新者兼建设者”
-
-“活确实很像咨询，但我们想让你多写点代码。”
-
-“你得有创始人心态”
-
-“没人写需求文档，需求变了、项目拖了，都是你的锅。”
-
-“高能动性”
-
-“别指望额外资源，啥都得靠自己。”
-
-“白手套级复杂 AI 系统部署”
-
-“客户怎么要求你都得接着，哪怕要求很离谱。”
-
-“把真实世界的洞察反馈给产品路线图”
-
-“你提的工单，产品经理可能会偶尔瞄一眼。”
+| 原文 | 翻译 |
+| --- | --- |
+| “你是客户环境中的嵌入式建设者” | “你要去客户公司里坐着写代码。” |
+| “不同于传统咨询，你是创新者兼建设者” | “活确实很像咨询，但我们想让你多写点代码。” |
+| “你得有创始人心态” | “没人写需求文档，需求变了、项目拖了，都是你的锅。” |
+| “高能动性” | “别指望额外资源，啥都得靠自己。” |
+| “白手套级复杂 AI 系统部署” | “客户怎么要求你都得接着，哪怕要求很离谱。” |
+| “把真实世界的洞察反馈给产品路线图” | “你提的工单，产品经理可能会偶尔瞄一眼。” |
 
 虽然听起来有点吐槽，但实际上每家公司的 JD 都类似。有个心理准备，才更清楚自己适不适合。
+
+![Google FDE 招聘启事人话翻译图](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/04-comparison-jd-translation.png)
 
 ## 灵魂拷问：FDE 到底还是不是咨询？
 
@@ -159,10 +150,6 @@ OpenAI 一出手就是 40 亿美元，Anthropic 也拿了 15 亿，Google 招聘
 
 往大了说，每花 1 块钱训练模型，就可能得再花 1 块钱让模型真正跑起来。
 
+![AI 行业从模型竞赛转向落地竞赛](https://s.baoyu.io/imgs/2026-05-15/forward-deployed-engineer/05-flowchart-ai-deployment-shift.png)
+
 FDE，恰好就站在这个转折点的最前沿。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

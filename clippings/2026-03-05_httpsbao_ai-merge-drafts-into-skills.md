@@ -25,19 +25,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-05
-
-# 多稿合并：从手动比稿到一键 Skill
-
 作者：
 
 宝玉
+
+![多稿合并：从手动比稿到一键 Skill](https://s.baoyu.io/imgs/2026-03-04/ai-merge-drafts-into-skills/cover.png)
 
 AI 翻译或者辅助写作的时候，我通常不会只生成一个版本。
 
@@ -46,6 +38,8 @@ AI 翻译或者辅助写作的时候，我通常不会只生成一个版本。
 A 版本整体结构最好，但有几段翻译太生硬；B 版本某几段特别出彩，但漏掉了一些关键信息；C 版本信息最全，但读起来像机器翻的。
 
 怎么把它们的优点合到一起？
+
+![三个版本各有亮点](https://s.baoyu.io/imgs/2026-03-04/ai-merge-drafts-into-skills/01-infographic-three-versions.png)
 
 ## 手动合并：能用，但费事
 
@@ -74,6 +68,8 @@ A 版本整体结构最好，但有几段翻译太生硬；B 版本某几段特�
 这里有个小经验：用支持推理的模型效果更好，比如 Claude 的扩展思考模式，或者 GPT-5 thinking 这类推理模型。因为合并不是简单的复制粘贴，需要判断哪段更好、怎么融合才自然，需要输出中间结果，这些都需要推理能力。
 
 用聊天界面（比如 Claude AI）就能做，把所有稿子和指令一起发过去。如果你用 Claude Code 这样的命令行 Agent 工具，可以直接指定文件路径，它会自己读取文件然后执行合并，操作上更方便一些。
+
+![AI 多稿合并四步流程](https://s.baoyu.io/imgs/2026-03-04/ai-merge-drafts-into-skills/02-infographic-ai-merge-flow.png)
 
 ## 重复的工作应该固化成 Skills
 
@@ -105,17 +101,17 @@ A 版本整体结构最好，但有几段翻译太生硬；B 版本某几段特�
 > 将其他稿子中有价值的内容或者基础稿子缺失的重要部分加入到基础稿
 > 对完成后的稿子润色
 
-参考输入（这个例子只有 2 份稿子，通常至少 2 份，也可能超过 2 份）：
-posts/2026-03-01/jenny-wen-design-process/draft1.md
-posts/2026-03-01/jenny-wen-design-process/draft2.md
+参考输入（这个例子只有 2 份稿子，通常至少 2 份，也可能超过 2 份）： posts/2026-03-01/jenny-wen-design-process/draft1.md posts/2026-03-01/jenny-wen-design-process/draft2.md
 
 Skill Creator 会根据你的描述生成一个完整的 Skill 文件，包括触发条件、输入格式、工作流程、输出规范。
 
-> 如果你没有 skill-creator，可以从这里安装：https://skills.sh/anthropics/skills/skill-creator
+> 如果你没有 skill-creator，可以从这里安装：[https://skills.sh/anthropics/skills/skill-creator](https://skills.sh/anthropics/skills/skill-creator)
 
 这种方式更快，适合你已经想清楚流程的情况。缺点是没有实际案例做参照，生成的 Skill 可能需要多跑几次才能调到满意。
 
 ## 两种方式怎么选
+
+![两种创建 Skill 的方式对比](https://s.baoyu.io/imgs/2026-03-04/ai-merge-drafts-into-skills/03-infographic-two-methods.png)
 
 如果你对流程还不太确定，或者这个任务你之前没做过，用方式一。先手动做一遍，摸清楚哪些步骤重要、哪些细节容易出错，再固化。
 
@@ -128,7 +124,7 @@ Skill Creator 会根据你的描述生成一个完整的 Skill 文件，包括�
 下面是我实际在用的多稿合并 Skill，供参考：
 
 ```
-<code>---
+---
 name: merge-drafts
 description: 多稿合并技能。将多份草稿合并为一份高质量文章。阅读所有稿子，选最佳稿为基础，融合其他稿子的亮点和缺失内容，最终润色输出。当用户要求"合并稿子"、"合稿"、"merge drafts"、"把这几篇合成一篇"、"综合这几份稿子"时使用此技能。
 ---
@@ -156,7 +152,6 @@ description: 多稿合并技能。将多份草稿合并为一份高质量文章�
 步骤五：润色。重点检查拼接痕迹、风格统一、重复内容、逻辑连贯。
 
 步骤六：输出合并报告，说明基础稿选择理由、各稿贡献了什么、主要修改了哪些内容。
-</code>
 ```
 
 这个 Skill 的 description 字段里列了多种触发方式，中英文都有。这样不管你说“合并这几篇稿子”还是“merge these drafts”，Claude 都知道该调用这个 Skill。
@@ -178,9 +173,3 @@ Skill 还可以引用其他 Skill。比如这个合并 Skill 引用了 writing-s
 Skill 文件本质上就是一个 Markdown 文档，包含 YAML 格式的元信息（名字和触发描述）和 Markdown 格式的正文指令。不需要写代码，会写清楚步骤就行。
 
 如果你想让 Skill 更强大，可以在里面引用其他 Skill、指定文件管理规则、添加自动执行的脚本。但起步阶段，一个清晰的工作流程描述就够了。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

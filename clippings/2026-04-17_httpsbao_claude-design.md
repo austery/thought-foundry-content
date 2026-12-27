@@ -34,19 +34,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-04-17
-
-# 设计圈的 Claude Code 时刻来了
-
 作者：
 
 宝玉
+
+![设计圈的 Claude Code 时刻来了](https://s.baoyu.io/imgs/2026-04-17/claude-design/cover.webp)
 
 Anthropic 今天发布了 Claude Design，第一时间体验了一下，震惊程度不亚于当年第一次用 Claude Code 写代码。借用 flypig 老师一句话：
 
@@ -62,23 +54,39 @@ Anthropic 今天发布了 Claude Design，第一时间体验了一下，震惊�
 
 给大家看一个完整案例，这是我大约 3 轮交互做出来的一个设计作品，不是简单的一个静态图片或者网页，里面的链接大部分可以点击交互。
 
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Image_2026-04-17_174144_668.webp)
+
 初始提示词很简陋：
 
-> 帮我设计一个 writing agent 的 Mac App
-> 支持多 workspace，可以看到 workspace 的文档（markdown、文本文档），可以对文档进行手动编辑，也可以调用 agent 编辑 markdown 文档
-> 也可以在聊天对话中创建/编辑文档
+> 帮我设计一个 writing agent 的 Mac App 支持多 workspace，可以看到 workspace 的文档（markdown、文本文档），可以对文档进行手动编辑，也可以调用 agent 编辑 markdown 文档 也可以在聊天对话中创建/编辑文档
 
 主要是我还没想好做成个啥样，期待着它帮我想想，所以说得比较模糊。
 
 然后它给了我一些问题让我选择，有单选有多选，还可以自己输入，或者让它自行决定。
 
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_12-57-14.webp)
+
 过了一会去看，它给了我 3 个方案让我选择，就像一个专业的设计师，先跟你确认清楚需求，然后给几个不同方向让你挑。
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_17-50-10.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_13-41-49.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_13-42-16.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_13-42-27.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_13-42-44.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_13-42-59.webp)
 
 每个结果都不是静态图片或者静态网页，都是可以点击交互的。
 
 看完我觉得方案 2 和方案 3 都不错，但都有问题，需要综合一下。于是给了一些修改意见，还把 Codex 的截图发给它参考，让它把方案 2 和方案 3 综合一下，再结合 Codex 的一些设计。
 
 它很快给了我一个新版本，基本上就是我想要但是描述不清楚的那种。 比如它把 Documents 和 Chat 用一个 Tab 分开，就是我喜欢的设计，比我预想的“一上一下”更好。
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_14-04-59.webp)
 
 整体设计我挺满意，也提不出更好的要求，接下来就是抠细节。文档编辑历史它没实现，我就让它补这块。
 
@@ -88,13 +96,23 @@ Anthropic 今天发布了 Claude Design，第一时间体验了一下，震惊�
 
 很快它就出了一版，但是打开一看，效果不行。
 
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Image_2026-04-17_180111_336.webp)
+
 我正准备提示它改，结果发现它自己检测出了布局问题，自己修复了。
 
 修复后的版本就很好看了，没有布局问题，甚至还能方便地选择任意两个版本比较变更。
 
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Image_2026-04-17_174151_004.webp)
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_18-09-23.webp)
+
 从左边的消息历史看，它有自动纠错机制。
 
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_18-02-29.webp)
+
 最终产出物是 React 代码和样式表。
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Snipaste_2026-04-17_19-00-54.webp)
 
 整个过程让我很意外的几件事：它会主动问需求、它会给多方案、它能理解多图混合参考、它能自检自纠、它输出的是可运行代码而不是静态稿。这套协作模式，和之前任何一个设计工具都不一样。
 
@@ -108,10 +126,11 @@ Anthropic 今天发布了 Claude Design，第一时间体验了一下，震惊�
 
 Ryan Mather 是 Anthropic 自己设计团队的人，一个人同时负责 7 个产品线。他今天发的推文里面说了一条很关键的话：
 
-> 不要用对待画布工具的方式来用 Claude Design。它是另一种动物，有自己的超能力。老实说它更像 Claude Code，而不是像画布式的设计工具。
-> https://x.com/Flomerboy/status/2045162328593670321
+> 不要用对待画布工具的方式来用 Claude Design。它是另一种动物，有自己的超能力。老实说它更像 Claude Code，而不是像画布式的设计工具。 [https://x.com/Flomerboy/status/2045162328593670321](https://x.com/Flomerboy/status/2045162328593670321)
 
 这句话是理解 Claude Design 的钥匙。
+
+![](https://s.baoyu.io/imgs/2026-04-17/claude-design/Image_20260417195258_7.webp)
 
 ## 和 Figma、Canva 们的根本不同
 
@@ -201,85 +220,15 @@ Claude Design 目前还是 research preview，有一些现实边界需要清楚�
 
 ### 价格与额度
 
-计划类型
-
-官方定位
-
-额度说明
-
-超额方式
-
-明确价格数字
-
-Pro
-
-轻量探索、一次性使用
-
-每 7 天重置的 weekly allowance
-
-可购买 extra usage
-
-allowance 具体数值未说明
-
-Max 5x
-
-PM / 工程师较规律产出 mockup
-
-每 7 天重置
-
-可购买 extra usage
-
-allowance 具体数值未说明
-
-Max 20x
-
-设计师、创意高频使用
-
-每 7 天重置
-
-可购买 extra usage
-
-allowance 具体数值未说明
-
-Team Standard
-
-一次性探索
-
-每个 provisioned user 各自拥有 weekly allowance
-
-管理员可购 extra usage
-
-allowance 具体数值未说明
-
-Team Premium
-
-设计/创意重度用户
-
-每个 provisioned user 各自拥有 weekly allowance
-
-管理员可购 extra usage
-
-allowance 具体数值未说明
-
-Enterprise 传统 seat-based Standard/Premium
-
-PM / 工程师 / 设计重度用户
-
-每用户独享 allowance
-
-管理员可购 extra usage
-
-allowance 具体数值未说明
-
-Enterprise usage-based
-
-走 API 合同计费
-
-不走 seat allowance；按标准 API 费率计
-
-直接计入组织 spend
-
-有一次性 credit，约覆盖 20 个典型 prompts，2026-07-17 到期
+| 计划类型 | 官方定位 | 额度说明 | 超额方式 | 明确价格数字 |
+| --- | --- | --- | --- | --- |
+| Pro | 轻量探索、一次性使用 | 每 7 天重置的 weekly allowance | 可购买 extra usage | allowance 具体数值未说明 |
+| Max 5x | PM / 工程师较规律产出 mockup | 每 7 天重置 | 可购买 extra usage | allowance 具体数值未说明 |
+| Max 20x | 设计师、创意高频使用 | 每 7 天重置 | 可购买 extra usage | allowance 具体数值未说明 |
+| Team Standard | 一次性探索 | 每个 provisioned user 各自拥有 weekly allowance | 管理员可购 extra usage | allowance 具体数值未说明 |
+| Team Premium | 设计/创意重度用户 | 每个 provisioned user 各自拥有 weekly allowance | 管理员可购 extra usage | allowance 具体数值未说明 |
+| Enterprise 传统 seat-based Standard/Premium | PM / 工程师 / 设计重度用户 | 每用户独享 allowance | 管理员可购 extra usage | allowance 具体数值未说明 |
+| Enterprise usage-based | 走 API 合同计费 | 不走 seat allowance；按标准 API 费率计 | 直接计入组织 spend | 有一次性 credit，约覆盖 20 个典型 prompts，2026-07-17 到期 |
 
 这张表基于 Anthropic 官方 Claude Design 定价文档整理；官方没有公开 weekly allowance 的具体数值，所以这些格子必须标记为“未说明”。
 
@@ -289,69 +238,11 @@ Enterprise usage-based
 
 Claude Design 当前唯一明确公开的底层模型是 Claude Opus 4.7。 官方没有说明用户是否可以在 Claude Design 中切换到 Sonnet 或 Haiku，因此这一项应视为未说明 / 大概率固定。与此同时，Anthropic 的模型总览页面给出了当前主力模型的对比，便于理解 Claude Design 选型背后的原因。
 
-模型
-
-Claude API ID
-
-价格
-
-上下文窗口
-
-最大同步输出
-
-视觉/多模态
-
-速度
-
-对 Claude Design 的关系
-
-Opus 4.7
-
-claude-opus-4-7
-
-$5 / 输入 MTok；$25 / 输出 MTok
-
-1M tokens
-
-128k
-
-文本 + 图像输入；高分辨率图像支持
-
-Moderate
-
-Claude Design 已确认采用
-
-Sonnet 4.6
-
-claude-sonnet-4-6
-
-$3 / 输入 MTok；$15 / 输出 MTok
-
-1M tokens
-
-64k
-
-文本 + 图像输入
-
-Fast
-
-可用于类 Claude Design 自建方案
-
-Haiku 4.5
-
-claude-haiku-4-5-20251001
-
-$1 / 输入 MTok；$5 / 输出 MTok
-
-200k tokens
-
-64k
-
-文本 + 图像输入
-
-Fastest
-
-适合轻量、低成本辅助任务
+| 模型 | Claude API ID | 价格 | 上下文窗口 | 最大同步输出 | 视觉/多模态 | 速度 | 对 Claude Design 的关系 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Opus 4.7 | claude-opus-4-7 | $5 / 输入 MTok；$25 / 输出 MTok | 1M tokens | 128k | 文本 + 图像输入；高分辨率图像支持 | Moderate | Claude Design 已确认采用 |
+| Sonnet 4.6 | claude-sonnet-4-6 | $3 / 输入 MTok；$15 / 输出 MTok | 1M tokens | 64k | 文本 + 图像输入 | Fast | 可用于类 Claude Design 自建方案 |
+| Haiku 4.5 | claude-haiku-4-5-20251001 | $1 / 输入 MTok；$5 / 输出 MTok | 200k tokens | 64k | 文本 + 图像输入 | Fastest | 适合轻量、低成本辅助任务 |
 
 上表数据由 Anthropic 模型总览汇总；其中“Claude Design 采用关系”来自 Claude Design 官方博客。
 
@@ -364,9 +255,3 @@ Claude Design 带来的冲击，不只是设计圈的一次效率升级，更像
 在这样一个时代里，真正被重新定义的不仅是我们的工作方式，还有我们对生产力和创造力的理解。AI 不会取代人类对美的判断、对品牌的洞察、对战略的规划，但它的到来却让每个人都有机会更加专注于这些最具价值的能力。
 
 也许几年后，我们会回头看今天的 Claude Design，就像今天我们看待第一次使用 Claude Code 那样，发现历史的分水岭就在不经意间发生了——而我们刚刚走进了那个全新的未来。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

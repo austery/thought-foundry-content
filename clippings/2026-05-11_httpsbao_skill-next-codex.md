@@ -28,27 +28,23 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-05-11
-
-# Codex 的野心，MCP 和 Skill 的下一步
-
 作者：
 
 宝玉
 
+![Codex 的野心，MCP 和 Skill 的下一步](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/cover.png)
+
 这段时间我在密集使用 Codex App、Cursor 等 Agent 应用，有件事越来越觉得有意思。
+
+![](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/00-codex.jpeg)
 
 去年大家争的是谁家模型更强，今年争的好像变成了谁家窗口右侧更好用。
 
 Codex、Claude 桌面版、Cursor 3.0、TRAE SOLO，这几家最顶尖的 Agent，在完全没有协商的情况下，几乎同时收敛到了同一个界面布局：左侧是项目和会话列表，中间是和 Agent 的对话，右侧是工作区，放着文件浏览、网页预览、文件变更审查这些功能。
 
 肯定不是相互之间的抄袭，更像是当前 Agent 交互的最优解。
+
+![Agent 应用的三栏收敛](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/01-infographic-three-column-agent.png)
 
 ## 为什么是三栏
 
@@ -65,6 +61,8 @@ Codex、Claude 桌面版、Cursor 3.0、TRAE SOLO，这几家最顶尖的 Agent�
 于是各家开始悄悄升级右侧工作区，让它从只能看文件编辑记录，变成了一个多功能区。Codex 在 4 月 16 日的大版本更新里，右侧工作区的改动幅度是所有功能里最大的。
 
 交互细节上各家略有差异。Codex 和 Cursor 用 Tab 切换，Claude 用浮动面板。我自己用下来觉得 Codex 最顺手，Claude 的浮动面板方案设计感有余、实用性不足，迟早要改。
+
+![右侧工作区的演进](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/02-flowchart-right-panel-evolution.png)
 
 ## Codex 的真正野心
 
@@ -96,6 +94,8 @@ Agent Skills 解决了“怎么做”的问题：Agent 学会了它没训练过�
 
 最合理的路，是插件机制。
 
+![Agent 能力拼图：还缺哪一块？](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/03-framework-capability-gap.png)
+
 ## 下一步：Agent 版 App Store
 
 把 Agent 做成平台，让社区来贡献插件，就像 VSCode 和 Chrome 那样。
@@ -112,11 +112,15 @@ Codex 现在已经有了一个非常原始的插件市场。从这里到成熟�
 
 想做这件事的不止 Codex 一家。Cursor 我能看到类似的影子。唯独 Claude Code 和 Cowork，目前没看到这个方向的产品迹象——也许他们不屑于做，也许只是还没走到这一步。
 
+![Agent 版 App Store](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/04-framework-agent-app-store.png)
+
 ## 留给中小团队的窗口
 
 如果 Codex 真的跑通了插件生态，对中小团队意味着什么？
 
 除了自己做一个垂直 Agent，还有另一条路：在 Codex 这样的平台上做插件。不用自己搭 Agent 调度层，不用解决 Token 接入，用户分发也靠平台。你只需要专注在那个“最后一公里”——帮用户把 Agent 生成的结果处理好、编辑好、用得顺手。
+
+![留给中小团队的窗口](https://s.baoyu.io/imgs/2026-05-11/skill-next-codex/05-comparison-small-team-window.png)
 
 这个窗口不会开太久。先进去的能拿到冷启动红利，晚进去的只剩存量竞争。
 
@@ -125,9 +129,3 @@ Codex 现在已经有了一个非常原始的插件市场。从这里到成熟�
 Codex 的野心摆在那里，“几乎任何任务”这个口号要真正兑现，插件机制是绕不过去的一步。如果 OpenAI 在这件事上继续犹豫，那才是真的失误。
 
 你觉得这个插件生态最后会是哪家先跑通？或者说你觉得有更适合 Agent 的产品表现形式？欢迎留言分享！
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

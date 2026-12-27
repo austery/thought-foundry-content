@@ -26,19 +26,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-03-28
-
-# 飞书 CLI 开源了，为什么 AI Agent 时代，大家都在做命令行工具？
-
 作者：
 
 宝玉
+
+![飞书 CLI 开源了，为什么 AI Agent 时代，大家都在做命令行工具？](https://s.baoyu.io/imgs/2026-03-29/lark-cli-ai-agents/cover.png)
 
 飞书刚开源了一个命令行工具 lark-cli，能让 AI Agent 直接操作飞书：发消息、查日历、写文档、建多维表格、发邮件、管任务。你跟 AI 说一句话，它自己去操作飞书完成任务。
 
@@ -51,8 +43,7 @@ CLI（Command Line Interface），就是你在电脑上打开一个黑底白字�
 比如你要查今天的日程，不用打开飞书 App 找日历，敲一行：
 
 ```
-<code>lark-cli calendar +agenda
-</code>
+lark-cli calendar +agenda
 ```
 
 日程就列出来了。
@@ -77,9 +68,8 @@ MCP 也是让 AI 操作外部服务的，但方式不同。 MCP 是提前把工�
 
 另一个区别是组合能力。CLI 可以靠管道和参数组合出没预设过的操作，比如：
 
-```
-<code class="language-bash">lark-cli calendar agenda --next-week | grep "张三" | wc -l
-</code>
+```bash
+lark-cli calendar agenda --next-week | grep "张三" | wc -l
 ```
 
 一行命令就能查出下周和张三有几个会。MCP 的每个能力都需要提前注册，要实现同样的效果，得单独定义一个新工具。
@@ -89,6 +79,8 @@ MCP 也是让 AI 操作外部服务的，但方式不同。 MCP 是提前把工�
 技能是给 Agent 看的说明书。 它不干活，但告诉 Agent 这个 CLI 有哪些命令、什么场景该用什么参数、出错了怎么处理。没有技能文件 Agent 也能用 CLI，靠 --help 自己摸索。有了技能文件，Agent 一上来就知道该怎么操作，成功率高得多。
 
 简单说：CLI 是手，MCP 是另一种手，技能是肌肉记忆。 飞书这次开源的项目，CLI 和技能一起提供。
+
+![CLI vs MCP vs 技能 - 三种 AI Agent 接口对比](https://s.baoyu.io/imgs/2026-03-29/01-comparison-cli-mcp-skills.png)
 
 ## 怎么给 AI 写好一个 CLI
 
@@ -106,23 +98,29 @@ MCP 也是让 AI 操作外部服务的，但方式不同。 MCP 是提前把工�
 
 不管你是设计 CLI 的人还是用 CLI 的人，记住这条：让 Agent 动手之前，先让它 dry run 一遍。
 
+![AI 友好 CLI 四大设计原则](https://s.baoyu.io/imgs/2026-03-29/02-infographic-cli-design-principles.png)
+
 ## 装完之后，你动嘴，Agent 动手
 
 装完之后用起来就是：你说一句话，Agent 去操作飞书把事情办了。
 
 你开完会，跟 AI 说“把刚才会议里提到的所有待办都提出来，该发文档的发文档，该建任务的建任务”。AI 读会议纪要，拆解出待办事项，然后逐条执行：用 lark-cli doc create 在飞书里建文档，用 lark-cli task create 建任务并指派给对应的人，用 lark-cli im send 把结果通知到群里。整个过程你只说了一句话，Agent 在终端里跑了一串命令。而且因为有 dry-run，你可以让它先预览一遍要建哪些任务、发给谁，确认没问题再真正执行。
 
+![AI Agent 操作飞书工作流](https://s.baoyu.io/imgs/2026-03-29/03-flowchart-agent-workflow.png)
+
 你要约一个五人跨时区的会，跟 AI 说“帮我看看下周大家什么时候有空”。AI 去查每个人的日历和时区，推荐几个时间段，你选一个，会就建好了。
 
 你甚至可以让 AI 在飞书文档里直接帮你写初稿，你在文档里留评论提意见，AI 读完评论自己改。整个协作过程不用离开飞书。
 
-安装也简单，npm install -g @larksuite/cli 装 CLI，npx skills add https://github.com/larksuite/cli -y -g 装技能文件。你甚至不用自己记这两步，把项目地址 https://github.com/larksuite/cli 发给 Agent，让它自己安装、自己学会怎么用。
+安装也简单，npm install -g @larksuite/cli 装 CLI，npx skills add https://github.com/larksuite/cli -y -g 装技能文件。你甚至不用自己记这两步，把项目地址 [https://github.com/larksuite/cli](https://github.com/larksuite/cli) 发给 Agent，让它自己安装、自己学会怎么用。
 
 ## CLI 的回归
 
 过去四十年，计算机的界面进化方向一直是从 CLI 到 GUI，从文字到图标，从键盘到触屏，对人越来越友好。
 
 AI Agent 时代，方向反过来了，软件的用户变成了 AI Agent。CLI 这个为文字世界设计的接口，恰好是 AI 最顺手的工具。
+
+![CLI 的回归 - AI 时代的方向反转](https://s.baoyu.io/imgs/2026-03-29/04-scene-cli-comeback.png)
 
 既然 Agent 成了软件新的用户增长点，那么像飞书提供 CLI 也不稀奇，与其等着社区来写 MCP 适配层，不如直接做一个 AI 原生的 CLI，完全开源，无需注册审批，让所有 AI Agent 都能接入。
 
@@ -133,9 +131,3 @@ AI Agent 时代，方向反过来了，软件的用户变成了 AI Agent。CLI �
 但换个角度想，当年我们把公司的钱从保险柜搬到网银，把合同从纸质搬到电子签，也都是一步步摸索出来的。CLI 和 dry-run，可能就是这个过程里的第一步。
 
 而飞书做这件事，其实有一个别人不太容易复制的优势：它本身在企业协作领域已经足够成熟，消息、文档、日历、审批、多维表格、任务，这些能力都是现成的。现在把这些能力通过 AI 原生的 CLI 全部开放出来，大概率会成为国内对 AI Agent 最开放、最友好的企业级接入入口。这件事的价值不止是多一个工具，更像是真正在为 Agent 时代搭建企业级基础设施，把权限、审计、组织能力开放给整个生态，对行业落地 AI Agent 会是很关键的一步。
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme

@@ -36,19 +36,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-21
-
-# OpenAI 应用 CTO 和 Codex 负责人：AI 正在重塑构建软件的方式
-
 作者：
 
 宝玉
+
+![OpenAI 应用 CTO 和 Codex 负责人：AI 正在重塑构建软件的方式](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/cover.png)
 
 OpenAI 应用 CTO 和 Codex 工程负责人，在 The Pragmatic Summit 上聊了 OpenAI 内部工程师的真实工作状态。Codex 不再只是写代码的工具，已经进化成了“队友”。工程师合上笔记本去开会，回来发现活已经干完了。设计师写的代码比六个月前的工程师还多。一个 PM 靠 Codex 把自己变成了 50 倍效率的项目经理。
 
@@ -70,19 +62,21 @@ Codex 能在夜间自主运行 QA 测试、独立训练模型并写 PDF 报告�
 
 6 个月内预计再提速一个数量级，多 Agent 协作网络将可实现“24 小时从零重建一个浏览器”
 
+![](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/ytcover.webp)
+
 ## 【1】Codex 已经不是工具，是队友
 
 Gergely 开场直接问 VJ：OpenAI 内部正在发生什么？
 
 VJ 说，过去 6 个月他亲眼看到了一条清晰的演进路线：Codex 从工具，变成功能扩展，再变成 Agent（智能体），现在已经是队友了。
 
-> “I fully expect engineers to name their agents now and call themselves as their teammates.”
-> （我完全预期工程师们会给自己的 Agent 起名字，把它们当作自己的队友。）
+![Codex 演进路径：从工具到队友的四个阶段](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/01-infographic-codex-evolution.png)
+
+> “I fully expect engineers to name their agents now and call themselves as their teammates.” （我完全预期工程师们会给自己的 Agent 起名字，把它们当作自己的队友。）
 
 他补充了一些内部数据：OpenAI 有使用排行榜，一些工程师每周消耗的 token 达到数千亿级别。而且这不是一个 Agent 在工作。就在上周，团队内部上线了一个叫 Codex Boxes 的功能，可以在服务器端预留开发环境，工程师在自己的笔记本上编排任务指令，然后把笔记本合上去开会，回来时所有工作已经并行完成了。
 
-> “People shut down their laptop, go to a meeting, come back and then all of the work has been done.”
-> （人们合上笔记本，去开个会，回来时所有工作都已经做完了。）
+> “People shut down their laptop, go to a meeting, come back and then all of the work has been done.” （人们合上笔记本，去开个会，回来时所有工作都已经做完了。）
 
 VJ 认为这种工作方式会在几个月内成为行业常态。
 
@@ -98,12 +92,13 @@ Tibo 说团队几乎每周都在重新发明自己的工作方式。核心方法
 
 他讲了一个有趣的细节：最近有人想加入 Codex 团队，在面试时问了一个问题。
 
-> “How much compute am I going to get to build products at OpenAI?”
-> （在 OpenAI 做产品，你们能给我多少算力？）
+> “How much compute am I going to get to build products at OpenAI?” （在 OpenAI 做产品，你们能给我多少算力？）
 
 Tibo 说自己愣了一下。过去这种问题只有训练大模型的研究员才会问。现在工程师也开始关注**“人均算力配额”**了。
 
 这个变化说明了什么？Tibo 认为，如果你有好品味、好想法、懂得怎么做软件，现在的杠杆率是前所未有的。
+
+![瓶颈转移链：从代码生成到需求理解](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/02-infographic-bottleneck-shift.png)
 
 放到整个 OpenAI 来看，VJ 补充说，产品直觉仍然是核心。他自己也在用 Codex 写代码，但发现很多时候瓶颈不在于代码本身，而在于想象“产品应该长什么样”。这部分依然需要人类来做——除非将来我们开始为 Agent 而非人类构建软件。
 
@@ -121,14 +116,15 @@ Tibo 提到了几个变化。
 
 第二个更让人意外：角色边界模糊了。
 
-> “Our designers are shipping more code than engineers were shipping six months ago.”
-> （我们的设计师现在产出的代码，比六个月前工程师的产出还多。）
+> “Our designers are shipping more code than engineers were shipping six months ago.” （我们的设计师现在产出的代码，比六个月前工程师的产出还多。）
 
 这是因为模型的代码质量已经好到可以直接合并。
 
 VJ 补充了一个小场景：Codex 团队做视频处理，经常需要用 ffmpeg（一个功能强大但命令参数极其复杂的视频处理工具）。没人记得住那些命令行参数，现在直接告诉 Codex“我要做什么”，它就生成正确的命令并执行。
 
 VJ 还指出了一个更大的图景：瓶颈转移是连锁反应。你解决了编码问题，每个工程师的代码产出就翻了五倍。代码多了，代码审查就成了新瓶颈。审查解决了，集成和部署（CI/CD，持续集成/持续部署）又会成为瓶颈。团队需要不断去解决下一层问题。
+
+![三大新工程实践：并行探索、角色融合、夜间自动测试](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/03-infographic-new-practices.png)
 
 Gergely 接着问了一个他觉得”像科幻”的实践：通宵运行。
 
@@ -138,8 +134,7 @@ Codex 团队搭建了完整的环境和技能配置，让 Codex 在夜间自主�
 
 然后 Tibo 提到团队里一位负责训练模型的研究员的感受，让他自己都觉得“既兴奋又有点沮丧”：
 
-> “Every time I think I'm more capable than Codex, I figure out I'm wrong and I just didn't prompt it right.”
-> （每次我以为自己比 Codex 强，最后都发现是我错了，只是提示词没写对。）
+> “Every time I think I'm more capable than Codex, I figure out I'm wrong and I just didn't prompt it right.” （每次我以为自己比 Codex 强，最后都发现是我错了，只是提示词没写对。）
 
 这位研究员发现 Codex 已经能够独立训练一个模型，训练完成后还会写一份 PDF 报告，包含自己的发现和洞察。团队拿到报告后找出最有价值的方向，再把新任务输入 Codex 继续迭代。
 
@@ -147,8 +142,7 @@ Codex 团队搭建了完整的环境和技能配置，让 Codex 在夜间自主�
 
 Gergely 还提到另一个实践：Codex 团队每周开数据分析会时，会当场启动 Codex 线程。Tibo 描述了具体流程：会议开始时，大家提出仪表盘上没有现成答案的问题。数据分析师马上启动 Codex 线程，让它在后台处理。20 分钟后答案就出来了，会议最后 10 分钟讨论结果。一场会议同时处理 5-6 个问题。
 
-> “It's like having little consultants working for us in the background.”
-> （就像有一群小顾问在后台帮你干活。）
+> “It's like having little consultants working for us in the background.” （就像有一群小顾问在后台帮你干活。）
 
 线上事故响应也是一样。Codex 帮忙诊断问题所在、找到最快的恢复路径，信息收集和问题定位的速度明显提升。
 
@@ -162,10 +156,11 @@ Tibo 从组织角度补充了他的做法：Codex 团队是极度扁平化的，
 
 新人入职的第一个工具就是 Codex 本身。用它问问题、浏览代码库、了解同事在做什么、接收日报。而负责入职培训的人，恰恰是最近才刚入职的人——因为他们对”怎么上手”的记忆最新鲜。
 
+![AI 原生一代：1:33 扁平管理与 Codex 入职流程](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/04-infographic-ai-native-generation.png)
+
 Tibo 提到了一个具体的人：一个叫 Ahmed 的应届生，6 个月前加入团队，表现非常出色。
 
-> “My brain is probably already in decline... this person Ahmed's brain is just absolute peak.”
-> （我的大脑估计已经开始走下坡路了……Ahmed 的大脑正值巅峰。）
+> “My brain is probably already in decline... this person Ahmed's brain is just absolute peak.” （我的大脑估计已经开始走下坡路了……Ahmed 的大脑正值巅峰。）
 
 这句自嘲背后是一个观察：新人没有需要覆盖的旧习惯，精力和学习速度都是优势。
 
@@ -187,6 +182,8 @@ Gergely 接了一句：我入行的时候，周围的开发者说“用 IntelliS
 
 VJ 笑着说，对，再往前还有人说不写汇编就不是真正的工程师，然后是 C++，然后是 JavaScript。每一层抽象提升时，都有人质疑。
 
+![25 年抽象层演进：每一代都被质疑"不是真工程师"](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/05-infographic-abstraction-timeline.png)
+
 他的结论是：这些都不重要。重要的是你有扎实的基础，有产品直觉，能够在技术栈上上下下地解决问题。这些能力不会过时。
 
 ## 【6】一个 PM 用 Codex 把自己变成了 50 倍效率的项目经理
@@ -201,8 +198,9 @@ Tibo 补充了内部的知识分享机制：Slack 里的 Codex 频道和“hot t
 
 答案是 Codex 本身。Tibo 描述了他最近一次 bug bash（集中找 bug 的活动）的流程：一个小时内大家走查即将发布的功能并提交反馈，结束后 Alexander 让 Codex 汇总反馈、输出到 Notion 文档，再让 Codex 把问题拆分成 bug 报告和功能改进请求、录入 Linear（项目管理工具）、分配给对应的工程师，之后还用 Codex 跟进每个人的进展。
 
-> “He's becoming like a 10x, like 50x program manager just by leveraging AI.”
-> （他通过 AI 把自己变成了 10 倍、50 倍效率的项目经理。）
+> “He's becoming like a 10x, like 50x program manager just by leveraging AI.” （他通过 AI 把自己变成了 10 倍、50 倍效率的项目经理。）
+
+![1 PM × Codex = 50x：AI 驱动的项目管理工作流](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/06-infographic-50x-pm.png)
 
 > 【注】 Alexander Embiricos 是 Codex 的产品负责人（Product Lead），此前曾创办过面向工程师的结对编程产品，在加入 OpenAI 之前在 AI 辅助开发领域有多年经验。
 
@@ -215,6 +213,8 @@ Gergely 先做了一个重要的前提说明：OpenAI 内部所有人都有无�
 VJ 说，成本是 OpenAI 持续在思考的问题。一方面是持续让模型更强更便宜。另一方面，他认为思维方式需要转变：想象你有一个 24 小时工作的队友，你可以给它分配 Linear 任务或 Jira 任务，完全期望它能独立完成。那么问题就变成了**“你愿意为这个队友付多少钱”**，而不是“用了多少 token”。如果按每个工程师配备四五个 AI 队友来衡量生产力，成本就更容易算清楚了。
 
 Tibo 从另一个角度补充：要看 AI 替代了什么成本。比如过去需要 15 个工程师花时间筛查整个功能 backlog（待办列表），找出哪些可以轻松实现，现在这件事几乎免费。虽然不是每个公司都能提供无限推理资源，但过早限制推理用量是一个风险。他的建议是：至少给公司里最优秀的人提供充足的推理资源。
+
+![Token 思维转变：从"用了多少"到"队友值多少"](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/07-infographic-token-mindset.png)
 
 ## 【8】未来预测：6 个月内再快 10 倍，代码将被抽象化
 
@@ -230,10 +230,11 @@ VJ 从历史角度做了补充：软件的抽象层级一直在提升，让我�
 
 Tibo 最后加了一个近期预测：年内就会出现个人助理层。你不再需要监控一百两百个独立的小 Agent，而是有一个总控的个人助理，它代表所有后台 Agent 的工作，你只需要和这一个助理对话。
 
+![6 个月后的世界：速度×10、多 Agent 网络、代码抽象化](https://s.baoyu.io/imgs/2026-02-21/the-pragmatic-summit-inside-openai/08-infographic-future-predictions.png)
+
 VJ 对整体变化速度做了一个判断：他在行业里 25 年，经历过互联网泡沫、Y2K、移动革命、社交网络革命。这一次完全不同。
 
-> “I don't think I've ever seen anything like this. Some of these charts don't make sense.”
-> （我觉得我从来没有见过这样的事情。有些增长曲线根本说不通。）
+> “I don't think I've ever seen anything like this. Some of these charts don't make sense.” （我觉得我从来没有见过这样的事情。有些增长曲线根本说不通。）
 
 规模更大，速度更快。
 
@@ -255,10 +256,4 @@ AI 原生的新一代工程师，长远来看到底是更强还是基础更薄�
 
 这些问题没有人能给出确定答案，但这场对话至少让我们看到了变化正在发生的速度和方向。
 
-完整访谈视频：https://www.youtube.com/watch?v=Bo6Gtq3nMXc
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=Bo6Gtq3nMXc](https://www.youtube.com/watch?v=Bo6Gtq3nMXc)

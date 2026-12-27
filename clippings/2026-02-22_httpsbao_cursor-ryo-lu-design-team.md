@@ -33,19 +33,11 @@ draft: true
 status: evergreen
 ---
 
-宝玉的分享
-
-Menu
-
-See all posts
-
-Published on 2026-02-22
-
-# Cursor 设计负责人：只会画按钮的设计师，有麻烦了
-
 作者：
 
 宝玉
+
+![Cursor 设计负责人：只会画按钮的设计师，有麻烦了](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/cover.png)
 
 Ryo Lu 是 Cursor 的设计负责人（Head of Design）。在加入 Cursor 之前，他是 Notion 的创始设计师之一，更早还在 Stripe 和 Asana 做过产品设计。在 Andrej Karpathy 造出“vibe coding”（凭感觉编程）这个词之前，Ryo 就在用 AI 辅助设计和编码了。
 
@@ -53,7 +45,9 @@ Ryo Lu 是 Cursor 的设计负责人（Head of Design）。在加入 Cursor 之�
 
 这期访谈覆盖了几个话题：Cursor 的 4 人设计团队如何工作；用 Cursor 构建 Cursor 的递归飞轮；Agent 时代人类在什么层面与软件交互；为什么传统设计师的定义正在失效；以及 Cursor 作为一个产品到底想变成什么。
 
-访谈来自 Soleio 主持的新节目 First of Kind 第二季第二集，2026 年 2 月 18 日发布。完整视频：https://www.youtube.com/watch?v=ZZFewJceMbY
+访谈来自 Soleio 主持的新节目 First of Kind 第二季第二集，2026 年 2 月 18 日发布。完整视频：[https://www.youtube.com/watch?v=ZZFewJceMbY](https://www.youtube.com/watch?v=ZZFewJceMbY)
+
+![](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/ytcover.jpg)
 
 要点速览：
 
@@ -77,10 +71,11 @@ Ryo 说，Cursor 设计团队目前 4 个人，包括他自己，两人做产品
 
 Ryo 的日常工作不是传统意义上的”出设计稿”，而是收拢大家各自构建的成果，清理冗余，统一概念，让系统保持整体性。他说这更混乱，”但这让它更有趣”。
 
+![Cursor 4 人设计团队工作模式](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/01-infographic-design-team.png)
+
 具体来说，他一方面要超前思考，基于大家今天在做的事和现有系统，判断应该往哪走。另一方面也在探索新想法，有些离经叛道，有些更接近现实。大量代码被合并进去，有时候两个人在各自做的东西其实是同一个概念，他的工作就是发现这种重叠，让他们对话，或者发现某个功能其实已经有了，只需要做得更好，或者干脆砍掉。
 
-> “I help people break down the problem, see — ah, this piece and this piece is the same. Maybe you should talk to this guy because he's working on that.”
-> （我帮大家拆解问题，发现这一块和那一块其实是同一个东西。也许你该去找那个人聊聊，因为他在做同样的事。）
+> “I help people break down the problem, see — ah, this piece and this piece is the same. Maybe you should talk to this guy because he's working on that.” （我帮大家拆解问题，发现这一块和那一块其实是同一个东西。也许你该去找那个人聊聊，因为他在做同样的事。）
 
 Soleio 追问：你是不是在试图保持系统每一层抽象的整洁？Ryo 说是的，从用户感知的视觉层，到底层的数据模型，到系统如何扩展，到核心理念是什么，这些层全都连在一起。
 
@@ -94,8 +89,9 @@ Ryo 描述了 Cursor 的人才画像：通才型超级个人贡献者（IC），
 
 他接着批评了传统的工作模式：每个角色在自己的小世界里，用各自的语言和工具。PM 写需求文档、组织会议、把东西发出去。设计师做 mock，把别人的概念翻译成像素。工程师接到拆好的小工单（ticket），执行完就完了，但他们本来应该有机会想想怎么让架构更好，也应该有一些乐趣。
 
-> “So all of these people are so disjoint, they all use separate tools, they all talk differently — what the fuck are we doing?”
-> （这些人完全割裂，各用各的工具，各说各的语言，我们到底在搞什么？）
+> “So all of these people are so disjoint, they all use separate tools, they all talk differently — what the fuck are we doing?” （这些人完全割裂，各用各的工具，各说各的语言，我们到底在搞什么？）
+
+![传统割裂模式 vs Cursor 统一构建者模式](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/02-comparison-work-modes.png)
 
 他认为正确的方式是：大家都是软件构建者，有些人擅长文字，有些人擅长像素，有些人擅长写代码。把这些人放到一起，给他们一个大的、有点模糊的问题，传统科技公司可能觉得不可能完成的那种，然后给他们自主权，事情就会发生。
 
@@ -113,8 +109,9 @@ Cursor 的创始人们本身就是热爱编程和做工具的软件工程师。�
 
 这种使用 - 构建循环的关键在于：他们用使用中观察到的一切不满来改进工具，不断循环。工具变好了，人也变强了，能做更多的事，反过来又改进工具。
 
-> “The tool gets better, you also get better. It's like a self-improving loop. Once the agent is able to do this by themselves it will be even faster.”
-> （工具变好，你也变好。这是一个自我改进的循环。一旦 Agent 能自己完成这个循环，速度会更快。）
+> “The tool gets better, you also get better. It's like a self-improving loop. Once the agent is able to do this by themselves it will be even faster.” （工具变好，你也变好。这是一个自我改进的循环。一旦 Agent 能自己完成这个循环，速度会更快。）
+
+![用 Cursor 构建 Cursor 的自我改进循环](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/03-flowchart-self-improving-loop.png)
 
 ## 【4】最好的程序员也只能同时管 4 个 Agent
 
@@ -124,8 +121,9 @@ Ryo 认为人类将在抽象层级上不断跃升。他快速回溯了一遍路�
 
 但我们依然受限于人类处理信息的能力。一次只能看一个聊天线程。
 
-> “the most crazy people I know, the best programmers, they can maybe only do like four agents max at once”
-> （我认识的最厉害的那些程序员，最多大概能同时管 4 个 Agent）
+> “the most crazy people I know, the best programmers, they can maybe only do like four agents max at once” （我认识的最厉害的那些程序员，最多大概能同时管 4 个 Agent）
+
+![人机交互抽象层级跃升](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/04-framework-abstraction-levels.png)
 
 随着 Agent 变得更自主、有更多上下文和工具、可能更清楚你想要什么，你可以捕捉自己的完整意图和计划，Agent 去执行，但人类自己成了瓶颈。你怎么帮助用户不是同时和 15 个 Agent 聊天或逐一审查它们的变更？
 
@@ -139,6 +137,8 @@ Soleio 追问：这种跃升是否会打开同心圆式的新用户群？Ryo 说
 
 Ryo 回应说，AI 出现之前，他的工作主要是想”部件是什么、怎么组装”。如果你在概念层面审视软件，里面通常没有那么多东西。TikTok 就是自动循环的视频信息流，用户做的事只有一个：划到下一个。Notion 就是块（blocks）、页面（pages）、数据库（databases）。核心集合越简单，组合出来的复杂度越高。
 
+![核心构建块越简单，组合复杂度越高](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/05-infographic-building-blocks.png)
+
 传统的产品做法是：找到你的用户群 → 发现 20 个问题 → 决定聚焦 1 个问题 → 围绕这一个问题构建所有概念。Ryo 认为这样做不可扩展，也不够灵活。
 
 AI 改变了游戏规则。因为模型本身是通用的，它读过全世界的公开信息和 GitHub 上的所有代码。那么工具也应该是通用的，能适配用户的思维方式和偏好的输入方式。设计师用图片和 2D 空间思考，PM 用文字规格描述约束，程序员用代码原型试想法。
@@ -149,8 +149,7 @@ Soleio 总结说，Cursor 正在成为一种“通用语言”（lingua franca�
 
 被问到这个统一基底是什么时，Ryo 的回答很明确：是代码。但关键不是让所有人去学编程。
 
-> “How do I kind of keep my habits, keep my strength, all the years of Figma-ing that I've done — like don't throw those away — but with this new thing you can be like a hundred times more productive.”
-> （怎么保留我的习惯、我的优势、这些年做 Figma 积累的一切，别把这些扔掉，但用这个新东西，你的生产力可以提升一百倍。）
+> “How do I kind of keep my habits, keep my strength, all the years of Figma-ing that I've done — like don't throw those away — but with this new thing you can be like a hundred times more productive.” （怎么保留我的习惯、我的优势、这些年做 Figma 积累的一切，别把这些扔掉，但用这个新东西，你的生产力可以提升一百倍。）
 
 Agent 覆盖你不擅长的部分，或者你刚开始学的部分。你不需要学一套全新的东西，你需要的是用你已有的方式和它对接。
 
@@ -164,12 +163,13 @@ Ryo 解释了原因。Cursor 基于 VS Code 开发（业内常开的玩笑是“
 
 所以他构建了一个更简单的环境来让想法涌现。Baby Cursor 看起来和 Cursor 一模一样，但可能在某些部分更接近他的理想状态。它感觉很真实，但实际上不是真正的产品。
 
+![Baby Cursor：从原型到产品的新路径](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/06-infographic-baby-cursor.png)
+
 他发现这不只是 Cursor 在做的事。他和 Ramp、Notion 的人交流过，他们也在为设计师构建类似的小型原型环境，让设计师在里面随便玩，不用管代码是不是要合并到生产环境、包在什么功能开关里。
 
 Soleio 问：这是不是像建筑师做建筑模型？Ryo 说完全一样。但有一个关键区别：建筑模型不能变成真正的建筑，而软件原型有可能变成真正的产品。他们还没做到这一步，但他预感这可能是一种新的构建方式，从微缩版开始，把原型作为输入转化为真正的产品。
 
-> “You realize all of these things are actually the same thing.”
-> （你会发现这些东西其实全是同一件事。）
+> “You realize all of these things are actually the same thing.” （你会发现这些东西其实全是同一件事。）
 
 【注：VS Code 是微软开发的免费代码编辑器，全球使用量最大。Cursor 基于 VS Code 开源版开发，增加了 AI 辅助编码功能。fork 指基于已有开源项目的代码进行独立开发。】
 
@@ -177,8 +177,9 @@ Soleio 问：这是不是像建筑师做建筑模型？Ryo 说完全一样。但
 
 Soleio 说，回顾历史，早期做软件的人不会觉得自己“只是设计师”或“只是程序员”，他们做整件事。那在新范式下，设计师的形态会变成什么？他话说到一半，Ryo 就接过来了。
 
-> “If you're a designer who thinks designing is just drawing buttons and inputs and making mocks and maybe like building design systems, you're like a little fucked.”
-> （如果你觉得设计就是画按钮、画输入框、做 mock、搭设计系统，你早晚得出局。）
+> “If you're a designer who thinks designing is just drawing buttons and inputs and making mocks and maybe like building design systems, you're like a little fucked.” （如果你觉得设计就是画按钮、画输入框、做 mock、搭设计系统，你早晚得出局。）
+
+![设计师角色进化：旧定义 vs 新范式](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/07-comparison-designer-evolution.png)
 
 他补充说，今天的模型已经在实现层面解决了很多问题，图像模型也能产出不错的 mock。那设计师还剩什么？
 
@@ -212,20 +213,19 @@ Ryo 认为其他工具有一个共同问题：太有主见了（too opinionated�
 
 Cursor 不一样。Ryo 说他想把 Cursor 塑造成一种不强制你用特定方式做事的工具。如果你已经找到了自己的方式，可以继续用；如果还没找到，可以在这里找到。
 
-> “I don't want a tool to be stuck as a code editor because it's no longer”
-> （我不想让工具被困在代码编辑器这个定义里，因为它已经不止是代码编辑器了）
+![Cursor 通用构建平台：多种输入方式汇聚到统一 Agent 层](https://s.baoyu.io/imgs/2026-02-21/cursor-ryo-lu-design-team/08-framework-universal-platform.png)
+
+> “I don't want a tool to be stuck as a code editor because it's no longer” （我不想让工具被困在代码编辑器这个定义里，因为它已经不止是代码编辑器了）
 
 Soleio 说，这次对话之前他从没把 Cursor 想成一个“藏在 VS Code 壳子里的灵魂”，一个正在从里面生长出来的东西。但现在他觉得 Cursor 的本质是“我们说的'接近底层'（stay close to the metal）时试图靠近的那个底层”。它不需要符合某一套人体工学，它可以去到用户所在的地方。
 
 Ryo 说这是贯穿他工作的一个主题。
 
-> “I don't want to force people to change. I want them to figure themselves out.”
-> （我不想强迫人们改变。我想让他们找到自己的方式。）
+> “I don't want to force people to change. I want them to figure themselves out.” （我不想强迫人们改变。我想让他们找到自己的方式。）
 
 他说他在中国、加拿大和美国都生活过，看到人们的行为方式各不相同但也有共性。每个人都有独特的看世界和表达自己的方式。他认为从 AI 那里获取最好结果的方式，是让你能用自己的方式表达自己，不被迫学另一种语言，不被迫遵循别人设定的“这是做事的方法”。
 
-> “The way changes and it's unique to you.”
-> （方法在变，而且它对每个人来说都是独特的。）
+> “The way changes and it's unique to you.” （方法在变，而且它对每个人来说都是独特的。）
 
 ## 【10】未来通往哪里
 
@@ -243,10 +243,4 @@ Ryo 只说了一个词：“Software。”
 
 三是 Baby Cursor 和原型环境。软件原型可以直接变成产品，这个愿景如果实现，会从根本上改变软件的开发流程。Ryo 说“还没解决”，但他显然认为方向是对的。
 
-完整访谈视频：https://www.youtube.com/watch?v=ZZFewJceMbY
-
-See all posts
-
-Built by 宝玉.  RSS . 本站原创内容，独家授权赛博禅心公众号发布。
-
-Toggle theme
+完整访谈视频：[https://www.youtube.com/watch?v=ZZFewJceMbY](https://www.youtube.com/watch?v=ZZFewJceMbY)
