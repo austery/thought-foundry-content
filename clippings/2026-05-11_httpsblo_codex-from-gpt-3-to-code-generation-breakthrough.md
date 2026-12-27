@@ -28,40 +28,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Codex 的诞生：从GPT-3到代码生成的突破
-
-论文学习
-
-·
-
-2026年5月11日
-
-·
-
-10 次阅读
-
-·
-
-约 15 分钟
-
 在 Copilot 上线的两个月前，OpenAI 发表了一篇论文，描述了他们是怎么把 GPT-3 这个"读过很多文章的模型"改造成"读过 54 万个代码仓库的模型"的。
 
 这个模型叫 Codex。
@@ -71,6 +37,8 @@ AI资讯
 这篇文章就是那篇论文的解读。
 
 ## GPT-3 为什么考了 0 分
+
+![信息图：代码评估体系对比 - BLEU 与 HumanEval](https://blog.qiaomu.ai/api/images/image/2026/05/ai-07HlDHr7tU-gpt-3-0-1.-bleu-vs-2.-humaneval-3.-gpt-3-0-v.webp)
 
 在讲 Codex 之前，要先说一个问题：怎么评估一个 AI 能不能"写代码"？
 
@@ -87,6 +55,8 @@ AI资讯
 同一个功能可以有无数种正确写法：你可以用 for 循环，也可以用列表推导式，还可以调用内置函数，它们都是对的，但和参考答案的重叠率可能差很远。
 
 OpenAI 的论文用一个实验直接证明了这个问题，图里可以看得很清楚：
+
+![图8：BLEU分数分布对比](https://blog.qiaomu.ai/api/images/image/2026/05/841a49894c358013-figure8_bleu_score_probability.png)
 
 对于同一道题，Codex 生成的正确答案和错误答案，BLEU 分数的分布几乎重叠在一起，根本分不清哪个是对的。
 
@@ -109,6 +79,8 @@ AI 写的代码拿去实际跑一跑，能过就是能过，不能过就是不�
 就算是 GPT-J（当时另一个强大的开源模型），正确率也只有 11.6%。
 
 而 Codex-12B，一次尝试的通过率是 28.8%。
+
+![图2：HumanEval三道示例题](https://blog.qiaomu.ai/api/images/image/2026/05/903c0a6dc2f3f03f-figure2_three_example_problems.png)
 
 图里展示了三道难度不同的题目。
 
@@ -140,6 +112,8 @@ OpenAI 的做法是：拿 2020 年 5 月 GitHub 上所有的公开代码库，�
 
 在测试损失上，Codex 遵循了和 GPT-3 一样的规律，模型越大，损失越低，呈现出漂亮的幂律关系：
 
+![图4：测试损失与模型大小的关系](https://blog.qiaomu.ai/api/images/image/2026/05/665e4449619ad6ae-figure4_model_cross_entropy.png)
+
 ## 一个反直觉的发现
 
 论文里让我觉得最有意思的，是关于"反复采样"的实验。
@@ -166,13 +140,19 @@ Codex-12B 的 pass@1 是 28.8%，但 pass@100 是多少？
 
 对于 pass@100，最优温度是 0.8（输出多样，只要有一个对就好）。
 
+![图5：pass@k与采样次数的关系](https://blog.qiaomu.ai/api/images/image/2026/05/0b8d28a98681bcfe-figure5_in_the_top.png)
+
 上图清楚地展示了温度对不同 k 值的影响。
 
 采样次数越多，越需要高温度来保证多样性。
 
+![图6：最优温度下pass@k与模型大小的关系](https://blog.qiaomu.ai/api/images/image/2026/05/b178958b34e0fa50-figure6_using_the_optimal.png)
+
 用最优温度后，pass@1 和 pass@100 随模型大小的缩放，在对数坐标上都表现出清晰的 sigmoid 曲线：模型越大，性能越好，且增长趋势有规律可循。
 
 再看看在不同采样数量下，怎么从多个候选答案里挑最好的那个：
+
+![图7：多样本选择策略对比](https://blog.qiaomu.ai/api/images/image/2026/05/b037f6393892ba56-figure7_model_performance_in.png)
 
 红线是用平均 log 概率排名（最好的无监督选择策略），蓝线是理想中的"先知"（知道哪个能过测试），中间的橙线是用反向翻译评分。
 
@@ -180,47 +160,14 @@ Codex-12B 的 pass@1 是 28.8%，但 pass@100 是多少？
 
 如果把各个模型的 pass@1 和 pass@100 放在一张表里对比：
 
-模型
-
-pass@1
-
-pass@100
-
-GPT-Neo 2.7B
-
-6.4%
-
--
-
-GPT-J 6B
-
-11.6%
-
-27.7%
-
-TabNine（商业产品）
-
-2.6%
-
-7.6%
-
-Codex-300M
-
-13.2%
-
--
-
-Codex-12B
-
-28.8%
-
-~70%
-
-Codex-S-12B
-
-37.7%
-
-77.5%
+| 模型 | pass@1 | pass@100 |
+| --- | --- | --- |
+| GPT-Neo 2.7B | 6.4% | - |
+| GPT-J 6B | 11.6% | 27.7% |
+| TabNine（商业产品） | 2.6% | 7.6% |
+| Codex-300M | 13.2% | - |
+| Codex-12B | 28.8% | ~70% |
+| Codex-S-12B | 37.7% | 77.5% |
 
 你可以回好奇，最后一行的 Codex-S 是什么？好像结果中最好。
 
@@ -250,9 +197,13 @@ OpenAI 的解法是：专门收集"正确实现的独立函数"来做监督微�
 
 最优温度上，Codex-S 整体比 Codex 要高一些：
 
+![图9：最优采样温度与样本数量的关系](https://blog.qiaomu.ai/api/images/image/2026/05/426e839282a43036-figure9_optimal_sampling_temperatures.png)
+
 这个现象可以理解为：Codex-S 捕捉的分布更窄（因为只训练了"正确的独立函数"），所以需要更高的温度来保证采样多样性，否则 100 次采样可能会过于相似。
 
 最终结果：
+
+![图10：Codex-S与Codex的全面对比](https://blog.qiaomu.ai/api/images/image/2026/05/832526af744ebd4f-figure10_comparing_codex_s.png)
 
 Codex-S 在 pass@1 上平均比 Codex 高 6.5 个百分点，在 pass@100 上平均高 15.1 个百分点。
 
@@ -273,6 +224,8 @@ Codex-S 在 pass@1 上平均比 Codex 高 6.5 个百分点，在 pass@100 上平
 研究者设计了一组合成测试题：用 13 种基本操作（比如"把字符串转成小写"、"去掉每隔一个的字符"）链接成一个任务，看 Codex 能不能完成。
 
 结果是，随着链条变长，通过率指数级下降：
+
+![图11：链式操作数量对通过率的影响](https://blog.qiaomu.ai/api/images/image/2026/05/539d350eea29e71f-figure11_pass_rates_of.png)
 
 每增加一个操作，通过率大约降低 2 到 3 倍。
 
@@ -316,6 +269,8 @@ Codex 生成的代码，表面上可能看起来没问题，但实际上做的�
 
 如果用户的提示词里有细微的 bug，Codex 不会帮你改掉，而是会"跟着" bug 继续写，生成一段从错误出发的实现：
 
+![图12：小模型对提示词中bug的响应](https://blog.qiaomu.ai/api/images/image/2026/05/920252ade1761d2f-figure12_when_the_prompt.png) ![图14：大模型对提示词中bug的响应](https://blog.qiaomu.ai/api/images/image/2026/05/a24d110414ef694c-figure14_when_the_prompt.png)
+
 两张图分别展示了小模型和大模型的情况。
 
 更大的模型其实知道应该怎么写对，但当提示词里有错误时，它选择了"跟着错"，而不是"帮你纠正"。
@@ -325,6 +280,8 @@ Codex 生成的代码，表面上可能看起来没问题，但实际上做的�
 还有一个最直观的风险，是安全漏洞代码。
 
 研究者发现，如果让 Codex 实现加密相关的功能，它会大概率生成使用已知弱算法的代码，甚至是硬编码密钥的代码：
+
+![图15：Codex生成的明显不安全的加密代码](https://blog.qiaomu.ai/api/images/image/2026/05/feca91bda8a5e36c-figure15_clearly_insecure_encryption.png)
 
 图里展示的加密密钥，是 Codex 直接生成的，任何有安全常识的人看一眼就知道这不能用。
 
@@ -352,10 +309,6 @@ Codex 靠的是把 GitHub 上所有人的代码压缩进参数里。
 
 但那是 2021 年，Codex 参数量只有 12B 的时候。现在呢？
 
-> 论文原文：Evaluating Large Language Models Trained on CodearXiv：https://arxiv.org/abs/2107.03374作者：Mark Chen, Jerry Tworek, Heewoo Jun et al.（OpenAI, 2021）
-
-© 2026
-
-·
-
-向阳乔木
+> 论文原文：Evaluating Large Language Models Trained on Code
+> arXiv：[https://arxiv.org/abs/2107.03374](https://arxiv.org/abs/2107.03374)
+> 作者：Mark Chen, Jerry Tworek, Heewoo Jun et al.（OpenAI, 2021）

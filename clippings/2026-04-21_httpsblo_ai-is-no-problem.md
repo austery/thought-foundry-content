@@ -28,45 +28,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI没问题，我担心的是我们自己
-
-健脑房
-
-·
-
-2026年4月21日
-
-·
-
-325 次阅读
-
-·
-
-约 15 分钟
-
 最近读到一篇文章，作者是天体物理学家 Minas Karamanis。
 
 原文地址：
 
-> https://ergosphere.blog/posts/the-machines-are-fine/
+> [https://ergosphere.blog/posts/the-machines-are-fine/](https://ergosphere.blog/posts/the-machines-are-fine/)
 
 ## 先从一个思想实验开始
 
@@ -378,10 +344,4 @@ Bob 会很好。他会有一份不错的简历，大概也会有工作。
 
 我担心的是我们自己。
 
-参考文献：D. W. Hogg，《我们为什么做天体物理学？》，arXiv:2602.10181，2026 年 2 月。N. B. Hogg，《找到稳定点，拔出螺栓》，2026 年 2 月，nataliebhogg.com。M. Schwartz，《氛围物理学：AI 研究生》，Anthropic 科学博客，2026 年 3 月，anthropic.com/research/vibe-physics。
-
-© 2026
-
-·
-
-向阳乔木
+参考文献：D. W. Hogg，《我们为什么做天体物理学？》，arXiv:2602.10181，2026 年 2 月。N. B. Hogg，《找到稳定点，拔出螺栓》，2026 年 2 月，[nataliebhogg.com](http://nataliebhogg.com/)。M. Schwartz，《氛围物理学：AI 研究生》，Anthropic 科学博客，2026 年 3 月，anthropic.com/research/vibe-physics。

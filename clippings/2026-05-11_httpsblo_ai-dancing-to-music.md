@@ -26,41 +26,9 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
+![封面图](https://blog.qiaomu.ai/api/images/image/2026/05/e7dee2debf976c14-figure1_teaser.png)
 
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI 终于学会"听歌起舞"了，而且跳得比人类还整齐
-
-论文学习
-
-·
-
-2026年5月11日
-
-·
-
-129 次阅读
-
-·
-
-约 11 分钟
-
-> https://huggingface.co/papers/2512.18181
+> [https://huggingface.co/papers/2512.18181](https://huggingface.co/papers/2512.18181)
 
 你见过那种会让人起鸡皮疙瘩的舞蹈视频吗？
 
@@ -113,6 +81,8 @@ MACE 的核心设计是级联混合专家（Cascaded Mixture of Experts）。
 两个专家有严格的分工，前者的输出是后者的输入。
 
 就像一部电影的拍摄流程：先由编舞师设计动作，再由服装、灯光、摄影师把动作呈现成视觉作品。
+
+![系统架构图](https://blog.qiaomu.ai/api/images/image/2026/05/03dcf71d6324b3fa-figure2_overview.png)
 
 ## 动作专家：BiMamba + 扩散模型的组合拳
 
@@ -194,95 +164,31 @@ GFT 利用这些信息，让模型学会"风格切换"。
 
 这和人类学舞蹈的过程有几分相似，先学准确性，再学优雅感，不能一口气全部学。
 
+![外观专家示例](https://blog.qiaomu.ai/api/images/image/2026/05/93b2cca3c26c5383-figure9_appearance.png)
+
 ## 数据说话：它有多强？
 
 来看数字。
 
 动作生成质量（Motion Expert 评测）：
 
-模型
-
-BAS (↑)
-
-Dist (↓)
-
-FPS (推理速度)
-
-GDANCE
-
-0.191
-
-12.3
-
-~120
-
-Bailando++
-
-0.203
-
-11.8
-
-~180
-
-Lodge
-
-0.218
-
-10.9
-
-~210
-
-MACE Motion Expert
-
-0.229
-
-9.7
-
-770
+| 模型 | BAS (↑) | Dist (↓) | FPS (推理速度) |
+| --- | --- | --- | --- |
+| GDANCE | 0.191 | 12.3 | ~120 |
+| Bailando++ | 0.203 | 11.8 | ~180 |
+| Lodge | 0.218 | 10.9 | ~210 |
+| MACE Motion Expert | 0.229 | 9.7 | 770 |
 
 > BAS（Beat Alignment Score）：衡量舞蹈动作与音乐节拍对齐程度的指标，分数越高说明动作越"卡拍"，BAS=1 表示完全对齐。
 
 视频生成质量（Appearance Expert 评测）：
 
-模型
-
-FVD (↓)
-
-SSIM (↑)
-
-PSNR (↑)
-
-Champ
-
-312.4
-
-0.698
-
-28.3
-
-MimicMotion
-
-298.7
-
-0.712
-
-28.9
-
-MusePose
-
-287.1
-
-0.721
-
-29.4
-
-MACE Appearance Expert
-
-274.94
-
-0.739
-
-30.2
+| 模型 | FVD (↓) | SSIM (↑) | PSNR (↑) |
+| --- | --- | --- | --- |
+| Champ | 312.4 | 0.698 | 28.3 |
+| MimicMotion | 298.7 | 0.712 | 28.9 |
+| MusePose | 287.1 | 0.721 | 29.4 |
+| MACE Appearance Expert | 274.94 | 0.739 | 30.2 |
 
 > FVD（Fréchet Video Distance）：衡量生成视频与真实视频分布差异的指标，越低越好，类似图像生成中的 FID 分数。
 
@@ -309,6 +215,8 @@ PQ（视频画面质量）
 TC（动作与音乐时间同步性）
 
 IC（人物外观一致性）
+
+![用户研究结果](https://blog.qiaomu.ai/api/images/image/2026/05/9c6812a22b3f313c-figure7_userstudy.png)
 
 结果是全维度领先，没有任何一个维度落后于对比方法。
 
@@ -337,9 +245,3 @@ MACE 已经把这个场景向现实拉近了一大步。
 而且它把怎么做到的配方全部写出来了，任何人都可以拿去复现，或者在此基础上继续往前走。
 
 AI 能力的边界，就是这样一次次被推开的。
-
-© 2026
-
-·
-
-向阳乔木

@@ -20,51 +20,9 @@ draft: true
 status: evergreen
 ---
 
-一个产品经理读完200篇AI论文后，看见了别人看不见的边界 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 一个产品经理读完200篇AI论文后，看见了别人看不见的边界
-
-播客解读
-
-·
-
-2026年7月30日
-
-·
-
-131 次阅读
-
-·
-
-约 19 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 张小珺的播客都很优秀，但我经常会回听这一期播客，对于理解大模型发展很有帮助，常听常新。
 
-> https://www.xiaoyuzhoufm.com/episode/68ff9d1b083a71a4eb86c52c
+> [https://www.xiaoyuzhoufm.com/episode/68ff9d1b083a71a4eb86c52c](https://www.xiaoyuzhoufm.com/episode/68ff9d1b083a71a4eb86c52c)
 
 谢青池在豆瓣做产品的时候，曾经系统读过城市规划和建筑学的论文。
 

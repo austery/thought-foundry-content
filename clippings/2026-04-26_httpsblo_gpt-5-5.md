@@ -37,39 +37,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# GPT-5.5发布：AI终于不用你盯着干活了
-
-AI资讯
-
-·
-
-2026年4月26日
-
-·
-
-165 次阅读
-
-·
-
-约 17 分钟
+![GPT5.5](https://blog.qiaomu.ai/api/images/image/2026/04/ai-71o50UqKu8-gpt5.5.jpg)
 
 OpenAI 在 4 月 23 日发布了 GPT-5.5，4 月 24 日 API 正式开放。
 
@@ -77,7 +45,7 @@ OpenAI 在 4 月 23 日发布了 GPT-5.5，4 月 24 日 API 正式开放。
 
 但这次读完OpenAI的博客原文，有几个地方值得认真拆开来说。
 
-> https://openai.com/index/introducing-gpt-5-5/
+> [https://openai.com/index/introducing-gpt-5-5/](https://openai.com/index/introducing-gpt-5-5/)
 
 ## 它到底想解决什么
 
@@ -101,6 +69,8 @@ OpenAI 把这类能力叫做 Agentic，中文可以理解为"自主行动能力"
 
 ## 跑分数据，先看这几个关键的
 
+![CleanShot 2026-04-26 at 21.59.01@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/b06e3fc32c75accf-cleanshot-2026-04-26-at-21.59.01-2x.webp)
+
 这张表对比了 GPT-5.5、GPT-5.4、GPT-5.5 Pro、GPT-5.4 Pro、Claude Opus 4.7 和 Gemini 3.1 Pro 六个模型。
 
 几个重点数字：
@@ -117,13 +87,17 @@ BrowseComp（测试模型在网上深度搜索和研究的能力）：GPT-5.5 Pr
 
 ## 代码能力：不只是"写代码更快"
 
+![CleanShot 2026-04-26 at 22.02.36@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/535a8fdc30e8ca8b-cleanshot-2026-04-26-at-22.02.36-2x.webp)
+
 这两张图有个很有意思的地方：GPT-5.5 的点在右上角（得分更高），但横轴的位置（token 消耗）并没有比 GPT-5.4 多，甚至更少。
 
 更聪明，同时更省。 这在大模型里不常见，通常能力越强，消耗越大。
 
 Expert-SWE 是 OpenAI 内部的评测基准，专门测那种"长周期编程任务"，每道题的人类预计完成时间中位数是 20 小时。GPT-5.5 在这个测试上同样超过了 GPT-5.4。
 
-> 视频地址：https://openai.com/index/introducing-gpt-5-5/?video=1185606271
+> 视频地址：[https://openai.com/index/introducing-gpt-5-5/?video=1185606271](https://openai.com/index/introducing-gpt-5-5/?video=1185606271)
+
+![CleanShot 2026-04-26 at 22.04.05@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/0b51a935052ca617-cleanshot-2026-04-26-at-22.04.05-2x.webp)
 
 演示里，有一个是从一张截图出发，让模型用 WebGL 和 Vite（两个前端开发工具）实现一个阿尔忒弥斯二号任务的 3D 轨道可视化 app，用的是 NASA 真实数据，还要支持交互操作和真实的轨道力学。
 
@@ -153,13 +127,19 @@ Cursor 的联合创始人 Michael Truell 也给出了具体描述：GPT-5.5 比 
 
 ## 知识工作：从"回答问题"到"帮你干活"
 
+![CleanShot 2026-04-26 at 22.06.20@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/c8e559c14779d036-cleanshot-2026-04-26-at-22.06.20-2x.png)
+
 GDPval 这个测试很有意思，它不是考数学或者写代码，而是测模型在 44 种真实职业里完成知识工作的能力，比如财务分析、法律文件、市场研究。
 
 GPT-5.5 以 84.9% 的胜率领先，Gemini 3.1 Pro 只有 67.3%，差距相当大。
 
+![CleanShot 2026-04-26 at 22.07.10@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/07458363dbaa6a1a-cleanshot-2026-04-26-at-22.07.10-2x.png)
+
 OSWorld-Verified 测的是模型能不能真正"用电脑"，不是在对话框里聊天，而是看屏幕、点击、输入、在不同软件之间切换。
 
 GPT-5.5 达到 78.7%，接近 Claude Opus 4.7 的 78.0%。
+
+![CleanShot 2026-04-26 at 22.07.53@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ac4868e0899083f7-cleanshot-2026-04-26-at-22.07.53-2x.png)
 
 Tau2-bench Telecom 测的是复杂客服工作流，GPT-5.5 达到 98.0%，GPT-5.4 是 92.8%。
 
@@ -177,11 +157,15 @@ Go-to-Market 团队有人用它自动生成每周业务报告，每周省了 5 �
 
 ## 科研能力：这个方向有点超出预期
 
+![CleanShot 2026-04-26 at 22.09.26@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/38dbc986a8289641-cleanshot-2026-04-26-at-22.09.26-2x.png)
+
 GeneBench 是一个专门测多阶段科学数据分析的基准，聚焦遗传学和定量生物学。
 
 这类任务的特点是：数据可能有错误或歧义，模型要自己判断，还要正确使用现代统计方法，而且很多题目对应的是科学专家需要花好几天的项目。
 
 GPT-5.5 在这里的提升幅度比其他测试更明显：从 GPT-5.4 的 19.0% 跳到了 25.0%，Pro 版更是到了 33.2%。
+
+![CleanShot 2026-04-26 at 22.10.08@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/7dd1aefd8853cb3b-cleanshot-2026-04-26-at-22.10.08-2x.png)
 
 BixBench 是围绕真实生物信息学和数据分析设计的基准（生物信息学，Bioinformatics，是用计算机方法分析生物数据的学科，比如基因序列分析）。
 
@@ -210,6 +194,8 @@ Lean 是一个数学形式化验证工具，可以用计算机严格检验数学
 他说这些工作，他的团队做可能要几个月。
 
 数学助理教授 Bartosz Naskręcki 用 GPT-5.5 在 Codex 里，从一个提示词出发，11 分钟内构建了一个代数几何 app，可以可视化两个二次曲面的交线，并把结果转换成 Weierstrass 模型（一种椭圆曲线的标准形式，在数论研究里很常用）。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/79cc92a26f9684a5-image.webp)
 
 他后来还扩展了 app，加入了更稳定的奇点可视化和精确系数输出，可以直接用于后续研究。
 
@@ -241,6 +227,8 @@ Codex 分析了几周的生产流量数据，写出了自定义的启发式算�
 
 也就是说，模型帮助优化了运行自己的基础设施。 这个递归关系有点微妙，但非常真实。
 
+![CleanShot 2026-04-26 at 22.13.29@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/e34b48c7622ab659-cleanshot-2026-04-26-at-22.13.29-2x.png)
+
 Artificial Analysis 的智能指数是由外部机构跑的 10 个评测的加权平均，包括编程、科学、推理等多个维度。
 
 GPT-5.5 在这张图上的位置：智能指数最高，同时 token 成本处于中等水平，也就是 OpenAI 说的"顶级智能，一半的成本"。
@@ -253,7 +241,11 @@ OpenAI 把 GPT-5.5 的生物化学和网络安全能力都评定为 High（高�
 
 这是他们内部 Preparedness Framework（准备框架，用来评估模型潜在风险等级的体系）里的分级。
 
+![CleanShot 2026-04-26 at 22.14.50@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/4ea7fd50138e8831-cleanshot-2026-04-26-at-22.14.50-2x.png)
+
 CyberGym 测的是模型在网络安全任务上的能力：GPT-5.5 是 81.8%，GPT-5.4 是 79.0%，Claude Opus 4.7 是 73.1%。
+
+![CleanShot 2026-04-26 at 22.15.29@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/b3b5dfa0e0304535-cleanshot-2026-04-26-at-22.15.29-2x.png)
 
 CTF（Capture the Flag） 是网络安全领域的一种竞赛形式，参赛者需要找到系统漏洞、获取隐藏的"Flag"字符串。
 
@@ -271,13 +263,15 @@ OpenAI 的应对策略分三层：
 
 负责保护关键基础设施的组织可以申请访问 GPT-5.4-Cyber（专门的网络安全版本），但需要满足严格的安全要求。
 
-申请地址是 chatgpt.com/cyber。
+申请地址是 [chatgpt.com/cyber](https://chatgpt.com/cyber)。
 
 第三层，和政府合作。
 
 探索如何用 AI 支持负责保护关键基础设施的政府机构，包括数字系统、电网、供水系统等。
 
 ## 长上下文能力：这个提升幅度很惊人
+
+![CleanShot 2026-04-26 at 22.17.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/915eafcf4e7e7237-cleanshot-2026-04-26-at-22.17.18-2x.webp)
 
 MRCR（Multi-Round Conversation Retrieval） 测的是模型在超长对话里找到正确信息的能力。
 
@@ -292,6 +286,8 @@ Graphwalks 测的是在超长图结构数据里做推理（比如找路径、找
 在 1M token 的场景下，GPT-5.5 的 BFS（广度优先搜索）得分是 45.4%，GPT-5.4 只有 9.4%。
 
 ## 抽象推理：ARC-AGI-2 的数字很有意思
+
+![CleanShot 2026-04-26 at 22.18.30@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/32b80104e0c110ac-cleanshot-2026-04-26-at-22.18.30-2x.webp)
 
 ARC-AGI 是一个专门测试抽象推理和模式识别的基准，被认为是衡量"类人推理能力"的重要指标。
 
@@ -317,45 +313,12 @@ Fast 模式：速度快 1.5 倍，价格是 2.5 倍
 
 API（开发者接口）：
 
-版本
-
-输入价格
-
-输出价格
-
-上下文窗口
-
-gpt-5.5
-
-$5 / 百万 token
-
-$30 / 百万 token
-
-1M token
-
-gpt-5.5-pro
-
-$30 / 百万 token
-
-$180 / 百万 token
-
-1M token
-
-Batch / Flex 模式
-
-半价
-
-半价
-
-同上
-
-优先处理模式
-
-2.5 倍
-
-2.5 倍
-
-同上
+| 版本 | 输入价格 | 输出价格 | 上下文窗口 |
+| --- | --- | --- | --- |
+| gpt-5.5 | $5 / 百万 token | $30 / 百万 token | 1M token |
+| gpt-5.5-pro | $30 / 百万 token | $180 / 百万 token | 1M token |
+| Batch / Flex 模式 | 半价 | 半价 | 同上 |
+| 优先处理模式 | 2.5 倍 | 2.5 倍 | 同上 |
 
 OpenAI 特别说明：虽然 GPT-5.5 比 GPT-5.4 贵，但因为完成同样任务用的 token 更少，实际总成本对大多数用户来说不会增加太多，在 Codex 里甚至可能更省。
 
@@ -374,9 +337,3 @@ OpenAI 特别说明：虽然 GPT-5.5 比 GPT-5.4 贵，但因为完成同样任�
 这两件事之间的距离，比看起来要大得多。
 
 能不能真的做到，还需要时间验证。但方向已经很清楚了。
-
-© 2026
-
-·
-
-向阳乔木

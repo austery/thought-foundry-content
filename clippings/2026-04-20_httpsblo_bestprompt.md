@@ -26,40 +26,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 论文证实：用最常见最自然的Prompt，才能解锁大模型真正实力
-
-论文学习
-
-·
-
-2026年4月20日
-
-·
-
-834 次阅读
-
-·
-
-约 11 分钟
-
 有一个问题，做AI研究的人其实很少认真想过：
 
 同样一句话，换个说法，大模型的表现会差多少？
@@ -90,11 +56,14 @@ AI资讯
 
 举个具体例子，下面两句话意思完全一样：
 
-> 高频版本（常见表达）： Two songs from the movie received nominations for best original song. Lionsgate studio received 26 nominations — more than any other studio.低频版本（生僻表达）： Two musical selections from the cinematic production were granted nods for the honor of best original track. Lionsgate production house secured 26 nominations — surpassing all other studios.
+> 高频版本（常见表达）： Two songs from the movie received nominations for best original song. Lionsgate studio received 26 nominations — more than any other studio.
+> 低频版本（生僻表达）： Two musical selections from the cinematic production were granted nods for the honor of best original track. Lionsgate production house secured 26 nominations — surpassing all other studios.
 
 第二句用了"cinematic production"、"granted nods"、"original track"、"surpassing"这些相对少见的表达。
 
 人读起来觉得更"文雅"，但大模型处理起来，效果反而更差。
+
+![CleanShot 2026-04-20 at 22.10.58@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/f131e5d0de892d8f-cleanshot-2026-04-20-at-22.10.58-2x.webp)
 
 ## 为什么会这样
 
@@ -130,39 +99,17 @@ AI资讯
 
 最终覆盖了四类任务：数学推理、机器翻译、常识推理、工具调用。
 
+![CleanShot 2026-04-20 at 22.12.59@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/bed544a87db817e8-cleanshot-2026-04-20-at-22.12.59-2x.png)
+
 数学推理任务：
 
-模型
+![CleanShot 2026-04-20 at 22.13.44@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/249e8e60523d4891-cleanshot-2026-04-20-at-22.13.44-2x.png)
 
-低频版本准确率
-
-高频版本准确率
-
-提升幅度
-
-DeepSeek-V3
-
-63.55%
-
-71.54%
-
-+7.99%
-
-GPT-4o-mini
-
-60.70%
-
-68.70%
-
-+8.00%
-
-LLaMA3.3-70B
-
-80.49%
-
-88.75%
-
-+8.26%
+| 模型 | 低频版本准确率 | 高频版本准确率 | 提升幅度 |
+| --- | --- | --- | --- |
+| DeepSeek-V3 | 63.55% | 71.54% | +7.99% |
+| GPT-4o-mini | 60.70% | 68.70% | +8.00% |
+| LLaMA3.3-70B | 80.49% | 88.75% | +8.26% |
 
 三个模型，提升幅度都在8个百分点左右。
 
@@ -174,11 +121,15 @@ LLaMA3.3-70B
 
 常识推理和工具调用任务：
 
+![CleanShot 2026-04-20 at 22.17.39@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/228c7bd694bf0532-cleanshot-2026-04-20-at-22.17.39-2x.png) ![CleanShot 2026-04-20 at 22.17.03@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/4aea025860c0aaba-cleanshot-2026-04-20-at-22.17.03-2x.png)
+
 两个任务上，所有模型全部提升，结论一致。
 
 机器翻译任务：
 
 这是实验规模最大的部分，覆盖100种语言。
+
+![CleanShot 2026-04-20 at 22.18.31@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/3f5c009ce4f6d33f-cleanshot-2026-04-20-at-22.18.31-2x.webp)
 
 这里简单解释一下三个评分标准：
 
@@ -187,6 +138,8 @@ BLEU：机器翻译最常用的自动评分，通过比较翻译结果和参考�
 chrF：字符级别的评分，对阿拉伯语、芬兰语这类形态复杂的语言更友好
 
 COMET：用神经网络来评估翻译质量，更接近人类的判断
+
+![CleanShot 2026-04-20 at 22.19.33@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/630cd88818e43e21-cleanshot-2026-04-20-at-22.19.33-2x.png)
 
 结果非常清晰：DeepSeek-V3使用高频表达后，100种语言里有99种BLEU分数提升，其中63种提升超过1分，31种超过3分，12种超过5分。
 
@@ -200,29 +153,13 @@ COMET：用神经网络来评估翻译质量，更接近人类的判断
 
 研究团队还评估了大模型在数学推理时的思维链质量，也就是模型一步步推导的过程，而不只是最终答案。
 
-评分标准
+![CleanShot 2026-04-20 at 22.20.27@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/3a220815c6671ebb-cleanshot-2026-04-20-at-22.20.27-2x.png)
 
-低频输入
-
-高频输入
-
-chrF（文字相似度）
-
-18.82
-
-32.87
-
-ROUGE（内容覆盖度）
-
-0.175
-
-0.310
-
-BERTScore（语义相似度）
-
-0.492
-
-0.838
+| 评分标准 | 低频输入 | 高频输入 |
+| --- | --- | --- |
+| chrF（文字相似度） | 18.82 | 32.87 |
+| ROUGE（内容覆盖度） | 0.175 | 0.310 |
+| BERTScore（语义相似度） | 0.492 | 0.838 |
 
 三个指标全部大幅提升。
 
@@ -256,7 +193,11 @@ BERTScore（语义相似度）
 
 模型生成的文本，天然反映了它的训练数据分布。
 
+![CleanShot 2026-04-20 at 22.22.08@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/a3026fc4a55ac3e3-cleanshot-2026-04-20-at-22.22.08-2x.png)
+
 实验结果：加入TFD之后，在COMET指标上，DeepSeek-V3和GPT-4o-mini都达到了100%的语言对有提升。
+
+![CleanShot 2026-04-20 at 22.22.47@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/0e3437b55a570317-cleanshot-2026-04-20-at-22.22.47-2x.png)
 
 用于蒸馏的数据量越多，提升越明显，这进一步验证了TFD的有效性。
 
@@ -269,6 +210,8 @@ BERTScore（语义相似度）
 低频表达更多样、更复杂，先学这些，模型的泛化能力更强；再学高频的常见表达，模型就能在稳固的基础上进一步提升。
 
 这里解释一下微调（Fine-tuning）：大模型训练完之后，用特定任务的数据再训练一遍，让它在某个具体任务上表现更好，这个过程叫微调。
+
+![CleanShot 2026-04-20 at 22.24.16@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/a4f4a24e279568bb-cleanshot-2026-04-20-at-22.24.16-2x.webp)
 
 微调实验有三个关键发现：
 
@@ -284,9 +227,13 @@ BERTScore（语义相似度）
 
 在所有测试的语言和指标上，"高频数据加上CTFT排序"都拿到了最好的成绩。在pag_Latn（邦阿西楠语）上，BLEU从3.78提升到4.91，提升了将近30%。
 
+![CleanShot 2026-04-20 at 22.25.35@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/bbc7d61828630f86-cleanshot-2026-04-20-at-22.25.35-2x.webp)
+
 值得一提的是，微调和prompt两个方向的提升可以叠加，一起用效果更好。
 
 ## 翻译案例：直观感受差距
+
+![CleanShot 2026-04-20 at 22.26.57@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/224463ecbb83701e-cleanshot-2026-04-20-at-22.26.57-2x.webp)
 
 论文附录里有具体的翻译案例。
 
@@ -335,9 +282,3 @@ BERTScore（语义相似度）
 模型的能力，和它见过什么，密不可分。
 
 而你怎么跟它说话，决定了你能调用出它多少能力。
-
-© 2026
-
-·
-
-向阳乔木

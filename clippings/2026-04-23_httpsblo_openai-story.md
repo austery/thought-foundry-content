@@ -31,41 +31,9 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# OpenAI联创亲述：Sam Altman被开除的那个周五晚上
-
-AI资讯
-
-·
-
-2026年4月23日
-
-·
-
-620 次阅读
-
-·
-
-约 13 分钟
-
 OpenAI 联合创始人Greg Brockman访谈，讲述Sam Altman被Fire的故事。
+
+<https://www.youtube.com/watch?v=6JoUcQ1qmAc>
 
 NotebookLM解读生成文章如下：
 
@@ -169,29 +137,10 @@ Brockman 的反驳很犀利：
 
 OpenAI 的两步训练法正是基于这个逻辑：
 
-阶段
-
-方法
-
-数据性质
-
-目的
-
-第一步
-
-无监督学习
-
-静态、观察性
-
-背景知识和语义理解
-
-第二步
-
-强化学习
-
-主动、自生成
-
-从行动和观察中学习
+| 阶段 | 方法 | 数据性质 | 目的 |
+| --- | --- | --- | --- |
+| 第一步 | 无监督学习 | 静态、观察性 | 背景知识和语义理解 |
+| 第二步 | 强化学习 | 主动、自生成 | 从行动和观察中学习 |
 
 第一步让模型"读懂世界"，第二步让模型"在世界中行动"。
 
@@ -399,10 +348,6 @@ AGI 不是未来。它已经在这里了。
 
 参考资料：
 
-Greg Brockman 访谈视频：https://www.youtube.com/watch?v=6JoUcQ1qmAc
+Greg Brockman 访谈视频：[https://www.youtube.com/watch?v=6JoUcQ1qmAc](https://www.youtube.com/watch?v=6JoUcQ1qmAc)
 
-© 2026
-
-·
-
-向阳乔木
+![根据核心内容，生成专业简洁、有艺术感的封面](https://blog.qiaomu.ai/api/images/image/2026/04/ai-1pTkDYj7NN-image.webp)

@@ -24,41 +24,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 如何让 Claude 拥有完美记忆
-
-AI教程
-
-·
-
-2026年4月29日
-
-·
-
-596 次阅读
-
-·
-
-约 12 分钟
-
-> 原文链接： How to Give Claude Perfect Memory (complete guide)
+> 原文链接： [How to Give Claude Perfect Memory (complete guide)](https://x.com/aiedge_/status/2046966170868486512?utm_source=superhuman&utm_medium=referral&utm_campaign=deepseek-s-v4-challenges-opus-4-7-and-gpt-5-4)
 
 说实话，Claude 默认的记忆功能基本没什么用。
 
@@ -110,9 +76,13 @@ AI教程
 
 这里保持基础就好，你的角色和基本偏好，我们很快会深入构建更具体的系统。
 
+![Claude 记忆设置页面](https://blog.qiaomu.ai/api/images/image/2026/04/30b81b124d8afa65-hf-uyapauaa5zii.png)
+
 ### 2. 填写项目说明
 
 如果你使用 Claude 项目功能（你应该用），就需要填写项目说明字段。
+
+![Claude 项目说明设置](https://blog.qiaomu.ai/api/images/image/2026/04/c1182e0e79b3061d-hf-vlusagaaekal.png)
 
 我的建议：
 
@@ -123,16 +93,16 @@ AI教程
 这是列表中最简单的记忆技巧。在对话中，直接告诉 Claude 你希望它记住什么。
 
 ```
-<code>"记住我永远不要 [x]"
+"记住我永远不要 [x]"
 "记住我的角色是 [x]"
 "用 [x] 更新你的记忆"
-"记住我更喜欢 400 字以内的回复"</code>
+"记住我更喜欢 400 字以内的回复"
 ```
 
 Claude 会立即把这些存储到记忆中。你也可以让它忘记东西：
 
 ```
-<code>"忘记我提到的 [x]"</code>
+"忘记我提到的 [x]"
 ```
 
 ### 4. 记忆导入和导出
@@ -144,12 +114,14 @@ Claude 会立即把这些存储到记忆中。你也可以让它忘记东西：
 方案 a） 你可以告诉 ChatGPT 你要换平台，让它生成一个记忆导出文档：
 
 ```
-<code>"我要把这个项目切换到 Claude，给我一个总结文档……"</code>
+"我要把这个项目切换到 Claude，给我一个总结文档……"
 ```
 
 方案 b） 你可以使用 Claude 的导入/导出功能
 
 在设置 → 记忆中，你可以从其他大语言模型导入完整数据。
+
+![Claude 记忆导入导出功能](https://blog.qiaomu.ai/api/images/image/2026/04/424eb799d617b545-hf-wmmibeaaudu5.png)
 
 这四个快速调整对 90% 以上的人来说已经足够。
 
@@ -171,25 +143,33 @@ Claude 会立即把这些存储到记忆中。你也可以让它忘记东西：
 
 在桌面新建一个文件夹，命名为 "Claude 主文件夹"，在里面创建这四个 Markdown 文件（Claude 可以帮你做）：
 
-1. Instructions.md（指令文件）
+1. [Instructions.md](http://instructions.md/)（指令文件）
 
 这个文件告诉 Claude 你所有的规则和指令。
 
-> 示例结构：你是谁你做什么规则好的输出是什么样的
+> 示例结构：
+> 你是谁
+> 你做什么
+> 规则
+> 好的输出是什么样的
 
-重要的是要包含："随着时间推移，用我的偏好更新 Memory.md"
+重要的是要包含："随着时间推移，用我的偏好更新 [Memory.md](http://memory.md/)"
 
 这一行至关重要，它让 Claude 在第二个 Markdown 文件中创建你数据的持续记忆日志。
 
-2. Memory.md（记忆文件）
+2. [Memory.md](http://memory.md/)（记忆文件）
 
 这是 Claude 的"大脑"，会随着时间不断更新。
 
-> 示例结构：偏好修正模式决策
+> 示例结构：
+> 偏好
+> 修正
+> 模式
+> 决策
 
 现在，只要你说 "别再用破折号" 之类的话，Claude 就会进入记忆文件并更新它。
 
-3. Context.md（上下文文件）
+3. [Context.md](http://context.md/)（上下文文件）
 
 > [x] 项目的具体上下文文件。
 
@@ -197,7 +177,7 @@ Claude 会立即把这些存储到记忆中。你也可以让它忘记东西：
 
 你也可以创建一个通用的 "业务上下文" 或 "生活上下文" Markdown文件。
 
-4. Archive-Guide.md（存档指南）
+4. [Archive-Guide.md](http://archive-guide.md/)（存档指南）
 
 这个纯粹是保护性的，但值得做。
 
@@ -222,7 +202,7 @@ Claude 会在你工作时自动更新你的记忆文件。偶尔，它会错误�
 只需创建一个名为 "Claude 主文件夹" 的新文件夹，将它附加到新的 Cowork 聊天中，然后粘贴这个提示词：
 
 ```
-<code>进入我连接的工作区中的 "Claude 主文件夹"，在里面创建这四个 Markdown 文件：
+进入我连接的工作区中的 "Claude 主文件夹"，在里面创建这四个 Markdown 文件：
 
 Instructions.md，包含以下部分：你是谁、你做什么、规则、好的输出是什么样的，以及一行告诉 Claude 随时间更新 Memory.md 的内容。
 
@@ -230,7 +210,7 @@ Memory.md，包含以下部分：偏好、修正、模式、决策和个人上�
 
 Context.md，包含以下部分：关于这个项目/业务、受众、关键人物和协作者、活跃项目和优先事项、工具和技术栈、重要背景/历史。使用模板格式和占位符，我可以填写。
 
-Archive-Guide.md，一份分步指南，解释为什么要存档、如何每周执行（复制文件夹、用日期重命名、移动到 Claude 无法访问的地方）、包含什么、如果出问题如何恢复，以及在哪里存储备份。</code>
+Archive-Guide.md，一份分步指南，解释为什么要存档、如何每周执行（复制文件夹、用日期重命名、移动到 Claude 无法访问的地方）、包含什么、如果出问题如何恢复，以及在哪里存储备份。
 ```
 
 ### 如何使用这个系统
@@ -269,6 +249,8 @@ Archive-Guide.md，一份分步指南，解释为什么要存档、如何每周�
 
 前往 Claude → 设置 → 连接器，然后启用 Notion 连接器。
 
+![Claude Notion 连接器设置](https://blog.qiaomu.ai/api/images/image/2026/04/47360f7653abdbfc-hf-7jqqbuaaoxyl.png)
+
 连接后，Claude 可以在任何聊天中直接读取你的 Notion 工作区。
 
 现在你所有的任务、CRM、笔记、表格等都可以被 Claude 访问和编辑。
@@ -280,7 +262,7 @@ Archive-Guide.md，一份分步指南，解释为什么要存档、如何每周�
 当你和 Claude 工作时，可以说：
 
 ```
-<code>"把这个发送到我的 Notion 记忆数据库"</code>
+"把这个发送到我的 Notion 记忆数据库"
 ```
 
 然后你可以通过 CSV 文件或使用 Notion MCP 连接器，将这些 Notion 数据导出到其他大语言模型或 AI 平台。
@@ -289,13 +271,15 @@ Archive-Guide.md，一份分步指南，解释为什么要存档、如何每周�
 
 我个人不常用这个设置（下面的选项 2 更好），但我偶尔会用它来发送和存储我在 Claude 中使用的有价值的超级提示词：
 
+![Claude x Notion 最终产品示例](https://blog.qiaomu.ai/api/images/image/2026/04/e50f7b5f2ef436ca-hf-7qrpbeaes_cp.png)
+
 ### 选项 2：Claude x Obsidian
 
 Obsidian 是一个将所有内容存储为纯 Markdown 文件的工具，存在你的电脑上，是连接 Claude 并构建第二大脑的可靠方式。
 
 步骤 1：下载 Obsidian
 
-前往 obsidian.md 下载应用。
+前往 [obsidian.md](http://obsidian.md/) 下载应用。
 
 创建一个新的 Vault（把它想象成一个简单的桌面文件夹，Claude Code 将在其中存储和访问你的数据）。
 
@@ -311,7 +295,7 @@ Obsidian 是一个将所有内容存储为纯 Markdown 文件的工具，存在�
 
 这是告诉 Claude Code 如何随时间构建、维护和演化你的维基的指令集。
 
-提示词在这里可以找到：Andrej Karpathy 的知识库系统提示词
+提示词在这里可以找到：[Andrej Karpathy 的知识库系统提示词](https://gist.github.com/karpathy/1dd0294ef9fd0100d1c3b1c8f0e3d7d1)
 
 步骤 4：导入你的数据
 
@@ -322,6 +306,8 @@ Claude 然后会摄取每个来源，提取关键信息，并将其整合到一�
 最终产品是一个 AI 第二大脑知识维基。
 
 它链接想法、笔记，记住你所有的数据，看起来像这样：
+
+![Claude x Obsidian 最终产品示例](https://blog.qiaomu.ai/api/images/image/2026/04/a92564664eb8574e-hf-96wmbeaer5wy.png)
 
 ### 应该选择哪一个？
 
@@ -344,45 +330,3 @@ Claude Code + Obsidian 是我用过的最强大的 AI 组合。我真的构建�
 第二层需要一些设置，但非常有价值
 
 第三层会彻底改变你使用 Claude 的方式
-
-## 继续阅读
-
-基于全文检索与主题相似度
-
-AI教程
-
-2026年4月18日
-
-### Agent Harness：让AI从聊天机器人变成真正的智能体
-
-你可能已经搭建过聊天机器人，甚至接入了几个工具，做出了能演示的原型。
-
-但当你想把它推向生产环境时，问题就来了：模型会忘记三步之前做过什么，工具调用会失败，上下文窗口塞满了无用信息。
-
-问题不在模型本身，而在模型周围的一切。
-
-LangChain 用一个实验证明了这点：
-
-他们只改变了 LLM 的基
-
-AI教程
-
-2026年4月21日
-
-### 用 AI 造了一个等了 8 年的工具，他想说点真话
-
-Lalit Maganti 使用 AI 生成了一个 SQLite 开发工具，名为 syntaqlite。该工具旨在解决 SQLite 开发者工具的空白问题，包括格式化器、代码检查器和语言服务器。Lalit 使用 Claude AI 编程工具，在三个月的时间内完成了工具的开发。
-
-AI教程
-
-2026年5月7日
-
-### 每个人都应该有一个 OPINIONS.md
-
-原文：https://blog.kunchenguid.com/p/everyone-should-have-an-opinionsmd 软件工程师 Kun Chen 用 AI Agent 每天自动扫描自己在网上发布的所有内容，提炼出一份观点文件OPINIONS.md。 这个文件不仅帮他更清楚地认识自己，还让他的 AI
-
-© 2026
-
-·
-
-向阳乔木

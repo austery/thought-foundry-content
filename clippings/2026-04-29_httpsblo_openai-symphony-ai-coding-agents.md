@@ -26,43 +26,9 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# OpenAI Symphony：给每一个任务配一个永不下班的 AI 员工
-
-AI工具
-
-·
-
-2026年4月29日
-
-·
-
-522 次阅读
-
-·
-
-约 13 分钟
-
 OpenAI 最近开源了一个叫 Symphony 的项目。
 
-> https://github.com/openai/symphony
+> [https://github.com/openai/symphony](https://github.com/openai/symphony)
 
 表面上看是个工程工具，但它背后折射出的工作方式变化。
 
@@ -126,15 +92,17 @@ Symphony 持续监视任务看板，确保每个活跃任务都有Agent在跑。
 
 Agent崩溃了，自动重启；有新任务进来，自动接手。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/video/2026/04/kSQudE-9JI-cleanshot-2026-04-29-at-21.18.30-converted.mp4>
 
 整个工作流用 Linear 的状态来驱动，像一台状态机：
 
 ```
-<code>Todo（待办）→ In Progress（进行中）→ Human Review（人工审查）→ Done（完成）</code>
+Todo（待办）→ In Progress（进行中）→ Human Review（人工审查）→ Done（完成）
 ```
 
 AI 代理在这些状态之间流转，人类在"Human Review"节点介入。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/232097663e5fcced-image.webp)
 
 ## 几个让人印象深刻的细节
 
@@ -219,6 +187,8 @@ Issue Tracker Client（任务追踪客户端）：负责和 Linear 通信，拉�
 重试机制用的是指数退避（exponential backoff）：第一次失败等 10 秒，第二次等 20 秒，第三次等 40 秒，以此类推，最长不超过 5 分钟。
 
 正常完成后的续跑检查只等 1 秒。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/b4f66eb039b616ec-image.webp)
 
 ## 一个重要的架构选择：App Server 模式
 
@@ -318,8 +288,4 @@ Symphony 解决的问题，表面上是"怎么让更多 AI 并行工作"，但�
 
 Symphony 提供的，是一种思路：不要管理Agent，管理任务就够了。
 
-© 2026
-
-·
-
-向阳乔木
+![Symphony](https://blog.qiaomu.ai/api/images/image/2026/04/ai-pzk4eTy9q--symphony.webp)

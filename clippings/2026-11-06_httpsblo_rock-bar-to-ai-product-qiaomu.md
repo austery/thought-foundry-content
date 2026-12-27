@@ -33,49 +33,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 向阳乔木：从摇滚爱好者到 AI 自媒体
-
-播客解读
-
-·
-
-2026年11月6日
-
-·
-
-63 次阅读
-
-·
-
-约 12 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 上午跟吴熳老师录了一期播客，播放地址
 
-https://www.xiaoyuzhoufm.com/episode/6aed7a995b7c4709bfe1fdae
+[https://www.xiaoyuzhoufm.com/episode/6aed7a995b7c4709bfe1fdae](https://www.xiaoyuzhoufm.com/episode/6aed7a995b7c4709bfe1fdae)
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/11/0c31f9b4e2c840ad-image.png)
 
 Claude Opus 4.6 基于音频转写生成一篇文章。
 
@@ -141,7 +103,7 @@ Claude Opus 4.6 基于音频转写生成一篇文章。
 
 做到这个数字，靠的是两件事：一是把"免费发广告""北京免费发房源信息"等全国这类关键词优化到位，把发布需求的用户引进来；二是双边市场的自然飞轮，发的人越多，看的人越多，匹配成功的越多，平台越有价值。
 
-做了两年，被海外一家分类信息公司（olx.com）收购，成为他们的中文站。
+做了两年，被海外一家分类信息公司（[olx.com](http://olx.com/)）收购，成为他们的中文站。
 
 又做了几年，发现海外决策链太长，每周四要开全球会议，西班牙、巴西、美国、中国同时在线，动作效率跟不上 58 和赶集的扩张速度。
 

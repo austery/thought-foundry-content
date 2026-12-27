@@ -29,41 +29,10 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# HeavySkill：AI 集体讨论竟超越单次推理上限，秘密藏在"独立思考"
-
-论文学习
-
-·
-
-2026年5月12日
-
-·
-
-1711 次阅读
-
-·
-
-约 21 分钟
-
-> 论文原文：HeavySkill: Heavy Thinking as the Inner Skill in Agentic HarnessarXiv：https://arxiv.org/abs/2605.02396发布日期：2026-05作者：Jianing Wang et al.（投稿至 ICML 2026）
+> 论文原文：HeavySkill: Heavy Thinking as the Inner Skill in Agentic Harness
+> arXiv：[https://arxiv.org/abs/2605.02396](https://arxiv.org/abs/2605.02396)
+> 发布日期：2026-05
+> 作者：Jianing Wang et al.（投稿至 ICML 2026）
 
 一道难题，你自己反复想了半天，死活想不通。
 
@@ -124,6 +93,8 @@ HeavySkill 的实验数据打破了这个"常识"。
 ## 框架核心：两段式流水线
 
 HeavySkill 的架构图看起来很简单。
+
+![图1：HeavySkill 整体框架](https://blog.qiaomu.ai/api/images/image/2026/05/e4627eccba076fff-figure1_framework.png)
 
 左边是并行推理阶段（Parallel Reasoning）：给同一道题生成 K 条相互独立的推理轨迹，每条轨迹都不知道其他轨迹的存在，各自从零开始思考。
 
@@ -189,6 +160,8 @@ K 条推理轨迹，每条都可能有几千个 token 的内部思维过程，�
 
 这和人类开会时记录"会议纪要"的逻辑一样，不是逐字逐句记录所有发言，而是提炼关键决策和结论。
 
+![图7：序列化记忆缓存的提示词设计](https://blog.qiaomu.ai/api/images/image/2026/05/e4627eccba076fff-figure1_framework.png)
+
 ## "可读技能"：给 AI 看的说明书
 
 HeavySkill 最有意思的一个设计，是它不只是一个 Python 程序，还可以被编码成一份人类可读、AI 可执行的文本文档。
@@ -227,35 +200,12 @@ HeavySkill 最有意思的一个设计，是它不只是一个 Python 程序，�
 
 在 AIME25、BeyondAIME、HMMT25-Feb、GPQA-Diamond 四个高难度数学和科学基准上：
 
-评估指标
-
-含义
-
-典型表现
-
-Mean@K（基线）
-
-K 条轨迹平均准确率
-
-底部
-
-Vote@K（多数投票）
-
-频率最高的答案
-
-中等
-
-HM@4（重型平均）
-
-4 次讨论的平均准确率
-
-通常超过 Vote@K
-
-HP@4（重型潜力）
-
-4 次讨论中最佳答案
-
-某些情况下超过 P@K
+| 评估指标 | 含义 | 典型表现 |
+| --- | --- | --- |
+| Mean@K（基线） | K 条轨迹平均准确率 | 底部 |
+| Vote@K（多数投票） | 频率最高的答案 | 中等 |
+| HM@4（重型平均） | 4 次讨论的平均准确率 | 通常超过 Vote@K |
+| HP@4（重型潜力） | 4 次讨论中最佳答案 | 某些情况下超过 P@K |
 
 重点发现：在 GPQA-Diamond（博士级科学题）上，用 K=8 并行轨迹时，某些模型的 Vote@K 只有 32.1%，而 HM@4 达到了 48.8%，高了将近 17 个百分点。
 
@@ -272,6 +222,8 @@ HP@4（重型潜力）
 经典案例是阿波罗 13 号的故障排查：NASA 工程师团队当时面对一个很多人都判断错误的技术假设，但少数几个人通过系统性分析找到了真正的原因。如果用投票，真相会被淹没。
 
 论文给出了一个更细致的分析图：
+
+![图2：并行推理通过率与讨论后通过率的分布对比](https://blog.qiaomu.ai/api/images/image/2026/05/b8d4103f2ea83d95-figure2_pass_rate.png)
 
 对于并行推理通过率低于 50% 的难题（正确轨迹是少数派），在 1 万条样本里，有超过 500 条经过讨论后被纠正成功。
 
@@ -290,6 +242,8 @@ HP@4（重型潜力）
 ## 反直觉发现：讨论者不需要很会解题
 
 这是论文里最反直觉的发现。
+
+![图3：不同讨论模型的效果对比](https://blog.qiaomu.ai/api/images/image/2026/05/547f1d3b3dbccf20-figure3_role.png)
 
 把并行推理阶段固定为 R1-Distill-Qwen-7B，然后换不同的模型来做"讨论"：
 
@@ -331,6 +285,8 @@ Qwen2.5-32B-Instruct 作为大参数通用模型，在这种综合分析上很�
 
 除了一次性讨论，论文还试了迭代讨论：把第一次讨论的输出塞回记忆缓存，再做第二次讨论，如此循环。
 
+![图4：迭代讨论次数的效果变化](https://blog.qiaomu.ai/api/images/image/2026/05/628b79c11fb75f68-figure4_iteration.png)
+
 结果：HM@K（平均性能）随迭代次数持续上升，但 HP@K（最佳潜力）反而下降。
 
 这说明迭代会帮助提升平均水平，但也会引入"累积噪声"，把原本某些正确的思路逐渐带偏。
@@ -349,45 +305,11 @@ Qwen2.5-32B-Instruct 作为大参数通用模型，在这种综合分析上很�
 
 然后把所有轨迹和执行结果一起送给讨论阶段综合。
 
-模型
-
-AIME25 Vote@4
-
-AIME25 HM@4
-
-HMMT25 Vote@4
-
-HMMT25 HM@4
-
-Qwen3-8B
-
-55.7%
-
-70.7%
-
-38.0%
-
-—
-
-Qwen3-32B
-
-63.0%
-
-81.7%
-
-40.3%
-
-—
-
-GPT-OSS-20B
-
-69.8%
-
-95.0%
-
-55.3%
-
-93.3%
+| 模型 | AIME25 Vote@4 | AIME25 HM@4 | HMMT25 Vote@4 | HMMT25 HM@4 |
+| --- | --- | --- | --- | --- |
+| Qwen3-8B | 55.7% | 70.7% | 38.0% | — |
+| Qwen3-32B | 63.0% | 81.7% | 40.3% | — |
+| GPT-OSS-20B | 69.8% | 95.0% | 55.3% | 93.3% |
 
 GPT-OSS-20B 在 AIME25 上，投票只有 69.8%，加上讨论直接跳到 95.0%，接近完美。
 
@@ -403,6 +325,8 @@ GPT-OSS-20B 在 AIME25 上，投票只有 69.8%，加上讨论直接跳到 95.0%
 
 > RLVR（可验证奖励的强化学习）：用可自动验证的奖励信号（比如数学答案是否正确）来训练模型，不需要人工标注。
 
+![图6：RL 训练曲线](https://blog.qiaomu.ai/api/images/image/2026/05/944887199d53979e-figure6_rl.png)
+
 选了并行通过率在 0~62.5% 之间的难题（正确轨迹本来就很稀少的那些），用 VeRL 框架做 RL 训练：
 
 前 100 步，HM@4 持续上升，最终提升了约 10 个百分点。
@@ -414,6 +338,8 @@ GPT-OSS-20B 在 AIME25 上，投票只有 69.8%，加上讨论直接跳到 95.0%
 ## 轨迹选哪些？策略很重要
 
 论文还做了一个有趣的消融实验：在 256 条轨迹里，怎么选 K 条送给讨论阶段？
+
+![图5：不同轨迹选择策略的对比](https://blog.qiaomu.ai/api/images/image/2026/05/6b981d404d637dcb-figure5_scale.png)
 
 随机选：不错
 
@@ -471,10 +397,7 @@ AI 里也有这样的角色分工，而且这是从实验数据里自然浮现�
 
 某种程度上，你在手动触发 HeavySkill 里的那个"讨论阶段"，而且它确实会有效。
 
-> 论文原文：HeavySkill: Heavy Thinking as the Inner Skill in Agentic HarnessarXiv：https://arxiv.org/abs/2605.02396发布日期：2026-05作者：Jianing Wang et al.（投稿至 ICML 2026）
-
-© 2026
-
-·
-
-向阳乔木
+> 论文原文：HeavySkill: Heavy Thinking as the Inner Skill in Agentic Harness
+> arXiv：[https://arxiv.org/abs/2605.02396](https://arxiv.org/abs/2605.02396)
+> 发布日期：2026-05
+> 作者：Jianing Wang et al.（投稿至 ICML 2026）

@@ -21,40 +21,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Google 开源了一个知识格式标准，专门喂给 AI 吃
-
-AI资讯
-
-·
-
-2026年6月25日
-
-·
-
-90 次阅读
-
-·
-
-约 8 分钟
-
 大模型越来越聪明，但有一件事它始终做不好：它不知道你们公司的事。
 
 你的数据库表结构、业务指标的定义、两个系统之间怎么 join、某个 API 已经废弃了，这些信息散落在各种地方，大模型根本够不着。
@@ -63,7 +29,7 @@ AI资讯
 
 Google 在 6 月 13 日发布了一个叫 OKF（Open Knowledge Format） 的开放规范，试图把这件事标准化。
 
-> https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/
+> [https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/](https://cloud.google.com/blog/products/data-analytics/how-the-open-knowledge-format-can-improve-data-sharing/)
 
 ## 问题出在哪里
 
@@ -111,8 +77,8 @@ v0.1 的设计极其克制：一个目录，里面是带 YAML frontmatter 的 Ma
 
 目录结构长这样：
 
-```
-<code class="language-plaintext">sales/
+```plaintext
+sales/
 ├── index.md
 ├── datasets/
 │   ├── index.md
@@ -124,15 +90,14 @@ v0.1 的设计极其克制：一个目录，里面是带 YAML frontmatter 的 Ma
 └── metrics/
     ├── index.md
     └── weekly_active_users.md
-</code>
 ```
 
 每个概念是一个文件，文件路径就是这个概念的身份标识。
 
 文件头部是一小块 YAML，正文是 Markdown：
 
-```
-<code class="language-yaml">---
+```yaml
+---
 type: BigQuery Table
 title: Orders
 description: One row per completed customer order.
@@ -151,7 +116,6 @@ timestamp: 2026-05-28T14:30:00Z
 # Joins
 
 Joined with [customers](/tables/customers.md) on `customer_id`.
-</code>
 ```
 
 概念之间用普通 Markdown 链接互相引用，整个目录就变成了一张关系图，比文件系统的父子层级丰富得多。
@@ -217,9 +181,3 @@ OKF 现在是 v0.1，是起点。
 先看看它能不能描述你们现有的知识结构，再决定要不要往里投入。
 
 规范、参考实现和示例 bundle 都在 GitHub 上，搜索"Open Knowledge Format"可以找到。
-
-© 2026
-
-·
-
-向阳乔木

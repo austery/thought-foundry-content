@@ -36,41 +36,12 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
+> 论文原文：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale
+> arXiv：[https://arxiv.org/abs/2010.11929](https://arxiv.org/abs/2010.11929)
+> 发布日期：2020-10-22
+> 作者：Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov et al.（Google Brain）
 
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 一张图片等于196个词：Google的傻实验，怎么终结了CNN的时代
-
-论文学习
-
-·
-
-2026年5月11日
-
-·
-
-771 次阅读
-
-·
-
-约 35 分钟
-
-> 论文原文：An Image is Worth 16x16 Words: Transformers for Image Recognition at ScalearXiv：https://arxiv.org/abs/2010.11929发布日期：2020-10-22作者：Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov et al.（Google Brain）
+![科普信息图](https://blog.qiaomu.ai/api/images/image/2026/05/ai-8iHcihKaEo-image.webp)
 
 2020 年秋天，Google Brain 的一组研究员做了一件在同行眼里有点奇怪的事情。
 
@@ -150,6 +121,8 @@ CNN 的准确率提升越来越依赖精心的架构设计，每一个百分点�
 
 ## 在 ViT 之前，大家都在试中间路线
 
+![ViT之前CNN与Transformer混合路线信息图](https://blog.qiaomu.ai/api/images/image/2026/05/ai-Mp0R2Re9r4-a-clean-elegant-infographic-illustrating-the-evo.webp)
+
 在 Dosovitskiy 团队的工作之前，已经有很多人尝试把 Transformer 引入视觉，但几乎没有人做得彻底。
 
 有人把自注意力加在 CNN 提取的特征图上，用 Transformer 做长距离建模，卷积还在；
@@ -204,6 +177,8 @@ ViT 的核心设计用一句话就能说完：把图片切成 16×16 的格子�
 
 > [CLS] Token（分类标记）：放在序列第一位的特殊可学习向量，不对应任何 Patch，专门用于聚合整张图片的信息做分类。训练结束时，它的输出向量通过线性层转成类别概率。这个设计直接借鉴自 BERT，在 NLP 里对应"整段话的整体语义"，在 ViT 里对应"整张图片是什么类别"。
 
+![图1：ViT整体架构](https://blog.qiaomu.ai/api/images/image/2026/05/6d01e54df69c6f4b-figure1_model_overview.png)
+
 看这张架构图，从左到右清晰展示了整个流程：图片被切成小格子，每格变成一个向量，加上位置编码，加上[CLS]前缀，送进 Transformer Encoder，最后从[CLS]位置接分类头。
 
 整个结构里，没有卷积，没有池化，没有任何视觉专用的组件，就是一个标准的 NLP Transformer Encoder，完整地从 BERT 的代码改过来的。
@@ -211,6 +186,8 @@ ViT 的核心设计用一句话就能说完：把图片切成 16×16 的格子�
 ## 三个设计细节，各有来头
 
 ### 位置编码：模型学出来的坐标感
+
+![ViT位置编码余弦相似度热力图示意](https://blog.qiaomu.ai/api/images/image/2026/05/ai-bBBNq0ctlU-vit-14-14.webp)
 
 Transformer 本身无法区分输入的顺序，196 个 Patch 对它来说完全等价。
 
@@ -222,6 +199,8 @@ Transformer 本身无法区分输入的顺序，196 个 Patch 对它来说完全
 
 原因在这张图里：
 
+![图6：位置编码相似度](https://blog.qiaomu.ai/api/images/image/2026/05/59468e1119842a69-figure6_position_embeddings.png)
+
 这张图里每个格子代表一个 Patch 位置，颜色表示该位置的编码向量与其他所有位置编码的余弦相似度，越暖越相似。
 
 仔细看，空间上相邻的 Patch，编码更相似；同一行或同一列的 Patch，颜色模式明显接近，隐约能看出行列结构，甚至在大格子尺寸时还能看到正弦波状的周期性。
@@ -232,9 +211,13 @@ Transformer 本身无法区分输入的顺序，196 个 Patch 对它来说完全
 
 ### 感受野：浅层局部，深层全局，ViT 自己安排的分工
 
+![ViT注意力距离随层数变化散点图](https://blog.qiaomu.ai/api/images/image/2026/05/ai-gqjdXG4S33-vit-1-24-1-5-15-24.webp)
+
 CNN 有一个被研究了很多年的特性：不同层的感受野不同，浅层看小范围，深层看大范围。这是卷积核叠加出来的自然结果，写死在架构里。
 
 ViT 没有这种硬编码，但它学出了类似的规律。
+
+![图7：注意力距离随层深变化](https://blog.qiaomu.ai/api/images/image/2026/05/f231eff5702a67a0-figure7_attention_distance.png)
 
 这张散点图横轴是层数，纵轴是平均注意力距离（注意力加权的空间跨度）。
 
@@ -254,45 +237,11 @@ ViT 没有这种硬编码，但它学出了类似的规律。
 
 论文提出了三个规模的 ViT，配置直接沿用 BERT 的体系：
 
-型号
-
-Transformer 层数
-
-隐层维度
-
-注意力头数
-
-参数量
-
-ViT-Base（B）
-
-12
-
-768
-
-12
-
-86M
-
-ViT-Large（L）
-
-24
-
-1024
-
-16
-
-307M
-
-ViT-Huge（H）
-
-32
-
-1280
-
-16
-
-632M
+| 型号 | Transformer 层数 | 隐层维度 | 注意力头数 | 参数量 |
+| --- | --- | --- | --- | --- |
+| ViT-Base（B） | 12 | 768 | 12 | 86M |
+| ViT-Large（L） | 24 | 1024 | 16 | 307M |
+| ViT-Huge（H） | 32 | 1280 | 16 | 632M |
 
 B 和 L 直接对应 BERT-Base 和 BERT-Large 的规格，方便和 NLP 领域的成果横向对比。
 
@@ -327,6 +276,8 @@ ViT 论文真正重要的贡献，不在架构上，而在于它用实验清晰�
 但当预训练数据换成 ImageNet-21k（14M 图片），ViT 和 ResNet 已经差不多；换成 JFT-300M（3 亿图片），ViT 全面超越。
 
 > 归纳偏置（Inductive Bias）：模型在设计上预先嵌入的关于任务结构的假设。CNN 的归纳偏置包括局部感知（相邻像素更相关）和平移不变性（目标位置无关）。这些假设在视觉数据上是正确的，所以 CNN 在小数据上能快速收敛。ViT 几乎没有视觉专用的归纳偏置，必须从数据里从头学习这些模式，因此需要更多数据。
+
+![图3：数据量与ImageNet迁移性能](https://blog.qiaomu.ai/api/images/image/2026/05/5db851ea5745ecc8-figure3_imagenet_scaling.png)
 
 这张图用曲线展示了这个转折：纵轴是迁移到 ImageNet 后的准确率，横轴代表预训练数据集规模。
 
@@ -364,77 +315,13 @@ Transformer 没有这种限制。
 
 ## 数字说话
 
-模型
-
-预训练数据
-
-ImageNet
-
-CIFAR-100
-
-VTAB(19 任务）
-
-预训练算力
-
-BiT-L（ResNet152x4）
-
-JFT-300M
-
-87.54%
-
-93.51%
-
-76.29%
-
-9900 TPU 天
-
-Noisy Student（EfficientNet-L2）
-
-JFT+IN
-
-88.4%
-
-—
-
-—
-
-12300 TPU 天
-
-ViT-L/16
-
-JFT-300M
-
-87.76%
-
-93.90%
-
-76.28%
-
-680 TPU 天
-
-ViT-H/14
-
-JFT-300M
-
-88.55%
-
-94.55%
-
-77.63%
-
-2500 TPU 天
-
-ViT-L/16（公开数据）
-
-ImageNet-21k
-
-85.30%
-
-93.25%
-
-72.72%
-
-230 TPU 天
+| 模型 | 预训练数据 | ImageNet | CIFAR-100 | VTAB(19 任务） | 预训练算力 |
+| --- | --- | --- | --- | --- | --- |
+| BiT-L（ResNet152x4） | JFT-300M | 87.54% | 93.51% | 76.29% | 9900 TPU 天 |
+| Noisy Student（EfficientNet-L2） | JFT+IN | 88.4% | — | — | 12300 TPU 天 |
+| ViT-L/16 | JFT-300M | 87.76% | 93.90% | 76.28% | 680 TPU 天 |
+| ViT-H/14 | JFT-300M | 88.55% | 94.55% | 77.63% | 2500 TPU 天 |
+| ViT-L/16（公开数据） | ImageNet-21k | 85.30% | 93.25% | 72.72% | 230 TPU 天 |
 
 最值得关注的不只是准确率，还有算力那一列。
 
@@ -456,6 +343,8 @@ ViT 说的是另一件事：用更通用的架构、更多的数据，效果更�
 
 这种效率优势不是因为 ViT 本身多聪明，而是因为 Transformer 天然适合大规模并行计算，在大数据和大算力下比 CNN 扩展性更好。
 
+![图4：计算量与性能对比](https://blog.qiaomu.ai/api/images/image/2026/05/f542bbb1c7530f37-figure4_compute_vs_perf.png)
+
 这张图把所有模型放在同一坐标系里比较，横轴是预训练算力，纵轴是迁移准确率。
 
 ViT（蓝点）稳定分布在 ResNet（橙点）的左上方，意味着同样的算力 ViT 效果更好。
@@ -472,6 +361,8 @@ ViT 第一层要做的事是把每个 16×16 的格子变成一个向量。
 
 这个线性变换是可学习的，训练结束后，它究竟学到了什么样的特征提取器？
 
+![图5：Patch嵌入的主成分](https://blog.qiaomu.ai/api/images/image/2026/05/1c133c38cdf3b765-figure5_patch_embeddings.png)
+
 这张图展示了 ViT-L/32 的 Patch 嵌入矩阵的前几个主成分，可视化成对 16×16 图块的响应图。
 
 它们看起来很像 CNN 第一层的卷积核：有横向和纵向的边缘检测，有不同频率的纹理响应，有颜色通道的分离。
@@ -487,6 +378,8 @@ ViT 第一层要做的事是把每个 16×16 的格子变成一个向量。
 第三组：注意力在看哪里
 
 这是最直观的一组实验。
+
+![图8：注意力可视化](https://blog.qiaomu.ai/api/images/image/2026/05/ef064d2286727af2-figure8_attention_maps.png)
 
 这组图展示了经过训练的 ViT 在分类不同图片时，[CLS] token 对各个 Patch 位置的注意力权重。颜色越亮代表注意力越集中。
 
@@ -553,6 +446,8 @@ VTAB（Visual Task Adaptation Benchmark）是一套特别严苛的评估体系�
 > VTAB 的难点在于，预训练时从未见过这些类型的任务，必须靠通用表示能力迁移过去。
 
 这个测试的核心问题是：在 3 亿张普通图片上预训练的 ViT，面对从没见过的任务类型（比如识别视网膜病变，或者判断物体在三维空间里的位置），能不能快速适应？
+
+![图2：VTAB三类任务分解](https://blog.qiaomu.ai/api/images/image/2026/05/909f7adc9e8fa99b-figure2_vtab_performance.png)
 
 结果是 ViT-H/14 在 19 任务整体上达到 77.63%，超过 BiT-L（76.29%）。
 
@@ -646,10 +541,7 @@ CNN 对视觉的精心定制，语音识别里的声学模型，推荐系统里�
 
 之后的故事，就是这个证明一路扩散开去。
 
-> 论文原文：An Image is Worth 16x16 Words: Transformers for Image Recognition at ScalearXiv：https://arxiv.org/abs/2010.11929发布日期：2020-10-22作者：Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov et al.（Google Brain）
-
-© 2026
-
-·
-
-向阳乔木
+> 论文原文：An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale
+> arXiv：[https://arxiv.org/abs/2010.11929](https://arxiv.org/abs/2010.11929)
+> 发布日期：2020-10-22
+> 作者：Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov et al.（Google Brain）

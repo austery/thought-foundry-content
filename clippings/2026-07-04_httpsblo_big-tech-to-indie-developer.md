@@ -25,53 +25,11 @@ draft: true
 status: evergreen
 ---
 
-前微软x字节工程师转型独立开发：大厂那套方法论，出来后反而没用 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 前微软x字节工程师转型独立开发：大厂那套方法论，出来后反而没用
-
-播客解读
-
-·
-
-2026年7月4日
-
-·
-
-18 次阅读
-
-·
-
-约 22 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 今天邀请我的前同事、好友王启源参加「未来硅世界」第十八期的直播。
 
 直播回放在这里：
 
-> https://waytoagi.feishu.cn/minutes/obcnmd5jbdj54q46193458vu
+> [https://waytoagi.feishu.cn/minutes/obcnmd5jbdj54q46193458vu](https://waytoagi.feishu.cn/minutes/obcnmd5jbdj54q46193458vu)
 
 让 Claude Sonnet 5 写了总结：
 
@@ -403,11 +361,11 @@ AI 时代最大的变化是：以前很多想了很久也没结论的问题，�
 
 向阳乔木现场还演示自己开发的 AI 资讯工具，一个收录了 46 个海外 newsletter 的 RSS 阅读器，每篇文章都能一键用 DeepSeek 翻译成中文，读到有价值的链接还能直接收录到站内。
 
-> https://rss.qiaomu.ai/
+> [https://rss.qiaomu.ai/](https://www.qiaomu.ai/)
 
 更多工具在
 
-> https://www.qiaomu.ai/
+> [https://www.qiaomu.ai/](https://www.qiaomu.ai/)
 
 关于工程能力的入门书籍：
 

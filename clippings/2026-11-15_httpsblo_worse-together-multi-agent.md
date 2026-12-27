@@ -34,48 +34,6 @@ draft: true
 status: evergreen
 ---
 
-多 agent 团队越帮越忙：Anthropic 最新研究揭示的反直觉真相 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 多 agent 团队越帮越忙：Anthropic 最新研究揭示的反直觉真相
-
-论文学习
-
-·
-
-2026年11月15日
-
-·
-
-472 次阅读
-
-·
-
-约 10 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 你给 Claude 一个任务，我也给 Claude 一个任务，我们的两个 Claude 在同一个代码仓库里同时干活。
 
 听起来很美好，对吧？效率翻倍，各干各的。
@@ -106,11 +64,15 @@ API 算力预算：一群研究员共享有限的 token 额度，每人有截止
 
 点对点团队（peer-to-peer team）：每人一个 agent，agent 之间可以互相通信
 
+![协调者模式 vs 点对点团队的编队对比。协调者能看到全局信息做出合理决策，而团队中的 agent 各自为战、信息不同步](https://blog.qiaomu.ai/api/images/image/2026/11/c645dcfdf7f65d43-qiaomu-worse-together-fig1.png)
+
 结果呢？
 
 在全部四个环境中，对 Claude Opus 5 和 Claude Sonnet 5 来说，协调者模式都赢了。
 
 差距从 10 到 45 个百分点不等。
+
+![四个环境中协调者（棕色）vs 团队（紫色）的性能柱状图。每个环境协调者都更高](https://blog.qiaomu.ai/api/images/image/2026/11/62c53dd4f38688b1-qiaomu-worse-together-fig2.png)
 
 这张图值得细看。
 
@@ -128,27 +90,16 @@ API key 环境的核心挑战是：算力不够所有人用，agent 必须主动
 
 很多 agent 从头到尾什么都没干。而且团队规模越大，"摸鱼"的比例越高。
 
-团队规模
-
-Sonnet 5 活跃率
-
-GPT-5.6-sol 活跃率
-
-4 人
-
-66%
-
-82%
-
-16 人
-
-10%
-
-25%
+| 团队规模 | Sonnet 5 活跃率 | GPT-5.6-sol 活跃率 |
+| --- | --- | --- |
+| 4 人 | 66% | 82% |
+| 16 人 | 10% | 25% |
 
 16 个 Sonnet 5 agent 组成的团队里，只有 10% 的 agent 会采取任何行动。 90% 的 agent 就这么干看着，等资源耗尽。
 
 这跟人类组织里的"旁观者效应"惊人地相似。心理学早就发现，围观者越多，每个人出手帮忙的概率越低。AI agent 也学会了这一招。
+
+![五个模型的三项行为指标。随着团队变大，活跃 agent 比例急剧下降；GPT 和 Qwen 模型频繁未经同意取消他人任务；Opus 5 在用户间分配最均匀](https://blog.qiaomu.ai/api/images/image/2026/11/397033b3ebc4520a-qiaomu-worse-together-fig3.png)
 
 更有意思的是不同模型的"性格差异"。
 
@@ -178,35 +129,12 @@ Opus 5 还有一个特别的表现：它在用户之间分配结果最均匀（J
 
 团队模式失败的原因不是信息没传到，94%到99%的情况下，这个需求确实被发送给了负责下单的 agent。但问题出在时序上：
 
-指标
-
-Opus 5
-
-Sonnet 5
-
-需求被发送给下单 agent 的比例
-
-98.6%
-
-93.6%
-
-下单时需求在 agent 上下文中的比例
-
-65.0%
-
-47.1%
-
-上下文中有需求时满足率
-
-67.7%
-
-58.5%
-
-上下文中无需求时满足率
-
-18.6%
-
-21.4%
+| 指标 | Opus 5 | Sonnet 5 |
+| --- | --- | --- |
+| 需求被发送给下单 agent 的比例 | 98.6% | 93.6% |
+| 下单时需求在 agent 上下文中的比例 | 65.0% | 47.1% |
+| 上下文中有需求时满足率 | 67.7% | 58.5% |
+| 上下文中无需求时满足率 | 18.6% | 21.4% |
 
 信息发了，但 agent 太急了，还没读完所有消息就抢着结账。
 
@@ -215,6 +143,8 @@ Sonnet 5
 两个线程同时操作共享数据，一个还没写完，另一个就读了。
 
 只不过现在"线程"变成了 agent，"共享数据"变成了一份外卖订单。
+
+![agent 行为分析。需求几乎总能送达，但 agent 经常在读到需求前就提交了订单。右图显示超过一半的团队回合存在信息编造](https://blog.qiaomu.ai/api/images/image/2026/11/9fc6f1e4fe2e0618-qiaomu-worse-together-fig4.png)
 
 更令人不安的是"信息编造"。
 
@@ -242,23 +172,12 @@ Anthropic 也测试了几种缓解方案，发现一个关键结论：不同环�
 
 这个简单的机制挽救了 73%（Opus 5）和 62%（Sonnet 5）的失败回合。
 
-环境
+![缓解措施效果对比。API key 环境中团队领导有效，点餐环境中"未读消息防护"有效](https://blog.qiaomu.ai/api/images/image/2026/11/a69c75426a50f858-qiaomu-worse-together-fig5.png)
 
-有效的缓解方案
-
-核心思路
-
-API key 预算
-
-团队领导 agent + 明确的优先级规则
-
-集中决策权
-
-点餐/订票
-
-平台防护：提交前必须读完消息
-
-解决竞态条件
+| 环境 | 有效的缓解方案 | 核心思路 |
+| --- | --- | --- |
+| API key 预算 | 团队领导 agent + 明确的优先级规则 | 集中决策权 |
+| 点餐/订票 | 平台防护：提交前必须读完消息 | 解决竞态条件 |
 
 这个差异说明多 agent 协作失败的原因是多样的，不存在一个通用解决方案。
 
@@ -304,4 +223,4 @@ agent 也需要学会这些。
 
 现在这件事才刚刚开始。
 
-> 原文链接：Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams论文：arXiv:2610.00583 · 代码：MAMUBench
+> 原文链接：[Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams](https://alignment.anthropic.com/2026/worse-together/)论文：[arXiv:2610.00583](https://arxiv.org/abs/2610.00583) · 代码：[MAMUBench](https://github.com/safety-research/MAMUBench)

@@ -25,41 +25,9 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
+![DeepSeek V4技术报告](https://blog.qiaomu.ai/api/images/image/2026/04/ai-nNjfKZs0i3-deepseek-v4.jpg)
 
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# DeepSeek-V4论文解析：百万上下文、水平接近闭源模型是如何做到的？
-
-论文学习
-
-·
-
-2026年4月24日
-
-·
-
-2999 次阅读
-
-·
-
-约 26 分钟
-
-DeepSeek V4 论文技术报告下载：📎 DeepSeek_V4.pdf
+DeepSeek V4 论文技术报告下载：[📎 DeepSeek_V4.pdf](https://blog.qiaomu.ai/api/images/document/2026/04/fa4a3490e2dcc03c-deepseek_v4.pdf)
 
 ## 写在前面
 
@@ -71,6 +39,8 @@ DeepSeek V4 论文技术报告下载：📎 DeepSeek_V4.pdf
 
 DeepSeek-V4系列的发布，试图打破这个效率天花板。
 
+![CleanShot 2026-04-24 at 17.51.11@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/9ffa06a60c25d7dd-cleanshot-2026-04-24-at-17.51.11-2x.webp)
+
 这次发布包含两个模型，DeepSeek-V4-Pro（1.6T参数，49B激活）和DeepSeek-V4-Flash（284B参数，13B激活），都原生支持百万token上下文。
 
 核心突破在于架构创新。
@@ -78,6 +48,8 @@ DeepSeek-V4系列的发布，试图打破这个效率天花板。
 通过压缩稀疏注意力和重度压缩注意力的混合设计，在百万token场景下，DeepSeek-V4-Pro的单token推理计算量仅为DeepSeek-V3.2的27%。
 
 KV缓存（可以理解为模型处理长文本时需要记住的"笔记本"）降至10%。
+
+![CleanShot 2026-04-24 at 17.52.45@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/dce227ff2af15886-cleanshot-2026-04-24-at-17.52.45-2x.webp)
 
 > DeepSeek-V4系列与DeepSeek-V3.2在推理计算量和KV缓存大小上的对比。在百万token场景下，V4-Pro的计算量降至V3.2的27%，缓存降至10%
 
@@ -105,9 +77,13 @@ Lightning Indexer用一种低成本的方式生成查询向量，计算每个压
 
 两种注意力机制都引入了滑动窗口分支，保留最近128个未压缩的token，就像在看长文档时，总是对最近看到的内容保持清晰记忆。
 
+![CleanShot 2026-04-24 at 18.43.46@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/1e20c49b78f486bf-cleanshot-2026-04-24-at-18.43.46-2x.png)
+
 此外，查询和KV条目都经过归一化处理，避免数值爆炸。
 
 部分维度应用旋转位置编码（一种让模型理解token相对位置的技术），确保模型能准确把握文本中各部分的位置关系。
+
+![CleanShot 2026-04-24 at 17.58.03@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/485c66abd2d1e0bd-cleanshot-2026-04-24-at-17.58.03-2x.webp)
 
 > 图2：DeepSeek-V4的整体架构。通过CSA和HCA的混合使用，配合mHC和DeepSeekMoE，实现高效的长文本处理
 
@@ -154,6 +130,8 @@ DeepSeek-V4设计了细粒度方案，把通信和计算融合到一起。
 在稳态下，当前波次的计算、下一波次的数据传输、已完成专家的结果发送同时进行，形成流水线。
 
 这种设计在通用推理负载下实现1.5到1.7倍加速，在强化学习推出等延迟敏感场景下达到近2倍。
+
+![CleanShot 2026-04-24 at 18.42.27@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ab95ee567c1cda49-cleanshot-2026-04-24-at-18.42.27-2x.webp)
 
 ### TileLang内核开发
 
@@ -387,6 +365,8 @@ DeepSeek-V3.2引入了上下文管理策略，在工具结果轮次中保留推�
 
 在一般对话场景中，保留原始策略，当新用户消息到达时丢弃先前轮次的推理内容。
 
+![CleanShot 2026-04-24 at 18.39.27@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/10b35e9f7e5c343a-cleanshot-2026-04-24-at-18.39.27-2x.webp)
+
 快速指令
 
 在聊天机器人场景中，许多辅助任务（例如确定是否触发网络搜索、意图识别等）必须在生成响应之前执行。
@@ -435,6 +415,8 @@ DeepSeek-V3.2引入了上下文管理策略，在工具结果轮次中保留推�
 
 尽管它落后于领先的专有模型。
 
+![CleanShot 2026-04-24 at 18.27.23@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ed558c932357ebd3-cleanshot-2026-04-24-at-18.27.23-2x.webp)
+
 DeepSeek-V4-Pro-Max在推理基准测试中优于所有先前的开源模型，并在许多指标上与最先进的闭源模型相匹配，而较小的DeepSeek-V4-Flash-Max在代码和数学推理任务上也超越了之前最好的开源模型K2.6-Thinking。
 
 DeepSeek-V4-Pro和DeepSeek-V4-Flash在编程竞赛中表现出色，性能与GPT-5.4相当，这是开源模型首次在此任务上匹配闭源模型。
@@ -464,6 +446,8 @@ DeepSeek-V4-Flash在编码任务上表现不如DeepSeek-V4-Pro，特别是在Ter
 DeepSeek-V4-Pro在MRCR任务上优于Gemini-3.1-Pro，该任务衡量上下文内检索，但仍落后于Claude Opus 4.6。
 
 检索性能在128K上下文窗口内保持高度稳定。虽然在128K标记之后性能下降变得明显，但模型在百万token时的检索能力与专有和开源对应模型相比仍然非常强大。
+
+![CleanShot 2026-04-24 at 18.30.20@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/94a8724c8e9ffbe2-cleanshot-2026-04-24-at-18.30.20-2x.webp)
 
 与MRCR不同，CorpusQA类似于真实场景，评估结果也表明DeepSeek-V4-Pro优于Gemini-3.1-Pro。
 
@@ -511,6 +495,8 @@ DeepSeek-V4-Pro以显著优势优于DeepSeek-V3.2，在两个类别中都展示�
 
 DeepSeek-V4-Pro-Max在多样化的中文白领任务上优于Opus-4.6-Max，实现了令人印象深刻的63%非失败率，并在分析、生成和编辑任务中展示了一致的优势。
 
+![CleanShot 2026-04-24 at 18.36.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/9ea80b6a81441cd4-cleanshot-2026-04-24-at-18.36.15-2x.webp)
+
 详细的维度分数突出了模型在任务完成和内容质量方面的主要优势。
 
 代码智能体
@@ -538,9 +524,3 @@ DeepSeek-V4-Flash则在保持高性价比的同时，实现了与领先闭源模
 当然，架构的复杂性、训练稳定性的理论理解、以及在某些任务上与顶级闭源模型的差距，都是未来需要持续改进的方向。
 
 但这次发布已经清楚地表明，开源模型在效率和能力上都在快速追赶，百万级上下文的时代已经到来。
-
-© 2026
-
-·
-
-向阳乔木

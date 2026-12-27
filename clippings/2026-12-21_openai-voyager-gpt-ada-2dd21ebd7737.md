@@ -55,48 +55,6 @@ prompt_versions:
   web_feed_classifier: f077a6a1b8fd
 ---
 
-OpenAI 推出 Voyager：工程师 88 条消息、两天时间，造出一个 JavaScript 引擎 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# OpenAI 推出 Voyager：工程师 88 条消息、两天时间，造出一个 JavaScript 引擎
-
-AI资讯
-
-·
-
-2026年12月21日
-
-·
-
-57 次阅读
-
-·
-
-约 19 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 一位 OpenAI 工程师用两天时间，从零做出了一个 JavaScript 引擎。
 
 整个过程中他只发了 178 条消息，一共 4,157 个词。
@@ -105,7 +63,9 @@ AI资讯
 
 这个引擎目前已经在 OpenAI 内部使用，正在为上生产环境做准备。干活的模型叫 GPT-Ada，是 OpenAI 新计划 Voyager 推出的第一个模型。
 
-您的浏览器不支持视频播放
+![OpenAI Voyager](https://blog.qiaomu.ai/api/images/image/2026/12/99da6cc2eee14246-img-01-voyager-hero.jpg)
+
+<https://blog.qiaomu.ai/api/images/document/2026/12/vy2DfiRbof-vid-01-voyager-intro.mp4>
 
 OpenAI Voyager 官方开场视频：整段视频由 GPT-Ada 根据单条提示词一次运行生成。
 
@@ -118,6 +78,8 @@ Voyager 是 OpenAI 新推出的合作计划。它会把还没广泛开放的 AI 
 OpenAI 把这套做法叫"迭代部署"：先在小范围里看清能力和风险，再把学到的东西用到面向所有人的模型上。
 
 GPT-Ada 这个名字来自 19 世纪的数学家 Ada Lovelace。她当年就设想过，为算术设计的机器，有一天也能谱写音乐。
+
+![Ada Lovelace 肖像](https://blog.qiaomu.ai/api/images/image/2026/12/0422c152021ad682-img-02-ada-lovelace.png)
 
 AMD 应用 AI 企业院士 Alex Starr 的评价是：GPT-Ada 在复杂芯片设计任务中，做到了以往其他模型做不到的事，AI 驱动设计的转折点比预期来得更快。
 
@@ -141,51 +103,28 @@ AMD 应用 AI 企业院士 Alex Starr 的评价是：GPT-Ada 在复杂芯片设�
 
 结果是：在最高推理强度下，90% 的设计同时满足三项标准，并在每一个留出的测试负载上都跑赢了参考核。仿真里，这颗核成功启动了 Linux，也通过了内存测试。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/d3f3bcb472c97a48-vid-02-riscv-linux.mp4>
 
 GPT-Ada 从零设计的 64 位 RISC-V 处理器核在仿真中启动 Linux 并通过内存测试。
 
 性能差距更直观。吞吐量用"每周期完成指令数 × 估算最高频率"来估算：
 
-模型
-
-合格设计的平均吞吐量（相对参考核）
-
-GPT-Ada
-
-5.0×
-
-GPT-6.3 Astra
-
-2.1×
-
-GPT-6.2 Astra
-
-1.6×
+| 模型 | 合格设计的平均吞吐量（相对参考核） |
+| --- | --- |
+| GPT-Ada | 5.0× |
+| GPT-6.3 Astra | 2.1× |
+| GPT-6.2 Astra | 1.6× |
 
 上一代模型只比参考核快一倍多，GPT-Ada 直接到了五倍。这意味着模型已经能自己做出有竞争力的架构取舍，光把电路写对已经不是它的上限。
 
 第三方测试的结果也差不多。SemiAnalysis 的 GDPx 基准里有芯片设计部分，考的是找设计缺陷、在功耗和面积限制内提性能、优化物理布局：
 
-模型
-
-GDPx 芯片设计得分
-
-GPT-Ada（持续模式）
-
-37.1%
-
-GPT-6.3 Astra（持续模式）
-
-29.4%
-
-Claude Fable 5.2（Max）
-
-15.6%
-
-GPT-6.2 Astra（Max）
-
-15.3%
+| 模型 | GDPx 芯片设计得分 |
+| --- | --- |
+| GPT-Ada（持续模式） | 37.1% |
+| GPT-6.3 Astra（持续模式） | 29.4% |
+| Claude Fable 5.2（Max） | 15.6% |
+| GPT-6.2 Astra（Max） | 15.3% |
 
 GPT-Ada 的分数是 Claude Fable 5.2 的两倍多。从设计电路到验证电路，AI 能接手的环节正在变多。
 
@@ -229,17 +168,17 @@ OpenAI 透露，下一代模型正在训练，目标是给 AMD MI455X 和 NVIDIA
 
 这个场景可以完全编辑。动画师可以单独改车外的天气，其他部分保持不变。这和"生成一段视频"差别很大，它交付的是一个能继续加工的工程文件。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/mXwwwGoOLE-vid-03-rally-render.mp4>
 
 雨中的拉力赛车（最终渲染）：由 Voyager 候选模型在 Blender 中根据文本构建，含 480Hz 路面物理仿真与 12 条代码生成音轨。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/_h7VW_siV--vid-04-rally-mesh.mp4>
 
 雨中的拉力赛车（线框网格视图）：可完整编辑的 3D 工程文件。
 
 在游戏方面，OpenAI 的一个小团队和动画电影《CRITTERZ》的制作团队合作，在一次短期冲刺里用 GPT-Ada 在虚幻引擎中把 CRITTERZ 岛做成了可玩的游戏。除了音乐，角色、动画、环境、玩法全部由模型生成。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/IUdW4NEjTL-vid-05-critterz-game-web.mp4>
 
 在虚幻引擎中生成的《CRITTERZ 岛》可玩游戏演示（除音乐外全部由 GPT-Ada 生成）。
 
@@ -247,25 +186,12 @@ OpenAI 透露，下一代模型正在训练，目标是给 AMD MI455X 和 NVIDIA
 
 在 Higgsfield 新推出的代码生成视频基准上，GPT-Ada 拿下最高分：
 
-模型
-
-Higgsfield Arena 1.0 得分
-
-GPT-Ada
-
-1,249
-
-Claude Fable 5.2
-
-1,036
-
-Gemini 4 Neon
-
-1,023
-
-Claude Opus 5.5
-
-919
+| 模型 | Higgsfield Arena 1.0 得分 |
+| --- | --- |
+| GPT-Ada | 1,249 |
+| Claude Fable 5.2 | 1,036 |
+| Gemini 4 Neon | 1,023 |
+| Claude Opus 5.5 | 919 |
 
 ## 机器人：会自己找角度，也会听老师纠正
 
@@ -273,47 +199,31 @@ Claude Opus 5.5
 
 OpenAI 的内部基准包含 50 项家庭和工厂常见任务，从用钥匙开挂锁，到在运动的传送带上分拣积木。无论在真实环境还是仿真环境，GPT-Ada 都比之前的模型强。更让团队意外的是，它对训练中从没见过的任务和物体也应付得很好，而且单项任务做得更快、更熟练。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/JwhHf6Jnv2-vid-06-robot-sim-real.mp4>
 
 左：3D 物理仿真环境；右：GPT-Ada 操控实验室真实机器人执行相同任务。
 
 在公开的 BEHAVIOR-1K 2026 仿真基准（100 项日常家务）上：
 
-模型
-
-完整任务成功率
-
-GPT-Ada（OpenAI）
-
-60.8%
-
-The North Star（华为诺亚 EAI 团队）
-
-48.2%
-
-IF1001（云天励飞）
-
-41.2%
-
-GPT-6.3 Astra（OpenAI）
-
-40.4%
-
-Cyber（小米机器人）
-
-39.6%
+| 模型 | 完整任务成功率 |
+| --- | --- |
+| GPT-Ada（OpenAI） | 60.8% |
+| The North Star（华为诺亚 EAI 团队） | 48.2% |
+| IF1001（云天励飞） | 41.2% |
+| GPT-6.3 Astra（OpenAI） | 40.4% |
+| Cyber（小米机器人） | 39.6% |
 
 数字之外，两个具体场景更能看出变化。
 
 扶正花瓶。 团队让机器人打开 3D 打印机，取出刚打印的花瓶，再关门。取出时模型发现花瓶歪了。它抬起空着的那只手，用手腕摄像头拍一个侧面视角，再靠这个视角引导另一只手把花瓶扶正，放到打印机旁边。这个过程（四次操作约 73 分钟，含连接中断）被压缩成 58 秒的视频。没人教它"换个角度看看"，它是自己想到的。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/A0GfrwqGWn-vid-07-robot-vase.mp4>
 
 双臂机器人从 3D 打印机取出花瓶，自主抬起另一只手腕摄像头观察并扶正（约 73 分钟压缩至 58 秒）。
 
 学弹钢琴。 一位研究员像钢琴老师一样，指导机器人练柴可夫斯基的《糖梅仙子之舞》。每两次演奏之间，模型先在仿真里试不同的手部动作，再上钢琴弹。某一段 59 个音符，机器人从错 12 个，进步到全部弹对，用时不到 20 分钟。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/E0hORVrVbK-vid-08-robot-piano.mp4>
 
 机器人在研究员指导下练习《糖梅仙子之舞》，不到 20 分钟从错 12 个音符进步到 59 个音符全对。
 
@@ -331,35 +241,19 @@ OpenAI 希望和制造或使用机器人的组织合作，并提供实时机器�
 
 在 Diode 的 PCB Gym 基准（电路板元件布局与布线）最难的题目上：
 
-模型
-
-平均布局得分（0–100）
-
-GPT-Ada
-
-62.6
-
-GPT-6.3 Astra
-
-33.1
-
-GPT-6.2 Astra
-
-30.6
-
-Claude Fable 5.2
-
-24.5
-
-Gemini 4 Neon
-
-11.0
+| 模型 | 平均布局得分（0–100） |
+| --- | --- |
+| GPT-Ada | 62.6 |
+| GPT-6.3 Astra | 33.1 |
+| GPT-6.2 Astra | 30.6 |
+| Claude Fable 5.2 | 24.5 |
+| Gemini 4 Neon | 11.0 |
 
 内部的实体工程评估覆盖电路板布局、FreeCAD 设计、设备设计、流体与结构设计、物理预测五类任务，GPT-Ada 整体领先 GPT-6.3 Astra。
 
 在汽车设计研究里，模型会自己选材料、优化承重部件的几何形状、调整底盘，在下压力、风阻和速度之间找平衡。另一个例子是它从零设计了一台笔记本电脑，把主板、电池、散热和机壳整合进一个 3D 设计，还做了细致的工程检查，确保量产后能可靠运行。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/12/o-zNvlBM7M-vid-09-laptop-engineering.mp4>
 
 GPT-Ada 从零设计的笔记本电脑 3D 分解图与机壳内散热气流路径仿真。
 
@@ -371,29 +265,13 @@ OpenAI 用 ForecastBench 的 824 个问题做回测。这些问题来自九轮�
 
 对比对象是预测市场和预测社区的共识，参与者既有人类也有自动化系统。误差用布里尔分数衡量，高置信度的错判会被罚得更重。
 
-模型
-
-相对市场与社区共识的误差降幅
-
-Voyager 内部候选模型
-
-14.5%
-
-GPT-Ada
-
-7.8%
-
-GPT-6.3 Astra
-
-6.6%
-
-GPT-6.2 Astra
-
-4.3%
-
-GPT-6 Astra
-
-1.2%
+| 模型 | 相对市场与社区共识的误差降幅 |
+| --- | --- |
+| Voyager 内部候选模型 | 14.5% |
+| GPT-Ada | 7.8% |
+| GPT-6.3 Astra | 6.6% |
+| GPT-6.2 Astra | 4.3% |
+| GPT-6 Astra | 1.2% |
 
 能稳定跑赢"人类加机器"的市场共识，说明模型确实从公开信息里读出了别人没读出的信号。早期使用者还特别提到，GPT-Ada 能在开放式研究问题上，自己提出并深入探索有价值的新想法。
 

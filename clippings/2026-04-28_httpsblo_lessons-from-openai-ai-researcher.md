@@ -30,40 +30,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 一个25岁的AI研究员，在OpenAI学到了什么
-
-AI资讯
-
-·
-
-2026年4月28日
-
-·
-
-238 次阅读
-
-·
-
-约 11 分钟
-
 卡琳娜·阮（Karina Nguyen），她25岁，二十多岁的前半段，全部花在了Claude和ChatGPT上。先在Anthropic，后在OpenAI，参与构建了如今数十亿人每天都在用的系统。
 
 最近她离开OpenAI，写下这篇文章。
@@ -76,7 +42,8 @@ AI资讯
 
 她还参与撰写了SimpleQA论文，以及最近发布的PostTrainBench基准测试。
 
-> SimpleQA https://arxiv.org/pdf/2411.04368PostTrainBench https://arxiv.org/pdf/2603.08640
+> SimpleQA [https://arxiv.org/pdf/2411.04368](https://arxiv.org/pdf/2411.04368)
+> PostTrainBench [https://arxiv.org/pdf/2603.08640](https://arxiv.org/pdf/2603.08640)
 
 她的判断是：如果AGI 在2到5年内到来，现在正是创造新事物的最好时机。
 
@@ -311,11 +278,3 @@ Anthropic在ChatGPT谄媚事件让所有人都意识到风险之前，就已经�
 ## 最后她说了什么
 
 文章结尾，她想把接下来的时间，花在那些还没有人涉足的难题上：教AI同理心、讲故事的能力、创造性判断力，让AI系统真正对齐人类在乎的东西，以及构思人类和AI以全新方式互动的产品形态。
-
-© 2026
-
-·
-
-向阳乔木
-
-一个25岁的AI研究员，在OpenAI学到了什么 · 乔木博客

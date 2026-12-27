@@ -20,41 +20,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Anthropic研究员万字长文：没人教过你怎么做研究
-
-论文学习
-
-·
-
-2026年6月14日
-
-·
-
-145 次阅读
-
-·
-
-约 9 分钟
-
-> https://x.com/itsreallyvivek/status/2064686372737454155
+> [https://x.com/itsreallyvivek/status/2064686372737454155](https://x.com/itsreallyvivek/status/2064686372737454155)
 
 Richard Hamming在贝尔实验室有个习惯，让他在午餐桌上很不受欢迎。
 
@@ -243,9 +209,3 @@ Pasteur说运气偏爱有准备的头脑，Hamming在这句话上建立了整个
 给它们几年时间，它们会产生从外面看起来像运气的职业生涯。
 
 比感觉必要的时间更早开始复利。未来的你已经知道，现在是最便宜的阶段。
-
-© 2026
-
-·
-
-向阳乔木

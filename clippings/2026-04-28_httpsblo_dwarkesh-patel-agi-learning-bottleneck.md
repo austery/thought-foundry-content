@@ -29,40 +29,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AGI还要多久？一个国际知名 AI KOL 的真实困惑
-
-AI资讯
-
-·
-
-2026年4月28日
-
-·
-
-355 次阅读
-
-·
-
-约 15 分钟
-
 Dwarkesh Patel（德瓦克什·帕特尔）是硅谷科技圈里挺有意思的一个人。
 
 他做播客，专门采访AI领域最顶尖的研究员，嘉宾包括Dario Amodei（Anthropic CEO）、Ilya Sutskever（OpenAI联合创始人）、Andrej Karpathy（前Tesla AI总监、前OpenAI研究员）这些人。
@@ -73,7 +39,7 @@ Dwarkesh Patel（德瓦克什·帕特尔）是硅谷科技圈里挺有意思的�
 
 虽然过去了快一年，内容还是值得读
 
-> https://www.dwarkesh.com/p/timelines-june-2025
+> [https://www.dwarkesh.com/p/timelines-june-2025](https://www.dwarkesh.com/p/timelines-june-2025)
 
 ## 先说他的基本立场
 
@@ -317,6 +283,8 @@ AI会被广泛部署到经济的各个角落，做各种工作，同时在工作
 
 所以他的结论是：要么AGI在这个十年内发生，要么之后每年的概率反而会变低，而不是线性累积。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/6007a62f4c659474-image.png)
+
 用他自己的话说："AGI要么在这个十年，要么就得等很久。"
 
 ## 评论区里值得看的两个回应
@@ -374,9 +342,3 @@ Dwarkesh说他不期待看到某个实验室突然宣布"持续学习问题已�
 还是说，等我们意识到的时候，那个"迅速成为超级智能"的过程已经开始了？
 
 这个问题，我现在没有答案。
-
-© 2026
-
-·
-
-向阳乔木

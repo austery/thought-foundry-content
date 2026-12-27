@@ -22,53 +22,11 @@ draft: true
 status: evergreen
 ---
 
-LongCat-2.0 深度解读：一个用国产芯片训练的万亿参数模型，到底做了什么 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# LongCat-2.0 深度解读：一个用国产芯片训练的万亿参数模型，到底做了什么
-
-论文学习
-
-·
-
-2026年7月1日
-
-·
-
-260 次阅读
-
-·
-
-约 23 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 一个模型，1.6 万亿个参数，跑在 5 万片国产芯片上，训练了超过 35 万亿个 token，全程没有出过一次无法恢复的严重故障。
 
 确实有点厉害，让 AI 辅助阅读解读下所有技术细节。
 
-> https://longcat.chat/blog/longcat-2.0/
+> [https://longcat.chat/blog/longcat-2.0/](https://longcat.chat/blog/longcat-2.0/)
 
 35 万亿 token，大概是全球所有书籍文字总量的几十倍。
 
@@ -77,6 +35,8 @@ AI资讯
 而"全程无回滚"，意味着这场马拉松从头跑到尾，没有一次因为出错而被迫退回重来。
 
 这就是 LongCat-2.0，2026 年 6 月 30 日正式发布并开源。
+
+![CleanShot 2026-07-01 at 11.35.00@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/3441d86e2882eadf-cleanshot-2026-07-01-at-11.35.00-2x.webp)
 
 ## 先搞懂两个基础概念，后面才能读懂
 
@@ -111,6 +71,8 @@ LongCat-2.0 的总参数是 1.6 万亿，但每次处理一个 token（可以理
 35 万亿 token，换算成中文，大概是 50 到 70 万亿个汉字。
 
 好，基础打完了，我们开始拆解 LongCat-2.0 的每一个技术决策。
+
+![CleanShot 2026-07-01 at 11.58.09@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/508b53d0cd6bf898-cleanshot-2026-07-01-at-11.58.09-2x.png)
 
 ## 架构改进一：LSA，让模型读长文不再"喘不过气"
 
@@ -221,6 +183,8 @@ CLI 在这里的应用更激进：3 个 Draft 步骤共用一次索引结果，S
 N-gram 的意思是"N 个连续 token 的组合"。
 
 LongCat-2.0 用的是 5-gram，即每次看 5 个连续 token 的组合。
+
+![CleanShot 2026-07-01 at 11.41.57@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/7a1485824498078c-cleanshot-2026-07-01-at-11.41.57-2x.png)
 
 为什么要这样做？因为很多语义是由词的组合决定的，而不是单个词。
 
@@ -420,6 +384,8 @@ Weight Prefetch 利用这块大 L2 缓存，在前一个算子还在计算时，
 
 ## 后训练：三组专家，一套融合架构
 
+![CleanShot 2026-07-01 at 11.56.20@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/b1c9f8ed8cb3ffe1-cleanshot-2026-07-01-at-11.56.20-2x.webp)
+
 模型训练完成后，还需要"后训练"来让它真正好用。
 
 LongCat-2.0 的后训练引入了三大专家组，分工明确。
@@ -477,6 +443,8 @@ FORTE：面向 15 类企业职业的办公 Agent 评测，模拟真实的职场�
 GPQA-diamond：由博士级专家设计的科学问题，涵盖物理、化学、生物等领域，专门测试模型的深度知识理解能力。
 
 LongCat-2.0 得 88.9 分，低于 Gemini 3.1 Pro（94.3）和 GPT-5.5（93.6）。
+
+![CleanShot 2026-07-01 at 11.57.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/2323e067cb7f4a30-cleanshot-2026-07-01-at-11.57.15-2x.webp)
 
 怎么理解这张表？
 

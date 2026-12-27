@@ -54,41 +54,10 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 超越U-Net：Transformer在扩散模型中的高效与稳定表现
-
-论文学习
-
-·
-
-2026年5月12日
-
-·
-
-594 次阅读
-
-·
-
-约 37 分钟
-
-> 论文原文：Scalable Diffusion Models with TransformersarXiv：https://arxiv.org/abs/2212.09748发布日期：2022-12-19作者：William Peebles et al.（UC Berkeley / New York University）
+> 论文原文：Scalable Diffusion Models with Transformers
+> arXiv：[https://arxiv.org/abs/2212.09748](https://arxiv.org/abs/2212.09748)
+> 发布日期：2022-12-19
+> 作者：William Peebles et al.（UC Berkeley / New York University）
 
 2022 年底，两个年轻研究者，William Peebles 和 Saining Xie（谢赛宁）。
 
@@ -110,6 +79,8 @@ FID 从之前的最优 3.60 降到了 2.27，同时证明了一件更深远的�
 
 从发表到今天（2026 年 5 月），不到 4 年，它已经是 FLUX.1、Stable Diffusion 3、以及据说是 Sora 背后架构的核心来源。
 
+![生成图片，杂志科普风格，有趣生动](https://blog.qiaomu.ai/api/images/image/2026/05/ai-2XMjVj67Oq-image.webp)
+
 ## U-Net 是怎么统治扩散模型的
 
 要理解 DiT 的意义，得先回到 2020 到 2022 年那段时间，弄清楚 U-Net 是怎么成为扩散模型默认骨干的。
@@ -121,6 +92,8 @@ FID 从之前的最优 3.60 降到了 2.27，同时证明了一件更深远的�
 这个去噪网络需要处理的是图像，一个有宽有高有通道的二维张量。
 
 > U-Net：一种卷积神经网络架构，因整体形状像字母 U 而得名。编码器部分逐步下采样、压缩图像，提取高级语义特征；解码器部分逐步上采样还原空间分辨率；两侧通过"跳跃连接"把相同分辨率的编码器特征直接传给解码器，帮助还原高频细节。最初由 Ronneberger 等人 2015 年提出，用于医学图像分割，后来被 Ho 等人引入扩散模型。
+
+![生成解释图，科普动漫风格，简洁清晰](https://blog.qiaomu.ai/api/images/image/2026/05/ai-pwtlDuxJK_-image.webp)
 
 Ho 等人 2020 年的 DDPM 把 U-Net 带进扩散模型，当时这是一个很自然的选择。
 
@@ -174,6 +147,8 @@ DiT 最核心的工程决策，叫 Patchify，把图像切成小块（patch）�
 
 > VAE（变分自动编码器，Variational Autoencoder）：一种生成模型，包含编码器和解码器两部分。编码器把输入数据压缩到低维潜在表示，解码器把潜在表示还原成数据。在 DiT 和 Stable Diffusion 里，VAE 用来在像素空间和潜在空间之间转换，扩散过程本身只在潜在空间里运行。
 
+![图1：DiT 整体框架与不同规模下的扩展效果](https://blog.qiaomu.ai/api/images/image/2026/05/31ed09698f74b035-teaser_new.png)
+
 看这张图，左边那组气泡图说了一件关键的事：DiT 模型的计算量（Gflops，气泡大小）越大，FID 越低（图像质量越好），而且这个关系非常规律，几乎是一条斜线。右边那组图展示了 DiT-XL/2 在同样计算量下，比之前所有 U-Net 扩散模型都好。
 
 这就是为什么研究者们兴奋。
@@ -222,6 +197,8 @@ DiT 最核心的工程决策，叫 Patchify，把图像切成小块（patch）�
 
 训练到 400K 步时，adaLN-Zero 的 FID 几乎是 In-Context Conditioning 的一半。
 
+![图2：DiT 架构细节与条件注入方式的比较实验](https://blog.qiaomu.ai/api/images/image/2026/05/0498dfc443e5b6b3-conditioning.png)
+
 为什么 adaLN-Zero 这么好？从两个角度来理解：
 
 其一，adaLN 的条件调制是全局的，对每个 token 施加相同的归一化变换。
@@ -238,6 +215,8 @@ DiT 最核心的工程决策，叫 Patchify，把图像切成小块（patch）�
 
 比第一天就被扔一堆任务、手忙脚乱，效率要高得多。
 
+![图3：DiT 完整架构与 DiT block 内部结构](https://blog.qiaomu.ai/api/images/image/2026/05/2bf664b06444fac2-block.png)
+
 从这张架构图里，你能看到完整的 DiT 流程：输入潜在表示先被 Patchify 切成 token，加位置编码，然后过一系列 DiT block，最后通过一个线性层解码回与输入同样大小的噪声预测和协方差预测。
 
 每个 DiT block 里，adaLN-Zero 的条件嵌入通过一个共享 MLP 预测出六个参数，分别控制自注意力和前馈网络之前的归一化，以及残差连接之前的维度缩放。
@@ -253,6 +232,8 @@ patch size 越小，切出来的 token 数越多，Gflops 越大，图像质量�
 token 数量翻 4 倍，Gflops 至少也翻 4 倍（注意力的计算复杂度是 token 数的平方）。
 
 > Patch Size（块尺寸）：DiT 中将潜在表示切分成小块时每块的边长。DiT 论文里测试了 p=2、p=4、p=8 三种配置。p 越小，token 序列越长，计算量越大，模型能感知的空间细节越精细，生成质量一般也越好。实践中 p 是在质量和计算成本之间权衡的关键参数。
+
+![图4：Patch Size 对 DiT 输入 token 序列长度的影响](https://blog.qiaomu.ai/api/images/image/2026/05/763f92346709eb79-patches.png)
 
 这张图直观展示了：同样的 32×32×4 潜在表示，patch size=8 时得到 16 个 token，patch size=4 时得到 64 个，patch size=2 时得到 256 个。
 
@@ -279,6 +260,8 @@ Peebles 做了一个实验：同样是 DiT-S（最小的 DiT 模型），如果 
 > FID（Fréchet Inception Distance，弗雷歇初始距离）：衡量生成图像质量的标准指标，通过比较真实图像和生成图像在 Inception 网络特征空间中的分布距离来计算。FID 越低表示生成图像越接近真实图像的分布质量。FID-50K 表示用 50000 张生成图像计算得到的 FID 值。
 
 > Gflops（Giga Floating Point Operations，十亿次浮点运算数）：衡量模型每次前向传播所需计算量的指标。Gflops 越大，意味着模型计算越复杂，但也通常意味着它能完成的变换越精细。与参数量不同，Gflops 会随着输入序列长度的变化而变化，更能反映实际的计算能力。
+
+![图5：Gflops 与 FID 的强相关关系](https://blog.qiaomu.ai/api/images/image/2026/05/5551f2b1d5b534f1-gflops-fid-50k.png)
 
 这张图是整篇论文里最有力的一张。
 
@@ -362,57 +345,16 @@ DiT 的训练稳定性，很大程度上来自 adaLN-Zero 的初始化设计。
 
 这四种模型大小借鉴了 ViT 的命名惯例：
 
-模型
-
-Transformer 层数
-
-隐藏层维度
-
-注意力头数
-
-Gflops（latent 32×32, p=4）
-
-DiT-S
-
-12
-
-384
-
-6
-
-1.4
-
-DiT-B
-
-12
-
-768
-
-12
-
-5.6
-
-DiT-L
-
-24
-
-1024
-
-16
-
-19.7
-
-DiT-XL
-
-28
-
-1152
-
-16
-
-29.1
+| 模型 | Transformer 层数 | 隐藏层维度 | 注意力头数 | Gflops（latent 32×32, p=4） |
+| --- | --- | --- | --- | --- |
+| DiT-S | 12 | 384 | 6 | 1.4 |
+| DiT-B | 12 | 768 | 12 | 5.6 |
+| DiT-L | 24 | 1024 | 16 | 19.7 |
+| DiT-XL | 28 | 1152 | 16 | 29.1 |
 
 把这 12 个模型的训练曲线并排放在一起，就能看到规模扩展规律有多稳健。
+
+![图6：训练各阶段，扩大模型规模持续改善 FID](https://blog.qiaomu.ai/api/images/image/2026/05/249d6f96e9e2a4e5-scaling_new.png)
 
 上半部分固定 patch size，增大模型：从 S 到 B 到 L 到 XL，FID 在训练的每一个阶段都持续下降，没有例外。
 
@@ -421,6 +363,8 @@ DiT-XL
 这意味着什么？意味着研究者在训练早期就能预判最终哪个模型会更好。如果在 100K 步时 XL/2 已经明显优于 L/2，那没有理由相信继续训练到 7M 步会反转这个结论。
 
 这让资源分配更理性，不用把每个候选配置都跑完整才能做决定。
+
+![图7：相同噪声种子，直观感受规模扩展效果](https://blog.qiaomu.ai/api/images/image/2026/05/19e94133c2c26556-visual_scaling_new_web.jpg)
 
 这张图用相同的初始噪声和类别标签，从所有 12 种模型各采样一张图。
 
@@ -437,6 +381,8 @@ Peebles 测量了在相同训练计算量（training Gflops × 训练步数）�
 结果发现：大模型在每单位计算量上，比小模型更高效。
 
 换句话说，把计算预算全押在一个大模型上，比把同样预算分散在多个小模型上，最终得到的性能更好。
+
+![图8：训练计算量越大，大模型越高效](https://blog.qiaomu.ai/api/images/image/2026/05/f714a5776a64666b-training-complexity-fid-50k-inset.png)
 
 这张图的横轴是训练总 Gflops（模型 Gflops × batch size × 训练步数），纵轴是 FID。
 
@@ -460,65 +406,13 @@ Peebles 测量了在相同训练计算量（training Gflops × 训练步数）�
 
 256×256 分辨率：
 
-模型
-
-FID (↓)
-
-sFID (↓)
-
-Inception Score (↑)
-
-Gflops
-
-BigGAN-deep
-
-6.95
-
-7.36
-
-171.4
-
--
-
-StyleGAN-XL
-
-2.30
-
-4.02
-
-265.12
-
--
-
-ADM-G（U-Net 最强基线）
-
-4.59
-
-5.25
-
-186.70
-
-1120
-
-LDM-4-G（Stable Diffusion 前身）
-
-3.60
-
--
-
-247.67
-
-103.6
-
-DiT-XL/2-G（本文）
-
-2.27
-
-4.60
-
-278.24
-
-118.6
+| 模型 | FID (↓) | sFID (↓) | Inception Score (↑) | Gflops |
+| --- | --- | --- | --- | --- |
+| BigGAN-deep | 6.95 | 7.36 | 171.4 | - |
+| StyleGAN-XL | 2.30 | 4.02 | 265.12 | - |
+| ADM-G（U-Net 最强基线） | 4.59 | 5.25 | 186.70 | 1120 |
+| LDM-4-G（Stable Diffusion 前身） | 3.60 | - | 247.67 | 103.6 |
+| DiT-XL/2-G（本文） | 2.27 | 4.60 | 278.24 | 118.6 |
 
 FID 2.27，打破了所有此前发布的扩散模型和 GAN 的记录。
 
@@ -674,10 +568,7 @@ U-Net 确实没什么问题，当时的扩散模型已经能生成非常好看�
 
 2022 年 12 月，这根绳子解开了。
 
-> 论文原文：Scalable Diffusion Models with TransformersarXiv：https://arxiv.org/abs/2212.09748发布日期：2022-12-19作者：William Peebles et al.（UC Berkeley / New York University）
-
-© 2026
-
-·
-
-向阳乔木
+> 论文原文：Scalable Diffusion Models with Transformers
+> arXiv：[https://arxiv.org/abs/2212.09748](https://arxiv.org/abs/2212.09748)
+> 发布日期：2022-12-19
+> 作者：William Peebles et al.（UC Berkeley / New York University）

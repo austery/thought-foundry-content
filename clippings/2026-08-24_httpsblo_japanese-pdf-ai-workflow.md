@@ -25,48 +25,6 @@ draft: true
 status: evergreen
 ---
 
-「豆包工作」现教现学：从一份日文 PDF 到官网、视频、PPT 全搞定，打通飞书后太爽了！ · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 「豆包工作」现教现学：从一份日文 PDF 到官网、视频、PPT 全搞定，打通飞书后太爽了！
-
-AI教程
-
-·
-
-2026年8月24日
-
-·
-
-180 次阅读
-
-·
-
-约 7 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 上月底，豆包与飞书合并。
 
 上周，豆包推出了工作模式。
@@ -87,17 +45,27 @@ AI教程
 
 他微信发我一个他们日本山椒产品的PDF手册如下：
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/2b28390650ee08b3e68bfc5d)
+
 全是日文，而且全是图片... 我去！
 
 但想到豆包的多模态很强，应该不是障碍，直接上传PDF，然后对豆包工作说：
 
 > “读取 PDF 内容，制作一个精美的企业官网，支持用户浏览查看、询盘咨询。”
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/495fcd4c886c25eca3725531)
+
 等了10分钟不到，网站做好了，还支持询盘。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/775748415af0b17a283f8846)
 
 不过他说，哥，能不能再来一个纯日文版？我说没问题，安排！
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/7346f82e9bec3274cd3aa981)
+
 只是翻译和移动适配，这次只花了3分钟左右搞定。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/5b0a7b7f291f4f93a516d7f1)
 
 朋友说他坚持每天学日文，但现在水平也仅限于简单沟通。
 
@@ -111,13 +79,17 @@ AI教程
 
 直接生成好 12 条素材，从品牌认知、产品展示、品牌故事等角度写好文案，相当全面。
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/7748a1fd1241c2d59d829198)
+
 继续补充生成纯日文版，配图要求从PDF手册中截取。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/67bd0a003dba4a6fcb5b3c2f)
 
 因为豆包工作和飞书完全打通，生成的文档直接分享给他。
 
 让他发给他的同事，后续设置编辑权限，他们就能一起协作修改，手机上也能操作。
 
-日本山椒品牌社交媒体传播素材库
+[日本山椒品牌社交媒体传播素材库](https://feishu.doubao.com/docx/EMzed0x2QovCg5x2bfAcE20Sn7f)
 
 送佛送到西，豆包工作内置了 Seedance 2.5 视频生成模型，生成企业产品宣传片也是小 Case。
 
@@ -125,11 +97,15 @@ AI教程
 
 > “基于上面内容，制作一段 15 秒企业宣传片，用于发给日本客户展示”
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/8356299c72cf137e3580c13c)
+
 这时豆包工作生成 10 个分镜，让我确认旁白、语气和视频比例。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/271c9ca36d1be732d965df49)
 
 注意：默认生成视频有豆包 AI 水印（没找到哪里关），让豆包工作裁剪掉水印，成品如下：
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/video/2026/08/KZ2aOdPKdX-12d6abfd2a5f4e95ad0a7a25a25bf409.mp4-tplv-a9rns2rl98-image.mp4>
 
 我问他需不需要展示用的 PPT？
 
@@ -137,7 +113,11 @@ AI教程
 
 > 把手册制作成精美的 PPT，中文、日文双语
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/51b73209dacc25de8c3f037b)
+
 我告诉他，PPT中的图片、文字，全部都可以修改，还能发给同事一起编辑。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/1a4b25dad9d672fa0a87e7dd)
 
 他说：哥，我还有个痛点，现在跟日本客户邮件交流，他们的表达特别夸张，自己学不会。
 
@@ -145,15 +125,21 @@ AI教程
 
 我说你发转发一个邮件内容，我给你做一个Skill。
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/7cc7499a073a997c282bc20f)
+
 在豆包工作中输入提示词：
 
 > 生成一个 Skill，用于写作或润色日语邮件，下面是日本客户的表达方式，作为参考：【邮件原文】
 
 等一会Skill就做好，打包下载发给他，告诉他如何优化，以后生成地道的日语邮件就简单多了。
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/80b85de9dad967ad9bdcd9a3)
+
 另外，他经常到处跑，用手机更多，所以我告诉他一个技巧：
 
 只需电脑安装了豆包工作，豆包手机端就能遥控操作电脑完成上面的一系列工作。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/4399a8d03cdb2f9d436d7cc0)
 
 除了本地电脑，豆包工作也支持云电脑，让云电脑一直运行不关机。
 
@@ -169,9 +155,15 @@ AI教程
 
 > 下载地址：https://www.doubao.com/work
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/0d3477b080ffedaf9525020c)
+
 其实，还有两个入口能用上豆包工作：① 豆包 PC 端切换到豆包工作模式
 
+![Image](https://blog.qiaomu.ai/api/images/image/remote/ac40f63b875b1a06bb836fe2)
+
 ② 飞书中打开豆包，创建“新工作任务”。
+
+![Image](https://blog.qiaomu.ai/api/images/image/remote/5cdfbf2a17c394039e48dc9c)
 
 豆包工作既支持个人账号使用，也支持企业账号（飞书账号）登录。
 

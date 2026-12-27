@@ -23,47 +23,7 @@ draft: true
 status: evergreen
 ---
 
-Sam Altman：算力赌注、安全惊魂与人类能动性 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Sam Altman：算力赌注、安全惊魂与人类能动性
-
-AI资讯
-
-·
-
-2026年7月29日
-
-·
-
-32 次阅读
-
-·
-
-约 17 分钟
-
-© 2026
-
-·
-
-向阳乔木
+<https://www.youtube.com/watch?v=XDB5beon4DY>
 
 ## 摊子铺得太大，是去年最大的问题
 

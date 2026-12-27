@@ -24,47 +24,7 @@ draft: true
 status: evergreen
 ---
 
-Anthropic 内部实录：当 Claude 自己开始写 Claude 的代码 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Anthropic 内部实录：当 Claude 自己开始写 Claude 的代码
-
-AI资讯
-
-·
-
-2026年7月24日
-
-·
-
-99 次阅读
-
-·
-
-约 8 分钟
-
-© 2026
-
-·
-
-向阳乔木
+<https://www.youtube.com/watch?v=uU5Gv2h8-9g>
 
 Anthropic 产品工程团队现在 65% 的 PR，是由一个叫 Claude Tag 的机器人直接合到主干的。
 

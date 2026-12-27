@@ -38,40 +38,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# LLM 基准测试完全指南：哪些分数真的有用？（2026年2月版）
-
-AI教程
-
-·
-
-2026年4月25日
-
-·
-
-1223 次阅读
-
-·
-
-约 28 分钟
-
 最近大模型扎堆发布，如昨天DeepSeek V4发布，OpenAI GPT5.5发布，还有最近的Opus 4.7、Kimi2.6等等。
 
 每次大模型发布，大家都会都会附上一串基准测试分数，MMLU、GPQA、HumanEval、HLE……数字一个比一个高，图表一张比一张好看。
@@ -80,7 +46,7 @@ AI教程
 
 让GPT调研，找到篇非常好的参考
 
-> https://www.lxt.ai/blog/llm-benchmarks/
+> [https://www.lxt.ai/blog/llm-benchmarks/](https://www.lxt.ai/blog/llm-benchmarks/?utm_source=chatgpt.com)
 
 然后，我跟AI讨论，让它不断完善并举例，写了篇科普文。
 
@@ -132,7 +98,8 @@ MMLU（大规模多任务语言理解）覆盖57个学科、超过16,000道四�
 
 典型题目（专业法律类）：
 
-> 根据《美国联邦证据规则》第801条，以下哪种陈述不构成传闻证据（hearsay）？A. 证人在法庭外作出的、用于证明所述事项真实性的口头陈述 B. 被告在庭审前向警察作出的认罪陈述，由警察在庭上转述 C. 证人用于质疑其自身先前证词一致性的庭外陈述 D. 受害者向朋友描述袭击经过的信件，由朋友在庭上朗读
+> 根据《美国联邦证据规则》第801条，以下哪种陈述不构成传闻证据（hearsay）？
+> A. 证人在法庭外作出的、用于证明所述事项真实性的口头陈述 B. 被告在庭审前向警察作出的认罪陈述，由警察在庭上转述 C. 证人用于质疑其自身先前证词一致性的庭外陈述 D. 受害者向朋友描述袭击经过的信件，由朋友在庭上朗读
 
 正确答案是C。这类题目需要模型真正理解法律概念的边界，而不只是记住关键词。
 
@@ -150,7 +117,8 @@ BBH包含23个任务，每一个都经过专门设计，确保模型无法通过
 
 典型题目（逻辑演绎类）：
 
-> 有五个人：Alice、Bob、Carol、Dave、Eve，站成一排。已知： Alice不站在Bob旁边。Carol站在Dave的左边。Eve站在队伍的最右端。Bob不站在队伍的最左端。Carol不站在队伍的最左端。问：谁站在队伍最左端？
+> 有五个人：Alice、Bob、Carol、Dave、Eve，站成一排。已知： Alice不站在Bob旁边。Carol站在Dave的左边。Eve站在队伍的最右端。Bob不站在队伍的最左端。Carol不站在队伍的最左端。
+> 问：谁站在队伍最左端？
 
 这类题目要求模型在多个约束条件之间同时推理，不能靠单一规则得出答案。
 
@@ -168,7 +136,8 @@ HellaSwag通过句子补全测试常识推理。
 
 典型题目：
 
-> 一名男子正在用砂纸打磨一块木板。他把木板翻过来，继续打磨另一面。接下来，他……A. 把砂纸折叠起来，放进抽屉 B. 用刷子蘸取油漆，开始涂抹木板表面 C. 检查木板表面是否光滑，用手指轻轻触摸 D. 把木板放进烤箱，等待它变硬
+> 一名男子正在用砂纸打磨一块木板。他把木板翻过来，继续打磨另一面。接下来，他……
+> A. 把砂纸折叠起来，放进抽屉 B. 用刷子蘸取油漆，开始涂抹木板表面 C. 检查木板表面是否光滑，用手指轻轻触摸 D. 把木板放进烤箱，等待它变硬
 
 正确答案是C。错误选项在语言上都说得通，但常识上不合理。
 
@@ -186,31 +155,19 @@ GPQA（Graduate-Level Google-Proof Q&A）的Diamond子集包含198道博士级�
 
 典型题目（量子化学类）：
 
-> 考虑一个由两个自旋-1/2粒子组成的系统，处于单态（singlet state）。如果对粒子A沿z轴方向测量自旋，得到+ℏ/2的结果，则在测量粒子A之后立即对粒子B沿x轴方向测量自旋，得到+ℏ/2的概率是多少？A. 0 B. 1/4 C. 1/2 D. 1
+> 考虑一个由两个自旋-1/2粒子组成的系统，处于单态（singlet state）。如果对粒子A沿z轴方向测量自旋，得到+ℏ/2的结果，则在测量粒子A之后立即对粒子B沿x轴方向测量自旋，得到+ℏ/2的概率是多少？
+> A. 0 B. 1/4 C. 1/2 D. 1
 
 正确答案是C。这道题需要同时理解量子纠缠、测量坍缩和不同方向自旋算符的关系。
 
 现状（2026年2月）：
 
-模型
-
-GPQA Diamond
-
-Gemini 3.1 Pro
-
-94.3%
-
-Claude Opus 4.6
-
-91.3%
-
-Qwen3.5-plus
-
-88.4%
-
-GPT-5.3 Codex
-
-81%
+| 模型 | GPQA Diamond |
+| --- | --- |
+| Gemini 3.1 Pro | 94.3% |
+| Claude Opus 4.6 | 91.3% |
+| Qwen3.5-plus | 88.4% |
+| GPT-5.3 Codex | 81% |
 
 顶端正在接近饱和，但在60-90%区间仍有清晰的区分度。
 
@@ -226,15 +183,15 @@ HumanEval包含164道Python编程题，每道题提供函数签名和文档字�
 
 典型题目：
 
-```
-<code class="language-python">def has_close_elements(numbers: List[float], threshold: float) -> bool:
+```python
+def has_close_elements(numbers: List[float], threshold: float) -> bool:
     """
     检查给定列表中是否有任意两个数字的距离小于给定阈值。
     >>> has_close_elements([1.0, 2.0, 3.0], 0.5)
     False
     >>> has_close_elements([1.0, 2.8, 3.0, 4.0, 5.0, 2.0], 0.3)
     True
-    """</code>
+    """
 ```
 
 这类题目相对直接，考察基础算法实现能力。
@@ -265,35 +222,21 @@ SWE-bench Verified要求模型解决来自真实开源代码库的GitHub Issue�
 
 典型任务（来自Django代码库，只是示例）：
 
-> Issue #12345：QuerySet.filter() 在使用 __in 查找时，如果传入空列表，在PostgreSQL上返回错误结果而不是空QuerySet。复现步骤：MyModel.objects.filter(id__in=[]) 应该返回空QuerySet，但实际返回了全部记录。请定位根本原因并提交修复。
+> Issue #12345：QuerySet.filter() 在使用 __in 查找时，如果传入空列表，在PostgreSQL上返回错误结果而不是空QuerySet。
+> 复现步骤：MyModel.objects.filter(id__in=[]) 应该返回空QuerySet，但实际返回了全部记录。
+> 请定位根本原因并提交修复。
 
 模型需要在不熟悉的代码库中导航，理解ORM的内部逻辑，写出正确的修复，还要确保不破坏其他测试。
 
 现状（2026年2月）：
 
-模型
-
-SWE-bench Verified
-
-Claude Opus 4.6
-
-80.8%
-
-Gemini 3.1 Pro
-
-80.6%
-
-MiniMax-M2.5
-
-80.2%
-
-Qwen3.5-plus
-
-76.4%
-
-GLM-5
-
-77.8%
+| 模型 | SWE-bench Verified |
+| --- | --- |
+| Claude Opus 4.6 | 80.8% |
+| Gemini 3.1 Pro | 80.6% |
+| MiniMax-M2.5 | 80.2% |
+| Qwen3.5-plus | 76.4% |
+| GLM-5 | 77.8% |
 
 因为题目来自真实软件开发，污染抵抗力极强。
 
@@ -307,7 +250,8 @@ LiveCodeBench每月从Codeforces、LeetCode等竞技编程平台抓取新发布�
 
 典型题目（图论类，难度：中等）：
 
-> 给定一个有向图，包含N个节点和M条边。定义一条路径的"价值"为路径上所有边权重的按位异或（XOR）。找出从节点1到节点N的所有路径中，价值最大的路径，输出该最大价值。约束：1 ≤ N ≤ 10⁴，1 ≤ M ≤ 10⁵，边权重为非负整数且小于2³⁰
+> 给定一个有向图，包含N个节点和M条边。定义一条路径的"价值"为路径上所有边权重的按位异或（XOR）。找出从节点1到节点N的所有路径中，价值最大的路径，输出该最大价值。
+> 约束：1 ≤ N ≤ 10⁴，1 ≤ M ≤ 10⁵，边权重为非负整数且小于2³⁰
 
 这类题目需要结合图算法和位运算的理解，不是靠记忆能解决的。
 
@@ -459,25 +403,12 @@ HLE（Humanity's Last Exam）由全球领域专家贡献的2,500道题组成，�
 
 现状（2026年2月）：
 
-模型
-
-HLE（含工具）
-
-Claude Opus 4.6
-
-53.1%
-
-Gemini 3.1 Pro
-
-51.4%
-
-GPT-5.3 Codex
-
-36%
-
-GLM-5
-
-32%
+| 模型 | HLE（含工具） |
+| --- | --- |
+| Claude Opus 4.6 | 53.1% |
+| Gemini 3.1 Pro | 51.4% |
+| GPT-5.3 Codex | 36% |
+| GLM-5 | 32% |
 
 工具访问和非工具访问之间的分数差距相当显著，这证实了HLE不只测原始知识，还测智能体推理能力。
 
@@ -487,117 +418,14 @@ GLM-5
 
 以下只选仍有实质区分度的基准，MMLU、HumanEval、GSM8K因全面饱和不作为主要对比维度。
 
-模型
-
-MMLU
-
-LiveCodeBench
-
-GPQA Diamond
-
-SWE-bench Verified
-
-HLE
-
-AIME 2025
-
-Terminal-Bench 2.0
-
-GPT-5.3 Codex
-
-93%
-
-71%
-
-81%
-
-— ¹
-
-36%
-
-94%
-
-77.3%
-
-Claude Opus 4.6
-
-91.1% ²
-
-—
-
-91.3%
-
-80.8%
-
-53.1% ³
-
-—
-
-65.4%
-
-Gemini 3.1 Pro
-
-—
-
-—
-
-94.3%
-
-80.6%
-
-51.4% ³
-
-—
-
-68.5%
-
-Qwen3.5-plus
-
-88.5%
-
-83.6%
-
-88.4%
-
-76.4%
-
-—
-
-91.3% ⁴
-
-52.5%
-
-MiniMax-M2.5
-
-85%
-
-65%
-
-62%
-
-80.2%
-
-—
-
-—
-
-—
-
-GLM-5（智谱）
-
-85%
-
-52%
-
-68.2%
-
-77.8%
-
-32%
-
-84%
-
-56.2%
+| 模型 | MMLU | LiveCodeBench | GPQA Diamond | SWE-bench Verified | HLE | AIME 2025 | Terminal-Bench 2.0 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| GPT-5.3 Codex | 93% | 71% | 81% | — ¹ | 36% | 94% | 77.3% |
+| Claude Opus 4.6 | 91.1% ² | — | 91.3% | 80.8% | 53.1% ³ | — | 65.4% |
+| Gemini 3.1 Pro | — | — | 94.3% | 80.6% | 51.4% ³ | — | 68.5% |
+| Qwen3.5-plus | 88.5% | 83.6% | 88.4% | 76.4% | — | 91.3% ⁴ | 52.5% |
+| MiniMax-M2.5 | 85% | 65% | 62% | 80.2% | — | — | — |
+| GLM-5（智谱） | 85% | 52% | 68.2% | 77.8% | 32% | 84% | 56.2% |
 
 ¹ GPT-5.3 Codex在更难的SWE-bench Pro变体上得分56.8%，SWE-bench Verified未独立报告。
 
@@ -619,61 +447,14 @@ MiniMax-M2.5在SWE-bench Verified上以80.2%接近领先水平，但其他基准
 
 ## 按用途选基准：实操速查矩阵
 
-用途
-
-推荐基准
-
-核心理由
-
-关键盲区
-
-客服对话
-
-MT-Bench、Chatbot Arena、TruthfulQA
-
-MT-Bench测多轮对话质量；Chatbot Arena捕捉真实用户偏好；TruthfulQA测高风险话题的事实准确性
-
-Chatbot Arena用户偏向英语技术用户，不代表你的目标受众；需要补充针对目标用户群的人工评估
-
-代码生成
-
-LiveCodeBench、SWE-bench Verified、HumanEval+
-
-LiveCodeBench抗污染；SWE-bench测端到端真实工程任务；HumanEval+暴露边缘情况
-
-避免用原版HumanEval作为唯一指标；93%的分数已无区分度
-
-多语言/本地化
-
-MGSM、HELM，加母语标注员人工评估
-
-MGSM测跨10种语言的数学推理一致性；HELM包含多语言公平性指标
-
-两者都不覆盖语言变体。MGSM测葡萄牙语，但不区分巴西和欧洲葡萄牙语。本地化关键应用必须补充母语标注员评估
-
-RAG检索增强
-
-RAGAS、HELM、GAIA
-
-RAGAS测检索质量、答案忠实度和上下文相关性；HELM评估校准度；GAIA测多步检索与综合
-
-RAGAS必须用你自己的文档语料库才有意义，通用RAG基准不反映你的数据分布
-
-智能体（工具调用、多步）
-
-GAIA、Terminal-Bench 2.0、SWE-bench Verified
-
-GAIA测真实世界多步任务；Terminal-Bench测实时编程环境中的智能体；SWE-bench测代码智能体
-
-智能体基准2026年仍在快速演进，建议每季度检查更新
-
-合规敏感（医疗、法律、金融）
-
-TruthfulQA、HELM、GPQA Diamond
-
-TruthfulQA专门测健康和法律类别的幻觉；HELM测公平性和偏见；GPQA Diamond测医学和科学领域的专家级推理
-
-通过HELM不等于符合HIPAA或法律专业标准。基准评估之外，仍需领域专家人工审查
+| 用途 | 推荐基准 | 核心理由 | 关键盲区 |
+| --- | --- | --- | --- |
+| 客服对话 | MT-Bench、Chatbot Arena、TruthfulQA | MT-Bench测多轮对话质量；Chatbot Arena捕捉真实用户偏好；TruthfulQA测高风险话题的事实准确性 | Chatbot Arena用户偏向英语技术用户，不代表你的目标受众；需要补充针对目标用户群的人工评估 |
+| 代码生成 | LiveCodeBench、SWE-bench Verified、HumanEval+ | LiveCodeBench抗污染；SWE-bench测端到端真实工程任务；HumanEval+暴露边缘情况 | 避免用原版HumanEval作为唯一指标；93%的分数已无区分度 |
+| 多语言/本地化 | MGSM、HELM，加母语标注员人工评估 | MGSM测跨10种语言的数学推理一致性；HELM包含多语言公平性指标 | 两者都不覆盖语言变体。MGSM测葡萄牙语，但不区分巴西和欧洲葡萄牙语。本地化关键应用必须补充母语标注员评估 |
+| RAG检索增强 | RAGAS、HELM、GAIA | RAGAS测检索质量、答案忠实度和上下文相关性；HELM评估校准度；GAIA测多步检索与综合 | RAGAS必须用你自己的文档语料库才有意义，通用RAG基准不反映你的数据分布 |
+| 智能体（工具调用、多步） | GAIA、Terminal-Bench 2.0、SWE-bench Verified | GAIA测真实世界多步任务；Terminal-Bench测实时编程环境中的智能体；SWE-bench测代码智能体 | 智能体基准2026年仍在快速演进，建议每季度检查更新 |
+| 合规敏感（医疗、法律、金融） | TruthfulQA、HELM、GPQA Diamond | TruthfulQA专门测健康和法律类别的幻觉；HELM测公平性和偏见；GPQA Diamond测医学和科学领域的专家级推理 | 通过HELM不等于符合HIPAA或法律专业标准。基准评估之外，仍需领域专家人工审查 |
 
 ## 基准测试和生产表现之间，真正的差距在哪里
 
@@ -771,8 +552,4 @@ LLM-as-a-judge（用另一个模型来评分）更快更便宜，但系统性地
 
 分数告诉你模型能做什么。只有你自己的测试，才能告诉你模型在你的场景里能做什么。
 
-© 2026
-
-·
-
-向阳乔木
+![根据内容生成简洁高级的封面](https://blog.qiaomu.ai/api/images/image/2026/04/ai-PnfQS4sj8q-image.png)

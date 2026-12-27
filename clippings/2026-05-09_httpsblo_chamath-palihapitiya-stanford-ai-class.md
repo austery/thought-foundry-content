@@ -28,39 +28,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 著名投资人 Chamath 在斯坦福的一堂课：AI 时代真正值钱的东西，不是模型
-
-播客解读
-
-·
-
-2026年5月9日
-
-·
-
-51 次阅读
-
-·
-
-约 25 分钟
+> <https://www.youtube.com/watch?v=HBMmK0NsUK0>
 
 一句话概括：
 
@@ -120,6 +88,8 @@ Chamath 说他思考任何技术问题，第一步都是找框架，他最常用
 
 > Open Systems Interconnection，互联网通信的七层架构模型，从最底层的物理连接到最顶层的应用，把网络通信拆成了七个层次
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/05/72e55d88baf35dee-image.webp)
+
 这个模型 1984 年就有了，但 Chamath 认为它的价值被严重低估。
 
 OSI 模型的每一层，都诞生了几千亿到万亿美金的公司。
@@ -167,6 +137,8 @@ OSI 模型的每一层，都诞生了几千亿到万亿美金的公司。
 全球正在往 AI 基础设施里砸几千亿到万亿美金。
 
 按照经典的技术采纳周期，先是炒作高峰，然后是幻灭低谷，最后才是真正的价值回归。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/05/941bec0e3aa8602d-image.webp)
 
 如果有一天有人问"ROI 在哪"，你必须指着实体经济说"这些企业的生产力提升了 50%"。
 
@@ -394,6 +366,8 @@ Chamath 的逻辑是这样的：如果有 80 个人的工作量，只雇 40 个�
 
 Elon Musk 拍过一张照片，Raptor 1、Raptor 2、Raptor 3 并排放在一起。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/05/6899a7384359fadc-image.webp)
+
 Raptor 1 是一团乱麻，管线缠绕，看着就头疼。
 
 Raptor 2 好了很多，但还是很粗糙、很野蛮。
@@ -542,10 +516,4 @@ Chamath 的正和逻辑有一个很具体的商业支撑：如果你想建网络
 
 原文标题： Stanford AI Club: Chamath on How to Win in the AI Era
 
-原文链接： https://www.youtube.com/watch?v=HBMmK0NsUK0
-
-© 2026
-
-·
-
-向阳乔木
+原文链接： [https://www.youtube.com/watch?v=HBMmK0NsUK0](https://www.youtube.com/watch?v=HBMmK0NsUK0)

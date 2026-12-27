@@ -23,49 +23,9 @@ draft: true
 status: evergreen
 ---
 
-扣子终于有桌面端了：云盘双向同步，AI办公终于打通“最后一公里” · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 扣子终于有桌面端了：云盘双向同步，AI办公终于打通“最后一公里”
-
-AI工具
-
-·
-
-2026年8月19日
-
-·
-
-212 次阅读
-
-·
-
-约 7 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 字节最近频频发力，扣子最近出了桌面端，主打也是办公场景。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODhjOTlmYTE0M2YxNDcyN2FmZGRiMDljMmRmNWVkMDdfY2U5NDFhNTE0NTIxZThjZjY3ZGNlZDdkMDU0NDM2MGZfSUQ6NzY3NTYzNjIxMDYyMzA3MzU3OV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 > https://www.coze.cn/overview
 
@@ -74,6 +34,8 @@ AI工具
 除读写本地文件更方便外，也能自动识别本地 Codex CLI、Claude Code 接入为 Agent，多 Agent 协作史诗级增强。
 
 模型方面，昨天 GLM 5.3 API 刚出，扣子就接上了，甚至有 Seedance 2.5、MiniMax H3 等顶级视频模型。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGNkOWI0OGIzMDZlN2VlM2U3MmVmNTBiYTQwYmE1YjhfOTc5NTFmZGVmMzk2ZDNlOTM3M2E2MjllZWYyMzg3NmFfSUQ6NzY3NTY4MTkwMDczODM4MjgwNF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 好模型 + 好 Agent = 好产出
 
@@ -95,6 +57,8 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 > https://m9xh7f7fzm.coze.site/
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjVhMTQyYTEzNDhhMDNlN2ExYWJmNWE3MmVkMGM4MjJfZTI3NzEzMGM1NzI4OTMyMTEzN2U4YTZmZDBhMGQyMDJfSUQ6NzY3NTYyMzA1ODIyOTUxMzQzNF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 开发网站过程中，顺带体验了扣子桌面端新功能 “深度截图”。
 
 启用方法：桌面端「设置 → 桌面端设置」→ 开启深度截图，然后在“设置->快捷键”中启用快捷键。
@@ -105,25 +69,39 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 更多有效上下文信息，对网页调试非常有用。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTIxM2JiZDQ2ODZjODJjMTRkN2YwZWU4YWExM2FjMjZfNzJjOGFlMWFkZDc3YzE1MDlhMDc4M2I0ZDE2NDkzZjNfSUQ6NzY3NTY1MjY4MDQwMDcxODc5MF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 除了网站，也需要 PPT 用于对外宣讲。
 
 发现扣子内置了 PPT Skill，在对话框中输入“/ppt” ，让 Agent 基于本地和网上资料生成一个PPT。
 
 没等几分钟就做好了，我仔细读了下，完全贴合书中要点，比如3M模型，1+N、干中学等等。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWYxZTZlYWM0Nzc2NTdkM2Y5NWNjN2Q1NTcxZjE1ODNfYTU4NGQ0ZWM5ZmVjYzJkMTg3YmViNTZjNjRmNjBlMGNfSUQ6NzY3NTYyNjU1MDY2NjY0NDQzN18xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 有趣的是，PPT虽然图片生成，但依然可以修改，双击任意一页，可以擦除不需要的元素，也能涂抹修改文字。
 
 这是把 Seedream 模型的图片编辑功能用到位了！
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTI4NThiMzBiNzJmNTZmZGMxMzQxZjlhMDFmNjJhZmVfMmJhYjVlNmVhOGEwOGI4NDZmODUyYWI5ZDg0ZGEwNTVfSUQ6NzY3NTY1Nzk0NzY1MzEzMTU1NV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 最后，顺手用扣子内置播客 Skill，生成了这本书的宣传播客，听了下，人声自然，解读也很到位。
 
-您的浏览器不支持音频播放
+<https://blog.qiaomu.ai/api/images/audio/2026/08/TbIOm6o93K--ai-.mp3>
 
 默认生成播客，都会带“扣子”口播，直接用怕不好，所以让 Agent 剪掉。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzUzYTAxZWM3MjFmMTMyMGVmMzZjYzBmMGM3NDVhNjFfODdmODlkZjQ5NzNjY2FjNTMxZGYxZWY0OTFjNzNiMDVfSUQ6NzY3NTY2MDMzNjU1NjczOTc3MF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 扣子桌面端安装后，会在电脑上添加一个扣子云盘，操作体验跟本地硬盘几乎没区别。
 
 所有云端 Agent 对话产出的文件，都会存在扣子云盘。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MDI3ZGUwY2I4ODA4Y2ZiYzc2ZmE1MmU5ZTg2ZjQ0ZGJfNWFmNThiMjYzYTIzMGZmMWEzNjcyNDk2OTVjOWQyNjFfSUQ6NzY3NTY2MDkwNjExMzYwMDQ5M18xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTc5ZGYxZTk5OTIzNWY4NWI5NGRjNTFmOWUyZDRhODNfNjk5OTk1MTE4NTY1NmEyYTQ4NzcyYTVkNDg5MjQyYTZfSUQ6NzY3NTY2MjY0ODcxNzQ3ODg3NV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTdkOWIzOTgyY2Q4ZWIyMGNkMTI5MTYwY2FkMGYyYTZfZTIzMzVmMGYxODg1NWY2MTJjZTBkMDgzMGEwNjQ3NTBfSUQ6NzY3NTY2MjcwNzg0MDQwNDY3Nl8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 这个设计就很巧妙，你可以任意拖拽本地文件到扣子云盘，云端 Agent 能读取，手机上也完全同步的。
 
@@ -139,6 +117,8 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 建议新建个Agent，操作路径：新建Agent->选择职业模版->自媒体运营达人
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTA3MzdhZTAzYWE4MGQyZWNkZTJjY2U0Y2QzMmIzMDJfZGM4Njk0YWY1Nzg0MWIzNDU0NmYzNTczOWNkMGYxY2NfSUQ6NzY3NTY2NzE4NzI2MDk2ODE3Nl8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 扣子官方内置了大量自媒体需要的技能（Skill），甚至连违禁词查询都有。
 
 用的时候，需要去官方合作平台申请一个免费 API：
@@ -147,19 +127,31 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 比如让它查询公众号、抖音最新的热门内容。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmEzN2FhMTc2ODc3YWVlNTY3MDJlNWI1ZDJmNmY2NjZfZTU0NzEzYzRhNGI2ZGM2ZTdmMWYxM2E5M2YwMzBkNTBfSUQ6NzY3NTY2ODA2NTM1OTQzMjkyN18xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 另外，我给这个 Agent 加了些自己的本地 Skill。
 
 做了这些后，一句话就能让这个 Agent 实现找热点、写文章，然后发到我的博客草稿箱。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MTcwZmRlNzZhNTlmM2NlZGQxMGE0NjM5MWY0NGQxZmZfMTM0N2E3NzI5MzBiZWEwMjUyZGM4NDI2MDRjZDhlOTFfSUQ6NzY3NTY2ODY1MTAxMzczNzQxMF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzM4YzI0YjA5OWY4OTEwNTI5MjA0ZTZiMjkxOGIzMTRfZDExZTFiYjQ0N2NmNzdhMTdkMzI2YmU2ZmE0OTY5MzdfSUQ6NzY3NTY2OTY1NjMzODE0MDA5Ml8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 我会经常读一些 AI 论文，没想到扣子也内置了 “科研助理” Agent模版。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MjJhZTJiYzRkNTFiY2E4MjVmZDgxMzQwYzU4NDQxZDFfOGVmYWJlZGU1ZDhjMDY5NWU2MzJhNzNiYTcxMDEzNjZfSUQ6NzY3NTY3MDA2ODc3MjA4MDgzOV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 跟上面类似，可以帮我实现论文查找解读、学习，一键发布的操作。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTIzNDQxOWQ4YWMzZTFjZTFkZGRiNjRjNDc5NWM2MGZfY2I4OWNmYWJlYzcxYzUzNTFkMDI5OWY2MDg0Zjc1MTVfSUQ6NzY3NTY3MDQzMDM2NzIzOTExNV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 最近电影“牛来”很火，做自媒体，可以选择是否蹭热度。
 
 因为扣子桌面端接入了Seedance 2.5 和 MiniMax H3，只需一张电影剧照，就能生成下面的二创视频。
 
-您的浏览器不支持视频播放
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTc1YzFkNDU5ZWY5ZTY4MTYxYTkxNTBjOWE5ZDlmZjJfZjkyMWE4NzFlNjYwZmNlNTZjY2UyNGJkMWJlNTBhMTFfSUQ6NzY3NTY3MjcwODExMzg5NDMzMF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
+<https://blog.qiaomu.ai/api/images/video/2026/08/WmF_e4HjtZ--mv.mp4>
 
 # 最后说说多 Agent
 
@@ -171,6 +163,8 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 选职业模版创建 Agent
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzI0ZTA4M2RiODVjOTVmYjBjZWQ0NTRiNDdmMDQ1ZjhfOGU5MmYyMjFiNWU2MWNkZTY3YWEzNjlhODY0MDk0YzRfSUQ6NzY3NTI0MzEyNTA0ODc5MDIzOF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM) ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmZhYzI3ZWQ5NGU3YzI0ZDQ5OTE4MDg2ZGE3MGE4MWJfNDMyYzU1Y2U4ZTliYTc4Zjc3NzBkNTM2MzY3MGM0NmVfSUQ6NzY3NTYzOTQ0NDI5NzQ2OTE3NV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM) ![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTliM2Y2YTZiOGM2MDYzYjY4N2VmODdlMTk2YjgwNzBfOTYwMTU5YWVhMWFjMmM3YTFmYjhiMzU2NTM4ZDE2M2RfSUQ6NzY3NTYzOTA1NDA1ODM3NjM4MF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 模型支持所有国内顶级模型，比如DeepSeek V4 Pro、GLM-5.3、Kimi K3等。
 
 另外，所有桌面端创建的本地、云端Agent，都是和移动端、网页端打通的。
@@ -179,7 +173,11 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 如果你创建多Agent，新建项目时，可选择拉哪些 Agent 一起加入。
 
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=M2FjZGNlNWY1ZmFkYjExNDFlOTViZWZiZTZmOGJmYTVfNWEwYmE0NDE0Y2JiMWY5NmQxYTM4NTFiMjM3NGU3OTVfSUQ6NzY3NTY3MzczNTIyNzExNjQ5MV8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
+
 适合让多 Agent 协作搞定复杂任务，下面只是演示，让几个 Agent 解读同一本书。
+
+![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTFmYjg5MmJjZGI1NDk4ODMzZTFhMTQ1MDY4Y2I1YjRfYzQ0NDFmMGVhNGUyODEyODYwZDQ2YjMwNmMyNjA0N2JfSUQ6NzY3NTY3MjkyNjcyODkxNjI2NF8xNzg3MjAwMjA4OjE3ODcyODY2MDhfVjM)
 
 后续计划创建多个专业 Agent，如前端工程师、构架师、产品经理等，分别用最适合的模型，装上最专业 Skill。
 
@@ -207,4 +205,4 @@ Agent 读本地书稿大纲 → 生成宣传网站 → 生成宣讲 PPT → 生�
 
 8 月 19 日 0 点 ~ 21 日 24 点，扣子桌面端新用户可领 5000 积分，现在下载正是时候。
 
-下载地址：https://www.coze.cn/overview
+下载地址：[https://www.coze.cn/overview](https://www.coze.cn/overview)

@@ -23,45 +23,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 用Web写出“比原生还原生“的桌面App，Raycast是怎么做到的？
-
-AI资讯
-
-·
-
-2026年5月15日
-
-·
-
-163 次阅读
-
-·
-
-约 16 分钟
-
 用 Web 技术做"原生感"最强的 Mac 应用，Raycast 做到了。
 
 Raycast 2.0 的公测版刚刚上线。
 
-> 下载Beta版 https://www.raycast.com/new
+> 下载Beta版 [https://www.raycast.com/new](https://www.raycast.com/new)
 
 这是他们自 2020 年创立以来最大的一次发布，也是第一个同时运行在 macOS 和 Windows 上的版本。
 
@@ -71,6 +37,8 @@ Raycast 2.0 的公测版刚刚上线。
 
 读完，会对"Web 与原生"这个争论有新的理解。
 
+![Raycast 2.0 Windows 界面](https://blog.qiaomu.ai/api/images/image/2026/05/2c7d8d21719e2d46-raycast-windows.png) ![Raycast 2.0 macOS 界面](https://blog.qiaomu.ai/api/images/image/2026/05/3dde4f08eec7a599-raycast-mac.png)
+
 Raycast 2.0 同时运行在 macOS 和 Windows 上
 
 ## 六年的积累，为什么决定推倒重来
@@ -78,6 +46,8 @@ Raycast 2.0 同时运行在 macOS 和 Windows 上
 Raycast v1 的核心是纯 Swift + AppKit，从列表行到快捷键到每一个默认行为，全都自己写。
 
 SwiftUI 太慢，不符合他们对性能和控制权的要求。
+
+![Raycast v1 界面](https://blog.qiaomu.ai/api/images/image/2026/05/8992172b22ac4a14-raycast-v1overview.png)
 
 Raycast v1 的原生 macOS 界面
 
@@ -149,35 +119,14 @@ Raycast 赌的是，这个坑填完之后，护城河就在里面。
 
 Raycast 2.0 的整体结构分四层：
 
-层
+| 层 | 技术 | 职责 |
+| --- | --- | --- |
+| Host App | Swift（Mac）/ C#（Win） | 窗口管理、全局热键、菜单栏、加载 WebView |
+| Web Frontend | React + TypeScript | 所有 UI，Mac 和 Windows 共用同一份代码 |
+| Node Backend | Node.js | 业务逻辑、数据库、扩展运行时、长驻服务 |
+| Rust Core | Rust | 文件索引、数据同步、性能关键路径 |
 
-技术
-
-职责
-
-Host App
-
-Swift（Mac）/ C#（Win）
-
-窗口管理、全局热键、菜单栏、加载 WebView
-
-Web Frontend
-
-React + TypeScript
-
-所有 UI，Mac 和 Windows 共用同一份代码
-
-Node Backend
-
-Node.js
-
-业务逻辑、数据库、扩展运行时、长驻服务
-
-Rust Core
-
-Rust
-
-文件索引、数据同步、性能关键路径
+![Raycast 2.0 技术栈示意图](https://blog.qiaomu.ai/api/images/image/2026/05/be4044ad27918a59-raycast-techstack.png)
 
 四层架构：原生壳子 + Web 前端 + Node 后端 + Rust 核心
 
@@ -216,6 +165,8 @@ v2 用 Rust 从头写了一个文件索引器。
 Raycast 的标准很简单：如果有人用 Raycast 但不知道它的技术栈，他们会不会觉得这是一个普通的 Mac app？
 
 如果有什么感觉不对，哪怕是一个动画、一个 hover 状态、一个 popover 超出窗口边缘，他们就算没做好。
+
+![Raycast 2.0 完整界面](https://blog.qiaomu.ai/api/images/image/2026/05/1d69e4ed476d2499-raycast-v2overview.png)
 
 v2 的目标：用 Web 技术，但感觉像原生 app
 
@@ -305,29 +256,13 @@ v1 正常使用后大约占 200 至 300 MB。v2 同等使用场景下大约占 3
 
 主窗口隐藏时（Raycast 大多数时间处于这个状态）的详细分解：
 
-进程
-
-内存占用
-
-WebView（WebContent）
-
-120 至 200 MB
-
-Node.js 后端
-
-150 至 200 MB
-
-原生壳子（Swift）
-
-约 40 MB
-
-WebKit GPU 进程
-
-约 18 MB
-
-WebKit 网络进程
-
-约 12 MB
+| 进程 | 内存占用 |
+| --- | --- |
+| WebView（WebContent） | 120 至 200 MB |
+| Node.js 后端 | 150 至 200 MB |
+| 原生壳子（Swift） | 约 40 MB |
+| WebKit GPU 进程 | 约 18 MB |
+| WebKit 网络进程 | 约 12 MB |
 
 他们补充说：一个空 WebView（没有任何内容）的基础成本就是约 50 MB，一个裸 Node.js 进程约 12 MB。
 
@@ -405,10 +340,4 @@ Raycast 之所以走混合路线，是因为他们的产品特性决定了控制
 
 Raycast 踩过的那些 WebKit 的坑，不是 bug，是学费。他们愿意交，因为他们知道自己要的是什么。
 
-原文：A Technical Deep Dive Into the New Raycast · Raycast Blog
-
-© 2026
-
-·
-
-向阳乔木
+原文：[A Technical Deep Dive Into the New Raycast](https://www.raycast.com/blog/a-technical-deep-dive-into-the-new-raycast) · Raycast Blog

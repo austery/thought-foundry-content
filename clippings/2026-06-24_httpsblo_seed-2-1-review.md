@@ -22,45 +22,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 豆包Seed 2.1实测：编程可用，识鱼封神！
-
-AI资讯
-
-·
-
-2026年6月24日
-
-·
-
-83 次阅读
-
-·
-
-约 9 分钟
-
 前天，火山引擎将在年度Force大会上发布了最新基模Seed-2.1系列（Pro、Turbo）。
 
 模型特点在这里：
 
-> https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA
+> [https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA](https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA)
 
 到底如何，我们还是看实际场景表现。
 
@@ -86,6 +52,8 @@ JS 代码一旦出错，很容易白屏加载不出画面。
 
 Seed 2.1 Pro 出来效果如下，感觉有点超预期。
 
+![CleanShot 2026-06-24 at 08.22.00.gif](https://blog.qiaomu.ai/api/images/image/2026/06/d4580ad69a873395-cleanshot-2026-06-24-at-08.22.00.gif)
+
 虽然背景树木时高时低有点怪，小汽车轮子太靠上，但整体完成很不错。
 
 ## 前端网页开发
@@ -94,9 +62,11 @@ Seed 2.1 Pro 出来效果如下，感觉有点超预期。
 
 > 设计并实现一个面向 CFO 的「AI 财务预测平台」官网首页，要求包含首屏 Hero、可信客户 Logo、3 个核心卖点、一个实时财务预测仪表盘预览、客户证言、价格入口和 CTA。输出可运行的单文件 HTML/CSS/JS 或 React 组件。要求视觉风格接近 Linear/Stripe/Notion 的高级感，但不能照抄任何品牌。
 
+![CleanShot 2026-06-24 at 09.28.13.gif](https://blog.qiaomu.ai/api/images/image/2026/06/JGdM7i7HpT-cleanshot-2026-06-24-at-09.28.13.gif)
+
 界面简洁清晰，提示词遵循也不错，图表展示效果不错，但整体中规中矩，算符合超预期。
 
-https://www.32kw.com/view/ed38b2d
+[https://www.32kw.com/view/ed38b2d](https://www.32kw.com/view/ed38b2d)
 
 ## 后台功能开发
 
@@ -110,11 +80,15 @@ https://www.32kw.com/view/ed38b2d
 
 > 读取这个PRD，开发CMS系统：[文档地址]
 
+![CleanShot 2026-06-24 at 21.23.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/02bc37e60188c4b3-cleanshot-2026-06-24-at-21.23.18-2x.webp)
+
 Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API 接口。
 
 5 分钟左右完成开发，增删改查正常，功能完全符合文档要求，除界面不够 fancy，挑不出别的问题。
 
 这么看，一些常规编程任务也可以用 Seed 2.1 Pro 了。
+
+![CleanShot 2026-06-24 at 21.26.28.gif](https://blog.qiaomu.ai/api/images/image/2026/06/ad8d1a2f8da0294d-cleanshot-2026-06-24-at-21.26.28.gif)
 
 ## 生成炸裂标题
 
@@ -132,7 +106,9 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 这里我们继续用开篇文章，提示词也简单：
 
-> 用新智元标题Skill生成10个候选标题，读取这里的内容：https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA
+> 用新智元标题Skill生成10个候选标题，读取这里的内容：[https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA](https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA)
+
+![CleanShot 2026-06-24 at 10.26.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/d673834b75e08889-cleanshot-2026-06-24-at-10.26.15-2x.webp)
 
 是不是有那个味道了？😂
 
@@ -144,7 +120,11 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 > 调研 3 个「AI 会议纪要工具」的官网、价格、核心功能、集成生态、隐私合规表述和用户评价。输出一张竞品矩阵，并给出面向中小企业的 MVP功能优先级、差异化定位和 90 天 Roadmap。
 
+![CleanShot 2026-06-24 at 10.07.55@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/c0e1277e3342cf9d-cleanshot-2026-06-24-at-10.07.55-2x.webp)
+
 生成内容很长，我补了一句：“写入飞书文档”，精准调 lark-doc 写入文档，效果如下：
+
+![CleanShot 2026-06-24 at 10.10.06@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/f84823deb9b5346a-cleanshot-2026-06-24-at-10.10.06-2x.webp)
 
 指令遵循不错，各项任务都完成了。
 
@@ -160,11 +140,11 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 然后把开篇的微信文章发给 Seed 2.1 Pro，提示词：
 
-> 读取 https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA 用信息卡skill生成卡片
+> 读取 [https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA](https://mp.weixin.qq.com/s/a-eevQvWVAYwZQeFi1ZomA) 用信息卡skill生成卡片
+
+![CleanShot 2026-06-24 at 10.01.59@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/3f118244fd4fb597-cleanshot-2026-06-24-at-10.01.59-2x.webp)
 
 默认生成了蓝紫渐变图 😂 ，让它调整生成白色简洁风格信息图。
-
-## 
 
 ## 制作电子书
 
@@ -180,9 +160,13 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 > 抓取 Paul Graham 最新 x 条博客，用乔木 epub 制作 skill 生成epub电子书
 
+![CleanShot 2026-06-24 at 09.48.33@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/ce95db5ac68f1d92-cleanshot-2026-06-24-at-09.48.33-2x.png)
+
 不仅顺利下载翻译博客文章为中文。
 
 还能遵循 Skill 封面设计规范，先设计网页，再调用 Playwright 截图，生成电子书封面。
+
+![CleanShot 2026-06-24 at 09.50.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/284de3dae0f0d06e-cleanshot-2026-06-24-at-09.50.15-2x.webp)
 
 ## 拍照识鱼
 
@@ -198,7 +182,11 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 > 读取这张图片的地理位置信息，并识别图中有几条鱼，什么鱼
 
+![CleanShot 2026-06-24 at 08.33.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/d71c48c2bfe27da5-cleanshot-2026-06-24-at-08.33.15-2x.webp)
+
 附件原图：
+
+![IMG_2320.JPG](https://blog.qiaomu.ai/api/images/image/2026/06/626e793e3596f311-img_2320.webp)
 
 结果让人感动，不仅调用 exif 工具读取了图片地理位置（温榆河），还准确识别了鱼种和数量。
 
@@ -216,11 +204,15 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 
 为还原实际能力，避免产品系统提示词影响，上面测试都用是 CC Switch + 火山方舟 API ，终端用的 cmux。
 
+![CleanShot 2026-06-24 at 09.20.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/06/f8bfe5bc9f6c5ee7-cleanshot-2026-06-24-at-09.20.18-2x.webp)
+
 ## 写在后面
 
 可能最近牛 X 模型太多了，豆包 Seed 2.1 Pro 感觉稍微有点中规中矩。
 
 好消息是 Agent 能力达到可用线，常规编程、调工具、写文档、截图、生成电子书都能搞定，这对依赖 AI 工作流的人来说，体感差异很明显，且价格还不错。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/06/6eca743a8b10a3ca-image.png)
 
 最大惊喜来自多模态，至少我测试的场景，明显领先 Gemini 3.1 Flash。
 
@@ -229,9 +221,3 @@ Seed 2.1 Pro 选择了 nextjs 框架、sqlite数据库，还设计了 REST API �
 上面测试的 Skill 都是开源的，直接 ⁠npx skills add 就能用。
 
 如果想在 Claude Code 中调用，直接去火山方舟申请 API 即可，已经全量开放。
-
-© 2026
-
-·
-
-向阳乔木

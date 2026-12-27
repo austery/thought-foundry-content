@@ -29,39 +29,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI 的真正影响，比你想的更复杂，也更平常
-
-播客解读
-
-·
-
-2026年6月2日
-
-·
-
-51 次阅读
-
-·
-
-约 8 分钟
+> <https://www.youtube.com/watch?v=BD3vLtWhT5A>
 
 Benedict Evans 最近说了一句话，让科技圈两边的人都不高兴：
 
@@ -217,10 +185,4 @@ Evans 给出的建议只有一条，但说得很直接：
 
 就像他在报告里那张幻灯片写的标题：这次会和以前完全不同，就像以前每次一样。
 
-Evans 的报告《AI is Eating the World》可以在他的网站 ben-evans.com 上找到，每周还有 newsletter 更新。
-
-© 2026
-
-·
-
-向阳乔木
+Evans 的报告《AI is Eating the World》可以在他的网站 [ben-evans.com](http://ben-evans.com/) 上找到，每周还有 newsletter 更新。

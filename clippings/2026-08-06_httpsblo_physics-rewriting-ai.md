@@ -28,49 +28,7 @@ draft: true
 status: evergreen
 ---
 
-MIT博士“叛逃“物理系：我要用物理学重写AI的底层逻辑 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# MIT博士“叛逃“物理系：我要用物理学重写AI的底层逻辑
-
-播客解读
-
-·
-
-2026年8月6日
-
-·
-
-568 次阅读
-
-·
-
-约 19 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
-> https://www.xiaoyuzhoufm.com/episode/6a69b07eb581962ce2bd4d97
+> [https://www.xiaoyuzhoufm.com/episode/6a69b07eb581962ce2bd4d97](https://www.xiaoyuzhoufm.com/episode/6a69b07eb581962ce2bd4d97)
 
 2024 年 4 月，一篇挂在 arXiv 上的论文在技术社群里炸开了锅。
 

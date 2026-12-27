@@ -43,41 +43,12 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 1956 年的那个暑假，他们打算用两个月解决智能问题
-
-健脑房
-
-·
-
-2026年5月18日
-
-·
-
-50 次阅读
-
-·
-
-约 18 分钟
-
-> 文献信息标题：A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence作者：J. McCarthy（达特茅斯学院）、M. L. Minsky（哈佛大学）、N. Rochester（IBM）、C. E. Shannon（贝尔实验室）日期：1955 年 8 月 31 日来源：http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf说明：这是一份经费申请书，不是期刊论文，没有图表。它是 AI 领域的奠基文件。
+> 文献信息
+> 标题：A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence
+> 作者：J. McCarthy（达特茅斯学院）、M. L. Minsky（哈佛大学）、N. Rochester（IBM）、C. E. Shannon（贝尔实验室）
+> 日期：1955 年 8 月 31 日
+> 来源：[http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf](http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf)
+> 说明：这是一份经费申请书，不是期刊论文，没有图表。它是 AI 领域的奠基文件。
 
 1955 年 8 月，约翰·麦卡锡坐在达特茅斯学院的办公室里，起草了一份申请书，向洛克菲勒基金会要 13,500 美元。
 
@@ -362,9 +333,3 @@ Logic Theorist 在会上的展示尤其重要。
 他们以为一个暑假，结果是七十年，而且还没结束。
 
 这也许说明：看对方向比预估时间线更重要，或者更容易。
-
-© 2026
-
-·
-
-向阳乔木

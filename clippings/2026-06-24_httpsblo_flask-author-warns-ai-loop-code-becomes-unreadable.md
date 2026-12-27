@@ -24,40 +24,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Flask作者发出警告：AI Loop写的代码，正在变成没人能看懂的“生物”
-
-AI资讯
-
-·
-
-2026年6月24日
-
-·
-
-64 次阅读
-
-·
-
-约 9 分钟
-
 Claude Code 之父 Boris Cherny 说过一句话，读完之后很难忘掉：
 
 > "我已经不再直接Prompt Claude 了。我写的是 Loop（循环），让循环去提示 Claude，让循环去决定下一步做什么。我的工作，是写循环。"
@@ -68,7 +34,7 @@ Armin Ronacher 是 Flask、Jinja2 的作者，Sentry 联合创始人，也是 AI
 
 从文章中能感受到他的不安，原文地址：
 
-> https://lucumr.pocoo.org/2026/6/23/the-coming-loop/
+> [https://lucumr.pocoo.org/2026/6/23/the-coming-loop/](https://lucumr.pocoo.org/2026/6/23/the-coming-loop/)
 
 ## 循环套循环
 
@@ -273,9 +239,3 @@ Pi 一直比较谨慎，他认为这种谨慎是对的。
 这个问题，目前没有人有答案。
 
 但它值得每一个认真做工程的人，现在就开始想。
-
-© 2026
-
-·
-
-向阳乔木

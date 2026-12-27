@@ -22,48 +22,6 @@ draft: true
 status: evergreen
 ---
 
-K3 用早期的自己优化了自己，这比 2.8 万亿参数更值得琢磨 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# K3 用早期的自己优化了自己，这比 2.8 万亿参数更值得琢磨
-
-AI资讯
-
-·
-
-2026年7月27日
-
-·
-
-331 次阅读
-
-·
-
-约 13 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 过去十二个月，有九个月，全球参数量最大的开源模型都是 Kimi 出的。
 
 这件事很容易被当成一个技术 PR 数字滑过去。
@@ -120,15 +78,17 @@ Kimi K3 的成绩和 Claude Fable 5 接近，大幅领先 Opus 4.8 和 GPT 5.6 S
 
 一个 AI 从头写出来的编译器，性能和 PyTorch 团队精心维护多年的 Triton 差不多。
 
+![MiniTriton 在 NVIDIA L20 上的 CUDA core 性能对比图,与 Triton 和 torch.compile 并驾](https://blog.qiaomu.ai/api/images/image/2026/07/d39c1954bf5f5d0e-roofline.svg)
+
 ## 48 小时，一块芯片
 
 游戏开发那部分案例，K3 展示的是视觉在循环里（vision in the loop）的能力，代码和截图来回切换，即写即看即改。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/07/G4huqMfTsX-open-world.mp4>
 
 这是 K3 生成的开放世界游戏演示，从文字描述直接生成可玩的互动体验。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/07/6deebd3c38080928-wuxia-rpg.mp4>
 
 武侠 RPG，同样从概念出发，K3 结合代码和截图反复迭代生成。
 
@@ -147,6 +107,8 @@ K3 在一次 48 小时自主运行里，用开源 EDA 工具在 Nangate 45nm 工
 ## 真实工单里的表现，比公开 benchmark 更值得信
 
 Kimi 在博客里放了一张内部的知识工作评测结果图，特别提到这些测试来自真实用户工作流中反复出现的模式。
+
+![Kimi K3 内部知识工作评测成绩,在生产导向的 agentic 工作流中持续领先](https://blog.qiaomu.ai/api/images/image/2026/07/e20f42696ef0f140-knowledge-work-bench.jpg)
 
 这类内部评测的意义往往比公开 benchmark 更值得关注。公开 benchmark 是固定的赛道，容易被针对性优化，刷到高分不代表真好用；内部评测来自真实工单，反映的是模型在实际用户场景下的表现。当一家公司愿意用自己的真实工作流做尺子，通常说明它对模型的实际能力有底气。
 
@@ -180,21 +142,11 @@ K3 博客的 Limitations 部分写得很诚实，有三点值得注意。
 
 API 定价如下：
 
-计费项
-
-价格
-
-缓存命中输入
-
-$0.30 / MTok
-
-缓存未命中输入
-
-$3.00 / MTok
-
-输出
-
-$15.00 / MTok
+| 计费项 | 价格 |
+| --- | --- |
+| 缓存命中输入 | $0.30 / MTok |
+| 缓存未命中输入 | $3.00 / MTok |
+| 输出 | $15.00 / MTok |
 
 关键在缓存这一栏。Mooncake 的分离推理架构让官方 API 在编码工作流中缓存命中率超过 90%，也就是说大部分输入都按 $0.30 而不是 $3.00 计费，实际用下来的输入成本会比标价低一个数量级。这也回到前面那个生态逻辑：最懂自家模型部署的官方 API，能把成本压到别人压不到的位置。
 
@@ -216,4 +168,4 @@ $15.00 / MTok
 
 这些案例足够惊艳，但它们是精心挑选的橱窗，不是完整的成绩单。真正的检验，要等权重开源之后，全世界的开发者上手跑过，才能有答案。
 
-原文：Kimi K3 Tech Blog: Open Frontier Intelligence
+原文：[Kimi K3 Tech Blog: Open Frontier Intelligence](https://www.kimi.com/blog/kimi-k3)

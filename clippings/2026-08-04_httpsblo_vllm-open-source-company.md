@@ -37,53 +37,13 @@ draft: true
 status: evergreen
 ---
 
-vLLM 背后的人：一个开源项目如何长成一家公司 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# vLLM 背后的人：一个开源项目如何长成一家公司
-
-播客解读
-
-·
-
-2026年8月4日
-
-·
-
-398 次阅读
-
-·
-
-约 20 分钟
-
-© 2026
-
-·
-
-向阳乔木
+![CleanShot 2026-08-04 at 23.58.38@2x.png](https://blog.qiaomu.ai/api/images/image/2026/08/5354db240d84759f-cleanshot-2026-08-04-at-23.58.38-2x.webp)
 
 这期商业访谈录也超级精彩，了解到很多关于 Deepseek 的厉害之处。
 
 小宇宙博客地址：
 
-> https://www.xiaoyuzhoufm.com/episode/6a66ed17a3fec224d5a3f744
+> [https://www.xiaoyuzhoufm.com/episode/6a66ed17a3fec224d5a3f744](https://www.xiaoyuzhoufm.com/episode/6a66ed17a3fec224d5a3f744)
 
 AI 重写成文章，帮没空听的朋友节省3小时：
 

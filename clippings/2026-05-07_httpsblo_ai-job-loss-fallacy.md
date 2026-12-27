@@ -33,40 +33,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI会让人类永久失业？这个故事，一百年前就讲过了
-
-AI资讯
-
-·
-
-2026年5月7日
-
-·
-
-85 次阅读
-
-·
-
-约 9 分钟
-
 核心要点：
 
 a16z（安德森·霍洛维茨基金）成长基金负责人David George发文指出，"AI导致永久性大规模失业"的论断，本质上是一个被历史反复证伪的经济学谬误。生产力提升从来都是扩大就业的力量，AI也不会例外。
@@ -241,12 +207,6 @@ AI的渗透速度可能远快于此，社会制度和教育体系能否跟上，
 
 原文标题： The "AI Job Apocalypse" Is a Complete Fantasy
 
-原文链接： https://www.a16z.news/p/the-ai-job-apocalypse-is-a-complete
+原文链接： [https://www.a16z.news/p/the-ai-job-apocalypse-is-a-complete](https://www.a16z.news/p/the-ai-job-apocalypse-is-a-complete)
 
 作者： David George，a16z成长基金负责人
-
-© 2026
-
-·
-
-向阳乔木

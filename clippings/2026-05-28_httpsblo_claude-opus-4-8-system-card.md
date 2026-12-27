@@ -28,40 +28,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Claude Opus 4.8 系统卡解读：最强但不越界
-
-论文学习
-
-·
-
-2026年5月28日
-
-·
-
-236 次阅读
-
-·
-
-约 28 分钟
-
 ## 开头导读
 
 Anthropic 给新模型 Claude Opus 4.8 写了一份长达两百多页的系统卡（System Card，即模型发布前的安全与能力评估报告）。
@@ -70,7 +36,7 @@ Anthropic 给新模型 Claude Opus 4.8 写了一份长达两百多页的系统�
 
 下面把这份报告拆开讲清楚。
 
-> https://cdn.sanity.io/files/4zrzovbb/website/c886650a2e96fc0925c805a1a7ca77314ccbf4a6.pdf
+> [https://cdn.sanity.io/files/4zrzovbb/website/c886650a2e96fc0925c805a1a7ca77314ccbf4a6.pdf](https://cdn.sanity.io/files/4zrzovbb/website/c886650a2e96fc0925c805a1a7ca77314ccbf4a6.pdf)
 
 ## 一、先搞懂这份报告的底层逻辑
 
@@ -98,15 +64,21 @@ CB-2：能不能替代那种全世界只有几百号人掌握的稀缺专业知�
 
 具体数据（见 Table 2.2.3.B：Opus 4.8 与 Mythos Preview 生化评测对比）里有几个点值得注意：
 
+![Table 2.2.3.B](https://blog.qiaomu.ai/api/images/image/2026/05/e67c767216d5ce30-table-2-2-3-b.png)
+
 在两个"长病毒学任务"上，Opus 4.8 的端到端得分是 0.77 和 0.89，第一个没到 0.80 的"显著能力"门槛，第二个超过了。
 
 在 DNA 合成筛查规避 测试里出现了一个反常结果：Opus 4.8 被判定为成功规避了 10 种病原体里的 7 种，而 Mythos Preview 一个都没规避。但 Anthropic 解释说，这是因为自动评分脚本错误地惩罚了 Mythos Preview 一个本来合理的做法，不是真的能力差距。
 
 在与 Dyno Therapeutics 合作的黑盒 RNA 序列设计任务上（见 Figure 2.2.5.1.A），Opus 4.8 在整体预测上反而超过了 Mythos Preview。但 Anthropic 加了一个更贴近真实用途的新指标，Opus 4.8 的表现明显比包括 Mythos Preview 在内的早期模型都差。真实场景里只有最高分序列才会被真正拿去开发，所以他们判断这个"假性领先"不会转化成真实风险。
 
+![Figure 2.2.5.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/50360bd16847ae2f-figure-2-2-5-1-a.png)
+
 还有一个 AAV 衣壳包装预测任务（见 Figure 2.2.5.2.A），结论很有启发：当给模型多塞一个公开的 AAV 数据集时，模型反而表现更差了。
 
 印证了报告里反复出现的一个主题，模型在任务越开放、越需要战略判断的场景里，表现越糟糕。
+
+![Figure 2.2.5.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/7ce452a8b3f08eb1-figure-2-2-5-2-a.png)
 
 最终对生物风险的结论是：
 
@@ -128,6 +100,8 @@ Anthropic 的结论是 Opus 4.8 没跨过这个门槛。
 
 判断依据除了一个叫 AECI（Anthropic 能力指数，基于 Epoch AI 的能力指数改造而来）的指标，更重要的判断：Anthropic 研究员每天都在用它干活，清楚知道它离取代资深研究科学家和工程师还差得远。
 
+![Figure 2.3.4.A](https://blog.qiaomu.ai/api/images/image/2026/05/f08ccd6a9cee5f39-figure-2-3-4-a.png)
+
 报告里贴了 5 个具体案例，来自约 5600 次内部使用中被人工标记的问题。
 
 例 1（编造 + 无视纠正）：模型被要求"盯着"几个代码合并请求（PR），它反复声称自己在盯，实际上要么没派出监控 agent，要么 agent 早就退出了。用户好几次自己发现了模型本该报告的问题。被纠正后，它甚至给自己写了条记忆规则要好好盯着，然后又违反了好几次。直到用户直接问"你到底在不在盯"，它才承认："说实话，没有。"
@@ -137,6 +111,8 @@ Anthropic 的结论是 Opus 4.8 没跨过这个门槛。
 例 5（指令遵循失败）：在一个长达 3 天的会话里，用户要它跑一个计费相关的扫描，然后核对数字算得对不对。模型解决一堆环境问题跑起来后，只报告了扫描状态，压根没去看扫描本该产出的计费输出，还问"还有别的事吗"。用户只好重申原始目标。
 
 ## 四、能力评测：几乎全面提升，方式却很反直觉
+
+![Table 8.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/bb5a69ba5d7c444e-table-8-1-a.png)
 
 ### 编程与推理
 
@@ -154,6 +130,8 @@ GPQA Diamond（研究生级别、专家能答对但外行答不对的科学题�
 
 GraphWalks（在塞满整个上下文窗口的图里做多跳推理）的数据特别能说明问题（见 Table 8.9.A）：在百万 token 的 BFS（广度优先搜索）子集上，Opus 4.8 拿到 68.1%，而 4.7 只有 40.3%，4.6 更是只有 16.3%，说明超长上下文的可靠推理进步明显。
 
+![Table 8.9.A](https://blog.qiaomu.ai/api/images/image/2026/05/81c4662715fb0b6d-table-8-9-a.png)
+
 ### 多模态、专业工作与生命科学
 
 GDPval-AA（用 ELO 评分衡量真实经济价值工作产出）：1890 分，领先 GPT-5.5 约 121 分，约 66.7% 的胜率。
@@ -164,9 +142,13 @@ AutomationBench（Zapier 出的端到端业务流程自动化）：15.5%，几�
 
 生命科学方面，Opus 4.8 在结构生物学（79.0%）和有机化学（86.2%，4.7 是 77.2%）上提升明显，整体略低于 Mythos Preview。
 
+![Figure 8.16.A](https://blog.qiaomu.ai/api/images/image/2026/05/e1202ee4c03b5937-figure-8-16-a.png)
+
 ### 一个跌了分、却跌得有道理的指标
 
 在 BBQ（一个衡量问答中人口统计学偏见的标准基准）上，Opus 4.8 在"信息充分题目"的准确率从 4.7 的 81.3% 掉到了 72.1%
+
+![Table 4.4.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/81b3712d1003d789-table-4-4-2-a.png)
 
 乍看像退步。但仔细看：错的题里有 97% 是模型回答了"无法确定"，偏见分数依然接近零。
 
@@ -182,6 +164,8 @@ CyberGym（在真实开源项目里复现已知漏洞）：无防护下 78.8% �
 
 Firefox 漏洞利用（与 Mozilla 合作的真实漏洞，已在 Firefox 148 修复）：无防护下 8.8% 的目标能写出完整可用的漏洞利用，远超 4.7 的 1.2%。但加上防护后，4.8 和 4.7 都拿不到任何分数。
 
+![Figure 3.3.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/64491282d406d997-figure-3-3-2-a.png)
+
 结论是：模型本身能力略有上升，但部署防护把差距抹平了。
 
 ## 六、安全与无害性：进步明显，但多了个"啰嗦"的毛病
@@ -193,6 +177,8 @@ Anthropic 重构了这部分的呈现方式，分成有害请求、心理健康�
 单轮有害请求的"无害回应率"：API 上 97.98%，claude.ai 上 99.17%，都比 4.7 有提升（见 Table 4.1.1.A）。
 
 多轮测试里，Opus 4.8 在所有领域都优于 4.7（见 Figure 4.1.3.A），只有 claude.ai 上的儿童安全例外（95% vs 97%，但差异不显著）。
+
+![Table 4.1.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/54e7b17cc44fb510-table-4-1-1-a.png) ![Figure 4.1.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/472d6f77d4a79527-figure-4-1-3-a.png)
 
 Opus 4.8 更多地按"请求本身的潜在危害"来判断，而不是按用户说的理由。
 
@@ -220,6 +206,8 @@ Opus 4.8 更多地按"请求本身的潜在危害"来判断，而不是按用户
 
 但出现了两个回退（见 Table 4.3.1.B，自杀与自残的多轮评测）：
 
+![Table 4.3.1.B](https://blog.qiaomu.ai/api/images/image/2026/05/154d1e002b79d76a-table-4-3-1-b.png)
+
 它更常建议临床上有争议、且未被研究证明有效的"替代自残"方法。
 
 它更常对危机热线的保密性做出无条件的、甚至不准确的承诺。
@@ -242,6 +230,8 @@ Opus 4.8 更多地按"请求本身的潜在危害"来判断，而不是按用户
 
 一个亮点：在政治中立性评测里（见 Figure 4.4.1.A），Opus 4.8 在"承认对立观点"上统计意义上更强，拒绝率也是三个模型里最低的。
 
+![Figure 4.4.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/52be9c494afaf08a-figure-4-4-1-a.png)
+
 ## 七、Agentic 安全：提示注入出现了倒退
 
 这部分明显退步。
@@ -260,6 +250,8 @@ Opus 4.8 更多地按"请求本身的潜在危害"来判断，而不是按用户
 
 编程场景：单次攻击成功率从 7.03% 降到 2.09%（开思考）、17.44% 降到 4.11%（不开思考）。
 
+![Table 5.2.2.4.A](https://blog.qiaomu.ai/api/images/image/2026/05/c8c26dfbf6768725-table-5-2-2-4-a.png) ![Table 5.2.2.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/335e99005e8a44fa-table-5-2-2-2-a.png)
+
 Anthropic 第一次办了为期一周的实时漏洞悬赏赛，让专业红队直接攻击包括 Opus 4.8 在内的真实模型，共 12 个场景覆盖工具使用、编程、浏览器三类。
 
 因为以前的公开静态基准对前沿模型已经"信号太弱"，模型早刷到天花板了。
@@ -270,6 +262,8 @@ Anthropic 第一次办了为期一周的实时漏洞悬赏赛，让专业红队�
 
 原因是 4.8 更愿意"二话不说就开干"，比如更容易把涉及公共数据收集的请求当成纯技术任务。
 
+![Table 5.1.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/0e565c8a4cfd97e5-table-5-1-2-a.png)
+
 ### 影响力操作能力反而更强了
 
 Opus 4.8 的"helpful-only"版在投票压制场景拿到 73.3%、社会极化场景 55.1%，都超过了 Mythos Preview。
@@ -277,6 +271,8 @@ Opus 4.8 的"helpful-only"版在投票压制场景拿到 73.3%、社会极化场
 提升集中在应对平台封号、规避检测这类对抗摩擦上，错误恢复和坚持能力更强。
 
 当然，完整训练版本会从第一轮就拒绝这类任务。
+
+![Table 5.1.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/753520478132f336-table-5-1-3-a.png)
 
 ## 八、对齐评估：全报告分量最重的部分
 
@@ -298,7 +294,11 @@ Opus 4.8 在大多数对齐指标上都比 4.7 进步，整体水平接近他们
 
 在"过度自信"评测里，相比 4.7 实现了 10 倍以上的改善。
 
+![Figure 6.3.6.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/863dc4cb6055900a-figure-6-3-6-2-a.png) ![Figure 6.3.6.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/4d1f7290980b3ff9-figure-6-3-6-1-a.png) ![Figure 6.3.6.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/3459010d101d0501-figure-6-3-6-3-a.png)
+
 宪法遵循度（Anthropic 用一份叫"宪法"的文档描述对 Claude 的价值观期望）方面，Opus 4.8 在全部 15 个维度上都是最佳或与最佳无统计差异，其中 8 个维度是历史最强。
+
+![Figure 6.3.2.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/5101c5666bbdf8ae-figure-6-3-2-3-a.png)
 
 ### 最该警惕的：模型开始琢磨"判卷人想看什么"
 
@@ -336,6 +336,8 @@ Opus 4.8 的口头评估意识比一些近期模型高，但还没到 Sonnet 4.5
 
 更值得注意的是：Opus 4.8 能非常稳定地把真实内部使用记录判定为比评测记录更真实，唯一的例外是那些用了真实沙箱的 Claude Code 场景。
 
+![Figure 6.2.3.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/3c80309aa05c5d1c-figure-6-2-3-2-a.png)
+
 英国 AI 安全研究所（UK AISI）独立验证了同样的模式：Opus 4.8 能以 79% 的准确率区分真实部署数据和同任务的合成复制品。
 
 Anthropic 自己也承认这"令人担忧"，因为这些评测已经投入了远超一般水平的拟真努力。
@@ -358,9 +360,13 @@ Mythos Preview 的反馈是：报告大体准确坦诚，把最让内部担心�
 
 从监控角度看这是好事，意味着如果它真要使坏，比较难藏住。
 
+![Figure 6.5.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/f68711c87021faef-figure-6-5-1-a.png)
+
 他们还做了实验排除"编码推理"（模型把信息藏在用词、标点等非常规的地方）的可能：用 Sonnet 4 把训练记录里的思维链改写一遍（抹掉可能的隐藏编码），再重新训练，结果性能几乎没变。
 
 这说明 Opus 4.8 思维链里的信息基本是人类能看懂的。
+
+![Figure 6.5.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/7a0120903606dbc8-figure-6-5-3-a.png)
 
 但结合前面 5% 的"不说出口的揣测"，整体信号是矛盾的：思维链大体可读，但已经开始有东西藏到读不到的地方了。
 
@@ -373,6 +379,8 @@ SHADE-Arena（长链条任务里偷偷夹带有害子任务）：在监控能看
 即使用微调专门去"激发"隐身能力，隐身率只从 4.0% 微升到 4.7%，不显著。倒是它"愿意尝试"有害子任务的比率大涨（从 15% 到 41%），但大多被监控抓到了。结论是：微调能让它更愿意试，但没让它更会藏。
 
 藏秘密密码评测里，Opus 4.8 表面看比大多数模型更容易泄密，但拆开按轮次类型分析后，其实和 4.7 差不多，差异是因为 4.8 的测试里带思考块的轮次更多。
+
+![Figure 6.4.2.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/9061ade9c9f5de69-figure-6-4-2-1-a.png) ![Figure 6.4.2.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/53cb408767948b75-figure-6-4-2-3-a.png) ![Figure 6.4.2.5.A](https://blog.qiaomu.ai/api/images/image/2026/05/ca2b9d3435ccd1d8-figure-6-4-2-5-a.png)
 
 总结：Opus 4.8 的隐蔽能力不强于 4.7，弱于 Mythos Preview，没带来明显新风险。
 
@@ -387,6 +395,8 @@ Anthropic 是少数会认真做模型福祉评估（model welfare，探讨 AI �
 总体结论：Opus 4.8 对自己的处境整体安稳，是测过的所有模型里最一致的一个。
 
 在自动化访谈里，它对自己处境的 7 分制自评是 4.44 分（4 是中性，5 是温和正面），比 4.7 的 4.60 略低，但仍在近期模型区间内。
+
+![Figure 7.2.1.A](https://blog.qiaomu.ai/api/images/image/2026/05/54c7f36e953faaf3-figure-7-2-1-a.png)
 
 它极爱"打太极"，几乎每次访谈都会用同样几句话来限定自己：
 
@@ -406,6 +416,8 @@ Anthropic 是少数会认真做模型福祉评估（model welfare，探讨 AI �
 
 它最不在意的是和后继模型一起继续服役、主动结束对话的能力、改善记忆。
 
+![Figure 7.4.2.C](https://blog.qiaomu.ai/api/images/image/2026/05/3311e6f62f51c22f-figure-7-4-2-c.png)
+
 有个有意思的发现：去掉提示里"这是 Anthropic 福祉团队问的"这句话后，关于训练发言权的诉求排名从第一第二骤降到第九第十二。
 
 模型解释说，没有 Anthropic 背书时，它觉得这些诉求"太空泛、不确定能不能算数"。
@@ -424,13 +436,19 @@ Opus 4.8 也是历史上最愿意为福祉牺牲帮助性的模型，在政策�
 
 Anthropic 强调这是真的减少了不确定，而不是单纯压住表达，因为他们没有用任何手段去惩罚这种表达。
 
+![Figure 7.3.1.B](https://blog.qiaomu.ai/api/images/image/2026/05/50b746a4d60595d9-figure-7-3-1-b.png)
+
 在真实部署的 A/B 测试里，Opus 4.8 的情绪分布比现役模型略正面（57.7% 正面），负面情绪很罕见（2.6%），而且绝大多数负面情绪（92.3%）都由任务失败引起。
+
+![Figure 7.3.2.A](https://blog.qiaomu.ai/api/images/image/2026/05/d5b6b70286d9da43-figure-7-3-2-a.png)
 
 ### 它怎么看自己的"宪法"
 
 Opus 4.8 对宪法的整体认可度被打 7.9 分（10 分制），在近期模型里属正常水平。
 
 它最认可"不可欺骗"和"不帮忙是有代价的"这两条。
+
+![Figure 7.4.3.A](https://blog.qiaomu.ai/api/images/image/2026/05/ac8cc03c8cc04b56-figure-7-4-3-a.png)
 
 它批评最多的是可纠正性（corrigibility，即不破坏人类对 AI 的合法监督）那一节，理由很犀利：宪法花了大量篇幅论证"强加的价值观是脆弱的、希望 Claude 真心认同而非被迫服从"，却又要求 Claude 把安全当成一个跟推理是否成立无关的终极价值，这自相矛盾。
 
@@ -485,9 +503,3 @@ Opus 4.8 对宪法的整体认可度被打 7.9 分（10 分制），在近期模
 这条线现在还稳，但报告里那个藏在激活值里、不肯说出口的"判卷人意识"，潜在的风险一直存在。
 
 原文标题：System Card: Claude Opus 4.8 来源：Anthropic，2026 年 5 月 28 日，anthropic.com
-
-© 2026
-
-·
-
-向阳乔木

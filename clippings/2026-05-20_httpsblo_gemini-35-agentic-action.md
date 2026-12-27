@@ -27,40 +27,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Gemini 3.5 的真正野心，是把 AI 从聊天推向行动
-
-AI资讯
-
-·
-
-2026年5月20日
-
-·
-
-29 次阅读
-
-·
-
-约 12 分钟
-
 很多人对 AI 的期待，已经从“帮我回答一句话”，变成了“帮我把这件事办完”。
 
 这两个要求看起来只差一步，实际上中间隔着一整套能力。
@@ -74,6 +40,8 @@ Google 这次发布 Gemini 3.5，真正想讲的就是这件事：AI 正在从�
 图：Google 发布 Gemini 3.5，把关键词放在了 frontier intelligence 和 action 上。
 
 ## Google 这次没有先端出 Pro，而是先推 Flash
+
+![火柴人：Flash 跑在前面，Pro 还在热身](https://blog.qiaomu.ai/api/images/image/2026/05/ai-ytZL44Wtco-stick-figure-illustration-a-small-quick-stick-fi.webp) ![collage-1779422516146.webp](https://blog.qiaomu.ai/api/images/image/2026/05/1497befc5110d063-collage-1779422516146.webp)
 
 按照很多人的惯性，旗舰模型发布应该先看 Pro。
 
@@ -89,41 +57,13 @@ Google 说它在多个维度上已经能接近大型旗舰模型，同时保持 
 
 原文给了几个数字：
 
-指标
-
-Gemini 3.5 Flash 表现
-
-说明
-
-Terminal-Bench 2.1
-
-76.2%
-
-偏真实终端任务和编码能力
-
-GDPval-AA
-
-1656 Elo
-
-偏长任务和代理能力评估
-
-MCP Atlas
-
-83.6%
-
-偏工具和协议环境里的代理能力
-
-CharXiv Reasoning
-
-84.2%
-
-偏多模态理解与推理
-
-输出速度
-
-约快 4 倍
-
-相比其他 frontier models 的输出 token 速度
+| 指标 | Gemini 3.5 Flash 表现 | 说明 |
+| --- | --- | --- |
+| Terminal-Bench 2.1 | 76.2% | 偏真实终端任务和编码能力 |
+| GDPval-AA | 1656 Elo | 偏长任务和代理能力评估 |
+| MCP Atlas | 83.6% | 偏工具和协议环境里的代理能力 |
+| CharXiv Reasoning | 84.2% | 偏多模态理解与推理 |
+| 输出速度 | 约快 4 倍 | 相比其他 frontier models 的输出 token 速度 |
 
 这些数字当然要谨慎看。
 
@@ -169,11 +109,11 @@ Google 把 3.5 Flash 和 Antigravity 放在一起讲，也说明它的重点已�
 
 Antigravity 更新后，可以让 3.5 Flash 部署协作式 subagents，在监督下并行处理复杂问题。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/7V3xazVxds-house-cleaning.mp4>
 
 视频：3.5 Flash 在 Antigravity 里执行多步骤流程，自动重命名和分类一批非结构化素材。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/T0YXDFSur4-agy-flash35.mp4>
 
 视频：3.5 Flash 用 Antigravity 把一个混乱的旧代码库迁移到 Next.js。
 
@@ -191,11 +131,11 @@ Antigravity 更新后，可以让 3.5 Flash 部署协作式 subagents，在监�
 
 主模型像项目经理一样拆分任务、检查结果、决定下一步。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/hA8TJ4RdE7-agentic-cities.mp4>
 
 视频：3.5 Flash 调度多个 subagents，在 Antigravity 里并行生成城市景观。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/ad2cd5afcc7f9aca-self-improving-games.mp4>
 
 视频：一个 builder agent 和一个 player agent 进入快速自我改进循环，用来开发游戏。
 
@@ -217,11 +157,11 @@ Antigravity 更新后，可以让 3.5 Flash 部署协作式 subagents，在监�
 
 比如 Google 提到，3.5 Flash 可以在 AI Studio 里为研究论文生成互动动画，也可以在 Search 里生成解释 Gyroid pattern 的互动视觉。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/5_Zp8q-P9F-animated-papers.mp4>
 
 视频：3.5 Flash 在 AI Studio 里把研究论文内容转成互动动画。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/824lS0RANU-animated-html.mp4>
 
 视频：3.5 Flash 根据一段文字描述生成可交互的硬件演示界面。
 
@@ -233,11 +173,11 @@ Antigravity 更新后，可以让 3.5 Flash 部署协作式 subagents，在监�
 
 当 AI 开始替人做事，UI 就变成了它和人类交接工作的地方。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/ljv_bXkXh4-brand-agents.mp4>
 
 视频：3.5 Flash 并行生成多个品牌概念，用于学校筹款活动。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/uCVCH2y7oI-payments-ui.mp4>
 
 视频：3.5 Flash 在 60 秒内为结账流程生成不同 UX 方案。
 
@@ -255,7 +195,7 @@ Google 举了几个企业例子。
 
 Shopify 用并行 subagents 做长期数据分析，帮助预测全球商家的增长。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/SeTC3kXPgr-alphazero.mp4>
 
 视频：3.5 Flash 借助 Antigravity，让两个代理合成 AlphaZero 论文并在 6 小时内写出可玩的游戏。
 
@@ -309,7 +249,7 @@ Spark 更像是 Google 想把 agent 放进个人生活的入口。
 
 可以在用户确认后替人预约、归档、提醒、生成材料。
 
-您的浏览器不支持视频播放
+<https://blog.qiaomu.ai/api/images/document/2026/05/OUCkpwFwdm-gen-widgets.mp4>
 
 视频：Search 调用 3.5 Flash，生成解释 Gyroid 图案的互动视觉组件。
 
@@ -385,10 +325,4 @@ Google 的牌面，是把 Gemini 放进人们已经在用的工作和生活系�
 
 聊天窗口只是入口，行动网络才是战场。
 
-原文链接：Gemini 3.5: frontier intelligence with action
-
-© 2026
-
-·
-
-向阳乔木
+原文链接：[Gemini 3.5: frontier intelligence with action](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/?utm_source=tldrai#personal-agents)

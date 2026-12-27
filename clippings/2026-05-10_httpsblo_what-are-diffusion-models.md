@@ -31,39 +31,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Diffusion 模型到底是什么？
-
-播客解读
-
-·
-
-2026年5月10日
-
-·
-
-849 次阅读
-
-·
-
-约 5 分钟
+<https://www.youtube.com/watch?v=UYVObn1HUeU>
 
 GPT 系列模型统治 AI 圈这件事，大家都看在眼里。
 
@@ -102,6 +70,8 @@ Diffusion 模型做的事情类似：把一张干净的图片，一步一步加�
 一个把时间看成离散的，用马尔可夫链建模；另一个来自斯坦福，把时间看成连续的，用微分方程描述。
 
 后者和物理扩散的映射关系更紧密，也因此能直接继承物理学几百年积累的数学工具。
+
+![生成简介清晰的信息图，有海外顶级杂志感](https://blog.qiaomu.ai/api/images/image/2026/05/ai-NQ5G6N4GMV-image.webp)
 
 ## 为什么它在数据稀缺时更有优势
 
@@ -165,8 +135,4 @@ Diffusion 和自回归的路线之争，本质上是在回答这个问题的不�
 
 目前没有定论，但这个问题值得持续关注。
 
-© 2026
-
-·
-
-向阳乔木
+![生成信息图](https://blog.qiaomu.ai/api/images/image/2026/05/ai-FQkUQ-uwot-image.webp)

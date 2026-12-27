@@ -27,39 +27,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 编程已死？Claude Code 之父的激进预言
-
-AI资讯
-
-·
-
-2026年5月9日
-
-·
-
-66 次阅读
-
-·
-
-约 7 分钟
+<https://www.youtube.com/watch?v=SlGRN8jh2RI>
 
 Boris Cherny 是 Claude Code 的创造者。
 
@@ -224,9 +192,3 @@ Anthropic 把整个公司的工作流重塑了一遍。
 就像印刷术没有让写作消失，只是让写作从贵族的特权变成了普通人的日常。
 
 编程也会如此。
-
-© 2026
-
-·
-
-向阳乔木

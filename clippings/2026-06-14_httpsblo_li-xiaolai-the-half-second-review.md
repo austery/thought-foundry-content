@@ -21,40 +21,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 李笑来《The Half Second》：你戒不掉的坏习惯，不是因为你软弱
-
-健脑房
-
-·
-
-2026年6月14日
-
-·
-
-56 次阅读
-
-·
-
-约 18 分钟
-
 李笑来又写了本书。
 
 英文名《The Half Second: How First Reactions Get Installed, and How to Edit Them》。
@@ -334,9 +300,3 @@ A 是 Action（行动），R 是 Reason（理由），I 是 Identity（身份）
 键盘一直在桌上。
 
 问题只是你愿不愿意开始敲。
-
-© 2026
-
-·
-
-向阳乔木

@@ -27,47 +27,7 @@ draft: true
 status: evergreen
 ---
 
-CEO上个月在 AI 上花了 1.3 万美元，然后说「自动化是个谎言」 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# CEO上个月在 AI 上花了 1.3 万美元，然后说「自动化是个谎言」
-
-播客解读
-
-·
-
-2026年8月4日
-
-·
-
-665 次阅读
-
-·
-
-约 11 分钟
-
-© 2026
-
-·
-
-向阳乔木
+<https://www.youtube.com/watch?v=Y2S7CFa-M6w>
 
 Dan Shipper 上个月的 Codex 账单是 13,000 美元，他的 COO 给了他一个白眼。
 
@@ -287,4 +247,4 @@ Dan 的回答很直接：用 AI 去学你想学的东西，你会发现那些已
 
 他说，通常结果都不会太差。
 
-Every 的网站是 every.to，Dan 在 X 上是 @danshipper。
+Every 的网站是 [every.to](http://every.to/)，Dan 在 X 上是 @danshipper。

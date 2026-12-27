@@ -23,40 +23,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# SpaceX的"大航海时代"：一位前高管眼中的火箭、AI与马斯克
-
-播客解读
-
-·
-
-2026年6月24日
-
-·
-
-59 次阅读
-
-·
-
-约 19 分钟
-
 太空低轨道上飘着 3 万多块 10 厘米大小的碎片，以超音速在那里转圈。
 
 这是洪力德（Louis Hong）随口抛出的一个冷知识。
@@ -69,7 +35,7 @@ AI资讯
 
 聊了三个小时，从马斯克的用人哲学，到火箭为什么要找 Mini Cooper 团队来造，再到太空数据中心的底层逻辑，相当值得听，小宇宙如下：
 
-> https://www.xiaoyuzhoufm.com/episode/6a2be5da43a22a695582ad20
+> [https://www.xiaoyuzhoufm.com/episode/6a2be5da43a22a695582ad20](https://www.xiaoyuzhoufm.com/episode/6a2be5da43a22a695582ad20)
 
 ## 从广州到斯坦福，1999 年全中国只有两个人
 
@@ -494,9 +460,3 @@ NASA 开始把合同给民营企业，不再包成本，而是按结果付钱。
 SpaceX 用 20 年打开了这扇门。
 
 接下来的机会，在门后面。
-
-© 2026
-
-·
-
-向阳乔木

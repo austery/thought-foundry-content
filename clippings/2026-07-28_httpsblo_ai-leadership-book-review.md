@@ -21,48 +21,6 @@ draft: true
 status: evergreen
 ---
 
-《AI领导力》 一本让你在 AI 时代永远不落伍的书 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 《AI领导力》 一本让你在 AI 时代永远不落伍的书
-
-AI资讯
-
-·
-
-2026年7月28日
-
-·
-
-71 次阅读
-
-·
-
-约 9 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 2024年底，我刚从字节跳动离职。
 
 字节六年，换了 8 个工区，6 个业务线，做了很多从 0 到 1，又到 0 的产品 😂。
@@ -78,6 +36,8 @@ AI资讯
 按他的经验，写书需要闭关，一周冲刺写完，然后打磨迭代。
 
 于是，我们在「长城脚下的公社」租了套别墅，开始了冲刺创作之旅。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/9d61b2a4b27c8088-image.webp)
 
 ## 创作理念和过程
 
@@ -105,6 +65,8 @@ AI资讯
 
 于是，我们最终推演出公式：AI领导力 = 方法 × 思维 × 素养
 
+![CleanShot 2026-07-29 at 00.38.49@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/43ed5775c469f7e6-cleanshot-2026-07-29-at-00.38.49-2x.webp)
+
 一般方法论都要起个洋气点的英文名，比如 PDCA，STAR，SWOT、SMART等。
 
 我们选了三个单词：Method（方法）、Mindset（思维）、Makings（素养），简称 3M，是不是很好记。
@@ -117,7 +79,11 @@ AI资讯
 
 比如一位字节的产品 Leader，他说学完后， AI 使用水平快速提升。
 
+![CleanShot 2026-07-29 at 11.18.24@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/1c5d770e45c105d9-cleanshot-2026-07-29-at-11.18.24-2x.webp) ![CleanShot 2026-07-29 at 11.23.40@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/dd49bff52fecd8e9-cleanshot-2026-07-29-at-11.23.40-2x.webp)
+
 还有很多早期学员，现在都成了各地 AI 培训的知名讲师。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/982b5f1a7fab4a1a-image.webp) ![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/8f595ee16d4d3bfc-image.webp)
 
 ## 写这本书的收获
 
@@ -132,6 +98,8 @@ AI资讯
 在此契机下，公众号「向阳乔木推荐看」开始有大量圈内朋友关注，起号成功。
 
 X 关注人数，也从 10000 多增长到 10w +
+
+![CleanShot 2026-07-29 at 11.37.48@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/bd73758d3732ab0a-cleanshot-2026-07-29-at-11.37.48-2x.webp)
 
 另外，还结识了李继刚、小七姐、宝玉等在提示词工程领域颇有专研的朋友。
 
@@ -165,13 +133,19 @@ X 关注人数，也从 10000 多增长到 10w +
 
 《AI领导力》马上要出版，以前购买在线课的朋友每人会赠送一本纸质书。
 
+![9787115699305_mdt_01.jpg](https://blog.qiaomu.ai/api/images/image/2026/07/fc508be357bbe166-9787115699305_mdt_01.jpg)
+
 内容也跟随着当下 AI 发展，做了更新。
+
+![9787115699305_mdt_03.jpg](https://blog.qiaomu.ai/api/images/image/2026/07/329d864103b7eaa7-9787115699305_mdt_03.jpg)
 
 同时本书也会配套大量提示词、这1-2年我和姚老师写的所有 Skill，开源的所有项目。
 
 届时会通过直播赠送给所有下单买书的朋友。
 
 这本书，希望可以帮到各行各业，想快速、永久提升自己 AI 使用水平的读者们。
+
+![9787115699305_mdt_04.jpg](https://blog.qiaomu.ai/api/images/image/2026/07/6ba7f80174564d53-9787115699305_mdt_04.jpg)
 
 ## 来自朋友们的推荐
 
@@ -235,6 +209,8 @@ X 关注人数，也从 10000 多增长到 10w +
 
 从这本书开始，一起学习 AI 底层用法框架、一起探索掌握驾驭 AI 的“超能力”。
 
-购买下单地址：https://item.m.jd.com/product/10230745490847.html
+购买下单地址：[https://item.m.jd.com/product/10230745490847.html](https://item.m.jd.com/product/10230745490847.html)
 
 或者扫码下单
+
+![CleanShot 2026-07-31 at 12.13.40@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/2d8aef4d8d89aa2d-cleanshot-2026-07-31-at-12.13.40-2x.webp)

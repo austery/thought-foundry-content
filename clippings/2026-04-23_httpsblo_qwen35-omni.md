@@ -25,40 +25,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Qwen3.5-Omni：一篇读懂阿里最新全感官AI的深度解析
-
-论文学习
-
-·
-
-2026年4月23日
-
-·
-
-1076 次阅读
-
-·
-
-约 31 分钟
-
 2026年4月21日，阿里巴巴Qwen团队发布了Qwen3.5-Omni的技术报告。
 
 这是目前公开的最强全模态大模型之一，在215个音视频评测任务上拿到了最高分，在多个关键指标上超越了谷歌的Gemini 3.1 Pro。
@@ -67,7 +33,7 @@ AI资讯
 
 这篇文章会带你把技术报告里真正重要的内容都过一遍，包括那些藏在细节里、没有被大多数人注意到的东西。
 
-> https://www.alphaxiv.org/abs/2604.15804
+> [https://www.alphaxiv.org/abs/2604.15804](https://www.alphaxiv.org/abs/2604.15804)
 
 ## 一、先搞清楚"全模态"到底意味着什么
 
@@ -93,9 +59,13 @@ AI资讯
 
 音频就是音频，视频就是视频，不经过中间的文字转换步骤，它能同时理解视觉和听觉在时间轴上的对应关系。
 
+![CleanShot 2026-04-23 at 08.52.21@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/c436d748eaa3a7db-cleanshot-2026-04-23-at-08.52.21-2x.webp)
+
 ## 二、为什么要把"思考"和"说话"分开
 
 Qwen3.5-Omni的整体架构叫做Thinker-Talker（思考者-说话者）架构。
+
+![CleanShot 2026-04-23 at 08.53.05@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/6ebb5024fb85442d-cleanshot-2026-04-23-at-08.53.05-2x.webp)
 
 ### Thinker（思考者）：负责理解世界
 
@@ -132,6 +102,8 @@ Talker不是独立的语音合成系统，而是一个专门负责生成语音�
 ## 三、AuT：专门为音频设计的"耳朵"
 
 AuT（Audio Transformer，音频变换器）是Qwen3.5-Omni的音频编码器，从零开始训练。
+
+![CleanShot 2026-04-23 at 08.56.06@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/226be1881d0e0ce7-cleanshot-2026-04-23-at-08.56.06-2x.webp)
 
 ### 训练规模
 
@@ -223,23 +195,10 @@ ARIA（Adaptive Rate Interleave Alignment，自适应速率交错对齐）的核
 
 延迟数据：
 
-版本
-
-音频输入首包延迟
-
-视频输入首包延迟
-
-Qwen3.5-Omni-Flash
-
-235ms
-
-426ms
-
-Qwen3.5-Omni-Plus
-
-435ms
-
-651ms
+| 版本 | 音频输入首包延迟 | 视频输入首包延迟 |
+| --- | --- | --- |
+| Qwen3.5-Omni-Flash | 235ms | 426ms |
+| Qwen3.5-Omni-Plus | 435ms | 651ms |
 
 235毫秒是什么概念？人类感知对话延迟的阈值大约是300毫秒，低于这个值基本感觉不到卡顿。
 
@@ -275,6 +234,8 @@ GDN通过增量更新的方式，显著减少了长音视频序列的缓存读�
 
 ### 并发性能数据
 
+![CleanShot 2026-04-23 at 09.04.52@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ce4d18d0bef2a79e-cleanshot-2026-04-23-at-09.04.52-2x.png)
+
 几个关键数字：
 
 Generation RTF（实时因子，生成速度与播放速度的比值）：Flash版本在8并发下是0.257，Plus版本是0.334。这意味着模型生成语音的速度是播放速度的3-4倍，有足够的缓冲余量保证流畅播放。
@@ -289,29 +250,13 @@ Qwen3.5-Omni的预训练数据规模和策略，是理解它为什么强的基�
 
 总训练数据约4万亿token，分布如下：
 
-模态
-
-数据量
-
-纯文本
-
-0.92万亿token
-
-音频
-
-1.99万亿token
-
-图像
-
-0.95万亿token
-
-视频（无音频）
-
-0.14万亿token
-
-视频+音频
-
-0.29万亿token
+| 模态 | 数据量 |
+| --- | --- |
+| 纯文本 | 0.92万亿token |
+| 音频 | 1.99万亿token |
+| 图像 | 0.95万亿token |
+| 视频（无音频） | 0.14万亿token |
+| 视频+音频 | 0.29万亿token |
 
 一个值得注意的细节：音频数据占了将近一半。
 
@@ -411,6 +356,8 @@ OPD（On-Policy Distillation，在线策略蒸馏）的做法：对于同一个�
 
 ## 十、多语言能力：数字背后的真实含义
 
+![CleanShot 2026-04-23 at 09.09.31@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/558fe4673edd3680-cleanshot-2026-04-23-at-09.09.31-2x.webp)
+
 ### 三个数字的非对称性
 
 语音识别（输入）：113种语言
@@ -439,6 +386,8 @@ Qwen选择在36种语言上做到极致，而不是在100种语言上做到"能�
 
 在FLEURS测试集（一个覆盖60种语言的标准语音评测集）上，Qwen3.5-Omni-Plus的平均词错率（WER，越低越好）是6.6%，优于Gemini 3.1 Pro的7.3%和GPT-4o-Transcribe的10.4%。
 
+![CleanShot 2026-04-23 at 09.11.14@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2681a6414726866a-cleanshot-2026-04-23-at-09.11.14-2x.webp)
+
 特别值得注意的是粤语：Qwen3.5-Omni-Plus的词错率是2.2%，Gemini 3.1 Pro是6.3%，差距接近3倍。
 
 这反映了中文系语言上的明显优势。
@@ -450,6 +399,8 @@ Qwen选择在36种语言上做到极致，而不是在100种语言上做到"能�
 这是最反常识的发现。
 
 Qwen3.5-Omni-Plus在纯文字任务上的表现，与同规模的纯文字模型Qwen3.5-Plus-Instruct几乎持平：
+
+![CleanShot 2026-04-23 at 09.11.50@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/537f6ada8ce0c6e9-cleanshot-2026-04-23-at-09.11.50-2x.webp)
 
 几个关键数字：
 
@@ -465,6 +416,8 @@ GPQA（研究生级科学问答）：Qwen3.5-Plus-Instruct 85.9，Qwen3.5-Omni-P
 
 ### 音频能力：全面超越Gemini 3.1 Pro
 
+![CleanShot 2026-04-23 at 09.12.32@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/26d92295f03bfd3f-cleanshot-2026-04-23-at-09.12.32-2x.webp)
+
 几个亮点：
 
 音乐理解：RUL-MuchoMusic评测中，Qwen3.5-Omni-Plus得分72.4，Gemini 3.1 Pro只有59.6，差距超过12个百分点。
@@ -479,6 +432,8 @@ ASR（语音识别）：在LibriSpeech（英语标准测试集）上，词错率
 
 ### 视觉能力：与专门视觉模型持平
 
+![CleanShot 2026-04-23 at 09.13.07@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/a764d09a625439f3-cleanshot-2026-04-23-at-09.13.07-2x.webp)
+
 Qwen3.5-Omni-Plus在大多数视觉任务上与Qwen3.5-Plus-Instruct（专门的视觉语言模型）持平，在视频理解任务上甚至更强：
 
 VideoMME（无字幕）：Omni-Plus 81.9 vs Plus-Instruct 81.0
@@ -490,6 +445,8 @@ MVBench（多任务视频理解）：Omni-Plus 79.0 vs Plus-Instruct 76.7
 视频任务上的优势，来自于音视频联合训练带来的时序理解能力提升。
 
 ### 音视频联合理解
+
+![CleanShot 2026-04-23 at 09.13.41@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/4b5ba5c40f1f9d91-cleanshot-2026-04-23-at-09.13.41-2x.png)
 
 在DailyOmni（日常音视频理解）评测上，Qwen3.5-Omni-Plus得分84.6，超过Gemini 3.1 Pro的82.7。
 
@@ -503,9 +460,13 @@ MVBench（多任务视频理解）：Omni-Plus 79.0 vs Plus-Instruct 76.7
 
 ### 零样本TTS：历史最佳
 
+![CleanShot 2026-04-23 at 09.14.20@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/96bea31e2edb79dd-cleanshot-2026-04-23-at-09.14.20-2x.webp)
+
 在SEED-TTS（一个标准的零样本语音合成评测集）上，Qwen3.5-Omni-Plus在英文测试集上的词错率达到1.26%，是所有对比系统中最低的，包括CosyVoice 3（1.45%）、MiniMax-Speech（1.65%）等商业系统。
 
 ### 多语言语音生成：29种语言，22种最优
+
+![CleanShot 2026-04-23 at 09.14.58@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2fca2f7a52e9b603-cleanshot-2026-04-23-at-09.14.58-2x.webp)
 
 在29种语言的评测中，Qwen3.5-Omni-Plus在22种语言上的词错率最低，同时在说话人相似度（声音克隆保真度）上也全面领先MiniMax-Speech和ElevenLabs。
 
@@ -519,6 +480,8 @@ MVBench（多任务视频理解）：Omni-Plus 79.0 vs Plus-Instruct 76.7
 
 ### 跨语言声音克隆
 
+![CleanShot 2026-04-23 at 09.15.24@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/262d81f8b2616f08-cleanshot-2026-04-23-at-09.15.24-2x.png)
+
 跨语言声音克隆的意思是：用A语言的声音样本，生成B语言的语音，同时保持声音特征不变。
 
 在12个语言对中，Qwen3.5-Omni-Plus在10个上取得最低错误率。
@@ -526,6 +489,8 @@ MVBench（多任务视频理解）：Omni-Plus 79.0 vs Plus-Instruct 76.7
 最显著的案例是中文到韩语：Qwen3.5-Omni-Plus的混合错误率是4.03，CosyVoice 3高达14.4，相对降低了72%。
 
 ### 自定义声音生成
+
+![CleanShot 2026-04-23 at 09.15.55@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/9e690270311ee9ea-cleanshot-2026-04-23-at-09.15.55-2x.webp)
 
 这里有个重要细节：Qwen3.5-Omni的说话人微调只在单语言数据上训练，但在29种语言的跨语言迁移上仍然表现优秀，在10种语言上取得最低词错率。
 
@@ -582,6 +547,8 @@ Audio-Visual Vibe Coding（音视频氛围编程）：这是一个涌现出来�
 这不是识别，而是推理。
 
 ## 十四、翻译能力：一个被忽视的强项
+
+![CleanShot 2026-04-23 at 09.17.59@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/78215753b28cfe59-cleanshot-2026-04-23-at-09.17.59-2x.webp)
 
 Qwen3.5-Omni-Plus在语音翻译上表现出色。
 
@@ -649,6 +616,8 @@ Qwen3.5-Omni的实践证明，当你让模型直接面对耦合的多模态信�
 
 ## 论文一些有趣的发现
 
+![根据内容和意境生成合适的封面](https://blog.qiaomu.ai/api/images/image/2026/04/ai-dMplximrQG-image.webp)
+
 1. 多模态训练不会削弱文字能力，反而会增强它
 
 所有人都以为，把参数分给视觉和音频，文字能力必然下降。Qwen3.5-Omni的实测结果是：指令遵循能力比同规模纯文字模型还高。原因可能是，多模态训练让模型从更多角度理解同一个概念，反而加深了语言理解。
@@ -706,9 +675,3 @@ Qwen3.5-Omni-Plus粤语词错率2.2%，Gemini 3.1 Pro是6.3%。
 10. 音频数据占了整个预训练数据的将近一半
 
 4万亿token的训练数据里，音频占了1.99万亿，比文字（0.92万亿）和图像（0.95万亿）加起来还多。这不是偶然，而是阿里对"音频是被严重低估的模态"这个判断的押注。下一个AI应用爆发点，可能不在视觉，在声音。
-
-© 2026
-
-·
-
-向阳乔木

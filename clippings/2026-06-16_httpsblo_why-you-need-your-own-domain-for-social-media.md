@@ -22,40 +22,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 做自媒体连域名都没有？你可能亏了“一个亿”的免费资源
-
-健脑房
-
-·
-
-2026年6月16日
-
-·
-
-10 次阅读
-
-·
-
-约 7 分钟
-
 做自媒体或玩AI，强烈建议注册一个属于自己的域名。
 
 域名的价值远远被低估了。
@@ -128,7 +94,7 @@ ICANN决定：不能只让一家公司管理所有门牌号，应该让多家公
 
 小互的是 xiaohu.ai
 
-如果可能，尽量买  .com、.net等常见后缀域名。
+如果可能，尽量买 .com、.net等常见后缀域名。
 
 ai、io、tv 其实是国家/地区域名，被赋予了新含义。
 
@@ -144,7 +110,7 @@ ai、io、tv 其实是国家/地区域名，被赋予了新含义。
 
 推荐用过期域名扫描网站，比如：
 
-https://www.expireddomains.net/
+[https://www.expireddomains.net/](https://www.expireddomains.net/)
 
 历史注册域名，不续费就会被注销。
 
@@ -174,7 +140,9 @@ Godaddy.com
 
 甚至还能用优惠券，再省个几美元。
 
-https://couponfollow.com/site/namecheap.com
+[https://couponfollow.com/site/namecheap.com](https://couponfollow.com/site/namecheap.com)
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/06/920632a8bed4ebe0-image.png)
 
 ## 域名解析是什么意思？
 
@@ -231,9 +199,3 @@ NS记录（Name Server） ：指定谁来管理你的域名解析。
 尤其现在有各种AI编程工具，做个网站展示自己作品，创建自己的博客，都很轻松。
 
 如果觉得这篇对你有帮助，请一键三连，分享给需要的朋友。
-
-© 2026
-
-·
-
-向阳乔木

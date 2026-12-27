@@ -37,40 +37,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 算力就是命脉：Anthropic CFO 谈计算资源、模型智能与企业增长
-
-AI资讯
-
-·
-
-2026年5月18日
-
-·
-
-579 次阅读
-
-·
-
-约 12 分钟
-
 今年第一季度，Anthropic 的年化营收从 90 亿美元涨到了 300 亿美元出头。
 
 不是同比，是单季度内，翻了三倍多。
@@ -79,7 +45,11 @@ AI资讯
 
 Anthropic CFO Krishna Rao 在一次深度对谈中，把这些问题从内部视角讲了个清楚。以下是核心内容的整理和解读。
 
+<https://www.youtube.com/watch?v=wEEZPpx8qow>
+
 ## 算力不是成本，是画布
+
+![火柴人在芯片画布上作画](https://blog.qiaomu.ai/api/images/image/2026/05/ai-a947wl3Oiu-stick-figure-comic-style-a-stick-figure-artist-s.webp)
 
 Krishna 用了一个比喻：算力是公司的"画布"，其他所有东西都画在上面。
 
@@ -101,6 +71,8 @@ Krishna 说，他现在仍然把 30% 到 40% 的时间花在算力相关的决�
 
 ## "不确定性锥形"：指数增长下的规划难题
 
+![火柴人面对不确定性锥形](https://blog.qiaomu.ai/api/images/image/2026/05/ai-pPQeEUHpEx-stick-figure-comic-style-a-stick-figure-standing.webp)
+
 买多了算力，公司会撑死；买少了，服务不了客户，也跟不上前沿。
 
 这就是 Krishna 反复提到的"不确定性锥形"：在指数增长的业务里，月度或周度增长率的微小差异，会在复利效应下产生天壤之别的结果。
@@ -121,6 +93,8 @@ Krishna 说，他现在仍然把 30% 到 40% 的时间花在算力相关的决�
 
 ## 效率提升不是副产品，是核心竞争力
 
+![火柴人在正向循环跑道上加速](https://blog.qiaomu.ai/api/images/image/2026/05/ai-bsNP-CC8C7-stick-figure-comic-style-a-stick-figure-running-.webp)
+
 很多人理解模型迭代，就像换车：从普通轿车换成跑车，性能更强，但油耗更高。
 
 Krishna 说 Anthropic 的情况不是这样。
@@ -140,6 +114,8 @@ Opus 系列降价就是这个逻辑的体现。
 降价之后，消费量的增长远超预期，这正是 Jevons （杰文斯）悖论的教科书案例：价格下降，需求爆发，总收入反而上升。
 
 ## 前沿智能的回报，在企业端尤其高
+
+![两个火柴人效率对比](https://blog.qiaomu.ai/api/images/image/2026/05/ai-hsrlbFN6zD-stick-figure-comic-style-two-stick-figures-at-of.webp)
 
 "用六个月前的旧模型就够了"，这个论断在实际中被反复证伪。
 
@@ -163,6 +139,8 @@ Krishna 提到，对谈前 20 分钟的车程里，他在手机上签了两笔�
 
 ## 90% 的代码由 Claude 写，包括 Claude 自己
 
+![火柴人递归编程漫画](https://blog.qiaomu.ai/api/images/image/2026/05/ai-1a0iQdmwA1-stick-figure-comic-style-a-stick-figure-sitting-.webp)
+
 目前 Anthropic 内部超过 90% 的代码由 Claude Code 完成，而 Claude Code 本身的代码也大量由 Claude 写。
 
 模型在帮助构建下一代模型。
@@ -181,6 +159,8 @@ Krishna 提到，对谈前 20 分钟的车程里，他在手机上签了两笔�
 
 ## Mythos：第一个让人感到不安的模型
 
+![火柴人面对强大网络安全能力](https://blog.qiaomu.ai/api/images/image/2026/05/ai-n5My_LtiTT-stick-figure-comic-style-a-stick-figure-looking-.webp)
+
 今年发布的 Mythos 是 Anthropic 第一次以分阶段方式发布模型，而不是直接公开上线。
 
 原因是：这个模型在网络安全能力上出现了明显的"尖刺"。
@@ -192,6 +172,8 @@ Krishna 提到，对谈前 20 分钟的车程里，他在手机上签了两笔�
 Krishna 把这个描述为一个可以复用的模板：当模型在某个敏感维度上能力跃升时，发布方式本身需要相应调整。
 
 ## 投资者最难理解的事：算力不是可变成本
+
+![火柴人投资者困惑于算力概念](https://blog.qiaomu.ai/api/images/image/2026/05/ai-IDmSQ-z3a--stick-figure-comic-style-a-stick-figure-investor.webp)
 
 Krishna 说，他和投资者沟通时，最难解释的一件事是：算力不是传统意义上的可变成本。
 
@@ -213,6 +195,8 @@ Krishna 说，目前这个回报是"robust"，他用了两次这个词。
 
 ## 融资路上的两个戏剧性时刻
 
+![火柴人经历融资风暴](https://blog.qiaomu.ai/api/images/image/2026/05/ai-Spti37hAnZ-stick-figure-comic-style-two-dramatic-moments-si.webp)
+
 Krishna 加入 Anthropic 时，公司正在完成 D 轮融资。
 
 那次融资并不顺利，Anthropic 当时才刚刚有了真正意义上的前沿模型，而融资尾声恰好撞上了 FTX 崩盘，大量 Anthropic 股份被迫抛售，市场一片混乱。
@@ -224,6 +208,8 @@ Krishna 说，他们还是完成了那次融资，但过程中的波动可想而
 这两个时间节点放在一起，倒是意外地说明了一件事：外部噪音再大，只要业务本身在兑现，资本最终还是会跟上来。
 
 ## AI 安全研究，意外变成了销售优势
+
+![火柴人发现安全研究也是销售钥匙](https://blog.qiaomu.ai/api/images/image/2026/05/ai-cw-Fb65RAt-stick-figure-comic-style-a-stick-figure-scientis.webp)
 
 Anthropic 在可解释性研究（interpretability）和对齐研究上的投入，最初完全是出于安全使命，不是商业考量。
 
@@ -243,6 +229,8 @@ Anthropic 现在服务财富 10 强中的 9 家，这些公司把最敏感的工
 
 ## 文化：七个联合创始人，全部还在
 
+![七个火柴人创始人团结一致](https://blog.qiaomu.ai/api/images/image/2026/05/ai-yU99TOPjSG-stick-figure-comic-style-seven-stick-figures-sta.webp)
+
 Anthropic 有七位联合创始人，七个人全部还在公司。
 
 最早的 20 到 30 名员工，绝大多数也还在。
@@ -261,6 +249,8 @@ Krishna 说，这种透明度是很多人留下来的原因之一。
 
 ## 那次两个半小时的散步
 
+![两个火柴人散步畅谈未来](https://blog.qiaomu.ai/api/images/image/2026/05/ai-CrHu5HxkUX-stick-figure-comic-style-two-stick-figures-walki.webp)
+
 Krishna 正式加入 Anthropic 之前，首席计算官 Tom Brown 带他在旧金山 Mission 区走了两个半小时，边走边讲他对公司未来的判断。
 
 Krishna 说，那些话听起来像科幻小说。
@@ -273,6 +263,8 @@ Krishna 说，那些话听起来像科幻小说。
 
 ## 如果你在做 AI 相关的决策
 
+![火柴人在AI决策路口选择](https://blog.qiaomu.ai/api/images/image/2026/05/ai-xmIJ4sRZKl-stick-figure-comic-style-a-stick-figure-standing.webp)
+
 这次对谈里有几个判断，对从业者有直接参考价值。
 
 关于模型选择： 不要只看 benchmark 分数，那些指标很多已经饱和。真正重要的是客户在实际工作负载里的体验，尤其是长任务、工具调用、智能体场景下的表现。
@@ -280,9 +272,3 @@ Krishna 说，那些话听起来像科幻小说。
 关于算力思维： 如果你在企业里负责 AI 基础设施，把算力当成单一用途的固定资产来管理，会错失大量效率空间。多平台、多用途、动态调配，是 Anthropic 花了几年时间建立的核心优势。
 
 关于采用节奏： 企业端的用例正在追赶模型能力，而不是反过来。这意味着，现在部署的产品，在六个月后模型升级时会自动获得能力提升。提前建好基础设施，比等模型"足够好"再动手，回报要高得多。
-
-© 2026
-
-·
-
-向阳乔木

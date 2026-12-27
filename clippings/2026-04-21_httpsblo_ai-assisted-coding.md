@@ -29,40 +29,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 用 AI 造了一个等了 8 年的工具，他想说点真话
-
-AI教程
-
-·
-
-2026年4月21日
-
-·
-
-856 次阅读
-
-·
-
-约 20 分钟
-
 Lalit Maganti 在 Google 做 Perfetto 项目，维护一个叫 PerfettoSQL 的查询语言。
 
 > Perfetto 是 Google 开发的性能分析平台，用来追踪 Android、Chrome 等系统的运行状态。
@@ -85,7 +51,7 @@ PerfettoSQL 是在它上面跑的查询语言，基本上就是 SQLite 加了一
 
 这是目前关于 AI 辅助编程最诚实的一篇文章之一。
 
-> 原文：https://lalitm.com/post/building-syntaqlite-ai/
+> 原文：[https://lalitm.com/post/building-syntaqlite-ai/](https://lalitm.com/post/building-syntaqlite-ai/)
 
 ## 为什么 SQLite 的开发工具一直是空白
 
@@ -269,7 +235,7 @@ VS Code 插件也是类似的情况。
 
 没有 AI，他大概会发布一个核心功能可用、但边角料全缺的工具。
 
-有了 AI，这些东西都做出来了：VS Code 插件、文档网站、crates.io（Rust 包）、PyPI（Python 包）、npm（JavaScript 包）、Homebrew（macOS 包管理器）发布、Zed 编辑器插件。
+有了 AI，这些东西都做出来了：VS Code 插件、文档网站、[crates.io](http://crates.io/)（Rust 包）、PyPI（Python 包）、npm（JavaScript 包）、Homebrew（macOS 包管理器）发布、Zed 编辑器插件。
 
 每一个单独拿出来都是一个周末项目。
 
@@ -436,9 +402,3 @@ API 设计没有。"这个 API 用起来舒不舒服"、"这个 API 能不能帮
 它能给你一个具体技术问题的正确答案，但它没有历史感，没有品味，不知道一个真实的人用你的 API 会有什么感受。
 
 如果你把软件的"灵魂"外包给它，你只是会更快地撞墙。
-
-© 2026
-
-·
-
-向阳乔木

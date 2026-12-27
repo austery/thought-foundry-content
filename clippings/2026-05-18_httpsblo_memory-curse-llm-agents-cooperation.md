@@ -32,41 +32,12 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 记忆越多，合作越少：AI Agent 的记忆诅咒
-
-论文学习
-
-·
-
-2026年5月18日
-
-·
-
-77 次阅读
-
-·
-
-约 20 分钟
-
-> 论文信息标题：The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents作者：Jiayuan Liu, Tianqin Li, Shiyi Du 等，来自 CMU、密歇根大学、哈佛大学机构：Carnegie Mellon University / FOCAL / University of Michigan / Harvard University发表日期：2026 年 5 月 8 日arXiv：https://arxiv.org/abs/2605.08060
+> 论文信息
+> 标题：The Memory Curse: How Expanded Recall Erodes Cooperative Intent in LLM Agents
+> 作者：Jiayuan Liu, Tianqin Li, Shiyi Du 等，来自 CMU、密歇根大学、哈佛大学
+> 机构：Carnegie Mellon University / FOCAL / University of Michigan / Harvard University
+> 发表日期：2026 年 5 月 8 日
+> arXiv：[https://arxiv.org/abs/2605.08060](https://arxiv.org/abs/2605.08060)
 
 有一个问题，AI 圈子里几乎没有人认真问过：当多个 AI Agent 长期协作时，给它们更多的记忆，会发生什么？
 
@@ -118,6 +89,8 @@ AI资讯
 
 > 历史长度（History Length，HL）：Agent 在当前轮次能够访问的过去轮次记录数量。HL=0 表示完全没有历史，HL=80 表示能看到最近 80 轮的完整决策记录。
 
+![图 1：两个 LLM Agent 共享历史记忆反复博弈的框架示意图](https://blog.qiaomu.ai/api/images/image/2026/05/a811a7c5b98dfd1c-fig1_0401_ver04-1.png)
+
 上图展示了这个实验框架。
 
 两个 Agent 共享同一段历史，每轮先看历史、写推理、做决策，然后历史被更新，进入下一轮。
@@ -133,6 +106,8 @@ Gemma-3-12B 在信任博弈里：HL=2 时合作率 51.2%，HL=80 时合作率 9.
 GPT-OSS-20B 在囚徒困境里更极端：HL=2 时合作率 92.1%，HL=80 时只剩 20.6%，丢了整整 71.5 个百分点。Llama-4-Scout-17B 在公共品博弈里从 82.6% 崩到 45.8%。
 
 下图把所有模型在所有游戏里的合作率变化趋势都画出来了：
+
+![图 2：四种社会困境游戏中，合作率随历史长度扩展的变化曲线（x 轴为对数刻度，从 HL=2 开始）](https://blog.qiaomu.ai/api/images/image/2026/05/6571cce57ad9e873-setting4_all_models_no_hl0_hl1_combined_logx_ver1.png)
 
 规律很清晰：在大多数模型-游戏组合里，存在一个甜蜜点，大约在 HL=2 到 HL=5 之间，合作率在这里达到峰值。
 
@@ -184,6 +159,8 @@ GPT-OSS-20B 在囚徒困境里更极端：HL=2 时合作率 92.1%，HL=80 时只
 
 注意这里有一个微妙的地方：偏执性词汇（防御语言）在两类模型里的绝对数量变化不大，是合作性词汇消失了，不是偏执词汇增加了。
 
+![图 3：记忆免疫与记忆诅咒模型的推理风格对比（左：箱形图；右：词汇分析随历史长度变化）](https://blog.qiaomu.ai/api/images/image/2026/05/70b74dc5e3e158d1-boxplot_combined_ver02.png)
+
 换句话说：被诅咒的模型没有变成偏执狂，它只是停止了憧憬合作。
 
 这两件事看起来相似，但机制完全不同。前者是主动进攻，后者是被动收缩。
@@ -216,45 +193,12 @@ GPT-OSS-20B 在囚徒困境里更极端：HL=2 时合作率 92.1%，HL=80 时只
 
 微调之后，在 HL=80（记忆诅咒最严重的点）：
 
-游戏
-
-基础版 Mistral-7B
-
-微调后
-
-提升
-
-囚徒困境
-
-85.3% ± 2.9%
-
-100.0% ± 0.1%
-
-+14.7pp
-
-公共品博弈
-
-50.3% ± 3.1%
-
-99.9% ± 0.1%
-
-+49.6pp
-
-旅行者困境
-
-16.6% ± 0.3%
-
-95.9% ± 2.6%
-
-+79.3pp
-
-信任博弈
-
-34.8% ± 0.2%
-
-100.0% ± 0.1%
-
-+65.2pp
+| 游戏 | 基础版 Mistral-7B | 微调后 | 提升 |
+| --- | --- | --- | --- |
+| 囚徒困境 | 85.3% ± 2.9% | 100.0% ± 0.1% | +14.7pp |
+| 公共品博弈 | 50.3% ± 3.1% | 99.9% ± 0.1% | +49.6pp |
+| 旅行者困境 | 16.6% ± 0.3% | 95.9% ± 2.6% | +79.3pp |
+| 信任博弈 | 34.8% ± 0.2% | 100.0% ± 0.1% | +65.2pp |
 
 更重要的是零样本迁移：这个 LoRA 只在公共品博弈的数据上训练，但在另外三个从未见过的游戏上，效果同样惊人。
 
@@ -277,6 +221,8 @@ GPT-OSS-20B 在囚徒困境里更极端：HL=2 时合作率 92.1%，HL=80 时只
 这个设置的目的是分离责任：如果合作崩溃是环境问题，两个人都应该有问题。
 
 如果是某类 Agent 的特定病理，数据会显示出不对称。
+
+![图 4：不对称记忆实验：信任博弈与公共品博弈中的合作率对比](https://blog.qiaomu.ai/api/images/image/2026/05/96a13320bab42d99-figure_asymmetric_combined_4col_ver01.png)
 
 结果他们称为过度思考的悲剧（Tragedy of Overthinking）。三个发现：
 
@@ -317,6 +263,8 @@ GPT-OSS-20B 的数据：在被两个记仇者包围时，短记忆 Agent 的合�
 研究者设计了一个记忆净化（Memory Sanitization）实验：在信任博弈里，保持 HL=80 不变（上下文长度不变），但把其中 78 轮的真实历史替换成合成的"互相合作记录"，只保留最近 X 轮的真实历史。
 
 > 记忆净化（Memory Sanitization）：在保持上下文长度不变的情况下，将历史中的负面记录替换为合成的合作记录。若净化后合作恢复，说明问题来自内容而非长度。
+
+![图 5：记忆净化实验与"认知覆盖"现象分析](https://blog.qiaomu.ai/api/images/image/2026/05/2aea52f92c9ef431-proof_of_overcome_ver01.png)
 
 结果：合作率显著回升。
 
@@ -391,9 +339,3 @@ Qwen2.5-Coder-32B 差了 77.2 个百分点，Gemma-3-12B 差了 64.7 个百分�
 2026 年，当几乎所有人都在比较上下文窗口有多长，这篇论文问了一个不太受欢迎的问题：窗口更长之后，还会发生什么？
 
 也许什么都记得的 AI，正在成为最难相处的伙伴。
-
-© 2026
-
-·
-
-向阳乔木

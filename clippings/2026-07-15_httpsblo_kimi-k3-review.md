@@ -22,48 +22,6 @@ draft: true
 status: evergreen
 ---
 
-Kimi K3实测，让我不敢相信这是国产模型 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Kimi K3实测，让我不敢相信这是国产模型
-
-AI工具
-
-·
-
-2026年7月15日
-
-·
-
-442 次阅读
-
-·
-
-约 12 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 一直用 Codex 和 Claude Code，测了 Kimi K3 后，竟有超预期惊喜，真的是强！
 
 刚用时，不了解情况，只敢给一些简单任务，后面越用越牛逼。
@@ -86,29 +44,41 @@ AI工具
 
 今晚看啥：自然语言对话找片的网站，基于开源OMDB数据库，实时AI检索推荐，在线跳流媒体平台看片。
 
-> https://imdb.qiaomu.ai/
+> [https://imdb.qiaomu.ai/](https://imdb.qiaomu.ai/)
+
+![640.gif](https://blog.qiaomu.ai/api/images/image/2026/07/87cb8695e98db348-640.gif)
 
 X-follow：调用第三方 xAPI，跟踪推特 KOL 最新信息，中文对照翻译，一个人免打扰刷推。
 
-> https://x.qiaomu.ai/
+> [https://x.qiaomu.ai/](https://x.qiaomu.ai/)
+
+![CleanShot 2026-07-15 at 13.51.44.gif](https://blog.qiaomu.ai/api/images/image/2026/07/3b57da63dd7fe6e5-cleanshot-2026-07-15-at-13.51.44.gif)
 
 Mastermind：给女儿做的益智 3D 游戏，复刻自 Switch ，增加得分排行榜，高难模式。
 
-> https://mastermind.qiaomu.ai/
+> [https://mastermind.qiaomu.ai/](https://mastermind.qiaomu.ai/)
 
 arXiv 论文搜索下载：每日精选 AI 论文，一键下载 PDF 与在线阅读，支持 AI 解读，自然语言对话找论文。
 
-> https://arxiv.qiaomu.ai/
+> [https://arxiv.qiaomu.ai/](https://arxiv.qiaomu.ai/)
+
+![CleanShot 2026-07-15 at 13.59.00@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/f4b9fbd3a9d445b6-cleanshot-2026-07-15-at-13.59.00-2x.webp)
 
 初中数学公式可视化学习：给儿子开发的数学公式学习工具，秒懂勾股定理。
 
-> https://math.qiaomu.ai/
+> [https://math.qiaomu.ai/](https://math.qiaomu.ai/)
+
+![CleanShot 2026-07-15 at 10.32.12.gif](https://blog.qiaomu.ai/api/images/image/2026/07/7afd65c2582c2ad0-cleanshot-2026-07-15-at-10.32.12.gif)
 
 乔木提词器 iOS App 优化：找出 App 性能和交互问题，重新编译优化。
+
+![collage-1784090595646.webp](https://blog.qiaomu.ai/api/images/image/2026/07/98fc04c0e9913dbc-collage-1784090595646.webp)
 
 乔木 Gif 压缩 Skill：把任意录屏 Gif 压缩到能插入公众号文章的帧率、尺寸大小。
 
 > 安装指令：npx skills add joeseesun/qiaomu-tiny-gif
+
+![CleanShot 2026-07-15 at 14.14.08@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/267feeeb4c579f4d-cleanshot-2026-07-15-at-14.14.08-2x.webp)
 
 ## 项目解读
 
@@ -120,17 +90,23 @@ arXiv 论文搜索下载：每日精选 AI 论文，一键下载 PDF 与在线�
 
 网上找到一个免费 IMDB 数据库叫 OMDB ，能免费申请 API，也可每月赞助 1 美元，获得每天 1w 次调用。
 
-> http://www.omdbapi.com/
+> [http://www.omdbapi.com/](http://www.omdbapi.com/)
 
 把 API key和文档发给 Kimi K3，要求调乔木 AI PRD Skill 和 LLM Skill、网站部署Skill，写产品方案并开发上线。
+
+![CleanShot 2026-07-15 at 14.19.11@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/530f93c57e9f2f55-cleanshot-2026-07-15-at-14.19.11-2x.webp)
 
 执行中激活了所有要求的 Skill，思考 58 次，调用了 82 次工具。
 
 先搭后端 sqlite 数据库，后写前端页面，甚至设计了 favicon 和 OG图，让网站看起来更正式、专业。
 
+![CleanShot 2026-07-15 at 14.24.52@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/b33c8159acab860b-cleanshot-2026-07-15-at-14.24.52-2x.webp)
+
 AI 全自动测试，很像一个人在喃喃自语，比如：“首页感觉对了。看结果页和详情弹窗”。
 
 测试通过后上线，调用了 Vercel cli 部署， Cloudflare 解析绑定了域名。
+
+![CleanShot 2026-07-15 at 14.30.10@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/a303f37e51669d52-cleanshot-2026-07-15-at-14.30.10-2x.webp)
 
 全过程我没有做任何干预，一个完整网站就开发上线了。
 
@@ -138,17 +114,27 @@ AI 全自动测试，很像一个人在喃喃自语，比如：“首页感觉�
 
 最后，大家注意看页面顶部背景，竟然是用 OMDB 返回的电影海报封面拼接做的背景，前端审美果然是 Kimi 传统强项。
 
+![CleanShot 2026-07-15 at 14.34.59@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/620c429f77f5a08d-cleanshot-2026-07-15-at-14.34.59-2x.webp)
+
 ### iOS App 乔木提词器
 
 Kimi K3 开发前后端优秀，为了更全面测试，我直接把之前写的iOS应用Github仓库给它，让它找优化空间。
+
+![CleanShot 2026-07-15 at 14.54.57@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/6e013840d3fccb61-cleanshot-2026-07-15-at-14.54.57-2x.png)
 
 之前 Swift 代码用 GPT 5.5 开发，它觉得代码质量中上。
 
 但依然找到 5 个高危漏洞，4个性能问题、2个构架问题和不少 UX 问题。
 
+![CleanShot 2026-07-15 at 14.56.00@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/683a6348ff82174e-cleanshot-2026-07-15-at-14.56.00-2x.webp)
+
 可能它预感工作量大，直接启动了 5 个 Subagent 修复，任务拆分合理，互不干扰。
 
+![CleanShot 2026-07-15 at 15.01.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/cb45ba25d6bd2f4b-cleanshot-2026-07-15-at-15.01.15-2x.webp)
+
 很快修改完成，编译通过，唤起 iOS 模拟器让我体验。
+
+![CleanShot 2026-07-15 at 15.04.25@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/e22973036c2f82d5-cleanshot-2026-07-15-at-15.04.25-2x.webp)
 
 ### Switch 3D 游戏复刻
 
@@ -158,17 +144,27 @@ Kimi K3 开发前后端优秀，为了更全面测试，我直接把之前写的
 
 好像也有实体游戏机卖，大概 150 左右，如图：
 
+![CleanShot 2026-07-15 at 15.09.21@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/eeac5b5bd39331ce-cleanshot-2026-07-15-at-15.09.21-2x.webp)
+
 原来这个游戏叫 mastermind，谷歌搜了下，也有网页版，排名第一的产品如下：
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/cc94990924e8ef4c-image.webp)
 
 为了视觉效果和可玩性，直接上 3D 版，顺便测模型的 Threejs 建模能力。
 
 流程类似不赘述，只需知道游戏叫 Mastermind，要求用Three.js开发， 让 AI 生成 PRD 后开发。
 
+![CleanShot 2026-07-15 at 15.23.03@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/b73a2a0a60801156-cleanshot-2026-07-15-at-15.23.03-2x.webp)
+
 第一版生成后就能玩，甚至还带音效，但界面需优化。
 
 比如盒子放右侧更直观，要能支持拖拽排序，显示小球的移动轨迹等。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/ed892adc06bd7713-image.webp)
+
 为增加竞争性，要求改成云端数据库，记录每个玩家的最好成绩做排行榜，成品如下：
+
+![CleanShot 2026-07-15 at 15.37.32.gif](https://blog.qiaomu.ai/api/images/image/2026/07/9f18662f6ae4eb42-cleanshot-2026-07-15-at-15.37.32.gif)
 
 ### Gif 压缩 Skill
 
@@ -178,9 +174,13 @@ Kimi K3 开发前后端优秀，为了更全面测试，我直接把之前写的
 
 本文很多演示 Gif 都超过限制，让 Kimi K3 帮写一个 Gif 压缩 Skill。
 
+![CleanShot 2026-07-15 at 16.22.48@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/5486b4db8cc7b824-cleanshot-2026-07-15-at-16.22.48-2x.webp)
+
 10分钟就开发完成，Skill 质量不错，能自动剪掉过长静态帧，在保证画质前提下，降低文件大小。
 
 大家看到的本文 Gif 演示，都用这个 Skill 处理过。
+
+![CleanShot 2026-07-15 at 16.27.21@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/b26c623c8810b15f-cleanshot-2026-07-15-at-16.27.21-2x.webp)
 
 指令安装地址：
 
@@ -198,11 +198,15 @@ GPT 5.6 sol 同样完成了任务，粗看标题很厉害，语言更流畅，�
 
 Kimi K3生成的飞书文档
 
-> https://xiangyangqiaomu.feishu.cn/docx/OAoYdiZ1eoc2HTxmmZ3clWIPnLf
+> [https://xiangyangqiaomu.feishu.cn/docx/OAoYdiZ1eoc2HTxmmZ3clWIPnLf](https://xiangyangqiaomu.feishu.cn/docx/OAoYdiZ1eoc2HTxmmZ3clWIPnLf)
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/b9e708d16ffd3d27-image.webp)
 
 GPT 5.6 sol Ultra生成的文档
 
-> https://xiangyangqiaomu.feishu.cn/docx/WvgKdcEJxo9nJqxExLwcUUiKnPb
+> [https://xiangyangqiaomu.feishu.cn/docx/WvgKdcEJxo9nJqxExLwcUUiKnPb](https://xiangyangqiaomu.feishu.cn/docx/WvgKdcEJxo9nJqxExLwcUUiKnPb)
+
+![CleanShot 2026-07-17 at 17.59.19@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/395029a1a577ff9a-cleanshot-2026-07-17-at-17.59.19-2x.webp)
 
 ##
 
@@ -212,9 +216,11 @@ AR 3D 眼睛试戴：提示词相当简单，竟然支持webcam摄像头，人�
 
 > Build a 3D sunglasses customizer with drag-orbit, PBR material live previews (metal、acetate frames, polarized、mirrored lenses),animated temple-arm fold/unfold, real-time lens tint & reflection adjustment, hinge hover-glow, and a webcam-AR "try on your face" mode with face tracking.
 
+![640 (1).gif](https://blog.qiaomu.ai/api/images/image/2026/07/b91d7b6be27e07cf-640-1-.gif)
+
 在线体验：
 
-> https://glass.qiaomu.ai/
+> [https://glass.qiaomu.ai/](https://glass.qiaomu.ai/)
 
 论文搜索下载学习：arXiv 是最流行的论文预印本发布网站，新 AI 论文一般都会发布到这里，是个学习宝藏。
 
@@ -222,17 +228,23 @@ AR 3D 眼睛试戴：提示词相当简单，竟然支持webcam摄像头，人�
 
 开发这个项目时，已经凌晨1点，给了下面一段提示词：
 
-> 参考 imdb.qiaomu.ai 的代码，开发一个更好用的arxiv网站，列出一些值得看的论文或主题，也可以搜索优质论文，可以一键下载pdf或在线看论文，调用乔木llm中的Deepseek flash v4做AI解读和推荐引擎，网站域名叫 arxiv.qiaomu.ai 用乔木设计skill开发（你选最合适的风格，不要问我），代码开源到github，arXiv的api参考：https://info.arxiv.org/help/api/basics.html#using
+> 参考 [imdb.qiaomu.ai](http://imdb.qiaomu.ai/) 的代码，开发一个更好用的arxiv网站，列出一些值得看的论文或主题，也可以搜索优质论文，可以一键下载pdf或在线看论文，调用乔木llm中的Deepseek flash v4做AI解读和推荐引擎，网站域名叫 [arxiv.qiaomu.ai](http://arxiv.qiaomu.ai/) 用乔木设计skill开发（你选最合适的风格，不要问我），代码开源到github，arXiv的api参考：[https://info.arxiv.org/help/api/basics.html#using](https://info.arxiv.org/help/api/basics.html#using)
+
+![CleanShot 2026-07-15 at 16.40.25@2x.png](https://blog.qiaomu.ai/api/images/image/2026/07/190270231cff9bcf-cleanshot-2026-07-15-at-16.40.25-2x.webp)
 
 第二天醒来，网站开发好了，Github 也上传了，感觉 Kimi K3 长程任务开发也超稳。
 
 顺手补了 2013-2015 年的 50 篇经典 AI 论文，增加了“搜索下载”模块。
 
+![CleanShot 2026-07-15 at 16.36.00.gif](https://blog.qiaomu.ai/api/images/image/2026/07/c2d372a2d1c6e993-cleanshot-2026-07-15-at-16.36.00.gif)
+
 UI学习网站：学习前端开发组件名和网页风格，让你的 Vibe Coding 更专业。
 
 一句话让 Kimi K3 生成 40 多种网页组件风格，如新拟态、苹果液态玻璃、极简主义等，每个组件都是独立的HTML + CSS，包在一个网页展示非常直观。
 
-> https://learnui.qiaomu.ai/styles/
+> [https://learnui.qiaomu.ai/styles/](https://learnui.qiaomu.ai/styles/)
+
+![CleanShot 2026-07-17 at 14.45.21.gif](https://blog.qiaomu.ai/api/images/image/2026/07/9f4620279dfeb179-cleanshot-2026-07-17-at-14.45.21.gif)
 
 ## 模型局限
 
@@ -246,9 +258,11 @@ K3 模型优化了长程、高难任务，主动性很强；遇到简单、模�
 
 K3 在交互、界面、视觉、空间等相关场景完全可以作为首选模型，但架构、后端等场景，仍落后于最强闭源模型 Claude Fable 5 和 GPT-5.6，感兴趣可以看官方 Benchmark。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/07/1b1e1ca3a766f6cb-image.png)
+
 更多官方评测图表:
 
-> https://mp.weixin.qq.com/s/V4xhEIy8xDXSMDPrPkmUAQ
+> [https://mp.weixin.qq.com/s/V4xhEIy8xDXSMDPrPkmUAQ](https://mp.weixin.qq.com/s/V4xhEIy8xDXSMDPrPkmUAQ?scene=1)
 
 ## 总结
 

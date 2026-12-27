@@ -36,47 +36,15 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# CLI复兴与多Agent协作：一场关于AI原生组织的实验
-
-AI工具
-
-·
-
-2026年4月28日
-
-·
-
-205 次阅读
-
-·
-
-约 34 分钟
-
 曲凯的《42章经》，我觉得是国内最佳AI创业者访谈节目之一。
 
 前几天开车听了最新一期，很受启发，让AI总结写一篇文章学习
 
-> https://www.xiaoyuzhoufm.com/episode/69e999241e94ae6921f2901d
+> [https://www.xiaoyuzhoufm.com/episode/69e999241e94ae6921f2901d](https://www.xiaoyuzhoufm.com/episode/69e999241e94ae6921f2901d)
 
-在小圈子里，Slock.ai这个名字最近频繁出现。
+在小圈子里，[Slock.ai](http://slock.ai/)这个名字最近频繁出现。
+
+![CleanShot 2026-04-28 at 22.49.44@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/12d18f667cd91cf1-cleanshot-2026-04-28-at-22.49.44-2x.webp)
 
 它的创始人RC，也是Kimi CLI的作者，正在进行一场有趣的实验，把自己的公司运行在自己的产品上，7个人和40个Agent一起工作。
 
@@ -681,9 +649,3 @@ RC的回答是，Slock会是第一个产品。
 但在之前你需要有一个能够快速让你实现这些东西的东西。
 
 这就是Slock存在的意义。
-
-© 2026
-
-·
-
-向阳乔木

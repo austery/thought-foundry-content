@@ -23,45 +23,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 大脑是预言机，不是摄像机
-
-论文学习
-
-·
-
-2026年5月3日
-
-·
-
-143 次阅读
-
-·
-
-约 9 分钟
-
 2016年，Andy Clark 在书中《Surfing Uncertainty》提出了一套预测处理"的框架。
 
 彻底推翻我们对"感知"这件事的默认理解，并把这套框架延伸到记忆、行动、梦境、精神疾病、社会文化，几乎覆盖了认知科学的所有核心问题。
 
-> 📎 Surfing_Uncertainty.epub
+> [📎 Surfing_Uncertainty.epub](https://blog.qiaomu.ai/api/images/document/2026/05/de6dcba5140620ae-surfing_uncertainty.epub)
 
 下面是对这本书的部分AI解读。
 
@@ -221,9 +187,3 @@ Clark 之前写过两本有影响力的书：1989 年的《Microcognition》和 
 
 原文标题： Surfing Uncertainty: Prediction, Action, and the Embodied Brain — Book Review by Andrew Buskell
 原著： Andy Clark，Oxford University Press，2016
-
-© 2026
-
-·
-
-向阳乔木

@@ -20,41 +20,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 读论文也有方法论：一篇论文教会你的事
-
-论文学习
-
-·
-
-2026年6月14日
-
-·
-
-36 次阅读
-
-·
-
-约 6 分钟
-
-> https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf
+> [https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
 
 大多数研究生都是靠"撞墙"学会读论文的。
 
@@ -173,9 +139,3 @@ Keshav 的建议是三步走：
 下次拿到一篇论文，先花十分钟做第一遍扫描，回答那五个 C，再决定要不要继续。
 
 这一个习惯，能帮你省下大量被低质量论文浪费掉的时间。
-
-© 2026
-
-·
-
-向阳乔木

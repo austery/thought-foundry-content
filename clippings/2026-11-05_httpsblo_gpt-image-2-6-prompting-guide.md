@@ -31,57 +31,21 @@ draft: true
 status: evergreen
 ---
 
-GPT Image 2.6 提示词完全指南：从生图到改图，27 个官方案例拆解 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# GPT Image 2.6 提示词完全指南：从生图到改图，27 个官方案例拆解
-
-AI教程
-
-·
-
-2026年11月5日
-
-·
-
-76 次阅读
-
-·
-
-约 53 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 同一句提示词：“一支足球队在体育场里庆祝夺冠，纸雕风格”。
 
 交给 GPT Image 2.6 Sunburst 跑三次，只改一个参数 complexity。
 
 low 档把 CHAMPIONS 横幅挂在最前面，挡住了球员
 
+![纸雕足球夺冠，complexity=low](https://blog.qiaomu.ai/api/images/document/2026/11/3416bc29fbc252f8-paper-cut-football-effort-low-gpt-image-2-6-sunburst.webp)
+
 medium 档给奖杯加了月桂花环、球衣上多了队徽
 
+![纸雕足球夺冠，complexity=medium](https://blog.qiaomu.ai/api/images/document/2026/11/4b19732ea57c1df1-paper-cut-football-effort-medium-gpt-image-2-6-sunburst.webp)
+
 high 档把横幅挪进看台，前景完整留给球员和蓝色纸质球衣的褶皱。
+
+![纸雕足球夺冠，complexity=high](https://blog.qiaomu.ai/api/images/document/2026/11/939b079ef331a60d-paper-cut-football-effort-high-gpt-image-2-6-sunburst.webp)
 
 提示词一字未改，构图却从“摆满元素”变成了“有主次”。
 
@@ -95,7 +59,7 @@ OpenAI 开发者文档最近更新了《Image prompting》指南，把 2.6 的�
 
 每个案例的提示词按原文结构与要素重写成可直接复用的英文版本，并配中文说明。
 
-> 原文链接：OpenAI Image prompting guide。
+> 原文链接：[OpenAI Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting?model=gpt-image-2.6)。
 
 ## 两个模型：Flare 求快，Sunburst 求细
 
@@ -111,23 +75,10 @@ gpt-image-2.6-sunburst：基础模型，适合对细节、版式或编辑精度�
 
 已有项目迁移，官方给了一张对照表：
 
-现在的情况
-
-先测哪个
-
-重点看什么
-
-GPT Image 2 效果已经够用，或在用 2.5 Flare
-
-gpt-image-2.6-flare
-
-现有提示词下的质量和响应时间
-
-GPT Image 2 搞不定复杂任务，或在用 2.5 Sunburst
-
-gpt-image-2.6-sunburst
-
-决定图能不能用的那些细节
+| 现在的情况 | 先测哪个 | 重点看什么 |
+| --- | --- | --- |
+| GPT Image 2 效果已经够用，或在用 2.5 Flare | gpt-image-2.6-flare | 现有提示词下的质量和响应时间 |
+| GPT Image 2 搞不定复杂任务，或在用 2.5 Sunburst | gpt-image-2.6-sunburst | 决定图能不能用的那些细节 |
 
 还有一条省钱建议：如果 Sunburst 达标，拿同样提示词、参考图、尺寸和质量设置再跑一遍 Flare，在自己的真实业务上对比效果和耗时。
 
@@ -137,37 +88,15 @@ gpt-image-2.6-sunburst
 
 API 参数和提示词分开设置，提示词只负责描述画面。
 
-参数
-
-GPT Image 2.6 的取值
-
-model
-
-gpt-image-2.6-flare 或 gpt-image-2.6-sunburst
-
-quality
-
-能渲染多少视觉细节，比如纹理、小字。auto、low、medium、high、xhigh、max
-
-complexity
-
-2.6 新增。 渲染前规划多少。low、medium、high，不填时两个模型都默认 high
-
-size
-
-auto 或支持的尺寸，如 1024x1024（方图）、1536x1024（横图）、1024x1536（竖图）
-
-background
-
-auto、opaque、transparent。透明 PNG、WebP 要解码检查 alpha 通道，SVG 也支持透明
-
-output_format
-
-png、jpeg、webp；生成任务新增 svg 和 gif。只有 JPEG、WebP 支持 output_compression
-
-markup
-
-新增。 编辑时传入透明 PNG 标注层，像素尺寸须与第一张输入图一致
+| 参数 | GPT Image 2.6 的取值 |
+| --- | --- |
+| model | gpt-image-2.6-flare 或 gpt-image-2.6-sunburst |
+| quality | 能渲染多少视觉细节，比如纹理、小字。auto、low、medium、high、xhigh、max |
+| complexity | 2.6 新增。 渲染前规划多少。low、medium、high，不填时两个模型都默认 high |
+| size | auto 或支持的尺寸，如 1024x1024（方图）、1536x1024（横图）、1024x1536（竖图） |
+| background | auto、opaque、transparent。透明 PNG、WebP 要解码检查 alpha 通道，SVG 也支持透明 |
+| output_format | png、jpeg、webp；生成任务新增 svg 和 gif。只有 JPEG、WebP 支持 output_compression |
+| markup | 新增。 编辑时传入透明 PNG 标注层，像素尺寸须与第一张输入图一致 |
 
 两个参数容易混。
 
@@ -263,8 +192,8 @@ GPT Image 2.6 不支持 reasoning.summary。
 
 设置：只用 Sunburst，每档一张，size="1024x1536"、quality="medium"、PNG。
 
-```
-<code class="language-text">A premium handcrafted illustration in layered paper-cut style: a football team celebrating a championship win inside a packed stadium.</code>
+```text
+A premium handcrafted illustration in layered paper-cut style: a football team celebrating a championship win inside a packed stadium.
 ```
 
 三档的结果见文章开头。low 档皇冠奖杯加前景横幅；medium 档加了月桂花环和队徽，横幅仍挡在队伍前面；high 档把 CHAMPIONS 标语移到看台，前景留给球员。
@@ -281,15 +210,19 @@ SVG 同样支持 background="transparent"，标志周围会透出底下的颜色
 
 Flare 画了一个金色面包，下面两行奶油色字标；Sunburst 画的是冒着热气的面包夹在麦穗中间，下面是字标和擀面杖。
 
+![Field & Flour SVG logo，Flare](https://blog.qiaomu.ai/api/images/image/2026/11/9c6c7a853ce688fd-field-and-flour-gpt-image-2-6-flare.svg) ![Field & Flour SVG logo，Sunburst](https://blog.qiaomu.ai/api/images/image/2026/11/cab94c1c93381cac-field-and-flour-gpt-image-2-6-sunburst.svg)
+
 ### 案例 3：生成循环 GIF
 
 循环动画的关键是给主体一个起始姿势，让它最后回到原位，同时说明镜头动不动。
 
 设置：POST /v1/images/generations，output_format="gif"，gpt-image-2.6-sunburst，size="512x512"，quality="high"，complexity 默认 high。frame_count=9、frame_duration_ms=200，合起来是 1.8 秒一圈。
 
+```text
+At dusk in a snowy pine forest, a small monkey in an olive-green hooded coat stands in front of a warmly lit wooden cabin. It holds a glowing amber paper lantern at chest height. Slowly it raises the lantern, looks up, blinks, and then lowers the lantern back to the exact starting pose. The lantern stays in its hands the whole time and the camera does not move. The motion should loop seamlessly.
 ```
-<code class="language-text">At dusk in a snowy pine forest, a small monkey in an olive-green hooded coat stands in front of a warmly lit wooden cabin. It holds a glowing amber paper lantern at chest height. Slowly it raises the lantern, looks up, blinks, and then lowers the lantern back to the exact starting pose. The lantern stays in its hands the whole time and the camera does not move. The motion should loop seamlessly.</code>
-```
+
+![雪林小猴提灯笼循环 GIF，Sunburst](https://blog.qiaomu.ai/api/images/image/2026/11/5d786a550b93a24f-monkey-lantern-gpt-image-2-6-sunburst.gif)
 
 GIF 的更多限制见官方生图指南中的“GIF settings and limits”一节。
 
@@ -297,9 +230,11 @@ GIF 的更多限制见官方生图指南中的“GIF settings and limits”一�
 
 描述一张照片，就写主体、取景、光线和质感。这个案例要求抓拍构图，并明确排除重度修图。设置：1024x1536，quality="medium"。
 
+```text
+A photorealistic candid photograph of an elderly sailor on a small fishing boat. Weathered, sun-worn skin with visible wrinkles and pores; a few faded traditional sailor tattoos on his forearms. He is calmly fixing a fishing net while his dog sits close by on the deck. Shot like 35mm film: medium close-up, eye level, 50mm lens. Soft coastal daylight, shallow depth of field, light film grain, natural color balance. The image should feel honest and unposed, with real skin texture, worn materials and everyday details. No glamorization and no heavy retouching.
 ```
-<code class="language-text">A photorealistic candid photograph of an elderly sailor on a small fishing boat. Weathered, sun-worn skin with visible wrinkles and pores; a few faded traditional sailor tattoos on his forearms. He is calmly fixing a fishing net while his dog sits close by on the deck. Shot like 35mm film: medium close-up, eye level, 50mm lens. Soft coastal daylight, shallow depth of field, light film grain, natural color balance. The image should feel honest and unposed, with real skin texture, worn materials and everyday details. No glamorization and no heavy retouching.</code>
-```
+
+![老水手抓拍，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/a62044b4b878bff5-photorealism-gpt-image-2-6-flare.webp) ![老水手抓拍，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/1c1a8446c094ea93-photorealism-gpt-image-2-6-sunburst.webp)
 
 最后一句“不美化、不重度修图”很关键。模型默认倾向把人修得光滑好看，写实场景要主动压住这个倾向。
 
@@ -309,9 +244,11 @@ GIF 的更多限制见官方生图指南中的“GIF settings and limits”一�
 
 示意图要检查标签和事实关系，光看好不好看不够。设置：1024x1536，medium。
 
+```text
+Make a detailed infographic showing how an automatic coffee machine (Jura-style) works and how everything flows through it: from the bean hopper to the grinder, the dosing scale, the water tank, the boiler and onward. The goal is to understand the flow both technically and visually.
 ```
-<code class="language-text">Make a detailed infographic showing how an automatic coffee machine (Jura-style) works and how everything flows through it: from the bean hopper to the grinder, the dosing scale, the water tank, the boiler and onward. The goal is to understand the flow both technically and visually.</code>
-```
+
+![全自动咖啡机信息图，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/800113bc9d5e0a00-infographic-coffee-machine-gpt-image-2-6-flare.webp) ![全自动咖啡机信息图，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/45eb4af6120c0770-infographic-coffee-machine-gpt-image-2-6-sunburst.webp)
 
 这条提示词很口语，像跟设计师随口交代需求。这也印证了原则 2：格式不重要，意图清楚就行。
 
@@ -319,19 +256,23 @@ GIF 的更多限制见官方生图指南中的“GIF settings and limits”一�
 
 把必须出现的文案加引号，并说明出现几次。写清受众和视觉方向，别塞无关指令。设置：1024x1536，medium。
 
+```text
+A culturally cool fashion ad for Thread, a hip young streetwear brand. A group of friends hanging out together, with the tagline "Yours to Create." Make it a polished campaign image for a youth streetwear audience: stylish, contemporary, energetic and tasteful. Clean composition, strong color direction, natural poses, premium fashion-photography feel. Render the tagline exactly once, clear and legible, built into the ad layout. No other text, no watermarks, no unrelated logos.
 ```
-<code class="language-text">A culturally cool fashion ad for Thread, a hip young streetwear brand. A group of friends hanging out together, with the tagline "Yours to Create." Make it a polished campaign image for a youth streetwear audience: stylish, contemporary, energetic and tasteful. Clean composition, strong color direction, natural poses, premium fashion-photography feel. Render the tagline exactly once, clear and legible, built into the ad layout. No other text, no watermarks, no unrelated logos.</code>
-```
+
+![Thread 街头品牌广告，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/b72baae7df9ca1d3-thread-ad-gpt-image-2-6-flare.webp) ![Thread 街头品牌广告，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/cc8db1ff218d921c-thread-ad-gpt-image-2-6-sunburst.webp)
 
 ### 案例 7：可复用的品牌 logo
 
 描述品牌，以及定义这个标志的形状。要求剪影在小标签和大招牌上都能一眼认出。
 
-```
-<code class="language-text">Design an original, non-infringing logo for Field & Flour, a neighborhood bakery. The feel should be warm, simple and timeless. Use clean, vector-like shapes, a strong silhouette and balanced negative space. Favor simplicity over detail so it reads well both tiny and large. Flat design, minimal strokes, no gradients unless truly needed. Fully transparent background: a single centered logo with generous padding and clean alpha edges; no solid backdrop, no scenery, no checkerboard, no watermark.</code>
+```text
+Design an original, non-infringing logo for Field & Flour, a neighborhood bakery. The feel should be warm, simple and timeless. Use clean, vector-like shapes, a strong silhouette and balanced negative space. Favor simplicity over detail so it reads well both tiny and large. Flat design, minimal strokes, no gradients unless truly needed. Fully transparent background: a single centered logo with generous padding and clean alpha edges; no solid backdrop, no scenery, no checkerboard, no watermark.
 ```
 
 设置：需要能放到任意背景上的位图 logo，用 output_format="png" 加 background="transparent"。两个模型都用 1024x1536、quality="medium"、n=1，要更多变体就调大 n。
+
+![Field & Flour 位图 logo，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/aa7465fbeee7d2ef-logo-generation-1-gpt-image-2-6-flare.webp) ![Field & Flour 位图 logo，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/3bd36da538b0f3e8-logo-generation-1-gpt-image-2-6-sunburst.webp)
 
 Flare 是面包压在弧形田垄上，配上下排列的字标；Sunburst 是金色麦穗环绕面包。
 
@@ -341,9 +282,11 @@ Flare 是面包压在弧形田垄上，配上下排列的字标；Sunburst 是�
 
 但服装、布景、周边环境的历史准确性要人工核对。设置：1024x1536，medium。
 
+```text
+A realistic outdoor crowd scene in Bethel, New York, on August 16, 1969. Photorealistic, with period-accurate clothing, staging and surroundings.
 ```
-<code class="language-text">A realistic outdoor crowd scene in Bethel, New York, on August 16, 1969. Photorealistic, with period-accurate clothing, staging and surroundings.</code>
-```
+
+![1969 年 8 月 16 日纽约州贝瑟尔人群，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/96ef46a4c86bc55c-world-knowledge-gpt-image-2-6-flare.webp) ![1969 年 8 月 16 日纽约州贝瑟尔人群，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/48b8779f2dcd9846-world-knowledge-gpt-image-2-6-sunburst.webp)
 
 提示词里没提“伍德斯托克音乐节”，只给了时间和地点。模型需要自己知道那天那里发生了什么。
 
@@ -353,13 +296,15 @@ Flare 是面包压在弧形田垄上，配上下排列的字标；Sunburst 是�
 
 描述具体、以动作为主，画面才好读、节奏才对。设置：1024x1536，medium。
 
-```
-<code class="language-text">Make a short vertical comic-style reel with 4 panels.
+```text
+Make a short vertical comic-style reel with 4 panels.
 Panel 1: The owner walks out the front door. Behind the window glass the pet looks small, eyes wide, paws pressed high on the pane; the house has suddenly gone quiet.
 Panel 2: The door clicks shut and the silence breaks. The pet slowly turns toward the empty house, its posture changing, eyes sharp with possibility.
 Panel 3: The house is transformed. The pet lounges across the couch as if it owns the place, crumbs scattered nearby, a beam of sunlight crossing the room like a spotlight.
-Panel 4: The door opens. The pet sits perfectly by the entrance, alert and composed, as if nothing ever happened.</code>
+Panel 4: The door opens. The pet sits perfectly by the entrance, alert and composed, as if nothing ever happened.
 ```
+
+![宠物独自在家四格漫画，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/8acea49a4ede8ae3-comic-reel-gpt-image-2-6-flare.webp) ![宠物独自在家四格漫画，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/e524ffcaf2aa37d3-comic-reel-gpt-image-2-6-sunburst.webp)
 
 ### 案例 10：UI 效果图，当它已经上线了来写
 
@@ -367,9 +312,11 @@ Panel 4: The door opens. The pet sits perfectly by the entrance, alert and compo
 
 官方点名了一个反面做法：用概念图的语言写，结果会像设计草稿，不像已上线的界面。设置：1024x1536，medium。
 
+```text
+A realistic mobile app UI mockup for a local farmers market, showing today's market. Include a simple header, a short list of vendors with small photos and categories, a small "Today's specials" section, and basic location and opening hours. It should feel practical and easy to use: white background, subtle natural accent colors, clear typography, minimal decoration. It should look like a real, well-designed, beautiful app for a small local market. Place the UI mockup inside an iPhone frame.
 ```
-<code class="language-text">A realistic mobile app UI mockup for a local farmers market, showing today's market. Include a simple header, a short list of vendors with small photos and categories, a small "Today's specials" section, and basic location and opening hours. It should feel practical and easy to use: white background, subtle natural accent colors, clear typography, minimal decoration. It should look like a real, well-designed, beautiful app for a small local market. Place the UI mockup inside an iPhone frame.</code>
-```
+
+![农贸市场 App 界面，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/4f8c02289d1b40b9-ui-farmers-market-gpt-image-2-6-flare.webp) ![农贸市场 App 界面，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/5b551e29ea4ebdd6-ui-farmers-market-gpt-image-2-6-sunburst.webp)
 
 ### 案例 11：科学教育插图
 
@@ -379,9 +326,11 @@ Panel 4: The door opens. The pet sits perfectly by the entrance, alert and compo
 
 要求干净扁平的视觉体系：图标风格统一、箭头清楚、标签好读、留足空白方便学生扫读。准确性重要时，明确列出必须有的组成部分和不能出现的东西。标签密集或要放进课件的图，用 quality="high"。设置：size="1536x1024"，quality="high"。
 
+```text
+A simple biology diagram titled "Cellular Respiration at a Glance" for high school students. Show how a cell turns glucose into energy through glycolysis, the Krebs cycle and the electron transport chain, with arrows linking each step. Label the key molecules: glucose, pyruvate, ATP, NADH, FADH2, CO2, O2 and H2O. Style it like a clean classroom handout or slide: white background, simple icons, clear labels, easy-to-read text. Avoid tiny text, extra decoration, or anything that makes the diagram harder to follow.
 ```
-<code class="language-text">A simple biology diagram titled "Cellular Respiration at a Glance" for high school students. Show how a cell turns glucose into energy through glycolysis, the Krebs cycle and the electron transport chain, with arrows linking each step. Label the key molecules: glucose, pyruvate, ATP, NADH, FADH2, CO2, O2 and H2O. Style it like a clean classroom handout or slide: white background, simple icons, clear labels, easy-to-read text. Avoid tiny text, extra decoration, or anything that makes the diagram harder to follow.</code>
-```
+
+![细胞呼吸示意图，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/77b393b860d39b8e-scientific-educational-cellular-respiration-gpt-image-2-6-flare.webp) ![细胞呼吸示意图，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/d5c606064eef1e54-scientific-educational-cellular-respiration-gpt-image-2-6-sunburst.webp)
 
 ### 案例 12：幻灯片、图表，按交付物规格来写
 
@@ -393,16 +342,18 @@ Panel 4: The door opens. The pet sits perfectly by the entrance, alert and compo
 
 数字和标签直接写进提示词。演示文稿用横版尺寸，小字、图例、坐标轴、脚注用 quality="high"。设置：size="1536x864"，quality="high"。
 
-```
-<code class="language-text">A single pitch-deck slide titled "Market Opportunity" that looks like a real Series A fundraising slide from a YC-backed startup. Clean white background, modern sans-serif type similar to Inter, crisp minimal layout.
+```text
+A single pitch-deck slide titled "Market Opportunity" that looks like a real Series A fundraising slide from a YC-backed startup. Clean white background, modern sans-serif type similar to Inter, crisp minimal layout.
 Content:
 - A TAM / SAM / SOM concentric-circle diagram in muted blues and grays
 - Specific, believable market sizes: TAM: $42B, SAM: $8.7B, SOM: $340M
 - Below it, a clean bar chart of market growth from 2021 to 2026 with a subtle upward trend
 - Small footnotes: "AGI Research, 2024" and "Internal analysis"
 - A company logo placeholder in the bottom-right corner
-It should look like it came from a deck that actually raised money: highly readable text, clear data hierarchy, polished spacing, professional startup visual language. Avoid clip art, stock photos, gradients, shadows, decorative elements, or anything generic or overdesigned.</code>
+It should look like it came from a deck that actually raised money: highly readable text, clear data hierarchy, polished spacing, professional startup visual language. Avoid clip art, stock photos, gradients, shadows, decorative elements, or anything generic or overdesigned.
 ```
+
+![Market Opportunity 融资幻灯片，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/0138b0e88147e088-market-opportunity-slide-gpt-image-2-6-flare.webp) ![Market Opportunity 融资幻灯片，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/c778357d69029cc0-market-opportunity-slide-gpt-image-2-6-sunburst.webp)
 
 官方特别说明，提示词里的数字和引用来源都是虚构的。
 
@@ -424,11 +375,17 @@ It should look like it came from a deck that actually raised money: highly reada
 
 原始厨房照片：
 
+![原始厨房照片](https://blog.qiaomu.ai/api/images/document/2026/11/d84d7110ca285080-kitchen.webp)
+
 透明标注层，以及叠加后的预览：
 
+![红圈标注层](https://blog.qiaomu.ai/api/images/image/2026/11/224e1bc705115d1d-markup-vase-overlay-gpt-image-2-6.png) ![叠加红圈后的厨房预览](https://blog.qiaomu.ai/api/images/document/2026/11/f84aa29cce4c231b-markup-vase-input-gpt-image-2-6.webp)
+
+```text
+Recolor the striped vase inside the red circle to a solid cobalt-blue ceramic. Keep its shape, the dried stems and the rest of the kitchen exactly as they are. Remove the red circle from the final photo.
 ```
-<code class="language-text">Recolor the striped vase inside the red circle to a solid cobalt-blue ceramic. Keep its shape, the dried stems and the rest of the kitchen exactly as they are. Remove the red circle from the final photo.</code>
-```
+
+![花瓶改成钴蓝色，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/f027616fad76f7a0-markup-vase-gpt-image-2-6-flare.webp) ![花瓶改成钴蓝色，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/4d55ee94be28960b-markup-vase-gpt-image-2-6-sunburst.webp)
 
 两个模型都把花瓶改成了钴蓝色，保留了干花枝，也去掉了红圈。
 
@@ -440,17 +397,23 @@ It should look like it came from a deck that actually raised money: highly reada
 
 输入是案例 5 里两个模型各自生成的咖啡机信息图。要求替换文字、保持设计不变，然后检查译文质量，以及有没有漏翻的原文。设置：1024x1536，quality="high"。
 
+```text
+Translate all the text in this infographic into Spanish. Leave every other aspect of the image unchanged.
 ```
-<code class="language-text">Translate all the text in this infographic into Spanish. Leave every other aspect of the image unchanged.</code>
-```
+
+![咖啡机信息图西班牙语版，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/f32c306e60cf5b28-infographic-coffee-machine-sp-gpt-image-2-6-flare.webp) ![咖啡机信息图西班牙语版，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/6bc8bc3793b507ad-infographic-coffee-machine-sp-gpt-image-2-6-sunburst.webp)
 
 ### 案例 15：迁移视觉风格
 
 给参考图一个具体角色（调色板、质感或画面媒介），新主体单独描述。输入是一张像素风游戏截图。设置：1024x1536，medium。
 
+![像素风游戏截图，风格参考](https://blog.qiaomu.ai/api/images/document/2026/11/ccb42c3f01c3fd52-pixels.webp)
+
+```text
+Using the same style as the input image, generate a man riding a motorcycle on a white background.
 ```
-<code class="language-text">Using the same style as the input image, generate a man riding a motorcycle on a white background.</code>
-```
+
+![像素风骑摩托的男人，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/1fca404a7b9d2985-motorcycle-gpt-image-2-6-flare.webp) ![像素风骑摩托的男人，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/a598c9219be4abcd-motorcycle-gpt-image-2-6-sunburst.webp)
 
 ### 案例 16：保留人物身份，只换衣服
 
@@ -460,9 +423,13 @@ It should look like it came from a deck that actually raised money: highly reada
 
 同样的写法也适用于必须保持可识别的产品或物体。设置：1024x1536，medium。
 
+![博物馆中的女士，身份参考](https://blog.qiaomu.ai/api/images/document/2026/11/5dd4ba349e5600d5-woman-in-museum.webp) ![米色夹克](https://blog.qiaomu.ai/api/images/document/2026/11/5f7112e6a2d59c35-jacket.webp) ![白色背心](https://blog.qiaomu.ai/api/images/document/2026/11/3b830909e2912389-tank-top.webp) ![灰色靴子](https://blog.qiaomu.ai/api/images/document/2026/11/91ba0aff95c6c24b-boots.webp)
+
+```text
+Dress the woman using the clothing shown in the provided images. Do not alter her face, facial features, skin tone, body shape, pose or identity in any way; keep her exact likeness, expression, hairstyle and proportions. Replace only the clothing, fitting it naturally to her existing pose and body with realistic fabric behavior. Match lighting, shadows and color temperature to the original photo so the outfit looks photographed, not pasted on. Leave the background, camera angle, framing and image quality unchanged. Add no accessories, text, logos or watermarks.
 ```
-<code class="language-text">Dress the woman using the clothing shown in the provided images. Do not alter her face, facial features, skin tone, body shape, pose or identity in any way; keep her exact likeness, expression, hairstyle and proportions. Replace only the clothing, fitting it naturally to her existing pose and body with realistic fabric behavior. Match lighting, shadows and color temperature to the original photo so the outfit looks photographed, not pasted on. Leave the background, camera angle, framing and image quality unchanged. Add no accessories, text, logos or watermarks.</code>
-```
+
+![换装结果，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/0c9a1c01558832d3-outfit-gpt-image-2-6-flare.webp) ![换装结果，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/b226708e747e6f2f-outfit-gpt-image-2-6-sunburst.webp)
 
 这条提示词里，“不许改”的部分比“要改”的部分长得多。这正是原则 6 的样子。
 
@@ -472,9 +439,13 @@ It should look like it came from a deck that actually raised money: highly reada
 
 要点是说清哪个元素移动、移到哪里、什么不能变。设置：1024x1536，medium。
 
+![图 1：街景中的女士](https://blog.qiaomu.ai/api/images/document/2026/11/d05039cf1e189301-test-woman.webp) ![图 2：女士和狗](https://blog.qiaomu.ai/api/images/document/2026/11/aea992a953df9495-test-woman-2.webp)
+
+```text
+Take the dog from the second image and place it into the setting of image 1, right beside the woman, matching image 1's lighting, composition and background. Change nothing else.
 ```
-<code class="language-text">Take the dog from the second image and place it into the setting of image 1, right beside the woman, matching image 1's lighting, composition and background. Change nothing else.</code>
-```
+
+![把狗放进图 1，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/ab2d8cb003f13c5b-test-woman-with-dog-gpt-image-2-6-flare.webp) ![把狗放进图 1，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/53e62eb941561e0b-test-woman-with-dog-gpt-image-2-6-sunburst.webp)
 
 ### 案例 18：透明背景产品抠图
 
@@ -486,13 +457,17 @@ It should look like it came from a deck that actually raised money: highly reada
 
 输入是一张洗发水产品照。设置：1024x1536，medium，background="transparent"，output_format="png"。
 
-```
-<code class="language-text">Extract the product from the input image and isolate it on a fully transparent background.
+![洗发水产品原图](https://blog.qiaomu.ai/api/images/document/2026/11/b7afa96b86794446-shampoo.webp)
+
+```text
+Extract the product from the input image and isolate it on a fully transparent background.
 Output: the product centered, crisp silhouette, no halos or fringing.
 Keep the product's geometry and label legibility exactly as they are.
 Only light polishing. No solid backdrop, no checkerboard, no scenery, no shadow.
-Do not restyle the product; just remove the background and keep clean alpha transparency.</code>
+Do not restyle the product; just remove the background and keep clean alpha transparency.
 ```
+
+![透明背景抠图，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/eeb5d0f8adad795a-extract-product-gpt-image-2-6-flare.webp) ![透明背景抠图，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/12b194bcbb5b77e1-extract-product-gpt-image-2-6-sunburst.webp)
 
 ### 案例 19：线稿变写实照片
 
@@ -504,12 +479,16 @@ Do not restyle the product; just remove the background and keep clean alpha tran
 
 输入是一张河谷线稿。设置：1024x1536，medium。
 
-```
-<code class="language-text">Turn this drawing into a photorealistic image.
+![河谷线稿](https://blog.qiaomu.ai/api/images/document/2026/11/4d4d7b94418a5ccd-drawings.webp)
+
+```text
+Turn this drawing into a photorealistic image.
 Keep the exact layout, proportions and perspective.
 Pick realistic materials and lighting that fit what the sketch intends.
-Do not add any new elements or text.</code>
+Do not add any new elements or text.
 ```
+
+![写实河谷，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/477938dfc50571b3-realistic-valley-gpt-image-2-6-flare.webp) ![写实河谷，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/3ded57293e1dc0e8-realistic-valley-gpt-image-2-6-sunburst.webp)
 
 ### 案例 20：移除一个物体
 
@@ -519,9 +498,13 @@ Do not add any new elements or text.</code>
 
 输入是一位戴蓝帽子、手拿花的男士。设置：1024x1536，medium。
 
+![戴蓝帽子拿花的男士](https://blog.qiaomu.ai/api/images/document/2026/11/3ae738ac0cb05ffe-man-with-blue-hat.webp)
+
+```text
+Remove the flower from the man's hand. Change nothing else.
 ```
-<code class="language-text">Remove the flower from the man's hand. Change nothing else.</code>
-```
+
+![移除手中的花，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/9fd63aa131ccc2d1-man-with-no-flower-gpt-image-2-6-flare.webp)
 
 ### 案例 21：把人物放进新场景
 
@@ -531,9 +514,11 @@ Do not add any new elements or text.</code>
 
 不要传 input_fidelity。输入是案例 16 的博物馆女士照片。设置：1024x1536，medium。
 
+```text
+A highly realistic action scene: this person is running away from a large, realistic brown bear that is tearing through a campsite. It should look like a real photo someone could actually have taken, not an over-enhanced, cinematic movie-poster shot. She is centered in the frame but looking away from the camera, wearing outdoorsy camping clothes, with dirt on her face and rips in her clothing. She is clearly scared but focused on getting away while the bear wrecks the campsite behind her. Setting: Yosemite National Park, believable natural details, dusk, natural light and realistic colors. Grounded, authentic and unstyled, as if captured in a real moment. Avoid cinematic lighting, dramatic color grading or stylized composition.
 ```
-<code class="language-text">A highly realistic action scene: this person is running away from a large, realistic brown bear that is tearing through a campsite. It should look like a real photo someone could actually have taken, not an over-enhanced, cinematic movie-poster shot. She is centered in the frame but looking away from the camera, wearing outdoorsy camping clothes, with dirt on her face and rips in her clothing. She is clearly scared but focused on getting away while the bear wrecks the campsite behind her. Setting: Yosemite National Park, believable natural details, dusk, natural light and realistic colors. Grounded, authentic and unstyled, as if captured in a real moment. Avoid cinematic lighting, dramatic color grading or stylized composition.</code>
-```
+
+![露营地逃离棕熊，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/d5211390183d5255-scene-gpt-image-2-6-flare.webp) ![露营地逃离棕熊，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/3ac357629a68a13a-scene-gpt-image-2-6-sunburst.webp)
 
 “避免电影感”在这里反复出现了三次。模型面对动作场面，天然会往大片海报的方向走，要写实就得一再压住。
 
@@ -545,14 +530,16 @@ Do not add any new elements or text.</code>
 
 输入是案例 18 的洗发水照片，广告牌标题要逐字引用。设置：1024x1536，medium。
 
-```
-<code class="language-text">A realistic billboard mockup of this shampoo in a highway scene at sunset.
+```text
+A realistic billboard mockup of this shampoo in a highway scene at sunset.
 Billboard text (EXACT, verbatim, no extra characters):
 "Fresh and clean"
 Typography: bold sans-serif, high contrast, centered, clean kerning.
 The text appears once and is perfectly legible.
-No watermarks, no logos.</code>
+No watermarks, no logos.
 ```
+
+![日落高速广告牌，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/dedd371ebce28126-billboard-gpt-image-2-6-flare.webp) ![日落高速广告牌，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/19b7f2c7990a5e60-billboard-gpt-image-2-6-sunburst.webp)
 
 ### 案例 23：只改一个条件
 
@@ -560,9 +547,11 @@ No watermarks, no logos.</code>
 
 这条短短的追问只改天气，场景其余部分保持不变。设置：1024x1536，medium。
 
+```text
+Make it look like a winter evening with snowfall.
 ```
-<code class="language-text">Make it look like a winter evening with snowfall.</code>
-```
+
+![冬夜飘雪广告牌，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/58e3e6d093170dd5-billboard-winter-gpt-image-2-6-flare.webp) ![冬夜飘雪广告牌，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/a7a275fdadb8f301-billboard-winter-gpt-image-2-6-sunburst.webp)
 
 ### 案例 24：绘本角色一致性
 
@@ -572,8 +561,8 @@ No watermarks, no logos.</code>
 
 第一步，确立角色。定义外貌、比例、服装和基调。设置：1024x1536，medium。
 
-```
-<code class="language-text">Create a children's book illustration that introduces the main character.
+```text
+Create a children's book illustration that introduces the main character.
 Character:
 - A young storybook hero inspired by a little forest outlaw
 - A simple green hooded tunic, soft brown boots and a small belt pouch
@@ -587,21 +576,25 @@ Style:
 Constraints:
 - An original character (no copyrighted characters)
 - No text, no watermarks
-- A plain forest background so the character stands out</code>
+- A plain forest background so the character stands out
 ```
+
+![绘本角色登场，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/c6364b26e2ff7fa8-childrens-book-illustration-1-gpt-image-2-6-flare.webp) ![绘本角色登场，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/83ec021188b38c18-childrens-book-illustration-1-gpt-image-2-6-sunburst.webp)
 
 第二步，续写故事。复用各自模型的角色图，描述新场景，同时重复外貌约束。设置：1024x1536，medium。
 
-```
-<code class="language-text">Continue the children's book story with the same character.
+```text
+Continue the children's book story with the same character.
 Scene: after a winter storm, the same young forest hero gently helps a frightened squirrel out of a fallen tree. The hero kneels beside the squirrel, reassuring it.
 Character consistency:
 - The same green hooded tunic
 - The same facial features, proportions and color palette
 - The same gentle, heroic personality
 Style: children's book watercolor, soft lighting, snowy forest, a warm and comforting mood.
-Constraints: do not redesign the character; no text; no watermarks.</code>
+Constraints: do not redesign the character; no text; no watermarks.
 ```
+
+![绘本角色雪中救松鼠，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/56b587dcb2cbf100-childrens-book-illustration-2-gpt-image-2-6-flare.webp) ![绘本角色雪中救松鼠，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/b462b4be5ba85264-childrens-book-illustration-2-gpt-image-2-6-sunburst.webp)
 
 “Character consistency”这一节每张图都要带上，相当于给角色建了一张随身携带的身份证。
 
@@ -615,12 +608,14 @@ Constraints: do not redesign the character; no text; no watermarks.</code>
 
 输入是案例 13 那张有白色椅子的厨房照片。设置：size="1536x1024"，medium。
 
-```
-<code class="language-text">In this room photo, replace ONLY the white chairs with wooden chairs.
+```text
+In this room photo, replace ONLY the white chairs with wooden chairs.
 Keep the camera angle, room lighting, floor shadows and surrounding objects.
 Leave everything else unchanged.
-Photorealistic contact shadows and fabric texture.</code>
+Photorealistic contact shadows and fabric texture.
 ```
+
+![白椅换成木椅，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/46dde1e5568ff831-kitchen-chairs-gpt-image-2-6-flare.webp) ![白椅换成木椅，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/7e1d20879aa73ae9-kitchen-chairs-gpt-image-2-6-sunburst.webp)
 
 ### 案例 26：节日贺卡
 
@@ -628,15 +623,17 @@ Photorealistic contact shadows and fabric texture.</code>
 
 想要 3D 立体卡或实拍卡片的效果，要写出纸张层次、纤维、折痕和柔和的影棚光。设置：1024x1536，medium。
 
-```
-<code class="language-text">Create a Christmas holiday card illustration.
+```text
+Create a Christmas holiday card illustration.
 Scene: a cozy Christmas setting with an old teddy bear resting in a keepsake box; its fur is slightly worn and it has small stitched repairs. It sits by a window while snow falls outside. The scene hints that the child has grown up, but the memories remain.
 Mood: warm, nostalgic, gentle, emotional.
 Style: premium holiday-card photography, soft cinematic light, realistic textures, shallow depth of field, tasteful bokeh lights, print-quality composition.
 Constraints: original artwork only; no trademarks, watermarks or logos.
 Include ONLY this card text (verbatim):
-"Merry Christmas — some memories never fade."</code>
+"Merry Christmas — some memories never fade."
 ```
+
+![泰迪熊圣诞贺卡，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/e63e44ac2108c761-christmas-holiday-card-teddy-gpt-image-2-6-flare.webp) ![泰迪熊圣诞贺卡，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/a833eca189880797-christmas-holiday-card-teddy-gpt-image-2-6-sunburst.webp)
 
 ### 案例 27：收藏级周边
 
@@ -644,14 +641,16 @@ Include ONLY this card text (verbatim):
 
 设计保持原创、不侵权，多出几个角色或包装变体做比较。设置：1024x1536，medium。
 
-```
-<code class="language-text">A collectible action figure of a vintage-style toy propeller airplane: rounded wings, a front-mounted spinning propeller, slightly worn paint on the edges, classic childhood proportions, presented as a nostalgic holiday collectible in blister packaging.
+```text
+A collectible action figure of a vintage-style toy propeller airplane: rounded wings, a front-mounted spinning propeller, slightly worn paint on the edges, classic childhood proportions, presented as a nostalgic holiday collectible in blister packaging.
 Concept: inspired by the simple toy planes children played with over the winter holidays; it should evoke warmth, imagination and childhood wonder.
 Style: premium toy photography with realistic plastic and painted-metal textures, studio lighting, shallow depth of field, sharp label printing, high-end retail presentation.
 Constraints: original design only; no trademarks, watermarks or logos.
 Include ONLY this packaging text (verbatim):
-"Christmas Memories Edition"</code>
+"Christmas Memories Edition"
 ```
+
+![复古玩具飞机收藏版，Flare](https://blog.qiaomu.ai/api/images/document/2026/11/6552b530e9107056-christmas-collectible-toy-airplane-gpt-image-2-6-flare.webp) ![复古玩具飞机收藏版，Sunburst](https://blog.qiaomu.ai/api/images/document/2026/11/e5451945af14cca8-christmas-collectible-toy-airplane-gpt-image-2-6-sunburst.webp)
 
 ## 跑通完整示例
 
@@ -663,11 +662,10 @@ Include ONLY this packaging text (verbatim):
 
 脚本核心逻辑大致如下（Python）：
 
-```
-<code class="language-python">import base64, sys
+```python
+import base64, sys
 from pathlib import Path
 from openai import OpenAI
-</code>
 ```
 
 client = OpenAI()
@@ -694,7 +692,7 @@ background="transparent", output_format="png",
 )
 Path("extract-product.png").write_bytes(base64.b64decode(cut.data[0].b64_json))
 
-更多提示词可以看 OpenAI Cookbook 的 image-gen-models-prompting-guide.ipynb。
+更多提示词可以看 OpenAI Cookbook 的 [image-gen-models-prompting-guide.ipynb](https://github.com/openai/openai-cookbook/blob/main/examples/multimodal/image-gen-models-prompting-guide.ipynb)。
 
 ## 交付前的四项检查
 

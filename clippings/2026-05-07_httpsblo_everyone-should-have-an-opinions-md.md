@@ -24,41 +24,7 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 每个人都应该有一个 OPINIONS.md
-
-AI教程
-
-·
-
-2026年5月7日
-
-·
-
-319 次阅读
-
-·
-
-约 77 分钟
-
-> 原文：https://blog.kunchenguid.com/p/everyone-should-have-an-opinionsmd
+> 原文：[https://blog.kunchenguid.com/p/everyone-should-have-an-opinionsmd](https://blog.kunchenguid.com/p/everyone-should-have-an-opinionsmd)
 
 软件工程师 Kun Chen 用 AI Agent 每天自动扫描自己在网上发布的所有内容，提炼出一份观点文件OPINIONS.md。
 
@@ -109,7 +75,7 @@ Kun 想要的，是一个小文件，能回答一个问题：哪些观点足以�
 Kun 在文章里直接公开了自己当前的 OPINIONS.md 全文如下：
 
 ```
-<code># OPINIONS.md
+# OPINIONS.md
 
 This file is a compact map of Kun Chen's public viewpoints inferred from his public X activity and Substack posts.
 It is optimized for readability and conciseness, so it consolidates repeated signals and keeps evidence links sparse.
@@ -377,38 +343,19 @@ He thinks multi-agent systems inherit many human collaboration problems, includi
 He believes organizational topology and communication design can matter more than raw intelligence because smarter participants still fail under poor coordination structures.
 He expects layered structures with clear roles and rich cross-tier communication to beat both bottlenecked hubs and chaotic peer meshes in many multi-agent settings.
 He prefers turning intuitions about organization design into runnable simulations and comparable evidence instead of relying only on memes or stereotypes.
-Evidence: x.com/kunchenguid/status/1751362665690419626, kunchenguid.substack.com/p/org-bench-lets-simulate-the-org-charts</code>
+Evidence: x.com/kunchenguid/status/1751362665690419626, kunchenguid.substack.com/p/org-bench-lets-simulate-the-org-charts
 ```
 
 文件按主题分成六大板块，每个板块下有若干具体观点，每条观点后面附有来源链接作为佐证。
 
-主题
-
-内容方向
-
-AI Agent、编排与开发工具
-
-如何评价 Agent、工程师角色转变、测试与审查
-
-AI 实验室、市场与开放性
-
-模型厂商定位、产品护城河、开源的真实含义
-
-软件工程、工艺与流程
-
-优秀工程师的定义、代码质量、PR 的未来
-
-产品、创业与组织
-
-什么值得构建、小团队的可行性、企业 AI 落地
-
-职业、学习与工作
-
-好奇心的复利、教育改革、职业决策逻辑
-
-平台、话语与信任
-
-算法对浅层内容的奖励、平台竞争、问责机制
+| 主题 | 内容方向 |
+| --- | --- |
+| AI Agent、编排与开发工具 | 如何评价 Agent、工程师角色转变、测试与审查 |
+| AI 实验室、市场与开放性 | 模型厂商定位、产品护城河、开源的真实含义 |
+| 软件工程、工艺与流程 | 优秀工程师的定义、代码质量、PR 的未来 |
+| 产品、创业与组织 | 什么值得构建、小团队的可行性、企业 AI 落地 |
+| 职业、学习与工作 | 好奇心的复利、教育改革、职业决策逻辑 |
+| 平台、话语与信任 | 算法对浅层内容的奖励、平台竞争、问责机制 |
 
 举几条具体的观点作为样本：
 
@@ -573,7 +520,7 @@ AI 提取的准确性： Agent 在判断"这条帖子是持久观点还是情绪
 Prompt如下
 
 ```
-<code>Set up a daily Hermes cron job that maintains an OPINIONS.md file from my public writing and public activity.
+Set up a daily Hermes cron job that maintains an OPINIONS.md file from my public writing and public activity.
 
 Goal:
 Create or update a repo-backed OPINIONS.md that captures my durable beliefs, changed views, recurring opinions, and meaningful refinements based on public sources I choose.
@@ -732,7 +679,7 @@ If warnings exist, include each warning with:
 
 If no warnings exist, say exactly:
 
-No opinion drift or factual-risk warnings found.</code>
+No opinion drift or factual-risk warnings found.
 ```
 
 ## 这件事的意义
@@ -749,40 +696,6 @@ OPINIONS.md 的核心，是一种对自己更诚实的方式。
 
 原文标题： Everyone Should Have an OPINIONS.md
 
-原文链接： kunchenguid.substack.com
+原文链接： [kunchenguid.substack.com](https://kunchenguid.substack.com/)
 
 作者： Kun Chen，前 Meta/Microsoft/Atlassian L8 工程师，现独立构建者
-
-## 继续阅读
-
-基于全文检索与主题相似度
-
-AI教程
-
-2026年5月1日
-
-### GPT-5.5 提示词指南：OpenAI 在悄悄改写规则
-
-OpenAI 最近更新了 GPT-5.5 的官方提示词指南。 读完之后有一种感觉，这份文档本身就是在告诉你，之前那套写提示词的方法，可以扔掉一大半了。 https://developers.openai.com/api/docs/guides/prompt-guidance?model=gpt-5.5 先说背景：GPT
-
-AI教程
-
-2026年4月29日
-
-### 如何让 Claude 拥有完美记忆
-
-原文链接： How to Give Claude Perfect Memory (complete guide) 说实话，Claude 默认的记忆功能基本没什么用。 它经常忘记上下文，你得不停重复解释，即使解释了，它还是记不住。 大多数人已经忍受这些问题好几个月了，却不知道其实有更好的办法。 我每天都在用 Claude
-
-AI教程
-
-2026年4月25日
-
-### LLM 基准测试完全指南：哪些分数真的有用？（2026年2月版）
-
-最近大模型扎堆发布，如昨天DeepSeek V4发布，OpenAI GPT5.5发布，还有最近的Opus 4.7、Kimi2.6等等。 每次大模型发布，大家都会都会附上一串基准测试分数，MMLU、GPQA、HumanEval、HLE……数字一个比一个高，图表一张比一张好看。 但我一直有个疑问，这些榜单代表了什么意思？到
-
-© 2026
-
-·
-
-向阳乔木

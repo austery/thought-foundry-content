@@ -23,47 +23,15 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# DeepSeek-VL论文解读
-
-论文学习
-
-·
-
-2026年4月30日
-
-·
-
-213 次阅读
-
-·
-
-约 18 分钟
-
 昨天体验了网页端的DeepSeek的识图模式，速度超级快，质量也还行。
+
+![CleanShot 2026-04-30 at 21.48.14@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/982bdb47374595ef-cleanshot-2026-04-30-at-21.48.14-2x.webp)
 
 回顾下DeepSeek 之前发的论文，然后待会还有一篇，从头学习。
 
-Github地址：https://github.com/deepseek-ai/DeepSeek-VL
+Github地址：[https://github.com/deepseek-ai/DeepSeek-VL](https://github.com/deepseek-ai/DeepSeek-VL)
 
-> 论文查看 https://arxiv.org/pdf/2403.05525
+> 论文查看 [https://arxiv.org/pdf/2403.05525](https://arxiv.org/pdf/2403.05525)
 
 AI总结，人工阅读Review配图如下。
 
@@ -111,6 +79,8 @@ DeepSeek-VL的数据分两大块：预训练数据和监督微调数据。
 
 ### 预训练数据
 
+![CleanShot 2026-04-30 at 21.00.48@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/a2a774a1e909b7ec-cleanshot-2026-04-30-at-21.00.48-2x.webp)
+
 覆盖面非常广，按类别拆开来看：
 
 图文交错数据（占13.1%）
@@ -153,6 +123,8 @@ DeepSeek-VL的数据分两大块：预训练数据和监督微调数据。
 
 ### 监督微调数据
 
+![CleanShot 2026-04-30 at 21.03.53@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/f556da4db31c82c0-cleanshot-2026-04-30-at-21.03.53-2x.png)
+
 微调数据分四类：
 
 内部数据（占10.5%）
@@ -174,6 +146,8 @@ DeepSeek-VL的数据分两大块：预训练数据和监督微调数据。
 沿用DeepSeek-LLM的文本对话数据，保住语言能力。
 
 ### 那套分类体系长什么样？
+
+![CleanShot 2026-04-30 at 21.04.46@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/052305848caee2d9-cleanshot-2026-04-30-at-21.04.46-2x.webp)
 
 这套分类体系是整个数据构建思路的精华，值得单独说说。
 
@@ -203,6 +177,8 @@ DeepSeek-VL的数据分两大块：预训练数据和监督微调数据。
 
 ### 混合视觉编码器
 
+![CleanShot 2026-04-30 at 21.08.40@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/a2c42469dfea0884-cleanshot-2026-04-30-at-21.08.40-2x.png)
+
 这是技术上最有意思的部分之一。
 
 传统的视觉语言模型通常只用一个视觉编码器，比如CLIP系列的SigLIP（一种用图文对比训练出来的视觉编码器）。
@@ -227,6 +203,8 @@ SAM是 Meta 开发的"Segment Anything Model"（万物分割模型），其中�
 
 为了验证这个选择，团队做了对比实验，测试了CLIP、SigLIP、SigLIP+DINO、SigLIP+SAM四种组合的训练损失曲线。
 
+![CleanShot 2026-04-30 at 21.10.58@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/9f43b8104decb378-cleanshot-2026-04-30-at-21.10.58-2x.png)
+
 结果显示SigLIP+SAM的组合训练损失下降最快、最低，证明引入视觉自监督编码器确实有效。
 
 ### 视觉语言适配器
@@ -236,6 +214,8 @@ SAM是 Meta 开发的"Segment Anything Model"（万物分割模型），其中�
 具体做法：先用两个独立的单层MLP分别处理高分辨率和低分辨率特征，然后把两个特征拼接在一起，再通过一层MLP映射到语言模型的输入空间。
 
 为什么要用两个独立的MLP而不是共享一个？
+
+![CleanShot 2026-04-30 at 21.12.38@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/d47af4e9eea214b0-cleanshot-2026-04-30-at-21.12.38-2x.png)
 
 团队做了消融实验，对比了几种适配器设计：
 
@@ -275,6 +255,8 @@ DeepSeek-VL-7B 基于 DeepSeek-LLM-7B（用约2万亿文本token训练）
 
 团队做了一个重要实验：把第一阶段的数据量从2K步扩展到80K步，然后直接做微调，看效果有没有提升。
 
+![CleanShot 2026-04-30 at 21.17.03@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ad0bfe9ace25fa9e-cleanshot-2026-04-30-at-21.17.03-2x.png)
+
 结果是扩大数据量没有任何帮助，性能甚至略有下降。
 
 原因很清楚：适配器（两层MLP）的参数量太少，容量有限，学到一定程度就饱和了。
@@ -288,6 +270,8 @@ DeepSeek-VL-7B 基于 DeepSeek-LLM-7B（用约2万亿文本token训练）
 解冻语言模型和适配器，视觉编码器保持冻结，用大规模图文混合数据继续预训练。
 
 团队发现了一个严峻问题：如果只用多模态数据训练，语言能力会断崖式下降。
+
+![CleanShot 2026-04-30 at 21.18.46@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/14fbb1a9a3255d66-cleanshot-2026-04-30-at-21.18.46-2x.webp)
 
 上图展示了这个现象。
 
@@ -317,6 +301,8 @@ DeepSeek-VL-7B 基于 DeepSeek-LLM-7B（用约2万亿文本token训练）
 
 模态分组训练
 
+![CleanShot 2026-04-30 at 21.20.47@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/31e46d331aa77372-cleanshot-2026-04-30-at-21.20.47-2x.png)
+
 直接把语言数据和多模态数据混在同一个batch里，会有效率问题：纯文本处理很快，但要等多模态数据处理完才能更新参数，造成大量等待。
 
 解决方法是把不同模态的数据分开组batch，每个训练步要么全是语言数据，要么全是多模态数据。
@@ -324,6 +310,8 @@ DeepSeek-VL-7B 基于 DeepSeek-LLM-7B（用约2万亿文本token训练）
 这一招让训练效率提升了20%，而且性能完全不受影响。
 
 模态热身策略
+
+![CleanShot 2026-04-30 at 21.21.55@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/14930c0bce9975a9-cleanshot-2026-04-30-at-21.21.55-2x.webp)
 
 训练初期把语言数据比例设为100%，然后逐渐降到目标比例（70%）。
 
@@ -369,6 +357,8 @@ DeepSeek-VL-1.3B用了16个节点，训练了7天。
 
 ### 多模态benchmark
 
+![CleanShot 2026-04-30 at 21.26.41@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/f5662eea9209b75c-cleanshot-2026-04-30-at-21.26.41-2x.webp)
+
 7B模型在开源模型里表现最好：
 
 SeedBench（综合多模态理解）：70.4，接近GPT-4V的71.6
@@ -389,6 +379,8 @@ MathVista上甚至达到31.1，和部分7B模型相当。
 
 ### 语言benchmark
 
+![CleanShot 2026-04-30 at 21.28.21@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/8d183e943c8c09f5-cleanshot-2026-04-30-at-21.28.21-2x.png)
+
 这是DeepSeek-VL最值得骄傲的地方之一。
 
 HellaSwag：68.4（DeepSeek-LLM-7B是68.5），几乎持平
@@ -404,6 +396,8 @@ GSM8K（数学）：55.0（DeepSeek-LLM-7B是63.0），有所下降
 团队认为更大的模型可以缓解这个问题。
 
 ### 人工评测
+
+![CleanShot 2026-04-30 at 21.29.35@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/f87143c02c55d3c8-cleanshot-2026-04-30-at-21.29.35-2x.webp)
 
 团队构建了100道题，覆盖七个类别，和InternLM-XComposer2-VL、CogVLM-17B、GPT-4V做对比。
 
@@ -421,17 +415,31 @@ GSM8K（数学）：55.0（DeepSeek-LLM-7B是63.0），有所下降
 
 处理逻辑图、网页、公式识别、科学文献、自然图像、具身智能场景的综合展示
 
+![CleanShot 2026-04-30 at 21.31.04@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ccba16e55a382d80-cleanshot-2026-04-30-at-21.31.04-2x.webp)
+
 识别图片中的细小物体（骑车人在女士手提包的左侧），并给出有条理的解释
+
+![CleanShot 2026-04-30 at 21.32.28@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ad45684bb098e397-cleanshot-2026-04-30-at-21.32.28-2x.webp)
 
 理解Python代码截图并逐步解释算法逻辑
 
+![CleanShot 2026-04-30 at 21.33.11@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/473b81d9b342ae17-cleanshot-2026-04-30-at-21.33.11-2x.webp)
+
 看懂儿童编程Scratch流程图并转换成Python代码（对比的开源模型1直接说"我无法处理图片"）
+
+![CleanShot 2026-04-30 at 21.33.57@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/5feb1045b0025691-cleanshot-2026-04-30-at-21.33.57-2x.webp)
 
 分析训练损失曲线图表，找出代码中的bug
 
+![CleanShot 2026-04-30 at 21.34.48@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/81c08af3ebe40758-cleanshot-2026-04-30-at-21.34.48-2x.webp)
+
 识别泰国10泰铢硬币；根据图片创作七言绝句；识别米哈游游戏角色
 
+![CleanShot 2026-04-30 at 21.35.41@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/543918e3b9672514-cleanshot-2026-04-30-at-21.35.41-2x.webp)
+
 把真实表格图片转换成Markdown格式
+
+![CleanShot 2026-04-30 at 21.36.13@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/4799ac1fc277e2ab-cleanshot-2026-04-30-at-21.36.13-2x.webp)
 
 ## 为什么这篇论文重要？
 
@@ -461,44 +469,4 @@ GSM8K（数学）：55.0（DeepSeek-LLM-7B是63.0），有所下降
 
 论文结尾提到了后续会引入MoE（Mixture of Experts，混合专家模型）技术，这也是后来DeepSeek-VL2的方向。
 
-## 继续阅读
-
-基于全文检索与主题相似度
-
-论文学习
-
-2026年5月1日
-
-### 2026年AI生图领域最全技术解读，没有任何一家到L5水平
-
-2026年4月底，一篇署名来自清华、南洋理工、港大、新加坡国立大学等十几所顶级机构的综述论文悄悄挂上了arxiv。 https://arxiv.org/pdf/2604.28185 论文分析了411篇参考文献，其中45.7%发表于2025年一年之内。 数字说明一件事：这个领域正在以惊人的速度自我迭代。 论文的核心问题只
-
-论文学习
-
-2026年4月29日
-
-### AI也要做绩效考核？这个框架给智能体安排了HR、PIP和末位淘汰
-
-最近读到一篇很有意思的论文，来自华为诺亚方舟实验室、UCL和利物浦大学的团队，发布于2026年4月。 论文标题叫《From Skills to Talent》，核心想法用一句话概括：把多智能体系统，真正当成一家公司来管理。 https://arxiv.org/pdf/2604.22446 先说清楚背景：现在的AI智能体
-
-论文学习
-
-2026年4月17日
-
-### Seedance 2.0 技术报告深度翻译解析
-
-前几年就在想，什么时候AI生成的视频能像真实拍摄一样自然？
-
-不是"乍一看还行，仔细看就露馅"的自然，而是物理规律、动作逻辑、声画同步都对的那种自然。
-
-字节跳动发布的Seedance 2.0，可能是目前最接近这个目标的模型。
-
-
-
-SD2 技术文档：https://arxiv.org/pdf/26
-
-© 2026
-
-·
-
-向阳乔木
+![CleanShot 2026-04-30 at 21.46.24@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/46d55933a60d792b-cleanshot-2026-04-30-at-21.46.24-2x.webp)

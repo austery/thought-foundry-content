@@ -44,48 +44,6 @@ draft: true
 status: evergreen
 ---
 
-元素周期表上的权力游戏：谷歌 AI 帝国的裂变与重生 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 元素周期表上的权力游戏：谷歌 AI 帝国的裂变与重生
-
-AI资讯
-
-·
-
-2026年11月19日
-
-·
-
-28 次阅读
-
-·
-
-约 35 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 一个土耳其航空工程师、一个国际象棋神童、一个 27 年老兵，和一张元素周期表。
 
 这是 2026 年硅谷最戏剧性的权力交接故事。
@@ -180,7 +138,7 @@ Hassabis 本人，据 Sebastian Mallaby 2026 年出版的传记《The Infinity M
 
 6 月 17 日，Noam Shazeer 宣布离开谷歌，加入 OpenAI。
 
-Shazeer 是 Transformer 论文的共同作者之一，是现代大语言模型架构的奠基人。他曾在 2021 年离开谷歌，与 Daniel De Freitas 共同创立了 Character.AI。2024 年 8 月，谷歌以一笔据报道高达 27 亿美元的交易将他买回，作为 Gemini 的技术联合负责人。不到两年，他又走了——这次去了竞争对手 OpenAI。
+Shazeer 是 Transformer 论文的共同作者之一，是现代大语言模型架构的奠基人。他曾在 2021 年离开谷歌，与 Daniel De Freitas 共同创立了 [Character.AI](http://character.ai/)。2024 年 8 月，谷歌以一笔据报道高达 27 亿美元的交易将他买回，作为 Gemini 的技术联合负责人。不到两年，他又走了——这次去了竞争对手 OpenAI。
 
 几乎同一天，John Jumper 宣布加入 Anthropic。Jumper 是 AlphaFold 的共同发明人，与 Hassabis 一起获得了 2024 年诺贝尔化学奖。随后，AlphaFold 的另外两名核心研究员 Jonas Adler 和 Alexander Pritzel 也跟随 Jumper 去了 Anthropic。
 

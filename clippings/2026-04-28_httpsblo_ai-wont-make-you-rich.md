@@ -47,40 +47,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 从集装箱到AI：一部“投资人亏钱”的重复史
-
-AI资讯
-
-·
-
-2026年4月28日
-
-·
-
-76 次阅读
-
-·
-
-约 18 分钟
-
 Jerry Neumann 是一位退休的风险投资人，写过不少关于创新和投资的文章。
 
 他去年 9 月写过一篇文章，核心论点只有一句话：
@@ -89,7 +55,7 @@ Jerry Neumann 是一位退休的风险投资人，写过不少关于创新和投
 
 现在读一读，看哪些被他言中了，哪些还需要继续观察。
 
-> https://colossus.com/article/ai-will-not-make-you-rich/
+> [https://colossus.com/article/ai-will-not-make-you-rich/](https://colossus.com/article/ai-will-not-make-you-rich/)
 
 ## 先搞清楚一件事：技术革命不等于财富机会
 
@@ -123,17 +89,23 @@ MOS Technologies 推出了 6502 芯片，售价只要 25 美元（折合今天�
 
 正是这个价格，让 Steve Wozniak 买得起零件，在车库里搭出了第一台 Apple 原型机。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/667efbbd7b87ab21-image.webp)
+
 > 📌 引用了 Jovanovic & Rousseau 的研究数据，显示电力和个人电脑都花了约 30 年才覆盖一半美国家庭。技术普及从来不是一夜之间的事。
 
 市场起初非常冷清。
 
 1979 年，苹果的广告甚至不告诉你电脑能做什么，而是反过来问消费者"你打算用它做什么"，因为他们自己也不确定。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/0e83472cfccbf7cb-image.webp)
+
 IBM、HP、DEC 这些大公司完全无视这个市场，觉得客户又没有提需求，何必费心。
 
 《纽约时报》直到 1981 年 IBM 推出自己的个人电脑，才开始认真报道这个行业。
 
 1976 年苹果公司成立那一整年，《纽约时报》全年只提到个人电脑四次。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/489aef95e149dc3b-image.png)
 
 > 📌 媒体关注度的变化曲线，清晰说明主流世界对 PC 的忽视持续了多久。
 
@@ -142,6 +114,8 @@ IBM、HP、DEC 这些大公司完全无视这个市场，觉得客户又没有�
 大公司讨厌意外。正是这种不确定性，给了创业公司建立护城河的时间。
 
 苹果在 IBM 进场之前，靠 1980 年 IPO 融了 1 亿美元，成了当时唯一还活着的主要竞争者。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/596ff68e885333ae-image.webp)
 
 > 📌 Asymco 的数据，展示 IBM 入场后市场的快速洗牌。
 
@@ -183,6 +157,8 @@ McLean 面临的阻力是全方位的：
 
 他靠着一系列精妙的迂回操作硬挤进去：用战争剩余船只降低成本，选择走海岸线短途货运，把基地设在新泽西纽瓦克而不是纽约曼哈顿（避开拥堵，争取港务局支持），还和纽约码头工人工会谈成了协议，因为当时他还小，工会觉得他不构成威胁。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/6cdc4b7e351960bd-image.webp)
+
 > 引用了 McKinsey 和 Levinson 的数据，展示 1960 年代集装箱船数量的快速攀升，以及容量如何迅速超过需求。
 
 但他根本没有足够的时间建立壁垒。
@@ -203,7 +179,11 @@ McLean 看到了这个趋势，在 1969 年 1 月把公司卖给了 RJ Reynolds�
 
 他大概是唯一全身而退的创业者。
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/8de086fe9aa1cdd6-image.png)
+
 > 用了 OECD 数据，显示集装箱运输的真正经济效益，在技术出现约 25 年后才开始大规模释放。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/3098a03c6089b006-image.webp)
 
 > 引用了 CEPII 的两百年贸易数据，显示集装箱运输对全球贸易增长的长期贡献。
 
@@ -238,6 +218,8 @@ RJ Reynolds 和其他在 1960 年代末追高入场的公司，"投资带来的�
 ## 理解这两个案例的底层逻辑
 
 经济学家 Carlota Perez 把每一轮技术浪潮分成四个阶段：
+
+![CleanShot 2026-04-28 at 21.08.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/7ec7de30818ef52c-cleanshot-2026-04-28-at-21.08.15-2x.png)
 
 微处理器在 1970 年代处于爆发期，当时没人注意，给了创业公司时间。
 
@@ -278,6 +260,8 @@ Neumann 说，如果有一天，任何人都能在笔记本电脑上训练自己
 但在那之前，AI 只是旧浪潮的收尾。
 
 原文还列了一张表，把集装箱运输的商业演化和 AI 的现状做了对比：
+
+![CleanShot 2026-04-28 at 21.12.38@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/9d4e74c0c0c945e4-cleanshot-2026-04-28-at-21.12.38-2x.webp)
 
 前3项已经发生，后3项是他的预测。
 
@@ -354,6 +338,8 @@ Scale AI 是一家专门做 AI 训练数据标注的公司，Lambda 提供 AI �
 如果 AI 公司整合或收缩开支，基础设施公司会面临突然的、持续的需求下滑。
 
 这些公司都需要提前对供应商和产能扩张做出长期承诺，一旦市场缩水，成本结构无法快速调整。
+
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/04/4d477ec458b03cf2-image.webp)
 
 > 📌 引用了 CNA 的造船历史数据，这个曲线形状，和今天很多人对英伟达的担忧高度吻合。
 
@@ -448,9 +434,3 @@ AI 不是一个新浪潮的开始，它是旧浪潮的终章。
 AI 会改变整个世界的工作方式，但这不代表投资 AI 公司就能赚钱。
 
 真正的问题，从来都不是"这个技术有多厉害"，而是"价值最终会停在哪里"。
-
-© 2026
-
-·
-
-向阳乔木

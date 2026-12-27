@@ -23,40 +23,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# Codex进化：写代码只是第一块拼图，下一块是什么？
-
-AI资讯
-
-·
-
-2026年6月2日
-
-·
-
-90 次阅读
-
-·
-
-约 6 分钟
-
 很多公司已经遇到一个尴尬场景。
 
 AI 帮员工写完一段代码很容易。
@@ -97,6 +63,8 @@ OpenAI 给出的数字是：这些插件合计覆盖 62 个热门应用和 110 �
 
 下面是原文展示的插件生态图标墙（部分）
 
+![image.png](https://blog.qiaomu.ai/api/images/image/2026/06/90751472297eea4b-image.webp)
+
 这堆图标看起来像一张合作名单，但它真正透露的是另一件事：OpenAI 不想让 Codex 只待在自己的产品边界里。
 
 它要进企业已有的工具链。
@@ -120,6 +88,8 @@ Codex 可以把想法、分析和计划做成可分享的交互式网站或小�
 这些东西如果散在文档、表格、聊天记录里，团队就会反复追问同一个问题：最新版本在哪里？谁负责下一步？哪个假设已经改了？
 
 Sites 想把这类一次性输出，变成持续协作的页面。
+
+![Sites 示例界面：收益预测规划器](https://blog.qiaomu.ai/api/images/document/2026/06/f3d6c81413f26a3d-60-blossom-bank-forecasting-light-4k.webp)
 
 图中是原文展示的收益预测规划器示例。
 
@@ -187,10 +157,4 @@ OpenAI 还提到，后续会推出更多角色插件，包括企业财务、私�
 
 下一块，是那些没人想手动整理、但每家公司都离不开的工作。
 
-原文：Codex for every role, tool, and workflow
-
-© 2026
-
-·
-
-向阳乔木
+原文：[Codex for every role, tool, and workflow](https://openai.com/index/codex-for-every-role-tool-workflow/)

@@ -26,43 +26,9 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 9人团队跑900个Agent，这款产品想让软件消失
-
-播客解读
-
-·
-
-2026年5月12日
-
-·
-
-22 次阅读
-
-·
-
-约 9 分钟
-
 一个95后天体物理学家，从马普引力物理研究所出来，没去追引力波，跑去 Palo Alto 做 AI 了。
 
-他叫 Enther，1997年生，公司叫 Afk.Inc——Away from Keyboard。9个人，跑着900个 agent。第一款产品 Bridge，今天正式发布。
+他叫 Enther，1997年生，公司叫 [Afk.Inc](http://afk.inc/)——Away from Keyboard。9个人，跑着900个 agent。第一款产品 Bridge，今天正式发布。
 
 在这之前，他做过 Affine，700万用户，Product Hunt 年度第四。然后在巅峰期亲手砍掉它。
 
@@ -83,6 +49,8 @@ AI 本身会重新发明和定义软件。它不会跟任何现有软件好好�
 逻辑很清晰：与其做工具，不如做 AI 本身。与其做软件，不如做消灭软件的软件。
 
 ## Bridge 到底是什么
+
+![Bridge 产品架构科普信息图](https://blog.qiaomu.ai/api/images/image/2026/05/ai-_IjsSj8pBg-bridge-bridge-books-ai-api.webp)
 
 官方 slogan 是 Bridge intent and done，意念与完成之间的桥。
 
@@ -108,7 +76,7 @@ Bridge 4月启动了首批200位用户的内测。Enther 说，每天都被震�
 
 最夸张的是一位设计师。他为了看 3D 狗狗，用 Bridge 做了一个 2D 转 3D 的"3D 相片"，输入一张照片，它会随人的视角运动，完全本地运行。而且 Bridge 在构建过程中，甚至给他训练了一个专门检测景深和人脸位置的模型。
 
-还有个用户把账号密码给了 Bridge，让它去退机票。Enther 本来觉得 trip.com 很麻烦，没想到扯皮几轮之后，票真的退了。
+还有个用户把账号密码给了 Bridge，让它去退机票。Enther 本来觉得 [trip.com](http://trip.com/) 很麻烦，没想到扯皮几轮之后，票真的退了。
 
 这件事直接催生了一个新产品 Droppass——替你输密码，端到端加密，Bridge 也看不到。
 
@@ -172,14 +140,8 @@ Enther 说他已经很少想象5年后了，因为 AI 的发展本身有着加�
 
 "下一个占据所有人的 personal agent，会出现十万亿美元的公司。"
 
-Bridge 今天正式发布，域名 bridge.surf。
+Bridge 今天正式发布，域名 [bridge.surf](http://bridge.surf/)。
 
 一个天体物理学家，用研究引力波的严谨，在做一件他认为比引力波更重要的事：让人类双手离开键盘。
 
 至于他说的"消灭软件"，听起来像是狂言。但 iOS 干掉塞班的时候，塞班的工程师们大概也觉得，这不可能。
-
-© 2026
-
-·
-
-向阳乔木

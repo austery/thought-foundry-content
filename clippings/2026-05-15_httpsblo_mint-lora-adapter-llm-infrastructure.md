@@ -30,41 +30,10 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# MinT：当一个基座模型需要服务百万个"性格"
-
-论文学习
-
-·
-
-2026年5月15日
-
-·
-
-36 次阅读
-
-·
-
-约 22 分钟
-
-> 论文原文：MinT: Managed Infrastructure for Training and Serving Millions of LLMsarXiv：https://arxiv.org/abs/2605.13779发布日期：2026-05-13作者：Andrew Chen, Cleon Cheng, Steven Chiang, Nolan Ho, Andrew Lei et al.（MindLab Research）
+> 论文原文：MinT: Managed Infrastructure for Training and Serving Millions of LLMs
+> arXiv：[https://arxiv.org/abs/2605.13779](https://arxiv.org/abs/2605.13779)
+> 发布日期：2026-05-13
+> 作者：Andrew Chen, Cleon Cheng, Steven Chiang, Nolan Ho, Andrew Lei et al.（MindLab Research）
 
 想象你是一家大型 AI 公司的基础设施工程师。
 
@@ -83,6 +52,8 @@ AI资讯
 现有基础设施的问题不是技术不成熟，而是它的底层抽象错了。
 
 ## 问题的本质：行为不同，但大脑相同
+
+![火柴人解读：行为不同但大脑相同](https://blog.qiaomu.ai/api/images/image/2026/05/ai-7uSy_kAk-J-stick-figure-illustration-two-stick-figures-stan.webp)
 
 在深入 MinT 的设计之前，先想清楚一件事：为什么"法律助手"和"财务助手"会有不同的行为？
 
@@ -108,6 +79,8 @@ MinT 的核心洞察是：这个等价关系是错的。
 
 ## 核心设计：让基座永远"住"在那里
 
+![火柴人解读：基座驻留，只移动适配器](https://blog.qiaomu.ai/api/images/image/2026/05/ai-eOiNU8zHsP-stick-figure-illustration-a-giant-building-label.webp)
+
 MinT 的核心思想可以用一句话概括：基座模型永远驻留，只移动轻量适配器。
 
 > 基座模型（Base Model）：通用能力的载体，包含预训练阶段学到的全部知识。通常是几十 GB 到几百 GB 的权重矩阵，装满了语言规律、世界知识和推理能力。
@@ -126,6 +99,8 @@ MinT 绕开这个问题的方式，是重新定义训练和推理之间传递的
 
 原来传的是整个模型（火车厢加上所有货物一起搬），MinT 改成只传行为差异（只换货物，火车厢留在那里）。
 
+![图7：适配器切换 vs 全量检查点路径对比](https://blog.qiaomu.ai/api/images/image/2026/05/bfa17a5660681c49-eval_handoff_breakdown.png)
+
 上图展示的是 MinT 的适配器切换路径和传统全量检查点路径的时间对比。
 
 Qwen3-4B 模型上，全量合并路径需要 71.8 秒来物化检查点，再花时间加载，合计冷启动延迟超过 55 秒。
@@ -137,6 +112,8 @@ Qwen3-4B 模型上，全量合并路径需要 71.8 秒来物化检查点，再�
 一年下来节省的等待时间，对工程师来说是真实的生产力差距。
 
 ## 适配器修订版本：行为的最小可管理单元
+
+![火柴人解读：适配器修订版本是最小可管理单元](https://blog.qiaomu.ai/api/images/image/2026/05/ai-fRHep4wikY-stick-figure-illustration-a-stick-figure-trainer.webp)
 
 MinT 引入了一个核心抽象：适配器修订版本（Adapter Revision）。
 
@@ -160,9 +137,13 @@ MinT 的 export 步骤做的事情，就是把训练侧的一堆状态，精简�
 
 ## 三个扩展维度
 
+![火柴人解读：三个扩展维度](https://blog.qiaomu.ai/api/images/image/2026/05/ai-ju5is8rHNs-stick-figure-illustration-three-arrows-pointing-.webp)
+
 MinT 把自己的能力划分为三个方向，每个方向解决一类不同的规模问题。
 
 ### Scale Down：让切换快到可以忽略
+
+![火柴人解读：Scale Down让切换快到忽略](https://blog.qiaomu.ai/api/images/image/2026/05/ai-llw3s78cTa-stick-figure-illustration-left-side-shows-a-stic.webp)
 
 Qwen3-4B 模型的一个 rank-32 的 LoRA 适配器，文件大小是 252 MB。
 
@@ -173,6 +154,8 @@ Qwen3-4B 模型的一个 rank-32 的 LoRA 适配器，文件大小是 252 MB。
 MinT 还做了另一件事：并发多策略训练。一台机器上的基座模型可以"轮流"被多个策略使用，当策略 A 在等待 rollout 数据时，策略 B 来用同一个训练器做梯度更新。
 
 > GRPO（Group Relative Policy Optimization）：一种适合 LLM 后训练的强化学习算法，不需要独立的价值模型，通过对一组输出进行相对比较来估计优势，更节省显存，是 MinT 默认支持的 RL 算法之一。
+
+![图6：并发多策略训练时间线](https://blog.qiaomu.ai/api/images/image/2026/05/b7d0d7ebb75f0b92-eval_n3_schedule_timeline.png)
 
 在 Qwen3-4B 上，顺序训练 3 个策略需要 3081 秒，并发训练压缩到 1736 秒，速度提升 1.77 倍，而峰值显存完全不变。
 
@@ -189,6 +172,8 @@ MinT 还做了另一件事：并发多策略训练。一台机器上的基座模
 切换的代价和 LoRA 大小成正比，而不是和基座大小成正比。这个设计选择让时间片调度在实际中可行。
 
 ### Scale Up：万亿参数也能用同一套
+
+![火柴人解读：Scale Up万亿参数也能用](https://blog.qiaomu.ai/api/images/image/2026/05/ai-01xlLB6hS2-stick-figure-illustration-a-giant-model-huge-cir.webp)
 
 规模扩展方向解决的是另一个问题：当基座模型大到一台机器装不下时，MinT 仍然能用同一套流程工作。
 
@@ -214,9 +199,13 @@ MinT 的解决方案是记录每个 token 的专家路径，训练时重放这�
 
 > IcePop 修正（IcePop-style rollout correction）：一种安全机制。当训练和 rollout 的 token 概率比值超出设定阈值时，把该 token 的重要性权重置零，防止错误的训练信号污染梯度。
 
+![图8：Dense 模型的学习曲线（SFT、DPO、GRPO）](https://blog.qiaomu.ai/api/images/image/2026/05/089a3718960c36dc-eval_dense_curves.png)
+
 上图展示了 MinT 在 Qwen3 系列 Dense 模型上的训练曲线，覆盖了 SFT（监督微调）、DPO（偏好优化）、GRPO（强化学习）三种后训练范式。
 
 不同任务的指标各异，但曲线都在收敛，说明同一套基础设施适配了不同的训练类型。
+
+![图9：MoE 模型的 RL 学习曲线](https://blog.qiaomu.ai/api/images/image/2026/05/e0bd5fd53b8b891c-eval_moe_scale_curves.png)
 
 MoE 模型的曲线更有挑战性。
 
@@ -233,6 +222,8 @@ MinT 在 export 时负责：把张量并行的切片拼合起来，去重共享�
 这个步骤把分布式训练和推理解耦了：训练端可以用任意并行配置，推理端看到的是一个整洁的 PEFT 文件，两边互不感知对方的内部状态。
 
 ### Scale Out：百万策略目录的管理
+
+![火柴人解读：Scale Out百万策略目录](https://blog.qiaomu.ai/api/images/image/2026/05/ai-CKlS9T9kKN-stick-figure-illustration-three-layers-stacked-v.webp)
 
 "服务百万个 LLM"这个目标听起来很夸张，但 MinT 对它有严格的定义边界：百万指的是可寻址的策略目录大小，不是同时在 GPU 里跑的数量。
 
@@ -256,41 +247,17 @@ MinT 把冷加载作为一个"服务任务"来管理：去重（多个请求同�
 
 三层缓存的规模数字：
 
-层级
-
-规模
-
-生命周期
-
-实测
-
-可寻址目录
-
-10³ - 10⁶
-
-持久（控制面）
-
-实测单引擎扫描 100k 条目，fleet 模型外推到 10⁶
-
-CPU 适配器缓存
-
-几百个
-
-单 actor 运行期
-
-实测单引擎 369/550 个缓存
-
-GPU 批次
-
-64
-
-单解码步
-
-实测 64 个不同适配器并行
+| 层级 | 规模 | 生命周期 | 实测 |
+| --- | --- | --- | --- |
+| 可寻址目录 | 10³ - 10⁶ | 持久（控制面） | 实测单引擎扫描 100k 条目，fleet 模型外推到 10⁶ |
+| CPU 适配器缓存 | 几百个 | 单 actor 运行期 | 实测单引擎 369/550 个缓存 |
+| GPU 批次 | 64 | 单解码步 | 实测 64 个不同适配器并行 |
 
 对于 MoE 模型，MinT 还做了"打包 MoE LoRA 张量"的优化：把分散的小文件合并成更大的连续块，减少存储系统的小对象 IO 开销，让冷加载速度提升 8.5 - 8.7 倍。
 
 ## AutoResearch：从框架到实际 agent 任务
+
+![火柴人解读：AutoResearch自动搜索最优策略](https://blog.qiaomu.ai/api/images/image/2026/05/ai-LcJD2a6Di--stick-figure-illustration-a-stick-figure-researc.webp)
 
 理论说得再好，最终要能用到真实的 agent 任务上才算数。
 
@@ -301,6 +268,8 @@ MinT 提供了一套叫 mint-cookbook 的配方层，把常见的 post-training 
 AutoResearch 是其中一个值得单独拿出来看的例子。
 
 它的目标是让模型自动完成研究性任务：先用代理指标（proxy metrics）快速筛选候选方案，再用完整评估确认。
+
+![图10：LawBench AutoResearch 实验轨迹](https://blog.qiaomu.ai/api/images/image/2026/05/0e0d7048c6596518-lawbench_autoresearch.png)
 
 图中展示了 LawBench 法律推理任务上的 AutoResearch 轨迹。
 
@@ -318,55 +287,12 @@ MinT 用几个实验来验证它的设计。
 
 Handoff 实验（Scale Down 核心证据）：
 
-模型
-
-路径
-
-检查点大小
-
-物化时间
-
-冷首次样本延迟
-
-Qwen3-4B
-
-适配器路径
-
-252 MiB
-
-0.036 秒
-
-4.1 秒
-
-Qwen3-4B
-
-合并路径
-
-8.06 GB
-
-71.8 秒
-
-55.7 秒
-
-Qwen3-30B
-
-适配器路径
-
-1.69 GB
-
-46.5 秒
-
-117 秒
-
-Qwen3-30B
-
-合并路径
-
-61.1 GB
-
-402 秒
-
-156 秒
+| 模型 | 路径 | 检查点大小 | 物化时间 | 冷首次样本延迟 |
+| --- | --- | --- | --- | --- |
+| Qwen3-4B | 适配器路径 | 252 MiB | 0.036 秒 | 4.1 秒 |
+| Qwen3-4B | 合并路径 | 8.06 GB | 71.8 秒 | 55.7 秒 |
+| Qwen3-30B | 适配器路径 | 1.69 GB | 46.5 秒 | 117 秒 |
+| Qwen3-30B | 合并路径 | 61.1 GB | 402 秒 | 156 秒 |
 
 4B 模型上，物化时间 0.036 秒 vs 71.8 秒，差了近 2000 倍。
 
@@ -376,41 +302,10 @@ Qwen3-30B
 
 并发训练实验（Schedule 利用率证据）：
 
-模型
-
-策略数
-
-顺序用时
-
-并发用时
-
-加速
-
-峰值显存
-
-Qwen3-4B
-
-3
-
-3081 秒
-
-1736 秒
-
-1.77 倍
-
-65.6 GiB（相同）
-
-Qwen3-30B
-
-3
-
-10130 秒
-
-7009 秒
-
-1.45 倍
-
-68.0 GiB（相同）
+| 模型 | 策略数 | 顺序用时 | 并发用时 | 加速 | 峰值显存 |
+| --- | --- | --- | --- | --- | --- |
+| Qwen3-4B | 3 | 3081 秒 | 1736 秒 | 1.77 倍 | 65.6 GiB（相同） |
+| Qwen3-30B | 3 | 10130 秒 | 7009 秒 | 1.45 倍 | 68.0 GiB（相同） |
 
 并发的加速来自"填补空洞"，不需要买更多 GPU，不需要更大的显存，只需要重新安排时间表。
 
@@ -419,6 +314,8 @@ Qwen3-30B
 对于需要持续迭代多个产品线的 AI 公司，这是一个真实的竞争优势。
 
 ## 系统运转的全貌
+
+![火柴人解读：系统运转全貌](https://blog.qiaomu.ai/api/images/image/2026/05/ai-zodh9IFuGA-stick-figure-illustration-a-full-system-diagram-.webp)
 
 把三个维度拼在一起，MinT 是这样工作的。
 
@@ -450,6 +347,8 @@ Qwen3-30B
 
 ## 写在后面
 
+![火柴人解读：写在后面——AI基础设施的操作系统时刻](https://blog.qiaomu.ai/api/images/image/2026/05/ai-b3m47oQwsm-stick-figure-illustration-a-split-image.-left-si.webp)
+
 2025 年之前，大多数 LLM 服务系统的隐含假设是：模型的行为版本数量是有限的，一位数或者两位数。
 
 这个假设在那个时代完全合理，因为训练一个版本需要几天甚至几周，哪个公司会同时维护一千个版本？
@@ -473,9 +372,3 @@ MinT 的出现恰好踩在这个需求爆炸的时间点上。
 AI 基础设施正在重新发明操作系统的那些核心抽象，只是规模大了几个数量级，要解决的约束也不一样。
 
 如果这个方向成立，未来的 AI 基础设施工程师可能更像今天的 OS 工程师：研究调度、缓存、并发，而不是模型本身。那些掌握了"系统层"思维的工程师，在 AI 时代的价值只会越来越大。
-
-© 2026
-
-·
-
-向阳乔木

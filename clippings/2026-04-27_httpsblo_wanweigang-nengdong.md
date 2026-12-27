@@ -25,47 +25,13 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 你从小被夸“听话“？那是通往平庸之路
-
-健脑房
-
-·
-
-2026年4月27日
-
-·
-
-189 次阅读
-
-·
-
-约 9 分钟
-
 强烈推荐万维纲老师在得到App的最新一季。 哪怕只读一篇《能动：稳态生存的观念陷阱》都值回订阅价。
 
 老师太敢说了，听起来离经叛道，都仔细一想，全对。
 
 忍不住让AI重写阅读学习下：
 
-> https://www.dedao.cn/course/article?id=5Mr9mzb36pP4JL5g9kXkWqB2EYNegL
+> [https://www.dedao.cn/course/article?id=5Mr9mzb36pP4JL5g9kXkWqB2EYNegL](https://www.dedao.cn/course/article?id=5Mr9mzb36pP4JL5g9kXkWqB2EYNegL)
 
 一个思想游戏如下：
 
@@ -275,8 +241,4 @@ MIT 经济学家霍夫曼和约耶里在《隐藏的博弈》里管这叫「次�
 
 你不能是别人的工具。
 
-© 2026
-
-·
-
-向阳乔木
+![CleanShot 2026-04-28 at 10.42.58@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/bc7cb188df52616b-cleanshot-2026-04-28-at-10.42.58-2x.webp)

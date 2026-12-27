@@ -32,40 +32,6 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# DeepSeek新论文：让AI像人一样“用手指着图片思考”
-
-论文学习
-
-·
-
-2026年4月30日
-
-·
-
-124 次阅读
-
-·
-
-约 37 分钟
-
 DeepSeek 又在节前发论文了，真的顶不住。
 
 过去几年，多模态领域，大家卷的方向一直是"看得更清"：更高分辨率、更多视觉Token、动态裁剪。
@@ -78,9 +44,9 @@ DeepSeek 又在节前发论文了，真的顶不住。
 
 DeepSeek视觉 Token 用量只有其他前沿模型的十分之一，但效果基本持平，甚至不少维度有超越，牛逼！
 
-下载地址：📎 Thinking_with_Visual_Primitives.pdf
+下载地址：[📎 Thinking_with_Visual_Primitives.pdf](https://blog.qiaomu.ai/api/images/document/2026/04/1951785873385498-thinking_with_visual_primitives.pdf)
 
-> Github:https://github.com/deepseek-ai/Thinking-with-Visual-Primitives
+> Github:[https://github.com/deepseek-ai/Thinking-with-Visual-Primitives](https://github.com/deepseek-ai/Thinking-with-Visual-Primitives)
 
 ## 一句话总结
 
@@ -144,6 +110,8 @@ Point（点）：用来标记一个抽象的位置，比如路径上的某个节
 
 看一个实际的例子就很好理解了。
 
+![CleanShot 2026-04-30 at 22.59.53@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/bcf8b212ca724f6f-cleanshot-2026-04-30-at-22.59.53-2x.webp)
+
 比如数一张图里有多少只熊在地面上：
 
 > 模型先扫描整张图，发现一只熊 [[452,23,804,411]] 抱在树上，排除掉。再看到一只熊 [[50,447,647,771]] 走在岩石上，算一个。又找到一只 [[380,645,868,961]] 在碎木头和泥土中间，也在地面上，再算一个。最终答案：2只。
@@ -155,6 +123,8 @@ Point（点）：用来标记一个抽象的位置，比如路径上的某个节
 ### 整体结构
 
 模型采用类似LLaVA的标准架构：图片经过视觉编码器（ViT）提取特征，然后和文本指令拼接在一起，送入大语言模型生成回答。
+
+![CleanShot 2026-04-30 at 23.01.21@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/5ade816b81277c40-cleanshot-2026-04-30-at-23.01.21-2x.png)
 
 语言骨干：DeepSeek-V4-Flash，一个MoE（Mixture-of-Experts，混合专家）架构的模型，总参数284B，推理时激活13B
 
@@ -187,6 +157,8 @@ CSA压缩后KV Cache条目：81个
 超出这个范围的图片会在保持宽高比的前提下缩放。
 
 对比一下各模型处理800×800图片需要的Token/KV条目数。
+
+![CleanShot 2026-04-30 at 23.04.53@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/44999196db927ec1-cleanshot-2026-04-30-at-23.04.53-2x.png)
 
 用最少的视觉Token，达到了前沿性能。
 
@@ -372,6 +344,8 @@ CLEVR支持可控的场景生成（不同物体密度）、问题生成、以及
 
 团队把3D物体坐标投影为2D边界框作为监督信号，然后让MLLM合成包含意图分析、任务分解、多跳定位推理的思维链。
 
+![CleanShot 2026-04-30 at 23.25.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/4ae38321ad1a57e6-cleanshot-2026-04-30-at-23.25.18-2x.webp)
+
 3、负样本增强
 
 专门构建查询物体或关系不存在的训练样本。
@@ -430,6 +404,8 @@ CLEVR支持可控的场景生成（不同物体密度）、问题生成、以及
 
 最终输出迷宫是否可解，如果可解则提供验证过的解路径。
 
+![CleanShot 2026-04-30 at 23.29.04@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/38cdec1d9ae2c48a-cleanshot-2026-04-30-at-23.29.04-2x.webp)
+
 ### 4. 路径追踪（约125,000个冷启动样本）
 
 任务是：给一堆缠绕在一起的曲线，指定一条线的起点，问它连接到哪个终点。
@@ -464,9 +440,13 @@ CLEVR支持可控的场景生成（不同物体密度）、问题生成、以及
 
 直线段用较少的点，高度弯曲或交叉密集的区域用更密集的坐标，模拟人类"在视觉复杂区域放慢速度仔细看"的行为。
 
+![CleanShot 2026-04-30 at 23.31.35@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/789aab01dc04707f-cleanshot-2026-04-30-at-23.31.35-2x.webp)
+
 ## 后训练流水线：专家分治再合并
 
 整个后训练采用"先训专家，再合并"的策略，分四个阶段。
+
+![CleanShot 2026-04-30 at 23.32.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2238dd94e334f72a-cleanshot-2026-04-30-at-23.32.15-2x.png)
 
 ### 阶段一：Specialized SFT（专项监督微调）
 
@@ -604,7 +584,8 @@ Hard：N次全错
 
 因为这些数据是由已经很强的专家模型生产并经过严格筛选的。
 
-> 超参数（Hyperparameters） 是训练开始之前由人为设定的配置项，它们控制着"模型怎么学习"。打个比方：如果把训练模型比作做菜，那超参数就是火候、时间、翻炒频率这些你在开始做菜前就要决定好的东西，而不是食材本身。
+> 超参数（Hyperparameters） 是训练开始之前由人为设定的配置项，它们控制着"模型怎么学习"。
+> 打个比方：如果把训练模型比作做菜，那超参数就是火候、时间、翻炒频率这些你在开始做菜前就要决定好的东西，而不是食材本身。
 
 这一步得到的统一模型称为 模型 F。
 
@@ -642,6 +623,8 @@ Hard：N次全错
 
 训练大模型时，业界会主动降低精度来换取速度和显存：
 
+![CleanShot 2026-04-30 at 23.53.23@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/22ede6ef3fd96fd3-cleanshot-2026-04-30-at-23.53.23-2x.png)
+
 越到后面的训练阶段，用的数字越"粗糙"，但因为任务性质允许，所以效果不受影响，算力成本却大幅降低。
 
 这是工程上非常务实的取舍。
@@ -676,6 +659,8 @@ DS_Maze_Navigation（2,000个测试样例）和DS_Path_Tracing（2,000个测试�
 
 ## 实验结果
 
+![CleanShot 2026-04-30 at 23.54.15@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/b7e01af3b9d7e0ff-cleanshot-2026-04-30-at-23.54.15-2x.png)
+
 ### 主要对比
 
 所有模型通过各自API用完全相同的提示词评估。
@@ -684,61 +669,11 @@ DS_Maze_Navigation（2,000个测试样例）和DS_Path_Tracing（2,000个测试�
 
 计数任务：
 
-基准
-
-Gemini-3-Flash
-
-GPT-5.4
-
-Claude-Sonnet-4.6
-
-Gemma4-31B
-
-Qwen3-VL-235B
-
-Ours
-
-CountQA (EM/RA@10)
-
-66.1/75.1
-
-48.3/60.3
-
-34.8/46.6
-
-43.2/54.6
-
-42.7/54.8
-
-64.9/74.1
-
-Pixmo-Count (EM)
-
-88.2
-
-76.6
-
-68.7
-
-82.9
-
-77.2
-
-89.2
-
-DS_Finegrained_Counting (EM)
-
-79.1
-
-84.2
-
-82.6
-
-79.5
-
-87.2
-
-88.7
+| 基准 | Gemini-3-Flash | GPT-5.4 | Claude-Sonnet-4.6 | Gemma4-31B | Qwen3-VL-235B | Ours |
+| --- | --- | --- | --- | --- | --- | --- |
+| CountQA (EM/RA@10) | 66.1/75.1 | 48.3/60.3 | 34.8/46.6 | 43.2/54.6 | 42.7/54.8 | 64.9/74.1 |
+| Pixmo-Count (EM) | 88.2 | 76.6 | 68.7 | 82.9 | 77.2 | 89.2 |
+| DS_Finegrained_Counting (EM) | 79.1 | 84.2 | 82.6 | 79.5 | 87.2 | 88.7 |
 
 Pixmo-Count上全场最高，细粒度计数也是最高。
 
@@ -746,149 +681,23 @@ CountQA上非常接近Gemini-3-Flash。
 
 空间推理与通用VQA：
 
-基准
-
-Gemini-3-Flash
-
-GPT-5.4
-
-Claude-Sonnet-4.6
-
-Gemma4-31B
-
-Qwen3-VL-235B
-
-Ours
-
-MIHBench
-
-83.2
-
-83.5
-
-81.7
-
-82.2
-
-75.1
-
-85.3
-
-SpatialMQA
-
-67.0
-
-61.9
-
-58.2
-
-60.6
-
-54.5
-
-69.4
-
-EmbSpatial
-
-82.6
-
-80.9
-
-75.1
-
-82.1
-
-83.7
-
-83.7
-
-CV-Bench
-
-88.6
-
-87.5
-
-85.1
-
-87.5
-
-88.1
-
-88.4
-
-OmniSpatial
-
-59.6
-
-58.8
-
-53.2
-
-49.4
-
-55.3
-
-59.5
-
-DS_Spatial_Reasoning
-
-93.2
-
-81.1
-
-97.2
-
-77.2
-
-96.8
-
-98.7
+| 基准 | Gemini-3-Flash | GPT-5.4 | Claude-Sonnet-4.6 | Gemma4-31B | Qwen3-VL-235B | Ours |
+| --- | --- | --- | --- | --- | --- | --- |
+| MIHBench | 83.2 | 83.5 | 81.7 | 82.2 | 75.1 | 85.3 |
+| SpatialMQA | 67.0 | 61.9 | 58.2 | 60.6 | 54.5 | 69.4 |
+| EmbSpatial | 82.6 | 80.9 | 75.1 | 82.1 | 83.7 | 83.7 |
+| CV-Bench | 88.6 | 87.5 | 85.1 | 87.5 | 88.1 | 88.4 |
+| OmniSpatial | 59.6 | 58.8 | 53.2 | 49.4 | 55.3 | 59.5 |
+| DS_Spatial_Reasoning | 93.2 | 81.1 | 97.2 | 77.2 | 96.8 | 98.7 |
 
 6个基准中4个最高，1个并列最高，1个极度接近最高。
 
 拓扑推理：
 
-基准
-
-Gemini-3-Flash
-
-GPT-5.4
-
-Claude-Sonnet-4.6
-
-Gemma4-31B
-
-Qwen3-VL-235B
-
-Ours
-
-DS_Maze_Navigation
-
-49.4
-
-50.6
-
-48.9
-
-49.8
-
-49.6
-
-66.9
-
-DS_Path_Tracing
-
-41.4
-
-46.5
-
-30.6
-
-33.9
-
-24.5
-
-56.7
+| 基准 | Gemini-3-Flash | GPT-5.4 | Claude-Sonnet-4.6 | Gemma4-31B | Qwen3-VL-235B | Ours |
+| --- | --- | --- | --- | --- | --- | --- |
+| DS_Maze_Navigation | 49.4 | 50.6 | 48.9 | 49.8 | 49.6 | 66.9 |
+| DS_Path_Tracing | 41.4 | 46.5 | 30.6 | 33.9 | 24.5 | 56.7 |
 
 这是差距最大的地方。
 
@@ -906,25 +715,45 @@ DS_Path_Tracing
 
 跨领域知识融合：给一张金门大桥的照片，用中文问"这附近有NBA球队吗？"模型先用框标记金门大桥 [[0,134,882,795]]，识别出这是旧金山，然后关联到金州勇士队，回答球馆大通中心就在旧金山。
 
+![CleanShot 2026-04-30 at 23.57.36@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/3a612061048e9a0e-cleanshot-2026-04-30-at-23.57.36-2x.webp)
+
 反常识视觉推理：天平两端分别放着金属储物柜和彩虹小熊，模型通过框标记两个物体和两个托盘，观察天平倾斜方向，判断小熊更重。虽然违反日常直觉，但模型忠实于视觉证据。
+
+![CleanShot 2026-04-30 at 23.57.12@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/f7a74586b315788f-cleanshot-2026-04-30-at-23.57.12-2x.webp)
 
 实用场景指导：看到一台咖啡机，用中文问"如何制作拿铁"。模型逐一用框标记咖啡机 [[111,107,721,970]]、蒸汽棒 [[164,405,236,693]]、不锈钢奶壶 [[670,638,853,905]]、咖啡豆 [[810,438,995,885]]、拿铁按钮 [[408,219,444,261]]、咖啡杯 [[535,779,770,988]]，然后给出具体操作步骤，每一步都有空间坐标对应。
 
+![CleanShot 2026-04-30 at 23.58.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/b7a68c743a870d1d-cleanshot-2026-04-30-at-23.58.18-2x.webp)
+
 密集场景计数：数一张29人合影里有多少人，模型一次性输出29个框，按前排坐地上的、中排蹲着的、后排站着的、两侧教练分组统计。
+
+![CleanShot 2026-05-01 at 00.00.12@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/cf9298093784c607-cleanshot-2026-05-01-at-00.00.12-2x.webp)
 
 幽默理解：左边一块水果有天然的黑斑看起来像眼睛和鼻子，右边是一只表情忧伤的猫。模型用框分别标记水果上的"眼睛"和"鼻子"斑点，以及猫的真实眼睛和鼻子，解释幽默来自两者惊人的相似性。
 
+![CleanShot 2026-04-30 at 23.59.46@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2036baec94e43b90-cleanshot-2026-04-30-at-23.59.46-2x.webp)
+
 密室逃脱推理：看到一个房间里有高处的钥匙、锁着的门和一把椅子，模型用框标记三个关键物体，推理出"把椅子搬到钥匙下面，踩上去拿钥匙，再去开门"。
+
+![CleanShot 2026-04-30 at 23.59.23@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/50a876b4c4a3e8ab-cleanshot-2026-04-30-at-23.59.23-2x.webp)
 
 宝可梦识别与计数：一堆混杂的玩偶里数宝可梦，模型用框标记6个宝可梦（皮卡丘、可达鸭、小火龙、妙蛙种子、胖丁、杰尼龟），同时明确排除了哆啦A梦、路飞、索隆、蜡笔小新等其他动漫角色。
 
+![CleanShot 2026-04-30 at 23.58.55@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/b0eb703d5670288c-cleanshot-2026-04-30-at-23.58.55-2x.webp)
+
 多语言能力：虽然视觉原语相关的后训练数据里没有任何中文语料，但模型可以用中文思考和回答，得益于底座模型的多语言能力自然继承。识别云南古镇照片时，模型用框标记木门框、方形灯笼、泥土墙壁、鹅卵石步道等细节，最终判断是丽江或沙溪古镇。
+
+![CleanShot 2026-05-01 at 00.00.52@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/67f372dec9b95678-cleanshot-2026-05-01-at-00.00.52-2x.webp)
 
 ### 点作为视觉原语
 
 迷宫导航：圆形迷宫，从绿色菱形到红色标签。模型先标记起点和终点坐标，然后用类似DFS的策略逐步探索。遇到死胡同就回溯到上一个分叉点，尝试另一个方向。整个探索过程有18步，最终找到一条15个节点的有效路径。
 
+![CleanShot 2026-05-01 at 00.01.26@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/e70aabd4c1656c44-cleanshot-2026-05-01-at-00.01.26-2x.webp)
+
 路径追踪：一堆缠绕的彩色线条中，追踪从皇冠图标出发的品红色线。模型输出了80多个坐标点，密密麻麻地沿着曲线走，最终确认连接到章鱼图标。
+
+![CleanShot 2026-05-01 at 00.01.42@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2ae0808036b2d2b1-cleanshot-2026-05-01-at-00.01.42-2x.webp)
 
 ## 局限性
 
@@ -979,9 +808,3 @@ DS_Path_Tracing
 当前的多模态模型在System 1层面已经很强了（看一眼图就能大致描述），但在System 2层面（需要多步推理、精确追踪、逻辑链条不断裂）还有明显短板。
 
 论文最后一句话说得很好：通往System 2多模态智能的道路，不仅仅在于"看更多像素"，更在于构建一座精确、无歧义的桥梁，连接语言与视觉世界。
-
-© 2026
-
-·
-
-向阳乔木

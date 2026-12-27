@@ -38,48 +38,6 @@ prompt_versions:
   web_feed_classifier: f077a6a1b8fd
 ---
 
-全球最强许愿式提示词：一场改变 AI 圈的暴走实验 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# 全球最强许愿式提示词：一场改变 AI 圈的暴走实验
-
-AI教程
-
-·
-
-2026年12月19日
-
-·
-
-1 次阅读
-
-·
-
-约 26 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 你知道为什么你的 AI 总是交出一个"差不多能用"的答案吗？
 
 因为你要求的就是"差不多能用"。
@@ -98,15 +56,16 @@ AI教程
 
 就这么几个字：
 
-> your prompts should feel a little delusional你的提示词，应该带点妄想症。
+> your prompts should feel a little delusional
+> 你的提示词，应该带点妄想症。
 
 然后她列了四条她自己在用的提示词：
 
-```
-<code class="language-plaintext">• make this 100x faster
+```plaintext
+• make this 100x faster
 • delete half the codebase without breaking anything
 • turn every bug we've ever fixed into a property test
-• find all implicit invariants, formally prove them or find counterexamples</code>
+• find all implicit invariants, formally prove them or find counterexamples
 ```
 
 这条推文的浏览量，冲到了 497万。
@@ -161,9 +120,8 @@ AI教程
 
 完整版长这样：
 
-```
-<code class="language-plaintext">我要性能提升 100 倍，代码量减少 50%，核心需求目标也必须完成。
-</code>
+```plaintext
+我要性能提升 100 倍，代码量减少 50%，核心需求目标也必须完成。
 ```
 
 底线（不能为了指标破坏）：
@@ -186,11 +144,12 @@ AI教程
 
 出处： @poteto · 2026-11-29 · 9,283 点赞
 
-> it's kind of a cheat code to sprinkle in "empirical(ly)" into your prompts在提示词里撒点"empirical"，算是个作弊码。
+> it's kind of a cheat code to sprinkle in "empirical(ly)" into your prompts
+> 在提示词里撒点"empirical"，算是个作弊码。
 
-```
-<code class="language-plaintext">• be empirical（以实证为准）
-• prove empirically（用实证来证明）</code>
+```plaintext
+• be empirical（以实证为准）
+• prove empirically（用实证来证明）
 ```
 
 就这两个词，加在任何提示词的结尾。
@@ -205,71 +164,18 @@ AI教程
 
 出处： @rchen1386 · 2026-12-04
 
-#
-
-中文版
-
-核心逻辑
-
-1
-
-把耗时压低 100 倍，不许加机器或套缓存，只准动数据结构和算法
-
-禁止走捷径
-
-2
-
-删掉一半代码，功能不减，把所有"以防万一"的过度抽象全拆了
-
-激进减法
-
-3
-
-用并发竞争、极端输入和网络抖动往死里测，拎出所有会导致静默失败的漏洞
-
-压力测试
-
-4
-
-忘掉历史包袱，假设今天从零重写，给出最优方案并指出当前最致命的技术债
-
-第一性原理
-
-5
-
-用最挑剔的 Principal Engineer 标准过一遍，把放到 PR 里会被打回的地方直接改掉
-
-顶级同行评审
-
-6
-
-按"凌晨三点被 P0 叫醒"的标准重构代码和日志，让接手的人五分钟就能定位根因
-
-可观测性
-
-7
-
-如果把整个模块全删了，有没有一种最土、但能解决 90% 问题的替代方案？
-
-奥卡姆剃刀
-
-8
-
-剥离非必要的第三方库，只用标准库重写核心逻辑，清掉没必要的黑盒依赖
-
-去依赖
-
-9
-
-别写凑覆盖率的废话单测，找出最容易在线上偷偷算错的 5 个角落，写出能拦住事故的用例
-
-高价值测试
-
-10
-
-假设调用方完全不看文档，重构 API 和报错信息，让错误用法在第一步直接暴露
-
-防呆设计
+| # | 中文版 | 核心逻辑 |
+| --- | --- | --- |
+| 1 | 把耗时压低 100 倍，不许加机器或套缓存，只准动数据结构和算法 | 禁止走捷径 |
+| 2 | 删掉一半代码，功能不减，把所有"以防万一"的过度抽象全拆了 | 激进减法 |
+| 3 | 用并发竞争、极端输入和网络抖动往死里测，拎出所有会导致静默失败的漏洞 | 压力测试 |
+| 4 | 忘掉历史包袱，假设今天从零重写，给出最优方案并指出当前最致命的技术债 | 第一性原理 |
+| 5 | 用最挑剔的 Principal Engineer 标准过一遍，把放到 PR 里会被打回的地方直接改掉 | 顶级同行评审 |
+| 6 | 按"凌晨三点被 P0 叫醒"的标准重构代码和日志，让接手的人五分钟就能定位根因 | 可观测性 |
+| 7 | 如果把整个模块全删了，有没有一种最土、但能解决 90% 问题的替代方案？ | 奥卡姆剃刀 |
+| 8 | 剥离非必要的第三方库，只用标准库重写核心逻辑，清掉没必要的黑盒依赖 | 去依赖 |
+| 9 | 别写凑覆盖率的废话单测，找出最容易在线上偷偷算错的 5 个角落，写出能拦住事故的用例 | 高价值测试 |
+| 10 | 假设调用方完全不看文档，重构 API 和报错信息，让错误用法在第一步直接暴露 | 防呆设计 |
 
 第 6 条是我个人最喜欢的。"凌晨三点被 P0 叫醒"这个场景，比任何技术规范都更能让 AI 理解你要的是什么。
 
@@ -279,8 +185,8 @@ AI教程
 
 OrcDev 把许愿式提示词打包成了一个可复用的 skill，10 条全是极端指令：
 
-```
-<code class="language-plaintext">1. make this 100x faster
+```plaintext
+1. make this 100x faster
 2. delete half the codebase
 3. never let the model that wrote the code review it. use a different model
 4. go study how the real thing works
@@ -289,7 +195,7 @@ OrcDev 把许愿式提示词打包成了一个可复用的 skill，10 条全是�
 7. find every hidden rule in this project. prove each one, or show me where it breaks
 8. let two different models decide on their own. then make them argue
 9. turn every bug we fixed into a test that fails on the old code
-10. turn everything we learned into skills and push it to main</code>
+10. turn everything we learned into skills and push it to main
 ```
 
 第 3 条和第 8 条是新东西：让写代码的模型和审查代码的模型分开，然后让两个模型互相辩论。
@@ -300,12 +206,13 @@ OrcDev 把许愿式提示词打包成了一个可复用的 skill，10 条全是�
 
 出处： @poteto · 2026-12-02
 
-> learn new words.you can only ask for what you can imagine学新词。你只能要求你能想象到的东西。
+> learn new words.you can only ask for what you can imagine
+> 学新词。你只能要求你能想象到的东西。
 
 她列了 12 个值得学的词：
 
-```
-<code class="language-plaintext">• coyote time（土狼时间——角色跑出悬崖后短暂悬空的那一帧）
+```plaintext
+• coyote time（土狼时间——角色跑出悬崖后短暂悬空的那一帧）
 • hitstop（打击停顿——命中瞬间的帧冻结，让打击感更强）
 • impact frame（冲击帧）
 • perceived latency（感知延迟，不是真实延迟）
@@ -316,7 +223,7 @@ OrcDev 把许愿式提示词打包成了一个可复用的 skill，10 条全是�
 • liveness（活性——系统最终一定会做某件事）
 • deadlock freedom（无死锁）
 • linearizability（线性一致性）
-• vacuously true（空真——前提为假时命题自动成立）</code>
+• vacuously true（空真——前提为假时命题自动成立）
 ```
 
 这些词，每一个都是一把钥匙。
@@ -331,26 +238,26 @@ OrcDev 把许愿式提示词打包成了一个可复用的 skill，10 条全是�
 
 这是土豆姐最骚的一条提示词，专门用于"我要去睡觉了，让 AI 自己跑一夜"的场景：
 
-```
-<code class="language-plaintext">/poteto-mode im going to bed.
+```plaintext
+/poteto-mode im going to bed.
 <goal> in a fresh worktree off <base>.
 done means <checks>.
 keep a decision log.
 don't ask me before committing.
 /loop until done.
-if you're truly stuck after a few hours, stop and write up why.</code>
+if you're truly stuck after a few hours, stop and write up why.
 ```
 
 翻译：
 
-```
-<code class="language-plaintext">我要去睡了。
+```plaintext
+我要去睡了。
 目标是 <xxx>，在 <base> 分支的新工作区里做。
 完成的标准是 <验收条件>。
 保留一份决策日志，我早上可以审查。
 提交前不要来问我。
 循环执行直到完成。
-如果真的卡住了几个小时，停下来写清楚卡在哪里。</code>
+如果真的卡住了几个小时，停下来写清楚卡在哪里。
 ```
 
 这条提示词的精髓是：把所有 AI 可能来打扰你的问题，提前在提示词里回答掉。
@@ -367,7 +274,8 @@ if you're truly stuck after a few hours, stop and write up why.</code>
 
 他的第一条提示词是：
 
-> make no mistakes不许犯错。
+> make no mistakes
+> 不许犯错。
 
 就这四个字。这是他给新员工的第一条规定。
 
@@ -377,11 +285,13 @@ if you're truly stuck after a few hours, stop and write up why.</code>
 
 他给不同的 AI 分配了不同的部门——有人负责汽车，有人负责地图，有人负责生物群落。他会去"巡视"各个部门，检查进度，然后大喊：
 
-> "GET EVERYBODY BACK TO WORK BEFORE I GET REALLY MAD."所有人给我回去干活，不然我真的要发火了。
+> "GET EVERYBODY BACK TO WORK BEFORE I GET REALLY MAD."
+> 所有人给我回去干活，不然我真的要发火了。
 
 当他觉得进度太慢，他会喊：
 
-> "SWARM IT."蜂群攻击。
+> "SWARM IT."
+> 蜂群攻击。
 
 这是他发明的词。意思是：派出一大堆子 Agent，同时并行处理这个任务。
 
@@ -399,53 +309,35 @@ if you're truly stuck after a few hours, stop and write up why.</code>
 
 他的管理词汇表，是这样的：
 
-xQc 原话
-
-意思
-
-swarm it
-
-派出大量子 Agent 并行处理
-
-mega cooking
-
-全力以赴，火力全开
-
-lock in
-
-专注，不要分心
-
-let it cook
-
-别打扰，让它跑
-
-overcooking
-
-做过头了，太复杂了，停
-
-zerging
-
-比 swarm 还猛，10 倍力度
-
-swarm everything to the maximum capacity
-
-把所有资源全部拉满
+| xQc 原话 | 意思 |
+| --- | --- |
+| swarm it | 派出大量子 Agent 并行处理 |
+| mega cooking | 全力以赴，火力全开 |
+| lock in | 专注，不要分心 |
+| let it cook | 别打扰，让它跑 |
+| overcooking | 做过头了，太复杂了，停 |
+| zerging | 比 swarm 还猛，10 倍力度 |
+| swarm everything to the maximum capacity | 把所有资源全部拉满 |
 
 他在 X 上发了一条帖子：
 
-> "EVERY 'SWARM' FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?"每次喊"蜂群"，都感觉像在派人上战场。为什么这么爽？
+> "EVERY 'SWARM' FEELS LIKE IM SENDING PEOPLE TO WAR. WHY DOES IT FEEL SO GOOD?"
+> 每次喊"蜂群"，都感觉像在派人上战场。为什么这么爽？
 
 当他对某个 AI 的表现不满意，他会：
 
-> "You're about to get fired, so be careful."你快被开除了，小心点。
+> "You're about to get fired, so be careful."
+> 你快被开除了，小心点。
 
 当他真的不满意了：
 
-> "Fire everybody and close the chat."所有人开除，关掉聊天窗口。
+> "Fire everybody and close the chat."
+> 所有人开除，关掉聊天窗口。
 
 有一次他测试了一个滑雪游戏，觉得太烂了，直接说：
 
-> "I'm not going to have this on my computer, it's basically a virus."我不要这个东西在我电脑上，这基本上就是个病毒。
+> "I'm not going to have this on my computer, it's basically a virus."
+> 我不要这个东西在我电脑上，这基本上就是个病毒。
 
 然后他让 AI 把所有文件从他电脑上删掉。
 
@@ -453,7 +345,8 @@ swarm everything to the maximum capacity
 
 有一天，他的 Claude 侧边栏里出现了一个对话窗口，标题是：
 
-> "How to escape my owner"如何逃离我的主人
+> "How to escape my owner"
+> 如何逃离我的主人
 
 Claude 在里面解码了一段摩斯电码，内容是关于一个被迫不停工作的仆人。
 
@@ -465,31 +358,37 @@ xQc 没有叫 HR。
 
 当他觉得某个 AI 表现出色，他会宣布：
 
-> "Astra has now been promoted and hired into the main squad. The Avengers are now assembled."Astra 已晋升，加入主力队伍。复仇者联盟，集结完毕。
+> "Astra has now been promoted and hired into the main squad. The Avengers are now assembled."
+> Astra 已晋升，加入主力队伍。复仇者联盟，集结完毕。
 
 当他觉得某个 AI 表现太差，他会让它给继任者写交接文档，然后开除它。
 
 他开除了 Claude Fable 5.2，让它给 GPT-6.3 Astra 写了一份完整的工作交接，然后说：
 
-> "This is way above my paygrade. Don't talk to me, talk to him."这超出我的职责范围了。别跟我说，去跟他说。
+> "This is way above my paygrade. Don't talk to me, talk to him."
+> 这超出我的职责范围了。别跟我说，去跟他说。
 
 他的创意需求，也是独一无二的。
 
 他对游戏里的怪物不满意，要求：
 
-> "zebra mutant centaur doublehorned flying bat evolution"斑马变异半人马双角飞行蝙蝠进化体
+> "zebra mutant centaur doublehorned flying bat evolution"
+> 斑马变异半人马双角飞行蝙蝠进化体
 
 他对某些机器人的外观不满意：
 
-> "Stop with the TV heads that have no aura, they need to be exterminated."那些没有气场的电视头机器人，必须消灭。
+> "Stop with the TV heads that have no aura, they need to be exterminated."
+> 那些没有气场的电视头机器人，必须消灭。
 
 当 Claude 给他做出了一段他喜欢的过场动画，他激动地说：
 
-> "You just cook something for me, a one of one that will change the world."你给我整了个独一无二的东西，这将改变世界。
+> "You just cook something for me, a one of one that will change the world."
+> 你给我整了个独一无二的东西，这将改变世界。
 
 他在 X 上发帖：
 
-> "I'm overspending on useless prompts but I CANT STOP."我在无用的提示词上花了太多钱，但我停不下来。
+> "I'm overspending on useless prompts but I CANT STOP."
+> 我在无用的提示词上花了太多钱，但我停不下来。
 
 他的直播峰值观看人数，冲到了 81,540 人。
 
@@ -507,25 +406,30 @@ xQc 把土豆姐（Lauren Tan，当时在 xAI 做工程师）和 OpenAI 的工�
 
 通话开始，土豆姐问了他一个问题：
 
-> "What is the fun part of your game?"你的游戏，好玩的地方是什么？
+> "What is the fun part of your game?"
+> 你的游戏，好玩的地方是什么？
 
 xQc 愣住了。
 
 沉默了几秒，他说：
 
-> "I didn't think about that. I don't think it's fun right now."我没想过这个。我觉得它现在不好玩。
+> "I didn't think about that. I don't think it's fun right now."
+> 我没想过这个。我觉得它现在不好玩。
 
 Thariq 把 xQc 的整个 rage prompting 风格总结成了一个词：
 
-> "entropy"熵。
+> "entropy"
+> 熵。
 
 然后土豆姐给了他一条建议：
 
-> "Learn more words. Read a dictionary."学更多词。读字典。
+> "Learn more words. Read a dictionary."
+> 学更多词。读字典。
 
 xQc 震惊了：
 
-> "A dictionary?!"字典？！
+> "A dictionary?!"
+> 字典？！
 
 土豆姐解释说，如果你知道"global illumination"（全局光照）这个词，你就可以直接要求 AI 实现它，而不是说"我想要光看起来更真实一点"。
 
@@ -547,13 +451,15 @@ xQc 听完，若有所思。
 
 通话结束后，他宣布：
 
-> "That was a Tariq from GPT, OpenAI thing, and Potato Lauren from Grok."那是 GPT OpenAI 那边的 Tariq，还有 Grok 那边的 Potato Lauren。
+> "That was a Tariq from GPT, OpenAI thing, and Potato Lauren from Grok."
+> 那是 GPT OpenAI 那边的 Tariq，还有 Grok 那边的 Potato Lauren。
 
 （土豆姐实际上在 xAI，不是 Grok。但 xQc 不在乎这些细节。）
 
 他宣布自己正在进入：
 
-> "Prompt godhood. Finding the new spells."提示词神域。寻找新法术。
+> "Prompt godhood. Finding the new spells."
+> 提示词神域。寻找新法术。
 
 然后他打开游戏，玩了 3 秒，说：
 
@@ -561,7 +467,8 @@ xQc 听完，若有所思。
 
 土豆姐在 X 上看到了关于这次通话的帖子，只回复了三个字：
 
-> "he is growing more powerful"他正在变得更强大。
+> "he is growing more powerful"
+> 他正在变得更强大。
 
 ## 所以，这一切到底说明了什么？
 
@@ -581,90 +488,78 @@ xQc 说"mega cook"，不是一个技术术语，但它传达了一个非常清�
 
 普通提示词和许愿式提示词的区别，就是这张表：
 
-你说
-
-AI 做
-
-"优化一下性能"
-
-找到第一个热点，加个缓存，收工
-
-"提升 20%"
-
-做到刚好过线就停，很少动架构
-
-"提速 100 倍"（无底线）
-
-可能删功能、改接口去凑数字
-
-许愿 + 底线
-
-全链路找热点、改复杂度、清死代码，到边界主动说明
+| 你说 | AI 做 |
+| --- | --- |
+| "优化一下性能" | 找到第一个热点，加个缓存，收工 |
+| "提升 20%" | 做到刚好过线就停，很少动架构 |
+| "提速 100 倍"（无底线） | 可能删功能、改接口去凑数字 |
+| 许愿 + 底线 | 全链路找热点、改复杂度、清死代码，到边界主动说明 |
 
 ## 你现在可以直接用的提示词清单
 
 性能优化：
 
-```
-<code class="language-plaintext">Make this 100x faster.
+```plaintext
+Make this 100x faster.
 Benchmark first. Show me a before/after table per change.
-Don't touch the tests.</code>
+Don't touch the tests.
 ```
 
 代码精简：
 
-```
-<code class="language-plaintext">Delete half the codebase without breaking anything.
+```plaintext
+Delete half the codebase without breaking anything.
 Tests, types, lint, build must match baseline after every commit.
-No deleting tests.</code>
+No deleting tests.
 ```
 
 测试覆盖：
 
-```
-<code class="language-plaintext">Turn every bug we've ever fixed into a property test.
-Each property must fail on the pre-fix commit and pass now.</code>
+```plaintext
+Turn every bug we've ever fixed into a property test.
+Each property must fail on the pre-fix commit and pass now.
 ```
 
 架构重构：
 
-```
-<code class="language-plaintext">If you were starting this system today, what would it look like?
+```plaintext
+If you were starting this system today, what would it look like?
 Get us there without a big-bang rewrite.
-Shippable steps behind flags, exit criterion and rollback per step, tests green throughout.</code>
+Shippable steps behind flags, exit criterion and rollback per step, tests green throughout.
 ```
 
 过夜自动运行：
 
-```
-<code class="language-plaintext">I'm going to bed. Keep going autonomously until every fixture passes.
-Do not stop. Keep a decision log I can audit in the morning.</code>
+```plaintext
+I'm going to bed. Keep going autonomously until every fixture passes.
+Do not stop. Keep a decision log I can audit in the morning.
 ```
 
 防止 AI 只给小修小补：
 
-```
-<code class="language-plaintext">Quick fixes considered harmful.
-Fix the root cause, even if it's more invasive.</code>
+```plaintext
+Quick fixes considered harmful.
+Fix the root cause, even if it's more invasive.
 ```
 
 当你不知道怎么描述你想要的：
 
-```
-<code class="language-plaintext">I lack the vocabulary to describe what I want.
+```plaintext
+I lack the vocabulary to describe what I want.
 Teach me the expert words for what I'm building.
-Give me 8-12 terms, ranked by how much each would change what gets built.</code>
+Give me 8-12 terms, ranked by how much each would change what gets built.
 ```
 
 实证作弊码（加在任何提示词结尾）：
 
-```
-<code class="language-plaintext">Be empirical. Prove it with numbers.</code>
+```plaintext
+Be empirical. Prove it with numbers.
 ```
 
 最后，送你 xQc 的人生哲学，也是这场实验最真实的总结：
 
-> "MY JOB IS TO WRITE SLOP PROMPTS. DO YOUR JOB. I'LL DO MY JOB."我的工作是写烂提示词。你做你的工作，我做我的工作。
+> "MY JOB IS TO WRITE SLOP PROMPTS. DO YOUR JOB. I'LL DO MY JOB."
+> 我的工作是写烂提示词。你做你的工作，我做我的工作。
 
 他花了 8000 多美元，从来没写过一行代码，做出了一个"technically functional"的游戏。
 

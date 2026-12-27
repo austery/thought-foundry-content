@@ -30,45 +30,11 @@ draft: true
 status: evergreen
 ---
 
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI也要做绩效考核？这个框架给智能体安排了HR、PIP和末位淘汰
-
-论文学习
-
-·
-
-2026年4月29日
-
-·
-
-1261 次阅读
-
-·
-
-约 25 分钟
-
 最近读到一篇很有意思的论文，来自华为诺亚方舟实验室、UCL和利物浦大学的团队，发布于2026年4月。
 
 论文标题叫《From Skills to Talent》，核心想法用一句话概括：把多智能体系统，真正当成一家公司来管理。
 
-> https://arxiv.org/pdf/2604.22446
+> [https://arxiv.org/pdf/2604.22446](https://arxiv.org/pdf/2604.22446)
 
 ## 先说清楚背景：现在的AI智能体系统，问题出在哪
 
@@ -118,6 +84,8 @@ OMC（OneManCompany） 是他们基于上述思路开发的开源框架。
 
 名字有点反直觉，"一人公司"，但意思是：你一个人作为CEO，管理一整支AI员工队伍。
 
+![CleanShot 2026-04-29 at 23.30.34@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/46bfd7d8ff4fdf55-cleanshot-2026-04-29-at-23.30.34-2x.webp)
+
 系统启动时，有一支创始团队（Founding Team），四个默认员工：
 
 HR（人力资源经理）：负责招募、评估、管理员工生命周期
@@ -164,47 +132,14 @@ Container（容器），是运行环境，目前支持三种：LangGraph、Claud
 
 Container通过六个类型化组织接口与平台交互，这六个接口的设计，论文明确类比了操作系统内核的六大子系统：
 
-组织接口
-
-职责
-
-对应OS子系统
-
-Execution（执行）
-
-把任务发给后端，返回结果
-
-进程管理
-
-Task（任务队列）
-
-每个员工的任务队列，互斥执行
-
-进程调度
-
-Event（事件总线）
-
-发布/订阅式的组织事件通信
-
-IPC进程间通信
-
-Storage（存储）
-
-持久化记忆，短期和中期状态
-
-文件系统
-
-Context（上下文）
-
-组装执行提示词，整合角色、原则、记忆
-
-内存管理
-
-Lifecycle（生命周期）
-
-执行前后的钩子，验证、护栏、自我改进
-
-安全与审计
+| 组织接口 | 职责 | 对应OS子系统 |
+| --- | --- | --- |
+| Execution（执行） | 把任务发给后端，返回结果 | 进程管理 |
+| Task（任务队列） | 每个员工的任务队列，互斥执行 | 进程调度 |
+| Event（事件总线） | 发布/订阅式的组织事件通信 | IPC进程间通信 |
+| Storage（存储） | 持久化记忆，短期和中期状态 | 文件系统 |
+| Context（上下文） | 组装执行提示词，整合角色、原则、记忆 | 内存管理 |
+| Lifecycle（生命周期） | 执行前后的钩子，验证、护栏、自我改进 | 安全与审计 |
 
 这个设计带来三个好处：
 
@@ -266,6 +201,8 @@ CEO不是全自动的，系统会给CEO呈现一个排名候选列表，CEO做�
 
 ### E2R 的三个阶段
 
+![CleanShot 2026-04-29 at 23.35.36@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/d63ddc0e5bed038f-cleanshot-2026-04-29-at-23.35.36-2x.png)
+
 Stage 1：Explore（探索，策略选择和任务树展开）
 
 负责决定"怎么拆解当前任务，分配给谁"。
@@ -305,6 +242,8 @@ Stage 3：Review（复盘，质量信号向上传播）
 系统支持五种动作类型：分解（Adecompose）、分配（Aassign）、招募（Arecruit）、审查（Areview）、迭代（Aiterate）。
 
 ### 有限状态机：每个任务节点的生命周期
+
+![CleanShot 2026-04-29 at 23.37.39@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/511dff634cb84f7b-cleanshot-2026-04-29-at-23.37.39-2x.png)
 
 每个任务节点有9个状态：
 
@@ -438,85 +377,17 @@ PIP期间再次不合格，触发自动离职：Container被注销，工位释�
 
 每个任务提供需求文档（PRD，Product Requirement Document），配套详细测试计划和可执行评估脚本，端到端评估智能体解读需求、分解任务、实现方案、满足功能约束的能力。
 
-类型
-
-方法
-
-成功率（%）
-
-成本（$）
-
-单智能体
-
-GPT-5.2
-
-62.49
-
-—
-
-单智能体
-
-Claude-4.5
-
-69.19
-
-—
-
-单智能体
-
-Gemini-3-Pro
-
-22.76
-
-—
-
-单智能体
-
-Qwen3-Coder
-
-43.84
-
-—
-
-单智能体
-
-DeepSeek-V3.2
-
-40.11
-
-—
-
-商业工具
-
-CodeX
-
-62.09
-
-—
-
-商业工具
-
-Claude Code
-
-56.65
-
-—
-
-商业工具
-
-Gemini CLI
-
-11.29
-
-—
-
-多智能体
-
-OMC（Claude Code Sonnet 4.6 + Gemini 3.1 Flash Lite Preview）
-
-84.67（+15.48）
-
-345.59
+| 类型 | 方法 | 成功率（%） | 成本（$） |
+| --- | --- | --- | --- |
+| 单智能体 | GPT-5.2 | 62.49 | — |
+| 单智能体 | Claude-4.5 | 69.19 | — |
+| 单智能体 | Gemini-3-Pro | 22.76 | — |
+| 单智能体 | Qwen3-Coder | 43.84 | — |
+| 单智能体 | DeepSeek-V3.2 | 40.11 | — |
+| 商业工具 | CodeX | 62.09 | — |
+| 商业工具 | Claude Code | 56.65 | — |
+| 商业工具 | Gemini CLI | 11.29 | — |
+| 多智能体 | OMC（Claude Code Sonnet 4.6 + Gemini 3.1 Flash Lite Preview） | 84.67（+15.48） | 345.59 |
 
 OMC的团队配置是：一个基于LangGraph的Gemini 2.1 Flash Lite Preview创始智能体，加上从Talent Market招募的三个专家：软件工程师（Claude Code + superpowers插件）、软件架构师（Claude Code，来自agency-agents项目）、代码审查员（同上）。
 
@@ -538,6 +409,8 @@ OMC因此引入了自适应调度模式，CEO可以根据任务复杂度选择�
 
 ### 案例一：内容生成
 
+![CleanShot 2026-04-29 at 23.49.16@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2856535a8fd9b51f-cleanshot-2026-04-29-at-23.49.16-2x.webp)
+
 CEO一句话指令：组建搜索写作团队，生成过去一周GitHub上最热门AI Agent仓库的周报，并发邮件给我，所有仓库必须是真实的。
 
 EA把任务拆成两个顺序阶段，HR查询Talent Market，经CEO批准后，招募了一个研究员（GPT-4o）和一个写手（Claude Sonnet 4）。
@@ -549,6 +422,8 @@ COO构建动态任务树，研究员收集真实GitHub仓库链接和摘要，�
 论文团队人工验证了报告里所有仓库链接和Star数，全部真实准确。
 
 ### 案例二：游戏开发
+
+![CleanShot 2026-04-29 at 23.50.18@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/6abd7422c73c12f4-cleanshot-2026-04-29-at-23.50.18-2x.webp)
 
 CEO指令：开发一个画面精良的街机格斗网页游戏，有流畅动画和精美UI。
 
@@ -566,6 +441,8 @@ CEO指令：开发一个画面精良的街机格斗网页游戏，有流畅动�
 
 ### 案例三：有声书制作
 
+![CleanShot 2026-04-29 at 23.51.22@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/2a7396674bd6d37d-cleanshot-2026-04-29-at-23.51.22-2x.webp)
+
 > 有声书案例的团队组建、智能体档案、输出文档和成本明细。约156万token，总花费1.57美元。
 
 CEO指令：把《浴血黑帮》第一、二集改编成动物角色版有声书（Tommy是狼，Arthur是熊），保留原始剧情和标志性对白，每集生成8个场景插图配英文旁白，最终合成带背景音乐的视频。
@@ -577,6 +454,8 @@ CEO指令：把《浴血黑帮》第一、二集改编成动物角色版有声�
 总花费1.57美元。
 
 ### 案例四：学术调研
+
+![CleanShot 2026-04-29 at 23.52.25@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/ca7c964e12dc9d21-cleanshot-2026-04-29-at-23.52.25-2x.webp)
 
 > OMC研究团队自动生成的思维导图，覆盖六个主题（基础、基于模型的强化学习、视频/生成模型、语言条件世界模型、Sim-to-Real迁移、前沿架构），约70个节点，引用35篇以上2021-2026年的论文。
 
@@ -600,41 +479,17 @@ Phase 2产出论文纳入协议、931行文献综述框架，以及三个基于P
 
 三个研究想法：
 
-想法
-
-针对的问题
-
-目标会议
-
-核心技术
-
-HiTeWM（分层时序世界模型）
-
-15步以上的累积预测误差
-
-NeurIPS / ICLR
-
-双层架构（50Hz快模型 + 2Hz慢模型），不确定性门控重接地
-
-PhysWM（物理约束潜在世界模型）
-
-视频世界模型中的物理不合理性
-
-ICML / CoRL
-
-可微物理约束注入潜在动态函数
-
-MAWM（元自适应世界模型）
-
-Sim-to-real领域偏移 + 过度自信幻觉
-
-CoRL / ICLR
-
-跨仿真域元学习 + 保形预测校准不确定性
+| 想法 | 针对的问题 | 目标会议 | 核心技术 |
+| --- | --- | --- | --- |
+| HiTeWM（分层时序世界模型） | 15步以上的累积预测误差 | NeurIPS / ICLR | 双层架构（50Hz快模型 + 2Hz慢模型），不确定性门控重接地 |
+| PhysWM（物理约束潜在世界模型） | 视频世界模型中的物理不合理性 | ICML / CoRL | 可微物理约束注入潜在动态函数 |
+| MAWM（元自适应世界模型） | Sim-to-real领域偏移 + 过度自信幻觉 | CoRL / ICLR | 跨仿真域元学习 + 保形预测校准不确定性 |
 
 论文作者人工验证了输出质量：所有引用论文都是真实的，失败模式分类结构合理，第三个想法（MAWM）被评价为"有真实新颖性"。
 
 ## 和其他系统的对比
+
+![CleanShot 2026-04-29 at 23.53.53@2x.png](https://blog.qiaomu.ai/api/images/image/2026/04/3fd432db2ce816a0-cleanshot-2026-04-29-at-23.53.53-2x.webp)
 
 从表可以看出三个结构性差距：
 
@@ -686,14 +541,8 @@ OMC的赌注是：这个解耦对AI系统同样成立。
 
 四个案例研究用的是完全不同的模型组合（GPT-4o、Claude Sonnet 4、Gemini 2.5、Gemini 3.1 Pro、自托管智能体），覆盖内容生成、游戏开发、多媒体制作、学术研究四个领域，没有一个需要修改框架本身。
 
-项目主页：one-man-company.com
+项目主页：[one-man-company.com](https://one-man-company.com/)
 
-代码开源: 1mancompany.github.io/OneManCompany
+代码开源: [1mancompany.github.io/OneManCompany](http://1mancompany.github.io/OneManCompany)
 
-Talent Market: one-man-company.com/market
-
-© 2026
-
-·
-
-向阳乔木
+Talent Market: [one-man-company.com/market](https://one-man-company.com/market)

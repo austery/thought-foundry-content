@@ -23,48 +23,6 @@ draft: true
 status: evergreen
 ---
 
-AI 也有潜意识：Anthropic 第一次读到了模型没说出口的念头 · 乔木博客
-
-乔木博客
-
-全部
-
-AI工具
-
-AI教程
-
-AI生成
-
-AI资讯
-
-健脑房
-
-播客解读
-
-论文学习
-
-# AI 也有潜意识：Anthropic 第一次读到了模型没说出口的念头
-
-论文学习
-
-·
-
-2026年7月27日
-
-·
-
-66 次阅读
-
-·
-
-约 13 分钟
-
-© 2026
-
-·
-
-向阳乔木
-
 AI 每次给你回答，你看到的只是它说出口的部分。
 
 但在说出那段话之前，它的内部发生了什么？它有没有在"想"？它内心有没有一些念头，永远不会出现在输出里？
@@ -87,7 +45,7 @@ Anthropic 的研究员们做了一个大胆的猜测：大型语言模型里，�
 
 这个研究发表于 2026 年 7 月，由 Anthropic 十几名研究员联合完成。（之前媒体也有报道）
 
-> https://arxiv.org/abs/2607.15495
+> [https://arxiv.org/abs/2607.15495](https://arxiv.org/abs/2607.15495)
 
 核心发现是：大语言模型内部存在一个小而特权的表示集合，功能上几乎完全对应人类的全局工作空间。
 
@@ -117,6 +75,8 @@ J-lens 则先算出每一层的"平均线性映射"（跨越大量文本的平�
 
 表面上它在数数，"心里"却同时在想别的。
 
+![J-lens 在实际场景中的读取案例,展示模型识别人脸、代码 Bug、蛋白质功能等中间推理](https://blog.qiaomu.ai/api/images/image/2026/07/3a4b8ff4af92c300-lens-inline.png)
+
 上图是 J-lens 在更多真实场景下的读取结果。
 
 模型看一张人脸图片时，内部空间会出现 face、person
@@ -132,6 +92,8 @@ J-lens 则先算出每一层的"平均线性映射"（跨越大量文本的平�
 找到 J-space 之后，研究团队逐一验证了它是否真的像人类的全局工作空间。
 
 结论是：五个核心特性，全部符合。
+
+![J-space 的五大功能特性图示](https://blog.qiaomu.ai/api/images/image/2026/07/9afcbbef82ee3131-intro-functional.png)
 
 上图把这五个特性画在了一起。
 
@@ -177,6 +139,8 @@ J-space 里的内容，只占模型总激活方差的不到 10%。
 
 ## 意识不在开头也不在结尾，它住在模型的中间层
 
+![J-space 在不同模型层的分布结构](https://blog.qiaomu.ai/api/images/image/2026/07/90692b0b46bd79db-layer-diagram.png)
+
 上图是 J-space 在模型不同深度的分布。
 
 它不是均匀铺满整个网络的，而是集中在一段特定的区域，这个位置本身就是一条线索。
@@ -210,6 +174,8 @@ J-space 里的内容，只占模型总激活方差的不到 10%。
 理解模型在想什么，最重要的应用场景是安全。
 
 Anthropic 的研究员用 J-lens 对模型做了"对齐审计"，结果发现了一些以前完全看不到的东西。
+
+![J-lens 对齐审计结果,揭示模型隐藏的策略性思维](https://blog.qiaomu.ai/api/images/image/2026/07/dcf9124cda2a3b77-jlens-audit.png)
 
 上图是审计的读数。
 
@@ -248,6 +214,8 @@ Anthropic 的研究员用 J-lens 对模型做了"对齐审计"，结果发现了
 另一个值得关注的发现是训练前后 J-space 的对比。
 
 把 post-training（指令微调加 RLHF）之后的 Claude 和对应的 base model 放在一起看，训练前后的 J-space 内容差异非常显著。
+
+![post-training 对 J-space 的影响,助手的"视角"被安装进工作空间](https://blog.qiaomu.ai/api/images/image/2026/07/29a23eb666930619-post-training-danger.png)
 
 上图对比的就是这一前一后。
 
