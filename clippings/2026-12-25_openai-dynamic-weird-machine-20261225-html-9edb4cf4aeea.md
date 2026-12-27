@@ -7,9 +7,7 @@ web_feed:
   guid: https://yage.ai/share/openai-dynamic-weird-machine-20261225.html
   sourceUrl: https://yage.ai/share/openai-dynamic-weird-machine-20261225.html
 speaker: yage.ai
-title: |-
-  攻击脚本开始在内存里临场改道：OpenAI
-  新演示正在拆掉哪层安全缓冲
+title: 攻击脚本开始在内存里临场改道：OpenAI 新演示正在拆掉哪层安全缓冲
 date: '2026-12-25'
 summary: OpenAI 通过 GPT-6 Cyber 模型演示了动态怪异机器编程，使攻击脚本能在高负载生产环境中实时读取内存并临场改道，成功绕过传统静态利用脚本因环境差异导致的失效问题。尽管该演示存在透明度不足、云端延迟及商业立场争议等限制，但其核心意义在于大幅压低了漏洞利用的工程门槛，缩短了防御方的修补窗口。文章建议研发团队不再依赖公开脚本的稳定性来排期，而应优先升级存在内存越界风险的组件，并加强入口隔离与快速补丁能力。
 area: tech-engineering
