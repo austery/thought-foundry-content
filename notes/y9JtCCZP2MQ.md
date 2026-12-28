@@ -11,8 +11,8 @@ tags:
   - brain-rot
   - developer-experience
   - tooling-analysis
-title: <clear Chinese title grounded in the source>
-summary: <concise Chinese summary preserving attribution and uncertainty>
+title: 'AI Engineer Code Summit 最后一天：软件工厂、反劣质代码与人的判断力'
+summary: '2026 年 AI Engineer Code Summit 最后一天的演讲合集。Warp 的 Zach Lloyd 主张建可度量、持续改进的软件工厂，Armin Ronacher 认为不如多建工坊，HumanLayer 的 Dex Horthy 呼吁抵制劣质内容，强调 AI 无法取代人的判断力。Google DeepMind 的 Melvin Johnson 介绍了 Gemini 4 的后训练和当天发布的 Hydrogen。'
 insight: ''
 draft: true
 series: ''
