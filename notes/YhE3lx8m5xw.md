@@ -9,7 +9,7 @@ tags:
   - historical-narrative
   - political-legitimacy
   - anti-japanese-war
-title: 文章质疑中国官方将抗战胜利叙事政治化，认为其通过篡改历史、边缘化国民政府与美国贡献，将抗战胜利转化为政权合法性的政治工具。
+title: '抗战胜利叙事如何被改编成为权力加冕的政治仪式'
 summary: 文章指出中国官方通过“七二一方针”等叙事重构历史，系统性模糊国民政府与盟国在抗战中的决定性作用，并将抗战胜利纪念日转化为巩固现政权合法性的政治仪式。
 insight: ''
 draft: true

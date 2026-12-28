@@ -11,7 +11,7 @@ tags:
   - model-distillation
   - workflow-automation
   - open-source-ai
-title: 讨论 Skydive 等 AI 智能体在自动化操作中的表现，提出“大型白领/蓝领数采中心”概念，主张利用开源模型守住智能基线，通过蒸馏专家经验重构业务流程
+title: 'AI 上限看 Astra 6.3，干活的基线靠国产开源模型'
 summary: 文章通过 Skydive 等 AI 智能体案例，探讨 AI 在自动化操作中的能力与局限。提出“大型白领/蓝领数采中心”概念，建议利用开源模型和端侧算力，通过录制和蒸馏专家经验（如大厨、白领工作流）来重构 SOP 和业务流程，主张让美国模型提供上限，中国模型守住基线。
 insight: ''
 draft: true

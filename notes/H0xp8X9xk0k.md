@@ -9,7 +9,7 @@ tags:
   - corporate-governance
   - political-system
   - economic-downturn
-title: 文章论述中国企业家成为高危职业，引用《经济学人》报道及吴晓波观点，指出留置制度与失信黑名单加剧企业困境，导致企业家自杀、逃离或躺平。
+title: '中国企业老板成高危职业：留置、失信黑名单与经济下行'
 summary: 文章认为中国经济下行与制度困境使企业家成为高危职业。引用《经济学人》及吴晓波观点，指出留置制度与失信黑名单加剧企业困境，导致企业家自杀、逃离或躺平。
 insight: ''
 draft: true

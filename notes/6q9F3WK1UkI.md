@@ -11,7 +11,7 @@ tags:
   - law-enforcement
   - artificial-intelligence
   - civil-rights
-title: 《纽约时报》头条新闻：Medicaid新规引发医疗系统担忧、赫格塞思弹劾案搁置、ICE涉枪特工调查与Anthropic筹备IPO
+title: 'Medicaid 新规将至，全美医院应对；赫格塞思弹劾案搁置'
 summary: 本期要闻报道了Medicaid工作新规即将生效引发全美医院应对潜在冲击；众议院共和党人搁置对国防部长赫格塞思的弹劾；《时报》披露缅因州枪击案涉事ICE新手特工的背景调查问题；Anthropic公布可能创纪录的IPO细节；以及马丁·路德·金《我有一个梦想》手写演说草稿重现并将展出拍卖。
 insight: ''
 draft: true

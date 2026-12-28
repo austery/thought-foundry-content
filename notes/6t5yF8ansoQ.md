@@ -10,7 +10,7 @@ tags:
   - startup-growth
   - acquisitions
   - corporate-culture
-title: 'Bending Spoons CEO Luca Ferrari: From $40k to $1B via Acquisitions'
+title: 'Bending Spoons CEO：4 万美元起步，靠收购做到 10 亿美元营收'
 summary: Bending Spoons CEO Luca Ferrari discusses the company's strategy of acquiring and revitalizing "zombie apps," growing from a $40,000 seed to $1 billion in revenue. He explains the rationale behind buying product-market fit, the company's high-performance culture, and its competitive advantages over traditional private equity in the tech sector.
 insight: ''
 draft: true

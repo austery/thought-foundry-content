@@ -11,7 +11,7 @@ tags:
   - gut-health
   - investment-strategy
   - ai-decision-making
-title: 习惯、身份、健康与商业决策：2024年知识项目精选回顾
+title: '习惯、说服力、健康与企业扭亏：Knowledge Project 年终精选'
 summary: 本文汇编了James Clear、Jon McNeill、Giulia Enders博士、Morgan Housel及Tobi Lütke等人的观点，涵盖通过微习惯重塑身份认同、利用速度建立商业优势、改善肠道健康、极简投资策略以及利用AI辅助决策等核心主题。
 insight: ''
 draft: true

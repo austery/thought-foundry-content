@@ -10,7 +10,7 @@ tags:
   - multimodal-ai
   - world-model
   - model-deployment
-title: Google生成式模型团队访谈：NanoBanana 2 light与Gemini Omni Flash发布及FDE机制探讨
+title: 'Google DeepMind 谈 Nano Banana 2 light 与视频生成'
 summary: 访谈回顾了团队推出的NanoBanana 2 light与Gemini Omni Flash API，探讨了多模态感知、世界模型以及前向部署工程师（FDE）连接下游实际需求与模型改进的作用。
 insight: ''
 draft: true

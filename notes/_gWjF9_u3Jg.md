@@ -10,7 +10,7 @@ tags:
   - cultural-suppression
   - psychological-analysis
   - social-commentary
-title: 文章借“关公战秦琼”与“围剿圣诞老人”事件，批评中国当局对西方节日的打压，将其解读为政权极度虚弱与“边缘型人格障碍”的表现，并建议普通人保持清醒、保护家庭与身心健康。
+title: '围剿圣诞老人：一场“关公战秦琼”式的荒诞战役'
 summary: 文章批评中国当局围剿圣诞节等西方节日，将其解读为政权极度虚弱与“边缘型人格障碍”的表现，并建议普通人保持清醒、保护家庭与身心健康。
 insight: ''
 draft: true

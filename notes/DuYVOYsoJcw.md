@@ -10,7 +10,7 @@ tags:
   - workflow-automation
   - edge-computing
   - agent-architecture
-title: Innovaccer CTO Ankit Maheshwari 谈基于 OpenClaw 与 Mac Mini 构建个人 AI 幕僚长系统
+title: 'Innovaccer CTO 用 OpenClaw 搭建个人 AI 幕僚长'
 summary: Innovaccer CTO Ankit Maheshwari 分享了他如何在 Mac Mini 上持续运行并演进名为 Jarvis 的 OpenClaw 智能体系统。该系统通过单一微调 Orchestrator 与专项子 Agent 架构，处理简历筛选、报销与差旅审批、外卖自动下单、智能电话催办与预订，以及逆向工程控制智能家居，并正探索端侧开源小模型以降低运行成本。
 insight: ''
 draft: true
