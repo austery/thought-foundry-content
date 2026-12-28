@@ -6,734 +6,1301 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=PurFyLK-zlk
 speaker: The Ezra Klein Show
 tags:
-  - hyper-politics
-  - deinstitutionalization
-  - short-termism
-  - political-literacy
-  - mass-politics
-title: 超政治时代的质感与去机构化参与：狂热节奏、短视主义与政治素养的觉醒
-summary: 文章探讨了“超政治”（hyperpolitics）这一核心概念，描述了当代政治活动在高度政治化与机构化程度脱节的时代特征。核心观点包括政治活动缺乏持久的后果、短视主义的盛行，以及大众政治素养的提升。文章通过历史对比，将当前政治形态定位为一种缺乏机构支撑的、狂热而短暂的混合体，并提出了超越线上极化的制度构建需求。
+  - hyperpolitics
+  - political-institutionalization
+  - digital-politics
+  - political-ineffectiveness
+title: 超政治：去制度化时代的狂热与无力
+summary: 历史学家Anton Jaeger提出“超政治”概念，描述西方政治活动激增但制度化力量衰退的现象。这种缺乏制度约束的政治表现为短期主义、注意力驱动和意识形态弥散，导致政策后果微弱及民众无力感。
 insight: ''
 draft: true
 series: ''
-category: culture-history
+category: politics-society
 area: society-thinking
 project: []
-people: []
-companies_orgs: []
-products_models: []
+people:
+  - Anton Jaeger
+  - Donald Trump
+  - Elon Musk
+  - AOC
+companies_orgs:
+  - DSA
+  - Heritage Foundation
+  - Project 2025
+  - ICE
+products_models:
+  - 'Hyperpolitics: 没有政治后果的极端政治化'
+  - Truth Social
+  - DOGE
 media_books:
-  - the-prophet-trilogy
-  - cheese
-  - a-few-months-in-my-life
+  - The Prophet
+  - Cheese
+  - Some Months From My Life
+  - Extension of the Domain of Struggle
+  - Serotonin
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: Anton Jaeger, welcome to the show.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: AOC
+    role: guest
+    evidence: I have a local city councilman that has this saying, woke one was crazy.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '5'
+    name: Anton Jaeger
+    role: guest
+    evidence: Thank you. Thank you for having me.
+    source: inferred
+  - part: 2
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '2'
+    name: Ezra Klein
+    role: host
+    evidence: I wrote a book on polarization a couple of years back
+    source: inferred
+  - part: 2
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '4'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '5'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 2
+    label: '6'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '1'
+    name: null
+    role: guest
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '2'
+    name: Ezra Klein
+    role: host
+    evidence: So also, final question. What are three books you'd recommend to the audience?
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/5 -->
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Ezra Klein (Host): "Anton Jaeger, welcome to the show."
+> - Part 1 Speaker 2 → AOC (Guest): "I have a local city councilman that has this saying, woke one was crazy."
+> - Part 1 Speaker 5 → Anton Jaeger (Guest): "Thank you. Thank you for having me."
+> - Part 2 Speaker 1 → Guest
+> - Part 2 Speaker 2 → Ezra Klein (Host): "I wrote a book on polarization a couple of years back"
+> - Part 3 Speaker 1 → Guest
+> - Part 3 Speaker 2 → Ezra Klein (Host): "So also, final question. What are three books you'd recommend to the audience?"
 
-### 政治时代的质感与“超政治”的兴起
+<!-- chunk 1/3 -->
 
-**埃兹拉·克莱因**：描述一个政治时代的大体形态、质感与节奏，是最困难的事情之一。我们总在谈论各种具体的现象：我们会谈论“觉醒文化”（wokeness），谈论“所有警察都是混蛋”（ACAB），谈论“觉醒派简直不可理喻”；我们也会谈论特朗普主义，谈论“我承蒙上帝拯救，必将让美国再次伟大”。但要真正触及这一切赖以发生的宏观总体形式，却是极其困难的。最近有一个逐渐流行开来、我也在周围频繁听到的概念，那就是“过度政治化”（hyper-politicization）。
+**[Ezra Klein]**: 最难做的事情之一，就是描述一个政治时代的整体形态、质感和节奏。我们会聊到“觉醒文化”。
 
-“超政治”（Hyperpolitics）是安东·耶格尔（Anton Jäger）提出的一个核心概念。耶格尔是一位历史学家，也是《纽约时报》观点版的特约撰稿人。他同时还是《超政治：没有政治后果的极端政治化》（Hyper-Politics: Extreme Politicization Without Political Consequences）一书的作者。他在书中所描述的，正是这样一个政治无处不在的时代：政治观点与政治立场的狂热度和激烈程度异乎寻常地高涨，社会情绪从一端剧烈地摆动到另一端；但与此同时，这些政治诉求并未稳固地附着在政治机构和组织结构之上。因此，这些声势浩大、动员极度密集的时期，似乎并未产生任何持久的政治后果。我认为，这是一种非常深刻的视角，有助于我们洞察所有人切身感受到的政治现状背后的深层逻辑。现在他来到了我们的节目中。安东·耶格尔，欢迎来到本期节目。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: One of the hardest things to do is describe the overall shape, texture, rhythm of a political era. We'll talk about wokeness. All cops are bastards. Woke one was crazy. We'll talk about Trumpism. I was saved by God to make America great again. But getting at the overall form in which they all take place is really, really difficult. One idea for this that has taken off a bit recently that have been hearing a lot around me is hyper-politicization.
-
-Hyper-politics is a concept from Anton Jäger. He's a historian and contributing writer at New York Times' opinion. And he's also the author of this book, "Hyper-Politics, Extreme Politicization Without Political Consequences." And what he's describing is an era in which politics feels like it is everywhere. The intensity of political opinion and commitment is really, really, really high, that things are swinging wildly from one side to the other. But things are not securely attached to political institutions and structures. And so these powerful periods of intense mobilization don't seem to have lasting consequence. I think it's a really interesting way of trying to get at what is happening behind what we're all feeling. He joins me now. Anton Jäger, welcome to the show.
-
-</details>
-
-**安东·耶格尔**：谢谢你。非常感谢你的邀请。
-
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: Thank you. Thank you for having me.
+**[Ezra Klein]**: One of the hardest things to do is describe the overall shape, texture, rhythm of a political era. We'll talk about wokeness.
 
 </details>
 
-**埃兹拉·克莱因**：那我们就从最基础的地方开始谈起吧：究竟什么是“超政治”（hyperpolitics）？
+**[AOC]**: “觉醒”那一套太疯狂了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: So let's just begin at the beginning. What is hyperpolitics?
-
-</details>
-
-**安东·耶格尔**：“超政治”是一个用来描述西方政治文化变迁的概念。在这一变迁中，我们在各种指标上都看到了政治活动的显著上升，无论是选民投票、抗议示威，抑或是政治暴力。
-
-但这种政治活动的剧烈增长，并没有伴随机构和组织力量的相应增强。如果你审视工会成员数量、政党党员人数或其他公民社会组织的指标，会发现它们要么停滞不前，要么在持续衰退。我认为，这种情况在整个20世纪甚至19世纪都找不到真正贴切的历史先例。正是出于这个原因，我引入了这一概念，以试图理解这个全新且令人困惑的当下政治现实。
-
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: Hyperpolitics is a concept that describes a change in political culture in the West, in which we see an increase in political activity on a variety of metrics, whether it's voting, protest, but also political violence.
-
-But that increase in political activity is not matched by an increasing institutional strength. So if you look at the indices of union membership, party membership, or other civil society organizations, those have stagnated or have continued to decline. And that is a situation, I think, which doesn't really have a proper precedent across the 20th century, maybe also not the 19th. And for that reason, I introduced the concept to make sense of a new, confusing political present.
+**[AOC]**: Woke one was crazy.
 
 </details>
 
-### 去机构化的参与与政治形态的历史演变
+**[Speaker 3]**: “觉醒”那一套太疯狂了。
 
-**埃兹拉·克莱因**：所以你所描述的这种现状是：人们在很多时候感受到了更强烈的政治性，在某些情况下也确实参与了更多的政治行为——比如出现了像“黑人的命也是命”（Black Lives Matter）这样规模宏大的大规模抗议；但在政治现实层面，却呈现出一种“去机构化”（deinstitutionalized）的特征。人们不再像过去那样从属于政党，工会和公民社会组织也在不断衰落。因此，他们在公民层面和组织机构层面上是脱节的。这是一种在缺乏机构成员身份的情况下爆发政治活动的独特混合体。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: So you're describing a situation in which people and moments feel more political in some cases. In some cases they're doing more political things. You have huge mass protests like in Black Lives Matter, but there is a deinstitutionalized reality to politics. They're not parts of parties in the way they once were, union, civic organizations are in decline. And so they're not civically or institutionally attached. It's this kind of mixture of political activity absent institutional membership.
+**[Speaker 3]**: Woke one was crazy.
 
 </details>
 
-**安东·耶格尔**：没错，正是这样。当然，我所讲述的是一个历史性的脉络，它建立在历史对比的基础之上。如果以我所说的“政治化程度”（politicization）和“机构化程度”（institutionalization）这两个维度为坐标轴，你也可以清晰地梳理出政治形态演进的编年史。
+**[Ezra Klein]**: 我们会聊到特朗普主义。
 
-在20世纪，我将其概括为“大众政治”（mass politics）时期。那时的政治化程度可以非常高——尤其是在20世纪20年代和30年代——但同时它的机构化程度也极高。在那个时代，积极参与政治往往意味着你置身于某个组织机构之中。
+<details><summary>Original English</summary>
 
-与此相对照的是20世纪90年代至2000年代的“后政治”（post-politics）时期，正如学者们所定义的那样，这两个维度的指标当时都出现了衰退，呈现出低机构化与低政治化的双重低迷特征。
-
-而我们今天所目睹的，确实呈现出一种奇特的“剪刀差”形态：一方面，大量的政治活动变得更加容易发起，人们也感到更有必要去践行政治；但另一方面，它完全缺乏坚实的机构化形态，因此给人一种极其短暂、缺乏连贯性的感觉。正如我的论断：这也意味着它无法像过去那样转化为切实而持久的政策后果。
-
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: That's right. Yes. And of course the story I'm telling is a historical one, and it comes with contrast. So if you're using these two axes, politicization, as I call it, and institutionalization, you can get a certain chronology of political forms as well.
-
-So I talk about the mass politics of the 20th century, which could be highly politicized, particularly, let's say, the 1920s and the 1930s, but was also very heavily institutionalized. So to be politically active, often meant to be in an institution.
-
-And I contrasted it also to the post-politics of the 1990s of the 2000s, as it's often called, in which you had a decline on both of those indices, so low institutionalization and low politicization.
-
-And what we're looking at now, indeed, is this strange scissors shape, namely a lot of political activity has also become easier and it's become more necessary to pursue it, but it doesn't really have an institutional form, so it feels very inchoate. And as I claim, that also means it doesn't have as many policy consequences as it used to have.
+**[Ezra Klein]**: We'll talk about Trumpism.
 
 </details>
 
-### 狂热的节奏与短视的政治消费主义
+**[Speaker 4]**: 我是被上帝拯救的，要让美国再次伟大。
 
-**埃兹拉·克莱因**：我并不是想质疑你对自己概念的定义。但我总觉得这个定义似乎没有完全捕捉到某种特质，而这种特质恰恰是该概念引发广泛共鸣的关键原因——那就是“超政治”中的“超级/过度”（hyperness）特质，即事物以令人难以置信的极快速度崛起而后迅速破灭的狂热感。
+<details><summary>Original English</summary>
 
-就像在某一年，大家都在全身心投入“黑人的命也是命”运动和“觉醒文化”之中；转眼之间，舆论氛围似乎就完全倒向了特朗普；然后不知不觉间，情绪又再度反弹回来。似乎没有任何事情能够长久维系，但每一个当下发生的事物又显得极其至关重要。你在书中的行文风格非常深思熟虑、典雅克制，但我很想探讨这种狂热动荡的本质，而你在书中也确实对其有所描绘。
-
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: So I don't want to question your definition of your own concept. But one thing I feel like that doesn't quite pick up on, but which is part of why this idea has resonated, is the hyperness of hyper politics, this feeling of things rising and falling with incredible rapidity.
-
-It's like one year, you're deep inside Black Lives Matter and wokeness, and then it's like the vibes have shifted to Trump and then, you know, they come all the way back. Nothing seems to last, but everything seems incredibly important. You have a very thoughtful, ironic style here, but I want to get at this kind of frenzied nature of it, which you do describe in the book.
+**[Speaker 4]**: I was saved by God to make America great again.
 
 </details>
 
-**安东·耶格尔**：是的，我认为你所指出的这种动荡性（volatility）或狂热性（frenzy），恰恰是我所描述的这一现象的核心精髓。因为政治机构对政治行动究竟起到了什么作用？机构能够稳定政治行动，并在更长的时间跨度内赋予其持久的生命力。
+**[Ezra Klein]**: 但要抓住这一切赖以发生的整体形态，非常非常困难。最近有一个解释这一现象的想法颇为流行，我在身边听到了很多，那就是“过度政治化”。Hyperpolitics（超政治）是 Anton Jaeger 提出的概念。他是一名历史学家，也是《纽约时报》观点版的特约撰稿人。他还著有《Hyperpolitics：没有政治后果的极端政治化》一书。
 
-如果你没有这些组织机构来锚定你的政治行动，同时也缺乏伴随这些机构而来的委托机制、代表机制，或者说是某种组织纪律性，那么“短视主义”（short-termism）就会成为许多政治行动的事实模式。
+<details><summary>Original English</summary>
 
-因为在两三周的时间里，你可以跟随媒体周期的热点，对某一个议题产生极其强烈的兴趣并投入巨大精力；但一旦该议题的关注度衰退，或者它显得不再那么紧迫，你就会迅速转向下一个热点。这里根本没有任何机构能够真正确立长期议程，帮助你提炼出一种能够将所有这些短期议题统一起来的长期政治愿景。
-
-因此，“超政治”的“超”（hyper）既具有空间维度，也具有时间维度。在空间维度上，它能够无远弗届地迅速蔓延，汇聚成千上万的人群——在过去的10到15年里，无论是在美国还是整个西方世界，抗议活动的参与人数都屡创历史新高；但它之所以是“超”的，也在于它无法覆盖很长的时间跨度。这几乎就像是一个政治金融市场：你投资某款产品，而当你发现它的价值暴跌时，你就可以迅速抛售离场，转而奔向下一个热点议题。
-
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: Yeah, so I think the volatility or the frenzy you're pointing at is a quintessential feature of the phenomenon I'm describing, because what do institutions do with political activity? They stabilize it and they give it longevity over a longer time period.
-
-And if you don't have these institutions to tie your political action to, and also not, let's say, the mechanisms of delegation or representation that come with these institutions, I'd say also maybe discipline. That means that short-termism is the de facto mode of a lot of political action.
-
-Because you can be enormously interested and invested in one question for a couple of weeks, you follow the media cycle, but then once, let's say, the popularity fades or it doesn't seem as urgent, you move on to the next thing. And there's no institution that's actually there to set the agenda to help you articulate a long-term vision that might unite your politics across all these short-term issues.
-
-So the hyper has both a spatial and a temporal side to it. Spatial insofar as it can go everywhere and it can gather loads and loads of people. I mean, there are record numbers in terms of turnout, not just in the U.S., but across the West for protests in the last 10 to 15 years, but it's also hyper in that it doesn't cover a very long time span and almost like a political market, you can invest in a product. And then when you see that its value is plunging, you can dump your shares and you can move on to the next issue.
+**[Ezra Klein]**: But getting at the overall form in which they all take place is really, really difficult. One idea for this that has taken off a bit recently that have been hearing a lot around me is hyper politicization. Hyperpolitics is a concept from Anton Jaeger. He's a historian and contributing writer at New York Times Opinion. And he's also the author of this book, Hyperpolitics: Extreme Politicization Without Political Consequences.
 
 </details>
 
-### 数字技术是根本原因还是放大器？
+他所描述的，是一个政治仿佛无处不在的时代。政治观点和政治投入的强度非常非常非常高，局势在两端之间剧烈摇摆，但这一切并没有牢牢附着在政治制度和结构上。因此，这些声势浩大、高度动员的时期，似乎并没有产生持久的后果。
 
-**埃兹拉·克莱因**：我对这本书提出的批评之一是：你经常在书中示意或暗示某些在我看来非常显而易见的事实——那就是这本质上是数字政治、网络政治、是算法介导的政治。你在书中写道，超政治是动态的、激烈的、两极分化的，但同时在意识形态上又是涣散弥漫的，其运作模式明显效仿了网络世界的流动性。
+<details><summary>Original English</summary>
 
-你在书中并没有花太多篇幅去具体描述或在理论层面深入探讨网络世界的流动性。但我希望在此花些时间深入讨论这一点，因为你所描绘的政治，正是我切身感知并生活于其中的政治现实。这甚至不单纯是机构如今能做什么或不能做什么的问题，而是因为政治从根本上处于我们注意力分配的下游；而我们今天的注意力，根本上是由那些只在乎争议性、只在乎新奇感、不择手段且无休止地搜寻能激起人们情绪反应的算法所塑造的。如果你把政治建立在这种完全荒诞的注意力上层建筑之上，你得到的自然就是眼前的这一切。
-
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: One of my critiques of the book is that you often will gesture at what seems very obvious about this to me, which is that this is digital politics. This is online politics. This is algorithmically mediated politics. You write about hyperpolitics, it is dynamic, intense, and polarizing, yet also ideologically diffuse, visibly modeled on the fluidity of the online world.
-
-You don't spend much time in the book describing or theorizing the fluidity of the online world. But I want to spend some time on it here because the politics you're describing a politics I recognize and live through. This just feels like not even what institutions are or are not able to do now, as much as politics, which is fundamentally downstream of what we pay attention to, and our attention is fundamentally shaped now by algorithms that care about controversy, that care about newness that are hunting amorally and constantly for whatever we'll get a rise out of people. And if you build politics on that completely bizarre superstructure of attention, and this is what you get.
+And what he's describing is an era in which politics feels like it is everywhere. The intensity of political opinion and commitment is really, really, really high. That things are swinging wildly from one side to the other. But things are not securely attached to political institutions and structures. And so these powerful periods of intense mobilization don't seem to have lasting consequence.
 
 </details>
 
-**安东·耶格尔**：我大体上是同意你的看法的，而且我认为这并不必然与我所辩护的核心论点相冲突或抵触。
+我觉得这是一个非常有意思的视角，试图触及我们所有人共同感受背后的本质。他现在来到了节目现场。Anton Jaeger，欢迎你。
 
-不过，对于许多理论观点——特别是在过去10到15年间涌现的那些观点——我持有一种审慎保留的态度。这些观点不仅赋予数字技术以主导地位，而且正如我们常说的那样，赋予了它某种“单一因果”（monocausal）的决定性角色，仿佛互联网可以解释一切。如果是那样的话，这本书就不应该叫《超政治》，而应该直接叫《高度网络化的政治》（Extremely Online Politics）了；那样一来，它就只是一本关于我们政治生活的数字化或日益数字化的著作而已。
+<details><summary>Original English</summary>
 
-我之所以想抵制这种概念上的扁平化坍缩，想要抵制将“超政治”单纯等同于“高度网络化政治”，是有诸多考量的。回想一下我们曾经听过的那些理论：试图将英国脱欧公投或特朗普胜选完全归因于俄罗斯水军机器人或定向投放的Facebook政治广告；当然，在“阿拉伯之春”爆发期间，也出现过所谓的“Facebook革命”理论，认为正是数字平台真正推动了这股浪潮；而最近又流行一种观点，认为社交媒体之所以扮演如此重大的角色，主要是因为它是我们唯一能集中注意力的地方。
-
-我认为这种单一维度的解释并不具有充分的说服力。恰恰是因为，我们必须同时审视数字媒体诞生时所切入的社会土壤。社交媒体并非凭空包揽了一切作用；更确切地说，是在它所进入的公民与社会生态中，它恰好遇到了一个已经准备好在网络上如此强烈地体验政治的大众群体。
-
-诚然，这些算法极易令人成瘾，但核心问题始终在于：为什么它能产生如此黏性？为什么人们会如此深陷其中？与此同时，抗议活动之所以爆发，很大程度上绝非仅仅源于互联网的虚妄幻觉。这些都是极其真实且极为重要的议题——无论是美国的大规模监禁、警察暴力、社会不平等，还是右翼阵营所关注的移民问题。这些绝非数字平台无中生有凭空捏造出来的产物。
-
-我更倾向于认为，社交媒体扮演了放大镜和加速器的角色，它放大了此前就已经存在的某些趋势，但这些趋势本身的根源超越了数字技术。如果我们把一切都简化为数字技术，那么我们的讨论就仅仅局限于各大平台本身，而在我看来，这本应是一场更为宏大、宽广的社会对话。
-
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: I'm broadly in agreement, and I don't think it necessarily contradicts or is in friction with the thesis I'm defending.
-
-I'm a bit hesitant about a lot of views, particularly in the last 10 to 15 years, that assign not just a primary, but as we say, a monocausal role to digital technology, where somehow the Internet explains everything. And then the book shouldn't have been called hyper-politics, but just extremely online politics. Then it's just a book about the digitalization or the increasingly digital nature of our political lives.
-
-I want to resist that collapse. I want to resist equating hyperpolitics just with extremely online politics. For the reason that many of the theories we've had, let's say that tried to describe the Brexit vote or the Trump vote through something like Russian bots or bought Facebook ads, there was, of course, during the Arab Spring already a theory that these were so-called Facebook revolutions, that it was digital platforms that were really driving the upsurge. But also recently the idea that the reason social media is playing this role is primarily because it's the only thing we pay attention to.
-
-And I don't think that's very compelling. For the very reason that you also have to pay attention to the environment in which digital media was launched. And there it's not as if social media did all the work on itself. It's more that the civic or social landscape in which it entered it found a population that was ready to experience so much of politics online.
-
-Of course, these algorithms are addictive, but the question is always why does it stick? Why are people so taken to it? And at the same time, a lot of the reason there are protests doesn't just have to do with hallucinations online. These are very, very real and very important topics, whether it's mass incarceration or police violence in the US, let's say inequality, but surely on the right, they'd say migration. And these are not simply things that digital platforms have somehow conjured up out of nothing.
-
-It's more that I think social media has acted as a magnifying glass and an accelerator of certain trends that came before, but which I think surpass the digital. And if we reduce everything to the digital, we are only having a conversation about platforms when I think it should be a much broader conversation.
+I think it's a really interesting way of trying to get at what is happening behind what we're all feeling. He joins me now. Anton Jaeger, welcome to the show.
 
 </details>
 
-### 机构内爆与数字时代的政治过激
+**[Anton Jaeger]**: 谢谢，谢谢邀请我。
 
-**埃兹拉·克莱因**：我始终认为，关于你所说的数字技术的对话，本质上就是一场关于注意力的对话。而这场对话可以进行得富有建设性，也可以流于表面。我非常赞同你的观点：将一切简单归结为俄罗斯机器人或Facebook广告是极其荒唐的。我在2016年大选时就不相信这一套，现在更不相信。
+<details><summary>Original English</summary>
 
-但请允许我进一步探讨：当我提出对这本书的这一批评时，我并不是认为你在书中写错了，而只是由衷地希望书中能有专门的一章来深入探讨这个问题。
-
-在阅读你关于组织机构的论述时，我脑海中一直在思考一个问题：我们今天所拥有的这些机构究竟正在发生什么？因为现实情况并非所有机构都已经彻底消亡，或者完全没有人再加入政党。你可以看看在美国正在蓬勃发展的“美国民主社会主义者”（DSA），它具有非常真实的机构形态；也有许多人将自己毕生的精力奉献给民主党或共和党。
-
-但关于所有这些人——虽然不能说涵盖每一个人，但确实包括其中的许多人——我想指出的一点是：他们展现出甚至比普通人更为强烈的“超政治”倾向。不是吗？他们表现出过度沉迷于网络上所谓“当下的热点”（the current thing）的倾向，经历着不可思议的情绪波涛起伏，但随后却根本无法将这些情绪转化为长期的政治成果。他们往往会回过头去看两三年前、四五年前发生的某些近期事件，然后心想：“天哪，我们刚才到底干了些什么？”
-
-众所周知，众议员亚历山德里娅·奥卡西奥-科尔特斯（AOC）最近接受了一次采访。在采访中，当被问到“觉醒派”的激进做法时，她谈到了当时的情境。我们来听一下这段对话：
-
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: I always think of the conversation about what you're calling digital as a conversation about attention. And you can have that conversation well or poorly. And I agree with you. Dissolving things down to Russian bots or Facebook ads is ridiculous. I didn't believe that in the 2016 election. I don't believe it now.
-
-But let me push this a little bit. Because when I say it's my critique of the book, I don't mean I think you have it wrong in the book. I actually just wish there was a chapter on it in the book.
-
-And one thing I was thinking about as I read the argument you were making about institutions is, well, what do I see happening with the institutions we have today? Because it's not as if all institutions are gone or nobody is part of a party. You can look at the DSA, which is rising in America and has a real institutional formation. There are people who, you know, devote their lives to the Democratic Party, to the Republican Party.
-
-And one thing I would say about all of these people, not literally every individual, but many of them, is they exhibit the tendencies of hyper-politics even more than normal people do, right? The tendency to get overly invested in what gets called online, the current thing, to have like incredible waves of sentiment, but then not be able to kind of translate it over a long period of time. The sort of tendency to look back on something like two or three or four or five years ago, something recent and think, oh my God, what were we just doing, right?
-
-Famously, AOC, just gave an interview, which you said, that woke one was crazy.
+**[Anton Jaeger]**: Thank you. Thank you for having me.
 
 </details>
 
-**采访音频**：
-- **提问者**：我这里有一位地方市议员曾说过“觉醒派简直不可理喻”。那么事实真是如此吗？这场运动在其中某些立场上是否走得太极端了？比如你曾一度支持“削减警费”（defund the police）的口号。
-- **亚历山德里娅·奥卡西奥-科尔特斯（AOC）**：你知道，我认为在那段时间，尤其是在新冠疫情封控期间，奥弗顿之窗（Overton window）被极大地敞开了。当时社会处于封锁停摆状态，由于封控而出现了我们前所未见的高失业率。我认为在那个关头，人们真的非常乐意敞开大门，去探讨任何一项有可能引领我们走向更好境地的政策。我甚至认为，当时所进行的那些讨论实际上是非常富有成效的。
+### 什么是超政治
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 那我们就从头开始聊吧。什么是超政治？
 
-**Audio Clip**:
-- **Interviewer**: I have a local city councilman that has this saying "woke one was crazy." Oak one was crazy. And I think that what's important is that we have to assess what... Was it? I mean, did the movement go too far with some of those positions? I mean, you briefly supported the idea of defunding the police.
-- **Alexandria Ocasio-Cortez**: Well, you know, I think that during this time and during, especially during COVID, there was a huge opening of the Overton window. We were shut down. There was some of the highest unemployment rates that we have seen because of those shutdowns. And I think that the doors were really open in trying to entertain any and every policy that was going to get us to a better place. And I actually think that the discussions that were had in that time were quite fruitful.
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So let's just begin at the beginning. What is hyperpolitics?
 
 </details>
 
-**埃兹拉·克莱因**：我认为她在这里所描述的，正是网络政治如何促使那些植根于现实世界的真实诉求，演化成了某种极端形式，并以一种人们事后不再愿意为其辩护的方式被表述出来。
+**[Anton Jaeger]**: 超政治这个概念，描述的是西方政治文化中的一种变化：在各种指标上——无论是投票、抗议，还是政治暴力——我们都看到了政治活动的增加。但这种政治活动的增加，并没有伴随着制度力量的增强。如果你去看工会成员、政党成员或其他公民社会组织的指标，它们要么停滞不前，要么持续下滑。我认为，这种局面在整个20世纪，甚至可能在19世纪，都没有真正的先例。正因为如此，我引入了这个概念，用来理解当下令人困惑的新政治现实。
 
-因此，我认为两者之间存在着紧密的内在联系：即便那些身处机构内部的人、以及机构与集体的运作机制本身，也同样深陷于网络世界之中——人们在推特上相互交流、互相@、转发推文；唐纳德·特朗普通过Truth Social与整个共和党进行沟通发号施令。所以，如果把机构和数字世界视为截然割裂的两个独立领域，在我看来是不切实际的。我亲眼目睹了管理这些机构的精英们正是通过数字世界相互沟通，从而导致机构本身也陷入了同样的剧烈摇摆与前后动荡之中。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Ezra Klein**: I think what she's describing there is the way online politics led ideas that are real and rooted in the real world to sort of take some forms and be expressed in ways that people no longer wish to defend.
-
-And so the way I think there's a connection here is that the people even who are institutions and the way institutions work and collectivities work, those people are also communicating with each other online and tweeting at each other and retweeting each other. Donald Trump communicates with the Republican Party through truth social. So sort of saying there are these two spheres, institutions and the digital world, it doesn't feel real to me. I watch people who lead these institutions communicating with each other through this digital world, and thus the institutions end up in a kind of like a like the same sort of back and forth, slightly wild oscillation quality.
+**[Anton Jaeger]**: Hyperpolitics is a concept that describes a change in political culture in the West in which we see an increase in political activity on a variety of metrics, whether it's voting, protests, but also political violence. But that increase in political activity is not matched by an increasing institutional strength. So if you look at the indices of union membership, party membership, or other civil society organizations, those have stagnated or have continued to decline. And that is a situation, I think, which doesn't really have a proper precedent across the 20th century, maybe also not the 19th. And for that reason, I introduced the concept to make sense of a new confusing political present.
 
 </details>
 
-**安东·耶格尔**：是的，这一点显而易见：当代世界所特有的政治化模式，确实深刻影响了人们与组织机构建立联系和互动的方式。
+**[Ezra Klein]**: 所以你描述的是一种这样的局面：人和某些时刻让人感觉更加政治化了。在某些情况下，他们确实在做更多政治性的事情，比如“黑人的命也是命”那样的大规模抗议。但政治在现实中却是去制度化的。他们不再像过去那样隶属于政党，工会和公民组织正在衰落。因此，他们在公民层面或制度层面并没有归属感。这就是一种缺乏制度成员身份的政治活动混合体？
 
-在此我想指出的是，“超政治”在不同的群体中显然是以不同的节奏和速度推进的。对于职业政治从业者而言，与一位可能在好几次选举中都没有投票、也不在政治领域从事全职工作的普通选民相比，“超政治”所产生的影响显然是大相径庭的……
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Anton Jäger**: Yes. It's very clear that the types of politicization that are typical of the contemporary world also have an effect on how people affiliate with institutions. There I would say hyperpolitics obviously moves at different speeds in different groups. So with the political professional and the, let's say, voter who maybe hasn't voted in a couple of elections and isn't professionally involved in politics, obviously hyperpolitics is going to have very different effects.
+**[Ezra Klein]**: So you're describing a situation in which people and moments feel more political. In some cases, they're doing more political things. You have huge mass protests, like in Black Lives Matter. But there is a deinstitutionalized reality to politics. They're not parts of parties in the way they once were, unions, civic organizations are in decline. And so they're not civically or institutionally attached. It's this kind of mixture of political activity absent institutional membership?
 
 </details>
 
-<!-- chunk 2/5 -->
+**[Anton Jaeger]**: 没错，是的。当然，我讲述的是一个历史故事，其中包含着对比。如果你使用“政治化”和“制度化”这两个坐标轴——我是这么称呼它们的——你也能梳理出政治形态的某种演变年表。所以我谈到了20世纪的大众政治，它可能高度政治化，尤其是比如20世纪20年代和30年代，但同时也高度制度化。因此，积极参与政治往往意味着置身于某个制度之中。
 
-### 机构衰落与政治短视
+<details><summary>Original English</summary>
 
-**对谈者 A**：所以，我们在普通人群及其态度（包括对政治的态度）中观察到的这种波动性或短视主义，在机构内部身处这些境地的人身上也能找到对应物。我相信在 AOC（亚历山大·奥卡西奥-科尔特斯）身上这是一个很鲜明的例子，但同样也可以用来论证其他几位人物。原因何在？为什么现在可以如此轻易地放弃某些立场，或者背弃几年前还言之凿凿的承诺？在许多政治选择和偏好中，似乎已经不再值得去坚守一套稳固的意识形态。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: So, the volatility or short-termism that we observe in the general population and their attitudes, including toward politics, finds its counterpart even in individuals who find themselves inside these institutions. I believe it is illustrated very clearly in the case of AOC, but the argument can also be cited for several other figures, for the following reasons: Why is it so easy to abandon certain positions or walk away from commitments that were voiced loudly just a few years ago? Many of these political choices and preferences seem no longer anchored in a solid ideology.
+**[Anton Jaeger]**: That's right. Yes. And of course, the story I'm telling is a historical one and it comes with contrasts. So if you're using these two axes, politicization, as I call it, and institutionalization, you can get a certain chronology of political forms as well. So I talk about the mass politics of the 20th century, which could be highly politicized, particularly, let's say, the 1920s and 1930s, but was also very heavily institutionalized. So to be politically active often meant to be in an institution.
 
 </details>
 
-**对谈者 A**：这一点在机构和历史维度上非常重要。在20世纪，政治派系始终拥有领袖或魅力型人物来引领他们前进。他们一直都是鲜活的个体，某些人作为党派成员的个性化色彩甚至比其他人更浓厚；但与此同时，始终存在着一套纲领，每个人都可以围绕它来调整自己的方向。而改变或放弃该纲领的某些方面，往往伴随着巨大的代价。
+我也把它和所谓的20世纪90年代、21世纪初的“后政治”做了对比，那时候这两个指标都在下降，也就是低制度化、低政治化。而我们现在看到的，确实是这种奇怪的剪刀差形态：很多政治活动变得更容易了，也更有必要去参与；但它并没有真正的制度形态，所以感觉很不对劲。而且正如我所主张的，这也意味着它不再像过去那样能带来那么多政策后果。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: And this point is vital in both institutional and historical terms. In the 20th century, political factions always had leaders or certain charismatic figures who led them forward. They were always people who might be even more individualized as party members than others, but at the same time, there existed a program around which everyone could align and orient themselves. And altering or abandoning certain aspects of that program came with concrete political costs.
-
-</details>
-
-**对谈者 A**：在 AOC 的案例中，问题在于她虽是 DSA（美国民主社会主义者）的联络人物，但 DSA 显然并不是一个官方政党。如果从个人层面上看，背离或违背某一立场的代价似乎极低。相反，顺应潮流、在当下看似有利的决策中随波逐流，代价反而更小。这正是因为缺乏能够对个人施加约束的制度化政党结构与纲领。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: With the AOC issue, it is about whether she acts as a liaison for DSA, yet DSA is obviously not an official political party. On an individual level, the cost of shifting away from or betraying a specific position appears minimal. Instead, going with the flow and yielding to whatever feels politically expedient in the moment carries a lower cost, precisely because there is no institutionalized party machinery or binding program to hold individuals accountable.
+And I contrast it also to the post-politics of the 1990s, of the 2000s, as it's called, in which you had a decline on both of those indices. So low institutionalization and low politicization. And what we're looking at now indeed is this strange scissor shape. Namely, a lot of political activity has also become easier and it's become more necessary to pursue it. But it doesn't really have an institutional form, so it feels very incorrect. And as I claim, that also means it doesn't have as many policy consequences as it used to have.
 
 </details>
 
-### 去机构化与集体力量的瓦解
+**[Ezra Klein]**: 我不想质疑你对自己概念的定义。但我觉得有一个方面它没有完全捕捉到，而这恰恰是这个想法引起共鸣的部分原因，那就是超政治的“超”——那种狂热感。一切都以令人难以置信的速度兴起和衰落。感觉一年前，你还深陷在“黑人的命也是命”和“觉醒文化”之中，然后氛围突然转向了特朗普，接着又一路摆了回来。似乎没有什么能持久，但每件事又显得极其重要。你的行文风格非常深思熟虑、很有辨识度，但我想挖掘一下这种狂热的特质，你在书里确实也描述过。
 
-**对谈者 B**：从我的视角来看，我们应该审视这个系统。我们在分析时需要保持客观专注，不要对过去的世界抱有过度模糊的怀旧情绪，哪怕直面某些现实可能会让人感到不快。这始于90年代和2000年代的社会画像：多年来，人们为摆脱旧有束缚而感到庆幸，体验到了一定程度的个人自由，正是因为这些机构不再全面主导他们的日常生活。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: The way I see it, we should look at the system clearly. We need to stay focused without ambiguous, excessive nostalgia for how the world used to be, even if facing reality might be uncomfortable for some. It begins, of course, with the portraits from the 90s and 2000s: over those years, people felt liberated to break away from that world, enjoying a sense of individual freedom precisely because these institutions no longer held total dominance over their lives.
+**[Ezra Klein]**: So I don't want to question your definition of your own concept. But one thing I feel like that doesn't quite pick up on, but which is part of why this idea has resonated, is the hyperness of hyperpolitics. This feeling of things rising and falling with incredible rapidity. It's like one year, you're deep inside Black Lives Matter and wokeness. And then it's like the vibes have shifted to Trump and then, you know, they come all the way back. Nothing seems to last, but everything seems incredibly important. You have a very thoughtful, iconic style here. But I want to get at this kind of frenzied nature of it, which you do describe in the book.
 
 </details>
 
-**对谈者 B**：我们无法像克隆恐龙那样，直接提取昔日政党的 DNA 并将其植入当今现实，指望它们在当前环境中重生并存活。但与此同时，显而易见的是，这本质上是一个权力问题。人们不再轻易加入机构，并非仅仅因为不想感到孤独。很多探讨社交性危机、孤独感蔓延的著作，都在试图分析这种去机构化的现象。
+**[Anton Jaeger]**: 对。我认为你指出的波动性或狂热感，正是我所描述现象的典型特征。因为制度对政治活动起什么作用？它们会稳定政治活动，赋予它在更长时期内的延续性。如果你没有这些制度来绑定你的政治行动，也没有这些制度附带的授权或代表机制——我还会加上“纪律”——那就意味着短期主义成为大量政治行动事实上的模式。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: And it also stems from the realization that we cannot simply clone dinosaurs: we cannot extract the DNA of past political parties, implement them into the present, and expect them to be reborn and survive in today's environment. At the same time, it is very obvious that this is a question of power. People do not easily join institutions merely out of a desire to avoid loneliness. The books discussing the crisis of sociality and the epidemic of loneliness are attempting to analyze this very de-institutionalization.
-
-</details>
-
-**对谈者 B**：然而，除了社会化功能之外，政党也是保障集体力量的核心工具——它们是为集体行动而生的。随着人们脱离了这种全包式、沉浸式的组织生活，将个人偏好转化为集体行动的难度也大幅增加。在西方社会，政党的衰落与自下而上的大众力量的减弱是同步发生的。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: However, beyond the element of socialization, political parties are the vehicle for ensuring collective power; they exist for collective action. As individuals move away from immersive organizational life, transforming individual preferences into effective collective action has grown vastly more complex. Across the West, the decline of political parties has marched alongside the erosion and gradient descent of popular power, especially from below.
+**[Anton Jaeger]**: Yeah. So I think the volatility or the frenzy you're pointing at is a quintessential feature of the phenomenon I'm describing. Because what do institutions do with political activity? They stabilize it and they give it longevity over a longer time period. And if you don't have these institutions to tie your political action to, and also not, let's say, the mechanisms of delegation or representation that come with these institutions, I'd say also maybe discipline. That means that short-termism is the de facto mode of a lot of political action.
 
 </details>
 
-### 历史上的政策变革与大众力量
+因为你可以对一个问题极度感兴趣、投入几周时间，紧跟媒体周期。但一旦它的热度消退，或者看起来不再那么紧迫，你就会转向下一件事。没有任何制度真正在那里设定议程，帮助你阐明一个能把所有这些短期议题串联起来的长期愿景。
 
-**对谈者 A**：在1954年或1973年那个时代的美国政治中，普通人似乎更有能力将个体诉求转化为集体力量并推动政府改革。从政治学角度来看，如今民众诉求与最终政治结果之间往往呈现出负相关。在推进重大政策（如全民医保或税制改革）时，反对者常常通过恐吓手段（例如宣称“你的现有保险会消失”）来阻挠改革。相比以往时代，我们过去是否真的更擅长在政治上争取到自己想要的结果？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: For me, sitting in that position, an American in 1954 or 1973 seemed far more capable of transforming personal policy preferences into collective power and government reform. From a political science perspective, there now seems to be a negative correlation between popular will and actual policy outcomes. When complex policies like Medicare are debated, fear campaigns—such as claiming "your insurance will disappear"—routinely derail them. Were we genuinely much better at achieving desired political outcomes in a previous era?
+Because you can be enormously interested, invested in one question for a couple of weeks. You follow the media cycle. But then, once, let's say, the popularity fades or it doesn't seem as urgent, you move on to the next thing. And there's no institution that's actually there to set the agenda, to help you articulate a long-term vision that might unite your politics across all these short-term issues.
 
 </details>
 
-**对谈者 B**：必须记住，制度并非影响这种能力的唯一因素，还涉及国家治理能力及民意表达渠道。但可以确定的是，随着这些中介机构的衰落，推动政策变革的能力受到了显著的负面影响。回顾20世纪30至40年代的“新政”时期，美国建设现代福利国家的进程与当时强大的大众组织力量高度相关。
+所以这个“超”既有空间维度，也有时间维度。空间上，它可以无处不在，聚集起成千上万的人——过去10到15年里，不仅在美国，在整个西方，抗议活动的参与人数都创下了纪录。但它的“超”也在于持续时间很短。几乎就像一个政治市场，你可以投资某个产品，一旦看到它的价值暴跌，就可以抛售手里的股份，转向下一个议题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: It is important to remember that institutions are not the only factor affecting this capacity; state capacity and transmission channels also play key roles. Yet undeniably, the decline of these institutions has exerted a negative impact on the capacity to achieve policy change. If we look at the New Deal era of the 1930s and 1940s, the construction of the American welfare state was clearly correlated with the mass power of that period.
-
-</details>
-
-**对谈者 B**：而在经历麦卡锡主义以及民权运动的激烈博弈之后，这种大众权力的衰退使得向美国商业阶层争取让步变得异常艰难。欧洲的经验同样表明，其普遍福利体系绝非技术官僚自发恩赐的产物，而是源于巨大的外部大众压力。欧美社会权利的建立，始终与大众力量的强弱直接挂钩。美国工会密度的断崖式下跌，与当今不平等的加剧之间存在着不可否认的深层联系。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: Following McCarthyism and the civil rights struggles, the decline of this countervailing power made winning concessions from the American business class exceedingly difficult. In Europe, the universal welfare state was likewise not built simply by technocrats; it came about through massive popular pressure from the outside. The securing of social rights across Europe and the US has always been a function of mass power. The loss of union density in the US undeniably shares a profound relationship with skyrocketing inequality today.
+So the hyper has both a spatial and a temporal side to it. Spatial insofar as it can go everywhere and it can gather loads and loads of people. I mean, there are record numbers in terms of turnout, not just in the US but across the West, for protests in the last 10 to 15 years. But it's also hyper in that it doesn't cover a very long time span. And almost like a political market, you can invest in a product. And then when you see that its value is plunging, you can dump your shares and you can move on to the next issue.
 
 </details>
 
-### 制度惯性、信息过载与无力感
+### 数字媒体与注意力
 
-**对谈者 A**：人们普遍感到在面对政治时陷入了一种深刻的无力感。这究竟是一种心理感知，还是残酷的现实？美国政治体制长期以来对任何实质性改革都具有极强的抵制力和惰性。大萧条打破了旧有系统，并实质性瓦解了共和党的长期垄断；罗斯福之所以能够推行新政，不仅是因为工会力量的激增，更因为当时民主党在国会中拥有当今难以想象的压倒性绝对优势。
+**[Ezra Klein]**: 我对这本书的一个批评是，你经常会轻轻点一下在我看来非常明显的一点，那就是：这就是数字政治，这就是网络政治，这就是算法介导的政治。你写道，超政治是“动态的、激烈的、两极分化的，但同时在意识形态上又是弥散的，明显效仿了网络世界的流动性”。但你在书里并没有花太多时间去描述或理论化网络世界的流动性。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: There is a pervasive public sense that people today feel utterly powerless against politics. Is this merely a perceptual issue, or is it reality? The American political system has historically been highly resistant to structural reform over very long periods. The Great Depression shattered the system and broke Republican dominance. FDR was able to adopt those policies not solely because of union density, but because Democrats held an overwhelming legislative majority in Congress that is unimaginable today.
-
-</details>
-
-**对谈者 A**：林登·约翰逊时期的“伟大社会”计划和普遍福利扩张，同样是在肯尼迪遇刺后的特殊政治震荡下才得以推行。在此之前，南方保守势力长期把持国会要津，阻挠议事（filibuster）几乎被专门用于封杀各项民权法案。重大历史突破往往依赖于这种极其罕见的非线性危机时刻。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker A**: Lyndon B. Johnson's "Great Society" and the long expansion of welfare provisions directly followed the shock of JFK's assassination. For decades prior, the civil rights movement was persistently stonewalled by Southern dominance in Congress, where the filibuster was utilized primarily to kill civil rights legislation. Meaningful progressive leaps often emerge only from rare, non-linear moments of crisis rather than ordinary procedural routine.
+**[Ezra Klein]**: One of my critiques of the book is that you often will gesture at what seems very obvious about this to me, which is that this is digital politics. This is online politics. This is algorithmically mediated politics. You write about hyperpolitics, it is dynamic, intense and polarizing, yet also ideologically diffuse, visibly modeled on the fluidity of the online world. You don't spend much time in the book describing or theorizing the fluidity of the online world.
 
 </details>
 
-**对谈者 B**：我同意工会密度与不平等之间的因果联系依然值得深入探讨。但现实中令人瞩目的现象在于：当今公众虽然缺乏理论化的政治参与渠道，却掌握着比以往任何历史时期都多得多的世界信息。然而，这些海量信息被高度情绪化地包装与推送。
+我想在这里花点时间聊聊这个，因为你描述的这种政治——一种我非常熟悉并亲身经历着的政治——感觉甚至不是现在的制度能做什么或不能做什么的问题，而是一种根本上处于“我们关注什么”下游的政治。而我们的注意力现在根本上是由算法塑造的：这些算法在乎争议、在乎新奇，毫无道德感地持续搜寻一切能激怒人的东西。如果你把政治建立在那样完全怪异的注意力上层建筑之上，得到的结果就是这样。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I agree that the precise causal mechanisms around union density and inequality can be debated. But what stands out is that, despite lacking theoretically coherent political engagement, people today know far more raw information about the world than ever before. Yet this deluge of information is framed in an increasingly emotionalized manner.
-
-</details>
-
-**对谈者 B**：一方面是人们接收到的海量信息与持续被激起的情绪反应，另一方面则是个人实际支配权力的微缩以及依托机构的极度匮乏。这种“高认知刺激”与“低行动效能”的鲜明反差，不可避免地催生了一种深刻的异化感：感觉世间万事都在未经自己同意、且自己无法施加任何影响的情况下被强行操纵和运转。
-
-<details>
-<summary>Original English</summary>
-
-**Speaker B**: One suspect dynamic is the combination of how much information you absorb and how constantly you are compelled to experience acute emotional reactions, set against an actual scope of personal power and available institutions that remains extremely low. This generates a pervasive feeling that everything is moving forward and controlled entirely without your participation, consent, or ability to influence outcomes.
+But I want to spend some time on it here because the politics you are describing, a politics I recognize and live through. This just feels like not even what institutions are or are not able to do now, as much as politics, which is fundamentally downstream of what we pay attention to. And our attention is fundamentally shaped now by algorithms that care about controversy, that care about newness, that are hunting amorally and constantly for whatever will get a rise out of people. And if you build politics on that completely bizarre superstructure of attention, this is what you get.
 
 </details>
 
-<!-- chunk 3/5 -->
+**[Anton Jaeger]**: 我大体上同意，而且我认为这并不必然与我捍卫的论点相矛盾或产生摩擦。我对过去10到15年里的很多理论有点犹豫，它们不仅把首要作用，而且正如我们所说，把单一因果作用归于数字技术，仿佛互联网能解释一切。如果是那样，这本书就不该叫《超政治》，而应该叫《极度网络化的政治》，变成一本只谈我们政治生活数字化或日益数字化的书。我想抵制这种简化，或者说我想抵制把超政治简单等同于极度网络化的政治。
 
-### 红蓝系统与选民政治效能感的幻灭
+<details><summary>Original English</summary>
 
-**提问者**：在如今的红蓝阵营体系下，无论你住在哪里——比如在一个深蓝州，你知道在全国大选中，你的声音几乎微不足道。同样的情况也发生在非常保守的深红州，不是吗？人人都心知肚明自己所在的州会是什么结果。那这一切还有什么意义呢？你还会去投票吗？我认为大家一直都想把这归结为个人能力或政治效能感的问题，但这真的只是个人效能感的问题吗？问题在于，你投入多少金钱去参与政治活动，与你在体制中缺席所带来的无力感相互交织、自相矛盾。
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: In the red-blue system, where do you live? In a blue state, and you know, your voice hardly matters in the national—you know, in the presidential election thing. The same thing happens in a very conservative state, doesn't it? Everyone knows how your state is going to turn out. What difference does it make? Do you vote? I think we've always wanted to frame this as an issue of personal agency, but is it really just a matter of personal agency, right? The question is how much money you put into political engagement, and then your absent agency contradicts and gives you this dilemma.
+**[Anton Jaeger]**: I'm broadly in agreement, and I don't think it necessarily contradicts or is in friction with the thesis I'm defending. I'm a bit hesitant about a lot of theories, particularly in the last 10 to 15 years, that assign not just a primary, but as we say, a monocausal role to digital technology, where somehow the internet explains everything. And then the book shouldn't have been called hyperpolitics, but just extremely online politics. And then it's just a book about the digitalization or the increasingly digital nature of our political lives. I want to resist that collapse. Or I want to resist equating hyperpolitics just with extremely online politics.
 
 </details>
 
-**受访学者**：是的，两者皆是如此。稍作调整后，我想这样来阐述：首先，我认为当下个人权力和效能感的缺失确实存在，但这并非绝对空前的现象。回看历史，比如20世纪30年代和40年代的大规模政策展开，或许在50年代初期也是如此，核军备竞赛对当时许多人而言，似乎就是一种登峰造极的无力感表达。在20世纪，正如乔治·奥威尔所言，核武器带来了极具反民主属性的垄断。所以我们不能简单地说以前就不是这样。
+原因在于，我们以前有过很多类似的理论，比如试图用俄罗斯机器人账号或购买的 Facebook 广告来解释英国脱欧公投或特朗普胜选。当然，在“阿拉伯之春”期间就已经有一种理论，把这些称为所谓的“Facebook 革命”，认为是数字平台真正在推动这场浪潮。还有最近的一种观点，认为社交媒体之所以扮演这个角色，主要是因为它是我们唯一关注的东西。我觉得这并不很有说服力。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Scholar**: Yes, both are true. With a slight modification, I would say this: First, I think the feeling of a lack of individual power is real, but it is not absolutely unprecedented. The large-scale flowering of policy in the 1930s and 1940s, and perhaps somewhat in the 1950s, marked that beginning. The nuclear arms race, to many people, seemed to be the supreme expression of powerlessness in the 20th century. As George Orwell said, it produced the most anti-democratic weapon imaginable. So one cannot say that things were not like this before.
-
-</details>
-
-### 去机构化、权力转移与自发政治意识
-
-**受访学者**：我也并不想假装对当今机构进行再制度化或重组改造就能自动解决问题、让情况好转。在推行某种政治主张时，关键在于权力究竟转移到了何处，即便在国家治理层面也是如此。这就是为什么我并不认为回到五六十年代就能解决问题。例如，欧洲和美国那些未经选举产生的机构（如中央银行），今天拥有与过去同等甚至更大的权力，它们是否受到公众甚至选举压力的影响？答案显然不是简单的“是”或“否”。因此并没有现成的保证。在实现这些政治目标的过程中，需要精英阶层内部与掌握权力的广大民众之间达成某种联盟格局，只有当这种格局变得有利时，实践证明它才行得通。
-
-<details>
-<summary>Original English</summary>
-
-**Scholar**: I don't want to pretend that reinstitutionalizing or reorganizing today's institutions will automatically mean things get better. In implementing a certain politics, the question also arises of where power has shifted, even at the state level. That's why I don't think simply looking back to the 50s and 60s is the answer. For instance, unelected institutions in Europe and the United States, like central banks, hold just as much power today, and whether they are subject to popular or electoral pressure in the same way is a complex question. So there is no immediate guarantee. Achieving these political outcomes requires certain constellations and coalitions between elites and popular power, and only when that constellation is favorable does it actually work.
+For the reason that many of the theories we've had, let's say, that tried to describe the Brexit vote or the Trump vote through something like Russian bots or bought Facebook ads. There was, of course, during the Arab Spring already a theory that these were so-called Facebook revolutions, that it was digital platforms that were really driving the upsurge. But also recently, the idea that the reason social media is playing this role is primarily because it's the only thing we pay attention to. And I don't think that's very compelling.
 
 </details>
 
-**受访学者**：我认为过去二十年里大西洋两岸观察到的一个最关键的政治阻碍因素在于：大众层面的权力实质上显著减弱，尽管表面的“政治化”在不断增长。这种增长的政治化与大众权力的削弱并存，或许正解释了为什么当下推动变革变得更加艰难。
+正是因为你同样必须关注数字媒体推出的那个环境。社交媒体并没有凭空完成所有工作。更准确地说，它进入的公民或社会景观里，已经有一群人准备好在网上体验如此多的政治。当然，这些算法让人上瘾，但问题始终是：为什么它能奏效？为什么人们会如此沉迷其中？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Scholar**: I believe one of the most important political blockages we have observed on both sides of the Atlantic over the past 20 years is that the mass power factor has significantly decreased, even while politicization has grown. This dynamic may explain why real political breakthroughs have become so much harder.
-
-</details>
-
-### 社交媒体时代的可见度悖论与无力感循环
-
-**受访学者**：面对现代政治动员中可见度的大幅提升，这里存在着一个悖论，我完全赞同这种观察。如今你可以在智能手机屏幕上实时看到各种现场画面，无论是中东的种族冲突，还是地球另一端的大规模杀戮，这极大地提高了人们的政治意识。这种体验带来了巨大的自发性，但同时也伴随着强烈的无力感和窒息感。
-
-<details>
-<summary>Original English</summary>
-
-**Scholar**: When it comes to the paradox of increased visibility and modern political mobilization dynamics, I completely agree. The video content you can now stream on your smartphone screens—whether it's atrocities in the Middle East or mass violence on the other side of the planet—significantly increases political awareness. There is this spontaneous experience, but it also creates an overwhelming sense of helplessness.
+For the very reason that you also have to pay attention to the environment in which digital media was launched. And there, it's not as if social media did all the work on itself. It's more that the civic or social landscape in which it entered, it found a population that was ready to experience so much of politics online. Of course, these algorithms are addictive, but the question is always, why does it stick? Why are people so taken to it?
 
 </details>
 
-**受访学者**：与20世纪40年代和50年代关于核军备竞赛的讨论不同，在90年代你可能只是通过阅读文字了解信息，而如今它直接全天候直播在你的客厅和手心。尤其是当你花费大量时间在社交网络上时，除了看着这些恐怖画面，你还能做什么？这极大地放大了无助感。社交网络最有趣但也最成问题的地方在于：它给你提供了一个即时的情绪出口。当你目睹极其可怕的事物时，你下意识觉得“我们必须做点什么”，于是你发帖、评论、转发。这是一种近乎没有实际政治效果的行动，但它却立刻终结了心理上的压力循环。
+与此同时，发生抗议的很多原因并不仅仅是网络上的幻觉。这些都是非常非常真实、非常重要的议题，无论是美国的大规模监禁还是警察暴力，比如不平等，而右翼肯定会说是移民问题。这些都不是数字平台凭空捏造出来的东西。我更认为，社交媒体充当了某些早已存在、但我认为超越了数字范畴的趋势的放大镜和加速器。如果我们把一切都还原为数字技术，那我们只是在讨论平台问题，但我认为这应该是一场更广泛的讨论。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Scholar**: The difference is that if you heard about the nuclear arms race in the 1940s and 50s, or read about it in the 90s, you read about it in print, but it wasn't broadcast live into your living room 24/7. Now, what can you actually do right in the moment, especially if you spend a lot of time on social media? It reinforces the feeling of powerlessness. An interesting aspect of social networks is how they provide an immediate, pseudo-action answer: you see something horrible, and you post, comment, or react. It produces an action with chaotic or non-existent material effects, but it immediately closes the stress cycle of feeling like you must act right now.
-
-</details>
-
-### 迷茫的精英与自下而上的极化政治
-
-**提问者**：这也是为什么我更关注政治精英群体的原因之一。在这段我们所经历的当代历史中，最不寻常的现象之一就是：精英阶层本身比任何人都更加困惑迷茫。回顾沃尔特·李普曼在1922年左右出版的《舆论学》（Public Opinion），他探讨了我们头脑外部的世界与头脑内部构想的世界之间的落差——我们关于现实的认知往往充满偏差。李普曼当时提出的方案是依赖一群掌握专业知识的技术官僚精英。然而这一方案显而易见是失败的，因为它预设了精英本身不会陷入迷茫。但现实中，没有人比唐纳德·特朗普或埃隆·马斯克等人对社交网络信息更加沉迷和困惑。对那些把政治当作日常业务的人来说，普通民众不断向他们寻求指引、询问该如何站队与表态，而他们往往反而是最糟糕的指路人，因为他们自己早已深陷这种极度焦虑的信息洪流之中。
-
-<details>
-<summary>Original English</summary>
-
-**Interviewer**: That's one of the reasons why I focus so much on the political elite. One of the unusual things across this historical era is that the elites are more confused than anyone else. Let's look back at Walter Lippmann's *Public Opinion*, published around 1922. Lippmann's diagnosis was that the world outside and the pictures in our heads are always misaligned. His answer was that technocratic elite groups who knew everything should manage things. That answer failed because it assumed the elites wouldn't be confused. But today, nobody is more disoriented by social media than figures like Donald Trump or Elon Musk. Ordinary people turn to them asking for advice on what to do and where to align, but these elites are often the worst people to ask because they are the most driven mad by 24/7 political attention.
+And at the same time, a lot of the reason there are protests doesn't just have to do with hallucinations online. These are very, very real and very important topics, whether it's mass incarceration or police violence in the US. Let's say inequality, but surely on the right, they'd say migration. And these are not simply things that digital platforms have somehow conjured up out of nothing. It's more that I think social media has acted as a magnifying glass and an accelerator of certain trends that came before, but which I think surpassed the digital. And if we reduce everything to the digital, we are only having a conversation about platforms when I think it should be a much broader conversation.
 
 </details>
 
-**受访学者**：是的，这也是这本书从底层视角切入的原因。它不仅面向左翼，而且描述了通过互联网表达政治观点所带来的成本骤降。过去当你目睹不公或道德丑闻时，你可能需要给报社写读者来信、联络地方政党负责人，或者亲自站到公共广场上抗议呐喊；现在你可以极其廉价、轻松地在网上发声。然而随之而来的问题是：政治表达的边际收益递减。发声变得轻而易举，但它推动社会实质变革的能力却被稀释了。
+**[Ezra Klein]**: 我一直把你所说的“数字”讨论看作是关于“注意力”的讨论。这个讨论你可以谈得好，也可以谈得不好。我也同意你，把一切归结为俄罗斯机器人账号或 Facebook 广告是很荒谬的。2016年大选时我就不信这个，现在我也不信。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Scholar**: Yes, the book is written from below in the sense that it describes the consequences of drastically lowering the cost of political expression via the internet. In the past, if you encountered an obvious injustice or moral scandal, you had to write a letter to the editor, contact local party leadership, or stand in the center of a public square and shout. Today, you can express yourself politically far more cheaply and easily, but that brings diminishing returns. It looks easy, but what are the actual material consequences for social change?
-
-</details>
-
-### 特朗普、马斯克与统治阶级内部团结的瓦解
-
-**受访学者**：如果我们从社会上层阶级的角度来审视，这种极端的碎片化与去机构化同样存在。在特朗普第二任期的运作方式中，其短视主义以及缺乏长远规划的倾向，充分展示了各精英派系之间的不协调与制度化瓦解。即使对于真正掌握权力的人而言，后果也是严重的。比如埃隆·马斯克近期的言行表现得极其具有攻击性。当人们看到一个坐拥巨额财富与权力的人认为自己有权肆意操纵国家政治时，自然会引发巨大的反感。马斯克在面对媒体质疑时声称：“有数亿人在关注我，喜欢我的人远比讨厌我的人多，而且公众更痛恨的是你们这些主流媒体。”随后他甚至在自己的社交平台上对记者进行人身攻击。这两位同属统治阶级代表的人物在公共领域公开撕破脸皮、互相攻讦，这在过去是罕见的。在通常情况下，人们期望看到统治阶级内部某种程度的阶级团结与联合项目，但如今欧美精英阶层四分五裂，缺乏在社会、产业和地域利益之间进行协调的制度机制。网络世界的极化进一步加剧了这种短视，使得他们根本无法从长远角度思考自身的整体利益。
-
-<details>
-<summary>Original English</summary>
-
-**Scholar**: Looking at the upper class, we see a parallel dynamic of extreme politics and deinstitutionalization. The Trump administration's second-term governance style—its short-termism and inability or unwillingness to plan—reflects how different elite factions are fragmented. Consider the striking example of Elon Musk's recent aggressive posture. People look at the richest individual wielding immense power and assuming the right to steer national politics, which generates intense public backlash. When questioned about this, Musk retorted that a quarter-billion people follow him, claiming more people love him and despise the mainstream media, before openly insulting interviewers on his own platform. What is most remarkable is seeing two representatives of the elite class screaming at each other in the public sphere. Normally, one would expect a degree of class solidarity and joint long-term projects among elites. Instead, particularly in the US and Europe, elites lack coordinating institutions across sectors and regions. Online polarization reinforces this, preventing them from acting in their own collective long-term self-interest.
+**[Ezra Klein]**: I always think of the conversation about what you're calling digital as a conversation about attention. And you can have that conversation well or poorly. And I agree with you, dissolving things down to Russian bots or Facebook ads is ridiculous. I didn't believe that in the 2016 election. I don't believe it now.
 
 </details>
 
-**提问者**：你在《新左翼评论》（New Left Review）上写过关于唐纳德·特朗普与精英阶层的分析。你在文章中提到，一些左翼内部人士原本预期埃隆·马斯克与《经济学人》主编之间会存在某种阶级团结，但现实中美国精英阶层内部却极度分散对立，CEO与媒体之间常常处于敌对甚至公开叫板的剑拔弩张状态。请谈谈你对这种精英内部团结缺失的看法。回顾麦卡锡主义时期，难道精英政治不一直都充斥着激烈的派系竞争吗？
+但我想再追问一点。因为我说这是我对书的批评，并不是说我觉得你在书里写错了，我其实只是希望书里能有一章专门写这个。我读你关于制度的论证时在想：那我看到今天现有的制度发生了什么？毕竟并不是所有制度都消失了，也不是没有人加入政党了。你可以看看 DSA（美国民主社会主义者），它在美国正在兴起，而且有真正的制度化形态。也有人把一生奉献给了民主党或共和党。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: You wrote an insightful piece in *New Left Review* exploring this dynamic around Donald Trump. You noted that some left analysts expected an automatic class solidarity between figures like Elon Musk and the editors of *The Economist*. Yet in reality, the American elite is highly fragmented, with CEOs and media figures frequently locked in bitter, hostile disputes. What is your intuition about this current absence of elite solidarity compared to previous eras? For example, during McCarthyism, wasn't elite politics always fiercely competitive rather than monolithically unified?
-
-</details>
-
-### 精英阶层派系斗争的历史演变与24小时新闻周期的短视政治
-
-**受访学者**：认为精英阶层必然天然具备某种一致的阶级本能与同情，这种看法确实过于粗糙了。事实上，精英之间的竞争与分裂在美国历史上是普遍现象，因为美国幅员辽阔，涵盖了极其多样且相互竞争的经济行业，很难将所有精英整合进单一的组织架构中。在美国历史上，乃至更广阔的全球范围内，精英阶层真正展现出高度内部团结的时期，往往是对抗工人阶级运动或在冷战时期推行反共主义与里根主义打压劳工时。当这些外部对抗减弱时，精英内部的派系争斗便会再次显现。然而，过去十年间社会的极端极化达到了前所未有的程度，给民粹主义提供了巨大的推行动力。
-
-<details>
-<summary>Original English</summary>
-
-**Scholar**: Assuming that there must be an automatic class instinct and natural alignment among all elites is a crude generalization. Elite competition and fragmentation have historically been the norm rather than the exception, especially in a country as large and economically diverse as the United States. The only periods in American and modern global history where genuine elite unity existed were when they organized against a common challenge—namely the working class, through anti-communism or the Reagan-era suppression of the labor movement. Once those pressures subside, factional infighting emerges. Over the past decade, however, society has become exceptionally polarized, providing immense momentum to populist crosscurrents.
+But let me push this a little bit. Because when I say it's my critique of the book, I don't mean I think you have it wrong in the book. I actually just wish there was a chapter on it in the book. And one thing I was thinking about as I read the argument you were making about institutions is, well, what do I see happening with the institutions we have today? Because it's not as if all institutions are gone or nobody is part of a party. You can look at the DSA, which is rising in America and is, has a real institutional formation. There are people who devote their lives to the Democratic Party, to the Republican Party.
 
 </details>
 
-**受访学者**：回到对特朗普第二任期的观察，虽然目前仍带有一定的推测性质，但任何关注过去两年政治动态的人都能感受到它与以往历任美国总统的显著差异。其中最突出的一点就是极端的短视主义——决策完全被困在24小时的新闻周期内。许多重大政治决策似乎仅仅基于它们在接下来的媒体传播周期中的可预测效应及其受关注度。这并不意味着特朗普身边缺乏具有宏大构想的幕僚（无论是卢比奥还是科尔比，他们都有重塑新世纪美国霸权的战略构想），但特朗普对待这些政策建议的方式，完全取决于其媒体影响力和短期的公众关注度：“如果我宣布打击某个国家，接下来的24小时新闻头条是否会被我占据？”随后在接下来的48小时内，他们又会转向完全不同的议题。这种现象不仅是特朗普个人的性格特征，更是更广泛的制度困境的表征——当执政集团退化为少数脱离大众政党根基、仅依附于个人意志的小圈子时，政府便失去了进行跨越数周乃至数月长远规划的制度能力。
+但关于所有这些人——不是字面上的每一个人，而是其中很多人——我想说的是，他们表现出的超政治倾向甚至比普通人更强烈。那种过度投入于网上所谓“当下热点议题”的倾向，那种掀起巨大情绪浪潮、却无法将其延续很长时间的倾向，那种回头看两三四五年前、也就是不久之前的事情时，心想“天哪，我们当时在干什么”的倾向。众所周知，AOC 刚刚接受了一段采访，她说“觉醒”那一套太疯狂了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Scholar**: Focusing on Trump's second term, while some observations remain speculative, anyone following media and social platforms over the past two years can see a clear departure from previous administrations. The defining characteristic is an acute short-termism, completely tethered to the 24-hour news cycle. Major political decisions appear to be made almost entirely based on their immediate media impact and perceived viral popularity. It is not that Trump lacks ideological factions around him—figures like Rubio or Colby have explicit blueprints for restoring American hegemony in the new century—but Trump evaluates these proposals through the lens of immediate media dominance: "Will this capture the next 24 hours of news coverage if I threaten action against this country?" Then, 48 hours later, attention pivots to a completely different issue. This personalization and volatility is symptomatic of a broader institutional crisis, where governance is reduced to a narrow faction detached from stable mass-party structures, leaving the administration incapable of formulating coherent policies looking even a week or two ahead.
-
-</details>
-
-<!-- chunk 4/5 -->
-
-### 短期主义、政治波动与新媒体生态
-
-**主持人**：向前看，我认为这是一种鲜明的对比。在中国共产党的领导下，五年规划可以着眼长远；而在西方做决策时，周期往往被压缩到极短的时间。如果说有什么核心问题的话，那就是政治变得极度聚焦于眼下的具体时刻与公众互动。围绕特朗普的核心圈子里有许多关键人物，比如J·D·万斯（J.D. Vance）、马可·卢比奥（Marco Rubio）、斯蒂芬·米勒（Stephen Miller）等。实际上，他们并非纯粹的短期思考者。从意识形态层面来看，他们所有人都在思考长远视角，其思考深度甚至超过了许多传统政治精英。乔·拜登在执政末期也是如此，他的支持者辩护称他的各项法案和战略规划是以数十年为尺度来衡量的。然而不幸的是，选举周期的现实摆在面前，短短几年就会发生政权更迭。因此问题在于：特朗普这种古怪多变的风格究竟预示着未来的趋势，还是反映了当下正在发生的现实？这种由网络算法和社交媒体驱动的去机构化短期模式，是否意味着他就像一根与未来共振的音叉？我们在英国也看到类似现象，首相和内阁大臣更迭极其频繁，仿佛政治体系内存在着巨大的波动性，而这种波动性并没有以同样的方式影响中国。所以我想请教您，在多大程度上这种短期模式是一种结构性的必然？您认为这种带有鲜明个人特质的“特朗普主义”，究竟只是特定类型人物的产物，还是整个体制为了适应新型传播技术而经历的一个调整期？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Looking forward, I mean, it is a stark contrast. Under the leadership of the Chinese Communist Party, five-year projects and long-term planning can be looked at, whereas in our decision-making, I mean, it's measured day by day. If there is a fundamental issue, it is being hyper-focused on the specific moment and human interactions. People around him, many key figures often commented on—J.D. Vance, Marco Rubio, Stephen Miller—they are actually not purely short-term thinkers. All of them consider things from a long-term perspective and think ideologically, perhaps more so than other political elites. Joe Biden at the end of his administration, one of the things his defenders said was that his plans were measured in decades, but unfortunately, elections and political turnover happen just a few years later. So the question is whether Trump's erratic nature is a harbinger of what is to come, or what is actually happening in the short term—this deinstitutionalization driven by online algorithms and emerging dynamics, where he acts like a tuning fork vibrating to the future. Or not. Looking at Great Britain, they have been changing Prime Ministers and cabinet ministers at an incredible speed, showing massive volatility that doesn't affect China in the same way. So yes, I would like to know your thoughts on how much of this short-term approach is structural, and to what extent Trumpism and the characteristics of this specific type of figure are merely an adaptation to a new technological and media landscape.
+And one thing I would say about all of these people, not literally every individual, but many of them, is they exhibit the tendencies of hyperpolitics even more than normal people do. Right? The tendency to get overly invested in what gets called online, the current thing, to have like incredible waves of sentiment, but then not be able to kind of translate it over a long period of time. The sort of tendency to look back on something like two or three or four or five years ago, something recent. And think, oh, my God, what were we just doing? Right? Famously, AOC just gave an interview where she said woke one was crazy.
 
 </details>
 
-**学者 / 嘉宾**：这个讨论充满了隐喻，但我认为可以从达尔文式的进化论视角来解释：一方面是行动者与观念，另一方面是他们所处的环境。显然，环境已经发生了根本性的变化，改变了历史的结构以及我们讲述叙事的方式。然而，确实存在某种特定类型的人物，能够在这种全新的生态环境中真正茁壮成长，而特朗普正是典型的代表。在我看来，他的个人特质非常关键。从媒体演变的角度来看，他经历了截然不同的媒体时代：他在80年代、90年代和2000年代是电视名人与真人秀主持人，随后他又极其自然地过渡到了算法与社交网络的时代。但显而易见的是，对于卢比奥和万斯这样的人来说，意识形态反而成了一种负担。而特朗普恰恰没有任何意识形态包袱，这倒不是说他什么都不相信，而是因为意识形态本身是一种过滤和规范决策的框架，而他完全不受这种框架的约束。他最首要的关注点在于其他维度，这使得他成为一个纯粹的表演艺术家，也正是他能够赢得两次大选的关键所在。像万斯这样的人，虽然带有机遇主义色彩，但他对意识形态理念本身更感兴趣，想要撰写书籍、讲述自己的思想转变过程并阐明自己的世界观。但我并不确信这种诉求对于现代媒体环境下注意力高度分散、摇摆不定的成年选民来说，是否能像特朗普纯粹的表演那样具有说服力。欧洲也有一些政客试图模仿特朗普的风格，但都步履维艰。这说明特朗普展现出的特质具有某种独特的技艺甚至“手工艺”属性。
+**[AOC]**: 我当地有位市议员也说过这话：“觉醒”那一套太疯狂了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Yes, I mean, this is rich with metaphors, but I think there is a Darwinian explanation: you have the agents and ideas, and you have the environment. And the environment, obviously, has changed, thereby structuring history and the stories we tell. But there does seem to be a specific type or archetype that truly thrives in this new environment, and Trump is the prime example. In my view, this is quite personal to him. In terms of media modes, he lived through different eras: he was a creature of television, a reality show host in the 80s, 90s, and 2000s, and then, I think, he transitioned effortlessly into the era of algorithms and social networks. But it is clear that in the case of Rubio and Vance, ideology is actually a burden. Precisely because Trump is unburdened by ideological beliefs—which doesn't necessarily mean he believes in nothing—ideology does not act as a filtering framework for his decisions. Other priorities stand at the forefront for him. This is what enables him to be a consummate showman and performer, and that is why he was able to win two presidential elections. When looking at someone like Vance, you sense that while there is opportunism, he is genuinely invested in ideological concepts, wants to write books, recount his conversion, and articulate a coherent worldview. I am not convinced that his appeal to modern, media-saturated, volatile voters will be anywhere near as compelling as the address of the performer himself. Several European politicians have also tried following the Trump style, but it is very difficult. This suggests there is a distinct personal skill or almost craft quality to what he exhibits.
-
-</details>
-
-### MAGA运动的性质：大众政治还是脆弱的媒体奇观？
-
-**主持人**：这就引出了一个关于结构与行动之间关系的问题。特朗普本人固然是一个罕见的个案，但“让美国再次伟大”（MAGA）运动本身具有其广泛性。对于许多支持者来说，MAGA提供了一种真正的精神归属和生活世界：它包含特定的观念，伴随着与其相关的制度和领袖人物，能够赋予人们生活的意义，并汇聚成热烈的政治集会。在某种意义上，它比我们看到的现代政治产物更接近过去时代的群众政治。所以从您的角度来看，MAGA究竟是一种被过度政治化的传统群众动员，还是某种全新政治形态的到来？您如何看待美国当下的这一政治现实？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: This brings up the question of structure versus concurrent agency. Trump himself is a rare case, but the MAGA movement has its own distinct characteristics as a broader movement in which many of his followers genuinely live. There are real ideas embedded in it, an increasing number of associated institutions, and leaders tied to it. You can live inside that world; it provides meaning, and it organizes massive rallies. In a way, it resembles an older era of mass politics far more than anything else we see today. So from your perspective, is MAGA an over-politicized mass movement, or is it the advent of something fundamentally new? How do you assess what is happening right now in the American landscape?
+**[AOC]**: I have a local city councilman that has this saying, woke one was crazy.
 
 </details>
 
-**学者 / 嘉宾**：这是一个非常深刻且棘手的问题，因为特朗普的第一任期和第二任期显然截然不同。在我看来，特朗普的第二任期具有显著的制度化特征。在赢得第一次大选时，他本人以及他周围的团队对最终获胜感到措手不及；但第二次大选完全不同，比如传统基金会的“2025计划”（Heritage Project 2025）充分证明他们做好了更周全的准备，并且有一个正在自觉推进的制度化项目。关于MAGA是否属于20世纪意义上的极右翼大众政治，这一争论实际上也关乎人们对“特朗普是否是法西斯主义者”的辩论。特朗普的第二任期与第一任期相比，确实在推动国家安全机器的重组，例如将美国移民及海关执法局（ICE）进一步武装化，并试图打造一支坚定效忠、高度依赖国家财政资助的支持者基本盘。这种准军事化组织的色彩确实容易让人联想到20世纪历史上的法西斯政治组织。但与此同时，核心问题依然在于：是否存在脱离了特朗普本人的“特朗普主义”？像塔克·卡尔森（Tucker Carlson）或玛乔丽·泰勒·格林（Marjorie Taylor Greene）以及早期特朗普拥护者，如今自视为运动的继承者，并试图偏离传统共和党正统。但我并不确信除了少数播客和自媒体渠道之外，他们是否拥有扎实的机构结构来支撑这一提议。共和党并没有真正转变为一个具有深度参与度的大众会员制政党；许多移民执法人员的加入并非出于强烈的意识形态认同，而是看中了国家安全部门带来的经济利益与财政机会。一旦中期选举失利或下一次大选发生变数，这种模式能否长期维系仍是未知数。20世纪的成熟政党可以耐心等待5年、10年乃至20年的周期伺机而动，但MAGA极度依赖于短暂、善变且脆弱的现代媒体周期，这使得它既容易迅速崛起，也同样容易迅速崩溃。
+**[Speaker 3]**: 那一套太疯狂了。好。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: I find this very interesting and challenging, because Trump's first term and second term are visibly distinct. I truly believe that Trump's second term is far more institutionalized. During his first election victory, he and his entourage were genuinely surprised that they won in the end. That was not the case the second time. Initiatives like the Heritage Foundation's Project 2025 testify to how much better prepared they were, with a deliberate project of institutionalization being executed. The question of whether MAGA constitutes a mass movement akin to 20th-century right-wing mass politics directly intersects with the ongoing debate over whether Trump is a fascist. In his second term compared to the first, we see the partial transformation of the security state—for instance, turning ICE into an armed instrument and attempting to build a solid base of loyal supporters tied to state funding. Such militarized organizational structures do remind one of 20th-century political formations commonly associated with fascist politics. Yet at the same time, the persistent question is whether Trumpism can survive without Trump. There is the issue of figures like Tucker Carlson or Marjorie Taylor Greene and early loyalists who view themselves as the continuation of the movement while breaking away from orthodox Republican party lines. I am simply not convinced that, outside of a few podcasts and media outlets, they possess the institutional infrastructure to sustain this project. The Republican Party has not transformed into a mass-membership party. The recruitment of many ICE agents seems far less dependent on ideological conviction than on financial incentives and employment opportunities provided by the security state. If they lose midterm elections or future contests, I am not sure this configuration can endure over the long haul. A 20th-century party could bide its time across cycles of 5, 10, or 20 years before striking. MAGA, heavily reliant on fickle modern media cycles, can rise just as quickly as it can fall.
-
-</details>
-
-### 制度僵化、否决政治与权力的悖论
-
-**主持人**：我们在讨论中提到了机构的问题，但之前可能更多关注的是民间社会机构的僵化与石化。我认为这里还存在一个同样关键的维度，那就是国家治理体制与政府机构本身的僵化。这或许正好呼应了您刚才关于政治体系稳定性的论述。不仅是行政权力，几乎在任何现代治理形态中都存在这种困境：在美国，我们面临着极度分裂的党派政治，跨党派妥协的空间越来越小，制度性的阻碍和否决点不断增加，通过重要立法法案的能力随着时间推移严重萎缩。即便有法案勉强通过——比如由商会推动的基础设施法案——它在解决移民等深层危机上依然无济于事，大量政策最终被拖入漫长的司法诉讼。在欧洲，普遍的共识也认为欧盟机制造成了行动迟缓与科层脱节，权力在远离公众的地方运作。这是否解释了为什么大量政治能量正在涌入话语空间、媒体出版物和即时宣泄的舆论场？因为在话语场中表达不需要克服漫长复杂的制度阻力，能够给参与者提供即时的反馈与成就感。这在很大程度上反映了公众对现存机构深重的挫败感。现行机构历史悠久、程序繁琐，需要平衡各方错综复杂的利益，在其中推进改革极其艰难。金钱在政治中的声音固然很大，但我一直认为其真实效力被外界夸大了——在很多时候，巨额政治献金并不能轻易兑现预期的政治目标。像乔治·索罗斯（George Soros）这样投入数以百万计资金的人，尽管在阴谋论者眼中仿佛掌控一切，但从宏观政治走向来看，其真实掌控力其实非常有限。然而在精英层面，超级政治行动委员会和无限度竞选支出的合法化，加上日益庞大的游说网络，确实让富裕阶层更容易施加影响。这就构成了一个悖论：社会底层自下而上的变革变得寸步难行，而精英阶层自上而下的政策推进也同样陷入泥潭。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: One thing we touched on earlier was institutions, but we were primarily speaking about civil institutions becoming petrified. I think there is also the issue of how governing institutions and government itself have become rigidified. This perhaps connects back to what you mentioned about how systems might achieve greater stability. In my view, it is not merely about an isolated branch of power, but the general form of government: in the United States, we have intensely divided politics, shrinking opportunities for bipartisan compromise, mounting veto gates, and a diminishing capacity to pass significant legislative bills over time. Even when major bills do pass—like infrastructure legislation pushed with the Chamber of Commerce—they lead nowhere when it comes to resolving contentious issues like immigration, and much of governance ends up bogged down in the courts. In Europe, the widespread perception is that the European Union creates sluggishness and exercises distant power over daily life. I wonder if the migration of political energy into public discourse, publishing, and media commentary is driven by the fact that discourse requires far less institutional friction and delivers immediate responses. It seems to reflect profound frustration with what can actually be achieved through formal institutions, which are ancient, cumbersome, and bound to balance competing interests. Money in politics can be very loud, but I often think its decisive impact is overstated compared to human agency, because money frequently fails to achieve its intended political objectives in America and elsewhere. Figures like George Soros spend millions, yet looking at the broader political trajectory, he clearly does not possess the total control attributed to him by conspiracy theorists. Nevertheless, at the elite level, the legalization of unlimited campaign expenditures and the growth of lobbying have made it easier for elites to assert their interests. This presents a paradox: meaningful social change has become impossible from below, yet execution has also become remarkably difficult from above.
+**[Speaker 3]**: One was crazy. Okay.
 
 </details>
 
-**学者 / 嘉宾**：这是一个需要深入剖析的历史谜题。我认为去机构化的历史进程不仅深刻重塑了社会，也深刻侵蚀了国家机器本身。自20世纪80年代和90年代以来的体制调整，通常被归入“新自由主义”的宏大叙事中，但在我看来，其内在逻辑要深远得多。一方面，这场变革对被视为经济复苏障碍的既有机构（尤其是被指责引发通货膨胀的工会组织）发起了协调一致的削弱与瓦解，试图通过消除这些中介组织来恢复所谓的“经济常态”；但另一方面，在国家层面，权力被系统性地转移到非民选的官僚与技术官僚机构手中（例如独立中央银行的设立），其初衷美其名曰是为了超越党派与阶级利益维护“全体公共利益”，使其免受大众民主和特定精英派系的政治压力。这种制度设计产生了两重深远后果：它一方面将政策制定与民意压力隔绝开来（尽管精英群体依然享有更多的游说通道，但也绝非畅通无阻）；另一方面，它极大地推高了你刚才提到的“否决权机制”（Veto Points）的吸引力。当公众和政治力量意识到无法通过正规制度渠道实现诉求时，唯一的手段就变成了启动“紧急制动开关”去行使否决权——哪怕我们无法建设自己想要的东西，至少要全力阻止我们反对的事情发生。这种防御性的否决逻辑在社会大众阶层中变得极具吸引力。但单纯消除这些否决点并不能解决根本问题，因为否决权的泛滥本身就是旧制度功能失调的直接产物。如果将西方体制与中国相比，若脱离中国共产党的领导和组织架构，单纯讨论中国的国家能力与发展机遇将毫无意义。在西方体制下，国家机构在整合精英派系与公众意愿方面的功能已经高度紊乱，公众对治理效能充满悲观。正是在这种体制陷入半瘫痪、常规治理举步维艰的背景下，特朗普以一种奇特的方式登上政治舞台：他能够把打破体制的过程包装成一场盛大的政治真人秀，签署各项声称废除出生公民权等激进举措的行政命令并直接抛向狂热的集会人群，宛如世界摔角娱乐（WWE）的赛场表演，从而在视觉和情感上满足了大众对冲破制度牢笼的渴望。
+**[AOC]**: 我觉得重要的是我们必须评估到底发生了什么。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: This is indeed a deeper historical riddle that warrants thorough investigation. The history of deinstitutionalization has affected society, but it has also profoundly transformed the state itself. The structural realignments of the 1980s and 1990s are often narrated simply as neoliberalism, but the underlying shift goes much deeper. On the one hand, there was a concerted assault on institutions deemed impediments to economic recovery—especially labor unions, which were blamed for inflation—asserting that they had to be dismantled to restore economic normalcy. On the other hand, at the state level, there was a deliberate transfer of authority toward unelected, non-majoritarian technocratic institutions. Central banks were declared independent to manage the economy supposedly in the neutral interest of all, explicitly insulated from democratic and elite political interference. Crucially, this mechanism accomplished two things: it detached governance from popular and elite pressures (though elites naturally retain greater access, it is far from seamless), and simultaneously, it vastly amplified the appeal of the veto options you described. When people realize they cannot achieve substantive policy goals through existing institutional channels, the default strategy becomes creating emergency switches and veto gates—stopping what they oppose even if they cannot build what they desire. This veto mindset has become immensely appealing across broad swathes of society. Merely eliminating veto gates will not solve the underlying crisis, because the reliance on vetoes is a symptom of institutional dysfunction. When compared with China, analyzing developmental capacity without the central role of the Chinese Communist Party would be meaningless. In Western systems, the capacity to aggregate elite factions and public opinion has fractured, breeding profound governance pessimism. In this context, Trump's ascendancy represents a peculiar phenomenon: he stages a spectacular show of shattering the gridlocked system, signing sweeping executive orders—such as attempting to revoke birthright citizenship—and tossing them into the crowd like a WWE spectacle, creating the visceral illusion of decisive action where normal institutions have failed.
-
-</details>
-
-<!-- chunk 5/5 -->
-
-### 行政权力的失控与国家能力的幻象
-
-**Guest**: 特朗普试图打破行政国家的枷锁，但事实证明他并未真正破解其中的制度密码。与前几任总统相比，他在通过常规法律程序推进议程方面所取得的实质立法成果其实更少，其推行的大量行政举措最终都在联邦法院搁浅。像“政府效率部”（DOGE）这样的尝试，在初期往往展现出惊人的势头并迅速推进，但一段时间后便陷入停滞甚至彻底崩溃。他似乎总是被接踵而至的现实事件所裹挟——例如卷入针对伊朗的冲突与战争升级，而这些局面显然并非他所能掌控。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Trump attempted to take on administrative functions, but as it turned out, he couldn't really crack the code. He passed fewer formal laws than many other recent presidents, and a large portion of what he attempted to do ended up tied down or reversed in the courts. Initiatives like DOGE move initially with tremendous momentum and acceleration, but after a short while, they run into structural walls and begin falling apart. He appears perpetually caught off guard and buffeted by unfolding crises. He gets dragged into escalations with Iran, which are clearly outside of his deliberate control.
+**[AOC]**: And I think that what's important is that we have to assess what.
 
 </details>
 
-**Guest**: 因此，人们不禁要问：除了特朗普所制造的这一整套政治奇观与注意力轰炸之外，在底层究竟发生了什么？对于普通公众而言，生活真的发生改变了吗？物价和生活成本下降了吗？美国的治理状况变好了吗？是否真的有人在掌控全局？答案依然是否定的。如今唐纳德·特朗普仿佛在各种会议中昏昏欲睡，而在即将到来的中期选举中，他们很可能会遭遇挫败。这种普遍的无力感表明，既没有人真正掌控大局，也没有现成的机制能够扭转这种失控。
+**[Ezra Klein]**: 你是说，这场运动在某些立场上走得太远了吗？毕竟你曾短暂支持过“削减警察经费”的想法。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: So beyond the sheer spectacle Trump generates, what is actually happening beneath the surface? For the general public, has anything fundamentally changed for the better? Have prices and the cost of living actually come down? Is the state coping effectively? Is anyone genuinely in control of the situation? Once again, the answer is no. Now you see Donald Trump appearing disengaged, drifting off during high-level meetings, while their coalition faces real risks in the midterms. There is a pervasive sense that nobody is truly at the wheel, yet no alternative faction has a coherent grip on power either.
-
-</details>
-
-### 西方的政治极化与体制合法性困境
-
-**Host**: 这里似乎存在一个深刻的两难困境：西方世界正处于一种极其动荡甚至危险的政治极化与“超级政治”状态之中，但非自由主义体制也同样面临着严峻的系统性挑战。例如，中国的工业与技术发展极其迅速，带给西方的竞争压力与日俱增；然而面对这种外部冲击，西方体系却并不清楚应当如何有效应对。西方政客虽然在个人层面表现得极为活跃，各种争论与政策提案层出不穷，但最终却普遍缺乏将其转化为长期战略承诺与具体落地的执行力。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: There seems to be a real dilemma here. The West appears to be locked in a volatile political state that feels inherently precarious, yet illiberal regimes outside the West have not solved these systemic governance dilemmas either. China is advancing at rapid speed, ramping up systemic pressure on the West, yet Western leaders seem at a loss regarding how to coordinate an effective response. While politicians in the West are personally very active and full of policy talk, there is a distinct lack of institutional capacity to follow through and deliver tangible, long-term strategic action.
+**[Ezra Klein]**: Was it, I mean, did the movement go too far with some of those positions? I mean, you briefly supported the idea of defunding the police.
 
 </details>
 
-**Guest**: 确实如此。如果从“输入合法性”（input legitimacy）与“输出合法性”（output legitimacy）的框架来看，非自由主义国家并不具备西方意义上的选举参与机制作为输入合法性来源。然而，正如我们所见，像反清零抗议等事件依然促使决策层迅速调整政策，表明其体系内部存在特定的反馈与自我修正张力。而在西方，尽管选民投票率在激增，参与热情高涨，但这种输入合法性却日益脱离实质的治理产出与国家能力，导致公众对制度效能产生深层怀疑。
+**[AOC]**: 我觉得在那段时间，尤其是在新冠疫情期间，奥弗顿之窗大幅打开了。我们处于封控之中，因为那些封控，失业率达到了我们见过的最高水平之一。我觉得当时大门真的敞开了，人们愿意尝试任何能让我们走向更好境地的政策。我其实觉得当时进行的讨论是相当富有成果的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Yes, exactly. If we frame this in terms of input and output legitimacy, non-liberal regimes lack formal democratic electoral mechanisms as their source of input legitimacy. Yet, as demonstrated during the COVID policy reversals, public protests still forced leadership to rapidly reconsider its trajectory, showing distinct internal boundary negotiations. In parts of the West, we are witnessing a surge in electoral turnout and participatory noise—an explosion of input—yet it fails to translate into effective governance, leaving the state incapable of meeting baseline structural demands.
-
-</details>
-
-### 欧洲精英的战略瘫痪与制度赤字
-
-**Guest**: 面对来自外部的激烈地缘政治与经济竞争——无论是中国的产业崛起，还是特朗普关税政策所施加的单边压力——欧洲精英阶层完全处于一种无所适从的状态。虽然市面上流传着若干份重振竞争力的战略报告，但缺乏能够落地的具体方案，更缺乏能够将分散派系凝聚起来、为2020年代欧洲提供全面重启的制度基础设施。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: When confronted with direct challenges—such as intensifying competition from China or the geopolitical and economic shock of Trump's tariff offensive—European elites are completely adrift, searching in vain for coherent answers. There are plenty of policy papers and proposals circulating, but there is no executable blueprint. Crucially, Europe lacks the institutional infrastructure required to align conflicting factions and deliver a structural reset for the 2020s.
+**[AOC]**: Well, you know, I think, I think that during this time and during, especially during COVID, there was a huge opening of the overton window. We were shut down. There was some of the highest unemployment rates that we have seen because of those shutdowns. And I think that the doors were really open in trying to entertain any and every policy that was going to get us to a better place. And I actually think that the discussions that had, that were had in that time were quite fruitful.
 
 </details>
 
-**Guest**: 具有讽刺意味的是，像我这样持有左翼立场的观察者，如今却不得不对建制派精英喊话：“请你们振作起来，构建起能够协调各方行动的制度能力。”回顾欧洲过去几十年的政策轨迹，这种精英治理的制度赤字已经变得尤为刺眼。
+**[Ezra Klein]**: 我觉得她在那里描述的，正是网络政治如何让一些真实存在、植根于现实世界的想法，以某种人们不再愿意捍卫的形式和方式表达出来。所以我觉得这里存在一种联系：哪怕是身处制度之中的人，以及制度和集体运作的方式，那些人也同样在网上互相沟通、互相发推、互相转发。Donald Trump 就是通过 Truth Social 与共和党沟通的。所以，仿佛制度和数字世界是两个截然分开的领域，这在我看来并不真实。我看着领导这些制度的人通过数字世界彼此沟通。因此，这些制度最终也陷入了同样的来回摇摆、略显失控的震荡状态。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: The strange paradox of our moment is that from a left-wing perspective, one finds oneself urging the technocratic elite: "Please get your act together and build the institutional capacity necessary to coordinate your warring factions." Reflecting on European policymaking over the past decade, this institutional atrophy and paralysis among leadership has become glaringly obvious.
-
-</details>
-
-### 从后政治、反政治到超级政治的历史演进
-
-**Guest**: 理解我们当前处境的一种方法，是回顾大众政治演进的几个历史阶段。首先是相对平静的1990年代“后政治”（post-politics）时代——在比尔·克林顿和托尼·布莱尔的领导下，伴随着冷战结束与“历史终结论”，政治被去意识形态化，沦为纯粹的行政与经济管理，人们普遍认为重大意识形态冲突已经终结。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: One way to map this trajectory is to look at the historical progression of mass politics. We had the placid "post-political" consensus of the 1990s—under figures like Bill Clinton and Tony Blair—where, with the fall of communism and the proclaimed "end of history," politics was depoliticized into technocratic administration, and ideological conflict was declared obsolete.
+**[Ezra Klein]**: I think what she's describing there is the way online politics led ideas that are real and rooted in the real world to sort of take some forms and be expressed in ways that people no longer wish to defend. And so the way I think there's a connection here is that the people even who are institutions and the way institutions work and collectivities work, those people are also communicating with each other online and tweeting at each other and retweeting each other. Donald Trump communicates with the Republican Party through Truth Social. So sort of saying there are these two spheres, institutions and the digital world. It doesn't feel real to me. I watch people who lead these institutions communicating with each other through this digital world. And thus the institutions end up in a kind of, like a, like a, the same sort of back and forth, slightly wild oscillation quality.
 
 </details>
 
-**Guest**: 随后是2008年全球金融危机之后爆发的“反政治”（anti-politics）浪潮——例如“占领华尔街”运动和“茶党”运动。这一时期的核心特征是对政治本身的普遍厌恶与排斥，人们拒绝既有的建制框架与传统政治形式，试图通过自发抗议来瓦解既有权威，但并未构建起持久的替代组织。
+**[Anton Jaeger]**: 是的。非常明显，当代世界典型的政治化模式也会影响人们与制度建立联系的方式。在这个问题上，我要说的是，超政治在不同群体中显然以不同的速度运转。所以对于职业政治人物，和对于比如好几次选举没投票、也不以政治为业的选民来说，超政治会产生非常不同的影响。我们在普通民众及其与政治的关系中检测到的那种波动性或短期主义，同样会在置身于这些制度之中的人身上找到对应的体现。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Then came the post-2008 financial crisis era of "anti-politics"—manifested in movements like Occupy Wall Street and the Tea Party. This phase was defined by a visceral hostility toward politics as such, rejecting established political parties and institutions entirely, yet failing to build durable organizational alternatives to replace them.
-
-</details>
-
-**Guest**: 而我们如今所身处的，则是“超级政治”（hyperpolitics）时代。它的特征是政治化程度的极度膨胀与碎片化扩散：一切日常议题都被高度意识形态化，充满愤怒、宣泄与破坏性冲动，但在面对僵化的官僚体系时，却无法凝聚成持久的制度性力量来推进实质变革。无论是关于移民、对外贸易还是对华关系的争论，都被卷入了无休止的文化战与数字狂欢之中。在美国，我们既看到了DSA等激进左翼力量的活跃，也见证了MAGA运动的狂热动员。这种充满活力的政治参与固然存在，但核心问题在于：这种高度情绪化、碎片化的能量是否仅仅会停留在破坏与虚无主义层面，而无法沉淀为构建崭新、持久制度的力量？
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Today, we inhabit the era of "hyperpolitics." It is characterized by an intense, ubiquitous politicization that is fundamentally disruptive yet organizational shallow. While people are hyper-aware and every cultural marker becomes ideologically charged, this energy collides with an ossified bureaucracy incapable of translation into structural change. Everything from immigration to trade policy with China becomes intensely polarized. We see flashes of mobilization—from the resurgence of the American left around the DSA and Mamdani to the populist right. Yet the decisive question remains: will this hyper-politicization exhaust itself in nihilistic disruption, or can it generate the institutional muscle required to build something lasting?
+**[Anton Jaeger]**: Yes. It's very clear that the types of politicization that are typical of the contemporary world also have an effect on how people affiliate with institutions. There, I would say, hyperpolitics obviously moves at different speeds in different groups. So with the political professional and the, let's say, voter who maybe hasn't voted in a couple of elections and isn't professionally involved in politics, obviously, hyperpolitics is going to have very different effects. So the volatility or the short-termism, which we detect in a general population and their relationship to politics, will also find its counterpart even with subjects that find themselves in these institutions.
 
 </details>
 
-### 葛兰西的怪物时刻与政治素养的觉醒
+我认为 AOC 是一个非常引人注目的例证，但其实也可以用其他几个人物来论证：之所以一个人可以轻而易举地撤回某些立场，或者在几年后收回当时叫嚣得很响亮的承诺，是因为许多这样的政治选择和偏好背后，似乎并没有一个坚实的意识形态。而且——这对故事的制度侧面很重要——没有一个你可以用来约束自己的纲领。在整个20世纪，政党始终有带领它们前进的领袖或某些有魅力的人物，始终有比其他人更具个人色彩的成员。但与此同时，有一个大家都可以用来定位自己的纲领。这意味着改变或违背那个纲领中的某些内容，是要付出代价的。
 
-**Host**: 这让人联想到你在书中使用过的达尔文式演化比喻——当前的混乱是否正是旧秩序瓦解、新秩序重构过程中不可避免的阵痛？从加拿大到欧洲，旧有的治理模式正在崩溃，我们处于充满不确定性的过渡期。正如人们经常引用葛兰西的名言：“旧世界正在死去，新世界尚未诞生，在这个过渡期中会出现形形色色的病态与怪物。”我们是否必须经历这轮烈火的淬炼？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Host**: This brings us back to the evolutionary metaphor you invoked earlier: is this friction a necessary crucible for renewal? Across Canada, Europe, and beyond, old models are breaking down, leaving us in a turbulent interregnum. As the popular Gramsci quote goes, "The old world is dying, and the new world struggles to be born: now is the time of monsters." Are we simply condemned to pass through this trial by fire before anything coherent emerges?
+Which I think is a striking illustration for AOC, but could make the argument for a couple of other figures as well, is that the reason one can easily rescind certain positions or then step back on commitments that were made quite vociferously a couple of years ago, is that there doesn't really seem to be a solid ideology behind many of these political choices and preferences. And, and this is important for an institutional side of the story. There isn't a sort of program to which you can tie yourself. And across the 20th century, I mean, political parties always had leaders or certain charismatic figures that led them forward. They always had people that were more individualized as a member of their party than others. But at the same time, there was a program around which everyone could orient themselves. And this means that changing or reneeding on some of those aspects of that program came with, with costs.
 
 </details>
 
-**Guest**: 葛兰西当年在法西斯主义统治下的意大利所目睹与经历的正是那种历史裂变。我并不认为我们今天处于革命前夜的极端状态，但我们确实站在一个必须做出根本性制度抉择的关键节点。
+而 AOC 的问题在于，她确实和 DSA 有关系。DSA 显然不是一个正式政党，而是一个社会主义组织。但问题是：她听从的、或者说她觉得自己必须向其负责的 DSA 纲领是什么？当她决定现在要走另一条政治道路时，他们又该如何约束她？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: That was indeed the situation Gramsci was living through and analyzing in interwar Italy. While I don't believe we are currently in a pre-revolutionary scenario, we are undeniably at a juncture that forces structural choices, particularly for the left.
-
-</details>
-
-**Guest**: 与此同时，超级政治并非全无积极意义。它在客观上大幅提升了大众的“政治素养”（political literacy）。如今越来越多的人深刻意识到，自己日常生活中的切身处境——无论是高昂的房租、恶劣的基础设施道路，还是超市里的物价上涨——在本质上都取决于政治决策。人们认识到“政策决定了我的生活，而政治行动有可能改变现状”。尽管社交媒体上充斥着阴谋论、虚假信息与令人心力交瘁的极端争吵，以至于许多人怀念1990年代和2000年代那种家庭聚会上不谈政治的平静岁月，但我的书中绝非要否定政治化本身。大众关心政治是一件好事，我们应当告别那种去政治化的虚幻和平；关键的挑战在于，我们如何超越单纯的道德愤慨与线上极化，探索出能够承载这种政治热情的制度组织形态。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: Furthermore, hyperpolitics has brought a meaningful increase in mass political literacy. Everyday citizens now recognize that key aspects of their material lives—rents, road conditions, grocery prices—are directly tied to political decisions. The understanding that "policy shapes my lived reality and politics can alter it" has taken root. Of course, the internet is flooded with conspiracy theories, noise, and exhausting discourse that makes people nostalgic for the 1990s and 2000s when families avoided political arguments at holiday dinners. But my book does not advocate a retreat from politicization. Mass engagement with politics is healthy and necessary; the real task is discovering institutional forms capable of expanding beyond superficial online grievance into genuine collective agency.
+And the question with AOC is, well, she has a relationship to the DSA. The DSA is obviously not an official political party. It's a socialist organization. But the question is, what is the DSA's program she's listening to or she feels she has to be accountable to? And how can they discipline her when she then decides that she now wants to pursue a different political path?
 
 </details>
 
-### 嘉宾的三本推荐书目
+我认为这就是我说的“不同速度的超政治”。在普通民众那里，就是从一个主题跳到另一个主题。但即使对职业政治人物来说，这也意味着意识形态一致性的下降，甚至让人产生疑问：“我的党派路线是什么？”或者“我改造社会的长期愿景是什么？”
 
-**Host**: 感谢你带来的深刻洞见。在节目尾声，按照我们的传统，你能为读者和观众推荐三本你正在阅读或深受启发的书籍吗？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Host**: To wrap up our discussion, what three books would you recommend to our audience?
+And I think that's the hyperpolitics at different speeds I'm talking about. In the general population, it's, let's say, hopping from one theme to another. But even for political professionals, it means a decline in ideological consistency or even the question of what is my party line? Or what is my long-term vision for the transformation of society?
 
 </details>
 
-**Guest**: 我挑选了三本风格截然不同、横跨不同类型的著作：
+### 过去的大众政党时代
 
-第一本是波兰裔马克思主义历史学家伊萨克·多伊彻（Isaac Deutscher）所著的**《托洛茨基三部曲》**（《武装的先知》、《解除武装的先知》、《流亡的先知》）。多伊彻在三十岁出头移居英国并掌握英语后，写就了这部20世纪最杰出的政治人物传记之一。这部作品不仅在托派内部极具声望，据说连托尼·布莱尔以及众多新保守主义思想家都曾研读过它。我在二十岁出头时初读此书，最近又重听了有声书版本，其叙事之宏大、文笔之优美令人叹为观止。它不仅是一部引人入胜的人物传记，更是一部波澜壮阔的20世纪革命政治史，即便在今天读来依然具有极强的现实对照意义。
+**[Ezra Klein]**: 你在书里讲述了关于其他政治时期的历史故事。也许值得在其中一个时期多停留几分钟，特别是“大众成员制政治”。我觉得你在这部分描述的更多是欧洲政党，而不是向来有些不同的美国政党。但如果你是2026年的美国人，想要在头脑中置身于那个世界，会觉得它如此遥远陌生，所以我希望你能描绘一下那幅画面：在你描述的那个时期，身处这些政党之中至少是什么样的体验。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: I’ve selected three distinct books from very different genres.
-
-The first is the classic **Trotsky trilogy** by Isaac Deutscher (*The Prophet Armed*, *The Prophet Unarmed*, *The Prophet Outcast*). Deutscher was a Polish-Jewish historian who learned English in his thirties and went on to write one of the most brilliant political biographies of the twentieth century. While foundational for Trotskyists, it was famously read by figures across the spectrum, from Tony Blair to early neoconservatives. I first read it in my early twenties and recently revisited the audiobook; it remains an absolute masterpiece of political history and literary craft that speaks powerfully to our current dilemmas.
+**[Ezra Klein]**: You tell a historical story in the book about these other periods in politics. And maybe it's worth sitting in one of them for a few minutes, which is particularly mass membership politics. And I think you're more describing European political parties in this than American political parties, which have always been somewhat different. But it's such a different world to try to mentally inhabit if you're an American in, you know, the year 2026, that I'd like you to sort of draw that picture, that what it was like to be at least in some of these parties, you know, in this other period that you're describing.
 
 </details>
 
-**Guest**: 第二本是比利时作家威廉·埃尔斯霍特（Willem Elsschot）写于1930年代的中篇小说**《奶酪》**（*Kaas*）。这本小说篇幅精炼，讲述了一个随着家庭开销增加、渴望致富的中年普通小职员，在机缘巧合下成为一名全职奶酪批发商的故事。讽刺的是，主人公本人极其厌恶奶酪且一生从不食用奶酪，但为了经商成功却不得不深陷其中。我认为这是献给21世纪消费主义社会的一则极其优美且深刻的现代寓言——在当代社会中，买卖商品与市场营销已经成为一种近乎强迫症式的全民狂热，但身处其中的人们却对自己所制造、买卖的具体产品本身表现出彻底的冷漠与疏离。
+**[Anton Jaeger]**: 我描绘的这幅图景很大程度上依赖于左翼的案例。但我也想强调，这并非左翼独有，右翼也有类似变体。但当时的情况是，成为一个政党的成员并不是一个可选项，它往往是在家族中代代相传的。所以在很多情况下，它是世袭的。把它描述成“自愿的”几乎有些棘手，因为离开一个政党或不投票给它所面临的社会污名会相当严重，你甚至可能不得不搬离自己住的街区。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: The second book is Willem Elsschot’s 1933 novella, **_Cheese_** (*Kaas*). It is a relatively concise and accessible story about an ordinary clerk who, burdened by growing family expenses, attempts to become a successful businessman by setting up a wholesale cheese enterprise. The comic tragedy is that he utterly detests cheese and never eats it, yet devotes his entire life to marketing it. It serves as a brilliant parable for 21st-century hyper-capitalism, where the compulsion to buy, brand, and sell has become an all-consuming obsession, entirely decoupled from any genuine care or regard for the actual commodities being traded.
-
-</details>
-
-**Guest**: 第三本是法国著名作家米歇尔·维勒贝克（Michel Houellebecq）的非虚构回忆录**《我生命中的几个月》**（*Quelques mois dans ma vie*）。维勒贝克作为小说家，其思想在《超级政治》一书中也占据了重要位置。这部作品并非虚构小说，而是他在经历了一段极其荒诞、混乱的个人生活风波（包括卷入一部荷兰色情电影合约纠纷）后写下的反思录。他在书中以此为切入点，对当代的性关系、文化战争、政治极化与道德恐慌展开了极其尖锐且具穿透力的哲学沉思。维勒贝克的文字虽然常常显得古怪且充满争议，但他对现代文明病态的先知般洞察力极为罕见。如果你想理解当代文化撕裂与超级政治的心理根源，阅读维勒贝克是一个绝佳的切入点。
-
-<details>
-<summary>Original English</summary>
-
-**Guest**: The final book is Michel Houellebecq’s personal memoir, **_A Few Months in My Life_** (*Quelques mois dans ma vie*). Houellebecq is a central reference point in my analysis of hyperpolitics. This is not a novel, but a frank autobiographical account of a chaotic and surreal episode in his personal life involving an ill-fated Dutch art film project. From that bizarre scandal, he launches into a profound, razor-sharp meditation on contemporary sexuality, culture war politics, and institutional decay. Houellebecq is a provocative, prophetic figure whose diagnosis of our cultural moment is indispensable for understanding the psychological terrain of modern hyperpolitics.
+**[Anton Jaeger]**: So the portrait I'm painting is very much reliant on cases on the left. But I also want to highlight that it's not exclusive to the left. There are right-wing variants of this. But the case was that to be a member of a political party was not something optional and was often something that was handed down in families. So it was hereditary in many cases. Describing it as voluntary is almost tricky insofar as the social stigma for leaving a party or for not voting for it would be quite severe. You might have to move out of your neighborhood.
 
 </details>
 
-**Host**: 精彩的推荐。非常感谢你今天的分享！
+与此同时，这也意味着你的选举选择很大程度上取决于你的制度成员身份。你要投给谁根本没有悬念，因为你已经是成员了。这意味着你的政治偏好完全由你的归属关系决定。显然，这也意味着政党对你的私生活也有很大的控制权。比如在20世纪70年代，就有过法国共产党党员不被允许购买或驾驶某些汽车的案例。当然，基督教民主党派对卧室里发生的事情也有非常强烈的看法。
 
-**Guest**: 谢谢你，非常感谢。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+And at the same time, it also meant that your electoral choice was very much a function of your institutional membership. And there was no question who you were going to vote for because you were already a member. And this means that your political preferences were completely determined by the affiliation. And that obviously also meant that the party had a lot of control over your private lives as well. So there are cases in the 1970s, for example, that members of the French Communist Party were not allowed to buy certain cars or drive them. Of course, the Christian Democratic Parties had very strong views on, let's say, what happened in the bedroom.
 
-**Host**: Thank you so much for joining us.
+</details>
 
-**Guest**: Thank you.
+而且在很多情况下，那也是一个非常威权的世界。我不想假装它是平等主义的，好像人们能完全掌控这些政党。但那种成员身份是沉浸式的。它有时可以持续一生，而且退出成本非常高。
+
+<details><summary>Original English</summary>
+
+And it was a very authoritarian world in many cases as well. I don't want to pretend as if it was egalitarian, as if people had complete control over these parties. But membership was immersive. It was sometime, something that could last a lifetime and for which the exit costs were quite high.
+
+</details>
+
+当然，美国非常不同，因为美国从未像欧洲那样发展出大众政党。这可能与美国很早就实现了民主化有关。但与此同时，我想反驳那种认为美国政党在过去50到60年——也就是我涵盖的这个时期——没有发生深刻转型的观点。因为即使是更偏向于国家而非社会一部分的政党，它们过去依然拥有公民社会组织构成的腹地，特别是就民主党而言，比如工会或各种少数群体利益组织。
+
+<details><summary>Original English</summary>
+
+Now, of course, the US is very different because the US never developed mass parties in the way that Europe did. That probably had to do with the fact that the US democratized very early. At the same time, I want to resist the idea that American parties haven't been profoundly transformed in the last 50 to 60 years, the period I'm covering. Because even as parties that are more part of the state than of society, they still had this hinterland of civil society organizations, particularly in the case of the Democratic Party, for example, unions or different minority group interests.
+
+</details>
+
+**[Ezra Klein]**: 我想黑人教会就是这方面的一个很好的例子。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The Black Church would be a good example of this, I think.
+
+</details>
+
+**[Anton Jaeger]**: 是的。当然，宗教机构非常非常重要，长期以来对两党都是如此。但随着这片腹地开始萎缩或干涸，这也意味着即使是并非大众政党的美国政党，也重新配置了它们与整个社会的关系。它们现在履行的职能，与整个20世纪相比已经非常非常不同。当然，正如我所说，这是一个不同的故事，因为这里从未存在过我们所熟悉的欧洲那种成员制模式。这意味着美式超政治的故事，必须用不同于欧洲变体的方式来讲述。
+
+<details><summary>Original English</summary>
+
+**[Anton Jaeger]**: Yes. And of course, religious institutions are massive, massively important and have been for both parties for a while now. But even as that hinterland has started to shrink or desiccate, that also meant that even American parties that are not mass parties have reconfigured their relationship to society as a whole. And they now fulfill a very, very different function than they did across the 20th century. Of course, as I say, it is a different story because there never was the membership model as we knew it in Europe. And this means that the story of hyperpolitics, American style, has to be told differently than the European variant.
+
+</details>
+
+**[Ezra Klein]**: 读到书里那部分时，我在想的一件事——你这里也提到了——是粗略一听，那对人们来说似乎挺美好的。现在我们的政党空心化了，一切都变得太快，你没法把意识形态延伸到公民归属感、公民成员身份和公民行动的实际结构上。但你描述的那些更具总体性的政党，带来了很多可怕的后果。你也提到了右翼政党、法西斯政党、纳粹：确实，意识形态可以把你带入一个沉浸得多得多的世界，在那里退出成本高得多，全面意识形态灌输的压力也更持续。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of the things that I thought about reading that part of the book, and you're signaling it here, is that I think at a high gloss, that sounds good to people, right? This idea that we have hollow political parties now and everything just moves too fast. You can't stretch ideology over an actual structure of civic belonging and civic membership and civic action. But these much more totalizing parties that you describe, it led to a lot of horror, among other things. And you sort of gesture at the parties of the right, fascist parties, the Nazis, that it is the case that ideology could bring you into a much more immersive world where the cost of exit was much higher and the pressure for total ideological indoctrination was more constant.
+
+</details>
+
+那么，这是值得怀旧地回顾的东西吗？我觉得“灌输”并不是一个我们会充满温情去回顾的概念。让一个政党坐在那里告诉我该如何看待世界上的每一件事，而且如果我不那样看，它就能在社交上、甚至可能在恩庇制模式下在职业上惩罚我——那也不是一个我那么渴望生活的世界。
+
+<details><summary>Original English</summary>
+
+So is this a thing to look back on with nostalgia? I mean, indoctrination is not a concept I think we look back on with a lot of fondness. And having a party sit there and tell me how I should look at everything in the world and be able to socially or possibly professionally in patronage models punish me if I don't look at it that way. That's not a world I'm so eager to live in either.
+
+</details>
+
+**[Anton Jaeger]**: 不是的。所以我谈到了那个制度中不平等的方面。这本书也希望保持一种聚焦的模棱两可，不对那个世界抱有太多怀旧情绪，讲清楚它对某些人来说可能有多么令人不快。当然，书的开头就描绘了20世纪90年代和21世纪初的一些人物，他们很高兴能从那个世界中解放出来，也恰恰因为那些制度不再主宰他们的生活而体验到了某种程度的个人自由。书里也提出了这样一个想法：人不能克隆恐龙。我们不能提取那些政党的 DNA，把它们植入当下，然后指望它们能复活并在当前的环境中生存下来。
+
+<details><summary>Original English</summary>
+
+**[Anton Jaeger]**: No. So I talked about the inegalitarian aspects of that system. And the book also wants to maintain a focused ambiguity without too much nostalgia about what this world was, how unpleasant it could be for certain people. It starts, of course, with portraits of figures in the 90s and 2000s who are happy to be liberated from that world, who also experience a degree of individual freedom precisely because those institutions don't dominate their lives anymore. And also with the idea that one cannot clone a dinosaur. So we cannot take the DNA of those parties and implement them in the present and hope that they will revive and survive the current environment.
+
+</details>
+
+与此同时，非常清楚的是，这里也存在一个权力问题。人们加入制度并不仅仅是因为不想孤独。那也是一个原因，我觉得它也是这本书在“社交危机”里讲述的故事的一部分。所谓的孤独流行病，显然也是这本书试图分析的去制度化的一部分。
+
+<details><summary>Original English</summary>
+
+At the same time, it is also very clear that there is a question of power there. People don't simply join institutions because they don't want to be lonely. That's also a reason, and I think it's part of the story that the book also tells in the crisis of sociability. The loneliness epidemic, as it's called, is obviously also a part of the deinstitutionalization the book is trying to analyze.
+
+</details>
+
+### 集体权力是否衰退
+
+但除了社交因素之外，政党也是集体权力的保障。它们是集体行动的工具。随着它们衰落，随着它们有时候那种沉浸式或极权式的方面消失，把个人偏好转化为集体行动也变得越来越困难。特别是在西方——我觉得有少数例外，也许中国和印度还保留着这种奇特的大众政党。但对其他地方而言，政党的衰落伴随着民众权力——尤其是来自底层的权力——的丧失或梯度下降。
+
+<details><summary>Original English</summary>
+
+But except for the sociability element, parties are also guarantees of collective power. I mean, they're instruments for collective action. And as they have declined and as sometimes their immersive or totalitarian aspects have disappeared, there has also been an increasing difficulty of translating individual preferences into collective action. Particularly in the West, I think there are a few exceptions to this. Maybe China and India that do have these weird mass parties left. But for the rest, the decline of parties has gone hand in hand with an inability or declining gradient of popular power, particularly from below.
+
+</details>
+
+**[Ezra Klein]**: 你能展开说说吗？这是人们有时会随口一说、然后很快带过的观点。请为我捍卫这个立场：1973年或1954年置身于美国政治中的某个人，比现在更有能力把个人政治诉求转化为集体权力、转化为政府改革？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Can you expand on that? That's a thing people sometimes say and then move very fast. Defend that position for me, that somebody sitting around in American politics in 1973 or 1954 was more capable of translating individual politics into collective power into governmental reform?
+
+</details>
+
+**[Anton Jaeger]**: 这方面是有政治学研究的。比如，关于公众偏好与政策结果之间的负相关关系。典型的例子比如“全民医保”（Medicare for All），一段时间以来它一直获得多数人支持，但得以实施的可能性却微乎其微。而且非常明显，在20世纪30年代……
+
+<details><summary>Original English</summary>
+
+**[Anton Jaeger]**: Well, there is political science research about this. So obviously about the negative correlation, for example, between public preferences and policy results. So, I mean, the typical case, for example, is Medicare for All, where there has been a majority for it now for a while, but the chance of it getting implemented. And it is very clear that the 1930s.
+
+</details>
+
+**[Ezra Klein]**: 这个例子非常弱。不同的州，我报道过这些斗争。“全民医保”，你做民调时，它的支持率很高。但接着你告诉人们：税会是多少，你现在的保险会被取消。支持率就掉下去了。这是一个非常常见的情况：对于一项复杂的政策，你可以在一开始设定好框架，人们会觉得太棒了；但这是一项巨大的变革，当你真正开始把变革落到他们头上时，他们会非常非常害怕。所以，在你做的这种历史对比中，我希望听到你捍卫这个观点：我们在另一个时代就真的更能如愿以偿地实现政治目标吗？我读过的很多这方面的政治学研究，都觉得有点混乱。所以我才要追问这一点，不想我们就这么滑过去。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: This is a very weak example. Different states, I've covered these fights. Medicare for All, you pull it, it polls high. You then tell people, here's what the taxes will be. Your insurance is going away. It polls low. And it's a very common thing, where you have a complex policy. You can frame it at the outset and people are like, great. And it's a gigantic change and they are very, very afraid when you begin actually putting the change on them. So in this comparative take you're making, like, I want to hear this defended, that we were so much better at getting what we wanted politically in another era. I found a lot of the political science on this when I do read it a little bit confused. So that's why I'm pushing this point before we just escape by it.
+
+</details>
+
+<!-- chunk 2/3 -->
+
+**[Guest]**: 是的，同样重要的是要记住，这并不是决定这种能力的唯一因素。还有国家能力的问题，还有其他类型的渠道需要考察。这只是其中一个要素，即这些机构的衰落如何对政策变革的能力产生了负面影响？
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Yeah, it's also important to keep in mind that this is not the only factor feeding into this capacity. There is a question of state capacity. There are other kind of channels that need to be examined. There is just one element, namely, how is the decline of these institutions negatively affected the capacity for policy change?
+
+</details>
+
+而且我确实认为，如果你看看所谓“新政秩序”在20世纪30年代和40年代的鼎盛时期——当时美国的福利国家得以建立，尽管它从未像欧洲那样宏大——它与当时的大众力量之间存在着非常明显的相关性。同样非常非常明显的是，在麦卡锡主义之后，特别是在民权运动被平息之后，这种大众力量的衰落与实际上难以迫使各方（尤其是美国商界阶层）做出让步，是同步发生的。当然，在欧洲情况有所不同，但同样非常明显的是，欧洲的福利国家并不仅仅是由技术官僚建立起来的，而是通过施加大众压力建立起来的。再次强调，大众压力本身并非天然是好事，它也可能带来非常负面的后果。
+
+<details><summary>Original English</summary>
+
+And I do think if you look at the heyday, let's say, of what is called the New Deal Order in the 1930s and the 1940s, when the American welfare state, which was never as spectacular as the European variant, was built, there is a very clear correlation with mass power there at the time. And it is also very, very clear that after McCarthyism, and particularly after the subduing of the civil rights movement, the fall of this mass power goes hand in hand with the difficulty of actually getting concessions, particularly from America's business class. Now, in Europe, it's different, but it's also very clear that, for example, Europe's welfare states were not just built by technocrats, but were built through the exercise of mass pressure. Now, once again, mass pressure is not an intrinsic good. It can have very negative consequences.
+
+</details>
+
+但与此同时，在我看来非常非常清楚的一点是，20世纪中叶在欧洲和美国建立起来的一系列社会权利，也是大众力量的产物，虽然不仅仅是大众力量的产物。在我看来，美国工会力量的衰落很可能与美国目前惊人的不平等程度有关，这一点似乎无可争议。当然，这是一种相关关系，其中的因果机制很复杂。但我认为这是一个例证，说明机构力量可以如何更具体地转化为政策结果。
+
+<details><summary>Original English</summary>
+
+But at the same time, there, to me, very, very clearly is a case that the set of social rights that were built up in Europe and the US in the middle of the century were also a function of mass power, not only a function of mass power. I mean, it seems indisputable to me that the decline of union power in the US probably has something to do with the staggering levels of inequality that the US currently has. Now, it's a correlation, and then the causal mechanism is complicated. But I think that's one illustration of how, let's say, institutional power can translate into policy results more concretely.
+
+</details>
+
+**[Ezra Klein]**: 我之所以一直追问这一点，原因之一是我认为现在有一种普遍的观点——而且我认为这个观点是正确的——那就是人们觉得自己在政治上特别无力。那么，思考这个观点的下一步就是：这究竟是一种主观感受，还是事实如此？我讲述你刚才说的那个故事的方式会有点不同。美国的政治体系在非常非常长的时间里都非常抗拒各种改革。大萧条打破了这个体系，在一段时间内实际上几乎摧毁了共和党。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of the reasons I'm pushing on this is that I think there is a widespread view, and I think this view is correct, that people feel particularly powerless over politics right now. And so then, like, the next step in thinking about that view is whether it is a perception or whether it is true. And, you know, I would tell the story you just told a little bit differently, right? You have an American political system that is very resistant to kinds of reform for very, very long periods of time. The Great Depression fractures the system. It functionally annihilates the Republican Party for a period of time.
+
+</details>
+
+富兰克林·罗斯福（FDR）能够通过那么多政策，并不是因为工会密度突然飙升。他能通过那么多政策，是因为当时民主党在国会占据了我们今天无法想象的主导地位。林登·约翰逊的“伟大社会”——福利国家又一次大规模扩张的时期——出现在肯尼迪遇刺之后。肯尼迪没能把事情做成。民权运动在很长一段时间里都受到南方势力在国会中的阻挠。在美国政治中，冗长辩论（filibuster）有几十年基本上专门被用来阻止民权法案。
+
+<details><summary>Original English</summary>
+
+FDR does not pass all that policy because all of a sudden, union density jumps. FDR passes all that policy because there is a level of democratic dominance over Congress that is unimaginable to us today. Lyndon Johnson's Great Society, where you have another big period of expansion of the welfare state, comes after Kennedy is assassinated. Kennedy is not getting things done. The civil rights movement is stymied for a very long time by southern power over Congress. The filibuster is used basically exclusively to stop civil rights bills for, you know, decades in American politics.
+
+</details>
+
+所以你会有这样一种间歇性的时刻，很多事情都能做成。但它们往往出于不同寻常的原因而来。我并不是说大众力量在其中不重要，顺便说一句，我确实同意你的看法，工会密度是我们不平等加剧的一个原因，当然，正如你所说，人们可以就此争论。我之所以提起所有这些，是因为在我看来，普通人在那些时代就拥有多得多的权力，这一点并不总是那么显而易见。你需要那样一个时刻，然后“奥弗顿之窗”（Overton window）裂开一条缝，突然之间很多事情就发生了。但这非常非常偶然。它并不是一个线性的过程，让你作为一名公民日复一日的努力，在大多数时候都能感觉到正在取得进展。
+
+<details><summary>Original English</summary>
+
+And so you have these sort of punctuated moments when a lot can get done. But they tend to come for unusual reasons. Now, I'm not saying mass power is important in that, and I do agree with you, by the way, that union density is a reason we've had inequality rise, becauseality that, as you say, people can argue over. The reason I bring all this up is that one of the things that does not always seem obviously true to me is that the average person had so much more power in these times. Like, you needed this sort of moment, and then, like, the, you know, the Overton window cracks open, and all of a sudden, a bunch of things happen. But it's very, very contingent. It's not a linear process in which the work you're doing as a citizen, day in and day out, is feeling it is getting anywhere most of the time.
+
+</details>
+
+### 注意力、可见性与政治无力感
+
+回到注意力这个话题——尽管我们经常谈论它，但我认为它在政治中仍缺乏足够的理论化——有一件事是，今天的人们对世界的了解要多得多。他们能够比以前更持续地了解多得多的事情。所以你拥有所有这些信息，而且这些信息现在被调校得比过去更能激起情绪。我怀疑的一点是，正是你知道了多少、以及你在每一刻被调动起多少情绪，再加上那种其实真实存在的无力感——个人拥有的权力很小，与你相连的机构也很少——这种混合制造了一种感觉：一切都是在没有你的同意、没有你的控制的情况下发生的。
+
+<details><summary>Original English</summary>
+
+One of the things, going back to attention, which I just think is under-theorized in politics, so much as we do talk about it, is that people today, they know so much more about the world. They know so much more about it so constantly than they could before. So you have all of this information, and the information is now tuned to be much more arousing emotionally than it was at another time. One of the things that I suspect is it is the mixture of how much you know and how much you are being made to feel at all moments. Mix in with, like, the powerlessness that actually is real, right? The amount of power an individual has, and then the amount of institutions you're tied to is low, that creates this feeling that everything is being done without your consent, without your control.
+
+</details>
+
+你没有任何办法去影响它。在今天的美国，在这种红蓝分明的体制下，如果你住在蓝州，你的选票在全国大选中几乎无关紧要；在非常红的州也是一样。每个人都知道你的州会投给谁，那你投什么票又有什么意义呢？我觉得我们总是想把这归结为个人能力的问题，但这究竟是个人能力的问题，还是你被卷入政治的程度与你缺乏能力之间的冲突？
+
+<details><summary>Original English</summary>
+
+There's no way for you to affect it. In America now, with the sort of red-blue system, where you live in a blue state, and, you know, your vote barely matters in national elections, you know, same thing in very red states, right? Everybody knows how your state is going to go, so what does it matter how you vote? That, that I think we always want to put this as a question of individual capacity, but is it a question of individual capacity, or is it a question of the amount you're being pulled into politics, and then your absence of capacity conflict with each other for you?
+
+</details>
+
+**[Guest]**: 两者都是，不过也许需要做一些修正。就第一点而言，我认为个人的无力感也并非完全没有先例。比如20世纪30年代、40年代，也许还有50年代初期大众政治的鼎盛时期，也正是核军备竞赛的开始；正如乔治·奥威尔所说，它是最反民主的武器，在很多人看来，这是20世纪无力感的最高体现。所以并不是说以前就没有这种东西。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Yes, to both, with some modifications, maybe, I'd say. So for the first, I think that individual powerlessness is also not completely without precedent. So the heyday of mass politics in, for example, the 30s and 40s, maybe a bit in the 50s, was also the start of the nuclear race, which to many people seemed as the supreme expression of powerlessness in the 20th century, is the most anti-democratic weapon, as George Orwell said. So it's not as if that wasn't with us before.
+
+</details>
+
+而且我也不想假装，仿佛今天重新制度化或重建这些机构，就自动意味着某些政策会更容易实施。因为即便在国家层面，也存在权力转移到了哪里的问题。我不认为在50年代和60年代，无论是在欧洲还是美国，像央行这样非选举产生的机构拥有像今天这么大的权力，而且它们在某种程度上并不以同样的方式受到民众压力甚至选举压力的制约。所以这并没有直接的保证。
+
+<details><summary>Original English</summary>
+
+And I also don't want to pretend as if reinstitutionalization or rebuilding those institutions today will automatically mean that they, it will become easier to implement certain policies. Because there is also a question of where power has moved, even on the level of the state. So I don't think that in the 50s and 60s, let's say, unelected bodies, both in Europe and the US, like central banks, had as much power as they do today, and they're not, let's say, subject to popular pressure or even electoral pressure in the same way. So there's no immediate guarantee.
+
+</details>
+
+它只是众多因素中的一个。所以我觉得，你确实需要在精英内部形成某种联盟，同时配合大众力量，才能达成其中一些政策结果。而且也有可能局势正好有利，最终事情就成了。我确实认为，过去20年我们在大西洋两岸目睹的政策僵局中，最重要的因素之一就是：尽管政治化程度上升了，大众力量的因素却被严重削弱了。这大概解释了为什么事情变得更难了。
+
+<details><summary>Original English</summary>
+
+And it's one factor among many. So you do, I think, have to have certain coalitions within the elite, together with mass power, to get some of these policy results done. And it could also be that the constellation is favorable, and then it turns out that it works. I do think that one of the most important factors in the policy blockage we're witnessing across both sides of the Atlantic in the last 20 years is that the factor of mass power has been severely reduced, even as politicization has risen. And that probably explains why it's become more difficult.
+
+</details>
+
+说到可见性不断增加的悖论，或者当代政治动员的动力，我完全同意。现在能够直接推送到你智能手机屏幕上的那些画面——无论是中东的种族灭绝，还是地球另一端的大规模屠杀——极大地提高了人们的政治意识。这种体验有一种即时性，但也有一种彻底的无助感。而且我确实认为这与过去不同：如果你在40年代和50年代听说核军备竞赛，你是从纸面上读到的，而不是像现在这样可以随时在客厅里看直播。现在你可以做到这一点，特别是如果你花很多时间在社交媒体上的话，这可能会加剧无助感。
+
+<details><summary>Original English</summary>
+
+When it comes to the paradox of increasing visibility, or the dynamics of contemporary political mobilization, I fully agree. I mean, the kinds of footage you can now get beamed onto your smartphone screens, whether it's the genocide in the Middle East, or, let's say, mass murder on the other side of the planet, increases political awareness greatly. So there's an immediacy to the experience, but there's also a feeling of complete helplessness. And I do think that's different in that if you heard about the nuclear race in the 40s and 50s, you read about it, but it's not something you could sort of livestream into your living room all the time. That is something you can do now, particularly if you spend a lot of time on social media, and that probably increases the feeling of helplessness.
+
+</details>
+
+**[Ezra Klein]**: 我觉得社交媒体另一个有意思的地方在于，它确实为自己提出的问题创造了一个答案。你在眼前看到了某种可怕的事情，你可以做的就是发帖、评论或者点赞。我确实认为这在某种程度上混淆了“行动”和“效果”。它是一种可能没有任何效果的行动。但它确实完成了一个即时的压力循环：你刚看到一件可怕的事，我们必须做点什么；好吧，在你所处的位置上，你能做的就是发帖。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of the other things I think is interesting about social media is that it does create an answer to the question it poses. You have seen something terrible in front of you, and what you can do is post, or comment, or like. And I do think it creates this somewhat confusion between action and effect. It's an action that may not have an effect. But it does sort of complete an instant stress cycle. You've just seen something terrible. We have to do something. Well, in the place you're in, what you do is post.
+
+</details>
+
+再说一次，我之所以聚焦在这里，是因为我认为这对政治精英来说比对任何人都更真实。我觉得我们所处的整个故事中，不寻常的一点就是精英们比其他任何人都更晕头转向。你可以回到沃尔特·李普曼（Walter Lippmann）的《公众舆论》（Public Opinion）——如果我没记错的话，应该是1922年出版的。我们脑海之外的世界与脑海之内的世界不同，我们对现实的描绘总是有缺陷的，那么我们该如何与这个自己并不真正理解的世界打交道？李普曼对此给出的答案是著名的相当令人不满意的回答：应该设立技术官僚精英委员会，由他们无所不知。这个答案最终明显是错的，原因之一就是它假设精英们不会晕头转向。
+
+<details><summary>Original English</summary>
+
+And again, one reason that I focus here is that I think this is truer for political elites than for anything else. And I think one of the unusual things about this whole story we're in is that the elites are more addled than anyone else's. So you go back to Walter Lippman's book, Public Opinion, which I think comes out in 1922, if I'm not wrong, right around there. And Walter Lippman's answer to the reality that the world outside our heads differs from the world inside our heads, that our pictures of reality are always flawed, so how do we engage with this world that we don't really understand, is this famously quite unsatisfying, well, there should be these technocratic elite panels, and they know everything. And one of the ways that that ends up being an obviously wrong answer is it assumed the elites would not be addled.
+
+</details>
+
+但事实上，现在没有谁比Donald Trump或Elon Musk、比白宫的高层人物更被社交媒体搞得神魂颠倒了；没有谁的注意力比那些把政治当作毕生事业的人更沉迷于这类信息了。我觉得这造成了一种奇怪的现象：普通人会转向那些成天投身于政治的人，寻找该做什么、该怎么感受、该加入哪里的线索。虽然不总是如此，但往往他们是最不该去问、最不该追随的人，因为他们是被这种政治注意力弄得最疯狂的人。
+
+<details><summary>Original English</summary>
+
+But in fact, nobody is more brain-addled right now by social media than Donald Trump or Elon Musk, you know, than the top people in the White House, that there is such a, that nobody is more attentionally hooked on this kind of information than the people who've made politics their life's work. And that just creates, I think, a strange thing, because, you know, normal people will then sort of turn to people who are engaged in politics all the time for cues on what to do and how to feel and where to join. And not always, but often, they're the worst people to ask or to follow, because they're the most crazed by these, you know, by this form of political attention.
+
+</details>
+
+**[Guest]**: 是的，所以从某种意义上说，这是一本主要“自下而上”写的书。它不只是写给左翼的，但它是从左翼视角写的。这意味着它描述了通过网络降低政治表达成本所带来的影响。就像你说的，面对一个明显的不公或道德丑闻，以前你也许得给报纸编辑写信，联系当地的政党负责人，或者站到广场中央大喊大叫。现在你可以做别的事情，你可以比以前更廉价、更轻松地进行政治表达。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Yeah, so this is a book that's mainly written from below, in some sense. I mean, it's not just for the left, but it's written from the left. And that means it describes the effects of, like, the declining cost of political expression through the online. So as you say, you're faced with an obvious wrong or a moral scandal, and before, you maybe had to write a newspaper editor, you had to, let's say, contact your local party chief, or you had to go and stand in the middle of a square and start shouting. Now you can do something else. You can express yourself politically much more cheaply and easily than before.
+
+</details>
+
+但随后也存在一个边际效益递减的问题。它很容易，但实际效果是什么呢？这就是政治表达成本的下降如何影响大众推动社会变革的能力的问题。
+
+<details><summary>Original English</summary>
+
+But then there's a question of diminishing returns as well. Like, it's easy, but what are the actual effects? Now, that is a question of how the decline in cost of political expression affects popular capacity for social change.
+
+</details>
+
+### 精英阶层的“超政治”
+
+当你从社会顶层来看时，正如你所说，那里也存在一种“超政治”（hyperpolitics）的变体。我认为第二届Trump政府的执政方式——它的短期主义、它缺乏规划的能力、它不愿规划的态度——也表明去制度化，或者精英不同派系之间的不协调，也对实际掌权的人造成了严重后果。最近有一个非常惊人的例子，就是Elon Musk接受《经济学人》（The Economist）主编的采访，场面非常惨烈。
+
+<details><summary>Original English</summary>
+
+When you look at it from the top of society, we can see, as you say, that there's also a variant of hyperpolitics there. I think the modus of government of the second Trump administration, its short-termism, its incapacity to plan, its unwillingness to plan, also indicates that deinstitutionalization, or incoherence between different factions of the elite, has also had severe consequences, let's say, for the people who are actually in charge. I mean, there's a really spectacular example of this, of Elon Musk being interviewed by the editor of The Economist recently. And, I mean, it gets very brutal.
+
+</details>
+
+**[Speaker 3]**: 但你明白为什么这会让人们觉得，这个拥有所有这些权力的人——他是世界首富——认为自己有权影响我们的政治吗？这就是为什么——我们一开始聊到这个的时候用了最高级——这就是为什么人们憎恨你。我的意思是，有些人确实憎恨你。
+
+<details><summary>Original English</summary>
+
+**[Speaker 3]**: But do you see why this makes people think that this man, who has all this power, he's the world's richest man, he thinks he has a right to influence our politics? It makes people, it's why, you know, we started this conversation saying superlatives. It's why people loathe you. I mean, some people do loathe you.
+
+</details>
+
+**[Speaker 4]**: 是的，有些人确实如此。
+
+<details><summary>Original English</summary>
+
+**[Speaker 4]**: Yes, some people do.
+
+</details>
+
+**[Speaker 3]**: 但你理解为什么吗？你认为你正在做的事情对西方民主有帮助吗？
+
+<details><summary>Original English</summary>
+
+**[Speaker 3]**: But do you understand why? Do you think what you're doing is helpful for Western democracy?
+
+</details>
+
+**[Speaker 4]**: 也许，也许有些人确实憎恨我。那很可能是真的。我不在乎。但是，正如你指出的，有2.5亿人关注我，我认为实际上喜欢我的人比不喜欢我的人多得多。而且我认为讨厌你和媒体的人比你意识到的要多得多。
+
+<details><summary>Original English</summary>
+
+**[Speaker 4]**: Maybe, maybe some people do loathe me. And that's, and that's probably true. I don't care. The, but, but the fact that, as you pointed out, a quarter billion people follow me is that I think a lot more people actually like me than don't. And I think a lot more people hate you and the media more than you realize.
+
+</details>
+
+**[Guest]**: 而且事后他还在自己的私人平台上公开侮辱她。但这次采访中令人震惊的地方在于，这是同一阶层的两名成员。他们在公共领域的中央互相大吼大叫。正常情况下，在另一种情境里，你会期待双方有某种阶级团结。如果我们是同舟共济的，我们就必须思考一个共同的项目。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: And he openly insults her also afterwards on his own private platform. But the striking thing about the interview is that these are two members of the same class. They're shouting at each other in the middle of the public sphere. Normally, in a different situation, you'd expect some class solidarity from both sides. And if we're in this together, we have to think about a common project.
+
+</details>
+
+而精英阶层严重分裂，尤其是在美国，在欧洲也是如此。他们实际上没有机构来调和他们的社会、行业和地域利益。而网络世界所做的，我觉得是加剧了这种“去极化”（dispolarization）——以至于他们无法从长远角度思考自己的利益是什么。所以我觉得超政治对精英阶层也产生了复合且非常严重的后果。只是这本书没有提供一个完整的理论模型来探究这些影响。
+
+<details><summary>Original English</summary>
+
+And the elite is severely divided, particularly in the US, but also in Europe. And they don't actually have institutions to reconcile their social, sectoral, geographic interests. And what the online world does is that it, I think, aggravates the dispolarization to such an extent that they cannot think long term about what their interests are. So hyperpolitics, I think, has compounding and very severe consequences for the elite as well. It's just that the book doesn't provide a full theoretical model of how you should probe these effects.
+
+</details>
+
+**[Ezra Klein]**: 我待会儿想回到这个话题，因为你确实在《新左翼评论》（New Left Review）上写了一篇非常有趣的文章，更偏这个方向，思考了Donald Trump。但我想先快速问一下：因为正如你所说，这本书是从左翼内部写的，你刚才说的一句话触动了我，就是你会期待Elon Musk和《经济学人》主编之间存在某种阶级团结。我能问一下你为什么会有这种期待吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I want to come back to that in a second, because you did write a very interesting piece in The New Left Review that is more in this direction and thinking about Donald Trump. But, but quickly, because, as you say, the book is written from within the left, something you said there pinged for me, which is that you would expect a kind of class solidarity between Elon Musk and the editor of The Economist. Can I ask why you would expect that?
+
+</details>
+
+因为当我回顾过去的采访时，不同国家的精英之间一直都存在巨大的分歧。Musk是一位高度右翼的美国精英，他把自己高度政治化了。在这个时间点上，他不只是某个普通的CEO。媒体往往也非常具有对抗性。比如我想到巴克利（Buckley）和维达尔（Vidal）的辩论，他们在电视直播上威胁要揍对方的脸。
+
+<details><summary>Original English</summary>
+
+Because when I look back on past interviews, you have huge divisions between, you know, the elites of different countries at all times. I mean, Musk is a highly right-wing American elite who has highly politicized himself. He's not just a, you know, random CEO at this point. The press is often very antagonistic. You know, I think about, say, like, the Buckley, the Dahl debates, where they're threatening to punch each other in the face, you know, on, on live television.
+
+</details>
+
+**[Speaker 5]**: 对，别再叫我“加密纳粹”了。
+
+<details><summary>Original English</summary>
+
+**[Speaker 5]**: Yeah, let's stop calling your crypto net face.
+
+</details>
+
+**[Speaker 6]**: 别再互相辱骂了。
+
+<details><summary>Original English</summary>
+
+**[Speaker 6]**: Let's stop calling names.
+
+</details>
+
+**[Speaker 5]**: 否则我就揍你这该死的脸，让你贴在墙上起不来。
+
+<details><summary>Original English</summary>
+
+**[Speaker 5]**: Or punch you in your goddamn face, and you'll stay plastered.
+
+</details>
+
+**[Speaker 6]**: 先生们，请保持冷静。
+
+<details><summary>Original English</summary>
+
+**[Speaker 6]**: Gentlemen, let's.
+
+</details>
+
+**[Ezra Klein]**: 跟我说说你的直觉：你觉得现在缺乏精英阶级团结，而过去是存在的。因为在我的历史阅读中，想想麦卡锡主义，他们彼此毁掉对方在公共生活中的前程，仅仅基于对方是共产主义者的假设，不管是不是真的；精英政治往往充满了竞争和敌对，团结的假设在很大一部分精英中从来就没有成立过。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Tell me about your intuition that there is an absence now of elite class solidarity when in the past that existed. Because, I don't know, my read of history, you think about McCarthyism, right, where they're getting each other, like, destroyed from public life, you know, on the assumption being a communist, whether or not it's true, that elite politics has often been very rivalrous, and that assumptions of solidarity have never held at any, for any great number of them.
+
+</details>
+
+**[Guest]**: 所以我必须承认，这大概是我内心潜伏着的某种庸俗马克思主义的表现：我看到两个本应拥有相同阶级本能的生物，觉得他们本应天然地互相体恤。但正如你所说，实际上纵观历史，精英分裂或精英竞争才是常态而非例外，尤其是在美国，因为国家如此庞大，拥有各种各样的经济部门，很难把精英的每一个派系都团结到一个组织里。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: So I have to confess that this is a manifestation of a vulgar Marxism that's probably lurking in me, where I see two creatures that should have the same class instinct and should be naturally sympathetic to the, each other. But as you say, actually, elite division or elite rivalry is the rule rather than the exception across history, particularly in the US, because the country's so large, you have all kinds of economic sectors. It's very difficult to unite each faction of the elite into one organization.
+
+</details>
+
+在美国历史上——我也想说在欧洲历史上，乃至更广泛的全球范围内——唯一出现精英团结和一致的时期，就是对面存在工人阶级威胁的时候。所以无论是反共，还是在里根（Reagan）时期打压劳工运动，那确实是你最后一次看到雇主阶层发起协同一致的攻势。但一旦那个对手被严重削弱并分裂，精英内部的派系斗争就会立刻显现出来。
+
+<details><summary>Original English</summary>
+
+The only periods in American history, and I'd say also in European history and more broadly, on a global scale, that you do have elite unity and solidarity is when there's a working class threat on the other side. So when it comes to anti-communism or quelching the labor movement under Reagan, that is really the last time you had a concerted employer offensive. But once that opponent is severely weakened and fractures, you immediately have elite factionalism showing up.
+
+</details>
+
+所以是的，你说得对。他们不应该互相喜欢，或者他们并非注定要互相喜欢。不过，我仍然认为这很引人注目，因为这是特定阶层内部的暴力，不应该与过去10年里我们常被教导去思考的那种激进极化相混淆——仿佛整个社会都在高度极化。我觉得最近的很多政治现象，更多地可以通过精英极化来解释，而不是整个社会的极化。不过那就是另一个话题了。
+
+<details><summary>Original English</summary>
+
+So yes, you're right. They should not like each other, or they're not destined to like each other. Still, I think it's striking because it is violence within a specific class, and it should not be confused for the type of radical polarization that we've often been taught to think about in the last 10 years, where somehow society is highly polarized. I think a lot of recent politics can be more explained through elite polarization rather than social polarization as a whole. But that's still, I mean, a different discussion.
+
+</details>
+
+### 特朗普的短期主义与时间坍缩
+
+**[Ezra Klein]**: 哦，我几年前写过一本关于极化的书，这本书的核心论点其实就是这个：精英们正在极化，然后他们给公众提供更加极化的选择，这反过来又极化了公众，形成了一种飞轮效应。我觉得这非常正确。我想回到你在《新左翼评论》上写的这篇文章，它更多聚焦于Trump和Trump的第二任期。你引用了政治学家伊万·克拉斯特夫（Ivan Krastev）的话，他写道：“特朗普革命的本质是时间本身的坍缩。”跟我聊聊这个观点吧。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Oh, this, I've, I wrote a book on polarization a couple of years back, and this is actually the argument of the book, that the elites are polarizing, and then they're giving the public much more polarized choices, which is polarizing the public in turn, and it creates a kind of flywheel. And I think that's very true. I want to go back to this piece you did in The New Left Review, where, which is more focused on Trump and Trump's second term. And you quote the political scientist Ivan Krashev, who writes that "the essence of the Trumpian revolution is the implosion of time itself." Tell me a bit about that idea.
+
+</details>
+
+**[Guest]**: 那是他为《金融时报》（The Financial Times）写的一篇非常迷人的文章，有点推测性。它试图对Trump的统治方式提出几点观察——我觉得过去两年里，任何打开电视或登录社交媒体平台的人，大概都体会过这种统治方式。而且我认为它明显与之前的美国总统非常不同。但有一点非常突出，那就是它的短期主义，或者说它根本不考虑24小时新闻周期之外的事情。事实上，很多政治决策似乎都是基于这些决策在媒体周期中以及在所谓的受欢迎程度上可能产生的效果而做出的。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Well, I mean, it's, it's a fascinating piece, which he wrote for The Financial Times. It's a bit speculative. So it's trying to make a couple of observations about Trump's mode of rule, which, I mean, anyone who's turned on the television or logged on to their social media platforms has probably gotten a taste of in the last two years. And it is obviously, I think, very different from previous American presidents. But there's one thing that really stands out, and that is its short-termism, or the fact that there's no thinking beyond the 24-hour news cycle. In fact, a lot of political decisions seem to be informed by the presumed effects those decisions will have on a media cycle and on its perceived popularity.
+
+</details>
+
+这并不意味着Trump身边没有一个向这台机器输送想法的“宫廷”。显然有不同的意识形态派系，无论是卢比奥（Rubio），还是其他人，他们对于如何在新世纪重建美国霸权都有某些计划。但Trump的做法似乎是，他听取这些建议，然后根据它们在媒体效果方面的有效性来评估它们：“如果我轰炸这个国家，或者如果我这样做，这能让我留在未来24小时的新闻里吗？”然后到了接下来的48小时，他又会想出另一个不同的计划。
+
+<details><summary>Original English</summary>
+
+That doesn't mean there isn't a court around Trump that feeds ideas into the machine. So obviously, there are different ideological factions, whether it's Rubio, or it's Kobe, that have certain plans on how to re-establish American hegemony in the new century. But it seems that what Trump does is that he takes these suggestions, and then he evaluates them on their efficacy in terms of media effects. Will this keep me in the news for the next 24 hours if I bomb this country, or if I do this? And then afterwards, for the next 48 hours, he'll come up with a different plan.
+
+</details>
+
+我觉得这是一个非常具有启发性的观察，因为它在某种程度上将Trump“去人格化”了，把他看作一种也可以从制度上解释的更广泛病症的症状。正是因为每个人都如此个人地依赖于他的心血来潮，而且尽管有一些理论这么说，但共和党并不是一个大众政党，它仍然是一个与国家高度绑定的小圈子或小派系。这大概也解释了为什么这届政府无法提前一周或两周进行思考。这与中国共产党形成了鲜明对比——中国共产党仍在制定五年规划或五年设计，而Trump政府我觉得在一天之内就能修改一项决定。
+
+<details><summary>Original English</summary>
+
+And I thought it's a very illuminating observation, because it depersonalizes Trump to some extent as the symptom of wider malaise that can also be institutionally explained. It's because everyone's so personally dependent on his caprices, and because the GOP, despite some theories, is not a mass party, it's still, let's say, a small camarilla or a small clique that is very strongly attached to the state. That probably also explains why the administration could not think a week in ahead or two weeks in ahead. I mean, it's a striking contrast with a Chinese Communist Party that is still formulating five-year plans or five-year designs, and a Trump admin that, I think, can revise a decision during, I mean, one day.
+
+</details>
+
+**[Ezra Klein]**: 是的，你里面有一句话：“如果短期主义现在是结构性的呢？”我一直在思考这句话，因为我觉得围绕Trump和Trump主义一直存在这样一个问题：在他身上，你看到的究竟是一种高度契合当下这个特定时刻的、非常特异的心理状态吗？我经常把他描述为一个“人形互动算法”。对我来说，他确实反映了Twitter的思考方式，以及X或Truth Social（不管叫什么）给人的感觉。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, you have this line in there that, what if short-termism is structural now? And I've been thinking about that line, because I do think there is this constant question around Trump and Trumpism, of whether or not with him, you're looking at a very idiosyncratic psychology that is highly tuned to the particular moment. I've often described him as a, like a human engagement algorithm. And he really reflects, to me, the way Twitter thinks and the way X or Truth Social, whatever it is, feel.
+
+</details>
+
+他身边的人就不一定如此了。我对JD Vance、Marco Rubio、Stephen Miller有很多批评，但他们并不全都是短期思考者。他们会在更长的时间框架内考虑问题，以一种在其他政治精英看来更能被识别为意识形态化的方式去思考。乔·拜登（Joe Biden）在他任期快结束时，他的捍卫者们常说的一句话是，他的计划是以几十年为尺度来衡量的，但遗憾的是，选举是以几年为尺度发生的。
+
+<details><summary>Original English</summary>
+
+The people around him don't necessarily. You know, I got a lot of critiques to make of a JD Vance, a Marco Rubio, a Stephen Miller. They're not actually short-term thinkers, all of them. Consider things on a longer timeframe, think in a more, to other political elites, recognizably ideological way. Joe Biden was, towards the end of his administration, one of the things that his defenders were saying was that his plans were measured in decades, but unfortunately, elections happen in, you know, mere years.
+
+</details>
+
+所以这里就有一个问题：Trump究竟是即将到来的事物的某种先兆，还是正在发生的现实——由于去制度化以及也许还有网络算法和其他因素，短期主义正在到来，而他就像一个预测未来的音叉？还是不是这样？但我看看英国这样的地方，他们以惊人的速度更换首相。外面确实存在一种动荡，但并没有以同样的方式影响中国。所以，我想听你多谈谈：在多大程度上你认为这种短期主义是结构性的？在多大程度上你认为你所描述的Trump主义是某种特定类型的人所独有的？这仅仅是新技术形态形成过程中的一个调整期吗？你怎么看？
+
+<details><summary>Original English</summary>
+
+And so there's a question of whether what Trump is, is a kind of harbinger of what is coming or what is really going on, the short-termism, you know, for reasons of both deinstitutionalization and maybe online algorithms and other things, is coming, and he's like a tuning fork for the future, or not. But I do look at a place like the UK, and they're, like, running through prime ministers at incredible clip. Like, there is a kind of volatility out there that is not affecting China in the same way. And so, yeah, I guess I'd like to hear you talk more about to what degree you think this is short-termism is structural, to what degree you think the Trumpism that you're describing there is distinctive to a kind of person, is it simply an adjustment period in a kind of a new formation of technology? How do you see that?
+
+</details>
+
+**[Guest]**: 是的，虽然这是一个带有预设色彩的比喻，但我认为可以用某种达尔文式的视角来看待：有物种，也有环境。环境显然已经改变了，这就是我们正在讲述的结构性故事。但似乎确实有一个物种，或者该物种中的一个特定个体，在这个新环境中如鱼得水，那就是Trump。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Yeah, I mean, it's a loaded metaphor, but I think some Darwinian reading in that you have the species and you have the environment. And the environment has obviously changed, that is the structural story we're telling. But there does seem to be one species or one particular example of that species that really flourishes in this new environment, and that's Trump.
+
+</details>
+
+我确实认为其中有个人维度的因素。他本人经历了不同媒体体制的转型。他是电视时代的人，是80年代、90年代和2000年代的真人秀表演者。然后我觉得他很轻松就过渡到了算法和社交媒体的时代。
+
+<details><summary>Original English</summary>
+
+And I do think there is a personal dimension to it. I mean, he himself went through the transition of different media regimes. He was the man of television, the kind of showman of reality TV in the 80s, 90s, and 2000s. And then he, I think, handily transitioned or moved into the era of the algorithm and social media.
+
+</details>
+
+但非常明显的是，在Rubio和Vance的案例中，意识形态实际上成了一种负担。而恰恰是因为Trump没有任何意识形态信念的包袱。这并不一定意味着他什么都不信。更准确地说，把意识形态作为一种过滤决策的认知框架，并不是他非常熟悉的东西。他有其他优先考虑的事情。这大概也使他能够成为那样一名表演者，这也是他能够赢得那两场选举的原因。
+
+<details><summary>Original English</summary>
+
+But it's very clear that, in the case of Rubio and Vance, the ideology is actually a burden. And it's precisely because Trump is unburdened by any ideological convictions. This doesn't necessarily mean he doesn't believe anything. It's more that ideology as a kind of cognitive frame that filters your decisions is not something that he's very familiar with. He has other concerns that come first. And that probably also allows him to be such a showman, and that's why he was able to win those two elections.
+
+</details>
+
+我觉得像Vance这样的人——你能感觉到他是机会主义的，但他更投入于意识形态的理念，想写书来谈论他的转变并阐述他的世界观。我不确定他对当代被媒体搞得晕头转向、善变的选民的推销，是否会像这位表演者本人那样具有说服力。而且非常明显，欧洲也有一些政客试图模仿那种Trump式的风格。这很难。他做这件事的方式中有一种特定的技巧，甚至有一种手艺人的特质，这再一次同时是一个结构和能动性的问题。
+
+<details><summary>Original English</summary>
+
+And I think someone like Vance, who you can sense is opportunistic, but is more invested in the idea of ideology, wants to write books in which he talks about his conversions and expose, or sorry, expounds his worldview. I'm not sure that his pitch to the contemporary media-addled, volatile voter will be as convincing as that of the showman himself. And it's very clear that some politicians also in Europe have tried to ape that Trumpian style. It's, it's hard. I mean, there is a, there's a certain skill or even artisanal quality to how he does it, which, once again, is a question of structure and agency at the same time.
+
+</details>
+
+**[Ezra Klein]**: Trump本人是一个特例，但MAGA作为一场更广泛的运动，对它的许多支持者来说，你是真的可以置身其中的，它确实有自己的理念。越来越多地，它有了与之相关的机构和与之相关的领导人。你可以生活在它的世界里。它可以给你某种意义感。它有集会。在某种程度上，它看起来比我们最近看到的任何东西都更像过去时代的政治。那么从你的角度来看，MAGA是“超政治”吗？它是某种新事物的到来吗？你怎么看美国右翼正在发生的事情？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Trump himself is an unusual case, but MAGA, MAGA as a kind of broader movement that, for many of its people, you can really live in, it really does have ideas. Increasingly, it has institutions that are associated with it and leaders who are associated with it. You can live in its world. It can give you a sort of meaning. It has rallies. It has, in some ways, it seems very much more like past eras of politics do than anything we've seen more recently. So from your perspective, is MAGA hyperpolitics? Is it the coming of something new? How do you see what is happening there on the American right?
+
+</details>
+
+<!-- chunk 3/3 -->
+
+**[Guest]**: 我觉得这是一个有趣且复杂的问题，因为Trump的第一任期和第二任期显然非常不同。我确实认为Trump的第二任期要制度化得多。在第一次赢得选举时，他本人和他的随行人员甚至对赢了这件事感到惊讶。这次情况不同了。第二次上台时，Heritage Foundation和Project 2025表明他们准备得更充分，并且存在一个他们有意识地去推进的制度化项目。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: I think it's an interesting and complicated question because the first Trump term and the second term are obviously very different. And I do think the second Trump term is much more institutionalized. I mean, for the first election victory, he himself and his entourage were surprised that he even won. That wasn't the case. Second time around, the Heritage Foundation, Project 25, that indicates that they were better prepared and that there was a project of institutionalization, which they consciously pursued.
+
+</details>
+
+至于MAGA是否是一场群众运动，以及他们是否成功重塑了——我甚至会说——20世纪极右翼群众政治的某些形式，我觉得这也与所谓的“F问题”争论有关，即Trump是不是法西斯分子。我觉得，是的，Trump的第二任期与第一任期不同。例如，安全国家机器的某些部分被武器化了，那就是ICE。他们试图建立一个稳固的支持者基础，让他们继续追随自己，其中也包括现在牵涉进来的各种国家资金。当然，这类准军事组织确实类似于我们通常与法西斯政治联系在一起的20世纪行动队。
+
+<details><summary>Original English</summary>
+
+The question whether MAGA is a mass movement and whether they've managed to reinvent, I'd say, even certain forms of 20th century far-right mass politics, which I think is also related to the so-called F-question debate, whether Trump is a fascist or not. I think, yes, the second Trump term is different from the first. There has been a weaponization, for example, of parts of the security state, it's ICE. There has been an attempt to create a solid base of supporters that will remain with them, also through the fact that there's now all kinds of state funding involved. And of course, these kind of paramilitary organizations do resemble the 20th century squads that we usually associate with fascist politics.
+
+</details>
+
+与此同时，问题始终在于：是否会有没有Trump的Trump主义。也许存在这样一个问题：Tucker Carlson或Marjorie Taylor Greene以及一些早期的Trump支持者，现在是否将自己视为通过与某些GOP正统观念持不同意见来推动这场运动前进的人。我只是不太相信，除了几个播客和媒体频道之外，他们拥有维持这一切所需的制度结构。所以这显然是一个悬而未决的问题。我们拭目以待。
+
+<details><summary>Original English</summary>
+
+At the same time, the question always remains whether there will be a Trumpism without Trump. There's maybe a question whether Tucker Carlson or Marjorie Taylor Greene and some of the first Trumpers now see themselves as carrying that movement forwards, also by dissenting from certain types of GOP orthodoxy. I'm just less convinced that they have the institutional structure, except for a couple of podcasts and media channels to keep that going. So that is obviously an open question. We'll see what happens.
+
+</details>
+
+但GOP并没有把自己转变成一个群众性政党。很多ICE工作人员的投入，看起来很大程度上并不是基于他们在意识形态上的认同，而是更多基于加入安全国家机器所带来的经济机会。而当他们输掉中期选举时——当然我们会看看下次选举会发生什么——我只是不确定它能持续那么久。当然，可能会出现另一场走得更远并使其激进化的群众运动。但我认为这与整个20世纪那种能够在5年、10年甚至20年的周期中等待时机然后出击的政党不同，因为MAGA如此受制于当代非常短暂且善变的媒体周期，它既可以轻易崛起，也可以轻易衰落。
+
+<details><summary>Original English</summary>
+
+But the GOP has not transformed itself into a mass membership party. The buy-in of a lot of the agents of ICE does seem to be heavily reliant, not on their ideological agreement, but more on their financial opportunities they have in joining the security state. And when they lose the midterms, and we'll see obviously what happens with the next election, I'm just not sure that it will persist for such a long time. There could, of course, be another mass movement that goes further and radicalizes it. But I don't think that's the same as a party throughout the 20th century that could bide its time across cycles of five to 10 to even 20 years and then strike, when MAGA, I think, is so beholden to these contemporary media cycles that are very short and very volatile, that it could, yeah, as easily rise as it could fall.
+
+</details>
+
+### 治理机构的僵化与否决权
+
+**[Ezra Klein]**: 我们在这里一直在谈论机构是如何——我觉得我们主要是在谈论公民机构——被侵蚀的。我觉得还有另一个问题，那就是治理和权力机构是如何僵化的。这也许回到了你之前说的话，即一个系统在某种程度上可能变得更具抵抗力——在我看来，在这种情况下不仅是对个人权力，而且几乎是对任何形式的权力都更具抵抗力。也就是说，在美国，我们的政治分裂要严重得多，达成两党妥协的可能性更低，阻挠议事更多，你通过重大法案的能力随时间推移已经下降了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One thing that we've been talking about here is the way institutions, but we've, I think, primarily been talking about civic institutions have eroded. I think there's another question, which is about the way that the institutions of governance and power have ossified. And this maybe goes back to what you were saying earlier about the ways in which a system might have become more resistant, not in this case, to me, just to individual power, but almost to any form of power, which is to say that in America, where, you know, we have a much more closely divided politics, where it's less likely to get bipartisan compromise, you get more filibusters, your ability to pass big bills has gone down over time.
+
+</details>
+
+而且即使权力在法案背后达成了一致，情况也是如此。比如，我记得在Barack Obama时期，美国商会和AFL-CIO都支持一项基础设施法案，结果毫无进展。那个时期也有很多力量支持移民法案，结果也毫无进展。
+
+<details><summary>Original English</summary>
+
+And that is true, even when power is arranged behind the bills. Like, I remember for Barack Obama, you had the Chamber of Commerce and the AFL-CIO both supporting an infrastructure bill. It went nowhere. There was a lot of power behind immigration bills in that era. They went nowhere, right?
+
+</details>
+
+因为你在国会里能扼杀掉多得多的东西。有太多方法可以把事情拖延下去，你在法院里能做的事情也多得多。在欧洲，我对那里的情况了解少一些，但肯定有一种普遍的感觉，那就是欧盟造成了更多的迟缓，有更多来自远方的权力在作用于你。
+
+<details><summary>Original English</summary>
+
+Because you could kill so much more in Congress. There are so many more ways to wrap things up, so much more you can do in the courts. In Europe, it's a situation I know less well, but certainly there is a broad sense that the European Union has created more slowness, more powers that are acting upon you from far away.
+
+</details>
+
+我想知道，政治能量之所以有一部分转移到了话语空间、发帖，转移到那些一方面不费力气、但至少能很快给你某种回应的事情上，这在某种程度上是否反映出人们对在这些现在很难做成任何事情的机构里能做成什么感到幻灭。它们已经存在很长时间了。它们在平衡许多不同的利益。人们更懂得如何去操纵它们。金钱的声音可以非常大，但我其实一直觉得它没有人们想象的那么大，因为我见过很多金钱在美国政治和其他地方没能得逞。阻止任何事情比做成任何事情要容易得多，以至于人们几乎不再相信能够有所成就。
+
+<details><summary>Original English</summary>
+
+And I wonder if some of the movement of political energy to spaces of discourse, of posting, of things that, on the one hand, are low effort, but at least some kind of answer comes back to you quickly, I wonder if it reflects to some degree a disillusionment with what you can get done in institutions that are now very hard to get anything done in. Just, you know, they've been around a long time. They're balancing out a lot of different interests. People know how to work them better. Money can talk very loudly, but I actually always think it doesn't talk as loudly as people think it does, because I've watched a lot of money fail to get its way in American politics and elsewhere, that it's just so much easier to block anything than to achieve anything, that almost people don't believe in achievements.
+
+</details>
+
+**[Guest]**: 我觉得，George Soros当然是一个引人注目的例子，他把数百万美元撒向某些事业。如果你看看世界在政治上的走向，很难说他拥有一些阴谋论者归咎于他的那种绝对控制权。而且我觉得，是的，即使在精英层面，外部选举支出可以说已经完全合法化了——在美国是这样，在欧洲也变得更容易了——但并不清楚这种不断增长的游说力量是否真的让你更容易实现你的政策目标。这是一个悖论。因为你可以说，好吧，自下而上的社会变革已经不可能了，但如果你说自上而下也变得非常难以推进，那么那里就有一个更深层次的谜题值得探究。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: I think, I mean, George Soros is, of course, a spectacular example of someone who's been spraying millions at certain causes. And if you look at where the world is headed politically, it's not very clear that he has the total control, which some conspiracy thinkers attribute to him. And I think, yes, it is absolutely true that even on the level of the elite, so there's been a complete legalization of, let's say, outside election spending, also in the US, it's also become easier in Europe, but it's not very clear that this increasing lobbying power actually also makes it easier to achieve your policy aims. And that, I mean, that is a paradox, right? Because you could say, okay, social change has become impossible from below, but if you say also from above, it's become very difficult to pursue. There's a much more profound puzzle to be examined there.
+
+</details>
+
+我觉得这里有一个关于去制度化如何影响社会、但同时也影响国家的问题。因为80年代和90年代的那些调整——一个通常被称为新自由主义的故事，但我觉得它要深刻得多——一方面涉及对某些被视为阻碍经济复苏的机构的协同攻击，特别是工会，它们被指责导致了通货膨胀，因此你必须摆脱它们以基本恢复经济常态。但在国家层面，也存在一种向非选举产生的、非选举性机构的协同转移，部分也是为了使它们免受某些精英压力集团的影响。比如说，中央银行必须为了每个人的利益进行治理，因此不应该受到干预。
+
+<details><summary>Original English</summary>
+
+I think there is, there is a question about the story of deinstitutionalization as affecting society, but also affecting the state. Because what the adjustments in the 80s and 90s, a story that's often told as neoliberalism, but which I think goes much deeper, is that it, on the one hand, entails a concerted attack on certain institutions which are seen as hampering economic recovery, particularly unions, which are blamed for inflation, and thereby you have to get rid of them to basically restore economic normality. But on the level of the state, there's also a concerted displacement towards unelected, non-electoral bodies, also to keep them shielded from certain elite pressure groups. Say, a central bank has to govern in the interest of everyone, and thereby they shouldn't be meddled with.
+
+</details>
+
+但有趣的是，这带来了两个结果。它把权力转移到了不对压力开放的机构，无论是精英压力还是民众压力。显然，精英仍然更容易获得接触渠道，但并没有许多人想象的那么容易。
+
+<details><summary>Original English</summary>
+
+But what's interesting is that that does two things. It moves power to institutions that are not open to pressure, whether it's elite or popular pressure. Obviously, it's still easier for the elite to get access, but not as easy as many people think it is.
+
+</details>
+
+与此同时，它增加了你所描述的否决权选项的吸引力。所以如果我们不能让某些事情通过这些机构，我们要做的就是建立一个终止开关，或者创造某种至少能让我们在不想让某件事通过时阻止它的东西。我觉得这对社会底层也变得很有吸引力。我确实认为，仅仅消除这些否决能力也解决不了问题，因为这个问题更具结构性，因为否决权的吸引力是一个更古老的制度性问题的函数。
+
+<details><summary>Original English</summary>
+
+And at the same time, it increases the attractiveness of the veto option you're describing. So if we cannot get certain things through these institutions, what we have to do is just build a kill switch or create something that at least makes it possible to stop something if we don't want it going through. And that also, I think, becomes attractive from the lower half of society. I do think that just eliminating these veto capacities is not going to solve the problem either, because the problem is much more structural insofar as the attractiveness of the veto is a function of an institutional issue that's older.
+
+</details>
+
+### 中国的对比与行动政治
+
+如果你想与中国作对比，没有中国共产党，中国的国家能力就毫无意义。那不仅仅是一个国家，那是一个在团结各个阶级、同时也团结精英内部不同派系方面扮演着非常奇特角色的机构。我在美国看不到与中国共产党相当的存在，更不用说在欧洲了，能够扮演那种角色。
+
+<details><summary>Original English</summary>
+
+And if you want to make the contrast with China, Chinese state capacity means very little without the Chinese Communist Party. And that's not just a state, that's an institution that plays, I mean, a very strange role in uniting classes, but also different factions of the elite. I don't see an American equivalent of the CCP, let alone a European equivalent, that could play that role.
+
+</details>
+
+**[Ezra Klein]**: 我觉得中国在这里是一个非常有趣的反例。我从来不敢假装了解中国公众舆论的结构，但在人们确实会关注的一些衡量指标上——我也觉得我们对此有一些信心——中国在AI等事情上的乐观情绪和能动性感比美国更强，悲观情绪更少。而且中国是一个这样的地方：作为个人，你真的没有什么话语权。你真的几乎无法影响中共高层要做的事情。但另一方面，总有人在不断做些什么，变化在发生，行动在发生。即使你不是那个作用于世界的人，这个世界也依然是可以被改变的。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I think China is such an interesting counterexample here. I don't ever pretend to know the structure of Chinese public opinion, but across a number of measures that people do look at, and I do think we, you know, feel like we have some confidence in, there is more optimism and sense of agency around things like AI in China than in America, less pessimism. And, you know, China's a place where, as an individual, you really don't have, say, endurance. You really, there's very little you can do to affect what the top levels of the CCP are going to do. On the other hand, somebody is doing something constantly, and change is happening, and movement is happening. And even if you are not the one acting upon the world, the world is there to be acted upon.
+
+</details>
+
+我不会想生活在那种制度下。我并不是在那方面赞美它。但我确实认为它现在作为很多西方制度的一种反例存在，几乎制造了这样一种选择：你是想要权利但无所作为，还是想要很少的权利但有所作为？
+
+<details><summary>Original English</summary>
+
+I am not, I would not want to live under that system. I am not lauding it in that respect. But I do think it sits now as a kind of counterexample to a lot of Western systems, where it almost has created this choice of, do you want rights and inaction, or few rights and action?
+
+</details>
+
+从这个角度来看，Trump对我来说很有趣，因为他上台后能够大张旗鼓地表演把系统劈成两半，做一些人们认为不可能做到的事情。他签署了所有这些行政令，包括一项终结出生公民权的行政令，然后把它们扔向人群，看起来就像是WWE摔角集会和治理职能的混合体。
+
+<details><summary>Original English</summary>
+
+Trump is interesting from this perspective to me, because he comes into office and is able to make a very big show of cracking the system, it appears, in half, and doing things which people thought couldn't be done. He signs all these executive orders, including one ending birthright citizenship, and throws them out into the crowd, and it looks like a WWE rally mixed with a governance function.
+
+</details>
+
+但事实证明他并没有破解这个密码。他通过的立法比其他总统都少。他的很多事情最终在法院被驳回。DOGE在一段时间里以令人难以置信的力量和速度推进，然后完全崩溃了。他似乎被各种事件淹没了。他陷入了一场他显然无法控制的伊朗战争。
+
+<details><summary>Original English</summary>
+
+But it turns out he has not cracked the code. He is passing less legislation than other presidents. Many of his things end up turned back in courts. Doge moves with incredible force and speed for a little while and then collapses entirely. He seems overwhelmed by events. He's in an Iran war he clearly has no control over.
+
+</details>
+
+所以Trump也许提供了一个注意力层面的答案。他能够制造出事情正在发生的奇观。但当你是一个普通公众时，对你来说到底有什么真正改变了呢？你的物价变低了吗？美国看起来做得更好了吗？真的有人在掌控局面吗？
+
+<details><summary>Original English</summary>
+
+And so, you know, Trump had maybe an attentional answer. He was able to create the spectacle of things happening. But then you're a member of the public, and well, what has really happened that is different now for you? Or your price is lower? Does America seem like it is doing better? Is anybody really in control?
+
+</details>
+
+答案依然是否定的。而现在Donald Trump好像在开会时打瞌睡，他们将输掉中期选举。所以那种“我无法掌控，但也没有任何其他人能掌控”的感觉依然存在。
+
+<details><summary>Original English</summary>
+
+And the answer again is no. And now Donald Trump is like falling asleep at meetings, and they're going to lose the midterms. And so, that sense of nobody is, I am not in control, but nor is anybody else persists.
+
+</details>
+
+我觉得你现在面临着这样一个困境：西方似乎陷入了一种政治漂流，而且往往是危险的漂流。但西方内部的非自由派力量也并没有驾驭这个系统。中国发展得非常快，我觉得它对西方施加了一种要加快速度的压力，但并不清楚该如何应对。我只是想知道这在双方创造了什么样的政治：那边是有行动但缺乏个人能动性的政治；这边是有个人能动性但最终缺乏行动承诺的政治。
+
+<details><summary>Original English</summary>
+
+And I think you have this dilemma right now of a West that seems in a kind of political drift, often a dangerous one. But it is not like the illiberal forces in the West have mastered the system either. China is moving very fast, and I think it exerts a kind of pressure on the West to move faster, but it's not really clear how to respond to it. And I just wonder about the politics that creates on both sides. The, the politics of action there, but without much individual agency. The politics of individual agency here, but without much ultimate promise of action.
+
+</details>
+
+**[Guest]**: 是的。我要谨慎地说，在中国也不是没有“输入合法性”这种东西。显然那里没有西方那种选举制度，但非常明显的是，例如围绕COVID的抗议确实对——比方说——中国领导层如何重新调整政策产生了影响。人们可以在输入合法性和输出合法性之间做出某种区分：西方部分地区看到了输入合法性的提升，选举投票率在上升；但说到输出合法性——这是中国政府极其擅长的——西方是否做到了这一点就非常不清楚了。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Yes. I mean, I'd be careful to say there's no such thing as input legitimacy in China either. So there is obviously not the electoral system that exists in the West, but it's very clear that, for example, protests around COVID did have an effect on how, let's say, the Chinese leadership refigured its, its policies. And there is a kind of distinction one could make between input and output legitimacy, where parts of the West have seen an increase in input legitimacy. There's increasing turnout in elections, but when it comes to output legitimacy, which a Chinese state is so spectacularly good at, it's not very clear that that's happening.
+
+</details>
+
+对我来说，问题在于：关于国家能力的讨论，或者关于推进其中一些一揽子政策的讨论，能否不仅仅与关于国家能做什么的讨论联系起来，而是与关于为此需要什么样的机构的讨论联系起来。因为正如你所说，去制度化也让精英更难进行规划。而欧洲是一个惊人的例子：面对中国的竞争，以及Trump式的关税猛攻、他们目前卷入的地缘政治竞争，欧洲精英根本拿不出任何答案。有一些计划在流传，但并不是说有一个明确的计划。而要做到这一点，你需要某种制度基础设施来基本团结这些不同的派系，确保欧洲能够重新出发，迈入2020年代。
+
+<details><summary>Original English</summary>
+
+To me, the question is whether the discussion about state capacity or the discussion about getting some of these policy packages through can be linked not just to a discussion about what the state can do, but rather what institutions are necessary for it. Because, as you say, deinstitutionalization also makes it harder for elites to plan. And Europe is, I mean, a striking instance of this, where in the face of, let's say, Chinese competition, but also like the Trumpian onslaught of tariffs, the geopolitical rivalry they're currently embroiled in, European elites are simply not coming up with an answer at all. I mean, there are a couple of plans that are floating around, but it's not as if there's an articulated plan. And for that, you need some kind of institutional infrastructure to basically unite these different factions and make it sure that Europe relaunches itself into the 2020s.
+
+</details>
+
+但奇怪的是，你被置于这样一种境地——特别是像我这样来自左翼的人——你好像不得不去帮助精英拯救他们自己，或者说，拜托你们振作起来，找到某种能够在你们所有不同派系之间进行协调的机构。指出精英的失败本身并不是一项政策，但这基本上就是过去10年里关于欧洲政治评论的主要内容。
+
+<details><summary>Original English</summary>
+
+But, but it's strange, because you're put into a position, particularly as someone like me coming from the left, where you kind of have to help elites save themselves, or say, like, please get your act together and find some kind of organ that can coordinate between all the different factions of you. And, I mean, pointing out elite failure in itself is not a policy, but that's mostly what, let's say, commentary on European politics has become in the last 10 years.
+
+</details>
+
+### 从后政治到超政治
+
+**[Ezra Klein]**: 你讲述这个故事的方式之一是：先有群众政治，然后进入某种更偏向后政治的时期，就像90年代那种更平静的政治时期，比如Bill Clinton、Tony Blair。并非一切都是政治。我们处于历史的终结。大家现在都可以冷静下来了。共产主义已经倒台了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of the ways you're telling this story is you have mass politics, and that goes to the sort of more post-politics, like the calmer political period of the 90s, you know, your Bill Clintons, your Tony Blairs. Not everything is political. We're at the end of history. Everybody can calm down now. Communism has fallen.
+
+</details>
+
+然后它让位于金融危机之后的时期，也就是反政治——占领华尔街、茶党，政治运动正在兴起，但它们从根本上厌恶政治机构的理念，并没有以传统上可识别的方式试图去接管它们，甚至也没有以我们通常认为的方式去建立权力。然后你就进入了超政治。
+
+<details><summary>Original English</summary>
+
+That thing gives way to the period after the financial crisis, you know, anti-politics, occupied Wall Street, the Tea Party, political movements are rising, but that fundamentally hate the idea of political institutions that are not trying to, in ways that are traditionally recognizable, to take them over, even build power in the way we normally think about it. And then you get hyperpolitics.
+
+</details>
+
+把超政治作为一个时期来看待的方式之一是，它其实从根本上是破坏性的，但也是必要的；我们现在正在讲述的这个机构故事是，文化、机构和官僚体系都已经僵化了。Donald Trump是一个好答案吗？不，他不是一个好答案。但他证明了一个更有规划的人可以做类似DOGE的事情，而且也许可以以一种建设性的方式去做；许多在意识形态上变得僵化的东西——从我们如何看待贸易、移民、中国到更多其他方面——现在都被打开了。你看到美国左翼政治中随着DSA、Mamdani以及那一群体中的其他人而出现的一种崛起。其中是有活力的。
+
+<details><summary>Original English</summary>
+
+And one way of thinking about hyperpolitics as a period is that it's actually just fundamentally destructive, but necessarily so, that that institutional story we're telling now is one in which culture, institutions, bureaucracies had ossified. And is Donald Trump a good answer? No, he's not a good answer. But he demonstrated that somebody with more planning could do something like Doge, and maybe do it in a way that is constructive, that many things that had become ideologically rigid, from how we think about trade, to immigration, to China, to much more, is now opened up. You see a kind of rise on the left in American politics with the DSA and Mondani and others in that cohort. And there is a dynamism to it.
+
+</details>
+
+我觉得问题在于，这究竟是最终会陷入破坏和虚无主义，因为没有什么东西能够掌权足够长的时间来建立起新的、持久的东西？还是说，在达尔文意义上——回到你之前用的比喻——这其实是一种复兴的必要副产品？对加拿大、对欧洲、对其他国家来说，原有的东西正在崩解。我们正处于一个混乱的过渡期。每个人都喜欢在这里引用被误引的Gramsci名言，“怪物时代”。你更倾向于哪一边？我们正在经历一场净化之火，还是只是在经历一场大火？
+
+<details><summary>Original English</summary>
+
+And I think the question is whether or not this kind of just ends up in destruction and nihilism, because nothing can gain power for long enough to build something that is new and enduring? Or it's actually, in a Darwinian sense, to go back to the metaphor you used earlier, this is a kind of necessary byproduct of revitalization, right? You know, for Canada, for Europe, for others, that what was there is breaking down. And it is, we're in a messy interennium. Everybody loves quoting the misquotations of Gramsci here, you know, A Time of Monsters. Do you come down on one side or another of this, that we're going through a cleansing fire versus we're just going through a fire?
+
+</details>
+
+**[Guest]**: 我觉得“怪物时代”那句引语的问题在于，它描述的是一种革命前的局势。那是Gramsci本人在意大利所经历的时代。我觉得我们并不处在那种状态。我觉得我们并不处于革命前的状态。我确实认为我们需要对此诚实，特别是来自左翼的人。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Well, I mean, the problem with the Time of Monsters quote is that it's describing a pre-revolutionary situation. That was the age which Gramsci himself was living through in Italy. I don't think we're in that. I don't think we're in a pre-pre-revolutionary state. I do think we need to be honest about this, particularly from the left.
+
+</details>
+
+我确实认为你提到的那个复兴的故事有一定道理，因为Trump至少具有一种令人耳目一新的效果，那就是澄清或迫使人们做出选择。他终结了某种“别无选择”（Tina）教条的概念，即你在投票站里是在百事可乐和可口可乐之间做选择，最终基本上是同一个产品，只是做了一点微调。我觉得他终结了那种认知或那种政治世界。
+
+<details><summary>Original English</summary>
+
+I do think there is something to be said about the revitalization story you're indicating, in that Trump at least has the refreshing effect of clarifying or forcing choice. He's ended some notion of the Tina dogma, or that there is no alternative dogma, namely that you choose between Pepsi and Coca-Cola at the election booth, and in the end, it's basically the same product with a couple of tweaks. I think he has finished off that perception or that world of politics.
+
+</details>
+
+与此同时，你可以非常清楚地看到，美国选举投票率的上升也是选民看到了选择的结果。如果你想在选举前枪击Donald Trump，那就意味着你非常清楚地看到了选择，因为你想消除摆在你面前的选择矩阵中的一方。现在在德国，萨克森州有一场选举，他们预计选民投票率比2006年翻了一倍，从大约44%升到了77%。我不认为那是民主的危机。我觉得欧洲存在经济危机，但民主运转得更好了。
+
+<details><summary>Original English</summary>
+
+At the same time, you can very clearly see that the increase in election turnout in the US is also a function of the fact that voters see choice. And if you want to shoot Donald Trump before an election, that means you very clearly see choice, because you want to eliminate one side of the choice matrix that's presented to you. In Germany now, there's an election in Saxony where they're guessing that there's been a doubling of voter turnout from 2006, let's say, from 44% to 77%. I don't think that's a crisis of democracy. I think there's an economic crisis in Europe, but democracy is, is doing better.
+
+</details>
+
+还有一个很棒的词叫做“政治素养”，也就是人们感觉到他们社会生活中的因素——无论是房租、道路状况还是商品价格——部分取决于政治决定。政治对我的生活有影响。它很重要，而且它可以改变事情。超政治在某种程度上带来了政治素养的提升。
+
+<details><summary>Original English</summary>
+
+And there's a beautiful phrase about political literacy, namely, the sense that people have that the factors in their social lives, whether it's their rent, the state of their roads, the price of the product, are partially subject to political decisions. Politics has an effect in my life. It matters, and it can change things. Hyperpolitics has entailed an increase in political literacy to some extent.
+
+</details>
+
+当然，现在网上有很多胡说八道和疯狂的阴谋论。超政治相当令人疲惫，它诱发了一种对90年代和2000年代的怀旧情绪，我在书里也写到了这一点，因为人们在家庭聚会上根本不想和叔叔谈论“觉醒”之类的事情。
+
+<details><summary>Original English</summary>
+
+Now, of course, there's a lot of nonsense and, let's say, crazy theorizing going on online. Hyperpolitics are quite exhausting, and it induces a nostalgia for the 90s and 2000s, which I cover in the book as well, because people simply don't want to talk about woke with their uncle at a family gathering, for example.
+
+</details>
+
+但与此同时，我想把这一点说得非常清楚。这本书并不是在拒绝或否定超政治化，认为它某种程度上是可逆的甚至是负面的。我觉得人们关心政治是件好事。我觉得我们应该庆祝后政治的终结。问题更多在于：超政治将走向何方？以及是否可能存在这样一种制度公式，能将超政治延伸到单纯的愤怒之外？
+
+<details><summary>Original English</summary>
+
+But at the same time, I want to make this very clear. This book is not rejecting or dismissing hyperpoliticization as somehow reversible or even negative. I think it is good that people care about politics. I think we should celebrate the end of post-politics. The question is more, where is hyperpolitics going? And can there be such a thing as an institutional formula which extends hyperpolitics beyond mere outrage?
+
+</details>
+
+### 推荐的三本书
+
+**[Ezra Klein]**: 我觉得这是一个很好的结束点。那么最后一个问题：你会向听众推荐哪三本书？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I think that is a good place to end. So also, final question. What are three books you'd recommend to the audience?
+
+</details>
+
+**[Guest]**: 我选的三本书有点杂，因为它们属于不同的体裁。第一本是Isaac Deutscher的《先知》（The Prophet），他是一位波兰历史学家，我想他是在30岁出头才学英语的，然后写出了20世纪最伟大的传记之一。这是一部关于著名的俄国革命家Leon Trotsky的三卷本传记。它显然深受托派喜爱，所以它有一种宗派吸引力。很多新保守派都是读着这本书长大的。据说甚至Tony Blair也读过。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: There are three books I chose, which are a bit miscellaneous in that they belong to different genres. The first is The Prophet by Isaac Deutscher, a Polish historian who only learned English, I think, in his early 30s, and then wrote one of the greatest biographies of the 20th century. It's a three-part biography of Leon Trotsky, the famous Russian revolutionary. It's obviously beloved by Trotskyists, so it has a sectarian appeal. There's a lot of neoconservatives that were brought up on its diet. Even Tony Blair is said to have read it.
+
+</details>
+
+但我是在20岁出头时读的，最近我又重温了一遍，也是听的有声书，它完全令人着迷。它是一部绝对的杰作，不仅是一部传记，也是一部政治史。它还捕捉了一个感觉非常遥远但仍然非常相关的时代瞬间。而且从文体上来说，听和读都是一种享受。所以即使你是一个本能的或激进的反共主义者，我觉得你也不会不喜欢这本书。
+
+<details><summary>Original English</summary>
+
+But I read it when I was in my early 20s, and I've recently revisited it, also in the form of an audiobook, and it is completely enthralling. It is an absolute masterpiece, not just a biography, but also a political history. It also captures a moment in time that feels enormously distant, but still very relevant. And it is a pleasure to listen to and read in stylistic terms. So even if you are an instinctual or aggressive anti-communist, I don't think you, you will, you will not like this book.
+
+</details>
+
+第二本书是Willem Elsschot写于20世纪30年代的《奶酪》（Cheese）。这本书要冷门得多。它出自一位佛兰德斯或比利时作家之手。
+
+<details><summary>Original English</summary>
+
+The second book is Cheese by Willem Elschot, written in the 1930s. This is something much more obscure. It's by a Flemish or Belgian author.
+
+</details>
+
+这本书的故事相对简单。它讲的是一个有家室的中年男人，想当商人发财，于是开始卖一种他讨厌而且从不吃的产品，也就是奶酪，最后失败了。这就是整个情节。我觉得这是一个非常美丽的寓言，特别是在21世纪，对于这样一个社会：买卖东西已经成为一种强迫性的、几乎是义务性的习惯，但我们对自己实际买卖的产品似乎相对漠不关心。
+
+<details><summary>Original English</summary>
+
+And the story of the book is relatively simple. It's about a middle-aged man with a family who wants to become rich as a merchant and starts selling a product he hates and never eats, namely cheese, and fails at doing so. And that, that's the whole plot. And I think it is a beautiful parable, particularly in the 21st century, for a society in which buying and selling things has become this compulsive, almost obligatory habit, but we seem to be relatively indifferent to the products we actually are buying and selling.
+
+</details>
+
+最后一本——我不确定这是否已经有英文译本了——是法国作家Michel Houellebecq的《我生命中的几个月》（Some Months From My Life）。他是一位在《超政治》一书中也扮演着非常重要角色的小说家。他在好几个章节里作为主角出现。这不是一部小说，而更像是他的个人回忆录，他在其中讲述了自己个人生活中相当混乱的几个月，期间他被邀请出演一部色情电影，而且
+
+<details><summary>Original English</summary>
+
+The final one, and I'm not sure there is already an English translation of this, is Some Months From My Life by the French writer Michel Welbeck. So a novelist who also plays a very prominent role in the book Hyperpolitics. He appears as a protagonist in several chapters. It is not a novel, but more of a personal memoir of his, in which he relates a couple of rather chaotic months in his personal life, in which he was asked to star in an erotic movie, and
+
+</details>
+
+**[Ezra Klein]**: 我们当中有谁不是这样呢？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Who Among Us?
+
+</details>
+
+**[Guest]**: 然后，是的，这些事情发生了。在那之后，他对当代的性、文化战争、政治问题进行了沉思。这听起来可能有点奇怪，但它是一本非常感人的书。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: And then, yes, these things happen. And after which he meditates on contemporary questions of sexuality, cultural wars, politics. But, I mean, this might be strange, but it's a profoundly moving book.
+
+</details>
+
+**[Ezra Klein]**: 你真的把他当成有点像先知一样的人物，借用第一本书的书名来说。我一直想读他的一些书，但还没读过。既然这本书的译本可能还没出来，如果有人想从他的小说开始读起——而且你把他视为这样一个先知般的人物，一个在未来到来之前就理解未来的人，尽管他的政治立场与你非常不同——你会推荐从他的哪一本小说开始读起？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You, you really take him as a bit of a prophet, to use the first book's title in there. I've always meant to read some of his books, and I haven't. So, given that maybe the translation of this isn't out yet, if somebody wanted to start with his fiction, and you sort of see him as this, like, prophet figure, somebody who understands a future before it comes, even though his politics are very, very different than yours, what would be, like, the starting book of his fiction you'd recommend?
+
+</details>
+
+**[Guest]**: 那他的处女作——我想英文译作《斗争领域的延伸》（Extension of the Domain of Struggle）——是最好的起点。如果你想看他后期的作品，我会推荐《血清素》（Serotonin），这本书也在法国赋予了他一种诺查丹玛斯式的特质，因为他似乎预言了后来震撼该国的黄背心运动和农民抗议的一部分。但再说一次，这不仅关乎他对当代世界的感知，也关乎——是的，我觉得他是一个为已经变得不那么像小说的世界、甚至在某些情况下抗拒小说化的世界而写的小说家。我总是印象深刻于他如何仍然能够为我们呈现一个似乎并不产生非常像小说人物的世界。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: So his debut, which I think is translated into English as Extension of the Domain of Struggle, that is the best place to start. If you go for later works, I would recommend Serotonin, which also gave him a Nostradamus-like quality in France, because he seemed to predict part of the yellow vest and farmers' protests that shook the country. But once again, it's not just about his appreceptions of the contemporary world, but also about, yes, I think he's a novelist for a world that has become less novelistic, in some cases even resistant to novelization. And I'm always impressed on how he's still able to, to give us a rendition of a world that somehow doesn't seem to produce very novel-like characters.
+
+</details>
+
+**[Ezra Klein]**: Anton Jaeger，非常感谢你。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Anton Jaeger. Thank you very much.
+
+</details>
+
+**[Guest]**: 非常感谢。
+
+<details><summary>Original English</summary>
+
+**[Guest]**: Thank you so much.
 
 </details>
