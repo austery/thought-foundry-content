@@ -6,1415 +6,2302 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=f7MVyjL-rbk
 speaker: The Ezra Klein Show
 tags:
-  - political-strategy
-  - healthcare-reform
-  - national-identity
-  - left-wing-populism
-  - geopolitics
-title: 密歇根州参议员选举：铁锈地带的进步派纲领、医疗改革与美国身份认同的深度探讨
-summary: 文章深入分析了密歇根州参议员选举的政治背景，探讨了左翼民粹主义在“铁锈地带”的含义，并聚焦于全民医保改革（Medicare for All）的时机。同时，文章通过候选人个人经历和移民身份认同的视角，探讨了美国作为多元化理想集合的本质，以及在国际冲突中的美国角色与公民社会的凝聚力。
+  - identity-politics
+  - health-policy
+  - foreign-policy
+  - immigration
+title: Abdul El-Sayed访谈：身份认同、全民医保与以巴政策
+summary: 密歇根州联邦参议员民主党提名人Abdul El-Sayed在访谈中分享其埃及移民家庭背景与身份认同经历。他主张推行Medicare for All以压低医疗成本并保障全民覆盖，同时呼吁美国基于国际法原则调整对以色列和巴勒斯坦的政策，停止无条件资助。
 insight: ''
 draft: true
 series: ''
 category: politics-society
 area: society-thinking
 project: []
-people: []
-companies_orgs: []
-products_models: []
-media_books: []
+people:
+  - Abdul El-Sayed
+  - Mike Rogers
+  - Ezra Klein
+companies_orgs:
+  - AIPAC
+  - NIH
+  - Aetna
+  - Costco
+products_models:
+  - Medicare for All
+  - Medicaid
+media_books:
+  - The Best and the Brightest
+  - Amusing Ourselves to Death
+  - The Sum of Us
+  - The Autobiography of Malcolm X
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: He joins me now. Abdul El-Sayed, welcome to the show.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Abdul El-Sayed
+    role: guest
+    evidence: Thank you for having me.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: President Clinton
+    role: null
+    evidence: I don't want to embarrass your senior speaker
+    source: inferred
+  - part: 2
+    label: '1'
+    name: Abdul El-Sayed
+    role: guest
+    evidence: I really loved the clinical care part of things.
+    source: inferred
+  - part: 2
+    label: '2'
+    name: Ezra Klein
+    role: host
+    evidence: So what, what did you think you could go out and change?
+    source: inferred
+  - part: 3
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: People want to go towards more Medicare. Where do you start?
+    source: inferred
+  - part: 3
+    label: '2'
+    name: Abdul El-Sayed
+    role: guest
+    evidence: Let me, let me push on a couple of things.
+    source: inferred
+  - part: 3
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 3
+    label: '4'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 4
+    label: '1'
+    name: Abdul El-Sayed
+    role: guest
+    evidence: And I say that as someone who went to medical school,
+    source: inferred
+  - part: 4
+    label: '2'
+    name: Ezra Klein
+    role: host
+    evidence: One thing that sort of broke your primary open this year was Israel and Gaza.
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/8 -->
+> Speakers (inferred automatically, may be wrong)
+> - Part 1 Speaker 1 → Ezra Klein (Host): "He joins me now. Abdul El-Sayed, welcome to the show."
+> - Part 1 Speaker 2 → Abdul El-Sayed (Guest): "Thank you for having me."
+> - Part 1 Speaker 3 → President Clinton: "I don't want to embarrass your senior speaker"
+> - Part 2 Speaker 1 → Abdul El-Sayed (Guest): "I really loved the clinical care part of things."
+> - Part 2 Speaker 2 → Ezra Klein (Host): "So what, what did you think you could go out and change?"
+> - Part 3 Speaker 1 → Ezra Klein (Host): "People want to go towards more Medicare. Where do you start?"
+> - Part 3 Speaker 2 → Abdul El-Sayed (Guest): "Let me, let me push on a couple of things."
+> - Part 4 Speaker 1 → Abdul El-Sayed (Guest): "And I say that as someone who went to medical school,"
+> - Part 4 Speaker 2 → Ezra Klein (Host): "One thing that sort of broke your primary open this year was Israel and Gaza."
 
-### 密歇根州参议员选战：铁锈地带的进步派纲领与美国身份认同
+<!-- chunk 1/4 -->
 
-**主持人**：密歇根州的联邦参议员选举，很可能成为民主党内部路线交锋最前沿的主战场之一。左翼民粹主义在被称为“铁锈地带”的州份究竟意味着什么？民主党人下一步应该如何推进全民医保安全网改革？现在是彻底重构奥巴马医改（ACA）的时机吗？实施全民医保（Medicare for All）乃至不断扩大医保覆盖面的时机是否已经成熟？此外，民主党在以色列和巴勒斯坦问题上的立场将走向何方？美国在这场旷日持久的冲突中应当扮演怎样的角色？
+**[Ezra Klein]**: 密歇根州联邦参议员选战或许已成为当下民主党内部几场关键争论最重要的试验场。左翼民粹主义在锈带州会有怎样的表现？民主党下一阶段的医保改革构想应该是什么？是时候重建奥巴马医改了吗？还是终于该推行全民医保（Medicare for All）了？抑或是“更多人医保”或“多数人医保”？民主党与以色列及巴勒斯坦的关系又该是什么？美国在那场冲突中应扮演什么角色？
 
-阿卜杜勒·埃尔-赛义德（Abdul El-Sayed）是密歇根州联邦参议员的民主党候选人。他的竞选对手是共和党人迈克·罗杰斯（Mike Rogers），在近期大部分民调中，埃尔-赛义德都处于领先地位。在这个选举周期中，候选人接受长篇深度访谈的机会少之又少，网络上充斥着碎片化的信息。因此，我想当面与他深入交流，不仅为了了解他的经历与从政初心，也为了探究他一旦进入美国联邦参议院，究竟能为选民带来怎样的改变。
+<details><summary>Original English</summary>
 
-今天，他来到了我们的演播室现场。欢迎你，阿卜杜勒·埃尔-赛义德！
+**[Ezra Klein]**: The Michigan Senate race has emerged as perhaps the most important proving ground for some of the key fights in the Democratic Party right now. How will left populism perform in a rust belt state? What should the next Democratic idea for healthcare reform be? Is it time to rebuild Obamacare? Or is it time finally for Medicare for All? Or Medicare for More or Many? And what should the Democratic Party's relationship to Israel and to the Palestinians be? What should America's role in that conflict be?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+Abdul El-Sayed博士是民主党在密歇根州的提名人。他的对手是共和党人Mike Rogers，目前在多数民调中领先几个百分点。本轮选举周期里，很少有候选人像他这样引发如此多的争论，或者在网上被剪辑传播得如此频繁。但我想亲自和他聊聊，听听他到底是个怎样的人，如果当选美国参议员，他究竟会做些什么。他现在连线加入了我们。Abdul El-Sayed，欢迎来到节目。
+
+<details><summary>Original English</summary>
+
+Dr. Abdul El-Sayed is a Democrat's nominee in Michigan. He's running against Republican Mike Rogers, up by a few points in most polls. Very few candidates this cycle have been argued over as much or clipped around the internet as often as him. But I wanted to talk to him myself, to hear who he is and what he would actually do in the US Senate. He joins me now. Abdul El-Sayed, welcome to the show.
+
+</details>
+
+**[Abdul El-Sayed]**: 谢谢你邀请我。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Thank you for having me.
+
+</details>
+
+### 家庭背景与父亲的经历
+
+**[Ezra Klein]**: 我想先从你的家庭故事聊起。你的父母是埃及人，你的继母是Abigail Adams的远房亲戚。给我讲讲他们吧。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So I want to start a bit in your family story. Your parents are Egyptian. Your stepmother is a distant relative of Abigail Adams. Tell me about them.
+
+</details>
+
+**[Abdul El-Sayed]**: 我父母生下我后就离婚了。但如果把时间再往前推，我父亲的母亲至今仍是我这辈子见过的最聪明、最有智慧的人。她从没上过学。她生了八个孩子，其中两个没满周岁就夭折了。我父亲是长子。他五岁前亲眼看着两个弟妹离世。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: So my parents had me and got divorced, but stepping all the way back, my dad, his mother is still to this day the smartest, wisest person I've ever met in my life. Never got to go to school. She had eight babies, two of them died before their first birthday. So my father was her eldest. He actually watched two of his siblings pass before he turned five.
+
+</details>
+
+我以前从来没有真正体会过这件事。后来我在自己的播客里采访过他，那期节目讲的是婴儿死亡率。我问起了他自己的经历。我这辈子只见过我爸哭过两次，一次是他母亲去世时，另一次就是他回忆第二个弟妹去世的时候。
+
+<details><summary>Original English</summary>
+
+And I never really appreciated this. I actually interviewed him for my own podcast. And I was, it was an episode about infant mortality. And I asked him about his own experience. I've seen my dad cry twice, once when his mom passed and once when he was recounting the passing of his second sibling.
+
+</details>
+
+我爸非常想成为一名汽车工程师。他的父亲在鱼市卖菜，只上到八年级。他真的就在亚历山大港他们住的楼顶上，借着街对面一盏灯的光看书学习，俯瞰着下面的鱼市。我童年的很多暑假都是在那里度过的。
+
+<details><summary>Original English</summary>
+
+My dad really wanted to be an automotive engineer. His dad sold vegetables in a fish market, had an eighth grade education. And, you know, he would literally study on the rooftop of their building in Alexandria, overlooking the fish market by the light of a lamp across the street. I'd spent a lot of my childhood summers there.
+
+</details>
+
+我爸1978年来到美国，六年后我出生了。那是在1965年《移民法》通过之后，它废除了配额制度，才让像他那样的年轻人真的有机会来到这里。他去了Wayne State University，成为了一名汽车工程师，为我打造了如今生活其中的机会空间。
+
+<details><summary>Original English</summary>
+
+My dad comes to America, 1978, six years later I'm born, but that was after the passing of the Immigration Act in 1965. And it undid the quota system, right? So it enabled a kid like him to actually come here, goes to Wayne State University, becomes an automotive engineer and builds the, you know, the opportunity set that, you know, I get to live in.
+
+</details>
+
+我母亲几年后也过来了。她以前在亚历山大港学医，是一名医生。后来他们发现彼此有很严重的“创作分歧”——当然是在他们共同“创作”出唯一的作品，也就是我之后。于是他们离婚了，后来各自再婚。
+
+<details><summary>Original English</summary>
+
+My mother comes over a couple of years later. She was in Alexandria, trained as a physician, and then realized they had some very serious creative differences after they'd created the one thing they created together, which was me. And so they got divorced, both remarried.
+
+</details>
+
+**[Ezra Klein]**: 你那时候多大？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: How old were you?
+
+</details>
+
+**[Abdul El-Sayed]**: 我三岁。然后我爸娶了我的继母Jackie，她是“美国革命女儿会”的成员，就像你说的，她来自密歇根州中部，血统可以追溯到Abigail Adams。她的父亲是一名工程师，在GMI（现在的Kettering University）接受过培训；她母亲是护士，在Flint长大并在那里受训。所以我是在Mohammed和Jackie组建的家庭里长大的。我们常说“语码转换”，而我这一辈子都在做“语码翻译”——在我爸和他作为埃及移民对事物的理解之间翻译，他总是告诉自己这只是暂时的，早晚要回去；还有我继母，她是在密歇根中部土生土长的。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: I was three. And my dad marries my stepmom Jackie, who's a daughter of the American Revolution. Like you said, traces her lineage back to Abigail Adams from the middle of the state of Michigan. Her father was an engineer who trained at GMI, now Kettering University, and her mom was a nurse who was raised in Flint and trained as a nurse in Flint. So I was raised in the house built by Mohammed and Jackie. And I grew up in a house, you know, where the, you know, we talk about code switching. I was code translating my whole life, right? Between my dad and his understanding of things as an immigrant from Egypt, who always sort of told himself like it was only temporary, he was going to go back at some point. And my stepmom, who was born and raised in mid Michigan.
+
+</details>
+
+**[Ezra Klein]**: 你之前谈起过你父亲在埃及参与的政治活动，以及那段经历如何促使他来到美国。能跟我说说吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You've talked a bit about the political work your father did in Egypt and the role that had in bringing him to America. Tell me about that.
+
+</details>
+
+**[Abdul El-Sayed]**: 他当时就是学生运动分子，呼唤的是民主。埃及在推翻国王之后，除了阿拉伯之春后的那一年，基本上一直处于军事独裁之下。而且他不仅仅是一名普通的学生骨干。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Just student activist. And, you know, what he was agitating for was democracy. Egypt has been post the king. It has basically been a military dictatorship for all but a year, post Arab Spring. And he was not only just a prominent student, right?
+
+</details>
+
+在埃及，了解教育制度的人都知道，大家都要参加统一考试，按成绩排名。每年最顶尖的学生要么去学工程，要么去学医。排在很后面的人，才会去参军。而现在埃及是军事独裁，所以实际上是最差的那批学生被输送到了国家领导层。出于很多原因，我爸觉得这太荒谬了。
+
+<details><summary>Original English</summary>
+
+So in Egypt, anybody knows the Egyptian education system. You take these exams and they rank on the exams. And the top students either go to engineering or medicine every year. And then way down the list are the folks who go to the army now. Egypt's a military dictatorship. So you literally have your worst students who are funneled into the leadership of the country. And, and for a lot of reasons, my dad found this absurd.
+
+</details>
+
+但当时只要涉及任何维权呼吁或言论自由，根本是不存在的。因为他是个很突出的学生，基本上相当于助教，又因为是活动分子，大学里和社会上的当局都在盯着他、找他麻烦。所以当他得到离开的机会时，他就想，好吧，我走。
+
+<details><summary>Original English</summary>
+
+But then, you know, when it came to any sort of advocacy or freedom of speech, they didn't have that. And because he was a prominent student, he was basically the equivalent of a TA. And because he was an activist, the authorities at the, both at the university and then generally were kind of hounding him. And so when he got the opportunity to leave, he was like, all right, I'm out.
+
+</details>
+
+对他来说，心里一直有这样一个念头：“为什么我不能说出自己的想法？”他现在还是这样，我也正因为这一点爱他。对他而言，美国一直是一个能拥有真正自由的地方。
+
+<details><summary>Original English</summary>
+
+And for him, it was always the sort of notion of, why can't I say what I think? He's still that way. And I love him for it. And America to him was always just this, this place where you would have real freedom.
+
+</details>
+
+我爸谈起事情时很少会洋溢着自豪感，但拥有权利、投票权以及参与民主的能力，绝对是其中之一。我想他从没想过我最终会去竞选公职。但那种观念——你可以去一个地方，无论你的肤色如何、怎么祈祷，你都可以成为美国人——他看得非常重。
+
+<details><summary>Original English</summary>
+
+And there are not that many things that my dad beams with pride when he talks about. But having rights and voting and the ability to be a part of democracy is one of those things. I don't think he ever thought I would end up running for office. But, you know, this idea that you could go to a place and it didn't matter the color of your skin or how you prayed, that you could be American. He took that very seriously.
+
+</details>
+
+我还记得看他入籍宣誓的时候，我当时还很小。我记得我妈——继母Jackie——跟我说：“爸爸明天就要成为美国人了。”我就问：“那他会变成金发蓝眼吗？没有口音了吗？”我就这么看着他入籍。
+
+<details><summary>Original English</summary>
+
+And I remember watching him naturalize. I was quite young. And I remember my mom, stepmom Jackie telling me, you know, bubba's going to become American tomorrow. And I'm like, so he's going to be blonde and blue eyed? No more accent? And so I'm watching him get naturalized.
+
+</details>
+
+她说：“不，爸爸现在就是美国人了。美国不是看你的长相，也不是看你说英语带不带口音。美国是一套理想，是一种信念。他刚刚向一个拥有民主的国家宣誓了。”这件事我后来想过很多次，因为他成为了美国人，他这个人本身什么都没变，但他的一切又都变了，他拥有的机会也彻底变了。这至今仍是这个国家最美好的地方。
+
+<details><summary>Original English</summary>
+
+And she's like, no, bubba's an American now. America is not what you look like or what you sound like when you speak English. America is a set of ideals, it's beliefs. He just swore an oath to the country that we have democracy. And, you know, it was a moment I thought about quite a bit because he became American and nothing about him changed, but everything about him changed and everything about his opportunity set changed. And that's still the beautiful thing about this country.
+
+</details>
+
+### 何为美国人
+
+**[Ezra Klein]**: 我也记得看我父亲入籍时的情景，我父亲来自巴西。那非常感人，而且正如你所说，非常特别——在这一边你是美国人，在另一边就不是。当然，我们现在正处在这样一个时刻，围绕“成为美国人意味着什么”有很多争论，也有很大力量试图重新定义这个问题。所以我很好奇，这对你来说意味着什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I remember watching my father get naturalized. My father's from Brazil. And it's a very moving, and as you say, very unusual to think, you know, on one side of this, you're American, on the other side of it, you're not. We're actually in this moment, of course, where there's so many fights over what it means to be American and such an effort to renegotiate the question of what it means to be an American. So I'm curious what it means to you.
+
+</details>
+
+**[Abdul El-Sayed]**: 这是一个没有族群身份、没有宗教身份的国家，只有国民身份。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: This is a, a country where there is no ethnic identity. There's no religious identity. There is just a national identity.
+
+</details>
+
+直到我去英国读研究生，我才真正体会到这一点。在那里我遇到一些第三代移民，比如巴基斯坦裔年轻人。我说：“你是英国人。”他们说：“我不是英国人，我是巴基斯坦人。”我说：“是啊，但你是英国人，你有英国国籍。”他们说：“对，我是联合王国公民，但我不是英国人。他们才是英国人，我是巴基斯坦人。”
+
+<details><summary>Original English</summary>
+
+And I didn't appreciate it as much until I went to grad school in the UK, where I'd meet third generation, like Pakistani kids. And I'd be like, you're British. They're like, I'm not British, I'm Pakistani. I was like, yes, but you're British, like you have a British citizenship. Like, yes, I'm a citizen of the United Kingdom, but I'm not British. They're British. I'm Pakistani.
+
+</details>
+
+美国了不起的地方在于，我们不仅有让我们能够完全、根本性地成为美国人的公民制度，还有一种相应的文化。诚然，有些人想把美国定义得更狭隘，认为它不能包容某些群体，不管他们想把谁划为“外人”。但我们一直在不断协商、塑造一个更大的美国。所以对我来说，美国就是这样一个理念：因为我们相信共同做事的过程，我们可以围绕彼此的差异团结起来，建立起比各部分之和更伟大的东西。
+
+<details><summary>Original English</summary>
+
+And the amazing thing about America is that we not only have the civics that enable us to become fully and foundationally American, but we also have a culture of that. Where, yes, there are some people who want to define America as being smaller than, that it can't include certain groups of people, whoever the outgroup is that they want to point to. But we are constantly in this process of negotiating a bigger America. And so America to me is the notion that we can come together around our differences to build something that's greater than the sum of its parts because we believe in the process by which we do that thing.
+
+</details>
+
+说来挺有意思，我爸大概有20年没回过埃及了，他还是有口音，还是原来的长相。可你看他周日看底特律雄狮队（Lions）比赛的样子，你会觉得，那就是个地地道道的美国人。有时候我们拿他打趣，他说：“哎呀，要是我回埃及……”我就说：“你大概待三个星期就会回来，因为你有自己的看法，而在埃及你不能说出来。在这里你可以，不管是什么看法。”对我来说，这就是美国。
+
+<details><summary>Original English</summary>
+
+It's funny, you know, my dad, I don't think he's been to Egypt in like 20 years. And he still has an accent. He still looks the way he looks. And you watch him watch the Lions on Sunday and you're like, that's a full-blooded American. Or, you know, some of that we were teasing, we were teasing him and he was like, well, you know, if I went back to Egypt, I was like, you would leave in like three weeks because you got opinions and in Egypt you can't share them. And here you can, whatever they are. That to me is America.
+
+</details>
+
+### 少年重返埃及
+
+**[Ezra Klein]**: 你在回忆录里非常动情地写到，我想是在你青少年时期，你回过一次埃及，看到了你的生活和表亲们的生活之间有多么大的不同。那似乎对你的人生产生了很深的影响。跟我讲讲那次经历吧。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You talk very movingly in your memoir about a trip you took back to Egypt, I think when you were an adolescent and seeing the difference in how your life worked and how the lives of your cousins worked. And it seems like it was quite formative for you. So tell me a bit about that.
+
+</details>
+
+**[Abdul El-Sayed]**: 当时我是跟着另一户人家一起被送到埃及的。我父母真的很希望我能明白自己在美国拥有这些机会意味着什么，也希望我能学着说母语等等。正好有另一家人要去，就把我托付给他们带去了。我记得在机场受到所有阿姨、叔叔、表亲、祖父母所有人的迎接。当你回父母祖籍国探亲时，总会带很多礼物，所以我带了两个行李箱，一个装着我暑假要用的东西，另一个装满了礼物。就这样去见了那些和我有血缘关系的亲人。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: So I was, I was sent off to Egypt with another family. You know, my folks really wanted me to have an understanding of just what it meant that I had the opportunities I had in America. And they wanted me to, you know, to speak the language, et cetera. And so there was another family going and they sent me off. And I remember being greeted by like all of my aunts and uncles, cousins, grandparents, everyone at the, at the airport, you know? And I, when you, when you go to visit, whatever the, the nation of your, your family's ancestry is, you always take gifts, right? So I had two suitcases, one with my stuff for the summer and one with all those gifts. And, you know, pulling up and meeting all these folks who are my flesh and blood.
+
+</details>
+
+**[Ezra Klein]**: 你之前见过他们吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And have you been, had you met them before?
+
+</details>
+
+**[Abdul El-Sayed]**: 见过，但这是我蹒跚学步之后第一次回去。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: I had been, this was the first time I had gone since I was a toddler.
+
+</details>
+
+**[Ezra Klein]**: 你当时多大？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You're palled?
+
+</details>
+
+**[Abdul El-Sayed]**: 我13岁。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: I was 13.
+
+</details>
+
+**[Ezra Klein]**: 13.
+
+**[Abdul El-Sayed]**: 我吸收着眼前的一切，感到非常惊叹。在成长过程中，我一直很清楚自己和别人的不同，很在意自己的名字、自己的肤色，总觉得必须解释自己。我原以为回到埃及，我会身处一个不需要解释自己的地方，结果却发现自己还是在不停地解释，有时甚至是在向自己解释：“这些差异到底是什么？这里的生活是怎么过的？”这不只是人们物质生活的差异，更是他们看待和处理生活的方式不同。你如何衡量不同的事物？什么才是最重要的？
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: And just sort of taking in all of this and marveling at the fact that like I, my whole experience growing up, I always was very aware of my differences. I was very aware of my name and very aware of my skin color and very aware that I had to explain myself. But I had thought that like, when I was going to go back to Egypt, that I would be in a place where I didn't have to explain myself, only to find myself constantly explaining myself, sometimes to myself, which is like, what are these, what are the differences? How is life lived here? And it wasn't just differences in the material lives that people led, but differences in the way that people process life. You know, how do you value different things? What is important, right?
+
+</details>
+
+我记得我把礼物都分完之后，祖母把我拉到一边。我祖父母之前来过美国，所以我和他们关系挺好，很熟，并不是第一次在一起相处。当时我正有点得意忘形，毕竟带了这么多礼物，简直像个少年版的美国圣诞老人。
+
+<details><summary>Original English</summary>
+
+I remember after I gave out all these gifts, my grandmother pulls me aside and, you know, I, my grandparents had come to the United States before, so I had a pretty good relationship with them. I knew them really well. It wasn't like the first time I was spending time with them. And, you know, I was feeling big about myself. I just brought all these gifts. I was like the, you know, adolescent version of an American Santa Claus.
+
+</details>
+
+祖母把我拉到一边，指着我的一个表亲说：“那个比你聪明。”又指着下一个说：“不用我说了吧，他比你高，也比你帅。”又指着一个说：“那个比你努力。”“那个比你人好。”“他运动比你强。”
+
+<details><summary>Original English</summary>
+
+And my grandmother pulls me aside and she points to one of my cousins, that one's smarter than you. Points to the next one, I don't even have to tell you, he's taller and better looking. That one, she works harder than you. That one, she's nicer than you. He, he's more athletic than you.
+
+</details>
+
+听到最后，我就说：“好吧，奶奶（Teta），那我有什么长处？”她说：“你拥有最好的东西。”我说：“什么？”她说：“暑假结束你可以回美国，你的其他表亲都要留在这里。”
+
+<details><summary>Original English</summary>
+
+And by the end of this, I'm like, okay, so Teta, what do I have going for me? She's like, you have the best thing of all. I was like, okay. She's like, you get to go back to America at the end of the summer. The rest of your cousins stay here.
+
+</details>
+
+那个夏天我在那里参观了所有景点，但大部分时间只是陪着表亲、阿姨叔叔和祖父母，过着要不是因为历史的偶然让我出生在美国、我本该过的那种生活。我一直反复想着祖母的那句话，思考它意味着什么。暑假结束回到美国后，我又沉浸在最新的音乐和各种事物里，但心里也在问：那四个月我到底该从自己身上学到什么？最重要的是，我开始懂得感恩——并不是每个人都能拥有这一切。我觉得我爸一直想让我明白这个道理。当然，我高中时也惹过不少麻烦，但我确实明白了：我只要付出努力，努力就能结出成果。
+
+<details><summary>Original English</summary>
+
+And it was that moment that I actually thought a lot about as we spent the summer, that summer, you know, when I saw all the sights, but most of the time I was just spending time with my cousins, my aunts and uncles, my grandparents, living life like I would have lived but for the accident of history that allows me to be born here. And thinking a lot about what it meant. And I remember going back at the end of the summer, you know, getting caught up in all like the latest music and all the stuff, but also as like, what is it that I'm supposed to learn about myself from that four months that I spent there? And more than anything else, it was just the appreciation for, not everybody gets this. And I think my dad had been trying to explain that to me. And look, I got in trouble when I was in high school and whatever, but the appreciation that like, I can put in work and my work turns into something.
+
+</details>
+
+所以到了一定时候，你会问自己两个问题：第一，当你知道有很多人比你努力得多，却依然到不了他们想去的地方时，你其实没有资格只是混日子。第二，你这么做究竟是为了什么？从小到大人们总说：“哦，你很聪明，又很努力。”我就想，我祖母也很聪明，也很努力，却什么都没得到。那这有什么意义呢？我觉得我走上公共服务之路、以及我思考自己责任的方式，很大程度上就是：把你拥有的机会拿出来，把所有筹码重新押回赌桌中央，确保你是在为那些没有机会的人创造机会。
+
+<details><summary>Original English</summary>
+
+And so at some point, there's two questions that you ask is like, you don't actually get the privilege of just coasting when you know that there are a lot of people who can work a lot harder than you and not get where they, where they need to go. And then two, what are you doing it for? Because, you know, growing up, people are like, oh, you're smart and you work hard. I was like, my grandmother was smart and worked hard and never got anything out of it. So what's the point of this? And I think a lot of the way I've sort of come to public service and I think about my responsibility set is to say, look, the responsibility is to take whatever opportunity you had, put all the chips back in the middle of the table to make sure you're building opportunity for the folks who don't have it.
+
+</details>
+
+我认为归根结底，我们所有的产出都在为某个人建设着什么，产出总是存在的。问题在于，你是为自己、为你身边的人，还是为那些本就拥有能力的人建设？还是在努力为那些没有这些的人建设？对我来说，这就是我们在生活中如何花时间、做出具体伦理或道德选择时的巨大分水岭。
+
+<details><summary>Original English</summary>
+
+I think in the end, all of our output builds something for somebody, right? There is always output. And the question is, do you build it for you or other people around you or other people who already have capacity? Or are you trying to build it for folks who don't? And that to me is the sort of great moral divide of the specific ethical or moral choices we make in our lives about how we spend our time.
+
+</details>
+
+**[Ezra Klein]**: 我一直觉得，一个人政治立场最根本的问题之一，是你认为运气和环境在成功、失败以及挣扎中扮演了多大角色。我觉得人们在政治光谱上的分歧，归根结底在非常根本的层面上取决于：你是否相信每个人都“配得上”自己得到的一切？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I always think one of the most foundational questions in a person's politics is how much of a role do you think luck and circumstance play in success and in failure, right? And in struggle. But I think so much of where people end up on the political divide just comes down to, at a very fundamental level, do you believe that everybody deserved it?
+
+</details>
+
+**[Abdul El-Sayed]**: 嗯。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Hmm.
+
+</details>
+
+**[Ezra Klein]**: 还是不相信？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Or not?
+
+</details>
+
+**[Abdul El-Sayed]**: 嗯。我觉得我得到的最大礼物，就是坐在前排亲眼看到了要不是历史的偶然、我原本会过上的生活。我见到了同样聪明、同样有能力的表亲。我有一个表弟27岁时出车祸去世了，当时他开着出租车，那是他人生才刚开始的时候。所以这始终在提醒我：每个人都配得上自己拥有的一切吗？不。有时候我也会想，如果我祖母拥有我的机会，我们如今会是什么样子？
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Hmm. And I think the great gift that I had was to get a front row seat to the life that I, but for an accident of history would have led. Meeting cousins who are just as smart, just as capable. I had a cousin who died in an auto accident when he was 27, in a cab, driving it, the start of my life. And so it's just a reminder that you're like, hey, you know, that question of does everybody deserve it? I mean, no. And I sometimes wonder, it's like, if my grandmother had my opportunities, what should we do?
+
+</details>
+
+当我思考“我做得对不对”时，我总是会问自己：如果我问祖母，什么是对的？她会给出一个非常清晰的答案。令人惊奇的是，我们在各种机构里待了那么久，却从来没有真正意识到这些机构是如何扭曲你的道德观、让它去迎合机构需求的。某种程度上，在机构里生活和工作，就是允许它们决定你该去追逐哪些光鲜的目标。而我祖母一辈子一天也没有在机构里待过。
+
+<details><summary>Original English</summary>
+
+I mean, when I think about like, am I, am I doing the right thing? The question I always ask is like, if I asked my grandmother, what is the right thing? She'd have a very clear answer. And what's amazing about it is, you know, we spend all these times in these institutions and we don't really quite appreciate the way that those institutions bend your morals around them, around their needs. In some respects, living and working in institutions is allowing them to dictate what shiny objects you're supposed to pursue. And my grandmother never spent a day in an institution at all.
+
+</details>
+
+我们很少意识到，从你走进学前班的那天起，你就置身于一个机构之中了。它有自己的一套激励机制，它试图告诉你应该做什么、什么是对的事。如果你偏离了它认为对的事，你就会遇到麻烦。通常你会期待机构的领导者能把“按规矩办事”和“道德上正确的事”联系起来。在学前班，这还不难。
+
+<details><summary>Original English</summary>
+
+Like, we don't appreciate that day you walked into preschool, there was an institution you were part of. It had its own incentive sets. It was trying to engage you about what you ought to be doing, what the right thing to do was. And if you deviate from that right thing to do, then you, you know, that you'd get in some, some kind of trouble. Usually you expect the leaders of the institutions to connect the right thing to do with what the moral right thing to do is. And preschool, that's not that difficult.
+
+</details>
+
+但你再看看现在的大学。这些本该充当道德仲裁者的地方，在各种压力面前轰然倒塌。你就会问：这个机构到底应该最大化什么？捐赠者的参与度？尽可能庞大的捐赠基金？这就是目标吗？它到底应该做什么？
+
+<details><summary>Original English</summary>
+
+But then you start looking at the universities now, right? These places that are supposed to be these moral arbiters. And you look at their collapse in the face of all this pressure. And you're like, so what is this institution supposed to maximize? Donor engagement? The biggest possible endowment? Is that the goal? What is this supposed to do?
+
+</details>
+
+我认为对我们来说，当下最重要的问题不是“在哪里顺从机构的激励”，而是“什么时候该挑战机构的激励”？什么时候该问它们：我们为什么要做正在做的事，我们是否真的与自己以为在践行的理念保持一致？因为我们很多人都会用这句话脱身：“如果机构说我做得好，那我就做得好。”我觉得有时候需要勇气，尤其是在当下这样的时刻，去逼自己追问这些问题。
+
+<details><summary>Original English</summary>
+
+And I, I think the questions that matter most for us right now are not, where do you follow the incentive of the institution? It's when do you challenge the incentives of the institutions? When do you ask them why we're doing what we're doing and whether or not we're actually aligned to the things we think we're doing? Because a lot of us get off saying, well, if the institution said I did a good thing, then I did a good thing. And I think sometimes it takes courage, especially in moments like this, to force us to ask.
+
+</details>
+
+如果说Donald Trump给我们的公民生活带来了什么影响，他简直就是反面镜子。他根本不在乎机构是否在做正确的事，这反而迫使我们去问：如果我们知道他为这种自恋、自私行为的汇合树起了一颗北极星，而这些机构在他面前无能为力，那么顺从机构的激励真的还是对的事吗？我觉得我们所有人都应该问问这些问题。
+
+<details><summary>Original English</summary>
+
+And if Donald Trump has done something for our civics, he's like the mirror opposite. He could give a damn about whether or not institutions are doing the right thing, which force us then to ask, well, if we know that he sort of sets this North Star for the sort of convergence of narcissistic, self-serving behavior, and these institutions are powerless in front of them, is following the institutional incentive actually the right thing? And I think we all ought to be asking those questions.
+
+</details>
+
+### 9/11后的身份冲击
+
+**[Ezra Klein]**: 你我年龄相仿。所以25年前“9·11”事件发生时，你和我一样都在读高中。你写过很多文字，讲那件事如何改变了你在高中的处境、之后人们对待你的方式，以及那如何引发了你的政治觉醒。既然现在正好处在纪念期，跟我聊聊那段经历吧。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You and I are about the same age. So you were in high school, as was I, 25 years ago when 9/11 happened. And you've written a lot about how that changed your space in your high school, the way people treated you after that, the way that led to some amount of political awakening for you. So given that we're kind of in this anniversary period of it right now, talk me through that.
+
+</details>
+
+**[Abdul El-Sayed]**: 我有一个弟弟，叫Osama。挺有意思的，我跟你说过我父母当时想着回埃及。在穆斯林传统中，有三个最受喜爱的名字，一个是Mohammed，原因显而易见，是先知的名字；另外两个是Abdullah和Abdurrahman。所以我的名字是Abdurrahman。他们当时觉得这是个很美好、很受喜爱的名字。结果后来他们离婚了，我留在了美国生活。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: You know, I have a, I have a little brother whose name is Osama. It's funny because, you know, I told you my parents, they were thinking about going back to Egypt. And so they gave me, in the Muslim tradition, there are three names that are, you know, the most beloved, right? One of them is Mohammed, for obvious reasons, name of the prophet. The second one is Abdullah and Abdurrahman. So my name is Abdurrahman. And so they were thinking, they're giving me this beautiful, you know, beloved name. And then, you know, they got divorced and I lived my life out in the United States.
+
+</details>
+
+Abdurrahman这个名字挺难念的。我非常清楚地记得，在我快上幼儿园时的一次对话。在学前班时我们还能应付过去，因为大家大多会给你起个小名；但到了幼儿园，我得向人自我介绍。他们就琢磨：“我们该叫他什么？”我记得我妈很小心翼翼地跟我爸提了这件事：“亲爱的，我觉得我们得谈谈他的名字。”他们当时拼成A-B-D-U-L-R-A-H-M-N。而就在那时候，Paula Abdul……
+
+<details><summary>Original English</summary>
+
+So Abdurrahman, tough name, you know? And I remember very specifically this conversation about I was about to start kindergarten. And in pre-K, we kind of got away with it, right? Because most of the time, people give you a little nickname in pre-K, but I had to go introduce myself to people in kindergarten. And they're like, what are we going to call them? And I remember my mom very gingerly raising this on my father, which is like, honey, I think we got to talk about his name. And, you know, they had spelled it A-B-D-U-L-R-A-H-M-N. And at this point, Paula Abdul.
+
+</details>
+
+**[Ezra Klein]**: 这里说的是Jackie。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And this is Jackie here.
+
+</details>
+
+**[Abdul El-Sayed]**: 对，是Jackie。我把两位妈妈都叫妈，但我从三岁起是Jackie带大的。那年夏天Paula Abdul正霸占着排行榜榜首，而且Kareem Abdul-Jabbar刚刚退役。于是我就变成了Abdul。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: This is Jackie, right? I refer to both my moms as mom, but he's raised by Jackie since I was three. And, and so Paula Abdul was topping the charts that summer, was straight up. And Kareem Abdul-Jabbar had just retired. So I became Abdul, right?
+
+</details>
+
+快进到1992年，我父母非常明智地觉得：“下一个孩子我们得起个好念的名字。”于是他们想：Sam前面加个O，后面加个A，多简单啊。结果沙特阿拉伯那个混蛋把这名字给毁了。
+
+<details><summary>Original English</summary>
+
+And fast forward to 1992. And my parents, very wisely, are like, we have to give this next child a name that's pronounceable. So they're like, how about Sam with O on the front and A on the back? It's easy. And then that asshole in Saudi Arabia went and ruined it.
+
+</details>
+
+我还记得飞机撞上双子塔的画面，我看着眼前发生的一切——真正的生命逝去——感到无比震惊。当时全是铺天盖地的报道，我们家电视一直开着。我记得那天我妈开车顺路去学校接Osama，他们都吓坏了，然后问我：“你想让我们也来接你吗？”
+
+<details><summary>Original English</summary>
+
+But I remember, you know, the, the planes hitting the Twin Towers and just being horrified by what I was seeing, like literally what I was seeing, the loss of life. Just, I remember it was wall-to-wall coverage and it was what was on in our house. But I remember that, that day, my mom swinging by to pick up Osama from school. And, you know, they were horrified. And they asked, do you want to get picked up?
+
+</details>
+
+我说：“不。”他们问为什么，我说：“学校里穆斯林孩子不多，但还是有几个。我现在已经是高三了，我就留下来，确保大家都没事。”那天我像往常一样回家了。
+
+<details><summary>Original English</summary>
+
+I was like, no. And they asked why? I was like, well, you know, there's a couple of, you know, there's not that many Muslim kids in my school, but there are some. And, you know, I'm a junior at this point, so I'm just going to stay back and just make sure everybody's okay. I go home as usual that day.
+
+</details>
+
+**[Ezra Klein]**: 你看，你那么快就感觉到气氛会变了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And see you that quickly felt that the energies would turn.
+
+</details>
+
+**[Abdul El-Sayed]**: 马上就感觉到了。我记得有个孩子走过来，直接说：“你们的人干了这事。”我说：“为什么是‘你们的人’？”他说：“就是你们的人干的。”
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Immediately. I remember a kid walking up and just be like, well, your people did this. I was like, why my people? He's like, your people did this, right?
+
+</details>
+
+在某种程度上，那段经历最压倒性的感受是对一切天真的破灭——居然有人能用本来载着你去目的地的飞机这样袭击我们的国家。还有一种感觉是，发生在几千英里外的事情也能影响你的生活；以及那种似乎永远要为自己辩解、解释的感觉。不管好坏，那种体验始终是：当你做一件事时，你代表的不仅仅是自己，你代表了所有跟你长得像的人、所有跟你一样祈祷的人。我觉得在某种程度上，那变成了一种常态。
+
+<details><summary>Original English</summary>
+
+And in some respects, the overwhelming experience of it was just this loss of innocence about everything, that somebody could attack our country like this using airplanes that are supposed to get you to where you need to go. This sense that the things that happen thousands of miles away can impact your life. And this sense of kind of always having to answer for myself and to explain. And for better or worse, it was always the experience of like, hey, when you do something, you don't just represent you. You represent everybody who looks like you and everybody who prays like you. And I think in some respects, like that became a fixture.
+
+</details>
+
+我也真的很为我弟弟骄傲。我记得当时家里说：“要不我们把你的名字改成Sam吧，会没事的。”他说：“不，我叫Osama。我什么错事都没做。我喜欢我的名字，我就叫Osama。”直到今天他还叫Osama。当时他还在上小学。所以我觉得，那也是一种更广泛的考验：我们到底是谁，我们想成为什么样的人？
+
+<details><summary>Original English</summary>
+
+I was also just really proud of my little brother. I mean, I remember they were like, you know, we could just change your name to Sam, it'll be okay. He's like, no, my name's Osama. I didn't do anything wrong. And I like my name and I'm going to go by Osama. And he still to this day goes by Osama. And at this point, you know, he was in elementary school. And so I think there was also this sense of this broader testing of like, who are we and who do we want to be?
+
+</details>
+
+### 体制内外双重经历
+
+**[Ezra Klein]**: 读你的回忆录时有一点很打动我：你对美国体制有一种非常不寻常的“局内人兼局外人”的双重体验。你谈到小时候上幼儿园不得不改名字，谈到“9·11”后经历的非常直接的种族主义，书里还有很多这样的故事。但同时你又是高中三支运动队的队长，是个很棒的运动员，还是密歇根大学（University of Michigan）的毕业典礼演讲人。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of the things that struck me reading your memoir is you have this very unusual insider outsider experience of the American institutions, right? You, you talk about having to change your name when you're young, starting preschool or I guess kindergarten. You talk about the very direct racism you experienced right after 9/11. There's sort of more stories of that in the book. You're also captain of three different sports teams at your high school. So good athlete, your commencement speaker at University of Michigan.
+
+</details>
+
+**[Abdul El-Sayed]**: 我只是很努力。我不会说自己是个很棒的运动员，但确实吧。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: I worked hard at it. I wouldn't say I was a good athlete, but yeah.
+
+</details>
+
+**[Ezra Klein]**: 是啊，厉害的运动员总是说自己只是努力。我也挺努力，但我可不是什么好运动员，也没当过队长。你在密歇根大学毕业典礼演讲后，克林顿总统（President Clinton）还特别点名大加赞赏，私下告诉你应该去竞选公职。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, people who are good athletes always say they worked hard at it. I worked hard at it, but I was not a good athlete, wasn't captain. President Clinton singles you out for this extraordinary praise after your commencement speech at the University of Michigan. He tells you privately that you should run for office.
+
+</details>
+
+**[President Clinton]**: 我不想让你们的毕业生代表难堪，但我希望世界上每一个相信文明冲突注定发生、认为无法跨越宗教分歧的人，今天都能听到你的演讲。我真希望全世界的每个人今天都能听到你的演讲。
+
+<details><summary>Original English</summary>
+
+**[President Clinton]**: I don't want to embarrass your senior speaker, but I wish every person in the world who believes that we are fated to have a clash of civilizations and cannot reach across the religious divides could have heard you speak today. I just wish every person in the world could have heard you speak today.
+
+</details>
+
+**[Ezra Klein]**: 你后来还成了罗德学者（Rhodes Scholar），也因此去了英国读书。跟我聊聊这种双重体验吧：你既能游刃有余地穿行在这些体制之中，常常处在绝对的中心——队长、罗德学者、毕业典礼演讲人；但同时又在另一面遭遇着在橄榄球场上被人骂脏话、被视为“外人”的种种经历。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You become a Rhodes Scholar, which is how you end up studying in the UK. So tell me a bit about this kind of dual experience of both, you know, somebody who can move through these institutions, sort of on the constant verge of either being at the very center, right? Captain, Rhodes Scholar, commencement speaker, or, you know, other being, you know, called slurs on the football field, you know, all the things that you experienced on the other side of that.
+
+</details>
+
+**[Abdul El-Sayed]**: 首先，我就是热爱运动。运动陪我度过了童年和上学时光。我这辈子大部分时间成绩好，只是因为我爸把话说得很死：“只要成绩掉到A以下，就别想上场。”所以我想，我必须拿A，因为那样才能打球。而且对我来说，运动是少有的真正凭实力说话的地方，规则清晰明了。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: First, I just loved sports. I mean, they're, they're the thing that like got me through childhood and school. You know, I, for most of my life, I only got good grades because my dad was very clear. It's like, if you slip below an A, you don't play. So I was like, I got to get As because that's the way I got to play. And sports were, for me, one of those places where you, where there was a real meritocracy. And so there were always a place for me where I could, where the, where the rules felt clear.
+
+</details>
+
+**[Ezra Klein]**: 你是摔跤手吧？我也练过摔跤。直到今天，我都觉得自己没做过比那更纯粹的事。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You're a wrestler, right? I was a wrestler. I, to this day, I think I've never done a pure thing.
+
+</details>
+
+**[Abdul El-Sayed]**: 对，没错。就是你和另一个人，装备完全一样——其实什么装备都没有——按体重分级。就看是你先压住对方，还是对方先压住你。我觉得我后来应对人生中其他事情的方式，很大程度上都是从体育运动开始的。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Yeah. Exactly. It's you and the other individual. And you, you got the same equipment, which is nothing, right? And, you know, you're bounded by weights. So can you pin that other person before they pin you? And so a lot of the way I engaged all the rest of my life, I think, started with this, this experience playing sports.
+
+</details>
+
+后来到了大学，我突然意识到，其实我挺喜欢思考的，思考很有趣。而且我思考比跑步擅长多了。于是我就开始把同样的练习方式、同样的自律、同样的投入用到学业上。有意思的是，我当时有个极好的条件——我想把这个因素考虑进去——我上的是非常棒的公立学校，很多孩子从来没有这样的机会，后来又进了密歇根大学。
+
+<details><summary>Original English</summary>
+
+And then I think in college, I kind of realized, actually, I like to think and thinking is fun. And I'm, I'm much better at thinking than I am at, at running. And so, and so I started to apply a lot of the same practices, the same discipline, the same sort of commitment to, to school. And what's interesting about it is that I had this incredible, you know, I want to adjust for this, like I got to go to amazing public schools. I, a lot of kids never, never have those opportunities, get to go to the University of Michigan. And
+
+</details>
+
+<!-- chunk 2/4 -->
+
+**[Abdul El-Sayed]**: 后来我就开始在那个地方运用这些技能。你也开始被邀请去各种场合，去做不同的事情，成为其中的一部分。然后你也会开始真切地体会到，精英主义的边界到底在哪里。你会开始对谁被纳入其中、谁被排除在外的决策方式变得非常敏感。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Then I get to start applying these skills in this place. And you start getting invited to places and to do different things and be a part of it. And then you also start to appreciate exactly the bounds at which meritocracy ends. Right? The ways that decisions get made about who's part of it and who's not. That you start to get really sensitive to.
+
+</details>
+
+而且，你会学会如何按照这个体制的标准去取得成功，或者至少是按照这个体制自我划分的方式去成功。然后你会开始意识到，很多时候，谁能成功、谁不能成功，往往取决于与努力程度、纯粹能力等关系不大的因素。而且人们获取机会的规则并不总是白纸黑字写清楚的。它不像运动场，不像摔跤那种纯粹的体验。而这对谁能得到、谁得不到影响很大。
+
+<details><summary>Original English</summary>
 
-**Host**: The Senate election in Michigan could be the foremost battleground platform for one of the major ideological fights within the Democratic Party. What does left-wing populism look like in the heart of the "Rust Belt"? Where should the Democrats' perspective on healthcare safety-net reform go next? Is it time for a fundamental restructuring of Obamacare? Has the moment finally arrived for Medicare for All, expanding Medicare's reach and coverage further and further? And furthermore, what will the Democratic Party's relationship with Israel and Palestine look like? What role should the United States play in this conflict?
+And, you know, you learn how to achieve on the merits of the institution, or at least the way the institution divides itself. And then you start to appreciate that a lot of, a lot of times, who succeeds and who doesn't, that gets predicted in ways that have less to do with hard work, sheer capacity, et cetera. And the rules by which people access aren't always clearly written. It's not like an athletic field. It's not like the pure experience of wrestling somebody. And that matters a lot for who gets and who doesn't get.
 
-Abdul El-Sayed is the Democratic nominee for the U.S. Senate from Michigan, running against Republican Mike Rogers, and leading in multiple surveys and polls across different demographics. Candidates in this cycle rarely give long-form, comprehensive interviews of this depth on the internet. But I wanted to speak directly with him in person—to understand who he really is, what drives him, and what exact difference he would make in the United States Senate. Joining us right now is Dr. Abdul El-Sayed. Great to see you.
+</details>
+
+而且，这一切还有一种“皇帝的新装”的感觉。就是说，其实有很多非常有能力的人永远都进不了这个圈子。与此同时，我们会把某种程度的才华、能力、努力等等，直接归功于这个人坐在了这个特定的房间里。我不知道这是否完全公平或真实。而坐在这些位置上的人，往往很愿意利用自己手中的权力去对付外面那些人，这种权力远远超出了应有的公平范围。
+
+<details><summary>Original English</summary>
+
+And also, there is this emperor has no clothes aspect to all of this. Which is just like, hey, there are a whole lot of super capable people who will never get in here. And meanwhile, we ascribe a certain level of talent, ability, hard work, et cetera, to having been in this particular room. When I don't know that that is entirely fair or true. And the amount of power that people willingly wield from inside of these spaces against often, a lot of these other folks is, is so far beyond what should be fair.
+
+</details>
+
+### 从临床医学转向公共卫生
+
+**[Ezra Klein]**: 我一直对人们天生思考问题的层面很感兴趣。我注意到你有一个特点，你的大脑会非常自然、迅速地转向结构、制度和环境。我想这和你做出的一个决定有关：你去读了医学院，但很快就从临床医学转向了公共卫生。正如我当年大量报道医疗领域时你所描述的那样，你是从医学转向了健康的社会决定因素。跟我说说那个决定吧，毕竟培养一名医生需要付出很多。到底是什么让你觉得，自己必须转向背后的结构，而不是做面对面的病人服务？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I'm always interested at the level at which people think naturally. And one thing I noticed with you is your mind goes very naturally and quickly to structures and institutions and circumstance. And I guess that connects to, to a move you make, which is that you go to medical school and you pretty quickly move from that to public health. And the way you describe it, as I've covered healthcare, you know, a lot back in the day, is you sort of move from medicine to the social determinants of health. But, but tell me about that decision, because trending to be a doctor is a lot. But what is it that you saw that made you think, I have to move towards the structure of this? Not the person to person service?
+
+</details>
+
+**[Abdul El-Sayed]**: 我真的很喜欢临床护理那部分工作。真的。我喜欢人，喜欢听他们的故事。在临床诊疗中，人们在自己最糟糕的一天，带着最糟糕的问题来找你，愿意把那种脆弱展现给你，相信你能帮到他们——这是他们给你的礼物。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: I really loved the clinical care part of things. I really did. I, I love people. I love hearing their stories or something. A gift that people give you when you talk to them in a clinical encounter where they bring you their worst problem on their worst day. And they're willing to share that vulnerability with the belief that you can help them.
+
+</details>
+
+但很多时候，你在诊疗中会意识到，自己其实并没有得到足够的工具来彻底帮助他们。这个体制把这些工具给了某些人，却没有给另一些人。如果你关心并不是每个人都能健康长寿这件事，你就会开始思考为什么。你花了人生中很大一部分时间去学习如何成为解决这个问题的一部分，结果却发现自己身处这个体制之中：你拥有这些技能，但体制本身却束缚了你的手脚，让你无法真正去做该做的事。你就会开始感到非常沮丧。
+
+<details><summary>Original English</summary>
+
+And so often you'd be in those clinical encounters and realize that I actually am not being given the tools to help you fully. And this institution gives those tools to some people and not others. And if you're concerned with the idea that not everybody gets to live a long, healthy life. And you start wondering why. And you spend a whole lot of your life learning how to be a, a solution to that in part. And then realize that you're in this institution. You've got these skills, but the institution itself hamstrings you from actually doing the thing that needs to be done. You start to get really frustrated.
+
+</details>
+
+我永远不会忘记我在一家小型卫星医院遇到的一位病人。我在纽约读的医学院，那家小型卫星医院就在曼哈顿最北端，所以很多病人来自布朗克斯和上曼哈顿。有一位病人在地铁楼梯上摔倒撞到了头。她不想待在那里，医院的人也不想她待在那里。我当时在做亚实习轮转，准备正式开始内科住院医师实习，我的工作是在急诊室和住院病房之间做联络。
+
+<details><summary>Original English</summary>
+
+And I'm never going to forget a patient while I was at a small satellite hospital. So I went to med school in the city, in New York. And small satellite hospital, the tip, northern tip of Manhattan. So a lot of the, the patients are, are from the Bronx and Upper Manhattan. And there was this patient who'd fallen and hit her head on the subway stairs. She didn't want to be there. They didn't want her there. I'm in a sub internship, a rotation where, you know, I'm getting ready to do my internship in medicine. And my job is to be a liaison between the emergency room and the hospital wards.
+
+</details>
+
+那位女士摔倒撞到了头，额头上明显鼓起了一个包，对着那里的每个人大喊大叫。她喝醉了，而且当时是大清早——这在临床上是物质使用障碍和酒精依赖的典型表现。我去找急诊室的住院医师，问他：“CT显示什么？”要是有人摔倒撞了头被送到急诊室，你肯定会做头部CT，这是排除颅内出血的首要检查。
+
+<details><summary>Original English</summary>
+
+And this woman had fallen, hit her head, clearly had a welt forming, yelling at everybody there. She's inebriated. And it's early in the morning, which, you know, pathognomonic for, for having substance use and alcohol dependency. And I go to talk to the resident who was in the emergency room. I was like, what did the CT show? And that's, you're going to get a head CT if you fall and hit your head and you wind up in an emergency room. It's like the, the number one thing you do to rule out a brain bleed.
+
+</details>
+
+他说：“哦，我们没做。”我问：“为什么不做？”他看着我，眼神里几乎带着一丝怜悯，好像在说：“她会变成一个‘社会性住院’（social admin）的病人。”听到这儿，我心想，绝对不行。她头上明显起了个包，我不管她是什么社会处境，如果她有颅内出血，她是会死的。
+
+<details><summary>Original English</summary>
+
+And he's like, oh, we didn't do one. I was like, why not? He's like, well, he looks at me and he almost has this like pitiful look in his eyes. Like, she'd be a social admin. And at this point, I'm like, oh, hell no, man. Like, clearly has a welt on her head. I don't care whatever her social circumstances are. If she has a brain bleed, she is going to die.
+
+</details>
+
+**[Ezra Klein]**: 你想知道什么是“社会性住院”？这就是过去说的“钱包活检”吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You want to see what a social admin is? This is the old wallet biopsy?
+
+</details>
+
+**[Abdul El-Sayed]**: 没错。意思是，如果我们收治了她，就会遇到一大堆社会问题，到头来我们根本帮不了她，真的没什么能为她做的。而且医院会亏钱，而且这种病人到时候怎么出院呢？
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Exactly. Meaning, we're gonna, if we admit her, we're gonna run into so many social issues with her that at the end of the day, we're not going to be able to help her. There's really nothing we can do for her. And the hospital's going to lose money. And, you know, where do we, how do you even discharge a patient like this?
+
+</details>
+
+于是我打电话给我的主治医师，我说：“看，连头部CT都没做，这太离谱了。也没有正经做病史采集和体格检查，简直荒谬。”我的主治医师说：“好吧，如果你觉得我们应该收治她，那就收治吧。”
+
+<details><summary>Original English</summary>
+
+So I call up my attending and I'm like, look, like, even do a head CT, this is ridiculous. Like, no real H and P, no history and physical, like, this is absurd. And my attending is like, okay, like, if you think we should admit her, we should admit her.
+
+</details>
+
+结果发现她已经是全面发作的AIDS患者，还有正在出血的盆腔肿块。她的血糖乱成一团。我学到的一件事是，HIV会侵袭肾上腺，而肾上腺负责调节血压。所以尽管她一辈子都是高血压，现在却变成了低血压，因为调节她血压的激素系统基本上崩溃了。
+
+<details><summary>Original English</summary>
+
+Turns out she has full-blown AIDS, actively bleeding pelvic mass. Her blood sugars are all over the place. One of the things I learned is that HIV can infest the adrenal glands, which manage your blood pressure. So despite having been hypertensive her whole life, she's now got low blood pressure because basically the hormone system that manages her blood pressure is shot. Okay?
+
+</details>
+
+我照顾了她两个星期，和社会工作团队一起协作。我们给她找到了唯一一家愿意接收HIV阳性患者的康复机构，然后又帮她接上了她因为HIV身份而有资格申请的Ryan White住房项目。我当时心想，太好了，对吧？
+
+<details><summary>Original English</summary>
+
+Took care of her for two weeks, worked with the social work team. We, we found her the only rehab facility that took HIV positive patients. Then got her hooked into her Ryan White housing, which she had access to because of her HIV status. And I was like, all right, great. Right?
+
+</details>
+
+我们把这个计划反复跟她确认了一遍又一遍。最后一天，我说：“好了，今天就是出院的日子了。你要去康复机构，然后……”她说：“我不去了。”我说：“不好意思，你说什么？”她说：“我不去了。”我问：“为什么？”她说：“我要跟我女儿回家。”
+
+<details><summary>Original English</summary>
 
+And we've reviewed the plan over and over and over again. Last day, I'm like, all right, today is the day. You're headed off to rehab and then you're gonna... And she's like, I'm not doing that. I was like, I'm sorry, what? She's like, I'm not doing that. I was like, why not? She's like, well, I'm going home with my daughter.
+
+</details>
+
+我说：“我不知道你还有个女儿。”她说：“你又没问。”我说：“我肯定问了。”但她说：“我跟我女儿重新联系上了，她想来接我。”我说：“那太好了，你能和女儿有这样的关系真是太棒了。”
+
+<details><summary>Original English</summary>
+
+I was like, I didn't know you had a daughter. She's like, you didn't ask. I was like, I definitely asked. But she's like, yeah, well, you know, I, I reconnected with my daughter and my daughter wants to pick me up. I said, that's great. It's great that you're, you have this relationship with your daughter. It's fantastic.
+
+</details>
+
+“那上次发生了什么？听起来你们有一阵子没说话了。”她说：“哦，我又开始喝酒了。”我说：“那你凭什么觉得自己这次不会再开始喝酒呢？”她说：“我已经两个星期没喝了。”我说：“那是因为我们一直在用苯二氮卓类药物给你做化学递减治疗。也许你先去康复机构，把住房安顿好，然后再重建那段关系。很明显你们之间是有感情的。”
+
+<details><summary>Original English</summary>
+
+What happened last time? Like, it seems like you hadn't talked to her for a while. She's like, oh, I started drinking. I was like, well, you know, what makes you think you're not going to start drinking again? She's like, I haven't had a drink in two weeks. I was like, well, we've had you chemically, you know, on a, on a benzodiazepine taper, right? So, and, you know, maybe you go to rehab, get your housing in order, you can rebuild that relationship. It's clear that you, you got a relationship there.
+
+</details>
+
+然后她说：“别告诉我该怎么做。你并不比我高人一等。”我说：“你说得对，我并不比你高人一等。如果这就是你想做的，我只是得告诉你，我觉得这样会……”她打断我说：“不，我要跟我女儿回家。”
+
+<details><summary>Original English</summary>
+
+And she's like, I don't tell me what to do. You're not better than me. I was like, you're, you're right. I'm not better than you. And if this is what you want to do, you know, I just got to tell you. I think it would be, and she's like, she's like, no, I'm going home with my daughter.
+
+</details>
+
+大概几周后，我刚提交完我的住院医师实习申请。我坐上A线地铁，去市中心哥伦布圆环附近跟朋友在一家土耳其餐厅吃饭。我永远不会忘记，我一上地铁，就看到我的那位病人躺在地铁座位上。那种感觉就像肚子上挨了一拳。我过去查看她的情况，确保她没事。
+
+<details><summary>Original English</summary>
+
+I had just finished putting in my residency application like a couple of weeks later. And I'm, I'm getting on the A train, going downtown Columbus Circle area to have a meal at a Turkish restaurant with a friend. I'm never going to forget. I get on the subway and my patient is laid out on the subway seats. And it was like a gut punch. So I go and check up on her to make sure she's like, okay.
+
+</details>
+
+**[Ezra Klein]**: 你就这么碰到了同一个人？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The same person you just ran into her.
+
+</details>
+
+**[Abdul El-Sayed]**: 就是那位病人。
+
+<details><summary>Original English</summary>
+
+**[Abdul El-Sayed]**: Patient.
+
+</details>
+
+**[Ezra Klein]**: 平躺在地铁座位上。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Flat on the subway.
+
 </details>
 
-**阿卜杜勒·埃尔-赛义德**：非常感谢你的邀请，很高兴来到这里。
+**[Abdul El-Sayed]**: 平躺在地铁座位上。我轻轻摇了摇她，她不记得我了，也不知道我是谁。她还活着，呼吸什么都正常，只是昏过去了。于是我去吃了晚饭。回到家后，我撤回了自己的住院医师申请。因为归根结底，她成了我整个临床职业生涯的一次公投。她正是我想照顾的那类病人。而在那次经历中，我最痛恨的一点是：那个住院医师是对的。我们的体制并不是为了照顾这类病人而建立的。如果这是一个公正的体制，它就应该是。而她似乎自己也知道这一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: Thank you for having me. Great to be here.
+**[Abdul El-Sayed]**: Flat on the subway seats. And I, you know, shake her a little bit. Didn't remember me, didn't know who I was. She was alive and breathing and everything. She just passed out. So I go have my dinner. I come home and I pull my residency application. Because at the end of the day, she became a referendum on my entire clinical career. Like, she was the kind of patient I wanted to take care of. And the thing that I hated most about that experience is that, that resident was right. And our system is not built to take care of those kinds of patients. And if it was a just system, it would be. And it's almost like she knew.
 
 </details>
 
-**主持人**：我想请你先聊一聊你的家庭背景与个人成长故事。你的父母来自埃及，而你的继母一家竟然是阿比盖尔·亚当斯（Abigail Adams）的远亲后裔。能跟我们讲讲你的家庭和成长经历吗？
+**[Ezra Klein]**: 说说你具体是什么意思。因为回到我们刚才谈到的环境和运气的问题，别人看这个故事可能会说，你不可能帮到所有人，在某种程度上这是她自己的责任。她在喝酒，她选择不去康复机构。国家——通过你这个人——已经为她做了所有能做的事。那家医院在那两周里花了很多钱，纳税人买了单，但她还是不想要这些帮助。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: So, I want to start by asking you to tell us a bit about your family story. Your parents are Egyptian immigrants, while your stepmother's family traces its ancestry back as distant relatives of Abigail Adams. Tell us about that background.
+**[Ezra Klein]**: Say what you mean, because to go back to what we were saying a little bit ago about circumstance and luck, somebody else might look at the story and say, you can't help everybody, right? This is on some level on her. She's drinking. She chose not to go into rehab. The state did, the state through the person of you did everything it possibly could for her, right? That hospital spent a lot of money over those two weeks. Taxpayers paid for that. And she still didn't want the help.
 
 </details>
 
-**阿卜杜勒·埃尔-赛义德**：是的，我的亲生父母后来分开了。回溯过去，我的母亲一直是我这辈子见过的最聪明、最智慧的人，尽管她当年甚至没有机会接受正规的学校教育。她总共抚养了八个孩子，可以说是用尽毕生心血在操持家庭。我的父亲则年纪稍大一些，他是一位真正的知识分子。在那个年代的埃及，如果不是长子，家庭资源往往很难倾斜到你身上。但他非常渴望求学，于是他竭尽全力去争取受教育的机会。在当时的埃及，如果你想成为一名学者或大学教师，你必须在全国性统考中名列前茅，才能进入工程学院或医学院深造。
+**[Abdul El-Sayed]**: 在那一刻，确实如此。但你想想，她和这个医疗体系打过多少次交道？每次都只是重复同样的剧本。她有多少次被某个地方的官僚辜负过？以至于当我告诉她一切都已经安排好了的时候，她根本不相信？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: So, my parents divorced when I was young. Looking back, my mother remains the smartest, wisest person I've ever encountered in my life, yet she never had the opportunity to go to school. She raised eight children, essentially dedicating her entire existence to nurturing her family. My father was older, truly an intellectual. In Egypt at that time, unless you were the eldest son, opportunities were severely limited. But he was determined to pursue higher education. He studied relentlessly, because in the Egyptian system back then, you took standardized national exams where top scores determined whether you could study engineering or medicine.
+**[Abdul El-Sayed]**: In that moment, correct. But think how many times you think she's interacted with the healthcare system? Only to learn the same script. How often has she been let down by some bureaucrat somewhere? So that she doesn't really trust when I tell her that this is all lined up for her?
 
 </details>
 
-**主持人**：在那种体制下，如果考砸了或者没有背景，人生轨迹就会被彻底固定。
+这是一个八年级就辍学的女人。她小时候遭到母亲男朋友的虐待，后来陷入了酒精依赖。你说得对，没有任何一个人能帮助所有人。但在世界上最富有、最强大的国家里，我们希望生活在这样一个世界：这里有能够做到两件事的结构和制度——第一，防止发生在她身上的那些最糟糕的事情发生；第二，当你掉进缝隙里时能接住你。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Under that system, if you didn't place at the top, your path was basically set for you.
+This is a woman who dropped out of schooling in the eighth grade. She was abused by her mother's boyfriend when she was a kid. She fell into alcohol dependence. And you're right, no one individual can help everybody. But we want to live in a world, in the richest, most powerful country in the world, where you have structures and institutions that A, prevent the worst things that happened to her. And B, can catch you when you fall into those cracks.
 
 </details>
 
-**阿卜杜勒·埃尔-赛义德**：完全正确。在当时的埃及，如果成绩垫底，等待你的就只有被强制征入军队服役。那时候的国家处于军人独裁统治之下，整个国家都笼罩在威权高压的阴影中。对于像我父亲这样的年轻学者来说，国内连真正的研究生和博士深造通道都极其匮乏。大学体系僵化，学术环境处处受制。当他偶然获得了一个前往海外留学深造的机会时，他没有半点犹豫，毅然说道：“我一定要去，我必须抓住这个机会。”
+而且可以说，医院本来就应该是这样的地方。当你看医院这种机构的历史时，它曾经就是那样的地方。但我们已经阻止它回到或继续成为那样的地方了，因为我们现在拥有的，只是非常、非常擅长开账单的收费机器。
 
-对他而言，心里始终憋着一股不服输的劲头：“为什么别人能做到，而我不能去追求心中的理想？”直到今天，他依然保持着这种性格，我也正是因此深深敬佩着他。
+<details><summary>Original English</summary>
 
-来到美国后，对他来说，这里就是一块真正拥有自由的土地。我父亲不是那种只空谈口号的人，但在他看来，能够拥有各项公民权利、享有投票权、成为民主制度运转的一部分——这些绝非理所当然的琐碎事物。我经常思考，他是否曾经想过，自己的儿子有朝一日会决定竞选公职，去角逐代表人民的立法席位。
+And arguably, a hospital is supposed to be that. Like, when you look at the history of the institution of the hospital, it was that place. It was. We have stopped it from being, coming back or being that place anymore because what we have are billing machines that are very, very good at billing.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+讽刺的是，就在那家医院往市中心走一点的地方，就是纽约长老会医院的主院区。你坐电梯到顶楼病房，房间里铺着地毯——这在医疗上其实是个很糟糕的主意——但那里有钢琴师为来自世界各地的病人演奏钢琴，他们是来找世界上最顶尖的外科医生和内科医生看病的。而两者的差别，不过是几层楼的距离。我们的医疗体系已经不再是那个用来减轻我们痛苦的东西了，它变成了又一个用来印钞的产业。
 
-**Abdul El-Sayed**: Exactly. At the bottom of the list, people were simply drafted into the army under an authoritarian military dictatorship. That was the regime governing the country. And for someone like my father, there wasn't even a true equivalent of a graduate or postgraduate program. The university system was rigid, and students were kept under strict control. So when the opportunity arose for him to go abroad to study, he said, "I'm going. I have to take this chance." For him, it came down to a fundamental belief: "Why can't I pursue what I believe in?" He still lives with that same spirit today, and I love him deeply for it.
+<details><summary>Original English</summary>
 
-America, to him, was a place defined by real, tangible freedom. My father wasn't someone who made grand rhetorical speeches, but having rights, participating in voting, and being an active part of a functioning democracy were things he never took lightly. I often wonder whether he ever imagined that his own son would choose to run for political office.
+The irony of it is just downtown from that hospital, you have the main New York Presbyterian Hospital. You go up to the top pavilion and you've got carpeted rooms, which is a terrible idea. But you've got pianists who play piano for, for, for patients who come from all over the world to get care from some of the most talented surgeons and physicians in the world. And the difference is a couple of floors. Our healthcare system has no longer become the thing which is supposed to give us ease in our pain. It has become just another industry for the minting of money.
 
 </details>
+
+它为一些人带来了巨额财富。这也是为什么它贵得离谱、极度不平等。无论是病人还是医护人员，身处其中的体验都不令人满意。而这一个病人，对我来说成了这一切的象征。
+
+<details><summary>Original English</summary>
 
----
+And it emits a ton of money for folks. It's also why it's way too expensive. It's deeply inequitable. The experience of it, whether you're a patient or a provider, is not satisfying. And this one patient became emblematic of that for me.
 
-### 美国理想的真谛：从移民经历看公民社会的凝聚力
+</details>
 
-**主持人**：移民来到这个国家的人，往往对“美国梦”有着最深刻的体会。无论你来自哪里，无论你的肤色如何、口音怎样，你都能在这个国家成为真正意义上的美国人。
+**[Ezra Klein]**: 在我展开聊整个医疗体系之前，当你说她对你来说成了这一切的象征，并因此改变了自己的职业方向时，你当时想象自己具体能为她做些什么？因为你刚才关于医院的说法确实有道理，但我理解你的意思是：一旦她来到医院，其实在那个案例里有人试图帮她了，你试图帮她了，你帮她安排好了康复机构，只要她愿意，资源就在那里。但在此之前已经发生了太多事情。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: You know, that realization that no matter where you come from, what color your skin is, or what accent you speak with, you can become an American—that is profoundly powerful.
+**[Ezra Klein]**: Before I go into the whole healthcare system, when you, when you say she became emblematic of that for you and you move the direction of your own career, what are you imagining you could do for her specifically? Because what you're just saying about hospitals is true enough. But I think the point I understand you as making is that, once she showed up at the hospital, I mean, somebody did try to help her in that case. You did try to help her. You did get the rehab set up. The, the resources were there if she wanted it. But too much had happened before then.
 
 </details>
+
+**[Abdul El-Sayed]**: 嗯。
 
-**阿卜杜勒·埃尔-赛义德**：是的，我一直极其郑重、无比严肃地看待这份身份认同。我至今清清楚楚地记得，当我父亲正式宣誓入籍成为美国公民的那一天。那时我还很年幼。我记得我的继母——她是个地道而淳朴的美国人——开玩笑地指着我说：“照这么说，布巴（Bubba）明天要是走到这里，是不是也能变成一个金发碧眼、操着正统美国本土口音的公民？”而当时只有几岁的我心里困惑地想：“这怎么可能呢？他明明还有着浓重的老家口音啊！”然而那一纸入籍证书下来，他就是法律意义上完整且平等的美国人了。
+<details><summary>Original English</summary>
 
-这让我从小就明白了一个道理：美国从来都不是由某种单一的长相、族裔或口音来定义的。美国是一整套神圣不可动摇的理想与信念的集合。它建立在一套共同的价值基石之上，只要你全身心投入其中，你就是这个国家不可分割的一分子。这也是我长久以来不断反思的核心问题。
+**[Abdul El-Sayed]**: Yeah.
+
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 那你当时觉得自己能走出去改变什么？或者能参与改变什么？
 
-**Abdul El-Sayed**: Yes, and I've taken that responsibility with the utmost seriousness throughout my life. I still distinctly remember when my father became naturalized as an American citizen. I was very young at the time. I remember my stepmother playfully saying, "So does this mean Bubba is going to walk in here tomorrow with blonde hair, blue eyes, and no accent at all?" And as a kid, I thought, "How can that be? He still has his thick accent!" But just like that, he was naturalized. He was fully American.
+<details><summary>Original English</summary>
 
-That taught me early on that being an American isn't defined by what you look like or whether you speak with an accent. America is a set of ideals. It is a shared civic faith. That principle is something I have reflected on for many years. When you are fully committed to those ideals, you are entirely part of this community.
+**[Ezra Klein]**: So what, what did you think you could go out and change? Or you could be part of changing?
 
 </details>
 
-**主持人**：这一点非常关键。我自己的父亲来自巴西，我也亲眼见证了他宣誓入籍的全过程。那种情感冲击力是无与伦比的：从法律和公民权利的角度看，你就是一个百分之百的美国人，与其他任何人没有任何高低之分。
+**[Abdul El-Sayed]**: 老实说，这是代际问题。她是一名美国黑人女性，你可以一直追溯到很早以前。
 
-这正是“何谓美国人”的精髓所在。世界上很多国家依然依靠单一民族、特定种族或特定宗教来划定国族界限。比如在英国，即使几代人生活在那里，来自巴基斯坦等背景的家庭仍常被主流社会区分对待，人们会问：“你究竟是英国本土人，还是英籍巴基斯坦人？”但在美国最震撼人心的地方在于，我们不仅拥有宪法保障的公民身份，更有包容多元的宪政文化。
+<details><summary>Original English</summary>
 
-当然，现在依然有一部分人试图收紧对“美国人”的定义，试图把特定少数群体排斥在外，筑起一道排他的高墙。但我们必须坚信，美国之所以伟大，就在于我们能够把来自不同背景、拥有不同分歧的人群团结在一起，共同守护民主协商的过程，从而创造出一个远远大于各个组成部分总和的强大国家。
+**[Abdul El-Sayed]**: I mean, frankly, it's generational, right? I mean, she was a black woman in America. You, you could take that all the way back. Right?
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**Host**: And that hits home deeply. My own father was an immigrant from Brazil, and I vividly remember when he was naturalized. It moves you to your core: in every civic sense, you are an American, with no asterisk attached.
+那你想象我们能做些什么？建设好得多的学校，在老师周围配备各种辅助教育人员。投资于有特殊需求或学习困难的学生。为学生建立更多的出路，而不是只有上两年制、四年制大学这一条路，否则就完了，还要有学徒制和职业培训。为像她所来自的社区里的人们投资小企业机会。建立起我们需要的心理健康服务、我们需要的物质使用治疗服务。所有这些事情本来都可能帮到她，也可能帮到她的母亲，并改变她长大的家庭环境。
 
-This speaks directly to what being an American means. In many countries around the world, national identity is still anchored in ethnic uniformity, tribal belonging, or religious homogeneity. Take Great Britain, for instance—people whose families emigrated from Pakistan might say they reside in the UK, but society often categorizes them separately from "indigenous" British citizens. What makes America truly exceptional is that our identity is not merely about having citizenship papers; it is fundamentally about our shared constitutional culture.
+<details><summary>Original English</summary>
 
-Yes, there are factions today who wish to shrink the definition of what it means to be an American, seeking to exclude various outside groups and enforce rigid cultural conformity. But our greatest strength has always been our grand democratic conversation: bringing disparate people together across differences, trusting the collective process, and building a union that is vastly greater than the sum of its individual parts.
+So what do you imagine we could do? Build far better schools where you have all of the paraprofessionals around teachers. Invest in, in students with special needs or students who are struggling. Build more pathways for students that it's not just, you know, two-year, four-year college or bust. But that you have apprenticeship and training. Invest in small business opportunities for folks in communities like the one that she's from. Build out the, the kind of mental health services that we need, the kind of substance use treatment that we need. Those are all things that could have helped her, could have probably helped her mom and changed the household in which she grew up.
 
 </details>
+
+所以我想参与解决这些挑战。同时，我也想参与修复我们的医疗体系，让我们真正能做到大家想做的事。我还是回到临床互动上来。当一个人告诉你他正处于痛苦之中，或者倾诉一件他非常尴尬的事情时，那一刻有一种非常珍贵的东西。作为一名医生，你会想成为那个能提供帮助的人，你真的很想。
 
-**阿卜杜勒·埃尔-赛义德**：你说得太对了。这确实很有意思——几十年过去了，我父亲至今仍然带着一口浓郁的埃及口音，但我看着他的眼睛，我看到的是一个对这个国家充满感激与信念的美国人。
+<details><summary>Original English</summary>
 
-我们年轻的时候常会开善意的玩笑。在节日聚会上，大家聚在一起，我父亲会笑着讲述当年在埃及生活的种种艰难，而我总在心里默默感叹：在埃及，你或许怀揣无数宏伟的构想与才华，却因为没有特权和出身而寸步难行；而在这片土地上，只要你付出汗水与智识，无论你的起点多么卑微，你都有机会去践行抱负、去追求公平。对我而言，这就是美国最神圣、最珍贵的核心价值。
+And so I wanted to be a part of, of, of addressing those challenges. And also, a part of trying to fix our healthcare system so that we actually could do the thing that people wanted to do. And I'll just go back to it like a clinical interaction. There's something really precious about a moment that somebody tells you that they're in pain or discloses something that they're really embarrassed about. And as a doctor, you want to be that person who can help. You really do.
+
+</details>
 
-<details>
-<summary>Original English</summary>
+但现在的问题是，我想起我所有的临床同事，他们会说：“我只有八分钟。”只有八分钟。这个人刚刚向你倾诉了一件可怕的事，好，这大概占了一分钟，我还剩七分钟。你手里的问题清单大概有七个问题那么长。与此同时，病人也超级沮丧，因为他们会觉得：“我刚刚告诉你我人生中这么大的一个问题，你却帮不了我。”
 
-**Abdul El-Sayed**: This is so true. It's funny, all these years later, my father still carries that distinctive accent. But you look at him, you look into his eyes on patriotic holidays, and you realize how deeply he cherishes this country.
+<details><summary>Original English</summary>
 
-We used to laugh together as a family about the contrast. He would tell stories about growing up in Egypt, and I would think: back there, you could have all the brilliant ideas and talent in the world, yet find yourself completely shut out by rigid social barriers; but here in America, you are given the space to turn ideas into reality, to build a life based on your merits. To me, that promise is the very soul of what America represents.
+And the problem right now is, I think about all my clinical colleagues. They're like, I have eight minutes. Eight minutes. This person has just disclosed this terrible moment. I got, okay, that's, that's like one minute. And I've got seven minutes. You've got a problem list that's like seven problems long. And meanwhile, the patient's super frustrated because they're like, well, I just, I just, I just told you this big problem in my life. You can't help me.
 
 </details>
 
----
+然后在那之后，他们还会收到一张账单，为这次糟糕的互动买单。而作为医护人员，你还得去跟保险公司斗智斗勇，比如：“等等，我病历没写对？好，我就在病历里改这个词。”这样你才能为和病人那八分钟的互动真正拿到钱。整件事都已经彻底坏掉了。但它却让几个掌控着一大堆产业的人赚得盆满钵满。
 
-### 穿梭于两个世界：童年视角下的阶层反差与公共卫生初心
+<details><summary>Original English</summary>
 
-**主持人**：当你还是个孩子的时候，你是否敏锐地察觉到了自己生活的世界与你在埃及的表亲、亲属们的生活环境之间的悬殊差距？那种巨大的现实反差对你的三观产生了怎样的冲击？
+And then on the back end of it, they're going to get a, a bill for this terrible interaction. And you're going to have to fight the insurance company as the, as a provider too, being like, wait a second, wait a second. I didn't write my note right? Okay, let me, let me just change this word in my note. So you actually get the money for the interaction that I had for the eight minutes that I had with this patient. The whole thing is just deeply broken. But it makes a lot of money for a few people who run a whole bunch of industries.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Ezra Klein]**: 如果你还不是《纽约时报》的订阅用户，我们有个好消息告诉你。现在你可以在New York Times应用里免费探索《纽约时报》，第一个月没有任何付费墙限制。
 
-**Host**: When you were growing up, did you clearly see the stark contrasts between your everyday life in the United States and the lived experiences of your relatives and cousins back in Egypt? How did navigating those two worlds shape you?
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: If you're not a subscriber to the New York Times, we have some news for you. You can now explore The Times for free without any paywalls at all during your first month in the New York Times app.
+
 </details>
+
+### 美国医疗体系为何失灵
 
-**阿卜杜勒·埃尔-赛义德**：是的，那段经历对我的人生产生了决定性的影响。我的父母当时非常希望我能够牢牢掌握阿拉伯语，深刻了解家族的文化根脉，因此在他们能够负担得起的时候，他们会让我回去探亲。我清晰地记得，在开罗的机场里，当我走出舱门时，迎接我的是一大群堂表亲和祖母。
+今年看你的初选很有意思，看美国政坛开始如何理解你也很有意思。因为我在那之前就已经注意到你的这一面了，那就是你作为Medicare for All的倡导者——你踏入美国政坛的根本切入点就是医疗改革。所以我想在这个话题上花点时间，因为我觉得医疗改革正在回归，这是我对未来几年形势的判断之一，而你在这方面有很多思考。
 
-我当时穿着典型的美式夏装，行李箱里塞满了带给亲戚们的各种礼物。在埃及的街头巷尾，我坐在亲戚颠簸的面包车里，看着窗外街道上为了生计奔波苦熬的人们。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+It's been interesting to me to watch your primary this year and sort of watch the way that like American politics began to understand you. Because this is a version of you that I'd sort of been aware of for some time before this, which is a Medicare for All advocate, right? Somebody who's like, kind of fundamental entrance into American politics is coming through healthcare reform. And so I, I want to spend some time on that because I think healthcare reform is coming back is one of my feces about the next couple of years. And you got some of it there.
 
-**Abdul El-Sayed**: It was profound. My parents were determined to make sure I learned their native language and understood where my family came from. So whenever they could manage, they arranged for me to visit relatives overseas. I distinctly remember arriving at the Cairo airport, being greeted by a massive crowd of aunts, uncles, cousins, and my grandmother.
+</details>
+
+你写过一整本关于Medicare for All的书。那是一本好书，政治人物写的书里值得读的并不多，但如果你想了解支持这项政策的理由，这本书值得一读。与其他同类国家相比，你觉得美国医疗体系具体失灵在哪里？
 
-I was there in typical American summer clothes, bringing over suitcases loaded with gifts and clothing for everyone. And as we drove through the bustling, dusty streets in crowded vehicles, looking at families struggling through daily hardship, the sheer contrast hit me immediately.
+<details><summary>Original English</summary>
 
+But you've written a full book on Medicare for All. It's a good book. It's like, it's a, not too many books for politicians worth reading. But if you want to sort of get the case for this, this one is. What do you find to be specifically dysfunctional about American healthcare compared to pure nations?
+
 </details>
 
-**主持人**：你当时大概多大年纪？
+**[Abdul El-Sayed]**: 现在，我们有一套让我们把自己当成消费者的体系。但你仔细想想，Ezra，如果你明天生病了，你只是你的医疗保险公司和医疗服务提供方之间一笔金融交易的由头。而这笔交易里的每一个环节、每一个参与者，除了你之外，都有经济动力去最大化自己能赚到的钱。所以，保险公司赚钱，是因为你交的保费比它为你支付的医疗费多。诊所或医院赚钱，是因为他们提供了医疗服务并能开账单收费。器械公司或制药公司赚钱，是因为你在诊疗过程中或吃药时使用了他们的产品。正因为如此，这些参与者中没有哪一个有真正的动力去关心你的健康福祉。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Around how old were you when you first experienced that contrast?
+**[Abdul El-Sayed]**: Right now, you have a system in which we think of ourselves as the customer. But if you think about it, Ezra, if you get sick tomorrow, you are the reason for a financial transaction between your health insurer and your provider. And every single part of that financial transaction, every player in that transaction, except for you, has a financial incentive to maximize the amount of money they get to pick. So your insurer makes money when you pay more into that insurance than gets paid out for your healthcare. The clinic or the hospital makes money because they provided healthcare and can bill for that healthcare. The device company or the pharmaceutical company makes money when you use that product, whether in the context of a clinical interaction or the context of you taking medication. And for that reason, there is no actual incentive for any one of these players to look out for your wellbeing.
 
 </details>
+
+人类面临的任何问题都没有完美的解决方案。但如果你要设计一个让病人痛苦最大化的体系，那就是现在这个。因为你在每一个层面上都在被榨取。
 
-**阿卜杜勒·埃尔-赛义德**：我那时大概十三岁。十三岁，正好是一个少年开始审视世界、构建自我价值体系的关键时期。所有这一切都让我感受到了强烈的心理震撼。
+<details><summary>Original English</summary>
 
-在美国密歇根的学校里，作为一个少数族裔，你必须时刻向同学和老师解释自己的名字怎么发音、自己的肤色为何不同、家庭饮食为何不一样——你总是处于需要为自己的存在向外界解释的状态中。可是，当我踏上埃及的土地，身处与我流着相同血液的亲族之间时，我却看到了完全另一维度的现实：这里的物质匮乏、医疗短缺和生活艰辛是如此真切。人们常问：“你怎么能把不同世界的生活摆在天平两端去衡量？”
+There is no perfect solution to any human problem. But if you were to design a system that was maximally painful for the patient, it would be this one. Because you're getting extracted from at every level.
 
-我在美国长大，享受着健全的现代公共设施、充足的教育资源与优渥的发展机会；而我那些同样聪明、同样勤奋的亲人们，却困在医疗匮乏和生存压力的泥潭里。每当我带去那些在美国随处可见的日常物品和药品时，亲人们眼中流露出的渴望与感激，甚至让我感到内疚与心碎。
+</details>
+
+那我翻到下一页说。我们现在拥有私人医疗保险的体验是这样的：你每两周或每四周付一次钱。我假设你是纽约时报公司的W2雇员，对吧？每两周或每四周，第一个伸手吃肉的是FICA，也就是政府，山姆大叔先吃第一口。
 
-这让我从小就真切体会到了生命的随机性与社会制度对普通人命运的深刻塑造。这并不是个人是否努力的问题，而是底层的制度安排、公共卫生资源与公平保障决定了成千上万人的生死与尊严。正是在面对这种强烈的对比时，我坚定了自己后来投身公共卫生、投身医学、并最终走上为弱势群体争取制度性公平与医疗权利的政治道路。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+So let me just turn the page. Okay? Our experience of having private health insurance now is this. You pay every two weeks or four weeks. I assume you're a W2 employee of the New York Times company, right? Every two weeks or four weeks, you, the first group that eats is FICA. That's the government. Uncle Sam eats first.
 
-**Abdul El-Sayed**: I was around thirteen years old. At thirteen, you're at that formative age where you begin processing how the world functions, and the contrast was stunning.
+</details>
 
-In Michigan, as a kid with an unfamiliar name and background, you spend so much energy navigating differences—explaining how to pronounce your name, fielding questions about your skin color, constantly feeling like you have to justify your identity. But then you arrive in Egypt, among family members who look like you and share your heritage, and suddenly you witness deep systemic hardship and material deprivation. How do you reconcile those realities?
+然后紧接着，你的保险公司吃一口。为你和你的家人交保费，纽约时报公司付一部分，你付一部分。很可能你还有免赔额，除非《纽约时报》特别慷慨。
 
-Back home in the United States, I had access to stable infrastructure, top-tier schools, and boundless institutional support. Meanwhile, my cousins—who were every bit as smart and capable—were trapped under economic stagnation and a complete lack of basic social protections. When I would arrive with suitcases of ordinary household goods, playing the role of Santa Claus, and see how much those simple resources meant to them, it fundamentally altered my perspective.
+<details><summary>Original English</summary>
 
-It made me realize how much of human destiny comes down to the luck of where you happen to be born. It showed me that individual effort alone cannot compensate for broken, unfair systems. That realization is what drove me directly into medicine, into epidemiology and public health, and ultimately into the fight to reform our healthcare policies and political institutions so that every human being is afforded basic dignity and protection.
+And then after that, your insurance company eats. Some premium for you, your family, right? The New York Times company pays for some of that. You pay for some of that. Chances are, you probably have a deductible, unless the New York Times is like gray ladies particularly.
 
 </details>
+
+**[Ezra Klein]**: 不，我有免赔额。
 
-<!-- chunk 2/8 -->
+<details><summary>Original English</summary>
 
-### 埃及祖母的对话与对“优绩主义”的反思
+**[Ezra Klein]**: No, I got a deductible.
 
-**Abdul El-Sayed**: 最后，我和祖母之间有了这样一段对话。我对她说：“好了，泰塔（Teta，阿拉伯语‘祖母’），我到底拥有什么？这里又有什么呢？”她看着我说：“你所拥有的，全都是最好的。”我当时说：“得了吧，怎么可能。”那是炎热的夏天，我的其余亲人全部都在这里。这让我久久不能平静。你知道，回头去审视她所度过的一生，即便抛开那些沉重的历史大环境不谈，仅仅是出生在这里这件事——正是这一点深深触动了我。
+</details>
+
+**[Abdul El-Sayed]**: 好，你有免赔额。你仔细想想，那个免赔额就是为了让你获得你每张工资单里就已经付过钱的医疗服务而再付的钱。如果你算一下账，这意味着你为了医疗保健又额外损失了一整张工资单。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: And at the end, I had this moment where I was like: "Okay, Teta, what do I have? What is there?" And she says: "Everything you have is the best." I said, "Come on." It was summer, and the rest of your family is right here. And it really got to me. You know, you look back and see the life she lived, even putting aside the historical circumstances, just to be born here. That really got me thinking.
+**[Abdul El-Sayed]**: Okay, you got a deductible. If you think about it, that deductible is what you pay for to get the healthcare. You already paid for every paycheck. And if you're doing the math, that means you're losing a whole nother paycheck for that healthcare.
 
 </details>
 
-**Abdul El-Sayed**: 这到底意味着什么？我不断回想起那段经历。你知道，面对周围所有其他的人，同时也通过对自己更深层的理解，去反思：在那里度过的那四个月，究竟带给了我什么？而最重要的是，让每个人都能真正理解这种处境。我竭尽全力去理解这一点。不管怎样，置身于截然不同的境遇之中，你是否对他人抱有那样的敬意？
+而且，这些医疗服务还是被圈在一个“网络”后面的。这个网络是你的保险公司和医疗服务提供方之间谈判出来的，双方都在利用这种不透明的谈判，试图相对于同行最大化自己的市场地位。保险公司想吞并其他保险公司，医疗服务提供方想吞并其他提供方。而你花钱只能看一小撮医生，他们和给你付保险——或者其实不怎么给你付钱——的那家保险公司签了优惠协议。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: What does that really mean? I remember how it happened, you know, toward everyone else, but also through self-understanding, asking myself: what did I experience after being there for those four months? And most of all, everyone understands. I tried so hard to understand that. In whatever different circumstances, do you have that respect for people?
+And then that's healthcare that sits behind a network. A network that's negotiated between your insurance and a provider, both of whom are using that opaque negotiation to try to maximize their market position relative to others of their type. An insurance company wants to gobble up other insurance companies. A provider wants to gobble up other providers. And you're paying to see a small group of doctors that have a sweetheart deal with the insurance company that pays for your insurance or doesn't quite pay for your insurance.
 
 </details>
 
-**Abdul El-Sayed**: 随着岁月的流逝，当你深知世上有那么多人都在拼尽全力地工作，甚至比你更加专注、更加勤勉，去完成他们命中注定或被召唤去承担的责任，去往他们必须去的地方。那么紧接着第二个问题来了：你究竟为什么要做你现在所做的一切？你做这些只是因为别人夸赞你吗？因为你知道，很多上了年纪的人常说：“噢，你真聪明，你工作真努力。”
+然后你生病了，拿到一张账单，账单寄到你的保险公司。因为保险公司有动力不为你的医疗服务买单，你可能就得和他们扯皮。除了你已经投入的金钱之外，你还得投入时间去应对这种制度化的内耗。最终，你见到医护人员的时间越来越少，因为提供方应对这一切的方式就是压缩每次看诊的时间。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: As time passes, when you know how many people are out there working, working even harder, striving with everything they have to fulfill what they are called to do and go where they need to go. And then second, why do you do what you do? Do you do it because, you know, older folks look at you and say, "Oh, you are smart, you are working hard"?
+And then you get sick, you get a bill, the bill goes to your, your insurance company. And because the insurance company is incentivized not to pay for your healthcare, then you probably have to fight them. A certain amount of institutionalized churn that you just have to put time into beyond the money you already put into it. And ultimately, to get less and less time with providers, because the way the providers deal with this is to parse out less time.
 
 </details>
 
-**Abdul El-Sayed**: 当时我给出的回答是：“我的祖母不仅极其聪明，而且一辈子都在辛勤操劳，付出了无比艰辛的劳动，但她却从未得到过我如今所拥有的任何一样东西。”那么，所谓的“能力本位”或优绩主义到底算什么？这种感觉究竟意味着什么？
+那么Medicare for All会怎么做呢？不再是由一家以盈利为目的的保险公司来管理这些交易，而是只有一个支付方，那就是联邦政府——顺便说一句，联邦政府已经在为65岁以上的人做这件事了，尽管效率还没有应有的那么高。那是另一个金钱与政治的问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: And I responded: "My grandmother was smart, and she worked hard, grueling, back-breaking work every single day." And she never got any of these things that I have. So then, what is that feeling? What does that say about this concept of merit?
+So what would Medicare for All do? Rather than this situation in which you have an insurance company that is profit motivated, managing a lot of this transaction. You have one payer, who is the federal government, who by the way, does this for people over the age of 65, albeit not as efficient as it should be. That's a whole nother money and politics problem.
 
 </details>
+
+**[Ezra Klein]**: 好吧，其实也算，也不算。我觉得在完全进入Medicare for All之前，值得先停一下。我想站到另一边说几句。
+
+<details><summary>Original English</summary>
 
-### 公共服务、制度责任与道德评判
+**[Ezra Klein]**: Well, well, it isn't, it isn't, because I think it's worth stopping before we go fully into Medicare for All. I'm going to take some of the other side of this.
 
-**Abdul El-Sayed**: 我认为，当我投身于政府公共服务领域时，我常思考我们所肩负的责任。那不仅是说：“你看，承担责任意味着在任何资源的调配使用上，在谈判桌前，你必须始终保持清醒与笃定，为那些本身一无所有的人去据理力争。”在我看来，每个结果都在为某些人塑造着实质性的影响，不是吗？
+</details>
+
+**[Abdul El-Sayed]**: 请便。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: And I think that when I came into government service, I thought about your responsibilities, about saying: "Look, being responsible means that at the table, whenever resources are being used, you have to be confident and ensure access for the people who have none." In my view, results create something real for someone, right?
+**[Abdul El-Sayed]**: Please.
 
 </details>
 
-**Ezra Klein**: 确实如此。现实中往往存在着一种张力：你所创造的成就是完全归功于你个人吗？那些身处底层、未曾拥有机会的人，他们是否同样具备巨大的潜能？抑或我们努力去理解的，其实是人类在幸运、境遇与成功之间的深刻关联，以及在面对失败和挣扎时的本质？
+**[Ezra Klein]**: 我稍微当一下魔鬼代言人。你对美国医疗体系弊端的描述，根本上说的是每个参与者都只关心利润，不关心你。但对于任何基于市场的交易，你都可以这么说。在超市里，他们想在食物上赚钱，卖给你食物，加价出售，然后赚差价。在医疗领域，问题在于市场激励是否给你带来了物有所值的东西。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Right. There is always the question: is what you created entirely of your own doing? Do other people also have that same potential? Or are we trying to see that the most fundamental thing about human beings is how luck, circumstances, and achievement intertwine, and how that plays out in failure and struggle?
+**[Ezra Klein]**: Partially be the devil's advocate here. Which is the description you're giving of the fault of the American healthcare system is fundamentally that every player is interested in profit and not interested in you. And you could say that about any market-based transaction, right? In the supermarket, you know, they want to make money on food. They sell you food. They sell you food in a markup and they're profiting, you know, from the difference. And the question in healthcare is whether, like, the market incentives are getting you something that's worth it. Right?
 
 </details>
 
-**Abdul El-Sayed**: 确实如此。但我想，为什么有那么多人能在生活中找到真正有价值、有尊严的东西？这绝非偶然。正如在生活中，我所经历的无数人与事，比如在出租车上，或者在日常相遇中，他们都具备同等的能力。当我目睹那个出租车司机的整个人生轨迹时，问题便显而易见：这一切仅仅是因为有人愿意辛勤劳作就能得到的吗？
+如果你从制药公司、器械制造商那里获得了创新，他们有动力去开发治疗你的新方法——某种程度上他们确实也在这么做，我们在创新方面确实拥有一个令人惊叹的制药行业。当然，价格是一个棘手得多的问题。医院是否有动力通过提供最好的护理来吸引你，保险公司理论上也有理由去吸引你的业务。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: That's right. And the struggle. But I think, where do so many people find what is truly worthy and meaningful? It wasn't an accident. I saw people who are equally capable in my life. Inside a cab, right after a break, I saw his life. And so it's easy to ask: is it just about who is ready to work hard?
+If you're getting innovation from the pharmaceutical companies, from the device manufacturers, right? That, that they're incentivized to kind of come up with new ways of treating you. And, and, you know, to some degree, they are and they do, right? We have a kind of incredible pharmaceutical industry in terms of innovation. Now, the prices are a much more live problem. You know, whether or not the hospitals have an incentive to kind of attract you by getting the best care. The insurers in theory have some reason to attract your business.
 
 </details>
 
-**Abdul El-Sayed**: 我很想直接否认这种简单的假设。有时我回想，我的外祖母也拥有完全相同的品质，但她拥有我今天所拥有的这些机会吗？她做到了吗？如果我拥有了所有的平台与资源，这就能证明一切理所应当吗？这个核心问题，难道不值得我们深思吗？
+我一直认为美国医疗的问题在于，在这些交易中发生了两件事。第一是我们支付的价格高得离谱。你原本指望市场会压低价格，但它没有。你经常谈到这一点，我想请你向大家解释为什么。第二是人们原本认为在市场纪律的约束下会更有效率，但在这里似乎并没有发生。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: And I want to say no. And I sometimes think: my grandmother had all those qualities too. Did she have the opportunities I have? Did she do it? If I have everything, does that make it right? That is the real question, isn't it?
+And I always take that the problem of American healthcare is that in a set of these transactions, two things have happened. One is that the prices we pay are way higher. You expect that the market will bring down prices. It hasn't. You talk a lot about this. I'd like you to explain to people why. The other is that people are supposed to be more efficient when disciplined by the market. It's not clear that's happened here.
 
 </details>
 
-**Abdul El-Sayed**: 令人深思的是，我们如何运作我们的各种制度与机构。制度本身是否在深层道德追求与现实欲望之间保持了统一？在生活的各个层面，体制往往展现出强大的力量与专制色彩，让人身不由己。我的祖母在她的时代从未进入过体制的核心，甚至随时可能被机构边缘化，而我们往往未能给予他们应有的敬重。
+也许第三点是，医疗是一种奇怪的商品。我觉得这一点总是被严重低估了。我会花很多时间决定买哪台电脑；如果我想买件夹克，那天店里没有我喜欢的，我会转身走人。但如果我孩子生病了，我们在急诊室，我不会跑到街对面另一家去挑。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: What's remarkable is, you know, how we run institutions. Institutions carry moral weight underneath, beneath all the desires. Certain aspects of life and work in institutions can impose a kind of rigid control that people struggle against. My grandmother was never part of an institution in that way; she could be discarded by them, and we didn't give that the honor it deserved.
+And maybe the third is that healthcare is a weird good. Where I always feel like this is very undersold. But I'll spend a lot of time deciding, you know, which computer to buy. I'll walk out of the store if I don't like the jackets they have that day and I want a jacket. My kid's sick. We're in the ER. I don't go down the street.
 
 </details>
 
-**Abdul El-Sayed**: 当你真正进入学校，进入体制内部，成为其中的一份子时，机构有其自身的内在动机和激励机制。它会试图去激发你的兴趣，引导你按照它的规则去追求所谓的正确道路。但你一旦出现偏差，或者置身于不同的评价标准下，问题就会接踵而至。我们通常期盼机构领导者能够坚守正义，整合规范，维护道德底线。在基础教育阶段，这种矛盾还不算剧烈，但当你放眼大学或更高阶的机构时，情况就不同了。
+但我想请你聊聊定价那个层面。因为我觉得这不仅仅是有没有利润的问题。我们生活中很多东西都有利润，而且运转得还算可以。但为什么这里的利润激励没有给人们带来他们想要的东西呢？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: When you come into schools and become part of the institution, it has its own set of internal incentives. It tries to steer your interests toward what is deemed right according to its framework. If you step outside of that, you know, you run into real problems. We expect institutional leaders to uphold the right behavioral norms, and in early schooling that might not seem so fraught, but then you look at universities.
+But, but I'd like you to talk about that, that dimension of pricing. Because I think it's not just about there being profit. There's profit in a lot of things in our life and they work, you know, to some degree or another, fine. But why isn't the profit incentive here getting people what they want?
 
 </details>
 
-**Ezra Klein**: 确实如此。在这些核心场所，它们理应充当全社会的道德裁判者，但当你目睹它们在层层外部压力下节节败退、失去操守时，人们不禁会想：这到底是怎么回事？一个机构的潜能与担当到底在哪里？它真正应该坚守的底线究竟是什么？很多时候，机构的内在激励往往与我们所期望的社会道德完全背道而驰。
+**[Abdul El-Sayed]**: 我很喜欢你拆解这个问题的方式。我们就先从第三点开始，它确实是一种奇怪的商品。其实没有人真正想要“医疗服务”，人们想要的是“健康”。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Right. These places are supposed to be moral arbiters, yet you watch them collapse in the face of all this pressure. It makes you wonder: what is this? What is the maximum responsibility of an institution? What should it be doing? Because so often, institutional incentives end up operating as the complete opposite of what we expect of them.
+**[Abdul El-Sayed]**: So I, I love how you broke down that problem. Let's just start actually with the third point, that is, it's just a weird good. Nobody actually wants healthcare. They want health.
 
 </details>
+
+**[Ezra Klein]**: 嗯。
+
+<details><summary>Original English</summary>
 
-### “9·11”事件与穆斯林身份的骤变
+**[Ezra Klein]**: Yeah.
 
-**Ezra Klein**: “9·11”恐怖袭击事件发生后，它彻底改变了世界。关于那场悲剧如何重塑了你的政治观与身份认同，你曾写过许多文字。能跟我详细谈谈那段经历吗？
+</details>
+
+**[Abdul El-Sayed]**: 当你需要它的时候，你会不惜一切代价。所以我们依赖其他机构来约束市场，防止它们在我们需要医疗服务时漫天要价。但问题在于，通常情况下，当你知道自己一定会需要某种赔付时，保险市场是运作不了的。比如，如果你给房子买保险，你不会假设自己的房子一定会着火。很可能你一直交保费、交保费、交保费，最后永远不会拿到任何理赔，事情本来就是这样。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: September 11 happened. You've written extensively about how that moment transformed your politics and your perspective. Tell me about that.
+**[Abdul El-Sayed]**: When you need it, you will do whatever it takes to do it. And so we rely on other institutions to discipline the market from being able to price gouge us when we need healthcare. Here's the problem, though. Insurance, usually insurance markets don't work when you know you're going to need the, the outcome. Like, if you, if you insure your home, you're not assuming your house is going to catch fire. Chances are, you pay insurance, pay insurance, pay insurance. You never actually get any payout from the insurance because, well, that's just how it is. Right?
 
 </details>
 
-**Abdul El-Sayed**: 你知道，我的家庭来自埃及。在穆斯林传统中，给孩子取名通常有三个备选方向：最受尊崇的当然是先知名讳“穆罕默德”；其次是“阿卜杜拉”（Abdullah）或“阿卜杜勒·拉赫曼”（Abdul Rahman）。因此，父母最终给我取名为阿卜杜勒·拉赫曼。在阿拉伯语里，那是一个极其优美且寓意深远的名字。
+所以保险其实并不是正确的机制。因为归根结底，我们所有人都会需要一些医疗服务，有些人会需要多得多的医疗服务，而且我们谁都不知道那会什么时候发生。所以我们建立了一个保险市场，试图帮我们减轻医疗灾难带来的财务负担。但问题是，一旦这个医疗保险体系开始从顶部抽成，问题就变成了：抽多少？怎么抽？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: You know, my roots are in Egypt. And in Muslim tradition, there are three classic names that are most cherished. One, for obvious reasons, is Muhammad, after the Prophet. The others are Abdullah and Abdul Rahman. So my name became Abdul Rahman. It's a beautiful, beloved name.
+So insurance is not really the right mechanism. Because at the end of the day, all of us are going to need some healthcare. Some of us are going to need a lot more healthcare and none of us know when that's going to happen. So we have this insurance market that was created to try to ease us from the financial burden of healthcare calamity. The problem, though, is once that health insurance system then starts to scoop some money off the top, the question becomes, well, how much and how?
 
 </details>
 
-**Abdul El-Sayed**: 后来我们举家迁居到了美国。“阿卜杜勒·拉赫曼”（Abdul Rahman）这个名字对美国人来说实在太拗口、太难念了，你能理解那种尴尬吗？我对此记得非常清楚。那是我该上幼儿园的时候，大家都知道，小孩子在学校里很容易被起各种绰号，但当时老师和学校需要知道究竟该怎么称呼我。
+问题就在这里。从有人发明免赔额的那一刻起，私人医疗保险这个概念就没用了。因为如果你知道自己会生病，而且不管怎样都得先付免赔额，而这个免赔额又让人负担不起，那么此时此刻，你就已经承受了医疗问题带来的财务灾难。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: Then, you know, we moved, and my life unfolded in the United States. "Abdul Rahman" is a mouthful of a name, you know? I remember this so vividly. I was about to go to kindergarten, and in schools kids often get nicknames, but people needed to know what to call me in kindergarten.
+And herein lies the issue. The moment somebody created a deductible, the idea of private health insurance became useless. Because if you know you're going to get sick and you have to pay your deductible anyway, and that deductible is unaffordable, at this point, you are now being hit with the financial calamity of your healthcare consequence or issue.
 
 </details>
 
-**Abdul El-Sayed**: 我记得我母亲当时感到非常焦虑和困扰，她特意和我父亲商量。她说：“亲爱的，我们到底该怎么叫这个名字才好？”于是他们在表格上工工整整地拼写出了“A-B-D-U-L-R-A-H-M-A-N”。而恰巧在那段时期，流行歌星宝拉·阿卜杜勒（Paula Abdul）红极一时，那是她的黄金时代。
+我并不怨恨制药行业需要为它创造的创新收费。我怨恨的是他们收得那么高，而且还在为一百年前创造的创新向我们收费。但在市场中，你想制造出东西然后卖掉它，这可以理解，我懂这一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: I remember my mom being very anxious about it, talking to my dad. She said something like: "Dear, what name are we going to tell them to call him?" And so they wrote it down: A-B-D-U-L R-A-H-M-A-N. And right around that time, Paula Abdul was huge...
+Like, I don't begrudge the pharmaceutical industry for needing to charge for the innovation it creates. I begrudge them charging as much as they do and charging us for stuff that's created, innovation that was created 100 years ago. But it's understandable in a market that you want to make something and then you want to sell something. I get that.
 
 </details>
 
-**Abdul El-Sayed**: 顺便提一下，我和我的妻子杰基（Jackie）从小就认识，我的母亲从杰基三岁起就看着她长大。而在那个夏天，宝拉·阿卜杜勒的单曲高居流行音乐排行榜首位，与此同时，NBA传奇巨星卡里姆·阿卜杜勒-贾巴尔（Kareem Abdul-Jabbar）也刚刚退役。于是很自然地，大家就直接叫我“阿卜杜勒”（Abdul）了。
+但保险行业其实没有什么真正的用途。他们不创新任何东西，而且他们没有履行我们付钱让他们履行的责任——也就是帮我免于陷入财务灾难。所以这就是为什么当我谈论Medicare for All时，我谈的不是改革医疗服务提供端，我谈的是改革保险端。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: This was Jackie, by the way—my mom raised Jackie from when she was three years old. And that summer, Paula Abdul was topping the music charts, literally straight to number one, and Kareem Abdul-Jabbar had just retired from basketball. And so I simply became "Abdul", right?
+But the insurance industry actually has no, has no real purpose. They don't innovate anything. And they're failing the responsibility, which we pay them for, which is buy me out of financial catastrophe. So that's why when I talk about Medicare for All, I'm not talking about reform of, of the healthcare provision side of things. Talking about reform of the insurance side of things.
 
 </details>
 
-**Abdul El-Sayed**: 经过这件事后，我的父母非常明智地总结出了一条经验，他们决定：“对于下一个出生的孩子，我们一定要起一个简单好念的名字。”于是，他们给我的弟弟取名为“萨姆”（Sam）。
+**[Ezra Klein]**: 但那不是真的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: Exactly. And my parents very wisely said: "For the next kid, we need a name that is easy to pronounce." And so they planned to call him Sam.
+**[Ezra Klein]**: But that's not true.
 
 </details>
 
-**Abdul El-Sayed**: 然而，多年以后，沙特阿拉伯出生的奥萨马·本·拉登策划了一切，两架飞机撞向大楼，彻底摧毁了一切平静。我清楚记得那场灾难发生时的每一幕细节，那消息在墙与墙之间、在房间的每个角落回荡，我们在家里激烈地讨论着。我永远无法忘记那一天。
+**[Abdul El-Sayed]**: 听我说完。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: But then Osama went and ruined everything, you know, with the planes. It was horrific, and I remember every bit of that day, talking about it wall-to-wall in our house. I remember that day so clearly.
+**[Abdul El-Sayed]**: Hear me out.
 
 </details>
 
-**Abdul El-Sayed**: 袭击造成了极其可怕的惨剧。当时我正在读大学三年级。在事件发生前，我一直天真地坚信一切都会好起来，周围的氛围向来平静祥和。但就在那一瞬间，所有的社会气场彻底变了。我内心震惊地想：“这到底是怎么回事？难道是我的族人干的？难道真的是他们干的吗？”
+**[Ezra Klein]**: 嗯。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: It was terrible. And you ask why. I was a junior in college at the time. Up until then, I had felt confident that everything was fine. But immediately, the entire energy shifted. I remember thinking, "What are you... did my people really do this?" It shook my entire world.
+**[Ezra Klein]**: Yeah.
 
 </details>
 
-**Abdul El-Sayed**: 这种残暴的行径竟然可能发生——有人劫持了日常用来将人们运往心之所向的民航客机，将其变作屠杀无辜民众的致命武器。那种心理冲击难以言表：数千英里外发生的暴行，瞬间直接击中了你个人的日常生活。在那种时刻，你突然背负起了一种沉重的集体连带责任。
+**[Abdul El-Sayed]**: 去约束其余的部分。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: To think that this could happen—using an airplane, something designed to safely carry people to where they want to go, as a devastating weapon. The feeling that something happening thousands of miles away could instantly reverberate through your personal life. Suddenly there was this inescapable sense of collective responsibility thrust upon you.
+**[Abdul El-Sayed]**: To discipline the rest of it.
 
 </details>
 
-**Abdul El-Sayed**: 无论是非曲直，周围的社会环境瞬间传递出一种严苛的审视：“只要发生了一件恶性事件，你就必须为你的整个群体做代表，向所有人证明你自己。”你被要求去代表每一个长相与你相似的人、每一个敬拜同一位上帝的人。在很多层面上，这种无形的审视成了家常便饭。
+**[Ezra Klein]**: 我想我明白你在说什么了。但我本来想引出的是，关于Medicare for All会花多少钱，我们可以争论，有很多分析报告，这取决于你覆盖什么以及怎么覆盖。但它最主要的作用，除了简化行政管理之外，是它作为一个庞大的支付方，能够把价格压下来。而且……
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: For better or worse, there was always this pervasive pressure: "If something happens, you have to prove yourself and represent everyone." You are expected to answer for everyone who shares your appearance, everyone who prays like you. In so many aspects, that burden became a common occurrence.
+**[Ezra Klein]**: The, I think you're getting at what you're saying there. But, but what I was about to draw you out on is that Medicare for All, we can argue there are a lot of analyses about how much it would cost. It depends on what you cover and how you cover it. But the main thing it does, aside from simplifying administration, is it's a massive payer who can bargain down prices. And the...
 
 </details>
 
-**Abdul El-Sayed**: 当时我非常为我的弟弟感到担忧。我清晰地记得周围的人纷纷劝他：“你知道吗，你最好把名字改成萨姆（Sam），那样一切都会好起来，能免去很多麻烦。”但他毫不犹豫地拒绝了，他说：“不，我的名字叫奥萨马（Osama）。我没有做错任何事，我也没伤害过任何人。我为我自己的名字感到自豪。”要知道，当时他还在上小学。
+**[Abdul El-Sayed]**: 而且保证每个人都能获得医疗服务。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: I was so worried about my younger brother. I remember people telling him: "You know, maybe you should just change your name to Sam. Everything will be much easier for you." But he said: "No, my name is Osama. I haven't done anything wrong. I'm proud of my name." And remember, he was only in elementary school at the time.
+**[Abdul El-Sayed]**: And guarantee everybody healthcare.
 
 </details>
+
+**[Ezra Klein]**: 对，保证每个人都能获得医疗服务。但我的意思是，它会改变医疗服务提供方的行为方式。如果你想象一下实施Medicare for All——而且可能是像Bernie Sanders提出的那种覆盖面很广的版本——同时又不改变任何人购买药品、物资或其他任何东西的价格，那根本不可能负担得起。
+
+<details><summary>Original English</summary>
 
-### 从边缘到核心：局内人的精英体系体验
+**[Ezra Klein]**: And guarantee, yeah. And guarantee everybody healthcare. But I, I mean, that the way it would change what providers are doing. Like, if you imagine you have Medicare for All and probably the kind of expansive versions of it that say Bernie Sanders has proposed, and you don't change what anybody pays for a drug, for a good, for whatever, there's no way you can afford that.
 
-**Ezra Klein**: 听你讲述这些童年与成长时期的回忆，展现出了一种非常独特的生命体验：你既深切体会过作为外部边缘群体的异化感，同时又以极其优异的表现一路穿行于美国最核心的精英机构内部。从幼儿园到高中，你不仅是个出色的运动员，后来还考入了密歇根大学，不仅担任校队队长，更当选为密歇根大学学生会主席。
+</details>
+
+这里的理论是，让Medicare for All去压低医院做一次MRI的收费，去压低Eli Lilly对paracetamide的收费，压低医疗服务的价格。在其他国家，医疗价格本来就更低——加拿大、英国、法国，无论是按单项服务、按药品还是按整体算，他们付的钱就是更少，因为是政府在谈判议价。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Listening to your memories, it highlights an extraordinary trajectory: experiencing American institutions from the outside as a marginalized identity, while simultaneously excelling on the inside. You started navigating this in kindergarten, then in high school you were an athlete, at the University of Michigan you were an athlete, team captain, and president of the student body.
+The, the theory here is that you have Medicare for All bargaining down how much the hospital can charge for an MRI. Medicare for All bargaining down how much Eli Lilly can charge for paracetamide. Medicare for All pushing down the prices of healthcare, which in other countries, they are lower. Canada, UK, France, per service, per drug, per all of it. They just pay less because the government negotiates it.
 
 </details>
 
-**Ezra Klein**: 你完全有资格在这个精英体系里占据一席之地。随后，你更荣获了罗德学者（Rhodes Scholar）的桂冠，前往英国牛津大学深造。可以说，你同时拥有这两种极端的视角：一方面作为边缘少数族裔承受着外部投射的偏见，另一方面又作为顶级精英机构的宠儿置身于体系的最中央。
+人们担心的权衡代价是创新。有一种理论认为，全世界某种程度上都在搭美国高药价的便车，因为这造就了一个极具活力的药物创新市场。我某种程度上同意你的看法，私营保险公司并没有很好地证明自身存在的合理性。我们待会儿可以聊聊支持它们的论点，但我觉得它们在几乎任何方面都没做好。但真正的大头钱，来自把医疗服务提供方的价格谈下来。而保险公司让我们失望的原因，是它们没能把……
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: You earned your place at the very highest levels. You went on to become a Rhodes Scholar and found yourself in Great Britain at Oxford. So you experienced both worlds: being subject to bias from the outside, while simultaneously occupying the very core of these elite institutions as a captain and scholar.
+The trade-off that people worry about there is innovation. Like, there's this theory that the whole sort of world is free riding on how much America pays for drugs because it creates this incredibly robust market in, in drug innovation. I sort of agree with you that insurers don't, private insurers don't justify their existence all that well. We can talk about the arguments for them in a second, but I don't think they're doing a great job at really anything. But the, the real money is coming from negotiating down providers. And the reason insurers are failing us is they don't negotiate down...
 
 </details>
 
-**Abdul El-Sayed**: 确实如此。回顾这两种截然不同的人生体验，作为能够同时涉足这两个世界的人，恰恰站在了精英圈层与真实社会碰撞的交界处。一方面是光鲜的荣誉，作为罗德学者在典礼上致辞，或者在绿茵场上叱咤风云；我从小到大都极其热爱体育竞技，无论童年还是学生时代，体育都是我生命的核心。
+<!-- chunk 3/4 -->
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 医疗服务提供方的价格压得很低。
 
-**Abdul El-Sayed**: That's right. Having that dual experience—standing right at the intersection of those institutional boundaries, you see it from both sides. On one hand, being the captain, giving speeches as a Rhodes Scholar, competing on the soccer field—I loved sports deeply throughout my childhood and school years.
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: Provider prices very well.
+
 </details>
 
-**Abdul El-Sayed**: 但正是在这种经历中，我逐渐看清了现代优绩主义体制的本质。就像教练严厉告诫的那样：“不要在低位偷懒玩火，去做好你的本职防守！”在这个自诩唯才是举的现代优绩社会中，那些少数赢得竞争特权的位置，究竟是如何被塑造和分配的，它的虚妄与残酷让人感触颇深。
+**[Abdul El-Sayed]**: 我想就几点追问一下。从医疗体系的角度看，我觉得这没错。但从普通人的角度看，我只想要在需要的时候能看上病。光是“至少保证每个人都有医保”这一点，相比现行体系就已经具有难以置信的价值了；从政治角度看，单凭这一点就值了。我丢了工作，但我依然有医保。这意义重大，而且不用为我以为自己拥有的医保再付出一笔离谱的钱。这意义重大。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul El-Sayed**: But that journey taught me so much about the reality of it. It's like a coach yelling: "Don't play careless underneath, do your job!" You realize how narrow those privileged spaces really are, and what modern meritocracy truly represents behind the scenes.
+**[Abdul El-Sayed]**: Let me, let me push on a couple of things. I think that is true from a system's view of the healthcare system. From the average person's view, I just want to have healthcare when I need it. And just the fact that it would guarantee everyone coverage at the minimum is such an incredible value above and beyond the current system that from a, a political standpoint, that alone is worth it. I lose my job, I still have my healthcare. That's huge without having to pay some insane amount of money for the health insurance I thought I had. That's huge.
 
 </details>
+
+不过我想追问一下这里的几个点。我刚好是Costco的超级粉丝。如果说有哪家公司我喜欢，那就是Costco。有些人可能会因此讨厌我，但作为一名出了名的反企业人士，每个人总得有点自己的……
 
-<!-- chunk 3/8 -->
+<details><summary>Original English</summary>
 
-### 竞技体育与“优绩主义”的现实边界
+Now, I want to push on a couple of the pieces here. I happen to be a huge fan of Costco. If there's one corporation I like, it's Costco. Now, some people might hate me for it, but like, you know, everybody's got to have their, as a, as a famous anti-corporate.
 
-**嘉宾**：对我来说，体育始终是一个让我能够清晰感受到规则明确存在的地方。
+</details>
+
+**[Ezra Klein]**: 老派品味啊，兄弟。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: ...there were always a place for me where I could, where the where the rules felt clear.
+**[Ezra Klein]**: Old taste, man.
 
 </details>
 
-**访谈者**：你以前练过摔跤，对吧？
+**[Abdul El-Sayed]**: Costco，我和Kirkland。但人们喜欢Costco的原因之一是，他们对自己做出了一种承诺：任何产品的利润率都不超过15%。我们体系里的很多创新，首先，风险最高的研究是由政府通过NIH之类的机构来补贴的。好吧，在Trump治下也许不再是这样了，但NIH设立的初衷，就是为风险最高的研究提供降低风险的机会。你我都知道这一点。而且几乎每一种一路走完审批流程的处方药，背后都有某种由NIH资助的研究作为基础。这是第一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: You're a wrestler, right?
+**[Abdul El-Sayed]**: Costco, me and, me and Kirkland. But one of the things that people like about Costco is that they have sort of made a commitment to themselves that they are not going to make a margin of more than 15% on any product. A lot of the innovation in our system, first, the riskiest research we subsidize as a government through things like the NIH. Well, maybe not under Trump anymore, but like, the NIH is intended to create the opportunity to de-risk the riskiest research. You and I both know this. And almost every prescription drug that has, that has made it all the way through the process has had some foundation in NIH-funded research. So that's number one.
 
 </details>
 
-**嘉宾**：我以前确实练过摔跤。时至今日，我仍然觉得摔跤是我做过的最纯粹的一件事。
+第二点，想象一下如果处方药公司直接说：“听着，我们就在这款药的研发成本之上加收15%，就从这里算起。”在这样一个世界里，创新并不会消失。Costco依然是一家非常赚钱的公司，只是没有赚得那么离谱罢了。而且即便如此，制药公司及其商业模式往往也更关注它们在股市上的交易表现，而不是实际的盈利能力。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: I was a wrestler. I to this day I think I've never done a purer thing.
+Number two, imagine prescription drug companies just said, listen, you know, we are going to charge 15% above and beyond the rate of what it costs us to research and develop this drug, and we go from there. There's a world in which, not that, that innovation doesn't go away. Costco is still a very profitable corporation. They're just not insanely profitable. And even then, pharmaceuticals and their business model tends to be more focused on the way they trade on a stock market than their actual profitability.
 
 </details>
 
-**访谈者**：没错，确实是这样。擂台上只有你和对手两个人，你们拥有的装备完全一样——因为你们根本没有任何外在装备，对吧？
+所以说清楚，在你通过Medicare for All的那一天，你必须能够维持现有体系的运转。否则，你实际上就相当于让整个医疗体系中风了。随着时间推移，你才会有这种约束机制。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Yeah, exactly. It's you and the other individual and you you you got the same equipment which is nothing, right?
+So to be clear, the day you pass Medicare for All, you would have to be able to sustain the system as it is. Otherwise, you, you in effect, give the whole healthcare system equivalent of a stroke. Over time, you have this disciplining feature.
 
 </details>
 
-**嘉宾**：而且你要知道，你们在体重级别上也是被严格限制、处在同一范围内的。所以问题很简单：你能不能在对方把你压制之前，先将对方制服？正因如此，我认为我后来面对整个人生的大部分方式，最初都始于这段参与体育竞技的经历。
+但想象一下，如果你把所有制药公司都叫过来说：“听着，你们哪家都不能上市，全部都必须保持私有。对于你们的每一种药物，你们可以在20年内获取最高15%的加成。然后我们会通过真正的仿制药和公共资助的仿制药来与你们竞争，从而约束你们。”你依然能获得认真的创新，因为大量风险最高的研究本身就是公共资助的。
 
-然后到了大学阶段，我渐渐意识到，其实自己非常喜欢思考，而且思考本身是件很有趣的事情。相比于奔跑，我在思考方面的能力要强得多。于是，我开始将很多在体育训练中形成的相同习惯、同样的自律以及同样全心投入的精神，运用到了学业之中。
+<details><summary>Original English</summary>
 
-而这里面非常耐人寻味的一点在于：我拥有过令人难以置信的优越机会。关于这一点，我想做个客观的校准说明——我能够就读极其出色的公立学校，而很多孩子终其一生都从未获得过这些机遇。我随后考入了密歇根大学，并开始在这个全新的环境里施展这些能力。渐渐地，你开始受到各方的邀请，去往不同的场合，参与各种不同的事情，成为精英圈子的一份子。
+But imagine you took all the pharmaceutical companies and just said, you know what? None of you can be publicly traded. All of you have to stay private. And you are allowed to make 15% over the top for a 20-year period of every medication you had. And then we are going to discipline through real generics and publicly funded generics to compete with you. You would still get serious innovation because a lot of the riskiest research is already publicly funded.
+
+</details>
 
-但也正是在这个时候，你开始真切地领会到“优绩主义”（Meritocracy）究竟在何处戛然而止。你开始对那些决定谁能入场、谁被排斥在外的机制变得极其敏感。你逐渐学会了如何按照体制认可的衡量标准去取得成就，或者至少是按照这个体制自我划分的方式去取得成功。但随后你会慢慢看清，很多时候究竟谁能成功、谁会失败，其背后的决定性因素往往与个人是否勤奋努力、是否具备纯粹的能力没有太大关系。人们获得机会所依据的规则，从来都不像竞技场上那样写得清清楚楚。它绝不像在体育场上比拼那样分明，也绝不像与某个人进行一场纯粹的摔跤较量那样纯粹公正。
+**[Ezra Klein]**: 对，但风险最高的研究只有一部分是公共资助的。之后它被制药行业接手，而且其中很大一部分会失败。
 
-然而，正是这些隐性规则，对谁能分得一杯羹、谁一无所有起到了至关重要的决定作用。此外，这一切背后还有一种“皇帝的新衣”的荒诞成分——现实中存在着大量能力极其出众的人，他们却永远无法跨进这个门槛；与此同时，我们仅仅因为某些人坐进了这个特定的房间，就将某种特定水准的才华、天赋、勤奋等美德统统归功于他们，但我并不认为这种归因是完全公平或者真实的。而在这些空间内部的人，却常常心安理得地利用手中的权力去对付房间外的大多数人，这种权力的行使程度早已远远超出了应有的公平底线。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: Yeah, but the riskiest research has a portion of public funding. And then it gets taken up by the pharmaceutical industry and a huge amount of it fails.
 
-**Guest**: And and you know you're you're bounded by weights. So can you pin that other person before they pin you? And so a lot of the way I engaged all the rest of my life I think started with this this experience playing sports. And then I think in in college I kind of realized actually I like to think and thinking is fun. And um I'm I'm I'm much better at thinking than I am at at running. Uh and so um and so I I started to apply a lot of the same practices, the same discipline, the same sort of commitment um to to school.
+</details>
 
-And what's interesting about it is that I had this incredible, you know, and I want to adjust for this. Like I got to go to amazing public schools. I a lot of kids never never have those opportunities. get to go to the University of Michigan and then I get to start applying these skills in this place and you start getting invited to places and to do different things and be a part of it and then you also start to appreciate exactly the bounds at which meritocracy ends right the ways that decisions get made about who's part of it and who's not that you start to get really sensitive to and you know you learn how to achieve on the merits of the institution or at least the way the institution divides itself.
+**[Abdul El-Sayed]**: 当然。
 
-And then you start to appreciate that a lot of a lot of times who succeeds and who doesn't that gets predicted in ways that have less to do with hard work, sheer capacity, etc. And the rules by which people access aren't always clearly written. It's not like an athletic field. It's not like the pure experience of wrestling somebody. And that matters a lot for who gets and who doesn't get.
+<details><summary>Original English</summary>
 
-And also there is this emperor has no clothes aspect to all of this which is just like hey there are a whole lot of super capable people who will never get in here. And meanwhile we ascribe a certain level of talent, ability, hard work, etc. to having been in this particular room when I don't know that that is entirely fair or true. And the amount of power that people willingly wield from inside of these spaces against often a lot of these other folks is is so far beyond what should be fair.
+**[Abdul El-Sayed]**: Sure.
 
 </details>
+
+**[Ezra Klein]**: 很大一部分会失败。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: A huge amount of it fails.
 
-### 从临床诊疗到审视结构性制度
+</details>
 
-**访谈者**：我一直对人们天生的思考层面很感兴趣。在与你交流时我注意到的一点是，你的思维会非常自然、极其迅速地转向结构、制度和客观境遇。我想这与你人生轨迹中的一次重要抉择密切相关：你进入了医学院，但很快就从临床医学转向了公共卫生领域。作为曾经长期报道医疗健康行业的人，我会把你的转变形容为从传统的医疗诊治转向了健康的社会决定因素（Social Determinants of Health）。不过，请具体跟我聊聊那个决定——因为立志成为一名执业医生需要付出巨大的努力与投入，究竟是你在临床中看到了什么，让你觉得必须走向体制与结构的层面，而不是继续从事人对人的个体诊疗服务？
+**[Abdul El-Sayed]**: 当然。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: I'm always interested at the level at which people think naturally. And one thing I notice with you is your mind goes very naturally and quickly to structures and institutions and circumstances. And I I guess that connects to to a move you make which is that you go to medical school and you pretty quickly move from that to public health. And the way you describe it as somebody who covered healthcare, you know, a lot back in the day is you sort of move from medicine to the social determinance of health. But but tell me about that decision because trending to be a doctor is a lot. But what is it that you saw that made you think I have to move towards the structure of this not the persontoperson service?
+**[Abdul El-Sayed]**: Sure.
 
 </details>
+
+### 底线还是天花板
 
-**嘉宾**：其实我打心底里非常热爱临床护理和看诊的那一部分工作，真的发自内心热爱。我热爱接触形形色色的人，热爱倾听他们的故事。在临床接诊的过程中，患者其实是在给予你一份极其珍贵的馈赠：他们在生命中最糟糕的一天，带着他们最棘手、最沉重的问题来到你面前，并且怀着你能为他们提供帮助的信任，毫无保留地向你敞开自己的脆弱。
+**[Ezra Klein]**: 有意思的是，我几乎想把这两个想法稍微分开一点。我觉得你可以支持Medicare for All或者Medicare for Most，然后另外还有一个问题是：对制药行业的政策应该是什么？但我觉得有时候你会听到人们谈论Medicare for All的一个版本，是给医疗体系设定一个底线——你刚才也说到了，它的一部分价值在于，每个人都知道自己随时都有医保。还有另一个版本，是同时也设定一个天花板，也就是每个人的医保都一模一样，对吧？
 
-然而，在那些临床诊疗中，你却会一次又一次地撞见一个残酷的现实：你根本没有被赋予能够彻底治愈或充分帮助眼前这位患者的工具。医疗机构把这些资源和手段分发给了一部分人，却剥夺了另一部分人获取它们的权利。如果你始终挂念着“并非所有人都能享有健康长寿的生命”这一现实，并开始不断追问其中的根源；如果你花费了大半生的心血去学习如何成为解决这个难题的一部分力量，但最终却猛然发现自己身处的这个医疗机构虽然赋予了你专业救治技能，体制本身的种种枷锁却死死捆住了你的双手，让你根本无法去做真正需要做的事情——在那个时刻，你内心会产生无与伦比的巨大挫败感。
+<details><summary>Original English</summary>
 
-我永远都不会忘记我在一家小型附属卫星医院轮转时遇到的那位患者。当年我在纽约市读医学院，轮转到了位于曼哈顿最北端的一家小型卫星医院。因此，那里的绝大多数患者都来自布朗克斯区和上曼哈顿地区。
+**[Ezra Klein]**: And it's funny because I almost want to separate these two thoughts a little bit. I think you can be a supporter of Medicare for All or Medicare for Most. And then there's this question of what should policy towards the pharmaceutical industry be? But I think that there is one version that you'll sometimes hear people talk about Medicare for All, which is putting a floor on the healthcare system, which is, you were saying this a minute ago, that part of the value of it is that everybody knows they have healthcare all the time. And then there's a version which is putting a ceiling on it too, which is everybody's got the same healthcare, right?
+
+</details>
 
-当时有这么一位女患者，她在地铁的楼梯上摔倒磕破了头。她根本不想呆在医院里，而医院里的医护人员也压根不希望收治她。我当时正在做代理住院医师实习（Sub-internship），也就是即将正式开始内科住院医规培前的一段轮转实习期。我的职责是在急诊室和医院住院病房之间充当沟通协调的联络员。
+就像Costco，但所有人只有Costco。没有Trader Joe's，没有Walmart，没有Target。大家全都是Costco。Costco觉得值得上架的东西，你才能买到；Costco觉得不值得上架的东西，你就买不到。
 
-当时这位女士摔伤了头部送过来，额头上很明显已经鼓起了一个血肿大包，她情绪极度失控，冲着现场的每一个人大喊大叫。她处于重度醉酒状态，而且当时还是大清早——正如你所知，清晨酗酒在临床上几乎是物质滥用和严重酒精依赖的特异性病征（Pathognomonic）。
+<details><summary>Original English</summary>
 
-于是我走上前去询问负责接诊的急诊科住院医：“她的头部CT扫描结果显示什么？”要明白，如果你在公共场所摔倒磕破了脑袋被送到急诊室，做头部CT检查是标准的常规操作，这是为了排除颅内出血最重要的第一道防线。
+It's Costco, but Costco for everyone. There's no Trader Joe's, there's no Walmart, no Target, right? You're all Costco. What Costco thinks is worth it to stock, you can have. What Costco doesn't think is worth it to stock, you can't.
 
-结果那名住院医漫不经心地回答：“哦，我们根本没给她做CT。”我惊讶地问：“为什么不做？”他看着我，眼神里甚至流露出一种近乎可怜我少不更事的眼神，说道：“哎呀，收治她就等于是一次‘社会性收治’（Social Admit）。”
+</details>
 
-在那一瞬间，我的内心彻底爆发了：“见鬼，这怎么可能！”她的头上明明顶着一个巨大的血肿包！我才不管她的社会背景和生活境遇有多么复杂不堪，如果她颅内正在出血，她今天就会死在这里！
+所以你怎么看呢？因为确实有些国家——比如加拿大——在加拿大很难买到私人医疗保险。而像法国这样的其他国家，则有一个基础的公共医保，然后再在上面叠加补充保险。所以当你思考理想的医疗体系时，你想到的是“既有底线又有天花板”，还是“只有底线没有天花板”？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: I really loved the clinical care part of things. I really did. I I I love people. I love hearing their stories or something a gift that people give you when you talk to them in a clinical encounter where they bring you their worst problem on their worst day and they're willing to share that vulnerability with the belief that you can help them. And so often you'd be in those clinical encounters and realize that I actually am not being given the tools to help you fully.
+So when you think of it, because there are, there are countries that have, Canada, for instance, much harder to get private health insurance in Canada, right? There are other countries like France that have a baseline public insurer and then supplemental insurance on top of that. So when you think about the ideal healthcare system, do you think about a floor and a ceiling? Do you think about a floor and not a ceiling?
 
-And this institution gives those tools to some people and not others. And if you're concerned with the idea that not everybody gets to live a long healthy life and you start wondering why and you spend a whole lot of your life learning how to be a a solution to that in part and then realize that you're in this institution. you've got these skills, but the institution itself hamstrings you from actually doing the thing that needs to be done, you start to get really frustrated.
+</details>
 
-And I'm never going to forget a patient while I was at a um small satellite hospital. So, I went to med school in the city uh in New York and small satellite hospital, the tip, northern tip of of Manhattan. So, a lot of the the patients are um are from the Bronx and upper Manhattan. And there was this patient who would fall and hit her head on the subway stairs. She didn't want to be there. They didn't want her there. I'm in a sub internship, a rotation where, you know, I'm getting ready to do my internship in medicine. And my job is to be a liazison between the emergency room and uh the hospital wards.
+**[Abdul El-Sayed]**: 我把它看作一条底线。为了明确回答这个问题，你可以把它想象成公立学校。无论你住在哪里，都有一个公立学校系统在那里服务你的孩子。你为这个系统纳税。这个系统永远都在那里等着你。你可以让孩子入学，也可以不让孩子入学。但它依然在那里。你被保证了享有公立教育的权利。
 
-And this woman had fallen, hit her head, clearly had a wel forming, yelling at everybody there. She's inebriated uh and it's early in the morning, which you know, pathommonic for uh for having substance use. uh an alcohol dependency. And I go to talk to the resident who was in the emergency room. I was like, "What did the CT show?" And that's you're going to get a head CT if you fall and you hit your head and you wind up in an emergency room. It's like the the number one thing you do to rule out a brain bleed. And he's like, "Oh, we didn't do one." I was like, "Why not?" He's like, "Well," he looks at me and he he almost has this like pitiful look in his eyes like she'd be a social admit.
+<details><summary>Original English</summary>
 
-And at this point, I'm like, "Oh, hell no, man." Like clearly has a wel on her head. I don't care whatever her social circumstances are. If she has a brain bleed, she is going to die.
+**[Abdul El-Sayed]**: I think about it as a floor. And to get at the question explicitly, imagine it to be like public schools. No matter where you live, you have a public school system that is there for your kid. You pay taxes into that system. That system is always going to be there for you. You may enroll your kid, you may not enroll your kid. That is still there for you, right? You are guaranteed a public education.
 
 </details>
+
+Medicare for All就是那种保障。每个人都参保，每个人都缴费。如果你想在这之上再买一份私人保险，完全可以。但我们的目标是把这条底线筑得足够高，以至于大多数人都会想：“我干嘛还要另买？这已经涵盖了我可能需要的一切了。”
+
+<details><summary>Original English</summary>
 
-### 急诊室里的“社会性收治”与两周救治
+Medicare for All is that guarantee. Everyone's enrolled, everyone pays in. If you would like to have a private insurer above that, you're welcome to do that. But our goal is to build a floor so high that most folks would be like, why would I? This got, this covers everything I possibly could need.
 
-**访谈者**：你想知道什么是“社会性收治”吗？说白了，这就是医疗界传统上所说的“钱包活检”（Wallet Biopsy）——先查查病人有没有钱。
+</details>
+
+这里另一个重要的区分是，当我们谈论Medicare for All时，我们谈的不是医疗服务，而是医疗保险。人们没有意识到我们现行体系的一个问题是，它实际上扼杀了医疗服务提供端的创新。举个例子，如果你是一名私人诊所的消化科医生，你拿到的报销费率会比同一位隶属于大型医疗系统的消化科医生低得多，因为大型医疗系统与保险公司谈下了打包协议。这本身就是个问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: You want to see what a social admit is? This is the old wallet biopsy.
+The other important differentiator here is that when we're talking about Medicare for All, we're not talking about healthcare. We're talking about health insurance. One of the things that people don't appreciate about our current system is that the current system actually chokes off innovation in the healthcare provision side. So just to put in perspective, if you're a private practice GI doc, you're reimbursing at substantially lower rates than the same GI doc who is a part of a larger healthcare system because the healthcare system has negotiated a bundled deal with the health insurer. That itself is a problem.
 
 </details>
 
-**嘉宾**：一点没错。急诊室潜意识里的潜台词其实是：一旦我们把她收治住院，后续就会引爆无穷无尽的社会救助难题，以至于折腾到最后我们根本不可能真正帮到她什么。我们在医疗层面上无能为力，而医院却要为此持续亏损赔钱。更现实的问题是，像这样一个身无分文又没有健全家庭支持的病人，后续该怎么办理出院手续？
+人们也没有意识到，如果你参加的是Medicaid——这是一个非常重要的安全网项目——Medicaid的报销费率大约只有私人医疗保险的一半，也比Medicare低得多。所以没有人去竞争Medicaid患者。如果说有什么区别的话，他们通常反而会歧视这些患者，这对Medicaid参保人来说是个大问题。
 
-于是我直接打电话给我的带教上级主管医师（Attending Physician），直截了当地汇报：“请看一看，他们急诊科连常规头部CT都没有给她做，这太荒唐了。没有规范的完整病史询问和体格检查（H&P），甚至连基本的身体检查都没有完成，这简直令人无法理喻。”我的上级医师听后表态说：“好吧，既然你认为必须收治她，那我们就收治她住院。”
+<details><summary>Original English</summary>
 
-经过全面检查，事实证明她患有晚期完全发病的艾滋病（Full-blown AIDS），体内有活动性出血，盆腔存在肿块，血糖指标更是彻底失控紊乱。在那次诊治中我学到的医学常识之一，就是HIV病毒会侵袭人体调控血压的重要器官——肾上腺。因此，尽管这位女患者一辈子都患有严重高血压，如今她的血压却极度偏低，因为负责调控她血压的整个内分泌激素系统已经被彻底击溃破坏了。
+People don't appreciate that if you're on Medicaid, which is a really important safety net program, Medicaid reimburs is at about half the rate of private health insurance, substantially lower rates than Medicare too. And so people don't compete for Medicaid patients. If anything, they usually discriminate against them, which has a huge problem for people on Medicaid.
+
+</details>
 
-好在，我们随即将她收治入院，对她进行了长达整整两周的精心照护。在救治期间，我与医院的社会工作者团队紧密配合，为她排查了所有资源，终于为她联系到了全地区唯一一家愿意接纳HIV阳性感染者的戒断康复机构；随后，我们又利用她的HIV感染者身份，帮她成功申请对接了专门面向艾滋病群体的“莱恩·怀特”（Ryan White）保障性住房救助项目。当时我由衷地感到欣慰，心想：“太棒了，所有善后安置全部有着落了！”我们一遍又一遍、反反复复地与她核对并确认了后续的生活康复计划。
+所以如果你真的想要医疗体系里有选择，Medicare for All做了两件非常有价值的事。第一，它为报销费率设定了一个非常非常清晰的标准，让市场的其余部分去创新，看看谁能赢得客户群、患者群。第二，它把一大批人重新拉回了体系里。所以这不只是“全民Costco”。而是：当你筑起这条底线之后会发生什么？现在所有医疗服务提供方都要展开竞争，你实际上激活了一个真正的市场，因为你有了有支付能力的消费者，他们可以选择把自己的Medicare报销额带到哪里去花。
 
-到了住院的最后一天，我来到病房对她说：“好了，今天就是你正式动身前往康复中心开启新生活的日子了，接着你就可以去……”
+<details><summary>Original English</summary>
 
-结果她冷冷地打断我：“我才不去那鬼地方。”
+So if you really want choice in the healthcare system, Medicare for All does two things that are really valuable. Number one, it sets a very, very clear rate for what the reimbursements are and enables the rest of the market to go and innovate on who can get the customer base, the, the client base, the patient base. And then the second thing it does is that it repatriates a whole bunch of people into the system. So it's not just Costco for all. It's like, well, what happens when you create this floor? And now all the providers are set to compete and you actually have the enablement of a real market because you have paying customers who can choose where they want to take their Medicare reimbursement.
 
-我愣住了：“不好意思，你说什么？”
+</details>
 
-她坚决地重复道：“我绝不去康复中心。”
+**[Ezra Klein]**: 我觉得我在这里看到的，也是我现在在整个民主党内部更广泛看到的一种现象。我记得在2006、2007年，也就是Affordable Care Act出台之前，我看过一个论坛，当时党内很多派系开始趋同于一个大致的医疗改革愿景，准备下一次推动。大家一遍又一遍地以Mitt Romney在Massachusetts的做法为基础，因为民主党人对一次又一次的医改失败心有余悸，最近的一次就是94年的Hillary Clinton和Bill Clinton。他们就想：“嗯，这得到了一些共和党人的支持，也许我们能做成。”而Obamacare虽然和在Massachusetts大规模推行的Romney Care有所不同，但它基本是建立在同一套理论上的：个人强制投保、私人保险，以及一套相互联动的机制。
 
-我急切地问她：“为什么不去呢？”
+<details><summary>Original English</summary>
 
-她回答说：“因为我要跟我女儿一起回家住。”
+**[Ezra Klein]**: One of the things I think I'm seeing here is something I'm sort of seeing more broadly in the Democratic Party right now, which is, I remember watching this forum in 2006, 2007, before the Affordable Care Act, where you had a lot of parts of the party beginning to converge on roughly what was the healthcare vision that might be pursued next time. And over and over and over again, it was based on what Mitt Romney did in Massachusetts because Democrats are very scarred by failure after failure of healthcare reform, most recently then Hillary Clinton and Bill Clinton in 94. And they're like, well, this got some Republican support, maybe we can do this. And, and sort of Obamacare is different than Romney Care, which is what had been done en masse. But it was sort of built on the same set of theories, individual mandates, private insurance, a kind of like a set of moving parts.
 
-我诧异地说：“我之前根本不知道你还有一个女儿。”
+</details>
 
-她反唇相讥：“那是因为你从来没问过我。”
+而我现在看到的，是另一种趋同。在左翼这边，一直有Medicare for All的愿景。其中一个版本要激进得多，而且在2020年民主党初选时被反复争论：那就是必须废除所有私人保险。而我听你在说，也听AOC在说，听其他人在说，大家似乎有一种共识，觉得那也许不是第一步。另一方面，在党内比较温和的那一派，“医疗保险的伟大目标是私人保险公司之间的竞争”这一想法，我觉得已经没人再坚持了；“民主党医改能拿到共和党支持”的想法，也没有人会再相信哪怕一秒钟——或者至少他们不该再相信了。
 
-我据理力争道：“我绝对详细询问过你的家庭情况，但是……好吧。”
+<details><summary>Original English</summary>
 
-她接着说道：“反正我和我女儿重新取得了联系，她今天就会开车过来接我回家。”
+And what I see happening now is sort of another convergence, which is sort of on the left, there's been a Medicare for All vision. And one version of that vision was much more maximalist. And this was endlessly litigated in 2020 Democratic primaries, which was it has to abolish all private insurance. And I hear you saying, I've heard AOC saying, I hear others saying, I think there's a sense that maybe that's not the first step. On the other hand, the sort of more moderate side of the party, the idea that what you want in health insurance, that the great goal is competition between private health insurers, I don't think people hold to that anymore. The idea that you're going to get Republican support for Democratic healthcare reform, nobody believes that for a second, or at least they shouldn't.
 
-我努力克制情绪对她说：“如果真是这样，那太好了。你能够和你的女儿重归于好、修复关系，这确实是一件天大的好事。但是上一次你们之间究竟发生了什么？看起来你们之前已经有相当长一段日子没有任何联络了。”
+</details>
 
-她坦白道：“哦，那是因为我又开始酗酒了。”
+所以在我看来，正在出现一种趋同。我还不知道它最终会是什么样子，我想没人知道，但那就是“Medicare for More”（扩大Medicare覆盖面）。
 
-我问她：“那你怎么能确信这次回家之后自己不会再次复饮呢？”
+<details><summary>Original English</summary>
 
-她理直气壮地说：“我已经整整两周滴酒未沾了！”
+And so it feels to me like there is a converging. I don't know exactly what its shape is going to look like yet. I don't think anybody does, but it's Medicare for More.
 
-我向她解释：“可那是因为你在住院期间，我们一直在医学上用苯二氮䓬类药物（Benzodiazepine taper）给你做药物减量替代戒断治疗啊！所以，听我的建议，先去康复机构完成系统的康复疗程，把你的住房保障落实妥当，这样你才能真正稳固地重建与女儿的亲情关系。显而易见，你们母女之间是有深厚感情的。”
+</details>
 
-然而，她突然暴怒地冲我吼道：“别对我指手画脚！你少摆出一副高高在上的架势，你并不比我高尚，你一点都不比我强！”
+你用过一个我觉得很好的比喻：Medicare for All这个目标就像攀登珠穆朗玛峰。但要登珠峰，你得先去大本营，得先翻过一些小山丘和小山峰。在你看来，从现在到那个目标之间，最有希望的步骤是什么？人们想朝着扩大Medicare的方向走，该从哪里开始？
 
-我看着她，平静下来说：“你说得对，我绝没有觉得自己比你高尚，我也绝不比你强。如果你真的坚持要这么选择，作为你的医生，我只是有责任坦诚地告诉你我的专业判断……”
+<details><summary>Original English</summary>
 
-但她毫不退让地摔下一句话：“不用说了，我就是要跟我女儿回家。”
+You've used this analogy that I think is a good analogy, that Medicare for All, the, the place you want to go is climbing Everest. But to climb Everest, you need to go to base camp, you need to go over to some smaller hills and mountains. What do you see as the most promising kind of steps between here and there? People want to go towards more Medicare. Where do you start?
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**Guest**: Exactly. Meaning, we're going to if we admit her, we're going to run into so many social issues with her that at the end of the day, we're not going to be able to help her. There's really nothing we can do for her and the hospital's going to lose money. And you know, where do we how do you even discharge a patient like this?
+**[Abdul El-Sayed]**: 那我先说一句，登珠峰最快的办法，可能是直接从飞机上跳伞降落到珠峰峰顶。所以我不想放弃这样一种想法：也许到了2029年第一天，我们会迎来一位新总统，带着势头说：“我准备好推动这件事了。”这场辩论的性质已经发生了很大变化，因为私人医疗保险已经变得漏洞百出，让这么多人感到挫败。如果我们做不到一步到位，那么即使我们在2029年1月通过了Medicare for All，下一步该怎么走呢？其实步骤也差不多，因为白宫里并没有一个电灯开关，一按就能打开Medicare for All。
 
-So, I call up my attending and I'm like, "Look, like, didn't even do a head CT. This is ridiculous. Like, no real HMP, no physical. Like, I this this is absurd." And my attending is like, "Okay, like if you think we should admit her, we should admit her."
+<details><summary>Original English</summary>
 
-Turns out she has full-blown AIDS, actively bleeding, pelvic mass, her blood sugars are all over the place. One of the things I learned is that HIV can infest the adrenal glands, which manage your blood pressure. So despite having been hypertensive her whole life, she's now got low blood pressure because basically the hormone system that managed her blood pressure shot.
+**[Abdul El-Sayed]**: So let me say, the fastest way to get to Everest would probably be to drop out of an airplane onto the top of Mount Everest. So I don't want to give up on the idea that we might have momentum into the first day of 2029 with a new president who's like, I'm ready to go on this. The nature of the debate has changed so much because the nature of private health insurance has become so porous and so frustrating for so many. If we can't, then the steps, even if you were to say we pass Medicare for All on, you know, in January of 2029, where would we go from here? Well, the steps would kind of be the same because you're not going to, there's no light switch in the, in the White House that like turns on Medicare for All.
 
-Okay. Took care of her for 2 weeks, worked with the social work team. We we found her the only rehab facility that took HIV positive patients. Then got her hooked into her Ryan White housing, which she had access to because of her HIV status. And I was like, "All right, great." Right. And we've reviewed the plan over and over and over again.
+</details>
 
-Last day, I'm like, "All right, today is the day you're headed off to rehab and then you're" And she's like, "I'm not doing that." I was like, "I'm sorry, what?" She's like, "I'm not doing that." I was like, "Why not?" She's like, "Well, I'm going home with my daughter." I was like, "I didn't know you had a daughter." She's like, "You didn't ask." I was like, "I definitely asked, but um" She's like, "Yeah, well, you know, I I reconnected with my daughter and my daughter wants to pick me up."
+所以你要先让Medicare变得完整。因为现在的Medicare漏洞实在太多。你去问老年人，他们会说：“嗯，有这么多不同的部分，而且它不保视力、牙科和听力，等等等等。”
 
-I said, "That's great. It's great that you're you had this relationship with your daughter. It's fantastic. What happened last time? Like, it seems like you hadn't talked to her for a while." She's like, "Oh, I started drinking." I was like, "Well, you know what makes you think you're not going to start drinking again?" She's like, "I haven't had a drink in two weeks." I was like, "Well, we've had you chemically, you know, on a on a benzoazipene taper, right?" So, uh, and you know, maybe you go to rehab, get your housing in order, you can rebuild that relationship. It's clear that you you got a relationship there.
+<details><summary>Original English</summary>
 
-And she's like, "Don't tell me what to do. You're not better than me." I was like, "You're you're right. I'm not better than you. And if this is what you want to do, you know, I just got to tell you, I think it would be." And she's like, she's like, "No, I'm I'm going home with my daughter."
+So you would make Medicare whole. Because right now Medicare is extremely porous. You talk to seniors and they're like, well, there's all these different parts and it doesn't cover vision, dental and hearing and, and, and.
 
 </details>
+
+**[Ezra Klein]**: 而且他们很多人参加的是Medicare Advantage计划。
+
+<details><summary>Original English</summary>
 
-### 地铁车厢里的重逢与制度性幻灭
+**[Ezra Klein]**: And a lot of them are Medicare Advantage plans.
 
-**嘉宾**：事情过去大约几周之后，我刚刚提交完自己的住院医师规培申请。那一天，我坐上了开往曼哈顿下城哥伦布圆环（Columbus Circle）方向的A线地铁列车，准备去一家土耳其餐厅与一位挚友聚餐。那一幕我毕生都无法忘怀：当我跨进地铁车厢的那一瞬间，我赫然看到我那位女患者正整个人瘫倒在地铁的长条座椅上。那幅场景犹如一记重拳，狠狠地砸在了我的心口上。我立刻走上前去查看她的状况，确保她人还平安无事。
+</details>
+
+**[Abdul El-Sayed]**: 还有那一整摊子事。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: I had just finished putting in my residency application like a couple weeks later and I'm I'm getting on the A train going downtown Columbus Circle area to have a meal at a Turkish restaurant with a friend I'm never going to forget. I get on the subway and my patient is laid out on the subway seats and it was like a gut punch. So I go and check up on her to make sure she's like okay.
+**[Abdul El-Sayed]**: And that whole situation.
 
 </details>
 
-**访谈者**：就是你刚刚救治过的同一个人？一模一样的那位患者……
+**[Ezra Klein]**: 那些都是私人计划，而且他们挺喜欢的。我是说，那会很难取消掉。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: The same person you just ran. exact patient...
+**[Ezra Klein]**: Which are these private plans and they like them. I mean, that's, that would be hard to take away.
 
 </details>
 
-**嘉宾**：……毫无知觉地瘫倒在地铁车厢里。
+**[Abdul El-Sayed]**: 我的意思是，Medicare Advantage的整套花招就是：我们在明面上给你点好处。我们先游说让Medicare继续保持漏洞百出，然后我们就能给你提供所谓的“优势”，比如视力、牙科、听力，这些都是普通Medicare不保的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: ...flat on the subway.
+**[Abdul El-Sayed]**: I mean, the whole, the whole gambit on Medicare Advantage is we give you some things on the front. So we, we lobby to keep Medicare porous. So then we can offer you quote unquote advantages like vision, dental, hearing, which normal Medicare doesn't offer.
 
 </details>
 
-**访谈者**：横躺在地铁的座椅上。
+所以你基本上要把所有部分都补齐。你要包含一个完整、有力的Part D，你要涵盖视力、牙科和听力，而且做到零自付额、零免赔额、零保费，就这么定了。到那时候，如果你把这样的东西作为传统Medicare提供出去，所有人从Advantage转过来的速度会快得让你瞠目结舌。这是第一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Flat on the subway seats...
+So you'd, you'd, you'd basically show up all the parts. You would include a full, robust part D. You would have vision, dental and hearing. It would go to zero copay deductible premium, done. At this point, if you offered that as traditional Medicare, the speed with which everybody would jump from Advantage would turn your head. That's number one.
 
 </details>
 
-**嘉宾**：整个人瘫在地铁座椅上。我走过去轻轻摇了摇她。她根本不记得我，完全不知道我是谁。她还活着，呼吸也还在，一切生命体征尚存，但她只是再次喝得烂醉，彻底昏迷了过去。
+然后你开始把它扩大到更多人。我觉得儿童是显而易见的，感谢上帝，孩子们通常都非常健康，而一旦不健康，往往就是重病，所以扩大到儿童是理所当然的。然后再往下扩，把资格年龄从65岁降到60岁，再降到50多岁、40多岁。这大概就是需要做的事。
 
-那天我照常去吃了晚饭。但回到家后，我毅然决然地撤回了我的住院医师规培申请。因为归根结底，这个女人的遭遇成了对我整个临床行医职业生涯的一记全民公投式的拷问。她原本就是我当初立志行医最渴望去救治的那类底层患者。而整段经历中最令我感到痛苦、最令我痛恨的一点在于：急诊室的那位住院医当初残酷的预判竟然是对的。
+<details><summary>Original English</summary>
 
-我们现存的这套医疗体系，根本就不是为了救助这类饱受折磨的底层患者而建立的！如果这是一个真正公正的医疗体系，它理应成为他们的后盾。而她所表现出来的抵触与抗拒，几乎就像是在……
+Then you start extending it to more people. I think kids are obvious, right? Children, thank God, are uncommonly healthy. And if they're not healthy, they're very sick. And so extending it to children is obvious. Extending it downward, right? From 65 eligibility age to 60 and then down into the 50s, 40s. That's kind of what needs to happen, right?
+
+</details>
 
-<details>
-<summary>Original English</summary>
+所有这些说的都是“为更多人提供更好的Medicare”。我要倡导的是“为所有人提供极好的Medicare”。如果我们能通过一项法案就做到，太棒了。如果做不到，我的标准也非常简单。有人问我：“哦，如果拿不到Medicare for All，你会投什么票？”我说，标准很简单：用公共资金给更多人提供医疗服务，并削弱企业医保公司的权力。只要满足这三点，我就支持，我就会投票。
 
-**Guest**: Flat on the subway seats and I, you know, shake her a little bit. She didn't remember me. Didn't know who I was. She was alive and breathing and everything. She just um passed out.
+<details><summary>Original English</summary>
 
-So, I go have my dinner. I come home and I pull my residency application cuz at the end of the day, she became a referendum on my entire clinical career. Like, she was the kind of patient I wanted to take care of. And the thing that I hate most about that experience is that that resident was right. And our system is not built to take care of those kinds of patients. And if it was a just system, it would be. And it's almost like she...
+All of that articulates better Medicare for more people. What I'm articulating is great Medicare for everyone. And if we can do that in one piece of legislation, amazing. If we can't, then my rubric is very, quite simple. People ask me, they're like, oh, well, if you can't get Medicare for All, what would you vote for? I said, the rubric is simple. It gives more people healthcare through public dollars and disempowers corporate health insurers. If it meets those three things, I'm for it. I'm going to vote for it.
 
 </details>
 
-**访谈者**：请把你的意思彻底说透。因为如果回到我们片刻前探讨的关于客观境遇与运气的议题，换一个人看到这个故事，很可能会得出截然不同的结论，他们会说：“是啊，你本来就不可能拯救所有人，对吧？这在某种程度上归咎于她个人的选择。是她自己在酗酒，是她自己主动拒绝去康复中心。政府体制通过你个人的竭尽全力，已经为她做到了体制所能做到的一切，难道不是吗？那家医院在过去整整两周时间里在她身上花费了巨额的医疗费用，全是由纳税人的钱买单的，可她在那个节点依然拒绝接受帮助。”
+### 医疗改革的政治博弈
 
-<details>
-<summary>Original English</summary>
+稍微聊一聊这件事的政治层面吧，我们刚才在政策层面展开了不少。民主党经常犯一个错误，就是以为对方反扑的力度会和政策改变的幅度成正比。ACA最初的想法是Heritage Foundation在1989年想出来的，这你很清楚。那是共和党的主意。然后……
 
-**Interviewer**: say what you mean to that because to go back to what we were saying a little bit ago about circumstance and luck, somebody else might look at the story and say, "Yeah, you can't help everybody, right? This is on some level on her. She's drinking. She chose not to go into rehab. The state did the state through the person of you did everything it possibly could for her, right? That hospital spent a lot of money over those two weeks. taxpayers paid for that and she still didn't want the help in that moment."
+<details><summary>Original English</summary>
 
+I think getting into the politics of this for a minute, right? We, we kind of walked out on the policy side. We make this mistake on the Democratic Party of assuming that their pushback is going to be consummate with a degree of policy change. The ACA was originally hatched as an idea by the Heritage Foundation in 1989, which you well know. It was a Republican idea. And then.
+
 </details>
+
+**[Ezra Klein]**: 这就是个人强制投保的架构。
 
-**嘉宾**：这种陈词滥调确实合乎常规逻辑。但请你想一想，在她一生的坎坷经历中，她与这个所谓的医疗健康体系打过多少次交道，最终得到的却只是完全相同的敷衍剧本？她遭遇过多少次某些地方官僚机构的冷血抛弃与背叛，以至于当我信誓旦旦地告诉她“一切后续救助都已经为你安排妥当”时，她根本不敢对此抱有丝毫信任？
+<details><summary>Original English</summary>
 
-这是一个在初中八年级就不得不辍学的女人；在她幼小童年时期，她就饱受母亲男友的残酷虐待；她早早跌入了严重的酒精依赖深渊。你说的没错，没有任何单一个体能够凭借一己之力拯救世界上的所有人。
+**[Ezra Klein]**: This is the individual mandate structure.
+
+</details>
 
-但在我们身处的世界里，在这个全人类有史以来最富庶、最强大的超级大国中，我们难道不应该期盼拥有健全的社会结构与制度，能够做到两点：第一，在源头上预防发生在像她这样的人身上的种种最悲惨厄运；第二，当他们不慎跌落社会裂痕时，有坚实的社会安全网能够托住他们！
+**[Abdul El-Sayed]**: 个人强制投保，三脚凳。
 
-从理论上讲，医院本来就应当扮演这样的角色。如果你去翻阅医院这一社会机构的发展历史，它诞生之初正承担着这样的托底救济职能。然而，我们却亲手终结了医院的历史使命，不再允许它成为那样的避难所——因为如今我们建立起来的，不过是一台台极其擅长开账单、收医疗费的冷酷“计费机器”（Billing Machines）。
+<details><summary>Original English</summary>
 
-最讽刺的一点在于，顺着那家破旧的卫星医院往下走不远，就是赫赫有名的纽约长老会医院主院区（NewYork-Presbyterian Hospital）。只要你走进顶层的高级豪华病房大楼，那里铺满了奢华的地毯，而你……
+**[Abdul El-Sayed]**: Individual mandate, the three-legged stool.
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**Guest**: Correct. But think how many times do you think she's interacted with the healthare system only to learn the same script? How often has she been let down by some bureaucrat somewhere so that she doesn't really trust when I tell her that this is all lined up for her?
+**[Ezra Klein]**: 后来变成了Romney Care，对。
 
-This is a woman who dropped out of schooling in the eighth grade. She was abused by her mother's boyfriend when she was a kid. She fell into alcohol dependence. And you're right, no one individual can help everybody.
+<details><summary>Original English</summary>
 
-But we want to live in a world in the richest most powerful country in the world where you have structures and institutions that a prevent the worst things that happen to her and B can catch you when you fall into those cracks. And arguably a hospital is supposed to be that. Like you look at the history of the institution of the hospital, it was that place. it was we have stopped it from being coming that or being that place anymore because what we have are billing machines that are very very good at billing. The irony of it is just down from that hospital you have the main New York Presbyterian hospital. You go up to the top pavilion and you've got carpeted rooms, which is...
+**[Ezra Klein]**: That becomes Romney Care, yes.
 
 </details>
+
+**[Abdul El-Sayed]**: 然后它由Massachusetts的一位共和党州长签署通过。接着他们又对Obama政府发起猛烈攻击。
 
-<!-- chunk 4/8 -->
+<details><summary>Original English</summary>
 
-### 医疗体系的本质异化与职业困境
+**[Abdul El-Sayed]**: Then it's passed by a Republican governor in Massachusetts. And then they attacked the hell out of the Obama administration.
+
+</details>
 
-**访客**：这确实是一种观点。但世界上存在着许多技艺极其精湛的钢琴家，他们代表着行业顶尖的才华与卓越。而在我们的医疗体系中，情况却完全不同。医疗的初衷本应是减轻患者的痛苦，但现实中它却异化成了一门极其庞大且以盈利为驱动的暴利产业。它靠向普通大众兜售医疗服务来攫取巨额财富，这也正是导致医疗成本畸高、体系深陷荒诞与扭曲的根源所在。
+**[Ezra Klein]**: 而且那位州长后来竞选总统时，还承诺要废除它。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: That is one view. But there are pianists who are the most talented in the world, embodying excellence. Our healthcare system, however, is no longer about easing people's pain. It has turned into another massive moneymaking industry, extracting huge sums of money from people. That is why costs are excessive, profoundly broken, and fundamentally distorted.
+**[Ezra Klein]**: And that same governor runs for president on a promise to repeal it.
 
 </details>
 
-**访客**：置身于这样的医疗体验中，无论你是前来求医的病患，还是在前线提供照护的医护人员，内心的感受都绝非愉悦。我也曾作为一名患者经历过这一切，而这种痛苦的遭遇成为了一个强烈的象征符号。
+**[Abdul El-Sayed]**: 没错。简直疯了。所以你就直接假设，无论你做什么，都会遭到最大程度的反扑。那么问题就变成了：你怎样才能在正确的方向上获得最大程度的势头？而且我对民主党人经常有的另一个不满是，我们把政策讨论误当成了政治讨论。光告诉人们“我们要解决你的一部分问题”是不够的。我们还以为说“解决你的一部分问题”，他们就只会做出一部分反扑。不对，你告诉人们你要解决他们的一部分问题，结果你会遭到全部的反扑。那你为什么会输掉这场仗？因为你根本没有为你真正想做的事情激发起足够的激情，但你却照样承受了来自整个行业的全部反扑。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Inside this clinical experience, whether you are a patient or a healthcare provider, it does not bring joy. Having been a patient myself, this became a profound symbol of the dysfunction.
+**[Abdul El-Sayed]**: Exactly, right? It's insanity. So just assume that you're going to get maximal pushback for anything. So then the question becomes, how do you get maximal momentum in the right direction? And the problem that I also often have with Democrats is that we mistake policy discussions for political discussions. It's not enough to tell people, we're going to solve some of your problem. It's not enough. And we assume by saying, we're going to solve some of your problem, then they're going to have some of the pushback. No, you tell people you're going to solve some of their problem and you get all the pushback. So how come you lose the fight? Well, because you didn't create that much excitement about actually doing the thing you wanted to do and you got all the pushback from the industry anyway.
 
 </details>
 
-**埃兹拉·克莱恩**：在你真正深入整个医疗卫生系统之前，这个象征符号对你而言到底意味着什么？它是否促使你彻底改变了个人职业的发展方向？你当时心里是否在想，凭借一己之力究竟能为改变这个系统做些什么？因为正如你刚才谈到医院现状时所言，那些描述完全属实，但我很想探寻的是，你当时究竟意识到了什么？
+**[Ezra Klein]**: 我觉得大家总是愿意相信——我不是想完全否定它——反扑的力度是恒定的，所以好像你提什么都无所谓。但我觉得很多在这场战争中伤痕累累的人，对此有不同的看法。我是说，Vermont试过单付人制度。他们几年前就在一个蓝州试过，那还是Bernie Sanders当参议员的州，当时还有一位民主党州长，结果搞得一塌糊涂。之所以一塌糊涂，是因为当人们被告知要花多少钱、要把那笔钱转成税收时，他们就起来反对了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Before you transitioned into the broader healthcare system, what did that symbol mean to you, and did it drive you to pivot your own career? Did you feel there was something specific you could do about it? Because what you said about hospitals is entirely accurate, but I want to understand what clicked for you at that moment.
+**[Ezra Klein]**: I think everybody always wants to believe that, and I don't mean to totally dismiss it, but that you get this kind of constant level of pushback. And so it sort of doesn't matter what you propose. And I think a lot of the people who got really battle scarred here, like have a different view on this. I mean, Vermont tried to do single payer. They tried to do it in a blue state where Bernie Sanders is a senator just a couple of years ago. When they had a Democratic governor, it's a fiasco. And it was a fiasco because when people were told what it was going to cost them and they were going to have to move that to taxes, they rebelled against it.
 
 </details>
 
-**埃兹拉·克莱恩**：当那位患者出现在医院里时，我记得当时有人试图在这个极其棘手的案例中伸出援手。你们当时竭尽全力去提供协助，试图为其构建一整套完善的康复与支持计划。手头可调动的资源虽然十分匮乏，但大家依然倾注心力想要促成改变。但在那个时期，类似的困境实在发生得太频繁了。
+California也试过好几次单付人制度，我们在公投中都见过。我想说的重点其实很简单：很多在这些战争中留下阴影的人学到的一个教训是，人们并没有那么信任政府。所以当政府跑来说：“别担心，我们会拿走你熟悉的东西。你可以相信我们——就是当年搞出healthcare.gov的那帮人——我们这次一定会把它运作得完美无缺。你可以相信我们——就是刚刚让Donald Trump掌管一切、让Doge把整个政府拆得七零八落的那帮人——我们可以管好这件事。别担心。”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: When that patient showed up in the hospital, as I understand it, someone really tried to intervene and help in that situation. You genuinely attempted to assist, organizing a coordinated rehabilitation plan. The resources at hand were scarce, yet you desperately wanted this to work. But back then, during that period, such breakdowns were happening constantly.
+California has tried single payer a bunch of times. We've watched this on ballot initiatives. The, the, the point I'm making on this is simply that I think a lesson a lot of people who have been scarred in these wars have learned is that people don't trust the government that much. And so when the government comes and says, don't worry, we're taking away what you know. You can trust us, the people who brought you healthcare.gov, that we're going to run this next one perfectly. You can trust us, the people who like just had Donald Trump in charge of everything and Doge was, you know, gutting the entire government that we can run this. Don't worry about it.
 
 </details>
 
-### 系统性改革与基层支持的边界
+与此同时，正如你写过的，还会有一大堆医疗行业的利益相关方——可能有医生，肯定有医院——站出来说，这会让乡村医院倒闭之类的。这会变得非常非常难。所以你确实会遇到共和党的反对，但那种“担心整个事情会在自身重压下崩溃，因为人们害怕被拿走太多东西，比如废除私人医疗保险之类的”——那种恐惧不是凭空来的。
+
+<details><summary>Original English</summary>
+
+And meanwhile, as you've sort of written about, you get a bunch of healthcare stakeholders, potentially doctors, definitely hospitals, coming out and saying, you know, this is going to close rural hospitals or whatever it is. It gets really, really hard. So you do get the Republican opposition, but the fear of just seeing the whole thing collapse in on itself because people fear having too much taken away from them, uh, you know, abolishing private health insurance and that kind of thing. Like that comes from somewhere.
+
+</details>
 
-**访客**：是的。那么面对这种局面，人们心中究竟会作何感想？你是选择抽身离开去寻求外部的变革，还是选择留下来成为推动内部改良的一份子？平心而论，这往往取决于不同世代所秉持的理念，难道不是吗？
+**[Abdul El-Sayed]**: 让我反驳一下。我担心的不是共和党的反对，是行业的反对。行业花了巨额资金来反击这一切。他们把钱花在竞选活动上，花在游说上，花在广告上——通过广告散布错误和虚假信息。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Yes. So what do you think? Could you step outside to demand change, or can you remain inside and be part of the change? Honestly, that depends heavily on generational perspectives, doesn't it?
+**[Abdul El-Sayed]**: Let me, let me, let me push back. It's not the Republican opposition I'm worried about. It's the industry opposition. Industry spends huge amounts of money to push back on all of this. They spend it in electioneering, they spend it in lobbying and they spend it on ads, right? Missing disinformation via ads.
 
 </details>
 
-**访客**：我想表达的核心在于，在美国，特别是一位身处底层的非裔女性所面临的现实。回看那个历史时期，人们不禁会深思：我们究竟能为他们做些什么？是在社区中投入大量建设，让当地学校拥有最优质的软硬件，配备充足的助教和专业辅助人员来围绕教师提供支持？还是对有特殊需求的学生和学业受挫的孩子倾注专项扶持资源？
+所以我认为，带着对前辈战士应有的敬意，我们真正需要从那些战争中学到三件事。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Exactly. What I want to emphasize is the experience of someone like a Black woman in America. If you look back at that era, you ask: what could we have built? Building up infrastructure so that schools have the best resources, surrounding teachers with paraprofessionals, and investing heavily in students with special needs or academic struggles?
+So I think there are three things that, that we really need to be learning from those wars, right? With all due respect to the people who fought them before.
 
 </details>
 
-**访客**：我们是否应当为青年学生开辟出升学之外的其他多元成长路径，而不是让他们在两到四年的大学体制中面对挫败与迷茫？比如提供扎实的学徒制、职业技能培训，以及在弱势社区中创造小微企业就业机会？为了帮助她的母亲，改变这个家庭成长与生活的社区环境，这些努力难道不正是当下最迫切需要的吗？
+第一，战争不是在你决定推进医改的那一天才开始的。战争是在你开始考虑医改的那一天就已经开始了，你必须尽早在全国范围内展开广泛的对话。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Or creating alternative pathways for students so they don't simply get lost in a two-to-four-year college track or face failure, offering real apprenticeships and vocational training, and generating opportunities in local small businesses within marginalized communities? All these things are essential to help her mother and transform the community where that family grew up.
+Number one, the war doesn't start the day you decide to do health reform. The war starts the day you start thinking about doing healthcare reform and you have to have a broad national conversation early.
 
 </details>
 
-**访客**：正因如此，我迫切希望解决这些根本痛点，修补我们千疮百孔的社会保障体系，让身处其中的人们能够真正做成他们想做的事。同时，我依然渴望坚守临床一线的人性连接。当一个人陷入孤立无援的绝境、向你倾诉苦痛时，你渴望成为那个真正能够帮上忙的人，这种由衷的冲动极其珍贵。
+第二，要明白他们是如何煽动公共舆论的。要明白你真正面对的是什么，他们是如何试图制造公众反对情绪的。很多倡导这类改革的政客，其实根本没有提前起跑，没有以我们需要的方式去推动，去围绕我们究竟想做什么建立起公众势头和讨论。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: That is why I wanted to address these core issues, repairing our safety-net systems so people can do the work they aspire to do. And I also wanted that direct clinical connection. There is something profoundly valuable about being the person who can genuinely help someone when they are confiding their struggles in you.
+Number two, understand how they gin up public discourse. Understand what you're actually dealing with in the ways that they work to try to manufacture public dissent. Politicians who've championed a lot of these reforms have not actually gotten a running start on them, have not pushed in the way that we need to, to build the public momentum and discussion around what exactly we're trying to do.
 
 </details>
 
-### 八分钟诊疗与保险审查的荒诞闹剧
+政坛里几乎有一种“害怕解释”的心理。不管是谁想出“当你在解释时，你就输了”这句话，都对我们整个政治体系造成了极大的伤害。我更喜欢Bill Clinton的总结。他说，解释就是雄辩。这份工作就是一份解释的工作。
 
-**访客**：然而整个临床系统所面临的残酷现实是什么？所有身处一线的临床医生几乎都会无奈地告诉你：“我只有整整8分钟的看诊时间。” 面对眼前饱受摧残的病患，当对方正掏心掏肺倾诉人生中遭遇的重大创伤时，医生心里却在被迫倒数：“好的，这番话已经占去了1分钟，我只剩下7分钟了。”
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+There's this, almost this fear of explanation in politics. Whoever came up with the statement, when you're explaining you're losing, has done a deep disservice to our whole political system. I prefer Bill Clinton's summary. He said, explanation is eloquence. This job is an explanation job.
 
-**Guest**: But what is the systemic problem facing clinicians? They tell you: "I only have eight minutes. Eight minutes." A patient pours out their heart in that moment, and the clinician is thinking: "Okay, that took one minute. Now I have seven minutes left."
+</details>
+
+**[Ezra Klein]**: 虽然他在医疗改革上确实搞砸了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Although he really failed at that on healthcare.
 
 </details>
 
-**访客**：医生面对的是堆积如山的繁杂病症，一个患者身上往往纠缠着六七种复杂的健康困境。而此时的患者往往极度沮丧和绝望，他们会忍不住控诉：“大夫，我刚刚向你倾诉了我整个人生中遭遇的最沉重打击与苦痛，你却根本没有办法真正拯救我。”
+**[Abdul El-Sayed]**: 说到医疗改革，那同样不是他竞选时主打的议题。当时的情况是“我们上台了，来搞医改吧”，而不是“我们来展开一场关于医疗的全国大对话，围绕这件事的政治建立起势头，并且心里清楚他们一定会铺天盖地地投放错误和虚假信息广告”。我是说，你记得那个Harry and Louise的广告吧。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: You are dealing with multiple complicated clinical issues, often six or seven overlapping problems. Meanwhile, the patient feels deeply defeated because they say: "I just shared the biggest crisis and pain of my life, and you cannot truly fix it or help me."
+**[Abdul El-Sayed]**: When it comes to healthcare, but also again, it wasn't the thing he was running on. It was like, we got here, let's do healthcare, rather than let's have a big national conversation about healthcare and build a head of steam around the politics of this, knowing full well that they are going to hit with a whole bunch of missing disinformation ads. I mean, you know, the Harry and Louise ad.
 
 </details>
 
-**访客**：更令人窒息的是后续流程。诊疗结束后，医生必须坐在电脑前，为了微薄的服务报销向商业保险公司提交详尽记录。而保险公司往往会冷酷地驳回：“等一下，你的病历记录格式不规范。重新修改这个字眼，否则我们不会为你与患者沟通的那几分钟支付一分钱。” 这种繁琐冷血的官僚拉扯，彻底击碎了医疗应有的人文关怀。
+**[Speaker 3]**: “在总统的计划里找到更多你喜欢的内容了吗？”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: And on top of that, you are forced to submit detailed notes for terrible reimbursement rates and fight with the insurance companies. They say: "Wait a second, your note wasn't coded correctly. Change this specific phrasing in your note so you get reimbursed for the minutes spent with this patient." The entire arrangement is profoundly broken.
+**[Speaker 3]**: Find more you like in the president's plan?
 
 </details>
 
-### 媒体反思与单一人保模式的现实拷问
+**[Speaker 4]**: 嗯。
+
+<details><summary>Original English</summary>
+
+**[Speaker 4]**: Yeah.
+
+</details>
 
-**访客**：然而，这一整套畸形运转的机制，却构成了某些既得利益集团源源不断的提款机。这一切不仅在控制着公众，甚至像《纽约时报》这样的主流舆论阵地，也一直在连篇累牍地对这类事件进行报道。无论是在过往的各轮选战还是当下的公共议程中，大众都迫切渴望了解这背后的深层真相。
+**[Speaker 3]**: “然后呢？”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Yet this whole machine generates massive revenues for a handful of players who run the system. Even in outlets like The New York Times, we have repeatedly seen stories tracking this reality during election cycles and public debates, because people are desperate to understand what really happened.
+**[Speaker 3]**: And?
 
 </details>
 
-**访客**：作为长年深耕医疗报道、对这一系统有着深刻洞察的专业人士，你深知这套医疗体制在过去数十年间积累的顽疾究竟是如何一步步暴露出来的。而在涉及“全民医保”（Medicare for All）的宏大讨论中，政客们往往夸夸其谈，拿出一套看似自洽的政策说辞，试图说服大众：“只要先做这个，再推行那个，就能迎刃而解。” 他们把普通人全盘当成了购买服务的个体客户。
+**[Speaker 4]**: “嗯，它就是没有我们想要的选择。你看这个。政府先挑好医保计划，然后我们只能从他们的清单里选。这就是我们得到的选择。”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: As someone with a fundamental understanding of healthcare through years of coverage, you've seen how this was laid bare. But when politicians debate Medicare for All, they present polished arguments claiming that if you do this and then that, everything falls into place, treating you entirely as an individual consumer.
+**[Speaker 4]**: Well, it just doesn't have the choice we want. Look at this. The government picks health plans, then we have to pick a plan from their list. That's the choice we get.
 
 </details>
 
-**埃兹拉·克莱恩**：但请仔细想一想，在当前的美国体制下，医疗体系中所有的资金流转与账单交易究竟是因何而生的？医疗机构、大型医院之所以能攫取巨额收益，恰恰是因为它们提供了具体的医疗服务并为此发起庞大的资金结算；医疗器械制造商、跨国制药企业之所以大发横财，也是因为它们在临床诊治中开出药品并使用高精尖耗材。
+**[Speaker 3]**: “但如果我们不喜欢他们的选择怎么办？”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: But think about it: today, all financial transactions in healthcare exist because services are delivered. Hospitals and medical centers make money precisely because they bill for provided care; medical device suppliers and pharmaceutical corporations reap fortunes when drugs and devices are prescribed in clinical contexts.
+**[Speaker 3]**: But what if we don't like their choices?
 
 </details>
 
-**埃兹拉·克莱恩**：正因如此，在这个庞大的利益博弈局中，根本没有任何一个商业实体会发自内心地去关照病患全生命周期的健康福祉。人类追求身心健康的理想无可厚非，但如果你所处的整个体系在制度设计上就注定要从病患身上榨取利润，那么患者注定会成为层层盘剥中最痛苦的牺牲品。
+**[Abdul El-Sayed]**: 对，那就是这类广告的经典之作，由什么来着，Partnership for America's Healthcare Future还是哪个什么机构或医保选择组织推出的。那就是他们的套路。我们看到的很多Obama时期那些所谓的“草根”市民大会，背后都是有人出钱雇的。你必须在和他们一样的注意力空间里去思考问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Therefore, none of these corporate players have a real, structural incentive to safeguard your long-term wellness. A human desire for health is natural, but if you construct a system designed around maximizing financial extractions at every level, the patient inevitably absorbs the deepest suffering.
+**[Abdul El-Sayed]**: Right, that was a classic of the genre brought to you by, what is it? Partnership for America's Healthcare Future, whatever the one, uh, I think it was a organization for institution or healthcare choices, whatever it was, right? That's what they do. A lot of those astroturfed Obama era town halls that we saw, there were people paying for that stuff, right? And you've got to be thinking in this same attentional space as they're going to be thinking.
 
 </details>
 
-### 雇主医保的隐性负担与分摊机制
+然后第三点，我觉得当下的政治基础设施已经变了。过去我们谈论医疗改革时，通常是在谈论如何为低收入群体提供医疗服务。今天不是了，今天谈的是如何为中等收入群体提供医疗服务。我觉得发生的事情是，这个行业已经变得如此贪婪，以至于我们展开这场对话的地板已经移位了这么多，我们需要有勇气说出来：事实上，当下这个时刻需要那种程度的变革。
 
-**埃兹拉·克莱恩**：让我们把视角拉回到极为具体切身的日常经历上来。以个人购买或雇主代缴的医疗保险为例：在现实中，员工通常每两周或每月从工资单中扣除一笔费用。作为纽约时报等机构的受雇员工，你的每张薪资单上，首先被联邦政府扣除的是 FICA（联邦保险贡献法税），山姆大叔总是在第一时间收走属于他的税款。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+And then number three, I think the infrastructure, like the, the political infrastructure of this moment has changed. In the past, when we talked about health reform, it usually was a conversation about how you provide healthcare for lower income people. Today, it's not that. It's how do you provide healthcare for the median? And I think what's happened is that the industry has gotten so greedy that the floor underneath which we are having this conversation has so far shifted that we need to have the courage to be able to say, actually, this moment requires that kind of change.
 
-**Ezra Klein**: Let's ground this in our concrete personal experience with health insurance. You pay a premium every two or four weeks. If you are an employee at a company like The New York Times, the first chunk taken out of your paycheck is FICA taxes by the federal government—Uncle Sam gets his take first.
+</details>
+
+而且，我们进行这场辩论的战术也完全变了。行业靠投放30秒广告来砸场子的力量，已经不像以前那么强大了。所以我认为他们正在迅速失去力量，我们真的有可能在2029年把这件事做成。这就是我想做的。但我对此感到兴奋的部分原因在于——我知道如果我当选，我只是美国参议院里的一名参议员——但我的工作之一，是成为自1969年以来美国参议院第一位民主党医生，一个专门写书讲怎么做成这件事的人，并在我们正在选举下一任总统的这个空间里，推动这场对话。
+
+<details><summary>Original English</summary>
+
+Also, the tactics on which we are going to have this debate have changed entirely too. The power of the industry to drop in with 30 second ads, that's just not as powerful as it used to be anymore. And so I think they are losing power quickly and we really could actually get this done in 2029. That's what I'd like to do. But part of the reason I'm excited about this, I know I'm going to be one US senator if I get elected. Part of my job though, is to be the first Democratic doctor in the US Senate since 1969, who wrote the book on doing this and to be moving that conversation in the space in which we are now electing the next president.
 
 </details>
 
-**埃兹拉·克莱恩**：随后便是医保扣款。为了你和家人的医疗覆盖，纽约时报承担了一部分保费，你个人也要在工资中分摊一部分。除此之外，你还必须面对高额的免赔额（Deductible）。你可以把免赔额理解为你享受医疗服务前必须自掏腰包的巨额硬性支出。不仅如此，后续还有就诊自付额（Copay）和定点医疗网络（In-Network）的严苛限制。
+### 针对身份与名字的攻击
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 如果几年前有人告诉我，Abdul El-Sayed会在2026年赢得Michigan参议院民主党初选，人们会围绕他争论什么？我关注这个人有一段时间了。我想的是，他们会叫他共产主义者、社会主义者。
 
-**Ezra Klein**: Next is the insurance contribution for you and your family. The New York Times pays a share, and you pay a share. Then comes the deductible—which is money you must pay out of pocket before coverage kicks in. After that, you still face copays and must navigate whether care is inside the approved provider network.
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: So if you had told me a couple of years ago, Abdul Saad is going to win the Democratic primary for Michigan Senate in 2026, what, what are people going to be debating around him? Like this, I've watched this guy for a while. This is, they're going to call him a communist, a socialist.
+
 </details>
 
-**埃兹拉·克莱恩**：商业保险公司为了控制支出、避免承担高额赔付，会设置极其繁琐的理赔门槛；而另一端的医疗提供者为了摊薄成本，不得不压缩每次面诊的时间，导致留给患者的诊疗时长越来越短。面对这种僵局，许多人寄希望于“全民医保”，认为只要由联邦政府作为单一买单人（Single Payer），消灭商业保险公司的利润动机，就能彻底解决这套在65岁以上老人群体中行之有效的模式在全年龄段推行时的财政与政治难题。
+**[Abdul El-Sayed]**: 就像你说的那样，亲爱的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Insurers have an incentive to limit care to minimize payouts, while healthcare providers are squeezed on time, leaving you with shorter visits. Some argue that moving to Medicare for All—creating a single federal payer like the system for those 65 and older—would eliminate profit-driven transaction overhead and solve the fiscal-political dilemma.
+**[Abdul El-Sayed]**: As are your sweetheart.
 
 </details>
+
+**[Ezra Klein]**: 全民医保（Medicare for All）。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Medicare for All.
 
-### 市场竞争的失灵与道德选择的悖论
+</details>
 
-**埃兹拉·克莱恩**：在这里，我愿意扮演一下“恶魔代言人”（Devil's Advocate）。有人常常指责美国医疗保障体系的根本弊端在于市场利益驱动，指责逐利资本是万恶之源。但请仔细想想：在食品工业、餐饮零售等诸多其他行业中，企业同样以盈利为核心动机，市场竞争却能够有效提供丰富多样的产品与相对低廉的价格，并没有演变成全面崩溃的灾难。
+**[Abdul El-Sayed]**: 你确实知道我的名字。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Well, let me play devil's advocate here. Many argue that the fundamental flaw in the American healthcare system is profit—that players care only about profit, not you. But in many other sectors like food and retail, businesses pursue profit, yet market incentives generate affordable, high-quality goods. Why doesn't that happen here?
+**[Abdul El-Sayed]**: You do know my name.
 
 </details>
 
-**埃兹拉·克莱恩**：美国拥有极其庞大的医疗消费产业和繁复的监管体系，保险公司的监管力度看似无孔不入。按照常规市场规律，竞争本该促使服务价格持续下降，然而现实中医疗价格不仅没有下降，反而一路失控狂飙。大家都在探寻背后的成因，究竟是什么导致了市场机制在医疗领域的全面失灵？
+**[Ezra Klein]**: 我确实知道你的名字。但有意思的是，Washington Post做了一项分析，研究右翼围绕你在社交媒体上的帖子。在初选期间，大部分帖子担心的是你是共产主义者和社会主义者。但自从你赢了初选之后，帖子内容就变成了关于你是穆斯林、关于你的名字、说你是什么想强行推行Sharia法的伊斯兰圣战分子。这是一个急剧的转变，从针对你的意识形态，转向针对你是谁——一种真正的把你“他者化”的企图。我们就从这里开始聊吧。你怎么看这件事？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: We have an incredible oversight and insurance infrastructure in America. One would expect market dynamics to drive prices down, but that never happened. Why did market incentives fail so completely in this space?
+**[Ezra Klein]**: I do know your name. But what's interesting, the Washington Post did an analysis of social posts on the right around you. And in the primary, they worry about you being a communist and socialist, the bulk of them. And since you won the primary, they're about you being Muslim, about your name, about you being, you know, you're getting called an Islamic jihadist who wants to impose Sharia law. And it was a sharp change, right? The one from being about your ideology to, to who you are, right? A real effort to otherize you. Let's start here. What have you made of it?
 
 </details>
 
-**访客**：这种反差正是我想向大众彻底讲透的核心所在。当我去购买一台电脑或一件衣服时，我有充分的自主选择权，买与不买全凭自愿。但当我的孩子突发重病、命悬一线时，我们面临的是争分夺秒的急诊抢救，那一刻我根本无法转身离开，更不可能在不同医院之间货比三家去进行所谓的“比价消费”。
+**[Abdul El-Sayed]**: 我老早就预见到了。事实上，我就是押注在这一点上的。我知道我赢的那一天，Donald Trump、JD Vance和Mike Rogers嘴里整天都会念叨我的名字，每天如此。而且我敢打赌，外面肯定有共和党顾问在说：“闭嘴，别再提他的名字了。别再说他的名字了，停下来。”但他们控制不住自己。因为我很不想这么说，他们已经信了NewsNation还是Newsmax或者鬼知道是什么玩意儿，还有Fox News灌输给他们的那种“酸黄瓜脑”式的政治版本——那些媒体告诉他们所有人都同意他们，而其实大多数人根本不同意。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: That is the crucial distinction I want people to understand. When I want to buy a computer or a jacket, I can decide whether to spend the money. But when my child is sick and we are in urgent need of immediate clinical care, I cannot simply walk away or shop around for a cheaper price.
+**[Abdul El-Sayed]**: I saw it coming a mile away. In fact, I'm betting on it. I knew the day that I won, you were going to hear my name in the mouth of Donald Trump and JD Vance and Mike Rogers all day, every day. And I know, I bet you there are Republican consultants out there being like, shut up about his name. Stop talking about his name, stop. But they can't help themselves. Because I hate to say it, like, they've bought into the sort of pickle brain version of politics brought to them by News Nation or Newsmax or whatever the hell that is, uh, and Fox News that tells them that everybody agrees with them and most people don't.
 
 </details>
 
-**访客**：在那种生死攸关的绝境中，患者和家属没有任何讨价还价的筹码，医院开出多高昂的账单你都只能被动接受。在生活中的其他商业领域，逐利动机或许能在某种程度上驱动效率提升并满足公众的正常消费需求，但在救死扶伤的医疗领域，强行套用市场机制只会催生毫无道德底线的巧取豪夺。
+这就是他们不明白的地方。人是善良的。我一辈子都叫Abdul。大多数人都把我的名字当成一种邀请：“你是谁？你是个什么样的人？”那是出于好奇：“我从没见过像你这样的人。我想跟你聊聊。你想做什么？你来这儿是干嘛的？你在乎什么？”人是善良的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: You are forced to pay whatever price is demanded, because profit in healthcare operates on entirely different dynamics than standard goods. In other areas of life, profit motives may align with consumer preferences. But in healthcare, exploiting desperation for profit is a fundamental structural failure.
+This is what they don't understand. People are good. You know, I've been Abdul my whole life. And most people take my name as an invitation. Who are you and what are you about? It's curious. I've never met somebody like you. I want to have a conversation. What do, what do you want to do? What are you doing here? What are you about, right? People are good.
 
 </details>
 
-**访客**：没有人会在身心健康时主动渴望接受医疗手术，大家真正渴望的是拥有健康的体魄。一旦灾难降临，患者必须倾尽所有去获取救治资源。正因如此，我们才更加依赖强有力的公共规则去约束市场的贪婪，防止医疗机构在人们最脆弱无助的关头肆意敲诈、漫天要价。
+所以所有在旁边看着的人，看着屋里的恶霸因为我的名字来找我麻烦，然后看着我以牙还牙，他们就会想：“我从他身上了解到了什么？第一，他们讨厌他只是因为他不一样，这不公平。第二，他不害怕。第三，他在说什么？等等，把钱赶出政治、让钱进我的口袋、Medicare for All？我挺喜欢的。他做过什么？哦，他是一名医生，他写过一本关于如何让人们看上病的书，重建了Detroit Health Department，给孩子们配了眼镜，挑战了污染企业，消除了医疗债务。他看起来没那么糟啊。他们为什么这么恨他？”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Nobody wants medical treatments for fun; what people want is health. When catastrophe strikes, patients will do whatever it takes to secure care. That is why we must rely on public guardrails to impose market discipline and prevent catastrophic price gouging when people are in desperate need.
+So all of the other people watching, the bully in the room, go after me because of my name and then watching me give as good as I get, they're like, what am I learning about him? Number one, they hate him because he's just different and that's not fair. And number two, he's not afraid. And number three, what's he talking about? Wait, money out of politics, money in my pocket, Medicare for All? I kind of like that. And what has he done? Oh, he's, he's a doctor, he wrote a book on giving people healthcare, rebuilt that Detroit Health Department, put glasses on kids, took on corporate polluters, eliminated medical debt. He doesn't seem that bad. Why do they hate him so much?
 
 </details>
 
-**访客**：医疗保险的底层逻辑本应与房屋火灾保险类似：在日常生活中，你按期缴纳保费，防范的是小概率的毁灭性灾难；一旦房屋不幸遭遇大火，保险应当提供坚不可摧的安全底线，而不是在火光冲天的危难时刻，任由营利机构对灾民进行无休止的敲骨吸髓。
+所以我一直坐在前排，亲眼看着事情是怎么发展的。最后的结果是，他们所有的攻击都会凝结成一种非常丑陋、恶心的东西。而我们大多数人，都会在聊你我刚才谈论的那些事：嘿，你加得起油吗？你买得起菜吗？你付得起房租或房贷吗？你敢不敢看病而不必太害怕事后寄来的账单？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Insurance in its true sense is like home insurance against fire: you pay premiums knowing that if your house catches fire, you are protected from ruin. It should never be an exploitative financial trap sprung on people in their darkest hour of crisis.
+And so I've always had a front row seat to seeing how this, this works out. And so what happens is all of their attacks are going to congeal into this like very hideous, ugly kind of thing. And most of us are going to be having a conversation about exactly what you and I talked about. Hey, uh, can you forge your gas? Can you order your groceries? Can you pay your rent or afford a mortgage? Can you see a doctor without being so afraid of the bill that comes afterwards?
 
 </details>
+
+因为那才是我想谈论的。那才是我专注的。不是我的名字在推高你的油价。是Donald Trump。
 
-<!-- chunk 5/8 -->
+<details><summary>Original English</summary>
 
-### 医疗保险的本质与市场困境
+Because that's what I'm trying to talk about. That's what I'm focused on. My name, not raising your gas prices. Donald Trump is.
+
+</details>
 
-**Speaker A**：归根结底，绝不能单靠市场化的医疗保险。因为事实就是如此残酷，不是吗？无论如何，我们所有人在人生的某个阶段都需要医生的帮助与治疗。有些人的健康状况甚至面临更严峻的考验。根本难点在于必须从顶层统筹资金，随之而来的关键问题是：究竟需要筹集多少资金，以及如何筹集？这正是症结所在。
+**[Ezra Klein]**: 我们现在正处于右翼的一个时刻——我想说这是我自9/11刚发生之后见过的最糟糕的时刻——“伊斯兰恐惧症”的程度已经有点失控，演变成了一个非常严重的问题。我们看到女众议员Nancy Mace说，每一个在美国担任公职的穆斯林都是特洛伊木马。众议员Andy Ogles说，穆斯林不属于美国社会，多元主义是个谎言。众议员Chip Roy写道，伊斯兰教与西方文明不相容。我觉得这句太疯狂了，他说：“尽管9/11袭击非常可怕，但我们必须认识到，此时此刻在整个美国，一场更具侵略性的战争正在向我们发动。”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Never rely purely on market insurance, because, yes, it is what it is, isn't it? At the end of the day, all of us need medical care and help from doctors. Some face far more severe health challenges. The problem is that money must be collected and raised from above, which raises the essential questions: how much and how? And right there lies the fundamental problem.
+**[Ezra Klein]**: We are in a moment on the right that it's, I'd say worse than I've seen it since immediately post 9/11, where just the level of Islamophobia has sort of escaped containment and become something really big. We've seen Congresswoman Nancy May say that every single Muslim holding up public office in America is a Trojan horse. Congressman Andy Ogles saying Muslims don't belong in American society, pluralism is a lie. Congressman Chip Roy wrote that Islam is incompatible with Western civilization. This was, I thought, crazy. He said, recognizing that as horrific as the attacks on 9/11 were, a much more aggressive war is being waged against us right now throughout America.
 
 </details>
 
-**Speaker A**：所谓完全依赖私营医疗保险的设想根本行不通。因为众所周知，人总是会生病，然后康复，但这种高免赔额和自付额并不是真正为你着想的保障，反倒成了掏空你钱包的枷锁。这就是当下的医疗保健体系。我绝不为此辩护。他们不断收钱、搜刮资金，把沉重的开销转嫁到我们头上。
+这真的非常、非常恶毒。News Nation和Fox News上到处都是。我想这是个“为什么是现在”的问题。比如9/11之后，你还能看出是什么导致了那种恶毒。但这种说法现在又作为某种核心叙事重新出现，而且现在还和大替代理论之类的想法挂钩，和很多关于欧洲的说法挂钩。你觉得这是为什么？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: The idea of purely private health insurance is useless. Because you know you get sick, and then you recover, but these high deductibles are not meant for you; they just empty your pocket, and that is our health care. I will never defend it. They take money, take more money, and shift the cost burden back onto us.
+It's really, really vicious. It's all over News Nation, Fox News. Why, I guess it's a why now question, right? Like 9/11, you sort of see what led to the kind of viciousness of that. But the sort of reemergence of this as a kind of master narrative, it's now hooked like great replacement theory kind of ideas. It's hooked to a lot of ideas about Europe. Why do you think that is?
 
 </details>
 
-**Speaker B**：但在自由市场上，难道你不需要更多的选择吗？销售和市场机制正是我所擅长并理解的领域。
+**[Abdul El-Sayed]**: 因为没那么管用了。这就像你按一个按钮，就会得到某个特定结果。然后按钮开始卡住了，得不到同样的结果了。那你会怎么办？你会更用力地按。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: But on the market, don't you want options? Do you want more choices? That kind of marketing and selling is what I understand.
+**[Abdul El-Sayed]**: It's not working as well. I mean, it's like, you know, you, you, you push a button and you get a particular outcome. And then the button starts to stick and you don't get the same outcome. So what do you do? You push it harder.
 
 </details>
 
-**Speaker A**：但私营健康保险行业实际上根本没有达成改善健康的目标。它们什么实质性的医疗都没提供，只是在充当收费通道和报销中介。而我们作为投保人却一直在为它们买单，饱受经济负担的折磨。因此，当我谈及“全民联邦医疗保险”（Medicare for All）时，我所主张的是一场彻底的医疗服务供给体系改革，而不仅仅是支付手段的修补。
+所以我认为，这是整个MAGA运动的最后喘息。你面对的是一个正在老去的、想当君主的人，他对公共话语的控制力正在减弱。他身边很多人显然都把自己的命运绑在了他身上。现在他们在琢磨：我们该怎么办？他们发现自己没有他那么有魅力。当他们去攻击他试图攻击的同一批敌人时，他们做不到像他那样有魄力、那么会作秀。于是表现出来就更丑陋、更恶心。而这类运动通常就是这样逐渐消亡的，因为人们看着他们会觉得，对，这真的很丑陋。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: But the health insurance industry truly serves no real purpose in delivering care. They produce nothing. They just handle claims and billing. And we pay them as our obligation, enduring endless financial suffering. That is why, when I talk about Medicare for All, what I mean is a genuine reform of the healthcare delivery system and services, not merely insurance reform.
+So, you know, I, I think that this is the last gasp of a whole MAGA movement. And you have an aging wannabe monarch whose grip on public discourse is starting to fade. A lot of the folks around him have so clearly tied their horse to his. And now they're trying to figure out, what do we do? So they found out that they're not as charismatic as he is. When they go after the same enemies he tries to go after, they can't do it with the same verve and showmanship that he does. And so it comes out as uglier and more hideous. And that tends to be how these movements fizzle out because people look at them and be like, yeah, that's really ugly.
 
 </details>
 
----
+还有一种做法，就是试图磨平你复杂身份的棱角，尤其是当你踏入政界的时候。我大概有全国最被政治化的胡子。但我从19岁起就留胡子了。我总跟别人说，你看，如果我刮了胡子，我就看起来像19岁。但我也不会假装自己能变成另一个不是我的人。人们会说，你可以改名字嘛，就好像……
 
-### 价格约束、行政简化与创新成本
+<details><summary>Original English</summary>
 
-**Speaker B**：但这种看法并不准确。请听我说，市场能够对服务提供方施加纪律约束。按你的意思，难道只要推行全民医保，我们就能解决一切？
+And there's this sort of effort to sand off the edges of your complex identity, especially when you walk into politics. You know, I mean, I probably have the most politicized beard in the country. But I have a beard since I was 19. I always tell people like, look, if I, if I shaved my beard, I'd look like I'm 19. But also I'm not going to pretend like somehow I can be anybody I'm not, right? People are like, well, you, you could change your name, you're just like, it's some.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Ezra Klein]**: 现在改可能有点晚了。
 
-**Speaker B**: But that is not true. Listen to me. Disciplining providers and other players matters. In your view, is that what you are saying? You want to say that, but what I intended to address is whether you care about the fact that under Medicare, we can achieve substantial cost control.
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: It might be late for that.
+
 </details>
 
-**Speaker A**：全面推行全民医保的核心，在于它能带来前所未有的行政精简与大幅降价（price reduction）。更重要的是，它能对医疗服务和诊疗流程确立统一的标准规范。然而，很多供应商却竭力抗拒这种改变。例如在药品供应上，像礼来（Eli Lilly）等药企在其他国家的定价都远低于美国，因为那些国家的政府通过集中谈判达成了价格妥协，而药企却总拿“这会扼杀创新”来当借口。
+**[Abdul El-Sayed]**: 是啊。但我就会说，不，我从幼儿园起就叫Abdul了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: What it does most significantly, beyond administrative streamlining, is massive price reduction. In addition, it establishes standard practices across all medical services. But as I explain, this changes how providers operate. For instance, whether under Medicare for All or externally, what a hospital or pharmaceutical company like Eli Lilly can charge is much lower in other countries. Those governments negotiate compromises on drug prices, while companies claim this damages innovation.
+**[Abdul El-Sayed]**: Yeah. But I'm like, no, I've been Abdul since I was in kindergarten, you know, and.
 
 </details>
+
+<!-- chunk 4/4 -->
 
-**Speaker B**：医药企业经常宣扬所谓“全世界都在免费搭便车享受美国研发成果”的理论，声称正因为美国人为昂贵药物买了单，新药研发才得以维持。但真正的关键在于上游供应链和研发源头。
+**[Abdul El-Sayed]**: 我想做的一部分事情不只是——意义何在？我觉得有时候在我们的政治体系里，只要进了竞技场我们就会给人颁奖。但问题不在于你是不是在竞技场里，问题在于你在竞技场里做什么？归根结底，人们会看着你说：你到底相信什么？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: There is this theory that the rest of the world free-rides on American innovation, claiming that because Americans pay full price for drugs, new treatments get developed. But looking closely at the real suppliers and the whole setup: whenever we need healthcare, we want certainty and guaranteed care. Yet the current system fails to give people transparent pricing or minimum cost guarantees.
+**[Abdul El-Sayed]**: Part of what I want to do is not just like, what's the point? I think sometimes in our political system, we give prizes to having gotten into the arena. But the question is not, are you in the arena? The question is, what are you doing in the arena? At the end of the day, people are looking at you and saying, what do you really believe?
 
 </details>
 
-**Speaker A**：现实是，最关键的基础研发和风险攻关，从一开始就是由政府通过美国国立卫生研究院（NIH）等公共财政资助的！每一个医生开出的关键药品，其底层科学研究都少不了 NIH 的经费支持。这是不容置疑的事实。随后，跨国制药企业接手过去，利用公开资助的成果牟取暴利。它们甚至辩称风险都在自己身上，以此正当化高昂的专利定价。
+我们党普遍有这个问题。我们告诉别人我们会为之战斗。但接着还有第二个问题：我怎么知道你真的会为之战斗？这就像是政治上的道德风险测试。你说你要做某件事，但我怎么知道你真的会去做？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: The reality of the system is that, first and foremost, the highest-risk basic research is subsidized by the government through institutions like the NIH. We both know this. The entire early-stage research process was funded by the NIH. Therefore, this is number one: the critical molecular entities in drugs prescribed by doctors trace back to public science. Then private corporations take over for massive profitability, arguing that because some trials fail, they must reap huge profits from the public.
+There's this problem we have in the party generally. It's like, we tell people we're going to fight for. And then there's this secondary question of how do I know you're going to fight for it? It's like the, the political moral hazard test. You say you're going to do a thing. How do I know you're going to do it?
 
 </details>
 
----
+在某种程度上，作为民主党人，这正是我们一直失败的地方。你说你要做某件事，但我不知道你是不是真的会去做。我觉得对我们来说很重要的是，当你立下一个立场，你就要脚踏实地、坚定地站在那里，不管发生什么。所以如果我能帮助我们党认识到，你不必只是逆来顺受；实际上，这些人可以在他们自己的游戏里被打败，而且他们说的一切都很荒谬——我希望我们能从中学到点什么。
 
-### 公共保障的底线与“Costco 模式”隐喻
+<details><summary>Original English</summary>
 
-**Speaker B**：这就带来两个核心层面的思考：一方面你完全可以坚定支持全民医保；但另一方面，我们对制药业的公共政策底线究竟应该设在哪里？有人在讨论全民医保时把它比作一家向所有人开放的 Costco：“全民享受 Costco，但不再允许有 Trader Joe's、Walmart 或 Target。”
+And at some point, as Democrats, that's where we've been failing. You say you're going to do a thing, but I don't know you're really going to do it. And I think it's important for us when, when, when you, you lay down a marker, you stand 10 toes down on the marker. Come what may. So if I can help our party sort of recognize, you don't have to just take it. That actually, these people can be beat at their own game and everything they're saying is ridiculous. I, I hope we can learn something.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+我们就停在这里说说吧。J D Vance简直是个行走的伪君子。他老讲他那位已故的——愿他安息——外公。我就觉得，你为了论证美国应该是什么样子，竟然不得不编造一个过去你外公的漫画式形象，而且在这个美国里，你自己和你自己的选择都不会被包括进去。这是什么荒谬的逻辑？简直太荒谬——
 
-**Speaker B**: That leads to two thoughts. In my view, you can be an ardent champion of Medicare for All, but the question arises: what should the policy be toward the pharmaceutical industry? In some versions of the Medicare for All debate, as mentioned earlier, it's described like: everyone gets Costco, but it's Costco for everyone. No Trader Joe's, no Walmart, no Target, right? You can only have what Costco carries.
+<details><summary>Original English</summary>
 
+I mean, let's stop here. J D Vance is a walking hypocrisy. You know, like this whole little bit he has about his long past, may he rest in peace, Papa. I'm like, so you had to invent a caricature of your grandfather from the past to make an argument about what America should be in which you yourself and your own choices wouldn't be included. What kind of ridiculousness is that? It's just such a ridiculous-
+
 </details>
 
-**Speaker A**：在加拿大等很多国家，在全民公共保障之上同样存在补充体系。问题在于，你认为全民医保应该设定的是一个不允许逾越的“上限”（upper limit），还是一个确保人人平等的“底线”（lower limit）？这就像公立学校系统一样：无论你身处何地，只要纳税，公共教育就为你提供坚实保障。全民医保应当是一项全民托底的权利保证。
+**[Ezra Klein]**: 你说“他自己的选择”是什么意思？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Look at countries like Canada, where there are additions to the public system. The question is: do you think of it as an upper limit, or do you view it as a solid lower limit, a foundational floor? It's just like public schools. Wherever you live, public education is guaranteed for you. Medicare for All is a guarantee of basic coverage for everyone.
+**[Ezra Klein]**: What do you mean in his own choices?
 
 </details>
 
-**Speaker B**：现行系统的最大弊端在于扭曲了医疗机构的定价与报销。比如妇产科医生的报销，商业保险给予的支付往往高得多，而政府医疗补助（Medicaid）的报销费率却只有商业保险的一半甚至更低。这导致大量诊所拒收 Medicaid 患者，加剧了医疗资源挤兑和不平等。
+**[Abdul El-Sayed]**: 他自己的家庭选择。这就是问题所在：我相信我的父母和我的岳父母——他们都是来自印度的移民——和我一样、和你一样、和他一样，都是美国人。但他显然不这么认为。这就迫使他面对一系列非常古怪的问题。我敢肯定他在自己脑子里也得想办法绕过去。归根结底，还是那句话，皇帝没穿衣服。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: But another crucial aspect of the Medicare debate is healthcare delivery itself. People in our current system face severe distortions in medical practice. For example, for an OB-GYN, reimbursement from private insurance is far higher because commercial plans agree on higher rate packages, while Medicaid reimbursement is roughly half of private insurance. This creates huge problems for patients on Medicaid, limiting access and straining providers.
+**[Abdul El-Sayed]**: His own family choices, right? I mean, this is the thing about is like, I believe that my parents and my in-laws, who are immigrants from India, are as American as I am, or you are, or he is. He clearly doesn't. Which forces a very odd set of questions. I'm sure he has to sort of navigate in his own mind. And at the end of the day, again, the emperor has no clothes.
 
 </details>
+
+### 美国对以色列与巴勒斯坦的政策
 
----
+**[Ezra Klein]**: 我先把J D Vance——副总统——放一边。那是一个很丰富的心理世界，容易让人迷失在里面。今年真正撕开你们初选局面的一个议题是以色列和Gaza。所以我想先问一个非常开放的问题：在你看来，美国对以色列、对巴勒斯坦人应该持什么立场？
 
-### 渐进路径与一蹴而就的现实考量
+<details><summary>Original English</summary>
 
-**Speaker A**：这正是症结所在。医疗不应沦为按支付能力划分等级的特权。当年的“罗姆尼医保”（Romneycare）虽然是一套包含个人强制投保和私营保险市场的妥协方案，但它至少推动了覆盖面的扩展。而现在很多人所期待的全民医保，究竟是一步到位实现大一统，还是分阶段推进？
+**[Ezra Klein]**: I'm going to leave J D Vance to decide for a minute, the vice president. It's a rich psychology that you can get lost in. One thing that sort of broke your primary open this year was Israel and Gaza. And so I wanted to start with a very open ended question, which is, in your view, what should America's position towards Israel, towards Palestinians be?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Abdul El-Sayed]**: 应该和我们对所有其他国家采取的方法一样。而我们的方法——回到二战后的时代。我们打了一场反对邪恶势力的可怕战争。战争结束后，我们意识到需要建立一些机构来保护世界不再重演这一切。我们通过一套国际法体系把这些机构法典化了。然后我们成为了全球霸主，接着在符合我们现实政治利益的时候，又去违反这些规则。但我们仍然指望其他所有人都遵守国际秩序的规则。我的外交政策观点非常简单：我只是认为我们应该作为“平等者中的首席”，去执行国际法。
 
-**Speaker A**: Exactly, it shouldn't just be a single uniform Costco for everyone either. What I see here is the tension between different visions. Remember how Romneycare unfolded: it was an intricate blend of individual mandates, private insurance, and shared responsibilities. What I see debated around Medicare for All is whether people view it as a single immediate transformation or an incremental journey where this is just step one.
+<details><summary>Original English</summary>
 
+**[Abdul El-Sayed]**: It should be the same approach that we should take to all other countries. And our approach, I mean, go back to the post World War II era. We fought this terrible war against terrible people. And coming out of it, we realized that we needed to build these institutions to protect the world from having to do this again. And we codified these institutions by way of a system of international law. And then we emerged as the global hegemon and then proceeded, when it was in our own realpolitik interest, to violate those rules. But we still expect everyone else to play by the rules of the international order. And my foreign policy views are very simple. I just think we should be the first among equals to enforce international law.
+
 </details>
 
-**Speaker B**：如果把最终实现全民健康保障比作攀登珠穆朗玛峰（Mount Everest），那么通往峰顶必须先建立大本营（Base Camp），途经多个不同海拔的营地。在你看来，这期间的关键台阶究竟是什么？我们从哪里起步？
+我认为，就以色列政府的行为而言，相对于你预期他们会受到的谴责和他们实际受到的待遇，以色列是最大的例外。他们得以维持一种种族隔离制度——你只能这样形容对Gaza和西岸人民长达近六十年的持续占领。他们在Gaza实施了种族灭绝。他们把我们拖进了一场战争。Benjamin Netanyahu走进战情室，陈述了开战的理由。他终于找到了一个足够大的傻瓜，愿意这么做。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: You used that analogy, and I agree: the ultimate destination is Mount Everest. But to get there, you need to first reach base camp, tackling smaller peaks and intermediate ridges along the way. Which, in your opinion, are the necessary steps in between? Where does Medicare expansion begin?
+I would argue that Israel is the greatest outlier when it comes to the behavior of the government of Israel relative to the approbation you would expect them to get versus what they actually get. They've been able to sustain a apartheid system, which is the only thing you can call sustained, nearly six decade long occupation of a people in Gaza and the West Bank. They did a genocide in Gaza. They led us into a war. Benjamin Netanyahu came to the Situation Room, made the argument for a war. He finally had a dupe big enough who was willing to do it.
 
 </details>
 
-**Speaker A**：如果从最务实的角度来看，登顶珠峰绝不可能一跃而就。我们不能幻想到了 2029 年元旦新任期开启时，白宫里会有一个神奇的开关，只要轻轻一按，全民医保就能在一夜之间完美运转。医疗体系的变革必须是全方位的整体工程（holistic），必须面对真实的制度阻力和执行复杂度。
+但想想战争目标。我们对那场战争没有明确的战争目标。以色列有明确的战争目标。其中一个大目标似乎就是为吞并南黎巴嫩做准备。我们做了这一切，而这一切已经发生了。与此同时，我们在该地区宣称的政策是相信两国方案，这太荒谬了，因为我们正在援助、武装和怂恿的，正是那个公然试图彻底扼杀建立第二个国家可能性的政府。所以我只是说，我们应该像对待其他做了同样事情的国家一样对待以色列。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Therefore, the fastest real path to reaching the summit of Everest cannot assume that on New Year's Day in 2029 we can simply flip a switch. There is no magic light switch in the White House that can instantly operationalize Medicare for All for everyone. You have to take a holistic approach, engaging with providers and system mechanics, because people will tell you: "Fine, there are real transition steps required."
+But think about war aims. We had no clear war aims for that war. Israel had clear war aims. And one of those big war aims seems to be setting up for the annexation of Southern Lebanon. And we do all of this, and all of this has been done. While our stated policy in the region is that we believe in a two-state solution, which is wild because we're aiding, arming and abetting the very government that is attempting to foreclose on the possibility of a second state openly. And so I'm just saying that we should treat Israel the way we treat any other country that did the same stuff.
 
 </details>
+
+除此之外，我来自这样一个州：那里有些社区的年收入中位数只有14,000美元。我记得去过Detroit一所叫Spain Elementary的小学，就在锅炉坏掉两周后，看着一年级的小学生在没有暖气的教室里努力学习。想到我们向国外送出数十亿美元——不只是给以色列，还有给我的家族来自的埃及，给约旦、巴基斯坦、UAE、卡塔尔——想到我们把数十亿美元送到那里，而我们的孩子却连在教室里好好读书都做不到，这违背了最基本的公平感。
 
-<!-- chunk 6/8 -->
+<details><summary>Original English</summary>
 
-### 联邦医疗保险优势计划（Medicare Advantage）的套路与机制
+On top of that, I come from a state where there are communities where the median income is $14,000 a year. I remember going to an elementary school, Spain Elementary, in Detroit, two weeks after the boilers broke, watching first graders try to learn in a room without a boiler. And the idea that we send billions of dollars abroad, not just to Israel, but to Egypt, where my family came from, to Jordan, to Pakistan, to UAE, to Qatar. The idea that we send billions there while our babies can't read in a classroom should violate every sense of basic fairness.
 
-**阿卜杜勒 (Abdul)**：所有这些不同的部分，而且根本没有必要去逐一审视，这就是所谓的联邦医疗保险优势计划（Medicare Advantage）。所有这些计划，以及它们所宣称的意愿。但在我看来，事情正变得越来越麻烦。这就是“联邦医疗保险优势计划的策略”——他们说：“我们就是那个解决之道，我们会在第一线为你提供某些具体的服务和物资。”但严酷的现实是，我们看到他们口口声声承诺给你的所谓“福利”，实际上根本没有切实兑现。如果你想要全面的覆盖，你原本必须把所有组成部分（all parts）都纳入进来；你原本可以通过值得信赖的 Medicare Part D 来按需获取保障。在这里，它看似免费，实质上却是一种商业特许经营（franchise）式的营销运作。它做成了表面工夫，然而大家真正挤破头争取的那些核心优待，到头来只会把你的头脑彻底搞糊涂。这是头号核心问题。
+</details>
+
+最后，在我们的政治中，太常见的情况是：政治共识是一回事，两党共识是另一回事。两者之间的区别，就是某人的钱。AIPAC在我的初选里花了3,200万美元。为了一个美国参议院席位花了3,200万美元，创下了那场选举的纪录。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: абарҭ еиуеиԥшым ахәҭақәа зегьы, насгьы уи абара аҵанакуам, Медикер Адвантаж апланқәа. Абарҭқәа зегьы апланқәа, насгьы урҭ агәаԥхара. Сара исымоуп ахашҭра уадаҩхоит. Медикер Адвантаж агамбит Ҳара уи ауп Ҳара ԥыҭк шәаҳҭоит ажәыларатә цәаҳәақәа рҿы иҟоу амаҭәахәқәа. Иҵәцароуп, ҳара уара {цитата} аԥыжәарақәа, иуҭаӡом Ус анакәха, уара иуҭахын, Уара иуӡахуан all parts. Уара иҟауҵон игәрагоу Ахәҭа Д. Аҟны Ари хәыда-ԥсадоуп, franchise. Иҟаҵоуп. Аханы Зегьы злаццакуа Аԥыжәара, ахы еиланарҩашьоит ухы. This is the number акы.
+And finally, too often in our politics, when you have a political consensus, that's one place. And a bipartisan consensus, that's another. The difference is somebody's money. AIPAC spent $32 million in my primary. $32 million for one US Senate seat. Set a record in that race.
 
 </details>
 
-**主持人 (Host)**：然后你就开始面对形形色色的普通民众。在我的观察中，孩子们的情况其实一目了然，不是吗？谢天谢地，孩子们（Children, thank God）——如果他们的身体状况不佳，那他们往往就处于极度严重的重病状态。正因如此，从儿童期一直到四五十岁的成年阶段，这就是整个医疗体系在现实中必须承载的人群。
+**[Ezra Klein]**: 他们是你的铁粉吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Нас уара Уалагоит ауаа. Сара сгәанала Ахәыҷқәа еилкаауп, ус акәӡами Ааи? Children, thank God, Насгьы урҭ ргәабзиара ҽеимзар, усҟан урҭ ӷәӷәала ичмазаҩуп. Убри азы рҟынӡа, нас 50-40 рҟынӡа ашықәсқәа. This is what it has ауаа.
+**[Ezra Klein]**: They were big fans of yours?
 
 </details>
 
-**阿卜杜勒 (Abdul)**：我所主张的原则是：如果我们有能力做到，就必须做到彻底而完备。如果做不到完全覆盖，那就必须追求真正的简捷明了。现在很多人都在说：“噢，太好了，你如果支持全民医保（Medicare for All），不管具体细节怎样，它至少清晰简单明了。”医疗服务本该提供更广泛的保障；如果能够满足这几项核心诉求，我就完全支持这项事业。我马上要谈到这个问题的深层实质，难道不是这样吗？
+**[Abdul El-Sayed]**: 他们用一种非常有趣的方式表达了这一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Сара сзакәу Иҳалшозар инаӡаны. Мап анакәха, нас амариа. Ауаа урҭ ирҳәоит, "О, ибзиоуп, уара Медикер зегьы рзы, изакәызаалакгьы амариа. She provides еиҳа. If this matches Абарҭ ах-ҭахрақәак, сара абри азы. I am going Азныказы уи аҵаулара азҵаара, ус акәӡами?
+**[Abdul El-Sayed]**: I mean, they showed it in a very interesting way.
 
 </details>
+
+**[Ezra Klein]**: 我先把钱的问题放一边，因为我对你的政策本身更感兴趣。在你刚才说的话里，我觉得这种政策可以在两个层面上运作。一是切断美国送往以色列、埃及等国的资金。不过在这里，我们还是聚焦在以色列身上。我觉得在民主党内部，在这一点上已经形成了相当大的共识，对吧？
+
+<details><summary>Original English</summary>
 
-### 医保法案的演进与两党政策渊源
+**[Ezra Klein]**: I'm going to hold the question of money to the side of this for a minute because I'm more interested in your policy here. So in what you said, I think there are sort of two levels on which a policy like that could operate. One is to shut off the money that America sends to an Israel, to an Egypt. But in this case, let's keep the focus on Israel. And I think inside the Democratic Party, you're getting to a fair amount of consensus on that. Right?
 
-**阿卜杜勒 (Abdul)**：我们所面对的政治对抗，本质上与这种深层变革的政策博弈紧密相连。追溯这项立法与政策倡议的源头，传统基金会（The Heritage Foundation）在1989年就提出了这个构想，你很清楚这一点。这最初完全是共和党人的主意（It was an idea. Republicans.）。同样地，个人医保强制令（individual mandate）在马萨诸塞州率先实施，随后反对阵营便竭尽全力阻挠后续的演进。事实就是如此，这是真实的现实。这种制度性推诿简直令人发疯，以至于我们在真正解决问题上一无所获。那么，我们究竟该如何找到最大的推动力，朝着正确的方向前行？其中的困难在于，我自己也经常面对这种体制的惰性。
+</details>
+
+我认为下一届民主党政府不太可能再向以色列出售武器。不过，以色列现在已经相当富裕了。也许曾经有一段时间，我们的钱对那个国家的运转至关重要。我认为那个时代已经过去了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Ҳара Аҿагылара еидҳәалахоит аҽыԥсахра аҩаӡара аманы аполитика. Law on Адгалара Аҭынха Афонд 1989 азы Уара иудыруеит. It was an idea. Republicans. ИАРА УБАС насшәа индивидуалтәу Массачусетс. Нас Ирылшо зегь ҟарҵоит Ус ауп. Ииашоуп. Ари хагароуп. Ус ҳара акагьы. Ус анакәха аиура Иреиҳаӡоу аимпульс Амҩа иашала ахырхарҭа? Ауадаҩрагьы, Сара лассы-лассы Сара
+I think that it is unlikely the next Democratic administration is going to be selling arms to Israel. Now, Israel's pretty rich at this point. There might've been a time when our money was essential to the functioning of that state. I think that time has passed.
 
 </details>
 
-**主持人 (Host)**：首先，是战争与公共卫生的问题。战争与健康保障之间存在着直接的张力。既然谈到这里，第二点就是公共话语（discourse）。我们的理解是，你究竟做了什么？战争可不是由他们挑起的。不，我们需要明白，我们正在努力改变的是整个政治生态和理解方式。能够做出这种历史性表态的人，根本不属于原本僵化的政治体系（political system）。我个人更加倾向于克林顿（Clinton）当年的主张；他在竞选公职（ran for office）时就明确谈到了全民医疗保障，这也是他当年来到这里时的坚定表态。
+那这就引出了另一个问题。当你谈到种族隔离制度、谈到巴勒斯坦人的权利时，问题在于美国是否要介入，去试图改变以色列人和巴勒斯坦人之间的现状。你可以想象这样一个世界：钱切断了，而Benjamin Netanyahu又赢了，或者Eisenhower——不管是谁——说，行，没关系，我们会填补预算缺口，不管是什么，但这就是我们的政策。那么在你看来，美国对此应该采取什么政策？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: рыла. First, war агәабзиара. Аибашьра агәабзиара. Уара уахьгьы алацәажәара. Аҩбатәи, discourse. Аилкаара, Иҟаҵәҟьоузеи уара? didn't start them. Мамоу Иаҭахуп уи Ҳара ҳҽазаҳшәоит аҟаҵара. Аполитикаҿы аилыркаарақәа. The one who would ари аҳәамҭа ҟаимҵеит, political system. Сара Сара еиҳа еиӷьасшьоит Clinton. Иара иҳәеит: агәабзиара. ran for office. Иара иҟан came here.
+So then there's this other question, right? You know, when you talk about the apartheid system, when you talk about rights of Palestinians, which is whether or not America engages in trying to change the status quo among Israelis and Palestinians. You know, you can imagine a world where the money shuts off and Benjamin Netanyahu wins again, or, you know, Eisenhower, whoever it might be, says, yeah, fine. Like, well, you know, we'll replace, you know, our budget hole, whatever it might be. But, you know, this is our policy. And then in your view, what should America's policy be towards that?
 
 </details>
+
+**[Abdul El-Sayed]**: 那我们从哲学的角度出发，先谈谈“应当如此”的状态。我相信巴勒斯坦人和犹太以色列人享有平等的和平、尊严和自决权。我相信，应该由自由的巴勒斯坦人民和自由的犹太以色列人民自己去决定如何处理其中的矛盾。无论是两国方案、一国方案，还是你节目里讨论过的“全民共享之土”，或者是23国方案。作为一名美国政策制定者，我对其中任何一种都接受。关键在于过程，而不在于结果。我觉得现在的问题归根结底在于，我们往往太傲慢了，以为自己可以决定会发生什么，而不是努力去创造条件，让这种讨论能够发生。
+
+<details><summary>Original English</summary>
 
-### 政府清单、选择权与中产阶级医疗困境
+**[Abdul El-Sayed]**: So let's start from a philosophical standpoint of where, what ought to be. I believe in equal rights to peace, dignity and self determination for Palestinians and Jewish Israelis. I believe that it is up to a free Palestinian people and free Jewish Israeli people to decide how to maneuver the inconsistencies of that. Whether that's a two-state solution, or a one-state solution, or land for all, as you had a discussion about on your show, or a 23-state solution. Me as a US policymaker, I would be fine with any of those. It's about the process, not the outcome. And I think the problem right now is ultimately, we've often had too much hubris to think that we get to dictate what happens, rather than trying to enable the circumstances to allow for that discussion to happen.
 
-**阿卜杜勒 (Abdul)**：让我们审视一下安全与保障的实质。在这种现行政策下，公共展示往往变成了推卸责任。比如我认识的露易丝（Luisa），你赞成这种做法吗？是的，这就是他们所谓的“选择权”吗？你看清楚，实际上是政府或保险巨头直接从他们的官方名录中做出挑选（The government chooses from their list），这难道也能被称为自主选择？他们建立了所谓的“健康美国”组织机构，但在我看来，与其说是让民众自由选择医疗机构或医疗服务，倒不如说是无论这些选项是否存在，系统都已经预先限定了一切。他们所谓的全面系统，实际上充满裂痕。
+</details>
+
+而且我看到的问题是，这里存在深刻的权力失衡。以色列是一个真实存在的国家。没有巴勒斯坦国。以色列政府公然而且非常直接地试图摧毁任何有组织、有连贯性的巴勒斯坦自决运动，并且经常故意让人们保持分裂，或者任意监禁别人，凡此种种。还有他们所说的“割草”政策。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Шәааи Ашәарҭадара ҳахылаԥшып Абри аполитика, иҟалоит аӡыргара ашьҭра. Сара исымоуп Луиза. Иугәаԥхома Ааи. ИАРА УБАС? алхра. Уахәаԥш иара. The government chooses from their list. Иара алхра? Иқәдыргылеит аиҿкаара " Америка агәабзиара, Изакәызаалакгьы, сара Сгәанала, уи акәын аинститутқәа ралхра мамзаргьы амедицинатә амаҵзура, аасҭа Дыҟазаргьы дыҟамзаргьы Ааи? Ус ауп урҭ шыҟоу еибаганы иҟоуп.
+And the problem that I have is there is a deep power imbalance here. Israel is a state that actually exists. There is no Palestinian state. The state of Israel has openly and very directly tried to destroy any coherent movement for Palestinian self determination and has often kept people divided on purpose, or arbitrarily jailed people, or you name the thing. And then there's the policy of mowing the lawn, as they talk about.
 
 </details>
 
-**主持人 (Host)**：在这些城市议会以及地方基层内部，我们看到了当年支持奥巴马的群体，不是吗？大家必须意识到，核心的聚焦点就在他们身上。然后，换句话说，随着政治时刻的演变（political moment, changed），医疗收益的内部分配发生了剧烈变化。时至今日，局面早已面目全非。这正是问题的根源所在——我们的医疗体制究竟为广大中产阶级（middle class）带来了什么？
+所以从我的立场看，我的责任是对Michigan的1,000万人民负责，确保我们的钱不会让别人的问题变得更糟。作为执行国际法的“平等者中的首席”，当那个真实存在的国家违反国际法时，我觉得我们必须让这个真实存在的国家对国际法负责。同样，如果其他人违反国际法，比如Hamas，也要让他们对国际法负责，但要不偏不倚、不惧强权。这就是为什么很难不谈到钱的问题。因为我们的政策之所以是现在这样，正是因为国内选举中巨额资金的巨大力量，它们试图塑造选举结果，确保围绕现状存在一种两党共识——而这种现状恰恰与我们宣称想要的目标，也就是两国方案，直接对立。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: АҨНЫҴҞА Абарҭ рахьтә аӡәырҩы Аамҭазтәи ақалақьтә советқәа Ҳара иаҳбаз Обамацәа, ииашам? Насгьы иҟашәҵароуп азҿлымҳаратә ҭыԥ, уи дара. And then, after- даҽакала иуҳәозар, аполитикатә moment, changed. АҨНЫҴҞА амедицинатә ахашәала. Иахьа уи ус акәӡам. Убри иазкуп. амедицинатә middle class?
+And so from where I sit, my responsibility is the 10 million people in Michigan and making sure that our money does not make other people's problems worse. And as the first among equals of enforcing international law, when the actually existing state violates international law, I think it's important for us to hold the actually existing state accountable to international law. Also, if other people violate international law, Hamas, hold them accountable to international law, but to do so without fear or favor, which is why it's hard not to talk about the money side. Because the reason that our policy is the way that our policy is, is because of the massive power of internal spending in our elections to try to shape outcomes, to make sure that there is a bipartisan consensus around the existing status quo, which is in direct contraposition to what we say we want the status quo to be. Two-state solution.
 
 </details>
 
-**阿卜杜勒 (Abdul)**：整个医疗产业已经演变成我们今天必须直面的根基性障碍。我们来深入谈谈吧，除了策略层面，我们在第二轮的较量中必须尽早确立领先优势。因此，这正是我竭尽全力想要做成的改变。在一定程度上，尽管感到心力交瘁，但我依然深知自己的使命所在，深知如何付诸行动。我做出了自己的选择。关于这一部分，必须把它带入更广阔的公共舆论空间去讨论。几年前，在围绕密歇根州参议院选战展开的讨论中，我亲眼见证了这一切（I watched）。那个时期，所有人都被卷入其中。但真正耐人寻味的是华盛顿的动向：在最初的选战中，他们甚至拿所谓的伊斯兰教法（Sharia laws）来制造恐慌和议题。这引发了极其剧烈的政治风向转变，难道不是吗？
+**[Ezra Klein]**: AIPAC确实在政治上花很多钱。而且我觉得——我说过很久了——我觉得AIPAC对美国的犹太人和以色列都造成了可怕的伤害。我不是AIPAC的粉丝。不过我确实认为，这件事里钱的作用没有你有时候说的那么大。Joe Biden的问题不在于AIPAC。Joe Biden有他自己的信念。而且很多人是在一个非常不同的时代形成对以色列的看法的，他们记忆中的、或者说他们所相信的，是一个非常不同的以色列。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Сара Аиндустриа ҟалеит Ҳара ҳзықәгылоу ашьаҭа Ҳаицәажәап, Уи адагьы, атактика, Ҳара ԥхьагылара ҳауеит Аҩбатәи-аҩбатәи аӡыргара уажәнатә зааӡа. And therefore, I Абри ауп сара исҭаху. аҟаҵара. But partly згәы шьҭыҵуа, Сара соума Издыруеит ишыҟасҵо. Сара салырхуеит. Ахәҭа абри иазкны, насгьы абри еиҭагатәуп аицәажәара акосмос аҟны, аҟны Шықәсқәак раԥхьа, Мичигантәи Асенаҭ ахь Иалацәажәап around him? Абра Ааи. I watched. аамҭа. Иара ыҟоуп Исыԥхьоит зегьы рзы. Аха аинтерес зҵоузеи, Вашингтон Аԥхьатәи алхрақәа рҿы урҭ урҭ рҟынтә. And since you Sharia laws. Аригьы ӷәӷәала аԥсахра ҟалеит. Ииашоуп?
+**[Ezra Klein]**: AIPAC is a big spender in politics. And I think AIPAC has been, I mean, I've said this for a very long time. I think AIPAC has done terrible damage to, I think, both Jews in America and Israel. And I'm not a fan of AIPAC. I do think less of this is about money than sometimes you make it out to be. Joe Biden was not, the issue for him was not AIPAC. Like, Joe Biden had his beliefs. And many people formed their beliefs on Israel in a very different era. And they remember, or at least believed in, a very different Israel.
 
 </details>
+
+我之所以问你“你到底会把政策做成什么样”，是因为我觉得这和你关于医疗保健的“珠穆朗玛峰”比喻有相似之处。有一个地方我非常同意你：在我们现在所处的境地，根本不具备那种解决方案的前提条件，而人们却坐在一起空想什么长期方案能彻底解决以巴冲突——我觉得这不只是分散注意力，更是一种不去正视现实的方式。幻想一个问题已经全部解决的世界，总比思考通往那里的营地和山丘要有趣得多。
+
+<details><summary>Original English</summary>
 
-### 媒体政治、身份认同与基层现实
+The reason I ask you about this question of what would you actually make the policy into is because I think there's an analogy here to your Everest analogy on healthcare. One place I really agree with you is that this idea where people sit around and imagine what the long-term settlement that will fully solve the Israeli Palestinian conflict would be from where we sit right now, when there's no preconditions for that kind of settlement, is more than I think it's a distraction. I think it's a way of not apprehending reality as it is. It's more fun to imagine a world in which it is all solved than to try to think about the base camps, the hills that get you there.
 
-**主持人 (Host)**：作为实实在在的当事人，你对这一切到底怎么看？你对此感到认同吗？你当时真的采取行动了吗？
+</details>
+
+国际法很慢。即使美国不阻挠它在以巴冲突上的适用，它也很漫长，要花很多年，要打官司，而且世界各国都很容易无视它，就像世界上很多国家都在做的那样。ICC又没有一支远征军。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Дара Уара узусҭоу, уаҩҵәҟьак иаҳасабала абри. Шәгәы ишԥаанаго абри? Уара иҟауҵама?
+International law is slow. You know, even if the US was not blocking its application to the Israeli Palestinian conflict, it's long, it's years, it's court cases, it's easy for countries to ignore, as many around the world do. The ICC doesn't command a expeditionary military force.
 
 </details>
 
-**阿卜杜勒 (Abdul)**：我当时做出了长达数千英里的全州基层走访。说实话，我把所有的筹码都压在了这一追求上（I'm betting on it）。我很清楚，在那些日子里，对方的阵营——比如罗杰斯（Rogers）的名字整天、每天都在媒体上铺天盖地。我也清楚共和党那一套话术的核心是什么：他们一边喊着“住口，别再讨论了，停止争论！”一边却在解决现实问题上无所作为。因为我绝不接受这种粉饰太平。看看像 Newsmax 或者福克斯新闻（Fox News）这类媒体上的言论吧，他们所宣扬的一切，不过是在迎合特定受众的偏见罢了。然而广大民众是清醒善良的。你知道，我完全拥护服务于每一个普通人。最关键的问题在于：你究竟代表谁？你到底是谁？
+所以你就会面临这样一个问题。一方面，Michigan有犹太裔民主党人，他们对你担心的并不是他们不喜欢你刚才说的话，而是他们怀疑你内心深处并不认为以色列应该是一个犹太国家，觉得它是世界上唯一一个不应该继续存在的国家。另一方面，我觉得很多犹太裔民主党人往往没有去想的，就是你刚才描述的那种权力失衡。如果你只是放任冲突从现在这样发展下去，这种失衡不会带你走到任何好地方。它没有前提条件。说“我不喜欢Benjamin Netanyahu”很容易，但仅仅换掉那个政府，你在这里也看不到真正的进展。所以你觉得这里真的有“政策”可言吗，还是说仅仅是美国不再把事情弄得更糟？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Сара ари азыԥхьагәаҭара ҟасҵеит миль. Аиашаз, сара I'm betting on it. Сара идыруан иара иҽны Аҿаҿынтә сыхьӡ Роџьерс амш зегьы, есыҽнытәи. Уигьы здыруеит Изакәызеи ареспубликатә Уаҟәыҵ ацәажәара. Уаҟәыҵ." Аха акгьы рылшом аҟаҵара. Избанзар сара Сара исцәымӷуп ари. Урҭ реиԥш ацәажәара Ниусмакс ма даҽакы, аа- аа, иара убас Фокс Ниус, изҳәо урҭ, зегьы дара ишрыцу аилкаара. Ауаа ибзиоуп. You know, I'm all изакәызаалак. Насгьы еиҳарак Уара узусҭада, насгьы узусҭада?
+And so, you know, you do get into this question of, right? On the one hand, there are Jewish Democrats in Michigan, who, the, the thing they worry about for you is not that they don't like the thing you just said, but that they suspect that at your heart, you don't think Israel should be a Jewish state, that it's like the one state in the world that should no longer exist. On the other hand, the thing that oftentimes many, I think, Jewish Democrats don't think about is the thing you just described, the power imbalance. That if you just let the conflict run from here, the imbalance does not get you anywhere good. It does not, there's no preconditions. It's easy to say, I don't like Benjamin Netanyahu, but you're not going to get an actual movement here just through a change of that government. So do you think there's policy here? Or do you think it's simply America no longer making things worse?
 
 </details>
 
-**主持人 (Host)**：你真的在为他们切身奔走工作吗？这是一个极具现实价值的课题。我从未见过与你如此相似的人。我真的很想与你深入探讨：你为什么非要做这件事？你站在这里究竟是为了实现什么？你的核心追求到底是什么？你所做的工作真的落到实处了吗？大家都很好，至于其他所有人（So, everyone else）——我经常会反问：“我真的理解这背后的意义吗？”换成别人，可能根本不敢涉足；第二点，他们心存畏惧；第三点，他在公众面前到底在宣扬什么？在谈论什么？
+**[Abdul El-Sayed]**: 我非常认真地认为，政策位于政治的下游。在一个民主社会里，除非你愿意投身政治，否则你拿不到政策。所以我需要为Detroit的孩子们——也为所有那些本该自由无忧、不必担心继承过去所有灾难的孩子们——做的很多事情，就是努力把我们的对话推向一个地方，让那些不能说的话必须被说出来。当谈到我们的国家正在资助种族灭绝这个事实时，必须说出来。当谈到我们的国家正在滥用我们的纳税钱这个事实时，必须说出来。当谈到我们宣称的目标和我们实际允许发生的事情之间自相矛盾——甚至可以说是虚伪——这个事实时，必须说出来。一旦能说出来，也许就能拿去投票。一旦拿去投票，也许我们就能找到通往政策的道路。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Аус ууама? Ари аинтерес аҵоуп. . Сара ахаангьы similar to you. Сара Сцәажәар сҭахуп. Изакузеи Уара уи ҟауҵарц уҭахума? Изакузеи Уара ара иҟауҵозеи? Уара узакәызеи Аус ууама? Ииашоуп? Ауаа ибзиоуп. So, everyone else Сара уи зегьы шԥасҭо "Иӡбахә еилыскаауама?" Уи даҽаӡәуп, убри ауп ииашам. And in- аҩбатәи, дшәом. Ахԥатәи, зыӡбахә иҳәозеи? дцәажәоит?
+**[Abdul El-Sayed]**: I take very seriously that policy sits downstream of politics. You can't get policy in a democratic society unless you're willing to engage in politics. And so a lot of what I need to do for our children in Detroit, and also for all of the kids whose lives should be free and clear without having to worry about inheriting all of the disaster of the past, is about trying to move our conversation to a place where things that you cannot say need to be said. When it comes to the fact that our country is subsidizing genocide, it needs to be said. When it comes to the fact that our country is misusing our tax dollars, it needs to be said. When it comes to the fact that we are incoherent, if not hypocritical, about our stated aims and what we're actually allowing to happen, it needs to be said. And once it gets to be said, maybe it could be voted on. And once it gets voted on, maybe we can find our way to policy.
 
 </details>
 
-**阿卜杜勒 (Abdul)**：看看“全民医保”（Medicare for All）这项主张吧，我发自内心地支持它，我全心支持。人们会问：“他到底是什么人？他又做成了什么？”噢，他是一名医生（Oh, he's a doctor），他去提供真实的援助，为贫困的孩子们配上近视眼镜，投身于对抗医疗暴利和企业债务的斗争中。现实根本不像政客描绘的那样轻松，我们当下目睹的是日益严峻的生存压力。为什么他们总是墨守成规？正因如此，我始终坚持去实践真正行之有效的方法（works）。现实摆在那里，我们绝大多数人所切身经历的，正如你谈到的日常经济重担。嘿，你能够轻松为你自己的车加得起汽油吗？能随心所欲负担日常消费品吗？能够顺利拿到购房按揭贷款（Get a mortgage）吗？或者说，你能做到生病去医院看医生时毫无经济顾虑、完全不感到害怕吗？因为说到底，这才是普通人生活中最核心的问题。
+我告诉过你，只要能开启一个为双方人民带来和平、尊严和自决的过程，我对结果其实持某种不可知论态度。但就我们现在所处的位置而言，我们没有在移动。所以我的工作是推动我们，迈出第一步。因为现在，所有人——
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: Аԥшра, Medicare for all? Исгәаԥхоит. Исгәаԥхоит. And what is he? иҟасҵеит? Oh, he's a doctor, ацхыраара, Ахәыҷқәа абласаркьақәа рышәҵа, ақәԥара иалагеит Акорпоративтә ауалқәа. Уи иакәӡам ус акәушәа збоит уажәнатә ацәгьа. Why are they Убри азоуп еснагь исымаз works. Убри ауп Иҟоу уи ауп . And most of us Ҳазлацәажәо иазкны you talked. Еи, уара уоума gasoline for yourself? Мамзаргьы yourself products? Мамзаргьы Get a mortgage? Мамзаргьы Аҳақьым иахь дымшәаӡакәа насшәа? Избан акәзар, уи ауп зыӡбахә ҳәоу.
+I told you that I actually, I'm somewhat agnostic to the outcome as long as the process that enables peace, dignity and self determination for both peoples is enabled. But from where we sit right now, we're not moving. So my job is to move us, take the first step. Because right now, everybody-
 
 </details>
+
+**[Ezra Klein]**: 那第一步是什么？
+
+<details><summary>Original English</summary>
 
-### “大替代”阴谋论、MAGA 政治与政治角力
+**[Ezra Klein]**: And the first step is what?
 
-**主持人 (Host)**：概括来说，我的名字从来不会平白无故推高汽油价格（on gasoline）。而在唐纳德·特朗普的语境下，回顾“9·11”事件发生的那段时期，事情哪有那么简单？那仿佛是某种来自深渊的剧烈震荡，整个世界都目睹了当时的惨状。在举国陷入创伤与悲痛的关头，某位国会议员却向美国社会散布极端言论，声称某些群体无法融入西方文明。在我看来，那完全就是一种歇斯底里的疯狂（madness）。“9·11”袭击事件随后被利用并引向了一场更加激进的战争（a more aggressive war）。事实上，他当时在 NewsNation 和福克斯新闻的节目中言之凿凿。但我认为核心问题依然摆在眼前：就像在“9·11”事件中，他们展现的是赤裸裸的冷酷无情。然而现在，这套理论又进一步与臭名昭著的“大替代”（big replacement）阴谋论杂糅在一起。他居然在公开兜售这种观点，你认为这合理吗？这根本行不通。
+</details>
+
+**[Abdul El-Sayed]**: 是挑战关于我们在美国政治中“可以谈论什么”的现状。我总是被问到这样一个问题：以色列有生存权吗？这真是个非常有意思的问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: еизыркәкәаны. Сара стәы Ахьӡ ахәқәа шьҭнахуам on gasoline. Дональд Ҳара уажәы Уи аамҭазы, сара Сентиабр 11. Иабамариоу? ҵаҟантәи даалҵызшәа аду. Иаабеит ишыҟалаз Агәыдибаҳәҳәалара аҽы. Congressman Америкатәи ауаажәларра, Иақәымшәо Мраҭашәаратәи ацивилизациа. Иара иҟан , сара сгәанала, madness. Иара Сентиабр 11 азы ажәылара ҟалеит a more aggressive war. Иара Аиашаҵәҟьа, аиашаҵәҟьа дцәажәеит НиусНейшн, Фокс Ахҭысқәа. Сгәанала, иҟоуп азҵаара: Ааи? Like September 11, you агәымбылџьбарара. Аха ари атеориа аидеиақәа дрылакьысуеит big replacement. Иара Угәы ишԥаанаго, ари иашоума? Ус аус ауӡом.
+**[Abdul El-Sayed]**: To challenge the status quo about what we can talk about when it comes to American politics. I mean, I always get the question, does Israel have a right to exist? And it's such an interesting question.
 
 </details>
 
-**阿卜杜勒 (Abdul)**：很好，我想明确指出的是：通过这种手段，你固然能在短时间内谋取某种政治算计的局部结果，但就最终的实质结果本身而言（the result itself），你到底在折腾什么？难道这就是整个所谓“让美国再次伟大”（MAGA）政治架构的最后一口气吗？这种势力正在不可逆转地走向衰落。现在很多人都在问：他们到底在干什么？他们逐渐意识到，依靠制造恐惧和政治迫害的把戏已经难以为继了。正因为大势已去，他们现在的手段才变得变本加厉、愈发可怖（more terrible）。说实在的，由于民众开始普遍觉醒并认清真相，他们的市场正在不断萎缩，而他们的行径也因此变得极其丑陋（really ugly）。
+**[Ezra Klein]**: 对，但我故意没有问你这个问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: ибзиоуп. Исҳәарц исҭаху, Уара иуоуеит иалкаау алҵшәа. Нас уаанхарц, нас уара the result itself. Насшәа Узҿуи? Уара Ари аҵыхәтәантәи аԥсеивгара шакәу МАГА аиҿкаара зегьы. Насгьы ԥсыҽхоит. Ирацәаны Уажәы урҭ Иаҿуп аҟаҵара? Ус анакәха, урҭ еилыркааит урҭ ус ишыҟам ашьҭашәарыцара. Дара Убри азоуп уажәгьы аус зуа more terrible. Насгьы ииашаҵәҟьаны Имаҷхоит, избанзар ауаа really ugly.
+**[Ezra Klein]**: Yeah, but I purposely haven't asked you this.
 
 </details>
 
-**阿卜杜勒 (Abdul)**：同样地，社会上也存在着一些新的尝试与相似的反响：“你为什么要去投身政治？”在整个国家的很多角落，我经常被问到：“我打从你还小的时候就认识你，看着你一路长大，我之所以支持你、赞赏你……是因为你始终坚定如一。”但我总是回答：“不，我就是来自那个社区、那个幼儿园起步的阿卜杜勒。”你知道，问题从来不在于外在的标签；真正的关键在于——你是否敢于真正站在竞技场中央（in the arena）？真正的问题是：你到底是谁？你是否真的在竞技场内为民众奋力拼搏？
+**[Abdul El-Sayed]**: 你是没问，你是没问，但是——
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Abdul**: "Иара убас ҽазышәарақәак ыҟоуп, аиԥшра, Уара аполитика уалалоит. еиҳараӡак атәылаҿы. Сара ишәысҵоит шықәса анихыҵуаз инаркны аҟәаҟәа. Ус ҟасҵоит Уара Сара исгәаԥхоит... Уи акы ауп ... иара". Мап, сара Абдул соуп ахәыҷбаҳча аҟынтә абаҳча. You know, and . But the question is not Ус анакәха, аренаҿы уҟоума? Азҵаара, уара узусҭада? Уара аренаҿы аус
+**[Abdul El-Sayed]**: You haven't, you haven't, but-
 
 </details>
+
+**[Ezra Klein]**: 因为我觉得这太疯狂了。以色列确实存在，我们早就过了这个阶段了。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 7/8 -->
+**[Ezra Klein]**: Because I think this is crazy. Israel does exist, we're way past this.
 
-### 美国国内政治与以色列政策的分歧
+</details>
 
-**提问者 / 对话者**：你真的相信这些说法吗？在我们的政党内部，就存在着这样一种派系。关键的难题在于：我们究竟该从哪里发起抗争？这就像是一场测试，也是一种道德风险。
+**[Abdul El-Sayed]**: 但问题就在这儿，Ezra，你是对的。你在这个问题上是个非常认真的提问者。但你看过多少次对我的采访，第一句话问的就是这个？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: Do you truly believe that? Inside our party, we have a faction like that. The real difficulty and question is: where do we take the fight? This is like a test, a moral hazard.
+**[Abdul El-Sayed]**: But here's the thing, Ezra, you're right. And you're a very thoughtful interrogator on this issue. How many interviews have you seen with me where that's the first question?
 
 </details>
 
-**应答者（嘉宾）**：做某件事情时，我想知道你究竟是谁，你是否有决心把这件事付诸行动？这就是我们面对很多失败时的症结所在。你嘴上那么说，但你是否真的有决心？无论发生什么，都要坚持下去。
+**[Ezra Klein]**: 我看过。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: When it comes to taking action, I want to understand who you are. Do you really have the heart and determination to do this? This is why we bear these failures. You say that, but do you have what it takes? Are you determined to follow through no matter what happens?
+**[Ezra Klein]**: I have seen them.
 
 </details>
 
-**提问者 / 对话者**：认清你无法做到什么，并接受这一点。这听起来非常荒谬。
+**[Abdul El-Sayed]**: 所以这说明，在我们的公民讨论中，这场辩论的现状就是从那里开始的。我必须先接受它以目前的形式、目前的权力结构、目前的政策框架存在，我才有资格参与对话。而我就是不接受我们现在得到了我们想要的东西。我们想要的是所有人都享有平等的和平、尊严和自决权。如果这最终体现为双方人民各自拥有一个国家，我完全没问题。但应该由那些人民自己去做决定，而不是由我们。而现在，我们正在阻止这个决定发生。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: Understand what you cannot do and accept this. It sounds ridiculous.
+**[Abdul El-Sayed]**: So what that says is that the status quo of this debate in our civics starts there. That I have to accept the, the existence in its current form, with its current power structure, under its current policy framework, for me to even engage in a conversation. And I just don't accept that right now, we are getting what we want. We, we want equal rights to peace, dignity and self determination for all people. If that manifests in a state for both peoples, I'm fine with it. But it is those peoples who get to make a decision, not us. And right now, we are stopping that decision from happening.
 
 </details>
 
-**应答者（嘉宾）**：我希望这能成为一种教训。我所持的观点正是如此。比如像 J.D. Vance（J.D. 万斯）——你知道，所有这些人……这简直荒谬透顶。很多时候事情并非出于个人的自愿选择。
+**[Ezra Klein]**: 我同意我们正处于一个非常不稳定的均衡之中。而且我也认为，关于这个问题的讨论已经彻底敞开了，只是在不同地方敞开的程度不同。我看过一些对你的采访。当然，也还有另一些地方，在那里几乎是理所当然地认为以色列没有生存权。我是说，在美国社会里，15年前包括我在内的很多人都说的一句话——“以色列国内关于以色列的辩论范围比美国更广”——现在已经不怎么成立了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: I hope this serves as a lesson. Here is what I hold. Take someone like J.D. Vance—you know, all of these things... How ridiculous is this? It's often not even by voluntary personal choice.
+**[Ezra Klein]**: I agree that we're in a very unstable equilibrium. And I also think that the conversation on this is blown wide open, but to a different degree in different places, right? I've seen some of these interviews with you. And then, of course, there are other places, right? Where it's almost taken for granted that Israel does not have a right to exist. I mean, you can now, in American life, the thing that many people, including me, said 15 years ago, which is that you have a wider range of debate in Israel, over Israel than in America over Israel. It's not really true anymore.
 
 </details>
+
+但我在想，我觉得这里的均衡之所以不稳定，一个原因是：对以色列本身抱有各种不同看法的人——从非常相信它应该作为犹太国家存在的人，到不这么认为的人——在过去三年里都目睹了这一切，并感到相当震惊。而议题变得非常不稳定的一种方式是，积聚了大量情绪，却不知道如何把它们转化为行动。所以也许美国就是往后退一步。也许作为出资方、保护者，有时还像是某种辩护律师一样卷入这场冲突，我们可能只是把事情弄得更糟了。但你也可以想象事情从这里变得更糟。
+
+<details><summary>Original English</summary>
+
+But what I wonder, one reason I think the equilibrium here is unstable is, you know, people with a variety of degrees of views on Israel itself, from people who believe very much in its existence as a Jewish state, to people who don't, have watched and been quite horrified by the last three years. And one way that issues become very unstable is that they, there's a lot of feeling that doesn't know how to translate itself into action. So maybe America just takes a step back. Maybe being in this conflict as a funder and as a protector, and at times as kind of a lawyer, maybe we just made things worse. But you could also imagine things getting worse from here.
 
-### 对外政策、援助与游说集团的博弈
+</details>
 
-**提问者 / 对话者**：不管是我、你，还是他，大家都心知肚明，很多人根本不相信那一套。最终我们必须独立做出决定，并为后果负责。关于美国对以色列的立场，到底应该是什么样的？
+而且现在，我觉得在民主党内部——在你的初选里这就是一场很艰难的争斗——问题在于你怎么把一个党凝聚在一起。也许大家在“现在正在发生的事情不好”这一点上有很多共识，但在“什么是稳定的政策立足点”上共识不多，因为民主党人有不同的立场，从自由派犹太复国主义者，到没那么自由派的犹太复国主义者，再到在更深层次上对以色列持怀疑态度的人。有没有一个实际的政策位置，能让他们站在同一边？不是因为他们都相信同一种最终协议，而是因为他们能就美国——而不是以色列——接下来合理的一系列步骤达成一致。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: Whether it's me, or you, or him, it's clear they don't believe it. In the end, things must be decided independently. When it comes to America's position on Israel, what should it actually be?
+And right now, I think that the, within the Democratic Party, I mean, this was a, you know, a tough fight inside your primary. The question of how you hold a party together, or maybe there's a lot of agreement that what is happening right now is not good, but there's not a lot of agreement of like, what is a stable policy point on which Democrats have many different perspectives, ranging from, you know, liberal Zionists to, you know, to less liberal Zionists, to people who are skeptical of Israel at a much deeper level. What is a, an actual policy place where they can kind of stand together? Not because they all believe in the same eventual deal, but because they can agree on the next set of steps that it makes sense for America, which is not Israel, to take.
 
 </details>
 
-**应答者（嘉宾）**：这就是涉及以色列与加沙的核心问题。本届政府面对以色列，那个时代已经过去了。你可能会问，另一个问题是：如果去巴勒斯坦看看，难道现实不是这样吗？但在政治层面，从哲学和长远视角来看，我坚信平等。
+**[Abdul El-Sayed]**: 坦白说，这正是我想进行的对话。我觉得我们需要确立几个原则性的要点，才能迈出大多数人可能会同意的、有原则的一步。第一，犹太社区的福祉，与对一个外国政府出于善意的批评，是两回事。这是不同的事情。你可以与犹太社区站在一起，保障他们的安全，保障他们为那些你不同意的事情发声的权利。而这必须与我们对这个国家的外交政策问题分开。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: That is the question regarding Israel and Gaza. With the administration and Israel, this time has passed. Another question arises: when you look at Palestine, can you imagine otherwise? In politics and philosophy, looking at the situation, I believe in equality for all, including Jewish Israelis.
+**[Abdul El-Sayed]**: And that's frankly, the conversation I want to have, right? And there are a couple of principled points I think we need to establish to be able to take a principled step that, that most people probably agree with. Number one, that the well-being of the Jewish community is different than good faith criticism of a foreign government. Those are different things. You can stand with the Jewish community, guarantee their safety, guarantee their right to advocate for things that you disagree with. And that has to be held separate from the question of our foreign policy toward this country.
 
 </details>
 
-**提问者 / 对话者**：关键在于如何在两者之间斡旋，这关乎整个过程，而不仅仅是一个现成的结果。现在的问题是，巴勒斯坦国并不存在，许多人被囚禁在露天监狱中。来自密歇根等地的数百万选民认为，巨额资金的去向不仅没有解决民众的困难，反而让局势恶化。
+第二是关于“我们的原则是什么”的问题。我觉得在这件事上，我们有时候会把自己绕进死胡同里，也就是说，我们到底相信什么？我们又该如何践行这些信念？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: It is about how to maneuver between the two; it is about the process, not just about the result. In my view, that is the problem. Right now there is no Palestinian state, and people are held in what amounts to open confinement. Millions of people, like those in Michigan, see that money is spent while ordinary people's struggles worsen.
+Second is the question of what are our principles? And this is the part where I think we sometimes wrap ourselves around the axle a little too much, which is to say, what do we actually believe in? And how do we begot those beliefs?
 
 </details>
 
-**应答者（嘉宾）**：但要做到这一点，如果不直面这些争端是很困难的。关于 AIPAC（美以公共事务委员会），我认为 AIPAC 代表的是另一个时代的声音和完全不同的以色列。很多人更关心医疗保健等国内基本民生。
+我只是觉得，我们说下面这句话会容易得多：好，这就是下一步。我们大概不应该资助这支军队。我们大概不应该无条件地资助任何军队。我们大概不应该为这个特定政府的行动打掩护——在法庭上，这些行动最低限度是战争罪，最高限度是种族灭绝。我们大概不应该花钱去买一种额外的安全感，这种做法本质上是在替选民买单，让他们不必就如何保护自己、如何行事做出符合民主理性的决定。我觉得这些事情是我们应该能达成一致的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: But to do this, it is hard not to address these challenges head-on. As for AIPAC, I think AIPAC represents another era and a very different Israel, while many people are struggling and just care about basic issues like health care.
+And I just think it's a lot easier for us to say, all right, here's the next step. We probably shouldn't be funding this military. We probably shouldn't be unconditionally funding any military. We probably shouldn't be running cover for the actions of this particular government, which at the minimum were war crimes, at the maximum were genocide in the courts of law. And we probably shouldn't be buying an added level of security that basically buys an electorate out of having to make democratically rational decisions about how to protect and how to behave. I think those things are things we should agree upon.
 
 </details>
+
+当然，不是所有人都会同意我，我理解。我也理解，在这场辩论的双方，我们都在面对大量的创伤，非常多的创伤。我理解，对于很多美国犹太人来说，有大屠杀的创伤，有需要一个避难所的迫切感。我理解这一点。我也理解，对于很多巴勒斯坦裔美国人和世界各地的巴勒斯坦人来说，有“灾难日”（Nakba）的创伤，有大批人民被告知过几天就能回家、结果却再也没能回去的那场大流离失所。
+
+<details><summary>Original English</summary>
+
+Now, not everybody is going to agree with me, I get it. And I also understand, on both the sides of this debate, we're also dealing with a lot of trauma, a lot of trauma. I understand that for a lot of Jewish Americans, there's the trauma of the Holocaust and the need to have a refuge. I understand that. And I also understand that for a lot of Palestinian Americans and Palestinians everywhere, there's the trauma of the Nakba and the great displacement of people told that they were just going to be able to come home in a couple of days, never ever to be able to go back.
 
-### 国际司法、权力失衡与历史创伤
+</details>
 
-**提问者 / 对话者**：我同意你的看法，巴勒斯坦问题是一个长期存在的现实因素。人们越来越希望看到国际社会能够不带偏见、依法依规地审理这些纷争。但国际刑事法院（ICC）并没有军队来强制执行判决。
+我们必须能够创造出一种环境，让这两个都深受创伤的民族能够展开一场建立在原则之上的对话。但对我来说，答案必须是原则。必须是。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: I agree with what you said; the long-term Palestinian factor is real. More and more, there is interest in having the world resolve these matters judicially and deliberately. But international courts like the ICC are not enforced by military forces.
+We've got to be able to create the circumstances within which both of these deeply traumatized people can have a conversation built on principle. But to me, the answer has to be principle. It has to be.
 
 </details>
+
+### 推荐书籍
 
-**应答者（嘉宾）**：犹太人认为这是他们唯一的庇护所和国家，但现实中存在着巨大的权力失衡（imbalance of power）。这场冲突没有给任何人带来好处。不仅是内塔尼亚胡政府的问题，当前的政局与军援政策让我们深陷其中。
+**[Ezra Klein]**: 我们就停在这里。Ezra，最后一个问题：你会向听众推荐哪三本书？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: On the other side, Jewish people feel this is the only state they have, yet there is a severe imbalance of power. This conflict brings no good. It is not just about Netanyahu, but about the policies that subsidize and perpetuate the violence. It must be said.
+**[Ezra Klein]**: That's where we'll end. Ezra, final question, what are three books you'd recommend to the audience?
 
 </details>
 
-**提问者 / 对话者**：Ezra，你说得对。无论是在党内初选还是更深层的政治博弈中，大家都清楚局势可能会变得更糟。在涉及这个国家的政策上，我们不能再掩盖战争与种族灭绝带来的严重指控。
+**[Abdul El-Sayed]**: 我想了一下，也许是移民子女那种事事要争强好胜的劲头，我准备了四本，如果可以的话。第一本是David Halberstam的《最优秀与最聪明的人》（The Best and the Brightest）。我觉得它对精英主义、机构优先事项和群体思维的本质做了极其精彩的观察。这本书讲的是越南战争，以及我们如何在一群“最优秀、最聪明的人”带领下磕磕绊绊地搞砸了它——这些人拥有所有的文凭和履历，却没有常识，也没有对我们实际在做的事情产生任何道德投入。第二本是《娱乐至死》（Amusing Ourselves to Death）。我知道你经常提到它，但……
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer / Speaker**: Ezra, you're right. You think deeply about this question. In primaries and at a deeper level, people know that things could get worse. When it comes to our policy toward this country, we cannot hide these issues of war and genocide in the courts.
+**[Abdul El-Sayed]**: So I thought this through and maybe this is a child of immigrant overachiever thing, but I've got four, if that's okay. So the first one is The Best and the Brightest, David Halberstam. And I think it's just an incredible observation on the nature of elitism, institutional priorities, group think. It's about the Vietnam War and the ways that we bungled our way through it with the best and the brightest. Folks who had all the credentialing, but none of the common sense and none of the moral engagement with what we were actually doing. The second is Amusing Ourselves to Death. I know you talk about it all the time, but, you know-
 
 </details>
 
-**应答者（嘉宾）**：我完全理解双方所承载的历史创伤。犹太群体承受着大屠杀（Holocaust）留下的深重创伤与寻求避难的记忆；而巴勒斯坦人民同样承受着“灾难日”（Nakba）带来的流离失所与巨大创伤。如果无法直面并弥合这些创伤，和平就无从谈起。
+**[Ezra Klein]**: Neil Postman写的？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Respondent**: I understand. I truly understand that there is a lot of trauma. There is the profound trauma of the Holocaust and the search for refuge; equally, there is immense trauma from the Palestinian Nakba. Both realities must be acknowledged.
+**[Ezra Klein]**: By Neil Postman?
 
 </details>
+
+**[Abdul El-Sayed]**: Neil Postman。我一想到Postman会怎么看TikTok就不寒而栗。他写这本书的时候还是电视时代，提出了“媒介即讯息”的想法。当你把两条完全矛盾的信息并排放在一起时，你把两条信息都拉低了智商。TikTok简直就是这样。它就是一台不断流动的机器：一边是跳舞热潮，一边是政治分析，紧接着第三条又在试着卖给你一顶帽子。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 8/8 -->
+**[Abdul El-Sayed]**: Neil Postman, I shudder to think what Postman would make of TikTok. Like, he was writing this in the era of TV, this idea that the medium is a message. And by juxtaposing two completely contradictory messages next to each other, you dumb down both of them. TikTok is literally that, right? It's just a machine that like flows, you know, on one hand, it's a dance craze. And the other one, it's a political analysis. And then the third one is trying to sell you a hat, right?
 
-### 结语与推荐书单
+</details>
 
-**主持人**：几天后就要回去了，我们不再……我们必须面对当前的处境与原则。但我有一个答案。这应该成为一项原则。就此，我们将结束本期节目。我们能给观众们做一些推荐吗？那么，我想了想，也许……
+但与此同时，它确实非常清楚地解释了我们当下政治对话的本质，也帮助我们理解注意力。政治就是把注意力和权力转化为民主的炼金术。所以你必须理解注意力是如何流动的，才能理解如何去引导它，并试着让人们去思考问题。我们做得最好的时候，其实是在做“信息娱乐人”。我希望社会上能有更多单纯传递信息的人，但我们就是信息娱乐人。你必须能够说些有意义的东西，同时又得用人们愿意继续看下去的方式说出来，因为外面能看的东西太多了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: мышқәак рышьҭахь аҩныҟа Уаҳа Ҳара ҳаҟазароуп Аҭагылазаашьақәа апринципқәа. Аха азы Аҭак сара исымоуп. be a principle. Лара иҟазар ауп. Абри аҟны Ҳара ҳалгап. Ҳара ҳтәы арекомендациа азура ахәаԥшцәа? Ус анакәха, сара дазхәыцит, иҟалап
+And, but at the same time, it does really clearly explain the nature of our political conversation right now and understanding attention. You know, politics is the alchemy of, of turning attention and power into democracy. So you have to understand how attention moves to understand how to move it and to, to try to get people to think about things. Like, at our best, we're infotainers, you know? And I wish it was just more informers, but we're infotainers. You have to be able to say something meaningful, but say it in a way that people want to keep looking because there's so much to look at.
 
 </details>
 
-**嘉宾**：嗯，第一本是大卫·哈伯斯塔姆（David Halberstam）的著作。我认为那是一部无与伦比的作品，它写尽了那些“最出类拔萃的人”（The Best and the Brightest）所需要的一切。嗯，第二本关乎“娱乐至死”。我知道你……尼尔·波兹曼（Neil Postman）。每当我想起他，内心都深受触动。如果波兹曼活在当下，他会怎么看待TikTok？他写下那本书时正值电视时代，那是信息传播的媒介，但也必然存在彼此冲突的现实。TikTok不仅是一辆狂奔的信息载体，对吧？你知道的，人们看着滑稽的动作、热爱跳舞，但另一方面，难道不是这样吗？
+第三本是Heather McGhee的《我们的总和》（The Sum of Us）。我觉得你请她上过节目。这是一本非常棒的书，讲的是分裂——尤其是种族主义——如何阻碍我们建设共同的公共产品。而且我觉得，当你思考“全民医保”（Medicare for All）、思考在政治层面上会被提出的问题时，这本书能指引我们去思考我们将不得不回答的那些问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Ум, актәи, аа, " David Halberstam. Сара зеиԥш ыҟам Зегь змаз ауаа иаҭаху иҟасҵеит. Uh, second one аԥсра. Сара издыруеит уара САРА… Neil Postman. Сара дҵысуеит уи даназхәыцлак Аԥошьҭаныҟәгаҩ иҟаиҵон ТикТок. He wrote this in Ателевизор аамҭа, ари –ари адырраҭара ауп, насгьы, хымԥада Еиҿагылоу абзамыҟә. TikTok is Ааи? It's just a car, Иудыруама, илеиуашәа збо, акәашара абзиабара, даҽа ганкахьалагьы isn't that right?
+The third is The Some of Us, Heather McGee. I think you've had her on the show. A really great book about the way that division and racism in particular keeps us from being able to build collective public goods. And I think, you know, when you think about Medicare for All, you think about the questions that get asked at the political level. It helps to guide us on the questions we're going to have to answer.
 
 </details>
 
-**主持人**：嗯，与此同时也吸引了极大的关注。你知道，所以你应该让人们去思考一些事情。比如说，在这一年里，信息充斥着生活，你知道，到处都是信息。你想要表达某些观点，像这样不断添加各种观点。
+第四本是Alex Haley代笔整理的《Malcolm X自传》。我选这本书，是因为他在特定时代的成长历程，他愿意做一个像Jeremiah那样直言不讳的警示者，以及我们经常围绕民权运动的本质——你到底能向权力说出多少真相——展开的讨论，在当下都值得重温。但里面还有关于“向痛苦说真相”的内容。我觉得我们经常谈论“向权力说真相”，但我认为“向痛苦说真相”其实要难得多。我以一个读过医学院的人的身份说这句话：我现在意识到，在当下的政治中，如果我们要度过面临的这些挑战，我们必须变得更擅长向痛苦说真相。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Ум, насгьы Убри аамҭазгьы даара азҿлымҳара. Уара иудыруеит, . So, you should ауаа акы иазхәыцларц . Иаҳҳәап, ашықәс азы Аинформациа, иудыруеит, насгьы аинформациа. Уара Акы аҳәара Убас еиԥш аҳәара ацҵара .
+And then the fourth one is the autobiography of Malcolm X, as told to Alex Haley. And I picked that one because his coming of age in a particular moment, his willingness to be a Jeremiah, the conversation that we often have about the nature of the civil rights movement and how much truth to power you can actually share is worth revisiting right now. But there's also something about truth to pain. And I think we talk a lot about truth to power, but I think it's actually a lot harder to speak truth to pain. And I say that as someone who went to medical school, realizing that a lot of our politics right now, we've got to get a lot better at speaking truth to pain if we're going to get through some of these challenges that we have.
 
 </details>
+
+**[Ezra Klein]**: “向痛苦说真相”是什么意思？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What does truth to pain mean?
 
-### 公共品困境与政治反思
+</details>
 
-**嘉宾**：第三本是希瑟·麦吉（Heather McGhee）的《我们所有人的总和》（The Sum of Us）。啊，我与你感同身受。呃，公共品（public goods）。思考这个问题，在政治层面，它帮助我们将那些亟需解答的复杂问题逐一梳理并予以回应。是的，海莉（Helie）。嗯，我选择这个角度，是因为我们之间经常展开的讨论，其探讨的本质正是：真相究竟能达到怎样的程度？告诉政府吧，现在有必要审视这种视角。嗯，但这其中存在着某种痛苦。依我看，我们面对政府时，事实其实相当复杂。我作为一个人说这番话，政治与我们多次面临的诸多困境紧密交织在一起。
+**[Abdul El-Sayed]**: 直视权力的眼睛说“你在这件事上错了”，是一回事。但痛苦在某种程度上是很难讲道理的。因为当一个人身处痛苦之中、身处创伤之中时，他们看到的只有那种痛苦，可能看不到是什么导致了它。我清清楚楚地记得，有一次在创伤病房里，有一个受了枪伤的病人，我看着那位医生——那个病人块头很大，一直用手捂着自己的枪伤。急诊室里的所有医护人员都在试图把他的手从痛处、从他枪伤那个明显非常脆弱的地方拉开。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Ахԥатәи "Ҳара ҳаихшьаала" ауп. , Heather McGee. Аа, сара уара ушоу. Уф, public goods. Уф, азҵаара дазхәыцуа, Аполитикатә ҩаӡараҿы, ари Иҳацхраауеит Аҭак аҟаҵара зҭаху азҵаарақәа Иҟаҵатәхоит аҭак аҟаҵара. Уф, ааи Ҳели. Um, and I chose ари вариантуп, избан акәзар Лассы-лассы иҳамоу аицәажәара Ҳазлацәажәо аԥсабара ауп Шаҟа аиаша ыҟазар алшозеи? Аиҳабыра ираҳә, иаԥсоуп view now. Ем , аха иҟоуп акы ахьаа. Насгьы сгәанала ҳара Аиҳабыра рахь, аха ишыҟаҵәҟьоу Сара уи уаҩык иаҳасабала исҳәоит, Аполитика уи иадҳәалоу рацәоуп урҭ ауадаҩрақәа рҟынтәи зныкымкәа, иҳамоу.
+**[Abdul El-Sayed]**: It's one thing to, to look power in the eye and say, you're wrong about this. But there's a way in which pain is very difficult to reason with. Because when somebody's in their pain, they're in their trauma, they see that pain and they may not see what's causing it. So I remember just very explicitly being in a trauma ward with a gunshot wound patient and watching this doctor, this, this guy was just, I mean, he was a big guy with his hand on his gunshot wound. And the emergency room doctor, all the folks are trying to pull his hand off of his pain, that point of his gunshot wound, this clear vulnerability.
 
 </details>
 
-**主持人**：痛苦？面对政府以及……你说得不全对，但确实有需要考量的地方（to consider）。因为其背后有着错综复杂的原因。
+而这位医生非常冷静，她说：“所有人，停下。”然后她看着他的眼睛说：“我知道真的很疼。我很抱歉你来到这里，你不想在这里，我们也不想你在这里。但如果你不让我们处理它，你可能会死。所以我要把你的手拿开，好吗？因为我必须碰到那里，这样你才能活下去。”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: ахьаа? аиҳабыра рҿаԥхьа, насгьы Уара уиашам. Аха иҟоуп to consider. Избанзар, амзызқәа.
+And this doctor had the presence of mind, like, everyone, stop. And she looks in the eyes, like, I get that really hurts. And I'm so sorry that you're here, you don't want to be here, we don't want you to be here. But if you don't let us fix this, you could die. So I'm going to take your hand and I'm going to move it off, okay? Because I need to get there so that you can live.
 
 </details>
+
+她就是在向痛苦说真相——也就是说，他明白自己在医院里，需要治疗。但他也本能地不想让任何人碰那个伤口。我觉得，对于我们今天谈到的很多挑战来说，这是一个非常好的比喻。
 
-### 脆弱性、同理心与致谢
+<details><summary>Original English</summary>
+
+And she was speaking truth to pain, which is, he understands he's at the hospital, he needs care. But he also doesn't want anybody to touch the wound, which is a natural thing. And I think it is a, is a really great metaphor for how we think about a lot of these challenges we talked about today.
+
+</details>
 
-**嘉宾**：正因如此，我依然清晰地记得当时的场景。那是一种创伤，实实在在的创伤。医生所在的病房里，那些无法掩盖的伤口暴露无遗，从这个地方凸显出清晰的脆弱性（vulnerabilities）。这令人不得不“驻足深思”。后来她说，我完全理解，并且由衷敬佩。“很遗憾你在这里。”“你并不属于这里，你想留在这里吗？”“我们都不希望待在这个地方。”但如果不这样做，握住手，“我来照顾她，好吗？”换句话说，他明白她正躺在医院里。对于他来说，触碰到了别人的伤痛，本能的同理心油然而生。
+**[Ezra Klein]**: 我就这些。非常感谢你。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Убри аҟнытә сара даара Ибзианы исгәалашәоит уи зеиԥшраз. ахәра. ИАРА УБАС ахәра. And the doctor аҟәша иузахмырԥо Абри аҭыԥ аҟынтәи илабҿабоу vulnerabilities. Аригьы "Аанкылара." Нас лара Сара еилыскаауеит, насгьы даараӡа пату ақәысҵоит. It's a pity you're here. Уара уакәӡам Do you want to be here? Ҳара ҳакәӡам абра. Аха ус ҟаумҵар Унапы аанкыланы I'll take her, okay? Шьҭахьҟа даҽакала иуҳәозар, иара еиликаауеит Ахәышәтәырҭаҿы дышьҭоуп. Иара изы Аӡәы ахәра дакьысит, Иԥсабаратәу цәырҵроуп .
+**[Ezra Klein]**: I'd be all set. Thank you very much.
 
 </details>
 
-**主持人**：我认为这确实非常令人赞叹。如果能做到这一点，我将无比感激。衷心感谢！谢谢大家！
+**[Abdul El-Sayed]**: 谢谢你。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: And I think that this Даараӡа иџьашьахәуп I would be grateful. Гәыкала Иҭабуп. Иҭабуп.
+**[Abdul El-Sayed]**: Thank you.
 
 </details>
