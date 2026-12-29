@@ -6,12 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=DDvnXQ-TvLE
 speaker: Adam's Axiom
 tags:
-  - colonialism
-  - transatlantic-slave-trade
-  - mercantilism
-  - capital-accumulation
-title: 大英帝国财富密码：从殖民税收、种植园奴隶制到金融资本主义的掠夺闭环
-summary: 深入剖析大英帝国如何构建庞大的商业与殖民金融体系，涵盖孟加拉税收套利、加勒比甘蔗种植园奴隶制、东南亚橡胶产业链、对华鸦片贸易、航海法案垄断以及英格兰银行的信贷扩张，揭示帝国财富积累背后的制度暴力与资本运作。
+  - colonial-economy
+  - british-empire
+  - slavery
+  - trade-history
+  - banking-history
+title: 大英帝国殖民经济体系拆解：税收、种植园、贸易与金融的关联
+summary: 文章拆解大英帝国通过殖民税收、种植园奴隶制、原材料贸易、航运及银行业获利的机制，阐述这些环节如何相互关联并支撑帝国经济。
 insight: ''
 draft: true
 series: ''
@@ -20,80 +21,297 @@ area: society-thinking
 project: []
 people: []
 companies_orgs:
-  - East India Company
-  - Bank of England
+  - 东印度公司
+  - 英格兰银行
+  - Alexander and Sons
 products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 财政垄断与以战养战：东印度公司的税收资本化
+大英帝国靠殖民税收、种植园、原材料、贸易、航运、银行业和工业赚钱。甚至英格兰银行也在一名借款人无力偿还贷款后，最终拥有了两座加勒比海种植园以及上面被奴役的人。接下来，我们将逐一拆解这些类别，看看它们是如何赚钱的，以及它们之间如何相互关联。
 
-大英帝国积累财富的途径涵盖殖民税收、种植园原材料、贸易垄断、远洋航运以及银行业等关联产业。**英格兰银行**（Bank of England: 成立于1694年的英国中央银行与政府借贷机构）甚至最终接管了位于加勒比海的两处种植园及其奴隶资产，原因正是借款人未能按期偿还债务。在所有这些获利途径中，**殖民税收**（Colonial Taxation: 帝国通过政权力量强征的属地赋税）是最具掠夺性的手段之一。
+<details><summary>Original English</summary>
 
-以印度孟加拉为例，**东印度公司**（East India Company: 英国特许在亚洲开展贸易与领土征服的垄断组织）探索出了一条迫使被征服人口为英国贸易提供资金的运作路径。早期，公司从英国运送金银等贵金属，在孟加拉购买棉花和丝绸等织物并转运国外销售。然而在1765年获得孟加拉的征税权（Diwani）后，这一资金链彻底改变：公司开始直接扣留当地税收的一部分，作为在当地采购货物的本金。由此，原本需要跨国结算的贸易演变成了由被殖民者税款自我资助的强权采购，剩余税金则直接用于维系当地行政机构与庞大私军，将军事征服、税收索取与商业利润紧密捆绑为一个闭环。
-
-<details>
-<summary>Original English</summary>
-
-大英帝国赚的钱：殖民税收、种植园原材料、贸易、船运，银行业以及相关行业。甚至包括英格兰银行，最终变成了拥有两处房产、加勒比种植园以及那里的奴隶人们，因为借款人失败了偿还贷款。
-
-这些类别中的每一个，我们来看看它们怎么样赚钱的方式，这一切都是有关的。让我们从殖民税开始。在孟加拉，东印度公司找到了方法迫使被征服者人口融资贸易。公司是英国人在亚洲，并将它们卖给了国外。她买孟加拉语棉和丝绸，用布料换取黄金和从英国运来的银。In 1765，该公司收到了孟加拉邦的税收款权。更早之前已更改，现在该公司可以使用税款的一部分收入在本地采购 sales there。面料还是买了，但是现在本地资助了这项购买。税收检查员应对销售产品毫无意义。部分税收收入也用于行政和 army company，等于他帮忙支持政府和公司。税收系政治控制 with trade。
+The British Empire made its money through colonial taxes, plantations, raw materials, trade, shipping, banking, and industry. Even the Bank of England ended up owning two Caribbean plantations and the people enslaved on them after a borrower failed to repay a loan. So we're going to break down each of these categories, see how they made money, and how they all connected.
 
 </details>
 
-### 血腥积累与劳动力掠夺：加勒比海种植园与全球商品链
+先从殖民税收说起。在孟加拉，东印度公司想出了一个办法，让自己统治的民众出钱支撑公司的贸易。这家公司是一家英国企业，在亚洲采购商品并销往海外。它用从英国运来的黄金和白银作为部分货款，购买孟加拉的棉布和丝绸。
 
-在加勒比海地区，帝国的收入直接建立在对被奴役人群的极端人身占有之上。一勺英国人日常消费的蔗糖背后，绝不仅仅是农作物的单纯栽种。在加勒比海的**甘蔗种植园**（Sugar Plantation: 以非洲黑奴为核心劳动力的单一作物殖民农业单元），被奴役者在武装强迫下高强度劳作以榨取原糖，随后被运过大西洋进行提炼与分销。这种丰收喂养了无数庞大的商业组织，但劳工本身被依法视为主人的财产，被彻底剥夺了选择雇主、谈判工资与人身迁徙的全部自由。
+<details><summary>Original English</summary>
 
-种植园的高额运营开销（包括设备采购、供应链运输及债务支付）外溢至英国本土，滋养了庞大的债权人网络、保险机构与物料供应商。当廉价糖流向英国商店时，普通消费者实际上被嵌入了一条漫长而残忍的跨大西洋劳工链。到了20世纪初，对原材料的饥渴进一步蔓延至马来亚的**橡胶产业链**（Rubber Supply Chain: 支撑工业化电气绝缘与汽车产业的核心种植园网络）。工人们割取橡胶树的白色胶乳制成生胶，投资人通过成立合资公司出资圈地、招募劳工并坐收分红。亚洲本土企业家也参与其中，资本形态从单一的地理转移深化为跨国资本的股份合谋。
-
-<details>
-<summary>Original English</summary>
-
-在加勒比海，收入取决于人们。A spoonful of sugar 结果不仅仅是种植农作物。种植园加勒比海被奴役的人长大 for raw sugar。这穿过大西洋提炼和销售。所有者出售所得收成。商人赚的钱组织运输和销售。炼油厂转化后的原料，每件产品含糖量买消费者。一次丰收支撑多种类型的企业。
-
-但那些参与被视为财产。他们无法自由去或谈判工资。他们的被迫工作以武力夺取，所得收益他们的工作属于别人的。并非如此意味着保留种植园什么也没有，它需要花费。业主已付费设备、用品、运输和债务。关键在于雇员被剥夺自由决定是否为谁工作工作以及从事哪方面的工作状况。
-
-来自这出来了远远超出这个圈子，英国公司已售商品这种经济，以及债权人和保险公司为其提供资金各个部分。所以，当糖价下跌时英国人商店，价格将买家与更长劳动链，该产品遥远的国度有价值的。
-
-工厂创造了对它们所用材料的需求他们自己。Let's take rubber。20世纪初用于电气绝缘电线。树马来亚成为产业链供应的一部分。工人们正在收集它的乳白色汁液，乳胶，橡胶是为了运输并出售制造商。创建农场开始捐赠利润。需要劳动力。投资者融资无法保证有利。帮助创建公司，谁买了橡胶种植园财产，希望收到款项从利润中商业。这意味着 without sending。但英国投资者参与者。当地的亚洲企业家帮助发展行业，有些已经成为这些股东。该房产是比只是一次转账只有一个另一个国家。这个类别与种植园的概念。一个描述经济，其他——它由什么供应？产品。我们并非必须计数同一个售出两次。生产只有物质需要访问权限对客户而言，交易规则帮助决定谁获得此权限。
+Let's start with colonial taxes. In Bengal, the East India Company found a way to make the people it ruled help pay for its trade. The company was a British business buying goods in Asia and selling them overseas. It bought Bengal's cotton and silk cloth using gold and silver brought from Britain to help pay for it.
 
 </details>
 
-### 武力重构的自由贸易：鸦片走私与《航海法案》的航运霸权
+1765年，它获得了在孟加拉征税的权利。税收原本就存在，改变的是谁来掌控这笔钱。公司现在可以用其中一部分税收收入购买当地布匹，运回英国并在那里出售。布匹依然是买下来的，但周围的民众分担了这笔采购的资金；既当买家又当收税人，这带来了相当大的优势。
 
-贸易能够持续获取暴利的根本前提，在于帝国凭借国家暴力改变了市场交换的规则。英国对**中国茶叶**（Chinese Tea: 18至19世纪英国大宗进口的硬通货消费品）的极度渴望曾导致大量白银外流，而中国市场对英国工业品需求匮乏。为了扭转白银流失的贸易逆差，东印度公司选择将印度生产的非法**鸦片**（Opium: 致命的精神麻醉毒品）大规模武装走私至中国。
+<details><summary>Original English</summary>
 
-当中国清朝政府于1839年开展禁烟查缉时，英国直接诉诸坚船利利炮发动鸦片战争，并在1842年《南京条约》后迫使中国开放口岸并割让香港。这一案例深刻展现了军事霸权如何凌驾于常规市场之上，在不建立全境正式殖民统治的前提下强行榨取巨额特权。与此同时，为了保障帝国的航运网络，英国议会长期颁布并实施**《航海法案》**（Navigation Acts: 规定英国及其殖民地贸易必须使用英国或殖民地船只的重商主义法律），强制要求特定殖民地商品必须先转口英格兰才能销往欧洲其他市场，人为锁定了港口、仓储、修理与货运服务的独占垄断利润。
-
-<details>
-<summary>Original English</summary>
-
-贸易带来了商品比让他们付出了代价采购和送货。帝国改变条件，贸易。让我们考虑一下英国人对中国茶的渴望。英国商人需要银为了购买它，但中国的需求改用银。其中一个答案鸦片。East Indies 该公司出售这些都是非法的中国。即将到来金融商品。公司销售所得印度的毒品。商家的收入在他进一步转售。卖茶人产品，但这些付款方式有关的。中国人政府试图鸦片。In 1839 中国官员英国已经开始战争。胜利之后1842年的英国对英国人来说贡献和中国整体而言并非如此。英国殖民地。这是一个如何军事力量商业特许权超出限制正式的殖民规则。
-
-盈利交易不仅仅是买家。她可以状况。以及所有人需要一位 will transport it。不是一直需要摄入糖分或卖茶赚钱，There's money in this。能是要收取费用他们的交通工具。商人是需要一个地方船主拿走了交通费货物，然后付款全体人员，为该船服务并掩盖了其他情况。机票费用。那，剩下的东西可能实现盈利。沉船或代价高昂的延误本来可以把它击落的化为乌有。英国支持的端口更多企业沿着这条路走。船舶需要有维修工作，补给品。货物需要存储和更远运输。这些创建了服务收入而商品穿过了它们。
-
-很久议会也有助于确定，他们的船只汇找到工作。导航限制了更大部分贸易英格兰及其殖民地英语或殖民船舶。一些殖民地商品必须通过在他们之前是英格兰发送给其他人 European markets。它指导业务某些端口。英国并非刚刚参加了比赛提供最便宜的配送方式。这些规则纵观历史帝国。但他们展示如何。
+In 1765, it gained the right to collect revenue in Bengal. Taxes already existed. What changed was who controlled the money. The company could now use some of those tax receipts to buy local cloth, ship it to Britain, and sell it there. The cloth was still being purchased, but the surrounding population was helping finance the purchase, being both the customer and the tax collector, was quite an advantage.
 
 </details>
 
-### 债务、特权与制造帝国：金融资本对实体产业的全面吸血
+对农民和织布工来说，压力却朝相反的方向传导。公司想要更多的税收和更便宜的商品。农民在苛求下苦苦挣扎，手工业者则被迫以低价出售。一部分税收还用于支付行政开支和公司的军队。收一英镑税并不意味着赚一英镑利润，但它能帮助支付维持公司统治的武装力量。税收把政治控制与贸易联系在了一起。
 
-作为超级垄断实体的东印度公司集多重职能于一身：它既是商业特许机构，拥有对亚洲贸易的垄断权，又具备国家职能，拥有私人军队并征收巨额领土税款。然而，过度扩张与战争债务同样使其面临财务危机，最终在1857年印度民族大起义之后，公司被剥夺权力，印度管辖权于1858年直接移交英国王室。这一过程表明，私人投资者、官僚与国家机器之间的利益同盟始终建立在残酷的信贷与资产杠杆之上。
+<details><summary>Original English</summary>
 
-现代金融与信贷正是驱动这一帝国机器的核心。以1694年建立的英格兰银行为代表，信贷机制将未来的国家税收与远洋利润提前折现。在私营部门，当西印度群岛的种植园主因破产而无法还款时，伦敦的抵押银行便直接接管这些甘蔗种植园与奴隶所有权，金融资本与奴隶劳动在此无缝交融。
+For farmers and cloth makers, the pressure ran the other way. The company wanted more revenue and cheaper goods. Peasants struggled with the demands, while artisans were pushed to sell at low prices. Some revenue also paid for administration and the company's army. Collecting a pound didn't mean making a pound of profit, but it could help pay for the forces supporting company rule. Taxes connected political control to trade.
 
-进入工业革命时期，以**曼彻斯特棉纺织业**（Manchester Cotton Mills: 英国工业革命核心产业，以蒸汽动力纺纱与织布为特征）为代表的现代制造部门，高度依赖美洲奴隶种植园廉价供给的原棉，并将工业制成品返销回被摧毁本土手工业的印度。历史学家至今仍在探讨奴隶制、化石能源、技术创新与自由劳动对工业革命的各自贡献权重，但不可否认的是：税收养活军政、暴力保障航运、金融催生杠杆、工厂加工原料，大英帝国的财富本质，正是这一庞大系统对全球资源、劳动力与生命的系统性剥削与精准吸血。
+</details>
 
-<details>
-<summary>Original English</summary>
+在加勒比海种植园，另一项收入来源依赖于对他人的劳动控制。英国人吃下的一勺糖，背后远不止有人种下庄稼那么简单。在加勒比海的甘蔗种植园里，被奴役的人种植并砍伐甘蔗，然后将其加工成原糖。这些糖被装进木桶，跨越大西洋运去精炼和销售。
 
-一家企业收到特别有价值特权——Ost-印度公司，以及它的所有者正在等待利润。我们已经印度河公司征收的税款和已售商品。现在我们来看一下。投资者可能投资资金参与其中财产。公司用过的资金他们的支持正在等待与拥有这些股份相关。它的优势不仅参与其中资金。其法规重大权利与亚洲进行贸易。开始这样的企业本身平等对待。并非如此这意味着该公司控制了所有人亚洲贸易商或全部交易亚洲境内。随着时间的推移她还拍到了领土，维持军队和已收取的收入。一家有抱负的企业利润执行权力政府。这就是原因该公司连接我们几个类别。她可以进行商品贸易，征收税款组织运输和使用您的支持情况。但是这些权威人士在经济上取得了成功无敌的。危机提交给政府救援和1857年起义之后权力交接之年英国人1858年加冕。私人投资者公司官员和英国它们并非兴趣所在。
+<details><summary>Original English</summary>
 
-我们意见一致 one balance。不等到钱会到账的。联系债权人。贷款允许花费通常来自以百分比表示。为了这些债权人百分比为利润。为了费用。Governments also 借来的钱。In 1694 百万英镑英镑。债权人自信将贷款帮助所有必要的税。而这关于种植园甘蔗种植园软件支付。在那之后作为一家公司破产种植园。银行伦敦变成了所有权加勒比海地区的人们游泳池。两者之间的联系银行业和种植园奴隶制有时真直接。财政生产，从他那里带来收入和转移所有权债务仍然存在未付。
+On Caribbean plantations, another source of income depended on control over people's labor. A spoonful of sugar in Britain began with much more than someone planting a crop. On Caribbean sugar plantations, enslaved people grew and cut the cane, then processed it into raw sugar. That sugar went into barrels and across the Atlantic to be refined and sold.
 
-行业合并了另一个一组这样的连接。棉花包和卷成品面料——这不一样的产品。英国生产者收入货币，转换寻找买家对结果。在曼彻斯特机械化纺纱厂和编织大量织物。工厂主已支付棉花款项设备、燃料和薪资和然后尝试出售布料比这些成本更贵。工厂停工供应不足边界。大的棉花的一部分多亏了南美洲，即使在美国独立了。商业网络英国达到远远超出它所处的领土规章制度。印度也变得重要销售市场英国改变了。公司而后来英国工厂卖掉了他们的殖民地通道奴隶制是这部分故事，以及活力，合格的劳动力和投资。历史学家正在争论他们的亲戚贡献。一个因素这并不能解释一切。工业革命。
+</details>
 
-但现在我们可以税收资助贸易和管理。商品。Their ships 已运输。公司组织商业。债权人工厂转变在每个阶段不同的人薪水，或利润。其他的并失去了控制资源。帝国赚来的钱多亏了这一点有关的活动。那问谁控制了所有人舞台，谁接受了成本。
+种植园主从收成中获得收入。商人通过组织和销售赚取差价。精炼商把原糖加工成顾客愿意购买的产品。一次收成养活了好几门生意，但在种植园里干活的人却被当作财产对待。他们不能自由离开，也不能谈判工资。他们的劳动是被暴力强迫的，劳动成果归他人所有。
+
+<details><summary>Original English</summary>
+
+The plantation owner received money from the crop. Merchants could earn from arranging and selling it. Refiners turned raw sugar into a product customers would buy. One harvest supported several businesses, but the people doing the plantation work were treated as property. They couldn't freely leave or negotiate wages. Their labor was compelled by violence, and the proceeds belonged to others.
+
+</details>
+
+这并不意味着经营一座种植园不需要成本。种植园主需要支付设备、物资、运输和债务等费用。关键在于，工人们被剥夺了决定是否工作、为谁工作以及按什么条件工作的自由。
+
+<details><summary>Original English</summary>
+
+That doesn't mean a plantation cost nothing to run. Owners paid for equipment, supplies, transport, and debts. The point is that the workers were denied the freedom to decide whether to work, for whom, and on what terms.
+
+</details>
+
+这笔钱的流向也不止于种植园主。英国企业向这一经济体系出售物资，放贷人和保险商也为其中一部分提供融资。所以，当糖摆上英国商店的货架时，它的价格把顾客与一条涵盖劳动、所有权和强制力的漫长链条联系在了一起。
+
+<details><summary>Original English</summary>
+
+The money also reached beyond people who owned plantations. British businesses sold supplies into this economy, and lenders and insurers financed parts of it. So when sugar arrived in a British shop, the price connected the customer to a much longer chain of work, ownership, and coercion.
+
+</details>
+
+而且，糖并不是唯一让遥远土地变得值钱的商品。工厂正在为自己无法生产的原材料创造需求。
+
+<details><summary>Original English</summary>
+
+And sugar wasn't the only commodity that made distant land valuable. Factories were creating demand for materials they couldn't produce themselves.
+
+</details>
+
+以橡胶为例。到20世纪初，汽车需求的增长意味着轮胎需求的增长。橡胶还被用来包裹电线作为绝缘材料。马来亚的一棵树就这样成了工业供应链的一部分。工人采集它乳白色的树液，也就是乳胶，然后将其加工成可以运输并卖给制造商的橡胶。
+
+<details><summary>Original English</summary>
+
+Take rubber. By the early 20th century, growing demand for cars meant growing demand for tires. Rubber also insulated electrical wires. A tree in Malaya had become part of an industrial supply chain. Workers collected its milky sap, called latex, which was processed into rubber that could be transported and sold to manufacturers.
+
+</details>
+
+在橡胶树产生回报之前，建立一座种植园需要投入资金。土地、种植、维护和人工都要花钱。投资者资助的是未来的收成，但谁也无法保证未来的价格会如人所愿。
+
+<details><summary>Original English</summary>
+
+Building an estate took money before the trees produced a return. Land, planting, upkeep, and labor all had to be paid for. Investors were funding a future harvest with no guarantee that future prices would cooperate.
+
+</details>
+
+伦敦的经纪人协助组建公司，收购马来亚和新加坡的橡胶园。投资者购买股份——也就是所有权的一部分——希望从企业的盈利中获得分红。这意味着身在英国的人，不需要亲自种植或运输任何东西，就能从数千里外的种植园获得收入。
+
+<details><summary>Original English</summary>
+
+London brokers helped form companies that bought rubber estates in Malaya and Singapore. Investors bought shares, meaning pieces of ownership, hoping to receive payments from the business's earnings. That meant someone in Britain could receive income from an estate thousands of miles away without personally growing or shipping anything.
+
+</details>
+
+但参与其中的并非只有英国投资者。当地的亚洲企业家也推动了这个行业的发展，其中一些人还成了这些伦敦公司的股东。所有权结构比一个国家把一切拱手让给另一个国家要复杂得多。
+
+<details><summary>Original English</summary>
+
+But British investors weren't the only people involved. Local Asian entrepreneurs helped develop the industry, and some became shareholders in those London companies. The ownership was more complicated than one country handing everything to another.
+
+</details>
+
+这一类别与种植园有所重叠。前者描述的是庄园本身，后者描述的是它的产出所供应的领域。我们不应该把同一笔销售计算两次。生产原材料只是其中一步，它还需要触达客户，而贸易规则决定着谁能获得这种准入。
+
+<details><summary>Original English</summary>
+
+This category overlaps with plantations. One describes the estate, the other what its output supplies. We shouldn't count the same sale twice. Producing the material was only one step. It still needed access to customers, and trade rules helped decide who got that access.
+
+</details>
+
+### 贸易、航运与特许公司
+
+只要商品的售价高于采购和运输成本，贸易就能赚钱。帝国的权力还能改变这种贸易得以进行的条件。想想英国对中国茶叶的巨大需求。英国商人需要白银来购买茶叶，但中国对英国产品的需求并不足以换回足够的白银。其中一个解决办法就是印度鸦片。
+
+<details><summary>Original English</summary>
+
+Trade earned money when goods could be sold for more than the cost of buying and delivering them. Imperial power could also change the terms on which that trade happened. Consider Britain's appetite for Chinese tea. British merchants needed silver to buy it, but Chinese demand for British products didn't provide enough silver in return. One answer was Indian opium.
+
+</details>
+
+东印度公司在印度把鸦片卖给私人贸易商，再由他们非法走私到中国。所得款项有助于资助购买茶叶和其他中国商品。公司通过在印度出售鸦片赚钱，贸易商通过转售鸦片赚钱，茶商通过另一种商品赚钱，但这些资金流彼此相连。
+
+<details><summary>Original English</summary>
+
+The East India Company sold opium in India to private traders, who supplied it to China illegally. The proceeds helped finance purchases of tea and other Chinese goods. The company earned from selling the drug in India. Traders earned from selling it onward. Tea sellers earned from a different product, but the payments were connected.
+
+</details>
+
+中国政府试图镇压鸦片贸易。1839年，中国官员查获并销毁了外国商人持有的鸦片存货。英国随之发动战争。1842年英国获胜后，《南京条约》开放了五个通商口岸供英国贸易，要求中国支付赔款，并将香港岛割让给英国。中国整体上并不是英国的殖民地。这是一个用军事力量在正式殖民统治之外强迫对手做出商业让步的例子。
+
+<details><summary>Original English</summary>
+
+China's government tried to suppress the opium trade. In 1839, Chinese officials seized and destroyed stocks held by foreign merchants. Britain went to war. After Britain's victory in 1842, the Treaty of Nanking opened five ports to British trade, required China to pay an indemnity, and ceded Hong Kong Island to Britain. China as a whole wasn't a British colony. This is an example of military power forcing commercial concessions beyond formal colonial rule.
+
+</details>
+
+因此，有利可图的贸易可能不仅仅取决于找到愿意购买的客户，还可能取决于强迫一个政府接受新的条款；而且每批货物依然需要有人来运送。
+
+<details><summary>Original English</summary>
+
+A profitable trade could therefore depend on more than finding willing customers. It could depend on forcing a government to accept new terms, and every cargo still needed someone to carry it.
+
+</details>
+
+你并不一定需要拥有糖或茶才能靠它们赚钱。你可以靠运送它们来收费。商人需要船上的舱位。船东收取运费，然后支付船员工资、维护船只并承担其他航行成本。剩下的部分才可能是利润。一次沉船或昂贵的延误就可能让利润化为乌有。
+
+<details><summary>Original English</summary>
+
+You didn't always need to own the sugar or the tea to earn money from it. You could charge to move it. A merchant needed space aboard a ship. The ship owner charged for carrying the cargo, then paid the crew, maintained the vessel, and covered other voyage costs. What remained could be profit. A wreck or an expensive delay could wipe it out.
+
+</details>
+
+英国的港口支撑着围绕这段航程的更多生意。船只需要维修和补给，货物需要卸货、仓储和后续转运。这些服务在货物流经时创造了收入。
+
+<details><summary>Original English</summary>
+
+British ports supported more businesses around that journey. Ships needed repairs and supplies. Cargo needed unloading, storage, and onward transport. Those services created income as goods passed through.
+
+</details>
+
+在很长一段时间里，议会还决定着谁的船能接到生意。《航海法》将英格兰与其殖民地之间的大部分贸易限制在英格兰船只或殖民地船只上。一些殖民地货物必须先经过英格兰，才能运往其他欧洲市场。这就把生意导向了特定的承运商和港口。
+
+<details><summary>Original English</summary>
+
+For a long period, Parliament also helped determine whose ships got the work. The Navigation Laws restricted much trade between England and its colonies to English or colonial ships. Some colonial goods had to pass through England before being sent to other European markets. That directed business towards particular carriers and ports.
+
+</details>
+
+英国并不只是在竞争提供最便宜的运输服务，它还在制定保护本国航运业的规则。这些规则后来发生了变化，并最终被废除，因此它们并不能解释帝国历史上每一次航行。但它们说明了商业收入是如何建立在政治特权之上的。有一家企业获得了尤其宝贵的特权，那就是东印度公司，而它的所有者期待着回报。
+
+<details><summary>Original English</summary>
+
+Britain wasn't simply competing to offer the cheapest delivery. It was writing rules that protected its own shipping. Those rules changed and were eventually dismantled, so they don't explain every voyage throughout the empire's history. But they show how commercial income could rest on political privileges. One business had received especially valuable privileges of its own: the East India Company, and its owners expected a return.
+
+</details>
+
+我们已经见过东印度公司收税和卖货了。现在从投资者的角度来看看它。投资者可以把钱投入这家公司，以换取其部分所有权。公司利用这些资本支持运营，股东则期待股息——也就是与持有这些股份挂钩的派息。
+
+<details><summary>Original English</summary>
+
+We've already met the East India Company collecting taxes and selling goods. Now look at it from an investor's side. Investors could put money into the business in exchange for a share of its ownership. The company used capital to support its operations, and shareholders expected dividends, payments attached to owning those shares.
+
+</details>
+
+它的优势不仅仅是筹集到的资金。它的特许状赋予了它在英格兰与亚洲大部分贸易中的专营权。其他英格兰商人不能简单地按同等条件进入同一门生意。这并不意味着公司控制了每一个亚洲商人或亚洲内部的所有贸易。随着时间推移，它还获得了领土，维持着军队，并征收税款。一家为所有者追求回报的企业，行使着通常属于政府的权力。
+
+<details><summary>Original English</summary>
+
+Its advantage wasn't just the money it raised. Its charter gave it exclusive rights over much English trade with Asia. Other English merchants couldn't simply enter the same business on equal terms. That didn't mean the company controlled every Asian trader or all trade within Asia. Over time, it also acquired territory, maintained armies, and collected revenue. A business pursuing returns for owners was exercising powers normally associated with government.
+
+</details>
+
+正因如此，这家公司把我们提到的好几个类别串联了起来。它可以交易商品、征税、安排航运，并动用武力来维护自己的地位。但这些权力并没有让它在财务上战无不胜。危机带来了政府救助和日益严格的监管。1857年起义之后，统治权在1858年移交给了英国王室。私人投资者、公司官员和英国国家之间有相互关联的利益，但他们并不是共用一本账目和一个余额的单一主体。
+
+<details><summary>Original English</summary>
+
+That is why the company connects several of our categories. It could trade goods, collect taxes, arrange shipping, and use military force in support of its position. But those powers didn't make it financially invincible. Crises brought government rescues and increasing oversight. After the uprising of 1857, rule passed to the British Crown in 1858. Private investors, company officials, and the British state had connected interests, but they weren't one account with one balance.
+
+</details>
+
+### 金融与工业的连接
+
+无论是强大的公司还是政府，都不能总是等到钱到账再花。两者都可以求助于放贷人。借贷让人现在就能花钱，代价是承诺将来偿还，通常还要附带利息。对放贷人来说，利息是收入；对借款人来说，利息是成本。
+
+<details><summary>Original English</summary>
+
+And neither a powerful company nor a government could always wait for money to arrive. Both could turn to lenders. Lending let someone spend money now in exchange for a promise to repay it, usually with interest. For the lender, that interest was income. For the borrower, it was a cost.
+
+</details>
+
+政府也借钱。1694年，新成立的英格兰银行借给了政府120万英镑。议会征税的能力让放贷人相信，政府债务能够得到偿付。借贷帮助政府在所有必要税款收齐之前就能资助战争。
+
+<details><summary>Original English</summary>
+
+Governments borrowed too. In 1694, the newly founded Bank of England lent the government 1.2 million pounds. Parliament's ability to raise taxes helped give lenders confidence that government debts would be serviced. Borrowing helped finance war before all the necessary taxes had been collected.
+
+</details>
+
+这又把我们带回了开头提到的那些种植园。在1772年的信贷危机期间，商业公司Alexander and Sons将财产抵押给英格兰银行作为信贷担保。其中包括位于格林纳达的两座甘蔗种植园以及上面被奴役的人。担保意味着，如果借款人未能偿还，放贷人可以主张取得这些财产。该公司在1774年前后破产后，银行和其他债权人接管了这些种植园。银行在1780年代获得了种植园的收入，最终完全占有这些种植园，并在1790年和1791年将它们出售。
+
+<details><summary>Original English</summary>
+
+And this brings us back to those plantations in the opening. During the credit crisis of 1772, the merchant firm Alexander and Sons pledged property to the Bank of England as security for credit. That included two sugar plantations in Grenada and the people enslaved on them. Security meant property the lenders could claim if the borrower failed to pay. After the firm went bankrupt around 1774, the bank and other creditors came into possession of the plantations. The bank received plantation income during the 1780s and eventually took full possession before selling them in 1790 and 1791.
+
+</details>
+
+就这样，伦敦的一笔金融债权变成了对加勒比海土地和被奴役者的所有权。银行业与种植园奴隶制之间的联系有时就是这么直接。金融可以为生产提供资金，从中赚取收入，并在债务违约时转移所有权。
+
+<details><summary>Original English</summary>
+
+So a financial claim in London became ownership of land and enslaved people in the Caribbean. The connection between banking and plantation slavery was sometimes that direct. Finance could fund production, earn income from it, and transfer ownership when debts went unpaid.
+
+</details>
+
+工业又把其中另一组联系聚集在了一起。一包棉花和一匹成品布并不是同一种产品。英国制造商通过把前者变成后者，并为成品寻找买家来赚钱。在曼彻斯特，动力机械让工厂能够大量纺纱和织布。棉纺厂主支付棉花、设备、燃料和工资的费用，然后力求以高于这些成本的价格把布卖出去。
+
+<details><summary>Original English</summary>
+
+Industry drew together another set of those connections. A bale of cotton and a roll of finished cloth aren't the same product. British manufacturers made money by turning one into the other and finding buyers for the result. In Manchester, powered machinery let factories spin and weave large quantities. Mill owners paid for cotton, equipment, fuel, and wages, then sought to sell the cloth for more than those costs.
+
+</details>
+
+这些工厂依赖来自海外的供应。很大一部分棉花来自美国南部被奴役者的劳动，甚至在美国独立之后依然如此。英国的商业网络延伸到了它所统治的领土之外。
+
+<details><summary>Original English</summary>
+
+The factories relied on supplies from abroad. Much cotton came from enslaved labor in the American South, including after the United States became independent. Britain's commercial network reached beyond the territories it ruled.
+
+</details>
+
+印度也成了英国制造布匹的重要市场。于是双方的关系发生了变化。公司曾经购买印度的纺织品，而后来英国的工厂把自己的产品卖到了印度。
+
+<details><summary>Original English</summary>
+
+India also became an important market for British manufactured cloth. So the relationship changed. The company had once bought Indian textiles, while later British mills sold their output into India.
+
+</details>
+
+殖民渠道和奴隶制是这段历史的一部分，同时还有机械、能源、熟练劳动和投资。历史学家对它们的相对贡献存在争论。单一因素并不能解释整个工业革命。
+
+<details><summary>Original English</summary>
+
+Colonial access and slavery were part of this history, alongside machinery, energy, skilled work, and investment. Historians debate their relative contribution. One factor doesn't explain the whole Industrial Revolution.
+
+</details>
+
+但我们现在可以看到这些类别是如何连接在一起的。税收资助了贸易和统治。种植园和其他生产者提供了商品。船只运送了它们。公司组织了这些业务。放贷人预支了资金，工厂则把原材料变成了产品。
+
+<details><summary>Original English</summary>
+
+But we can now see how the categories connect. Taxes finance trade and rule. Plantations and other producers supplied goods. Ships carried them. Companies organized the business. Lenders advanced money, and factories turned materials into products.
+
+</details>
+
+在每一个环节，不同的人获得了税收、工资、费用、利息或利润。另一些人则面临强制，失去了对自己劳动和资源的控制权。帝国正是通过这些相互关联的活动赚钱的。要理解它，就意味着要追问：是谁控制了每一步，是谁拿到了钱，又是谁承担了代价。
+
+<details><summary>Original English</summary>
+
+At each stage, different people received taxes, wages, fees, interest, or profits. Others faced coercion and lost control over their work and resources. The empire made money through those connected activities. Understanding it means asking who controlled each step, who got paid, and who bore the cost.
 
 </details>
