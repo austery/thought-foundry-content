@@ -7,153 +7,339 @@ source: https://www.youtube.com/watch?v=JLAbWBYF5OA
 speaker: Sandeep Swadia
 tags:
   - decision-making
-  - opportunity-cost
-  - identity-shift
-  - game-theory
-title: 看似金玉良言实则毁人生的六大陷阱：重构关于放弃、利他与自我进化的底层认知
-summary: 文章深度剖析了常被奉为圭臬的六大人格成长与成功学建议——永不言弃、独善其身、追逐激情、金钱无用、寻找另一半及本性难移。结合Slack的业务转型、好莱坞双雄合作、名厨茱莉亚·柴尔德等鲜活案例与神经科学洞察，揭示其片面性，并提出三维成本评估、非零和博弈思维与动态身份重构等系统性认知工具。
+  - self-improvement
+  - mindset
+  - life-advice
+  - personal-growth
+title: 六条常见人生建议的隐藏陷阱：从放弃到自我认知
+summary: 文章指出“永不放弃”、“只顾自己”等六条常见建议往往只说对了一半。作者通过个人经历和案例，分析了盲目坚持、零和博弈思维、盲目追随热情、金钱观、灵魂伴侣幻想及身份固化等误区，提出应结合成本框架、长期关系、现实可行性及动态自我认知来修正这些建议。
 insight: ''
 draft: true
 series: ''
-category: philosophy-wisdom
-area: society-thinking
+category: personal-growth
+area: life-family
 project: []
-people:
-  - Matt Damon
-  - Ben Affleck
-  - Julia Child
+people: []
 companies_orgs:
+  - Tiny Speck
   - Slack
   - Salesforce
-products_models: []
-media_books: []
+  - MIT
+products_models:
+  - Glitch
+  - Slack
+media_books:
+  - 心灵捕手
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 识别伪坚持：运用“三维成本框架”果断止损
+有些人生建议听起来很美好，却可能毁了你的人生。每天，你都会被各种建议淹没。如果我冒昧一点，也来提几条建议。不管你往哪儿看，总有人忙着告诉你该怎么做。快买这个。别乱买东西。在图钉工厂里一定要穿鞋。
 
-社会舆论与大众文化总是不断向我们灌输各类人生建议，但其中最常见且极具毁灭性的说教莫过于**“永不放弃”**（Never give up）。盲目的坚韧往往与固执无异：坚持是在目标依然具有战略价值时的专注前行，而固执则是不顾现实反馈与沉没成本的盲目硬撑。许多人深陷一份消耗精力的工作或一段毒害性的关系中，正是因为将“退出”等同于“失败”。
+<details><summary>Original English</summary>
 
-在商业与真实世界中，适时战略性放弃不仅必要，更是巨大机遇的催化剂。2012年，游戏公司 **Tiny Speck** 面临资金即将耗尽的生死关头，其创始人做出了艰难的决定——关停核心网络游戏 **Glitch**，并遣散员工。然而，团队在开发过程中为了解决内部协作痛点而打造的即时通讯工具，却从一个副项目转变为颠覆行业的核心产品，这便是后来被 **Salesforce** 以约280亿美元收购的协同办公软件 **Slack**。若没有对最初梦想的果断放弃，商业史上最成功的企业级软件之一便不可能诞生。
-
-要在困局中理性研判应当坚持还是放弃，我们可以借助**“三维成本框架”**（Three-Cost Framework）进行系统性推演：
-1. **未来成本**（Future Costs）：改善当前境况到底需要再投入多少资源？所需的条件与改变在现实中是否具备可行性？
-2. **沉没成本**（Sunk Costs）：评估你是为了未来的确定回报而留下，还是仅仅因为放不下此前投入的时间、精力与金钱？必须清醒意识到，“重来”固然艰难，但长期的隐性内耗与持续伤害代价更高。
-3. **机会成本**（Opportunity Cost: 为了选择某一路径而必须牺牲的最佳替代方案的潜在价值）：坚持现状意味着你主动放弃了什么？如果将同等的时间、资本、专注力与情绪能量投向全新方向，你本可以创造出怎样更具价值的成果？
-
-当坚守现状意味着拒绝更有价值的未来时，“永不放弃”就成了极度糟糕的毒药。
-
-<details>
-<summary>Original English Source</summary>
-
-Algunos consejos para la vida suena bien, pero ellos pueden destruye tu vida. Todos los días tú Me están llenando de consejos. Si me lo permites ser tan valiente, para que para ofrecer varios consejo. ¿Dónde estaría? No miraste, alguien ocupado con eso te dice que hacer. Compre ya. Deja de comprar cosas aleatorias. Siempre usa zapatos. zapatos cuando ¿Estás en? fábrica botones de oficina. 
-
-Yo no tenía hogar cuando era adolescente en Mumbai, se convirtió en monje durante aprender, de alguna manera terminó en Massachusetts tecnológico instituto, luego en Wall Street era músico, después de todo se convirtió en general director tecnológico empresas, y es una lástima que No entendí algunas de las estas lecciones anteriores. Hoy expondremos trampas ocultas en seis consejos que recibirá cada uno persona ambiciosa. Porque cada uno de ellos lo único verdadero mitad, nosotros abramos esto la mitad que falta, antes del consejo de que suena bien, te llevará a equivocado decisión. Y el último puede ser el más difícil para su publicación.
-
-El primer consejo de vida, que se escucha con frecuencia: nunca No te rindas. Abandonar. nunca Abandonar. nunca. No rendirse nunca. Pero a veces eso es exactamente lo que necesitas. y debería hacerse. Rendirse. Compañía llamado Tiny Speck lanzó un juego en línea llamado Glitch. En 2012 año general El director dijo: "Nosotros necesito cerrar el juego". Porque en unos pocos meses que tenían gastar todo el dinero, los restantes y todos 40 empleados preguntó negarse del sueño de tus sueños. Pero para poder crea este juego, el equipo creó interno herramienta para intercambio mensajes, compartir archivos y tras la muerte de Glitch este proyecto paralelo gradualmente se convirtió producto principal empresas. Ahora nosotros Todos lo sabemos compañía. Flojo. Salesforce Compré Slack por casi 28 miles de millones de dólares. A veces tú rechazar algo uno y obtienes algo mucho más valioso. Y tú probablemente ya has oído historias opuestas, ¿No es así? Sobre las personas, quien continuó avanzar cuando Todos se lo dijeron detenerse y luego logró grandes éxito. 
-
-Entonces, ¿qué pasa con...? ¿Es esto cierto? ¿Ambos? ¿Ninguno de ellos? El problema es que perseverancia y La terquedad parece casi lo mismo cuando Estás dentro de ellos. La perseverancia quiere, para que puedas continuar, cuando el punto aún tiene un destino sentido. Testarudez continúa independientemente de circunstancias. Aquí lo tienes. El tuyo entra en juego juicio. Todos tenemos había un trabajo que te están derribando, o esos relaciones que parecen una carga. Y ¿Cómo sabes eso? ¿hacer? Puede aplicar lo que yo Yo lo llamo una estructura tres gastos. 
-
-En- primero, futuro costos. Lo que se necesita, para mejorar ¿Situación actual? O ¿Sabes qué? ¿Necesitas cambiar? Y ¿Son reales estos cambios? ¿posible? Segundo, costos hundidos. Te quedas, por lo tanto ¿Cuánto vale? para continuar, o porque que ya tienes tanto ¿invertido? Empezar de nuevo Es difícil al principio, pero dificultades y pérdidas– No es lo mismo. Es más difícil irse, pero puede quedarse para lastimarte más dañar. En tercer lugar, alternativa costo. ¿De dónde eres? rechazar, ¿Te quedas? ¿Qué más eres? podría construir desde todo este tiempo, con dinero, atención y con su emotivo ¿energía? Nunca Ríndete, hermosa consejos al luchar Merece la pena. Él un consejo terrible cuando quedarse significa negarse algo que tiene más valor.
+Some life advice sounds good, but it can ruin your life. Every day, you're inundated with advice. If I may be so bold, just offer some advice. No matter where you look, someone's busy telling you what to do. Buy this right now. Stop buying random stuff. Always wear shoes when you're in a thumbtack factory.
 
 </details>
 
----
+我曾是孟买一名无家可归的少年，后来成为见习僧侣，阴差阳错进了MIT，接着去了华尔街，当过音乐人，最后成为一名科技公司CEO。我真希望自己能早点学到其中一些道理。今天，我们要揭开每个有抱负的人都会听到的六条建议背后的隐藏陷阱，因为每条建议都只说对了一半。在那些听起来正确的建议把你引向错误决定之前，我们要先找出那缺失的一半。而最后一条，可能是最难放下的。
 
-### 超越零和假象：利他协作才是最高阶的自我实现
+<details><summary>Original English</summary>
 
-在建立战略性放弃的判断标准后，第二条广泛流传且极具破坏性的建议是极端个人主义的戒律：**“只管照顾好你自己，因为没人会在乎你”**（Look out for number one）。这种将人生视为零和争夺的自保思维，往往会彻底毁掉一个人的长期职业发展与商业合作信誉。
-
-在年轻时闯荡好莱坞的 **Matt Damon** 与 **Ben Affleck** 身上，我们可以看到截然相反的路径。早期生活拮据的他们选择共享一个银行账户，一人获得演出报酬便支撑双方生计。正是这种休戚与共的深度信任与合作，让他们共同写出了奥斯卡获奖剧本《心灵捕手》（Good Will Hunting），最终双双成长为国际巨星。现实中百米短跑或淘汰制面试确实存在单次输赢，但真实的人生从来不是**零和博弈**（Zero-Sum Game: 一方的收益必然意味着另一方的损失的竞争结构）。在职场与商业网络中，持续为他人创造价值、提供支持，哪怕单次未获得即时回报，所沉淀的人际资产与信任也会在未来产生长久复利。
-
-真正的利他并非记账式的虚伪交易，而是深度在场与赋能。作者反思了自己从技术岗位转向管理岗位时的一段切肤之痛：在向主管副总裁辞职并询问如何做得更好时，对方红着眼眶遗憾地表示：“你本可以成为一名出色的领导者，可惜你从未真正将注意力投入到当下身边的人身上。”过度执着于个人未来蓝图的精致打造，让人沦为“表演领导力”而非“真实在场支持团队”。下次产生竞争焦虑时，不妨退后一步反思：他人不必失败你才能成功，对周围人的真诚托举与关怀，往往才是最深刻、最长远的自我成全。
-
-<details>
-<summary>Original English Source</summary>
-
-Y ahora aquí El segundo consejo que debes dar definitivamente debería ignorar. Cuídate. Usted debe confiar en uno mismo. Cuídate primero, pequeño, porque nadie más No lo haré. Este consejo es perjudicial para ti, tuyo carrera y la tuya negocio. 
-
-En Los Ángeles tenía dos dos amigos, dos jóvenes actores. Ellos intentó lograrlo éxito en Hollywood y eran así arruinados, ¿qué decidieron? compartir cuenta bancaria. Entonces, cuando uno de ellos recibió dinero, es decir Los apoyó a ambos. Yo digo, por supuesto, sobre Matt Damon y Ben Affleck. Eventualmente escribieron película fenomenal "La búsqueda del bien voluntad." Ganaron Óscar. Ambos se convirtieron megaestrellas. Uno interpretó a Jason Bourne, El otro es Batman. I Creo que hoy ellos pueden poder permitirse banca propia facturas. Pero esto es todo la parte que a menudo nos saltamos. 
-
-Alguno situaciones de la vida son juegos de suma cero. carrera de 100 metros, partido de tenis, fútbol —todos estos situaciones victoria una persona significa pérdida otro. Pero la vida no es como esto. Usted debe Entienda el juego que está jugando jugando de verdad. Por supuesto, si tú ¿Estás realizando entrevistas? y no consigues trabajo, ganó otra persona. Perdiste. Pero si tú apoyas conexión con personas en empresas y encontrar maneras continuarlos ayuda, relaciones, que tú construyes, puede crear oportunidades más adelante, independientemente de esto. Tu éxito se convierte en hecho posible por porque algunas personas decide correr un riesgo, invierte en ti, Desarrolla tu potencial. 
-
-Esto no es significa que tú debería ayudar a alguien, conduciendo en secreto factura y espera lo mismo de ellos, por lo tanto ¿Qué puede ser? convertir cualquier relación de confianza en acuerdo. Aprendí sobre una versión más dolorosa esto, cuando yo iba a tu primer trabajo gerente. I se reunió con uno de su vicio- presidentes, dijo a él, me voy, y preguntó: "¿Qué necesito? hacer de manera diferente en ¿Siguiente puesto? Miró fijamente hacia adelante, hizo una pausa y luego de repente él tiene Me vinieron las lágrimas en los ojos, y dijo: "Serás maravillosa líder. Es una lástima que tú no me dio tiempo más tiempo." Y este historia hasta ahora me persigue porque Tenía razón. Estoy tan Pensé mucho en El líder que me gustaría ser para convertirse en el futuro, ¿Qué te perdiste? la oportunidad de convertirse en uno en el presente. Era ocupado con eso se mostró en lugar de con el fin de real aparecer. La próxima vez cuando Sentirás que competir con alguien, da un paso atrás y pregúntate: "¿Soy yo en un juego con cero en suma?" Otros no lo hacen debe perder para que tú ganado. Cuidado sobre otros puede ser uno de los mejores formas de cuidar sí mismo.
+I was a homeless teen in Mumbai, became a monk in training, somehow ended up at MIT, then on Wall Street, was a musician, eventually becoming a tech CEO. And I wish I had learned some of these lessons earlier. Today, we will expose the hidden traps in six pieces of advice that every ambitious person will get, because each one is only half true. We'll uncover that missing half before advice that sounds right leads you to a wrong decision, and the last one might be the hardest one to let go of.
 
 </details>
 
----
+### 永不放弃
 
-### 解构“追随激情”：商业闭环与热爱保护的三道自测
+你经常听到的第一条人生建议是：永不放弃。我永不放弃。绝不。绝不。永不放弃。但有时候，你最应该做的恰恰就是这件事——放弃。
 
-第三条几乎被所有成功人士与励志典礼反复布道的箴言是：**“追随你的内在激情”**（Follow your passion）。这种单向线性的激情神话忽视了两个核心现实：第一，你不可能热爱从未深入接触过的事物；第二，热爱一项活动绝不意味着它天然具备商业可行性。
+<details><summary>Original English</summary>
 
-传奇名厨 **Julia Child** 的前半生大部分时间是二战期间美国战略情报局的情报文职人员，直到随丈夫旅居巴黎后，出于好奇参加法式烹饪课程，才在近四十岁时意外发掘出对烹饪的终身热爱并改变了西方烹饪文化。激情不是预先埋在心底等待挖掘的固定宝藏，而是深耕好奇心后的衍生物。盲目将爱好变现往往伴随剧烈的风险，正如洛杉矶街头无数兼职做侍应生的年轻演员，许多领域本质上是低概率的幸存者游戏；将爱好与生存压力强行捆绑，更可能彻底剥夺其纯粹的快乐。在辞掉稳定工作投身所谓“热爱”前，必须严格回答三道现实问题：
-1. **技能耐力**：你是否愿意在该领域深耕足够长的时间，以验证自己能否真正磨练出卓越的专业水准？
-2. **商业算账**：去向已经在该行业全职谋生的人深入求证，其真实的财务收支与市场供求能否自圆其说？
-3. **压力抗性**：当你的房租、温饱与日常生活开销完全依赖这项爱好时，你是否依然能够享受并热爱它？
-
-有些爱好适合用来谋生，而另一些纯粹的爱好正是为了让生活本身值得去活。厘清两者的界限，才不至于让生计与热爱双双崩盘。
-
-<details>
-<summary>Original English Source</summary>
-
-Cada millonario, todas las celebridades y cada graduado dice lo mismo. No hay ninguna razón para no ir. Según tu corazón. Sigue tu propio camino. pasión. Seguir con su pasión. Sigue tu propio camino. pasión. Usted debe Ignóralo. 
-
-Bajo Segunda Guerra Mundial mujer de guerra trabajó en Americano inteligencia unidad, y ella gastó más parte de su carrera asistente, mecanografía servicio ultrasecreto notas para militar, y de alguna manera ¿Cómo llegó allí? a París. Y de pura Ella es curiosa comenzó a visitar cursos de francés cocinando. Este selección aleatoria Descubrí la pasión, lo cual cambió por completo es. Su nombre era Julia Child. Su cocina Los libros siguen inspirando millones. Por lo tanto, ya verás, el camino a No hay pasiones en línea recta. Su El trabajo soñado puede ser conectado con algo que Todavía no has aprendido amar. Como tú sabes, que amas algo si nunca antes ¿No lo hiciste? Entonces comenzar con algo que ¿Te interesa? Dame Tómate tu tiempo para mejorarlo y luego mirar. 
-
-Segundo La pregunta aquí no es menos intrigante. Puede tú realmente para ganarse la vida ¿Con tu pasión? Tú Puedes amar algo y para convertirse en esto excepcionalmente bueno, pero esto no significa que suficientes personas te pagaré suficiente dinero para transforma tu pasión por el trabajo jornada completa día. Los Ángeles lleno de camareros, quienes vienen allí, para convertirse en actores y actrices. I seguro que Mumbai ¿Acaso Nueva York no es nada? son diferentes. Alguno pasiones–esto solo lotería boletos. Si no lo haces Tienes mucha suerte. la pasión misma No puedes ser tú mismo tu modelo de negocio. 
-
-Y el tercero y último la pregunta que se deben a sí mismos poner: ¿quieres? Todavía te encanta, cuando de esto ¿Depende tu vida de ello? Ya sabes, cuando yo creó este canal, este fue el primer momento en mi primer video, Lo cual hice. Porque Yo lo viví. Era músico durante años, pero intenta ganar Siempre ha sido así para siempre increíblemente lleno de tensión. ¿Cuándo es el mío? La pasión debería haber sido fuente principal de mis ingresos, ella literalmente cambió mi relación con ella. Esto es lo que sucedió con a mi lado. Su caso y tu historia puede ser completamente diferente. Pero antes de que Tíralo a la basura trabajo bancario, para empezar a hornear, responde estas tres preguntas. 
-
-En primer lugar, Hazlo de verdad trabajo durante durante mucho tiempo o tiempo suficiente para mira si puedes en realidad te conviertes en Bien por ella. Segundo, pregúntale a alguien que se gana la vida en esta industria, que realmente lo necesito, para que los números cuadren. Y en tercer lugar, mira si quieres lo haces de nuevo y de nuevo, cuando de esto Tu vida depende de ello. Y esto falta la mitad de esto consejos generales. Algunos pasatiempos puede ser tuyo un medio de existencia y algunos pueden hacerlo Tu vida vale la pena vivirlo. Y Por cierto, si tú como estos ideas por favor Suscríbete al mío boletín informativo gratuito Todos los martes. Uno comprensión, uno herramienta, una práctica. Me encanta escribir.
+The first life advice you hear a lot: Never give up. I never give up. Never. Never. Never give up. But sometimes that's exactly what you should do. Give up.
 
 </details>
 
----
+有一家叫Tiny Speck的公司曾推出一款名为Glitch的在线游戏。2012年，CEO说：“我们必须关停这款游戏，因为再过几个月，公司剩下的现金就会烧光。”40名员工全都被要求放弃他们的梦想。不过，为了开发这款游戏，团队当时顺手做了一个内部工具，用来互相发消息、传文件。Glitch死后，这个副项目慢慢变成了公司的主打产品。我们现在都知道这家公司：Slack。Salesforce花了将近280亿美元收购了Slack。有时候，你放弃了一件事，却得到了远更有价值的东西。
 
-### 金钱的本质与亲密关系的重构：从索取幻象到真实磨合
+<details><summary>Original English</summary>
 
-紧随其后的是关于财富与爱情的普遍误区。第四条老生常谈称**“金钱买不来幸福”**（Money can't buy happiness），这种空泛的道德批判忽视了贫困对生存维度的彻底剥夺。作者回忆早年在印度孟买，家庭遭遇经济破产，自己虽获得美国大学全额奖学金，却连一张前往波士顿的越洋单程机票都无力承担。父亲挨家挨户向邻里借款的绝望神情，深刻印证了金钱的残酷现实：**金钱的核心价值在于将人从“走投无路”的绝境中赎买出来，带来“选择权”**。金钱无法解决虚荣与精神空虚，但如果金钱兑换的是清偿债务、生存安全、人身自由以及陪伴至亲的时光，它具有决定性的积极力量。关键在于分清：你所追求的是物质攀比，还是抵御风险的确定性。
-
-第五条误区则关于亲密关系中的**“寻找灵魂伴侣”**（Finding your other half）。浪漫主义神话让人幻想存在一个完美契合、无需言语即可心领神会的“另一半”。然而在真实的世俗生活中，无论伴侣多么理想，终究要回归“同室而居”的日常琐碎与观念碰撞。没有任何伴侣能天然拥有读心术，知晓何时该给空间、何时该给予拥抱、何时只需倾听而非给出解决方案。
-
-持久的亲密关系绝非静态匹配，而是在漫长的争吵与分歧修复中建立的动态同盟。健康的伴侣关系不是寻找一个无条件满足清单的完美客体，而是寻找一个能够互相激发、共同进化的真实同路人，因为两个人每天都在发生深刻的自我蜕变。
-
-<details>
-<summary>Original English Source</summary>
-
-Bien. El siguiente consejo que queremos ignorar, Esta es la que escuchaste un millón de veces. ¿Qué piensas, si...? ¿El dinero compra la felicidad? En absoluto. Dinero no puedo comprar dinero, no puedo comprar dinero. Creo que el dinero puede cambiar tu vida. El caso es, ¿Sabes lo que necesitas? ¿Necesitas cambiar? 
-
-Cuando era más joven, en Bombay, India, mi Papá era muy bueno en eso perder dinero. Él perdido tan rápido todo mi dinero, y yo unido universidad en los Estados Unidos. Estaba completo beca programa, pero tengo no fue suficiente dinero para comprar incluso un billete de avión. I No pude soportarlo permitir, como el mío papá. Recuerdo cómo él sintió indefenso y derrotado. Él caminó de puerta en puerta las puertas de tus vecinos, pidió y pidió prestado dinero que todos tienen para a mí. Mmm. Y, eh, sí, yo Compré un boleto para uno fin desde Bombay hasta Bostón. Esto es para siempre cambió mi vida. 
-
-El dinero es la diferencia entre sentirse atrapado y la presencia de la elección. Cosa no en querer más, y en eso, necesitar menor. ¿Entonces por qué? La gente siempre dice: ¿Qué no se puede hacer por dinero? ¿Comprar felicidad? Porque esto También es cierto. En cierto significado. Todos lo sabemos personas que tienen mucho dinero, pero todos ellos Igualmente lamentable. Pero esto eso no significa que el dinero nada para ellos hecho. Es sencillo significa que en su Todavía hay algo en la vida está desaparecido. Preguntar pregunta clave. Qué tú quieres ¿Cambiaste dinero? Si La respuesta es la deuda, seguridad, libertad o tiempo pasado con cerca, entonces sí, El dinero puede ser muy útil para este. Pero si tú sientes que tú necesito más dinero, para que, por ejemplo, comprar un coche de moda, simplemente recuerda lo que dijeron Los Beatles. Por el dinero del amor No lo comprarás. Y, por cierto, también puedes encuentra este Podcast en vídeo en Spotify. Puedes ver o escucharlo de camino al trabajo o en un paseo. Entonces, Nos vemos allí. 
-
-Y Ahora, hablando de amor, pasemos a nuestro próximo Consejo inútil. Varios verificados técnico para atraer tu otra mitad. Aquí está tu amigo medio. Encuentra a tu amigo medio. Siempre puedes encuentra el correcto persona, pero no lo es significa que tú Aprende a amarla. Sobre la otra mitad Es fácil soñar, pero con compañero de cuarto muy difícil de tener asunto. Y todos los demás mitades finalmente- los extremos deben ser tus vecinos en habitación. Recuerdo cómo conoció a una mujer, en de quien se enamoró. Nosotros pasaron años juntos, antes de casarse. Y trabajamos en cómo decidir desacuerdos. Pareja tal vez muchas cosas para aprender sobre relaciones, restaurándolos. Y Ella lo sobrellevó todo Esto es mejor que yo. Hoy todavía mi mejor amigo. Y, por cierto, sigue siendo mío esposa. Sólo así Estaba claro. 
-
-Pero tu pareja, independientemente de si ¿Lo encontraste en? comprar almas gemelas, o No, no puedo leer tus pensamientos. Él no lo es siempre sabrá cuándo necesitas el tuyo espacio, y cuando tú Necesito un abrazo. Ellos no sabrán cuándo necesitas una solución, y cuando solo Tenemos que hablar. Ellos estarán equivocados, y tú también. Esto no significa automáticamente que usted Eligieron a la persona equivocada. Este es el que falta medio. Si usted buscando a alguien que capaz de satisfacer cada punto de tu una larga lista de quién nunca discutirá con tú y te amaremos incondicionalmente para siempre, entonces tal persona no es existe. Elige a alguien ¿Quién te ayudará? para convertirme en una mejor persona, y presta atención a en lo que se convierten, porque ambos están cambiando a diario.
+A company called Tiny Speck released an online game called Glitch. In 2012, the CEO said, "We have to shut down the game because in a few months they were going to burn through the remaining cash they had left, and all 40 employees were asked to give up on their dream. " But to build that game, the team had put together an internal tool to message each other, share files, and after Glitch died, that side project slowly became the main product of the company. We all know that company now: Slack. Salesforce bought Slack for almost 28 billion dollars. Sometimes you give up on one thing and gain something far more valuable.
 
 </details>
 
----
+当然，我们也听过相反的故事。当所有人都劝他们停下来时，有人依然咬牙前行，最后取得了巨大的成功。那么到底哪个才是对的？都对？还是都不对？
 
-### 卸下过往之筏：在时代剧变中重构动态身份
+<details><summary>Original English</summary>
 
-最难以摆脱且禁锢人类潜能的信条，莫过于**“江山易改，本性难移”**（You are who you are / People don't change）。这种将自我身份固化为静态容器的宿命论，完全违背了生物学与生命经验的真实规律。
+Of course, we've all heard the opposite stories, right? People who kept marching forward when everybody told them to stop, and then great success. So which one is true? Both? Neither?
 
-从细胞层面看，2021年发表在顶级期刊《自然-医学》（Nature Medicine）上的研究显示，人体每秒约有400万个细胞死亡并被全新替换，生命无时无刻不在进行物理尺度的重构。在个人履历中，作者经历过流落孟买街头的无家可归、寺庙苦修的见习僧侣、游历全球的乐手、麻省理工学院（MIT）的数理学子、华尔街投资银行家、科技企业高管乃至董事会成员与内容创作者。任何一种历史身份在特定阶段内看似坚不可摧，实则都只是不断流变的过渡态。
+</details>
 
-尤其在当下由**人工智能**（Artificial Intelligence: 重构认知、生产力与人机协作的底层技术体系）主导的剧变时代，皮尤研究中心（Pew Research）调研指出近五分之一的30岁以下美国年轻成年人正使用 AI 对话机器人寻求情绪陪伴。这表明外部技术已不再仅仅是工具迭代，而是在深刻倒逼人类对自身“内部心智操作系统”进行重塑。
+问题在于，身处其中的时候，坚持和固执看起来几乎一模一样。坚持，是在目的地依然值得前往时让你继续走下去；固执，是不管不顾地继续硬撑。这就需要你的判断力出场了。
 
-古老的佛学寓言深刻揭示了这种束缚：一个旅人面对汹涌的河流，精心伐木造筏得以安然渡河；到达彼岸后，他因感激木筏的帮助，便将沉重的木筏顶在头上继续负重前行，反而让后续的旅程举步维艰。我们对待自己的过去常常也是如此——执着地背负着曾经拯救过自己的身份、标签、成就与防御机制。你可以对过往的经历心怀感恩，但切莫将它们当成不可卸下的枷锁。勇敢放下那艘旧筏，因为你真正的潜能与未来，远超越你当下所认识的自己。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
+The problem is that persistence and stubbornness look almost identical while you're inside them. Persistence wants you to continue when the destination still makes sense. Stubbornness continues regardless. That's where your judgment comes into play.
 
-Ahora, el último El consejo puede ser lo más difícil para negativas. Tú eres quien eres. La gente no cambia. porque tú eres el único ¿Quién eres? Todos somos muy fuertes Estamos cambiando. ¿Por qué estás? ¿Crees que nosotros...? ¿finalizado? 
+</details>
 
-Era un adolescente sin hogar, un monje en formación, un músico que viajó por el mundo. I era matemático, estudió en Massachusetts tecnológico instituto, se convirtió inversión un banquero en Wall Street calle, general director. Ahora yo miembro de la junta directiva, inversor, mentor, y todavía me estoy adaptando antes de esto, antes de esto nueva versión de mí- creador. Entonces, ¿cuál? estas identidades ¿Te sentías como yo? Todo ellos y ninguno de ellos. Cada versión de ti parece constante desde adentro, hasta cambiará. 
+我们都经历过那种拖垮你的工作，或者让人觉得像负担一样的感情，那怎么知道该怎么办呢？你可以用我称为“三重成本框架”的方法。第一，未来成本：要让现状变好，需要付出什么？你知道需要改变什么吗？而这种改变真的有可能实现吗？
 
-En 2021, en La revista Nature Medicine fue publicado investigación que demostró que aproximadamente 4 por segundo millones de células en tu cuerpo muere y son reemplazados. Y tú No sientes nada. Pero esto es siempre y para siempre se transforma. Y en nuestra época esta idea transformaciones La identidad es importante más que nunca, porque inteligencia artificial cambia la idea misma sobre nuestro trabajo, nuestro valor, cómo lo hacemos pensamos como nosotros aprendemos, creamos, comunicarse e incluso ¿A quién nos dirigimos? a lo que recurrimos cuando solo y confundido. Investigación Pew descubrió que todos quinto adulto Estadounidense menor de edad Ya han pasado 30 años utiliza el chat- robots en la base inteligencia artificial para lo emocional apoyo y comunión. Esto no es alguna actualización software asegurar que que sucede afuera por nosotros. La aparición de lo artificial inteligencia significa que Constantemente nos preguntan actualizamos nuestra software interno software. El que vive aquí mismo. 
+<details><summary>Original English</summary>
 
-HAY vieja historia sobre un viajero que llegó a un punto peligroso ríos y deseos Crúzalo. Entonces él él mismo construye una balsa y cruza el río. Entonces él se va para irse, pero mira hacia atrás en la balsa y piensa: "Tío, esta balsa era increíble para mí útil." Así que él lo eleva a hombros y comienza a caminar. Pero lo mismo que lo ayudó antes, ahora mucho complica el resto viajar. Y eso es exactamente lo que somos lo hacemos con nuestro pasado. Nosotros Nos aferramos a él. Continuamos llevando lo que una vez llevó a nosotros. Por supuesto que sí puedes estar agradecido por tu pasado, pero no lo es la carga que tienes llevar. Puedes él elenco. Porque no lo eres ya conoces a toda la gente, ¿De qué eres capaz? convertirse en. Gracias. Y yo Te amo.
+We've all had that job that drags you down or that relationship that feels like a burden, and how do you know what to do? You can apply what I call the three cost framework. First, the future cost: What would it take to make this current situation better? Do you know what needs to change? And is that change actually possible?
+
+</details>
+
+第二，沉没成本：你留下来是因为它值得继续，还是因为你已经投入了太多？重新开始很难，但“困难”和“伤害”不是一回事。离开更难，但留下来可能会给你造成更大的伤害。
+
+<details><summary>Original English</summary>
+
+Second, the sunk cost: Are you staying because it is worth continuing, or because you've already invested so much? Starting over is difficult, but difficulty and damage aren't the same things. Leaving is more difficult, but staying may cause you more damage.
+
+</details>
+
+第三，机会成本：因为留下来，你放弃了什么？如果把这些时间、金钱、注意力和情感精力用在别处，你还能创造出什么？当奋斗本身值得时，“永不放弃”是好建议；但当留下来意味着放弃更重要的东西时，它就是糟糕的建议。
+
+<details><summary>Original English</summary>
+
+Third, the opportunity cost: What are you giving up by staying? What else could you build with all that time and money and attention and your emotional energy? Never give up is good advice when the struggle is worth it. Is terrible advice when staying in means giving up on something that matters more.
+
+</details>
+
+### 只顾自己
+
+接下来，这是第二条你绝对应该忽略的人生建议。只顾你自己。你得靠自己。孩子，先顾好自己，因为没人会顾你。这条建议对你、你的职业生涯，还有你的事业都有害无益。
+
+<details><summary>Original English</summary>
+
+Now, here's the second life advice that you should definitely ignore. Just look out for yourself. You have to rely on yourself. Look out for number one, kid. Because no one else will. That advice is bad for you, your career, and your business.
+
+</details>
+
+洛杉矶曾经有两个年轻的演员朋友。他们努力想在好莱坞闯出名堂，当时穷到决定共用一个银行账户。这样一来，只要其中一个人拿到片酬，就能养活两个人。我说的当然是Matt Damon和Ben Affleck。后来，他们写出了 fenomenal……非常棒的电影《心灵捕手》，拿下了奥斯卡。两人都成了超级巨星，一个演了Jason Bourne，另一个演了蝙蝠侠。
+
+<details><summary>Original English</summary>
+
+There were two friends in Los Angeles, two young actors. They were trying to make it in Hollywood, and they were so broke that they decided to share a bank account. So when one of them got paid, it kept both of them going. I am talking about Matt Damon and Ben Affleck, of course. Eventually, they wrote a phenomenal movie, Goodwill Hunting. They won the Oscar. Both of them became megastars. One played Jason Bourne, the other played Batman.
+
+</details>
+
+我想他们现在应该都用得起各自的银行账户了，但这是我们经常忽略的部分。生活中有些情况是零和博弈：百米赛跑、网球比赛、足球比赛。在这些情况下，一个人赢就意味着另一个人输。但人生并不是这样。你必须弄清楚自己到底在玩什么游戏。
+
+<details><summary>Original English</summary>
+
+I think today they can afford their own bank accounts, but this is the part we often miss. Some situations in life are zero-sum games: the 100-meter race, a tennis match, a game of football. In all those situations, one person's win means another person's loss. But life is not like that. You have to understand the game you're actually playing.
+
+</details>
+
+当然，如果你去面试没拿到工作，那就是别人赢了，你输了。但如果你继续和公司里的人保持联系，想办法持续帮助他们，你建立起的关系日后依然可能创造机会。你的成功之所以可能实现，是因为有人决定给你一个机会、投资你、培养你。不过，这并不是说你应该一边帮人一边暗自记账，指望对方回报同样的东西，因为那样会把任何基于信任的关系变成一场交易。
+
+<details><summary>Original English</summary>
+
+Sure, if you interview and you don't get a job, someone else won, you lost. But if you stay in touch with the folks at the company and find ways to continue to help them, the relationships you build can create opportunities later, regardless. Your success becomes possible because some people decide to take a chance on you, invest in you, to grow you. Now, this doesn't mean that you should help someone while secretly keeping score and expecting the same from them, because that can turn any trusted relationship into a transaction.
+
+</details>
+
+在我准备离职去担任第一个C级高管职位时，我用一种更痛苦的方式学到了这个道理。我和手下的一位VP坐下来聊，告诉他我要走了，并问他：“我在下一份工作里应该做些什么不同的改变？”他直视着我，停顿了一下，突然红了眼眶，说：“你会成为一位很棒的领导。我只是希望你当时能多花点时间培养我。”天哪，这个故事至今仍萦绕在我心头，因为他说得对。我当时满脑子都在想着自己未来想成为什么样的领导，却错过了在当下成为这样的领导。我只顾着表现自己，而不是真正地陪伴和投入。
+
+<details><summary>Original English</summary>
+
+I learned a more painful version of this when I was leaving for my first sea level job. I sat down with one of my VPs and I told him that I was leaving, and I asked him, "What should I do differently in my next role? " And he kind of looked straight, he paused, and suddenly he got teary-eyed, and he said, "You're going to be a great leader. I just wish you had invested more time in me. " And man, that story still haunts me because he was right. I had been thinking so much about the leader I wanted to become in the future that I had missed becoming one in the present. I was busy showing off instead of really showing up.
+
+</details>
+
+下次当你觉得自己在和别人竞争时，退一步问自己：“我是在玩零和博弈吗？”别人不需要输，你也能赢。照顾好别人，可能恰恰是照顾好你自己最好的方式之一。
+
+<details><summary>Original English</summary>
+
+Next time you feel like you are competing against someone, step back and ask yourself, "Am I in a zero-sum game? " Others don't have to lose for you to win. Looking out for others can be one of the best ways to look out for yourself.
+
+</details>
+
+### 追随你的热情
+
+每个百万富翁、每个名人、每个毕业典礼演讲者说的都是同一句话：没有理由不追随你的内心。追随你的热情。追随你的热情。追随你的热情。你应该无视它。
+
+<details><summary>Original English</summary>
+
+Every millionaire, every celebrity, and every graduation speaker says the same thing. There is no reason not to follow your heart. Follow your passion. Follow your passion. Follow your passion. You should ignore it.
+
+</details>
+
+二战期间，有一位女性在美国情报部门工作，她职业生涯的大部分时间都在当助理，为军方打字整理绝密备忘录。后来她阴差阳错去了巴黎，纯粹出于好奇，开始去上法式烹饪课。那个偶然的选择开启了一股彻底改变她一生的热情。她的名字叫Julia Child。直到今天，她的食谱依然激励着数百万人。
+
+<details><summary>Original English</summary>
+
+During World War II, a woman worked in an American intelligence unit, and she spent much of her career as an assistant, typing top-secret memos for the military, and somehow she found her way to Paris, and out of sheer curiosity, she started attending French cooking classes. That one accidental choice unlocked a passion that transformed her completely. Her name was Julia Child. Her cookbooks still inspire millions to this day.
+
+</details>
+
+所以你看，通往热情的道路并不是一条直线。你的梦想工作，可能涉及某种你还没学会去爱的事物。如果你从未做过一件事，又怎么知道自己爱不爱它呢？所以，从你感到好奇的事情开始，给自己时间去把它做好，然后再看。
+
+<details><summary>Original English</summary>
+
+So you see, the path to passion is not a straight line. Your dream job might involve something you haven't learned to love yet. How do you know you love something if you've never done it before? So start with something you're curious about, give yourself time to get better at it, and then see.
+
+</details>
+
+第二个问题同样发人深省：你真的能靠你的热情谋生吗？你可以热爱一件事，而且做得非常出色，但这并不意味着会有足够多的人愿意付你足够的钱，让你把热情变成一份全职工作。洛杉矶到处都是怀揣演员梦而去的调酒师。我敢肯定孟买和纽约也没什么不同。有些热情就像彩票。除非你运气爆棚，否则光靠热情成不了你的商业模式。
+
+<details><summary>Original English</summary>
+
+The second question here is equally intriguing: Can you actually make a living from your passion? You can love something and become exceptionally good at it, but that doesn't mean that enough people will pay you enough money to build your passion into a full-time job. Los Angeles is full of bartenders who come there to become actors and actresses. I'm sure Mumbai or New York City are no different. Some passions are just lottery tickets. Unless you're super lucky, your passion alone can't be your business model.
+
+</details>
+
+第三个，也是最后一个你应该问自己的问题：当你的生计全指望它时，你还会爱它吗？我刚开这个频道时，这就是我第一条视频里的第一个观点，因为我亲身经历过。我做了很多年音乐人，但想靠这个谋生一直都让人压力山大。当我的热情必须成为主要收入来源时，它彻底改变了我与它之间的关系。这就是发生在我身上的事。
+
+<details><summary>Original English</summary>
+
+And the third and final question you should ask: Will you still love it when your livelihood depends on it? You know, when I started this channel, this was the first point in my first ever video that I made, because I had lived it. I was a musician for years, but trying to make a living was always incredibly stressful. When my passion had to be the main source of my income, it literally changed my relationship with it. Now that happened to me.
+
+</details>
+
+你的情况和故事可能完全不同，但在你辞掉银行工作去开面包店之前，先回答这三个问题。第一，真正去做这件事足够长的时间，看看自己到底能不能做好。第二，去问问在这个行业里靠它吃饭的人，算下来到底需要怎么做才能维持生计。第三，看看当你的生计依赖它时，你是否还愿意一遍又一遍地做下去。这就是那条泛泛而谈的建议中缺失的一半。有些热情可以成为你的生计，而有些热情，则是让你的生活值得过下去的理由。
+
+<details><summary>Original English</summary>
+
+Your case and your story might be totally different, but before you give up on your banking job to start baking, answer those three questions. First, actually do the work for a long time or long enough to see whether you can actually become good at it. Second, ask someone earning a living in that field what it actually takes to make the numbers work. And third, see if you want to do it again and again when your livelihood depends on it. And that is the missing half of that generic advice. Some passions may become your living, and some may make your life worth living.
+
+</details>
+
+顺便说一句，如果你喜欢这类观点，欢迎订阅我每周二发送的免费通讯。一个洞见，一个工具，一个练习。我很喜欢写它。
+
+<details><summary>Original English</summary>
+
+And by the way, if you enjoy ideas like these, please subscribe to my free newsletter every Tuesday. One insight, one tool, one practice. I love writing it.
+
+</details>
+
+### 金钱买不到幸福
+
+好了。下一条我们想忽略的建议，是你听过一百万次的那句。你觉得钱能买到幸福吗？绝对不能。人们都说钱买不到，钱买不到，钱买不到幸福。
+
+<details><summary>Original English</summary>
+
+All right. The next advice we want to ignore is the one you have heard a million times. You think money buys happiness? Absolutely not. They say money can't buy. Money can't buy. Money can't buy happiness.
+
+</details>
+
+我认为钱可以改变你的人生。问题是，你知道自己需要改变什么吗？
+
+<details><summary>Original English</summary>
+
+I think money can change your life. The question is, do you know what you need to change?
+
+</details>
+
+我小时候在印度孟买，我爸爸特别擅长亏钱。他很快就把钱亏光了，而当时我拿到了美国一所大学的录取通知书。那是全额奖学金项目，但我连买机票的钱都没有。我买不起，我爸也买不起。我记得他当时感到无比无助和挫败。他挨家挨户敲开邻居的门，为我向他们一一借钱、乞求帮助。是的，我买了一张从孟买飞往波士顿的单程机票。那彻底改变了我的一生。
+
+<details><summary>Original English</summary>
+
+When I was younger, back in Mumbai, India, my dad was very good at losing money. He lost all his money so quickly, and I had gotten into a university in the U.S. It was a full scholarship program, but I didn't have enough money to buy even the airline ticket. I couldn't afford it, and neither could my dad. I remember him feeling helpless and defeated. He went door to door to his neighbors and begged and borrowed money from all of them for me. And yeah, I bought a one-way ticket from Bombay to Boston. That changed my life forever.
+
+</details>
+
+金钱，就是“感到被困住”和“拥有选择”之间的区别。它不在于想要更多，而在于需要更少。
+
+<details><summary>Original English</summary>
+
+Money is the difference between feeling trapped and having a choice. Is not about wanting more; it's about needing less.
+
+</details>
+
+那么，为什么大家还是不停地说钱买不到幸福呢？因为从某种意义上说，这也是对的。我们都认识一些很有钱但依然过得很痛苦的人，但这并不意味着钱对他们毫无作用，只是说明他们生活中依然缺少别的东西。
+
+<details><summary>Original English</summary>
+
+So then, why do people keep saying money can't buy happiness? Because that's true too, in a way. We all know people who have plenty of money and they're still miserable, but that doesn't mean money did nothing for them. It just means that something else is still missing in their lives.
+
+</details>
+
+问自己一个关键问题：你希望钱来改变什么？如果答案是债务、安全感、自由，或者陪伴所爱之人的时间，那么是的，钱在这方面非常管用。但如果你觉得需要更多钱，只是为了买一辆豪车，那就记住披头士唱过的：金钱买不到爱。
+
+<details><summary>Original English</summary>
+
+Ask a key question: What do you want the money to change? If the answer is debt or safety or freedom or time with your loved ones, then yes, money can be very good at that. But if you feel like you need more money so you can buy a fancy car, for example, just remember what the Beatles said: Money can't buy you love.
+
+</details>
+
+顺便提一下，你现在也可以在Spotify上找到这个视频播客了。通勤或散步的时候都可以看或听。我们也在那边见。
+
+<details><summary>Original English</summary>
+
+And by the way, you can find this video podcast also on Spotify now. You can watch it or you can listen to it on your commute or your walk. So I'll see you there too.
+
+</details>
+
+### 寻找灵魂伴侣
+
+说到爱，我们来看看下一条没用的建议：一些吸引灵魂伴侣的实证技巧。寻找你的灵魂伴侣。寻找你的灵魂伴侣。你总能找到那个对的人，但这不意味着你就会学会如何去爱他们。灵魂伴侣很容易幻想，但室友很难相处，而所有的灵魂伴侣最终都得变成你的室友。
+
+<details><summary>Original English</summary>
+
+Now, speaking of love, let's go to our next pointless advice. Some proven techniques to attract your soulmate. Find your soulmate. Find your soulmate. You can always find the right person, but that does not mean you'll learn how to love them. A soulmate is easy to dream about, but a roommate is very hard to deal with, and all soulmates have to eventually become your roommates.
+
+</details>
+
+我记得当初遇到让我坠入爱河的那个女人。我们结婚前在一起生活了好几年，经常一起磨合怎么处理分歧。一对伴侣从他们修复关系的方式中，能学到很多关于感情的东西，而她在这些方面比我强多了。顺便说明一下，今天她依然是我最好的朋友，也依然是我的妻子。
+
+<details><summary>Original English</summary>
+
+I remember when I met the woman who I fell in love with. We spent years together before getting married, and we used to work on how to handle disagreements. A couple can learn a lot about a relationship from how they repair it, and she was better at all of it than I was. Today, she's still my best friend, and also still my wife, by the way, just to be clear.
+
+</details>
+
+但你的伴侣，不管你是不是在“灵魂伴侣商店”里找到的，都不会读心术。他们不会总知道你什么时候需要独处、什么时候需要拥抱；不会知道你什么时候想要解决方案、什么时候只是想倾诉。他们会搞错，你也会搞错。但这并不自动意味着你选错了人。
+
+<details><summary>Original English</summary>
+
+But your partner, whether you found them at the soulmate store or not, cannot read your mind. They won't always know when you need your space and when you need a hug. They won't know when you want a solution and when you just need to talk. They'll get it wrong, and so will you. That doesn't automatically mean you chose the wrong person.
+
+</details>
+
+这就是缺失的一半。如果你去寻找一个能满足你长长清单上的每一条、永远不会和你吵架、永远无条件爱你的人，那个是不存在的。去选择一个能帮助你成为更好的人的人，同时也要关注他们正在成为什么样的人，因为你们俩每天都在改变。
+
+<details><summary>Original English</summary>
+
+That's the missing half. If you go looking for someone who's able to check every single box on your long list, who would never argue with you and would love you unconditionally forever, well, that person does not exist. Choose someone who'll help you become a better human being, and pay attention to what they're becoming too, because both of you are changing every day.
+
+</details>
+
+### 你就是你
+
+现在，最后一条建议可能是最难放下的：你就是你。人不会改变，因为你就是你。我们每个人都会发生巨大的变化，是什么让你觉得我们已经定型了呢？
+
+<details><summary>Original English</summary>
+
+Now, the last piece of advice might be the hardest one to let go of. You are who you are. People don't change because you are who you are. We all change so much. What makes you think we're done?
+
+</details>
+
+我曾是无家可归的少年、见习僧侣、环游世界的音乐人。我曾是数学家，去过MIT，在华尔街做过投资银行家，当过CEO。现在我是董事会成员、投资人、导师，而且我还在适应这个作为创作者的新身份。这些身份中，哪一个让我觉得“那就是我”？全部都是，又全部都不是。你的每一个版本，在身处其中时都感觉是永恒的，直到它发生改变。
+
+<details><summary>Original English</summary>
+
+I was a homeless teen, a monk in training, a world-traveling musician. I was a mathematician, went to MIT, became an investment banker on Wall Street, a CEO. Now I'm a board member, investor, mentor, and I'm still adjusting to this, this new creator version of me. Now, which of those identities felt like it was me? All of them, and none of them. Every version of you feels permanent from the inside until it changes.
+
+</details>
+
+2021年发表在《自然·医学》上的一项研究表明，每秒钟你体内大约有400万个细胞死亡并被替换，你毫无察觉，但它始终在不断演变。在当今这个时代，身份不断演变的想法比以往任何时候都更重要，因为AI正在改变我们对工作、自身价值、思考方式、学习、创造、沟通的根本认知，甚至改变我们在孤独和迷茫时向谁倾诉。Pew Research发现，五分之一的30岁以下美国成年人已经在使用AI聊天机器人寻求情感支持和陪伴。这不是发生在我们外部的某种软件升级。AI的到来意味着，我们被要求不断升级自己内在的软件，就是住在脑子里的那套。
+
+<details><summary>Original English</summary>
+
+There was a study published in Nature Medicine in 2021, and it showed that every second, roughly 4 million cells in your body die and are replaced, and you don't feel a thing, but it's always and it is forever morphing. And in today's day and age, that idea of morphing identity matters more than ever because AI is changing the very idea of our work, our worth, how we think, how we learn, create, communicate, and even who we turn to when we're lonely and confused. Pew Research found that one in five American adults under 30 already use AI chatbots for emotional support and companionship. This is not some software upgrade happening outside of us. The arrival of AI means that we're asked to constantly upgrade our internal software, the one that lives right here.
+
+</details>
+
+有一个古老的故事，讲的是一位旅人来到一条危险的河边想要过河。于是他自己扎了一只木筏渡过了河。当他准备离开时，回头看着木筏想：“这木筏对我真是太有用了。”于是他把木筏扛在肩上继续走。但曾经帮助他的那样东西，现在却让他接下来的旅程变得艰难得多。我们对待自己的过去也是如此：我们紧紧抓住它，背负着曾经承载过我们的东西。当然，你可以对过去心怀感激，但它不是你必须背负的重量。你可以把它放下，因为你不知道自己未来还有可能成为多少种人。谢谢你，我爱你。
+
+<details><summary>Original English</summary>
+
+There is an old story about a traveler who reaches a dangerous river and he wants to cross it. So he builds a raft all by himself and he crosses the river. Then he's about to walk away and looks back at the raft and he thinks, "Man, this raft was so incredibly useful to me. " So he lifts it onto his shoulders and starts walking, but the very thing that helped him before now makes the rest of his journey way harder, and that's what we do with our own past: we cling to it, we keep carrying what once carried us. Sure, you can be grateful for your past, but it's not a weight that you have to carry. You can put it down because you don't know all the people you're capable of becoming. Thank you, and I love you.
 
 </details>
