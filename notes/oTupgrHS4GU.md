@@ -6,12 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=oTupgrHS4GU
 speaker: TED
 tags:
-  - auditory-perception
-  - silence
-  - sound-misconception
-  - listening-skills
-title: 倾听与无知：关于声音的感知、误解与沉默的力量
-summary: 文章探讨了人类听觉的惊人能力与倾听习惯的缺失，指出声音数量未被统计且常被影视制作误解（如青蛙叫声）。通过爱迪生、拟音师等案例展示声音的创造力，并引用名言强调倾听与沉默的价值。
+  - listening
+  - sensory-perception
+  - sound-design
+  - audio-facts
+  - communication
+title: 倾听的力量：从感官极限到声音在影视中的核心地位
+summary: 文章引用Epictetus名言强调倾听的重要性，指出人类感官数量远超传统认知，并探讨听觉的惊人灵敏度。作者结合电影制作经验，阐述声音对作品成败的决定性作用，列举拟音师创意及各类声音冷知识，倡导多听少说。
 insight: ''
 draft: true
 series: ''
@@ -21,405 +22,200 @@ project: []
 people:
   - Epictetus
   - Thomas Edison
+  - Stanley Kubrick
+  - Edward Thice
   - Jesse Helms
   - Ted Kennedy
-  - Lenin
   - Isaiah Berlin
+  - Lenin
   - Thomas Hardy
-  - Marcel Achard
+  - Marcel Achar
 companies_orgs:
   - TED
   - BBC
 products_models: []
 media_books:
-  - Full Metal Jacket
-  - Tarzán y la mujer leopardo
-  - Camino a Zanzíbar
-  - El rey león
-  - El libro de la selva
-  - Parque Jurásico
-  - El señor de los anillos
+  - 全金属外壳
+  - 侏罗纪公园
+  - 指环王
+  - Tarzan and the Leopard Woman
+  - Road to Zanzibar
+  - 狮子王
+  - 奇幻森林
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-译者：Sebastian Betti
+古希腊哲学家Epictetus说过：“我们有两只耳朵和一张嘴，所以我们要多听少说，听的时间是说的两倍。”这话说得很对，因为就像你永远不会从成功中学到任何东西，只能从犯错中学到一样，你也永远不会靠说话学到任何东西，只能靠倾听。所以请听我说，你也许能学到点什么。而我呢，还是会和以前一样无知。
 
 <details><summary>Original English</summary>
-Traductor: Sebastian Betti
+
+The ancient Greek philosopher Epictetus said, "We have two ears and one tongue, so we can listen twice as much as we speak." Good advice, because just as you never learn anything from success, only from making mistakes, you never learn anything by talking, only by listening. So listen to me, and you may learn something. Whereas I will remain just as ignorant as before.
+
 </details>
 
-### 倾听与无知
-
-古希腊哲学家爱比克泰德（Epictetus）曾说：“我们有两只耳朵和一根舌头，这样我们就可以听到比我们所说的多一倍的内容。”这是个很好的建议，因为就像人们永远无法从成功中学到任何东西，只能从错误中学习一样，人们也永远无法通过说话学到任何东西，只能通过倾听。所以请听我说，也许你们能学到点什么。（笑声）但我依然会像以前一样无知。（笑声）
+就像那个在科学会议上发言的人，事后一位著名物理学家礼貌地对他说：“我来之前，对这个主题感到困惑。听了你的演讲后，我依然困惑，但达到了更高的层次。”让我一个数字一个数字地把你带到那个高度。
 
 <details><summary>Original English</summary>
-El filósofo griego antiguo Epicteto dijo:
-“Tenemos dos oídos y una lengua,
-por lo que podemos escuchar
-el doble de lo que hablamos”.
-Un buen consejo,
-porque así como nunca
-se aprende nada del éxito,
-solo de los errores,
-nunca se aprende nada hablando,
-solo escuchando.
-Así que escúchenme,
-y puede que aprendan algo.
-(Risas)
-Pero seguiré siendo
-tan ignorante como antes.
-(Risas)
+
+Like the man who addressed a science conference, and afterwards was politely told by an eminent physicist, "Before I came here, I was confused about this subject. Having listened to your lecture, I am still confused, but on a higher level." Let me take you up there one number at a time.
+
 </details>
 
-就像那个在科学会议上发言的人，之后一位杰出的物理学家礼貌地对他说：“在来这里之前，我对这个话题感到困惑。听完您的演讲后，我依然感到困惑，但达到了更高的水平。”（笑声）
+近年来，不少科学家发表了以下估算结果：人类不是有五种感官，而是有22到33种。我们可能有多达34,000种情绪。我们的眼睛能分辨多达1,000万种颜色，鼻子能分辨1万亿种气味。自从这些估算发表以来，其中一些受到了质疑和修正，但据我所知，从来没有人甚至试过去数一数世界上到底有多少种声音。
 
 <details><summary>Original English</summary>
-Como el hombre que intervino
-en una conferencia científica
-tras lo cual un eminente físico
-le dijo cortésmente:
-“Antes de venir aquí, estaba
-confundido acerca de este tema.
-Tras escuchar su conferencia,
-sigo confundido,
-pero a un nivel superior”.
-(Risas)
+
+In recent years, various scientists have published the following estimates: humans have not five, but between 22 and 33 different senses. We may have as many as 34,000 emotions. Our eyes can distinguish up to 10 million colours, and our noses one trillion smells. Now, since those estimates were published, some of them been queried and revised, but no one, so far as I know, has ever even tried to count how many sounds there are.
+
 </details>
 
-### 声音的数量与被忽视的听觉
-
-让我们逐一探讨这些数字。近年来，多位科学家发表了以下估算结果：人类并非拥有5种感官，而是拥有22到33种感官；我们可能拥有多达34,000种情绪；眼睛能够分辨多达1000万种颜色，而鼻子能分辨一万亿种气味。如今，自这些估算结果发表以来，其中一些已经过核查和修正。但据我所知，甚至没有人尝试过统计究竟有多少种声音。为什么没有？是因为太多了吗？
+为什么呢？是因为太多了吗？拿铃铛和钟来说吧：手摇铃、牛铃、雪橇铃、自行车铃、寺庙钟、风铃、门铃、船钟、管钟。仅在英格兰，就有59,329口不同的教堂钟。
 
 <details><summary>Original English</summary>
-Vayamos hasta allí, número por número.
-En los últimos años,
-varios científicos han publicado
-las siguientes estimaciones.
-Los seres humanos no tenemos 5
-sino entre 22 y 33 sentidos.
-Es posible que tengamos
-hasta 34 000 emociones.
-Los ojos pueden distinguir
-hasta 10 millones de colores
-y la nariz un billón de olores.
-Ahora, desde que se publicaron
-esas estimaciones,
-algunas han sido consultadas y revisadas.
-Pero, por lo que sé,
-nadie ha intentado siquiera
-contar cuántos sonidos hay.
-¿Por qué no? ¿Son demasiados?
+
+Why not? Are they too many? Take bells, hand bells, cow bells, sleigh bells, bicycle bells, temple bells, wind bells, door bells, ship bells, tubular bells. There are 59,329 different church bells in England alone.
+
 </details>
 
-想想钟和铃吧。钟、牛铃、小铃铛、自行车铃、寺庙钟、风铃、门铃、船钟、管钟。仅在英格兰，就有59,329口教堂钟。又或者，也许是因为我们把声音视为理所当然，所以没人想到过这一点。
+又或者，只是没人想到过这件事，因为我们对声音太过习以为常了。比如，大家都知道青蛙怎么叫吧？不对。
 
 <details><summary>Original English</summary>
-Pensemos en las campanas.
-Campanas. Cencerros. Cascabeles.
-Timbres de bicicleta.
-Campanas de templo. Campanas de viento.
-Timbres de casa. Campanas de barco.
-Campanas tubulares.
-Solo en Inglaterra hay
-59 329 campanas de iglesia.
-O tal vez no se le haya ocurrido a nadie
-porque damos por sentado el sonido.
+
+Or maybe it's just not occurred to anyone because we take sound utterly for granted. For example, everyone knows what sound a frog makes, right? Nope.
+
 </details>
 
-例如，每个人都知道青蛙是怎么叫的，对吧？不对。2005年我做第一次TED演讲时，我是这样说的：已知的青蛙有4360种，但其中只有一种会发出“ribbit”的叫声。（笑声）它叫做太平洋树蛙（Pacific tree frog）或合唱蛙。而我们之所以认为所有青蛙都发出“ribbit”的叫声，是因为它是生活在好莱坞的青蛙。（笑声）
+我在2005年第一次做TED演讲时，是这么说的：已知的青蛙有4,360种，但只有一种会发出“ribbit”的叫声。它叫太平洋树蛙，也叫合唱蛙，我们之所以以为所有青蛙都这么叫，是因为它正好生活在好莱坞。从20世纪初以来，每当电影人想要丛林的声音时，就把麦克风伸到窗外录一段。所以非洲本来没有太平洋树蛙，但在《Tarzan and the Leopard Woman》《Road to Zanzibar》《狮子王》和《奇幻森林》里却都有它的叫声。
 
 <details><summary>Original English</summary>
-Por ejemplo, todo el mundo sabe
-qué sonido hace una rana, ¿verdad?
-No.
-Cuando di mi primera charla TED
-en 2005, lo dije así.
-Hay 4360 especies conocidas de ranas,
-y solo una de ellas hace “ribbit”.
-(Risas)
-Se llama rana arborícola
-del Pacífico o rana corista.
-Y la razón por la que pensamos
-que todas las ranas hacen “ribbit”
-es porque es la rana
-que vive en Hollywood.
-(Risas)
+
+When I gave my first TED talk in 2005, I'd put it like this: there are 4,360 known species of frog, and only one of them goes ribbit. It's called the Pacific tree frog or the chorus frog, and the reason we think all frogs go ribbit is because it's the frog that lives in Hollywood. Anytime since the early 1900s, anytime filmmakers wanted the sound of a jungle, they stuck a mic out of the window. So there are no Pacific tree frogs in Africa, but there are in Tarzan and the Leopard Woman, Road to Zanzibar, The Lion King, and The Jungle Book.
+
 </details>
 
-从20世纪初开始，每当电影制作人想要录下丛林的声音时，他们就会把麦克风伸出窗外。因此，非洲虽然没有太平洋树蛙，但在《泰山与豹女》（Tarzán y la mujer leopardo）、《桑给巴尔之路》（Camino a Zanzíbar）、《狮子王》（El rey león）和《奇幻森林》（El libro de la selva）中却能听到它的叫声。
+在之后的20年左右里，我们又发现了更多青蛙。现在已知的青蛙有7,954种，而太平洋树蛙因为新的DNA证据，在颇具争议的情况下被分成了三个不同的物种。但在世界其他任何地方，他们依然没有发现第二种会发出“ribbit”叫声的青蛙。你是在这里最先听到的。
 
 <details><summary>Original English</summary>
-desde principios del siglo XX,
-cada vez que los cineastas
-querían escuchar el sonido
-de una jungla, sacaban un micrófono
-por la ventana.
-Así que no hay ranas
-arborícolas del Pacífico en África,
-pero sí en “Tarzán y la mujer leopardo”,
-“Camino a Zanzíbar”,
-“El rey león” y “El libro de la selva”.
+
+Okay, in the 20 or so years since then, we've discovered a lot more frogs. There are now 7,954 known frog species, and the Pacific tree frog, somewhat controversially because of new DNA evidence, has been divided into three different species. But they still haven't found another frog anywhere else in the world that goes ribbit. You heard it here first.
+
 </details>
 
-从那以后将近20年过去了，我们又发现了许多种青蛙。如今已知的青蛙有7954种，而太平洋树蛙已被划分为三个物种，这因新的DNA检测结果而引发了一些争议。但人们至今仍未在世界其他任何地方发现另一种会发出“ribbit”叫声的青蛙。（笑声）这是你们在这里首次听到的消息。（笑声）
+### 声音决定作品成败
+
+我的职业生涯大部分时间都在做电影导演和电视制片人，但我最初是在广播界接受训练的，我对此一直心怀感激，因为声音才是意义所在。如果你正在执导一部电影，想知道这一条拍得好不好，去问录音师。他们是片场唯一关注内容的人。其他所有人都只顾着自己那点细分领域的细节，而且全都是视觉上的。
 
 <details><summary>Original English</summary>
-En los casi 20 años
-transcurridos desde entonces,
-hemos descubierto muchas más ranas.
-En la actualidad se conocen
-7954 especies de ranas,
-y la rana arborícola del Pacífico
-ha sido dividida en tres especies,
-lo que suscita cierta controversia
-debido a las nuevas pruebas de ADN.
-Pero todavía no han encontrado otra
-rana en ningún otro lugar del mundo
-que haga “ribbit”.
-(Risas)
-Lo escucharon aquí primero.
-(Risas)
+
+Now, I've spent most of my working life as a film director and television producer, but I trained in radio, for which I've always been grateful, because the sound is where the meaning is. If you're directing a film and you want to know whether the takes any good, ask the sound recordist. They are the only person on the set paying attention to the content. Everyone else is obsessed with their own niche details, all of them visual.
+
 </details>
 
-### 影视制作中的声音
-
-我职业生涯的大部分时间都是担任电影导演和电视制片人，但我最初是在广播电台接受培训的，对此我一直心存感激，因为在广播中，声音承载着意义。如果你在执导一部电影，想知道某个镜头拍得好不好，去问录音师吧。他们是片场里唯一关注内容的人。其他所有人都只沉迷于各自细分领域的细节，也就是视觉细节。
+一位参与过《全金属外壳》制作的朋友告诉我，录音师Edward Thice是剧组里唯一被允许要求Stanley Kubrick重拍一条的人。在座各位业内人士都知道，声音部门经常因为干这种事而惹恼其他人。一条本来很棒的镜头，仅仅因为远处似乎有一架飞机的声音，就得重拍。
 
 <details><summary>Original English</summary>
-He pasado la mayor parte
-de mi vida laboral
-como director de cine
-y productor de televisión,
-pero me formé en la radio,
-algo por lo que siempre
-he estado agradecido,
-porque allí el sonido
-porta el significado.
-Si diriges una película
-y quieres saber si la toma es buena,
-pregúntale al grabador de sonido.
-Es la única persona en el set
-que presta atención al contenido.
-Todos los demás están obsesionados
-con sus propios detalles de nicho,
-detalles visuales.
+
+A friend who worked on Full Metal Jacket told me that the sound man Edward Thice was the only person on the crew allowed to ask Stanley Kubrick for another take. Sound departments, as those of you work in the business will know, often irritate the rest of us by doing exactly that. A great take has to be done again because of the sound of a supposed aeroplane in the distance.
+
 </details>
 
-一位曾参与《全金属外壳》（Full Metal Jacket）制作的朋友告诉我，录音师爱德华·泰斯（Edward Tise）是剧组里唯一被允许向斯坦利·库布里克（Stanley Kubrick）要求重拍一条的人。音效部门——在这家公司工作的人应该深有体会——经常因为做这种事而惹恼我们其他人。仅仅因为远处疑似有飞机的声音，就必须重拍一条原本很好的镜头。
+如果在拍摄中出了什么差错，胶片毁了，令人惊讶的是你往往还是能把它放映出来。但如果声音不好，那整段素材都可以直接扔掉了，真的。正因为如此，我做电视节目时，虽然我是执行制片人，但我总是坐在声音部门旁边。如果他们喜欢这个节目，我就知道它成了。
 
 <details><summary>Original English</summary>
-Un amigo que trabajó
-en “Full Metal Jacket”
-me dijo que el técnico de sonido,
-Edward Tise, era la única
-persona del equipo
-a la que se le permitía pedirle
-a Stanley Kubrick otra toma.
-El departamento de sonido,
-y lo sabrán quienes trabajan
-en esta empresa,
-a menudo nos irrita al resto de nosotros
-por hacer exactamente eso.
-Hay que volver a hacer una buena toma
-por el sonido de un supuesto avión
-a lo lejos.
+
+Now, if something goes wrong on a shoot and the acetate is ruined, it's amazing how you can still screen it. But if the sound's no good, you can bin the lot, genuinely. For that reason, when I make television, even though I'm the executive producer, I always sit in the sound department. If they like the show, then I know it's good.
+
 </details>
 
-不过，如果拍摄过程中出了什么差错，胶片受损了，令人惊讶的是你依然可以继续拍下去。但如果声音不好，那你就真的可以把整条片子扔进垃圾桶了。正因如此，我在制作电视节目时，尽管我是执行制片人，但我总是会去音效部门工作。如果他们喜欢这部剧，我就知道它很不错。
+我在声音方面的偶像是Thomas Edison。大家肯定都知道他是留声机的发明者，但他也是个讲金句的高手。“我对什么感兴趣？一切。”他说过，“我们对任何事情的了解都不到百万分之一，如果我们能把自己有能力做的事情全都做出来，我们真的会让自己大吃一惊。”
 
 <details><summary>Original English</summary>
-Ahora bien, si algo sale mal
-en una sesión fotográfica
-y el acetato se estropea, es increíble
-cómo se puede seguir filmando.
-Pero si el sonido no es bueno,
-puedes tirar todo a la basura, de verdad.
-Por eso, cuando hago televisión,
-aunque soy productor ejecutivo,
-siempre trabajo
-en el departamento de sonido.
-Si les gusta la serie,
-entonces sé que es buena.
+
+My sound hero is Thomas Edison, the inventor, as you will know, of the phonograph, but also a dab hand at the one-liner. What am I interested in? Everything, he said. We don't know a millionth of one percent about anything, and if we were to do all the things we are capable of doing, we would literally astonish ourselves.
+
 </details>
 
-### 人类惊人的听觉能力
-
-我心目中的声音英雄是托马斯·爱迪生（Thomas Edison），如你们所知，他是留声机的发明者，同时也是一位精通只言片语的专家。“我感兴趣的是什么？是一切，”他说过，“我们对任何事物的了解甚至不到1%的百万分之一。如果我们能做到我们有能力做到的一切，我们简直会令自己惊叹。”这一点在爱迪生身上比在大多数人身上都要真实。他几乎完全失聪，靠牙齿来听声音。他的留声机木质外壳和他的钢琴上都留有咬痕。
+这句话用在Edison自己身上比大多数人都贴切。他几乎完全失聪，是用牙齿来“听”的。他的留声机木壳上，还有他的钢琴上，到处都是咬痕。
 
 <details><summary>Original English</summary>
-Mi héroe sonoro es Thomas Edison,
-el inventor, como saben, del fonógrafo,
-pero también experto
-en el sonido de una sola línea.
-“¿Qué es lo que me interesa? Todo”, dijo.
-“No sabemos ni una millonésima parte
-del 1 % sobre nada.
-Y si hiciéramos todo lo que
-somos capaces de hacer,
-nos asombraríamos literalmente”.
-Esto es más cierto en el caso de Edison
-que en la mayoría de los casos.
-Estaba casi completamente sordo
-y escuchaba con los dientes.
-Hay marcas de mordeduras
-en las carcasas de madera
-de sus fonógrafos y en su piano.
+
+This is truer of Edison than most. He was almost completely deaf, and listened with his teeth. There are bite marks all over the wooden casings of his phonographs, and on his piano.
+
 </details>
 
-但奇怪的是，我们并不太擅长倾听，尽管我们的听觉能力其实异常出色。人耳能够探测到使耳膜移动幅度小于一个原子宽度的声音。产生这种声音所需的微小能量，需要花费一亿年才能烧开足以泡一小杯茶的水。
+### 惊人的听觉与冷知识
+
+奇怪的是，我们不太擅长倾听，但我们的听觉却异常灵敏。人耳能探测到使耳膜移动距离小于一个原子宽度的声音。产生这一点点声音所需的微小能量，要花上1亿年才能烧开足够泡一小杯茶的水。我们能听到的声音范围，从最轻到最响，相当于一本平装书的厚度与一摞高到能直达月球的书之间的差距。如果我们能听到比现在更轻的声音，那会把我们逼疯的，因为我们会听到空气分子在运动。
 
 <details><summary>Original English</summary>
-Pero es extraño que no seamos
-muy buenos para escuchar,
-porque somos excepcionalmente
-buenos para escuchar.
-El oído humano puede detectar
-un sonido que mueve el tímpano
-menos que el ancho de un átomo.
-La ínfima cantidad de energía necesaria
-para hacerlo tardaría 100 millones de años
-en hervir suficiente agua
-para hacer una pequeña taza de té.
+
+Now it's odd that we're not very good at listening because we're exceptionally good at hearing. The human ear can detect a sound that moves the eardrum less than the width of an atom. The tiny amount of power needed to do that would take 100 million years to boil enough water to make a small cup of tea. The range of sounds we can hear, from quiet to loud, is equivalent to the difference between the thickness of a paperback and a pile of books tall enough to reach the moon. If we could hear quieter sounds than we do, it would drive us crazy, because we'd be able to hear air molecules moving.
+
 </details>
 
-我们能听到的声音范围，从低音到高音，相当于一本平装书的厚度与一摞高到足以抵达月球的书之间的差距。如果我们能听到比现在更低微的声音，我们就会发疯，因为我们将能听到空气分子的运动。同时，我们在听觉上又是如此敏锐，以至于96%的人都能分辨出倒冷水与倒热水的声音差异。这很不可思议，对吧？如果你们不信，一会儿可以来找我，我演示给你们看。
+与此同时，我们的听觉感知如此敏锐，以至于96%的人都能听出倒热水和倒冷水的声音区别。难以置信，是不是？如果不信，散场后来找我。我现场给你演示。
 
 <details><summary>Original English</summary>
-La gama de sonidos que
-podemos escuchar, de bajos a altos,
-equivale a la diferencia
-entre el grosor de un libro de bolsillo
-y el de una pila de libros
-lo suficientemente alta
-como para llegar a la luna.
-Si pudiéramos escuchar sonidos
-más bajos que los que escuchamos,
-nos volveríamos locos
-porque podríamos escuchar
-las moléculas del aire en movimiento.
-Mientras tanto, somos tan perceptivos
-desde el punto de vista auditivo
-que el 96 % de nosotros
-podemos diferenciar
-entre el sonido del agua fría
-y caliente al verterse.
-Es increíble, ¿verdad?
-Vengan a verme después si no me creen,
-se los enseñaré.
+
+In the meantime, we are so orally perceptive that 96% of us can tell the difference between the sound of hot and cold water being poured. Unbelievable, isn't it? Come and see me after if you don't believe me. I'll show you.
+
 </details>
 
-### 关于声音的趣闻与拟音师
-
-这里还有一些关于声音的有趣事实。2006年英国《工作场所噪声控制条例》对工厂的声音和歌剧院的声音不做任何区分。BBC电视转播的赛马比赛中的马蹄声，实际上是放慢播放的水牛群奔跑的录音。人们可以听到大黄在黑暗中生长的声音。
+下面还有几个关于声音挺有意思的事实。英国2006年《工作场所噪声控制条例》并没有区分工厂的声音和歌剧院的声音。BBC电视转播赛马时的马蹄声，其实是放慢了速度的水牛狂奔的录音。你可以在黑暗中听到大黄生长的声音。
 
 <details><summary>Original English</summary>
-He aquí algunos datos más
-interesantes sobre el sonido.
-El reglamento británico sobre
-el control del ruido en el trabajo de 2006
-no hace ninguna distinción
-entre el sonido de una fábrica
-y el de un teatro de ópera.
-El sonido de las pezuñas en una carrera
-de caballos televisada por la BBC
-es en realidad una grabación de
-una estampida de búfalos ralentizada.
-Se puede escuchar el ruibarbo
-crecer en la oscuridad.
+
+Here are a few more quite interesting facts about sound. The UK Control of Noise at Work Regulations 2006 make no distinction between the sound of a factory and an opera house. The sound of the hooves on a BBC televised horse race is actually recording of a slowed down buffalo stampede. You can hear rhubarb growing in the dark.
+
 </details>
 
-一家日本公司发明了一种叉子，用来掩盖人们吸溜面条的声音。（笑声）日本火车站通过发射25岁以上的人听不见的高频超声波，防止了闲逛和破坏公物的行为。（笑声）中国列车的降噪设备意味着它们发出的噪音不会比洗碗机更大。2025年伦敦希思罗机场收到的71,750起噪音投诉中，有86%是由仅仅10个人提交的。（笑声）其余的人也许已经耳聋了，我不知道。（笑声）
+一家日本公司发明了一种降噪叉子，用来抵消人们吸溜面条的声音。日本的一些火车站为了阻止闲逛和破坏行为，会发出高频超声波，25岁以上的人是听不见的。中国列车上的降噪设备使它们发出的噪音不超过一台洗碗机。
 
 <details><summary>Original English</summary>
-Una empresa japonesa ha ideado un tenedor
-para enmascarar el ruido
-de la gente sorbiendo sus fideos.
-(Risas)
-Las estaciones ferroviarias japonesas
-han evitado el holgazaneo y el vandalismo
-al emitir ultrasonidos de alta frecuencia
-que son inaudibles para
-cualquier persona mayor de 25 años.
-(Risas)
-El equipo de reducción de ruido
-de los trenes chinos significa
-que no hacen más ruido
-que el de un lavaplatos.
-El 86 % de las 71 750 quejas por ruido
-recibidas en el aeropuerto
-londinense de Heathrow en 2025
-fueron presentadas
-por tan solo 10 personas.
-(Risas)
-El resto quizás se hayan
-quedado sordas, no lo sé.
-(Risas)
+
+A Japanese company has devised a noise masking fork to counteract the sound of people slurping their noodles. Japanese rail stations have deterred loitering and vandalism by emitting high-frequency ultrasonic sound that is inaudible to anyone over the age of 25. Noise reduction equipment on Chinese trains mean they make no more noise than a dishwasher.
+
 </details>
 
-有一类人真正懂得如何倾听，那就是拟音师（Foley artists）。他们是为电影后期配制音效的人，这里仅举两个例子来展现他们非凡的创造力。《侏罗纪公园》（Parque Jurásico）中迅猛龙的吠叫声，实际上是发情期乌龟的声音。（笑声）《指环王》（El señor de los anillos）中炎魔（Balrog）的声音，是通过在木地板上拖动一块风块（bloque de viento）制造出来的。
+伦敦希思罗机场在2025年收到的71,750起噪音投诉中，有86%仅仅来自10个人。其余的人大概都聋了吧。我不知道。
 
 <details><summary>Original English</summary>
-Una clase de personas que
-realmente saben escuchar
-son los artistas de Foley.
-Estas son las personas
-que sobregraban
-los efectos de sonido de las películas,
-y estos son solo dos ejemplos
-de su extraordinaria creatividad.
-Los ladridos de los velocirraptores
-de “Parque Jurásico”
-son en realidad el sonido
-de las tortugas en celo.
-(Risas)
-El sonido del Balrog en
-“El señor de los anillos”
-hacía arrastrando un bloque
-de viento por un suelo de madera.
+
+86% of the 71,750 complaints about noise received by London's Heathrow Airport in 2025 were made by just 10 people. The rest of them have probably gone deaf. I don't know.
+
 </details>
 
-### 沉默的力量
-
-说到刺耳的声音，已故共和党参议员杰西·赫尔姆斯（Jesse Helms）曾这样评价他的侵入性心脏瓣膜手术：“这并非易事，但肯定比在参议院听泰德·肯尼迪（Ted Kennedy）讲话要好受。”（笑声）而在政治光谱的另一端，据出生在俄国的英国政治理论家以赛亚·伯林爵士（Sir Isaiah Berlin）所述，列宁倾听得如此全神贯注，以至于把演讲者都累垮了。（笑声）
+有一类人真正懂得如何倾听，那就是拟音师。他们是为电影补录音效的人，这里就举两个展现他们非凡创造力的例子。《侏罗纪公园》里迅猛龙的吠叫声，其实是乌龟交配时的声音。《指环王》里炎魔的声音，是在木地板上拖动空心砖录出来的。
 
 <details><summary>Original English</summary>
-Y hablando de ruidos rechinantes,
-el fallecido senador republicano
-Jesse Helms dijo una vez sobre su cirugía
-invasiva de válvulas cardíacas:
-“No es pan comido,
-pero seguro que es mejor que escuchar
-a Ted Kennedy en el Senado”.
-(Risas)
-Y en el otro extremo
-del espectro político,
-según Sir Isaiah Berlin,
-teórico político británico
-nacido en Rusia,
-Lenin escuchó con tanta
-atención que agotó al orador.
-(Risas)
+
+One class of people who really know how to listen are foley artists. These are the people who overdub the sound effects on movies, and here are just two examples of their extraordinary creativity. The velociraptors' barks in Jurassic Park are actually the sound of mating tortoises. The sound of the Balrog in Lord of the Rings was made by dragging a breeze block along a wooden floor.
+
 </details>
 
-绝妙的画面，对吧？如果你没什么可说的，就什么也别说。与嘴巴不同，耳朵永远不会给你惹麻烦，而沉默有时真的很有说服力。我推荐托马斯·哈代（Thomas Hardy）的话：“倾听一个人的沉默真是太美妙了。”或者这句常被归功于20世纪法国剧作家马塞尔·阿沙尔（Marcel Achard）的话：“女人喜欢沉默的男人。她们以为他在倾听。”（笑声）谢谢大家。（掌声）
+说到刺耳的声音，已故共和党参议员Jesse Helms曾这样评价他的侵入性心脏瓣膜手术：“这可不是什么轻松的事，但绝对强过在参议院大厅听Ted Kennedy讲话。”而在政治光谱的另一端，据俄裔英国政治理论家Isaiah Berlin爵士所说，列宁听人说话时极其专注，以至于把说话的人都累垮了。画面感很强，是不是？
 
 <details><summary>Original English</summary>
-Excelente imagen, ¿verdad?
-Si no tienes nada que decir,
-no digas nada.
-A diferencia de la boca,
-los oídos nunca te meterán en problemas,
-y el silencio puede ser
-realmente convincente.
-Recomiendo las palabras
-de Thomas Hardy:
-“Es maravilloso escuchar
-el silencio de un hombre”.
-O esto, que con frecuencia se atribuye
-al dramaturgo francés del siglo XX
-Marcel Achard: “A las mujeres
-les gustan los hombres silenciosos.
-Piensan que están escuchando”.
-(Risas)
-Gracias.
-(Aplausos)
+
+And talking of grating sounds, the late Republican Senator Jesse Helms once said of his invasive heart valve surgery, "It's no piece of cake, but it sure beats listening to Ted Kennedy on the Senate floor." And at the other end of the political spectrum, according to the Russian-born British political theorist Sir Isaiah Berlin, Lenin listened so intently he exhausted the speaker. Great image, isn't it?
+
+</details>
+
+如果你没什么可说的，就什么也别说。和你的嘴不同，你的耳朵永远不会给你惹麻烦，而沉默有时真的很有感染力。我推荐Thomas Hardy的话：“男人的沉默听起来妙不可言。”还有这句通常被归于20世纪法国剧作家Marcel Achar的话：“女人喜欢沉默的男人。她们以为他在倾听。”
+
+<details><summary>Original English</summary>
+
+If you have nothing to say, say nothing. Unlike your mouth, your ears will never get you into trouble, and silence can be truly compelling. I commend the words of Thomas Hardy: "A man's silence is wonderful to listen to." Or this, often attributed to the 20th century French playwright Marcel Achar: "Women like silent men. They think they are listening."
+
+</details>
+
+谢谢大家。
+
+<details><summary>Original English</summary>
+
+Thank you.
+
 </details>
