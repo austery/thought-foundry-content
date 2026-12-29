@@ -6,130 +6,504 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=5Tpd5Y-X4Zg
 speaker: TechButMakeItReal
 tags:
-  - petrodollar-system
-  - macroeconomic-transmission
-  - inflation-dynamics
-  - interest-rate-policy
+  - oil-pricing
+  - petrodollar
   - tech-valuation
-title: 从霍尔木兹海峡到硅谷：为什么每家科技公司都受制于石油？
-summary: 本文深度剖析了地缘石油危机与硅谷科技企业估值之间的隐秘传导链条。通过“苹果农夫博弈”与欧佩克控盘机制的精妙比喻，文章还原了1973年石油危机、国际能源署战略储备及石油美元协议的历史演进，进而揭示油价暴涨如何通过美元通胀迫使美联储加息，最终借助无风险利率与折现率模型重创依赖廉价资本的科技成长股。
+  - interest-rates
+  - geopolitical-risk
+title: 霍尔木兹海峡、美元定价与科技股估值：地缘政治如何传导至金融市场
+summary: 文章通过苹果市场类比，解析OPEC与IEA的博弈机制，指出石油以美元定价导致中东地缘冲突引发油价上涨，进而推高通胀预期与利率，最终通过贴现率机制压低依赖未来预期的科技股估值。
 insight: ''
 draft: true
 series: ''
-category: macro-economy
-area: geopolitics
+category: investment-assets
+area: finance-wealth
 project: []
 people: []
 companies_orgs:
   - OPEC
   - IEA
-  - Federal Reserve
-products_models: []
+  - 美联储
+  - SpaceX
+products_models:
+  - Victor
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 地缘命脉与科技悖论：一艘油轮如何撼动旧金山
+想象一下位于伊朗和阿曼之间的一条狭窄海上走廊。这就是举世闻名的霍尔木兹海峡，在地图上几乎微不足道。每天，来自沙特阿拉伯、科威特、伊拉克和阿联酋的原油都要经过这条狭窄的海上动脉。没有它，现代经济根本无法运转。
 
-在伊朗与阿曼之间，横亘着一条在世界地图上几乎难以辨认的狭窄海上走廊——**霍尔木兹海峡**（Strait of Hormuz: 连接波斯湾与阿曼湾的全球核心能源通道）。每天，来自沙特阿拉伯、科威特、伊拉克和阿拉伯联合酋长国的原油都要穿过这条极其狭窄的水道，它是现代全球经济赖以运转而须臾不可或缺的生命大动脉。历史反复证明，每当美国试图在中东推行其所谓的“和平与民主”时，霍尔木兹海峡一旦面临封锁风险，就会立刻引发席卷全球的油价剧烈震荡；而在全球化贸易时代，几乎所有行业都在某种程度上依赖石油。
+<details><summary>Original English</summary>
 
-然而，在这场错综复杂的地缘博弈中隐藏着一个极为关键的细节：来自中东、牵动所有政治与军事神经的原油，在国际市场上几乎始终只用一种货币结算。这既不是阿联酋迪拉姆、沙特里亚尔、卡塔尔里亚尔，也不是阿曼里亚尔，甚至不是欧元或英镑，而是清一色的**美元**（USD: 美国法定货币）。中东产油国为何要用大洋彼岸的货币来结算自己最重要的国家资产？更深层的谜团在于：伊朗沿海的一起油轮封锁事件，究竟为何会直接重创一家远在旧金山、从不经由霍尔木兹海峡运送任何实物的项目管理软件公司的股票？那些在新闻稿中骄傲宣称实现“零排放”、“100%太阳能”和“碳中和”的纯数字科技公司，为何在运油轮受阻于中东海峡的瞬间，其财务基本面与市场估值就会应声暴跌？
-
-<details>
-<summary>Original English</summary>
-
-Imagina un estrecho corredor marítimo entre Irán y Omán. Él mundialmente famoso El estrecho de Ormuz, que apenas visible en el mapa. Petróleo crudo diario de Arabia Saudita, Kuwait, Irak y Emiratos Árabes Unidos pasa por este mar estrecho una arteria sin la cual economía moderna simplemente no puedo existir. Y cada vez, cuando Estados Unidos intenta traer paz y democracia en Oriente Medio, bloqueo del estrecho de Ormuz provoca un shock de precios para casi todo lo que depende del petróleo, que en la era comercio mundial y la globalización son prácticamente todos. Pero Aquí hay uno especial detalle. Petróleo, que proviene de Oriente Medio y se convierte en el principal tema de interés en a cualquiera político o militar opuesto, casi siempre negociado una moneda. Y esto no es dírhams emiratíes, no saudí, no catarí o riales omaníes, no euros, no británicos libras. Ella vendido exclusivamente por dólares estadounidenses. ¿Por qué? ¿Por qué Oriente Medio vende su lo más importante producto en moneda países en otro ¿Los confines del planeta? ¿Y por qué bloqueo petrolero en las costas de Irán afecta a la empresa-revelador software provisión para gestión de proyectos ¿En San Francisco? Una empresa que nunca No entregó nada a través de Hormuz. Por qué Noticias de Oriente Medio El este conduce a Caída del precio de las acciones mercado de software ¿software? Tenga en cuenta que esto No son promociones cualquiera. Una cosa es cuando La empresa suministra productos. Pero qué El petróleo está relacionado a la tecnología software ¿software? Tecnologías que no son no tengo nada en común con entrega, porque, bueno, No hay nada que suministrar. Episodio de hoy sobre la relación entre petróleo y el mercado tecnologías. Mercado tecnologías, lo cual es tan publica con orgullo en en sus comunicados de prensa información sobre cero emisiones, 100% energía solar, energía verde, carbón neutralidad, renovable energía, pero cuya indicadores financieros sufrir cuando petrolero se queda atascado en Estrecho de Ormuz. Hoy sobre el petróleo y tecnología, damas y Caballeros. Vamos Comencemos.
+Imagine a narrow sea corridor between Iran and Oman. It is the world-famous Strait of Hormuz. That's barely noticeable on the map. Every day, crude oil from Saudi Arabia, Kuwait, Iraq, and the UAE passes through this narrow sea artery. Without which, the modern economy simply cannot exist.
 
 </details>
 
-### 价格倾销与公会结盟：苹果农夫的价格战寓言
+而每当美国试图给中东带来和平与民主时，霍尔木兹海峡的封锁就会对几乎所有依赖石油的东西造成价格冲击。在全球贸易和全球化时代，这基本上就是指一切。
 
-为了厘清这一宏观机制，我们不妨从一个微观商业模型切入。假设你是一名名叫鲍勃（Bob）的农夫，在本地市场种植并销售苹果。经过精确核算，种植一棵苹果树需要投入200美元，一棵树平均产出1000个苹果，因此单个苹果的种植成本为20美分。按每磅5个苹果折算，你生产1磅苹果的纯硬性成本正好是1美元。为了维持农场运营并赚取合理利润，你设定了3美元/磅的零售价。此时，你旁边有一位同样种植苹果的邻居约翰（John），他的每磅生产成本也是1美元，同样定价3美元/磅。周一，一位名叫里克（Rick）的买家来到市场需要采购100磅苹果，他分别从你和约翰手中各购买50磅，你们各自获得了150美元的销售收入。
+<details><summary>Original English</summary>
 
-博弈在周二发生突变：里克再次需要100磅苹果，你决定将单价下调至2美元/磅；里克见状将100磅全部买走，你获得了200美元营收，而约翰颗粒无收。到了周三，里克又来采购100磅，约翰为了支付果园工人的薪水急需现金流，直接将价格砸到了成本价1美元/磅。作为鲍勃，你别无选择只能跟进降价到1美元，因为任何高于1美元的报价都会让你失去全部市场。在经济学中，这种恶性压价行为被称为**倾销**（Market Dumping: 以极低甚至低于成本的价格抢占市场份额）。持续的价格倾销会导致行业利润率归零，使企业丧失再投资能力——你将没有资金去补种被白蚁蛀蚀的枯树或雇佣新工人。更为致命的是，如果此时市场引入了第三个农夫本（Ben），他凭借更肥沃的土地或更高的单株产量，能以80美分的成本生产1磅苹果，那么你和约翰就将彻底被市场淘汰。走出这一破产死局的唯一路径，便是在农夫之间订立君子协定。
-
-<details>
-<summary>Original English</summary>
-
-Seguir con mis manos. Digamos, tu nombre es Bob, y imagínate que eres un granjero y ¿venden manzanas en mercado local. Tú contado y calculó que cultivando uno El manzano te cuesta 200 dólares. Un árbol da 1000 manzanas. Por lo tanto, sus gastos por cultivando uno Las manzanas son 20 centavos. Cinco en una libra manzanas, así que producción de 1 libra Las manzanas te cuestan 1 dólar. Estás añadiendo a este inteligente marcado, para que para mantener el propio negocios y vender una libra de manzanas por $3. Ahora hay uno cerca de ti otro granjero, su Mi nombre es John. John también vende manzanas, y sus gastos por producción de libras manzanas también son 1 dólar. Él también necesita para dirigir su negocio, así que vende la libra manzanas por 3 dólares. Hoy es lunes y un cliente llamado Rick llega al mercado y Un año necesita 100 libras de manzanas. Él viene a ti y te compra 50 libras, y luego a Juan, y Las 50 libras restantes compran De Juan. Como resultado el primer día tú y John ganaron 150 cada uno dólares de ventas cada. Al día siguiente El año vuelve a llegar, y necesita otros 100 libras de manzanas. Tú decide que ¿Vas a vender? 2 de tus manzanas dólares por libra. Y en Como resultado, Rick compra Tienes las 100 libras. En el segundo día tú redujo el precio a 2 dólares por libra. Cantidad total Las ventas son 200 dólares. Y todo es tuyo. Juan no hizo nada vendido. Se acerca el miércoles. El año vuelve a empezar y necesita 100 más libras de manzanas. Y Juan dice: “¿Sabes qué? Yo hay que pagar recolectores de manzanas en granja, y realmente necesito dinero. Así que yo Voy a venderlo todo. Tus manzanas por $1 cada una por libra. Y ahora lo tienes, Bob, no hay otro elección, excepto para vender tus manzanas por 1 dólar, porque cualquier El precio es superior a 1 dólar conducirá a una pérdida Para Juan. EN economía es llamado mercado dumping. Si esto volcado de precios continuará, El margen puede caer a cero. Pero ni tú ni John, no quieres eso. En primer lugar, porque en no tendrás dinero, continuar desarrolla el tuyo propio negocio. No podrás plantar otro árbol o contratar otro un recolector de manzanas. O si su existente El manzano será comido termitas y morirá, no tendrás dinero, para trasplantarlo. Y En segundo lugar, lo que es aún peor, si mañana vienes vendrá el tercer agricultor, Llamémosle Ben, y Ben encontrará la manera Crecer 1 libra Manzanas a 80 centavos. O eso es porque él tiene pieza mágica tierra que puede para hacer crecer los árboles más rápido... o su Los manzanos producen tres veces más más manzanas, razón realmente no tiene valor. Tú en absoluto No podrás sobrevivir. Tú Tú y John se rinden. Entonces, la única salida es situaciones—para concluir acuerdo de caballeros entre tú, John y Ben.
+And every time the U.S. tries to bring peace and democracy to the Middle East, the blockage in Hormuz causes a price shock for almost everything that depends on oil. Which, in the age of the global trade and globalization, is basically everything.
 
 </details>
 
-### 工作流困境与智能协同：从摩擦成本到效率释放
+但这里有一个耐人寻味的细节：来自中东、在任何政治或军事对抗中都成为核心关注点的石油，几乎总是以一种货币进行交易。它不是阿联酋迪拉姆，不是沙特、卡塔尔或阿曼里亚尔，不是欧元，也不是英镑。它 exclusively 只能用美元购买。
 
-在探讨复杂的宏观博弈时，我们常常会在繁琐的日常执行中耗尽心力。许多专业人士都有过类似的体验：每天深陷于无数软件的来回切换中，不得不手动从 **Salesforce** 提取客户指标、审查 GitHub 上的紧急代码合并请求、将草拟好的文档转换为 PDF 并分发至 **SharePoint** 对应频道，还要在功能上线后向管理层汇报表现总结。这种在不同工具链之间频繁进行的**情境切换**（Context Switching: 在不同任务或软件环境间跳转带来的认知损耗），不仅不是创造核心价值的真实工作，反而极大地侵蚀了深度思考所需的专注力。由于向他人交代工作往往需要付出巨大的背景交接成本，许多人最终只能无奈选择凡事亲力亲为。
+<details><summary>Original English</summary>
 
-正是在解决这一痛点的探索中，智能化协同工具展现出了独特的价值。例如借助具备深度上下文记忆的人工智能助手，能够实现跨系统的工作流串联：在周一自动调取 **Amplitude** 和 **Pendo** 的产品分析数据；在周二通过 **Outlook** 协助起草客户邮件并安排会议日程；在周三梳理工程团队的 Sprint 迭代阻碍；在周四沉淀产品文档并通知市场部门；在周五汇总全局进展以筹备下周规划。这种整合了企业级 **SSO** 单点登录认证、具备不可逆操作审核机制并支持数千种集成的系统，使工作者得以从机械的流程搬运中抽身，重新聚焦于高维度的复杂战略决策。
-
-<details>
-<summary>Original English</summary>
-
-Cuando te estás ahogando en el trabajo, ¿te das cuenta? yo mismo pensando: "Yo necesito personal asistente que quisiera Se sentó a mi lado y hizo todo esto: entró en un millón de programas, Sacó uno métricas de Salesforce, comprobó cuántos PR- Las solicitudes están en espera crítico, convertí este el documento que yo escribió, en PDF y lo publicó en un cierto canal en SharePoint, [] enviado a mi jefe resumen de cómo La nueva función está funcionando ¿Después de su lanzamiento? Personalmente, siempre Siento que cuando yo Estoy perdiendo el tiempo en esto, esto No es un trabajo de verdad. Se siente como empleo. Parece que tengo mucho cosas, aunque en realidad Estoy perdiendo lo más importante— concentración. Porque Hago muchas cosas, que no son más que traspuesta contexto. Y sí, lo haría. Necesitaba que alguien me ayudara ayudé, pero yo necesito hacerlo tanto contexto y transferencia de conocimiento, en primer lugar que son cualquier cosa en absoluto haré lo que acabo de hacer Me rindo y lo hago yo mismo. Entonces cuando me enteré sobre un nuevo colega de inteligencia artificial, Viktor, realmente lo siento. No sabía si funcionaría. Así que pensé intentar. Mi Los lunes normalmente Comienza con los datos. Entonces pensé, Lo usaré para Obtén lo último estadísticas con amplitud y Pendo explica cómo funciona Nueva función. EN El martes pregunté enviarlo correos electrónicos a los clientes de mi nombre a través de Outlook y programar llamadas a mis clientes en semana. El miércoles él comprobó el estado sprints, sobre los cuales trabajaron como ingenieros ¿Y había alguien? bloqueado debido a a mí. El jueves él reunido todo documentación producto para lanzar campañas, publicado actualizaciones del canal equipos e informaron marketing. Y en Terminó el viernes mi administrativo trabajo, coleccionismo últimas actualizaciones sobre todo lo anterior y me ayudó prepararse para el lunes próximo. En un plazo de cinco días él tocó completamente diferente mi esfera vida cotidiana y completamente privado yo necesito para acabar en un montón diversos programas, transmitir información de un equipo a otro, solo para tener... en común comprensión. Así que yo realmente sentí eso Puedo delegar todo este trabajo con traspuesta contexto y administración y centrarse en el más difícil partes de su trabajar. Víctor también tiene muy potente nivel incorporado seguridad, por lo tanto los detalles de su cuenta las empresas nunca IA táctil. Él autenticado por utilizando SSO, proporciona opciones de almacenamiento datos y cada acción, lo cual es imposible cancelar, pendiente aprobación clara. Él funciona en todas partes empresas y tiene más de 3000 disponibles integraciones. ¿Y qué más? Más importante aún, con el tiempo Está mejorando, porque tiene una larga memoria contextual y recuerda procesos, tus flujos de trabajo y soluciones a lo largo del tiempo. Si quieres intentar y tener un colega eficaz con IA que será tu con la mano derecha, ir por Enlace a continuación y utilice nuestro código para obtener descuento. Y ahora Volvamos al vídeo.
+But here is a peculiar detail: oil that comes from the Middle East and becomes a core subject of interest in any political or military confrontation almost always trades for one currency. And it isn't Emirati dirham, not Saudi or Qatari or Omani rials, not euro, not British pounds. It is sold exclusively for U.S. dollars.
 
 </details>
 
-### 卡特尔控盘与配额政治：欧佩克联盟的底层逻辑
+为什么？为什么中东要用地球另一端某个国家的货币来出售其最重要的产品？为什么伊朗沿岸的石油封锁会影响到旧金山一家项目管理软件公司——一家从未通过霍尔木兹海峡运送过任何东西的公司？为什么中东的新闻会让软件市场股票遭受打击？
 
-重新回到苹果农夫的博弈模型。面对零和竞劣的绝境，鲍勃、约翰与本最终达成了共识：约定任何人都不得以低于某一保底价格（比如50美元/磅的高昂溢价）进行倾销。在这个机制下，每个农夫都可以在基准线之上自行加价至5美元、10美元甚至25美元，但底线绝不可击穿。然而，现实中各方的产能格局是高度非对称的：你半路出家，经营上限只有50棵树（年产约10,000磅）；约翰出身农业世家，与父母共同经营着150棵树（年产约30,000磅）；而本继承了庞大家业，坐拥20座果园共计2,000棵树（年产高达400,000磅）。
+<details><summary>Original English</summary>
 
-为了维系联盟的运转，协议必须保证所有人既能守住价格，又能消化产出。本一周的销量就相当于鲍勃全年的收成，但本依然愿意扶持小农夫并遵守限价，因为小农夫的降价行为会摧毁整个市场的定价锚点。于是，三人联合成立了“苹果销售商俱乐部”——这正是**欧佩克**（OPEC: 石油输出国组织）及其扩容机制 **OPEC+** 的精准写照。在这个现实映射中：
-* **沙特阿拉伯**扮演了拥有20座果园的“本”，坐拥日产约1000万桶原油的庞大产能，掌握着通过单边减产捍卫国际油价的核心话语权；
-* **科威特**对应着拥有三座果园的“约翰”；
-* **刚果**等日产仅几十万桶的小型产油国则是“鲍勃”，依靠俱乐部的集体保护维持生存；
-* **俄罗斯**则是那位从未正式入会却参与每次关键决策闭门磋商的“邻居”；
-* 而**阿联酋**曾长期留在俱乐部内部，直至近期因不满配额约束、倾向于自主扩大出口而选择脱离约束。
-
-欧佩克通过这一配额联盟，牢牢掌控着全球石油的供需阀门。他们可以制造人为的价格拉升，可以通过协同减产制造供给赤字，也可以通过增产缓解危机。这个卡特尔体系能够长期存续的核心前提，在于巨头产油国对边际小国的利益托底，以及小国对配额纪律的严格服从。
-
-<details>
-<summary>Original English</summary>
-
-¿Y si todos ustedes acordado que no ¿Vas a vender? una libra de manzanas es más barata, ¿Más de 50 dólares? Por qué ¿Por 50 dólares? Bueno, no lo haces Puedes volver hasta $3 porque Ya lo vendiste para dos, y luego para uno. Entonces, el mercado ya está sabe que estas manzanas son más caros o menos de un dólar por libra. Pero 50 dólares es tal vez. Cada uno de ustedes puede agregar margen y Vende tu libra por 5 , 10 o 25 dólares, pero Todos ustedes están de acuerdo, que pase lo que pase, no será inferior a 50 dólares. Pero ahora Piénsalo. Imagina que te has convertido agricultor más tarde en vida. Tú plantaste un manzano, y funcionó, y tú ¿Crees que puedes? gestionar un jardín con 50 árboles. 50 es tu límite. Pero John viene de familias agricultoras. Es mi padre tiene una granja, su madre tiene una granja y Todos saben cómo Cultiva estos manzanos. Entonces, John puede crecer 50 y pregúntale a tu mamá y papá también cultivar 50 árboles cada. Y Ben heredaron las propiedades de su familia y en Tiene 20 jardines, cada uno de 100 árboles de manzana en cada uno. Entonces, puedes vender 10.000 libras Durante un año, John puede vender 30.000 al año, y Ben puede vender 400.000 al año. Entonces, para para concluir esto trato... Beneficioso para todos, no solo eres tú buscando un fijo precio mínimo, pero y asegúrese de que Puedes venderlo todo tus manzanas. Porque lo que estás vendiendo todo el año, eso es lo que Ben vende en una semana. Así que, aunque la granja de Ben mucho más grande que El tuyo, Ben tampoco quiere que tú precios reducidos porque usted sentar un precedente para el mercado. Entonces él Está de acuerdo. Él te permite gana todo tu dinero. Permite John se gana todo su dinero, porque Después de todo, él sabe que incluso si eres de Puedes venderlo como John, él aún puede mantener el margen y para ganar todo tu dinero porque es más grande para ambos. Y aquí estás, John y Ben crean Club de vendedores de manzanas. Se respetan mutuamente uno, por favor entre sí para vender y, en su a su vez, control Suministro de Apple a todo el mercado. Este ilustración en Básicamente muestra cómo La OPEP funciona, o la OPEP Además, si hay Organización precisa países exportadores petróleo y cómo El precio se forma para aceite. De todos modos, para excepto que en lugar de manzanas tienen aceite. Ben, el que tiene ...20 jardines, eso es Arabia Saudita. Ella está extrayendo minerales alrededor de 10 millones barriles por día y tiene el derecho a reducir suministros propios, si quieres conservar precio, si está en su intereses. Juan, de tres jardines, eso es Kuwait. Y tú, Bob, con un jardín, eso es Congo, que extrae minerales un par de cientos de miles barriles por día y agradecido de que su se unió al club. Rusia es un vecino que nunca unido club, pero aparece en cada reuniones. Y hasta mayo este año los Emiratos Árabes Unidos también estaban en el club. Entonces ellos decidieron que Todos se venderán mejor tus manzanas que estará de acuerdo la cantidad que acordado por el Club vendedores de manzanas y salió. Entonces, la OPEP creó un sistema donde varios países tienen control total sobre propuesta y demanda de petróleo. Ellos pueden para crear artificial aumento de precio. Ellos puede crear déficit. Ellos también puede decidir el mismo déficit. Y todos dependen uno del otro, así que el acuerdo es válido únicamente siempre y cuando sean los grandes los agricultores protegen pequeños agricultores y pequeños agricultores Permanecer en el lugar.
+Why? Why does the Middle East sell its most important product in the currency of a country on the other side of the planet? And why does oil blockade on the shores of Iran affect a project management software company in San Francisco, a company that has never shipped anything through Hormuz? Why do the news from the Middle East cause software market stocks take a hit?
 
 </details>
 
-### 买方反制与战略储备：从1973石油禁运到IEA诞生
+请注意，这可不是随便什么股票。如果一家公司要运送实体产品，那还情有可原；但石油和软件科技有什么关系呢？软件科技根本不需要海运，因为根本就没有东西可运。
 
-当供给侧的垄断同盟成型后，买方的防御机制便应运而生。在寓言中，玛丽（Mary）、琳达（Linda）和苏珊（Susan）是每天必买苹果的忠实消费者。某天，因为孩子在生日聚会上的肢体冲突，鲍勃、约翰与本决定联手对玛丽实施为期一周的“苹果断供”以示惩戒。玛丽随即联络琳达与苏珊，指出如果供给方能随意制裁个人，未来同样的威胁就会落在所有人头上。为了自保，三位买家联合成立了“苹果买家俱乐部”，确立了两项对冲策略：一是建立公共仓库储备足量苹果以抵御断供风险；二是寻找桃子和李子等替代品来烘焙馅饼。
+<details><summary>Original English</summary>
 
-这在现实国际政治中，正是西方消费国对抗欧佩克的历史映射。1973年10月第四次中东战争（赎罪日战争）爆发，埃及与叙利亚向以色列发起突袭。面对美国总统尼克松对以色列的大规模军事援助，阿拉伯产油国首次祭出**石油武器**（Oil Weapon: 将战略能源供给政治化作为地缘博弈筹码），对美国等西方国家实施全面石油禁运。在短短三个月内，国际原油价格暴涨四倍，全球最富裕的美国出现了加油站前汽车大排长龙的严重能源危机。禁运最终于1974年3月解除，但其带来的结构性冲击促使主要石油进口国于1974年11月16日正式成立了**国际能源署**（IEA: 国际能源署，旨在协调能源政策与应对供给中断的国际组织）。IEA 确立了一条生死存亡般的铁律：每个成员国必须常态化储备相当于至少90天（3个月）净进口量的战略石油储备，这正是西方世界用来对抗卡特尔断供的制度防线。
-
-<details>
-<summary>Original English</summary>
-
-Ahora vamos Introduzcamos esta situación compradores. Esta es María, Linda y Susan. María, Linda y Susan están comprando manzanas todos los días y comer Estos son muy necesarios manzanas. Se los comen. Se los dan a sus niños. Ellos hornean pasteles de manzana. Ellos den estas manzanas a sus perros. ¿Y qué hay de pavo para el día ¿Día de Acción de Gracias sin manzanas? Un día tú, Bob, Juan y Ben Discutió con María. Tus hijos fueron a cumpleaños y El niño de María fue golpeado tu hijo. Entonces Ahora tú, John y Ben No me gusta Mary y ella niño. Y los tres dices: "Nosotros vamos a parar vender manzanas María durante una semana. Nosotros Queremos darle una lección a María lección. No hay manzanas pasteles, ninguno bocadillos de manzana, No hay manzanas para ella perros. Y la verdad está en porque puedes, porque, como ya dijo, tú controlar las manzanas en el mercado." A esta María le queda bien a él/ella amigas, Linda y Susan, y dice: "Oye, Escuchar. Entiendo. El incidente ocurrió, pero No hay razón me cortó de mis manzanas. Todo mío La familia depende de a ellos. Y si ellos me hizo esto, ellos pueden hacerlo "A ti te pasa lo mismo." "Y aquí está María, Linda y Susan establecer sus propios club propio, "Club compradores de manzanas", y decimos: "Nosotros vamos a comprar suficientes manzanas para para almacenarlos en en el almacén, para que si ellos se reducirá de nuevo suministro, tenemos de todo Todavía quedaban manzanas. Tenemos aún suficiente. Y nosotros también vamos probar duraznos y ciruelas. Por supuesto, Las manzanas son más baratas, ellas tenemos más como, pero si algo sale mal, nosotros podemos hornear melocotón y ciruela pasteles. En la vida real Club de compradores mundial "manzanas" es la respuesta Estados Unidos OPEP y organizaciones bajo llamada IEA (Internacional energía asociación). Filosofía La AIE está compuesta por próximo. Si productores de petróleo puede coordinar suministro, nosotros, consumidores, podemos coordinar la respuesta. Entonces, si la OPEP es el oferente, AIE – lado de la demanda. Es especialmente interesante cómo fue creado Internacional energía agencia. En octubre 1973 Egipto y Siria está bajo ataque Israel en Yom Kippur. Nixon envía armas de Israel y fabricantes árabes aceite corresponde el paso que dan nunca antes intentó. Ellos usar aceite como un arma." implementar un completo embargo petrolero contra el United Estados. En 3 meses El precio del barril está aumentando cuatro veces, y país más rico El planeta tiene colas enormes coches en en todas las gasolineras. Finaliza el embargo en marzo de 1974. EN 16 de noviembre de 1974 países importadores crear una Internacional energía agencia con uno una regla que se convierte fundamental. Cada miembro conserva 3- reservas mensuales de petróleo. En nuestra historia esto un stock de manzanas, que Linda, Susan y Mary manténgase siempre bajo a mano.
+It's not just any stocks, mind you. It's one thing when a company ships products, but what does oil have to do with software tech? Tech that has nothing to do with shipping, because well, there's nothing to ship.
 
 </details>
 
-### 石油美元闭环与通胀传导：实物能源如何绑定全球货币
+今天的节目就是关于石油与科技市场之间的关系。科技市场总是在新闻稿中自豪地写着零排放、100% 太阳能供电、绿色能源、碳中和、可再生能源超级大国，但当一艘油轮被困在霍尔木兹海峡时，它们的财务状况却会受到冲击。各位女士们、先生们，今天我们就来聊聊石油与科技。让我们开始吧。
 
-紧随1973年禁运之后，尼克松政府的财政部长火速飞赴沙特阿拉伯，敲定了一项深刻重塑全球金融格局的世纪协议：沙特承诺其所有原油出口一律仅以美元统一定价和结算，并将盈余的石油收入回流购买美国国债；作为交换，美国向沙特提供先进武器装备与终极安全保护。这项协议的落地，奠定了坚不可摧的**石油美元体系**（Petrodollar System: 国际原油贸易与美元挂钩并形成资本回流的货币霸权机制）。自那一刻起，全球任何一个需要进口石油维持经济运转的国家，其国库中都必须持有充足的美元储备。
+<details><summary>Original English</summary>
 
-在实体经济层面，石油不仅是驱动汽油、柴油、航空煤油和重油提炼的基石原料，更是运载原材料、工业制成品和劳动力在全球供应链上运转的根本血液。一旦主要产油区爆发军事冲突导致供给阻断，暴涨的原油价格便会立刻沿着交运网络传导至终端物价。然而，这种物理运输逻辑依然无法完全解释文章开头的疑问：对于一家完全不依赖实物物流交付的旧金山 SaaS 软件公司而言，为何中东油价的波动会在加油站油价尚未上涨之前，就率先摧毁其二级市场的股票价格？
-
-问题的答案在于心理预期与宏观货币体系的联动。当中东爆发地缘危机时，公众首先滋生的是对不确定性的群体性恐慌。历史经验深刻的人们倾向于将资产套现为物理货币并“藏入床垫之下”（源自前东欧国家的避险心理俗语），引发广泛的资本撤离。更关键的是，美联储及各国央行通常将年化通胀率锚定在2%的目标区间；面对短期油价脉冲，央行或许可以保持审慎，但一旦出现长期且顽固的石油供给冲击，通胀就会演变为全社会的根深蒂固现象：劳工要求提高工资以弥补生活成本上升，企业被迫提价以转嫁劳动力成本，进而形成**工资-价格螺旋**（Wage-Price Spiral: 工资与物价交替上涨的恶性通胀循环）。由于中央银行手里并没有能凭空变出石油的魔杖，其平抑通胀的唯一制度性武器，就是断然提高基准利率。
-
-<details>
-<summary>Original English</summary>
-
-Inmediatamente después ministro del embargo Las finanzas de Nixon voló a Arabia Saudita y propuesto acuerdo. Continuar vende tu aceite en dólares estadounidenses, invertir dinero en bonos del gobierno Estados Unidos, y a cambio usted recibirá armas estadounidenses y estadounidense protección. Todo aceptar. Y con en este momento cada país en la Tierra que necesita petróleo, necesita dólares. ¿Por qué el petróleo es así? ¿Importante para todo? El aceite es especial, por lo tanto que es el principal materia prima para gasolina, diésel combustible, avión combustible y fueloil. Y esto combustible utilizado para emocionante productos, movimiento de carga, movimiento de personas, carga desde el punto A hasta punto B. Cuando el aceite se vuelve más caro, El combustible se está encareciendo. Y todo lo que movimientos entre ciudades, países, continentes que Nuevamente, en la era globalización, hay casi todos, depende de precios del petróleo. Por lo tanto, guerra en el país-productor de petróleo significa que se viola oferta. Si La oferta es menor, entonces La demanda está aumentando, el precio está aumentando por barril está aumentando, lo que afecta transporte, transporte afecta al coste bienes. La conexión entre precio por barril y razón del crecimiento Los precios son muy sencillos y claro. Pero ¿Recuerdas cómo yo...? ¿Dijiste la palabra "casi"? Casi todo se ve afectado precio del petróleo. La palabra clave aquí es "casi". Y tecnologías software La disposición es exactamente eso lo que es casi. Esto es todo la excepción que Digo esto porque software disposición no movimientos de del punto A al punto B. Entonces ¿Por qué el precio del petróleo? Así es como afecta a las acciones empresas de software en el momento cuando Aparecen noticias de ¿Estrecho de Ormuz? Y aún el precio de la gasolina en el más cercano Restos de la gasolinera sin alterar. ¿Cómo es eso? Resulta que el mercado las tecnologías tienen más conexión con el mercado del petróleo que eso, ¿De qué está hecho el queso? ¿Petróleo, es decir, gasolina? Contacto con tecnologías comienza con el primer punto–pánico. Cuando el público escucha noticias sobre confrontación o algo más solución brillante los mejores líderes personas mayores de 75 años, La gente está entrando en pánico. Y cuando la gente entra en pánico, ellos, naturalmente, buscando una manera para conservar el tuyo recurso. Y bajo recursos que tengo Me refiero al dinero. Ellos buscando una manera guardar efectivo y tenlo a mano en caso de fallo. Los que venimos de de países con historia político y convulsiones militares, bien familiarizado con siempre es un hábito guardar efectivo hogar. Y bajo efectivo Quiero decir efectivo físico, no el dinero que yace en el tuyo calculado cuenta. Por ejemplo, en países de la antigua El Bloque del Este es dicho famoso "para mantener el dinero bajo colchón." Y él significa exactamente eso: tener pagar en en un lugar escondido, por ejemplo, bajo un colchón que se puede usar, si los bancos cerrará o si está Los cajeros automáticos no lo son sobrará dinero. Otro ejemplo cómo el pánico puede conducir a consecuencias devastadoras, Hay una caída del mercado de valores mercado. La semana pasada hicimos un video sobre eso, y qué podría pasar, Si el pánico fuera mejor revisado. Mirar. Pero si pensar que sucede cuando La gente empieza retirar efectivo, físico o electrónico, este crea una salida capital. Y la salida El capital afecta inflación. ¿Como? bancos centrales son responsables de apoyo estabilidad inflación. Muchos desarrollado economías, incluyendo los EE. UU. y Canadá, típico La inflación es del 2% por año. No lo son reaccionar a cada uno cambios de precios para portadores de energía, pero comprobando si Es probable que haya inflación seguirá siendo más alto que indicador objetivo. Cuando el precio del petróleo está creciendo, hay dos posibles escenarios. choque temporal cuando precios por un corto tiempo crecer y luego regresar a normas y una conmoción persistente, cuando el aceite restos elevado y La inflación permanece superior al objetivo indicador más largo. Pero banco central puede hacer lo que cualquier cosa con precios en aceite. No tienen varita mágica. Entonces ¿Qué están haciendo? Ellos crían tasas de interés. Y cuando el precio por barril El petróleo está aumentando, y esto está sucediendo por mucho tiempo hora, central el banco debe reaccionar porque si es largo choque de petróleo aumenta la inflación y banco central no hace nada, La inflación se convierte en la norma. Los trabajadores comienzan exigir un mayor salario, porque por su dinero Puedes comprar menos. Las empresas pueden, hasta cierto punto, ceder el paso y pagar más salario, pero por esto él subirá los precios. Los consumidores también hasta cierto punto cederá, pero si esto continuará continuamente, menos La gente podrá permitírselo permitir, y esto significa que el negocio no es podrá deshacerse de acciones para a precios fijos, lo que significa que ellos comenzará a deshacerse de empleados, porque no pueden permitírselos permitir Y esto se convierte en ciclo. Entonces, para poder evitar esto, banco central aumenta los tipos de interés tasas. ¿Por qué? Porque tasas más altas sí El crédito es más caro. Si El crédito se vuelve más caro, Las empresas pedirán préstamos y gastará menos. Cuando el crédito es barato, La empresa pedirá prestado dinero para la construcción nuevas instalaciones, en construcción de nueva producción capacidades, en apertura de operaciones puntos, para compra mayor cantidad bienes que ellos podrá vender más tarde. Cuando las tasas Los préstamos están aumentando se están volviendo más caros y Las empresas lo pensarán dos veces.
+Today's episode is about the relationship between oil and tech market. Tech market that so proudly puts zero emission, 100% solar powered, green energy, carbon neutral, renewable energy superpower on its press releases, but whose financials take a hit when the oil ship is stuck in the Strait of Hormuz. Today is about oil and tech, ladies and gentlemen. Let's dive in.
 
 </details>
 
-### 折现率杀估值：科技火箭如何被流动性重力拽回现实
+### 市场倾销与价格联盟
 
-当央行提高基准利率时，整个宏观信贷的资金成本便大幅跃升。企业削减借贷与扩张开支，消费者推迟非必要采购，整体需求被迫降温。金融市场甚至无需等到央行正式公布决议，就会提前在债券市场上消化加息预期。此时，投资人面临着残酷的资产配置抉择：是购买近乎无违约风险、提供高额确定性收益的**美国国债**（US Treasuries: 由美国联邦政府信用背书的主权债券），还是承担巨大波动性去投资标普500指数中的科技成长股？为了维持股票资产的相对吸引力，科技企业的盈利预期必须大幅超越国债收益率，而当其无法提供足够利润时，其股价与市盈率乘数就会遭遇剧烈的估值压缩。
+跟着我的思路走。假设你叫鲍勃（Bob），是一个在当地市场卖苹果的农民。你算了一笔账，种一棵苹果树的成本是 200 美元。一棵树能结 1000 个苹果，所以每个苹果的成本是 20 美分。一磅有五个苹果，所以生产一磅苹果的成本是 1 美元。你在上面加上合理的利润率来维持生意，于是你把一磅苹果卖到 3 美元。
 
-不同于英特尔、阿斯麦或微软等拥有稳健当期现金流的成熟科技巨头，高成长科技企业与独角兽的估值几乎完全锚定于远期的宏观预期——包括未来的用户扩张、未来的行业垄断壁垒、未来的利润率和变现能力。以**SpaceX** 为例，在2026年其估值高达2万亿美元，而当年的营业收入仅约230亿美元，且伴随着5亿美元的净亏损。2万亿美元的估值体量已相当于同期美国约32万亿美元年度GDP的一整月产出。整个科技行业如同一枚高速冲刺的火箭，廉价资本与宽松信贷就是它的推进燃料；一旦无风险利率上升，资本从高风险资产抽逃并流向能源、公用事业或主权债券，火箭的燃料便被瞬间抽空。
+<details><summary>Original English</summary>
 
-这种估值收缩具有深刻的双重效应：
-1. **去伪存真的商业纠偏**: 它迫使那些沉迷于远期宏大叙事的企业直面现实商业世界的重力。企业不再能仅靠“殖民火星”的科幻故事凭空套取海量廉价资本，而必须专注于打造能够直接在零售渠道销售并产生真实正向现金流的实用产品（例如 **Starlink** 终端）；
-2. **创新生态的失速代价**: 估值腰斩直接重创了科技企业赖以吸引顶级科研人才的**股权激励**（Stock-Based Compensation: 以公司股票或期权为形式的员工薪酬制度）。随着董事会和资本方要求削减资金消耗并加速盈利，企业往往最先削减前沿研发与长期探索性预算，导致整个社会的科技突破被迫按下暂停键。
+Follow my hands. Let's say your name is Bob, and imagine that you are a farmer and you're selling apples at a local market. You did the math and you calculated that it costs you $200 to grow one apple tree. One tree produces 1,000 apples, so your cost to grow one apple is 20 cents. There are five apples in a pound, so to produce one pound of apples, it costs you one dollar. You add a reasonable margin on top of it to keep your business running, and you sell a pound of apples for three dollars.
 
-至此，霍尔木兹海峡的一艘遇阻油轮与旧金山的一家软件公司之间的隐秘链条彻底闭合：原油以美元计价，中东油价暴涨本质上就是美元通胀；美元通胀倒逼美联储激进加息；加息推高美国国债收益率并重塑资本成本；而依赖远期现金流折现与廉价流动性的科技公司估值，便在这场跨越半个世纪的石油美元传导机制中轰然倒塌。
+</details>
 
-<details>
-<summary>Original English</summary>
+现在，你旁边还有另一个农民，名叫约翰（John）。约翰也卖苹果，他生产一磅苹果的成本同样是 1 美元。他也要维持生意，所以他也把一磅苹果卖到 3 美元。
 
-¿Debería? Pide dinero prestado ahora, ¿Vale la pena esperar y ¿Hacerlo más tarde? Al mismo tiempo, los ahorros se vuelve más rentable. Entonces la gente y negocios con más frecuencia Posponer las compras. Si multiplicas esto por millones de financieros decisiones, generales costos disminuirá la velocidad. Cuando Los clientes están menos dispuestos comprar, empresa con menos probable subirá los precios y con más probable que absorba cierto crecimiento gastos que traducirá todo esto sobre el consumidor. Aceite de larga duración El shock no es necesario significa que banco central inmediatamente planteará tasas. Pero esto significa que trayectoria cambia y comienza a mudarse cuesta arriba estanque. Para mercados financieros la diferencia entre real aumentar y reducción cancelada La tasa no es tan alta grande. La cosa es que, ¿Qué esperan? tasas más altas. Y por lo tanto Los inversores comienzan responder. Inversores no esperar al oficial declaraciones del centro banco. Ellos comercian contratos y bonos en ¿En base a qué, en qué? En su opinión, será tasas durante los meses siguientes. Cuando hay nueva información sobre la guerra en Irán cambia estas expectativas, están corrigiendo pronóstico. Por lo tanto, El inversor tiene opción. ¿Debería invertir mi propio dinero? dinero en caja fuerte inversiones como bonos del gobierno con mucho más pequeño riesgo y garantizado rentabilidad, o invertir mi dinero ¿Dinero en el S&P 500? Porque, recuerda, el único forma de no conseguirlo obtener ganancias de bonos del gobierno Esto es si todo el país Estados Unidos caerá, eso improbable. Por lo tanto, para que el S&P 500 sea más atractivo que bonos del gobierno, la única manera ofrecer mayor rentabilidad—esto superar expectativas con respecto a bonos del gobierno. ¿Y cómo superan? ¿expectativa? Ellos están empezando a cubrir riesgos, ellos comenzar oferta dividendos y por lo tanto sus participaciones se están abaratando. Y si Las acciones se están abaratando, evaluación de la empresa comienza a disminuir. Evaluación tecnológica empresas muy depende de pronósticos futuros. Esta definición capital de riesgo, que es el principal fuente de dinero para tecnológico empresas hoy. Cuando crece tecnológico la empresa recibe su evaluación, ella nunca basado Por hoy valor. Él la expectativa de que ella será posible evaluar la misma cantidad en futuro. Maduro tecnológico una empresa como Intel, ASML o Microsoft, obtiene una parte significativa de su valores de las ganancias que obtuvo ya generando. Pero tecnológico una empresa en crecimiento, unicornio que quieren ser, o mucho más grande que un unicornio, obtiene su valor de expectativas con respecto a esto empresas. Futuro crecimiento de clientes, dominio futuro en el mercado, futuro margen, futuro monetización y ganancias futuras. SpaceX de Elon Musk tiene una puntuación de dos billones de dólares. Dos billones dólares. Lo entiendes ¿Cuánto dinero es eso? Sus ingresos este año es unos 23 mil millones. Y trabajan con pérdida neta de 500 millones. Pero la evaluación es dos billones de dólares. PIB de Estados Unidos Estados Unidos es aproximadamente 32 billones de dólares para El año es 2026. Y la puntuación una empresa es igual al PIB Estados Unidos para un mes. Pero La realidad es que es posible que mercado tecnológico hoy. Esto es real clasificación. Todo el mercado Funciona como un cohete. El cohete necesita combustible para continuar mover. Si el combustible no es suficiente, cohete caerá. Esta definición tecnologías. La tecnología es muy intensivo en capital y contar con dinero barato y Crédito barato. Y cuando la gente empieza retira tu dinero de arriesgado inversiones y las tecnologías son arriesgado inversión y están empezando a traducir este dinero en acciones empresas alimentarias , energía o agua, El cohete arranca desperdiciar combustible. Y cuando el cohete arranca perder combustible, Comienzan las evaluaciones caer. Cuando las calificaciones Las tecnologías están cayendo, en Esto tiene su lado bueno y su lado malo. Por un lado, esto obliga al avanzado empresas con tales con críticas entusiastas adaptarse a las realidades de la realidad mundo y la realidad mercado, así como ata estos evaluaciones al hecho de que la empresa puede de hecho oferta. En lugar de hablar de futuro hipotético la conquista de Marte y enredo enorme capital basado en esto visión, ellos concentrarse en creando Starlink, que se puede vender en la tienda más cercana Home Depot y que traerá valor real. Él Producto fantástico. Por otro lado, cuando Las calificaciones están bajando, costo de compensación basado también en acciones caídas. ¿Por qué es esto malo? Esto es malo porque para científicos líderes y investigadores que crear tecnología de vanguardia modelos que crean tecnologías avanzadas, en expansión definición de qué Es posible que ellos a menudo dan ventaja de compensación basado en acciones, o la mayoría de su compensación suele equivaler a acciones. Consejos directores y inversores insistirá en menos agotamiento y más rápido rentabilidad. Cuando Las calificaciones están bajando, empresas que buscan lo mejor y los más inteligentes, tienen menor posibilidad contratar y para mantener tal prendas. Primero Se están recortando los presupuestos para investigación y desarrollo, entonces presupuestos para investigación. Nuevo No hay subvenciones. Otros en palabras, en lugar de para seguir adelante, Nos detenemos. Pero ¿Por qué Oriente Medio? vende petróleo por ¿dólares? ¿Y por qué ocurre esto relacionado con empresa de software ¿En San Francisco? Mira lo que es esto. ¿Lo hace con nuestro? cadena. Petrolero se queda atascado en Hormuz y El precio del petróleo está subiendo. Dado que el precio de El petróleo se determina en dólares, no lo es inflación en Arabia Saudita Arabia o China. Él inflación del dólar. inflación del dólar significa que esto Problema federal sistema de respaldo. La Reserva Federal está subiendo los tipos de interés. Las tasas más altas sí lo hacen bonos del gobierno Estados Unidos más atractivo y bonos del gobierno Estados Unidos es lo único que todos tienen. El inversor compara con arriesgado tecnológico acciones. Cautiverio están mejorando, así que acciones tecnológicas las empresas deberían abaratar. Y exactamente por lo tanto perturbaciones del mercado petróleo en Oriente Medio Las influencias de Oriente empresas que no hacen nada no se suministra, pero están en Estados Unidos. Porque para 50 años el dólar estadounidense era una regla de medir. Tenemos más muchos episodios sobre relación geopolítica, negocios globales y el mercado tecnológico, por ejemplo, ¿qué puede que suceda si mercado de valores colapsará si La burbuja estallará inteligencia artificial, o por qué seguro empresas y pensiones fondos invierten en construcción de centros procesamiento de datos en Europa, o como una crisis RAM afecta al mercado educación y muchos otro. Si aún no lo has hecho los vi, revisión y investigar a comprender completamente una imagen de qué tiene lugar en mercados mundiales. Como Siempre, esperamos, que fue útil. Hasta luego.
+<details><summary>Original English</summary>
+
+Now, there is another farmer next to you, and his name is John. John also sells apples, and his cost to produce a pound of apple is also one dollar. He also needs to run his business, so he sells a pound of apples for three dollars.
+
+</details>
+
+今天是星期一，一位名叫里克（Rick）的顾客来到市场，他需要 100 磅苹果。他先到你这里买了 50 磅，又到约翰那里买了剩下的 50 磅。第一天的结果是，你和约翰各卖了 150 美元。
+
+<details><summary>Original English</summary>
+
+Today is Monday, and a customer whose name is Rick comes to the market, and Rick needs 100 pounds of apples. He comes to you and buys 50 pounds from you, and to John and buys the remaining 50 pounds from John. The result of day one is that both you and John made $150 in sales each.
+
+</details>
+
+第二天，里克又来了，他还需要 100 磅苹果。你决定把苹果降到每磅 2 美元，结果里克从你这里买走了全部 100 磅。第二天的结果是，你把价格降到了每磅 2 美元，总销售额是 200 美元，而且全归你了。约翰一分钱也没卖出去。
+
+<details><summary>Original English</summary>
+
+The next day, Rick comes again, and he needs another 100 pounds of apples. You decide that you're going to sell your apples for $2 a pound, and as a result, Rick buys all 100 pounds from you. The result of day two is that you lowered the price to $2 per pound. The total sales is $200, and all of it is yours. John sold nothing.
+
+</details>
+
+到了星期三，里克又来了，还需要 100 磅苹果。约翰说：“我得给农场里的采摘工发工资，我真的很缺钱，所以我打算把所有苹果都按每磅 1 美元卖掉。”现在，鲍勃，你别无选择，只能把苹果也卖到 1 美元，因为任何高于 1 美元的价格都会输给约翰。
+
+<details><summary>Original English</summary>
+
+Wednesday comes. Rick comes again and needs another 100 pounds of apples, and John says, "You know what? I got to pay my apple pickers at the farm, and I really need the money, so I'm going to sell all of my apples for one dollar a pound. " And now you, Bob, have no choice other than to sell your apples for one dollar because any price higher than one dollar will lose to John.
+
+</details>
+
+在经济学中，这被称为市场倾销。如果这种价格倾销持续下去，利润率就会一路跌到零。但你和约翰都不希望这样。首先，因为你将没有钱继续扩大生意，没法再种一棵树或雇佣另一个采摘工；或者如果现有的苹果树被白蚁吃掉死了，你也没有钱重新种植。
+
+<details><summary>Original English</summary>
+
+In economics, this is called market dumping. If this price dumping keeps happening, the margin can get all the way down to zero. But neither you nor John wants that. First of all, because you're not going to have any money to keep growing your business, you won't be able to plant another tree or hire another apple picker, or if the existing apple tree you have gets eaten by termites and dies, you're not going to have money to replant it.
+
+</details>
+
+其次，也是更糟糕的，如果明天来了第三个农民，我们叫他本（Ben），而本找到了一种能以 80 美分的成本生产一磅苹果的方法——无论是因为他有一块能让树长得更快的神奇土地，还是他的苹果树产量是别人的三倍，原因其实并不重要。你根本无法生存下去。你和约翰都会撑不住。所以摆脱这种局面的唯一方法，就是你、约翰和本之间达成一项君子协定。
+
+<details><summary>Original English</summary>
+
+And secondly, which is even worse, if tomorrow you have the third farmer coming, let's call him Ben, and Ben finds a way to produce one pound of apples for 80 cents, whether it's because he has a magic piece of land that can make trees grow faster or his apple trees yield three times more apples, the reason doesn't really matter. You're not going to be able to survive at all. You and John will capitulate. So the only way out of the situation is to make a gentleman's agreement between you, John, and Ben.
+
+</details>
+
+当你被工作淹没时，你有没有突然想过：“我需要一个私人助理坐在我身边做所有这些事：登录无数个应用程序、从 Salesforce 拉取那个指标、检查有多少个 PR 在等待审查、把我起草的这份文档转成 PDF 并发布到 SharePoint 的特定频道、给老板发送新功能上线后的表现总结。”我个人总觉得，花时间做这些事根本不算真正的工作。感觉很忙，好像有很多事要做，但实际上我却失去了最重要的东西：专注力，因为我做了一大堆纯粹是上下文切换的杂事。是的，我当然希望有人能帮我，但在他们能上手做任何事情之前，我得做太多的背景介绍和知识转移，以至于我干脆放弃，还是自己来吧。
+
+<details><summary>Original English</summary>
+
+When you're drowning in work, do you ever catch yourself thinking, "I need a personal assistant to sit beside me and do all this stuff: log into a million applications, pull that one metric from Salesforce, check how many PRs are waiting for a reviewer, convert this one doc I drafted into a PDF and post it on a specific channel in SharePoint, send my boss a summary on how the new feature is performing after it launched. " I personally always feel like when I spend time doing this stuff, it's not really work. It feels busy. It feels like I've got a lot to do, when in reality I'm losing the most important thing: focus, because I'm doing a ton of stuff that's nothing but context switching. And yes, I would love to have someone help me, but there's so much context and knowledge transfer I have to do before they can even get to anything that I simply give up and do it myself.
+
+</details>
+
+所以当我听说有一位新的 AI 同事叫 Victor 时，我其实不确定它是否管用，但还是决定试一试。我的星期一通常从数据开始，所以我让它从 Amplitude 和 Pendo 拉取最新功能表现的最新统计数据。星期二，我让它通过 Outlook 代表我给客户发邮件，并安排好本周的客户通话。星期三，它检查了 Sprint 的健康状况、工程团队在忙什么，以及有没有人因为我而被卡住。星期四，它拉取了发布活动的所有产品文档，在各团队频道发布了更新，并通知了市场团队。星期五，它帮我整理了上述所有事项的最新进展，收尾了我的行政工作，并帮我为下周一做好准备。
+
+<details><summary>Original English</summary>
+
+So when I learned about a new AI coworker, Victor, I didn't really know if it would work, so I thought I'd give it a try. My Monday typically starts with data, so I thought I'd use it to pull the latest stats from Amplitude and Pendo on how the newest feature is performing. On Tuesday, I asked it to send emails to customers on my behalf via Outlook and schedule my customer calls for the week. On Wednesday, it checked Sprint health and what engineering was working on and if anybody was blocked because of me. On Thursday, it pulled all the product documentation for the launch campaign, published updates across team channels, and notified marketing. And on Friday, it wrapped up my admin work by pulling the latest updates on everything above and helped me prep for next Monday.
+
+</details>
+
+在这五天里，它无缝融入了我日常工作中截然不同的领域，彻底省去了我登录一堆不同应用、在团队之间来回传递信息以达成共识的麻烦。所以我真的感觉自己可以把所有上下文切换和行政工作都委派出去，专注于工作中最难的部分。
+
+<details><summary>Original English</summary>
+
+Across five days, it tapped into absolutely different areas of my day-to-day and completely saved me from having to log into a bunch of different applications, passing information from one team to another just to have a shared understanding. So I truly felt like I could delegate all of that context switching and admin work and focus on the hardest bits of my work.
+
+</details>
+
+Victor 还内置了非常强大的安全层，因此你的公司凭据永远不会接触到 AI。它通过 SSO 进行身份验证，提供数据驻留选项，并且每一项不可撤销的操作都需要等待明确批准。它可以在整个公司范围内使用，拥有超过 3000 个可用集成。更重要的是，它会随着时间的推移变得越来越好，因为它拥有长期的上下文记忆，能够记住你的流程、工作流和决策。
+
+<details><summary>Original English</summary>
+
+Victor also has a very strong security layer built in, so your company credentials never touch the AI. It authenticates with SSO. It provides options for data residency, and every action that cannot be undone waits for explicit approval. It works across the whole company and has over 3,000 available integrations. And what's even more important, it gets better over time because it has a long contextual memory and memorizes your processes, your workflows, and decisions over time.
+
+</details>
+
+如果你想试一试，拥有一个能充当得力助手的高效 AI 同事，请点击下方链接并使用我们的优惠码获取折扣。现在回到视频。
+
+<details><summary>Original English</summary>
+
+If you want to give it a go and have an efficient AI coworker that acts as your right hand, check the link below and use our code to get a discount. And now back to the video.
+
+</details>
+
+如果你们都同意，一磅苹果的售价绝不低于 1.50 美元，会怎么样？为什么是 1.50 美元？因为你们之前已经卖过 2 美元，后来又卖过 1 美元，所以市场已经知道这些苹果的成本大概在每磅 1 美元左右，但 1.50 美元是可行的。你们每个人都可以加上利润率，卖 5 美元、10 美元甚至 25 美元，但你们都同意，无论发生什么，都不会低于 1.50 美元。
+
+<details><summary>Original English</summary>
+
+What if all of you agree that you're not going to sell a pound of apples for less than $1.50? Why $1.50? Well, you can go back to $3 because you've already sold it for two, and then for one. So the market already knows that those apples cost more or less a dollar per pound, but $1.50 is doable. Each of you can add margin and sell your pound for $5 or $10 or $25, but all of you agree that no matter what happens, it won't be less than $1.50.
+
+</details>
+
+但现在想想这个情况：假设你后来才成为农民。你种了一棵苹果树，效果不错，于是你觉得自己可以管理一个 50 棵树的果园。50 棵就是你的极限了。
+
+<details><summary>Original English</summary>
+
+But now consider this: Imagine you become a farmer later in life. You planted one apple tree and it worked, and you think you can manage an orchard of 50 trees. 50 is your limit.
+
+</details>
+
+但约翰出身于农民世家。他父亲有一个农场，他母亲有一个农场，他们都懂得怎么种苹果树。所以约翰可以种 50 棵，再让他父母各自种 50 棵。而本从家族继承了庄园，他有 20 个果园，每个果园有 100 棵苹果树。
+
+<details><summary>Original English</summary>
+
+But John comes from a family of farmers. His father has a farm, his mother has a farm, and they all know how to grow those apple trees. So John can grow 50 and ask his mom and dad to also grow 50 trees each. And Ben inherited estates from his family, and he has 20 orchards, 100 apple trees in each.
+
+</details>
+
+所以你每年可以卖 1 万磅，约翰每年可以卖 3 万磅，而本每年可以卖 40 万磅。为了让这项协议对每个人都更有利，你不仅要锁定最低价格，还需要确保自己能卖掉所有苹果，因为你一整年卖的量，本一周就能卖掉。
+
+<details><summary>Original English</summary>
+
+So you can sell 10,000 pounds per year. John can sell 30,000 pounds per year, and Ben can sell 400,000 pounds per year. So in order to make this agreement advantageous for everybody, you're not only looking for the minimum price lock, but you also need to make sure that you can sell all of your apples, because what you sell in a whole year is what Ben sells in a week.
+
+</details>
+
+因此，尽管本的农场比你的大得多，本也不希望你倾销压价，因为你会为市场开创先例。所以他同意了。他让你赚到所有的钱，也让约翰赚到所有的钱，因为归根结底他知道，就算你和约翰都卖出去了，他依然能保住利润率，赚到他所有的钱，因为他比你们俩都大得多。于是，你、约翰和本成立了“苹果卖家俱乐部”。你们相互尊重，让彼此都能卖出苹果，反过来，你们控制了整个市场的苹果供应。
+
+<details><summary>Original English</summary>
+
+So even though Ben's farm is much bigger than yours, Ben does not want you to dump prices either, because you will set the precedent for the market. So he agrees. He lets you make all of your money. He lets John make all of his money because at the end of the day, he knows that even if you and John sell, he will still be able to keep the margin and make all of his money because he's bigger than both of you. And so you, John, and Ben create the Apple Sellers Club. You respect each other and you let each other sell, and in turn, you control apple supply on the whole market.
+
+</details>
+
+### OPEC 与 IEA 的博弈
+
+这个例子基本上就是 OPEC——确切地说是 OPEC Plus（石油输出国组织）——的运作方式，以及油价是如何形成的。一切都一样，只不过苹果换成了石油。拥有 20 个果园的本就是沙特阿拉伯，它每天开采约 1000 万桶石油，如果有需要，它有能力削减自身供应来支撑油价。拥有三个果园的约翰是科威特，而只有一个果园的你——鲍勃——是刚果，每天开采几十万桶，能被纳入俱乐部就已经很感激了。
+
+<details><summary>Original English</summary>
+
+This illustration is basically how OPEC or OPEC Plus, to be precise, the Organization of the Petroleum Exporting Countries works and how the price of oil is formed. Everything is the same except instead of apples, they have oil. Ben, the one with 20 orchards, is Saudi Arabia. It pumps about 10 million barrels a day and has the power to cut its own supply if they want to hold the price if it's in their interest. John, with three orchards, is Kuwait, and you, Bob, with one orchard, is Congo, pumping a couple hundred thousand barrels a day and grateful to be included in the club.
+
+</details>
+
+俄罗斯是那个从未正式加入俱乐部但每次会议都会出席的邻居；直到今年五月，阿联酋也一直在这个俱乐部里。后来它决定，与其同意“苹果卖家俱乐部”商定的配额，不如把自己的苹果全部卖掉，于是就退出了。
+
+<details><summary>Original English</summary>
+
+Russia is the neighbor who never joined the club but shows up to every meeting, and until this May, the UAE was in the club as well. Then it decided that it would rather sell all of its apples than agree to the number that the Apple Sellers Club agreed upon and walked out.
+
+</details>
+
+就这样，OPEC 建立了一套系统，让少数几个国家完全控制了石油的供应与需求。它们可以人为推高油价，可以制造短缺，也可以解决同样的短缺；它们彼此依赖，因为只要大农场主还在保护小农场主，小农场主安分守己，这项协议就能维持下去。
+
+<details><summary>Original English</summary>
+
+So OPEC created a system where a handful of countries have full control over the supply and demand of oil. They can create artificial price hikes. They can create deficit. They can also resolve the same deficit, and they all depend on each other because the agreement only holds as long as big farmers are protecting small farmers and the small farmers stay put.
+
+</details>
+
+现在，我们把买家也引入这个场景。假设有玛丽（Mary）、琳达（Linda）和苏珊（Susan）。她们每天都买苹果，而且真的需要苹果。她们自己吃，给孩子吃，做苹果派，喂狗——而且，感恩节火鸡要是没有苹果，那还算什么火鸡呢？
+
+<details><summary>Original English</summary>
+
+And now let's bring the buyers into the scenario. There is Mary, Linda, and Susan. Mary, Linda, and Susan buy apples every day, and they really need those apples. They eat them. They give them to their children. They make apple pies. They give those apples to their dogs, and well, what's Thanksgiving Turkey without apples?
+
+</details>
+
+有一天，你（鲍勃）、约翰和本跟玛丽闹了矛盾。你们的孩子去参加生日派对，玛丽的孩子打了你的孩子。于是你、约翰和本都不喜欢玛丽和她的孩子了，你们三个说：“我们要停卖玛丽一周苹果，给她点教训：不许吃苹果派，不许吃苹果零食，她的狗也不许吃苹果。”而且你们确实能做到，因为就像我说的，你们控制了市场上的苹果。
+
+<details><summary>Original English</summary>
+
+One day, you, Bob, John, and Ben have a beef with Mary. Your children went to a birthday party, and Mary's kid beat up your kid. So now you, John, and Ben don't like Mary and her kid, and all three of you say, "We're going to stop selling apples to Mary for a week. We want to teach Mary a lesson: no apple pies, no apple snacks, no apples for her dog. " And the truth is, you can because, like I said, you control the apples at the market.
+
+</details>
+
+于是玛丽去找她的朋友琳达和苏珊，说：“嘿，听着，我明白发生了那件事，但没理由断我的苹果啊。我全家都靠它们呢。而且他们今天能这样对我，明天也能这样对你们。”
+
+<details><summary>Original English</summary>
+
+To that, Mary goes to her friends, Linda and Susan, and says, "Hey, listen, I get it. The incident happened, but there's no reason to cut me off from my apples. My whole family depends on them, and if they did this to me, they can do it to you too.
+
+</details>
+
+于是玛丽、琳达和苏珊成立了自己的俱乐部——“苹果买家俱乐部”，她们说：“我们要买足够多的苹果储存起来，这样如果他们再切断供应，我们手里还有苹果，依然够用。另外，我们也要试试桃子和李子。当然，苹果更便宜，我们也更喜欢，但万一出事，我们可以做桃子派和李子派。”
+
+<details><summary>Original English</summary>
+
+" And so Mary, Linda, and Susan start their own club, the Apple Buyers Club, and they say, "We're going to buy enough apples to keep in storage so that if they cut the supply again, we still have the apples. We still have enough. And also, we're going to try peaches and plums. Sure, the apples are cheaper. We like them better, but should things go wrong, we can make peach and plum pies.
+
+</details>
+
+在现实世界中，“苹果买家俱乐部”就是美国对 OPEC 的回应，也就是国际能源署（IEA）。IEA 的理念基本是这样的：如果产油国可以协调供应，我们消费国就可以协调应对。所以如果说 OPEC 代表供应端，那么 IEA 就代表需求端。
+
+<details><summary>Original English</summary>
+
+" In the real world, the Apple Buyers Club is the U.S. response to the OPEC and the organization called the IEA, International Energy Association. The philosophy of the IEA is basically this: if oil producers can coordinate the supply, us consumers can coordinate the response. So if the OPEC is the supply side, the IEA is the demand side.
+
+</details>
+
+尤其有意思的是国际能源署是如何成立的。1973 年 10 月，埃及和叙利亚在赎罪日袭击以色列。尼克松向以色列运送武器，阿拉伯产油国随即采取了前所未有的行动：他们把石油当作武器，对美国实施了全面石油禁运。三个月内，一桶油的价格翻了两番，地球上最富有的国家，每个加油站都排起了长长的车队。
+
+<details><summary>Original English</summary>
+
+What's particularly interesting is how the International Energy Agency was created. October 1973, Egypt and Syria attack Israel on Yom Kippur. Nixon sends weapons to Israel, and the Arab oil producers respond with a move that they have never tried before. They use oil as a weapon. They launch total oil embargo on the United States. In three months, the price of a barrel quadruples, and the richest country on the planet has massive lines of cars at every gas station.
+
+</details>
+
+禁运于 1974 年 3 月结束。1974 年 11 月，16 个石油进口国成立了国际能源署，确立了一条成为基石的规则：每个成员国都要储备相当于三个月用量的石油。在我们的故事里，这就是琳达、苏珊和玛丽随时留在手边的苹果储备。
+
+<details><summary>Original English</summary>
+
+The embargo ends in March 1974. In November 1974, 16 importing countries create the International Energy Agency with one rule that becomes the foundational pillar: every member keeps three months worth of oil and storage. In our story, that's the reserve of apples that Linda, Susan, and Mary keep on hand at all times.
+
+</details>
+
+就在禁运结束后，尼克松的财政部长飞往沙特阿拉伯，提出了一笔交易：继续用美元出售你们的石油，把钱投入美国国债，作为回报，你们将获得美国的武器和保护。各方都同意了，从那一刻起，地球上每一个需要石油的国家都需要美元。
+
+<details><summary>Original English</summary>
+
+Right after the embargo, Nixon's Treasury Secretary flew to Saudi Arabia and offered a deal: keep selling your oil in U.S. dollars, put the money in U.S. government bonds, and in return, you get American weapons and American protection. Everybody agrees, and from that point onward, every country on Earth that needs oil needs dollars.
+
+</details>
+
+### 石油如何通过利率传导至科技股
+
+那么，为什么石油对一切都如此根本呢？石油之所以特殊，是因为它是汽油、柴油、航空煤油和取暖油的主要原料，而这些燃料被用来将产品、货物、人员从 A 点运往 B 点。当石油变得更贵时，这些燃料也会变贵；而在全球化时代，几乎所有东西都要在城市、国家和大洲之间流动，因此都会受到油价的影响。
+
+<details><summary>Original English</summary>
+
+Now, why is oil so fundamental to everything? Oil is special because it is the main raw material for gasoline, diesel, jet fuel, and heating oil, and those fuels are used to move products, move shipments, move people, cargos from point A to point B. When oil becomes more expensive, those fuels become more expensive, and everything that moves between cities, countries, continents, which again, in the age of globalization, is almost everything, is affected by the price of oil.
+
+</details>
+
+所以产油国发生战争，意味着等式中的供应端遭到破坏。供应减少，需求相对增加，每桶油的价格就会上涨。这会影响运输，运输又会影响商品成本。每桶油价与物价上涨之间的关系非常直接且简单。
+
+<details><summary>Original English</summary>
+
+So a war in an oil-producing country means that the supply side of the equation is disrupted. If there is less supply, there is more demand. The price per barrel goes up. That affects transportation. Transportation affects the cost of an item. The relationship between the price per barrel and the reason the prices go up is very straightforward and simple.
+
+</details>
+
+但记得我刚才说了“几乎”这个词吗？几乎所有东西都会受到油价的影响。这里的关键词是“几乎”，而软件科技恰恰就是那个例外。它不需要从 A 点运到 B 点。那么，为什么一旦霍尔木兹海峡传来新闻，油价就会这样重创软件股，而你附近加油站的油价却纹丝不动呢？为什么科技市场与石油市场的关联，比由原油提炼出来的汽油还要紧密？
+
+<details><summary>Original English</summary>
+
+But remember how I said the word almost? Almost everything is affected by the price of oil. The operative word here is almost, and software tech is exactly that almost. It's exactly the exception that I'm talking about because software doesn't move from point A to B. So why is the price of oil does this to the software stocks the moment there is news from the Strait of Hormuz, and yet the price for gas at your nearest gas station stays the same? How is it that a tech market has more connection to the oil market than the thing that is made of crude oil, the gasoline?
+
+</details>
+
+与科技市场的关联，首先要从第一点说起：恐慌。当公众听到冲突爆发的新闻，或是某位 75 岁以上英明领袖又做出了什么“天才决定”时，人们就会恐慌。而一旦恐慌，人们自然会想办法保住自己的资源——这里说的资源就是钱。他们会想办法存点现金在手边，以防万一。来自有过政治和军事动荡历史国家的人，对家里常备现金的习惯非常熟悉——我指的是实体现金，而不是躺在支票账户里的钱。例如，在前东欧集团国家，有一句名言叫“把钱藏在床垫底下”，意思正是如此：把现金藏在床垫下之类的隐蔽地方，以防银行倒闭或 ATM 机里取不出钱。
+
+<details><summary>Original English</summary>
+
+The connection to tech begins with number one: panic. When the public hears the news about a confrontation or another one of genius decisions of the best people leaders above the age of 75, people panic, and when people panic, they naturally look for a way to preserve their resources, and by resources, I mean money. They look for a way to store some cash and keep it on hand should things go wrong. Those of us who come from countries with a history of political and military disruptions are very familiar with the habit of always keeping some cash at home, and by cash, I mean physical cash, not money sitting on your checking account. In the countries of the former Eastern Bloc, for example, there is a famous expression: keeping money under the mattress, and it means exactly that: having some cash in a hidden place like under the mattress that you can use if banks shut down or if there is no cash left in ATMs.
+
+</details>
+
+另一个能说明恐慌会带来毁灭性后果的例子，就是股市崩盘。我们上周做过一期视频，讲的就是如果当初恐慌能得到更好的管理，情况可能会怎样。大家可以去看一下。
+
+<details><summary>Original English</summary>
+
+Another example of how panic can bring devastating consequences is the crash of a stock market. We made a video about it last week and what could have happened had the panic been managed better. Take a look.
+
+</details>
+
+但如果想想人们开始提取现金（无论是实体的还是电子的）时会发生什么，就会发现这会造成资本外流，而资本外流会影响通胀。怎么影响呢？央行负责维持通胀稳定。在包括美国和加拿大在内的许多发达经济体中，典型的通胀目标是每年 2%。它们不会对能源价格的每一次微小波动都做出反应，但会判断通胀是否可能长期高于目标。
+
+<details><summary>Original English</summary>
+
+But if you think about what happens when people start pulling cash, either physical or electronic, it creates capital outflow, and capital outflow affects inflation. How? Central banks are responsible for keeping inflation stable. In many advanced economies, including the U.S. and Canada, the typical inflation is 2% per year. They do not react to every single change in energy prices, but they do check whether inflation is likely to remain above target.
+
+</details>
+
+当油价上涨时，有两种可能的情况：一种是暂时性冲击，油价短暂上涨后恢复正常；另一种是持续性冲击，油价长期维持高位，通胀也在更长时间内高于目标。但央行对油价本身无能为力，他们没有魔法棒。那他们怎么办呢？他们会加息。
+
+<details><summary>Original English</summary>
+
+When the oil price goes up, there are two possible scenarios: temporary shock when prices rise briefly and then come back to normal, and persistent shock when oil remains elevated and inflation stays above the target longer. But central bank can't do anything about oil prices. They don't have a magic wand. So what do they do? They raise interest rates.
+
+</details>
+
+当每桶油价上涨且持续很长时间时，央行就必须采取行动。因为如果长期石油冲击推高了通胀而央行无动于衷，通胀就会成为常态。工人们会因为钱不值钱而要求加薪。企业可能会在一定程度上妥协并提高工资，但为此它们会提高商品价格。消费者也会在一定程度上接受，但如果这种情况没完没了，能买得起的人就会越来越少，这意味着企业无法按定价清空库存，于是它们会因为负担不起而开始裁员，这就形成了一个恶性循环。
+
+<details><summary>Original English</summary>
+
+And when the price for a barrel of oil goes up and it's happening for a long time, the central bank has to react because if a long oil shock pushes inflation higher and the central bank does nothing, inflation becomes the norm. Workers start demanding higher pay because their money buys less. Businesses may cave in to an extent and pay higher wages, but to do that, they will raise prices. Consumer will also cave in to a certain extent, but if that keeps happening nonstop, less people will be able to afford, which means businesses are not going to be able to get rid of the inventory at the prices they set, which means they're going to start getting rid of the employees because they can't afford them, and this becomes a cycle.
+
+</details>
+
+因此，为了防止这种情况发生，央行会提高利率。为什么？因为更高的利率会让信贷变得更贵。如果信贷变贵，企业就会减少借贷和支出。当信贷便宜时，企业会借钱建新设施、建新工厂、开零售店、囤积更多日后可以销售的商品。而当利率上升，贷款成本增加，企业就会三思：我是现在借钱，还是等风头过去以后再说？
+
+<details><summary>Original English</summary>
+
+So to prevent this from happening, the central bank raises interest rates. Why? Because higher rates make credit more expensive. If credit becomes more expensive, businesses will borrow and spend less. When credit is cheap, businesses borrow money to build new facilities, to build new manufacturing plants, to open retail locations, to buy more stuff that they can sell later. When rates rise, loans become more expensive, and a business will think twice: Do I borrow the money now, or do I wait out the storm and do it later?
+
+</details>
+
+与此同时，储蓄变得更有吸引力，所以人们和企业更有可能推迟消费。如果把这种变化乘以数百万个财务决策，总支出就会放缓。当客户不那么愿意购买时，公司就不太可能提价，而更可能自己消化一部分成本上涨，而不是全部转嫁给消费者。
+
+<details><summary>Original English</summary>
+
+At the same time, saving becomes more rewarding, so people and businesses are more likely to delay purchases. If you multiply this across millions of financial decisions, the total spending slows down. When customers are less willing to buy, a company is less likely to raise prices and is more likely to absorb some cost increases rather than pass all of that to a consumer.
+
+</details>
+
+持续的石油冲击并不一定意味着央行会立即加息，但它意味着利率走势改变了，开始朝着加息的方向移动。对于金融市场来说，真正加息和取消降息之间的区别并没有那么大。关键在于，市场预期利率会更高，于是投资者开始做出反应。
+
+<details><summary>Original English</summary>
+
+A persistent oil shock does not necessarily mean that the central bank will immediately raise rates, but what it means is that the trajectory changes and it starts going towards increased rates. For financial markets, the difference between a real hike and a canceled rate cut isn't that big. Point is, they're expecting higher rates, and so the investors start to react.
+
+</details>
+
+投资者不会等央行正式发表声明。他们会根据自己对未来几个月利率走势的判断，提前交易合约和债券。当有关伊朗战争的新消息改变了这些预期时，他们就会调整预测。
+
+<details><summary>Original English</summary>
+
+Investors don't wait for the central bank to officially make a statement. They trade contracts and bonds based on where they believe rates will be over the coming months. When new information about the war in Iran changes those expectations, they adjust the forecast.
+
+</details>
+
+于是投资者面临一个选择：我是把钱投向美国国债这样风险低得多、有保证回报的安全资产，还是投向标普 500？因为请记住，美国国债唯一可能违约的情况就是整个美国崩溃，而这不太可能。所以，标普 500 要想比美国国债更具吸引力，提供更高回报的唯一方式就是跑赢国债。怎么跑赢呢？它们得弥补风险，得提供股息，因此它们的股票必须变得更便宜。而如果股票变便宜了，公司的估值就会开始下降。
+
+<details><summary>Original English</summary>
+
+So an investor has a choice: Do I put my money in a safe investment such as government bonds with much lower risk and a guaranteed return, or do I put my money in S&P 500? Because remember, the only way you're not going to get a return on a government bond is if the entire country of the United States falls, which is unlikely. So for S&P 500 to be more attractive than a government bond, the only way for them to offer a higher return is to overperform government bonds. And how do they overperform? They start covering risk, they start offering dividends, and therefore their stock becomes cheaper. And if the stock becomes cheaper, the valuation of a company starts to go down.
+
+</details>
+
+### 科技公司估值与利率的脆弱关系
+
+科技公司的估值非常依赖对未来的预测。这就是风险投资的定义，也是当今科技公司的主要资金来源。一家成长中的科技公司获得估值时，从来都不是基于它今天的价值，而是基于它未来可能值多少钱的预期。像 Intel、ASML 或 Microsoft 这样的成熟科技公司，其大部分价值来自已经产生的利润；但一家成长中的科技公司——无论是准独角兽还是远超独角兽的公司——其价值来自人们对它的预期：未来的客户增长、未来的市场主导地位、未来的利润率、未来的变现能力以及未来的利润。
+
+<details><summary>Original English</summary>
+
+Tech valuations are very heavy on future predictions. It's the definition of venture capital, which is the main source of money for tech companies today. What a growing tech company gets its valuation, it is never based on today's value. It's an expectation that it can be valued at that much in the future. A mature tech company such as Intel or ASML or Microsoft delivers much of its value from profits it is already generating, but a growing tech company, a unicorn wannabe or much bigger than a unicorn, gets its value from expectations about this company: future customer growth, future market dominance, future margins, future monetizations, and future profits.
+
+</details>
+
+埃隆·马斯克（Elon Musk）的 SpaceX 估值高达 2 万亿美元。两万亿美元。你知道那是多少钱吗？他们今年的营收大约是 230 亿美元，净亏损 5 亿美元，但估值却是 2 万亿美元。2026 年美国全年的 GDP 大约是 32 万亿美元，一家公司的估值就相当于美国一个月的 GDP。
+
+<details><summary>Original English</summary>
+
+Elon Musk, SpaceX has two trillion dollar valuation. Two trillion dollars. Do you understand how much money that is? Their revenue this year is around 23 billion, and they're operating at a 500 million net loss, but the valuation is two trillion dollars. The GDP of the United States is approximately 32 trillion dollars for 2026, and the valuation of a single company is equal to the GDP of the United States in one month.
+
+</details>
+
+但现实就是如此，这在今天的科技市场是可能发生的，是真实存在的估值。整个市场就像一枚火箭，火箭需要燃料才能持续上升。如果燃料不足，火箭就会坠落。
+
+<details><summary>Original English</summary>
+
+But the reality is such that this is possible for the tech market today. This is a real valuation. The whole market works like a rocket. A rocket needs fuel to keep going. If there is not enough fuel, the rocket will fall.
+
+</details>
+
+这就是科技行业的定义。科技是高度资本密集型的，它依赖廉价的资金和廉价的信贷。当人们开始从风险投资中撤资——而科技就是一种风险投资——转而把钱投向日用品股票、能源或水务时，火箭就开始失去燃料。而当火箭失去燃料时，估值就会开始下跌。
+
+<details><summary>Original English</summary>
+
+That is the definition of tech. Tech is very capital intensive, and it counts on cheap money and cheap credit. And when people start pulling their money from risky investments, and tech is a risky investment, and start moving that money to grocery stocks or energy or water, the rocket starts to lose fuel. And when the rocket starts to lose fuel, the valuations start to fall.
+
+</details>
+
+当然，科技估值下跌也有好有坏。一方面，它会迫使那些拥有疯狂估值的前沿公司适应现实世界和真实市场，让估值锚定在公司真正能够交付的东西上。它们不再空谈征服火星的假设性未来并靠这个愿景疯狂融资，而是专注于制造可以在附近 Home Depot 买到、真正带来价值的 Starlink。那真是个很棒的产品。
+
+<details><summary>Original English</summary>
+
+Now, when tech valuations fall, there is good and bad to it. On one hand, it forces frontier companies with those insane valuations to adapt to the realities of the real world and the real market, and anchor those valuations to what the company can actually deliver. Instead of talking about hypothetical future of conquering Mars and raising tremendous capital off of that vision, they focus on making Starlinks that can be sold at your closest Home Depot and that delivers real value. It's a fantastic product.
+
+</details>
+
+另一方面，当估值下跌时，股权激励的价值也会随之缩水。为什么这是件坏事？因为对于打造前沿模型、开发前沿技术、不断拓展人类认知边界的顶尖科学家和研究人员来说，他们通常更看重股权激励，或者说他们薪酬中最大的一块往往就是股票。
+
+<details><summary>Original English</summary>
+
+On the other hand, when valuations go down, the value of stock-based compensation also goes down. Why is this bad? This is bad because for top-tier scientists and researchers who build frontier models, who build frontier tech that pushes the definition of what's even possible, they often prefer equity-based compensation, or the bigger chunk of their compensation is usually equity.
+
+</details>
+
+董事会和投资者会施压要求降低烧钱速度、更快实现盈利。当估值下跌时，那些四处挖角顶尖人才的公司，在招聘和留住这类人才方面的竞争力就会变弱。研发预算最先被削减，接着研究预算也会跟上，不再有新的资助。换句话说，我们不是在前进，而是按下了暂停键。
+
+<details><summary>Original English</summary>
+
+Boards and investors will push for lower burn and faster profitability. When valuations go down, companies who headhunt the best and brightest have a weaker power to hire and retain that kind of talent. R&D budgets are cut first, then research budgets follow. There's no new grants. In other words, instead of moving forward, we pause.
+
+</details>
+
+### 美元定价权与最终传导链条
+
+但为什么中东要用美元卖石油，这又跟旧金山一家软件公司有什么关系呢？看看这在我们的链条里引发了什么。一艘油轮被困在霍尔木兹海峡，油价上涨。因为石油是用美元定价的，这就不是沙特的通胀，也不是中国的通胀，而是美元的通胀。
+
+<details><summary>Original English</summary>
+
+But why does the Middle East sell oil for dollars, and why does it have to do with a software company in San Francisco? Watch what this is doing to our chain. A tanker gets stuck in Hormuz, and the price of oil goes up. Because oil is priced in dollars, that's not Saudi inflation or Chinese inflation. It's dollar inflation.
+
+</details>
+
+美元通胀意味着这是美联储的问题。美联储加息，更高的利率让美国国债更具吸引力，而美国国债正是每一位投资者用来衡量高风险科技股的唯一标尺。国债变得更好了，科技公司的股票就必须变得更便宜。
+
+<details><summary>Original English</summary>
+
+Dollar inflation means that it's the Federal Reserve's problem. The Fed raises rates. Higher rates make U.S. government bonds more attractive, and U.S. government bonds is the only thing that every investor compares against a risky tech stock. The bond gets better, so the stock of a tech company has to become cheaper.
+
+</details>
+
+这就是为什么中东石油市场的动荡会影响到一家身处美国、什么实体产品都不运送的公司——因为在过去的 50 年里，美元一直是那把尺子。
+
+<details><summary>Original English</summary>
+
+And this is why the disruption in the oil market in the Middle East affects the company that doesn't ship anything but sits in the United States, because for 50 years the U.S. dollar has been the yardstick.
+
+</details>
+
+我们还有许多关于地缘政治、全球商业和科技市场之间关系的节目，比如如果股市崩盘或 AI 泡沫破裂会发生什么，为什么人寿保险和养老基金会投资欧洲的数据中心建设，以及 RAM 内存危机如何影响教育市场等等。如果你还没看过，欢迎去探索了解一下，以看清当前全球市场正在发生的全貌。一如既往，希望这期内容对你有所帮助。再见。
+
+<details><summary>Original English</summary>
+
+We have many more episodes on the relationship of geopolitics, global business, and technology market, such as what may happen if the stock market crashes, if AI bubble pops, or why life insurance and pension funds invest in data center buildout in Europe, or how the RAM memory crisis affects the education market, and many more. If you haven't seen those, take a look and explore to understand the full picture of what's happening in the markets in the world. As always, we hope this was helpful. Bye.
 
 </details>
