@@ -1,0 +1,2028 @@
+---
+author: New York Times Podcasts
+date: '2026-12-29'
+guest: ''
+layout: post.njk
+source: https://www.youtube.com/watch?v=-7_EgWWJqDo
+speaker: New York Times Podcasts
+tags:
+  - music-industry
+  - songwriting
+  - cultural-list
+  - music-history
+title: 《纽约时报》发布美国在世最佳词曲作者榜单，探讨创作传统与过程
+summary: 《纽约时报》发布由群体智慧评选出的30位美国在世最佳词曲作者榜单，涵盖Taylor Swift、Jay-Z等。文章通过采访多位入选者，解析了从乡村音乐到嘻哈等不同流派背后的创作传统、技巧及灵感来源。
+insight: ''
+draft: true
+series: ''
+category: culture-history
+area: society-thinking
+project: []
+people:
+  - Michael Barbaro
+  - Taylor Swift
+  - Jay-Z
+  - Nile Rodgers
+  - Billy Joel
+  - Bob Dylan
+  - Stevie Wonder
+  - Dolly Parton
+  - Carole King
+  - Jody Rosen
+companies_orgs:
+  - The New York Times
+  - The Daily
+  - The New York Times Magazine
+  - Chic
+products_models: []
+media_books:
+  - The Daily
+  - Sunday Daily
+  - Speak Now
+  - Fearless
+  - Folklore
+  - Empire State of Mind
+  - Tim McGraw
+  - Our Song
+  - The Last Great American Dynasty
+  - Elizabeth Taylor
+status: evergreen
+prompt_versions:
+  scout: 4dc08c54bfd3
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+---
+嗨，我是 Michael。据总统特朗普称，美国在昨夜对古巴发动了军事打击，击中了哈瓦那市中心附近的一处海军造船厂。这是本届政府数月来推翻古巴共产主义政权行动的急剧升级，此前特朗普还曾试图罢免委内瑞拉和伊朗的领导人。在周一上午的一篇社交媒体帖子中，特朗普表示，美军摧毁了一处军事设施和海军造船厂，并称古巴曾利用该处研发可能威胁美国的进攻性武器。截至目前，我们尚无法证实这一说法。受损程度目前仍不明朗，但特朗普警告称，如果古巴进行报复，他将发动更大规模的袭击。
+
+<details><summary>Original English</summary>
+
+Hey, it's Michael. Overnight, according to President Trump, the United States conducted a military strike on Cuba, hitting a naval shipyard near the heart of Havana. It was a dramatic escalation of the administration's monthslong campaign to topple Cuba's communist government, and it follows Trump's efforts to remove the leaders of both Venezuela and Iran. In a post on social media on Monday morning, Trump said that American forces have destroyed a military facility and naval shipyard that he said had been used by Cuba to develop offensive weapons that could threaten the United States. A claim that as of this moment we can't confirm. The extent of the damage is unclear, but Trump warned that he would unleash a far bigger attack if Cuba retaliates.
+
+</details>
+
+在这个假期周，《The Daily》暂停更新。我们将为您带来周日版的重播节目，但我们仍会密切关注这一事态，并尽快为您带来最新进展。好了，以下是今天的节目。
+
+<details><summary>Original English</summary>
+
+The Daily is on hiatus during this holiday week. We're bringing you encore episodes of our Sunday edition, but we will keep following this story closely and bring you the latest developments as soon as we can. Okay, here's today's episode.
+
+</details>
+
+这整整一周，我们将为您带来一些非常特别的内容。过去一年，我们在周日新增了一期节目，专门讲述那些在工作日有时容易被忽略的故事——关于文化、艺术、音乐、美食，甚至还有一支以香蕉命名的棒球队。我们称之为《Sunday Daily》。在年底前这段时间，我们将分享一些我们最喜欢的往期节目。请听。
+
+<details><summary>Original English</summary>
+
+All this week, we're bringing you something really special. This past year, we added a new day of the show on Sunday where we tell the kinds of stories that can sometimes get lost during the weekday. Stories about culture, arts, music, food, and even a baseball team named after a banana. We call it the Sunday Daily. And through the end of the year, we're going to share some of our favorite episodes. Take a listen.
+
+</details>
+
+### 美国在世最伟大词曲作者榜单如何诞生
+
+这里是《纽约时报》，我是 Michael Barbaro。欢迎收听《The Daily》。在长达一整年的秘密状态中，我在《纽约时报杂志》的同事们定期聚在一起，就一份榜单争论不休，
+
+<details><summary>Original English</summary>
+
+From the New York Times, I'm Michael [music] Baro. This is a daily. Under a veil of secrecy for an [music] entire year, my colleagues at the New York Times magazine gathered regularly to argue over a list,
+
+</details>
+
+>> 一份美国在世最佳词曲作者的榜单。
+
+<details><summary>Original English</summary>
+
+>> a list of the best living songwriters in America. Good, stupid [music]
+
+</details>
+
+>> 横跨所有音乐流派。
+
+<details><summary>Original English</summary>
+
+>> across all genres of music. [music]
+
+</details>
+
+>> 著名的作词人，
+
+<details><summary>Original English</summary>
+
+>> Famous lyricists, [music]
+
+</details>
+
+>> 声音先锋，
+
+<details><summary>Original English</summary>
+
+>> sonic pioneers, [music]
+
+</details>
+
+>> 金曲制造机，
+
+<details><summary>Original English</summary>
+
+>> hit machines, [music]
+
+</details>
+
+>> 以及深受喜爱的故事讲述者。哦，总有一天，女孩，我不知道我们何时才能抵达那个地方。今天，《纽约时报》的记者们将解释这份榜单是如何评选出来的，我们还将听听艺人们亲自讲述他们是如何创作出一些史上最伟大歌曲的。今天是12月28日，星期一。Sasha Weiss，
+
+<details><summary>Original English</summary>
+
+>> and beloved storytellers. Oh, someday, girl. [music] I don't know when we're going to get to that place. Today, [music] Times journalists explain how this list was made, and [music] we hear from the artists themselves about how they created some [music] of the greatest songs ever written. It's [music] Monday, December 28th. Sasha Weiss,
+
+</details>
+
+>> Michael Barbaro,
+
+>> 你一定累坏了。
+
+<details><summary>Original English</summary>
+
+>> you must be exhausted. [laughter] [gasps]
+
+</details>
+
+>> 我们确实熬了不少夜。
+
+<details><summary>Original English</summary>
+
+>> We've had some late nights here.
+
+</details>
+
+>> 是啊。
+
+<details><summary>Original English</summary>
+
+>> Yeah.
+
+</details>
+
+>> 但都很开心。真的很开心。说明一下，你是《纽约时报杂志》的副主编，你和一大批同事深入参与了这份榜单的制作。我想知道，你们究竟是如何着手打造这样一份雄心勃勃的榜单的？
+
+<details><summary>Original English</summary>
+
+>> But fun ones. Really fun. And just to explain, you are the deputy editor of the Times magazine and you were deeply involved along with a vast crew in creating this list. And I wonder how do you even begin to create a list as ambitious as this?
+
+</details>
+
+>> 我们决定借助群体的智慧，
+
+<details><summary>Original English</summary>
+
+>> Well, [gasps] we decided to draw on the wisdom of the crowd and
+
+</details>
+
+>> 但不是随便什么群体。
+
+<details><summary>Original English</summary>
+
+>> but not just any crowd.
+
+</details>
+
+>> 不是随便什么群体。我们确实想广泛征求各行各业不同音乐专家的意见。所以我们当然把选票寄给了在职音乐人和词曲作者，但也寄给了制作人、唱片公司高管、好几代乐评人、音乐杂志的主编、学者、作家、DJ 和音乐总监。所以我们真的力求覆盖面广，最终通过投票产生的名单上有超过700个独立的名字。
+
+<details><summary>Original English</summary>
+
+>> Not just any crowd. We wanted to really canvas a lot of different music experts from all walks of life. So we sent ballots out of course to working musicians and songwriters, but also to producers, to label executives, to many generations of music critics, to top editors of music magazines, to scholars, to authors, to DJs, to music supervisors. So we really tried to go wide and in the end the list that was generated by that balloting process had over 700 individual names.
+
+</details>
+
+>> 哇。
+
+<details><summary>Original English</summary>
+
+>> Wow.
+
+</details>
+
+>> 投票之后是整个过程的第二部分，那就是邀请《纽约时报》的乐评人以及有时与之相关的乐评人来到报社，进行一整天漫长的辩论，
+
+<details><summary>Original English</summary>
+
+>> What followed the balloting process was a second part of the process which was inviting Times critics and sometimes affiliated critics to come to the times um for a long day of debate
+
+</details>
+
+>> 基本上就是直接硬碰硬地辩论一番。
+
+<details><summary>Original English</summary>
+
+>> and just kind of slug it out.
+
+</details>
+
+>> 硬碰硬。
+
+<details><summary>Original English</summary>
+
+>> To slug it out.
+
+</details>
+
+>> 你当时在房间里吗？
+
+<details><summary>Original English</summary>
+
+>> Were you in the room?
+
+</details>
+
+>> 当然在。那是什么样的场面？
+
+<details><summary>Original English</summary>
+
+>> Oh yeah. What was it like?
+
+</details>
+
+>> 充满激情、争议不断，有时甚至很激烈。有些人显然是板上钉钉的，他们的得票远远高于其他人。Stevie Wonder 是一个，Dolly Parton 是另一个，Bob Dylan 也是一个，还有 Carole King。
+
+<details><summary>Original English</summary>
+
+>> Passionate, contentious, uh, sometimes heated, you know. I mean, there were some people who were obvious Shuins. They balloted high above the rest. Stevie Wonder was one, Dolly Parton was another, Bob Dylan was another, Carol King. Uh,
+
+</details>
+
+>> 所以先别争了。那几位稳进。
+
+<details><summary>Original English</summary>
+
+>> so hold your fire. Those guys are in.
+
+</details>
+
+>> 那几位稳进。这也是我们规则的一部分。票数越往后，大家就越需要达成共识。所以现场有很多辩论，也放了很多音乐。但当他们无法达成一致时，有时就不得不继续往下走。
+
+<details><summary>Original English</summary>
+
+>> Those guys are in. And that was part of our rules. Um, and sort of the lower down we got in the balloting, the more they had to reach consensus. So there was a lot of debate. There was a lot of playing music in the room. But when they couldn't get agreement, sometimes they had to move on.
+
+</details>
+
+>> 太残酷了。
+
+<details><summary>Original English</summary>
+
+>> Crushing.
+
+</details>
+
+>> 确实很残酷。我觉得在不同时刻，房间里的不同人都会觉得备受打击。我们在这里试图做的，一部分是打破我们很多人脑海中那种吟游诗人式的创作歌手形象，那种由几位常见熟面孔所代表的形象。
+
+<details><summary>Original English</summary>
+
+>> It it was crushing. I mean, I think at various points, different people in the room felt crushed. Um, you know, part of what we were trying to do here was to complicate the image of a kind of singer songwriter bard that a lot of us have in our heads and that, you know, [clears throat] some of the kind of usual suspects represent.
+
+</details>
+
+>> 那是词曲创作的一种模式，非常重要的一种。但其实它相对较新。真正是在60年代，Bob Dylan 等人才开创了那种创作方式，而我们想呈现出其他传统。那么我们该怎么做呢？纳什维尔（Nashville）该选谁？这是个大问题。还有如何编排，如何向读者解释。
+
+<details><summary>Original English</summary>
+
+>> That's one mode of songwriting, a very important one. But it's actually relatively new. You know, it was really in the 60s that Bob Dylan, among others, kind of inaugurated that kind of songwriting, you know, and we wanted to represent these other traditions. So, how do we do that? So, who to include from Nashville? That was a big question. And how to arrange that, you know, how to how how to explain that to readers.
+
+</details>
+
+>> 我们来聊聊最终谁落选了吧，因为今天我们的大部分对话都会围绕谁入选了展开。我先来，好吗？因为我有机会评估了你们的榜单，我随口就能想到一个人：Billy Joel。
+
+<details><summary>Original English</summary>
+
+>> Well, let's talk about who ultimately got left off because so much of our conversation today is going to be about who makes it. And and I'm going to go first here, okay? because I have I've had a chance to evaluate your list and just off the top of my head, Billy Joel.
+
+</details>
+
+>> 当然。
+
+<details><summary>Original English</summary>
+
+>> Sure.
+
+</details>
+
+>> 你们把 Billy Joel 落下了，纽约的桂冠诗人，那个把在意大利餐厅吃晚饭写成歌剧的人。
+
+<details><summary>Original English</summary>
+
+>> You left off Billy Joel, the poet laurate of New York, the man who turned dinner at an Italian restaurant into an opera.
+
+</details>
+
+>> 你不是唯一一个这么想的，Michael。我们这个项目的很多评论者都在感叹 Billy Joel 缺席了。
+
+<details><summary>Original English</summary>
+
+>> You're you're not alone there, Michael. Many commenters on our project have been lamenting the absence of Billy Joel.
+
+</details>
+
+>> 是啊。关于 Billy Joel，我觉得房间里的每个人，至少大多数人都会同意，他理应进入伟大词曲作者的榜单。但当你只能选出30人，而且是以投票过程为基础时，你就必须做出艰难的选择。有人得票比他高。而且，也有其他人代表了钢琴师感伤抒情（piano man schmaltz）的传统。
+
+<details><summary>Original English</summary>
+
+>> Yeah. Now, Billy Joel, everybody in the room would agree, I think, at least most of them would agree, that Billy Joel belongs on a list of great songwriters. But when you're making a list of 30 and you're rooting it in a balloting process, you have to make hard choices. And there were people who were higher than he was. And you know, there were also people representing the piano man schmaltz tradition. Um, there
+
+</details>
+
+>> 当然，这里的“感伤抒情”是取其最好的意思——情感充沛、戏剧化，一种宏大的叙事感，这在美国歌曲中是一个历史悠久的传统，榜单上也有所体现。
+
+<details><summary>Original English</summary>
+
+>> sure schmaltz meant in the best sense. emotionalism, opera, you know, a kind of like bigness of storytelling, which is a venerable tradition in American songs, you know, and and represented on the list.
+
+</details>
+
+>> 但是房间里有些人认为，作为一名作词人，Billy Joel
+
+<details><summary>Original English</summary>
+
+>> But Billy Joel, some people argued in the room as a lyricist,
+
+</details>
+
+>> 如果你把他和 Springsteen、Dylan 放在一起比较——他自己也仰慕并向他们致敬——
+
+<details><summary>Original English</summary>
+
+>> if you're kind of putting him up against a Springsteen and a Dylan, people who he admires and and I think pays homage to,
+
+</details>
+
+>> 有些人认为他还差一点，还有其他人更出色，而且我们确实需要有
+
+<details><summary>Original English</summary>
+
+>> some people argued he's not quite there and and there are others who are better and we do have to represent
+
+</details>
+
+>> “钢琴师”类型的代表。他们确实在榜单上，但那位“钢琴师”本人最终
+
+<details><summary>Original English</summary>
+
+>> the piano men. They're there, but the piano man himself ultimately
+
+</details>
+
+>> 没有入选
+
+<details><summary>Original English</summary>
+
+>> is not
+
+</details>
+
+>> 没有入选。
+
+<details><summary>Original English</summary>
+
+>> is not.
+
+</details>
+
+>> 我想知道，当你看着最终的30人名单时，你看到了什么，或者听到了什么。
+
+<details><summary>Original English</summary>
+
+>> I wonder what you see and or hear when you look at the final list of 30.
+
+</details>
+
+>> 我觉得这是一份反映了我们所处世界的榜单。它反映了美国音乐是如何从各种地方流淌出来的——从犹太成人礼（bar mitzvah）舞池边的音箱，
+
+<details><summary>Original English</summary>
+
+>> I think it's a list that reflects the world that we move through. I think it reflects the way that American music comes out of everything from like a speaker at a bar mitzvah, you know, a dance floor [music] at a bar mitzvah
+
+</details>
+
+>> 到你在 TikTok 上看到的东西，
+
+<details><summary>Original English</summary>
+
+>> to what you see on TikTok [music]
+
+</details>
+
+>> 再到你在卡拉OK会唱、人人都会的歌曲。
+
+<details><summary>Original English</summary>
+
+>> to like the thing that you'd sing at karaoke that everybody would know [music]
+
+</details>
+
+>> 我们有在制作上层层叠加的人，他们的声音贯穿于流行 R&B、灵魂乐和嘻哈之中。
+
+<details><summary>Original English</summary>
+
+>> we have people who are layering in production and a kind of sound that threads its way through popular R&B and and soul and hiphop. [music]
+
+</details>
+
+>> 我们有感伤抒情，
+
+<details><summary>Original English</summary>
+
+>> We have schmaltz
+
+</details>
+
+>> 也有先锋独立音乐那种古怪的风格。
+
+<details><summary>Original English</summary>
+
+>> and we have avantgard indie, you know, weirdness.
+
+</details>
+
+>> 我们什么都有。我们真的想展示出跨度，展示词曲创作不止一种方式。所以这份榜单就此讲述了几个不同的故事。
+
+<details><summary>Original English</summary>
+
+>> Uh, you know, we have we have all of it. Um, and we really wanted to show a range and to show that songwriting is not just one kind of songwriting. So, the list tells several stories about that.
+
+</details>
+
+>> 而且我认为对我们来说最棒的是，由于这30位词曲作者都要求是在世的，我们真的可以听到他们的声音。
+
+<details><summary>Original English</summary>
+
+>> And I'd argue best of all for our purposes is that because this list of 30 songwriters required them to be alive, we can actually hear from them.
+
+</details>
+
+>> 没错。这就是整个过程的第三步。在我们经历了筛选名单的极其艰难的工作之后——顺便说一句，这不只是一次会议，而是在几周内开了非常非常多次会才走到这一步——我们想去找这些创作音乐的人，问他们：“你们是怎么做到的？”
+
+<details><summary>Original English</summary>
+
+>> Yes. So, that was sort of the third step in the process. Once we went through the very difficult work of winnowing this list, and by the way, it wasn't just one session. It was many, many sessions over weeks to get to where we got, we wanted to go to these practitioners of song and say, "How do you do what you do?"
+
+</details>
+
+>> 在这期节目的剩余时间里，我们将听到几位参与制作这份榜单并采访了这些在世词曲作者的同事的分享。我们首先要听到的同事，采访了当今乐坛 arguably（可以说）最响亮的名字。本着感伤抒情（Schmaltz）的伟大传统，我要在这里玩个双关梗：我们马上就能“迅速”（swiftly）听到她的故事。
+
+<details><summary>Original English</summary>
+
+>> And for the rest of this episode, we're actually going to hear from a couple of our colleagues who helped create this list and did these interviews with these living [gasps] songwriters. And we're going to start with a colleague who spoke with arguably the biggest name in music today. And we're actually going to hear from her [gasps] in the great tradition of Schmaltz. I'm going to use a pun here. We're going to hear from her quite swiftly.
+
+</details>
+
+>> 太棒了。
+
+<details><summary>Original English</summary>
+
+>> Excellent.
+
+</details>
+
+>> 我们马上回来。
+
+<details><summary>Original English</summary>
+
+>> We'll be right back.
+
+</details>
+
+>> 乔·科斯卡雷利（Joe Coscarelli）。
+
+<details><summary>Original English</summary>
+
+>> Joe Koscarelli.
+
+</details>
+
+>> 嗨，
+
+<details><summary>Original English</summary>
+
+>> Hey,
+
+</details>
+
+>> 欢迎来到《Sunday Daily》。
+
+<details><summary>Original English</summary>
+
+>> welcome to the Sunday Daily.
+
+</details>
+
+>> 谢谢邀请。你在《纽约时报》报道流行音乐，还联合主持一档播客节目。你是帮助把 Sasha 提到的“群体智慧”筛选成30位美国在世最佳词曲作者的记者之一。而且对我们今天的话题来说最相关的是，你采访了那位女王。
+
+<details><summary>Original English</summary>
+
+>> Thank you for having me. You cover pop music for the New York Times. You co-host a show podcast. You were one of the journalists who helped winnow this wisdom of the crowd that Sasha mentioned down to the 30 best living American songwriters. And most relevantly for our purposes, you interviewed the queen.
+
+</details>
+
+>> 不是 Beyonce。
+
+<details><summary>Original English</summary>
+
+>> Not Beyonce.
+
+</details>
+
+>> 另一位女王，
+
+<details><summary>Original English</summary>
+
+>> The other queen,
+
+</details>
+
+>> 也不是 Madonna。
+
+<details><summary>Original English</summary>
+
+>> not Madonna. [laughter]
+
+</details>
+
+>> 泰勒（Taylor）。
+
+<details><summary>Original English</summary>
+
+>> Taylor.
+
+</details>
+
+>> 没错。
+
+<details><summary>Original English</summary>
+
+>> Yes.
+
+</details>
+
+>> 真是件大事。
+
+<details><summary>Original English</summary>
+
+>> Pretty big deal.
+
+</details>
+
+>> 是啊，很有趣。非常开心的一次采访任务。
+
+<details><summary>Original English</summary>
+
+>> Yeah. Fun. A fun fun one. A good assignment.
+
+</details>
+
+>> 嗯。告诉我为什么 Taylor Swift 入选了这份榜单。
+
+<details><summary>Original English</summary>
+
+>> Mhm. Tell me why Taylor Swift made the list.
+
+</details>
+
+>> 她怎么可能不入选？这就是我的立场。我觉得大家对 Taylor 作为名人、作为文化人物无处不在的存在感，以及她过去五年多来对流行音乐那种帝国般的统治地位，有很多犹疑和议论。名气是一回事，但音乐才是名气的核心。我认为归根结底，这就是其他一切的原因。是那些歌，
+
+<details><summary>Original English</summary>
+
+>> How could she not? That's my stance. I think there's a lot of heming and hawing over Taylor's omniresence. as a celebrity, as a cultural figure, her sort of imperial reign over pop music, especially in the last five plus years. The fame is one thing, but the music is at the core of the fame. And I think that ultimately is the reason for everything else. It's the songs
+
+</details>
+
+>> 这才让她跻身在世最佳词曲作者之列。你算是 Taylor Swift 的学生，甚至我敢说是一位学者。你研究她的作品多久了？
+
+<details><summary>Original English</summary>
+
+>> and that's what puts her on the list of best living songwriters. You're a student, maybe even dare I say a scholar of Taylor Swift. And you've been studying her work for how long?
+
+</details>
+
+>> 我从十几岁就开始听 Taylor Swift 了。
+
+<details><summary>Original English</summary>
+
+>> I mean, I've been listening to Taylor Swift since I was a teenager. Uh,
+
+</details>
+
+>> 也就是她十几岁的时候。
+
+<details><summary>Original English</summary>
+
+>> which is when she was a teenager.
+
+</details>
+
+>> 对，我们差不多同龄。大家都知道她是1989年的，我是1988年的。我们算是平行长大的。她一直是我青春期和青年时期的背景音乐。然后作为记者，我报道她已经有15年了，其中12年是在《纽约时报》。我以前在我的 YouTube 词曲创作系列节目《Diary of a Song》里采访过她。那是2019年。那次采访之后，她基本上就不再和记者谈论自己的作品了，
+
+<details><summary>Original English</summary>
+
+>> Yeah, we're about the same age. She's 1989, as we know. Uh, I'm 1988. [snorts and gasps] We've grown up in parallel. She's always been there as a soundtrack to my own adolescence and young adulthood. And [gasps] then I've been covering her as a journalist for 15 years now, 12 of which are here at the times. I interviewed her before for my songwriting series on YouTube called Diary of a Song. That was in 2019. And then after that interview, she essentially goes dark from speaking with reporters about her work
+
+</details>
+
+>> 直到
+
+<details><summary>Original English</summary>
+
+>> until
+
+</details>
+
+>> 直到现在。我们准备好了吗？对，可以开始了吗？
+
+<details><summary>Original English</summary>
+
+>> until now. We're good. Yeah. Ready to rock?
+
+</details>
+
+>> 哦，当然。
+
+<details><summary>Original English</summary>
+
+>> Oh, absolutely.
+
+</details>
+
+>> 非常感谢你接受采访。真是太荣幸了。
+
+<details><summary>Original English</summary>
+
+>> Uh, thank you so much for doing this. What a treat.
+
+</details>
+
+>> 谢谢你邀请我来聊词曲创作。
+
+<details><summary>Original English</summary>
+
+>> Thank you for inviting me to talk about songwriting.
+
+</details>
+
+>> 我有无数个问题。
+
+<details><summary>Original English</summary>
+
+>> I have a million.
+
+</details>
+
+>> 你和她关于词曲创作过程的对话，是从哪里开始的？
+
+<details><summary>Original English</summary>
+
+>> Where do you start this conversation with her about her songwriting
+
+</details>
+
+>> 过程？
+
+<details><summary>Original English</summary>
+
+>> process?
+
+</details>
+
+>> 其实我是从她2006年发行的第一张同名专辑《Taylor Swift》的第一首歌的第一句歌词开始的。那首歌叫《Tim McGraw》：“他说我蓝色的眼睛闪耀着光芒，让那天晚上佐治亚州的星星都相形见绌。我说，那是谎言。”
+
+<details><summary>Original English</summary>
+
+>> You know, I actually started with the first line of the first song of her first album she ever released called Taylor Swift in 2006. That song is called Tim [music] McGrath. He said the way my blue eyes shined. But those [music] Georgia stars [singing] to shame that night said that's a lie.
+
+</details>
+
+>> 我们以此为切入点，聊到了她今天依然在使用的各种小创作技巧，这些技巧源于她最初学习如何制作唱片时的训练。当时几乎有这样一种传统，就是打破“第四堵墙”，让这首歌成为歌里的一部分，或者让写歌这件事本身成为歌曲的一部分。
+
+<details><summary>Original English</summary>
+
+>> We use that to get into all of these little songwriting tricks that she still does today that started with her initial schooling in what it means to make a record. there was almost this um tradition of sort of breaking the fourth wall, making the song then a part of the song or the writing of the song becomes a part of the song.
+
+</details>
+
+>> 我一直很喜欢 Taylor Swift 用到的一个技巧，这也是非常典型的乡村音乐手法，那就是在歌曲结尾来一个情节反转、视角转换。我在《Tim McGraw》里就这么做了，整首歌我一直在唱一段失去的爱情，
+
+<details><summary>Original English</summary>
+
+>> And one of the tricks I've always loved that Taylor Swift uses, which is a very country music thing to do, is this sort of plot twist, this perspective shift at the end of a song. And I did that in a song called Tim McGrath where you know I'm singing about this this kind of love lost [music] [music]
+
+</details>
+
+>> 然后在桥段里揭晓：我写了这首歌，希望他能听到。
+
+<details><summary>Original English</summary>
+
+>> and then in the bridge it's revealed that I wrote this song and I hope he hears it.
+
+</details>
+
+>> 这是她在第一张专辑里就在做的事，比如《Tim McGraw》和《Our Song》。
+
+<details><summary>Original English</summary>
+
+>> This is something she was doing on that first album on songs like Tim McGra and our song
+
+</details>
+
+>> 《Our Song》这首歌我至今依然非常喜欢。整首歌都在讲这段浪漫的恋情，然后到了最后它说：“我拿起一支笔和一张旧餐巾纸，写下了我们的歌。”所以我当时很喜欢这么做，现在也依然挺喜欢这么做的，就是那种“原来是我”的感觉。
+
+<details><summary>Original English</summary>
+
+>> the song our song [gasps] which I I still love so much. It's it's all about this romance and this relationship and then in the end it says um I grabbed a pen and an old napkin and I wrote down our song. So I loved doing that. I still kind of love doing that to kind of just like and it was me. [clears throat]
+
+</details>
+
+>> 然后她把这条线索一路拉到了很多很多年后，她专辑《Folklore》里的一首歌，叫《The Last Great American Dynasty》。
+
+<details><summary>Original English</summary>
+
+>> And then she drew the thread all the way years and years later to a song on her album Folklore called uh the last great American dynasty. [music] rode up on the afternoon. [music]
+
+</details>
+
+>> 讲述这个历史上真实存在过的女人的故事真的太有趣了。她挑战社会规范，把人们逼疯，并且痛快地毁掉了一切。你唱着她在海边住过的房子，基本上到最后你会说：“她搬离了 Holiday House。它静静地坐落在那片海滩上。”
+
+<details><summary>Original English</summary>
+
+>> It is just so much fun to like tell this story about this real woman who lived in history and and she defied the social norms and she drove people crazy and she had a marvelous time ruining everything. And [gasps] you talk about the house she lived in on the coast and basically then in the end you're like, you know, she [music] moved away from Holiday House. It sat quietly on that beach. [music] [music]
+
+</details>
+
+>> “然后它被我买下了。”每次在巡演中唱到那一段，我都想笑得嘴角裂到耳根，但那样看起来太疯了。所以我得强行压住自己的兴奋，克制住那个钩子（hook）起效时的激动。在你们俩讨论她职业生涯早期阶段时，她提到了一个我完全没想到的音乐影响：emo（情绪摇滚）。
+
+<details><summary>Original English</summary>
+
+>> And then it was bought by me. And you're like [gasps] every time I get to that part when I would sing it on tour, I just like like I wanted my grin to go from here to here, but that looks crazy. So, it's like I had to like taper down my own excitement that that that hook happened. As you two are discussing the early phases of her career, she mentions a musical influence that I had not quite expected emo. [music]
+
+</details>
+
+>> 我深受 emo 音乐的影响，比如 Dashboard Confessional、Chris Carrabba，还有 Fall Out Boy 中 Pete Wentz 的歌词。这对我来说真的是恍然大悟的时刻，因为 Taylor 和我年纪差不多，我们都是听着同一个 MySpace 时代的音乐长大的。所以当我问起她一直很喜欢做的一件事——改编习语甚至陈词滥调——她直接追溯到了这些在当时颇受贬损的青年文化乐队，他们以巧妙地扭转常见短语而闻名。
+
+<details><summary>Original English</summary>
+
+>> I was intensely impacted by emo music, right? Dashboard confessional, Chris Kuraba, uh Fallout Boy, Pete Wentz's lyrics. [music] This was a real light bulb moment for me because Taylor and I are about the same age. We grew up on the same MySpace era music. And so when I asked her about this thing she's always loved to do, which is playing on idiom and even cliche, she drew it directly back to these sort of maligned at the time youth culture bands who were known for putting a sort of clever twist on an expected phrase. I'm just a notch in your bed, [music] but you're just a song.
+
+</details>
+
+>> 他们拿来一个常见短语，然后狠狠地“补上一刀”。比如：“我只是你床头柱上的一个刻痕，但你只是我歌里的一行词。”“丢下一颗心，毁掉一个名字。”我读那些歌词的时候，常常读完一句就忍不住感叹：“天哪。”
+
+<details><summary>Original English</summary>
+
+>> They take a common phrase and then they just twist the knife of [music] it, right? Like, I'm just a notch in your bed post, but you're just a line in a song. Drop a heart, break a name. I'd be reading those lyrics and I'd just finish reading a line and just go, "Oh my god."
+
+</details>
+
+>> 这让她开始聊起并思考她喜欢依赖的所有这些语言小技巧。我真的很倾向于在一句歌词里使用并置和两极对照。比如：“嘿，对于一个同时拥有一切又一无所有的女孩，你还能送她什么呢？”“我们的成长时期已然来临又已逝去。”
+
+<details><summary>Original English</summary>
+
+>> And that got her talking and thinking about all these little language tricks she likes to lean on. I really gravitate towards juxtiposition and polarity in a line, right? So, hey, what could you possibly get for the girl who has everything and nothing all at once? Our coming of age has come and gone.
+
+</details>
+
+>> 她还谈到了她给自己定的一些小规矩，比如她不喜欢一个词的结尾字母和下一个词的开头字母相同。
+
+<details><summary>Original English</summary>
+
+>> She talks about these little rules she has for herself, like she doesn't like one word to end on the same letter that the next word starts with.
+
+</details>
+
+>> 一个非常有趣的强迫症。比如在《Our Song》里，原本应该是“when you're on the phone and you talk real low”（当你在电话里压低声音说话时），但我觉得我不喜欢“real low”，所以就改成了“when you talk real slow”（当你说得很慢时）。
+
+<details><summary>Original English</summary>
+
+>> A really funny bugaboo. For example, in the song our song, it was supposed to be when you're on the phone and you talk real low, but I was like, I don't like [music] I don't like the real low. So, it turned into when you talk real slow. [music] [music]
+
+</details>
+
+>> Taylor 以她创作的桥段（bridge）而闻名。这里我要坦白，我觉得自己从来没有真正搞明白什么是桥段，但我知道你们聊了这个。
+
+<details><summary>Original English</summary>
+
+>> Taylor is famous for her bridges and songwriting. And here I'm just going to confess I don't think I've ever really understood what a bridge is, but I know you guys talked about it.
+
+</details>
+
+>> 我觉得理解桥段的一个简单方法是：它是歌曲接近尾声时一个独立的部分，你之前从来没听过它，而且它大概率不会再重复。我知道我必须和她聊聊桥段，因为 Taylor 一直刻意把流行歌曲结构中的这个部分发挥到极致。
+
+<details><summary>Original English</summary>
+
+>> I think an easy way to think about a bridge is that it's a standalone part of the song that comes near the end and you've never heard it before and it probably doesn't repeat. I knew I had to talk about bridges with her because Taylor has made a point to really make the most out of this part of pop songwriting structure.
+
+</details>
+
+我觉得桥段对我之所以重要，是因为它感觉就像我们在画一幅画，我们在布置一个场景。你可以在主歌里开始作画，在副歌里触及核心，但桥段可以是你往后退、退后20英尺，看清这整幅画原本应该是什么样子的时候。就像你看到了笔触，看到了色调，但桥段是让你退后一步，感受这件艺术品本想让你感受到的一切。这就是我对桥段的感觉。
+
+<details><summary>Original English</summary>
+
+I think the importance for me of a bridge, it just feels like we're painting a picture. We're setting a scene. You can start like painting the picture in the verse. You can get to the heart of it at the chorus, but then the bridge can be where you zoom back, you walk 20 ft back, and you see what this entire painting was supposed to be. like you've seen brush strokes, you've seen the color tones, but the bridge can be when you step back and you feel everything that that piece of art was supposed to make you feel. That's just how I feel about bridges.
+
+</details>
+
+>> 她还特别强调了她喜欢做的一种东西，她称之为“倾诉式桥段”（rant bridge）。
+
+<details><summary>Original English</summary>
+
+>> And she zeros in on something she likes to do that she calls the rant bridge.
+
+</details>
+
+>> 我们很喜欢这种倾诉式桥段，它基本上就像意识流，无休止地倾泻情感。“我醉倒在汽车后座。”
+
+<details><summary>Original English</summary>
+
+>> We love these rant bridges where it's basically like stream of consciousness, endless pouring out of emotion. I'm drunk in the back of the car. [music]
+
+</details>
+
+>> 闯入脑海的念头与隐喻、讨论、呐喊交织在一起。
+
+<details><summary>Original English</summary>
+
+>> Intrusive thoughts like like blended with metaphor, with discussion, with shouting. [music] [music]
+
+</details>
+
+>> 你希望这个倾诉式桥段能让人感受到整首歌试图建立起来的那种情感最浓烈的时刻。
+
+<details><summary>Original English</summary>
+
+>> Like, you want this rant bridge to feel the most intense of what that feeling is that you're trying to uh establish over the course of the song.
+
+</details>
+
+>> [音乐]
+
+<details><summary>Original English</summary>
+
+>> [music]
+
+</details>
+
+>> 太酷了。
+
+<details><summary>Original English</summary>
+
+>> It's cool. [singing]
+
+</details>
+
+>> 如果 你想知道的话，这次采访中我最喜欢的时刻，是 Taylor Swift 向你描述一整首歌是如何突然降临到她脑海里的。
+
+<details><summary>Original English</summary>
+
+>> My favorite moment in the interview, in case you wondered, is when Taylor Swift describes to you how an entire song just starts to come to her. [clears throat]
+
+</details>
+
+>> 这在词曲创作过程中一直让人觉得像是神迹。她就讲了一个最近的例子。
+
+<details><summary>Original English</summary>
+
+>> And that has always felt like the divine in the songwriting process. And she recounts a recent example of that.
+
+</details>
+
+>> 对，她讲的是《Elizabeth Taylor》这首歌。
+
+<details><summary>Original English</summary>
+
+>> Yeah. She's talking about the song Elizabeth Taylor.
+
+</details>
+
+>> [音乐]
+
+<details><summary>Original English</summary>
+
+>> [music]
+
+</details>
+
+>> Elizabethever.
+
+>> 她讲的是一个非常日常的瞬间，当时她正和男朋友——现在是未婚夫——Travis Kelce 一起度假。
+
+<details><summary>Original English</summary>
+
+>> She's talking about this really sort of mundane moment of being on vacation with her boyfriend, now fianceé, Travis Kelce.
+
+</details>
+
+>> 我滔滔不绝地向 Travis 解释我为什么这么喜欢 Elizabeth Taylor。她为艺人权益而战。她在很多方面都受到剥削。然而，
+
+<details><summary>Original English</summary>
+
+>> I go on and on and explaining to Travis like why I love Elizabeth Taylor so much. She fought for artist rights. She was exploited in so many ways. Yet,
+
+</details>
+
+>> 你完全可以想象 Travis 坐在驾驶座上之类的地方，心想“好吧，挺有意思的”，听着关于 Elizabeth Taylor 的一切。
+
+<details><summary>Original English</summary>
+
+>> you can just imagine Travis, you know, [laughter] in the driver's seat or whatever it is just sort of like, okay, interesting. you know, [laughter] learning all about Elizabeth Taylor.
+
+</details>
+
+>> 我还在说个不停，我说：“她的眼睛是紫罗兰色的。有人说是蓝色的，有人说是紫罗兰色的，我觉得是紫罗兰色的。”然后我们到了，我们回到家，他下了车，我脑海里就突然冒出一股挥之不去的旋律：“I'd cry my eyes violet, Elizabeth Taylor.”我就手忙脚乱地打开手机上的录音应用。
+
+<details><summary>Original English</summary>
+
+>> I'm just going on and on. I'm like, her eyes were violet. Some people said they were blue. Some people said they were violet. I think they were violet. And we arrive, we get home, he gets out of the car, and I'm just in my head, I'm like this intrusive melody of like I'd cry my eyes Violet Elizabeth Taylor. And I'm just like scrambling to open my my record like app on my phone. Taylor [music]
+
+</details>
+
+>> 对于一个一直在写歌的人来说，我觉得一段对话很容易就变成了艺术。
+
+<details><summary>Original English</summary>
+
+>> for somebody who is writing songs constantly. I think a conversation easily [music] becomes art.
+
+</details>
+
+>> 但那就是那种自发出现的时刻之一，它像一朵云一样飘到你面前，你所要做的就是抓住它，然后这首歌就由此诞生了。它仿佛凭空而来。Joe，最让我印象深刻的是，Taylor Swift 是如何看待自己作为一名词曲作者的声誉的。
+
+<details><summary>Original English</summary>
+
+>> But that's like one of those spontaneous places where it floats down like a cloud in front of you and all you have to do is grab it and the song transpires from there. It comes as if [music] from nowhere. I was struck, Joe, [music] by how Taylor Swift thinks about her own reputation
+
+</details>
+
+>> 作为一名词曲作者。
+
+<details><summary>Original English</summary>
+
+>> as a songwriter.
+
+</details>
+
+>> 她极其敏感，而且她亲口告诉了你这一点，对于“别人替她写歌”的说法极其敏感。
+
+<details><summary>Original English</summary>
+
+>> She's exceedingly sensitive. And she tells you this to the idea that other people have written her songs.
+
+</details>
+
+>> 完全如此。而且这是从她职业生涯很早就开始的事。Taylor 的第三张专辑《Speak Now》完全是她一个人写的，没有任何合作作者。
+
+<details><summary>Original English</summary>
+
+>> Totally. And that's something that started very early in her career. Taylor's third album, Speak Now, is one that she wrote entirely alone with no other coowriters.
+
+</details>
+
+>> 我写《Speak Now》的时候才18、19岁，当时我刚刚凭借《Fearless》这张专辑迎来了一个非常庞大的时刻，它赢得了格莱美年度专辑奖。那是第一次有人围绕着“我是否配得上在那里”展开巨大的争论。
+
+<details><summary>Original English</summary>
+
+>> When I wrote Speak Now, uh I was 18 and 19, and I was coming from this big massive moment that I had with uh an album called Fearless, and it had one album of the year at the Grammys. And it was this big, [gasps] it was the first time there was like this big debate over whether I deserved to be there. there. There are always going to be
+
+</details>
+
+>> 在她第二张专辑《Fearless》爆火之后，突然冒出一堆人说：“哈哈，真可爱。看这个会写歌的小女孩。”
+
+<details><summary>Original English</summary>
+
+>> After Fearless, her second album blew up. You had a bunch of people coming out of the woodwork saying like, "Haha, cute. Look at this little girl who's writing her songs."
+
+</details>
+
+>> 我当时就想：“如果我不做点什么来反击，这些讨论可能会走向一个非常糟糕的方向。我要证明，不，并不是我的合作作者完成了所有工作，是的，我就是我非常引以为傲的这整部作品的作者。”我觉得这是她整个职业生涯中不得不一再重申的事情——那就是不，她事实上就是她所创作的一切的首席建筑师和作者，即使她会与地球上一些最伟大的词曲作者合作。
+
+<details><summary>Original English</summary>
+
+>> I was like, "These discussions can lead to a really bad place if I don't do something to counteract them and to prove that no, it wasn't my coowwriters that did all this work and yes, I am the author of of this entire body of work that I was very proud of." And I think that's something she's had to return to over and over again throughout her career. This idea that no, no, she in fact is the chief architect and author of everything she makes, even if she works with some of the biggest songwriters on earth.
+
+</details>
+
+>> 我独自写过那么多歌，我也喜欢合作，我喜欢合作作者，但这并不是我必须依赖的东西。
+
+<details><summary>Original English</summary>
+
+>> I'd written so many songs alone and I love collaboration. I love coowriters, but it's not something that I needed. It's
+
+</details>
+
+>> 我一直很喜欢也敬佩Taylor的一点是，即使已经达到了如今的高度，你依然能感觉到她始终紧跟外界对她的讨论。如果你仔细听，就能在这段采访中听出她正在回应不同角度的批评。
+
+<details><summary>Original English</summary>
+
+>> one of the things I've always loved and respected about Taylor is that you can tell she is in tune with the conversation around her even as she's gotten to this level. And if you pay close attention, you can hear her in this interview responding to different lines of criticism.
+
+</details>
+
+我确实有点喜欢别人在某些事情上挑战我，因为我永远不想和那些害怕的创作者待在同一个房间里——害怕如果他们有更好的想法，却不能跟我争论，好像最终必须通过我的想法一样。那样我永远不会成长。
+
+<details><summary>Original English</summary>
+
+I do kind of like it when people challenge me on something because I never want to be in the room with creators who are afraid that if if they have a better idea like they can't they can't argue with me cuz it must be my idea that makes it through. I'm never going to grow that way.
+
+</details>
+
+当她说“在我合作的时候，房间里最好的想法会胜出”，也就是“我身边不是一群只会附和的人”，这同样是很多人说过的话：“哦，Taylor的歌在退步，因为她太有名了，房间里没人敢告诉她哪个想法不好。”所以她不仅把这些批评内化并在这样的场合回应，也会在音乐、歌曲以及创作方式里作出回应。
+
+<details><summary>Original English</summary>
+
+when she says something like when I am collaborating it's the best idea wins in the room aka I'm not surrounded by yesmen which is something again that a lot of people have said oh Taylor songs are slipping because she's so famous because no one in the room with her can tell her when she has a bad idea so she does this thing where she not only internalizes the criticism and responds to it in a forum like this but also responds to it in the music and in the songs and in the way she makes them.
+
+</details>
+
+>> 没错。我很高兴你提到了这一点。她非常坦率直白地谈到了批评这个概念，以及她认为在词曲创作中应该如何最好地利用它、不应该如何使用它，还有其中的平衡之道。
+
+<details><summary>Original English</summary>
+
+>> Right. I'm glad you brought this up. She talks with really bracing frankness about the concept of criticism and about how she thinks you're supposed to best use it in songwriting and how you're not supposed to use it and the balancing act of that.
+
+</details>
+
+>> 我觉得这可能是她在这场采访中最机智、最有智慧的部分。
+
+<details><summary>Original English</summary>
+
+>> I thought that was maybe her savviest and most wise section of this interview.
+
+</details>
+
+>> 是的，批评一直是我的巨大燃料。它是一个巨大的起点，就像一个创意写作提示之类的东西。
+
+<details><summary>Original English</summary>
+
+>> Yeah, criticism has been a huge fuel for me. It's been a huge jumping off point, like a creative writing prompt or something.
+
+</details>
+
+>> 她的意思基本上是，去沾一点，尝一口，然后把它用在你的艺术里，
+
+<details><summary>Original English</summary>
+
+>> She says basically like dip into it, get a taste of it, and then use it in your art
+
+</details>
+
+>> 当作燃料。
+
+<details><summary>Original English</summary>
+
+>> as fuel.
+
+</details>
+
+>> 我的职业生涯中有太多歌如果没有批评就不会存在。比如《Blank Space》，如果没有人说“看，这是她所有前男友的幻灯片”，这首歌就不会存在。
+
+<details><summary>Original English</summary>
+
+>> There are so many songs in my career that would not exist. Like Blank Space would not exist if I hadn't had people being like, "Here's a slideshow of all her boyfriends."
+
+</details>
+
+>> [音乐]
+
+<details><summary>Original English</summary>
+
+>> [music]
+
+</details>
+
+>> 有一长串的[音乐]
+
+<details><summary>Original English</summary>
+
+>> got a long list of [music]
+
+</details>
+
+>> 还有《Anti-Hero》，这首歌我至今仍然非常自豪，[音乐] [唱]
+
+<details><summary>Original English</summary>
+
+>> and then anti-hero is a song that I'm so proud of still like [music] [singing]
+
+</details>
+
+>> 如果我没有因为性格中别人看不顺眼的方方面面而受到批评，那首歌就不会存在。问题出在[音乐]问题出在
+
+<details><summary>Original English</summary>
+
+>> that song doesn't exist if I don't get criticized for [music] every aspect of my personality that people have a problem with. The problem is [music] the problem is he
+
+</details>
+
+>> 我和新艺人或新词曲作者坐下来聊的时候，我最喜欢问的是：“你为什么要看评论区？”你正在用太多没有真正焦点的批评淹没自己。但我觉得有一点点批评，你就得想，这也是其中的一部分。
+
+<details><summary>Original English</summary>
+
+>> my my favorite thing when I sit down with new artists or songwriters is I'm like why are you reading your comments? Like you're you're inundating yourself with too much criticism that doesn't really have a focus. But I think a little bit of it you got to just be like this is part of it.
+
+</details>
+
+>> [音乐]
+
+<details><summary>Original English</summary>
+
+>> [music]
+
+</details>
+
+>> 别让它让你停止写作，或者让你自我审查什么的。如果其中有一个你觉得有趣、值得回应的点，那这就是一份礼物，让你能写出点东西。[音乐]也许那天你本来什么都写不出来。
+
+<details><summary>Original English</summary>
+
+>> Don't make this make you stop writing or make you edit yourself or whatever. If it's an interesting point to [music] you to kind of respond to, then that's a that's a gift for you to be able to write something. [music] Maybe you wouldn't have written something that day.
+
+</details>
+
+>> 老天，千万别打开备忘录[音乐]发长文。去写进歌里，用它来做艺术。别去评论区回复喷子。
+
+<details><summary>Original English</summary>
+
+>> Don't like God, don't don't go to the like notes app [music] and post it. Like write about it. Write make art about this. Don't respond to like trolls in your comments.
+
+</details>
+
+>> 那不是我们想从你身上看到的东西。我们想要的是你的艺术。[音乐]
+
+<details><summary>Original English</summary>
+
+>> That's not That's not what we want from you. We want your art. [music]
+
+</details>
+
+>> 够大了。你永远只会是个……你为什么要这么刻薄。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Big enough. All [music] you're ever going to be is why you got to be so mean.
+
+</details>
+
+>> Joe，最后一个问题，甚至可能有点刁钻。你投票支持还是反对Billy Joel？[笑声]你这是把我架在火上烤啊。我投了反对票。为什么？[音乐]我觉得Billy Joel很俗套。我认为人们想在卡拉OK或酒吧里唱你的歌，这只是伟大词曲作者的要素之一。但我不确定他的作品目录[音乐]在经受更严格的审视时是否站得住脚。
+
+<details><summary>Original English</summary>
+
+>> Joe, a final question. Maybe even a curveball. Did you vote for or against Billy Joel? [laughter] Putting me on the spot. I voted against Billy Joel. Why? [music] I find Billy Joel to be schlocky. I think just because [music] people want to sing your songs at karaoke or a bar, that's one ingredient to a great songwriter. But I don't know that the catalog [music] itself stands up when you put a little more pressure on it.
+
+</details>
+
+>> 好吧，Joe，提前谢谢你帮我收下所有[音乐]谩骂邮件，Michael。[笑声]
+
+<details><summary>Original English</summary>
+
+>> Well, Joe, thanks for all [music] the hate mail, Michael, [laughter] in advance.
+
+</details>
+
+>> 谢谢你这场对话中的大部分内容。
+
+<details><summary>Original English</summary>
+
+>> Thank you for most of this conversation.
+
+</details>
+
+>> 也许不包括最后那一点。真的很感激。
+
+<details><summary>Original English</summary>
+
+>> Maybe not the very end. Really appreciate it.
+
+</details>
+
+>> 谢谢邀请我。
+
+<details><summary>Original English</summary>
+
+>> Thanks for having me.
+
+</details>
+
+### 对话Jody Rosen与Jay-Z
+
+>> 我们马上回来。Jody Rosen，欢迎来到《The Sunday Daily》。
+
+<details><summary>Original English</summary>
+
+>> We'll be right back. Jody Rosen, welcome to the Sunday Daily.
+
+</details>
+
+>> 谢谢，Michael。很高兴来到这里。
+
+<details><summary>Original English</summary>
+
+>> Thanks, Michael. Great to be here.
+
+</details>
+
+>> 我觉得你算是备受推崇的乐评人之一。
+
+<details><summary>Original English</summary>
+
+>> You're one of the esteemed critics, I would argue.
+
+</details>
+
+>> 过奖了。你深度参与了这个词曲创作专题项目。我们刚刚和Joe Coscarelli聊了他与[清嗓子]Taylor Swift的对话。所以你知道你现在接的是什么话题——那是一种词曲创作传统。但在这份榜单上，你关注的不是那种传统。
+
+<details><summary>Original English</summary>
+
+>> Shucks. Deeply involved in this songwriting project. And we just spoke to Joe Koscarelli about his conversation with [clears throat] Taylor Swift. So, you know where you're entering here. That's one kind of songwriting tradition. When it comes to this list, that wasn't the tradition you focused on.
+
+</details>
+
+>> 不是，我实际上写并采访了一些代表其他各种不同风格、语言、传统和氛围的词曲作者。
+
+<details><summary>Original English</summary>
+
+>> No, I actually wrote about had conversations with songwriters who represented a bunch of different other styles, idioms, traditions, vibes, if you will.
+
+</details>
+
+>> 嗯。那我们先从说唱、嘻哈开始吧，[吸气]你在那里关注的是谁？
+
+<details><summary>Original English</summary>
+
+>> Mhm. Well, let's start with rap with hip-hop and [gasps] who you focused on there.
+
+</details>
+
+>> 好的。我去了洛杉矶，采访了一位纽约人——可以说是纽约人的代表，至少是其中之一，那就是在布鲁克林土生土长的Jay-Z。
+
+<details><summary>Original English</summary>
+
+>> Yeah. So, I went out to Los Angeles and had a conversation with a New Yorker that is with with arguably the New Yorker, at least one of them, Jay-Z, who of course is Brooklyn born and bred.
+
+</details>
+
+>> 没错。现在，[音乐]接下来要说的这位，是21世纪堪称我们最伟大的纽约颂歌《Empire State of Mind》以及许多其他歌曲背后的词曲作者和说唱歌手。
+
+<details><summary>Original English</summary>
+
+>> Yeah. Yeah. Now, [music] right next thing is the writer, rapper behind arguably our great New York anthem of the 21st century, Empire State of Mind, among many other songs
+
+</details>
+
+>> 当然，除了Billy Joel的歌之外。是的，
+
+<details><summary>Original English</summary>
+
+>> beyond Billy Joles obviously. Yeah,
+
+</details>
+
+>> 有些人喜欢逃离。[音乐]
+
+<details><summary>Original English</summary>
+
+>> some folks like to get away. [music]
+
+</details>
+
+>> 是的，我倒觉得他更像是个桥隧另一端的吟游诗人。不过言归正传。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Yeah, I think of him as sort of a more of a bridge and tunnel bard. But moving on. [music]
+
+</details>
+
+>> Jay-Z当然在他的很多音乐里记录了自己的人生，他在布鲁克林那段艰难坎坷的成长经历。无论谁说[音乐]走歪路是轻松的出路，都不懂地下世界的运作机制。[音乐]
+
+<details><summary>Original English</summary>
+
+>> So Jay-Z of course chronicled his life. Um his kind of hard scrabble upbringing in Brooklyn in a lot of his music. Whoever [music] said illegal was the easy way out couldn't understand the mechanics and workings of the underworld. [music]
+
+</details>
+
+>> 他那极具神话色彩的旅程——从街头混混到知名说唱歌手，再到如今的商业大亨，没错[音乐]
+
+<details><summary>Original English</summary>
+
+>> His kind of mythic journey from street corner hustler to famous rapper to now mogul and yep [music]
+
+</details>
+
+>> 我花一百万买了件艺术品
+
+<details><summary>Original English</summary>
+
+>> I bought some art for 1 million
+
+</details>
+
+>> 亿万富翁。两年后那玩意儿[音乐]
+
+<details><summary>Original English</summary>
+
+>> billionaire. 2 years later that shion [music]
+
+</details>
+
+>> Jay-Z当然是讲故事的大师，同时也是传奇般的技术派。H是[音乐]
+
+<details><summary>Original English</summary>
+
+>> Jay-Z of course is a master storyteller but also kind of a legendary technician. H is the [music]
+
+</details>
+
+>> 在写押韵、寻找节奏点和流动感方面，他是个真正的天才。[音乐] [音乐]
+
+<details><summary>Original English</summary>
+
+>> just a um true genius when it comes to writing rhymes, finding rhythmic pockets and flows. [music] [music]
+
+</details>
+
+>> 他是有史以来[吸气]这一艺术形式最伟大的践行者之一。
+
+<details><summary>Original English</summary>
+
+>> Just one of the the great practitioners of of [gasps] his art form ever.
+
+</details>
+
+>> 关于他的词曲创作过程，他对你说的最有启发性的话是什么？和他聊歌曲对他来说是怎么开始的，真的非常迷人。
+
+<details><summary>Original English</summary>
+
+>> What was the most revealing thing he said to you about his songwriting process? It was really fascinating speaking to him about sort of how songs start for him.
+
+</details>
+
+>> 大多数时候我先想出[清嗓子]flow。你可能听过别人说他在录音室里像“雨人”一样，因为我在努力摸索节奏空隙，然后再把词填进去。
+
+<details><summary>Original English</summary>
+
+>> Most times I come up [clears throat] with the flow first. You may have heard like people like he does his Rainman in studio cuz I'm like I'm trying to work out the pockets and then I'll fill it with words.
+
+</details>
+
+>> Jay-Z最出名的就是来到录音室，听一段beat，然后在录音室里很快地对着那段beat写出词来。
+
+<details><summary>Original English</summary>
+
+>> Jay-Z is is famous for hearing coming to the studio hearing a beat and kind of writing very quickly in the studio to that beat.
+
+</details>
+
+>> 这就是我手里有的食材。我要做这种菜，手头只有这些东西，就这样。你把一只手绑在背后，这是一个挑战，但作为一个创作者，这是你乐在其中且渴望的挑战。
+
+<details><summary>Original English</summary>
+
+>> These are the ingredients I got to work with. I'm making this type of meal and I have these sort of things and like that's it. You take one of your arms and you tie it behind your back. That's a that's a a challenge, but it's a challenge as a writer that you you you relish and you want.
+
+</details>
+
+>> 所以如果你听他早期一首很棒的歌，比如《Dead Presidents II》。“谁敢打赌[音乐]我们永远不会碰那些堆起来的险恶钞票”
+
+<details><summary>Original English</summary>
+
+>> So if you listen to like a great early song of his like dead presidents too. Who want to bet [music] that we don't touch stacked forever treacherous
+
+</details>
+
+>> 你在里面听到的是极其复杂的押韵诗行，[音乐]带着双关语、三关语、谐音梗和文字游戏等等。[音乐]“他们恨不得杀了我，让我的血流满街头，更别说枪火了”[音乐]
+
+<details><summary>Original English</summary>
+
+>> what you hear there is intricately rhymes lines [music] with double entandras triple entandras puns word play all that [music] would love to kill me of my blood into the street let alone the heat [music]
+
+</details>
+
+>> 对我来说，那才是我真正大放异彩的地方——当我面临挑战，要去让一个词包含更多层意思，三关语、四关语。那时候我觉得自己处于最佳状态。
+
+<details><summary>Original English</summary>
+
+>> for me that's where I really thrive like when I'm challenged to like do a thing to make a word mean more triple handra, quadruple hontandra. That's when I I feel like I'm at my best.
+
+</details>
+
+### 纳什维尔的幕后词曲作者
+
+>> 所以Jay-Z必须上这份榜单，因为他就是这一伟大艺术形式的大师级践行者，也许还没有足够多的人意识到这正是词曲创作本身的核心。现在，从Jay-Z开始，你又转向了一种在我看来有点不为人知、在某种程度上甚至处于幕后的词曲创作传统，那就是田纳西州的一群创作者。是的。我写了我们榜单上可能最不为人知的三位入选者，因为他们大多在幕后工作。也不是完全在幕后，因为三人之一的Brandy Clark本身就是一位备受推崇的创作型歌手，
+
+<details><summary>Original English</summary>
+
+>> So Jay-Z had to be on this list because he is just a master practitioner of this of this great art form which maybe not enough people recognize as central to songwriting itself. Now from Jay-Z, you then veered into a kind of songwriting tradition that in in my mind is kind of unheralded and to a certain degree unseen and that is a group of writers in Tennessee. Yeah. So I wrote about the three honores on our list who are probably the least well-known because they operate mostly behind the scenes. It's not entirely behind the scenes because one of our three, Brandy Clark, is herself a hallowed singer songwriter,
+
+</details>
+
+>> 但她做了大量幕后工作，出身于人们统称为“Music Row”的传统——那当然是指纳什维尔那排[吸气]音乐出版公司办公室，几十年、几代人以来一直是乡村音乐产业和词曲创作传统的中心。我们选择表彰的这个小团体里的另外两个人，是一位名叫Shane McAnally的词曲作者和一位叫Josh Osborne的人。在过去十五年里，他们三个人加起来写了几十首热门金曲。他们代表的是一种把词曲创作当成朝九晚五工作的创作者传统。他们聚在一起，进行所谓的“合写”（co-write），每次小会议持续几个小时，通常从上午11点开始，然后他们来回碰撞想法、和弦走向、旋律，一周下来往往能产出很多歌。
+
+<details><summary>Original English</summary>
+
+>> but she does a lot of work behind the scenes coming out of the tradition that is referred to by the catch all music row, which of course refers to the kind of row of [gasps] song publishing offices in Nashville that has been the epicenter of the country music business and songwriting tradition for decades, generations. The [gasps] other two people who are in this little collective that we chose to recognize is a songwriter named Shane Mali and a guy named Josh Osborne. Collectively between them, they have written dozens and dozens of hits over the past decade and a half. But they represent this tradition of writers who approach songwriting as a nineto-ive job. They get together, have what they call co-writes, little sessions that last for a couple hours. Usually it starts at 11:00 in the morning and then they pingpong ideas, chord changes, melodies back and forth and they tend to produce a lot of songs like many songs over the course of a week.
+
+</details>
+
+>> 而且通常来说，唱片上印的不是这些词曲作者的名字。他们会把歌推销给明星、表演艺人。这与那种像拜伦式的浪漫主义者一样掏心掏肺的创作型歌手是不同的生产模式。这些人想的是写出热单、把歌卖出去。这个三人词曲作者组合创作过哪些热门歌曲呢？
+
+<details><summary>Original English</summary>
+
+>> And of course these writers aren't the ones generally speaking whose names go on the record. You know, they kind of shop their songs to stars to performing artists. It's a different mode of production than, you know, okay, the singer songwriter who's pouring out his or her heart, you know, in a kind of like byonic romantic mode. These people are trying to write hits and trying to place songs. What are some of the hits that this collective of three songwriters have made?
+
+</details>
+
+>> 是的，这个组合之所以值得注意，是因为虽然他们出自Music Row传统，但我想说，他们也是传统的颠覆者。也就是说，他们进来之后做了一点创新。
+
+<details><summary>Original English</summary>
+
+>> Yeah. So, this group are notable because while they operate out of this music road tradition, they're also kind of, I would say, subverters of tradition. That is, they came in and kind of innovated a little bit.
+
+</details>
+
+>> [吸气]
+
+<details><summary>Original English</summary>
+
+>> [gasps]
+
+</details>
+
+>> 他们和纳什维尔一些更前卫的明星合作，比如Kacey[音乐]Musgraves[音乐]“婚姻里，你是个糟糕的人”。
+
+<details><summary>Original English</summary>
+
+>> They kind of teamed up with some of the more progressive stars down in Nashville. So artists like Casey [music] Musgraves [music] from marriage, you're a horrible person.
+
+</details>
+
+>> 她唱过抽大麻，唱过做自己，无论你的性取向是什么。
+
+<details><summary>Original English</summary>
+
+>> She's sung about smoking weed, about being who you are, no matter what your sexual preference is.
+
+</details>
+
+>> 跟着你的箭走。
+
+<details><summary>Original English</summary>
+
+>> Follow your arrow.
+
+</details>
+
+>> 笔直的箭变得太直了，拉起来
+
+<details><summary>Original English</summary>
+
+>> Straight arrow gets a little too straight. Pull up the
+
+</details>
+
+>> 那是Brandy Clark和Shane McAnally写的歌。
+
+<details><summary>Original English</summary>
+
+>> That was a song that was written by Brandy Clark and Shane Maui.
+
+</details>
+
+>> 妈妈迷上了[音乐与演唱]玛丽。
+
+<details><summary>Original English</summary>
+
+>> Mama's hooked [music and singing] on Mary.
+
+</details>
+
+>> Kacey Musgraves的另一首很棒的歌，我记得是她的出道单曲《Merry Go 'Round》，由Josh Osborne、Kacey[音乐]Musgraves和Shane McAnally共同创作。那首歌冷峻地审视了小镇生活，我想是在Kacey来自的东德克萨斯州。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Another great Casey Musgrave song kind of her debut single I believe song called Mary Goround which was written by Josh Osborne Casey [music] Musgraves and Shane Mali. And that song is a kind of gritty look at small town life in I believe East Texas where Casey is from. [music]
+
+</details>
+
+>> 它以一种毫不掩饰的方式直视通奸、毫无出路的人生，这[音乐]非常令人惊讶。“你有一颗冰冷的心和冰冷的真相。”
+
+<details><summary>Original English</summary>
+
+>> It looks at things like adultery, dead end lives in a uh unvarnished way that [music] was very surprising. You've got a cold heart and cold truth.
+
+</details>
+
+>> Shane McAnally和Josh Osborne还和Sam Hunt写了很多歌，他是如今当地的大明星，也是另一位创新者。他真的把R&B[音乐]的音效和气质带进了乡村音乐。
+
+<details><summary>Original English</summary>
+
+>> Shane Minnell and Josh Osourne have written a lot of songs with Sam Hunt who's a big star down there these days and who is another kind of innovator. He really has brought an R&D [music] sound and sensibility to country music.
+
+</details>
+
+>> 酒保看着我，好像在说“伙计，买单吧，我们要打烊了”。[音乐]我付了账，转过身。那聊聊你和他们的对话吧，你了解到这三个人——我知道他们有时以不同组合出现，三人或两人——是怎么工作的？
+
+<details><summary>Original English</summary>
+
+>> Boxer looked at me like pony up man we're closing down. [music] I paid the tab I turned around. Well, talk about your conversation with them and what you learned about how this trio, and I know it's sometimes in different formations, three or just two, how they do this work.
+
+</details>
+
+>> 好的。我去了那里，在一个叫Bluebird Cafe的地方采访了他们，那是词曲作者的传奇聚集地。他们谈了很多关于自己如何一直在不停地写歌，以及[吸气]这甚至如何影响他们的日常生活。
+
+<details><summary>Original English</summary>
+
+>> Yeah. So, I went down there and interviewed them in a place called the Bluebird Cafe, which is a legendary songwriters hangout. They spoke a lot about how they're kind of constantly writing and [gasps] how that even impacts their everyday life.
+
+</details>
+
+>> 电影《Walk Hard》里有一场很棒的戏，[笑声]Dewey Cox和他妻子大吵一架，他说：
+
+<details><summary>Original English</summary>
+
+>> There's this great scene in in the movie uh Block Hart. [laughter] where Dewey Cox, his wife, and and he are having this big fight and he says,
+
+</details>
+
+>> “行，好吧，没关系。我明白了。你是无辜的，我有罪。罪名成立。”
+
+<details><summary>Original English</summary>
+
+>> "Okay, all right, that's fine. I get it. You're innocent and I'm guilty. Guilty as charged.
+
+</details>
+
+>> “我有罪。”
+
+<details><summary>Original English</summary>
+
+>> I'm guilty as charged.
+
+</details>
+
+>> “罪名成立。”
+
+<details><summary>Original English</summary>
+
+>> Guilty as charged.
+
+</details>
+
+>> “你现在敢给我写首歌试试，Dewey？”
+
+<details><summary>Original English</summary>
+
+>> Don't you dare write A SONG RIGHT NOW, DO WE?"
+
+</details>
+
+>> 我丈夫的感觉就一模一样，因为他正说着话，我就眼神放空了，然后他就会说：“你是不是在写歌？[笑声]这可是我们的生活。”但事情就是这么[吸气]发生的。准确得吓人。
+
+<details><summary>Original English</summary>
+
+>> AND THAT'S exactly how my husband feels because he'll be talking and I'll glaze over and he'll be like, "Are you writing a song? [laughter] This is our life." But that's how how [gasps] it happens. It's scary how accurate that is.
+
+</details>
+
+>> 他们谈到的另一点是，他们彼此之间就像是一个互助小组。
+
+<details><summary>Original English</summary>
+
+>> Another thing they said about their dynamic is how they kind of function as a as a support group for one another.
+
+</details>
+
+>> 现在就像是
+
+<details><summary>Original English</summary>
+
+>> Um now it's like
+
+</details>
+
+>> Osborne和McAnally谈到了和Sam Hunt合作他最早的歌曲之一的过程，那首很棒的歌叫《Take Your Time》。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Osborne and Mini were talking about the process of working with Sam Hunt on one of his very first songs, a great song called Take Your Time. [music]
+
+</details>
+
+>> 我不知道你是不是在看我。你大概一直都那样笑吧。我不想打扰你。
+
+<details><summary>Original English</summary>
+
+>> I don't know if you were looking at me or not. You probably smile like that all the time. I don't mean to bother.
+
+</details>
+
+>> Sam和我约好和一位功成名就的资深词曲作者一起合写，他写过一些热门歌曲。我们都很敬畏他，很佩服他，能和他待在同一个房间里非常兴奋。
+
+<details><summary>Original English</summary>
+
+>> Sam and I had a co-write set up with an established older writer that had had some hits. We were both very much in awe of this person. admired this person, really excited to be in the room with them.
+
+</details>
+
+>> Sam Hunt把那个想法带进了创作会，当时那位资深作者也在场。
+
+<details><summary>Original English</summary>
+
+>> Sam Hunt brought that idea into a session and there was an older writer there.
+
+</details>
+
+>> Sam说：“我有个写歌的想法。我觉得在这个年代，如果有一首歌，主歌部分我简直就是在直接跟那个女孩说话，会很有意思。”
+
+<details><summary>Original English</summary>
+
+>> Sam said, "I have this idea for a song. I think it would be really interesting in this day and age if you had a song where in the verses I was literally talking to the girl."
+
+</details>
+
+>> 结果这个想法彻底冷场了，
+
+<details><summary>Original English</summary>
+
+>> And that idea landed with a thud
+
+</details>
+
+>> 那位资深作者开始大笑，
+
+<details><summary>Original English</summary>
+
+>> and the older writer started laughing
+
+</details>
+
+>> 他说：“Sam，我觉得没人会想在电台里听到那种东西。”然后他走出房间去倒咖啡了。但Osborne和Mali知道那是个绝妙的想法。
+
+<details><summary>Original English</summary>
+
+>> and he said, "I don't think anybody's going to want to hear that on the radio, Sam." And he left the room to get some coffee. But Osborne and Mali knew that it was a great idea.
+
+</details>
+
+>> 他一走出房间，我就立刻说：“别把这事告诉别人。我们要放给Shane听，因为我知道Shane会懂的。”
+
+<details><summary>Original English</summary>
+
+>> The second he walked out of the room, I said, "Don't tell that to anybody else. We're gonna play that for Shane because I knew Shane would get it."
+
+</details>
+
+>> 他笑到了最后。
+
+<details><summary>Original English</summary>
+
+>> He got the last laugh.
+
+</details>
+
+>> 他确实笑到了最后。不过，
+
+<details><summary>Original English</summary>
+
+>> He did get the last laugh. But, you know,
+
+</details>
+
+>> 那改变了他的职业生涯。
+
+<details><summary>Original English</summary>
+
+>> changed his career.
+
+</details>
+
+>> 我觉得这真的很有意思，因为这些人再次说明，他们想的是写出热门金曲。这和我们通常与那种更像独行创作者的创作型歌手联系在一起的坦白式传统不同。
+
+<details><summary>Original English</summary>
+
+>> And I think it's it's really interesting because, you know, these guys are again, they're trying to write hits. It is different than, you know, the kind of confessional tradition that we associate with singer songwriters who operate more as, you know, kind of lone
+
+</details>
+
+### Nile Rodgers与迪斯科金曲
+
+>> 最后，Jody，你花时间采访了这份30人榜单上的一位词曲作者，他的作品在我看来仿佛属于我们所有人。尤其是他写的那些舞曲颂歌，已经深深融入了我们的生活，以至于我们——这里我是说我自己——都忘了去问到底是谁写的。是的，我采访了Nile Rodgers，70年代末80年代初伟大的迪斯科乐队Chic的联合创始人兼乐队领队。[音乐]他是一位传奇吉他手。当你听到他的吉他声——如果[音乐]你一时想不起Nile Rodgers的吉他听起来是什么样，相信我，你肯定听过。就比如去听听那首《Good Times》。[音乐]
+
+<details><summary>Original English</summary>
+
+>> um creators. Finally, Jody, you spent time with a songwriter on this list of 30 whose creations, in my mind, feel like they kind of belong to all of us. somebody who wrote dance anthems in particular that are so ingrained in our lives that we and here I mean me forgot to ask who actually wrote them. Yeah. I spoke to Nile Rogers who is co-founder band leader of Chic the great 70s early 80s disco band. [music] He is a legendary guitarist. when you hear his guitar sound. If [music] you don't off the top of your head know what Nile Rogers guitar sound sounds like, trust me, you know it. Just listen to, for instance, the song Good Times. [music]
+
+</details>
+
+>> 这就是好时光。[音乐]
+
+<details><summary>Original English</summary>
+
+>> These are the good times. [music]
+
+</details>
+
+>> 抛在身后。
+
+<details><summary>Original English</summary>
+
+>> Behind.
+
+</details>
+
+>> 他写过这样的歌：
+
+<details><summary>Original English</summary>
+
+>> He's written songs like
+
+</details>
+
+>> Diana Ross的《I'm Coming Out》，还有《We Are Family》。
+
+<details><summary>Original English</summary>
+
+>> I'm coming out, the Diana Ross song. We are family.
+
+</details>
+
+>> 《We Are Family》、《He's the Greatest Dancer》，都是Sister Sledge的歌。
+
+<details><summary>Original English</summary>
+
+>> We are family. He's the greatest dancer. Sister Sledge songs.
+
+</details>
+
+>> 《Le Freak》，“freak out”。嗯。原谅我。[音乐]这些歌我喜欢的地方在于，它们听起来像是非常精密的录音室环境里打磨出来的光鲜产物，但同时也听起来像是从石头底下捡出来的歌，
+
+<details><summary>Original English</summary>
+
+>> Leak. Uh, freak out. Mhm. Forgive me. [music] These songs are what I love about them, you know, they sound like glossy products of a very sophisticated recording studio environment, but they also sound like songs that were found under a rock
+
+</details>
+
+>> 因为它们听起来像是永远都在那里，也应该永远都在那里。
+
+<details><summary>Original English</summary>
+
+>> because they sound like they have always been and should always have been.
+
+</details>
+
+>> 是的，它们像是塔木德经卷一样，好像一直都在那儿。
+
+<details><summary>Original English</summary>
+
+>> Yeah. They're they're tall mudc. They like they've always been there.
+
+</details>
+
+>> 但当然，它们并非一直都在那儿。它们诞生于一个非常特定的文化和历史时刻。这就是和Nile Rodgers聊天最棒的地方。
+
+<details><summary>Original English</summary>
+
+>> But of course, they haven't always been there. They came out of a very particular moment, cultural and historical moment. And that's what's so great about talking to Nile Rogers.
+
+</details>
+
+>> 我去了一家叫GG Barnum Room的俱乐部。他讲到了自己是怎么写出那首伟大的《I'm Coming Out》的。
+
+<details><summary>Original English</summary>
+
+>> I went to this club called the GG Barnum Room. He talks about, for instance, writing the great song I'm coming out.
+
+</details>
+
+>> 那天晚上不仅有很多跨性别者，不知怎么的，我猜他们还在办类似Diana Ross模仿秀的主题夜。所以我当时站在
+
+<details><summary>Original English</summary>
+
+>> And that particular night was not just um a heavy trans night, but for some reason, I guess they were having a Diana Ross lookalike kind of night. So, I was standing
+
+</details>
+
+>> 在市中心的一家俱乐部，在洗手间的小便池前。
+
+<details><summary>Original English</summary>
+
+>> was at a club uh downtown uh in the bathroom at a urinal.
+
+</details>
+
+>> 我正好往左看，看到六七排“Diana Ross”。往右看，又看到六七排“Diana Ross”，我
+
+<details><summary>Original English</summary>
+
+>> I just happened to look to my left and see like six or seven deep Diana Rosses. And I look to my right and I see six or seven deep Diana Rosses and I
+
+</details>
+
+>> 然后就像一道闪电一样，灵感击中了他。
+
+<details><summary>Original English</summary>
+
+>> and sort of like a lightning bolt. It hit him.
+
+</details>
+
+>> 我跑出去给Bernard打了个电话。因为那时候还是投币电话的时代，我们还没有手机。
+
+<details><summary>Original English</summary>
+
+>> I ran outside to and I called Bernard up. Um because you know it was the days of pay phones. We didn't have cell phones yet.
+
+</details>
+
+>> 他打给了他的合写搭档、Chic的联合创始人、伟大的贝斯手Bernard Edwards。
+
+<details><summary>Original English</summary>
+
+>> He called his co-writer, co-founder of Chic and partner, the great basist Bernard Edwards.
+
+</details>
+
+>> 我说：“醒醒，醒醒，把这个写下来。”他说：“什么？”我说：“写下I'm coming out。”他说：“什么？”我说：“对，I'm coming out，因为我知道我会喝醉然后忘掉。”
+
+<details><summary>Original English</summary>
+
+>> I said, "Wake up. Wake up. Write this down." He says, "What?" I says, "Write down I'm coming out." He says, "What?" I says, "Right, I'm coming out because I know I'm going to get drunk and forget."
+
+</details>
+
+>> 那一刻击中他的，既是艺术灵感的迸发，也是商业上的[吸气]灵光一现。[笑声]
+
+<details><summary>Original English</summary>
+
+>> Now, what struck him at that moment was it was both a bolt of inspiration, artistic inspiration, and a [gasps] commercial. [laughter] Lightning flash.
+
+</details>
+
+>> 我跟你说，如果我们做了这首歌，光是同性恋群体就会买上一百万张唱片，只为了听Diana Ross唱“I'm coming out”。[音乐]
+
+<details><summary>Original English</summary>
+
+>> I'm telling you, if we do this, the gay community alone will buy a million records to have Diana Ross go, "I'm coming out. [music]
+
+</details>
+
+>> 我要出柜了。我想让全世界知道，一定要展现出来。[音乐]我要出柜了，我想让全世界……
+
+<details><summary>Original English</summary>
+
+>> I'm coming out. I want the world to know. Got to let it show. [music] I'm coming up. I want the world.
+
+</details>
+
+### 美国流行音乐的大传统
+
+>> Jody，你有幸——或者我猜你背负着这个重担——为这份“30位最伟大在世美国词曲作者”榜单做最后总结。当你看着这份榜单，从Taylor到Jay-Z再到Nile的所有名字，当然也承认任何榜单的诞生都不可避免地存在不完美，你从这个项目中提炼出了什么智慧？这显然是一份代表了各种流派、传统和时代的榜单。
+
+<details><summary>Original English</summary>
+
+>> Jody, you have the distinction or I guess you [music] have the burden of being the last word on this list of the 30 best living American songwriters. So when you look at this list, all the names on it from Taylor to Jay-Z to Nile and recognizing of course how imperfect the creation of any list inevitably is, what wisdom do you extract from the project? It's obviously a list that represents all kinds of genres, traditions, eras.
+
+</details>
+
+>> 无意双关。
+
+<details><summary>Original English</summary>
+
+>> No pun intended.
+
+</details>
+
+>> 哦，是的。但我听到的是一种宏大的传统，它把我们一直拉回历史的迷雾之中。[吸气]美国流行歌曲有很多脉络，很多支流。你可以一路追溯到西非，沿着被奴役的西非人带到这个国家的格里奥（griot）传统，经过田间号子、灵歌、布鲁斯，一直到爵士乐，这些伟大的非裔美国音乐传统。你也可以看到来自不列颠群岛的音乐，它融入了阿巴拉契亚民歌和乡村音乐。
+
+<details><summary>Original English</summary>
+
+>> Oh yeah. But what I hear is a kind of grand tradition that pulls us way back through the mists of history. [gasps] American popular song has lots of strains, lots of streams. So you can go all the way back to West Africa and follow the kind of go tradition that West African enslaved people brought to this country through field hollers, spirituals, the blues, up through jazz, the great traditions of African-American music. You can look at the music that came from the British Isles and found its way into Appalachian folk song and country music.
+
+</details>
+
+>> 你可以看到东欧和西欧移民带来的音乐，
+
+<details><summary>Original English</summary>
+
+>> You can look at the music that Eastern European and Western European immigrants,
+
+</details>
+
+>> 很多爱尔兰人和犹太人把它带到了这里，带到了纽约市。所有这些不同的脉络都汇入了我们榜单上每个人的音乐之中。[音乐]已经太晚了。
+
+<details><summary>Original English</summary>
+
+>> lots of Irish people and Jews brought to New right here to New York City. All these different strains fed into the music of the individuals on our list. [music] And it's too late.
+
+</details>
+
+>> 所以当你听像Carole King这样的Brill Building词曲作者，[音乐]
+
+<details><summary>Original English</summary>
+
+>> So when you listen to a Brill Building songwriter like Carol King [music]
+
+</details>
+
+>> 甚至是Paul Simon——他年轻时就是在
+
+<details><summary>Original English</summary>
+
+>> or even Paul Simon who began his career as a very young man
+
+</details>
+
+>> Brill Building开启职业生涯的——
+
+<details><summary>Original English</summary>
+
+>> in the Brill Building,
+
+</details>
+
+>> 你[吸气]听到的东西都源自那个“丁潘巷”（Tin Pan Alley）传统。
+
+<details><summary>Original English</summary>
+
+>> you're [gasps] hearing stuff that came out of that Tinpan Alley tradition.
+
+</details>
+
+>> 疯狂。
+
+<details><summary>Original English</summary>
+
+>> Crazy.
+
+</details>
+
+>> 这份榜单上的每个人都是如此。无论你在听Willie Nelson唱《Crazy》，还是在听Stephin Merritt，[音乐]
+
+<details><summary>Original English</summary>
+
+>> It's the same for everyone on this list. Whether you're listening to Willie Nelson sing crazy or whether you're listening to Steven Merritt [music]
+
+</details>
+
+>> 那种古怪的独立音乐词曲作者，用各种调皮的方式翻新了丁潘巷传统；[音乐]
+
+<details><summary>Original English</summary>
+
+>> the kind of quirky indie songwriter who updates Tin Pan Alley in all kinds of mischievous ways [music]
+
+</details>
+
+>> 当你听Smokey Robinson的时候
+
+<details><summary>Original English</summary>
+
+>> when you're listening to Smokey Robinson down it reverse
+
+</details>
+
+>> [音乐]
+
+<details><summary>Original English</summary>
+
+>> [music]
+
+</details>
+
+>> 或者像Missy Elliott那样，她的音乐听起来像是来自外太空；[音乐]
+
+<details><summary>Original English</summary>
+
+>> or someone like Missy Elliot whose music sounds like it's from outer space [music]
+
+</details>
+
+>> 或者是Stevie Wonder。
+
+<details><summary>Original English</summary>
+
+>> or Stevie Wonder.
+
+</details>
+
+>> 所以我听到的也许不是单一的传统，而是一个宏大的传统，一个大传统，它把所有这些不同的脉络融合在一起，代表了一种群体智慧，一种可以被称为美国音乐的东西——一种“合众为一”（e pluribus [音乐] unum）的歌曲之道。
+
+<details><summary>Original English</summary>
+
+>> So what I hear is maybe not a single tradition but maybe a grand tradition, one big tradition that brings together all these different strains but represents a kind of hive mind, a kind of something that that can be called American music. you know an e- plurabus [music] unum way of song.
+
+</details>
+
+>> 好的，非常感谢。感激不尽。谢谢你，Michael。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Well, thank you so much. Appreciate it. Thank you, Michael. [music]
+
+</details>
+
+>> 今天的节目由Luke Vanderplug和Alex Baron制作，[音乐]Wendy Door编辑，制作经理是Franny Carto，工程制作由Sophia Lanman负责。[音乐]包含Diane Wong的原创音乐。如果你想观看我们今天聊到的一些艺人的加长版视频采访，包括Taylor Swift、[音乐]Jay-Z、纳什维尔三人组和Nile Rodgers，请访问nyTimes.com/30greatest。[音乐]地址是nytimes.com/30greatest。今天的[音乐]《The Daily》就到这里。我是Michael Barbaro。明天见。[音乐]
+
+<details><summary>Original English</summary>
+
+>> Today's episode was produced [music] by Luke Vanderplug and Alex Baron. It was edited by Wendy Door. Our production manager is Franny Carto. This episode was engineered by Sophia Lanman. [music] Contains original music by Diane Wong. If you want to watch extended video interviews of some of the artists we talked about today, including Taylor Swift, [music] Jay-Z, the Nashville 3, and Nile Rogers. Visit ny Times.com/30greatest. [music] That's ny times.com/30greatest. That's it for [music] the daily. I'm Michael Bubaro. See you tomorrow. [music]
+
+</details>
