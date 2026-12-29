@@ -6,129 +6,801 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=Ru99FGJ_yuE
 speaker: The Pragmatic Engineer
 tags:
-  - ai-agent
+  - ai-agents
   - software-engineering
-  - code-generation
-  - developer-tools
+  - industry-trends
+  - code-review
   - engineering-leadership
-title: 2026年软件工程现状：AI时代的范式转移、系统崩溃与技术领导力重塑
-summary: Gergely Orosz深入探讨了2026年软件工程的根本变革：手工编码与传统IDE加速消亡，并行AI Agent工作流与代码工厂成为标配。在大规模代码生成爆发的同时，代码审查名存实亡、系统质量恶化与CPU算力短缺等危机全面爆发，迫使技术领导者从人员管理转向架构智慧与Agent基础设施建设。
+title: 'Gergely: AI 重塑软件工程：行业剧变、崩溃与未来应对'
+summary: Pragmatic Engineer 作者 Gergely 分享走访 OpenAI、Anthropic 等大厂后的观察。AI 已深度融入代码生成、迁移及工单创建，IDE 角色淡化，团队规模缩小。同时，代码审查失效、基础设施容量短缺及工程领导者流失成为行业痛点。未来云端 Agent 和内部 AI 基础设施将成为主流，工程师需保持动手能力和领域知识以应对变革。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Gergely
+  - Boris Cherny
+  - Dimas Zatshev
+  - Peter Mattis
+  - Solomon Chaturi
+  - Caitlin Les
+  - Jarred Sumner
+  - Matt Pocock
+  - Charity Majors
+  - Titus Winters
 companies_orgs:
   - OpenAI
   - Anthropic
+  - Ramp
+  - Linear
+  - Uber
+  - Cursor
+  - JetBrains
   - GitHub
+  - Airbnb
+  - Asana
 products_models:
-  - Codex
+  - Opus 4.5
+  - GPT-5.2
   - Claude Code
-media_books: []
+  - Codex
+  - Windsurf
+  - Air
+  - Bun
+  - Enzyme
+  - React Testing Library
+  - JUnit
+media_books:
+  - Pragmatic Engineer
+  - 程序员修炼之道
+  - 软件设计哲学
+  - Google 软件工程
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 编码范式转移：手工代码终结与多智能体并行革命
+<!-- chunk 1/2 -->
 
-软件工程的生产关系正在经历不可逆的底层重构。在走访了**OpenAI**、**Anthropic**、**Perplexity**、**Ramp**以及**Uber**和**Linear**等多家头部科技企业与初创公司后，一个明确的共识已经浮现：纯手工编写代码正在迅速成为极少数人的边缘习惯。自**Opus 4.5**与**GPT-5.2**等新一代大语言模型问世以来，AI在代码编写上的能力跨越了临界点，绝大多数追踪研发效能指标的初创公司中，AI辅助或完全由AI生成的代码占比已逼近100%。更为深刻的改变在于交互范式的跃迁——单一上下文的代码补全已被**多智能体协作**（Multi-Agent Workflows: 由多个自主AI Agent分工并行执行任务的开发模式）全面取代。
+早上好，我是 Gergely，感谢你的介绍。我现在大部分时间都在写 Pragmatic Engineer，主持播客，内容主要是从内部视角聊软件工程和大厂。今天，我想带大家踏上一段旅程，分享一些故事和信息，这些内容来自 AI Lab、大厂和初创公司内部，平时可能不太容易看到。过去几个月，我走访了 OpenAI、Anthropic、Cursor 和 Ramp 的总部。我也和 Uber、Linear 以及其他初创公司的人进行了深入交流。这里有一些我拍的照片，特别是 Ramp 和那位办公室里的小哥。
 
-传统的单屏、单键盘、单线程开发逻辑已无法适应当下的生产力需求。正如Anthropic工程师Boris Cherny在日常工作中同时维持5个终端终端窗口运行**Claude Code**、外加5到10个网页端Claude会话一样，工程师的心智负荷已完全转向调度5至10个并行运行的Agent会话。CockroachDB联合创始人兼CEO Peter Mattis（曾主导构建Gmail底层存储系统与Google多项核心数据基础设施）同样验证了这种工作流的普及：经验丰富的高级工程师正在系统性地转型为并发任务的指挥者。这种由单点交互向并发Agent会话的转移，构成了本轮软件工程生产力革命的第一道分水岭。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-おはよう。私ゲルゲリーさん、ありがとうございます表現。今私は主に文章を書きます。実用的エンジニアとして、私はリーダーを務めています。開発に関するポッドキャストソフトウェアと大規模技術的な社内から会社を改革し、今日は私はあなたを招待するために旅行。お見せしますいくつかの物語と情報、それほど簡単ではないかもしれないAIで利用可能研究所、稼働中-フォルダとスタートアップ。ここ数ヶ月私が訪れた月OpenAI本社、人間原理、困惑、そして傾斜。私また、たくさん人々と話したUber、Linearなどスタートアップ企業。いくつか例を挙げます場所の写真、私がいた場所、特にオフィス付きのスロープ従業員。今日は私は伝えるためにそれは変わった変更なし侵入した業界とさらに待つ。まず、変更され、大きく変わった多くの。まず、誰ももう書かないコードを手動で記述して、数人を除いてあなたですが、一般的にはますます稀になりつつある現象。もちろん、私たち全員まだ編集中の部分手動でコードを書くが、私たちがどれだけ私たちは以下の助けを借りて執筆していますAIとなり、どうやら1月のことらしい。私たちは皆、冬の後の1月休暇と見た、これらのモデルは、Opus4.5とGPTから始まる5.2、とても、とても熟練したコードを書く。そしてそれ以来人々はそれらに切り替えて、ほとんどのスタートアップ企業は、これらを追跡する指標、シェア生成されたコードオンデマンドAIエンジニア、100%に近づいています。もう一つの変化：仕事複数のエージェントと共にますますより一般的。で3月1日話したボリス・チェルニーは彼が手に持っているものを伝えた5つのタブターミナル、5クロード・コードのコピーあなたのコンピューター、プラス5～10クロードのウェブ上のウィンドウ。もちろん、ボリスだ。黒、これは人為的、彼らは進歩し、彼らは、正直、時々AIを活用するただ単にAIと話していたのですが、ディマ・ザチェフ著、私のUberの元同僚。彼は現在、リニア。そして彼は非常に有能だ。私もそれに気づきました。彼「かつて世界はより単純だった:1つマウス、キーボード1台モニター1台。それは物理的に不可能だった。もっと作業する一つのことよりも。いや、まだあるんだ。これは存在しない制限」。だから彼は5人と一緒に働く10人の労働者木々が同時に。彼は5～10エージェントが同時に。そしてちょうど一昨日、話したピーター・マティス、共同創設者および一般的なゴキブリ研究所所長。これは、最初のものを作ったGmailのストレージと他にもたくさんの素敵なもの解決策データストレージグーグル。そして彼は私に言った同じ。よく彼はいくつかのタスクを並行して実行する。私の認知ロード—これは5～10エージェントセッション同時に、そして彼は同じことをすることが多い。ですから、もう一度言いますが、多くの人々、多くの経験豊富なエンジニアが、もし欲しい、切り替えましたこの動作モードで平行エージェント。これで十分だ。よくある現象です。
+Good morning, I'm Gergay and thank you for the introduction. I now spend most of my time writing the Pragmatic Engineer, hosting the podcast, which is software engineering, big tech from the inside. And today, I want to bring you into a journey, show you some stories, some information that might not be as readily available inside AI Labs, big tech and startups. In the last few months, I went inside the HQ of OpenAI, Anthropic, Cursor, Ramp. I also talked with folks at Uber extensively, at Linear and other startups. Here's some of the photos where I went, especially Ramp with the office guy.
 
 </details>
 
----
+今天我想聊的内容有：首先，发生了哪些变化？然后，哪些没有变？整个行业里有哪些东西坏掉了？以及接下来会发生什么？
 
-### 工具链去中心化：传统IDE黄昏与“智能体工厂”崛起
+<details><summary>Original English</summary>
 
-与多Agent协作模式普及相伴而生的，是传统重型**集成开发环境**（Integrated Development Environment: 集成代码编辑、编译、调试的一体化开发工具）的加速衰亡。曾经作为开发者数字工作台核心的VS Code及其传统分支，正逐渐沦为过时的遗留形态。无论是Windsurf的战略调整、OpenAI围绕**Codex**构建的无IDE界面探索，还是JetBrains在云端Agent化平台上的倾斜，乃至**Cursor**全面切换至纯Agent交互界面，技术工具链正在经历剧烈重构。正如软件工程大师**Kent Beck**所指出的，随着上下文管理与决策机制发生根本转移，人类开发者直接凝视复杂IDE的时代已近黄昏。
-
-现如今，从Ramp、Stripe、Uber、Block、Shopify到Google、Meta、Amazon等顶尖公司，普遍放弃了通用IDE绑定的假设，转而开发深植于自身代码库与数据源的内部AI编程系统。主流开发流程正在不可逆地迁移至Slack等即时协作平台——工程师只需在Slack中通过标签唤醒Codex或内部Agent，系统即可自主拉取上下文并交付成果。更激进的演化形态是**软件工厂**（Agentic Software Factory: 由多个Agent自动串联需求、代码生成、测试与PR评审的自主流水线）。在OpenAI内部，Agent工厂根据业务指标与输入数据自动运行，生成海量Pull Request；而专职的效能监控Agent则持续对产线吞吐量与PR质量进行度量与迭代，软件生产已经具备了自动化工业流水线的雏形。
-
-<details>
-<summary>Original English Source</summary>
-
-IDE徐々に消えていく過去に。これはもう十分だ。予想外に、なぜなら私は私は自分のIDEが大好きですが、傾向そのような使用ヘビー級環境は悪化している。人々は最近はあまり来なくなった。反重力は、11月、—敬具ウィンドサーフィンのリブランディングのようなもので、もしよろしければ、最後の大きなVSCodeの派生版。私話したOpenAIチームによる6月そして彼らは私にこう言った1月に計画VSCodeをフォークしてコーデックスの次期バージョン、しかしためらった。そうなのか、そうでないのか？ある時彼らはIDEを使わずにCodexを作成するそれは間違いだったが、すぐに気づいた時間通りにやって、それは成功だった。ジェットブレインズ、の1つ最も人気IDEブランド、方向転換するオンエアもまたむしろ主体的なプラットフォームの場合そう願うのは自由だ。あなたはできるこれをチェックに似ているコーデックス。カーソル、最大VSCodeのフォーク、4月完全に切り替えましたエージェントインターフェース。また、非常によく似ているコーデックスについて。だからこれら全てツール...私はチームとコミュニケーションを取ります。カーソル、彼らの言う通りだ彼らはIDEが今やそれは単に時代遅れだ製品。彼が必要だ。企業向けセクターではないが、開発が進んでおり、逆に-減少している。私それについて話した昨日のケント・ベックと彼は私をそのようなメッセージ。彼はこう書いた。「やあ、IDEに関しては、なぜなら私たちは視点が必要そして文脈人間の受容解決策、シンプルに状況が変わった。おそらくそれが理由でしょう彼らは姿を消す。「すべて、そしてさらに、独自のプラットフォームとエージェントシステム。「みんな」とは、つまり、スタートアップ企業のことです。大手テクノロジー企業と中規模企業サイズ。私が書いたユーモラスなツイート：「まだの方は彼らは独自のAIを開発した。システムプログラミング、または検討対象になりますか？深刻な技術的な会社ですか？でもここではこうしたことを行う企業終わり。ランプ、ストライプ、ウーバー、ブロック、Shopify、Google、Meta、Amazon、Dropbox、Shopify、DoorDash、Grab、WorkOS、Monzo、HubSpot、Sierra、Harvey、ブレイントリーをはじめ、その他多数。彼らは通常内部を冷やすハッキング。ちなみに、これは実際は簡単やるべきこと、そして彼らはしばしば彼らはこれを自分のデータソースは、彼らはそうしたくないのかもしれないコーデックスに転送またはそんな感じ。いくつかそれらは開発中ですコーデックスに基づくソリューション、クロード・コード、オープンコードなど開発者の作業今ではよくSlackで開始します。そこで、OpenAIではコーデックスタグを書き込むだけ「それを理解せよ。」コーデックスすべてに接続されていますOpenAIシステム。人間的、同じクロードと一緒ですよね？彼らはまた彼らはそれをリリースします製品。スタートアップ企業すべてより頻繁に作成する独自の統合SlackエージェントとAIボット。リニアはそれを行うまさにあなたのボットで線形など。エージェントファクトリーソフトウェアソフトウェア。以前それは流行語だったそして私はこう思った。「エージェントソフトウェア供給とは何ですか？車みたいな？「もちろん、いつかはね。」しかしいいえ、本当です起こっている。の1つ最良の例代理店工場がありますソフトウェアOpenAIのサポート、詳細なレビュー数時間後には出ますPragmaticEngineerでは、あなたはそれを見ることができるでしょう。この計画では、彼らの仕事について説明する代理店工場、点線印を付ける場所エージェントは通常に基づいて運営する入力データ、およびそして彼らは戻ってくるコーデックスを作成するプルリクエスト。ついに男が-しばしば終わる批評家による批判大規模なプルリクエスト膨大な量のコードだが、OpenAI「工場生産性」エージェントによって管理され、監視する人生産とプルリクエストを作成する改善。そして彼らは続くこれ
+And today, I want to cover, first, what changed? Then, what did not change? Things that have broken across the industry? And what come next?
 
 </details>
 
----
+### 行业发生了哪些变化
 
-### 研发资产翻新与专业分工瓦解：全栈自治与团队微型化
+我们先从变化说起，确实发生了很多变化。第一件事，除了在座的少数人之外，已经没有人手写代码了。总的来说，这种情况越来越少见。当然，我们还是会手动修改一些代码，但现在用 AI 写代码的比例高得惊人。
 
-在Agent工厂落地带来的系统性红利中，首当其冲的是以往被视作沉重负担的技术债务清偿与底层基础设施重构。原本需要耗费数年、甚至因风险过高而无法推进的大型迁移，如今可以在数周至数月内完成：OpenAI在4至5个月内将其Python交互API全量重构迁移至Rust；Airbnb仅耗时6周便借助AI将历史悠久的Enzyme测试套件整体迁移至React Testing Library；Asana在两周内完成了类似测试重构；而Uber则在4个月内完成了跨数百万行代码的JUnit 4到JUnit 5大版本升级。**大规模代码重构**（Large-scale Code Refactoring: 针对历史庞大代码库的语言改写、框架升级或架构重组）的边际成本骤降，使以往被搁置的工程负债清理变得唾手可得。
+<details><summary>Original English</summary>
 
-随着工具链与迁移能力的平民化，传统的工程师专业化分工壁垒正在迅速瓦解。**GitHub**数据显示，由Agent自主创建并完成的PR数量在8个月内暴增近10倍，**Linear**平台上由Agent生成的工单量首次历史性地超越了人类创建的工单总数。在OpenAI，ChatGPT工程负责人Solomon Chachari透露，以往必须按iOS、Android、前端与后端精细划分的专业岗位已被抹平，借助大模型底座，任何工程师都能无缝跨端交付。这也直接导致了开发团队结构的微型化：Anthropic负责Claude平台工程的Kathleen指出，一个或两个精熟调度Agent的高级工程师便能掌控极其庞大的系统。为了防止并发Agent在同一代码库内彼此冲突，单人或两人团队成为了最经济的作业单元，企业随之大幅收缩初级研发人员（Junior Engineers）与实习生的招聘规模。
-
-<details>
-<summary>Original English Source</summary>
-
-はとても速かった。以前は、これはおそらく何年もかかるだろうし、おそらくそうではない行われていただろう一般的に、移行が必要ですまたサポートするために別のバージョン。OpenAI、私と同じようにあなたに伝えます詳細レビュー—これは新しい情報です。それは私が彼らから受け取ったものです。彼らはAPIを移行している。相互作用するもの彼ら全員Pythonを使用したインターフェースRust上で。彼らは完了した約90年間働くちなみに、%は典型的な数みんな。しかし彼らは言う、約4、5到達するまでの数ヶ月この段階では働く負荷、何も起こらなかった外見上は目立つが、計算する数秒で終わらせる数ヶ月だが、通常私たちは知っています、何年もかかるだろう、これは素晴らしい例えば、私は日数のみ表示、おとぎ話のような歴史。Airbnbが移動しました彼らは拒否したライブラリからテスト酵素界面とReactテストに切り替えました図書館。彼らは移住した6週間でとても素敵な文章彼らがどのように報告するかそれをするためにAIの助けを借りて。アーサナ同じことをした約2週間後。ここにはいくつかのニュアンスがあります。彼らは費やしたその数年前これを実行する前に。そしてまた、これほぼ完了書き換えテストセット。これは単なる交換品図書館。ここにはいくつか興味深いもの詳細。Uberは移動しましたJUnit4から5へ4ヶ月で、そしてそれは何百万行にも及ぶコード。そしてまた、文字通り彼らは何歳になるだろうか疲れる仕事これ。だからこれらの単純に安くて良いそして、よりシンプルに。タスク数、エージェントによって作成され、成長している。最新データ線形から、彼らのプラットフォームで白い線は人々によって作成されたチケット、そしてブルーライン—チケットが作成されましたエージェントまたはMCB。そして初めてプラットフォームさらに多くのものが作られている代理店によるチケット人々。これは本当にはい、そしてあなたは鋭く見る近年の成長数ヶ月。私たちはまた、エージェントに適用される抽出要求、リクエスト数エージェントからのみ成長している。だから、7月と8月エージェントの数抽出要求急激に増加した。ごめん抽出要求、チェック済みエージェントなしチェックを行う人々これも非常に興味深い傾向。これは以下のデータですGitHubの使い方番号生成された単にPRエージェントによって爆発する。1月には、770万人だった。数字はそれほど重要ではない、トレンドそのものよりも。ほぼ10倍8月まで増加します。したがって、エージェントのみが、これは派遣会社を通じた仕事です。ソフトウェア工場。そしてスキルの活用さらに大規模。ますます人々はそうする。それFactoryAIからのデータでは、彼らは約80数名彼らのパーセントユーザーAIを使用するスキル。またこれかそれは今でも起こっている主流で2月と比較すると、30のとき何パーセントか。費用が高い。問題皆さんの多くがそうです。あなたあなた自身もそれを知っているはずだ。しかしそれでも5月にはすでに観測された広範な傾向、企業が心配している費用。そうだったおおよそニュースが報じたUberはAIの年間予算、そしてクロード・コードはますますより人気がある。AI価格が高くなった。さて、9月までは、大きなものがたくさん企業は主導権を握るコスト曲線とコストを削減するトークンあたり約50％削減、コスト削減同じレベルで投資のおかげでオープンモデルでは、よりスマートにルーティングなどもう一つ興味深いものトレンドはエンジニアリングの消失専門分野。OpenAIでは私は話しましたソロモン・チャチャリ、エンジニアリング部門責任者ChatGPTで彼はこう言った彼は想定していたがどのような専門分野エンジニアリングは消滅するだろう、彼は気にしない驚くほど早くそれは起こった。過去彼らはまだ年探していた専門iOSおよびアンドロイド。今年もすでにいいえ、Codexのおかげで彼らの場合、あるいはLLMでは、彼らは誰でも作業を行う十分だ平等であり、これは非常にとても興味深い。そして私はよくフロントエンドでこれを見ました。モバイル開発、そしてそのほとんどがエンジニアたちはバックエンドに精通している、でも、ここでも同じです。フロントエンドエンジニアこれでできるようになりましたバックエンドタスクがさらに増えました。プロジェクトはますます一般的になっている1によって実行されるまたはエンジニア2名。人間原理ではキャスリーンと話したリーダーは少なくプラットフォームエンジニアリングクロード、そして彼女は説明したとても簡単です。彼女「1つは個人あまりやらないプロジェクトもっといただけますか？1つまたは2つよりエンジニアは「彼らはそれをうまく活用している。」それが理由ですこれらのエンジニアはすでにいくつか発売するエージェント。そしてそれはエンジニア、あなたはすでにあなたは苦労していますかエージェント、なぜならこれらはエージェントが干渉するお互いに。それで最大限まで取ることができます別のエンジニア、それによってもたらされる彼らの代理人は、今、あなたはそれを見ています多くの人がこれらは同じであり、プロジェクトはある開発者によってよりより一般的私が一緒に仕事をしているスタートアップ企業ちなみに、私が話しているんです。その他の変更点：チームはより小さい。私たちはそれを見ています。全体を通して。これは理にかなっている。から続く前述の点。で業界は人材を募集しています下級生が少ない。これ指標は急速に転倒するが、遅い。私たちは実用的データを見ると工学およびその他企業がインターンを募集しています続く減少し、エージェントインフラストラクチャー最終的に分離する規律。つまり、これは多くの変化があった。私つまり、私たちは16種類の異なる道を歩いたポイント。私はただたくさんあなたにぶちまけた情報。私なろうとした簡潔だが、このような変化さまざまなもの、そしてこれらの変更について私は強調する。それ過去12ヶ月間。これまでこんなことはなかったそれは真実ではなかった。おそらく、ただしジュニアを募集しています。だから何？あなたが変わったから業界は私たちが私たちは最善を尽くします自分たちを滅ぼすメタとしてのあなた自身ですが、これは起こっている。いくつかのしかし、物事はそうではない変更しました。初め-チームは基本単位仕事。私はアントロピックにいましたそれを聞いてとても嬉しいですチームは素晴らしいつまり、そしてまたはい、とケイトリンは言った。これが必要だ。彼女はこう言った。「私が聞いたところによると人によっては、ああ、えーと私たち二人は「エージェントの集団」、そしてそして彼女はこう言うそうではない。まだ持っています。その仕事を行うチーム—責任を負うソフトウェアソフトウェア、シフトなど、これらのそれぞれがAIによって強化された人々、サイズと形状残る似ている。彼らはまだ持っている「ピザ2枚」チーム、以前と同様。同じ、ちなみに、OpenAIでも。
+Let's start with what's changed, and a lot of things have changed. First thing, nobody writes by code by hand anymore, except for a few of you folks. But in general, it's just more and more rare to see. Of course, we still edit some code by hand, but it's crazy how much we are writing with AI.
 
 </details>
 
----
+这一点在一月份就已经很明显了。寒假回来的一月，我们一觉醒来发现，从 Opus 4.5 和 GPT-5.2 开始，这些模型配合各种 harness 表现得非常非常出色。从那之后，大家就都切换过去了。大多数追踪这些数据的初创公司，AI 生成代码的比例已经接近 100%。当然，这些代码还是由工程师通过 prompt 引导生成的。
 
-### 不变的核心根基：两张披萨团队、前置规划与经典设计原则
+<details><summary>Original English</summary>
 
-在如此剧烈的分工震荡下，什么要素依然坚如磐石？答案是组织的基本协作单元与工程严谨性。外界曾盛传“两名工程师加一堆Agent即等于完整组织”，但Anthropic和OpenAI的实践有力地反驳了这一幻想。团队仍然是承载生产力、维系工程文化、保持高标准要求与休假轮转的唯一基本组织形式。Anthropic内部依然坚定奉行经典的**两张披萨团队**（Two-Pizza Team: 规模在5至8人、能保持最高沟通效率的敏捷敏捷团队），这一组织形态并未因AI的介入而消散。
-
-工程的底层方法论同样没有被颠覆。首先是**前置规划与架构设计**，构建无人问津的无效产品依然是对计算资源的最大浪费，复杂基础设施的跨团队协同与需求理解依然无法被AI绕过；其次是**自动化测试与严格验证**，Bun创作者Jarred Sumner重写团队代码的经验表明，尽管几乎所有代码均由AI编写，但工程师依然需要投入等量甚至更多的时间去指导AI编写端到端测试，以建立对代码的绝对信任；最后，非科班业务人员在Slack中提交补丁并不等同于掌控生产，核心生产代码的签入依旧牢牢由专业工程师把关。值得注意的是，知名技术导师Matt Pocock甚至重新回归《程序员修炼之道》中的**曳光弹**（Tracer Bullets: 快速打通端到端各层以验证架构可行性的最小骨架代码）概念与经典软件设计哲学，深入探索深模块与浅模块的设计边界，利用古老的软件工程经典理论为Agent划定严谨的系统约束。
-
-<details>
-<summary>Original English Source</summary>
-
-い？なぜなら人々は休暇に出かけます。それらは生成するエネルギー11つ。彼らは一人を鼓舞する1つ。彼らは保持する高いハードル。彼らは必要とする責任お互いから離れて。それどこにも消え去ることはないだろう。ない誰もあなたに伝えるために2つ男と山エージェントはチーム。これはおそらくこれは一度限りのプロジェクトとなるでしょう。計画左へ困難な仕事。例えば、内部人間的、とキャスリーンは言った。私にとって、彼らのためにより複雑インフラストラクチャー計画製品あまり変わっていない、現状と比べて例えば、なぜなら彼女がStripeで働いていました。そして創造不要製品はまだ資源の浪費、たとえ開発が速くなった。計画とは特に重要複雑なインフラストラクチャー、チームの調整とコミュニケーション顧客、そして私は思うこれは変わらないだろう。テストと検証残る重要。ジャレッド夏、私たちはこれを知っています。しかし、ここに一例を挙げます。ジャレッド・サマーブンチーム、Bunによって書き直されましたアントロピック内部。彼AIが書いたと言ったほぼすべてのコードですが、私たちも書かなければならないほぼすべてのテストAIの助けを借りて。にAIの出現ソフトウェアソフトウェア工業レベル私たちは費やしましたほぼ同じ執筆の時間テスト、いくつコードを書いて、そしてこれ変更はありません。それ比率は変更しました。そして彼はあなたが強調するのはきっと方法があるはずだ自分のコードを信頼してください。そしてテストは、彼にとって言葉はおそらく最良の方法でやってみて。もちろん、さまざまなレベルがありますテスト、フォーマル検証もになり始めるより人気がありますが、検証する必要があるこのコード私たちは創造する。これは興味深い。一瞬。私は常に人々がどのようにエンジニアリングなしで教育は今労働者を解放するコード。そして最後の1つ私は1週間前から頼んでいるんです。皆さん、それは本当ですか？いいえ、これは事実ではありません。彼らはそうではないリリースコード生産。彼らはウェブサイトを作成する。これらは、Slackで誰かが言葉：「ああ、バグがある、「見て」、そして時々Slackボットは作成できますプルリクエストリクエスト）だが、これらの人々は通常はそうではないそれが何であるかを知っていて、彼らはリリースしない動作するコードです。彼らは報告エンジニアリングチームバグについてですが、それぞれ企業またはスタートアップ、線形からカーソルまたはOpenAIまで、私が見た人々はエンジニアリング資格は送信準備完了操作コードの前にいかなる形であれ。それでこれはまだ何が起こっているのか、そして私は物事、よくわからない起こるだろう。そしてこれも面白い。古いパターン再開する。私マットと話したポココ、クリエイターGrilMeスケールとよく知られている教育者であり、その後、「曳光弾"(曳光弾）本の中で実用主義プログラマー「、彼らは始めた」他者の中に身を投じる本。彼は探していたキーワードエージェントを助けるより良く機能し、古いものを読み始めた文学。彼遭遇したソフトウェア設計哲学、深さはおよび表面モジュール、そして私は気づいた彼はこれらを使用する会話中の用語AI、彼は文章が上手いコード。誰が考える：側では、彼はそれに乗っています研究された、そしてその一方で、これら方法、おそらく働くAIの方向性。エキサイティング。
+And this was kind of obvious to see in January. Like, we all woke up in January after the winter break, and we just saw that these models, starting from Opus 4.5 and GPT-5.2, were just really, really good with the harnesses. And from there on, people switched. And most startups that are tracking these numbers, it's gone to close to 100% AI-generated code. That, of course, engineers prompt.
 
 </details>
 
----
+另一个变化是，同时使用多个 agent 越来越普遍。三月份我采访了 Boris Cherny，他告诉我他本地开了五个终端标签页、五个 Claude Code，外加五到十个网页版 Claude。当然，这是 Boris Cherny，他来自 Anthropic。他们显然走在最前沿，老实说他们甚至可能只是为了用 AI 而用 AI。
 
-### 系统性崩溃危机：僵尸代码审查、质量劣化与CPU算力挤兑
+<details><summary>Original English</summary>
 
-生产力的恶性膨胀正在导致工程管道发生严重的系统性溃退。GitHub统计表明，过去数月纯Agent生成的PR呈指数级爆炸，人类的审查带宽彻底被击穿。**代码审查**（Code Review: 同行工程师在代码合并前进行的逻辑与安全性核查）机制在各大科技公司内部形同虚设，沦为了敷衍应付的形式主义表演。由于巨量代码变更滚滚而来，工程师为了抵抗审查疲劳，开始本能地选择“阻力最小的路径”，对未经肉眼审阅的改动机械式点击批准。这种现象已被行业广泛称为**僵尸代码审查**（Zombie Code Review: 工程师完全放弃逐行逻辑审查、盲目合并不明AI生成代码的虚假流程）。Ramp等先行公司甚至被迫承认现实，明确下发指引不再要求工程师对非核心代码进行人工核验。
-
-审查防线的崩溃迅速向终端软件质量传导。从Spotify到Substack，各类主流线上服务中的细微Bug与逻辑断裂层出不穷，全行业的软件可靠性正经历肉眼可见的系统性下滑。与此形成严峻呼应的是底层物理算力的挤兑与紧缺：外界普遍聚焦于AI模型训练对GPU的饥渴，却忽视了真实工程中更为致命的**云端CPU算力荒**。由于海量Agent必须在独立云端沙箱中频繁执行编译、测试与CI验证，标准CPU实例的订购周期从以往的1至2周骤增至长达6个月，部分云厂商甚至直接停止接收特定区域的常规CPU算力预订，导致企业不得不为空转等待支付高昂的溢价。工程基础设施在代码暴增与算力供给之间已处于极限紧绷状态。
-
-<details>
-<summary>Original English Source</summary>
-
-だから私たちは話し合った変わったこと、変わらなかったこと。これからお話しするのは何が壊れているのか。コードの数と私たちの彼女の考えちょうど飛び立ったところですパイプ。失敗を目にするGitHub上にあり、それらは価値があります彼らに正当な評価を与えるために、データを公開する何が起こっている。プールの出現率月間リクエスト数コミット、新規3-年間スケジュールが増加しました約5回、しかし最後の6回だけ数ヶ月で彼女は成長したもっとたくさん。データ、GitHubが私に提供してくれたもの、彼らが10倍にもう一度見るプールの増加リクエストが作成されました純粋にエージェントであり、合計数プールリクエスト過去2ヶ月間2倍になった。これらすべて加速している非常に速い。とコードレビューはシンプルです終わりました。私話したエンジニア匿名希望彼の名前だが、彼は言った彼らはよく話すその他。すべてのみ彼らは劇場で演奏するチェックするが、それと共に変更の数君が倒れると、彼は人々が気づいた道を選ぶだけ最も抵抗の少ない方法。同僚の中には彼らもこれを諦めた。「良さそうですね全員です。内部企業は徐々に始める放棄するコードチェックは、なぜならそれは作品。始めた「ゾンビ」と呼ぶ「コードレビュー」。それそれはどこでも起こることだ。もしあなたのチームが全員まだチェック中ですコード、おそらく実際はそうではないする。もしもあなたは諦めなかった80％をチェックケースかそうでないか彼らにオプション。スロープで彼らはこう言い始めた。「聞いてください、私たちは私たちはあなたを信用していませんチェックを行う特定のコード重要でない部品」そして私はもっと企業は同じ。品質と信頼性を示すすべてのソフトウェアにおいて規定。それ壊れてしまうんです。全て壊れた。一部の人々読むことができるこれか、話すか。あなたさまざまなものを見るウェブサイト。私はこれを見る。ウェブサイトで常に、私が使っているもの—SpotifyからSubstackまで、たくさんの軽微な欠陥。人々がより多く生産するエージェントの助けを借りて、またはエージェント自身もっと生産して、今ではそれが顕著です全体を通して。これは興味深い。インフラストラクチャー力。私たちは知っています業界でGPU不足だが、あなたはAI研究所ではありませんまたは、に従事している結論として、あなたはやりすぎます心配するべきこと。またはもしあなたはAIスタートアップでGPUを入手したい場合、あなたはなれます心配するそこには記憶障害、つまり彼女は値段は高いが、またはい、ほとんどの私たちはそれを感じないでしょう。私が興味を持ったのは、これはとてもそれを聞いて驚いた不足もクラウド向けCPU企業が通常のワークロード。ますます難しくなっている入手困難プロセッサ。私最近書いたこれは「PragmaticEngineer」からのものです。たくさんの例、TurboBufferを含む人間的。以前CPUの順序またはサーバー占有率1～2何週間も待たされた。今では最長で6ヶ月です。雲の中あなたはプロバイダーではありませんあなたができるなら平均的な顧客、CPUを予約する特定の地域、そして一部の地域一般的に秩序もはや受け入れられます。そしていくつか企業が支払うCPUパワーは依然として到着せず、12月までに到着します。しかし彼らは支払うのはこ
+Another thing that's changed, working with several agents, it's increasingly common. In March, I talked with Boris Cherny, who told me about how he has five terminal tabs, five Claude codes on his local machine, plus five to 10 Claude on the web. Now, this is Boris Cherny, this is Anthropic. Obviously, they will be, you know, cutting edge and they will just honestly use AI, sometimes maybe even for the sake of AI.
 
 </details>
 
----
+但我还采访了 Dimas Zatshev，他是我以前在 Uber 的老同事，现在在 Linear 做工程师，他说得很精辟。他说：“以前的世界很简单，一个鼠标、一个键盘、一块屏幕。你在物理上就无法同时处理多件事。但我们现在没有这个限制了。”所以他现在同时开五到十个 worktree，同时跑五到十个 agent。
 
-### 技术领导力困境：管理价值挤压与“零人效”虚妄
+<details><summary>Original English</summary>
 
-在组织架构的顶层，技术领导者的生存状态同样处于震荡重塑期。以往作为晋升硬通货的纯中层人员管理职能，在小团队高并发的时代正被迅速压缩。技术管理者的工作变得前所未有的痛苦与焦虑，其根源在于“创始人模式”（Founder Mode: 创始人直接下场干预底层细节并施加非现实期待的管理风气）与资方对AI提效的盲目预估——投资人普遍要求团队规模减半而产出翻倍，催生了大量脱离物理工程规律的KPI。当早期初创公司的股权伴随AI激进变革面临归零风险、而传统组织推行AI变革又极为迟缓时，大量优秀的技术VP与工程总监深陷职业停滞的泥潭，不得不选择休假或出走。
-
-这种结构性动荡在头部市场催生了两种截然不同的极端路径：在旧金山、纽约与西雅图等核心城市，大批主动离职的资深工程领袖拒绝重新回到全职中层管理的泥潭，转而成为热度空前的**兼职CTO**（Fractional CTO: 为多家早期或转型期企业提供高阶技术与架构咨询的按需交付角色），以轻量姿态指导工程实践；而在另一端，一线AI实验室（如Anthropic与OpenAI）开出的高阶薪酬包，往往以数倍于普通创业公司全职高管的待遇，将最具实战能力的工程领袖直接吸纳为一线单兵（Individual Contributor）或精悍特种部队主管。这给所有技术管理人员敲响了警钟：如果继续固守2022年基于大兵团人员管理的陈旧模式，技术领导者的核心竞争力将在AI流水线面前迅速被边缘化。
-
-<details>
-<summary>Original English Source</summary>
-
-言った。AIはまさに登場したばかりだった。私は感じたより生産的同僚たち、なぜなら彼は1～2時間かかります日が暮れ、そしてかっこよかった。しかし今では基本的な期待、誰もがすべてのことをする並行して。だからその結果彼は仕事は以前よりもAIの時代。価値がある疑問に思うあなたも同じように感じますか？なぜなら多くの人が彼らはまさにそう感じている。最後に、技術的なリーダーシップ。はい。と技術的リーダーシップ何かがおかしい。それ。皆さんの多くはここに、あなたがそうでないことを嬉しく思います左だが、多く既にリリース済みです。私深く没頭するこのトピック。私は話しました。約20～25歳技術リーダー、創造性を発揮する人休暇、またはこれをやるつもりだやるべきこと、そしてその理由たくさんありますが、主なものは次のとおりです。簡単に列挙します。技術作業リーダーは著しくより悪く、より困難になった。部分的には「モード」創業者」AIに対する期待：一部は半分を放出するチーム、その他—AIのおかげで収入が倍増するおそらく2倍生産性などさらに遠く。それ非現実的期待。単に見つけるのが難しくなった仕事。多くのスタートアップは損失を被り、そしてリーダーたちはそれを見ています彼らは負けるだろう。あなたの株式資本減価償却する、またはスタートアップは破産、あなたあらゆることを試してみます直せないそして、そのまま立ち去る。多くのスタートアップ企業遅すぎる労働者は実施しているAIベースのプロセス。あなたがここにいるなら、あなたは知っているそれがキャリアだ安定性も重要。あなたは働いていますか？会社で、ここで働く2、3または4年ですが、そうならない可能性は高い。あなたはなりたいですかもしここでは何も上手くいかないだろうまたは、以下のいずれかが機能します上記の理由により、退出できます別の仕事に就く場所。続く技術的に言えばリーダー。これを実行するにはやるべきこと、あなたの同社は実施するAIの実践。あなたが持っている変化させる世界、そしてこれがそれは起こらない、それはまさに私がなるほど、たくさん技術リーダーリリースされています。それ遅い組織あなたが立ち往生している場所、まるで2022年に、今後2～3年、そしてこれはあなたのキャリアが停滞している。もう一つの理由――より小規模なチーム。と小規模チーム必要量を減らすリーダーたち。からコマンドを減らすことによってしばしば短縮され、中級レベル管理。時々これは簡単だはるかに少ない必要。仕事派閥技術ディレクターに就任驚くほど人気が​​あり、特にメガシティ、例えばニューヨーク、サンフランシスコフランシスコ、おそらくシアトルでさえも。それでこれらのいくつかエンジニアリングリーダー、辞任した人々自発的に、単にしたくない今戻ってくるのは、すべてが混乱しすぎます。しかし彼らは準備万端だ仕事派閥のCTO。そして皆これらの派閥のCTOなりたい正社員賭けるけど、したくない完全に雇用。これはとても興味深い傾向だ。さらに、象は部屋：AIスタートアップはるかに高い給料を支払う総報酬額時には非AIよりも金銭的独自のスタートアップマネージャー。分かりますかAnthropicがどのように関わっているか技術ディレクター大規模な公共役割を担う企業個人専門家または小規模企業の経営者コマンド。彼らはまたもっと支払う。それそれらの秘密の1つは、それは誰もが知っていることだ。あなたのような多くのリーダーは、気づく実践的なスキル。もしあなたが作りたいスタートアップ、今絶好のタイミングだ。あなた、おそらくまたあなたは手に入れることができるでしょうベンチャーキャピタル資金調達の場合適切なものをお持ちですか経験と評判。そして最後に、何人かの人々が単に燃え尽きただけだ。彼らは今それを感じて良いタイミング休憩、待機、全てが落ち着くまで、少し遡って後で。
+But I talked with Dimas Zatshev, who is an engineer, an old colleague of mine at Uber, he now works at Linear, and he put it really nicely. He said, "It used to be a simple world, one mouse, one keyboard, one screen. You physically couldn't work on more things than one. But we no longer have that limitation." So he's doing five to 10 work trees, he's doing five to 10 agents at the same time.
 
 </details>
 
----
+就在前天，我采访了 Cockroach Labs 的联合创始人兼 CEO Peter Mattis。他当年构建了 Gmail 的第一个后端存储，还在 Google 做了一堆很酷的存储系统。他告诉了我同样的事：“他们经常并行做事。我的认知负荷大概可以同时跑五到十个 agent 会话。”他也经常这么干。
 
-### 未来生存法则：云端Agent基础设施与工程智慧的重铸
+<details><summary>Original English</summary>
 
-面对代码不再被人类阅读的终局趋势，软件交付流程必须从根本上重塑验证体系。本地开发机的算力与网络限制注定使其让位于**云端开发环境**（Cloud Development Environments: 运行在云端容器、具备无限弹性与完整Agent协作套件的开发平台）。在Ramp与Linear等先锋实践中，Agent直接在云端多节点并行构建、测试与预览前端，这一举措将开发者从本地环境配置的泥潭中彻底解放。当逐行阅读代码成为不可能的历史遗迹时，**持续集成与持续部署**（CI/CD: 自动化构建、测试与软件交付流水线）系统必须升级为具备自我愈合能力的Agent工厂——不仅承载发布与回滚，更要接管实时可观测性监测与线上故障自治。
+And just the day before yesterday, I talked with Peter Mattis, co-founder and CEO of Cockroach Labs. He's the person who built Gmail's first backend storage and a bunch of really cool storage stuff inside of Google. And he told me the same thing. "Oftentimes, they're doing things in parallel. My cognitive overpride has five to 10 agent sessions concurrently." And he just often does that as well.
 
-在此背景下，技术领袖的核心价值发生了根本性迁移。《Google软件工程》作者Titus Winters曾提出成功的三个决定性维度：**智能、智慧与魅力**（Intelligence, Wisdom, Charisma）。在AI将“具体执行代码编写”的通用智能打成近乎零成本的大宗商品的今天，决定胜负的唯有深度的“**系统智慧**（清楚定义什么该做、什么不该做、何处设立架构红线）”以及凝聚团队愿景的“**技术影响力**（Charisma）”。拥有50人研发团队的Will Larson在过去15个月内交付的生产代码量超越了过去10年的总和；而Peter Mattis在远离一线编码多年后重回实践，在AI工具的加持下一年内获得的系统理解超越了以往五年。技术领导者的唯一生存法则，是坚决抛弃管理虚荣，亲自下场构建赋能团队的Agent基础设施，重拾对工程创造纯粹的敬畏与热爱。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+所以说，这么多人，这么多硬核工程师，都已经转向了并行使用 agent 的模式。这已经相当普遍了。
 
-では、一体何が起こるのでしょうか？結局、こんなことがあったのに？いくつか例を挙げます。私はそれを十分に持っているきっとそうでしょう。発生し、開催されます。1つ目はクラウドですエージェントとツールオートメーション。全て、エンジニアリングの知識を持つ人リソースを使って、多くの理由がありますが、ランプは、最も先進的な今日のエージェント作業するシステムそれらはとても良いです、コーデックスよりずっと良い、クラウドコードまたはその他その他。私は細かいことにこだわる彼らと話した彼らがなぜそうするのかについてすると彼らは3つの理由が挙げられた。まず、地元車ははるかにクラウドよりも制限が多い。第二に、実際にできる...彼らはとても焦点を絞ったフロントエンド。彼らはより良いものを作る用ツールクラウド上のフロントエンド、持っている人よりも地元コンピューター。そして、第三に、彼らはまだ欲しかった遠隔環境開発、そしてこれは独自の種類が2つ殺されるウサギが一匹ずつショット。唯一のこの問題点そのアプローチは不足が発生した場合プロセッサは少し重くなる提供するが、もう一度、これ些細なこと。はいその他多数企業はこれを行う、そして、他にもあるはずだ多くの人が後に続くでしょう彼ら。ディマですリニア。私はディーマに尋ねた。「やあ、ディーマ、元気かい？クラウドについて考えると比較して地域開発？そして彼は言った大ファン地域開発、そして業界はまだ「開発が遅れている」「devpods」—これはUberで私たちがやったこと、そしてツールクラウド開発。しかし、彼は将来についての考え、なぜなら今彼は雲を見ているから未来として、なぜなら始まるときクラウド上の何か、それは過負荷になる車。速いです、より簡単になるなど。間違いなく未来だ。私たちは読書をやめます。コード。私だけの問題じゃない。思考は言葉である慈善活動の専攻者たちは彼は非常に懐疑的で、そして私は彼女を心から愛している。しかし、ポッドキャストで話しました必要なものについて、あなたに感じてもらうために快適、コードをリリースするのではなく、読書ではなくそれを理解していますか？前これは何？オペレーションは何をするのか？エンジニア。これはQAは、これが問題です「もし」ではなく、「いつ」だ。それ接近中。私たち全員私たちは建設します、私たちは構築して既に私たちは新しいタイプのものを作っています内部インフラストラクチャー。それ推定値（評価）は、まだ導入していないのであれば、CI/CDを導入してください。これらを用意しますエージェント工場私たちはいつも改善する。エージェントは配備の一環として、監視、管理事件等、そして繰り返しますが、これはすでに起こっているし、これからも起こるだろう再び起こるより活動的になる。私たちから波が待っているリファクタリング、移住とコードの書き換え。私つまり、確認するこのようなリファクタリング軽量または安価、なぜこれがダメなのか作る？さらに、これは素晴らしいエクササイズ安全に使用これらのエージェントの中にはスキル。無料AIの熟練度と前向きな姿勢彼らは彼に加わるだろう基本要件雇うために雇用。私話した技術ディレクターシリーズAスタートアップ、彼らが言ったチェックを開始しました候補者前向きな姿勢プロセス中にAIへ雇用。彼は言った。「我々は私たちはただ望んでいない訪れる人々「仕事」。私たちは、私たちにとって参加した人たち私たちを助けてくれる境界を拡大する私たちに何ができるだろうか建設するAIの助けを借りて。としてリーダーよ、ただ知っておいてほしい。これは事実であり、これは関連性があるのは、あなたが雇うとき、そしてあなたは通過していますインタビュー。そして成熟期を迎えるAIの使用において、これは何をするのか多くの企業。カテゴリーAのスタートアップ企業思うかもしれない彼らは既にそこにいる。大きい企業は主張するこれについて。こちらはローラ・タチョです。パフォーマンスを行った2月に開催される実用主義サミット。彼女はこう言います組織より速く成長するそして成長し、彼らはあらゆることを違ったやり方で行う。彼らは業績、彼から離れていく戻って構築するエージェントシステム数を減らす事件の移送、学習を加速させるそして摩擦をなくします。それすべてが少し抽象的ではあるが、正しい方向へ。彼女はそれは間違っていると言う。道は最も簡単な方法：簡単なことをする自動化個人等しい。その代わり、それは難しいことですが、私たちは、リーダーは、これをするエージェントを作成するレベルのシステムチームや企業。だからあなたはAIの発展を見るとインフラのためまさにその通りです。最終的に、深い知識産業は大幅に需要が高まっている。タイタス・ウィンターズ（著者）書籍「ソフトウェアエンジニアリング「グーグルは昨日こう言った」私には何かがある非常に興味深い。私本当に大好きです。ティトゥス。彼は言った。「必要なものどんな分野でも成功するためにどこ？」情報、知恵とカリスマ性。知能とはご存知の通り作る。知恵つまり、具体的に何をすべきか、そしてカリスマ性―あなたができること他の人を説得するために作る。今日、知能が馴染みのあるもの、または、AIのおかげで、知識「やり方」について「、とても安くて常識そしてカリスマははるかに重要な。リーダーとして、特にこれを覚えておいてください。私はそうではない割に合わないと思う。完全に背を向ける知能への注目、しかし、彼の言うことは正しい。では、どのように達成するかこの新しいオフィスの世界技術リーダー？私のアドバイスは、やってみることです。あなたのキャリアは持続可能将来の変更に向けて。参加しよう実務、まだやっていない場合はでも、やってみてほとんどの人がすでに婚約している。滞在する実践、開発と実施ソフトウェア規定生産。あなたあなたは物語を聞くことになるでしょう。意思別のラーソン部屋—彼は最高経営責任者製品と技術エンジニアリング50人規模の組織。過去15ヶ月間彼はリリースした生産量増加過去5年間よりもコードまたは10年間一緒に取られました。そしてもし彼がそうしたらあなたもそうするあなたはできる。人工知能を作成する-インフラストラクチャーシステムあなたのチームと会社成功する。あなたもあなたも直接この件に関与している仕事。AIを使用する、摩擦をなくすためにあなた自身の作品、あなたのチームの仕事そして会社全体。そしてプロセスを諦めないでください外部委託による研修。AIを使用する、より良くなるために。重要なことにおいては、試す翻訳する責任他の人たち、それはあなたが前進する、あなたの同僚は自分たちでやるだろう、はい。そして最後に、それを受け入れる今のところあなたはより少なくする人材管理。今は以前とは少し違う時間。個人専門家はそれが彼らの期待だ。私たちは私たちにはやり方さえわからないキャリアとはどのようなものだろうか？。きっと解決策が見つかるさ。。戻りますこれ。しかし、そうではないあなたからは何？主に期待するリーダーたち。ああ、そうだね創業者など。最後に、さらに深く掘り下げて、勉強する早く、そしてすべてが良い。私は持っていたとても刺激的ピーターとの会話マティス。またはい、この人たくさん作りました信じられないソフトウェアソフトウェア。彼技術ディレクター組織ではうまくいっているようだ約600人、ええと、100人以上エンジニアが私の記憶は正しい。しばらくの間彼はリーダーは離れて発展、そして今戻った実践、そして彼は私に言った:私は必要としているさあ始めよう事柄。絶対です常にこれらを使用してくださいAIツール。あなた強制しなければならない自ら学ぶ。彼「私にはこう思える」過去1年間で私は学んだことは過去5年間まとめて考えると」、そしてこれは奇妙だ、なぜなら彼は信じられないほど経験豊富なエンジニアプログラマー素晴らしいものを作りましたソフトウェアソフトウェア。そして結局、自問自答する：なぜ私は来たテクノロジー開始しましたか？なぜあなたなのですか？ピーターは私に言ったあなたの理由。彼「私は来たソフトウェア開発は、私が作るのが好きそして今、私はより速く作成し、いくつかなしで妥協案は少し前です」。これは少し疲れるけど、とても、とてもワクワクします。さあ、続けよう。同じ精神で、以下を参照実務的なエンジニア、そしてまたねエンティシス社のブース。ありがとう。
+<details><summary>Original English</summary>
+
+So again, so many people, so many kind of hardcore engineers, if you will, are, have kind of moved to this mode of just parallel agents. It's pretty common.
+
+</details>
+
+IDE 正在逐渐淡出。这让我非常意外，因为我很喜欢我的 IDE。但现在重型 IDE 的使用率正在下降。人们不再像以前那样经常用它们了。
+
+<details><summary>Original English</summary>
+
+IDEs are just fading away. This was really unexpected for me to see, because I love my IDE. But the trend of this heavyweight IDE usage is trending now. People are using them just not as much.
+
+</details>
+
+十一月发布的 Anti-Gravity——也就是 Windsurf 的品牌重塑版——是最后一个主要的 VS Code 分支。六月份我和 OpenAI 团队聊过，他们告诉我一月份时他们曾考虑过为下一版 Codex 分支一个 VS Code，但当时很纠结，到底要不要这么做。有一段时间，他们甚至觉得不带 IDE 做 Codex 是个错误。但他们很快就意识到，其实自己的时机刚刚好，这是一个正确的决定。
+
+<details><summary>Original English</summary>
+
+Anti-Gravity, released in November, the Windsurf kind of rebrand, if you will, was the last major VS code fork that was forked. And I talked with the OpenAI team just in June, and they told me that in January, they were considering forking VS code for the next version of Codex, but they were kind of torn in between, should we do it, should we not? And for a little bit, they thought it was a mistake to build Codex without an IDE. But they quickly realized, actually, they did it the right time, and it was a win.
+
+</details>
+
+JetBrains 是最受喜爱的 IDE 品牌之一，他们正在转向 Air，这更像是一个 agentic harness。大家可以去看看，它和 Codex 很像。最大的 VS Code 分支 Cursor 也在四月份转向了 agentic 界面。同样，看起来和 Codex 非常相似。所有这些工具都是如此，而且我跟 Cursor 内部团队聊的时候，他们明确告诉我，IDE 现在只是一个遗留产品。企业客户还需要它，但它没有增长，反而在萎缩。
+
+<details><summary>Original English</summary>
+
+Jetbrains, one of the most beloved IDE brands, they're pivoting to Air, which is also more of an agentic harness, if you will. You can check out how it looks similar to Codex. Cursor, the biggest VS code fork, has pivoted in April to just an agentic interface. Again, it looks very similar to Codex. So all of these tools, and when I talk with the Cursor team inside of Cursor, they told me specifically that the IDE is now just a legacy product. They need it for enterprise, but it's not growing and it's shrinking.
+
+</details>
+
+昨天我和 Kent Beck 聊到这个话题，他给我发了条短信说：“关于 IDE 这个想法，并不是说我们在做基于人类判断的决策时不再需要更多视角和上下文，而是上下文已经变了，也许这就是它正在消失的原因。”
+
+<details><summary>Original English</summary>
+
+And I was talking with Ken Beck about this yesterday, and he texted me this. He said, "Like, hey, on the idea of IDE, it's not that we don't need more perspective and context for our human-based decisions, it's that the context has changed, so maybe that's why it's going away."
+
+</details>
+
+所有人，甚至不止所有人，都在构建自己的 harness 和 agent 平台。我说的“所有人”，是指初创公司、大厂和中型公司。我半开玩笑地发了条推文说：“如果你还没构建自己的 AI 编程 harness，你算一家正经的科技公司吗？”
+
+<details><summary>Original English</summary>
+
+Everyone, and then some, are building their own harness and agent platform. And by everyone, I'm talking to the startups, the big tech, the mid-sized companies. I put this kind of tweet half-jokingly, saying, "If you're not built your AI coding harness, are you even a serious tech company?"
+
+</details>
+
+下面这些公司都已经构建了：Ramp、Stripe、Uber、Block、Shopify、Google、Meta、Amazon、Dropbox、Shopify、DoorDash、Grab、Wurko、Asmonzo、HubSpot Sierra、Harvey's、Browserbase，还有很多很多。它们通常都有很酷的内部名字。顺便说一句，做这件事其实很简单。它们这么做往往是为了接入那些不想交给 Codex 之类的工具的数据源。其中有些公司是在 Codex、Claude Code、OpenCode 等工具之上构建的。
+
+<details><summary>Original English</summary>
+
+And here are companies that have built it. Ramp, Stripe, Uber, Block, Shopify, Google, Meta, Amazon, Dropbox, Shopify, DoorDash, Grab, Wurko, Asmonzo, Hopsport Sierra, Harvey's, Browserbase, so many more. Usually, they have cool internal names. By the way, it's really easy to do it as well. And they often do it so they can plug in their data sources that they might not want to plug into Codex or whatnot. And some of them are building on top of Codex, Claude code, open code, and so on.
+
+</details>
+
+开发工作现在经常从 Slack 开始。在 OpenAI 内部，大家直接 @Codex，让它实现某个功能。Codex 已经接入了 OpenAI 的所有系统。
+
+<details><summary>Original English</summary>
+
+Developer work now often starts in Slack. So inside OpenAI, they just tag Codex, implement this. Codex is plugged into all of the OpenAI systems.
+
+</details>
+
+Anthropic 对 Claude 也是一样。他们自己也是一个产品。初创公司越来越多地构建自己的 Slack agent 和 AI 机器人集成。Linear 对他们的 Linear bot 也是这么做的。
+
+<details><summary>Original English</summary>
+
+Anthropic, same thing with Claude, right? They're also just a product as well. Startups increasingly build their own Slack agents and AI bot integrations. Linear does the same with their Linear bot and so on.
+
+</details>
+
+Agentic 软件工厂。这以前是个流行词，我以前总觉得：“Agentic 软件，什么东西？就像自动驾驶汽车一样，行吧，总有一天会有的。”但不是，它真的正在发生。
+
+<details><summary>Original English</summary>
+
+The agentic software factory. This used to be a buzzword, that I used to be like, "Agentic software, what? Like, you know, like cars, sure, one day." But no, it's actually happening.
+
+</details>
+
+最好的例子之一就是 OpenAI 的 agentic 软件工厂，Pragmatic Engineer 几小时后就会发布一篇深度报道，到时候你们就能看到。在这张描述其 agentic 软件工厂如何运作的图中，那些虚线代表 agent 通常根据其他 agent 的输入采取行动，然后回到 Codex 生成 Pull Request。对于关键变更或影响范围很大的变更，最终通常还是由人类来审查 PR。
+
+<details><summary>Original English</summary>
+
+And one of the best examples is OpenAI's agentic software factory, which, a deep dive is going out in a few hours in the Pragmatic Engineer, so you'll be able to see. But in this diagram that describes how their agentic software factory works, those dashed lines, those dotted lines, are where agents act on typically agent input, and they go back to Codex to generate a pull request. A human, in the end, often reviews a pull request for critical ones, for a large vast radius.
+
+</details>
+
+但 OpenAI 有一个非常酷的概念，叫“per factory”，由 agent 运行，负责监控生产环境并提出 PR 来改进生产环境。他们一直在不断迭代。它还没有完全自动化，他们也不是以此为目标，但它确实在发生。这是一个巨大的变化。
+
+<details><summary>Original English</summary>
+
+But OpenAI has this really cool concept of a "per factory", run by agents, which monitor production and raises PRs to improve production. And they're just keep iterating on it. It's not fully automated, and they don't have the goal, but it's happening. And this is a big change.
+
+</details>
+
+迁移不再需要数年时间。如果我们一直关注这个行业，这并不令人惊讶。举几个例子，Anthropic 著名地用一名工程师就把 Zig 迁移到了 Rust——顺便说一下，这位工程师写了 Bun 的大部分代码，所以非常快。换作以前，这可能需要好几年，而且很可能根本就不会去做，因为迁移时你还得同时维护另一套东西。
+
+<details><summary>Original English</summary>
+
+Migrations no longer take years. If we're paying attention, it's not as surprising. But some examples, Anthropic migrated famously zig to rust with one engineer, who wrote most of Bun, by the way, so this was really fast. And it probably would have taken years, and it probably just wouldn't have been done, just because how, when you migrate, you need to maintain another thing.
+
+</details>
+
+OpenAI——我会在深度报道中详细介绍，这是我从他们那里拿到的新信息——他们正在把对接所有接口的 API 从 Python 迁移到 Rust。他们目前完成了大约 90%（顺便说一句，好像大家都爱说自己完成了 90%）。但他们说在生产负载下做到这一步花了大约四到五个月，外界完全没有察觉。他们预计再过几个月就能完成。通常我们都知道这种事需要好几年。这是一个很好的例子，因为我不想只讲那种听起来像童话故事一样的“几天完成”的案例。
+
+<details><summary>Original English</summary>
+
+OpenAI, as I'll describe in a deep dive, this is new information that I got from them. They are migrating their API that hits all of their interfaces from Python to Rust. They are about 90% done, which is kind of what everyone says, by the way, so. But they're saying that it took about like four to five months to get here, under production load, nothing seen from the outside. And they're expecting to finish in a couple more months. And usually, we know these things would have taken years. So, but this is a great example, because I don't just want to show the kind of days, which is a little bit like fairy tale stories.
+
+</details>
+
+Airbnb 弃用了他们的 Enzyme UI 测试库，迁移到了 React Testing Library。他们在六周内完成了迁移，还写了一篇非常不错的文章，介绍他们是如何借助 AI 完成的。
+
+<details><summary>Original English</summary>
+
+Airbnb moved up, they discontinued their enzyme UI testing library and went to a React testing library. They migrated in six weeks, and they did a really nice write-up about how they did it, AI-assisted.
+
+</details>
+
+Asana 也做了同样的事。大约花了两周时间，不过这里面有些细节，因为他们在这之前花了好几年做准备。而且再说一次，这些实际上几乎是对测试套件的完全重写，而不只是替换一个库。里面有一些很有趣的细节。
+
+<details><summary>Original English</summary>
+
+Asana did the same thing. In about two weeks, there's some nuance there, because they spent a few years before doing it. And again, these are practically full rewrites of test suites. It's not replacing a library. There are some interesting details there.
+
+</details>
+
+Uber 用四个月时间从 JUnit 4 迁移到了 JUnit 5，这涉及数百万行代码。换作以前，这真的得苦哈哈地干好几年。所以这些事情现在变得更便宜、更好、也更容易了。
+
+<details><summary>Original English</summary>
+
+Uber moved from JUnit four to five in four months, which meant those millions of lines of code. And again, it literally would have taken them just years, clogging away beforehand. So these things are just cheaper and better and easier.
+
+</details>
+
+Agentic 生成的 issue 正在上升。来自 Linear 的最新数据显示，在他们的平台上，白线是人类创建的 issue 工单，蓝线是 agentic 或 MCP 创建的工单。他们平台上由 agentic 创建的工单数量首次超过了人类创建的工单。这真的很惊人，你可以看到过去几个月里它急剧上升。
+
+<details><summary>Original English</summary>
+
+Agentic-generated issues are on the rise. Fresh data from Linear shows that on their platform, the white line is human-created issues tickets, and the blue line is agentic or MCP-created tickets. And for the first time, more agentic-created tickets are happening on their platform than human-created ones. That's really, and you can see the sharp rise in the last few months.
+
+</details>
+
+我们还看到，这是关于 agentic Pull Request 的数据，仅由 agent 处理的 PR 正在上升。就在七月和八月，agentic PR 激增。抱歉，我指的是仅由 agent 审查、没有人类审查的 PR，这也是一个非常有趣的趋势。
+
+<details><summary>Original English</summary>
+
+We're also seeing, this is about agentic pull requests, agent-only pull requests are on the rise. So just in July and August, agentic pull requests are spiking. Sorry, agent-only review pull requests where no human reviews it, which is also a very interesting trend.
+
+</details>
+
+这是来自 GitHub 的数据源，展示了 agent 生成的 PR 是如何爆发式增长的。一月份有 770 万个。具体数字不如趋势重要。到八月份，仅由 agent 生成的 PR 增长了将近 10 倍。这就是 agentic 软件工厂在发挥作用。
+
+<details><summary>Original English</summary>
+
+This is data source from GitHub on how agent-generated PRs are just exploding. In January, there were 7.7 million. The number is less important than the trend. Nearly 10x increase by August, agent-only. So this is the agentic software factory at work.
+
+</details>
+
+Skills 的使用也在变得越来越主流，越来越多的人在用。这是来自 Factory AI 的数据，他们看到大约 80% 多的用户在使用 AI skills。相比之下，二月份的时候这个比例只有 30% 多，所以它确实正在走向主流。
+
+<details><summary>Original English</summary>
+
+And skills usage is also going more mainstream, more people are doing it. This is data from Factory AI, where they're seeing about 80-something percent of their users use AI skills. So it's just, again, going kind of mainstream, compared to February, when it was 30-something percent.
+
+</details>
+
+成本对你们很多人来说是个大问题，你们肯定都知道。早在五月份，就已经出现了公司普遍担心成本的趋势。差不多就是那个时候，Uber 用光了年度 AI 预算的消息上了新闻，Claude Code 也越来越流行，AI 变得越来越贵。现在到了九月份，很多大公司已经成功控制住了成本曲线，通过投资开源模型、更智能的路由等方式，把每个 token 的成本降低了大约 50%，使整体成本保持平稳。
+
+<details><summary>Original English</summary>
+
+Cost is a big concern for a lot of you, like, you will know this. But back in May, there was already a widespread trend about companies worried about cost. This was around when it was, made it news that Uber blew through its annual budget for AI, and Claude code was becoming more popular, AI was getting more expensive. Now, by September, a lot of the large companies have managed to take control of their cost curve, and they're cutting back costs by, per token cost about 50%, keeping costs flat after investing in open models, smarter routing, and so on.
+
+</details>
+
+另一个有趣的趋势是工程专业分工的消失。在 OpenAI 内部，我采访了 ChatGPT 的工程负责人 Solomon Chaturi，他说虽然他早就怀疑工程上的专业分工可能会消失，但还是惊讶于这发生得如此之快。去年他们还在招 iOS 和 Android 专业工程师。今年不招了，因为在他们看来，有了 Codex 或大语言模型，任何人都能把这个工作做到足够好的水平，这非常非常有趣。
+
+<details><summary>Original English</summary>
+
+Another interesting trend is the disappearance of engineering specializations. Inside OpenAI, I talked with Solomon Chaturi, ChatGPT's head of engineering, and he said that although specializations in engineering would, he suspected it would go away, he's still surprised how quickly it has happened. Last year, they were still looking for iOS and Android specialized engineers. This year, they're not, because with Codex, in their case, or LLMs, they feel that anyone can do the work at a good enough level, which is a very, very interesting one.
+
+</details>
+
+我在前端和移动端经常看到这种情况。大多数工程师本来就对后端有所了解，反过来也一样。前端工程师现在能做更多后端工作了。
+
+<details><summary>Original English</summary>
+
+And I'm seeing this a lot for front-end, mobile. I mean, most engineers have been familiar with backend, the same thing. A front-end engineer can do more backend now.
+
+</details>
+
+项目越来越多地由一两名工程师完成。在 Anthropic 内部，我采访了 Claude Platform 的工程负责人 Caitlin Les，她说得非常简单：“在一个单独的项目上，你通常不能让超过一两名工程师同时工作。因为这些工程师已经在同时跑好几个 agent 了。作为一名工程师，你已经在和自己的 agent 们斗智斗勇，因为它们会互相踩脚。所以你最多只能再带一名同样带着自己 agent 的工程师。而且顺便说一句，在我交流过的初创公司里，一个人做的项目正变得越来越普遍。”
+
+<details><summary>Original English</summary>
+
+Projects are increasingly being done by one or two engineers. So inside Anthropic, I talked with Caitlin Les, head of engineering at For Claude Platform, and she just put it out so simple. She said, "On an individual project, you cannot often have more than one or two engineers working on it. This is because these engineers are already running several agents. And so as an engineer, you're already fighting against your agents, which those agents are stepping on each other's toes. So there's only, you know, maximum one other engineer you can do, you can take who will also bring their agents, because now you're looking at, you know, a lot of individuals doing it. And one-person projects are becoming so much more common inside of startups, who I'm talking with, by the way."
+
+</details>
+
+其他一些变化。团队正在变小。我们到处都能看到这一点。这算是由前面的观点自然推导出来的。
+
+<details><summary>Original English</summary>
+
+Some other changes. Teams are getting smaller. We're seeing this everywhere. This kind of comes logically from the points before.
+
+</details>
+
+整个行业的初级工程师招聘都在减少。下降幅度不算剧烈，但一直在放缓。我们在 The Pragmatic Engineer 和其他地方看到的数据都显示，内部招聘一直在不断走低。另外，agentic 基础设施终于成了一门独立的学科。
+
+<details><summary>Original English</summary>
+
+There's less junior hiring happening across the industry. It's fallen, not dramatically, but it just keeps going slower. We're seeing data inside of Pragmatic Engineering elsewhere about inter-hiring just keeping going lower and lower. And agentic infra is finally its own discipline.
+
+</details>
+
+变化真的非常多。我们刚刚一口气过了 16 件不同的事情。我只是在把这些信息抛给你们，尽量讲得简洁一点，但确实有太多事情在同时改变。而且我想强调的是，这些变化都发生在过去 12 个月里。在此之前，除了初级工程师招聘减少之外，这些事情基本都不是真的。
+
+<details><summary>Original English</summary>
+
+So this was a lot of changes. I mean, we went through 16 different things. I was just throwing things at you. I was trying to keep it concise, but just so many different things are all changing. And these changes, I want to stress out, these are the last 12 months. Before, none of these were really true, maybe except for the junior hiring one.
+
+</details>
+
+### 哪些事情没有发生变化
+
+那么，什么没有变呢？虽然行业正在发生变化，但我们并没有像 Meta 那样试图彻底颠覆自己。不过有些事情确实没有变。
+
+<details><summary>Original English</summary>
+
+So what did not change? Because, you know, the industry is not, like, we're not pulling a meta where we're trying to disrupt completely ourselves, but it is happening. Some things have not changed, though.
+
+</details>
+
+第一点是团队仍然是工作的基本单元。在 Anthropic 内部，我很高兴听到团队依然非常重要。
+
+<details><summary>Original English</summary>
+
+Number one is the teams is remained as the unit of work. Inside of Anthropic, I was pretty pleased to hear that teams are a big thing.
+
+</details>
+
+Caitlin 又跟我说了这件事。她说：“我听有些人说，‘哦，我们只有两个人和一堆 agent。’”然后她说：“我们不是这样的。我手下依然有团队，他们的职责是负责一块软件、负责值班 on-call 等等。虽然每个人都有 AI 加持，但团队的规模和形态依然和以前相似。”
+
+<details><summary>Original English</summary>
+
+And again, Caitlin told me this. She said, "One thing I've heard from some people is, 'Oh, we have two humans and a bunch of agents.'" And then she says, like, "This is not where we're at. I still have teams whose job is to own a piece of software, own on-call, and so on. And while each of these humans is supercharged by AI, the size and the shape is still similar, they still have two pieces of teams, like before."
+
+</details>
+
+顺便说一句，OpenAI 也是这样。当你看任何 agentic 产品时，背后都是团队。大家会休假，会互相激发灵感，会互相碰撞出能量，会维持高标准，会互相问责。这些东西不会消失。别听任何人说“两个人和一堆 agent”就能组成一个团队，那顶多只能算一个一次性的项目。
+
+<details><summary>Original English</summary>
+
+Same thing, by the way, with OpenAI. Same thing, and when you look at any agentic product, it's with a team, right? Like, people go on vacation, they create energy with each other, they inspire each other, they hold a high bar, they keep each other accountable. This is not going anywhere. Don't let anyone tell you that the, you know, two people and a bunch of agents, that's not going to be a team, that will be a one-off project, maybe.
+
+</details>
+
+对于复杂工作，规划依然必不可少。比如在 Anthropic 内部，Caitlin 告诉我，对于更复杂的基础设施相关产品，他们的规划方式和她几年前在 Stripe 等公司工作时相比并没有太大变化。即使构建速度变快了，做错东西依然是浪费。规划对于应对基础设施复杂性、对齐团队、与客户沟通都尤为重要。我认为这一点不会改变。
+
+<details><summary>Original English</summary>
+
+Planning has remained for complex work. Inside of Anthropic, for example, they, Caitlin told me that for the more complex infrastructure-related products, they, planning hasn't changed much from, for example, like, you know, years back when she worked at Stripe and so on. And building the wrong thing is still a waste, even when building is faster. Planning is especially important for infra-complexity, aligning teams, communicating with customers. I think that this is not changing.
+
+</details>
+
+测试和验证依然非常重要。比如在 Anthropic 内部重写了 Bun 的 Bun 团队的 Jarred Sumner，他说 AI 几乎写了所有代码，但我们也几乎让 AI 写了所有测试。在 AI 之前，对于生产级软件，我们花在写测试上的时间和写代码的时间差不多，这一点没有变，比例没有变。他强调你必须有一种方式来信任你的代码，而测试可能是最好的方式。当然还有不同层次的测试，形式化验证也开始变得越来越流行，但我们必须验证我们产出的代码。
+
+<details><summary>Original English</summary>
+
+Test and validation remains important. Jared Summer on the, we know this, but this is, for example, Jared Summer on the Bun team, who rewrote Bun inside of Anthropic. He said that the AI writes pretty much all code, but we have all, write the AI write pretty much all tests. Before AI, for production-ready software, we spent about the same time writing tests as we did on writing code, and this has not changed, the ratio has not changed. And he is stressing that you need to have a way to trust your code, and trust are, he says, are probably the best way to do so. There are, of course, different layers of testing, kind of formal verification is also starting to become more popular, but we need to validate this code that we're producing.
+
+</details>
+
+<!-- chunk 2/2 -->
+
+这一点也很有趣。我一直听说非工程师现在也能把代码发布到生产环境了。过去一周我到处问人，这件事到底有没有发生。答案是没有，他们并没有把代码发布到生产环境。
+
+<details><summary>Original English</summary>
+
+This is an interesting one. I keep hearing about how non-engineers are now able to ship production code. And I've been asking around the past week, everyone, if this is happening. And no, it's not. They're not shipping to prod.
+
+</details>
+
+他们是在搭建网站，是在 Slack 里 @ 工程师说，哦，这里有个 bug，你们能看看吗？有时候那个 Slack bot 可能会创建一个 Pull Request。但那些人通常甚至不知道 Pull Request 是什么，他们并没有在发布生产代码。
+
+<details><summary>Original English</summary>
+
+They are building websites. They are tagging in Slack saying, oh, this is the bug. Can you look into it? And sometimes that Slack bot might create a pull request. But those people typically don't even know what a pull request is, and they are not shipping production code.
+
+</details>
+
+他们只是在提醒工程团队有 bug。但是在我看过的每一家公司、每一家初创公司，从 Linear 到 Cursor 再到 OpenAI，你都不会看到非工程师以任何形式推送生产级代码。所以这件事至今还没有发生，而且顺便说一句，我也不确定以后会不会发生。
+
+<details><summary>Original English</summary>
+
+They are alerting the engineering team to bugs. But engineers, every company, every startup, from Linear to Cursor to OpenAI, I've seen, you don't have non-engineers push production-ready code in any shape or form. So this is still not happening, and I'm not sure if it will, by the way.
+
+</details>
+
+还有一点也很有意思。所有的旧模式都在被重新发现。我跟 Matt Pocock 聊过，他是 GrilleMe skill 的创作者，也是一位知名的教育者。
+
+<details><summary>Original English</summary>
+
+And then, this is interesting. All patterns are being rediscovered again. I talked with Matt Pocock, the creator of the GrilleMe skill and a well-known educator.
+
+</details>
+
+他告诉我，自从在《程序员修炼之道》这本书里发现了“曳光弹”（tracer bullets）这个词之后，他就开始钻研各种书籍。他在寻找能让 agent 表现更好的关键词和引导词。于是他开始读老书，读到了《软件设计哲学》，接触到了深模块（deep modules）和浅模块（shallow modules）的概念。他发现，当他把这些词说给 AI 听时，它写出的代码质量更高。
+
+<details><summary>Original English</summary>
+
+And he told me that after he discovered the term tracer bullets from the Pragmatic Programmer book, he started to dive into different books. He was looking for keywords, for leading words where the agent does better work. And he started to read the old books. He came across the philosophy of software design, where he got into like deep modules and shallow modules. And he figured that when he says these words to the AI, it writes better code.
+
+</details>
+
+谁能想到呢？一方面，模型本来就是用这些内容训练出来的。另一方面，我猜这些方法就算用来引导 AI 也依然管用。太有意思了。
+
+<details><summary>Original English</summary>
+
+Who would have thought? Like, on one end, it was trained on it. On the other end, those methods, I guess, work even with guiding the AI. Fascinating.
+
+</details>
+
+### 什么崩溃了
+
+好，我们已经看过了什么变了、什么没变。接下来我想聊聊什么崩溃了。
+
+<details><summary>Original English</summary>
+
+So, we haven't seen what changed, what did not change. I'll talk about what broke.
+
+</details>
+
+代码数量以及我们对它的所有假设都彻底失控了。我们看到了 GitHub 的多次宕机，而且值得肯定的是，他们公布了到底发生了什么的数据。在三年的时间跨度里，每月推送的 Pull Request 数量、commit 数量、新建仓库数量大约增长了 5 倍。但在仅仅过去六个月里，增长幅度要大得多。
+
+<details><summary>Original English</summary>
+
+Code quantity and our assumptions about it have just gone out the wall. We see the GitHub outages, and they are publishing to their credit data on what's happening. The speed of how many pull requests are pushed per month, the commits, the new repos, in a three-year timeline, they're up about 5x. But in just in the last, like, six months, they're up by so much more.
+
+</details>
+
+GitHub 给我的数据实际上显示，他们……是的，他们再次看到纯 agent 生成的 Pull Request 增长了 10 倍，但在过去两个月里，Pull Request 总数翻了一倍。这包括了所有类型的 PR。增长速度实在太快了。
+
+<details><summary>Original English</summary>
+
+Data that GitHub gave me actually showed that they're... Yeah, so they're seeing, again, that 10x increase in agentic-only pull requests, but in the last two months, pull requests have gone up 2x. That includes everything as well. It's just speeding up really quickly.
+
+</details>
+
+代码审查彻底完了。我跟一位要求匿名的工程师聊过，他说出了很多人的心声。所有人都在走过场，装作在做代码审查，但面对涌来的海量变更，他观察到大家只会找阻力最小的路走。有些队友干脆放弃了，对所有 PR 都回一句“看起来没问题”。在这家初创公司内部，他们正逐步淘汰代码审查本身，因为它根本行不通。
+
+<details><summary>Original English</summary>
+
+Code reviews are just done for. I talked with an engineer who asked not to put his name on here, but he said what a lot of people are saying. Everyone is playing the theater of doing reviews, but with the volume of changes that are thrown your way, he observed that people just find the passive least resistance. Some teammates just give up, and this issue looks good to me on all of them. Inside this startup, they're gradually starting to phase out code reviews themselves because it just doesn't work.
+
+</details>
+
+抱歉，我就把这些叫做“僵尸代码审查”。这种情况随处可见。如果你的团队还在做代码审查，那你们很可能其实并没有在做。除非你们已经砍掉了 80% 的代码审查，或者不再强制要求。
+
+<details><summary>Original English</summary>
+
+Like, I'm sorry, I just call these zombie code reviews. It's happening everywhere. If your team is still doing code reviews, you're probably not doing code reviews. If you're... Unless you've cut out and you're not doing code reviews on 80% of them, or you're not mandating them.
+
+</details>
+
+在 Ramp 内部，他们已经开始说，听着，我们不会……我们信任你们，对于某些非关键部分的代码可以不做代码审查。我觉得会有更多公司这么做。
+
+<details><summary>Original English</summary>
+
+Inside of Ramp, they have started to say, like, look, we're not gonna... We're gonna trust you to not do code reviews for certain non-critical parts of code. And I think more companies will do that.
+
+</details>
+
+质量和可靠性……你在每一款软件里都能看到这种情况。它正在崩溃。一切都在崩溃。
+
+<details><summary>Original English</summary>
+
+Quality and reliability is... You can see this in every software across. It's just breaking. Everything is broken.
+
+</details>
+
+有些人会去关注、谈论这件事。你看看不同的网站。就在我平时用的网站里，从 Spotify 到 Substack，我一直都能看到各种小毛病。显然，大家都在用 agent 发布更多东西，或者说 agent 在发布更多东西，现在到处都能看出来。
+
+<details><summary>Original English</summary>
+
+Some people can lean about, talk about it. You look to different sites. I see it all the time in just the sites I use, from Spotify to Substack to a lot of paper cuts. Clearly, people are shipping more with agents or agents are shipping more, and you can see it everywhere right now.
+
+</details>
+
+这点也很有意思：基础设施容量。我们知道整个行业都缺 GPU，但除非你是 AI 实验室或推理公司，或者想采购 GPU 的 AI 初创公司，否则你不会太担心这件事。内存也短缺，这意味着内存更贵了，但同样，我们大多数人不会太直接感受到。
+
+<details><summary>Original English</summary>
+
+This is interesting. Infracapacity. We know there's a GPU shortage across the industry, but unless you're an AI lab or an inference company, you're not gonna worry too much about it. Or an AI startup that wants to get GPUs, then you will be worried. There's a memory shortage, which means memory is more expensive, but again, most of us will not see too much of that.
+
+</details>
+
+让我非常惊讶的是，对于那些只运行普通工作负载的云公司来说，CPU 也开始短缺了。获取 CPU 变得越来越难。我最近刚在 Pragmatic Engineer 里写过这件事，举了一堆例子，包括来自 turbopuffer 和 Anthropic 的。以前订购 CPU 或服务器，交货期通常是一到两周。现在已经涨到了六个月。
+
+<details><summary>Original English</summary>
+
+What I was interested to... Very surprised to hear is there's a CPU shortage as well for cloud companies that are running just, you know, normal workloads. It's starting to get harder and harder to secure your CPUs. I covered this in the Pragmatic Engineer just very recently with a bunch of examples, including from TurboBuffer, from Anthropic. Ordering a CPU or a server used to take one to two weeks of backordering time. It's now up to six months.
+
+</details>
+
+在云服务商那里，如果你是中型客户，你在某些区域根本无法预留 CPU，有些区域甚至完全停止接单了。有些公司已经在为要到十二月才能到货的 CPU 容量付费了，因为那是他们唯一能拿到货的方式。太疯狂了。
+
+<details><summary>Original English</summary>
+
+Inside of cloud providers, you cannot... If you're a mid-sized customer, you cannot reserve CPUs in certain regions, or in some regions, no more orders can be taken at all. And some companies are paying for CPU capacity that is not arrive, is not... will not arrive until December, and they're paying for it because that's the only way they can get it. It's manic.
+
+</details>
+
+另一件崩溃的东西是我们的专注力和生产力。我引用了 Linear 的 Dima 说的一句话。我跟他聊得非常深入。Dima 在 AI 出现之前就是一位非常出色的工程师。他告诉我，现在的上下文切换实在太多了。永远有另一个 agent 在等你回复。而且，工作量也大了很多。
+
+<details><summary>Original English</summary>
+
+Another thing that broke is our focus and our productivity. I just took one quote from Dima, also at Linear. I had a really good conversation with him. He said, like, look, Dima is an amazing engineer from before AI as well. And he told me, there's just a lot of context switching. There's always another agent that waits your response. And also, it's such a lot more work.
+
+</details>
+
+他非常坦诚。他说，AI 刚开始普及的时候，我觉得自己比同行高效多了，因为他们要花一天做的事，我一两个小时就做完了，感觉太棒了。然而，现在这已经成了基本预期——每个人都得并行处理多件事。结果他反而觉得自己比 AI 之前工作量更大了。如果你也有这种感觉，值得反思一下，因为很多人都有同感。
+
+<details><summary>Original English</summary>
+
+He was really honest. He said, like, look, when AI was ramping up, I felt more productive than my peers because I did in an hour or two what it took them a day, and it was awesome. However, now this has become the baseline expectation, that everyone does parallel things. And so, he ends up feeling as having more work compared to pre-AI. It's worth reflecting if you're feeling like that, because a lot of people are feeling like this.
+
+</details>
+
+最后是工程领导层。工程领导层确实出了一些问题。在座有很多工程领导者，我很高兴你们还没有离开这个行业。但确实有很多人离开了。我对这件事做过深入调查，大约跟 20 到 25 位正在休职业空窗期、或者打算休职业空窗期的工程领导者聊过。原因有很多，我简要列出几个最主要的。
+
+<details><summary>Original English</summary>
+
+Finally, engineering leadership. Yeah, there's something going on with engineering leadership. A lot of you are here, so I'm glad that you've not walked out the door. But a lot of people have walked out the door. I did a deep dive on this. I talked with about like 20, 25 engineering leaders who are either taking a career break or will be taking a career break. And there's a lot of reasons for this, but the main ones, I'll just list it briefly.
+
+</details>
+
+工程领导者的工作变得糟糕多了，难多了。由于“创始人模式”以及对 AI 的预期，一些创始人逼着你裁掉一半团队；另一些创始人则逼着你在 AI 支出翻倍的同时让营收也翻倍，等等。这些预期都不切实际。想把工作做好变得难多了。
+
+<details><summary>Original English</summary>
+
+The job of an engineering leader just got a lot worse, a lot harder. Some of the... Because of founder mode, expectations with AI, some founders are pushing you to fire half the team. The other are pushing you to show revenue going 2x when AI spend go 2x, and so on. Unrealistic expectations. It's just harder to do a good job.
+
+</details>
+
+很多初创公司正在走下坡路，领导者们看得清清楚楚。你的股权变得一文不值，或者公司正走向破产。你试着扭转局面，但无能为力，于是你就彻底失望离开了。
+
+<details><summary>Original English</summary>
+
+Startups, many startups are losing, and leaders see that they're losing. Your equity is getting worthless, or the startup is on path to bankruptcy. So you just... You try to turn it around, you cannot, you check out.
+
+</details>
+
+很多初创公司采用 AI 工作流的速度不够快。如果在座的各位听过这个话题，就会知道职业稳定性也很重要。你在一家公司工作，两三年或四年后可能还在这里，但很大概率已经不在了。你想确保的是，如果这里行不通，或者出现了上述某种情况，你还能去别的地方继续做工程领导者。
+
+<details><summary>Original English</summary>
+
+A lot of startups are not adopting AI workflows fast enough. And if you are in this room, you will know that career stability is also important. You're working at a company, and you might work here in two years, or three years, or four years' time, but there's a good chance you won't. What you want to make sure is, if this doesn't work out, or it's one of the reasons above, you can go and work at another place, carry on being an engineering leader.
+
+</details>
+
+要做到这一点，你现在的公司就必须采用 AI 实践。你必须跟着世界的变化而变化。而当公司没有这么做时，这就是我在很多工程领导者身上看到的情况：你被困在行动迟缓的组织里，未来两三年还在用 2022 年的方式工作。你的职业生涯就会掉进坑里。
+
+<details><summary>Original English</summary>
+
+To do that, your current company should adopt AI practice. You should be changing how the world is changing. And when it's not, that's what I see a lot of engineering leaders with. This is slow-moving organizations where you are stuck, working in the same way as in 2022 for the next two or three years. You will go in the career kind of hole.
+
+</details>
+
+那团队规模变小了呢？团队变小了，你需要的领导者就少了。很多团队缩小规模的同时，中层管理也被裁掉了。有时候确实不再需要那么多人了。
+
+<details><summary>Original English</summary>
+
+What about smaller teams? What's smaller teams? You need fewer leaders. A lot of smaller teams come with middle management being cut as well. Sometimes they're just a lot less need for this.
+
+</details>
+
+兼职 CTO（fractional CTO）正变得出奇地受欢迎，尤其是在纽约、旧金山，甚至可能还有西雅图这样的大都市中心。一些主动辞职的工程领导者，现在根本不想回去，因为太混乱了，但他们愿意做兼职 CTO。这些公司都想全职招人，但这些兼职 CTO 们不想全职回去。这是一个非常有趣的趋势。
+
+<details><summary>Original English</summary>
+
+Fractional CTO work is becoming surprisingly popular, especially in metro hubs like New York, San Francisco, maybe even Seattle. So some of these engineering leaders who quit voluntarily, they just don't want to go back right now because it's too messy, but they will do fractional CTO work. And all these fractional CTOs want to be hired full-time, but they don't want to go back full-time. It's a very interesting trend.
+
+</details>
+
+还有，房间里的大象是：AI 初创公司给高管开出的总薪酬，有时甚至是现金薪酬，都远高于非 AI 初创公司。你看 Anthropic 正在把每一家大型上市公司的 CTO 挖过去当 IC，或者带一个小团队。他们给的钱也更多。这也是公开的秘密之一。
+
+<details><summary>Original English</summary>
+
+Also, I mean, elephant in the room, the AI startups will pay way more total compensation, sometimes even cash compensation, than non-AI startups play execs. You see how Anthropic is getting the CTOs of every single major publicly traded company to join as an IC or someone with a small team. They're also paying more. That's also one of the open secrets.
+
+</details>
+
+很多在座这样的领导者意识到自己其实是一线实干派。如果你想创业，现在是绝佳时机，如果你有背景和履历，大概还能拿到风投融资。最后，有些人只是倦怠了，觉得现在适合休息一下，等尘埃落定，过一阵子再回来。
+
+<details><summary>Original English</summary>
+
+A lot of leaders, like you are, realize you're hands-on. If you want to do a startup now is a perfect time, you can probably also reach VC funding if you have the background and you have the pedigree. And finally, some people are just burnt out, feeling it's a good time to take a break, see things settle, and then come back a bit later.
+
+</details>
+
+### 接下来会发生什么
+
+那么在这一切之后，接下来会发生什么？有几件事我非常确定正在发生，而且将会继续发生。
+
+<details><summary>Original English</summary>
+
+So what comes next after all of this? Here are a couple of things that I'm pretty, pretty certain that are happening and will happen.
+
+</details>
+
+第一件是云端 agent 和 harness。只要有点工程资源的公司都在做这件事，原因有很多。以 Ramp 为例，他们目前正在做最先进的 agentic harness 之一，对他们来说非常好用，远胜于 Codex、Claude Code 或其他任何工具。我跟他们详细聊了为什么要这么做，他们有三个原因。
+
+<details><summary>Original English</summary>
+
+First one is just cloud agents and harnesses. Everyone with some engineering resources are doing it for many reasons, but with Ramp, Ramp is doing one of the most advanced, right now, one of the most advanced agentic harnesses that works really well for them, way better than Codex or Clockcode or any of them. And I talked with them in detail on why they're doing it, and they do it for three reasons.
+
+</details>
+
+第一，本地机器比云端受限得多。第二，他们非常重视前端，在云端搭建的前端工具链比本地机器更好用。第三，他们本来就想要远程开发环境，这样做正好一举两得。
+
+<details><summary>Original English</summary>
+
+One, local machines are a lot more limited than the cloud. Two, they can actually just... They're huge on front end. They build better front-end tooling in the cloud than they have on local machines. And three, they wanted to have remote developer environments anyway, and this just kind of like, it kills two birds with one stone.
+
+</details>
+
+这种方法唯一的问题是，如果遇到 CPU 短缺，获取资源可能会稍微麻烦一点，但同样，这只是个小细节。已经有这么多公司在做了，而且还会有更多公司跟进。
+
+<details><summary>Original English</summary>
+
+The only problem with this approach is when you have a CPU or shortage, it might be a little bit trickier to secure, but again, it's a small detail. So many other companies are doing it, and so many will follow.
+
+</details>
+
+这又是 Linear 的 Dima。我问他，你对云端开发和本地开发怎么看？他说，他以前是本地开发的忠实粉丝，而且整个行业在 DevPods（这是我们以前在 Uber 做过的东西）和云端开发工具方面仍然落后。但是，他对未来改变了看法，现在他认为云端才是未来，因为每次他在云端启动任务跑起来，都不会霸占他的本地机器。它更快、更轻松，等等。这绝对是未来。
+
+<details><summary>Original English</summary>
+
+This is, again, Dima from Linear. I asked Dima, like, hey, Dima, what do you think about cloud versus local? And he said, like, he was such a big fan of a local development, and the industry is still lagging behind on DevPods, that was something we did at Uber, and tooling for cloud development. However, he changed his mind about the future because he's now sees cloud as the future because whenever he kicks off stuff grinding in the cloud, it doesn't hawk his machine. It's faster, easier, et cetera. This is definitely future.
+
+</details>
+
+我们将不再阅读代码。这话不只是我说的，也来自 Charity Majors——她可是个出了名的怀疑论者，我非常喜欢她。但在播客里，我们聊到了这样一个问题：要怎样你才会放心在不阅读、不理解代码的情况下直接发布它？
+
+<details><summary>Original English</summary>
+
+We are... We will stop reading the code. This doesn't just come from me. It comes from Charity Majors, who is such a big skeptic, and I love her. But on the podcast, we were talking about, like, what would it take for you to be comfortable shipping code without reading and understanding it?
+
+</details>
+
+因为运维一直是这么做的，QA 也一直是这么做的。这不是“会不会”的问题，而是“什么时候”的问题。它正在到来。
+
+<details><summary>Original English</summary>
+
+Because this is what Ops have been doing. This is what QA have been doing. And this is not an if, it's a when. It's coming.
+
+</details>
+
+我们都在搭建、或者即将搭建一种新型的内部基础设施。这意味着如果现在还没有，评估（evals）也将成为 CI/CD 的一部分。我们会不断迭代这些 agentic 工厂。agent 将成为部署、可观测性、事故管理等环节的一部分。再说一次，这已经在发生了，而且只会越来越普遍。
+
+<details><summary>Original English</summary>
+
+We're all building... We will be building out, or are building out, a new type of internal infra. This means evals will be part of CICD if it's not already. We will have these agentic factors that we keep iterating on. Agents will be part of deployments, observability, incident management, and so on. And again, it's already happening, and will just keep happening even more.
+
+</details>
+
+我们将迎来一波重构浪潮，比如迁移、重写。重构变得这么容易、这么便宜，为什么不做呢？而且，这也是一个零风险练习这些 agentic 技能的好机会。
+
+<details><summary>Original English</summary>
+
+We will have a refracting wave, like migrations, rewriting. I mean, look, when it's... When it's so easy to... Or cheaper to refactor, why not do it? Plus, it's great exercise to, like, use risk-free some of these agentic skills.
+
+</details>
+
+对 AI 的熟练度和积极态度将成为招聘和求职的基本门槛。我跟一位在多家初创公司担任过工程总监的人聊过，他说他们在招聘流程中已经开始筛选候选人对 AI 的积极态度了。他说，我们不只是想找人加入，我们想找愿意帮我们突破 AI 构建极限的人。作为领导者，要知道这就是现状，无论是你招人还是你去面试，都是如此。
+
+<details><summary>Original English</summary>
+
+AI fluency and positivity will be a baseline for hiring and to be hired. I talked with a engineering director at a series of startups who said that they have started to screen for AI positivity in their hiring process. He said, we just don't want people to join. We want people to join who wants us help to push the limits of what we can build with AI. As a leader, just know this is the case, and this is true when you're hiring, and also it's true when you are interviewing.
+
+</details>
+
+达到 AI 成熟度是很多公司都会去做的事。初创公司可能觉得自己已经做到了，大公司则会全力推进。这是二月份在 Pragmatic Summit 上 Laura Tacho 提到的。她说，行动更快、更成熟的组织做法不同：他们从业务结果出发倒推，构建一个能减少交接、加速学习并消除摩擦的 agentic 系统。
+
+<details><summary>Original English</summary>
+
+Getting to AI maturity is something that so many companies will be doing. Startups might think they're already there. Larger companies will be pushing for it. This is from Laura Tacho, who was at the Pragmatic Summit in February. She's saying that orgs who are moving faster and maturing do something different. They begin with a business outcome and work backwards from there, and they build an agentic system that reduces the handoffs, increases learning, and removes friction.
+
+</details>
+
+这些话听起来有点宏观，但方向是对的。她说，错误的做法——也是最容易的做法——是在个人层面做一些简单的自动化。而难但正确的做法，也是我们所有领导者应该去做的，是构建团队级甚至公司级的 agentic 系统。这就是为什么你会看到所有这些 AI 基础设施的建设，因为只有那样才能做到。
+
+<details><summary>Original English</summary>
+
+Now, all of this is a little bit high level, but is the right direction. And she's saying that the wrong way to do things is... The easy way to do is do an individual level, simple automations. But what's hard to do, but what all us leaders should be doing, is doing team-level agentic systems, or even company-level agentic systems. That's why you'll see all of that AI infra happening, because that's how you do it.
+
+</details>
+
+最后，拥有深厚领域知识的工程师将变得抢手得多。昨天，《Google 软件工程》的作者 Titus Winters 跟我说了件特别有意思的事。我很喜欢 Titus。他说，无论在哪里想成功，你都需要三样东西：智力、智慧和魅力。智力意味着你知道怎么做；智慧意味着你知道该做什么；魅力意味着你能说服别人去做。
+
+<details><summary>Original English</summary>
+
+Finally, engineers with deep domain knowledge will be so much more in demand. Titus Winters, yesterday, author of Software Engineering, Google, told me something such interesting. I love Titus. He said, what you need to succeed anywhere, intelligence, wisdom, and charisma. You need intelligence, meaning you know how to do it. Wisdom means you know what to do, and charisma means you convince others to do it.
+
+</details>
+
+现在，当智力变得司空见惯——也就是说有了 AI，“怎么做”变得非常廉价和普及时，智慧和魅力就变得重要得多。作为领导者，尤其要记住这一点。我不是说完全不用关注智力，但他确实说到了点子上。
+
+<details><summary>Original English</summary>
+
+Now, when intelligence becomes commonplace, or, you know, with AI, the how to do it becomes just very cheap, widespread, wisdom and charisma become much more important. As leaders, especially remember this one. And I'm not saying, you know, don't focus on intelligence at all, but he has a point here.
+
+</details>
+
+### 工程领导者该如何应对
+
+那么，在这个新世界里，作为工程领导者该如何茁壮成长？我的建议是：让你的职业生涯面向未来。如果你现在还没亲自动手写代码，就赶紧上手；当然你们大多数人本来就在写。保持亲自动手构建软件、发布到生产环境。
+
+<details><summary>Original English</summary>
+
+So, in this new world, how do you thrive as an engineering leader? My advice is future-proof your career. Get hands-on if you're not already, but most of you are. Stay hands-on building software, shipping to production.
+
+</details>
+
+你会听到很多这样的故事。隔壁会场的 Will Larson 是一个 50 人工程组织的首席产品与技术官。他在过去 15 个月里发布到生产环境的代码量，比过去五年甚至十年加起来还要多。如果他能做到，你也能做到。
+
+<details><summary>Original English</summary>
+
+You will hear stories. Will Larson, in the other room, he's chief product and technology officer at a 50-person engineering organization. He has shipped more code into production in the past 15 months than in the past, like, five or 10 years combined. And if he's doing it, you can do that as well.
+
+</details>
+
+构建能帮助团队和公司成功的 AI 基础设施系统，而且你也要亲自参与其中。用 AI 消除自己工作、团队工作和公司工作中的摩擦。还有，不要外包你的学习。用 AI 让自己变得更强。对于重要的事情，不要直接甩手交给它，否则你不会取得进步，而你的同行却会。
+
+<details><summary>Original English</summary>
+
+Build out AI infra systems that help your team and your company succeed, and you'll also get hands-on with this. Use AI to remove friction from your own work, from your team's work, and from your company's work. And don't outsource your learning. Use AI to get better. Don't, for the important stuff, don't kind of hand it off, and, you know, like, you're not gonna get ahead, but your peers will do it.
+
+</details>
+
+最后，接受一个现实：你现在大概会少做一些人员管理。现在确实不是做这个的时候。IC 们对此的期待也不像以前那么高了。我们甚至还不知道那条职业路径未来会是什么样子。我们会想明白的，也会回到那条路上。但目前，这并不是上级和创始人们对你的主要期望。
+
+<details><summary>Original English</summary>
+
+And finally, accept that you'll probably do just do less people management for now. This is not really the time. ICs don't expect it as much. We don't even know what that career looks like. We will figure it out. We will get back to it. But also, this is not your main expectation from above, and for founders, and so on.
+
+</details>
+
+最后，积极拥抱变化，比以前更努力地学习，你会没事的。我跟 Peter Mattis 有过一次非常鼓舞人心的对话。他同样构建过很多令人难以置信的软件。他是一家大约 600 人、其中有一百多名工程师的公司的 CTO（如果我没记错的话）。他曾经一度脱离一线，做不再亲自动手写代码的工程领导者，而现在他又回到了动手写代码的状态。
+
+<details><summary>Original English</summary>
+
+Finally, just lean in, learn more before, and you'll be fine. With Peter Mattis, I had such an inspiring conversation. Again, this person built so much incredible software. He is a CTO of, I think, a 600-ish person organization, 100 and something engineers, if I recall correctly. At some point, he went on to being a hands-off engineering leader, and now he's back to hands-on.
+
+</details>
+
+他告诉我，你就是得亲自下场。你得一直用这些 AI 工具，得逼着自己去学习。他说，我觉得我过去一年学到的东西，比过去五年加起来还要多。这挺不可思议的，因为他本来就是一位经验极其丰富的软件工程师，做过很多了不起的软件。
+
+<details><summary>Original English</summary>
+
+And he told me, you just gotta get in there. You need to be using these AI tools all the time. You need to push yourself to learn. He says that, I feel I've learned more in the past year than in the previous five years combined, which is weird because he's a wicked experienced software engineer, and he's built some amazing software.
+
+</details>
+
+最后，不妨问问自己：我当初为什么进入科技行业？你刚开始的时候，为什么选了这行？Peter 告诉了我他的理由。他说，我进入软件工程是因为我喜欢造东西。而现在，我可以造得更快，而且不用再像以前那样做那么多妥协。这有点累人，但也非常、非常令人兴奋。
+
+<details><summary>Original English</summary>
+
+And finally, just ask yourself, why did I get into tech? When you started? Why did you? Peter told me his reason. He said, I got into software engineering because I like building stuff. And now I can build faster and without some of the compromises I had before. It's a little bit exhausting, but it's also very, very exciting.
+
+</details>
+
+就说到这里，大家继续加油。欢迎关注 Pragmatic Engineer，我们在 Antecesis 展位见。谢谢大家。
+
+<details><summary>Original English</summary>
+
+So with this, just keep on keeping on. Check out the Pragmatic Engineer, and I'll see you at the Antecesis booth. Thank you.
 
 </details>
