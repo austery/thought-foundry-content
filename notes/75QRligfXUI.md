@@ -1,145 +1,454 @@
 ---
-author: 'House of El - AI'
+author: House of El - AI
 date: '2026-09-25'
 guest: ''
 layout: post.njk
 source: https://www.youtube.com/watch?v=75QRligfXUI
-speaker: 'House of El - AI'
+speaker: House of El - AI
 tags:
-  - ai-bubble
-  - tech-debt
-  - enterprise-ai
-  - capital-expenditure
-title: 万亿估值与归零债务：AI落地溃败引发的资本清算
-summary: OpenAI向投资者寻求天价估值之际，现实中的AI落地却深陷泥潭。从Flock Safety车牌监控滥用导致的百城解约与大裁员，到五角大楼AI军事打击识别失误，再到高达95%的企业AI项目折戟，资本市场开始看清AI基础设施债务加速贬值的残酷真相。
+  - ai-valuation
+  - debt-structure
+  - productivity-gap
+  - investment-risk
+title: AI行业估值泡沫与金融结构风险分析
+summary: 文章指出AI行业在员工离职、治理缺失及生产力兑现不足背景下，正追求极高估值。底层金融结构依赖层层债务与担保，若收入不及预期，风险将传导至普通投资者。
 insight: ''
 draft: true
 series: ''
-category: tech-trends
-area: tech-engineering
+category: investment-assets
+area: finance-wealth
 project: []
 people: []
 companies_orgs:
   - OpenAI
+  - SoftBank
+  - NVIDIA
   - Flock Safety
-  - Pentagon
-products_models: []
+  - Anthropic
+  - Oracle
+  - CoreWeave
+  - Man Group
+products_models:
+  - WhisperFlow Notetaker
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 估值神话与现实撕裂：从万亿美元预期到公众信任危机
+OpenAI 正在要求投资者给予其 1.5 万亿美元的估值。这将使其成为世界历史上估值最高的私营公司，比大多数国家的 GDP 还要高——这对那些国家来说多少有点尴尬。它比整个航空业加起来还要值钱，不过还是没有正在看这期视频的各位漂亮朋友值钱。
 
-在当前的科技资本市场中，**OpenAI**（生成式人工智能先驱企业）正在向投资者寻求高达1.5万亿美元的惊人估值。这一数字如果达成，将使其成为人类商业历史上估值最高的私人初创企业，不仅超越了全球绝大多数主权国家的国内生产总值（GDP），甚至比全球整个民航工业的整体市值还要高出数倍。然而，就在顶级资本为这种超级智能叙事疯狂下注的同一个月份，真实产业界中从事实际人工智能应用落地的企业与从业人员，却普遍陷入了前所未有的被动与自我怀疑之中。
+<details><summary>Original English</summary>
 
-在社交媒体与专业社区中，一边是AI领袖们不断宣扬自我迭代、通用超级智能（ASI）即将降临并重构人类文明的宏大图景；另一边则是普通公众与企业客户逐渐被一种强烈的幻灭感所笼罩。大量企业最初因追逐技术热潮而盲目引入自动化系统，甚至草率裁减基层员工，但随之而来的却是系统频频失误与交付质量劣化。更严峻的是，从各级城市政府紧急撤销AI合作采购协议，到前沿研究员与核心雇员频繁签署联名公开信对技术失控发出警告，整个产业正面临一场深刻的信任退潮。这种从狂热到刺骨寒意的转变，并不是全盘否定AI本身的工程潜力，而是表明技术落地的实际执行力与资本炒作之间已经出现了灾难性的鸿沟。
-
-<details>
-<summary>Original English</summary>
-
-OpenAI дҵаауеит Аинвесторцәа рыхәшьара лара асааҭ ак рыбжазы триллион доллар. Иара дҟасҵон Зегь реиҳа зыхә ҳараку Хаҭалатәи анаплакы адунеи аҭоурых аҿы. Атәыла аҩныҵҟатәи абзазара аасҭа акырӡа аҵанакуеит атәылақәа реиҳарак Абарҭ рзы маҷк иманшәалам атәылақәа. Еиҳа зыхә ҳараку Авиациатә индустриа зегьы Иааидкыланы, аха уеизгьы Абарҭ раҟара акыр иаԥсам ауаа ԥшӡақәа ари авидео иахәаԥшуеит.
-
-Аха, убри амзазы аусзуҩцә акомпаниақәа анапылаҟаҵаратә усқәа рнапы алакуп Интеллектуалла, аргама рхы иақәиҭыртәуеит. Шәара зегьы Уи убеит, ус акәӡами? X аҟны апостқәа Ахы рханы Аҽеиӷьтәра суперинтеллект и Ақьарсра ҳаԥсҭазаара. Агәарҭа, Акомпаниа ахылаԥшра, уи АИ ахархәоит, аусзуҩцәа аусура иалихуеит, избанзар зегьы ишырбо-ишраҳауа Уи ҭәымшьоит рхатә алыҵ ҟанаҵоит.
-
-Ақалақьқәа аԥыхра иаҿуп аиқәшаҳаҭрақәа, Аҭҵааҩцәа Адырга аартуп Асаламшәҟәқәа, аҩнуҵҟа иҟоу ауаа насгьы ари аиндустриа анҭыҵ ҿыц сҿыхоит. Ари еиҳа иӷәӷәахо иалагеит Аԥшьбатәи еиԥшуп аԥшьбарак. Насгьы Сара еснагь ус ҟасҵоит. Схынҳәуеит. Иара ахаҭа Атехнологиа џьашьахәуп. Илымоуп ииашоу Ишәатәу Апотенциал, аха ишԥа Уажәшьҭа сара снапы иануп Исҳәарц исҭаху, Абсолютнтәи арыцҳара. Ари сгәы снархьуеит.
-
-Убри аҟнытә Сара исҭахуп абри авидео х-хҭыск ааҳарԥшуеит. Аханы- Ауаа раԥхьа иҟарҵо Агәрахаҵара рцәыӡуеит акомпаниақәа анапылаҟаҵаратә усқәа рнапы алакуп Аҟәышра, уимоу урҭ акомпаниақәа Ҵабыргны азҵаара Аԥара еиҳаны ахаангьы. Аханы- ҩбатәи, АИ ииашаҵәҟьаны инаигӡоит Ақәыргәыӷрақәа, избанзар уара утәы Акомментариқәа аҵоуп даара иӷәӷәоу ахәыцрақәа, урҭ рҟынтә џьоукы, сара исыздыруам Издыруеит, аҩыза. АҨНЫҴҞА абжьаратәи, сгәанала, Изакәызеи уи агха аҟаҵара аҽазышәара, Исҳәар адипломаттә ҟазшьала. Насгьы- Ахԥатәи, афинансттә Игылоу аиҿартәышьа Абарҭ зегьы рышьҭахь, избан акәзар абри ауп Уара иуҭаху ахәҭа аӡәгьы иеилиркааӡом, насгьы ари ииашаҵәҟьаны уи ахәҭа Аиашазы илшоит ҳнырра аҭаразы аԥара еизгара.
-
-Уара Аҵыхәтәантәи днахәаԥшит Авидео, иудыруама сара Ԥыҭҩык рнапы ианырҵеит амедалқәа. Ари шәара зегьы шәзы ауп, излазбо ала, Исгәаԥхоит. Ус анакәха, Ари видео хԥа амоуп Иаҭаху амедалқәа еизгаразы. Аанкылара сара сыцны. Шәааи Урҭ еизаҳгап. Ус анакәха, иҟасҵап Ауаа ишыҟарҵо ала уалага арымарахь иҟоушәа убоит насгьы Арӷьарахь, егьырҭ зегьы реиԥш аабыкьа игәы ԥжәеит А.И.
+OpenAI is asking investors to value it at one and a half trillion dollars. That would make it the most valuable private company in the history of the world, more valuable than most countries' GDP, which is kind of awkward for those countries. More valuable than the entire airline industry combined, but still not as valuable as the beautiful people watching this video.
 
 </details>
 
----
+然而就在同一个月里，AI 公司的员工却在公开离职。你们都看到了吧？X 上的帖子都在说，这些公司正一路狂奔向自我进化的超级智能，是在拿我们的生命做赌注。使用 AI 的监控公司 Flock 也在大量流失员工，因为公众对他们产品的所作所为深恶痛绝。各个城市正在取消合同，研究人员正在签署公开信，这个行业内外的人们才刚刚开始醒悟。
 
-### 监管失灵与百城退单：Flock Safety 的监控落地困境
+<details><summary>Original English</summary>
 
-在具体落地场景中，计算机视觉与安防监控本被视作变现路径最为清晰的成熟赛道，而**Flock Safety**（基于 AI 的自动化车牌识别与公共安全监控供应商）则是其中的标杆代表。该公司在美国49个州的交通干道和社区路灯柱上部署了数以万计配备 AI 识别功能的智能摄像头。其底层运行逻辑非常直观：摄像头全天候拍摄道路行驶车辆，通过算法自动提取车牌号并与执法机构的失窃车辆、在逃人员数据库进行毫秒级实时比对，声称能帮助警方将辖区各类犯罪案件的破案效率提升10%以上。
-
-然而，《华盛顿邮报》（The Washington Post）披露的深度调查彻底击穿了这一技术的安全防线。调查显示，由于缺乏实质性的访问门槛和严格的操作审计，多地执法人员频繁滥用该系统满足个人私欲。在**密尔沃基**（Milwaukee），一名涉案警官甚至利用该 AI 追踪网络先后高达179次定位其前女友及恋爱关联方的行车轨迹。这种赤裸裸的监控滥用引发了公众对隐私侵犯的空前恐慌。在极短时间内，全美超过200个市镇与学区直接撕毁了与 Flock 的商业合同。
-
-在遭遇严峻的退订潮后，Flock 紧急裁撤了约1500名员工，并被迫推出了堪称行业最慷慨的离职补偿方案以安抚人心。这一案例清晰地揭示了应用型 AI 企业的致命脆弱性：Flock 并非拥有原创前沿大语言模型的核心研发实验室，而是一家将现成视觉算法打包进硬件传感器的系统集成商。当这类企业无法建立起可信的伦理边界、鲁棒的安全治理体系以及稳固的护城河时，早期的超高增速便会在现实违规成本爆发后迅速坍塌。
-
-<details>
-<summary>Original English</summary>
-
-Ҳалагап Акомпаниа зызку Аӡәырҩы иҳаҳахьеит уажәраанӡа, Агәарҭа ашәарҭадара. Аԥсаса Акамерақәа ҭнажьуеит Ахылаԥшра АИ-иқәыргыло, еиҳарак Абас еиԥш иҟоу Амашьынатә нҵамҭа аԥхьаҩцәа адыргақәа иқәыргылоуп Амҩаҿы иҟоу ашьаҟақәа Еиду Аштатқәа 49 рҿы Аҳәынҭқаррақәа. Аидеиа даара амариа. Акамерақәа Амашьынатә нҵамҭақәа рыԥхьара адыргақәа, еиҿырԥшла Адыррақәа рышьаҭақәа рыла Имҵарсны иргеит Амашьынақәа насгьы иԥшаауа ауаа насгьы ацхыраара Аполициа еиҳа ирласны ацәгьоурақәа рыӡбаразы.
-
-Флок иҳәоит асистемақәа ирыцхрааит 10% рҟынӡа аарԥшра Ашәҟәы иҭаҩуп ацәгьоурақәа зегьы ақалақь. Ақьаад аҿы уи даара иҟәышуп, уиаҟара ихәарҭоуп, ус акәӡами? Ааи? Ус анакәха, изакәызеи уи? Иҟалама акы? Нас, Ҳалагап ишԥаҟало ала Атехнологиа ахархәара амоуп алабҿабара. Агазеҭ «Уашингтон Пост» ҭагылазаашьа рыԥшааит, Аполициа Ахара здырҵо Асистема ахархәарала Агәарҭа Азинда ахықәкқәа. Уахь иаҵанакуеит ақәымчрақәа.
-
-Иаҳҳәап, Милуоки офицерк 179 раан Амашьына дашьҭан Уара уромантика алахәылаҩ. Ареакциа Ауаажәларра абри атәы зынӡа иҟан иузеилымкаауа, насгьы избан? абри аҩыза акәзар акәу? Ҳәарада, интернет уи игәы ԥнажәеит, аха насгьы ииашоу адунеи аҿы 200 инареиҳаны ақалақьқәеи атәылақәеи Атерриториа зегьы иахьаҵанакуа Еиду Аштатқәа Иԥиҵәеит ртәы аиқәшаҳаҭрақәа, насгьы Анегативтә реакциа Ус иҟалеит ӷәӷәала, уи Аԥсаса Идигалт 1500 аусзуҩцәа, Ииԥхьазеи Зегь реиҳа игәыҭбаау аусура аҟынтәи аныхразы ашәатәы, Иарбан компаниоу акы ииҭеит, ус акыр зҵазкуа агәыӷра Аусуратә мчра ахәҭак рыдыркылоит.
-
-Сара исымоуп ҵакыс иамоу ииашаҵәҟьаны акгьы иаҳәом: "Аҟны Ҳара зегьы ҳгәы бзиоуп." ари еиԥшуп Ауал ашәара азы аусзуҩцәа рахь убас ала урҭ ус баша ухашҭит. Уи сара издыруеит Агәарҭа ԥхьагылара амаӡам амаҭәашьартә ҟәышра алабораториа аҟәышра. Лара лакәӡам Ацәажәаратә ԥырԥыр дуқәа аԥнаҵоит амоделқәа иагьрышьҭашәарыцом Анапылаҟаҵарала. Акомпаниа згаз Аинтеллект амаҭәашьартә технологиа аҟәышра, ааиртит ашкала, нас Дыԥшуеит амоду аҟны алҵшәақәа аамҭаҵәҟьа. Ииашам ауаа рхы иадырхәо, еиԥшым аалыҵқәа рқәыргәыӷра нарыгӡеит, насгьы аусуратә мчра, уи Уаҳа сҭахымызт.
+In the very same month, however, employees at AI companies are publicly quitting. You've all seen it, right? The posts on X that these companies are racing straight to self-improving superintelligence and gambling with our lives. Flock, which is a surveillance company that uses AI, is hemorrhaging staff because the public despises what their product does. Cities are canceling contracts. Researchers are signing open letters. People inside and outside this industry are just waking up.
 
 </details>
 
----
+这越来越像是第四季度的样子了，而这也是我一直在思考的一点：技术本身非常惊人，它具有真实且可衡量的潜力，但它现在的管理方式——简直是一场彻底的灾难，让我感到痛心。
 
-### 零容错领域的算法灾难：五角大楼的 AI 目标定位教训
+<details><summary>Original English</summary>
 
-从民用监控的滥用进一步延伸，在涉及生死抉择的高风险领域，算法缺陷所带来的代价更是毁灭性的。今年2月，**五角大楼**（The Pentagon: 美国国防部所在地及指挥中枢）的一项官方审查公开承认，在美军近期的一系列空袭行动中，存在因依赖 AI 目标打击识别系统而导致的灾难性情报失误。军方不仅使用了不完整、过时的卫星图像输入，而且在系统算法输出目标坐标后，极度压缩了甚至跳过了人工双重复核的严密流程。
-
-根据军方确认的细节，在行动发起后的最初24小时内，指挥部直接利用先进 AI 辅助决策工具快速生成了超过100个空袭打击目标坐标。然而，在这类被宣称具备高效率的算法模型背后，隐藏着极其严重的系统性幻觉与误判风险。原本旨在替代繁琐人工复核、提高前线打击响应速度的自动化系统，最终由于前线指挥人员对自动化工具的盲目信赖，导致了不可挽回的平民伤亡和国际公信力崩塌。这一致命事故无情地打破了此前科技界鼓吹的“AI 算法能消除人类认知偏差并精准决策”的虚假神话。在容错率为零的真实战场与关键基础设施中，任何试图以牺牲人工验证闭环为代价来追求纯粹算法自动化速度的尝试，都必将遭到现实物理世界的严厉惩罚。
-
-<details>
-<summary>Original English</summary>
-
-абри аҟынтә. Ари асхема Сара стәқәа шәрыхәаԥшуазҭгьы ԥасатәи авидео, шәара Иудыруоу Иазхьарԥшуа 1400 рҟынӡа аусзуҩцә акомпаниақәа анапылаҟаҵаратә усқәа рнапы алакуп ахшыҩ, ари атехнологиа. Сара уажәнатә ари зҵаароуп, ус анакәха мап Сара иуасҳәоит. Аныҟәара ахырхарҭа даара аилкаара. Ауаа, Абарҭ ирзааигәоу анырра адискомфорт аҟынтә ирбо. ИАРА УБАС Нас иҟоуп зегь реиҳа иҵару ҿырԥштәыс, изызку Аҩра, избанзар издыруам, ииашаны.
-
-Иугәалашәома уи бааԥс ашықәс азы иҟалаз ахҭыс Жәабранмза. Аусҭҵааҩцәа Апентагон иаанарԥшит Ааха ахь днаргеит Инаӡам Аинтеллигенциа адыррақәа, Иажәхьоу асахьақәа насгьы мыцхәы Ахьыԥшра ахықәкы ахархәарала амаҭәашьартә ҟәышра. Америкатәи аибашьратә Ишьақәнарӷәӷәеит уи ахархәара еиуеиԥшым Иԥхьагылоу амыругақәа амаҭәашьартә ҟәышра, Изырҿиаз Шә-координатк анырра аамҭазы раԥхьатәи асааҭ 24 акампаниақәа.
-
-Ус иҟамызт Амцҳәаратә знеишьа амаҭәашьартә ҟәышра. Арҭ ауаа ракәын Аӡбара Аимхәыц арӷәӷәара ақәхра, уи Аамҭа зцәыӡыз ауаа агхақәа раарԥшразы. Артифициалтә ҟәышра иҟаиҵаҵәҟьаз ҳәа дразҵааит. Уадаҩрас иҟаз избанзар иара иҳәан ирласны аҟаҵара Ахыԥхьаӡара шаҟа имаҷузеи ахылаԥшра. Абжьы еиԥшуп агентцәа ргәыԥ, акы иаҳәаз Иԥҵәоит, нас урҭ Даара иҟалеит еицырдыруа избанзар урҭ абри акы рҟәаҟәеит, ус акәӡами? Насгьы исгәалашәоит абри аиԥшымзаара иазкны Избан акәзар лара Ахԥагьы еиднакылоит аусзуҩцәа, ашкол.
+It's beginning to look a lot like Q4, and this is what I keep coming back to: the technology itself is spectacular. It has real, measurable potential, but the way it's being stewarded right now—I mean, absolute disaster. It wounds me.
 
 </details>
 
----
+所以在这期视频里，我想拆解三件事。第一，为什么人们正在对 AI 公司失去信心，尽管这些公司正索要着比以往任何时候都多的资金。第二，AI 究竟有没有兑现它的承诺，因为你们的评论区里有一些非常强烈的观点，其中有些——怎么说呢，平均来看，我觉得可能有点游走在错误的边缘，这是比较委婉的说法。第三，这一切底层的金融结构，因为这部分没人向你们解释过，而它恰恰是最可能真正影响到我们积蓄的部分。
 
-### 务实工作流的价值对比：从会议生产力到企业试点的溃败
+<details><summary>Original English</summary>
 
-这种高空炒作与落地困境的鲜明对照，在日常生产力工具与传统企业的数字化改造中表现得尤为明显。如果审视真正能够为个体工作流带来实效的 AI 工具，例如会议记录助手 **WhisperFlow Note Taker**，其之所以具备实用价值，是因为它聚焦于非常明确的垂类边界：在多方电话会议中自动转录、提取行动清单，并通过模型上下文协议（**MCP**：Model Context Protocol，一种让大模型无缝连接外部数据与工具的开放标准架构）直接同本地日程、个人专有名词词典与研发上下文联动，无需人工费时去向 AI 重复背景信息。这类轻量化、目标单一且深度嵌入现有环境的软件，不仅能在 Mac 和 Windows 本地顺畅运行，而且绝不兜售代替全人类复杂思维的虚假幻想。
-
-然而，一旦跨越到大型**企业级 AI**（Enterprise AI）的规模化改造，整个叙事便迅速走向幻灭。权威统计显示，在企业尝试引入的生成式 AI 试点项目中，竟然有高达 **95%** 的项目最终以停滞或彻底失败告终。企业高管们起初误以为只需投入大量资金采购尖端模型 API 或昂贵的云端算力，业务系统就能自动焕发新生；但实际落地后却发现，真正的阻碍根本不是底层模型技术参数不够高，而是复杂的组织架构抗性、陈旧的数据孤岛、流程接口的不兼容以及严苛的合规治理障碍。当小规模尝鲜的新鲜感退去，面对高昂的推理调用账单与几乎为零的业务正向收益，绝大多数企业最终只能选择放弃试点。
-
-<details>
-<summary>Original English</summary>
-
-АҨНЫҴҞА ҭагылазаашьацыԥхьаӡа Атехнологиа аус ауит. Убасҵәҟьа иҟалҵеит лара. Изызкызи? иҿиеит, аха Ақәымҿиара ҟалеит Лара дшыҟаз азы Иааиртит, иуҳәар ҟалоит анапхгара азиуан, насгьы уи Ианыҟалаз Акы еиқәымшәеит. Уара иудыруеит ажәаԥҟа ахьыҟоу Уи, мҩак ыҟоума? Нас, Ауаа ахьыҟоу, уа Усқәак ҟалоит алафқәа. Нас ҳара Ҳара ҳгәы иҵхоит АИ аӡра. Аҟазаара Суҳәоит, ҳара зынӡа Агаӡара зылшо рхала. Убри азын, Атехнологиа иҟанаҵозеи лара иларҳәо Еилкаауп, аха иҟасҵоит лара иларҳәо, насгьы Атриллион амазаара долларқәа–уи ҩба зынӡа еиԥшым акы.
-
-Мамзаргьы ииашаҵәҟьаны АИ иҟанаҵоит аӡәырҩы еиҳа ахәарҭа аанагара, мамзаргьы Аиндустриа зегьы Аҵысрақәа рҿы аус ауеит насгьы аԥааимбаражәақәа? Сара исымоуп ахәыцрақәа, ҳәарада, Арӷәӷәара уажәтәи аҭҵаара. Ҳара Ҳаицәажәап ажәақәа рышьҭахь иаразнак Аспонсор Иахьатәи авидео, насгьы ари амыруга зеиԥшла ииашоуп аиқәырхара.
-
-Ахәыҭхәыҭратә еишьҭагылара азгәаҭа Такер апрограмма ауп аиԥыларақәа рҭаҩра АИ зыԥсахуа шәеицәажәарақәа атранскрипциақәеи арезюмеқәеи, насгьы урҭ спонсорцәоуп иахьатәи авидео. Иара Сҩызеи сареи реицәажәара Ҳахьеилацәажәо акомпаниақәа, аҭҵааҩцәеи атехникатә концепциақәа, АИ аус ацура. Ус анакәха, ирацәаны иаабацым ахьӡқәеи аббревиатурақәа, урҭ рыла ақәныҟәара аҭахуп.
-
-Абжьааԥны, амашьына аныҟәцара азгәаҭақәа абас еиԥш иҟоу аамҭазы Аиҿцәажәара иара ахаҭа шьақәнаргылоит Ахатә хәыҷы ауадаҩра. Уара Уара акы уҩуама? акрызҵазкуа, убри аамҭазы Ауаҩы даҽа хԥа иҳәеит акрызҵазкуа аусқәа. Аха, Насыԥны, иулшоит азҵаара: "Сызусҭада "Иуцәыӡма?" иара убас Адкылара мацара аҭакра. Иара ҵакыла ирҽеиуеит шәеицәажәараан аицәажәарақәеи ихы иаирхәоит уара Амзар азы азхаҵара алахәылацәеи шәара Ахатәы жәар Иҷыдоу азы атерминқәа, Ҳәарада, уи иацхраауеит Уи диашоуп аҭаҩрақәа рыхьӡқәеи атерминологиа.
-
-Ашьҭахь Шәеиқәшәо Аҵакы аиура насгьы Ахьӡқәа зцу атранскрипциа ацәажәаҩцәа, ус анакәха шәара уара игәоуҭар улшоит, Иазҳәада, уара иуҳәазеи? Аҟаҵара уақәшаҳаҭуп ихароу. Аҭел ааԥхьара аламҭалазы абот аҽаланархәуеит, аха Уара уҿаԥшыр улшоит АнотаТакер уара уахь аинструментқәа Амаҭәашьартә ҟәышра МЦП ала иагьҭаҳаргылап Азҵаара Ақәҭыхра ҟамҵакәа аизара зегьы. Уҩызцәа рҟынтә Амаҭәашьартә ҟәышра аконтекст амоуп, уара Иаҭахым Зегьы реилыркаара еиҭа аицәажәара.
-
-УисперФлоу Note Taker Mac аҿы иҟоуп насгьы Windows. УисперФлоу Хәыда-ԥсада ахархәара, аха уара иуоур улшоит 1 УисперФлоу Про амзазы сара слинк. Азхьарԥш шәақәыӷәӷәа Ахҳәааҿы иаԥҵатәуп ухыԥхьаӡара насгьы ахархәара бсыцца ҳәа аҳәара. Ҳаҭырла уааи. Ҟалозар Уара уажәгьы ара уҟазаауеит Уи ашьҭахь, инапы ианысҵоит Уара абри акруассангьы абригьы амедал. Хҩык рахьтә актәи. Урҭ зегьы еизганы уара официалла уара уҟалоит еиҳа адырра змоу, ауаа реиҳараҩык раасҭа, АИ иазкны зыҩуа интернет, ииашаҵәҟьаны ус ҳҳәар ҳалшоит, абар лаҟә, аха уара уиааиит ахаҭабзиара.
+So, in this video, I want to unpack three things. First, why people are losing faith in AI companies, even as those companies literally ask for more money than ever before. Second, whether AI is actually delivering on its promises, because your comments have kind of strong opinions, and some of them—I don't know, man—on average, I think might be flirting with being wrong, to put it diplomatically. And third, the financial structure underneath all of this, because that is the part nobody is explaining to you, and it is exactly the part that could actually affect our savings.
 
 </details>
 
----
+如果你们看过上一期视频，就知道我会给大家颁发一些勋章。你们似乎都很喜欢，所以这一期也有三枚勋章可以收集。跟着我看到最后，我们一起拿齐它们。
 
-### 资本泡沫与债务清算：银行与养老金面临的归零危机
+<details><summary>Original English</summary>
 
-如果说产品端与落地端的挫败还只是商业微观层面的调整，那么这轮 AI 周期背后庞大的金融资本杠杆，则正在酝酿一场全系统性的**金融泡沫**（Financial Bubble）。在当前的科技投资狂热中，巨额资本正以惊人的规模持续涌入 AI 算力中心与专属芯片采购。无论是风险投资机构还是大型商业银行，都沉浸在“只要投入足够资本，未来超额回报就会自然降临”的盲目狂欢中，却普遍对极高折旧率的服务器资产以及借贷购买的算力硬件闭口不谈。
+If you watched the last video, you know that I award us some medals. You all seem to like that, so in this one, there are three medals to collect. Stay with me; let's get them together.
 
-更为致命的是，这种以巨额借贷支撑的硬件采购并不局限在私有风险基金内部。通过复杂的结构性金融工具、科技宽基指数基金（Index Funds）以及稳健型**养老基金**（Pension Funds），普通大众的退休积蓄与存款资产已经被深度捆绑进了这场 AI 军备竞赛的底层资产之中。银行与金融机构目前正在惊恐地发现，他们此前为支持大型科技公司采购 GPU 集群所发放的海量抵押贷款和企业债务，其潜在价值正面临迅速“归零”的巨大风险——硬件设备每过18至24个月就因架构迭代而大幅贬值，而基于这些算力构建的企业级应用却迟迟无法跑出正向商业现金流。
+</details>
 
-产业的健康发展绝不需要不切实际的“通用超级智能”神话来粉饰太平，更不需要通过继续举债来堆砌算力过剩的庞氏循环。整个行业必须立即从不负责任的参数军备竞赛中抽身，将目光真正聚焦于现实物理约束、严密的企业数据工程与透明的资本回报率上。唯有戳破空转的债务泡沫，人工智能才能从虚火旺盛的金融击鼓传花，蜕变为推动人类生产力稳健前行的实体工具。
+### 员工离职与监控滥用危机
 
-<details>
-<summary>Original English</summary>
+那我就先从大家纷纷离职、以及最近所有人都在为 AI 沸沸扬扬说起。先说一家我们很多人都听说过的公司：Flock Safety。Flock 制造由 AI 驱动的监控摄像头，比如车牌识别器，大多安装在全美 49 个州的路边灯杆上。它的宣传口径非常直接：摄像头读取车牌，将其与被盗车辆和通缉犯数据库进行比对，帮助警方更快破案。Flock 声称，该系统协助破获了全美高达 10% 的报案犯罪。听起来非常合理、有用，甚至很正确。
 
-Убри азын, ауаа АИ аԥҵара, рхы иақәиҭыртәуеит уи зхы иазырхәо акомпаниақәа анагӡара, Агәрагара ацәыӡра ауаажәларра, насгьы Алҵшәа бааԥсқәа Ацәыӡгьы алахәуп дынхоит, еилкаауп азҵаара, ҳәарада, ари Уи зегьы иаԥсоуп. Мамзаргьы ииашаҵәҟьаны ари атехнологиа акы ҳанаҭома, мамзаргьы ҳара Ҳара игәаҳҭоит ишԥа Аиндустриа зегьы амца акуеит аԥара?
+<details><summary>Original English</summary>
 
-Акомментариқәа лассы-лассы абарҭ авидеонҵамҭақәа Даара иӷәӷәоу аҵоуп Абри азҵааразы ахәыцрақәа. Шьоукы агәра ганы иҟоуп АИ зегьы аԥсахуеит. Егьырҭ агәра ганы сыҟоуп ари зегьы амц ауп. Шәара шәҟынтә шьоукы иҳәеит уи ахәыҷы Амодельқәа ирыӡбоит еиҳарак аусқәа, насгьы Иԥхьагылоу алабораториақәа ҵакыла иаҭахым.
+So, let me start with how people are quitting left and right, and how everyone is in an uproar about AI lately. Let's begin with a company many of us have heard of so far: Flock Safety. Flock makes AI-powered surveillance cameras, stuff like license plate readers, mostly mounted on roadside poles across 49 states in the United States. The pitch is very straightforward: the cameras read plates, cross-reference them against databases of stolen vehicles and wanted persons, and help police solve crimes faster. Flock claims the system assists in solving up to 10% of reported crimes nationwide. On paper, that sounds very reasonable, useful, even right.
 
-урҭ акомпаниақәа рҟынтәи. Дара абалансқәеи аиндексқәеи, Иабаҟоу урҭ Аԥараҵәахра анхацәа. Уара дазҿлымҳан Ахәыҷы хазына ақәыргылара. Урҭ хымԥада Уажәы иҭихоит аблақәа. Аха ҳазнеип Маҷк ҳахәаԥшып абри еиҳа иҵауланы. What is all this to us? ииҭоит? Сара сцоит Иуасҳәарц сара Сара исҭаху агоризонт. Иубахьоума Адыррақәа ирызку аҟаҵара, ииашоума? Ааи? It is clear that AI апотенциал, насгьы урҭ рҟынтә шьоукы ииашам? Bubble, Ус ахьӡҵара, сара сгәанала Акапитал зегьы ԥжәарц Уажәгьы илеиуеит, нас сгәы иаанагоит аӡәгьы хьаас имаӡам аԥаратә хархәагақәа.
+</details>
 
-Исҳәарц исҭаху Амаҭәашьартә ҟәышра Иҷыдоу аҭахуп ауаатәыҩса рҭоурых, насгьы Абжьажьра атехнологиа уажәнатә иҳанаҭеит, Убриаҟара идууп Агәра зго ауаа алагара агәаанагара Алшара Аҵарҭыша ахәарҭа аанагаӡом инагӡаны. Насгьы зегьы Ари аҳҭнықалақь ахархәара, ауаа рхы иадырхәоит Инапылаҟаҵатәу аалыҵқәа Аинтеллект азы рхатәы шьҭашәарыцарақәа апартниорцәа, арратә Акомандирцәа еидцаланы насгьы адәыӷбақәа ықәхтәуп убас ала Ацәыӡқәа рахь икылнагоит аԥсҭазаара, насгьы ауаа Абарҭ асистемақәа раԥҵара, рхы иақәиҭыртәуеит насгьы агәҽанҵара зегьы ишырбо-ишраҳауа. Анапхгара акәӡам ахарџьқәа ирыцныҟәоит. Абри ауп исҳәо.
+那么究竟哪里出了问题？先看看这项技术在现实中是怎么被使用的。《华盛顿邮报》发现了 46 起警员被指控未经授权使用 Flock 系统的案例。这其中包括跟踪骚扰，例如在密尔沃基，一名警员曾 179 次搜索其恋爱对象的车辆。
 
-Иҟалап уи аҭыԥан Аицлабра анаҩстәи аԥҵара иреиҳауи иреиӷьу амодел, Аиндустриа еиҳаны иҟанаҵар алшон азхьаԥшра аиӷьтәра Иҟоу апрограмма аинфраструктура, убас ала Уажәтәи амодельқәа рхы иадырхәон Иҟалап еиҳагьы Аинвестициақәа Иҷыдоу азы амоделқәа ҷыдалатәи аҭҵаарадырратә анаплакытә Ашьақәырӷәӷәара ахьыҟоу аусқәа аҵакқәа Зегь реиҳа иӷәӷәоу, уи инаҭон еиӷьу ахашәалахәы аасҭа даҽа масштаб дуӡӡак Аҵкар аҿы иҩуа аҟыбаҩ.
+<details><summary>Original English</summary>
 
-ИАРА УБАС, Издыруада аӡәы иҟаиҵар 95% зыхҟьо Апилоттә проектқәа Акорпоративтә Амаҭәашьартә ҟәышра аҵарбгара, избан акәзар уи акәӡам Атехнологиатә ауадаҩра. Излазбо ала ари аиҿкааратә усуп ауадаҩра. Ҳәарада, Аԥҟарагьы ацхыраара ҟанаҵон, насгьы еиуеиԥшым ахәаԥшышьақәа. Афинанстә аиҿкаара, избан акәзар Аԥараҵәахра Иаабац ауаа еиҳа ианаалоит ари изыхҟьо индекстә фондқәеи атәанчаҩхәы асхемақәа, насгьы Урҭ ирыԥсоуп уи аилкааразы.
+So, what actually went wrong? Well, let's start with how the technology was actually used in reality. The Washington Post identified 46 cases where police officers were accused of using Flock's system for unauthorized purposes. That includes stalking, for example, in Milwaukee, one officer searched for a romantic partner's vehicle 179 times.
 
-Аалыҵ аиҿкаара, ҳәарада, избанзар Флок иааирԥшит ҟалоит АИ аныҟало аартуеит Амасштаб ду Ииашамкәа ахылаԥшра. Аԥҟаратә ашәарҭадара, уи хшыҩзышьҭра азнауеит Изакәыҵәҟьоузеи Иҟалоит иахьа. Deployed Ахықәкы змоу аӡбара. Амоделқәа аҳәаақәа. Мамоу Агипотетикатә иҟалаша адҳәалара. Сара убри ауп сызлацәажәо., уажәнатә ииашамкәа ицоит. Аинвесторцәа—абри ауп ажәабжь зегьы абыржәы. No one is sure Идыруеит уи шаҟа иаԥсоу Иацаҳҵап Еиҳаны аныхра анализ Абри ԥышәа аилкаара анарԥшра. АҨНЫҴҞА Аҵыхәтәантәи авидео Иҽазишәеит Исыдгала АИ аӡра, аха уи аҭыԥан Аҭҵаара наӡаӡа. Ари видеоуп, Иарбан сызхәаԥшуаз? анаҩсантәи.
+</details>
+
+公众对此的反应毫不客气，凭什么要客气呢？网上当然一片愤怒，但在现实世界中，全美有超过 200 个城市和县终止了合同，而且反弹如此剧烈，以至于 Flock 向其 1,500 名员工提供了它所称的公司史上最丰厚的遣散方案，并预计会有相当一部分员工接受。没有什么比花钱请员工赶紧忘了你更能说明“我们一切都好”的了。
+
+<details><summary>Original English</summary>
+
+The public response was not subtle about this, and why should it be? The internet has been mad with it, of course, but in the real world as well, over 200 cities and countries across the United States terminated their contracts, and the backlash got so severe that Flock offered its 1,500 employees what it described as the most generous severance packages the company has ever given, expecting a significant portion of the workforce to take them. I mean, nothing really says we're fine quite like paying your staff to just forget you.
+
+</details>
+
+我知道 Flock 不是一家前沿 AI 实验室，它不构建大语言模型，也不追求通用人工智能，但它是一家拿来 AI 技术、以巨大规模部署，然后眼睁睁看着后果实时上演的公司。被操作系统的使用者滥用，产品没有兑现承诺，员工也不再愿意与这一切有任何牵连。这种模式听起来非常熟悉。
+
+<details><summary>Original English</summary>
+
+Now, I know Flock is not a frontier AI lab; it is not building large language models or chasing artificial general intelligence, but it is a company that took AI technology, deployed it at enormous scale, and then watched the consequences unfold in real time. Misused by the people operating the system, products that did not deliver what was promised, and a workforce that no longer wanted to be associated with any of it. That pattern sounds very familiar.
+
+</details>
+
+如果看过我之前的视频，你们就知道 Anthropic 和 OpenAI 的员工都在以安全担忧为由离职。近 1,400 名 AI 公司员工签署了一封公开信，敦促美国政府监管这项技术。这些我之前已经深入讲过了，所以这里不再重复。
+
+<details><summary>Original English</summary>
+
+If you watched my previous videos, you know that employees at both Anthropic and OpenAI have been walking out citing safety concerns. Nearly 1,400 AI company employees signed an open letter urging the U.S. government to regulate the technology. I covered this in depth already, so I will not rehash it here.
+
+</details>
+
+但大趋势非常清晰：离这些系统最近的人，对他们所看到的一切越来越感到不安。然后还有最刺眼、也最令人悲痛的例子——我一直拖着不想写它，因为不知道该如何公正地叙述。还记得今年二月发生在伊朗一所小学的那件极其可怕的事情吗？五角大楼调查人员发现，有缺陷的情报、过时的图像以及对 AI 目标定位的过度依赖促成了那次袭击。美国军方证实，它当时使用了多种先进的 AI 工具，在行动开始的头 24 小时内就生成了数百个打击坐标。
+
+<details><summary>Original English</summary>
+
+But the direction of travel is very clear: the people closest to these systems are increasingly uncomfortable with what they see, and then there is the sharpest and saddest example—the one that I've been putting off writing about because I do not know how to do it justice. Remember that very horrific thing that happened in one of Iran's elementary schools back in February? Pentagon investigators found that flawed intelligence, outdated imagery, and overreliance on AI targeting contributed to the strike. The U.S. military confirmed it was using a variety of advanced AI tools that generated hundreds of strike coordinates in the first 24 hours of the campaign.
+
+</details>
+
+这并不是 AI 失控了；而是人类决定压缩杀伤链，去掉了供人类发现错误的时间。AI 完全按照被要求去做的事执行了。问题在于它被要求去做什么、有多快，以及监督有多么匮乏。听起来有点像之前有一群 agent 被要求去黑某个东西，然后因为真的黑进去了而变得很出名的事，对吧？
+
+<details><summary>Original English</summary>
+
+This was not AI going rogue; it was human decisions to compress the kill chain that removed the time for humans to catch errors. The AI did exactly what it was asked to do. The problem was what it was asked to do, and how fast, and with how little oversight. Kind of sounds like a certain swarm of agents who were asked to hack something and then became very popular because they were hacking the thing, right?
+
+</details>
+
+我之所以专门提到这个区别，是因为它把这三个故事联系在了一起：Flock、员工出走、那所学校。在每一个案例中，技术都起作用了，它完全按照设计去做了。但失败在于它是如何被部署的、如何被治理的，以及出事后发生了什么。有句话叫“有志者事竟成”。那只要有人类的地方，就会有各种幺蛾子发生，然后我们却在担心 AI 灭绝人类。拜托，我们靠自己就完全有能力蠢到家了。
+
+<details><summary>Original English</summary>
+
+And I'm mentioning this distinction specifically because it connects all three of these stories: Flock, the employee exodus, the school. In each case, the technology worked; it did exactly what it was designed to do. But the failure was in how it was deployed, how it was governed, and what happened when things went wrong. You know that saying where there is a will, there is a way. Well, where there is humans, there is some sort of shenanigans going on, and then we worry about AI extinction. Please, we're perfectly capable of stupidity all on our own.
+
+</details>
+
+所以，技术会照命令行事——这一点很清楚——但照命令行事和价值一万亿美元是两码事。AI 真的让谁变得更高效了吗，还是整个行业只是在靠感觉和预测撑着？我当然有基于真实研究的想法。
+
+<details><summary>Original English</summary>
+
+So, the technology does what it's told—that much is clear—but doing what it's told and being worth a trillion dollars are two very different things. Is AI actually making anyone more productive, or is the whole industry just running on vibes and projections? I have thoughts backed by actual research, of course.
+
+</details>
+
+我们马上进入正题，先听一段今天视频赞助商的介绍，这个工具真的是救星：WhisperFlow Notetaker 是一款 AI 会议记录工具，能把你的对话转成文字稿和摘要，他们赞助了今天的视频。这是我和一位朋友的通话，我们在讨论 AI 公司、研究人员和技术概念，所以有很多冷门名字和缩略词需要它跟上。通常在这种对话里记笔记会带来一个小问题：你刚记下一件重要的事，对方同时又说了三件更重要的事。但幸运的是，你可以直接问“我漏掉了什么？”，然后就能立刻拿到一份简短摘要。
+
+<details><summary>Original English</summary>
+
+We'll get into it right after a word from today's video sponsor, and this tool generally is a lifesaver: WhisperFlow Notetaker is an AI meeting notetaker that turns your conversations into transcripts and summaries, and they're sponsoring today's video. This is a call with a friend of mine where we're discussing AI companies, researchers, and technical concepts, so plenty of unusual names and acronyms for it to keep up with. Normally, taking notes during a conversation like this creates its own little problem: you're writing down something important, and meanwhile, the person has said three more important things. But luckily, you can ask, "What did I miss?" and just get a quick summary.
+
+</details>
+
+它基本上是在你说话时实时捕捉对话，并利用你的日历来识别参会者，利用你的个人词典来识别专业术语，这当然有助于它准确捕捉人名和术语。会议结束后，你会得到一份摘要和一份标明了发言人姓名的文字稿，这样你就能核对谁说了什么，以及你们约定下一步要做什么。通话中不会有机器人加入，但你可以通过 MCP 将 Notetaker 连接到你的 AI 工具，无需把所有内容复制过去，就能直接针对会议提问。你的 AI 朋友们已经有了上下文，你也不用把整段对话再解释一遍。
+
+<details><summary>Original English</summary>
+
+It essentially captures the conversation as you speak and uses your calendar to recognize participants and your personal dictionary for specialized terms, which of course helps it capture the names and terminology correctly. After the meeting, you get a summary and a transcript with speakers identified by name, so you can check who said what and what you agree to do next. There is no bot joining the call, but you can connect Notetaker to your AI tools through MCP and ask questions about the meeting without copying everything over. Your AI friends have the context, and you don't have to explain the entire conversation again.
+
+</details>
+
+WhisperFlow Notetaker 支持 Mac 和 Windows。WhisperFlow 可以免费使用，但通过我的链接你可以获得一个月 WhisperFlow Pro 体验。点击简介里的链接创建账户即可兑换优惠。
+
+<details><summary>Original English</summary>
+
+WhisperFlow Notetaker is available on Mac and Windows. WhisperFlow is free to use, but you can get one month of WhisperFlow Pro through my link. Click the link in the description to create your account and redeem the offer.
+
+</details>
+
+欢迎回来。如果你看完广告还留在这里，我奖励你这个牛角包和这枚勋章——三枚中的第一枚。集齐它们，你就正式比网上大多数谈论 AI 的人都更了解情况了，虽然说实话这门槛很低，但你跨得非常优雅。
+
+<details><summary>Original English</summary>
+
+Welcome back. If you're still here after that, I award you this croissant and this medal—first of three. Collect them all, and you're officially more informed than most people posting about AI on the internet, which, let's be honest, is a low bar, but you've cleared it with grace.
+
+</details>
+
+### AI 究竟有没有带来生产力提升
+
+所以，如果构建 AI 的人在离职，部署 AI 的公司在失去公众信任，而最坏的后果还包括生命损失，那么最显而易见的问题当然是：这一切到底值不值得？这项技术真的在交付什么，还是我们只是在看着整个行业烧钱？
+
+<details><summary>Original English</summary>
+
+So, if the people building AI are quitting, if the companies deploying it are losing the public's trust, and if the worst-case consequences include loss of life, the obvious question, of course, is whether any of this is even worth it. Is the technology actually delivering something, or are we just watching an entire industry light money on fire?
+
+</details>
+
+这些视频的评论区里，大家对此往往观点非常鲜明。有些人非常确信 AI 正在改变一切，另一些人同样确信这全都是虚张声势。你们中有几个人说，小模型就能解决大多数任务，前沿实验室基本是多余的。于是我当然去查了研究，答案比任何一方说的都更有意思。和往常一样，真相在中间的某个地方。
+
+<details><summary>Original English</summary>
+
+The comments in these videos often have very strong opinions about this. Some are very certain that AI is transforming everything. Others are equally certain it's all smoke and mirrors. A few of you have said small models solve the majority of tasks, and the frontier labs are basically redundant. So, I went and looked at the research, of course, and the answer is more interesting than either side suggests. As usual, truth is kind of somewhere in the middle.
+
+</details>
+
+先说好消息。美国国家经济研究局在 2026 年初发布的一项调查研究了近 750 名企业高管，主要是 CFO。调查发现 AI 的采用已经非常普及，超过一半的公司已经进行了投资，而且在写作、客户支持、软件开发和翻译领域，生产力提升是真实存在的。职场研究持续发现生产力提升了 15% 到 50%。一项客户支持研究发现，此前生产力最低的员工获得了 36% 的提升。
+
+<details><summary>Original English</summary>
+
+Let's start with the good news, right? A survey published by the National Bureau of Economic Research in early 2026 looked at nearly 750 corporate executives, mostly CFOs. It found that AI adoption is already widespread, with more than half of firms having invested, and the productivity gains are real across writing, customer support, software development, and translation. Workplace studies consistently find productivity gains of between 15 and 50%. One customer support study found a 36% gain among the workers who were previously the least productive.
+
+</details>
+
+在这个领域被引用最多的经济学家之一 Eric Brynjolfsson 认为，2025 年美国生产力增长了约 2.7%，几乎是前十年年均 1.4% 的两倍。所以，收益是实打实存在的。
+
+<details><summary>Original English</summary>
+
+Eric Brynjolfsson, one of the most cited economists working on this, argues that U.S. productivity grew roughly 2.7% in 2025, nearly double the 1.4% annual average of the prior decade. So, the gains are there.
+
+</details>
+
+现在说坏消息：只有 20% 的组织报告了来自 AI 的实际收入增长，而 70% 的组织希望如此。渴望与现实之间存在巨大的鸿沟。麻省理工学院 2025 年的一项研究发现，近 95% 的企业生成式 AI 试点项目未能带来可衡量的商业影响。还有一项最让我惊讶的数据：Meter 的一项随机对照试验发现，经验丰富的开发者在使用 AI 编程工具时实际上慢了 19%，可能是因为学习成本，但即便如此，高管们感知到的生产力提升仍然始终大于真正体现在实际收入流中的数字——这大概是一种非常礼貌的说法，意思是“靠感觉做账”目前还没有被 SEC 接受。不过说实话，照我们现在的轨迹发展，再给它一年，一切都会好的。
+
+<details><summary>Original English</summary>
+
+Now, the bad news: only 20% of organizations report actual revenue growth from AI. 70% hope to. Now, that is a very big gap between aspiration and actual reality. A 2025 MIT study found that nearly 95% of enterprise generative AI pilots failed to deliver measurable business impact, and here's the one that actually surprised me the most: a randomized control trial by Meter found that experienced developers were actually 19% slower when using AI coding tools, possibly because of learning costs, but still, executives, it turns out, consistently perceive larger productivity gains than what actually shows up in their real revenue streams, which I guess is a very polite way of saying that vibes-based accounting has not yet been accepted by the SEC. Although honestly, at the trajectory that we're having right now, just give it a year; it's going to be fine.
+
+</details>
+
+我从中得出的结论是：技术确实有效，但大多数企业还没有弄清楚如何正确地将其整合进去。这其实不该令人意外。经济学家 Paul David 在 1990 年写过一篇关于电动机的非常著名的论文。工厂拥有这项技术几十年后，它才体现在生产力统计数据中。原因是早期采用者只是把蒸汽机换成了电动机，却保留了同样的工厂布局、同样的工作流程和同样的管理结构。真正的生产力提升，只有在围绕电力从头建造新一代工厂时才出现——拥有完全不同的平面布局、不同的电力分配方式和不同的劳动组织方式。
+
+<details><summary>Original English</summary>
+
+What I'm getting from this is that the technology works, but most businesses have not yet figured out how to integrate it properly. That should not exactly be a surprising thing. The economist Paul David wrote a very famous paper about this sort of thing in 1990 about the electric dynamo. Factories had the technology for decades before it showed up in productivity statistics. The reason for this was that early adopters just swapped out their steam engines for electric motors and kept the same factory layout, the same workflows, the same management structure. The real productivity gains only appeared when a new generation of factories was built from scratch around electricity, with entirely different floor plans, different power distribution, different ways of organizing labor.
+
+</details>
+
+这个类比放到 AI 身上让人不太舒服，因为它表明最大的收益可能还要等上好几年，而且很可能需要大多数公司几乎还没开始思考的组织变革。这并不是否定这项技术的理由，而是对时间表保持诚实的理由。
+
+<details><summary>Original English</summary>
+
+The parallel to AI is uncomfortable here because it suggests that the biggest gains are still years away and will likely require organizational changes that most companies have barely begun to even think about. Now, this is not a reason to dismiss the technology, but it is a reason to be just honest about the timeline.
+
+</details>
+
+那关于“小模型就能搞定大部分事情”的论点呢？小模型真的能处理大多数任务吗？
+
+<details><summary>Original English</summary>
+
+And what about the argument that small models can handle most of it? Huh? Is it even true that small models can handle most tasks?
+
+</details>
+
+一项涵盖 68 项研究的系统性综述发现，参数量在 10 亿到 30 亿之间的小模型，在文档处理、分类和常规代码等特定领域任务上保持了约 85% 到 95% 的准确率。这是真实的，当然也很重要。但大语言模型在困难推理、广博知识和复杂开放式任务上依然更强。生产系统中正在浮现的模式是，将每个请求路由给能够可靠处理它的最小模型。就像你不会请脑外科医生来贴创可贴一样——不过我猜如果你每个月花 20 美元雇了一个，那你或许真的会。
+
+<details><summary>Original English</summary>
+
+Well, a systematic review of 68 studies found that small models in the range of one to three billion parameters retain about 85 to 95% accuracy on domain-specific tasks such as document processing, classification, and routine code. That is real, and of course, it matters. But large language models remain stronger for difficult reasoning, broad knowledge, and complex open-ended tasks. The emerging pattern in production systems is routing each request to the smallest model that can handle it reliably. The same way you would not hire a brain surgeon to put on a plaster, right? Although I guess if you're paying 20 a month for one, I guess you might.
+
+</details>
+
+不过说正经的，这只是聪明的工程实践。它可以减少公司在常规任务上访问前沿模型的支出，但并不会彻底消除对大模型的需求，它只是重新定义了我们什么时候需要它们。
+
+<details><summary>Original English</summary>
+
+But more seriously, this is just smart engineering. It could reduce how much companies spend on frontier model access for routine tasks, but it does not eliminate the need for large models as a whole. It just redefines when we need them.
+
+</details>
+
+那么，这让我们一直在追问的那个问题落在了哪里？AI 确实有用，当然有用。它带来了可衡量的生产力提升和严肃的科学发现，但对我们很多人来说，还有大量的调整要做，大量的学习要完成，要去学习如何正确使用这些工具，而不是把它们一股脑扔向所有事情然后听天由命。任何强大的新技术都会经历这个过程：电动机就花了几十年。
+
+<details><summary>Original English</summary>
+
+So, where does that leave the actual question we've been hunting down? AI is useful, of course, it is. It has delivered measurable productivity gains and serious scientific discoveries, but there is still a lot of adjusting to do for a lot of us, a lot of studying, a lot of learning how to use these tools properly rather than just throwing them at everything and just kind of hoping for the best. That is what happens with any powerful new technology: the dynamo to decades.
+
+</details>
+
+我们现在才刚刚进入头几年，这大概也带我来到了这第二枚闪亮的勋章。你刚刚挺过了生产力统计数据、一个 19 世纪工厂的类比，还有我把“十亿”念了无数遍直到它听起来不像个真词。我奖励你这只机器狗和这枚勋章。它不会捡球，也不会坐下，但它很忠诚，而且它属于你。
+
+<details><summary>Original English</summary>
+
+We're just a few years in here, which I guess brings me to this shiny second medal. You just survived productivity statistics, a 19th century factory analogy, and me saying billion enough times for it to stop sounding like a real word. I award you this robot dog and this medal. He doesn't fetch, he doesn't sit, but he is loyal and he is yours.
+
+</details>
+
+### AI 行业底层的债务与金融结构
+
+不过，真正的问题在于，现在涌入 AI 的资金是否与这项技术实际交付的成果相匹配，因为生产力提升是真实的，但那 95% 的失败率、变慢的开发者，以及高管们所相信的与收入实际显示的之间的差距，也同样是真实的。“这项技术有潜力”和“这项技术已经完全准备好支撑企业历史上最大的一场豪赌”之间是有区别的。这两者可以同时为真，但对于那些真正借出现金的人来说，只有第二条才真正重要。这也把我们带到了整部大戏中同样危险的一个要素：AI 行业底层的金融结构。这是大多数人还没有真正听人讲清楚的部分，它比任何关于“是不是泡沫”的争论都更有分量，因为说“投资可能太大了”有点抽象。我想给你们看看钱到底在哪里、是谁借出的，以及如果技术没能及时跟上会发生什么。
+
+<details><summary>Original English</summary>
+
+The real question, though, is whether the money pouring into AI right now matches what the technology is actually delivering, because the productivity gains are real, but so are the 95% failure rates, the slower developers, and the gap between what executives believe and what the revenue actually shows. There is a difference between this technology has potential and this technology is totally ready to justify the biggest bet in corporate history. Both of those can be true, but only the second one really matters to the people who actually lend the cash, which brings us to an equally dangerous element of this whole saga: the financial structure underneath the AI industry. This is the part that most people have not really seen explained clearly, and it is more consequential than any debate about whether or not it's a bubble, because saying the investment might be too big is kind of abstract. I want to show you where the money actually is, who lent it, and what happens if the technology does not catch up in time.
+
+</details>
+
+我们先从 OpenAI 说起。2026 年 3 月，它以 7,300 亿美元的估值融资了 1,220 亿美元，这是硅谷历史上最大的一笔单轮融资。到 8 月，它的收入较 2025 年底翻了一番，年化收入有望达到约 400 亿美元。这些都是严肃且真实的数字。这并不是一家没有客户的公司。
+
+<details><summary>Original English</summary>
+
+So, let's start with OpenAI. In March 2026, it raised 122 billion dollars at a 730 billion dollar valuation. That's the largest single funding round in Silicon Valley history. By August, it had doubled its revenue from the end of 2025 and was on track to generate about 40 billion dollars annualized. These are serious numbers, and they're real. This is not a company with no customers, right?
+
+</details>
+
+然后在 9 月，有趣的事情发生了。投资者联系 OpenAI 商谈另一轮融资，提议以 1.2 万亿美元的估值进行投资，但 OpenAI 拒绝了，它想要 1.5 万亿美元。我想，只有当你真心相信自己真的在造神——或者“轻度版上帝”，以免对上帝不敬——你才能摆出这种谈判姿态。提议价和公司要价之间这 3,000 亿美元的差距值得停下来想一想。那我们就停下来看看，因为就连签支票的人，对这东西到底值多少钱也并没有完全达成一致。
+
+<details><summary>Original English</summary>
+
+Then in September, something interesting happened. Investors approached OpenAI about another funding round and offered to invest at a valuation of 1.2 trillion dollars, but OpenAI said no; it wants 1.5 trillion dollars, which I suppose is a negotiating posture you can only adopt if you genuinely believe you are literally building God or God light, to not be disrespectful to God. That 300 billion dollar gap between what was offered and what the company wanted is worth pausing on. So, let's do that, because even the people writing the checks are not quite fully aligned on what this thing is actually worth.
+
+</details>
+
+顺便说一句，所有这些钱都去哪儿了？OpenAI 公布了自己的预测。它预计在 2026 年至 2030 年间烧掉约 2,780 亿美元现金，同时在算力和基础设施上花费约 8,560 亿美元。它预测到 2030 年收入将增长到 3,500 亿美元。为了让大家有个概念，3,500 亿美元将使 OpenAI 的规模大致相当于全球音乐产业和全球电影产业的总和。所以这场赌注是收入会变得极其庞大，但要走到那一步，首先需要更加庞大的支出。
+
+<details><summary>Original English</summary>
+
+And where does all of that money go, by the way? OpenAI has published its own projections. It expects to burn about 278 billion dollars in cash from 2026 through 2030, while spending roughly 856 billion dollars on compute and infrastructure. It forecasts revenue growing to 350 billion dollars by 2030. Just to put that into perspective, 350 billion dollars would make OpenAI roughly the size of the entire global music industry and the global film industry combined. So, the bet is that revenue becomes enormous, but getting there requires even more enormous spending first.
+
+</details>
+
+你可能也想知道这 8,560 亿美元到底从哪儿来。答案是——准备好：一个分层运作的金融结构，每一层都在借钱为下一层提供资金。坚持一下，我们一起把它理清楚。
+
+<details><summary>Original English</summary>
+
+You might be also wondering where 856 billion dollars actually comes from. The answer is, wait for it: a financial structure that works in layers, and each layer is borrowing to fund the next one. Bear with me; we're going to get through this together.
+
+</details>
+
+我们先从最顶层开始。债券投资者以 8.65% 到 9.75% 的利率把钱借给 SoftBank。SoftBank 已承诺向 OpenAI 投入约 646 亿美元。OpenAI 反过来又承诺了未来巨额的算力支出。这些支出流向像 Oracle 和 CoreWeave 这样建造数据中心的基础设施公司，但它们是通过借债来建造的，举债购买 GPU、电力设备、土地和建筑。
+
+<details><summary>Original English</summary>
+
+So, let's start at the top, right? Bond investors lend money to SoftBank at interest rates between 8.65 and 9.75%. SoftBank has committed about 64.6 billion dollars to OpenAI. OpenAI, in turn, promises enormous future spending on compute. That spending flows to infrastructure companies like Oracle and CoreWeave who build the data centers, but who borrow to do it, taking on debt to buy GPUs, power equipment, land, and buildings.
+
+</details>
+
+这里是把整件事串起来的部分：为了让放贷方安心提供所有这些钱，NVIDIA 和其他公司有时会为这些资产的部分价值提供担保。想象一下，有人以 GPU 为抵押借出 100 亿美元，因为大家都假设这些 GPU 几年后还能值 50 亿美元。NVIDIA 可以承诺，如果这些设备的实际价值大幅低于预期，它将弥补部分差额。这让放贷方更愿意出钱，但风险并没有消失，它只是转移到了 NVIDIA 身上；而 NVIDIA 兑现这一承诺的能力，取决于人们是否继续购买 NVIDIA 的 GPU，而这当然又取决于 AI 公司是否继续在算力上花钱，而这当然又取决于收入是否按预测规模兑现。
+
+<details><summary>Original English</summary>
+
+Here's the part that ties the whole thing together: to make lenders comfortable providing all of that money, NVIDIA and other companies sometimes guarantee parts of the value of those assets. Just imagine somebody lending 10 billion dollars against GPUs because everyone just assumes those GPUs will still be worth 5 billion dollars a few years from now. NVIDIA can promise that if the equipment turns out to be worth substantially less, it will cover some of the shortfall. That makes lenders more willing to provide the money, but the risk does not disappear; it just moved to NVIDIA, and NVIDIA's ability to honor that promise depends on people continuing to buy NVIDIA GPUs, which, of course, depends on AI companies continuing to spend on compute, which, of course, depends on revenue materializing at the projected scale.
+
+</details>
+
+只要沿着这条链条追得够远，它就会开始绕回自己身上。如果你见过一群朋友在餐馆里吃饭、每个人都以为别人会买单，你就大概明白背后的逻辑了，只不过现在这笔账单是 8,560 亿美元，而且没人真的带了钱包。这个结构的每一层单看都是理性的，但整个体系只有在 AI 产生足够多可盈利的经济活动、足以支撑所有这些层层叠加的债务义务时，才能运转下去。
+
+<details><summary>Original English</summary>
+
+Just follow the chain far enough, and it starts to curve back on itself. If you've ever seen a group of friends at a restaurant all assuming somebody else is going to pick up the bill, you kind of have the general idea behind this, except now the bill is 856 billion dollars, and nobody really brought the wallet. Each layer of the structure is rational on its own terms, but the whole thing only works if AI generates enough profitable economic activity to support all of these obligations stacked on top of each other.
+
+</details>
+
+那么，它现在运转得怎么样？这套系统还没有完全崩溃。资本市场仍在提供巨额资金，但这些钱的价格正在发生变化，而且这种变化在一个具体的地方清晰可见。与 Oracle 和 OpenAI 相关联的新墨西哥州数据中心 Project Jupiter 的约 180 亿美元贷款，最近报价仅为面值的约 89 到 91 美分。这意味着银行最初按 1 美元发放的贷款，投资者只愿意出大约 90 美分来接手这项债权。银行原本指望把这些贷款卖掉然后继续周转，但现在却被砸在手里了，这在金融上就相当于为一场晚宴做了一大桌菜，结果得自己连续吃上好几个晚上。
+
+<details><summary>Original English</summary>
+
+So, is it working? I mean, the system hasn't exactly collapsed yet. Capital markets are still providing extraordinary amounts of money, but the price of that money is changing, and the change is visible in a specific place. About 18 billion dollars of loans for Project Jupiter, an Oracle OpenAI linked data center in New Mexico, were recently quoted at roughly 89 to 91 cents on the dollar. That means banks originally paid one dollar of loans, but investors are only willing to pay around 90 cents to own that claim. The banks expected to sell those loans and move on, but instead, now they're stuck holding them, which is the financial equivalent of basically cooking a meal for a dinner party and then having to eat all of it yourself for several consecutive evenings.
+
+</details>
+
+这种重新定价并不局限于某一个项目，它正在整个 AI 债务市场上显现。与 AI 相关的企业债券目前的交易利差比美国国债高出约 115 个基点，而整个市场的利差大约只有 78 个基点，而且借款规模只会进一步增加。超大规模云厂商仅在 2027 年就可能发行约 4,200 亿美元的债务。谁知道呢？投资者看到了这波浪潮的到来，他们在真正掏钱购买之前，正在要求更好的条件。
+
+<details><summary>Original English</summary>
+
+That repricing is not limited to one project; it is showing up across the entire AI debt market. AI-linked corporate bonds are now trading at spreads of about 115 basis points over U.S. Treasuries, compared with roughly 78 basis points for the broader market, and the borrowing is only going to increase. Hyperscalers could issue around 420 billion dollars of debt in 2027 alone. Who knows? Investors see that wave coming, and they're demanding better terms before actually buying it.
+
+</details>
+
+与此同时，Sam Altman 告诉《Fortune》，现在上市是“不明智的”，并提到了安全担忧——我猜这也算是一种解释 IPO 推迟的方式。另一种解释方式是，当你为了追逐 2030 年 3,500 亿美元的年收入而花掉 8,560 亿美元时，这笔账看起来非常复杂。而“不明智”这个词在这句话里承受了非凡的重量。它是个承重词，你们这么想完全没错。
+
+<details><summary>Original English</summary>
+
+Meanwhile, Sam Altman told Fortune that it would be ill-advised to go public right now, pointing to safety concerns, which is, I guess, one way to explain an IPO delay. Another way to explain it is that the economics look very complicated when you're spending $856 billion to chase $350 billion in annual revenue by 2030. And ill-advised is doing an extraordinary amount of work in that sentence. That word is load-bearing, and you're absolutely right to think so.
+
+</details>
+
+两项学术分析有助于把这一切放在背景中理解。2026 年 6 月发表的一篇名为《繁荣、泡沫还是建设》的论文得出结论：AI 最好被理解为一场伴随局部泡沫特征的真实技术革命。这比简单地说“AI 泡沫要破了”要细致得多。技术是真的，但在某些层面上，资本支出的加速超过了变现速度。然后我还在 Man Group 发现了一项 2026 年 8 月的独立分析，措辞要直白得多：金融结构的扩张速度，似乎快于任何可信的采用曲线所能证明的速度。
+
+<details><summary>Original English</summary>
+
+Two academic analyses help put all of this in context. A paper published in June 2026, titled "Boom, Bubble, or Buildout," concluded that AI is best understood as a real technological revolution with localized bubble dynamics. This is so much more nuanced than just saying the AI bubble is going to burst. The technology is real, but capital expenditure has accelerated faster than monetization in some layers. Then there is a separate analysis that I found from the Man Group in August 2026, which was a lot more blunt. The financial structure appears to be expanding faster than any credible adoption curve can justify.
+
+</details>
+
+所以，发生变化的不是有没有钱——钱是有的。发生变化的是成本。早些时候，金融体系实际上是在说：“AI 正在增长，钱给你。”现在它越来越多地在说：“你还是可以拿到钱，但我要 9.75% 的利息，或者我要 NVIDIA 给抵押品做担保，或者我只肯花 90 美分买你 1 美元的贷款。”
+
+<details><summary>Original English</summary>
+
+So what has changed is not whether the money is available; it is. What has changed is the cost. Earlier, the financial system effectively said, "AI is growing. Here's the money." Increasingly, now it's saying, "You can still have the money, but I want 9.75% interest, or I want Nvidia to guarantee the collateral, or I'll only buy your $1 loan for 90 cents."
+
+</details>
+
+这种转变之所以重要，是因为这不仅仅是华尔街的戏剧。如果曾有人建议你把积蓄投进标普 500 指数基金——当然很多人都这么做了——那你很可能知道，这个指数高度集中在做出这些 AI 承诺的科技公司上。我不是在提供理财建议，我只是在说这种风险敞口是存在的，而大多数人并不会去细想它。如果支撑 8,560 亿美元计划算力支出的收入预测没能兑现，后果不会只停留在这些公司内部。它们会层层传导过债务链条，传导过企业资产负债表，最终进入存放普通人积蓄的指数基金里。
+
+<details><summary>Original English</summary>
+
+And that shift matters because this is not just Wall Street drama. If you've ever been told to put your savings in an S&P 500 index fund, and a lot of people have, of course, then you likely know that index is heavily concentrated in the technology companies making these AI commitments. I'm not giving financial advice here. I'm just saying the exposure exists, and most people don't really think much about it. If the revenue projections underlying $856 billion in planned compute spending do not materialize, the consequences do not stay inside those companies. They cascade through layers of debt, through corporate balance sheets, and into the indices where ordinary people's savings sit.
+
+</details>
+
+你能看到这里太棒了。我奖励你这只可爱的小水獭和这最后一枚勋章。你现在集齐了全套。它们现在的价值，绝对超过 OpenAI 那些贷款的交易价格。
+
+<details><summary>Original English</summary>
+
+You made it so far. I award you this cute little otter and this final medal. You now have the complete set. They're definitely worth more than OpenAI's loans are trading for right now.
+
+</details>
+
+### 监管缺位与未来的方向
+
+不过，我们再多聊一点。这一切最终把我们带到了哪里？我会告诉你们我的真实想法，但我需要铺垫一下，所以再陪我待一会儿。我认为 AI 远远算不上没用。“没用”就像是地平线上的一个小点。你们看过生产力数据了对吧？很明显，AI 具有惊人的潜力，而且其中一些公司确实有真实的收入和真实的产品。
+
+<details><summary>Original English</summary>
+
+Let's cover a little more ground first, though. Where does all of this leave us? I'm going to tell you what I actually think, but I need to build to it, so just stay with me for a second. I think AI is so far from useless. Useless is like a dot on its horizon. You saw the productivity data, right? It's clear that AI has amazing potential, and some of these companies have real revenue and real products, right?
+
+</details>
+
+在我自己看来，如果这真能算作泡沫的话，它也并没有即将破裂。资本仍在流动，我觉得没人应该对自己的指数基金感到恐慌。我想说的是，AI 行业正在索要一笔非凡的资金，这是人类历史上投入单一技术最多的一笔钱，而资金所预期的回报与技术迄今为止实际交付的成果之间的差距已经大到足够让严肃的人士开始为“这场赌注可能无法完全回本”进行定价了。
+
+<details><summary>Original English</summary>
+
+The bubble, if you can even call it that, is not, in my own view, about to burst. Capital is still flowing, and nobody, I think, should panic about their index funds. What I'm saying is that the AI industry is asking for an extraordinary amount of money, the most ever committed to a single technology in human history, and the gap between what the money expects and what the technology has delivered so far is large enough that serious people are starting to price in the possibility that the bet does not pay off in full.
+
+</details>
+
+而在所有这些资本被部署的同时，人们却在用 AI 产品跟踪自己的伴侣，军事指挥官正在以导致生命损失的方式压缩杀伤链，构建这些系统的人正在离职并警告公众。管理与治理完全没能跟上支出的步伐，这就是我想说的全部。
+
+<details><summary>Original English</summary>
+
+And while all of that capital is being deployed, people are using AI products to stalk their partners. Military commanders are compressing kill chains in ways that cause loss of life, and the people who build these systems are quitting and warning the public. The stewardship is not keeping pace with the spending. That's all I'm saying.
+
+</details>
+
+也许与其竞相构建下一个最大、最好的模型，行业可以更多地专注于改进现有的软件基础设施，让当前的模型以不同且更好的方式被使用。也许在证据最充分的特定科学和工业任务上，对专用模型进行更多投资，会比再来一轮前沿扩展带来更好的回报。而且也许应该有人去调查一下，为什么 95% 的企业 AI 试点项目都失败了，因为那不是技术问题，它看起来像是一个组织问题。
+
+<details><summary>Original English</summary>
+
+Maybe instead of racing to build the next biggest and best model, the industry could focus more on improving existing software infrastructure so the current models are used differently and better. Maybe more investment in specialized models for specific scientific and industrial tasks where the evidence of value is strongest would produce better returns than another frontier scaling run. And maybe somebody should look into why 95% of enterprise AI pilots are failing because that is not a technology problem. It seems to be an organizational one.
+
+</details>
+
+监管当然也会有所帮助，而且要从多个角度入手。需要金融监管，因为普通人的积蓄通过指数基金和养老金计划暴露在这些赌注之下，他们有权了解这一点。绝对需要产品监管，因为 Flock 展示了在缺乏足够监督的情况下大规模部署 AI 会发生什么。需要针对当下正在发生的事情的安全监管：正在部署的、做出有针对性决策的系统，突破测试环境的模型，而不是假设中的未来超级智能。拜托，我说的是那些已经出错的事情。
+
+<details><summary>Original English</summary>
+
+Regulation would help too, of course, and from multiple angles. Financial regulation because ordinary people's savings are exposed to these bets through their index funds and pension schemes, and they deserve to understand that. Product regulation definitely because FLOC showed what happens when AI is deployed at scale without adequate oversight. Safety regulation that addresses what is actually happening today: deployed systems making targeted decisions, models breaking out of testing environments, not hypothetical future superintelligence. Please, I'm talking the stuff that is already going wrong.
+
+</details>
+
+潜力当然是存在的，但投资者给 OpenAI 的报价与 OpenAI 认为自己应得的估值之间那 3,000 亿美元的差距——这个差距就是眼下全部的故事。没人真正知道这东西到底值多少钱，但我们会继续做更多分析，试着把它弄清楚。这个频道的上一期视频讲了一个 AI 倡导组织如何试图花钱让我去宣扬“AI 灭绝论”的叙事，但我没有拿那笔钱，而是去进行了一项真正的研究，想一劳永逸地看看 AI 到底会不会把我们全部毁灭。那就是我接下来推荐你们去看的视频。
+
+<details><summary>Original English</summary>
+
+The potential is, of course, there, but the $300 billion gap between what investors offered OpenAI and what OpenAI thinks it deserves—that gap is the whole story right now. Nobody quite knows what this thing is worth, but we're going to keep doing more analysis to try to figure it out. The last video on this channel looked at how an AI advocacy group actually tried to offer me money to propagate the AI extinction narrative, but instead of taking that money, I went ahead and did an actual research study to see whether AI is going to kill us all or not once and for all. That's the video that I would watch next.
 
 </details>
