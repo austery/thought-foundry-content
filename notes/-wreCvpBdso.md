@@ -7,11 +7,11 @@ source: https://www.youtube.com/watch?v=-wreCvpBdso
 speaker: Sandeep Swadia
 tags:
   - ai-writing
-  - prompt-engineering
-  - large-language-models
-  - clear-communication
-title: 告别千篇一律的AI味：重塑个人写作灵魂的VOICE系统
-summary: 当前大语言模型输出普遍陷入套路化与平庸陷阱。本文系统剖析AI写作的五大典型顽疾（幻觉、同质化、空洞、黑话与乏味），并提出兼具工程实操性与深度思维的VOICE系统（验证、原生、洞察、清晰、引人入胜）。通过李世石'第78手'的精神内核，指导创作者夺回表达主权，产出既有AI杠杆又具不可替代性的卓越内容。
+  - llm-hallucination
+  - content-creation
+  - human-ai-collaboration
+title: 五步 AI 写作系统：构建独特声音的 VOICE 框架
+summary: 文章指出当前大语言模型存在幻觉、重复、空洞、噪音和无聊五个问题，并提出 VOICE 框架（核实、归你所有、有洞察力、清晰、引人入胜）作为解决方案。通过结合人类独特经历与批判性思维，利用 AI 辅助写作以保留个人风格并提升内容质量。
 insight: ''
 draft: true
 series: ''
@@ -19,141 +19,347 @@ category: ai-application
 area: tech-engineering
 project: []
 people:
-  - Lee Sedol
+  - 李世石
+  - Stephen Schwartz
 companies_orgs:
-  - Google
-  - DeepMind
-  - OpenAI
-products_models:
   - AlphaGo
+  - Google
   - ChatGPT
   - Claude
   - Gemini
+  - Hostinger
+products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 围棋神之一手与AI写作的平庸陷阱
+今天，AI 可以为你写好一切。正因如此，你听起来才和别人一模一样。而在众多人之中脱颖而出，是你为了事业、人际关系和未来能做的最有价值的事之一。那么，怎样才能借助 AI 写出好到离谱的内容，同时又不再听起来像 ChatGPT，依然写得像一个活生生的人？我将分享一个五步 AI 写作系统，让你写的每一样东西都更清晰、更有洞察力，而且一看就是出自你手。
 
-在当今数字化协作与内容创作的浪潮中，**生成式人工智能**（Generative AI: 能够自主生成文本、代码及多媒体内容的深度学习模型）已经能够接管几乎一切案头撰写工作。然而，当所有人都在使用同一套底层模型生产文字时，最大的职业与沟通危机便悄然浮现：你的内容变得与其他人毫无二致。在职场晋升、商务博弈与人际建立中，**独特性与辨识度**始终是决定个人价值上限的核心资产。如果我们既要享受AI带来的生产力红利，又不能容忍文字沦为千篇一律的**ChatGPT腔调**，创作者就必须理解机器智能的运作机理与表达盲区。
+<details><summary>Original English</summary>
 
-回顾人工智能的发展史，2016年3月**AlphaGo**（Google DeepMind研发的围棋人工智能系统）与18次世界围棋冠军**李世石**（Lee Sedol）的世纪对决，彻底颠覆了人类对机器创造力的认知。拥有3000年历史的围棋，其棋盘盘面潜在变化高达 $10^{170}$ 种，远超已知宇宙的原子总数。在第二局的第37手，李世石甚至在下棋间隙离开赛场抽烟，当他回到棋盘前时，眼前的一幕令他难以置信——AlphaGo下出了一记在传统人类棋谱中被视为“离经叛道”的五路肩冲，即名垂青史的**第37手**（Move 37）。这步棋彻底击溃了人类经验主义的局限，并在百手之后带领机器锁定了胜局。
-
-然而令人深思的反差在于：既然AI早已展现出超越人类顶尖智力的创造潜能，为什么今天我们日常接触的**大语言模型**（Large Language Models, LLMs: 基于海量文本预测下一个Token的概率模型）生成的文案，却如此循规蹈矩、充满陈词滥调？原因在于模型架构的根本差异——AlphaGo基于深度强化学习在极度纯粹的确定性规则中寻找全局最优解，而现代LLM则是基于互联网海量平均语料进行概率接龙。正是这种机制上的巨大鸿沟，导致AI写作普遍滋生出五大致命沟通陷阱：自信的幻觉、同质化的中庸、看似高深却空洞无物、抽象黑话泛滥，以及毫无波澜的枯燥乏味。为了打破这种平庸诅咒，我们需要建立一套严密的**VOICE工作系统**，重新找回属于人类自己的声音。
-
-<details>
-<summary>Original English</summary>
-
-Today, AI writes everything for you. Anything. That is why you sound just like everyone else. And standing out is the single most valuable thing for your career, your relationships, and your future. So how do you use AI without sounding like ChatGPT and sounding like yourself again? I will share a five-step AI working system that makes everything you write clearer, more precise, and uniquely yours.
-
-First, let's talk about the move that changed AI history forever: the 37th move. In March 2016, the strongest player in the board game Go faced artificial intelligence: Lee Sedol, an 18-time world champion. Go is a 3,000-year-old game. It looks simple—black stones, white stones—but there are approximately 10 to the 170th power possible positions on the board, more than the number of atoms in the observable universe. Millions of people watched the match. On move 37, Lee took a break to smoke a cigarette. When he returned and looked at the board, he couldn't believe his eyes. AlphaGo had played a move that seemed absurd, an heresy: Move 37. Yet a hundred moves later, the AI won the game.
-
-So if AI is capable of such brilliance, why is the AI writing we see today so predictable and stereotypical? We need to understand what is happening so that we become better writers and, more importantly, better thinkers. The AI models we use every day—Claude, Gemini, or ChatGPT—are Large Language Models (LLMs), and they are built completely differently from AlphaGo. Therefore, a massive gap exists between what AI produces and what you should create, and that gap creates five core problems in our communication. Let's look at these five traps, and then we will construct a five-step system to bypass them.
+Today, AI can write everything for you. That's why you sound exactly like everyone else. And standing apart from others is one of the most valuable things you can do for your career, your relationships, and your future. So, how do you write absurdly well with AI, but stop sounding like ChatGPT, and still write like a human being? I will share a five-step AI writing system that will make everything you write clearer, more insightful, and unmistakably yours.
 
 </details>
 
-### 验证第一原则：破解“醉酒爱因斯坦”的幻觉陷阱
+我们先从那个永远改变了 AI 的故事说起：第 37 手。那是 2016 年 3 月，当时围棋界最强的人类棋手之一正在与 AI 对弈。李世石大概拿过 18 次世界冠军头衔，而围棋是一项有着 3000 年历史的游戏。它看起来很简单：黑子、白子，19 乘 19 的棋盘。但合法的棋盘局面大约有 10 的 170 次方种。这比可观测宇宙中的原子总数还要多。
 
-AI写作暴露出的第一大硬伤是**自信的幻觉**（Hallucination: 模型生成看似符合逻辑实则凭空捏造事实的现象）。这种交互体验就像在与一个喝醉了的阿尔伯特·爱因斯坦交谈：他展现出极高的智商与流畅的谈吐，但中途会一本正经地胡说八道而不自知。2024年5月，谷歌推出的**AI Overviews**在回答用户“如何让奶酪牢固附着在披萨饼底上”时，竟一本正经地建议在酱料中掺入无毒胶水；机器精准识别了提问中的实体词汇，却盲目抓取了Reddit论坛上的陈年搞笑段子当作权威方案。而在更严肃的专业领域，2023年美国律师**史蒂文·施瓦茨**（Steven Schwartz）利用ChatGPT准备诉讼材料，模型自信地编造了大量完全不存在的判例、引文与案号；当对方律师质疑真实性时，施瓦茨再次询问ChatGPT这些案例是否属实，模型依然斩钉截铁地予以确认。
+<details><summary>Original English</summary>
 
-面对这种根植于概率生成机理的系统缺陷，VOICE系统的第一步**V（Verified: 严格验证）**确立了人机协作的基础防线：创作者必须将AI定位为初级研究员，而由人类扮演具有终审权的执行主编。
-
-要落实严格的验证机制，必须放弃对AI事实性陈述的盲从，转而采用结构化的**事实拆解提示词**。你可以将草稿直接投喂给模型并下达严密指令：“请作为事实审查员，从本草稿中抽取所有事实陈述、统计数据、研究年份、核心结论与引文；将它们明确标记为‘已验证’、‘未验证’或‘存在矛盾’；通过实时联网检索为每一项主张匹配最具说服力的一手信源（Primary Source）与精确引用链接，并以清单形式完整输出。”在工程实践中，还可以结合大模型的**深度研究模式**（Deep Research）制定结构化检索路径，并采用**交叉审计**（Cross-Audit）策略——使用Claude审查Gemini的输出事实，再由Gemini反向校验ChatGPT的论据链条，彻底将虚假信息拦截在发布之前。
-
-<details>
-<summary>Original English</summary>
-
-Problem number one: the confident drunk. In May 2024, a user asked Google how to make cheese stick to pizza. Google AI Overview suggested adding non-toxic glue to the sauce to make it more adhesive. This is a true story. The AI understood the words in the query—pizza, cheese, stick—found a joke on Reddit, and decided that was the solution. AI hallucinates, and it does so with absolute confidence. It is like talking to Albert Einstein when he is drunk: he is brilliant, but he makes things up without realizing it.
-
-This is why the first step in our framework is V—Verified. Are you struggling with AI hallucinations? In 2023, a lawyer named Steven Schwartz used ChatGPT to prepare a court brief. ChatGPT provided citations, quotes, and judicial opinions, but there was one problem: none of those cases actually existed. The opposing counsel couldn't find them anywhere in the real world. When Schwartz went back to ChatGPT and asked if the cases were real, ChatGPT reassured him that they were. Hallucinations built on hallucinations.
-
-Whenever numbers, names, dates, and studies are involved, my instinct is to verify everything the AI generates. Treat AI as a researcher whose work requires editorial supervision—and you are that editor. Here is the prompt: "Act as my fact-checker. Extract from this draft every statement of fact, statistic, data point, date, and quote. Mark each point as verified, unverified, or conflicting. Search the web to find exact primary sources and references confirming each claim. Provide a structured list of statements with verification links and citations." Furthermore, use Deep Research modes and cross-audits: ask Claude to audit Gemini's output, and Gemini to audit ChatGPT.
+So, let's start with the story that changed AI forever: Move 37. It was March 2016, and that was the day when one of the strongest human players of a board game called Go was playing against AI. Lee Sedol had held the world championship titles maybe 18 times, and Go is this 3,000-year-old game. It looks very simple: black stones, white stones, a 19 by 19 board. But there are roughly 10 to the 170 legal board positions. That's more than the number of atoms in the observable universe.
 
 </details>
 
-### 拒绝文化抹平：向模型注入个性化原生数据
+数百万人正在观看这场比赛，比赛进行到一半，在第 37 手时，李世石起身离开休息了一下。他想出去抽支烟再回来。当他回来看到棋盘时，简直不敢相信自己的眼睛。AlphaGo 刚刚下出了一手看起来完全是异端邪说的棋。那就是第 37 手，一百手之后，AI 赢下了这场比赛。
 
-AI写作的第二大陷阱在于**共识回音壁与模式同质化**。语言模型基于全网公开文本训练，天然倾向于回归概率分布的最大公约数，输出那些让人感觉熟悉、挑不出毛病却索然无味的平庸结构。美国**康奈尔大学**（Cornell University）的一项对照实验深刻揭示了这种“文化抹平”效应：研究人员招募了118位受试者（60名印度人与58名美国人），要求他们就“最喜爱的食物”、“崇拜的名人”、“向往的节日”等常规主题写作。其中一半受试者完全独立撰写，另一半则在AI辅助下完成。
+<details><summary>Original English</summary>
 
-实验结果发人深省：在AI协助下创作的印度作者，写出的文章呈现出极其浓厚的美国主流文化偏好。当独立写作的印度受试者选择家乡美食与宝莱坞巨星沙鲁克·汗（Shah Rukh Khan）时，使用AI的印度创作者却写下了披萨饼、好莱坞动作明星西尔维斯特·史泰龙（Sylvester Stallone）以及圣诞节。没有任何人强迫他们做出改变，但AI内置的概率模型像一台强大的推土机，悄无声息地推平了作者原生的文化语境与个人特质。
-
-针对这一问题，VOICE系统的第二步**O（Owned: 数据所有权）**要求创作者坚决夺回内容的话语主权。文本中最不可替代的灵魂，永远来自你独一无二的人生经历与原生数据（Raw Material）。
-
-在提示工程的落地层面，必须彻底改变“直接让AI代笔”的低级交互方式，转而让模型担任**深度访谈者**。高效的实操指令应明确阻断模型的直接输出倾向：“请先不要撰写任何正文。请围绕该主题对我展开深度采访。你的任务是挖掘我在此事上亲身经历的细节、我曾经坚信却最终发现错误的认知、我踩过的坑以及我获得的独特教训。只要我的回答显得抽象或含糊，就必须追问并要求我举出具体实例；直到你收集满5个源于我个人真实经历的高密度事实细节后，方可停止提问并进入下一步写作。”通过注入个人的真实指纹，彻底撕碎AI生成的模式化外衣。
-
-<details>
-<summary>Original English</summary>
-
-Problem number two: the consensus echo. AI learns from patterns across the internet, so it constantly recycles those same patterns. As a result, it builds structures that are familiar, comfortable, and generic.
-
-Researchers at Cornell University conducted a fascinating experiment with 118 participants: 60 from India and 58 from the United States. Everyone received topics to write about: favorite food, favorite celebrity, favorite holiday. Half were asked to write independently; the other half used AI suggestions. The Indian authors who used AI produced Americanized essays compared to those who wrote independently. For the Indians using AI, their favorite food became pizza; their favorite celebrity starting with 'S' became Sylvester Stallone instead of Shah Rukh Khan; their favorite holiday became Christmas. Nobody forced them to write that. But AI homogenized everything, making it generic and common. The authors lost their cultural nuances.
-
-The crucial question is: does your text carry your unique imprint and fingerprint? The right approach is step O—Owned. Feed the AI the raw material of your lived experience, because that is what no one else possesses. Your prompt to AI should be: "Do not write anything yet. Conduct an interview with me on this topic. Ask about what I personally saw, believed, learned, or got wrong. Push for specifics whenever my answers are vague, and stop only when you have gathered five concrete real-world details directly from my experience."
+Millions of people were watching, and midway through the game, at the 37th move, Lee walked out for a break. He wanted to smoke a cigarette and come back. And when he came back, he looked at the board, and he couldn't believe it. AlphaGo had just played a move that looked like complete heresy. That was move 37, and a hundred moves later, AI won the game.
 
 </details>
 
-### 破除空洞正确的迷障：建立反共识与对抗性思维
+既然 AI 能做到这一切，那为什么我们今天使用的 AI 写出来的东西如此千篇一律、毫无新意？当我们明白这背后的原因时，我们就能成为更好的写作者，更重要的是，能成为更好的思考者。我们日常使用的 AI，比如 Claude、Gemini 或 ChatGPT，叫做大语言模型，也就是 LLM。它们的构建方式与 AlphaGo 截然不同。因此，AI 生成的内容和你应该生成的内容之间存在巨大的鸿沟，而这道鸿沟在我们日常的交流方式中制造了五个问题。接下来我们先聊聊这五个陷阱，然后再提出一个五步系统，帮你绕开这五个问题。
 
-AI写作的第三大陷阱是**看似深邃实则空洞的伪智力**。由于模型擅长排列极具哲学美感的词汇，它往往会吐出形如“缺乏结构的爱便是一种沉重的负担”这类句式。乍看之下金句频出、耐人寻味，但若剥开其华丽的词藻外壳深入审视，会发现其缺乏任何确凿的语境支撑，论述瞬间坍塌为无法落地的玄学文字。与此类似的还有商业文案中泛滥的“正确废话”，诸如“高效人士之所以成功，是因为他们总能从失败中汲取智慧”——全世界没有任何人会反驳这种共识，但也正因如此，它毫无信息增量。
+<details><summary>Original English</summary>
 
-为了赋予内容真正的思想重量，VOICE系统的第三步**I（Insightful: 洞察力）**要求文章必须提供非共识的独特视角与对抗性思辨。缺乏独到观点的文章，不过是换了句式的白噪音。
-
-要构建高密度的洞察力，创作者可灵活运用三套实操方法论：
-* **锚定个人独特样本**: 拒绝抽象泛化，将结论严格锚定在可验证的个人具体事件中。例如将“逆境令人成长”转化为：“上周我经历了连续4个月近乎崩溃的求职长跑后终于拿到了Offer，但这煎熬的4个月教给我的生存洞察，其价值远远超过了Offer本身。”
-* **三段式反共识推导**: 动笔前强迫自己完成认知破局模板：“绝大多数行业人士都盲目相信**XYZ假说**；而我基于实战数据坚信**ABC法则**才是核心；导致二者产生本质分歧的根本原因在于1、2、3点。”
-* **利用AI担任对抗性辩友**: 大多数人只把AI当作灵感发散器，而高水平写作者则将AI作为**智能怀疑论者**（Intelligent Skeptic）。你可以直接向模型抛出观点并下达攻击性指令：“请扮演一位刻薄而极度敏锐的思想对手。以下是我关于该议题的核心主张：[输入你的见解]。请全力挑出该逻辑链条中的漏洞与弱点，反问我‘那又怎样’（So What），不断攻击我的盲区，直到该论点的防线被锤炼得无懈可击为止。”
-
-<details>
-<summary>Original English</summary>
-
-Problem number three: smart but empty. AI crafts phrases with remarkable elegance that look like deep thoughts. For instance: "Love without structure is a burden." It sounds intellectual and profound, but what does it actually mean? Look closely, and the illusion collapses.
-
-This leads to step I—Insightful. Does your content actually deliver original insight? Suppose you write a LinkedIn post, and AI produces: "Highly effective people achieve success because they learn from failure." It sounds fine, but who in the world would ever argue with that? Nobody. There is zero unique perspective.
-
-Here are three steps to escape this trap: First, anchor the idea in your unique experience. Write: "Last week I landed a job after four grueling months of searching; those four months taught me far more valuable lessons than the offer letter itself." Same underlying theme, but now it is distinctly yours. Second, complete the three-part contrarian template before writing: "Most people believe XYZ; I believe ABC; and the difference is 1, 2, and 3." Third, use AI as an intellectual sparring partner. Prompt: "Act as an intelligent skeptic. Here is the idea I want to convey: [insert opinion]. Tell me where you disagree and why. Attack my perspective and repeatedly ask 'So what?' until the argument becomes rock-solid."
+So, AI can do all of that. Then, why does AI that we use today write in such a predictable, generic fashion? When we understand why that happens, we can become better writers, and more importantly, we can become better thinkers. The AI that we use daily, like Claude or Gemini or ChatGPT, are called large language models, or LLM. Now, those are built very differently than AlphaGo. So, there's a big gap between what AI generates and what you should generate, and that gap creates five problems in the way we all communicate. So, let's cover those five pitfalls next, and then we'll come up with a five-step system that helps you navigate around those five problems.
 
 </details>
 
-### 撕掉黑话假面：构建直白而有温度的认知通道
+### AI 写作的五个问题
 
-AI写作的第四大陷阱是**在黑话与抽象噪音中迷失清晰度**。当你要求模型阐述一个简单事实时，它常常自作主张地堆砌大量看似高级的专业名词。例如模型会输出：“提升专业竞争力需要依托目标导向的战略举措，积极捕捉与动态职业前景相适应的新兴发展机遇”——这串晦涩冗长的表述让人舌头打结，实际上无非是在说“去学习市场真正需要的一技之长”。冗余的抽象词句如同一团浓雾，彻底掩盖了沟通的原初目的。
+问题一：醉醺醺的自信。2024 年 5 月，有用户问 Google：“搜索：怎么让芝士牢牢粘在披萨上？”结果 Google 的 AI 概览建议在酱汁里加点无毒胶水，让它更粘。这是真实发生的事。
 
-沟通中的清晰度不仅是修辞问题，更是建立信任的基石。多年前我在一家企业直接向CEO汇报时，那位拥有经济学博士学位、情商极高的领导者在年度绩效面谈中给了我一生受用的反馈：“**桑迪普**（Sandeep），你习惯于躲在幽默与反讽的面具之后来回避正面作答。你用玩世不恭代替了真诚坦率，这让下属和同事无法看透你的真实想法，从而对你产生信任动摇。”这段直白而深刻的评价犹如晴天霹雳，让我意识到：**沟通的本质不是展现智力优越感，而是对他人如何理解你的信息负起完全责任**。
+<details><summary>Original English</summary>
 
-为了消除信息噪音，VOICE系统的第四步**C（Clear: 极致清晰）**提供了落地执行的三重降噪过滤器：
-1. **大声朗读检验**: 以人类口语交流的速度诵读草稿。如果某些长难句在开口朗读时显得生硬违和，立刻改用最平实的日常对话用语重写，确保文本保留自然的口语流动感。
-2. **隔夜沉淀审视**: 永远不要在写完的当天做终审。经过一夜睡眠后，你的大脑会忘掉写作时的预设立场，从而能够以客观读者的视角冷酷审视页面上真正落下的字句。
-3. **AI主编降维测试**: 将草稿交由AI并运行精细化审校指令：“请扮演我的严苛文字编辑。首先，用最浅白的话向我转述你从这段草稿中读出的核心主旨，要求通俗至连9岁儿童都能听懂；其次，逐句标出所有需要读者停下来推测作者原意的隐晦表述；最后，给出具体的删繁就简建议，剔除所有无意义的公文黑话。”
-
-通过这三重过滤，语言才能刺破云雾，直抵受众心智。
-
-<details>
-<summary>Original English</summary>
-
-Problem number four: clarity lost in the noise. Ask AI to say something simple, and it responds with layers of abstraction and jargon: "Professional development requires purposeful strategic initiatives and competencies aligned with dynamic career horizons." It is clumsy and hard to parse. The real idea is completely lost in the abstraction. Re-read it, and the point is simply: learn what people actually need.
-
-This brings us to letter C—Clear. Will people genuinely understand what you are trying to say? Years ago, I reported directly to a CEO who was a brilliant leader with a PhD in economics and exceptional emotional intelligence. During my annual review, he gave me the most impactful feedback of my career: "Sandeep, you have a habit of hiding behind humor and sarcasm instead of being direct. It makes people question who you are and hesitate to trust you." That feedback hit me like a lightning bolt. It taught me that how your communication is received by others is entirely within your control.
-
-To inject clarity into a noisy world, apply these three steps: First, read your text aloud. Speech forces you to use natural, conversational phrasing instead of stiff bureaucratic prose. Second, sleep on your writing; review it the next day when you have forgotten what you intended to say, so you only see what is actually written on the page. Third, use AI as your editor with this prompt: "Act as my editor. First, tell me what I just said in plain terms, as if explaining to a nine-year-old child. Second, highlight every sentence where the reader is forced to guess my meaning. Third, point out precisely where and how clarity can be improved."
+Problem number one: confidently drunk. In May of 2024, a user asked Google, "Search: How to make sure that cheese stays stuck on a pizza? " Now, Google's AI overview suggested adding non-toxic glue to the sauce to make it stickier. It's true story.
 
 </details>
 
-### 唤醒“第78手”勇气：在不可预测中寻找人的独特叙事
+AI 理解了查询里的词。它理解了披萨、芝士、粘住，然后它从 Reddit 上找了一个笑话，以为那就是解决方案。AI 会产生幻觉，而且产生幻觉的时候还特别自信。这就像在和喝醉的爱因斯坦聊天。他很聪明，但他就是会胡编乱造，而且自己还浑然不觉。这就是问题一。
 
-AI写作的第五大陷阱是**毫无张力与戏剧性的枯燥乏味**。大语言模型输出的文本往往语法完美、逻辑合规，却无法激起读者的任何阅读渴求。模型极其嗜好灌注不痛不痒的修饰性“水分”，源源不断地生成看似工整实则缺乏灵魂的废话。而一位真正作家的使命，是创造具有情绪张力与思想重量的叙事体验。正如苹果公司联合创始人**史蒂夫·乔布斯**（Steve Jobs）在经典产品发布会上那句举重若轻的“**One more thing**”，它之所以能成为科技史上的经典名场面，正是因为观众明白，在漫长铺垫后到来的未知转折才是全场最具颠覆性的高潮。
+<details><summary>Original English</summary>
 
-在这个环节，VOICE系统的最后一步**E（Engaging: 扣人心弦）**展现出其最高维度的挑战：不断审视每一个句子，自问“这一行文字是否挣得了让读者继续阅读下一行的资格？”没有任何提示词可以全自动替代人类的审美、直觉与品味。这部分权柄完全属于创作者自己。
+Now, AI understood words from the query. It understood pizza, cheese, sticking, and then it found a joke from Reddit and thought that was the solution. AI hallucinates, and it is so confident while it's doing it. It's like having a conversation with Albert Einstein when he's drunk. He's smart, but he will just make things up, and he won't know that he's doing it. So that's problem number one.
 
-回望2016年人机围棋大战的第四局，在连输三局的大溃败绝境之下，李世石执白迎战。在第78手，面对黑棋看似不可动摇的庞大阵势，李世石于棋盘中央打入了一记匪夷所思的“挤”——**第78手**（Move 78），即围棋界公认的人类“**神之一手**”（The Divine Move）。这手棋在AlphaGo的胜率评估模型中出现的概率低于万分之一，它彻底击溃了机器的既定计算网络，让AlphaGo陷入程序紊乱，最终为人类赢得了对战AI历史上唯一也是最璀璨的一局胜利。
+</details>
 
-第37手代表着机器基于海量数据算力涌现出的冷酷最优解，而第78手则代表着人类在绝境中敢于承担风险、打破常规的**精神创见**。写作与思考的本质，正是这样一场勇于探索未知的冒险。写日记、撰写深度文章，从来不是为了凑齐词汇去迎合算法，而是借由文字的刻画去探索你此前未曾察觉的思想深处。在信息过剩、人人都能用AI一键生成成千上万词汇的时代，平庸的字句一文不值。唯有将经过严格验证的真实事实（Verified）、不可替代的原生数据（Owned）、反共识的敏锐洞察（Insightful）、直截了当的清晰逻辑（Clear），与扣人心弦的人类勇气（Engaging）熔铸为一体，创作者才能在AI时代守住属于自己的声音。
+第二个问题：像一张卡住的唱片一样不断重复。AI 是从互联网上学习模式的，所以它一直在预测和重新组合这些模式。因此，它会创造出那些熟悉又让人安心的结构，而且它只能这么做，因为这就是它的核心特征。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-Problem number five: AI is fundamentally boring. AI writes completely acceptable sentences, but it gives you zero reason to read the next paragraph. There is no tension, no stakes, and no intrigue in AI text. It is predictable, bland, and filled with fluff.
+The second problem: a broken record. AI learns patterns from the internet, right? So it predicts and remixes those patterns all the time. So it creates structures that are familiar and comfortable, and it's stuck doing that because, well, that's the key feature.
 
-This brings us to the final step: E—Engaging. This is the hardest step of all, because you must ask yourself: does this sentence earn the right to the next line? Think of Steve Jobs and his famous "One more thing." He dropped it casually, yet the audience waited for it with bated breath because it was the most consequential part of the presentation. It made him a captivating storyteller. AI gives you lines and paragraphs, but your job as the author is to create a story that matters. No prompt can do this for you. It relies entirely on your own taste, judgment, and humanity. That is what forms a voice: verified, owned, insightful, clear, and engaging.
+</details>
 
-People often talk about AlphaGo's Move 37, but they rarely talk about the more profound moment: Move 78 in Game 4. Lee Sedol had already lost three games in a row. But in Game 4, he played a move so unconventional that millions watching couldn't initially understand it. AlphaGo stumbled, and Lee won the match. Move 37 was an astonishing machine showing its power, but Move 78 was an astonishing human surprising the machine. Writing is taking that exact same risk: making an unexpected turn and landing somewhere brand new. You don't just write to find words; you write to discover what you actually think. That is why people keep journals—it gives them permission to think. Words are everywhere today, but your voice is uniquely yours.
+问题三：聪明却空洞。AI 极其擅长写出看起来像是洞察的句子。比如，“没有结构的爱是一种负担。”我不知道那是什么意思。同样，这些词本身没问题，听起来很深刻，很聪明、很有深度，至少听起来是这样。但那到底是什么意思呢？因为只要你凑近了仔细看，它就会瞬间崩塌。
+
+<details><summary>Original English</summary>
+
+Problem number three: smart and empty. AI is extremely good at producing lines in a shape of an insight. For instance, "Love without structure is a liability. " I don't know what that means. Again, words are fine, and it sounds profound, and it's pretty smart and deep, or at least it sounds like that. But what did that actually mean? Because the moment you take a closer look at it, it all falls apart.
+
+</details>
+
+问题四：清晰度淹没在噪音里。你让 AI 说点简单的事情，它可能会给你一堆抽象概念或行话。比如，它会很乐意生成这样一段话：“职业成长需要有意识的策略制定，以及培养与日益动态化的职业格局中不断涌现的机会相匹配的能力。”这话说得太拗口了，里面确实藏着一个真正的想法，但却被 AI 生成的这些抽象词淹没了。如果你再读一遍，那个想法其实又短又简单：去学别人需要的东西。就这么简单。
+
+<details><summary>Original English</summary>
+
+Problem number four: clarity lost in noise. You ask AI to say something simple, and it might come back with some abstraction or jargon. For instance, it will happily create this text: "Professional growth requires the intentional strategy and development of capabilities that align with emerging opportunities across an increasingly dynamic career landscape. " That's a mouthful, and there is a real idea somewhere in there, but it gets lost in these abstractions that AI generates. If you read it again, the idea is short and simple: learn things people need. That's it.
+
+</details>
+
+问题五：AI 很无聊。AI 可以给你写出一个完美无瑕的好句子，但它给不了你任何理由去读下一句。AI 的写作里没有张力，没有悬念，所以一切都完全可预测，而且大部分时候都很无聊。
+
+<details><summary>Original English</summary>
+
+Problem number five: AI is boring. AI can give you a perfectly good line, but it won't give you any reason to read the next one. AI writing has no tension in it, no intrigue, so it's all predictable and mostly boring.
+
+</details>
+
+这就是那五个问题。当然，解决办法不是停止使用 AI。如今这已经不可避免了，但你得用一种能消除这些缺点的方式来使用它。这就需要一个框架。下面我们一步步过一遍这个框架的五个步骤。我还会分享一些示例提示词，你可以用在其中的每一个步骤里，至少四个步骤里。把它们合起来，正好拼出你想要创造的东西：你独特的声音（VOICE）。AI 给你的是一种口音，而这就是你找回自己声音的方法。我们来看第一步。
+
+<details><summary>Original English</summary>
+
+So those are the five problems. Of course, the solution is not to stop using AI. That's inevitable nowadays, but you gotta use it in a way that eliminates these shortcomings. That requires a framework. So let's walk through the five steps of that framework. I'll also share some example prompts you can use for each one of them, or at least four of them. Together, they spell the thing you're trying to create: your unique voice. AI gives you an accent, and here's how you get your voice back. So let's go to the first one.
+
+</details>
+
+### V：核实
+
+V 代表 Verified（核实）。在这一步，你要对抗 AI 的幻觉，并问一句：“这是真的吗？”2023 年，一位名叫 Stephen Schwartz 的律师用 ChatGPT 来为一份法律摘要做调研，当然，ChatGPT 给了他案例、引文、原话引用和司法意见。但只有一个问题：这些案例没有一个是真实存在的。当对方律师在现实世界里找不到这些案例时，Schwartz 又回去问 ChatGPT 这些案例是不是真的。ChatGPT 向他保证是真的。这就像是幻觉叠着幻觉，当然，这是三年前的故事了，现在的 AI 已经进步了很多。
+
+<details><summary>Original English</summary>
+
+V is for verified. Here, you're fighting the AI hallucinations and asking, "Is this real? " In 2023, a lawyer named Stephen Schwartz used ChatGPT to research a legal brief, and of course, ChatGPT gave him cases and citations and quotations and judicial opinions. But there was only one problem: none of those cases existed. When the opposing party's lawyers couldn't find these cases in the real world, Schwartz went back to ChatGPT and asked if these cases were real. ChatGPT assured him they were. So it's like hallucinations on top of hallucinations, and of course, this is a three-year-old story, and AI has gotten much better.
+
+</details>
+
+但一涉及数字、人名、数据、日期和研究内容，我的第一直觉依然是去核实 AI 生成的内容。我会找链接，找引文，也会让 AI 去核实每一个说法。这里的做法是把 AI 当成一个研究员，他的工作需要一位主管编辑来把关，那就是你。
+
+<details><summary>Original English</summary>
+
+But when it comes to numbers and names and data and dates and research, my first instinct still is to verify what AI generates. I look for links, I look for citations, and I ask AI to verify any claim. And the move here is to treat AI like a researcher whose work requires a supervising editor, you.
+
+</details>
+
+举个例子，这是一个提示词。你可以把正在写的草稿发给它，让 AI 做以下几件事：从这份草稿中提取每一个事实性陈述、统计数据、数据、日期、事实和引文。将每一项标记为“已核实”、“未核实”或“有争议”。去互联网上查找能核实每一项陈述的确切链接和引文。为每一项提供最有力的原始来源。以项目符号列表的形式，给我列出所有陈述及其核实链接和引文。就这些。
+
+<details><summary>Original English</summary>
+
+So, for example, here's a prompt. You can give it a draft that you're writing and ask AI to do the following: extract every factual claim, statistic, data, date, facts, quotes from this draft. Mark each of those items verified, unverified, or disputed. Go out on the internet and find exact links and citations that verify each claim. Give me the strongest primary source for each. Give me a list of claims and their verification links and citations in a bullet form. That's it.
+
+</details>
+
+而且在这三个平台上，都有两个小技巧。第一，你可以开启深度研究模式，AI 会给你一份计划，说明它打算去互联网上怎么查、会研究哪些来源。第二个技巧：交叉核实。让 Claude 去核实 Gemini 的工作，让 Gemini 去核实 ChatGPT 的工作，以此类推。
+
+<details><summary>Original English</summary>
+
+And on all three platforms, there are two tricks. One, you can turn the deep research mode on, and AI will give you a plan of how it's going to go out on the internet and what sources will it research. And the second trick: cross-verify. Ask Claude to verify Gemini's work, and Gemini to verify ChatGPT's work, and so on.
+
+</details>
+
+顺便提一下，我在每周的通讯邮件里会聊到这些框架和系统，还会讲得更深入。每周二早上发送。欢迎订阅。我很喜欢写它，而且完全免费。
+
+<details><summary>Original English</summary>
+
+And by the way, I talk about these frameworks and systems and go deeper in my weekly newsletter. It's every Tuesday morning. Please subscribe. I love writing it, and it's totally free.
+
+</details>
+
+现在我们来看第二步。O 代表 Owned（归你所有）。康奈尔大学的研究人员做了一个很有趣的实验，有 118 人参加：60 人在印度，58 人在美国。每个人有四个写作提示：你最喜欢的食物、你最喜欢的公众人物、你最喜欢的节日等等。其中一半人被要求自己打字写。另一半人在 AI 建议的辅助下打字写。
+
+<details><summary>Original English</summary>
+
+And now let's go to the second step. O is for owned. In a Cornell University, researchers ran an interesting experiment with 118 people: 60 in India and 58 in the U.S. Each person had four writing prompts: your favorite food, your favorite public figure, your favorite holidays, and so on. Half of them were asked to type it themselves. The other half typed with the assistance of AI suggestions.
+
+</details>
+
+结果到了最后，使用 AI 写作的印度人写出来的文章，比自己写的印度人更加美国化。使用 AI 的印度人，最喜欢的食物是披萨。最喜欢的 S 开头的公众人物是西尔维斯特·史泰龙，而不是沙鲁克·汗。最喜欢的节日是圣诞节。其实没有人强迫他们这么写，但 AI 让所有内容都变得同质化、千篇一律、平淡无奇，全是那些熟悉的东西。写作者失去了自己的文化细微差别。
+
+<details><summary>Original English</summary>
+
+And by the end, Indians writing with AI were producing more Americanized essays than Indians writing on their own. Indians who used AI, their favorite food was pizza. Their favorite public figure starting with S was Sylvester Stallone, and not Shahrukh Khan. Their favorite holiday was Christmas. Now, nobody made them do it, but AI made all of it homogenized and generic and ordinary, the familiar. The writers lost their cultural nuance.
+
+</details>
+
+所以这里的关键问题是：你的写作或任何形式的交流，有没有留下你的指纹、你独特的印记？是什么让你与众不同？正确的做法是把你自己生活中的原始素材交给 AI，因为那就是你的指纹，是别人没有的东西。
+
+<details><summary>Original English</summary>
+
+So the key question here is: Does your writing or any kind of communication have your fingerprints, your unique touch? What makes you extraordinary? The right move here is to give AI the raw material from your life because that's your fingerprint, something that others won't have.
+
+</details>
+
+所以一个提示词可以是这样的：先别写任何东西。就这个话题采访我。一次问我一个问题，问问我亲眼见过什么、做过什么、相信什么、学到过什么，或者曾经在哪些地方搞错了。只要我的回答含糊不清，就追问我。直到你收集到五个与该话题相关、且来自我本人的具体细节时才停下来。这就是代表 Owned 的 O。
+
+<details><summary>Original English</summary>
+
+So a prompt would be like: Do not write anything yet. Interview me about this topic. Ask me one question at a time about what I have personally seen, or done, or believed, or learned, or got wrong. Push back whenever my answer is vague. Stop only when you have five specific details that are relevant to the topic and have come from me. So that's O for owned.
+
+</details>
+
+现在来看第三步，I 代表 Insightful（有洞察力）。你的想法背后到底有没有一个“那又怎样”？这是你应该问的问题。假设你在写一条 LinkedIn 帖子，AI 给出了类似这样的话：“高绩效者之所以成功，是因为他们从失败中汲取智慧。”好吧，听起来不错，但你应该问问：这世界上到底有谁在争辩说成功人士从失败中学不到任何东西吗？没有。这根本没有独特的观点。每个人都知道失败很重要，而且会给你带来教训。
+
+<details><summary>Original English</summary>
+
+Now let's go to the third step, which is I for insightful. Is there actually a so what behind your idea? That's the question you should be asking. Let's say you're making a LinkedIn post, and AI comes up with something like, "High performers succeed because they extract wisdom from failure. " Okay, it sounds fine, but you should ask: Who in the world is arguing that successful people learn nothing from failure? No one. There is no unique point of view. Everybody knows that failure matters and it teaches you lessons.
+
+</details>
+
+那你该怎么办呢？有三个快速的方法可以帮你摆脱这种困境。第一，带入你自己的经历。比如，你可以这么说：“上周，在经历了四个月令人煎熬的求职后，我终于被录用了。那四个月教给我的东西，比真正拿到录用通知书还要宝贵。”表达的是同一个信息，但里面有你。里面有某种独特的东西。
+
+<details><summary>Original English</summary>
+
+So what do you do? There are three quick moves that can get you out of this mess. First, bring your own experience. For instance, you could have said, "Last week, I got hired after four months of grueling job search. Those four months taught me things that were more valuable than actually getting the offer letter. " It's the same message, but there is you in it. There is something unique.
+
+</details>
+
+另一个带来洞察的方法是往深处走，往内心走。在动笔写任何东西之前，我经常强迫自己填完三句话。第一：大多数人相信 XYZ，不管是什么；但我相信 ABC；它们之间的区别是第一、第二、第三。当然，你不必每次都去寻找反直觉的洞察。但在找到那个独特的角度之前，你可能只是有了一个话题，却还没有一个洞察。
+
+<details><summary>Original English</summary>
+
+Another way to bring something insightful is to go deeper, but inside. Before I write anything, I often force myself to finish three sentences. One: Most people believe in XYZ, and whatever it is, I believe in ABC, and the difference is one, two, three. Now you don't always have to look for the counterintuitive insight. Until you find that unique angle, you probably have a topic, but you still don't have an insight.
+
+</details>
+
+这里的第三个方法是把 AI 当成你的对手。很多人用 AI 来制造洞察，但你应该把你的洞察交给它，然后让 AI 来攻击它。你可以这样提示 AI：扮演一个聪明的怀疑论者。这是我想表达的观点，然后你把自己的观点填进去。你会反对哪些地方？为什么？不断追问我“那又怎样”来攻击我的观点，直到你满意为止。
+
+<details><summary>Original English</summary>
+
+And the third move here is to use AI as your opponent. Lots of people use AI to manufacture an insight, but you should give it your insight and then ask AI to attack it. You could prompt AI like this: Act as an intelligent skeptic. Here's the point I'm trying to make, and you put your point there. What would you disagree with, and why? Attack my point of view by asking "so what" until you're satisfied.
+
+</details>
+
+好的。下一个是 C，代表 Clear（清晰）。他们能听懂你在说什么吗？这是要问的问题。
+
+<details><summary>Original English</summary>
+
+All right. So next one is C for clear. Will they understand what you're saying? That's the question to ask.
+
+</details>
+
+很多年前，我在一家公司工作，直接向 CEO 汇报。有一次年度绩效面谈，我和他坐在一起。他是一位非常体贴、情商极高的领导。他有经济学博士学位，非常非常聪明，他给了我这辈子收到过的最有用的反馈。他说：“Sandeep，你有个习惯，总是躲在幽默后面。你在转移话题。你用讽刺来代替坦诚。这会让人不确定你到底是什么样的人，也不确定能不能信任你。”
+
+<details><summary>Original English</summary>
+
+Many years ago, I was at a company where I was reporting to the CEO, and he and I were sitting there during my annual review. And he was such a thoughtful leader with a very high EQ. He had a PhD in economics, brilliant, brilliant guy, and he gave me the most useful feedback I've ever received. He said, "Sandeep, you have this habit of hiding behind your humor. You deflect. You use sarcasm instead of candor. It's going to make people unsure of who you are and whether they can trust you.
+
+</details>
+
+哪怕就在现在，当我回想起那一刻，我依然能感受到那些话的分量，因为它们当时像一吨砖头一样砸在我身上。我之前完全不知道。我以为自己是在表现得热情、风趣、不想起冲突，但别人看到的却完全是另一回事。你是最后一个能评判自己沟通方式的人，而且别人会怎么解读你的话，并不在你的掌控之中。
+
+<details><summary>Original English</summary>
+
+" Even right now, as I remember that moment, I, I mean, I can feel the weight of those words because they hit me like a ton of bricks. I had no idea. I thought I was being warm and and funny and non-confrontational, but what was being seen by others was completely different. You're the last one who can judge your own motor communication, and how it gets interpreted by others is not in your control.
+
+</details>
+
+所以，如果你想在如今这个充满噪音的世界里创造出更高的清晰度，这里有三个你可以采取的做法。第一，在尝试写作时，先试着大声说出来。说话比写字快，所以你会下意识选用你熟悉的更简单的词，而不是那些写下来听起来很厉害的词。把句子大声说出来之后，就原封不动地把你说的话写下来。你会发现这会让你的写作风格非常口语化。
+
+<details><summary>Original English</summary>
+
+So if you're trying to create more clarity in today's noise-infested world, here are the three moves you can make. First, try to say it out loud when you're trying to write. Speaking is faster than writing, so you'll reach for simpler words that you know instead of the words that sound impressive when you write. Once you say the sentence out loud, then just write down exactly what you said. You'll see that it'll keep your writing style very conversational.
+
+</details>
+
+第二，放一晚再看。隔天再回来读总是个好主意，因为过了一天你已经忘了自己原本想表达什么，所以你读到的就是纸面上实际写的东西。你就能看出它到底清不清晰。
+
+<details><summary>Original English</summary>
+
+Second, sleep on it. It's always good to come back to it the next day because a day later you've forgotten what you meant, so you read what's actually there. You'll see if it's clear.
+
+</details>
+
+最后，对于重要的文档，让另一个人来读一读。当然你可能不是随时都有这种条件，但至少对于重要文档，有一个真正独立的审阅是非常有帮助的。最坏的情况下，把 AI 当成你的编辑。
+
+<details><summary>Original English</summary>
+
+And finally, for important documents, have another person read it. Now you may not have this luxury all the time, but having a true independent review for at least important documents can be extremely helpful. Worst-case scenario, use AI as your editor.
+
+</details>
+
+这里是对应的提示词：扮演我的编辑。第一，用你自己的简单语言告诉我我说了什么，就像你在向一个九岁的孩子解释一样。第二，标出每一个读者可能需要猜测我意思的句子。第三，告诉我哪些地方还有提升清晰度的空间。
+
+<details><summary>Original English</summary>
+
+Here's the prompt for it: Act as my editor. First, tell me what I said in your own simple words, as if you're explaining it to someone who is nine years old. Second, mark every sentence where the reader may have to guess my meaning. And third, tell me where there's room to improve my clarity.
+
+</details>
+
+对人说话时清晰很重要，但当你和 AI 对话时，清晰就更重要了。这就是我们赞助商出场的地方。
+
+<details><summary>Original English</summary>
+
+Clarity matters with people, but it matters even more when you're talking to AI. That's where our sponsor comes in.
+
+</details>
+
+本视频的这一部分由 Hostinger 赞助。假设你想建一个个人职业网站，或者为你的创意或教练业务建一个网站。如今，建站已经变得简单得离谱了。在 Hostinger 上设置好你的主机和域名账户，然后把它连接到你的 AI，比如 Claude Code。如果你在 Claude Code 里输入这一行命令，它就会安装连接器，重启你的会话，插件就已经准备好了。就这么简单。
+
+<details><summary>Original English</summary>
+
+This portion of the video is sponsored by Hostinger. Let's say you want to build a personal career website or a website for your creative or coaching business. Today, it's gotten ridiculously easy to build it. Set up your hosting and domain account on Hostinger, and then connect it to your AI, for instance, Claude Code. If you type this one-line command in Claude Code, it'll install the connector, restart your session, and the plugin is right there. Simple as that.
+
+</details>
+
+从这一步开始，你就可以用大白话来建站了。“给我建一个简洁的个人网站，展示我的简介、我的项目、我的经历和一个联系页面。哦，确保它在手机上看起来也很棒。”就这些。Claude 会把网站建好。Hostinger 会把它上线到你的域名上。你要做的只是给出清晰的指令。这就是清晰的力量。点击下方的 Hostinger 链接，使用优惠码 Clarity26 可享九折优惠。
+
+<details><summary>Original English</summary>
+
+From here on, you build your site in plain English. Build me a clean personal website that features my bio, my projects, my experience, and a contact page. Oh, make sure it looks great on mobile. That's it. Claude will build a site. Hostinger will get it live on your domain. All you have to do is give clear instructions. That's the power of clarity. Check out the Hostinger link below and use the code Clarity26 to get 10% off.
+
+</details>
+
+### E：引人入胜
+
+现在终于到了第五步：E 代表 Engaging（引人入胜）。这一步是最难的，因为你必须问自己：下一句话到底有没有必要存在？史蒂夫·乔布斯有句口头禅：“哦，还有一件事。”他总是说得很随意，但观众一直在等着这句话，因为他的“哦，还有一件事”往往是整场发布会最重要的东西，而这正是让他成为一个引人入胜的讲故事者的原因。如今我们大多只关注这一句话写得好不好。我们很少去问那个更有力的问题：这句话会不会让人想继续读下一句？
+
+<details><summary>Original English</summary>
+
+Now, finally, the fifth step: E for engaging. Now, this is the hardest because you have to ask yourself: Is the next line needed at all? Steve Jobs had a phrase: "Oh, and one more thing, " and he would just casually say that, but the audience waited for it because his "Oh, one more thing" was the most important thing of his presentation, and that's what made him an engaging storyteller. Now we mostly focus on whether our line is good or bad. We rarely ask the more potent question: Will this line leave someone wanting the next one?
+
+</details>
+
+而问题在于，AI 特别喜欢注水。它会给你塞满句子、塞满段落，但作为作者，你的工作是创造一个故事，创造出某种利害攸关的悬念。不幸的是，对于这一步，没有任何提示词能帮到我们。在这一步，你只能靠自己，因为这一切都取决于你自己的品味和判断力，因为这正是完全属于人类、完全属于你的那一部分。
+
+<details><summary>Original English</summary>
+
+And the problem is, AI loves fillers. It'll give you lines, it'll give you paragraphs, but it's your job as the writer to create a story, to create something at stake. Unfortunately, for this one, there is no prompt that can help any of us. For this one, you're on your own because this one is all about your own taste and your judgment because this is the part that's entirely human and entirely yours.
+
+</details>
+
+这就是 VOICE：Verified（核实）、Owned（归你所有）、Insightful（有洞察力）、Clear（清晰）和 Engaging（引人入胜）。另外，现在你也可以在路上随时听我们的节目了。这些播客目前已在 Spotify 上提供音频和视频版本。这挺酷的。
+
+<details><summary>Original English</summary>
+
+So that's voice, verified, owned, insightful, clear, and engaging. Also, you can take us with you on the go nowadays. These podcasts are available in audio and video on Spotify now. That's pretty cool.
+
+</details>
+
+### 第 78 手与写作的意义
+
+我们以第 37 手的故事开始了这期视频。AI 界的人经常谈论那一手，但他们很少谈论一件更有趣的事：第四局的第 78 手。第四局发生的情况是，李世石已经落后三局了。他输了三局，但在第四局里，他下出了一手不合常规的棋。数百万观众一开始都没看懂。AlphaGo 做出了回应，但李世石赢下了那一局。第 37 手是机器让人类感到惊讶。第 78 手是人类让机器感到惊讶。
+
+<details><summary>Original English</summary>
+
+We started this video with a story of Move 37. People in the AI world talk about that move a lot, but they rarely talk about something more interesting: Move 78 in Game Four. What happened in Game Four was Lee was already three games behind. He had lost three games, but in Game Four, he did something unconventional. Millions who were watching didn't understand it at first. AlphaGo responded, but Lee won that game. Move was the machine surprising humans. Move 78 was a human surprising the machine.
+
+</details>
+
+写作也是在冒类似的风险，是你做出一个出人意料的转折，然后抵达一个新的地方，因为你写作不只是为了找到文字。你写作是为了弄清楚自己到底在想什么。写作是你遇见自己内心的最佳方式之一。它是你能拥有的最好的镜子。这就是为什么人们会写日记。从字面意义上说，它让人能够自我反思。
+
+<details><summary>Original English</summary>
+
+Writing is also about taking similar chances, about you taking a surprising turn and arriving somewhere new, because you don't write just to find words. You write to find out what you think. Writing is one of the best ways you meet your own mind. It's the best mirror you can have. That's why people journal. It allows them to reflect, literally.
+
+</details>
+
+现在内容是无限的。任何人都能生产出文字，但你真的有话要说吗？因为当你写下那些话时，你会借此了解到一些关于你自己的东西。谢谢你们，我爱你们。
+
+<details><summary>Original English</summary>
+
+Content is infinite now. Anyone can produce words, but do you have something to say? Because when you write that, you'll get to learn something about yourself. Thank you, and I love you.
 
 </details>
