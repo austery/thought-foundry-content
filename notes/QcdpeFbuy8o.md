@@ -7,147 +7,431 @@ source: https://www.youtube.com/watch?v=QcdpeFbuy8o
 speaker: EO
 tags:
   - product-management
-  - team-delegation
-  - growth-mindset
-  - problem-solving
-  - talent-density
-title: 传奇产品人 Peter Deng 的核心法则：穿透像素本质，以自我淘汰重构团队杠杆
-summary: 曾执掌 Facebook、Instagram、Uber、Airtable 与 OpenAI 核心产品的传奇 PM、现 Felicis 合伙人 Peter Deng，深度复盘其职业生涯。他提出产品本质并非界面像素而是解决用户真实痛点，阐述'六个月自我淘汰'管理公理与健康的团队张力机制，并揭示早期投资中创始人执念与'Why Now'时机的共振逻辑。
+  - leadership
+  - investment
+  - career-growth
+  - startup
+title: Peter 分享产品哲学、管理心得与投资逻辑：从 Facebook 到 Felicis 的职业生涯回顾
+summary: Felicis 合伙人 Peter 回顾其在 Facebook、Uber 等公司的产品与管理经验，强调以解决用户真实问题为核心，倡导成长型思维与高密度团队建设，并分享基于市场时机、真实需求与创始人信念的投资框架。
 insight: ''
 draft: true
 series: ''
-category: software-development
-area: tech-engineering
+category: career-development
+area: work-career
 project: []
-people: []
+people:
+  - Peter
+  - Mark Zuckerberg
+  - Carol Dweck
+  - Jay-Z
+  - John
+  - Jeff
 companies_orgs:
   - Felicis
   - Facebook
   - Instagram
+  - Oculus
   - Uber
   - Airtable
   - OpenAI
+  - Parafom
 products_models:
-  - ChatGPT
+  - Events
+  - News Feed
   - Uber Reserve
-media_books: []
+  - ChatGPT
+media_books:
+  - Carol Dweck's book on growth mindset
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 职业锚点：追求内在共鸣与智力愉悦
+我叫 Peter，是一名投资人，也是一名创造者。我目前是 Felicis 的普通合伙人，主要投资种子轮和 A 轮的早期公司。在此之前，我曾在 Facebook、Instagram、Oculus、Uber、Airtable 和 OpenAI 等公司打造过产品。
 
-在硅谷科技史上，很少有人能像 **Peter Deng** 那样连续参与定义多个划时代的产品形态。从早期担任 **Facebook**（Meta 前身）的第四位**产品经理**（Product Manager: 负责统筹产品定义、战略与跨职能执行的复合角色），到先后执掌 **Instagram**、**Oculus**、**Uber**、**Airtable**，再到出任 **OpenAI** 消费者产品副总裁主导 **ChatGPT** 的产品化，如今他作为风险投资机构 **Felicis** 的管理合伙人，专注于**种子轮**（Seed Round: 企业最早期的天使或原型验证融资）与**A轮融资**（Series A: 验证产品市场契合度后的首轮规模化机构投资）。然而，在回顾这段传奇履历时，他首先解构了外界通常用来衡量成功的单一维度标准。
+<details><summary>Original English</summary>
 
-职业选择的底层逻辑不应由薪酬、头衔或外界眼光驱动，而必须建立在对自我内核的诚实审视之上。面对职业转折，每个人都应当深入自问两个核心命题：“我的驱动力到底源自何处？”以及“我想在生命中积淀怎样的经历与体验？”创业与高强度创新本质上是漫长而艰辛的苦旅，唯有在智力层面持续获得激发、在创造过程中与杰出的创始人并肩作战，才能在漫长岁月后回望时，感受到由衷的愉悦与自豪。基于这种内在认同，从大厂核心管理者向早期投资人的转变，正是将其长期积累的产品认知转化为支持新一代开拓者的支点。
-
-<details>
-<summary>Original English</summary>
-
-私の名前はピーターです。私投資家兼開発者。今や私は将軍だ。Felicisのパートナーで、私は企業に投資しています初期段階では：シードとシリーズA。その前に私はこのような製品Facebookのような企業、Instagram、Oculus、Uber、Airtable、OpenAI。私は、キャリア選択の時考えることが重要であるあなたの本当の姿あなたが好きなこと。自分多くの人が成功について語る一次元のみで、でも今日ここにいるのは楽しんだあらゆる経験から一人で職業上の道筋。私はこう言いたいすべての人は自分自身の内面を深く見つめるそして、何について尋ねるか働いているのは私ですか？どれの経験を積みたい。得る？人生短いので必ずやりたいことをやりなさい後で思い出すだろう心からの喜びを込めて。私本当に彼は楽しんだキャリア、創造物を一緒に信じられない創業者、そして私はとても幸せ機会新規サポート創業者として投資家。
+My name is Peter. I am an investor and a builder. I currently am a general partner here at Felisus, where I invest in early stage companies at the seed and A. Prior to this, I built products at companies including Facebook, Instagram, Oculus, Uber, Airtable, and OpenAI.
 
 </details>
 
-### 产品的本质：穿透界面像素，锚定底层问题
+我认为，在审视自己的职业生涯时，真正去思考自己热爱做什么非常重要。我觉得很多人只从单一维度来谈论成功，但我今天能坐在这里聊这些，是因为我真的享受职业旅程中的每一段经历。我想对每个人说，你得向内审视自己：我到底在为什东西做优化？我想要拥有什么样的体验？人生很短，所以一定要确保自己正在做的事，是未来回首时能真正感到享受的事。我非常享受与一些了不起的创始人并肩打造产品的职业生涯，也非常激动现在能作为投资人支持更多的创始人。
 
-当人们谈论数字化产品时，往往极易陷入对屏幕表面交互与视觉像素的执念。然而，真正的**产品定义**（Product Definition: 明确产品核心价值主张与要解决的核心矛盾）应当穿透表象：产品绝非花哨的界面元素，而是解决用户特定真实问题的机制载体。在 Facebook 初创期，整个组织没有任何繁文缛节与既定流程，团队凭借对连接人性的直觉共同创造。Peter 在主导“活动（Events）”功能时，从零构建抽象概念，向 **Mark Zuckerberg** 论证为什么社交聚会绝不是死板的日历工具，而是一种基于人际关系的心理投射。
+<details><summary>Original English</summary>
 
-这一哲学在经典架构 **动态消息**（News Feed: 聚合展示用户好友及关注主页动态的流式信息架构）中体现得淋漓尽致。历经十余年演进，News Feed 的核心结构始终保持稳定：发帖者的头像、姓名、文本正文、多媒体附件（照片或地理位置）以及交互按钮。之所以具备抗时间周期的耐久性，正是因为在架构初期就经过了反复推敲，精准击中了人类最底层的认知习惯——以统一、轻量、连贯的方式消费社交信息。所谓优秀的产品工程，在于七次度量、一次下刀，通过极度克制的减法剔除冗余干扰，使核心架构经受住时间的淘洗。
-
-在将这一原则迁移至出行领域时，反直觉的洞察再次得到印证。在 Uber，核心产品不是 App 的图标或动效，而是“以最低成本、最快速度将乘客送达目的地”，其真正的产品是**预估到达时间**（ETA: 预测车辆到达乘客上下车点的实时时间算法）与动态定价。如果内部将目标设定为“Uber 如何增加收入”或“系统需要上线某项功能”，团队就会彻底丧失对真实用户的同理心。
-
-正是基于穿透真实痛点的思考，促成了年流水达数十亿美元的王牌功能 **Uber Reserve** 的诞生。经常清晨奔赴机场的商旅人士，最大的痛点并非车辆档次，而是前夜入睡前的焦虑与不确定性——担心凌晨三点半叫不到车而每隔半小时惊醒一次。Uber Reserve 针对的核心不是叫车动作，而是用户的“安心睡眠”。通过提前匹配司机、推送司机照片和确定性确认通知，即便中途遇到司机调度替换，也为用户筑牢了心理确定性。商业价值由此自然涌现：通过解决深层心理痛点，该功能成为 Uber 旗下利润率最高、规模最庞大的产品线之一。
-
-<details>
-<summary>Original English</summary>
-
-私は4人目の監督Facebookで商品を見る。私のFacebook初日ずいぶん昔のことだったと思うけど、彼が中に入ると、そして雰囲気は実に刺激的だ。だから私はスタートアップ企業と私は彼らを支持します。今日：本当にそうですエキサイティングな時期ですがそうだった最も混沌とした求人応募、それはあなたにも見えたはずです。私たちは数件の契約を締結しました書類を提出し、合格した。必須情報の開示しかしそれはとても自由な環境。スタートアップは指導を受ける人々内部動機、欲求問題を解決するそして私と同じように、Facebookの場合、その任務は人々を惹きつける。私は、最初の製品、私が働いていたのは「イベント。そうだったずっと昔、Facebookがただのウェブサイトです。私は書いたことを覚えている私たちがどのように私たちは構築しなければならない「イベント」は抽象化、鍵概念人々は何を必要とし、実際には社交イベント、なぜなら全く同じではない、なんてカレンダーだ。なぜこうなるのでしょうか？カレンダーではないのですか？私は覚えていますマークとのミーティングで、私は言った、「ねえ、これが私たちは創造すべきだ」彼はそこに新しく来た人で、彼は「この人は誰ですか？」と尋ねた。準備は全て整いましたか？それ「本当に良い」「はい、私です」と答えた。ちょっと片付けているだけ「考え」。だからその時、余裕があればFacebookを想像してみてください満杯非常に情熱的な人々。プロセスなし存在していた、私たち自身全て理解しました、まさに私たちが望む通り製品を作成し、私たちはこれをしなければならなかった発明する。のニュースフィード、だと思う。彼女は留まった変わらないのは、慎重に考え抜かれたその建築と構造により耐久性があった。分類体系はどうなっていたのですか？役職？これには以下が含まれる人の顔、名前、テキスト、添付ファイル写真や場所、相互作用。以上です。そして今日何もかも同じだ。これ私たちは深く構造化しています考えていたこと:人々は情報を消費するシンプルに一貫した方法？これが基礎となった使用され、それでも、そしてまさにこの真の強さシンプルさ。あなたが注意深く、遮断する不必要な考え、いいえ毎回追加もっと試してみて要点を言うと建てる。ありがとう適切なエンジニアリング正確目標を定義する、実際には7回一度測定する切り落とす。そしてあなたがうまくやってください。このような製品耐える時の試練に耐える。だから私は思う人々が話しているのは製品、彼らはよくピクセルについて考える画面に。以前はよく＿＿していた私もそう思いました。今、作業中さまざまな製品、私は私は何が起こっているのか理解した。ピクセルだけではない。実際、時には最も重要なことは全く違う画面に表示される。いかなる場合でも必ず購入すべき製品現実を解決するクライアントの問題。ここ私の新しい定義製品:これは問題を解決するクライアント、そしてそれが何であれこれが製品です。例えば、Uberでは私が抱えている問題は決めようとしているところです。そこへ行くのは早い目的地へより低価格で。それで価格と時間到着予定時刻（ETA）と製品。リーダーにとって製品は非常に認識することが重要です真実は、何かが主張するあなたが作り出すものは最も重要なもの。いつあなたは実に明晰な方ですね。これにより焦点を当てる正しい変更とこれらの遵守プロセスステップ本当に満足顧客のニーズ。と数を考慮するとスタートアップ企業今現れて、私は創業者に助言した考えてみよう:本当に製品？あなたは何者ですか実際に販売しているのですか？時には非常に複雑なもの。もしかしたらあなたは売っているのかもしれません人々は自分の時間を取り戻した。とても、とても明確にどのような問題でお困りですか？あなたが決めてください。いかなる場合でもどの製品または企業は簡単に「私は私が望むビジョン体現する。私は覚えていますUberの製品レビューそれぞれ声を発する問題は問題企業。そしてそうではない問題クライアント。もしあなたが問題を定式化する「ああ、Uberはもっと稼ぐお金。または「私たちは」「これはやらなければならない。」あなたは大きな損失を被っています。共感する人々本当に使うあなたが作成する。UberReserveとても興味深かった作成する。私は覚えていますすべてはそこから始まった。これらの原則から、私たちが言ったこと:問題そのものあなたはクライアントです決めようとしている？なんてシンプルなアイデアなんだ、しかしこれはビジネスであり売上高はほぼ5%数十億ドル年と最も収益性の高いUberのポートフォリオ。としてよく各地を旅した私は働きたくなかった。見逃す、どのように子供たちが成長するにつれて、私はよく早朝に出発し、滞在する時間を持つ夕方、自宅で。そしてこれ非常にストレスの多い時期だった。想像してみてください:5時、必ずそこにいなければなりません。午前4時に空港へ交通渋滞はありません。良い。でもあなたは時間通りに出発し、誰にもわからない、もしかしたら午前3時半にUberが無料？これは非常にストレスが溜まる。状況。だから何？あなたはクライアントの問題だ決める？休む。それが可能であるという確信寝て、30分ごとに目を覚ます分、後から誰かが来るでしょう。ボタンを押すウーバー。1つの機能は追加しました:予約アプリ通知を送信します。私たちはただ書いてください：「あなたのドライバー到着します。でもあなたはあなたはより自信を持つでしょう、写真を見たら到着する人。もちろん、そういうことも起こり得る。私たちは何をしなければならないのかドライバーを交換する後で、しかし少なくともあなたは安らかに眠りにつく魂は、誰かがあなたを待っています。わかりました。だから、これらすべて細部デザインは１：今あなたは問題を特定するユーザー、あなたあなたは開発できるようになりますそれに関するすべての機能解決。これが鍵ですその製品の成功。私はそれを本当に誇りに思っています。
+I think it's important when you're looking at your career to really think about what you love to do. I think a lot of people talk about success in one dimension only, but I'm here talking today because I've enjoyed really every single experience I've had in my professional journey. I want to say for each person, you kind of got to look inside you to say what is the thing that I'm optimizing for. What are the experiences that I want to have? Life is short, so be sure that you're doing something that you will be looking back at and really truly enjoy. I really enjoyed my career building things alongside some amazing founders, and I'm super thrilled to be able to back more founders as an investor.
 
 </details>
 
-### 成长型思维：将挫折重构为未来认知资产
+### Facebook 早期经历与产品哲学
 
-在瞬息万变的技术竞争中，产品领导者的底层心理模型直接决定了团队的抗挫力与进化上限。Peter 极为推崇心理学家 **Carol Dweck** 提出的**成长型思维**（Growth Mindset: 坚信能力可通过持续反馈与刻意练习不断提升的认知模式）。与成长型思维相对的是固定型思维，后者倾向于将每一次挫败归咎于外部环境、运势不佳或团队伙伴，因防御机制而陷入指责推诿；而具备成长型思维的人，则会本能地聚焦于自我反躬：“我能从这次失误中学到什么？下一次我可以做出哪些不同的调整？”
+我是 Facebook 的第四位产品经理。我在 Facebook 的第一天已经是很久以前的事了。我记得走进去时，那种氛围令人无比兴奋。这也是为什么我如今热爱初创公司、热爱支持初创公司——那真的是一段令人激动的时光，而且那是我见过最草台班子的入职流程了。我记得我们签了一些文件，做了一些强制性披露，但那是一个非常自由的地方，因为我认为初创公司筛选出来的，都是那些极具自驱力和自我激励精神的人，他们想要解决这些问题，被使命所吸引，就像我当初被 Facebook 吸引一样。
 
-世上没有后悔药与时光机，过去的既成事实永远无法更改，唯一的价值在于校准未来的行动路径。正如流行歌词所言：“这不是一次损失，这是一堂课程（It's not a loss, it's a lesson）”。当面对失败时怨天尤人，实质上是主动放弃了自我迭代的最佳契机。
+<details><summary>Original English</summary>
 
-在先后跨入 Airtable、**Glovo** 以及 OpenAI 等截然不同的全新业务场景时，这套心理机制驱动着 Peter 始终保持**初心**（Beginner's Mind: 倒空既有经验偏见、以纯粹好奇与求知欲切入复杂系统的心理状态）。每进入一家新机构或面对全新行业，他从不急于下达结论或推行自己过去的“成功套路”，而是采取苏格拉底式的持续发问与深度倾听。跨职能业务在表面上看似拥有相通的产品框架，但其深层商业逻辑大相径庭——例如在 Airtable 这样的企业级软件中，买单决策者往往并非日常终端使用者，产品体验与采购链条之间存在复杂的脱节。只有先放慢脚步、深度沉浸于业务上下文与组织肌理中，才能避免因经验主义而盲动；这种前期的认知投资，正是为了后续能够以十倍的速度敏捷推进。
-
-<details>
-<summary>Original English</summary>
-
-どの段階ですか今。実に単純な話だ。これは私の作品の一つです。お気に入りの機能とまだ。私はとても偏っているが、これはお気に入りのようですね。多くの機能他の人たちも。そしていつ頃体調が良くなりますか？プロダクトリーダー創業者は明確に理解しているか？理解するそれは実際にはあなたのものです製品、注意を払う細部には本当に意味がある。あなたともかく注意を払うその他の詳細については、それはそうではないかもしれないとても重要ですが、あなたとあなたのチーム明確さがあるのは引っ越す必要がある、あなたのこの製品は興味深い。1つ私が持つ価値観非常に近い—これ成長志向。私それは概念だと思います。キャロル・ドゥエックが彼女は著書の中でこう書いた。そして彼女は調査したこれは考え成長対固定観念。固定された男性思考によって知覚する失敗、告発する他の誰かと指でタップします。そして考える人成長はこれに対して彼はこう言うだろう。「さて、私はどうですか？」私はこれを乗り越えられるだろうか？そして何が別のやり方もできる。次回？成長マインドセット私にとってとても近いのは、私はよく冗談でこう言います。私はたくさん持っていますガジェット、しかしタイムマシン。だから私は私は戻ることができます過去。私はただ状況を是正するために将来。したがって、いつ起こるのか不運だ他人を責めるそれとも世界はあなたに対して、あなたはチャンスを逃していますより良くなるために。そして「これは損失ではない」というフレーズは、「これは教訓だ」というのは実際には歌の一節。だから私はこう思った非常によく。私は思うこれは、区別する成功した人々できる人1つに詰まる場所。私がAirtableに切り替えました。彼を蘇らせた学習プロセス、なぜなら全く違っていた製品と業界よりも私が慣れ親しんでいるもの、そして、率直に言って、まさにだから私も参加した。何私は毎回そうしました小さめの会社または単に新しいチームです耳を傾けた。私はそれをインスタグラム。私はそれをエアテーブル。Glovoでやりました。私はこれをOpenAIで行いました。そしてこれ私の一部戦略。あなたはできる私に聞いて決断を下すが、あなたに何を尋ねますかあなたはどう思いますか？そして、何をしていますか？戦えば、よりスタイリッシュにソクラテス、なぜなら私は信じないから性急な行動において。私は信じている存在において文脈と深み会社を理解し、前に没頭する仕事と自己表現する考え。そしてこれはとても長いように見える方法の一つですが、これはこれらの投資は必要減速するためにもっと速く動け。そしてこれ回避できます多くの間違い、あなたが来たとき会社のマネージャーとしてより高いレベル。あなた私に尋ねてください：「なぜあなたはそうしなければならなかった「忘れる」？私はほとんど全てと言った。唯一気に入らない点忘れる必要があった—これが作成方法です製品のため同じ枠組みが存在する理解のためにクライアント。しかしレベルが追加されました困難:製品の代金を支払う、時々誰ではないかそれを使用する、特に大規模な企業。それで今、スタートアップ企業なら、私は自分の元へ戻る初心者の心構え、私が初めて勉強したときこれらの概念とそれらをテストしました。私私は本当にこれが大きな部分私の教育それで、それが私を惹きつけられた。
+I was the fourth PM at Facebook. First day at Facebook was a long time ago. I remember walking in, and the atmosphere is so electric. And this is why I love startups and supporting startups today is that it really is exciting time, and it was the most scrap together onboarding you've ever seen. I think we signed some documents and did some mandatory disclosures, but it was a very loose place because I think startups select for people who are very self driven and self motivated, who want to solve these problems, who are attracted by the mission, as I was to Facebook.
 
 </details>
 
-### 团队扩张基准：首日严守 A+ 人才密度与去伪存真
+我记得我最早负责的产品之一是 Events。那是很久以前的事了，当时 Facebook 还只是一个网站。我记得我写了一份文档，讨论我们应该如何构建 Events、抽象层应该是什么样的、核心概念有哪些、用户需要什么，以及社交活动到底意味着什么——它和日历非常不同。它怎么就不是日历呢？
 
-从个人认知跃迁到组织搭建，创业团队所面临的最致命诱惑莫过于在招聘标准上妥协。硅谷流传已久的经典法则指出：A 级人才倾向于招募 A 级乃至更卓越的同行，而一旦引入 B 级人员，团队便会迅速滑向招募 C 级平庸之辈的恶性循环。在早期初创企业的白纸阶段，人才密度是唯一的护城河与加速器。
+<details><summary>Original English</summary>
 
-如果在第一天招募创始核心团队时未能设立极其严苛的高门槛，任何微小的标准妥协都将以指数级放大，并永久沉淀为企业的文化 DNA。尤其是在当下生成式 AI 赋予个体超级生产力的时代，一个掌握先进智能工具的顶尖人才，其创造力与产出杠杆相比平庸者并非两三倍的线性优势，而是 5 倍与 100 倍之间的量级鸿沟。创始人若想在极度动态的市场中立于不败之地，必须从招募第一位员工起，就坚守毫不妥协的严选标准。
-
-<details>
-<summary>Original English</summary>
-
-私は思う重大なエラー創業者たちは今日採用はしていませんA+レベルのチーム初日。いつ一緒にいるの？共同創業者会社を設立し、それは白紙の状態であり、選手が言うことLevelAは採用活動を行っていますレベルAのプレイヤー、そしてレベルB～レベルC、そして私はこれが本当かどうかはわかりませんが、でも、はっきり言っておきます。集中才能が非常に世界にとって重要より速く動く、企業より速く発展し、そして、もしあなたがそうしないなら高く設定チームのためのバー創業者たち、まず第一にいかなる妥協もこれはこれから起こることの前兆だ妥協と、第二に、それは時間とともにさらに広がるのは、それはチームのDNAとなる創業者たち。したがって、特に現代においてAIが人々は著しくより生産的、もしあなたが持っているなら適切な人物、これらを管理するツール、これ差は100倍の利益または5回、状況に応じて誰からあなたがまず採用する。
+And I remember one of the first products that I worked on was events. This is a long time ago, back when Facebook was just a website. And I remember writing that document about how we should build events, abstractions should be, and what are the key concepts and what do people need and what do social events really mean, which is very different than calendar. How is it not calendar?
 
 </details>
 
-### 管理的终局是自我淘汰：六个月自主权法则
+我记得当时和 Mark 开会，我向他展示这些想法，说：“嘿，这就是我们应该做的。”那时我还是新人，他说：“这是谁整理的？这非常棒。”我说：“是我，只是整理了一下思路。”
 
-随着团队规模的扩张，许多从一线技术或产品骨干晋升为管理者的年轻干部，往往会陷入微观管理的陷阱：既试图指导下属执行细节，又忍不住亲自披挂上阵撰写规格。这种模式从根本上无法支撑业务的指数级规模化。通过管理教练的指引，Peter 提炼了管理者与下属协作的四阶段演进模型：从最初的明确指令（Direction），到深入辅导（Coaching），再到资源支持（Support），直至最终实现完全**授权**（Delegation: 将决策权与执行闭环彻底移交下属，管理者仅保留边界约束与结果验收）。
+<details><summary>Original English</summary>
 
-为了让这一模型更具实操性，Peter 将其凝练为一条绝对的管理公理：**“如果入职六个月后，我依然需要指示你具体该做什么，那么说明我最初招错了人。”** 这条公理将责任的重担首先压在管理者自己身上，产生了三个关键机制：
-* **倒逼长期招聘门槛**：在面试候选人时，迫使管理者评估对方是否具备在半年内成长为独立决策者并驱动组织进化的潜质；
-* **建立清晰预期基准**：在新成员入职第一天便明确告知，六个月后双方必须达成完全的自律与授权运转；
-* **确立客观评价锚点**：双方随时能够以自律进度为尺度，评估彼此协作的成熟度。
-
-管理者的终极使命是让自己在系统运转中变得“不再必不可少”。当业务遭遇挫折或冲突时，平庸的领导者习惯冲上前去说“放着我来，看我是怎么做的”，这除了满足掌控欲外对组织成长毫无助益；卓越的领导者则利用挫折作为教学契机，培养团队独立决断的能力。
-
-在构建产品铁三角时，健康的组织绝不追求表面上的一团和气，而是依赖**结构性张力**（Structural Tension: 通过差异化利益与职责诉求相互牵制、共同推导最优解的制度设计）。在 Instagram 规模化时期，团队故意设立三位不同职责的产品经理并排共事：一位专注用户增长（Growth），一位专注消费者体验（Consumer Experience），另一位专注商业变现（Monetization）。
-* 设计师天生追求极简与克制，主张砍掉冗余、保持纯粹；
-* 产品经理不断追求功能的全面性，渴望满足更多客户场景；
-* 工程师则严控系统复杂度与技术债务，强调架构稳定与开发周期。
-
-三方力量如同向不同方向拉拽绳索，恰恰拓宽了团队的决策光谱，杜绝了盲从与**群体思维**（Groupthink: 团队成员为追求表面共识而丧失独立批判与深度辩论的认知缺陷）。激烈的对抗与建设性辩论，使得每一个核心技术与产品决策都能在阳光下被充分检验，这正是世界级产品团队战无不胜的核心法宝。
-
-<details>
-<summary>Original English</summary>
-
-私が初めてFacebookマネージャーずっと昔、マネージャーたちはロールプレイングトレーナー。あなたはそうするべきだったマネージャーであるだけでなく、自分の好きなことをするプロジェクト。私は感じた注意すべき点は何ですか？チームとして、そして同時に自分の仕事は自​​分でやりなさい。それはかなりこれは明らかにそうではない拡張性がある。私は思うこれは典型的なものの1つです若者の過ちマネージャー:確認が必要です。チェックして全員を導くチームの中で。私が沈み始めたビジネスについて話しましたコーチと一緒に、彼女は私に見せてくれた私がとても適切だと感じました。4つの段階があります関係マネージャーと部下。全てから始まる指示または単に作業の方向性。第2段階はコーチングは、関係はもう少し深く掘り下げて。第4段階はサポートと助けて、そして最後の一つ-委任。のために私はこのモデルを持っていました。正しいが、長すぎる説明する。あなたが知っている、それはあまりにも多すぎた再現するのは難しい。そこで私はこれを思いついた。公理:6の後に数ヶ月経っても私はまだ言うあなた、何をすべきか、だから私は雇わなかったあの人。これはとても私を助けてくれるマネージャーへ、なぜならプット責任自分。いくつかあります主要指標。まず、これ私に思い出させてくれるのは私を雇うとき私はおそらく考えるべきでしょう長期視点:それは可能だろうかこの人開発し、会社を支援する育つ。そしてこれにより私は基準を維持しなければならない。非常に高い。2番、私はこれを共有しています新メンバー起き上がるときに命令する彼らのリーダー、そしてこれは期待値を設定するものです。6か月後には私たちは達成しなければならない自律性または代表団。そして最後に：これにより私たちにとって客観的に評価する私たちはこれを進めていますところで。まさにその通りだからだ。正しいその結果、私たちは私たちは会社を支援します成長するために、そしてあなたは――自治権を獲得するそして完全な代表団。マネージャーとして、いつも働くことで後に不要。ここなぜ成功するのか？これも私にプレッシャーをかけるリーダーとして、なぜなら常に思い出させる:困難な時期は簡単に「私に言わせてください」どうやってやったのか、お見せしましょう。"私は...するだろう。"これは全く役に立つ。それ全く役に立たない。はるかに便利どのように支援できるか考えてみましょう開発するために、行動することができます独立して。したがって、あらゆる紛争または失敗は私たちがどのように学ぶか私が私はもう必要とされなくなるでしょう。私はそれを信じています紛争は素晴らしい、彼らが正しいとすれば。では、Instagramの例。私たちは意図的に割り当てられた3つの異なるプロダクトマネージャー1人の後ろに座っていたテーブルとリード彼らの指示。1つ成長の責任を負い、もう一つは消費者向け製品、そして3つ目は収益化。私わざとやったみんなが最適化された何か私自身の。したがって、伝統的製品チーム—これはプロダクトマネージャーです。エンジニア、デザイナー、おそらく専門家データ。これらのそれぞれ独自の役割がある独自の見解何をすべきか？デザイナーは「これをしてください」と言いましょう単純。やってみろ。できるだけシンプルに。「機能が少ない。」プロダクトマネージャー「もっと」と言うことができます。機能。私たちはしなければなりませんさあ、作ってみようお客様のために。」エンジニアならこう言うかもしれない。「複雑すぎる。」私は必要としているもっと時間が必要だそれを作るために。」そしてこれ。電圧は非常に健康的なぜなら、もしあなたが想像するなら、これらの人々は何を引っ張っているのか異なる側面、これスペクトルを拡大する機会。私のたとえ話はなぜならあなたはこれを展開するスペクトラム。そして、議論と討論私たちがすべきことについて建設するため、または理由注意して、本当に目立つ重要な決定採用されなければならない。これにより全体があなたがあなたが調査しているすべてのあなたが議論するあなたは大きくリードしますより豊かに。私これがが本当に鍵となるのは多くの成功私が所属しているチームうまくいった。だから私は私はよくこう言います。「はい、あなたにはチームがありますアベンジャーズ、みんな独自の視点なし集団思考、拡張できますスペクトルを見てはるかに広い写真。
+And I remember meeting with Mark, and I was like presenting thoughts, like, "Hey, this is what we should build." And I was I was new there, and he's like, "Who put this this together? This is really good." I'm like, "Yeah, I did. Just organizing thoughts."
 
 </details>
 
-### 早期投资铁律：创始人执念与时机窗口的共振
+所以当时，如果你能想象的话，Facebook 里全是充满激情的人。没有什么流程，我们全靠自己摸索。我们想怎么打造产品，就得自己重新发明一套方法。
 
-转战投资机构 Felicis 后，Peter 发现自己并没有脱离一线创造者的内核，而是以另一种资本与智慧的形式，延续其贯穿整个职业生涯的投资范式。在科技大厂时，他投资的是自己最宝贵的青春与时间；如今在机构中，他则通过资本为志同道合的创业者提供燃料。每次与创始人会面，他依然像第一天去该团队报到的实习生一样，以极大的热忱沉浸于产品头脑风暴之中。
+<details><summary>Original English</summary>
 
-在其跨越不同技术周期的投资方法论中，核心支柱由三个相互交织的要素构成：
-1. **时机窗口的成熟度（Why Now?）**：技术红利或基础设施是否已经跨过临界爆发点？在智能手机尚未普及 GPS 定位硬件之前，Uber 绝无可能成立；而在手机摄像头像素未达到便携拍照标准之前，Instagram 亦无法掀起视觉社交狂潮。
-2. **解决真实问题的迫切性**：产品是否直击现实世界中未被满足的痛点。Airtable 解决了非技术人员渴望构建结构化数据库却受阻于代码门槛的痛点；ChatGPT 则让大模型与人类自然对话的体验彻底跨过了易用性拐点。
-3. **创始人的极致执念（Obsession & Conviction）**：创始人对终局愿景的坚定信仰与不懈追求。
-
-Peter 回忆起他在太浩湖滑雪路途中与 **Peec** 创始人 **John** 和 **Jeff** 进行线上沟通的震撼经历。当车行驶在通往雪线的公路上时，两位年轻创始人所展现的深度共情与使命执念深深打动了他：他们并非在陈述一个通俗的商业企划案，而是由衷地渴望解决“让每一位求职者精准找到心仪岗位、让企业精准招募灵魂成员”的人才匹配难题。在他们的眼神与言语中，既有对宏大愿景的绝对坚信与严谨思考，又兼具倾听求知的极度谦逊。Peter 甚至激动得将车停在路旁，立即致电投资团队合伙人；在挂断电话的当天傍晚，Felicis 的**投资意向书**（Term Sheet: 规定投资核心条款、估值与股权比例的排他性法律意向文件）便已直接送达对方办公室。卓越的早期投资，本质上就是寻找这种兼具极高心智带宽与偏执专注的稀缺灵魂。
-
-<details>
-<summary>Original English</summary>
-
-私はフェリシスは主にその会社の価値観は何ですか？本当にマッチする私の。とてもフレンドリーですね。会社の創業者へ、彼らは最初の日にどこにいるのか場所。ある程度は、毎回私は会っています創業者、それはまるで私は彼らの会社でインターンをしています企業は初出勤日。ある朝先週私は3人と会った異なる創設者によってそして私たちは深くアイデアを話し合ったどうすれば彼らの製品。私にとってとてもワクワクする彼らのことを学ぶために彼らのビジョン市場の懸念、そして私たちはほぼ常に会議を終了しますブレインストーミング製品に関して。それもたらすのは私は絶好調です。喜び、そして私はこれで全てだといいのですが。役に立つかもしれない創業者のために。しかし一部の人々はこう尋ねます私：「私のこと恋しい？」手術室で働くマネージャー？私私は自分の創造したいという願望さらに強まる投資家の役割から、そして私の自然な好奇心、欲望新しいことを学び、新しいアイデアを考えるこれは本当に感動的です。ご存知のように、ある特定の私はある意味で投資家は彼のキャリアを通して。私投資したばかりあなたの時間。そしてその方法は私はどちらを選んだのか会社は、３つのことについて、そして私は同じものだと思います。私が私はそれを自分の投資本日の活動。まず、開催日市場？今はあるの？本当にその通り現れる瞬間この製品について？Uberで全てが明らかだった。でどのポケットにもGPS搭載の携帯電話。Instagramより全てが明らかだった。で私たちは現れた携帯電話はもはやそれほどでもない悪いし、許されている写真を撮る。だから、それぞれに時間があった完璧な選択だった。2つ目に言いたいのは、これが彼らの本当の姿だ現実を解決しました人々にとっての問題。Airtableは決定した何が問題なのか技術スキルを持たない人々求められるスキル作成する構造化データベースデータはなかったが、これらのツールのうち。そしてそれは現実だった問題。そしてChatGPTがあればすべてがそれは非常に明白だった。適合性製品市場は信じられないほど高い。本当に問題は私は本当にさらに深く掘り下げてAIと連携して仕事をする？3つ目に言いたいのは、これらが創設者たちです。私は持っていた働くことを光栄に思います直接または非常に密接に象徴的な私たちの創設者時間、そしてそれぞれ違っていたけど、誰もが何が世界はこうあるべきだ。そして私はそう思う有罪判決のレベル非常に重要。だからこれは有罪判決プラス市場時間と質問への回答「なぜ今なのか」そしてまた実際の問題を解決するニーズや問題、これは明白なことです。たとえ感じますか？直感的にデータは確認する。しかし、初期段階で単に感じること、見ること特定の信号。ジョンとPeeformのジェフです。特別。私は覚えています彼らの話を聞いているとプレゼンテーション。私はただドライブに出かけたタホ湖でスキーをするのは、唯一の時それは可能だった。いつ私は高速道路にいて、近づき始めていた雪線まで、彼らは物語、そして彼らのこの件での有罪判決問題、どのように彼らはとても気にしている適切なものを見つけることについてそれぞれの役割人、そしてそれがどれくらいそれらに反響する――それは並外れたものでした感動的だ。彼らはいた本当にこの任務に執着している。彼らはそれを感じた。心から、なぜなら簡単ではなかった一般的なビジネスアイデア。彼らは深く懸念していたのは人々を助ける次のものを見つけよう役割、そして企業—理想的な候補者、本当に特別。覚えているよ、私はほぼ停止道端、なぜならそれはそういうことだったから興奮している成功と明確反射彼らが当時建てられた。彼らの確信さらに、彼らが作ったもの、さらに彼らの結果示したように、彼らの謙虚さ、願望発達と欲求学び、なる最高だ――このジョンはそしてジェフは本当に特別。そして私は覚えている私たちはとてもすぐに納得しましたその電話の後、前にも言ったように、私はほとんど止まらなかった道端に、話すチーム、そして私たちは彼らのオフィスに引き渡された意向表明書その日の夕方。同じ投資テーゼ、私が使ったものその全期間にわたってキャリア。私はただ私はそれを違った方法で適用します。今。
+And so at the time, if you can imagine, Facebook was full of just really passionate people. There was no process, and we just all figured it out ourselves. How we want to build product, we got to reinvent that.
 
 </details>
 
-### 科技浪潮演进：以技术赋能回归人类本质体验
+关于 News Feed，我认为它之所以一直没有变，是因为我们非常仔细地思考了如何架构它，如何以一种持久的方式构建它。一条帖子（post）的分类结构是什么？它包括一个人的头像、名字、他说的话、附件、照片、位置以及互动，仅此而已。我觉得它和今天一模一样。我们非常深入地思考过那个框架：人们如何以一种简单且一致的方式消费信息？而那成为了至今仍在使用的框架。
 
-从上世纪末的 Web 互联网浪潮，到移动互联网的爆发，再到当下的生成式人工智能，每一轮技术革命的本质都是工具与载体的跃迁，而人类永恒的需求与创造本能却始终如一。Peter 举了一个极其生动的具象案例：寻找附近的汉堡店。
-* **PC Web 时代**：用户打开浏览器访问 Google，输入关键词搜索网页链接，阅读各种各样的外部测评和文字列表；
-* **Mobile 移动互联时代**：智能手机基于内置 GPS 明确“我在哪里”，当用户呼唤汉堡时，系统不再呈现远在天边的清单，而是通过地图魔术般地直接推荐街角 200 米内的店铺；
-* **AI 生成式交互时代**：用户只需向 ChatGPT 提出诉求，大模型直接综合口味喜好、营养要求与实时评价，以高度智能的自然语言给出个性化推荐与对话交互。
+<details><summary>Original English</summary>
 
-底层的本质问题未曾改变，但每一次技术的范式转移，都让解决问题的体验变得更加神奇和富有温度。今天正在诞生的 AI 原生应用，正在极大地解放打字、排版、日常流程管理等重复性体力劳动。技术进步的最深远意义，恰恰在于通过自动化工具把宝贵的时间交还给个体，让人类有充裕的闲暇去投入热爱、陪伴家人、过上丰盈充实的真实生活。
+About newsfeed, I think it's been unchanged because we thought very carefully how to architect it and how to structure it in a way that was enduring. What was the taxonomy of a post? It involved a face of someone, their name, what they said, an attachment, photo, location, and interactions, and that's it. And I think it's the same as it is today. And that framework was something we thought really deeply about of like, how do people want to consume information in a simple way that's consistent? And that became the framework that's still used today.
 
-AI 从根本上不会剥离人性，反而会让我们回归人类的本质属性——全面释放独一无二的创造力潜能，将有限的生命投入到真正热爱的事业中。职业生涯是一场完全属于个人的独特旅程，切忌盲从外界构筑的标准模板。多向内探索，厘清对自己而言真正不可替代的价值所在；人生苦短且大部分岁月都与工作交织，唯有做发自内心热爱之事，在暮年回望时方能盈满欣慰与喜悦。
+</details>
 
-<details>
-<summary>Original English</summary>
+这就是简洁真正闪耀的地方。当你深思熟虑、对想法做减法，而不是不断往里加东西，真正触及你试图构建的东西的本质时。再加上恰当的工程实现和准确的定义——你到底想要达成什么目标？你基本上是在三思而后行（量两次，剪一次）。当你把这些做好了，那些产品就能经得起时间的考验。
 
-私は私の波々すべて魅力的で驚きに満ちている彼らはなんてクリエイティブなんだ人々。これは主な特徴は、私の意見では、これらのすべてにおいて変化なし波。それぞれのこれらの波のうち、ウェブ、モバイルテクノロジー、AI—何であれツールまたは私たちはテクノロジーを使用しません使用済み、常に実施する革新と創造。まるで生来の人間特性—常に何かする。あなたは実際には同じことを決める全く問題ない違って、そしてずっとより良い。さあ、検索について話しましょう新しいレストラン。下ウェブの波が押し寄せた時だった：「ああ、グーグル。Googleで検索して見てください。「そこには何があるの？」そして、何らかの評価。でモバイルウェーブはすでに:「まあ、どこが私はここにいます。それで私が欲しいものを言うときハンバーガー、見せないで私は他とは違うものを持っている。市内で。見せて「近くに何か」。そしてこれ本当に魔法のようだった。そしてもしあなたが望むならハンバーガーと質問ChatGPTは、このように表示されます。まるであなたがそれについて話しましょう。だから、興味深いことに、同じことが起こる問題そのものだけでなく、毎回解決済み違う。そして毎回、問題はいつ発生するのか解決すると、より魔法的経験。私はとても楽観的に設定その企業は設立される今日、作成する製造する製品より速く作業し、ライター、AIを活用する実行のために日常的な作業またはオートメーションプロセス、返します人々はより多くの時間を持つようになった。そして私はそれはとても重要なことです。なぜならこれは時間の節約人々に与える参加する機会趣味とともにそして充実した人生を送る彼らが送る生活生きたい。私はこれに賛成です。そうだといい。私は思うAIは根本的に私たちをより人間。彼私たちに完全に表現するあなたの創造性潜在能力または何をする時間ですか私たちは本当に私はそれが好きです。あなたが自分のものを見てキャリア、本当に何を考えますかあなたが好きなこと。そして私は多くの人が成功について語る一次元のみ。でも今日ここにいるのは楽しかったほとんどすべての人自分たちで体験する職業上の道、そして信じられないほど素晴らしかった知的に刺激的だ。私そう感じた。重要な貢献、そして私の主なアドバイス—それについてよく考えてくださいあなたにとって価値のあるもの、そしてあなたが働きたいですか？多分そうかもしれないプロモーション財務確実にあなたの家族があなたを助けてくれるでしょうこれを達成する。でも私はそれぞれが人は考えてみると、彼女の人生はどのようなものになるのだろうか？最も意義深い。信じられない。幸運なことに私はそれをすることに決めた。ついに結果。しかしついに、私は振り返って私は誇りに思うと言う彼がしたことすべてに対して、なぜなら気に入りました。そして私は多くの面を持っている学んだ。今日私は私は自信を持ってはい、私は賭けていた教えること。そしてその背後には私は基準に達しました本当に良い結果。欲しい強調するために各人のキャリアパス人はそれぞれ唯一無二の存在である。ぜひ見てみてください。あなた自身の中に、そして尋ねる:最優先事項私にとって？なんて素晴らしい経験でしょう欲しいものは何ですか？人生は短く、そのほとんど仕事で費やす時間。だから必ず何してるの？あなたは本当に何を望んでいるのですか？後日あなたは覚えているでしょう心からの喜びを込めて。
+<details><summary>Original English</summary>
+
+And that's where simplicity really shines. When you're thoughtful and edit down the ideas, not add more and more, but really get down to the essence of what is it that you're trying to build. And with the right engineering and the right definition, what is it that you're trying to accomplish? You're basically measuring twice and cutting once. And when you do that well, those products will stand the test of time.
+
+</details>
+
+### 产品的本质：解决用户问题
+
+所以我觉得，人们想到产品时，往往会想到屏幕上的像素。我以前也是这么想的。现在，在做了许多不同的产品之后，我意识到它不只是那些像素。事实上，有时最重要的反而是像素以外的东西。对于任何产品，你都需要为客户解决一个真正的问题。这是我对产品的新定义：能够为客户解决问题的那个东西，无论它是什么，它就是产品。
+
+<details><summary>Original English</summary>
+
+So I think when people think about product, they oftentimes think about the pixels on the screen. That's how I thought of it. Now, as I worked on many different products, I realized that it wasn't just those pixels. And in fact, sometimes it was something other than the pixels that was the most important. For any product, you need to solve a real problem for the customer. This is my new sort of definition of product: is what is the thing that solves the problem for the customer, and whatever that thing is, will be the product.
+
+</details>
+
+举个例子，在 Uber，我试图解决的问题是快速到达目的地并支付更低的价格。所以，价格和预计到达时间（ETA）才是产品。作为产品负责人，承认事实真相非常重要，而不是只顾着说自己正在构建的东西才是最重要的。当你拥有这种程度的清晰度时，它就能让你真正专注于做出正确的改变，尊重流程中真正满足客户需求的那些部分。
+
+<details><summary>Original English</summary>
+
+So, for example, at Uber, the problem that I'm trying to solve is get to where I'm going quickly and pay a lower price. And so, price and ETA were the product, and it's really important as a product leader to acknowledge what is the truth and not just say that the thing that you are building is the most important thing. And when you have that level of clarity, it lets you really focus on making the right changes and respecting the right parts of the process that really are satisfying the needs of the customers.
+
+</details>
+
+随着现在大量初创公司的涌现，我鼓励创始人们去思考：你拥有的产品到底是什么？你实际在卖的到底是什么？有时它可以非常诗意。也许你卖的是把时间还给人们。一定要非常、非常清楚你正在解决的问题是什么。
+
+<details><summary>Original English</summary>
+
+With all the startups coming out now, I would just encourage founders to think about well, what is the product that you have? What is the thing that you're actually selling? And sometimes it can be very poetic. Maybe what you're selling is giving people time back. Be really, really clear what the problem is that you're solving.
+
+</details>
+
+对于任何产品或公司来说，说“我有一个愿景，我想实现它”是很容易的。我记得在 Uber 的时候，他们来参加产品评审，列出的每一个问题都是公司的问题，而不是客户的问题。如果你从“哦，Uber 需要赚更多钱”或者“我们需要做这个”的角度来阐述问题，你就会对真正使用你所构建的产品的人失去大量同理心。
+
+<details><summary>Original English</summary>
+
+For any product or any company, it's easy to say I have a vision, I want to manifest it. And I remember being at Uber, they came to a product review, and every problem they listed was a problem for the company. It was not a problem for the customer. If you articulate the problems from the perspective of, oh, Uber needs to make more money, or we need to do this, you lose a ton of the empathy for the people that are using the actual product that you're building.
+
+</details>
+
+Uber Reserve 是一个做起来非常有趣的产品。我记得它正是从我们刚才讨论的那个框架开始的，也就是你试图解决的客户问题是什么。它是一个如此简单的想法，但它现在几乎是一个年收入五十亿美元的业务，也是 Uber 出行产品组合中利润率最高的业务之一。
+
+<details><summary>Original English</summary>
+
+Uber Reserve was a really fun product to build. I remember it starts with exactly the frameworks that we talked about, which is what is the customer problem that you're trying to solve. So it's such a simple idea, but it's a almost a five billion dollar a year business and one of the highest margin businesses in the Uber ride portfolio.
+
+</details>
+
+作为一个需要出差工作、又不想错过孩子太多成长瞬间的人，我经常一大早出门，这样就不会错过前一天晚上哄他们睡觉的时间，但那是一段非常让人紧张的时刻。你可以想象，如果你有一班五点的航班，你得四点到机场，路上不堵车，这挺好。但你必须按时出发才能赶到，可谁知道凌晨三点半能不能叫到 Uber 呢？这真的让人非常焦虑。
+
+<details><summary>Original English</summary>
+
+As someone who traveled for work and didn't want to miss too much of my kids growing up, I would often leave early in the morning so I wouldn't miss a previous bedtime, and that is a very stressful time. If you can imagine, you have a five o'clock flight, you have to be at the airport at four, and there's no traffic, so that's that's good. But you have to leave in time to get there, and who knows, will there be an Uber available to take you at three thirty in the morning? That's a very stressful thing.
+
+</details>
+
+那么，你要解决的客户问题是什么？是安心感，是一种确定性——你可以安心去睡觉，不用每隔三十分钟醒一次，甚至不知道点了叫车按钮后到底会不会有人来。
+
+<details><summary>Original English</summary>
+
+So, what is the customer problem that you're solving? It's peace of mind, it's assurance that you can go to bed and not have to wake up every thirty minutes and then not even know if you hit that Uber button if it someone's going to come.
+
+</details>
+
+我记得我们做过一个功能：在你预订之后，我们会发一条推送通知，说：“嘿，你已经匹配到这位司机了。”我们本可以不这么说，只说司机会到；但如果我们给你看即将来接你的那个人的照片，你就会更有信心。虽然之后我们可能不得不临时替换掉那位司机，但至少在那一刻，你可以非常踏实安心地去睡觉，知道会有人来接你。
+
+<details><summary>Original English</summary>
+
+One feature that we built, I remember, is that after you booked, we send you a push notification says, "Hey, you're matched to this person." We could not say that. We could just say their driver will arrive, but you're going to have more confidence if we show you the picture of the person who's going to come. Now, it may be the case that we have to hot swap that person out later, but at least in the moment, you can go to bed feeling very safe and sound that someone's going to be there.
+
+</details>
+
+所以，所有这些小的设计细节都源于同一件事：一旦你定义了要解决的用户问题是什么，你就会设计出所有解决该问题的功能。这就是那个产品的关键。看到它今天的发展，我真的非常自豪。它如此简单。直到今天它仍是我最喜欢的功能之一。我可能很有偏见，但它显然也是很多其他人的最爱。
+
+<details><summary>Original English</summary>
+
+And so all these little design details all stem from the same thing, which is once you define what the user problem is that you're solving, you will design all of the features that solve that problem. That's the key to that product. I'm just really proud to see kind of where it is today. It's so simple. It's one of my favorite features to this day. I might be very biased, but it is apparently a favorite feature of a lot of others as well.
+
+</details>
+
+当你作为产品负责人或创始人，对自己真正的产品有清晰认知时，你就会关注那些真正重要的细节。你仍然会关注所有其他可能没那么重要的细节，但你和你的团队都清楚地知道，应该朝着哪个方向努力，才能让你的产品脱颖而出。
+
+<details><summary>Original English</summary>
+
+And when you have clarity as a product leader or a founder of what your real product is, you're going to pay attention to the details that really matter. You're still going to pay attention to all the other details that may not matter as much, but you have clarity and your team has clarity of where you need to go drive to make your product shine.
+
+</details>
+
+### 成长型思维与持续学习
+
+我非常珍视的价值观之一是成长型思维（growth mindset）。这是 Carol Dweck 在她的书里写过并做过研究的概念。思维分为成长型和固定型：固定型思维的人遇到失败时会责怪别人、互相指责；而成长型思维的人会审视它并思考：“我怎样才能做得更好？下次我可以做些什么不同的尝试？”
+
+<details><summary>Original English</summary>
+
+One of the values I hold very close to my heart is growth mindset. I think this is a concept that Carol Dweck wrote about in her book, and she did research on. There's the growth versus fixed mindset, and a fixed mindset person will take a failure and blame somebody else and point fingers, and a growth mindset person will look at it and be like, "Well, how can I be better? And what can I do differently next time?"
+
+</details>
+
+成长型思维之所以深深引起我的共鸣，是因为我常半开玩笑地说这句话：我有很多电子设备，但我没有时光机，所以我回不到过去。我只能往前走，去修复事情。所以当发生失败时，如果你在责怪他人或说整个世界都在针对你，你就真的错失了一个变得更好的机会。
+
+<details><summary>Original English</summary>
+
+The growth mindset just deeply resonates because I like to say this a lot, half jokingly. I own a lot of gadgets, but I don't own a time machine, so I can't go back in time. I can only fix things going forward. And so when there is a failure, if you are blaming others or saying the world is against you, you've really lost an opportunity to get better.
+
+</details>
+
+还有一句话：“那不是损失，而是一课。”（It's not a loss; it's a lesson）这其实是 Jay-Z 一首歌里的歌词。我觉得它非常美。我认为这就是把成功者和那些可能陷入僵局的人区分开来的特质之一。
+
+<details><summary>Original English</summary>
+
+And the phrase "It's not a loss; it's a lesson" is actually a Jay-Z verse, one of his songs. So I thought it was very beautiful. I think that's one of the things that I think separates people who are successful from the folks that may get stuck in a rut.
+
+</details>
+
+当我去 Airtable 时，我是在重新激活我的学习之旅，因为那是一个与我以往习惯截然不同的产品和行业，坦白说这就是我加入的原因。每次我进入一家更小的公司或任何一个新团队时，我做的第一件事就是倾听。我在 Instagram 这么做过，在 Airtable 这么做过，在 Uber 这么做过，在 OpenAI 也这么做过，这就是我的一套方法论。
+
+<details><summary>Original English</summary>
+
+When I went to Airtable, I was just reinvigorating my learning journey because that was just such a different products and industry that I was used to, and that's frankly the reason I joined. What I did every time I went into a smaller company or just any new team was listen. I did this at Instagram. I did this at Airtable. I did this at Uber. I did this at OpenAI, and it was it's just a bit of my playbook.
+
+</details>
+
+你可以让我做决定，但我会反问你：“你怎么看？你在为什感到困扰？”我会采用更具苏格拉底式的方法，因为我不相信凭直觉拍脑袋。我相信在深入了解公司、掌握上下文之后，再投入其中发表自己的意见。这看起来可能会花很长时间，但这是那种“慢即是快”的投资，它能为你作为一名加入公司的高级领导者避免很多失误。
+
+<details><summary>Original English</summary>
+
+You can ask me to make decisions, but I'm going to ask you, "What do you think? And what are you struggling with? " And it's going to be more Socratic because I do not believe in shooting from the hip. I believe in having context and deeply understanding a company before diving in and throwing around my opinions. And it might seem really long, but this is one of those investments that you go slow to go fast, and it avoids a lot of missteps on you as as a senior leader going into a a company.
+
+</details>
+
+如果你问我：“你不得不忘掉（unlearn）哪些东西？”我会说几乎所有东西。唯一不需要忘掉的是如何打造产品，因为在理解客户这一点上，框架是一样的。但你增加了一层复杂性，那就是为产品买单的客户有时并不是使用产品的人，尤其是在企业级市场。所以现在我与初创公司合作时，我可以回到我最初学习这些概念和体验它们时的初学者心态。我确实认为这是我学习旅程中非常重要的一部分，也是它吸引我的原因。
+
+<details><summary>Original English</summary>
+
+You would ask me, "What did you have to unlearn? " I would say almost everything. The only things I didn't have to unlearn are how to build product because the same framework exists in terms of understanding your customer. But then you had an added level of complexity, which is your customer who's paying for it is not the person who is using it sometimes, especially in enterprises. And so now when I work with startups, I can go back to my beginner's mindset when I first learned those concepts and experienced them. I do think that that has been a huge part of my learning journey, and that's why I was attracted to it.
+
+</details>
+
+### 招聘与管理：打造高密度团队
+
+我认为如今创始人常犯的一个关键错误，就是没有从第一天起就招聘一支 A+ 团队。一旦你和你的联合创始人成立了公司，一切就是一张白纸。有句话说，A 类人才招聘 A 类人才，B 类人才招聘 C 类人才，我不知道这是不是真的，但我现在可以告诉你，人才密度极其重要。因为现在世界变化更快，公司运转更快，如果你在组建创始团队时没有把门槛定得足够高，第一，你在那里做的任何妥协，都预示着你以后还会妥协；第二，你在那里做的任何妥协，都会随着时间推移不断向下渗透，因为那已经成为创始团队的基因。尤其是在我们今天所处的世界，AI 能够让人们的生产力大幅提升，如果你有合适的人来管理和使用这些工具以提升生产力，那将是 100 倍回报和 5 倍回报的区别，这取决于你最初雇了什么人。
+
+<details><summary>Original English</summary>
+
+I think the critical thing that founders get wrong today is not hiring an A plus team from day one. It is a complete blank slate once you and your co founder have formed the company. And there's a saying that A players hire A players, B players hire C players, and I don't know if that's true or not, but I will tell you now that talent density is so important because what's happening now is that the world is moving faster, companies are moving faster, and if you don't start your bar off high enough with the founding team that you build, one any compromises you make there is a sign that you're going to make compromises down the line, and two, any compromises you make there will trickle down over time because that is now the DNA founding team. So especially in the world now that we are today, where AI is able to make people so much more productive, if you have the right person managing those tools and using those tools to be productive, it's going to be the difference between a hundred x return or a five x return, depending on who you hire in the beginning.
+
+</details>
+
+很久很久以前，我在 Facebook 第一次当管理者时，公司对管理者的期望是既当运动员又当教练（player coach）。你既是管理者，也要做自己的项目。我觉得自己既要监督团队成员，又要同时做自己的工作，非常明显这是不可扩展的。我认为那是年轻管理者常犯的错误之一：你觉得自己需要审批、监督并指导团队里的每一个人。
+
+<details><summary>Original English</summary>
+
+Back when I was a first time manager at Facebook, long long time ago, the expectations of managers was to be a player coach. You would be a manager, but you'd also do your own projects. I felt I needed to oversee people on my team and do my own work at the same time, and it was very clear that was not scalable. And I think that's one of the common mistakes of a young manager is you think that you need to approve and oversee and guide everyone who's on your team.
+
+</details>
+
+当我开始感到力不从心时，我找了我的教练聊，她给我梳理了一个我觉得很有启发性的框架，即管理者与下属关系有四个阶段：第一阶段是“告知”或直接指导工作；第二阶段是随着关系进一步发展，进行“辅导”；第四阶段是搭建脚手架、多帮扶他们一点；最后一个阶段是“授权”。
+
+<details><summary>Original English</summary>
+
+And as I was starting to get underwater, I talked to my coach, and she walked me through this framework that I found really insightful, which is there's four phases of a manager and reports relationship. It starts with telling or just kind of directing the work. Second phase is coaching as you get a little bit more advanced in your relationship. Fourth phase is kind of scaffolding and helping them out a little bit more, and the the last phase is delegation.
+
+</details>
+
+对我来说，那个框架非常切合实际，但说起来太长了，重复起来太啰嗦。于是我想出了这样一个座右铭，或者说公理：“如果六个月后我还在告诉你该做什么，那就是我招错人了。”我觉得这对我作为管理者非常有帮助，因为它把责任放在了我身上，而且有几个关键维度。
+
+<details><summary>Original English</summary>
+
+And for me, that framework really ran true, but it was just too long to say anything. You know, it was too long to repeat. And so this mantra that I came up with, this axiom of like, if I'm still telling you what to do after six months, I've hired the wrong person. I found it to be very helpful for me as a manager because it puts the onus on me, and there are a few key dimensions.
+
+</details>
+
+第一，它提醒我，在为某个职位招聘时，我需要真正考虑长远：这个人能否胜任这个角色，并真正帮助公司扩展规模？这让我把门槛保持得非常高。第二，这是我在把人招进团队、开始成为他们的支持者时就会和他们分享的内容，它设定了我们对未来的期望，那就是在六个月内实现自主，或者说授权。最后，它让我们可以客观地讨论：我们是否正在沿着这条路径前进？因为正确的结果是，我们帮助公司扩展规模，帮助你获得自主权和完全授权，而作为一名管理者，你永远希望把自己变得不再被需要。
+
+<details><summary>Original English</summary>
+
+Number one, it's a reminder to me that when I'm hiring for a role, I need to be really thinking about the longevity and can this person fill this role and really just help the company scale, and it keeps my bar super high. The second thing is that it's something I share with people that I bring onto the team when I first kind of become their supporter, and it sets this expectation of what is what we want to be true, which is autonomy, or is delegation in six months. And the last thing, and it gives it makes it so that we are can objectively talk about are we progressing along that journey because that is the right outcome is that we're helping the company scale, we're helping you get autonomy and full delegation, and as a manager, you always want to work yourself out of a job.
+
+</details>
+
+这就是关键所在，它也给我这个支持者带来了压力，因为它不断提醒我：当我们面临困难时期时，很容易想说“算了，我直接告诉你我会怎么做吧”。这完全没有帮助，完全没有帮助。更有帮助的做法是思考：我该如何引导你越来越独立地思考？因此，每一次冲突、每一次失败，都变成了一课：在一个不再需要我的世界里，我们该如何做到这一点。
+
+<details><summary>Original English</summary>
+
+That's that's the gritty, and it also creates the pressure on me as the person who's supporting them because it's a constant reminder that when we face some tough times, it's easy to be like, well, let me just tell you how I would do it. That's completely unhelpful. That's completely unhelpful. What's more helpful is to think about how do I progress you to think more and more to be able to be independent. So every conflict, every failure is it becomes a lesson of how might we do this in a world in which I'm no longer needed.
+
+</details>
+
+我认为，如果处理得当，冲突是非常棒的。以 Instagram 为例，我们特意让三位不同的产品负责人围坐在一张桌子旁，各自领导自己的项目：一位是增长负责人，一位是消费者产品负责人，还有一位是商业化负责人。我故意这样设置，是因为你要确保每个人都在为不同的目标做优化。
+
+<details><summary>Original English</summary>
+
+I think conflict is fantastic when done the right way. Let's use Instagram as an example. We purposefully had three different product leads that all sat around the table that led their individual initiatives. One was the growth lead, one was the consumer product lead, and then one was the monetization lead. And I intentionally set this up in this way because you want to make sure that everyone is optimizing for something different.
+
+</details>
+
+就像传统的产品团队一样，由产品经理、工程师、设计师，也许还有数据科学家组成。这些角色中的每一个人对“该做什么”都有不同的视角。设计师可能会说：“做简单点，超级简单，少点功能。”产品经理可能会说：“多加点功能，我们得为客户把这些东西做出来。”工程师可能会说：“这太复杂了，我需要多得多的时间来做。”
+
+<details><summary>Original English</summary>
+
+So like traditional product team is the product person, the engineer, designer, maybe data scientist. Every one of those roles has a different perspective of what to do. The designer might say, "Make it simple, make it super simple, fewer features." The product manager might say, "More features. We got to go and build these things for our customers." The engineer might say, "This is too complicated. I need a lot more time to build this."
+
+</details>
+
+这种张力非常健康，因为如果你想象人们朝不同的方向拉扯，它就把范围（gamut）撑大了。我的比喻是，你所做的就是拉大这个范围，然后通过关于“我们应该构建什么”或“侧重点在哪里”的讨论和辩论，你才能真正梳理出需要做出的关键决策。它让你探索的整个空间、你进行的整个讨论都变得更加丰富。我发现这在我待过的许多团队的成功中都非常灵验，这也是为什么我一直说，当你有一支像复仇者联盟一样的团队，每个人都在表达独特的观点、没有群体思维时，你就能够拉大范围，看到一个宏大得多的全局。
+
+<details><summary>Original English</summary>
+
+And that tension is extremely healthy because if you imagine this people pulling in different directions, it makes the gamut bigger. My analogy for this is that what you're doing is you're stretching the gamut, and then through the discussions and debates of what should we build or how much emphasis, that's where you really tease out really important decisions that you need to be making. It makes the whole space that you're exploring, it makes the whole discussion that you're having richer, and that's I found to be very true to to to the success of of a lot of teams I've been on, which is why I've been saying a lot of like, yeah, that when you have a team of Avengers, when people are actually expressing unique points of view and there's no groupthink, you're able to stretch the gamut and see a much bigger picture.
+
+</details>
+
+### 投资框架与技术浪潮
+
+我加入 Felicis 主要是因为这家公司的价值观与我非常契合。Felicis 是一家非常对创始人友好的公司，坚持创始人优先。从某种意义上说，每次我和创始人见面，感觉就像我在他们公司实习的第一天。上周的一个早上，我见了三位不同的创始人，我们就他们的产品该如何演进进行了非常深入的探讨。能够了解他们的愿景、他们关心的事情以及他们的市场，这让我非常兴奋；我们在会议上几乎总是以头脑风暴产品收尾，这对我自己来说很有趣，我也希望这能对创始人有所帮助。
+
+<details><summary>Original English</summary>
+
+I found my way to Felisus mainly because the values of the firm really match mine. Felisus is a very founder friendly firm. It's founder first. In a sense, every time I'm meeting with a founder, it's almost like I'm interning at their company at their very first day. And in one morning last week, I met with three different founders, and we went really deep on some thoughts on how their product could evolve, and that's really exciting to me to be able to learn their vision, what they care about, about their market, and we almost always end up in the meetings just brainstorming products, and it's just so much fun selfishly for me, and my hope is that it might be useful and helpful to the founder.
+
+</details>
+
+但有些人问我：“你怀念作为操盘手（operator）的日子吗？”我觉得成为投资人反而放大了我想要创造的欲望，而我天生充满好奇、想要学习新事物和思考新想法的特质，也让我倍感振奋。
+
+<details><summary>Original English</summary>
+
+But some people ask me, "Do you miss being an operator? " I feel like my desire to build is really kind of amplified by being an investor, and just the way that I'm wired to really be curious and want to learn new things and think about new ideas that's energizing.
+
+</details>
+
+某种意义上，我整个职业生涯其实都在做投资人，只是我投资的是我的时间。我挑选公司的方式主要围绕三件事，我认为这和我今天在投资岗位上应用的框架是一样的。
+
+<details><summary>Original English</summary>
+
+You know, in some sense, I've actually been an investor all my career. I just invested my time, and the way that I've picked the companies have primarily been around three things, and I think that's the same framework I apply to my investment role today.
+
+</details>
+
+第一是市场正在发生什么。现在是不是这款产品问世的真正合适时机？Uber 很明确，每个人兜里都有带 GPS 的手机了。Instagram 也很明确，我们的手机开始没那么烂了，真的能拍出照片了。所以每一家的时机都恰到好处。
+
+<details><summary>Original English</summary>
+
+Number one, it's what's happening in the market. Is there a real point in time of this is being the right time for this product to come out? Uber was clear. There was GPS phones in every pocket. Instagram was clear. We had these phones that started to not suck as much that you could actually produce photos. So every one of the the timing was just right.
+
+</details>
+
+第二点是，它们真的在为人们解决一个真实的问题。Airtable 解决了非技术人员想要构建结构化数据库却没有工具可用的问题，这是一个真实的问题。ChatGPT 也非常明显，它的产品市场契合度（PMF）高得惊人，它解决了一个关于“我该如何深入使用 AI 并与 AI 协作”的真实问题。
+
+<details><summary>Original English</summary>
+
+And the second thing I'd say is that they were really solving a real problem for people. Airtable solving the problem that non technical people wanted to build a structured database, but there's no tool to do that, and it was a real problem. And very clear with ChatGPT, the product market fit was insanely great. There was a real problem around how do I actually go deep and like work with AI.
+
+</details>
+
+第三点是创始人。我有幸直接为一些我们这个时代极具标志性的创始人工作，或者与他们非常紧密地合作。每位创始人都不尽相同，但我会说，每位创始人对“世界应该是什么样子”都有着强烈的观点，我认为这种坚定的信念非常重要。所以，那种信念，加上市场时机和“为什么是现在”，再加上解决一个非常明显的真实需求——无论你是凭直觉感受到还是有数据支持，但在早期阶段，你只能靠直觉，去捕捉一些信号。
+
+<details><summary>Original English</summary>
+
+And the third thing I would say is the founder. I have had the privilege of working directly for or very close to some of the iconic founders of our time, and every founder has been different, but I would say every founder has a strong point of view of what the world needs to be, and I think that level of conviction is so important. So that conviction plus the market timing and what's why now, plus solving a real need for a problem that's really evident, whether you intuit that or there's data that supports that, but in the early stages, you just have to intuit it, see some signals.
+
+</details>
+
+Parafom 的 John 和 Jeff 真的非常特别。我记得接听他们路演电话的那次，我其实正开车去太浩湖（Tahoe）滑雪，因为只有那个时间合适。当我开在高速公路上，刚刚到达雪线时，他们开始讲述自己的故事、他们对这个问题的信念、他们是多么关心为每个人找到合适的角色——这引起了我极大的共鸣，非常打动人心。他们真的对这个使命无比痴迷。这是他们骨子里的追求，因为这并不是一个泛泛的商业案例，而是他们发自内心地关心如何帮助人们找到下一份工作、帮助公司找到最契合的人选，这真的非常特别。
+
+<details><summary>Original English</summary>
+
+John and Jeff at Parafom are just really special. I remember the time that I took the pitch from them. I was actually driving to go skiing in Tahoe because that was the only time that worked. As I was on the freeway and just starting to hit the snow line, they were launching into their story, their conviction about the problem, how much they care about finding the right roles for each person, just how much it resonated with them was just deeply moving. They were really obsessed with this mission. They they felt it in their bones because it wasn't about a generic business case. It was deeply they cared about helping people find their next role and helping companies find the perfect fit, and that was really special.
+
+</details>
+
+我记得我当时差点靠边停车，因为我对他们已经取得的进展感到非常兴奋——他们迄今为止构建的产品、他们的信念、产品本身、展示出的结果，再加上他们的谦逊、成长型思维以及想要学习和变得更好的渴望，都清晰地体现了这一点。John 和 Jeff 在这方面真的很特别。我记得那通电话刚结束，我们就非常确信了，就像我说的，我差点靠边停车直接和团队讨论，然后我们当晚就去了他们的办公室，递交了投资意向书（term sheet）。我整个职业生涯都在使用同样的投资逻辑，只是现在应用的方式不同了。
+
+<details><summary>Original English</summary>
+
+I remember almost pulling over because I was so excited about the traction they had and the very clear reflection of the product they built to date, their conviction, plus the product they built, plus the results that they showed, and their humility and growth mindset and wanting to learn and get better. John and Jeff are just really special in that way, and I remember we were so convinced right after that call, like I said, I almost pulled over to just like talk to the team after, and we went into their offices and delivered a term sheet that night. The same investment thesis I've been using all my career, I'm just applying it differently now.
+
+</details>
+
+我认为在所有这些浪潮中，我最热爱也最令我着迷的，就是人类有多么富有创造力。这是我认为一以贯之的一条主线。我见证了所有这些浪潮，每一波浪潮——Web、移动互联网、AI——无论我们为自己发明了什么工具和技术，我们总是在不断创新和构建。这感觉就像是一种几乎独属于人类的、我们一直在做的事情。
+
+<details><summary>Original English</summary>
+
+I think through all these waves, what I love and fascinates me is just how creative humans are. That is one through line that I would say is consistent. I've seen through all these waves, every one of these waves, web, mobile. AI, whatever tools and technologies we invent for ourselves, we are always innovating and building. Feels like something almost uniquely human for us to be doing all the time.
+
+</details>
+
+你最终会以截然不同的方式、好得多的方式去解决同一个问题。我们就以“发现一家新餐厅”为例吧。在 Web 浪潮中，你可以用 Google 搜索，看看有什么餐厅，会有某种排名。在移动互联网浪潮中，它知道我在哪里，所以当我说“我想吃汉堡”时，别给我看另一个镇上的店，给我看附近的，这挺神奇的。而现在，如果你想吃汉堡并问 ChatGPT，你可以就这件事展开一段对话。所以很有趣的是，我们面临的是同样的问题，但每一次解决的方式都截然不同。而且每一次问题被解决时，作为体验它都变得更加神奇。
+
+<details><summary>Original English</summary>
+
+You actually end up solving the same problem very differently and so much better. Let's just talk about discovering a new restaurant. In the web wave, it was like, oh, Google, you can Google it and see what's there, and there's some kind of ranking. In the mobile wave, it's like, well, you know where I am, so when I say I'm craving a burger, don't show me something in another town, show me something close by. That's pretty magical. And now, if you're craving a burger and you ask ChatGPT, it's like you can have a conversation about it. So it's interesting that that we have the same problems and they are solved so differently every single time. And every single time that the problem is solved, it's done in a way that's more magical as an experience.
+
+</details>
+
+我非常乐观地认为，今天创立的公司正在打造让工作变得更快、更轻松的产品，利用 AI 来完成各种琐碎任务，或者让各种事情更具自动化能力，从而把更多时间还给人们。我认为这非常重要，因为省下来的时间最终会为人们创造更多空间，去追求自己的热爱，真正充分地过自己想过的生活。这是我的希望。我认为 AI 从根本上会让我们变得更像人，它会让我们能够充分地进行创造性表达，或者有时间去追求自己想追求的事物。
+
+<details><summary>Original English</summary>
+
+I am super optimistic that the companies being founded today are building products, making work faster and easier, and and leveraging AI to do X, Y, Z mundane task or making X, Y, Z thing more automatable that are going to give people more time back. And I think that's really important because that time back will end up creating more time for people to pursue their passions and kind of really live the life fully that they want to live. That's my hope. I think AI is going to fundamentally make us more human. It's going to let us fully express what we want to express creatively or have the time to pursue the things that we want to pursue.
+
+</details>
+
+### 职业选择与人生优化目标
+
+在审视自己的职业生涯时，真的要去思考自己热爱做什么。我觉得很多人只从单一维度来谈论成功，但我今天能坐在这里聊这些，是因为我真的享受职业旅程中的每一段经历，而且这在智力上非常令人振奋。我觉得自己贡献了很多，我最大的建议是真正去思考你看重什么、想做什么。也许升职并确保在经济上照顾好家人，对你来说就能解锁这些。但我认为，每个人去思考什么能让自己的生命最值得度过，这一点非常重要。
+
+<details><summary>Original English</summary>
+
+When you're looking at your career, to really think about what you love to do. And I think a lot of people talk about success in one dimension only, but I'm here talking today because I've enjoyed really every single experience I've had in my professional journey, and it's been incredibly intellectually stimulating. I feel like I've contributed a lot, and my biggest advice would be to really think about what you value and what you want to do. And it could be that getting promoted and making sure that you're taking care of your family financially is going to unlock that for you. But I think it's important that you, each person, think about what is going to make their life most worth living.
+
+</details>
+
+我非常幸运，我选择去追求的事情都以不同的方式获得了成功。但归根结底，我回顾过去时可以说，我为我所做的一切感到自豪，因为我享受其中，并且学到了很多。我今天可以说，是的，我确实在为“学习”做优化，而且在这个指标上，我做得非常出色。
+
+<details><summary>Original English</summary>
+
+I got incredibly lucky that the things that I chose to pursue worked out in different ways. But at the end of the day, I can look back and say I'm just proud of everything I did because I enjoyed it, and I learned a lot. And I can say today that yes, I did optimize for learning, and as on that metric, I did really well.
+
+</details>
+
+我想明确一点，每个人的职业旅程都是不同的，你得向内审视自己：我到底在为什东西做优化？我想要拥有什么样的体验？人生很短，而你大部分时间都在工作，所以一定要确保自己正在做的事，是你想做的、未来回首时能真正感到享受的事。
+
+<details><summary>Original English</summary>
+
+I want to make sure it's clear that each person's career journey is different, and kind of got to look inside you to say what is the thing that I'm optimizing for. What are the experiences that I want to have? Life is short, and you're working for a lot of it, so be sure that you're doing something that you want that you will be looking back at and really truly enjoy.
 
 </details>
