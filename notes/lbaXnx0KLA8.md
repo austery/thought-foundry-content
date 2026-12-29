@@ -6,82 +6,238 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=lbaXnx0KLA8
 speaker: AI Engineer
 tags:
-  - mcp-protocol
-  - model-context-protocol
-  - ui-rendering
-  - data-decoupling
-  - agentic-workflow
-title: MCP 应用架构实战：数据交付模型，UI 交付用户
-summary: Indeed 工程师 Dustin Mihalik 分享了在构建 MCP 应用程序时的实战经验。核心设计原则是将数据检索与 UI 渲染解耦：工具应向大语言模型提供结构化数据以便推理与过滤，同时通过独立的渲染工具向用户展示交互界面，实现模型与 UI 的双向同步。
+  - mcp
+  - ai-application
+  - ui-design
+  - model-interaction
+  - data-processing
+title: Dustin Maholic 分享 Indeed 构建 MCP apps 的实战经验与核心原则
+summary: Indeed 工程师 Dustin Maholic 分享了构建 MCP apps 的实战经验，提出三条核心原则：展示给用户的數據需同步提供给模型、用户交互需同步给模型、以及分离数据处理与 UI 渲染。他强调先关注数据再关注 UI，并使用小而可组合的工具以提升模型探索数据的灵活性。
 insight: ''
 draft: true
 series: ''
 category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Dustin Maholic
 companies_orgs:
   - Indeed
-  - Anthropic
-  - OpenAI
 products_models:
   - Claude
   - ChatGPT
+  - Career Scout
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 背景与 MCP 生态实践
+大家好，我是 Dustin Maholic。我在 Indeed 工作，我们是全球排名第一的招聘网站。先跟大家道个歉，我嗓子有点哑，上周感冒还没完全好。
 
-大家好，我是来自 **Indeed** 的 Dustin Mihalik。作为全球领先的招聘平台，Indeed 致力于为求职者打造高效的求职工具。我在公司的 **AI 平台团队**（AI Platform Team）工作，主要负责 AI 安全防护机制、网关路由以及合规审计等基础设施。在与各大生态伙伴的合作中，我们团队探索了许多前沿项目，其中就包括 **模型上下文协议**（Model Context Protocol: Anthropic 推出的用于连接 AI 模型与外部数据工具的开放标准，简称 MCP）及其连接器的开发与落地。
+<details><summary>Original English</summary>
 
-在实际构建面向 **Claude**、**ChatGPT** 以及我们内部求职助手 **Career Scout** 的 MCP 应用程序过程中，我们积累了宝贵的实战经验。目前的 AI 交互多数基于对话界面，以职位搜索为例：如果用户询问“奥斯汀的咖啡师职位”，早期的纯文本响应虽然能列出职位，但缺乏品牌展示与交互深度。然而，直接强行注入网页链接往往体验糟糕，甚至被宿主环境限制。因此，如何在 MCP 架构下平衡模型推理、宿主控制与富交互 UI，成为了核心挑战。
-
-<details>
-<summary>Original English Source</summary>
-
-皆さん こんにちは 、 ダスティン です 。 マホリック 。 私 は 確か に 。 私たち は ナンバー ワン の ウェブ サイト です 世界 で たった 1 つ 求職 活動 。 私 の 声 。 私 は 回復 し ます 風邪 は 過去 に 病気 だった 週 。 はい 、Indeed では  私たちは創造します 用 ツール 求職 活動 。 そして 私 は 私 も 働い て い ます チーム へ  に従事している AI プラットフォーム 。 私 私 は 以下 の 責任 を 負っ て い ます AI 防御 メカニズム 、 ゲートウェイ と 質問 コンプライアンス 。 時間 私たち の チーム は 時々 面白く なって き た プロジェクト の おかげ で  パートナー 関係 。 プログラム MCP は その 一つ であり 、 MCP コネクタ も 含む 。 だ から 少し  実用的 情報 MCP プログラム 。 私たち は 与え られ た 素晴らしい 入門 編 MCP プログラム 。 これら は 現実 から 学ぶ 教訓 経験 : 私たち が 作成 を 通し て 学ぶ MCP および MCP プログラム クロード 、ChatGPT、 そして 私 たち の 社内 キャリア スカウト — これ が それら の ため の 私たち の エージェント です 仕事 を 探し て いる 人 。 これ は チャット です インタフェース 。 過半数 私 の 例  適用されます 求職 活動 。 私 は 持っ て いる たくさん あり ます スクリーン ショット 求人 情報 を 探し て い ます 。 それ 検索 例 私 が 探し て いる 仕事 バリスタ の 求人 オースティン 、 これ は テキスト です 応答 する 。 そして これ かなり うまく 機能 する 。 すでに ここ で 議論 され て いる あり ませ ん ブランディング 。 なし 確か に ブランディング です ね 。 クロード 単純 に 決定 し た 求人 一覧 オースティン と 彼 の 郊外 。 これ は すごい 。 。 これ は おそらく ユーザー 。 できる 一定 の 制限 が ある 場合 が あり ます 私たち が 私たち は ブランディング 、 あるいは 私たち が 私たち は コントロール でき ます 特定 の 事柄 。
+Hey everyone, I'm Dustin Maholic. I work at Indeed, we're the number one job site in the world, and I have to apologize for my voice. I'm recovering from a cold that I had last week.
 
 </details>
 
-### 解耦黑盒：数据与 UI 必须对等透明
+我们在 Indeed 做的是职位搜索，我所在的团队也负责 AI 平台，做 AI 护栏、网关以及合规相关的工作。因为我们和各家厂商有合作关系，团队偶尔会拿到一些很酷的项目，MCP apps 就是其中之一，还有 MCP connectors。所以今天分享的是比较偏实战的 MCP apps 内容。刚才大家已经对 MCP apps 做了很棒的介绍，我这里更像是从一线实战中总结的经验——也就是我们在为 Claude、ChatGPT 以及我们内部面向求职者的 agent Career Scout 构建 MCP 和 MCP apps 的过程中学到了什么。
 
-构建高质量 MCP 应用的**第一条铁律**是：**呈现给用户的界面内容，必须同样作为结构化数据交付给模型**。
+<details><summary>Original English</summary>
 
-许多开发者在构建 MCP 时容易走入误区——仅仅在前端调用 API 渲染一个漂亮的 HTML 页面或组件，却将该组件视为“黑盒”，模型对此完全一无所知。当用户进一步追问“详细说说第一个搜索结果”或“评估一下这些公司”时，模型由于看不到 UI 里的数据而无法回答，导致体验断层。因此，在基于 MCP 规范设计时，工具返回必须同时兼顾文本/结构化数据（供模型理解）与界面渲染资源（供宿主呈现），确保模型与用户视图保持严格同步。同时，在工具的提示词（Description）中明确标明“结果已在界面组件中展示”，能有效避免模型重复生成冗余文本。
-
-<details>
-<summary>Original English Source</summary>
-
-あなた は もし 私 自身 は 試し た こと が ない できる 限り の こと を する クロード に 無理 強い する の は 難しい し 、 ChatGPT に リンク を 貼る 彼ら は そう し たく ない から そう すれ ば 彼ら の 環境 。 これ は かなり 論理 的 です が 、 もしあなた が リスト を 取得 する 5 つの 空き ポスト が どこ か に あり ます インターネット なし で リンク 、 これ は ひどい  カスタム 経験 。 だ から 私たち は  必要 信じ られ ない ほど の 量 時間 と 検査 、 保証 する ため に クロード の 状態 は 安定 し て いる 。 リンク を 追加 し ます 。 だ から 、 MCP および SDK プログラム AppsFlyer の おかげ で 、 私たち は これ を 実現 でき まし た 。 コントロール 。 私たち は 私たち は 次 の よう に 決める ことができます ボタン が あり ます 我々 は 応答 する 。 どれ が 情報 は 重要 です 上 から ハイ ライト 表示 し ます 。 私たち は 弊社 は 提供 でき ます リンク 先 詳細 を 表示 押さ れ た とき に ポップアップ が 表示 され まし た すべて の ウィンドウ 情報 空き が あり 、 あなた は 去ら なければなら なかった 環境 。 これ は  ウィンウィン 両方 の オプション 企業 。 したがっ て 、 MCV アプリケーション は とても 良い です が 、 もし あなた は こう 思う 、「 ねえ 、 私 は MCV を 作成 し たい アプリケーション または 私 は ウェブ サイト を 取得 し て ChatGPT に 追加 する か 、 クロード 。 そんな に 単純 な 話 ではない 。 物 を ドラッグ する 方法 チャット インターフェース で 。 あなた 本当 に 価値 が ある どの よう に 考える か 現在 の データ そして 、 それら を どの よう に 提供 する か ユーザー へ 。 もし あなた は 何 か を する でしょう とても シンプル 、 例えば 、 単 に 既存 の もの を 呼び出す ダウンロード 用 API データ 、 次 に モデル これ は 「 「 ブラック ボックス 」 または 間違っ て いる ？ だ から 、 あなた は 「 ねえ 、 私 は 何か を する 。」 モデル 返信 :「 いい ね 、  私は使います 道具 "。 ツール に は こう 書い て あり ます 。 よし 、 今 から 何 か する よ 。 「 見せ て あげる よ 。」 しかし モデル は 全く 知ら ない あなた は 一体 何 者 です か ？ 画面 。 それ で これら すべて が 生じる  明確化する 「 最初 の もの について 教え て ください 結果 」 または 「 である 」 この 評価 を お願い し ます 企業 一覧 。 モデル は 全く 知ら ない どの よう な データ 表示 され ます 。 前 最初 の ルール は MCP を 作成 する 際 の 私 アプリケーション : あなた が 見せる ユーザー に対して 、 また 提供 される モデル を データ として 扱う 。 私 は 思う それ は 論理 的 だ が 、 私 は MCP アプリケーション を 見 た 、 どこ が ちょうど HTML を 実装 する ページ と API を 呼び出し 、 そして これ 大きな 「 「 ブラック ボックス 」 モデル 。 これ で 十分 だ 。 実装 が 容易  助けを借りて MCP の 仕様 と  仕様 MCP アプリケーション 。 これ  構造化された コンテンツ と は 、 もし 返品 し て い たら のみ で 動作 テキスト MCP。 そして この URI リソース によると HTML は どこ に あり ます か ？ あなた に は これら 両方 を 返す 要素 と 彼ら を 支援 する 同期 の こと です よ ね ？ 何か を 追加 する 場合 API の 新 機能 、 必ず この 同じ データ を 追加 する そして また 戻る 。 したがっ て 、 次 の ステップ は 、 後 で お 気づき に なる と 思い ます が この こと の 本質 は 、 あなた は 今 何 を 提供 し まし た か ？ モデル データ ではなく 、 これ です 「 ブラック ボックス 」 について 彼女 は 何 も し ない 知っ て いる 。 彼女 は 気 に し ない 。 取ろ う と し ます 結果 と 説明 彼 にとって 彼女 は たい て い は そうである 。 したがっ て ディスプレイ が あり 、 モデル は 以下 に 従っ て 動作 し ます 基本 的 に 同じ 通常 であれ ば そう する だろ う 。 更新 する 必要 が あり ます 情報 提供 の ため の 説明 あなた が 彼女 に コンテンツ を 表示 する あなた の アプリケーション で MCP。 この 方法 で 良い もの を 手 に 入れ よう リスト または 短い 結果 を 確認 する 上 に 表示 され て い ます リンク の 代わり に 試し て みる すべて を テキスト として 出力 し ます 。 結局 、 あなた は あなた は 特定 の 矛盾 表示 される の は インターフェース 、 そして モデル を 出力 する 。 あなた 試し て み て これ を 指示 する プロセス を 使用 し て 説明 。 これ さえ も 次 の よう な 単純 な 声明 " 結果 "  自動的に  展示された ユーザー に対して  コンポーネント インタフェース "。 これ を 追加 する 説明 の 冒頭 この ツール は 多数 決 で 決定 する その よう な ケース 。 それ 以下 の いずれ か 価値 の ある もの あなた が 両方 へ の アクセス を 提供 する データ だけでなく 、API に も 。
+Yeah, so at Indeed, we build job search, and I also work on a team that does AI platform, and I do like AI guardrails and gateways and compliant stuff. Occasionally, my team gets cool projects to work on because we have relationships with the vendors. MCP apps is one of those, and MCP connectors. So this is a little bit of like practical MCP apps. They gave a great introduction to MCP apps. This is a little bit of a lessons from the trenches, which is a little bit of like what did we learn building MCP and MCP apps for Claude, ChatGPT, and our own internal career scout, which is our agent that we have for job seekers.
 
 </details>
 
-### 上下文动态同步与状态传递
+这是基于聊天的界面。我今天的很多例子都会是职位搜索，截了好多职位搜索的图。比如这次搜索，我 basically 是在找奥斯汀的咖啡师，这是一个纯文本的回复，效果其实还不错。就像刚才讨论的，这里没有任何品牌露出，没有 Indeed 的品牌标识。Claude 自己决定把结果分成奥斯汀市区的职位和奥斯汀郊区的职位，这挺酷的，对用户来说大概也挺好。
 
-在支持富交互的应用场景中，第二个关键架构点是**用户交互状态的双向传递与上下文同步**。
+<details><summary>Original English</summary>
 
-当用户在界面组件中执行操作（如点击“查看详情”弹窗、筛选卡片、或在电商场景中将商品加入购物车）时，这些在客户端发生的行为对于远端的大模型而言默认是不可见的。如果用户接着询问“帮我针对这个职位写一封求职信”，模型若缺失选中的具体职位上下文就会报错或产生幻觉。为了解决这一问题，MCP 客户端架构中提供了类似 `updateModelContext` 的状态通知机制，每当用户与 UI 交互产生关键动作时，系统需将状态变更作为行上下文（Row Context）同步回模型的会话环境中，使模型能随时感知用户正在查看的具体内容。
-
-<details>
-<summary>Original English Source</summary>
-
-次 の 瞬間 は  相互の作用 要素 です よ ね ？ が ある 「 適用 」 ボタン ボタン が あり ます « 詳細 を 表示 」 開く 詳細 説明 求人 情報 。 これ が それ だ まさに その 場合 モデル は 不要 あなた が 何 者 か を 知る でしょう 何 を ご覧 に なって い ます か ？ それ で 、 「 詳細 を 表示 」 モーダル が 表示 され ます すべて の ウィンドウ 情報 欠員 。 また はい 、 たくさん 出 て き ます 質問 ユーザー は 置く ： 書く カバー レター この 求人 または 短い もの を 作る 説明 文 の 確認 。 モデル 何 も 知ら ない 、 なぜなら あなた は この データ を ダウンロード し まし た API を 介し て または 動的 に 、 例えば 、 10 件 の 求人 が 返さ れ まし た 。 そして ユーザー が クリック し まし た その うち の 1 つに 。 モデル どれ が どれ か わから ない あなた が 選ん だ のです 。 したがっ て 、 どの よう な 情報  交流 ユーザー も 転送 する 必要 が ある モデル 。 そして また MCP  AppSec に は 十分 な 簡単 な 方法 は これ です 気づく 。 が ある メソッド 「 モデル コンテキスト の 更新 」、 これ により 列 を 渡す 。 の ため に MCP アプリケーション は 1 行 。 だ から 、 もし あなた が 欲しい トラック 複数 時間 の 経過 とともに イベント が 追加 する 必要 が ある この データ を 行 に渡し ます 。 しかし これ は 例 です MCP の ドキュメント アプリケーション で は 、 基本 的 に 、 これ は ショッピング カート 全体 的 な 内容 を 要約 し ます コスト と すべて を 追加 する カート 内 の アイテム ユーザー は 質問 ：「 教え て ください 商品 について 私 に 「 私 の カゴ 。」 したがっ て 、 これら 2 つの もの が あなた に アプリケーション において この モデル は 、 何 が 起こっ て いる の か 、 しかし まだ 必要 ではない 現実 に する 優れ た MCP アプリ なぜ なら それ は あなた に インターフェース あなた に 似 て いる し たい けど 、 私 は 普段 注文 し ませ ん 。
+So this is the this is the chat based interface. So a lot of my examples are going to be job search. It's I have a lot of screenshots of job searches. So this is this is a job search, which is basically, you know, I'm looking for barista in Austin, and this is a text based response, and this works pretty well. As we kind of discussed, like there's no branding here, there's no Indeed branding. You know, Claude decided to say these are some jobs in Austin, these are some jobs in some suburbs of Austin. That's cool. That's probably good for the user.
 
 </details>
 
-### 数据处理与界面渲染的分离设计
+我们在品牌展示和控制呈现方式上可能会受到一些限制。而且除非你自己试过，否则你可能会很惊讶：让 Claude 或 ChatGPT 给出外部链接其实非常难，因为它们不想让你离开它们的环境。这完全可以理解，但如果它返回的是“这是网上的五个职位”，却没有任何链接，那用户体验就太糟糕了。所以我们花了多到离谱的时间和大量 evals，才确保 Claude 能够稳定地附上链接。
 
-第三条最核心的原则在于：**将底层数据检索/处理与前端界面渲染彻底解耦**（Separation of Data from UI Rendering）。
+<details><summary>Original English</summary>
 
-这种架构理念同样体现在 OpenAI Apps SDK 等先进规范中。如果一个工具既做数据检索又强行绑定固定的展示组件，模型就失去了灵活编排与深层推理的能力。在标准架构中，应当设计两类工具：
-1. **纯数据检索工具**（Data MCP Tools）：负责执行灵活的搜索与过滤。模型可以自主发起多次调用、交叉比对上百条职位数据，并根据用户个性化偏好进行精准筛选。
-2. **轻量渲染工具**（Rendering Tools）：仅接收由模型筛选后的实体 ID 列表（如 5 个精选职位 ID），并负责渲染展示组件。
+There may be some limitations of like what we can do for branding or how we can, you know, how we can control things. And you'd actually be surprised, unless you've tried to do this yourself, that it's really hard to get Claude or ChatGPT to link to things because they don't want you to leave their environment. It makes complete sense, but if you get back, here's five jobs that are somewhere on the internet without any links. That's a terrible user experience. So it took us a ridiculous number of hours and evals to make sure that like Claude would consistently link to things.
 
-这种职责分离赋予了大语言模型充分的“推理与创造空间”——模型不仅能选择最优结果展示，还能在输出中生成专属的推荐理由或分析文本。将单体大工具拆解为多个小型、模块化的工具，既能防止模型上下文载荷过重，又能让用户同时获得深度的 AI 分析能力与流畅的现代 UI 体验。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+有了 MCP apps 和 apps SDK，我们就能在一定程度上掌控这些事情。我们可以决定放一个申请按钮，可以决定把哪些重要信息突出显示在顶部，还可以提供一个查看详情的链接——点击后会弹出一个模态框，里面有全部职位详情，这样你就不用离开当前环境了。所以这对两家公司来说是双赢。
 
-クロード の 解決 策 簡単 な 作業 。 私 私 は クロード を 信頼 し ます 私 の 問題 を 解決 する 本当 に 複雑 タスク 。 そうでしょう ？ 例えば 、 私 が 私 は ただやり たかった だけ です 1 回 の 検索 で 、 私 は ただ オンライン に 行っ て でき た よ 。 欲しい たくさん 作る 検索 クエリ 。 それ すでに 時代 遅れ です 。 なぜなら 、 ソナタ 5 は まだ あり ませ ん が 、 2 日間 の スクリーン ショット 古代 。 でも 、 これ は 就職 活動 は 「 ねえ 、 これ を 探し てる んだ けど 。 ポジション 。 私 は 準備 が でき て い ます 。 移動 中 な ので 、 検索 する さまざま な 橋 。 ほら 、 私 は 探し て いる んだ 最も 高い オプション 支払い 、 だ から 私 は 、 そう すれ ば 、 あなた は ただ 選ぶ ことができます 最高 レベル の もの の いくつ か 。 が ある 私 が 私 は 絶対 に そう し たく ない 。 仕事 。 テキスト MCP が これ を 処理 し ます とても 良い 。 私たち は 皆 、 これ と 同じ だ 。 分かり ます よ ね ？ クロード 10 種類 の 異なる もの を 作る 検索 クエリ 、15 様々 な 要望 。 彼 フィルタリング し ます 、 すべて を 選び出す  個人 要素 、 そして 良い 結果 を もたらす でしょう 以下 の 表 は 、 とても 便利 だ 。 しかし 、 それ と共に MCP アプリケーション 私たち は ただ 話し 合っ た 結果 、 「 ねえ 、 私 の 結果 は 展示 される 予定 この インターフェース に は 、 クロード が 彼 に 電話 する だろ う 。 一 度 、 そして 「 ああ 、 そうだ と 思う 」 と 言う でしょう 結果 は すでに 出 て いる 表示 され ます 。 私 は そう ではない 深く 掘り下げ ます 没 入感 、 です よ ね ？ あなた が 考え て いる よう な もの ではあり ませ ん ユーザー の ニーズ —10 種類 の メリー ゴーランド 、 そして クロード も 気づく だろ う 、 特定 の もの が すでに 表示 され 、 原因 と なる 10 種類 の 異なる もの を 表示 回転 木馬 。 だ から 何 本当 に やら なければならない こと 、 そして これ は 3 番目 の ルール です すべて に 勝る その 他 ―― これ は 本質 的 に 、 別々 に 処理 データ から  視覚化 インタフェース 。 そして これ  特定の 言葉 遣い 借り た 、 えー と 、 OpenAI の ドキュメント 、 えー と 、 OpenAI、 ええ と 、 アプリ SDK。 が ある 彼ら が 彼ら は それ について 、 ええ と 、 しかし 要する に 、 彼ら は そう すれ ばあなた は  分離 データ 処理 から  反射 インタフェース 。 したがっ て 、 求職 活動 、 私たち は 、 標準 に し よう テキスト  MCP- 応用 。 クロード は 彼 に 電話 する 何 度 も 、 彼 が 望む だけ 。 そして する と 、  道具 レンダリング で は 、 転送 でき ます か 、 つまり 、 モデル は 全て を 自分 で 引き渡す 彼女 が 欲しい データ 表示 する か 、 提供 し て いただけ ます か ？ それら へ の リンク 。 だ から 、 私たち の 具体 的 な ケース で は 、 ええ と 、 ご存知 の よう に 、 私たち は 求人 を 探し て い まし た 。 さあ 、 検索 し て み ましょ う 空席 ではない データ を 返し て インターフェース 、 ウィジェット 展示 用 空席 、 リスト を 受け入れる 識別子 。 ええ と 、 この リスト 識別子 、 えー と 、 もしかしたら ご存知 かもしれません が 、 クロード は 演奏 でき ます 検索 。 彼 は できる 100 種類 の 異なる もの を 手 に 入れる 彼 が 空席 に 興味 を 持っ て いる 。 彼 は できる それら を フィルタリング し て 除外 する 。 彼 は 5 つ 見つける ことができる 、 彼 が 興味 を 持っ て いる もの 、 そして これら 5 つ を 表示 ユーザー へ 。 ええ と 、 今 は そうな ので これら の 課題 レンダリング 、 えー と 、 あなた 更新 が 必要 です 説明 を 言う と 、 例えば 「 どこ から 来 た の か 」 彼ら は データ を 収集 し ます か ？ それら は どの よう な 形式 です か ？ 与え られる のでしょう か ？  ええ と 、 でも これ は とても シンプル メカニズム — 更新 ツール の 説明 「 あなた は 常に 必要 と され て いる まず 電話 する これら 3 つの うち の 1 つ ツール 取得 、 えー と 、 データ 、 あなた は 何 に なる の ？ 使用 目的 レンダリング 」。 つまり 、 求職 活動 は かなり 良い です ね 、 えっと 、 これ は かなり 良い 私たち が どの よう に 私たち は 分割 し たい データ と レンダリング 。 私 他 に も たくさん いる と 思い ます 。 例えば 、 ほとんど の 産業 何 か 思いつく こと は あり ます か ？ 「 ねえ 、 ここ は どこ ？」 みたい な 感じ 。 私 が どこ に いる の か 、 あなた に 知っ て ほしい 。 「 シェア し たい です か ？」 の よう に 、 モデル が 欲しい 探求 できる この データ 、 そして 私 は 私 は 彼女 に どの よう に 選択 する か 表示 する 。 ない はい ？ 例えば 、 例 、 えー と 、 電子  商業 です よ ね ？ たくさん  オプション 電子商 取引 。 えっと 、 もしあなた が 地図 、 ほら 、 もしかしたら あなた は 5 つ 考え出す 異なる 住所 、 そして これら の 住所 を 伝え て ください 。 えっと 、 もう 一 つ あなた が できる こと は モデル を 許可 する 著しく もっと 創造 的 に 。 ここ 私たち が この こと に 気付い た テキスト コンテンツ : この モデル は 、 その 理由 を 説明 し て い ます 。 彼女 は これ を 選ん だ オプション または その 理由 本当 に 成功 し た 。 それ で 潜在 的 に ウィジェット に 何 か を 追加 する  反射 空席 が ある ので 、 「 あなた の ID を 見せ て 、 これ が その 理由 の 説明 「 良い 選択 だ 」。 または ID を 入力 し て 選択 説明 の 一部 空席 と なって いる 特に 成功 し た 。 あなた 創造 性 を 発揮 でき ます 近づく  ツール 視覚化 ユニーク を 追加 する モデル が 持つ ことができる 機能 それらに 実装 する ため に 、 最高 の もの を 提供 する 経験 ユーザー 。 したがっ て 、 主 な 結論 ：  創造 MCP アプリケーション は 焦点 を 当てる データ ではなく 、 インターフェース 音 は 反対 の 、 かつて 私 たち が 考え て い た よう に ：「 ああ 、MCP が いっぱい ある よ アプリケーション 」 例えば 、「 どう すれ ば インターフェース を 追加 する ChatGPT」。 もしあなた が 手 に 入れ たい 本当 に 高 品質 MCP の 経験 、  必要 分析 する まさに あなた が 求め て い た データ モデル を 提供 する 。 と どの よう な データ が 必要 です か 、 彼女 が 仕事 ？ それ から 視覚 化 は 副作用 または 結果 とし て 、 この モデル は これら を 探求 し ます データ 。 その 上 、 私 は 思う ツール に は 小さく て モジュラー 。 つまり 、 おそらく 2 つか 3 つ さまざま な 検索 方法 求人 情報 。 我々 は できる 2 つか 3 つ 作る さまざま な ツール 検索 と 1 つ  道具 視覚化 。 または 、 もしかしたら 2 人 いる かもしれない 。 1 つ リスト 表示 空席 、 そして もう 一 つ ―― いくつ か 強調 する ため に 特定 の 欠員 。 したがっ て 、 作成 でき ます 多く の 、 たくさん の より 小型 の 工具 。 彼ら の 説明 は とても シンプル です 。 さも ない と  過負荷 モデル だ が 、 それ は 彼女 に 柔軟性 データ を 調べ て 使用 方法  ツール 視覚化 。 それ 、 実際 、 そして 私 が 話し て いる こと は すべて 伝え たかった 。 私 数 時間 で 終了 数 分 前 。 私 は 持っ て いる 誰 も 所有 し て い ない 私 が いる 場所 に 立っ て ください そう なる だろ う が 、 私 は もし 私 が ホール に いる なら 誰 か が 立ち上がる だろ う 質問 。 あなたは できる 私 を 見つける に は 姓 または 名前 の 頭 文字 と 姓 は 最も ソーシャル な プラットフォーム 。 ありがとう 。
+<details><summary>Original English</summary>
+
+So with MCP apps and with apps SDK, we can kind of control that. We can decide, you know, that we've got an apply button. We can decide what stuff is important that we want to highlight at the top. We can provide a link to view details, so that when you click it, you get a pop up, a modal that has all the job details, so you don't have to leave the environment. So it's it's a win win for for both for both for both companies.
+
+</details>
+
+MCP apps 确实很棒，但如果你在想“我也想做一个 MCP app，或者把我的网站搬到 ChatGPT 或 Claude 里”，它其实并没有“直接拖放进聊天界面”那么简单。你真的需要仔细思考怎么呈现数据，以及怎么把数据提供给用户。
+
+<details><summary>Original English</summary>
+
+So MCP apps is really good, but if you're thinking about, hey, I want to build an MCP app or I want to take my website, I want to put it in ChatGPT or Claude, it's not quite just as easy as like dragging and dropping into a chat interface. You really want to think about how you are representing the data, how you're making it available to the user.
+
+</details>
+
+### 展示给用户的数据也要给模型
+
+如果你采用一种非常朴素的做法，也就是依然调用现有的 API 来加载数据，那对模型来说它基本上就成了一个黑盒。用户说“我想做某件事”，模型说“好的，我来调用一个工具”，工具说“行，我来展示一些东西”，但模型完全不知道你展示了什么。于是用户只要继续追问，比如“跟我说说第一个结果”或者“请给这几家公司排个序”，模型根本不知道界面上显示的是什么数据。
+
+<details><summary>Original English</summary>
+
+So if you do a very naive thing, which is you still call your existing APIs for loading data, then it basically becomes a black box to the model, right? So you say, hey, I want to do something. The model says, cool, I'll call a tool. The tool says, okay, I'm going to show some stuff, but the model has no idea what what you're displaying. So there's all these like follow up questions, like tell me about the first result or please rank this list of companies. The model has no idea what data is being displayed.
+
+</details>
+
+所以我构建 MCP apps 的第一条铁律就是：任何展示给用户的内容，也必须作为数据提供给模型。我觉得这很符合直觉，但我确实见过一些 MCP apps，它们只是往页面里注入一些 HTML，然后再去调 API，这直接给模型造了一个大黑盒。
+
+<details><summary>Original English</summary>
+
+So the very first rule for me building MCP apps, anything that you show to the user also needs to be provided as data to the model. I think this makes sense, but I've definitely seen some MCP apps where they just, you know, use it to inject some HTML on the page and then call some APIs, and that that just makes a big black box for the model.
+
+</details>
+
+使用 MCP 规范和 MCP app 规范实现这一点其实非常简单。这个 structured content 就是你在做纯文本 MCP 时本来就会返回的东西，再加上指向 HTML 位置的 resource URI。你需要把这两者都返回，并且让它们保持同步。如果你给 API 加了新字段，就要确保把同样的数据也返回给模型。
+
+<details><summary>Original English</summary>
+
+So this is really easy to do using MCP spec and the MCP app spec. This structured content, this is what you would already be returning if you were doing just text based MCP, and then this resource URI that points to where the HTML is. You need to return both of these and you need to keep them in sync, right? If you add something new to the API, you make sure you add something add that same data back.
+
+</details>
+
+做到这一步之后，你马上会发现下一个问题：现在你既给模型提供了数据，也给了它一个它一无所知的黑盒。它还是会试着像平时一样去把输出内容描述一遍。结果就变成了：上面是你的界面展示，下面模型又把差不多的内容再说一遍。所以你需要更新工具描述，告诉模型这些内容会展示在 MCP app 里。这样你就能得到很清爽的效果——比如模型只做个简短摘要，并说明“结果已在上方展示，附有链接”，而不是再把全部内容用纯文本重新列一遍。
+
+<details><summary>Original English</summary>
+
+So kind of the next step that that once you do that, you'll find is that now you've provided data to the model and you provided this black box that it has no idea about. It's still going to try and describe the, it's still going to try and take the output and describe it as it normally would. So you end up with like here's your display and then here's the model doing basically the same thing that it would normally do. So what you need to do is you need to update your description in order to tell it that you're going to be displaying stuff in your MCP app. That way you get this like nice, you know, here's a list of, you know, here's a little summary of things, and you know the results are are are shown above with links rather than it trying to like do a whole text based display.
+
+</details>
+
+UI 展示什么和模型展示什么之间，会有一点小小的拉锯战。你可以试着通过描述来引导它。哪怕只是在工具描述开头加上一句简单的话：“结果会自动以 UI 组件的形式展示给用户”，就能覆盖相当大一部分情况。所以一旦你同时提供了数据和 API 访问，这就是你接下来要做的事情之一。
+
+<details><summary>Original English</summary>
+
+You'll end up with this a little bit of a battle between like what gets displayed in UI and what gets displayed by the model. You can try and steer that with descriptions. So even something as simple as results are automatically displayed to the user as UI components at the top of your description, your tool description. That covers that covers quite a bit of the cases. So that's one of the next things that you're going to want to do once you're providing both data and API access.
+
+</details>
+
+### 用户交互也要同步给模型
+
+接下来还有这些可交互的元素。比如申请按钮、点击后会弹出完整职位描述的查看详情按钮。这里也是一样的情况：当你和这些元素交互时，模型不一定知道你在看什么。比如你点击查看详情，弹出一个大模态框，里面有关于这个职位的一切信息。
+
+<details><summary>Original English</summary>
+
+The next thing is there's these interactable pieces, right? There's the apply button, there's a view details button which pops up a big job description. This is the same case where, you know, as you interact with those, the model's not going to know necessarily what you're looking at. So when you click view details, you get a big modal that's here's everything about the job.
+
+</details>
+
+同样，用户可能会问一大堆问题：“帮我为这个职位写一封求职信”、“总结一下这个职位描述”。但模型完全不知道，因为这些数据是你通过 API 加载的，或者是动态加载的。你返回了 10 个职位，用户点了其中一个，模型根本不知道你点的是哪一个。
+
+<details><summary>Original English</summary>
+
+There's once again a whole bunch of questions that the user could ask. Write a cover letter for this job. Summarize this job description. It has no idea because you've loaded that data in either via API or you loaded it in dynamically. You know, you return 10 jobs and user clicks on one, the model has no idea which one you've clicked on.
+
+</details>
+
+所以关于用户交互的任何信息，你也需要提供给模型。MCP app 规范同样有一个很简单的方法来处理这件事：它提供了一个 update model context 方法，允许你传入一个字符串。在 MCP apps 里，它就是单个字符串，所以如果你想随着时间追踪多个事件，就得往这个字符串里不断追加内容。这是 MCP apps 文档里的一个例子：一个购物车应用，它会把总价和购物车里的所有商品都加进去，这样用户就可以问“告诉我购物车里这些商品的信息”。
+
+<details><summary>Original English</summary>
+
+So any information about user interactions, you also need to provide to the model. And once again, MCP app spec has a pretty easy way to handle it. There's this update model context method which lets you pass in a string that is. So for MCP apps, there's a single string. So if you like want to track multiple events over time, you kind of have to append multiple things to the string. But this is this is this is an example from the MCP apps documentation where basically, you know, this is a shopping cart application and they add the total cost and all the items that are on the shopping cart, so the user can ask for, you know, tell me information about the items that are in my shopping cart.
+
+</details>
+
+这两件事能让你做出一个模型勉强看得懂的 app，但它还算不上一个真正好的 MCP app。它确实能给你一些你想要的 UI，但我平时的做法是，我不会把简单问题丢给 Claude 去解决，我只会把真正难的问题交给它。如果我只是想做一次搜索，我直接去网页上搜一下就行了；我想做的是一大批搜索。
+
+<details><summary>Original English</summary>
+
+So these two things give you an app that like the model could kind of see what's going on, but it doesn't necessarily make a really good MCP app yet because it gives you it gives you some UI that looks like what you want, but the thing that I usually do, I don't give I don't give the I don't I don't give Claude my easy problems to solve. I give Claude my really hard problems to solve, right? Like if I just want to do one search, I would go to the web and do one search. I want to do a whole bunch of searches.
+
+</details>
+
+这张图有点过时了，因为这里还没有 Sonnet 5，不过这是两天前的截图。这次职位搜索是这样的：“我在找这个岗位，我愿意搬家，所以我想在很多不同的城市搜。我想找薪水最高的选项，你帮我从中精选几个。另外有几个行业我绝对不想去。”
+
+<details><summary>Original English</summary>
+
+This is this is out of date because there's no Sonnet five here yet, but this is screenshot from two days ago. But yeah, so so like this job search is, hey, I'm looking for this I'm looking for this title. I'm willing to relocate, so I want to search across a whole bunch of different cities. You know, I'm looking for the highest paying options, so I want you to just cherry pick a few out of there. There's some industries that I absolutely don't want to work in.
+
+</details>
+
+纯文本 MCP 在这种场景下表现得非常好。大家都见过吧：Claude 会发起 10 次、15 次不同的搜索，它会自己筛选、把各个碎片信息提取出来，最后在底部给我整理出一张漂亮的表格，非常棒。
+
+<details><summary>Original English</summary>
+
+Text based MCP does really well. Like we all see this, right? Claude will do 10 different searches, 15 different searches. It'll filter, it'll pull out all the individual pieces, and then it gives me a nice table at the bottom, which is which is super nice.
+
+</details>
+
+但如果是我们刚才讨论的那个 MCP app，因为我们告诉模型“结果会在这个 UI 里展示”，Claude 调用一次之后就会觉得“哦，结果好像已经展示过了，那我就不深入挖掘了”。作为用户，你肯定也不想看到 10 个不同的轮播卡片，Claude 自己也会意识到它已经展示过一些东西了，所以它不会再去调用工具展示 10 个轮播卡片。
+
+<details><summary>Original English</summary>
+
+But with the MCP app that we were just discussing, you know, we we said, hey, you know, my results are going to be displayed in this UI. We don't Claude Claude will call it once and then it'll be like, oh, I guess the results are already displayed. I'm not going to like do a deep dive, right? Like it doesn't it's you as a user are not going to want 10 different carousels and Claude will also notice that like it's already been displaying some stuff and it won't call to show 10 different carousels.
+
+</details>
+
+### 分离数据处理与 UI 渲染
+
+所以你真正想做的——这也是第三条规则，它的优先级高于前面所有规则——就是把数据处理和 UI 渲染分离开来。这个具体措辞我是从 OpenAI Apps SDK 文档里偷来的，文档里有好几个地方都提到了这一点，核心意思就是要把数据处理和 UI 渲染分开。
+
+<details><summary>Original English</summary>
+
+And so what you really want to do, and this is rule three, this like supersedes all the other rules, which is basically you want to separate your data processing from your UI rendering. And this particular wording I stole from OpenAI OpenAI apps SDK documentation. There's a couple places where they say this, but basically they want to you want to separate your data processing from your UI rendering.
+
+</details>
+
+所以我们原本的职位搜索，直接保留为一个标准的纯文本 MCP 应用。Claude 想调多少次就调多少次。然后我们再提供一个渲染工具，你可以让模型把想渲染的全部数据直接传进去，或者只传一个引用。在我们的实际案例中，以前是 search jobs；现在我们有一个不返回任何 UI 的 search jobs，外加一个接收 ID 列表的 render jobs widget。这样 Claude 就可以先搜索，拿到它关心的一百个职位，进行筛选，找出最符合条件的五个，再把这五个展示给用户。当然，在做这些渲染调用时，你需要更新工具描述，说明数据从哪里来、应该是什么格式。不过这很简单，只要在工具描述里写明“你必须先调用这三个工具中的一个，以获取用于渲染的数据”就行了。
+
+<details><summary>Original English</summary>
+
+So the job search that we had, we're just going to have that be a standard text based MCP application. Claude can call that as many times as it wants, and then we have a render tool that either you could pass, you could have the model basically pass all the data that it wants to render in, or you can do a reference to it. So in our particular case, you know, we had search jobs. Now we have a search jobs that doesn't return any UI, and we have a render jobs widget that takes a list of IDs, and so that list of IDs can be, you know, Claude can do a search. It can get a hundred different jobs that it cares about. It can filter those. It could find five that it cares about, and it can show those five to the user. Now as you make these like render as you make these render calls, you need to update the descriptions to say like where they get the data, what format the data should be, but it's a fairly easy fairly easy mechanism to update your tool description to say you need to always call one of these three tools first in order to get the data that you're going to be using for rendering.
+
+</details>
+
+search jobs 就是一个很好地说明该在哪里把数据和渲染拆开的例子。我觉得在大多数行业里，你都可以想到类似的拆分点：我想让模型先去探索这些数据，然后再由它决定怎么渲染出来。比如电商场景，有一大堆商品选项；如果你有地图，也许你想让模型先选出五个不同的地址，再把地址传给渲染工具。
+
+<details><summary>Original English</summary>
+
+So search jobs, this is a pretty good is a pretty good example of of how we where we want to split data from rendering. I think there's a ton of other like in most industries, you can kind of come up with like, hey, where do I want to, you know, where do I want to split? Like I want to be I want the model to be able to explore this data, and then I want it to turn around and choose to be able to render it, right? Like there's there's examples of you know e-commerce, right? Like a bunch of e-commerce options. If you've got a map, you know, maybe you want to come up with like five different addresses and then you pass in addresses.
+
+</details>
+
+你还能做的另一件事，是让模型发挥更大的创造力。我们在纯文本交互里经常看到，模型会说“这是我选这个的原因”或者“这个职位好在哪里”。所以我们也许可以在 render jobs widget 里加点东西，比如让模型传入“一个 ID，以及你认为它很合适的原因”，或者“一个 ID，以及职位描述中最值得高亮的一段”。这样你就可以在渲染工具上玩出很多花样，让模型注入一些额外的个性，从而给用户带来好得多的体验。
+
+<details><summary>Original English</summary>
+
+The other thing that you can do is you can let the model be a lot more creative. Like one of the things that we've seen in some of this text based stuff is that you know the model will say like this is a this is a reason why I picked this one or this is a reason why this is really good. And so you know potentially we can add something to the render jobs widget where you say give us an ID and a reason why you think that this is a good fit, or give us an ID and highlight a section of the job description that is really good. So you could get really creative with your render tools to be able to have to be able to give some extra character that the model can inject into those so that so that you've got a much better experience for the user.
+
+</details>
+
+### 核心要点总结
+
+所以核心要点是什么呢？构建 MCP apps 时，你应该先关注数据，再关注 UI。这听起来跟我们最初的想法正好相反——一开始我们觉得 MCP apps 就是怎么把 UI 塞进 ChatGPT。但我觉得，如果你真的想做出体验很好的 MCP apps，你需要先看清楚：我想给模型什么数据？我想让模型能对这些数据做什么？而渲染，其实是模型探索数据之后的一个副作用，或者说是结果。
+
+<details><summary>Original English</summary>
+
+So the key takeaways, right? When building MCP apps, you want to focus on the data before you focus on the UI, which sounds sounds opposite of you know how we were thinking about it of like, hey, there's all these there's these MCP apps like it's how I put UI into ChatGPT. I think if you want to really have a good MCP apps experience, you need to you need to look at and see what data do I want to what data do I want to give to the model, what data do I want it to be able to do, and then rendering is a side effect of of that or it's a result of the the model exploring the data.
+
+</details>
+
+另外一点就是小而可组合的工具。比如，搜索职位可能有两三种不同的方式，那我们就做两三个不同的搜索工具，再配一个渲染工具；或者配两个渲染工具，一个用来渲染职位列表，一个用来重点展示某个特定职位。这样你可以构建一堆更小的工具，每个工具的描述都可以保持非常简单，不会让模型过载，同时又给了模型很大的灵活性，让它决定怎么探索数据、怎么调用渲染工具。
+
+<details><summary>Original English</summary>
+
+And then I think small composable tools, right? So basically, you know, maybe there's like two or three different ways you could search for jobs. We could build two or three different search tools, and then there's one render tool, or maybe there's like maybe there's two render tools: is one that's render a list of jobs, one that's you know highlight one particular job. So you could build a bunch of much smaller tools. The descriptions can be fairly simple, so you don't overload the model, but it gives the model flexibility about how it wants to explore the data and how it wants to render the tools.
+
+</details>
+
+以上就是我今天的全部内容。我讲得比预定时间快了几分钟，我也没有展位可以待着，不过如果大家有任何问题，我会在大厅里转转。在大多数社交媒体平台上，搜我的姓，或者我名字的首字母加姓就能找到我。谢谢大家。
+
+<details><summary>Original English</summary>
+
+So that's basically basically my talk. I'm a few minutes few minutes fast, but I don't have a booth that I'm going to hang out in, but I'll I'll hang out in the hall if anyone has any questions. And I am either my last name or my first initial last name on most social media platforms. Thank you.
 
 </details>
