@@ -7,88 +7,348 @@ source: https://www.youtube.com/watch?v=mL9FtVh8lU4
 speaker: EO
 tags:
   - venture-capital
-  - early-stage-investing
-  - founder-mindset
-  - leadership-in-crisis
-  - entrepreneurship
-title: 管理30亿美金的 Mayfield 如何在零产品阶段下注创业者
-summary: Mayfield 执掌者 Navin Chaddha 结合个人求学、三次连续创业直至上市以及经历互联网泡沫破裂的实战经验，深度复盘了其在无产品、无收入的极端早期阶段评估创始人的核心框架。他系统阐述了创始人性格特质评估、共情式团队管理与逆境领导力。
+  - ai-investment
+  - founder-evaluation
+  - growth-mindset
+  - long-termism
+title: Naveen Chada：从创业失败到风投，以人为核心的AI投资哲学
+summary: Mayfield管理合伙人Naveen Chada分享其从博士退学创业、经历互联网泡沫破裂到成为早期风投的历程。他强调评估创始人需关注成长型思维与价值观契合，视AI为百倍机遇，并主张以长期主义和回馈精神进行以人为本的投资。
 insight: ''
 draft: true
 series: ''
-category: business-entrepreneurship
+category: investment-assets
 area: finance-wealth
 project: []
 people:
-  - Navin Chaddha
+  - Naveen Chada
+  - Rehan Jalil
+  - Manish
+  - Vinod Khosla
 companies_orgs:
   - Mayfield
-products_models: []
-media_books: []
+  - Sun Microsystems
+  - Elastica
+  - Caboodle
+  - Instagram
+  - Nvidia
+  - Hobbies
+products_models:
+  - ChatGPT
+  - Instagram
+media_books:
+  - 泰坦尼克号
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 零度起跑：超早期投资的“创始人 X 光”评估体系
+我是Naveen Chada，Mayfield的管理合伙人。Mayfield是一家早期风险投资机构，管理规模30亿美元，专注于投资AI创始人。我们70%的投资都在创意阶段完成，那时候一切都还停留在纸和笔上。
 
-在极端早期投资阶段，往往既无成熟产品，也无业务指标或市场规模可供定量验证。管理着超 30 亿美元资产的早期风险投资机构 **梅菲尔德基金**（Mayfield: 硅谷历史悠久的早期风险投资机构）管理合伙人 **纳温·查达**（Navin Chaddha: Mayfield 执掌人与资深连续创业者），将 70% 的投资火力集中在仅有“纸和笔”的构想阶段。在缺乏硬性财务指标的真空环境下，投资团队的筛选逻辑从评估业务转向了对创始团队底层特质的深度透视，这套评估机制被称为“创始人 X 光”（Founder X-ray: 穿透表象评估团队底层心智与韧性的全景透视）。
+<details><summary>Original English</summary>
 
-评估的核心在于识别创始人的学习敏锐度与抗挫力。在顺境之中，平庸者也能显得才华横溢；唯有当逆境来临、行业遭遇退潮甚至生存危机时，才见真正的强韧底色。早期创业是一场漫长的长跑而非短程冲刺，具备成长型心智、能够迅速从失误中汲取养分并以团队协作形态推进业务的领军者，才能获得长期资本的加注与信任。
-
-<details>
-<summary>Original English Source</summary>
-
-Сара Навин Чадда соуп, Анапхгаратә партниор аҟны Меифилд. Меифилд Авенчуртә капиталтә еилакы раԥхьатәи астадиақәа ахадара 3 аманы миллиардла адолларқәа АИ аинвестициақәа аҭара- ашьаҭаркҩцәа. 70% ҳ Аинвестициатә Асценахь икаҳауеит ахәыцрақәа аныҟоу мацара ақьаадқәеи акаламқәеи. Убри азын, урҭ рыхәшьара инвестициақәа иҟауҵома? Еиҳарак мап метрика ыҟам, ыҟам аџьармыкьа ашәагаа. Шьҭахьҟа Ҳара ҳаҟоуп Адуӡӡа ҳкуп Ахәшьаратә усура ашьаҭаркҩцәа. Дыхәмарны Ҳара уи ахьӡаҳҵоит ашьаҭаркҩы ирентген.
-
-Сгәанала, зегь реиҳа ихадоу, Сара еилыскааз мифуп ҳшыҵо иазкны. Насгьы зегь реиҳа ихадоу Аҵатәхәы, Зегь реиҳа иугәаԥхозеи? Агхақәа рҟынтә аҵара уҵоит. Ахалараан Агаӡақәагьы Уҟәышны уԥшызар. Аха аӡхыҵра анааилак Ихьаҵуеит, деиқәхоит зегь раасҭа иӷәӷәоу. Аӷәӷәа Адоуҳа иарҵысуеит аԥхьаҟа. Ус анакәха, абарҭ Ашьаҭаркҩцәа ирыхәҭоуп аинсталляциа амазарц Аизҳара, акәша-мыкәша рхы азанааҭдырҩцәа реиԥш, избан акәзар акомпаниа аргылара — ари гәыԥлатәи хәмарроуп, насгьы Уахәаԥш перспектива: ари марафон, спринт акәымкәа. Насгьы абарҭ рымазар аҟазшьақәа, уара Уара иуҳәоит, "Иҟалоит, сара абра сыҟоуп, шәыдгыларц азы. Сара Уара сутәхоит. Амҩақәҵаҩ, уара утәы Аԥгаԥса, уара утәы Анавигациатә асистема." "Урҭ рмашьына рныҟәеит."
+I'm Naveen Chada, managing partner at Mayfield. Mayfield is an early-stage venture capital firm, managing three billion dollars, investing in AI founders. Seventy percent of our investment go at the idea stage, where it's only paper and pencil.
 
 </details>
 
-### 从学术象牙塔到创业破局：放弃博士学位的破釜沉舟
+那么，要如何评估这些投资呢？大多数时候，没有指标，也没有市场规模可言。所以我们在评估创始人上投入了大量精力。我们常开玩笑说，这就像是给创始人做X光检查。
 
-真正的企业家精神往往萌生于对既定轨道的背离与对技术突破的敏锐判断。在斯坦福攻读博士学位期间，Navin Chaddha 已发表多篇学术论文并完成关键研究，但面对互联网流媒体技术孕育的历史性拐点，他选择推迟博士答辩，全职投身创办流媒体先驱企业 **VXtreme**。
+<details><summary>Original English</summary>
 
-对于一个依靠学生签证居留美国的年轻移民而言，放弃触手可及的博士学位转投彼时尚未普及的科技创业，在世俗与家庭眼中无异于冒险的脱轨。然而，创业生态的本质正是拒绝平庸与顺从常理：若不敢押注未知的风险，就无法获得颠覆性的历史回报。这种在关键分水岭决然跳入未知的决断力，成为贯穿其后续多次连续创业与投资决策的底层基因。
-
-<details>
-<summary>Original English Source</summary>
-
-Аха ихадароу Аиқәшәара аҵакқәа. Урҭ ракәӡам рҽырыԥсахуеит. Иҟан Аинтерес зҵоу аамҭа Схыхьчара сҽазыҟасҵон. Адокторантура адиссертациақәа, сара инаигӡеит аусмҩаԥгатә дуӡӡа аусура. Сара 35 сықәын. аҭҵааратә статьлақәа, детерминантқәак атехнологиа, аха сара еснагь агәра игон алшара аҿасуеит, ҳара адунеи ҳаԥсахыр ауп. Иааизакны иуҳәозар, уи акәын Атехнологиа ҳара иаԥҵоуп VXtreme аҟны, уи стриминг ҟаиҵеит Авидео интернет аҟны аминстрим. Убри аҟнытә сара иҳәеит: "Иҟалоит, Аҽыхьчара ахырԥоит, нас Аӡәгьы иасҳәом избанзар Сҭаацәа ирасҳәар, урҭ аҭак ҟарҵон: Уӡырҩы, ухы уҭҟьеит. нхара ииасит. Раԥхьа уара Аспирантура аанужьуеит астартап азы, ианба Астартапқәа ыҟамызт еицырдыруа, уажәы, Ианыхиоу ашьҭахь Хԥа-ԥшьба шықәса зхыҵуа Аусура аԥшаара адиплом, иаԥыхтәуп аԥышәара, серьезно?". САРА иҟаимҵеит. Уи нагӡахеит. Аӡбара мариоуп Ахырԥара, саргьы еиҳа дымхынҳәит. Иара Даара иџьашьатәын иммигрант азы Астуденттә виза — ус еиԥш иҟоу ашәарҭара ақәыргыларазы.
-
-Аха сара агәра згоит: ус акәымзар Ашәарҭара, иҟалом аҳамҭақәа; насгьы Иҟауҵарц уҭахума Ак ду, иаҳҭахуп Баша уԥан, умԥан ашьҭанеира Зегь рыла ирыдыркыло абжьагара, избанзар уи уназгоит абжьаратәра. Сара стәы Ароль атехникатә ҟазшьа аман анапхгаҩы. Ус анакәха, сара Сгәы иаанагоит аҟәыӷареи Аԥышәа акы иаԥсоуп. шықәса схыҵуеит, урҭ сымаӡам.
+So to be able to evaluate those investments, what are you going to do? There's no metrics, there's no market size most of the time. So we do actually a lot of work on evaluating founders. Jokingly, we say it's the founder X-ray.
 
 </details>
 
-### 泡沫破裂与资本严冬：危局中的领导力与道德契约
+我觉得我学到的最重要一件事，就是打破了关于“如何学习”的迷思：我最大的收获，是失败教给你的东西最多。潮水上涨时，连蠢人看起来都很聪明。但当潮水退去，想要生存下来，强者就会挺身而出。
 
-经历首次创业成功并获得逾亿美元并购退出后，Navin Chaddha 操盘创办的企业在互联网泡沫顶峰时期成功登陆资本市场，估值一度冲高至 60 亿美元。然而，紧随而至的网络泡沫崩塌与“9·11事件”双重黑天鹅事件，将整个行业推入了前所未有的资产缩水与流动性冰窟。
+<details><summary>Original English</summary>
 
-在资本断崖式收紧的生死关头，技术与商业模式必须让位于极端务实的生存管理。正如“泰坦尼克号”沉没时船长坚守至最后一刻的担当，在组织遭遇收缩裁员与业务归零的阵痛时，创始人必须以最高等级的诚意、透明度与体面善待离职员工，同时带领留存核心团队重构现金流与盈亏平衡点。这种在至暗时刻不弃原则的人文底色与道德担当，不仅构成了穿越宏观下行周期的诺亚方舟，更沉淀为数十年难以动摇的合伙人声誉与商业资本。
-
-<details>
-<summary>Original English Source</summary>
-
-Иҟан, иҟазароуп Абылра акәзар маҷк иуоуеит Ахадара 100-150 миллион доллар 97-м аахәаразы, уи ахәмарра аԥҟарақәа аԥсахуеит. Сара аҭира иҭахымызт, аха ҳара ҳҟынтә қьырала Анаԥхгаҩы хада ус иҳәеит: "Уара иурҳауеит абриаҟара аԥара, шаҟа сызмырҳауаз." Иара 50 шықәса ихыҵуан, иара шықәса инареиҳаны аус иуан ашықәсқәа. Игәашәҭ иара. Уара уҟалоит Астартапқәа раԥҵара Зныкымкәа-ҩынтәымкәа, убас иҵегьы Иҟалеит.
-
-Ҳара ажәлар ирылаҵәеит зегь реиҳа ицәгьоу аамҭа. Актәи Иааизакны иуҳәозар, ус сҳәоит дот-ком аамҭазы Астартапқәа ҭиит астартапқәа, убри ауп Иаҳҳәар ҳалшоит, стимулируемый хашәалахәы. Аханы -ҩбатәи, зегьы ишәарҳәеит, иахьа еиԥш: "Иарбанзаалак азы еизҳала ахә." Ишыҟоугьы иухыухуа, Аџьармыкьа ахаангьы еиҵахоит. ИАРА УБАС Нас, ианыҟала dotcom ақәхра, зегьы аџьармыкьа аҽаԥсахит. ИАРА УБАС Иумазҭгьы Ахарџь рацәа аинфраструктура, шәара ишәзыҟаҵом Уара иулшоит амҩа аԥсахра. Ус анакәха, сара Сара сыблала избеит. ашьаҭаркҩы иаҳасабала амҩа атехникатә напхгаҩы, Еиҭа, мап Аинралра адиректор, ҳара 2 ҳшыҟоу еиԥш Акомпаниа иаанагеит ашықәсқәа акциатә биржахь. Лара ахәшьара лыҭан миллиард, иазҳаит миллиард рҟынӡа, насгьы мзы рышьҭахь иҟан Маҷк рыла иҭиит Шә-миллионк долларқәа, анаҩс Аџьармыкьа зегьы еилабааит.
-
-Аха саргьы Сара уи зынӡаскгьы схаҿы исзаагомызт ҩ-хҭыск ҟалоит "аҟәараӷ еиқәа": аилаҳара dot-com аԥырԥырқәеи, аҩбатәи, сентиабр 11. Ус анакәха, иҟоуп ус еиԥшым акы ауаҩы ихьыԥшуп. Убри аҟнытә сара сгәанала зегьы Еснагь ишазԥхьагәаҭаз еиԥш имҩаԥысӡом. уара угәы иҭоукуеит. Иара иҟан раԥхьатәи сқәымҿиара аԥсҭазаара, насгьы уи иаҳнарҵоит зегь реиҳа, насгьы Рево еиқәыршәоуп SaaS- аинфраструктура Ари атермин 2000-2001 рзы ицәырҵит Иреиҳау азы адунеи аҿы иҟоу акомпаниақәа. ИАРА УБАС Арецессия аналага, сара Агәра агара иҭахын Ҳара ҳԥара закәызеи Ҳаушьҭуеит Аиура аҩаӡараҿы мамзаргьы аиҟарара аԥаратә еизыҟазаашьа.
-
-Уи абри аҟаҵаразы, руак Схеилак алахәылацәа Иазҵааит адиректорцәа Сара: "Ҳаи, иубама акино "Титаник"?" САРА аҭак ҟаиҵеит: "Сҩыза, иҟалазеи Иарбан фильму ари? Сыԥшуеит. Болливуд заҵәык акино." Саргьы сцеит абара азы. ИАРА УБАС Ихадоу аҵатәхәы иаҳҵеит: ишԥа Анаԥхгаҩы хада, уара уоуп аҭакԥхықәра зду Уи раԥхьа ауаа рхы иақәиҭтәра, Амашәыр аныҟалалак, урҭ уажәнатә иҟан ахьчара. Нас уара иумоуп Аҵыхәтәаны игылоу иакәхарц аӷба ааннажьуеит, уи аӡааҟәрылара. Ус анакәха, абри ауп Иҳаманы иҟаҳҵеит аамҭа: ҳара иаҳҭахын Ауаа рыхәшәтәра Аиаша, ирышәҭ Аԥсшьарамш бзиа шәымазааит ацхыраара ҟарҵарц азы изычҳауан, Акомпаниа адгылара Иҭганы иаага аиҟарара. Ҳара ҳаҭырла ихы мҩаԥигон, иаԥсоу, насгьы аӡәырҩы Сара исыцу аус ауеит, —зегьы рзы, Сара изгоит, ауаа баша Исышьҭоуп. Сара стәы Аизыҟазаашьа 20 шықәса ҵуеит, 25 шықәса, насгьы ауаа аурышьҭит, насгьы Рҭыԥқәа Ирмаҷуп, ҳара Аизыҟазаашьақәа еиқәырханы иҟан. Ҳара макьана даара, даара аркра. Икьакьоу ус еиԥш адырраҭара Ажәабжь, аха агәра згоит радикалтә гәыкала: ауаа бзиа иубоит, Ҳаҭыр рықәҵала Урыхылаԥшла. Аха ашықәс азы Акризистә моментқәа уара Иугароуп Ииашоу аус Аӡбара абри ауп анапхгаҩцәцәа иҟарҵоит, насгьы Убри азоуп ҳара ашәара.
-
-Сара еснагь агәра ргон зегь реиҳа ихадоу — абарҭ ауаа роуп. Еиҳараӡак Аинвесторцәа ргәы иаанагоит ROI иазкны, зегьы рзы абжьааԥны иаанагоит "ахынҳәра инвестициақәа".
+I think the big thing I learned is the myth about how you learn, and my most important learning is you learn the most from failures. In a rising tide, even fools look smart. But when the tide goes down to survive, the tough get going.
 
 </details>
 
-### 超越资本的“合伙人同盟”：长线信念与知识反哺
+所以这些创始人需要具备成长型思维，需要把优秀的人聚集在自己身边，因为创业是一项团队运动；还要有长远眼光，因为创业是一场马拉松，而不是短跑。如果他们具备这些特质，你就可以说：“好，我来支持你，我做你的夏尔巴向导，做你的安全网，做你的GPS系统，我们出发吧。”但这关乎价值观的契合。价值观是不会改变的。
 
-当投资人与创业者结为同盟时，最宝贵的并非冷冰冰的资金账目，而是作为指引方向的“北极星”与共同进退的信念体系。在瞬息万变的科技浪潮中，追逐短期风口与市场躁动的投机心态（FOMO: 错失恐惧症驱动的盲目跟风）往往导致团队在战术上左支右绌，失去对核心战略的定力。
+<details><summary>Original English</summary>
 
-正如学术界教授通过科研团队的协同探索以启发下一代学者，深耕一线的投资人本质上是在构建一个汇聚企业家与创业团队的“集体智慧”平台。将跨越周期的组织洞察、危机处置经验与产业预判通过持续的内容输出和密集辅导反哺给生态网络，才能构建起超越单次项目盈亏的共生型长效价值体系。
+So these founders need to have a growth mindset, need to surround them with excellence because company building is a team sport, and take a long-term view, which is that company building is a marathon, it's not a sprint. And if they have those characteristics, you say, okay, I'm here to support you, I'll be your sherpa, I'll be your safety net, I'll be your GPS system, let's go. But it's values alignment. They don't change.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-Аҩадатәи аеҵәа, сара схатәы Астратегиеи агәрахаҵареи лара лтәы. Уара агәра угозар Ари ҟалоит аџьашьахәқәа. Уи ҟалашьа амам. Еснагь зҽызыԥсахуа. Убри азоуп сызлахәмаруа Сара исҳәоит ФОМО ауасақәа рзы ауп. Уцозар Аԥхьагылаҩ иаҳасабала Егьырҭ рыцхраара анапхгаҩцәа, ирымоуп Агәрахаҵара, агәрагара иҟашәҵо. Уара ԥсахрақәак ҟауҵар улшоит, аха егьырҭ рықәҭыхра ҟашәымҵан. Уҟалаӡом Адуӡӡа, аҿыԥшра егьырҭ. Ааи, даҽакы аҿы Аԥсҭазаара сахьымӡазҭгьы ақәҿиара еиԥш Анаплакҩы мамзаргьы Авенчуртә капиталист, сара Профессорс дҟалон, избанзар, зегь раԥхьа иргыланы, уара Уара ухала иуҵоит. Аҩбатәи, егьырҭ шәрыцхраауеит.
+### 放弃博士答辩去创业
 
-Насгьы сгәы иаанагоит Авенчуртә капиталист, сара Убри ауп саргьы иҟасҵо. аиаша? Сара срыцхраауеит. анаплакҩцәа, урҭ рысҭоит абжьагара, ирацәаны изҩуеит, Сара сцәажәоит. Ари иазкуп ауаажәларра рырхынҳәра. Убри аҟнытә иҟасҵоит. Ада ашәҟәқәа рыҩра, ишԥа еиԥшу Апрофессорцәа аус рыцыруеит Акомандақәа иреиҳаны анаукатә статиақәа, сара Сара аҵакы скьыԥхьуеит LinkedIn ҩынтә-хынтә амчыбжь, ҳусеицура акоманда, анаплакҩцәеи инвесторцәа, избан акәзар зегь акоуп — абри Аколлективтә ҟәыӷара. Убри аҟнытә, сара абри ҟасҵоит даҽакала, формат ҿыц, еиԥшымкәа ауниверситет. Убри аҟнытә иҟасҵоит. Макьаназы Сара исгәаԥхо ҟасҵоит. Исгәаԥхоит.
+当时有个很有意思的时刻，我已经安排好了博士论文口头答辩，而且之前做了大量工作，发表了35篇研究论文。我们做出了一些具有定义性的技术，但我始终相信，当机会来敲门时，就有机会去改变世界。本质上，我们创造的技术必须做到极致，正是它推动了互联网视频流媒体走向主流。
+
+<details><summary>Original English</summary>
+
+So it was an interesting moment when I had my PhD oral set up to defend my PhD, and I had done a lot of work, like I had 35 research papers. There was some defining technology, but I always believed when opportunity knocks, there was an opportunity to change the world. To essentially, the technology we had created had be extreme, which enabled video streaming over the internet for it to go mainstream.
+
+</details>
+
+于是我说：“好吧，把博士答辩往后推一推，也别告诉任何人。”因为如果我给父母打电话，他们肯定会说：“天哪，你疯了。先是为了创业从博士项目退学——而且那时候创业还不流行——现在三四年的心血马上就要拿到博士学位了，你却把答辩给取消了？”所以我没打。这是我深思熟虑后的决定：先推迟一下吧。结果我再也没回去过。
+
+<details><summary>Original English</summary>
+
+So I said, okay, let's push out the PhD oral and not call anyone, because if I call my parents, they would say, man, you're crazy. First, you drop out of a PhD program to go do a company, a startup when startups weren't popular, and now when you're ready for the last three to four years of work to get a PhD, you cancel your exam, right? So I didn't. It was a conscious decision that, hey, just postpone it, and then I never went back.
+
+</details>
+
+对于一个拿着学生签证的移民来说，冒这样的风险非常罕见。但我的信念是，不冒险就没有回报；如果你渴望做成一番大事业，你就必须纵身一跃，不要循规蹈矩，因为常规思路只会导向平庸。
+
+<details><summary>Original English</summary>
+
+So it was like very atypical for an immigrant who's on a student visa to essentially take this risk. But my belief is, if you don't take risk, there's no reward, and if you have the desire to go do something big, you have to just jump and not follow conventional wisdom, because that leads to mediocrity.
+
+</details>
+
+我的角色是CTO，所以我认为智慧和经验还是很有分量的。25岁时我什么都不懂，你总得吃点亏才能学到东西。1997年，在融资很少的情况下，能以1亿到1.5亿美元被收购，简直是改变人生的大事。我当时不想卖，但我们聘请的CEO说：“你会赚到我这辈子都没赚到的钱。”他当时五十多岁，在行业里待了40多年，他说：“就卖了吧，以后你还会一次又一次地创业。”后来的事情果真如此。
+
+<details><summary>Original English</summary>
+
+My role was the CTO, so I think wisdom and experience counts for something. I had none when I was 25 years old, and you have to burn your hands if you get with very little capital raised, hundred, hundred fifty million dollars in '97 for an acquisition is game-changing. I didn't want to sell, but the CEO whom we hired said, you're going to make so much money I haven't made. He was in the mid-fifties, over 40 years, just go do this. You'll be doing startups again and again and again, and that's what happened.
+
+</details>
+
+我们在最糟糕的时机上市了。首先，在互联网泡沫时期，初创公司把产品卖给初创公司，营收就是这么被推高的。其次，每个人都像今天一样告诉你：不计一切代价增长，别管烧了多少钱，市场永远不会放缓。后来互联网泡沫破裂，整个市场彻底变了。如果你在基础设施上投入了太多资金，根本来不及调整方向。我作为创始人兼CTO——同样不是CEO——亲身经历了这一切：两年内我们把公司推上市，发行价10亿美元，一路涨到30亿美元，九个月后却以几亿美元的价格被卖掉，随后整个市场灰飞烟灭。
+
+<details><summary>Original English</summary>
+
+We went public in the worst time. So first and foremost, I would say during the dot-com era, startups were selling to startups, and that's what was driving the revenue, if you will. Second, everybody told you like they're telling you today, grow at all costs, without looking at what you are burning, and the market will never slow down. And then when the dot-com crash happened, the whole market changed, and if you had a lot of infrastructure spent, you couldn't just course correct. So I saw the journey firsthand as the founder CTO, again not being a CEO, of in two years, actually we took the company public. It priced at a billion, went up to three billion, and then was sold for a couple of hundred million dollars nine months later, and then the whole market evaporated.
+
+</details>
+
+但我万万没想到会遇到两场黑天鹅事件：先是互联网泡沫破裂，接着是9·11事件。有些事情是人力无法左右的。所以我认为事情并不总会按计划发展。那是我人生中的第一次失败，但它教会了我最多。
+
+<details><summary>Original English</summary>
+
+But little did I know there'll be two black swan events: the crashing of the dot-com bubble, and secondly, 9/11. So there are things beyond a human being. So I think things always don't go the way you plan it. It was my first failure in life, and it teaches you the most.
+
+</details>
+
+在2000年到2001年，SaaS这个词还没出现之前，Rivio就已经在为全球最大的公司提供SaaS基础设施了。随着经济下行开始，我必须确保手头的资金能支撑我们走到被收购或现金流盈亏平衡。为此，我的一位董事会成员问我：“你看过电影《泰坦尼克号》吗？”我说：“那是什么电影？我只看宝莱坞电影。”后来我真的去看了，我得到的最大的启发是：作为CEO，你的责任是先让一部分人离开，这样当崩盘真正来临时，公司已经安全了；而你必须是最后一个离开沉船的人。
+
+<details><summary>Original English</summary>
+
+And Rivio was providing SaaS infrastructure before SaaS was a term in 2000-2001 to the biggest companies in the world. And as the downturn started happening, I wanted to make sure the money we have is the money which takes us to either an acquisition or cash flow breakeven. In order to do that, one of my board members told me like, hey, have you seen the movie Titanic? I said like, man, what movie is that? I only watch Bollywood movies, and I did go watch it, and the big learning I had is as a CEO, your responsibility is to first let people go so that when the crash happens, we're already safe, and you have to be the last one to get out of a sinking ship.
+
+</details>
+
+所以我们在资金还充裕的时候就开始这么做了。我们想公平地对待员工，给他们丰厚的遣散费，这样他们能渡过难关，公司也能维持下去并实现现金流盈亏平衡。整个过程充满了尊重和尊严。那些和我共事过的人，后来无论我做什么，都会追随我。我的很多关系能维持20年、25年，即便是那些被裁掉的人，只是他们的岗位被取消了，但我们的关系依然还在，至今仍然非常非常亲近。去传达这样的消息确实很难，但我相信“彻底坦诚”：你关爱他们、尊重他们、真心在意他们，但在危机时刻，你必须做出正确的商业决定。这就是领导者该做的事，也是我们拿薪水的原因。
+
+<details><summary>Original English</summary>
+
+So that's what we were doing when we had the runway. We wanted to treat people fairly, we wanted to give them good severance so that they can last and sustain the company and get it to cash flow breakeven, and it was handled with respect, it was handled with dignity, and some of the people who worked with me, always anything I touch, people just follow me. My relationships last for 20 years, 25 years, and the people who were let go, their roles were eliminated, and the relationships still stay. We are like still very, very close. It's tough when you have to go deliver that message, but I believe in radical candor where you love people, you respect them, you care deeply, but at moments of crisis, you have to make the right business decisions, and that's what leaders do, and that's what we get paid for.
+
+</details>
+
+### 以人为本的投资理念
+
+我始终认为，一切归根结底都是关于人的。大多数投资者谈到ROI，想到的可能都是投资回报率（return on investment）。我觉得这种想法太短视了。我认为ROI指的是创始人与投资者的责任，即助力个人的崛起（rise of the individual）。你如何帮助一个人达到他们人生中可能从未梦想过的高度？这就是我的热情所在，是我的信念，也是定义我的东西。
+
+<details><summary>Original English</summary>
+
+I think my belief always has been it's all about people. Most investors think about ROI, which probably for everybody means return on investment. I think that's very short-term thinking. I believe ROI is about founders' responsibility and investors' responsibility for rise of the individual. How do you help individuals reach certain levels in life that they might have never dreamt of? So that's what my passion, my belief is, and that's what defines me.
+
+</details>
+
+Rehan Jalil就是个很好的例子。我在2006到2007年通过别人介绍认识了他。他当时是一名想创业的工程师，我们一拍即合。他三十多岁快四十了，我三十多岁，我们很投缘，于是决定一起干。
+
+<details><summary>Original English</summary>
+
+So Rehan Jalil is a good example. I met him in 2006-2007 through an intro. He was an engineer trying to build a company, and we clicked. He was in late 30s, I was in mid 30s, and we clicked, and we said, okay, let's get in business.
+
+</details>
+
+当他创办第二家公司时，他已经是位成功的企业家了，所有人都抢着想投他。但他甚至没和其他人聊。我们为他创造的体验，加上当时其他所有顶级机构，他根本没再回头找过他们。
+
+<details><summary>Original English</summary>
+
+When he started the second company, he's a successful entrepreneur. Everybody should be funding him. He didn't even talk to anyone else. The experience we created for him, and there were all other top-tier firms. He never went back to them.
+
+</details>
+
+后来那家公司Elastica也成功了，他开始了第三次创业。我看重的不是点子，因为点子来来去去；我看重的是他学到了什么，以及这一次他有多么渴望打造一家更大的公司。这一次他创办的公司，规模比之前大了六倍。所以关键就是那种渴望、学习能力、梦想是什么，以及这次他会做出哪些不同的改变。
+
+<details><summary>Original English</summary>
+
+Then that company succeeded Elastica, and he was doing a company the third time. What I was just seeing is not the idea, because ideas can come and go, is what has he learned and what hunger he has to create a bigger company this time, and this time the company he created is six times bigger than what he had done before. So it's that hunger, learning ability, and what is the dream, and what would he do differently this time?
+
+</details>
+
+首先，想要学习，你必须相信自己还没有学完所有东西。你需要保持敏捷，这样才不会最终变成恐龙。最重要的是要有成长型思维。其次，你要学会倾听。大多数人只会说，不会听。
+
+<details><summary>Original English</summary>
+
+So I think first and foremost to learn, you need to have the belief you haven't learned everything. You need to be nimble so that you don't end up becoming a dinosaur. First and foremost, you need to have a growth mindset. Second, you need to listen. Most people talk, they don't listen.
+
+</details>
+
+作为VC，你必须倾听创始人、倾听客户、倾听整个生态系统的声音，然后回到模式识别上，去思考：“啊，我现在收到了这些信号，以前在另一个领域出现类似信号时，发生了这样的事。”然后思考如何把那个领域的经验转化过来——作为工程师，做一些数学上的转换——应用到当前这件事上。要持续保持创始人模式，不断折腾、向人请教、关注社交媒体、阅读博客，持续改进。但归根结底，你可以像我刚才说的那样大量吸收信息。
+
+<details><summary>Original English</summary>
+
+You have to listen to founders as a VC, you have to listen to customers, you have to listen to ecosystem, and then go back to pattern recognition and say, ah, I'm getting all these signals when the equivalent signals were happening in some other domain. This is what happened. So how do I take that, translate the learnings from that space, do some transformations in math, being an engineer, and apply it to this thing, and continuously be in founder mode, tinkering, listen from people, follow social media, read blogs, continuously keep improving, but at the end, you can consume as much as I mentioned earlier.
+
+</details>
+
+读书能学到很多东西，但你必须去实践，快速实践，快速迭代，变得更好。而你学得最多的还是来自失败，因为如果你失败得不够多，说明你不够努力。那样你只是在够屋顶，而不是够月亮。我相信人应该以月亮为目标。
+
+<details><summary>Original English</summary>
+
+You can learn so much from reading. You have to practice, practice fast, iterate fast, get better, and then the most you will learn is from failure, because if you're not failing enough, you're not trying hard enough. Then you're shooting for the roof, not the moon. I believe one should shoot for the moon.
+
+</details>
+
+我想说我一直都明白人的价值。但我以前没有意识到，打造一家成功的公司需要这么长的时间。所以我现在常说，没有一夜暴富的成功。无论你做什么，都要花很长时间。所以要跑马拉松，而不是短跑。尤其是如果你的目标是不断进步，我甚至不知道上限在哪里。如果你以月亮为目标，你就必须越跳越高，越来越高。
+
+<details><summary>Original English</summary>
+
+I think I would say I always understood the value of people. What I didn't realize is how long does it take to build a successful company, and that's what I say today, like, hey, there's no overnight success. Whatever you do, it's going to take a long time. So run a marathon, not a sprint. Especially if the aim is to continuously keep improving, I don't even know what the ceiling is, right? If you're shooting for the moon, you have to keep jumping higher, higher, higher.
+
+</details>
+
+那是一段漫长的旅程。我和Manish在2002到2003年相识。他在2004年创办了一家公司，当时走在了社交媒体和移动互联网的前面。如果那时有移动互联网，它可能会成为Pinterest。我当时没看懂，也就没投。
+
+<details><summary>Original English</summary>
+
+It was a long journey. Manish and I got to know each other in 2002-2003. He started a company in 2004, which was ahead of like social media or mobile. It would have been Pinterest or mobile if mobile was there. I didn't understand it. I didn't invest.
+
+</details>
+
+后来那家公司以小规模被收购了，但这些年我们一直保持联系。等iPhone出现时，我们在一家如今已经不存在的咖啡店吃早饭。库比蒂诺现在已经建起了高楼大厦。连Nvidia当年都是在那个地方起步的，叫Hobbies，非常有名。如今那些地方大多都已经消失了。
+
+<details><summary>Original English</summary>
+
+It was a small acquisition, but we kept in touch over the years, and when the iPhone happened, we were just catching up for breakfast at a coffee shop which doesn't exist anymore. Big tall high-rise buildings have been built in Cupertino. It's the place where even Nvidia started, Hobbies, very well-known place. Most of it has evaporated today.
+
+</details>
+
+当时我们一边聊，他一边说：“我之前做过Caboodle，帮助人们用社交的方式决定买什么。但现在社交媒体无处不在，iPhone也出来了。”他给我看了Instagram，说他有个想法：做一家女性时尚公司，移动优先、主打社交，不仅能帮你发现想买的东西，还能直接完成交易。而且他的核心理念是，不做零售商，而是做市场平台，让人们可以把衣橱里的衣服拿出来卖，成为创业者。这就是最初的那张幻灯片。十年后，从我们投资它算起，这家公司上市了，拥有数百万买家和数百万卖家。
+
+<details><summary>Original English</summary>
+
+So essentially, he and I were chatting, and he said, hey, I did Caboodle, which helped people figure out what to shop in a social way, but now social media is everywhere. iPhone has happened, and he showed me Instagram, and he says I have an idea of creating a women's fashion fashion company, mobile first, social, that will not only help you with discovery of what you want to buy, but complete the transaction. And the big idea was they're not going to be a retailer, they're going to be a marketplace, allowing people to sell from their closets and become entrepreneurs. So that was the original slide, and 10 years later, from when we funded it, it went public and had millions of buyers and millions of people as sellers.
+
+</details>
+
+能亲历那段旅程太棒了。我们是第一家帮助这家公司起步的投资机构。IPO时我们甚至一股没卖，直到后来被收购时，我们是最后一家退出的投资人。这又一次说明，创业是跑马拉松，不是短跑。这其中学到了很多，但那种满足感——在创业者自己还没决定要开公司前六个月，你就参与其中，和他们共同创造，然后一路帮助他们实现梦想、始终陪伴在他们身边——真的让人无比欣慰。
+
+<details><summary>Original English</summary>
+
+It was amazing to go through that journey. We were the first investor who helped start the company. We didn't even sell at the IPO, and we were the last investor to sell in when the acquisition happened. So again, running a marathon, not a sprint. Lots of learnings, but the satisfaction you have in starting something six months before even the entrepreneur has decided to a company, it's amazing because you're involved in the co-creation of that thing with them, and then helping them achieve their dreams, being there for them all the time is just gratifying.
+
+</details>
+
+说回我的名字。父母一直给我很大的压力。Naveen在印地语里的意思是“高尚的”。他们一直希望我能成就一番他们自己或许没能做到的伟大事业，他们满足了我马斯洛需求层次里的舒适感，给了我自信，对我说：“去改变世界吧。”这就是我走上创业之路的原因。
+
+<details><summary>Original English</summary>
+
+Let's go back to my name. There was always this pressure from the parents. Naveen means in Hindi, noble. They always had aspirations for me to go great things that they may not have been able to do, and gave me the Maslow's hierarchy of comfort, gave me the confidence and say, go on to change the world. That's what led to entrepreneurship.
+
+</details>
+
+我读本科的时候，个人电脑刚出现，有一家叫Sun Microsystems的公司，创始人是Vinod Khosla，他也是IIT的校友。这深深激励了我：如果我要追求创业，就必须离开印度，去美国，去斯坦福大学，那里的环境能帮助我创办公司。
+
+<details><summary>Original English</summary>
+
+So when I was in my undergrad, personal computers had just come out, and there was a company called Sun Microsystems, founded by Vinod Khosla, who was also an IIT alum. It really inspired me that if I have to pursue entrepreneurship, I have to leave the country, come to America, go to Stanford University, learn that environment will help me create companies.
+
+</details>
+
+当你来到一个新的国家，你不了解那里的文化，不认识那里的人，不知道未来会怎样。但最让我惊讶的是，居然有人用自己赚的钱设立了这项奖学金，专门资助移民和外国人。其次，那里的学生和Palo Alto的当地人都非常欢迎我，去机场接我，带我去他们家，让我感受到家庭般的温暖。在迎新会上，我意识到这是一片充满无限可能的土地。只要你有梦想、有渴望，就能走得很远。那里的环境如此支持人，这也造就了今天定义我的核心理念——回馈。
+
+<details><summary>Original English</summary>
+
+When you come to a new country, you don't know the culture, you don't know the people, you don't know what it's going to be. But the most surprising thing to me was somebody else had created this fellowship from the money they had made, and it used to go to immigrants and foreigners. Second, I was welcomed by the people who were students, and also folks at Palo Alto who essentially welcomed me, picked me from the airport, took to their homes, and gave me the comfort of being part of a family. And then in my orientation, I realized this is a land of endless possibilities. So you go as far as you dream and you have hunger, and the environment was so supportive, and it leads to everything that defines me today of giving back.
+
+</details>
+
+所以Mayfield非常坚信回馈的价值。我们将1%的管理费和业绩报酬用于支持当地公益，而且我们本身就在做“扶植他人创业”的生意。还有什么比建一个AI Garage更好的方式呢？我们可以面向学生，面向那些还不知道创业需要什么的人，给他们提供生活津贴和云服务额度，看看他们能做出什么。这是一个长远的布局。
+
+<details><summary>Original English</summary>
+
+So Mayfield has a strong belief of giving back. One percent of our fees and carry goes towards supporting local efforts, and we are in the business of putting people in business. What better way to create an AI garage where we could go after students, we could go after people who don't know what does it take to be an entrepreneur, give them a stipend, give them cloud credits, and see if they can do something. And it's a long-term view.
+
+</details>
+
+如果你对别人做好事，好事也会降临到你头上，并不是每件事都非得是一场金融交易。我相信投资于关系，而不是交易，要着眼长远。你不能只顾眼前利益。有些人后来发现自己并不想当创业者。归根结底，只靠做一年这样的Garage，是不会立刻有什么结果的。
+
+<details><summary>Original English</summary>
+
+If you do good things for people, great things will happen to you, and everything doesn't need to be a financial transaction. I believe in investing in relationships, not transaction, long-term view. You can't be shortchanged. Some of them realized they don't want to be entrepreneurs. At the end, nothing is going to happen with a year of doing these garages.
+
+</details>
+
+你需要有10到20年的眼光。我们在斯坦福的Mayfield Fellows项目就是这么做的。30多年来，我们每年投资12名年轻学生，他们后来都做出了很了不起的事业，无论是营利性的、非营利性的，还是帮助他人的。所以你必须有非常长远的眼光，而不是仅仅被金钱动机驱使。
+
+<details><summary>Original English</summary>
+
+You need to take a 10-20 year view. That's what we did with the Mayfield Fellows program at Stanford. We invested in 12 young students for over 30 years, and they have gone on to build great things, whether for profit, not for profit, helping others. So you have to take a very long-term view and not be driven by just financial motivation.
+
+</details>
+
+### AI是一百倍的机遇
+
+我经历过很多技术革命和行业重塑，从PC到互联网，再到移动互联网和云计算。我觉得那些都是10倍的机会，主要原因在于它们有些是前端体验的创新，有些是后端的创新，比如云计算；而移动互联网属于前端创新。
+
+<details><summary>Original English</summary>
+
+So having been through a lot of technology revolutions and reimagination from PC to internet to mobile to cloud, those I think were 10x, and the main reason was some of them were innovations on the front end, the experience, and some of them were innovations on the back end, like cloud. Mobile was on front end.
+
+</details>
+
+我之所以说AI是一个10倍乘以10倍、也就是100倍的机会，首先是因为前端第一次真正发生了变革：机器开始理解我们的语言，而不是我们去学习机器的语言。全球能写代码的开发者有3000万，但就像我们在ChatGPT上看到的，每个月有9亿人可以使用它。
+
+<details><summary>Original English</summary>
+
+AI, the reason I say it's a 10x opportunity, times 10x, a hundred x opportunity is first, for the first time, the front end is changing. Machines understand our language rather than us understanding machine language. There are 30 million developers who can code, but as we have seen with ChatGPT, 900 million people can use it on a monthly basis.
+
+</details>
+
+其次，借助GPU、加速器、高速内存和高速网络等AI算力技术，机器已经能够做人类才能做的事情，也就是认知。你可以把它当成伙伴，当成一位AI队友。我可以像跟你说话一样跟它对话。相当于另一个人以队友的形式出现在我身边，我用自然语言和它交流。这是一股10倍乘以10倍、也就是100倍的力量，它将重新定义我们工作、生活和娱乐的方式。所以我非常、非常乐观。
+
+<details><summary>Original English</summary>
+
+And second, with compute AI technologies like GPUs and accelerators, fast memories, fast network, machines are able to do things that humans do, which is cognition. So you take this is a buddy, it's a teammate AI. I can talk to it the way I'm talking to you. Another person is becoming available to me in the form of a teammate, and I converse with it in natural language. It's a 10 times 10x, 100x force, and it's going to redefine how we work, live and play. So I'm like very, very optimistic.
+
+</details>
+
+我没有任何FOMO（错失恐惧症）。原因是我们这行做的是金融服务生意，唯一衡量你的标准就是你创造了多少回报。大多数时候，你的“错过清单”看起来都会比你的投资组合更光鲜，但那又怎样呢？只要我们能把小口袋里的钱不断变大，持续做到这一点，我们就能在这个行业里立足。这就是不抱有FOMO最重要的原因。
+
+<details><summary>Original English</summary>
+
+I have no FOMO. The reason is in this business, we're in the financial services business. You get only measured by what returns you create. Your anti-portfolio most of the time will look better than your portfolio, but who cares? As long as we can take small boxes of money, make them bigger, continuously do it, we'll be in business. That's the most important thing of not having FOMO.
+
+</details>
+
+你必须有自己的信念和自己的策略。因为如果你去追随别人——无论是一家风投机构，还是一家追随另一家初创公司的初创公司——跑在你前面的人能看到悬崖，他们一拐弯就避开了，而你没有足够的时间反应，就会掉下悬崖。所以每个人必须有自己的北极星，有自己的策略，并且坚信不疑。只要你相信它，奇迹就会发生。你不能朝令夕改，所以我常开玩笑说，FOMO是羊群才有的东西。
+
+<details><summary>Original English</summary>
+
+You need to have your own belief, your own strategy, because if you chase somebody, they're ahead of you, a venture firm for example, or a startup chasing another startup, the person ahead of you sees the cliff. They go this way, you don't have enough time, you fall from the cliff. So one has to have their own north star, their own strategy, belief in it. As long as you believe in it, wonders will happen. You can't keep changing, and that's why I jokingly say FOMO is for sheep.
+
+</details>
+
+如果你想成为一名领导者，你就要去帮助其他领导者。要有信念，相信自己正在做的事。你可以调整方向，但不要抄袭别人。你不可能靠模仿别人而变得伟大。
+
+<details><summary>Original English</summary>
+
+If you're going to be a leader, you're going to help other leaders. Have conviction, have belief in what you are doing. You can change it, but don't copy others. You don't become great by copying others.
+
+</details>
+
+如果在另一个人生里，我没有作为创业者或VC取得成功，我会去当一名教授。因为第一，你自己也在不断学习；第二，你在帮助别人。我觉得作为VC，我其实正在做同样的事：我帮助创业者，给他们提建议，写很多文章，四处演讲。这都是为了回馈，所以我现在就在做这些事。
+
+<details><summary>Original English</summary>
+
+Yeah, in the other life, if I didn't succeed as an entrepreneur or as a VC, I would be a professor because A, you're learning yourself, B, you're helping others, and I feel as a VC, I'm doing that, right? I help entrepreneurs, I give them input, I write a lot, go talk. It's about giving back, so I'm doing it.
+
+</details>
+
+除了像教授那样和团队合作写研究论文或写书之外，我每周会在LinkedIn上发布两到三次内容，和我们的团队、创业者以及投资人一起协作，因为归根结底，这是集体智慧。所以我是以一种不同于大学的方式和全新的形式，在做着其中一部分事情。我依然在做自己喜欢的事。
+
+<details><summary>Original English</summary>
+
+Besides writing books, like professors work with teams to write research papers, I publish LinkedIn content two times a week, three times a week, collaborating with our team and entrepreneurs, our investors, because at the end, it's collective intelligence. So doing some portions of it in a different way, new format, different than universities. So doing it, still doing what I like doing.
 
 </details>
