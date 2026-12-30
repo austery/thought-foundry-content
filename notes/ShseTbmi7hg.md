@@ -7,125 +7,114 @@ source: https://www.youtube.com/watch?v=ShseTbmi7hg
 speaker: 睡前消息
 tags:
   - medical-tourism
-  - foreign-talent
+  - food-safety
+  - legislative-update
+  - political-accountability
   - public-funding
-  - food-safety-standards
-  - cybercrime-prevention
-  - internet-infrastructure
-  - generative-ai
-title: 中国医疗新趋势、监管动态与数字经济发展报告
-summary: 本期节目涵盖了中国医疗旅游的兴起与现实、外籍专家补贴争议、演唱会公共资金使用讨论、预制菜国家标准制定、多位军工领域高管被免职、网络犯罪防治新规、警察法修订、以及中国互联网基础设施与生成式AI应用的最新统计数据和中小企业发展概况。
+title: 参考信息563期：来华就医、财政补贴争议、预制菜国标与人大罢免等议题
+summary: 本期涵盖外国人来华就医规模争议、印度飞饼师傅获专家认定及演唱会补贴争议、预制菜国标征求意见以规范行业、人大常委会罢免三名军工高管，以及《网络犯罪防治法》和《警察法》修订动向。
 insight: ''
 draft: true
 series: ''
-category: tech-trends
-area: tech-engineering
+category: politics-society
+area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - 周新民
+  - 罗琦
+  - 刘仓礼
+companies_orgs:
+  - 北京协和医院
+  - 盛诺一家
+  - 中国航空工业集团
+  - 中国核工业集团
+  - 中国工程物理研究院
+  - 公安部
 products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  writer: 6200b936573e
+  extractor: aa3af7c424d9
 ---
-### 中国医疗服务吸引力与现实
+大家好，小戴我回来了，欢迎来到第五百六十三期参考信息。
 
-近期，一名26岁的英国人因皮肤病前往中国接受治疗，并在社交媒体上引发广泛关注。他原本在国内可能需要等待数月才能获得治疗，但在中国，仅用13天就解决了问题，花费约300英镑。类似视频和帖子的频繁出现，使得外国人赴华就医成为一个热门话题。
+## 外国人来华就医
 
-新华社援引**北京协和医院国际医疗部门**主任的说法，指出与往年相比，医院国际部外国患者数量有所增加，尤其是在2024年之后。**南方医科大学国际医疗中心**负责人也透露，尽管医院外国患者总体数量相对较少，但增长迅速，主要来自俄罗斯、新加坡、美国、印度尼西亚、马来西亚和南非。
+社交媒体上近日疯传一位二十六岁的英国姑娘自述千里迢迢来中国看胃病的故事。她原本要等待几个月才能在当地治疗，而在中国只用了十三天，约三百英镑就解决了问题。类似的视频和帖子频频出现，让外国人扎堆来华就医成为了热门话题。
 
-然而，**E-gu Global**的一项调查发现，大多数来华寻求医疗的国际患者是在中国工作的人群，而专门为医疗目的来华的国际患者数量仍然非常少。E-gu Global援引一家跨境医疗旅游机构的董事长**Shame Newo**的观点，认为社交媒体上关于大量外国人涌入中国接受治疗的说法可能是一种误解。他认为这是一个增长趋势，但实际规模仍然很小，估计2025年专门为医疗目的来华的外国患者可能不到一万人。
+新华每日电讯引述北京协和医院国际医疗部主任的话说，与前几年相比，该院国际部外籍患者的数量增加，特别是二零二四年之后增加比较明显。海南医科大学二附院国际医学中心负责人也透露，该院外籍患者的整体数量虽然较少，但增长较快，主要来自俄罗斯、新加坡、美国、印尼、马来西亚、南非等国。
 
-《2024中国国际医疗服务行业发展报告》显示，中国大陆57个城市的850家医疗机构提供国际医疗服务。业内人士认为，中国的医疗服务在某些领域具有独特优势，吸引着国际患者前来就医。**国家卫生健康委员会医政医管局**的一位官员指出，中国在一些专科领域拥有丰富的临床经验，并且**质子治疗**（Proton Therapy）和**细胞治疗**（Cell Therapy）等先进治疗技术也比发达国家更便宜。此外，随着**传统中医**（Traditional Chinese Medicine）的国际认可度不断提高，针灸、推拿以及一些特色中医药受到外国患者的欢迎，他们常常利用中国的免签政策，在旅行的同时接受中医治疗。
+不过第一财经记者调查了解，在中国就医的国际患者以在华工作的为主，真正来华看病的国际患者数量人很少。财新引述跨境就医中介机构盛诺一家董事长的话说，社交媒体营造的外国人扎堆来中国看病可能只是个误解。他认为存在增长趋势，但是实际规模仍然很小，估计二零二五年专门来华就医的外国客户可能都不到一万人。
 
-中国是跨境医疗服务的主要输出国，每年有10万人出国寻求医疗服务，使其成为全球医疗消费的重要来源国。相比之下，中国的医疗旅游规模与其他国家相比仍然相对较小。国际医疗旅游市场主要有两个方向：一是发展中国家的高净值人群寻求发达国家更高的医疗标准；二是发达国家的中低收入人群寻求亚洲国家更低价格的医疗服务。
+二零二四中国国际医疗服务行业发展报告显示，中国大陆境内有五十七个城市的八百五十家医疗机构提供国际医疗服务。业内人士认为，中国医疗服务在一些领域具备独特优势，吸引了国际患者来华就医。国家卫健委医政司负责人指出，中国在一些细分专业领域的临床经验更丰富，质子治疗、靶向药物等先进治疗技术和费用也低于发达国家。此外，随着中医药在国际上获得更多认可，针灸、艾灸、推拿及一些特色中药受到外国患者的欢迎，有患者利用入境中国免签政策，旅游的同时顺便体验中医治疗。
 
-业内人士建议，中国可以专注于第二类市场。关于日益增多的外国人来华就医是否会占用国内医疗资源的问题，**E-gu China News**的一位记者了解到，这些患者通常通过国际医疗部门就诊，并且其费用支付方式（如使用特定保险或自费）不会占用基本医疗服务资源。自去年以来，多家公立医院的国际部投入运营，成为深化公立医院改革、满足多层次多元化医疗资金需求的一项创新。
+中国是跨境医疗的输出大国，每年有八十万人次出国寻求医疗服务，是全球医疗消费的主要客源国。相比之下，来华就医的规模仍较小。国际医疗旅游市场有两个主要方向，一是发展中国家的高净值人群为了更高的医疗水平到发达国家就医，二是发达国家中低收入人群到亚洲国家寻求较低价格的医疗服务。有业内人士建议，中国可以主攻第二类市场。
 
-<details>
-<summary>Original English</summary>
-hello，
-everyone。
-this is shell die，
-and i'm back。
-welcome to reference letter issue five hundred，
-sixty three，
-a story about a twenty six year old britain who travelled thousands of miles to china to treat a skin condition，
-has gone viral on social media。
-today，
-he would have had to wait several months for treatment locally，
-but in china，
-the problem was solved in just thirteen days for approximately three hundred pounds。
-similar videos and posts are frequently appearing，
-making the influx of foreigners coming to china for medical treatment of hot topic。
-shinwa news agency quoted the director of the international medical department of peking union medical college hospital，
-is saying they compared to previous years。
-number of foreign patients in the hospitals international department has increased，
-especially since twenty twenty twenty four。
-the head of the international medical center at southern medical university also revealed that although the overall number of foreign patients at the hospital is relatively small is growing rapidly，
-mainly from russia，
-singapore，
-the united states，
-indonesia，
-malaysia and south africa。
-however，
-a survey by eki global found that most international gloents seeking medical treatment in china are those already working in china。
-and the number of international patients specifically coming to china for medical treatment remains very small egui global quoted the chairman of across border medical tourism agency，
-shame newo，
-a saying that the idea of a larger number of foreigers flogking to china for medical treatment created by social media might be misunderstanding。
-he believes there's a growing trend，
-but the actual scale is still very small estimaing that the number of foreign client specifically coming to china for medical treatment in twenty twenty five，
-maybe less than ten thousand。
-the twenty twenty four china international medical services industry development report shows that eight hundred fifty medical institutions in fifty seven cities in mainland china provide international medical services industry insiders beliethat china's medical services have unique advantages in some areas，
-attracting international al treatments to seek medical treatment in china。
-a fuu za ran from the national health commissions medical administration。
-reppartment point out that china has richard clinical experience in some specialized fids ds and vvaned treatment technologies，
-such as port on therapy and salth therapy are also cheaper than developed countries。
-furthermore，
-with the increasing international regnition of traditional chinese medicine，
-accupunture ture massage and some characteristic chinese medicines welcomed by foreign patients who often take advantage chchine's vissaffree entry policices to to jor TCM treatment，
-while traveling。
-china is a major exporter of rorosporder medical services with a hundred thousand people travelling abroad each year seeking medical services，
-chking it a major source country for global medical consumption。
-in contrast，
-this can a medical tourism in china is relatively small compared to other countries。
-the international medical tourism market has two main directions。
-one is high value individuals from developing countries seeking higher medical standards in develop countries。
-the other is middle in low income individuals from the veloped countries，
-seeking lower price medical services in asian countries。
-industry insider suggest that china can focus on the second type of market will the increasing number of foreigers seeking medical treatment in china occupy domestic medical resources。
-a reporter from yi KII，
-china news leararned，
-the e ddle le reimbursement annotaations foreigntend to treatment，
-ment the interdical trepartment domestic spitals and will not occupy basic medical service resources。
-since last year，
-the international departments of several public hospitals have been put into operation，
-becoming an innovation in deepening the reform of public hospitals，
-and meeting the multii level and diversified medical funds。
-</details>
+越来越多外国人来华看病，是否会挤占国内的医疗资源？一财记者了解到，受语言和报销方面的限制，外国人会到国内医院的国际部看病，并不会挤占基本医疗服务资源。去年以来，多家公立医院的国际部投入使用，成为深化公立医院改革、满足多层次多样化就医需求的创新试验田。
 
-### 外籍专家补贴与人才引进政策
+## 印度飞饼师傅与演唱会奖励
 
-近期，关于**舒阳（Shuyang）**市向两名印度和非洲籍的硕士颁发专家补贴的事件引发关注。每位专家收到了一千元人民币的慰问金。针对公众的疑问，**舒阳市科学技术局**回应称，他们确实发放了相关资金，但外国专家的认证以及资金来源均由市科技局处理，他们仅是执行方，具体政策尚未公布。
+在湖南邵阳，两名印度籍飞饼师傅被科技局认定为外籍专家，每人获得一千元的慰问费。针对公众疑问，邵东市科工局回应，确有发放相关费用，但外籍专家认定和钱款来源都是邵阳市科技局，我们只是经办单位，邵阳科技局暂时没有公布具体政策。
 
-此事件可能与舒阳市优化创新创业环境、吸引海外人才的政策有关。去年，该市出台了八项措施，旨在改善外国人的创新创业环境，吸引更多外国人前来发展，并推出各类引进人才的措施。从相关新闻报道中可以看出，这两位印度和非洲籍硕士被归类为**科技部（Ministry of Science and Technology）**文件中的“A类人才”。A类人才指的是符合在华工作相关要求及岗位需求，对中国经济社会发展所需的外国专业人才。
+事件或许与湖南优化外籍人士创新创业环境、引进海外人才与智力的政策相关。去年湖南推出外籍人士来湘创新创业环境八大举措，吸引更多外籍人士来湘发展，出台了各种便利化措施。从海报新闻视频中的表格可以看出，两名印度飞饼师傅被认定为B类人才。根据科技部文件，B类人才是符合外国人来华工作指导目录和岗位需求，属于中国经济社会事业发展急需的外国专业人才。而邵阳正在申创世界美食之都，或许是给印度飞饼师傅政策倾斜的原因之一。此外，一千元不是科研资助，而是属于春节重大节日外国专家慰问专项资金。
 
-舒阳市正致力于成为世界级的食品之都，这或许是给予这两位外国硕士优惠政策的原因之一。此外，这1000元并非研究经费，而是为外国专家在春节等重大节日期间提供的慰问专项资金。这一事件也不禁让人联想到此前发生的**山东大学**奖学金事件。对于管理者而言，或许只要程序合规，资金的接收者是谁并不重要。
+很难不让人想起山东大学当年的学办事件。上有所好，下必甚焉。或许对于管理者来说，发给谁都是发，只要程序合规就行。
 
-<details>
-<summary>Original English</summary>
-the shyygg，
-who non two indian in african masters were recognize this foreign experts by the science ununchnology bureu，
-each receiving a one thousand u unconsolation fee in response to public questions。
-the shuyang municipal science and technology bureauresponded that while they did distribute the relevant funds，
-the foreign experts certification in the source of the funds from from the shyyang municipal science and technology bureu，
-they were merely the handling and a shyyg science。
-and technology bureauhas not yet announce specific policy。
-this incident may be related to huononce policy of optimizing innovvation and entrepreneururship environment，
-fofoigners and attracting overseas talents and intelligence last year，
-who not launched eight measures to improve the innovation and entrepreneurr ship environment for foreigners，
-attracting more foreigers to developin the province and introducing various speciitation measures，
-as can be seen from the table in the habile news dodeo。
-the two indian and african masters were classified as classie talents according the minminstry of science and technology documents。
-classy talents are foreign professional talents who meet the requirements of the cdologership guidance for worners working in china and job requirements and are needed for china's conomomic social development。
-shi yung is currently striving to become a world class food capital，
-which may be one
+在海南，当地打算给张学友演唱会、陈奕迅演唱会分别奖励五十万和一百万，引发强烈争议。支持者认为，演唱会能够吸引大量外地游客，带动当地交通、住宿、餐饮发展，补贴更像是杠杆投资，并且奖励的受众是演唱会主办方，而非歌手个人。反对声音同样尖锐，网民质疑，财政资金应当优先用于民生领域，将公共资金投入商业演唱会是否经过充分的研究论证？
+
+近年来，演唱会成为各地推动文旅消费升级的重要动力，多省市出台了扶持政策，补贴形式多样，既有对演出举办方的直接资金奖励，也有对场地租赁、宣传推广等环节的费用补贴。部分地区还会结合演出规模、票房收入、外地观众占比等因素，设置阶梯式奖励标准。
+
+江苏交汇点新闻评论，核心问题或许在于公众对财政资金使用的公平性与必要性的关注。花钱的一分没省，赚钱的盆满钵满，给不缺钱的主办方发奖励，难免会有一种劫贫济富的错觉。尤其是当教育、医疗、养老等民生领域仍存在进步空间，部分群体生活压力尚未完全缓解时，将上百万公共资金投向商业演唱会，难免会让公众产生资源错配的感受。
+
+## 预制菜国标
+
+千呼万唤，制定预制菜国标终于按下了加速键。国务院食安办等部门昨天就食品安全国家标准预制菜、预制菜术语和分类以及推广餐饮环节自主明示的公告征求意见，也算是罗永浩大战西贝的正面影响吧。
+
+一直以来，预制菜概念模糊，导致争议不断。二零二四年市场监管总局等六部门给过一个定义，但定义范畴比较复杂，要求不添加防腐剂。那么半成品菜如果添加了防腐剂，就不算预制菜了吗？这与消费者的习惯认知有较大的差距。而包括西贝在内的许多商家就坚持强调，半成品或成品菜肴不属于预制菜，也是在挑战公众认知。
+
+这次的预制菜国标从术语定义上和上次差不多。预制菜是以一种或多种食用农产品及其制品为原料，使用或不使用调味料等辅料，不添加防腐剂，经工业化预加工制成，配以或不配以调味料包，加热或熟制后方可食用的预包装菜肴产品。但排除范围除了主食类食品，还增加了净菜、即食食品和中央厨房制作的菜肴，这四类都不算预制菜，缩小了模糊地带。
+
+对于公众关心的安全和营养问题，标准细化了规定，一方面禁止使用防腐剂，并严格限制其他食品添加剂使用，强调非必要不添加。另一方面，设定预制菜保质期上限为十二个月。针对公众普遍反映的高油高盐没有营养问题，标准鼓励采用先进加工技术以减少营养流失，控制油盐糖的添加量，将减油、减盐、减糖理念融入生产规范，推动行业向更健康的方向转型。鼓励采用气调保鲜、冰温保鲜等有利于保鲜的技术，以及非热加工、包埋运载等营养与风味稳态化技术，减少营养损失，提升口感、风味和质地等品质和口味复原度。
+
+在保障消费者知情权方面，要求预制菜必须明确标示食用方式，是加热后食用还是需熟制后食用，确保消费者一目了然。在餐饮环节，采取鼓励明示而非统一强制标准的做法，尊重了消费者的知情与选择权，也兼顾了餐饮行业现状和国际惯例。
+
+总之，预制菜是食品工业化发展的必然产物，契合了当下快节奏的生活方式，发展趋势不可逆转。但产业要在发展与公众要求的安全、营养、健康以及保障知情权之间取得平衡。
+
+## 人大常委会会议与三人被罢免
+
+关注一次特别的人大常委会会议，二月四日十四届全国人大常委会第二十次会议举行，会期仅一天，议程是审议个别代表资格的报告。周新民、罗琦、刘仓礼三人被罢免人大代表，罗琦和刘仓礼的常委会委员职务相应撤销。三人都是军工大咖，周新民曾任中国航空工业集团董事长，二零二五年卸任。罗琦是工程院院士，曾任中国核工业集团总工程师、科技委主任。刘仓礼是中科院院士，曾任核武器研制生产单位中国工程物理研究院院长，二零二四年卸任。
+
+周新民五十六岁，江西抚州临川人，西工大本科，华中科大硕士，曾在隶属中航工业的直升机科研生产基地昌飞工作近二十年，当到董事长。二零一八年转任中国商飞副总经理，二零二三年升任总经理并晋升副部。二零二四年三月接替谭瑞松出任中航工业董事长，五个月后谭瑞松落马，周新民最后一次公开亮相是二零二五年一月二十日出席中航工业党组巡视整改工作领导小组专题会议。七月，时任兵工集团董事长陈福波来接替了他。近年来，多名副部级军工企业一把手被罢免人大代表或撤销政协委员，包括航天科技集团徐达哲、吴艳生、兵工集团刘石泉、航空发动机集团曹建国、电子信息产业集团曾毅等。
+
+罗琦五十八岁，四川自贡富顺县人，西工大本科，西安交大硕士，曾在隶属中核集团的中国核动力研究设计院工作多年，二零零九年当上院长。核动力院是中国唯一集核反应堆研究、设计、试验、运行和小批量生产为一体的大型综合性科研基地。二零二二年起，罗琦出任中核集团总工程师、科技委主任。二零二三年，中核集团有三人当选全国人大代表，除了罗琦，还有时任集团副总工程师、中核四零四董事长刘世鹏已被罢免。罗琦曾主持完成中国新一代核动力研发平台研制，带领团队完成中国自主三代核电反应堆的研发和玲龙一号攻关。二零一九年当选工程院院士，目前工程院院士名单中已删除他的名字和简历。此外，一月十九日卸任中核集团总经理两年的顾军落马。
+
+刘仓礼六十四岁，陕西宝鸡岐山县人，一九八二年毕业于国防科大，一九九三年获中科大硕士，一九九九年获加州理工博士。他是实验物理学家，主要从事爆轰、冲击波物理研究和装备研发工作。二零二一年当选中科院院士。二零一五年九月，时任中物院科技委主任的刘仓礼升任院长，晋升副部级。二零二四年六月免职。
+
+第十四届全国人大代表原本共有两千九百七十七人，目前已补选十三人，罢免七十八人，辞职十人，去世五人，总数减至两千八百九十七人。
+
+## 立法动向
+
+关注一组立法动向，公安部起草了《网络犯罪防治法》征求意见稿，正在公开征求意见，将网络犯罪的防治对象扩展到基础资源、技术工具、账号、支付链路及平台运行等关键环节。任何个人组织不得干扰破坏实名制。起草说明称，这能有效遏制网络犯罪物料供应黑灰产，并称仅靠个案打击、事后惩处不足以遏制高发频发的网络犯罪蔓延势头，必须打防结合，防范为先，关口前移，强化行政监管。
+
+当前网络犯罪中最受关注的是电诈及其关联犯罪。去年公安机关共侦破二十五点八万起，拦截诈骗电话三十六亿次，短信三十三亿条，紧急止付涉诈资金两千一百七十点七万。但近年来，针对电话卡、银行卡的断卡误伤扩大化，影响了很多人的正常生活。入罪门槛较低的帮信罪也有口袋化的趋势。
+
+意见稿多次提及实名制，任何个人和组织开立移动电话卡、物联网卡、银行账户、支付账户，应当提供真实身份信息，不得使用伪造、变造的身份证件、虚假身份信息，扰乱实名制管理。任何个人和组织办理互联网信息发布、即时通讯等服务，应当提供真实身份信息，不得实施扰乱实名制管理的行为，包括无正当理由大量持有非本人注册的网络账号等。任何个人和组织制售提供具有网络虚拟定位等功能的设备、软件、工具服务的，应到公安机关、电信等主管部门备案，并登记购买者、使用者的真实身份信息。
+
+法律责任部分明确了罚款、拘留等行政处罚，有关主管部门可将被罚的个人和组织列入黑名单，责令有关服务提供者限制或禁止其开卡。针对网络犯罪跨国跨境的特点，意见稿规定，境外个人和组织为境内用户提供互联网服务及相关产品服务，为网络犯罪活动提供支持和帮助的，网信部门可采取技术阻断措施。征求意见截止到三月二日，这部法律目前在公安部起草阶段，尚未进入立法机关的正式立法流程。
+
+另外，实施三十年的《警察法》启动大修，修订案草案首次以法律形式明确警察分为公安机关和国家安全机关警察、司法行政机关监狱戒毒警察以及法院、检察院司法警察三大类，并细化职责清单，还首次将尊重和保障人权写入总则。为破解基层警察不敢执法、不愿执法的困境，草案稿一方面将纪律禁止行为扩充到十四项，滥用职权、失职失责性质恶劣的行为终身追责。另一方面，规定警察遭受不实举报时应及时澄清证明，本人及近亲属人身安全面临危险时可获得保护措施，因公负伤可享受优先救治。
+
+## 中国互联网络发展状况统计报告
+
+更新一下网络基础国情，第五十七次中国互联网络发展状况统计报告五日发布。截至二零二五年十二月，我国网民规模十一点二五亿，互联网普及率突破百分之八十，达到百分之八十点一，较“十四五”初期提升九点七个百分点。城乡普及率更加均衡，农村互联网普及率百分之六十九点五，较“十四五”初期提升十三点六个百分点。六十岁及以上网民互联网使用率达百分之五十三点七，在线政务、互联网医疗、在线教育用户分别为九点四亿、四点一亿、三点二七亿。高效办成一件事转化为常态化服务机制。互联网医疗从在线问诊、复诊、开药扩展至健康管理、慢病随访与远程会诊。
+
+报告称，我国已建成全球技术领先、规模最大的信息通信网络。移动网络方面，建成五G基站四百八十三点八万座，全国所有乡镇以及百分之九十五的行政村已通五G，五G演进网络覆盖超三百三十个城市。固定网络方面，建成千兆光网十G胖端口三千一百六十二万个，三分之二的地市达到千兆城市标准，并在部分城市开展万兆光网试点建设。算力设施方面，建成万卡智算集群四十二个，智能算力规模超过一千五百九十EFlops，位居全球前列。
+
+生成式AI用户规模达六点零二亿，较二零二四年底增长百分之一百四十一点七，普及率百分之四十二点八，大幅提高二十五点二个百分点。生成式AI加速融入日常生活与生产领域。
+
+全国中小企业超六千万家，数量、从业人员、资产分别占全部企业的百分之九十九点九、百分之八十四点三和百分之七十八。培育专精特新小巨人企业超一点七六万家，专精特新中小企业超十四万家，科技和创新型中小企业超六十万家。超六成小巨人企业深耕工业基础领域，近八成分布在重点产业链环节，九成企业至少为三家国内外知名大企业直接配套。量子科技、人工智能、低空经济等未来产业领域小巨人企业近六千家。
+
+目前报告只有通稿，没有公布完整版，暂时看不到视频、短视频等使用习惯数据，等能下载了再看看。
+
+好的，本期参考信息就是这些，我们下周再见。
