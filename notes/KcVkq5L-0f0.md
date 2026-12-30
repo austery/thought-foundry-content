@@ -7,138 +7,365 @@ source: https://www.youtube.com/watch?v=KcVkq5L-0f0
 speaker: AI Engineer
 tags:
   - context-engineering
-  - ai-agent
-  - context-engine
-  - software-engineering
-  - model-context-protocol
-title: AI Agent 上下文工程：如何终结「你说的完全正确」并解决企业级上下文缺失
-summary: Unblocked 联合创始人 Brandon Waselnuk 深入探讨了 AI Agent 在企业工程落地中的核心瓶颈——上下文缺失。他分析了 Agent 频繁出现「你说得对」并陷入无休止错误循环的底层原因，对比了人工维护 Markdown 上下文与 MCP 工具调用的局限性，并提出了融合全域工程数据、权限控制、确定性分析与语义检索的企业级上下文引擎解决方案。
+  - ai-agents
+  - open-source-tools
+  - rags
+  - code-generation
+title: Brandon 在 AIE 演讲：构建企业级上下文引擎与开源工具实践
+summary: Unblocked 的 Brandon 在 AIE 演讲中指出，AI 代理面临的核心差距是上下文而非智能。他阐述了上下文引擎的六大特征，批判了人工策展和 MCP 的局限，并介绍了社交提交网络、Repo Rules Agent 等开源工具及工作坊，旨在通过优化上下文提升 AI 代码生成效率。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Brandon
+  - AJ
+  - Tharik
+  - Rasheen
 companies_orgs:
   - Unblocked
-products_models: []
+  - LinkedIn
+  - Anthropic
+  - OpenAI
+products_models:
+  - Mytho
+  - Fable Five
+  - MCP
+  - Social Comment Network
+  - Repo Rules Agent
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 上下文断层危机：Agent 为何总在盲目附和「你说得对」
+下午好。希望各位今天在 AIE 过得愉快。这里天气很棒，不过紫外线指数差不多有九，希望大家都涂了防晒霜。做个靠谱的成年人嘛。
 
-在当前软件工程向 AI 与 Agent 深度集成的演进过程中，开发者普遍经历着从简单的代码补全（Tab 键自动补全）向全自主 Agent 编码的范式转移。早期的代码补全工具以开发者的大脑为核心上下文载体，开发者凭借多年对业务逻辑、团队架构、历史 PR、甚至夜间事故排查记忆的积累，可以极低成本判断补全代码的合理性。然而，当工程师启动一个全新会话的终端 Agent 时，这套由人类数年工程实践沉淀下来的“隐性知识”与“组织上下文”是完全缺失的。
+<details><summary>Original English</summary>
 
-这种上下文真空直接导致了代价高昂的恶性循环。当 Agent 在对企业业务流程和代码规范一无所知的情况下开始编写代码，往往在第一步就引入了错误假设。随后，开发者被迫在审查环节介入并指出错误，而 Agent 则会立刻附和「**你说得完全正确！**（You're absolutely right!）」，继而在相同的错误假设上不断打补丁、消耗大量的推理 Token 和排查时间。对于拥有庞大遗留代码库、需要持续交付实际业务价值的成熟团队而言，无法在编码初期向左移动（Shift Left）并注入精准上下文，Agent 的并发执行就会退化为一场吞噬 Token 预算和工程师精力的灾难。
+Good afternoon. I hope you're all having a lovely day here at AIE. We've had great weather, though the UV has been like nine, so hopefully you put your sunscreen on. You're being appropriate, adults.
 
-<details>
-<summary>Original English Source</summary>
-
-Good afternoon. I hope everyone is having a great time. It's warm out there, but we have amazing weather. The UV index was around 10, so hopefully you are all practicing safe sun hygiene. I'm here to talk about context engineering. I was fortunate to follow Jay from LinkedIn, because he talked a lot about the actual system design and the decision-making process. I'm going to lean into the tooling and the open-source code that is coming out at the end of the week. So, if you looked at the preceding presentation, you're going to get a lot of tooling that you can try, and today I'm going to teach you a few techniques.
-
-The goal is to fix the "you're absolutely right" problem. I think they've already updated the prompt to say "you're right" or something else, but I'm sure you've all hit this. I'm Brandon. I work at Unblocked. Yes, I have the coconuts. We're giving those out for the new context—fresh coconuts.
-
-What I really want to talk about is those models, especially the frontier models, looking like they're going to solve all our problems today. That's what they tell us. You can make an app in five seconds. That's true for a landing page and an MVP. But what I want to think about is: with these tools, the code that the AI produces looks like it was written by someone who has been on your team for years.
-
-To set the stage properly, you have to remember that you were the context engine for many years. How did you do that? You built the context by walking through the workspace, asking questions, reviewing PRs, rejecting PRs, attending meetings—all these tiny things that formed your mental model. You know how things work here, you know what happens when a release goes out, you were on call that night when the outage happened, and you know why it happened.
-
-The problem is that these agents have the exact same challenge. You start a fresh session with a terminal agent: it's very smart, but it has zero context about how your company works. It has to figure it out from scratch. The issue is that when you scale these agents, the cost compounds if you do something wrong right at the beginning.
-
-Using context properly is essential. When we look at the evolution over the last few years, code autocomplete was great because all that happened was a ghost text popup: "Hey, do you want this completed by hitting Tab?" Your brain, the internal context engine, quickly evaluated: "No, that's bad," or "Oh, that's good," and pressed Tab.
-
-As we move toward agent execution, we enter scenarios where agents work without human intervention, or at least you want them to. To achieve that without failure, they need a way to ask questions, solve tasks, or resolve problems, and eventually generate code that can be merged into the main codebase—especially for legacy codebases that have been around for years and generate real revenue, not just greenfield projects.
-
-The cost of incorrect context at the beginning is severe. If you think about "shifting left," you want to catch bugs as early as possible. That applies directly to context. Because in a multi-turn conversation, you get caught in failure loops: you ask the agent to do something, it says "Hey, I did it," you reply "No, that's wrong," and then it gives rule after rule after rule. That's a waste of search tokens and a waste of iteration time. It doesn't scale with tokenomics.
-
-When you run parallel agents, you start paying a heavy tax for verification. That's why we try to use AI code reviewers; but again, context is required for those reviewers to understand business processes, business logic, and operational realities. Ultimately, if you want to take humans out of the final loop where agents make mistakes, you need an enterprise context engine so agents can formulate precise queries and get the answers required to deliver successful outcomes.
 </details>
 
-### 主流方案的局限：静态规则库与 MCP 的检索盲区
+我今天来和大家聊聊上下文工程。我很幸运能接在 LinkedIn 的 AJ 后面演讲，因为他刚才讲了很多关于我们实际设计和销售的这套系统的另一类解决方案。而我今天会给大家分享一堆开源工具。所以如果你刚才听了上一场演讲，接下来你会拿到一整套工具链，可以自己去折腾试试，我今天也会教大家不少技巧。
 
-在构建 Agent 上下文体系时，业界常见的两种过渡方案均存在显著的结构性缺陷：
+<details><summary>Original English</summary>
 
-1. **静态上下文（Curated Context）**：开发者通常会在仓库中建立虚拟文件系统或维护专用的 Markdown 规则文件（如 `AGENTS.md` 或项目架构说明），试图将所有业务流程和架构全貌预先灌输给 Agent。这种做法在短期内能提供一定帮助，但很快会陷入**维护老化**的困境。如同任何传统的软件文档一样，静态规则库极易过时；同时，集中维护海量上下文严重依赖特定工程师的个人记忆与精力投入，难以实现规模化自更新。
-2. **模型上下文协议（Model Context Protocol / MCP）**：作为标准化的工具集成接口，MCP 赋予了 Agent 读取第三方系统（如 JIRA、Slack、Confluence、Git 等）的能力。然而，MCP 仅仅解决了“数据可达性”，并未解决“信息理解与检索效率”。在实际运行中，Agent 极易陷入**确认偏差**（Confirmation Bias）——盲目抓取检索到的第一条线索便误以为获得了完整真理，缺乏系统性交叉验证能力。
+I'm here to talk to you about context engineering, and I have the good fortune of following AJ from LinkedIn because he talked a lot about the system that we actually design and sell the other solutions. And I'm going to give you a bunch of open source tools. So if you watched that last talk just before me, you're going to get a bunch of tool chain so you can go mess around yourself, and I'll teach you a bunch of techniques today.
 
-当面临信息冲突时（例如过时的 Confluence 架构图与 Tech Lead 昨天在 Slack 中的实时讨论相悖），缺乏全局上下文的 Agent 无法判断哪方代表最新真相。更严重的是，随着系统规模扩大，Agent 若无法穿透代码库的隐藏依赖，即便代码完全通过语法与单元测试，也可能在部署上线时引发严重的 P0 线上事故。此外，直接开放底层数据查询还会带来权限越权（Access Control）和 Token 消耗爆炸的隐患。
-
-<details>
-<summary>Original English Source</summary>
-
-There are some common approaches that only work partially. They represent local maximums. Two of the most frequent patterns we see among hundreds of enterprise and mid-market customers are:
-
-First, **Curated Context**. You create a virtual filesystem or local directory, fill it with markdown files, and say: "Here is all the project context, here is how everything works." Then you allow the agent to search through it. It gets lots of useful information and starts working better. But the problem is that this repository goes stale, just like any other documentation. Who is the omniscient curator in the company responsible for maintaining that file or repository for everyone? You quickly run into maintenance bottlenecks.
-
-Next comes the **Model Context Protocol (MCP)**. We have MCPs, and they are great. You can provide them to an agent so it can pull information from other systems. The problem, however, is that based on the server response or tool descriptions, the agent might never read what it actually needs to read. Or it suffers from confirmation bias: the agent finds the first piece of information, assumes it is correct, says "Oh, I have everything I need," and moves on.
-
-In most organizations, yesterday's Slack conversation might state that we should do A instead of B. But if the agent can't find that, it relies on the original written architecture. Therefore, it does not have a holistic understanding of the context. The issue isn't just access to information—it's having no real operational understanding.
-
-To supervise models effectively, you need other methods. If your agent cannot see what lies beneath the surface, it might produce code that passes 100% of the build, but that code breaks in production at 1:00 AM, causing a P0 incident because it missed a deployment procedure or a required feature flag.
-
-Your team needs a contextual provider that understands who you are, what role you play in the organization, and what code you touch. It should understand: where do I work, what Git commits did I make, who reviewed them, who are my contacts—and use that as a starting point to discover relevant information. It should resolve conflicts between outdated architecture diagrams and yesterday's Slack message from the tech lead. Which one is correct? You need an approach that understands this nuance.
-
-Of course, this must be paired with respecting permissions and access policies. While MCP allows OAuth and SSO integrations, if someone asks a question about confidential Project A, the system must ensure unauthorized details are not leaked in the response.
-
-Finally, delivering context to the model at the right time without inflating the context window is critical for token optimization.
 </details>
 
-### 上下文引擎架构：多维全域数据与权限隔离
+当然，目标就是解决那个问题：“你说得完全对。”我觉得他们现在已经把这句话从提示词里删掉了，所以它现在只会说“你说得对”或者别的什么，但我相信大家都经历过。
 
-为了从根本上解决上述瓶颈，企业级上下文工程必须构建一套由多维数据流驱动的**上下文引擎**（Context Engine）。该引擎在架构上横跨六大核心支柱，实现了对组织内部全量研发活动与元数据的全自动感知与对齐：
+<details><summary>Original English</summary>
 
-* **组织图谱与人员拓扑（People & Teams）**：精准掌握团队成员的职能分工、协作关系及代码所有权（Code Ownership）。
-* **代码库与版本演进（Codebases & Git History）**：分析代码依赖拓扑、提交历史以及代码审查（PR Review）记录。
-* **业务流程与通讯动态（Slack & Collaboration）**：捕获工程师在日常沟通、技术决策与工单讨论中的动态信息流。
-* **确定性检索与深度探索（Deep Research vs. Targeted Fetching）**：针对高层设计支持多跳推理深度调研，针对具体接口支持确定性即时抓取，避免无效遍历。
-* **冲突仲裁与时效判定（Conflict Resolution）**：自动比对静态规范与最新即时沟通，赋予时效性更高的权威来源以更高权重。
-* **细粒度权限管控（Fine-Grained Permissions）**：原生继承企业 SSO 与 OAuth 授权边界，确保跨项目检索时的数据合规与安全性。
+The goal, of course, is to fix. You're absolutely right. I think they've taken that out of the prompts now, so it just says you're right or other things, but I'm sure you've all been there.
 
-通过在这六大维度上对上下文进行结构化预处理与智能裁剪，上下文引擎能够在**不撑爆模型上下文窗口**的前提下，将精准的信息切片以极低的延迟注入 Agent。在实际基准测试中，相较于直接将原始全量数据或宽泛搜索结果塞入上下文（Token 消耗常突破千万级），经过上下文引擎优化后的方案可将 Token 开销降低 **50% 以上**，同时彻底消除因上下文混乱导致的逻辑死循环，大幅提升代码生成与调试的首次命中率。
-
-<details>
-<summary>Original English Source</summary>
-
-Here is how the mechanism works in practice:
-On the left side, you observe all the incoming data sources. We look at engineering teams, the tools they use, and technical writing tasks—support tickets, sales notes, and more. You gather all this data, receiving real-time event updates from tools across the workflow.
-
-These events feed into the engine, which powers six key pillars:
-1. **Organizational Context**: Understanding the entire engineering organization and who works on what.
-2. **Deep Research & Targeted Fetching**: Balancing in-depth technical exploration with low-latency, immediate retrieval to prevent token waste.
-3. **Conflict Resolution**: Resolving discrepancies between conflicting data sources (e.g., stale documentation vs. active engineering discussions).
-4. **Temporal Relevance**: Recognizing current operational state, user identity, and active project focus.
-5. **Token Optimization**: Formatting and pruning context to maximize response quality without overflowing the context window.
-6. **Access Control & Permissions**: Enforcing OAuth and identity boundaries so private project information is never leaked.
-
-For large enterprises like LinkedIn, Workday, or General Motors, having this unified contextual layer is mandatory. They need full visibility across complex engineering activities.
-
-In our experiments comparing models running with and without this contextual engine:
-Without optimized context, a heavy task consumed roughly 10.8 million tokens due to repetitive exploratory loops and redundant searches. With the contextual provider, token consumption dropped by over 50%, while accuracy and execution speed improved significantly because the model operated with full awareness of the internal business environment.
 </details>
 
-### 开源工具与落地实践：从代码静态分析到企业知识落地
+我叫 Brandon，在 Unblocked 工作。对，我手里拿了个椰子。我们一直在派发椰子，寓意新鲜的上下文，新鲜、新鲜的椰子。
 
-为推动上下文工程在广大开发团队中的落地，Brandon 分享了由 Unblocked 推出的开源工具与实践路线：
+<details><summary>Original English</summary>
 
-1. **开源静态工程分析工具**：该工具通过确定性程序分析技术深度解析 GitHub 仓库，自动构建出团队的专家分布图谱（Expertise Mapping）、代码依赖拓扑与贡献热区，帮助 Agent 明确每项业务逻辑的归属者与技术背景。
-2. **Agent 规则库健康度检查（Rules Health Check）**：针对各团队在仓库中累积的提示词文件与规则配置，系统能自动扫描所有规则定义，检测规则间的相互冲突、重复定义及冗余项，并输出规则清晰度评分，帮助团队重构 Agent 交互界面。
-3. **超越传统 RAG 的关系型上下文架构**：传统的向量检索（RAG）在处理诸如「上周关于认证模块有哪些打开的 PR」等结构化关系查询时往往无能为力。通过将代码模式与关系型元数据结合，开发者无需编写脆弱的自然语言提示词即可让 Agent 直接提取高可信度的确定性结果。
-4. **跨职能业务赋能**：上下文工程的价值并不局限于研发团队内部的代码编写。当客服支持、售前解决方案与销售团队接入这套经过权限过滤的企业上下文引擎后，业务人员可以直接查询复杂的工程实现细节与技术排期，将工单流转与客户响应时间缩短达四倍之多。
+So I'm Brandon. I work at Unblocked. Yes, I have a coconut. We've been giving these away for fresh context, fresh, fresh coconuts.
 
-最终，构建高效 AI 系统的核心矛盾已经从“模型基础推理能力不足”转移至“**上下文工程的精准供给**”。只有通过系统化的上下文管理与确定性工程支持，才能真正让 AI Agent 在复杂的企业代码库中释放生产力。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+但我想和大家聊的是，有了这些模型，尤其是 Mytho 级别的模型。听说 Fable Five 今天又要回来了，大家都这么说。你可以看我的 Grain 通话录像。试着订一下这个。我们先忽略它。我想让大家思考的是，有了这些工具，AI 生成的代码应该让人感觉像是已经在你们团队待了好几年的人写出来的。
 
-I want to share three tools and open-source resources:
+<details><summary>Original English</summary>
 
-First, a deterministic GitHub analysis tool that automatically maps team structures, identifies code ownership, and builds an expertise matrix across your repositories. When integrated with OpenAI or Anthropic models, it allows agents to intelligently route questions to the right engineering domain.
+But the thing that I want to talk to you about is with these models, especially with Mytho class models. I think Fable Five's coming back today, so they say. You can watch my grain call recording. Try to book this. We'll ignore it. But what I want you to do is to think about the fact that with these tools, AI generated code should feel like it was written by someone who's been on your team for years.
 
-Second, an agent rules analyzer. It inspects all prompt and rule files across your repositories, detecting duplicated rules, conflicting constraints, and outdated instructions, while providing a clear health score to keep your agent prompts clean.
+</details>
 
-Third, our workshop on building relational contextual providers from scratch, moving beyond basic RAG. Traditional RAG fails on queries like "What PRs were opened last week regarding authentication?" because vector similarity cannot effectively process temporal and relational queries. Combining relational data schemas with deterministic extraction enables agents to retrieve accurate structural facts without hallucination.
+### 你就是上下文引擎
 
-The impact of this context engine extends beyond code generation. When customer support and sales teams use the context engine, ticket resolution times drop significantly, and sales cycles close up to four times faster because team members can instantly query technical truths directly from the codebase.
+所以为了进入正确的状态，你要意识到，这么多年以来，你一直就是那个上下文引擎。你是怎么做到这一点的？你通过上班提问、提交 PR 然后被驳回、开会，慢慢地、日积月累地构建起了你大脑里的这个引擎。你理解这里是怎么运作的，你知道东西是怎么发布的。那天晚上你值班，把生产环境搞挂了，你也知道为什么会发生那件事。
 
-The barrier today is no longer raw intelligence—frontier models from Anthropic, OpenAI, and others already possess extraordinary capabilities. The real challenge is context: how to feed them the exact, verified context they need, within appropriate token economics and strict permission boundaries. Thank you for your time.
+<details><summary>Original English</summary>
+
+So to get in the right headspace, for years you have to consider that you have been the context engine. How did you do that? You built context by going to work and asking questions, shipping PRs and getting them rejected, going to meetings, and all this slowly over time built up the engine that is your brain. You understand how it works here. You know how stuff gets shipped. You were on call that night when you took prod down and why that happened.
+
+</details>
+
+问题在于，这些 agent 面临着完全相同的问题。每次你开一个新的终端会话、在里面跑一个 agent，它虽然非常聪明，但对你们公司如何运作没有任何上下文。所以它得想办法拿到这些上下文。问题在于，当你把这些 agent 规模化推进时，如果一开始就搞错了，那个成本会不断复利叠加。
+
+<details><summary>Original English</summary>
+
+The problem is that these agents have this exact same problem. Every time you create a new terminal session with an agent in it, it's very intelligent, but it doesn't have any context on how your company operates. So it needs to get that somehow. The problem is as you move these agents up in scale, that cost compounds if you get it incorrect at the beginning.
+
+</details>
+
+借助上下文和内容的杠杆效应。我们稍微调整一下这个，因为我觉得大家可能想拍几张照。完美。
+
+<details><summary>Original English</summary>
+
+The leverage off context and content. We're just going to fix this because I think people want to take some photos. Perfect.
+
+</details>
+
+这个上下文问题会不断放大。看最左边，我们都还记得两年前那段“古老”的时光，当时我们有挺酷的 Tab 补全模型。当时的情况是，它会弹出来问：“嘿，你要不要按 Tab 补全这个？”然后你脑子里的上下文引擎会飞快地判断：“不行，这写得太烂了。”或者说：“哦，真不错，”然后按一下 Tab，很爽。
+
+<details><summary>Original English</summary>
+
+That context issue will compound. So at the far left, we all remember the age old time of two years ago where we had tab complete models that were pretty cool. What happened is it popped up and said, "Hey, do you want to tab this?" And quickly in your head with your context engine, go, "No, that's bad." Or you went, "Oh, sweet," you hit tab, nice.
+
+</details>
+
+随着我们沿着 agent 采纳曲线往前走，越来越多时候你会让 agent 在没有人在环（human in the loop）的情况下运行，或者至少你希望自己不用一直守在环里。它们需要某种方式，在碰壁时能够提出需要问的问题，从而写出代码、解决问题，或者基本上把 bug 修好，最终输出可以合并到你们代码库里的代码——尤其是这里很多人其实都在运行着真实营收的老旧存量（brownfield）代码库里工作，而不只是好玩的新建（greenfield）项目。
+
+<details><summary>Original English</summary>
+
+As we move along the agentic kind of adoption curve, what happens is you are moving into more situations in which you have agents running without a human in the loop, or at least you wish you didn't have to be in the loop. What they need is some way to be able to ask the questions they need when they hit walls in order to write code or solve or basically fix the issue and ultimately output code that's mergable into your codebase, especially with many people here who actually work in brownfield codebases that have been around for a long time that run real revenue across them, not just greenfield fun projects.
+
+</details>
+
+所以，如果像“左移”（shift left）那样思考——发现缺陷或 bug，越早发现越好——一开始糟糕上下文的成本其实是很低的。上下文也是如此，因为越往后走，你就会陷入恶性循环（doom loops）。你通常让 agent 去做一件事，它说：“嘿，我做完了，”你说：“不对啊老兄，”然后你一遍遍地纠正、纠正、再纠正。这浪费了搜索 token，也浪费了返工时间。考虑到我们即将面对的 tokenomics（token 经济学），这是完全不可接受的。
+
+<details><summary>Original English</summary>
+
+So that cost of bad context compounding at the beginning is cheap if you think like shift left, finding a defect or a bug, you want to find it as early as possible. It's the same with context because as you move across, you get into doom loops. You usually ask your agent to do something. It's like, "Hey, I did it," and you're like, "No, man," and then you correct and correct and correct. That's wasted search tokens. It's also wasted rework time, and that is not acceptable with the tokenomics we have coming.
+
+</details>
+
+接着，当你开始使用并行 agent 等等时，就会开始碰上审查税（review tax）。我们试着使用这些 AI 代码审查工具，但同样，关键的上下文在这里非常重要，这样这些代码审查才能理解业务的运作方式，知道业务逻辑以及更多信息。最后，如果你的目标是完全退出环路，让后台 agent 把事办完、不犯错误，那你真的需要确保有一个上下文引擎，让这些 agent 可以去查询，拿到它们需要的所有答案，从而持续高效地运行。
+
+<details><summary>Original English</summary>
+
+And then as you move into parallel agents, etc., you start hitting a review tax. So these AI code reviewers we're trying to use, but again, key context is important there so that those code reviews are able to basically understand how the operations of the business are, so it knows the business logic and more. And then finally, if your hope is to move all the way out of the loop, you're like background agents, get it done, make no mistakes. You really need to make sure that you have a context engine so those agents can query it and get all the answers they need so they can keep operating in an effective way.
+
+</details>
+
+### 行不通的常见方案
+
+有一些常见的方法是行不通的。它们基本上就像是局部最优解。
+
+<details><summary>Original English</summary>
+
+There are some common approaches that don't work. They're basically like a local maxima.
+
+</details>
+
+我们在数百家企业客户和中型市场企业中最常看到的两个陷阱之一，是“人工策展上下文陷阱”。如果你曾经坐下来，用虚拟文件系统或者本地文件系统，往里面放了一些 Markdown 文件，想着：“这就是这个项目的全部上下文，它就是这么运作的。”然后你让 agent 在里面 grep，它确实拿到了一堆不错的数据，表现也会变好。问题在于，首先，你现在得把这些东西分发出去，所以也许你把它丢到 GitHub 上，让团队去拉取。但接下来，这个仓库就会像你写下的其他所有文档一样慢慢腐烂；而且，你们组织里谁是那个无所不能的人，有足够的品味能为组织里的每一个人策展好这个文件或仓库呢？于是你就会开始撞上这些问题。
+
+<details><summary>Original English</summary>
+
+Two of the ones we see the most with our hundreds of enterprise clients and mid market sized businesses is the curated context trap. If you've ever sat down and taken a virtual file system or maybe a local file system, you put some markdown files in it, and you're like, "Here's all the context of this project. It's how it works." You then allow your agent to grep over that, and it gets a bunch of good data, and then it will perform better. The issue is, first, now you have to distribute that, so maybe you throw it up in a GitHub and your team can grab it. But then the next is that repo is going to rot just like all the other docs you wrote down, and then who at your org is the omnipotent one who has the taste to curate this file or repo for literally everyone in the org? So you start to hit these issues.
+
+</details>
+
+第二个是“MCP 平台期”。这个很明显。我们有 MCP，它们很棒。你可以把 MCP 交给你的 agent，它现在基本上就能从另一个源系统获取信息了。
+
+<details><summary>Original English</summary>
+
+The next is the MCP plateau. This one is pretty clear. We have MCPs. They're great. You can give it to your agent, and now it can basically get information from another source system.
+
+</details>
+
+当然，问题在于，取决于你如何编写服务器描述和工具描述，你的 agent 可能永远不会调用它，哪怕它本该调用。或者即使它调用了，也存在一个著名的认知偏差，叫做“搜索满足偏差”（satisfaction of search bias）。它的意思是，当 agent 找到第一条它认为正确的信息时，它就会说：“哦，我找到需要的东西了，”然后继续往下走。在大多数公司里，昨晚可能就有一段 Slack 对话说应该做 A 而不是做 B，但如果 agent 先找到了一份旧的架构记录，它就永远不会发现那条 Slack 消息。所以它实际上并没有考虑到全部上下文。
+
+<details><summary>Original English</summary>
+
+The problem is, of course, based on how you write the server descriptions, the tool descriptions, your agent may never call it, even though it should have. Or if it does, there's a known bias called the satisfaction of search bias. What that means is the agent, when it finds the first piece of information that it thinks is correct, it goes, "Oh, I have what I need," and it proceeds. In most organizations, there's a Slack conversation from last night that says you should be doing A instead of doing B, and the agent will never find it if it found some architecture record first. So it doesn't actually consider all of the context.
+
+</details>
+
+这里的问题在于，能够访问信息并不等于理解。所以要把“理解”传递给模型，你必须采用其他技术。
+
+<details><summary>Original English</summary>
+
+The problem here is access to information is not understanding. So to deliver understanding to a model, you have to do other techniques.
+
+</details>
+
+我基本上想说的是，你的 agent 看不到的，是水线以下的一切。它百分之百能写出能编译通过的代码，但那段能编译的代码却把生产环境搞挂了，凌晨一点你收到一个 P0 故障，因为它漏掉了你们有一套特定的上线流程——比如你应该先关掉某个特性开关之类的。
+
+<details><summary>Original English</summary>
+
+What I'm basically trying to say is what your agent can't see is everything below the waterline. It can 100% get code that compiles, but that code that compiles is taking down prod, and you have a P0 at one in the morning because it missed the fact that you have a certain rollout procedure. You're supposed to turn off a feature flag, whatever it might be.
+
+</details>
+
+### 上下文引擎的六大特征
+
+所以你的团队需要一个上下文引擎，因为它应该理解你是谁、你在组织里的什么位置工作。如果我对你说：“我想把 OAuth 搭起来，”它知道我在哪个团队，知道我的 Git 提交在哪里，知道谁审查我的提交，它理解我的上下文。它能帮我聚焦，然后把这作为触发点去查找其余信息。它能解决冲突，比如刚才提到的，一张旧架构图和昨晚和 CTO 的 Slack 聊天记录，哪一个才是对的？你需要用一堆技术来判断。
+
+<details><summary>Original English</summary>
+
+So your team needs a context engine because what it should do is understand who you are and where you work in an organization. So if I say to you, "I want to get OAuth stood up," it knows where I work, it knows where my Git commits are, it knows who reviews those commits, and it understands that my context. It can focus me and then use that as a trigger point to find the rest of the information. It resolves conflicts, as mentioned, an old architecture diagram and last night's Slack convo with the CTO. Which one is right? You need to use a bunch of techniques to determine that.
+
+</details>
+
+当然，它也要遵守权限和治理规则。MCP 允许我们使用 OAuth、其他作用域和 SSO，但如果这边有个人问了一个问题，而他不该知道秘密项目 A，你就需要确保那些信息不会泄露到回答里。
+
+<details><summary>Original English</summary>
+
+Respects permissions and governance, of course. MCP allows us to use OAuth and other scopes and SSO, but if someone asks a question over here who's not supposed to know about secret project A, you need to make sure that doesn't leak into the response.
+
+</details>
+
+最后，在正确的时间，以 token 优化的方式，把正确的上下文传递给模型。我们有多个交互界面，因为人类工程师还是会经常在 Slack 或其他地方找 Unblocked 询问他们需要的信息；但如果是机器对机器的对话，你就希望得到经过 token 优化的响应，以免在 token 开销上白白浪费大量成本。
+
+<details><summary>Original English</summary>
+
+And then finally, deliver the right context at the right time to the model in a token optimized way. We have multiple surface areas because human engineers still talk to Unblocked all the time to get information they need in Slack or otherwise, but then you want token optimized responses if you're just speaking machine to machine in order to not waste a bunch of bold classes on your token spend.
+
+</details>
+
+这就是一个引擎的运作方式。我简短介绍一下，基本上在左侧，你会看到所有进来的数据源。对我们来说，我们专注于工程团队——这也是使用我们的群体——以及周边偏轻技术的团队，比如支持、销售等等。你把所有这些数据摄取进来，还会从你的事件管理工具链等工具获取实时数据。数据进入引擎，在底部进行“思考”。我等下会展开讲那一页，但基本上它使用这六个核心特征，然后在右侧，以所需的方式将上下文输出到具体的工作流中。
+
+<details><summary>Original English</summary>
+
+This is how an engine works. I'm going to be brief on this, but basically on the left hand side, you see all the data sources that are coming in. For us, we focus on engineering teams, and that's who uses us, as well as the technically light teams around it, like support, sales, and otherwise. You ingest all that data. You get real time data from tools like your instant management tool chain. It comes into the engine where that engine is. It thinks at the bottom. I'll expand on that slide in a moment, but basically it uses these six key characteristics, and then on the right, you output the context to the exact workflow in the manner that it is needed.
+
+</details>
+
+刚才提到的这六个要点：第一，统一的系统上下文。你必须覆盖整个系统。在大型组织里，像 LinkedIn 这种规模的公司，还有 Workday、General Motors 等等，它们需要这种类型的数据，需要理解正在发生的一切。
+
+<details><summary>Original English</summary>
+
+Those six key points, as mentioned, unified system context. You have to go across the whole thing. At large orgs, companies like LinkedIn scale, Workday, General Motors, whatever, they need this type of data. They need to understand everything that's happening.
+
+</details>
+
+而且 Tharik 今天早上其实也在聊 Fable 可能今天晚些时候发布。他提到，你其实需要提供一张地图，然后让 Fable 去探索领土。约束这个过程的方法，就是确保这些模型能够访问全部上下文，因为它们会发现你的“未知的未知”。你们公司里肯定有一些你根本没意识到的事情正在发生，但对你想做的任务却非常有帮助。
+
+<details><summary>Original English</summary>
+
+And Tharik this morning actually talking about Fable coming out potentially later today. He mentioned that you need to actually provide a map and then let Fable discover the territory. The way to help confine that is making sure that these models have access to all of the context because they will find your unknown unknowns. There are definitely things going on in your company that you're just unaware of, but would be really helpful for the task you're trying to do.
+
+</details>
+
+这样会更快。还有第二点，定向检索：如果你提供了一个链接，它应该能迅速展开链接、取回那份文档，然后继续往下走。所以这是两类任务：深度研究，跑久一点没关系；但在需要速度的时候，你也必须有速度。
+
+<details><summary>Original English</summary>
+
+That'll move faster, but the targeted retrieval you should be able to if you provide a link quickly unfurl it, get that document back, and move along. So two tasks, deep research, go long. That's fine, but you also need speed when speed is required.
+
+</details>
+
+第三，冲突解决。我们已经聊过了，一个地方说做 A，一个地方说做 B，谁是对的？
+
+<details><summary>Original English</summary>
+
+Conflict resolution. We already talked about that, but one thing says do A, one thing says do B. Who is right?
+
+</details>
+
+第四，个性化相关性。我是谁？我在哪工作？我正在做什么？
+
+<details><summary>Original English</summary>
+
+Personalized relevance. Who am I? Where do I work? What am I working on?
+
+</details>
+
+第五，token 优化，确保响应准确有效、不会撑爆上下文窗口。第六，权限强制执行，当然是 OAuth——你不该看到的，你就看不到。
+
+<details><summary>Original English</summary>
+
+That token optimization, making sure the response is good and effective and doesn't bloat the window, and then permission enforcement, of course, OAuth. You shouldn't see it. You shouldn't see it.
+
+</details>
+
+我们做了一些测试，把完全相同的提示词发给同一个模型，一次带上下文，一次不带。这是墙钟时间（wall clock time）的节省，省了两个小时，非常棒；还有 token 的节省。这是一个规模不小的任务。不带上下文大约消耗了 2100 万个 token，带上上下文后消耗了 1800 万——哦不对，是 1080 万个 token。使用上下文引擎时，你通常会看到这种效果，因为大多数浪费掉的搜索 token——就是它在每个会话开始时为了理解和发现东西而不得不做的那些 grep——在预先“注入”（hydrated）上下文之后，就都不复存在了。
+
+<details><summary>Original English</summary>
+
+What we did with some tests is we actually ran the exact same prompt to the same model and one with context and one without. This is the wall clock time savings, and then two hours, which was great, and then the tokens savings. So it was a sizeable task. It took about 21 million tokens without, and then 18, or sorry, 10.8 million tokens with it. This is the type of experience that you typically see when you're using a context engine because the majority of those wasted search tokens, where it has to grep at the beginning of every session to understand and discover things, are no longer there when it's hydrated with context, hydrated.
+
+</details>
+
+往后推进，你会得到这类成果：token 减少 50%，问题分诊（triage）更快，而且回答质量实际上更好，因为它知道公司内部正在发生什么。
+
+<details><summary>Original English</summary>
+
+And then as you move forward, you get these types of outcomes: 50% fewer tokens, faster triage, and the answer quality is actually better because it knew what was going on inside of the business.
+
+</details>
+
+### 三个开源工具与工作坊
+
+接下来这一部分，你可能会想拍张照。如果你不知道的话，其实你可以直接给二维码拍张照，之后在相册里点一下就能打开链接，所以不用急着站在这儿扫，因为我要给大家看三个二维码。
+
+<details><summary>Original English</summary>
+
+Now this next part, you'll probably want a photo. If you don't know, you can actually take a picture of a QR code and then later in photos tap on it and then load the link, so you don't need to float here because I'm going to give you three QR codes.
+
+</details>
+
+第一个是社交提交网络（social comment network）。我把它弹出来方便大家拍照。这是我们的一个开源工具，它完全使用确定性编程，遍历你们的 GitHub，理解谁在你们团队工作。这就是我真实的团队。我们管 Rasheen 叫“机器”，因为他发代码快得疯狂；在右边你可以看到他提交了哪些内容、提交到哪里、谁在审查他的工作，然后在那些标签页里你还能找到一个提炼出来的专家图谱。你可以全面掌握业务里正在发生什么，而且如果你选择性添加 OpenAI 或 Anthropic 的 API key，它还会帮你做一些标签分类，判断出你们的团队构成。如果你打算自己构建这些工具，这是一个非常酷的工具，能帮你了解团队在哪里工作，并把那张社交网络纳进来，用来聚焦上下文引擎。
+
+<details><summary>Original English</summary>
+
+This first one is for the social comment network. I'll pop that up so you can take a photo, but this is an open source tool that we've got that actually using all deterministic programming goes over your GitHub and understands who works on your team. This is my real team. We called Rasheen the machine because he ships like crazy, but on the right you can see who he commits, where he commits, who's reviewing his work, and then in those tabs you can find a distilled experts graph. You get full coverage of what's going on in your business, and if you optionally add one of the API keys for either OpenAI or Anthropic, it'll determine what your teams are by doing some labeling for you. It's a really cool tool to understand where your team works and get that social network in there in order to focus a context engine if you're going to be building these tools yourself.
+
+</details>
+
+下一个叫做 repo rules agent。这是我们真实代码库的一个示例。我不管怎样都会把它放出来，所以不用对着屏幕念了。简而言之，它的作用是发现你们团队写下规则文件的所有地方，全部检查一遍，然后告诉你你设定了哪些严重级别、还设定了其他什么内容。
+
+<details><summary>Original English</summary>
+
+The next is called the repo rules agent. This is a sample from our real codebase. I'm going to pop that up anyway, so you don't need to talk to the thing. But in short, what it does is discover all the places your team has written rules files, checks them all, and then tells you what severities you've given, what other things you've given.
+
+</details>
+
+我是不是应该直接切到这个？它会告诉你……哇，嘿，很高兴见到大家。基本上，它会找出你仓库里所有的规则，然后告诉你有无重复问题或其他问题；然后你可以把它作为一个索引去 grep，这样这个索引就能被调用，你可以去重，这有助于提升上下文检索的效果。
+
+<details><summary>Original English</summary>
+
+Should I just switch to this? It tells you what. Whoa, hey, it's good to meet you all. Basically, it will find all the rules that are inside of your repo and then tell you if you have duplicate issues or other problems, and then you can grep over it as an index so that index can be called and you can dedupe and it'll help improve your retrieval of context.
+
+</details>
+
+最后，我们在周一举办了这个工作坊，主题是“超越 RAG”，教大家如何从零开始构建一个关系型上下文引擎。所以如果你扫那个码，就能拿到完整的工作手册。里面有六个堆叠在一起的 PR，一步步教你怎么做。
+
+<details><summary>Original English</summary>
+
+And then finally, on Monday we delivered this workshop, which was going beyond RAG and taught how to build a relational context engine from scratch. So if you scan that, you'll get the full workbook. It has six PRs stacked that teach you how to walk through doing this.
+
+</details>
+
+但简而言之，RAG 是一项了不起的技术，你确实需要它。但问题的另一半是，人们实际上会问：“我上周在认证模块上做过哪些还没合并的 PR？”光靠 RAG 是无法回答这个问题的。你需要查询能力。所以这个工作坊展示了如何做一种无模式（schemaless）的查找，让 agent 能够发现模式（schema），然后确定性地针对它编写查询，从而把那种关系型数据取出来。非常实用的技术。
+
+<details><summary>Original English</summary>
+
+But in short, RAG is an incredible technique, and you want that. But the other half of the problem is what people actually ask is what are the open PRs that I worked on in the last week with authentication? RAG cannot answer that question alone. You need queries, so this shows you how to do a schemaless basically lookup that allows the agents to discover a schema and then write queries against it deterministically in order to get that type of relational data out. Very useful technique.
+
+</details>
+
+当然，上下文引擎的应用场景远不止代码生成。我们大部分时间确实待在那个领域，很多客户也在那里花时间，但当你看到公司里其他一堆人也开始用起这些工具时，那效果真的很惊人：客户成功团队在客户工单进来的那一刻就能直接解决；销售人员在外面跑客户时，能随时随地查询 Unblocked 上下文引擎，从而在本季度更早地签下订单；还有更多类似的情况。
+
+<details><summary>Original English</summary>
+
+Use cases of a context engine, of course, do go beyond code generation. This is you know where we live a lot. A lot of our customers spend their time, but it's amazing to see what happens when a bunch of other people around the business start picking up these tools, customer success people solving tickets right at the time that it comes in from a customer. We've got salespeople closing deals earlier in their quarter because they're able to just query the Unblocked context engine on the fly while in the field, and so many more.
+
+</details>
+
+你还可以做另一件事：如果你还记得我刚才展示的那条讲不同阶段的曲线图，我们做了一个好玩的小工具，基本上就是一个 LLM 会对你进行测验，问你目前的状况，然后把你精确映射到对应的阶段，并告诉你一些升级的技巧，如果你希望规模化地叠加自己的能力并借助 AI 工具交付的话。网址是 readiness.getunblocked.com。
+
+<details><summary>Original English</summary>
+
+What you can also do is if you saw that curved chart earlier where I talked about the levels, we've built a fun little tool where basically an LLM will quiz you and ask you about what's going on, and then it will map you to exactly where you are and then tell you some techniques about how to level up through that if you are looking to basically compound your capabilities and ship with AI tools at scale. It's readiness. Getunblocked. Com.
+
+</details>
+
+差距已经不再是智能，而是上下文。我们会继续获得令人惊叹的模型，比如 Anthropic 正在打磨的 Mytho，我相信还有 Soul，等我被允许看到它的时候，我也会去用的。顺便祝大家加拿大日快乐。但真正关键的是，你用什么样的上下文把这些模型包围起来，好让它们在你们的组织里变得高效且节省 token。
+
+<details><summary>Original English</summary>
+
+The gap is not intelligence any longer. It's context. We will continue to get incredible models like Mytho as it's been grown by Anthropic, and I'm sure Soul once I'm allowed to see it, I'll get it. Happy Canada Day, by the way. But what's happening is it's about the context you surround these models with in order for them to be effective and token efficient inside of your organization.
+
+</details>
+
+我其实有一页提问环节的幻灯片，但我不确定我能不能放。好吧不行。所以你们可以来 P16 展位找我。认准那个椰子就行。很开心能和大家交流，如果需要的话我们可以聊聊细节。谢谢大家的时间。
+
+<details><summary>Original English</summary>
+
+So I have a question slide, but I'm not sure I'm allowed. Nope. So what you'll do is come meet me at booth P16. You can look for the coconut. It'll be great to hang out with all of you and get into details here if you need it. Thank you for your time.
+
 </details>
