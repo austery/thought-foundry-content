@@ -1,0 +1,12088 @@
+I
+ kind
+ of
+ think
+ of
+ competition
+ as
+
+
+gravity.
+ I
+ don't
+ get
+ out
+ of
+ bed
+ every
+
+
+morning
+ and
+ think
+ like,
+ oh,
+ gravity
+ is
+
+
+pulling
+ me
+ down
+ today.
+ You
+ know,
+ if
+ it
+
+
+wasn
+ for
+ gravity,
+ I
+ could
+ jump
+ 50
+ feet
+
+
+in
+ the
+ air.
+ You
+ know,
+ [music]
+ any
+ great
+
+
+market
+ is
+ going
+ to
+ have
+ a
+ lot
+ of
+
+
+competition
+ in
+ it,
+ and
+ it
+ should
+ make
+
+
+you
+ better.
+
+
+>> Hi
+ everybody.
+ I'm
+ Nicola
+ Tangen,
+ the
+ CEO
+
+
+of
+ the
+ Norwegian
+ Wealth
+ Fund.
+ And
+ today
+
+
+I'm
+ talking
+ to
+ Dan
+ Schulman,
+ the
+ CEO
+ of
+
+
+Verizon.
+ Now,
+ Verizon
+ is
+ the
+ number
+ one
+
+
+US
+ mobile
+ network
+ with
+ more
+ than
+ 150
+
+
+million
+ lines.
+
+
+Yet
+ for
+ five
+ years,
+ it
+ kept
+ losing
+
+
+market
+ share.
+ Now,
+ Dan
+ was
+ on
+ the
+ board
+
+
+and
+ watched
+ it
+ happen.
+ And
+ then
+ he
+ left
+
+
+retirement
+ on
+ a
+ cattle
+ ranch
+ in
+ Montana
+
+
+to
+ fix
+ it
+ himself.
+
+
+Before
+ [gasps]
+ Verizon,
+ he
+ ran
+ PayPal,
+
+
+and
+ before
+ that,
+ he
+ built
+ Virgin
+ Mobile
+
+
+USA
+ from
+ scratch.
+ We
+ are
+ going
+ to
+ talk
+
+
+about
+ turnarounds,
+ culture,
+ AI,
+
+
+competition,
+ and
+ Krav
+ Maga.
+
+
+Dan,
+ warm
+ welcome.
+
+
+>> Okay,
+ that's
+ a
+ lot
+ of
+ topics.
+ Looking
+
+
+forward
+ to
+ it.
+
+
+>> Absolutely.
+ Absolutely.
+ What
+ does
+
+
+Verizon
+ do?
+
+
+>> So,
+ as
+ you
+ mentioned,
+ we're
+ a
+ mobile
+
+
+network
+ operator.
+
+
+Predominantly,
+ we
+ provide
+ connectivity.
+
+
+So
+ whether
+ that
+ be
+ mobile
+ connectivity
+
+
+or
+ broadband
+ connectivity,
+
+
+um,
+ as
+ you
+ mentioned,
+ about
+ 150
+ million
+
+
+lines,
+ both
+ across
+ consumers
+ uh,
+ and
+
+
+businesses.
+ We
+ also
+ are
+
+
+a
+ critical
+ partner
+ to
+ the
+ US
+ government
+
+
+in
+ providing
+ uh
+ infrastructure.
+
+
+>> How
+ do
+ you
+ make
+ money?
+
+
+>> Um,
+ well,
+ we
+ did
+ about
+ 140
+ billion
+ or
+
+
+we'll
+ do
+ about
+ 140
+ billion
+ of
+ revenues
+
+
+this
+ year.
+
+
+Predominantly,
+ that
+ comes
+ from
+ our
+
+
+mobile
+ and
+ broadband
+ connectivity.
+
+
+>> Mm,
+ mm.
+ Now,
+ for
+ five
+ years,
+ you
+ guys
+
+
+lost
+ market
+ share
+ to
+ AT&T
+ and
+ T-Mobile.
+
+
+>> Yes.
+
+
+>> And
+ then
+ you
+ turned
+ it
+ around.
+ So,
+ first
+
+
+of
+ all,
+ what
+ what
+ went
+ wrong
+ during
+
+
+those
+ years?
+
+
+>> Well,
+ I
+ think
+ um
+
+
+it
+ was
+ painful
+ to
+ watch
+ um
+ uh
+ on
+ the
+
+
+board.
+ Uh
+ predominantly
+
+
+you
+ saw
+ T-Mobile
+ actually
+ try
+ to
+
+
+redefine
+ the
+ industry.
+
+
+I
+ think
+ um
+ Verizon
+ was
+ slow
+ to
+ react
+ uh
+
+
+to
+ that.
+ We
+ kept
+ putting
+ the
+ network
+
+
+front
+ and
+ center.
+
+
+Um
+ you
+ know,
+ when
+ I
+ came
+ in,
+
+
+[clears throat]
+
+
+this
+ is
+ a
+ fine
+ balancing
+ act,
+ but
+ the
+
+
+network
+ needs
+ to
+ be
+ great.
+ I
+ want
+ us
+ to
+
+
+have
+ the
+ best
+ network
+ uh
+ in
+ the
+ country.
+
+
+But
+ we
+ need
+ to
+ put
+ customers
+ front
+ and
+
+
+center.
+ We
+ need
+ to
+ uh
+ think
+ about
+ what
+
+
+do
+ they
+ need?
+ What
+ do
+ they
+ expect?
+ What
+
+
+are
+ their
+ pain
+ points?
+ How
+ can
+ we
+
+
+individually
+
+
+microsegment
+ to
+ uh
+ customers
+ and
+ provide
+
+
+value
+ propositions
+ that
+ are
+ different
+
+
+and
+ not
+
+
+>> But
+ everybody
+ everybody
+ says
+ they
+ put
+
+
+the
+ client
+ first,
+ right?
+
+
+>> Yes,
+ they
+ do.
+ They
+ do.
+ Um
+
+
+>> Every
+ single
+ consumer
+ company.
+
+
+>> Maybe
+ every
+ single
+ company
+ uh
+ says
+ that.
+
+
+>> And
+ so
+ how
+ did
+ you
+ really
+ put
+ them
+
+
+first?
+
+
+>> Yeah.
+ You
+ know,
+ it's
+ interesting
+ to
+ me.
+
+
+Every
+ customer's
+ every
+ company
+ says
+
+
+that,
+ but
+ it's
+ very
+ difficult
+ to
+ do.
+
+
+Um
+
+
+you
+ know,
+ probably
+ inside
+ Verizon
+ uh
+
+
+while
+ I
+ was
+ on
+ the
+ board,
+ we
+ said
+ we
+
+
+were
+ going
+ to
+ address
+ customer
+ needs,
+
+
+but
+ in
+ the
+ three
+ years
+ before
+ I
+ became
+
+
+CEO,
+ we
+ did
+ something
+ like
+
+
+30
+ price
+ increases.
+
+
+Um
+ and
+ really
+ that
+ was
+ to
+ address
+
+
+short-term
+ pressures
+ like
+ revenue
+
+
+growth.
+ And
+ basically,
+ if
+ you're
+ going
+
+
+to
+ put
+ customers
+ front
+ and
+ center,
+
+
+you
+ need
+ to
+ only
+ raise
+ rates
+ when
+ you're
+
+
+actually
+ providing
+ real
+ value,
+
+
+incremental
+ value.
+
+
+You
+ need
+ to
+ look
+ at
+ hundreds
+ of
+ uh
+
+
+things
+ across
+ the
+ customer
+ journey.
+ Like
+
+
+look
+ at
+ the
+ full
+
+
+customer
+ experience
+ from
+
+
+>> Mhm.
+
+
+>> the
+ time
+ somebody
+ comes
+ into
+ a
+ retail
+
+
+store
+ and
+ we
+ talk
+ to
+ them
+ to
+ the
+ time
+
+
+they
+ get
+ their
+ first
+ bill
+ to
+ when
+ they
+
+
+call
+ customer
+ service.
+
+
+Are
+ all
+ those
+ things
+ aligned,
+ linked?
+ Do
+
+
+we
+ do
+ all
+ of
+ them
+ with
+ excellence?
+ And
+
+
+really,
+ you
+ know,
+ what
+ I
+ told
+ the
+
+
+company
+ when
+ I
+ first
+ came
+ in
+ is
+ putting
+
+
+the
+ customer
+ front
+ and
+ center
+ is
+ going
+
+
+to
+ involve
+ a
+ tremendous
+ amount
+ of
+
+
+investment
+ back
+ into
+ the
+ company
+ and
+
+
+it's
+ going
+ to
+ demand
+
+
+that
+ we
+ up
+ our
+ game
+ across
+ every
+ element
+
+
+because
+ I
+ actually
+ think,
+ Nikolai,
+ that
+
+
+the
+ end-to-end
+ customer
+ experience,
+
+
+creating
+ a
+ differentiated
+ value
+
+
+proposition
+
+
+is
+ the
+ only
+ way
+ to
+ create
+ real
+ and
+
+
+lasting
+ competitive
+ advantage.
+
+
+>> Mhm.
+ So
+ now
+ you've
+ been
+ in
+ the
+ chair
+ for
+
+
+how
+ long?
+
+
+>> The
+ CEO
+ role?
+
+
+>> Yeah.
+
+
+>> About
+ 14
+ months.
+
+
+>> 14
+ months.
+
+
+>> Yep.
+
+
+>> And
+ before
+ that,
+ you
+ were
+ on
+ the
+ board
+
+
+for
+ how
+ many
+ years?
+
+
+>> Like
+ about
+ seven
+ years.
+
+
+>> Seven
+ years.
+ What
+ How
+ did
+ you
+ prepare
+
+
+for
+ the
+ CEO
+ role,
+ or
+ did
+ you
+ not
+ need
+ to
+
+
+do
+ that
+ given
+ that
+ you'd
+ been
+ on
+ the
+
+
+board?
+
+
+Like
+ what's
+ the
+ first
+ thing?
+ So
+ it's
+
+
+just
+ like,
+ Dan,
+ we
+ need
+ you
+ [laughter]
+
+
+as
+ a
+ savior
+ here
+ and
+ uh
+ we'll
+ put
+ you
+ in
+
+
+the
+ seat.
+ What
+ do
+ you
+ how
+ do
+ what
+ do
+ you
+
+
+do
+ then?
+
+
+>> Well,
+ you
+ know,
+ I've
+ been
+ a
+ CEO
+ for
+ 20
+
+
+plus
+ years,
+ so,
+ you
+ know,
+ I'm
+ used
+ to
+
+
+the
+ job.
+ I'm
+ used
+ to
+ the
+ pressures
+ of
+
+
+the
+ job.
+
+
+I
+ understand
+ what
+ it
+ entails.
+
+
+I'd
+ also
+ been
+ in
+ telecommunications
+ for
+
+
+like
+ 18,
+ 20
+ years
+ or
+ so,
+ so
+ I
+ knew
+ the
+
+
+industry
+ pretty
+ well.
+
+
+And
+ being
+ on
+ the
+ board,
+ I
+ knew
+ the
+
+
+management
+ team
+ and
+ to
+ what
+ you
+ were
+
+
+pointing
+ out
+ before,
+ I
+ saw
+ the
+ issues
+
+
+that
+ we
+ faced.
+ We
+ had
+ been
+ losing
+ market
+
+
+share
+
+
+>> Yeah.
+
+
+>> for
+ five
+ years.
+ We
+ had
+ gone
+ from
+ being
+
+
+number
+ one
+ in
+ market
+ cap
+ in
+ our
+ industry
+
+
+to
+ last.
+ Um
+ our
+ forward
+ PE
+ um
+ was
+ the
+
+
+worst
+ in
+ the
+ industry.
+
+
+Um
+ and
+ so
+ there
+ were
+ clearly
+ a
+ ton
+ of
+
+
+things
+ that
+ had
+ to
+ happen
+ and
+ needed
+ to
+
+
+happen
+ quickly.
+
+
+I
+ didn't
+ want
+ to
+ take
+ the
+ CEO
+ job.
+ Um
+ I
+
+
+was
+ very
+ happy
+ on
+ my
+ ranch.
+ Um
+ I've
+
+
+aspired
+ to
+ be
+ a
+ cowboy
+ for
+ a
+ long
+ time.
+
+
+Um
+
+
+>> Are
+ you
+ a
+ true
+ cowboy?
+
+
+>> No,
+ I'm
+ not
+ really
+ a
+ true
+ cowboy.
+
+
+>> Well,
+ you
+ got
+ some
+ cowboy
+ boots
+ on.
+
+
+>> I
+ do
+ have
+ the
+ cowboy
+ boots,
+ but
+ uh
+ you
+
+
+know,
+ if
+ you
+ look
+ at
+ my
+ roping
+ skills,
+
+
+you'll
+ know
+ I'm
+ not
+ a
+ true
+ cowboy.
+ Um
+
+
+>> Roping
+ skills,
+ that's
+ the
+ lesser.
+
+
+>> Yes,
+ yeah,
+ exactly.
+ Um
+ we
+ do
+ have
+ a
+
+
+working
+ cattle
+ ranch
+ uh
+ in
+ Montana.
+
+
+Yeah,
+ I'm
+ massively
+ in
+ love
+ with
+ my
+
+
+wife.
+ I
+ want
+ to
+ spend
+ as
+ much
+ time
+ as
+ I
+
+
+possibly
+ can
+ with
+ her.
+
+
+>> Mhm.
+
+
+>> But
+ I
+ felt
+ um
+
+
+an
+ obligation
+ to
+ uh
+ come
+ into
+ the
+ CEO
+
+
+role.
+ I
+
+
+>> So
+ then
+ you
+ take
+ the
+ role,
+ you
+ are
+ in
+
+
+the
+ office.
+ What
+ are
+ the
+ things
+ you
+ do?
+
+
+What
+ were
+ the
+ what's
+ been
+ the
+ things
+
+
+you've
+ done?
+
+
+>> Well,
+ I
+ think
+ the
+ first
+ steps
+ that
+ I
+ did
+
+
+was
+ kind
+ of
+ get
+ up
+ in
+ front
+ of
+ the
+
+
+company
+ and
+ lay
+ out
+ the
+ reality
+ of
+ what
+
+
+was
+ happening.
+
+
+Um
+ that's
+ not
+ always
+ an
+ easy
+ thing
+ for
+
+
+people
+ to
+ hear,
+ you
+ know,
+ it's
+ a
+ proud
+
+
+culture,
+ it's
+ a
+ iconic
+ company.
+ But
+ the
+
+
+fact
+ of
+ the
+ matter
+ is
+ we
+ were
+ losing
+ and
+
+
+uh
+ and
+ I
+ said
+ that
+ out
+ loud.
+ I
+ um
+ and
+ I
+
+
+think
+ that
+ was
+
+
+surprising
+ for
+ people
+ to
+ hear
+ it,
+ but
+
+
+also
+ refreshing
+ because
+ you
+ know,
+ most
+
+
+of
+ the
+ time
+ employees
+ know.
+
+
+>> But
+ they're
+ intelligent
+ people,
+ right?
+
+
+>> Right.
+ Yeah.
+ They
+ can
+ see
+ the
+ stock
+
+
+price
+ is
+ going
+ down.
+ They
+ can
+ see
+ that
+
+
+you're
+ losing
+ market
+ share
+ that
+ others
+
+
+are
+ putting
+ on
+ more
+ customers
+ than
+ we
+
+
+are.
+ Um
+ and
+ so
+ I
+ think
+ they
+ were
+
+
+relieved
+ to
+ hear
+ leadership
+ talk
+ about
+
+
+reality.
+
+
+>> Okay,
+ so
+ you
+ have
+ a
+ town
+ hall,
+ you
+ say,
+
+
+guys,
+ we
+ are
+ losing.
+
+
+>> Yeah,
+ but
+ not
+ just
+ that,
+ that
+ our
+
+
+culture
+ needed
+ to
+ change.
+ I
+ think
+ the
+
+
+culture
+ of
+ a
+ company
+ defines
+ whether
+ or
+
+
+not
+ it's
+ going
+ to
+ be
+ successful.
+
+
+Um
+ and
+ Verizon's
+ culture,
+ like
+ many
+ big
+
+
+companies,
+ and
+ maybe
+ you
+ struggle
+ with
+
+
+this
+ um
+ as
+ well,
+ but
+ like
+ many
+ big
+
+
+companies,
+ it
+ can
+ be
+ bureaucratic.
+ It
+
+
+can
+ be
+ slow
+ to
+ move.
+ In
+ fact,
+ it
+ was
+
+
+slow
+ to
+ move.
+ We
+ had
+ some
+ processes
+
+
+where
+ we
+ needed
+ 30
+ or
+ more
+ signatures
+ to
+
+
+actually
+ move
+ forward
+ with
+ the
+ process,
+
+
+which
+ was
+ crazy.
+
+
+We
+ were
+ risk
+ averse.
+ Um
+ we
+
+
+[clears throat]
+ did
+ not
+ like
+ to
+ do
+ much
+
+
+innovation
+ because
+ innovation's
+ a
+
+
+two-edged
+ sword.
+ It
+ can
+ fail
+ frequently
+
+
+as
+ well.
+ And
+ and
+ we
+ were
+ playing,
+ I
+
+
+would
+ say
+ not
+ to
+ lose,
+ not
+ playing
+ to
+
+
+win
+ uh
+ in
+ the
+ market.
+
+
+>> So
+ what
+ have
+ you
+ done
+ with
+ these
+ various
+
+
+things?
+ So
+ let's
+ just
+ unpack
+ it
+ a
+ bit.
+
+
+So
+ let's
+ start
+ with
+ speed.
+
+
+>> Yeah.
+
+
+>> How
+ do
+ you
+ get
+ the
+ speed
+ up
+ in
+ a
+ big
+
+
+company?
+ I
+ mean,
+ you're
+ more
+ than
+
+
+100,000
+ people
+ here.
+
+
+>> Yeah.
+ Well,
+ we
+ were
+ uh
+ more
+ than
+
+
+100,000.
+ Um
+ you
+ know,
+ we
+ did
+ um
+
+
+a
+ pretty
+ large
+ layoff
+ when
+ I
+ first
+ came
+
+
+in.
+
+
+That
+ was
+ to
+ drive
+ about
+ $5
+ billion
+ in
+
+
+OpEx
+ savings
+ so
+ we
+ could
+ reinvest
+ back
+
+
+in
+ the
+ business.
+ But
+ it
+ also
+ was
+ to
+
+
+unclog
+ the
+ machine
+ as
+ well.
+
+
+You
+ know,
+ sometimes
+ less
+ is
+ more.
+ Um
+ and
+
+
+you
+ know,
+ what
+ I
+ found
+ is
+ as
+ we
+ did
+ the
+
+
+layoffs,
+ um
+ [gasps]
+ we
+ were
+ able
+ to
+ take
+
+
+team
+ sizes
+ down.
+ We
+ started
+ to
+ use
+
+
+technology.
+ Like,
+ I'll
+ give
+ you
+ an
+
+
+example.
+
+
+We
+ completed
+ our
+ AI
+ tech
+ stack
+ uh
+ in
+ 9
+
+
+months.
+
+
+Before
+ I
+ came
+ in,
+ our
+ AI
+ tech
+ stack,
+ the
+
+
+code
+ name
+ for
+ it
+ was
+ Project
+ Vegas,
+ and
+
+
+it
+ had
+ a
+ 5-year
+ timeline
+ on
+ it.
+ I
+ came
+
+
+in,
+ I
+ said
+ like
+ 5
+ years
+ is
+ crazy.
+ Like
+
+
+with
+ the
+ pace
+ of
+ change
+ of
+ technology
+
+
+right
+ now,
+
+
+I
+ I
+ want
+ to
+ measure
+ things
+ in
+ weeks,
+ not
+
+
+years.
+ Um
+ and
+ so
+ um
+ I
+ think
+ just
+ the
+
+
+expectation
+
+
+what
+ I
+ am
+ looking
+ for.
+ Like
+ I
+ I
+ don't
+
+
+want
+ to
+ see
+ presentations
+ anymore
+ where
+
+
+people
+ tell
+ me
+ here's
+ the
+ process
+ we're
+
+
+doing,
+ here's
+ all
+ the
+ hard
+ work
+ we're
+
+
+doing
+ to
+ get
+ this
+ done.
+
+
+I
+ want
+ to
+ understand
+ what
+ are
+ the
+
+
+timelines,
+ what
+ are
+ the
+ results
+ that
+ we
+
+
+expect,
+ who
+ owns
+ it,
+ and
+ that's
+ what
+ I
+
+
+want
+ readouts
+ on.
+ And
+ so
+
+
+>> So
+ you
+ come
+ into
+ a
+ presentation
+ to
+ say,
+
+
+guys,
+ you
+ don't
+ have
+ five
+ years,
+ you
+ got
+
+
+one
+ year.
+
+
+>> Uh
+
+
+the
+ max
+ case
+ for
+ me
+ is
+ one
+ year.
+ Like
+ I
+
+
+really
+ want
+ to
+ see
+ things
+ in
+ months
+ uh
+
+
+and
+ weeks,
+ not
+ in
+ years.
+ In
+ fact
+
+
+>> But
+ specifically,
+ how
+ do
+ you
+ get
+ how
+ do
+
+
+you
+ get
+ that
+ speed?
+ I
+ mean,
+ how
+ do
+ you
+
+
+what
+ are
+ the
+ kind
+ of
+ things
+ that
+ you
+
+
+tell
+ people?
+ How
+ do
+ you
+ get
+ them
+ to
+ move
+
+
+faster?
+
+
+>> Well,
+ [gasps]
+
+
+first
+ you
+ have
+ to
+ have,
+ you
+ know,
+ a
+ tech
+
+
+stack
+ that
+ enables
+ you
+ to
+ go
+ and
+ do
+
+
+that,
+ which
+ is
+ one
+ of
+ the
+ things
+ that
+ we
+
+
+did.
+ We
+ now
+ have
+
+
+um
+ in
+ our
+ marketing
+ teams
+ a
+ um
+
+
+[clears throat]
+ a
+ program
+ we
+ call
+
+
+amplify
+ where
+ instead
+ of
+ going
+ after
+ 15
+
+
+macro
+ segments,
+ we
+ can
+ go
+ after
+ 10,000
+
+
+micro
+ segments.
+
+
+Instead
+ of
+ launching
+ go-to-market
+
+
+programs
+ in
+ four
+ to
+ six
+ weeks,
+ we
+ can
+
+
+now
+ do
+ them
+ in
+ two
+ days.
+ And
+ instead
+ of
+
+
+having
+ 30
+ people
+ in
+ a
+ room
+ debating
+
+
+that,
+ we
+ now
+ have
+ one
+ to
+ two
+ people
+
+
+doing
+ that
+ using
+ the
+ technology.
+
+
+That's
+ really
+ like
+ my
+ expectation
+ is
+ we
+
+
+start
+ to
+ think
+ in
+ terms
+ of
+ 10x
+
+
+improvement,
+ not
+ incremental
+
+
+improvement.
+ Like
+ how
+ do
+ we
+ radically
+
+
+rethink
+ processes?
+
+
+Because
+ Nikolai,
+ as
+ you
+ know,
+ the
+ pace
+
+
+of
+ change
+ external
+ right
+ now
+ is
+
+
+ferocious.
+ I
+ mean,
+ you
+ have
+ new
+ models
+
+
+coming
+ out
+ every
+ couple
+ of
+ weeks.
+ They
+
+
+used
+ to
+ come
+ out
+ every
+ couple
+ of
+ months.
+
+
+Um
+ the
+ capabilities,
+
+
+the
+ threats
+ to
+ us,
+ we
+ can't
+ just
+ think
+
+
+about
+ what
+ are
+ AT&T
+ and
+ T-Mobile
+ doing.
+
+
+We
+ now
+ need
+ to
+ look
+ across
+ the
+
+
+technological
+ ecosystem,
+ what's
+
+
+happening
+ politically,
+ geopolitically,
+
+
+and
+ really
+ take
+ all
+ of
+ those
+ things
+ and
+
+
+not
+ think
+ about
+ annual
+ plans
+ because
+
+
+that's
+ kind
+ of
+ almost
+ quaint
+ thing
+ these
+
+
+days,
+ but
+ really
+ like
+ what
+ are
+ we
+ trying
+
+
+to
+ go
+ do?
+
+
+And
+ then
+ be
+ humble
+ enough
+ if
+ things
+
+
+change
+ to
+ rapidly
+ adjust
+ and
+ um
+ and
+
+
+rapidly
+ respond.
+ Really
+ try
+ to
+ shape
+ the
+
+
+market,
+ not
+ react
+ to
+ it.
+
+
+>> You
+ also
+ mentioned
+ bureaucracy.
+ What
+ are
+
+
+the
+ keys
+ to
+ simplification
+ and
+ getting
+
+
+bureaucracy
+ down?
+
+
+>> I
+ think
+ one,
+ you
+ need
+ to
+ bring
+ in
+ the
+
+
+right
+ leaders
+ to
+ go
+ do
+ that.
+
+
+Um
+ you
+ know,
+ I've
+ replaced
+ um
+ half
+ of
+
+
+the
+ leadership
+ team
+ since
+ I've
+ been
+
+
+here.
+
+
+>> At
+ the
+ top
+ or
+ all
+ the
+ way
+ down?
+
+
+>> At
+ the
+ top.
+ Yep.
+ Um
+
+
+and
+ they
+ come
+ in
+ with
+
+
+a
+ different
+ kind
+ of
+ attitude.
+ I
+ I
+
+
+brought
+ in
+ a
+ lot
+ of
+ people
+ from
+ Silicon
+
+
+Valley
+ who
+ know
+ that
+ you
+ need
+ to
+ move
+ at
+
+
+a
+ different
+ metabolic
+ speed.
+ Um
+ I
+
+
+I'm
+
+
+I
+ think
+ of
+ myself
+ as
+ a
+ reasonably
+ nice
+
+
+guy,
+ but
+ I
+ am
+ very
+ competitive
+ and
+ I'm
+
+
+very
+ intense.
+ Um
+ and
+ so
+ that
+ intensity,
+
+
+you
+ know,
+ is
+ something
+ that
+ I
+ push
+ all
+
+
+the
+ time.
+ And
+ I
+ also
+ push
+ the
+ team
+ that
+
+
+I
+ want
+ to
+ see
+ them
+ playing
+ to
+ win.
+ I
+
+
+want
+ them
+ to
+ imagine
+ like
+ what
+ it
+ means
+
+
+to
+ win
+ in
+ the
+ market.
+ Not
+ what
+ it
+ means
+
+
+to
+ incrementally
+ improve,
+ but
+ what
+ does
+
+
+it
+ take
+ to
+ become
+
+
+a
+ market
+ leader?
+ Like
+
+
+>> How
+ much
+ How
+ much
+ change
+ did
+ you
+ need
+ to
+
+
+make
+ uh
+ in
+ the
+ mid-layer
+ management
+
+
+teams?
+
+
+>> Pretty
+ significant.
+ We've
+ taken
+ out
+ um
+
+
+about
+ 22%
+
+
+of
+ the
+ management
+ structure
+ um
+ in
+
+
+>> And
+ what
+ are
+ the
+
+
+>> of
+ the
+ new
+ leaders?
+
+
+>> Um
+ I
+ want
+ them
+ to
+ understand
+
+
+that
+ speed
+ is
+ our
+ moat,
+ that
+ we
+ need
+ to
+
+
+move
+ quickly.
+ I
+ want
+ them
+ to
+ take
+ um
+
+
+measured
+ risks.
+ Like
+ I
+ I'm
+ when
+ I
+ talk
+
+
+about
+ not
+ being
+ risk
+ averse,
+ that
+ that's
+
+
+a
+ spectrum.
+
+
+Like
+ when
+ it
+ comes
+ to
+ the
+ integrity
+ of
+
+
+our
+ financial
+ results,
+ cyber
+ security,
+
+
+compliance,
+
+
+I'm
+ a
+ one
+ on
+ like
+ there's
+ no
+ tolerance
+
+
+for
+ risk
+ in
+ those
+ things.
+
+
+But
+ when
+ it
+ comes
+ to
+ trying
+ new
+ things,
+
+
+like
+ I'm
+ an
+ eight
+ or
+ a
+ nine.
+ I
+ I'm
+ okay
+
+
+with
+ failing
+ at
+ some
+ of
+ those
+ things.
+
+
+>> Yeah.
+
+
+>> But
+ I
+ want
+ to
+ learn
+ from
+ them
+ and
+ move
+
+
+fast.
+ And
+ I
+ need
+ people
+ who
+ have
+ that
+
+
+same
+ sense
+ of
+ urgency
+ and
+ that
+
+
+willingness
+
+
+to
+
+
+to
+ continually
+ push.
+ Now,
+ I
+ say
+
+
+something
+ inside
+ the
+ company
+ that,
+ you
+
+
+know,
+ heaven
+ and
+ hell
+
+
+is
+ the
+ same
+ place.
+ It's
+ just
+ heaven
+ for
+
+
+some
+ and
+ hell
+ for
+ others.
+ Like
+ if
+ you're
+
+
+into,
+ [clears throat]
+
+
+you
+ know,
+ maybe
+ doing
+ the
+ best
+ work
+ of
+
+
+our
+ lives,
+ redefining
+ the
+ industry,
+
+
+pushing
+ hard,
+ working
+
+
+harder
+ than
+ we've
+ ever
+ worked,
+ but
+
+
+hopefully
+ creating
+ something
+ that
+ nobody
+
+
+expects
+ from
+ us.
+
+
+This
+ is
+ heaven
+ for
+ you.
+
+
+>> Mhm.
+
+
+>> But
+ if
+ you
+ don't
+ like
+ working
+ over
+
+
+weekends
+ and
+ you
+ don't
+ like
+ intensity
+
+
+and
+ you
+ don't
+ like
+ like
+ ever
+ failing,
+
+
+this
+ is
+ probably
+ not
+ the
+ right
+ place
+ for
+
+
+you.
+
+
+>> We
+ uh
+ met
+ in
+ Davos
+ in
+ January
+ and
+ we
+
+
+agreed
+ that
+ we
+ should
+ do
+ a
+ podcast
+ and
+
+
+you
+ said,
+ well,
+ let's
+ do
+ it
+ in
+ the
+
+
+autumn
+ because
+ then
+ we
+ will
+ have
+ turned
+
+
+things
+ around.
+
+
+>> Yeah.
+ [gasps]
+
+
+>> Uh
+
+
+>> I
+ hopefully
+ have
+ turned
+ things
+ around.
+
+
+>> Hopefully
+ turned
+ around.
+ But
+ you
+ know,
+
+
+so
+ when
+ you
+ put
+ these
+ changes
+ in
+ place,
+
+
+how
+ um
+ predictable
+ is
+ it
+ that
+ things
+
+
+will
+ improve?
+
+
+>> [sighs]
+
+
+[gasps]
+
+
+>> You
+ play,
+ you
+ know,
+ the
+ playbook.
+
+
+>> Yeah.
+
+
+>> Tell
+ me
+ about
+ the
+ playbook
+ and
+ where
+
+
+have
+ you
+ seen
+ it
+ work
+ before?
+
+
+>> Well,
+ I've
+ had
+ a
+ pretty
+ long
+ career
+ and
+
+
+I've
+ seen
+ a
+ lot
+ of
+ things
+ that
+ have
+
+
+worked
+ and
+ a
+ lot
+ of
+ things
+ that
+ haven't
+
+
+worked.
+ Um,
+ and
+ I
+ think
+ you
+ learn
+ as
+
+
+much
+ from
+ the
+ things
+ that
+ haven't
+ worked
+
+
+as
+ you
+ do
+ from
+ the
+ things
+ that
+ have
+
+
+worked.
+ Um,
+ and
+
+
+you
+ know,
+ I'm
+ a
+ very
+ analytical,
+
+
+data-driven
+ person.
+ You
+ know,
+ in
+ today's
+
+
+world,
+ you
+ can
+ do
+ a
+ ton
+ of
+ market
+
+
+research.
+ You
+ can
+ do
+ a
+ lot
+ of
+ A/B
+
+
+testing.
+ You
+ can
+ do
+ champion
+ challenger
+
+
+types
+ of
+ things.
+ But
+ anytime
+ you
+ press
+
+
+the
+ button
+ and
+ release
+ something
+ into
+
+
+the
+ market,
+ you
+ know,
+ you're
+ hopeful,
+
+
+but
+ you've
+ got
+ to
+ be
+ ready
+ to
+ move
+ and
+
+
+adjust
+ on
+ that.
+
+
+I
+ would
+ say
+
+
+I'm
+ pleased
+ with
+ where
+ we
+ are
+ right
+ now.
+
+
+It's
+ gone
+ faster
+ than
+ I
+ imagined,
+ um,
+ in
+
+
+terms
+ of
+ the
+ turnaround.
+
+
+Um,
+ but
+ this
+ is
+ probably
+ the
+ time
+ that,
+
+
+you
+ know,
+ I
+ get
+ most
+ concerned
+ when
+
+
+things
+ are
+ going
+ really
+ or
+ starting
+ to
+
+
+go
+ really
+ well.
+ Like,
+ you
+ know,
+ we
+ had
+ a
+
+
+really
+ good
+ quarter
+ last
+ quarter.
+ We
+ can
+
+
+talk
+ about
+ that.
+ I
+ want
+ to
+ be
+ sure
+ that
+
+
+there
+ is
+ no
+ complacency
+ around
+ that.
+
+
+Things
+ are
+ going
+ well,
+ but
+ now
+ we
+ need
+
+
+to
+ double
+ down
+ again
+ and
+ take
+ it
+ up
+
+
+another
+ gear
+ or
+ two.
+ And
+ so,
+ you
+ know,
+
+
+as
+ I've
+ told,
+ you
+ know,
+ my
+ my
+ team,
+ um,
+
+
+and
+ all
+ of
+ our,
+ you
+ know,
+ leadership
+
+
+team
+ as
+ well
+ as
+ the
+ company,
+
+
+our
+ intensity
+ is
+ going
+ to
+ go
+ up.
+ We
+
+
+cannot
+ rest
+ for
+ a
+ second.
+ Um,
+ but
+ you
+
+
+know,
+ there's
+ a
+ sense
+ of
+ pride
+ inside
+
+
+the
+ company
+ right
+ now.
+ They
+ see
+ that
+ we
+
+
+actually
+ can
+ win
+ in
+ the
+ market.
+ Yeah.
+
+
+>> Well,
+ it's
+ fun
+ to
+ win,
+ right?
+ It's
+ fun
+
+
+to
+ be
+ the
+ champion.
+
+
+>> Nobody
+ wants
+ to
+ be
+ on
+ a
+ losing
+ team.
+
+
+What
+ what
+ I
+ told
+ the
+ team
+ is
+ I
+ don't
+
+
+want
+ to
+ be
+ a
+ six
+ and
+ three
+ team,
+ you
+
+
+know,
+ like
+ that's
+ a
+ winning
+ team,
+ but
+
+
+nobody
+ remembers
+ a
+ six
+ and
+ three
+ team.
+
+
+And
+ I
+ know
+ this
+ may
+ be
+ aiming
+ high,
+ but
+
+
+I
+ I
+ [clears throat]
+ actually
+ want
+ us
+ to
+
+
+be
+ national
+ champions.
+ And
+ national
+
+
+champions
+ means
+ that
+ every
+ position
+
+
+needs
+ to
+ be
+ a
+ high
+ performer.
+
+
+And
+ my
+ view
+ of
+ this
+ is
+ like
+ mediocre
+
+
+performers
+ and
+ high
+ performers
+ do
+ not
+
+
+mix
+ well.
+ And
+ like
+ my
+ expectation
+ is
+
+
+quite
+ high
+ and
+ we
+ need
+ to
+ have
+ high
+
+
+expectations
+ of
+ our
+ folks
+ and
+ make
+ sure
+
+
+that
+ they
+ are
+ aligned
+ with
+ what
+ we're
+
+
+trying
+ to
+ do,
+ that
+ they're
+ aligned
+
+
+culturally
+ with
+ what
+ we
+ want
+ to
+ go
+ do.
+
+
+>> When
+ you
+ say
+ that
+ high
+ performance
+ and
+
+
+[clears throat]
+ mediocre
+ performance
+ uh
+
+
+don't
+ mix,
+ why
+ is
+ that?
+
+
+>> Because
+ high
+ performers
+ are
+ working
+ all
+
+
+the
+ time
+ then
+ and
+ mediocre
+ performers
+
+
+tend
+ to
+ hold
+ back
+ the
+ team.
+ Like
+ it
+ used
+
+
+to
+ be
+ when
+ one
+ of
+ our
+ competitors
+
+
+did
+ some
+ kind
+ of
+ promotional
+ offering
+
+
+that
+ it
+ would
+ take
+ us
+ two
+ to
+ three
+ weeks
+
+
+to
+ respond
+ to
+ that.
+
+
+We
+ now
+ respond
+ to
+ that
+ within
+ two
+ hours.
+
+
+And
+ so
+ like
+ that's
+ the
+ expectation
+ right
+
+
+now.
+ Like
+
+
+because
+ I
+ want
+ to
+ change
+ the
+ face
+ of
+
+
+competition.
+ I
+ don't
+ want
+ the
+ nature
+ of
+
+
+competition
+ within
+ the
+ mobile
+ network
+
+
+industry
+ to
+ be
+ one
+ of
+ promotions
+ because
+
+
+that's
+ not
+ competitive
+ advantage.
+ That's
+
+
+just
+
+
+>> The
+ funny
+ the
+ funny
+ The
+ funny
+ thing
+
+
+The
+ funny
+ thing
+ The
+ funny
+ thing
+ is
+ that
+
+
+high
+ performers
+ don't
+ particularly
+ like
+
+
+to
+ work
+ with
+ mediocre
+ performers,
+ but
+
+
+mediocre
+ performers
+ don't
+ particularly
+
+
+like
+ to
+ work
+ with
+ high
+ performers
+
+
+either.
+
+
+>> No,
+ they
+ do
+ not.
+ [laughter]
+
+
+>> It's
+ not
+ a
+ happy
+ mix,
+ right?
+
+
+>> No,
+ it's
+ a
+ terrible
+ mix.
+
+
+>> You
+ mentioned
+ that
+ some
+ things
+ have
+
+
+worked.
+ Uh
+ so
+ in
+ the
+ past
+ you've
+ seen
+
+
+that
+ some
+ things
+ have
+ worked,
+ some
+
+
+things
+ haven't
+ worked.
+ What
+ what
+ are
+ the
+
+
+kind
+ of
+ things
+ that
+ haven't
+ worked
+ for
+
+
+you
+ earlier?
+
+
+>> You
+ know,
+ sometimes
+ you
+ put
+ out
+ a
+ uh
+ a
+
+
+strategy
+ um
+ [snorts]
+ uh
+ in
+ place.
+ It
+ may
+
+
+involve
+ certain
+ elements
+ of
+ your
+ value
+
+
+proposition
+ and
+ they
+ just
+ don't
+ resonate
+
+
+with
+ customers
+ and
+ you
+ put
+ time
+ and
+
+
+effort.
+ They've
+ told
+ you
+ like
+ choice
+
+
+matters
+ to
+ them
+ and
+ then
+ you
+ give
+ them
+ a
+
+
+ton
+ of
+ choice
+ and
+ it's
+ too
+ complicated
+
+
+for
+ them
+ to
+ figure
+ out.
+ There's
+ too
+ much
+
+
+choice
+ that
+ you've
+ actually
+ given.
+ And
+
+
+so
+ really
+ trying
+ to
+
+
+and
+ I'm
+ a
+ big
+ [clears throat]
+ proponent
+
+
+of
+ simple
+
+
+is
+ way
+ better
+ than
+ complex.
+
+
+Even
+ if
+ customers
+ say
+ they
+ want
+ tons
+ of
+
+
+choices,
+ simplify
+ it,
+ make
+ it
+ easy
+ uh
+
+
+for
+ them.
+ And
+ so
+ [gasps]
+ we
+ in
+ today
+
+
+the
+ things
+ that
+ you
+ can
+ do
+
+
+utilizing
+
+
+data,
+ formatted
+ data
+ and
+ AI
+ models
+
+
+uh
+ is
+ [gasps]
+ incredible.
+
+
+>> We'll
+ we'll
+ go
+ with
+ that.
+ Just
+ one
+ one
+
+
+question
+ beforehand.
+ Where
+ in
+ your
+
+
+career
+ did
+ you
+ learn
+ that
+ simple
+ was
+
+
+better?
+
+
+>> Probably
+
+
+early
+ on
+ when
+ I
+ was
+ running
+ Virgin
+
+
+Mobile.
+ Um
+ and
+ we
+ just
+ did
+ a
+ very
+ simple
+
+
+pricing
+ plan
+ that
+ just
+ broke
+ through
+
+
+everything
+ and
+ we
+ took
+ away
+ like
+ all
+ of
+
+
+these
+ superfluous
+ fees
+ and
+ other
+ things
+
+
+and
+ just
+ made
+ it
+ simple.
+
+
+It
+ was
+ a
+ little
+ more
+ expensive
+ because
+
+
+we
+ had
+ done
+ away
+ with
+ all
+ the
+ fees,
+ but
+
+
+people
+ responded
+ to
+ that
+ uh
+
+
+tremendously.
+ And
+ so
+ I
+ also
+ find
+ that
+
+
+just
+
+
+people
+ can
+ execute
+ better
+ against,
+ you
+
+
+know,
+ a
+ relatively
+ straightforward
+ task.
+
+
+You
+ know,
+ if
+ it
+ becomes
+ too
+ complex,
+
+
+then
+ it
+ takes
+ longer.
+
+
+You
+ know,
+ there
+ are
+ so
+ many
+ dependencies
+
+
+that
+ come
+ across.
+ So
+ I
+ like
+ to
+ be
+ pretty
+
+
+focused
+ on
+ here's
+ what
+ we're
+ trying
+ to
+
+
+get
+ done.
+ Here
+ are
+ the
+ programs
+ that
+ we
+
+
+have
+ um
+ and
+ let's
+ go
+ after
+ them.
+ And
+
+
+again,
+ if
+ they
+ work,
+ great,
+ let's
+ double
+
+
+down
+ on
+ them.
+ If
+ they
+ don't
+ work,
+ let's
+
+
+be
+ humble
+ enough
+ to
+ admit
+ it
+ and
+ move
+ on
+
+
+to
+ the
+ next
+ thing.
+
+
+>> Mm.
+ Let's
+ um
+ talk
+ about
+ AI.
+ You
+ say
+ you
+
+
+want
+ Verizon
+ to
+ be
+ AI
+ native
+ in
+ three
+
+
+years
+ time.
+ What
+ does
+ it
+ mean
+ to
+ be
+ AI
+
+
+native?
+
+
+>> It
+ means
+ that
+ we
+
+
+integrate
+ AI
+ into
+ all
+ elements
+ of
+ the
+
+
+Verizon
+ organization,
+ the
+ way
+ that
+ we
+
+
+um
+
+
+go
+ to
+ market
+ and
+ segment
+ customers.
+ So
+ I
+
+
+want
+ our
+ network
+
+
+to
+ be
+ fully
+ autonomous
+
+
+using
+ AI.
+
+
+It
+ used
+ to
+ be
+
+
+literally
+ only
+ a
+ year
+ and
+ a
+ half
+ ago,
+ we
+
+
+would
+ look
+ at
+ Manhattan
+
+
+and
+ it
+ would
+ all
+ be
+ green
+ and
+ we'd
+ be
+
+
+go,
+ great,
+ you
+ know,
+ we're
+ serving
+
+
+Manhattan
+ well.
+
+
+Today,
+ with
+ the
+ data
+ and
+ information
+ we
+
+
+have,
+ we
+ look
+ building
+ by
+ building,
+
+
+floor
+ by
+ floor
+ as
+ to
+ what
+ our
+
+
+performance
+ is.
+ And
+ so
+ if
+ we
+ see
+ on
+ the
+
+
+second
+ floor
+ of
+ the
+ building
+ next
+ door
+
+
+that
+ our
+ performance
+ isn't
+ well,
+ we
+ then
+
+
+understand
+ like
+ do
+ we
+ not
+ have
+ a
+ radio
+
+
+access
+ point
+ that
+ is
+ pointing
+ there?
+ Did
+
+
+another
+ building
+ come
+ up
+ in
+ front
+ of
+ it?
+
+
+And
+ so
+ we
+ have
+ so
+ much
+ more
+ data
+ and
+
+
+information
+ and
+ we
+ can
+ autonomously
+
+
+react
+ to
+ it
+ even
+ before
+ customers
+ start
+
+
+complaining
+ to
+ us.
+
+
+Our
+ marketing,
+ you
+ know,
+ I
+ gave
+ you
+ that
+
+
+example.
+ We
+ like
+ my
+
+
+ultimate
+ goal
+ is
+ a
+ project
+ we
+ have
+
+
+inside
+ the
+ company
+ called
+ every
+ customer
+
+
+has
+ a
+ name.
+
+
+And
+ it's
+ basically
+ subsegmenting
+ to
+ the
+
+
+individual
+ customer.
+ Right
+ now,
+ with
+ now
+
+
+again
+ utilizing
+ AI,
+ I
+ have
+ 300
+ to
+ 400
+
+
+data
+ points
+ on
+ each
+ individual.
+
+
+So
+ when
+ you
+ call
+ in
+ to
+ customer
+ service
+
+
+now,
+ instead
+ of
+ just
+ kind
+ of
+ knowing
+
+
+your
+ phone
+ number
+ and
+ the
+ plan
+ you're
+ on
+
+
+and
+ maybe
+ your
+ phone,
+ I
+ kind
+ of
+ know
+ are
+
+
+your
+ kids
+ on
+ your
+ service
+ plan?
+ What
+
+
+streaming
+ services
+ do
+ you
+ use?
+ What
+
+
+router
+ do
+ you
+ have
+ in
+ your
+ house?
+ What
+
+
+>> Mm.
+
+
+>> what
+ phone
+ do
+ you
+ have?
+ And
+ I
+ can
+ use
+ AI
+
+
+now
+
+
+to
+ efficiently
+ and
+ rapidly
+ respond
+ and
+
+
+accurately
+ respond
+ to
+ your
+ needs.
+ So
+
+
+everything
+ inside
+ Verizon,
+ we
+ want
+ to
+
+
+infuse
+ with
+ the
+ technology
+ of
+ our
+ day.
+
+
+It
+ will
+ make
+ us
+ way
+ more
+ efficient,
+ way
+
+
+better
+ to
+ satisfy
+ customers
+ and
+ enable
+
+
+us
+ to
+ extend
+ our
+ value
+ proposition
+
+
+beyond
+ connectivity.
+
+
+>> This
+ increased
+ capacity
+ that
+ AI
+ uh
+ gives
+
+
+you,
+ how
+ are
+ you
+ going
+ to
+ use
+ it?
+ Will
+
+
+you
+ reduce
+ the
+ number
+ of
+ people
+ or
+ will
+
+
+you
+ make
+ the
+ company
+ stronger?
+
+
+>> Both.
+
+
+Uh
+ that's
+ the
+ simple
+ answer
+ uh
+ to
+ your
+
+
+question.
+
+
+I
+ think
+ it's
+ inevitable
+ um
+ that
+ certain
+
+
+functions
+ will
+ become
+ more
+ efficient,
+
+
+read
+ that
+ to
+ be
+ less
+ people
+ uh
+ in
+ that.
+
+
+But
+ when
+ somebody
+ asks
+ me
+ like,
+ what
+
+
+trade-offs
+ would
+ you
+ make
+ to
+ be
+ more
+
+
+efficient?
+ Like
+ the
+ answer
+ to
+ that
+ is
+ no
+
+
+trade-offs.
+ Like
+ customer
+ satisfaction
+
+
+has
+ to
+ go
+ up
+
+
+>> Mm.
+
+
+>> when
+ we
+ implement
+ AI.
+ If
+ it
+ goes
+ down,
+ I
+
+
+don't
+ care
+ if
+ we're
+ more
+ efficient,
+
+
+that's
+ not
+ satisfactory.
+
+
+>> One
+ kind
+ what
+ kind
+ of
+ productivity
+ gains
+
+
+do
+ you
+ think
+ you
+ get
+ from
+ AI
+ now
+ in
+ a
+
+
+year?
+
+
+>> A
+ year
+ from
+ now?
+
+
+>> Yeah.
+
+
+>> It
+ depends
+ on
+ the
+ function,
+ but
+ like
+ in
+
+
+customer
+ service,
+
+
+I'd
+ say
+ 50%
+ plus
+ productivity
+ gains
+ with
+
+
+customer
+ satisfaction
+ scores
+ going
+ up
+
+
+pretty
+ dramatically.
+
+
+>> And
+ if
+ you
+ were
+ to
+ put
+ a
+ number,
+ mix
+ it
+
+
+all
+ in
+ for
+ the
+ whole
+ group,
+ what
+ do
+ you
+
+
+think
+ um
+ [snorts]
+ if
+ if
+ to
+ put
+ a
+
+
+theoretical
+ number
+ on
+ it,
+ what
+ do
+ you
+
+
+think?
+
+
+>> Um
+
+
+We're
+ going
+ through
+ that
+ exercise
+ right
+
+
+now.
+
+
+I'm
+ not
+ looking
+ at
+ individuals,
+ I'm
+
+
+looking
+ at
+ tasks.
+ Like
+ what
+ percent
+ of
+
+
+tasks
+
+
+can
+ be
+ automated
+
+
+through
+ the
+ use
+ of
+ AI?
+
+
+I
+ do
+ think
+
+
+by
+ the
+ end
+ of
+ 27
+
+
+any
+ tasks
+ done
+ behind
+ a
+ keyboard
+
+
+can
+ probably
+ be
+ done
+
+
+with
+ a
+ AI
+ agent
+
+
+more
+ efficiently,
+
+
+faster,
+
+
+um
+ and
+ with
+ better
+ output.
+
+
+And
+ so,
+ you
+ know,
+ I
+
+
+believe
+ based
+ on
+ all
+ my
+ conversations
+
+
+inside
+ the
+ AI
+ ecosystem,
+
+
+and
+ I'm
+ quite
+ close
+ with
+ most
+ of
+ the
+
+
+CEOs
+ there,
+
+
+that
+ we'll
+ hit
+
+
+AGI
+
+
+in
+ the
+ next
+ one
+ to
+ three
+ years.
+ Three
+
+
+years
+ at
+ the
+ at
+ the
+
+
+kind
+ of
+ worst
+ case
+ scenario,
+
+
+probably
+ in
+ the
+ next
+ one
+ to
+ two
+ years.
+
+
+And
+ that's
+ where
+ machines
+ will
+ do
+ most
+
+
+tasks
+ better
+ than
+ we
+ can.
+
+
+>> So
+ what
+ so
+ AGI
+ are
+ so
+ artificial
+ general
+
+
+intelligence,
+ ie
+ that
+ they
+ are,
+ you
+
+
+know,
+ more
+ intelligent
+ than
+ us.
+ What
+
+
+what
+ what
+ is
+ that
+ change
+ going
+ to
+ imply
+
+
+for
+ you?
+
+
+>> Well,
+ it's
+ going
+ to
+ be
+ profound
+ across
+
+
+all
+ businesses.
+
+
+>> In
+ what
+ ways
+ for
+ you?
+
+
+>> I
+ think
+ it
+ will
+ enable
+ us
+
+
+to
+ do
+ things
+ that
+
+
+we
+ probably
+ never
+ imagined
+ before.
+ I
+
+
+think
+
+
+what
+ Verizon
+ will
+ be
+ able
+ to
+ do
+ in
+ the
+
+
+future
+ is
+ not
+ just
+ provide
+
+
+superior
+
+
+connectivity
+ solutions
+ for
+
+
+our
+ customers
+
+
+consumers
+ and
+ businesses.
+ And,
+ you
+ know,
+
+
+there
+ we
+ have
+ big
+ ambitions
+ on
+ that.
+ Um,
+
+
+but
+ that
+ we
+ will
+ be
+ able
+ to
+ offer
+
+
+different
+ types
+ of
+ plans
+ and
+ services
+
+
+in
+ a
+ digital
+ age
+ where
+ you'll
+ have
+ maybe
+
+
+5
+ to
+ 10
+ times
+ more
+ agents
+
+
+uh
+ on
+ the
+ network
+ than
+ you
+ have
+ humans.
+
+
+Um,
+ and
+ so
+ how
+ do
+ we
+ create
+
+
+environments
+ using
+ our
+ network,
+ using
+
+
+our
+ own
+ internal
+ systems
+ and
+ extend
+ them
+
+
+out
+ to
+ customers
+ where
+ they
+ can
+ control
+
+
+their
+ agents
+ in
+ a
+ safe,
+ secure
+
+
+environment
+ that
+ they
+ can
+ use
+ our
+
+
+sandboxes,
+ they
+ can
+ use
+ our
+
+
+identification
+ for
+ their
+ agents.
+
+
+Can
+ use
+ our
+ security
+ uh
+ [gasps]
+ around
+
+
+those
+ agents
+ that
+ we
+ have
+ separate
+ and
+
+
+distinct
+ plans
+ for
+ agents.
+ You
+ know,
+ we
+
+
+have
+ voice
+ plans
+ today,
+ data
+ plans
+
+
+today,
+ but
+ they're
+ going
+ to
+ need
+ to
+ be
+
+
+plans
+ for
+ agents
+ as
+ well.
+
+
+>> Do
+ you
+ do
+ a
+ separate
+ plan
+ for
+ an
+ agent
+
+
+today?
+
+
+>> We
+ don't.
+
+
+>> Do
+ you
+ Do
+ you
+ think
+ you're
+ Do
+ you
+ think
+
+
+the
+ fact
+ that
+ you
+ know
+ uh
+ so
+ many
+ people
+
+
+in
+ Silicon
+ Valley
+ has
+ helped
+ inform
+ what
+
+
+you're
+ doing
+ now
+ at
+ Verizon?
+
+
+>> Yeah,
+ it's
+ clearly
+ an
+ advantage
+ coming
+
+
+from
+ the
+ valley
+ uh
+ here.
+
+
+>> Are
+ you
+ uh
+ when
+ you
+ look
+ at
+ other
+
+
+companies
+ and
+ the
+ urgency
+ by
+ which
+ they
+
+
+implement
+ AI,
+ what
+ are
+ your
+ reflections?
+
+
+>> Um
+
+
+like
+ I
+ try
+ never
+ to
+
+
+put
+ my
+ self
+ in
+ other
+ people's
+ shoes
+ cuz
+
+
+I
+ never
+ can
+ really
+ see
+ what
+ they
+ see
+
+
+exactly.
+ I
+ can
+ only
+ really
+ speak
+ for
+
+
+myself
+ and
+ what's
+ happening
+ here.
+ But
+
+
+here
+ here's
+ what
+ I
+ think
+ overall
+ to
+
+
+generalize
+ it
+ a
+ little
+ bit,
+ even
+ though
+
+
+I
+ know
+ you
+ want
+ specifics,
+ but
+ to
+
+
+generalize
+ it
+ a
+ little
+ bit.
+ I
+ think
+ the
+
+
+culture
+ is
+ going
+ to
+ I
+ think
+ the
+
+
+technology
+ will
+ be
+ there.
+ Like
+ it
+ There
+
+
+no
+ stopping
+ it
+ and
+ it
+ is
+ accelerating.
+
+
+And
+ I
+ think
+ we
+ are
+ close
+ to
+ liftoff
+
+
+right
+ now.
+ So
+ um
+ and
+ you've
+ got
+ quantum
+
+
+right
+ behind
+ it,
+ you
+ know.
+
+
+Call
+ it
+ 29
+ probably,
+ 2029
+ uh
+ where
+
+
+you've
+ got
+ general
+ availability
+ of
+
+
+quantum.
+ And
+ then
+ you
+ got
+ humanoid
+
+
+robotics
+ shortly
+ thereafter
+ that.
+
+
+So
+ the
+ technology
+ will
+ be
+ there.
+ It's
+
+
+really
+ culturally
+
+
+can
+ a
+ organization
+
+
+accept
+ that?
+
+
+Because
+ it
+ is
+ going
+ to
+ be
+ radical
+ shifts
+
+
+that
+ go
+ on.
+ You're
+ going
+ to
+ have
+ humans
+
+
+and
+ machines
+
+
+working
+ hand
+ in
+ hand.
+ You're
+ going
+ to
+
+
+have
+ to
+ trust
+ the
+ machines
+ as
+ well
+
+
+because
+ they're
+ going
+ to
+ be
+ autonomously
+
+
+fixing
+ things
+ in
+ your
+ network.
+
+
+You
+ know,
+ we
+ um
+ [gasps]
+
+
+provide
+ critical
+ infrastructure
+ to
+ the
+
+
+United
+ States
+ government.
+ So
+ we
+ were
+ a
+
+
+part
+ of
+ Glasswing.
+ Um
+ you
+ know,
+ we
+ had
+
+
+early
+ access
+ to
+ Mythos.
+
+
+You
+ know,
+ Fable
+ 5.2,
+ Astra
+ 6.0.
+ You
+
+
+know,
+ all
+
+
+>> And
+ just
+ FYI,
+ uh
+ Glasswing
+ is
+ the
+ um
+ the
+
+
+cyber
+
+
+[gasps]
+ the
+ program
+ which
+ helps
+ you
+
+
+protect
+ against
+ cyber.
+
+
+>> It
+ was
+ the
+ um
+ early
+ recipients
+ of
+ Mythos
+
+
+that
+ provided
+ critical
+ infrastructure
+ uh
+
+
+to
+ the
+ government.
+
+
+>> Yeah.
+ Yeah.
+
+
+>> And
+ there,
+ you
+ know,
+ you
+ need
+ to
+ use
+ AI
+
+
+to
+ defend
+ against
+ AI
+ attacks
+ that
+ are
+
+
+going
+ on.
+
+
+The
+ humans
+ cannot
+ do
+ it
+ fast
+ enough.
+ So
+
+
+this
+ cultural
+ change
+
+
+is
+ difficult
+ for
+ people
+ because
+ their
+
+
+jobs
+ change.
+ People
+ hate
+ change,
+ you
+
+
+know,
+ in
+ general.
+
+
+>> Absolutely,
+ but
+ I
+ totally
+ agree
+ with
+
+
+you.
+ But
+ tell
+ me
+ about
+ tell
+ tell
+ me
+ a
+
+
+bit
+ more
+ about
+ this
+ cultural
+ challenge
+
+
+and
+ how
+ you
+ get
+ people
+ to
+
+
+to
+ change
+ and,
+ you
+ know,
+ what
+ do
+ you
+ do
+
+
+with
+ people
+ who
+ who
+ don't
+ want
+ to
+ change
+
+
+and
+ just
+ how
+ would
+ you
+ help
+ them?
+
+
+>> Yeah.
+
+
+It's
+ interesting
+ how
+ fast
+ things
+ have
+
+
+moved
+ um
+ in
+ the
+ past
+ year.
+
+
+You
+ know,
+ in
+ my
+ first,
+ you
+ know,
+ week
+
+
+when
+ I
+ was
+ here
+ and
+ I
+ had
+ my
+ first
+ all
+
+
+employee
+ meeting,
+ you
+ know,
+ I
+ laid
+ out
+
+
+the
+ reality
+ of,
+ you
+ know,
+ we
+ were
+
+
+losing,
+ we
+ had
+ to
+ change.
+
+
+Here's
+ what
+ I
+ saw
+ culturally.
+ Here
+ are
+
+
+the
+ things
+ we
+ we
+ had
+ to
+ change.
+ And
+
+
+here's
+ the
+ technological
+ [laughter]
+
+
+revolution
+ that
+ it
+ is
+ upon
+ us.
+ And
+ you
+
+
+know,
+ and
+ and
+ as
+ I
+ mentioned,
+ I'm,
+ you
+
+
+know,
+ quite
+ deep
+ uh
+ in
+ all
+ of
+ that.
+ And
+
+
+I
+ told
+ everybody
+ like,
+ you
+ can't
+ be
+
+
+scared
+ of
+ these
+ tools.
+ Maybe
+ you
+ are
+
+
+scared
+ of
+ it,
+ but
+ you
+ owe
+ it
+ to
+ yourself
+
+
+to
+
+
+use
+ the
+ tools
+ that
+ are
+ available
+ to
+ us.
+
+
+It
+ will
+ make
+ you
+ better
+ at
+ your
+ job.
+ And
+
+
+honestly,
+ in
+ your
+ personal
+ life,
+ you
+
+
+need
+ to
+ be
+ able
+ to
+ to
+ to
+ learn
+ these
+
+
+tools.
+ And
+ so
+ we
+ put
+ forth
+ a
+ pretty
+
+
+comprehensive
+
+
+uh
+ AI
+ training
+ program.
+ About
+ 91%
+ of
+ our
+
+
+employees
+ now
+ use
+ AI
+ on
+ a
+ regular
+ basis.
+
+
+We're
+ now
+ beginning
+ to
+
+
+pretty
+ aggressively
+ deploy
+ agents
+ as
+
+
+well.
+ So
+ we've
+ gone
+ from
+ what
+ are
+ the
+
+
+right
+ prompts
+ to
+ how
+ do
+ you
+ create
+
+
+agents?
+
+
+How
+ How
+ does
+ that
+ help
+ you
+ uh
+ in
+ your
+
+
+job?
+ But
+ this
+ is
+ and
+ you
+ know,
+ my
+ first
+
+
+meeting
+ I
+ said
+ like,
+ use
+ it
+ to
+ write
+ a
+
+
+poem
+ [clears throat]
+ to
+ your,
+ you
+ know,
+
+
+wife
+ or
+ husband
+ or
+ significant
+ other.
+
+
+Like
+ just
+ start
+ to
+ use
+ a
+ little
+ bit.
+ And
+
+
+now
+ we
+ are
+ like
+ way
+ beyond
+ that
+ um
+ and
+
+
+really
+ kind
+ of
+ working
+ not
+ just
+ inside
+
+
+the
+ company
+ to
+ push
+ AI,
+ but
+ working
+ with
+
+
+government
+ to
+ try
+ and
+ figure
+ out
+ like
+
+
+what
+ might
+ the
+ ramifications
+
+
+of
+ AI
+ be?
+
+
+How
+ do
+ we
+ put
+ training
+ programs
+ in
+ place
+
+
+for
+ citizens
+ across
+ the
+ United
+ States?
+
+
+How
+ do
+ we
+ think
+ about
+ public
+ private
+
+
+partnerships
+ to
+ address
+ the
+ potential
+
+
+scenarios
+ and
+ issues
+ of
+ widespread
+ AI
+
+
+adoption?
+
+
+>> Yeah.
+ How
+ is
+ the
+ cyber
+ threat
+ moving
+
+
+just
+ now?
+
+
+>> Well,
+
+
+rapidly.
+ Um
+
+
+Yeah,
+ I've
+ been
+ in
+
+
+the
+ cyber
+ industry
+ for
+ 20
+ plus
+ years.
+
+
+I
+ was
+
+
+chairman
+ of
+ the
+ board
+ of
+
+
+Symantec,
+ which
+ was
+ the
+ largest
+
+
+cyber
+ security
+ software
+ company
+
+
+uh
+ in
+ the
+ country
+ um
+
+
+for
+ quite
+ some
+ time.
+ So
+
+
+I
+ know
+ cyber
+ inside
+ and
+ out.
+ Even
+ before
+
+
+AI,
+ you
+ know,
+ you
+ had
+ a
+ consumer
+
+
+identity
+ stolen
+ every
+ two
+ seconds.
+ And
+
+
+it
+ was
+ a
+ massive
+ concern
+ in
+ in
+ my
+ view.
+
+
+You
+ know,
+ a
+ big
+ existential
+ threat
+ um
+
+
+because
+ everything
+ is
+ connected
+ via
+
+
+software.
+
+
+And
+ now
+ with
+ the
+ models
+ that
+ are
+ coming
+
+
+out,
+
+
+um
+
+
+it's
+ enabling
+ hackers
+ to
+ access
+ very
+
+
+powerful
+
+
+um
+ capabilities
+ to
+ exploit
+
+
+vulnerabilities
+
+
+um
+ inside
+ a
+ company.
+
+
+You
+ know,
+ you're
+ seeing,
+ you
+ know,
+
+
+companies
+ like
+ RTech
+ and
+ others
+
+
+come
+ up
+ where
+ they
+ have
+ LLMs
+ that
+ you
+
+
+just
+ give
+ a
+ sophisticated
+ prompt
+ into
+ it
+
+
+and
+ they
+ can
+ do
+ attacks
+ autonomously.
+
+
+Um
+ and
+ so
+
+
+you
+
+
+need
+ to
+ enable
+ the
+ tools
+ of
+ our
+ day,
+
+
+like
+ the
+ AI
+ tools
+ of
+ our
+ day,
+ which
+ is
+
+
+why
+ we
+ use
+ Mythos
+ and
+ Fable
+ 5.2
+ and
+
+
+Astra.
+
+
+>> [gasps]
+
+
+>> Because
+ we
+ need
+ to
+ look
+ at
+ all
+ of
+ our
+
+
+vulnerabilities,
+ identify
+ them.
+ Now
+ the
+
+
+good
+ news
+ and
+ the
+ bad
+ news
+ at
+ the
+ same
+
+
+time.
+ The
+ good
+ news
+ is
+ you
+ can
+ identify
+
+
+your
+ vulnerabilities
+ much
+ faster
+ than
+
+
+you
+ ever
+ were
+ able
+ to
+ do
+ before.
+
+
+Bad
+ news,
+ you
+ got
+ to
+ patch
+ all
+ of
+ them
+
+
+together.
+
+
+>> And
+ all
+ these
+ patches
+ are
+ leading
+ to
+ to
+
+
+quite
+ a
+ lot
+ of
+ accidents,
+ right?
+
+
+>> Well,
+ as
+ you've
+ got
+ weaker
+ elements
+ of
+
+
+your
+ architecture,
+ as
+ you
+ start
+ to
+
+
+patch,
+ you
+ know,
+ the
+ there's
+ the
+
+
+possibility
+ that
+ the
+ stronger
+ elements
+
+
+of
+ your
+ architecture,
+ which
+ can
+ handle
+
+
+more
+ volumes,
+ send
+ out
+ messages
+ to
+
+
+weaker
+ elements
+ and
+ they
+ can
+ fail
+ and
+
+
+that
+ can
+ set
+ off
+ messaging
+ storms
+ and
+
+
+that's
+ what
+ you
+ saw
+ kind
+ of
+ on
+ the
+
+
+Microsoft
+ outage
+ and
+ others.
+
+
+You
+ know,
+ we
+ try
+ to
+ be
+ very,
+ very
+
+
+careful
+ about
+ how
+ we
+ patch
+ and
+ update
+
+
+our
+ systems
+ at
+ the
+ same
+ time.
+ You
+ know,
+
+
+you
+ need
+ to
+ move
+ with
+ some
+ alacrity
+ as
+
+
+well
+ because
+ the
+ open
+ models
+ out
+ there,
+
+
+although
+ they're
+ not
+ quite
+ as
+ powerful
+
+
+as
+ the
+ closed
+ models
+ that
+ we
+ use
+
+
+internally,
+ they're
+ still
+ very
+ good.
+ Um
+
+
+and
+ so
+
+
+>> But
+ what
+ do
+ you
+ think
+ will
+ happen
+ here?
+
+
+It
+ just
+ seems
+ like
+ the
+ attacks
+ we
+
+
+started
+ to
+ see,
+ you
+ know,
+ October,
+
+
+November,
+ just
+ incrementally
+ getting
+
+
+more
+ and
+ more
+ severe,
+ right?
+
+
+>> I
+ wouldn't
+ call
+ the
+ October,
+ November
+
+
+stuff
+ attacks
+ that
+ were
+ coming
+ in.
+ I
+
+
+would
+ say
+ they
+ were
+ upgrades.
+ Um
+ and
+ um
+
+
+and
+ you'll
+ see
+ a
+ lot
+ more
+ upgrades.
+
+
+Remember
+ also,
+ this
+ is
+ the
+ time
+ of
+ year,
+
+
+Nikolai,
+ where
+ you
+ go
+ into
+ your
+ your
+ IT
+
+
+systems
+ a
+ lot
+ before
+ you
+ go
+ into
+ your
+
+
+holiday
+ freeze.
+
+
+So
+ most
+ consumer
+ companies
+ like
+ between
+
+
+uh
+ Thanksgiving
+ and
+ the
+ end
+ of
+ the
+ year,
+
+
+they
+ freeze
+ most
+ of
+ their
+ changes
+
+
+because
+ they've
+ got,
+ you
+ know,
+ so
+ much
+
+
+traffic
+ coming
+ in
+ from
+ customers
+ doing
+
+
+holiday
+ shopping
+ and
+ that
+ kind
+ of
+ thing.
+
+
+So
+ they
+ tend
+ to
+ do
+ more
+ upgrades
+ right
+
+
+before
+ that.
+
+
+>> Hm.
+
+
+>> And
+ at
+ the
+ same
+ time,
+ you've
+ got
+ the
+ AI,
+
+
+you
+ know,
+ vulnerabilities
+ that
+ are
+ being
+
+
+um
+ um
+ highlighted
+ and
+ so
+ you
+ have
+ to
+ uh
+
+
+address
+ those
+ as
+ well.
+ So
+ I
+ do
+ think,
+
+
+you
+ know,
+ there
+ are
+ going
+ to
+ be,
+ you
+
+
+know,
+ more
+ potential
+ outages
+ as
+ a
+ result
+
+
+of
+ that.
+
+
+AI
+ is
+ going
+ to
+ have
+ to
+ battle
+ against
+
+
+AI.
+ You
+ know,
+ we're
+ not
+ fast
+ enough
+ as
+
+
+humans
+ to
+ to
+ go
+ after
+ this.
+ We
+ need
+ to
+
+
+make
+ sure
+ that,
+ you
+ know,
+ we
+ reduce
+
+
+blast
+ radiuses
+ if
+ somebody
+ does
+ get
+ in.
+
+
+Um
+ and,
+ you
+ know,
+ this
+ is
+ a
+ constant
+
+
+battle
+ that
+ we
+ will
+ have.
+
+
+>> Hm.
+ How
+ is
+ this
+ going
+ to
+ How
+ is
+ this
+
+
+whole
+ thing
+ going
+ to
+ change
+ with
+
+
+quantum,
+ you
+ think?
+
+
+>> Well,
+ the
+ way
+ that
+ I
+ think
+ about
+ quantum
+
+
+uh
+ is
+ everything
+ times
+ 1,000.
+ Um
+ you
+
+
+know,
+ you've
+ got
+ uh
+ various
+ tasks
+ that
+
+
+quantum
+ will
+ be
+ extraordinary
+ at.
+ And
+ if
+
+
+you're
+ not
+ using
+ quantum,
+ you
+ will
+ fall
+
+
+behind.
+ Um
+ it's
+ as
+ simple
+ as
+ that.
+
+
+>> [gasps]
+
+
+>> I
+ do
+ think
+ quantum
+ can
+ be
+ [snorts]
+ quite
+
+
+potentially
+ helpful
+ um
+ for
+ us.
+ I
+ think
+
+
+it
+ will
+ create
+
+
+probably
+ some
+ pretty
+ good
+ network
+
+
+efficiencies
+ when
+ we
+ can
+ use
+ uh
+ quantum
+
+
+quantum
+ compute
+ um
+ to
+ look
+ at
+ that.
+
+
+That
+ will
+ probably
+ reduce
+ the
+ amount
+ of
+
+
+spectrum
+ needs
+ um
+ um
+ that
+ any
+ of
+ us
+ who
+
+
+take
+ advantage
+ of
+ that
+ might
+ otherwise
+
+
+uh
+ need.
+
+
+It
+ will
+ enable
+ us
+ to
+ do
+
+
+micro
+ segmentation
+ at
+ a
+ much
+ finer
+
+
+level.
+
+
+React
+
+
+quite
+ quite
+ rapidly.
+
+
+Um
+ so
+ I
+ think
+ the
+ combination
+ of
+ quantum
+
+
+and
+ the
+ release
+ of
+ all
+ these
+ AI
+ models
+
+
+on
+ a
+
+
+literally
+ weekly
+ basis
+ will
+ be
+
+
+incredibly
+ powerful,
+ but
+ another
+ again
+
+
+step
+ function
+ change
+ in
+ how
+ we
+ think
+
+
+about
+
+
+structure,
+ how
+ we
+ think
+ about
+ our
+
+
+economies,
+ how
+ we
+ think
+ about
+
+
+democracies.
+
+
+I
+ I
+ there's
+ a
+ ton
+ to
+ think
+ about
+ as
+ the
+
+
+technological
+ revolution
+ kind
+ of
+ washes
+
+
+upon
+ us.
+
+
+>> Talking
+ of
+ uh
+ which
+ um
+ what
+ is
+
+
+competition
+ from
+
+
+satellites
+ in
+ space
+ going
+ to
+ mean
+ for
+
+
+you?
+
+
+>> Well,
+ I've
+ spoken
+ [gasps]
+ it
+ seems
+ like
+
+
+every
+ week
+ about
+ that
+ uh
+ recently.
+
+
+>> SpaceX
+ has
+ been
+ buying
+ spectrum,
+ right?
+
+
+>> Yeah,
+ they've
+ been
+ buying
+ um
+
+
+small
+ amounts
+ of
+ spectrum,
+ but
+ yes,
+ they
+
+
+have
+ been
+ buying
+ spectrum.
+ Look,
+ my
+ view
+
+
+um
+ on
+ this
+ [clears throat]
+ is
+ uh
+ as
+
+
+follows.
+
+
+I
+ kind
+ of
+ think
+ of
+ competition
+ as
+
+
+gravity.
+ What
+ do
+ I
+ mean
+ by
+ that?
+ Like
+ I
+
+
+don't
+ get
+ out
+ of
+ bed
+ every
+ morning
+ and
+
+
+think
+ like,
+ oh,
+ gravity
+ is
+ pulling
+ me
+
+
+down
+ today.
+ You
+ know,
+ if
+ it
+ wasn
+ for
+
+
+gravity,
+ I
+ could
+ jump
+ 50
+ feet
+ in
+ the
+ uh
+
+
+in
+ the
+ air.
+ You
+ know,
+ any
+ great
+ market
+
+
+is
+ going
+ to
+ have
+ a
+ lot
+ of
+ competition
+ in
+
+
+it
+ and
+ it
+ should
+ make
+ you
+ better
+ um
+ and
+
+
+uh
+ spur
+ you
+ on
+ to
+ do
+ uh
+ great
+ things.
+ I
+
+
+think
+ um
+
+
+I
+ take
+ everything
+
+
+uh
+ that
+ Elon
+ says
+ and
+ expect
+ him
+ to
+ do
+
+
+it.
+ And
+ I
+ expect
+ him
+ to
+ do
+ it
+ with
+
+
+excellence
+ as
+ well.
+
+
+And
+ as
+ I
+ tell
+ the
+ company,
+ there's
+ no
+
+
+downside
+ in
+ preparing
+ for
+ that,
+ right?
+
+
+The
+ downside
+ is
+ being
+ complacent
+ about
+
+
+it.
+
+
+We
+ also
+ know
+ how
+ he's
+ thinking
+ about
+
+
+coming
+ into
+ the
+ market,
+ how
+ he's
+
+
+building
+ uh
+ potentially
+ a
+ terrestrial
+
+
+network
+ because
+ he
+ has
+ to
+ build
+ a
+
+
+terrestrial
+ network.
+ You
+ can't
+ compete
+
+
+against
+ a
+ terrestrial
+ network
+ with
+
+
+satellite.
+ It
+ just
+ in
+ suburban
+ and
+ urban
+
+
+areas
+ where
+ 98%
+ of
+ our
+ revenues
+ are,
+
+
+we're
+ 100
+ to
+ a
+ thousand
+ times
+ more
+
+
+efficient.
+ Like
+ it's
+ just
+ uh
+ and
+ and
+ the
+
+
+quality
+ of
+ the
+ service
+ isn't
+ as
+ good.
+ So
+
+
+if
+ you're
+ going
+ to
+ compete
+ with
+ us,
+ you
+
+
+need
+ to
+ build
+ a
+ terrestrial
+ network.
+
+
+That
+ will
+ take
+ him,
+ we're
+ debating
+ this
+
+
+on
+ X,
+ but
+ that
+ that
+ will
+ [clears throat]
+
+
+take
+ him
+ uh
+ I
+ think.
+
+
+>> Oh,
+ so
+ you
+ debate
+ with
+ him?
+
+
+>> Yeah.
+ He
+ He
+ says
+ He
+ says
+
+
+>> What
+ does
+ What
+ does
+ he
+ say?
+ What
+ does
+ he
+
+
+say,
+ what
+ do
+ you
+ say?
+
+
+>> He
+ says
+ two
+ to
+ three
+ years.
+ I
+ say
+ four
+
+
+to
+ six
+ years.
+
+
+>> Okay.
+
+
+>> Um
+ Which
+ I
+
+
+>> But
+ you
+ know
+ him
+ well?
+
+
+>> I
+ I
+ know
+ him
+ pretty
+ well,
+ yeah.
+ Um
+ so
+ um
+
+
+and
+ I
+ think
+ it'll
+ take
+ probably
+ about
+
+
+$300
+ billion
+ um
+ to
+ uh
+ to
+ build
+ that
+ that
+
+
+terrestrial
+ network.
+
+
+Um
+ and
+ then
+ when
+ he's
+ done
+ with
+ that,
+
+
+he'll
+ have
+ a
+ terrestrial
+ network
+ that
+
+
+looks
+ very
+ similar
+ to
+ ours.
+ There's
+ no
+
+
+secret
+ sauce
+ to
+ it.
+ There's
+ no
+ magic
+
+
+formula.
+
+
+It'll
+ have
+ basically
+ the
+ same
+ cost
+
+
+structure.
+ He'll
+ be
+ the
+ sixth
+ entrance
+
+
+into
+ it.
+ You
+ know,
+ you
+ have
+ two
+ cable
+
+
+companies
+ right
+ now
+ and
+ three
+ mobile
+
+
+network
+ operator
+ companies.
+
+
+We
+ compete
+ ferociously
+ already,
+ you
+
+
+know?
+ We
+ can
+ the
+ cable
+ companies,
+ you
+
+
+know,
+ offer
+ mobile
+ service
+ for
+ free.
+ So
+
+
+like
+ so
+ it's
+ [clears throat]
+ not
+ going
+
+
+to
+ be
+ more
+ competitive
+ than
+ that.
+
+
+Um
+ and
+ so
+ um
+ and
+ I
+ think,
+ you
+ know,
+ we
+
+
+will
+ be
+ four
+ years
+ from
+ now,
+ at
+ least
+
+
+one
+ or
+ two
+ generations
+ better
+ on
+ the
+
+
+network
+ side
+ than
+ we
+ are
+ today.
+
+
+Um
+ and
+ we'll
+ be
+ way
+ more
+ efficient
+ than
+
+
+we
+ are
+ today.
+ And,
+ you
+ know,
+ I
+ welcome
+
+
+the
+ opportunity
+ to
+ compete.
+ It's
+ hard
+ to
+
+
+throw
+ a
+ punch
+ at
+ a
+ ghost
+ right
+ now.
+ Like
+
+
+there
+ is
+ no
+
+
+satellite
+ competitor.
+ There
+ won't
+ be,
+ I
+
+
+think,
+ for
+ another
+ like
+ probably
+ four
+
+
+years
+ plus.
+ Um
+ and
+ when
+ that
+ finally
+
+
+happens,
+ we'll
+ be
+ more
+ than
+ ready.
+
+
+>> Hm.
+ Dan,
+ let's
+ move
+ um
+ uh
+ onto
+ just
+
+
+leadership
+ and
+ boards
+ and
+ so
+ on.
+ So
+ you
+
+
+were
+ on
+ the
+ board,
+ then
+ uh
+ came
+ [gasps]
+
+
+in
+ as
+ a
+ CEO.
+ Just
+ what
+ is
+ it
+ that
+ boards
+
+
+generally
+ get
+ wrong?
+
+
+>> I
+ think
+
+
+um
+
+
+boards
+ come
+ in
+ four
+ or
+ five
+ times
+ a
+
+
+year.
+ Um
+ [gasps]
+
+
+and
+ they
+ get
+ beautiful
+ presentations
+
+
+from
+ the
+ management
+ team.
+ It
+ all
+ looks
+
+
+really
+ great.
+ Um
+
+
+you
+ can
+ try
+ and
+ ask
+ probing
+ questions,
+
+
+you
+ know,
+ like,
+ well,
+ what
+ are
+ other
+
+
+scenarios
+ that
+ might
+ play
+ out?
+
+
+You
+ know,
+ how
+ might
+ this
+ go
+ wrong,
+ you
+
+
+know?
+ How
+ might
+ it
+ go
+ even
+ better
+ than
+
+
+what
+ you
+ have?
+ Um
+ but
+ you
+ are
+ not
+ into
+
+
+the
+ day-to-day
+ details
+ that
+ the
+
+
+management
+ team
+ is.
+ And
+ really
+ a
+ board
+
+
+probably
+ that's
+ not
+ really
+ their
+
+
+responsibility
+ either,
+ you
+ know?
+ A
+ board
+
+
+is
+ about
+ do
+ you
+ have
+ the
+ right
+
+
+governance
+ structure
+ in
+ place?
+ Do
+ you
+
+
+have
+ the
+ right
+ strategy
+ in
+ place
+ and
+ do
+
+
+you
+ have
+ the
+ right
+ CEO
+ in
+ place?
+ Um
+ and
+
+
+you
+ know,
+ if
+ you're
+ going
+ into
+ the
+ depth
+
+
+of
+ details
+ of
+ operations
+
+
+as
+ a
+ board,
+ you
+ probably
+ don't
+ have
+ the
+
+
+right
+ CEO
+ in
+ place,
+ right?
+ Like
+ you
+ need
+
+
+to
+ count
+ on
+ your
+ management
+ team,
+ but
+
+
+you
+ never
+ have
+ the
+ full
+ insight
+ that
+ the
+
+
+management
+ team
+ has.
+ Um
+ [clears throat]
+
+
+you
+ don't
+
+
+you
+ don't
+ really
+ know
+ like
+ what
+ is
+ the
+
+
+culture
+ uh
+ of
+ the
+ place.
+ Um
+
+
+and
+
+
+you
+ do
+ your
+ best
+ to
+ try
+ and
+ ascertain
+
+
+that,
+ but
+ four
+ or
+ five
+ times
+ a
+ year,
+
+
+you're
+ never
+ going
+ to
+ have
+ the
+ depth
+ of
+
+
+detail
+ that
+ the
+ management
+ team
+ has.
+
+
+>> So
+ how
+ can
+ I
+ how
+ can
+ I
+ do
+ better?
+
+
+>> So
+ boards?
+
+
+>> Yeah.
+
+
+>> I
+ think
+ um
+ it's
+ really
+ a
+ longitudinal
+
+
+sort
+ of
+ assessment
+ of
+ what's
+ happened.
+
+
+Like,
+ okay,
+ here
+ is
+ the
+ plan
+ we
+ saw
+ this
+
+
+year.
+
+
+Did
+ we
+ make
+ it
+ or
+ not
+ make
+ it?
+ Okay,
+ we
+
+
+didn't
+ make
+ it.
+ Okay,
+ fine.
+ That
+ happens
+
+
+every
+ once
+ in
+ a
+ while.
+ Like
+ you're
+ not
+
+
+going
+ to
+ be
+ perfect
+ on
+ that
+ and
+ actually
+
+
+if
+ you're
+ stretching,
+ you
+ may
+ not
+ make
+
+
+it.
+ What
+ happened
+ the
+ next
+ year?
+ Did
+ the
+
+
+same
+ thing
+ happen?
+ Are
+ we
+ seeing
+ a
+ trend
+
+
+that
+ starts
+ to
+ occur?
+ And
+ I
+ think
+ when
+
+
+you
+ start
+ to
+ see
+ that
+ kind
+ of
+ what's
+
+
+happened
+ from
+ year
+ to
+ year,
+ what's
+
+
+happening
+ externally,
+ then
+ you
+ can
+ start
+
+
+to
+ make
+ assessments
+ like
+ whether
+ or
+ not
+
+
+you
+ need
+ to
+ make
+ a
+ change
+ uh
+ in
+
+
+leadership
+ uh
+ or
+ not.
+ But
+ I
+ think
+ that's
+
+
+really
+ that's
+ probably
+ the
+ biggest
+ lever
+
+
+that
+ a
+ board
+ has,
+ which
+ is
+ to
+ do
+ a
+
+
+change
+ in
+ leadership.
+
+
+>> How
+ quick
+ should
+ they
+ make
+ it?
+ What
+ what
+
+
+should
+ it
+ take
+ for
+ a
+ board
+ to
+ change
+ the
+
+
+CEO?
+
+
+>> What
+ do
+ you
+ think?
+ I'm
+ just
+ curious.
+
+
+Like
+ you've
+ seen
+ a
+ lot
+ of
+ this.
+ I'll
+
+
+give
+ you
+ my
+ answer,
+ but
+ I'm
+ I'm
+ curious
+
+
+as
+ to
+ what
+ you
+ think.
+
+
+>> I'm
+ not
+ sure.
+ I
+ have
+ a
+ good
+ I
+ think
+ it
+
+
+depends
+ on
+ the
+ industry
+ from
+ industry
+
+
+and
+ and
+ you
+ know
+
+
+>> Yeah.
+
+
+>> uh
+ and
+ the
+ nature
+ of
+ why
+ people
+ are
+ not
+
+
+reaching
+ the
+ goals.
+
+
+>> Yeah.
+
+
+>> But
+ what
+ do
+ you
+ think?
+
+
+>> Okay.
+
+
+If
+ I
+ give
+ you
+ that
+ answer,
+ you're
+ going
+
+
+to
+ keep
+ pushing
+ me.
+ Um
+ but
+ uh
+ but
+ let
+ me
+
+
+let
+ me
+ tell
+ you
+ what
+ I
+ think.
+
+
+I
+ think
+
+
+you've
+ got
+ um
+
+
+within
+ like
+ three
+ years,
+ you
+ should
+ be
+
+
+able
+ to
+ see
+ what's
+ what's
+ happening.
+
+
+Like
+ that's
+ plenty
+ of
+ time
+ um
+ in
+ my
+
+
+view.
+ Um
+ so
+
+
+like
+ on
+ the
+ Verizon
+ side,
+ like
+ after
+
+
+three
+ years
+ of
+ seeing
+ this,
+ like
+ you
+
+
+know,
+
+
+we
+ thought
+ about
+ making
+ a
+ change.
+ Like
+ I
+
+
+interviewed
+
+
+all
+ the
+ board
+ to
+ say,
+ should
+ we
+ or
+
+
+shouldn't
+ we?
+ See,
+ it
+ changes
+ are
+ really
+
+
+hard,
+ as
+ you
+ know.
+ They're
+ emotional.
+
+
+They're
+ like,
+ you
+ know,
+ like
+ what's
+
+
+going
+ to
+ happen
+ internally?
+ Like
+ there's
+
+
+a
+ it's
+ not
+ easy
+ to
+ make
+ a
+ CEO
+ change.
+
+
+And
+ what
+ we
+ decided
+ is,
+ okay,
+
+
+there
+ needs
+ to
+ be
+ clearly
+ needs
+ to
+ be
+
+
+change.
+
+
+Do
+ we
+ need
+ to
+ make
+ a
+ change
+ in
+
+
+leadership
+ or
+ do
+ we
+ kind
+ of
+ present
+ kind
+
+
+of
+ like
+ here's
+ what
+ we
+ expect
+ to
+ see?
+
+
+And
+ we
+ decided,
+ okay,
+ we
+ are
+ going
+ to
+
+
+lay
+ out
+ a
+ pretty
+ defined
+ thing
+ what
+ we
+
+
+expect
+ to
+ see.
+ And
+ then
+ when
+ that
+ did
+
+
+not
+ happen
+ over
+ the
+ next
+ year
+ or
+ two,
+
+
+then
+ we
+ made
+ a
+ change.
+ I
+ mean,
+ I
+
+
+honestly,
+ I
+ think
+ it
+ was
+ probably
+ too
+
+
+long,
+ but
+ we
+ weren't
+ asleep
+ at
+ the
+
+
+wheel.
+ We
+ were
+ pressing
+ pretty
+ hard
+ on
+
+
+it.
+ Um
+
+
+we
+ did
+ make
+ a
+ change
+ and
+ then
+ clearly
+
+
+that
+ did
+ not
+ work
+ and
+ we
+ had
+ to
+ make,
+
+
+you
+ know,
+ the
+ change
+ and
+ uh
+ um
+ and
+
+
+that's
+ when
+ I
+ came
+ in.
+
+
+>> What
+ do
+ you
+ do
+ now
+ to
+ develop
+ your
+
+
+successor?
+
+
+>> Well,
+ every
+ single
+ board
+ meeting
+ that
+ I
+
+
+have
+ right
+ now,
+ I
+ review
+ kind
+ of
+ a
+
+
+succession
+ plan
+ with
+ the
+ board,
+ like
+ for
+
+
+me
+ personally.
+ Um
+
+
+>> How
+ many
+ [clears throat]
+ do
+ you
+ have
+ in
+
+
+the
+ running?
+
+
+>> Well,
+ my
+ contract
+ goes
+ through
+ the
+ end
+
+
+of
+ 28.
+ Um
+ so
+ that's
+ a
+ little
+ over
+ two
+
+
+years
+ from
+ now.
+
+
+I
+ will
+ not
+ leave
+ the
+ board
+ in
+ like
+ a
+
+
+bind.
+ Like
+ I
+ that's
+ when
+ my
+ contract
+
+
+ends,
+ but
+ I'm
+ not
+ going
+ to
+ like,
+ okay,
+
+
+contract's
+ over,
+ see
+ you
+ later,
+ [gasps]
+
+
+no
+ matter
+ what's
+ going
+ on.
+ Like
+ that's
+
+
+not
+ me.
+ Like
+ I
+ will
+ I
+ will
+ do
+ whatever
+ I
+
+
+need
+ to
+ to
+ make
+ sure
+ that
+ the
+ succession
+
+
+is
+ done
+ um
+ in
+ an
+ orderly
+ uh
+ and
+
+
+successful
+ manner.
+
+
+But
+ I
+ would
+ hope
+ to
+ have
+ at
+ least
+ three
+
+
+internal
+ uh
+ um
+ and
+ then
+ we'll
+ also
+ do
+ an
+
+
+external
+ uh
+ scan
+ um
+ as
+ well.
+ But
+ this
+ is
+
+
+like
+ I
+ want
+ this
+ first
+ of
+ all,
+ I
+ want
+
+
+our
+ transformation
+
+
+to
+ be
+ in
+ place
+ and,
+ you
+ know,
+ and
+ for
+ us
+
+
+to
+ be
+ a
+ different
+ Verizon
+ than
+ when
+ I
+
+
+came
+ in.
+ And
+ I
+ think
+ we're
+ making
+ good
+
+
+progress
+ against
+ that
+ right
+ now,
+
+
+Nikolai,
+ but
+ we
+ still
+ have
+ a
+ lot
+ of
+ work
+
+
+uh
+ ahead
+ of
+ us.
+
+
+>> Hm.
+
+
+>> But
+ I
+ want
+ to
+ be
+ sure
+ that
+ when
+ we
+ do
+
+
+the
+ next
+ CEO
+ um
+ to
+ take
+ um
+ the
+ reins
+ of
+
+
+uh
+ Verizon,
+ that
+ they're
+
+
+able
+ to
+ um
+ [clears throat]
+ to
+ build
+ on
+
+
+what
+ we've
+ accomplished
+ and
+ uh
+ and
+ that
+
+
+you
+ know,
+ it
+ won't
+ be
+ a
+ turnaround,
+ but
+
+
+it
+ will
+ be
+ a
+ like
+ how
+ do
+ we
+ take
+ it
+ to
+
+
+the
+ next
+
+
+to
+ the
+ next
+ level
+ from
+ where
+ we've
+ where
+
+
+we've
+ taken
+ it.
+
+
+>> Mhm.
+ [clears throat and cough]
+
+
+You
+ practice
+ uh
+ Krav
+ Maga,
+ um
+ which
+ is
+
+
+like
+ a
+ defense
+ fighting
+ type
+ of
+ sport.
+
+
+Um
+
+
+>> Yep.
+
+
+>> Do
+ you
+ think
+ it
+ has
+ impacted
+ the
+ way
+ you
+
+
+look
+ at
+ competition
+ and
+ threats
+ and
+ so
+
+
+on?
+
+
+>> Yeah,
+ clearly.
+ I'd
+ say
+ it
+
+
+>> In
+ what
+ ways?
+
+
+>> It's
+ a
+ defining
+ part
+ of
+ my
+ life.
+ Um
+ I've
+
+
+done
+ it
+ for
+ like
+ 50
+ years.
+ [gasps]
+ Um
+ so
+
+
+I
+ think
+ martial
+ arts
+ in
+ general
+ and
+ Krav
+
+
+Maga
+ is
+ the
+ Israeli
+
+
+mixed
+ martial
+ art.
+ Um
+ it's
+ full
+ contact
+
+
+combat
+ is
+ contact
+ combat
+ is
+ what
+ Krav
+
+
+Maga
+ means.
+
+
+>> [gasps]
+
+
+>> Um
+ but
+ it
+ is
+ and
+ people
+ typically
+ think
+
+
+of
+ martial
+ arts
+ as
+ a
+ physical
+ thing,
+ but
+
+
+when
+ you
+ really
+ do
+ it
+ for
+ a
+ while,
+ it
+
+
+it's
+ very
+ much
+ of
+ a
+ philosophical
+ and
+ a
+
+
+mental
+ uh
+ thing.
+ So,
+ you
+ know,
+ um
+ there
+
+
+are
+ philosophies
+ around
+ it
+ that
+ you
+
+
+know,
+ ego
+ gets
+ in
+ the
+ way
+ a
+ lot
+ um
+
+
+during
+ fights
+ that
+ uh
+ you
+ know,
+ the
+ best
+
+
+way
+ to
+ win
+ a
+ fight
+ is
+ to
+ not
+ get
+ into
+ a
+
+
+fight.
+ Um
+ but
+ a
+ lot
+ of
+ that
+ is
+ ego.
+ Like
+
+
+somebody's
+ in
+ your
+ face
+ pushing
+ you
+
+
+around,
+ you
+ know
+ you
+ could
+ probably,
+
+
+you
+ know,
+
+
+have
+ your
+ way
+ with
+ them
+ because
+ you're
+
+
+pretty
+ well
+ trained,
+ but
+ you
+ never
+ know.
+
+
+Like
+ you
+ should
+ never
+ underestimate
+
+
+anybody
+ when
+ you're
+ about
+ to
+ go
+ uh
+ and
+
+
+fight
+ with
+ them
+ because
+ they
+ could
+ be
+
+
+one
+ of
+ the
+ best
+ fighters.
+
+
+My
+ sensei
+ got
+ I
+ trained
+ with
+ the
+ most.
+
+
+He's
+ like
+ 5'4",
+ 5'6".
+ weighs
+ like
+ 138
+
+
+lbs
+ and
+ [clears throat]
+ I
+ have
+ never
+
+
+seen
+ anybody
+ faster
+ than
+ he
+ is.
+ Like
+ he
+
+
+frustrates
+ the
+ hell
+ out
+ of
+ me
+ all
+ the
+
+
+time.
+ Like
+ I
+ I
+ mean,
+ I
+ think
+ I
+ can
+ take
+
+
+him
+ and
+ I
+ just
+ like
+ he's
+ constantly
+
+
+hitting
+ me.
+ Um
+ You
+ also
+ are
+ incredibly
+
+
+humble
+ when
+ you
+ do
+ martial
+ arts
+ because
+
+
+no
+ matter
+ how
+ much
+ you've
+ trained,
+ no
+
+
+matter
+ how
+ much
+ you
+ learn,
+ there's
+ more
+
+
+that
+ you
+ can
+ learn.
+
+
+Um
+ you
+ also
+ know
+ like
+ um
+ that
+ there's
+
+
+a
+ quiet
+ confidence
+ that
+ you
+ should
+ never
+
+
+be
+ overconfident.
+ Like
+ you
+ should
+ always
+
+
+like
+ be
+ quietly
+ confident.
+
+
+Um
+ and
+ you
+ know,
+ there's
+ a
+ saying
+ in
+
+
+martial
+ arts
+ that
+ predators
+ don't
+ pick
+
+
+on
+ predators.
+ Um
+ and
+ so
+ like
+ you
+ know
+
+
+when
+ somebody
+ you
+ know
+ by
+ their
+ by
+ how
+
+
+they
+ carry
+ themselves
+ but
+ like
+ whether
+
+
+or
+ not
+ they're
+ prey
+ or
+ predator.
+ Um
+ and
+
+
+so
+
+
+>> So
+ when
+ you
+ look
+ at
+ the
+ competition
+ in
+
+
+the
+ telecom
+ space,
+ what
+ do
+ you
+ think?
+
+
+>> I
+ think
+ we
+ were
+ prey
+ for
+ and
+ and
+ they
+
+
+knew
+ we
+ were
+ prey
+ as
+ well.
+
+
+>> now
+ you
+ are
+ and
+ now
+ you
+ are
+
+
+>> not
+ prey.
+ [laughter]
+
+
+>> What's
+ [gasps]
+ good
+ about
+ having
+ a
+
+
+cattle
+ farm?
+
+
+>> Well,
+
+
+I
+
+
+have
+ [gasps]
+
+
+grown
+ to
+
+
+tremendously
+ admire
+
+
+kind
+ of
+ the
+ cowboy
+ work
+ ethic.
+
+
+Um
+
+
+>> Tell
+ me
+ about
+ it.
+ Tell
+ me
+ about
+ the
+
+
+cowboy
+ work
+ ethic.
+
+
+>> Yeah,
+ it's
+ really
+ interesting.
+ When
+ we
+
+
+were
+ hiring,
+
+
+you
+ know,
+ some
+ of
+ our
+ our
+ cowboys,
+
+
+like
+ I
+ was
+ talking
+ about
+ vacation
+ time
+
+
+that
+ they
+ would
+ get
+ and
+ stuff
+ and
+ they
+
+
+were
+ like,
+
+
+uh
+ you
+ know,
+ the
+ cows
+ don't
+ really
+ take
+
+
+vacation.
+ Like
+ we
+ need
+ to
+ be
+ here
+
+
+all
+ the
+ time.
+ When
+ you're
+ calving,
+ doing
+
+
+haying,
+ like
+ it's
+ you're
+ pretty
+ much
+
+
+24/7
+ on
+ those
+ things.
+ Like
+ uh
+ we
+ do
+
+
+branding.
+ You
+ know,
+ we
+ were
+ doing
+
+
+branding
+ on
+ um
+ Memorial
+ Day
+ weekend.
+ And
+
+
+I
+ was
+ like,
+ oh
+ gosh,
+ [gasps]
+ it's,
+ you
+
+
+know,
+ it's
+ the
+ Memorial
+ [clears throat]
+
+
+Day
+ weekend.
+ And
+ they
+ were
+ like,
+ what
+
+
+are
+ you
+ talking
+ about?
+ Like
+
+
+>> You
+ mean
+ branding
+ like
+ putting
+ Dan
+
+
+Schulman
+ on
+ your
+ on
+ your
+ cows?
+
+
+>> Well,
+ not
+ really
+ Dan
+ Schulman,
+ but
+ uh
+
+
+yes,
+ our
+ brand
+ uh
+ on
+ our
+ cows.
+ Like
+ we
+
+
+rope
+ them
+ and
+ brand
+ them
+ and
+ let
+ them
+
+
+go.
+ [clears throat]
+ But
+ that's
+ like
+ all
+
+
+the
+ neighbors
+ come
+ over.
+ Like
+ you
+ have
+
+
+like
+ 70
+ people
+ come
+ to
+ the
+ ranch
+ and
+ we
+
+
+go
+ help
+ them
+ as
+ well
+ on
+ their
+ brandings.
+
+
+But
+ we
+ did
+ it
+ on
+ Memorial
+ Day
+ weekend
+
+
+and
+ everybody
+ was
+ there
+ because
+ it's
+
+
+just
+ like
+ it's
+ a
+ way
+ of
+ life.
+ It
+ is
+ sort
+
+
+of
+
+
+get
+ the
+ job
+ done.
+ There's
+ no
+ drama.
+
+
+There's
+ no
+ prima
+ donnas.
+ There's
+ It's
+
+
+just
+ hard
+ work
+ and
+ pride
+ in
+ what
+ goes
+
+
+on.
+ And
+ I
+
+
+I
+ respect
+ that
+ tremendously.
+ I
+ mean,
+ I
+
+
+um
+ they're
+ up
+ and
+ working
+ at
+ the
+ crack
+
+
+of
+ dawn
+ and
+ they
+ don't
+ stop
+ until
+ after
+
+
+the
+ sun
+ goes
+ down.
+
+
+>> When
+ do
+ you
+ wake
+ up
+ in
+ the
+ morning?
+
+
+>> Usually
+ around
+ 5:30
+ or
+ so.
+
+
+>> How
+ do
+ you
+ get
+ your
+ news?
+
+
+>> Um
+
+
+you
+ know,
+ I
+ mostly
+ uh
+ always
+ online.
+
+
+Um
+ but,
+ you
+ know,
+ I
+ look
+ at
+ the
+ New
+ York
+
+
+Times,
+ the
+ Wall
+ Street
+ Journal,
+ kind
+ of
+
+
+I
+ have
+ kind
+ of
+ subsets
+ of
+ agents
+ that
+
+
+bring
+ me
+ kind
+ of
+ industry
+ news.
+ Uh
+
+
+anything
+ that
+ might
+ affect
+ uh
+ Verizon.
+
+
+But
+ um
+ and
+ then,
+ [clears throat]
+
+
+you
+ know,
+ when
+ I
+ have
+ time,
+ which
+ is
+ not
+
+
+frequent
+ because
+ as
+ you
+ know,
+ we
+ don't
+
+
+really
+ have
+ that
+ much
+ time,
+ but
+ I'm
+
+
+fascinated
+
+
+by
+
+
+philosophy.
+ I'm
+
+
+by
+
+
+like
+ things
+ like
+ quantum
+ physics
+ and,
+
+
+you
+ know,
+
+
+multi-world
+ theories
+ and
+ it
+ it's
+ just
+
+
+what
+ is
+ happening?
+ Like
+ this
+ shift
+ from
+
+
+like
+ Newtonian,
+ you
+ know,
+ physics
+ like
+
+
+being
+ like
+ disproven
+ into
+ quantum
+
+
+physics
+ and
+ there's
+ a
+ very
+ famous
+ person
+
+
+who
+ said
+ there's
+ nobody
+ in
+ the
+ world
+
+
+that
+ really
+ understands
+ quantum
+ physics
+
+
+and
+ it's
+ complicated
+ as
+ can
+ be,
+ but
+ our
+
+
+world
+ is
+ like
+ a
+ quantum
+ physics
+ world
+ uh
+
+
+going
+ in
+ right
+ now.
+ So
+ uh
+ you
+ know,
+ I
+
+
+read
+ this
+ book
+ Something
+ Deeply
+ Hidden
+
+
+by
+ Sean
+ Carroll.
+ Um
+ and
+ Something
+ Deeply
+
+
+Hidden
+ is
+ an
+ Einstein
+ quote
+ about
+ kind
+
+
+of
+ like
+ the
+ characteristics
+ of
+ the
+
+
+universe.
+ Um
+ you
+ know,
+ and
+ God
+ doesn't
+
+
+play
+ with
+ dice
+ and,
+ you
+ know,
+ a
+ lot
+ of
+
+
+things,
+ but
+ but
+ it's
+ I
+ think
+ we
+ need
+ to
+
+
+think
+ about
+ like
+ what
+ do
+ these
+ things
+
+
+mean?
+ How
+ do
+ they
+ impact
+ us
+
+
+philosophically?
+ How
+ do
+ we
+ think
+ about
+
+
+um
+
+
+the
+ world
+ we
+ live
+ in,
+ the
+ nature
+ of
+ all
+
+
+of
+ us
+ as
+ human
+ beings?
+ Cuz
+ I
+ think
+ about
+
+
+that
+ with
+ AI
+ as
+ well.
+ Like
+
+
+how
+ do
+ [clears throat]
+ we
+ define
+
+
+ourselves,
+ you
+ know?
+ What
+ does
+ it
+ mean
+
+
+if
+ we
+ don't
+ have
+ as
+ much
+ work?
+ What
+ does
+
+
+it
+ mean
+ where
+ like
+ the
+ traits
+ that
+ we
+
+
+admire
+ so
+ much
+ today,
+ hard
+ work,
+ you
+
+
+know,
+ dedication
+ to
+ things,
+ like
+ if
+ that
+
+
+is
+ easy
+ now,
+ right?
+ Because
+ you
+ just
+ ask
+
+
+an
+ agent
+ to
+ do
+ something
+ for
+ you
+ and
+ it
+
+
+happens.
+ Like
+ what
+ are
+ the
+ things
+ that
+
+
+we
+ measure
+ ourselves
+ against?
+ What
+ are
+
+
+the
+ values
+ that
+ we
+ appreciate
+ in
+ humans
+
+
+going
+ forward?
+ And
+ so
+
+
+>> And
+ what
+ do
+ you
+ think
+ they
+ are,
+ these
+
+
+values?
+
+
+>> Um
+ [gasps]
+
+
+well,
+ my
+ wife
+ and
+ I
+ have
+ this
+ uh
+
+
+one
+ of
+ the
+ things
+ I
+ love
+ about
+ my
+ wife
+
+
+is
+ I
+ can
+ have
+ very
+ deep
+ philosophical
+
+
+[laughter]
+
+
+[gasps]
+ uh
+ debates
+ with
+ her.
+ Like
+ she
+
+
+thinks
+ it's
+ more
+ like
+ how
+ do
+ we
+ more
+
+
+back
+ to
+ nature,
+ more
+ back
+ to
+ you
+ know,
+
+
+how
+ we
+ used
+ to
+ be,
+ that
+ there's
+ like
+
+
+this
+ construct
+ that
+ we've
+ developed
+ now
+
+
+um
+ that
+ maybe
+ isn't
+ as
+ real
+ as
+ what
+
+
+happened.
+
+
+I
+ tend
+ to
+ think
+ you
+ know,
+ we
+ take
+ great
+
+
+pride
+ in
+ what
+ we
+ do
+ um
+ and
+ what
+ we
+
+
+accomplish
+ and
+ what
+ we
+ can
+ inspire.
+ Um
+
+
+and
+ so
+ I
+ think
+
+
+as
+ humans,
+
+
+I
+ think
+ that's
+ still
+ really
+ important
+
+
+that
+ we
+ can
+ inspire
+ ourselves,
+ that
+ we
+
+
+can
+ inspire
+ others,
+ that
+ um
+
+
+that
+ we
+ create
+ real
+ value
+ um
+ in
+ the
+
+
+world
+ and
+ the
+ world
+ around
+ us.
+
+
+>> Mhm.
+ What's
+ the
+ one
+ thing
+ that
+ people
+
+
+don't
+ know
+ about
+ you?
+
+
+>> Well,
+
+
+for
+ good
+ or
+ for
+ bad,
+
+
+I'm
+ a
+ pretty
+ transparent
+ person.
+
+
+Like
+ I
+ never
+ know,
+ like
+ I
+ didn't
+ even
+
+
+study
+ for
+ this
+ thing
+ at
+ all
+ that
+ we
+ were
+
+
+doing.
+ Um
+ and
+ you
+ know,
+ my
+ poor
+ you
+
+
+know,
+ comms
+ team
+ never
+ knows
+ what's
+
+
+going
+ to
+ come
+ out
+ of
+ my
+ mouth.
+ You
+ know,
+
+
+I
+ never
+ use
+ notes.
+ I
+ never
+ use
+ slides.
+
+
+>> That's
+ good.
+
+
+>> Cuz
+ I
+ think,
+ you
+ know,
+ speaking
+ from
+
+
+I
+ don't
+ know
+ if
+ it's
+ the
+ heart
+ or
+ just
+
+
+being
+ authentic
+ um
+ is
+
+
+is
+ a
+ really
+ important
+ element
+ of
+ uh
+
+
+of
+ what
+ makes
+ us
+ who
+ we
+ are.
+
+
+>> Mhm.
+
+
+>> And
+ I
+ don't
+ have
+ to
+ really
+ think
+ that
+
+
+hard
+ about
+ what
+ we
+ said
+ before
+ because
+
+
+you
+ know,
+ and
+ and
+ the
+ other
+ thing
+ is
+
+
+like
+ I
+ know
+ things
+ are
+ going
+ to
+ change
+
+
+as
+ well.
+
+
+Like
+ what
+ I've
+ said
+ to
+ you
+ right
+ now,
+
+
+like
+ six
+ months
+ from
+ now,
+ there
+ could
+ be
+
+
+a
+ full
+ contextual
+ shift
+ in
+ some
+ of
+ the
+
+
+things
+ that
+ I've
+ talked
+ about
+ may
+ not
+ be
+
+
+as
+ relevant
+ as
+ what
+ they
+ might
+ be
+ six
+
+
+months
+ from
+ now.
+ And
+ I
+ think
+
+
+>> Mhm.
+
+
+>> you
+ know,
+ that
+ being
+ kind
+ of
+ authentic
+
+
+and
+ being
+ willing
+ to
+ say
+ like
+ we
+ don't
+
+
+know
+ what
+ the
+ future
+ is
+ exactly
+ going
+ to
+
+
+look
+ like.
+ You
+ don't,
+ I
+ don't.
+ We
+ need
+
+
+to
+ be
+ humble
+ enough
+ to
+ admit
+ that.
+
+
+That's
+ a
+ very
+ different
+ form
+ of
+
+
+leadership,
+ by
+ the
+ way,
+ than
+ in
+ previous
+
+
+times
+ where
+ you
+ could
+ sort
+ of
+
+
+extrapolate
+ by
+ the
+ wake
+ of
+ the
+ boat.
+
+
+Now,
+ you
+ can't
+ look
+ backwards
+ to
+ know
+
+
+where
+ you're
+ going.
+ You've
+ got
+ to
+ kind
+
+
+of
+ look
+ forward.
+
+
+>> And
+ and
+ against
+ that
+ backdrop,
+ what
+ is
+
+
+your
+ advice
+ to
+ young
+ people?
+
+
+>> Um
+
+
+don't
+ overplan
+ it,
+ basically.
+ Like
+
+
+everyone
+ wants
+ to
+ know
+ like,
+ what
+ should
+
+
+I
+ do
+ next?
+ Like,
+ you
+ know,
+ like
+ I
+ I'm
+
+
+thinking
+ I
+ really
+ want
+ to
+ be
+ CEO
+ and
+ so
+
+
+I'm
+ thinking
+ about
+ this
+ job
+ here
+ and
+
+
+this
+ and
+ I'm
+ like,
+ you
+ you
+ have
+ no
+ idea
+
+
+what's
+ really
+ going
+ to
+ happen
+ three
+
+
+years
+ from
+ now,
+ much
+ less
+ like
+ don't
+
+
+overthink
+ it.
+ Like
+ take
+ that
+ next
+ role,
+
+
+whatever
+ it
+ is,
+ or
+ that
+ next
+ job
+
+
+and
+ learn
+ as
+ much
+ as
+ you
+ can
+ from
+ it,
+
+
+the
+ good
+ and
+ the
+ bad,
+ and
+ then
+ take
+ that
+
+
+next
+ step
+ after
+ that.
+
+
+You
+ could
+ have
+ like
+ a
+ long-term
+ vision
+
+
+if
+ you
+ want
+ to,
+ but
+ like
+ it's
+ it's
+ not
+ a
+
+
+straight
+ line
+ from
+ there
+ from
+ here
+ to
+
+
+there.
+ So
+ like
+ I
+ always
+ tell
+ them
+ like
+
+
+just
+ kind
+ of
+ enjoy
+ things
+ along
+ the
+ way.
+
+
+Don't
+ overthink
+ it.
+ If
+ you
+ think
+ that's
+
+
+the
+ right
+ next
+ role,
+ take
+ it
+ and
+ learn
+
+
+and
+ then
+ you'll
+ see
+ what
+ the
+ next
+ step
+
+
+is
+ from
+ there.
+ My
+ career,
+ I
+ never
+ could
+
+
+have
+ planned
+ it
+ out.
+
+
+>> No.
+
+
+Um
+ it's
+ been
+ great.
+ Big
+ thank
+ you.
+
+
+>> A
+ pleasure.
+ Thank
+ you
+ very
+ much.
