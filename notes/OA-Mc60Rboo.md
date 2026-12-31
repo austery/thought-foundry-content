@@ -6,13 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=OA-Mc60Rboo
 speaker: AI Engineer
 tags:
-  - reinforcement-learning
-  - agentic-workflow
-  - prompt-engineering
-  - pareto-optimization
-  - llm-reasoning
-title: 用反思超越强化学习：GEPA 与文本级自动优化的新范式
-summary: Lakshya A. Agrawal 在演讲中系统阐述了反思性优化框架 GEPA。针对传统强化学习（RL/GRPO）计算昂贵、缺乏中间语义反馈及样本效率低下的痛点，GEPA 利用大模型对执行轨迹的深度反思与帕累托候选选择机制，实现了对提示词、工具调用、智能体架构及代码的自动化离线与持续进化，显著降低优化成本并超越现有基准。
+  - prompt-optimization
+  - agent-reflection
+  - sample-efficiency
+  - pareto-selection
+  - text-space-optimization
+title: GEPA：基于文本空间反思式优化的Prompt与Agent自动改进技术
+summary: Lakshya A. Agrawal介绍GEPA，一种通过文本反馈自我改进prompt、agent和模型的反思式优化技术。该方法利用Pareto候选池避免局部最优，以极低成本显著提升模型性能，并扩展为Optimize Anything通用接口。
 insight: ''
 draft: true
 series: ''
@@ -22,77 +22,299 @@ project: []
 people:
   - Lakshya A. Agrawal
 companies_orgs:
-  - OpenAI
-  - Shopify
+  - AMD
   - Dropbox
+  - Shopify
+  - OpenAI
+  - Snowflake
+  - Databricks
 products_models:
   - GEPA
-  - Claude Opus
+  - Optimize Anything
+  - GRPO
+  - Qwen3-8B
+  - GPT-4.1 Mini
+  - GPT-4.1
   - GPT-4o
-media_books: []
+  - GPT-4.1 Nano
+  - Claude Opus 4.6
+  - Claude Sonnet 4.5
+media_books:
+  - Learning Fast and Slow
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 强化学习瓶颈与文本级反思优化之兴起
+大家好，我叫 Lakshya A. Agrawal。今天我将代表一个非常庞大的团队，来介绍反思式优化（reflective optimization）这个问题，也就是如何根据文本反馈来自我改进 prompt、agent 和模型。
 
-在当前人工智能训练范式中，使大模型或智能体适应新任务的经典方法通常依赖基于梯度的**监督微调**（Supervised Fine-Tuning: 利用人工标注示范数据进行的参数调整）或**强化学习**（Reinforcement Learning: 基于奖励信号优化策略的试错学习）。尽管这些方法在代码生成和数学推理等确定性领域取得了显著突破，但它们面临极高的样本与计算成本门槛：预训练动辄消耗数万亿 Token，而强化学习流程（例如流行的 GRPO 等算法）往往需要数十万次迭代交互。更关键的是，许多复杂真实的实际应用场景缺乏海量数据和廉价的模拟环境，智能体执行一次任务可能需要调用数小时工具链并产生昂贵的 API 费用。
+<details><summary>Original English</summary>
 
-当传统的在线强化学习方法仅将最终结果归约为单一标量**奖励信号**（Scalar Reward: 仅反映成败或评分的数值，抹平了执行细节）时，整个执行轨迹中极高密度的信息被白白丢弃。一次复杂的智能体执行包含了完整的推理链路、环境状态响应、工具调用错误码与诊断信息。反思性优化的核心突破在于：跳过低密度的纯标量反馈与昂贵低效的梯度微调，直接让大语言模型本身充当反思者与优化器，利用自然语言理解整条执行轨迹的成败得失，在文本语义层面对系统指令、工作流配置及智能体行为进行自适应迭代。
-
-<details>
-<summary>Original English Source</summary>
-
-Салам аликааит зегьы. Сара Сара сыхьӡуп Лакшаи А. Агарвал, иахьа сара Сара сыхьӡала сцәажәоит Агәыԥ ду ахь Апроблема алацәажәара Арефлексивтә аиӷьтәра, мамзаргьы уи, Ишԥаҳалшо Зхы иақәиҭны Аиӷьтәра азыҳәарақәа, агентцәа иара убас шьаҭас измоу амоделқәа Атеқсттә аимадара. Ҳара иқәҳаргыло азҵаара Ҳалагап: ишԥаҳалшо АИ арҵара ҿыц анагӡара адҵа? Истандарту амҩала Инагӡан ахьанҭарақәа рҿыцтәуп Ацхыраарала Аградиент албаара Ԥасатәи аамҭазы Имҩақәҵоу аҵара иацҵаны аҵара мамзаргьы Аҟынтәи аҵара арӷәӷәара. Иара Ус иҟалеит иҷыданы алҵшәа амоуп, аха иаҭахуп идуӡӡоу аҿырԥштәқәа рхыԥхьаӡара. Триллионла ажетонқәа Иаԥхьанеиуаз азы азыҟаҵара, жәаҩыла Азқьҩыла иазгәаҭоуп Аҿырԥштәқәа иацҵаны аҵара мамзаргьы шәҩыла зқьыла аитерациақәа Аҟынтәи аҵара Арӷәӷәара аҟны абас еиԥш иҟоу аҭыԥқәа аматематика, апрограммаркра, уҳәа убас иҵегьы. Аха, еиҳараҩык Адҵақәа усҵәҟьа иҟаӡам Убас иҟоу адыррақәа рхыԥхьаӡара мамзаргьы Аҳасабратә алшарақәа. ИАРА УБАС ииашаҵәҟьаны апроблемақәа, Уажәы ҳазусҭцәоу Аӡбара аҽазышәара АИ ацхыраарала, Иԥку алҵшәара Аҿырԥштәы ахархәарала . Иаҳҳәарц иаҳҭахузеи? абри ҵаҟа? Ҩ-хҭыск. Аханы- Актәи, иҟоуп илаҟәу Анеирҭа амаҭәар- Аориентациа змоу адырратә ресурсқәа ҵакыс иамоу азхом азы адыррақәа рхыԥхьаӡара Аоффлаин анагӡара алгоритмқәа СФТ. Аҩбатәи, аҭыԥқәа Ҳара иаҳа-иаҳа Ҳара ҳҽазаҳшәоит АИ ахархәара, амазаара зыхә цәгьоу аитерациақәа, уа мамзаргьы LLM аусуратә еишьҭагыла, мамзаргьы агентра Ухала ашьақәыргылара Уара даара уццакуама? зыхә цәгьоу, мамзаргьы аметрикатә Адҵа нагӡахоит Даара иҵаӷаны мамзаргьы ҳаҭыр зқәу. Уи ҳара иаабоит Агентцәа уажәшьҭа ирылшоит Сааҭла аусура еиԥмырҟьаӡакәа. Насгьы Арзаҳал ҟауҵеит ари алгоритм Аҵара режимла Аамҭаҵәҟьа, ари Шәҩыла аҭаххон зқьыла аитерациақәа, урҭ Уи ҟалашьа амаӡамызт аилкаара аарԥшра. Ус ҳара Иаҳа-иаҳа иаҳбоит Агентцәа рхархәара Ииашаҵәҟьаны ахархәара змоу аалыҵқәа Иахьрыԥхьо амыругақәа Иара убас сааҭ рацәала аусура, еиҳагьы иарӷәӷәоит ауадаҩра Ахәарҭадара асамплинг. Уажәтәи адоминант апарадигма Аҟынтәи аҵара Арӷәӷәарала Игәаҭоуп аҳамҭақәа, аба, амодель амазаара адҵа, ҳара ҳара инаҳагӡоит апараллельтә аитерациақәа нас ҳара иҳауеит аҵыхәтәаны аҳамҭа. Аҵыхәтәан, алгоритм, ГРПО еиԥш, абарҭ ааннакылоит аҳамҭақәеи урҭ рахь еиҭанагоит аградиентқәа Шьҭахьҟа ихархәахоит амодел ахь. Аха, еиԥш ҳара иаҳбоит, зегьы рҿы урҭ аитерациақәа рҟынтәи иҟан аинформациа рацәаны, аха ҳара иҳауз хыԥхьаӡарак насгьы Алаҵәара аградиент албаара. Ҳара Иаабоит ишыҟоу ахәыцрақәа рышьаҳагақәа, Аинструмент ааԥхьарақәа Акәша-мыкәша иҟоу, Акәша-мыкәшатә ҭакқәа урҭ ауадаҩрақәа рҿаԥхьа, урҭ Иаҵазар ҟалоит Адырраҭара иазкны агхақәа, урҭгьы Адиагноз шьақәыргылатәуп ахә, ҳара ҳҟынӡа Абарҭ акгьы ҭҵаам. Убри азы Азҵаара ҳара Ҳара ҳазҵаауеит: иҳалшома Абри егьи ухы иархәа Даара ибеиоу аинформациа? Ҳара ҳгәаанагара анагӡарала ишьақәгылоуп Арефлексивтә Аоптимизациа аҟны атекст аҭыԥ, аба аҭыԥан ахархәара мацара Азеро мамзаргьы Изаҵәу асигнал Ҳара иҳалшо аҳамҭақәа Амчратә бызшәа амодель мамзаргьы агент Зегьы анализ рзутәуп анагӡаратә процесс ахь Еилкаа уи иҟалаз, иҟамлаз.
+Hi everyone, my name is Lakshya A Agrawal, and today I will be presenting on behalf of a very large effort, the problem of reflective optimization, or how can we self-improve prompts, agents, and models from textual feedback.
 
 </details>
 
----
+我们最初的问题是：如何教 AI 执行新任务？标准做法是通过梯度下降进行权重更新，无论是预训练、监督微调（SFT）还是强化学习（RL）。这种方法已被证明非常有效，但它需要海量样本：预训练需要数万亿个 token，监督微调需要数万个标注样本，而在数学、编程等领域做强化学习则需要数十万次 rollout。然而，大多数团队实际上并没有那么多数据或算力；事实上，我们现在试图用 AI 解决的问题，瓶颈在于样本效率。
 
-### GEPA 算法内核：进化循环与帕累托前沿选择
+<details><summary>Original English</summary>
 
-为了将反思从单纯的人工调试升级为严谨的算法过程，研究团队提出了 **GEPA**（Generative Evolutionary Prompt/Program Adaptation）框架。在离散自然语言空间中，改变一个短语（例如将“生成一行摘要”改为“生成十行摘要”）即可彻底颠覆模型的行为模式。传统基于随机扰动的梯度下降无法有效跨越这种离散语义断层，而 GEPA 借助进化演化与帕累托优化的双轮驱动来解决该问题。
-
-该算法由两个核心机制构成：
-* **结构化反思变异**：针对当前候选方案执行失败的轨迹，利用反思机制解析工具调用的中间返回与系统环境报错，诊断失败诱因并生成针对性的文本参数修改建议。
-* **帕累托前沿候选池**（Pareto Frontier: 在多项评价指标或不同测试子集上互不劣于其他解的非支配解集）：在进化周期中，系统不单纯保留全局单一得分最高者，而是维护一个帕累托候选集合。这种机制避免了过早收敛到局部最优解，有效防止在修复特定子集缺陷时破坏其他原本表现优异的边界用例。
-
-在与传统 RL 算法（如 GRPO）的对照基准实验中，GRPO 需要经历超过 25,000 次大规模迭代微调才能逐步收敛，而 GEPA 仅需几十次基于反思的语义进化步长，即可在样本与计算开销大幅压缩的情况下达到甚至超越前者的最终性能。
-
-<details>
-<summary>Original English Source</summary>
-
-Ари азхәыцра алшоит Апотенциалтә зегьы ахархәара Абжьаратәи алҵшәақәа насгьы Даҽа уск анагӡара Аинструмент ааԥхьарақәа , ҿырԥштәыс, аԥшаара аҟны Удыррақәа рышьаҭа акомпаниақәа, анапхгаратә шәҟәқәа, арҵага шәҟәқәа, уҳәа убас иҵегьы. Убри аҟнытә, ари актәи ауп. ихадоу ахәыцра. Аҩбатәи Уи аума Арҿыцра ацымхәрас Акапан хәыҷқәа мацара Ашьаҿақәа, иҳалшоит арҿыцра аҳәара аба ԥсахрак ԥсабаратәуп Абызшәа уанагар алшоит Ихадоу аԥсахрахь ахымҩаԥгашьа. Ҳазхәыцып имариоу аҿырԥштәы. Агәазҩара, Уаԥхьа иҟоуп Иаԥҵатәу адҵа асистема Аихшара атекст. Аҳәараҿы абри асистема иазкны иаҳәоит: "Иаԥҵатәуп цәаҳәак резюме". Сара Сара абри сыԥсахуеит. азыҳәара: "Аԥҵара "10-цәаҳәатәи арезюме." Ҳара зегьы ҳақәшаҳаҭуп Асистема аҟазшьа Акырӡа аҽаԥсахуеит Абри аҟынтә ажәақәа рыԥсахрақәа. Аҟаҵара Ас еиԥш аԥсахра азхоит Ирласны, нас ҳара иҳалшоит Анализ азура ахатә ҟазшьа изакәыҵәҟьоу аилкааразы ԥсахра аҭахуп. Ҳара иаҳҭахызҭгьы Абри аҩыза акы анагӡара Аҟазшьа арҿыцра ҳсистемаҿы амаҭәашьартә ҟәышра, Ҳара иҟаҳҵар акәхон Еишьҭаргыланы анагӡара Зқьыла ахәыҷқәа Аградиент арҿыцрақәа . Ус анакәха, ашьаҭас иҟаҵаны ари ихадоу ахәыцра, ҳара Ҳара иҳадгалоит JEPA— Арефлексивтә техника Аоптимизациа аццакыра агентцәа рзы. Лара Ахархәарақәа Аеволиуциатә цикл Иҿыцӡоу ацны Акандидатцәа ралхра Парето шьаҭас иҟаҵаны, Уашьҭан исҳәаша . Уи аҵара еиԥшуп. Арӷәӷәара ацны атекст аҭыԥ, мап ахьҳамоу аҳамҭа мацара ауп, Иара изкны ирацәаны аилкааразы. Еиҿҳарԥшып JEPA GRPO, Иԥхьагылоу руаӡәк Атехник азыҟаҵара арӷәӷәара. Ара ҳара ҳбоит зегьы реиҳа еиӷьу амодель 25,000 итерациа ашьҭахь. Аусура ацҵара JEPA даҽа ԥыҭҩык рзы ашьаҿақәа ари аҩыза алҵшәақәа ҟанаҵоит, насгьы уи анаҩс, ари апроцесс ус акәӡам иалагалоу. Избан? JEPA аҵара? Аханы Џьоукы реиԥш акәымкәа аметодикақәа,
+The question we start with is how can we teach AI to perform new tasks. The standard way has been to perform weight updates with gradient descent, either during pre-training, supervised fine-tuning, or reinforcement learning. This has proven to be extremely effective, but it requires a huge number of examples: trillions of tokens for pre-training, tens of thousands of labeled examples for supervised fine-tuning, or hundreds of thousands of rollouts for reinforcement learning in domains like math, coding, etc. However, most teams do not actually have that much data or compute, and in fact, the problems that we are trying to tackle with AI now are bottlenecked by sample efficiency.
 
 </details>
 
----
+这具体是什么意思呢？有两点。首先，特定领域的知识资源非常有限，这意味着没有足够的数据来运行 SFT 这类离线算法。其次，我们越来越倾向于把 AI 应用到 rollout 成本很高的领域，要么是 LLM 工作流管道或 agent 的 rollout 本身非常慢、非常昂贵，要么是任务指标的计算非常慢、非常昂贵。我们看到 agent 现在可以连续工作好几个小时，如果对它应用在线学习算法，就需要数十万次 rollout，这根本不可行。因此，我们在现实产品应用中越来越多地使用调用工具的 agent，而这些工具本身也可能运行很久，这就进一步加剧了样本效率低下的问题。
 
-### “优化一切”：从纯提示词跨越到可执行代码与智能体
+<details><summary>Original English</summary>
 
-传统自动化提示工程方法（如 DSPy 或早期文本优化器）通常局限于优化单一字符串提示，或依赖贪心法仅保留当前最佳版本，极易陷入局部最优。GEPA 破除了这一壁垒，将其进化范式升格为通用的“**优化一切**”（Optimize Anything: 允许将任意文本、代码、配置作为被优化对象的开放架构）接口。任何能够被文本化表达并具备量化或定性评估方式的系统资产，均可直接纳入优化循环。
-
-在具体实现中，GEPA 展现出多维度的应用场景：
-1. **多模态与渲染生成**：在代码控制 3D 图元或渲染任务中，系统优化 Python 脚本以生成精确符合几何规范的 PNG 图像，通过反思渲染失真反推代码参数修正。
-2. **知识库与 RAG 检索管线**：智能体在面对数千页 API 手册、技术文档或多轮对话归档时，自动调优检索策略、重排提示词与结构化查询。
-3. **架构拓扑自适应演化**：超越单一提示，直接优化智能体内部的状态机流转、工具链调用契约甚至代码片段自身，在多轮工具调用出现死循环或超时时自动重构执行逻辑。
-
-<details>
-<summary>Original English Source</summary>
-
-напыла ажәақәа рырҽеира, Аҽазышәара Аилкаара Аспецификациа Есымша ауадаҩрақәа модель ҿыцк ҭыҵуеит. Уажәы абарҭқәа зегьы апроцесс инагӡаны автоматизациа зызу Џьеппа ицхыраарала, зышьра Сааҭбжак инаркны аамҭа агоит сааҭк аҟынӡа иабзоураны шәконвеиор. Ҳара Ҳаргьы иҳалшоит Џьеппа ахархәара Аԥхьагылаҩ Ахәшьара аҭара амоделқәа раԥҵара, Ҳара иҳамам аамҭа ари зегьы аҭҵаара, аха ари аҿырԥштәқәа рацәаны иҟоуп. Иҟоу агент 4.25% аман адгалара, JEPA ахархәара даҽа ԥсахрақәак, насгьы абри аԥсахрақәа ҟанаҵеит Аԥхьагылаҩ Амодель, уи Аус ауеит еиҳа еиӷьуп, насгьы JEPA автоматла ацхыраара ҟанаҵоит уи аартразы. Ари аҩбатәи ауп. акәымкәа зегьы иреиӷьу. Ацәарҵра азҵаара: избан Аныҟәгара зынӡа Парето еизга? Ҳара ҳахь Лассы-лассы абас ықәдыргылоит азҵаара: ииашаҵәҟьаны Џьепа еиӷьуп алагара аасҭа ацикл аҿы иҟоу амоделқәа? Ҳара иԥышәеит, насгьы Иҟалаз ала, ацикл еиқәнархоит мацара иреиӷьу вариантуп даанхоит аҭыԥантәи оптимум. Ус анакәха, ҳара иаҳзеиԥшуп ахархәара Парето еизга, убри аҟнытә ҳара ҳхы иаҳархәоит Акандидатцәа еиуеиԥшым авариантқәа. Анаҩс уи, Џьепа аус ауеит атекст иарбанзаалак Апараметрқәа рҿы. Иҟоуп афаил уаԥхьа? Уара иулшоит ари афаил аоптимизациа азура. Иуҭахума уара Асистемтә аҳәара аиӷьтәра? Иуҭахума уара Акод аиӷьтәра? Џьепа еилкаауеит абри афаил зегьы. Ус анакәха, ишәылшозар Ари текстҵас ианҵатәуп насгьы ахәшьара аҭара, Џьепа илшоит уи аҟаҵара оптимизациа. Убри азын, Абри ҳхаҿы иааганы, ҳара ҳара иҳадгалоит "оптимизациа" "иарбанзаалак"—универсалтәи Аоптимизациа API иарбанзаалак Атеқст апараметр . Иарбанзаалак аусхк аҿы, Ҿырԥштәыс апрограммақәа, амоделқәа, акод, асистемақәа. Ҳазхәыцып имариоу аҿырԥштәқәа: уара Паитон акод ауп. аҩра аҭахуп, мамзаргьы изылшо Уагент иуҩы, Избанзар ҳара иаҳбеит, "акы аиӷьтәра" ауп ибаша API азы агентцәа хадақәа, Клод иеиԥш иҟоу. Ус анакәха, уара акод ҩы: Аоптимизациа Паитон апрограмма азы 3D аԥҵара акәтаӷьзаҵәы, насгьы алҵшәа аскрипт ауп Паитон аҭыҵра PNG- Арендер ма акы еиԥшу. Насгьы абри ахархәарала уара иулшоит аиӷьтәра Икодекс, Акодекс мамзаргьы Уара бзиа иубо даҽаӡәы агент. Аԥышәақәа Аџыр агентцәа Ихадоу ахәҭа аекосистема ахьыҟоу агентцәа зегьы рзы акодировка еилкаауп, Изакәызеи аҟазара? Иаҳҳәап уара иуҭахуп Аҟазара аиӷьтәра Уара ухазы иҷыдоу аҭаҵәахырҭа. Абар акод, Уара иуҩуа: " Иҵа аҟазара "атраектория иаҵанакуа
+What do we mean by that? Two things. First of all, there is low availability of domain-specific knowledge resources, which means there is not enough data to perform offline algorithms like SFT. Second, the domains that we are trying to apply AI increasingly are having expensive rollouts, where either the LLM workflow pipeline or agentic rollouts are itself very slow or expensive to do, or the task metric is very slow or expensive to execute. We are seeing that agents can now work for hours on end, and if you were to apply an online learning algorithm to this, it would require hundreds of thousands of rollouts, and it would not be feasible. So we are seeing increasing use of agents for real-world product applications where these invoke tools, which can also be long-running, further exacerbating the sample inefficiency issue.
 
 </details>
 
----
+目前的主流范式是基于可验证奖励的强化学习（RLVR）：给定一个模型和一个任务，我们执行多次并行 rollout，并在最后获得奖励。最后，像 GRPO 这样的算法会把这些奖励转换成梯度，反向传播给模型。然而，我们可以看到，每次 rollout 中其实包含大量信息，但我们只学习了一个 O(1) 的标量分数，并通过梯度下降将其传播回去。里面明明有思维链、向环境发起的工具调用、环境对这些工具调用的返回结果（其中可能包含具有诊断价值的错误信息），而我们几乎没有从这些信息中学到任何东西。所以我们要问的是：我们能不能利用好这些极其丰富的其他信息？
 
-### 真实生产验证与模型进化的正向飞轮效应
+<details><summary>Original English</summary>
 
-在真实工业生产环境中，反思性优化已展现出显著的降本增效成果。在多模态文档处理场景中，通过反思式调优主流**视觉大语言模型**（Vision-Language Model: 结合图像识别与文本理解的混合模型），OCR 解析错误率大幅下降 35%。在企业级数据与智能体部署方面，Databricks 的案例证实其在降低推理与工程维护成本的同时提升了数倍的综合生产力；更引人瞩目的是，轻量开源模型在经过充分结构化提示与代码优化后，在专业评测中其表现超越了未优化的早期超大闭源模型（如 Claude Opus）。
+The current dominant paradigm is reinforcement learning with verified rewards, where given a model and a task, we perform a number of parallel rollouts and get rewards at the end. Finally, an algorithm like GRPO takes these rewards and converts them into gradients that are applied back to the model. However, as we can see, there was a lot of information in each of these rollouts, but we only learned an O of one score and propagated that via gradient descent. We can see that there is chains of thought, the tool calls made to the environment, the environments' responses to those tool calls, which could potentially contain error messages, which also provide diagnostic value, and we learned almost nothing from all of that. So the question we ask is, can we make use of this other extremely rich information?
 
-针对社区中“底层基础模型越聪明，提示与工程优化价值越低”的常见误解，Lakshya 指出事实恰恰相反：**更强大的基础模型对精准指令与高维策略的反思执行力显著更高**。更优秀的基础智能体不仅能更敏锐地理解细粒度的边界约束，而且在充当优化器与反思仲裁者时能产生更高阶的自省洞见。针对主观性强、难以编写规则判定指标的复杂任务，开发者可以通过少量人工打标数据引导 **LLM 作为裁判**（LLM-as-a-Judge: 利用大语言模型进行质量评估与合规判定的自动化机制），利用 GEPA 持续演化裁判评判准则，从而构建出免受人为维护疲劳干扰、具备自主反思进化能力的完整智能体系。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+我们的想法是在文本空间中进行反思式优化。我们不再只使用 0 或 1 的奖励信号，而是让一个语言模型或 agent 去查看整个 rollout 的轨迹，反思其中哪些做法奏效了、哪些没有奏效。这种反思可以利用所有中间输出，甚至还可以发起其他工具调用，比如检索公司知识库或某些参考教科书等。这是第一个核心想法。第二个核心想法是：与其只用微小的增量去更新权重，我们不如更新 prompt，因为在 prompt 里哪怕只做一次自然语言修改，也能带来非常大的行为变化。
 
-улшоит Ҳара ҳзышьҭоу Арежим Анапынҵарацәа аԥшаара. Аҵыхәтәан, абаҩхатәра аԥҵара— Уҭахызар Аиқәыршәара аиӷьтәра апроблемақәа, аха аамҭазы ашьақәыргыларақәа ирылшоит Ацәырҵра рацәаны аҿыц. Абри аҩыза, аҭагылазаашьаҿы Аоптимизациа Аматематикатә аҳәарақәа: ҳара Ҳара ҳҽазыҟаҳҵоит Аҿырԥштәқәа, аха ашьҭахь Ҳара иҳалшоит ашьақәыргылара Абсолютна аиура азыҳәара хкы ҿыц. Убри аҟнытә, ҳара ҳазҿлымҳауп зеиԥшыртәратә режимқәа. Уаҟа шәара ишәылшоит ақәгылара Аоптимизациа аццакыра , агенттә архитектурақәа уҳәа убас иҵегьы. Ус анакәха, зегьы роптимизациа азура азыманшәалара ахархәара аганқәа рацәаны, иаҵанакуа Аполитика аиӷьтәра Аԥсҭҳәа апланҟаҵара, Иахьҳалшоз Ахарџь армаҷра 40% еиҿырԥшны Аексперт дицны аевристика, аԥҵара ҷыдалатәи ҟазымҵо аӡбагақәа Еиоу ма Оптуна аиааира Апроектқәа рҿгьы Аматематикатә аиӷьтәрақәа, Абаҩхатәра аԥҵара агентцәа, Адҵақәа роптимизациа азура егьырҭгьы. Ари ус ауп Уажәыҵәҟьа Уи ухы иархәа сааҭк рыла ауаа аҵара ианалгалак ашьҭахь Аӡҭарчы еиӷьыртәит џьоукы рхатәы аҩныҵҟатәи бенчмаркқәа иагьиҩит уи атәы Твиттер аҿы. Иара убас Џьепа Еиӷьхоит Аалыҵра амультимодалтә ВЛМ- модельқәа. Ара ҳаҟоуп рылшеит армаҷра OCR агха амҽхак азы Иԥхьагылоу амоделқәа 35% ҟынӡа, насгьы ари Ишьақәырӷәӷәоуп адәныҟатәи аҳасабырба. Убасҵәҟьа, Датабрикс хынтә инаӡеит Ахарџь армаҷра рпродуктивность агентцәа рышьақәыргылара, Аҽыршьцылара анылша ГПТ-ОСС 120Б убас ала Клод Опус дииааит, шықәса анысхыҵуаз хынтә еиҳа хәыҷуп. Ихадоуп аизырҳара аалыҵҟаҵара, уи Клод хыхь иубоит Опус, еиҳа идууп уи аҵкыс иазгәаҭоуп Иаарту амоделқәа акод. Џьоукы дсазҵааит: ус акәӡами Имаҷхоит Аҵакы Аоптимизациа аццакыра Еиӷьхацыԥхьаӡа амоделқәа? Сара исҳәоит аҿаԥхьатәи: иҟәымшәышәны Амодель аиӷьтәра Еиӷьхоит ашьҭанеира аинструкциақәа. Еиҳа Еиҳа ииашоу амҩақәҵарақәа Уара ирацәаны иуҭоит интеллигенттә модель, убри аҟнытә Лара деиӷьуп уара узы ихигоит адҵа. Убри ауп. Ҳара уажәы ҳара ҳахәаԥшуеит. Иреиӷьу ҭабуп Клод Опус имҩақәҵарақәа Иаарԥшу Акыр иҳаракуп алҵшәа. Џьоукы дҵаауеит: иҟаҵатәузеи Асубиективтә Иуадаҩу аусқәа ахәшьара аҭаразы? Аконсерва ҵаула Ахәшьара ҵатәуп Уусқәа ииашоу ашьаҭа змоу аусуратә данноқәа. Иара Абри ауп ишыҟаҵоу: шәара Ажурналқәа реизга агент иусура иара убас Ауаҩы уиазҵаа рҟынӡа абас еиԥш иҟоу аҿырԥштәқәа, инарҭбааны аиқәыршәара ахҳәаақәа. Ари акыр иаууп. аҭак ҟаҵара. Ари кьаҿуп аҭак ҟаҵара. Ари бзиоуп. аҭак ҟаҵара. Абра ахархәара Ус еиԥш иҟоу атерминологиа егьырҭгьы. Абарҭ анроу Ауаҩытәыҩсатә хәшьарақәа, уара ухы иаурхәар улшоит Аоптимизациазы Џьепа LLM аӡбаҩ азы аҳәара. Усҟан иулшоит ахархәара абри LLM- Аӡбаҩ азы уара уоптимизациа агент. Уара Абри аарттәуп агент, насгьы иҟалоит Амеханизм аҽеиӷьтәра, еснагь иҟоу асистема еиӷьнатәуеит. Иара иманшәалоу апарадигма, Иарбан гәыԥқәоу ԥхьагылара змоу ахархәара амоуп ииашоу аалыҵқәа. Анаҩс ҳара иҳазҵаауеит азҵаара: иҟалома Ари ухы иархәа Арефлексивтә азы аиӷьтәра аҵаратә модельқәа? Ааигәа ҳара астатиа ҭнажьит " Ирласны аҵара, насгьы Ашьшьыҳәа, иаба азнеишьа аԥшьигеит , уи алнаршоит аамҭакала Ахьанҭарақәа роптимизациа модельқәеи аҳәарақәеи. Иара амч ду шамоу ааирԥшуеит аҟазшьақәа, Иаҭаху Алгоритмқәа Еиԥмырҟьо арҵара. Сара исымоу маҷуп Адетальқәа рзы аамҭа, убри аҟнытә, Аҳәара сымоуп, ҳгәаҭара астатиақәа. Убри аамҭа инаркны JAX аҭыжьра ахархәара аусуратә ҭыԥ аҿы аус зуа анаплакқәа апроцессқәа, иара убасгьы ишԥа Ихадоу аметодологиа ари астатиақәа рҿы. Абра Dropbox и Shopify анапхгаҩцәа Иалацәажәоит Уԥышәа JAX ахархәарала, насгьы OpenAI аблог ҭнажьит Аԥҵашьа иазкны амаҭәашьартә ҟәыӷара асистемақәа Аинтеллект зхала изҵаз. Аусура даара уалага ус баша. Иара иаҿаԥшуеит иарбанзаалак Ахырхарҭа ма амодель насгьы иамам Ахьыԥшра ӷәӷәақәа . Убри аҟнытә иулшоит ашьақәыргылара иарбан ҭагылазаашьазаалакгьы. Мамоу Аныхра иацәшәо Аоптимизациа аҩаӡараҿы атекст, избанзар ирацәоуп Аусқәа рырмаҷра алшоит оптимизациахь. Адгалара Аоптимизаторцәа Иахьынӡазалшо Ахәарҭа злоу аинформациа насгьы иҷыдоу адыррақәа Утема иазкны амахәҭа. Аоптимизаторқәа ԥхьаҟатәи аамҭа иалшоит абри ала еффективла аусура. Аҳәара сымоуп , иԥышәшәа Ухала игәаҭ. Иҭабуп даараӡа.
+<details><summary>Original English</summary>
+
+Our idea is to perform reflective optimization in text space, where instead of only using the zero or one reward signal, we can have a language model or an agent look at the trace of the entire rollout and reflect on what worked in them, what did not work in them, and this reflection could potentially use all intermediate outputs and potentially even make other tool calls, such as retrieval from your company's knowledge base or some guide textbook, and so on. So that's the first key idea, and the second is that instead of only updating weights with small deltas, we can instead update a prompt, where a single natural language update can give a very large behavior change.
+
+</details>
+
+举个简单的例子。假设你的任务是写一个文本摘要系统，系统的 prompt 写着“生成一行摘要”。如果我把 prompt 改成“生成十行摘要”，大家都会认同，只改了这一个词，系统的行为就会发生相当显著的变化。而且做这个单字修改非常快，我们可以反思自己的行为，找出需要改动的地方。如果要通过更新模型权重在 AI 系统上实现类似的行为变化，就需要连续进行成千上万次非常微小的梯度更新。
+
+<details><summary>Original English</summary>
+
+Let's take a simple example. Let's say you're tasked with writing a text summarization system, and the prompt of that system says, generate a one-line summary. If I just go and tweak that prompt to say generate a ten-line summary, we can all agree that the behavior of the system would change quite significantly with that just one-word change, and making that one-word change is quite quick, and we can reflect on our own behavior and identify what needs to change. If we were to achieve a similar kind of behavior update from our AI system, we would have to have thousands of gradient, very tiny gradient updates sequentially.
+
+</details>
+
+### GEPA：文本空间的反思式优化
+
+基于这个核心想法，我们提出了 GEPA，这是一种面向 agent 的反思式 prompt 优化技术。它使用了一个进化循环，并结合了一种新颖的基于 Pareto 的候选选择策略，我稍后会讲到这一点。这类似于在文本空间里做强化学习：我们不再只是获得一个奖励分数，而是同时获得分数和文本反馈，这些反馈可以非常贴合具体领域，从而让我们从中学到关于该领域的全部知识。
+
+<details><summary>Original English</summary>
+
+So with that key idea, we propose Jepa, which is a reflective prompt optimization technique for agents. It uses an evolutionary loop along with a novel Pareto-based candidate selection, which I will come to later. It is akin to doing reinforcement learning in text space, where instead of just rewarding, receiving a reward score, we are actually obtaining score along with textual feedback, which can be very domain-specific and learn all about the domain from it.
+
+</details>
+
+我们来把 GEPA 和 GRPO（领先的 RL 技术之一）做个对比。横轴是训练步数，也与见过的样本数量成正比；纵轴是在目标领域上的表现。我们可以看到，GEPA 仅仅经过一轮反思、只用了 3 个数据点，就已经达到了 GRPO 在 25,000 次 rollout 后所取得性能提升的两倍。如果再多跑几步，GEPA 还会把这个差距再扩大两倍。我想特别说明一下，这里是 Qwen3-8B 模型在自我优化，完全没有任何外部专家教师模型参与。
+
+<details><summary>Original English</summary>
+
+Let's compare Jepa with GRPO, which is one of the leading RL techniques. On the x-axis, we have the number of training steps, also proportional to number of data samples seen, and on the y-axis, we have the performance on our domain that we are training for. And what we can see is that Jepa, in just one round of reflection, using just three data points, is already able to get twice the performance gains that GRPO got after 25,000 rollouts. Continuing to run Jepa for a few more steps further increases that gap itself by another two x. I want to note here that the model Quan38B is optimizing itself here. There is no external expert teacher involved whatsoever.
+
+</details>
+
+那么 GEPA 学到了什么呢？与以往某些依赖模型怪癖的 prompt 优化器不同（比如“如果你不生成好 prompt，我奶奶会非常生气”），GEPA 实际上给出了一套非常详细的问题规范，包括如何理解输入、管道中这一部分的目的和上下文是什么，以及从数据中总结出的一些关键观察和经验。
+
+<details><summary>Original English</summary>
+
+And what does Jepa learn? Unlike prior prompt optimizers, somewhat which would use model idiosyncrasies like my grandmother will be really angry if you don't generate a good prompt. Here, Jepa is actually giving a very detailed problem specification, which includes how to make sense of the input, what is the purpose and context of this particular part of the pipeline, what are some key observations and lessons from the data.
+
+</details>
+
+我们这里看到的 prompt 是用于一个多跳问答（multi-hop QA）系统的第二跳：给定一个问题，我们需要检索可能回答该问题的文档，查看文档并做摘要，最后回答问题。在这里可以看到，GEPA 发现第一跳的文档通常只覆盖一个实体或某个方面，因此第二跳实际上应该去检索与之相关的文档。我们见过很多人类工程团队，每当新模型发布时，都要花上好几周时间手动调整这里的词、那里的词，试图摸索出问题规范。现在有了 GEPA，整个过程完全自动化了，根据你的管道复杂度，大约只需要半小时到一小时就能跑完。
+
+<details><summary>Original English</summary>
+
+So the prompt we are seeing here is for the second hop of a multi-hop question answering system, where given a question, we need to retrieve some documents that could potentially answer that question, look at those documents, summarize it, and then finally answer the question. And here what we see is Jepa has found out that first hop documents that often cover one entity or aspect, and the second hop should actually be recovering documents that are related to it. We have seen that human engineering teams, whenever a new model comes out, spend weeks of their time manually tweaking one word here and there, trying to discover the problem specification. This entire process is fully automated now with Jepa, which takes about half an hour to one hour to run, depending on your pipelines.
+
+</details>
+
+我们也可以把 GEPA 应用到领先的闭源模型上。举个例子，在这里我们成功优化了 GPT-4.1 Mini 的表现，使其在一个数学任务上超过了 GPT-4.1，而且我们可以看到 GEPA 在 prompt 空间本身完成的信息蒸馏。
+
+<details><summary>Original English</summary>
+
+We can also apply Jepa to leading proprietary models. Just for an example, here we were able to optimize GPT 4.1 Mini's performance to outperform GPT 4.1 on a math task, and we can see the kind of information distillation Jepa has done in the prompt space itself.
+
+</details>
+
+回到样本效率的问题。AMD 开发了一款名为 NPU XDNA2 的新硬件加速器，它使用了一套全新的编程 API，互联网上几乎没有任何相关资料。正因如此，当时领先的模型 GPT-4o 在这个任务上惨败。我们拿来一个原本在该任务上得分只有 4.25% 的现有 agent，在不修改 agent 本身任何其他部分的情况下应用了 GEPA，得到了这个 prompt，并将性能提升了 7 倍，达到 30.52%。这说明，有很多特定领域的知识，如果你把它们写进 AI 系统的 prompt 里，模型就能表现得好得多，而 GEPA 可以帮你全自动地发现这些知识。我想特别强调“避免包含 adf.h”这句话。有意思的是，AMD 确实为 NPU 编程发布了一个叫 adf.h 的库，但它在我们使用的最新一代硬件上根本无法工作，而 GEPA 仅用一步就发现了这一点。
+
+<details><summary>Original English</summary>
+
+Coming back to the problem of sample efficiency, AMD developed a new hardware accelerator called NPU XDNA2, which used a completely new API to program, which had almost zero available information over on the internet, and because of this, the leading models at the time, which was GPT 4o, was failing miserably to perform this task. We are able to take an existing agent which was getting 4.25% on this task and apply Jepa without any other change to the agent itself, and we got this prompt and pushed this performance seven x to 30.52%. So what this is, what this goes to say is there can be lots of domain-specific information, which if you include in your AI systems' prompts, the models could actually perform much better, and Jepa can help you fully automatically discover that. I want to highlight the sentence saying avoid including adf.h. Now the interesting thing is AMD actually ships a library called adf.h for programming NPU's, but that did not work with this latest generation of hardware that we were working with, and Jepa was able to discover that in just one step.
+
+</details>
+
+### 工作原理与 Pareto 候选池
+
+那么它是怎么工作的呢？这是一个极其简单的算法。它直接接收你用任何 agent 框架编写的 AI 管道，甚至是原生的 LLM 调用。第一步，它在少量样本上运行你的系统，并收集特定领域的反馈，观察环境中的所有可用信息。第二步，它让一个 LLM 或 agent 进行反思，阅读这些反馈并提出更好的 prompt。最后，也是最重要的一点，它维护了一个 Pareto 池，保留每一个哪怕只在一个训练样本上胜出的候选方案，而不只是保留总分最高的那一个。
+
+<details><summary>Original English</summary>
+
+So how does it work? It's an extremely simple algorithm, which simply takes your AI pipeline written in any agentic framework or even raw LLM calls that you may have. It simply runs your systems on a few examples and collects domain-specific feedback. Whatever information your environment contains is observed. Second, it runs reflection with an LLM or agent that reads the feedback and proposes a better prompt. Finally, and most importantly, it keeps a Pareto pool where it keeps every single candidate that wins on even one training example and not just the top scorer.
+
+</details>
+
+问题是，为什么要保留一个 Pareto 池呢？我们经常被问到这个问题：GEPA 真的比让模型在循环里自己跑更好吗？所以我们去做了测试，结果发现，单纯的循环只保留最好的候选方案，很容易陷入局部最优。
+
+<details><summary>Original English</summary>
+
+The question is, but why keep a Pareto pool? And we keep getting asked this question a lot. That is Jepa really better than running the model in a loop? So we went and tested it out, and what happens is a loop keeps only the best and gets stuck in a local optima.
+
+</details>
+
+在左侧，你可以看到用 LLM 在循环里生成的搜索树：从左上角的种子 prompt 出发，我们让 LLM 改进 prompt，它改进后生成了中间的节点。然而，这个 prompt 陷入了局部最优。当我们再次让 LLM 尝试改进时，它提出了一个新版本，但效果并没有更好。于是它退回去再次尝试改进，就这样一直重复，直到耗尽所有的搜索预算。另一方面，在右侧 GEPA 基于 Pareto 的候选选择策略下，可以看到它保持了一个平衡得多的搜索过程，最终收敛到了高得多的分数。在四个基准测试中，我们发现 GEPA 超过一半的性能提升都归功于这一机制，它的提升幅度几乎是单纯让模型循环改进的两倍。
+
+<details><summary>Original English</summary>
+
+So on the left-hand side, you see a search tree that was generated by using an LLM in a loop, starting from a seed prompt at the top left, where we ask the LLM to improve the prompt. It improved the prompt and it generated a prompt that gave us the middle node. However, this prompt got stuck in a local optima, and once again, when we ask the LLM to try and improve it, it proposed something, but that was not actually better. So it went back and it again tried to improve it, and it kept doing this and it exhausted all of the search budget. On the other hand, with Jepa's Pareto-based candidate selection strategy on the right, we can see that it maintains a much more balanced search process, eventually converging to a much higher score. Across four benchmarks, we saw that more than half of the gains seen with Jepa actually account for this, and it gets almost twice the performance gains that you would get with just applying the model in a loop.
+
+</details>
+
+GEPA 在各种不同的基准测试上都表现得非常出色。这里我们展示了问答、指令遵循、声明验证以及数学上的结果。所有领先的前沿模型公司都已经在数学上做了大量优化，但我们仅通过优化 prompt，依然能再提升 10%。
+
+<details><summary>Original English</summary>
+
+Jepa can perform really well across diverse benchmarks. Here we see results on question answering, instruction following, claim verification, as well as math, which all the leading frontier model companies are already optimizing their models a lot for, and we are still able to get plus 10% just by optimizing the prompt on it.
+
+</details>
+
+到目前为止，我们只看到 GEPA 在优化 prompt，但它的能力远不止于此。因为 prompt 本质上只是决定 AI 系统行为的文本产物，所以同一个算法可以改进任何你能用文本表达并打分的东西。例如，你的整个 agent harness（运行框架）归根结底也只是一个 Python 或 JavaScript 文件，我们可以对整个文件应用同样的反思式优化过程。所以，只要你能把它写成文本并给它打分，GEPA 就能优化它。
+
+<details><summary>Original English</summary>
+
+So we have so far seen Jepa only optimizing the prompts, but Jepa goes far beyond prompts, and because prompts are just text artifacts that determine AI system behavior, the same algorithm can improve anything that you can express as a piece of text and you can score. For example, your entire agent harness is eventually just a Python or a JavaScript file, and we can apply the same kind of reflective optimization process to that entire file, and we can work with it. So if you can write it as text and score it, Jepa can optimize it.
+
+</details>
+
+### Optimize Anything 通用接口
+
+基于这个洞察，我们提出了 Optimize Anything，这是一个用于优化任何文本参数的通用 API。在任何领域里——比如代码优化，假设你想优化一段 CUDA kernel 代码——输入就是那段 CUDA kernel 代码。一个评估器会查看这段代码，可能会编译它、对它做性能剖析（profile），并生成一堆我们称之为“可操作的附加信息”（actionable side information）的内容。然后这些信息被提供给一个 LLM，由它提出更好的候选方案，同时维护那个 Pareto 池，不断重复这个过程直到收敛。同样的方法也可以用于数值优化（把数字序列化成文本）、harness 优化（把整个 harness 序列化成文本），甚至云调度策略优化（把调度策略或启发式算法写成一段文本，评估器可以是负成本，或者是衡量准确性和效率的某个函数，而可操作的附加信息可以是任务轨迹、SLA 违约记录等等）。
+
+<details><summary>Original English</summary>
+
+So with that insight in mind, we propose Optimize Anything, which is a universal API for optimizing any text parameter, given any domain like code optimization, where let's say you want to optimize a CUDA kernel code. The input is just that CUDA kernel code, where an evaluator looks at this piece of code, maybe compiles it, profiles it, generates a bunch of related information that we call as actionable side information, which is then provided to an LLM, which proposes a better candidate, maintaining this Pareto pool, and it keeps repeating this process till we get convergence. The same thing can be applied to numeric optimization, where your numbers can actually be serialized as text, or harness optimization, where an entire harness can be serialized as text, or even cloud scheduling policy optimization, where the scheduling policy or heuristic algorithm can be expressed as a piece of text, and the evaluator can be something like the negative of cost or some function measuring accuracy, efficiency, and the actionable side information can be something like job traces, SLA violations, and so on.
+
+</details>
+
+这个 API 用起来非常简单。你只需要提供一组你关心的问题，以及一个评估函数（或适应度函数），该函数返回一个分数以及任何可用的特定领域附加信息。如果你的领域能产生专家反馈，就返回它；如果能产生编译器报错信息、性能剖析信息、工具调用报错信息，就返回它；如果你有书面文档，也可以返回。这是一个非常开放的字典，你几乎可以返回任何东西。你只需要用这个适应度函数和问题集调用 Optimize Anything，它就会帮你搞定一切，给你一个优化后的方案。
+
+<details><summary>Original English</summary>
+
+The API is dead simple to use. All it requires is you give us the set of problems that you care to be solved, along with an evaluator function or a fitness function that returns a score along with any available domain-specific side information. If your domain produces expert feedback, return that. If your domain produces compiler error messages, profiler messages, tool call error messages, return that. If you have maybe a written documentation, return that. Any kind of it's a very open-ended dictionary. You can return literally anything, and all you do is you call Optimize Anything with this fitness function and the set of problems that you have, and Optimize Anything will sort of take care of it and give you a optimized solution.
+
+</details>
+
+我们来看一些应用。假设你的任务是生成一个 3D 独角兽。这就是你需要写的全部代码——或者你的 agent 现在就能写出来，因为我们发现 Optimize Anything 对 Claude Code 这类领先的 agent 来说是一个非常容易使用的 API。你只需要写这段代码，说“优化一个生成 3D 独角兽的 Python 程序”，候选方案就是一个能渲染出 PNG 图片的 Python 脚本。这是结果：左边是把同样的任务直接交给 Claude Opus 4.6 生成的，右边是我们用 Optimize Anything 得到的独角兽。
+
+<details><summary>Original English</summary>
+
+Let's see some application. Let's say you were tasked with generating a 3D unicorn. This is all the code that you would write, or your agent can now write it because we have seen that Optimize Anything is a very easy to use API for leading agents like Claude Code. So all you do is write this code, which says optimize a Python program to generate a 3D unicorn, and the candidate is a Python script that produces a PNG rendering, whatever. And here is the result. On the left-hand side, we can see Claude Opus 4.6. If you gave it this task, this is what it generated, and on the right-hand side, what we, the unicorn that we get with Optimize Anything.
+
+</details>
+
+刚才那个是为了好玩，但假设你的任务是写一个 agent 来解决某个特定问题。通常，团队会花大量时间调整 agent、为它构建工具、编写工具描述、精心编排控制流等等。而在这里，我们只从一个 4 行的简单 Python 程序开始，它只是调用模型的思维链来解决一个 ARC-AGI 问题。仅仅经过 16 轮反思，Optimize Anything 中的 GEPA 就发现了一个复杂的六步 agent，把 Gemini Flash 在 ARC-AGI 上的准确率从 32.5% 提升到了 89.5%。我们可以看到，这个 agent 会自动进行规则假设归纳、代码合成、执行并追踪代码、自动调试代码、返回并提出新版本的代码，最后在真正的测试输入上运行并返回输出。这是一个可运行的示例，你可以扫这个二维码直接运行它。
+
+<details><summary>Original English</summary>
+
+This is for fun, but let's say you were tasked with writing an agent to solve a specific task. Typically, teams spend lots and lots of time tweaking their agents, building tools for it, writing tool descriptions, carefully orchestrating the control flow, and so on. Here we started with a simple four-line Python program that was simply calling a model's chain of thought to solve an RKGI problem. Within just 16 rounds of reflection, Jepa within Optimize Anything was able to find this sophisticated six-step agent that took RKGI accuracy on RKGI that took RKGI accuracy of Gemini Flash from 32.5% to 89.5%, and we can see that this agent is automatic, like by itself doing rule hypothesis induction, code synthesis, it executes and traces the code, automatically debugs this code, goes back and proposes new versions of that code, and finally it runs it on the actual test inputs and returns the output. This is a runnable example. You can go to this QR code and you can run this example right now.
+
+</details>
+
+把同样自动发现 agent harness 的方法应用到 Math 500 上，我们仅仅通过创建一个两步 agent，就把 GPT-4.1 Nano 的准确率提升了 20%。我想再次强调，我们所做的只是让 Optimize Anything 去优化一个 agent 文件，它就自动发现了这个精巧的 agent 架构，除了指定目标和任务之外，我们什么都不用做。
+
+<details><summary>Original English</summary>
+
+So applying the same like approach of discovering agent harnesses to Math 500, we are able to push its accuracy of GPT 4.1 Nano by 20% by simply creating a two-step agent. And again, I want to emphasize that all we did is we asked Optimize Anything to optimize an agent file, and it was automatically discovering the sophisticated agent architecture, and we did not have to do anything other than specifying the objective and the task.
+
+</details>
+
+最后，我们每个人都在使用像 Claude Code、Codex 或其他自己喜欢的编程 agent，而 agent skills 已经成为这个生态中非常重要的一部分，几乎所有编程 agent 都理解 skills。假设你想为你的特定代码库优化 skills，这就是你需要写的代码：从轨迹中学习一个 skill，当编程 agent 遇到类似问题时，这个 skill 应该能帮上忙。
+
+<details><summary>Original English</summary>
+
+Finally, every single one of us is using some coding agent like Claude Code or Codex or maybe your favorite agent, and agent skills has become a very leading part of the ecosystem, where almost all coding agents understand skills. Let's say you want to optimize skills for your specific repository. This is the code that you write, which says learn a skill from the trajectory when the coding agent is presented with similar problem, the skill should be helpful.
+
+</details>
+
+我们只给了它这段自然语言描述的目标。由于预算非常有限，我们从搭配 GPT-5 Mini 的 Mini-SWE-agent 开始，成功把它在 Go 代码库 issue 解决任务上的表现从 24% 提升到了 93%，几乎是原来的四倍。但更重要的是，这些在 GPT-5 Mini agent 上以极低成本优化出来的 skills，我们可以直接拿来用到最新的 Claude Sonnet 上——这是几个月前做的，当时我们把它应用到了 Claude Sonnet 4.5 上，把它的 issue 解决准确率推到了 100%，而且更重要的是，把执行时间（也就是 issue 解决时间）缩短了将近 50%。时间减半也意味着消耗的 token 更少，因为这些 skills 包含了代码库的组织结构、如何运行测试用例、某个功能实现在哪里、代码库使用了什么构建系统等等信息。这个功能叫 G Skill，你可以在 GEPA 代码库里找到它，它也是完全开源的。
+
+<details><summary>Original English</summary>
+
+We just give it this natural language behavior, and what we see is we started with Mini Suite agent with GPT 5 Mini because we were very budget constrained, and we were able to take its performance from 24% to 93%, an almost three x jump on Go repository issue resolution, but more importantly, the skills that were optimized very cheaply on a GPT 5 Mini agent, we are able to take that and apply to the latest Claude Sonnet. This was done of about a few months back, but we applied it to Claude Sonnet 4.5, pushing its accuracy to 100% issue resolution, while more importantly, cutting down the execution time or issue resolution time by almost 50%. We cut it down into half, which also means it spent less tokens because skills contain information about how the repository is organized, how to invoke the test cases, where a particular feature is implemented, what are the build system used by this repository, and so on. This is a feature called G Skill. You can find it in the Jepa repository, and it's fully open source as well.
+
+</details>
+
+因此，Optimize Anything 是一个提供三种优化模式的统一接口。如果你只有一个单独的问题，比如只想优化一个矩阵乘法 kernel，就可以用单任务模式。如果你有 n 个相关问题，比如想同时优化矩阵乘法 kernel 和点积 kernel，而且你知道两者之间可能存在信息迁移，就可以使用多任务搜索模式。最后是“构建 skill”（build a skill）模式：如果你想在固定数量的问题上进行优化，但实际部署时可能会遇到很多新问题——比如在数学 prompt 优化中，我们用一些例子做训练，但部署时会收到全新的查询，所以我们关心泛化能力——在这种模式下，你可以做 prompt 优化、agent 架构优化等等。
+
+<details><summary>Original English</summary>
+
+So Optimize Anything is a single interface that provides three optimization modes. If you have just a single problem, like there is a single matrix multiplication kernel that you want to optimize, you can use it that way. If you have n number of related problems, like you want to optimize a matrix multiplication kernel along with a dot product kernel, and you know there might be some information transfer between these two, you can use what we call as the multi-task search mode. And finally, build a skill, which is if you want to optimize on a set number of problems, but your deployment can actually come up with many new problems. So like in case of math, like in case of math prompt optimization, we are training on some examples, but when we deploy it, we can receive a completely new kind of query. So we care about generalization modes. So there you can do prompt optimization, agent architecture optimization, and so on.
+
+</details>
+
+所以 Optimize Anything 可以用于非常广泛的领域，包括云调度策略优化（相比专家启发式策略，我们把成本降低了近 40%）、编写自定义求解器（甚至在黑盒数学优化上匹配并超过了 Optuna）、创建 agent skills、优化 prompt 等等。它用起来非常容易，在发布后仅仅 20 小时内，Snowflake 的工程师就已经用它改进了他们的一些内部基准测试，并在推特上分享了这件事。
+
+<details><summary>Original English</summary>
+
+So Optimize Anything is can be used for a broad set of domains, including cloud scheduling policy optimization, where we were able to cut costs by almost 40% compared to expert heuristics, write custom solvers to match and exceed Optuna even in black box mathematical optimization, create agent skills, prompt optimization, and so on. It is so easy to use that within just 20 hours of releasing it, people at Snowflake had already improved some of their internal benchmarks with it and were tweeting about it.
+
+</details>
+
+GEPA 也能提升多模态 LLM 的性能。在这里，我们成功把领先模型的 OCR 错误率降低了近 35%，这是一份经过外部验证的报告。类似地，Databricks 实际上在他们部署的 agent 上实现了 90 倍的成本降低：他们把 GPT-OSS 120B 调优到超越 Claude Opus 的水平，同时成本降低了 90 倍。更重要的是，你在 Claude Opus 之上看到的性能提升幅度，其实比在开源模型上看到的还要大。
+
+<details><summary>Original English</summary>
+
+So and Jepa also improves multimodal LLM models' performance. Here we are able to cut OCR error rates for leading models by almost 35%, and this is an externally validated report. Similar similarly, DataBricks actually achieved 90x cost reduction in their deployed agents' performance, and here they were able to tune GPT OSS 120B to outperform Claude Opus while being 90x cheaper. More importantly, the performance delta improvement that you see on top of Claude Opus is actually bigger than the one you see on open source models.
+
+</details>
+
+有些人问我，随着模型变得越来越强，prompt 优化的重要性是不是会下降？我的观点恰恰相反：随着模型变得越来越强，它们的指令遵循能力会越来越好。你给一个非常聪明的模型提供的任务指令越精确，它解决任务的水平就越高。这正是我们在这里看到的现象——指令越好，Claude Opus 的提升幅度反而越大。
+
+<details><summary>Original English</summary>
+
+Some people have asked me that, oh, as models get better, the importance of prompt optimization will go down. I argue the opposite, which is as models get better, they will get better at instruction following, and the more precise instruction about your task that you have to give to a very smart model, the better that model will be at solving your task, and this is exactly what we see happening here. The better the instruction was, Claude Opus actually jumped much higher.
+
+</details>
+
+### 主观任务、模型训练与实际应用
+
+有些人会问：如果我们面对的是很难评估的主观任务，该怎么办？GEPA 实际上可以从生产轨迹中为你的任务学习评估器（eval）。做法是：收集一批你的 agent 的生产轨迹，让人类只标注大约 50 条轨迹，给出非常详细的反馈——比如这是一个长回复、这是一个短回复、这是一个好回复、它用了某种特定术语等等。拿到这些人类标注后，你就可以用 GEPA 去优化一个“LLM 作为裁判”（LLM-as-a-judge）的 prompt，然后用这个裁判 prompt 回过头去优化你的 agent 并部署它。这就形成了一个数据飞轮，让你可以持续改进系统，而且这已经是一些领先团队在生产环境中成功应用的范式。
+
+<details><summary>Original English</summary>
+
+Some people have this question of what if we have subjective tasks which are very hard to evaluate? Jepa can actually learn evals for your task from production traces. The way to do that is you collect a bunch of production traces from your agent, get a human to annotate just about 50 of those trajectories, giving very detailed feedback. This is a long response. This is a short response. This is a good response. This uses this terminology, whatever. And once you get those human annotations, you can use Jepa to optimize an LLM as a judge prompt, and you can use that LLM as a judge prompt then to go back and optimize your agent and deploy that agent, and this becomes a data flywheel where you can keep improving it, and this is a successful paradigm that some leading teams in production are already using.
+
+</details>
+
+另一个常被问到的问题是：我们能不能用这种反思式优化来训练模型？我们最近发表了一篇名为《Learning Fast and Slow》的论文，提出了快慢学习（fast-slow learning），可以协同优化模型权重和 prompt harness。它展现出了持续学习算法所期望的一些非常强大的特性。我时间有限没法展开细节，但欢迎大家去看看这篇论文。
+
+<details><summary>Original English</summary>
+
+Then the question we get asked is like, can we actually use this reflective optimization to train models? And we recently had this paper called "Learning Fast and Slow," where we propose fast-slow learning, where we can co-optimize model weights and prompt harnesses. And this shows some very strong properties that one would want in a continual learning algorithm. I don't have much time to go over details, but please look at the papers.
+
+</details>
+
+自发布以来，GEPA 已经被这些公司在生产环境中使用，并成为这些论文中的主要方法论。这里还有 Dropbox 和 Shopify 的 CEO 谈论他们使用 GEPA 的情况。OpenAI 也写了一篇博客，介绍如何用 GEPA 构建自我改进的 AI 系统。
+
+<details><summary>Original English</summary>
+
+And since since release, Japa has been used in production by these companies as well as the main methodology in these papers. And here, the CEO of Dropbox and Shopify are talking about their use of Japa. And OpenAI also wrote a blog post about how you can build self-improving AI systems with Japa.
+
+</details>
+
+上手非常简单。它可以接入任何框架、任何模型，而且绝对没有任何硬性依赖，所以你可以把它部署在任何环境中。
+
+<details><summary>Original English</summary>
+
+So it's very simple to get started. It can plug into any framework, any model, and it has absolutely zero hard dependencies. So you can deploy it any in any kind of setting.
+
+</details>
+
+所以不要害怕在文本空间里做优化，很多问题都可以被建模为优化问题。把可操作的附加信息带进来，尽可能多地向优化器暴露特定领域的信息，未来的优化器就能好好利用它们。请大家去试试看。非常感谢！
+
+<details><summary>Original English</summary>
+
+So don't be afraid to optimize in the tech space, and many problems can be framed as optimization. So bring actionable side information and surface as much domain-specific information as you can to optimizers, and the optimizers of future will be able to work with them. So please go and check it out. Thank you very much.
 
 </details>
