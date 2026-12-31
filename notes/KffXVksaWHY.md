@@ -6,108 +6,277 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=KffXVksaWHY
 speaker: EO
 tags:
-  - exponential-thinking
-  - executive-leadership
-  - generative-ai
-  - talent-strategy
-  - strategic-focus
-title: 从谷歌、Dropbox到Freshworks：如何在AI时代构想并执行亿级业务
-summary: Freshworks首席执行官丹尼斯·伍德赛德回顾了其从谷歌、摩托罗拉、Dropbox到Freshworks的职业历程。他深入探讨了如何摆脱线性思维以捕捉1亿美元级别的宏大构想、创始人向职业CEO跨越时的权责重构与人员迭代，以及企业在生成式AI重塑生产力浪潮下的战略聚焦与落地执行路径。
+  - leadership
+  - career-growth
+  - ai-trends
+  - talent-acquisition
+  - corporate-strategy
+title: Freshworks CEO Dedes Woodside 谈追逐大想法、AI 变革与人才战略
+summary: Freshworks CEO Dedes Woodside 分享其从 Google 到 Freshworks 的职业历程，强调追逐“一亿美元级”宏大愿景的重要性。她指出 AI 正在重塑行业竞争格局，CEO 需专注于战略决策与人才选拔，寻找既“见过增长”又“见过卓越”的领导者，以推动公司从十亿美元迈向更高规模。
 insight: ''
 draft: true
 series: ''
-category: ai-application
-area: tech-engineering
+category: career-development
+area: work-career
 project: []
 people:
-  - Dennis Woodside
-  - Girish Mathrubootham
+  - Dedes Woodside
+  - Gaurav Mahadevbutan
+  - Larry Page
+  - Sergey Brin
+  - Eric Schmidt
+  - Caddy Sternavatsen
 companies_orgs:
   - Freshworks
   - Google
   - Dropbox
+  - McKinsey
+  - Yahoo
+  - Motorola Mobility
+  - Salesforce
+  - ServiceNow
+  - Amazon
+  - Clavio
 products_models:
   - Freshdesk
+  - YouTube
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 认知跃迁：从线性思维到亿级宏大梦想
+### 追逐一亿美元级别的大想法
 
-在科技行业中，最具影响力的职业生涯往往始于宏大的愿景。对于初创企业与成熟平台而言，单纯构想一个能带来数百万美元收益的产品固然有价值，但要想在全球范围内触及数十亿用户，领导者必须将精力聚焦于能够创造上亿美元价值的核心大事，并坦然接受过程中不可避免的局部低效与细枝末节的失误。
+我觉得科技行业的特点在于，总有机会产生非常巨大的影响。你可以打造影响全世界每一个人的产品，而且我们现在已经是一家十亿美元规模的企业了。所以对于新想法，我需要的是价值一亿美元的想法，这就是我们在寻找的。想出一个可能带来两百万美元影响的想法很容易，但那已经不足以推动我们的业务前进了。
 
-大多数人的思维方式往往受限于早期的线性教育背景。例如法律专业主要依据判例法进行归纳推导，试图将过往经验机械地套用于新情景，缺乏对指数级增长的想象力。**指数级思维**（Exponential Thinking: 摆脱逐步渐进模式，依托技术网络效应实现跨越式增长的认知框架）是推动跨时代科技革命的前提。只有敢于跳出舒适圈，打破线性边界，才能发现真正能够深刻改变数十亿人生活的商业机会与技术落地场景。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
+I think the thing about the technology industry is that there's always an opportunity to have a very big impact. You can build products that affect everybody in the world, and you know we are now a billion-dollar scale business. So for new ideas, I need hundred million-dollar ideas, right? And that's what we're looking for. It's easy to come up with an idea that might have a two million-dollar impact. That's not going to move the needle for us anymore.
 
-我认为这个功能技术该行业这里总有这样的地方可能性显著影响世界。您可以创建产品触动生命地球上的每一个人。和你知​​道，现在我们与……开展业务数十亿失误。所以对于我有新的想法需要一些想法亿万美元，对吧？正是如此。这就是我们想要的。光想出一个主意将带来蒸汽百万美元利润。但对我们来说它将不再拥有非常重要。你必须专注于大事和接受某事效率低下一些小事出错。那些在我看来，最成功的职业生涯，也有最大的影响和最大的梦想。出色地，我想是Dropbox也存在同样的问题，而且这一点也成立。在谷歌上确实如此还。你知道，我不是来自那些人一定将提供此类好主意，但是我能帮忙。实施它。和我感到非常宝贵的经验。你能吸引许多很棒的人他的生意这种情况。前我会说：做梦。大规模地。
-
-我是丹尼斯·伍德赛德。我首席执行官Freshworks。我在办公室一般主任小两年多。我们——亿万富翁在以下领域处于领先地位我们工作，我们创造了一个巨大的我们的价值人工智能为客户带来更多便利。我们有75000名客户。所以，我们有工业企业。我们有数千所大学。我们有棒球团队。一级它们的实施技术将是不同的。因此，我们的在这种情况下的工作帮助他们度过难关这样就能得到最大收益从我们提供，并由此，哪个行业人工智能领域的产品和服务。和人工智能在某种程度上这将提升这种体验。
-
-我在硅谷度过了25年各种职位。事实上，我是在宾夕法尼亚州东海岸长大的。我在康奈尔大学学习本科。所以，我22岁那年，在大学里划船。我试图划船并到达国家队。所以，这是我的最大的梦想，但是这并没有发生。或许我应该这么做。这样做是为了更长。或许一切本有可能成功的。但是这样是我的同类第一个梦想，我想说。我不认为我是从一开始就是这样的人开头有这些远大的梦想。我这需要时间拓展视野并开始理解这一点这实际上是有可能的。所以，我认为你知道，不是每个人都这样生来如此。并非每个人都接受过这种教育有可能。你不知何故你会成长，而你，或许更为有限地平线青年时期，然后是一段时间你开始明白：“哇，世界真大！更大，我可以做很多事更多”。
 </details>
 
-### 组织扩张与逆周期增长：谷歌时期的全球化开拓
+你必须真正专注于大事，接受一些小事上的低效和可能出现的纰漏。我认为，职业生涯最有成就感、影响力也最大的人，都在追逐最大的梦想。在 Dropbox 是这样，在 Google 也是这样。我并不是那种一定能想出宏大创意的人，但我可以帮助他们把创意执行落地，我觉得这非常有成就感。当你处在那样的环境中时，就能吸引很多出色的人加入你的事业。所以我会说，敢于梦想。
 
-建立全球化企业需要创始人确立极端远大的愿景，并由具备强悍执行力与组织构建能力的管理者将其落地。在加入仅有千人规模的**谷歌**（Google: 全球知名的科技与搜索引擎巨头）初期，拉里·佩奇与谢尔盖·布林对信息获取的全局性设想展现了这种格局。当团队建议仅聚焦于20个能立即实现盈利的核心国家时，拉里果断拒绝，坚持要求只要法规允许，在每个国家都至少设立一名本土员工，通过在地化学习真正理解全球市场的运作规律。
+<details><summary>Original English</summary>
 
-在经历欧洲、非洲及美洲业务开拓后，2009年全球金融危机的爆发打破了企业自动增长的惯性，谷歌的营收增速一度骤降至停滞状态。面对宏观震荡，被动等待客户上门的商业模式彻底失效，组织必须主动转型并自建销售开拓能力。这种在逆境中重构业务引擎的经验，直接沉淀为掌舵摩托罗拉移动公司及日后出任大型跨国企业高管的核心管理方法论——即管理者无需成为唯一的创意源泉，而应专注于组建顶尖团队、制定缜密计划并驱动目标落地。
+You have to really focus on the big things and accept a little bit of inefficiency and some of the smaller things that might be going wrong. The people that have, I think, the most fulfilling careers and also the biggest impact are chasing the biggest dreams, and I think that's been true, and it was true at Dropbox, it was true at Google as well. You know, I'm not the kind of person that's going to be able to come up with necessarily that big idea, but I can help them execute it, and I find that that's very rewarding. You can attract lots of amazing people to your cause when you're in that kind of a situation. So I'd say dream big.
 
-<details>
-<summary>Original English Source</summary>
-
-我记得，我的一位朋友她曾在雅虎工作，这项工作包括：为了帮助组织指数。那时他手动创建。但这是我的第一次认识技术，以及由此而来的，世界将走向何方？我工作了一段时间律师。过了一会儿多年后我回到了麦肯锡的技术部门我的许多客户我们身处这个行业科技或媒体。有一天我的同事们去加入我是创业者用过的，但是对他们知之甚少关于公司。这这家公司叫谷歌。她花了战略招聘谷歌团队。她邀请我加入公司。我到了接受面试。我见到了谢尔盖·布林，埃里克·施密特，大卫·德拉蒙德和还有很多其他现任领导人显然足够已知的。
-
-所以，当我加入谷歌我想，应该有吧大约一千人。那是2003年底的事。事情就是这样长的。谷歌当时并不在场一家上市公司。公司外部不多关于信息她做什么工作？这是什么比例尺？真的只是搜索栏。确切地是的，大多数人他被人注意到了。和问题是那么，他能做到吗？永远成为比……更大的东西只是一项搜索引擎线？当时实际上根本没有另一款产品，除了搜索之外。但是，最重要的是我被以下事实所吸引：结识了其他人，并且在拉里和谢尔盖是如此大规模对什么愿景最终所有人都将连接到互联网，以及所有人需要查找信息并学习。还有什么绝佳机会创建一组产品这将帮助人们做到这一点做。当我遇到一些人被包围，例如埃里克·施密特或肖娜·布朗，我非常他们对此感到惊讶确实如此，而且他们的致力于此想象。所以，我认为，太棒了影响接受度的因素那个决定。
-
-我认为当你做出决定通过人们，比如你，喜欢规则，你接受正确的决定，或者错误的？我们每天都在这样做。我们与人合作，并且你想成为被那些人包围着让你变得更好，激励和鼓舞人心。和我当时就是那样初次见面谷歌员工。这就是原因我就这么选的。我记得我们确实拉里和埃里克，他们说：“嘿，大约有20个国家我们真的应该拥有自己的代表们，我们我们可以投资。我们可以开始了已经赚到钱了现在。”还有拉里回复：“这是错误的做法。我们有一个搜索引擎关于一切的询问世界。至少必须有那里会有一个人致世界各国在允许的情况下做生意是因为我们将学习这些人，还有他们将会向我们展示如何市场正在发展。”
-
-最后，我开始了形成其中一些命令。我去了欧洲，还有我的这片领土就是该区域从俄罗斯到南非。但我就是这样进入这个行业的销售领域，因为这项工作意义重大。由销售与发展商业组成。然后我担任部门主管北方地区的销售以及南美洲对谷歌来说，而且是项目，甚至都不是我知道多少大——与数十亿美元收入。它正在发生第一阶段2009年金融危机年。世界已被席卷而去危机，甚至谷歌看到增长收入从20-30%下降到零。所以，我们实际上不得不重启业务并离开客户模式他们自己来到我们这里。以至于我们自己必须学习发展业务。某人参与了此事时间。谷歌最终收购该公司名为摩托罗拉移动公司。我成为将军这位导演公司。
-
-谷歌你学校教你如何思考相当线性，真相？例如，我学习成为一名律师，这主要是案例法：你研究的是什么早些时候，你试过了将此应用于新情况。但你不这么认为呈指数级增长。你你不觉得吗：“如果这这项技术会奏效的。是的，尽管如此，它确实是将会改变你的人生数百万，甚至更多数十亿人”。谷歌也是这么想的创始人。他们建造了一个整体公司假设世界是终将团结一致并搜索和信息将成为极其对两者而言都很重要人们，以及为了整个社会。所以，我认为，对于模仿我这个愿景是非常重要。但我更了解自己了。或许我不是那个人谁能够创造这样的愿景，但我我可以帮忙实施它。我可以组织命令，管理它们并建造计划最终达成目标。所以，我想是主要课程Google上的我：我需要一个强有力的……实现愿景努力奋斗，但拥有我跟他相处得还不错。我知道实施。
 </details>
 
-### 从创始人到专业CEO：战略聚焦与信任交付
+我是 Dedes Woodside，Freshworks 的 CEO。我担任 CEO 已经两年多了。我们在所竞争的领域是数十亿美元规模的领导者，并且正在通过 AI 为客户创造巨大的价值。我们有 75,000 名客户，涵盖工业企业、数千所大学、棒球队等等，他们的采用速度各不相同。所以我们在这种情况下的工作，就是帮助他们沿这条曲线向上攀升，从我们提供的产品以及整个行业提供的 AI 能力中获取最大价值。AI 会以某种方式提升这种体验。
 
-**Freshworks**（Freshworks: 纳斯达克上市的现代化客户支持与IT服务SaaS平台）由吉里什·马斯鲁布桑（Girish Mathrubootham）于印度金奈创立，其旗舰产品 **Freshdesk** 在全球SaaS浪潮初期迅速占领了中小型企业与泛客户支持市场，并成功登陆纳斯达克。当公司步入数十亿美元营收的目标阶段时，创始人与组织不可避免地需要进行角色进阶：创始人往往希望将精力转向生态扶持与早期创业投资，而企业则需要引入成熟的专业管理者完成规模化转型。
+<details><summary>Original English</summary>
 
-首席执行官的核心价值在于**战略聚焦**，只处理全公司上下无人能替代决策的关键议题。CEO必须时刻审视并做出艰难的抉择：
-* **商业与定价模型评估**：当前的收费体系与产品架构是否契合下一阶段目标客户的采纳门槛？
-* **资产组合取舍**：果断关停并剔除不属于未来战略的产品线，避免组织资源在非核心业务上被过度消耗。
-* **外延式技术收购**：精准识别市场中正在涌现的尖端技术与创新团队，通过并购手段快速弥补生态短板，强化主营壁垒。
-* **交付确定性与信任建立**：与董事会及团队达成对未来的深度共识，通过扎实的业绩交付证明自身的可靠性。
+I'm Dedes Woodside. I'm the CEO of Freshworks. I have been the CEO for a little over two years. We're a multi-billion-dollar leader in the spaces that we compete in, and we are driving huge value for our customers through AI. We have 75,000 customers, so we have industrial businesses, we've got thousands of universities, we've got baseball teams, and their adoption rate is going to be different. So our job in that situation is to help them come up up that curve and get the best value out of out of what we provide and out of what the industry is providing for AI. And AI is going to enhance the experience in some way.
 
-<details>
-<summary>Original English Source</summary>
-
-吉里什·马斯鲁布桑（Girish Mathrubootham）创立Freshworks公司印度金奈。当然，当时在钦奈还没有曾有过一段历史创建技术公司。多数技术印度公司总部位于班加罗尔或曾经是总部设在那里。就这样，当然不是突破性公司，这将建造与全球企业开展业务钦奈，以及总体而言印度有很多这样的人小的。因此，我认为，对于这是一份远见卓识，想法，以及他的第一个产品是Freshdesk。这仍然是我们的产品客户支持。他速度非常快找到了市场，自从它出现在SaaS繁荣的开端。然后其实没多少工具，尤其是对小宝宝来说能够购买很容易在线尝试成功地使用。所以这场繁荣持续了足够长的时间很长一段时间，2021年他使公司证券交易所。
-
-当我与吉里什会面他心想：“你知道，我推了一把足够多的伙伴远”。如果我们想成为营业额为然后是数十亿美元在接下来的好几年需要做什么改变。于是他开始了思考一下他的命运将会如何下一章生活。他非常热情的投资企业家们，尤其是在以下方面印度一代企业家。他已经设立了一个基金处理这个问题事情。所以他想付钱这需要更多时间，而且准备好了邀请某人之后将成为一般的导演。他们已经走过了这条路第一部的创作印度公众软件公司全球层面。和他们终于到达了这。因此，我们俩不得不思考一下：“我们的会是什么样的呢下一项任务？在哪里我们继续吗？作为我们真的需要拿出来这是否提升到了一个新的水平？
-
-我认为这个角色一般的导演是以便专注于哪些问题其他人做不到应对。这可以要有策略任务，例如：我们应该在哪里竞争？哪些产品值得我们注意力？哪些产品不再值得引起注意，因为他们并非真正属于我们未来。你必须接受这些困难决定。我们有合适的企业模型？我们有合适的价格模型？它复杂解决方案采用。我们有我们是合适的人选吗？这样说对吗组织？它更优的解决方案没有人能接受。因此我认为这对首席执行官来说非常重要。集中注意力很重要。不要为了别人而做这件事工作，以及重点是真正影响整体公司，并且不断想想看更远。接下来是什么？我的解决办法需要考虑一下，转变商业。而我当时随着时间的推移，这一点很重要用它安装我对如何做有信心我看到了这家公司，确保这一点这与他的想象。因此我认为这个角色操作这样的领导者情况——建立这种信任，是为了实现结果和为了表明你是可靠的经理公司未来。正是如此。这就是我尝试做的。
-
-至于我，所以最近我们做了一些收购。这可以例如，球体那里极其很重要，对吧？你不是你可以建造完全靠你自己。你需要搜索才能或产品，只有正在出现和有可能有利于你客户的根据。这是一个决定，只能接受首席执行官。所以我觉得你总是必须思考：我是谁？专注于哪些问题只有我能处理这件事？
 </details>
 
-### 人才迭代与AI范式革新：锻造下一代高绩效团队
+我在硅谷度过了 25 年，担任过各种角色。实际上我是在东海岸的宾夕法尼亚州长大的，本科就读于康奈尔大学。22 岁时，我是大学赛艇队的一员，当时我努力划船，想进国家队。那是我最大的梦想，但没能实现。也许我应该坚持得更久一些，也许本来能成功的，但那算是我最初的梦想。
 
-生成式人工智能正以历史性的规模重塑整个技术生态，超大规模数据中心与底层硬件基础设施的年化投入正在向数千亿乃至万亿美元级别迈进。在软件工程与SaaS服务领域，**以AI为中心的研发范式**（AI-Centric Development: 将代码生成、逻辑优化与自动化全面交由AI驱动的全新研发体系）正在根本性压缩产品迭代周期，使得团队交付速度提升数倍。在这种竞争环境下，不论是初级开发者还是资深管理者，都必须主动拥抱工具升级以维持不可替代的效能优势。
+<details><summary>Original English</summary>
 
-与技术跃迁相伴随的是严苛的**人才演进法则**。初创团队往往对早期成员怀有强烈的情感依赖，但在企业向更高规模扩张的过程中，创始人必须克服对初始团队的情感执念：
-* **阶段性匹配原则**：能够带领10至100人团队的早期功勋，未必具备掌舵成千上万人生态体系的战略认知。
-* **引入“见证过伟大”的成熟人才**：积极吸纳来自Salesforce、ServiceNow、Google或Amazon等具备严格工程与商业化标准的高阶人才，用经过万亿级市场检验的成熟经验反哺组织。
-* **长期人才资本网络**：领导者最重要的职责是持续网罗顶尖人才，并在职业周期的不同节点适时重新聚合，为组织的下一轮指数级爆发蓄能。
+I've spent 25 years in Silicon Valley in various roles. I actually grew up in Pennsylvania on the East Coast. I went to Cornell University undergrad. So when I was 22, I was I was a rower in college and I was trying to row and get on the national team. So that was my biggest dream, but that was that didn't work. Maybe I should have stuck with it longer. Maybe it could have worked, but that was my kind of the first dream.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-我记得很早移动体验，在YouTube上观看视频时曼哈顿单独当时正在打电话做作的。这样行不行？这是否可行？其用途是什么？将会领导？这将改变有多少人过他们自己的生活。所以我认为人工智能一切都一样。我们的行业，即超大规模数据中心，打算花超过7000亿基础设施发展支持人工智能今年才刚刚推出。明年预计达到兆。它极其巨大和。我们可以就说700数十亿吧，但这数量庞大拨给服务器、芯片和数据世界各地的数据中心。期待就是这些投资会有回报的，对吧？这些投资具体指什么？这将带来显著的增加生产力我们所有人。技术革命，竞争动态将会改变。我认为这是非常有趣——成为一切现在还相当早这一演化的阶段。
+我想说，我一开始并不是那种怀揣宏大梦想的人。我花了一段时间才打开视野，开始明白那些事情其实是有可能做到的。所以我觉得，并不是每个人生来如此，也不是每个人都被教导过那是可能的。你在成长过程中，年轻时的视野可能比较有限，然后在某个时刻，你开始意识到，哇，这个世界比我想象的大得多，我可以做的事情还有很多。
 
-我相信最佳方法是对自己说：“听着，我可以了解这么多关于它的事情，就像世界一样专家，因为他们他们只会这样做几年时间，对吧？”我们与一些公司有合作关系。今天我们展开竞争，两年前根本不存在。所以最后我们都已年满几岁了我们正在路上在所有领域应用人工智能我们做什么。所以，我们今天在编写代码的方式，本质上是人工智能以……为中心。我们生产产品比12-24个月前，以及这非常重要我们身处的世​​界我们与巨人竞争，我们出去吧进入更高的市场水平每个季度我们都会吸引顾客越来越多。我觉得这个冲动只会是生长。所以如果你现在就接受吧。你会明白如何使用人工智能，为了表现更好你的工作，你你会更高效对其他人来说。世界是竞争非常激烈环境。因此我始终鼓励人们接受这些变化。
+<details><summary>Original English</summary>
 
-你知道，多数创始人，我知道，他们受到了启发。变化的速度和使用速度的优势创新发生在行业。而当行业即将到来这样的时刻，顾客习惯于这样做的人一切都和以前一样敞开心扉新方法。和那时创业公司可以成功。创始人通常非常热爱人民，他们最初拥有的，有时这种奉献真漂亮当你看到时，会发现一个特征，人们如何成长100人或以上的团队拥有60,000家公司的雇员。但有时并非如此作品。因此我认为这是一个错误。过多的附件人和奉献精神对于那些可能不了解的人来说合适的领导人下一阶段公司发展。所以，这背后必须有跟随。你必须做好准备那些和他们在一起的人最初的你，可能不合适为了未来您的企业。你必须找到这些人说得对因为他们扮演这些角色非常重要公司。但是准备寻找其他人能够增强你的团队。
+I would say I don't think I was the kind of person who had like these huge dreams to start. It took a while for me to open up my horizons and start understanding that actually it's possible to do that. So I think it just you know not everybody's born that way. Not everybody is taught that that's possible. You kind of grow up and have maybe more limited horizons when you're younger, and then at some point you start realizing, wow, the world's a much bigger place. There's a lot more I can do.
 
-我正在寻找已经看过增长的人是因为我们在业内工作。成长与发展持续经营的业务正在增长。你需要获得如何尺寸翻倍少数人的生意年。但我也想见见人们，谁看到了真相伟大，因为你知道，在硅谷拥有那些公司世界领导人因为他们教导、发展雇员，进入市场并创造产品。所以如果我说的是退出专家市场，我喜欢看拥有Salesforce工作经验，无论是ServiceNow还是Google，因为我知道这些部门这些销售公司非常它们很有价值，而且它们就在那里收到高质量准备。如果我们正在招聘工程师，可能有来自谷歌还是亚马逊，因为我又回来了我知道在这些组织非常严格标准能够规模和创造美好产品。所以你看成长，见证伟大——这真 dynamic 非同寻常。重要的是。我相信最重要的事情培养领导者——这让自己被包围好人。
+</details>
 
-回到那件事上来，为什么偏偏是我加入谷歌了吗？我为什么加入Freshworks？这是因为我受到了吉里什的启发，那些被包围了。因此，它是有价值的。专注于永恒的维护关系并寻找人员，你可以在未来工作以及什么能够帮助你帮助。这里例如我们：我们吸引凯蒂·埃文森（Katie Evanson），他与我共事Dropbox。她在Dropbox里担任市场营销经理和努力工作足够了成功地。后来她成为主任在Klaviyo和转到另一家公司。我们保持联系邀请她公司约9几个月前，她表现令人难以置信工作。这就是为什么我总是正努力留下来与有前途人们有关，因为从来没有你知道是怎么回事。将由以下部分组成：未来。我认为这是职责所在领导者——寻找吸引这样的人他们将他们介绍给该组织并为了推广他们成功。
+### 加入 Google 与早期全球化
+
+我记得我有一位朋友在 Yahoo 工作，她的工作其实就是帮忙整理索引。那时候索引还是人工创建的，但那是我第一次接触科技行业，也第一次看到世界未来的方向。后来我当了一段时间的律师，几年后又通过 McKinsey 回到了科技领域，当时我的很多客户都在科技行业或媒体行业。有一天，我的一位同事离职去了一家初创公司，我用过他们的产品，但对这家公司本身不太了解。那家公司叫 Google，她当时在为 Google 的战略团队招人，便邀请我加入。我飞过去面试，见到了 Sergey Brin、Eric Schmidt 和 David Drummond，还有一堆如今显然已经家喻户晓的领导者。
+
+<details><summary>Original English</summary>
+
+I remember one of my friends worked at Yahoo, and her job was to actually help organize the index. It was manually created at that time, but that was my first exposure to technology and to kind of where the world was going. Practice as a law a lawyer for a while, came in back into tech a couple of years later at McKinsey, where a lot of my cut my clients were in the tech industry or in media. And one day, one of my colleagues left to join a startup which I had used, but I didn't know much about them as a company. The name of the company was called Google, and she was recruiting for a strategy team within Google, and she asked me to join the company. I flew up to interview. I met Sergey Brin, Eric Schmidt, and David Drummond, and a bunch of the leaders who now are obviously pretty well known.
+
+</details>
+
+所以我加入 Google 的时候，我猜大概有一千人左右。那是在 2003 年底，是很久以前的事了。Google 当时还没上市，外界对它在做什么或它的规模并没有太多了解。在大多数人的体验中，它就是一个搜索框，大家都在问：它将来能超越搜索框吗？
+
+<details><summary>Original English</summary>
+
+So when I joined Google, there were I'm going to guess about a thousand people. This was in late 2020 2003, so that was a while ago. Google was not public. There wasn't a lot of information outside of the company about kind of what it was doing or its scale. It was really a search box. That's how most people experienced it, and the question was, could it ever be more than a search box?
+
+</details>
+
+当时除了搜索之外确实没有其他产品，但我最受吸引的是我见到的那些人。Larry 和 Sergey 对未来有着非常宏大的愿景：最终每个人都会接入互联网，每个人都需要查找信息和学习，能够打造一系列产品来帮助人们做到这一点，是多么了不起的机会。当我见到他们身边的人，比如 Eric Schmidt 或 Shona Brown，我也对他们在做的事情以及他们对这个愿景的投入印象深刻。所以我觉得这是我做出这个决定的重要因素。而且我认为，当你因为人而做出决定时，你往往会做出正确的决定。我们每天都和人一起工作，你希望身边都是能让你变得更好、激励你、让你感到兴奋的人。我在 Google 第一次见到大家时就是这种感觉，这就是我选择它的原因。
+
+<details><summary>Original English</summary>
+
+There was literally no other product other than search at the time, but mostly what I was attracted to, I met the people, and Larry and Sergey just had this very big vision for how eventually everybody's going to be connected to the internet, and everybody's going to need to find information and learn, and what an amazing opportunity to create a set of products that help people do that. When I met the people who were also surrounding them, people like Eric Schmidt or Shona Brown, I was just very impressed by what they were doing and the commitment that they had to that vision. So I think that was a big factor in deciding to make that decision. And I think when you make decisions because of people, you tend to make the right decisions, right? We all work every day with people, and you want to be surrounded by people who make you better and motivate you and excite you, and that was the case when I was just meeting people for the first time at Google. That's why I chose it.
+
+</details>
+
+我记得我们曾为 Larry 和 Eric 做过一个项目，我们说，嘿，有大约 20 个国家我们真的应该派人驻地，我们可以投资，现在就能赚钱。Larry 的回应是：这种思考方式是错误的。我们在全世界都有搜索量。在法律允许我们开展业务的每一个国家，至少要派驻一个人，因为我们要向那些人学习，他们会告诉我们市场是如何演变的。于是我最终负责组建了其中的一些团队。我去了欧洲，我的辖区从俄罗斯一直到南非，而我也是这样开始接触销售的，因为那份工作包含很大一部分销售和业务拓展的内容。
+
+<details><summary>Original English</summary>
+
+And I remember we did a project for for Larry and Eric where we said, hey, there's like 20 countries where we really should have people on the ground, and we can we can invest, we can we can actually make money now. And Larry's response was, that's the wrong way of thinking of it. We have searches everywhere in the world. At least one person in every country in the world where we're legally allowed to do business because we're going to learn from those people and they're going to teach us how the market's evolving. So I wound up building out some of those teams. I went to Europe, and my my my territory was from Russia to South Africa, but that's how I wound up getting into sales because there was a big sales component and a business development component to that job.
+
+</details>
+
+后来我又负责 Google 在北美和南美的销售业务，我甚至不知道那有多大规模，应该有几十亿美元的营收。而那正好赶上 2009 年第一次金融危机。当时全球市场都在崩盘，连 Google 的营收增速都从 20%、30% 掉到了零。所以我们不得不从头重新启动业务，从客户主动找上门的世界，转向我们真正需要学会如何去推动业务。那样干了一段时间后，Google 收购了一家叫 Motorola Mobility 的公司，在 Google 旗下我成为了那家公司的 CEO。
+
+<details><summary>Original English</summary>
+
+And then I wound up running sales in North and South America for Google, which was I don't even know how big that was, multiple billions in revenue. And this was right at the time of the the financial the first financial crisis back in 2009. So the world was melting down, and even Google had seen its revenue go growth go from 20 30 percent to zero. So we had to really kickstart our business all over again and and move from a world where the the customers were coming to us to we really needed to learn how to drive the business. Did that for a while. We Google wound up acquiring a company called Motorola Mobility. I became the CEO of that company before Google.
+
+</details>
+
+你在学校里受到的训练往往是线性思维，对吧？比如我受的是法律训练，很多内容都是判例法。你学习过去发生的事，然后尝试把它应用到新情况中，但你不会真正去进行指数级思考。你不会去想：如果这项技术最终能按它应有的方式发挥作用，它可能会改变数百万甚至数十亿人的生活。
+
+<details><summary>Original English</summary>
+
+You're kind of trained in school to think somewhat linearly, right? Like I was trained as a lawyer. A lot of that's case law. You're learning what came before, and you're trying to apply it to a new situation, but you don't really think exponentially. You don't think about well, if this technology turns out to work the way it could, this could change the lives of millions, if not billions, of people.
+
+</details>
+
+但在 Google，创始人就是那样思考的，他们建立整家公司的前提就是：世界最终会互联互通，搜索和信息对个人以及整个社会都至关重要。所以对我来说，追随那个愿景非常重要。但我对自己也有了一个认识：我可能不是那个提出愿景的人，但我可以帮助去执行它。我擅长组织团队、领导团队，并制定真正能达成目标的计划。所以我觉得我在 Google 学到的重要一课是，我需要一个强有力的愿景去追逐，但一旦有了这个愿景，我其实非常擅长去落地执行。
+
+<details><summary>Original English</summary>
+
+And at Google, that's how the founders thought, and that they built an entire company on the premise that the world was going to eventually be connected, and that search and information was going to be super important both for people but for society as a whole. And so I think for me, you know, following that vision was really important. But what I learned about myself is that I might not be able to I might might not be the one to come up with that vision, but I can help execute against it. I am good at organizing teams and leading teams and having plans that actually get to the get to a goal. So I think that was the big lesson for me in Google that that that I I needed I needed that strong vision to go after, but once I had that, I I was quite good at actually executing against it.
+
+</details>
+
+### 加入 Freshworks 与 CEO 职责
+
+Gaurav Mahadevbutan 在印度金奈创立了 Freshworks。当然，在当时，金奈并没有创办科技公司的历史。印度大多数科技公司都在班加罗尔，或者是在班加罗尔创立的，之前肯定也没有哪家公司能在金奈突破重围、建立起全球业务，甚至整个印度都寥寥无几。所以我觉得对他来说，拥有那个愿景和想法，然后推出了他的第一个产品 Freshdesk，它至今仍是我们的客户支持产品。它很快找到了市场，因为他赶上了 SaaS 热潮的早期。当时尤其是针对小型企业的工具不多，没有那种可以直接在线购买、试用并跑起来的软件，所以那很适合他们。这股热潮持续了相当长一段时间，他在 2021 年带领公司上市了。
+
+<details><summary>Original English</summary>
+
+Gaurav Mahadevbutan started Freshworks in Chennai, India. Now, certainly at the time there were there's not a history of technology companies being started in Chennai. Most technology companies in India are based in Bangalore, started in Bangalore, and there certainly had not been a breakout company that built a global business out of Chennai and very few out of India. So I think for him, you know, having that vision, having that idea, and then his first product was Freshdesk, which is our customer support product to this day. It found a market very quickly because he was early in the SaaS boom. There weren't a lot of tools for smaller businesses in particular that they could just buy online and try and get to work with, and that worked well for them. So that boom lasted for quite some time, and he went public with the company in 2021.
+
+</details>
+
+我见到 Gaurav 时，他正在想，我已经把公司带到了很远的地方，但如果我们想成为一家数十亿美元规模的企业，未来几年将有很多事情需要改变，他也开始思考自己的下一章。他非常热衷于投资创业者，尤其是投资下一代印度创业者。他已经成立了一支专门做这件事的基金，所以他想在那里花更多时间，并且愿意引入一个人，最终接任 CEO。
+
+<details><summary>Original English</summary>
+
+When I met Gaurav, he was thinking, well, you know, I I've got the company pretty far. If we want to be a multi-billion-dollar business, you know, there's a lot that is going to need to change over the next couple of years, and he was starting to think about what was his next chapter. He's very passionate about investing in entrepreneurs, investing in the next Indian generation of entrepreneurs in particular. He had already started a fund that does that, so he wanted to spend more time there, and he was open to bring someone in eventually becoming the CEO.
+
+</details>
+
+他们当时已经走过了这段旅程，打造了印度第一家面向全球的上市软件公司，并取得了成功。所以对我和他来说，我们必须思考：我们的下一个使命是什么？我们接下来要去哪里？我们如何才能真正把公司推向下一个高度？
+
+<details><summary>Original English</summary>
+
+You know, they had been on this journey of creating the first public software company out of India that was global, and then they'd accomplished that. So for me and for him, we had to think, well, what is the next mission for us? Where are we going next? How do we how do we truly take this to the next level?
+
+</details>
+
+我觉得，CEO 的职责就是专注于那些别人无法承担的问题。这些问题可能是战略问题，比如我们在哪里竞争？哪些产品值得我们关注？哪些产品不再值得我们关注，因为它们并不是我们真正的未来？你必须做出那些艰难的决定。
+
+<details><summary>Original English</summary>
+
+Look, I think the role of the CEO is to focus on the problems that nobody else can take on. Those can be strategy problems like where do we compete? What what products deserve our attention? What products do we do not deserve our attention anymore because they're it's not really our future. You have to make those hard decisions.
+
+</details>
+
+我们的商业模式对吗？我们的定价模式对吗？这些都是很难做的决定。我们有合适的人才吗？有合适的组织架构吗？这些都是别人无法代劳的决定。
+
+<details><summary>Original English</summary>
+
+Do we have the right business model? Do we have the right pricing model? Those are hard decisions to make. Do we have the right people? Right organization? Those are decisions nobody else can make.
+
+</details>
+
+所以我觉得作为 CEO，保持专注非常重要。不要去做别人的工作，而是专注于真正影响整家公司的事情，并且不断思考：下一步是什么？下一个能改变业务的决策需要我现在就开始考虑什么？而且对我来说，随着时间的推移与他建立那种信任也很重要，包括我对公司的思考方式，以及确保这种想法与他保持一致。所以我认为，在那种情况下，经营者的角色就是建立这种信任、拿出业绩，并证明自己是公司未来值得托付的好管家，而这就是我一直努力在做的。
+
+<details><summary>Original English</summary>
+
+So I think it's really important to focus as a CEO. Don't do someone else's job, but focus on the things that truly affect the whole company and constantly be thinking about well, what's next? What's the next decision that I need to be thinking about that's going to transform the business? And and it was important for me to establish that trust over time with him about how I thought about the company, making sure it was aligned with what how he thought about it. So I think the you know the role of the operator in that situation is to establish that kind of trust, to deliver results, and to show that you are a good steward for the company going forward, and that's what I tried to do.
+
+</details>
+
+对我来说，最近我们做了一些收购，这就是一个非常重要的例子。你不可能什么都自己从头构建。你需要走出去寻找人才，或者寻找那些处于萌芽阶段、但有可能让你的客户群受益的产品。这是只有 CEO 才能做的决定。所以我认为你必须时刻自问：我是不是在专注于只有我能解决的问题？
+
+<details><summary>Original English</summary>
+
+For me, recently, we've made some acquisitions that can be an example of an area where super important, right? You're not going to be able to build everything yourself. You're going to need to go out and find talent or find products that are nascent and that potentially could benefit your customer base. That's a decision only the CEO can make. So I think you always have to think, am I focused on problems that only I can handle?
+
+</details>
+
+### AI 浪潮与拥抱变革
+
+我记得最早的一些移动互联网体验，比如在曼哈顿用手机看 YouTube，当时我被震撼到了，心想这怎么可能？这未来会发展成什么样？这会改变很多人的生活方式。我觉得 AI 也是如此。
+
+<details><summary>Original English</summary>
+
+I can remember like some of the early mobile experiences, watching YouTube in Manhattan on my phone and being blown away, like how is this possible? And what where is this going to go? This is you know this is going to change the way a lot of people live their lives. So I think it's the same with AI.
+
+</details>
+
+我们整个行业，特别是超大规模云服务商（hyperscalers），光今年就将在基础设施上投入超过 7,000 亿美元来支持 AI 建设，明年的预计更是达到一万亿美元。这是一个极其庞大的数字。我们可以轻描淡写地说 7,000 亿，但那是流向世界各地的服务器、芯片和数据中心的巨额资金。大家的预期是，这笔投资会有回报，而且会为我们所有人带来巨大的生产力提升。
+
+<details><summary>Original English</summary>
+
+I mean, the end our industry is going to spend and specifically the hyperscalers are going to spend over 700 billion in infrastructure to support the AI buildout just this year, and the estimates are a trillion next year. That's an extraordinarily like extraordinarily high amount. We can just say 700 billion, but that is a huge amount of money going into servers and chips and and data centers all around the world. The expectation is that that investment is going to pay off, right? And that that that investment is going to yield massive productivity improvement for all of us.
+
+</details>
+
+在技术革命中，竞争格局将会改变。我觉得现在仍处于这场演进的相当早期，这非常有趣。最好的心态是告诉自己：我在这方面可以了解得和世界级专家一样多，因为所谓的世界级专家也不过才研究了几年而已。有些我们今天正在与之竞争的公司，两年前甚至还不存在。
+
+<details><summary>Original English</summary>
+
+Technological revolution, the competitive dynamics are going to change. I think it's I think it's really interesting to be still pretty early in that evolution. I think the best mindset is to say, look, I can know as much about this as the world's experts because the world's experts have only been around for a handful of years, right? There are companies that we compete against today that didn't exist two years ago.
+
+</details>
+
+所以过去几年里，我们一直在推进并全面拥抱 AI。现在我们写代码的方式本质上是以 AI 为中心的。我们的发布速度比 12 到 24 个月前快得多，这在一个我们正在与巨头竞争、向高端市场迈进、每个季度都在赢得越来越大客户的世界里非常重要。而且我认为这种势头还会继续下去。
+
+<details><summary>Original English</summary>
+
+So for the last several years, we've all been on a journey and embracing AI and everything we do. So the way we write code now is inherently AI centric. We're shipping at a much faster pace than we did 12 24 months ago, which really matters in a world where we're competing against giants and we're moving up market and we're winning bigger and bigger customers every single quarter. And I think that momentum is just going to continue.
+
+</details>
+
+所以如果你现在就拥抱它，理解如何利用 AI 让你在工作上做得更好，你就会比别人更优秀，而这个世界是充满竞争的。所以我总是鼓励大家拥抱变化。我认识的大多数创始人，都对变化的速度感到兴奋，都在利用行业内的创新速度和变化速度。而且当行业出现这样的时刻时，还会发生另一件事：那些原本习惯于用一种方式做事的客户，现在愿意尝试另一种方式了，而这正是初创公司能够取得成功的时机。
+
+<details><summary>Original English</summary>
+
+So if you embrace it now, you understand how to use AI to make you better at your job, you are going to be better than others, and and the world's a competitive place. So I I always encourage people to embrace the change. You know, most founders I know are excited by the pace of change and taking advantage of the speed of innovation that's happening in the industry and the speed of change. And when you have that kind of moment in industry, what also happens is your customers customers who had gotten in the habit of doing things one way are open to doing it a different way, and that's when a startup can be successful.
+
+</details>
+
+### 人才招聘与用人之道
+
+创始人往往对自己创业初期的伙伴非常忠诚，有时这种忠诚确实是件好事，你会看到有些人在团队 100 人时就在，等团队扩大到 60,000 人时依然还在，但有时这行不通。所以我认为一个常见的错误是，过度执着于人、过度关注或忠诚于那些可能已经不适合领导公司下一阶段的人，这一点你绝对要警惕。你必须保持开放的心态，接受这样一个事实：最初陪你走过来的人，未必是适合你未来的那个人。你必须为他们找到合适的角色，因为这对公司非常重要，但同时也要愿意去寻找其他人才来补充你的团队。
+
+<details><summary>Original English</summary>
+
+Founders tend to be very loyal to the people that they started with, and sometimes that loyalty is really a good idea, and you see people scaling from you know they were there when the the team had 100 people, and they're there when the team had 60,000 people, but sometimes that doesn't work. And so I think that I think a mistake is staying attached to people, really focused on people, loyal to people when they might not be the right leader for the next generation of the company, and so you have to watch for that for sure. And you have to be open to the fact that people who maybe were with you at the beginning might not be the right people for you in the future. You have to find the right roles for those people because it's super important to the company, but be willing to to find other talent that can supplement your team.
+
+</details>
+
+我寻找的是那些“见过增长”的人，因为我们身处增长型行业，做的是增长型业务。你需要亲身经历过在几年内把业务规模扩大一倍是什么感觉。但我同时也希望找“见过卓越”的人，因为硅谷有一些公司在如何培养人才、如何发展团队、如何做市场推广（go to market）、如何打造产品方面都是世界级的。所以如果我在看市场推广方面的人才，我希望看到他们在 Salesforce、ServiceNow 或 Google 工作过，因为我知道那些公司的市场推广组织备受认可，他们能得到很好的培训。如果我们在看工程人才，可能是来自 Google 或 Amazon 的人，同样因为我知道那些组织拥有非常严谨的工程团队，懂得如何规模化扩展，也懂得如何打造伟大的产品。所以“见过增长”和“见过卓越”超级重要。
+
+<details><summary>Original English</summary>
+
+I look for people who have seen growth because we're in a growth industry, we're in a growth business. You need to have experience what it's like to double the size of a business in a couple of years, but I also want people who have seen great because there are you know there are companies in the Valley that have are world class in how they train people, how they develop people, how they how they go to market, how they build products. So if I'm talking about someone in go to market, you know, I'd like to see that they've worked at a Salesforce or a ServiceNow or Google because I know that the go to market organizations in those companies is is very well regarded and and they they got good training to to get to where they are. If if we're looking at engineering people, it might be people from Google or people from Amazon because again, I know that those organizations have really rigorous engineering teams that know how to scale and that know how to build great products. So seeing growth, seeing great, super important.
+
+</details>
+
+我认为作为领导者，你能做的最重要的事情就是让真正优秀的人围绕在你身边。回到最初的问题：我当初为什么加入 Google？我为什么加入 Freshworks？都是因为我被 Gaurav 以及他身边的人所鼓舞。所以要真正专注于持续保持联系，去寻找那些未来可能与你共事、能够帮助你的人。
+
+<details><summary>Original English</summary>
+
+I think the most important thing you can do as a leader is to surround yourself with really good people. Going back to like why did I join Google in the first place? Why did I I join Freshworks? Is because I was inspired by Gaurav here and the people around him, and so really focusing on constantly being connected and and looking for people who you might be able to work with down the road who can help you.
+
+</details>
+
+举个我们的例子，我们引入了 Caddy Sternavatsen，她以前在 Dropbox 和我共事过。在 Dropbox 时，她是一名营销经理，做得非常出色。后来时间推移，她成了 Clavio 和另一家公司的 CMO。我们一直保持着联系，大约九个月前把她招进了公司，她表现得非常棒。所以我总是喜欢和那些很有潜力的人保持联系，因为你永远不知道未来事情会怎么发展。我认为，这就是领导者的责任：找到那些人，把他们带进组织，并帮助他们取得成功。
+
+<details><summary>Original English</summary>
+
+So an example for us, we brought in Caddy Sternavatsen who worked with me at Dropbox. At Dropbox, she was a marketing manager and she was doing quite well. Time went on, she was the the CMO of Clavio and another company. We stayed in touch, brought her into the company about nine months ago, and she's done an amazing job. So I always like to stay in touch with people who have a lot of potential because you never know how things are going to develop down the road. And I think that that's the leader's obligation is to find those people, bring them into the organization, and make them successful.
+
 </details>
