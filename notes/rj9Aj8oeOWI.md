@@ -10,8 +10,8 @@ tags:
   - talent-war
   - corporate-strategy
   - trust-collapse
-title: \"AI初创公司宫斗：OpenAI精准挖角，信任崩塌与前途未卜\"
-summary: \"本文揭示了AI初创公司Thinking Machines因CEO Mira Murati解雇联合创始人Barret Zoph而引发的人事风暴。事件迅速升级为OpenAI的精准挖角，三位核心创始成员几乎同时离职并加入OpenAI。深层原因包括公司方向迷茫、创始团队信任崩塌、以及外部激烈的人才与算力竞争。尽管公司拥有明星团队和充足资金，但高频核心人才流失及战略不确定性，使其冲刺五百亿美元估值的未来充满挑战，并为AI创业者敲响警钟。\"
+title: AI初创公司宫斗：OpenAI精准挖角，信任崩塌与前途未卜
+summary: 本文揭示了AI初创公司Thinking Machines因CEO Mira Murati解雇联合创始人Barret Zoph而引发的人事风暴。事件迅速升级为OpenAI的精准挖角，三位核心创始成员几乎同时离职并加入OpenAI。深层原因包括公司方向迷茫、创始团队信任崩塌、以及外部激烈的人才与算力竞争。尽管公司拥有明星团队和充足资金，但高频核心人才流失及战略不确定性，使其冲刺五百亿美元估值的未来充满挑战，并为AI创业者敲响警钟。
 insight: ''
 draft: true
 series: ''

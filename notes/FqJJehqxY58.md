@@ -11,8 +11,8 @@ tags:
   - human-ai-collaboration
   - software-architecture
   - future-of-programming
-title: \"AI 浪潮下的 IDE 进化论：Nathan Sobo 与 Zed 的未来展望\"
-summary: \"本文探讨在人工智能（AI）的冲击下，集成开发环境（IDE）是否会消亡。通过对 Atom 创始人 Nathan Sobo 的观点分析，文章指出 IDE 不会消失，而是会进化为人类与 AI 协作的超级界面。重点介绍了其新项目 Zed 编辑器，强调 Rust、GPU 渲染和实时协作特性，以及 Agent Client Protocol (ACP) 如何赋能 AI Agent 直接操作代码。文章认为，人类角色将转向代码审查和架构设计，IDE 将成为记录代码生成历史的元数据骨干，预示着新一代 IDE 的黄金时代。\"
+title: AI 浪潮下的 IDE 进化论：Nathan Sobo 与 Zed 的未来展望
+summary: 本文探讨在人工智能（AI）的冲击下，集成开发环境（IDE）是否会消亡。通过对 Atom 创始人 Nathan Sobo 的观点分析，文章指出 IDE 不会消失，而是会进化为人类与 AI 协作的超级界面。重点介绍了其新项目 Zed 编辑器，强调 Rust、GPU 渲染和实时协作特性，以及 Agent Client Protocol (ACP) 如何赋能 AI Agent 直接操作代码。文章认为，人类角色将转向代码审查和架构设计，IDE 将成为记录代码生成历史的元数据骨干，预示着新一代 IDE 的黄金时代。
 insight: ''
 draft: true
 series: ''

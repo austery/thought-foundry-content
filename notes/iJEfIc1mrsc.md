@@ -11,8 +11,8 @@ tags:
   - ai-development-workflow
   - agentic-collaboration
   - cloud-code-hooks
-title: \"Open Cloud 调用 Cloud Code 省 Token 秘籍：Hooks 与 Agent Teams 实现全自动开发\"
-summary: \"本视频揭示了 Open Cloud 调用 Cloud Code 时高 token 消耗的根本原因——传统轮询机制。通过引入 Cloud Code 的 Hooks 功能与 Agent Teams 特性，实现了真正的零轮询和全自动开发流程。这种创新方法能极大节省 token 消耗，并支持后台独立运行，通过回调通知用户任务完成，显著提升了开发效率与生产力。\"
+title: Open Cloud 调用 Cloud Code 省 Token 秘籍：Hooks 与 Agent Teams 实现全自动开发
+summary: 本视频揭示了 Open Cloud 调用 Cloud Code 时高 token 消耗的根本原因——传统轮询机制。通过引入 Cloud Code 的 Hooks 功能与 Agent Teams 特性，实现了真正的零轮询和全自动开发流程。这种创新方法能极大节省 token 消耗，并支持后台独立运行，通过回调通知用户任务完成，显著提升了开发效率与生产力。
 insight: ''
 draft: true
 series: ''

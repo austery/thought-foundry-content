@@ -11,8 +11,8 @@ tags:
   - sdlc
   - human-ai-collaboration
   - future-of-work
-title: \"2026 Agent编码趋势报告：AI重塑软件开发生态，工程师角色与企业战略新篇章\"
-summary: \"本报告基于Anthropic的《2026 Agent编码趋势报告》，深入探讨AI编码代理（Agent Coding）如何从2025年的实验室走向2026年的产业落地。报告预测，Agent编码将彻底重构软件开发生命周期（SDLC）、经济逻辑与组织架构，工程师角色将从代码编写者转变为Agent编排者。同时，Agent能力升级将推动编码民主化，并对企业生产力、组织结构及网络安全产生深远影响，企业需将Agent编码视为战略优先项。\"
+title: 2026 Agent编码趋势报告：AI重塑软件开发生态，工程师角色与企业战略新篇章
+summary: 本报告基于Anthropic的《2026 Agent编码趋势报告》，深入探讨AI编码代理（Agent Coding）如何从2025年的实验室走向2026年的产业落地。报告预测，Agent编码将彻底重构软件开发生命周期（SDLC）、经济逻辑与组织架构，工程师角色将从代码编写者转变为Agent编排者。同时，Agent能力升级将推动编码民主化，并对企业生产力、组织结构及网络安全产生深远影响，企业需将Agent编码视为战略优先项。
 insight: ''
 draft: true
 series: ''

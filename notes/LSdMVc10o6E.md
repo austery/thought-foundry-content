@@ -10,8 +10,8 @@ tags:
   - valuation
   - financial-independence
   - life-philosophy
-title: \"价值投资的进阶：选股、定价与人生哲学的统一\"
-summary: \"探讨了超越股票选择的价值投资精髓，包括公司内在价值分析、合理定价的重要性，以及FIRE运动、世代财富与人生意义的深层思考，强调以选择权为核心的自由生活。\"
+title: 价值投资的进阶：选股、定价与人生哲学的统一
+summary: 探讨了超越股票选择的价值投资精髓，包括公司内在价值分析、合理定价的重要性，以及FIRE运动、世代财富与人生意义的深层思考，强调以选择权为核心的自由生活。
 insight: ''
 draft: true
 series: ''
