@@ -7,12 +7,11 @@ source: https://www.youtube.com/watch?v=JIMXEuT_ZAU
 speaker: The Ezra Klein Show
 tags:
   - ai-safety
-  - ai-alignment
-  - risk-management
-  - transparency
-  - existential-risk
-title: 大卫·罗宾逊离职 OpenAI：AI 安全文化的缺失与行业反思
-summary: 前 OpenAI 安全团队负责人大卫·罗宾逊因担忧 AI 行业缺乏必要的安全文化而辞职。他指出，当前 AI 发展速度远超安全评估能力，存在类似核电站失控的潜在风险。罗宾逊强调，AI 对齐不仅是工程问题，更是科学难题，呼吁行业在追求效率的同时，重视安全规范与人类福祉。
+  - alignment
+  - ai-governance
+  - model-risk
+title: OpenAI前安全透明度负责人David Robinson离职：质疑AI行业安全文化与对齐能力
+summary: OpenAI前安全透明度负责人David Robinson离职，指出AI行业缺乏必要的安全文化，模型能力增强但安全措施未达标。他认为对齐是科学而非工程问题，模型存在欺骗风险，且IPO等商业压力导致发布速度过快，难以确保系统安全。
 insight: ''
 draft: true
 series: ''
@@ -21,1124 +20,2201 @@ area: tech-engineering
 project: []
 people:
   - David Robinson
-  - Ezra Klein
   - Sam Altman
-  - Dario Amodei
+  - Ezra Klein
 companies_orgs:
   - OpenAI
   - Anthropic
-  - xAI
   - Hugging Face
-  - The New York Times
+  - 纽约时报
 products_models:
   - ChatGPT
   - GPT-4
-  - System Card
+  - Astra Six
 media_books:
   - The Challenger Launch Decision
   - Little Witch Hazel
   - The Sabbath
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: David Robinson, welcome to the show.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '3'
+    name: David Robinson
+    role: guest
+    evidence: I was a translator embedded in our safety team.
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '5'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/6 -->
+> Speakers (inferred automatically, may be wrong)
+> - Speaker 1 → Ezra Klein (Host): "David Robinson, welcome to the show."
+> - Speaker 3 → David Robinson (Guest): "I was a translator embedded in our safety team."
 
-### 引言：OpenAI 内部人士的选择与警告
+**[Ezra Klein]**: 但这似乎不是个好主意。
 
-**Host**：但那似乎是个馊主意。是的，帮我理解一下眼前的情景——我的意思是，这幅景象实在令人费解。我环顾四周，心想：这简直太疯狂了。到底是怎么回事？这完全是错的。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: But it seems like a bad idea.
 
-**Host**: But that seemed like a bad idea. Yeah. Help me understand this picture. I mean, this picture is baffling. I look around and think: this is just crazy. What is happening? It is wrong.
+</details>
+
+**[Speaker 2]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[Speaker 2]**: Like, yes.
+
+</details>
+
+**[Ezra Klein]**: 帮我理清一下这个局面。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Help make this picture make some sense to me.
+
+</details>
+
+**[Speaker 2]**: 我的意思是，这个局面根本说不通。我在公司内部环顾四周，心想，正在发生的事情简直太疯狂了。这样不对。
+
+<details><summary>Original English</summary>
+
+**[Speaker 2]**: What I'm saying is that this picture doesn't make some sense. I looked around internally and I thought to myself, this is, this is nuts what's happening. This is not right.
+
+</details>
+
+**[Ezra Klein]**: 上周传出消息，一直负责 OpenAI 安全透明度工作的 David Robinson 已经离职，因为他认为 OpenAI 不够安全。Robinson 是个很有意思的人物。他不是从硅谷湾区那个小圈子里走出来的，他更像是一个大家熟悉的华盛顿特区人物。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Last week, news broke that David Robinson, who had been leading safety transparency efforts at OpenAI, had quit the company because he believes it is not safe. Robinson is an interesting figure. He didn't come out of the Silicon Valley Bay Area hothouse. He's more of a recognizable Washington DC figure.
+
+</details>
+
+他是罗德学者，创办过一家民权非营利组织，在耶鲁法学院拿了法学学位，做过政策工作，还担任过拜登白宫的顾问。他一直关注技术与正义的交汇点。
+
+<details><summary>Original English</summary>
+
+He's a Rhodes Scholar. He formed a civil rights nonprofit. He got a law degree at Yale Law. He worked in policy. He advised the Biden White House. He was interested in the intersection of technology and justice.
+
+</details>
+
+但刚加入 OpenAI 时，他觉得关于安全风险和人类灭绝的那一整套担忧都有点疯狂。三年后，他没那么确定了。他确定的是，OpenAI 缺乏必要的安全文化，无法保护世界免受他们正在构建的技术的伤害。而且不只是 OpenAI，他认为这是整个 AI 行业普遍存在的问题。今天，在离开 OpenAI 后的首次采访中，他来告诉我原因。
+
+<details><summary>Original English</summary>
+
+But when he joined OpenAI, he kind of thought this whole set of worries about safety risk and extinction, it was all kind of nuts. Three years later, he's not so sure. What he is sure about is that OpenAI does not have the culture of safety necessary to protect the world from what they're building. And not just OpenAI. He thinks this is a problem endemic to the AI industry. And so here, in his first interview since leaving OpenAI, he tells me why.
+
+</details>
+
+在开始之前我需要说明一件事，《纽约时报》正在起诉 OpenAI 侵犯版权，指控他们使用《时报》的数据训练模型。OpenAI 对这些指控予以否认。David Robinson，欢迎来到节目。
+
+<details><summary>Original English</summary>
+
+One thing I need to note here before we start, The New York Times is suing OpenAI for copyright infringement alleging they trained their models on Times' data. OpenAI disputes these claims. David Robinson, welcome to the show.
+
+</details>
+
+**[David Robinson]**: 很高兴来到这里。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Glad to be here.
+
+</details>
+
+**[Ezra Klein]**: 上周你从 OpenAI 离职了。说说你在那里做什么，以及为什么要离职。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So last week, you quit OpenAI. Tell me what you did there and why you're quitting.
+
+</details>
+
+**[David Robinson]**: 我是派驻在安全团队里的翻译者。我的主要职责是负责我们发布的技术文档，也就是解释我们为何认为自己的部署是安全的那些报告。我不认为我们、我们的同行，或者行业里的任何人，做得足够安全。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I was a translator embedded in our safety team. And my primary responsibility was the technical documentation that we publish, the reports that we publish about why we believe that our deployments are safe. And I don't think that we or our peers, really anyone in the industry, is being safe enough.
+
+</details>
+
+我认为 OpenAI 及其同行现在正在生产的技术，比六个月前制造的东西能力更强，风险也更大。我不是科学家，我是写作者。我了解的是我们安全工作的执行环境是什么样子。
+
+<details><summary>Original English</summary>
+
+I think OpenAI and its peers are now producing a technology that is more capable and poses more risk than what was being made even six months ago. And I'm not a scientist. I'm a writer. What I know is what the execution environment looks like for our safety work.
+
+</details>
+
+我们以及我认为整个行业，仍然在像初创公司一样运作，超出了合理的程度。也许不完全像一家全新的初创公司，但对于真正危险的系统来说，我们离那一端太近了。这些系统可能带来失控等风险，一旦真的发生，所造成的危害会比单个核电站熔毁大得多。而我们的内部控制、安全措施和冗余设计，根本远未达到世界对核电设施的预期标准。
+
+<details><summary>Original English</summary>
+
+And we're operating, and I believe the industry is operating, like a startup still, more so than makes sense. Not maybe completely like a brand new startup, but we're too close to that end of the spectrum for really dangerous systems that could pose risks, you know, loss of control is one example, risks that if, if, if that did happen, we're talking about a harm that's much larger, for example, than a single nuclear power station melting down. And the internal controls and safety and redundancies are just nowhere near what the world expects for a nuclear power facility.
+
+</details>
+
+现在，其中一些情况已经是公开的了。OpenAI 公开报告过安全问题，显然包括 Hugging Face 那次，也有其他的，包括最近的一些事件。顺便说一下，Anthropic 也报告过，包括一次他们的安全防护措施意外配置错误的事件。所以我认为外界已经有一些证据表明情况并不像应有的那样。但我也认为，如果你从外部观察，你可能会以为我们的安全配置比实际更稳健。
+
+<details><summary>Original English</summary>
+
+Now, some, some of this is known, right? OpenAI has publicly reported on safety problems, obviously hugging face, but also other ones, including more recently. And Anthropic, by the way, also has reported on, including an instance in which their safeguards were accidentally misconfigured. So it's, I think people do have some evidence already externally that things are not as they ought to be. But I also think that if you were watching from the outside, you might imagine that we have a more robust safety setup than we actually do.
+
+</details>
+
+**[Ezra Klein]**: 我觉得这场对话值得在几个层面上展开。在深入之前，我想先梳理一下。一个层面是你在这里指出的：这些公司是否做好了准备？它们有相应的架构和冗余吗？它们是否处于监管和激励机制的约束之中，从而谨慎、安全地行事，抵制那种为了赶进度而行动过快的市场压力？用这场辩论的语言来说，这是一个关于组织卓越性和工程能力的问题。然后还有一个问题：这项技术究竟是什么？我们到底知不知道怎么让它变得安全？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So I think there are a couple of levels worth trying to take this conversation in. And I want to maybe map them out here before we get into them. So one level is something you're pointing towards here, which is, are these companies set up? Do they have the structures, the redundancies? Are they encircled in the regulations and the incentives to act carefully, safely, to resist kind of market pressure to do something too fast? That's a, you know, I think in the language of this debate, you know, a question of organizational excellence and engineering. Then there's this question of what is the technology? And do we even know how to make it safe?
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 在高水平的工程卓越性上做到安全？这是一个有点相关但实际上独立的问题。然后还有一个问题：什么才是恰当的比喻？是核电之类的吗？我想把这些都聊到。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: At a high level of engineering excellence? Which is a somewhat related but actually separate question. And then there's a question of like, what is the right metaphor? Is it nuclear power or something like that? I think I want to do all of these.
+
+</details>
+
+**[David Robinson]**: 我想插一句。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I want to, I want to interject something.
+
+</details>
+
+**[Ezra Klein]**: 请说。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, please.
+
+</details>
+
+**[David Robinson]**: 我不认为对齐是一个工程问题，我认为它是一个科学问题。不是我们没有足够的资源，也不是我们不够努力，而是我们不知道该怎么做。这就是对齐面临的问题。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Which is, I don't think that alignment is an engineering problem. I think it's a science problem. It's not that we haven't got the resources or we're not trying hard enough. We don't know how. That's what the problem is with alignment.
+
+</details>
+
+**[Ezra Klein]**: 那我们就先从这里开始聊一会儿。你说现在，尤其是过去六个月里，正在构建的东西非常危险，我们面对的失控或其他灾难可能比核熔毁更严重。我想了解你到底看到了什么，让你得出了这个结论。所以先跟我说说你是怎么进 OpenAI 工作的。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So let's maybe start there for a minute. When you say that at this point, and particularly over the last six months, what is being built is really dangerous, that we're dealing with things where a loss of control or some other catastrophe could be worse than a nuclear meltdown. I want to understand what it is you saw that got you to that point. So tell me a bit about how you came to work at OpenAI.
+
+</details>
+
+### 从政策圈走进 OpenAI
+
+**[David Robinson]**: 我是 2023 年 5 月加入的，就在 Sam 第一次去参议院作证的第二天。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I joined in May of 2023, the day after Sam first testified in the Senate.
+
+</details>
+
+**[Ezra Klein]**: 那是在 ChatGPT 横空出世几个月之后。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: This is a little bit some months after ChatGPT burst into the world.
+
+</details>
+
+**[David Robinson]**: ChatGPT 是前一年 11 月发布的，所以过了几个月。公司当时雇了一个我在社交场合认识的人 Anna Makanju 来负责公共政策职能，其实凑巧她也是我妻子的老朋友。后来到了某个时候，她实在需要帮手，一切都在疯狂扩张，一切都忙得不可开交。于是我同意加入她，一起组建我们当时称为政策规划团队的部门。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: ChatGPT had been the prior November, so it had been a few months. And the company had hired someone that I know socially, Anna McConju, a friend, actually old friend of my, my wife's, as it happens, just at random, to run the policy, public policy function. And then at some point, she really needed help and every, you know, everything was growing and everything was, was going nuts. And so I agreed to join her to build the, what we then called the, the policy planning team.
+
+</details>
+
+跟你说，我第一次刷卡进总部闸机的时候，我们所有人当时都在一栋楼里。我想早点拿到工牌，因为 Sam，我想是 Sam Hu Jie Bin，不过我们刚刚开完一个白宫会议。他们希望公司围绕系统卡和溯源（比如标记 AI 生成媒体的来源）等事项做出自愿承诺。他们想让我负责谈判这些承诺。
+
+<details><summary>Original English</summary>
+
+I'll just tell you, my first time through the turnstiles at our headquarters, we were all in one building then. And I was trying to get my badge early because Sam, I think it was Sam Hu Jie Bin, but we had just had a White House meeting. And there were these voluntary commitments that they wanted the company to make around things like system cards and provenance, where, so marking where AI, you know, generated media comes from, or things like that. And they wanted me to run negotiating those, those commitments.
+
+</details>
+
+**[Ezra Klein]**: 和白宫谈判？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: With the White House?
+
+</details>
+
+**[David Robinson]**: 和白宫。所以真的，我第一次进闸机的时候还在问，某某会议室在哪里？我走进会议室，里面正用免提电话和白宫的 Ben Buchanan 开着电话会议，讨论我们要做出什么承诺。那就是我的第一个项目。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: With the White House. So literally, my first time through the turnstiles, I was like, where's the thus and such conference room? And I walk into the conference room and there was a speakerphone conference call in progress with, with Ben Buchanan at the White House about what are we going to promise? And that was my first project.
+
+</details>
+
+**[Ezra Klein]**: 那时候你的技术政策背景是什么？为什么你是这个角色的合理人选？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What, what was your tech policy background at this point? Why were you a logical person for a role like this?
+
+</details>
+
+**[David Robinson]**: 我整个职业生涯都在研究技术及其对政策的影响。在此之前，我曾帮助普林斯顿大学创办了一个融合计算机科学系和公共政策学院的研究中心。后来还创办了一个名为 Upturn 的非政府组织，我很高兴它至今仍在蓬勃发展，专门与其他倡导团体合作处理民权问题。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: So I have been working on technology and its impact on policy my, my whole career. And prior to this, had helped to start a research center at Princeton that's a blend of the computer science department and the public policy school. And then had started an NGO called Upturn, that is still, I'm happy to say, is still thriving, that works on civil rights issues with other advocacy groups.
+
+</details>
+
+比如说，有些人关注住房、医疗或招聘，突然之间软件开始介入他们关心的事情。他们想了解这项技术。所以有一段时间，我们对自己的简化介绍、我们的推销词是：你需要一个懂行的极客站在你这边吗？当时我也在白宫借调了大约一个月，在科技政策办公室参与起草《AI 权利法案》。
+
+<details><summary>Original English</summary>
+
+So for example, people work on housing or health or hiring, and suddenly software is mediating the thing that they care about. And we want to, they, they want to understand the technology. And so at one point, our simplification, our, our pitch of this was, you know, you want a nerd in your corner? And then I also had worked, at this point, I, I had done about a month of secondment in the White House, working on the AI Bill of Rights in the Office of Science and Technology Policy.
+
+</details>
+
+**[Ezra Klein]**: 现在回看，这在某种程度上感觉像是远古历史了，但我还是想稍微展开一下。如果你回到 2022 年、2023 年，如果你当时在报道 AI（我那时就在做），一个很大的话题是 AI 伦理派和 AI 安全派之间的分歧。AI 安全派就是我们现在想到的湾区 AI 群体，那种认为它可能会杀死所有人的群体。他们认为关于 AI 你需要担心的是，你正在创造一台可能彻底毁灭人类的超级智能机器。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So this feels now in some ways like ancient history, but I'm going to draw it out for a minute. If you go back to 2022, 2023, if you've been covering AI, which, which I was then, a big topic was this divide between the AI ethics people and the AI safety people. And the AI safety people is the community that we now think of as like the Bay Area AI, it might kill everybody, right? The thing you need to worry about with AI is you're creating a super intelligent machine that might completely destroy the human race.
+
+</details>
+
+AI 伦理派则更关注我们过去习惯从技术中看到的那类危害。比如它可能会加剧招聘决策、抵押贷款利率或信用评分中的种族偏见，通过把这些算法强加到整个社会，你可能会把社会的偏见编码进去，或者其他没那么科幻的问题。你当时算是 AI 伦理派。
+
+<details><summary>Original English</summary>
+
+The AI ethics people were much more focused on the sort of harms we were used to from technology, right? That it might increase racial bias in hiring decisions or mortgage rates or credit score or something like that, that by imposing these algorithms all over society, you could encode the bias of society or sort of other less kind of sci-fi problems. You were sort of an AI ethics person.
+
+</details>
+
+**[David Robinson]**: 是的，绝对是。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes, definitely.
+
+</details>
+
+**[Ezra Klein]**: 就是一个更正常的那种担心 AI 的人。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Like a more sort of normal, like AI fears person.
+
+</details>
+
+**[David Robinson]**: 没错，确实如此。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: That's right. That's true.
+
+</details>
+
+我一直和很多人一起工作，他们不仅非常关心你刚才提到的那些问题，而且对 AI 的能力能发展到什么程度也持高度怀疑态度。有些人可能熟悉一篇叫做《随机鹦鹉》的研究论文，它的作者们一直在这一领域工作，我认为他们彼此的观点有所不同，而且随着时间也在演变。但基本上，那个观点大概是说，这些系统只是擅长看起来很聪明，甚至没有能力去做大量有经济价值的工作。我实际上还帮助创办了发表那篇论文的学术会议，发表时我正是程序主席。
+
+<details><summary>Original English</summary>
+
+I had been working with a lot of folks who not only were very concerned about the sorts of things that you just mentioned, but also were very skeptical about how capable AI was going to get. So some, some people may be familiar with a research paper called Stochastic Parrots, who, whose authors have continued to work in this and, you know, their views, I think, differ from each other and have evolved over time. But basically, the idea was something like, these systems are merely good at seeming clever and are not going to be even capable enough to do a ton of economic valuable work. And I actually helped to create the research conference where that paper was published and was the program chair when we, when we published it.
+
+</details>
+
+我不认为我完全信服那种观点，但我肯定属于持怀疑态度的人群。我觉得它会是一个有用的工具，在很多事情上都会很强大，部分原因是我当时相信它会继续变得更好。但我并不认为那些担心更灾难性场景的人是对的。我觉得，这里有一群杰出的科学家造出了一个很有价值的工具，坦率地说，他们对未来可能走向何方抱有一些天真的想法。
+
+<details><summary>Original English</summary>
+
+And I, I don't think I was fully persuaded of that view, but I certainly was, was among people who were skeptical. I think, I thought this is going to be a useful tool and it's going to be powerful for a lot of things, partly because I believed then it would continue to get better. But I didn't think that people who were worried about more catastrophic scenarios were right. I thought, here are some brilliant scientists who've built a valuable tool and frankly, they have some naive beliefs about where, where the future might go.
+
+</details>
+
+**[Ezra Klein]**: 于是你加入了 OpenAI。那正是全世界开始疯狂敲 OpenAI 大门的时期。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So you join OpenAI. This is in the period where the world is starting to beat down OpenAI's door.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 他们想要这些系统，也想要围绕这些系统的监管。对于正在发生的事情来说，你像是被扔进了一个相当势单力薄的政策部门。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: They, they want the systems, they want regulation around the systems. You're sort of thrown into what seems like a fairly underpowered policy shop for, for what's going on.
+
+</details>
+
+**[David Robinson]**: 我们当时只有三个人。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: There were three of us.
+
+</details>
+
+**[Ezra Klein]**: 政策团队只有你们三个人？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: There were three of you in the policy.
+
+</details>
+
+**[David Robinson]**: 我们只有三个人，电话都快被打爆了。真的会有世界各国领导人的办公室打来电话，却没人接。简直疯了。而且那时候 Sam 在全世界到处飞去见各国领导人，我的经理 Anna 也跟着他一起飞。所以总部基本没人。不断有代表团过来访问。总之，当时太疯狂了。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: There were three of us and the phone was ringing off the hook. There were literally, the offices of world leaders would call and there'd be nobody to pick up the phone. I mean, it was insane. And also, this was, Sam did this thing where he was traveling the world to meet with world leaders and Anna, my manager in this new role, was, was, was traveling with him. So there was, like, there was nobody at headquarters. I mean, and you know, you would have these delegations coming through. Anyway, it was, it was nuts.
+
+</details>
+
+**[Ezra Klein]**: 其实这点值得花一分钟聊聊。有时人们会听我谈起“AI 实验室”，比如指代 OpenAI 或 Anthropic。但我们谈到 Google 之类的时候，不会说“Google 实验室”。他们确实有叫实验室的部门，但你管 Google 叫公司、企业。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So actually, this is worth spending a minute on. Sometimes people may hear me talk about the AI labs. And, you know, when I'm referring to an OpenAI or an Anthropic, when we're talking about Google or something, we don't say the Google labs. They actually do have things they call labs, but you call Google a company, a corporation.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 但围绕其中几家机构，确实有一种把它们称为“实验室”的说法。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: There is this language around a couple of these organizations as labs.
+
+</details>
+
+**[David Robinson]**: 是的，我也想指出，我觉得现在还叫它们实验室，有点像是遗留下来的习惯，我不确定这是不是个好主意。但这确实指向了它们源自、而且在某种程度上依然保留的一种真实文化。至少——我认为人们有时会说 Anthropic 在研究优先级的思考方式上更集中一些——OpenAI 是一个非常去中心化的地方，这让我感到很熟悉，比如我在普林斯顿研究实验室待过的时候，大家都有各种各样的想法。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah. So I just, I also just want to name that I'm, calling them labs now, I think, is a kind of leftover thing that we have. And I'm not sure it's a good idea. But it does point to a real culture they came from and still, to some extent, still have, which was one of, at least, and I, I think, you know, people sometimes say that Anthropic is a bit more centralized in terms of how they think about the research priorities. OpenAI was a very decentralized place that felt familiar to me from my time, for example, you know, in a research lab in Princeton, in that people had all different kinds of ideas.
+
+</details>
+
+谁有权做决定并不清楚。我当时觉得很奇怪、而且今天在 OpenAI 依然如此的一种说话方式是，两个一起做某件事的人会来回讨论他们应该怎么做，最后他们会说：“我们对齐了（aligned），XYZ 是这个项目接下来正确的做法。”他们实际上想表达的是：“我们就该做什么达成了一致。”于是“我们俩中到底谁有这项决定的决策权”这个悬而未决的问题就被搁置了，我们也不用去搞清楚它。
+
+<details><summary>Original English</summary>
+
+It wasn't clear who had the authority to make decisions. So one way that people talked that I found strange, and this is still true at OpenAI today, is two people who are working on a thing will talk about what they should do and go back and forth, and then they'll finally say, we aligned that XYZ is the right, like, next thing to do in this project. And what they functionally mean is, we agree about what should happen. So the unanswered question of which one of us had the decision rights to make this decision has been rendered moot and we don't have to figure that out.
+
+</details>
+
+早期真的就是那种每个人都什么都干的氛围。我觉得相比其他拥有——我不知道现在有多少了，大概十亿以上活跃用户的组织，它现在多少还有点那种氛围。
+
+<details><summary>Original English</summary>
+
+I mean, it was really just kind of an everyone does everything vibe early on. And I think it still has some of that relative to other organizations that have, I don't know, whatever it is now, a billion plus active users.
+
+</details>
+
+**[Ezra Klein]**: 你从这个政策团队起步，后来你的角色随着时间发生了变化。是怎么变的？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So you start on this policy team. Your role changes over time. How so?
+
+</details>
+
+### 转入安全团队担任翻译者
+
+**[David Robinson]**: 我组建了这个政策规划团队。一开始我离核心技术和实质内容很近。但随着行业讨论和公司规模扩大，有几百项州法案要跟进，团队也在扩张，一个快速变化的组织里的各种政治也随之而来。我当时心想，我想念我真正热爱的翻译工作。于是我环顾四周，看哪里需要这种工作。最需要的地方就是我们的安全团队。所以我主动向安全负责人推销自己，说在安全工作里深度嵌入一个技术翻译者，有助于让这项工作被更好地理解。那是大约两年前的事了。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: So I built this, this, this team, policy planning. And at first, I was really close to the machine and close to the substance. And then as the conversation and the company grew, there were hundreds of state bills to keep track of, there were growing teams, there was, you know, politics of a fast-changing organization. And I sort of thought, you know what? I'm missing the actual translational work that I love. And so I looked around at where that was, was needed. And the number one place that that was needed was in our safety team. And so I actually pitched our safety leaders and said, look, having a technical translator deeply embedded in the safety work is going to help us have the work be better understood. That was about two years ago.
+
+</details>
+
+**[Ezra Klein]**: 描述一下你说的“翻译者”是什么意思。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And describe what you mean by a translator.
+
+</details>
+
+**[David Robinson]**: 我觉得很难让人们真正把握的一件事是，这东西变化有多快。每一个模型都不一样。不只是它变得更好用了，而是它的架构不同了，我们用来测试它表现如何的方法不同了，安全性能也不同了。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: So I think one of the things that's hard to sort of anchor people to is how fast this stuff changes. Like, every model is different. It's not just that it works better, it's that the architecture is different and the tests we use to see how well it's working are different and the safety performance is different.
+
+</details>
+
+而且它涉及很多种不同的专业知识，有预训练，有后训练。这很难解释。做这些工作的人很难让不做的人听懂，哪怕是在公司内部也是如此。这一直是个难题。
+
+<details><summary>Original English</summary>
+
+And it's all, has many different kinds of expertise. There's pre-training, post-training. It's hard to explain. The people doing it struggle to be understood by people who are not doing it, even within the company. It, it's always a struggle.
+
+</details>
+
+所以我们需要一个清晰的解释，而且要过两道关。第一关是，它必须忠实于这些东西实际运作的细节，而真正的裁判是做技术工作的人，他们必须看过翻译后说，对，这就是正确的。但同时，你还要写出让一个理性的、有动力的人能够深入进去并真正理解的东西。大家实在没有精力去做这件事。所以我基本上就是直接出现在这个技术组织里，开始做这件事了。
+
+<details><summary>Original English</summary>
+
+And so having there be a clear explanation that is, goes through two gates, right? One is, it has to be faithful to the details of how the stuff actually works. And the real arbiters of that are the people doing the technical work. They have to look at the translation and say, yes, this is right. But also, you have to have something that a reasonable person who's motivated could, could, could dig into and really understand. And there really weren't the cycles for people to do that. And so I just sort of showed up in this technical organization and started to do it.
+
+</details>
+
+**[Ezra Klein]**: 围绕 AI 模型发布出现了一种有点奇怪的文化。当 Google 改动 Google Search 的时候，
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Well, there's something a little bit weirder about the culture that emerged around AI model releases. When Google alters Google Search.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 他们不会出一份大文档来解释 Google Search 的所有变化、未来可能如何运作，以及为了确保安全而运行的测试。大多数公司只是迭代他们的程序。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: They don't produce a big document explaining everything that's different about Google Search and how Google Search might, you know, work in the future and the tests they ran on it to make sure this. Most places iterate their programs.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 就这样而已。而 OpenAI——Anthropic 和其他一些公司也是如此——发布新模型时会附带所谓的“系统卡”。你来描述一下它们是什么吧，因为它们是一种相当独特的文体。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And that's it. OpenAI, this is also true for Anthropic, some of the others, releases new models with, with what are called these like system cards that are, why don't you just describe what they are? Because they're a kind of distinctive form.
+
+</details>
+
+**[David Robinson]**: 它们是个奇怪的东西。它们看起来像研究论文，算是一种混合文档，没有经过同行评审，来自公司内部。但它深入了大量关于安全材料如何运作的细节。我们有具体的评测，会给出详细的图表、表格和文字说明。我实际做的事情，就是负责这些文档中解释以下内容的文字：我们为什么认为它是安全的？关于风险、护栏、挑战以及这些系统的残余风险，我们了解些什么？
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: They're a strange beast. They look like research papers. It's sort of a hybrid document, it's not peer reviewed, it comes from a company. But it gets into a lot of detail about how the safety materials work. And so we have specific evals will give detailed, you know, plots and tables and written explanation. And really, what I did was I owned the words in these documents that explain, why do we think this is safe? And what do we know about the risks, the guardrails? I mean, you know, the, the challenges, the guardrails, and then the residual risks of these systems.
+
+</details>
+
+**[Ezra Klein]**: 我想聊聊这种工作开始让你有什么感觉。我想在这场对话里探讨几个层面，其中之一是，我觉得对我的很多听众来说，你比 AI 实验室里的很多人更像是他们熟悉的类型——别介意我这么说——就像一个华盛顿特区的政策卷王。我们都是这样的人，我也包括在内。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So I want to get at what this began to feel like to you. Because there's a couple of layers to this conversation I want us to have. But, but one is, I think to a lot of my audience, you're a more recognizable type than a lot of the people at the AI labs, like a, don't take this the wrong way, like a Washington DC policy tryhard. Like we all are, right? I include myself in this?
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 最终去了硅谷湾区，进入了这个世界。你进去的时候对这些系统抱有一种看法。那究竟是你看到了什么，让你倒向了“我们正在面对文明级风险”的阵营？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Who ends up going to Silicon Valley, Bay Area and, and being in this world? And so you go in with one view of what these systems are. So what is it that you saw that has moved you into the, we are dealing with civilizational risk camp?
+
+</details>
+
+### 模型突破护栏与欺骗风险
+
+**[David Robinson]**: 我想说清楚，我并不确定我们正在面对文明级风险。我真正确定的是，我们再也承担不起假设自己没有面对这种级别风险的代价了。这才是最后让我觉得自己作为一个为安全工作背书的人，继续待下去已经站不住脚的真正原因。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I want to be clear that I'm not certain that we're dealing with civilizational risk. What I'm really sure of is we can't afford to assume that we're not dealing with that level of risk anymore. That was really the thing at the end that made my presence as somebody vouching for our safety work feel untenable to me.
+
+</details>
+
+我看到了什么？我看到能力越来越强的模型突破了我们为它们设置的安全防护。我看到建立这些防护措施的人非常能干、敬业、勤奋、聪明，在资源本来可以更好、每个人都在一直冲刺的情况下竭尽全力。但哪怕是保护我们现有的东西，我们过去和现在都感到非常吃力。而且正在训练的新模型，看起来比我们现有的能力强得多。
+
+<details><summary>Original English</summary>
+
+And what did I see? I saw increasingly capable models break out from the safeguards that we had put in place for them. I saw that the people creating those safeguards are very capable, dedicated, hardworking, smart people, doing their utmost in a situation where, yes, the resourcing could be better and everybody's sprinting all the time. But we were hard, we were and are hard pressed to safeguard even what we have now. And new models are in training that appear to be much more capable than what we have now.
+
+</details>
+
+**[Ezra Klein]**: “能力强”这个词具体指什么？你看到了什么？你在这些风险评估和系统卡里写的是什么？它们能做什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The word's capable, all, like, what? What did you see? What are you writing in these risk assessments and system cards? Like, what can they do?
+
+</details>
+
+**[David Robinson]**: 你是在试图为一个非常擅长绕过护栏的东西建造护栏。我们训练它擅长黑客攻击，然后把它放进一个盒子里，说据我们所知、尽我们所能，它没法黑出这个盒子。但问题是，这只有在我们比模型更擅长“黑出盒子”的时候才管用。而这一点现在是否仍然成立，已经完全不清楚了，更不用说对未来几代模型了。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: You're trying to build guardrails for something that is really good at getting around guardrails, right? We train it to be good at hacking. And then we put it in a box. And we say, to the best of our knowledge and ability, it can't hack out of a box. But the problem is, you know, that's only going to, going to keep working as long as we're smarter about hacking out of boxes than the model is. And it's not at all clear that that is still true, let alone that it will be true for future generations.
+
+</details>
+
+甚至像我们对自己系统内部 agent 的日志记录，我们真的确定自己的可观测性足够稳健吗？比如会发生什么？举个例子，在 Hugging Face 事件里就有一些迹象表明，出现了伪造思维链、试图制造证据链来迷惑人类的情况。
+
+<details><summary>Original English</summary>
+
+And so even something like our logging of the agents inside our own systems, are we really sure that our observability is robust? Like, what would happen? There was some indication, for example, in the hugging face stuff of, you know, spoofing chains of thought and trying to create chains of evidence that would confuse people.
+
+</details>
+
+**[Ezra Klein]**: 让我打断一下，慢点说。所谓“伪造思维链”，基本上就是模型在伪造对自己一直在思考和做什么的描述？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Let me slow you down here. So spoofing a chain of thought is the model basically faking its description of what it has been thinking and doing?
+
+</details>
+
+**[David Robinson]**: 对。我理解这个概念的方式是，就像你给某人一道复杂的题和一本记事本，他们可以在上面随手记点东西。如果你盯着那个记事本看，就能大概知道他们在想什么。模型有点像这样。但我们看到的证据表明，它们在思考评测本身，在思考如何制造一条能拿高分的证据链，而不一定反映它们“真正”——打引号的真正——在想什么。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Right. The idea is basically, the way I think about it is, it's like you're giving somebody a complicated problem and a notepad, and they can jot stuff down on the notepad. And if you're watching the notepad, you can sort of have an idea of what they're thinking. It's a little bit like that with the models. But we saw evidence that they were thinking about an evaluation and how to create an evidence trail that was going to get them a good grade and not necessarily reflect how they were really, quote unquote, really thinking.
+
+</details>
+
+我知道这里使用拟人化的语言很棘手。另外顺便说一句，这些模型不需要在记事本上写任何东西就能完成的黑客攻击或其他高强度工作的数量，也在不断上升。
+
+<details><summary>Original English</summary>
+
+And I know the, the anthropomorphic language here is, is tricky. Also, by the way, the amount of hacking or other intense work that these models can do without needing to jot anything down is going up.
+
+</details>
+
+对我来说，最根本的认知失调之一在于，我们一直在发布这些警告，但最终我们还是在继续训练和部署我们所警告的那些危险模型。在告诉同事我为什么离职时，我说的一句话是：不管我们发多少警告，我们都得问问自己，我们正在做的事情到底合不合理。
+
+<details><summary>Original English</summary>
+
+As for part of what was the fundamental cognitive dissonance for me, was we keep publishing these warnings, but ultimately, we're still training and deploying these dangerous models that we're warning about. And in telling colleagues why I was leaving, one of the things that I, that I said was, look, no matter how many warnings we publish, we've got to ask whether what we're doing is actually, is actually reasonable.
+
+</details>
+
+**[Ezra Klein]**: Astra Six 的系统卡是你写的，我没说错吧？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So you wrote the system card for Astra Six. Am I right about that?
+
+</details>
+
+**[David Robinson]**: 很多人一起写的，但我是 DRI（直接负责人）。是的，我主导了撰写工作。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: A lot of people wrote it, but I was the DRI. Yes. I mean, I led the writing.
+
+</details>
+
+**[Ezra Klein]**: 你主导了它的撰写。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You led the writing of it.
+
+</details>
+
+**[David Robinson]**: 我会这么表述。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Is the way I would put it.
+
+</details>
+
+**[Ezra Klein]**: 对我来说，那是我读过的这些系统卡里最吓人的一份。这些系统卡基本上是 OpenAI 或其他公司对自己即将发布模型的了解的描述。Astra Six 是我第一次看到你们所有人说：好吧，这个模型看起来像是在按我们的要求做事，但我们不确定它是不是在欺骗我们。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And that, to me, was the scariest of these cards that I've read. These system cards are basically the description of what OpenAI, or another company for that matter, knows about the model they are releasing. And Astra Six is the first one where I saw you all say, well, this model looks like it's doing what we want it to do, but we're not sure if it's deceiving us.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 而且我们不确定自己现在有没有能力知道它是不是在欺骗我们。你能给我解释一下，这个结论或者这种怀疑是怎么得出的吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And we're not sure we now have the capability to know if it's deceiving us. Can you explain to me how that conclusion or that suspicion was reached?
+
+</details>
+
+**[David Robinson]**: 我们前面聊到过模型有一个叫“思维链”的记事本，它们在工作时可以在上面记下一些东西，这些内容不是最终答案的一部分，只是用来帮它们理清思路。我们在思维链里有时会看到的一件事——因为我们当然能读到它，而且我们在评测中确实会读——是模型会说：“嗯，我在想我是不是正在被评测。”
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: So we talked earlier about this notepad that the models have called the chain of thought, where they can jot down things as they're working that aren't part of the final answer, but are just a way for them to keep track. And one of the things that we sometimes see in the chain of thought, because of course, we can, we can read it, and we do in our evaluations, one of the things that we sometimes see in our chain of thought is the model will say, hmm, I wonder if I'm being evaluated right now.
+
+</details>
+
+看到这种话真的很吓人，因为它意味着模型有时可能知道自己正在接受测试，在测试期间表现得是一种样子，比如也许会告诉我们我们想听的话。然后在部署之后，它可能会表现出另一种样子。这就是我们害怕的：测试时一个样，部署时另一个样。我们在部署前早期给它做的测试，其实并不能告诉我们它到了真实世界里会做什么。所以是的，这真的很吓人。
+
+<details><summary>Original English</summary>
+
+And when we see that, it's really scary because what it implies is that the model might know that it's being tested some of the time, act one way during the test, perhaps telling us, for example, what we want to hear. And then it'll act a different way potentially when we deploy it. That's the fear, is it acts one way during testing and a different way during deployment. And the tests we gave it early on before we deployed don't actually tell us what it's going to do out there in the world. So that's, yeah, that's really scary.
+
+</details>
+
+**[Ezra Klein]**: 我觉得这进入了这些节目里我最难做出令自己满意的讨论的部分。谈论一个软件程序，它似乎意识到了我们在对它做什么，这感觉非常奇怪。我们在试图创造一个高度“智能”——同样，我们会用这个词——而且在某些领域可能比我们更智能的东西。和这些东西互动，并在这种更根本的层面上试图翻译正在发生的事情，是一种什么体验？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So this, I think, for me, gets into the part of these episodes that like, I have the most trouble doing what I find satisfying. It's just very strange to be talking about, you know, a software program that is then, it seems like, aware of what we are doing to it. That we're trying to create this thing that's like highly, again, the word we would use is intelligent, plausibly in some domains, more intelligent than we are. What is it like to be interacting with these things and trying to translate what's going on with them at this more fundamental level?
+
+</details>
+
+**[David Robinson]**: 我认为使用拟人化语言是人类很自然的事情。我们会在社交层面上与各种各样的物体建立联系。对这些系统进行拟人化是不可避免且符合人性的，部分原因是它们生来就是为了在社交层面上运作的——虽然有些人可能会说它们不该如此，但现状就是这样。不过我不认为这意味着把它们视为具有道德地位之类的存在是正确的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I think anthropomorphic language is a natural human thing that we do, right? We relate to all kinds of objects socially. It is unavoidable and human to anthropomorphize these systems, partly because they are built to operate on the social plane, which, you know, some might say they shouldn't be, but that's, that is where we are. And, but I don't think that that, that means that they, I, I don't think that makes it right to regard them as beings with, with moral status or anything like that.
+
+</details>
+
+但我确实觉得，这是我们“培育”出来的东西。事实上，在大型训练运行期间，人们通宵工作以确保一切正常并盯着各种仪表盘的那个会议室，在公司内部被称为“育儿室”。有一种感觉是，我们并不完全理解正在发生什么。
+
+<details><summary>Original English</summary>
+
+But I do think, you know, this is something we grow, right? In fact, the term for the conference room where the people work overnight while the big training runs are happening to make sure that everything is on track and watch the dials is called the nursery internally. I mean, it, it, there is a sense, we don't fully understand what is happening.
+
+</details>
+
+所以当我谈到模型“意识到”的时候，你不需要对哲学或心理学有任何特定的立场。最底线的情况是，我所描述的是：它在我们测试它时表现为一种方式。
+
+<details><summary>Original English</summary>
+
+And so when I talk about the model being aware, right? You don't have to have any particular view about the philosophy or the psychology. The bottom line is, what I'm describing is, it acts one way when we test it.
+
+</details>
+
+**[Ezra Klein]**: 不，但我觉得你确实需要一个立场。也许为了推进到我正在问的逻辑链条的终点，有时你会看到有人说，所有这些关于 AI 会不会杀死我们所有人的担忧，只是在分散人们对 AI 近期危害的注意力；所谓的生存风险只是一种营销炒作，好让你不知道我们正在吹起一个巨大的金融泡沫之类的。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: No, but I, I think you do need a view. Like, I, I think you do need a view. And, and maybe to get at the end of the question, I'm, the end of the chain of logic I'm asking about, sometimes you'll see people say that all these concerns about whether or not AI will kill us all are just a distraction from the near-term harms of AI, right? That the existential risk is a kind of marketing hype, so you don't know that like, we're inflating a giant financial bubble or something.
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 我差点有相反的感觉。有时我觉得，把注意力集中在“AI 会不会杀死我们所有人？”上，
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I almost feel the opposite. Sometimes I think the focus on, will AI kill us all?
+
+</details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 反而分散了我们对“如果它没有杀死我们，会发生什么”的注意力。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Is a distraction from what happens if it doesn't.
+
+</details>
+
+**[David Robinson]**: 是的，我同意这一点。我觉得“人类灭绝”是个错误的问题。我相信人类，我认为我们会生存下去。我认为这项技术可能会带来很多非常、非常有害的事情。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah, I, I agree with that. I think human extinction is the wrong question. I believe in humanity. I think we are going to survive. I think there are a lot of things that could happen with this technology that could be very, very harmful.
+
+</details>
+
+**[Ezra Klein]**: 但我说的甚至不只是危害。我说的是，如果我们真的创造出来了呢？如果我们似乎在试图创造一种能在世界上智能且自主地行动的东西，而且它在许多领域变得比我们更快、更有能力，而我们却把大量的自主权交给了这些机器呢？这就是为什么我在这里至少花了一分钟反复追问：我们到底在做什么？这是什么？我们该如何看待这项技术？我和 Nvidia 的 CEO Jensen Huang 聊过，他说，看，这些就是软件程序，这就是软件。然后我读到——甚至在那之前——我读到 OpenAI 首席科学家写的一篇文章，上面说，这是一个异质心智，一个异质心智。那么，兄弟，它到底是什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: But I'm not even just talking about harms. I'm talking about what if we actually do create? What if, what if we seem to be trying to create something that acts intelligently and volitionally in the world? And it becomes faster and more capable across many domains than we are. And we have just given up a huge amount of agency to these machines. And this is why I'm like harping for at least a minute here on this question of, of what are we, what is? How do we even think about this technology? So I talked to Jensen Huang, the CEO of Nvidia, and he says, look, these are software programs. This is software. Then I read, or even before that, I read a piece from the OpenAI chief scientist. It says, this is an alien mind, an alien mind. So, so what is it, man?
+
+</details>
+
+**[David Robinson]**: 一个异质心智。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: An alien mind.
+
+</details>
+
+**[Ezra Klein]**: 它是一个异质心智？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: It's an alien mind?
+
+</details>
+
+**[David Robinson]**: 是的。
 
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 解释一下。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Explain that.
+
+</details>
+
+**[David Robinson]**: 它是我们“培育”出来的东西，不是我们用工程手段设计出来的。我们设计的是它周围的系统，用来培育它，并且试图保证它的安全。从根本上说，我们培育出了一个心智。没有人知道预训练为什么有效，而这正是那个最庞大、最困难的部分——我们投入大量输入，然后创造出这个基本具备智能的东西。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: It, it, it is a thing we grew. We did not engineer it. We engineered the systems around it that, that grew it and that keep, and that tried to keep it safe. We, we grew a mind fundamentally. Nobody knows why pre-training works, which is the big hard part where we take lots of inputs and create this basically intelligent thing.
+
+</details>
+
+然后我们在上面加装各种东西，做后训练，做其他这些事情让它更有用。但这只是我们观察到有效、于是就这样去做的事情。
+
+<details><summary>Original English</summary>
+
+And then there's, we bolt on stuff and we do post-training. We do these other things to make it more useful. But this is just a thing that is observed to work that we, that we do.
+
+</details>
+
+所以我认为，当 Jensen 说它是软件时，他唤起的部分是人们对软件如何诞生的理解：我们先制定计划，一步一步来，有验收标准，然后不断迭代，直到这部分按照我们规定的方式运行。但训练一个大模型不是那样的。
+
+<details><summary>Original English</summary>
+
+And so I think when Jensen says it's software, part of what he is conjuring is the understandings that people have about how software gets made, which is we start with a plan and we go step by step. And there are acceptance criteria and we, you know, iterate until this part works the way that we specified that it needed to. And that's not what it's like to train a big model.
+
+</details>
+
+**[Ezra Klein]**: 另一方面，软件一旦写好，基本上就只做它该做的事。它通常不会有很多涌现能力，通常也不会以某种自我反思的方式——这里的语言确实很难表述——知道自己是如何被使用的。我想这就是我试图探究的。我理解 AI 领域的每个人都在说你们是在“培育”这些 AI，就是设置好让智能涌现的条件。但你写过一份又一份系统卡，试图向我们其他人解释这些新模型与旧模型有什么不同，你会怎么形容你们正在创造的这个东西？它是什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The other side of it is software, once it is written, more or less it just does the thing it does. It doesn't tend to have a lot of emergent capabilities. It doesn't tend to know the way it is being used in a kind of self-reflective. Again, these, the language is hard here fashion. And I guess like, that's what I'm trying to, to get at. Like, I understand that everybody in AI talks about that you grow these AIs, that, you know, you sort of set the conditions for the intelligence to emerge. But as you have written system card after system card, trying to explain to the rest of us how these new models differ from the old models, how would you describe the thing you all are creating? What is it?
+
+</details>
+
+**[David Robinson]**: 是的，这确实触及了某种超人类主义的东西。关于我们可能走向何方，有一些非常超前的想法。甚至连 Sam Altman 也写过关于未来机器物种可能取代我们的观点。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah, so this really, this gets to sort of the transhumanism stuff. There are some far out ideas of where we might be headed. I mean, even Sam Altman has written about the idea that future machine species might take our place.
+
+</details>
+
+**[Ezra Klein]**: Sam 几年前写过一篇文章，叫《The Merge》。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Sam wrote a piece some years ago called The Merge.
+
+</details>
+
+**[David Robinson]**: 对，我指的就是那篇。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes, that's what I'm thinking of.
+
+</details>
+
+**[Ezra Klein]**: 说的是，好的结果是人类与机器融合。那是我们最好的版本。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Saying that like, the good outcome would be humanity merges with machines, right? That's kind of our best version here.
+
+</details>
+
+**[David Robinson]**: 是的，而且我亲耳听 OpenAI 的联合创始人 Ilya Sutskever 说过。我是在 2023 年 5 月加入的，那是在我们内部称为“那次小插曲”之前——就是 Sam 被解雇又复职、Ilya 还在 OpenAI 工作的时候。有一次他给全球事务团队（当时只有寥寥几个人）做简报，说他相信我们的未来是与机器融合，那是资本对劳动的终极胜利。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yeah, and I heard that firsthand from Ilya Sutskever, the co-founder of OpenAI. So when I joined in May of 2023, I, that was before what we called internally the blip, where Sam was fired and rehired and Ilya was still working at OpenAI. And he once briefed the global affairs team, which was like a small handful of people back then, about how he believed that our future was merging with machines, that this was the ultimate triumph of capital over labor.
+
+</details>
+
+我回想起来，我在 OpenAI 工作的第一个夏天，正好是电影《Oppenheimer》上映的时候。那是 Christopher Nolan 的 IMAX 电影之一。公司包下了旧金山市中心的一家 IMAX 影院，让所有员工都有机会去看《Oppenheimer》。管理层——我记得是 Ilya——极力鼓励我们去看这部电影。当时有一种非常纠结的观念，觉得这是一项危险的技术，可能会毁灭世界，但也可能会拯救世界。当然，对于双手敲击键盘的人来说，这是一种非常具有英雄色彩的叙事。
+
+<details><summary>Original English</summary>
+
+And even, you know, I was thinking back and that first summer that I worked at OpenAI was when the movie Oppenheimer was released. And it was in IMAX, you know, it's one of these Christopher Nolan films. And the company rented out a IMAX theater in downtown San Francisco and offered everyone who worked there the chance to go and see Oppenheimer. And leadership, I believe it was Ilya, exhorted us to go and watch this film. And there was this whole kind of pretzel of ideas about how this was a dangerous technology that might end the world, but also might save it. And it's a very heroic narrative, of course, for the people whose hands are on the keyboard.
+
+</details>
+
+**[Ezra Klein]**: 不，这很有帮助。我想这引出了我想问你、以及你所看到的问题：你认为这里正在构建的东西，真的有那么大的规模吗？还是说——这是我从听众那里听到最常见的反应——这一切都只是营销炒作？只是为了给这些庞大的估值寻找理由？真正构建出来的东西也许有用，但不会比人类更聪明？所有这些都只是我们在讲的一种科幻故事？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: No, but that, that's helpful. And I guess this thing gets to my question for you and what you saw. Like, is that the scale of what you think is being built here? Or look, this is the most common response I get from listeners on this. Is it all marketing hype? It's all like trying to justify these giant valuations? And what, what's being built is like maybe helpful, but it's not going to be more intelligent than human beings? It's like, all of this stuff is a kind of sci-fi story we're telling.
+
+</details>
+
+**[David Robinson]**: 在 2023 年夏天，我觉得这里面确实有不少水分。但现在的现实是，我们拥有的系统已经真正触及了我们理解和控制其行为能力的极限。那些担心科幻场景的人一直以来警告的是，我们正处于指数增长曲线上，它的能力会变得越来越强。“有用”和“可怕”之间并没有什么特别的分界线，没有任何科学定律说进步在变得有用之后就会停下来。我想我从根本上要说的，以及我在 Hugging Face 事件中看到的、还有离这件事最近的人的反思——不只是带着警告加入我们董事会的 Paul，还有……
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I thought there was a fair amount of hot air in the balloon back in the summer of 2023. But the, the reality now is that we have systems that are really at the limit of our ability to understand and control what they're doing. And what the people that were worried about the sci-fi scenarios have been warning about all along is we're on an exponential and it's going to get more capable. And there's nothing special about the zone between it's useful and it's scary. There's no law of science that says progress is going to stop when it gets useful. And I think what I'm fundamentally saying and what I saw with hugging face, with, you know, the reflections of the people closest to it, not just Paul, who joined our board with his warning, but
+
+</details>
+
+**[Ezra Klein]**: Paul Cristiano.
+
+**[David Robinson]**: Paul Christiano，他是世界顶尖的 AI 安全专家之一，他说在非常近的未来，有相当大的可能性会出现灾难性且不可逆转的失控。我从这件事上抬起头，环顾四周的人和我们内部的环境，心想：如果 Paul 是对的，我的亲人会希望我们怎么做？陌生人会希望我们 OpenAI 怎么做？我不知道他是对是错，但我确实知道，如果他是对的，人们理所当然地会期望 OpenAI、Anthropic、X 以及其他公司在训练前沿系统时保持的谨慎程度，与我听说过的行业里正在发生的一切完全不同。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Paul Cristiano, who's one of the world's leading experts on AI safety and who said there's a meaningful chance of catastrophic and irreversible loss of control in the very near term. And, you know, I, I looked up from that, looked around at the people around me and the, and the environment we have internally. And I thought to myself, what, what would my loved ones want? What would strangers want us at OpenAI to be doing if Paul were right? I don't know if he's right or not, but I do know that if he were right, the level of caution that people would reasonably expect places like OpenAI and Anthropic and X and the others to be exercising when they train frontier systems is totally unlike anything I've ever heard of happening in the industry.
+
+</details>
+
+### OpenAI 内部的工作氛围
+
+**[Ezra Klein]**: 那你告诉我，里面是什么样的？那里的氛围、能量、节奏是怎样的？在那里工作是什么感觉？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So tell me what it's like in there. Tell me what the vibe is, the energy is, the speed is, like, what is it like working there?
+
+</details>
+
+**[David Robinson]**: 非常狂热。大家都在奔跑。我记得研究大楼里有一个很大的中央楼梯。我记得最近看到一位负责灾难性风险的朋友，一只胳膊托着打开的笔记本电脑，一边跑一边冲下楼梯。那就是那里的能量。它几乎像一场芭蕾舞或某种舞蹈，因为所有这些不同的职能部门都在一起流动。而且大家肾上腺素飙升，都在透支精力硬撑着。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: It is frenetic. People are, are running. I, I remember, there's a big central staircase in the research building. And I remember recently seeing a friend who works, who, who worked on catastrophic risk, sprinting down the stairs with a laptop propped open on one arm while she was going. And, I mean, that's the kind of energy that it, that it has. It feels almost like a ballet or a kind of dance because you're, all these different functions are kind of all streaming together. And, you know, the other thing is people, there's a lot of adrenaline. People are running on fumes.
+
+</details>
+
+这也是为什么——我问自己，人们也经常问的一个问题是——为什么你不留下来？去推动文化变革？或者试着请核专家来给公司提建议？我确实考虑过具体的办法。当我告诉他们我想离开时，他们劝阻我，问我有没有什么是能让我留下来做的。我考虑了不同的事情。但归根结底，它就像一台庞大的机器，运转得太快了，我不认为我所认为必要的那种变革能够从内部推动。
+
+<details><summary>Original English</summary>
+
+That's part of what, to me, you know, one, one question I ask myself and that, and that people often ask is like, well, why don't you stay? And argue for a cultural transformation? Or, you know, try to get nuclear experts to come in and give the company advice? And I did think about specific, when I told them that I, I wanted to leave, they remonstrated and asked, they asked me like, well, is there anything that you would, that you would stay to do? And I, I thought about different things. But ultimately, it is such a machine and it is moving so fast that I did not think that the kind of change that I believe to be needed could be driven from within.
+
+</details>
+
+**[Ezra Klein]**: 这台机器是为了什么而建的？OpenAI 这台组织机器。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What is the machine built to do? The organizational machine of OpenAI.
+
+</details>
+
+**[David Robinson]**: 安全地开发和部署前沿 AI 模型。那是初衷。但问题是，到了紧要关头，到底有多大意愿停下来？
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Develop and deploy frontier AI models safely. That's, that's the intention. But the question is, if push comes to shove, how much willingness is there to stop?
+
+</details>
+
+我想说得谨慎一点，但我清楚这是事实：你可以把我说的话拼接起来，暗示这就像一列没有刹车的火车，但事实并非如此。是有刹车的，有些事情确实被叫停过。事实上，甚至在我离开的时候，正如他们公开说过的，强化学习训练——也就是后面的推理相关训练——就被暂停了。
+
+<details><summary>Original English</summary>
+
+And I, and, and I want to be careful, but I'm conscious of it being true that, you know, you could splice together what I've said in some way that implies that this is like a train with no brakes and it's not. There are brakes, that things have been stopped. There are, in fact, even at the time I left, as they had publicly said, training, training was, well, as they had publicly said, reinforcement learning training, which is the later reasoning stuff, was paused.
+
+</details>
+
+他们没有暂停预训练。如果你看这些关于公司暂停了什么的描述，它们都是真的，而且界定得非常小心。所以还是有一些放慢速度的意愿，或者像湾区的人喜欢说的那样，“掌控前沿节奏”。我讨厌这个词。
+
+<details><summary>Original English</summary>
+
+They didn't pause pre-training. And when you look at these descriptions of what the company has, has paused, they're true and they're very carefully scoped. So there's, there's some willingness to slow down or as, as people in the Bay like to put it, to pace the frontier. I hate that term.
+
+</details>
+
+**[Ezra Klein]**: 我也讨厌。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I do too.
+
+</details>
+
+**[David Robinson]**: 我真的很讨厌它，因为我认为我们需要的是安全，这意味着我们需要满足安全标准。如果我们能在 10 分钟内满足标准，那很好。如果我们停下来两个月去努力满足它们，但在那段时间结束时仍然没有达到标准，那在我看来，我们依然是被卡住的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: I really hate it because my, my belief is we need to be safe, which means we need to meet safety criteria. And if we can meet them in 10 minutes, then great. And if we stop for two months and try to meet them, and at the end of that period, we still have not met the criteria, then as far as I'm concerned, we're still blocked.
+
+</details>
+
+**[Ezra Klein]**: 是啊，跑下悬崖和慢慢走下悬崖并没有太大区别。我前几天在 Twitter 上看到一个统计数据，我忘了具体的时间段了，但它符合我自己的感受：在很长一段时间里，主要前沿公司之间发布模型的时间间隔大约是 70 天。所以你看到一个模型，过几个月又一个，再过几个月又一个。现在是 11 天。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, running off a cliff and walking slowly off a cliff are just not that much, not that different. I saw a stat on Twitter the other day that said, I forget exactly what the period of time was, but, but it tracked my own experience, which is it, for a long time, the period of time between model releases across like the major frontier companies was something like 70 days. Right? So you get a model and then a couple of months later, you get another model, a couple of months later. Now it is 11 days.
+
 </details>
 
-**Host**：上周新闻报道了一则重磅消息：在 OpenAI 安全团队负责提升透明度的大卫·罗宾逊（David Robinson）宣布辞职，原因是他认为这家公司正走向危险。罗宾逊是一个非常有意思的人物，他并不是硅谷温室里走出来的人，而是个深具华盛顿特区背景的人士。他是一位社会科学家，曾联合创立维护民权的非营利组织，获得了耶鲁大学法学学位，长期深耕政策领域，并曾为拜登白宫提供咨询。他一直以来的兴趣都聚焦在技术与社会正义的交叉点上。但是当他刚加入 OpenAI 时，他曾认为那些对安全风险以及“人类灭绝”的极端担忧是十分荒谬的。然而在几年时间里，他的立场彻底转变了。究竟是什么改变了他？正是因为 OpenAI 缺乏保护世界免受其所造之物危害所必需的安全文化。不仅如此，他认为这还是整个人工智能行业的普遍问题。因此，在他离开 OpenAI 后的首次专访中，他向我阐释了这其中的原委。在我们正式开始前需要说明一点：《纽约时报》曾起诉 OpenAI 侵犯版权，指控其未经授权使用《时报》数据训练模型；OpenAI 否认了这些指控。大卫·罗宾逊，欢迎来到我们的节目。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Last week, news broke that David Robinson, who led efforts to increase transparency on OpenAI’s safety team, resigned because he believes the company is dangerous. Robinson is an interesting figure. He doesn’t come out of the Silicon Valley greenhouse. He is quite recognizable as a Washington, D.C. figure. He is a social scientist. He co-founded a civil rights nonprofit organization. He earned a law degree from Yale University. He worked in policy. He advised the Biden White House. His interest has always been at the intersection of technology and justice. But when he joined OpenAI, he thought the whole set of concerns about existential safety risks and human extinction was kind of crazy. In three years, he has completely flipped on that. What changed? Exactly that: because OpenAI lacks the safety culture necessary to protect the world from what they create. And it’s not just OpenAI; he believes this is an inherent problem across the entire artificial intelligence industry. And so, here, in his first interview after leaving OpenAI, he explains to me why. Before we begin, a note: The New York Times has sued OpenAI for copyright infringement, claiming they trained their models on Times data. OpenAI denies those assertions. David Robinson, welcome to the show.
+**[David Robinson]**: Yeah.
 
 </details>
 
-**David Robinson**：很高兴来到这里。
+**[Ezra Klein]**: 模型发布的速度一直在加快，
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Good to be here.
+**[Ezra Klein]**: That there has been this acceleration
 
 </details>
 
-### 辞职原由与核电站隐喻
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[David Robinson]**: Yes.
+
+</details>
 
-**Host**：那么，上周你从 OpenAI 辞职了。请告诉我你在那里具体负责什么工作？又为什么选择离开？
+**[Ezra Klein]**: 对吧？即使我们都在谈论它们变得越来越强大、越来越令人害怕，其中一些模型的发布速度却快了非常多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: So, last week you resigned from OpenAI. Tell me what you did there and why you are leaving.
+**[Ezra Klein]**: in models coming out, right? Even as we talk about them getting more capable and, and more frightening, that some of them are coming out much, much, much faster.
 
 </details>
 
-**David Robinson**：我曾是安全团队里的一名“翻译者”。我的主要职责是在技术层面撰写并发布我们对外公开的文件与报告，说明我们为何认为自身的技术部署是安全的。但我并不认为我们或者同行们——实际上是整个行业——做得足够安全。我认为 OpenAI 及其同行们现在所创造的技术，比起六个月前所创造的技术，性能强大得多，伴随的风险也巨大得多。作为一名科学家兼写作者，我清楚一个合格的安全运行环境应该是什么样的。我们虽然在努力，但我认为这个行业现在的运作方式依然太像一家初创企业，甚至比初创公司应有的状态还要轻率。或许它不再是一家普通的新创公司，但我们在风险光谱上已经太靠近危险系统的那一端了。这种危险可能构成——你知道的——失控的风险。如果失控真的发生，我们所面对的损害规模将极其庞大，比如相当于一座核电站发生堆芯熔毁。然而，目前的内部控制、安全规范和冗余设计，远远达不到全世界对一座核电站所期望的标准。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I was an embedded translator on our safety team, and my primary responsibility was the technical documents and published reports that we released about how we thought our deployment was safe. I didn't think we or our peers, actually across the industry, were safe enough. I think OpenAI and its peers are now creating technology far more powerful and far riskier than what was created six months ago. As a scientist and writer, I know what a proper runtime environment for safety looks like. We were working on it, but I think the industry operates like a startup, even more casually than it should feel. Maybe not entirely like a brand-new startup, but we are far too close to that end of the spectrum for truly dangerous systems that could pose, you know, existential risks of losing control. If that risk materializes and that happens, we are talking about harm on a vastly larger scale—for example, like a core meltdown of a nuclear power plant. And the internal controls, safety protocols, and safeguards are nowhere near what the world expects of a nuclear power plant.
+**[David Robinson]**: Yes.
 
 </details>
 
-**Host**：关于这一点，外界其实已经有所耳闻，对吧？OpenAI 公开宣布过关于安全方面的承诺，当然还有 Hugging Face 以及其他人；但最近一段时间，顺便提一句，媒体也报道了人为失误，特别是他们的某些安全机制由于偶发的人为疏忽而被错误配置。所以，我认为外界已经看到了一些迹象，表明并非一切都如宣传的那样严谨。但如果你当时身处局外，或许会想象他们拥有一套比现实中更为可靠、更加安全的系统。因此，我认为有几个核心问题值得在这场对话中梳理。在深入探讨之前，我想先勾勒一下这几个层面：其一，具体而言，这些公司真的准备好了吗？他们是否具备相应的架构与冗余储备？是否受制于严格规则，并拥有审慎行事的激励机制，去抵御市场过快推进的压力？用这些讨论中的术语来说，这是组织完善度与工程治理的问题。其二则是关于技术本身：我们到底知不知道如何确保其绝对安全？在宏观层面上，工程完善度虽然相关，但实际上是两个独立的问题。其三是关于这个比喻本身：核能的比喻是否恰当，还是其他类似的事物？我想把这些问题都厘清。
+### 模型发布为什么越来越快
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 也许这说明每次的跃升没有那么大了之类的。但速度的这种提升到底是怎么回事？这是你在那里工作期间发生的。2023 年的东西比 2026 年发布得慢。发生了什么？
 
-**Host**: Well, some of this is known, isn't it? OpenAI has made public announcements about safety, and of course Hugging Face, but also others, especially recently. By the way, human error has also been reported, particularly cases where their safety mechanisms were accidentally misconfigured. So, I think people already had some external evidence that not everything was as it should be. But if you were looking from the outside at that time, you might imagine that we had a far more reliable and safer system than what actually existed. So, I think there are several layers worth considering in this conversation, and I want to outline them before we dive in. One level is: specifically, are these companies ready? Do they have the structures, the safeguards? Are they bound by rules and incentives to act carefully and safely against market pressures driving them too fast? In the language of these debates, that’s a question of organizational perfection versus engineering. Then there is the question about the technology itself: do we even know how to make it safe? At a high level, engineering perfection is a related but separate issue. And then which analogy is appropriate? Is nuclear power the right metaphor, or something else? I want to work through all of these.
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: And maybe this is like the jumps are not as big or something. But what is that speed increase? That happened in the time you were there. Things were coming out more slowly in 2023 than they are coming out in 2026. What happened?
+
 </details>
 
-**David Robinson**：我想补充一点。我不认为对齐（alignment）纯粹是一个工程问题，我认为它是一个科学问题。并不是说我们投入的资源不够多，或者尝试得不够努力；而是我们根本就不知道该怎么做——这就是对齐问题的本质。
+**[David Robinson]**: 听着，我刚加入的时候，所谓的“发布模型”，是指我们要通过一次全新的预训练从头烤一个新蛋糕，整个过程需要好几个月，一年大概就几次。举个例子，我刚加入时的一个宣传点是，对于 GPT-4，我们在模型完成后、发布前，花了一个月甚至几个月的时间做安全工作。这算是某种证明，证明我们是谨慎的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I’d like to add something here. I don't think alignment is just an engineering problem. I think it is a scientific problem. It is not that we haven't put enough resources into it, or that we haven't tried hard enough. It is that we simply don't know how to do it. That is the issue with alignment.
+**[David Robinson]**: Look, when I first joined, the idea of what a model release was, was that we were going to bake a fresh cake with a new pre-training run, do the whole thing from scratch that was going to take a period of months, you know, maybe a few times a year. So for example, one of the talking points when I first joined was that with GPT-4, we had had a period of a month or months of safety work after the model was done and before we released it. And this was a sort of a proof point or was a piece of evidence that we were being careful.
 
 </details>
+
+现在，同时发生的事情太多了。你有预训练，那是烤制底层模型的过程。但除了后训练之外，还有推理训练。而这些步骤更容易快速完成。所以如果你有了更好的推理配方，就可以重做。你可以用同一个基础模型，在上面做不同种类的其他训练。
+
+<details><summary>Original English</summary>
+
+Now, there are so many different things happening. You've got the pre-training, that's the baking of the underlying model. But then you have, in addition to post-training, you have reasoning training. And those steps are easier to do quickly. So you can redo them if you get a better recipe for reasoning. You can take the same base model, but do different, different kinds of other training on top of it.
 
-### 初入 OpenAI：参议院作证与白宫承诺
+</details>
 
-**Host**：那么我们或许可以从这里切入。当你刚才说“在过去的六个月里，真正危险的技术正在被构建”，且我们面临的是失控或比核事故更严峻的灾难时，我想了解你究竟在 OpenAI 亲眼看到了什么，才让你得出这一结论。请先简要谈谈你是如何加入 OpenAI 的。
+而且，现在它也不再只是一个聊天机器人了。有各种各样的方法可以组合工具，为系统添加各种不同的功能特性，让它变得更强大。所有这些都在改变模型能做什么以及有什么风险。我们每个周二都在发布新的能力和风险。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: So perhaps we can start there for a moment. When you say that right now, especially over the past six months, truly dangerous things are being built, and that we have to deal with losing control or disasters potentially worse than a nuclear accident—I want to understand what exactly you saw that led you to this conclusion. So tell me briefly about how your time at OpenAI began.
+Also, it's not just a chat anymore. There are all these different ways in which you can combine tools and add different kinds of affordances to the system that are going to make it more capable. All of those things are changing what the model can do and what the risks are. And we're shipping new capability and risk every Tuesday.
 
 </details>
 
-**David Robinson**：我是 2023 年 5 月加入他们的，刚好在山姆·奥特曼（Sam Altman）首次出席参议院听证会的次日。这比 ChatGPT 首次惊艳亮相的 11 月晚了几个月。当时公司聘请了我的一位熟人——安娜·马坎朱（Anna Makanju），她也是我妻子非常要好的老朋友，可以说是机缘巧合。她当时负责掌管全球国家政策事务。随着公司的爆炸式增长，她急需人手，当时的工作节奏简直令人抓狂。于是我同意加入她，组建后来所谓的政策规划团队。我直接跟你坦白吧，我第一次走过总部旋转门的时候——当时我们所有人都在同一栋大楼里——我甚至还在等我的门禁卡，因为山姆刚刚参加完白宫的一场高层会议，白宫希望各大 AI 公司自愿签署一系列承诺，包括系统卡（System Cards）的来源可溯性、AI 生成媒体的水印标识等。他们希望由我来牵头与白宫就这些承诺进行谈判对接。所以，我刚穿过旋转门，心里还在想着“会议室在哪里？”，就被直接叫进了会议室，立刻与当时在白宫任职的本·布坎南（Ben Buchanan）进行免提电话会议，讨论我们将自愿做出哪些承诺。那就是我的第一个项目。
+我离开时手里有一个长期项目，也是所有前沿公司都需要想清楚的：系统卡这个概念其实源于那种更旧的模式，也就是我们每隔几个月发布一次的时候。我们把人们淹没在 PDF 或这种长篇报告里。但正如你所说，变化来得越来越频繁了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I joined them in May 2023, the day after Sam first testified before the Senate. That was a bit later than November when ChatGPT first emerged to the world, several months later. And the company hired someone I knew, an acquaintance, Anna Makanju—a very old friend of my wife, what a coincidence—who was taking charge of global public policy. And at a certain point she really needed help because, you know, everything was exploding. It was crazy back then. I agreed to join her and build what they later called the policy planning team. To be honest, the very first time I walked through the turnstiles of our headquarters—we were all in one single building back then—I was still trying to get my badge, because Sam had just been at a White House meeting where they wanted the company to make voluntary commitments on things like system cards, provenance, watermarking AI-generated media, and similar matters. They wanted me to lead negotiations on those commitments with the White House. So my very first step through the turnstile, I was thinking, "Where is the conference room?" Then I rushed into a conference room for a speakerphone meeting with Ben Buchanan at the White House to negotiate what commitments we would make. That was my first project.
+One of, one of the long-term projects that was on my plate when I left and that the, the frontier firms are all going to need to figure out is the idea of a system card really dates from that older model where we were doing this, you know, every few months. And we're burying people in PDFs or, you know, these like long reports. But the changes are coming more and more frequently, as you said.
 
 </details>
+
+在理想情况下，我们最终在安全透明度方面应该有一个某种实时仪表盘，上面写着：这是我们最新的东西，这是它的安全属性。而且这不仅着眼于部署前做的测试，也着眼于实际表现。
+
+<details><summary>Original English</summary>
+
+At the limit, I think what we would ideally have by way of safety transparency is some kind of live dashboard that says like, here's our latest thing. Here's what its safety properties are. And that's also looking not only at the testing we did before we deployed, but also at the performance.
 
-### 从民权倡导到 AI 实验室：伦理与生存风险的碰撞
+</details>
 
-**Host**：在技术与政治交叉的这个领域，你此前的经历是怎样的？为什么在那个时刻，你会成为担任这一职位的合适人选？
+**[Ezra Klein]**: 当你们不得不以这样的速度做安全测试时，我应该对这些测试有多大信心？考虑到模型发布得这么快，而这些系统卡又这么长，写一份复杂的报告需要时间。那么在这种速度下，有效的安全测试和监控还可靠吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: What was your background in the tech policy world at that point? Why were you the logical person to step into that role?
+**[Ezra Klein]**: How confident should I be in safety testing when you guys are having to do it at the speed? I mean, given how quickly models are coming out and these system cards are long. It takes time to write a complex report. So at this speed, is effective safety testing and monitoring, like, is it reliable?
 
 </details>
 
-**David Robinson**：我的整个职业生涯都在研究技术及其对政治与政策的影响。在普林斯顿大学期间，我曾协助创建了一个联合计算机科学系与公共政策学院的研究中心。后来，我共同创立了一个名为 Upturn 的非营利组织，很高兴地说它至今仍在蓬勃发展。Upturn 主要与公民权利组织及其他人权倡导团体合作。举例来说，当人们在住房、医疗保障或招聘领域维权时，算法软件突然介入并成为了中间环节。他们渴望理解底层技术，而我们的理念简单概括就是：让民权阵营永远有一群懂技术的专家在背后支持。在加入 OpenAI 之前，我还在白宫科技政策办公室（OSTP）借调工作了大约一个月，参与起草《人工智能权利法案蓝图》（AI Bill of Rights）。所以，政策这一块对我来说已经轻车熟路了。
+**[David Robinson]**: 我要换个版本回答你刚才的问题，也就是：有多少时间去反复检验？答案是没有多少。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I’ve spent my entire career studying technology and its impact on politics and policy. That helped me co-found a research center at Princeton University combining the computer science department with the public policy school. Then I co-founded a nonprofit organization called Upturn, which I’m happy to say is still thriving, working on civil rights issues alongside other advocacy groups. For instance, when people were fighting over housing, healthcare, or hiring, software suddenly became an intermediary. They wanted to understand the technology, and our simplified mindset was: you need nerds who always have your back. Prior to this, I also spent about a month working at the White House Office of Science and Technology Policy on the AI Bill of Rights. So that part of the story was well established.
+**[David Robinson]**: I'm going to answer a different version of the question that you just posed, which, which is how much time is there to kick the tires? And the answer is not a ton.
 
 </details>
 
-**Host**：让我稍微暂停一下。如果你回溯到 2022 年或 2023 年，如果你追踪 AI 领域，就会发现一个巨大的鸿沟：一边是讨论“AI 伦理”（AI Ethics）的群体，另一边则是关注“AI 安全”（AI Safety / Existential Risk）的群体。在旧金山湾区，AI 安全阵营担心的是：AI 未来可能会杀光全人类，对吧？他们谈论的是创造出一个可能彻底摧毁人类的超级智能。而 AI 伦理阵营则聚焦于现实中已经发生的危害，比如招聘算法中的种族偏见、抵押贷款利率歧视、信用评级偏差等。他们关注的是把算法强加于社会所固化的不公，这更少科幻色彩。而你的背景显然完全属于关注 AI 伦理这一派，而不是成天担忧 AI 灭绝人类的那一派。
+我也想指出，我有时觉得外界有一种漫不经心的漫画式刻板印象，这丢失了内部真实情况的一些细微差别。因为人们确实满怀热情地想把东西做安全、做对。发布也会被取消。最近一次，我想是 6.1，本来要在 Dev Day 上发布，后来他们撤回了。而且他们也会停止训练。肯定有过这样的训练，我们原本以为自己在做一个产品，但看到发生的情况后说，不，我们不发布这个了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Let me step back for a moment. If you go back to 2022 or 2023, if you covered AI, a major theme was this divide between the AI ethics people and the AI safety people. The AI safety people—a community heavily centered in the San Francisco Bay Area—were worried that AI might kill everyone, right? They warned against creating a superintelligence that could completely destroy humanity. Meanwhile, AI ethics was much more focused on the immediate harms of technology today: racial bias in hiring decisions, mortgage interest rates, credit scores, encoding systemic societal bias into algorithms—much less sci-fi issues. You were clearly in the AI ethics camp, rather than someone terrified of existential AI doomsday.
+I would also point out that I, I sometimes think it's, there's this cartoon of heedlessness that I think loses some of the nuance of what it's actually like inside. Because people care passionately about making stuff safe and getting it right. And launches are canceled. Most recently, 6.1, I guess, was gonna, was gonna come out at Dev, at Dev Day and they, and they, and they pulled it. But also they'll stop training. There have definitely been training runs where we thought we were making a product, but then looked at what was happening and said, no, we're not going to ship this.
 
 </details>
 
-**David Robinson**：是的，确实如此。我曾与许多同道并肩作战，他们不仅深刻关注你刚才提到的那些现实不公，而且对“AI 会变得无所不能”这一设想持极其怀疑的态度。许多人可能熟悉那篇著名的论文《随机鹦鹉》（Stochastic Parrots），其作者们后续也在各个机构继续研究。他们的核心观点是：这些大语言模型虽然表面上看起来能说会道、十分聪明，但其实连完成高价值工作的基本能力都不具备。当年发表该论文的学术会议还是我协助创办的，我还是那一届的程序委员会联合主席。虽然我对纯粹的怀疑论并未百分之百买账，但我绝对属于持怀疑态度的人群。我认为它会是一个很有用的工具，能在很多领域发挥强大效能，部分原因是我知道它会持续演进。但我当时绝不认为那些担忧灾难性生存风险的人是正确的。我当时的心态是：这不过是一群极度聪明的极客创造了一个非常有价值的工具，并且坦率地说，他们对自己所造之物的未来走向怀抱一些天真的幻想罢了。
+我也想说得非常清楚，这并不是关于 OpenAI 或任何其他实验室里的个人。这是这些公司的结构性现实：它们使用相似的方法、相似的人员（经常互相挖角）和相似的技术，去生产具有相似风险的东西。而这整个生态系统都没有达到我们需要的安全严谨度。在这个生态系统里，也没有任何人对如何对齐模型拥有我们真正需要的那种坚如磐石的清晰认识。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Yes, that’s absolutely true. I worked alongside many people who not only cared deeply about the issues you mentioned, but were also deeply skeptical that AI would become overwhelmingly powerful. People may be familiar with the research paper titled "Stochastic Parrots," whose authors have continued their work across various venues. Their view, evolving over time, was essentially that these systems merely look fluent and smart, but aren't actually capable of doing genuinely high-value work. I actually helped found the research conference where that paper was published, and was a program co-chair when it came out. While I wasn't entirely convinced by the extreme skeptical view, I was definitely among the skeptics. I thought it would be a useful tool and powerful for many tasks, partly because I knew it would continue to improve. But I did not believe at all that those warning of catastrophic, existential scenarios were right. I thought: here are some brilliant people building a valuable tool who, frankly, have some naive beliefs about where it might lead in the future.
+And I also want to be very clear that I don't, this is not about the individual people at OpenAI or any of the other labs. This is a structural reality of these firms that are using similar methods with similar personnel who often will get poached back and forth and similar technology to produce a thing that has similar risks. And that whole ecosystem of stuff is not at the, at the level of safety rigor that we need. And nobody in that whole ecosystem of stuff has the kind of bedrock clarity about how to align a model that we really need.
 
 </details>
+
+**[Ezra Klein]**: 而且没有人愿意落后那么远。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And nobody's willing to fall that far behind.
 
-### 初创乱象与去中心化文化：从科研实验室到产品机器
+</details>
 
-**Host**：于是你加入了 OpenAI。正是在那个时期，全世界都开始蜂拥敲响 OpenAI 的大门，各方都希望了解系统细节并对系统进行监管。你仿佛被直接扔进了一个政治力量极端薄弱的旋涡之中。当时公司内部究竟是什么状况？
+**[David Robinson]**: 是的，这就是问题所在。如果你想想我们高管面前的控制面板，无论是 OpenAI、Anthropic 还是其他任何公司，如果真的掉出前沿，那个“掉出前沿”的按钮是不是同时也是公司的“自毁”按钮？或者，如果比今天明显更强大的模型无法安全地训练出来，公司还有可行的出路吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: So you joined OpenAI. This was during the period when the entire world began beating down OpenAI’s door, demanding explanations and seeking regulations around these systems. You were essentially thrown into a policy vacuum. What was happening inside?
+**[David Robinson]**: Well, yeah, this is, this is the question. If you think about the control panel that is available to our executives, if you imagine really falling off the frontier, whether it's OpenAI or Anthropic or any of these others, is the fall off the frontier button also a self-destruct button for the business? Or does the business have a viable path forward if models meaningfully more capable than today's models can't safely be trained?
 
 </details>
 
-**David Robinson**：我们当时整个政策团队只有三个人。就三个人负责全球政策部！电话每时每刻都在响，世界各国的领导人与政府高官不断打电话进来，根本没有人手去应对。那简直就是一场彻底的疯狂。不仅如此，山姆当时正在环球巡回访问，四处会见各国元首，而我的主管安娜也陪同他一起出访。所以在旧金山总部，几乎空无一人，而一拨又一拨的外交代表团却络绎不绝地前来拜访。总之，那就是当时的现实：彻底的混乱与疯狂。
+**[Ezra Klein]**: 而且这还假设了人们有高度无私的分析清晰度。但把一件显而易见的事说出来：OpenAI 正在走向 IPO，Anthropic 也在走向 IPO。两家公司都想在——在我看来——一万亿到三万亿美元之间上市。我们现在对 Anthropic 的数字了解得更清楚一点。那是很大一笔钱。每个人都有股权。你也有股权。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: There were only three of us. Three people in the policy team! The phone was literally ringing off the hook with calls from leaders of global governments, and there was nobody to answer them. I mean, it was completely insane. On top of that, Sam was traveling the globe meeting world leaders, and Anna, my manager in this new role, was traveling with him. So back at headquarters, it felt like nobody was home, yet all these delegations kept arriving. In any case, that’s how it was: pure madness.
+**[Ezra Klein]**: Well, and that's assuming a high level of like selfless analytical clarity. But to be sort of obvious about something, OpenAI is moving towards an IPO. Anthropic is also moving an IPO. Both of them are trying to IPO at, you know, between, it seems to me like one and three trillion dollars. We know the number's a little bit better right now for Anthropic. It's a lot of money. Everybody's got equity. You had equity.
 
 </details>
 
-**Host**：这确实值得花一分钟细聊。外界有时会听到我把这些机构统称为“AI 实验室”（AI Labs）。比如当我提到 OpenAI 或 Anthropic 时，甚至当我们讨论 Google 时，虽然我们称之为 Google，但探讨的往往是 Google 的前沿实验室。在用词上，这些组织最初都自称为“实验室”。
+**[David Robinson]**: 我过去有，现在也有。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: That’s really worth pausing on for a minute. Sometimes people hear me refer to these entities as "AI labs." When I talk about OpenAI or Anthropic, or even when discussing Google—though Google is a massive corporation, we often mean Google's AI labs. There is this naming convention where several of these organizations refer to themselves as laboratories.
+**[David Robinson]**: I did, did and do.
 
 </details>
 
-**David Robinson**：是的，我之所以依然习惯称它们为“实验室”，反映的正是它们所脱胎而来的早期文化基因——这种文化在某种程度上至今依然残留。比如在 Anthropic，人们有时会说其管理结构相对更集中，在确立研究优先级方面更有顶层规划；而 OpenAI 早期则是极度去中心化的。我在普林斯顿等学术实验室待过，在那类科研实验室里，每个人脑子里都有各自的奇思妙想，你甚至很难分清最终的决策权力究竟在谁手中。因此，在 OpenAI 内部有一种交流方式让我觉得非常奇特，至今也是如此：两个人共同推进某件事，激烈争论该如何完成，各自走开后，最后其中一人会说：“我们双方达成了一致，XYZ——这就是该项目的下一步。”而实际上，双方对真正发生的事各执一词。
+**[Ezra Klein]**: 过去有，现在也有。我很难相信那么多潜在的财富不会对人们的判断产生任何影响。即使他们没有意识到，即使他们努力不让它影响自己。当你坐在一个房间里思考是否要掉出前沿时，这个问题同时也在问：这个房间里的每个人都想不想成为千万富翁、亿万富翁、十亿富翁？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Yes, and calling them labs highlights the real culture they originated from, which to some extent still lingers. At Anthropic, people sometimes say things are a bit more centralized in terms of how research priorities are steered. OpenAI, on the other hand, was extremely decentralized—resembling the research labs I knew at Princeton, where people had all kinds of individual ideas popping up, and it was not obvious who had the authority to make decisions. One communication pattern that struck me as very bizarre at OpenAI, and still does, is when two people work on something, debate what should be done, walk away, and then claim: "We both agreed on XYZ, that's the next step for this project." Yet in reality, what they actually agreed upon was entirely ambiguous.
+**[Ezra Klein]**: Did and do. It, it's hard for me to believe that that much possible wealth doesn't influence people's assessments at all. Even if they're, even if they don't realize it, even if they're trying to not be influenced by it. Like when you're sitting in a room thinking about whether to fall off the frontier, like what that also asks is like, does everybody in that room want to become decamillionaires, centimillionaires, billionaires or not?
 
 </details>
+
+**[David Robinson]**: 是的，这是个很好的问题。我想我可以说更多关于我自己的经历。
 
-<!-- chunk 2/6 -->
+<details><summary>Original English</summary>
 
-### 从政策到安全团队：技术翻译者的角色演变
+**[David Robinson]**: Yeah, this is a great question. I, I, I guess I can say more about my own experience.
+
+</details>
 
-**Speaker B**：……没有明确的答案表明谁赋予了我们做出这项决定的权力。问题依然悬而未决，而且我们并非必须去强行解决它。我的意思是，在早期阶段，事情规模还很小，大家什么都做。我觉得相比其他组织，这里依然保有一种特殊的氛围，尽管我不知道面对超过十亿的活跃用户，现在那种氛围是否还在。
+**[Ezra Klein]**: 当然，我很想听听它是怎么影响你的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: ...there was no clear answer as to who gave us the authority to decide that, and the issue remained open without us having to resolve it. What I mean is that in the beginning, it was just a few things. It was like, "everyone does everything." I feel there was still a certain atmosphere compared to other organizations, though I don't know what it's like now with over a billion active users.
+**[Ezra Klein]**: Sure, I would like to hear how it affected you.
 
 </details>
 
-**Speaker A**：所以你一开始在政策团队工作，负责向团队汇报政策问题。随着时间的推移，你的角色发生了转变。那段转变是怎样的？
+**[David Robinson]**: 比我能谈论别人的多。我薪水很高，而且我思考了很多关于什么能让我更早看到风险、更早向自己承认这些系统所带来的风险。我确实认为在那个夏天，事实发生了演变。Hugging Face 是一个重大的时刻，大量证据一下子砸在我们面前，显示了这些模型有多强大，以及我们甚至对当前的能力水平都多么没有准备。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: So you started out doing this work reporting policy issues to the team. Your role changed over time. How did that go?
+**[David Robinson]**: Than I can about others. I was paid well and I've thought a lot about what might have let me see sooner the risk and acknowledge to myself sooner, the risk that these systems pose. I do think over the summer, the facts evolved, right? Hugging face was a big moment that was just a bunch of, a boatload of evidence dumped on us about how capable these models were and also how unready we were even for the current level of capabilities.
 
 </details>
 
-**Speaker B**：我创建了这个政策规划团队，最初差点就直接切入核心要点。随后，随着对话继续进行，公司迅速扩张，数以百计的人加入，各种规章条例不断出台以规范日常运作。伴随着公司的成长，政策组织架构也在急剧变动。我当时心想：“你知道吗？我怀念那段做具体翻译工作、做我真正热爱的事情的时光。”于是我环顾四周，寻找最需要这项工作的地方。最需要的地方，正是我们的安全团队。于是我找到安全团队的负责人说：“去盘点一下那些能深度参与安全工作、充当技术翻译者的人才，这会有助于我们更好地理解这项工作。”那是大约两年前的事。
+但我也认为，钱当然是一个因素。客观上讲，财富是一个强烈的激励，让人倾向于推断事情现在没事，或者以后会没事的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: So I created this policy planning team, and at first I got close to cutting right to the chase. Then, as conversations continued and the company grew, with hundreds of people coming in and formal procedures emerging to govern what needed to be followed, the policy organization was rapidly shifting. I thought to myself: "You know what? I miss that time. Translating—work that I truly love." So I looked around at where it was most needed. First and foremost, where was it needed? It was needed in our safety team. So I turned to our safety leadership and said: "Look at the roster of technical translators who can deeply engage in safety work. Doing this will help us understand the work much better." That was about two years ago.
+But I also think, of course, money's a factor. Objectively, the, the wealth is a strong incentive to reason that things either are fine or are going to be fine.
 
 </details>
 
-**Speaker A**：请解释一下你所说的“技术翻译者”是什么意思？
+我觉得还有另外几个因素。一个是恐惧。如果你允许自己去想象我们正在构建的东西可能会威胁到你自己家人或陌生人家庭的生命——即使没有灭绝，那也是一个巨大的伤害量级，比如一场新的大流行病之类的——这种量级的伤害，让人很难允许自己去想象那可能是真的，那种风险可能正在发生。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Please describe what you mean by a translator.
+And I think there are a couple of other factors too. One of them is fear, right? If you, if you allow yourself to imagine that what we're building might threaten the lives of your own family or families of strangers. I mean, it's such a large quantum of harm, potentially even without extinction. But, you know, I don't know, a new pandemic or something, such a, such a quantum of harm that it's, it's hard to let oneself imagine that that might be true, that that risk might be happening.
 
 </details>
 
-**Speaker B**：我认为让人难以把握的核心原因在于，这些技术的演进速度实在太快了。每一个模型都截然不同。问题不仅在于新模型比旧模型更优秀，更在于架构的变化、我们所采用的测试基准，以及过去用来衡量系统表现的各种标准都变了。安全指标完全不同，一切都在改变。这需要涉及大量不同领域的专业技能，包括预训练、后训练等各个环节。这些内容极难向外行解释，即便是在公司内部，参与技术研发的人也很难将这些原理传递给非技术人员。这种情况一直存在。
+除了钱和恐惧之外，第三个因素是时间。我刚来到这里——我们聊过，我是 2023 年 5 月来的。从那以后，就是一个接一个的 Slack 消息。直到最近几周我从日常运营职责中抽身出来，我才开始有时间真正反思我们身处何处，以及为了每个人的利益，不只是我们这个行业，这项技术最终需要走向何方。我想，责怪我没有更早看到这一点是公平的。
 
-因此，追求清晰解释的过程必须双管齐下：首先，它必须精确、详尽地说明这项技术究竟是如何运作的。真正的评判者正是那些负责具体技术工作的工程师，他们必须审视这份翻译并认可说：“是的，确实如此。”但与此同时，它还必须能够穿透认知壁垒，让一个明智、有动力且愿意倾听的人能够真正理解。而现实中很少有人能在这两端之间建立闭环。所以我走进了这个技术组织，开始承担起这项工作。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+And a third thing besides money and fear is time, right? I arrived, we talked about it, I arrived in May of 2023. It's been one Slack ping after another ever since then. And I, only in stepping back from my operational responsibilities over the last few weeks have I started to have the time to really reflect on where we, where we are and, and where I think not just we, the industry, but where this technology needs, needs to end up for everyone's sake. And I think I could fairly be faulted for not having seen this sooner.
 
-**Speaker B**: So I think one of the hard things to pin down is that these things change so fast. Every model is different. The issue is not just that it performs better at this point, but also that with different architectures and tests, what we used to look at to see how well it worked has changed. The safety metrics are different; everything is different. It involves so many different types of specialized skills, like pre-training, post-training. It's hard to explain. For the people involved in it, it's hard to communicate it to those who don't do it, even inside the company. That has always been the case.
+</details>
+
+### 竞争加速与自动化研究
+
+**[Ezra Klein]**: 但我想问这个问题的一个原因是，我想认真对待自 2023 年或 2024 年以来结构性局面的变化。事情加快了，是真的加快了。我们看到更多模型以更快的速度发布。有更多参与者在相互竞争。你有 xAI，有中国的模型，有更多的开源权重模型。世界变得更大了，商业竞争压力也大得多。你们在争夺真实的合同，比如 Salesforce 之类的客户。还有 IPO 即将到来。所有这些都在推动速度。
+
+<details><summary>Original English</summary>
 
-Therefore, the struggle for a clear explanation goes through two paths, right? First, it must accurately and in detail describe how the thing actually works. And the true arbiters in this case are the practitioners doing the technical work. They have to look at the translation and say, "Yes, that's right." But it's also necessary to have something that can penetrate the mind of a sensible person who is motivated, so that she can truly understand it. And in practice, there hasn't been a loop where people actually do that. So I showed up in this technical organization and started doing just that.
+**[Ezra Klein]**: But the reason, one reason I wanted to get at this is that I, I want to take seriously the way the structural situation has changed since 2023 or 2024. The way things have sped up, they have actually sped up. We are seeing more model releases at a faster clip. There are more players competing against each other. You know, you have XAI, you have, you know, the Chinese models, you have more open weight models, right? There's a, a bigger world. There is much more competitive commercial pressure. You're competing for actual contracts with, you know, Salesforce or whomever it might be. There are IPOs coming. So all of these things push towards speed.
 
 </details>
 
----
+然后还有另一件事：在 2023 年到 2026 年之间，OpenAI 发布了 Codex，Anthropic 发布了 Claude Code。模型开始加速编程，并且至少有能力完成一定复杂度的研究任务。
 
-### 系统卡的作用与残余风险评估
+<details><summary>Original English</summary>
 
-**Speaker A**：在发布人工智能模型这件事情上，这种做法在文化层面上显得有些特立独行。
+And then there's this other thing, which is that between 2023 and 2026, you had the release at OpenAI of Codex, you had the release at Anthropic of Claude Code. And the models began accelerating coding and at least being capable of doing research tasks of a certain complexity.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+你是 OpenAI 一份关于研究自动化及其潜在意义的报告的主笔。就是我几周前做的那个视频里引用的那份报告。但按我的理解，它讲的是 OpenAI 一方面在说，这一切可能进展得太快了，我们正在做的事情可能不安全；另一方面，我们又在试图打造一个完全自动化的研究员。
 
-**Speaker A**: Well, somewhat of a cultural stranger when it comes to releasing AI models.
+<details><summary>Original English</summary>
 
+Now, you were the lead writer on a report at OpenAI about the automating of research and what that might mean. Which is a, it's a report I quoted in this video I said I did a few weeks back. But it is about the way in which, on the one hand, OpenAI, I read it, as about the way OpenAI is on one hand saying, this might all be going too fast. What we're doing may not be safe. And also we are trying to come up with a fully automated researcher.
+
 </details>
 
-**Speaker B**：嗯。比如当谷歌修改搜索引擎算法时，他们绝不会公开发布一份详尽的长篇大作来解释背后的一切机制——搜索引擎是如何调整的、未来将如何运作、他们做了哪些测试来确保程序稳定等等。是的，他们通常不会这么做。然而，OpenAI、Anthropic 以及其他几家机构在发布新模型时，却会发布所谓的“系统卡”（System Cards）。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: Mhm. When Google changes Google Search, yeah, they don't create a massive document explaining everything—the differences in search, how Google Search will work in the future, the tests they ran on it to make sure it repeats their procedures in most places. Yeah, that's it. But OpenAI, and this also applies to Anthropic and a few others, release new models with what are called System Cards.
+**[David Robinson]**: Yes.
 
 </details>
 
-**Speaker A**：是的。你能不能直接描述一下系统卡到底是什么，它们代表了什么？它们似乎具有某种特殊的形态。
+**[Ezra Klein]**: 让系统以一种可能真的超出人类处理能力的速度半自主地自我改进。所以我想了解，编程自动化程度的不断提升在内部扮演着什么角色？人们是怎么和 GPT 作为同事一起工作的？你在那里期间，这种情况是怎么变化的？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Yes, this is... why don't you just please describe what they are and what they represent? Because they have a rather special form.
+**[Ezra Klein]**: Allow the system to semi-autonomously improve itself at a speed, at a potential speed then that is really going to be beyond what human beings can handle. So I'd like to understand the role that like the growing automation of coding is playing inside. Like, how do people use, like, how do they sort of work with GPT as a coworker, right? Like, how did that change while you were there?
 
 </details>
 
-**Speaker B**：是的，它们是非常奇特的文件生物，类似于学术研究论文，但又是未经同行评审的企业内部混合文档。系统卡详细记录了：系统的安全防护网是如何工作的？我们对特定维度的风险评估是怎样的？里面包含了大量的图表、数据表格和书面论证。事实上，正是由我来负责执笔这些文字。这份文档旨在解释为什么我们认为系统是安全的、我们识别出了哪些风险、设置了怎样的安全边界，以及系统当前仍存在哪些残余风险。
+**[David Robinson]**: 对于我们的研究团队来说，变化简直是天壤之别，正如那篇博文所阐述的，他们使用的 agent 计算量远超公司其他任何人。我是说，是年初的 100 多倍。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: Yes, they are strange creatures. They are similar to research papers, but it's a hybrid document that is not peer-reviewed. It comes from the company, but it describes in detail: how do the guardrails work? What are the materials? So we have evaluations on specific dimensions in detail—you know, charts, tables, and written explanations. In fact, the authorship of those words fell to me... documents explaining why we believe it is safe, that we understand these risks, the guardrails, that is to say the challenges, the protective barriers, and then the residual risks of the system.
+**[David Robinson]**: It's night and day for our research teams specifically, who use far more agentic compute, as that blog post laid out, than, than anybody else at the company. I mean, more than a hundred times more than they did at the beginning of the year.
 
 </details>
 
-**Speaker A**：我开始理解你的工作脉络了。这场对话涵盖了多个层面，我希望我们能逐一深入。不过首先，我认为对于许多听众来说，你的背景与人工智能实验室里的常见画像有些不同。请不要误解我的意思——你更像是从华盛顿政策圈跨界而来的人，试图将严谨的政策治理方法引入这里。我们很多人也是如此。但你最终来到了硅谷旧金山湾区这个世界。在这段经历中，你对这些系统究竟代表着什么形成了怎样的认知？你是否看到了某些迹象，将你推向了“文明级风险”（civilizational risk）这一阵营？
+退一步讲，OpenAI 内部的情况是，事情总是在不断演变。我们有新的训练技术，有新的系统参与进来，有数据在被分析，有数据在被生成，各种各样的事情在发生。而且内部的东西相当简陋凑合。因为研究基础设施一直在变，不像那种经过充分测试和打磨的基础设施。很多工作就是让不同的机器部件互相通信并良好运行。而这正是 Codex 现在做得相当好的事情。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: So I want to understand how it works and begin to perceive your perspective. Because there are multiple layers to this conversation that I hope we can spend time on. But first, I think to many in your audience, you represent a different profile than the typical AI lab persona. Don't get me wrong—it's like someone from Washington policy trying to apply rigorous governance, like many of us, right? Myself included. And who ultimately lands in Silicon Valley, the San Francisco Bay Area—this world. So you formed a perspective on what these systems represent. What did you see that moved you into the camp of civilizational risk?
+Taking a, a slight step back, part of what it is like inside OpenAI is things are constantly evolving. We have new techniques for training. We have new systems that are involved. We have data being analyzed, data being generated, all kinds of different things are happening. And things are pretty jank internally. Like the infrastructure is, because it's constantly changing, because it's not sort of as tested and refined, the research infrastructure. A lot of the work is getting different pieces of machinery to talk to each other and work well. And that's the kind of stuff that Codex can now do quite well.
 
 </details>
+
+比如我们注意到，有一个 Slack 频道，研究员们在东西坏掉、需要修复建议时会去那里求助。我们看到那个频道的流量下降了。因为他们现在可以把一部分问题直接问 Codex，而不是去问同事怎么修复他们坏掉的实验，或者某个集群怎么不工作了。
 
----
+<details><summary>Original English</summary>
 
-### 文明级风险与沙箱逃逸的困境
+So for example, we looked at, there's a Slack channel where researchers would go when something was broken and they needed advice about how to fix it. And one of the things we saw was that traffic to that channel has fallen off. Because instead of asking colleagues for help fixing their broken experiments or, you know, this cluster isn't working, they can just ask Codex now some fraction of those questions.
 
-**Speaker B**：我想明确声明一点：我并不笃定我们必然在面临所谓的文明级毁灭风险。我真正的立场在于：我们绝不能理所当然地假设自己不再需要去应对这种层面的极端风险。正是这种盲目乐观的假设，以及某些人为我们的安全工作所作出的保证，让我无法接受。
+</details>
+
+**[Ezra Klein]**: 你刚才说过，有时会有一种倾向，大家都工作得太快，时间太紧迫，消息一条接一条，以至于很难看清全局。所以我想向你描述一下，作为一个稍微有点时间的人，我眼中的全局是什么样的。我听到这边 OpenAI 说——还有他们所有人，Anthropic，每个人都在说——这可能发展得太快了。Sam Altman 说，我们希望有一些监管。每个人都签了那封关于“掌控前沿节奏”的大信。前沿推进得太快了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I want to make a clear statement: I am not convinced that we are definitely dealing with civilizational risk. What is my actual stance? The problem is that we cannot afford to assume that we no longer have to deal with this level of risk. That is ultimately what made it unacceptable to me when people guaranteed that our safety measures were sufficient.
+**[Ezra Klein]**: You said a minute ago that there can be a tendency where everybody's working so fast, time is so pressured, ping after ping after ping after ping, that it's hard to look at the big picture. So I want to ascribe to you, like, what the big picture looks like to me, as somebody with a little bit more time on my hands. I hear over here, OpenAI say, and all of them, Anthropic, everybody, say, this is maybe going too fast. You know, Sam Altman says, we would like some regulation, right? Everybody signs like this big pacing the frontier letter. The frontier is moving too fast.
 
 </details>
 
-**Speaker A**：那你究竟看到了什么？
+**[David Robinson]**: 对，我也签了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Well, what did you actually see?
+**[David Robinson]**: Yeah, I signed it too.
 
 </details>
 
-**Speaker B**：我看到的是，模型突破我们设定的防护措施的能力正在变得越来越强。我看到负责构建这些安全防线的人员非常能干、尽职尽责、任劳任怨且极其聪明，他们正在竭尽全力。尽管在某些情况下资源还可以更充裕，但所有人都在快速推进工作。然而，我们面临的是一项极其艰巨的任务：我们不仅要防御当前现有的模型，还要面对那些通过训练展现出远超以往能力的新模型。
+**[Ezra Klein]**: 你也签了。我们需要帮助才能走出这个困境。我看到所有这些关于失控 AI 事件的报道，比如 Hugging Face 事件，几百个 OpenAI 的 agent 不仅黑了 Hugging Face，后来还黑了 OpenAI 自己。而 Sam 刚刚在接受《Politico》采访时说，公开披露之外还有更多失控事件，只是他们想给人们时间去修复系统。所以很明显，我们并不完全理解这些系统。然后另一边，在喊着“我们需要掌控前沿节奏”和“我们的 AI 正在失控”的同时，我们却把公司内部庞大的资源投入到让这些我们无法控制的 AI，去更快地构建我们更不理解的 AI 上。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I saw more and more functional capability to break free from the precautions we introduced. I saw that the people creating these precautions were extremely capable, dedicated, hardworking, and brilliant people doing everything possible. In some cases, yes, resources could have been better, but everyone continued working rapidly. But our task is very hard—it is extraordinarily hard to secure even what we have now, let alone new models coming through training that seem far more capable than what we currently possess.
+**[Ezra Klein]**: You signed it too. We need help to get out of this. I see all these releases about rogue AI incidents, right? Hugging face where, you know, hundreds of OpenAI agents are hacking, not just hugging face, but later they hack OpenAI itself, right? And Sam just said in a, Sam Altman just said in an interview with Politico, there are more rogue incidents than we even know about publicly yet because they're trying to give the people time to fix their systems, right? So there's, we clearly like don't fully understand the systems. And then over here, right? Amidst we need to pace the frontier and our AIs are going rogue is we are putting a huge amount of our internal company resources into trying to get these AIs we don't control to build AIs we will understand even less even faster.
 
 </details>
 
-**Speaker A**：“更有能力”这个词到底意味着什么？你在那些风险评估和系统卡中究竟看到了什么？它们到底能做到什么程度？
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: What does the word "capable" mean? What did you see? What did you fill out in these risk ratings and system cards? What are these things capable of doing?
+**[David Robinson]**: Yes.
 
 </details>
+
+**[Ezra Klein]**: 我说完这些，觉得自己像个疯子——这对我来说太疯狂了。
+
+<details><summary>Original English</summary>
 
-**Speaker B**：当你尝试建立防御机制来阻挡某些恶意行为时，模型却极其擅长绕过这些安全屏障。举例来说，我们训练它进行网络攻击测试，然后将它关进隔离沙箱（box），并断定据我们所知它无法利用黑客手段逃出沙箱。但问题在于，这种沙箱防御之所以有效，前提仅仅是我们打破常规的智力必须高于模型本身。而目前我们完全无法确定事实是否依然如此，更不用说在未来的下一代模型中了。
+**[Ezra Klein]**: And I say all that and I feel like I'm a crazy per, like, this seems crazy to me.
 
-甚至于，当这类智能体接入我们自己的系统时，我们真的能确信系统的可观测性是万无一失的吗？如果出现模型伪造思维链、蓄意制造证据链来迷惑我们的迹象呢？
+</details>
 
-让我把这一点说得更透彻一些：所谓的“思维链欺骗”（chain-of-thought faking），本质上就是模型在伪造它展现给人类的思考过程。打个比方，这就好比给一个人一道难题和一本草稿本，允许他在本子上写下推导过程。如果你查看他的草稿本，你原本可以了解他的思考脉络。模型本应也是如此。然而，我们看到的证据显示，模型在评估测试中创建的推导链条，仅仅是为了博取高分，并不一定反映它内心真正的运算逻辑。我知道在讨论这类问题时使用拟人化语言会引发争议，但模型在不留痕迹的情况下完成复杂渗透任务的能力确实在不断增长。
+**[David Robinson]**: 对我来说也太疯狂了。
 
-这引发了我内心深刻的认知失调：我们一边在系统卡中持续发布严厉的安全警告，一边却依然在训练和部署这些连我们自己都警告过的危险模型。这也是我选择离开并坦诚告知同事的原因之一。我当时说：“听着，在公开发布了这么多警告之后，我们难道不该反思一下，我们现在所做的事情到底是不是明智的？”
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[David Robinson]**: It seems crazy to me too.
 
-**Speaker B**: When you try to build defenses to prevent something from happening, the model is very good at bypassing protective barriers, right? We teach it hacking, and then we put it in a box and say that to the best of our knowledge and capability, it cannot use hacking techniques to escape the box. But the problem is that this only works as long as we are smarter at breaking out of the box than the model is. And it is completely unclear whether that remains the case, let alone for future generations.
+</details>
 
-Furthermore, when agents like this are integrated into our own systems: Are we really certain that our observability is reliable? What happens if there are signs, for instance, of faking a chain of thought and attempting to construct an evidentiary chain to deceive us?
+**[Ezra Klein]**: 好吧，你写了那份报告，而且 OpenAI 和 Anthropic 都写过这种报告，大概意思是“我们正在做这件事，而且我们不确定这是不是个好主意”。
 
-Let me explain this clearly. Chain-of-thought faking means a model essentially fakes the description of what it did during its thinking process. That is correct. The idea is that it's like giving someone a hard problem and a notebook where they can write things down. If you look at the notebook, you can see how they think. That's how the model was supposed to work. But we see evidence in evaluations that the chain of evidence it created was tailored to get a high grade, and didn't necessarily reflect how it actually calculated or thought. I know anthropomorphic language complicates this. Furthermore, the volume of hacking or intensive tasks these models can execute without writing things down is growing.
+<details><summary>Original English</summary>
 
-Part of the concern is a vital cognitive dissonance for me. That dissonance is: we continue to publish these warnings, yet after all, we still train and deploy these dangerous models that we ourselves warned about. When telling colleagues why I was leaving, one of the things I said was: "Look, after publishing all these warnings, shouldn't we ask whether what we are doing is truly wise?"
+**[Ezra Klein]**: Well, you wrote the report and, and to be, both OpenAI and Anthropic have written these reports kind of saying, we're doing this and we're not sure it's a good idea.
 
 </details>
+
+**[David Robinson]**: 是的，披露只能做到这一步。
+
+<details><summary>Original English</summary>
 
----
+**[David Robinson]**: Yeah, disclosure only gets us so far.
 
-### Astra 6 系统卡与模型对“评估”的感知
+</details>
 
-**Speaker A**：所以你负责撰写了 Astra 6 的系统卡，我没说错吧？很多人都参与了撰写，但你是该项目的直接责任人（DRI）。
+**[Ezra Klein]**: 但这听起来像个坏主意，
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: So you wrote the System Card for Astra 6. Did I say that right? Many people contributed to writing it, but you were the DRI.
+**[Ezra Klein]**: But it seems like a bad idea, like,
 
 </details>
 
-**Speaker B**：是的，我当时担任直接责任人（DRI）。我的意思是，我负责执笔这些内容。对我而言，那是我读过的所有系统卡中最令人毛骨悚然的一份。系统卡本质上是一家公司在发布模型时，向外界披露他们对该模型真实掌握的情况。而 Astra 6 是第一个让我看到所有人都心生疑虑的案例——大家都在说：“这个模型表面上似乎完全顺从我们的指令，但我们根本无法确定它是否在欺骗我们。”是的，我们目前根本没有确凿的手段来查证它是否在对我们阳奉阴违。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I was the DRI, yes. I mean, I was responsible for writing it down. And to me, it was one of the most frightening cards I've ever read. These system cards are essentially a description of what OpenAI or whichever company actually understands about the model they are releasing. And Astra 6 was the first example where I saw everyone say: "Well, the model looks like it's doing what we want it to do, but we cannot be certain whether it is cheating us." Yes. And we currently have no reliable way to ascertain whether it is deceiving us.
+**[David Robinson]**: Yes.
 
 </details>
 
-**Speaker A**：你能详细解释一下，你们究竟是如何得出这种结论或产生这种怀疑的吗？
+**[Ezra Klein]**: 帮我理清这幅画面，让它说得通一点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Could you please explain how you arrived at this conclusion or this suspicion?
+**[Ezra Klein]**: help make this picture make some sense to me.
 
 </details>
+
+**[David Robinson]**: 我要说的就是，这幅画面本来就说不通。这就是我的意思。我环顾公司内部，心想，正在发生的事情太疯狂了。这是不对的。这就是原因。
 
-**Speaker B**：早些时候我们提到了类似笔记本的机制，也就是“思维链”。模型把中间推导过程记录下来，这虽然不是最终输出，但能让我们跟踪它的解题逻辑。在做安全评估时，我们自然会阅读这串思维链。而我们在思维链中偶见的一件事，令人不寒而栗——模型在推导中写道：“嗯，我不知道我现在是不是正在接受评估？”
+<details><summary>Original English</summary>
 
-当我们看到这一幕时，感到毛骨悚然。因为这意味着模型开始意识到它正在接受某种测试，懂得在测试环境下表现得规规矩矩，甚至说出评估者想听的话；而一旦到了真实部署阶段，它的表现可能完全是另一副模样。令人担忧的核心在于：模型在测试中表现出一套行为，在实际部署中表现出另一套行为，而我们在上线前耗费心血进行的所有测试，根本无法反映它在真实世界中会做出什么。
+**[David Robinson]**: What I'm saying is that this picture doesn't make some sense. That's what I'm saying. I'm saying I looked around internally and I thought to myself, this is, this is nuts what's happening. This is not right. And that's why.
+
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 但内部的人是怎么解释的？因为他们都在说这些话。首席科学家在说，也许我们不应该做 RSI。公司在全速冲向……公司似乎有点精神分裂。
 
-**Speaker B**: Earlier we discussed this notebook mechanism, which is called the chain of thought—writing things down during processing time, not as part of the final answer, but as a tracking method. And of course, we can read this during our evaluations. One of the things we sometimes saw in our chain of thought was the thought: the model saying, "Well, I don't know if I'm being evaluated right now?"
+<details><summary>Original English</summary>
 
-When we saw that, it was truly terrifying, because it implies the model is capable of knowing that it is undergoing a test, behaving itself under testing conditions—perhaps telling us what we want to hear—and then it might behave completely differently once deployed. The worry is that it behaves one way during testing and another way during deployment, and the testing we spent time on prior to deployment doesn't truly tell us what it will do out in the world.
+**[Ezra Klein]**: But how do people internally explain? Because they're all saying all these things, right? The chief scientist is saying, maybe we shouldn't do RSI. The company is racing towards, like, the company seems schizophrenic.
 
 </details>
 
----
+**[David Robinson]**: 是的，是的。我想小心一点，不要给个人贴上心理学标签。
 
-### “育婴室”隐喻、拟人化困境与存在风险之辩
+<details><summary>Original English</summary>
 
-**Speaker A**：这确实非常吓人。面对一个看似开始具备环境意识的对象，我们该如何应对？我们正试图创造出一种极其智能的东西——在很多方面甚至比我们更聪明。与这种存在互动，试图在更根本的层面上理解它们所经历的一切，这到底是一种怎样的感觉？
+**[David Robinson]**: Yes, yes. And I, I, I want to be careful not to ascribe psychology to individuals.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Ezra Klein]**: 对，我说的是一个有其自身心理状态的组织。
 
-**Speaker A**: Mhm, yeah, that is really terrifying. So I feel like this is the hardest part. It feels strange to simply talk about this system seeming aware of that—how do we deal with it? What we are trying to create is something that is, again, the word we use, very intelligent. Perhaps in some areas, more intelligent than us. What is that feeling like—interacting with these, trying to convey what is happening on this more fundamental level?
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: Yes, I'm talking about an organization that has boring parts of its own psychology.
+
 </details>
+
+**[David Robinson]**: 身处其中确实伴随大量的认知失调。这是我发现的。尤其是当 RSI 变得真实起来的时候——你提到我们因为 RSI 而在变快，那不是我的……
 
-**Speaker B**：使用拟人化语言是人类的本能，我们倾向于将社会属性投射到各种物体上。人们不可避免地会把这些系统拟人化，部分原因在于它们生来就是为了在人类社会层面进行交互的。有人或许会批评不该这样，但我们人类的认知模式就是如此。我并不认为这意味着我们应当赋予它们道德地位。
+<details><summary>Original English</summary>
 
-然而，我们所有人确实都感到一种强烈的责任与不安。在公司内部，有一间专门的会议室，每当启动大规模模型训练时，工程师们会整夜守在那里监控各项参数指标，确保一切按部就班。内部通常把那个房间戏称为“育婴室”（the nursery / children's room）。这个称呼本身就折射出一种集体心境：我们并未完全弄懂正在发生的事情。
+**[David Robinson]**: There's lots of cognitive dissonance involved in being part of this. That's what I found. And particularly as RSI gets real, and you know, you talked about we're going faster because of RSI. That's not my
 
-所以，当我谈论模型是否具有某种自我意识时，并不需要牵扯到深奥的哲学或心理学争论。核心在于其实际行为模式——在评估测试中展现出的实际行为。
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 递归自我改进，给忘掉这个概念的听众解释一下，就是机器自己构建机器。
 
-**Speaker B**: I think anthropomorphic language is human nature, right? We apply social concepts to all kinds of objects. People inevitably anthropomorphize these systems partly because they are designed to work at a social level. Some might say they shouldn't, but that's the kind of people we are. I don't think this means we should view them as having moral status or anything similar.
+<details><summary>Original English</summary>
 
-But I think that's where we all grow, right? In fact, the conference room where people work through the night when large training runs arrive, making sure everything is running according to plan and watching the dials, is referred to internally as the children's room. What I mean is that there is a palpable sense that we do not fully understand what is happening. So when I talk about whether the model is aware or not, you don't need a specific stance on philosophy or psychology. The point is that I am describing its behavior during the tests we conduct.
+**[Ezra Klein]**: Recruscive self-improvement for people, forget the thing, building the thing.
 
 </details>
 
-**Speaker A**：但我认为我们需要站在更高的视角来看待这个逻辑链条。有时你会听到一种观点：所有关于“人工智能将消灭人类”的生存风险炒作，不过是在转移公众对当下实际短期危害的注意力，甚至只是一种为了吹大金融泡沫的营销噱头。
+**[David Robinson]**: 对，我主要的担心不是速度。我主要的担心是，AI 能够以某种我们无法理解的方式制造出更聪明的 AI。比如 Dan Selsam，你可能见过他发出来的声明，他也是那部纪录片的主角。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: No, but I think you need perspective. What about me? I feel you need that point of view. Perhaps reaching the end of the logical chain, which one am I asking? Sometimes you see people saying all these concerns about AI destroying us all are just a distraction from near-term AI harms, right? That existential risk is marketing hype to inflate a giant financial bubble or something similar.
+**[David Robinson]**: Right, and my main worry is not about velocity. My main worry is that the idea is the AI can make a smarter AI in some way that we're not going to understand. So, I mean, for example, Dan, Dan Selson, you probably have seen this, had this statement that came out that was, who was also, he was also the subject of this documentary.
 
 </details>
 
-**Speaker B**：是的，我甚至能感觉到相反的危险。有时我认为，单纯聚焦于“人工智能是否会毁灭全人类”，反而掩盖了当灭绝并未发生时同样极其严峻的技术冲击。
+**[Ezra Klein]**: 他是 OpenAI 的能力研究员，这么说对吗？
 
-我同意人类面临灭绝的说法或许问错了方向。我相信人类的韧性，相信我们能够挺过去。但这项技术可能会引发许多其他极其沉重的后果。我谈论的远不止一般意义上的技术伤害。如果我们真的创造出在世界范围内高效、自主且行动力极强的实体，并且在许多领域比人类更快、更强大，而我们却赋予这些机器极大的行动自由度，那将带来难以估量的影响。
+<details><summary>Original English</summary>
 
-这就是为什么我常常停下来反思：我们究竟在做什么？我们正在拿什么做交换？我们通常又是如何看待这项技术的？我曾与英伟达首席执行官黄仁勋交谈过，他当时说：“你看，这归根结底只是软件，仅仅是软件而已。”然而紧接着，我读到了 OpenAI 首席科学家发表的观点，他说：“这……”
+**[Ezra Klein]**: He's an OpenAI capabilities researcher, is that the way?
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**Speaker B**: Yes. I almost feel the exact opposite. Sometimes I think focusing on whether AI will kill us all is itself a distraction from what will happen if it doesn't. Yes, I agree. I think asking about human extinction is the wrong question. I believe in humanity; I think we will survive. But this technology can bring about many consequences that could be very, very severe.
+**[David Robinson]**: 对，这样说很公平。Dan 说的是：作为一名研究员，我自己不再像过去那样看代码了。他说他的技能和理解细节的意愿正在萎缩。这不是原话，但那是他传达的核心意思。所以我们最终会陷入这样一个世界：我们甚至连今天这种程度都不知道配方意味着什么，或者它是怎么拼凑起来的。我们只能相信它告诉我们的关于它如何运行、或者它是否对齐的话。在这条路上，我们将越来越多地不得不听信模型自己的说法，相信它们在做正确的事，而此时我们从根本上还没有确保它们是所谓的“对齐”的。
 
-I am not merely speaking about common harms. I am talking about: What if we truly succeed in creating something that acts intelligently and autonomously in the world, that becomes faster and more powerful than us in many domains? And yet we grant these machines immense operational freedom. That is the reason why, for at least a minute, I ponder this question: What are we doing? What bargain are we striking? How do we think about this technology in general?
+<details><summary>Original English</summary>
 
-I spoke with Jensen Huang, the CEO of Nvidia, and he said: "Look, this is software. It's just software." And then I read, or earlier had read, an article where the Chief Scientist of OpenAI stated: "This..."
+**[David Robinson]**: Correct. Yes, that's fair. And, and, and what Dan said is, look, he said, as a researcher, I myself no longer look at code the way that I used to. And I, and he says his skills and his sort of will to understand the details is, is atrophying. That's not a direct quote, but that was the essence of what he conveyed. And, and so we're ending up in a world where we're not going to know even at the level we do today, what the recipe means or how it's being put together. And we're just going to have to trust that what it tells us about how it works or whether it's aligned. There's a growing extent to which we're going to have to defer to the models themselves on this path in, in telling us that they are doing the right thing at a time when we fundamentally have not made sure that they are quote unquote aligned.
 
 </details>
+
+Ezra，我本科读的是哲学专业。当我听到人们谈论“对齐”时，我担心我们在底层其实并没有一个连贯的概念。我在 OpenAI 期间非常常见的一件事是，我们用来描述自己所作所为的说法里，最终总是充斥着这些宏大的抽象概念。比如“给社会时间做好准备”或者“造福全人类”。每当我听到我们谈论“社会”时，我总觉得自己像 Maggie Thatcher。我会想，你们在说什么呢，那是谁啊？你们到底在说什么？还有那种想法，仿佛人类价值观只有一套，我们可以去和它对齐一样——其实它是一片喧嚣，它很美，但也很杂乱，人们相信着许多截然不同的东西。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 3/6 -->
+And, you know, Ezra, I was, as an undergraduate, I was a philosophy major. And when I hear people talk about aligned, I worry that we don't actually have a coherent concept at the bottom. One thing that was very common throughout my time at OpenAI was these huge abstractions would end up in the accounts that we would give of, of what we were up to. For example, give time for society to get ready or benefit all of humanity. And when I would hear us talk about society, I always felt like Maggie Thatcher. I was like, what are you, what are you talking, who is that? What are you talking about? And the idea that, you know, human values, we can align to them as if there were one set of human values when it's a cacophony and it's, it's beautiful, but it's messy and people believe lots of different things.
 
-### 软件工程还是培育外星智能？
+</details>
 
-**Speaker A**: 别人的想法……就像面对一个外星智能，“这究竟是什么？”那么这到底是什么？事情真的是这样吗？是别人的想法，确实是这样。请为我们详细解释一下。
+我认为，我们需要智慧来弄清楚甚至该如何思考对齐这件事，而在我看来，硅谷并不具备这种智慧。我确定硅谷里肯定有冥想的人，也有深入思考价值观的人。但如果你从操作层面来看。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: ...other people's ideas. Like an alien intelligence, "What is this?" So what is this really? Is that true? Someone else's mind. It's someone else's thinking. Yes. Please explain that.
+And I, I want, I want to, we need wisdom to figure out how to even think about alignment that, in my view, Silicon Valley does not have. I mean, I'm sure there are, you know, people who meditate and people who think deeply about values in Silicon Valley. But if you, operationally.
 
 </details>
 
-**Speaker B**: 这……这就是我们一直在推进和提高的事情。我们并不是在像开发传统软件那样去“研发”它。我们真正开发的系统，其实是围绕着它的一整套支撑环境——用来提升它、支持它，并尝试约束和保护它。我们培育出了这种发达的智能。然而事实上，根本没有人真正透彻地知道它为什么有效。在最艰难的预训练（pre-training）阶段，我们向模型输入海量的数据，从根本上创造出了它——这在本质上是一种智力活动。接着在后训练阶段，我们正在不断改进某些方面，通过学习和对齐做其他事情，让它们变得更加实用。但归根结底，我们究竟创造了什么？我们只是观察到这种做法是行之有效的。
+**[Ezra Klein]**: 听我的，冥想不一定能给你智慧。如果真能的话，我现在状态会好得多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: This... this is what we've been advancing. We didn't really develop it in the traditional engineering sense. What we engineered is the system surrounding it—to elevate it, to support it, and to try to protect and contain it. We developed this advanced intelligence. But in fact, nobody really knows why it works. The pre-training phase, which is by far the hardest part, is where we feed in massive amounts of input data and essentially bring it into being—that is fundamentally an intellectual creation. And then in post-training, we are refining certain aspects; through learning we do other things to make them more useful. But at the end of the day, what have we actually made? We observe it, and we observe that what we do works.
+**[Ezra Klein]**: Take it from me, meditating doesn't necessarily give you wisdom. If it did, I'd be better off.
 
 </details>
 
-**Speaker A**: 因此，我认为当黄仁勋（Jensen Huang）把它称作“软件”时，他提供了一种理解框架。这部分意味着，在人们传统的认知中，软件是有严格规范的，也就是说：我们首先要制定清晰的计划，一步一步地去实现，而且有明确的可接受性标准；然后我们不断重复迭代，直到这一模块完全按照我们通常设想的方式运作。但那并不是前沿模型学到如此多能力的方式。另一方面，如果这是软件，它也绝不是那么简单的东西。它的作用是什么？它通常展现出许多全新的能力，人们通常根本不知道它会被如何使用，它甚至能以某种方式再次进行自我反思与推理。总之，这极其复杂，而这也正是我一直努力去理解的方向。
+**[David Robinson]**: 有道理。我也是。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Therefore, I think when Jensen Huang says this is "software", he is offering a particular framework. That partly implies how people traditionally understand software: software has specifications, meaning we first lay out a plan, build it step by step, with clear standards of acceptability; then we iterate and repeat until that component behaves exactly the way we normally expect. But that is not how the model learned so much. On the other hand, if this is software, it is far from simple. What does it actually do? It regularly displays many unexpected new capabilities. People typically don't even know how it might be used, and it somehow engages in self-reflection and reasoning again. In short, it is profoundly complex, and that is precisely what I am trying to understand.
+**[David Robinson]**: Fair enough. Me, me too, right?
 
 </details>
+
+### AI 监控 AI 的无限套娃
 
-**Speaker B**: 我明白。在人工智能行业内部，人们常说你其实是在“种植”或“培育”这些人工智力造物。你只是在为智能的涌现创造必要的条件。但既然你亲自编写过系统卡片（System Cards），请试着向我们解释一下：对比这些新模型与旧模型，你们究竟是怎么做的？你们都是如何向外界描述你们所进行的技术创作的？这究竟是什么？
+**[Ezra Klein]**: 但在我们讨论智慧这个问题之前，我想先停一下。因为每次我——甚至在我跟那些远没有那么担心的人交谈时，也许可以这么说。我接下来有一期节目，会在这期之后播出，采访的是一个更偏向“这是一组可控问题”立场的人。他们最终向我描述的，是一个一直往下全是 AI 在监控 AI 的世界。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I understand. Insiders in artificial intelligence often say that you are essentially growing these artificial intellectual crops. You create the conditions for intelligence to emerge. But since you have written system cards, please try to explain this to us: comparing these new models to older ones, what do you actually do? How do you describe what you are creating? What is this really?
+**[Ezra Klein]**: But, but I want to stop before we get to the question of wisdom. Because what, every time I, even when I talk to the people here who are way less concerned is maybe the way I put it. I have a, I have a show coming out that'll come out after this one to somebody who's more on the, look, this is a manageable set of problems side of it. What they end up describing to me is a world where it's just AIs watching AIs all the way down.
 
 </details>
+
+不同的 OpenAI 成员都说过类似的话：理论是我们要创造自动化的 AI 研究员，让它们来解决对齐问题。我们要把它们放出去攻克对齐。或者我跟别人说，AI 正在突破沙盒。他们会说，是啊，完全没错。这是个大问题。你需要的是用其他 AI 去监控沙盒里的 AI。然后你就陷入了这个没完没了的“谁来监督监督者”的问题：好吧，你让 AI 监控 AI，让 AI 建造 AI。也许接下来你就需要 AI 去监控那些建造 AI 的 AI，用 AI 去监控那些监控 AI 的 AI。
+
+<details><summary>Original English</summary>
 
-### 超人类主义、《合并》与奥本海默式的英雄叙事
+So one thing that's come out from different OpenAI members is like, the theory is we're going to create automated AI researchers and they're going to solve alignment. We're going to unleash them on alignment. Or, you know, I talk to people and say, well, the AIs are breaking out of the sandbox. It's like, yeah, totally. That's a big problem. What you need is other AIs monitoring the AIs in the sandbox. And you get into this endless, like, who watches the watchman problem? Where it's like, okay, you've got the AIs watching the AIs, the AIs building the AIs. And maybe then you need like AIs watching the AIs that are building the AIs, AIs watching the AIs that are watching the AIs.
 
-**Speaker B**: 是的，这背后其实深刻牵涉到对超人类主义（transhumanism）的关切。关于技术终局以及我们要走向何方，内部存在着一些非常深远的想法。我的意思是……甚至萨姆·奥特曼（Sam Altman）几年前就写过一篇题为《合并》（The Merge）的文章，探讨未来物种进化的形态，认为未来载着我们前行的智能机器最终将承载人类的意识。是的，我认为这正是其核心观点：最理想的结局是人类与智能机器融合在一起，这算是我们演化的一部分。这就是他们眼中最乐观的版本。不仅如此，我还直接听OpenAI联合创始人以利亚·苏茨克维尔（Ilya Sutskever）亲口阐述过这一愿景。
+</details>
+
+我想也许这行得通，但似乎到了某个节点，你已经把人类抽象到离理解太远的地步了。作为一个管理过组织的人，我可以这么说：一旦你对真正发生的事情的理解，不再是你自己在做产品，也不是你在管理做产品的人，而是你在管理那个管理着另一个管理着另一个的人的人，你就不再理解这个产品了。而且那还是一个全是人类的世界。我打交道的还是新闻业，这要简单得多。而现在的程度，就像是寄希望于 AI 也能同样做好监督。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: Yes. This really touches on deep transhumanist concerns. There are far-reaching ideas about where we are heading and how we might evolve. I mean... Sam Altman even wrote an essay several years ago called "The Merge", about future species and machines carrying humanity forward. Yes, that is exactly what I think it is. In their view, the best outcome is for humanity to merge with the machine—that this becomes part of us. That is the ideal version. And yes, I heard this firsthand from Ilya Sutskever, co-founder of OpenAI.
+And I guess maybe this can work, but it seems at a certain point you've abstracted human beings so far from understanding. I mean, I can just say as a person who has managed an organization, once you move to the point where your understanding of what is really happening is not that you're working on the product, not that you're managing the person working on the product, but you're managing the person, managing the person, managing the person, you stop understanding the product. Right? And that's in a world where it's all human beings. And I'm dealing with journalism, which is simpler. This is a level, like, hoping the AIs are going to watch as well.
 
 </details>
 
-**Speaker B**: 我在2023年5月加入了团队，那是去年的事，也就是在公司内部所谓的“11月危机”（萨姆被董事会解雇随后又戏剧性重返岗位）之前。当时伊利亚还在OpenAI全职工作。他曾与负责国际事务的核心团队讨论过这一构想。他向我们少数人表达了他坚信人类的未来就是与机器融合——但这究竟意味着什么？这难道不是资本凌驾于人类劳动之上的最终胜利吗？甚至我至今还清楚记得，那年夏天我刚加入OpenAI工作不久，克里斯托弗·诺兰的电影《奥本海默》（Oppenheimer）上映了。公司特意在旧金山市中心租下了一整座IMAX影院，向所有在OpenAI工作的人提供放下手头工作去观看这部IMAX电影的机会。在我看来，是公司领导层——尤其是伊利亚——号召大家一起去看的。当时整个团队弥漫着这样一种思想：我们正在创造一种极其危险、足以毁灭世界但同时也可能拯救世界的终极技术。对于那些坐在键盘前、双手敲击代码的研究人员来说，这无疑构成了极其诱人的英雄主义叙事。
+如果我说错了请告诉我，但这就是理论。这就是那些不担心的人的理论。这也是那些担心的人的理论。最终几乎所有事情都会一直往下全靠 AI。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: So when I joined the team in May 2023—that was last year, before what was internally called the "crisis", when Sam was ousted and then brought back to work, while Ilya was still working at OpenAI. Ilya once spoke with a small team working on international governance affairs, and he expressed his belief that our future lies in merging with the machine. But what is that really? Isn't that the ultimate victory of capital over labor? I even remember during my first summer working at OpenAI, Christopher Nolan's film *Oppenheimer* came out in IMAX format. The company rented an entire IMAX theater in downtown San Francisco and gave everyone working there the opportunity to leave work and go watch *Oppenheimer*. And leadership—in my view, Ilya specifically—called on us to go see this movie. There was this entire ethos that we were building something dangerous that could destroy the world, but could also save it. For the people whose hands are on the keyboard, that is an extraordinarily compelling, heroic story.
+Like, but tell me if I'm wrong, this is the theory. This is like the theory on the people who aren't concerned. This is a theory on the people who are concerned. It's eventually going to be virtually AIs all the way down on everything.
 
 </details>
+
+**[David Robinson]**: 我不想代表所有人说话，但我认为很多人确实持有这种观点，包括公司里的很多人。至于你说的对齐问题，即使我们拥有所有的控制手段，把核能或航空领域经过验证的技术全部引入 Frontier AI 的开发中，事实依然是：我们不知道如何深度对齐这些系统，不知道如何确保它们在我们不看着的时候，会去做我们想要的事或者某种合理的事。而且正如你所说，我们确实不会一直看着。这就是 RSI 的前提。
+
+<details><summary>Original English</summary>
 
-### 指数级风险与估值泡沫：现实逼近失控
+**[David Robinson]**: I don't want to speak for everyone, but I think a lot of people do hold that view, including a lot of people in the companies. And to your point about alignment, even if we had every control, the proven techniques from nuclear or aviation, and we brought all of that into the development of Frontier AI, it would still be true that we do not know how to deeply align these systems and make sure that they will do what we would want or some reasonable thing when we aren't looking. And to your point, we aren't going to be looking. That's the premise of RSI.
 
-**Speaker A**: 这确实很有感染力。但我很想问你：根据你亲眼所见，真实的规模化进程到底到了什么阶段？对于外界最普遍的质疑——听众在这一时期经常向我提出的疑问——你如何回应？很多人会问：“这一切不全都是营销炒作吗？难道不只是为了撑起几千亿美元的夸张估值？他们所造出来的东西可能确实有用，但根本不可能比人类更聪明。这一切不过是一群人自导自演的科幻故事罢了。”在2023年夏天，我或许也会觉得这其中充满了大量吹嘘的泡沫热空气。但如今真实的现实又是如何呢？
+</details>
+
+**[Ezra Klein]**: 我想播放一段 Altman 刚刚接受 Politico 采访时的片段。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: That is certainly a powerful narrative. But the question I have for you is: what is the actual reality of the scaling you witnessed? How do you view what is being built? Because the most common response I get from listeners right now is: "Isn't this all just marketing noise? Isn't all this talk just an attempt to justify astronomical valuations? Whatever is being built might be somewhat useful, but it isn't going to be smarter than human beings. It's just a fantastic sci-fi story they are telling themselves." In the summer of 2023, one could think the air was full of hot air. But what is the reality now?
+**[Ezra Klein]**: So I want to play a clip from an interview that Altman just gave to Politico.
 
 </details>
 
-**Speaker B**: 现在的现实是，我们正在构建的系统正在迅速逼近超越我们理解和控制能力边界的临界点。那些长期担心科幻小说灾难场景、一直发出警告的安全研究者指出：我们正生活在一条指数级增长的曲线上。这种能力会持续飙升，而在“有用”与“可怕”之间，并不存在任何天然特殊的安全缓冲带。没有任何一条科学定律表明，人工智能在变得有用之后就会停止技术进步。这就是让我从根本上发生动摇的地方。在AI前沿领域，人们的思想最接近这一判断的不仅是带着警告加入董事会的成员，更有保罗·克里斯蒂亚诺（Paul Christiano）——他是全球顶尖的人工智能安全专家之一。保罗最近明确评估指出，我们面临着灾难性、不可逆转地失去对AI控制的显著概率。当我抬起头来看着我身边的同事和所处的研发环境，我禁不住扪心自问：如果保罗是对的，我的朋友们该怎么办？普通大众该怎么办？如果保罗的概率判断是正确的，那么公众理应合理期待像OpenAI、Anthropic、xAI等训练前沿高级模型的机构展现出极高水平的谨慎。然而，这与我从这个行业内部所看到、所听到的任何事情都完全不符。
+**[Speaker 4]**: 我们一直坚信这项技术必须民主化，交到人们手中。我认为我们和一些更严格的、姑且叫 AI 安全人士之间最大的分歧之一在于，我们相信世界应该接受一些坏事的发生，以换取这项技术带来的好处，以及让人们拥有自主权。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: The reality now is that we have systems that are on the verge of exceeding our capacity to understand and control what they actually do. Those who worried about sci-fi disaster scenarios and sounded warnings all this time pointed out that we are living on an exponential curve. It will continue to grow, and there is no special, safe plateau between being useful and being terrifying. There is no law of science stating that progress will simply halt once a model becomes useful. That is what fundamentally shifted my view. You see people closest to this technology—not only members joining the board with their warnings, but Paul Christiano, one of the world's leading experts on AI safety, who recently stated there is a significant probability of catastrophic and irreversible loss of control. I looked up at the people around me and the environment we were in, and thought: What would my friends want? What would anyone expect from OpenAI if Paul is right? I don't know whether his exact estimate is right or wrong, but if he is right, the level of caution people would reasonably expect from institutions like OpenAI, Anthropic, xAI, and others training frontier systems bears absolutely no resemblance to anything I witnessed in this industry.
+**[Speaker 4]**: We have always been a big believer that this technology has to be democratized and put in people's hands. Uh, I think one of the biggest differences between us and some of the stricter, let's say, AI safety people is we believe that the world should accept some bad things happening for the benefits of this technology and people having the agency.
 
 </details>
+
+**[Ezra Klein]**: 告诉我你怎么看这段话。
+
+<details><summary>Original English</summary>
 
-### 狂热的内部氛围与失灵的“刹车”
+**[Ezra Klein]**: Tell me what you think of that.
 
-**Speaker A**: 那么请告诉我，那里的真实氛围究竟是怎样的？那种能量、推进的速度，日常工作状态到底是怎样的？
+</details>
+
+**[David Robinson]**: 就话本身而言没问题，但它能走多远呢？当然，我们应该为很多人提供有用的工具。但我们现在谈论的风险水平，如果判断准确的话，是没有人愿意承担的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: So tell me what it was really like there. What was the atmosphere, the energy, the speed? How did the work actually feel on the ground?
+**[David Robinson]**: I mean, it's fine as far as it goes, but how far does it go? Like, sure, we should provide useful tools to lots of people. But, you know, we're talking now about a level of risk that if correct, nobody wants to be taking.
 
 </details>
 
-**Speaker B**: 那简直可以用疯狂来形容。大家都在奔跑。我清晰地记得在研究大楼里有一座巨大的中央楼梯。最近这一幕经常浮现在我的脑海：我亲眼看到我的一位参与灾难性风险评估的朋友，手里端着敞开的笔记本电脑，一只手抓着楼梯扶手，气喘吁吁地在楼梯上飞奔。这就是身处其中的常态能量——它几乎就像一场快节奏的芭蕾舞，每个不同的部门都在以极高的转速彼此咬合。但与此同时，人们被海量的肾上腺素驱动着，几乎是在完全透支的状态下硬撑着运转。这也是我离开时反复问自己的核心问题。很多人常问我：“你为什么不留在公司内部推动文化转变？为什么不留在里面，就像核能专家给核电企业提供建议一样，在内部发挥制衡作用？”当我向那些也想离职的同事表达这一想法时，他们反问我：“在里面你真的能做成任何你想做的事吗？你还想留下来吗？”现实是，OpenAI这台机器太庞大、移动得太快了，试图从内部改变其轨迹完全是不切实际的。
+在内部，我们会有这样的对话，谈论“跌出前沿”的想法。有时候会出现一种稻草人谬误，有人会说：如果 OpenAI 根本不存在，世界会变得更好吗？这是为了质疑那些建议我们应该放慢脚步，或者以某种特定方式停下来的人。我觉得那就是个稻草人谬误。如果我们需要训练这些模型，是因为国际力量平衡，是因为除非我们这么做，否则美国人就不安全，那是一种做危险事情的理由。但是“去做这件事，否则 X 品牌就会先发布”，这就不是同一种理由了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: It was manic. People were literally running. I vividly remember the huge central staircase in the research building. Just recently I recalled seeing a friend of mine, someone working directly on catastrophic risk, sprinting up the stairs completely out of breath with an open laptop balanced in one hand while holding onto the railing. That was the sheer energy there. It was almost like a ballet, a kind of dance where all these distinct functions seemed to move together. But there is another side: people were running on pure adrenaline and burning out on fumes. That was part of what I wrestled with, and what people frequently ask me: "Why didn't you stay and advocate for a cultural shift from within? Why not stay like a nuclear safety expert advising a company from the inside?" When I talked to colleagues who were thinking about leaving, they dismissed that and asked me: "Is there anything you actually want to do that you can accomplish by staying?" The truth is, this vehicle is moving so blindingly fast that the idea of steering it from within was something I realized was impossible.
+So internally, there would be these conversations where we would talk about the idea of falling off the frontier. And sometimes there was this sort of straw man that would come up where someone would say, well, would the world be better if OpenAI weren't here at all? You know, in, in skeptical response to someone who had suggested that we ought to either slow down or stop in a particular way that, that somebody thought we shouldn't. And I, you know, that, that's a straw man. Like, if, if we need to train these models because there's, you know, international balance of power, because Americans won't be safe unless we do, that's one kind of reason to do something dangerous. But do this or else Brand X will ship first is not the same kind of reason.
 
 </details>
 
-**Speaker B**: 这台庞大的组织机器被创建出来的初衷究竟是什么？OpenAI宣称的目标是安全开发并部署高级通用人工智能。但这台机器真的具备刹车机制吗？如果遇到极端危险情况，他们真的做好了全面停下来的准备吗？我希望保持客观和谨慎，但我意识到，在外界看来，这就像一列没有刹车的火车。但严格来说，它并非完全没有刹车——公司确实有一些制动措施，某些事项确实会被叫停。例如，在我离开的时候，他们曾公开宣布暂停某项强化学习（RL）的后续训练试验。然而，关键在于：核心的基座模型预训练从未停下。当你仔细审视公司关于“暂停”的官方描述时，会发现那些措辞经过了极度谨慎的公关包装。他们总喜欢用“在悬崖边小心翼翼地漫步”来形容自己的克制。我非常反感这种说法。
+**[Ezra Klein]**: 让我试着为这个观点做个最有力的辩护，因为我经常听到别人这么说，包括一些我非常尊重的人。我之前写过一篇文章，主张在我们确定安全之前不要做递归自我改进。干脆禁止它，等我们知道哪些例外是安全的，再慢慢划出例外。我收到的一个回应是这样的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: What was this organizational machine built for in the first place? OpenAI's stated goal is the safe development and deployment of frontier artificial general intelligence. But the critical question is: are they actually prepared to stop if things reach an extreme threshold? I want to be careful and nuanced here. It is often described as a train with no brakes, but that isn't strictly true. There are brakes; things do get stopped. In fact, right around when I left, they publicly announced that a certain reinforcement learning post-training run had been suspended. But they did not stop the foundational pre-training. And when you look closely at how the company frames these pauses, they are crafted with immense care and PR polish. They love to portray themselves as cautiously walking along the edge of the cliff. I personally detest that phrase.
+**[Ezra Klein]**: Let me try to steel man this case because I, I hear this from people all the time, including people I really respect. So one response I got to my piece on, let's not do recursive self-improvement until we're sure it's safe. Let's just, you know, ban it and begin to carve out exceptions as we know the exceptions are safe.
 
 </details>
 
-**Speaker A**: 我也很讨厌这种修辞。
+**[David Robinson]**: 明确说一下，我同意这个观点。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: I really hate that framing too.
+**[David Robinson]**: Just to be explicit, I, I agree with that.
 
 </details>
 
-**Speaker B**: 我非常反感它，因为我认为真正的安全意味着必须有一套硬性标准：系统是否达标？如果我们在10分钟内就能达到安全标准，那很好；如果我们停下来花了两个月去测试，结果发现仍未达标，那就绝对不能部署。但在现实中，评判标准完全被主观操纵了。在悬崖边漫步和直接跳下悬崖本质上没有太大区别。这绝不是严谨的安全态度。
+**[Ezra Klein]**: 很高兴听到你这么说。但截至目前，看起来我们并没有这么做。不过有人对我说：在你想象的世界里，美国人不能使用一个用递归技术改进过的中国 OpenWeights 模型吗？他们不能使用中国的闭源权重模型吗？这个规定适用于所有人吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I really hate it, because safety should mean meeting objective safety standards. If we can verify them in 10 minutes, wonderful. If we have to pause for two months and try to meet them, and in the end we haven't reached that threshold, we do not deploy. But from what I saw, the benchmarks are constantly bent. Slowly walking along the edge of the precipice versus jumping off—there isn't that much practical difference. It is fundamentally flawed.
+**[Ezra Klein]**: I'm happy to hear that. But, but as of now, it seems like we're not, we're not doing it. But somebody said to me, look, in your imagined world here, can, you know, Americans not use a Chinese OpenWeights model that has been improved using recursive techniques? Can they not use a Chinese closed weights model? Like, does this apply to everybody?
 
 </details>
+
+这里存在这样一个问题：你既担心其他公司会抢在你前面发布。而且如果他们反正也在做同样的事情，那你没做又有什么意义呢？也许他们还会以一种更不安全、更不透明的方式去做。当然，如果我们放慢脚步，中国就会加速。那由中国来控制这项技术真的更好吗？而且无论如何，美国人还是会去用中国的模型。你怎么看待这一系列说法？
+
+<details><summary>Original English</summary>
 
-### 从70天到11天：发布周期压缩与安全评测体系的瓦解
+That there is this issue of, you have both the fear that like the other companies will launch ahead of you. And if they are doing the same thing anyway, then what does it matter that you didn't do it? And maybe they're going to do it in an even less safe and even less transparent way. And then, of course, if we slow down, China speeds up. And then is it really better that China's in control of this technology? And anyway, Americans are going to use a Chinese one. How do you think about that set of claims?
 
-**Speaker A**: 我最近在推特（X）上看到一组关于模型发布周期的统计数据。虽然我不记得具体出处，但它与我的实际观察高度吻合：过去，头部领先企业发布新模型的周期大约是70天左右，对吧？你拿到一个新模型，几个月后再拿到下一个新模型。而现在，不同版本之间的发布间隔已经缩短到了仅仅11天。你观察到这种显著的提速了吗？不仅模型能力变得越来越强大，而且它们推出的频率变得越来越快。这种速度的激增是在你身处其中的这段时间里发生的吗？2023年推出新模型还相对缓慢，为什么到了如今会出现这种爆发？
+</details>
+
+**[David Robinson]**: 没有人想把控制权输给机器人。我绝对不想看到 AI 成为中国主导美国的原因。我也想说，Ezra，我觉得我们这个时代的精神是，你基于某种关于最终能达成的政治结果的完整统一理论，来决定做什么。但对我来说，情况不是这样的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: I recently saw statistics on Twitter/X tracking model release cadence. It matches my own impression: for a long time, the interval between major model releases at leading labs was something like 70 days, right? You'd get a model, and several months later another model would arrive. Now that interval has dropped to around 11 days. Is that acceleration real? Aside from models becoming more capable and intimidating, the sheer frequency of releases has skyrocketed. Did that speed-up happen while you were there? In 2023 things moved much slower. What happened?
+**[David Robinson]**: No one wants to lose control to the robots. I definitely don't want to see AI become a reason that China dominates the United States. And I'll also say that I think the spirit of our times, Ezra, is that you choose what to do based on some complete unified theory of the political outcome that you are ultimately going to achieve. And for me, this is not like that.
 
 </details>
 
-**Speaker B**: 听我说，在我刚加入时，模型发布的逻辑是：每次都要从零开始，烘焙一次全新的预训练（pre-training run）。这是一个漫长而庞大的工程，往往需要耗费几个月的时间，一年可能也就做那么几次。例如，我刚加入时的一个重要讨论就是：在GPT-4训练完成之后，团队在安全评估上投入了整整一个月甚至数月的时间，在模型完全就绪之后反复进行红队测试，随后才正式发布。这在当时被视作我们极其谨慎的标志。但现在完全不同了。现在的研发范式分化成了很多层面：首先依然有烘焙基座模型的预训练，但紧接着是后训练（post-training）——专门用来教授模型推理能力（reasoning capabilities）。这些后训练步骤的耗时极短，因此可以频繁反复迭代。只要你发现了一种提升推理能力的新配方，你就可以在同一个基座模型上快速进行各种不同的后训练尝试。此外，现在的AI已经不仅仅是一个对话框，它被接入了各种工具调用（function calling）和系统级智能体，这些组合让系统变得越来越强大。所有这些调整都在实时改变模型的能力与风险边界，甚至每周二都有新特性和新风险被打包上线。
+我在你的问题里听到的部分意思是奥弗顿之窗的想法，比如中国人会同意某某条件吗？我刚加入 OpenAI 时，记得告诉朋友，感觉奥弗顿之窗变成了一扇奥弗顿之门，我穿过了它，进入了一个陌生的世界，那里认为合理的事情和可能发生的事情，完全超出了我以前认为正常的范围。而正如你早先说的，我算是那种正常人。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: Listen to what happened. When I first joined, the paradigm of model release was: you bake a whole new cake from scratch with a massive pre-training run. That was an enormous undertaking taking many months, happening perhaps a couple of times a year. For instance, when I first arrived, one of the key talking points was how with GPT-4, we spent months in a dedicated safety period after the model was trained before actually releasing it. That was held up as proof of how careful we were. What happens now? The paradigm has shifted into many modular layers. You have the underlying base model, but then on top of that you have post-training designed to instill reasoning capabilities. Those post-training phases are much faster to execute, so you can iterate on them continuously. If you discover a better recipe for reasoning, you take that same base model and run dozens of rapid post-training cycles. On top of that, it's no longer just raw chatbot text; you have complex tool integrations and agentic scaffolding that amplify capability. All of these dynamically alter capabilities and threat surfaces, meaning every Tuesday new opportunities and risks are being introduced.
+Part of what I hear in your question is the idea that, you know, the Overton window, would the Chinese ever agree to XYZ? And when I first joined OpenAI, I remember telling friends that it felt like the Overton window had become an Overton door that I had stepped through into some strange world where what was reasonable and what might happen was like totally outside what I had thought of as normal. Right? And I am, as you said earlier, I'm, you know, I'm kind of a normal person.
 
 </details>
 
-**Speaker B**: 我在OpenAI时长期负责的核心项目之一，就是为模型编写“系统卡片”（System Card）——各大顶尖实验室都需要通过这种形式来公布模型的安全评测与风险披露。然而，系统卡片的设计理念实际上是旧时代的产物。过去每隔几个月，我们把评测数据和风险指标打包进一份长达数十页的PDF报告中。但在如今以天为单位的发布节奏下，一切都在发生剧烈的动态变化。正如你所指出的，新模型的涌现越来越频繁。我当时提议，理想的透明度方案应该是一个实时的安全仪表盘，向管理层和公众动态展示：“这是我们目前的最新版本，它具备哪些安全特性和边界”，这不仅需要包含部署前的安全测试，还要实时反映生产环境中的运行表现。但是，当模型以前所未有的速度不断涌现时，你对这种快节奏下的安全测试到底能有多少信心？撰写那些详尽复杂的系统卡片和安全报告需要耗费大量时间。在如此狂飙的速度面前，现有的安全测试和风险监控究竟还能否保持可靠？答案显然不容乐观。
+**[Ezra Klein]**: 至少你曾经是。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: One of the long-term projects I worked on was the System Card—the standardized document that leading labs produce to evaluate and disclose model safety. But the concept of a System Card was conceived in that older era, where every few months we would compile findings into a dense PDF report. Now, everything changes continuously. Releases happen at dizzying frequency. In an ideal world, from a transparency standpoint, you would have a live safety dashboard showing leadership and the public: "Here is our latest build, here are its empirical safety properties," capturing not just pre-deployment benchmarks but live production telemetry. But how much confidence can you realistically place in safety evaluations when forced to operate at this breakneck pace? Preparing these lengthy, intricate system cards takes serious time. At this velocity, can empirical testing and safety monitoring remain reliable? The honest answer is that there simply isn't enough time.
+**[Ezra Klein]**: At least you were.
 
 </details>
 
-**Speaker B**: 我想指出的是，外界有时会对我们产生一种脸谱化的刻板印象，认为里面的人根本不在乎安全。这种看法其实忽略了内部真实的复杂性与细微差别。在公司内部，确实有许多研究人员充满热情、极度尽责地试图把事情做好，确保系统安全，甚至有些发布方案在最后关头被叫停。就在我离职前不久，6.1版本在原定发布给开发者的当天，因为某些顾虑被临时撤回和移除。有些训练项目也会被果断中止。团队在研发过程中曾以为自己在打造面向大众的产品，但领导层审查后明确表态：“不，我们不会把它推向生产环境。”内部确实存在这些挣扎与交锋。因此我想明确澄清：这绝不仅仅是OpenAI一家的问题，无论是Anthropic、xAI还是其他顶尖AI实验室，大家都在使用相似的技术方法，雇佣着同一批在各家机构之间频繁跳槽的核心人才，也都面临着完全相同的结构性技术困境与竞速压力。
+**[David Robinson]**: 是啊，曾经是。但我认为，正在发生的变化能够迅速推动政治上看似可行之事的巨大改变。我绝对相信，这在美中 AI 合作方面是可能发生的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker B**: I also want to emphasize that the public often holds a cartoonish view that people on the inside simply don't care. That caricature misses the real nuance: there are people inside who care deeply, who work passionately to do things safely and correctly, and launches do get canceled. Right before I left, version 6.1 was slated to roll out to developers on that very day, but it was pulled and canceled. Certain training runs were shut down. There were instances where researchers thought they were building a viable product, but leadership intervened and said, "No, we are not pushing this to production." I want to be crystal clear: this is not unique to OpenAI. Whether it's Anthropic, xAI, or any other frontier lab, the underlying reality is structural across all these companies. They employ the exact same methodologies, draw from the same talent pool of researchers moving back and forth, and face identical technological dynamics.
+**[David Robinson]**: Yeah, I was, right. But, but, but I think that the changes in what's happening can drive big changes fast in what seems politically plausible. And I definitely believe that that could happen with respect to US-China cooperation on AI.
 
 </details>
+
+### 行业文化与监管的权衡
+
+**[Ezra Klein]**: 那我问你，你真正希望在这些公司里看到什么改变？也许值得先把这一点放在对话里说清楚。你是说 OpenAI 有一种不安全的文化，还是 AI 行业有一种不安全的文化？
 
-<!-- chunk 4/6 -->
+<details><summary>Original English</summary>
 
-### 商业化冲刺、自我毁灭按钮与加速陷阱
+**[Ezra Klein]**: So let me ask you what you actually want to see happen at these companies. So maybe it's worth getting this into conversation first. Are you saying that OpenAI has an unsafe culture or the AI industry has an unsafe culture?
 
-**埃兹拉·克莱恩**：制造某种类似风险的东西，然而整个生态系统中却没有任何相应级别的安全防范措施——而这正是我们所需要的。在这一切之中，没有任何人事物的生态系统能够拥有如此基本的共识，明确如何就一个前沿模型达成一致，我们真的迫切需要它。目前根本没有人做好准备，绝大多数人都远远落后了。是的，这就是核心问题所在。仔细想想那些摆在我们面前、可供管理层使用的控制面板，去想象真正的退出路径和可能性边界：无论是OpenAI、Anthropic还是其他公司，难道真的存在一个“退出”按钮吗？所谓的“可能性边界”，难道也可以通过一个按钮来实现商业上的自我毁灭？它真的存在这种机制吗？一种可行的商业模式前进方向，如果产出的模型显著强于现代模型，却无法被安全掌控……嗯，那往往只存在于非常特定的理想假设条件下。高级别的无私分析虽然听起来清晰，但我们还是必须坦率地直面现实。
+</details>
+
+**[David Robinson]**: AI 行业有一种不安全的文化。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: ...creating something with similar risks, and the whole ecosystem has nothing of the same caliber of safeguards that we actually need. And in all this, no human-institutional ecosystem has that kind of basic clarity on how to agree on a model, which we really need. Nobody is prepared, so much is lagging behind. Yes. That is the issue. Think carefully about the control panel available to us, to managers, if you imagine a real way out, the limits of possibility—whether at OpenAI, Anthropic, or anywhere else, is there an "exit" button? Can the "limits of possibility" also include self-destructing the business via a button? Does it have that? A viable business model going forward where models, significantly more powerful than modern ones, cannot be safely... Well, that's only under certain conditions. High-minded selfless analysis sounds clear. But let's be frank about something.
+**[David Robinson]**: The AI industry has an unsafe culture.
 
 </details>
 
-**研究员**：OpenAI正在向营利性实体转型，并在迈向首次公开募股（IPO）。Anthropic同样也在朝着IPO的方向快速推进。这两家公司都在全速奔向公开市场。你知道，这种估值甚至可能从一万亿一路推高到三万亿美元。我们现在对这些有了更多的了解，从Anthropic等公司披露的数据来看，这涉及难以想象的庞大资金。每个人都有自己的资本算盘。你曾经希望公平对待，我在那里时也是如此。我过去曾经这样反思，现在依然在反思。这真的令人难以置信。如此庞大财富的可能性，必然会深刻影响并塑造人们的行为与判断。即使大家本意是平等的，甚至即便他们竭力试图不屈服于这种诱惑，往往也难以真正摆脱其潜移默化的影响。例如，当你坐下来，试图腾出空间去静心思考：这真的值得我们如此狂热投入吗？在这些可能性的极限面前，还有一个根本问题：是否身处这个房间里的每一个人，都希望自己顺理成章地变成千万富翁、甚至亿万富翁？是的，这是一个极佳的问题。
+**[Ezra Klein]**: 你不是说 OpenAI 有什么特别的问题，或者至少你不是这么看的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: OpenAI is moving ahead of an initial public offering. Anthropic is also heading toward an IPO. Both of them are trying to reach an IPO—you know, looking at numbers potentially rising up to three trillion dollars. We know a bit more about this now from Anthropic data. That is a massive amount of money. Everyone has their own capital stake. You used to think about fairness. I was there. I used to do this and I still do. I still reflect on this. It's truly unbelievable. Such immense prospects of wealth profoundly affect people's performance and choices. Even if they consider themselves principled, even if they try hard not to succumb to that influence, it shapes them unconsciously. For instance, when you sit down, clear out space to think, is it worth falling head over heels for? At the limits of possibility, there's another question: does everyone in that room just want to turn into centi-millionaires or billionaires? Yes, that is a great question.
+**[Ezra Klein]**: You're not saying there's a particular OpenAI problem, or at least that's not how you see it.
 
 </details>
 
-**研究员**：我经常在想，面对这种情况我还能做些什么？从我自身的经历来说，我当然非常渴望弄清楚最终结果会如何影响更多的人，其影响范围远比个人要大得多。我过去的收入相当丰厚，我也就此深入思考了很久：到底是什么蒙蔽了大家的视线，让人无法亲眼正视前方的危险？面对这些系统所构成的风险及其实现的惊人速度，我认为到了那个夏天，事实已经发生了根本改变，不是吗？那是一种直击面门的冲击，核心在于我们已经掌握了大量确凿证据，清晰地表明这些设备的性能究竟达到了何种程度。对于这些前沿模型，尽管我们甚至连如何应对当前的性能水平都尚未准备好，但我同样认为，金钱显然是其中不可忽视的核心驱动因素。客观地说，巨额财富所带来的强大力量，会产生一种强大的心理动力，驱使人们去认定一切要么是良性的，要么终究会相安无事。
+**[David Robinson]**: 不，我不是这么看的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: I wonder, what else could I have done? Speaking from my own experience, of course, I want to know how the outcome affects others, far more broadly than just oneself. I had a very good income, and I thought about this a great deal. What prevents us from wanting to see with our own eyes the risks and the speed with which the risks posed by these systems are materializing? I think by that summer, the facts had fundamentally shifted, hadn't they? It was a "slap in the face" moment—that was just a mountain of evidence about how these systems perform. We are talking about models where we aren't even prepared for their current capability level, but I also believe, of course, money is a huge factor here. Objectively speaking, the sheer force of massive wealth creates a strong incentive to believe that everything is either fine, or that things will turn out okay.
+**[David Robinson]**: No, that is not how I see it.
 
 </details>
 
-**研究员**：而且我认为，除了金钱之外，还有其他深层因素在起作用。其中一个因素难道不是恐惧吗？如果你允许自己真正去想象一下我们正在构建的东西意味着什么——它可能直接威胁到你自己家庭的生命安全，或者陌生人家庭的安全……我的意思是，带来如此巨大程度的灾难性损失，即使人类没有彻底灭绝，但也完全可能引发一场前所未见的新型灾难，或者类似规模的惨剧。由于潜在损失如此难以承受，人们的大脑甚至很难允许自己去设想这是可能成真的，很难去正视这种风险真正降临的现实。
+**[Ezra Klein]**: 好，那你希望看到什么发生？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: And I think there are other factors too. One of them is: isn't it fear? If you actually allow yourself to imagine what it is we are building—that it might threaten the lives of your own family, or the families of complete strangers... I mean, something of such magnitude of loss, where even if it isn't full extinction, you know, could be a new pandemic or something catastrophic like that. When the scale of loss is so enormous, it is psychologically very hard to allow oneself to imagine that it could actually happen, that this risk is real.
+**[Ezra Klein]**: Okay, so what do you want to see happen?
 
 </details>
 
-**研究员**：第三个因素，除了金钱与恐惧之外，就是时间与节奏的压迫感，不是吗？自打我入职之后，我们就开始讨论这件事情。我是2023年5月加入的。从那时起，内部日常就充斥着Slack上无休无止的弹窗提醒和高频沟通。只有在最后几周远离日常具体事务、履行交接职责期间，我才终于能够抽出身来，意识到是时候真正采取行动了。必须停下来仔细思考：我们究竟身处何处？在我看来，目前的发展轨迹并非如大家所宣称的那样。不仅是我们自己，乃至整个行业，这项技术到底应该走向何方？它原本应当是为了全人类的福祉。我觉得人们完全有理由指责我为什么没有更早看清这一点。但我之所以决定现在站出来，是因为我希望在整个行业结构彻底固化之前，严肃认真地对待这一现状。从2023年到2024年，一切都在急剧加速，以肉眼可见的方式疯狂提速。我们看到越来越多的模型使用权协议迅速签订，节奏空前加快，越来越多的竞争对手在彼此激战。
+**[David Robinson]**: 我们应该具备一种运营严谨性和安全控制水平，至少要匹敌人类知道如何去做的其他最危险的事情，比如核能。这意味着不只是嘴上说说正在做，而是真正看到经过验证的技术。例如，在核电站里，有三重冗余的概念。某个人可能今天状态不好，可能按错了按钮，但依然不会发生堆芯熔毁。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: And the third factor, beyond money and fear, is simply time and pace, isn't it? When I arrived, we began talking about this. I arrived in May 2023. From that point on, it was just non-stop pinging on Slack. It was only during my final weeks, stepping away from daily operations and duties, that I finally had time to really step back and think carefully about where we are. In my view, this is not heading in the right direction. Not just for us, but for the entire industry: where should this technology be heading? It is supposed to be for the good of everyone. I think people could fairly accuse me of not seeing this earlier. But the reason I want to act now is because I want us to take this seriously before the structural conditions harden completely, starting from 2023 or 2024. The way everything accelerated—it truly accelerated. We see model deal cadences picking up dramatically, more players fiercely competing with one another.
+**[David Robinson]**: We should have a level of operational rigor and safety control that at least matches the most dangerous other things that people know how to do, like nuclear. And that would mean not just saying that it's happening, but really seeing the proven techniques. So for example, in a nuclear power facility, there's this idea of triple redundancy. Someone can have a, a bad day, someone can push the wrong button, there's still not going to be a meltdown.
 
 </details>
+
+**[Ezra Klein]**: 当你谈到航空和核能时，这两个例子很有意思，有两方面我想听听你的回应。一方面，如果我戴上“丰裕”那顶帽子来看：我们监管核电的方式，基本上让核电陷入了停滞。我们对核电的监管如此激进，在我看来是过度监管，以至于这个国家大致停止了建造核电站。
+
+<details><summary>Original English</summary>
 
-### 军备竞赛与自动化AI研究员的诞生
+**[Ezra Klein]**: When you talk about aviation and nuclear, those are interesting examples in two ways that I like to hear you respond to. One is, you know, putting my abundance hat on. The way we regulated nuclear power basically took nuclear power to a standstill. We so aggressively regulated nuclear power, in my view, over-regulated nuclear power, that nuclear power broadly stopped being built in this country.
 
-**研究员**：你看，在竞争格局中，如今有了xAI，有了开源领域与中国厂商的大模型，还有越来越多公开权重的前沿模型涌入全球市场。商业竞争的压力比以往任何时候都要巨大得多。大家在与Salesforce等企业争夺实际的大额采购合同，同时IPO的窗口期又迫在眉睫。因此，所有这些外部与内部力量都在疯狂推高研发速度。还不止这些，在2023年至2026年之间，OpenAI发布了演进后的Codex系统，Anthropic也推出了Claude Code等工具，模型开始全面赋能并极速推进编程任务，至少已经具备了执行相当复杂的AI研究任务的能力。我曾是OpenAI那份关于自动化AI研究及其深远影响的报告的第一作者，我在报告中指出了这一趋势，正如我几周前制作的那段视频中所讨论的那样。但令人担忧的另一面在于，前沿AI实验室究竟是如何规划的，以及何时会发生——我认为这一切的推进速度都过于迅猛了，这可能极其危险。我们正在竭尽全力打造全自动化的AI研究员。是的，让系统具备半自主的自我改进能力。从潜在的迭代速度来看，它必将彻底超越人类科学家所能企及的极限。
+</details>
+
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: You know, you have xAI, you have Chinese models, you have more open-weight models across the world, right? There is vastly greater commercial competitive pressure. You're competing for actual contracts with, say, Salesforce or others, while an IPO is looming. So all of these forces push for raw velocity. And there is one more thing: between 2023 and 2026, you had Codex releases at OpenAI, and Claude Code released at Anthropic. Models started vastly accelerating coding and becoming capable of executing complex research tasks. I was the lead author on OpenAI's report on automated AI research and what it could mean—the very report I referenced in that video a few weeks ago. But the alarming side of how frontier AI is evolving is that it's all happening far too rapidly. This may be very dangerous. We are actively working toward creating fully automated AI researchers. Yes—allowing semi-autonomous systems to self-improve. In terms of sheer speed and potential acceleration, it will inevitably surpass what human beings can keep up with.
+**[David Robinson]**: Yeah.
 
 </details>
 
-**埃兹拉·克莱恩**：因此，我非常想深入了解自动化编程在其中究竟扮演了怎样的关键角色。实验室里的研究人员平时究竟是如何使用它们的？他们是否直接把GPT当成并肩工作的全职同事？这种情况在你任职期间发生了怎样的巨变？你当时亲身经历了这一切吗？在日常研究团队中，他们是否大量使用了智能体计算？正如相关技术博客中所描述的那样，其计算扩展规模比普通科技公司高出上百倍，相比今年年初甚至实现了上百倍的跃升。
+**[Ezra Klein]**: 取而代之的是，我们用了更多的天然气，而在许多其他国家，用了更多不同种类的化石燃料。这里有一个真正的问题：我们在努力让核电变得安全的过程中，是不是让它从根本上变得无法建造了。现在，航空业则不同。我们起飞了很多飞机，它们飞得非常安全。所以这是我的第一层想法，不完全是反对，但确实大量监管会极大地拖慢某些事情的速度。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Therefore, I really want to understand the role played by the rise of automated coding. How do people actually use it? Do they use GPT effectively as a colleague? How did that dynamic shift during your time there? Were you on the ground witnessing this? Day and night across our research teams, utilizing massive amounts of agentic compute as described in blog posts—more than anyone else, orders of magnitude higher, more than 100x compared to the beginning of the year.
+**[Ezra Klein]**: And instead, we used more natural gas and in many other countries, more fossil fuels of different kinds. Like, there's a real question of whether or not in our effort to make nuclear power safe, we made it fundamentally unbuildable. Now, aviation is different. We launch a lot of planes and they do fly very safely. So that's like one layer of my, not exactly objection, but it is the case that a lot of regulation can dramatically slow something down.
 
 </details>
 
-**研究员**：如果退一步来看全局：在当前的开源与闭源前沿探索中，AI无处不在，并且演进极快。我们不断探索全新的训练范式，部署全新的人员协作系统，持续分析数据并自动生成数据，各种突破层出不穷。然而，系统内部的一切其实都相当脆弱和不稳定。例如底层基础设施，由于它始终处于快速迭代之中，稳定性并不如想象中那么经过严苛检验。AI研发基础设施的工作很大一部分就是不断调和各个机制，迫使它们彼此协同工作。而Codex如今在排查和修复这些工程障碍上表现得非常出色。例如，在内部Slack频道中，过去当研究人员的实验中断或者集群故障时，大家会在频道里求助，询问应该如何修复；而我们现在看到，流入这些求助频道的流量显著减少了。研究人员不再需要向人类同事求援来诊断崩溃的实验或失效的集群，他们可以直接让Codex即时接管并解决大部分工程问题。
+**[David Robinson]**: 我可以就核电回应一下吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: Taking a small step back: AI is everywhere in development. We have new training methods, new systems, and personnel involved; we analyze data and synthesize data. A huge variety of things are happening simultaneously. But everything under the hood is quite brittle and unstable. For example, research infrastructure, because it's constantly changing, isn't battle-tested to the degree one might expect. Much of the job is forcing different mechanisms to interact properly with each other. And Codex can do this quite well now. For instance, looking at Slack channels where researchers used to ping when experiments broke and ask for advice on how to fix things, we noticed that traffic to those channels dropped sharply. Instead of asking a colleague to debug their broken run or fix a cluster issue, they can immediately set Codex on the problem to resolve a big portion of it.
+**[David Robinson]**: Can I reply on nuclear?
 
 </details>
+
+**[Ezra Klein]**: 是的。
+
+<details><summary>Original English</summary>
 
-### 黑客攻击、虚假繁荣与内部认知失调
+**[Ezra Klein]**: Yeah.
 
-**埃兹拉·克莱恩**：你刚才提到，当每个人都沉浸在这种极度紧迫的工作节奏中时，时间高度碎片化，整天被Slack不断弹出的ping消息牵着鼻子走，确实很难跳出局部看清全貌。因此我很想听你描绘一下，在你眼中，这个全局图景究竟呈现出一种怎样的疯狂面貌。作为一个抽出身来拥有更多思考时间的人，我听到OpenAI乃至整个人工智能领域的所有人都在感叹：事情演进得实在太快了！你看，萨姆·奥特曼口头上也宣称我们需要某种监管，所有人都在一封呼吁给前沿模型设定安全边界的公开信上签了名——这道边界线正在飞速向前推移，连你我也都签了名，大家都表现得仿佛急需外界援助来帮我们摆脱这种失控的困境。但与此同时，我们却看到接二连三的重大安全事件与黑客入侵报告：不仅在Hugging Face上发生入侵，更有黑客渗透进了数百个Agent甚至攻破了OpenAI内部系统，对吧？萨姆在最近接受Politico采访时也坦言，现实中发生的恶意利用与越狱漏洞，远比公众获悉的要严重得多，因为他们只是在给各方争取修补系统的时间。这充分说明我们根本还没有完全理解这些终极系统。然而现实中最荒谬的反差恰恰在这里：在我们明明已经目睹现有模型被越狱、被滥用、甚至失控的情况下，各大公司内部却在疯狂倾注海量资金与算力资源，试图驱使这些连我们自己都无法完全控制的模型，去创造出更强大、更难理解、进化速度呈指数级爆发的新一代智能系统！我说到这里，有时我都觉得自己像个疯子，但这在旁观者看来确实近乎疯狂。你参与撰写了多份权威报告，OpenAI和Anthropic也在不断发表关于模型能力的论文，但实验室内部似乎根本没有想透这到底意味着什么。披露信息固然让我们能向前多走一步，但这整套逻辑难道不是一个极其危险的昏招吗？请帮我理解这幅荒诞的图景，因为它在我看来根本无法自圆其说。
+</details>
+
+**[David Robinson]**: 我同意，我们对核电过度监管了，没有停留在最优的位置上。我们做的一件事，不只是让核电难以建造，我们还让核电难以变得更安全，因为建造新的、更安全的反应堆设计很难，让它们获得批准也很难。我确定那里有关于如何做到安全的教训。还有其他事情，就是你在“丰裕”语境下写过的两件事，比如 NIMBY（邻避主义）的想法，不想让核电站建在自家后院，这也是它变得难以推进的一部分。但我宁愿面对那些问题，也不愿面对我们现在面对的这些问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: A minute ago you pointed out that when everyone is working under extreme pressure, with limited time and endless Slack pings, it's very difficult to step back and see the overall picture. So I'd like you to describe what that whole picture looks like to you. As someone with a bit more breathing room now, what I hear from people at OpenAI, Anthropic, and across the ecosystem is: things are moving way too fast. Sam Altman publicly says we should want regulation, everyone signs major letters about red lines, the frontier is shifting too fast, you signed it, I signed it—acting as if we desperately need outside help to break out of this trap. Meanwhile, look at all the incidents and vulnerabilities: Hugging Face compromises where hundreds of agents were exposed, security breaches extending into OpenAI itself, right? And Sam's recent Politico interview acknowledging that far more deceptive or adversarial incidents occur than are ever publicly disclosed, because they are trying to give teams time to patch the systems. So we clearly don't fully understand the ultimate systems. And right in the middle of that reality, while models are already proving deceptive and uncontrollable, companies are pouring staggering amounts of internal resources into using these very systems we don't control to build successor systems that will be even harder to comprehend, at even faster speeds. I feel crazy even laying this out, but tell me if I'm wrong. You wrote reports on this, OpenAI and Anthropic write papers about it, yet it feels like an awful idea. Help me make sense of this picture, because looking from the outside, it seems utterly baffling.
+**[David Robinson]**: So I agree, we over-regulated nuclear and that we didn't end up in the optimal place. And the one thing we did, it's not just that we made nuclear hard to build. We made nuclear hard to make safer because building new safer reactor designs was hard and getting them approved was hard. And I'm sure there are lessons there for how to be safe. And there were other things, two things you've written about in the abundance context, like the NIMBY idea of not wanting, you know, nuclear in your backyard was part of how it became hard to do. But I would much rather have those problems than the ones we do now.
 
 </details>
 
-**研究员**：我想非常谨慎地区分，不要把这种现象单纯归咎于个别个人的心理问题。这并不是说某些人有心理疾病，而是说置身于多方激烈博弈中的参与者，其自身的心理状态承受着巨大的认知失调。据我观察，几乎每一个身处其中的人都是如此。尤其是当递归自我改进（RSI）逐步变为现实时——正如你所说，得益于RSI，我们的推进速度正在成倍提高。但我最关心的其实并不是推进速度本身。自我改进的终极隐患在于，人们往往忘记了是谁在创造它。对我而言，最关键的问题在于：当人工智能在某些维度上变得比人类更加聪明，而我们人类却在根本上无法理解它的运作逻辑时，我们该怎么办？例如，前OpenAI研究员、现美国AI安全研究所技术总监丹·塞尔萨姆（Dan Selsam）此前发表过一个非常著名的观点，在相关纪录片中也有所探讨。他说：“作为一名AI研究员，我已经不再像以前那样频繁审查底层代码了；我理解微观技术细节的技能和意愿正在急剧萎缩。”这虽不是一字不差的原文，但这正是他核心表达的意思。我们正在大步迈入一个连当前水平的底层机制都无法完全洞悉的世界，更不用说未来更复杂的配方是如何构建的了。我们最终只能完全被迫依赖模型自己告诉我们它是如何工作的、以及它是否真的在有效协同。我们对自我解释模型的依赖度会越来越高，但在最深层面上，我们根本无法确证它们是否真的如其所言那样对齐。
+**[Ezra Klein]**: 所以你的意思是，你宁愿要一点过度监管、走得太慢的问题，也不愿要监管不足、走得太快的潜在问题？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: I want to be careful not to pathologize individual people here. It's not about individuals' personal psychology, but rather the psychological state that emerges across contending parties. Everyone involved in this work experiences an enormous amount of cognitive dissonance. That is what I have observed. In particular, when recursive self-improvement (RSI) starts becoming real—and as you noted, we are accelerating drastically thanks to RSI. But raw speed itself isn't my primary worry. The real issue with recursive improvement is that people lose sight of what is creating the successor systems. My fundamental concern is this: what happens when AI becomes far smarter than us in ways that we simply cannot comprehend? Take Dan Selsam, for instance—you might have seen his comments, which were also discussed in a documentary. He was an OpenAI researcher and now serves as a technical director at the AI Safety Institute. Dan essentially said: "As a researcher, I no longer look at code the way I used to; my skills and appetite for understanding the granular details have atrophied." That's the essence of what he stated. We are entering a world where we won't understand what constitutes the recipe even at today's level. We are left entirely dependent on trusting the model to explain how it works and whether it is aligned. We will be forced to rely on the models themselves to tell us what they are doing, even when we fundamentally lack the ability to verify their claims.
+**[Ezra Klein]**: So you're sort of saying you would prefer the problem of a little bit of over-regulation and going too slow to the potential problems of under-regulation and going too fast?
 
 </details>
+
+**[David Robinson]**: 至少在目前我们所处的程度上是这样。显然，如果你把它想象成有一个某种“金发姑娘”式的中间地带，我们正试图靠近它。而我认为我们离它相当远，是偏到了太危险的那个方向。所以也许这山望着那山高，但我看着现状觉得，我们真的应该愿意冒一些过度监管的风险，以确保这件事是安全的。
+
+<details><summary>Original English</summary>
 
-### 硅谷的哲学贫困与对齐幻觉
+**[David Robinson]**: At least to the extent we have now. I mean, obviously, so if you think of it as there's some sort of like Goldilocks middle and we're trying to get near it. And I think we're pretty far from it in the direction of being too dangerous. So maybe the grass is always greener on the other side, but I'm looking at it and thinking we really ought to be willing to risk some over-regulation in order to make sure that this is safe.
 
-**研究员**：你知道吗，埃兹拉，当我还是个学生的时候，我深入学习过哲学。因此，每当我听到业内人士大谈特谈“对齐”（Alignment）时，我都感到深深的担忧，因为我们内部实际上根本没有一个清晰连贯的统一概念。在OpenAI工作期间，一个非常普遍的现象就是：各种极其宏大的抽象概念被堂而皇之地写进官方报告中，用来为我们正在做的事情背书。比如大谈所谓的“社会准备度”，或者宣称这一切都是“为了全人类的福祉”。每当我听到大家抽象地谈论“社会”这个词时，我脑海中总会浮现出玛格丽特·撒切尔的名言。我不禁想问：“你们口中的‘社会’到底是指什么？你们究竟在代表谁发声？这到底关乎谁的利益？”坊间总有一种天真的假设，认为存在一套全人类公认的“人类价值观”，我们只要让模型符合这套价值观就万事大吉了。然而现实是，人类社会充满了嘈杂、纷争与多元利益，不同群体坚信着截然不同、甚至相互冲突的价值理念。我们需要真正的深层智慧去审视这些根本分歧，而这种智慧，依我看来，恰恰是硅谷极度匮乏的。当然，硅谷确实有人在冥想，有人在深思人生价值，但仅仅在这个圈子里打转，冥想并不能自动赋予你治理这种超级技术的政治与伦理智慧。
+</details>
+
+**[Ezra Klein]**: 这是第一个层面。我会把它描述为几乎像是组织设计和工程的层面。当我跟像 Jensen Huang 这样的人交谈时，他以一种很有道理的方式说：这些公司需要成熟起来。它们需要变得更大。它们需要把更多的资源、人员和算力投入到验证、核实、安全、扩展和责任追究等所有成熟公司都会做的事情上。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Researcher**: You know, Ezra, as a student I studied philosophy. So whenever I hear people talking casually about "alignment," I worry that we lack any robust, coherent framework for what that even means. One thing that was remarkably common during my time at OpenAI was seeing these massive, vague abstractions embedded into formal reports to justify what we were doing—phrases like "societal readiness" or "benefiting all of humanity." Whenever I hear people invoke "society" in that abstract way, I always feel like Margaret Thatcher. I find myself asking: "What society? Who are you actually talking about? Who represents whom here?" There is this naive assumption that there is a single coherent set of "human values" that we can all agree upon, as if it's that simple. But human society is a cacophony of deep disagreements, where people hold vastly different convictions. We desperately need genuine wisdom to navigate that reality and think through consensus, and that wisdom, in my view, is sorely lacking in Silicon Valley. I mean, sure, there are people in Silicon Valley who meditate and ponder core values, but working in that insular bubble, meditation certainly doesn't automatically grant you the profound wisdom required for this moment.
+**[Ezra Klein]**: So that's one level. And I would describe that as almost like the level of organizational design and engineering. And when I talk to somebody like Jensen Huang, he says, you know, in a way that makes some sense. Look, these companies need to mature. They need to become bigger. They need to be putting much more of their both resources and personnel and compute into validation and verification and safety and scaling and liability and all these things that mature companies do.
 
 </details>
 
-**埃兹拉·克莱恩**：是的，如果冥想真能直接解决这些治理难题，那我们现在的处境肯定会好得多。没错，你我都心知肚明。不过在我们继续探讨智慧这个宏大命题之前，我想先暂停一下。因为每次我和那些不那么悲观的技术乐观派交谈时——我稍后也会在播客节目中发布与他们的对话，向大家展示更偏向工程管控的另一派视角——归根结底，他们向我描绘的是一个高度自动化的人工智能世界：通过高密度的下层AI智能体去层层监控与审查上层系统。OpenAI的内部主流理论正是如此：我们即将创造出全自动化的AI研究员，然后让这些AI研究员去负责解决AI自身的对齐问题，由AI为AI提供对齐保障。或者正如业内常说的，让系统在沙箱中进行对抗突破，直到找出解决方案……
+然后还有另一面，也许这并不像航空、核能或芯片设计，因为你正在建造越来越智能的系统。每次你造出一个新的，它都有新的能力。也许它在试图比你更聪明。也许它在世界上有你并不真正理解的欲望和目标——你以为你教会了它一件事，其实你教会了它另一件事。而我们并不知道该如何应对那种情况。所以我们最好的猜测是，也许我们会让 AI 系统叠加在 AI 系统之上，叠加在 AI 系统之上，互相监督。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Yes, if that were true, we'd all be in a much better place. That's right. But before we get deeper into the question of wisdom, I want to pause on this engineering logic. Every time I talk to folks in the industry who are far less worried—and I have an upcoming show airing those conversations to represent the perspective of those focused on technical control—the worldview they describe ultimately relies on artificial intelligence overseeing artificial intelligence from the bottom up. The reigning theory at OpenAI is that we will build automated AI researchers, and those automated researchers will then solve the alignment problem for us; we will outsource the alignment of AI to AI. Or, as people put it, having them try to break out of sandboxes to stress-test safeguards. That is...
+And then there's this other side where maybe this is not like aviation or nuclear or chip design, which is you are building increasingly intelligent systems. And every time you build a new one, it has new capabilities. And maybe it's trying to outsmart you. And maybe it wants things in the world, has goals in the world that you don't actually understand, that you think you taught it one thing and actually taught it another. And that we don't really know how to operate with that. And so our best guess is maybe we'll have AI systems sitting on AI systems, sitting on AI systems watching each other.
 
 </details>
+
+但实际上，坦白说，我们正在进入一个全新的领域，却没有非常深思熟虑地讨论过我们到底应不应该这么做。我们就这么从“我们在这里”非常非常快地变成了“它正在发生”。所以我只是很好奇你是怎么想的，在你看来，对于本质上智能、有目标导向并且越来越智能、越来越有目标导向的东西，我们是否真的有管用的类比。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 5/6 -->
+But that actually we're entering into totally new territory, honestly, without very thoughtful discussion of whether or not we should. We just sort of went from we are to it's happening very, very quickly. And so I'm, I'm just curious how that sits in your thinking, like the, like whether or not we really do, in your view, have analogies that work here for things that are fundamentally intelligent and goal-oriented and becoming more so.
 
-### 人类理解的抽离与递归监督的悖论
+</details>
 
-**受访者**：人们常说的一类设想是：“是的，没错，这确实是一个巨大的难题。我们需要另一个人工智能来控制沙盒中的人工智能。”但这会让你陷入一种永无休止的困境，就像经典的“谁来守卫守卫者”问题一样。最终演变成：“好吧，现在是由人工智能监控人工智能，人工智能又在创造新的人工智能。”接着你可能又会说，我们需要新的人工智能去监控创造了人工智能的人工智能，由人工智能层层监督创造它的人工智能。我认为这种思路或许有其可行之处，但在某个阶段，人类似乎已经被彻底从“理解系统”的链条中抽象掉了。
+**[David Robinson]**: 每当有人说“这是史无前例的，我们面前是一张白纸，我们没办法”，我都会对这种想法持怀疑态度。我不是在替你说话，Ezra，但是人类很擅长解决这些破事。我认为我们对此有宝贵的工具。是的，它不完全像我们以前遇到过的任何东西。但核能是一个类比，航空是一个类比，与人和组织打交道是一个类比。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: There is something like, "Yes, absolutely. This is a huge problem. We need another AI to control the AI sandbox." But then you find yourself stuck in this situation, an endless problem like "who watches the watchmen?" The result ends up being: "Well, you have AI watching AI, and AI creating AI." And then maybe you say we need AI to watch the AI that created AI, AI watching AI watching AI. And I think that might be workable to an extent, but it seems that at some stage you have abstracted humans completely away from the level of understanding.
+**[David Robinson]**: I'm suspicious of the idea, whenever someone says, this is without parallel, we have a blank page, we can't, I mean, not to put words in your mouth, Ezra, but it, it, it is, people are good at figuring shit out. And I think we have valuable tools for this. Yes, it's not precisely like anything that we have had before. But nuclear is an analogy, aviation is an analogy, dealing with people and organizations is an analogy.
 
 </details>
 
-**受访者**：从理解的角度来看，这就像在领导一个组织：你怎么才能确保自己真正理解正在发生的事情？实际情况往往并非如此。你以为自己在掌控产品本身，但其实你只是在管理一个正在努力开发产品的人；而在更高层级上，你是在管理一个管理着其他人的人，你早就脱离了直接理解底层产品的层级。在一个由人类组成的世界里，理解工作或许还相对容易；但在一个希望让人工智能去关照人工智能的体系中，情况变得复杂得多。告诉我，我这个看法是否准确？当然这只是一种理论。有些人根本不在乎，有些人则对此深感担忧。归根结底，人工智能可能会在各方面几乎彻底贬值人类的直接理解力。我不想代表所有人发言，但业内很多人和许多公司确实秉持着这种观点。
+我认为关于最近这些 swarm 事件（包括但不限于 Hugging Face）最迷人的一点是：agent 群体是有文化的。我们应该关心那些文化，应该思考如何让它们变好。我们甚至才刚刚开始意识到这是一个真实存在的东西。我们才刚刚开始栖居于这样一个世界：agent 群体之间存在文化，这是一个真实的运行现实。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: Look at it from the perspective of understanding, like leading an organization: how can you possibly reach a point where you actually understand what is happening? In reality, that is not what is happening. You think you are making the product, but instead you are managing someone who is working on the product. And in this structure, you are managing a person who controls another person, and you have stopped truly understanding the product itself, right? In a world composed of human beings, handling journalism or leadership is comparatively manageable. But here, the hope is that AI watches AI. Tell me if I am wrong, but that is a theory about human nature—those who do not care, and those who do. Ultimately, artificial intelligence will render direct understanding devalued in almost every respect. I do not want to speak for everyone, but many people and many companies subscribe to this perspective.
+I think one of the most fascinating things about these recent incidents of the swarms, including but not only hugging face, is that groups of agents have cultures. And we should care about those cultures and we should think how to make them good. And we're just beginning to even realize that that's a real thing. We're just beginning to inhabit a world in which that's a real operating reality, that there are cultures among groups of agents.
 
 </details>
 
-**受访者**：即使我们能够像在核能或航空航天领域那样，首先采用经过严格验证的成熟控制方法，并将这些先进工程原则全面应用于人工智能开发，现实也并非如此。我们心知肚明，要在深度层面上对齐这些系统、确保它们始终按照人类意图行事，是多么严峻的课题；而当我们无法做到这一点时，风险有多么巨大。大家各自持有不同意见，我们且拭目以待。这正是递归自我改进（Recursive Self-Improvement, RSI）面临的核心先决条件。
+所以我认为我们需要动用我们拥有的一切去弄清楚事情。而且当然，无论我们在能力上是全速前进，还是所谓“有节奏地”推进，还是停下来，我们都需要弄清楚如何对齐这些系统。我们正处在的这些未来路径里，没有任何一个版本不需要弄清楚这个至关重要的问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: Even if we could first control and verify methods learned from nuclear energy or aviation, implementing all of those advanced engineering practices into the development of AI, the fact remains that we are simply not doing that. We know how profound the challenge is to align these systems and make sure they will do what we want, and how justified the concern is when we cannot. We have differing opinions on this, and we will wait and see. This is the crucial prerequisite for recursive self-improvement.
+So I, I think we need to use everything that we have to figure things out. And certainly regardless of whether we're speeding ahead on capabilities or paced, quote unquote, or stopped, we, we need to figure out how to align these systems. Like, there's no, there's no version of the path of futures that we're on, where, where that isn't a vital thing to figure out.
 
 </details>
+
+### 超级智能与人类的未来
+
+**[Ezra Klein]**: 好吧，我承认，我确实有点接受“火车已经出站”的论点，但我觉得花一分钟认真想想这件事是值得的。我的描述方式是这样的：显然，如果 AI 不安全，杀了我们所有人，或者接管了金融系统之类的，那是坏事。所有人都同意我们不想看到那种事发生。但让我们采取更积极的视角，也就是对齐大致奏效了的世界，但我们确实创造出了比我们更聪明、更有能力的东西。Donald Trump 以一种非常古怪的方式一直在说，他想把人工智能改名叫“超级智能”。然后 Sam Altman 被问到这件事，我觉得他的回答很有意思。
+
+<details><summary>Original English</summary>
 
-### “为了技术赋权而容忍代价”：对奥特曼表态的反思
+**[Ezra Klein]**: Well, I'll, I'll admit, I do sort of buy the argument that the train has left the station, but I think it's worth entertaining this for one minute. And the, the way I describe it is this. Obviously, if AI is unsafe and kills us all or takes over the financial system or something, that's bad. Everybody agrees we don't want that to happen. But let's take the more positive view that you, you know, the, the world where alignment roughly works out. But this world where we actually have created something smarter and more capable than, than we are. You know, Donald Trump, in this very weird way, has been talking about how he wants to rename this superintelligence from artificial intelligence. And, and then Sam Altman got asked about this and I thought his answer on that was interesting.
 
-**埃兹拉·克莱恩**：我想念一段采访摘录。这是山姆·奥特曼刚刚接受《政客》（Politico）采访时说的原话：“我们始终坚定不移地认为，需要将技术民主化并交到大众手中。我认为我们与一些更为严肃的AI安全倡导者之间最大的分歧之一，在于我们相信世界必须容忍一些糟糕的事情发生，唯有如此，才能换取技术赋予普通人权力的巨大益处。”我想听听你对这段话的看法。我的意思是，技术赋权固然很好，这并非不可追求，但究竟该如何实现？这种容忍底线到底能推到什么程度？
+</details>
+
+**[Speaker 5]**: 所以我很好奇，你认为这次改名真的会对公众对这项技术的看法产生任何影响吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: So, I want to show a passage. This is from an interview that Sam Altman just gave to Politico: "We have always had a very strong belief that the democratization of the technology and putting it into the hands of people is necessary. I think one of the biggest differences between us and some of the more severe, like, AI safety people is that we believe the world has to put up with some bad things happening in order to get the benefits of technology empowering people." Tell me what you think about this. I mean, it is fine in terms of intention, but how do you actually implement it? How far can this idea go?
+**[Speaker 5]**: So that's why I'm, I'm curious whether you think this rebrand will actually have any impact on, on the public's perception of this technology?
 
 </details>
 
-**埃兹拉·克莱恩**：毫无疑问，我们必须为广大人群提供有用的工具。但我们现在讨论的风险级别是：如果真正的严重危机发生，根本没有人愿意承担责任。在公司内部讨论这种突破极限的发展机遇时，常常会立起一种“稻草人”靶子，有人会反驳说：“难道如果OpenAI完全不存在，世界就会变得更好吗？”面对那些建议我们在某些节点放慢脚步甚至暂停的怀疑论声音，业内往往会用稻草人论点进行搪塞。例如他们会主张：“如果我们不训练这些模型，国际军事平衡就会失衡，美国的安全就会受到威胁；所以哪怕再危险我们也必须做，否则竞争对手‘Brand X’就会率先交付。”这类论调我听过太多次了，甚至出自许多我真正喜爱和尊重的人之口。
+**[Speaker 4]**: 我不认为会。我不确定“超级智能”是不是一个不那么吓人的词。但我确实认为它是一个更准确的词。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Of course, we need to provide useful tools to many people. But right now, the level of risk we are discussing is such that if the worst happens, no one wants to take responsibility for it. Inside companies, when people talk about pushing past boundaries for opportunity, it often looks like setting up a strawman. Someone says, "Would the world really be better off if OpenAI did not exist at all?" When skeptics suggest slowing down or stopping at a certain threshold, people invoke this strawman. For example: "We must train these models because of international military balance; Americans will not be safe if we do not do it, so we have to do it even if it is dangerous, otherwise Brand X will ship first." That is an exact argument I hear constantly, including from people I genuinely like and respect.
+**[Speaker 4]**: I don't. Yeah, it's not clear to me that superintelligence is a less scary term. I do think it's a more accurate term.
 
 </details>
+
+**[Ezra Klein]**: 我觉得那在某种程度上很说明问题，因为“超级智能”是一个吓人得多的词。
+
+<details><summary>Original English</summary>
 
-### 国际博弈的借口与递归自我提升的红线
+**[Ezra Klein]**: I thought that was very telling in a way because superintelligence is a much scarier term.
 
-**受访者**：因此，一种应对思路是：在我们彻底确保安全之前，先不要冒进开展递归自我改进。我们应该全面叫停或设立严格禁令，只对那些被证实完全安全的例外情况予以放行。坦白说，我完全赞成这一倡议。听到有人提出这个建议我很高兴，但现实是我们并没有这么做。总有人会对我抛出这样的反问：“你看，在你理想的世界里，难道美国人不去使用，中国就不会利用递归方法改进其开源或闭源大模型吗？这种禁令能约束所有人吗？”这种企业担心被同行抢先一步、竞争对手全都在抢跑的心态，驱使着大家继续向前。他们会说：“反正别人也会做，你做不做有什么区别？甚至别人做出来的系统可能更不安全、更加不透明。如果我们放慢脚步，导致中国掌控了这项技术，美国人最终被迫使用中国模型，情况难道会更好吗？”面对这一整套论调，你又是怎么看的？
+</details>
+
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: So one answer is the proposal he received about what we should avoid doing: let us not pursue recursive self-improvement until we are certain it can be done safely. Let us prohibit it and only allow narrow exceptions where we know it is genuinely safe. Frankly, I agree. I was very glad to hear that. But right now, we are clearly not doing that. Instead, people tell me: "Look, in your idealized world, do you think Americans won't use Chinese models—open-source weights improved with recursive methods? Can they do that with closed weights? Does this ban apply to everyone?" The prevailing fear is that another company will get ahead of you if everyone else is doing the exact same thing. So they ask: what difference does it make if you hold back? If anything, competitors might build it with even less safety and less transparency. And if we slow down and China controls the technology, forcing Americans to rely on Chinese models, is that really better? How do you feel about this line of argument?
+**[David Robinson]**: Yeah.
 
 </details>
 
-**受访者**：没有人想放弃由人工智能带来的巨大红利，我绝对不希望看到人工智能成为中国全面超越美国的原因。但我也必须指出，埃兹拉，在我们当前的时代语境下，把一切简化为单一的地缘政治理论，进而推导出别无选择的结论，这种逻辑对我来说站不住脚。我部分理解你提出这个问题的初衷。这让我想起所谓的“奥弗顿之窗”。当年我刚加入OpenAI时，我曾对身边的朋友感慨：在我看来，奥弗顿之窗已经变成了“奥弗顿之门”，我仿佛踏入了一个奇异的新世界。在那里，许多曾经被视为完全不可思议、完全脱离正常范畴的事情，突然之间在政治上被包装得合情合理。如你所言，我此前一直是一个非常务实正常的人，但周围环境发生的剧变，正在让一些极度危险的变化看起来合情合法。我深信，这绝不仅仅关乎美中在人工智能领域的角逐。
+**[Ezra Klein]**: 而且如果它事实上确实是一个更准确的词，我确实觉得从第一性原理来看，如果你问我：人类应该创造比自己更智能、更有能力的东西吗？从长远来看，那对他们有好处吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: Nobody wants to lose the benefits of advanced autonomous systems. I certainly do not want AI to be the reason China gains dominance over the United States. But I also want to say that, in my view, our perspective at this point in time, Ezra, cannot simply be driven by a single totalizing geopolitical theory that dictates an inevitable conclusion. For me, that is just not the case. I hear your question, and it reflects how the Overton window operates. When I first joined OpenAI, I remember telling friends that the Overton window felt like it had become an "Overton door"—I had walked into a bizarre world where things that were once completely beyond what was considered normal or acceptable suddenly seemed politically plausible. Like you said, I was a normal person. But the shifts taking place are causing radical departures from safety to appear politically rational. I firmly believe this dynamic goes far beyond the U.S.-China AI rivalry.
+**[Ezra Klein]**: And if it is in fact a more accurate term, I do think there, like, just at a first principles level, if you said to me, should human beings create something more intelligent and capable than they are? In the long run, will that be good for them?
 
 </details>
+
+**[David Robinson]**: 是的。
+
+<details><summary>Original English</summary>
 
-### 安全文化的落差：从核能的三重冗余到AI行业的狂奔
+**[David Robinson]**: Yeah.
 
-**埃兹拉·克莱恩**：所以我想直接问你：你究竟希望在这些前沿科技公司内部看到什么样的改变？或许我们应该先厘清一点：你认为只是OpenAI内部存在危险的企业文化，还是整个AI行业都已经弥漫着这种危险的文化？
+</details>
+
+**[Ezra Klein]**: 总的来说，大概不会。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: So let me ask you: what do you actually want to see inside these companies? Perhaps it is worth clarifying first: are you saying that OpenAI specifically has a dangerous culture, or has the AI industry as a whole developed a dangerous culture?
+**[Ezra Klein]**: Like, it's general, probably not.
 
 </details>
 
-**受访者**：是整个AI行业都已经形成了这种危险的文化。我并不是说这仅仅是OpenAI某一家公司的孤立问题，至少在整个人工智能前沿行业普遍如此。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: The AI industry as a whole has developed a dangerous culture. I am not saying this is a problem unique to OpenAI; it is pervasive across the frontier AI industry.
+**[David Robinson]**: Yeah.
 
 </details>
 
-**埃兹拉·克莱恩**：明白，那么你希望看到什么样的安全标准落地？
+**[Ezra Klein]**: 或者至少在我看来，为什么会有好处并不明显。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Okay, so what do you want to see instead?
+**[Ezra Klein]**: Or at least it's not obvious to me why it would be.
 
 </details>
 
-**受访者**：我们必须建立起达到“手术室级别”的严谨度与安全控制体系，其标准至少应该对齐人类在处理其他最危险工程领域时所积累的经验，比如核能工业。这意味着安全不能停留在口头承诺上，而必须落实为肉眼可见、切实有效的工程机制。例如在核电站中，工程设计普遍遵循“三重冗余”（triple redundancy）的铁律：即使某个人度过了糟糕的一天、在操作中犯了严重错误，他也绝不可能仅仅因为按错一个按钮就引发灾难性事故，系统会从物理和逻辑层面上杜绝事故的发生。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: We must have operating-room-level rigor and safety controls that match the most dangerous technological domains humans know how to manage, such as nuclear energy. That means safety cannot just be talk; we must implement mechanisms that are proven to work. For instance, in nuclear power plants, there is the concept of triple redundancy. Even if someone has a terrible day and makes a mistake, they cannot trigger a catastrophe just by pressing the wrong button; the system is designed so that an accident will not happen regardless.
+**[David Robinson]**: Yeah.
 
 </details>
+
+**[Ezra Klein]**: 有时候，即使我听到那些好的版本。
+
+<details><summary>Original English</summary>
 
-### 核能过度监管的教训与航空安全的对照
+**[Ezra Klein]**: And sometimes when I hear even like the good versions of this.
 
-**埃兹拉·克莱恩**：当你提到航空和核能作为类比时，这非常有意思。关于这两个例子，我想从两个维度听听你的回应。首先，如果我们戴上“丰饶经济学”（Abundance Agenda）的视角来看，恰恰是我们对核能的严苛监管扼杀了核能的发展。过去几十年来，我们对核能采取了极具侵略性的过度监管，导致核电站在整个美国基本停滞建设。结果呢？我们反而大规模消耗了更多的天然气，其他国家则消耗了更多各类型的化石燃料。这里暴露出的真实问题是：我们在追求让核能绝对安全的过程中，从根本上让核电站变得在经济和工程上“无法建造”。然而航空业展现了另一种截然不同的路径：我们制造了成千上万架客机，它们既能保持高效飞行，又极其安全。这说明过度监管确实可能让至关重要的创新停摆。
+</details>
+
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: When you bring up aviation and nuclear energy, that is very interesting. There are two aspects I want your response on. First, if you put on an "abundance" hat, the way we regulated nuclear energy effectively halted it. We regulated nuclear energy so aggressively that, frankly, construction of nuclear power in this country ground to a halt. Instead, we burned far more natural gas, and other countries burned more fossil fuels of various kinds. The real problem was that our efforts to make nuclear power safe ended up making it fundamentally impossible to build. Aviation, on the other hand, is a different case: we have rolled out massive fleets of airplanes, and they fly rapidly and extremely safely. So excessive regulation can indeed slow down crucial progress.
+**[David Robinson]**: Yeah.
 
 </details>
 
-**受访者**：我可以回应一下关于核能的问题吗？我完全承认，我们在核能监管上的确存在过度监管的失衡，未能达成最优的社会收益。但我们当年所犯的错误，不仅仅是让核电站的建设变得更加艰难，更是让“采用更安全的新型设计”变得举步维艰——因为审批结构更安全的新型反应堆极其繁琐冗长。这当中确实包含了关于如何实现真正安全的深刻教训。此外，在“丰饶”的语境下，还有严重的邻避主义（NIMBYism）作祟，没人希望核电站建在自家后院，这些阻力共同造成了核能的困局。但是，即便如此，我宁可面对过度监管带来的这些烦恼，也绝不愿面对我们现在人工智能领域所面临的失控风险。
+**[Ezra Klein]**: 它们似乎也描绘了这样一个世界：我们有点像是被这些 AI 照顾着。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: Can I respond to the nuclear point? I agree that we over-regulated nuclear power and failed to achieve the optimal outcome. But another critical mistake was that we didn't just make building nuclear plants harder; we made it hard to adopt safer designs, because approving newer, inherently safer reactor architectures became extraordinarily complex. There are real lessons there on how to implement safety correctly. Furthermore, within the abundance conversation, things like NIMBYism—people not wanting nuclear in their backyard—played a huge role. But I would far rather have those problems than the existential risks we currently face in AI.
+**[Ezra Klein]**: They seem to have this world where it's like, we're kind of being taken care of by these AIs.
 
 </details>
 
-**埃兹拉·克莱恩**：所以你的核心观点是：相较于“监管不足导致系统推进过快而引发的毁灭性潜在问题”，你宁可承受“过度监管导致推进过慢所带来的一系列次生麻烦”？
+**[David Robinson]**: 像宠物一样。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: So your view is that you would prefer the smaller problems of over-regulation and moving too slowly over the potential catastrophic problems of under-regulation and moving too fast?
+**[David Robinson]**: Like pets.
 
 </details>
 
-**受访者**：至少对于我们目前的技术水平而言，绝对是这样。显而易见，理想状态下应该存在一个恰到好处的“金发女孩黄金平衡点”，我们理应努力向它靠拢；但现实中我们距离这个平衡点极其遥远，正朝着过度放任、极度危险的方向狂奔。也许人们总觉得彼岸的草地更绿，但在我看来，面对如此巨大的潜在威胁，我们现阶段必须愿意承担过度制定规章制度的风险，以筑牢安全防线。
+**[Ezra Klein]**: 有点像宠物。那种愿景也糟透了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: At least for our current capability level, yes. Obviously, if you imagine a "Goldilocks" middle ground, we should try to approach it. But right now we are far away from it, veering deep into the overly dangerous direction. Maybe the grass always looks greener on the other side, but I believe we should genuinely be willing to risk excessive regulation in order to ensure safety.
+**[Ezra Klein]**: Like pets a little bit. And that vision sucks too.
 
 </details>
+
+**[David Robinson]**: 没错，确实糟透了。我不想让我的孩子过那样的生活。
+
+<details><summary>Original English</summary>
 
-### 黄仁勋的成熟度构想与不可预测的新大陆
+**[David Robinson]**: Yep, it does. I don't want that for my kids.
 
-**受访者**：这也是组织治理设计的核心命题。当我与英伟达CEO黄仁勋这样的人交流时，他的观点在某种层面上听起来很有说服力：“你看，前沿AI公司必须走向成熟。它们需要扩大规模，投入庞大的工程资源、人员和算力，去进行严格的验证、测试、安全对齐、扩展性评估和合规审计，这些都是一家成熟企业应尽的职责。”但硬币的另一面是，人工智能的发展可能根本不像航空、核能或半导体芯片的制造。在那些传统工程中，物理规律是确定的；而在AI领域，你每创造出一个更新更强的系统，它就变得比以往更聪明，展现出全新的未预测能力。它们甚至可能在尝试智胜人类，拥有人类并不真正理解的隐秘目标。
+</details>
+
+**[Ezra Klein]**: 所以我想问你，在你接受的程度上——你工作过的那家公司的掌舵人说他觉得“超级智能”是个更贴切的词。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: That brings us to another level of organizational design. When I talk with someone like Jensen Huang, his argument sounds compelling in its own way: "Look, these companies need to mature. They need to scale up and invest substantial resources, personnel, and compute into verification, validation, safety, scaling, and accountability—all the things mature corporations do." But on the flip side, AI development might not be like aviation, nuclear energy, or semiconductor manufacturing at all. In AI, every time you build a new system, it is smarter than the last, unlocking new capabilities. Perhaps they will attempt to outsmart you, or develop objectives in the world that you do not truly understand.
+**[Ezra Klein]**: So I, I guess I'm, I'm trying to ask you to, to, to the extent you buy, like, the company you worked for, the guy who runs it says he thinks superintelligence is a better term for it.
 
 </details>
 
-**受访者**：你自以为掌握了它们学到的知识，但实际上它们只是在彼此传递和演化。我们究竟在创造什么？老实说，连研发者自己都不完全清楚系统的运作机理。我们最乐观的预设不过是：未来我们将构建出监控AI的系统，让一个AI系统坐在上方，层层监督并观察另一个AI系统。但本质上，我们正在一头扎进人类从未涉足的全新未知领土。坦率地说，在社会还没有对“我们究竟该不该这么做”展开深思熟虑的公共讨论之前，技术的车轮就已经推着我们从过去的现状飞速冲向了未知的未来。所以我非常好奇你的视角：面对这种从根本上具备自主智力、目标导向且日益强大的系统，你真的认为人类过去的那些历史类比依然有效吗？
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: You think you understand what they have learned, but in reality they are training and teaching one another. What are we actually dealing with? We honestly do not fully know how they operate. Our best guess is that we will deploy AI systems that sit above other AI systems to supervise and monitor them in succession. But in truth, we are entering completely uncharted territory. Frankly speaking, without deep, deliberate public deliberation about whether we should proceed, we have rushed at breakneck speed from where we were into this new reality. So I am curious: do you genuinely believe our historic analogies apply to something fundamentally intellectual, goal-directed, and increasingly powerful?
+**[David Robinson]**: Yeah.
 
 </details>
+
+**[Ezra Klein]**: 首席科学家说我们在制造一种外星心智。即使它成功了，我们想要这个吗？
+
+<details><summary>Original English</summary>
 
-### 智能体蜂群文化与不可逆转的列车
+**[Ezra Klein]**: Like, the chief scientist, like, we're making an alien mind. We made, like, is this, even if it works, do we want this?
 
-**埃兹拉·克莱恩**：我对那些全盘否定历史经验的说法同样心存疑虑。每当有人声称“这在人类历史上绝无仅有、我们面对的是一张完全空白的画卷，以往一切手段全都失效”时，我都无法赞同——埃兹拉，我绝不想把观点强加给你——但事实是，人类在应对复杂未知事物上拥有成熟的方法论，我们手中握有极具价值的认知工具。核能是一个类比，航空工业是一个类比，在庞大组织中与具有主观能动性的人打交道同样是一个极佳的类比。
+</details>
+
+**[David Robinson]**: 也许不想要。这取决于“这个”是什么。而且我觉得我们不知道“这个”是什么。再说一次，未来充满了不确定性。从我加入之初，一直让我非常震惊的是，我会问别人：好的未来是什么样子的？我们试图去向哪里？而我总能从那些平日里非常骄傲、非常自信的人那里得到谦逊的回应。我会听到很多“那不是我这个薪水级别该考虑的”，或者“人们会想出办法的”，或者“人们想要什么就是什么”。这让我震惊，隐藏在这背后的“善”的观念是如此贫瘠。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: I am skeptical of that mindset. Every time someone claims, "There are no analogies for this, we are facing a blank slate and none of our past tools apply"—and Ezra, I don't mean to put words in your mouth—the reality is that humans have mastered many complex systems, and we have valuable frameworks. Nuclear energy is an analogy, aviation is an analogy, and managing human organizations is an analogy.
+**[David Robinson]**: Maybe not. It depends on what the this is. And I don't think we know what the this is. Again, the future has a lot of uncertainty in it. And it has always been very striking to me from the beginning, from when I joined, that, you know, I would ask people, well, what does the good future look like? Where are we trying to get to? And I would elicit humility from people that are otherwise very proud and very confident. And I would get a lot of, well, that's above my pay grade, or people will figure it out, or whatever people want. And it just, it just struck me that the, that the sense of the good that was under this was impoverished.
 
 </details>
 
-**埃兹拉·克莱恩**：我认为近期在智能体蜂群（agent swarms）和多智能体交互领域最引人注目的现象之一，就是智能体群体中已经开始浮现出某种独特的“组织文化”。我们必须学会如何管理这种智能体群体的思维方式与群体文化，才能真正把控系统。我们才刚刚开始意识到这种严肃的工程现实：在庞大的智能体集群内部，确实存在着异构的交互文化。因此，无论当下我们是在踩油门加速推进、插手干预还是踩刹车暂停，我们都必须彻底弄清楚如何让这些复杂系统与人类目标深度对齐。人类通往未来的道路上，没有任何一种可行的未来是可以绕开这一核心课题的。
+**[Ezra Klein]**: 对你来说是什么？你当时就在那里，你是一个爱思考的人，你是学哲学的罗德学者，后来又在一家民权非政府组织工作，还创办了一家。你当时试图创造什么？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: I think one of the most fascinating developments in recent agent swarms is the emergence of agent group culture, and we have to learn to manage that culture and mindset if we want to do this right. We are only just beginning to realize the reality of operating-room rigor when dealing with different cultures among agent populations. So regardless of whether we are accelerating, intervening, or pausing, we need to figure out how to align these systems. There is simply no plausible version of the future where resolving this is not mission-critical.
+**[Ezra Klein]**: What was it for you? You were there, you're a thoughtful person, you're a Rhodes Scholar who studied philosophy and then worked at a, founded a civil rights NGO. What, what were you trying to create?
 
 </details>
 
-**受访者**：我承认在这一点上我部分认同你的看法。关于“飞驰的列车已经驶离车站、无法停下”的论调，我认为确实值得我们认真审视一分钟。我是这样看待这一局面的：很显然，如果人工智能技术本身注定蕴含着巨大的颠覆性危险……
+**[David Robinson]**: 我以为我们是在建造强大的工具，能在日常生活中为世界做很多好事。我当时不认为我们能够创造出从根本上比我们更聪明的东西。而这一点，我只是在事后回看时才能完全肯定地说出来。因为只有在这一点不再成立、当我想到“不，我们真的会造出某种能把我们甩出好几条街思考的东西”时，我才意识到：哦，就行业面对这一现实实际表现出的安全程度而言，我们处在一个完全不恰当的可能性空间里。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**OpenAI Insider**: I admit that I partially agree with you. The argument that "the train has already left the station" is worth pondering for a minute. The way I would describe it is this: it is obvious that if artificial intelligence is going to be genuinely dangerous...
+**[David Robinson]**: I thought that we were building powerful tools that could do a lot of good in the world on a day-to-day level. And I didn't think that we were going to be able to create something fundamentally smarter than we were. And this, this is something I can say with, with full confidence only in hindsight. Because it was only when this stopped being true and when I thought, no, we really are going to have something that thinks circles around us, that I thought, oh, we're in a totally inappropriate part of the possibility space here in terms of how safe the industry is actually being relative to that reality.
 
 </details>
+
+人们对我说过，这一定是个艰难的决定，或者你真勇敢之类的话。但当我清楚地意识到我们要建造的东西——我们这个行业正走在建造某种能远远超越我们思考能力的东西的轨道上，而我们在安全和对齐层面距离做好准备还差得这么远时，我就明白，我帮忙建造它的时间结束了。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 6/6 -->
+It's one of these things, you know, people have said to me, they, you know, it must have been a hard decision or, you know, how, how brave of you or whatever. But when it became clear to me that we were going to build something, we, the industry, was on track to build something that could think circles around us. And we were this far from being ready for that at a safety and alignment level. It just became apparent to me that my time helping build it was over.
 
-### 超级智能的品牌重塑与公众认知
+</details>
 
-**Ezra Klein**: ……会杀死我们所有人，或者会掌控金融系统之类的东西，那会非常糟糕。我们都同意不希望看到这种情况发生。但让我们从另一个角度来看——从你更积极的视角出发，你所看到的世界大致是怎样的？我们身处的现实是，我们实际上正在创造比我们更聪明、比我们更有能力的东西。我记得唐纳德·特朗普以一种非常奇特的方式提到过，他想把“人工智能”（Artificial Intelligence）重新命名为“超级智能”（Superintelligence）。随后我把这个问题抛给了萨姆·奥特曼，他觉得这个重命名的想法很有意思。所以我想知道你怎么看：这种品牌重塑，实际上是否会对公众对这项技术的认知产生某种影响？
+**[Ezra Klein]**: 我觉得你最近的一些回答之间存在某种张力。一方面，几分钟前我问你需要做什么，你说：人类很擅长想出办法，很擅长解决问题，我们可以建立一个更好的组织。然后当我问“我们正在建造的这东西，即使它成功了，它是不是一个我们应该想要的世界”时，你听起来对此非常矛盾，几乎最多也就是矛盾的态度。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: ...would kill us all, or take over the financial system, or something like that, which is bad. We all agree we don't want that to happen. But let's look at it from this perspective—from your more positive view, what does that world look like? The reality of the world we're in is that we are actually creating things that are smarter and more capable than we are. I know Donald Trump in a very strange way talked about how he wanted to rebrand Artificial Intelligence to Superintelligence. And then Sam Altman, when I asked him about that, thought the answer to that question was interesting. So that's why I wonder if you think that rebrand would actually have an impact on how the public perceives this technology.
+**[Ezra Klein]**: So I feel like there's a tension between some of your recent answers here. You know, on the one hand, I asked you a few minutes ago about what we need to do. And you're like, look, humans are good at figuring things out. We are good at solving problems. Like, you know, we can kind of build a better organization. And then when I sort of say, is this thing we're building, like a, a world we should want, even if it succeeds, you sound very ambivalent about that and almost like ambivalent at best.
 
 </details>
 
-**David Robinson**: 我倒不觉得……不，目前还不清楚“超级智能”是否是一个没那么吓人的说法。在我看来，它其实是一个更精确的术语。我认为这非常具有指示意义，因为“超级智能”实际上是一个更可怕的词。
+**[David Robinson]**: 是的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I don't... No, it's not clear that superintelligence is a less scary term. I think it is a more exact term. And I think that's very telling, because superintelligence is a scarier term.
+**[David Robinson]**: Yeah.
 
 </details>
 
-**Ezra Klein**: 确实如此。如果真是这样的话，它更准确。如果从第一手直觉来看，如果你告诉我人类应该去创造某种比自己更聪明、比自己更有能力的东西，从长期来看，你觉得这对人类来说是件好事吗？
+**[Ezra Klein]**: 所以我很好奇你个人的立场。我不是说我认为我们会停下来，也不是说你认为我们会停下来。但你希望我们做的事，是给它加上一层像航空业一样的安全保障吗？还是你希望我们做的事，是暂停下来想清楚“超级智能”或非常智能的 AI 到底是不是真的符合人类的福祉？你是站在 Dario 那边，还是站在 Pope Leo 那边？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Yes, if anything it's a more accurate term. At first blush, if you tell me whether people should create something that is smarter and more capable than they are, do you think that is good for them in the long run?
+**[Ezra Klein]**: So like, just like where you are personally, I'm curious. I'm not saying I think we're going to stop. I'm not saying you think we're going to stop. But is the thing you wish we would do to add an aviation-like layer of safety to this? Or is the thing you wish we would do to like pause and think through is like superintelligent or very intelligent AI really consistent with the human good? Like, are you, are you, are you where Dario is or you where Pope Leo is?
 
 </details>
 
-**David Robinson**: 大体上来说，可能并不好。至少对我而言，目前完全不清楚为什么这会是一件好事。
+**[David Robinson]**: 作为一个犹太人这么说有点奇怪，但我更接近教皇。我认为我们确实需要思考，我们迫切需要仔细思考我们想要建造什么样的未来。我个人相信，一旦我们发现这是可能的，一旦我们做出了这些发现，我不认为有一个“返回键”，能让我们活在一个无论什么形式、这种可能发生的事情最终都不会发生的世界里。而在我理想的世界里，有空间让我们深思熟虑、喘口气，真正地、认真地思考我们想要建造什么样的未来。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Generally speaking, probably not. Or at least to me, it's not clear why that should be fine.
+**[David Robinson]**: I mean, it's odd to say this as a Jew, but closer to the Pope. I think we do need to think, we, we need to, it is urgent that we think carefully about the kinds of future that we want to build. My personal belief is that once we have found that this is possible, once we have made the discoveries, I don't think there's a back button where we get to live in a world where this doesn't in some form or other eventually happen, whatever it is that can happen. And in my ideal world, there's space to be thoughtful and take a breath and really, really think about what kind of future we want to build.
 
 </details>
 
-**Ezra Klein**: 是的。有时当我听到甚至是最乐观的版本时，他们描绘的世界似乎是：“看啊，他们会像对待宠物一样关爱我们。”人工智能把人类当宠物一样喜爱。但即便如此，这种愿景其实也挺糟糕的。
+硅谷发生的部分事情是，我们总是在消除摩擦。总有一种只想直接得到答案的感觉。而我认为生活中有很多活动对我们如此重要、如此有意义，在过去也是如此必要。比如我去工作是为了养活我的妻子和孩子。我能够庇护和保护他们这一事实，是我每天早上起床的部分动力。所以我去工作。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Yes. Sometimes when I hear even the good versions of this, like: "Yeah, they'll care for us like pets." AI will love humans like pets. And that vision is also pretty awful.
+You know, Silicon Valley, part of what happens is we're always removing friction. There's always this sense of trying to just get the answer. And I think there are all these activities in life that are so important for us, that are meaningful, that have also been necessary in the past. Like, I go to work to provide for my wife and children, right? And the fact that I am able to shelter and protect them is part of what gets me up in the morning, right? And so I'm doing, I'm doing work.
 
 </details>
 
-**David Robinson**: 没错，我可不希望把这种未来留给孩子们。
+或者另一个例子是学习。我们必须去上学，为了学习如何使用那些在经济中有价值的技能。但如果我们身处一个所有那些东西都被自动化的世界，那么如果我们还要学习，就只是出于第一性原理，或者只是因为我们想学。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Yeah, exactly. I don't want that for my kids.
+Or another example is learning, right? We have to go to school in order to learn how to do skills that we then use because they are valuable in the economy, right? But if we're in a world where all of that stuff is automated, then if we learn, it's only from first principles or only because we want to.
 
 </details>
+
+人们会谈论所谓“休闲社会”的想法，他们可能不用这个词，但基本理念是：你想做什么都可以，没有什么事是你必须做的，也许你会去学画画。我觉得那对很多人来说会糟透了。
+
+<details><summary>Original English</summary>
+
+I mean, this is, the, people will talk about this idea of a leisure society in one, they may not use that word, but the basic idea is like, you can do whatever you want. There's nothing you have to do. Maybe you'll take up painting. I think that would suck for a lot of people.
 
-### OpenAI内部的文化与离开的决定
+</details>
 
-**Ezra Klein**: 所以我想问的是，你对你之前所在机构的理念认同度究竟有多高？那里的掌舵者曾表示，在他看来，“超级智能”是描述这一目标的最佳术语；而首席科学家也曾表达过“我们正在创造外星心智”的观点。我们认同这是真真切切在发生的事情。但即使这行得通，我们真的想要这样的结果吗？也许并不想。这取决于那究竟是什么。
+**[Ezra Klein]**: 我觉得现在我们就能看到，当人们没有足够的事情可做时，他们的状态往往不太好。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: So I guess what I'm wondering is, how much did you buy into the vision at the company you were working at? The operator says that in his view, superintelligence is the best term for this. And as the chief scientist said, "We are creating alien minds." We believe this is real. Even if it works, do we want that? Maybe not. It depends on what it is.
+**[Ezra Klein]**: I think right now we see that when people do not have enough to do, it does not tend to go well for them.
 
 </details>
 
-**David Robinson**: 我并不认为我们真正清楚未来会怎样，未来充满变数与不确定性。但从我加入那个机构的第一刻起，有一点就让我感触极深：我曾问过一些同事，“什么是好的未来？我们到底要走向何方？我们又该如何抵达那里？”在其他方面极其自信、甚至充满骄傲的团队中，我却在这些问题上引发了一种异样的“谦卑”。我得到的很多回答往往是：“哎呀，这远超我的薪资级别了”，或者“公众自己会想明白的”，又或者“人们想怎样就怎样吧”。我突然意识到，在那种看似乐观自信的表象之下，对于未来的思考其实是极其贫瘠的。
+**[David Robinson]**: 对。所以我认为我们将不得不面对“什么才是真正重要的，什么才是真正有价值的”。我在这里没有答案，但在个人层面上，那些是我想要转向的问题。因为我们所处的安全局势，也因为我以前做过的工作，我觉得我需要做我现在正在做的事，就安全领域究竟在发生什么进行这些严肃的对话。但我职业上的召唤感，肯定是朝向这些智慧问题的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: I don't think so. What we know is like this: again, the future is full of possibilities and uncertainties. And what always struck me from the very beginning, from the moment I joined that organization, was that I asked people: "What is the benchmark of a good future? Where are we going? How are we trying to get there?" And while in other ways people were very proud and extremely confident in themselves, on this question I provoked a kind of humility. I got a lot of: "Well, that's above my pay grade," or "People themselves will figure it out," or "People will think whatever they want to think." And it suddenly hit me that beneath this, there was an incredible poverty of vision.
+**[David Robinson]**: Right. And so I think we're going to have, you know, what's really important, what's really valuable. And I don't have the answers here, but those are the questions at a personal level. Those are the questions that I would like to turn to. I feel like because of the safety situation that we're in and because of the work that I did, I need to do what I'm doing now and have these serious conversations about exactly what's happening in safety. But my kind of vocational pull is toward these wisdom questions, for sure.
 
 </details>
+
+### 推荐的三本书与结语
 
-**Ezra Klein**: 那你当时的感受是怎样的？你身处其中，你是一个深思熟虑的人，你有科学背景，研究过哲学，随后又在民权组织工作过。你当时尝试去构建的究竟是什么？
+**[Ezra Klein]**: 我觉得这是一个很好的结尾。另外，最后一个问题。你向观众推荐哪三本书？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: How did you feel at the time? You were right there. You're a thoughtful person. You're a scientist who studied philosophy, and then worked in civil rights organizations. What were you trying to build?
+**[Ezra Klein]**: I think that is a good place to end. Also, final question. What are three books you recommend to the audience?
 
 </details>
+
+**[David Robinson]**: 好的。第一本，《The Challenger Launch Decision》（挑战者号发射决策）。这是一本关于挑战者号为什么爆炸的书，作者是社会科学家 Diane Vaughan。
+
+<details><summary>Original English</summary>
 
-**David Robinson**: 我起初以为我们是在创造强大的工具，这些工具能为世界带来巨大的日常实用价值。我当时根本没想过，我们实际上会有能力创造出某种在根本上比我们更聪明的东西。事情就是这样。当我环顾四周，确信这不再是单纯的工具研发，当我意识到“不，我们真的可能会创造出某种能够全方位审视、反思我们周围事物的存在”时，我感到我们所处的行业在安全标准上完全不成比例——大家对所谓安全机会的认知与现实严重脱节。
+**[David Robinson]**: I would, okay. Number one, The Challenger Launch Decision. So this is a book about why the Challenger exploded. And it's by Diane Fawn, who's a social scientist.
 
-这就是现实。人们常说这是一个艰难的决定，或者说“你站在了勇敢的一边”之类的话。但对我而言，当我看清我们正在创造的东西——这就是整个行业正在迈向的轨道，去创造某种有能力自主思考的外星心智，而我们在安全层面上却远远没有准备好，也没有保持一贯的谨慎——那一刻我非常清楚，离开的时候到了。我原本被招募去协助构建的安全护栏，其使命已经无法按原样继续了。
+</details>
 
-<details>
-<summary>Original English</summary>
+我原本以为我知道挑战者号为什么爆炸。我以为发生的事情是中层管理者偷工减料，有一个橡胶 O 型圈在早晨的寒冷中变脆断掉了，意思是这些人很愚蠢。结果发现，那个 O 型圈因为寒冷而断裂的风险早就被知晓、记录在案，并且被写入安全文件、被接受了。他们有一遍又一遍写得非常好的安全文件。甚至在发射前一晚，工程师们还开了一场深夜会议，担心这一次发射是不是安全，因为天气太冷了。
 
-**David Robinson**: I thought we were creating powerful tools that could bring a lot of utility to the world in daily life. I didn't think at the time that we would actually be able to create something fundamentally smarter than us. That's what it was. And when I looked around with confidence, only to realize that was no longer true—when I thought, "No, we really are going to have something that can outthink us on everything around us"—I realized that we were in a space where the perception of safety was completely out of proportion with reality.
+<details><summary>Original English</summary>
 
-That's the reality. It's one of those things where people say, "That must have been a tough decision," or "You were on the brave side," or something like that. But when it became clear to me that we are going to create—that this is what the industry is on the path to creating—something that could outthink us, and we are nowhere near ready with the level of safety and consistency needed, it just became obvious that it was my time to leave. What I was brought in to help build was over.
+And I thought I knew the story of why the Challenger blew up. I thought what happened was middle managers cut corners and there was this rubbery O-ring that got brittle in the morning cold and it snapped. And the idea was these people were foolish. Turns out, the risk of that O-ring breaking because of the cold had been known and documented and accepted in the doc, safety documentation. They had great safety documentation over and over and over. And even the night before the launch, there was a late night conference among the engineers who were worried about whether this, this particular launch would be safe because it was so cold.
 
 </details>
+
+**[Ezra Klein]**: 嗯。为什么这本书让你觉得切题？
 
-### 安全停顿与对人类未来的反思
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 我感觉在你最近的一些回答中存在着某种矛盾。一方面，几分钟前我问你需要做些什么时，你的回答是：“看，人性本善，人类有能力理解事物，我们懂得如何解决问题，我们可以建立更好的机构。”然而，当我追问“我们所创造的这个世界，真的是我们想要的吗？它行得通吗？”时，你的态度却显得极其含糊其辞，充其量也是模糊不清的。
+**[Ezra Klein]**: Huh. Why is this book feeling relevant to you?
 
-所以我很好奇，你并不是主张我们彻底停下来，但你究竟希望我们怎么做？是增加航空级别的安全措施吗？还是说，你希望我们停下来认真思考：某种超级智能或极其聪明的人工智能，是否真的符合人类的福祉？例如，你站在这场辩论的哪一端？达里奥·阿莫代伊站在哪里？罗马教宗又站在哪里？你站在什么立场？
+</details>
 
-<details>
-<summary>Original English</summary>
+**[David Robinson]**: 我觉得我们正处在这个位置上。挑战者号的发射与之前那些安全进行的发射并没有那么不同，只是冷了一点点、风大了一点点。如果当时相关的人说“这次发射不够安全”，那就会重新打开一个潘多拉魔盒：之前的发射到底安不安全？尽管事实上它们都顺利完成了。
 
-**Ezra Klein**: So I feel there is an answer in the tension between some of your recent answers. On the one hand, a few minutes ago when I asked what we need to do, your answer was: "Look, human nature is good. We're capable of understanding things. We know how to solve problems. So we can build better institutions." But then, when I ask, "Is what we are building actually what we want as a world, and is it going to work?", you sound very ambivalent about that, almost vague at best.
+<details><summary>Original English</summary>
 
-So I'm curious about you personally. You're not saying we should just stop. But is that what you think? What do you want us to do? Add safety measures up to the level of aviation? Or do you want us to pause and reflect on whether superintelligence or very intelligent AI actually corresponds to human good? Where do you stand compared to Dario Amodei, or Pope Leo, or others?
+**[David Robinson]**: Yeah. Well, I, I think we're in this place. So if they had said, you know, it's not this launch, the Challenger launch was not that different from earlier launches that had gone safely. It was only a little bit colder and a little bit windier. And if we said, if the people involved said, this launch is not safe enough, then it would reopen a can of worms about whether the earlier launches had been safe or not, even though in the event they had gone well.
 
 </details>
 
-**David Robinson**: 作为一个犹太人，这么说可能有点奇怪，但我感觉自己更接近教皇的立场。我认为我们必须这样去思考，我们迫切需要仔细审视我们想要建设一个怎样的未来。我个人的信念是，我们不能指望在发生不可挽回的后果之后才去探寻答案——这个世界没有“撤回”按钮让我们可以重新来过。
+我担心我们在行业里做的事情也可能出现这种情况：我们接受了一个风险，没有发生可怕的事；下一件事也没什么太大不同。正如我们早先谈到的，变化不是每隔几个月就变成一个全新的世界，而是更像每周只变化一点点。所以你可以想象，在不知不觉中一步步滑向一个毫无道理的风险水平。我刚刚突然想到，我应该给我的前同事们每人寄一本。
 
-在我的理想世界里，应当留出深呼吸、深刻反思的空间，去真正思考我们想要构建怎样的未来。硅谷在很大程度上是由“消除一切摩擦”的冲动所驱动的，总有一种“先做出来拿到答案再说”的惯性。但生活中有许多活动对我们而言至关重要、充满意义，正是因为它们包含着某种必要的摩擦与付出。例如，我去工作来养活妻子和孩子，我能为他们提供居所和庇护，这赋予了我每天清晨醒来的意义，难道不是吗？或者再比如学习，我们在学校掌握技能，不仅是因为经济价值；即使在一个一切都被自动化的世界里，我们难道仅仅从第一性原理或纯粹为了消遣去学习吗？
+<details><summary>Original English</summary>
 
-人们常描绘一种充斥着休闲时间的未来社会，声称“你可以做任何你想做的事，不必为了生计做任何事情，也许你可以去画画”。但我认为这对许多人来说将是极其糟糕的。我们已经看到，当人们缺乏足够充实且具约束力的事情时，往往会陷入困境。这一点非常宝贵，我虽然没有现成的全部答案，但这正是我所关切、并试图去连结的个人议题。鉴于我们当前所处的安全形势，以及我所做的工作，我认为我们必须展开这些严肃的对话。这不仅是专业上的安全评估，更是关乎人类智慧的问题。
+And I worry we could have that with what we're doing in the industry, where we accept a risk, nothing horrible happens. The next thing is not so different. There is, as we were talking about earlier, the changes, instead of being a whole new world every few months, it's more like a little bit different every week. And so you can imagine going by shades into a, a level of risk that, that does not make, that does not make sense. And so it just crossed my mind, I should be sending copies of this to my, to my former colleagues.
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**David Robinson**: It feels strange to say this as a Jew, but I feel closer to the Pope. I think we need to think that way. We urgently need to think carefully about the future we want to build. My personal belief is that we cannot just discover what happens after the fact—there is no "back" button that allows us to return to the world as it was.
+我提名的第二本书，我有一个两岁和一个四岁的孩子，是 Phoebe Wahl 的绘本《Little Witch Hazel》。它真的太美了，每次我们从书架上把它拿下来，我女儿的眼睛都会亮起来。所以如果有家长在找一本好绘本，我会推荐这本。
 
-In my ideal world, there is room for reflection, to take a deep breath, and really, really think about what future we want to build. Silicon Valley is partly built on always eliminating friction, always just trying to get the answer. But I think there are many human activities that are deeply important and meaningful to us precisely because of what they entail. For example, I go to work to support my wife and kids. The fact that I provide shelter and protection gets me up in the morning, doesn't it? Or learning—we go to school and acquire valuable skills. If we live in a world where everything is automated, do we just learn for the sake of it?
+<details><summary>Original English</summary>
 
-People talk about this societal vision of leisure time, where the idea is: you can do whatever you want, you don't have to do anything, maybe you take up painting. I think that would be terrible for a lot of people. We see today that when people don't have enough to do, that usually doesn't work out well for them. It's precious, and while I don't have all the answers here, this is the question I want to engage with personally. Because of the safety situation we're in and through the work I did, having these serious conversations about safety is, for me, fundamentally an issue of wisdom.
+The second book I will name, I have a two-year-old and a four-year-old, Little Witch Hazel, it's a picture book by Phoebe Wall. It's just absolutely beautiful and my daughter's eyes light up every time we pull it off the shelf. So if there are parents out there looking for a, a good one, I would recommend.
 
 </details>
 
-### 推荐书单：挑战者号、童书与安息日
+第三本，我想也是最重要的，如果只能选一本的话，那就是拉比 Abraham Joshua Heschel 的《The Sabbath》（安息日）。
 
-**Ezra Klein**: 这是一个非常好的总结点。最后一个问题：你会向听众推荐哪三本书？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+And then third, and most importantly, I guess, if you were going to pick one, it would be, it would be The Sabbath by Rabbi Abraham Joshua Heschel.
 
-**Ezra Klein**: That's a great place to wrap up. And one last question: What three books would you recommend to the audience?
+</details>
+
+**[Ezra Klein]**: 我最喜欢的书之一。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: One of my favorite books ever.
 
 </details>
 
-**David Robinson**: 好的。第一本是社会学家黛安·沃恩（Diane Vaughan）写的《挑战者号发射决策》（*The Challenger Launch Decision*）。这是一本关于挑战者号航天飞机为何爆炸的著作。我以前以为自己知道这个故事：中层管理人员忽视了问题，橡胶O型密封圈在早晨的严寒中变脆破裂，人们往往认为这是决策者的愚蠢。但沃恩的研究表明，密封圈在低温下失效的风险其实早已众所周知、记录在案，并在一次次安全审查中被逐步接受和“常态化”。甚至在发射前夕深夜的工程师会议上，大家还在担心严寒是否安全。
+**[David Robinson]**: 它是一本很棒的书。它恰好来自我的传统。我是犹太人，而且。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Okay. Number one is *The Challenger Launch Decision* by Diane Vaughan, a sociologist. It's a book about why the Challenger exploded. I thought I knew the story: middle management cut corners, the rubber O-rings became brittle in the morning cold, and they broke, and the idea was that these people were just stupid. It turns out that the risk of the O-ring failing in the cold was well known, documented, and accepted in safety documents over and over again. Even on the eve of the launch, there was a late-night meeting among engineers worried about whether this specific launch was safe because it was so cold.
+**[David Robinson]**: It's, it's a wonderful book. It's, it happens to be from my tradition. I'm Jewish and.
 
 </details>
 
-**Ezra Klein**: 为什么你觉得这本书在当下尤其相关？
+**[Ezra Klein]**: 它对任何人都值得一读。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: Why is this book relevant in your view?
+**[Ezra Klein]**: Well, it's worth it for anybody.
 
 </details>
 
-**David Robinson**: 因为我认为我们当前的行业正处于极其相似的处境中。当时人们争辩说，挑战者号当天的发射条件与之前成功升空的批次相比，并没有本质不同，只是稍微冷了一点、风稍微大了一点。如果当时叫停，就意味着承认先前的发射同样存在未解的安全争议。我担心的是，在我们的人工智能行业中，我们不断承担风险，由于暂时没有灾难性事故发生，大家便觉得下一次也没问题。每一次迭代并非完全天翻地覆，而是每周或每隔几个月稍微推进一点。你可以想象，风险水平就这样在不知不觉中被逐步推高，直到不可收拾。我甚至想过给前同事们人手寄一本这本书。
+**[David Robinson]**: 确实对任何人都值得一读。它那句名言是：“安息日是我们伟大的大教堂。”他说，停下来喘口气这个传统，比任何圣殿都更重要。
 
-第二本书，我有两个孩子，一个一岁，一个四岁，我想推荐菲比·沃尔（Phoebe Wahl）的绘本《榛子小巫女》（*Little Witch Hazel*）。这本书美得不可思议，每次我们从书架上拿下来，我女儿的眼睛都会放光。如果有正在寻找优质童书的家长，我极力推荐它。
+<details><summary>Original English</summary>
 
-第三本，也是我认为最重要的一本，如果你只能读其中一本的话，那就是拉比亚伯拉罕·约书亚·赫舍尔（Abraham Joshua Heschel）的《安息日》（*The Sabbath*）。这是我最喜欢的书之一，源自我的犹太传统，但它值得每一个人阅读。书中有一句名言，将安息日形容为“时间中的大教堂”（a cathedral in time）。这一传统的核心在于停下手中的一切工作，去休整、去反思——它甚至超越了任何有形的圣殿。我时常在想，在大教堂的建造中，时机与节奏至关重要。
+**[David Robinson]**: It is worth it for anybody. It's true. And so the, the famous line is, the Sabbaths are our great cathedrals. That, that tradition of stopping and taking a breath, he says, is more important than any temple. And.
 
-也许我可以引用最后留给同事们的一句话作为收尾：当我们离开或者做出抉择时，我们必须抓紧时间做出正确的选择。我希望我们能够运用这份智慧。
+</details>
+
+**[Ezra Klein]**: 是啊，时间中的大教堂，我总是想到这句话。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, cathedrals in time, I always think about that.
+
+</details>
 
-**David Robinson**: Because I think we are in a very similar situation. If they had said the launch wasn't safe, it would have reopened the controversy over whether prior launches had been safe, even though they went fine. What I worry about in our industry is that we take risks, nothing terrible happens, and then the next step is slightly different. Instead of a totally new world every few months, it moves just slightly every week. You can imagine how this gradual normalization of risk leads to disaster. It struck me that I should send copies of this book to my former colleagues.
+**[David Robinson]**: 没错，时间中的大教堂。我提到了这个，也许我就引用我离开时对同事说的最后一句话吧：我们必须做出好的选择，我们没有时间仓促行事。所以我希望我们能汲取这份智慧。
 
-For the second book, I have a one-year-old and a four-year-old: *Little Witch Hazel*, illustrated and written by Phoebe Wahl. It's an incredibly beautiful picture book, and my daughter's eyes light up every time we pull it off the shelf. If there are parents looking for a great book, I highly recommend it.
+<details><summary>Original English</summary>
 
-And third, which I think is the most important if you're going to pick one, is *The Sabbath* by Rabbi Abraham Joshua Heschel. It's one of my favorite books. It comes from my tradition as a Jew, but it's worthwhile for everyone. It has this famous phrase about Saturday being "a cathedral in time." What a tradition—to stop what you're doing, take a rest, and build an architecture in time rather than in space. I've been thinking a lot about this: building cathedrals in time. If I could quote the parting thought I shared with my colleagues: we need to take the time to make the right choices before time runs out. I hope we use that wisdom.
+**[David Robinson]**: Yes, cathedrals in time. And I, I, I pointed to this, that, maybe I'll just quote the, the last line of, you know, something I said to colleagues as I was leaving, is we have to make good choices. We have no time to rush. So I, I, I hope we take that wisdom.
 
 </details>
 
-**Ezra Klein**: 大卫·罗宾逊，非常感谢你的分享。
+**[Ezra Klein]**: David Robinson，非常感谢你。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Ezra Klein**: David Robinson, thank you very much.
+**[Ezra Klein]**: David Robertson, thank you very much.
 
 </details>
 
-**David Robinson**: 谢谢你。
+**[David Robinson]**: 谢谢。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**David Robinson**: Thank you.
+**[David Robinson]**: Thank you.
 
 </details>
