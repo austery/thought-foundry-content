@@ -11,8 +11,8 @@ tags:
   - information-asymmetry
   - algorithmic-trading
   - data-processing
-title: \"Polymarket：从预测市场到AI情报中心，信息博弈的新战场\"
-summary: \"本文深入剖析了预测平台Polymarket如何演变为全球最精准的AI情报中心。通过分析顶尖人类玩家和AI驱动的交易策略，揭示了在金融博弈中，‘信息被迫说真话’的机制。文章强调，AI时代信息价值的核心在于‘处理能力’而非‘知晓’，并警示信息差的扩大及人机竞争的加剧。\"
+title: Polymarket：从预测市场到AI情报中心，信息博弈的新战场
+summary: 本文深入剖析了预测平台Polymarket如何演变为全球最精准的AI情报中心。通过分析顶尖人类玩家和AI驱动的交易策略，揭示了在金融博弈中，‘信息被迫说真话’的机制。文章强调，AI时代信息价值的核心在于‘处理能力’而非‘知晓’，并警示信息差的扩大及人机竞争的加剧。
 insight: ''
 draft: true
 series: ''

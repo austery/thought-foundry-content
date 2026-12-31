@@ -11,8 +11,8 @@ tags:
   - organizational-design
   - human-scale
   - future-of-work
-title: '"AI 时代的新材料与人的尺度：Notion 联合创始人 Ivan Zhao 的深度洞察"'
-summary: '"本文基于 Notion 联合创始人 Ivan Zhao 与 Reid Hoffman 的深度对话，探讨了 AI 作为重塑文明的新材料，如何颠覆知识工作和组织设计。核心观点包括 AI 降低了执行门槛，人类价值转向判断力、品味和价值观；AI 时代组织设计应回归“人的尺度”（Human-scale），避免技术效率取代人性关怀。对话还强调了持续重构、拥抱不确定性以及提出正确问题的关键性。"'
+title: AI 时代的新材料与人的尺度：Notion 联合创始人 Ivan Zhao 的深度洞察
+summary: 本文基于 Notion 联合创始人 Ivan Zhao 与 Reid Hoffman 的深度对话，探讨了 AI 作为重塑文明的新材料，如何颠覆知识工作和组织设计。核心观点包括 AI 降低了执行门槛，人类价值转向判断力、品味和价值观；AI 时代组织设计应回归“人的尺度”（Human-scale），避免技术效率取代人性关怀。对话还强调了持续重构、拥抱不确定性以及提出正确问题的关键性。
 insight: ''
 draft: true
 series: ''

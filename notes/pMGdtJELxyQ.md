@@ -11,7 +11,7 @@ tags:
   - investment-strategy
   - diversification
   - company-valuation
-title: \"投资大牛市将至？深度解析特斯拉、ASML、Netflix、PayPal 财报与多元化投资策略\"
+title: 投资大牛市将至？深度解析特斯拉、ASML、Netflix、PayPal 财报与多元化投资策略
 summary: 本期视频深度剖析了特斯拉、ASML、Netflix、PayPal等公司的最新财报，探讨了它们的财务健康度、盈利能力及市场前景。同时，视频也阐述了投资多元化的必要性与误区，强调了在能力圈内进行集中化投资的策略。
 insight: ''
 draft: true

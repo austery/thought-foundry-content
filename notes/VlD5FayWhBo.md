@@ -10,7 +10,7 @@ tags:
   - company-valuation
   - market-trends
   - investment-strategy
-title: '\"美股BABA 阿里巴巴只是死猫跳? (Dead Cat Bounce) 它未来还能涨回来么？ 唐石峻财富体验 #41\"'
+title: '美股BABA 阿里巴巴只是死猫跳? (Dead Cat Bounce) 它未来还能涨回来么？ 唐石峻财富体验 #41'
 summary: 本视频深入分析了阿里巴巴、Celsius、Me及台积电等多家公司。主播唐石峻结合自身经验与财报数据，评估了它们的财务健康、市场地位、增长潜力及投资价值。视频探讨了电商格局变化、金融服务在增长中的作用、科技公司国际化挑战，并强调投资成功依赖概率而非运气，核心在于少数几笔卓越的投资决策。
 insight: ''
 draft: true

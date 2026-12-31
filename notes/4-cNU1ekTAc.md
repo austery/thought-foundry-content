@@ -11,8 +11,8 @@ tags:
   - sparse-attention
   - agent-training
   - model-architecture
-title: \"GLM-5：智谱AI开源巨献，重塑大模型技术格局\"
-summary: \"本文深度解析智谱AI最新发布的开源大模型GLM-5。GLM-5在a16z的评估中被列为最佳开源模型，其技术报告揭示了多项创新，包括DSA稀疏注意力、完全异步的Agent RL训练框架及Slime RL基础设施。模型在混合专家架构、大规模数据训练及后训练流程上均有显著提升，使其在性能上逼近顶尖闭源模型，并推动了整个开源大模型生态的进步。\"
+title: GLM-5：智谱AI开源巨献，重塑大模型技术格局
+summary: 本文深度解析智谱AI最新发布的开源大模型GLM-5。GLM-5在a16z的评估中被列为最佳开源模型，其技术报告揭示了多项创新，包括DSA稀疏注意力、完全异步的Agent RL训练框架及Slime RL基础设施。模型在混合专家架构、大规模数据训练及后训练流程上均有显著提升，使其在性能上逼近顶尖闭源模型，并推动了整个开源大模型生态的进步。
 insight: ''
 draft: true
 series: ''

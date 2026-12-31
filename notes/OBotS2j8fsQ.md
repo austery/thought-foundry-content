@@ -11,7 +11,7 @@ tags:
   - software-development
   - trust
   - semantic-versioning
-title: '"当5不再大于4，我们还能相信什么：AI与软件时代的版本信任危机"'
+title: 当5不再大于4，我们还能相信什么：AI与软件时代的版本信任危机
 summary: 本期视频深入探讨了软件版本号规则在AI时代和平台生态中的混乱现状，从Semantic Versioning的黄金时代到AI模型、小程序的基础库版本命名混乱，揭示了这种混乱如何侵蚀开发者和用户的信任，以及数字版本号作为传播工具被滥用的现象。
 insight: ''
 draft: true

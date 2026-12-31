@@ -11,7 +11,7 @@ tags:
   - economic-policy
   - stock-market-strategy
   - income-distribution-reform
-title: \"川普胜选与A股投资预案：民粹主义、改革竞争与内需导向\"
+title: 川普胜选与A股投资预案：民粹主义、改革竞争与内需导向
 summary: 本文深入分析川普胜选对中国经济与A股市场的潜在影响。指出美国民粹主义的长期循环，川普的策略将更强硬，并强调中国必须进行体制性收入分配改革，以刺激内需、应对改革竞争。投资上建议聚焦内需消费与进口替代科技股。
 insight: ''
 draft: true

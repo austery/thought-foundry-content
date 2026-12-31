@@ -34,7 +34,7 @@ series: ''
 source: https://www.youtube.com/watch?v=QibWyMXvwvM
 speaker: Patrick Boyle
 status: evergreen
-summary: “Doge”计划本意是削减联邦支出，却因操作混乱、数据造假和战略误判而彻底失败。它暴露了将企业效率思维简单套用于复杂政府系统的危险，并揭示了政治表演如何取代真实改革。\"
+summary: “Doge”计划本意是削减联邦支出，却因操作混乱、数据造假和战略误判而彻底失败。它暴露了将企业效率思维简单套用于复杂政府系统的危险，并揭示了政治表演如何取代真实改革。
 tags:
 - budget-fantasy
 - government

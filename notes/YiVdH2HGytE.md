@@ -11,8 +11,8 @@ tags:
   - browser-automation
   - data-analysis
   - workflow-optimization
-title: \"Claude Cowork 颠覆性AI智能体：全自动办公新纪元\"
-summary: \"Anthropic发布的Claude桌面版新功能Cowork，重新定义了AI智能体，实现了消费级AI Agent的分水岭。它能像同事一样在用户电脑上自动完成读写文件、生成表格、整理资料、调用浏览器等任务。视频通过查找大文件、分析小红书视频数据及撰写特斯拉股票分析报告等实际案例，展示了Cowork强大的本地文件处理和浏览器自动化能力，预示着AI Agent在办公自动化领域的新篇章。\"
+title: Claude Cowork 颠覆性AI智能体：全自动办公新纪元
+summary: Anthropic发布的Claude桌面版新功能Cowork，重新定义了AI智能体，实现了消费级AI Agent的分水岭。它能像同事一样在用户电脑上自动完成读写文件、生成表格、整理资料、调用浏览器等任务。视频通过查找大文件、分析小红书视频数据及撰写特斯拉股票分析报告等实际案例，展示了Cowork强大的本地文件处理和浏览器自动化能力，预示着AI Agent在办公自动化领域的新篇章。
 insight: ''
 draft: true
 series: ''
