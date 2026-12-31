@@ -11,8 +11,8 @@ tags:
   - ai-infrastructure
   - gpu-evolution
   - computational-platforms
-title: '"NVIDIA GTC 2026：黄仁勋万亿算力预言、Agent时代与Token工厂的黎明"'
-summary: '"2026年NVIDIA GTC大会上，黄仁勋发布了对AI算力高达万亿美元的需求预测，并勾勒出NVIDIA从芯片供应商到AI工厂建造者的宏大转型蓝图。演讲深入探讨了生成式AI、推理AI及Agent时代的兴起，揭示了“Token工厂”的商业模式、新一代硬件（Vera Rubin）的演进，以及OpenClaw操作系统、物理AI等前沿技术。大会预示着Agent时代将彻底重塑企业IT，AI算力需求呈现指数级增长。"'
+title: NVIDIA GTC 2026：黄仁勋万亿算力预言、Agent时代与Token工厂的黎明
+summary: 2026年NVIDIA GTC大会上，黄仁勋发布了对AI算力高达万亿美元的需求预测，并勾勒出NVIDIA从芯片供应商到AI工厂建造者的宏大转型蓝图。演讲深入探讨了生成式AI、推理AI及Agent时代的兴起，揭示了“Token工厂”的商业模式、新一代硬件（Vera Rubin）的演进，以及OpenClaw操作系统、物理AI等前沿技术。大会预示着Agent时代将彻底重塑企业IT，AI算力需求呈现指数级增长。
 insight: ''
 draft: true
 series: ''
