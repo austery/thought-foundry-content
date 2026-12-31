@@ -6,157 +6,288 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=T72nqdC92PM
 speaker: AI Engineer
 tags:
-  - state-space-model
+  - state-space-models
   - document-ai
-  - optical-character-recognition
-  - reinforcement-learning
-title: 从零构建主权基石模型：Sarvam 3B 状态空间视觉模型的演进与突破
-summary: 印度AI独角兽Sarvam通过弃用传统Transformer架构并采用状态空间模型（SSM），成功在单张GPU上训练出30亿参数的SOTA视觉语言模型Sarvam Vision。文章详述了其在处理22种官方低资源语言时的复杂字符挑战、两阶段分块OCR设计、四阶段训练管线及可验证强化学习（RLVR），并阐述了数据飞轮与国家AI数字主权的战略闭环。
+  - low-resource-languages
+  - sovereign-ai
+  - ocr
+title: Servom发布30亿参数状态空间模型，在印度语言文档智能领域达到SOTA
+summary: Servom总经理Krishna介绍其从零构建的30亿参数状态空间视觉语言模型Servom Vision。该模型在印度完成数据、训练与算力部署，通过四阶段训练及强化学习，在英语及22种印度语言文档提取任务上达到SOTA水平，并已在企业级场景中部署。
 insight: ''
 draft: true
 series: ''
 category: ai-ml
 area: tech-engineering
 project: []
-people: []
+people:
+  - Krishna
 companies_orgs:
-  - Sarvam
+  - Servom
 products_models:
-  - Sarvam Vision
+  - Servom Vision
   - Akshar
+  - Olmo OCR Bench
+  - OmniDoc Bench
+  - Servom Indic
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 破局印度数据孤岛：从零构建主权基石模型
+大家好，下午好。我是 Krishna，Servom 的总经理。今天，我要分享一个只有 30 亿参数、小到可以在单张 GPU 上运行的模型，如何在文档 AI 领域达到 SOTA 水平，并击败规模是它 100 倍的模型。
 
-在当前全球生成式人工智能的快速迭代中，印度面临着严重的**机器可读数据荒漠**。根据权威数据分布研究，作为主流先进大模型预训练基石的 **Common Crawl** 开源数据集中，印度各语言所占比例显著低于 1%。尽管全球头部前沿实验室纷纷将印度视为增长最快、规模最大的用户市场之一，但在日常的模型训练语料中，印度本土语言的数据却几乎处于全面缺席的状态。这种严重匮乏的根源并不在于印度社会缺乏知识积淀或文化资产，而在于海量的物理文档、政企记录与历史典籍从未经历系统性的机器数字化。
+<details><summary>Original English</summary>
 
-为了从根本上改变这一数字失衡，**Sarvam** 确立了从零构建印度自主**主权AI**（Sovereign AI: 由一国自主研发、数据与算力全流程受控且服务于本国关键基础设施与语言文化的AI系统）基石模型的战略路径。公司布局覆盖语音、文本与图像多模态技术栈：语音侧涵盖端到端语音转文本（STT）与文本转语音（TTS）；文本侧构建了 300 亿与 1000 亿参数级的大语言模型；而在视觉文档理解领域，则打造了 **Sarvam Vision**。
-
-**Sarvam Vision** 是一款参数量仅为 30 亿（3B）的轻量级**视觉语言模型**（Vision-Language Model: 能够联合理解图像像素与自然语言文本的多模态AI模型），具备直接部署在单张商用 GPU 上的高吞吐推理能力。然而在性能表现上，该模型在专业**智能文档处理**（Intelligent Document Processing: 从复杂版式与图像文档中抽取结构化知识与语义信息的自动化技术）评测中不仅取得了领先成绩，更在实际表现上击败了体量为其百倍的庞大闭源模型。模型的底层创新体现在两大维度：首先，在架构上彻底弃用了传统的标准 Transformer 骨干，转而基于**状态空间模型**进行端到端重构；其次，整套从数据清洗、分布式计算到多阶段训练的完整闭环，100% 依托印度本土算力与工程链路自主完成，实现对英语以及全部 22 种印度官方语言的高精度全覆盖，攻克了全球文档智能处理领域公认最具挑战性的多语言复杂版式难题。
-
-<details>
-<summary>Original English</summary>
-
-DE ACUERDO. Eh, hola. todos. Buen día. I Krishna. Eh, yo gerente general en Sarvam. Hoy yo Te diré cómo. modelo de 3 mil millones parámetros, suficiente pequeño para trabajar en una sola GPU, alcanza el mejor resultados en Documento de IA y supera a los modelos que 100 veces más grande. Él también algo modelo inusual en dos aspectos. En- Primero, el modelo de lenguaje, que se utiliza no es estándar transformador. Y todo proceso de creación modelos, desde datos hasta capacitación y cálculos, fue hecho completamente en India. Y para Inglés y 22 oficial indio lenguas que, en mi opinión, es uno de el más difícil problemas intelectual procesamiento de documentos en mundo. Así es como lo hacemos han recorrido un largo camino desde cero al liderazgo. ¿Quiénes somos? Somos Sarvam, una empresa que crea soberano modelos básicos en India . Trabajamos con diferente modalidades: voz, Texto e imagen. En el campo Tenemos voz modelos de conversión conversión de voz a texto y texto a voz. EN En el texto tenemos modelos por 30 y 100 mil millones parámetros. Y al amanecer tenemos un modelo intelectual procesamiento de documentos, sobre lo cual hoy y Hablemos. India en gran parte ausente en legible por máquina mundo. De acuerdo con publicado investigación distribución de lenguas, significativamente menos del 1% del cuerpo común Gatear, en el que formación avanzada modelos, presentados en lenguas indias. En muchos foros Es posible que hayas oído hablar de cómo laboratorios avanzados Dicen que India es uno de sus el más grande y de rápido crecimiento mercados, y sin embargo India datos faltantes modelos avanzados, quienes entrenan todos los días. ¿Porqué es eso? El principal no por falta datos o falta de ellos conocimiento. Y porque estos Los datos nunca fueron digitalizado. Y nosotros en Sarvam nosotros resolvemos esto problema.
+Alright, hi everyone. Good afternoon. I'm Krishna, and I'm a general manager at Servom. Today, I'm going to tell you how a three billion parameter model, small enough to run on a single GPU, gets state of the art in document AI, and beats models a hundred times larger in size.
 
 </details>
 
-### 复杂印系语言文档的结构化抽取困境
+它在两个方面也略显与众不同。首先，它使用的语言模型不是标准的 Transformer；其次，从数据、训练到算力，整个模型构建过程都是端到端在印度完成的，覆盖英语和 22 种印度官方语言。我个人认为，这是目前世界上最难的文档智能问题之一。这就是我们如何从零走到 SOTA 的故事。
 
-要真正解决印度本土文档的理解难题，简单的光学文字扫描是完全无法奏效的。印度语言的**智能文档处理**面临着三重独特的底层技术壁垒：
+<details><summary>Original English</summary>
 
-* **知识抽取与语义连贯性**: 文档解析的核心在于结构化知识的深层提取，而绝非机械地转录出孤立无序的纯文本行。脱离了排版层级、段落关联与内在逻辑的字符输出，在后续应用中没有任何认知价值。
-* **字形渲染与机器编码的严重错位**: 印系文字（Indic Scripts）具有极其复杂的连字、附标符号与 Unicode 编码组合机制。人在印刷品或手写件上所看到的笔画形状，与底层文本串在机器端的字符表示存在巨大差异，这要求底层语言模型必须对全部 22 种官方语言的音节拼合规则具备极其精细的先验理解能力。
-* **低资源语料匮乏与标注真空**: 绝大多数印度官方语言在计算机视觉与 NLP 语境下均属于典型的极低资源（Low-Resource）语言，市面上完全缺乏高质量、标注完备的文档解析数据集。
-
-面对上述行业共性困境，Sarvam 早在 2025 年末开启研发初期，便敏锐识别出当时主流视觉语言模型的结构性缺陷。彼时行业内主流的**光学字符识别**（Optical Character Recognition: 将图像中的印刷体或手写文字转化为机器可编码文本的技术）系统多采用“单体整页扫描”（Monolithic Full-Page OCR）模式，试图在单次前向推理中吞下整页高分辨率图像。但对于包含密集排版、多栏嵌套与复杂字形的实际文档而言，这种单体粗暴方式极易引发严重的注意力漂移与幻觉。
-
-为此，**Sarvam Vision** 率先开创了非对称的解耦架构体系，将文档理解任务系统性拆解为两大难度分层的专业模块：
-1. **版面分析模块**: 专门负责精准检测与分割文档中的复杂区域（文本栏、表格、图表、印章等）；
-2. **细粒度阅读模块**: 结合分块机制，将解析任务下发至基于状态空间模型的轻量级 VLM，实现高密度的逐块（Block-by-Block）精细化 OCR 识别。这一“小参数复杂度分层”的设计范式不仅在 2026 年成为全球顶尖视觉模型的演进共识，更为高密度复杂文档的低功耗端侧处理奠定了坚实的工程基石。
-
-<details>
-<summary>Original English</summary>
-
-Por qué indio intelectual El procesamiento de documentos es ¿complicado? En primer lugar, El objetivo es extracción de conocimiento, no Solo texto plano. Solo para retirar texto sin lógica No hay coherencia significado. En segundo lugar, en escritos indios la forma de las palabras y el lenguaje que ya ves, muy diferenciarse de de lo que ve máquina. Eso es Las lenguas indias tienen conjunto complejo caracteres Unicode, interconectados. Hacer todo correcto, idioma El modelo debería ser fuerte en los 22 idiomas. En tercer lugar, la mayoría de los indios Los idiomas pueden ser considerados bajos recursos, debido a lo que hoy faltan datos para formación como modelos. Nuestro La respuesta a esto es Sarvam. Vision, la primera en India soberano visualmente- modelo de lenguaje, creado desde cero, con 3 miles de millones parámetros y arquitectura espacio de estados. Datos , cálculos y aprender, todo eso fue Hecho en India. Cuando comenzamos trabajo inicial a finales de 2025, La mayoría de los VLM en el campo Los sistemas OCR eran monolíticos. Realizaron OCR en incluso páginas, y nosotros en ese momento lo hizo una tasa inusual para OCR bloque por bloque, agregando alrededor sistema modelo niveles de dificultad documento. Muchos modelos lanzados recientemente en 2026, llegamos a la misma conclusión paradigmas « complejidad más pequeña modelo" para OCR, que confirma el valor el camino que hemos elegido. Servam Vision, en particular, tiene dos módulos complejidad: uno para diseño, otro para lectura, así como VLM en basado en el espacio estados para Reconocimiento óptico de caracteres (OCR) bloque por bloque.
+It is also a slightly unusual model in two ways. Firstly, the language model used is not a standard transformer, and the entire model building from data to training to compute was done end to end in India, and for English and for 22 official Indian languages, which I think are personally one of the hardest document intelligence problems in the world right now. This is how we went from scratch to SOTA.
 
 </details>
 
-### 状态空间模型：打破二次方复杂度的计算权衡
+我们是谁？我们是 Servom，印度一家主权基础模型公司。我们的工作横跨语音、文本和视觉等不同模态。在语音领域，我们有语音转文本和文本转语音模型；在文本领域，我们有 300 亿和 1000 亿参数的模型；在视觉领域，我们有文档智能模型，也就是今天要聊的内容。
 
-在确立了分块解析的设计原则后，核心技术路径的选择聚焦于底层序列建模的效率瓶颈。当前行业内绝大多数主流开源通用多模态模型（如 **Qwen**、**Gemma** 等）无一例外均建立在标准的 **Transformer** 架构之上。然而，在以高分辨率文档为输入的高密度场景中，Transformer 固有的自注意力机制展现出了无法调和的算力瓶颈。
+<details><summary>Original English</summary>
 
-在 Transformer 架构内部，序列中的每一个 Token 必须与其余所有 Token 进行全量的两两点积交互，导致计算量与输入序列长度 $L$ 呈现严格的二次方膨胀（$O(L^2)$ 计算复杂度），同时键值缓存（KV Cache）的内存占用也会随着上下文扩展急剧攀升。在实际的智能文档处理任务中，单张包含复杂图文与多级排版的高清页面被视觉编码器离散化后，产生的视觉 Token 数量往往高达 5,000 至 10,000 个。面对如此巨大的序列长度，二次方的算力消耗与显存占用不仅令批量推理成本变得极其昂贵，更彻底断绝了在边缘设备或单张显卡上进行高并发生产级部署的可能。
-
-作为颠覆性的替代路径，**状态空间模型**（State-Space Model: 通过维护随时间更新的隐含状态实现线性时间与恒定内存复杂度的序列建模架构）提供了截然不同的状态演化机制。SSM 不依赖全局交互矩阵，而是将长程上下文压缩并封装进一个紧凑的隐状态向量之中，通过递归步进的方式逐步更新该全局状态。这种机制带来了两项无可比拟的底层数学优势：
-1. **线性时间复杂度**: 模型计算量随序列长度 $L$ 呈严格的线性增长（$O(L)$），彻底摆脱了序列膨胀带来的算力激增；
-2. **恒定显存开销**: 推理过程中显存占用始终保持恒定（$O(1)$），无需承载庞大的动态缓存开销。
-
-从系统工程的权衡视角来看，尽管 SSM 在某些极端长程精细召回场景中需要精细的状态压缩设计，但将其置于“分块逐区 OCR”的特定任务闭环下，其换取到的百倍计算效率收益与确定性吞吐表现，在综合性价比上完全碾压了计算沉重且显存昂贵的传统 Transformer 架构。
-
-<details>
-<summary>Original English</summary>
-
-Por lo tanto, ¿Por qué estamos aquí hoy? utilizamos espacio de estados, no ¿transformador? OCR más moderno -modelos como VLM genérico o de código abierto como Gwen, Gemma, etc. construido sobre transformadores. Nosotros elegido alternativa acercarse, utilizando SSM. ¿Por qué? Ambos arquitectura—esta modelos secuenciales, pero con un radical mediante diversos mecanismos trabajar. Transformador fuerza cada ficha interactuar con todos otros, donde los cálculos están creciendo proporcional al cuadrado longitudes secuencias. Él interacciones L sobre L. Y La memoria también aumenta con aumento longitudes secuencias. CON Por otro lado, los SSM tienen estado único. Ellos apoyarse mutuamente condición en general secuencias, refrescando su paso paso a paso Porque Los cálculos están aumentando lineal, volumen memoria para SSM restos permanente. ¿Por qué ocurre esto? correcto ¿Arquitectura para OCR? Todo depende de equilibrio de beneficios y desventajas. Especialmente por mucho tiempo documentos, donde la página puede ser de 5 a 10 mil fichas visuales. Cuadrático complejidad computacional y la memoria se vuelve muy caro para Salida de datos. CON por otro lado, usar SSM para OCR bloque por bloque con alguna pérdida recuerdo justificado, de modo que evitar alto costos de computación, inherente transformadores.
+Who are we? We are Servom, a sovereign foundation model company in India. We work across different modalities: voice, text, and vision. In voice, we have speech to text and text to speech models. In text, we have a 30 billion and a 100 billion parameter models, and in vision, we have a document intelligence model, which is what we are going to talk about today.
 
 </details>
 
-### 四阶段训练管线与可验证强化学习飞轮
+根据一项已发表的语言分布研究，印度在很大程度上缺席于机器可读的世界。训练前沿模型所用的 Common Crawl 语料库中，印度语言的占比远低于 1%。在多个论坛上，你可能听过前沿实验室说，印度是他们最大、增长最快的市场之一；然而时至今日，在每天都在训练的前沿模型中，印度的数据依然是缺失的。为什么会这样？主要不是因为缺乏数据或知识不存在，而是因为这些数据从未被数字化，而我们 Servom 正在解决这个问题。
 
-在突破了底层硬件算力与架构复杂度的天花板后，如何将 30 亿参数的 SSM 模型锻造为在跨语言文档理解上超越超大模型的精密引擎，关键在于一套严密分层的四阶段渐进式训练方案：
+<details><summary>Original English</summary>
 
-1. **纯文本大规模预训练**: 消耗了高达 13 万亿（13 Trillion）Tokens 的海量语料，涵盖高纯度的英语、22 种印度官方语言、复杂的数学逻辑公式以及高质量程序代码。该阶段构建了 30 亿参数模型极度强大的语言学先验概率（Linguistic Prior）。如同人类阅读时即使面对字迹残缺或模糊的单词仍能凭借上下文精准还原语义，模型在接触图像像素之前，就已经在语义与语法层面建立起对各种低资源语言的强大抗噪辨识能力。
-2. **视觉语言跨模态对齐预训练**: 依托精心构建的 3 亿对高对比度图文配对数据进行持续预训练，使纯文本语言模型学会理解视觉像素特征，掌握从图像空间到语言嵌入空间的语义投射机制。
-3. **百万级文档级指令微调（SFT）**: 投入了 1 亿个极具代表性的高难度文档样本，涵盖 22 种印系语言与英语环境下错综复杂的表格矩阵、数学方程、古籍手稿以及多层级复杂排版，全面将通用的多模态表征能力下沉转化为工业级的文档 OCR 抽取能力。
-4. **可验证强化学习（RLVR）优化**: 将**可验证奖励强化学习**（Reinforcement Learning with Verifiable Rewards: 基于确定性自动化测试与规则反馈指导模型策略优化的强化学习范式）深度融入文档视觉后训练，以突破传统监督微调所达到的能力上限。
-
-在整套训练管线的底层，支撑起卓越泛化性能的是两大不可或缺的基础支柱——**工业级数据飞轮**与**闭环评估体系**。针对 22 种官方语言全面缺乏现成结构化标注数据的客观现实，Sarvam 构建了由合成数据生成引擎与真实文档处理管道构成的自动化水流线，并前瞻性地探索视觉智能体架构（RLM: Reasoning/Reinforcement Language Model 范式），使数据引擎具备基于持续评估结果自动纠偏与增量强化的自治能力。
-
-在最为关键的第四阶段中，之所以能够通过强化学习取得飞跃性的性能提升，核心原因在于文档 OCR 本质上是一项**完全确定性且高度机器可验证**的任务。研发团队无须依赖昂贵且主观的人类反馈偏好模型（RLHF），而是设计了严密的单元测试集与规则校验矩阵：自动化校验模型输出在 Unicode 字符分布、表格拓扑结构、数学方程语法以及目标语言语法规则上的准确性，并即时计算奖励。通过自动筛选策略输出、与基线基准比对、固定超均值表现并反复迭代，RLVR 将 OCR 任务的演进转化为了高度可扩展、具备极高工程上限的自动化进化飞轮。
-
-<details>
-<summary>Original English</summary>
-
-Por lo tanto, ¿Cómo hacemos esto exactamente? ¿Estamos entrenando? Nosotros construyó una fase programa de cuatro etapas. Cada Residencia en anterior: primero etapa—esta es la anterior entrenamiento solo en texto. 13 billones fichas en inglés, en lenguas indias, matemático fórmulas y código. Esto forma el lenguaje base de 3 mil millones parámetros. Fuerte prioridad lingüística permite el modelo identificar borroso o texto ambiguo de la imagen. Sí tal como puedes lee hasta la mitad borra la palabra, porque ¿Sabes qué palabra es? estar en este lugar. Por lo tanto, nos centramos sobre la creación de un lenguaje Competencias modelo incluso antes de ella ¿Viste algo? al menos un píxel. La segunda etapa es continuo formación previa en 300 millones de pares imágenes y textos. Esto enseña el idioma modelo general visual posibilidades, espectáculos, cómo ver, cómo interpretar píxeles, etc. Más Se acerca la tercera etapa, donde nosotros realizó una guía educación adicional para 100 millones de muestras de OCR. Así pues, la tercera etapa enfocado en, para hacer un general El modelo VLM es potente en LOC. Esto incluye varios datos en los 22 idiomas y en inglés, así como usando todo tipo de componentes documentos tales como tablas, ecuaciones, manuscritos, etc. En cuarta etapa se aplica aprender de refuerzo, que ayuda a superar el límite de lo que es posible para lograr un resultado manejable formación adicional. Aquí tiene ya ves el estándar receta. Sin embargo, el principal ventaja—hay dos niveles inferiores: nivel datos y nivel evaluación. Primero- Este es un mecanismo para trabajar con datos. Para la mayoría De los 22 idiomas, ninguno está listo. datos marcados. Cuando esté marcado Los datos no existen, creación de un mecanismo El procesamiento de datos se convierte en una tarea difícil. Y Esto es lo que hicimos en a gran escala. Nosotros cintas transportadoras construidas crear datos sintéticos y datos de datos reales documentos. Y también ayudó a crear transportador para permanente mejora de datos, quienes van a estudiar, Residencia en resultados evaluación, etc. Entonces ya estamos activos en vista de el paradigma RLM, explorador capacidades del agente visión para nuestra modelos en el futuro lanzamientos. Segundo la ventaja es evaluación. Usted no ¿Puedes lograrlo? el mejor resultados, si no puedes medir, qué tan bien Tu modelo funciona. Recogimos evaluaciones exhaustivas, para asegurarnos de que Nuestros indicadores son verdaderamente líderes y significativo para final usuarios. Quiero Tómate un minuto nuestra cinta transportadora aprender de reforzamiento. Cuarta etapa, porque significativo aumentar productividad se logra precisamente Gracias a RL. En OCR la corrección es la tarea que siendo revisado en coche, ¿verdad? Se puede personalizar muchas pruebas para animar y evaluar modelos en basado en el creado muestras. Y en mundo OCR determinista todo esto está sujeto a inspección de máquinas. Por lo tanto, RL nos da aumento significativo. Selección y evaluación de grupos mediante pruebas unitarias, fijación resultados para superando los promedios indicadores y luego repitiendo el proceso. Esto es lo que RLVR hace por el OCR. muy muy escalable.
+India is largely missing from the machine readable world, according to a published language distribution study. Well, under one percent of the Common Crawl corpus on which frontier models are trained have Indian language representation. Now, in several forums, you may have heard Frontier Labs say that India is their India is one of their larger and fastly growing markets, and to that end, India is still missing in terms of data from frontier models that are being trained every day here. Now, why is that? Primarily, not because there is a lack of data or the knowledge does not exist; it is because the data has never been digitized, and we are solving that problem at Servom.
 
 </details>
 
-### 商业化落地验证与Akshar智能体平台
+为什么印度语言文档智能这么难？第一，我们的目标是知识提取，而不只是纯粹的文本提取。提取缺乏逻辑连贯性的纯文本毫无意义。第二，在印度语系文字中，你看到的词形和语言，与机器看到的截然不同。也就是说，印度语言有一套复杂的 Unicode 组合，必须正确融合处理，而且语言模型需要对全部 22 种语言都足够强。第三，大多数印度语言都属于低资源语言，因此目前非常缺乏用于训练这些模型的数据。
 
-经历了严苛的数据工程与端到端训练迭代后，Sarvam Vision 在全球权威文档理解与 OCR 基准测试中展现出了令人瞩目的领先实力。在英语主流评测体系中，该模型在 **ULMO CR** 基准上取得了 84.3 分的高分，在 **OmniDoc** 基准中斩获了 93.2 分的优异表现。随着模型版本的持续推进，Sarvam 团队正进一步锁定全球文档榜单的顶尖王座。更为决定性的是，在涵盖全部 22 种印度官方语言的评测维度下，面对包括 **ChatGPT**、**Gemini** 以及 **Claude Opus** 在内的全球超万亿参数顶尖闭源与开源模型，仅有 3B 参数的 Sarvam Vision 展现出断崖式的代际领先优势，以无可争议的识别精度与鲁棒性确立了统治地位。
+<details><summary>Original English</summary>
 
-在产品转化层面，Sarvam 将该底层视觉模型封装为名为 **Akshar** 的智能文档处理代理平台。针对企业与机构级应用场景，Akshar 不仅提供常规的文本数字化与多字段结构化提取功能，还内置了完整的生产级能力：
-* **置信度指示器**: 对每一个提取字段与表格单元格输出精准的置信概率度量；
-* **区块依据溯源**: 提供像素级的图文边界回溯（Block Justification），使用户能够实时审计模型输出的图像来源；
-* **人机协同校验**: 搭载人机协同修正工作流（Human-in-the-Loop），支持在争议字段上进行人工复核与敏捷补录。
-
-截至目前，Sarvam Vision 已通过高并发企业 API、私有化本地集群部署以及 Akshar 平台等多元化形态深度服务于实体产业。包括全球顶级保险公司、跨国银行巨头、国家核心部委以及国家级历史文化遗产保护机构在内的诸多大型标杆客户，已利用该模型完成了超 **3,500 万页** 复杂历史与商业文档的深度数字化。在短短四个月内，印度从完全缺乏自研主权模型，跨越式演进为拥有自主可控、极具成本竞争力且在本土语种上实现绝对领先的视觉大模型体系。
-
-<details>
-<summary>Original English</summary>
-
-Después toda la formación con desde cero y trabajando con datos, pudimos conjunto avanzado indicadores en pruebas globales para inglés. Uno de ellos es el banco ULMO CR, otro: banco OmniDoc. En el momento en que lanzamos obtuvo 84.3 puntos en ULMO CR y 93,2 en el banco de pruebas OmniDoc. Modelos, que han salido desde entonces, cambió significativamente el estado asuntos, y pronto en Apareceremos modelo más potente en Clasificación mundial . En segundo lugar, y lo que es más importante importante, a los 22 años lenguas indias nosotros tenemos una innegable ventaja incluso comparado con todos modelos avanzados, como Gemini, ChatGPT, Opus etc. Aquí es donde estamos. ampliamos significativamente nuestra separación y permanecemos fuerte en comparación con todos estos más nuevos modelos que apareció. Ahora Sarvam La visión proporciona nuestro trabajo plataforma de agencia para intelectual procesamiento de documentos llamado Akshar, donde nosotros estamos implementando digitalización, extracción y Introducción adicional datos con participación persona para resolver diversas tareas. Nosotros proporcionamos indicadores confianza, utilizamos bloquear justificación y también la posibilidad Corrección de textos de agencia etc. Puntos de referencia y estándares modernos— Este es uno. Tienen los suyos propios lugar. Hoy algunos de los más grandes empresas en el mundo, de seguros y bancario a las instituciones gubernamentales y organizaciones con preservación patrimonio histórico, usar Sarvam Visión para la digitalización más de 35 millones páginas en inglés y 22 indios idiomas. Modelo disponible a través de API, para local despliegue y cómo plataforma de agencia. Así pues, en conclusión, hasta hace 4 meses en India no tenía ninguno propio soberano modelos. Hoy en Tenemos Sarvam Vision, que enseñó desde cero, y ella nuevos establecidos estándares por precio, lo cual es extremadamente competitivo comparado con todos otras soluciones, incluyendo abierto y cerrado. En primer lugar, comenzamos con la solución algunos de el más difícil problemas intelectual procesamiento de documentos en lenguas indias. Pronto lo haremos liberemos VLM universal- modelos con mucho mayores oportunidades vista, y con avidez Los estamos esperando a todos. prueba los nuestros modelos. Gracias. Contento para responder cualquier ¿Qué preguntas?
+Why is Indic document intelligence hard? Firstly, the goal is that of knowledge extraction, not just purely text extraction. Extracting pure text without logical coherence is meaningless, and secondly, in Indic scripts, the shape of the words and the language you see are very different from what a machine sees. That is, Indian languages have a complex set of Unicode's fused together to get right. The language model needs to be strong at all 22 languages. Third, majority of Indian languages can be considered low resource, due to which there is a lot of lack in data today to train these models.
 
 </details>
 
-### 确定性奖励工程与历史文献评测基准
+我们的答案是 Servom Vision，这是印度首个从零构建的主权视觉语言模型：一个 30 亿参数、采用状态空间架构的模型，数据、算力和训练全部在印度完成。我们在 2025 年底开始初步工作时，OCR 领域的大多数 VLM 都是单体式 VLM，执行的是页面级 OCR；而我们当时做了一个反向押注，转而专注于块级 OCR，并在模型外围加上了一层文档 harness。此后在 2026 年近期发布的许多模型，也都收敛到了同样的“harness 加小模型”的 OCR 范式上，这充分证明了我们当初选定的方向非常有价值。具体来说，Servom Vision 包含两个 harness 模块——一个负责版面分析，一个负责阅读顺序 harness——以及一个用于块级 OCR 的状态空间模型 VLM。
 
-在研讨会现场的技术问答环节中，研发团队进一步就多语言跨模态协同机制与强化学习实操细节展开了深度技术拆解。针对低资源语种能否促进主干语言能力的核心疑问，实践验证了一个关键的跨语言学习现象：对 22 种官方低资源语言的高强度学习并没有稀释模型的核心容量，反而**显著提升了模型对英语复杂文档的理解与解析精度**。这种多语言正向迁移不仅印证了印系语言深层句法先验对泛化能力的滋养，其结论同样适用于更广泛的全球低资源语种学习范式。
+<details><summary>Original English</summary>
 
-针对强化学习阶段合成数据与真实样本的配置配比，团队明确区分了不同训练阶段的技术职责：
-* **预训练与SFT阶段**: 团队自主研发的**合成数据引擎**能够以可控参数大批量构建模拟文档，用于铺设基础的版面语义与复杂图元对齐；
-* **可验证强化学习（RL）阶段**: 单纯的合成样本极易导致策略过拟合，**最有效的工程手段是直接引入极度复杂的真实物理文档**，并围绕这些复杂样本构建严密的模块化单元测试与确定性奖励函数：
-  - **字符频次分布奖励**: 约束字符组合符合统计语言学规范；
-  - **表格拓扑对齐奖励**: 确保嵌套单元格行列关系的结构完整性；
-  - **数学表达式正确性测试**: 对 LaTeX 或公式树结构进行确定性编译验证；
-  - **语言特异性语法与拼写测试**: 保证在特定低资源语系下的局部语法自洽。
-
-此外，针对长期以来整个行业缺乏统一评测基准的痛点，Sarvam 宣布即将正式面向全球学术界与工业界开源自主构建的 **Sarvam Indic Benchmark**。该评测基准不仅完整覆盖了印度的全部 22 种官方语言，时间跨度更直接从 19 世纪的历史卷宗延伸至当代最新公文，涵盖了散文随笔、古典诗歌、历史文献、高密财务报表及复杂行政表格等几乎所有异构排版形态。
-
-在解析哲学上，团队特别强调了智能文档提取中**忠实转录**（Faithful Extraction）与翻译或自由生成的本质边界：OCR 任务的核心诉求在于高精度的数据真实还原，即使原始物理文档的图像印刷本身存在拼写笔误或排版缺陷，模型也必须严格忠实于原貌精准提取，绝对不允许其依照自回归惯性进行自作聪明的“幻觉修复”或擅自篡改。在当前数据流通环节中，尽管大量未经验证的所谓“转写清洗数据”充斥市场，但只有建立在确定性规则底座上的高保真提取，才能真正为后续基模型训练沉淀出可信的语料资产。
-
-<details>
-<summary>Original English</summary>
-
-Sí. Sí. Sí, definitivamente. En general, el lenguaje 22 idiomas disponibles mejorar significativamente Idioma en Inglés. Y esto aplicable a cualquier que los recursos bajos lenguaje, no solo para Indio. Sí. Verdadero. No estamos del todo mudándose en este dirección con esto modelo, porque está enfocado en visualizaciones donde nosotros nos centramos en extracción de información o conocimiento de documentos. Pero sí, puede ser seguro paralelismos que modelos de ayuda usar lenguajes comunes para aceleración codificación. Pero sí, esto no está dentro del alcance de este trabajo. Sí. Verdadero. Entonces, hay dos cosas. Creamos documentos artificiales o sintéticos, como ellos llamado, para publicación general- capacitación que incluye SFT y RL. Sin embargo, Pasando al tuyo específico preguntas sobre RL, nosotros no...puedes generar documentos sintéticos y allí. Sin embargo, lo mejor lo que se puede hacer es tomar difícil documentos reales, lo cual te ayudará configurar modular pruebas o diferentes tipos recompensas, ¿verdad? Digamos recompensa basado en la frecuencia personajes, o estructura de la tabla, o matemático ecuación, o algo así apropiado para el idioma, Por ejemplo, gramático recompensas, etc., y entonces ayuda modelos iterativamente mejorar en basado en reglas que el modelo puede crear de diferentes maneras ajustes. Sí. Sí. Lo siento, dijiste, que eres un gran fan ¿Chandra? DE ACUERDO. Esto es de otro laboratorio. I demasiado grande seguidor laboratorio, que Creado por Chandra. Pero sí En relación a su pregunta sobre la India punto de referencia, nosotros Lanzaremos Sarvam Indic punto de referencia, que nosotros creado para 22 idiomas y cubre enorme período tiempo, a partir del siglo XIX años y hasta el día de hoy, así como diferentes tipos diseños y documentos en lenguas indias. ¿Te lo imaginas? documentos con prosa, poesía, literatura, hojas de cálculo, finanzas y todos los demás. Pronto nosotros también lo haremos. publicaremos esto punto de referencia para acceso público. Entonces, traducción y más precisamente transliteración, aquí no está directamente involucrado, porque en OCR nosotros interesado en alta precisión minería de datos. ¿Bien? ¿Quieres? para que incluso si en Hay un error en la imagen. fue extraído correctamente, no para que El modelo realizó cambios A su discreción. Atrás eso no es del todo aplicable, pero sí, vemos mucho datos que actualmente pasando transcripción incluso para aprender LOC. Y aún se desconoce cuál la calidad de estos datos y cuánto ellos útil, etc. Sí. Sí .
+Our answer to this is Servom Vision, India's first sovereign vision language model built from scratch, a three billion parameter model with state space architecture, data, compute, and training, all of which done in India. When we started the initial work in late 2025, most VLMs in the OCR space were monolith VLMs. They performed page level OCR, and we at the time took a contrarian bet to focus on block level OCR instead, adding a document hardness around the model. A lot of models since then released recently in 2026 have converged onto the same hardness plus small model paradigm for OCR, which shows a lot of value in the direction we set off. Servom Vision, in particular, has two hardness modules: one for layout and one for reading hardness, and a state space model VLM for block level OCR.
 
 </details>
 
-### 14亿人口的数字主权与下一代Agent基石
+### 为什么选择状态空间模型而非 Transformer
 
-对于拥有 14 亿庞大人口、正处于高速数字化跃迁中的发展中国家印度而言，智能文档处理不仅是一个商业算法赛道，更是支撑整个国家现代治理与数字主权的核心生命线。目前印度全社会各个领域仍运转着极为庞大的纸质行政审批流与线下纸质凭证，而放眼全球现存的前沿 AI 大模型——无论是闭源的商业寡头还是全球顶级开源项目，在应对繁杂且充满方言异构性的印度本土现实文档时，普遍表现极差，甚至处于无法实用的真空状态。
+再次回到今天的话题：为什么我们用状态空间模型而不是 Transformer？如今大多数 OCR 模型，比如通用 VLM 以及 Quan、Gemma 等开源 VLM，全都是基于 Transformer 的。而我们选择了另一种方法，使用 SSM。为什么？
 
-在这一背景下，建设由本土全要素掌控的自主基石模型，兼具了三大不可替代的战略必要性：
-* **数据主权与物理合规**: 对于国家核心部委、政务机构、商业银行以及保险财团而言，将其关涉国家安全、公民隐私与经济命脉的未脱敏档案发送至境外不受管制的闭源 API，在合规与国家安全层面是绝对不可接受的。主权模型提供了在本土基础设施上完全自主闭环部署的底线保障，彻底杜绝了敏感数据外泄的风险；
-* **构建下一代智能体的原生数字资产**: 人类正在迈向以个性化、多语种 AI 代理（AI Agents）为代表的通用智能时代。但如果现存世界中支撑医疗、司法、农业和教育的海量真实文档无法被机器高保真地感知和消化，多语种本地代理就如同空中楼阁。通过高质量的主权数字化工程，所沉淀出的极高纯度结构化知识，将成为反哺后续更大规模基础模型与智能体演进的最关键燃料；
-* **算法与工程要素的本土自持**: 在数据配比上，Sarvam 团队构建了严格受控的黄金数据池——约 **40% 为 22 种印度官方语言原生数据**，其余 **60% 为高质量英语、数学体系与代码逻辑语料**。这种科学配比不仅确保了模型在跨语种任务中的推理韧性，也真正打通了从底层学术研发到顶层产业赋能的自主闭环。
+<details><summary>Original English</summary>
 
-如今，在 Sarvam Vision 正式投入商业化运营的短短四个月内，其在各联邦邦级政府与核心行业落地中已高质量完成了超过 **3,500 万页** 复杂历史档案、公文表格与混合文档的结构化解析转换。伴随这一智能化流水线在全印度的持续铺开与数据飞轮的高速运转，一场由自主主权基石模型驱动的国家级数字基础设施变革，正在真正从蓝图走向纵深。
+Again, today, why do we use state space and not a transformer? Most OCR models today, like general VLMs, open source VLMs like Quan, Gemma, etc., are all transformers based. We took an alternate approach using an SSM. Why?
 
-<details>
-<summary>Original English</summary>
+</details>
 
-Bien. Hay varios momentos que valen la pena tener en cuenta. En primer lugar, ningún otro líder modelo, con cerrado o de código abierto, no funciona bien con complicado documentos en lenguas indias. ¿Bien? Entonces, para países con población 1.400 millones de personas ¿Quieres tener? posibilidad para resolver sus problemas cotidianos relacionado con el análisis documentos, porque en India hay muchos papeleo. ¿Bien? Este es un país, en desarrollo y ella todavía digitalizado directamente ahora, por lo que es importante, existir en absoluto posibilidad presentación o digitalización del país. En segundo lugar, ¿qué? en lo que respecta a la educación, nosotros, en particular, creamos datos que pueden ser agregar a muchos procesos adicionales enseñanza. Entonces, estamos en etapa muy temprana de cómo se está convirtiendo la IA parte ordinaria de nuestras vidas y para nosotros Se necesitan datos para para finalmente llegar a ese punto cuando podamos tener personalizado agentes en el idioma que usted ¿Qué prefieres? en el idioma que yo doy ventaja, y cómo lo haría yo Yo no quería eso. Entonces, para hacer todo esto, necesitamos algo comenzar y los datos tienen ser creado. Y si Los datos son cualitativos, ayuda al modelo para convertirse en el más moderno. Y si el modelo el más moderno, luego desde compañías de seguros al estado organizaciones y otros, ¿A quién le importa? soberanía en el terreno Inteligencia artificial, ¿verdad? Como agencia gubernamental, no soy yo Puedo permitir despliegue del modelo en otro lugar, sin saberlo, ¿Adónde los envían? datos para transcripción. Por lo tanto yo debe tener posibilidad para controlar dónde Se están enviando datos, cuando ellos se utilizan como a menudo y así sucesivamente. Por lo tanto La soberanía se convierte en muy importante y por lo tanto este modelo ahora, Ya han pasado cuatro. meses a partir de la fecha lanzamiento, y ya estamos digitalizar 35 millones de páginas. Esto demuestra que el mercado estaba esperando algo soberano en esta área , que realmente puede para iniciar una ola digitalización de IA en India. Entonces, sí, principalmente tres aspectos. Uno es soberanía, otra— posibilidades de la misma modelos, y el tercero— datos necesarios para entrenar estos modelos. Sí, eso es el 40% de los indios. idiomas y el resto— Inglés, que incluye matemáticas, código, etc. OK. Sí. Una cosa interesante pregunta. O utilizamos ¿Por qué? ha existido en la India desde hace mucho tiempo diferente en lenguas regionales como parte de esto proceso para mejora del modelo ¿ Actualmente en proceso de despliegue, que hemos llevado a cabo para con esta ayuda modelos, que cubren diferentes estados, intentando digitalizar lenguas regionales junto con todos Inglés y mezclado documentos y por lo tanto pronto podremos estudiar en reseñas que nosotros obtenemos de actual implementación. Así que sí , también lanzamos esta cinta transportadora.
+从根本上说，Transformer 和 SSM 都是序列模型，但底层机制截然不同。在 Transformer 中，每个 token 都要关注其他所有 token，计算量随序列长度的平方增长——即 L 乘 L 的交互——内存占用也会随序列增长而增加。另一方面，SSM 只维护一个单一状态；它在整个序列中保持这一个状态，并逐个 token 进行更新。由于计算量只呈线性增长，SSM 的内存占用保持不变。
+
+<details><summary>Original English</summary>
+
+Both are fundamentally sequence models, transformers and SSMs, but with very different underlying mechanics. A transformer has every token look at every other token, where the compute grows with square of the sequence length. That is the L cross L interactions, and the memory goes as the sequence grows as well. Now, on the other hand, SSMs have a single state; they maintain a single state through the sequence, updating it token by token. Now, as compute grows only linearly, the memory stays constant for SSMs.
+
+</details>
+
+那么，为什么这是适合 OCR 的架构？这其实取决于长文档场景下的权衡。长文档每页的视觉 token 可能多达 5000 到 10000 个，Transformer 在计算和内存上的二次方复杂度会让推理变得非常昂贵。另一方面，使用 SSM 做块级 OCR 虽然在记忆召回上会有些许有损，但为了避免 Transformer 带来的高昂计算成本，这种权衡是完全合理的。
+
+<details><summary>Original English</summary>
+
+Now, why is this the right architecture for OCR? It really depends on the tradeoffs here for long documents in particular, which can lead up to five to ten thousand visual tokens per page, and quadratic complexity of you know compute and memory becomes very expensive for inference. On the other hand, doing block level OCR with somewhat of a lossy recall using SSMs can be justified to avoid high compute costs imposed by transformers.
+
+</details>
+
+### 四阶段训练与数据、评测护城河
+
+那么，具体怎么训练呢？我们设计了一套四阶段课程，每一阶段都建立在上一阶段的基础上。第一阶段是纯文本预训练，使用 13 万亿 token，涵盖英语、印度语言文本、数学和代码。这构建了 30 亿参数的语言主干网络。强大的语言先验让模型能够从图像中辨认出模糊或有歧义的文本，就像你能读懂一个半模糊的词，因为你知道那个位置本来应该是什么词一样。所以，在模型看到任何像素之前，我们先专注于打牢语言模型的能力。
+
+<details><summary>Original English</summary>
+
+So, how do you actually train this? We built a staged curriculum, four stages, each building on the last. Stage one is text only pre-training, 13 trillion tokens across English, Indian language text, math, and code. This builds the three billion parameters language backbone, and a strong language prior is what lets the model resolve a smudged or an ambiguous text from the image. The same way you can read a half blurred word because you know which word is supposed to be at the right place. So, we focus on building the competence of the language model first before the model ever even sees a pixel.
+
+</details>
+
+第二阶段是在 3 亿对图文数据上进行持续预训练。这教会语言模型通用的视觉能力，教会它如何看图、如何理解像素等等。
+
+<details><summary>Original English</summary>
+
+Stage two is where we performed continual pre-training on 300 million image text pairs. This teaches the language model general vision capabilities and teaches how to see, how to interpret pixels, and so on.
+
+</details>
+
+接着是第三阶段，我们在 1 亿条 OCR 样本上进行监督微调。第三阶段的核心目标是让通用 VLM 在 OCR 上变得强大。这包括覆盖全部 22 种印度语言和英语的多样化数据，也涵盖表格、公式、手写文档等各种文档元素。
+
+<details><summary>Original English</summary>
+
+Then comes stage three, where we performed supervised fine-tuning on 100 million OCR samples. Now, the stage three is primarily focused on letting a general VLM model become strong at OCR. What that includes is having diverse data across all 22 languages and English, and also incorporating all kinds of document components such as tables and equations and handwritten documents and so forth.
+
+</details>
+
+第四阶段是强化学习，它能帮助突破监督微调所能达到的天花板。你会看到这是一套标准配方，但真正的护城河在于底层的两样东西：数据层和评测层。
+
+<details><summary>Original English</summary>
+
+Now, and stage four is reinforcement learning, which helps push past the ceiling of whatever supervised fine-tuning is able to achieve. Here, you will see this is a standard recipe. However, the moat here is the two things underneath: the data layer and the eval layer.
+
+</details>
+
+第一条护城河是数据引擎。对于 22 种语言中的大多数来说，根本没有现成的标注数据。在没有标注数据的情况下，搭建数据引擎变得非常困难，而这正是我们投入大量精力的地方。我们构建了生成合成数据和从真实文档中提取数据的流水线，也搭建了根据评测表现持续改进训练数据的流水线。目前，我们正在积极关注 RLM 范式，以便在未来的版本中探索模型的 agentic 视觉能力。
+
+<details><summary>Original English</summary>
+
+The first is the data engine. For most of the 22 languages, there is no labeled data available readily. When labeled data does not exist, building the data engine becomes hard, and that is something we have done extensively. We've built pipelines to create synthetic data and data from real documents, and also helped build the pipeline for continuously improving the data that goes into training based on the eval performance and so on. So, we are currently actively looking at the paradigm of RLMs as we explore the agentic vision capabilities for our models in the upcoming releases.
+
+</details>
+
+第二条护城河是评测。如果无法衡量模型的表现，就无法达到 SOTA。我们精心策划了全面的评测体系，确保我们衡量的不仅是真正的 SOTA，而且对终端用户来说确实有用。
+
+<details><summary>Original English</summary>
+
+The second moat is the evals. You cannot reach state of the art if you cannot measure how well your model performs. We have curated extensive evals to ensure what we are measuring is truly SOTA and also truly meaningful in terms of usefulness for end users.
+
+</details>
+
+我想再花一分钟重点讲一下第四阶段的强化学习流水线，因为在 OCR 领域，很大一部分增益本质上来自 RL。正确性是一个机器可读的问题，对吧？你可以针对创建的样本设置大量测试来给予奖励和打分；在确定性 OCR 的世界里，这些都是机器可验证的。因此，RL 给了我们巨大的提升。采样一组输出，用单元测试打分，强化超越平均值的部分，然后重复这个过程。这使得 OCR 的 RLVR 变得非常非常易于扩展。
+
+<details><summary>Original English</summary>
+
+So, I want to take just a minute to dwell on our RL pipeline, stage four, because a lot of gain comes from RL essentially in OCR. Correctness is a machine readable problem, right? A lot of tests can be set up to reward and score the models against these samples that you create, and in the world of deterministic OCR, these are all machine verifiable. Hence, RL gives us a major boost. Sample a group, score with unit tests, reinforce what the average value to beat is, and then repeat the process. And this makes RLVR for OCR very, very scalable.
+
+</details>
+
+### 基准成绩与企业落地
+
+经过所有从零开始的训练和数据投入之后，我们在两个全球英语基准上确立了 SOTA：一个是 Olmo OCR Bench，另一个是 OmniDoc Bench。发布时，我们在 Olmo OCR 上达到了 84.3 分，在 OmniDoc Bench 上达到了 93.2 分。此后发布的新模型把基准线推高了不少，我们很快也会在全球排行榜上推出更强的模型。其次，也是更重要的是，在 22 种印度语言上，即使与 Gemini、ChatGPT、Opus 等所有前沿模型相比，我们依然保持着不可撼动的领先优势。我们在这里显著拉大了差距，面对所有新出现的模型依然保持强势。
+
+<details><summary>Original English</summary>
+
+Now, after all the from scratch training we've done and the data effort we've made, we were able to establish SOTA into of the global English benchmarks. One is Olmo OCR Bench, and the other is OmniDoc Bench. At launch, we were at 84.3 on Olmo OCR, and then 93.2 on OmniDoc Bench. The models that have released since have moved the needle quite a bit, and we'll soon have a stronger model in the global leaderboard as well. Secondly, and more importantly, on 22 Indian languages, we have an unbeaten lead, even compared to all the frontier models such as Gemini and ChatGPT and Opus, and so on. And this is where we have extended the lead significantly, and we remain strong compared to all of these newer models that have come in.
+
+</details>
+
+如今，Servom Vision 驱动着我们名为 Akshar 的 agentic 文档智能工作台。我们在上面支持人工在环的 agentic 数字化、提取和摄取，以解决各种下游文档智能问题。我们提供置信度评分、块级定位，以及 agentic 校对等能力。
+
+<details><summary>Original English</summary>
+
+Now, Servom Vision powers our agentic document intelligence workbench called Akshar, where we enable human in the loop agentic digitizations and extractions, and then ingestions for various downstream document intelligence problems. We provide confidence scores, and we have block level grounding, and then also the ability to do agentic proofreading, etc.
+
+</details>
+
+基准测试和 SOTA 固然重要，它们有其价值所在。如今，全球一些最大的企业——涵盖保险、银行、政府到历史保护机构——都在使用 Servom Vision 数字化超过 3500 万页涵盖英语和 22 种印度语言的文档。该模型支持 API、本地部署，以及 agentic 平台三种形式。
+
+<details><summary>Original English</summary>
+
+Now, benchmarks and SOTA are one thing; they have their place today. Some of the largest enterprises in the world, from insurance to banking to governments to historical preservation organizations, are using Servom Vision to digitize more than 35 million pages across English and 22 Indian languages. The model is available as API and on prem, and then the agentic platform.
+
+</details>
+
+最后总结一下：直到四个月前，印度还没有自己的主权模型。而今天，我们有了从零训练的 Servom Vision，它不仅确立了 SOTA，而且价格极具竞争力，优于包括开源和闭源在内的其他所有方案。我们首先着手解决了印度语言文档智能中最棘手的一些问题；不久后，我们将发布具备更强通用视觉能力的 VLM，期待大家试用我们的模型。谢谢大家，欢迎提问。
+
+<details><summary>Original English</summary>
+
+So, in conclusion, until four months ago, there was no sovereign model from India. Today, we have Servom Vision, which was trained from scratch and has established SOTA at a price point that is extremely competitive with all the other solutions, including open and closed source. First, we've started by solving some of the hardest problems for Indian language document intelligence. Soon, we'll be releasing general purpose VLMs which are capable of much more vision capabilities, and look forward to all of you trying out our models. Thank you. Happy to answer any questions.
+
+</details>
+
+### 现场问答
+
+是的，绝对如此。总的来说，22 种印度语言的语言能力大幅提升了英语表现，这一点适用于任何低资源语言，而不仅仅是印度低资源语言。
+
+<details><summary>Original English</summary>
+
+Yeah. Yes. Yes, absolutely. In general, the language capability of the 22 languages enhances English by quite a margin, and this is applicable to any low resource language, not just Indian low resource languages.
+
+</details>
+
+我们在这个模型上并没有往那个方向走，因为这是一个专注于视觉的模型，重点是从文档中提取信息或知识。但确实，利用通用语言来加速编程等方面可能存在一些相似之处，但这不在本工作的范围内。
+
+<details><summary>Original English</summary>
+
+Yeah. Right. We don't quite go in that direction with this model because this is a vision focused model wherein we are focused on extracting information or knowledge from documents. But yes, there could be some parallels to helping models use general languages to speed up coding as well. But yeah, that's not the periphery of this work.
+
+</details>
+
+我们做了两件事：对于通用的后训练（包括 SFT 和 RL），我们会创建人造文档，也就是所谓的合成文档。不过，针对你关于 RL 的具体问题，在那里你同样可以生成合成文档，但最好的做法是使用足够复杂的真实世界文档，帮助你设置单元测试或各种奖励——比如基于字符错误率的奖励、基于表格结构或数学公式的奖励，或者与某种语言相关的语法奖励等等——然后根据模型在不同设置下产生的输出，帮助模型迭代改进。
+
+<details><summary>Original English</summary>
+
+Right. So there are two things we create artificial documents, synthetic documents, as they are called, for general post training that includes SFT and RL. However, coming to your specific question on RL, we don't. You can generate synthetic documents there as well. However, the best thing to do is to take real world documents complex enough that help you set up unit tests or different kinds of rewards, right? Like, say, a reward based on character rate or a reward based on table structure or a math equation or something that is pertinent to a language or like grammar rewards or so on, and then help the model iteratively improve based on ruleouts that the model is able to produce at different settings.
+
+</details>
+
+是的。不好意思，你是说非常喜欢 Chandra 吗？
+
+<details><summary>Original English</summary>
+
+Yeah. Yes. Sorry, did you say big fan of Chandra?
+
+</details>
+
+那是另一个实验室的作品。我也很喜欢做出 Chandra 的那个实验室。不过回到你关于印度语言基准的问题，是的，我们会发布我们为 22 种印度语言创建的 Servom Indic 基准，它跨越了从 19 世纪至今的漫长时间跨度，涵盖印度语言中的各种版式和文档类型，包括散文、诗歌、文学、表格、金融等等。我们很快也会将该基准公开发布。
+
+<details><summary>Original English</summary>
+
+Yeah. All right, that's from a different lab. I'm also a big fan of the lab that produced Chandra, but yes, to your question on Indic benchmark, yes, we will release the Servom Indic benchmark that we have created for 22 languages, and it spans a huge time period starting from 1800s until modern day, and also different kinds of layouts, different kinds of documents in Indian languages. You can imagine documents with prose, poetry, literature, tables, finance, and all of those things. We'll soon release that benchmark in public as well.
+
+</details>
+
+音译在这里并没有直接涉及，因为在 OCR 中我们关心的是高保真提取。即使图像本身有错别字，你也希望把这个错误原样正确地提取出来，而不是让模型随意修改。因此，音译并不直接适用。不过我们确实看到，现在有很多通过音译生成的数据被用于 OCR 训练，但这些数据的质量如何、到底有多大用处，目前尚无定论。
+
+<details><summary>Original English</summary>
+
+So translation is again transliteration is again not directly involved here because in OCR, what we care about is high fidelity extraction, right? You want even if there is a mistake in an image, you want that mistake to be extracted correctly and not the model making changes at whim. Hence, that is not directly applicable. But yes, what we see is a lot of data that is coming through transliteration for even OCR training now, and the jury is out on what is the quality of that data and how useful it is, etc.
+
+</details>
+
+有几点需要考虑。第一，没有任何其他模型——无论是前沿模型、闭源模型还是开源模型——能处理好复杂的印度语言文档。对于一个拥有 14 亿人口的国家来说，你需要能够解决他们日常生活中的文档智能问题，因为印度有大量的纸质文件。它是一个正在蓬勃发展的国家，此刻仍在推进数字化，因此首先要具备能够将这个国家数字化的代表性能力和技术手段。
+
+<details><summary>Original English</summary>
+
+Yeah. Yes. Right. There are few things to consider. First, is no other model, frontier, closed source, or open model does well with complex Indian language documents, right? So, for size of for a country with 1.4 billion people, you want to be able to address their day to day lives in terms of document intelligence problems because there is a lot of paperwork in India, right? It is a up and coming country and it's still being digitized as we speak, and it's important that representation or ability to digitize the country exists to begin with.
+
+</details>
+
+其次，在训练层面，我们特别做的一点是创造了可以添加到许多下游训练中的数据。在 AI 成为日常生活常规组成部分的道路上，我们还处于非常早期的阶段，我们需要从数据开始，最终才能实现用你偏好的语言、我偏好的语言、以我们想要的方式提供个性化的 agent。要做到这一切，我们必须从某个地方开始，数据必须被创造出来。而且如果数据质量高，就能帮助模型达到 SOTA。
+
+<details><summary>Original English</summary>
+
+Secondly, on the training side, what we have done in particular is to create data that can be added to a lot of training downstream. So we are at a very early stage in terms of AI becoming, you know, a regular part of our lives, and we need the data to start to be able to eventually get to a place where we can have personalized agents in the language you prefer, in language I prefer, and however I want in in some. So to do all of that, we need to start somewhere, and the data needs to be created. And if the data is of good quality, then that helps the model become SOTA.
+
+</details>
+
+一旦模型达到 SOTA，无论是保险公司、政府机构还是其他关心 AI 主权的组织——作为政府机构，我不能把模型部署在别处，不知道转录数据被送到了哪里；我需要能够控制数据发送到哪里、何时使用、使用多少等等。因此，主权变得至关重要。这也是为什么这个模型发布才四个月，我们就已经在数字化 3500 万页文档了。这表明市场一直在等待这个领域里一个主权模型，来真正启动印度的 AI 数字化浪潮。所以主要是三个方面：主权、模型本身的能力，以及训练这些模型所需的数据。
+
+<details><summary>Original English</summary>
+
+And if a model is SOTA, then from insurance agencies to government organizations to others who care about sovereignty in AI, right? As a government body, I cannot have a model deployed elsewhere, and I don't know where the data is going for the transcriptions. So I need to be able to control where the data is sent and when it is used, how much it is used, etc. So sovereignty becomes very crucial, and hence this model really is now like it's been what four months since we launched, and already we are we are digitizing 35 million pages. So that is that shows that the market was waiting for something sovereign in the space that can really kickstart the AI digitization wave in India. So yeah, primarily like three aspects: one on sovereignty, the other is the model capability itself, and the third is data that is required to train these models.
+
+</details>
+
+是的，其中 40% 是印度语言，其余是英语，包括数学和代码等内容。
+
+<details><summary>Original English</summary>
+
+Yeah, it is 40% Indic, and then the rest is English and comprises of math and code, etc.
+
+</details>
+
+好的。目前我们部署这个模型的项目分布在不同邦，用于数字化地方语言以及英语和混合语言文档。因此，我们很快就能利用从当前部署中获得的反馈来进行训练。是的，我们也已经启动了这条流水线。
+
+<details><summary>Original English</summary>
+
+All right. Yes. Currently, the the deployments we've made with this model are in different states, trying to digitize regional languages, and along with all the English and mixed language documents. And hence, we'll soon be able to train with the feedback we get from the current deployment. So, yeah, we have started that pipeline as well.
 
 </details>
