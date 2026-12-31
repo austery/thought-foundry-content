@@ -6,12 +6,12 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=2wgPHvW0mG8
 speaker: AI Engineer
 tags:
-  - autonomous-drone
-  - agent-orchestration
-  - edge-cloud-computing
-  - robotics-autonomy
-title: 一人指挥无人机机队：Skydio 自主系统栈与端云 Agent 编排内幕
-summary: Skydio 展示了如何通过端云协同的自主系统栈打破传统“一人一机”的操控瓶颈。系统将毫秒级端侧避障、视觉惯性导航与云端大模型推理、全局建图深度结合，利用 Agent 工具编排实现复杂任务的端到端自动化响应。
+  - autonomous-drones
+  - agentic-orchestration
+  - drone-infrastructure
+  - ai-reliability
+title: Skydio演示基于Agentic编排的无人机基础设施与自主飞行技术
+summary: Skydio演讲者演示了“无人机即基础设施”概念，通过Agentic编排方式指挥多架无人机执行巡检与追踪任务。系统结合边缘与云端自主能力，利用世界模型和视觉语言模型实现规模化自主飞行，旨在降低操作认知负荷并提升公共安全及电力巡检的可靠性。
 insight: ''
 draft: true
 series: ''
@@ -21,124 +21,305 @@ project: []
 people: []
 companies_orgs:
   - Skydio
-products_models:
-  - Skydio Dock
+  - SFPD
+products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 跨地域真机编队：从静态幻灯片到云端实时接管
+感谢大家的到来。今天我们要聊的是如何用 agentic 的编排方式，指挥许多不同的无人机去完成我们面前的各项任务。我想稍微换个演讲方式，不直接跳进幻灯片，而是直接飞起来。
 
-现代工业与安全巡检的核心痛点在于响应延迟与地理距离的限制。为了直观展示**自主无人机基础设施**（Drone-in-a-Box: 部署于固定机巢中可自主起降、充电与执行任务的自动化无人机系统）的实际运行能力，演示直接跳过了传统的静态幻灯片，完全通过网页端与 Wi-Fi 连接进行跨地域真机调度。位于加州圣马特奥（San Mateo）总部的操作人员在浏览器中点击一键起飞，部署在加州地面的无人机即刻从机巢开启并升空巡航。在低空飞行中，无人机摄像头清晰俯瞰湾区地形，甚至能穿透标志性的薄雾远眺旧金山天际线与旧金山国际机场（SFO）起降的民航客机。
+<details><summary>Original English</summary>
 
-这种跨地域操控并不是单机孤立行为，而是多智能体并发调度的一环。在加州无人机维持空中自主悬停并实时推流的同时，操作员下发指令让数千公里外的科罗拉多州机巢同步开舱。科罗拉多的无人机自动完成起飞前传感器标定、电量校准与安全自检。即便本地控制终端在此刻断网或关闭笔记本电脑，无人机机载系统与机巢亦能基于**自主状态机**（Autonomous State Machine: 具备状态自恢复与故障安全保护的嵌入式控制逻辑）保障绝对的飞行安全，彻底解耦了人工实时连接与设备生存能力之间的依赖。
-
-<details>
-<summary>Original English</summary>
-
-Gracias a todos los que vino. Entonces, nosotros Hablemos de cómo usar orquestación de agentes para control en grandes cantidades varios drones para realizar tareas que preséntate ante nosotros. I Decidí cambiar algo Formato de presentación: en lugar de solo ve a diapositivas, lo haremos volar. Entonces, aquí A la izquierda verás tiempo real de qué Lo haremos ahora. ¿Estoy mostrando algo? Bueno, yo Estoy volando. Aquí, por favor. . Clase. DE ACUERDO. Estamos en algún lugar. aquí, en una ciudad del sur donde se encuentra el nuestro sede. Tenemos en el aire unos pocos drones. Y presiono " lanzamiento". Estos son drones que están en el muelle estaciones. Nosotros A estos los llamamos drones infraestructura. Ahora hay miles de ellos Drones ya desplegados en todo el país—en energía empresas, servicios seguridad pública y construcción empresas. Y ahora yo simplemente usando teclado a Vuela hasta aquí. Para aquellos que ¿Quién sabe esto? área, esto es San- Mateo. Tal vez si yo Me acercaré un poco más, nosotros Ya veremos pronto contorno perceptible horizonte de San Francisco Francisco, aunque " ciudad con niebla » Siempre así. Nosotros podemos simplemente para saludar Aeropuerto de San Francisco aquí. Algunos aviones despegar. Si en alguien tiene una aplicación para seguimiento de vuelos , puedes ver, ¿Qué está pasando en? tiempo real. Nosotros estamos desarrollando un completo pila de autonomía: cómo vehículo ¿Funciona de forma autónoma? Como Aquí funciona la computación en la nube. ¿sistema? Cómo funciona ¿Servicio en la nube? Y en ¿Qué niveles se necesitan? inteligencia y automatización para que podamos podría implementar esto ¿seguramente? Para que cuando yo aquí digo: "Oh, aquí Hubo un incidente, yo Tengo que reaccionar, yo podría al mismo tiempo vuelve aquí y preguntar: "¿Qué hay ahí arriba?" tiene lugar en ¿Al otro lado del país? ¿Y si lanzamos? ¿Está ahí el dron? Entonces, mientras esto Sucediendo, estoy ahora Lanzaré un dron a Colorado. Imagínate que dio en las líneas transmisión de potencia, y nosotros eran necesarios vista. Entonces, doctor- estación en Colorado abre hasta primer dron continúa a salvo vuelo. Eh, y yo solo Lo dejaré. hacer todo controles necesarios seguridad antes lanzamiento. Y todo esto sucede porque conferencias Wi-Fi, así que imagina lo que puedo hacer cierra tu portátil ahora mismo, y todo tiene para estar seguro al fondo. Ejem, así que lo haré mientras El primero se ejecuta parte. Permítame, volvamos a El primer dron. I Voy a darle más. una instrucción. Vamos a echar un vistazo. alrededor desde el primero zumbido. Segundo dron Parece que ha comenzado. Y, tal vez vayan allí algunos coches que nosotros podría rastrear. Entonces, vamos Vamos a rastrear lo que hay aquí. ¿Qué hace esta máquina? DE ACUERDO. Así que ahora estamos estamos haciendo un seguimiento de esto auto.
+Thanks everyone for coming. So we'll be talking about how to use agentic sort of orchestration to command many many different drones to achieve the different tasks that we have ahead of us. And just going to rethink this presentation a bit and not just jump straight into slides, but instead we're going to fly.
 
 </details>
 
-### 车机目标自适应锁定：解放人手的闭环追踪机制
+左边显示的是一个实时画面。我们现在要做的是——画面有显示吗？哦，我在飞了。好了，太棒了。
 
-在确立了多设备并发调度能力之后，具体任务的执行关键在于如何从被动巡检升级为主动目标追踪。在演示现场，加州空中的无人机通过多目视觉感知系统锁定了一辆正在移动的地面嫌疑车辆。操作人员仅需在视频流中选定目标，机载视觉伺服系统便自动接管**云台姿态控制与轨迹预测**（Visual Servoing & Trajectory Prediction: 依据图像特征误差闭环驱动机体与相机连续跟踪动态目标），操作员的双手自此彻底解放。系统不仅能自主调整航向与焦距，还能在复杂地面道路网络中对车辆的转向、加减速做出实时动力学补偿。
+<details><summary>Original English</summary>
 
-这种全自主追踪机制不仅是概念验证，更是已经大规模运行在生产环境中的实战功能。在传统的追车拦截场景中，执法车辆贴近高速行驶的逃逸车辆往往伴随着极高的碰撞与交火风险；而借助低空自主无人机，嫌疑人甚至完全无法察觉头顶已有持续监控。在真实案例中，嫌疑人盗车后逃至偏僻街区企图更换车牌，无人机在高空不仅清晰记录下其取出工具、抬起车牌的完整作案动作细节，更在嫌疑人弃车徒步逃进灌木林与民宅后院时，通过机载感知模型连续推断其穿越围栏的潜在轨迹，协助地面警察在无直接对抗风险的情况下将其精确抓捕。
-
-<details>
-<summary>Original English</summary>
-
-Tal vez esto el coche de la huida y La necesitábamos buscar. Y la mía Ahora tienes las manos libres. Él sistema autónomo hace todo. Y esto no es solo seguimiento detrás del auto, pero también una opción más. Y ahora esto auto, quizás gire. Entonces, drone puede reaccionar y tratar de mantener este auto en marco, cambiando la posición de la cámara y el dron, pero de hecho esto dron que ahora gira y nosotros podemos volar detrás de él. Y si de repente él acelera, podemos Acelera el dron, pero no es tan rápido, y él puede girar aquí. Y tal vez este dron ahora se dará la vuelta y Síguenos. De hecho, en En este punto, no toco. al dron. Él lo hace todo completamente de forma autónoma. Y entonces nosotros aquí podemos continuar realizar la tarea. Pero para que no aburrido, mientras este dron está volando, Podemos volver a El primer dron. Entonces, la estación de acoplamiento. en Colorado abrió. Drone allí encendido, él completó todas las comprobaciones necesarias y nosotros puede simplemente despegar. Entonces ahora yo Puede pedirle que vuele. a la escena del incidente, pero esto No es solo un dron. Esto es todo un grupo de drones que están en Colorado. Y mientras él toma apagado, nosotros podemos volver a nuestro primer zumbido en California, donde todavía estamos estamos haciendo un seguimiento de esto auto. Y él lo es. el coche se escapa. Mira lo que nosotros lo que hacemos aquí, y cómo el dron reacciona a los movimientos de este auto. Así que esto que tengo aquí para ti mostró, no lo es Solo un concepto. Él sistemas que ya están en realidad utilizado en producción.
+So what we have here on the left hand side is a real time view. What we're going to be doing right now, am I showing anything? Oh, I'm flying. There you go. Sweet. Okay.
 
 </details>
 
-### 基础设施级规模化落地：极端工况下的电网巡检
+我们现在位于南边这座城市，也就是我们总部所在地。我们有几架无人机已经升空了，我现在点一下起飞。这些无人机都部署在停机坪里，我们称之为“无人机即基础设施”。目前我们在全国各地已经部署了数千架这样的无人机，服务于电力公用事业、公共安全和建筑公司。
 
-实验室演示与真实恶劣工业环境之间横亘着巨大的技术鸿沟。作为全美最大的自主无人机制造商，**Skydio** 目前已有数千台搭载自主系统的无人机常态化部署在北美关键能源企业、公共安全部门以及大型建筑工地。在北美东北部沿海地区，客户将机巢系统直接架设在高压输电变电站旁。严冬季节当地经常遭遇暴风雪与极寒冰冻天气，高压输电线与大型绝缘子上极易积冰受损，传统人工巡线往往受阻于积雪封路而无法抵达。
+<details><summary>Original English</summary>
 
-部署在此类关键基础设施旁的自动化机巢系统彻底重塑了运维范式。当电网告警系统捕获到线路阻抗或温度异常时，机巢可以在零下数十度的风雪环境中自动开启防护罩，释放无人机升空执行微米级间距的高精绝缘子检查与红外测温。采集完毕后，设备自主返航降落进机巢完成高通量数据回传与快速充电，全程完全无需现场人员出勤介入。这种“即插即用”的低空无人基础设施，将原本耗时数天的现场勘查与危险攀爬作业转变为分钟级的高频日常巡检。
-
-<details>
-<summary>Original English</summary>
-
-Como ya mencionado, nosotros mayor productor drones en los EE. UU., y nosotros queremos dar gente superpoderes gracias a esta tecnología. Vamos rápido. Veamos qué hay de algunos de la gente de aquí. Él , eh, noreste la costa de los Estados Unidos, donde nuestro el cliente instaló sistema al lado de central eléctrica y ellos usan esto para comprobar subestaciones, y también líneas transmisión de energía, especialmente durante fuertes heladas. Por lo tanto, pueden reaccionar rápidamente a incidentes, sin tener que enviar a una persona a lugar. Si hay una avería en línea de transmisión de energía, nosotros podemos volar lejos, comprobar qué sucedió, y nosotros puede hacer esto completamente autónomamente. No solo esto, tenemos cientos de estas bases instaladas por todo el país, incluyendo empresas de servicios públicos en Florida, que usan drones para inspeccionar daños después huracanes, y servicios de seguridad pública, que usan drones para monitorear situaciones complejas. Y esto no es solo un dron, es toda una red de drones que trabajan juntos. Por ejemplo, en una ciudad, podemos tener múltiples drones que responden a diferentes llamadas al 911 al mismo tiempo. Un dron puede estar monitoreando un incendio, mientras que otro está rastreando un coche sospechoso, y un tercero está inspeccionando una línea eléctrica caída. Y todo esto se gestiona desde una única interfaz centralizada. Esta es la verdadera escala de esta infraestructura, que permite servicios seguridad y energético empresas usa esto tecnología para respondiendo a incidentes sin necesito viajar a lugar. Así que lo que realmente sucede, ¿Cuándo es esto? ¿Escalable?
+We are somewhere here in the city down south, which where our headquarters is. We have a few drones up, and I'm going to hit launch. And these are drones that are in docked stations, so we're calling this drones as infrastructure, where we actually have thousands of these drones now planted around the country with power utilities, with public safety, with construction companies.
 
 </details>
 
-### 破除 1:1 飞手人机锁死：公共安全呼叫下的扩展性瓶颈
+我现在是用键盘在这里简单操控飞行。熟悉这片区域的朋友可能知道，这里是 San Mateo。如果我稍微放大一点，也许能看到 SF 天际线非常模糊的轮廓。不过雾都总是雾蒙蒙的，所以我们就在这里跟 SFO 机场打个招呼吧。有些飞机正在起飞。如果有人装了航班追踪应用，可以看到这些都是实时画面。
 
-然而，当无人机机队规模从几十台爆发式增长至数千台时，现行操作体系遭遇了致命的**人机配比瓶颈**。在传统飞行模式下，操纵无人机需要经过严格的专业执照考试与数百小时的实操训练；进入现场后，飞手还必须时刻保持目视视距（VLOS），注意力完全被摇杆控制、风阻配平与空域避障占满。这种“一名专业飞手绑定一台无人机”的模式在规模化场景下必然崩溃——当城市 911 报警呼叫中心在高峰期收到成百上千起警情通报时，警察局或应急部门根本无法雇佣和维持同样数量的专业飞手队伍。
+<details><summary>Original English</summary>
 
-要让无人机真正成为无处不在的基础设施，核心在于将底层飞行安全与运动控制彻底移交给机载自主系统。未来的理想交互界面绝不是更复杂的摇杆控制台，而是面向任务目标的**自然语言与高层意图接口**。操作人员不再充当闭环控制系统中的微操舵手，而是作为战略监督者存在：系统只需接收“前往指定路口排查火情”或“持续跟踪目标嫌疑人”的意图，无人机本身必须具备穿透恶劣环境、自主规划路径并确保自身不坠毁的完整自洽能力。
-
-<details>
-<summary>Original English</summary>
-
-Levanta la mano, ¿quién? alguna vez logrado ¿zumbido? Varias manos. Cuando empecé a volar Lo necesitaba unas horas para realmente lo entiendo. Luego probé FPV, fue aún más difícil. Y eso es lo que pasa cuando tienes un operador por cada dron: tienes que entrenar a cada uno de ellos, tienes que darles licencias, tienes que asegurarte de que sigan las regulaciones de la FAA, y tienes que pagarles. Y si quieres tener diez drones volando al mismo tiempo, necesitas diez pilotos. Si quieres tener cien drones, necesitas cien pilotos. Y en el mundo real, eso simplemente no escala. Si hay una emergencia, no puedes esperar a que un piloto llegue al lugar, saque el dron de la maleta, configure la conexión y empiece a volar. Necesitas que el dron ya esté allí, en su estación de acoplamiento, listo para despegar en segundos. Y no puedes tener a un piloto dedicado sentado esperando que ocurra un incidente. Lo que necesitas es un sistema donde un solo operador pueda supervisar diez, veinte o cincuenta drones al mismo tiempo. El operador no debería estar preocupado por cómo volar el dron, cómo evitar los árboles o cómo aterrizar con viento cruzado. El dron debería saber cómo hacer todo eso por sí mismo. El operador solo debería decirle al sistema: "Ve a investigar este incidente en la calle 5" o "Monitorea este cruce de tráfico", y el sistema debería encargarse de todo lo demás. Hoy todos deberían ser calificado piloto. Aprobé. a través del proceso proceso de dar un título. A mí es necesario pensar en normas de seguridad, pero puedes imaginarlo, que en unos pocos años seguridad se determinará sistema autónomo, y la interfaz se convertirá en algo mucho más simple, donde simplemente interactúas con un agente que entiende lo que quieres hacer y lo traduce en acciones para los drones. Pero para llegar allí, necesitamos resolver algunos problemas técnicos muy difíciles en el vehículo en sí: cómo percibe el mundo, cómo navega sin GPS, cómo evita obstáculos dinámicos y cómo se comunica con la nube de manera confiable. Y no solo en un día soleado en un parque, sino en las peores condiciones imaginables: vientos fuertes, lluvia, niebla, cañones urbanos donde las señales de satélite rebotan en los edificios, y de noche. ¿Cómo corregir comportarse en ello— a gran altitud, en tiempo nublado o alta velocidad. Como estamos trabajando durante ¿lluvia?
+And what I'm doing right now is using my keyboard to simply fly here. For those of you that know the area, this is San Mateo. And perhaps if I kind of zoom in here, we may see a very faint render of the SF skyline. Although the the fog city is always there, so we might just say hello to the SFO airport here. Some planes are launching. If anyone has a plane tracker app, they can sort of see this is real time stuff there.
 
 </details>
 
-### 物理自治严苛挑战：城市峡谷、盲飞环境与神经流编码
+我们一直在构建的是一整套自主技术栈：飞行器如何自主运行？云端系统如何运行？云服务器如何工作？为了可靠地实现这一切，不同层级的智能和自动化应该分别放在哪里？这样一来，当我在这里说“这里发生了突发事件，我需要去响应”，同时我还能回到这里说“美国另一头发生的那件事怎么办？要不我们改派那架无人机起飞？”
 
-构建高可用自主飞行栈的第一道难关，是物理世界极端多变的传感与通信限制。在城市建筑密集区，高耸的玻璃幕墙与水泥建筑会导致严峻的**GPS 信号多径效应与信号遮挡**（GPS Multipath & Denial: 卫星信号被建筑物反射产生严重定位跳变甚至完全丢失）。传统依赖卫星导航的工业无人机在“城市峡谷”中极易因定位失效发生漂移甚至撞楼。Skydio 必须依靠全机身搭载的环绕鱼眼相机与高频惯性测量单元，实时运行端侧 360 度**视觉惯性里程计**（Visual-Inertial Odometry: 融合视觉特征光流与惯量积分在无卫星信号下实现毫米级相对位姿解算），在完全切断 GPS 的地下车库、桥梁底部与浓密林区仍能维持稳定的自主悬停与三维避障。
+<details><summary>Original English</summary>
 
-除了几何层面的空间避障，低带宽信道下的高保真视频流回传同样构成了巨大的工程壁垒。当数百架无人机同时由云端系统调度时，蜂窝移动网络（4G/5G）的上传带宽与抖动往往成为制约远程决策的致命瓶颈。为此，系统架构中深度研发了专门针对低空航拍视角的**神经视频流压缩与特征降维编码**（Learned Video Compression & Latency Optimization: 利用深度神经网络自适应编码关键场景表征，以极低码率重建结构边缘信息）。在可用带宽极低的弱网环境下，该方案能够在保持低延迟的同时抑制画面马赛克，确保云端视觉模型与人类监督员能够清晰辨识地面微小目标。
-
-<details>
-<summary>Original English</summary>
-
-Abajo a la izquierda estamos mostramos cómo La navegación funciona en ciudades. ¿Cómo estamos? planeamos a gran escala y ¿Cómo implementar esto? Cualquiera que trabajó con cualquier Dispositivo GPS en la ciudad, incluso con un teléfono, sabe que ellos trabajar lo suficientemente duro malo. ¿Y nosotros? ¿Para hacerlo de forma fiable? Y ¿Cómo lo hacemos? seguimiento cuando hay ¿Muchos obstáculos? Él todas esas áreas donde nosotros pensamos en cómo enseñar sistemas de inteligencia artificial para navegar usando cámaras y sensores a bordo, sin depender de señales externas como el GPS. El dron tiene seis cámaras de navegación con vista de 360 grados, que capturan millones de puntos por segundo. Usamos odometría visual-inercial para calcular la posición exacta del vehículo en el espacio tridimensional en tiempo real, con una latencia de milisegundos. Esto significa que si el dron pierde la señal GPS debajo de un puente o entre rascacielos, no se desorienta ni se estrella; continúa navegando con la misma precisión basándose únicamente en lo que ve. Pero la percepción visual no es suficiente; también necesitas saber cómo transmitir toda esa información crítica de vuelta a la nube cuando la conexión es débil. Si estás volando en una zona rural o en medio de un desastre natural donde las torres de telefonía celular están dañadas, el ancho de banda disponible puede ser extremadamente bajo. Y aquí es donde entra en juego nuestra tecnología de compresión de video. En lugar de enviar un flujo de video estándar que se congelaría o se pixelaría por completo con poco ancho de banda, desarrollamos algoritmos de codificación que priorizan las partes más importantes de la escena: los objetos en movimiento, las personas, los vehículos, mientras comprimen agresivamente el fondo estático. Esto nos permite mantener un enlace de video fluido y nítido con latencias inferiores a un segundo, incluso en conexiones celulares de menos de un megabit por segundo. Esta división entre lo que se procesa a bordo y lo que se envía a la nube es fundamental para nuestra arquitectura de autonomía. No puedes poner todo en la nube porque la latencia te mataría si necesitas evitar un cable eléctrico a 30 millas por hora, pero tampoco puedes poner todo en el dron porque el peso y la potencia de procesamiento están limitados por la batería. Así que tienes que dividir cuidadosamente la pila de autonomía: la seguridad crítica y la evitación de obstáculos ocurren en el borde, en el dron, en bucles de control ultrarrápidos, mientras que la planificación de alto nivel, la coordinación de flotas y el análisis semántico pesado ocurren en la nube, donde tenemos acceso a clústeres enteros de GPUs. Lo que soy Te lo mostré antes, toda esta transmisión de video,
+So what we have been building is the full autonomy stack behind like how does a vehicle operate autonomously? How does the cloud system operate here? How do the cloud servers work? And where does the different levels of intelligence and automation needs to happen for us to make this happen robustly? Such that when I'm here and saying, hey, oh, there's an incident happening here, I need to go respond. I could at the same time go back here and say, hey, what about that other thing that's happening on the other side of the country? What if we launch that instead?
 
 </details>
 
-### 端云协同架构裁决：毫秒级端侧安全与云端大算力解耦
+趁现在这边还在飞，我再在 Colorado 起飞一架。想象一下，你们的输电线发生了某种火灾，我们想去现场巡检。现在 Colorado 的一个停机坪正在打开，与此同时第一架无人机还在安全飞行，我就让它在起飞前完成所有必要的安全检查。这一切都是在会场 Wi-Fi 环境下进行的，所以你可以想象，我现在哪怕合上笔记本电脑，后台的一切也必须安全地运转下去。我们就一边飞着第一架，一边把第二架也放起来。
 
-解决物理世界不确定性的架构基石，在于对计算负荷与时延边界的严格分层。无人机受限于起飞重量与机载电池寿命，机载芯片的功耗预算有着严苛的物理天花板。如果将所有高阶认知与路径规划全部强行塞入端侧，会导致机体发热剧烈、续航腰斩；反之，若盲目将所有原始数据回传云端由中央服务器处理，数十至数百毫秒的网络传输抖动又会在遇到突然出现的电线或鸟类时造成灾难性坠机。
+<details><summary>Original English</summary>
 
-因此，Skydio 将系统设计为**端云严格解耦的分层自治架构**。在边缘端（机载芯片），运行毫秒级（100–200 Hz）高频控制闭环，专门负责紧急碰撞检测、机体动态平衡、短程空间拓扑重构与视觉惯性跟踪，确立了绝对的“安全底线保障”，即便与云端彻底断联也能自主悬停或原路返航；而在云端 GPU 集群上，系统汇聚来自全网所有机群的海量遥测与降维视频特征，负责全局三维数字孪生建模、长周期航线调度以及多机协作协同。这种端侧保障高频生存、云端掌管宏观智能的划分，构成了 Agent 编排万级别无人机集群的技术基石。
-
-<details>
-<summary>Original English</summary>
-
-toda la telemetría—toda Esto pasa servidor en la nube. Nosotros podemos personalizar procesadores gráficos y mecanismos salida, de modo que para rendir más tareas difíciles, tal vez, a largo plazo planificación, mientras inmediato autónomo La acción tiene lugar en drones, y siempre tomamos en cuenta compromisos que necesario para el éxito. Sin embargo, vale la pena tener en cuenta que como Estás empezando pensar en colocando su agentes en la nube, la cantidad de datos que acercándose a ella desde cientos de drones desplegados simultáneamente es astronómica. No se trata solo de recibir video, sino de coordinar flotas completas en un mapa tridimensional dinámico. Imagina una ciudad donde tienes cincuenta estaciones de acoplamiento. Un dron despega de la estación A para inspeccionar una fuga de gas reportada, pero en el camino se encuentra con un incendio. El sistema en la nube debe ser lo suficientemente inteligente como para redirigir ese dron a la emergencia más crítica, mientras envía otro dron desde la estación B para completar la inspección original. Y al mismo tiempo, debe gestionar los niveles de batería, predecir el clima local, evitar las zonas de exclusión aérea temporales impuestas por la policía o los bomberos, y asegurarse de que ningún dron interfiera con helicópteros de rescate tripulados. Este nivel de optimización global requiere modelos de optimización combinatoria y razonamiento espacial que simplemente no caben en una computadora a bordo de 15 vatios. Además, cada vuelo genera información nueva sobre el mundo: una nueva grúa de construcción que no estaba en el mapa de ayer, un árbol que creció y ahora está demasiado cerca de una línea de alta tensión, o una carretera que ha sido cerrada. Si cada dron opera en un silo aislado, ese conocimiento se pierde. Pero cuando todos los drones alimentan un cerebro central en la nube, cada vuelo hace que todo el sistema sea más inteligente. Construimos lo que llamamos un gemelo digital continuo del espacio aéreo y de la infraestructura terrestre. El dron descarga la versión más reciente de este mapa antes de despegar, lo que le da una conciencia previa de los obstáculos estáticos, y durante el vuelo, sube cualquier discrepancia que encuentre para que el mapa se actualice para el siguiente dron. Esto es especialmente crítico para las inspecciones de líneas de transmisión de potencia o carreteras, si fuera necesario comportamiento diferente en estos zonas, y pensamos sobre cómo com-
+So while that's happening, I'm now going to launch something in Colorado. So this is a imagine some sort of fire incident has happened on your on the power lines, and we wanted to go out and inspect those things. So a dock is now opening up in Colorado, while the first drone is still flying safely, and I'm just going to let it do all the safety checks that it needs to do before the launch. And this is all happening in sort of conference Wi-Fi traffic, so you can imagine I can shut down my laptop right now and everything needs to safely happen behind the scenes. So we're going to do this while the first part is still happening.
 
 </details>
 
-### 空中双目与动态高精建图：跨越时间尺度的空间记忆
+我们切回第一架无人机，再给它下达一组新指令。来看看第一架无人机周围的情况。第二架无人机已经启动了，那边也许有几辆车在开，我们可以试着追踪一下。那就追踪吧。这辆车在这儿干嘛呢？
 
-单机即时避障仅能解决眼前的空间障碍，无法形成可迁移的空间认知。为了赋予机队群体层面的环境适应力，系统构建了**多源连续空中建图机制**。当成百上千架无人机在全美各地上空执行常态化飞行时，它们不仅是巡检执行者，更是庞大的空中移动传感网络。每架无人机利用机载多相机视角实时解算三维稀疏点云，并与先验卫星地图及高精数字孪生（Digital Twin）模型对齐投影。
+<details><summary>Original English</summary>
 
-任何静态物理世界地图都会随时间快速老化——例如新增的建筑塔吊、砍伐或生长的树木枝桠、乃至临时施工围挡。在 Skydio 的云端地图中，海量机队的历史观测点云被动态融合，构建出具备时间维度的持续更新高精地图。在演示中，三维点云数据被实时逆投影并叠加到实时视频流画面上；当无人机在复杂建筑群中穿梭时，不仅依靠当前帧像素避障，更能依据云端同步的先验三维几何模型预知视线盲区背后的遮挡结构，在复杂工业区与高压线塔周围规划出毫米级精度的最优巡航路径。
-
-<details>
-<summary>Original English</summary>
-
-binar estos recursos, de modo que eventualmente finalmente crea un mapa, por el cual podemos planificar y navegar y el dron tiene conocimiento de este mapa en cualquier momento, para poder moverse . Pero, como cualquier mapa, los mapas pueden obsoleto. Afortunadamente , tenemos muchos ojos en cielo para pensar cómo apoyar y Actualizar estos mapas. A la izquierda imponemos nuestro conocimiento del mundo en forma de puntos en nuestro video. Sin embargo, esto No todo es perfecto coincide. Aquí hay discrepancias entre lo que el mapa previo decía y lo que las cámaras del dron están observando en este instante preciso. Tal vez un edificio fue demolido, o se instaló una nueva estructura temporal. Nuestro sistema de mapeo dinámico detecta estas anomalías en tiempo real y actualiza la representación implícita de la escena. Esto nos lleva a uno de los problemas más fascinantes en robótica y visión por computadora: la permanencia del objeto y la comprensión semántica profunda. Cuando un dron está rastreando un objetivo, como un vehículo o una persona sospechosa, el mundo real está lleno de oclusiones. El objetivo se mete debajo de un puente, entra en un túnel, o pasa detrás de un grupo denso de árboles. Un sistema de detección visual tradicional basado en cajas delimitadoras 2D simplemente perdería el rastro en el momento en que los píxeles del objetivo se ocultan. Pero un cerebro humano no olvida que el coche sigue existiendo solo porque no lo puede ver; predice su velocidad, su dirección probable y anticipa por dónde volverá a emerger. Estamos incorporando exactamente este tipo de razonamiento en nuestros modelos de aprendizaje automático. Combinamos modelos de seguimiento basados en filtros de Kalman y redes neuronales recurrentes con representaciones 3D implícitas del entorno, lo que permite al dron razonar: "El coche blanco desapareció detrás de este edificio de tres pisos a 40 millas por hora; por lo tanto, debería reaparecer en la intersección sur en aproximadamente cuatro segundos". Y el dron puede ajustar proactivamente su trayectoria de vuelo para posicionar la cámara en el ángulo óptimo para recuperar el contacto visual en cuanto el objetivo salga de la oclusión. Estos modelos de seguimiento predictivo se ejecutan en parte en el dron para reacciones rápidas, pero cuando el objetivo se pierde por completo o la escena es demasiado ambigua, podemos escalar el problema a la nube para ejecutar modelos de reidentificación mucho más pesados que buscan en múltiples cámaras de diferentes drones que operan en la misma área. Así que esto es permite mejor navegar todo el mapa.
+Let me let's go back to the first drone. Might give it another set of instruction. Let's have a look around here on the first drone. The second drone has sort of kick started off, and maybe there's some cars sort of going around there that we can perhaps track. So let's track. And what's this car doing here?
 
 </details>
 
-### VLM 认知接入与 Agent 工具编排：自然语言到控制行为映射
+好的，我们现在正在追踪这辆车。也许这是一辆我们需要跟踪的逃逸车辆。我现在已经松开手了，是自主系统在根据我给它的各种指令接管操作。与此同时，我们可以做最后一步：在我们总部的系统里再调动一架无人机。我们来试试启动第三架无人机怎么样？
 
-在具备了时空建图与物体连续性感知后，自主系统的顶层迎来了最关键的跃迁——**视觉语言模型**（Vision-Language Model: 联合理解图像像素与自然语言文本的多模态基础模型）与智能体工具调用的深度整合。传统无人机系统只能执行严格预设的代码指令（如特定经纬度巡点或固定框选），无法理解现实世界模糊的语义诉求。如今，系统引入了轻量级与重量级协同的 VLM 认知层：虽然大参数多模态模型无法以 100 Hz 的极高帧率运行，但其在云端以 1–2 Hz 频率输出语义判断，对于高层指挥已绰绰有余。
+<details><summary>Original English</summary>
 
-通过引入 **Agentic 编排机制**，VLM 不再直接充当底层舵机控制器，而是作为一个能够自主调用机载工具库（Tool Calling API）的指挥官。当人类监督员或警务调度下发模糊意图（如“在火场周边搜寻是否有身穿红色外套的被困儿童”或“排查现场是否有可疑白色面包车”）时，VLM 负责在高维图像语义空间中识别出候选实体，接着主动调用机载的“锁定目标”、“相机光学变焦”、“保持安全间距跟踪”以及“航线重规划”等预定义原子工具。这种将通用认知大模型与强确定性飞控工具解耦的设计，既赋予了系统极高的任务通用性，又杜绝了模型幻觉导致物理撞击的灾难隐患。
-
-<details>
-<summary>Original English</summary>
-
-Tal vez, puede ser mejor pensar en usando más pesado modelos, aplicación de VLM, que, tal vez no respondan tan rápido, por ejemplo , con una frecuencia de 7–10 hercios, pero pueden dar comentarios de con un retraso de 1–2 artículos de segunda clase; Sin embargo, esto suficiente para adopción de general decisiones relativas a ¿Adónde ir? Para muchos de nuestros clientes que están investigando escenas complejas, no se trata solo de seguir un objeto preseleccionado, sino de entender qué está pasando en la escena a un nivel contextual profundo. Un operador humano no quiere tener que dibujar un recuadro alrededor de cada persona o vehículo. El operador quiere poder escribir o decir en lenguaje natural: "Encuentra al individuo que lleva una mochila negra cerca de la cerca perimetral" o "¿Hay algún trabajador en esta obra de construcción que no lleve casco de seguridad?". Y aquí es donde los Modelos de Visión y Lenguaje (VLM) cambian por completo las reglas del juego. El VLM actúa como un agente de razonamiento perceptivo. Recibe la transmisión de video del dron junto con la consulta en lenguaje natural del usuario, descompone la consulta en subobjetivos y formula hipótesis sobre la escena. Mientras el dron mantiene una trayectoria de vuelo segura y estable gracias a sus bucles de control locales, el VLM en la nube escanea continuamente los fotogramas clave, identificando objetos semánticos y evaluando relaciones espaciales. Cuando el VLM localiza al objetivo descrito, no intenta controlar directamente los motores del dron con salidas continuas, lo que sería propenso a errores y alucinaciones catastróficas; en su lugar, utiliza un enfoque de llamada a herramientas (tool calling). El agente tiene acceso a un conjunto de herramientas de API bien definidas expuestas por la pila de vuelo de Skydio: una herramienta para "adquirir objetivo de seguimiento", una herramienta para "hacer zoom óptico", una herramienta para "orbitar alrededor del punto de interés" o una herramienta para "cambiar a modo de evitación agresiva". El VLM simplemente emite una llamada a la herramienta: `track_target(object_id=42, distance=50)`, y el sistema de control determinista a bordo del dron toma el relevo, ejecutando la maniobra física con todas las garantías de seguridad matemática. Esto crea un puente robusto entre el razonamiento simbólico y difuso de los modelos de lenguaje y la precisión determinista y en tiempo real que exige la física del vuelo autónomo. Es la combinación de pensamiento lento y pensamiento rápido: el VLM en la nube piensa despacio sobre el significado y la intención, mientras que el controlador a bordo piensa rápido sobre la aerodinámica y los obstáculos inmediatos. Esto proporciona al usuario herramientas para comprender la condición drones y adopción soluciones basadas en información disponible y contexto.
+All right. So we're now tracking this car. Maybe this is a runaway car that we needed to follow. And I'm hands off right now. This is the autonomous system kind of taking over through the various interactions that I've given for it to do. And at the same time, while this is happening, we can do the final thing, which is yet another sort of drone in the system back at our HQ. And we can say, hey, let's why don't we run a third drone?
 
 </details>
 
-### 自主栈架构终局：端到端基础模型与模块化 API 生态之辩
+### 无人机即基础设施的演进
 
-面对机器人领域的飞速进化，自主系统架构正站在关键的十字路口：究竟是走向纯粹的“传感器输入直接映射电机动作”的**端到端具身大模型**（End-to-End Robotics Foundation Model: 接收原始图像流直接输出控制力矩的黑盒神经网络），还是坚守分层明确的模块化服务化架构？尽管强化学习与端到端网络在仿真环境中展现了巨大的潜力，但在涉及公共安全、高压电网与真实人类生命资产的复杂物理世界中，纯黑盒端到端模型在可解释性、可验证性以及极端边界故障隔离上存在着难以克服的认证缺陷。
+我们一直在努力的方向，是如何实现规模化的自主飞行。回看历史，15 年前，你家里可能有一架爱好者级别的无人机，你会摆弄它、折腾它、研究控制软件；大约 10 年前，无人机变得更容易获取，开始成为一种工具，很多行业开始使用它们，把无人机装在卡车里带到现场去部署；而我们正在迈向的下一个时代，是“无人机即基础设施”。
 
-因此，Skydio 坚信工业级无人机规模化落地的核心在于**标准化基础设施 API 与开放 Agent 生态的结合**。无论机体形态是多旋翼、固定翼还是垂直起降构型，底层的起降、定点导航、高频避障和机巢维护均应沉淀为具备高确定性保证的底层原子 API。位于云端的各行业第三方 AI Agent 可以随时接入这些标准 API，以软件定义硬件的方式调遣千百台自主无人机。通过将物理世界的运动确定性与数字世界的高层认知弹性有机统一，真正的“一人调遣千机”时代正在从前沿设想转化为每日运转的坚实工程现实。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+So what we're building towards is how do we enable autonomy at scale? Where traditionally, how it started off historically 15 years ago, that you might have a drone at home, it's a hobbyist drone, and you might play around with it, you will tinker with it, you will work with the controlling software, and then about 10 years ago, drones started to become a lot more available, and they started to become a tool. A lot of industries out there started to use them. They'll carry them with them in the truck, go out there, deploy it. And the next era that we're working towards is drones as infrastructure.
 
-Y hay más a largo plazo una visión que a menudo presente en la comunidad desarrolladores no tripulado transporte o cualquier ¿Qué robótica? sistemas. ¿Y si nosotros...? podría simplemente proporcionar datos brutos de sensores y obtener ¿Resultado ideal? Quizás sea esto. activación, que está sucediendo, tal vez aquí es donde dron guiado, tal vez aquí es donde Él vuela, y nosotros, Ciertamente, estamos llevando a cabo muchas pruebas con aprender de refuerzo y modelos de fundación de robótica de extremo a extremo (end-to-end), donde una única red neuronal masiva ingiere píxeles crudos de las cámaras y escaneos de sensores, y predice directamente las velocidades de los rotores o los comandos de velocidad angular. Hay una elegancia teórica innegable en ese enfoque: elimina las tuberías diseñadas a mano, evita las pérdidas de información entre los módulos de percepción, mapeo y control, y permite que el sistema aprenda comportamientos acrobáticos o adaptaciones sutiles que ningún ingeniero humano podría programar explícitamente. Sin embargo, en el mundo real de la infraestructura crítica, la energía y la seguridad pública, la explicabilidad y las garantías formales de seguridad no son lujos opcionales; son requisitos regulatorios absolutos. Si un dron se estrella contra un transformador de 500 kV o cae en una multitud, no podemos simplemente encogernos de hombros y decir: "La red neuronal se confundió en una dimensión latente desconocida". Necesitamos poder probar matemáticamente que el sistema de evitación de colisiones nunca permitirá que el dron se acerque a menos de dos metros de un obstáculo conocido, independientemente de lo que decida el planificador de alto nivel. Es por eso que, al menos para el futuro previsible, creemos firmemente en una arquitectura modular pero profundamente integrada. En lugar de un monolito de extremo a extremo, vemos la pila de autonomía como una plataforma de servicios gobernada por APIs limpias y sólidas. En la capa inferior, tienes la física y la seguridad crítica: estimación de estado, evasión reactiva de obstáculos y control de motores, todo certificado y garantizado para no fallar. En el medio, tienes la percepción espacial, el mapeo continuo y la navegación deliberativa. Y en la cima, tienes la capa de agentes y orquestación en la nube. Esta arquitectura no solo es más segura y más fácil de certificar ante agencias como la FAA; también es inmensamente más flexible. Nos permite incorporar diferentes tipos de vehículos: drones pequeños para interiores, drones de largo alcance de ala fija, y todo esto en en el campo de la infraestructura . Entonces, pueden ser huir de cualquier ¿Qué lugar? regresar a cualquier lugar, y, en última instancia, esto el punto ideal donde nosotros Podemos empezar rápidamente construir nube solución para coordinación de estos dispositivos. Creemos sobre esto como una disposición estos sistemas básicos API de interacción a las que Los agentes en la nube pueden conectar y decidir. Y, Después de todo, permite usar pensamiento elevado nivel durante la ejecución de misiones críticas sin comprometer la seguridad física básica. Hemos pasado de una era en la que volar un dron requería toda la concentración de un humano experto, a una era en la que un solo operador puede supervisar flotas globales de robots aéreos autónomos. Comenzamos con teléfonos móviles —ahora forzamos que vuelen. Por lo tanto, ven a saludar o consulta nuestra sitio web. Yo estaría feliz. para charlar más. Gracias.
+</details>
+
+想象一下这些系统，为了配合这次大会，我把它们称作 agent。它们是具身的物理 agent，随时随地待命，服务于我们关心的各种应用场景，能够自动起飞、执行并完成任务。那么，底层最少需要内置多少自主能力？未来的交互界面又会是什么样子？
+
+<details><summary>Original English</summary>
+
+Imagine these systems and for the sake of this conference, I'm going to call them agents. These are physical embodied agents that are kind of available at all times, at anywhere for the different sort of use cases that we are interested in that can automatically launch, execute, and do their tasks. And what is the minimum amount of autonomy that needs to be baked in? And what does the future interface look like?
+
+</details>
+
+今天，每个人都必须是专职飞手。我自己也考过认证，需要考虑各种安全标准。但你可以想象，几年后，安全性将由自主系统来保证，交互界面会变得非常高层化。它可能只是一个小小的 Slack 机器人，跟你说：“这里出了点事，要不派架无人机去看看？”你甚至可能都不知道无人机已经起飞了。
+
+<details><summary>Original English</summary>
+
+Today, everyone needs to be a dedicated pilot. I went through a certification exercise. I need to think about the safety standards here. But you can imagine in a few years time, the safety is going to be determined by the autonomous system, and the interface becomes really high level. It could be a little Slack bot that says, hey, something's happened here. Why don't we go send a drone? And you might not even know that the drone launched.
+
+</details>
+
+趁现在，我先让所有无人机暂停并返回停机坪。输入指令。它们都要开始返航了，在它们返航的同时，我来开始正式演讲。
+
+<details><summary>Original English</summary>
+
+So while this is happening, I'm going to tell all the drones to pause and return to dock. So we'll write this. They're all going to start returning to dock, and while that's happening, I'm going to start on the presentation.
+
+</details>
+
+### 生产环境中的实际案例
+
+我刚才展示的不仅仅是概念，这些都是真正在生产环境中运行的系统。前面提到过，我们是美国最大的无人机制造商，我们希望通过这项技术赋予人们“超能力”。先快速看看大家是怎么用它们的。
+
+<details><summary>Original English</summary>
+
+So what I've shown you here is not just concept. These are literally systems that are being used in production. As I've mentioned, we are the largest manufacturer of drones in the US, and we want to give people superpowers through this technology. Let's take a quick look at what some of the people are doing here.
+
+</details>
+
+这是在美国东北海岸，我们的客户在变电站旁边部署了这套系统，平时用来做常规巡检。在巡飞过程中，他们发现一根电线杆正在从内部燃烧，而且火势已经开始显露出来了。它随时可能倒塌并引发火灾风险；如果不派人去现场——派人本身就很昂贵——他们根本发现不了这个问题。
+
+<details><summary>Original English</summary>
+
+This is in the northeast coast of the US, where our client has set up the system next to a power station, and they kind of use this to do normal patrols. And as they flew around, they found that some of the those the pole was burning from the inside, and it was really starting to show up here. And this could have fallen at any time and create a fire risk that they would have otherwise not caught without having to send people there, which itself is quite expensive.
+
+</details>
+
+再看下一个公共安全领域的应用场景。这是 San Francisco。我们与 SFPD 合作非常紧密。通常情况下，一辆车被盗后，城市里就会上演非常危险的高速追车。但如果改成部署一架无人机，而且车里的人甚至根本不知道有架无人机在跟着他们呢？
+
+<details><summary>Original English</summary>
+
+Moving on to the sort of next use case is on the public safety side. This is San Francisco. We work very closely with SFPD. Normally, when a car gets stolen, you'll see a high speed chase happening in the city, quite dangerous. But what if you could deploy a drone instead, where the people in the car don't even know that there's a drone following them?
+
+</details>
+
+右边这个人偷了车，正准备换车牌。他走过去拿工具，然后回来。运气不错，他把车牌朝上拿，无人机拍得一清二楚，我们完全知道他在干什么。现在他正在把车上的旧牌子换成新的，而这整个过程中，他完全不知道自己正在被追踪。他在公共场合、在外面的行为方式完全不同，整个执法行动也安全得多。他接下来还要去给车窗贴膜，这就让警方能够以最安全的方式进行战略部署，在合适的时机介入，而不是在外面高速追车。
+
+<details><summary>Original English</summary>
+
+Here's a person who has stolen the car on the right hand side, and they're about to change their license plates on that. So they go here to get out their tools. They come back. Luckily, they point the license plate up so the drone can see it and we know exactly what they're doing. But they're now replacing the plate in the car with the new one, and all this time they don't know that they're being chased. The the the how they behave in the public, how they behave out there is very different, and it's a lot safer in how the operations are done. They're now going to go ahead and tint the windows, but this allows the police to like strategically position themselves in the most safest way form to intervene at the right time rather than doing a high speed chase outside.
+
+</details>
+
+这些系统正被应用在许多不同行业，我们真的开始把它当成一种基础设施来看待，能够日复一日、无论黑夜、下雨还是晴天都持续运行。我们在 Alaska 部署了几个停机坪，应对极寒天气；也在 Texas 部署了几个，应对极端高温。这些系统的可靠性必须达到 99.9999%，我们通过仿真测试来证明这一点。今天，大约有 1600 万人居住在这套基础设施两英里半径范围内，公共安全部门和电力公司可以借助这项技术响应突发事件，而无需亲自赶到现场。
+
+<details><summary>Original English</summary>
+
+So these are being used across many different industries, and we are really starting to treat this as infrastructure that can operate day in day out, nighttime, rain, sunshine. We've got a few of these docks deployed in Alaska, so very cold weather's. Few of these docks deployed in Texas, so extreme heat. And these need to be reliable down to 99.9999% where we do our sort of simulation testing to be able to prove that. And today we have about 16 million people living within two miles radius of this infrastructure that the public safety, the power companies can kind of use this technology to be able to respond to such incidents without having to travel there.
+
+</details>
+
+那么，当这一切规模化之后，会发生什么呢？现场有多少人飞过无人机，可以举下手吗？有几位。我刚开始飞的时候，花了好几个小时才真正摸清门道。后来戴上 FPV 眼镜，难度更大了，但掌握这门技术确实感觉不错。但这是一个你需要花时间慢慢练出来的技能，然后你会说：“好，每个熟练的飞手配一架无人机，开始干活。”
+
+<details><summary>Original English</summary>
+
+So what really happens when this happens at scale? Can I get a hands up of people that have flown a drone before? A couple of hands up. When I started to fly it, it was like it took me a few hours to like really figure it out. Then I put on the FPV that was even more tricky, but it felt good to get get that expertise up. But it's kind of like a skill that you develop, and you develop that skill over time, and you say, okay, for each skilled person, we're going to put them next to a drone, and they're going to start working.
+
+</details>
+
+但现在你想部署更多无人机，警局、基础设施公司就得不断招人，到了一定阶段，这种模式就会崩溃。911 报警电话越多、警报越多，这种方式根本无法规模化。所以我们正在重新思考：如何把最初这种第一人称视角的单机操控，转变成一种更具战略性的多 agent 视角，让你能带着明确目标指挥整个机队，而不用操心具体怎么飞。
+
+<details><summary>Original English</summary>
+
+But now you want more of these, so police companies, infrastructure companies need to start hiring these people more, and at some stage this really starts to break down. The more 911 calls that come in, the more alerts that can come in, it doesn't really scale. So we're kind of rethinking as to what this means in terms of this like initial first person view engagement with these systems to how do we convert this to a most strategic multi agent view that you can kind of command the entire fleet with an objective in mind without having to worry about the flight.
+
+</details>
+
+我切回去看看刚才的返航顺不顺利。太好了，全部降落了。每次成功降落我都很开心，虽然它本来就应该每次都成功。好，我们回到演讲，继续往下说。
+
+<details><summary>Original English</summary>
+
+Let me just go back and see if that was all working well. Great, they all landed. I am so pleased when that happens successfully, although it's meant to happen all the time. All right, let's go back to this. All right, we're just going to carry on.
+
+</details>
+
+那么，当我们开始同时起飞不同任务时，这意味着什么？你们刚才看到我操作了，我当时还是得一直想着：好，我要起飞这架、那架、还有那架。就算是我这种用惯了的人，也会遇到认知负荷上的挑战。而我们的愿景是，能够以一种潜在无人监督的方式同时起飞很多很多架无人机。那应该用什么来指挥它们呢？怎么做到只需说一句：“出发吧，去这片区域搜索，找一名失踪人员”，或者“留意这种类型的车，然后悬停在那里”？
+
+<details><summary>Original English</summary>
+
+So what does that mean when we start to launch different things? You saw me launch them. I was still kind of thinking about it. Okay, I need to launch this one, that one, that one, and even myself in this like who's used to this. I'm going to have some cognitive challenges. Where our vision is to be able to launch many many of them in a potentially unsupervised way. So what sort of commands these things? How do we get it to like just hey, get out there, launch, search in this area, find a missing person, or look out for this type of car and hold your position there.
+
+</details>
+
+为了做到这一点，我们必须认真思考如何实现自主飞行所需要的“很多个 9”的可靠性。这正是我们在行业中的优势所在，因为在 Skydio，我们掌控着硬件、软件、云端以及用来管理这一切的用户界面，尤其是自主能力。这让我们能够深入设计底层的视觉系统如何观察环境、如何在环境中正确行动——无论是在高海拔、多云还是高速飞行状态下。雨天怎么处理？左下角展示的是我们如何在城市中导航，如何进行大规模规划并执行。用过城市里的 GPS 设备的人都知道，就连我们的手机定位都很糟糕，所以我们怎么做到稳健定位？在存在大量遮挡的情况下，又怎么做好追踪？
+
+<details><summary>Original English</summary>
+
+And in order to do that, we really need to think about how do we get like really like the many nines of reliability that we need in autonomous flight. And that's where we get an edge in the industry because at Skydio we're sort of controlling the hardware, the software, the cloud, the user interface to be able to manage all that, and specifically the autonomy, allowing us to think about how our underlying vision system should work to see the environment, to behave in the environment correctly, whether it's at high altitudes, whether it's cloudy, whether it's at high speeds. How do we deal in the rain? On the bottom left, we're showing how do we navigate in cities. How do we plan large scale and be able to do that? And for anyone that has worked with any sort of GPS device in the city, even our phones, they kind of suck. So how do we robustly do that? And how do we also like do tracking when there's a lot of occlusion?
+
+</details>
+
+这些都是我们在思考如何训练 AI 系统——也就是所谓“模型”——的地方。模型这个词在不同语境下有不同含义，我稍后会讲讲它对我们来说意味着什么。但为了真正发挥它的威力，我们是在运行中持续学习的。这是一个学习飞轮：我们飞出去、收集数据、执行任务，然后回来循环这个过程。每次飞行我们都会记录数据，有点像 Google Street View，我们需要对数据做脱敏处理，确保里面没有留下私人信息，并确保客户清楚知道他们和我们分享了什么。一旦做到这一点，我们就能获得海量数据，从每一次“我们下达了指令 A，但无人机执行了 B”、每一次“我们以为会发生 X，结果却发生了 Y”中学习。这些数据会回流到我们的学习 agent 和强化学习生态中，用于重新训练、评估，再部署出去，让这个飞轮不断转动，从而支撑起这套稳健的框架。
+
+<details><summary>Original English</summary>
+
+These are the all the different places where we're thinking about how to train AI systems, quote unquote models. The word model itself is has different meanings in different places, and I'll discuss a little bit on what that means for us. But in order for us to you like really harness this is we are learning on the go. This is a learning flywheel that we're getting out there. We're collecting data, we're operating, and we're coming back and doing that so that each flight we can log the data, kind of like Google Street View where we need to think about sanitizing that data, make sure there's no private information left there, and make sure we don't sort of like the customers know exactly what they're sharing with us. But if we can once we do that, we have access to a huge amounts of data that we can kind of learn from every single time we instructed this, but the drone did this every single time we thought this was going to happen, but this happened. That can come back to our learning agents, our reinforcement learning ecosystems to be able to retrain, evaluate, and send it back out there and kind of continue that flywheel that allows us to have that robust framework.
+
+</details>
+
+我们的另一个额外优势在于，自主能力并不仅仅存在于无人机上。正如我前面提到的，我们现在既有边缘设备上的自主能力，也有云端的自主能力。我刚才展示的所有视频流、所有遥测数据都会经过云服务器，我们可以在云端部署 GPU 和推理引擎，去承担更重的计算任务、做更长期的规划；而即时的自主动作则在无人机端完成。我们一直在权衡这两者之间的取舍，以让整套系统运转成功。
+
+<details><summary>Original English</summary>
+
+And the other added advantage that we have is it's not just about having autonomy on the drone. As I mentioned earlier, we have the luxury now to have autonomy on the edge device, but also have autonomy on the cloud. What I was showing you earlier, all that video feed, all the telemetry that's going through a cloud server, we could set up GPUs and we could set up inference engines there to be able to have that heavier lifting, maybe that longer term planning there, whereas the immediate autonomous actions happen on the drone and kind of always thinking about the trade off that we need to make to make that successful.
+
+</details>
+
+不过有一点是肯定的：一旦你开始把 agent 放到云端，传到云端的数据量就非常关键了。这里展示的是我们在这方面的投入——如何在低带宽地区把尽可能高质量的视频传到服务器上，优化传输、把信息编码成更小的体积，再解码成清晰的画面，从而在完全相同的网络条件下获得高得多的画质。这是我们投入的部分方向，目的是支撑起这种更加基于云端的基础设施，实现规模化管理。
+
+<details><summary>Original English</summary>
+
+One thing is true, however, that once you do start thinking about having your agents on the cloud, the amount of data coming to the cloud really matters. Here's us sort of investing in how we think about enabling the best video quality coming up through to the servers in low low sort of bandwidth areas, being able to sort of optimize that, being able to encode that information into smaller sizes and be able to decode into something clear that allows us to have much higher quality, exact same sort of network conditions here, and it's the some of the areas of investments that we make so that we can have this more cloud based infrastructure to be able to manage this at scale.
+
+</details>
+
+### 系统中的各类模型
+
+做到这些之后，我想从宏观角度介绍一下系统里用来编排这一切的几种模型。第一种是世界模型。我想从地图的语境来聊世界模型，这跟 Waymo 的做法不算太远。他们有一张世界地图，然后在那个世界里导航；既做局部感知，也做全局规划。
+
+<details><summary>Original English</summary>
+
+So once we do that, I want to sort of explore at a high level some of the models that we have in our system that allows us to orchestrate all of this. Firstly, a model. This is a section about world models. I want to sort of talk about world models from a context of maps, not too dissimilar to how Waymo works. They have a map of the world and they kind of navigate in that world. They do local perception, but also think about global planning.
+
+</details>
+
+如果我想从城市的 A 点飞到 B 点，我不能每遇到一栋楼就撞上去再绕开，我得思考整条路上的最优路径。所以我们从大量先验信息出发，不仅融合建筑数据，还融合矢量数据，比如输电线在哪里、道路在哪里（如果你希望在这些区域有不同的飞行行为）。我们研究如何把这些资源结合起来，最终构建出一张可用于规划和导航的地图。无人机随时都掌握着这张地图，以便绕开障碍。
+
+<details><summary>Original English</summary>
+
+If I want to go from part A of the city to part B, I can't just like keep hitting every building and kind of navigating around them. I need to think about what's the optimal path along the way. So we start off with a lot of prior information, and we merge that with not just sort of building data, but maybe there's vector data such as where the power lines are, where the roads are, if you want different behavior in these areas, and we think about how to combine these resources to ultimately build a map that we can plan and navigate around. And the drone has knowledge of this map at all times to be able to go around that.
+
+</details>
+
+但和所有地图一样，地图也会过时。幸运的是，我们在空中有这么多双“眼睛”，可以持续维护和更新这些地图。左边画面中，我们把对世界的认知以点云的形式渲染到了视频流上，但它并不是处处都完美对齐。如果我稍微拉远一点，能看到这里有一片区域，是新搭建的建筑工地，我们之前并不知道。不过当无人机飞起来——而且不止一架，是你的整个机队——它们会观察到这些变化，并把数据反馈给我们的地图同步流程。等它们返航、着陆、交出数据后，在下一次迭代中，机队里的所有无人机都会拥有这张最新的世界地图，并在这张图上进行所有规划。
+
+<details><summary>Original English</summary>
+
+But like any map, maps can go out of date. Luckily, we have so many eyes in the sky to think about how to maintain and update these maps along the way. On the left hand side, we are rendering our knowledge of the world in the points onto our video feed. However, that doesn't line up perfectly everywhere. There's some sections here that are if I sort of zoom out here, there's some sections here that a new construction site had set up that we did not know about. However, as a drone now starts to fly, and this is not just one drone, but your fleet of drone, they're now observing these things that we can feed back into our map syncing process that can come back, land, give the data, and now in the next iteration, all the drones in the fleet have this most updated map of the world that they can do all the planning in.
+
+</details>
+
+第二种模型可能是今天大家更熟悉的传统机器学习推理模型，也就是追踪和理解场景中的物体，并且能在物体被遮挡时继续追踪。这种隐藏在场景背后的隐式表征，其实就是对物体的某种世界表征——它躲到这栋楼后面去了，可能会从另一边出来，所以我应该调整自己的位置去那边跟着它，或者换个方向飞行。也许五年前，这还得用更传统的方式来做，你得手动去想怎么飞；但现在你可以用强化学习风格的技术，或者更多端到端的学习方法，而不必把所有边界情况都手工写死。当然，另一个问题是：怎么只靠视觉，在雨、雪、白天、黑夜都做到足够稳健？
+
+<details><summary>Original English</summary>
+
+A second type of model is perhaps today a more conventional sort of machine learning inference model, which is the ability to be able to track, understand objects in the scene, but be able to track them, be able to track them behind occlusions. So this implicit representation behind the scene is some sort of world representation of the object that hey, it's gone behind this building and it might come out on the other side. So I should navigate myself so I can kind of follow it there, or I should move myself in a different direction to be able to do that. Maybe five years ago, this would be more done in a more conventional way. You have to like manually think about how to move, but now you can think about more reinforcement learning style techniques or more learned end to end approaches that can really help out here without you having to engineer all the edge cases that can go in. And then obviously like how do we do this robustly? Rain, snow, day, night, using vision only.
+
+</details>
+
+我们在追踪方面做的另一件事是：在边缘设备上跑一套最精简的追踪，同时在云端做更高级的追踪。云端也许能基于整张地图进行推理，也许能使用更重的模型、使用 VLM——它的响应没那么快，大概在 7 到 10 赫兹，延迟有一到两秒，但这已经足够让我们对“该往哪飞”做出宏观决策了。
+
+<details><summary>Original English</summary>
+
+One other thing that we're sort of doing here on the tracking side is we have some minimal set of tracking that's happened on device on the edge, but we can do some high level tracking that happens in the cloud. So perhaps it can reason more about your entire map. Perhaps it can reason more about use heavier models, use VLMs with lower which have which don't respond as quickly at a rate of like let's say seven to ten hertz, but can give you feedback at a one to two second latency. But that's good enough for us to make broad decisions about where to move.
+
+</details>
+
+对于我们的许多基础设施客户，我们还在做大量的语义推理，也就是理解场景里有什么。这里是一个关于电线杆的示意：当指令进来，“去看看这条线，出问题了”，无人机需要飞过去、理解场景，然后在场景里采取行动。我们一直在研究如何构建这些原语、这些工具——今天由我们来编写，但未来任何时候 agent 都可以调用这些工具，以更好地理解无人机看到了什么，以及它能做些什么。
+
+<details><summary>Original English</summary>
+
+For a lot of our infrastructure customers, we're doing a lot of semantic reasoning. So what is there in the scene? Here is an illustration of us thinking about utility poles, and we want to when instruction comes in, hey, go look at this line. There's something gone wrong. The drone needs to go there. It needs to understand the scene, then it needs to take actions within that scene, and we're constantly looking at how to build these primitives, these tools ultimately that we today code, but at any time an agent can access these tools to better understand what the drone is seeing and what it could do about it.
+
+</details>
+
+左上角是一个 agentic 系统实际运行的例子，用的是视觉语言模型。用户在这里输入“寻找白色 Jeep”，系统就会执行“寻找并跟随”。它调用无人机 API，指挥无人机飞出特定轨迹。与此同时，检测头——也就是这里的 VLM——一直在运行，判断场景里有什么、是不是我在找的东西。一旦找到，它就调用工具让无人机追踪并跟随。这中间没有写死任何具体规则，而是采用更 agentic 的方式，给 agent 提供它需要的所有工具，让它理解无人机状态，并根据现有的信息和上下文做出决策。
+
+<details><summary>Original English</summary>
+
+So an example of the agentic sort of system in action is a visual language model on the top left side. The user here is typing in look for white Jeep, and it's doing a sort of find and follow. It accesses the drone API to command a certain sort of trajectory that should take. While that is happening, the detection head is kind of the VL the VLM is kind of running here to say, hey, what's what in the scene? Am I looking for? It finds something, then it has access to the tools that allow the drone to track and follow, and that's without any specific coding of that rules, but instead having a more sort of agentic, giving the agents the all the tools that it needs to be able to understand the drone state and make decisions given the information and the context that's available there.
+
+</details>
+
+此外，在自动驾驶社区或者任何机器人系统领域，始终存在一个长期愿景：如果我们只给它输入原始传感器数据，就能直接输出完美的结果呢？也许输出的是执行器控制，也许是无人机镜头朝向，也许是无人机飞往哪里。我们确实在用强化学习做大量测试和试验，看看这会是什么样子：如果把这种行为实例化多次，它能不能收敛到光谱中理想的终点？
+
+<details><summary>Original English</summary>
+
+And then there's always the sort of long term vision that's often there in the self driving community here right now or any sort of robotic system. What if we could just give it raw sensor data, and outcomes the perfect results? Perhaps that's the actuation that happens. Perhaps it's where the drone is pointing. Perhaps it's where the drone goes. And we're definitely sort of doing a lot of testing and trialing with reinforcement learning on what that looks like. If we have multiple instantiations of this behavior, does it get to the right end spectrum?
+
+</details>
+
+但每当处理物理系统时，最核心的考量往往是极高的可靠性——就像我刚才说的，很多个 9 的可靠性。完全端到端的系统在今天确实面临挑战：出问题时很难观测原因，也很难给出可靠性保证。所以虽然我们会持续朝这个方向探索，但更现实的做法是弄清楚：你那块端到端的部分里，哪些环节需要转向更接近世界模型的表征。尤其是那些我们总发现自己得手工硬编码的地方——比如搜救就是典型例子：“去找这些树，如果没找到树就往下面看，然后打开热成像，如果这里还是没找到就去那边看。”我们正努力摆脱代码里所有这些 if 语句和分支策略，转而让 agent 拥有一些高层工具，能够对无人机下达非常高层化的指令。
+
+<details><summary>Original English</summary>
+
+The main consideration whenever we work with a physical system is that you're often looking at really high volumes of reliability, as I was saying, many nines of reliability, and the doing a completely end to end system does have its challenges in the sense that the observability of what's going wrong and the guarantees on reliability is very difficult today. So while it's a direction that we're continuously taking and exploring, it's kind of figuring out which segments of your end to end chunk need to move to a more like sort of world model representation of it, and it's specifically the things where we always find ourselves. Okay, I need to hand engineer this. I need to code this in specifically. I need to look at these rules like search and rescue is one of those things like oh, go look for these trees, but if you don't find the trees, look under here, or then turn on thermal, or but then if you didn't find it here, look there. We're trying to get away from having to have all these if statements in the code and these branching strategies and kind of let the agent have some high level tools to be able to instruct these very high level commands for the drone.
+
+</details>
+
+我今天聊的是四旋翼无人机，但我们也在体积小得多的四旋翼上做类似的事情，现在也开始研究固定翼会是什么样子。这一切都围绕基础设施展开，让它们能从任何地方起飞、在任何地方回收。最终的理想切入点，是让我们能够非常快速地在云端构建编排能力。我们的思路是让这些系统提供基础的交互 API，云端 agent 可以接入这些 API 并做出决策，最终让我们能够以非常高层化的视角来驾驭这些无人机。
+
+<details><summary>Original English</summary>
+
+So I talked about a quadcopter today, but we're kind of doing this similar with a much smaller form factor quadcopter, and we're now starting to look at this what this looks like from a fixed wing as well. All in the world of infrastructure, so they can be launched from anywhere, recovered from anywhere, and ultimately the sweet spot where we can kind of start to very quickly build on the cloud to orchestrate these things. And the way we're thinking about it is allowing these systems to have basic APIs of interactivity that the cloud agents can come in and tap into and make decisions on. And ultimately allow for very high-level thinking when we work with these drones.
+
+</details>
+
+和这里的许多演讲一样，我们也在招聘。就像我说的，我们是全栈的，做的是端到端的系统：硬件、软件、自主能力、全栈、前端、后端、无线、网络，什么技术都有。还有手机，我们现在让手机飞起来了。所以欢迎来打个招呼，或者看看我们的官网，很期待跟大家多聊聊。谢谢大家。
+
+<details><summary>Original English</summary>
+
+So, like many talks here, we are hiring. As I said, we have full stack sort of. We do the end-to-end thing: hardware, software, autonomy, full stack, front end, back end, wireless, networking, everything, all the technologies. And mobile phones, we're now making them fly. So, come say hi or look at our website. Would love to talk more. Thank you.
 
 </details>
