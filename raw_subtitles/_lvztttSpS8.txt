@@ -1,0 +1,1193 @@
+I'm a little scared of my basement 
+because it might slowly be poisoning me.
+See, when you ask most people
+what their main source of radiation exposure is,
+you get answers like
+Microwave.
+Microwave.
+Phones.
+Tempted to say phone.
+Sunlight.
+The sun?
+The sun.
+El sol (Spanish)
+The sun.
+But all of these answers are wrong.
+For most people, their main 
+source of ionizing radiation is
+a colorless and odorless gas.
+I'm breathing it in right 
+now and you probably are too.
+And not even a respirator like 
+this would help you avoid it.
+So how is this gas ending up in people's homes?
+How would you know if it's building up in yours?
+Wait, what?
+And how is it that even though it kills 
+more than 100,000 people each year,
+no one really knows about it?
+Have you heard of it?
+No.
+No?
+I don't know.
+No, I don't think so.
+The answers to these questions took me from 
+my basement to an evacuated prison in England.
+There's a Health and Safety Act.
+It was ignored.
+To wellness centers where people can 
+actually pay to breathe this gas in.
+This is a video about radon.
+In the late 1800s,
+if you wanted to be the coolest 
+person at a dinner party,
+you would pull out this:
+decorative glassware,
+but not just any kind.
+This vivid yellow glass was special
+because when you expose it to the sun,
+it would glow faintly.
+And that's because UV light makes it fluoresce.
+Now, the glass can do all that 
+because it has uranium in it.
+Yeah, back then,
+uranium's only use was essentially as a 
+coloring agent in glazes and glass like this,
+and people loved it.
+Now to get uranium, you would have to 
+extract it from an ore called pitchblende.
+It was mostly found in mines across Europe,
+and pitchblende was about 25 to 50% uranium.
+Okay, but what would the miners do 
+with the rest of the pitchblende?
+So they extracted the uranium
+and then put the now uranium-free 
+pitchblende back into those piles.
+No one knew what to do with it.
+It was essentially useless.
+So useless that the Austrian government was just 
+happy to give the pitchblende scraps away for free
+and someone in France was 
+ordering them by the tons.
+So these scraps would be offloaded in 
+a small shed behind a school in Paris
+where a young couple would open the sacks
+and meticulously pick through 
+the pitchblende for days.
+See, even after Henri Becquerel discovered 
+that uranium was radioactive in 1896,
+the phenomenon didn't pique much of 
+an interest in the physics community.
+Nobody knew what it was and very 
+few people were looking at it
+because of a prior discovery of x-rays,
+which was so engrossing that most 
+physicists were studying that.
+But a young PhD student was convinced 
+that there was more to uranium
+and thought other materials 
+might behave in a similar way.
+One day in her lab,
+she decided to compare some raw pitchblende 
+ore to a sample of pure uranium.
+And to her surprise,
+the unprocessed pitchblende actually came back 
+three times as radioactive as the uranium itself.
+"It must be an error in experiment," she thought.
+So she repeated her measurement again and again,
+but after 20 times, the results were the same.
+So she figured there must be 
+something else in the pitchblende,
+something much more radioactive than uranium.
+In one retelling, she wrote,
+"The radiation that I couldn't explain 
+comes from a new chemical element.
+The element is there and I've got to find it.
+We're sure.
+The physicists we have spoken to believe 
+we've made an error in experiment
+and advise us to be careful,
+but I am convinced that I'm not mistaken."
+That young physicist was Marie Skłodowska 
+Curie and with her husband Pierre,
+she ordered tons of pitchblende scraps,
+hoping to extract enough to 
+prove the element's existence.
+But it was present in such small amounts
+it was almost impossible to isolate.
+Even though the Curies didn't know it at the time,
+the element they were hunting for actually  
+comes from the uranium that's 
+already in the pitchblende.
+It's the isotope uranium-238.
+Like all other radioactive elements,
+uranium-238 decays at a predictable rate.
+Its half-life is 4.5 billion years,
+meaning it takes 4.5 billion years 
+for half of a sample of uranium-238
+to decay into the next 
+radioactive isotope, thorium-234.
+That then decays into protactinium, 
+and the decay chain goes on.
+But the element the Curies were 
+looking for on that decay chain
+had a half-life of just 1,600 years.
+It decays much quicker.
+So it was three million times 
+more radioactive than uranium-238,
+but as a result, there was also three 
+million times less of it in the pitchblende.
+For four years,
+the Curies processed the pitchblende
+daydreaming of what their 
+new element might look like.
+Curie wrote,
+"It was in this miserable shed that the best 
+and happiest years of our life were spent.
+It was killing work to carry the receivers,
+to pour off the liquids and to 
+stir for hours at a stretch."
+But by July 1902,
+from more than eight tons of residue,
+they had successfully isolated 
+a tenth of a gram of salt,
+but it was made from their new element,
+radium.
+In their daughter's retelling, Marie told Pierre,
+"Do you remember the day when you said to me,
+I should like radium to have a beautiful color?"
+The reality was more entrancing 
+than the simple wish of long ago.
+Radium had something better 
+than a beautiful color.
+It was spontaneously luminous.
+So the Curies would go into their lab at night
+and look at the shining silhouettes 
+of the capsules containing radium.
+The glowing tubes looked like faint fairy lights.
+Inside the nucleus of an atom,
+there are two main forces at work,
+the strong nuclear force,
+which pulls protons and neutrons together,
+and the electromagnetic force,
+which pushes particles with the same charge apart,
+in this case, the protons.
+Now, in smaller atoms with fewer nucleons,
+the attraction from that strong nuclear force 
+far overpowers the electrostatic repulsion
+because it is much stronger 
+at these shorter distances.
+So lighter elements have stable forms,
+but the strong nuclear force 
+only works to a few femtometers,
+so essentially neighboring nucleons.
+So in bigger atoms,
+the total electrostatic repulsion of 
+all of these protons clumped together
+makes these bigger nuclei more and more unstable.
+By the time you go past 
+bismuth in the periodic table,
+pretty well everything starts being 
+radioactive to a greater or lesser extent.
+Now, to stabilize itself,
+the nucleus can get rid of nucleons.
+And the radium that the 
+Curies isolated, radium-226,
+mainly does this by ejecting 
+two protons and two neutrons,
+also known as an alpha particle.
+So this type of decay is called alpha decay,
+and that alpha particle carries 
+with it a huge amount of energy,
+4.8 megaelectron volts.
+It's firing cannonballs.
+It's basically the equivalent of the 
+strength of a million chemical bonds.
+But since an alpha particle has a plus-two charge,
+it tugs on every electron it passes 
+and it loses a bit of energy to each.
+So it only ever travels a few 
+centimeters before stopping.
+And the electrons it energizes along the way 
+release a tiny fraction of that energy as light.
+Here was this, this glowing substance,
+obviously giving off radiation 
+and giving off heat as well.
+And it never seems to run out.
+It seems to violate the conservation of energy.
+And that's, that's what sort of captured people.
+And it didn't capture just physicists
+because after the Curies reported that 
+radium exposure would burn their skin,
+doctors tried to use it to destroy 
+malignant tissue as a way to fight cancer.
+And in some cases, it really worked.
+So along with x-rays, this is what 
+kickstarted radiotherapy as we know it.
+But before long, the idea that radium could cure 
+almost any condition spread across the world.
+High blood pressure, try radium.
+Aging, try radium.
+Blindness, tuberculosis, 
+even foul temper, try radium.
+In these early periods,
+it's all about finding the strongest 
+radioactive substance you can get your hands on
+because that's the thing that's going to cure you.
+And so we got radium-infused health potions,
+anti-wrinkle face creams, chocolate, bread,
+radium-filled underwear,
+even radium male enhancement pills that
+weren't taken orally.
+Oh gosh, radium everything.
+Radium is the most expensive 
+substance in the world at the time.
+More precious than gold or silver,
+the ore contains an element of 
+incredible properties and powers.
+By 1913, a gram cost nearly 
+$4 million in today's money.
+So even just the term radium 
+gave products a premium feel,
+like your 70th wedding anniversary,
+which today we call the platinum anniversary.
+Back then, radium anniversary.
+Companies would also mix 
+radium with doped zinc sulfide.
+It's a semiconductor that 
+emits about 20% of the energy
+it absorbs from alpha particles as light.
+So it glows intensely even when just 
+trace amounts of radium are present.
+And this mix was painted onto millions 
+of watches and instrument dials
+to make them glow in the dark.
+Here is one of those watch dials.
+Now it doesn't glow in the dark anymore
+because the zinc sulfide crystals have been  
+absolutely destroyed by the 
+alpha particle bombardment,
+but the radium is still 
+very much decaying in there.
+Now the thing is, alpha 
+particles are non-penetrating.
+They're stopped by glass.
+They're actually stopped by paper.
+So they can't make it inside this detector,
+so it is detecting something else.
+Radium decays through eight other isotopes
+before it finally settles as the stable lead-206,
+but not all of these are alpha decay.
+For example, bismuth-214 undergoes beta decay,
+the ejection of an electron,
+which is typically then accompanied 
+by a third type of radiation,
+gamma decay or the ejection of a photon.
+And these types of emissions are more penetrating,
+so they are the ones that 
+make it into the detector.
+That's what these clicks are actually counting.
+But even then, as I move the detector away,
+it quickly drops to background 
+levels even at this distance.
+So as long as the dials are 
+sealed tightly inside the watch,
+most of the radiation is blocked.
+Yet by the 1920s,
+the workers who were painting these watches
+started complaining about jaw pain and toothaches.
+To paint the watch dials precisely and quickly,
+the women who were working these jobs
+were instructed to dip their 
+brushes into the radium paint,
+but then first lick the tip 
+to shape it into a point
+before applying the paint to the dial.
+And this way they could work more precisely.
+And they would do that hundreds of times a day.
+One of the workers, Grace Fryer,
+said that it was a little strange 
+that when she blew her nose,
+her handkerchief glowed in the dark.
+But management told them 
+that the paint was harmless,
+so the workers' complaints about 
+their jaw pain were dismissed.
+But radium sits in the same column 
+as calcium on the periodic table.
+They share the same number of 
+electrons in their outermost shell,
+so chemically they behave in a similar way.
+So when the workers ingested 
+radium by licking the brushes,
+their bodies confused it for calcium 
+and built it directly into their bones.
+And there, the radium decayed,
+continuously shooting alpha particles 
+into the surrounding tissue.
+They don't do very much damage 
+from the outside at all.
+It's blocked by the dead 
+layer of skin on your hand.
+Once they get on the inside,
+they're so high energy,
+they can do quite a lot of damage within 
+that really, really small blast radius.
+At first, it was just jaw pain,
+but the women's teeth quickly started falling out
+and ultimately their jaws 
+would completely crumble.
+Their breath was perpetually radioactive.
+Their faces, their hands, 
+their necks were luminous.
+They became known as the radium girls,
+and many of them died before getting 
+any sort of justice in court.
+And stories like these kept popping up.
+Eben Byers, an amateur golf 
+champion from Pittsburgh,
+got obsessed with a radium tonic.
+It was advertised as taking one tiny bottle of it,
+but he did everything large,
+so he was taking like three times that amount.
+His jaw had rotted off.
+He had abscesses in his brain.
+He passed away at the age of 51 and had 
+to be buried in a lead-lined coffin,
+but even that didn't stop the craze.
+That same year, so many products get 
+launched and people just carried on using it.
+But how does the radium obsession end then?
+As it gets cheap, you lose the expensive criteria.
+As it gets kind of old hat,
+we start seeing in the 40s penicillin, hormones,
+all sorts of new science coming in.
+So basically people just seem to lose interest.
+For the next 40 years,
+radium slowly faded from the public's eye,
+replaced by the nuclear age 
+and the idea of atomic power.
+But then it somehow found its way back to us.
+On December 2nd, 1984,
+Stanley Watras, an engineer at the 
+Pennsylvania nuclear power plant,
+was finishing up his tasks for the morning.
+As he walked out of the 
+plant, he tripped the alarm.
+According to the exit radiation detectors,
+his whole body was completely contaminated.
+Now, at first, nobody thought much of it,
+so Watras just took a decontamination shower
+and waited for the radiation 
+to drop low enough to leave.
+But then the next day,
+the same thing happened and the day after,
+and for more than a week,
+Watras could not figure out where in 
+the plant he was getting contaminated.
+Then one morning,
+he got into the building,
+turned around and went 
+straight through the detectors,
+and the alarms still blared.
+So Watras asked management to 
+inspect his home for radioactivity.
+The request wasn't taken too seriously
+and his coworkers pulled up to his 
+house expecting to find nothing.
+And then one of them turned on a Geiger counter
+and it chirped at more than 10 
+times the expected frequency.
+Some of their instruments were off the scale.
+The house was so radioactive,
+it contaminated all the equipment and 
+all the coworkers' clothes and car.
+In fact, Watras was safer at work than at home
+because spending just 42 hours inside the house
+was equal to the maximum allowed exposure 
+for a radiation worker in a year.
+And all that radiation seemed 
+to be coming from the basement.
+Trapped in ore underground,
+radium itself poses no threat,
+but what it directly decays into is radon-222.
+Now, radon-222 only has a half-life of 3.8 days
+before it too quickly 
+alpha-decays into polonium-218,
+followed by seven more decays.
+But on this whole decay chain,
+radon is the only element that 
+is a gas at room temperature
+and a noble one too.
+So even though its nucleus is unstable,
+it is chemically inert.
+It barely reacts with anything.
+So during that brief 3.8-day half-life,
+some of that radon diffuses out of 
+the ground and decays in the air.
+And because there are trace amounts 
+of radium in all of Earth's crust,
+radon seeps out of the ground everywhere
+and it constantly mixes with the air we breathe.
+You breathe it in, and you breathe 
+most of it out straight away.
+But during the time that it's in your lungs,
+some of it will radioactively decay into daughter 
+products that themselves are radioactive.
+Equally, any radon that decays in the air
+also leaves behind radioactive 
+particles you can breathe in.
+They can get lodged inside your lungs
+and then they will sit there 
+radioactively decaying,
+giving you a very small dose of radiation.
+In fact, on average, the single biggest source 
+of ionizing radiation in your life
+will be the radon in the air.
+Now, outside air has an average radon 
+concentration of 10 becquerels per meter cubed,
+meaning just 10 radon atoms decay 
+inside this volume every second.
+So outdoors, radon does very little harm,
+but the same isn't true everywhere.
+And we've actually known about 
+its effects for hundreds of years.
+In 16th-century Bohemia,
+the same mines from which Marie Curie 
+later got her pitchblende scraps
+were thought to be haunted.
+Goblins living underground 
+protected their precious minerals
+by cursing the miners with mountain sickness,
+coughing, breathless,
+with their bodies wasting away.
+The miners died young.
+Now, some of that curse was 
+rock dust and tuberculosis,
+but mostly it was radon.
+Colorless, odorless, and tasteless,
+it was building up in those 
+unventilated mine shafts
+at levels thousands of times 
+higher than what you get outside.
+And here, you're inhaling this gas,
+which you know is firing cannonballs.
+And so you imagine that the delicate tissues 
+of the lungs as being like wine glasses
+and you fire a cannonball through it.
+Well, you're going to do 
+a hell of a lot of damage.
+And so not surprisingly,
+it is very strongly connected with lung cancer.
+The same fate befell the German 
+cobalt miners of the 1800s,
+the tin miners of 20th-century China,
+and the Navajo uranium miners of the 
+American Southwest well into the 1970s.
+All of them were dying of 
+lung cancer at abnormal rates.
+But up until the '80s,
+radon was largely seen as just 
+an occupational hazard for miners
+because that's where it could 
+build up in significant amounts.
+And then Stanley Watras' house somehow shows up
+with levels of radon at around 
+100,000 becquerels per cubic meter.
+The family was quickly evacuated,
+but the authorities were now concerned 
+that their house might not be the only one.
+So they discreetly start testing 
+houses around the neighborhood
+and out of more than 2,000 homes,
+40% had worrying levels of radon.
+An investigation has found dangerously 
+high levels of radioactive gas.
+Certainly hit the headlines at the time.
+This really brought it into focus.
+The Watrases had no way to tell they 
+were living in a radioactive cloud,
+breathing doses that would 
+most likely cause lung cancer.
+When specialists dug up the Watrases' floor,
+they found that it was just 
+a few inches of concrete
+poured directly on top of uranium-rich bedrock,
+which was decaying into radium and then radon.
+So does it just like go through concrete?
+Because I would've thought 
+gases would have a hard time
+passing through your foundations or something.
+You look at concrete and you go,
+"Oh yeah, they're really solid."
+Yeah.
+But it's porous.
+It's porous.
+It's got all kinds of cracks and holes.
+You can't make a vacuum chamber 
+out of, out of concrete.
+Right.
+So slowly, slowly they can move through.
+And since it was the middle of winter,
+people's windows were closed 
+and there was minimal airflow
+and their heating was on.
+So all that hot heated air would 
+rise towards the top of the house,
+escape through the cracks near the roof,
+which would create an area of slightly 
+lower pressure near the basement,
+which sucks up gas from the soil.
+This is known as the stack effect.
+So the heating of air will cause the air to rise.
+So basically, you know, our 
+properties are well-designed
+to suck soil gas out of the ground.
+Now, another way that the 
+design of our homes is shifting
+is that they're increasingly 
+becoming our workspaces too.
+I am at my desk a lot
+and if you've ever seen me work,
+you know that I end up in some ergonomic poses.
+So I decided to try a standing desk 
+from today's sponsor, FlexiSpot.
+The thing is, I already had a desk that I liked
+and I kind of thought that 
+standing desks were a gimmick,
+but I was wrong.
+For example, I always have a bunch of 
+cameras and microphones and equipment
+to plug into my computer
+and being able to have a power strip 
+that goes up and down with the desk
+is super convenient.
+And all of your cables,
+you can just tuck away into this 
+magnetic box at the bottom of the desk.
+But the most surprising perk 
+is just feeling more confident
+when you're standing up in a meeting.
+So how's Radon going?
+Is it going to be on time?
+Yeah.
+Yeah, yeah.
+Just just a sec.
+Sorry.
+Yeah.
+So I'm going to miss the deadline, but what of it?
+Okay.
+Okay.
+Now, FlexiSpot also makes bed frames
+and they are as thoughtfully designed as the desks
+because they utilize traditional Japanese joinery,
+so all of the pieces just slot 
+in together without any screws.
+And even though the craftsmanship is traditional,
+the bed still looks sleek.
+My only problem really is that I'm 
+just tempted to work on it more.
+So if you've been looking to upgrade 
+your workspace or home setup,
+FlexiSpot is offering up to 70% 
+off during their New Year sale.
+And their desks come with a 15-year 
+warranty and 30-day free returns.
+And FlexiSpot also own all of their factories
+and sell directly to consumers 
+without any middlemen.
+So check out the links in the description
+and use our code Veritasium10 
+to get 10% off site-wide.
+I want to thank FlexiSpot for 
+sponsoring this part of the video.
+And now back to radon.
+The uranium-bearing bedrock that 
+was underneath the Watras residence
+actually stretched from Pennsylvania 
+through New Jersey all the way to New York
+underneath thousands of homes.
+One of the things about radon is that 
+it can travel reasonable distances
+because it can be dissolved within water.
+Water can then transport it and then 
+it can be degassed from the water
+and therefore collect somewhere else.
+This makes it difficult to 
+predict which homes are at risk.
+As Watras put it,
+"Our house perhaps had the highest 
+contamination level in the world,
+but our next door neighbors had none."
+That started the awareness about natural 
+radioactivity and in particular radon.
+And once the US had got hold of it,
+other countries like the UK started to think,
+"Well, perhaps we should."
+And so governments around the world 
+were slowly waking up to the idea
+that radon might be killing tens 
+of thousands of people a year.
+We're at a house that reportedly has 
+high radon levels in the basement,
+so we have a cloud chamber and some detectors
+to go and measure what the levels actually are.
+The house belongs to Denis Henshaw,
+an emeritus professor of human radiation 
+effects at the University of Bristol.
+And like parts of Bristol,
+the house sits inside of the 
+UK's radon-affected areas,
+spots where concentrations 
+are more likely to be high
+because of the uranium-rich bedrock underneath.
+Right.
+I will leave you down there once we get there.
+Okay.
+It looks like a normal basement.
+Smells like a normal basement.
+We are not wearing any respirators down here
+because radon passes through 
+virtually every air filter.
+You would need a separate air 
+supply to avoid breathing it in.
+Do you do this a lot?
+Yeah.
+I do some surveys at times.
+You know, people work underground.
+Yeah.
+They need to make sure they're not exposed.
+I think Denis said to us that his basement 
+is about 400 becquerels per cubic meter,
+which is obviously high for living in,
+but it is not necessarily that 
+extremely high for being in short term.
+In the years after the Watras incident,
+many countries set action levels 
+for indoor radon concentrations.
+For the UK, it's 200 becquerels per cubic meter.
+For the US, 150, and for the EU, up to 300.
+Above these limits,
+you are advised to reduce the radon levels
+because for every 100 becquerel per cubic 
+meter increase in long-term exposure,
+your relative risk of lung cancer 
+increases by somewhere around 10 to 16%.
+And that's true even below the action levels 
+because any amount of radon carries some risk.
+This is especially true for smokers.
+According to EPA models,
+every year, 21,000 people die from 
+radon-induced lung cancer in the US,
+but only around 3,000 of those deaths 
+are people who've never smoked.
+I'd love to run through all of 
+the devices that you brought,
+the, the passive detectors.
+Yeah.
+So these are called passive because you have 
+the radon gas diffusing in through a tiny gap.
+Inside of these sits a piece of plastic.
+The alpha particles from the decay 
+of the radon will damage this plastic
+and you can then chemically process
+and, and count the hits of 
+alpha particles on there.
+So this is our cloud chamber that we're going 
+to set up to hopefully detect some radon.
+Okay.
+So we've set up a cloud chamber 
+with alcohol vapor inside
+and as the radon and its daughters are decaying,
+you should be able to see the 
+alpha particles upset the vapor
+and actually track through the air.
+There's like a pulsing.
+So a line there.
+It's like a horizontal line.
+Yeah, almost like sort of 
+smoke streak up a plane, yeah?
+Oh, another one.
+Wait, what?
+Yes, yes, there was one.
+Oh.
+That's insane.
+No, that was cool.
+I'm going to have to get my phone.
+What?
+There's so many.
+Oh, this is going off.
+This is brilliant.
+Oh, actually
+What?
+Maybe the levels in here are 
+a lot higher than we thought.
+Yeah.
+Whoa.
+That's what I expect of an alpha particle.
+Quite distinct.
+Yes.
+Completely distinct.
+Success.
+Your basement is full of radon.
+Yeah.
+Okay.
+So we're going to take these to the lab.
+Yeah.
+And test, I guess, how much 
+plastic is getting scratched.
+Inside here is the piece of plastic that 
+has been damaged by the alpha particles.
+Okay.
+Even under microscope, we couldn't see it.
+Okay. Okay.
+So it's very, very small.
+So that's why we need to put it 
+in the, in the chemical processing
+to be able to see under the microscope 
+the damage trails left behind.
+So, so here you can see 
+all, all these little dots,
+they are alpha tracks.
+So that's alphas having hit the 
+plastic and created a damage trail.
+Right.
+Okay.
+So what level are we looking at?
+Actually, we are about a thousand,
+over a thousand becquerels per cubic meter.
+A thousand?
+Okay.
+We were expecting 400.
+No?
+Yes.
+What?
+Wait, what do you think?
+Is that a lot?
+That's quite high.
+And this is something you would mitigate, right?
+Yes, absolutely.
+Now, in case a house has high levels,
+mitigation is relatively straightforward.
+What you do is you put a pipe underneath your home
+and then you pull it all the way 
+through the house to the roof
+with a fan at the end.
+And then when you turn the fan on,
+what you do is you lower the pressure of 
+the gas directly underneath your house.
+So now the net flow of air is no longer 
+going from the ground to the house,
+but rather from the house to the ground,
+which makes sure no radon really 
+enters through the basement.
+You're not concerned about not mitigating it?
+Well, no, because we don't live in the cellar.
+Well, yeah.
+We spent four hours in the basement,
+which at 1,000 becquerels per cubic meter
+gave us an effective radiation 
+dose of 27 microsieverts,
+which is roughly equal to a chest x-ray.
+It's only after 15 days spent down here
+that you would be exposed 
+to the same radiation dose
+that you normally get in a 
+whole year from all sources.
+So simply avoiding radon 
+spaces makes a huge difference.
+But not everyone gets to avoid it.
+See, roughly 140 kilometers southwest of 
+Bristol, there's a prison, HMP Dartmoor.
+It, like much of England's Devon County,
+sits on top of this massive granite 
+structure called the Cornubian Batholith.
+And typical granite already has a naturally 
+high uranium content of three parts per million,
+but the Cornubian Batholith has an average of 12.
+And the prison and many buildings 
+in the area were also built from it.
+I'm guessing this shed is made from granite.
+That's at least what it looks like.
+So I have a beta decay
+Geiger counter here,
+which I'm going to turn on.
+So it's right now at 37, 37, 40.
+It's 70 in here.
+That's crazy.
+Now, the UK government was worried about 
+radon above the Cornubian Batholith
+in as early as 1987
+when it estimated that thousands of homes in 
+the region were above the new action level.
+But the earliest publicly known monitoring 
+of the prison dates to just 2007.
+And according to the BBC,
+already then some of those radon levels
+exceeded the threshold at 
+which the regulations apply.
+But the Ministry of Justice, which run the prison,
+stated that they improved the ventilation
+and in their 2010 tests,
+the readings were back below actionable levels.
+But these records only mentioned a limited 
+number of ancillary buildings, not prison cells.
+The next publicly available results are from 2020
+and out of the 67 areas tested,
+11 came back above that 300 becquerel 
+per cubic meter workplace action level.
+The kitchen office, for example,
+read around 3,000 becquerels per cubic meter.
+But surprisingly, there were no 
+measurements taken in the cells at the time.
+Only three and a half years later in August 2023
+was a proper program for 
+in-cell monitoring introduced.
+Out of the 545 cells measured,
+67 were above the workplace level
+and 124 were above the 
+recommended household level.
+Cells inside which many of the prisoners 
+would spend up to 23 hours a day
+during parts of the COVID lockdown.
+Shortly after these tests,
+the prison was evacuated and 
+Dartmoor temporarily closed in 2024.
+Okay.
+So we didn't find anyone outside the prison.
+So we walked up the road to the 
+Dartmoor Prison Museum, which was open.
+So we spoke to someone in there, and 
+they were very nice, very welcoming
+And then we said that we were 
+doing a video about radon
+and we were interested in the prison 
+and if there's anyone to talk to.
+And then they just like shifted 
+in demeanor and they were like,
+"Oh, at any mention of 
+radon, we have to report this
+and I have to report that you're making a video.
+It's best if you don't say anything 
+and maybe you should leave."
+Which probably makes sense
+because now more than 800 
+former prisoners and staff
+are taking the Ministry of Justice to court.
+So we actually managed to get in touch 
+with someone who worked at the prison
+before it closed down and 
+they've agreed to speak to us.
+So we're going to go have a chat with them now.
+My role at Dartmoor was 
+that I was a senior officer.
+So I would be in charge of a wing,
+in charge of the prison at night.
+You could be in charge of visits.
+Did people know about radon in the prison?
+My husband remembers something 
+when we joined about radon gas.
+He said it was mentioned,
+but it was almost mentioned and gone.
+And I think because nobody knew what it was,
+well, if it's there and we're here,
+then it must be okay.
+We didn't know.
+I had no idea that the levels were as high up 
+until they started to shut Dartmoor Prison down.
+And how did it feel finding out in 2023, 2024?
+Oh, here we are let down again.
+We're let down again and let's fight this.
+Let's fight this.
+And prisoners are fighting 
+it and staff are fighting it.
+Whatever you put in your body is your own choice,
+but I didn't choose to put 
+anything like that in my body
+and neither did my colleagues
+and neither did the prisoners 
+that we were looking after.
+Yeah, they've served a crime 
+and they were put in a jail,
+but they should have been kept safe 
+as we should have been kept safe.
+And then you start saying,
+"Well, such and such a person 
+worked there and he died of cancer
+or I was pregnant and worked up there.
+I've had problems with my lungs.
+Was that attributed to radon gas?
+Because I don't know."
+The timeframe from a cell with DNA 
+damage to a cancer being produced
+is the order of decades basically.
+And you can't say this person 
+has radon-induced lung cancer,
+this person has smoking-induced lung cancer.
+It's impossible really to separate the two.
+Which makes it hard to prove that someone's 
+illness is tied to radon exposure.
+It would be interesting to know 
+the cause of deaths of the staff
+that have died over the last say 30, 40 years.
+There are one or two that died 
+way before their time of cancer.
+It makes me feel a bit sick because you don't know
+and they perhaps could still have been alive
+had they known what the risks were.
+And I know that we don't know that.
+I know that that perhaps can't be proved,
+but it does make you wonder.
+After investigating,
+the UK Health and Safety Executive concluded
+that prisoners and staff at 
+Dartmoor had been exposed to radon
+significantly above the specified dose 
+limits for a prolonged period of time.
+Yeah, it's very quiet.
+It's terrible.
+So it is.
+You know, they've been 
+trying to close it for years
+but it was because of the money
+and now we find out that they've closed it
+because it might have been 
+slowly poisoning people.
+It's dreadful.
+We asked the Ministry of Justice for 
+a comment and a spokesperson said,
+"We continue to assess safety 
+and feasibility at HMP Dartmoor
+to determine if it can be reopened as a prison.
+His Majesty's Prison and Probation Service 
+has engaged a number of expert suppliers,
+including radon mitigation specialists,
+the UK Health Security Agency,
+and independent radon protection advisors.
+As there is an ongoing HSE investigation 
+and live legal proceedings,
+it would be inappropriate to comment further."
+Radon levels above the action levels have  
+since been found at 15 other 
+prisons in England and Wales,
+and it's not just prisons.
+In 2023,
+a boarding school in Bath was fined
+after going eight years without 
+checking a radon problem found in 2007.
+And even though the risk was likely small,
+seven children there received radiation doses 
+seven or more times above the legal limit.
+In the US though, there's no federal-level 
+requirement for schools to even test for radon.
+Only 10 states actually require it,
+and half of US schools say 
+they've never tested at all.
+Now, to play devil's advocate,
+say you were able to suss out all of 
+these public institutions and households
+that have radon concentrations 
+above a country's action level
+and say we're able to mitigate them all.
+In the UK, this would only 
+prevent about 5% of radon deaths.
+In Canada, it's about a quarter, and 
+in the US it's still only a third.
+It turns out there are so many more people 
+who have low levels of radon in their home.
+We predict that most of the 
+radon-related lung cancers
+are from people who are 
+exposed to low levels of radon.
+The risks are smaller,
+but there are so many more houses like that.
+Now, in some countries like Canada and China,
+the average indoor radon level is actually rising.
+Part of our ongoing problem is that we're 
+making houses more and more airtight
+for energy reasons
+and therefore you're more likely 
+to suck radon into the property.
+Okay, but then how do you fix it?
+The answer to that is a very boring answer,
+which is building regulations.
+In Finland, new homes must 
+take radon into account.
+So houses built in the late 2000s 
+actually have over 40% less radon
+than those built in the '80s and '90s.
+And then there are still some buildings
+that are specifically designed 
+to have high radon levels.
+I'm talking about radon spas where people 
+can pay to breathe and bathe in radon.
+Well, the first one opened in 1906 near 
+those same pitchblende mines in Czechia,
+but today there are dozens that are still open
+and they claim that radon 
+exposure has healing properties.
+So Sophia on the team has spent months 
+digging into this radon spa situation.
+And yeah, I'd love to know what you found.
+I mean, let's just go through it.
+Here are some of the claims.
+This is all of the stuff radon 
+is allegedly beneficial for?
+It's a big list.
+There's a very long list,
+one of which is cancer treatment.
+Patients inhale only the pure radon 
+and benefit from its positive effect.
+What about the negative effect?
+Absorbed through the skin and respiratory tract,
+it has a gentle anti-inflammatory effect
+that activates the body's own 
+healing processes and reduces pain.
+This natural radon content of 
+44,000 becquerels per cubic meter,
+Stanley Watras' house was 100,000,
+so half of that.
+Of course we need to consider how 
+long you are spending in these spas.
+Living at home versus visiting spas is different,
+but any exposure to radon carries some risk.
+There are actually a handful of studies
+which found that bathing in radon-infused 
+water compared to normal water
+may be marginally better 
+for short-term pain relief.
+But a lot of these studies seem to be funded 
+or run by people tied to the radon spa industry
+and no one has shown how 
+radon would actually help.
+In 2017, I went and had a radon bath,
+which was a really amazing experience.
+And did you feel any benefits?
+Difficult to say.
+I have to say I felt invigorated afterwards,
+but I was also in a beautiful mountain town.
+I'd done lots of walking.
+I'd had some excellent wine in the hotel.
+Right, right.
+So should we worry about radon?
+Well, as a cause of lung cancer,
+it is still far behind both 
+smoking and air pollution,
+but what's surprising is just how long we've 
+known about this seemingly fixable problem.
+In 1904, Ernest Rutherford,
+the father of nuclear physics,
+wrote about radon like this.
+"There can thus be little doubt that the 
+abnormal activity observed in caves and cellars
+is due to a radioactive 
+emanation present in the earth,
+which gradually diffuses to the surface
+and collects in places where 
+the air is not disturbed."
+That was 1904.
+Now, the dangerous effects of radon 
+weren't suspected until the 1920s
+and it was only classified as a carcinogen 
+by the World Health Organization in 1988,
+but that was still nearly 40 years ago.
+Yet when you ask people today,
+"Have you guys heard of radon?"
+Radon?
+No.
+No?
+No.
+Radon, no?
+I don't know.
+Radon.
+No.
+No, I don't think so.
+Radon?
+No, I think...
+What, what is a radon?
+I think this is a story about knowing.
+The radium craze cost lives because we didn't 
+yet fully understand the risks of radiation
+and those who did understand them 
+often didn't warn those who didn't.
+But with radon, we do understand the 
+risks and we have for a long time.
+Yet when you look at the data, 
+for example, from the WHO,
+only 19 countries have mandatory 
+radon regulations for new buildings.
+So I believe much of the harm 
+here is still preventable
+and it should be the responsibility 
+of those who do know about the problem
+to protect or warn those who don't.
+You shouldn't ignore radon.
+It is a silent invisible, you know, gas out there.
+I think because it's easy to do 
+something about it, why not check?
+Yeah.
+And why not do something about it if you can?
+So I decided to test my own 
+house, starting with the basement.
+So I found out that there's a very 
+menacing-looking hole in the bottom of my basement
+and it's filled with water.
+Looks like some Resident Evil stuff.
+I'm going to put one of the detectors down here.
+And then the other one I 
+put here by the staircase.
+Okay.
+Now we wait for six days and ship them to the lab.
+So you have the results?
+I've got the results here in front of me.
+Okay.
+What have we got?
+The good news is you're not being exposed to 
+too high levels of radon from this measurement.
+That's good, isn't it?
+That's great news!
+There is radon.
+Yeah.
+There's no doubt about that.
+But if you have a look,
+the bedroom is about 100 
+becquerels per cubic meter.
+It's sort of around what here in 
+the UK would be the target level.
+Wow.
+Yeah.
+I mean, this is, this is very comforting.
+And I'm happy that the results are low.
+It's, it's given me peace of mind 
+now about where I'm sleeping.
+What's interesting in your measurement here
+is that the detector you 
+placed by the water opening
+Yeah.
+It has picked up more radon than, 
+than the other one in the basement.
+Wow.
+So it might be coming out of there.
+It might be coming out of the water.
+That could be the one place in the 
+property where the radon is coming in, but
+Yeah.
+It's certainly not as bad as Denis's basement.
+After the Watras residence was mitigated 
+and the family safely returned home,
+Stanley Watras actually told 
+the press he was thankful
+that "if it was going to be 
+anyone living in that house,
+it would be me,
+someone who could, through their work 
+activities, discover the situation."
+A few years later, he actually got a chance 
+to move out of the house, and he declined.
+Instead, Stanley started his 
+own radon mitigation company
+and within his first year, 
+he mitigated 50 households
+and before long,
+he became one of the largest radon 
+mitigation contractors in Pennsylvania.
