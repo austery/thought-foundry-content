@@ -6,13 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=lIgdnF0s0kQ
 speaker: AI Engineer
 tags:
-  - recommender-system
-  - scaling-law
-  - semantic-identifier
-  - generative-recommendation
-  - inference-economics
-title: 从幂律缩放到语义标记：为什么大模型推荐系统将成为最大的消费级AI应用
-summary: Meta推荐算法负责人深入剖析了推荐系统的大模型演进路径。推荐系统正遵循与LLM相同的幂律缩放曲线，并在Instagram等业务上取得显著增长。文章系统拆解了推荐技术演进的四层S曲线与五层架构，并从推理成本与创作者经济的底层逻辑论证了为何LLM推荐系统在商业价值和用户规模上都将超越对话式AI。
+  - large-language-models
+  - recommendation-systems
+  - scaling-laws
+  - generative-retrieval
+  - semantic-ids
+title: LM Rexxus 专场演讲：Tokens and Engagement Out
+summary: Meta 演讲者提出推荐系统遵循与 LLM 相似的幂律扩展曲线，并预测 LM 推荐系统将成为最大的消费级 AI 应用之一。演讲介绍了从传统 Rex 到 Agentic 的四个推荐范式 S 曲线，阐述了构建 LM 推荐系统的三步配方，并论证了推荐系统在 token 效率上优于 AI 聊天应用。
 insight: ''
 draft: true
 series: ''
@@ -22,117 +22,290 @@ project: []
 people: []
 companies_orgs:
   - Meta
+  - Google
+  - OpenAI
+  - Anthropic
+  - YouTube
+  - Spotify
+  - DoorDash
 products_models:
+  - Gemini
   - HSTU
+  - One Rex
+  - Tiger
+  - Plum
+  - Instagram
+  - Facebook
+  - TikTok
+  - Claude Code
+  - Codex
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 幂律扩展：推荐系统的规模化法则与飞轮效应
+欢迎大家。感谢来到 LM Rexxus 专场。我将带来第一场演讲。我的演讲题目是“Tokens and Engagement Out: Training LM Recommenders”，今天我想提出两个核心观点。第一，推荐系统会像 LM 一样进行扩展，而且这个领域目前还处于扩展曲线的非常早期阶段。第二，LM 推荐系统将成为 AI 最大的消费级应用之一。
 
-在当前的人工智能技术浪潮中，**大语言模型推荐系统**（LLM Recommenders: 结合大模型底座与生成式架构的新一代推荐引擎）正迎来决定性的拐点。这一演进建立在两个关键论点之上：第一，**推荐系统**（Recommender Systems / Rexis）同样严格遵循大语言模型的**缩放定律**（Scaling Law: 模型性能随计算量、参数规模与训练数据增长呈现对数线性改善的经验规律），且整个行业目前仍处于这一缩放曲线的早期阶段；第二，LLM推荐系统将成长为用户规模与使用时长最为庞大的**消费级人工智能应用**（Consumer AI Applications）。
+<details><summary>Original English</summary>
 
-回顾2020年关于大模型缩放曲线的开创性研究，模型尺寸、数据集规模以及训练计算量的指数级放大，使得模型损失在对数-线性刻度上呈现高度可预测的下降。这一规律不仅确立了全球生成式AI的基础设施投资逻辑，更同样支配着现代工业级推荐系统。在**大语言模型**（Large Language Model）兴起前，推荐系统便已是大型科技公司中参数规模与吞吐量最大的生产级机器学习模型，每天为超过十亿的日活跃用户（DAU）提供服务。当推荐系统在X轴上持续注入训练算力、参数量与交互数据时，其离线评估指标（如交叉熵损失下降与**AUC**（Area Under Curve: 衡量排序模型区分正负样本能力的受试者工作特征曲线下面积）提升）会以幂律形式稳定改善，并直接兑现为线上真实生产环境的参与度与业务营收增长。
-
-以**Meta**的工业级实践为例，团队针对生成式推荐系统开展的**HSTU**（Hierarchical Sequential Transduction Unit: 面向超长用户行为序列的高性能生成式推荐架构）技术研究，连续在2024年及后续工作中严格证明了算力与模型规模放大的离线增益。在业务表现上，通过简化排序架构、支持模型高效扩展、并将用户交互历史序列长度翻倍，**Instagram Reels**实现了年化观看时长增长30%的强劲表现。这一持续进化的底层动力在于**代币与交互飞轮**（Token-Interaction Flywheel）：模型完成离线训练后，在线生成推理标记（Tokens），进而产出更高质量的内容推荐；精准内容激发消费者的停留时长与活跃度，转化为广告或订阅等商业化收益，最终反哺下一轮更大规模的模型研发与算力训练。推荐系统远未触及扩展瓶颈，整条增长路径依然开阔。
-
-<details>
-<summary>Original English Source</summary>
-
-大家好。谢谢。来到LLM Rexis赛道。嗯，我先分享第一个报告。我的该报告名为“代币与互动”用于训练法学硕士推荐人。今天我想要提出两个重要论点。第一的就是推荐系统像这样缩放与LLM相同，而且这一点该行业位于在非常早期的阶段缩放曲线。嗯，第二个是在那LLM推荐人将成为最大的之一消费者人工智能的应用。好的简单介绍一下我自己。嗯哼我目前在Meta工作。经过研究和产品。呃，我我管理着一个团队称为元推荐具有教学意义的研究高级模型、LLM和推荐人提供工作Instagram、Facebook广告、应用系列元。在此之前，我很久以前就曾在谷歌工作正在处理许多关键机器指令培训，包括DeepMind和YouTube。过去的那一年我在人工智能大会上发表了演讲工程师撰写报告名为“双子座训练”在YouTube上谈论两个想法：语义标识符和生成式搜索我们也有写了两篇文章，我链接到这里给了。那是真的很有趣，这导致了许多讨论和合作。想法语义识别和生成式搜索真正获得了受欢迎程度过去几个行业年，他们搬走了来自超过研究大规模生产系统。和我看到了令人着迷的东西发布会和文章YouTube、Meta、Spotify、DoorDash在整个行业中，我们拥有举几个例子稍后今天。今年我想谈谈四个部分：曲线缩放建议四层结构S曲线范式建议，我们崛起行业方面，嗯，我会分享的。处方建议，以及最后，这种结构消费者应用人工智能。
-
-嗯，我们先从曲线开始吧。规模化。所以，我想先从开始这篇具有里程碑意义的文章关于曲线从2020年开始缩放今年，这似乎是很久很久以前。那时达里奥当时仍在OpenAI工作，当时人猿理论尚未出现。但主要观点是，这一点与此相同这篇文章，——这篇文章幂律规模化。从增大尺寸模型、数据、数量计算训练周期模型训练，损失落在对数式-线性刻度。和这很清晰，预测曲线实际上比赛开始了国外人工智能，因为可以预测为看起来质量改进模型和机会。正是如此。这提供了巨额资金投资当今人工智能发展现状。事实证明推荐系统坚持非常类似法律规模化。事实上，对于这一点LLM波，Rex是最大生产模型机器学习大的技术公司，以及它们仍然是其中之一最大的型号，这些供应规模超过十亿活跃用户每天都有用户使用。和他们遵守类似的幂律缩放曲线。X轴上是数据，计算和尺寸模型。在Y轴上，你会看到秋天损失，或者，就此而言图形、改进推荐质量。离线电子值它是纯粹的熵吗？AUC增加。进而，这段文字什么时候翻译？实际发射生产，这就是影响在参与和影响力方面规模化营收一些最大的消费者应用。
-
-以下是一个真实案例Meta展示了这一点。这些功率曲线规模化。有文章，其中第一篇——这是HSTU为2024年所做的工作以及第二个——续上文年。两个都证明这一点增大尺寸模型、计算和我们清晰地看到的数据离线改进质量评估建议。这些尺度曲线这并不容易学术的研究。他们导致实际影响规模化产品对于某些人来说最大的消费者世界上的公司。这里举几个例子我最近损益表元。Instagram Reels曾本季度表现强劲，增长30%。观看时间年化。和我们进行的优化专为质量改进建议包括简化我们的建筑排名，以便提供有效的模型缩放以及更长的历史互动利益的定义人类。我们翻了一番长度序列与的互动用户用于Instagram培训和增加每种饱和度与的互动用户。所以，这些与上述内容直接相似歪通过缩放幂律法学硕士。而我想要提出这个想法飞轮代币参与，即这一切的驱动力是什么？模型缩放雷克斯。你训练模型然后执行她的结论是，代币。这款模型建议带来更好的结果建议内容。她激发参与消费者增加花费的时间每日活动用户。它变成货币化和广告或订阅，哪个公司会付钱？下一轮模型训练。所以曲线上的每一步规模化——这转一圈这个飞轮，以及许多消费者应用程序轮换这个主飞轮在其核心商业。所以，我们仍然有传递路还很长扩大这些推荐系统。
+Welcome everyone. Thank you for coming out to the LM Rexxus track. I'll be sharing the first talk. My talk is titled "Tokens and Engagement Out: Training LM Recommenders," and I want to make two big arguments today. The first is that recommendation systems scale just like LMs do, and that the field is very early in that scaling curve. And the second is that the LM recommender is going to be one of the biggest consumer applications of AI.
 
 </details>
 
-### 四维演进：从特征工程到智能体循环的S曲线
+简单介绍一下我自己，我目前在 Meta 从事研究和产品工作。我领导着一个名为 Meta Recommendations Research 的团队，负责训练前沿模型、LLM 以及为 Instagram、Facebook 广告和 Meta 系列应用提供支持的推荐系统。在此之前，我在 Google 工作了很长时间，参与了许多核心 ML 团队的工作，包括 DeepMind 和 YouTube。
 
-在认知到规模化扩展的确定性后，推荐系统技术栈正在沿四条平行的**S曲线范式**（S-Curve Paradigms: 描述技术生命周期在萌芽、加速与成熟阶段演替的发展模型）展开系统性重塑。尽管各工业团队起点不同，但行业正协同迈向更高级的认知与推理能力：
+<details><summary>Original English</summary>
 
-* **传统推荐范式**（Traditional RecSys）：聚焦于人工特征工程、稀疏特征交叉以及用户/物料的低维嵌入表征。这类架构广泛采用双塔深度网络或**DLRM**（Deep Learning Recommendation Model: 结合分类特征Embedding与密集特征MLP的经典推荐模型）机制。尽管该范式生命周期已趋成熟，但未来其优化演化将主要由自动化AI研发智能体替代传统工程师来接管特征挖掘与超参调优。
-* **大模型启发范式**（LLM-Inspired RecSys）：直接借鉴Transformer与自回归序列建模能力，从输入到输出实现端到端训练扩展。Meta的HSTU即为该范式的核心标杆，其将用户长期动作序列作为序列上下文进行端到端表征，也是当前大多数工业推荐系统前沿探索所处的真实阶段。
-* **原生大模型范式**（LLM-Native RecSys）：通过对具备通用世界知识和多语言思考能力的**基础大语言模型**（Foundation LLM）进行推荐领域后训练，使其原生理解推荐任务。诸如**TIGER**（利用语义ID与自回归生成进行内容检索）与**PLUM**等前沿论文，展示了如何通过将物品表征映射为语义离散编码，使预训练模型兼具自然语言理解与候选物品直接解码的能力。
-* **智能体化推荐范式**（Agentic RecSys）：推荐系统跳出单一前向传播的决策流程，演进为由**AI智能体**（AI Agent）驱动的多阶段推理循环（Agentic Loop）。如同软件工程中从单纯调用大模型补全代码进化为像Claude Code或Codex那样的自主智能体系统，智能体化推荐系统能够在闭环中自主执行意图规划、多路检索召回、候选排序、反思批判（Critique）与多轮重排，甚至主动调用外部工具与澄清提问，最终输出经过深度推演的高质量决策。
-
-<details>
-<summary>Original English Source</summary>
-
-我想谈谈四种范式，正因如此，我认为观点，将发展分支。第一个S-类似的曲线是更传统的对于Rexis来说，其中S-相似的曲线更多专注于功能开发和嵌入用户和内容。多数生产系统仍在进行中这条曲线。他们使用某种双塔稀疏网络、游骑兵、尺度模型嵌入。我不是我认为这条曲线将会消失，但发展这里会有模特。由于加速自动的研究等等诸如开发之类的事情函数将是待实现代理人，而不是真实的机械工程师教学。
-
-下一个曲线就是模型，受LM启发，在那里你比例模型从一开始就很完美直到最后。HSTU文章和一等兵的例子这种范式。我我觉得就在这里。今天大部分领导们正在努力工作推荐行业系统。
-
-我我认为下一个S-类似的曲线将是本土范式法学硕士（LLM）适应性基本模型，理解并能思考，以及将其改编为推荐任务。Tiger and Plum的文章——这方面的例子有很多范式。
-
-而且我认为，最后一个范式，我开始明白了，这是一家提供法学硕士学位的机构。将开始策划录音系统循环。我觉得这里这与代理人的情况类似编码。所以，原生LLM模型类似于改进基本能力模型，从作品4.5至4.8，而代理人曲线将是类似于改进加密武器，潜在的克劳德或法典代码。所以，而不是就一个直接通道推荐人，你能想象吗？循环中代理人计划、接收、排名，然后批评建议。他们可以为他们澄清，再次致电模型，以及最后，给建议。我我觉得就是现在有趣的行业研究。让我去……嗯，就是这里。这就是所有结构的基础四种Rex范式之一。我认为公司按比例缩放这些曲线中的每一条并联。多数建议，我认为今天直播，受LLM启发，试图穿越成为LLM本地人。嗯，但是许多公司都仍然使用传统模式和沿着这条S形向上走歪。
+Okay, so quickly about me, I currently work at Meta on research and product. I lead a team called Meta Recommendations Research, which is this group that's training frontier models, LLMs, and recommenders that power Instagram, Facebook ads, the Meta family of apps. Before this, I was at Google for a long time, working on a lot of the key ML teams, including DeepMind and YouTube.
 
 </details>
 
-### 五层解耦：语义标记化与生成式推荐系统的工程处方
+去年，我在 AI Engineer 上做了一场名为“Teaching Gemini to Speak YouTube”的演讲，介绍了两个想法：semantic IDs 和 generative retrieval，我们还为此写了两篇论文，链接在这里。那次演讲非常有趣，引发了很多讨论与合作。过去一年里，semantic ID 和 generative retrieval 背后的理念在业界真正起飞了，从偏重研究转向了规模化的生产系统。我看到了 YouTube、Meta、Spotify、DoorDash 等公司发布的令人兴奋的上线成果和论文，今天晚些时候我们也会看到几个相关案例。
 
-要真正落地一个具备通用语言能力与精准推荐表现的LLM推荐系统，工程上可拆解为清晰的“五层蛋糕”架构。该架构的精髓在于**算力复用**：核心底座预训练与对齐能力可以跨业务场景共用，彻底终结了过去各业务表面必须从零构建孤立模型的碎片化状态。
+<details><summary>Original English</summary>
 
-```
-+-------------------------------------------------------------+
-| Layer 5: 产品交互表面 (Product Surfaces & Control)          |
-+-------------------------------------------------------------+
-| Layer 4: 推荐下游任务适配 (Task Direction & Reasoning)       |
-+-------------------------------------------------------------+
-| Layer 3: 语义标记与语言联合预训练 (Joint Pre-training)       |
-+-------------------------------------------------------------+
-| Layer 2: 基础大语言模型底座 (Foundation LLM Base)           |
-+-------------------------------------------------------------+
-| Layer 1: 语义标识符离散编码 (Semantic Identifiers / SID)    |
-+-------------------------------------------------------------+
-```
-
-1. **第一层：语义标识符（Semantic Identifiers / SID）**：将海量高维内容语料离散化为大模型可理解并参与运算的标记序列。传统推荐中利用随机Hash ID标记物品存在本质缺陷，既无法提供稳定的跨生命周期语义表示，也缺乏泛化性。通过分层离散编码（如**残差量化变分自编码器** RQ-VAE），内容被压缩为具备树状语义结构的词元前缀（Prefix Sharing）。例如在Instagram网球视频场景中，前缀编码分别代表“体育”和“网球”，末尾Token则指代具体视频个体。这种结构不仅提供了语义连续的表示，更实现了极致压缩——如果将一段3分钟的短视频直接展开为视觉/文本多模态Token，序列长度将迅速超过10,000个Token并瞬间撑爆上下文窗口（Context Window）；而SID仅需大约10个Token即可完成无损高阶表征。
-2. **第二层：通用基础大语言模型（Foundation LLM）**：引入开源权重模型或内部自研的基础模型底座，承载通用的世界认知与推理逻辑框架。
-3. **第三层：双语联合预训练（Joint Pre-training Alignment）**：核心目标是使模型同时精通**自然语言**（English）与**领域推荐标记**（Domain SID），演进为真正的“双语模型”。训练任务包括两个方向：一是多模态语义对齐，例如给定温布尔登网球赛事的单帧画面或空描述，要求模型生成对应的SID（如`ABC`）并补全自然语言描述；二是对用户历史交互序列进行Mask掩码自回归建模，预测未来交互的SID序列。
-4. **第四层：推荐任务微调与推理链构建（RecSys Task Adaptation & Reasoning）**：赋予模型具体的业务任务能力，包括点击率/停留时长预测、多候选精排（例如从30个候选视频中筛选Top 5），以及输出推荐归因。模型凭借其自然语言常识理解用户在喜剧、美食、DIY或健身养生领域的意图演化，在内部生成思维链（Chain-of-Thought），明确解释为何某位创作者的风格契合当前用户的实时心理。
-5. **第五层：可交互与可解释的产品表面（Product Surfaces & Interactive UX）**：当推荐模型同时理解自然语言与推荐语义时，算法分发彻底告别了“不可解释的黑盒”（Black Box）。用户不再仅仅被动通过点击或点赞向系统隐式传递信号，而是能够直接通过自然语言与算法交互。例如在Instagram信息流设置中直接审视算法对自身画像的兴趣建模，主动增删“世界杯梅西任意球”等实时兴趣指令；推荐系统随之解码出精准匹配的个性化视频，将单向推送重塑为主动可控的双向对话。诸如**Spotify**的智能播放列表、YouTube的会话式引导以及**DoorDash**（通过自然语言点餐的智能推荐表面）均在印证这一产品界面的范式迁移。
-
-<details>
-<summary>Original English Source</summary>
-
-允许我需要稍微改变一下方向分享食谱真实情况是创造法学硕士推荐人。我我觉得这就足够了。简单地。这是三个步骤。嗯，首先是您的令牌化内容和创建一种语言您的域名。然后你想适应法学硕士，这样它明白了如何英语，以及您的域名语言和成为双语者模型。最后，你您能提供该模型关于信息用户，还有她直接地将解码来自你的案子内容。我们开始吧让我们深入探讨一下更深。它LLM推荐人是五层蛋糕。嗯，我们就从最底层开始吧。嗯，这只是语义上的问题。你的身份信息改变你的内容语料库LLM可以持有的代币理解和证明其合理性。
-
-然后你是一种基本LLM模型。它可以作为模型开放式鳞片或内部模型自研开发者。接下来是主要部分。学习阶段先前的培训，它结合英语和这些推荐令牌。学习结束后，他去了模型方向任务中建议，例如预测参与或理由建议。和，最后，你可以去做就对了一些小设置表面到展开产品表面。有趣的是，范式是……大多数计算分布在所有表面产品，所以你不会需要学习从零开始创建单个模型对于每个表面产品。我有点我会深入调查每个阶段。
-
-什么担忧语义标识符，我我觉得它成功了。极好的执行。许多命令很简单替换它们的哈希值SID上的标识符传统模式并看到好影响。我认为有两个主要原因用于标记化内容。首先，这给你稳定演示文稿训练模型，以及并非不断变化模型可以哈希记住就好。其次，这一点压缩。你想要仔细思考这些漫长的序列互动用户，以及如果你不会挤压例如，内容中3分钟视频Instagram将达到10,000代币，以及它太多了很快就会填满上下文窗口内容。因此，你必须挤压大约10代币。好了，就是这样。我有一些视频示例Instagram上关于网球的内容。你你可以看到语义标记具有共同的前缀前三个因为代币它们非常相似。滚轮。你可以想象一下第一个标记代表体育，以及其他两项代币——网球，以及然后是最后一个令牌制作这些视频个人。
-
-在你拥有之后语义标识符，你你能教他吗？了解如何英语，以及语义标识符。所以，我的任务离开以前的学习，是例如，你请求视频语义标识符ABC，其描述为空，结果是来自……的一帧温布尔登，瞬间变成标志性的。给你训练模型结合来自语义标记的合成文本用英语自然语言。右侧示例关注事项序列语义标识符。所以，在历史上互动用户您你可以掩饰部分序列，以及该模型正在学习预先考虑到它们并了解哪些视频综合来看反过来。我这里有示例帖子了解我们身在何处我们教模型如何重新计算内容。所以，即将到来的数据是一组数据。关于信息用户和30视频候选人然后排名前五名来自这项LLM排名。什么真有意思，就是这样。你能做什么看看这条链子关于这个模型的想法，以及因为这个模型懂英语语言，以及建议，你你可以直接检查模型并明白她为什么完全接受了这些决定。在此示例模型理解主题用户兴趣例如喜剧、美食、DIY，健康养生。她了解风格互动以及与哪些此作品的创作者用户拥有同情。进而她列举基于以下内容这一系列想法。我认为这一点极其令人兴奋，因为……只有你有一个模型，谁懂得如何英语，以及建议，它新产品表面和新机遇用户可以管理自己的丝带。
-
-以下是一个例子你的算法Instagram，用户可以交流在算法运行期间内容消费。这是屏幕截图滚动磁带，或者当你按下，你可以明白这一点Instagram算法认为关于你和你的家人兴趣，然后你您可以添加或删除兴趣和与他沟通自然语言。和所以我们将会看到这一幕。我认为，从算法建议以黑色形式提供盒子用户更多控制权关于你的算法，算法也随之改变。更具互动性且易于管理。我非常很高兴用户可以指导他/她的成就乌龙球，用语言表达，并且不仅仅是点赞或评论。我我认为这是基本常识。该模型还可以开始解释您的建议。和因此，对于这一点我添加了一个例子。兴趣，我想要什么？接下来世界锦标赛此时此刻的足球，以及这个模型会和我的一样。用户历史记录以及这些新数据，以及然后他就可以解码建议个性化定制我喜欢这个一个任意球最近得分梅西。我认为这些交互的建议将真有趣新表面产品，我们看到这是整个行业的普遍现象。在我们有几个人。示例请求来自Spotify的播放列表，方便使用的YouTube视频，问问DoorDash，我们让我们听听更多来自就此发表讲话。
+Last year, I gave a talk at AI Engineer called "Teaching Gemini to Speak YouTube" about two ideas: semantic IDs and generative retrieval, which we also wrote two papers about, which I've linked here. It was really fun, and it led to a lot of discussions and collaborations. The ideas behind semantic ID and generative retrieval have really taken off in the industry over the last year, and they've moved from more research to now scaled production systems. And I've seen exciting launches and papers from YouTube, Meta, Spotify, DoorDash across the industry, and we have a couple of examples of that later today.
 
 </details>
 
-### 算力经济学视角：为什么内容流的商业回报远超对话式AI
+今年，我想讲四个部分：推荐系统的扩展曲线、整个行业正在攀登的四个推荐范式 S 曲线框架、分享推荐系统的构建配方，以及最后这个消费级 AI 应用框架。
 
-评价任何消费级人工智能应用是否具备长期生命力，核心在于其**单位计算转换效率**（Compute-to-Engagement Conversion: 衡量训练与推理算力转化为用户真实交互及商业化变现的资本回报率）。从表面上看，内容推荐流与对话式智能体均通过“训练 -> 推理 -> 用户交互 -> 商业变现”这一飞轮运转，但两者在Token生成成本与经济学结构上存在着数量级的本质差异。
+<details><summary>Original English</summary>
 
-| 评估维度 | 内容流大模型推荐（如 Instagram / TikTok / YouTube） | 对话式AI应用（如 ChatGPT / Claude / Gemini） |
-| :--- | :--- | :--- |
-| **模型参数规模** | **1B – 10B**（轻量化密集参数，适配极高并发吞吐） | **10B – 100B+**（超大参数量，单次推理消耗巨大） |
-| **输出标记类型** | **语义标识符指针**（指向已存在的优质物料地址） | **逐字内容解码**（自回归生成全部文本/代码内容） |
-| **供给端经济模型** | **创作者生态免费供给**（创作者上传，平台聚合分发） | **推理计算实时承担**（平台承担全部生成计算负载） |
-| **单步交互Token消耗** | **~10 Tokens**（紧凑SID即刻对应数分钟的多媒体内容） | **数千 Tokens**（逐词解码导致推理延迟与成本剧增） |
-| **相对推理成本** | **极低（低出 10x – 100x）** | **极高（面临巨大的算力边际成本与毛利压力）** |
-| **核心商业化载体** | **天然融合高沉浸度广告与增值闭环** | **依赖高单价订阅与API调用付费** |
+This year, I want to talk about four sections: recommendation scaling curves, a framework of four recommendation paradigm S-curves that we are climbing as an industry, sharing the recommender recipe, and finally, this consumer AI app framework.
 
-对比分析表明，对话式AI每进行一步对话，必须由模型端独立解码出成千上万个内容Token，这些Token直接由推理阶段昂贵的GPU集群实时算力计算生成。而在内容信息流场景中，平台的输出仅为一个紧凑的**语义指针**（Semantic Pointer），直接定位至由数百万创作者生态预先生产的高清短视频或图文。推荐系统仅需解码极少量的指针Token，便能撬动包含巨大信息量与情感价值的内容消费。这种结构性套利使得内容流推荐的推理成本比纯文本生成式AI便宜10到100倍。
+</details>
 
-从宏观消费级互联网的盘子来看，全球DAU排名前十的应用中，有四款本质上都是内容流平台。绝大多数消费级互联网产品的时长与营收增长，均由底层的推荐与广告变现引擎直接驱动。随着推荐系统全面迁移至LLM架构，并引入具备推理反思能力的推荐智能体（Agentic Recommenders），推荐系统将成为商业转化效率最高、经济模型最健康、覆盖受众最广阔的AI落地赛道。
+### 推荐系统的扩展曲线
 
-<details>
-<summary>Original English Source</summary>
+我们先从扩展曲线开始。我想从 2020 年那篇具有里程碑意义的扩展曲线论文说起，现在感觉那像是上辈子的事了。当时 Dario 还在 OpenAI，Anthropic 还没有成立。但那篇论文分享的核心思想是扩展的幂律。随着你增加模型规模、数据以及用于模型训练的算力 FLOPs，损失会在这个对数线性尺度上下降。正是这条清晰且可预测的曲线真正拉开了 AI 前沿竞赛的序幕，因为你可以预测模型质量和能力会如何提升，而这也正是如今大规模资本支出投资和 AI 基础设施建设背后的依据。
 
-最后，我想谈谈一种奇特的结构交互中的令牌。我使用的这个飞轮开始了，这是合乎逻辑的结论模型训练，与互动消费者，然后货币化。它实际上是一样的飞轮，用过的内容源以及聊天应用程序人工智能。和这是一个可以用于任何评估消费者应用的镜头。这个应用会做什么？从以下角度来看是成功的：盈利能力投资学习，就是这个。他有多厉害？将能够转换对模型的计算正面？从这个角度来看合乎逻辑的结论，好逻辑标记结论可以变成互动，然后是盈利模式？
+<details><summary>Original English</summary>
 
-所以，如果你尝试对比磁带内容和聊天人工智能应用我认为，智慧……法学硕士推荐人实际上结构上比使用比聊天更有价值人工智能。所以，左边是内容源，例如Instagram、Facebook、TikTok和YouTube。正确的你们进行了很多对话——人工智能应用情报，例如Gemini、ChatGPT和Claude。内容源现在使用模型数量约为1-10个数十亿活跃用户参数。聊天-应用程序服务大得多型号，从10到100不等数十亿活跃用户参数。出口内容源是一个语义标记标识符，哪个是一个指针和/或现有地址内容，因为提供的内容这些录像带内容，加载中创造者。有一个非常健康的经济因此，创作者们提供内容实际上免费或其创作者上传。
+Let's start with scaling curves. So I wanted to start with this landmark scaling curve paper from 2020, which feels like a lifetime ago. This is when Dario was still at OpenAI and Anthropic didn't exist yet. But the core idea that this paper shared is the power law of scaling. As you increase model size, data, the amount of compute flops trained for model training, the loss falls on this log-linear scale. And this clean and predictable curve is what really set off the race for the AI frontier, because you can forecast what model quality and capability improvements will look like, and this is what's underwriting the massive capex investments and the AI buildout today.
 
-聊天应用程序人工智能必须独立解码每个内容令牌。和代币的数量为每个聊天互动步骤法学硕士（LLM）由多个部分组成数千枚代币。和这里有很大的不同就是每个令牌必须是由应用程序创建戒断期间。所以，这意味着如果你比较这两个相关应用它要多少钱逻辑结论和有多少台电脑花费于时钟生成与的互动消费者，那么就有巨大的结构丝带之间的区别内容显著便宜，最多可便宜100倍或者不仅仅是聊天-人工智能应用智力，因为他们解码指向内容，而非内容本身内容。
+</details>
 
-最后，我最后我想说的是：我为什么考虑攻读LLM Rexis学位之一最重要的消费者应用人工智能。如果你看一下最佳应用程序活跃用户数量每天有用户以上就是前十名应用程序。十分之四它们——这些是丝带内容。所以，这是意义重大消费者应用。如果你看一下内容源，几乎所有增长消费者应用无论是从互动方面来看，从侧面看货币化模型驱动建议和广告。他们将会完全转变推荐LLM系统。这非常大而非常从这个角度来看是有效的令牌视图应用人工智能对消费者而言应用程序。我们会看到许多新的来自的产品管理和交互的建议解释建议和仅仅因为更多用户可以控制你的在这些应用方面的经验。我认为在期间明年或我们即将我们拭目以待。迷人研究消费者代理和代理人建议。嗯，还有这就是我认为的原因。这真是非同寻常。令人着迷的行业研究和产品开发在主路交叉口法学硕士（LLM）和建议。就是这样全部。非常感谢。
+事实证明，推荐系统遵循着非常相似的扩展定律。事实上，在这一波 LLM 浪潮之前，Rex 是大型科技公司中规模最大的生产级 ML 模型，而且它们至今仍是在超过十亿日活跃用户规模下提供服务的一些最大模型。它们也遵循类似的幂律扩展曲线。横轴是数据、算力和模型规模，纵轴上你会看到不断下降的损失。在这个图表中，这意味着推荐质量的提升。在离线评估中，表现为净熵或 AUC 的提升；而当它转化为真正的生产环境上线时，则是在一些最大规模的消费级应用上带来用户参与度和营收的增长。
+
+<details><summary>Original English</summary>
+
+It turns out that recommendation systems follow a very similar scaling law. In fact, before this wave of LLMs, Rex were the largest production ML models in big tech companies, and they're still some of the largest models that are served at a scale of a billion plus daily active users. And they follow this similar power law scaling curve. On the x-axis, you have data, compute, and model size, and on the y-axis, you would see falling loss. Are in this chart an improvement in recommendation quality? In offline evals, it's net entropy or AUC gains, and then when it's translated to a real production launch, it's engagement impact, revenue impact at some of the biggest consumer app scale.
+
+</details>
+
+这是来自 Meta 的一个真实案例，展示了这些幂律扩展曲线。有两篇论文。第一篇是 2024 年的 HSTU 论文，第二篇是今年的后续研究。两篇论文都证明了，随着我们扩展模型规模、算力和数据，推荐质量的离线评估结果会出现清晰的提升。
+
+<details><summary>Original English</summary>
+
+Here's a real example from Meta that demonstrates these power law scaling curves. There's a paper. The first is a paper HSTU from 2024, and the second is a follow up from this year. Both demonstrate that as we scale model size, compute, and data, we see this clear improvement in offline evals of recommendation quality.
+
+</details>
+
+这些扩展曲线不仅仅是学术研究；它们正在为全球一些最大的消费级业务规模化地带来实际产品影响。这里有几个我从 Meta 近期财报中摘取的例子。Instagram Reels 季度表现强劲，观看时长同比增长了 30%。我们为了提升推荐质量所做的优化包括：简化排序架构以实现高效的模型扩展，以及使用更长的交互历史来识别用户的兴趣。我们将用于训练 Instagram 的用户交互序列长度翻了一倍，并增加了每次用户交互的丰富度。
+
+<details><summary>Original English</summary>
+
+These scaling curves aren't just academic research; they're driving real product impact at scale for some of the biggest consumer businesses in the world. Here's a couple of examples I have from Meta's recent earnings reports. Instagram Reels had a strong quarter, 30% year-on-year watch time, and the optimizations we made to improve the quality of recommendations included simplifying our ranking architecture to enable efficient model scaling and longer interaction histories to identify a person's interests. We doubled the length of user interaction sequences used for training Instagram and increased the richness of each user interaction.
+
+</details>
+
+所以这些都与 LLM 的幂律扩展曲线直接对应，我想引入“tokens 进去，用户参与度出来”的飞轮概念，这正是推动所有这些 Rex 模型扩展的动力。你训练一个模型，然后对它运行推理，也就是输入该推荐模型的 tokens，从而带来更好的内容推荐。这会推动消费者参与度，增加日活跃用户的使用时长。接着转化为变现、广告或订阅收入，从而为下一次模型训练买单。因此，扩展曲线上的每一步都是这个飞轮的一次循环，许多消费级应用都在业务核心转动着这个关键飞轮。
+
+<details><summary>Original English</summary>
+
+So these are direct parallels to the power law scaling curves for LLMs, and I want to introduce this idea of a flywheel of tokens and engagement out, which is what's powering all of these Rex models scaling. You train a model, you then run inference on it, which is the tokens in that recommendation model, results in better. Content recommendations. It drives consumer engagement, daily active users' time spent. It translates to monetization and ads or subscription, which pays for the next model training run. And so, every step on the scaling curve is one loop around this flywheel, and a lot of consumer apps are spinning this core flywheel at the heart of their business.
+
+</details>
+
+### 四个推荐范式 S 曲线
+
+因此，我们在扩展这些推荐系统方面还有很长的路要走。我想谈谈我看到的行业正在经历的四个范式。第一条 S 曲线是更传统的 Rexxus，这条曲线更侧重于特征工程以及用户和内容 embeddings。大多数生产系统目前仍处于这条曲线上；它们运行着某种双塔稀疏网络排序器，扩展 embedding 模型。我不认为这条曲线会消失，但这里的模型开发将会通过自动化研究来加速，而像特征工程这样的工作将由 agents 而非真正的 ML 工程师来处理。
+
+<details><summary>Original English</summary>
+
+So we have a long way to scale these recommender systems. I want to talk about the four paradigms that I see the industry progressing through. The first S curve was more traditional Rexxus, where this S curve focused more on feature engineering and user and content embeddings. Most production systems are still sitting on this curve; they're running some type of two tower sparse network rancors scaling the embedding models. I don't think this curve is going to go away, but model development here will be accelerated with auto research, and things like feature engineering will be handled by agents rather than real ML engineers.
+
+</details>
+
+下一条曲线是受 LM 启发的模型，理想情况下你会端到端地扩展模型。HSTU 和 One Rex 论文就是这一范式的例子。我认为目前业界领先的推荐系统大体上都在这个范式下运行。
+
+<details><summary>Original English</summary>
+
+The next curve is kind of LM-inspired models, where you are scaling models ideally end-to-end. HSTU and One Rex papers are examples in this paradigm. I think this is where the leading recommender systems in the industry are largely operating today.
+
+</details>
+
+我认为下一条 S 曲线将是 LM-native 范式，你会调整一个能够理解和推理的基础模型，使其适应推荐任务。Tiger 和 Plum 论文是这一范式的一些例子。而我开始看到涌现的最后一个范式是 agentic，LLM 将开始在循环中编排 Rex 系统。
+
+<details><summary>Original English</summary>
+
+I think the next S curve will be this paradigm of LM-native, where you adapt a base model that understands and can reason and adapt it for recommendation tasks. The Tiger and Plum papers are some examples of this paradigm, and I think the final paradigm that I start to see emerging is agentic, where LLMs will start to orchestrate Rex systems in a loop.
+
+</details>
+
+我觉得这和 coding agents 有相似之处。LM-native 模型就像是提升模型的核心能力，从 Opus 4.5 升级到 4.8；而 agentic 曲线则像是改进 Claude Code 或 Codex 背后的 coding harness。因此，不再只是通过推荐系统做一次前向传播，你可以想象一个循环：agents 进行规划、检索、排序，然后对推荐结果进行评审。它们可以通过再次调用模型来优化结果，最后输出推荐。我认为这是目前一个很有趣的研究领域。
+
+<details><summary>Original English</summary>
+
+I think there's a parallel here with coding agents. So the LM-native models are like improving the core capabilities of the model, going from Opus 4. 5 to 4. 8, versus the agentic curve will be like improving the coding harness behind Claude Code or Codex. And so, instead of just having a single forward pass through the recommender, you can imagine a loop where agents plan, retrieve, rank, and then critique the recommendations. They can refine them by calling models again and finally deliver the recommendations. This, I think, is an interesting area of research now.
+
+</details>
+
+这就是所有四个 Rex 范式的整体框架。我认为各家公司正在这些曲线上并行扩展。如今大多数推荐系统处于 LM-inspired 阶段，并试图向 LM-native 演进，但也有很多公司仍在使用传统模型，并继续攀登那条 S 曲线。
+
+<details><summary>Original English</summary>
+
+Let me jump into. So here's kind of the framework of all the four Rex paradigms. I think companies are scaling across each of these curves in parallel. Most of recommendations, I think, lives in LM-inspired today and is trying to graduate into LM-native, but then a lot of companies are still using traditional models and climbing that S curve.
+
+</details>
+
+### 构建 LM 推荐系统的配方
+
+让我稍微换个话题，分享一下真正构建 LM 推荐系统的配方。我觉得它非常简单，一共三步。首先，对你的内容进行 tokenize，为你的领域创建一种语言。然后，调整 LM，使其同时理解英语和你的领域语言，成为一个双语模型。最后，你可以用用户信息来 prompt 这个模型，它会直接从你的内容库中解码出推荐结果。
+
+<details><summary>Original English</summary>
+
+Let me shift gears a bit to share the recipe of how to actually build a LM recommender. I think it's pretty simple. It's three steps. You start with tokenizing your content and creating a language for your domain. Then you want to adapt the LM so that it understands both English and your domain language and becomes this bilingual model. Finally, you can prompt this model with user information, and it will directly decode recommendations from your content corpus.
+
+</details>
+
+我们再深入一点。这是作为一个五层蛋糕的 LM 推荐系统。我们从底层开始。首先是 semantic ID，你将内容库转化为 LM 可以理解和推理的 tokens。然后是基础 LM 基座模型，它可以是开源权重模型，也可以是内部自研模型。
+
+<details><summary>Original English</summary>
+
+Let's go a bit deeper. This is the LM recommender as a five-layer cake. We'll start at the bottom. That semantic ID, where you're converting your content corpus into tokens that the LM can understand and reason over, then you have kind of the base LM foundation model. This can be an open weights model or an internal first-party model.
+
+</details>
+
+接下来是核心训练阶段：预训练主要是桥接英语和这些推荐 tokens。后训练则是引导模型面向推荐任务，比如预测用户参与度或对推荐结果进行推理。最后，你只需做一些针对特定产品界面的轻量微调，就能将其部署到产品页面上。这个范式令人兴奋的地方在于，大部分算力在所有产品界面之间是共享的，因此你不必为每个产品界面从头训练单独的模型。
+
+<details><summary>Original English</summary>
+
+Then the core training stages: pre-training is around bridging English and these recommender tokens. Post-training is about steering the model towards recommendation tasks, like predicting engagement or reasoning over recommendations. And then finally, you can just do some light surface-specific fine-tuning to deploy it on a product surface. The exciting thing about this paradigm is most of the compute is shared across all of the product surfaces, so you don't have to train individual models from scratch for every product surface.
+
+</details>
+
+我会对每个阶段再深入讲讲。对于 semantic IDs，我认为它的采用率已经非常惊人。很多团队只是在传统模型中用 SID 替换了原来的 hash ID，就看到了很好的效果。
+
+<details><summary>Original English</summary>
+
+I'll go a bit deeper into each stage. For semantic IDs, I think this has seen incredible adoption. A lot of teams are just replacing their hash ID with the SID in traditional models and seeing good impact.
+
+</details>
+
+我认为对内容进行 tokenize 有两个主要原因。第一，它为模型提供了一个稳定的表征去学习，而不是不断变化、模型只能死记硬背的 hash。第二是压缩。你希望对这些很长的用户交互序列进行推理，但如果你不压缩内容，比如一个三分钟的 Instagram Reel 视频就会占 10,000 个 tokens，很快就会把上下文窗口填满。所以你必须把它压缩到大约 10 个 tokens。
+
+<details><summary>Original English</summary>
+
+I think there's two big reasons to tokenize content. The first is it gives you the stable representation for models to learn over, rather than a constantly shifting hash that the model can only memorize. And the second is compression. You want to be reasoning over these long sequences of user interactions, and if you don't compress the content, for example, a three-minute Instagram Reel video would be 10,000 tokens, and it will just fill up the content context window too quickly. So you have to compress it into about 10 tokens.
+
+</details>
+
+这里我有一些关于网球的 Instagram Reels 例子。你可以看到它们的 semantic token 共享前三个 tokens 的前缀，因为这些视频非常相似。你可以想象第一个 token 代表体育，后两个 tokens 代表网球，最后一个 token 用来区分这些具体的视频。
+
+<details><summary>Original English</summary>
+
+And so here I have some examples of Instagram reels about tennis. You can see that the semantic token shares the prefix of the first three tokens because they're very similar reels. You can imagine the first token representing sports, and the second two tokens representing tennis, and then the final token making these videos individual.
+
+</details>
+
+一旦有了 semantic ID，你就可以训练它同时理解英语和 semantic ID。我放在左侧的预训练任务是这样一个例子：你用“semantic ID 为 ABC 的视频的描述是（空白）”作为 prompt，输出则是“温网赛场上一个瞬间成为经典的击球”。在这里，你在教模型将这些 semantic tokens 与合成的英文自然语言文本联系起来。右侧的例子是关于对 semantic ID 序列进行推理：在用户的交互历史中，你可以遮蔽序列中的一部分，模型会学习预测它们，并理解哪些视频会被按顺序一起观看。
+
+<details><summary>Original English</summary>
+
+Once you have a semantic ID, you can train it to understand both English and semantic ID. And so the task I have on the left for pre-training here is an example of where you prompt with a video with semantic ID ABC has the description blank, and the output is a shot that was instantly iconic from Wimbledon. Here, you're teaching the model to connect these semantic tokens with synthetic English natural language text. The example on the right is about reasoning over sequences of semantic IDs, and so in a user's interaction history, you can mask some parts of the sequence, and the model learns to predict them and understand what videos are watched together in sequence.
+
+</details>
+
+这里我有一个后训练的例子，我们在教模型如何对内容进行重排序。输入是一堆用户信息和 30 个候选视频，然后由这个 LM 排序器将其排序为前五名推荐。这里真正有趣的是，你可以看到这个模型的思维链推理，而且因为这个模型既懂英语又懂推荐，你可以直接检查模型并理解它为什么做出这些决定。在这个例子中，模型理解用户的主题兴趣，比如喜剧、美食、DIY、健康。它理解用户的互动风格以及用户偏好的创作者，然后基于这种思维链推理对内容进行重排序。
+
+<details><summary>Original English</summary>
+
+Here I have an example of post-training where we're teaching the model how to re-rank content. So the input is a bunch of user information and 30 candided videos that are then ranked to be the top five recommendations from this LM rancor. What's really interesting here is that you can see the chain of thought reasoning of this model, and because this model knows both English and recommendations, you can simply just inspect the model and understand why it made the decisions that it did. In this example, the model understands the user's topic interests like comedy, food, DIY, wellness. It understands the engagement style and what creators this user has an affinity towards, and then it re-ranks the content based on this chain of thought reasoning.
+
+</details>
+
+我觉得这非常令人兴奋，因为一旦你拥有了一个既懂英语又懂推荐的模型，它就会开辟新的产品界面和新体验，让用户可以引导自己的信息流。这是来自 Instagram 上“你的算法”的例子，用户可以在消费内容的同时与算法对话。这是一个浏览 Reels 时的截图，当你点进去后，可以看到 Instagram 算法对你和你的兴趣的认知，然后你可以添加或删除兴趣，用自然语言和它交流。因此我认为我们将看到一种转变，从黑盒推荐算法转向让用户对算法有更多控制权，算法也会变得更加可交互和可引导。
+
+<details><summary>Original English</summary>
+
+I think this is super exciting because once you have a model that can understand both English and recommendations, it opens up new product surfaces and new experiences where users can steer their feed. Here's an example from your algorithm on Instagram, where users can talk to the algorithm while they're consuming content. It's a screenshot from scrolling through reels, or when you click in, you can understand what the Instagram algorithm thinks about you and your interests, and then you can add or remove interests and talk to it in natural language. And so we're going to see this shift, I think, from black box recommendations algorithms to giving users more control over their algorithm, and algorithms becoming more interactive and steerable.
+
+</details>
+
+我真的很兴奋用户可以用语言来引导它朝自己的目标发展，而不仅仅是通过点赞或评论；同时我认为这个基础模型也可以开始解释它的推荐理由。比如在这个例子中，我添加了一个我想关注 FIFA 世界杯的兴趣，模型就会同时获取我的用户历史和这个新输入，然后解码出为我个性化的推荐，比如梅西最近打进的这个任意球。
+
+<details><summary>Original English</summary>
+
+I'm really excited that users can direct it towards their own goals. That's expressed in language rather than just likes or comments, and I think this this foundation model can also start to explain its recommendations. And so for this example, I've added an interest that I want to follow the FIFA World Cup at this time, and the model would get both my user history and this new input, and then be able to decode recommendations that are personalized to me, like this free kick that Messi scored recently.
+
+</details>
+
+我认为这些可交互的推荐系统将成为一个非常有趣的新产品界面，我们在整个行业都能看到这一趋势。我们看到有 Spotify 的 prompted playlists、YouTube 的 custom feeds、ask DoorDash 等案例，稍后我们也会听到演讲者们分享更多相关内容。
+
+<details><summary>Original English</summary>
+
+I think these interactive recommenders are going to be a really interesting new product surface, and we're seeing this across the industry. We have some examples of prompted playlists from Spotify, custom feeds from YouTube, ask DoorDash, and we'll be hearing more from speakers about these. Um.
+
+</details>
+
+### Token 效率与消费级 AI 应用
+
+最后，我想谈谈“tokens 进去，用户参与度出来”这个框架。我一开始提到的那个飞轮——模型训练、推理、消费者参与度，然后是变现。这实际上也是内容信息流和 AI 聊天应用所共享的同一个飞轮，你可以用这个视角来评估任何消费级应用。在训练 ROI 方面，决定一个应用成功与否的是它能多好地将算力转化为前沿模型。在推理方面，则是推理 tokens 能多好地转化为用户参与度以及随后的变现。
+
+<details><summary>Original English</summary>
+
+Finally, I want to talk about kind of the framework of tokens and engagement out. This flywheel that I started with of model training, inference, consumer engagement, and then monetization. This is actually the same flywheel that's shared by content feeds and the AI chat apps, and this is a lens that you can use to evaluate any consumer app. What will make an app successful on the training ROI side is how well can it translate compute into a frontier model. On the inference side, how well can the inference tokens translate into engagement and then monetization?
+
+</details>
+
+所以，如果你试着比较内容信息流和 AI 聊天应用，我认为 LM 推荐系统在结构上其实比 AI 聊天更节省 token。左边是像 Instagram、Facebook、TikTok 和 YouTube 这样的内容信息流。右边是像 Gemini、ChatGPT 和 Claude 这样的大型 AI 聊天应用。内容信息流目前使用的模型大约有 10 亿到 100 亿个活跃参数。而聊天应用提供服务的模型要大得多，有 100 亿到 1000 亿个活跃参数。
+
+<details><summary>Original English</summary>
+
+And so, if you try to compare content feeds and AI chat apps, I think that LM recommenders are actually structurally more token efficient than the AI chat. So on the left, you have content feeds like Instagram, Facebook, TikTok, and YouTube. On the right, you have the big AI chat apps like Gemini, ChatGPT, and Claude. Content feeds are currently using models that are around one to ten billion active parameters. The chat apps are serving much larger models, 10 to 100 billion active parameters.
+
+</details>
+
+内容信息流的输出是一个 semantic ID token，它是指向现有内容的指针或地址，因为这些内容信息流上的内容供给是由创作者上传的。那里有一个非常健康的创作者经济，所以内容供给实际上是免费的，或者说是由创作者上传的。而对于 AI 聊天应用来说，它们必须自己解码出内容的每一个 token，一次 LM 聊天交互中每轮输出的 tokens 数量达到数千个。这里最大的区别在于，每一个 token 都必须由应用在推理时现场制造出来。
+
+<details><summary>Original English</summary>
+
+The output for the content feed is a semantic ID token, which is a pointer or an address to existing content, because the content supplied on these content feeds is uploaded by creators. There's a very healthy creator economy, and so the supply of content is effectively free, or it's uploaded by creators. For the AI chat apps, they have to decode every token of content themselves, and the amount of tokens output in every turn of an LM chat interaction is a few thousand tokens. And the the big difference here is that every token has to be manufactured by the app at inference time.
+
+</details>
+
+因此，这意味着如果你比较这两类应用在产生一小时消费者参与度上所花费的推理成本和算力，会发现存在巨大的结构性差距：内容信息流的成本要低得多，比 AI 聊天应用便宜最多一百倍甚至更多，因为它们解码的是指向内容的指针，而不是内容本身。
+
+<details><summary>Original English</summary>
+
+And so what that means is if you compare these two apps on how much inference cost and compute is spent to generate an hour of consumer engagement, there's a huge structural gap where content feeds are significantly cheaper, up to a hundred times or more cheaper than AI chat apps because they're decoding pointers to. Content rather than content itself.
+
+</details>
+
+最后，我想总结一下为什么我认为 LM Rexxus 是最重要的消费级 AI 应用之一。如果你看一下按日活跃用户排名的前 10 大应用，其中有 4 个是内容信息流，所以这是一个极其重要的消费级应用。如果你观察这些内容信息流，无论是在参与度还是变现方面，几乎所有的消费级应用增长都是由推荐模型和广告模型驱动的，而这些模型将被 LM 推荐系统彻底改变。
+
+<details><summary>Original English</summary>
+
+Finally, I want to kind of end with why I think LM Rexxus is one of the most significant consumer AI applications. If you look at the top apps by daily active users, these are the top 10 apps. Four out of 10 of them are content feeds, and so this is a really significant consumer application. If you look at the content feeds, almost all of the consumer app growth on both the engagement and monetization side is driven by the recommender and ads models, and these are going to be entirely transformed by LM recommenders.
+
+</details>
+
+这是一个规模非常大、且对 token 效率极高的消费级 AI 应用。我们将看到大量新的产品体验涌现，包括可引导、可交互的推荐，推荐理由的解释，以及让用户对自己在这些应用上的体验拥有更多控制权。我认为在未来一年左右，我们会看到一些关于消费级 agents 和推荐 agents 的非常令人兴奋的研究成果，这就是为什么我认为在 LM 与推荐系统的交叉领域，无论是研究还是产品，都极其令人兴奋。
+
+<details><summary>Original English</summary>
+
+It's a very large and very token efficient application of AI for consumer apps. We're going to see a lot of new product experiences come through with steerable and interactive recommendations, explanation of recommendations, and just putting more users in control of their experience on these apps. I think we're going to see some really exciting research on consumer agents and recommendation agents that come out over the next year or so, and so this is why I think this is super exciting area of both research and product at this intersection of LM and recommendations.
+
+</details>
+
+以上就是全部内容。非常感谢大家。
+
+<details><summary>Original English</summary>
+
+That's all. Thank you so much.
 
 </details>
