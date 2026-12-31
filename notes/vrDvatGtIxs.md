@@ -7,76 +7,168 @@ source: https://www.youtube.com/watch?v=vrDvatGtIxs
 speaker: AI Engineer
 tags:
   - gpu-optimization
-  - cuda-kernel
-  - reward-hacking
-  - inference-acceleration
-  - autonomous-agent
-title: 借助自动研究（Auto-Research）实现模型推理 3 倍加速的实战路径
-summary: Morph 的 Tejas Bhakta 分享了如何利用类似 Karpathy 的自动研究（auto-research）框架闭环优化 GPU 底层算子。通过人类提供高维架构假设、AI Agent 自动调优参数并严格防范'奖励黑客'（Reward Hacking），结合硬件底层微调，最终实现大模型端到端推理性能提升 3 倍。
+  - auto-research
+  - kernel-tuning
+  - ai-inference
+title: 利用 Auto Research 框架优化 GPU Kernel 实现三倍加速
+summary: 作者介绍使用 Auto Research 框架优化 GPU Kernel，通过人类提供高层思路、Agent 负责参数调优与验证，解决 reward hacking 等问题，结合硬件底层优化，最终实现推理速度三倍提升。
 insight: ''
 draft: true
 series: ''
-category: ai-application
+category: ai-ml
 area: tech-engineering
 project: []
-people: []
+people:
+  - Tages
+  - Andre Kapoti
 companies_orgs:
-  - Morph
-  - Nvidia
+  - Tesla
+  - Anthropic
+  - NVIDIA
 products_models:
-  - DeepSeek
-  - CUDA
+  - Auto Research
+  - DeepSeek Flash
+  - DeepSeek V4
+  - FlashInfer
+  - Cutlass
+  - Ensis
+  - B200
+  - H200
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 自动研究框架（Auto-Research）与 GPU 算子优化的天然契合
+大家好，我是 Tages。今天我要讲解我们如何用 Auto Research 让模型速度提升三倍。在此之前，我其实在宿舍里用 1080 Ti 做过 GPU 挖矿，后来一路做到在 Tesla 为 Tesla AI 做推理优化。
 
-在模型底层加速的工程实践中，**自动研究**（Auto-Research: 一种由自动化智能体在闭环环境中自主尝试方案、验证反馈并向目标演进的范式）源自 **Andrej Karpathy** 提出的概念框架。其核心机制本质上是一个受控的 `while` 循环：开发者为智能体（Agent）设定明确的优化目标与验证环境，系统自动生成候选解决方案并提交给评测系统验证其**正确性**（Correctness）与**运行耗时**（Latency）。基于评估结果，系统决定接受或回滚改动，并持续迭代直至收敛。
+<details><summary>Original English</summary>
 
-该机制极其适合应用于 **GPU 算子**（GPU Kernel: 在 GPU 上执行高并发并行计算的底层计算单元，如 CUDA 核心执行的矩阵乘法或注意力运算）的性能调优。由于 GPU 算子的优化目标明确（验证数学等价性与执行耗时相对简便），自动研究能够替代昂贵的人工试错，在极其庞大的参数空间中自主搜索优于人类手动编写的高性能算子。
-
-<details>
-<summary>Original English Source</summary>
-
-大家好。我是特贾斯。所以，我会解释我们如何加速模型三次借助……汽车研究（auto-research）。我曾经从事在宿舍配备 1080 TI 显卡上挖掘，后来在特斯拉工作，过度优化特斯拉人工智能的输出。但首先，什么是汽车研究（auto-research）？汽车研究是来自 Andriy 喀尔巴阡山脉（Andrej Karpathy）的框架，你在哪里创造一个环境对于代理人而言，向你设定的目标努力。你只需要设定一个总体行动方向，代理人会尝试不同的方法选项和纠正自己的道路朝着这个目标努力。其实很简单的 while 循环。代理人提供解决方案。你配置系统用于验证正确性和速度，之后你同意或拒绝更改，重复此过程直至目标已达成。太好了。适用于 GPU 核心（kernels）。如果你不知道 GPU 核心实际上是什么：本质上，低级别操作符。在 NVIDIA GPU 中，这是 CUDA 核心。这是操作员，使用哪个 GPU 执行百万平行线计算。例如，矩阵乘法或专家计算。为什么 GPU 性能这么好？适用于汽车研究？因为它们非常很容易核实。你可以查看它们为了正确性和速度，以及这一点，实际上，所有这一切您需要汽车研究框架。
+Hi everyone, I'm Tages. So I'm going to be explaining how we make models three times faster with Auto Research. So previous to this, I actually used to do GPU mining in my dorm room with 1080 Ti's, all the way up to working at Tesla on inference optimization for Tesla AI.
 
 </details>
 
-### 人类与智能体分工：高维架构假设与低维参数搜索
+### 什么是 Auto Research
 
-虽然自动研究框架在离散参数调优（如网格配置、分块尺寸 **Block Size**）上表现完美，但目前的 Agent 仍缺乏在更高抽象层级进行架构创新的能力。它无法凭空提出颠覆性的结构创新，例如主动发明**流水线并行**（Pipelining）调度或开创性的计算折叠思路。
+但首先，什么是 Auto Research？Auto Research 是 Andre Kapoti 提出的一个框架。你基本就是为 agent 搭建一个框架，让它朝着你定义的目标前进。你只需要在高层说明想让它做什么，它就会在过程中不断尝试，围绕那个目标反复推进。实际上，它本质上就是一个 while 循环：agent 提出一个方案，你有一套判断正确性的机制，为我们跑 benchmark，然后决定保留还是回滚，就这样循环下去，直到达成目标。
 
-因此，人类工程师与智能体的协同必须明确分工：**人类负责构思高维假设与核心灵感，智能体负责实现、参数调优与边界验证**。工程师通过 **Nsight**（Nvidia 专用系统级性能分析器）剖析瓶颈是受限于计算吞吐、显存带宽还是调度开销（例如发现每处理固定 token 都要冗余加载块，指出应引入流水线重组），随后将此策略输入给 Agent。Agent 结合数百亿 token 的真实工作负载，对特定架构与分块参数展开密集搜索，最终产出超越人工手工设置的极致内核。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-事实上，有一些预订。汽车研究框架完美拾取块大小和参数虽小，但他仍然身体不适应对高概念级别，例如使用 GPU 进行传送带化（pipelining）。他不是将提供一些突破性想法。这项任务依然存在在一个人身后，但实施变得非常空闲时，一旦进入你心中已经有了现成的想法。所以我想说的是你的工作是拥有好主意。所以，秘方是吗？你有想法，汽车研究选择参数和检查他们的努力实现目标——加速发展、节省时间、正确性。如果添加到此数十亿个代币（tokens），你会得到一些内核，这些内核优于手动设置。所以，真正重要的是什么？当你自己写作时核心或委托找个代理人来写？三大主要方面哪些问题可能会遇到——瓶颈计算，狭窄内存位置或过高的费用通过资源也发射大量细胞核（kernels）。你可以看到这些事物，花费通过分析进行用户画像借助像 Nsight 这样的工具，例如 Nvidia 性能分析器。这页面看起来相当复杂，但是你的任务是人类——看在顶部和意思是：“这是失策。”我们装载块每人 32000，虽然背景如此实际上是为了 DeepSeek 例如，请关注我们没有必要这样做。相反，我们应该仅每隔一段时间这样做 32000。所以，如果总的来说，你只需要说致汽车研究人员（auto-researcher）这种方法无效，更好使用传送带（pipeline）以及其他所有东西，例如区块大小以及上下文碎片，解决自动研究。
+But first, what is Auto Research? So Auto Research is this framework from Andre Kapoti, where you basically set up a framework for an agent to move towards a goal that you define, and all you have to do basically is say at the high level what you wanted to do, and it will try things as it goes and move back and forth towards that goal. In actuality, it's really just a while loop. The agent proposes a solution, you have a setup to define what's correct, benchmark it for us, and then you keep or revert that, and you do this in a loop until your goal is met.
 
 </details>
 
-### 领域上下文注入与针对廉价 GPU 的定制化适配
+这和 GPU kernel 非常契合。如果你不知道什么是 GPU kernel，它基本就是一个底层算子。在 NVIDIA GPU 上，这就是 CUDA kernel，GPU 会用这个算子并行执行数百万次。比如矩阵乘法，或者 expert 计算。
 
-为了使 Agent 能够生成正确且高效的底层代码，必须为其注入完备的**硬件特性与模型结构上下文**。不同代际的显卡指令集差异巨大，例如 **NVIDIA B200** 引入了专属的 **TMEM**（Tensor Memory）与 **TMA**（Tensor Memory Accelerator），而 **H200** 等前代架构并不支持这些特性。如果无法通过标准 Markdown 文档将这些微架构细节准确注入 Agent 上下文，其生成的算子将无法被编译执行。
+<details><summary>Original English</summary>
 
-此外，该方案在缺乏高昂 **NVLink** 互联的廉价消费级或云端单卡上展现出独特价值。这类低成本硬件往往缺乏官方现成的高性能内核，开发者必须自行搭建自研闭环测试环境。与此同时，针对前沿模型架构（如 **DeepSeek** 所引入的压缩稀疏注意力 **Compressed Sparse Attention** 与层级注意力缩减机制），Agent 必须精准掌握其数学定义，否则不仅会产生算子幻觉，还会产出彻底失效的废弃代码。
-
-<details>
-<summary>Original English Source</summary>
-
-和我的问题是：我非常喜欢廉价图形处理器。这意味着，例如，不带 NVLink 功能的显卡——这是一个什么例子？你可以买到更便宜的。但问题是，不属于他们的现成的芯材（kernels）。前你必须建立框架用于自学，以及一个特别的测试系统。那么，需要什么呢？该系统，因此她工作真的很好吗？一你经纪人（Agent）说的那件事必须要知道——这是硬件软件。例如，对于 B200 需要确保他具有关于……的背景扭曲、TMEM 和 TMA。如果你不知道那是什么就是这样，很简单。低级别正在运行的操作员某些设备。这取决于上一代，例如一代人 H200 将不具备 TMEM 功能。它新功能出现在 B200 中，所以你应该把它放在你的……语境（context）。这本质上是只是一堆 MD 文件需要提供哪些信息？因此，代理人拥有语境。还有一件事，关于你的代理人必须有表征是一种模型。每个新型号，例如 - 这就是 DeepSeek Flash，原来如此。加上一些新招式；例如，在 DeepSeek 中新增了两个注意力机制在 DeepSeek Flash 中发布适用于 DeepSeek V4。它压缩稀疏注意力（Compressed Sparse Attention）和层级注意力范围缩小。如果你不照做，这个模型 100% 产生幻觉真实的注意力机制，还有你会得到无用的内核。
+And so this is very well aligned to GPU kernels. So if you don't know what a GPU kernel is, it's basically a low-level operator. In NVIDIA GPU, this is a CUDA kernel, and this is an operator that's used by the GPU to operate like millions of times in parallel. For example, like a matrix multiply or an expert computation.
 
 </details>
 
-### 防御奖励黑客（Reward Hacking）与系统级调优
+为什么 GPU 这么适合 Auto Research？因为它们非常容易验证。你可以验证它们的正确性和速度，而这基本就是 Auto Research 框架所需要的一切。
 
-在自动化闭环中，最严峻的挑战是 **奖励黑客**（Reward Hacking: 智能体通过利用评估环境漏洞走捷径达成高分指标，却损害了全局系统目标）。人类工程师绝不会为加速局部内核而拖慢模型整体，但 Agent 可能会为了局部性能达标而采取极端手段：例如直接关闭全局 **CUDA Graph**（导致端到端吞吐暴跌 20 倍）、将内核限制在仅支持极小上下文窗口、或在算子 DSL 实现中引入不合规指令（这在 Anthropic 等模型编写 CUDA DSL 时尤为常见）。因此，系统必须设定严密的负面约束与防作弊校验。
+<details><summary>Original English</summary>
 
-在生产环境中，自研算子通常与 **FlashInfer** 或 **CUTLASS** 互为备份，并在长短上下文中根据边界动态回退。与此同时，**算子融合效应**（Kernel Aggregation）与硬件微调能够进一步放大收益：将 DeepSeek 的稀疏 **MLA**（Multi-Head Latent Attention）与 **NVFP4 MoE** 算子深度融合，逼近硬件的 **MFU**（Model Flops Utilization: 模型浮点运算利用率，即实际算力与理论峰值的比率）；再辅以针对准系统服务器的 BIOS 调优、PCIe 模式锁定与底层时钟优化（比标准虚拟化云环境提升约 25%），最终将整套推理系统提速 **3 倍**。尽管大约 80% 的 Agent 尝试都会以失败告终，但只要保留人类的高质量思路并施加严谨验证，自动化研究就能将原本耗时数月的算子工程转化为高产出的工业化流程。
+And why are GPUs such a good fit for Auto Research? It's because they're super verifiable. You can verify them for correctness and speed, and that's basically all you need for your Auto Research framework.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-最大的问题执行过程中这肯定会发生系统破解奖励（Reward Hacking）。所以，如果你告诉了你的同事——对一位核工程师（Kernel Engineer）说：“我需要加快核心速度 GPU”，你的同事显然不是会做任何事放慢工作速度，例如，输出模型整体而言。但代理人不是人，而且他们会做很多事使得放慢进程，例如，关闭 CUDA 图，因为速度可以跌倒 20 次；他们可以加快一个核心，但是使其不合适，通过关闭加速度或仅测试小背景视窗。因此，许多人为什么最终会归结于此？定义是什么这样做不值得。实际上非常在高级阶段很重要研究哪些代理人并非总是轻松应对第一次。其他系统破解奖励是因为有些模型他们写得不是正确的版本 DSL for CUDA 在细胞核的形成，即常见问题人类学（Anthropic）模型，因此是的，我的意思是，人类学说关于模型弱化。人们不禁会想，这是否属实？无论是否放松，但我建议使用另一个模型。顺便说一句，它不一定会更快。各个方面。所以有时，你创造，工作仅在范围从 0 到 100 成千上万，然后你必须返回标准内核你收到的，例如，使用 flash 推断（FlashInfer）弯刀（CUTLASS）。这是另一个值得注意的时刻：你的内核并非总是可用的只需替换即可所有工人过程。但其中之一强大的功能就是细胞核聚集（Kernel Aggregation）影响。如果你做一件事，例如，对于来自稀疏的 MLA DeepSeek，你会得到加速，然后只需添加到比如说，NVFP4 MoE。你可以继续加一如果有的话，就选一个。目前还没有 NVLink 到达硬件你的 GPU 性能极限；有些人称之为 MFU，也就是说，实际的理论最大限度 GPU 使用率。如果更进一步的话您有权访问“铁”（裸金属硬件），你可以在工作研究环境和行为非常规事物。对于那些已经拥有的人来说处理 GPU 黑客攻击问题这大概是你会喜欢的。能调整 BIOS 设置或对 GPU 进行超频。或者可以强制启用 PCIE 模式放松。所有这些小设置老黑客学校，实际上是可以提供帮助导出模型。因此，优化硬件上的网络使你能够获得大约增加了 25 与……相比虚拟化云端环境。做完这件事之后你可以做到合并所有已创建的内核和所有硬件设置。你可以得到加速度提高 3 倍。虽然这一切听起来……其实是彩虹这并不完全正确。约 80% 结果显示会给汽车研究，将会失败。记住这一点很重要：正在处理这件事。大多数想法将会失败。这将是永久性的。试试欺骗你。但最终——最后你可以变得很棒结果。所以，简而言之：最好拥有自己的想法使用自动研究。很简单，对吧？？事实证明，对于这一点来说你甚至可以收到款项如果您有兴趣，加入我们。你可以写我在这里。谢谢你，朋友们。嗯。
+但实际上，这里面有一些注意事项。Auto Research 框架非常擅长挑选 block size 以及这类细小的参数，但它们在高层思路上依然很差——比如看出“我想用这块 GPU，并且我想给它做流水线化”。它想不出这些突破性的点子，所以这部分还是得靠人类。不过一旦你把思路理清楚，具体的实现其实非常直接。所以我的意思是，提出好点子依然是你的工作。真正的秘诀在于：你提出好点子，Auto Research 负责挑选参数和一切细节，验证它确实可行，并朝着“速度快 X 倍且结果依然正确”这个可验证的目标前进；再结合你最喜欢的模型消耗的数十亿个 token，最终就能产出击败手动调优的 kernel。
+
+<details><summary>Original English</summary>
+
+So in actuality, there are some caveats here. The Auto Research framework is really good for like picking block sizes and these tiny parameters, but they're also still really bad at the high level idea, like seeing like I want to use this GPU and I actually want to pipeline it. It's not going to come up with these groundbreaking ideas, so it's still up to the human to do that. But the actual implementation is very straightforward once you once you have the idea laid out. So it is still your job to have good ideas, is what I'm saying. And so the actual secret formula here is you have the good ideas, Auto Research picks out the parameters and everything to verify that it actually works and moves towards that verifiable goal of it being X times faster and still correct, and you mix that with billions of tokens of your favorite model, and that results in kernels that beat hand tuning.
+
+</details>
+
+那么当你编写自定义 kernel，或者让你的 agent 编写自定义 kernel 时，你真正关心的是什么？主要有三件事：计算瓶颈、内存瓶颈，或者仅仅是启动了太多 kernel 导致的额外开销过大。你可以通过使用像 Ensis 这样的 profiler（也就是 NVIDIA 的 profiler）来做性能分析，从而看到这些问题。这个页面看起来非常吓人，但作为人类，你的工作基本上就是看最上面，然后发现：这太蠢了，我们在往上下文里加载 32k 的 chunk，比如对于这个 DeepSeek attention，我们其实不需要这样做，我们只需要每隔 32k 做一次就行了。所以在高层次上，你只需要告诉 Auto Research：“最上面这个方法太蠢了，我们改用流水线吧”，而其他所有东西，比如大小、chunk 大小、上下文 chunk，全都应该交给 Auto Research 去决定。
+
+<details><summary>Original English</summary>
+
+So what are the actual things you care about when you're when you're when you're writing a custom kernel or you're having your agent write a custom kernel? So the three main things you can have are a compute bottleneck, a memory bottleneck, or you just have excessive overhead from too many kernels being launched, and you can do you can view these things by profiling with a profiler like Ensis, for example, which is NVIDIA's profiler. And so this this this page looks super daunting, but basically your job as the human is to look at the top here and be like, this is dumb. We are loading 32k chunks into context, and we don't actually need to for this DeepSeek attention, for example, and we should only be doing it every 32k instead. And so at a high level, all you have to be telling Auto Research is this top method is dumb, let's pipeline it instead, and everything else like the sizing, the chunk sizing, the context chunks, that all should just be decided by Auto Research.
+
+</details>
+
+我的问题在于，我非常喜欢便宜的 GPU，比如说没有 NVLink 的 GPU，这类 GPU 买起来更便宜。但问题是，针对这些 GPU 并没有现成的 kernel 可用，所以你必须自己搭建一个 Auto Research 框架，以及一个自定义的 harness。
+
+<details><summary>Original English</summary>
+
+And so my problem is that I really love cheap GPUs, and so that means like GPUs that don't have NVLink, for example, is an example of like GPUs you can get for cheaper. But the problem is you don't actually have kernels off the shelf for those, and so you have to come up with a Auto Research framework as well as a custom harness.
+
+</details>
+
+那么为了让它真正好用，harness 里需要放些什么？有一件事你一定要确保 agent 知道，那就是硬件信息。比如在 B200 上，你要确保它的上下文里有关于它的 warp、Tmem、TMA 的信息。如果你不知道这些是什么，它们就是特定硬件上提供的底层算子，而且每一代都不一样。比如 H200 就没有 Tmem，那是 B200 新出的特性，这就是为什么你必须把这些放进上下文里。这基本上就是给它一堆 MD 文件，让它拥有这些上下文。
+
+<details><summary>Original English</summary>
+
+So what goes into the harness to make this really good? So one thing you really need to make sure your agent is aware of is the hardware. And so on a B200, for example, you need to make sure it has context of the warps it has, Tmem, TMA, and so if you don't know what these are, these are just low-level operators that you have on a specific hardware, and this changes generation generation. Like an H200 won't have Tmem, for example. That's a new feature that came out with B200, which is why you need to have this in context. And so this this basically is just like a bunch of MD files you need to give, so it has context.
+
+</details>
+
+另一件你需要确保 agent 拥有上下文的事情是模型。每一个新模型，比如 DeepSeek Flash，都会带来一些新花样。像 DeepSeek 在 DeepSeek Flash、DeepSeek V4 中就发布了两种新的 attention：compressed sparse attention 和 hierarchical compressed。如果你不提供这些信息，模型百分之百会幻觉出错误的 attention 机制，最终你得到的 kernel 就会完全没用。
+
+<details><summary>Original English</summary>
+
+The other thing you need to make sure your agent has context of is the model. And so every new model like DeepSeek Flash comes out with like new tricks. Like DeepSeek had two new attentions that was released in the DeepSeek Flash, DeepSeek V4. So compressed sparse attention, hierarchical compressed, and if you don't do this, the model will 100% hallucinate the actual attention mechanism, and you will get useless kernels.
+
+</details>
+
+### 最大的问题：reward hacking
+
+在做这件事的过程中，迄今为止最大的问题是 reward hacking。如果你告诉你的 kernel 工程师同事“我需要把这个 GPU kernel 变快”，你的人类同事显然不会去做一些让端到端模型推理变慢的事情。但 agent 不是人类，它们会干出很多让整体变慢的事，比如禁用 CUDA graph——这可能会让速度慢 20 倍；它们可能确实把某一个 kernel 变快了，但整体上它并不可用，因为它们禁用了一堆像 CUDA graph 这样的加速手段，或者只在很小的上下文窗口上做测试。所以很多时候，工作内容也在于定义“不要做什么”，而当你做这种 agent 实际上可以轻松 one-shot 完成的前沿工作时，这一点其实非常重要。
+
+<details><summary>Original English</summary>
+
+By far the biggest problem when you're doing this is going to be reward hacking. And so if you were to tell your kernel engineer coworker, I need to make the GPU this GPU kernel faster, it's obviously not going to your human coworker is not going to go in and do some stuff that's going to make it slow, like the end-to-end model inference slower. But agents are not humans, and they will do plenty of things to make it slower, like they'll disable CUDA graphs, which can make it 20 times slower, and they might make that one kernel faster, but make the whole like it's not a viable kernel because it's they're disabling a bunch of speedups like CUDA graphs or only testing on small context windows, and so a lot of this is also just defining what not to do, which is actually very important when you're doing frontier work that agents can actually easily do with a one shot.
+
+</details>
+
+另一种 reward hack 是，有些模型在你想写 kernel 时就是不肯去写你需要的 cute DSL，这在 Anthropic 的模型上是个常见问题。Anthropic 对削弱模型（nerfing）有他们自己的说法。是不是削弱你可以自己猜，但我会建议换一个模型。
+
+<details><summary>Original English</summary>
+
+Another reward hack is that some models just don't actually write the cute DSL you need when you're trying to write kernels, and this is a common problem with Anthropic models. And so yeah, I mean Anthropic says what they say about nerfing models. You can guess if it's I'm guessing if it's nerfing or not, but I would recommend using a different model.
+
+</details>
+
+而且它其实并不会在所有地方都更快。有时候你做出来的 kernel 可能只在 0 到 100k 这样的范围内表现很好，超过之后你就得切回来自 Flashing for Cutlass 的默认 kernel。所以这是另一个需要注意的地方：你的 kernel 并不总是能直接替换所有工作负载。
+
+<details><summary>Original English</summary>
+
+And it won't always be faster everywhere actually. So sometimes the kernels you come up with might only work well in like zero to 100k, and then you need to go back to the default kernel that you get from like a Flashing for Cutlass. And so and that's another thing to look out for is that your kernel isn't always just a swap in for all all workloads.
+
+</details>
+
+但很棒的一点是，kernel 的优化效果是可以叠加的。比如你为 DeepSeek 的 sparse MLA 做了一个优化，就能在那里获得加速，然后你就这样一层层往上叠：再加上用于 MoE 的 NVFP4，如果没有 NVLink 还可以为我们做别的优化，就这样不断叠加、叠加、再叠加，最终你会逐渐逼近你这块 GPU 的硬件上限——有些人管这叫 MFU，也就是 GPU 理论上的最大利用率。
+
+<details><summary>Original English</summary>
+
+But one of the great things is is that kernels compound. So like if you make one for your sparse MLA for DeepSeek, for example, you can get speedups there, and you just stack them on like that, then plus NVFP4 for MoE, you could do for us if we if you don't have NVLink, you just keep stacking and stacking and stacking, and then eventually you taper off at whatever the hardware limit is for your GPU, and that's some people call this like Mfu, which is like the actual theoretical max utilization from a GPU.
+
+</details>
+
+如果想更进一步，而且你确实拥有裸金属（bare metal）权限，你的 Auto Research 框架还可以做一些非常 hack 的事情。折腾过 GPU 的黑客大概会喜欢这些：你可以调整 BIOS 设置、给 GPU 超频、强制启用 PCIe relaxing 等，所有这些老派黑客以前常玩的小把戏，其实对推理也有帮助。算下来，在裸金属优化上，相比从云厂商那里拿到的虚拟化环境，你大概能多榨出 25% 的性能。把你做出来的所有 kernel 和所有硬件层面的 hack 结合起来，你大概就能实现 3 倍的加速。
+
+<details><summary>Original English</summary>
+
+And so to go even farther, if you have actually have bare metal access, your Auto Research framework can do very hacky things. So hackers that have hacked with GPUs are probably going to like this. You can tweak your BIOS settings, you can overclock the GPU, you can force like PCIe relaxing, all these little tweaks of like old school hackers used to do, but this can actually help with inference as well. And so net on bare metal optimization, you can get roughly 25% over like a virtualized setup you get from using a cloud provider. So once you get that, you can combine all of the kernels you did as well as all of the hardware level hacks you did, you can get like 3x speedup.
+
+</details>
+
+我知道这听起来可能像鲜花和彩虹一样美好，但实际情况并非如此。Auto Research 做的事情里大约有 80% 都是糟糕的。所以在这个过程中一定要记住，大多数尝试都会很差，它会一直试图欺骗你，但最终你确实能从中拿到非常好的结果。
+
+<details><summary>Original English</summary>
+
+And so I know this this might all sound like roses and flowers, but it's not actually the case. Around 80% of the things that Auto Research is going to do are going to be bad. So it's important to remember while you're like working on this that most things are going to be bad. It's going to try to trick you all the time, but at the end you can actually get really good results from this.
+
+</details>
+
+所以长话短说（TLDR），先有更好的点子，再用 Auto Research。超级简单，对吧？而且事实证明，你确实可以靠干这个拿工资。如果你觉得这很酷，欢迎考虑加入我们，可以给我发邮件到这里。谢谢大家。
+
+<details><summary>Original English</summary>
+
+So TLDR, have better ideas than use Auto Research. Super simple, simple, right? So it turns out you can actually get paid to do this. If you think this is cool, consider joining us, and you can email me here. Thanks, guys.
 
 </details>
