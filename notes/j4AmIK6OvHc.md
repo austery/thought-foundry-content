@@ -6,13 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=j4AmIK6OvHc
 speaker: AI Engineer
 tags:
+  - real-time-ai
   - voice-agent
-  - perceived-latency
-  - real-time-audio
-  - llm-inference
-  - turn-detection
-title: 延迟只是预算，像人才是终局：LiveKit 揭秘实时语音 Agent 的工程架构与评测真相
-summary: 在实时语音 Agent 领域，盲目追求模型跑分和极低延迟往往适得其反。本文深入剖析端到端流水线的感知延迟、打断机制与异步工具调用，指出语音 Agent 绝非聊天机器人套壳，而是一整套模仿人类交流反馈的分布式实时系统。
+  - latency-optimization
+  - human-ai-interaction
+  - benchmarking
+title: 构建拟人化实时语音 Agent：超越排行榜的延迟预算与系统评估
+summary: 文章指出实时语音 Agent 的核心目标是拟人化而非单纯追求速度，强调“延迟是预算，拟人化是目标”。作者批评依赖单一组件排行榜的陷阱，主张测量感知延迟，并通过异步工具调用和音频级话轮检测优化体验。LiveKit 提出端到端基准测试方法，并发布了针对语音优化的 Gemini 431B 模型。
 insight: ''
 draft: true
 series: ''
@@ -24,45 +24,437 @@ companies_orgs:
   - LiveKit
   - OpenAI
 products_models:
-  - Gemma 2
+  - Gemini 431B
+  - ChatGPT
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 排行榜陷阱：孤立基准与真实世界级联失效
+好的，我们开始吧。如今我们构建的大多数 agent 都是在后台工作的。它们为我们写代码，做研究。你给它们一个任务，走开，再回来，所以其实没人在意一个后台 agent 多花十秒甚至十分钟，我们已经习惯了。
 
-在当前的 AI 智能体开发中，大多数人在构建后台运行的**异步智能体**（Asynchronous Agent: 负责生成代码、分析数据或深度调研的后台任务系统）。这类任务无论耗时 10 秒还是 10 分钟，开发者和用户都不会过分苛求实时性。然而，当场景切换到与现实世界用户直接对话的**实时语音代理**（Voice Agent: 具备即时双向语音流交互能力的系统）时，规则发生了根本性变化。比如用户在药房续处方、联系航司客服或拨打汽车经销店电话时，用户只要一插话，语音系统就会瞬间崩溃或反应迟钝，充斥着僵硬与不自然的机械感。
+<details><summary>Original English</summary>
 
-面对这一问题，业界的直觉反应往往是追求更快的模型、更低的物理延迟以及减少每 100 毫秒的耗时。然而，这种思维陷入了典型的**排行榜陷阱**（Leaderboard Trap: 仅在实验室理想数据下测试单一组件，脱离复杂级联环境的评估偏差）。传统的模型基准是在安静房间中录制的清晰音频上进行测试的，而现实场景中，用户往往是在闹市区免提通话、背景夹杂儿童哭闹与交通噪音。一个语音系统通常由**语音转文字**（Speech-to-Text, STT: 将人类语音信号转写为文本输入）、**大型语言模型**（Large Language Model, LLM: 负责对话理解与逻辑推理的认知中枢）以及**语音合成**（Text-to-Speech, TTS: 将生成的文本渲染为自然语音输出）三级流水线级联而成。如果在前端语音识别环节将“Tuesday the 3rd”误听为“Tuesday the 30th”，那么无论后端的语言模型多么聪明，系统都会以极高置信度预订错误的日期。各个组件独立的误差在级联流水线中呈指数级放大，最终导致整个交互系统彻底瘫痪。
-
-<details>
-<summary>Original English Source</summary>
-
-大多数代理商，我们创造今天，在工作中在背景中，或者错误的？他们写道给我们可以写代码。他们花费研究。你给予给他们布置一项任务离开，回来，没人关心是否将消耗后台代理持续 10 秒钟或即使只有 10 分钟没错，就是这样？我们要我们已经习惯了。但在一段时间去年你，确实，和另一个人交谈过代理类型——真实世界的代理人时间。或许是这样续开处方药房或与……交谈航空公司。我最近与……交谈过当我打电话时，就像这样汽车经销店。并且在这叫什么发生了。你可能做得最多最人性化的东西可能的。你打断了我这个人工智能。还有那个语音代理坏了，”它毛毡不自然，对吧？如果你问任何人在这个领域，你是谁？你可能会得到类似的答案修复它。它速度：更快型号，较小延迟，缩短时间以 100 毫秒为单位递增。但这是错误的回应。延迟-这是预算，我确信我来告诉你那是什么。预算。但目标完全不同。目标是这样声音人工智能处于最佳状态与人类相似。一位善于倾听的经纪人，当他正在说哪个的时候区分你何时想完之后，当你还在思考的时候，适应性强如果你改变了决定。只有一个这种速度并非会给。那需要，可以通过选择实现模型和环境加工传送带。和这是第一个问题，我们将遇到这种情况。没人说该怎么做选择合适的模型。表格你们没有领导人。会有帮助的。供应商你肯定不会会有帮助的。所以我们来讨论一下，如何解决这个问题问题。迅速地请举手：谁是创造了你语音代理和前提是真实的用户？好的。当然。部分你经验丰富，知识渊博，遇到哪些困难必须面对部署时房地产经纪人时间。还有一件事投票：谁在这里用过的扩展语音ChatGPT 模式与他沟通？是的，我们很多人都这样。用过吧？OpenAI 选择 LiveKit 作为其产品线。他的作品。LiveKit 是开源框架和基础设施实时创建尽可能人道语音代理。能够听、看和与……交谈对话者。所以，这不仅仅是一种声音，而是以及视频、数据和甚至包括物理人工智能。但是，自从那个声音——这很困难，在此期间这次对话我们让我们把重点放在……声音。所以，我们考虑声音代理人。事实上，它们确实是共有三种型号共同努力一个系统。它转型语音转文字大型语言模型（LLM）和语音合成摘自原文。所以，三个成分。我必须还要认识到还有一些模型即时的。现实模型时间——这是较新的概念。他们变得越来越更好一些，但是不适合每一种情况。和事实是存在现实模型时间，只会增加我们面临的困难确定以下任务：哪款型号最好？为了我们语音管道。所以，这就是你的构成。你可以选择。数百数十种型号供应商请举手，谁？仅选择该型号因为我看到她桌子顶端领导人？是的，我们大多数人。但这就是它不起作用的原因。代理商即时的。排行榜评估各组成部分，然后你释放级联式传送带。假设你的客户想要预约星期二，3日。您的系统认出演讲听到“星期二，30号。和此刻已经无论多少你的语言很精妙。模特：她很有自信预订错误每天，每一个错误进一步积累，并且系统的较低层级甚至都不是那件事。猜测。那些表格中的分数领导人收到了安静环境下清晰音频房间。但你的顾客来电通过免提电话在交通堵塞中，带着孩子在后座上。所以，那些表格领导者从未我看到了你的用户。为了这甚至还有一个名字：餐桌陷阱领导者。等级测量模型，但是再说一遍，你你开启了一段对话。所有创造者语音代理他们问：什么型号认可，LLM 或语音合成最好的？但真正的问题是：选择哪个堆栈执行？这是两个完全不同问题，以及今日餐桌领导人只是其中之一。我们我们来谈谈这件事吧。稍后。
+All right, let's get started. So, most of the agents that we build today, they do their work in the background, right? They write code for us. They do research. You give them a task, you walk away, you come back, and so nobody really cares if a background agent takes an extra ten seconds or even ten minutes, right? We're used to that.
 
 </details>
 
-### 从物理指标到感知延迟：解耦对话流与长任务
+但在过去一年里的某个时候，你可能和另一种 agent 聊过——实时 agent。也许是药房续药，也许是航空公司。前几天我给一家汽车经销商打电话时就遇到一个，通话中发生了一件很典型的事：你可能做了人类最本能的动作，你打断了那个 AI，然后那个语音 agent 就崩溃了，感觉一点也不自然，不是吗？
 
-当我们从单体评测转向全流程运行时，第二个致命误区往往出现在测量指标本身上。开发者常常紧盯服务商仪表盘上的技术指标，例如**首字延迟**（Time to First Byte, TTFB: 客户端接收到服务器返回的第一个字节所耗费的时间）。然而，技术上的低 TTFB 并不代表人类听觉上的流畅响应。许多语音合成服务在吐出首字节后，会输出数十甚至数百毫秒的无效静音数据；在极端情况下，用户甚至需要等待整整 750 毫秒才能听到真实的第一个音节。同样，对于 LLM 而言，**首标记时间**（Time to First Token, TTFT: 大语言模型生成第一个 Token 的耗时）并不能直接决定合成性能，因为 TTS 引擎必须获得一个完整的语义句子片段才能开始发音并保证语调自然。
+<details><summary>Original English</summary>
 
-更深层次的瓶颈在于任务执行时的阻塞。语音代理的核心职责不仅是闲聊，还要执行查询数据库、验证订单或调用 API 等耗时操作。这些工具调用（Tool Calls）往往需要耗费 2 秒、10 秒甚至 40 秒，没有任何单一模型可以在数学上抵消这种外部延迟。在真实的人际交往中，专业客服人员在面对系统加载时绝不会陷入长时间死寂，而是会自然地说：“请稍等，我正在为您查询账户。”这是一种**异步协作**（Asynchronous Processing: 将高耗时操作移至后台，保持主交互线程不中断的执行模式）。在代码实现层面，关键是在触发工具调用时立即向代理返回响应通道，让其在后台继续静默处理任务，同时前端麦克风和对话保持连接。如此一来，当用户在系统处理过程中打断、补充信息或改变主意时，代理能够无缝调整，而不会产生尴尬的系统挂起与超时中断。
-
-<details>
-<summary>Original English Source</summary>
-
-假设你落入了这一陷阱。您选择模型按评分和开始测量指标。它下一个问题。你你可能正在测量并非所需。您的服务提供商语音合成报告时间获得第一字节——太棒了查看仪表盘，但保持静止并非如此声音。所以，我们测量指标受欢迎的提供者实际上发放数百毫秒开头的沉默声音的。最糟糕的情况是……案例——最多 3/4持续数秒沉默第一个声音将会出现。所以，现在是时候开始第一个了。音频——正是如此。您的订阅用户听到了。而这以及两者之间的区别，这一切都以此为基础。对话。测量延迟与感知延迟。那么你的结果如何呢？仪表盘对比用户听到的内容。仪表盘上的信息说明了一切很快，还有你的耳朵在说——慢的。相同的历史与语言模型。时间到了第一个令牌——这文本指标。但你的合成器语音（TTS）无法开始说话吧从一个代币开始，对吧？是的？他需要一整句话。因此，这数字很重要​​因为声音首先需要整数部分。句子，但模型排名不同这个指标。所以，速度最快的型号阻止代币，没有必须是模型这是最快的接上句子。现在，假设你一切都很完美你衡量，但还有更多。对话的一部分，什么是基准测试完全无视。和真正的那个到底是什么？代理人不仅仅是沟通。他有执行任务，是的？他必须寻找命令，查看是否有货预订房间。或者错误的？所以，工具这需要时间。2秒，10，40 或不止几秒钟。和无型号选择能够隐藏延迟 40 或不止几秒钟。所以想想你都做了些什么在这种情况下会人力资源管理者。他不会僵住。加载中预订系统正确的？他说：“稍等片刻。我我正在查看你的。账户”。他时间会赢。而他听着，继续工作。就这样。以及人类行为，我们正在寻找的。所以为什么代理人不能这样做？继续说话和执行操作异步？实际上，他可以。这就是它的样子，这是你唯一的代码你会看到的。它普通工具。只有一个区别就在这里。这一行。第一的更新返回麦克风对准特工他继续说道在后台运行。并且这就是全部秘密。对话与该工具已不再使用。使用一个流动。所以别信。我信你的话。你自己听听。谢谢。称为“美好生活”酒店。我是什么？我可以帮你吗？我可以预订吗？数字？当然。你们的日期是什么时候？你在做计划吗？10月10日至12日。10月10日至12日？以及几位客人？二。我有一个两人间的房间。双人床。国王，双人，大床房还是套房？或者，或许你想视野开阔的房间城市还是海洋？向大海。以谁的名义？预订房间？杰西·霍尔。一切准备就绪：10-12十月，特大床房海景，总和从该卡中支付了 582.40 美元以 1111 结尾。我可以预订吗？你知道，其实……我需要更改日期12月20日至24日期间。从12月20日至24日？然后总金额将为20年至 20 年间为 1164.80 美元12月24日。罐头要预订吗？是的。一切准备就绪。好吧，我们不得不这么做。加快一些刚才时间限制，但是该代理人支持对话。没有没有造成任何不便暂停。代理人持续去工作，甚至当来电者打断了他。客户也中途改变了主意。对话，以及代理人刚刚调整， 正确的？就是这一个人类行为我们努力的目标达到。所以，再说一遍是的，这并非唯一一个。这个模型不错，仅此而已。系统运行良好。这是基础设施。框架和模型他们一起工作。和这正是他看不到的。没有单独的组件或基准模型。
+But at some point in this past year, you probably talked to another kind of agent, a real-time agent. Maybe it was a pharmacy refill. Maybe at an airline. I talked to one the other day when I called a car dealership, and and so something happened on that call. You probably did the most human thing possible. You talked over that AI, and that voice agent fell apart, and it just didn't feel natural, did it?
 
 </details>
 
-### 语调感知的轮候检测与全栈拟人基准重构
+如果你问这个行业里的任何人，怎么解决这个问题，你可能会得到一个非常相似的答案：速度、更快的模型、更低的延迟，再挤掉一百毫秒。但那是错误的答案。
 
-构建自然流畅体验的另一大支柱是对话节奏与话轮切换。如果系统机械地等待用户完全停止发音才触发转录，必然会导致数百毫秒的生硬停顿。为此，现代架构引入了**话轮检测器**（Turn Detector: 通过声学特征预判说话人语意是否结束并动态接管话轮的算法模块），它能够实时监听语音的音高、语调和节奏变化。在相同的延迟预算下，普通的静态 VAD 会导致大约 9.9% 的打断失效或误打断，而基于声学特征的动态检测器能将错误率压低至 4.5%。更进一步的系统会在用户尚未说完时便开始在底层进行预测性文本处理，使语音合成能够直接衔接完整的首句，将可感知的音频响应时间压缩至 600 毫秒以内——这是进入“拟人化交流”的心理学临界窗口。
+<details><summary>Original English</summary>
 
-为了彻底摆脱碎片化评测的弊端，行业需要以“全功能业务代理”为单位进行端到端**真实基准评测**（End-to-End Benchmark: 针对包含网络、工具与多模型级联的整体系统进行的生产级评估）。在测试中，评估系统通过自动化模拟器注入打断、犹豫、改口等复杂真实输入，并以业务最终一致性为评价标准（例如数据库中是否最终成功落库正确的日期、金额与房间类型），同时对多余的发问步骤或无效路径进行惩罚。在此类评测中，针对长 Prompt、高频工具调用优化的模型（如 Gemma 2 系列模型）在与专用实时架构整合后，能够在 380 毫秒内完成高质量输出，大幅拉开与其他常规方案的代差。开发者必须意识到，**延迟是预算，像人才是终局**；语音代理不是给大型模型挂上一对扬声器，而是在极端时效约束下重塑的一整套分布式交互工程。
+And so, if you ask anybody in this industry, you're probably going to get a very similar answer of how to fix that. It's going to be speed, faster models, lower latency, shave off another hundred milliseconds. But that is the wrong answer.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-现在又多了一个一个完全忽略表领导者：知晓能力何时发言，以及如果不是。人们同意一系列评论几百毫秒，主要原因是语气。还有传送带，等待满转录，现在晚了吗？是的？这就是我们创建它的原因队列检测器，它是基于非常声音的。他在听。节奏、音高和语调，以及我们公布了这些数据。关于这一点。所以当相同预算延迟是最好的选择中断9.9% 的用户案例。我们有这个该指标为4.5%，而我们的工具评估是开源。你无需相信我向你保证，你可以运行自有数据和查看结果。让我们深入探讨一下。再上一层。最后一段之间的停顿客户的构成和第一个声音来自代理人。检测线路的尽头音频作品在成绩单出现之前，语言模型已处理先前文本，以及如果后者这两个词匹配，你节省一半秒。进而语音合成（TTS）以……开头第一个完整的句子，而不是来自最后一个标记。所以第一个可听见的声音是……的瞬间这个人停了下来等待。所以，每个你这个型号你选择，它就会出现这里，在这个窗口里，这个窗口有固定尺寸。如果可以的话能装下一个半比赛开始前几秒直到最后，对话仍在继续。坚持下去，但你已经到了临界点。如果你你能靠近点吗？最多 600 毫秒，然后这一切开始了感觉像真正人道。所以问题永远都不是多少我可以很快做到。去工作，并且在那方面，哪个最人类代理人可以放在这里窗户？所以，我们回到预算延误，但最终目标是全人类。总而言之所有这一切，这个问题是我们放在开头我需要哪些型号？选择？他实际上从未真正答案是肯定的。前我们创造了一些东西，就像我们很想这样做，已经存在过。这就是我们创建了这个基准。我们采取功能齐全代理人——第一个是那个酒店管理员，你刚才听到的，他接受了。真实预订，拥有真正的后端，而且它也开放代码，你可以看存储库，我们我们推出了数百个项目模拟打电话给他。模拟器中断，他喃喃自语，改变了他观点，就像真正的订阅用户。和然后我们评估是否通过印象，但通过结果，定义为我们将它们定义为人类。所以，是做对了在数据库中进行预订数据？不是通话结束了吗？或者正确的姓名和日期？有吗？虚构挑战工具或个人信息泄露数据，对吧？所以我们测量所有这些与……相比人类行为。这是酒吧。和只有他自己任务完成还不够，因为实际上完成可以被操纵，难道不是吗？所以这个模型或许能猜到通往成功的道路难道不是吗？因此我们我们惩罚了我们不该惩罚的事。看到指示器完成。例如，如果他问了一些问题没有必要放置，或者如果他需要10采取的步骤本应采取什么措施只有两个。然后我们替换堆栈。同一批代理人，还是那些代理人情况，但其他情况模型。每个型号绝对看得清相同传入逐字节地传输数据。但它创建了基准基于我们的代理人的例子。数量也一样多。基准测试，有多少个？代理人。所以这个实际上的基准是你的。你可以启动这个项目，赶走自己的通过此代理基准本身和赶紧入手吧！结果。这就是你的方法你能查到吗？惊喜。这一切具有开源代码：方法论，集合为了进行评估，代理人本人。您可以直接自己做也一样代理人，请给我们了解它是如何运作的你。重要事实关于 LiveKit 是因为我们并非如此我们创建STT模型，法学硕士或技术硕士。每个人提供商连接到我们的技术栈。所以在我们没有自己的对此赛的关注。我们只是继续观看他们的共同努力。和这样我们就可以自信地选择获胜者。以便你现在看到了什么？这是预览LiveKit 上的 Gemini 4 31B 型号推理。但这并非如此普通的型号为 Gemma 4 31B货架。她特别配置用于语音代理冗长的提示，许多工具和严格的要求延误。她声音传递测试结果为 88%，然后开始大致来说380毫秒后。这比两倍还多。比下一个更早模型。是什么造就了她最快高质量语音LLM，今天即可购买。和她实际上会是明天发布LiveKit推理。再次是的，我们的目标是——创建代理，尽可能相似关于人，遵守这份预算延误。所以，如果你会记住一些事这份报告之一，就这么定了。语音代理是不是聊天机器人，而是刚刚附上动态的。它基础设施模仿一个人。真实系统时间，感觉和答案相同，一个人会怎么做。一旦你开始与此相关没错，每一个解决方案将是更清晰了。预算，指标、模型和你正在关注的酒吧进行测试。好了，就是这样。清单。你可以给他拍张照片。首次安装延迟预算。衡量有形的延迟。花费预算平衡模型的质量，而不是……没有速度价值。以及所有这一切超过一秒，有发生异步地，以便对话从未停止。就这么简单测试一下对话，然后不是单个组件。继续。测试中作品。好了，就是这样。基准。扫描二维码。你可以你可以阅读以基准为参考。你可以您可以查看他独自一人代理人。记住，很快你会打电话语音代理杀了他，然后系统不会破裂。她会表现得像这样，你会如何表现处于这种状态的人情况。所以去吧创建这个。谢谢。
+延迟是一种预算，我一会儿会告诉你这个预算具体是多少。但目标完全是另一回事。目标是让语音 AI 尽可能拟人化：一个边说边听的 agent，一个能分清你是说完了一个想法还是仍在思考的 agent，一个在你改变主意时能顺着你走的 agent。光靠速度是做不到这些的。真正能带你到达那里的，是你选择了哪些模型，以及你如何配置你的管道。
+
+<details><summary>Original English</summary>
+
+And so, latency it is a budget, and I'll I'll tell you exactly what that budget is. But the goal is something else entirely. The goal is being the voice AI being as human like as possible, an agent that listens while it talks, one that knows the difference between you finishing your thought and you still thinking, one that rolls with it when you change your mind, and so speed alone can get you none of that. What gets you there is which models you pick and how you configure your pipeline.
+
+</details>
+
+这就是我们要遇到的第一个问题。没有人告诉你怎么选对模型。排行榜帮不了你，供应商绝对也帮不了你。所以我们来聊聊怎么解决这个问题。
+
+<details><summary>Original English</summary>
+
+And so that's the first problem that we're going to encounter. No one tells you how to pick the right models. The leaderboards can't help you. The vendors definitely can't help you. So let's talk about how we're going to fix that issue.
+
+</details>
+
+快速举个手，在座的有谁构建过语音 agent 并将其发布给真实用户？好的，不错。你们中的一些人有经验，也知道部署实时 agent 时会面临哪些挑战。
+
+<details><summary>Original English</summary>
+
+So a show of hands, quickly, who here has ever built a voice agent and shipped it to real users? Okay, all right. Some of you have experience, and you know the challenges that you'll face when deploying a real-time agent.
+
+</details>
+
+再举个手，在座的有谁用过 ChatGPT 的高级语音模式和 ChatGPT 对话？嗯，我们很多人都用过。其实 OpenAI 正是选择了 LiveKit 来为它提供支持。LiveKit 是一个开源的实时框架和基础设施，用于构建尽可能拟人化的语音 agent——能够听、看并与另一端的人对话的 agent，不仅包括语音，还有视频、数据，甚至物理 AI。但因为语音本身很有挑战性，这次演讲我们会聚焦在语音上。
+
+<details><summary>Original English</summary>
+
+Another show of hands, who here has used ChatGPT's advanced voice mode to talk with ChatGPT? Yeah, many of us have have used that, right? So OpenAI actually chose LiveKit to power that. LiveKit is the open source real time framework and infrastructure for the most human like voice agents possible, agents that can hear, see, and speak with the person on the other end, and so not just voice, but also video, data, and even physical AI. But because voice is is challenging, we're going to actually focus on voice during this talk.
+
+</details>
+
+我们要看的是语音 agent。它们基本上由三个模型组成，作为一个系统协同工作：语音转文本（STT）、LLM，以及文本转语音（TTS）。也就是三个槽位。
+
+<details><summary>Original English</summary>
+
+And so, what we're going to look at is is voice agents. They basically have three models that work together as one system. So your speech to text, your LLM, and then your speech text to speech. So three slots.
+
+</details>
+
+当然我也得承认，现在还有实时模型，实时模型是一个更新的概念。它们越来越好，但并不适合所有场景。而且光是实时模型的存在，就给我们“该选哪个模型最适合语音管道”这个问题增加了更多复杂性。
+
+<details><summary>Original English</summary>
+
+Now I do have to acknowledge that there are real time models as well, and and real time models they are a newer concept. They're getting better and better, but they're not right for every use case. And just the fact that there are real time models even adds more complexity to our problem of trying to figure out which model is best for our voice pipeline.
+
+</details>
+
+### 排行榜陷阱
+
+现在摆在你面前的选择是：数百个模型、几十家供应商。举个手，有谁是因为看到某个模型排在排行榜第一就选了它？是的，我们大多数人都干过。
+
+<details><summary>Original English</summary>
+
+So here is what you have to choose from: hundreds of models, dozens of providers, and show of hands here, who has picked a model just because they saw it at the top of a leaderboard? Yeah, most of us.
+
+</details>
+
+但这就是为什么它对实时 agent 行不通。排行榜给单个组件打分，但你发布的是一个级联系统，一条管道。假设你的来电者想预约 3 号星期二。你的语音转文本听成了 30 号星期二，从那一刻起，你的语言模型有多聪明都无济于事了。它会非常自信地预订错的日期，而且每一个错误都会顺流而下，下面的层级完全一无所知。
+
+<details><summary>Original English</summary>
+
+But here's why that doesn't work for real time agents. Leaderboards score components, but you are shipping a cascade, a pipeline. So let's say that your caller wants to book an appointment on Tuesday the third. Your speech to text hears Tuesday the thirtieth, and so from that moment on, it doesn't matter how smart your language model is. It's now confidently booking the wrong day, and every error flows downhill from there, and the layers below it have no idea.
+
+</details>
+
+那些排行榜的分数来自安静房间里的干净音频，但你的来电者是在堵车时、后座坐着小孩的情况下用免提打电话。所以那些排行榜从未见过你的真实用户，这有一个名字：排行榜陷阱。分数衡量的是模型，但重申一遍，你交付的是一场对话。
+
+<details><summary>Original English</summary>
+
+And so those leaderboard scores they came from clean audio in a quiet room, but your callers they're calling on a speakerphone, in traffic, with kids in the backseat. So those leaderboards never met your users, and there's a name for this: the leaderboard trap. So the the score measures the model, but again, you're shipping a conversation.
+
+</details>
+
+每个构建语音 agent 的人都在问：最好的语音转文本模型、LLM、TTS 是什么？但真正的问题是：我应该发布哪一套技术栈？这是两个完全不同的问题，而直到今天，只有其中一个有排行榜。我们待会儿会再多聊聊这个。
+
+<details><summary>Original English</summary>
+
+But everyone building voice agents, they're asking, you know, what is the best speech to text model, LLM, TTS? But the real question is which stack should I ship? So these are two completely different questions, and the only only one of them has a leaderboard until today. We're going to talk about that more in a bit.
+
+</details>
+
+### 测量延迟与感知延迟
+
+假设你掉进了这个陷阱，根据排行榜选了模型，现在开始测量各项指标。这是下一个问题：你可能测错了东西。
+
+<details><summary>Original English</summary>
+
+So let's say you fall into this trap, you pick your models based on the leaderboard, and now you start measuring things. This is the next problem. You're probably measuring the wrong thing.
+
+</details>
+
+你看，你的 TTS 供应商报告的是首字节时间，这在仪表盘上看起来很棒，但字节不是声音。我们测量过一些热门供应商，它们在音频开头实际上发送了数百毫秒的静音，最糟糕的情况下，在第一段音频真正到来之前，有长达四分之三秒的纯静音。所以首音频时间才是你的来电者真正听到的，这就是整场演讲的核心区分：测量延迟对比感知延迟。也就是仪表盘上显示的，对比用户耳朵听到的。仪表盘说非常快，但你的耳朵说很慢。
+
+<details><summary>Original English</summary>
+
+You see, your TTS provider reports time to first byte, and that looks great on the dashboard, but bytes are not sound. And so we've measured popular providers that are actually shipping hundreds of milliseconds of silence at the beginning of their audio, and in the worst case, up to three quarters of a second of nothing but silence before that first audio comes in. So time to first audio is actually what your caller hears, and so this is the distinction that this entire talk hangs on: this measured latency versus perceived latency. So what your dashboard says versus what your user hears. The dashboard says it's really fast, but your ears say it's slow.
+
+</details>
+
+语言模型也是一样。首 token 时间是一个文本指标，但你的 TTS 不能靠一个 token 就开始说话，它需要一整句话。所以这个数字对语音很重要，因为它需要完整的首句，但模型在这个指标上的排名完全不同。流式返回 token 最快的模型，不一定是最先说完第一句话的模型。
+
+<details><summary>Original English</summary>
+
+Same story for language models. Time to first token is a text metric, so your TTS can't start speaking though on a token, right? So it needs an entire sentence. So that that number matters for for voice because it needs the entire first sentence, but the model ranks differently on that. So a model that streams back and a model that streams tokens the fastest is not necessarily the model that finishes a sentence first.
+
+</details>
+
+好，就算你把这一切都完美地测量了，对话中还有另一个被基准测试完全忽略的部分：真正的 agent 不只是聊天，它还要做事。它得查订单、查空闲时间、订房间。调用一个工具需要时间：两秒、十秒、四十秒甚至更久，没有任何模型选择能掩盖四十秒以上的延迟。
+
+<details><summary>Original English</summary>
+
+Now, if if you let's say you do measure all of this perfectly, there's another part of the conversation that the benchmarking that gets completely ignored, and that is that a real agent doesn't just chat; it needs to do things, right? It has to look up orders, check availability, book rooms, right? And so a tool is going to take time: two seconds, ten, forty, or more seconds, and no model choice is going to be able to hide a forty or more second latency.
+
+</details>
+
+想想人类前台会怎么做。在预订系统加载的时候，他们不会僵在那里。他们会说：“稍等一下，我在查您的账户。”他们会争取时间，一边继续干活一边听你说，这就是我们要寻找的拟人化行为。
+
+<details><summary>Original English</summary>
+
+So think about what a human receptionist would do here. They they don't freeze while the the booking system loads, right? They say, "Give me a sec. I'm looking up your your account, right? " They they buy time and they listen while they keep working, and that is that human like behavior that we're looking for.
+
+</details>
+
+那为什么 agent 不能一边继续说话一边异步做事呢？其实可以，它的形式是这样的。这是你们今天唯一会看到的代码，这就是一个普通工具。只有一个地方不同，就是这一行：第一次更新会把麦克风交还给 agent，同时它在后台继续工作。这就是全部窍门：对话和工具不再共享同一个线程。
+
+<details><summary>Original English</summary>
+
+So why can't an agent just keep talking and do things asynchronously? Well, it can, and here's the shape of that. And this is the only code that you're going to see, but this is a normal tool. There's just one thing different, and that is this line right here: the first update hands the mic back to the agent while it keeps working in the background, and that's the whole trick: the conversation and the tool stop sharing a thread.
+
+</details>
+
+别光听我说，你们自己听听看。
+
+<details><summary>Original English</summary>
+
+And so don't take my word for it. Listen for yourselves.
+
+</details>
+
+感谢致电 LiveKit 酒店。请问有什么可以帮您？
+
+<details><summary>Original English</summary>
+
+Thanks for calling the LiveKit Hotel. How can I help you?
+
+</details>
+
+我可以订个房间吗？
+
+<details><summary>Original English</summary>
+
+Can I book a room?
+
+</details>
+
+当然。请问您打算哪天入住？
+
+<details><summary>Original English</summary>
+
+Of course. What dates are you looking at?
+
+</details>
+
+10 月 10 号到 12 号。
+
+<details><summary>Original English</summary>
+
+October the 10th through 12th.
+
+</details>
+
+10 月 10 号到 12 号，请问几位客人？
+
+<details><summary>Original English</summary>
+
+October 10th to 12th, and for how many guests?
+
+</details>
+
+两位。
+
+<details><summary>Original English</summary>
+
+Two.
+
+</details>
+
+我有双床大床房、特大床房、双大床房和套房。请问您偏好城景还是海景？
+
+<details><summary>Original English</summary>
+
+I have queen with two beds, king, double queen, a suite. Would you prefer a city or ocean view?
+
+</details>
+
+海景。
+
+<details><summary>Original English</summary>
+
+Ocean.
+
+</details>
+
+请问预订在谁的名下？
+
+<details><summary>Original English</summary>
+
+Who should I put the booking under?
+
+</details>
+
+Jesse Hall.
+
+已为您安排好 10 月 10 号到 12 号的海景特大床房，总计 582.40 美元，使用尾号 1111 的银行卡支付。需要我现在确认吗？
+
+<details><summary>Original English</summary>
+
+You're all set for October 10th to 12th in a king room with an ocean view for five hundred eighty two dollars and forty cents on the card ending in one one one one. Shall I go ahead?
+
+</details>
+
+其实，我需要把日期改到 12 月 20 号到 24 号。
+
+<details><summary>Original English</summary>
+
+Actually, you know what? I need to change the date to December the 20th through the 24th.
+
+</details>
+
+12 月 20 号到 24 号。这样 12 月 20 号到 24 号的总金额为 1164.80 美元。需要我现在确认吗？
+
+<details><summary>Original English</summary>
+
+December 20th to 24th. That brings the total to one thousand one hundred sixty four dollars and eighty cents for December 20th to 24th. Shall I go ahead?
+
+</details>
+
+是的。
+
+<details><summary>Original English</summary>
+
+Yes.
+
+</details>
+
+已经为您订好了。
+
+<details><summary>Original English</summary>
+
+You're all set.
+
+</details>
+
+好的，因为时间关系我们不得不加速了一部分，但这个 agent 一直保持着对话流畅进行，没有尴尬的停顿。来电者甚至打断了它，它还是继续聊。来电者中途改变了主意，agent 也顺着他调整了。这就是我们追求的拟人化行为。
+
+<details><summary>Original English</summary>
+
+Okay, so we had to speed up some of the parts there because of time, but the the the agent kept the conversation going. There were no awkward pauses. The caller even interrupted it, and it kept going. And the caller also changed his mind in the middle of things, and the agent just rolled with it, right? This is the human like behavior that we're looking for.
+
+</details>
+
+所以这再一次说明，不是某一个模型做得好，而是整个系统做得好。这是基础设施、框架和模型全部协同工作的结果，而这正是任何单个组件或模型基准测试都看不到的。
+
+<details><summary>Original English</summary>
+
+So this is again not one model being good. This is an entire system being good. This is the infrastructure, the framework, and the models all working together, and that's exactly what no component or model benchmark can see.
+
+</details>
+
+还有一个维度是排行榜完全错过的，那就是知道什么时候该说话，什么时候不该说。人类在短短几百毫秒内就能协商好话轮转换，主要靠语气，而一个等待完整转录文本返回的管道，就已经太晚了。
+
+<details><summary>Original English</summary>
+
+Now there's one more axis to this that the leaderboards miss entirely, and this is knowing when to speak and when not to speak. So humans negotiate turn taking in a matter of just a a couple of hundred milliseconds, mostly from tone, and a pipeline that waits for the entire transcript to come back. It's already late, right?
+
+</details>
+
+所以我们构建了一个直接基于音频本身的话轮检测器。它听的是语音音频的节奏、音高、语调，而且我们公布了相关数据。在相同的延迟预算下，最好的替代方案有 9.9% 的概率会打断用户。我们的是 4.5%，而且评估框架是开源的。你不必相信我，你可以拿自己的数据跑一遍看看结果。
+
+<details><summary>Original English</summary>
+
+So we built a turn detector that is based on audio itself. So it listens to the rhyme, the pitch, the intonation of the speech of the audio, and then we published the numbers on this. So at the same latency budget, the best alternative cuts users off nine point nine percent of the time. Ours is four point five percent, and the eval harness is open source. You don't have to trust me. You can run your own data through this and see what you get.
+
+</details>
+
+我们再往深挖一层：来电者的最后一个音节和 agent 的第一段可听声音之间的间隔。话轮结束检测在转录文本到达之前就由音频触发了。语言模型已经在基于临时转录文本运行，如果最终词句匹配，你就省下了半秒钟，然后 TTS 在第一句完整句子出来时就开始发声，而不是等最后一个 token。第一段可听声音响起的那一刻，人类就不再等待了，你选择的每一个模型都会体现在这个窗口里，而这个窗口的大小是固定的。
+
+<details><summary>Original English</summary>
+
+So let's go one level deeper for a minute: the gap between your caller's last syllable and your agent's first audible bite. So end of turn detection fires from audio before the transcript lands. The language model is already running on a provisional transcript, and if the final words match, then you just saved a half a second, and then the TTS starts on the first complete sentence, not the last token. And so the the the first audible bite is when the human stops waiting, and so every model that you choose, it shows up here in this window, and this window has a fixed size.
+
+</details>
+
+如果你能把端到端控制在 1.5 秒以内，对话还能维持，但已经处于边缘了。如果你能接近 600 毫秒，就开始感觉非常像真人了。所以问题从来不是“我能有多快”，而是“在这个窗口里，我能塞进的最拟人化的 agent 是什么”。回到那句话：延迟是预算，拟人化才是目标。
+
+<details><summary>Original English</summary>
+
+If you can stay within a second and a half end to end, the conversation still holds, but you're you're right on the edge. If you can get closer to six hundred milliseconds, then it starts to feel really human, and so the question is never how fast can I go, but what is the most human like agent that I can fit inside this window? So back to latency as a budget, but human like is the goal.
+
+</details>
+
+### 端到端语音基准测试
+
+把这些全部加起来，我们一开始问的问题——“我该选哪些模型？”——其实从来都是无法回答的，所以我们自己构建了那个我们希望存在的东西。
+
+<details><summary>Original English</summary>
+
+So if we add all of this up, the question that we asked at the beginning: what models should I pick? That was never actually answerable, and so we built the thing that we wish existed.
+
+</details>
+
+我们是这样构建这个基准测试的：我们拿一个完整可运行的 agent，第一个就是你们刚才听到的酒店前台，它能处理真实预订，有真实的后端，而且也是开源的，你们可以查看仓库。然后我们用数百个模拟来电者去测试它。模拟器会打断、会含糊不清、会改变主意，就像真实来电者一样，而且我们不靠感觉打分，而是像衡量人类一样，根据定义好的结果来打分。
+
+<details><summary>Original English</summary>
+
+Here's how we built the benchmark. We take a complete working agent. The first one is that hotel receptionist that you just heard, and it it it takes real bookings. It has a real backend, and it's also open source. You can look at the repo, and we run hundreds of simulated callers against it. The sim the simulator interrupts, it mumbles, it changes its mind, just like a real caller would, and then we don't score it on vibes, but we score outcomes defined the way that we would define them for a human.
+
+</details>
+
+正确的预订有没有写入数据库？来电者有没有被打断？姓名和日期对不对？有没有编造工具调用，或者泄露个人数据？我们把所有这些指标都与人类等效行为进行对照测量。
+
+<details><summary>Original English</summary>
+
+And so, did the right reservation land in the database? Did a caller get cut off? Are the names and dates correct? Are there were there any invented tool calls or any leaked personal data? Right. So we measure all of those things against human equivalent behaviors.
+
+</details>
+
+这就是标准，而且光看完成率是不够的，因为完成率是可以被刷分的。模型可以靠猜来蒙混过关。所以我们会惩罚那些完成率分数看不到的行为，比如它问了不该问的问题，或者明明两步就能做完的事却花了十步。
+
+<details><summary>Original English</summary>
+
+That's the bar, and then completion alone isn't enough because completion can actually be gameable, right? So a model can kind of guess its way to complete, right? And so we penalize what a completion of completion score can't see, like if it asks questions that didn't need to be asked, or if it takes ten steps to do something that should have only taken two steps.
+
+</details>
+
+然后我们替换技术栈：同一个 agent，同样的场景，但换不同的模型。每个模型看到的输入完全一模一样，逐字节一致，但这是针对我们的示例 agent 建立的基准测试。有多少个 agent，就有多少个基准测试，所以这个基准测试其实是你自己的。你可以运行完全相同的流程，把你自己的 agent 跑一遍这个基准测试，拿到你的分数。
+
+<details><summary>Original English</summary>
+
+And then we swap the stack out: the same agent, the same scenarios, but different models. And every model sees the exact identical input, bite for bite, but this creates benchmarks against our agent example. There are as many benchmarks as there are agents, so the benchmark is actually yours. You can run this exact thing, run your agent through this exact benchmark, and get your scores.
+
+</details>
+
+这就是你发现意外问题的方式。整个东西都是开源的：方法论、评估集、agent 本身。你可以把它指向你的 agent，然后告诉我们它在你那里表现如何。
+
+<details><summary>Original English</summary>
+
+And so this is how you catch surprises. The whole thing is open source: the methodology, the eval sets, the agent itself. You can point the same thing at your agent and let us know how it performs for you.
+
+</details>
+
+关于 LiveKit 有一件很重要的事：我们不做 STT、LLM 或 TTS 模型。每家供应商都可以接入我们的技术栈，所以我们在这场比赛里没有私心。我们只是大量观察它们全部运行的情况，所以我们可以自信地选出赢家。
+
+<details><summary>Original English</summary>
+
+Now, here's an important fact about LiveKit: is that we don't make STT LLM or TTS models. Every provider plugs into our stack, and so we don't have a horse in this race. We just watch all of them run a lot, and so we can confidently pick the winners.
+
+</details>
+
+你们现在看到的是 LiveKit 推理上 Gemini 431B 模型的抢先看，但这不只是开箱即用的 Gemini 431B。它是专门为生产环境语音 agent 调优的，针对长提示词、多工具调用和紧张的延迟预算。它的语音评估通过率达到了 88%，并且能在大约 380 毫秒内开始说话，比排名第二的模型快了两倍多，是目前最快的、高质量的语音 LLM。它明天就会在 LiveKit 推理上正式发布。
+
+<details><summary>Original English</summary>
+
+And so what you're looking at right here is a sneak peek of of the Gemini 431B model on LiveKit inference, but this isn't just an off the shelf Gemini 431B. It's tuned specifically for production voice agents with long prompts, many tools, and tight latency budgets. It passes voice evals at eighty eight percent, and it starts speaking in about three hundred and eighty milliseconds, so that's over two times faster than the next model, making this the act the fastest high quality voice LLM available today. And so this is actually going to going to launch tomorrow on LiveKit inference.
+
+</details>
+
+### 总结与行动清单
+
+再说一遍，我们的目标是在严守延迟预算的同时，打造尽可能拟人化的 agent。如果你们只记住这场演讲的一件事，那就记住这句：语音 agent 不是一个套了喇叭的聊天机器人。它是拟人化的基础设施，是一个像人一样感知和回应的实时系统。一旦你用这种方式看待它，每一个决定都会变得更清晰：预算、指标、模型，以及你测试所依据的标准。
+
+<details><summary>Original English</summary>
+
+So again, our goal is to have the most human like agents possible while sticking to that latency budget. So if you remember one thing from this talk, make it this one: a voice agent isn't a chatbot with a speaker stacked onto it. It's human like infrastructure, a real time system that senses and responds the way that a human a person would. The moment that you treat it that way, every decision is going to get clearer: the budget, the metrics, the models, and the bar that you test against.
+
+</details>
+
+这是行动清单，大家可以拍照。先设定你的延迟预算。测量感知延迟。把剩下的预算花在模型质量上，而不是无关紧要的速度上。任何超过一秒的操作都应该异步执行，这样对话才不会中断。测试对话本身，而不是单个组件，然后在生产环境中持续测试。
+
+<details><summary>Original English</summary>
+
+So here's the checklist. You can take a photo of this. Set your latency budget first. Measure perceived latency. Spend whatever budget is left on model quality, not on speed that doesn't matter, and then anything over a second it should go asynchronously so that the conversation never stops, and then just test the conversation, not the components, and then keep testing in production.
+
+</details>
+
+这是基准测试的入口，扫二维码就可以查看。
+
+<details><summary>Original English</summary>
+
+So here's the benchmark. Scan the QR code. You can check out the benchmark.
+
+</details>
+
+你可以用它来测试你自己的 agent。记住，在不久的将来，你一定会给某个语音 agent 打电话，你打断了它，但它没有崩溃，而是像人类在那种场景下一样应对。去把它造出来吧。谢谢大家。
+
+<details><summary>Original English</summary>
+
+You can run this against your own agents, and at remember at some point in the near future, you are going to call a voice agent and you're going to talk over it, and it's not going to fall apart. It's going to act like a human would in that scenario. So go build that. Thank you.
 
 </details>
