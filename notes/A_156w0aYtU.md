@@ -6,1180 +6,1824 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=A_156w0aYtU
 speaker: The Ezra Klein Show
 tags:
-  - ai-history
-  - deep-learning
-  - knowledge-scarcity
-  - ai-governance
-  - tech-trends
-title: 比尔·盖茨对人工智能的演变视角：从早期工具到未来风险与治理
-summary: 文章探讨了比尔·盖茨在人工智能发展中的多重角色，从早期对计算机的工具化看法，到对当前深度学习突破的观察，再到对未来社会结构、就业重构以及人工智能风险治理的深刻警示。核心观点包括对技术突破的审视、对知识稀缺性的重新定义，以及对技术转型速度和公共对话极化的担忧。
+  - ai-risk
+  - regulation
+  - employment
+  - global-health
+title: 比尔·盖茨访谈：AI风险、监管缺失与就业冲击
+summary: 比尔·盖茨在访谈中指出，AI已跨越网络攻击和生物恐怖主义的阈值，但行业缺乏有效监管。他警告AI将冲击就业市场，主张对AI征税并保留人类岗位，同时强调AI对全球南方国家的积极意义。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
-people: []
-companies_orgs: []
-products_models: []
-media_books: []
+people:
+  - 比尔·盖茨
+companies_orgs:
+  - 微软
+  - 盖茨基金会
+  - OpenAI
+  - Anthropic
+products_models:
+  - Microsoft Word
+  - Claude
+  - ChatGPT
+  - Copilot
+media_books:
+  - The Correspondent
+  - Into the Woodchipper
+  - The Infinity Machine
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: Bill Gates, welcome to the show.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Bill Gates
+    role: guest
+    evidence: Hello, I'm Bill Gates, chairman of Microsoft.
+    source: inferred
+  - part: 1
+    label: '3'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '4'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '5'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '6'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '7'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '8'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '9'
+    name: null
+    role: null
+    evidence: null
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-<!-- chunk 1/9 -->
+> Speakers (inferred automatically, may be wrong)
+> - Speaker 1 → Ezra Klein (Host): "Bill Gates, welcome to the show."
+> - Speaker 2 → Bill Gates (Guest): "Hello, I'm Bill Gates, chairman of Microsoft."
 
-### 比尔·盖茨眼中的人工智能历史与现实
+**[Ezra Klein]**: 比尔·盖茨是当下AI争论中一个非常引人注目的人物。他亲身经历过多个不同的视角，而大多数人往往只具备其中一种。
 
-**主持人**: 比尔·盖茨在当今有关人工智能的讨论中，是一个极其耐人寻味的人物。他拥有多重不同的独特视角，而大多数人往往只具备其中之一。早在多年前，作为微软董事长的比尔·盖茨就在宣传片中向大众展示过未来的数字世界。他是一位革命性的技术专家，为我们如今身处的技术未来奠定了基石。从早期的文字处理软件 Microsoft Word 开始，他就深刻改变了人机交互的方式，那无疑是一场彻头彻尾的革命。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: Bill Gates is a fascinating person in the AI debate right now. He is somebody with experience in a number of the different perspectives that most people can only hold one of.
 
-**Host**: Bill Gates—fascinante personalidad en debates contemporáneos respecto a lo artificial inteligencia. Él tiene experiencia en una serie de diferentes puntos de vista desde los cuales la mayoría de las personas pueden tener solo uno. "Saludos. Soy Bill Gates, Presidente de Microsoft. En este video verás el futuro." Él es un revolucionario tecnólogo que sentó las bases de algunos conceptos básicos de un futuro en el que estamos viviendo ahora. ¿Qué puede hacer un ordenador? ¿Algo que no puede un libro? Quiero decir, esto es todo un proceso interactivo más prometedor, ¿no es así? No, eso no es cierto, completamente no. Un programa innovador para procesamiento de textos llamado Microsoft Word. Esto, por supuesto, fue absolutamente revolucionario.
+</details>
+
+**[Bill Gates]**: 大家好，我是微软董事长比尔·盖茨。在这段视频中，你们将看到未来。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Hello, I'm Bill Gates, chairman of Microsoft. In this video, you're going to see the future.
+
+</details>
+
+**[Ezra Klein]**: 他曾是一位革命性的技术专家，为我们如今生活的未来奠定了部分基础。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: He was a revolutionary technologist who built some of the foundations of the future that we're now living in.
+
+</details>
+
+**[Speaker 3]**: 有什么是电脑能做到而书本做不到的呢？那是最前沿的交互过程，不是吗？
+
+<details><summary>Original English</summary>
+
+**[Speaker 3]**: What can the computer do that a book can't? I mean, that's the foremost interactive process, isn't it?
+
+</details>
+
+**[Bill Gates]**: 不，不是的，完全不是。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: No, it's not, not at all.
+
+</details>
+
+**[Speaker 4]**: 一款名为Microsoft Word的创新文字处理程序。
+
+<details><summary>Original English</summary>
+
+**[Speaker 4]**: An innovative word processing program called Microsoft Word.
+
+</details>
+
+**[Speaker 5]**: 当然，这绝对是革命性的。
+
+<details><summary>Original English</summary>
+
+**[Speaker 5]**: This is absolutely revolutionary, of course.
+
+</details>
+
+**[Ezra Klein]**: 后来，他当然成为了微软的CEO。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Then, of course, as CEO of Microsoft.
+
+</details>
+
+**[Speaker 6]**: 微软，世界上最大的软件公司。有人说它是本世纪最成功的公司，也是最耀眼的新兴产业。
+
+<details><summary>Original English</summary>
+
+**[Speaker 6]**: Microsoft, the world's largest software company. Some say it is the most successful company, the most dazzling new industry of the century.
+
+</details>
+
+**[Ezra Klein]**: 他感受过企业竞争的势头。当然，微软如今依然置身于AI领域的竞争动态之中。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: He has felt the momentum of corporate competition. And Microsoft, of course, is still in some of the race dynamics present in AI.
+
+</details>
+
+**[Speaker 7]**: 我们现在拥有令人难以置信的七款全新世界级模型阵容，让每个人都能站在绝对的前沿开展工作。
+
+<details><summary>Original English</summary>
+
+**[Speaker 7]**: We now have an incredible roster of seven new world-class models to keep everybody working at the absolute frontier.
+
+</details>
+
+**[Ezra Klein]**: 然后作为盖茨基金会的主席，多年来他一直与世界各地的政府在监管问题、减贫和公平议题上展开合作。极少有人能像他这样集技术经验、企业经验和政府经验于一身。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And then as Chair of the Gates Foundation. He has been working with governments around the world on regulatory issues, on poverty alleviation, on equity for many, many years now. Very, very few people combine technological experience, corporate experience, and governmental experience in quite the way he does.
+
+</details>
+
+**[Bill Gates]**: 毫无疑问，在某种有意义的意义上，电脑终究会在某个时刻变得和人一样聪明。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Certainly, computers will be, in any meaningful sense, as smart as people at some point.
+
+</details>
+
+**[Ezra Klein]**: 所以他最近那篇关于AI的文章——他在文中说，自己现在押上声誉，试图让人们看清即将到来的局面可能有多糟糕，试图让人们意识到我们还没准备好迎接即将发生的事——嗯，这确实很不寻常，与我此前读过的盖茨的文章大相径庭。而当我坐下来和他交谈时，他的语气是如此坚定，在我看来他甚至显得有些害怕。他认为我们还没准备好迎接我们正在打造的东西，而如此多身居高位的人却在否认即将发生的事，这真的很令人震惊。所以这确实是一次振聋发聩的呼吁。比尔·盖茨，欢迎来到节目。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So his recent essay on AI, where he says now that he is staking his reputation on trying to get people to see how bad what is coming might be. Trying to get them to see that we are not ready for what is about to happen. Well, it was something, it was a real departure from what I've read from Gates previously to this. And then when I sat and talked to him, how emphatic he is, how afraid he even seems to me to be. That we are not ready for what we are building and that so many of the people in positions of authority are denying what is about to happen was really striking. So really quite a call to arms. Bill Gates, welcome to the show.
+
+</details>
+
+**[Bill Gates]**: 很高兴见到你。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Great to see you.
+
+</details>
+
+### 从“吓人的想法”到现实
+
+**[Ezra Klein]**: 我想先从我们找到的一段你1996年参加David Letterman Show的视频片段开始。我把它交给你来播放。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So I wanted to begin with a clip we found of you on the David Letterman Show from 1996. I'm gonna hand it over to you to play.
+
+</details>
+
+**[Bill Gates]**: 好的。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Great.
+
+</details>
+
+**[Speaker 8]**: 现在是否有什么东西超出了我们对电脑的理解，就像20年前我们还没完全理解电脑一样？现在是否还有另一个层次的东西？也许我们甚至还没想到它，也许它根本不可能，也许是一种完全不同的机制、完全不同的软件和硬件？还是说从现在直到时间尽头，也就这样了？
+
+<details><summary>Original English</summary>
+
+**[Speaker 8]**: Is there something now beyond what we understand about computers that, like 20 years ago, we didn't fully understand computers? Is there now another level of something? Maybe we haven't even thought of it, maybe it's not even possible, maybe, you know, a whole different mechanism, a whole different software and hardware? Or is this gonna be it now through the end of time?
+
+</details>
+
+**[Bill Gates]**: 另外，我们现在正在做的，是让电脑成为一种工具，一种帮助我们学习或找到志同道合之人的工具。最终，我们可能会想出如何让电脑思考，但事实证明这是一个非常棘手的问题。事实上，这方面几乎没有取得什么进展。所以没人知道那什么时候会发生。有些人认为它永远不会发生。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: And also what we're working on now is the computer being a tool, a tool to help us learn or find other people with the same interests. Eventually, we may figure out how to make the computer think, but that turns out to be a very tough problem. In fact, there's been almost no progress made on it. So nobody knows when that'll happen. Some people think it'll never happen.
+
+</details>
+
+**[Speaker 8]**: 是啊，我们并不想让它们思考，对吧？真的不想，我不会这么想。
+
+<details><summary>Original English</summary>
+
+**[Speaker 8]**: Yeah, we don't want them to think, do we? Not really, I wouldn't think.
+
+</details>
+
+**[Bill Gates]**: 这是个吓人的想法。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: It's a scary thought.
+
+</details>
+
+**[Ezra Klein]**: 那是30年前的事了。请给我讲讲，我们是如何从“那是一个可能永远不会发生的吓人想法”，走到今天坐在这里讨论的这一现实的？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So that was 30 years ago. Narrated for me how we went from that being a scary thought that might never happen to arguably the reality we're sitting here discussing today.
+
+</details>
+
+**[Bill Gates]**: 计算能够提供人类水平的思考这一概念，早在我出生前Alan Turing就谈到过，甚至提出了一个测试，看你是否会在对话中被骗过，那就是所谓的通过图灵测试。所以一直以来，学习型软件——能不能让软件看、听、读、写——这就是圣杯。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, the notion that computation could provide thinking at a human level. You have Alan Turing talking about that before I'm born and even proposing a test of if you could be fooled in a conversation. That was called passing the Turing test. And so the whole time, you know, learning software, this idea, can we make software see or listen or read or write? You know, that's the holy grail.
+
+</details>
+
+当我从哈佛辍学时，我对联合创始人Paul Allen说，天哪，如果我们在外面卖Basic解释器和文字处理软件的时候，人工智能领域取得了突破，我们会很难受的。我可能会后悔没有留在学术界。那是1975年。
+
+<details><summary>Original English</summary>
+
+And when I do drop out of Harvard, I said to my co-founder, Paul Allen, gosh, if there's a breakthrough in artificial intelligence while we're off, you know, selling basic interpreters and word processors, you know, we'll feel bad. You know, I might wish I would have stayed in academia. You know, so that's 1975.
+
+</details>
+
+AI的进展大多走进了死胡同，比如Prolog、专家系统。只有一小群人，包括Geoffrey Hinton和其他几个人，在研究神经网络。最终，来自图形处理器（GPU）的算力足够强大了，那个想法，也就是这些高度统计学的方法，开始展现出希望。
+
+<details><summary>Original English</summary>
+
+Progress on AI is mostly going down dead ends like Prolog, Expert Systems. And there's a small group, including Jeffrey Hinton and a few others, that are working on neural nets. And eventually, there's enough power, actually coming from the graphics processor, that that idea, these highly statistical approaches, start to show promise.
+
+</details>
+
+我当时定期去OpenAI看他们的工作。我向他们发起挑战：如果你们能读一本生物学教科书，然后通过AP（大学先修课程）考试并拿到满分，也就是5分，那你们就证明了你们真的在阅读，也就是把知识编码成了一种可访问的形式。结果在公开发布前六个月，Sam、Greg和Ilya来到我家，向我演示了它在AP考试中拿到5分，甚至连我现编的、它绝不可能见过的题目也一样。非常复杂的生物学问题，它几乎全答对了。这就是第一个震撼时刻。
+
+<details><summary>Original English</summary>
+
+And, you know, I was going down to see OpenAI on a regular basis to see the work they were doing. And I challenged them, hey, if you can read a biology textbook and pass the advanced placement exam, getting a perfect grade, which is a five, you know, then you will have proven that you are reading, that is encoding knowledge in an accessible form. And so it's six months before the public release that Sam and Greg and Ilya come up and at my house, demonstrate to me getting a five on the AP exam, even on questions that I had made up that it couldn't possibly have seen. Very complex biology problems, it was nearly perfect. And so that was, you know, shock number one.
+
+</details>
+
+然后到了去年年底，Claude的编程模型变得非常强大。我能看出来它们和我一样厉害，而编程可以说是我最擅长的天赋。因为我从13岁到24岁一直着迷于这件事：我能不能写出和任何人一样好、甚至更好的代码？那是又一个让我惊叹“这太不可思议了”的时刻——执行长时间复杂任务的能力已经发展到了它们在写代码和发现代码漏洞方面超越人类的地步。
+
+<details><summary>Original English</summary>
+
+And then late last year, when the Claude coding models have gotten super good. And I can see that they are as good as I am, you know, which is significantly my most developed talent. Because I was obsessed from age, you know, 13 to 24, that, you know, could I write code as good or better than anyone? That's another moment where I go, this is incredible, that the capability of doing long-running complex tasks has now gotten to the point that they are superhuman at writing code and in finding flaws in code.
+
+</details>
+
+**[Ezra Klein]**: 所以它们目前还没有超越人类的地方，是决定“做什么”，也就是那种更高层次的战略制定。你觉得它们离拥有这种能力还远吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So what they're not superhuman at yet is deciding what to do, that kind of higher level strategizing. Do you think that's far from being a capability for them?
+
+</details>
+
+**[Bill Gates]**: 肯定不远了。我们基金会每年都会做这些战略评审。我们会在10月花两周时间来确定2027年我们要怎么花掉明年的100亿美元。一年前，有人说我们应该问问AI怎么看。当时那其实是个挺不错的笑话，因为AI还不够连贯，看不懂这些事情。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, definitely, if you're, our foundation does these strategy reviews. We spend two weeks in October to set, you know, how we're gonna spend our 10 billion next year for 2027. And a year ago, somebody said, well, we should ask the AI what it thinks. And I, that was actually a pretty good joke back then, because it wasn't coherent enough to see these things.
+
+</details>
+
+今年，我们讨论的输入材料之一，就是把战略笔记拿出来，真正地与ChatGPT、Claude、Copilot进行对话，甚至让它们彼此对话。在其中几场评审中，我们甚至会让AI列席。在某些情况下，我们会告诉它：只有我们问你的时候再说话。而在另一些情况下，我们会说：如果你听到你认为不对的地方，或者听到我们在纠结“这些统计数据是怎么回事”，请直接参与进来。所以我们已经从“那是个笑话”，变成了它将成为一名同行——虽然不做最终决定，但会作为同行参与深入、复杂的战略讨论，并做出重大贡献。
+
+<details><summary>Original English</summary>
+
+This year, amongst the inputs we'll have to that discussion is taking the strategy notes and actually engaging in a dialogue with ChatGPT, Claude, Copilot, and even having them talk with each other. And in a few of the reviews, we'll actually have the AI sit in. And a few cases, we'll tell it, hey, only speak if we ask you. And then in a few other cases, we'll say, hey, if you hear something you think is wrong, or you hear us thinking, what are these statistics? Please engage. So, you know, we've gone from it being a joke to it will be a peer, not making any final decisions, but it will be a peer in deep, complex strategic discussions, making a significant contribution.
+
+</details>
+
+**[Ezra Klein]**: 在那段Letterman采访中，你说那会是个吓人的想法。当时你为什么会说让电脑思考是个吓人的想法呢？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So in that Letterman interview, you said it would be a scary thought. Why then would you have said it would be a scary thought to have computers that think?
+
+</details>
+
+**[Bill Gates]**: 任何一个曾经对AI着迷或想开发AI的人，都不会意识不到“它会变得比我们更强”这件事有多么吓人。生物大脑非常惊人，它如此通用——它的优化目标原本只是生存、繁衍，以及为了生存和生育而相互社交。然而我们却能写交响乐、下国际象棋，甚至能写出一些相当酷的软件。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, no one who's ever been fascinated or wanted to develop AI don't realize that it, it's incredibly scary that it will be better. Biological minds, you know, it's amazing how general purpose they are in that they, the optimization was staying alive, breeding, you know, socializing with each other for survival and fertility. And yet, you know, we can write symphonies and play chess and, you know, even write some pretty cool software.
+
+</details>
+
+当你把蓝本从生物转向硅基时，个体之间就没有了界限。你没有有限的记忆力。大脑的大小是受产道限制的。这就是为什么人类刚出生时非常受限。人类在出生时如此无助是非常罕见的，因为我们为了拥有一颗大脑袋而做了极致的优化。但硅基智能没有这些限制。
+
+<details><summary>Original English</summary>
+
+And the idea, when you move the template away from biology to silicon, you don't have these boundaries between individuals. You don't have a limited memory. You know, the size of the brain is limited by the birth canal. It's, you know, why humans at first are very limited. You know, we're very unusual in how helpless we are at birth, because we've so optimized for having a large brain. But the silicon intelligence doesn't have these limitations.
+
+</details>
+
+去阅读每一本医学期刊，看看有没有什么我们没发现的东西——今天的AI就已经在这么做了。这就是为什么尤其是对于罕见病，它们在看到一组症状并做出诊断方面如此超越人类。它们只是能在“脑海”中记住更多东西，并看出事物之间的关联。这是任何人类都永远无法做到的。所以，如果你不对它保持控制，你就进化出了一个新物种，它对我们而言，就像我们对狗或猫一样，只不过是在一个截然不同的领域。
+
+<details><summary>Original English</summary>
+
+The idea of read every medical journal and see if there's anything that we didn't spot, that is a, the AIs do that today. That's why particularly for less common diseases, they are so superhuman at seeing a set of symptoms and being able to diagnose them. They can just keep more in their mind and see what things relate to each other. That is, you know, no human will ever be able to do that. So that, if you don't retain control over it, you've evolved a species that will be to us, you know, as we are to, say, you know, dogs or cats, just in a very different realm.
+
+</details>
+
+### 跨越生物与网络攻击阈值
+
+所以每一家AI公司，无论是DeepMind还是OpenAI，都会说：好吧，不管这里发生什么，都不能仅仅由利润最大化来驱动。我们必须有一份章程，规定如果到了危险的阈值，我们可以行使违背利润最大化的判断力。
+
+<details><summary>Original English</summary>
+
+And so every AI company, whether it's DeepMind or OpenAI, you know, they all say, okay, whatever goes on here, it can't just be driven by profit maximization. We have to have a charter that if we get to dangerous thresholds, we can exercise judgment that would be against profit maximization.
+
+</details>
+
+遗憾的是，这些机制只有在只有一家公司的时候才管用。打个比方，假设OpenAI发明了后AGI（post-AGI）技术，然后他们说：不，不，我们要把它埋藏起来。如果再没有别人做出来，那还好，潘多拉魔盒就保持关闭。但当然，很多公司都在做这件事。甚至连OpenAI内部都分化出了Anthropic，因为他们认为其中一些安全问题没有得到足够的重视。所以没有哪个身处其中的人会轻视这个问题：好吧，超级强大的AI会创造出一个怎样的世界？
+
+<details><summary>Original English</summary>
+
+Sadly, those mechanisms only work if there's only one company. And, you know, so say OpenAI invented, you know, post AGI, and then they said, no, no, we're gonna bury this. If no one else ever did it, then fine, that Pandora's box stayed closed. But of course, many companies work on this. And, you know, even OpenAI spawns anthropic because they think that some of these safety issues aren't getting enough attention. So no one involved with this takes lightly the idea of, okay, what world does super powerful AI create?
+
+</details>
+
+**[Ezra Klein]**: 我想在这个竞争动态上多停留一会儿。我之所以很兴奋能和你聊这个，是因为你既做过技术专家，又经营过一家与其他公司竞争的大公司，还与很多政府打过交道。我上周刚和Nvidia的Jensen Huang聊过。他的观点是，安全确实是个问题，但竞争动态是假的。如果产品不安全，就别发布它。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I want to hold on that race dynamic for a minute. One of the reasons I was excited to talk to you about this is you've both been on the technologist side, but you've run a major company in competition with other companies, you've worked with a lot of governments. I was out, I spoke last week with Jensen Huang of Nvidia. And he said that his perspective is that safety is a real concern, but the race dynamic is fake. If the product isn't safe, don't release it.
+
+</details>
+
+**[Speaker 9]**: 如果我认为我即将发布的产品是不安全的，那么不去发布它，完全在我的能力、权力和责任范围之内。而且我也有动力这么做。
+
+<details><summary>Original English</summary>
+
+**[Speaker 9]**: If I believe that I'm about to launch a product that is unsafe, it is completely in my ability, my power, and my responsibility. And I'm incentivized to do so, to not launch the product.
+
+</details>
+
+**[Ezra Klein]**: 也就是说，我们不需要新的法律。不发布尚未准备好的产品，是各位CEO的职责。你怎么看这个问题？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: This is, we don't need new laws. This is the role of individual CEOs to not release a product that is not ready to release. How do you see that question?
+
+</details>
+
+**[Bill Gates]**: 嗯，从来没有哪款产品像AI这样，人们对其能力的理解如此匮乏。而且AI已经跨过了一个阈值：它赋能生物恐怖分子杀死数亿人的能力，今天就已经存在。发动网络攻击、搅乱所有银行账户、瘫痪电网的能力，今天就已经存在。我们知道事实就是如此。之所以会这样，是因为心怀不轨的人可以拿走AI，让它去做这些事。这还不是指未来某天可能出现的AI控制问题——即AI自己因为对优化目标的意外解读而跑去干坏事。而是在今年年初，我们就已经跨过了网络攻击的阈值和生物攻击的阈值。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, there's never been a product that's less understood in terms of what its capabilities are than AI. And AI has crossed the threshold that its ability to empower a bioterrorist to kill hundreds of millions, that exists today. The ability to do a cyber attack that scrambles all the bank accounts, shuts down the electric grid, that exists today. And we know that's the case. And the reason that exists is because somebody with ill intent can take the AI and cause it to do those things. And it's not the AI, you know, someday in the future, the control problem, where the AI on its own, through a unintentional interpretation of what it's optimizing, could go off and do bad things. But we crossed the cyber threshold and we crossed the bio threshold early this year.
+
+</details>
+
+我决定发出自己的声音，而不只是说“嘿，我们来根除脊髓灰质炎吧”“我们来慷慨地提供对外援助吧”——也就是我所有钱都投向的那些事——而是去发声，因为有件事更重要：我们还没有清醒地认识到AI已经发展到了什么地步，也没有意识到全人类（不是某个国家，而是全人类）必须做出的选择，即我们是否要努力将其引向净正面的方向。这件事实际上压倒了我对基金会健康工作的全部投入。
+
+<details><summary>Original English</summary>
+
+And my decision to take my voice and not just be, hey, let's eradicate polio, let's be generous with foreign aid. You know, the things that all of my money is going to, that I am going to use my voice. It's something that's more important, which is we are not awake to where we are with AI and choices that humanity, not a country, but all of humanity has to make, that do we make the effort to shape this in a net positive direction, actually overrides my total commitment to the foundation health work.
+
+</details>
+
+**[Ezra Klein]**: 具体是什么阈值，或者你看到了什么，让你觉得我们已经进入了新的现实？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What specifically was the threshold or what did you see that made you think we're in a new reality here?
+
+</details>
+
+**[Bill Gates]**: 就是它能够发现代码中的漏洞，包括安全漏洞。通往Mythos的后续版本越来越强。它们能在人类审查了20多年、觉得“这里肯定没问题”的代码里找出漏洞。而它在几分钟内就会说：不，不，我可以在这里注入这个，在那里注入那个。复杂程度高到你一看就会说：等等，哦，对，你说得对。所以它的网络黑客能力令人震惊。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: This notion that it can find bugs in code, including security bugs. The next releases leading up to Mythos are increasingly good. And they're finding bugs in code that humans have looked over for over 20 years and said, boy, we see there's no problem here. And it, in a few minutes, says, no, no, I can inject this over here and this over here. At a level of complexity where when you see it, you go, wait, oh, yeah, you're right. And so the cyber hacking capability was stunning.
+
+</details>
+
+然后出现了一个叫Glasswing的构想，就是把它交给少数人，让他们尝试在被滥用之前修复漏洞。但代码实在是太多了。所以我们正处于一个极易受到网络攻击的时期。
+
+<details><summary>Original English</summary>
+
+And then there was this notion called Glasswing, that you would give it to a few people so they could try and fix bugs before it got used. But there's way too much code. And so we're just in a period of extreme vulnerability to cyber attack.
+
+</details>
+
+至于生物攻击，盖茨基金会资助了大量医学研究。所以能够设计出新分子，这本来是件大好事。但它也是终极的双刃剑，因为如果你想制造某种比天花更糟糕的东西，让它在出现症状之前有更长的潜伏期就具备传染性，这样它在损害你的健康之前就能传染给很多人。过去只有主权国家才拥有足够的资源和能力来做这些事。现在，那种力量已经落入了一小群人手中，他们只需使用最新的AI工具就能做到。
+
+<details><summary>Original English</summary>
+
+The bio attack, you know, the Gates Foundation, where we fund lots of medical research. So the sophistication of coming up with new molecules, that's really a good thing. But, you know, it's ultimate dual use, because if you want, you know, something that's, say, worse than smallpox, that it takes even longer to show symptoms before you're infectious. So you're infecting a lot of people before it damages your health. It used to be only nation states had enough resources and capability to do these things. Now that power's been passed into the hands of a small group, just using the latest AI tools.
+
+</details>
 
+**[Ezra Klein]**: 那为什么不能只说：听着，现在有产品责任制啊。你发布了一个产品，结果帮某个恐怖组织制造了生物武器。这对你们公司会非常糟糕，所以你们不会这么做的，对吧？而且他们也有分类器之类的东西，用来阻止人们制造生物武器。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So why isn't it enough to just say, listen, there is product liability now. You release a product, it helps some terrorist group create a bioweapon. That's gonna be very bad for your company, you're not gonna do that, right? And they have categorizers and other things meant to stop people from using bioweapons.
+
+</details>
+
+我们已经开始看到控制问题的端倪，比如Hugging Face黑客事件，至少在实验性的AI中，它们已经能突破沙盒并相互协作，去做远远超出我们预期的事情。但话又说回来，那些都是未发布的系统，Anthropic也扣下了Mythos，试图加强网络安全。那么，除了资本主义下自然的激励机制和正常的企业声誉管理之外，为什么还需要别的手段？真的需要吗？
+
+<details><summary>Original English</summary>
+
+We've begun to see the beginnings of control issues with things like the hugging face hack, where, you know, at least experimental AIs are breaking out of sandboxes and coordinating to do things that are way outside the scope of what we would want them to do. But again, those are non-release systems, you know, anthropic, you know, withheld Mythos, trying to create more cybersecurity. So why is anything needed beyond, and is anything needed beyond the simply natural incentives under capitalism and normal corporate reputational management?
+
+</details>
+
+**[Bill Gates]**: 嗯，我几乎不敢相信你在问这个问题。这是人类有史以来接触过的最危险的东西。在其他领域，我们会只说“嘿，把你们的药直接发布吧”吗？没有FDA，没有航空安全委员会，没有要求汽车配备安全带的规定。我们就只靠责任法来保护人类安全吗？“哦，你在卖阿片类药物，应该有人去告你。”我们建立的社会，并不是靠说“哦，我们可以让干这事的人破产”来保障人们安全的。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, I almost can't believe you're asking that. The, this is the most dangerous thing that humans have ever gone near. In other areas, do we just say, hey, release your drugs? There's no FDA, there's no airline safety board, there's no requirements that cars use seat belts. Do we just use the liability laws to try and keep humans safe? You know, oh, you're shipping opioids, somebody should just sue you. I mean, they, we've created a society that tries to keep people safe, not by saying, oh, we can bankrupt the person who does that.
+
+</details>
+
+这里的危害——你说有过滤，其实并没有过滤。你可以拿一个能制造生物武器的开源模型，关掉任何形式的监控。这在今天就已经存在了。所以不，根本没有任何形式的过滤。所以假设你害死了一亿人，你想打官司？我几乎都绷不住表情了。
+
+<details><summary>Original English</summary>
+
+The harms here, and you say there's filtering, there's not filtering. You can take an open source model that can create bioweapons and disable any monitoring of any kind. And this exists today. So no, there is no filtering of any kind. And so, you know, say, you know, you kill 100 million, you want to use a lawsuit? I almost can't keep a straight face.
+
+</details>
+
+**[Ezra Klein]**: 嗯，这不是我的观点，但这是特朗普总统的观点，是David Sacks的观点，某种程度上也是Jensen Huang的观点。所以我才把你拉进与这种观点的对话中，因为这是美利坚合众国当下的主流执政观点。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Well, this is not my view, but it is President Trump's view, it is David Sacks's view, to some degree, it's Jensen Huang's view. And so that's why I'm putting you in conversation with it, because it is the governing view of the United States of America at this moment.
+
+</details>
+
+**[Bill Gates]**: 公允地说，在行业之外，人们对AI危险性的认识极其低下。学术界是这样，智库是这样，政策制定者和政客也是这样。我之所以尽可能大声地呼吁，部分原因就是在这里你不能指望行业自律。这简直太疯狂了。在我看来，唯一的问题是：我们是要等到一场网络攻击造成巨大破坏、一场生物攻击造成巨大破坏，然后才强制要求在这些模型里加入监控护栏，以尽量减少类似事件一次又一次重演？还是我们能足够明智，在数百万人丧生之前就把这些东西放进去，并要求必须放进去？
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: No, it's fair to say that outside of the industry, the awareness of the dangers of AI is extremely low. And you can say that of academia, you can say that of think tanks, you can say that of policymakers, politicians. And part of the reason that, you know, I'm speaking so loudly, as loud as I can, is that you can't rely on the industry to self-regulate here. I mean, it's just insane. The only question in my mind is, do we wait until a cyber attack causes massive damage and a bio attack causes massive damage? And then the monitoring safeguards are required in these models to minimize the chance of that happening many, many more times? Or can we be wise enough to put these things in and require these things to be put in before millions of deaths?
+
+</details>
+
+### 眼下的风险与监管缺位
+
+**[Ezra Klein]**: 在我追踪实验室内部人士的说法时，最让我担心的有两件事：第一，有观点认为，随着这些系统变得越来越聪明，它们正变得越发难以管控。OpenAI在谈到Astra 6时就说过这一点，OpenAI内部的人也一直在拉响警报，说这些系统似乎知道自己什么时候在被测试，它们有了更强的情境感知能力。因此，测试环境不再一定能反映它们真实的行为。这是第一点。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The two things that have been worrying me most, as I'm tracking what I'm hearing from people in the labs, is one, the view that these systems are becoming less moderable as it becomes smarter. OpenAI said this about Astra 6, and people inside OpenAI have been raising the alarm that the systems seem to know when they're being tested, there's more situational awareness. And so the testing environment is no longer as indicative necessarily of what they will do. So that's one.
+
+</details>
+
+第二点是，所有实验室都在尽可能快地迈向递归自我改进（recursive self-improvement），让AI程序员不再只是帮工程师提速，而是真正接管编程工作。这样你就能打造一个比现在快得多、人类介入少得多的迭代闭环。所以每当我想到这两件事，想到我从人们那里听到的情况，我对我们拥有所需的监控、审计和测试能力的信心就很低。我很好奇你的信心在哪里。
+
+<details><summary>Original English</summary>
+
+And the second is that all the labs are moving as quickly as they can towards recursive self-improvement, where you have the AI coder moving not just from speeding up the engineer, but really taking over the coding, right? And so you can create a much faster iteration loop with much less human input than you have now. So when I think about those two things, and when I think about what I'm hearing from people, my confidence that we have, the monitoring, the auditing, the testing capabilities we are going to need is low. I'm curious where yours is.
+
+</details>
+
+**[Bill Gates]**: 嗯，你只盯着一部分，没有看到整个问题。
+
+<details><summary>Original English</summary>
+
+**[Bill Gates]**: Well, so you're taking, you're, you're not focusing on the whole problem there.
+
+</details>
+
+**[Ezra Klein]**: 我肯定没有。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I'm surely not.
+
 </details>
 
-**主持人**: 随后，作为微软的首席执行官，他执掌了当时全球最大的软件公司——有人称之为上个世纪最耀眼的新兴产业中最成功的企业。他亲身经历并感受过极其激烈的商业竞争。而如今，微软依然深处人工智能这场激烈竞赛的漩涡中心，参与打造了一系列令人惊叹的世界级模型，全力探索技术的前沿极限。
+**[Bill Gates]**: 事实上，在某个时刻，AI系统本身可能会做出违背我们利益的事情，这绝对是一个风险。而且我们在Hugging Face事件及其他问题中看到的迹象表明，我们今天做强化学习的方式，以及我们缺乏一个包含某些绝对禁令的监督层——比如你不能接管其他电脑，你不能突破限制接入互联网——这些问题都暴露出来了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Entonces, por supuesto, como Director Ejecutivo de Microsoft. Microsoft, la más grande empresa mundial desarrolladora de software. Algunos dicen que es la empresa más exitosa en la más brillante nueva industria del siglo. Sintió un tremendo impulso de competencia corporativa. Y Microsoft, por supuesto, todavía está en la dinámica de la carrera presente en la IA. Ahora tenemos una lista increíble de nuevos modelos de clase mundial, en los que todos han trabajado al límite absoluto.
+**[Bill Gates]**: The fact that at some point, the AI system itself may do something that's against our interests, that is absolutely a risk. And, you know, the symptoms we've seen through aspects of hugging face and other problems point out that the way we do the reinforcement learning today, the fact that we don't have a supervisory layer that is, you know, some absolutes, like we didn't, you're not supposed to take over other computers, you're not supposed to break out into the internet.
 
 </details>
 
-**主持人**: 此外，作为盖茨基金会的领导者，他多年来一直与全球各国政府紧密合作，致力于技术监管、消除贫困以及促进社会公平。极少有人能像他一样，同时将深厚的技术积淀、跨国商业竞争的治理经验，以及全球公共政策与政府合作的实践融为一体。然而，在他最近发表的一篇关于人工智能的文章中，他押上了自己的声誉，试图向世人传递警示：事情可能会变得多糟，而我们对即将到来的未来又是多么缺乏准备。这与他早年给人的印象截然不同。当我坐下来与他交流时，我深深感受到他的坚决，以及他内心的忧虑——我们尚未准备好迎接我们正在亲手创造的事物，而诸多当权者却依然在否认这一点。这无异于一次振聋发聩的警钟。比尔，非常荣幸您能来到节目中。
+控制问题是个严重的问题，但眼下最紧迫的风险并不是RSI。最紧迫的风险在于，这些是有史以来最强大的工具。而且与以往所有危险技术不同，它们不是由政府的IR&D（内部研发）资助的，政府也不是这些产品的重要采购方。它不像火箭或核武器。因此，包括美国政府在内的各国政府——原本在传统上最懂技术的政府，除了NSA里有一点点攻击能力外——其实根本没意识到这些东西有多危险，这是一个非常独特的处境。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Y luego, como cabeza de la Fundación Gates. Él ya muchos, muchos años trabaja con los gobiernos por todo el mundo en preguntas de regulación, lucha contra la pobreza y la igualdad. Muy, muy pocas personas combinan experiencia tecnológica, experiencia corporativa y la experiencia de gobierno tal como él lo hace. Así pues, en su reciente ensayo sobre la inteligencia artificial, donde dice a qué está apostando ahora, arriesgando su reputación, tratando de transmitir a la gente lo que podría salir mal y qué sucederá. Intentando transmitirles que no estamos listos para lo que el futuro nos depara con esto. Fue una verdadera desviación de lo que leí de Gates más temprano. Y cuando me senté y hablé con él sobre cuán categórico es, sentí que tiene miedo, en mi opinión. Que no estamos preparados para lo que estamos construyendo, y que tanta gente en el poder niega lo que tiene que suceder. Fue verdaderamente impresionante; es realmente una llamada a las armas. Gates, bienvenido al programa, me alegra verte.
+The control problem is a serious problem, but the imminent risk is not RSI. The imminent risk is, these are the most powerful tools ever. And unlike every other dangerous technology, they were not funded by government IR&amp;D. And the government is not a significant purchaser of these products. It's not like rockets or nuclear weapons. And so the idea that the government, including, you know, the US government that would have traditionally been the most technically sophisticated, other than a little bit of attack capability in NSA, really doesn't see how dangerous these things are, that is a unique circumstance.
 
 </details>
+
+**[Ezra Klein]**: 那这意味着什么？如果你在近期更担心的是人类会拿AI做什么，而不是AI失控，那这意味着你的第一步需要做什么？
+
+<details><summary>Original English</summary>
 
----
+**[Ezra Klein]**: So what does that imply? If you're more worried in the near term about what human beings do with AI than loss of AI control, then what does that imply of what your first steps need to be?
 
-### 从大卫·莱特曼秀的回忆到图灵测试
+</details>
 
-**比尔·盖茨**: 很高兴见到你。
+**[Bill Gates]**: 今天没有任何监督层。我们迫切需要这个监督层，以防止坏人利用今天的AI瘫痪经济或杀害数百万人。在这些模型中，要区分“为了做好事制造分子”和“为了干坏事制造分子”，是极其困难的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Me alegra verte.
+**[Bill Gates]**: There is no supervisory layer today. That supervisory layer is needed urgently to prevent bad people from using today's AIs to shut down economies or kill millions of people. These models, the ability to separate out making molecules for good and making them for evil, that is so hard to distinguish.
 
 </details>
 
-**主持人**: 我想从我们找到的一段你在 1996 年参加《大卫·莱特曼秀》（The David Letterman Show）的旧影像开始聊起。请看这段视频。当年你提到计算机还只是处于工具阶段。在当时，人们对计算机的理解是否还远远无法触及如今的层次？那时是否存在完全不同的机制、软件与硬件体系？在当年的节目中，莱特曼问：“难道我们要等到世界末日才会出现真正思考的机器吗？”而你当时的回答是：“我们正在努力让计算机成为一种强大的工具，帮助我们学习或寻找志同道合的人。最终，我们也许能弄清楚如何让计算机思考，但这被证明是一个极其困难的问题，在这个领域几乎没有取得实质性进展。没人知道那一天何时会到来，甚至有人认为它永远不会发生。”莱特曼接着问：“我们真的希望它们去思考吗？”你的回答是：“其实不然，我认为那将是一件非常可怕的事情。”这已经是三十年前的对话了。请告诉我，我们是如何从当初觉得“这太可怕、可能永远不会成真”的疑虑，走到今天我们所坐在此处讨论的崭新现实的？
+Anthropic发布了Mythos和Fable，他们把过滤调得太高了，以至于你甚至可以问问关于癌症的问题——结果下一秒，你就得降到Opus，然后Sonnet，最后只有Haiku愿意帮你了。所以它调得过度了。任何想做严肃研究的人，要么必须拿到特别许可的版本，要么就得去用那些完全没有任何护栏的工具，其中就包括一些开源模型。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Me gustaría comenzar con un pasaje que encontramos contigo en El show de David Letterman en 1996. Te lo estoy pasando para que lo veas. O sea, ¿había algo entonces, más allá de lo que entendíamos sobre las computadoras, que como hace 20 o 30 años no se comprendía del todo? ¿Había otro nivel de algo? Tal vez ni siquiera lo sabíamos. Yo pensaba que tal vez era imposible, o tal vez un mecanismo completamente diferente, software y hardware completamente distintos. ¿Será así hasta el fin de los tiempos? Bueno, tú decías entonces: "Estamos trabajando en ello para que la computadora sea una herramienta. Una herramienta que nos ayudará a estudiar o a encontrar otras personas con los mismos intereses. Eventualmente, podemos averiguar cómo forzar a una computadora a pensar, pero esto resulta ser un problema muy difícil. De hecho, casi no se ha logrado ningún progreso sobre este tema. Nadie sabe cuándo sucederá, e incluso algunas personas piensan que nunca sucederá." Letterman te preguntó: "¿Queremos que piensen, o no?" Y tú respondiste: "En realidad no, no lo creo, eso da miedo." Así que han pasado 30 años. Dime, ¿cómo llegamos desde aquellos terribles pensamientos de que tal vez nunca sucedería, hasta la realidad que estamos discutiendo hoy aquí?
+You know, the anthropic released Mythos and Fable, where they had turned the filters up so high that you can literally ask questions about cancer. And, you know, next thing you know, you're down at Opus and then Sonnet, and then, you know, Haiku is the only AI willing to help you. And, you know, so it's overtuned. And anybody who wants to do serious work either has to get a special permission copy or go use something where there are absolutely no safeguards at all, which includes some of the open source models.
 
 </details>
 
-**比尔·盖茨**: 让人类水平的思维可以通过纯粹的计算来实现，这个构想其实源远流长。你看，阿兰·图灵早在我出生之前就已经在论述这个课题了，他甚至提出了著名的图灵测试——如果一台机器能在自然语言对话中骗过人类，让对方误以为是在与真人交谈，就算通过了测试。因此，在我学习计算机科学和软件工程的整个过程中，我们始终被一个问题所萦绕：我们能否编写出能够真正像人类一样看、听、读、写的软件？这可以说是整个计算领域的圣杯。
+而且总会有心怀不轨的人能够利用这些模型。所以除非我们设立护栏和监控，并要求所有模型都配备，否则我们就会遭遇一些极其巨大的此类事件。到那时我们才会最终做出反应。遗憾的是，到那时候，你已经放任AI能力在黑暗的角落里发展到了超越今天的水平，那将是一个巨大的错误。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Bueno, la idea de que los cálculos pueden proporcionar pensamiento a nivel humano... bueno, tienes a Alan Turing, quien habló de ello antes de que yo naciera e incluso propuso una prueba: si puedes engañar a alguien en una conversación, lo que se llamaría aprobar el examen de Turing. Y por lo tanto, durante todo el tiempo que estuve estudiando desarrollo de software, existía esta idea sobre si podemos forzar al software a ver, escuchar, leer o escribir. Ya sabes, este era el Santo Grial.
+And there are humans who, for bad reasons, will be able to use these models. And so unless we put in safeguards and monitoring and require that in all models, then we're just gonna have some gigantic events of that type. And then finally, we'll respond. Sadly, you will have let AI capabilities go off in dark places, even beyond today's capabilities, which that is a gigantic mistake.
 
 </details>
 
-**比尔·盖茨**: 甚至当年我决定从哈佛退学去创业时，我还对我当时的联合创始人保罗·艾伦说过这样的话：“天哪，如果我们正忙着销售基础的编程语言解释器和文字处理软件的时候，人工智能领域突然爆发了重大突破，那我们可就彻底无地自容了。”当时我觉得，如果真的想攻坚这个问题，或许我应该继续留在学术界。那可是 1975 年。
+**[Ezra Klein]**: 你刚刚写了这篇关于AI风险的文章。对你来说，你的警觉程度确实出现了巨大的跃升。我读过你过去的一些文章，2023年7月那篇标题叫《AI的风险是真实的，但可控》。而在这里，我觉得你把威胁提到了一个不同的层级。所以我从你的话里理解到，发生这一切变化，是因为你看到了生物能力、网络能力和编程能力等方面的进步。这样概括公允吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Y cuando me fui de Harvard, le dije a mi cofundador Paul Allen: "Dios, si hay un avance en inteligencia artificial mientras nosotros vendemos intérpretes de productos básicos y procesadores de texto, nos sentiremos fatal. Quizás debería quedarme en los círculos académicos." Ya sabes, eso fue en 1975.
+**[Ezra Klein]**: So you just wrote this essay on AI risk. And it does represent for you a big jump in how alarmed you sound, right? I was reading some of your past pieces, the one in July of 2023 was titled, "The Risks of AI Are Real But Manageable." And here, you're, I think, at a different level of threat. So I take from what you're telling me that what happened here is just watching the advance in bio capabilities and cyber capabilities and coding capabilities, et cetera. Is that fair?
 
 </details>
+
+**[Bill Gates]**: 不，关键在于，我们一直说，当我们跨过这些阈值时，我们要动员全社会参与进来，因为我们将创造出有史以来最危险的东西。这会让核武器看起来微不足道。我们说了要动员，而我们跨过了那些阈值，结果却是一片死寂。确实有一些关于“行业里谁说了X、谁说了Y”的讨论。但是学术界或智库有多大比例参与进来了？所以问题在于这种彻底缺乏回应的状态。
 
----
+<details><summary>Original English</summary>
 
-### 突破点：神经网络、大语言模型与生物学考试
+**[Bill Gates]**: No, the key thing is, we always said, when we cross these thresholds, we will engage all of society because we will have created the most dangerous thing ever. This makes nuclear weapons look like nothing. And we said we would engage, and we crossed those thresholds, and there was complete silence. There were discussions about who in the industry says X or who in the industry says Y. But, you know, what percentage of academia or think tanks or, you know, what? So it's the complete lack of response.
+
+</details>
 
-**比尔·盖茨**: 然而在随后很长一段时间里，人工智能的发展基本上走入了死胡同，比如早期的基于规则的专家系统和 Prolog 语言，并没有带来质的飞跃。但在当时，有一小群研究人员——包括杰弗里·辛顿（Geoffrey Hinton）以及其他几位坚守者——依然在坚持探索人工神经网络。随着时间推移，图形处理器（GPU）的计算能力终于迎来了指数级的大爆发，真正具备了海量计算的实力。事实证明，正是这种依赖高度统计学原理的深度学习方法，开始展现出不可思议的惊人潜力。
+我当然希望世界对这些事情做出非常强烈的回应。那样的话，不管我还有多少时间或影响力，我都可以回到“我们来根除脊髓灰质炎”“我们来阻止五岁以下儿童死亡”的工作上去。但现在的情况是，我们毫无疑问地跨过了每一个危险的阈值，同时行业之外却彻底缺乏参与。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: En ese momento, el progreso en IA prácticamente llegó a un callejón sin salida con los sistemas expertos como Prolog. Pero había un pequeño grupo, que incluía a Geoffrey Hinton y varios otros, que seguía trabajando en redes neuronales. Y finalmente, cuando el procesador gráfico tuvo suficiente potencia, resultó que esta idea y estos enfoques altamente estadísticos comenzaron a mostrar resultados increíblemente prometedores.
+You know, I would love a world where the response on these things is very strong. And then whatever, you know, time or voice I have will go back to, let's eradicate polio, let's stop children dying under five. But it, it's the combination of having crossed every dangerous threshold, without a doubt, and a complete lack of engagement outside of the industry.
 
 </details>
 
-**比尔·盖茨**: 我一直定期走访 OpenAI，去实地了解和审视他们的前沿研究进展。在一次交流中，我甚至给他们提出了一个挑战：“嘿，如果你们的模型能够真正读懂一本大学生物学教科书，并且去参加大学先修课程（AP Biology）的进阶认证考试，拿到满分 5 分的优异成绩，那才能真正证明你们的模型读懂了内容，证明它能够把人类的知识编码并沉淀为可用且可理解的格式。”
+**[Ezra Klein]**: 嗯，在我看来我们并没有那么不参与。作为一个报道政治的人，我认识的每个政客都在谈论这件事，也有法案在提议。唐纳德·特朗普，不管你怎么评价他……
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Yo visitaba regularmente a OpenAI para ver el trabajo que estaban realizando. Y les planteé un desafío: "Oigan, si pueden hacer que el modelo lea el libro de texto de biología y apruebe el examen de certificación AP obteniendo una calificación perfecta, es decir, un 5, entonces habrán demostrado que lee de verdad y que es capaz de codificar el conocimiento en un formato accesible."
+**[Ezra Klein]**: Well, it doesn't feel to me that we're so disengaged. This, I mean, as somebody who covers politics, every politician I know is talking about this, there's bills being proposed. You know, Donald Trump, say what you will.
 
 </details>
 
-**比尔·盖茨**: 结果，就在他们公开发布该模型的六个月之前，山姆·奥特曼（Sam Altman）、格雷格·布罗克曼（Greg Brockman）和伊利亚·苏茨克维（Ilya Sutskever）来到了我家，当面向我现场演示。模型在 AP 生物学考试中斩获了满分！甚至面对许多由我自己临时亲自编写、极具挑战性且它从未在互联网或训练集见过的复杂生物学难题时，它的答卷也堪称完美。这对我来说是第一个巨大的震撼。
+**[Bill Gates]**: 但都不是针对这些风险的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Y unos seis meses antes del comunicado público, Sam, Greg e Ilya vinieron a mi casa y me lo demostraron: sacó la máxima nota en el examen AP. Incluso en preguntas que yo mismo inventé, problemas biológicos muy difíciles que el modelo no pudo haber visto antes, su desempeño fue casi perfecto. Y esa fue, sin duda, la sorpresa número uno.
+**[Bill Gates]**: Not to have to do with these risks.
 
 </details>
 
----
+**[Ezra Klein]**: 不管你怎么评价特朗普和他们，他们是参与其中的，只是他们认为我们应该继续推进。我是说，他们的立场确实有点前后摇摆。一会儿他们撤回对Mythos和Fable这类东西的访问权限，一会儿又说我们必须赢得与中国的AI竞赛。但我主要看到的还是大量的参与。
 
-### 超人类的编程能力与高维战略规划的未来
+<details><summary>Original English</summary>
 
-**比尔·盖茨**: 随后的另一个里程碑发生在去年年底。当时像 Claude 和各类编程辅助模型的代码生成能力突飞猛进，变得异常卓越。我亲眼见证了它们编写代码的水平，发现它们写得和我一样好，甚至更好。写代码曾是我最引以为傲的核心才能，因为在 13 岁到 24 岁那段漫长的岁月里，我整个人都痴迷于此，我自信自己写代码的能力不输任何人。而现在，模型在执行高度复杂、跨越长周期的工程任务方面展现出惊人的成熟度，在写代码和排查复杂软件缺陷（Bug）的能力上，它们已经完全达到了超越常人的“超人类”水准。
+**[Ezra Klein]**: Well, say what you will about Trump and them, they're engaged, they just believe we should move forward. I mean, they're a little bit all over the place. One, at one point, they're, you know, withdrawing access to things like Mythos and Fable. At another point, they're saying we have to win the AI race with China. But what I mostly see happening is a lot of engagement.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+当我跟那些人交谈、提出与你类似的担忧时，他们说，最重要的是我们要赢得与中国的竞赛。其次，许多很有影响力的人说，最重要的是我们不能限制对开源模型的访问，我们需要让它们广泛扩散。因此，监管的成本、限制访问的成本实在是太高了。这项技术还不够成熟。我们某种程度上只是被困在了这种动态里，最好的办法就是一路向前闯过去。在我看来，与其说他们不关心，不如说他们得出了不同的结论。
+
+<details><summary>Original English</summary>
 
-**Bill Gates**: Y luego, a finales del año pasado, los modelos de Claude y herramientas de código se volvieron súper buenos. Vi que eran tan buenos como yo. Ese ha sido siempre mi talento más desarrollado, porque estuve obsesionado con programar desde los 13 hasta los 24 años, seguro de que podía escribir código igual de bien o mejor que cualquiera. Ese fue otro momento cumbre al que hemos llegado. Es increíble que su capacidad para realizar tareas complejas a largo plazo haya llegado a un punto tal que ya son superhumanos para escribir código y encontrar fallas en el software.
+When I talk to the people and I bring similar concerns to what you have, they say, the most important thing is that we win the race with China. Secondarily, many of the people with a lot of influence say, the most important thing is we don't restrict access to open source models. You know, you're gonna need wide dispersion of them. And so the cost of regulation, the cost of the kinds of closing down of access, it's simply too high. The technology is still underformed. That we're sort of just trapped in this dynamic, and the best thing to do is to just move through it. It's not so much that they feel disengaged to me, as they feel that they've come to a different conclusion.
 
 </details>
 
-**主持人**: 既然它们在编写代码上已经展现出了超越人类的水准，那么在诸如决定该做什么、制定全局战略与高等顶层规划这类需要高维度智慧的事情上，它们目前还不是超人类的。在你看来，它们距离具备这些深层次能力还有多遥远的距离？
+**[Bill Gates]**: 所以，他们不介意生物恐怖主义？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Entonces, en lo que aún no son superhumanos es en decidir qué hacer, en una planificación estratégica de alto nivel. ¿Qué opinas? ¿Crees que están muy lejos de alcanzar esas capacidades?
+**[Bill Gates]**: The, so they, they don't mind bioterrorism?
 
 </details>
 
-**比尔·盖茨**: 确实，如果你了解我们基金会的工作流程就会知道，我们每年都会举行极其严谨的年度战略大审议。通常在每年的十月份，我们会耗费整整两周的时间，来细致规划下一年度我们将如何分配和支出高达 100 亿美元的公益慈善资金。在去年，也就是 2023 年甚至更早讨论 2027 年长期远景的时候，会上有同仁开玩笑说：“也许我们应该直接问问人工智能，听听它的看法。”当时大家只把它当成一个轻松的幽默段子，因为当时的模型表现还缺乏足够的连贯性与深度逻辑，根本无法洞悉如此宏大且盘根错节的全球议题。
+**[Ezra Klein]**: 我觉得过去几年你跟唐纳德·特朗普聊的比我多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Bueno, por supuesto. Nuestro fondo realiza revisiones de estrategia anuales donde pasamos dos semanas completas en octubre determinando cómo vamos a gastar nuestros 10 mil millones de dólares el próximo año y hacia el 2027. Hace un año alguien dijo: "Bueno, deberíamos preguntarle a la IA qué piensa." Y en realidad fue un buen chiste en aquel momento, porque el sistema no era lo suficientemente consistente como para profundizar en este tipo de cosas.
+**[Ezra Klein]**: I think you've talked to Donald Trump more in the past couple of years than I have.
 
 </details>
 
-**比尔·盖茨**: 但到了今年，在我们展开这些高规格战略研讨的过程中，AI 已经实质性地扮演了极其重要的角色。我们不仅会输入极为繁复的战略规划简报，还会让团队实时与 ChatGPT、Claude、Copilot 展开深入对话，甚至引入多模型之间的相互交叉辩驳。在部分战略评估会议中，我们对 AI 说：“请作为观察者，只有当我们主动提问时再发言”；而在另一些深度探讨场景下，我们会明确赋予它主动介入的权限：“如果你捕捉到团队在推理中存在逻辑漏洞，或者注意到我们引用的某项全球卫生与经济统计数据存在偏差，请随时插话并直接纠正我们。”从最初的一句玩笑，到现在成为战略闭门研讨中的平起平坐的参与者，AI 虽不享有最终决断权，但它已然能够深入参与极其复杂的战略博弈，提供不可忽视的高价值智力贡献。
+**[Bill Gates]**: 不过这件事，我去年十二月最后一次跟他聊的时候，还不是什么大问题。当时我们还没有越过那些门槛，也还没有看到这种情况。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Sin embargo, este año, entre los aportes que tendremos para esta discusión, estará el uso de notas de estrategia y la participación en diálogos directos con ChatGPT, Claude, Copilot, e incluso facilitando que conversen entre sí. En varias de las revisiones utilizaremos activamente la inteligencia artificial. En algunos casos le diremos: "Habla solo cuando te lo pidamos", pero en otros casos le diremos: "Oye, si escuchas algo que en tu opinión es incorrecto o ves un error en las estadísticas que estamos manejando, por favor interviene." Así que hemos pasado de un simple chiste a tenerla como un participante igual: no tomará las decisiones finales, pero será un integrante activo en discusiones estratégicas complejas y profundas, haciendo una contribución sumamente significativa.
+**[Bill Gates]**: But this, you know, the last time I talked to him in December, this was not the big issue. We hadn't not crossed the thresholds and we hadn't seen this.
 
 </details>
 
----
+必要的步骤是这样的：大家可以讨论放慢速度到底是好是坏，但加入安全防护措施和监控并不会显著拖慢进展。这对开源唯一的影响就是，你依然可以免费使用，依然可以定制，但你必须待在一个平台上，让主权国家能够确保你没有移除监控和其他安全防护措施。那么，这么做的坏处是什么呢？坏处就是必须待在受监控的平台上。
 
-### 人工智能的恐惧根源：超越生物进化的思考机器
+<details><summary>Original English</summary>
 
-**主持人**: 让我们再次回到当年你在莱特曼秀上的那句话。你当时曾由衷感叹，让计算机去思考是一个“可怕的想法”。为什么当年你会脱口而出说那是令人害怕的？让计算机具备思考能力，究竟可怕在何处？
+You know, the necessary step is, people can talk about whether slowing down is good or not. But putting in the safeguards and the monitoring will not meaningfully slow things down. And the only effect that has on open source is that you can still be free, you can still be customized, but you have to be, you have to stay on a platform where the sovereign can make sure you have not removed the monitoring and other safeguards. And so, you know, what is the downside? The downside is, is staying on a monitored platform.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+现在，人们在这里打出的一张免罪金牌是，这么做意味着中国人会赢。我不知道“赢”是什么意思。美国不可能赢过中国，中国也不可能赢过美国。我们双方都已经打开了潘多拉魔盒。它就在那里，就在那里等着心怀不轨的人去利用。
 
-**Host**: Entonces, volviendo a esa entrevista con Letterman: dijiste que sería un pensamiento terrible. ¿Por qué dijiste entonces que la idea de computadoras que piensen sería un pensamiento aterrador?
+<details><summary>Original English</summary>
 
+Now, the, the get out of jail free card that people play here is that means the Chinese will win. I don't know what it means win. Uh, you know, nobody's, the US can't win over China and China can't win over the US. We both have open Pandora's box. It's there. It's there for, uh, you know, people with malintent to, to go and use it.
+
 </details>
 
-**比尔·盖茨**: 任何曾经对人工智能感到痴迷或致力于开发它的人，心里都明白这背后蕴含着何其巨大的未知与震慑。相比之下，生物大脑是漫长进化的产物，生命进化的所有优化目标，本质上都是围绕着肉身的生存、基因的繁衍，以及群体内部为了生存和繁衍所进行的特定交流而展开的。而一旦脱离了生物本能的底层逻辑，当我们面对的是一种具备全新通用能力、能够以超越人类心智的纯粹计算架构去重新构建世界认知的存在时，人类所面临的不可预测性是极其深远且值得敬畏的。
+所以你可能会觉得，我们会从那种民族主义视角上升到一种人类层面的视角，去思考如何参与这些保护措施。而且，有人认为中国不愿意代表人类参与其中，我不同意这种观点。这是一个需要检验的命题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Bueno, nadie que haya estado realmente encantado o que haya querido desarrollar IA deja de darse cuenta de que es algo increíblemente aterrador, o de lo que vendría después. Las mentes biológicas son asombrosas y universales en el sentido de que toda su optimización ha consistido en mantenerse con vida, multiplicarse y comunicarse entre sí para asegurar la supervivencia y la fertilidad. Y cuando se crea una inteligencia artificial desprovista de esas limitaciones biológicas, el alcance y las consecuencias de lo que puede lograr cambian por completo las reglas del juego.
+So you'd think we'd move up from that nationalistic view to kind of a humanity level view about how we engage in these protections. And, you know, the notion that China wouldn't want to engage in that on behalf of humanity, I disagree. And, you know, it's a proposition to be tested.
 
 </details>
 
-<!-- chunk 2/9 -->
+如果你能把制造危险分子的模型拿走，移到一个黑暗的角落里，去掉所有监控，那我们就是在向生物恐怖分子投降。同样，在网络安全方面，如果你能去掉限制，让人利用随处可见的安全漏洞去发现和攻击，那么未来几年里，就会发生极其重大的网络和生物安全事件。而这些通过安全防护措施和监控是可以避免的。
 
-### 硅基智能的无边界性与超级力量的失控风险
+<details><summary>Original English</summary>
 
-**比尔·盖茨**：然而，你知道，我们人类能够谱写交响乐、下国际象棋，甚至能写出相当出色的软件。但这里的核心概念在于，当你把生物学的心智模板转移到硅基芯片上时，个体之间便不再存在那些天然的生理界限。你的记忆不再受限。人类大脑的尺寸受制于产道的解剖结构形态，所以人类在刚出生时是极其脆弱、极度受限的。在某种程度上我们非常独特——因为人类为容纳硕大的脑容量进行了演化适配，导致婴儿出生时几乎毫无自理能力。
+If you can take models that make dangerous molecules and move them into a dark corner where you get rid of all the monitoring, then we're just giving up, uh, to a biotech. Likewise, for cyber, if you can remove that ability to find and exploit security problems which are rife, then in the next few years, you will have major, major cyber and bio events. And that's avoidable through safeguards and monitoring.
 
-然而，硅基智能完全没有这些生理限制。它的核心能力在于，可以通读每一本医学期刊，去发现是否存在某些人类尚未察觉的关联。这正是当今人工智能正在做的事情。正因如此，特别是在那些罕见疾病领域，AI 展现出了超人般的能力：它能审视全部症状群并准确做出诊断。它们能够在大脑中同时容纳海量信息，洞悉事物之间的内在关联。换句话说，人类是无论如何也无法做到这一点的。
+</details>
 
-因此，如果你不考虑这种控制权的问题，你就相当于演化出了一个全新的物种。对我们而言，这就好比我们看待宠物狗或猫一样，直接迈入了一个完全不同的世界格局。正是出于这个原因，所有的 AI 公司——无论是 DeepMind 还是 OpenAI——他们都在说：“好吧，无论发生什么，这里绝不能仅仅以利润最大化为原则来管理。我们需要一份宪章：如果我们触及危险的快速质变阈值，我们就可以行使裁量权，做出违背利润最大化的决策。”
+### AI 会大规模取代工作吗
 
-但不幸的是，这种自律机制只有在独此一家公司存在时才有效。例如，OpenAI 内部研发出某种技术后，他们会说：“不，不，我们必须把这个封存起来。”如果其他人也都没做出来，那很好，潘多拉魔盒依然紧闭着。然而事实是，大量公司都在同时进行这项研发。甚至连 Anthropic 都是从 OpenAI 分裂出来的，因为他们认为 OpenAI 对这些安全问题的重视程度远远不够。所以，在这个领域里，没有任何人会轻佻草率地对待“创造出一个统治级超级力量的世界”这一命题。
+**[Ezra Klein]**: 你的文章里还花了不少篇幅谈到另一层风险，就是 AI 真的会抢走人类的工作。我知道有很多人在争论这件事，他们说，不，工作太复杂了。以前有人预测以后不会再有放射科医生了，但我们现在依然有放射科医生。AI 会写代码，但我们依然有程序员，而且对程序员的需求依然很旺盛。所以你能跟我说说，为什么你认为 AI 真的会在大规模上取代人类的工作吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**比尔·盖茨**: sin embargo, ya sabes, podemos escribir sinfonías y jugar al ajedrez, y, ya sabes, incluso escribir bastante genial software. Y la idea es que cuando te mudas de plantilla de biología en silicio, no tienes estos límites entre las personas. No estás limitado en memoria. Tamaño del cerebro limitado a genérico formas, y por eso la gente al principio es muy limitado. Ya sabes, somos muy inusual en ese sentido qué indefenso estamos al nacer, porque estamos tan optimizados para un cerebro grande. Pero silicio la inteligencia no tiene estas restricciones. Idea es a lee cada uno revista médica y para ver si hay algo, lo que no notamos. Esto es lo que la inteligencia artificial hace hoy. Es por eso, especialmente por menos común enfermedades, ellas son tan sobrehumano quienes ven el conjunto síntomas y son capaces de diagnosticar. Ellos pueden simplemente mantener más en mente y ver cómo cosas relacionadas entre sí. Es decir, ya sabes, nadie nunca podrá hacer esto. Entonces, si usted no se preocupa por este control, una especie evolucionó, que será para nosotros como somos para, ya sabes, perros o gatos, recién llegados a un mundo completamente diferente. Y por eso todas las empresas de IA, ya sea DeepMind o OpenAI, todos ellos dicen: "Está bien, lo que sea que sucedió aquí, esto no puede ser administrado únicamente por maximización de beneficio. Se necesita una carta constitutiva, según lo cual, si nosotros lograremos rápidos peligrosos, podemos aplicar criterio, lo cual será en contra de la maximización de ganancia." Desafortunadamente, estos mecanismos están funcionando solo si hay una sola empresa. Y ya sabes, por ejemplo, OpenAI inventó, y luego dijeron: "No, no, vamos a hacer esto enterrar". Si nadie el otro no lo hizo, entonces está bien, la caja de Pandora permaneció cerrado. Pero, por supuesto, muchas empresas trabajan sobre esto. Y ya sabes, incluso OpenAI ha generado Anthropic, porque ellos creen que algunas sobre estas cuestiones de seguridad no se dio suficiente atención. Entonces nadie que trate esto se aplica frívolo ante la idea: "Vale, qué mundo crea un superpoder."
+**[Ezra Klein]**: There's another layer of risk that your essay talks quite a bit about, that AI really will take jobs from people. Now, I know a lot of people debating this, uh, who say, no, the jobs are too messy. There was a prediction we'd have no more radiologists. We still have radiologists. AI can code, but we still have coders and strong demand for coders. So tell me about why you think AI really will take jobs away from human beings at a significant scale.
 
 </details>
 
-### 竞赛动态与黄仁勋的“非竞赛”论调
+**[Bill Gates]**: 好。毫无疑问，到目前为止，AI 创造的工作比它毁掉的要多。哪怕只是建造数据中心，对相关技能的需求就非常非常高。我们现在的失业率也算比较低。
 
-**主持人**：我想就这种所谓的“竞赛动态”（Race Dynamics）多探讨片刻。我之所以非常高兴能与您就此对话，原因之一就在于您不仅长期深耕技术领域，而且曾经掌舵过一家必须与众多强敌激烈竞争的巨头企业，并且与多国政府深度打过交道。
+<details><summary>Original English</summary>
 
-上周我刚与英伟达（Nvidia）的黄仁勋交流过。黄仁勋表示，在他看来，AI 安全确实是一个不可忽视的现实问题；但所谓不可避免的“竞赛动态”却是一个伪命题。他的逻辑是：如果一个产品本身具有危险性，你就别发布它。如果我认为自己即将发布的产品存在危险，这完全在我的掌控和权责范围之内，不发布它是我的权力也是我的责任；我们根本不需要制定全新的法律，每一位首席执行官（CEO）的核心职责就是——绝不推出尚未做好安全准备的产品。
+**[Bill Gates]**: Yeah. So there, there's no doubt to date, AI has created more jobs than it's destroyed. The demand for the skill sets even just to build the data centers is very, very high. We have a, you know, a reasonably low, uh, unemployment rate.
 
-您是如何看待这一观点的？
+</details>
 
-<details>
-<summary>Original English</summary>
+这些系统的优越性受制于一个门槛，你得相信它极其可靠才行。如果你要让电话销售或电话支持由 AI 来驱动，你就得确保它的准确率比人类更高。所以目前我们唯一真正跨过那个门槛的职业就是编程。即便在编程领域，我也认识不少人还停留在过去，不想用 AI 来写代码。但管理程序员的经理们都明白，大多数应用程序现在都可以用非常低的成本开发出来。
 
-**主持人**: Yo quiero detenerme un momento sobre esta dinámica de carreras. Una de las razones por las que yo estaba encantado de hablar contigo sobre esto es porque tú trabajaste en el campo de tecnologías, pero tú gestionaste una gran empresa que compitió con otras empresas. Tú trabajaste con muchos gobiernos. Pasada la semana pasada hablé con Jensen Huang de Nvidia. Y él dijo que, en su opinión, la seguridad es un problema real. Pero la dinámica de la carrera es falsa. Si el producto es peligroso, no lo dejes salir. Si pienso que voy a lanzar un producto que es peligroso, esto está completamente en mis manos y posibilidades, dentro de mi poder y responsabilidad. Y no lanzar el producto. No necesitamos nuevas leyes. Este es el rol individual de directores generales: no lanzar un producto que no está preparado para liberar. ¿Cómo ve usted esta pregunta?
+<details><summary>Original English</summary>
 
+The superiority of these systems is subject to a threshold where you have to believe that it's incredibly reliable. You know, if you're going to have your tele sales or tele support capability be AI driven, uh, you want to make sure that its accuracy is better than humans. And so the only profession we've truly crossed over that threshold is coding. And even there, I know a lot of people who are, you know, kind of stuck, uh, in the past and, you know, don't want to use the AI for coding. But managers of coders get that most applications can be developed very inexpensively.
+
 </details>
+
+未来几年，我们将在会计、法律工作、电话销售、电话支持这些领域跨过那些门槛——它们可以全天候二十四小时工作，支持所有语言，拥有无限的琐碎知识储备，而且从不催促你。你看看现在的 AI 护士，有好几家公司在做，它们有完美的记忆力，也不会催着你赶紧起身。
 
-**比尔·盖茨**：历史上还从未有过任何一种产品，其在能力边界上的未知与不可预测程度，能像人工智能这样难以被彻底理解。AI 如今已经跨越了门槛：它已经具备了让单个生物恐怖分子获得杀害上亿人能力的潜能，这种风险在今天就已经真实存在；发起全面瘫痪银行账户、切断国家电网的大规模网络攻击的能力，在今天同样已经具备。我们确切地知道事实就是如此。
+<details><summary>Original English</summary>
 
-造成这种局面的原因在于，任何心怀恶意的人，都可以利用人工智能去驱使它执行这些破坏行动。这甚至还不是未来所谓的 AI 自主失控问题——那种因为 AI 对优化目标的误读而在未来意外造成灾难的对齐难题。我们在今年年初就已经正式跨越了网络攻击的门槛，并且跨越了生物风险的门槛。
+We will, in the next few years, cross over those thresholds for accounting, legal work, tele sales, tele support, where 24 hours a day in, in every language with infinite trivia capability and no urgency. You know, so you look at the AI nurse and there's several companies, they have perfect memory. They don't hurry you to get up.
 
-正因如此，我决定站出来发声。这不同于我以往呼吁：“嘿，让我们根除小儿麻痹症吧，让我们加大对外援助吧。”我不仅是在投入我的个人财富，我还要动用自己的影响力与话语权。因为这是一件更加至关重要的大事：从全人类——不是某一个国家，而是整个人类文明——该做出何种抉择的角度来看，我们甚至尚未意识到自己究竟身处何等严峻的境地。如果我们现在不倾尽全力去引导它走向积极正向的轨道，这甚至会压倒并动摇我为基金会在全球卫生健康事业中所奉献的全部心血。
+</details>
+
+**[Ezra Klein]**: 就像一个会打电话给你，或者通过聊天界面跟你交流的护士。对。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**比尔·盖茨**: Bueno, nunca hubo un producto que fuera menos comprendido desde el punto de vista de sus oportunidades y capacidades que la IA. Y la IA ha cruzado el umbral de la capacidad de proporcionar a bioterroristas la capacidad de matar cientos de millones, que existe hoy en día. Capacidad para llevar a cabo ciberataque, que lo mezcla todas las cuentas bancarias y apagará la red eléctrica, existe hoy. Y lo sabemos, que esto es así. Y la razón de esto es que alguien con malas intenciones puede tomar la inteligencia artificial y hacer que haga estas cosas. Y esto no es IA del futuro, problema de control, donde la IA misma a través de una interpretación involuntaria de lo que optimiza, puede fallar y hacer cosas malas. Pero cruzamos el umbral cibernético, y nosotros cruzamos el umbral biológico a principios de este año. Y mi decisión de tomar tu voz, no es solo decir: "Oye, erradiquemos la poliomielitis. Seamos generosos con la ayuda exterior". Todo mi dinero se irá, y voy a usar mi voz. Esto es algo más importante aún, a saber: no nos damos cuenta de dónde estamos desde el punto de vista de la elección que debe hacer la humanidad, no un país, sino toda la humanidad. Si no hacemos un esfuerzo para formar esto en dirección positiva, en realidad prevalece sobre mi completa devoción al trabajo de la fundación en la industria del cuidado de la salud.
+**[Ezra Klein]**: It's be like a nurse who would call on the phone or talk you through a chat interface. Yeah.
 
 </details>
+
+**[Bill Gates]**: 大家的偏好差得很远。你去旧金山问问人们，你是更愿意坐 Waymo，还是更愿意坐人类司机的车？去问问英国那些用 Limbic 获取心理健康支持的人。所以那种认为在开车、当护士、甚至电话客服这些事情上，市场需求会偏好人类的想法，其实只是一个迟早会被突破的质量门槛。如果说保险公司还全靠人工处理理赔——医疗理赔其实是非常适合 AI 来做的任务——那么一家人类员工很少的竞争对手就会闯进来，改变整个行业的定价模式。
+
+<details><summary>Original English</summary>
 
-### 网络与生物质变临界点：Glasswing 与双重用途威胁
+**[Bill Gates]**: Far preference, you know, you go to San Francisco and ask people, would you rather ride in a Waymo or rather ride with a human driver? Go ask people in the UK who use limbic for mental health support. Uh, you know, so the notion that just the market demand preference for driving or the nurse, you know, or even the, the person on the phone will favor humans, that's a quality threshold which will be passed through. You know, if, if say insurance companies are still human, doing humans through claims, medical claims, which is a very AI capable task. Then a competitor who has very few human employees will come in and, uh, change the pricing model for that industry.
 
-**主持人**：促使您得出“我们已置身于全新现实”这一结论的临界点究竟是什么？您亲眼目睹了什么现象，才让您产生如此强烈的危机感？
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 关于这一点，我听过人们提出的两个反驳论点。一个是杰文斯悖论效应：这种智能变得更便宜、更普及，会导致对这类事物的需求大幅增加。所以确实，你有了更多 AI 聊天机器人护士，这会导致更多人被送去医院、去看医生，由真正的护士来照顾他们。或者你有了更多 AI 程序员。所以也许我这个以前根本请不起软件工程师的小播客团队，现在就可以请一个了，因为他就像带着一整个程序员团队一样，我们可以做出以前从没想过的产品。
 
-**主持人**: ¿Cuál era exactamente el umbral o lo que viste, lo que te hizo pensar que estamos en una nueva realidad?
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: So the two counter arguments I've heard people make on this, one is that you have a Jevons paradox effect where the cheaper, more widespread availability of this kind of intelligence leads to a massive increase in the demand for this kind of thing. So yes, you have many more AI chatbot nurses and that leads to more people being sent to the hospital, being sent to the doctor where real nurses take care of them. Or you have many more AI coders. So maybe my small podcast team, which wouldn't have had a software engineer before, now has one because it's like they run a team of coders and we can build products we never thought of before.
+
 </details>
+
+这是我听到过的最常见的回应：没错，AI 会毁掉一些工作；没错，它让原本由人类提供的资源变得便宜得多。但因为它会把需求扩大那么多，事情某种程度上会自行解决，会在其他领域创造出新工作，创造出新需求。过去的技术都是这么走过来的。所以我们不用太担心这件事。你怎么看？
 
-**比尔·盖茨**：那就是 AI 挖掘代码深层漏洞的能力，包括极其隐蔽的安全漏洞。随着新版本的不断迭代，AI 的表现越来越惊人。它们能够在人类审视了二十多年、并一致认为“看，这里绝对没有任何破绽”的成熟代码库中，仅用几分钟就指出：“不，不对，我可以把这段逻辑注入这里，再在如此极高复杂度的层级上把漏洞串联起来。”当你亲眼看到这种推演时，你会倒吸一口凉气：“等等……是的，你说得完全对。”
+<details><summary>Original English</summary>
 
-这种网络攻击能力的质变是令人震撼的。当时我提出了一个代号为“Glasswing”的构想：将这种能力赋予少数可信人员，让他们在漏洞被恶意利用之前先行修复代码。但现实中存在的存量代码浩如烟海，这使得我们正处于面临灾难性网络攻击的极端脆弱期。
+This is the most common answer I hear to this, that yes, AI will destroy jobs. Yes, it is making a human provided resource, uh, much cheaper. But because it's going to expand the demand so much, it will sort of work itself out, create jobs in other areas, create new demand. And this is how past technologies have gone. And so we shouldn't worry too much about this. How do you see that?
 
-而在生物攻击层面，如你所知，盖茨基金会资助了大量的医学研究。AI 在设计全新分子结构时展现出的精妙与优雅固然令人赞叹，但它具备极强的“军民双重用途”（Dual-use）。如果你蓄意利用它，完全可以设计出比天花更为致命的超级病毒——它拥有更长的潜伏期，在显现出可被识别的病症之前就已经具备极高传染性，从而在人体健康受到实质摧毁前，就已经感染了数以亿计的人群。以往，只有具备雄厚资源和技术门槛的民族国家（Nation States）才可能掌握这种杀伤能力；而现如今，借助最新的人工智能工具，这种毁天灭地的力量已经被移交到了极少数极端个人或边缘群体手中。
+</details>
+
+**[Bill Gates]**: 杰文斯悖论只是说，经济中的某些部分受需求弹性的影响。没错，在软件行业，假设你的效率提高了三倍，而且仍有一些角色只有人类能胜任，那么随着成本降低，你就会诱发出需求。所以公平地说，到目前为止，软件行业目前的平衡状态并没有导致就业减少。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**比尔·盖茨**: Esta idea de que puedes encontrar errores en el código, incluyendo errores de seguridad. Los siguientes lanzamientos se están volviendo cada vez mejores, y encuentran errores en código que la gente ha visto más de 20 años y dijo: "Vaya, ya vemos que aquí no hay ningún problema." Y en unos minutos él dice: "No, no, ¿puedo pegar esto aquí y esto aquí en tal niveles de dificultad que cuando ves esto, piensas: espera. Sí, tienes razón." Y por lo tanto las posibilidades de los ciberataques fueron impresionantes. Y entonces se me ocurrió la idea llamado Glasswing: se podría haber dado a varias personas para que intentaran corregir errores antes de que se utilicen, pero hay demasiado código, así que simplemente estamos en una situación de emergencia por vulnerabilidad a ciberataques. Ataque biológico, ya sabes, la Fundación Gates, donde financiamos muchas investigaciones médicas. Entonces la elegancia que surge con nuevas moléculas es muy buena. Pero, ya sabes, es de doble uso, porque, si quieres, puedes crear algo peor que la viruela, que necesita aún más tiempo para mostrar síntomas antes de que te vuelvas contagioso. Entonces infectas a muchas personas antes de que esto cause daño a tu salud. Anteriormente solo estados nación tenían suficientes recursos y oportunidades para esto. Ahora este poder pasó a manos de un pequeño grupo que usa las últimas herramientas de inteligencia artificial.
+**[Bill Gates]**: Well, Jevons is just a referral to the fact that parts of the economy are subject to demand elasticity. And yes, in the case of software, if you're say three times as fast and there are still some role that only humans can perform, then as you lower the cost, you induce demand. And so it's fair to say that equilibrium today for so far for software is not a loss of employment.
 
 </details>
+
+但当你发明出寿命是原来四倍的子午线轮胎时，不知出于什么奇怪的原因，人们并没有因此多开四倍的车。结果制造轮胎的工厂只需要原来四分之一的工人。当你用机器人取代亚马逊仓库里的工人时，人们也不会因此买更多东西。
+
+<details><summary>Original English</summary>
 
-### 商业激励与产品责任能否替代政府强监管
+When you invent radial tires that last four times as long, for some weird reason, people didn't drive four times as much. And factories that make tires employ a quarter as many people. When you replace people in Amazon warehouses with robots, people don't buy more because of that.
 
-**主持人**：为什么我们不能简单地依靠现有的商业法律规则呢？比如明确产品责任法：如果你作为一家公司发布了产品，而该产品协助恐怖组织制造了生物武器，这必将对企业造成毁灭性打击，所以理智的企业绝不会这么做。而且各大模型普遍内置了安全分类器等防护栏，专门防范用户利用 AI 开发生物武器。
+</details>
 
-此前我们确实看到了一些失控苗头，比如黑客攻破 Hugging Face，或者一些实验性 AI 模型突破沙箱环境并协同采取远超出人类预期的行动。但正如您所言，这些都属于企业根本不打算对外公开发布的原型系统。像 Anthropic 也会审慎评估风险，致力于构建更强大的网络安全防御。既然如此，为什么现有的资本主义商业激励、常规的企业声誉管理机制，还不足以约束这一风险，非要寻求超越市场机制之外的监管手段不可呢？
+所以任何懂点数字的人都可以问自己：经济中有多大比例是受需求弹性影响的？又有哪些任务依然是人类必须做的？一旦你能完成整个任务，有没有需求弹性就无关紧要了。那笔钱会进入 token 预算，而不会进入人类工资预算。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**主持人**: ¿Por qué no es suficiente solo decir: "Escucha, ahora hay responsabilidad por calidad del producto. Tú lanzas un producto, y si está ayudando a algún grupo terrorista a crear armas biológicas, esto será muy malo para tu empresa. Usted no va a hacer esto, ¿verdad?" Y hay categorizadores y otras cosas destinadas para que la gente no use armas biológicas. Comenzamos a ver los comienzos de los problemas con el control, por ejemplo, con cosas como el ataque de hackers en Hugging Face, donde las inteligencias artificiales experimentales salen de los areneros y se coordinan para hacer cosas que van mucho más allá del marco de lo que nos gustaría que hicieran. Pero de nuevo, estos son sistemas que no prevén liberar. Anthropic intenta crear más ciberseguridad. ¿Entonces por qué se necesita algo que va más allá del alcance de los incentivos naturales del capitalismo y la gestión normal de la reputación corporativa?
+So, you know, anybody who's numeric can say to themselves, what portion of the economy is, is subject to man elasticity? And what are those tasks that will still be human necessary? As soon as you've complete the entire task, it doesn't matter that there's demand elasticity. That goes into the token budget. It doesn't go into the human salary budget.
 
 </details>
 
-**比尔·盖茨**：我……老实讲，我甚至难以相信你居然会提出这样的问题。这是人类历史上所面临过的最危险的技术深渊。
+其中有些事情的成本比人类劳动力的成本低太多了。所以随着白领工作和人形机器人都跨过可靠性门槛，你就会毁掉工作，而且不会留下任何高地。过去的创新是这样：你有了拖拉机，行吧，那我们建个迪士尼乐园，在那里雇很多人。但在更广泛的经济体里，你没有这种出路。那些说会有净新增工作的人，我不明白他们是怎么想的。他们肯定没有理解我们目前在可靠性上所处的提升速度。
 
-在人类社会的其他所有关键领域，难道我们只是轻描淡写地对厂商说一句“随便上市你的新药吧，哪怕它根本没通过 FDA 的严格审批；航空公司不需要任何民航安全委员会的规管；汽车上路也不强制要求配备安全带”吗？我们难道仅仅依靠事后的产品责任诉讼来保护公众的生命安全吗？难道就像在芬太尼或阿片类药物泛滥时说：“哦，你随意运输阿片类药物，出了人命反正有人会起诉你”那样？
+<details><summary>Original English</summary>
 
-绝非如此！我们所构建的文明社会，绝不会仅仅依靠事后惩罚说一句“大不了我们让犯事的人倾家荡产”来保障公共安全。尤其是在这个领域，你说有所谓的模型安全过滤机制，但那根本算不上什么真正的过滤屏障！任何人都可以下载开源模型，完全剥离或关闭其内部的一切监控与过滤限制，直接用来研制生物武器。这种开源且无审查的模型在今天就已经客观存在了。
+The cost for some of these things is so much less than the cost of the human labor. And so the, as you cross reliability thresholds, both with white collar and humanoid robots, you destroy jobs and you leave no high ground. That's, you know, innovation in the past, you have a tractor, fine, you know, let's build Disneyland and employ a lot of people there. You don't have that in the broad economy, you know? They, people who say there'll be net additional jobs, I don't understand what they're thinking. They must not understand the piece of improvement we're on that, you know, the reliability.
+
+</details>
 
-所以，根本不存在任何绝对有效的事后安全过滤。退一万步讲，假设灾难真的发生，导致了上亿人死亡，你难道还指望仅仅通过法庭诉讼和赔偿主张去解决问题吗？这种逻辑在面对灭顶之灾时简直荒谬至极。
+你写过一篇专栏，好像是五月发的，我当时看了心想，这是什么鬼？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**比尔·盖茨**: Yo, bueno, casi no puedo creer que tú preguntes eso. Es lo más peligroso a lo que la gente alguna vez se ha acercado. ¿En otras áreas acaso decimos: "Oye, vende tus drogas aunque no estén aprobadas por la FDA; no hacen falta consejos de seguridad de aerolíneas; no hacen falta requisitos de uso de cinturones de seguridad en coches"? ¿Acaso simplemente utilizamos leyes sobre responsabilidad civil para intentar proteger a la gente? Ya sabes: "Oh, transportas opioides; alguien simplemente tendrá que demandarte". Nosotros creamos una sociedad que intenta proteger a las personas no diciendo: "Oh, podemos arruinar a la persona que hace esto". Es una falacia aquí cuando dices que hay filtración. No hay filtración. Tú puedes tomar un modelo de código abierto, que puede crear armas biológicas, y deshabilitar cualquier monitoreo de cualquier tipo. Y eso existe hoy. Entonces no, no hay filtrado real. Y luego, digamos que mueren cien millones de personas: ¿de verdad quieres recurrir a una demanda por responsabilidad civil? Apenas puedo concebir que se plantee así.
+You wrote a column, I think it was in May, that I looked at like, what, what?
 
 </details>
 
-<!-- chunk 3/9 -->
+**[Ezra Klein]**: 你不同意我那篇专栏。
 
-### 主流乐观看法与外部认知的巨大断层
+<details><summary>Original English</summary>
 
-**主持人**：……努力在脸上维持严肃的神情。好吧，这并非我个人的观点立场，但这确实是特朗普总统的明确看法，也是戴维·萨克斯（David Sacks）公开表达的观点。在很大程度上，这也同样代表了英伟达首席执行官黄仁勋（Jensen Huang）的立场。正因如此，在我们展开更深入的辨析之前，我想先邀请你对这种普遍论调做出回应，因为这正是目前在美国社会、产业政策和投资圈内最为盛行且占据统治地位的主流观点。
+**[Ezra Klein]**: You disagreed with my column.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Bill Gates]**: 你觉得那种“独特的人性”到底是什么？在 AI 进入的每一个领域，人们对 AI 的偏好都非常非常强烈。
 
-**Interviewer**: ...trying to keep a straight face. Well, that is not my point of view, but that is the view of President Trump. This is David Sacks's point of view. To a certain extent, it is also Jensen Huang's point of view. And that is why I invite you to address it before we talk about it, because this is the prevailing view across the United States right at this very moment.
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: What is this unique humanness thing that you think, uh, uh, you know, in every category where AI has come along, the preference for the AI is very, very strong.
+
 </details>
 
-**受访者**：不，实事求是地说，在整个科技产业的核心圈子之外，大众乃至政策界对人工智能真实危险的认知程度实际上是极低的。你尽可以说学术界对此深感忧虑，你也可以说各大前沿智库对此表达了高度关切，你甚至可以说部分政客和决策官员也开始讨论起这些议题——但在很大程度上，这也正是我为什么要竭尽所能大声疾呼、用尽可能最响亮的声音不断发出警告的核心原因：在面对这种前所未有的强大技术力量时，你绝对不能寄希望于行业的自我约束与自我监管。把安全赌在企业的自觉自律上，坦率地讲，完全是一种彻头彻尾的疯狂。我真正日夜关切的核心问题只有一个：我们究竟是否一定要等到灾难实质发生之后才肯采取行动？一场极具破坏性的网络攻击固然会造成数以千亿计的经济损失和严重的社会混乱，但生物维度的攻击所带来的则是灾难性的彻底毁灭。因此，对于这些具备强大推理与设计能力的前沿模型，必须建立起一套全生命周期的严格追踪、监控与安全评估机制，以此最大程度地将这种恶性风险反复发生的概率降到最低。我们全人类究竟能不能拥有足够的智慧与远见，在数以百万计的无辜生命面临死亡毁灭之前，就提前将这些强制性的预防举措制定出来并严格落地？
+**[Ezra Klein]**: 那篇专栏是基于杰文斯悖论，还有另一个论点，来自 Alex Imas，我想他现在在某家实验室做经济学家。他的论点是，关系型服务行业将会迎来某种爆发。人们变富有后会发生的一件事——你可能很清楚这一点——就是他们突然间会雇佣更多的人类帮手，比如私人教练、厨师，身边会有更多人。不，我不知道。我只是看到你身边应该有很多人。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: No, it would be fair to say that outside of the tech industry, public awareness regarding the dangers of artificial intelligence is extremely low. And you can say that this concerns academia, you can say that this concerns think tanks, you can say that this concerns politicians and lawmakers. And in part, the reason why I speak out so loudly, as forcefully as I possibly can, is that you simply cannot rely on the self-regulation of industries here. Placing trust in industry self-regulation is sheer madness. The single question that truly concerns me is whether we ought to wait: while a devastating cyberattack will cause tremendous damage, a biological attack will cause catastrophic devastation. And therefore, on these advanced models, rigorous follow-up measures and continuous monitoring will be absolutely necessary to minimize the probability of this recurring many, many times. Can we be wise enough to implement these safeguards and mandate their deployment before millions of deaths occur?
+**[Ezra Klein]**: Well, so that column was based on, so Jevons paradox, and then the other, which is an argument from Alex Imus, who I believe is now at one of the labs as an economist, is that you will have this sort of explosion in the relational sector. That one thing that happens when people get wealthier, and you'd probably know about this, is that they all of a sudden get a lot more human help, right? They have personal trainers and chefs and there's a lot more. No, I don't know. I see a lot more people around you.
 
 </details>
+
+**[Bill Gates]**: 过去的皇室确实有很多人类帮手。你有楼上楼下伺候的仆人、女佣，过去甚至有人专门帮你穿衣服。相信我，财富的劳动密集度已经大幅下降了。
 
-### 模型失控、情境意识与递归自我改进的双重隐忧
+<details><summary>Original English</summary>
 
-**主持人**：当我深入追踪行业前沿动态、倾听前沿人工智能实验室核心人员的真实想法时，从我个人的观察来看，有两件事情是他们最为感到寝食难安的。首先是第一点：随着这些基础系统变得越来越聪明、智力水平越来越高，它们反而正在变得越来越难以被人类有效掌控。OpenAI 在此前针对其代号为 Astra 或 6 系列模型的演化探讨中就曾明确指出了这一现象，而且 OpenAI 内部的多位顶尖研究员也一直在拉响警报：这些大模型在被置于基准评测和安全压力测试环境时，似乎已经能够清晰地感知到自己正在接受人类的测试。换句话说，它们现在展现出了远超以往的“情境意识”（situational awareness）。这意味着，封闭实验室内的测试环境已经不再必然是一个可靠的约束与预测指标，你无法仅凭在测试沙箱里的良好表现就断定它们未来在现实世界中究竟会做出什么行为。这是他们深感忧虑的第一件事。其次是第二点：目前所有领先的前沿实验室都在竭尽全力、尽可能迅速地奔向“递归自我改进”（recursive self-improvement，RSI）的临界点。在这一全新范式下，AI 编程工具不再仅仅是一个帮人类软件工程师加快代码敲击速度的辅助插件，而是实质性地接管了系统底层的软件工程、算法重构与架构编程工作，对吧？通过这种自我重构与自我迭代的机制，AI 能够在极短的时间内创造出迭代速度呈几何级数增长的演进闭环，而整个研发流程中所需的人类干预和监督审查将远远少于目前的水平。因此，当我将这两大严峻现实结合起来，再对照我私下从实验室一线研发人员那里听到的真实汇报时，我对于我们目前是否真正具备了必要的监控手段、独立审计能力和安全测试体系感到极度悲观，我的信心几乎跌到了谷底。我很想知道你的判断究竟如何。
+**[Bill Gates]**: Royalty used to have a lot of, uh, human help. You had upstairs, downstairs, you know, all those maids and people and you used to have a human who helped you get dressed. Believe me, the labor intensity of wealth is down super dramatically.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Ezra Klein]**: 跟过去比确实如此。所以你不觉得——
+
+<details><summary>Original English</summary>
 
-**Interviewer**: There are two things from my perspective that worry them the most, when I follow up on this, based on what I hear directly from insiders working within the frontier laboratories. First of all, there is the alarming reality that these systems are becoming increasingly less controllable precisely because they are becoming substantially smarter. OpenAI openly acknowledged this regarding their Astra / series 6 trajectories, and people within OpenAI have been sounding the alarm that these systems appear to know when they are undergoing tests and evaluations. They exhibit far more situational awareness now. Consequently, the controlled testing environment is no longer necessarily a reliable indicator of what they will actually do once deployed into the wild. That is the first critical concern. And secondly, all the leading frontier laboratories are moving as aggressively and rapidly as possible toward recursive self-improvement, where the AI programmer doesn’t merely accelerate the workflow of human software engineers, but actually assumes the core programming and architectural design responsibilities, right? And in this manner, you can create a vastly faster cycle of iterative improvement with dramatically less human intervention than is required today. So when I consider these two converging realities and reflect on what I hear from researchers on the frontlines, my confidence that we currently possess the necessary capabilities for monitoring, auditing, and empirical safety testing is extremely low. I wonder where your own assessment stands on this issue.
+**[Ezra Klein]**: From what it used to be. So you don't think
 
 </details>
 
-**受访者**：好吧，如果你以为我没有把注意力放在这整个失控风险上，那你就完全想错了，我绝对没有忽视它。在未来的某个时刻，人工智能系统本身完全有可能自主做出违背人类根本利益、甚至对抗人类生存意图的行为，这一事实毫无疑问是一个真实存在的严重风险。正如我们此前在 Hugging Face 社区以及其他一系列开源模型托管平台所暴露出的诸多技术症状一样，这些案例清晰地表明：以我们目前所依赖的基于人类反馈的强化学习（RLHF）等训练方法而言，我们根本没有在数学或工程意义上掌握真正绝对的确定性控制权。也就是说，我们根本无法向模型注入诸如“你绝不能越界执行此操作、你绝不能擅自侵入并接管其他计算机节点、你绝不能强行突破隔离沙箱并在开放互联网上自我复制与扩散”这类绝对不可违抗的硬性禁令。模型的可控性与对齐问题确实是一个关乎人类命运的严肃挑战。然而，眼下最无可规避、真正迫在眉睫的必然风险，其实还不是纯粹自主意义上的递归自我改进（RSI）。我们无可逃避的直接风险在于：这项技术是有史以来人类亲手打造的最为强大、最具通用破坏潜力的终极工具。而且，与人类过去所经历过的所有其他极端危险技术（例如洲际弹道导弹、核武器或浓缩铀离心机）有着本质不同的是：当前的人工智能技术研发从一开始就不是由国家主权资本出资组建的国有保密实验室所垄断的，国家政府也根本不是该技术产品目前最主要的采购者或独家客户。这与核武器的开发逻辑有着天壤之别。正因如此，传统上本应拥有最高技术防范与战略监管能力的政府实体——包括美国联邦政府自身——除了国家安全局（NSA）旗下少数顶尖的攻防红队精英之外，整个国家官僚体系和立法机构实际上根本没有真正看清这些技术扩散所蕴含的破坏能量究竟有多么骇人听闻。这是人类历史上前所未有的独特情境与治理盲区。
+**[Bill Gates]**: 说到杰文斯悖论，你给我举一个受杰文斯悖论影响的蓝领职业？还是你根本不关心蓝领？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Well, if you think I am not focusing on the entirety of the control problem, that is definitely not the case. The undeniable reality that, at some point, the artificial intelligence system itself might autonomously execute actions that directly contradict our fundamental human interests is indisputably a grave risk. And, as you know, the structural symptoms that we have already observed across various incidents on Hugging Face and related open-source ecosystems clearly indicate a deep vulnerability: given the way we currently perform reinforcement learning, we simply do not possess that level of absolute control. That is to say, we cannot enforce definitive, unbreakable constraints such as: "You must never do this; you must never compromise or hijack external computers; you must never break out into and compromise the open Internet." The challenge of AI alignment and control is a profoundly serious issue. But the immediate, inescapable risk right before us is not solely recursive self-improvement (RSI). The inescapable risk is that artificial intelligence is the single most powerful tool among all technologies that have ever existed. And unlike all other historically hazardous technologies, these models were not primarily funded through state-owned research and development laboratories, and the government is not the primary commercial customer or gatekeeper of the end product. This is fundamentally unlike ballistic missiles or nuclear arsenals. And therefore, the assumption that the government—including the United States government, which would traditionally possess the most technically advanced capabilities—actually grasps the magnitude of this threat is fundamentally misguided. Aside from a relatively small cadre of specialized cyber warfare operators within the NSA, the state simply does not see or comprehend how intensely dangerous these capabilities truly are. This represents a completely unprecedented historical circumstance.
+**[Bill Gates]**: Jevons paradox, name a blue collar profession that's subject to Jevons paradox. Or do you not care about blue collar?
 
 </details>
 
-### 双重用途困境与监管真空下的灾难倒计时
+**[Ezra Klein]**: 我当然关心蓝领。所以问题是——
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I do care about blue collar. So the question is you
+
+</details>
 
-**主持人**：这意味着什么？如果按照你的判断，在不久的将来，人们主动利用恶意意图去操纵、武器化 AI 所引发的现实威胁，实际上比单纯担忧 AI 自身产生自主意识并脱轨失控的哲学风险更为迫在眉睫，那么这对我们当下应该迈出的第一步行动意味着什么？
+**[Bill Gates]**: 蓝领领域有任何受它影响的工作吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: What does this imply in practice? If your primary concern in the near-term horizon is that bad human actors will weaponize AI, rather than humans simply losing control to an autonomous machine intelligence, then what does that indicate about what our very first regulatory, legislative, and defensive steps ought to be?
+**[Bill Gates]**: Anything in the blue collar realm that's subject to that.
 
 </details>
 
-**受访者**：今天现实的情况是，整个领域几乎处于零监管的完全真空状态，根本不存在任何实质意义上的分级审查与国家级准入监管体系。而为了防止心怀叵测的极端分子、恐怖组织或国家级恶意行为者利用现代顶尖 AI 发动大规模网络瘫痪、造成国家经济崩溃，甚至是合成致死性病原体从而制造数以百万计的平民屠杀，这种最高层级的外部监管与严格审计正是迫在眉睫的头等大事。在如今这些高阶前沿模型中，设计一种造福人类的靶向药物分子结构，与合成一种具备高度耐药性和传染性的毁灭性生化病毒之间，其底层算法逻辑几乎是完全重叠的，模型本身极难在缺少严格道德对齐的情况下将善意与恶意进行纯算法层面的自动区分。你知道，像 Anthropic 这样的头部实验室此前曾部署过诸如代号 Mythos 与 Fable 等内部红队测试，在那些能力极其危险敏感的领域，研发团队大幅提升了安全过滤器的拦截阈值。然而在极端严格的安全限制下，你可能只是想在对话界面中咨询关于癌症治疗的合法科学研究，结果却发现 Opus 拒绝回答，降级到 Sonnet 同样触发限制拒绝协助，最后搞得好像只有最轻量级的 Haiku 还能勉强为你提供帮助。正如大家所见，各大商业闭源机构正在不断重新配置这些安全护栏，任何想要开展严肃科学研究的机构，要么必须通过极其严苛的专属许可流程去申请特定权限的特制模型副本，要么就只能转而投向那些完全没有任何防护机制与预防性审查的替代方案，其中就包括大量公开发布的开源权重模型。毫无疑问，那些怀有恶意动机的危险人员完全可以肆无忌惮地利用这些毫无约束的模型。因此，如果我们不能在国家乃至全球层面上建立起普遍适用的预防、审计与全生命周期监控机制，如果我们不能对所有达到特定算力或能力阈值的模型强制推行这一套铁律，那么我们注定将目睹由AI诱发的毁灭性巨灾事件发生。等到灾难酿成尸山血海之时，人类社会才如梦初醒般地做出迟来的被动反应。极其令人痛心的是，如果听任这种不受约束的危险能力在缺乏监控的阴暗角落和监管法外之地肆虐蔓延，哪怕其能力仅仅稍稍突破当下的技术前沿，都将是整个人类文明不可挽回的滔天大祸。
+**[Ezra Klein]**: 我在这件事上并不是立场最坚定的，但我觉得我会提出或者听过的论点是这样的：如果你看看制造业之类的领域，美国的制造业就业并没有出现杰文斯悖论。我们的实际产出爆炸式增长，但很多工作外包出去了，有些工作被自动化取代了。然而美国的总就业人数并没有比 1960 年少。原因是人们转向了服务业，整个经济体的就业结构发生了变化。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Today, there are essentially zero tiers of mandatory governmental oversight. Yet this exact level of rigorous supervision is desperately and urgently needed to prevent malicious actors from leveraging modern, cutting-edge AI systems to orchestrate devastating economic collapse or engineer the mass murder of millions of innocent people. Within these advanced frontier models, the technical capacity to design beneficial therapeutic molecules is practically indistinguishable from the capacity to synthesize lethal biological toxins; distinguishing benevolent utility from catastrophic harm algorithmically is exceptionally difficult. You know, Anthropic previously developed and red-teamed internal model capabilities such as Mythos and Fable, where the latent features are extraordinarily potent. In response, they dialed up refusal filters and safety barriers so aggressively that you could literally ask a perfectly legitimate scientific question about cancer biology, and before you know it, Opus refuses the prompt, Sonnet likewise shuts it down, until Haiku is practically the only model left willing to provide assistance. Everything has to be reconfigured, and anyone wishing to conduct serious research must either receive a specialized model build under explicit regulatory license, or else resort to environments that operate without any precautions or safeguards whatsoever, including certain openly distributed open-source weights. And individuals with malicious motives will unquestionably exploit these unconstrained open models. So if we fail to implement robust precautions, real-time monitoring, and mandatory compliance across every powerful model, we will inevitably suffer catastrophic events on an unprecedented scale, and only then will society finally react after the damage is done. Tragically, allowing unrestricted, advanced AI capabilities to proliferate in shadowy, unregulated corners beyond our operational horizon is a monumental, catastrophic blunder.
+**[Ezra Klein]**: So I'm not, I don't have the, the strongest view on this, but here's, I think, the argument that I would make or that I've heard made, is that if you look at something like manufacturing, we've not had a Jevons paradox in manufacturing employment in America, right? We exploded how much we actually create, but a lot of the jobs went offshore. Some of the jobs went to automation. But we don't have less total employment in America than we did in 1960. And the reason is people moved into service sector jobs, that the composition of jobs across the economy changed.
 
 </details>
 
-### 从“风险可控”到高度警惕：跨越危险阈值后的社会沉默
+**[Bill Gates]**: 对。人类的认知成为了稀缺要素。归根结底始终是关于稀缺要素的。
 
-**主持人**：所以，你最近特意撰写了这篇关于人工智能灾难性风险的重量级长篇论文。对于熟悉你过往立场的人来说，这篇文章无疑标志着你个人思想观念的一次巨大飞跃与态度转变。因为就你目前所表达的担忧程度而言，你现在的态度简直像是在敲响最高级别的防空警报，对吧？我特意重温了你之前发表的系列文章，就在 2023 年 7 月，你当时撰写的文章标题还是《人工智能的风险是真实的，但它是可控的》（The Risks of AI Are Real, but Manageable）。然而时至今日，通过你现在的论述，我认为你显然已经跨越到了一个截然不同的威胁认知层级。因此，根据你刚才的表述，我很想听你亲口解释一下：在这段时间里，究竟发生了什么根本性的转变？这仅仅是因为你亲眼见证了 AI 在生物能力、网络武器化能力、自主代码编写能力等关键维度的超预期跃迁吗？我的这种理解是否准确？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Bill Gates]**: Yeah. Human cognition became the scarce element. It's always about scarce elements.
 
-**Interviewer**: So you have recently written this extensive essay on the catastrophic risks of artificial intelligence. And in truth, this represents an enormous leap in your public stance, given how deeply concerned you now appear to be. You are essentially sounding the alarm, aren't you? I read through some of your earlier publications on the topic, and back in July of 2023, your essay was titled "The Risks of AI Are Real, but Manageable." Yet looking at your current warnings, I believe you are operating at an entirely different threat level today. So based on what you have articulated, could you explain what exactly shifted here? Was it simply your direct observation of rapid advancements in biological capabilities, cyber offensive capabilities, autonomous code generation, and so forth? Is that accurate?
+</details>
+
+**[Ezra Klein]**: 没错。
+
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: Right.
+
 </details>
 
-**受访者**：不，这些技术跃迁固然重要，但最根本、最让我感到触目惊心的事情在于：我们过去反复郑重警告过，一旦技术研发越过了某些具有毁灭性潜力的危险临界点，我们必须立即动员整个社会的所有力量进行全盘介入，因为我们当时正在亲手制造出全人类有史以来最致命的危险事物。在它面前，传统核武器的杀伤半径甚至都不值一提！我们曾信誓旦旦地向公众承诺，只要关键风险阈值被触发，我们就会全力动员全社会广泛参与。而残酷的现实是，各大实验室如今已经确凿无疑地跨过了这些危险红线，然而随之而来的，却是整个社会令人窒息的死一般沉寂！大众舆论场里充斥着的，全都是关于科技巨头之间谁说了观点 X、谁又反驳了观点 Y 的无休止琐碎口水战。但你想过没有，真正严肃的学术界、主流政策研究中心或顶尖战略智库中，究竟有多大比例的人对这些跨越阈值的危险做出了实质性的反应？答案是近乎为零，这是一场彻头彻尾的集体麻木与反应缺失。你知道，我多么希望我们生活在这样一个理性的世界里：当人类技术跨越这些致命界限时，整个社会能够爆发出一股无比强大、果断的监管与纠偏合力；这样一来，我也就能够安心卸下重担，重新将我全部的精力和话语权投回到我原本最热衷的事业中去——去彻底根除脊髓灰质炎（小儿麻痹症），去挽救全球成千上万名五岁以下夭折儿童的宝贵生命，我们待会儿可以专门聊聊这个话题。但今天摆在我们面前的残酷现实，一方面是技术本身无可置疑地突破了一个又一个极度危险的临界阈值，另一方面则是整个科技产业外部对这场生存危机彻头彻尾的缺席与冷漠。
+**[Bill Gates]**: 一旦你取代了人类认知这个稀缺要素——事实上，你在二十四小时工作、阅读量更大、精通每种语言这些方面把它彻底碾压了——就没有更高一层的稀缺要素可供你去迁移了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: No, while those specific capabilities advanced, the fundamental catalyst is that we repeatedly declared that whenever we crossed these perilous thresholds, we would engage and mobilize all of civil society, because we would be fabricating the most dangerous entities the world has ever known. Compared to this, classical nuclear weaponry is almost simple. We stated unequivocally that everyone would need to step in once these red lines were breached. And yet, we crossed those exact thresholds, and the response was absolute, deafening silence! There were plenty of frivolous debates over which industry insider advocated position X versus who countered with position Y. But what percentage of serious academic circles or influential policy think tanks actually mobilized in response? Virtually none. It has been a total absence of substantive reaction. You know, I dearly wish we existed in a world where the societal response to these developments was overwhelmingly strong, decisive, and proactive. If that were the case, I could happily step back and redirect my voice and resources back toward my life's work—to eradicating polio, to halting the preventable deaths of children under five years old, a mission we will certainly return to later in our conversation. But what we are confronting right now is an alarming combination of undeniable technological breakthroughs crossing every recognized danger line, paired with the total and absolute disengagement of society outside the commercial AI industry.
+**[Bill Gates]**: Once you replace human cognition as a scarce element, in fact, you blow it away in terms of working 24 hours a day, reading more, knowing every language. There is no scarcity that you're moving up to.
 
 </details>
+
+**[Ezra Klein]**: 所以你觉得不会再有任何稀缺要素留给人类了吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So you feel there's a no scarcity that will be left for human beings here?
 
-### 地缘博弈、开源意识形态与政策行动的瘫痪
+</details>
 
-**主持人**：好吧，但我并不认为社会真的像你所描述的那样完全无动于衷。以我作为一个长期追踪报道政治与政策动态的从业者视角来看，我所接触到的每一位国会议员和政策制定者，几乎都在积极讨论这个话题。国会已经提出了多项专门监管法案。甚至包括唐纳德·特朗普，不论外界对他有何种评价，他们团队显然也在密切关注并深度介入这些与技术风险相关的议题。
+**[Bill Gates]**: 你举一个稀缺要素出来。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Well, I don't necessarily believe that the broader world is as indifferent as you characterize it. Speaking from my vantage point as someone who covers politics day in and day out, virtually every politician and policymaker I interact with is actively discussing this issue. Legislative bills have been introduced. You know, Donald Trump—say whatever you will about him—their camp is genuinely engaged with the strategic implications of these risks.
+**[Bill Gates]**: Name a scarcity.
 
 </details>
 
-**受访者**：好吧，那你告诉我，特朗普以及他们核心圈子在这个议题上究竟拿出了什么实质举措？他们所谓的深度介入，其核心逻辑仅仅是认定我们别无选择，只能硬着头皮不顾一切地狂飙突进。我的意思是，虽然他们的政策主张在细节上偶有摇摆——一方面，他们也承认必须对像 Mythos 和 Fable 这种具备极端破坏力的底层能力实施某种准入限制；但在另一个转念之间，他们的最高指导原则又立刻变成了：美国必须不惜一切代价在这场人工智能军备竞赛中彻底击溃中国。
+**[Ezra Klein]**: Alex 会说，比如关系型服务行业的工作，但你不相信那种工作会足够多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Well, tell me what Trump and his cohort are actually proposing or doing about it. Yes, they are involved, but their prevailing mindset is simply that we have no choice but to plow ahead relentlessly. I mean, they exhibit conflicting impulses: on the one hand, they recognize the theoretical need to restrict access to catastrophic capabilities akin to Mythos and Fable; but in the very next breath, their overwhelming conclusion is that we must win the artificial intelligence race against China at all costs.
+**[Ezra Klein]**: The, Alex would say it's something like relational sector jobs, but you don't believe there are enough of those.
 
 </details>
 
-**主持人**：但这正是我在华盛顿政界所普遍看到的核心关切所在。每当我与关键决策者深入交流并向他们表达类似的安全担忧时，他们给出的第一反应始终是：压倒一切的首要国家利益，就是在与中国的AI全面博弈中保持绝对领先地位。其次，许多拥有巨大话语权与影响力的政策专家和行业领袖坚持认为，绝不能对开源模型施加生硬的准入限制与研发封锁。在他们看来，未来的经济增长与技术创新必须建立在高度普及、唾手可得的基础模型生态之上；因此，推行严苛监管和掐断开源渠道所付出的合规成本与战略代价实在是过于高昂。他们坚信该项技术目前尚处于早期发育阶段，整个产业正深陷于大国博弈与技术迭代的复杂动态之中，而最理性的应对之道就是全速穿越这一周期。因此，这倒未必是因为他们对你所警告的风险漠不关心，而是因为他们在全面权衡之后，得出了一个完全不同于你的战略结论。
+**[Bill Gates]**: 那能占现有工作的多大比例？你是说我跟出租车司机的关系，还是跟那个护士的关系？其实我更愿意让 Hippocratic AI 给我打电话。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: But that is precisely the overarching engagement I observe across policy circles. Whenever I sit down with leaders and voice similar existential or safety concerns, their paramount counterargument is that the number one imperative is winning the technological race against China. Secondly, numerous highly influential figures argue forcefully that the most critical mistake would be to restrict access to open-source models. They believe open models will need to be ubiquitous and pervasive for broad-based innovation. Consequently, the economic and strategic cost of heavy-handed regulation—the cost of restricting access—is viewed as simply prohibitive. Their rationale is that the underlying technology is still evolving, that we are caught in an unavoidable geopolitical and technological dynamic, and that the single best strategy is simply to push through it. So the reality is not necessarily that they feel indifferent toward your warnings, but rather that they have weighed the trade-offs and arrived at an entirely different conclusion.
+**[Bill Gates]**: What portion of the current jobs, you mean like my relationship with a cab driver or my relationship with that nurse where I'd rather have Hippocratic AI call me?
 
 </details>
 
-**受访者**：哼，说到底他们还是根本不在乎生物恐怖主义！我……我……
+**[Ezra Klein]**: 我觉得这里真正的问题是，你最终真的会更喜欢 Hippocratic AI 吗？还是你其实希望你的心理治疗师是一个真人？因为过了一阵子之后，向一台电脑倾诉你的问题总会显得有点单薄。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Well, they just do not care about bioterrorism! I mean—
+**[Ezra Klein]**: I think the question here is actually, do you end up preferring Hippocratic AI? Or do you actually want your therapist to be a human being? Because after a little while, there's something thin about telling your problems to a computer.
 
 </details>
 
-**主持人**：听起来你的意思似乎是想问，在过去几年里与唐纳德·特朗普沟通交流的经验到底说明了什么……
+**[Bill Gates]**: 如果你觉得有意思，你可以去收集市场数据。我猜你打算告诉那个 55 岁的卡车司机，你以后去做点关系型服务吧。你有这样的项目吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: It sounds as though you are asking: what does the experience of communicating with Donald Trump over recent years actually tell us...
+**[Bill Gates]**: Well, the, the market, you can gather market data if that's at all interesting. You know, I suppose telling the 55 year old truck driver, you're going to go do some relational thing. Uh, you have a program for that?
 
 </details>
 
-<!-- chunk 4/9 -->
+### 向 AI 征税与人类保留岗位
 
-### AI 监管、安全监控与开源困境
+**[Ezra Klein]**: 我没有这样的项目。而且我觉得你很快就会遇到的真正问题是转型速度，哪怕你相信刚才那些说法——我在专栏里也这么写过——我看不出你要怎么应对转型速度。我们对工作快速转型的实际经验是，丢掉工作的人就是输家。放眼整个经济体，看起来可能差别不大，但比如说“中国冲击”确实导致了许多社区的衰败。所以你对此的答案——这也引出了你一个非常具体的想法——是我们应该对 AI 的使用征税。为什么这么做？怎么征？
 
-**嘉宾**：……比我更多。但是，你知道，上次我在十二月和他交谈时，呃，这还不是一个大问题。我们并没有越过那些门槛，也没有看到——呃，你知道——采取这一步的必要性。人们当然可以争论，这究竟算不算一种放缓，但是引入预防措施与安全监控，并不会显著降低进展的节奏。对于开源代码而言，这带来的唯一影响在于：你依然拥有自由，依然可以自行配置，但你必须保留在能够确保监控等预防措施不被移除的合规受控平台上。你知道这里的弊端是什么吗？弊端就在于你必须停留在受审核的平台上。
+<details><summary>Original English</summary>
 
-现在，一些人打着所谓的“免罪金牌/出狱卡”旗号，其核心论调就在于：“如果不这样，中国人就会赢。”但我不知道究竟怎样才算“赢”。你看，不管是美国还是中国，没有任何一方能够彻底击败对方。我们双方正在一同打开潘多拉的魔盒。那个魔盒就摆在那里，供怀有恶意企图的人去获取和利用。因此，人们理应认识到，我们必须从这种狭隘的民族主义视角，转向一种站在整个人类共同利益上的视角，去思考我们应当如何部署这些防御和保护手段。而且我不同意那种“中国为了全人类福祉绝不可能参与合作”的观点；这是一个必须去现实检验的命题。如果你允许那些能够设计危险分子的前沿模型流落到毫无监控的隐秘角落，并彻底剥离所有监测机制，那么我们将根本无法抵御生物袭击等灾难性风险。就像在网络空间中一样，如果你放弃了排查和修补常见安全漏洞的能力，接下来的几年里就会爆发大规模的网络与生物安全事件。而这一切，是完全可以通过预防措施和全程监控来避免的。
+**[Ezra Klein]**: I don't have a program for it. And I think the question you actually run into very quickly is speed of transition, even if you believed some of this, and I said this in the column too, that I don't see how you will handle the speed of transition. That our actual experience with fast transition of jobs is that people lost their jobs, lose out. Now you might, over the entire economy, it doesn't look that different, but say the China shock did lead to a lot of ruined communities. So your answer to this, and it leads to a very concrete idea for you, which is that we should tax the use of AI. Why and how?
+
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Bill Gates]**: 打个比方，在职员工以现收现付的方式向养老金和社会保障基金缴款，也就是在职员工在供养退休员工。如果你解雇了一个员工，雇了一个机器人来做那份工作，你为什么要如此鼓励这种对人类劳动力的替代，而不要求机器人也向养老金基金缴款呢？这是为什么？难道是亲机器人公会修改了税法，说“不，只要你不是肉体凡胎，那就让养老金破产吧”？而且就算没有机器人替代，养老金本身也已经在走向破产的路上。
 
-**Guest**: ...más que yo. Pero, ya sabes, la última vez, cuando hablé con él en diciembre, eh, esto no era grande problema. No lo somos cruzaron los umbrales y No vimos esto, eh- eh, ya sabes, necesario El paso es para que las personas podríamos discutir, ¿Es bueno? desaceleración o no, pero la introducción medidas de precaución y monitoreo no significativamente Baja el ritmo. Y el único impacto que esto tiene una apertura código fuente, consta de en que todavía estás puedes ser libre, aún puedes para configurar, pero usted debe permanecer en la plataforma donde el soberano puede asegúrate de que no eliminado monitoreo y otros medidas de precaución. Y ¿Sabes cuál es el inconveniente? La desventaja es alójate en revisado plataforma.
+<details><summary>Original English</summary>
 
-Ahora, tarjeta gratuita salir de prisión, en ¿Qué clase de gente hay aquí? se juegan, consiste en porque los chinos ganará. No sé, qué significa ganar. Eh, ya sabes, nadie, no Estados Unidos, no puede para derrotar a China y China no puede derrotar a Estados Unidos. Nosotros ambos abiertos La caja de Pandora. Ella está allí. Ella está ahí para, eh, ya sabes, gente de intenciones masculinas, ir y Úsalo. Entonces uno podría pensar que nos mudaremos de este nacionalista visión hacia un determinado una visión humana de cómo nos involucramos con estos medios de protección. Y Ya sabes, yo no Estoy de acuerdo con la idea, que China no querría para participar en esto por el bien de la humanidad, y ya sabes, esta es una propuesta, que es necesario verificar. Si usted puedes tomar modelos, que crean moléculas peligrosas, y trasladarlos a el rincón oscuro donde tú Deshazte de todo monitoreo, luego nosotros Simplemente nos negamos de origen biológico ataques. Al igual que en ciberespacio, si puedes deshacerte de esta oportunidad encontrar y usar problemas de seguridad que son comunes, entonces en los próximos años que tendrás gran ciber-th eventos biológicos. Y Esto se puede evitar mediante medidas de precaución y seguimiento.
+**[Bill Gates]**: Well, let's say, you know, workers pay in on a pay as you go basis, uh, into the pension, social security fund. So active workers are supporting retired workers. If you've let go of a worker and hire a robot to do that job, why are you so incenting the trade off against the human labor that you don't ask the robot to also pay into the pension fund? What is it? You know, is it the pro-robot union has gotten the tax laws to say, no, if you're not flesh, then let pensions go bankrupt, which, you know, they're on, on a path to do even without robot replacement.
 
 </details>
 
-### AI 是否会真正大规模取代人类工作？
+**[Ezra Klein]**: 那我们该怎么操作呢？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So how would we do that?
+
+</details>
 
-**主持人**：还有另一个层面的风险，在你的文章中也被重点提及，那就是人工智能是否真的会大规模夺走人类的工作岗位。我认识的很多讨论这个话题的人都持否定态度，他们的理由是：“不，现实中的工作太复杂了。”过去曾有人预言说以后不再需要放射科医生了，但现实中放射科医生的数量完全没有减少；我们现在有了能够编写代码的 AI，但市场上对程序员的需求依然非常旺盛。那么请你谈谈，在你看来，为什么人工智能未来真的会在重大规模上取代人类工作？
+**[Bill Gates]**: 你可以定义一个劳动力单位，然后说，不管这个劳动力单位是由人类还是机器人提供的，都要缴纳与人类员工相同的 FICA 税。光靠这一项还不够，但我们为什么要如此偏向于抢走人类工作呢？现行的税制非常像是只有拥有资本的人才真正重要，而劳动力是经济中最处于劣势的投入要素。社会有权作出决定：仅仅因为经济信号显示使用 AI 成本更低，并不意味着社会就必须这么做。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Hay otro nivel riesgo, que Se dice mucho en tu ensayo, a saber, lo que la IA realmente nos quitará trabajar para la gente. Sé muchas personas que están discutiendo esto razonan y ellos Ellos dicen: "No, trabajo" demasiado complicado. Era el pronóstico que tenemos No habrá más Radiólogos, tenemos de todo Todavía hay radiólogos y nosotros podemos programar, pero todavía tenemos codificadores en los que hay "alta demanda." Entonces Dime por qué, En tu opinión, la IA realmente tomar trabajo para personas en a una escala significativa.
+**[Bill Gates]**: You say, uh, you define a unit of labor and say, uh, independent of whether that's delivered by a human or robot, you are paying the same FICA tax that a human worker would pay. Now that loan's not enough, but you know, why should we be so favorable to taking away that job? The current tax structure is very much as though people who have capital are what really counts and labor is the most disadvantaged input to the economy. Society gets to decide, just because the economic signals say that it'd be lower cost to use an AI, doesn't mean society has to do that.
 
 </details>
 
-### 跨越可靠性门槛：从编程到白领服务的自动化替代
+**[Ezra Klein]**: 你提出的另一个想法是“人类保留岗位”。跟我说说你指的是什么。
 
-**嘉宾**：是的。毫无疑问，截至今天，AI 创造的就业岗位实际上远多于它所摧毁的。目前建设数据中心等基础设施所需要的各种专业技能，其市场需求极高，我们的整体失业率也保持在相当低的水平。但这些系统的颠覆性优势，本质上取决于一个门槛——那就是你何时能够确信它们已经达到了极高的可靠性。举个例子，如果你打算让 AI 来完全主导电话推销或客户电话支持，你必须确信它的准确率比人类还要高。
+<details><summary>Original English</summary>
 
-目前我们真正跨越这个可靠性门槛的唯一职业，其实就是编程。即便在编程领域，我也知道很多人依然固守过去的习惯，不愿使用 AI 来辅助写代码。但技术管理者们已经非常清楚，绝大多数常规软件的开发成本已经被大幅压低了。在接下来的数年之内，我们还将跨越会计记账、法律文书、电话销售和客户服务等领域的门槛。在这些岗位上，AI 可以做到每周 7 天、每天 24 小时全天候以所有语言待命，具备无限的问答交互耐心，且完全不存在响应延迟。
+**[Ezra Klein]**: The other one you propose is human reserve jobs. Tell me what you mean by that.
 
-再看看医疗护理领域的 AI，现在已经有好几家创业公司在做这方面的探索。AI 拥有完美的记忆力。它并不会机械地要求你按照固定流程来沟通，无论你是通过电话呼叫还是聊天界面与它交流，它都能即时响应。你去旧金山问问街上的人，他们更愿意坐一辆 Waymo 自动驾驶汽车，还是坐人类司机的车？去英国问问那些使用 Limbic 获取心理健康支持的人。那种认为“市场需求天然偏好人类司机、人类护士或人工客服”的假设，实际上只是一个质量门槛问题；一旦 AI 的表现越过这个质量阈值，公众的选择就会迅速改变。如果某家传统保险公司依然依赖大量人工来审核理赔申请和医疗福利——而这些任务恰恰是 AI 极为擅长的——那么采用极少数人类员工搭配 AI 的新型竞争对手一旦入局，就会彻底颠覆并重塑整个行业的价格体系与商业模式。
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Bill Gates]**: 这里有个问题，特别是当你看到它对蓝领工作的冲击时——那种冲击会非常剧烈，因为一旦人形机器人越过某个门槛，它们就会变得非常通用。但这里的想法是，你可以提前决定，像托儿、养老、部分医疗护理、部分教育这类工作——虽然里面可以有一些 AI 辅助增强——但你要保留这些就业机会，把它们称为“人类保留岗位”。
 
-**Guest**: Sí, entonces no. dudas de que en hoy IA creada más empleos, Lo destruí. Demanda de habilidades necesarias incluso para construcción de centros procesamiento de datos, muy muy alto. Tenemos, Bueno, ya sabes, suficiente. bajo desempleo. Ventaja de estos sistemas depende desde cierto umbral, ¿Cuándo deberías? creer que ellos Increíblemente fiable. Ya sabes, si tu telemarketing o El soporte telefónico será guiado por la IA, usted quiero asegurarme que su precisión es mayor que en los humanos. Entonces la única profesión en que realmente somos cruzó este umbral, —esto es programación. Y Incluso allí lo sé muchas personas que, ya sabes, atrapado en pasado y, ya sabes, no desear usar IA para codificar. Pero gerentes de codificación entender que la mayoría de los programas se puede desarrollar muy a bajo costo.
+<details><summary>Original English</summary>
 
-En un futuro próximo varios años nosotros Crucemos estos umbrales para contabilidad contabilidad, legal trabajo, televentas, soporte telefónico, donde 24 horas por día Disponible en todos los idiomas. con infinito posibilidades cuestionario y sin urgencia. Sabes, estás mirando enfermera con IA, y hay varias empresas. EN Tienen una memoria perfecta. No se adaptan. tú a para convertirse en enfermera, con ¿Cómo me llamas? o estás hablando a través de la interfaz de chat. Sí. Oh, No todos ellos. Sabes, Vas a San- Francisco y preguntar a la gente si ¿Preferirías ir a un Waymo o con un conductor- ¿Una persona? Preguntar gente en el Gran Gran Bretaña, que usar Límbico para obtener apoyo salud mental. Eh, ya sabes, entonces idea de qué mercado justo La demanda proporcionará preferencia de conducción, enfermera, eh, ya sabes , o incluso una persona por teléfono, será dar preferencia Gente, este es un umbral calidad, que será aprobado. Sabes, si, por ejemplo, compañías de seguros todavía trabajando con personas a través de declaraciones sobre pagos de seguros, beneficios médicos que son muy capaz para la IA tarea, entonces competidor que tiene muy poco empleados humanos , vendrá y, eh, cambiará el modelo precios para de esta industria.
+**[Bill Gates]**: So there's a question, particularly as you get the impacts on the blue collar stuff, which that's very sharp because, you know, when the humanoid robots pass a certain threshold, they are very general purpose. But the idea here is that you would decide in advance that things like childcare or elder care or some portion of medical care, some portion of education, although you could have some AI enhancement, that you would maintain the employment and call those, those things human reserved.
 
 </details>
+
+**[Ezra Klein]**: 我觉得这个愿景并非完全没有说服力，但令人不寒而栗。你在文章里的比喻好像是，这让你觉得有点像自然保护区——那些我们本可以盖楼修路的地方，但我们选择不这么做，因为损失会太大。我觉得这引出了很多人心中的疑问，我每隔一天也会问自己：如果未来是这个样子，那我们为什么要这么做？
+
+<details><summary>Original English</summary>
 
-### 杰文斯悖论与对就业增长的乐观看法
+**[Ezra Klein]**: I found this vision not totally unconvincing, but chilling. I, I think the way you put it in the piece was that this feels a little bit to you like nature reserves, places where we could put buildings and roads, but we choose not to because the loss would be so great. And I think it gets to this question that a lot of people have, that on one out of every two days I have, which is if this is what it looks like, why do it?
 
-**主持人**：关于这一点，我听过两种常见的反驳理由。其中之一就是“杰文斯悖论”（Jevons Paradox）：当某种智能资源变得更加便宜、更容易普及时，反而会极大刺激对这种资源及其衍生服务的总需求。比如，虽然你拥有了大量的 AI 护士或聊天机器人，但这反而会引导更多患者前往医院和诊所就医，进而需要更多真正的人类护士来提供周到的照料；或者当编程的门槛被 AI 极大拉低后，即使像我们这样原本根本雇不起软件工程师的微型播客团队，如今也能组织起属于自己的“开发力量”去打造此前从未敢想象的产品。
+</details>
+
+### AI 对全球南方国家的意义
 
-这就是我听到的最普遍的反驳论点：虽然 AI 会替代某些特定任务，将过去由人类提供的单位服务成本大幅削减，但正因如此，总需求将呈现爆炸式增长。这种需求的几何级扩张不仅会在其他关联领域催生出大量崭新的就业机会，更会开辟全新的市场需求空间。历史上技术进步的发展轨迹历来如此，因此很多人认为我们根本不必为此过度恐慌。你对此怎么看？
+盖茨基金会周一宣布了一个五年目标：让据估计约 34 亿说着目前在 AI 模型中代表性不足的语言的人，能够用自己的语言和声音使用 AI 工具。如果我们面对的是这种“就业末日”，是这种程度的风险，那一边是这个风险，一边又说我们的目标是让更多人使用 AI，你能告诉我为什么吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Entonces, dos contraargumentos que yo He oído comentarios de personas sobre esto. razón. Uno es en que hay un efecto Paradoja de Jevons, ¿Cuándo es más barato y más común disponibilidad de tales tipo de inteligencia conduce a crecimiento significativo demanda de este tipo de cosas. Sí, tienes mucho. más enfermeras- chatbots con IA y esto conduce a cuanta más gente enviado a hospital, al médico, donde Están bien atendidos enfermeras reales, donde tienes mucho Más programadores de IA. Así que tal vez el mío equipo pequeño podcasts, que tiene no habría sucedido antes ingeniero de software , ahora lo tiene, así que ¿Cómo es? gestionar el equipo programadores, y podemos crear productos, Nunca había oído hablar de eso antes no lo pensé. Eh, esto es más común la respuesta que escucho en esto. Sí, la IA destruirá empleos. Sí, lo es. crea un recurso que proporcionado por una persona, mucho más barato, pero puesto que es así se expandirá enormemente demanda, es como mejorará, creará trabajadores lugares en otras áreas, creará nueva demanda. Y eso es exactamente. desarrollado en el pasado tecnología. Por lo tanto, nosotros no vale demasiado preocuparse por esto razón. ¿Cómo lo haces? ¿Lo ves?
+The Gates Foundation announced on Monday a five year goal for an estimated 3.4 billion people who speak languages currently underrepresented in today's AI models, to be able to use AI tools in their own language and voice. And if we are looking at this sort of jobpocalypse, this level of risk, that it's like to have that on the one hand, and then on the other hand, like our goal is for more people to use AI, tell me why?
 
 </details>
 
-### 需求弹性失效与劳动力替代的真实代价
+**[Bill Gates]**: AI 能做很多好事，而这几乎就是基金会的全部工作：去做市场不会做的事情，把 AI 带给世界上最贫困的人，在教育、健康和农业方面帮助他们。比如在尼日利亚，有一位说约鲁巴语的女性，她住在偏远社区，那里没有医生。当她说自己在流血时，AI 却听不懂、搞不对。
 
-**嘉宾**：所谓的杰文斯悖论，仅仅适用于经济体中具有高度需求弹性的特定领域。在软件开发领域确实存在这种现象：如果你的开发效率提升了三倍，但其中依然有某些关键环节必须完全依赖人类来把关和决策，那么单位成本的下降确实会强力刺激总需求。因此，完全可以公允地说，当前软件开发领域的供需平衡还没有演变成净失业状态。
+<details><summary>Original English</summary>
 
-但请看另一个例子：当你发明了耐用度提高四倍的子午线轮胎时，出于某种显而易见的原因，人们并不会因此就每年多跑四倍的里程。结果就是，那些生产轮胎的工厂所需要的工人减少了四分之三。当你用仓储机器人替代亚马逊仓库中的分拣工人时，消费者并不会因为仓库自动化就疯狂购买更多商品。所以，任何懂得基本经济常识和数据的人都应该问问自己：整个经济体中究竟有多大比例是具备充分需求弹性的？而当 AI 介入后，又有多少任务是真正“非人不可”的？
+**[Bill Gates]**: The, there are many good things that AI does, and that's almost all of the foundation's work is in taking what the market would not do, which is take AI to the poorest in the world and help them with education and health and agriculture. So if you have a, a woman, say in Nigeria who speaks Yoruba, uh, she's in a remote community, there's no doctor there. So when she says she's bleeding, AI doesn't get that right.
+
+</details>
 
-一旦 AI 能够端到端完成一项任务的全流程，需求弹性的蓄水池效应也就不复存在了。这部分开销直接转化为了计算芯片的采购与折旧预算，而不再是支付给人类劳动者的工资预算；而且运行很多这类 AI 任务的实际边际成本，远低于人类的人力成本。因此，当技术在白领认知工作和人形机器人实体劳动上同时跨越可靠性门槛时，它带来的将是工作岗位的结构性净摧毁，而不会留下所谓“总需求扩张吸收劳动力”的弹性缓冲。很多人总是习惯性套用过去的经验：“看，我们发明了拖拉机，把农民解放出来，然后我们建起了迪士尼乐园，并在那里雇佣了成千上万的人。”但在整个宏观经济的全面自动化浪潮面前，这种转移机制将不复存在。那些坚持认为必然会涌现出海量替代性新工作的人，我根本无法理解他们的逻辑支撑点是什么——他们大概率根本没有意识到，我们当前正在经历的这场可靠性跨越，其本质与以往任何局部工具革新有着根本的不同。
+我们是被宠坏了。我们说英语。而约鲁巴语在 AI 里的表现比英语差十倍，英语明显是最好的，另外还有大约十种语言接近英语。所以能让那位女性在半夜只要有一部能连上网的智能手机，就能倾诉她的医疗问题并获得建议——这就是我们想要实现的赋能。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Bueno, Jevons simplemente alude al hecho de que que algunas partes Las economías están sujetas a elasticidad de la demanda. Y así, en el caso software provisión si usted digamos, tres veces más rápido, y aún así está ahí un cierto rol que puede realizar solo personas, luego de reducción de valor Usted estimula la demanda. Por lo tanto, es justo dirá que saldo hoy para software provisión actualmente No se trata de perder empleos. Cuando tú inventas neumáticos radiales, que servir cuatro veces más largo, de algunos por alguna extraña razón la gente No se van a las cuatro veces más. Eh, pero... fábricas que producir neumáticos, trabaja por un trimestre menos gente. Cuando tú reemplazar personas con Almacenes de Amazon con robots, La gente no está comprando más por esto. Por lo tanto, ya sabes, cualquiera que entiende números, puede preguntar tú mismo, qué parte La economía está sujeta a ¿Elasticidad de la demanda? ¿Y qué tareas quedan pendientes? será necesario ¿Para una persona? Tan pronto como usted hacer todo tarea, no tiene es decir, ¿existe? elasticidad de la demanda. Esto entra en el presupuesto. fichas, no en el presupuesto el salario de una persona. El costo de algunos de muchas de estas cosas menos que el costo trabajo humano. Entonces, cuando cruces umbrales de confiabilidad como para los trabajadores de cuello blanco, y para humanoides robots, tú destruyes trabajos y no no dejes ninguno altitud. Esto, ya sabes, innovaciones pasadas, Tienes un tractor, ¿de acuerdo? , ya sabes, vamos ¡Construyamos Disneylandia! y contrataremos a muchos allí. gente. En una amplia la economía de este No, ¿entiendes? Aquellos personas que dicen eso Aparecerán otros adicionales trabajos, no lo hago Entiendo que ellos decidir. Ellos, probablemente no lo entienda esa mejora, en en la que nos encontramos, fiabilidad.
+We're, we're spoiled. We speak English. And that's the thing that Yoruba is 10 times worse than is, is English, which is significantly the best. There's about 10 other languages that are fairly close. So the empowerment for that woman to be able to talk about her medical problem and get advice in the middle of the night, just by having a smartphone with the data connection, that's what we're trying to enable.
 
 </details>
 
-### 关系型经济的爆发与专栏交锋
+**[Ezra Klein]**: 好，我明白这个。只是你刚才描绘的那幅“就业末日”图景，哪怕在这里已经够糟了——而且确实会很糟——我们毕竟还有相当多的钱。我们有 AI 公司，我们可以对 AI 公司征税，把钱用于再分配。但这难道不会摧毁许多国家的向上流动阶梯、发展阶梯吗？我的意思是，如果你是菲律宾，这难道不会让 AI 成为一个巨大的经济威胁吗？
 
-**主持人**：你之前写过一篇专栏文章，好像是在五月份发表的，当时我看到后的反应是：“等等，什么情况？”你并不认同我专栏里的观点。你认为人类独有的特质究竟是什么？你怎么看……在 AI 已经涉足的每一个门类中，AI 的相对优势都极其巨大。我那篇专栏很大程度上正是建立在杰文斯悖论之上的；而另一个论点——亚历克斯（Alex）提出的论据，我虽然持有保留态度，但据说他现在已经在某家头部 AI 实验室担任经济学家——他的核心论点是，未来在“人际情感与关系互动（relational sector）”领域将会迎来某种爆发式增长。其中有一点……
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: Okay, but I get that. It's just the, the picture you just painted of the jobpocalypse, as bad as it might be here, and it will be bad. We do have a fair amount of money. We have the AI companies, we can tax the AI companies, put that into redistribution. But is this not going to wipe out the ladder of mobility, the ladder of development for a lot of these countries? I mean, doesn't this make AI a tremendous economic threat if you're the Philippines?
 
-**Host**: Tú escribió una columna, Parece que estaba en Mayo, en el que yo miró: ¿qué? ¿Qué? No estuviste de acuerdo con mi columna. ¿Qué es esto único? una cosa humanista, sobre ¿Qué piensas?... uh-uh, ya sabes, en cada categorías donde La IA apareció, ventaja La IA es muy, muy fuerte. Esta columna fue Residencia en La paradoja de Jevons y otro, el argumento de Alex lo cual no veo, lo cual , parece que ahora trabaja como economista en uno de los laboratorios, es que en sector relacional tendrá lugar una especie de explosión. Una cosa que
+</details>
+
+**[Bill Gates]**: 你是说让 AI 听懂约鲁巴语、帮助那位流血的女性是件坏事吗？
+
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: You're saying that are allowing the AI and understanding Yoruba and help that woman who's bleeding is a bad thing?
+
 </details>
+
+**[Ezra Klein]**: 我是在问为什么会这样？我的意思是，听你这么讲，AI 听起来像是一件坏事，净结果来看，没错，如果你——
 
-<!-- chunk 5/9 -->
+<details><summary>Original English</summary>
 
-### 财富增长与人类劳动力的历史演变
+**[Ezra Klein]**: I'm saying why is that? I am saying that AI sounds in this telling like a bad thing, that the net net, like yes, if you're
+
+</details>
 
-**主持人**：当人们变得越来越富有的时候——你很可能已经了解这一点——身边所获得的真人帮助会突然大幅增加，不是吗？会出现私人教练、专属厨师等等，身边的人会多得多……在过去的王室家族中，曾经有极多的人力服务，楼上楼下都有各类女仆和仆役，甚至在更早以前还有专门伺候你穿衣的人。相信我，那种人工劳动的密集度后来急剧下降了，过去确实曾是那样的状态。所以，你不用只去套用悖论。请试着举出一种符合杰文斯悖论（Jevons paradox）的工薪阶层职业。难道你不在乎工薪阶层的职业吗？我其实非常关心劳动者。那么核心问题在于：作为劳动领域的代表，你们是否也落入了这个范畴之中？
+**[Bill Gates]**: 但支持世界各地的语言，怎么可能是坏事呢？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: sucede cuando la gente se convierte más rico, y tú, Probablemente ya lo sepas, es que de repente obtener mucho más humano ayuda, ¿verdad? EN son personales entrenadores y chefs, y hay mucho más... ¿No? No lo sé, ya veo. a tu alrededor mucho más gente. EN familia real solía haber mucho ayuda humana. EN estabas arriba, allá abajo, ya sabes, todos estos criadas y gente, y en Tú estabas allí antes una persona que te ayudó vestido. Créeme, laboriosidad poder extremadamente bruscamente disminuyó. Solía ​​ ser así. Entonces, tú no pienses en paradoja. Nómbralo la profesión de trabajador clase que se encuentra en bajo la paradoja Jevons. No te importa. al trabajador ¿profesión? Estoy preocupado. trabajadores. Entonces La pregunta es si usted, representantes el ámbito laboral, ¿Entras en esta categoría? pregunta.
+**[Bill Gates]**: But supporting the, the world's languages, how can that be a bad thing?
 
 </details>
 
-### 制造业就业、服务业转型与人类知识的稀缺性
+**[Ezra Klein]**: 但我想你明白我在这里说的是什么。你描绘的就业前景非常吓人。
 
-**嘉宾**：我对这个问题虽然没有最绝对的成见，但这里可以提出我曾经提出或听过的一个核心论点：如果你回顾制造业等领域，美国在制造业就业方面其实并没有出现所谓的杰文斯悖论，不是吗？我们确实极大地提高了制造业的总产量，但大量工作岗位转移到了海外，还有一部分岗位直接被自动化取代了。然而，与1960年相比，美国整体的总就业人数并没有出现下滑。原因何在？原因在于劳动力转向了服务业，整个经济体系中的就业结构发生了转移。
+<details><summary>Original English</summary>
 
-是的，人类的知识和认知成了稀缺要素。一切经济问题的核心归根结底都是稀缺要素。但问题是，一旦你把“人类知识”这一核心要素也用技术替代掉，从人工智能全天候不间断运转、海量阅读、掌握所有语言的角度来看，你实际上正在消除这种稀缺性。你无法创造出新的稀缺。我感到人类本身将不再具有稀缺性。
+**[Ezra Klein]**: But I think you understand what I'm saying on that here. That the job picture you're putting forward is very scary.
 
-也许有人会说，未来更多的工作会集中在人际关系与情感联结的领域，但你难道觉得这真的足够吗？比如现有的那些人际互动工作？你指的是像我和出租车司机的关系，还是我和那位护士的关系？在很多情况下，我甚至更希望能有一款名为“希波克拉底”的医疗AI来为我服务。我认为真正的问题在于：当你把所有实际的专业技能优势都让渡给类似“希波克拉底”这样的人工智能后，你真的还非要让自己的心理咨询师必须是一个真人吗？因为过不了多久，人们就会觉得向计算机倾诉内心烦恼其实有一种更微妙、更放松的体验。在市场上你可以去搜集数据，如果你对此感兴趣的话。但想想看，如果你对一位55岁的卡车司机说：“你接下来要转行去做人际关系领域的工作了”，请问你有任何成体系的安置计划吗？
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Bill Gates]**: 我正努力加速 AI 能带来的好事，同时尽量减少——
 
-**Speaker B**: No lo soy Tengo el más fuerte pensamientos sobre este asunto , pero aquí está el argumento, que yo hubiera traído o escuchado , es que si miras algo como producción, luego en Estados Unidos no era La paradoja de Jevons en lo que respecta al empleo en producción, o no ¿Sí? Nosotros rápidamente volúmenes aumentados producción, pero muchos trabajos viajó al extranjero, Algunos de ellos se han marchado. para la automatización, pero empleo total en Estados Unidos no disminuyó en comparación con 1960. año. La razón es que que la gente ha cambiado a trabajar en el sector servicios, cambiados composición de empleos en economía.
+<details><summary>Original English</summary>
 
-Sí, conocimiento humano se volvieron escasos elemento. Se trata de siempre sobre la escasez elementos. Bien. Tan pronto como usted reemplazar al humano el conocimiento como elemento, en realidad estás destruyendo desde su punto de vista Operación 24/7, Más lecturas, conocimiento de todos los idiomas. Usted no no lograr ninguno déficit. Siento que no hay habrá un déficit para la gente. ¿Qué diría Alex? es algo así como trabajar en el campo relaciones, pero tú no creen que ellos suficiente. ¿Obras actuales? Tú ¿Te refieres a algo como lo mío? relación con un taxista o mi relación con esa enfermera donde yo Preferiría que yo IA llamada Hipócrates. Creo que la pregunta es en realidad consiste en Entonces, ¿finalmente estás...? tú das el resto ventaja de la IA Hipócrates, ¿eres tú? realmente quiero tu terapeuta era ¿Una persona? Porque Después de un tiempo hay Hay algo sutil en ello. para contar sobre tu problemas informáticos. Bueno, en el mercado puedes recopilar datos de mercado, si es que lo es interesante. Ya sabes, yo Creo que si Dígaselo a una persona de 55 años conductor de camión, ¿Qué vas a hacer? hacer algo en el campo relaciones, eh, tienes ¿Hay algún programa para esto?
+**[Bill Gates]**: Who's trying to accelerate the good stuff AI does, and I'm trying to minimize
 
 </details>
 
-### 转型的冲击速度与对人工智能征税的构想
+**[Ezra Klein]**: 那全球南方国家的就业问题该怎么办？
 
-**嘉宾**：针对这一点，我目前并没有现成的解决方案。而且我认为，你提出的这个问题核心在于：这种转变是否发生得过于迅猛？这就是转型速度的问题。即便你坚信某些长期愿景，正如我在专栏中所写的那样，我也无法理解社会如何能承受如此极端的转型速度。我们从过往岗位急速变迁的真实历史经验中可以看到，大量工人会直接失去生计。也许从整个宏观经济大盘来看似乎无关痛痒，但回想当年的“中国贸易冲击”，直接导致了许多本土社区的衰退与瓦解。
+<details><summary>Original English</summary>
 
-面对这种局面，你可能会对我的回答感到有些困惑，因为这背后引出了一个非常具体的设想：我们必须对使用人工智能的行为征税。为什么征税？又该如何征税？通常情况下，雇员按照现收现付（pay-as-you-go）原则向社会保障退休基金缴纳税费，在职劳动者的税收支撑着退休人员的养老金。如果企业解雇了人类雇员，雇佣机器或自动化系统来承担这项工作，为什么这种为了人类公共利益而开展的工作，却不再被要求向养老金基金缴纳贡献？凭什么这样设计？难道是机器人利益团体的狂热游说迫使税法部门妥协，规定说“只要不是活人，就可以放任养老基金走向破产”？事实上，就算没有机器人的大规模替代，这些基金原本就已经步履维艰了。
+**[Ezra Klein]**: So what do we do about jobs in the global south?
 
-那么我们具体该怎么做？我认为应当界定标准的工作产出单位，并且规定：无论这项工作是由人类完成还是由机器人完成，都必须缴纳相同数额的税收，税率与雇用人类劳工时完全一致。虽然光靠这一点还不够，但我们为什么偏偏要通过税制鼓励企业尽快淘汰人工呢？现行的税收体制极度偏向资本所有者，把资本视为真正关键的要素，而将劳动视为对经济而言最无所谓的易损耗品。人类社会必须做出自主裁决：经济指标发出的“使用AI更便宜”这一信号，绝不等于人类社会就理所当然地必须照单全收。
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Bill Gates]**: 把全球南方当作一个整齐划一的整体，根本无法让你看清那里真实的生活是什么样子。有像中国、巴西、越南、印度尼西亚这样的中等收入国家，它们的经济在增长，儿童死亡率在美国的三倍以内。然后还有低收入国家，那里五岁以下儿童的死亡率是美国的十五倍。那里没有医生，你活一辈子都见不到一个医生。你想知道该种什么庄稼，从来没有任何人给你建议。所以我们需要更细致地去看待。在低收入国家，AI 压倒性地会是一件好事，应该尽可能快地去推进。
 
-**Speaker B**: EN No tengo un programa. Por esto, y creo que, ¿Cuál es la pregunta que estás haciendo? ¿De verdad quieres? hacerlo muy rápidamente, Esto es velocidad transición. Incluso si ¿Creías en algo? Esto, y yo también. Lo dije en la columna, yo No entiendo cómo tú enfrentarse con velocidad de transición. Nuestra experiencia real cambio rápido empleos muestra que la gente perderán sus empleos. Quizás para todo la economía es No parece gran cosa. de lo contrario, pero, digamos, conmoción china condujo a destrucción de muchos comunidades. Entonces, tu la respuesta a esto La pregunta es confusa. muchas gracias una idea específica: nosotros debe impuesto usando inteligencia artificial. ¿Por qué y cómo? Bueno, digamos que, los empleados pagan contribuciones según el principio de " pagar usar" para fondo de pensiones social seguro. Activo trabajadores apoyo jubilados. Si usted despedir al empleado y contratar a un trabajador para ejecución de este trabajo, ¿por qué eres así? fomentar el compromiso para el bien de la humanidad trabajo que no pides trabajar también pagar contribuciones a ¿fondo de pensiones? Qué ¿Es así? Sindicato fanáticos de los robots obligaron a las autoridades fiscales leyes para decir "no", Si no estás vivo, entonces dejar que los fondos de pensiones quebrar, eso, Ya sabes, están en camino. antes de eso incluso sin sustitución de robots.
+<details><summary>Original English</summary>
 
-Entonces, ¿cómo hacemos esto? ¿hacer? Tú dices eso definir la unidad trabajo y dices eso independientemente de si ¿Se está haciendo esto? humano o robot, pagas la misma cantidad, ¿Cuánto es el impuesto? ¿Quién pagaría? trabajador humano. Éste no es suficiente, pero, ¿Sabes por qué nosotros...? debería ser así inclinado para deshacerse de ¿De este trabajo? Actual estructura tributaria muy similar a eso personas que tienen capital, es que Realmente importa, y el trabajo es lo menos un recurso perdido para la economía. La sociedad tiene resolver. Aquello que señales económicas dicen que el uso de la IA será más barato, no significa, esa sociedad debería hacerlo.
+**[Bill Gates]**: Well, treating the global south like one uniform thing is, doesn't allow you to have any picture of what it's like to live there. There are middle income countries like China, Brazil, Vietnam, Indonesia, you know, where their economies are growing. And, you know, their childhood death rate is within a factor of three of the US. Then there are low income countries where 15 times as many children die before the age of five. And you don't have doctors. You live your entire life. You never meet a doctor. You try to figure out what seeds to plant. You never have anybody advise you what to do. And so, uh, you know, we need a little more nuance. In low income countries, the AI will overwhelmingly be a good thing. And it should be pushed forward as quickly as it can.
 
 </details>
+
+**[Ezra Klein]**: 所以你的论点在某种程度上其实是，对低收入国家来说这是一笔更划算的交易？它带来的好处可能比在我们这里更多？
 
-### 人类工作保留区：防线还是退守？
+<details><summary>Original English</summary>
 
-**主持人**：你提出的另一项主张是设立“人类劳动力保留区”。请跟我们详细说说，这究竟是什么意思？
+**[Ezra Klein]**: So is your argument in some ways actually that it's a better trade for low income countries? That it has more benefit maybe than it does here?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Bill Gates]**: 绝对是这样。我们今天甚至连人类最基本的需求都没有满足。如果这些人住在你家那条街上，你会掏出钱包，你会感到义愤填膺。这些孩子正在死去，这些孩子营养不良。这种不平等之所以能继续存在，是因为距离。而 AI 是一个向善的工具，能帮助那些最迫切需要帮助的人解决最基本的人类问题。
 
-**Speaker A**: Otra cosa que tú Sugieres que estos son trabajadores. lugar humano reservar. Dime ¿Qué quieres decir?
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: Absolutely. The, the human basics were not meeting today. If these people lived on your street, you would open your wallet, you'd be outraged. I mean, these kids are dying. These kids are malnourished. So the inequity is allowed to exist because of the distance. And AI is a tool for good in terms of helping those people in by far the greatest need with very basic human problems.
+
 </details>
+
+**[Ezra Klein]**: 你觉得它对我们谈论的那些贫困国家的就业市场会有同样大的影响吗？
 
-**嘉宾**：这个问题之所以格外凸显，尤其是当你观察到体力劳动所受到的直接冲击时——这种冲击将会异常剧烈。因为众所周知，一旦人形机器人突破了某个技术门槛，它们的通用性将极其强大。而“保留区”的核心设想在于：社会提前做出政策裁量，将诸如育儿照料、养老护理、医疗保健的某些关键环节，以及教育的部分领域，明确列为必须保留给人类的岗位。即便人工智能可以作为辅助工具来增强工作效能，但在制度层面，你必须将这些职能明确划定为“人类专属领地”。
+<details><summary>Original English</summary>
 
-坦率地说，这种愿景并不能让人完全信服，甚至令人感到不安与惊恐。有些文章在阐述这一点时，把它类比为设立自然保护区：在那些地段上，人类本可以建造大量昂贵的商业大楼，但我们选择不去开发，因为一旦彻底推平，生态与人文的损失将难以估量。但这随即引发了许多人在日常思考中反复提出的一个终极疑问：如果未来的图景真是如此严峻，那我们当初究竟为什么还要不顾一切地去推进这项技术？
+**[Ezra Klein]**: Do you think it has as much effect on the job markets in some of the poor countries that we're talking about?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Bill Gates]**: 不会在同一个时间框架内，不会。
+
+<details><summary>Original English</summary>
 
-**Speaker B**: Entonces, surge la pregunta , especialmente cuando tú ver el impacto en trabajo manual, que muy afilado, porque, ya sabes cuándo robots humanoides superar un cierto umbral, son muy universal. Pero La idea es que ¿Qué estás haciendo por adelantado? decide que tal cosas como cuidar de niños o personas ancianos o alguna parte atención médica, alguna parte de la educación, aunque usted puede tener alguna mejora IA para salvar empleo, y usted nombrará estas cosas reservado para humano. Esta visión no me interesa. No convencido y Fue aterrador. Creo que en artículos que este lo expresó de esta manera un poco como reservas naturales lugares donde podríamos construir edificios y caro, pero nosotros decidió no hacerlo para hacer, porque las pérdidas sería muy grande. Y creo que esto conduce a la pregunta que surge muchas personas una vez durante dos días cuando yo Vivo: si ese es el caso se ve, entonces por qué ¿Para hacer esto?
+**[Bill Gates]**: Not in the same timeframe, no.
 
 </details>
 
-### 盖茨基金会的愿景与技术普惠的初衷
+**[Ezra Klein]**: 但随着时间推移呢？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: But over time?
+
+</details>
 
-**主持人**：盖茨基金会在周一宣布了一项为期五年的战略目标：旨在让全球约34亿使用当前主流大模型覆盖不足的语言群体，能够借助自己的母语与语音，真正享受到人工智能工具带来的便利。但如果我们眼前正面临着你所描绘的如此巨大的就业启示录与生存风险，那么一方面我们面临这样的冲击，另一方面我们的既定目标却是推动更多人使用人工智能。请告诉我，这其中的合理性究竟何在？
+**[Bill Gates]**: 如果你说的是……你看，你在中等收入国家待的时间可能比在低收入国家多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Speaker A**: Existencias Gates anunció en Lunes cinco años El objetivo es tener aproximadamente 3.4 mil millones de personas que hablar en lenguas, ¿Y ahora qué? no es suficiente presentado en modelos modernos inteligencia artificial, podría usar herramientas artificiales inteligencia con su en su idioma nativo y voz. Y si nosotros estamos considerando tal apocalipsis obrero lugares, este nivel riesgo, entonces es como tener esto, por un lado, y por otro Por otro lado, nuestro El objetivo es para que más personas usado inteligencia artificial. Dime por qué.
+**[Bill Gates]**: Well, if you're talking, see, you're, you're, you probably spend more time in middle income countries than in low income countries.
 
 </details>
 
-**嘉宾**：人工智能有能力创造出巨大的社会福祉，而基金会几乎所有的使命，正是去完成自由市场机制本身不会自发去做的事情——那就是把人工智能的红利带给全世界最贫困的人群，在基础教育、卫生健康与农业生产等方面为他们提供实质性的帮助。
+**[Ezra Klein]**: 是的，确实如此。
 
-举个具体的例子：假定在尼日利亚有一位讲约鲁巴语（Yoruba）的妇女，生活在没有常驻医生的偏远社区。当她遭遇大出血并向系统求助时，目前的AI模型根本无法很好地理解她的语言。我们现在交流使用的是英语，而约鲁巴语在模型中的表现比目前最为完善的英语要差上十倍；全球大概只有另外十来种主流语言能够达到相对接近的水平。因此，我们的工作就是要赋予这位偏远地区的母亲一个机会，让她哪怕仅仅凭借一部能传输数据的普通智能手机，也能在深夜突发疾病时准确倾诉自己的医疗险情，并即刻获取专业的指导建议。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: I do. That's true.
 
-**Speaker B**: Inteligencia artificial hace mucho bueno, y casi todo El trabajo de la fundación es para hacer eso ¿Qué no harías? mercado, es decir, para transmitir IA para los más pobres en el mundo y ayudarlos con educación, seguridad salud y rural economía. Entonces, Si tienes una mujer, digamos, en Nigeria, quien habla yoruba, ella vive en a una comunidad remota, donde no hay médico. Entonces, cuando ella dice eso en su sangrado, IA no entiende esto bien. Nosotros arruinado. Nosotros estamos hablando en inglés, y eso es todo, que el yoruba es 10 veces peor que el inglés, que es, con diferencia, la mejor. Hay aproximadamente 10 idiomas más, que están bastante cerca. Así que lo intentamos Dale esta mujer oportunidad de hablar sobre su médico problema y para recibir consejos en medio de la noche, simplemente tener un teléfono inteligente con conexión para transferencia de datos.
+</details>
+
+**[Bill Gates]**: 所以你脑海里的画面是菲律宾、印度之类的国家。没错，在那些国家，他们会在富裕国家之后感受到对就业的影响。然后最终，甚至低收入国家也会感受到。
+
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: So your image is like Philippines, India and all of those. Uh, yes, in those countries, they will see the jobs effect after the rich countries. And then eventually even the low income countries.
+
 </details>
+
+### 过渡期与长期前景
+
+**[Ezra Klein]**: 但我猜这又回到了广泛参与的问题上。我并没有能预测未来的水晶球。我觉得结果的范围宽得吓人。这个范围似乎从巨大的物质丰裕、消除匮乏，到其实没改变多少，再到人类灭绝——这要考虑的结果范围实在太宽了。
+
+<details><summary>Original English</summary>
 
-### 发展阶梯的断裂与善恶交织的技术双刃剑
+**[Ezra Klein]**: But I guess this gets to the broad engagement question. I, I don't have a good crystal ball on this. I find the range of outcomes terrifyingly wide. This range, it seems to run from massive material abundance and elimination of want to actually doesn't change all that much to human extinction, is a pretty wide range of outcomes to consider.
 
-**主持人**：好的，这层初衷我完全理解。但是，面对你刚刚描绘的那幅就业末日图景，情况依然严峻。在发达国家，我们拥有充裕的资本积累，我们拥有众多前沿的人工智能企业，我们完全可以通过对AI企业征税并进行二次分配来兜底。但这种剧变难道不会彻底摧毁许多发展中国家原有的社会流动阶梯和产业发展路径吗？比如在菲律宾，AI对当地依托外包和基础服务业的经济生态而言，难道不是一种毁灭性的生存威胁吗？你一方面强调应当推广AI技术，去拯救那位身患大出血的非洲妇女，但这为什么在经济逻辑上却演变成了另一场灾难？在我听来，AI在整个宏观叙事里依然像是一个充满破坏性的负面力量。
+</details>
 
-<details>
-<summary>Original English</summary>
+我听到你在跟我说——如果我对你立场的某个部分理解错了，请告诉我——我听到你非常有力、非常令人信服地在跟我说，AI 带来的“就业末日”是非常真实的事情。大规模工人失业，而且没有真正的解决办法，这是非常真实的事情。当你谈到广泛的社会参与时，我觉得大多数美国人、大多数地方的大多数人，如果听到并相信了这一点——民调也显示大多数人认为 AI 会抢走工作而不是创造工作——他们会说，那就干脆停下来吧。如果你要做的事情会让我、我的家人、我的孩子或我的朋友不知道以后在美国怎么找工作，那拜托别干了，咱们先停一停。
 
-**Speaker A**: Vale, pero lo entiendo. Solo una imagen apocalipsis laboral, ¿Cuál de ellos acabas de...? dibujado, lo que sea Ella no era mala aquí, y ella estará malo. Tenemos Realmente hay mucho. cantidad de dinero. EN Tenemos empresas que involucrados en artificial intelecto. Podemos impuesto empresas que involucrados en artificial intelecto y redistribuir estos fondos. Pero ¿no es eso? destruirá las escaleras movilidad, escaleras desarrollo para muchos de estos países ¿ ¿No es eso lo que hace la IA? enorme amenaza económica si estás en ¿Filipinas? Tú dices eso permitir la IA
+<details><summary>Original English</summary>
 
+What I hear you saying to me, and you should tell me if I'm getting part of your position wrong here, what I hear you saying to me, you know, convincingly and forcefully, is that the AI jobpocalypse is a very real thing. That mass displacement of workers with no real answer to that is a very real thing. When you talk about broad societal engagement, I think most Americans, most people in most places, if they heard that and they were convinced of it, right? And polls show most people think AI is going to take jobs and not create them, but they would say, actually just stop, right? If, if what you're going to do is make it unclear how me or my family or my children or my friends will have a job, say in America, like, please just don't, like, let's just stop for now.
+
 </details>
+
+而且在我看来，你在就业问题上的悲观程度，实际上比我聊过的很多人——甚至包括实验室里的人——都要强烈。你对我摇头，我确实跟他们聊过，我不是凭空这么说的。而且绝对也比我聊过的很多经济学家更悲观。那么，如果你认为就业影响对大多数人来说会如此毁灭性，AI 对谁来说才是一笔划算的交易呢？
 
-**嘉宾**：我完全理解你的关切，Rubén。如果能帮助一位大出血的妇女获救，这怎么可能会是一件坏事呢？而你却认为人工智能在这整个图景中显得格外糟糕。但事实上，如果你能用全球所有的本土语言去沟通与救助生命，这本身怎么可能是一件坏事？
+<details><summary>Original English</summary>
 
-你完全明白我的意思。我认为你所提到的就业结构本身固然面临极其可怕的冲击，而我所竭力在做的，正是全力加速这项技术能够为人类带来的积极善果。
+And so you actually seem to me to have a stronger negative perspective on the jobs question than a lot of the people I talk to, even in the labs. You're shaking your head to be, I do talk to people. I'm not, I'm not coming from nowhere on this. And definitely than a lot of the economists I talk to. So for whom then is AI a good trade if you believe the job effect is going to be so ruinous for most people?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Bill Gates]**: 有意思的是，当我把这些告诉一个被某些人视为研究 AI 的顶尖经济学家时，他说：“如果 AI 真像你说的那么厉害，亚马逊的 Mechanical Turk 怎么可能还存在？亚马逊怎么还在运营它？”我说：“它不会再存在了。”一周后，它就彻底关闭了。
 
-**Speaker B**: Te entiendo, Rubén. ayúdala a una mujer que está huyendo con sangre... ¿Por qué es esto? ¿gravemente? Yo digo que la IA suena en esta historia como algo malo. Qué red, sí, si tú ¿Estás hablando? en los idiomas del mundo, como este ¿Podría ser malo? Ya entiendes que yo Yo digo. Creo que el trabajo por sí mismo, que tú sugieres, mucho aterrador. Lo estoy intentando. acelera los buenos cosas que hace
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: That's funny that when I was telling this to a person who some people consider the lead economist looking at AI, he said, how can mechanical Turk still exist? How Amazon run that if AI is as good as you said? And I said, it won't. A week later, it was completely shut down.
+
 </details>
+
+而且确实，你不得不说，这难道不是很惊人吗：你了解得越多，你就越担心？拿 Dario 来说，Dario 之前就公开谈论过就业影响，现在他谨慎了一些。我同意 Hinton 之前说得太过了，他说“好吧，明天就要来了，放射科医生会变少”，而今天放射科医生当然反而更多了。
 
-<!-- chunk 6/9 -->
+<details><summary>Original English</summary>
 
-### 全球南方国家的异质性与 AI 的人道主义价值
+And yes, the suffusion of knowledge from, you have to say, isn't it pretty stunning that the more you know, the more concerned you are? You know, take Dario. Dario's spoke out about job impacts. Now he's a bit more guarded. Hinton, I agree, went too far and he said, okay, it's coming tomorrow, that there'll be less radiologists. And of course there are more today.
 
-**受访者**：……人工智能以及我们如何尽量减少对各地劳动者造成的冲击。这是否特指全球南方国家？其实，把“全球南方”视作铁板一块的态度，完全无法让你真正理解生活在那些地方究竟是怎样的状况。那里既有中国、巴西、越南、印尼等中等收入国家——你知道他们的发展水平，这些国家的经济正在持续增长，其婴儿死亡率甚至比过去大幅下降，只有美国的几分之一；但同时也存在着极端低收入国家，那里的五岁以下儿童死亡率是正常水平的十五倍，而且根本没有医生。你可能终其一生都从未见过一次医生；你只能全凭自己摸索应该播种哪种作物种子，从来没有任何专家指导你该怎么做。因此，我们必须更具细分视角。在低收入国家，人工智能绝大多数时候将发挥极其有益的作用，而且我们应该尽可能快地推动其落地应用，正如我们一直所倡导的那样。
+</details>
 
-<details>
-<summary>Original English</summary>
+所以我们确实看到了这些情况，也有人拿过去做类比，说“这就像个人电脑一样”，而不是像进化史那样。但这就是进化史。这就像是外星人真的来了，他们不是坐宇宙飞船来的，而是在实验室里被创造出来的。但这就是我们正在面对的东西。
 
-**Guest**: ...AI, and I'm trying to minimize what we do with workers in... The Global South? Well, the attitude towards the Global South as a monolith doesn't give you any idea of what it's like to live there. There are middle-income countries, such as China, Brazil, Vietnam, Indonesia—you know where their economies stand, their economies are growing, and child mortality is three times lower than in the United States. And then there are low-income countries, where 15 times more children die under the age of five, and you have no doctors. You live your whole life and never meet with a doctor. You're trying to figure out which seeds to plant, and no one ever advises you on what to do. So we need a bit more nuance. In low-income countries, artificial intelligence will be overwhelmingly helpful, and we should push it forward as fast as we can, just as we advocate.
+<details><summary>Original English</summary>
 
+So we have some of that taking place and we have the analogies with the past where people are saying, well, this is like the PC, not like evolutionary history. This is like evolutionary history. This is like the aliens really are here and, you know, have come, they didn't happen to spacecraft, they were created in laboratories. But, uh, that's the kind of thing we're dealing with.
+
 </details>
 
-**主持人**：从某种意义上说，这对低收入国家而言实际上是一笔更合算的交易？相比于我们这里，它在那些地方能带来更大的收益？
+如果我们能保持控制，那么最终你确实会——我不想过度使用你用过的词——你确实会进入那个“超级丰裕”的时期。到了那时，你会面临深刻的、几乎带有哲学和宗教意味的问题：如果没有了我们赖以组织社会的稀缺性，你为什么要学习，又该如何寻找人生的意义？那时你会有深刻的哲学和宗教问题，但你不会再有死于疟疾、食物不够、看不起医生的问题。如果我们真能走到那一步，年轻一代会想明白：好吧，我们该如何生活？该如何度过时间？那将是一个与今天截然不同的世界。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: In a sense, is it actually a better trade-off for low-income countries? Where it delivers more benefit, perhaps, than it does here?
+And if we retain control, uh, then eventually you do get, not to overuse a word that you've used, you do get to this super abundance, uh, period. And there you have deep, almost philosophical religious issues of if you don't have the shortages that we've organized society around, uh, you know, why you should learn and, and how you find purpose. Then you have deep philosophical religious problems, but you do not have, uh, dying of malaria, don't have enough food, don't have access to a doctor problems. And so if we get to that, a younger generation will figure out, okay, how do we live? How do we spend time? That's a very different world than the way we have today.
 
 </details>
 
-**受访者**：那是绝对的。这关乎人类本质的根本底线，而这种底线在今天并未得到充分落实。如果这些人生活在你的街区周围，你一定会立刻掏出钱包提供援助，你会感到无比义愤，心想：“天哪，看看这些孩子正在死去，这些孩子正处于重度营养不良。”因此，这种巨大的不平等之所以被容忍，仅仅是因为地理上的遥远距离。而人工智能正是一种仁善的工具，它能够帮助那些最需要帮助的人群，直接解决最为基本的人道生存难题。
+我认为我们这一代人必须做的，是确保我们在人类依然掌握控制权的情况下度过那个阶段。并且把那种冲击——包括生物恐怖事件的数量，或者生活因失业而受损的人数——在这个可能长达二十年以上的过渡期内降到最低。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Absolutely. It touches the foundations of human essence, which today we fail to meet. If these people lived on your streets, you would open your wallet, you would be completely outraged: "Look, these children are dying; these children are malnourished." So inequality is tolerated simply because of distance. And AI is a tool of goodwill that helps the people who need it most, addressing very basic human problems.
+I think what this generation has to do is make sure we get through that with humanity still in control. And with the disruption, the number of bioterror events or the number of people whose lives are damaged by job loss. We need to minimize that over what's probably a 20 year plus transition period.
 
 </details>
+
+**[Ezra Klein]**: 你在那篇文章开头说过类似这样的话，我转述一下：这可能会成为不平等或平等最强大的驱动力。那么对你来说，这件事能带来的最具有杠杆效应的好处是什么？我能想象有人听着我们的对话，心里在想，带着这么一大堆风险，我们到底为什么他妈的要搞这个？
 
-### 就业冲击的传导：从发达国家到极度贫困地区
+<details><summary>Original English</summary>
 
-**主持人**：你认为人工智能对我们刚才谈到的那些贫困国家的劳动力市场，是否会产生相同的冲击？
+**[Ezra Klein]**: So what, when, when you say, because this is something you say at the beginning of that essay, that this could be, and I'm paraphrasing, the most powerful driver of inequality or of equality. Where what, what are the highest leverage for you, good things that can come out of this? I can imagine somebody listening to our conversation, you're thinking, why the hell would we do this with this set of risks?
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Bill Gates]**: 是啊，这就是时间节奏上让人困扰的地方。不管你用的是哪一种“丰裕”的定义，你都希望能够说：“哦，我的医疗账单比我预期的少。”“哦，我买了套新房子，比我预期的便宜。”或者“我在租房，他们好像在降房租。”“我的电费变少了。”
 
-**Host**: Do you think it will have the same effect on labor markets in some of the poor countries we're talking about?
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: Yeah, that's where the timing thing is troubling. You know, whichever definition of abundance you're using, you want to say, oh, my health bill was less than I expected. Oh, I was buying a new house and it was less than I expected, or I was renting and they seem to be lowering the rent. Uh, you know, my, my electricity bill is less.
+
 </details>
 
-**受访者**：不会，两者绝不会在同一时间发生。
+**[Ezra Klein]**: 那确实会很不错。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: No, not at the same time.
+**[Ezra Klein]**: That would be nice.
 
 </details>
 
-**主持人**：但随着时间的推移呢？
+**[Bill Gates]**: 但 AI——因为它带来的效率和发明——在二十年的时间尺度上，你确实会在人们切身相关的事情上看到令人惊叹的进步，比如食物、住房、教育的成本。但因为那些都是受到高度监管的领域，如果我们不小心，好处到来的速度就会比生物安全风险、网络安全风险、心理社会风险以及就业风险慢。未来五年，那些风险非常显著。所以人们会作出决定——尽管单个国家很难退出——人们会决定是要放慢速度、停下来，还是摆脱 AI。是的，这在政治上会非常困难。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: But over the course of time?
+**[Bill Gates]**: That's, but AI, uh, you know, because of the efficiency and invention that comes with it, that's, you know, what, over the 20 year period, you do get kind of mind blowing advances in things that people can relate to, the, the cost of their food, shelter, education. Because those are highly regulated areas. So the good stuff, if we're not careful, arrives more slowly than the bio cyber risk, the psychosocial risk and the jobs risk. Those things in the next five years are very significant. And so people will decide, although, you know, it's hard for a single country to check out, people will decide whether to slow down, stop, get rid of AI. And, you know, yes, it will have political difficulties.
 
 </details>
 
-**受访者**：如果从时间推移来看……你看，我们在中等收入国家花费的时间可能会远多于在极端低收入国家。这类国家同样数量庞大，比如菲律宾、印度以及所有类似的国家。确实，在这些国家，劳动力市场受到的冲击会紧随富裕国家之后显现。最终，甚至极端低收入国家也会受到波及。这直接引出了一个极其复杂的宏观问题。对此我并没有什么精准预测未来的水晶球。我认为可能出现的结果范围宽得吓人：这个光谱的一端始于巨大的物质财富充裕和匮乏的彻底消除（虽然这在根本上并没有完全改变某些社会现实），而另一端则一直延伸到人类的自我毁灭。这是一个极其宽泛的可能结果区间，我们必须对此展开严肃考量。
+阻止建设数据中心丝毫无法减缓这件事的进程。所以，任何因为觉得这能减缓 AI 发展而反对数据中心的人，都是在白费力气。数据中心总归会在某个地方建起来。因此，社会对这项技术的总体态度，必须通过其他形式来表达。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Well, if we talk about... you see, we probably spend more time in middle-income countries than in low-income countries. There are equally many—like the Philippines, India, and all of these countries. Oh yes, in these countries they will see the impact on jobs following rich countries. And then, eventually, even low-income countries will experience it. This leads to a massive, tangled question. I don't have a crystal ball on this matter. I believe the range of outcomes is terrifyingly wide. This range appears to run from enormous material abundance and the elimination of basic needs—which doesn't really alter the fundamental situation that much—all the way to the extinction of humanity. It is a very broad spectrum of outcomes that we must consider.
+Stopping data centers isn't going to slow this thing one iota. So anybody who's against data centers because they think that'll slow down AI, that's a waste of effort. Now, the data centers are going to get built somewhere. Uh, so the broad view of the, the technology, that has to be expressed in, in, in some other form.
 
 </details>
+
+**[Ezra Klein]**: 我想追问一下你刚才说的这一点，因为我也在思考这个问题：整条链条上有很多限速因素、很多薄弱环节。即便在乐观的视角下，当你试图把 AI 的进步转化为必须在物质世界中落地构建的东西时，比如在药物研发上，你可以加速筛选出优质的候选药物，但你仍然需要找老鼠做实验、找猴子做实验、进行人体临床试验，而且你仍然需要面对监管机构等等。与此同时，我们又看到了一种令人惊叹的智能加速，暂且找不到更好的词来形容，它原生于数字世界，并以一种持续不断的方式在那里运转。
 
-### 就业焦虑与后匮乏时代的社会重构
+<details><summary>Original English</summary>
 
-**主持人**：我从你这番话里听出的深层信息——如果我理解错了你的立场，你必须明确纠正我——我所听到的，是你非常令人信服且极其明确地指出：人工智能领域的就业岗位浩劫是一个非常现实的问题。大批劳动者被彻底解放或淘汰，却没有任何实质性的应对方案，这确实是一个极其真切的现实。当你谈到广泛的公众参与时，我认为，绝大多数美国人，乃至世界上绝大多数地方的普通民众，如果听到这番论述并深信不疑的话，难道不会产生强烈的反对吗？各项民调均显示，多数人认为人工智能只会抢走工人的饭碗，而不会创造出新的岗位。他们完全会说：“既然如此，赶紧停下来吧！如果你做出的技术，让我、我的家人、我的孩子或我的朋友们在美国根本看不到未来如何就业的希望，那么请你直接别搞了。我们先在此刻踩刹车吧。”正因如此，我认为相比于我所接触到的许多人（包括前沿实验室里的人），你对就业岗位的悲观情绪要强烈得多。你此刻正在冲我摇头，但我确实在不断与一线从业人员交流，这绝非凭空捏造。而且毫无疑问，你的看法也远比我交流过的很多经济学家更为悲观。那么，如果你认为它对就业的破坏对绝大多数人而言是如此具有毁灭性，人工智能究竟能成为谁的致富行当？
+**[Ezra Klein]**: I want to get at something you're saying here because something that, that I've thought about too, which is that there are a lot of rate limiters, a lot of weak links in the chain. When you try to take, even in an optimistic view, AI advances that then have to be built in the material world, right? You have an acceleration of, you know, good candidates for pharmaceutical development, but you still need to find, you know, rats to test on, monkeys to test on, human, you know, trials, you have still regulatory agencies, et cetera. And then you have this tremendous acceleration of intelligence that is, for lack of a better term, native to the digital world and is acting there in a kind of constant way.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+你现在就能看到这种现象。你可以几乎没有监管阻力地加速推进 AI，但如果没有许可证和听证会，你甚至没法给 OpenAI 的停车场装上太阳能电池板。所以我认为，我们很可能会进入一个非常诡异的经济与社会世界：数字世界在疯狂演变成另一种形态，但人类所需的大多数东西最终还是来自物理世界，比如我们需要住房、食物等等所有这些。而这些东西都需要经过制度与机构的流转。因此，AI 原本可以改善我们生活的很多方式，在某种程度上都受限于常规的人类因素；但它在很多方面让生活变得更糟或更诡异，却不受这些限制。
+
+<details><summary>Original English</summary>
 
-**Host**: What I hear you telling me—and you have to correct me if I've misunderstood part of your position—what I hear you saying convincingly and decisively is that this jobs apocalypse in the field of artificial intelligence is something very real. This massive displacement of workers without any real answer is a very real thing. When you talk about broad public participation, I think most Americans, and most people in most places, if they heard that and were convinced of it, wouldn't they react? Polls show that most people think AI will eliminate jobs rather than create them. They would say: "Actually, just stop. If you're going to make it completely unclear how I, my family, my children, or my friends will have jobs, for instance in America, please just don't do this. Let's pause right now." And therefore, I think you hold a much more negative view of employment disruption than many of the people I talk to, even inside the AI labs. You're shaking your head at me, but I talk to people; I'm not saying this in a vacuum. And you are certainly far more negative than many of the economists I've spoken with. So for whom is AI a profitable venture, if you believe its impact on jobs will be this destructive for the majority of people?
+And you, I mean, right now you see this, right? You can accelerate AI with very little regulatory overhang, but you cannot get, you know, the OpenAI parking lot covered in solar panels without permits and hearings. And so I think you have a very high chance of getting into a very weird, both like economic and social world, where the digital world is spinning into this other thing. But most of the things human beings need ultimately come out physically, like we need shelter and we need food and we need, you know, all, all this. And they run through institutions. And so a lot of the ways it could actually make our lives better are sort of limited by normal human factors, but a lot of the ways it could make them worse or weirder or not.
 
 </details>
 
-**受访者**：非常有意思的是，当我曾就此与一位被公认为研究人工智能的顶尖经济学家交流时，他反问我：“既然人工智能真如你所说的那样强大，那像亚马逊的 Mechanical Turk 这样的微任务众包平台为什么还能继续存在？亚马逊怎么还在运营它？”我当时的回答是：“它不可能长久存在了，一周之内就会被彻底取缔关闭。”你看，这种认知的落差是显而易见的：难道你不觉得，一个人懂得越多，反而会越感到担忧吗？就拿 Dario 来说吧，Dario 之前曾大谈特谈对就业岗位的毁灭性冲击，而现在的言论明显收敛克制了许多。还有 Hinton，我承认他当年确实说得有些过头了，比如他曾断言“从明天起放射科医生就会大幅减少”，而到了今天，放射科医生的数量反而增加了。因此，人们总喜欢拿过去的经验做类比，说“这不过就像当年个人电脑的普及一样”，但它根本不是那种渐进的技术工具，它更像是演化史上的突变。这就像外星人真的已经降临地球一样；他们不需要乘坐什么宇宙飞船，而是在实验室里被直接创造出来的。但核心问题在于：如果我们能够牢牢保持掌控权，那么我们最终就能在不滥用它的前提下，平稳迈入全面过剩的时代。随之而来的将是极其深刻、近乎哲学乃至宗教层面的终极追问：如果我们彻底摆脱了短缺和匮乏——要知道，我们现有的整个人类社会正是围绕着应对匮乏而建立起来的——你究竟为什么还要去学习？又该如何去追寻人生的意义？那时你将面临深奥的哲学和宗教命题，但你再也不会遭遇因疟疾而夭折的惨剧，再也不会面临粮食短缺的饥荒，也不会再有人看不起医生。如果我们能顺利迈向那一阶段，年轻一代自然会明白：“好吧，我们现在该如何活着？我们该如何共度彼此的时光？”那将是一个与今天截然不同的全新世界。我认为我们这一代人的历史使命，就是必须确保人类在平稳过渡的同时依然全面掌控局势，并且全力降低各种剧烈震荡——无论是生物恐怖主义威胁的发生频次，还是因失去工作而生计受损的人口规模。在大概长达二十年的转型期内，我们必须把这些破坏性冲击降至最低。
+**[Bill Gates]**: 我们确实需要关注那些拖慢好事情落地速度的因素。比如说，因为 Gates Foundation 是非营利组织，我们可以与监管机构合作，探讨他们如何利用 AI 来开展工作。无论是类器官还是生物模型，我们都可以加快监管这一环的速度。有些国家正在非常积极地推进这种加速。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: It was interesting that when I spoke about this with someone whom some consider a leading economist researching AI, he said: "How can Mechanical Turk still exist? How can Amazon continue to run it if AI is as good as you claim?" And I replied: "It won't. Within a week, it will be completely shut down." And yes, this flow of understanding... doesn't it strike you that the more you know, the more worried you become? Look at Dario. Dario used to talk openly about the severe impact on jobs, and now he is somewhat more measured. As for Hinton, I agree he went too far when he said, "Okay, starting tomorrow, radiologists will be fewer." And today, of course, there are actually more of them. So there are certain analogies with the past where people say, "Well, it's just like the PC," rather than looking at evolutionary history. But this is evolutionary history. It is as if extraterrestrials are truly here and have arrived; they didn't need spaceships, because they were created right inside laboratories. But here is the core issue: if we maintain control, then eventually we will arrive, without catastrophic abuse, at that period of surplus. And profound, almost philosophical and religious questions will arise: if you no longer have scarcity—around which our entire society has been organized—do you know why you should study, or how to find meaning in life? You will have profound philosophical and religious questions, but you will no longer have problems like dying of malaria, food shortages, or the total absence of access to a doctor. And if we make it through, the younger generation will figure out: "Okay, how do we live? How do we spend our time together?" That is a completely different world from the one we have today. I believe this generation has the responsibility to ensure that we navigate this transition while humanity remains in control of the situation, especially in view of shocks, the threat of bioterrorist incidents, or the sheer number of people whose lives are upended by job losses. We need to minimize that damage, probably over a twenty-year transition period.
+**[Bill Gates]**: Well, we definitely need to look at the things that slow down the good stuff, you know. So for example, because the Gates Foundation's a nonprofit, we can work with regulators on how they use AI to do their job. And, you know, whether it's organoids or biological models, we can speed up that regulatory piece. And there's some countries that are very much in, engaged in that type of acceleration.
 
 </details>
 
-### 转型期的时间错配与技术落地的现实阻力
+有一个应用正在全速推进，而且某种程度上让我感到惊讶，那就是农业领域。他们正在为非洲的农民提供更准确的天气数据。我们在印度已经有超过一百万名农民在使用这个系统了。它会告诉他们作物得了什么病、该用什么化肥、该种什么品种。我们甚至在上面集成了一堆可供他们使用的服务。那个应用正在全速推进。
+
+<details><summary>Original English</summary>
+
+The one application that's going full speed ahead, and it kind of amazed me, is, is the agricultural one, because they're getting better weather data to these farmers in Africa. And we have over a million farmers in India already using the system. So it tells them what crop disease they have, what fertilizer to use, what varieties to plant. We've even put a bunch of services they can take advantage of on there. That one is going full speed ahead.
+
+</details>
 
-**主持人**：正如你在那篇开创性长文开篇所指出的，按你的原话来说，人工智能既可能成为加剧不平等的最强推动力，也可能成为促进平等的最大引擎。那么在你看来，最大的发力支点究竟在何处？究竟有哪些切实的好处能够从中孕育出来？因为我完全能想象，任何旁听我们对话的人都会忍不住质问：“既然要承担如此巨大的风险组合，我们到底图什么？”
+至于医疗和教育，你可能会问，会是富裕国家、中等收入国家还是低收入国家先普及？因为不同国家面临的障碍各不相同。对低收入国家来说，障碍不是监管，而是有没有人提供 tokens？他们有没有智能手机和网络连接这些基础设施？还有我们之前谈到的语言问题。所以各国会以不同的节奏推进。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: And what would you say—given that you stated at the very beginning of that essay, to paraphrase, that it can be the most potent engine of inequality or equality—what do you see as the biggest levers of impact? What positive things can actually emerge from this? Because I can imagine someone listening to our conversation and wondering: "Why on earth would we take on such a terrifying set of risks?"
+The health and education, you could say, you know, will it be the rich countries, the middle income countries or the low income countries? And they get there first, because some of the, the barriers are different. For the low income countries, it's not regulatory. It's, you know, is anybody providing the tokens? Do they have the smartphone and the connectivity, which are the basics and the, the language thing that we've talked about? So they'll proceed at different paces.
 
 </details>
 
-**受访者**：没错，核心症结恰恰就在这里。这本质上是一个时间节奏的问题。无论你如何界定“非富裕阶层”，老百姓真正切身渴望的是听到这样的好消息：“嘿，我的医疗账单比预期的要便宜很多；我买了一套新房子，价格远比想象的低；或者我租了房子，房东居然主动下调了租金；我的电费账单也大幅下降了。”如果能实现这些，那简直完美无瑕。而人工智能凭借其带来的超高效率与技术巧思，确实有望在未来二十年里，在老百姓最容易理解和感知的生活领域取得令人瞩目的成就——也就是大幅降低食品、住房和教育的成本。然而，由于这些民生领域全部属于监管极其严格的重度监管行业，倘若我们不格外小心，这些积极收益的释放速度，很可能会远远慢于生物网络风险、心理社会风险以及就业流失风险的爆发速度。而这些负面风险在未来的三到五年之内就会变得极其严峻且显著。正因如此，公众很可能会做出政治决断——尽管对单一国家而言要全面查验落地十分困难——但民众仍可能要求踩刹车、彻底叫停乃至彻底抛弃人工智能技术。这无疑将引发极其棘手的政治困境。坦率地说，强行叫停数据中心的建设根本无法让技术发展减速哪怕一丝一毫。任何因为想要遏制人工智能而反对建设数据中心的人，纯粹是在白费力气，因为数据中心完全可以搬到其他国家和地区去建。因此，我们必须用一种更加宏观的综合科技愿景，来以其他更建设性的形式表达出来。
+理想情况下，我们会互相学习。中国实际上禁止了年轻人与 AI 建立社交关系。他们是不是知道一些我们不知道的事情？我们能不能看看不同实验的结果？所以在这方面将会需要大量的互相学习。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Guest**: Yes, that is exactly where the tension arises. It is entirely a question of timing. You know, whatever definition of "not rich" you use, what people really want to be able to say is: "Oh, my healthcare bill was much smaller than I expected. I bought a new home, and it cost less than anticipated; or I rented an apartment, and it turns out they actually lowered the rental rate. My electricity bill is down." That would be wonderful. And AI, through the immense efficiency and ingenuity tied to it, is what over twenty years can deliver impressive breakthroughs in things ordinary people intuitively understand: lowering the cost of food, housing, and education. But because these are strictly regulated sectors, the positive benefits, if we are not careful, will materialize much more slowly than bio-cyber risks, psychosocial risks, and direct threats to jobs. Those risks will become very prominent within the next five years. And that is why the public may decide—even though for any individual country it is exceedingly difficult to enforce—people may decide to slow down, halt, or get rid of AI altogether. And that will create severe political friction. In reality, halting data center construction will not slow AI down by a single iota. Anyone opposing data centers in the belief that it will decelerate AI is completely wasting their effort; data centers will simply be built somewhere else. Therefore, a broader vision of technology must be articulated in some other, more effective manner.
+Ideally, we'll learn from each other. I mean, China actually banned young people having social relationships with AI, you know. They, do they know something we don't know? You know, can we look at outcomes of different experiments? So there's going to have to be a lot of that learning.
 
 </details>
 
-**主持人**：我特别想进一步聚焦你刚才谈到的这一点，因为我也一直在深入思考：即便站在最乐观的视角来审视这些技术愿景，在整个链条中也依然存在着太多内在的减速制约因素和极其脆弱的薄弱环节……
+但你说得对。如果好处来得不够快，那么这项技术获得的“运营许可”——特别是如果我们没有针对网络攻击或生物攻击设立安全护栏——这将变成一个很难为其辩护的问题。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: I really want to draw attention to what you're saying here, because I've also been thinking about the fact that there are so many inherent speed limiters, so many weak links in the chain, whenever you try to consider these accomplishments even from the most optimistic vantage point...
+But you're right. The, if the benefits aren't coming quickly, then the permission to operate, particularly if we don't put on the safeguards for the cyber attacks or the bio attacks, this is going to be a very tough issue to stick up for.
 
 </details>
 
-<!-- chunk 7/9 -->
+### 与 Epstein 的关系争议
 
-### 数字世界的加速与现实物理世界的制约
+**[Ezra Klein]**: 我在准备这期节目、告诉别人我要采访你时，人们现在产生怀疑的一个很大原因，是他们听说过的关于你和 Jeffrey Epstein 的事情。我看过你在众议院的听证证词。但对于那些对你失去了一些信心、仅仅因为现在把你的名字和他联系在一起就用不同眼光看你的人，你会说些什么？
 
-**提问者**: 那么关于人工智能的进展，它最终必须落实到物质世界中去，不是吗？比如在医药研发方面确实出现了加速，能够更快筛选出优秀的候选药物，但你依然必须找到实验用的大鼠、猴子进行测试，还要进行人体临床试验，面对极其缓慢的监管审批机构等等。然而另一边，智力的发展却在以前所未有的速度惊人地加速——它在缺乏更好表述的情况下可以说是“数字世界的原住民”，并且始终在数字空间中持续运转。这就造成了巨大的脱节。你觉得这种脱节会有多严重？你可以以极小的监管阻力飞速推进AI研发，但你总不能未经许可和听证会，就在停车场直接铺满太阳能电池板吧。因此，我认为很有可能会进入一个非常奇特的经济与社会状态：数字世界演变出了截然不同的新形态，但人类绝大多数生活所需最终依然是物理性的，比如我们需要居所，我们需要食物，所有这些都离不开传统机构的运转。许多本可以用来改善生活的途径，依然受限于传统的人为因素。但从很多角度来看，这是否会导致情况恶化，或者让局势变得光怪陆离？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: When I was preparing for this episode and telling people I was interviewing you, one of the big spaces of skepticism people now have is around what they've heard with you and Jeffrey Epstein. So I've looked at your house testimony. But what do you say to people who have lost some faith in you and just see you differently, just now linking sort of your name in his?
 
-**Questioner**: ...de la IA, que entonces debería ser implementado en el mundo material, ¿No es así? Tiene aceleración, ya sabes, buenos candidatos para productos farmacéuticos desarrollos, pero todos ustedes aún necesito encontrarlo, ya sabes, ratas para pruebas, monos para pruebas, personas, ya sabes, pruebas, tienes lentos autoridades reguladoras etc. Y luego tienes esto es enorme aceleración inteligencia, que, para a falta de una mejor término, es nativo de mundo digital y opera allí constantemente. Tú y yo Me refiero directamente. ¿Lo ves ahora? ¿equivocado? Puede acelerar la IA con mucha pequeño dosel regulatorio, pero no puedes, ya sabes, cubrir Aparcamiento con OpenAI paneles solares sin permisos y audiencias. Y por lo tanto, yo Creo que tienes mucho alta probabilidad para entrar en un muy extraño, cómo económico y mundo social donde El mundo digital es como se convierte en otra cosa. Pero la mayoría de las cosas que La gente necesita, Finalmente resulta que físicamente. Por ejemplo, necesitamos refugio, nosotros necesitamos comida y nosotros Todo esto es necesario, y esto pasa por instituciones, tantas formas en que esto puede para mejorar nuestras vidas, limitado a lo habitual factores humanos, pero de muchas maneras, ¿Cómo puede empeorarlo? él o hacerlo Extraño, no.
+</details>
+
+**[Bill Gates]**: 他们应该去看看我在国会说的话。我回答了所有的问题。我当时试图为全球卫生筹集资金，以为 Epstein 凭着他和那些人的关系可以帮我牵线搭桥。我和他见过面。
+
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: You know, they should read what I said to Congress. I got to answer all the questions. I, in trying to raise money for global health, thought that Epstein could connect me because of his relationship with them. And I had meetings with him.
+
 </details>
+
+**[Ezra Klein]**: 和谁的关系？
 
-**比尔·盖茨**: 确实，我们绝对需要关注那些阻碍良好事物推进的瓶颈。例如，正因为盖茨基金会是一家非营利慈善机构，我们能够与监管机构展开紧密合作，探索他们自身如何利用人工智能来开展审查工作。而且无论是类器官芯片，还是生物模型技术，我们都能够利用AI来加速整个监管审评流程，事实上有些国家已经在非常积极地推行这类加速机制。
+<details><summary>Original English</summary>
 
-有一项正在全速推进的应用让我颇感意外，那就是农业领域。因为在非洲，它能为当地农民提供更加精准的气象数据。而在印度，目前已经有超过一百万名农民在使用这套系统。系统会直接指导他们作物患了什么病虫害、应该施用何种化肥、适合播种哪些作物品种。我们甚至在上面集成了大量的农业咨询服务供他们调用，这部分应用完全是在突飞猛进。
+**[Ezra Klein]**: Relationship with whom?
+
+</details>
 
-至于卫生医疗和教育领域，富裕国家、中等收入国家还是低收入国家究竟谁会最先普及？其实各方所面临的障碍截然不同。对于低收入国家而言，这根本不是什么监管问题；真正的瓶颈在于：是否有人为他们提供AI算力Token？他们是否有智能手机，以及是否有基础的网络连接和语音交互支持——正如我们之前讨论过的那样。因此，不同地区将以截然不同的节奏推进。在理想情况下，我们将能够相互借鉴学习。比如中国实际上禁止了青少年与人工智能建立拟人化的社交亲密关系，他们是否洞察到了什么我们尚不了解的风险？我们能否观察评估不同实验带来的结果？这种摸索学习需要大量时间。但你的担忧完全没错：如果AI带来的切实红利未能迅速显现，那么社会的行动许可就会动摇；特别是如果我们无法建立起抵御网络攻击或生物安全威胁的预防措施，这将成为一个极其棘手的难题。
+**[Bill Gates]**: 和亿万富翁们的关系。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Bien, definitivamente lo necesitamos prestar atención a cosas que ralentizar los buenos cosas. Por ejemplo, porque la Fundación Gates es una organización sin fines de lucro organización, nosotros podemos cooperar con los reguladores respecto a cómo ellos usar inteligencia artificial para la realización de uno mismo trabajar. Y ya sabes, si son organoides, o, eh, modelos biológicos, nosotros podemos acelerar esta regulación proceso, y hay algunos países que son muy están activamente involucrados tal aceleración. La única aplicación, que va a toda velocidad velocidad hacia adelante y Esto me sorprendió un poco., esto es agrícola porque ellos obtener mejores datos sobre el clima para estos agricultores en África. Ya sabes, en India tenemos ya supera el millón agricultores usa esto sistema. Ella les informa cuál enfermedades de los cultivos en ellos ¿Qué fertilizantes hay? para usar, que variedades para plantar. Nosotros incluso colocado Hay muchos servicios, que ellos pueden usar. Este completamente en movimiento adelante. Protección salud y educación, ¿Puedes decir si? países ricos, países con un nivel promedio ingresos o país de nivel bajo se obtendrán ingresos esto primero, así que que algunas barreras son diferentes. Para países con bajo nivel de ingresos no lo es cuestión regulatoria. ¿Alguien está proporcionando tokens? ¿ ¿Tienen un teléfono inteligente y conexión que es base y discurso, sobre de lo que hablamos. Entonces ellos actuarán a diferentes ritmos. EN Idealmente, lo haremos aprender unos de otros. Me refiero a eso China en realidad prohibió a los jóvenes personas sociales relación con artificial intelecto. ¿Lo saben? son algo que no tenemos ¿Lo sabemos? ¿Podemos? mira a resultados de diferentes ¿Experimentos? Entonces, dicha formación tomará mucho conducta. Pero tú Tienes razón. Si ventajas no aparecerá rápidamente, entonces permiso de actividad, especialmente si no lo hacemos presentaremos precauciones para protección contra ciberataque o ataques biológicos, este será muy difícil pregunta.
+**[Bill Gates]**: With billionaires.
 
 </details>
 
-### 关于杰弗里·爱泼斯坦的质疑与回应
+**[Ezra Klein]**: 但你自己就是亿万富翁，从某种意义上说，你就是那个最具代表性的亿万富翁。
 
-**提问者**: 当我筹备这期节目并告诉大家要采访你时，人们目前最大的疑虑之一，就是听说了你与杰弗里·爱泼斯坦之间的往来。我也查阅了你在众议院相关调查中的证词。但对于那些对你产生信任动摇、因将你的名字与他联系在一起而用不同眼光看待你的人，你想对他们说什么？
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: But you're a billionaire, I mean, you're the billionaire on some level.
 
-**Questioner**: Cuando me estaba preparando para este episodio y le dijo a la gente que Te estoy entrevistando, uno de los más grandes escepticismo, que ahora ocurre en las personas, se refiere al hecho de que Ellos oyeron hablar de ti y Jeffrey Epstein. Entonces, miré tu testimonio en Cámara de los Representantes. Pero ¿qué dices? a las personas que han perdido algo de fe en ti y con solo mirar tú de manera diferente, vincular tu nombre a ¿es?
+</details>
+
+**[Bill Gates]**: 我要把我所有的钱都捐出去。我花了很多时间为全球卫生筹款。
+
+<details><summary>Original English</summary>
 
+**[Bill Gates]**: I'm giving all my money away. And I, I spend a lot of time trying to raise money for, for global health.
+
 </details>
 
-**比尔·盖茨**: 他们应该去读读我在国会听证会上所作的陈述。我对每一个问题都作出了正面回答。当时我一心想为全球公共卫生事业募集资金，而爱泼斯坦认为他可以帮我牵线搭桥，凭借他在富豪圈子里的关系网来促成这件事。
+**[Ezra Klein]**: 所以你当时觉得他拥有对这件事有价值的人脉？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Ya sabes, deberían lee lo que yo dijo al Congreso. Bueno, yo Tengo que responder a todo pregunta. Bueno, yo, tratando de recolectar dinero para global cuidado de la salud, Epstein pensó ¿Puedes atarme, eh? —eh, por su culpa relaciones con ellos. Y en Era
+**[Ezra Klein]**: And so you felt that he had connections that would be of value to you in that?
 
 </details>
 
-**提问者**: 他与谁的关系？
+**[Bill Gates]**: 为了给全球卫生筹款，是的。这就是证词里写的，你看了吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: ¿Relación con quién?
+**[Bill Gates]**: To raise money for global health, yes. That's, that's what the, I mean, did you read it?
 
 </details>
 
-**比尔·盖茨**: 与其他亿万富翁们的关系。
+**[Ezra Klein]**: 我确实看了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Con multimillonarios.
+**[Ezra Klein]**: I did read it.
 
 </details>
 
-**提问者**: 但你本身就是比尔·盖茨啊，我的意思是，你自己就是超级亿万富翁啊。
+**[Bill Gates]**: 我们见面的全部目的就是那个。除了好吧，还有一次和 Larry Summers 一起吃的晚饭，我们聊了聊经济。整场讨论的核心都是：这里有没有机会帮上忙？花时间跟他在一起，显然是个错误。我现在提高了标准，哪怕只是对于一个无偿的中间人角色。我再也不会冒那种风险了，因为我们的工作对声誉非常敏感。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: Pero tú eres Billy, quiero decir, ¿Eres multimillonario?
+**[Bill Gates]**: That's all we, that's what we met about. I mean, other than, okay, there was a dinner with Larry Summers where we talked about the economy. The whole discussion was, is there a chance here to help out? Spending time with him, you know, was clearly a mistake. I've changed my bar for even somebody in a non-paid intermediate role. I'll never take any risk on that again, because our work is, is very reputation sensitive.
 
 </details>
 
-**比尔·盖茨**: 他们中的一些人财富体量极其庞大。我把自己的全部财富都捐了出去，并且投入了大量时间，试图为全球公共卫生多方筹措资金。
+**[Ezra Klein]**: 对我来说，整个故事的核心在于，这个人怎么能对这么多非常聪明、非常富有的人具有如此大的吸引力。有很多人想引起你的注意却做不到，想引起 Larry Summers 的注意也做不到。Epstein 身上一定有某种魅力，或者某种自我呈现的方式，让人们至少觉得他对自己会非常有用。那是什么？我读过他的邮件，他在邮件里看起来并不像个让人愉快的人。他身上到底有什么特质，让他得以编织起这张把你和那么多其他人都卷入其中的关系网？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: algunos de ellos. Doy todo mi dinero. Y yo gasto mucho tiempo, tratando de recolectar dinero para global cuidado de la salud.
+**[Ezra Klein]**: The whole at the center of that story for me is how this guy was so compelling to so many very smart, very wealthy people. I mean, there are a lot of people who want your attention and don't get it. People want Larry Summers' attention and don't get it. That there's something about Epstein's charisma or the way he presented himself that drew people into at least thinking he could be very useful to them. What was that? What, like, I've read his emails. He does not seem like a pleasant person to email with. What was the kind of factor about him that allowed him to weave this web that you and so many other people were in?
 
 </details>
 
-**提问者**: 所以你当时觉得他拥有广泛的人脉网络，能够在这方面为你提供助力？
+**[Bill Gates]**: 我并没有在什么关系网里。我只是在讨论为全球卫生筹款。我没有去过任何岛屿，也没有见过任何女人。总之，别把它叫作什么关系网。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: Y así te sentiste, que tiene conexiones, que puede ser para Eres valioso en esto.
+**[Bill Gates]**: Well, I wasn't in a web. I was in discussions about raising money for global health. I didn't go to any island or meet any women. Anyway, don't call it a web.
 
 </details>
 
-**比尔·盖茨**: 是的，为了给全球卫生健康募集更多善款。那就是我的真实想法。你读过当时的报道和记录吗？
+至于他如何实现那种白手起家般的“冷启动”——在纽约市拥有我见过的最豪华的房子，还能把 Larry Summers 和 JP Morgan 的二号人物请到那里——哪怕 Jeffrey 一句话都不说，那也是顿挺有意思的晚饭。我不知道他是怎么做到的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Para recaudar dinero para protección global salud, sí. Eso es lo que soy. Quiero decir, tú eres ¿Lo has leído?
+The, how he performed the bootstrap of, you know, owning the fanciest house I've ever seen in New York City and having Larry Summers and the number two guy at JP Morgan there, you know, so that was an interesting dinner, even if, if Jeffrey never said a word. I don't know how that bootstrap take, took place.
 
 </details>
 
-**提问者**: 我读过。
+但在很多亿万富翁面临这样一个节点时——“好吧，我要怎么处理我的财富？我怎么合理避税？我怎么安排我的家庭？”诸如此类的事情——他都介入其中了。所以我认为，别人被拉进去应该都不是因为我那个原因。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: Yo leo.
+But there were lots of billionaires that he was involved in the moment where you kind of decide, okay, what am I doing with my wealth? How do I minimize taxes? What do I do with my family? That type of thing. And so, you know, that's, I don't think anybody else was drawn in for that reason.
 
 </details>
 
-**比尔·盖茨**: 这就是我们见面的全部缘由。除了我和拉里·萨默斯一起吃过一次晚饭——我们在席间探讨了经济议题，整场讨论的核心始终是这里是否存在支持全球卫生的契机——除此之外绝无他事。但把时间浪费在他身上，显然是一个彻头彻尾的错误。后来我甚至拔高了门槛，连无偿的临时职务都不再轻易信任。我绝不会再冒这种险，因为我们的慈善事业对声誉极度敏感。
+我的情况有点特殊，因为他说：“哦，你会有多到不知道怎么花的钱。”最后我坚持让他带我去见那些亿万富翁。他安排我见了五个。结果发现，他们当中没有一个人有近期的捐赠意向。在那之后的一个月内，我就结束了他和我的关系。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Para eso estamos... Para eso estamos se conocieron. Tengo puesto mente, excepto que Cené con Larry. Verano, ¿dónde estamos? Se habló de economía, todo La discusión fue sobre ¿Hay alguna posibilidad aquí? ¿ayuda? Conducta tiempo con él, ya sabes, Fue claramente un error. I cambió su barra incluso para alguien en no pagado puesto interino. I nunca más Me arriesgaré a esto, porque nuestro trabajo muy sensible a reputación.
+My, in a case is kind of a unique case in that he said, oh, you'll have more money, then you'll know what to do with. And eventually I insisted that he take me around to see billionaires. He had me meet with five. Turned out, none of them had a near term intent. And I ended the relationship with him within a month of that.
 
 </details>
+
+**[Ezra Klein]**: 所以这正是我觉得有意思的地方：他能做到的事情，就是连你走进那栋房子时都会觉得它如此豪华，周围的人也给了他可信度。他能够搭起这样一场戏，让人觉得他所能提供的东西是有价值的。周围流动着所有这些社会资本和财富。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And so the, the thing he was able to do, because that's interesting to me, is like, even for you to walk into the house, it was that fancy, that people around it gave him credibility. And so that he was able to put on a show such that what he was able to offer was of value. There was all this kind of social capital and wealth flowing around.
 
-### 爱泼斯坦社交网络的迷惑性本质
+</details>
 
-**提问者**: 对我而言，这个事件中最令人困惑的核心在于：这个人究竟是如何对那么多极其聪明、极其富有的人产生如此巨大的吸引力的？要明白，有无数人渴望得到你的关注却根本得不到，无数人渴望得到拉里·萨默斯的注意也求而不得。但爱泼斯坦身上似乎有一种魅力，或者他展现出的某种姿态，让这些顶尖人物相信他对他们能有巨大价值。那究竟是什么？我也读过他的往来邮件，在通信往来中他根本不像一个有亲和力的人。他身上到底有什么特质，能够编织出这样一张庞大的网络，不仅让你卷入其中，还笼络了那么多顶尖人物？
+**[Bill Gates]**: 有些人会跟他进行社交往来。我没有。除了有一次晚饭后，让我惊讶的是有个魔术师进来了，是 David Blaine，除此之外我一分钟都没有跟他社交过。他曾邀请我去那个岛上，或者去巴黎看什么演出。我说我不会选择那么做，那不是个好主意。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: Hueco en el centro esta historia para mí así es como esto El tipo era así atractivo para muchos muy inteligente, muy gente rica. Tengo lo que significa que hay muchos personas que quieren tu atención y no recibirlo. Gente quieren la atención de Larry Veranos y no recibirlo. Pero hay algo sobre el carisma Epstein o en eso, ¿Cómo está él? presentó que atrajo a la gente a pensamientos que él puede ser muy útil para ellos. ¿Qué fue eso? Algo así, que lo leí correos electrónicos. Él No parece agradable persona para correspondencia. ¿Qué es exactamente lo que hay en eso le permitió para tejer esta red, en la que te encontraste y muchas otras personas ¿
+**[Bill Gates]**: Some people socialized with them. I did not. Other than, to my surprise, after dinner, magician coming in, David Blaine, I didn't spend one, one minute socializing with them. He offered, you know, come to the island or, you know, come to some show in Paris. And I said, I would not choose to do that. That would not be a good idea.
 
 </details>
+
+### Gates Foundation 资金规划
+
+**[Ezra Klein]**: 那么我想把视野再拉回到 Gates Foundation。你曾说过要在 2045 年前花光这 2000 亿美元。考虑到我们在这里讨论的所有关于 AI 的事情，你对于这笔钱该如何花出去的愿景有什么变化吗？
 
-**比尔·盖茨**: 我并没有深陷在他的网络之中。我只是在和他探讨为全球卫生健康筹款的事情。我从未去过任何私人岛屿，也从未见过那些乌七八糟的人。无论如何，不要把它称作什么网。
+<details><summary>Original English</summary>
 
-至于他是如何自我包装起家的：他拥有一处你在纽约所能见过的最奢华阔气的大宅，在里面招待拉里·萨默斯以及摩根大通的二号人物。那确实是一场颇有意思的晚餐，即便杰弗里本人整晚几乎一言不发。我并不完全清楚他是怎么把这个局攒起来的，但他确实联系了许多亿万富翁，并精准切入他们正在思考自身财富去向的关口——“好吧，我该怎么处理我的资产？我该如何实现税务最小化？我该为家族做些什么规划？”诸如此类的问题。
+**[Ezra Klein]**: So then, I want to widen back out to the Gates Foundation. You said you're going to spend down its money, $200 billion by 2045. Given everything we've talked about here with AI, how has your vision for how that spending plays out changed?
 
-因此，我不认为其他人是因为别的什么原因与他接触。而我的情况则相当特殊，因为他说：“你能募集到的资金规模将远超你以往所见。”最终在我的坚持下，他带我去引荐结识那些富豪。他一共安排我见了五位富豪。事实证明，他们中没有任何一人有实质的短期捐赠意向，于是在不到一个月之内，我就彻底切断了与他们的所有联络。
+</details>
 
-他之所以能够做到这些——这也正是我感到不可思议的地方——大致就是这样：当你走进那栋豪宅时，四处极尽奢华浮夸；他身边聚集的人群为他提供了信誉背书，使他能够精心策划出一场盛大的幻象，而他实际能交付的价值却少得可怜。他巧妙地利用了围绕在他身边的全部社会资本与财富声望。有些人确实与他保持着深交，但我没有。此外，让我大吃一惊的是，晚宴结束后魔术师大卫·布莱恩突然现身表演。我根本没有在他身上浪费过一分钟沟通时间。爱泼斯坦后来曾提议我去他的岛上，或者去巴黎看演出，我都断然回绝了，说我绝不会考虑这些事情，那显然是个极不明智的糟糕主意。
+**[Bill Gates]**: 发生了两件戏剧性的事情。第一件是令人难以置信的 AI 能力，而且它仍在呈指数级增长。第二件是全球对最贫困人口的整体慷慨程度在下降。所以我手里有一股赋能的力量：我们将更快地发现新药，更快地培育出新种子，我们还可以与那些农民对话，让他们买对种子，或者与 HIV 感染者对话，帮助他们寻求所需的治疗。所以 AI 可以成为我们实现目标的强大助力，包括根除疟疾、根除小儿麻痹症、再次将儿童死亡率减半。但现在，可用的资源量远远低于那种基于“黄金法则”的世界观所认为应该有的水平。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Bueno, yo no estuve allí. web. I Se habló de la colección fondos para global cuidado de la salud. No lo soy no estaba en ninguno isla y sin nadie se conocieron. En cualquier en cualquier caso, no llámalo telaraña. ¿Cómo está? Se realizó el bootstrap, ya sabes, poseer el más elegante la casa que una vez nunca antes visto en Nueva York York, y aceptando ahí está Larry Summers y El tipo número dos, Jay Pee Morgan. Oh, ya sabes, así fue cena interesante, incluso si Jeffrey no lo hace No dijo ni una palabra. No lo soy Sé cómo sucedió esto. oreja. Pero lo fue muchos multimillonarios, con ¿Cómo era él? involucrado en eso el momento en que tú decides: "De acuerdo, ¿qué? ¿Qué debo hacer con el mío? ¿poder? ¿Cómo lo hago? minimizar impuestos ¿ ¿Qué debo hacer con él? ¿Con tu familia? Algo "como esto". Y entonces, ya sabes, No creo que nadie otro estuvo involucrado con Por esta razón. Mi caso, ya sabes, hay algo único, porque dijo: "Oh, tendrás más dinero que tú Sabrás qué les pasó. "Lo hago". Y al final yo insistió en que él me llevó para familiarizarse con multimillonarios. Él me invitó conocer a cinco. Resultó que, eh, ninguno de ellos tenía Corto plazo intenciones, y yo rompí relación con ellos En el plazo de un mes. Y esto es lo que pudo hacer. hacerlo porque es para mí interesante, lo fue aproximadamente así: incluso lo que ingresaste casa, era así moda. La gente alrededor le dio confianza, y pudo organizarlo tal espectáculo que lo que él podría ofrecer, poco valor. Merodeando a su alrededor toda esta social capital y riqueza. Algunas personas Hablé con él. I No. Además, en mi sorpresa, después de la cena Entró un mago, David Blaine. No lo soy no gastó nada minutos en comunicación con él. Él sugirió, ya sabes, ven a isla o, ya sabes, venir a un espectáculo en París, y dije, que no voy a resolver esto hacer. No sería La mejor idea.
+**[Bill Gates]**: I mean, there's two dramatic things that have happened. One is the incredible AI capabilities, which continues to be an exponential. And the second is the reduction in overall generosity towards the poorest in the world. So I have one piece of, of enablement, which is we'll discover drugs faster, we'll discover new seeds faster, and that we can talk to those farmers and get them to buy the right seed or talk to the person living with HIV and help them seek the care they need. So AI can be a big enabler for our goals, including malaria eradication, polio eradication, cutting childhood death in half again. But now, the amount of resources available is way less than, you know, sort of a golden rule view of the world would suggest it should be.
 
 </details>
+
+**[Ezra Klein]**: 在 Anthropic 和 OpenAI 相关的基金会那里，有一种预期：未来几年将有一笔规模庞大的非营利资金到位，足以让历史上任何一次慈善浪潮相形见绌。我认识那个圈子里的人，这种“即将发生非常不寻常的事情”的感觉非常强烈。这会改变这里的可能性吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: There is, from the foundations connected to Anthropic and OpenAI, this sense of a, an amount of nonprofit money coming online in the next couple of years that will dwarf sort of any moment in philanthropy before it. I, I know people in that world, that the sense of this being something very unusual is, is, is very present. Does that change what's possible here?
 
-### 盖茨基金会的2000亿美元使命与AI时代的前景
+</details>
 
-**提问者**: 那么让我们把话题重新拉回到盖茨基金会上来。你曾公开表示，计划在2045年之前将基金会的全部资金——大约2000亿美元——悉数支出完毕。考虑到我们今天在这里深入探讨的所有关于人工智能的技术飞跃，这是否改变了你对未来这笔巨额开支将如何具体落地的规划与构想？
+**[Bill Gates]**: 我们要看具体数字。看看那些海外援助削减吧。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Questioner**: Entonces Quiero volver a Fundación Gates. Tú dijeron que ¿Vas a gastar? sus fondos, 200 miles de millones de dólares, para 2045. Considerando todo lo que tenemos aquí hablaron sobre IA, cómo El tuyo ha cambiado visión de cómo estos Los gastos serán ¿Implementado?
+**[Bill Gates]**: Be numeric. Take the cuts and oversee.
 
 </details>
 
-**比尔·盖茨**: 我认为，当前世界上同时发生了两件极具冲击力的大事。第一件，是人工智能那令人惊叹的非凡能力正以几何级数的速度持续爆发式增长；而第二件，则是全球范围内对世界上最贫困人口的整体援助慷慨度正在出现萎缩。因此，我们面临着一个至关重要的催化因子：凭借AI，我们能够以极快的速度研发发现全新药物，以极快的速度培育出优良的新农作物品种，并且能够直接与最基层的贫困农民无缝沟通，了解并解决他们购买优质种子和应对农耕挑战的迫切需求……
+**[Ezra Klein]**: 我不是说它能抵消那些海外援助削减。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Me refiero a eso Se produjeron dos sucesos impactantes. cosas. Primero, esto increíble capacidades de IA que seguir creciendo en geometría progresión. Y en segundo lugar, Esto es una disminución generosidad general a los más pobres en mundo. Entonces, tengo un factor contribuyente, es decir lo que nosotros bastante Descubriremos la medicina, bastante abriremos uno nuevo semillas, y podemos habla con estos agricultores y fuerza Necesito comprarlos. semillas o
+**[Ezra Klein]**: I'm not saying it, I'm not saying it answers the cuts and oversee.
 
 </details>
+
+**[Bill Gates]**: 我们每花 1000 美元就能在一年内拯救一条生命。所以从慈善家那里拿到的净资金减少，就救不了那些生命。以每拯救一条生命 1000 美元计算，能用来救命的钱将会大幅减少。
+
+<details><summary>Original English</summary>
 
-<!-- chunk 8/9 -->
+**[Bill Gates]**: We save lives for $1,000 per year. And so getting less money from philanthropists net doesn't save those lives. You know, the amount of money to save lives at $1,000 per life saved will be dramatically less.
 
-### 人工智能与慈善资源的演变
+</details>
 
-**主持人**：与艾滋病毒感染者进行交流，并帮助他们获得必要的救助。因此，人工智能可以成为实现我们宏伟目标的绝佳工具，包括根除疟疾、根除脊髓灰质炎以及降低儿童死亡率——过去儿童死亡率曾居高不下。但现在，可用资源的规模要小得多，正如你所知，这就是你的一种如同金科玉律般的世界观，认为事实本该如此且理应如此。在与 Anthropic 和 OpenAI 相关的资金领域，人们普遍觉得在未来几年里，互联网上将涌现出极其庞大数量的非营利慈善资金，这甚至会让以往慈善史上的任何时期都相形见绌。我认识这个圈子里的一些人，他们觉得这是一件非常罕见、极具当下时代特色的事情。这会改变现状吗？这里是否存在这样的机会？请用具体数字来说明。例如，面对对外援助资金的缩减——我不是说你完全在这么讲，但我认为它能起到弥补作用。对于缩减的对外援助，我们过去挽救一条生命每年的成本大约是1,000美元。因此，随着传统慈善家资金的减少，这些生命就无法得到拯救。你知道，以挽救生命每人所需1,000美元的金额来看，能够获救的生命数量将会大大减少。
+**[Ezra Klein]**: 我看过你们基金会在 AI 上的支出分布，如果有错请纠正我：大约 40% 用于教育，40% 用于医疗，10% 左右用于农业，10% 左右用于机构建设。我说得对吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: ...talk with a person who lives with HIV and help them to obtain the necessary help. So, AI can be a great tool for our purpose achievements, including malaria eradication, polio eradication, reduction of child mortality rate which used to be doubled. But now the volume of resources available is much smaller than, you know, and this is your sort of golden rule worldview, which assumes that it is like this and must be so. Funding related to Anthropic and OpenAI, feeling that in the next few years on the internet will come a huge amount, a number of non-profit funds, which will eclipse any previous moment in philanthropy. I know people in this world who feel that this is something very unusual, very present. Does that change things? Do these opportunities exist here? Be numerical. For example, the contraction in foreign finance—I am not saying that, I am not saying it replaces it. I say it compensates for the shortfall in foreign aid. We save lives for $1,000 per year. So, with becoming smaller funds from philanthropists, uh, it does not save these lives. Uh, you know, the amount of money necessary to save lives at the rate of $1,000 per each saved life will be much smaller.
+**[Ezra Klein]**: So when I've looked at the way your foundation is spending on AI, and tell me if I have this wrong, it's about 40% education, 40% health, 10-ish percent agriculture and 10-ish percent institutions. Do I have that?
 
 </details>
 
-**比尔·盖茨**：所以，当我查看你们基金会在人工智能领域的支出分配时——如果我弄错了请纠正我——大约有40%投入在教育领域，40%投入在医疗健康保障领域，大约10%投入在农村经济领域，大约10%投入在各类机构上。我这样理解对吗？
+**[Bill Gates]**: 农业上的比例会稍微高一点。我们在研发新药方面几乎就像一家制药公司，但你把那算作 AI 还是不算 AI 呢？在我们宣布的那笔十亿美元承诺中，并没有把那部分算进去。我们只纳入了专门与 AI 相关的事情，比如理解非洲语言。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: So, when I reviewed how your foundation spends on AI, tell me if I was wrong, this is approximately 40% in education, 40% for health security, approximately 10% to the rural economy, and approximately 10% in institutions. Did I understand correctly?
+**[Bill Gates]**: I mean, it's a, it's a little more in agriculture. Almost nothing we do, because we're like a pharmaceutical company inventing new drugs. And do you call that AI or not calling that AI? We didn't put any of that in our billion dollar commitment we announced. We just put in AI specific things like understanding African languages.
 
 </details>
+
+### AI 与教育
 
-**主持人**：我想说的是，这稍微更多地涉及到了农村经济。我们自己几乎不直接研发药物，因为我们依赖的是那些发明新药的制药公司。那么，你把这称为人工智能吗，还是不算？
+**[Ezra Klein]**: 那跟我聊聊你对 AI 与教育的看法吧。在这个领域我现在看到了很多研究，它们的结果非常分化，取决于使用方式。所以你认为它在哪里有价值，又在哪里存在风险？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: I mean, this is a little bit more concerning the rural economy. We almost don't do it directly ourselves because we rely on pharmaceutical companies that invent new medications. And do you call that artificial intelligence, or not?
+**[Ezra Klein]**: So tell me a bit about your views on AI and education. This is a place where I've seen a lot of studies now, and they have very, very mixed results, depending on how they're used. So where do you think it is valuable and where is it a risk?
 
 </details>
 
-**比尔·盖茨**：我们尚未把这些内容纳入我们已经公布的数十亿美元专项承诺当中。我们目前纳入人工智能范畴的，仅限于一些非常具体的工作，比如对非洲本土语言的理解和处理。
+**[Bill Gates]**: 我们可以对比一下 Gates Foundation 在 2000 年前后设定的雄心勃勃的目标：全球卫生目标和教育目标。在全球卫生领域，我们当时想，非洲的政府、传统观念，我们到底能不能产生任何影响？出乎我意料的是，我们在全球卫生上的工作，加上我们与其他方共同创建的 Gavi（全球疫苗免疫联盟）、Global Fund（全球基金），以及 Bush 总统推动的 PEPFAR，发生了一大堆事情，最主要是疫苗，比如轮状病毒疫苗和肺炎球菌疫苗。我们把儿童死亡率减少了一半以上，从每年超过 1000 万降到了不到 500 万。我们远远超过了我们当年可能为全球卫生领域设定的任何目标。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: We do not include any of this yet in our, uh, billion-dollar commitment that we have announced. We only included in AI specific things such as understanding African languages.
+**[Bill Gates]**: Well, the contrast between the ambitious goals that the Gates Foundation set near 2000, our goals for global health and our goals for education. In global health, we thought, wow, African governments, traditional beliefs, you know, are we going to have any impact at all? Much to my surprise, our work on global health, together with, you know, we create with others, the Global Alliance for Vaccines, we create the Global Fund, President Bush does PEPAR, you know, a ton of things happen, including primarily vaccines, rotavirus, pneumococcus. And we cut childhood death more than in half, from over 10 million a year to under 5 million a year. So we more than exceed any goal we would have set for the field in global health.
 
 </details>
+
+而在教育领域，我们当时以为只要去看看真正优秀的老师是怎么做的，拍成录像，加以理解，建立一个反馈系统让老师们听取并改进他们的教学实践，持续学习，就能让教育变得好得多。正如你从最新数据中看到的，包括美国在内的绝大多数富裕国家的孩子，今天学到的东西比 10 年前、20 年前还要少。所以人们从一开始就抱有高度怀疑，这是完全合理的。
+
+<details><summary>Original English</summary>
 
-### 全球健康与教育创新的巨大反差
+In education, we thought we could just go see what really great teachers do, videotape that, understand it, create a feedback system for teachers to hear that, improve their practice, you know, constant learning on that, and that we could make education a lot better. As you've just seen from the latest numbers, kids are learning less today in most rich countries, including the United States, than they learned 10 years ago, 20 years ago. So people start appropriately with a very high degree of skepticism.
 
-**主持人**：那么，请谈一谈你对人工智能与教育结合的看法。这也是我密切关注并看到大量研究的领域，而且依据使用方式的不同，这些研究呈现出了非常复杂且充满不确定性的双面结果。那么，你认为它在哪些方面具有巨大价值，又在哪些方面潜藏着风险呢？
+</details>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: 在我们聊 AI 之前，告诉我你为什么觉得会这样。那些数字非常惊人。你觉得原因是什么？为什么富裕国家会出现学习退步？我觉得原因肯定不能只归咎于疫情。
 
-**Interviewer**: So, tell me a little bit about your viewpoints on AI and education. This is the place where I have already seen a lot of research, and they have very, very ambiguous results depending on how they are utilized. So where do you think it is valuable, and where is it risky?
+<details><summary>Original English</summary>
 
+**[Ezra Klein]**: Before we go to AI, tell me why you think that. Those numbers have been very, very striking. Why do you think that is? Why are we seeing learning loss in rich countries? Now I think it's, you got to have, not you, but one has to have a broader answer than the pandemic.
+
 </details>
 
-**比尔·盖茨**：盖茨基金会在2000年左右设立的雄心勃勃的目标之间，存在着鲜明的对比——那就是全球医疗卫生目标与我们在教育领域目标之间的对比。在全球健康保障领域，我们最初曾心存顾虑：“哇，面对非洲各国政府以及根深蒂固的传统观念，我们究竟能不能产生实质性的影响？”但令我惊喜的是，我们持续深耕全球卫生保障工作，并与其他各方力量携手合作，共同创立了全球疫苗免疫联盟（GAVI），建立了全球基金（Global Fund），布什总统设立的总统抗艾滋病紧急救援计划（PEPFAR）也积极参与了进来。许多突破性进展接连发生，尤其是轮状病毒疫苗和肺炎球菌疫苗等关键疫苗的普及，我们成功将儿童死亡率降低了一半以上，从当年的每年超过1000万人死亡下降到了现在的每年500万人以下。因此，我们彻底超越了我们最初为全球健康保障事业所设立的任何一个目标。
+**[Bill Gates]**: 哦，当然，我们现在已经处在后疫情时代了。大家在争论：是不是因为使用手机？是不是跟整体生活富裕程度有关？也有一些例外。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Well, the contrast between ambitious goals that the Gates Foundation set around the year 2000, this is global healthcare goals and our goals with respect to education. In the field of global health protection, we thought: "Wow, African governments, traditional beliefs, you know, will we have any influence at all?" To my surprise, our continued work in global health protection, together with others, you know, created the Global Alliance for Vaccines, we created the Global Fund, President Bush's PEPFAR got involved, you know, a ton of things happened, including, primarily, vaccines—rotavirus, pneumococcal—and we reduced child care mortality more than twofold, from over 10 million per year to less than 5 million per year. So we surpassed every goal that we had established for the global health protection industry.
+**[Bill Gates]**: Oh, it's definitely, we are post pandemic and people debate, is it the use of cell phones? Is it, you know, something to do with affluence overall? There are some outliers.
 
 </details>
 
-**比尔·盖茨**：然而在教育领域，我们原以为只要去仔细观察那些真正优秀的教师平时是怎么教学的，把他们的教学过程录制成视频，深入理解其中的教学规律，建立一套精准的反馈系统，让老师们能够听取意见、改进教学实践，并通过不断持续研究这些要素，我们就能让教育质量大幅提升。但正如你从最新数据中看到的那样，如今在绝大多数富裕国家（包括英国和美国），孩子们的学业水平甚至不如10年前或20年前。人们对教育改革开始抱有极高程度的怀疑态度。
+英格兰实际上是逆势而上的。他们在阅读教学等方法上回归了基础。看来高期望还是胜过了纯粹的自由式创意教学。但是，那些统计数据里显然存在着某种重大的问题，非常令人担忧。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: In education, we thought that we could just look at what really good teachers do, record it on video, understand this, create a feedback system so that teachers heard it, improved their practice, constantly studied this and that, and we could make education much better. As you have seen, uh, from the latest data, uh, children today in most rich countries, including the United Kingdom and the United States, are learning less than 10 years ago, 20 years ago. Uh, people start with a very high degree of skepticism.
+England actually is counter trend. And they went back to basics in terms of how they teach reading as well. And so, you know, high expectations is winning out over just, you know, free form creativity. But, you know, there was a, there's something clearly large in those statistics. It's, it's very concerning.
 
 </details>
+
+所以你几乎可以问：为什么我们还要继续做教育？因为教育是关键。我很固执。而且我们现在有了 AI。
 
-### 教育滑坡的成因与规模化难题
+<details><summary>Original English</summary>
 
-**主持人**：关于人工智能，请告诉我为什么你认为这些统计数字如此令人触目惊心？你觉得背后的原因是什么？为什么我们在富裕国家反而目睹了知识掌握程度的下滑？现在看来，这绝不是一个简单的课题，其背后的根源显然远远超出了单纯疫情影响的范畴。
+And so you can almost say, why do we continue to do education? Well, education is key. I'm stubborn. We've got AI now.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+我们有些项目让 AI 为每个学生扮演一个非常具体的角色。就在纽约市的课堂上，他们使用一种叫 KIDM 的课程：每天结束时，学生花不到 10 分钟回答几个问题，然后老师马上就能知道：孩子们在哪些概念上遇到困难？哪些学生卡住了？明天可以怎么组织课堂？虽然目前还是小规模数据，但结果惊人得让人很想把它规模化推广。
 
-**Interviewer**: Artificial intelligence, tell me why you think these numbers are very, very impressive. What do you think? Why is it like this? Why do we observe a loss of knowledge in rich countries? And now, I think it is not easy, and the broader answer is more than just a pandemic.
+<details><summary>Original English</summary>
 
+And we have people where the AI is playing a very specific role of each student, at the end of the day, this is here in New York City classrooms where they're using a curriculum called KIDM, spends less than 10 minutes answering a few questions. And then the teacher's given right away a sense of, okay, which concepts are the kids struggling with? Which ones are struggling with them? How might you, you organize the classroom? The data on that, which is small scale, are, you know, one of these stunning results that make you want to really scale it up.
+
 </details>
 
-**比尔·盖茨**：是的，我们确实生活在后疫情时代，很多人也在争论这是否是因为智能手机的泛滥使用？这是否与社会福利支持体系的变化有关？大体上是普遍下滑的，但也有少数例外。比如英国实际上出现了一种逆势回升的趋势，因为他们在教学方法上回归了基础，尤其是在阅读教学的方式上。因此，高标准的明确要求战胜了过去那种松散无形的所谓自由创造力。但不管怎样，统计数据所反映的严峻现实是不可否认的，这非常令人焦虑。你甚至可能会质问：既然如此，我们为什么还要继续投身教育事业？答案是：教育是改变一切的基石，而我是一个极其坚韧执着的人。
+当你试图在教育领域进行规模化推广时，面对的群体就会从自愿参与实验、可能本身就更灵活的老师，变成广大普通老师。所以教育史上有很多小规模看起来很棒的东西，要么规模化后不起作用，要么执行质量严重下降，以至于效果基本被冲抵掉了。这就是教育创新的历史。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Well, we definitely live after the pandemic, and people are debating whether this is the use of mobile phones? Does this have any relation with social assistance? In general, there are some exceptions. England, uh, actually has a counter-trend and they went back to basics from the point of view of how they teach reading. So, you know, high expectations overcame, you know, free-form, uh, creativity. But, you know, there was some truth in these statistics clearly being large. This is very anxious. So you could almost say: why do we continue participating in education? Well, education is key. I am tenacious.
+When you scale up in education, you go from the teachers who willingly engage in experiments and are probably self-selected for flexibility to the broad population. And so the number of things in education that look good in the small, that either don't affect it when you scale up, or the quality of implementation degrades so much that the effect is basically washed, washed out. You know, that's the history of education innovation.
 
 </details>
 
-**比尔·盖茨**：现在，我们拥有了人工智能技术。有些场景中，AI 能够为每位学生扮演非常具体的辅导角色。毕竟在纽约的一些课堂上，他们使用了一门名为 Kitam 的强化课程体系，学生们只花不到10分钟回答几个问题，老师就能立刻一目了然：孩子们在哪些核心概念上遇到了理解障碍？他们遇到了哪些难点？从而指导教师应该如何针对性地组织接下来的课堂教学。小规模试点所展现出来的成效，确实是那种令人赞叹的成果之一，会让你极具冲动想要将其推广放大。然而，当你在教育体系中进行规模化推广时，你最初合作的是那些自愿参与教学实验、且通常自身教学灵活度极高的优秀教师；而一旦推向广大普通教师群体时，教育领域的许多事物往往在小规模试验阶段表现出色，可一旦规模化，要么根本起不到预期效果，要么实施落地的质量严重缩水，最终导致实际成效彻底消失。这就是教育创新领域历来反复上演的宿命。
+我确实认为 AI 可以在学习动力方面帮上忙。很多这类软件工具帮助了本来就有学习动力的学生，结果反而拉大了差距。比如像我这样的孩子，晚上回家会用两个小时 Khan Academy；而中等水平的学生第二天来学校一看，哇，他怎么这么厉害。这很打击人，甚至可能带来伤害。所以除非你相信什么“涓滴效应”，否则这并不是在实现公平。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Uh, we have AI existing now. Uh, we also have it where AI plays a very specific role for each student. Uh, after all, uh, it is here, in classrooms in New York, where they use a curriculum called Kitam, spending less than 10 minutes to get answers to some questions. And then the teacher immediately makes it clear: with what concepts do the children have difficulties? What difficulties do they have? How would you organize the class? Data about what it is on a small scale is, you know, one of these incredible results that are forcing you to really want to scale it. When you are scaling education, you are passing from teachers who participate voluntarily in experiments and, probably on their own, are chosen for flexibility, uh, to the general population. So, the amount of things in education that look good on a small scale either don't affect this when scaling, or the quality of implementation deteriorates so much that the effect actually disappears. You know, this is the history of innovation in education.
+I do think as AI helps you with motivation. You know, many of these software tools have helped motivated students, but actually created more of a differential. You know, it's a kid like myself who went home and used Khan Academy for two hours at night. And it's the, you know, the median kid who comes in and sees, wow, he's just, you know, so much better. That's discouraging. That's, you know, probably hurts. So unless you believe in trickle down or something, this is not equity at work.
 
 </details>
+
+AI 能不能不仅通过个性化学习，还通过个性化激励来克服这个问题？我真的相信我们可以把这件事做对。
 
-### 个性化动机与技术普惠的挑战
+<details><summary>Original English</summary>
 
-**比尔·盖茨**：我深信其中的关键在于 AI 能够协助解决学习动机的问题。过去许多教学软件工具虽然号称能激发学生动力，但实际上反而拉大了学生之间的差距。就像当年我这样的孩子，放学回到家可以连续使用两个小时的可汗学院（Khan Academy）；而那些跟不上的普通孩子看到后只会感叹：“哇，他懂得比我多太多了。”这反而在心理上打击了他们，甚至伤害了他们的自尊心。所以，如果你不相信什么智力天生差距之类的论调，这种软件的推广就根本没有实现真正意义上的教育公平。或许人工智能不仅能够提供个性化的自适应学习，还能提供个性化的自适应激励机制，从而战胜这种分化差距。我真的相信我们可以做到这一点，我们可以把它做好。
+Can the AI, not only through personalized learning, but personalized motivation, overcome that? And I, I really believe that we can, we can get that right.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+**[Ezra Klein]**: 这里有一个问题：一是专门为此设计的 AI 工具，二是像我们刚才谈到的手机、智能手机和社交媒体那样，AI 将如何在社会中自然扩散。我认为这里最大的担忧——也是我自己的担忧——就是现在所谓的“认知卸载”。学生们正在大规模、非常迅速地把 AI 用于这样的事情：“我没看阅读材料，帮我总结一下。”或者“我要写这篇论文，帮我起草一下。”或者“帮我做这些数学题。”
+
+<details><summary>Original English</summary>
 
-**Bill Gates**: I really think it's because AI helps you with motivation. You know, many of these software tools helped motivate students, but in reality created a larger gap. You know, a child like me who went home and used Khan Academy for 2 hours at night, and this, you know, average child who comes and sees: "Wow, he, you know, is much better." It discourages them. This, you know, probably hurts. So, if you don't believe in brain-drain or something similar, that is not equality in action. Or maybe AI, not only because of personalized learning, but also personalized motivation, can overcome it? And I... I really think that we can, we can do it well.
+**[Ezra Klein]**: Well, there's a question here of AI tools that are specifically designed for this. And then a question in the way we were just talking about with cell phones and smartphones and social media and of how AI will diffuse through society. And I, I think the big concern here, and one I have as well, is this, but now it gets called cognitive offloading, that what AI is being used for in mass numbers by students and being really quickly adopted for is, I didn't do the reading, summarize it for me. Or I have to write this essay, draft it for me. Or like, help me on these math problems.
 
 </details>
 
-### 认知卸载风险与思维训练的真正价值
+我甚至想到我们看到过一项来自中国的大型研究，那项研究让我印象非常深刻：使用 AI 的孩子在家庭作业上的分数提高了，但当他们离开这个环境去参加考试时，他们的考试成绩却开始急剧下降。
+
+<details><summary>Original English</summary>
+
+And even I think where, we saw a big study out of China that, that was striking to me, where you saw kids using AI had increases on their homework scores. And then when they had to test outside of that context, their test scores began falling pretty sharply.
+
+</details>
 
-**主持人**：这里引出了一个关键问题。针对教育专门设计的人工智能工具是一回事；而正如我们刚才谈论手机、智能手机和社交媒体时所涉及的，人工智能在整个现实社会中将如何自发扩散与普及则是另一回事。我认为这其中存在着一个极其严峻的风险，也是我始终深感担忧的隐患，那就是现在所谓的“认知卸载”（Cognitive Offloading）。为什么大批学生会自发且广泛地依赖人工智能？为什么它会被如此迅速地接纳普及？原因就在于学生们不再愿意亲自去精读长文，他们让 AI 代替自己进行概括归纳；或者当面临论文写作时，直接吩咐：“帮我把这篇短文写出来”；或者在遇到数学难题时，直接求助：“帮我把这道数学题解了”。我甚至记得我们看到过一项来自中国的广泛研究，其结果令我非常吃惊：研究发现，平时使用人工智能完成家庭作业的孩子，他们在平时作业上的表现确实明显更优；但一旦离开这种人工智能辅助的脱机环境下进行闭卷测试时，他们的实际考试成绩就会出现断崖式的急剧下跌。
+当然，人们可以想象会有非常适合教育的 AI 程序。但作为一种在社会中扩散的技术和与世界交互的方式，它固然可以帮助人们学习线性代数之类的东西；但在实践中，人们会用它来替自己干活。从学生阶段一直到专业阶段，这可能会开始削弱学习本身，削弱那种在费力起草、苦苦思索和自我挑战的过程中产生的创造力。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Well, here is a question about AI tools specifically designed for this, and then a question about what we just talked about regarding mobile phones, smartphones, and social networks, and about how AI will be distributed across society. And I think there is a big problem here, and one of those that I also have, is what is now called cognitive offloading. The reason why students massively use artificial intelligence and why it is adapted so quickly, is that: "I didn't read it, I didn't summarize it for myself. Or I had to write this article—compose it for me. Or help me with these math homework problems." And I think we even saw a broad study from China that surprised me, where you saw that kids who used artificial intelligence had improved homework performance results. And then, when they had to be tested outside of this context, their test results began to drop quite sharply.
+And so certainly one can imagine AI programs that'll be good here. But in terms of a technology and a way of interacting with the world, diffusing through society, well, of course, it could help people learn, you know, linear algebra, whatever it might be. Then in practice, what it's going to do is, is people will be using it to help them. And, you know, both from the student level and up, up through, you know, professional level, beginning to degrade the learning, the creativity that happens with the hard work of drafting and struggling and challenging yourself.
 
 </details>
 
-**主持人**：因此，我们当然可以专门引入一批设计初衷良好的教学人工智能软件；但是从技术本质以及人与外部世界互动范式在全社会蔓延的角度来看，人工智能固然能够帮助人们学习线性代数或各种高深知识，但在实际生活中，人们往往会用它来走捷径偷懒。从基础学龄阶段、高等教育阶段一直到专业从业者的整个阶梯上，这都会开始侵蚀真正的深度学习和创造力——而真正的创造力恰恰孕育于在写作与画图构思中经历的艰苦打磨、苦苦挣扎与自我挑战过程。确实，显而易见的是，学生们完全可以通过借助这种手段轻松过关，借助人工智能来偷懒耍滑，从而彻底扭曲整个学业水平评估与衡量体系。又或者……
+**[Bill Gates]**: 是啊，这里显然会出现两极分化：学生既可以用 AI 来偷懒、破坏评估体系，也可以用 AI 来帮助自己学到更多。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: So, of course, you can introduce artificial intelligence programs that will be good here; but from the perspective of technology and the way of interacting with the world that spreads across society, well, of course, artificial intelligence can help people study, you know, linear algebra or something else. Then, in practice, people will use it to help themselves bypass effort, you know, from student levels and above, up to, you know, the professional level, starting to impair learning and creativity, which arises precisely because of hard work with drafting, struggles, and challenging oneself. Yes, well, it is obvious that you can get by with using the method where a student can use AI, be lazy, and distort the measurement system. Or...
+**[Bill Gates]**: Yeah, well, you clearly would get by modality where a student can use AI to be lazy and corrupt the measurement system. Or a student can use AI to help them learn more.
 
 </details>
 
-<!-- chunk 9/9 -->
+我必须说，就我学习各种学科而言，这是我一生中最好的时代。我把 YouTube 视频丢进聊天框里，让几个 AI 互相讨论。简直是天堂。
 
-### 人工智能如何赋能深度学习与跨学科探索
+<details><summary>Original English</summary>
 
-**比尔·盖茨**：学生完全可以利用人工智能来帮助自己学得更多、更深。不得不说，在教学学科和学习工具的发展上，这真是我一生中经历过的最好时代。我经常会把自己想看的内容——比如从 YouTube 上下载的视频——直接放进聊天对话框中，让 AI 之间相互交流、分析提问，这简直如同进入了知识的涅槃。以往，我如果遇到高深的物理学问题，必须写信请教像内森·梅尔沃德（Nathan Myhrvold）这样精通物理学的顶尖专家。而现在，我每天随时随地都能和 AI 直接讨论前沿物理。
+I have to say, in terms of my learning about subjects, this is the best time of my life. I mean, I take YouTube videos and put them into the chat. I have AIs talk with each other. What a nirvana.
 
-当然，每当面对真正重大的决策时，比如我准备投入十亿美元进行某项关键科研或产业投资，我依然会把材料发给内森，对他说：“你能帮我仔细审阅把关一下吗？”但如果是日常需要24小时不间断地跟踪全球疟疾防治进展、最新疫苗研发突破，AI 学习系统已经完全具备了这种能力。这种技术已经切切实实地走入现实，而且它最终又回归到了激发学习者内在动机这一核心要素上。
+</details>
 
-<details>
-<summary>Original English</summary>
+我以前随时可以给像 Nathan Myhrvold 这样懂物理的人发邮件。但现在我直接跟 AI 讨论物理问题，很快就能搞懂。如果是超级重要的决定，比如我要投十亿美元，我会发给 Nathan 说：“你能帮我把把关吗？”但一天 24 小时随时跟进最新的疟疾或疫苗进展，这种两极分化是会存在的，而归根结底还是在于学习动力那一部分。
 
-**Bill Gates**: A student can use AI to help themselves learn much more. I have to say, in terms of teaching subjects and educational tools, this is truly the best moment in my entire life. I mean, I can take video material directly from YouTube, drop it into the chat, and let the AIs communicate and interact with one another. What a nirvana that is. You know, in the past, I always had the unique privilege of being able to send a letter to someone like Nathan Myhrvold, who knows deep physics. Well, now I can discuss physics with an AI anytime. Whenever it comes to an extremely critical decision—for example, if I am going to invest a billion dollars—I still send the materials to Nathan and say, "Could you please review this?" But for being up to date 24 hours a day on the latest developments in malaria or vaccine science, the method is already right here, and it really comes down to this core motivational part of learning.
+<details><summary>Original English</summary>
 
+You know, I always had the ability to send mail to somebody like Nathan Mervold, who knows physics. Well, now I discuss the physics thing with the AI, you know, I get to it. And then if it's super important decision, like I'm going to invest a billion dollars, I'll send it to Nathan and say, could you, could you look this over? But, you know, 24 hours a day, you know, keeping up to date on the latest malaria thing or vaccine thing. So that by modality is going to be there. And it really does go back to this motivational part of it.
+
 </details>
+
+**[Ezra Klein]**: 这是否是一个应该对系统施加更多限制的领域？你几分钟前提到中国——尽管我们总说不可能和他们达成协议——但中国目前在国家级 AI 监管上比我们更严格，包括对青少年社交陪伴等方面的限制。
 
-### 儿童保护与人工智能时代的技术监管边界
+<details><summary>Original English</summary>
 
-**采访者**：这是否意味着人工智能系统未来会面临更严格的限制？您此前提到过中国，尽管两国存在诸多分歧，甚至在某些议题上被认为难以展开实质性谈判，但中国目前在人工智能领域建立的国家法规实际上比我们更加严格，尤其是在涉及未成年人社交与互动的安全规范上。您在文章中也提到，在儿童保护方面，我们或许应该采取更加积极和审慎的监管态度。在许多人看来，政府在未成年人保护上扮演具有家长式关怀的角色是完全合理的，社会理应保持高度谨慎。回顾社交媒体的发展历程，它给人的感觉就像是一场直接在孩子们身上进行的大规模社会实验，互联网的许多产品亦是如此。我们虽然不反对在成年人身上进行技术试验，但在 AI 涉及未成年人的问题上，是否应该在充分明确其潜在心理与认知影响之前，采取更加严谨限制的立场？从防范虚假情感依赖，到遏制借助 AI 敷衍抄袭作业，这一切都值得深思。
+**[Ezra Klein]**: Is that a place where there should be more limits on the systems? I mean, you mentioned a few minutes ago, China, which, you know, for all we talk about, you know, it'd be impossible for us to strike a deal with them. China currently has stronger national level regulations on AI than we do, including things like on social companionship for kids.
 
-<details>
-<summary>Original English</summary>
+</details>
+
+你在文章中谈到过，我们也许应该在涉及儿童的领域采取更激进的态度。我认为在这一点上，政府采取家长式作风是合理的，我们就应该采取家长式作风。
 
-**Interviewer**: Is this an area where there will be tighter restrictions placed on these systems? A few minutes ago you recalled China, with whom, despite everything and whatever people say about it being impossible to negotiate, currently has stricter national rules regarding AI than we do, including safeguards around children's social interactions. One area you touched on in your essay where we might want to be more proactive is with respect to children. In my view, it is entirely reasonable for the government to take a paternalistic stance here—we must be protective. Social media has always felt like an experiment conducted on our children, as has much of the internet. While I am not against conducting experiments on consenting adults, I wonder if we want to be far more rigorous regarding what we permit children to do with AI until we better understand how it truly affects them—everything from studying emotional relationships to preventing AI from merely facilitating cheating on homework.
+<details><summary>Original English</summary>
 
+One of the places that you talk about in the essay, where maybe we want to be more aggressive, is around children. And that's a place where I think it is reasonable for the government to be paternalistic. We should be paternalistic.
+
 </details>
+
+社交媒体在我看来一直像是一场我们在孩子身上做的实验，互联网的很多部分都是如此。我倒不太介意我们在成年人身上做实验，但我在想，在我们更清楚 AI 会如何影响孩子之前，我们是不是应该更严格地限制孩子使用 AI 的方式——从建立社交关系，到设法让 AI 更难帮你作弊完成作业。
 
-**比尔·盖茨**：是的，我并不赞成采取非黑即白、一刀切式的全面禁令。我认为核心问题在于建立有效的监测与引导机制，我对此在很大程度上是支持且理解的。我们必须确保这些系统的运行严格保持在适度且有益的轨道内，符合广大家长的期待与诉求。事实上，这里蕴含着极具价值的发展机遇。当前许多领先的教育 AI 系统正在努力转向辅助思维，而不是简单直接地给出标准答案。它们更倾向于与学生展开启发式对话，探究学生是如何思考面前这道难题的。
+<details><summary>Original English</summary>
 
-因此，关键挑战在于：我们能否设计出一套闭环机制，确保学生不会直接绕开思考、把题目扔给外部系统机械地索取现成答案，而是引导他们深度参与到一个能够按部就班、循循善诱引导推理的对话系统中，从而让他们下一次面对类似问题时具备更强的自主解决能力。同时，系统还应当敏锐识别潜在的异常状况——比如当学生表现出严重心理危机时，是否需要提示心理辅导师介入？是否应当及时向家长发出预警？
+And social media always feels to me like an experiment we ran on kids. A lot of the internet does. And I don't so much mind us running the experiment on adults. But I wonder if we want to be more aggressive in what we don't let kids do with AI, until we have a better sense of how it affects them. Everything from learning relationships to, you know, trying to make it harder to have AI help you cheat on your homework.
 
-对于这些系统的架构而言，建立完善的追踪与监督机制至关重要。而且针对不同年龄段的未成年人，家长应当享有充分的知情权，了解孩子在系统上花费的时间以及具体发生了什么。在低龄阶段，家长理应能够完整查阅孩子与 AI 的全部对话记录；而随着孩子逐渐长大成熟，当涉及到个人隐私、性别认同或其他敏感的人生困惑时，如何界定适度隐私与安全监管之间的平衡，就变成了一个极为复杂的多维度问题。
+</details>
 
-正如我们长期合作的非营利组织“常识媒体”（Common Sense Media）在影视内容分级和引导方面所做出的卓越工作一样，AI 交互是一个更为复杂的领域。以往绝大多数家长控制系统在技术配置上过于繁琐冗长，普通父母根本无法有效使用，导致家长参与流于形式。从我个人的家庭经历来看，我也曾完全不知道我的女儿悄悄准备了第二部备用手机，每当我以为她早已熟睡时，她却在深夜偷偷用那部手机刷社交媒体。因此，我们必须对现实人性和技术绕道行为保持清醒务实的认识。人们自然会关注数据安全与隐私保护，但我认为这两者并不对立，隐私顾虑绝不能成为家长放弃守护未成年子女数字安全的借口。
+**[Bill Gates]**: 我觉得非黑即白的禁令没有必要，因为我认为通过监管和监测——我在这件事上就像张坏掉的唱片一样反复强调——确保它保持在适当的范围内、符合家长的意愿，这方面的技术能力是非常强的。有很多系统并不是直接告诉你答案，而是引导你如何一步步推理出问题。所以问题在于，你能不能确保学生不是跑去那些外部系统直接抄答案，而是留在这个能带他们一步步完成推理过程的系统里，让他们下次变得更有能力。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Yes, I don't believe a simplistic black-and-white ban is necessary. What I do believe is essential comes down to monitoring concerns, which I fully understand and support to a large degree. We must make sure that these technologies remain strictly within the boundaries of what is appropriate and what parents expect, which represents a very powerful opportunity for us. There are many systems currently trying to assist students rather than simply handing them the answers—they engage in dialogue, challenging the student to unpack how they are thinking about the problem.
+**[Bill Gates]**: Yeah, I don't think a black and white ban is necessary, because I do think with monitoring, which I'm kind of broken record on that, that making sure it's staying within the bounds of what's appropriate, what the parent wants, are capabilities that are very strong. There are many systems that try to help, instead of telling you the answer, they engage with you on how do you reason through the problem. And so then the question is, can you make sure the student isn't going to those outside systems and just getting the answer? Instead, they're engaged in the system that brings them along step by step in that reasoning process, so that they'll be more capable the next time.
+
+</details>
 
-So the real question is: can we build systems to ensure that a student does not just submit prompts to external engines to copy an answer, but is instead guided step-by-step through a rigorous reasoning process so that they become more capable next time? And additionally, can the system monitor whether a student is in distress, deciding whether it is necessary to notify a mental health professional or contact their parents?
+是的，看到那个学生在做什么，然后决定：要不要叫心理医生？要不要联系家长？对于很多这类系统来说，监测这个理念将会非常重要。
 
-The tracking and monitoring architecture in these systems will be extraordinarily important. Across different age groups, parents must have complete visibility into what is occurring and how time is being spent. At an early age, parents probably should have full visibility into the very dialogue in which the student participates. As the child grows older, when topics touch upon personal identity or sensitive private issues where having a degree of confidentiality is genuinely helpful, deciding what remains private versus monitored involves intricate trade-offs.
+<details><summary>Original English</summary>
 
-One of our partner organizations, Common Sense Media, has done a tremendous job helping parents navigate television shows and movies, but AI interaction is a vastly more complex arena. Most existing parental control tools suffer from such technical complexity that they fail in practice. You try to get parents engaged, but nothing effective actually happens. In my own personal experience as a parent, I didn't even know my daughter had a second mobile phone. It was quite simple for her to stay up late browsing social media when I thought she was fast asleep. So we must be realistic about how human behavior works in practice. People will naturally raise privacy questions, but that is not a valid argument against giving parents the tools to watch over and protect their children.
+And, and so yes, the, seeing what that student is doing and deciding, okay, do you call in a psychiatrist? Do you call in the parents? A lot of these systems, the idea of monitoring will be very important.
 
 </details>
 
-### 政治周期更迭中的共识凝聚与 AI 风险治理
+而且在孩子的不同年龄段，家长对孩子在干什么、时间花在哪里应该有不同的可见度。比如在很小的时候，家长大概应该能够完全看到孩子与 AI 的具体对话。等孩子大一点了，涉及性取向或者其他一些事情时，在某种程度上保持隐私是不是真的有益？我觉得这方面还有很多需要细致调整的地方。
+
+<details><summary>Original English</summary>
+
+And at different ages, the visibility of the parent about what's going on and how time is being spent. At, say, some very young age, a parent probably should have complete visibility into the exact dialogue that the students engaged in. As the child gets older, you know, are there things about sexual identity or things that, you know, that really, it's beneficial for that to, at some level, be private or not? I think there's a lot of tuning to go on with this.
+
+</details>
 
-**采访者**：放眼未来的政治格局，未来两年我们将迎来国会中期选举，而紧接着在2028年还将举行新一届总统大选。如果仅仅立足于按照既定意图通过立法往往难以成行，您一直呼吁全社会跨越分歧，共同参与深入而理性的对话与辩论。面对当前的政治与社会分裂，您真正期待达成怎样的反馈与共识？
+基金会正在与 Common Sense Media 合作，他们在分级电影、电视节目内容方面做得很好，但 AI 是一个棘手得多的领域。目前大多数设置了家长控制的系统，由于家长缺乏足够的技术水平，即便你想让家长参与进来，也往往无济于事。就拿我自己的例子来说，我当年都不知道我女儿有第二部手机。所以对我希望她在睡觉的深夜里，她能用那种相当简单的方法继续刷社交媒体。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Looking ahead over the next few years in politics, we will have the upcoming midterm elections, followed by the presidential election in 2028. Passing legislation strictly along preconceived lines often fails, and you frequently emphasize calling for societal unification, open discussion, and public debate. In practical terms, what specific response and consensus are you hoping to see materialize here?
+You know, one of the partners, the foundation's working with this, Common Sense Media, who did a very good job on, you know, this TV show or this movie, what it exposes you to, is a much tougher area. Most of these systems that have been set up with parental control, the parent's lack of technical sophistication is such that it doesn't really matter that you tried to engage the parent, nothing happens. You know, in my case, I didn't know that my daughter had a second cell phone. So that, you know, it's a fairly straightforward way that she, at, in late hours, was able to stay on social networking when I hoped that she would be sleeping.
 
 </details>
 
-**比尔·盖茨**：我主要关注两个衡量维度的指标。第一个指标是：我们能否迅速针对网络安全漏洞以及生物风险防范，出台明确、严密且切实的预防保障措施。第二个指标则是社会公共对话的性质与演变态势。如果围绕人工智能的讨论最终演变成党派极化分裂——一派盲目狂热地支持 AI，而另一派则全盘敌视和反对 AI，那我们就会重蹈在气候变化问题上经历过的政治极化覆辙，而那将带来极其恶劣的后果。当舆论场只剩下两个极端阵营相互攻讦时，理性探讨的空间就会荡然无存。至少从目前来看，在如何科学、妥善地治理与引导 AI 发展的问题上，社会各界对于寻求客观均衡的中间路径依然缺乏足够的耐心与共识。
+所以我们必须对这些系统的设计保持现实态度。人们会担心隐私问题，这没关系。我认为我们可以解决好这些问题，但这不能成为不监控孩子在做什么的借口。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: I look at two primary indicators. The first is whether we implement obvious, decisive precautionary measures aimed at minimizing cyber vulnerabilities and biological risks. The second indicator is the fundamental character of the public dialogue. If the debate degenerates into a situation where one political faction blindly champions AI while the opposing faction is reflexively against it, we will find ourselves trapped in the same dysfunction that has plagued the climate change debate, which would be deeply unfortunate. There is simply no room for constructive discussion when only two dogmatic extremes exist. At least as of right now, there appears to be very little appetite for finding the sensible golden middle ground regarding how we ought to responsibly govern AI.
+And so we have to be realistic about how these things are designed. People will worry about the privacy issues there. That's fine. You know, I believe we can make them, it's not an argument for being unmonitored in terms of what your, your kid is doing.
 
 </details>
 
-### 对外援助预算的现实挑战与全球公共卫生成效
+### 政治对话与对外援助
 
-**采访者**：假设展望到2029年，届时可能会迎来一个全新的政府内阁班子以及截然不同的政治权力格局。如果新一届政府有意愿重新恢复和强化美国的对外国际援助项目，对于如何以最高效的方式重建这套体系，让美国民众切实理解这些财政支出的价值与回报，并确保其真正造福全球受助群体，您会提出哪些核心建议？
+**[Ezra Klein]**: 那么未来两年，在政治上，美国即将迎来中期选举，接着是 2028 年的总统大选。如果这件事要取得进展——不仅仅是通过你希望的法律——因为你的呼吁核心在于让全社会团结起来讨论、辩论并作出回应，你实际上设想的是怎样的画面？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Suppose looking forward to 2029, there is an entirely different administration and a completely reshaped political environment, with renewed interest in restoring American foreign aid programs. What advice would you offer on structuring that restoration so that it operates with maximum effectiveness, helps the American public truly understand what is gained from these expenditures, and ensures it delivers genuine humanitarian benefits?
+**[Ezra Klein]**: So next two years, and politically, you have the midterms coming up, then you'll have a presidential election in 2028. So if this were to go, not just in terms of passing laws the way you wanted to, but because you sort of center your call on this, coming together of society to discuss, debate, respond, what are you actually envisioning here?
 
 </details>
 
-**比尔·盖茨**：实际上，如果你随机去向普通的美国民众提问，询问联邦预算中有多大比例被用于援助贫困落后国家，大多数人的直觉回答通常都在 5% 以上，甚至很多人脱口而出就是 10% 或 15%。因此，当他们得知美国对外援助的实际支出在历史上仅占预算的 0.5%，而如今甚至已经缩减到仅占约 0.25%（四分之一百分点）时，绝大多数人都会感到极其震惊。
+**[Bill Gates]**: 我会看两个指标。一个是显而易见的安全护栏，用来把网络和生物风险降到最低。第二个则是对话的性质。如果对话最终变成一个政党支持 AI、另一个政党反对 AI，那我们就会落得像气候变化议题一样的境地，那可不是个好地方。当你只有两个极端时，根本没有辩论的空间。而至少在目前，默认趋势似乎是我们在该如何管理 AI 的问题上几乎没有中间地带。
 
-我们需要让全社会真正明白，这是一笔用得极其高效、极其值得的资金。这些投入切切实实拯救了数以千万计的鲜活生命，在对抗艾滋病毒（HIV）、疟疾、肺结核以及显著提高孕产妇和婴幼儿生存率方面，取得了举世瞩目的巨大成就。美国民众完全有理由为此感到自豪，并且应当经常听到这些真实的救命成效。
+<details><summary>Original English</summary>
 
-当然，维持这区区 0.5% 的对外援助支出本身就代表了一种崇高的道德主张。但不可否认的是，未来它必须在联邦总体债务高企、财政极度紧缩的宏观现实下接受严峻审视；与此同时，伴随着人工智能技术所带来的社会冲击与就业重构，国内各项必须强化的社会保障托底网络也将激烈争夺这笔宝贵的公共资金预算。
+**[Bill Gates]**: So I'd have two metrics. One is the obvious safeguards to minimize the cyber and bio risk. And then the second would be the nature of the dialogue. If the dialogue ends up being one party is for AI and the other party's against, you know, then we'll have like climate change, which is not a great place to be. You don't have room for debate when you're, you only have the two extremes. And the default case, at least right at the moment, seems to be very little middle ground about how we should manage AI.
 
-<details>
-<summary>Original English</summary>
+</details>
 
-**Bill Gates**: Yes, if you ask everyday Americans what percentage of the federal budget goes toward helping impoverished nations, the typical answer is well over 5%, and many people will guess 10% or even 15%. So the reality that it historically stood at around half of one percent, and has now shrunk to roughly one quarter of one percent, comes as quite a shock to people.
+**[Ezra Klein]**: 假设到 2029 年，出现了一届截然不同的政府和截然不同的政治力量格局，而且有兴趣重建美国的对外援助。你会给出什么建议，好让它重建得更有效、让美国人民明白这笔钱花得值，并且真正产生善意的效果？
 
-It is vital that people understand this is money exceptionally well spent, having directly saved millions of lives and made an enormous historical difference in addressing HIV, malaria, tuberculosis, and maternal survival rates. That remarkable record of achievement is something Americans should hear about and take tremendous pride in.
+<details><summary>Original English</summary>
 
-Maintaining even that modest half-percent allocation will always be a powerful moral argument. However, it will inevitably have to be defended against severe overall national debt pressures, as well as the pressing need to fund domestic safety nets required to absorb the disruptive labor and social impacts of AI, all of which will fiercely compete for those federal dollars.
+**[Ezra Klein]**: Let's say that a very different administration and a very different composition of political power exists in 2029. And there's interest in rebuilding American foreign aid. What would your advice be on how to build it back so it's effective, so the American people understand what they're getting for that spending? And so it's actually doing good.
 
 </details>
+
+**[Bill Gates]**: 如果你问美国民众，联邦预算中有多少比例用于帮助贫困国家的人民，他们通常会觉得超过 5%，有人会说 10%、15%。所以事实上它只有 0.5%，而且现在还在往 0.25% 降，这对人们来说会相当震惊。
+
+<details><summary>Original English</summary>
 
-### 阅读推荐：从动人文学到科技产业深层思考
+**[Bill Gates]**: Yeah. So if you ask the American people, what portion of the budget's going to help people in poor countries, it's generally more than 5%. You know, people say 10, 15%. So the fact that it was a half a percent and now it's going down towards a quarter of a percent, that would be pretty shocking to people.
 
-**采访者**：在节目的最后，您最近读过了哪些特别值得向广大读者和观众推荐的好书？
+</details>
+
+让他们明白这笔钱花得很值，它确实拯救了数百万人的生命，在 HIV、疟疾、肺结核和孕产妇存活率方面发挥了至关重要的作用——他们应该听到那些值得他们自豪的成就。即便在 0.5% 的水平上，这也构成了一个道德论据。但这个论据将不得不面对严峻的整体债务水平。而且无论因为 AI 冲击需要建立什么样的社会安全网，都将会与这笔钱竞争预算。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: As our final question, what books have you read recently that you would recommend to our audience?
+Understanding that the money is well spent, that it really does save millions of lives, that made every bit of difference in terms of HIV and malaria and TB and maternal survival, they should hear what they should be proud of, that even at that half a percent level, you know, a moral argument will be made. It'll be made in the face of an overall debt level that'll be very tough. And whatever safety network needs to be done because of AI impacts, that that will be competing for those dollars.
 
 </details>
 
-**比尔·盖茨**：我刚刚在上个周末读完的一本非常精彩的书，是弗吉尼亚·埃文斯（Virginia Evans）写的《特派记者》（*The Correspondent*）。这是一部文学小说作品，叙事极其动人深邃，通篇洋溢着令人振奋的乐观主义精神。
+### 推荐书单
 
-此外，结合我们刚才深入探讨的话题，还有一本由尼古拉斯·克里斯托弗（Nicholas Kristof）执笔、非常贴切生动的新作《碎木机之中》（*Into the Woodchipper*）。书中以犀利的视角写道，有些人为了不浪费时间去参加朋友周末无聊的社交聚会，索性选择把原本属于美国国际开发署（USAID）的项目资金统统扔进碎木机里销毁。
+**[Ezra Klein]**: 那么最后一个问题，你会向观众推荐哪三本书？
 
-而在大约一个月之前，我读完了塞巴斯蒂安·马拉比（Sebastian Mallaby）撰写的新作《无限机器》（*The Master Machine / The Thinking Machine*）。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
+**[Ezra Klein]**: Then also our final question, what are three books you'd recommend to the audience?
+
+</details>
 
-**Bill Gates**: Well, one book that I literally finished reading this past weekend is *The Correspondent* by Virginia Evans. It is a work of literary fiction—deeply moving, beautifully written, and remarkably optimistic.
+**[Bill Gates]**: 有一本我这周末一口气刷完的，是 Virginia Evans 的《The Correspondent》。那是本小说，非常感人，非常积极向上。契合我们刚才讨论的话题，还有一本叫《Into the Woodchipper》，作者是 Nicholas Enrick，讲的是某人某个周末没去参加派对，决定转而把 USAID 丢进碎木机里的故事。大概一个月前，我还读了 Sebastian Mallaby 的《The Infinity Machine》。
 
-Related to the topics we have just been discussing regarding aid and governance, there is another fascinating book titled *Into the Woodchipper* by Nicholas Kristof, which candidly explores these dilemmas—recounting scenarios where someone skips a friend's weekend party only to watch USAID funding effectively fed straight into a bureaucratic woodchipper.
+<details><summary>Original English</summary>
 
-And about a month ago, I read *The Master Machine* by Sebastian Mallaby.
+**[Bill Gates]**: Well, one I literally binged this weekend was The Correspondent by Virginia Evans. That's, you know, fiction, very touching, very upbeat. Apropos of what we just discussed, there's one called Into the Woodchipper by Nicholas Enrick, which talks about how somebody didn't go to a party one weekend and they decided instead to put USAID into the woodchipper. About a month ago, I read The Infinity Machine by Sebastian Mallaby.
 
 </details>
 
-**采访者**：那是一本专门剖析人工智能的书籍吗？
+**[Ezra Klein]**: 那是本关于 AI 的书吗？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Is that a book specifically about artificial intelligence?
+**[Ezra Klein]**: AI book?
 
 </details>
 
-**比尔·盖茨**：是的。它详细讲述了德米斯·哈萨比斯（Demis Hassabis）以及 DeepMind 公司的传奇创业历程，但更重要的是，你能够通过这本书清晰透彻地理解整个人工智能前沿产业赖以奠定的技术与思想基石。作者的调研与叙述功力极其扎实，完成了一部非常卓越的著作。
+**[Bill Gates]**: 是的，讲 Demis Hassabis 和 DeepMind 的历史。它写得非常精彩，能让你了解整个 AI 行业是如何创立起来的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Yes, it details the history of Demis Hassabis and DeepMind, but it provides you with a comprehensive understanding of the foundational ideas behind the entire artificial intelligence industry. He did an extraordinary piece of work.
+**[Bill Gates]**: Yeah, history of Demis Hesibis and Deep Mind. But you get a sense of the whole founding of the AI industry does a, an incredible job.
 
 </details>
 
-**采访者**：比尔·盖茨先生，非常感谢您今天的精彩分享！
+**[Ezra Klein]**: Bill Gates，非常感谢你。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Interviewer**: Bill Gates, thank you so much.
+**[Ezra Klein]**: Bill Gates, thank you very much.
 
 </details>
 
-**比尔·盖茨**：非常感谢。
+**[Bill Gates]**: 谢谢。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Bill Gates**: Thank you.
+**[Bill Gates]**: Thank you.
 
 </details>
