@@ -7,734 +7,1183 @@ source: https://www.youtube.com/watch?v=W1uG25of2t0
 speaker: Beyond Coding
 tags:
   - code-review
-  - ai-assisted-development
-  - guardrail
-  - specification-driven-development
-  - software-testing
-title: 【双语访谈】如何破局 AI 时代的代码审查瓶颈：从智能守护到规格说明驱动开发
-summary: 本期访谈深入探讨了 AI 自动生成代码带来的代码审查瓶颈问题。随着代码生成速度提升数十倍，审查阶段成为研发管线的新瓶颈。嘉宾分享了通过构建包含静态检查（如 Semgrep）、行为测试（TDD/ATDD）和架构约束的智能环境（Guardrails），让 AI 代理在无人工干预下实现自我纠错与迭代，从而将审查重心从具体实现提升至架构与规格说明层面的前沿实践。
+  - ai-engineering
+  - guardrails
+  - agent-harness
+  - tdd
+title: AI工程师Florian Butot探讨代码审查瓶颈：以自动化护栏取代人工审查
+summary: Xebia AI工程师Florian Butot指出，随着AI生成代码量激增，代码审查成为瓶颈。他建议通过自动化护栏（如Semgrep规则、架构约束）和TDD反馈循环来扩展审查流程，从而减少资深工程师的认知负担，并强调Harness环境比模型本身更重要。
 insight: ''
 draft: true
 series: ''
 category: software-development
 area: tech-engineering
 project: []
-people: []
+people:
+  - Florian Butot
 companies_orgs:
+  - Xebia
   - Google
   - Amazon
-  - OpenAI
+  - Spotify
 products_models:
-  - Claude Code
   - GitHub Copilot
+  - Claude Code
+  - Codex
   - Semgrep
+  - SonarQube
 media_books: []
 status: evergreen
+prompt_versions:
+  scout: 4dc08c54bfd3
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 破局代码审查瓶颈
+你怎么扩展审查流程？因为现在它正在阻塞你的资深工程师，让他们精疲力尽。一个答案是：干脆不做任何代码审查。
 
-**嘉宾**: 你该如何扩展和规模化代码审查流程？因为现在这已经成为了阻碍资深工程师的瓶颈，让他们精疲力竭。其中一个答案是：根本不要进行任何形式的代码审查。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: How do you scale the reviewing process? Because now that is blocking your senior engineers, it burns them out. One answer is: don't do any code reviews at all.
+How do you scale the reviewing process? Because now that is blocking your senior engineers. It burns them out. One answer is don't do any code reviews at all.
 
 </details>
 
-**主持人**: 欢迎收听本期节目。我们在这里讨论了目前软件工程中最大的瓶颈——代码审查。以及你对规格说明驱动开发（Specification-driven Development）有什么看法。在这些守护规则（Guardrails）中，哪些给你们带来了最大的价值？我们使用的工具套件（例如使用 Claude Code 或是基于 Codex 的工具）究竟有没有关系？
+这位是 Xebia 的 AI 工程师 Florian Butot，我们来聊聊软件工程当下最大的瓶颈：代码审查。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: This is Flywheel AI, engineering excellence, and we discussed the biggest bottleneck in software engineering right now: code reviews. What do you think of specification-driven development? Which of these guardrails gave you the most value? Does it matter which harness I use: Claude Code or Codex?
-
-</details>
-
-**嘉宾**: 这关系非常重大。从员工正在做的事情中我们可以极其明显地看到，如果只是塞给人们一把“手枪”（也就是 AI），然后对他们说：“拿去用吧，但注意别把互联网给炸了。”那是远远不够的。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: It matters immensely. You see what employees are doing is that they give people a handgun, which is AI, and then say, "don't blow up the internet, but use it."
+This is Florian Butot, AI engineer at Xevia, and we discuss the biggest bottleneck in software engineering right now: code reviews.
 
 </details>
 
-**主持人**: 这正是当下的顶尖工程师们正在解决代码审查瓶颈的方法。目前，随着我们编写和生成的代码越来越多，在构建阶段，代码审查确实演变成了一个严峻的瓶颈。我刚从 **Google I/O** 大会回来，那是上周的事情，等这期节目上线时可能就是几周前了。即便在谷歌这样人才济济的公司，他们也承认代码审查目前是一个瓶颈，而且我们还没有找到很好的解决办法。
+你怎么看 spec 驱动开发？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: This is how the best engineers are solving the code review bottleneck right now. Here's the full episode: as we generate more code, this is already in the build phase where code review becomes a bottleneck. I've just come back from Google I/O. That was last week, and when the episode comes out, it will be a couple of weeks ago. And even there, Google and their people acknowledge that code reviews are a bottleneck, and we don't know how to solve it.
-
-</details>
-
-**嘉宾**: 是的，谷歌是一个非常有趣的案例。因为在 2025 年，他们就已经报告称有 50% 的代码是靠 AI 生成的，接着他们还在推动这个比例达到 75%。我总是喜欢观察这些行业巨头都在做些什么。因为一方面，你会看到所有这些令人疯狂的数据，比如效率的显著提升。我们会听到类似“我们用 AI 自动化了我们整个部署流程并对其进行了扩展”这样的案例，但我们极少能够真正看到他们具体是怎么实现的，对吧？他们通报了所有这些效率提升的成果，但你该如何把这些成果转化为你自己的日常工作呢？这部分内容对大公司来说往往是缺失的。
-
-如果你仔细研究一下他们发布的内容和撰写的文章，你大致可以看到，他们采用了一种优先处理审查的机制，这更像是迫在眉睫的需求。因为他们已经意识到，现在生成代码的成本变得非常低廉，瓶颈正在转移到其他地方。现在有些人（这可能会是另一个话题）会争辩说，编写代码从来都不是软件工程的瓶颈，这取决于你如何看待软件工程。但事实情况是，AI 能够源源不断地生成看似聪明的代码，这导致了审查环节以及资深工程师所面临的压力剧增。
-
-我认为大公司目前正在应对这一挑战的手段是制定审查政策。例如在 **Amazon**，此前曾发生过几起因为 AI 生成的代码而导致重大收入损失的线上故障。随后他们出台了相关政策，规定某些关键的代码部分或系统组件在合并或部署之前，必须由资深工程师进行人工审查。因此，他们已经意识到，在某些情况下，AI 生成的代码必须比其他情况受到更严格的审视。
-
-所以你可以看到这一点。但与此同时，你也会看到其他公司说：“没关系，我们把整个拉取请求（PR）的审查过程都自动化了，采用这样的方式。”我会把这看作是横向和纵向两种扩展工程能力的维度。横向的维度是指对现有流程进行自动化，比如对目前的拉取请求进行审查。你可以规定，对于创建的任何 PR，都会自动使用像 Copilot 这样的工具进行审查。这也是很多公司正在做的。但是，他们并没有真正探讨这样做究竟能如何提高代码的质量，对吧？他们只是在对现有的人力流程进行自动化改造。
-
-而在纵向维度上，如果你有一个项目和一个小规模的专业团队，你会让他们构建自己的专属工具，以确保产品能够按照他们的预期方向进行开发和交付。因此，他们会更深入地为自己的编码代理（AI Agents）以及交付软件的工具链定制专属的构建环境。他们并没有一套能直接套用到自己产品上的万能蓝图，而是需要去不断精雕细琢。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah, Google was an interesting case because in 2025, they already reported that 50 percent of the code was AI generated, and then they are pushing for 75 percent. I always like to look at the big players to see what they do, because on one side, you see all of these crazy numbers, like efficiency gains. "We automated our entire deployment there with the AI and expanded it," for example, but very seldom do you actually see how they do that, right? So they report all of these gains. But then how do you translate that to your own work? That part is often missing for the big companies.
-
-I think if you look a little bit about what they've published and what they write, you can kind of see that they have like an approach that prioritizes reviewing, more like it becomes most urgent because they've identified that now that you can generate code very cheaply, the bottleneck is moving somewhere else. Now some people, and this is another topic, but some people would argue that writing code was never the bottleneck, depends on how you see software engineering. But the truth of the matter is you generate a lot of smart code. So now you have more pressure on your reviewing, on your senior engineers. And I think what the big companies are doing right now is they are combating that with policies on reviews. In Amazon, for example, there have been some instances where there were outrageous revenue loss due to AI generated code, and then they put policies in place where they require some parts of the code or some parts of the systems to be reviewed by senior engineers before anything gets merged or deployed. So they are identifying that, you know, for some cases, AI generated code has to be scrutinized much stronger than in other cases.
-
-So you can see that. And at the same time, you see other companies that say, "okay, we automate our entire PR review process," applying like this. How would you say... I like to think about it as a little bit like there's a horizontal way of scaling engineering and a vertical one. The horizontal one is where you automate processes you currently have, like PR review. You can say any PR that is created is automatically reviewed with Copilot, for example. And that's what a lot of companies do. But then they don't really talk about how that improves the quality, right? So they are automating the human pipeline that we have. What's in the vertical axis? The vertical axis is if you have a project and a small specialized team, you let them build their own tooling to make sure that the product ships and it's developed in the way that they intend to. So they are more involved in building custom-built environments for their coding agents and for the tools to deliver the software. Like, they don't have a blueprint that applies to their product automatically. They refine it. Yeah.
+What do you think of spectrum development?
 
 </details>
 
----
+这些 guardrails 里，哪一个给你带来的价值最大？
 
-### 智能反馈环境建设
+<details><summary>Original English</summary>
 
-**主持人**: 这就是我所看到的各种能力的叠加。我们在这一端有模型本身，而在模型的周围有专门围绕它构建的代理（Agent）框架。而你刚才提到的是这些代理框架所运行的“环境”。那么，我们应该如何看待它们呢？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: And this is what I see as stacking of capabilities. So right, we have the model on one hand, then the agent kind of harnessed around a model specifically, and you're talking about an environment in which this agent harness operates. Well, how should we view them?
+Which of these guardrails gave you the most value?
 
 </details>
 
-**嘉宾**: 也许我们应该退一步来看。当我们审视软件工程时，我认为到了今天，这已经是一个非常成熟的流程了。如果在 AI 时代到来之前，大家都知道软件开发生命周期（SDLC）是怎样的。其中的一部分审查工作是由人类完成的，而且这种方式是行之有效的，因为当时交付代码的速度并没有快到让人来不及审查的程度。但现在，随着 AI 的出现，情况已经彻底改变了。
+我用哪个 harness 有关系吗：GitHub Copilot、Claude Code、Codex？
 
-所以现在的关键问题变成了：我们该如何扩展和规模化代码审查流程？因为现在这已经成为了阻碍资深工程师的瓶颈，让他们精疲力竭。有相关的研究表明，团队的认知负荷正在不断累积，人们甚至开始不再理解他们自己的代码库，因为他们根本没有时间去仔细看每一行代码，或者他们不想去审查 AI 生成的那些边缘情况代码。
+<details><summary>Original English</summary>
 
-因此，问题在于你该如何缓解这一现象？其中一个答案是：根本不要进行任何形式的代码审查。好，但接下来的问题是，你该怎么做到这一点？
-
-我认为一种可行的方法是：精细地设计代理（Agents）运行的反馈环境。这样一来，你就不需要时刻让一个“人在回路中”（Human in the loop）去给代理反馈那些常见的错误。我们可以从非常简单的事情开始做起。
-
-比如我称之为自动化的代码格式化或安全性检查。很多团队其实早就已经有了这些，比如集成了像 **SonarQube** 这样的工具来提供反馈，然后由人类开发者接收这些反馈并去修复代码。而现在有了这些系统反馈，代理完全可以自动去完成修复。所以，如果你能把关于“它们做错了什么”的反馈直接提供给代理，并且让这个反馈尽可能贴近代理实际生成代码的地方（也就是说，在开发者的本地电脑上，而不是非要等到代码提交到 GitHub 甚至发起 PR 之后），那么你就会突然进入一个全新的境地。在这里，你是在给代理设计反馈机制，从而帮助代理在不需要人类干预的情况下独立运行很长时间。这就是我所说的构建这类环境的含义。
-
-而且我认为开始做这件事其实很容易。其中的很多操作感觉就像是我们以前一直在做的事情，但区别在于，现在你是把这些反馈喂给 AI 代理，而不是再由人类去阅读并处理了，对吧？现在的一些模型在Pinpoint（精准指出）它们的错误后，其自我纠错能力是令人惊讶的。只要环境能给它们提供这样的反馈，它们自己就能把代码改对。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: But maybe we should just go back one step. So we look at software engineering. I think it's a very established process by now, like if we think before the era of AI. Yeah, software development lifecycle, everybody knows it. And part of the reviews were done by humans, and it would work because code wasn't delivered faster than you could review it. That has changed now with AI. And so the question now becomes: well, how do we scale the reviewing process, right? Because now that is blocking your senior engineers, it burns them out. There are studies about that, where you know, cognitive debt is growing, people don't understand their own codebase because they just don't have the time to look at everything, or they don't want to look at the agent-generated code, etc.
-
-And so the question is: how do you mitigate that? And one answer is: don't do any code reviews at all. Okay. But then the next question is: how do you do that? So I think one way to do it is to engineer the environment in which the agents operate with intention, so that you don't have to be the human in the loop to give the agent feedback on common things. And it starts with very simple things. So like I've just... let's call it automatic code formatting, or a security check. Lots of teams have integrated tools like SonarQube or something that gives you feedback, that then a human would take and fix the code with. And with the feedback from those systems, agents can do that automatically. So if you provide agents feedback on what they're doing wrong, and hopefully as close as possible to where the agent actually generates the code (which means on the developer's laptop, not necessarily in GitHub after your major commit or your PR), then you're suddenly in this world where you're trying to engineer feedback to the agents in a way that helps the agents to run for a long time without human intervention. So that's what I mean by building these types of environments. Yeah.
-
-And I think it's very easy to get started with it. A lot of it will feel like, "but we've been doing this before," but now you're giving the agent that feedback, you're not taking it as a human anymore, right? And some of the models are surprisingly good at self-correcting themselves once you pinpoint to them what they did wrong and let the environment give that feedback. Yeah.
+Does it matter which harness I use: GitHub Copilot, Claude Code, Codex?
 
 </details>
 
----
+关系非常大。
 
-### 提效工具链的抉择
+<details><summary>Original English</summary>
 
-**主持人**: 在这个公式里，底层运行的代理框架（Harness）有关系吗？我究竟用的是 GitHub Copilot、Claude Code 还是 Codex，这会有影响吗？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Does the harness in this equation... does it matter which harness I use: GitHub Copilot, Claude Code, Codex?
+It matters immensely.
 
 </details>
 
-**嘉宾**: 是的，绝对有影响。在我的经验中，代理框架甚至比底层的模型更为重要。
+基本上，雇主们正在做的事情就是给员工一颗手榴弹，也就是 AI，然后说：“别把手榴弹引爆了，但要用起来。”
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Guest]**: Yeah, absolutely. What in my experience, the harness matters more than the model.
-
-</details>
-
-**主持人**: 真的吗？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Okay.
+Basically, what employees are doing is they give people a hand grenade, which is AI, and then say, "Don't blow up the hand grenade, but use it."
 
 </details>
 
-**嘉宾**: 我的意思是，代理框架负责提供工具，提供某种形式的提示词注入，提供记忆层以及所有类似的基础支持，然后将这些信息提交给大语言模型（LLM）来生成响应。例如对于 LLM 来说，一旦发起了工具调用（Tool Call），代理框架就必须具备为 LLM 执行该工具调用的能力。这关系极大。
+这就是目前最顶尖的工程师如何解决代码审查瓶颈的。以下是完整的一期节目。
 
-我曾在我的一个项目中做过一个实验，尝试根据规格说明和测试去实现一个工具。我当时有一整套完整的规格说明，也就是规格说明驱动开发（Specification-driven Development）。这也是现在很多人喜欢做的事情，他们认为如果把产品规格写得足够精细，就能完全按照规格来实现它。不幸的是，这并不完全现实。但我做了一次尝试，结果失败了。
+<details><summary>Original English</summary>
 
-接着我换了个思路：“如果我采用验收测试驱动开发（ATDD）的想法，在最开始就生成所有的行为测试（Behavior Tests），然后以此作为给代理的反馈，让它顺着我的规格去实现会怎么样？”在两组不同的代理框架中，我使用的都是当时最顶尖的模型。结果是，取决于我所使用的底层代理框架，这个任务在一个框架里成功了，在另一个框架里却失败了。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: I mean, the harness is what provides the tools, what provides some type of prompting, provides the memory layer and all of these things, that then get submitted to the LLM to generate responses. For example, with the LLM, once a tool call is made, right? The harness provides the capability to execute the tool call for the LLM. It matters immensely. I made an experiment in one of my projects where I tried to implement a tool based on specifications and tests. So I had a full suite of specifications like specification-driven development, like many people like to do nowadays. Say like the idea is that if you specify your product exactly enough, you will be able to implement it exactly according to specifications, which is unfortunately not true. But an attempt that I made, and that failed. And then I thought, "okay, what if I use the ATDD idea and just generate all of the behavior tests up front, and then let that be the feedback to the agent who tries to follow my specifications?" And depending on the harness that I used, it worked or didn't work, even though I was using the top frontier model in both harnesses. Okay.
+This is how the best engineers are solving the code review bottleneck right now. Here's the full episode.
 
 </details>
 
-**主持人**: 那么哪个框架给你带来了最好的效果呢？
+### 代码审查成为新瓶颈
 
-<details>
-<summary>Original English</summary>
+随着我们生成越来越多的代码，这其实发生在构建阶段，代码审查成了一个瓶颈。我刚从上周的 Google I/O 回来。我想这期节目播出的时候，大概是几周前了，甚至在那里，Google 和在场的人也都承认：是的，代码审查是个瓶颈，而且我们还不知道怎么解决。
 
-**[Host]**: Which harness gave you the best results?
+<details><summary>Original English</summary>
 
-</details>
-
-**嘉宾**: 这个排位一直在变。在那个时候，表现最好的是 **Claude Code**。而现在，我会说在具体的代码实现工作上，优势已经转移到了 Codex 这边。但这类技术就像是移动的靶子，这也是你不能停止尝试和实验的原因之一。
-
-软件工程师往往有一种倾向，试图把所有事情都系统化并固定为一套标准流程。比如觉得：“好了，我了解这里的规则了。”但我认为这在当前是行不通的，因为技术的发展速度依然太快了。也许我不该把话说得太绝对。它在某些层面上确实管用，但如果你在公司政策中强制规定“我们必须只使用 Claude Code”，谁知道下一个版本发布时会发生什么呢？到时候它的表现可能会完全不同，因为不同的模型有不同的怪癖和不同的“性格”。比如有些模型非常擅长遵循极其具体的指令，而另一些模型则非常擅长在人类没有提供足够上下文时去“填补空白”。所以你在选择使用哪种模型和框架时需要非常小心。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Well, that keeps changing all the time. At that time, it was Claude Code. Now I would have said... I would say that it shifted to Codex for implementation work. But that's one of those things that's like a moving target, which is also one of the reasons why you can't really stop experimenting. There is this tendency for software engineers to try to systematize things and make it a process. And "okay, this is those, I know the rules." I don't think that works. Things are still moving too quickly. Okay, maybe I should walk that back a little bit. It works at some level. But if you define in your policy "we must only use Claude Code," who knows what will happen when the next release comes out? Yeah, it might behave completely differently because the models have different quirks and different personalities. Some are very good at instruction following, others are very good at filling in the gaps if you don't provide enough context as a human. So you need to be careful which model you use as well. Yeah.
+As we generate more code, this is really in the build phase. Code reviewing becomes a bottleneck. I've just come back from Google I/O that was last week. I think when this episode comes out, a couple weeks ago, and even there, Google and the people there acknowledge yeah, code review is a bottleneck, and we don't know how to solve it yet.
 
 </details>
 
----
+是的，Google 是个很有意思的案例，因为在 2025 年，他们就已经报告说有 50% 的代码是由 AI 生成的，而且现在还在推进到 75%。我一直很喜欢观察大厂或者看他们在做什么，因为一方面你会看到所有这些疯狂的数字，比如效率提升，或者像 Spotify 那样，我们用 AI 自动化了整个部署层。但你很少能真正看到他们是怎么做到的。所以他们报告了所有这些收益，但你怎么把这些转化到自己的工作中呢？那一部分往往是缺失的。
 
-### 规格说明驱动开发
+<details><summary>Original English</summary>
 
-**主持人**: 我想具体探讨一下你对代理框架的建议。但在此之前，顺着你刚才关于规格说明驱动开发以及通过这种方式解决代码审查瓶颈的思路，你提到在模型以这种方式遵循指令时，测试驱动开发（TDD）的方法要比单纯的规格说明驱动开发效果更好？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: I want to zoom in on what you recommend for harnesses. But before we do, following your train of thought of specification-driven development and solving the code review process in that way, you mentioned the TDD approach worked better than the specification-driven development approach with a model following instructions in that way?
+Yeah, Google is an interesting case because in 2025, they already reported that 50% of their code is AI generated, and then are pushing for 75%. I always like to look at the big players or see what they do, because on one side you see all of these crazy numbers, like efficiency gains, or we automated our entire deployment layer with AI, like Spotify did, for example. But very seldom do you actually see how they do that, right? So they report all of these gains, but then how do you translate that to your own work? That part is often missing.
 
 </details>
 
-**嘉宾**: 嗯，规格说明驱动是我第一次尝试，结果并不理想。这属于典型的“我写了完美的提示词，但模型做出来的东西却完全偏离了我的意图”。但是，当你在此基础上加入测试反馈，直接指出模型在哪里偏离了轨道时，在我的那个特定案例中，它就能够顺利完成任务了。而且我会说，这种经验在一定程度上是可以复用到其他项目中的。不过这确实非常依赖于项目的具体情况，这又让我们回到了那个论点：你必须愿意去亲自实验，看看什么才是行之有效的。
+而且对于大公司来说，我觉得是这样。如果你稍微看看他们发表和写出来的东西，你会发现他们有一种不再把审查放在优先位置的做法。它变得更标准化了，因为他们已经意识到，既然现在生成代码非常便宜，瓶颈正在转移到别的地方。当然，有些人——这是另一个话题了——会争辩说写代码从来都不是瓶颈。这取决于你怎么看待软件工程。但事实是，你生成了 10 倍多的代码，所以现在审查和工程师面临的压力都更大了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Guest]**: Well, I would say, specification-driven was my first attempt, yeah. And that didn't go well. It was a typical, "okay, I create the perfect prompt, and then the model does something different that I didn't intend." But when you give those feedbacks, in addition to telling the model where it went off track, that worked for me in that particular instance. And I would say, you know, those might be transferable to other projects, but it really depends on the project. Which again, brings us back to the need to be willing to experiment with what works.
-
-</details>
-
-**主持人**: 明白。而且我理解这种反馈是以自动化的方式运行的，对吧？你拥有规格说明，然后执行代码。接着反馈并不是由你人工去告诉它做错了什么，那这种反馈具体是以什么形式呈现的呢？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Yeah. And this feedback, just so I understand, this is in an automated way, right? So you have specs, then you have execution, and the feedback is not you telling what it did wrong. But what does that feedback look like?
+And for the big companies, I think so. If you look a little bit about how you know what they publish and what they write, you can kind of see that they they have like a an approach that prioritizes reviewing no more. Like it becomes more standardized because they've identified that now that you can generate code very cheaply, you know, the bottleneck is moving somewhere else. Now, some people, and this is another tangent, but some people would argue that writing code was never the bottleneck. Depends on kind of you know how do you see software engineering. But truth of the matter is, you generate 10x more code, so now you have more pressure on your reviewing, on your engineers, etc.
 
 </details>
 
-**嘉宾**: 没错。当你在使用一些命令行界面（CLI）工具时，你有能力去利用我们所说的“停止钩子”（Stop Hook）。也就是说，当代理完成它的阶段性工作时，代理框架会触发一个事件，即 `Stop Hook`。你可以将其与你正在运行的 Shell 脚本关联起来。通过这种方式，你可以自动化运行你的测试套件或安全守卫。
+我觉得大公司现在正在做的是通过审查策略来应对。比如在 Amazon，曾出现过几起因 AI 生成的代码导致宕机和收入损失的案例，然后他们就制定了策略，现在要求部分代码或部分系统在合并或部署之前，必须由资深工程师审查。所以他们正在意识到，在某些情况下，AI 生成的代码必须受到更严格的审查，你可以看到这一点。
 
-我喜欢把它们称为“守卫”（Guardrails）。你需要去设计这些守卫，让它们能够输出自然语言文本，比如：“这是被禁止的，请用另外的方式来实现它。”你可以根据你作为人类会写出的提示词来构建这些反馈。
+<details><summary>Original English</summary>
 
-一旦触发了这个事件，就会促使大语言模型继续针对发现的问题进行修改。你也可以将这些反馈与类似 Codex 机制里的 `Rough Loops` 结合起来。我们还拥有 `Goal` 命令，这真的很有帮助。它们会不断循环运行，直到彻底解决问题。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Exactly. So when you're using things like CLI tools, you have the ability to feed back what is called, for example, a stop hook. So when the agent is done with its work, yeah, the harness triggers an event, which is a stop hook. And you can wire that up to a shell script that you run, for example. So you can automate running your test suite or your guardrails. I like to call them guardrails. And then you need to engineer your guardrails so they actually output like natural language text: "This is forbidden, do it in this and that way." So you base the feedback on the prompt that you would write as a human. So then you trigger that, and then that triggers the LLM to continue working on the thing. And you can pair these feedbacks that you give with things like rough loops, you know, Codex mechanism. And we have the `Goal` command, which really helps, so they will just keep running for longer until they've fixed the issue.
+And I think what the big companies are doing right now is they are combating that with policies on reviews. At Amazon, for example, there have been some instances where there were outages, revenue loss due to AI generated code, and then they put in policies in place where they now require some parts of the code or some parts of the systems that they have to be reviewed by senior engineers before anything gets merged or deployed. So they are identifying that you know in some cases AI generated code has to be scrutinized. Well, stronger than in other cases, so you can see that.
 
 </details>
 
-**主持人**: 是的，`Rough Loops` 特别允许你在循环中反复运行你想达成的任何目标，让它不断迭代。这种反馈机制会作为输入提供给它，从而纠正并引导它达成目标。
+与此同时，你也会看到其他公司说：“好，我们自动化了整个 PR 审查流程。”他们正在应用这些做法。你会怎么形容？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: Yeah, rough loops specifically allow you to run whatever you want to do in a loop, right? So it goes over and over. And this feedback mechanism would then be the input, to get it right and to correct it, go to something similar.
-
-</details>
-
-**嘉宾**: 没错，背后的核心思想是完全一致的。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: The idea is the same. The idea is the same.
+And at the same time, you see other companies who say, "Okay, we automated our entire PR review process. They're applying like these. " How would you say?
 
 </details>
 
-**主持人**: 明白了。那么在你建立的这些守卫规则中，哪些带给你的价值最大？你刚才已经提到了代码静态检查（Linting）和一些安全控制，你还有更多具体的例子吗？
+### 横向与纵向扩展
 
-<details>
-<summary>Original English</summary>
+我喜欢把它看作扩展 AI 工程的两种方式：一种是横向的，一种是纵向的。
 
-**[Host]**: Yeah. And which of these guardrails that you've put in place gave you the most value? You mentioned linting already and some security controls. Do you have more examples?
+<details><summary>Original English</summary>
 
-</details>
-
-**嘉宾**: 有的。我以前其实并不了解，但从那以后我成了 **Semgrep**（语义 Grep）的忠实拥趸。因为它可以让你为那些能在代码中捕捉到的特定模式编写规则。
-
-我经常举的一个例子是：在 Python 代码中，我不希望在任何方法定义中使用可变默认值。大家都知道，在 Python 的方法参数中你可以设置默认值。但在我的经验中，这是后期进行代码审查和调试时最让人头疼的 Bug 来源之一。因此，我直接定制了一条检测这类代码模式的 Semgrep 规则来阻止它。这条规则会触发错误提示：“你不能以这种方式编写代码，这违反了团队的代码规范。”
-
-Semgrep 真的非常灵活。每当我审查 AI 编写的代码（而不是我自己去逐行阅读）时，遇到类似问题我就会追问它：“你为什么要用这种方式写？这毫无道理。”这些瞬间会立刻触发我，让我意识到：“好吧，让我们为这种特定模式再加一条守卫规则。”
-
-所以随着时间的推移，你实际上是在不断塑造你的开发环境，让它一步步变得更加严密，并高度契合你作为人类开发者的偏好，或者说符合你心目中优秀代码该有的样子。这不仅仅是关于代码的“美感”或“品味”，更是因为你希望确保 AI 生成的代码对于人类来说易于阅读和维护。即使作为人类你不想去读它，但对于 AI 来说，代码本身就是上下文。这就是为什么代码质量在今天依然至关重要的原因。
-
-如果你不把这一点做好，AI 很快就会被自己写出来的糟糕代码给绕进去，陷入混乱。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah, so I didn't know before, but I've since become a great fan of semantic grep (Semgrep). Because it allows you to put rules for things that it could catch in code, for example, certain types of code constructs. The example that I always give is: I don't want any default values in any of my methods in Python, for example. You know, you can set default values for parameters in Python methods. And this, in my experience, is one of the greatest sources of frustration when you have to review and debug the code later. So I just prevent that by putting a rule that detects these code patterns. And that then triggers an error: "You must not write it in that way, it's against policy." So semantic grep is really flexible. And whenever I interrogate the AI about the code that it wrote, instead of reviewing the code myself, some of these issues come up: "Why did you do it that way? It doesn't make any sense." They immediately trigger me: "Okay, let's add another guardrail rule for this particular type of pattern." So what then happens over time is you're shaping your environment, you're iterating towards it to be tighter and tighter, to be aligned with your preferences as a human, or how you think code should look like. And part of that is not only taste, but also you want to enforce that the AI generates code that is easy to read, not only for humans, even if you don't want to read it as a human, but also for AI. Code is context. That's why code quality matters. Yes, and if you don't watch it, the AI is going to confuse itself by the code.
+Well, I like to think about it as a little bit like there's a horizontal way of scaling AI engineering and a vertical one.
 
 </details>
 
-**主持人**: 是的，代码库的可持续性向来要求它保持简单且易于修改。即便有了 AI 代理，这个视角也从未改变。尽管我们现在允许自己去生成更多的代码，但堆积在外面的代码如果不够简单，可能就不会那么容易修改，构建在上面的系统也会变得非常脆弱。
+好的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: Yeah, the sustainability of codebases has always been that it needs to be simple and easy to change. And though that perspective hasn't changed with agents, we allow ourselves to generate more code, and the code that is out there might not be simple and might not be as easy to change. The building on top of that might be quite brittle.
-
-</details>
-
-**嘉宾**: 确实。而且作为人类，我们以前常常会给自己找借口，比如：“只要这个模块化做得好，其中一个模块乱一点也没关系，只要它做好了隔离就行。”
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yes. And well, as humans, we also allow ourselves this little exception or say, "as long as this modularity is there, it doesn't matter if one of the modules is messy or something, as long as it is isolated, right?"
+Okay.
 
 </details>
 
-**主持人**: 隐藏在抽象之后。
+横向的方式就是自动化你现有的流程，比如 PR 审查。你可以规定任何创建的 PR 都自动用 Copilot 来审查，很多公司就是这么做的。但他们并没有真正谈论这如何提升质量。所以这就是自动化我们现有的人工流水线的一部分。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: Behind abstractions. Yes.
-
-</details>
-
-**嘉宾**: 是的。这也是我在 AI 身上发现的规律。如果你能保持系统的模块化，那会对你有极大的帮助。比如在模块之间定义非常清晰的边界，拥有绝对不允许随意更改的、定义明确的接口。
-
-我认为这把我们带到了另一类守卫规则前，也就是架构约束（Architectural Constraints）。现在很多编程语言都拥有架构单元测试（Architectural Unit Tests）工具。这些测试运行速度极快，它们只去分析代码库中不同模块之间存在什么样的依赖关系。它们能迅速给出结果。你可以规定，比如：“禁止 UI 层直接访问数据层，必须强制要求它通过业务逻辑层。”
-
-因为 AI 也倾向于在模块之间建立一些人类绝不会做的非常诡异的交叉连接。如果你让 AI 去设计你的系统并画出系统图，你会看到各种让你抓狂的奇葩设计。因此，你需要把它们规范到架构单元测试中。我将其视为另一种形式的守卫。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah. And there's also something that I found with AI. If you keep things modular, that helps a lot. If you have very clear boundaries between modules, if you have well-defined interfaces that are not allowed to change, for example. And I would say that brings us to another type of guardrail, which is architectural constraints. So a lot of languages, they have architectural unit tests, and those unit tests execute extremely quickly. They only look at, you know, what dependencies exist between different modules of your codebase, so they can analyze it very quickly. And you can say, "okay, prevent, let's say, the UI from accessing the database directly, enforce that it always has to go through the business logic layer," or something like that. Because the AI also tends to make these weird interconnections between modules that a human would never do. Or if you just let the AI design your system and then draw your plot of your system diagram, you will see the weird things that emerge, and you encode them into additional architecture unit tests. Yeah, which I would count as another form of guardrail.
+The horizontal one is where you automate like processes you currently have, like a PR review. Like you can you can say any PR that is created, automatically review it with Copilot, for example, and that's what a lot of companies do. But then they don't really talk about how that improves the quality, right? So the automating part of the human pipeline that we have.
 
 </details>
 
----
+那纵向轴呢？
 
-### 认知负荷与防范
+<details><summary>Original English</summary>
 
-**主持人**: 那么有什么事情是你会归类为“依然属于人类的职责，无法融入自动化守卫”的呢？
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Is there anything that you would say: "well, this is then still kind of part of the human responsibility that would not fit in automated guardrails?"
+What's then the vertical axis?
 
 </details>
 
-**嘉宾**: 当然有。如果我们回看传统的软件工程方法，它向来围绕着：“我们想构建什么？”“我们该如何构建它？”以及“我们该如何保持它的可维护性？”保持代码库的干净和简单意味着我们可以长期保持高效。
+纵向轴是如果你有一个项目和一个小型的专业团队，你让他们构建自己的工具链，以确保项目按他们预期的方式交付和开发。所以他们更多地参与为他们的 coding agent 和团队构建定制化的环境来交付软件。他们不会直接套用一个自动适用于其产品的蓝图，而是不断打磨它。
 
-而我们以前是如何通过架构来实现这一点的呢？我们会在最开始定义好架构，然后开始深入到各个模块中去实现它们。我认为这套流程在今天应该保持不变。目前的模型还没有聪明到能够完全独立搞定这些的地步。
+<details><summary>Original English</summary>
 
-我目前的工作流首先是完全搞清楚我想构建什么，确保没有任何歧义。然后勾勒出这个软件系统在宏观上应该是什么样子的，比如这可能是几个相互通信的微服务，或者在单个服务级别上，是不同的模块进行交互，以及在这些模块中我们需要哪些具体的函数。
-
-也就是说，你指定了几乎整个系统架构，唯独没有写具体的实现代码。一旦你做到了这一点，你就可以把这些设计编码为规则。我认为这对于缓解人们常说的“认知失调”（Cognitive Dissonance）极为重要。这种认知失调源于不进行代码审查，导致你不再理解自己的代码库，作为人类无法再对其进行逻辑推理。这往往发生在你不再理解系统架构以及新系统各个组件之间如何交互的时候。因此，你必须尽一切努力去阻止这种情况的发生。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yes. So something... I mean, if you look at software engineering and we're going back to the tradition of doing it, it always used to be: "Okay, what do we want to build? How do we build it? How do we keep it maintainable, right?" Keeping the codebase clean and simple means we can go fast for a long time. And how do we do that as well with architecture, right? We define the architecture up front, and then we started diving into the modules. How do we implement each of them? I think that should still stay the same. The models are not there yet where they can do that on their own. And my workflow now includes first understanding exactly what I want to build, exactly, so that there's no doubt, and then sketching out how this might look as a software system, right? Could be different services talking to each other, could be on a service level, your different modules talking to each other. Which functions do I need in the modules? So you specify pretty much the entire architecture, except the implementation. And once you have that, you can already encode that as rules. Yeah, you know. So this, I think that's extremely important to, also to combat... I think on social media, people already talked about the cognitive dissonance that comes from not reviewing code, where you don't understand your codebase anymore, and you're not able as a human to reason about your codebase anymore. That comes when you don't understand the architecture anymore and how components talk to each other within the software system. And yeah, you need to do everything to combat that as much as possible.
+The vertical axis is if you have a project and a small specialized team, you let them build their own tooling to make sure that the project ships and is developed in the way that they intend to. So they are more involved in building custom-built environments for their coding agents and for the team to deliver the software. Like they don't have a blueprint that applies to their product automatically. They refine it.
 
 </details>
 
-**主持人**: 我很难想象未来会走向何方。因为我非常同意你的看法，如果我能理解我的软件系统，我觉得这正是未来软件工程师最核心且能够保留下来的技能。而具体的代码实现，我们已经在逐步实现自动化了。而且我觉得只要有足够的守卫规则，我们可以把代码审查收缩到只审查最核心的逻辑，甚至是系统的行为。
+是的，我看到我们正在叠加很多能力。一方面我们有模型，然后是围绕模型的 agent harness，而你谈论的是这个 agent harness 所运行的环境。或者我应该怎么理解？
 
-我看到现在有人在直接审查“规格说明”，这也会保留下来。但如果我站在一个普通工程师的角度，比如一个在大公司里工作的听众，你可能还不是特别了解你的系统，那要在前期就把所有的拼图都拼好是相当困难的。我们该怎么做呢？在动手之前需要做多少调研？以前在 AI 时代之前，人们往往是边做边探索、边迭代改进的。但现在这种工作方式已经完全不同了。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Yeah, it's very hard for me to imagine where this is going to go. Because I agree with you, if I understand my software system, I feel like that's the skill that's really going to remain for engineers specifically. And I do believe that the implementation we're already automating. And I feel like with enough guardrails, we can hold code reviewing to where only the essence, potentially the behavior... I see people reviewing specifications. That will then also remain. But if I put myself in the shoes of an engineer, maybe someone that's listening who is in a bigger organization, you might not already know your system, then it's quite difficult to be like, "Okay, piece the puzzle in advance there." How much investigation do I need to do? That's all work that would happen up front now. And potentially before AI, you would do that kind of as you go, and you would iterate and you would improve. That way of working is now different.
+Yeah, and this is the I see us stacking a lot of capabilities, right? We have the model on one hand, then the agent kind of harness around the model specifically, and you're talking about an environment in which this agent harness operates. Or how should I view that?
 
 </details>
 
-**嘉宾**: 是的，现在你必须在你的方法论上表现得非常非常有条理，这也是为什么很多人会觉得有些抗拒的原因。因为正如你刚才所说，你不能再只靠“边做边探索”了，你必须把所有最艰难的思考工作都放到最前头。
+也许我们应该退一步来看。如果我们看软件工程，我觉得它现在已经是一个非常成熟的流程了。想想 AI 时代之前，软件开发生命周期，大家都知道。审查是由人来做的，而且它行得通，因为代码的交付速度不会超过你的审查速度。现在有了 AI，情况变了。
 
-你可能需要对你的具体实现方案进行几次迭代，从而对优秀的代码长什么样有一个更好的概念。这其实很常见，但你可以通过交互式编码（Live Coding）来完成这个过程。我认为在未来很长一段时间里，这都会成为一种新常态，直到技术再次发生变革。
+<details><summary>Original English</summary>
 
-但我总是喜欢问人们一个有趣的问题：“如果你都不知道自己想构建什么，你又怎么可能开发出软件呢？”这显然是不可能的。所以你做的工作其实是一样的，只是现在你把它放到了最前面。它可能会让你觉得更紧张、更费脑力，但也意味着它正在成为一门独立的学科。
-
-当人们在讨论“既然 AI 可以生成所有的代码，那初级工程师该去做什么”时，我会说，这显然是他们可以去学习的东西，这是一项非常有价值的技能。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah, it's very, very, very difficult to be messy in your approach now, which is why some people might resist it. Because, you know, doing all the hard work up front, right? You're not just discovering, as you just said, as you go, you're doing all the hard work up front. You probably have to do a couple of iterations on your implementation to get a better idea of how it actually looks like. So that's not uncommon, but you can do that with live coding, yeah, right? And I think that is going to be the new normal for some time to come before things change again. But the interesting part is that, you know, I always ask people: "Well, how could you develop software if you didn't know what you wanted to build?" Right, that's also not possible. So you're doing the same work. Now, it's just that you're doing it up front, right? It might feel more intense, more involved, but that also means that this is becoming its own discipline. And when people think about, "you know, what should junior engineers do, now that AI can generate all the code," I would say, well, this is clearly something they can learn. That's an invaluable skill. Yeah.
+Well, maybe maybe should just go back one step. So if we look at software engineering, I think it's a well established process by now. Like if we think before the area of AI, yeah, software development lifecycle, everybody knows it. And part of well, the review was done by humans, and it would work because code wasn't delivered faster than you could review it. That has changed now with AI.
 
 </details>
 
----
+所以现在的问题变成了：你怎么扩展审查流程？因为现在它正在阻塞你的资深工程师，让他们精疲力尽。有研究指出，认知负担正在增加，但人们并不理解自己的代码库，因为他们根本没时间看所有东西，或者他们甚至不想看 AI 生成的代码，等等。所以问题是，你怎么缓解这个问题？一个答案是：干脆不做任何代码审查。
 
-### 认知投降与代理协作
+<details><summary>Original English</summary>
 
-**主持人**: 的确。我发现优秀的软件工程师往往可以归为两类。一类就像你刚才提到的，在动工之前会盯着屏幕，甚至是在疫情之前在办公室里，我看到他们拿着纸和笔，在动手写任何代码之前先画图、写写画画。这真的是一项非常有趣的技能。而另一类人则完全相反，他们觉得：“这对我来说太难空想了，我必须开始敲键盘写点东西。”但他们依然能以极高的效率交付工作。这刚好是第一类工程师的镜像反转。
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Right. I've seen the best software engineers kind of fall into two categories. The ones who are like you mentioned, someone had to build something, and I saw them stare at their screen (this was still before COVID while we worked at the office five days a week) and I saw them with kind of pencil and paper, and he was like writing stuff and drawing things out before even doing any hands-on. Yeah, and you know that's a very interesting skill. And then you see people who are like, "it's very hard for me to imagine, and I have to start typing," but then they're still fascinating and extremely effective in the way they operate. But it's completely like the inverse of what the first engineer would do.
+And so the question now becomes: Well, how do you scale the reviewing process? Right, because now that is blocking your senior engineers. It burns them out. There are studies about that where you know cognitive depth is growing, but people don't understand or their own code base because they just don't have the time to look at everything, or they don't even want to look at the AI generated code, etc. And so the the question is, how do you mitigate that? And one answer is don't do any code reviews at all.
 
 </details>
 
-**嘉宾**: 确实如此。但好消息是，如果你允许自己去这样做——也就是在确定最终的规格说明之前，先去进行原型设计和探索性开发。你能在迭代想法的过程中切实感受到 AI 带给你的速度。我经常发现自己会对着手机聊上一个小时，仅仅是为了去探索某一个想法。这可能是一个有些跑偏的想法，也许我不该花这么多时间，但它真的能让你学到很多关于如何思考系统的知识。它能够提升你作为工程师的格局，因为现在你不仅在思考“我该怎么去实现它”，还在思考“我们真正需要的是什么？客户需要的是什么？”你可以看到，工程师的思想高度被大大提升了。他们开始更多地从产品层面去思考，而不是像以前那样纠结于“我该怎么用代码把这个写出来”。
+好的，但下一个问题是，你该怎么做呢？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Guest]**: Absolutely. And the cool thing is that if you allow yourself to do that, like to do the prototyping to go into this discovery before you put your specifications, not in stone, but before you kind of say, "okay, this is what we want to build," is that it's all incredibly rewarding. I really enjoy that because you really feel the speed that AI gives you when you iterate through ideas. I oftentimes find myself talking to an iPhone for one hour just to explore this idea, and maybe a tangent idea, and that maybe I should have gone on. But it teaches you so much about how you can think about systems, and it also elevates us as engineers because now you're not only thinking about, "okay, how do I implement this," but you also think about, "what do we actually need, right? What does the customer need?" So you can see that, I think, engineers get much more elevated. They start to think at that product level much more now because of that. And that's just going to continue versus before they were thinking about, "okay, but how do we write this in code?"
-
-</details>
-
-**主持人**: 这对你来说感觉如何？因为我聊过的很多工程师在面对并行的工作任务时，大脑里在疯狂运转，又有如此强大的执行力在支撑，到了一天结束的时候，他们往往觉得精疲力竭。
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: How's it been for you? Because a lot of engineers I talk to, when they parallelize work, there's a lot of stuff going up here in terms of thinking, and execution power all of a sudden, and at the end of the day, they're exhausted.
+Okay, but then the next question is, how do you do that?
 
 </details>
 
-**嘉宾**: 是的，这确实容易导致职业倦怠，因为你不断地暴露在各种刺激中，并且在频繁地进行上下文切换（Context Switching）。比如你可能需要等待 20 分钟让代理给你反馈。这是非常现实的问题。我上周和一位开发者聊天，他说他觉得自己快崩盘了。他每天都处于一种高度紧张和随时待命的状态，因为他一直在不停地被动做出反应。
+我觉得一种方法是有意识地设计 agent 运行的环境，这样你就不必让人类参与其中，去就常见的问题给 agent 反馈。而且这可以从非常简单的事情开始，比如代码格式化、自动代码格式化工具，我们以前就已经有了；或者安全检查。很多团队最初集成了 SonarQube 之类的工具，它会给你反馈，然后由人类根据这些系统的反馈去修复代码。Agent 可以自动完成这些事情。
 
-我认为应对这种情况的唯一手段就是纪律。首先，你必须清晰地意识到自己在做什么。其次，你必须学会如何在同一个项目的不同子任务之间进行交替，而不是在完全不同的项目之间切换。
+<details><summary>Original English</summary>
 
-比如，优化代理框架运行的环境，这本身就是一个独立的项目，与你真正要去构建的那个业务系统项目是平行的。我会在两件事情之间交替进行。当我等待一个代理去完成某项任务、想看看它会产出什么结果时，我会直接切换到另外一件事情上，比如在同一个代码库里开启另一个与不同代理的会话，开始向它追问代码库的结构。这样我能让自己保持在相同的上下文里，避免在不同项目之间进行剧烈的硬切换。
-
-如果我不这么做，结果就是我必须在会话中不断敲字：“请告诉我，我们过去这半小时里都做了些什么？”我必须让它来帮我回顾记忆。
-
-有时候这确实挺微妙的。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah. Well, they burn out because you're constantly exposed to stimuli and you're constantly context switching. Because, they... AI takes 20 minutes to respond to you. That's real, that's absolutely real. I talked to a developer last week who said he's burned out. He's just stressed, just on standby because he's concurrently reacting all the time. I think that's 100 percent real. As with anything, I think the way to combat that is discipline. Well, okay, the first step is you have to be aware of what you're doing. But you also learn how to interleave tasks, maybe on the same project but different things. So the work on the environment that guides the agent, that's its own project besides the actual project that you try to build. So, and I keep iterating between the two. So when I'm waiting for an agent to complete something, because I want to see what it does or how it did, I would just switch to something else. I might start another session with a different agent on the same codebase and start interrogating the agent about the codebase. And so I stay kind of in the same context, but I don't switch between projects as hard. Yeah. And if I don't do that, one thing that happens is that I keep having to type in the session: "Now please tell me, what did we do in the last half hour?" So it has to remind me what it did. And, it's weird sometimes, 100 percent.
+So I think one way to do it is to engineer the environment in which the agents operate with well with intention so that you don't have to be the human in the loop to give the agent feedback on common things. And it starts with very simple things, so like just let's say code formatting, automatic code formatter. We already had that, or a security check. You know, lots of team first integrated tools like SonarQube or something that gives you feedback that then a human would take and fix the code with like with the feedback from those systems. Agents can do that automatically.
 
 </details>
 
-**主持人**: 是的。我以为 Claude Code 会自动处理这部分？比如如果你离开一个会话太久，它会主动给你提供一个摘要，你就不用再去问了。不过这可能属于他们正在解决的某种用户体验（UX）问题。
+所以如果你给 agent 提供关于它们做错了什么的反馈，并且希望尽可能靠近 agent 实际生成代码的地方，也就是说在开发者的笔记本电脑上，而不一定是在你提交 commit 或 PR 之后的 GitHub 上，那么你突然就进入了这样一个世界：你正在尝试以一种帮助 agent 在没有人类干预的情况下长时间运行的方式来设计反馈。这就是我说的构建这类环境的意思。
 
-我们刚才提到了“认知负荷”，这对于真正热爱手艺或专注工作的工程师来说，会是一个非常关键的话题。另外，我上周和 **Addy Osmani** 聊天时，他提到了一个我此前从未听过的概念——**“认知投降”（Cognitive Surrender）**。也就是说，人们直接放手让 AI 代理去掌控方向。如果出了问题，那是 AI 的错；如果成了，那也是 AI 的功劳。他们完全放弃了自己应当承担的责任。我觉得在当前技术演进的过程中，这是极其危险的。我认为像我们今天这样的对话对于给人们提供视角、挑战什么该放手以及什么该保留为你的个人责任，是无比重要的。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Yeah, I thought Claude Code does that automatically. Now if you're out of a session for too long, it gives you like a summary, so you don't have to ask anymore. Yeah, there... maybe some UX problem they're solving, I think.
-
-And we already mentioned cognitive debt is going to be a very crucial topic that engineers who really care about this craft or about their work care about. And also, I spoke with Addy Osmani last week. He mentioned this, which I hadn't heard of: "cognitive surrender," where people are like, "the agent just takes the wheel." And if there's a problem, it's the agent's fault. And if it works, it's also the agent. But then, they really just let go of what they're responsible for. And I feel like that's quite risky in the way we are evolving. I think conversations like you and I are having are incredibly important to give people perspective and to also challenge what goes away and what remains as part of your accountability.
+So if you provide agents feedback on what they're doing wrong, and hopefully as close as possible to where the agent actually generates the code, which means on the developer's laptop, not necessarily in GitHub, after you make your commit or your PR, then you are suddenly in this world of where you're trying to engineer feedback to the agents in a way that helps the agents to run for a long time without human intervention. So that's what I mean by building these types of environments.
 
 </details>
 
-**嘉宾**: 确实。有趣的是，很多企业目前做的事情，就是直接给员工发一把“手枪”（AI），然后对他们说：“别用它把互联网给炸了，但也记得去用它。”
+是的，而且我觉得这很容易上手。很多事情会让你觉得，我们以前不就这么干吗？但现在你是把这个反馈给 agent，不再是由人来接收了。而且有些模型一旦你指出它们哪里做错了，并让环境给出这个反馈，它们的自我纠正能力出奇地好。
 
-未来一切都会被规范化。关于你被允许用 AI 做什么、不能做什么，都会有具体的规章制度。就像我前面提到的亚马逊的例子，他们已经在“哪些代码比其他代码更关键”以及“如何对其进行审查”之间做出了政策层面的明确区分。我们很快就会看到同样的做法普及开来，成为软件工程师日常流程的一部分。比如某些规定会非常明确：“请千万不要去碰我们的计费系统，求你了。”我觉得这在不久的将来就会成为常态。
+<details><summary>Original English</summary>
 
-而且，很多我们不想去做的脏活累活，也可以外包给 AI。因此，“不做任何代码审查”这个点子，听起来可能很激进，但当你试图去落地时，会发现伴随着很多具体细节。比如有像静态守卫这样成本极低且能够快速执行的确定性手段；紧接着，讨论的重心就会转移到架构和规格说明上，变成在前期验证规格说明，而不是在后期去审查具体的代码实现。
-
-同样地，即使你在后期需要作为人类去审查系统架构，你依然可以使用 AI 来辅助。你可以与 AI 进行对话，甚至使用一个专门的代理，专门用来检测是否有任何改动违反了你在项目中试图实现的特定架构设计。你完全可以在你所有的代码变更上运行一次自动化扫描，并以此为切入点，再由人类开始介入审查。通过这种方式，你依然可以实现高度的自动化。这其实只是关于：“我应该看哪里？哪里是我不需要看的？”
-
-否则的话，我实在看不出我们该如何扩展代码审查这一环节。代码生成的效率已经提升了 10 倍甚至 100 倍，压力必然会全部转移到下游的所有系统上。而首当其冲的就是人类在回路中的代码审查。所以我们必须尽一切努力将其最小化。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Absolutely. And the funny thing is, basically, what employers are doing is they give people a handgun, which is AI. And then say, "don't blow up the handgun, but use it," right? So there's a lot of use of AI, but all of that is going to be standardized. There are going to be policies on what you are allowed to do and what not with AI. And the example I gave with Amazon, right? They already made a policy distinction between your code that is more critical than other code, and how that should be reviewed. So we're just going to see the same thing, and it's just going to be another form of the process for software engineers, right? Where you have to define stuff, where if you just want to yolo it... "Okay, let's not touch the billing system, please." I think that's going to be normal pretty soon.
-
-And also, a lot of the review work that we don't want to do, we can outsource to AI as well. So the idea of not doing any code reviews comes... I mean it's kind of like a loaded idea, right? But when you attempt to do that, a lot of realizations have to come with it, right? There are cheap wins like guardrails, right, that are deterministic, that execute cheaply and quickly. And then the conversation shifts towards architecture and specifications, and more validating specifications up front, rather than the code later. And likewise, even when you have to review the architecture later as a human, you can still use AI for that, right? You have a conversation with the AI, maybe have a specialized agent that you particularly set up to review for any violation of a specific type of architecture that you're trying to implement in your project. So you can also do an automatic scan over all of your code changes, and then use that as the point to start looking into it as a human, right? So you can still automate a lot. And it's really just about: "Okay, where should I look? Where don't I have to look?" Yeah, otherwise I don't see how we're going to scale the review part. The code generation is ten times faster or a hundred times faster. The pressure is going to be on all of the systems that come downstream from that, absolutely. And part of that is the review with the human in the loop. So we have to try to minimize that as much as we can.
+Yeah, and I think it's very easy to get started with it. A lot of it will feel like, but we've been doing this before. But now you're giving the agent that feedback. You're not taken as a human anymore, right? And some of the models are surprisingly good at self-correcting themselves once you pinpoint them what they did wrong and let the environment give that feedback.
 
 </details>
 
----
+嗯。
 
-### 自动化测试与最佳实践
+<details><summary>Original English</summary>
 
-**主持人**: 是的。我觉得输入的生产力我们很容易就能成倍提升，我们可以快速把更多的想法付诸实践。但要在生产环境中利用各种测试来对它们进行把关，审查流程确实是真正的瓶颈所在。你提到的这几点，确实是解决代码审查拼紧的重要拼图。即便以我们目前拥有的模型能力还无法完全实现“彻底脱离人类回路”这一终极目标，但我确实看到了守卫规则的价值。我也看到了应该尽可能多地去覆盖行为和功能测试。我觉得在今天，没有任何借口不去写测试了，因为你可以根据你期望的行为直接自动生成测试，对吧？如果你修复了一个 Bug，把它写成测试，这在以前就是最佳实践，但在今天更是没有理由不去这样做了。这显然是一个趋势。
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: Yeah, I feel like the input we can likely scale faster, right? We can just execute on more ideas. The reviewing things in production with different tests... the reviewing process is really the challenge. Some of the things that you mentioned, I do see those as ingredients to solving this puzzle, that is the code reviewing process. Not having a human in the loop at all, if that's the big goal that we're working towards, even though it might not be feasible now with the models we have, I do see guardrails in there. I do see catering as much as you can. Behavior, functionality. I don't think there should be any reason to not write a test anymore because you can just generate the test according to the behavior that you want, right? If you solve a bug, if you make a test of that, that was already good practice, but there's no reason to not do that anymore nowadays. So that's a trend.
+Yeah.
 
 </details>
 
-**嘉宾**: 是的。而且人们往往会忽略一点，生成一个测试通常是一段非常小且逻辑单一的代码，大语言模型把它写对的概率，要远远高于你让它直接去写一个复杂的微服务。因此，在编写测试时这也非常有帮助。即使你是自动生成它们（就像我做的那样），出错的概率也是非常低的。
+### Harness 比模型更重要
 
-<details>
-<summary>Original English</summary>
+在这个公式里，harness 重要吗？我用哪个 harness 有关系吗：GitHub Copilot、Claude Code、Codex？
 
-**[Guest]**: Yes. And what also people often forget is that generating a test is a small piece of code. The chances of the LLM not doing it right are much smaller than when you tell the LLM, "generate me microservices." Yeah, right? So that's also another point that I think helps when you write tests, because even if you generate them automatically (which is what I do), the chances of failure are relatively slim.
+<details><summary>Original English</summary>
 
-</details>
-
-**主持人**: 我见过也聊过其他一些团队，他们非常彻底地拥抱了规格说明驱动开发。这已经成为了他们的核心工作流。他们使用某种特定的规格说明框架，并且对这种方法非常满意。我也很想邀请他们上我们的节目。但我注意到他们似乎并没有像你我所讨论的那样，把这些守卫规则深入融合到他们的代码审查流程中。他们所做的是，让整个审查流程高度围绕着“规格说明”来进行，他们审查的正是规格说明本身。而且我相信他们一定也有一些守卫规则，用来确保规格说明中的内容能够被准确地翻译和实现为代码。对我来说，这里面唯一的风险只在于可能存在的非确定性行为。但我认为这是一个非常有趣的尝试。
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: I have seen and spoken to other teams, and they fully adopted specification-driven development as their workflow. They use one of the specification frameworks, and they're very happy with their approach. That's why I want to have them on the podcast. But they mentioned that they have not built the guardrails like you and I are discussing within their code review process. What they have done is their review process now very much revolves around the specification, and that is what is reviewed. And I do think they have some guardrails in place to make sure that whatever is in the specification is also translated into code in a certain way. For me, there's only kind of the risky part, which is the non-deterministic behavior that can be in there. But I think that's an interesting approach.
+Does the harness in this equation? Does it matter which harness I use: GitHub Copilot, Claude Code, Codex?
 
 </details>
 
-**嘉宾**: 是的，你提到这一点很好，因为“守卫”并不一定仅仅意味着一段提示词。我觉得最开始守卫这个词确实是这么定义的，但它们同样可以是完全确定性的。我非常喜欢这种规格说明驱动的开发方法，但主要是因为它能让团队成员对要构建的东西达成清晰的共识。
+哦，当然，绝对重要。在我的经验里，harness 比模型更重要。
 
-但如果你直接把规格说明丢给一个大语言模型并观察它的行为，你会惊讶地发现，仅仅过了 5 分钟它就会开始偏离你的意图。原因往往是你某些地方写得不够明确，或者留下了可以被随意解读的空间。于是你不得不去反复修改你的规格说明，试图让它变得完美，但当你切换到另一个模型时，它可能又失灵了。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yes, and actually good that you mentioned it, because guardrails do not also mean just a prompt, right? That's, I think, how guardrails started to be defined, if I'm not mistaken, but they can be deterministic as well. The specification-driven development approach, I really like that, but mostly because it gives a human clarity of what is being built. If you give that to an LLM and you observe what it does, you'll be surprised that after five minutes already, it starts to deviate from your intentions because you didn't specify something clearly enough or there was some room for interpretation anywhere. So you can iterate on your specification, trying to get it perfect, and then you switch the model, and it doesn't work anymore.
+Oh yeah, absolutely. Well, in my experience, the harness matters more than the model.
 
 </details>
 
-**主持人**: 那么这是否意味着，在你的视角里，规格说明驱动开发在未来会消失，还是说它是一个目前行之有效的方法？你如何看待它的未来？
+好的。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: So does this mean for you, your perspective, what do you think of specification-driven development? Is it something that works now, but it's going to be gone in the future? How do you see that?
-
-</details>
-
-**嘉宾**: 我认为这依然是探索你想构建什么的产品设计过程的一部分。非常重要的一点是，这些规格说明在后面可以被用作自动化测试的输入，去校验：“我们真的实现了这个吗？我们是怎么实现的？它是否符合我们的编码规范？”你可以把这些问题交给 AI 去做深入的调研。所以规格说明会继续存在。
-
-有些人喜欢把规格说明写得极其详尽，甚至把它当成代码来写。我觉得没必要，它毕竟只是一份用来达成团队共识的文档。它只需要规定系统的一部分行为和功能。
-
-相比之下，我认为对你所构建的东西进行“细粒度”的行为规格定义要重要得多。
-
-这里有关于测试驱动开发（TDD）的一个经典理论：如果你所有的代码都被删光了，但只要你还保留着所有的测试，你就能重新构建出你的软件。这就是 TDD 的核心理念之一。但在我过去的工作中，我第一次真正看到这个理论发挥威力，是因为我编写了完整的行为测试来给 AI 代理提供闭环反馈，同时我把最初的规格说明作为初始提示词来启动具体的代码实现。这是我职业生涯中第一次在实际项目中看到这套流程运转成功。这确实不可思议。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Well, I think that is part of that discovery product process of what you're trying to build. I think it's extremely important to have that, that can also be used as automated tests later, like checking: "Did we actually do this? How did we do this? Did we do this in accordance with our coding principles?" Those are questions you can then give to an AI to investigate, so the specs will stay there. People like to go in-depth with specifications, like they treat it as if it was code. It's not, right? It's just a document of shared understanding. I would say that specifies part of their behavior, part of what is being built. I think a fine-grained behavior specification of whatever you're building is much more important. There was this idea of TDD where if you have all of your tests and your software gets deleted, but you still have your tests, you can rebuild your software. That was one of the ideas of TDD. And I've seen it work for the very first time when I had behavioral tests implemented that would give the agent feedback, and I had a specification as a prompt to start the implementation. That was the very first time in my life I had seen this actually work in my project.
+Okay.
 
 </details>
 
-**主持人**: 这确实非常令人惊叹。我很好奇对于现有的庞大代码库来说，如果我们在实践中抛弃掉旧代码，假设这个团队已经坚持做 TDD 很长时间了，AI 是否真的能够仅凭这些保留下来的行为测试，就完美地重新生成一模一样的系统。
+Harness 提供工具，提供某种类型的提示词，提供记忆层，以及所有这些随后会被提交给 LLM 来生成提示的东西，比如当 LLM 想要进行工具调用时，harness 会提供为 LLM 执行该工具调用的能力。它关系非常大。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: That's still quite incredible. I wonder if with existing codebases, right? A lot of this is in theory, which is why it's quite the challenge. But I wonder if, indeed, if you would throw out the code, if people have been doing TDD in that codebase for quite a while, if an AI indeed can then generate the code exactly how it is according to the behavior that was captured.
-
-</details>
-
-**嘉宾**: 是的，如果你周末有空闲的算力或时间，你完全可以试一试。这听起来是一个非常有趣的实验。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah, if you have some time to burn, you can try that over the weekend.
+I mean, the harness is what provides the tools, what provides some type of prompting, provides the memory layer, and all of these things that then get submitted to the LLM to generate those prompts, for example, where the LLM you know wants to make a tool call, etc. And the harness provides then the capability to execute the tool call for the LLM. It matters immensely.
 
 </details>
 
----
+我在自己的一个项目里做过一个实验，我尝试基于规范（specifications）和测试来实现一个工具。所以我有一整套规范，就像现在很多人喜欢做的 spec 驱动开发一样。这个想法是，如果你把产品规范写得足够精确，AI 就能完全按照规范来实现它，遗憾的是这并不是真的。但那是我做过的一次尝试，而且失败了。
 
-### 本地演练与实践
+<details><summary>Original English</summary>
 
-**主持人**: 我注意到，在软件工程进入 AI 代理时代之前，大公司往往是规则的制定者，很多小团队都会仰望并学习他们的最佳实践、行业惯例以及技术博客。而现在，游戏规则被彻底拉平了。因为技术迭代太快了，正如你提到的，仅仅过去几个月，代理框架及其能力就发生了解构与重组，这也为我们所有人提供了一个平等的实验舞台。
-
-你在日常中是如何进行实验和自我提升的？许多人常常会有一种在后面拼命追赶、害怕落后的焦虑感。
-
-<details>
-<summary>Original English</summary>
-
-**[Host]**: That seems like an interesting experiment. But what I have noticed is that also, the bigger companies previously, before AI agentic software engineering, I feel like they were trailblazing and a lot of smaller organizations were looking up to good practices, best practices, conventions and blog posts of what is out there. And what's happening right now, I feel like the playing field is quite equal, because everything is very quickly evolving, as you already mentioned. Over a few months, harnesses and their capabilities are pushing what is effective and all of a sudden what is now possible, which gives us a very interesting playing field to experiment with. How do you typically experiment to educate yourself? People have a constant trying to catch up, feeling behind type of thing.
+I made an experiment in one of my projects where I tried to implement a tool based on specifications and tests. So I had a full suite of specifications, like specification driven development, like many people like to do nowadays. The idea is that if you specify your product exactly enough, the AI will be able to implement it exactly according to specifications, which is unfortunately not true. But it's an attempt that I made and that failed.
 
 </details>
 
-**嘉宾**: 我觉得每个试图跟上步伐的人多多少少都会有这种感觉。我习惯使用不同规模的具体项目来进行实验。
+然后我就想，好吧，如果我用 TDD 的思路，提前把所有行为测试都生成出来，然后让它作为反馈给尝试遵循我规范的 agent，会怎么样？结果取决于我使用的 harness，它有时行得通，有时行不通，即使我在两个 harness 里用的都是最顶尖的前沿模型。
 
-我手头有几个不同的项目。其中一个是纯 AI 代理生成的项目，我从始至终没有看过一眼它的代码，完全只通过提示词让它去开发。另一个项目我则尝试了 TDD 的方法，利用行为测试和守卫规则来指导开发。
+<details><summary>Original English</summary>
 
-还有一个项目包含了多个微服务，结构要复杂得多，主要是事件驱动（Event-driven）的系统。我会使用在这些项目里总结出的不同方法去不断给它们增加新功能，并仔细观察：AI 到底是怎么做的？它在哪里犯了错？
-
-每当我看到 AI 做出了一些诡异的事情，我就会立刻把对策写进我的默认守卫规则库中。所以我现在有一个通用的模板库，针对不同的编程语言有默认的项目配置，并且预装了我在不同项目中验证过非常有用的守卫规则。
-
-因此，实验的过程包含了大量与 LLM 的直接沟通。我发现一个非常有用的技巧是让 LLM 去解释它自己。比如在我给它分配一个复杂的任务之前，我会先问它一个非常简单的问题：“请告诉我，你对我们接下来要做的事情是怎么理解的？”
-
-通过这种方式，我能对比它理解的内容与我实际表达的意思之间的偏差，你也能看到不同的模型是如何以截然不同的方式去解读同一句话的。这能让你对模型的“性格”或行为模式有一个非常直观的认知。
-
-另外，我也总是喜欢尝试各种最新的工具。比如当子代理（Sub-agents）的概念出来时，我立刻去做了尝试。我发现人类对于这些子代理之间到底在交流什么、它们是怎么协同的，完全处于一种“黑盒”状态，缺乏任何内省（Introspection）机制。
-
-于是我自己开发了一套系统，每当代理要唤起一个子代理时，我会强制让它在另一个终端窗口里运行。这样我就可以实时看清它给子代理发送了什么信息。
-
-相信我，你会看到模型之间在说一些极其荒谬和诡异的话。你也能发现在把任务交接给子代理的第一步时，模型就已经开始偏离轨道了。
-
-所以，尽可能去透视底层发生的事情，监控代理之间传递的信息和它们的行为，这对于整个编排（Orchestration）系统来说是无比重要的。我大部分关于模型行为和多代理协同的认知，都是通过观察这些底层细节学到的。因此我花了很多时间在这些事情上，去不断修正自己对模型的理解并应用到工具链中。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: But I think that's normal for everybody who's trying to keep up with things. So I like to use projects. I have a couple of different projects that are on a different scale. One project is purely agent-coded. I have never looked at the code, I've only prompted it to do stuff. I have one project that is a toy project, that's the one that I used for the TDD approach with a behavioral test and guardrails, where I test that type of approach. I have another project that consists of multiple microservices, which is much more complex, which is mostly event-driven. And I keep adding features to them using these different methodologies that I set up for this project, and just observe: what does the AI do? What does it do wrong? And more often than not, I see the AI do something weird, and then I make that immediately part of my default guardrails. So I kind of have a repository where we have default project setups for different languages, and that is preloaded with a certain type of guardrails that I found useful in the projects that I do. So the experimentation involves a lot of communicating with the LLM. I really found it useful to ask the LLM to explain itself. So if I give it a complex task, I ask: "Please tell me what your understanding is of what we are trying to do." A very simple question. So I'm trying to find out what the model understood of what I said versus what I actually said, and you can see how models interpret things differently. And that gives you an idea of, you know, personalities is too far, but what type of behavior does it exhibit, probably the better term to use. So I do that a lot.
-
-I try out the latest tools that they give us. Like when sub-agents came, I tried that out. I concluded that I have zero visibility about what the agents are doing, like what are they communicating with, I have no introspection. So then what I would do is I try to add introspection to that. And I built my own assistant where I told the agent, "please spawn a sub-agent, but do it in a different terminal." So I can actually see what you sent to that different agent. And yeah, well, you'll see the weirdest things that the models tell each other, right? You can already see how the model started to deviate like at the first step when the handoff of the task happens. So trying to look under the hood as much as possible: what information gets exchanged, monitoring what the agents are doing when they talk to each other. I think those are incredibly important things for the orchestration itself. And I learned the most from looking at those types of things, of what the model is doing, how they talk to each other. So I think that is how I spend most of the time to refine my understanding of what the models do and also trying to apply what they give us in terms of tools.
+And then I thought, okay, what if I use the TDD idea and just generate all of the behavioral tests up front, and then let that be the feedback to the agent who tries to follow my specifications. And depending on the harness that I used, it worked or didn't work, even if I was using the top frontier model in both harnesses.
 
 </details>
 
-**主持人**: 如果有听众也想把这些开发方法应用到他们已有的生产环境和日常工作中，并且他们的团队目前可能很少甚至完全没有采用这些工具，你想给他们推荐的第一步是什么？
+好的。哪个 harness 给了你最好的结果？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: If someone is listening and they want to apply agentic software engineering to their own way of working, some piece of code that is already live in production, and likely the team has already adopted some practices or not at all, and they want to kickstart something, what is step one that you would recommend for an individual developer? And they could be within a team, I think that's the most profound case.
-
-</details>
-
-**嘉宾**: 我觉得最简单且成本最低的起点就是引入静态的守卫规则。比如你们团队应该已经有了代码格式化工具和静态代码检查（Linter）。你可以在此基础上尝试去写几条 Semgrep 规则，用来强制推行你们代码库中已有的最佳实践。
-
-你甚至可以直接去问 AI：“在我们的代码库中，有哪些常见的反模式（Anti-patterns）？”然后让它帮你写一条简单的 Semgrep 规则去检测它们。
-
-如果你在团队里遇到了阻力，那就退而求其次。你很难去强行说服一个完全不相信这些理念的人。但你完全可以在你本地的机器上跑这些工具，你不需要强迫团队里的每个人都去使用它，你只用它来规范你自己写的代码。
-
-你可以用一段简单的脚本来检测这个文件是你创建的还是别人创建的，如果是你自己的代码，就去跑你的守卫规则。
-
-最关键的一点在于，你必须去衡量或者感受，在引入这些守卫规则前后，你的开发效率以及你被卷入细节的程度发生了怎样的变化。因为一旦你体验到这些守卫规则能帮你分担掉大量枯燥的纠错工作、让你不需要整天去当 AI 的“监护人”时，你就绝对再也回不去了。这真的非常省心。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: I would say the simplest is: start with guardrails, static checks. Or they should have, of course, a code formatter. You should have a linter. Try to write some Semgrep rules that enforce some of the best practices that you see in your codebase. You can ask AI, for example, "what are some anti-patterns that we use in the codebase?" and write a simple test that flags them. If you work in a team, have a team discussion. You know, if you get resistance, well, then try the next best thing. It's really difficult to convert people who are not buying into the ideas of trying to improve the codebase, and streamlining it with tests or with guardrails. But you can run all of these things on your local machine. You don't have to enforce everybody to use it, but you can use it for the code that you write yourself. You know, you pair it up with a smart script that checks whether you created that file or somebody else, and where you enforce your guardrail rules. And the key point is: you should measure, or at least get an impression of how it works with those guardrails that you put in place versus without them. Because once you see that they actually help you do more work and be less in the loop, you will not go back. I don't think it's... yeah, it becomes really convenient to not have to worry about and babysit the model all the time.
+Okay. Which Which harness gave you the best results?
 
 </details>
 
-**主持人**: 这确实很吸引人。“监护”（Babysitting）这个词，也是我在与大家的对话中一直试图去消解的。我一直在寻找最好的方式，可能是通过实验，进入持续改进的循环；也可能是通过捕捉 AI 的行为，并将其转化为守卫规则供代理去学习；或者直接从团队的拉取请求（PR）反馈中提炼规则。
+这个一直在变。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: I can see that, right? This term, "babysitting," I'm trying to get rid of in the conversations that I have with people, and I'm trying to figure out what the best way is. It could be indeed kind of experimenting and going into this cycle of continuous improvement. And it could be you catching behavior you want as guardrails for the agent to then pick up and do something with. And it can also be feedback that you get from your team, right? And you can create a pull request, then this feedback from your team, yes, it can also then catch things in more guardrails.
-
-</details>
-
-**嘉宾**: 这确实是另一个绝妙的点子。你完全可以对 AI 说：“嘿，去分析我这个项目里所有的会话日志（Session Logs）。”AI 会直接读取你本地的配置文件，仔细研究你和它的所有历史对话。
-
-然后你可以问它：“你有没有发现，在哪些地方我不得不反复向你强调和纠正同一件事情？”
-
-通过审查这些会话日志，你可以精准找出模型在哪些地方容易犯错，以及你必须在哪里进行干预。然后，直接把这些纠错点转化为静态检查规则。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: And that's also another idea. So what you can do is you can just say: "Hey, analyze my session logs on this project." It'll go into your home folder, and will start looking at all of your conversations. And you can ask if it sees any patterns where I had to repeatedly remind it of a certain thing. So you can examine your session logs to see where the model goes wrong, where you also have to correct it, and turn that into a static check, right?
+Well, that keeps changing all the time.
 
 </details>
 
-**主持人**: 这听起来就像是我梦寐以求的产品。
+嗯。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: This feels like a product that I would want to have, yeah. Which is actually not a bad idea.
-
-</details>
-
-**嘉宾**: 哈哈，这其实只是一项技能（Skill）。你完全可以自己写一段脚本或者让 AI 帮你写。这非常简单，大概只需要花 15 分钟，然后你就能在工作中用起来了。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Yeah, well, actually it's a skill. You can just use a skill. It's easy, it takes like 15 minutes, and then you can use it absolutely.
+Yeah.
 
 </details>
 
-**主持人**: 我们前面提到，不同的代理框架可能会带来完全不同的效果。但在很多大公司里，员工往往没有自主选择工具的权力，公司直接统一采购了 GitHub Copilot，大家只能在这一种框架下工作。你对这些开发者或这些企业有什么建议吗？
+在那个时候，是 Claude Code。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: We mentioned different harnesses might have different results. Yeah, and in organizations, people just get one harness. And that's right, we've gone all-in on GitHub Copilot because of all the models, you know, but it's only one harness. And would you recommend anything to either those developers or those organizations?
-
-</details>
-
-**嘉宾**: 这确实是一个很棘手的问题。如果你作为开发者完全无法选择自己的工具，我相信没有哪个开发者会觉得开心。
-
-我认为在这种情况下一方面的科普和教育会有所帮助。目前行业里已经有很多关于不同代理框架对比的研究报告了。我们有充足的证据表明，仅仅依赖某一家特定的工具，是无法让你始终保持在技术前沿的。
-
-因此，这里面有很多理性的论据可以去向上沟通。我理解企业天然有一种去标准化、统一管理工具的倾向。但 AI 工具绝对不像你以前选采购软件那样，选定一个就可以安稳运行五年。AI 领域的逻辑完全不是这样的。企业必须真正理解 AI 技术演进的独特性。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: That's a really difficult one. If you cannot choose your tools as a developer, I don't think any developer is really going to be happy with that. I think education would help in that case. You know, there are studies out there that compare harnesses. We have enough evidence to suggest that relying on one particular tool is not going to keep us at the edge. So there are lots of arguments to be made. I understand that organizations, you know, have this desire and tendency to just standardize things. But it's not like you select a product and then you run with it for five years. That's not how AI works. And that just needs understanding of what AI actually means.
+At that time, it was Claude Code.
 
 </details>
 
-**主持人**: 是的。我觉得这正是很多人所忽视的，因为我们现在已经超越了单纯比较模型的阶段，代理框架所起到的作用往往超过了底层的模型本身。
+明白了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: Yeah, I feel like that's missing, right? Because we are now beyond models specifically, and the harness might matter more than the model itself.
-
-</details>
-
-**嘉宾**: 确实。不过作为独立开发者，在有限的工具选择下，你依然可以去主动发掘你手头这款特定工具最擅长处理哪些场景。比如它可能特别擅长写 PR 文档，或者非常擅长某类特定 Bug 的调试。找出这些强项，然后在对应的场景里把它的价值发挥到最大。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Well, there's another thing you can do as a solo developer: try to find out at what things your particular harness is good. Maybe it is at, you know, writing pull request documentation. Maybe it's really good at debugging. Try to find the use cases where you can still use it, and then you use it for that. Yeah, absolutely.
+Gotcha.
 
 </details>
 
-**主持人**: 明白。对于我们的听众，我想征求你的建议：如果他们这周能抽出一小块时间，去跑一个具体的实验，你最希望他们去实验什么？
+现在在实现工作上，我会说已经转向 Codex 了。但这就是那种一直处于变化中的东西，这也是为什么你不能真正停止实验的原因之一。软件工程师有一种倾向，喜欢把事情系统化、流程化，然后说“好了，现在这些就是规则了”。我觉得这行不通，事情发展得还是太快了。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: For the people listening, I'm trying to do this new thing because I want your advice on what experiment you want people to run. If they have a week's time, and they can do one experiment as kind of their budget of time they have, what would you want them to do an experiment with?
-
-</details>
-
-**嘉宾**: 这取决于你目前在公司里处于什么角色。但对于开发者来说，你有几个不同的方向。你是想在与 AI 协作的代理工程（Agentic Engineering）上更进一步？还是想去精进你本地的守卫规则？又或者是想更深地理解不同模型的行为特质？这是你需要先明确的首要问题。
-
-不过，如果你是一个刚刚接触守卫规则的新手，我极力推荐你去了解一下 Semgrep。
-
-尝试把你平时在拉取请求（PR）中会对同事提出的某一条人工代码审查意见，翻译并编码为一条静态规则。就像我前面提到的在 Python 中禁止参数默认值，或者比如“绝不允许直接吞掉异常，所有 Error 必须被向上抛出或妥善记录”等等。
-
-试着在你的开发环境中配置好这样一条规则，然后仔细观察你的 AI 代理在面对这样一个受到约束的环境时会做出什么样的反应。
-
-着手去建立这些属于你自己的守卫规则，去不断优化和迭代它们。我认为这是一件投入产出比极高的事情。你很快就会看到非常直观的效率提升。尽管有些人可能会觉得：“这不就是我们以前早就有了的静态代码检查吗？”但区别在于，你现在是在用静态规则去编码你作为人类开发者的主观偏好。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Well, that depends on where you are in the organization, I'd say. But for developers, I mean, there are a couple of options, and it depends on what you want. Do you want to get better at agentic engineering, like working with AI? Do you want to get better at putting in your guardrails? Do you want to get better at understanding how the models behave? So that's the first question. But whatever you want, there's an infinity of many different options of what to do. I would recommend: if you want to get started with guardrails, start looking at semantic grep (Semgrep). Let's try to encode some of your human feedback that you would give in a PR as a rule. And the example that I gave earlier with no default values in method parameters could be one example. Another one could be: "let's never swallow any errors, and any error must always be propagated," something like that. Just start experimenting with that and see how your agent reacts to that environment. So setting up, I think, the guardrails so that you can start to improve them and iterate on them, I think that's very worthwhile. And you will see, I would argue that you will see wins very quickly. Even though you might think, "but we had those static code checks first," now you're doing it in a way that you encode your human preference as rules right now. Yeah.
+Now I would have said I would say that shifted to Codex for implementation work. But that's one of those things. That's like a moving target, which is also one of the reasons why you can't really stop experimenting. There's this tendency for software engineers to try to systemize things and make it a process, and okay, these those are now the rules. I don't think that works. Things are still moving too quickly.
 
 </details>
 
-**主持人**: 好的，非常感谢你今天做客我们的节目并分享了这么多真知灼见，这对我们极具启发性。
+好吧，也许我该稍微收回一点。它在某种程度上是管用的，但如果你在政策里规定“我们必须只用 Claude Code”，谁知道下一个版本发布时会发生什么呢？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: So the customer for your particular project, clearing. And thanks so much for going on. This was really valued. This is really good. Thank you.
-
-</details>
-
-**嘉宾**: 谢谢。
-
-<details>
-<summary>Original English</summary>
-
-**[Guest]**: Thank you.
+Okay, maybe I should walk that back a little bit. It works at some level, but if you define in your policy we must only use Claude Code, who knows what will happen when the next release comes out?
 
 </details>
 
-**主持人**: 感谢大家的收听。如果你听到了这里，请在评论区留下你的看法，告诉我们你对这一期节目的想法。我们下期节目再见。
+嗯。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**[Host]**: If you're still with us, let me know in the comment section what you thought of this episode. And we'll see you in the next one.
+Yeah.
+
+</details>
+
+它的表现可能会完全不同，因为模型有不同的“性格”。比如有些模型非常擅长遵循指令，有些模型在你作为人类没有提供足够上下文时，非常擅长填补空白。所以你也需要小心自己使用的是哪个模型。
+
+<details><summary>Original English</summary>
+
+It might behave completely different because the models have different "quote unquote" personalities. Like some are very good at instruction following, others are very good at filling in the gaps if you don't provide enough context as a human. So you need to be careful which model you use as well.
+
+</details>
+
+我想深入聊聊你对 harness 的推荐，但在此之前，顺着你关于 spec 驱动开发以及如何用这种方式解决代码审查流程的思路，你提到在这个方面，让模型遵循指令时，TDD 的方法比 spec 驱动开发效果更好。
+
+<details><summary>Original English</summary>
+
+Yeah. I want to zoom in on kind of what you recommend for harnesses, but before we do, kind of following your trail of thought of spectrum development and solving kind of the the code review process in that way, you mentioned the TDD approach worked better than the spectrum development approach with a model following instructions in that way.
+
+</details>
+
+我会说 spec 驱动是我的第一次尝试。
+
+<details><summary>Original English</summary>
+
+Well, I would say well, spec-driven was my first attempt.
+
+</details>
+
+嗯。
+
+<details><summary>Original English</summary>
+
+Yeah.
+
+</details>
+
+而且那次进展得不顺利。那就是典型的“好，我写了一个完美的提示词，然后模型做了些我没想到的事情”。但是当你除了告诉模型它偏离轨道之外，还给它那些反馈，在那个特定的案例里对我非常管用。而且我觉得这些结果也许可以迁移到其他项目，但这真的取决于具体项目，这又回到了我们需要愿意去实验什么方法有效这一点上。
+
+<details><summary>Original English</summary>
+
+And that didn't go well. It was a typical okay, I create the perfect prompt, and then the model does something different I didn't intend. But when you give those the feedback in addition to tell the model when it's off track, that worked for me in that particular instance. And I would say you know those results might be transferable to other project, but it really depends on the project, which again brings us back to the quest to the to the need to be to be willing to experiment what works.
+
+</details>
+
+确认一下，这个反馈是自动化的，对吧？你有规范，然后执行，反馈不是由你告诉它哪里做错了，那这个反馈循环是什么样的？
+
+<details><summary>Original English</summary>
+
+Yeah. And this feedback, just so I understand, this is in an automated way, right? So you have specs, then you have execution, and the feedback is not you telling what it did wrong, but what does that feedback cycle look like?
+
+</details>
+
+没错。当你使用这些 CLI 工具时，你可以定义一个所谓的 stop hook。所以当 agent 完成它的工作时，harness 会触发一个 stop hook 事件，你可以把它连接到你要运行的 shell 脚本上，比如自动化运行你的测试套件或者你的 guardrails。
+
+<details><summary>Original English</summary>
+
+Exactly. Yeah. So in when you're using like these CLI tools, you have the ability to define what is called, for example, a stop hook. So when the agent is done with its work, yeah, the harness triggers an event which is a stop hook, and you can wire that up to a shell script that you run, for example, so you can automate running your test suite or your guardrails.
+
+</details>
+
+我喜欢称它们为 guardrails，而且你需要设计你的 guardrails，让它们实际输出自然语言文本，比如“这是禁止的，请按这样那样的方式来做”。所以反馈基本上编码了你作为人类会写的提示词。然后你触发它，这又会触发 LLM 继续处理这件事。你还可以把这些反馈和类似 Ralph loop 的东西结合起来，Codex 和 Claude 现在有 goal 命令，这很有帮助。它们就会一直运行更长时间，直到把问题修好。
+
+<details><summary>Original English</summary>
+
+I like to call them guardrails, and they then and you need to engineer your guardrails so they actually output like natural language text. This is forbidden. Do it in this and that way. So you base the feedback encodes the prompt that you would write as a human. So then you trigger that, and then that triggers the LLM to continue working on the thing, and you can pair you know these feedbacks that you give with things like Ralph loop, you know, Codex and Claude. They now have the goal command, which really helps. So they will just keep running for long and longer until they fix the issue.
+
+</details>
+
+所以 Ralph loop 专门允许你在循环中运行任何你想做的事情，对吧？它会反复执行，而这个反馈机制就会成为迭代中的输入，从而把事情做对、纠正过来。Goal 也是类似的东西。
+
+<details><summary>Original English</summary>
+
+Yeah. So Ralph loops specifically allow you to run whatever you want to do in a loop, right? So it goes over it, and this feedback mechanism would then be input in an iteration to get it right and to correct it. Goal is something similar.
+
+</details>
+
+思路是一样的，思路是一样的。我不太清楚 goal 的具体实现是什么样的。
+
+<details><summary>Original English</summary>
+
+The idea is the same. The idea is the same. Yeah. I don't know exactly what the implementation of goal looks like.
+
+</details>
+
+是的，它看起来在功能上等价于 Ralph loop。
+
+<details><summary>Original English</summary>
+
+Yeah. It seems to be functionally equivalent to a Ralph loop.
+
+</details>
+
+### Guardrails 与架构约束
+
+在你部署的这些 guardrails 中，哪一个给你带来的价值最大？你已经提到了 linting 和一些安全控制，还有更多例子吗？
+
+<details><summary>Original English</summary>
+
+And which of these guardrails that you've put in place gave you the most value? You mentioned linting already, some security controls. Do you have more examples?
+
+</details>
+
+我以前不知道，但后来成了 Semgrep 的忠实粉丝。
+
+<details><summary>Original English</summary>
+
+Yeah. So I'm I'm I didn't know before, but I've since become a great fan of semantic grep.
+
+</details>
+
+好的。
+
+<details><summary>Original English</summary>
+
+Okay.
+
+</details>
+
+因为它可以让你用正则表达式去捕获代码里的东西，比如某种特定的代码结构。我常举的例子是，我不希望我的任何 Python 方法里有任何默认值。你可以在 Python 方法的参数和方法签名里设置默认值，但在我的经验中，这是以后审查和调试代码时最大的痛点之一。
+
+<details><summary>Original English</summary>
+
+Yeah. Because it allows you to put regexes for things that it could catch in code, for example, certain type of code construct. The example that I always give is I don't want any default values in any of my methods in Python, for example. You know, you can set default values for parameters and Python methods, and in the signature of the method. And this, in my experience, is one of the greatest sources of frustration when you have to review and debug the code later.
+
+</details>
+
+所以我干脆通过添加一条检测这些代码模式的规则来阻止它，一旦检测到就会触发错误：你不能那样写，这违反策略。
+
+<details><summary>Original English</summary>
+
+So I just prevent that by putting a rule that detects these code patterns, and that then triggers error. You you must not write it that way. It's against policy.
+
+</details>
+
+所以 Semgrep 非常灵活，而且每当我针对 AI 写的代码去质问它，而不是自己亲自审查代码时，其中一些问题就会暴露出来。“你为什么要那样做？这根本说不通。”这立刻就会促使我想：“好，我们来为这种特定模式再加一条 guardrail 规则。”
+
+<details><summary>Original English</summary>
+
+So semantic grep is really flexible, and whenever I interrogate the AI about the code that it wrote, instead of reviewing the code myself, you know some of these issues come up. You know, why did you do it that way? It doesn't make any sense. That immediately triggers me. Okay, let's add another guardrail rule for this particular type of pattern.
+
+</details>
+
+所以随着时间的推移，你正在塑造你的环境。你在不断迭代，让它变得越来越严格，越来越符合你作为人类的偏好，或者你认为代码应该是什么样子。其中一部分不仅是品味，你还想强制 AI 生成易于理解的代码——不是为了人类，即使你作为人类不想读它，也是为了 AI。代码就是上下文，这就是为什么代码质量很重要。如果你只是 vibe coding，迟早 AI 会把自己搞糊涂。
+
+<details><summary>Original English</summary>
+
+So what then happens over time is you're you're shaping your environment. You're iterating towards it to be tighter and tighter to be lined with your preferences as a human or how you think code should look like. And part of that is not only taste, but also you want to enforce that the AI generates code that is easy to understand, not for humans, even if you don't want to read it as a human, but also for AI. Right? Code is context. That's why code quality matters. If you just vibe code something, sooner or later the AI is going to confuse itself.
+
+</details>
+
+是的，被代码搞糊涂。
+
+<details><summary>Original English</summary>
+
+Yeah. By the code.
+
+</details>
+
+代码库的可持续性一直要求它简单且易于修改。
+
+<details><summary>Original English</summary>
+
+Yeah. The sustainability of code bases has always been needs to be simple and easy to change.
+
+</details>
+
+是的。
+
+<details><summary>Original English</summary>
+
+Yes.
+
+</details>
+
+而且有了 agent 之后，这个观点并没有改变。我们允许自己生成更多的代码，而那里的代码可能并不简单，也可能没那么容易修改。但我们就会觉得：“它能跑就行。”然后在那之上继续构建可能会变得非常脆弱。
+
+<details><summary>Original English</summary>
+
+And that that perspective hasn't changed with agents. We allow ourselves to generate more code, and the code that is out there might not be simple and might not be as easy to change. But we're like, well, it works, right? And then building on top of that might be quite brittle.
+
+</details>
+
+是的。而且作为人类，我们也会给自己留这个小例外，说只要它是模块化的，其中一个模块乱一点也没关系，只要它被隔离在抽象背后就行。
+
+<details><summary>Original English</summary>
+
+Yes. And well, as humans, we also allow ourselves this little exception where we say, as long as it's modular, it doesn't matter if one of the modules is messy or something, as long as it's isolated, right? Behind abstractions.
+
+</details>
+
+是的。
+
+<details><summary>Original English</summary>
+
+Yes.
+
+</details>
+
+我在用 AI 时也发现了这一点。如果你保持东西模块化，那会非常有帮助。比如模块之间有非常清晰的边界，有定义良好且不允许修改的接口。我会说这就把我们带到了另一种类型的 guardrail，也就是架构约束。
+
+<details><summary>Original English</summary>
+
+Yeah. And that's also something that I found with AI. If you keep your things modular, that helps a lot. Like if you have very clear boundaries between modules, if you have well defined interfaces that are not allowed to change, for example, and and I would say that brings us to another type of guardrail, which are architectural constraints.
+
+</details>
+
+很多语言都有架构单元测试。它们就像单元测试，执行得非常快，只看代码库中不同模块之间存在哪些依赖关系，所以分析起来非常快。你可以规定，比如阻止 UI 直接访问数据库，你可以强制它必须总是通过业务逻辑层之类的。
+
+<details><summary>Original English</summary>
+
+So a lot of languages they have architectural unit tests. They're like unit tests. They execute extremely quickly. They only look at you know what dependencies exist between different modules of your code base, so they can analyze that very quickly, and you can say, okay, prevent let's say the the let's say what could you say the the the UI from accessing the database directly. You could say enforce that it always has to go through the business logic layer or something like that.
+
+</details>
+
+因为 AI 也倾向于在模块之间建立一些人类永远不会做的奇怪连接。如果你直接让 AI 设计你的系统，然后画出系统架构图，你会看到一些最让你抓狂的奇怪东西，然后你就会把这些编码成额外的架构单元测试。我把这也算作另一种形式的 guardrail。
+
+<details><summary>Original English</summary>
+
+And because there also tends to make this weird interconnection between modules that a human would never do. If you just let the AI design your system and then draw your plot of your system diagram, you will see the weirdest things that enrage you, or that you encode then into additional architectural unit tests. Yeah. Which I would count as another form of guardrail.
+
+</details>
+
+### 人类工程师的新职责
+
+有没有什么事情你会说，这部分仍然属于人类的责任，不适合放进自动化的 guardrails 里？
+
+<details><summary>Original English</summary>
+
+Is there anything that you would say? Well, this is then still kind of part of the human responsibility that would not fit in automated guardrails.
+
+</details>
+
+有的。如果你看软件工程——我回到传统的做法来看——它一直是这样的：我们想构建什么？我们怎么构建它？我们怎么保持它的可维护性？
+
+<details><summary>Original English</summary>
+
+Yes. So something, I mean, if you look at software engineering, and I'm going back to the traditional way of doing it, it always used to be okay. What do we want to build? How do we build it? How do we keep it maintainable? Right.
+
+</details>
+
+保持代码库干净和简单意味着我们可以长期保持快速迭代。而我们怎么把架构做好呢？我们先在前期定义好架构，然后才开始深入各个模块。我们怎么实现彼此的交互？
+
+<details><summary>Original English</summary>
+
+Keeping the code base clean and simple means we can go fast for a long time. And how do we do it well with architecture? Right. We define the architecture upfront, and then we start diving into the modules. How do we implement each other?
+
+</details>
+
+我觉得这一点还是应该保持不变。模型还没有到达那个水平，没法自己独立完成这些。我现在的工作量包括：首先完全弄清楚我到底想构建什么，确保没有任何疑问，然后勾勒出它作为一个软件系统可能长什么样。
+
+<details><summary>Original English</summary>
+
+I think that should still stay the same. The models are not there yet. Whether they can do that on their own, and my workload now includes first understanding exactly what I want to build exactly, so that there's no doubt, and then sketching out how this might look as a software system. Right.
+
+</details>
+
+可能是不同的服务之间互相通信，也可能是服务内部不同模块之间互相通信。模块里需要哪些函数？所以你几乎把整个架构都规定好了，除了具体的实现。一旦你有了这些，你就可以把它编码为规则。
+
+<details><summary>Original English</summary>
+
+Could be different services talking to each other. It could be on a service level, different modules talking to each other. Which functions do I need in the modules? So you specify pretty much the entire architecture, except the implementation. And once you have that, you can already encode that as rules.
+
+</details>
+
+我觉得这同样非常重要，可以用来对抗那种认知失调。我想在你的节目上，已经有人谈过不审查代码所带来的认知失调：你不再理解你的代码库了，作为人类，你无法再对你的代码库进行推理。这种情况发生在你不再理解架构以及软件系统内部各个组件如何通信的时候。你需要尽一切可能去对抗这种情况。
+
+<details><summary>Original English</summary>
+
+Yeah. You know, so this I think that's extremely important to also to combat. I think on your show, people already talked about the cognitive dissonance that comes from not reviewing code where you don't understand your code base anymore, and you're not able as a human to reason about your code base anymore. That comes when you don't understand the architecture anymore and how components talk to each other within your software system. And yeah, you need to do everything to combat that as much as possible.
+
+</details>
+
+但我很难想象这接下来会走向何方，因为我同意你的看法。如果我理解我的软件系统，我觉得这才是真正会留给工程师的核心技能。我也相信实现工作我们已经在自动化了，而且我觉得只要有足够的 guardrails，我们可以把代码审查精简到只剩下核心本质，也许是行为层面的；我也看到人们在审查规范，那部分也会保留下来。
+
+<details><summary>Original English</summary>
+
+Yeah. But yeah, it's very hard for me to imagine where this is going to go because I agree with you. If I understand my software system, I feel like that's the skill that's really going to remain for engineers specifically, and I do believe that the implementation we're already automating, and I feel like with enough guardrails, we can hone code reviewing to where only the essence, potentially the behavior, I see people reviewing specifications that will then also remain.
+
+</details>
+
+但如果我把自己放在一个工程师的位置上——也许正在听节目的某位在大型组织里的工程师——你可能并不了解你的整个系统，那么提前把拼图的这一块弄清楚就会相当困难。我真的知道怎么构建它吗？或者我需要做多少调研？这些现在都是必须在前期完成的工作，而在 AI 之前，你可能会边做边摸索、边迭代边改进。整个工作方式现在都变了。
+
+<details><summary>Original English</summary>
+
+But if I put myself in the seat of an engineer, maybe someone that's listening who's in a bigger organization, you might not already know your system, then it's quite difficult to be like, okay, this piece of the puzzle in advance. Do I really know how to build it, or how much investigation do I need to do? That's all work that would happen upfront now, and potentially before AI, you would do that kind of as you go, and you would iterate and you would improve. That whole way of working is now different.
+
+</details>
+
+是的，现在很难再把你的方法搞得乱七八糟了。
+
+<details><summary>Original English</summary>
+
+Yeah. It's very very very difficult to be messy in your approach now.
+
+</details>
+
+这也是为什么有些人可能会抗拒它，因为你得在前期把所有苦活累活都干完，而不是边做边发现。你可能需要对自己的实现做几次迭代，才能更好地了解“好”到底长什么样。这并不罕见，但你可以用 vibe coding 来做这个。
+
+<details><summary>Original English</summary>
+
+Yeah. Which is also why people find it well, I would say why some people might resist it because you know doing all the hard work upfront, right? You're not just discovering as you just said as you go. You're doing all the hard work upfront. You probably have to do a couple of iterations on your on what your implementation to get a better idea of how good actually looks like. So that's not uncommon, but you can do that with vibe coding.
+
+</details>
+
+我觉得在接下来的一段时间里，在事情再次发生变化之前，这将会成为新常态。
+
+<details><summary>Original English</summary>
+
+Yeah. Right. And I think that is that is going to be the new normal for for for some time to come before things change again.
+
+</details>
+
+但有意思的地方在于，我总是问大家：如果你不知道自己想构建什么，你怎么可能开发出软件呢？那也是不可能的。所以你现在做的是同样的工作，只是你把它放到前期去做了。
+
+<details><summary>Original English</summary>
+
+The but the interesting part is that you know I always ask people, well, how could you develop software if you didn't know what you wanted to build? Yeah. Right. That's also not possible. So you're doing the same work now. It's just that you're doing it upfront, right?
+
+</details>
+
+这可能会让人觉得更紧张、更投入，但这也意味着它正在成为一门独立的学科。当人们思考“既然 AI 可以生成所有代码，初级工程师现在应该做什么”时，我会说，这显然是可以学习的，是一项可以掌握的技能。
+
+<details><summary>Original English</summary>
+
+Which might feel more intense, more involved, but that also means that this is becoming its own discipline. And when people think about you know what should junior engineers do now that AI can generate all the code, I would say, well, this is clearly something that can learn. That's an inquirable skill.
+
+</details>
+
+嗯。
+
+<details><summary>Original English</summary>
+
+Yeah. Right.
+
+</details>
+
+我见过最优秀的软件工程师大概分成两类：一类是像你提到的，当需要构建某个东西时，我看到他们盯着屏幕——这还是在疫情之前，我每周五天在办公室上班——他拿着纸和笔，在真正动手之前先写写画画。我觉得那是一项非常有趣的技能。然后我还见过另一类人，他们觉得很难凭空想象，必须开始敲代码才行，但他们依然非常出色，工作方式极其高效。但这和第一位工程师的做法完全是反过来的。
+
+<details><summary>Original English</summary>
+
+I've seen the best software engineers kind of fall into two categories: the ones where, like you mentioned, someone had to build something, and I saw them stare at their screen. This was still before COVID, where we I worked at the office five days a week, and I saw them with kind of pencil and paper, and he was like writing stuff and drawing things out before even doing any hands-on. Yeah. And I was like, that's a very interesting skill. And then I saw other people where they're like, it's very hard for me to imagine, and I have to start typing, but then they're still fascinating and extremely effective in the way they operate. But it's completely like the inverse of what the first engineer would do.
+
+</details>
+
+绝对是。而且最酷的一点是，如果你允许自己这么做——去做原型、去做探索，在你把规范定下来之前（倒不是说完全敲死，而是说“好，这就是我们想构建的东西”）——这非常有成就感。我真的很享受这个过程，因为在反复推敲想法的时候，你能真正感受到 AI 带给你的速度。
+
+<details><summary>Original English</summary>
+
+Absolutely. And the cool thing is that if you allow yourself to do that, like to do the prototyping, to go on this discovery before you put your specifications not into stone, but before you kind of say, okay, this is what we want to build, is that it's incredibly rewarding. I really enjoy that because you really feel the speed that AI gives you when you iterate through ideas.
+
+</details>
+
+我经常发现自己和 AI 聊上一个小时，只是为了探索某个想法，然后再探索一个可能不该跑偏的支线想法，但这能教会你很多关于如何思考系统的知识，也能提升你作为工程师的层次。因为现在你不仅在思考“我该怎么实现它”，你还在思考“我们到底需要什么？客户需要什么？”。所以你可以看到，我觉得工程师的层次得到了极大的提升。因为这个原因，他们现在更多地开始从产品层面去思考，而且这种趋势还会继续下去。
+
+<details><summary>Original English</summary>
+
+I oftentimes find myself talking to an AI for an hour just to explore this idea and then maybe a tangent idea and that maybe I shouldn't have gone on, but it teaches you so much about how you can think about systems, and it also elevates you as an engineer because now you're not only thinking about okay how do I implement this, but you also think about what do we actually need, right? What does the customer need? So the you you can see that I think engineers get much more elevated. They start to think at that product level much more now because of that, and that's just going to continue.
+
+</details>
+
+而以前他们思考的是：“好，但这该怎么用代码写出来？”
+
+<details><summary>Original English</summary>
+
+Versus before they were thinking about okay, but how do we write this in code?
+
+</details>
+
+你感觉怎么样？因为我聊过的很多工程师，当他们并行推进工作时，大脑里的思考和执行负荷一下子飙升，到了晚上就精疲力竭了。
+
+<details><summary>Original English</summary>
+
+How's it been for you? Because a a lot of engineers I talk to when they parallelize work, there's a lot of stuff going up here in terms of thinking and execution power all of a sudden, and at the end of the day, they're exhausted.
+
+</details>
+
+是啊。倦怠感是因为你一直在接受刺激，而且一直在做上下文切换，因为 AI 要花 20 分钟才回复你。
+
+<details><summary>Original English</summary>
+
+Yeah. Well, the burnout because you're constantly exposed to stimuli and you're constantly context switching because the AI takes 20 minutes to respond to you.
+
+</details>
+
+太真实了。绝对真实。上周我和一个开发者聊过，他说到周三就已经倦怠了。他的大脑一直处于待命状态，因为他一直在不停地做出反应。我觉得这百分之百是真的。
+
+<details><summary>Original English</summary>
+
+That's real. That's absolutely real. Talked to a developer last week and said on Wednesday he's burnt out. It's just his brain is just on standby because he's constantly reacting all the time. I think that's 100% real.
+
+</details>
+
+和任何事情一样，我觉得对抗这种情况的方法是自律。第一步你得意识到自己在做什么，但你也要学会穿插任务，也许在同一个项目里，它们做的是不同的事情。所以，打造引导 agent 的环境本身就是一个项目，独立于你实际想构建的项目。我一直在两者之间迭代。所以当我在等一个 agent 完成某件事（因为我想看看它做了什么或怎么做的）时，我就切换到别的事情上。我可能会在同一个代码库上开另一个会话，用另一个 agent 来追问代码库的相关情况，这样我就大致停留在同一个上下文里，不需要在项目之间那么费力地切换。
+
+<details><summary>Original English</summary>
+
+As with anything, I think the way to combat that is a discipline. Well, okay, the first step is you have to be aware of what you're doing, but you also learn how to interleave tasks, maybe on the same project, they do different things, right? So the work on on the environment that guides the agent, that's its own project, besides the actual project that you're trying to build. So, and I keep iterating between the two. So when I'm waiting for an agent to complete something because I want to see what it what it does or how it did it, I will just switch to something else. I might start another session with a different agent on the same code base and start interrogating the agent about the code base, and so I stay kind of in the same context, but I don't switch between project as hard.
+
+</details>
+
+是啊。如果我不这么做，最后我就会不停地在会话里打字：“请告诉我过去半小时我们做了什么？”它得提醒我我做了什么，有时候挺奇怪的。
+
+<details><summary>Original English</summary>
+
+Yeah. And if I don't do that, what ends up happening is that I keep have to type in the session. Please tell me what did we do in the last half hour? So it just it has to remind me of what I did and it's weird sometimes.
+
+</details>
+
+百分之百同意。是的，是的。
+
+<details><summary>Original English</summary>
+
+100%. Yeah. Yeah.
+
+</details>
+
+我看到 Claude Code 现在会自动做这件事了。如果你离开一个会话太久，它会给你一个你做过的事情的总结，这样你就不用再问了。
+
+<details><summary>Original English</summary>
+
+I saw Claude Code does that automatically now. If you're out of a session for too long, it gives you like a summary of what you've done, so you don't have to ask anymore.
+
+</details>
+
+是啊，是啊。他们可能正在解决某个 UX 问题。
+
+<details><summary>Original English</summary>
+
+Yeah. Yeah. There might be some UX problem they're solving.
+
+</details>
+
+我觉得归属感，还有我们之前提到的认知债务，将会成为一个非常关键的话题，它会区分出那些可能并不真正关心这门手艺或自己工作的工程师。而且，我上周和 Addy Osmani 聊过，他提到了这个我之前没听过的新词——“认知投降”，意思是人们让 agent 完全接管方向盘，如果出了问题，那是 agent 的错；如果成功了，那也是 agent 的功劳，或者有一点点是我的，但他们真的放弃了自己应负的责任。我觉得我们这样演变下去相当有风险。我认为像你我这样的对话极其重要，能给人们提供视角，也能促使大家去思考：在你的责任范围内，哪些东西消失了，哪些东西保留了下来。
+
+<details><summary>Original English</summary>
+
+The I think ownership and we already mentioned cognitive debt is going to be a very crucial topic that distinguishes kind of engineers that don't really maybe care about this craft or about their work. And also, I spoke with Adiosmani last week, and he mentioned this newsroom, which I hadn't heard of, which he he mentions cognitive surrender, where people are like the agent just takes the wheel, and if it's the problem, it's the agent's fault, and if it works, it's also the agent. But well, then it's a little bit me, but they really just let go of what they are responsible for, and I feel like that's quite risky in the way we are evolving. I think conversations like you and I are having are incredibly important to give people perspective and to also challenge what goes away and what remains as part of your accountability.
+
+</details>
+
+绝对是。有趣的是，基本上雇主们正在做的事情是：他们给了人们一颗手榴弹，也就是 AI，然后说：“别把手榴弹引爆了，但要用起来。”
+
+<details><summary>Original English</summary>
+
+Absolutely. And the funny thing is, basically, what employees are doing is they give people a hand grenade, which is AI, and then say, "Don't blow up the hand grenade, but use it." Right?
+
+</details>
+
+所以 AI 伴随很多风险，但所有这些都会被标准化。将来会有政策规定允许你用 AI 做什么、不允许做什么，就像我举的 Amazon 的例子。他们已经在政策上区分了哪些代码比其他代码更关键，以及应该如何审查这些代码。所以我们将会看到同样的事情，它只会成为软件工程师流程中的另一种形式，在那里你得定义清楚：如果你想随性发挥一下，好，请别碰计费系统。我觉得这很快就会成为常态，而且很多我们不想做的审查工作，一旦能外包给 AI，我们也会外包出去。
+
+<details><summary>Original English</summary>
+
+So there's a lot of risk with AI, but all of that is going to be standardized. There're going to be policies on what you are allowed to do and what not with AI, and the the example I gave with Amazon, right? They already made a policy distinction between your code that is more critical than other code and how that should be reviewed. So we're just going to see the same thing, and just going to be another, I guess, form of the part of the process for software engineers, right? Where you have to define stuff where if you just want to yolo it, okay, let's not touch the billing system, please. I think that's going to be normal pretty soon, and yeah, and also a lot of the review work that we don't want to do as soon as we can outsource to AI as well.
+
+</details>
+
+### 用护栏取代人工代码审查
+
+所以“完全不做代码审查”这个想法，其实是个很有争议的想法。但当你真的尝试这么做时，会随之产生很多认识。有一些低成本的速赢方法，比如护栏（guardrails）。
+
+<details><summary>Original English</summary>
+
+So the the idea of not doing any code reviews comes. I mean, it's kind of like a loaded idea, right? But when you attempt to do that, there there are a lot of realizations come with it, right? They're cheap wins, like guardrails, right?
+
+</details>
+
+它们是确定性的，执行起来又便宜又快，然后讨论就会转向架构和规范，更多地在前期验证规范，而不是在后期验证代码。同样，即使你后来作为人类必须审查架构，你仍然可以用 AI 来做。你可以和 AI 对话，也许可以专门设置一个 agent，用来审查你试图在项目中实现的某种特定架构是否存在任何违规。这样你也可以用 AI 对所有代码变更进行自动扫描，然后以此作为人类介入查看的起点。所以你依然可以自动化很多东西，核心问题其实就是：我应该看哪里？哪里我不需要看？
+
+<details><summary>Original English</summary>
+
+That are deterministic, they execute cheaply and quickly, and then the conversation shifts towards architecture and specifications and more validating the specifications upfront than you know than the code later, and likewise, even when you have to review the architecture later as a human, you can still use AI for that, right? You have a conversation with AI, maybe have a specialized agent that you particularly set up to review for any violations of a specific type of architecture that you're trying to implement in your project. So you can also do an automatic scan over all of your changes, code changes, with AI, and then use that as the point to start looking into it as a human, right? So you can still automate a lot, and it's really just about okay, where should I look? Where Where don't I have to look?
+
+</details>
+
+是啊。否则，我真不知道我们怎么扩展审查这一环。如果代码生成速度快了 10 倍或 100 倍，压力就会落到所有下游系统上。
+
+<details><summary>Original English</summary>
+
+Yeah. Otherwise, I don't see how how we're going to scale the review part. You know, if code generation is 10 times faster or 100 times faster, the pressure is going to be on all of the systems that come downstream from that.
+
+</details>
+
+绝对是。其中一部分就是有人类参与的审查。所以我们必须尽量把它降到最低。
+
+<details><summary>Original English</summary>
+
+Absolutely. And part of that is the review with the human in the loop. So we have to try to minimize that as much as we can.
+
+</details>
+
+是啊。我觉得输入端我们大概能扩展得更快，我们可以执行更多想法，并用不同的测试在生产环境中验证。审查流程才是真正的挑战，你提到的一些东西，我确实把它们看作是解开“代码审查流程”这个谜题的拼图碎片，最终做到完全不需要人类介入。
+
+<details><summary>Original English</summary>
+
+Yeah. The I feel like the input we can likely scale faster, right? We can just execute on more ideas and validate things in production with different tests. The reviewing process is really the challenge, and some of the things that you mentioned, I do see those as ingredients to kind of solving this puzzle that is the code reviewing process and not having a human in the loop at all.
+
+</details>
+
+如果那是我们努力的大目标，即使以我们现有的模型目前可能还不可行，我确实看到了护栏的作用。我也看到了把尽可能多的行为和功能固化到测试里的做法。我觉得现在已经没有任何理由不写测试了，因为你可以直接根据你想要的行为生成测试。如果你修复了一个 bug，一定要为它写个测试。这本来就是好习惯，但现在更是没有理由不这么做了。这就是趋势。
+
+<details><summary>Original English</summary>
+
+If that's the let's say the big goal that we're working towards, even though it might not be feasible now with the models we have, I do see guardrails in there. I do see capturing as much as you can behavior and functionality in tests. I don't think there should be any reason to not write a test anymore because you can just generate the test according to the behavior that you want, right? If you solve a bug, definitely make a test out of that. That was already good practice, but there's no reason to not do that anymore nowadays. So that's the trend.
+
+</details>
+
+是的，而且人们还经常忘记一点：生成测试这种小块代码，LLM 出错的概率比你让它“给我生成一个微服务”要小得多。
+
+<details><summary>Original English</summary>
+
+Yes, and what also people don't what people also often forget is that generating a test, a small piece of code, the chances of the LLM not doing it right are much smaller than when you tell the LLM generate me microservice.
+
+</details>
+
+对。所以这也是我觉得写护栏很有帮助的另一点，因为即使你是自动生成它们——我就是这么做的——失败的概率也相对较低。
+
+<details><summary>Original English</summary>
+
+Yeah. Right. So that's also another point that I think helps when you write guardrails because if even if you generate them automatically, which is what I do, the chances of failure are relatively slim.
+
+</details>
+
+### 规范驱动开发与测试
+
+我见过也聊过其他团队——我正想请其中一个上播客——他们在工作流中完全采用了规范驱动开发（spec-driven development）。他们使用了某个规范框架，并且对这种方法非常满意。这就是为什么我想请他们上播客。
+
+<details><summary>Original English</summary>
+
+I have seen and spoken to other teams. I'm trying to get one on the podcast that have fully adopted spec-driven development as part of their workflow. They use one of the specification frameworks, and they're very happy with their approach. That's why I want to have them on the podcast.
+
+</details>
+
+但他们提到还没有搭建——我觉得这是我的假设——像你我讨论的那种代码审查流程里的护栏。他们所做的是让审查流程现在非常围绕着规范展开，审查的就是规范本身。我也确实认为他们设置了一些护栏，以确保规范里的内容会以某种方式转化为代码。对我来说，唯一有点风险的部分是其中可能存在的非确定性行为，但我觉得那是个很有趣的方法。
+
+<details><summary>Original English</summary>
+
+But they mentioned that they have not built. I think it's my assumption the guardrails like you and I are discussing within their code review process. What they have done is their review process now very much revolves around the specification, and that is what reviewed. That is what is reviewed, and I do think they have some guardrails in place to make sure that whatever's in the specification is also translated in code in a certain way. For me, there's only kind of the the risky part, which is the non-deterministic behavior that can be in there, but I think that's an interesting approach.
+
+</details>
+
+是的，而且很高兴你提到这一点，因为护栏也可以仅仅是一段提示词。如果我没记错的话，护栏一开始就是这么定义的，但它们也可以是确定性的。规范驱动开发这种方法，我真的很喜欢，但主要是因为它能让人类清楚正在构建什么。如果你把它交给 LLM，然后观察它的行为，你会惊讶地发现五分钟后它就已经开始偏离你的意图了，因为你有些地方没说明白，或者留了可以自由解读的空间。所以你可以不停地迭代你的规范，试图把它做到完美。然后你换一个模型，它就不行了。
+
+<details><summary>Original English</summary>
+
+Yes, and actually, good that you mentioned that because guardrails can also mean just a prompt, right? That's I think how guardrails started to be defined, if I'm not mistaken, but they can be deterministic as well. The specification-driven development approach, I really like that, but mostly because it gives a human clarity of what is being built. If you give that to an LLM and you observe what it does, you'll be surprised that after five minutes already starts to deviate from your intentions because you didn't specify something clear enough or it there was some room for interpretation anywhere. So you can iterate now on your specification, trying to get it perfect. Then you switch the model and it doesn't work anymore.
+
+</details>
+
+那么从你的角度来看，你怎么看待规范驱动开发？它是现在管用但未来会消失的东西，还是你怎么看？
+
+<details><summary>Original English</summary>
+
+So does this mean, from your perspective, what do you think of spec-driven development? Is it something that works now, but it's going to go for gone in the future, or how do you see that?
+
+</details>
+
+我觉得它是我们构建产品的探索过程的一部分，我认为拥有它极其重要，因为之后它也可以用于自动化测试，比如检查：“我们真的做了这个吗？我们是怎么做的？我们是按照我们的编码原则做的吗？”这些都是你可以交给 AI 去调查的问题。
+
+<details><summary>Original English</summary>
+
+Well, I think that is part of the discovery product process of what we're trying to build, and I think it's extremely important to have that because that can also be used for automated tests later, like checking do we did we actually do this? How did we do this? Did we do this in accordance to our coding principles? Right. Those are questions you can then give to an AI to investigate.
+
+</details>
+
+所以规范会一直存在。人们喜欢把规范写得很深入，仿佛它就是代码一样。但它不是。它只是一份达成共识的文档，可以说它规定了部分行为和部分正在构建的东西。
+
+<details><summary>Original English</summary>
+
+So the specs will stay there. People like to go in depth with the specifications, like they treat it as if it was code. It's not. Right. It's just a document of shared understanding. I would say that specifies, you know, part of the behavior, part of what what is being built.
+
+</details>
+
+我觉得对你正在构建的东西做细粒度的行为规范要重要得多。以前 TDD 有个想法：如果你有所有的测试，就算你的软件被删了，只要测试还在，你就能重建软件。那是 TDD 的理念之一，而且我有生以来第一次看到它真的奏效了——当时我实现了能给 agent 提供反馈的行为测试，并用一份规范作为提示词来启动实现。那是我这辈子第一次看到这东西真的管用。至少在我的项目里，这依然相当不可思议。
+
+<details><summary>Original English</summary>
+
+I think a fine-grained behavioral specification of whatever you're building is much more important. There was this idea of TDD where if you have all of your tests and your software gets deleted, but you still have your tests, you can rebuild your software. That was one of the ideas of TDD, and well, I've seen it work for the very first time when I had behavioral tests implemented that would give the agent feedback, and I had a specification as a prompt to start the implementation. That was the very first time in my life I had seen this actually work. Well, in my in my project, that's still quite incredible.
+
+</details>
+
+我在想对于现有的代码库，如果测试覆盖率——理论上很多事情都是理论上，这也是为什么它挺有挑战的——但我在想，如果你真的把代码扔掉，如果人们在那个代码库里已经做 TDD 做了相当长一段时间，AI 真的能根据捕获下来的行为，把代码完全按原样重新生成出来吗？
+
+<details><summary>Original English</summary>
+
+I wonder if with existing code bases, right? If the test coverage in theory, a lot of this is in theory, which is why why it's quite the challenge. But I wonder if indeed if you would throw out the code, if people have been doing TDD in that code base for quite a while, if an AI indeed can then generate the code exactly how it is according to the behavior that was captured.
+
+</details>
+
+嗯。如果你有多余的 token 可以烧，周末可以试试。那听起来像个很有趣的实验。
+
+<details><summary>Original English</summary>
+
+Yeah. Well, if you have some tokens to burn, you can try that over the weekend. That seems like an interesting experiment.
+
+</details>
+
+### 如何实验与持续学习
+
+我注意到，在 AI 和 agent 化软件工程之前，大公司通常在引领潮流，很多小组织会参考他们的最佳实践、惯例和博客文章。但现在我觉得竞争环境相当平等，因为一切都在飞速演变。你已经提过，过几个月 harness 和它们的能力就可能改变什么是有效的，突然之间原本做不到的事情现在可能了，这给了我们一个非常有趣的实验场。你通常是怎么做实验和自我提升的？
+
+<details><summary>Original English</summary>
+
+What I have noticed is that also the bigger companies previously before AI and agentic software engineering, I feel like they were trailblazing, and a lot of smaller organizations were looking up to good practices, best practices, conventions, and blog posts of what is out there and what's happening. Right now, I feel like the playing field is quite equal because everything is very quickly evolving. You already mentioned over a few months, harnesses and their capabilities might change in what is effective, and all of a sudden, what is now possible, which gives us a very interesting playing field to experiment with. How do you typically experiment and educate yourself?
+
+</details>
+
+是啊，一直都是一种努力追赶、感觉落后了的状态，但我觉得对每个想跟上节奏的人来说这都很正常。所以我喜欢用项目来练手。我有几个不同规模的项目。有一个项目是纯粹的 vibe coding，完全纯的，我从没看过代码，只是一直给它发提示词让它干活。
+
+<details><summary>Original English</summary>
+
+Yeah, it's a constant trying to catch up, feeling behind, type of thing, but I think that's normal for everybody who's trying to keep up with things. So I like to use projects. I have a couple of different projects that are on a different scale. I have one project that is purely vibe coded, purely. I've never looked at the code. I've only prompted it to do stuff.
+
+</details>
+
+我有一个 CLI 项目，那是用来实践 TDD 方法的，用特定的行为测试作为护栏，我在那里测试那种方法。我还有一个由多个微服务组成的项目，复杂得多，主要采用规范驱动。我一直用为各个项目设定的这些不同方法论给它们加功能，然后观察 AI 做了什么、哪里做错了等等。而且很多时候，我看到 AI 做了什么奇怪的事，就立刻把它加入我的默认护栏。所以我有一个代码库，里面有不同语言的默认项目配置，预装了我在自己项目里觉得有用的某些护栏。
+
+<details><summary>Original English</summary>
+
+I have one project that is a CLI project. That is that's the one that I use for the TDD approach with the behavioral specific behavioral tests as guardrails, where I test that type of approach. I have another project that consists of multiple microservices, which is much more complex, which is mostly specs-driven, and I keep adding features to them using these different methodologies that I set up for this project and just observe what does the AI do, what does it do wrong, etc. And more often than not, I see the AI do something weird, and then make I make that immediately part of my default guardrails. So I kind of have a repository. We have a default project setups for different languages, and they're preloaded with a certain type of guardrails that I found useful in the project that I do.
+
+</details>
+
+所以实验涉及大量与 LLM 的沟通。我发现让 LLM 解释自己非常有用。如果我给它一个复杂的任务，我通常会问：“请告诉我你对我们想要做的事情的理解是什么。”非常简单的问题。我想找出模型理解的我说的话，和我实际说的话之间的差距。你能看到不同模型理解事情的方式不一样，这能让你了解——也许用“性格”有点牵强——但就是这个模型表现出什么样的行为。用“行为”这个词可能更合适。
+
+<details><summary>Original English</summary>
+
+So the experimentation involves a lot of communicating with the LLM. I really found it useful to ask the LLM to explain itself. So if if I give it a complex task, typically what I ask is, please tell me what your understanding is of what we are trying to do. Very simple question. So I'm trying to find out what the model understood what I said versus what I said, and you can see how models interpret things differently, and that gives you an idea of you know, maybe personalities is too far reach, but it's sort of type you know what type of personality does this model exhibit? Like, or what type of behavior does it exhibit? Probably the better term to use.
+
+</details>
+
+所以我经常这么做。我也会尝试他们给我们的最新工具，比如 sub agent 出来的时候，我就试了一下。我的结论是，我对这些 agent 在做什么完全没有可见性，比如它们在和谁通信？我没有内省（introspection）能力。
+
+<details><summary>Original English</summary>
+
+Yeah. So I do that a lot. I also try out the latest tools that I give us, like when sub agents came, I tried that out. I concluded that I have zero visibility about what the agents are doing, like what are they communicating with? I have no introspection.
+
+</details>
+
+于是我试着去获得那种内省能力，自己搭了一个小系统：我直接告诉一个 agent，“请生成一个 sub agent，但在另一个终端里做，这样我就能看到你发给另一个 agent 的是什么了。”然后你就会看到模型之间互相告诉对方的最奇怪的事情。你能立刻看到模型在第一步交接任务时就已经开始偏离了。所以尽可能地去了解底层发生了什么、交换了什么信息、监控 agent 彼此对话时在做什么，我觉得这些对编排（orchestration）本身极其重要。我从观察模型做了什么以及它们如何互相交谈中学到了最多东西。所以我认为这就是我大部分时间做实验的方式，用来加深对模型行为的理解，并尝试应用他们提供的各种工具。
+
+<details><summary>Original English</summary>
+
+So then, what I would do is I try to have introspection into that, and I built my own kind of system where I just told an agent, please spawn a sub agent, but do it in a different terminal, so I can actually see what you send to that different agent, and yeah, well, you will see the weirdest things that the models tell each other, right? You can already see how the models start to deviate, like at the first step when they hand off tasks, etc. So trying to look under the hood as much as possible, what information gets exchanged, monitoring what the agents do when they talk to each other, I think those are incredible important things for the orchestration itself, and I learn a lot the most from looking at those types of things of what the models do and how they talk to each other. So I I think that is how I experiment most of the time to refine my understanding of what the models do, and also trying to apply you know what they give us in terms of tools.
+
+</details>
+
+### 团队落地的第一步
+
+如果有人正在听这期节目，他们想把 agent 化软件工程应用到自己的工作方式中，针对一些已经在生产环境运行的代码——团队可能已经采用了一些实践，也可能完全没有——他们想启动这件事，你会推荐的第一步是什么？
+
+<details><summary>Original English</summary>
+
+If someone's listening and they want to apply agentic software engineering to their own way of work way of working, some piece of code that is already live in production and likely the team has already adopted some practices or not at all, and they want to kickstart something, what is step one that you would recommend?
+
+</details>
+
+对个人开发者来说，还是对团队里的某个人来说？我觉得团队里那个场景是最有价值的。
+
+<details><summary>Original English</summary>
+
+For an individual developer or for somebody in a they could be within a team. I think that's the most profound case.
+
+</details>
+
+我会说最简单的事情就是从护栏和静态检查开始。你当然应该有代码格式化工具，应该有 linter。试着写一些 Semgrep 规则来强制执行你在代码库里看到的一些最佳实践。比如你可以问 AI：“我们代码库里用到了哪些反模式？”然后写个简单的测试来标记它们。
+
+<details><summary>Original English</summary>
+
+I would say the simplest thing is start with guardrails, static checks, right? You should have, of course, code formatter. You should have a linter. Try to write some Semgrep rules that enforce some of the best practices that you see in your code base. You can ask the AI, for example, what are some anti-patterns that we use in the code base? Write a simple test that flags them.
+
+</details>
+
+如果你在团队里工作，就开个团队讨论。如果遇到阻力，那就退而求其次。很难说服那些不认同通过测试或护栏来精简和改进代码库的人，但你可以在自己本地机器上运行所有这些东西。你不需要强迫每个人都用，你可以只对你自己写的代码使用它。你可以配合一个聪明的脚本，检查某个文件是你创建的还是别人创建的，然后只对你的文件强制执行护栏规则。关键点在于你应该衡量一下，或者至少感受一下：有这些护栏和没有这些护栏的区别。因为一旦你看到它们真的能帮你做更多工作、让你少介入循环，你就再也回不去了。
+
+<details><summary>Original English</summary>
+
+If you work in a team, have a team discussion. You know, if you get resistance, well, then try the next next best thing. It's really difficult to convert people who are not buying into the ideas of trying to improve the code base by streamlining streamlining it with tests or with guardrails, but you can run all of these things on your local machine. You don't have to enforce everybody to use it, but you can use it for all code that you write yourself. You know, you can pair up with a smart script that checks whether you created that file or somebody else, and where you enforce your guardrail rules, and the key point is you should measure or at least get an impression of how it works with those guardrails that you put in place versus without them, because once you see that they actually help you do more work and be less in the loop, you will not go back.
+
+</details>
+
+我觉得不需要一直担心这些、不需要一直像带小孩一样盯着（babysit）模型，真的会变得非常方便。
+
+<details><summary>Original English</summary>
+
+I don't think it's it's yeah. It becomes really convenient to not have to worry about that and to babysit the model all the time.
+
+</details>
+
+我能理解。“babysitting”（当保姆式盯着）这个词，我在和别人交流时一直在试着戒掉，我在想最好的方法是什么。它确实可以是实验和进入持续改进的循环，也可以是你把你想要的行为捕获为护栏，让 agent 去读取和执行；也可以是你从团队那里得到的反馈。如果你和你的 agent 创建了一个 PR，然后团队给出了反馈，是的，你也可以把它捕获为更多的护栏。
+
+<details><summary>Original English</summary>
+
+I can see that right. This term "babysitting," I'm trying to get rid of in the conversations that I have with people, and I'm trying to figure out what the best way is. It could be indeed kind of experimenting and going into this cycle of continuous improvement, and it could be you capturing behavior as you want as guardrails for the agent to then pick up and do something with, and it can also be feedback that you get from your team, right? If you and your agent create a pull request and then there's feedback from your team, yes, you can also then capture that in more guardrails.
+
+</details>
+
+还有一个主意。你可以直接问 AI：“嘿，分析一下我在这个项目上的会话日志。”它会去你主目录下的 `.claude` 文件夹，开始查看你所有的对话，然后你可以问它：“你有没有看到什么模式，是我不得不反复提醒你的？”这样你就能对自己的会话日志做数据挖掘，看看模型在哪里出错、你在哪里总是得纠正它，然后把它变成静态检查。
+
+<details><summary>Original English</summary>
+
+And there's also another idea. So what you can do is you can just ask the AI, "Hey, analyze my session logs on this project. " It'll go into your home folder .dot Claude and we'll start looking at all of your conversations, and you can ask it, "Do you see any patterns where I had to repeatedly remind you of a certain thing? " So you can data mine your session logs to see where the model goes wrong, where you always have to correct it, turn that into a static check, right?
+
+</details>
+
+这听起来像是我会想要的一个产品。确实是个不错的主意。
+
+<details><summary>Original English</summary>
+
+This feels like a product that I would want to have. Yeah. Which is actually not a bad idea.
+
+</details>
+
+其实，它就是一个 skill。你可以用 skill 构建器，让它帮你写这个 skill。非常简单，大概花 15 分钟，然后就能用了。
+
+<details><summary>Original English</summary>
+
+Well, actually, it's it's a skill. You can just well use a skill builder, tell it to write you that skill. It's very easy. It takes like 15 minutes, and then you can use it.
+
+</details>
+
+### Harness 与工具标准化
+
+绝对是。前面我们提到不同的 harness 可能有不同的结果，但在一些组织里，有些人只能拿到一个 harness，就这样了，比如：“我们全面押注 GitHub Copilot 了，因为它有所有的模型”，但它只有一个 harness。你会对这些人或这些组织有什么建议？
+
+<details><summary>Original English</summary>
+
+Absolutely. Earlier we mentioned different harnesses might have different results, and in some organizations, some people just get one harness and that's it, right? We've gone all in on GitHub Copilot because it has all the models, you know, but it's only one harness. What would you recommend to either those people or those organizations?
+
+</details>
+
+这个问题真的很难。如果你作为开发者能自己选工具，我觉得没有哪个开发者会对此感到满意。我觉得这种情况下“教育”会有帮助。毕竟外面已经有对比不同 harness 的研究了。我们有足够的证据表明，只依赖某一个特定工具无法让我们保持在前沿。所以有很多论点可以摆出来。我理解组织有这种想要把东西标准化的倾向，但这不像你选了一个产品然后就能用上五年。AI 不是这么运作的，这需要大家理解 AI 到底意味着什么。
+
+<details><summary>Original English</summary>
+
+That's a really difficult one. If you can choose your tools as a developer, I don't think any developer is really going to be happy with that. I think education would help in that case. You know, I mean, there's studies out there that compare harnesses. We have enough evidence to suggest that relying on one particular tool is not going to keep us at the edge. So there are lots of arguments to be made. I understand that organizations have this this this this desire tendency just to standardize things, but it's not like you select a product and then you run with it for five years. That's not how AI works, and that just needs understanding of what AI actually means.
+
+</details>
+
+是啊，我觉得大家正好忽略了这一点，因为我们现在已经超越了单纯看模型的阶段，harness 可能比模型本身更重要。
+
+<details><summary>Original English</summary>
+
+Yeah, I feel like that's then missing, right? Because the we are now beyond models specifically, and the harness might matter more than the models itself.
+
+</details>
+
+是的。纸面上看，模型更容易理解，因为我们已经讨论模型很久了，到现在两三年了吧。我们经历了模型的持续迭代，而现在我觉得更多是今年，也许从去年底开始，关于 harness 的讨论才真正开始兴起。
+
+<details><summary>Original English</summary>
+
+Yes. On paper, I think it's easy to understand models because that's we've been talking about that for a long, long time, right? It's been two, three years right now. We've gone continuous iterations of models, and now I feel like more so this year, maybe even end of last year, the conversation about harnesses really started arising.
+
+</details>
+
+是的。作为独立开发者，还有另一件事你可以做：试着找出你手头这个特定 harness 擅长什么。也许它擅长写 PR、写文档，也许它非常擅长调试。所以试着找到你依然能发挥它作用的使用场景，然后在那些地方用它。
+
+<details><summary>Original English</summary>
+
+Yes. Well, there's another thing you can do as a solo developer. Try to find out at what things your particular harness is good at. Maybe it's it is at you know writing pull requests, documentation. Maybe it's really good at debugging. So try to find those use cases where you can still use it, and then you use it for that.
+
+</details>
+
+对，绝对是。对于正在听的观众，我想尝试一个新的环节，想请教一下你的建议：如果他们有一周的时间预算，只能做一个实验，你希望他们做什么实验？
+
+<details><summary>Original English</summary>
+
+Yeah. Absolutely. For the people listening, I'm trying to do this new thing because I want your advice on what experiment you want people to run if they have a week time and they can do one experiment as kind of their budget of time they have. What would you want them to do and experiment with?
+
+</details>
+
+这取决于你在组织里处于什么位置，但对开发者来说，有几个选项，取决于你想要什么。你想在 agent 化工程（也就是和 AI 协作）方面变得更强吗？你想在搭建护栏方面变得更强吗？你想更好地理解模型的行为吗？所以这是第一个问题：你想要什么？有无数种不同的选项。
+
+<details><summary>Original English</summary>
+
+Well, that depends on where you are in the organization, I would say, but for developers, I mean, there are a couple of options, and it depends on what you want. Do you want to get better at agentic engineering, like working with AI? Do you want to get better at building your guardrails? Do you want to get better at understanding how the models behave? So that that's the first question, right? What What you want? There's infinitely many different options of what to do.
+
+</details>
+
+如果你想从护栏开始，我推荐你先看看语义 grep（Semgrep）。试着把你在 PR 里会给出的人工反馈编码成一条规则。比如我前面举的“方法参数不要有默认值”那个例子，就可以是一个。另一个可以是“永远不要吞掉任何错误，所有错误都必须向上传播”之类的。先从实验这些开始，看看你的 agent 在那个环境里会有什么反应。
+
+<details><summary>Original English</summary>
+
+I would recommend if you want to get started with guardrails, start looking at semantic grep. Let's try to encode some of your human feedback that you would give in a PR as a rule, and the example that I gave earlier with no default values and method parameters, that could be one example. Another one could be okay. Let's never swallow any errors. There must any error must always be propagated. Something like that. Just start with experimenting with that and see how your your agent reacts in that environment.
+
+</details>
+
+所以把护栏搭起来，这样你就能开始改进和迭代它们。我觉得这非常值得，而且你会很快看到收益，尽管一开始你可能会想：“话是这么说，但我们以前也有静态代码检查啊。”但现在你的做法是把你作为人类的偏好编码成了规则。
+
+<details><summary>Original English</summary>
+
+So setting up, I think. The guardrails, so that you can start to improve them and iterate on them. I think that's very worthwhile, and you will see. I would argue that you would see wins very quickly, even though you might at first think, "Yeah, but we had static code checks first." But now you are doing it in a way that you encode your human preference as rules, right?
+
+</details>
+
+是啊，是啊，绝对是为你自己的特定项目量身定制的。
+
+<details><summary>Original English</summary>
+
+Yeah, yeah, absolutely, custom for your particular project.
+
+</details>
+
+Florian，非常感谢你能来。
+
+<details><summary>Original English</summary>
+
+Florian, thanks so much for coming on.
+
+</details>
+
+谢谢邀请我。这期聊得非常好，谢谢。
+
+<details><summary>Original English</summary>
+
+Well, thanks for having me. This is really good. Thank you.
+
+</details>
+
+如果你还在听，请在评论区告诉我你对这期节目的看法，我们下期见。
+
+<details><summary>Original English</summary>
+
+If you are still with us, let me know in the comment section what you thought of this episode, and we'll see in the next one.
 
 </details>
