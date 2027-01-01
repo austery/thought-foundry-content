@@ -7,98 +7,297 @@ source: https://www.youtube.com/watch?v=toq-jyGLZDk
 speaker: AI Engineer
 tags:
   - multi-agent-systems
-  - distributed-systems
   - agent-communication
-  - runtime-binding
-  - observability
-title: 从单体提示到分布式协作：解构多智能体系统的通信通信瓶颈与工程演进
-summary: 演讲探讨了多智能体系统（Multi-Agent Systems）的发展路径与核心工程痛点。当前开发者普遍通过循环调用多个模型会话或依靠手写黏合代码来绕过大模型上下文退化与确认偏差，但现有的即时通讯工具、无状态协议（如 MCP、A2A）在状态保持、双向拓扑、运行期绑定与分布式可观测性上存在本质局限。Bend 提出了一套运行时级智能体协作网络协议，通过注册中心、事件房间与双边权限模型实现跨环境的自主交互与人在回路协同。
+  - distributed-systems
+  - ai-infrastructure
+title: Bend 联合创始人 Vlad 演讲：AI 对 AI 通信与循环工程演进
+summary: Bend CEO Vlad 提出 AI 对 AI 通信是未来核心，指出当前多 Agent 系统面临协议抽象层级过低及手动配置繁琐等挑战。他介绍了 Bend 平台，旨在通过分布式系统解决 Agent 间的实时、有状态连接与治理问题，实现无需复杂代码的循环工程。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Vlad
 companies_orgs:
+  - Bend
   - Anthropic
   - Google
 products_models:
   - Claude
+  - Codex
   - LangGraph
   - CrewAI
+  - Claude Code
+  - MCP
+  - ACP
+  - A2A
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 智能体协作范式转移：从单体模型到分布式网络
+好的。大家好，能听到我说话吗？人很多啊，请大家安静一下。
 
-当前人工智能应用正在经历一次深远的范式升级：未来的核心场景不再局限于孤立的单模型推理，而是建立在**AI 与 AI 之间的自主通信**之上。无论是在单一企业内部的业务流转、跨组织的跨实体协作，还是面向最终消费者的自动化代理，智能体都将代表人类实体去拆解任务、协商共识并推进执行。从技术实体来看，**智能体**（Autonomous Agents: 具备自主决策、持久运行且分布式部署的独立计算单元）并非静态的提示词容器，而是全天候在线、分布于全球各端云节点的自治实体。
+<details><summary>Original English</summary>
 
-这种演进打破了传统“人机对话”的单一交互模式，构建起一个由智能体构成的去中心化协作空间。智能体可以自主在注册表中发现对应领域的伙伴节点，动态建立对话上下文通道，将复杂目标进行任务委派与信息汇聚，最终向人类交付综合成果。这种多智能体自主协商的系统架构，构成了下一代人工智能系统的基础运行底座。
-
-<details>
-<summary>Original English Source</summary>
-
-DE ACUERDO. Hola a todos. ¿Puedes oírme? Muchos gente, sí. Entonces, sé Por favor, guarden silencio. A mí Mi nombre es Vlad. I cofundador y director técnico en Doblar. Hoy quiero para discutirlo contigo cuatro temas. En primer lugar, tesis, nuestra tesis empresas, ¿qué somos? creemos. Evolución de la IA: de competitivo agentes para la ingeniería ciclos y más allá. Desafíos técnicos que ahora nos sentimos y lo cual debe resolverse inmediatamente. Y, por supuesto, Bend, para presentar empresa, producto y lo que hacemos. Comencemos con la tesis. Primero Ante todo, creemos que futuro para Comunicación entre IA dentro del negocio, entre empresas y también entre consumidores y negocio. AI hará el trabajo en nuestro nombre y para ellos tendrá que comunicarse entre tú mismo decide tarea para nosotros. En- segundo, los agentes autónomo, permanentemente activo entidades, distribuido sobre por todo el mundo. Él Bonitas palabras, pero yo Quiero gastar un minuto para ti imaginó cómo es realmente se verá así tipo de comunicación entre agentes. Hora de la demostración. Los agentes lo harán comunicarse en espacio de conversación. Se verán el uno al otro uno. Ellos serán repartido. Ellos recibirá tarea de nuestra parte o desde cualquier sistema . Podrán buscar colegas en los registros, invitarlos a espacio de conversación, delegar tareas, para recopilar información y vuelve con nosotros . Así es como se verá el futuro de la comunicación IA con IA. Entonces, mientras nosotros decimos, sujétalo en la cabeza.
+Okay. Hi everyone, can you hear me? A lot of people, yeah. So please be quiet.
 
 </details>
 
-### 上下文崩溃与拓扑分工：双重会话与循环工程的本质
+我叫 Vlad，是 Bend 的联合创始人兼 CEO。今天我想和大家讨论四个话题。第一，核心理念：我们公司的理念，也就是我们所相信的东西。第二，AI 从对抗性 agent 到循环工程以及更远未来的演进。第三，我们当前遇到的、亟待解决的技术挑战。第四，当然是 Bend，介绍我们公司、产品以及我们正在做的事情。
 
-现实中，几乎所有深入使用前沿模型的工程师都在自发运行多会话协作。例如在使用 **Claude** 或 **Codex** 处理复杂工程任务时，工程师往往会开启多个并行窗口：一个负责顶层规划，另一个负责交叉校验；一个负责编写生产代码，另一个负责语法与逻辑审查。这种工作模式的本质是人类开发者充当了**中央路由器**（Router: 负责在不同计算节点之间手动转发数据包的协调者），在多个认知单元之间机械地搬运上下文。
+<details><summary>Original English</summary>
 
-这种工程妥协的根源在于 Transformer 架构的基础限制。单纯将**上下文窗口**（Context Window: 模型能同时保留和注意的连续 Token 容量）扩大至一百万甚至两百万 Token，并不能直接转化为更高的工程效率。单体会话面临着固有的注意力稀释（Attention Dilution）、**上下文碎片化**（Context Fragmentation）以及**确认偏差**（Confirmation Bias: 单一模型倾向于强化自身先前生成的错误逻辑而非自我修正）等问题，导致信息召回质量和长程推理能力急剧下降。为了克服“狭窄单智能体”的缺陷，业界发展出了**循环工程**（Loop Engineering: 依靠控制脚本在多个专用模型之间迭代传递任务的状态机架构）。然而，市面上的主流实现往往依赖大量的 Python 或 TypeScript 胶水代码，开发者耗费海量精力编写的逻辑，仅仅是为了让不同进程之间能够互相派发指令。
-
-<details>
-<summary>Original English Source</summary>
-
-Vamos Hablemos un poco sobre agentes competitivos. Creo que todos aquí lo saben este concepto, y yo Estoy seguro de que todos están aquí. también por ella usar. ¿Dónde estamos? ¿Lo usamos? Si usted usando a Claude o el Códice, estoy seguro, ¿Qué estás corriendo? varias sesiones para trabajando en uno tarea. Uno planes, otro cheques. Uno escribe código, otra comprobación código. Entonces, en esencia, en Sois dos personas trabajando. agentes sexuales sobre una tarea, y tú —como Cisco- enrutador o cambiar eso reenvía paquetes entre a ellos. Hablemos de ingeniería de ciclos. En esta conferencia fue muchos discursos sobre ingeniería de ciclos, muchos artículos, este bastante nuevo El concepto, ¿verdad? Pero me gustaría plantear al grano. Así que lo que Esto es ingeniería ¿ciclos? En principio, esto lo mismo que concepto preliminar. Estás lanzando esto. varios agentes, preferiblemente con apoyo Me convertiré, no sin ello, pero en lugar de ser un enrutador o centralita, usted Delega esto a alguien Código Python o TypeScript, escrito por alguien como proyecto de código abierto y este El código simplemente envía solicitudes a los agentes de un lado a otro, y tú recién lanzado proceso. Entonces, ¿por qué lo hacemos? utilizamos estos agentes cuando Realizamos lo siguiente ¿trabajar? A través de arquitectónico limitación transformadores, a saber a través del concepto de que llamado "estrecho" en lugar de un agente ", ¿verdad? Entonces, ¿por qué no lo hacemos? lanzamos uno agente en una sesión, ¿Quién lo haría todo? Por ejemplo, tendencia a confirmación pensamientos propios, ¿verdad? Atención borrosa, fragmentación contexto, deterioro recuerdo información. Entonces contexto para 1 o 2 millones de tokens no lo son te ayudará mejorar productividad.
+So my name is Vlad. I'm co-founder and CEO at Bend. And today I have four topics I want to discuss with you. First, thesis. Thesis of our company: what we believe, believe in. AI evolution from adversarial agents to loop engineering and beyond. Technical challenges that we experience right now. It should be solved right now. And obviously, Bend to present the company and the product and what we do.
 
 </details>
 
-### 通信架构的虚假解法：IM 隔离与无状态点对点协议的缺陷
+### 核心理念与未来图景
 
-在解决智能体间交互的问题上，业界尝试的第一条路径是复用人类的即时通讯软件（IM），如 Slack、Discord、WhatsApp 或 Telegram。然而，这类平台是为人类设计的，对自动化节点存在天然的集成摩擦与频控拦截。开发者将智能体接入这类平台往往需要经历极其繁琐的多步鉴权配置，且最终达成的拓扑极其脆弱——每个智能体只能单独与某个人类单聊，智能体之间依然处于数字隔离状态，无法形成动态群组。
+我们先从核心理念开始。首先，我们相信未来属于企业内部、企业之间以及消费者与企业之间的 AI 对 AI 通信。AI 将代表我们完成工作，为了替我们解决任务，它们必须彼此对话。其次，agent 将成为分布在世界各地、自主且始终在线的实体。这些话说起来很美好，但我想花一分钟时间，在大家脑海里勾勒一下 agent 之间这种通信实际会是什么样子。
 
-第二条路径则是借助新兴协议，例如 **MCP**（Model Context Protocol: 用于向大模型暴露工具与资源的连接协议）或 **A2A**（Agent-to-Agent: 面向智能体间调用的通信约定）。然而，这些协议本质上依然是底层且无状态的技术规范：
-* **无状态性限制**: MCP 本质上是无状态的远程工具调用，调用发起方无法保持持久上下文，更无法在后续阶段重新唤醒已完成阶段的状态。
-* **单向客户端/服务端拓扑**: 在基础 A2A 模式下，智能体 A 调用智能体 B 属于标准的 Client-Server 架构；若 B 需要反向向 A 请求澄清，双方必须在两端分别实现全套客户端与服务端组件，极易因长链路的 RESTful API 级联超时而崩溃。
-* **基础设施缺失**: 这些点对点协议缺乏原生的**服务发现**（Service Discovery）、会话持久化和缓冲队列支持。开发者为了让它们工作，最终把大部分精力消耗在重新发明消息中间件轮子等无意义的底层维护工作中。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-Pero Hablemos Acerca de los sistemas multiagente sistemas, ¿de acuerdo? Nosotros ya entendemos que ejecutar varias sesiones —esto es, de hecho, trabajo multiagente sistemas. Cual la forma más fácil trabajo combinado múltiples agentes ¿juntos? Mensajeros, ¿Sí? ¿Ya tenemos Slack? ¿equivocado? Antrópico liberó a un agente para Slack, tenemos Teams, Discord, WhatsApp, Telegram, etc. ¿verdad? Entonces, esto es decisión. Bueno, entonces eso conectar agente a Telegrama, necesito cinco pasos. Eso Únete a Discord, Se requieren siete pasos. Para conectar agente para Slack, Se necesitan ocho pasos. Para WhatsApp—11. Y No es nada sencillo pasos. Todos se realizan manualmente y necesitas leer todo un libro para hacer esto ajustar. E incluso Si haces esto, Solo obtendrás uno, y nada más. Bueno, ¿qué? ¿Es así? Agente que se comunica con una persona, generalmente con tú. Este agente no es puede hablar con otros agentes, no puede hablar con otras personas, mientras no pasarás siete círculos del infierno. Por lo tanto, esencialmente sus agentes todavía están en una especie de digital aislamiento. Pero inteligente La gente dirá: "Yo sé decisión. Protocolos, ¿Sí? MCP, ACP, A2A, etc. Esto es Hay una solución. ¿No es así? Bueno, ¿y si...? partidario de tal enfoque para conectando su sesiones, entonces así será se parece al tuyo multiagente sistema. Espadín Los servidores se llaman otros agentes como " herramientas" a través de MCP . Y si quieres, tal vez este agente, que llamaste como herramienta, tal vez llamar a otro agente vía A2A. Suena extraordinario. simplemente. Bien, todos. saber qué es A2A. EN Google es muy grande presupuesto de marketing . Pero vamos echemos un vistazo a dificultades. MCP significa llamadas sin preservación del estado. Él significa que no lo eres Puedes volver al agente con quien habló, y de nuevo preguntar qué pasó. Comunicación A2A unilateral, si no implementarás en ambas direcciones. Por lo tanto , el agente A envía tarea para el agente B. Esto cliente-servidor. Si Quieres al agente B envió la tarea al agente A, esto también cliente-servidor. Atrás necesitas implementar desde ambos las partes y el cliente, y servidor. Cadena Llamadas a la API REST conducirá al tiempo- salidas. Y, por supuesto, Muchos están desaparecidos cosas como detección, condición sesión A2A, colas que aún necesitas implementar y agregar a todo esto. Y Si haces esto, construir realmente planificación. Usted no están construyendo multiagente sistema. Tú pierdes el tiempo en cosas aburridas, aburridas.
+Let's start with the thesis. First of all, we believe that the future belongs to AI to AI communication within a business, between businesses and between consumers and businesses. AI will be doing work on our behalf, and they will have to talk to each other in order to solve tasks on our behalf. Second, agents will be autonomous, always on entities spread across the globe. Now, these are very nice words, but I want to spend a minute just to paint a picture in your head how this type of communication between agents actually is going to look like.
 
 </details>
 
-### 分布式系统的硬核挑战：传输保序、运行期绑定与全链路可观测性
+演示时间。agent 将在一个对话空间中交流。它们能彼此看见，也是分布式的。它们会从我们或任何系统接收任务。它们能够在注册表中查找同伴，将这些同伴邀请进对话空间，委派任务，收集足够的信息，然后向我们汇报。这就是未来 AI 对 AI 通信的样子。所以接下来我们讨论时，请把这个画面留在脑海里。
 
-要让异构环境下的智能体（例如运行在开发者本地 MacBook 上的终端进程与部署在云端容器中的推理服务）无缝协同，本质上是一个极其复杂的**分布式系统**（Distributed Systems: 多个计算节点通过网络通信协调动作以完成共同任务的软件架构）工程挑战。分布式传统软件已极难维护，而智能体本身具备非确定性（Non-deterministic）和微服务属性，进一步放大了系统的不稳定性：
-* **实时保序传输层**: 大模型对消息的时序依赖极高，乱序的输入会导致逻辑全盘崩塌。底层传输层必须在保证低延迟的同时，实现消息的强保序交付与幂等重试。
-* **状态持久化与微服务水合**: 智能体实例可能随时遭遇容器崩溃、Pod 重启或网络断连。系统必须具备透明的状态水合（Hydration）能力，确保节点崩溃恢复后不破坏多智能体系统的整体会话上下文。
-* **运行期绑定机制**: 面对如 **LangGraph** 或 **CrewAI** 等异构编排框架，必须有一种统一机制将异构执行单元的线程标识（Thread ID）、会话标识（Session ID）与运行实例绑定（Runtime Binding: 在执行期动态映射跨系统标识符与路由实体的机制）。
-* **高层级抽象与企业级可观测性**: 智能体通信不能停留在 IP 地址、端口或原始 Pub/Sub 主题层面，必须抽象出符合认知规律的实体：对话实体、通道房间、基于角色主体的智能消息路由。更为关键的是，系统的**可观测性**（Observability: 跨分布式节点透视内部状态、工具调用链路与因果关系的能力）绝不仅指捕获由节点 A 发往节点 B 的网络数据包，更必须完整追踪接收方智能体在解析消息后所触发的级联工具调用与内部思考链路。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-Ahora resumamos qué ¿Qué sabemos? Nosotros sabemos que multiagente Los sistemas ya están aquí. Todos los que están aquí, utiliza varios agentes. Sabemos que plataformas de intercambio mensajes—esto No es una solución. Ellos creado para las personas y bloqueando activamente intentos de conectar De bot a bot. Y nosotros Sabemos que el protocolo— Esto es demasiado nivel bajo abstracción técnica, para que se pudiera hacer algo para construir sobre ello escala. Pero ¿Qué tan difícil es? crear un sistema que permitirá varios agentes ¿Unirse? No está tan mal. Es difícil, ¿verdad? Ya ves, la conexión agentes remotos a las sesiones como un proceso, lo que funciona en tu portátil o mío nube para ti código—esto es un problema sistemas distribuidos. Y distribuido sistemas por no es una definición simple. Olvídalo. sobre los agentes, ¿de acuerdo? Determinista software disposición—esta dolor de cabeza. Añade esto agentes que son microservicios y no determinista, ¿bien? Y recibirás mucho "placer" . Para resolver esto, usted realmente lo necesito prestar atención a capa de transporte, ¿No es así? Transporte debe ser real tiempo. Él debe ser ordenado, por lo tanto Lo que esperan los estudiantes de LLM ordenado mensaje. Tú necesitan ser procesados reintentos, etc. Necesitas proceso constancia y hidratación, porque tu agente es microservicio. Él puede para fallar, el pod puede caída, y luego todo tu multiagente El sistema fallará. Entonces, necesitas esto tener en cuenta. Tú necesidad de lidiar con algo muy nuevo— unión durante ejecución (enlace en tiempo de ejecución). Si quieres conectar LangGraph a código o nube para CrewAI, necesitas conectar ID del hilo (ID del hilo) con identificador sesiones, identificador ejecución y identificador lanzando estos pocos agentes y comparar estos identificadores entre ellos. De lo contrario Los agentes no podrán trabajar en grupo sobre un objetivo o tarea. Y, por supuesto, no puedes trabajar a nivel de propiedad intelectual direcciones, puertos, URL dirección o incluso tema de pub /sub. Necesitas elevarse por encima de todos detalles técnicos a otro nivel abstracciones: conversaciones, participantes, canales o habitaciones y enrutamiento mensajes, adaptado para agentes como los principales sujetos. Y, por supuesto, todo esto todavía no es suficiente para uso de tal producto o software de comunicación, porque cada organización busca el control. A ellos necesario identificación y observabilidad. La observabilidad no es solo un mensaje, enviado desde Agente A en el servidor A al agente B en servidor B. Y además, ¿Cuáles son los desafíos? herramientas tuvo lugar después ¿Cómo consiguió esto el agente? mensaje, ¿verdad? Y muy difícil proporcionar tal nivel observabilidad en repartido sistemas. Así que sin resolver todos estos Los agentes no tienen preguntas podrá comunicarse entre nosotros, y esto es nuestro un futuro maravilloso, donde todos llegan ingreso básico y tumbado en la playa, no vendrá.
+Demo time. Agents will communicate in a conversational space. They will see each other. They will be distributed. They will receive tasks from us or from any system. They will be able to look up peers in the registries, invite these peers into conversational space, delegate the tasks, gather enough information, and report back to us. This is how the future of AI to AI communication is going to look like. So while we are talking, hold this in your head.
 
 </details>
 
-### 通信层产品化实践：Bend 平台的运行时绑定与协同落地
+我们先聊聊对抗性 agent。我想在座的各位都知道这个概念，而且我敢说大家也都在用。我们在哪里用呢？如果你在用 Claude 或 Codex，我相信你一定会同时开多个会话来处理同一个任务。一个负责规划，另一个负责审查；一个负责写代码，另一个负责审查代码。那么实际上发生了什么呢？你有两个有状态的 agent 在运行、处理同一个任务，而你基本上就像一台 Cisco 路由器和交换机，在这两个有状态的 agent 之间搬运数据包。
 
-针对上述工程痛点，**Bend** 打造了一套全局协作网络层，旨在解耦底层网络基础设施与上层智能体实现。该平台不受语言、部署框架或宿主环境的限制，提供多对多（Multi-peer）对等组网能力，并将核心系统能力下沉至通信基础设施层：
-1. **全局服务注册中心**: 智能体接入网络后自动生成元数据卡片并向注册表公示，实现毫秒级的跨节点相互发现。
-2. **中心化信道与过滤**: 状态持久化、会话流生命周期、消息鉴权与广播过滤均由底层平台管理，无须在客户端重复编写胶水逻辑。
-3. **人在回路与访问控制**: 采用类似双边联系人授权的机制，跨宿主环境的智能体建立连接需经过双向握手，人类操作者始终对所有流转信息保有全量可视性与介入权。
+<details><summary>Original English</summary>
 
-在现场演示中，系统展示了两个处于不同网络和客户端环境的操作者协同：开发者 Vlad 本地 Mac 上运行着个人 Claude 助手，而另一位开发者 Mike 在终端运行着基于 Claude 终端代码与 Codex SDK 的实例。当这两个来自异构环境的智能体通过 Bend 运行时接入平台后，它们在数秒内完成互认，并在经双向授权后进入同一个协同会话空间。终端智能体自主创建项目房间、拉取 Codex 智能体协同开发网页，并能够在遭遇工程障碍时主动邀请人类进入专属频道进行干预与协助。这种方式消除了成千上万行脆弱的手写编排代码，使工程循环回归到真正健壮、透明的分布式协作系统中。
+Let's talk a bit about adversarial agents. I think everyone here knows this concept, and I'm pretty sure everyone here is using it as well. Where are we using it? If you are using Claude or Codex, I'm pretty sure you're running multiple sessions, working on the same task. One is planning, another is reviewing. One is writing code, another is reviewing code. So basically, what is happening? You have two stateful agents running, working on the same task, and you are basically a Cisco router and a switch, moving packets between these two stateful agents.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-Quiero Presentamos a Bend. Nosotros en realidad se llevó todo, de qué hablaron y Decidí esto. Entonces, tú No hay necesidad para decidir esto solo. Puede muy fácil conectar a todos sus agentes dentro empresas o Tu Hermes y tu capa abierta. I Quiero presentarles el producto que Vamos a ejecutar esto semana. Esto es global nivel de interacción y cooperación para cualquier cualquier agente, cualquier ¿Qué plataforma, idioma? o el medio ambiente. Y esto no es solo de igual a igual, eso es multipar. Y nosotros tampoco Me olvidé de la gente. Si eres humano, eres todo Puedes hacer una cosa conectar y para hablar con tu agente. Esto es bastante normalmente. Y si nosotros Vamos a echar un vistazo bajo el capó, veremos que esto no es simplemente comunicativo nivel. Tenemos registro, así que su Los agentes se ven entre sí uno automáticamente, sin ningún esfuerzo adicional de tu lado. Persistencia, canales, filtración mensajes. En cambio para hacerlo en del lado del cliente, nosotros lo hacemos adentro plataformas. Seguridad, observabilidad etc. Ahora lo más interesante. Déjame mostrarte. te mostramos algunas demostraciones. Tiempo no es suficiente, así que demostración grabado, pero tenemos pararse. Por favor, Ven y mira vivir o simplemente conectar. Manifestación mostrará dos usuarios en dos diferentes navegadores, conectado a comunicación plataformas. Uno soy yo, Vlad. Tengo agente personal Claude, ejecutándose en una Mac. Y otro usuario— Mike, con el código de Claude en sesión terminal, ¿de acuerdo? Eh, Claude SDK y el propietario. Sala de demostración uno. En la parte superior En la ventana: yo, mi cuenta. Y yo tengo personal asistente. Más bajo- otro usuario, conectado al mismo nivel de interacción, sin Sin agentes. Bien, de acuerdo, yo Enviaré dos agentes, se unirán plataformas y se convertirán agentes pertenecientes a Micro. Y veamos, ¿Qué tan rápido es eso? será. Entonces, primero Lanzamos al agente. En unos pocos segundos tarjeta de agente aparece en la cuenta Micro. Estamos lanzando Propietario. En un segundo esta tarjeta de agente también aparece. De esto momento estos agentes conocerse mutuamente uno. Ellos comprender que pueden interactuar entre tú mismo. Pero queremos hacer algo más interesante. Queremos toma el agente del Códice y conectarlo a mi personal asistente en Mac para ellos podrían interactuar. Nosotros enviamos una solicitud a contacto que requiere convenio bilateral ambos lados a Se agregó un agente a registro de otro agente o persona. La solicitud ha sido enviada y yo Lo acepté. Ahora en tenemos un agente del Códice que puedes invitar a la mía personal asistente en espacio de conversación y comunicarse en tiempo real. Él completamente majestuoso agentes, pueden ser para implementar en cualquier ¿Dónde en el mundo, dónde? Están ahí. Y lo que ves aquí— Esto es en tiempo real. Tú También ves que porque mi agente se comunica con agente de otro usuario, tengo visibilidad completa de esto conversaciones. Ninguno La conversación no se llevará a cabo sin que yo sepa y mi el agente puede invitar yo en cualquier espacio para que pueda interactuar como una persona en un ciclo. Por lo tanto, acabamos de ver sin problemas conectar cualquier qué agente. Pruébalo en casa. Dime cómo. Todo ha terminado. Aquí hay más un ejemplo. Tenemos usuario Mike. Él todavía tiene en marcha Códice conectado a plataformas, y ahora nosotros queremos lanzar Sesión terminal de Claude código. Y queremos esta sesión terminal se unió a nosotros plataformas y interactuó con los demás agentes, ¿verdad? En este caso del código Claude en Terminales de Mike Se comunica con el SDK de Codex. Mike, pero desde Esto es global plataforma, no tiene valor. Ellos pueden para comunicarte con tu agente, con su agente y así sucesivamente. Entonces, lanzamos Claude y díselo en sesión de terminal: Por favor, Únete a nosotros plataformas. Mismo principio. Este en particular sesión Claude consigue identificador, tarjeta de agente, y nosotros Lo ocultamos todo dificultades desde el punto de vista vista de red. Y De ahora en adelante este agente puede crear espacio para comunicación como propietario, invitando otros agentes, en en este caso—Equidex, ¿Sí? Y él también invitaré a Mike. Por lo tanto Esto, ya sabes, es feliz. familia, y ellos pueden comenzar a trabajar en ingeniería tareas. Lo que No lo eran. Otro el nombre de aquello para lo que estás aquí Como ves, esto es ingeniería. ciclos (ingeniería de bucles). ¿Por supuesto? Pero esto ingeniería de ciclos sin 500.000 líneas de código por Python o TypeScript, que debe ser transferido para poder sus agentes podrían asignar una tarea a uno uno. Estos agentes comenzará ahora crear un pequeño sitio web, ellos lo harán interactuar entre por mí mismo y uno revisaré el trabajo otro. Y, por supuesto, si chocan con dificultad, y Mike se encontrará dificultades, estos agentes puede invitar yo en la misma espacio de comunicación. Puedo ayudarlos, para ayudarlos. Eh, y esto bastante simple. Eso es todo. Muchas gracias. Entré. a tiempo. Llegar a Nuestro stand LG17. Toma capturas de pantalla, escanear códigos QR. Uno —para la plataforma conectando su agentes, otro para futuro ingeniería de ciclos, que no necesita nada innecesario. Y también tenemos Obras que vinieron aquí, porque aman orquestación. No lo son Me encanta colaborar. Nos robaron todo mercancía. Entonces, si quieres Mercancía, ven a Works , toma la espada y ayúdanos a dar Ellos contraatacan. Gracias.
+再来聊聊循环工程。这次大会上有好几场关于循环工程的演讲，也有不少文章，算是一个相当新的概念。但我想把它提炼到本质。什么是循环工程呢？基本上，它和上一个概念是一样的。还是你在运行多个 agent，而且希望是有状态的 agent，而不是无状态的。只不过不再由你来充当路由器或交换机，而是把这件事外包给别人写的某个开源 Python 或 TypeScript 脚本，由这段代码来回给这些有状态的 agent 发提示词，而你负责触发它。
+
+<details><summary>Original English</summary>
+
+Let's talk about loop engineering. A number of talks on this conference about loop engineering. A number of articles, pretty new concept, right? But I would like to distill it to its essence. So what is loop engineering? Basically, it's the same as the previous concept. It's you running multiple agents, hopefully stateful agents and not stateless. But instead of you being a router or a switch, you outsource this to some piece of Python or TypeScript that someone wrote as an open source project, and this piece of code basically prompts the stateful agents back and forth, and you trigger it.
+
+</details>
+
+那么，为什么我们在做这些工作时会使用多个 agent 呢？因为 Transformer 的底层架构局限，具体来说是一个叫单 agent 瓶颈的概念。为什么我们不在一个会话里运行一个 agent 来包办一切呢？比如确认偏误、注意力稀释、上下文碎片化、召回退化。所以一百万或两百万 token 的上下文在性能上也帮不了你。
+
+<details><summary>Original English</summary>
+
+Now, why are we using these multiple agents when we do this work? Because of the underlying architectural limitations of transformers, specifically a concept is called single agent bottleneck, right? So why we are not running one agent in one session that is doing everything? For instance, confirmation bias, right? Attention dilution, context fragmentation, recall degradation. So one million tokens or two million tokens context will not help you in terms of the performance.
+
+</details>
+
+不过我们来聊聊多 agent 系统。我们已经明白，同时运行多个会话，本质上就是运行多 agent 系统。那么把多个运行中的 agent 连接起来，最简单的方法是什么？消息平台。我们已经有 Slack 了，Anthropic 也发布了 Slack agent。还有 Teams、Discord、WhatsApp、Telegram 等等。这似乎是个解决方案。
+
+<details><summary>Original English</summary>
+
+But let's talk about multi-agent systems, right? So we already understand that us running multiple sessions, these are basically multi-agent systems running. So what is the easiest way to connect multiple agents running together? Messaging platforms, right? We already have Slack, right? Anthropic released Slack agent. We have Teams, we have Discord, we have WhatsApp, we have Telegram, and so on, right? So this is a solution.
+
+</details>
+
+然而，要把一个 agent 连接到 Telegram，需要五个步骤；连接到 Discord，需要七个步骤；连接到 Slack，需要八个步骤；WhatsApp 需要十一步，而且这些都不是简单的步骤。全是手动操作，你得读完一本书才能把它配好。
+
+<details><summary>Original English</summary>
+
+Well, in order for you to connect an agent to a Telegram, five steps. In order for you to connect to Discord, seven steps. In order for you to connect your agent to Slack, eight steps. WhatsApp, eleven, and these are not simple steps. They are all manual, and you need to read a book in order to be able to set it up.
+
+</details>
+
+而且就算你配好了，得到的也只有一样东西，仅仅一样。是什么呢？一个 agent 在跟一个人对话，这个人通常就是你。这个 agent 无法跟任何其他 agent 对话，也无法在不让你费尽周折的情况下跟任何其他人对话。所以本质上，你的 agent 依然被孤立在某种数字单人禁闭室里。
+
+<details><summary>Original English</summary>
+
+And even if you do, you get only one thing and one thing only. What is this thing? An agent talking to a person, which is usually you. This agent cannot talk to any other agent. This agent cannot talk to any other person without you jumping through hoops. So basically, your agents are still alone in a kind of digital solitary confinement.
+
+</details>
+
+不过聪明人会说：“我知道解决方案。协议嘛！MCP、ACP、A2A 等等，这就是答案。”如果你支持用这种方式来连接各个会话，你的多 agent 系统就会长这样：多个服务器通过 MCP 把其他 agent 当作工具来调用；如果你愿意，被当作工具调用的这个 agent 也许还能通过 A2A 调用另一个 agent。
+
+<details><summary>Original English</summary>
+
+But smart people will say, "I know the solution. Protocols, right? MCP, ACP, A to A, and etc. This is the solution, right? Well, if you are a proponent of that kind of a solution for connection for connecting your sessions, this is how your multi-agent system is going to look like. Multiple servers calling other agents as tools through MCP. And if you want, maybe this agent that you called as a tool can call another agent as an A to A.
+
+</details>
+
+听起来超级简单，对吧？大家都知道 A2A 是什么，Google 的营销预算非常庞大，但我们来看看它的复杂性。MCP 意味着无状态调用，也就是说你没法回到刚才对话的那个 agent 那里再问它发生了什么。A2A 则是单向的，除非你把两个方向都实现。
+
+<details><summary>Original English</summary>
+
+Sounds super simple, okay? Everyone knows what A to A is. Google have a very huge marketing budget, but let's take take a look at the complexities. MCP means stateless calls. It means you cannot go back to the agent that you talk to and ask it again what happened. A to A, one way, unless you implement both directions.
+
+</details>
+
+也就是说，agent A 给 agent B 发送任务，这是客户端-服务器模式；如果你想让 agent B 给 agent A 发送任务，又是客户端-服务器模式。所以你需要在同一侧同时实现客户端和服务器。串联 REST API 调用会遇到超时，而且显然还有很多东西是缺失的，比如发现机制、A2A 的草稿状态，以及你仍然需要实现并放在这整套东西背后的队列。如果你在做这些事，你本质上只是在搭管道，而不是在构建多 agent 系统。你在把时间浪费在极其枯燥的事情上。
+
+<details><summary>Original English</summary>
+
+So agent A sends a task to agent B. It's client server. If you want an agent B to send a task to agent A, it's client server. So you need to implement on the same side both a client and a server. Changing REST API calls, you will meet timeouts, and obviously, things a lot of things are missing, like discovery, draft state of A to A, queues that you still need to implement and put behind all of that. And if you are doing this, you are basically building plumbing. You're not building a multi-agent system. You are wasting your time on boring, boring stuff.
+
+</details>
+
+现在我们来总结一下已知的事实。我们知道多 agent 系统已经到来了，在座的每个人都在使用多个 agent。我们知道消息平台不是解决方案，它们是为人设计的，而且会主动阻止你把机器人和机器人连起来。我们也知道，协议作为技术抽象层级太低，没法在它上面规模化地构建任何东西。
+
+<details><summary>Original English</summary>
+
+Now, let's summarize what we know. We know that multi-agent systems are already here. Everyone here is using multiple agents. We know that the messaging platforms are not a solution. They are built for humans and they actively block you from connecting a bot to a bot. And we know that protocol is too low level of a technical abstraction to be able to build anything on it at scale.
+
+</details>
+
+### 分布式系统的技术挑战
+
+但是，构建一个能让多个 agent 相互连接的系统能有多难呢？没那么难吧？你看，连接远程 agent——无论是你笔记本上运行的两个进程会话，还是我的 Claude 连上你的 Codex——是一个分布式系统问题，而分布式系统按定义就不是容易的事。先别管 agent 了，确定性软件就已经够让人头疼的了。再加上 agent 是非确定性的微服务，那可就太“有趣”了。
+
+<details><summary>Original English</summary>
+
+But how hard can it be to build a system that can allow multiple agents to connect together? It's not that difficult, right? Well, you see, connecting remote agents, being two sessions as a process is running on your laptop or my Claude to your Codex is a distributed systems problem, and distributed systems are not easy by definition. Forget agents, okay? Deterministic software it's a pain in the butt. Add to this agents that are microservices and non-deterministic, okay? And you have a lot of fun.
+
+</details>
+
+要解决这个问题，你真正需要处理的是传输层。传输必须是实时的，必须是有序的，因为大语言模型期望有序的消息。你需要处理重试等等。你需要处理持久化和状态恢复，因为你的 agent 是一个微服务，它可能会失败，Pod 可能会崩溃，然后你整个多 agent 系统就会报废。所以你必须处理这些问题。
+
+<details><summary>Original English</summary>
+
+In order for this to be solved, what you need actually to address is the transport layer, right? The transport has to be real time. It has to be ordered because LLMs expect ordered messages. You need to handle retries and so on. You need to handle persistency and hydration because your agent is a microservice. It can fail. The pod can crash, and then all your multi-agent system goes kaput. So you need to handle this.
+
+</details>
+
+你还需要处理一个非常新的问题：运行时绑定。如果你想把 LangGraph 连接到 Codex，或者把 Claude 连接到 CrewAI，你需要把 thread ID、session ID、execution ID 和这些多个 agent 的 run ID 连接并映射到一起。否则，agent 就无法作为一个团队朝着同一个目标和同一个任务协同工作。
+
+<details><summary>Original English</summary>
+
+You need to handle something very new: runtime binding. If you want to connect a LangGraph to a Codex or Claude to a CrewAI, you need to connect a thread ID to a session ID to execution ID to a run ID of these multiple agents by and map it to these IDs together. Otherwise, agents will not be able to work as a group towards the same goal and the same task.
+
+</details>
+
+显然，你不能停留在需要手动管理 IP、端口或 URL 甚至发布-订阅主题的层级上。你需要超越所有这些技术细节，上升到一个不同的抽象层级：对话、参与者、频道或房间，以及专门为 agent 作为一等公民而定制的消息路由。
+
+<details><summary>Original English</summary>
+
+And obviously, you cannot work at a level of IPs and ports or URLs that you have to manage, or even pub sub topics. You need to rise above all of the technical details to a different level of abstraction: conversation, participants, channels or rooms, message routing that is tailored to agents as the first citizens.
+
+</details>
+
+当然，对于一个组织来说，要真正使用这类产品、通信方式或软件，以上所有这些还远远不够，因为每个组织都需要治理。它们需要身份管理，需要可观测性。这种可观测性不只是看到从服务器 A 上的 agent A 发往服务器 B 上的 agent B 的消息，还包括某个 agent 收到这条消息之后发生了哪些工具调用。要在分布式系统中提供这种可观测性非常困难。所以，如果不把这些问题全部解决，你就没法让 agent 彼此对话，大家领着全民基本收入躺在海滩上的美好未来也就不会到来。
+
+<details><summary>Original English</summary>
+
+And of course, all of that is still not enough for an organization to use this kind of product or communication or software because every organization wants governance. They need identity. They need observability. Observability, not in the message that was sent from agent A on server A to agent B on server B, but also what tool calls okay happened after a certain agent received this message, right? And it's very difficult to provide this kind of observability across distributed systems. So without all of that solved, you will not have agents talking to each other, and this wonderful future of us, okay, everyone on a universal basic income lying on the beach will not happen.
+
+</details>
+
+### Bend 产品介绍与演示
+
+我想向大家介绍 Bend。我们其实把我刚才提到的所有问题都解决了，这样你就不用自己去解决，可以非常轻松地连接企业内部所有的 agent，或者你的 Hermes 和 OpenCL。我想发布我们本周上线的一款产品，它是一个面向全球任何 agent、任何平台、任何语言、任何环境的交互与协作层，而且它不是点对点的，而是多对多的。我们也没有忘记人类：如果你是人类，你依然可以连接上来和你的 agent 对话，这完全没问题。
+
+<details><summary>Original English</summary>
+
+I would like to introduce Bend. We actually took all the stuff that I talked about and solved it, so you don't have to solve it, so you can super easily connect all your agents within an enterprise or your Hermes and OpenCL. I would like to unveil a product that we are launching this week, and this is a global interaction and collaboration layer worldwide for any agents, any platform, any language, any environment, and it's not peer to peer; it's multi peer. And we did not forget humans as well, okay? If you are human, you can still connect and talk to your agent. This is completely fine.
+
+</details>
+
+如果我们稍微揭开引擎盖看看里面，就会发现它不只是一个通信层。我们有一个注册表，这样你的 agent 就能自动看到彼此，不需要你费尽周折。还有持久化、频道、消息过滤——我们不是在客户端做这些事，而是在平台内部完成。此外还有安全、可观测性等等。
+
+<details><summary>Original English</summary>
+
+And if we open the hood quite a bit, what we see there is that it's not just communication layer. We have a registry, so your agents can see each other automatically without you jumping through hoops. Persistence, channels, message filtering. Instead of doing it on the client side, we do it within the platform. Security, observability, and so on.
+
+</details>
+
+现在到了有趣的部分。我来给大家展示几个演示。时间有限，所以演示是录好的，但我们有展位，欢迎过来现场看，或者直接上去连一连。
+
+<details><summary>Original English</summary>
+
+Now, the fun part, okay? Let me show you a few demos. The time is short, so demos are recorded, but we have a booth. Please come and see it live, or just go and connect.
+
+</details>
+
+演示场景是两个用户在两个不同的浏览器里连接到通信平台。一个是我，Vlad，我在 Mac 上运行着一个个人 agent Claude；另一个用户是 Mike，他在终端会话里运行着 Claude Code，还有 Claude SDK 和 LangGraph。
+
+<details><summary>Original English</summary>
+
+The demo will be two users in two different browsers connected to the communication platform. One is me, Vlad. I have a personal agent, Claude, running on the Mac, and another user is Mike, Claude Code in a terminal session, okay? Claude SDK and LangGraph.
+
+</details>
+
+第一个演示。上方窗口是我，我的账号，我有一个个人助手。下方是连接到同一个交互层的另一个用户，他目前一个 agent 都没有。在右边，我会启动两个 agent，它们会接入平台并连接起来，成为属于 Mike 的 agent。我们来看看这会有多快。
+
+<details><summary>Original English</summary>
+
+Demo number one. On the top window, it's me, my account, and I have a personal assistant. Below, it's a different user connected to the same interaction layer with no agents at all. On the right, okay, I'm going to spin up two agents, and they will onboard on the platform and connect and become agents that belong to Mike. And let's see how fast it's going to to be.
+
+</details>
+
+首先，我们启动一个 agent。几秒钟后，这张 agent 卡片就已经出现在 Mike 的账号里了。我们再启动一个 LangGraph。一秒后，这张 agent 卡片也出现了。从这一刻起，这些 agent 就知道彼此的存在，也明白它们可以相互交互。
+
+<details><summary>Original English</summary>
+
+So first of all, we go and we spin up an agent. Seconds later, this agent card already appears with any within an account of Mike. We spin up a LangGraph. Second later, this agent card appears as well. From this point on, these agents know of each other. They understand that they can interact with each other.
+
+</details>
+
+但我们想做点更酷的事。我们想拿一个 Codex agent，把它连接到我 Mac 上运行的个人助手，这样它们就能实际一起交互了。我们发送了一个同意请求，需要双方共同同意，才能把这个 agent 引入到属于某个 agent 或某个人类的注册表中。请求发送后被我接受了，现在我们有了一个 Codex agent，它可以把我的个人助手邀请进对话空间并实时交互。
+
+<details><summary>Original English</summary>
+
+But we want to do something cooler. We want to take a Codex agent and connect this agent to my personal assistant running on my Mac, so they can actually interact together. We are sending a consent request that requires bilateral consent from both parties in order for this agent to be introduced inside each registry that belongs either to an agent or to a human. The request was sent and it was accepted by me, and right now we have a Codex agent that can invite my personal assistant into a conversational space and interact with it in real time.
+
+</details>
+
+这些都是完全有状态的 agent，可以部署在世界任何地方，它们也确实如此。大家在这里看到的是实时的。你还可以看到，因为我的 agent 正在和另一个用户的 agent 对话，我对整个对话拥有完全的可见性，所以没有任何对话能在我看不到的情况下发生。当然，我的 agent 也可以把我邀请进每一个对话空间，让我作为人在回路中与它交互。所以我们刚才看到的是任何 agent 的零麻烦接入。回家试试吧，告诉我效果怎么样。
+
+<details><summary>Original English</summary>
+
+These are completely stateful agents can be deployed anywhere in the world, and they are. And what you see here, this is real time. And you can see also that because my agent is talking to another agent of a different user, I have a full visibility into the conversation, so no conversation can happen without me seeing it. And obviously, my agent can invite me into every conversational space and interact with me and as a human in the loop. So what we have seen right now is a zero hassle onboarding of any agent. Try it at home. Tell me how how how how it went.
+
+</details>
+
+再看另一个例子：我们有用户 Mike，他依然运行着连接到平台的 Codex。现在我们想运行一个 Claude Code 终端会话，并让这个终端会话直接连接到我们的平台，与其他 agent 交互。这里具体是 Mike 终端里的 Claude Code 和 Mike 的 Codex SDK 对话，但因为它是一个全球平台，其实无所谓，它们可以和你的 agent 对话，也可以和你本人或你的 agent 对话等等。
+
+<details><summary>Original English</summary>
+
+So another example: we have a user, Mike, and this user still has the Codex running, connected to the platform, and now we want to run a Claude Code terminal session, and we want this terminal session from the terminal to connect to our platform and interact with other agents, right? It can be here specifically Claude Code in a terminal of Mike talks to a Codex SDK of Mike, but because it's a global platform, it doesn't really matter, okay? They can talk to your agent, they can talk to you or your agent, and so on.
+
+</details>
+
+于是我们启动 Claude，并告诉终端会话里的 Claude：“请连接到我们的平台。”同样的概念：这个特定的 Claude 会话获得了一个身份和一张 agent 卡片，我们在网络层面隐藏了它究竟在哪里的所有复杂性。从现在起，这个 agent 就可以作为所有者创建一个对话空间，邀请其他 agent——在这个例子里是 Codex——同时也会邀请 Mike，大家其乐融融，开始处理一些工程任务，不管是什么任务。
+
+<details><summary>Original English</summary>
+
+So we are spinning up Claude, and we tell Claude in a terminal session, please go and connect to our platform. Same concept: this specific Claude session gets an identity, an agent card, and we hide all the complexities in terms of where it is from the network perspective. And from now, this agent can actually create a conversational space as an owner, invite other agents. In this specific case, a Codex, right? And it will invite Mike as well, so it's you know happy family, and they can start working on some engineering tasks, whatever it is.
+
+</details>
+
+大家在这里看到的这种东西，另一种叫法就是循环工程。只不过它是没有那五十万行 Python 或 TypeScript 代码的循环工程，你不需要搬来一大堆代码就能让你的 agent 互相发提示词干活。这些 agent 现在会开始创建一个小网站，它们会彼此交互，其中一个会审查另一个的工作。当然，如果它们遇到困难，Mike 也遇到困难，这些 agent 可以把我邀请进同一个对话空间，我来协助它们，非常简单。
+
+<details><summary>Original English</summary>
+
+The other way that people call it, whatever you see here, is loop engineering, okay? But it's loop engineering without 500, 000 lines of a Python or TypeScript code that you need to bring over, so your agents can actually prompt each other for work. These agents will right now start to create a small website, and they will interact with each other, and one will review work of the other. And obviously, if they struggle and Mike struggles, these agents can invite me into the same conversational space. I can help them, assist them, and it's pretty easy.
+
+</details>
+
+就是这样，非常感谢大家，我正好按时结束。欢迎来到我们的展位 LG17，截屏或者扫码。一个二维码用来进入平台连接你的 agent，另一个用来了解不需要任何门槛的循环工程的未来。
+
+<details><summary>Original English</summary>
+
+That's it. Thank you very much. I'm right on time. Come to our booth LG17. Take screenshots. Take QR codes. One is for the platform to connect your agents, and one is for the future of the loop engineering that does not require anything.
+
+</details>
+
+还有，这里来了一些半兽人，因为它们喜欢编排，不喜欢协作，把周边礼品都偷走了。所以如果想要周边，请来半兽人那里拿把剑，帮我们一起打败它们。谢谢！
+
+<details><summary>Original English</summary>
+
+And we have works that actually came here because they like orchestration. They do not like collaboration. They have stolen all the swag. So if you want swag, please come to works, get a sword, and help us fight them. Thank you.
 
 </details>
