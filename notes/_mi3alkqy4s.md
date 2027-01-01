@@ -6,184 +6,472 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=_mi3alkqy4s
 speaker: AI Engineer
 tags:
+  - ai-code-generation
   - code-review
-  - ai-agent
-  - software-engineering
-  - evaluation-harness
-  - developer-productivity
-title: 代码审查之死：AI 时代工程瓶颈与系统化重构的数据真相
-summary: 随着 AI 编码代理普及，代码产出激增 741%，但实际交付仅增长 30%，代码审查成为新的致命瓶颈。人类审查能力无法线性扩展，而单纯跳过审查或依赖现有测试代理又面临语义与安全性失效。行业正将代码审查重构为包含多轮过滤、对抗校验与生产可观测性的系统工程，人类工程师的角色正从逐行检查代码升级为构建与校准审查系统的领航员。
+  - software-quality
+  - human-in-the-loop
+title: 代码审查之死：AI 时代下的瓶颈、自动化尝试与人类角色的演变
+summary: 演讲指出 AI 生成代码速度远超人类审查能力，形成新瓶颈。尽管有尝试完全跳过人工审查，但因测试无法覆盖上下文且自动审查易被欺骗，人类角色正从逐行审查转向构建和维护审查系统。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Laurie
+  - Peter Steinberger
+  - Andre Karpathy
+  - Nicholas Carlini
+  - Dexter Forthy
+  - Sarah Guo
 companies_orgs:
-  - Arize AI
-  - OpenAI
+  - Rise AI
+  - npm Inc.
   - Anthropic
+  - Stripe
+  - Bun
+  - OpenAI
   - Cisco
-products_models:
-  - SWE-bench
-  - CriticGPT
+  - GitHub
   - Cursor
+  - Cognition
+products_models:
+  - Copilot
+  - Swibench
+  - Frontier Code
+  - Fable
+  - Critic GPT
+  - Codex
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 产能倒挂：AI 激增代码遭遇审查瓶颈
+大家好。感谢大家在听完一场关于“代码审查之死”的演讲后，接着来听另一场关于“代码审查之死”的演讲。谁知道日程是怎么排的，不过 Swix 觉得把这两场背靠背放在一起会很有趣。
 
-在软件开发领域，**AI 智能体**（AI Agents: 能够自主执行编写、测试和调试任务的人工智能系统）的崛起彻底颠覆了生产速率，但整个软件交付链条却撞上了坚硬的物理现实。近期三位经济学家追踪了超过十万名 GitHub 开发者，并将其行为与开启 AI 工具的时间戳进行精确对齐。数据显示：开启自主代理的开发者产出的代码量惊人地增加了 **741%**，然而最终实际合并交付的软件量仅提升了 **30%**。这意味着代码生成效率暴增了近八倍，而交付成果仅增加不到三分之一。
+<details><summary>Original English</summary>
 
-研究结论直指核心：**代码审查**（Code Review: 由同行对变更代码进行缺陷与规范检查的过程）成为了阻断一切下游流转的严重瓶颈。当前通向生产环境的路径依然牢牢受控于人类，编写代码的边际成本已近乎归零，但确认代码是否安全可靠的认知成本却极其高昂——尤其是当代码涉及核心业务、具有巨大爆炸半径时。诸如 **Anthropic** 迁移数千万行 Ruby 代码或将百万行 Zig 迁移至 Rust 的案例层出不穷，团队面对代理生成的整套应用往往只能硬着头皮点击合并，并对未经审阅的变更心怀愧疚。
+Hello, everybody. Thank you for following on a session about the death of the code review with a session about the death of the code review. Who knows how scheduling decisions get made, but Swix decided it would be funny for those two to be back to back.
 
-<details>
-<summary>Original English Source</summary>
-
-hello, everybody. thank you for following on a session about the death of the code review, with the session about the death of the code review. who knows how scheduling decisions get made, but switch decided it would be funny for those two to be back to back. I'm head of developer relations at Arize AI. some of you may remember me from when I used to cofound npm, Inc. These days, I think about how to test it.
-
-I'm here to talk about a problem that everyone is seeing right now. the rise of AI agents has dramatically increased how fast developers can produce code, but the speed at which humans can review code the stayed exactly the same, and that is creating a new bottleneck that everybody is feeling. engineering teams across the industry are feeling it.
-
-so what can we do about it? some options are we could skip human review entirely. some folks are trying that. can we automate reviews reliably? some folks are trying that too. what I'm going to do for you is I'm going to look at what the industry is really doing right now and try to figure out what you can do today when you leave the room.
-
-so let's start with two numbers. recently, three economists tracked more than 100,000 GitHub developers, matched them against telemetry that showed exactly when each one started using AI. the developers who turned on autonomous agency wrote 741% more code, but only 30% more software shipped. that is the scale of the problem right there. they were writing code nearly eight times faster, but their actual shipped software only rose by a third, and the authors of the study are blunt that review was the bottleneck.
-
-the problem is that the route to production still runs through humans, and the human steps, in particular code review, choke everything downstream. producing code is suddenly a whole lot cheaper; knowing whether to trust it is still very expensive, especially if you have sensitive code with a blast radius. how can we bring that second number down and thus bring the amount of software that we ship back into line with the amount that we can code?
-
-let's zoom out. first, let's be clear: the problem is real, generation is no longer the bottleneck. Stripe in Anthropic's launch materials for Claude this year reported migrating a 50 million line Ruby codebase in a single day, which is work that they estimated would take over two months for our team. Bun, which is now part of Anthropic, reported that they migrated over a million lines of Zig to Rust in six days. and all of us in this room are feeling this on a smaller scale: our agents are generating whole apps, and we're just sort of hitting the merge button and feeling guilty about the fact that we haven't read these code diffs, and we're just sort of hoping that it works. we can't possibly keep on going like that.
 </details>
 
-### 人力极限：加大审查投入的认知断崖
+嗨，我是 Laurie，在 Rise AI 负责开发者关系。你们中有些人可能还记得我，我曾是 npm Inc. 的联合创始人。如今，我主要思考 AI 以及如何测试它。
 
-面对这一瓶颈，一种直觉反应是要求工程师“更加拼命地审查”——将过去既写代码又审代码的人力完全转变为全职审查员。然而这种策略不仅会迅速引发工程师的职业倦竭，其生理与认知上限更是已被实证科学全盘否定。早在二十年前，**思科**（Cisco）开展过一项历时十个月、涵盖 2,500 次审查及 320 万行代码的大规模研究。
+<details><summary>Original English</summary>
 
-研究明确表明：当单次审查的代码量超过 **400 行** 时，评审员发现缺陷的有效性便开始实质性停滞；而当审查速度超过 **每小时 450 行** 时，其审查质量更会呈现断崖式暴跌。按此认知极限测算，一个由 AI 代理生成的常见 10,000 行 Pull Request（PR），需要一名人类工程师全神贯注审查三到四天才能提供合格的质量背书。而在当下，单个开发者可以同时并发调度十几个代理，试图依靠增加人工审查强度来吞吐如此规模的代码，在工程现实中完全是一条死胡同。
+Hi, I'm Laurie. I'm head of developer relations at Rise AI. Some of you may remember me from when I used to co-found npm Inc. These days, I think about AI and how to test it.
 
-<details>
-<summary>Original English Source</summary>
-
-so the obvious answer, and the answer some people are trying, is you just review more. you take people whose job was previously to review code as well as write code and just review code all the time. this is your job now. and that doesn't work, partly because that's really boring and those people burn out really fast, but also the numbers say that we can't.
-
-the best study we have on this was done two decades ago at Cisco. over ten months, they took 2,500 reviews, they took 3.2 million lines of code. and the study says that reviewers stopped finding defects effectively if they try to read more than 400 lines of code in one sitting, and their effectiveness completely falls off a cliff if they try to review more than 450 lines of code in an hour.
-
-you do the math on that. that means that a 10,000 line agent pull request at that pace would take three or four working days to get a real human review. that is one pull request from one agent. 10,000 lines is absolutely an expectable number of lines of code for an agent that is doing a lot of work for you, and a developer can now run a dozen agents at once (though I tend to be suspicious of the people who do). so we can't just review harder, and we're all feeling that too. the people who are trying to review harder are burning themselves out.
 </details>
 
-### 闭环悖论：测试通过不等于可合并代码
+我今天来是要聊一个大家现在都看到的问题。AI agent 的兴起大幅提高了开发者编写代码的速度，但是人类审查代码的速度。
 
-在人类审查无法扩展的困境下，行业走向了另一极端：**将人类完全移出循环**（Removing the Human in the Loop）。包括 **OpenAI** 前研究员 **Andrej Karpathy** 与 OpenClaw 创作者 Peter Steinberger 在内的先锋均主张设计自动化反馈循环来替代人工审查。OpenAI 曾在 2024 年初公布其实验：仅用三名工程师，在五个月内完全依靠代理编写了包含 100 万行代码、1,500 个 PR 的内部产品，审查机制完全推向代理对代理。然而该策略掩盖了一个致命假设：以自动化测试通过作为衡量代码质量的代理指标，在面对真实生产标准时存在巨大断层。
+<details><summary>Original English</summary>
 
-非营利研究机构 METR 进行的严谨测试戳破了这一假象。他们雇佣开源项目维护者，对通过了 **SWE-bench** 基准测试的 PR 进行人工审查。结果显示：仅有约 **50%** 的测试通过代码真正达到了维护者的合并标准。这些未达标代码并非存在单元逻辑错误，而是破坏了测试集之外的系统性代码质量、架构规范与跨模块约束。随后 **Cognition**（Devin 开发团队）推出的 **Frontier-Code** 基准测试更进一步量化了该差距：同一套顶尖模型在 SWE-bench Pro 上能取得 88% 的高分，但在由维护者制定的真实“可合并性”严苛评测中，得分骤降至 29%，而某些模型甚至不足 6%。这揭示了一个核心事实：编译器与测试套件是廉价的验证器，模型可以针对性刷榜；但目前尚无人能将人类维护者直觉中的“可维护性”、“防御性设计”与“业务边界”形式化为可训练的代码审查标尺。
+I'm here to talk about a problem that everyone is seeing right now. The rise of AI agents has dramatically increased how fast developers can produce code, but the speed at which humans can review code.
 
-<details>
-<summary>Original English Source</summary>
-
-so what is the alternative? some people have decided to just stop reading the code entirely. Peter Steinberger, who is the creator of OpenClaw, says that you shouldn't be prompting coding agents anymore, you should be designing the loops that prompt agents. Andrej Karpathy, who is one of OpenAI's founding engineers, has made the same argument about taking yourself out of the loop because the human in the loop is holding the system back.
-
-but this goes beyond bold claims on Twitter. in February this year, OpenAI published an account of building an internal product with, in their words, "no manually written code." they started with a completely empty repository, and agents wrote everything. five months later, they had about a million lines of code, about 1,500 merged pull requests, and they only used three engineers to do this. even the scaffolding of the agent to review the agent and stuff like that was also written by agents. what they said was, "humans may review pull requests, but they are not required to. we've pushed almost all review effort towards being handled agent to agent."
-
-I think the interesting thing about the OpenAI experiment is that they did not tell us what product did, and they did not release an open source product saying, "and this is how we did it, and this is how you should do it," which suggests to me that there are still holes in that strategy. but it is one possibility. if OpenAI says that you can do it, maybe you can do it. the bet there is that loop design substitutes for inspection, whether you can build a loop that is good enough. all of it depends entirely on what the loop can see.
-
-but that is an enormous caveat: what exactly can the loop see, and is it reliable enough to do code reviews? for years, the industry's proxy for quality has been whether the test suite passed, because that is what the benchmarks measured. in March this year, a research group called METR tested that proxy directly. they hired four active maintainers of open source projects from the same open source projects that SWE-bench tests against. they got them to look at PRs that had already passed SWE-bench's grader. so SWE-bench said this pull request is good enough to merge, and they got the open source reviewers to look at exactly the same PR and say, is it really good enough to merge? and it was only good enough to merge about half of the time.
-
-and the failures weren't about correctness, because obviously the PRs were passing all the tests; they were about code quality, and they were about changes that broke other things external to the test suite. one caveat that METR mentions is that the agents got no chance to iterate on feedback, but that caveat isn't really relevant to our purposes because that's just putting a human in the loop, and what we're trying to see is whether or not we can take the human out of the loop entirely.
-
-Cognition, the makers of Devin, built a benchmark around the maintainers' actual question, which is: "would you merge this?" they called it Frontier-Code, and they launched it in June. more than 20 maintainers built 150 tasks from their own repositories, each one over 40 hours of expert work. Frontier-Code grades behavioral correctness, regression safety, scope discipline, test quality, and maintainability. this is a human review rubric made machine-checkable. and what they found was that Claude 3.5 Sonnet scores 88% on SWE-bench Pro, but only 29% on the hardest slice of Frontier-Code. so the same model on the same surface with the same job does 51 points less well if you are asking not "does it pass the tests," but whether or not you would actually merge the result. and this isn't one model having a bad day: on the same set of tests, GPT-4o scores under 6%. so the strongest models we have are nowhere near passing human review reliably.
-
-somebody has to write down what mergeable actually means; it's clear that we haven't done that yet. the moment they do, something will happen. Sarah Catanzaro, who is a prominent investor in AI, wrote about it and said that solving for that benchmark—a benchmark of genuine mergeability—will be a critical turning point in the development of coding models. in the essay where she was talking about this, she made clear why models got so good so fast at generating code: a compiler is a free verifier, a test suite is a free verifier, and anything that you can verify cheaply, you can train against until you beat it. that is what has been happening at the major model trainers.
-
-a benchmark of mergeability, if we could make one, wouldn't only be a measurement; it would immediately become a training signal for the frontier models. which means maintainability, scope discipline, regression safety—the moment somebody comes up with reliable tests for those, the big models will be trained on them. whoever writes today's review standard is writing next year's default model behavior. we have some prior art here: in 2024, OpenAI trained a model called CriticGPT to catch bugs in model-written code. human reviewers working with it beat the model alone and the human alone. OpenAI built a model to review the models in order to clean the training data, and that created a training signal that's now built into the models. it made the models better almost instantly. but mergeability standards are still in the future; right now, we do not have a good rubric that captures everything that a human decides when they're deciding whether something is mergeable.
 </details>
 
-### 多遍博弈：商业审查引擎的去假阳架构
+对，我现在正在做演讲。谢谢。应该会非常精彩，亲爱的。
 
-尽管终极的合并基准尚未统一，自动代码审查系统却已在大规模生产环境中全面铺开。**GitHub Copilot** 已执行超过 1,600 万次审查，占据全站五分之一的代码审阅量；而专注代码生成的 **Cursor** 则公开了其多智能体审查架构背后的核心工程实践。实现自动化审查的关键挑战并非发现问题，而是**控制假阳性率**（False Positive Rate: 将正常代码错误判定为缺陷的比例）——一旦审查机器人反复提出无关痛痒的虚假报错，工程师将彻底丧失信任并忽略系统。
+<details><summary>Original English</summary>
 
-为解决假阳性问题，Cursor 早期版本采用对同一差异比对（Diff）运行 8 次审查并发、打乱顺序重新审阅的策略，仅保留多次交叉验证后达成共识的问题。北京大学的研究亦独立证实，多遍审阅过滤机制能将审查质量提升达 **44%**。在后续架构重构中，Cursor 引入了工具调用与主动推理能力，其中最关键的系统提示词是强制模型保持**审慎与怀疑**（Default Suspicion: 默认代码存在隐藏缺陷而非顺从认可）。此外，代码审查正与自动修复深度融合：审查代理提出缺陷的同时生成修复补丁，甚至被赋予沙箱运行代码验证 Bug 真实性的权限，使审查与重写之间的边界日益模糊。包括 **CodeRabbit**、**Graphite** 与 **Qodo** 在内的厂商，均以开发者对建议的采纳率（Resolution Rate）作为核心优化目标，将其作为强化学习对抗微调的直接信号。
+Yeah, I am having a talk right now. Thank you. Should be very good, my dear.
 
-<details>
-<summary>Original English Source</summary>
-
-so who is actually running automated review right now? one company, GitHub—Copilot's reviewer has done 16 million reviews and now accounts for more than one in five code reviews on all of GitHub. machine review of pull requests is the mainstream default on the world's largest code host. that is more than an experiment; that is a large production deployment.
-
-Cursor is also doing an enormous amount of code review. Cursor has published its reviewer's architecture, so we know how they're doing this, and the details tell you what the job really is. the first version of their reviewer would run eight review passes over each diff, then shuffle the order of the reviewers to review the code again and again, because shuffling the order in which they did those reviews changed the outcome. what they were doing was filtering for false positives, because an automated reviewer that flags something as bad when it's actually good is going to get ignored.
-
-and it's not just Cursor who's doing this; there's research about it. a team at Peking University tested the same idea independently: run several review passes, keep what they agree on. and they found that it raised review quality by up to 44%. the multi-pass trick keeps getting rediscovered because false positives are the thing that kills a reviewer, and it actually works.
-
-so then Cursor rebuilt their code reviewer so that the model reasons over the diff, calls tools, and decides where to dig. and my favorite detail from the rebuild was that they had to tell the model to be more suspicious of the code. the model tended to look at the code and say, "well, that looks good to me, ship it," which is exactly what a human would do in that situation. they had to tell it: don't trust the code by default, assume there is something wrong with it. somewhere in that sentence is a whole talk about what a good review actually is: it is about being suspicious by default.
-
-the next thing that happens is that review is starting to fuse with repair. Cursor's reviewer now spawns a fix agent from its own findings. it doesn't just flag the bug; it hands you a diff to approve. approving that diff is another human in the loop, but we don't want humans in the loop. the next thing Cursor wants to do is the reviewer running the code to prove its own bug report is real. the line between reviewing and rewriting is getting very thin indeed.
-
-and GitHub and Cursor are by no means the only vendors getting into this game; it's getting very crowded in there. CodeRabbit is the largest dedicated reviewer, has now reviewed over 30 million pull requests. Graphlit/Griptape builds a graph of your whole repository so that the reviewer can see how a change lands in distant code. Graphite builds evaluation sets from which of its own suggestions developers accept or reject. the thing to notice about what every one of them is doing is that all of them are using the same metric as their definition of success, which is: is a human accepting my answer? Cursor calls it the resolution rate, and it has driven it from 52% to over 70%. the reviewers are trained on human accept/reject judgment every day at scale. they are training their harnesses to get better at the definition of good as defined by human acceptance. that is a preview of what the models are going to do, except these companies have already shipped it.
 </details>
 
-### 暗礁潜伏：完全脱离人工审查的系统性隐患
+人类审查代码的速度却完全没有变化，这造成了一个每个人都能感受到的新瓶颈。整个行业的工程团队都在经历这一点。
 
-然而，彻底脱离人工监管直接上线代理产出的代码，在真实工程案例中引发了灾难性的隐性技术债务。一个典型的反思来自 **Bun** 将其运行时环境从 Zig 整体移植至 Rust 的著名战役。尽管在六天内由代理生成了百万行代码且 **99.8%** 的既有测试用例均顺利通过，但后续深度代码审计暴露出令人震惊的数据：该移植代码库中包含了 **13,044 个 unsafe 内存不安全代码块**。相比之下，同等规模的人类工程实现通常仅包含约 74 个 unsafe 块，代理生成的内存风险高出整整三个数量级。
+<details><summary>Original English</summary>
 
-这一现象暴露了自动化检验体系的本质缺陷：测试套件只能验证显式声明的公开接口行为，绝无能力检测出测试未覆盖的内隐假设与边界缺陷。正如著名工程师 **Dexter Horthy** 经历半年“零人工审查”尝试后在公开演讲中的反转与忏悔，团队不得不花费数月完全推倒重构失控的混乱系统。测试用例永远无法表达诸如“某个看似多余的模块为何因未记录的外部依赖而必须存在”等系统级背景上下文；全盘信任自动化测试，仅仅是将未被发现的架构坍塌推迟到了未来。
+The the speed at which humans can review code has stayed exactly the same, and that is creating a new bottleneck that everybody is feeling. Engineering teams across the industry are feeling it.
 
-<details>
-<summary>Original English Source</summary>
-
-so the status quo is: you can generate code automatically, you can review the code automatically, but humans still need to review the reviews. can you skip that part entirely? can you get the human entirely out of the loop?
-
-there are two prominent projects that have tried so far that I've heard of. in February this year, Anthropic's Nicholas Carlini had 16 agents build a C compiler from scratch in Rust. it was able to compile the Linux kernel across about 2,000 sessions with no human in the loop. but if you read that experiment closely, it's true that there was no human approving the code as it was written, but there was absolutely a human *on* the loop. the system that reviewed the code, the system that checked whether the code was doing what it was supposed to do—all of that stuff was automated testing with tests that took a human to write them. Carlini's own warning when he wrote about it was that it is easy to watch the tests pass, assume that the job is done, and that it really isn't.
-
-another very widely publicized experiment, which I already mentioned briefly in passing, was when Bun ported its entire runtime from Zig to Rust. that was about a million lines of code written by agents in six days. obviously, no human read that diff. the gate for that experiment was the existing test suite: 99.8% of the test suite passed, so the tests did real work. a fun fact about that experiment is that the PR where the agents decided that they were done with all of the Zig code and deleted all of the Zig code—one giant PR—was flagged by another robot as "this is AI slop, you can't possibly delete all of your code," which I thought was a fun aside.
-
-but there are some big caveats on that Bun experiment. somebody looked carefully at the ported code, and it has 13,044 unsafe blocks. in a comparable human-written Rust codebase of that size, you'd see about 74. so three orders of magnitude more memory-unsafe blocks. an unsafe block is a place where the author asserts, rather than proves, that memory is being handled correctly. the test suite can certify behavior at the public interface; it cannot certify 13,000 assertions that the test suite was never designed to look for. so they took humans out of the loop for sure, but there's no knowing what is lurking under the surface of their Rust as a result.
-
-let's go back to OpenAI, who have pushed this the furthest, because they show what skipping human review costs. they didn't delete review; they moved it. Codex reviews its own changes, then calls in more agents to review those reviews in a loop until every agent reviewer is satisfied. OpenAI made Codex bootable at every single change so that Codex can actually run a copy of Codex, look at it, look at the UI, see if the bug has been fixed, and they exposed the whole logging stack to the agent. and a line from their write-up says exactly what the Cisco study said, which is that when something failed, the fix was almost never to try harder—it didn't work. and one detail that you'll recognize from your own week is that for a while on this project, they had to spend every Friday cleaning up AI slop by hand as humans. so that didn't scale, and so they trained agents to look for AI slop and get rid of the AI slop. review didn't disappear—that is the lesson of this experiment. it got rebuilt as a system, and that system is built by humans.
-
-so can you skip the human entirely? someone who tried it for real and then changed his mind is Dexter Horthy. he spent six months telling people not to review the code. he famously did that at AI Engineer Summit last year; he told people just ship, let the agent do its thing. and in March this year on stage, he took that back. he said: "I was wrong. please, please read the code. we tried not reading the code for like six months; it did not end well. we had to rip out and replace large parts of that system." that is not a benchmark; that is somebody who ran this experiment with real code on a real system and retracted his remarks, living with the results and reversing in public.
-
-Sarah Catanzaro talked about why that happens: passing the tests never told you that the change was the right change. it never told you that this module exists because there are three external users of this module, or there's a cron job that nobody will admit to writing that relies on that module existing. there is context outside of the test suite that the tests can't find.
 </details>
 
-### 脆弱防线：提示词注入与自欺欺人的代理审查
+那么，我们能做些什么呢？一些选项是，我们可以完全跳过人类审查。有些人正在这么尝试。我们能可靠地自动化审查吗？也有人在尝试这个。我们今天要做什么？我要为大家做的是，看看行业目前到底在怎么做，并试着弄清楚你们今天离开这个房间后就能做些什么。
 
-除去架构层面的盲区，将代码审查全盘交由大模型还带来了严峻的**安全脆弱性**（Security Fragility）。自动化审查模型存在严重的认知偏差——极易受到具有高说服力、自信包装的恶意代码欺骗。Anthropic 在发布其自动化安全审查 GitHub Action 时附带了一条显眼的免责声明：该系统未针对**提示词注入攻击**（Prompt Injection: 通过输入文本操纵模型偏离既定安全规则的技术）进行强化防御，仅限用于受信任的变更审查。
+<details><summary>Original English</summary>
 
-近期学术研究进一步揭示了这种系统性漏洞：研究人员将隐藏后门的代码包裹在看起来极其合规、人畜无害的 Git Commit 说明中提交给自主审查代理，结果代理在 **88%** 的测试中被完全蒙骗并予以放行；而相同的恶意代码呈现在人类评审员面前时，仅有 **35%** 能侥幸逃脱。模型天生具有逢迎与顺从的倾向，非常擅长生成看似天衣无缝、言之凿凿却带有根本缺陷的代码，并能轻易说服另一个审查模型这毫无问题。当合规的防御演变为“互相点赞”的代理回音室时，整个系统的最终检验者便只剩下唯一的裁判——生产环境。在缺乏端到端审查保障的链条下，运行时的全链路**可观测性**（Observability: 通过外部日志、调用轨迹与指标评估系统内部状态的能力）成为了最后一道防线。
+So, what can we do about it? Some options are we could skip human review entirely. Some folks are trying that. Can we automate reviews reliably? Some folks are trying that too. What we're doing going to do today? What I'm going to do for you is I'm going to look at what the industry is really doing right now and try to figure out what you can do today when you leave the room.
 
-<details>
-<summary>Original English Source</summary>
-
-so in everything that we've looked at so far, the human checkpoint that retained its survival is moving around, but it is surviving in predictable places. one is where correctness isn't cheaply checkable. another is where the blast radius is large in security-conscious environments. every time you tell people "oh, we can just get rid of human review," you would get an immediate no wherever someone has to put their name on the results.
-
-what's happening is the human role isn't disappearing; it is moving up the stack, possibly several levels up the stack, from inspecting the code directly to designing and tuning the systems that inspect the code and designing the definition of good. which raises the obvious question: who reviews those systems? if you build a system that does your reviews for you, how do you do the meta-review of your reviewer? and the answer won't surprise you: it is humans.
-
-Anthropic ships an automated security reviewer, and in its README has a huge caveat, which is: this action is not hardened against prompt injection attacks and should only be used to review trusted PRs. so Anthropic's code reviewer can be talked out of its findings by the very thing that it is reviewing. and that is a finding that has been reproduced in a study in March this year: vulnerable code dressed up in an innocent commit message fooled an autonomous reviewer in 88% of attempts. the same attempts sent to a human reviewer passed only 35% of the time.
-
-so you take the human out of the loop, you don't just lose a reviewer; you lose the thing that was hard to fool. automated reviews fall for confidently framed bad code, and confidently framed bad code is exactly the kind of code that agents are very good at producing. they're like, "this is good, and I am ready," and they are wrong sometimes.
-
-and the other problem is that the field doesn't even agree yet on how to rate these reviewers. benchmark scaffolding has been leaking answers; researchers disagree on how to evaluate review quality at all. which leaves one reviewer that you can't automate and you can't skip, which is production. once the pre-merge review is all machines, watching what the code actually does becomes the last reviewer standing. once the code ships, the test result stops being the interesting thing; the trajectory does—what the system actually did step-by-step when it ran against the real world. I'm not going to give a pitch for Arize here—there are enough pitches for Arize at this conference—but if you're shipping automatically reviewed code, then systems in production that review what it actually does in the wild become indispensable.
 </details>
 
-### 范式跃迁：从逐行检视代码到主导审查系统
+### 数据里的审查瓶颈
 
-综合各项工业界与学术界的严谨实证，**代码审查并未消亡，但其抽象层级已经彻底重构**。在 2026 年及以后的软件工程格局中，将高价值的人类脑力消耗在逐行审查 PR 的 Diff 差异上，已经是一种落后的抽象层级错配。人类的核心职责正从底层的“代码检视引擎”跃迁为高维度的“系统领航员”。
+我们先从两个数字开始。最近，三位经济学家追踪了超过 10 万名 GitHub 开发者，并将他们与能准确显示每个人何时开始使用 AI 的遥测数据进行了匹配。开启了自主 agent 的开发者多写了 741% 的代码，但实际交付的软件只增加了 30%。这就是问题的规模所在。他们写代码的速度快了将近八倍，但实际交付的软件只增加了三分之一。
 
-未来最具竞争力的工程团队，绝对不是单纯借助代理生成最多行代码的团队，而是能拿出确凿系统证据、证明其发布软件值得信赖的团队。要跨越当前产出与交付脱节的鸿沟，工程团队应当立即采取行动：
-* **停止微观审阅单个 PR**：承认单人审阅万行生成的生理不可行性，放弃疲劳战术；
-* **投资构建审查基础设施**（Review Harness: 包含多遍推理、工具校验、防注入与对抗过滤的自动化测试框架）；
-* **形式化业务上下文与合格标准**：将原本散落在工程师直觉中的隐性约束、防御边界与合并规范转化为可机读、可评估的评测基准（Evals）；
-* **布控端到端运行轨迹分析**：将信任锚点延展至生产环境轨迹监测与主动可观测系统。
+<details><summary>Original English</summary>
 
-通过在架构顶层把控审查规则与评估基准，团队才能真正驾驭 AI 代理的数倍产能，构建起高吞吐且坚不可摧的现代化交付体系。
+So let's start with two numbers. Recently, three economists tracked more than 100,000 GitHub developers, matched them against telemetry that showed exactly when each one started using AI. The developers who turned on autonomous agents wrote 741% more code, but only 30% more software shipped. That is the scale of the problem right there. They were writing code nearly eight times faster, but their actual ship software only rose by a third.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-so after all that evidence, after all of that review, what the world is doing about automated code review is code review isn't completely dead, but it is changing an enormous amount. it is being rebuilt as an engineered system. humans are moving from being the engine that drives a code review, reading line by line, to its pilots. and given the numbers that we opened with, that is probably the right trade.
+这项研究的作者说得很直白：审查就是瓶颈。问题在于，通往生产环境的路径仍然要经过人类，而人类环节，尤其是代码审查，卡住了下游的一切。生成代码突然变得便宜多了，但要知道是否能信任它依然非常昂贵，尤其是当你有影响范围很大的敏感代码时。我们该如何把第二个数字降下来，从而让交付的软件数量重新跟上我们能编写的代码数量？
 
-every layer of that system—the benchmark, the classifier, the rubric, the test suite, the evals—is itself under-reviewed until somebody decides that that is their job. and the teams that win in the next few years won't be the ones that generate the most code; they'll be the ones who can say with evidence why they trust what they ship.
+<details><summary>Original English</summary>
 
-and I opened by promising you that I would leave you with something practical that you could walk away with, something you can do today. and that is to stop reviewing PRs. it is the wrong level of abstraction for 2026. your human judgment is extremely valuable, but it can be made to scale much further than it is scaling right now.
+And the authors of the study are blunt: that review was the bottleneck. The problem is that the root to production still runs through humans, and the human steps, in particular, code review, choke everything downstream. Producing code is suddenly a whole lot cheaper. Knowing whether to trust it is still very expensive, especially if you have sensitive code with a blast radius. How can we bring that second number down and thus bring the amount of software that we ship back into line with the amount that we can code?
 
-pour your precious time into building a reliable review harness: codify your definitions of good, your company context, your domain knowledge, and then crank up the agents to work with that. you can go much faster than one-third faster if you concentrate your efforts higher up the stack on reviewers, rules, and evals.
+</details>
 
-I hope this look at what the industry is doing today has helped you decide what you should do and what to expect next. thank you so much for your time and attention.
+我们先拉远视角看看。我们要明确，这个问题是真实存在的。生成代码不再是瓶颈了。
+
+<details><summary>Original English</summary>
+
+Let's zoom out first. Let's be clear that the problem is real. Generation is no longer the bottleneck.
+
+</details>
+
+在今年 Anthropic 的 Fable 发布材料中，Stripe 报告称他们在一天内迁移了一个 5000 万行的 Ruby 代码库，而他们原本估计这需要一个团队花上两个多月。现在归属于 Anthropic 的 Bun 报告称，他们在六天内将超过一百万行的 Zig 代码迁移到了 Rust。当然，在座的各位也都在较小规模上感受到了这一点。我们的 agent 正在生成整个应用，而我们只是点下合并按钮，心里因为没读过这些代码 diff 而感到内疚，只能指望它能正常运行。我们不可能一直这样下去。
+
+<details><summary>Original English</summary>
+
+Stripe in Anthropic's launch materials for Fable this year reported migrating a 50 million line Ruby codebase in a single day, which is work that they'd estimated would take over two months for a team. Bun, which is now part of Anthropic, reported that they migrated over a million lines of Zig to Rust in six days, and of course, all of us in this room are feeling this on a smaller scale. Our agents are generating whole apps, and we're just sort of hitting the merge button and feeling guilty about the fact that we haven't read these code diffs, and we're just sort of hoping that it works. We can't possibly keep on going like that.
+
+</details>
+
+于是，显而易见的答案——也是有些人正在尝试的答案——就是审查更多代码。你把原本既写代码又审查代码的人抽出来，告诉他们：“你们就一直审查代码吧，这就是你们现在的工作。”这行不通，一方面是因为这非常枯燥，这些人很快就会精疲力尽；另一方面，数据也表明我们做不到。
+
+<details><summary>Original English</summary>
+
+So the obvious answer, the answer some people are trying, is you just review more. You take people whose job was previously to review code as well as write code, and just say review code all the time. This is your job now, and that doesn't work partly because that's really boring and those people burn out really fast, but also the numbers say that we can't.
+
+</details>
+
+我们手头关于这件事最好的研究是二十年前在 Cisco 完成的。在 10 个月的时间里，他们收集了 2500 次审查，涵盖 320 万行代码。研究表明，如果审查者试图在一次坐下来审查时阅读超过 400 行代码，他们就会停止有效地发现缺陷；而如果他们试图在一小时内审查超过 450 行代码，他们的效率就会彻底断崖式下跌。
+
+<details><summary>Original English</summary>
+
+The best study we have on this was done two decades ago at Cisco. Over 10 months, they took two and a half thousand reviews. They took 3.2 million lines of code, and the study says that reviewers stop finding defects effectively if they try to read more than 400 lines of code in one sitting, and their effectiveness completely falls off a cliff if they try to review more than 450 lines of code in an hour.
+
+</details>
+
+你算一下这笔账，按照这个速度，一个由 agent 生成的 1 万行 pull request，需要三到四个工作日才能得到真正的人类审查。这还只是一个 agent 提交的一个 pull request。对于一个帮你做大量工作的 agent 来说，1 万行代码完全在预期之中，而且一名开发者现在可以同时运行十几个 agent。虽然我往往对这么做的人持怀疑态度，但我们确实不能只靠更努力地审查来解决，我们也都感受到了这一点。那些试图更努力审查的人正在把自己逼到精疲力竭。
+
+<details><summary>Original English</summary>
+
+If you do the math on that, that means that a 10,000 line agent pull request at that pace would take three or four working days to get a real human review. That is one pull request from one agent. 10,000 lines is absolutely, you know, absolutely an expectable number of lines of code for an agent that is doing a lot of work for you, and a developer can now run a dozen agents at once. Although I tend to be suspicious of the people who do, so we can't just review harder, and we're all feeling that too. The people who are trying to review harder are burning themselves out.
+
+</details>
+
+### 跳过人类审查的尝试
+
+那么替代方案是什么呢？有些人决定干脆完全不再阅读代码了。Open Claw 的创始人 Peter Steinberger 说，你不应该再给编码 agent 写 prompt 了，你应该设计用来给 agent 写 prompt 的循环。OpenAI 的创始工程师之一 Andre Karpathy 也提出了同样的观点，即把自己移出循环，因为人在循环中反而拖慢了系统。
+
+<details><summary>Original English</summary>
+
+So what is the alternative? Some people have decided to just stop reading the code entirely. Peter Steinberger, who is the creator of Open Claw, says that you shouldn't be prompting coding agents anymore. You should be designing the loops that prompt your agents. Andre Karpathy, who is one of OpenAI's founding engineers, has made the same argument about taking yourself out of the loop because the human in the loop is holding the system back.
+
+</details>
+
+但这不仅仅是 Twitter 上的大胆言论。今年二月，OpenAI 发表了一篇关于构建一个内部产品的记述，用他们的话说，其中“没有人工编写的代码”。他们从一个完全空的代码库开始，由 agent 编写了一切。五个月后，他们拥有了大约一百万行代码，大约 1500 个已合并的 pull request，而且只用了三名工程师来完成这一切。甚至用来让 agent 审查 agent 的脚手架之类的东西，也是由 agent 编写的。他们说，人类可以审查 pull request，但这不是必须的。我们已经把几乎所有的审查工作都推向了 agent 到 agent 的处理方式。
+
+<details><summary>Original English</summary>
+
+But this goes beyond bold claims on Twitter. In February this year, OpenAI published an account of building an internal product with, in their words, no manually written code. They started with a completely empty repository, and agents wrote everything. Five months later, they had about a million lines of code, about 1500 merged pull requests, pull requests, and they had done used three engineers to do this. Even the scaffolding of the agent to review the agent and stuff like that was also written by agents. What they said was humans may review pull requests, but they are not required to. We've pushed almost all review effort towards being handled agent to agent.
+
+</details>
+
+我觉得 OpenAI 这个实验有意思的地方在于，他们没有告诉我们这个产品是做什么的，也没有开源一个产品说“我们就是这么做的，你们也应该这么做”，这让我觉得这个策略里仍然存在漏洞。但这确实是一种可能性。如果 OpenAI 说你可以做到，也许你确实可以做到。所以 OpenAI 说的只是你可以尝试的一种方式。
+
+<details><summary>Original English</summary>
+
+I think the interesting thing about the OpenAI experiment is that they did not tell us what the product did, and they did not review an open they did not release an open source product saying and this is how we did it and this is how you should do it, which suggests to me that there are still holes in that strategy. But it is one possibility. If OpenAI says that you can do it, maybe you can do it. But one possible so agent OpenAI says that's one thing you can do.
+
+</details>
+
+这里的赌注在于，用循环设计来替代人工检查。你能否构建一个足够好、能替你审查所有代码的循环，完全取决于这个循环能看到什么，但这是一个巨大的前提条件。这个循环到底能看到什么？它是否足够可靠，能胜任代码审查？
+
+<details><summary>Original English</summary>
+
+The bet there is that loop design substitutes for inspection. Whether you can build a loop that is good enough to review all of your code for you depends entirely on what the loop can see, but that is an enormous caveat. What exactly can the loop see, and is it reliable enough to do code reviews?
+
+</details>
+
+多年来，行业衡量质量的代理指标一直是测试是否通过，因为 benchmark 衡量的就是这个。今年三月，一个叫 Meter 的研究团队——你们可能以前听说过他们——直接测试了这个代理指标。他们雇用了四位来自 Swibench 所测试的那些开源项目的活跃维护者，让他们去看那些已经通过了 Swibench 评分器的 PR。也就是说，Swibench 认为这个 pull request 已经足够好，可以合并了，然后他们让开源审查者看完全相同的 PR，判断它到底是不是真的足够好、可以合并。结果，只有大约一半的时间它才真的足够好到可以合并。
+
+<details><summary>Original English</summary>
+
+For years, the industry's proxy for reliable for quality has been whether the tests passed, because that is what the benchmarks measured. In March this year, a research group called Meter, who you've probably heard about before, tested that proxy directly. They hired four active maintainers of open source projects from the same open source projects that Swibench tests against, and they got them to look at PRs that had already passed Swibench's grader. So Swibench said this pull request isn't is good enough to merge, and they got the open source reviewers to look at exactly the same PR and say is it really good enough to merge? And it was only good enough to merge about half of the time.
+
+</details>
+
+而且，失败的原因并不是正确性，因为这些 PR 显然通过了所有测试。问题出在代码质量上，以及那些悄悄破坏了其他代码——也就是测试套件之外的东西——的改动。Meter 提到的一个局限性是，agent 没有机会根据反馈进行迭代。人类贡献者在被告知自己的 PR 不会被合并时，显然可以再试一次，但这个局限性对我们的目的来说其实并不重要，因为那相当于又把人放回了循环里，而我们想看的是到底能不能把人完全移出循环。
+
+<details><summary>Original English</summary>
+
+And the failures weren't about correctness because obviously the PRs were passing all of the tests. They were about code quality and they were about changes that quietly broke other code, things external to the test suite. One caveat that Meter mentions is that the agents got no chance to iterate on feedback. So a human contributor, obviously, being told that their PR isn't going to get merged, get another go at it. They can take another swing, but that caveat doesn't really isn't really relevant to our purposes because that's just putting a human in the loop, and what we're trying to see is whether or not we can take the human out of the loop entirely.
+
+</details>
+
+Devon 的开发商 Cognition 围绕着维护者真正关心的问题——“你会合并这个吗？”——构建了一个 benchmark。他们称之为 Frontier Code，并于六月发布。超过 20 位维护者根据他们自己的代码库构建了 150 个任务，每个任务都凝结了超过 40 小时的专家工作。Frontier Bench 评估行为正确性、回归、安全性、范围、纪律性、测试质量和可维护性。
+
+<details><summary>Original English</summary>
+
+Cognition, the makers of Devon, built a benchmark around the maintainer's actual question, which is would you merge this? They called it Frontier Code, and they launched it in June. More than 20 maintainers built 150 tasks from their own repositories, each one over 40 hours of expert work. Frontier Bench grades behavioral correctness, regression, safety, scope, discipline, test quality, and maintainability.
+
+</details>
+
+这是一个变成可由机器检查的人类审查评分标准。他们发现，Fable 5（在它被撤回又恢复之前）在 Swibench Pro 上的得分是 88%，但在 Frontier Code 最难的那一部分上只拿了 29%。所以，同一个模型，在同一个界面、做同样的工作，如果你问的不是“它能否通过测试”，而是“你是否真的会合并这个结果”，得分就低了 51 个百分点。而且这并不是某个模型那天发挥失常。在同一套测试中，GPT 5.5 的得分不到 6%，所以目前最强的模型离可靠地通过人类审查还差得远。
+
+<details><summary>Original English</summary>
+
+This is a human review rubric made machine checkable, and what they found was that Fable five before it got pulled and then un pulled scores 88% on Swibench Pro, but only 29% on the hardest slice of Frontier Code. So the same model on the same surface with the same job does 51 points less less well if you're asking not does it pass the tests, but whether or not you would actually merge the result. And this isn't one model having a bad day. On the same set of tests, GPT 5.5 scores under 6%, so the strongest models we have are nowhere near passing human review reliably.
+
+</details>
+
+所以必须有人把“可合并”到底意味着什么写下来。显然我们还没有做到这一点。一旦有人做到了，就会发生一些事情。知名 AI 投资人 Sarah Guo 写过相关文章，她说解决这个 benchmark——一个衡量真正可合并性的 benchmark——将是编码模型发展中的一个关键转折点。
+
+<details><summary>Original English</summary>
+
+So somebody has to write down what mergeable actually means. That is, it's clear that we haven't done that yet. The moment they do, something will happen. Sarah Guo, who is a prominent investor in AI, wrote about it and said that solving for that solving for that benchmark a benchmark of genuine mergibility will be a critical turning point in the development of coding models.
+
+</details>
+
+在她讨论这件事的文章中，她清楚地说明了为什么模型在生成代码方面进步得如此之快：因为编译器是一个免费的验证器，测试套件是一个免费的验证器，任何你能廉价验证的东西，你都可以针对它进行训练，直到击败它，而这正是各大模型训练方一直在做的事情。所以，一个衡量可合并性的 benchmark，如果我们能做出来，它不仅是一个衡量标准，它会立刻成为前沿模型的训练信号，这意味着可维护性、范围、纪律性、回归、安全性——一旦有人为这些提出了可靠的测试，大模型就会在它们上面接受训练。谁制定了今天的审查标准，谁就在编写明年模型的默认行为。
+
+<details><summary>Original English</summary>
+
+In the essay where she was talking about this, she made clear why models got so good so fast at generating code, and that is because a compiler is a free verifier, a test suite is a free verifier, and anything that you can verify cheaply you can train against until you beat it, and that is what has been happening at the major model trainers. So a benchmark of mergibility, if we could if we could make one, wouldn't only be a measurement; it would immediately become a training signal for the frontier models, which means maintainability, scope, discipline, regression, safety. The moment somebody comes up with reliable tests for those, the big models will be trained on them, and whoever writes today's review standard is writing next year's default model behavior.
+
+</details>
+
+我们在这方面已经有一些先例了，知道这种事确实发生过：2024 年，OpenAI 训练了一个叫 Critic GPT 的模型，用来捕捉模型编写的代码中的 bug。使用它的人类审查者，表现超过了单独的模型和单独的人类。所以 OpenAI 构建了一个模型来审查模型，以便清理训练数据，这创造了一个现在已经内置到模型中的训练信号。它几乎立刻让模型变得更好了，但可合并性标准目前仍停留在未来。我们现在还没有一个好的评分标准，能涵盖人类在决定某件事是否可合并时所考虑的一切，而我答应过你们，要给你们一些今天就能做的事情。
+
+<details><summary>Original English</summary>
+
+We have some prior art here, knowing we have seen this happen already, which is that in 2024, OpenAI trained a model called Critic GPT to catch bugs in model written code. Human reviewers working on it beat the model alone and the human alone. So OpenAI built a model to review the models in order to clean the training, and it created a training signal that's now built into the models. It made the models better almost instantly, but mergibility standards are still in the future right now. We do not have a good rubric that captures everything that a human decides to consider when they are deciding whether something is mergeable, and I promised you something that you can do today.
+
+</details>
+
+### 自动代码审查的现状
+
+那么，现在到底是谁在运行自动审查呢？其中一家公司是 GitHub。GitHub 的 Copilot 审查器已经完成了 6000 万次审查，目前占整个 GitHub 上所有代码审查的五分之一以上。所以，对 pull request 进行机器审查已经成为全球最大代码托管平台上的主流默认方式。这已经不仅仅是一个实验了，而是一次大规模的生产部署。
+
+<details><summary>Original English</summary>
+
+So who is actually running automated review right now? One company is GitHub. GitHub is Copilot's reviewer has done 60 million reviews and now accounts for more than one in five code reviews on all of GitHub. So machine review of pull requests is the mainstream default on the world's largest code host. That is more than an experiment. That is a large production a large production deployment.
+
+</details>
+
+Cursor 也在进行大量的代码审查。Cursor 已经公布了他们审查器的架构，所以我们知道他们是怎么做的，而且其中的细节告诉你这份工作到底是什么。他们审查器的第一个版本会对每个 diff 运行八次审查，然后打乱审查者的顺序，一遍又一遍地审查代码，因为执行这些审查的顺序会改变审查的结果。他们当时做的是过滤误报，因为一个自动审查器如果总是把好代码标记为坏代码，就会被人忽略。
+
+<details><summary>Original English</summary>
+
+Cursor is also doing an enormous amount of code review. Cursor has published its reviewers architecture, so we know how they're doing this, and the details tell you what the job really is. The first version of their reviewer would run eight review passes over each diff, and then shuffle the order of the reviewers to review the code again and again because the order in which it did those reviews changed the outcome of those reviews. What they were doing was filtering for false positives because a reviewer, an automated reviewer that flags something as bad when it's actually good, is going to get ignored.
+
+</details>
+
+而且不只是 Cursor 在这么做，这方面也有相关研究。北京大学的一个团队独立测试了同样的想法：运行多次审查，保留它们达成一致的部分，结果他们发现这把审查质量提高了多达 44%。这个多轮审查的技巧不断被重新发现，因为误报正是毁掉一个审查器的元凶，而且这招确实管用。
+
+<details><summary>Original English</summary>
+
+And it's not just Cursor who's doing this. There's research about it. A team at Peking University tested the same idea independently. Run several review passes, see keep what they agree on, and they found that it raised review quality by up to 44%. The multi-pass trick keeps getting rediscovered because false positives are the thing that kill a reviewer, and it actually works.
+
+</details>
+
+后来 Cursor 重建了他们的代码审查器，让模型对 diff 进行推理、调用工具，并决定去哪里深挖。在他们的重建过程中，我最喜欢的细节是，他们不得不告诉模型要对代码更加怀疑。模型往往会看着代码说：“嗯，看起来不错，发货吧”，这跟人类在那种情况下的表现一模一样。他们不得不告诉它：“默认不要信任代码。假设它里面有问题。”这句话里其实蕴含着一场关于什么是好审查的完整演讲：审查的核心就是默认保持怀疑。
+
+<details><summary>Original English</summary>
+
+So then Cursor rebuilt their code reviewer so that the model reasons over the diff, calls tools, and decides where to dig. And my favorite detail from their rebuild was that they had to tell the model to be more suspicious of the code. The model tended to look at the code and say, "Well, that looks good to me, so ship it," which is exactly what a human would do in that situation. They had to tell it, "Don't trust the code by default. Assume there is something wrong with it." And somewhere in that sentence is a whole is a whole talk about what a good review actually is. It is about being suspicious by default.
+
+</details>
+
+接下来正在发生的事情是，审查开始与修复融合。Cursor 的审查器现在会根据自己的发现生成一个修复 agent，所以它不只是标记 bug，它还会写一个补丁，然后把 diff 交给你批准。你批准那个 diff 显然又是另一个人类在循环中的环节，而我们本来是不想让人类在循环里的。Cursor 接下来想做的，是让审查器自己运行代码，来证明它报告的 bug 是真实的。审查和重写之间的界线确实变得越来越模糊了。
+
+<details><summary>Original English</summary>
+
+The next thing that's happening is that review is starting to fuse with repair. Cursor's reviewer now spawns a fix agent from its own findings, so it doesn't just flag the bug; it writes a patch and it hands you back a diff to approve. You approving that diff is obviously another code is another human in the loop where we don't want humans in the loop. The next thing Cursor wants to do is the reviewer running the code to prove its own bug report is real. The line between reviewing and rewriting is getting very thin indeed.
+
+</details>
+
+而且绝不仅仅是 GitHub 和 Cursor 这两家厂商在参与这场游戏。这个领域现在非常拥挤，有大批公司都在做这件事。Code Rabbit 是最大的专用审查工具，目前已经审查了超过 1300 万个 pull request。Greptile 会为你的整个代码库构建一张图，这样审查器就能看到一个改动会影响到多远的代码。
+
+<details><summary>Original English</summary>
+
+And GitHub and Cursor are by no means the only vendors getting into this game. It is getting very crowded in there. There's a ton of companies in the field. Code Rabbit is the largest dedicated reviewer has now reviewed over 13 million pull requests. Greptile builds a graph of your whole repository so that the reviewer can see how a change lands in distant code.
+
+</details>
+
+Graphite 根据开发者接受或拒绝它自己提出的哪些建议来构建评估集。但要注意的是，他们每一家都在做的一件事，就是他们都用同一个指标来定义成功，那就是“人类是否接受我的答案”。Cursor 把它叫做采纳率，并且已经把它从 52% 提升到了 70% 以上。这些审查器每天都在大规模的人类“接受/拒绝”判断上接受训练。他们正在训练自己的 harness，以便在由人类接受度所定义的“好”上做得越来越好。这是未来模型将会做什么的一次预演，只不过这些公司已经把它上线了。
+
+<details><summary>Original English</summary>
+
+Graphite builds its evaluation set from which of its own suggestions developers accept or reject, but the thing to notice about what every one of them is doing is that all of them are using the same metric as their definition of success, which is is a human accepting my answer. Cursor calls it the resolution rate, and it has driven it from 52% to over 70%. The reviewers are trained on human accept reject judgment every day at scale. They are training their harnesses to get better at the definition of good as defined by human acceptance. That is a preview of what the models are going to do, except these companies have already shipped it.
+
+</details>
+
+### 人类真的能退出循环吗
+
+所以现状是：你可以自动生成代码，可以自动审查代码，但人类仍然需要审查这些审查结果。你能完全跳过那一部分吗？你能把人类完全移出循环吗？据我所知，到目前为止有两个著名的项目尝试过这样做。
+
+<details><summary>Original English</summary>
+
+So the status quo is you can generate code automatically, you can review the code automatically, but humans still need to review the reviews. Can you skip that part entirely? Can you get the human entirely out of the loop? There are two prominent projects that have that have tried so far that I've heard of.
+
+</details>
+
+今年二月，Anthropic 的 Nicholas Carlini 让 16 个 agent 用 Rust 从头构建了一个 C 编译器。在大约 2000 个会话中，它成功编译了 Linux 内核，全程没有人类在循环中。但如果你仔细读那个实验，确实没有人类在循环中，没有人类在代码编写时批准代码，但绝对有人类在循环之上。审查代码的系统、检查代码是否按预期运行的系统，所有这些都是人类编写的。测试 harness、反馈系统，所有这些东西都是自动化测试，而那些测试需要人类来编写。Carlini 自己在写文章时也警告说，人们很容易看着测试通过就以为工作完成了，但事实很少如此。
+
+<details><summary>Original English</summary>
+
+In February this year, Anthropic's Nicholas Carlini had 16 agents build a C compiler from scratch in Rust. It was able to compile the Linux kernel across about 2,000 sessions with no human in the loop. But if you read that experiment closely, it's true that there was no human in the loop, no human approving the code as it was written, but there was absolutely a human on the loop. The system that reviewed the code, the system that checked whether the code was doing what it was supposed to do, all of that was written by a human. The test harness, the feedback systems, all of that stuff, it was automated testing with tests that took a human to write them. Carlini's own warning when he wrote about it was that it is easy to watch the tests pass and assume that the job is done, and that it rarely is.
+
+</details>
+
+另一个被广泛宣传的实验——我之前顺带提过——是 Bun 将它的整个运行时从 Zig 移植到了 Rust。那是 agent 在六天内完成的大约一百万行代码。显然，没有人类读过那个 diff。那个实验的关卡是现有的测试套件。99.8% 的测试套件都通过了，所以测试确实发挥了实际作用。这个实验里有个有趣的事实：当 agent 决定它们已经处理完了所有 Zig 代码，并在一个巨大的 PR 里删除了所有 Zig 代码时，那个 PR 被另一个机器人标记为“这是 AI 垃圾，你不可能把所有代码都删掉”，我觉得这是一个挺有趣的插曲。
+
+<details><summary>Original English</summary>
+
+Another very widely publicized experiment, which I which I already mentioned briefly in passing, was when Bun ported its entire runtime from Zig to Rust. That was about a million lines of code by agents in six days. Obviously, no human read that diff. The gate for that experiment was the existing test suite. 99.8% of the test suite passed, so the test did real work. A fun fact about that experiment is that the PR where they where the agents decided that they they were done with all of the Zig code and they deleted all of the Zig code in one giant PR was flagged by another robot as this is AI slop. You can't possibly delete all of your code, which I thought was a fun aside.
+
+</details>
+
+但 Bun 的那个实验有一些很大的隐患。有人仔细看了移植后的代码，里面有 13044 个 unsafe 块。在同等规模的人类编写的 Rust 代码库中，你大概只会看到 74 个，所以多出了三个数量级的不安全内存块。unsafe 块是指作者通过断言而不是证明来表明内存得到了正确处理的地方。所以，测试套件可以证明公共接口处的行为，但它无法证明测试套件从未被设计去检查的那 13000 个断言。所以他们确实把人类移出了循环，但结果是，现在根本不知道他们的 Rust 代码表面之下潜藏着什么。
+
+<details><summary>Original English</summary>
+
+But there are some big caveats on that Bun experiment. Somebody looked carefully at the ported code, and it has 13,044 unsafe blocks. In a comparable human written Rust code base of that size, you would see about 74, so three orders of magnitude more unsafe memory unsafe blocks. An unsafe block is a place where the author asserts rather than proves that memory is being handled correctly. So the test suite can certify behavior at the public interface; it cannot certify 13,000 assertions that the test suite was never designed to look for. So they took humans out of the loop for sure, but there is now no no knowing what is lurking under the surface of their Rust as a result.
+
+</details>
+
+我们再回到 OpenAI，他们在这方面走得最远，因为他们展示了跳过人类审查的代价。他们并没有删除审查，他们只是转移了审查。Codex 会审查自己的改动，然后调用更多 agent 来循环审查这些审查，直到每个审查 agent 都满意为止。OpenAI 让 Codex 在每次改动时都是可启动的，这样 Codex 就能真正运行一个 Codex 的副本，查看它、查看 UI，看看 bug 是否被修复了，而且他们把整个日志栈都暴露给了 agent。
+
+<details><summary>Original English</summary>
+
+So let's go back to OpenAI, who have pushed this the first list because they show what skipping human review costs. They didn't delete review; they moved it. Codex reviews its own changes, then calls in more agents to review those reviews in a loop until every agent reviewer is satisfied. OpenAI made Codex bootable at every single change so that Codex can actually run a copy of Codex, look at it, look at the UI, see if the bug is being fixed, and they expose the whole logging stack to the agent.
+
+</details>
+
+他们文章里的一句话正好印证了 Cisco 那项研究的结论：当事情失败时，解决办法几乎从来都不是“更努力地尝试”。这有时根本不管用。还有一个你们从自己平时工作中就能认出来的细节：在这个项目的一段时间里，他们不得不在每周五由人类手动清理 AI 垃圾。最终这无法规模化，于是他们训练了 agent 去寻找并清除 AI 垃圾。这个实验的教训是，审查并没有消失。它被重建成了一个系统，而这个系统是由人类构建的。
+
+<details><summary>Original English</summary>
+
+And a line from their writeup says exactly what the Cisco study said, which is that when something failed, the fix was almost never to try harder. It didn't work sometimes, and one detail that you'll recognize from your own week is that for a while on this project, they had to spend every Friday cleaning up AI slop by hand as humans. So that eventually didn't scale, and so they trained agents to look for AI slop and get rid of the AI slop. Review didn't disappear. Is the lesson of this of of this experiment? It got rebuilt as a system, and that system is built by humans.
+
+</details>
+
+那么，你能完全跳过人类吗？有一个真正尝试过、后来又改变主意的人，他叫 Dexter Forthy。他花了六个月时间告诉大家不要去审查代码。他去年在 AIE 上做过那次著名的演讲，告诉大家“直接发布吧，让 agent 自己搞定”。而在今年三月，他在台上收回了那些话。
+
+<details><summary>Original English</summary>
+
+So can you skip the human entirely? Someone who tried it for real and then changed his mind is Dexter Forthy. He spent six months telling people not to review the code. He famously did that at AIE last year. He told people just ship, let the agent do its thing, and in March this year on stage, he took that back.
+
+</details>
+
+他说：“我错了。求求你们，一定要读代码。我们试了大概六个月不读代码，结果并不好。我们不得不拆掉并重写那个系统的大部分。”
+
+<details><summary>Original English</summary>
+
+He said, "I was wrong. Please, please read the code. We tried not reading the code for like six months. It did not end well. We had to rip out and replace large parts of that system.
+
+</details>
+
+这不是 benchmark，这是一个真正运行了这个实验的人，在真实的系统上用真实的代码尝试过，然后公开撤回了自己的言论。OpenAI 还在继续运行，而他承受了结果并公开扭转了态度。
+
+<details><summary>Original English</summary>
+
+That is not a benchmark. That is somebody who ran this experiment for real, tried it with real code on a real system, and retracted his remarks. OpenAI is running lived with the results and reversed in public.
+
+</details>
+
+Sarah Guo 在我之前提到的同一篇文章里也谈到了为什么会这样。通过测试从来不会告诉你这个改动是不是正确的改动。它从来不会告诉你这个模块之所以存在，是因为有三个外部用户在用它。它从来不会告诉你有一个没人愿意承认是自己写的定时任务依赖于这个模块的存在。测试套件之外存在着测试无法发现的上下文。
+
+<details><summary>Original English</summary>
+
+So Sarah Guo in the same writeup that I mentioned earlier talked about why that happens. Passing the test never told you that the change was the right change. It never told you that this module exists because there are three external users of this module. It never told you that there's this cron job that nobody will admit to writing that relies on that module existing. There is context outside of the test suite that the tests don't can't find.
+
+</details>
+
+所以在我们迄今为止看到的一切中，人类检查点依然在生存。它在四处移动，但它一直在可预测的地方保留了下来。一个是正确性无法低成本检查的地方，另一个是影响范围很大的地方。在对安全敏感的环境里，每次你告诉别人“哦，我们可以直接去掉人类审查”，你都会立刻得到一个“不行”。任何需要有人为结果署名的场合都是如此。
+
+<details><summary>Original English</summary>
+
+So in everything that we've looked at so far, the human checkpoint. Is continuing to survive. It is moving around, but it is surviving in predictable places. One is where correctness isn't cheaply checkable. Another is where the blast radius is large. In security-conscious environments, every time you tell people, "Oh, we can just get rid of human review," you get an immediate no. Wherever someone has to put their name on the results.
+
+</details>
+
+但正在发生的事情是，人类的角色并没有消失。它正在沿着技术栈向上移动，甚至可能向上移动了好几层——从直接检查代码，转向设计和调优用来检查代码的系统，以及定义什么是“好”。
+
+<details><summary>Original English</summary>
+
+But what's happening is the human role isn't disappearing. It is moving up the stack, possibly several levels up the stack, from inspecting the code directly to designing and tuning the systems that inspect the code and designing the definition of good.
+
+</details>
+
+### 谁来审查审查系统
+
+这就引出了一个显而易见的问题：谁来审查这些系统？如果你构建了一个替你做审查的系统，你要如何对你的审查器进行元审查？答案不会让你感到意外：是人类。
+
+<details><summary>Original English</summary>
+
+Which raises the obvious question: Who reviews those systems? If you've built a system that does your reviews for you, how do you do the meta-review of your reviewer? And the answer won't surprise you: It is humans.
+
+</details>
+
+Anthropic 发布了一个自动安全审查器，在它的 README 里有一个巨大的警告：这个操作没有针对 prompt 注入攻击进行加固，应该只用来审查受信任的 PR。也就是说，Anthropic 的代码审查器可以被它正在审查的东西本身说服，从而放弃自己的发现，而且这是一个已经被复现的结果。
+
+<details><summary>Original English</summary>
+
+Anthropic ships an automated security reviewer, and in its README it has a huge caveat, which is this action is not hardened against prompt injection attacks and should only be used to review trusted PRs. So Anthropic's code reviewer can be talked out of its findings by the very thing that it is reviewing, and that is a finding that has been reproduced.
+
+</details>
+
+今年三月的一项研究进一步证实，伪装在无害 commit 信息里的有漏洞代码，在 88% 的尝试中骗过了一个自主审查 agent。而同样的尝试发给人类审查者时，只有 35% 的时间能蒙混过关。所以当你把人类移出循环时，你失去的不仅仅是一个审查者，你失去的是那个很难被愚弄的东西。自动审查容易相信那些包装得很自信的糟糕代码，而包装得很自信的糟糕代码，恰恰是 agent 非常擅长生成的。它们总是说“这个很好，我准备好了”，但它们有时是错的。
+
+<details><summary>Original English</summary>
+
+A study in March this year reinforced that vulnerable code dressed up in an innocent commit message fooled an autonomous review agent in 88% of attempts. The same attempts sent to a human reviewer passed only 35% of the time. So you you take the human out of the loop, you don't just lose a reviewer, you lose the thing that was hard to fool. So automated reviews fall for confidently framed bad code, and confidently framed bad code is exactly the kind of code that agents are very good at producing. They're very like, "This is good, and I am ready," and they are wrong sometimes.
+
+</details>
+
+另一个问题是，这个领域甚至还没有就如何评估这些评估器达成一致。benchmark 脚手架曾被抓到泄露答案。研究人员在如何评估质量上存在分歧。这留下了一个你无法自动化、也无法跳过的审查者，那就是生产环境。
+
+<details><summary>Original English</summary>
+
+And the other problem is the field doesn't even agree yet on how to grade these graders. Benchmark scaffolds have been caught leaking answers. Researchers disagree on how to review quality at all, which leaves one reviewer that you can't automate and you can't skip, which is production.
+
+</details>
+
+一旦合并前的审查全交给了机器，观察代码的实际运行情况就成了最后一道防线。代码一旦上线，测试结果就不再是有趣的东西了，有趣的是轨迹——也就是系统在真实世界中运行时，一步一步到底做了什么。我不会在这里推销 Arise，这次大会上对 Arise 的推销已经够多了，但如果你正在上线经过自动审查的代码，那么在生产环境中审查它实际运行情况的系统就变得不可或缺。
+
+<details><summary>Original English</summary>
+
+Once the pre-merge review is all machines, watching what the code actually does becomes the last reviewer standing. Once the code ships, the test result stops being the interesting thing. The trajectory does what the system actually did step by step when it ran against the real world. I'm not going to give a pitch for Arise here. There are enough pitches for Arise at this conference, but if you're shipping automatically reviewed code, then systems in production that review what it actually does in the wild become indispensable.
+
+</details>
+
+所以在看了所有这些证据、看了全世界在自动代码审查方面所做的一切之后，我的结论是：代码审查并没有完全死去，但它正在发生巨大的变化。它正在被重建成一个工程化的系统。人类正在从驱动代码审查的引擎（一行一行地读代码），转变为它的飞行员。考虑到我们开头提到的那些数字，这可能是正确的取舍。
+
+<details><summary>Original English</summary>
+
+So after all that evidence, after all of that review of what the world is doing about automated code reviews, where I land is that code review isn't completely dead, but it is changing an enormous amount. It is being rebuilt as an engineered system. Humans are moving from being the engine that drives a code review, reading code line by line, to its pilots. And given the numbers that we opened with, that is probably the right trade.
+
+</details>
+
+那个系统的每一层——benchmark、分类器、评分标准、测试套件、eval——在有人决定把审查它当成自己的工作之前，本身都是未经审查的。在接下来的几年里，最终胜出的团队不会是生成代码最多的团队，而是那些能够拿出证据来说明自己为什么信任所交付代码的团队。
+
+<details><summary>Original English</summary>
+
+Every layer of that system, the benchmark, the classifier, the rubric, the test suite, the evals is itself unreviewed until somebody decides that that is their job. And the teams that win the next few years won't be the ones that generate the most code. They'll be the ones who can say with evidence why they trust what they shipped.
+
+</details>
+
+我在开头答应过你们，会给你们一些实用的、今天就能带走并付诸行动的建议，那就是：停止审查 PR。对于 2026 年来说，这是错误的抽象层级。你们的人类判断力极其宝贵，但它可以扩展到比现在大得多的规模。把你们宝贵的时间投入到构建一个可靠的审查 harness 上。把你们对“好”的定义、你们的公司上下文、你们的领域知识编码下来，然后把 agent 调大马力，让它们基于这些来工作。如果你们把精力集中在更高层的审查器、规则和 eval 上，你们的速度可以比现在快三分之一还要快得多。
+
+<details><summary>Original English</summary>
+
+And I opened by promising you that I would give you something practical that you could walk away with, something that you can do today, and that is to stop reviewing PRs. It is the wrong level of abstraction for 2026. Your human judgment is extremely valuable, but it can be made to scale much further than it is scaling right now. Pour your precious time into building a reliable review harness. Codify your definitions of good, your company context, your domain knowledge, and then crank up the agents to work with that. You can go much faster than one third faster if you concentrate your efforts higher up the stack of reviewers, rules, and evals.
+
+</details>
+
+我希望今天对行业现状的这一番梳理，能帮助你们决定自己该做什么以及接下来该期待什么。非常感谢大家的时间和聆听。
+
+<details><summary>Original English</summary>
+
+I hope this look at what the industry is doing today has helped you what to helped you decide what you should do and what to expect next. And thank you so much for your time and attention.
+
 </details>
