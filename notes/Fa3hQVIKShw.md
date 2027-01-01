@@ -6,3085 +6,386 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=Fa3hQVIKShw
 speaker: AI Engineer
 tags:
-  - data-engineering
-  - entity-resolution
   - data-pipeline
-  - model-evaluation
-title: 即时本体：廉价智能时代的动态数据重构
-summary: 在算力与存储成本剧降、AI智能极度廉价的背景下，传统预设的通用静态数据架构正走向失效。Hrishi Olickel提出'即时本体'（Just-in-Time Ontologies）架构范式：解构单一庞大Schema，按需动态生成数据管道，并通过设计者、执行者与优化者三层分工及严格的对抗验证机制，彻底将现代数据工程的核心瓶颈从转换转移至判断与核验。
+  - model-optimization
+  - data-infrastructure
+  - ai-agents
+  - ontology
+title: 即时本体与帕累托冲浪：利用决策模型优化数据管道
+summary: 文章指出单一本体论失败，提出“即时本体”概念，主张在决策明确时融合上下文。通过区分模型在管道中的设计、执行与优化角色，利用“帕累托冲浪”策略在成本、速度与准确率间调优。以俄亥俄州竞选财务数据解析为例，展示如何通过模型先验交集与自优化系统大幅降低转换成本并提升可靠性。
 insight: ''
 draft: true
 series: ''
-category: data-engineering
+category: ai-application
 area: tech-engineering
 project: []
 people:
-  - Hrishi Olickel
+  - Hannes
+  - Jeff
+  - Southbridge
 companies_orgs:
-  - Southbridge AI
+  - Southbridge
+  - Opsbridge
+  - Astra
+products_models:
   - DuckDB
-products_models: []
+  - HankWave
+  - Jeff
+  - Luna
+  - Opus
+  - Claude Code
+  - Py
+  - 3.5 Turbo
+  - Agent 4A
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 范式转移：帕累托前沿的位移与静态架构危机
+我非常喜欢 DuckDB 的 Hannes 写的这篇文章。他在文中发问：我们是不是浪费了十年时间去追逐那些假设算力和存储又慢又贵的分布式架构？每个时代的能力决定了架构和工具，而工具总是滞后。我们先是让算力变得比存储便宜，然后普及给了所有人，接着又让它变得更快。每一次，架构都会经历巨大的变革。
 
-现代数据基础设施的发展始终受到底层资源约束的支配。回顾过去数十年的系统演进，正如 **DuckDB** 创始人 **Hannes Mühleisen** 所指出的那样，整个现代数据栈的设计哲学建立在昂贵的计算与相对便宜的存储假设之上：系统倾向于将海量原始数据倾倒进数据湖或数据仓库，随后投入大量昂贵算力进行大规模批处理。然而，随着边缘硬件性能爆发以及 **廉价智能**（Cheap Intelligence: 模型推理成本呈现指数级下降）的普及，计算与转换的边际成本正在归零。这种剧变打破了传统的平衡，彻底重塑了数据工程的 **帕累托前沿**（Pareto Frontier: 资源配置达到最优、各项指标无法在不损害其他指标前提下改进的状态）。过去需要数月人工建模与昂贵维护的静态 Schema，在极度廉价的即时生成能力面前显露出深层结构性缺陷，促使整个行业重新思考数据架构的根本假设。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-Даара 
-исгәаԥхоит.
-
-
-Астатиа 
-еиԥш
-
-
-Ганнес 
-из 
-DuckDB, 
-уаҟа 
-иара
-
-
-дҵаауеит
-
-
-Ҳаицәыӡит
-
-
-жәашықәсала,
-
-
-Ашьҭашәарыцара
-
-
- Ашара
-
-
-архитектурақәа
-
-
-шьаҭас 
-ирыман
-
-
-Агәаанагарақәа, 
-еиԥш
-
-
-аҳасабрақәеи
-
-
-адыррақәа 
-рыҵәахырҭа 
-— 
-ари
-
-
-ихәыҷуп, 
-насгьы 
-зыхә 
-цәгьоуп.
-
-
-Аха, 
-алшарақәа
-
-
-Аамҭацыԥхьаӡа
-
-
- ашьақәыргылара
-
-
-архитектура
-
-
-амыругақәа, 
-насгьы
-
-
-Амыругақәа 
-еснагь
-
-
-ашьҭахьҟа 
-иаанхоит. 
-Актәи
-
-
-Иҟаҳҵеит
-
-
-еиҳа 
-хәыҷны 
-аҳасабрақәа
-
-
-аҵәахырҭазы, 
-нас
-
-
-зегьы 
-ирҭеит, 
-нас
-
-
-ирццакуеит. 
-Насгьы 
-еснагь
-
-
-Архитектура 
-иахысуеит
-
-
-ари 
-аиҭакра 
-дуқәа.
-
-
-Ҳамодернтә 
-зегьы
-
-
-Адыррақәа 
-ринфраструктура
-
-
-аидеиа 
-иақәыргылоуп,
-
-
-уи 
-аиҭакра 
-ауп
-
-
-ҳаҭыр 
-зқәу. 
-Изакәызеи, 
-ишԥаҟоу?
-
-
-ииашам? 
-Сгәанала, 
-ҳара
-
-
-Аҵыхәтәантәи 
-даиааит
-
-
-Аԥынгыла
-
-
-аиҭакрақәа—
-
-
-Азеиԥш 
-ԥшыхәра
-
-
-мамзаргьы 
-алшара
-
-
-ақәыӡбарақәа, 
-насгьы 
-иҟаиҵеит
-
-
-Аҭахрала 
-иҟоуп
-
-
-Аҳәаа 
-зегьы 
-иаваршәны
-
-
-Парето. 
-Ари 
-иқәнаргылоит
-
-
-Аԥсахрақәа 
-рышәхымс 
-ҳақәгылоуп
-
-
-апарадигмақәа. 
-Убри 
-аҟнытә, 
-абри 
-аҟны
-
-
-Аҳасабырба 
-ҟаҳҵоит
-
-
-Ҳазхәыцып 
-избан
-
-
-Еидҵоу 
-аонтологиақәа
-
-
-Еснагь 
-агәаҟра
-
-
-ақәымҿиарақәа, 
-х-рольк
-
-
-аконвеиорқәа 
-рҿы 
-амоделқәа,
-
-
-Априорқәа 
-реихдара
-
-
-азы 
-адыррақәа 
-рмодельқәа
-
-
-Еиӷьу 
-алҵшәақәа
-
-
-и 
-"Парето 
-амаҵ 
-аура". 
-Ас 
-еиԥш
-
-
-ҳаамҭазтәи 
-амодельқәа
-
-
-рҽеиқәыршәара 
-алшоит
-
-
-Аусуратә 
-еидара
-
-
-ахә 
-ала,
-
-
-аццакыра
-
-
-аиашара 
-уи 
-аамҭазы.
-
-
-Абар 
-иаарласны 
-аҿырԥштәы.
-
-
-Џьефф 
-даналага,
-
-
-Ҳара 
-аус 
-ҳухьеит
-
-
-Аӡбаратә 
-ҭҳәаа
-
-
-ахаҭарақәа
-
-
-Аҭаҩрақәа 
-аус 
-рыдулан
-
-
-Афинансиркра 
-иазкны
-
-
-алхратә 
-кампаниақәа
-
-
-Оҳио, 
-иаӡбо
-
-
-Аӡәы 
-итәуп
-
-
-Ауаҩы, 
-акомпаниа 
-мамзаргьы
-
-
-акомитет.
-
-
- Аԥааимбаражәа
-
-
-Ахә 
-ыҟан
-
-
-000 
-доллар 
-раҟара.
-
-
-Ҳара 
-ҳсистемақәа 
-ари 
-рыдыркылеит
-
-
-амодел 
-ҿыц,
-
-
-Иалкаауп 
-иахьыҟоу
-
-
-иақәшо,
-
-
-Апротест 
-ҟарҵеит
-
-
-жәаҩык 
-азнеишьақәеи
-
-
-интегрирован. 
-Алсра
-
-
-Уи 
-ашьҭахь 
-10 
-мшы
-
-
-Раԥхьатәи 
-ҳаиԥхьара
-
-
-Афинал 
-аман
-
-
- зыгәра угаша
-
-
-Аинформациа 
-азы
-
-
-ҭагылазаашьацыԥхьаӡа
-
-
-Оҳио 
-ақалақь 
-аҿы 
-адонор
-
-
-800 
-еиҵаны 
-ахә
-
-
-долларқәа. 
-Ари 
-амчра 
-ауп 
-"
-
-
-Парето 
-амаҵ 
-аура" 
-иара 
-убас
-
-
-аиҭакрақәа 
-"иашаҵәҟьаны"
-
-
-ианаамҭоу." 
-Убри 
-аҟнытә,
-
-
-Ҳалагап.
-
-
-Аонтологиақәа
-
-
-Акорпоративтә 
-версиа
-
-
-аинтеллигенциа 
-акартақәа. 
-Абри 
-ауп
-
-
-Ашьацҳәа 
-иҭызго
-
-
-Ҳара 
-зегьы, 
-налаҵаны
-
-
-сара. 
-Сара 
-зыӡбахә 
-сымаз
-
-
-Универсалк
-
-
-Асхема 
-аныҟоу
-
-
-ашьаҭаркит 
-Аҩадатәи 
-аҳаҭгәын 
-2
-
-
-шықәса 
-раԥхьа. 
-Еицырдыруа
-
-
-ахәыцра 
-— 
-насгьы 
-уи 
-акәӡам
-
-
-Ииашам, 
-ус 
-баша
-
-
-Ахәыҷы 
-заҵәык
-
-
-асахьа 
-ахәҭак 
-—
-
-
-Уи 
-аума
-
-
-амиграциеи
-
-
- Аонтологиақәа
-
-
-Акаҳара
-
-
- аҟамзаара
-
-
-аконтекст
-
-
-мамзаргьы 
-аинформациа,
-
-
-аха 
-иара
-
-
-ахаҭа 
-аонтологиа
-
-
-ауп 
-апроблема.
-
-
-Ауаа 
-рыбжьара
-
-
-аӡәгьы 
-дзықәшаҳаҭым
-
-
-азеиԥш 
-онтологиа
-
-
-Ахархәара
-
-
-Аусутә 
-цәаҳәақәа
-
-
-ирымоуп 
-еиуеиԥшым
-
-
-ахықәкқәа.
-
-
-Абиллинг 
-азы
-
-
-"ахархәаҩ" 
-— 
-ари
-
-
-зыхә 
-зымшо
-
-
-карточкәоуп.
-
-
-Анапхгаразы 
-— 
-ари
-
-
-зыхә 
-дуоу
-
-
-аккаунт 
-ауп.
-
-
-Убри 
-аҟнытә, 
-азеиԥш
-
-
-модель 
-аԥҵара
-
-
-еснагь 
-аҵыхәтәантәи
-
-
-аҭагылазаашьа 
-ауп,
-
-
-избанзар
-
-
-уи 
-акгьы
-
-
-ахьаилкаауам.
-
-
-Уи 
-аҭыԥан,
-
-
-ҳаара 
-ҳаҭахуп
-
-
-"ианаамҭоу 
-аонтологиақәа".
-
-
-Ари 
-аидеиа
-
-
-ауп:
-
-
-уара 
-иуԥҵоит
-
-
-аонтологиа
-
-
-аӡбара 
-анаҭаху 
-аамҭазы,
-
-
-насгьы
-
-
-уи 
-аконтекст
-
-
-еиқәырханы
-
-
-уаанрыжьуеит.
-
-
-Убри 
-аҟнытә, 
-амодель
-
-
-аконвеиорқәа
-
-
-аԥсахра 
-уҳәар
-
-
-алшоит.
-
-
-Аԥхьа,
-
-
-ҳахәаԥшып
-
-
-амодельқәа 
-рольқәа.
-
-
-Ҳара 
-иҳамоуп
-
-
-х-рольк:
-
-
-Адизаинер,
-
-
-Аусзуҩы,
-
-
-насгьы
-
-
-Аоптимизатор.
-
-
-Адизаинер 
-— 
-ари
-
-
-амодель 
-ду 
-ауп,
-
-
-еиԥш 
-GPT-4
-
-
-мамзаргьы 
-Клод 
-Опус.
-
-
-Уи 
-иаԥнаҵоит
-
-
-аконвеиор
-
-
-насгьы 
-астратегиа.
-
-
-Аусзуҩы 
-—
-
-
-еиҳа 
-ихәыҷу
-
-
-амодельқәа 
-роуп,
-
-
-урҭ 
-инарыгӡоит
-
-
-аусура 
-конкреттәи.
-
-
-Аоптимизатор 
-—
-
-
-асистема 
-еиӷьнартәуеит
-
-
-итеративла.
-
-
-Абарҭ 
-х-рольк
-
-
-еицырхырхар,
-
-
-ҳаара 
-ҳалшоит
-
-
-еиҳа 
-еффективны
-
-
-аусура.
-
-
-Ари 
-акәымкәа,
-
-
-ҳаара 
-еснагь
-
-
-ҳхаҳҭаршҭуеит
-
-
-априорқәа 
-рхыԥхьаӡара.
-
-
-Амодель 
-дуқәа
-
-
-еснагь 
-ирымоуп
-
-
-агәаанагарақәа
-
-
-адыррақәа 
-рыӡбахәала.
-
-
-Ари 
-априор
-
-
-иаанагар 
-алшоит
-
-
-агхақәа.
-
-
-Убри 
-аҟнытә,
-
-
-атестқәа
-
-
-насгьы 
-авалидациа
-
-
-еснагь 
-иаҭахуп.
-
-
-Аоҳио 
-аҿырԥштәы
-
-
-иҳанарбеит
-
-
-атестқәа
-
-
-шаҟа 
-хадароу.
-
-
-Ҳара 
-ҳусура
-
-
-иахылҿиааит
-
-
-99% 
-еиҳаны
-
-
-аиашара.
-
-
-Аха 
-атестқәа
-
-
-рхә 
-еиҳа 
-цәгьан
-
-
-агенерациа 
-аасҭа.
-
-
-Ари 
-ауп
-
-
-хадара
+So I really love this article from Hannes at DuckDB, where he asks if we lost a decade chasing distributed architectures that presumed compute and storage were slow and expensive. Capability in every era, though, defines architecture and tooling, and the tooling lags behind consistently. We first made compute cheaper than storage, and then we gave it to everybody, and then we made it faster. And every single time, architectures undergo this massive change.
 
 </details>
 
----
+我们今天所有的数据基础设施都建立在“转换很昂贵”这个观念之上。如果这不再是真的了呢？我相信我们已经解决了转换的最后一个瓶颈：通用智能或判断力，而且我们已经让它沿着整个帕累托前沿随取随用，这让我们正处于范式转移的边缘。所以在这次演讲中，我们会讲到：为什么单一本体总会失败、模型在管道中扮演的三种角色、如何通过模型先验交集获得更好的结果，以及帕累托冲浪——今天的模型如何同时针对成本、速度和准确率来调优工作负载。
 
-### 统一本体神话破灭：为何企业全局 Schema 必然瓦解
+<details><summary>Original English</summary>
 
-在传统企业级架构中，构建贯穿全局的 **统一本体**（Unified Ontology: 试图用一套标准化名词与字段映射全部现实业务的顶层概念模型）一直被视作数据治理的圣杯。企业耗费数年进行主数据管理（MDM）与全局表结构建模，但这些努力在实际应用中几乎无一例外地走向停滞与腐化。这一失败的核心诱因并非技术选型不当，而是业务认知的本质多元性：
-* **语境冲突与主观定义**：对财务结算部门而言，“客户”严格意味着拥有已绑定付款凭证、承担债务结算责任的实体账户；但对销售增长与客户成功团队而言，“客户”则涵盖了任何具有活跃使用轨迹、甚至仅产生交互线索的高净值受众。
-* **抽象泄漏与信息折损**：一旦强制将多维、动态的业务场景塞入唯一的标准关系模型中，所有业务细节都会被粗暴抹平，最终得到的只是一个“对所有人都无用”的妥协产物。
-* **模式僵化带来的维护灾难**：每当业务微调，全局 Schema 的迁移与版本对齐往往耗时数月，严重阻碍技术演进。
-
-面对这一困境，破局的关键在于转向 **即时本体**（Just-in-Time Ontologies: 仅在具体业务决策被触发时动态生成的局部数据映射架构），彻底解耦数据存储与业务消费的生命周期。
-
-<details>
-<summary>Original English Source</summary>
-
-амоуп | last line: нас 
-амоуп. 
-Ауаа 
-рыгәра 
-гоит
-
-
-адыррақәа 
-рҿы.
-
-
-Аха 
-ҳаара 
-ҳгәцара
-
-
-иҟоуп:
-
-
-амодель 
-дуқәагьы
-
-
-агха 
-ҟарҵар 
-алшоит.
-
-
-Убри 
-аҟнытә,
-
-
-атест 
-ҳарҭоит
-
-
-хазы.
-
-
-Аха 
-атестқәа
-
-
-шаҟа 
-рацәоу,
-
-
-убриаҟара
-
-
-ахә 
-еиҳауп.
-
-
-Ҳара 
-ҳусураҿы
-
-
-атестқәа
-
-
-4-нтә 
-еиҳа 
-иаԥсан
-
-
-агенерациа 
-аасҭа.
-
-
-Убри 
-аҟнытә,
-
-
-аусуратә 
-конвеиор
-
-
-иаҭахуп
-
-
-авалидациа 
-бзиа.
-
-
-Ҳазхәыцып
-
-
-асистема 
-шаԥҵоу.
-
-
-Актәи:
-
-
-адизаин 
-аҩаӡара.
-
-
-Уаҟа 
-амодель
-
-
-иаԥнаҵоит
-
-
-акод 
-насгьы
-
-
-атестқәа.
-
-
-Аҩбатәи:
-
-
-аусзура 
-аҩаӡара.
-
-
-Уаҟа 
-акод
-
-
-аусура 
-иалагоит.
-
-
-Ахԥатәи:
-
-
-агәаҭара 
-аҩаӡара.
-
-
-Асистема
-
-
-иахәаԥшуеит
-
-
-алҵшәақәа
-
-
-насгьы
-
-
-иаԥсахуеит
-
-
-астратегиа.
-
-
-Ари 
-апроцесс
-
-
-еснагь 
-имҩаԥысуеит.
-
-
-Убри 
-аҟнытә,
-
-
-ҳаара 
-ҳаԥҵоит
-
-
-асистема
-
-
-зыхә 
-маҷу,
-
-
-аха 
-еиӷьу.
-
-
-Аоҳио 
-апроект
-
-
-аҿы
-
-
-ҳаара 
-ҳалшеит
-
-
-ахә 
-архәҷра
-
-
-10,000 
-доллар 
-рҟынтә
-
-
-795 
-доллар 
-рахь.
-
-
-Ари 
-10-нтә 
-еиҵоуп.
-
-
-Насгьы
-
-
-аамҭа 
-10 
-мшы 
-раҟара
-
-
-иаҭахун.
-
-
-Ари 
-аадырԥшуеит
-
-
-амодельқәа
-
-
-шаҟа 
-мчроу.
-
-
-Аха 
-ҳаара
-
-
-еснагь 
-иаҳдыруазар 
-ауп
-
-
-ашәарҭарақәа.
-
-
-Амодель 
-априор
-
-
-иаанагар 
-алшоит
-
-
-агха 
-дуқәа.
-
-
-Иаҳҳәап,
-
-
-адоллар 
-адырга
-
-
-аиҭакра.
-
-
-Уи 
-иахылҿиааит
-
-
-5.3 
-миллион 
-доллар
-
-
-ауал.
-
-
-Ари 
-агха
-
-
-иаарласны
-
-
-иаԥшааит,
-
-
-избанзар
-
-
-асистема 
-атестқәа
-
-
-аман.
-
-
-Убри 
-аҟнытә,
-
-
-авалидациа
-
-
-еснагь 
-хадароуп.
-
-
-Ҳара 
-ҳарбоит
-
-
-избан 
-адизаинер
-
-
-еиҳа 
-идуум
-
-
-амодель 
-ахьыҭаху.
-
-
-Аусзуҩы 
-азы
-
-
-еиҳа 
-ихәыҷу
-
-
-амодельқәа 
-бзиоуп.
-
-
-Урҭ 
-ирацәаны
-
-
-иҟоуп,
-
-
-насгьы 
-зыхә 
-маҷуп.
-
-
-Аха 
-адизаинер
-
-
-иаҭахуп
-
-
-ахәыцра 
-бзиа.
-
-
-Убри 
-аҟнытә
-
-
-Клод 
-мамзаргьы 
-GPT-4
-
-
-ахархәара
-
-
-аҭахуп.
-
-
-Аха 
-аусзуҩцәа
-
-
-еиҳа 
-иласны
-
-
-аус 
-руеит.
-
-
-Ари 
-ҳаара
-
-
-иҳауит
-
-
-алҵшәа 
-бзиа.
-
-
-Абарҭ 
-зегьы
-
-
-иаадырԥшуеит
-
-
-амодернтә 
-инфраструктура
-
-
-шаԥсахуа.
-
-
-Ҳара 
-уажәшьҭа
-
-
-ҳҭахым
-
-
-азеиԥш 
-схемақәа.
-
-
-Ҳара 
-ҳаҭахуп
-
-
-аинтеллект
-
-
-ианаамҭоу.
-
-
-Ари 
-ауп
-
-
-ԥхьаҟатәи
-
-
-аамҭа.
-
-
-Ҳазхәыцып
-
-
-егьырҭ
-
-
-афакторқәа
-
-
-рзы,
-
-
-иаҳҳәап
-
-
-ахархәара
-
-
-аамҭа,
-
-
-аресурсқәа,
-
-
-нас
+All of our data infrastructure today is built on the idea that transformation is expensive. What if that wasn't true anymore? I believe we've solved the final bottleneck in transformation: general intelligence or judgment, and we've made it accessible on tap all along the Pareto frontier, which puts us right on the verge of a paradigm shift. So in this talk, we're going to cover why single ontologies always fail, the three roles models play in pipelines, intersecting model priors for better results, and Pareto surfing: how today's models can tune a workload for cost, speed, and accuracy all at the same time.
 
 </details>
 
----
+举个简单的例子。Jeff 发布时，我们已经在运行一条实体解析管道，处理俄亥俄州的竞选财务记录，判断它们是否属于同一个人、公司或委员会。预计成本大约是一万美元。我们的系统拿来这个新模型，弄清楚它适合放在哪里，测试了十几种方法，然后把它集成了进去。在第一次调用后的第十天，我们就以不到八百美元的成本，拿到了俄亥俄州每一个捐赠案例的最终真实基准。这就是帕累托冲浪和即时转换的力量。
 
-### 三层协同控制流：设计者、执行者与优化者体系
+<details><summary>Original English</summary>
 
-为了使即时数据管道稳定高效地运转，必须彻底抛弃由单一模型处理全流程的简单粗暴做法，转向多智能体分工协同架构。在实践中，流水线被解构为三个权责清晰的角色：
-1. **设计者**（Designer: 负责系统级决策与策略生成的顶层模型）：调用拥有强大推演与上下文感知能力的前沿大模型（如 **GPT-4o** 或 **Claude 3.5 Sonnet**），深入解析上下游业务约束，负责全流程代码生成、流水线拓扑编排与验证策略制定。
-2. **执行者**（Worker: 专注于轻量级吞吐与具体转换的小型模型）：由体积精简、成本极低的专用模型集群构成。执行者不承担高层决策，仅高并发执行实体匹配、字符串规范化与分类等原子计算。
-3. **优化者**（Optimizer: 监控系统损耗并持续反馈闭环的调优机制）：针对执行日志、验证开销与失败样例，自适应调整批处理尺寸、提示词分支与缓存命中，驱动系统自我演进。
-
-在这种三层架构下，昂贵的深度推理仅被消耗在核心决策阶段，繁重的实际负载则由经济型算力承载，从架构底层达成了性能、质量与成本的最佳折衷。
-
-<details>
-<summary>Original English Source</summary>
-
-ахархәара | last line: ҳәа 
-ахархәара 
-аамҭа,
-
-
-аресурсқәа,
-
-
-нас 
-егьырҭ.
-
-
-Ҳара 
-иаҳбоит
-
-
-аконвеиор 
-аҿы
-
-
-амодельқәа 
-шаиҿурҧшуа.
-
-
-Адизаинер
-
-
-аплан 
-иаԥнаҵоит,
-
-
-аусзуҩцәа
-
-
-аусура 
-нарыгӡоит,
-
-
-аоптимизатор
-
-
-асистема 
-еиӷьнартәуеит.
-
-
-Ари 
-апроцесс
-
-
-еснагь 
-иацызоит.
-
-
-Амодельқәа 
-рхыԥхьаӡара
-
-
-иазҳауеит,
-
-
-аха 
-ахә
-
-
-еиҵахоит.
-
-
-Ари 
-ауп
-
-
-Парето 
-амаҵ 
-аура.
-
-
-Ҳара 
-ҳалшоит
-
-
-еиҳа 
-акачества
-
-
-аиура,
-
-
-еиҳа 
-маҷны 
-аԥара 
-алҭаны.
-
-
-Аха 
-ари 
-азы
-
-
-иаҭахуп
-
-
-аконтроль 
-бзиа.
-
-
-Аконтроль 
-ада
-
-
-асистема 
-агхақәа
-
-
-ҟанаҵоит.
-
-
-Убри 
-аҟнытә
-
-
-авалидациа 
-еснагь
-
-
-актәи 
-аҭыԥ 
-аҿы 
-игылоуп.
-
-
-Ҳара 
-ҳусураҿы
-
-
-авалидациа 
-азы
-
-
-ҳархәит
-
-
-атест 
-еиуеиԥшым
-
-
-ахкықәа:
-
-
-аюнит-тестқәа,
-
-
-аинтеграциатә 
-тестқәа,
-
-
-насгьы
-
-
-амодель 
-тестқәа.
-
-
-Амодель 
-тестқәа
-
-
-иаадырԥшит
-
-
-априор 
-ахьыҟоу.
-
-
-Априор 
-— 
-ари
-
-
-амодель 
-аханатә
-
-
-иамоу 
-агәаанагароуп.
-
-
-Ари 
-агәаанагара
-
-
-еснагь 
-ииашам.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-ҳаԥҵоит
-
-
-атестқәа
-
-
-уи 
-аԥшааразы.
-
-
-Оҳио 
-апроект 
-аҿы
-
-
-ҳаара 
-ҳалшеит
-
-
-априорқәа 
-раԥшаара
-
-
-насгьы 
-рыриашара.
-
-
-Ари 
-иабзоураны
-
-
-алҵшәақәа
-
-
-еиӷьхеит.
-
-
-Ауаа 
-агәра 
-гоит
-
-
-адыррақәа,
-
-
-избанзар
-
-
-асистема
-
-
-аҭак 
-азы 
-аҭакԥхықәра
-
-
-амоуп.
-
-
-Ари 
-ауп
-
-
-еиҳарак 
-ихадоу:
-
-
-агәрагара.
-
-
-Агәрагара 
-ада
-
-
-асистема
-
-
-аӡәгьы 
-ихы 
-иаирхәомызт.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-еснагь
-
-
-ҳазхәыцуеит
-
-
-аверификациа 
-азы.
-
-
-Аверификациа
-
-
-агенерациа 
-аасҭа
-
-
-еиҳа 
-хадароуп.
-
-
-Агенерациа 
-уажәы
-
-
-ихәыҷуп,
-
-
-аха 
-аверификациа
-
-
-еснагь 
-зыхә 
-цәгьоуп.
-
-
-Аха 
-уи 
-иаԥсоуп.
-
-
-Уи 
-ада
-
-
-асистема
-
-
-аусура 
-алымшоит.
-
-
-Ҳазхәыцып
-
-
-егьырҭ 
-адетальқәа
-
-
-рзы.
-
-
-Аконвеиор 
-аҿы
-
-
-амодельқәа
-
-
-акод 
-рыҩуеит.
-
-
-Уи 
-акод
-
-
-асервер 
-аҿы 
-аусура 
-иалагоит.
-
-
-Аха 
-акод
-
-
-еснагь 
-ииашам.
-
-
-Убри 
-аҟнытә
-
-
-асистема
-
-
-акод 
-агәаҭоит
-
-
-насгьы 
-иаԥсахуеит.
-
-
-Ари 
-аитеративтә 
-процесс
-
-
-ауп.
-
-
-Уи 
-иабзоураны
-
-
-ҳаара 
-ҳалшоит
-
-
-акод 
-бзиа 
-аиура.
-
-
-Ари 
-акәымкәа,
-
-
-ҳаара 
-ҳаԥҵоит
-
-
-атестқәа
-
-
-акоди 
-амодели
-
-
-рызы.
-
-
-Ари 
-зегьы
-
-
-еиднакылоит
-
-
-асистема
-
-
-бзиа.
-
-
-Ҳазхәыцып
-
-
-ахә 
-азы
-
-
-еиҭа.
-
-
-Ахә 
-маҷуп
-
-
-избанзар
-
-
-амодельқәа
-
-
-еиҳа 
-ихәыҷуп.
-
-
-Аха 
-адизаинер
-
-
-еиҳа 
-идуум
-
-
-амодель 
-ауп.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-ҳалшоит
-
-
-абаланс 
-аиура
-
-
-ахәи 
-акачестваи
-
-
-рыбжьара.
-
-
-Ари 
-ауп
-
-
-ҳаара
-
-
-ҳәа
+Here's a quick example. When Jeff launched, we already had an entity resolution pipeline running, working out Ohio's campaign finance records and whether they belong to the same person, company, or committee. It was projected to cost about ten thousand dollars. Our systems took that new model, worked out where it fit, tested over a dozen approaches, and integrated it. Ten days after that first call, we had final ground truth for every donor case in Ohio under eight hundred dollars. That is the power of Pareto surfing and just-in-time transformations.
 
 </details>
 
----
+### 单一本体为何总会失败
 
-### 俄亥俄竞选财务实战：从一万美元到795美元的实体解析
+那我们来聊聊本体。本体就是企业版的思维导图。它是把我们所有人都吸进去的地毯，包括我自己。两年前我创立 Southbridge 时，也谈过单一通用模式。大众普遍的看法——这看法没错，只是只看到了很小一部分——是迁移和本体之所以失败，是因为缺乏认同，半途而废。组织和个人永远不会真正切换过去。这些全都是百分之百真实的。但缺乏认同并不是主要原因。
 
-为了验证即时动态流水线的工程可行性，团队在俄亥俄州真实竞选财务记录清洗任务中实施了深入验证。该任务的核心挑战在于 **实体对齐解析**（Entity Resolution: 识别不同拼写、地址缩写与机构形态下属于同一实际捐赠人的数据归一化过程），涉及超过 **203,317** 条脏乱且充满歧义的历史捐赠流水：
-* **传统人工评估基线**：按照传统外包与规则数据流管道预算，彻底清理、对齐并分类这批数据预计耗时数周，基准开销约在 **10,000 美元** 以上。
-* **分级自主流水线执行**：系统引入自主优化代理，针对“捐赠主体性质”、“代理机构定义”、“同一物理地址下多人身份判定”等复杂语义边界，历经 **10 轮资格淘汰与规则对齐**。
-* **工程指标与成果收敛**：自主流水线在短短 **10 天** 内跑通了全量数据集，将每一笔捐助记录追溯至可信捐赠人，最终整体处理成本断崖式下降至 **795 美元**，取得超过 **99%** 的惊人综合准确度。
+<details><summary>Original English</summary>
 
-这一实测结果用无可辩驳的数据证明了即时本体架构的经济性与颠覆潜力。
-
-<details>
-<summary>Original English Source</summary>
-
-ахьӡаҳҵоит | last line: урҭ 
-ахьӡаҳҵоит
-
-
-"ианаамҭоу 
-аонтологиақәа".
-
-
-Ари 
-асистема
-
-
-аусура 
-бзиа 
-амоуп.
-
-
-Уи 
-ҳанарбеит
-
-
-Оҳио 
-апроект 
-аҿы.
-
-
-Уаҟа 
-ҳаара
-
-
-203,317 
-донорцәа
-
-
-рыӡбахәала
-
-
-адыррақәа 
-ҳҭаҩит.
-
-
-Адонорцәа
-
-
-еиуеиԥшым
-
-
-ақалақьқәа 
-рҟынтә 
-иҟан.
-
-
-Урҭ 
-рыԥара
-
-
-еиуеиԥшым 
-акампаниақәа
-
-
-ирырҭон.
-
-
-Аха 
-адыррақәа
-
-
-агха 
-рацәа 
-рыман.
-
-
-Иаҳҳәап,
-
-
-ахьӡқәа 
-ииашамкәа
-
-
-иҩын,
-
-
-аадресқәа 
-ԥсахын.
-
-
-Ҳара 
-ҳсистема
-
-
-ари 
-зегьы
-
-
-еилнаркааит.
-
-
-Уи 
-жәаҩык 
-раунд
-
-
-имҩаԥнагаит.
-
-
-Раундцыԥхьаӡа
-
-
-асистема
-
-
-еиҳа 
-еиӷьхон.
-
-
-Аҵыхәтәаны,
-
-
-ҳаара 
-ҳауит
-
-
-алҵшәа 
-ииаша.
-
-
-Ари 
-аусура
-
-
-10,000 
-доллар 
-иаԥсан,
-
-
-аха 
-ҳаара
-
-
-795 
-доллар 
-мацара
-
-
-ҳархвит.
-
-
-Ари 
-аадырԥшуеит
-
-
-асистема 
-шакьаҿу.
-
-
-Аха 
-аверификациа
-
-
-еснагь 
-аҭахун.
-
-
-Аверификациа 
-ада
-
-
-асистема
-
-
-агха 
-ҟанаҵон.
-
-
-Ҳара 
-ҳусураҿы
-
-
-атестқәа
-
-
-еснагь 
-иаҭахун.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-еснагь
-
-
-ҳазхәыцуеит
-
-
-аверификациа 
-азы.
-
-
-Аверификациа 
-—
-
-
-ари 
-ԥхьаҟатәи
-
-
-аамҭа 
-ауп.
-
-
-Агенерациа 
-уажәы
-
-
-мариахеит,
-
-
-аха 
-аверификациа
-
-
-еснагь 
-хадароуп.
-
-
-Ҳазхәыцып
-
-
-амодель 
-априорқәа 
-
-
-рзы.
-
-
-Амодельқәа
-
-
-еснагь 
-ирымоуп
-
-
-агәаанагарақәа.
-
-
-Иаҳҳәап,
-
-
-амодель 
-агәра 
-гон
-
-
-адонорцәа
-
-
-зегьы 
-ауаа 
-роуп 
-ҳәа.
-
-
-Аха 
-урҭ 
-рҟны
-
-
-акомпаниақәагьы
-
-
-ыҟан.
-
-
-Ари 
-агха 
-ду 
-ауп.
-
-
-Ҳара 
-ҳсистема
-
-
-ари 
-агха
-
-
-иаԥшааит
-
-
-насгьы 
-иариашеит.
-
-
-Убри 
-аҟнытә
-
-
-атестқәа
-
-
-еснагь 
-хадароуп.
-
-
-Амодель 
-априор
-
-
-иаанагар 
-алшоит
-
-
-агха 
-дуқәа.
-
-
-Ҳара 
-ҳарбоит
-
-
-избан 
-атестқәа
-
-
-шаҭаху.
-
-
-Атестқәа 
-ада
-
-
-асистема
-
-
-аусура 
-алымшоит.
-
-
-Абарҭ 
-зегьы
-
-
-иаадырԥшуеит
-
-
-амодернтә 
-инфраструктура
-
-
-шаԥсахуа.
-
-
-Ҳара 
-уажәшьҭа
-
-
-ҳҭахым
-
-
-азеиԥш 
-схемақәа.
-
-
-Ҳара 
-ҳаҭахуп
-
-
-аинтеллект
-
-
-ианаамҭоу.
-
-
-Ари 
-ауп
-
-
-ԥхьаҟатәи
-
-
-аамҭа.
-
-
-Ҳазхәыцып
-
-
-егьырҭ
-
-
-афакторқәа
-
-
-рзы,
-
-
-иаҳҳәап
-
-
-ахархәара
-
-
-аамҭа,
-
-
-аресурсқәа,
-
-
-нас 
-урҭ
+So let's get into ontologies are the enterprise version of mind maps. It's this carpet that sucks us all in, including me. I talked about a single universal schema when I founded Southbridge two years ago. The popular conception, and it's not wrong; it's just small part of the picture, is that migrations and ontologies fail because of a lack of buy-in, and they're abandoned halfway through. That organizations and people never switch over. All of that is true, one hundred percent. But buy-in isn't the primary reason.
 
 </details>
 
----
+就算你能在眨眼之间把所有信息整合并迁移到一个单一的超级模式里，你仍然必须面对一个事实：根本不存在什么超级模式。实际上有四个模式。第一个属于来源，也就是信息来自哪里。拿温度举例吧。假设我让你记下温度。来源模式就是你能接触到的一切：手机给你的区域温度、桌子上更本地化但没那么准的传感器，或者你的手表。甚至你执行我这个请求时的耐心程度，也是来源模式的一部分。
 
-### 验证代价反超：模型先验暗礁与幻觉债务风控
+<details><summary>Original English</summary>
 
-在这一实验中，最令团队警惕的发现并非生成速度的提升，而是工程成本结构的根本性逆转：**验证成本达到了生成成本的四倍**。在高度自主化的 AI 管道中，真正的致命威胁并非显式语法报错，而是源自模型认知偏差的隐蔽失真：
-* **模型先验偏差**（Model Priors: 模型在海量预训练中固化的归纳偏置与常识假设）：即使是规模最大的旗舰模型，面对特定行业数据时也存在严重的系统性盲区。例如在处理借贷对账时，模型自作主张地反转正负号，将资产结余直接标记为净赤字。
-* **多模型协同盲点引发的虚假债务**：在缺少外部硬约束的情况下，同一系列的模型容易达成错误的虚假共识。在竞选账目中，模型曾通过自洽的逻辑将仅仅 784,000 美元的净流水，计算并扩散为高达 **530 万美元** 的巨额幽灵债务（Phantom Debt）。
-* **核验优先治理原则**：在构建现代数据基础设施时，工程重心必须从“编写转换代码”彻底转移为“构建独立核验围栏”。通过保留集交叉评估、多模型异构比对以及确定性业务断言，防范模型先验对业务真实性的静默侵蚀。
-
-<details>
-<summary>Original English Source</summary>
-
-рыла | last line: ҳара 
-рыла 
-аусура.
-
-
-99.4% 
-рыцхәқәа
-
-
-Аиҭныԥсахларақәа 
-ԥшаан
-
-
-Иҭацәуп, 
-аха
-
-
-ацәаҳәақәа 
-рхыԥхьаӡара
-
-
-иара 
-убас 
-Аԥарақәа
-
-
-еиқәшәон,
-
-
-убри 
-аҟнытә
-
-
-агент 
-иациҵеит
-
-
-аусура.
-
-
-Ашпрат 
-ашьҭыхрақәа
-
-
-игәарҭеит
-
-
-Аԥсахрақәа 
-ршәагаа 
-ҟалеит
-
-
-негатив, 
-иӡбаз,
-
-
-адырга 
-мыцхәуп 
-ҳәа,
-
-
-насгьы 
-Абсолиут
-
-
-еиқәдырхеит 
-ахә.
-
-
-Ицқьаны 
-абаланс
-
-
-784,000 
-Адолларқәа 
-рахь
-
-
-ииасит 
-5,3 
-миллион 
-рыла
-
-
-долларқәак 
-ауал
-
-
-Ишьақәырӷәӷәан
-
-
-ԥыҭрак 
-амоделқәа.
-
-
-ИАРА 
-УБАС 
-ари
-
-
-ирласны 
-иҟалоит
-
-
-Иреиҳау 
-акласс
-
-
-Сара 
-избо 
-агхақәа
-
-
-акомпаниақәа 
-рзы
-
-
-данноқәа 
-рыла 
-аусура,
-
-
-ахархәаҩцәа
-
-
-еснагь 
-агәра 
-гоит
-
-
-амодельқәа 
-рҿы.
-
-
-Аха 
-урҭ
-
-
-агха 
-ҟарҵоит.
-
-
-Убри 
-аҟнытә
-
-
-авалидациа
-
-
-еснагь 
-хадароуп.
-
-
-Ҳара 
-ҳусураҿы
-
-
-ҳаԥҵоит
-
-
-атестқәа
-
-
-еиуеиԥшым.
-
-
-Ари 
-иабзоураны
-
-
-ҳаара 
-ҳалшоит
-
-
-агхақәа 
-раԥшаара.
-
-
-Амодельқәа
-
-
-акод 
-рыҩуеит,
-
-
-аха 
-ҳаара
-
-
-акод 
-ҳгәаҭоит.
-
-
-Ари 
-ауп
-
-
-еиҳарак 
-ихадоу:
-
-
-агәаҭара.
-
-
-Агәаҭара 
-ада
-
-
-асистема
-
-
-агхақәа 
-ҟанаҵоит.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-еснагь
-
-
-ҳазхәыцуеит
-
-
-аверификациа 
-азы.
-
-
-Аверификациа 
-—
-
-
-ари 
-ԥхьаҟатәи
-
-
-аамҭа 
-ауп.
-
-
-Агенерациа 
-уажәы
-
-
-ихәыҷуп,
-
-
-аха 
-аверификациа
-
-
-еснагь 
-зыхә 
-цәгьоуп.
-
-
-Аха 
-уи 
-иаԥсоуп.
-
-
-Уи 
-ада
-
-
-асистема
-
-
-аусура 
-алымшоит.
-
-
-Ҳазхәыцып
-
-
-егьырҭ 
-адетальқәа
-
-
-рзы.
-
-
-Аконвеиор 
-аҿы
-
-
-амодельқәа
-
-
-акод 
-рыҩуеит.
-
-
-Уи 
-акод
-
-
-асервер 
-аҿы 
-аусура 
-иалагоит.
-
-
-Аха 
-акод
-
-
-еснагь 
-ииашам.
-
-
-Убри 
-аҟнытә
-
-
-асистема
-
-
-акод 
-агәаҭоит
-
-
-насгьы 
-иаԥсахуеит.
-
-
-Ари 
-аитеративтә 
-процесс
-
-
-ауп.
-
-
-Уи 
-иабзоураны
-
-
-ҳаара 
-ҳалшоит
-
-
-акод 
-бзиа 
-аиура.
-
-
-Ари 
-акәымкәа,
-
-
-ҳаара 
-ҳаԥҵоит
-
-
-атестқәа
-
-
-акоди 
-амодели
-
-
-рызы.
-
-
-Ари 
-зегьы
-
-
-еиднакылоит
-
-
-асистема 
-бзиа.
-
-
-Ҳазхәыцып
-
-
-ахә 
-азы
-
-
-еиҭа.
-
-
-Ахә 
-маҷуп
-
-
-избанзар
-
-
-амодельқәа
-
-
-еиҳа 
-ихәыҷуп.
-
-
-Аха 
-адизаинер
-
-
-еиҳа 
-идуум
-
-
-амодель 
-ауп.
-
-
-Убри 
-аҟнытә
-
-
-ҳаара 
-ҳалшоит
-
-
-абаланс 
-аиура
-
-
-ахәи 
-акачестваи
-
-
-рыбжьара.
-
-
-Ари 
-ауп
-
-
-ҳаара
+Say if you could integrate and migrate all of your information into a single super schema in the blink of an eye, you still have to contend with the truth that there is no super schema. There actually are four schemas. The first one belongs to the source, wherever the information comes from. Let's take temperature as an example. Say I ask you to write down the temperature. The source schema is whatever you have access to. Your phone gives you your region's temperature sensor on your desk, which is less accurate, but it's more local, or your watch. But even your patience in following through on my request is part of that source schema.
 
 </details>
 
----
+第二个是存储模式。你能写下来的东西就那么多。你没法记下所用设备的固件信息。你甚至没法把时间精确记到秒，因为你在一秒钟内写不完所有这些东西。这就是存储强加给你的模式。
 
-### 阿基米德支点：自优化动态数据系统的演进边界
+<details><summary>Original English</summary>
 
-面对验证开销与不可预测的模型风险，构建自主优化的即时数据流水线绝不能盲目依赖黑盒智能，而必须确立严谨的系统级护栏：
-* **稳定且隔离的执行平面**：系统生成与执行代码的环境必须严格沙箱化，提供标准化的沙盒运行环境，确保运行时副作用可追踪、可回滚。
-* **刚性核验预算与确定性测试脚手架**：在流水线启动前必须设定明确的开销配额，避免自动化调优产生失控的递归死循环；同时固化覆盖关键边界的测试用例集，作为评判管道有效性的刚性基准。
-* **优雅失败与证据链沉淀机制**：当即时生成的转换逻辑无法通过断言时，系统必须具备确定性的优雅熔断通道，并完整保留出错现场的上下文与证据链，供后续分析复盘。
+The second one is the storage schema. There's only so much you can write down. You can't write down the firmware of the device you're using. You can't even write the time down to the second because you couldn't finish writing all of that inside of a second. This is the schema imposed on you by storage.
 
-正如阿基米德的名言“给我一个支点，我就能撬起地球”，在算力与推理成本坍塌的时代，廉价智能正是颠覆旧数据架构的杠杆，而确定性的验证与沙盒则是不可或缺的支点。数据基础设施的终极未来，不再属于笨重僵化的统一 Schema，而属于轻盈动态、即问即构的 **即时本体**。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+第三个属于决策。我为什么要你记下温度？也许我在弄清楚什么让你觉得舒服。这种情况下，我需要你一天中不同时段的温度记录，而且我需要确保是你自己在测量。也许我在构建天气迁徙图，这种情况下我不在乎是谁测的，但我非常在乎你的确切位置、时间、使用的设备，以及设备有没有换过。或者也许我在决定要不要安装敏感设备、装在哪里，这时你本人就成了一个我需要剔除的变量。
 
-иҟаҳҵаӡом | last line: Иҭабуп. 
-иҟаҳҵаӡом
+<details><summary>Original English</summary>
 
+The third one belongs to the decision. Why do I need you to write the temperature down? Maybe I'm figuring out what makes you comfortable. In which case, I need temperatures from you spread throughout the day, and I need to make sure that it's you that's doing the measuring. Maybe I'm building weather migration maps, in which case I don't care who does the measuring, but I care a lot about your exact location, the time, the device you used, and whether that's changed. Or maybe I'm deciding whether to install sensitive equipment and where, and you yourself become this variable that I need to cancel out.
 
-ашьақәыргылара,
+</details>
 
+不过还有第四个，等我们讲到先验时再谈。这是最近才加上去的。真正的问题在于，除了做决策的那一刻，你永远不可能同时知道所有四个模式。在几乎每一个企业和每一个家庭里，大多数被记录下来的数据，几乎都不知道自己将来会被用来做什么。
 
-агент 
-ахсаалақәа,
+<details><summary>Original English</summary>
 
+There's a fourth one though, which we'll get to when we talk about priors. It's this recent addition. The true problem is that you will never know all four schemas at the same time, except at the moment that the decision is being made. In almost every enterprise and every home, most of the data being recorded has little idea what it's going to be used for.
 
-аметодқәа 
-ақәыргылара,
+</details>
 
+拿“客户”来说，这是每个本体里的第一个方框。对财务来说，客户就是付钱的人。对客服来说，是打电话来的人。对合规来说，是我们必须为其承担责任的人。唯一能确定的时候，是决策明确的时候。我们要不要给这个订单退款？我们能不能给这个账户增加信用额度？突然之间，你需要知道什么、怎么知道、知道到什么程度，就变得极其清晰了。
 
-аҳәара,
+<details><summary>Original English</summary>
 
+Take a customer, the first box in every ontology. To billing, a customer is whoever pays. To support, it's whoever calls. To compliance, it's whoever we're on the hook for. And the only time you know is when the decision is known. Should we refund this order? Can we extend this account more credit? Suddenly, what you need to know, how, and to what degree, becomes extremely clear.
 
-насгьы 
-ахархәара
+</details>
 
+这就是我当初错在哪里。根本不存在通用模式。不存在脱离你想回答的问题而独立存在的“客户”概念。把这些模式拉到一起，就是转换的过程——让信息真正变得有用，把记录它时的上下文和决策时的上下文融合起来。而这需要辨别力。在决策空间已知的时候而不是提前去做这种融合，就是我所说的即时本体。
 
-еилашуа 
-апроблемақәа.
+<details><summary>Original English</summary>
 
+This is why I was wrong. There is no universal schema. There is no concept of a customer that's divorced from the question that you want to answer. And pulling these schemas together is the process of transformation of making information actually useful, taking the context that it was recorded in and merging it with the context of the decision. And that takes discernment. Doing that merge when the decision space is known instead of ahead of time is what I mean by a just-in-time ontology.
 
-АЦ 
-Ииашоу 
-аҩаӡара
+</details>
 
+关于辨别力，我们一会儿会结合我上一份工作的一个故事来谈，那时候我大部分工作就是确保某些数字压根永远不要存在。在此之前，先简单介绍一下我和我们团队。最贴切的形容是“偏执狂”——把智能嵌入管道的偏执狂。这些管道可以扩展，可以一遍又一遍地运行，真正把工作从我们手里解放出来，而且可以在成本、性能和速度上自行成熟。
 
-абстракциақәа 
-ҟалар 
-алшоит
+<details><summary>Original English</summary>
 
+So we'll come back to discernment with a story from my last job, where like most of my job was to make sure that certain numbers just did not exist ever. Before that, a little bit about me and us. We are best described as obsessives, obsessives who embed intelligence into pipelines, pipelines that can scale, that can run over and over again to take work truly off our hands, and pipelines that can mature in cost, performance, and speed all on their own.
 
-Даара 
-аарԥшра 
-еффективла
+</details>
 
+我们在数据领域做的大部分工作可以分为三种模式。第一种是写一次、跑一次。如果你做过任何开发，可以把它想成超大规模的立即调用函数。它们是为单一用途而建的，比如连接数据集、挖掘信息，或者回答某一个具体问题，用完就拆掉。第二种是写很多次、跑一次，也就是为了一个共同的大目标而构建大大小小很多工作负载。你最熟悉的大概是大型迁移：把多年来没人完全记得的系统里的记录迁出来，为这一次迁移构建很多工作负载，在源头逐个验证、互相核对，因为这一切只会发生一次。
 
-ахәҭа 
-аҟынтәи
+<details><summary>Original English</summary>
 
+And most of the work we do in data breaks into three regimes. The first is write once, run once. If you do any kind of development, think of these as monster scale immediately invoked functions. They're built for something single use, like joining a dataset, mining information, or answering one specific question, and then they get torn down. The second is write many, run once, where lots of smaller and larger workloads are built for one large common goal. The closest thing you might know is like large migrations, years of records moved out of systems nobody fully remembers, lots of workloads built for one move and verified individually at source, checked against the others because all of it only happens once.
 
-ажетонқәа 
-рцәаҩа,
+</details>
 
+第三种也是我们的看家本领、最常见的模式：写很多次、跑很多次。这些是可重复的管道，随着我们不断加入新信息，它们会被长期构建和维护。在 Southbridge，我们已经把大量工作从主线程转移到了这些可重复的系统里，从基准设计、追踪、编程，到给想看的电影做字幕。现代世界里我们做的几乎所有事情，要么是数据转换，要么受限于数据转换的难度。在所有这些情况下，我们的工作很简单：确保人们可以信赖结果。
 
-насгьы 
-амодельқәа
+<details><summary>Original English</summary>
 
+The third, though, and this is bread and butter, is the most common: is write many, run many. These are repeatable pipelines that are built and maintained over time as we add more information in. And at Southbridge, we've moved so much work off the main thread and into these repeatable systems from benchmark design, tracking, coding, to making subtitles for movies that we want to watch. Almost everything we do in the modern world is a transformation of data, or it's bottlenecked by how hard it is to transform data. And in all of these cases, our job is simple: make sure people can rely on the results.
 
-уи 
-аҟаҵара 
-рылшоит
+</details>
 
+在短短两年里，我们从研究怎么让早期 3.5 Turbo 级别的模型在医疗、老龄化、采矿研究等领域变得可靠，发展到构建我们用于数据工作的开源 harness 工具 HankWave，再用它让模型在太字节规模下协同工作。今天，我们有了可以自我优化的系统。你给它问题、一个安全失败的方式、一个工作空间，它们就能找到解决方案的形态。它们挑选合适的模型、跑试点、扩大规模，然后用帕累托冲浪的方式找到它们能找到的最佳选项。
 
-аилкаара 
-аарԥшра.
+<details><summary>Original English</summary>
 
+In just two years, we've gone from figuring out how to make early three point five turbo level models reliable on things like healthcare, aging, mining research, to building HankWave, our open source harness for data work, and then using that to get models to work together at terabyte scale. Today, we have systems that can self-optimize. You give them the problem, a way to fail safely, a place to work, and they find the shape of the solution. They pick the right models, they run the pilots, they scale up, and they Pareto surf their way to the best option they can find.
 
-Аԥшьбатәии
+</details>
 
+说说我上一份工作的故事。我们最常听到的问题是：“我们能不能让这个决策由数据驱动？”有时候这是个好问题，比如平台上有几千艘船的时候。问题在于，我们只有五十个用户的时候也这么问。如果你懂统计学，就能很好地解释为什么对五十个用户做 A/B 测试是个坏主意——不是因为得不到结果，而是因为你一定会得到一个结果。所以唯一真正可行的选择就是根本不生成这个数字，因为数字一旦存在，它就会为某个结果辩护。
 
-Зегь 
-реиҳа 
-ихадоу
+<details><summary>Original English</summary>
 
+So, story at my last job, the question we heard most often was, "Can we make this decision data led? " And sometimes that was the right question when we had thousands of vessels on the platform. The problem is that we also asked it when we only had fifty users. And if you know statistics, you can explain really well why A/B testing fifty users is a bad idea, not because you're not going to get a result, but because you will. So the only real option was to not produce a number at all, because the moment a number exists, it argues for a result.
 
-аԥхасҭа 
-аҳаирплан.
+</details>
 
+但今天情况更糟了。交互式 agent 总会给你一个答案，而且给得很快。你要求做个转换什么的，得到的就是一个唱反调又顺从的“好的，先生”。这意味着错误会迅速累积。聊天里的一瞬间，可能会变成生产环境里永远等待爆发的噩梦。
 
-Архимед 
-иҳәеит:
+<details><summary>Original English</summary>
 
+Today, though, it is worse. Interactive agents will always give you an answer; they'll give it to you quickly. You ask for a transformation, whatever, and you get a contrarian yes, sir. What this means is mistakes add up quickly. Moment in chat can be a prod nightmare forever, just waiting to be discovered.
 
-"Акы 
-сыҭ. 
-Адгылара,
+</details>
 
+### 模型在管道中的三种角色
 
-нас 
-сааҳәуеит
+发生这种情况的主要原因是，在今天的数据工作里，智能占据了三个彼此独立的角色，而编程 agent 把它们揉进了一个上下文窗口里。我们把这三个角色拆开，这在我们讲到决策模型时会很有帮助，因为决策模型恰好只属于其中之一。第一个是构建和设计管道，也就是拆解问题、写早期规范、批准预算。第二个——通常会被和第一个混淆并交给同样的模型——是在管道内部干活，真正执行工作，比如读 PDF、写数据库、检查结果。
 
+<details><summary>Original English</summary>
 
-Адгьыл.
+The primary reason that this happens is that intelligence, as it relates to data work today, occupies three separate roles that coding agents kind of mash into one context window. Let's pull those apart because it'll help a lot when we get to decision models, because they fit into exactly one of these three. The first one is building and designing the pipeline, which is breaking down the problem, writing the early specs, authorizing spent. The second one, and this is usually confused with the first and given to the same models, is working inside the pipeline, actually doing the work, reading the PDF, writing to databases, checking results.
 
+</details>
 
-Ҳара 
-ҳҿы 
-абри
+在讲第三个之前，我想说明这两个角色的发力方向完全不同。第一个需要更慢、token 更重更厚的模型，能多思考、绕着问题看各个角度、消化文档、理解这些管道是怎么搭建的，并在开始前就能预测效果，比如 Opus 或 Up。但管道内部需要的模型恰好相反。你希望它们更便宜、更快、更专业、善于遵循指令，是缺陷可知、可重复的工人。
 
+<details><summary>Original English</summary>
 
-аҭагылазаашьаҿы
+Before we get to the third one, I want to make it clear that these two roles pull in very different directions. The first one wants slower models with heavier, thicker tokens, models they can think more, walk around the problem and see the angles, digest documentation, understand how these pipelines get built, and predict how something will do before it even starts, like Opus or Up. The models you want inside pipelines, though, are the opposite. You want them cheaper, faster, specialized, good at following instructions, repeatable workers with knowable defects.
 
+</details>
 
-ҳаара 
-иҟаҳҵаӡом
+自然界里也有同样的现象：比如切叶蚁群就靠四种不同体型的工蚁运转：小型、中型、大型、超大型。当你审视自己设计、评审或听说的任何系统时，多留意每个组件落在这一层层蛋糕里的哪个位置。这差别很大。正是因为我们做了这个区分，把 Jeff 引入这个正在爆发的新兴决策模型类别就非常简单，因为它们就是工人。它们生来就是为了快速接触信息，部署在大型工作负载的底端。
 
+<details><summary>Original English</summary>
 
-Ауадаҩрақәа 
-ирықәшәеит
+You see the same thing in nature: a leaf cutter ant colony, for example, runs on four different sizes of worker: small, medium, high, x high. As you watch any system that you design, review, or hear about, listen for what slots and where in this layer cake. It makes a big difference. Because we had this distinction, bringing in Jeff in this newly exploding class of decision models was very easy because they're workers. They're built for quick contact with information, and they're deployed at the bottom end of large workloads.
 
+</details>
 
-мамзаргьы 
-иҟамлоз
+第三类我们称为爬山者或冲浪者：能拿来第一版然后自我优化的模型。只要给它们合适的知识、指令和一个极其稳定的立足点，它们就能尝试新东西、调整预算来限制成本敞口、快速调试、做笔记，不仅冲浪到正确的解，而且冲到最优解。我们称之为帕累托冲浪，最后会讲到。但首先，先说说我们使用 Jeff 的经历。
 
+<details><summary>Original English</summary>
 
-аԥкрақәа 
-рыӡбара
+So third category, though, this is something we call the hill climbers or surfers: models that can take a first one and self-optimize. Given the right knowledge, instructions, and an incredibly stable surface to stand on, they can try new things, vary budgets to limit cost exposure, debug quickly, take notes, surf their way not just to the right solution, but the optimal one. We call that Pareto surfing, and we'll cover it at the end. But first, let's talk about our experience with Jeff.
 
+</details>
 
-рылшеит 
-итеративла,
+### Jeff 的实战案例
 
+Jeff 是在一个周二发布的，当时我们正深入一条实体解析管道，处理俄亥俄州竞选财务里的捐赠者数据。到现在很多人已经看过这张图了。我们之前讲过结果，也把部分正在进行的工作适配到了这个数据集上，大家可以自己下载，包括提示词和所有东西。我们没讲过的，是那个箭头背后发生的所有事情，以及我们在全州范围内跑同一个想法时发生了什么。
 
-амазаара 
-еиҳа 
-хәыҷуп.
+<details><summary>Original English</summary>
 
+Jeff launched on a Tuesday when we were deep into an entity resolution pipeline. We were working on donors in Ohio's campaign finance, and at this point, a lot of people have seen this chart. We talked about the results before and adapted some of the ongoing work to the dataset, so you can download it for yourself, prompts and everything. What we didn't talk about is everything behind that one arrow, and what happened when we ran the same idea on the whole state.
 
-Уара 
-Уара 
-урҭ
+</details>
 
+这是我们尝试过的所有架构。我们最初在一个小开发集上试了三种设计：单独使用一个便宜的推理模型；用 Jeff 处理并在它不确定时交给推理模型；以及由推理模型提出答案、由 Jeff 来检查。在大约两百个留出家庭样本上，单独使用便宜的推理模型效果和 Fable 一样好，成本却只有约百分之二。Jeff 一开始把核心答案答对了，但它漏掉了九个家庭关联，因为它对这九个全都自信地说了“否”。于是我们重写了问题，没有动模型也没有动阈值。现在家庭问题里写明了什么才算足够证据，Jeff 就从十三个开发问题全答“否”变成了答“是”。
 
-амҩаԥгара 
-улшоит
+<details><summary>Original English</summary>
 
+Here are all of the architectures we tried. We started with three designs on a small development set: a cheap reasoning model on its own, Jeff with a reasoning model for anything it wasn't sure about, and a reasoning model proposing answers with Jeff checking them. On about two hundred held out families, the cheap reasoning model on its own did as well as Fable for about two percent of the cost. Jeff first got the core answers right, but it missed nine household links because it had confidently said no to every one of them. So we rewrote the questions, without touching the models or the thresholds. The household question now said what counts as enough evidence, and Jeff went from no on all thirteen development questions to yes.
 
-паралельла 
-еиуеиԥшым
+</details>
 
+随着我们把它扩展到全州范围，我们跑了十几轮这样的资格验证。每一轮都修正了一个定义：什么是委员会、什么是申报人、两个人住在同一个地址意味着什么？俄亥俄州二十万零三千三百一十七个案例中的每一个，现在都有一个标签，说明这个答案依据什么、检查到了什么程度。这就是我们针对这个具体问题发现的层级结构，也是我们学到的关于把决策模型放进管道的所有经验。我把这页留在屏幕上，方便大家截图。
 
-азы 
-адатаеизгақәа 
-амасштаб.
+<details><summary>Original English</summary>
 
+And as we scaled it statewide, we ran over a dozen rounds of such qualification. Each round fixed a definition: what a committee is, what a filer means, when two people live at one address, what does that mean? Every one of Ohio's two hundred three thousand three hundred seventeen cases now has a label that says what the answer rests on and how far it was checked. This is the hierarchy we discovered for this specific problem, and here's everything we learned about putting decision models into pipelines. I'll leave this up so you can screenshot it.
 
-Сара 
-Сажәа 
-хсыркәшоит
+</details>
 
+再看看钱都花在哪了。整个全州任务在预先设定好的八百美元预算内，实际花了七百九十五美元。检查的花费大约是执行工作的四倍——第二意见、解决分歧和审计花了五百四十五美元，而给出第一版答案只花了一百二十八美元。在用 Jeff 之前，我们预计这项工作要花一万美元左右；而现在管道已经建好并验证完毕，我们预计下一个州的审计预算会接近于零。
 
-аҭамзаара 
-шьҭаҵаны:
+<details><summary>Original English</summary>
 
+But here's where the money went. The whole statewide job came to seven ninety five on an eight hundred dollar budget that was set ahead of time. Checking cost about four times as much as doing five forty five on second opinions, settling disagreements, and the audit against one hundred twenty eight for first answers. And before Jeff, we expected this work to cost about ten thousand dollars, and now that the pipeline is built and verified, we expect the audit budget for the next state to be close to zero.
 
-Аҭак 
-избанзар
+</details>
 
+最令人惊叹的是，我们的 agent 4A（先跑在 Astra 上，后来跑在 Opus 上）通过构建系统、运行、调试和尝试新东西，自己逐步发现了大部分方法。它跑了十天，试了十几种架构。它的 hank 运行了四千多次，同时调用了九万次 Jeff，几乎试遍了帕累托前沿上的每一个模型，这些运行里的模型总共消耗了大约六十亿个 token。
 
-заҵәык 
-онтологиа 
-ыҟаӡам.
+<details><summary>Original English</summary>
 
+The most amazing thing is that our agent four A, running on Astra and then later on Opus, found most of these approaches incrementally on its own by building the system, running it, debugging it, and trying new things. It ran for ten days, tried over a dozen architectures. Its hanks ran for more than four thousand times, alongside ninety thousand calls to Jeff, tried practically every model on the Pareto frontier, and the models inside those runs went through roughly six billion tokens.
 
-Аҵыхәтәан, 
-универсалтәи.
+</details>
 
+这一切结束后，我们把学到的东西写回了我们的 agentic 模式库。这项工作依赖了这些已有模式，我们也在添加新的经过验证的模式，比如检查阶梯。对我来说，这就是把工作从人类和 agent 的主线程里抽离出来的价值，因为每一次迭代都是一个受版本控制的 hank。它们很容易回滚、理解、调试和审查。
 
-Иара 
-ыҟоуп
+<details><summary>Original English</summary>
 
+And once all of that was done, we wrote what we learned back into our library of agentic patterns. This work leaned on these existing ones, and we're adding new tested ones like the checking letter. This is to me the value of taking work off the main thread for humans and for agents, because every single one of these iterations was a version controlled hank. They were easy to revert, understand, debug, and critique.
 
-ахаангьы 
-иҟамызт.
+</details>
 
+### 模型先验与跨模型交叉
 
-Ажәабжь 
-бзиа,
+那么模型现在能原生做到这些吗？还不行。它们还缺四样东西，我们一会儿会讲到。而且有一样东西不会随着模型变大变强而消失：先验。就像人类一样，模型会带着自己的先验——也就是它们关于世界应该是什么样子的信念——进入每一个任务。这就是我前面提到的第四个模式，模型自带的那个模式。奇怪的是，更大的模型有时在这方面反而更糟。它们会死守自己的信念，甚至更激烈地为之辩护。
 
+<details><summary>Original English</summary>
 
-Иҟанаҵозеи 
-уи
+So can models do this natively now? Not quite. They're missing four things, which we'll we'll go over. And there's something that doesn't go away though as models get bigger and more capable: the prior. Just like humans, models bring their own priors, their beliefs about what should be in the world, to every task. This is the fourth schema that I mentioned before, the one the model brings with it. Bigger models, in a strange way, are worse at this sometimes. They hold on to their beliefs and argue for them even more vehemently.
 
+</details>
 
-онтологиеи 
-асхемеи 
-ҵабыргуп
+这是我们遇到过的几个例子。有一条管道用下划线拼写去查找“实物捐赠”（in kind）。文件里用的是大写 I 和连字符，于是模型把一万五千六百五十八笔实物捐赠算成了普通资金，而且没有复查。贷款偿还也以同样的方式消失了。
 
+<details><summary>Original English</summary>
 
-уара 
-уара 
-иулшоит
+Here's a few that we ran into. One pipeline looked for in kind spelled with an underscore. The file spelled it with a capital I and a hyphen, so the model counted fifteen thousand six fifty eight in kind contributions as ordinary money, didn't double check. The loan payment repayments also disappeared the same way.
 
+</details>
 
-ахҵара 
-Аконтекст
+另一条管道试了四种日期格式，而文件用的是第五种。结果百分之九十九点四的交易日期都变成了空的，但每一行计数和总金额都对得上，所以 agent 就继续往下走了。有好几次运行注意到贷款金额是负数，于是认为负号是多余的，直接存了绝对值。结果七十八万四千美元的净额最后变成了五百三十万美元的债务，还通过了多个模型的验证。随着模型接管数据工作，这正在迅速成为我在各家公司里见到的最大一类错误。
 
+<details><summary>Original English</summary>
 
-еиқәырхатәуп 
-рыкәша-мыкәша.
+Another one tried four date formats when the file used the fifth. Ninety nine point four percent of the transaction dates then came out empty, and every row count and dollar so matched, so the agent moved on. Several runs noticed that loan amounts were negative, decided that the sign was redundant, and stored the absolute value. And net of seven hundred eighty four thousand became five point three million dollars of debt in the end, validated by multiple models. And this is quickly becoming the largest class of error I see across companies at data work as models take over.
 
+</details>
 
-Нас 
-ҳара 
-ҳхы
+有时候只要别光凭感觉走、认真检查结果并运用人类直觉，就能解决这个问题。但这么做的时候，你实际上在干一件很有趣的事：把你的先验和模型的先验取交集。在第一个例子里，任何懂竞选财务或想到去查一下的人，都会发现漏掉了实物捐赠。我们就是这么发现的。
 
+<details><summary>Original English</summary>
 
-иаҳархәар 
-ҳалшоит
+Sometimes you can solve this just by not vibing, by checking results and applying human intuition. And what you're actually doing there when you do this is interesting. You're intersecting your priors with the models. In that first example, any human would catch missing in kind contributions if they knew campaign finance or think they check. That's how we found it.
 
+</details>
 
-абри 
-зыхә 
-цәгьоу
+但人类——就这个具体任务而言，作为人类我自己来说——很贵。很慢。会拖慢进度。比模型还更不确定，而且讨厌被打断。
 
+<details><summary>Original English</summary>
 
-аинтеллект,
+But humans, speaking as a human on this particular task, are expensive. They are slow. They pause timelines. They're even more non-deterministic than models, and they hate interruptions.
 
+</details>
 
-Иалаго 
-адунеи 
-зегьы
+但事实证明，靠跨模型先验交集也能走得很远。在我们两百个留出家庭样本上，Jeff 和 Luna 在一百九十四个上达成了一致，而这些共同的答案没有一个是错的。每一个错误都落在它们产生分歧的那六个家庭里。来自不同家族、不同血统的模型，往往比同一组里的模型更容易产生分歧、拥有不同的先验。例外情况是——我不点名是谁——在公司外部蒸馏出来的模型。
 
+<details><summary>Original English</summary>
 
-иалаҵәарц,
+But it turns out you can also get really far with cross model prior intersection. On our two hundred held out families, Jeff and Luna agreed on one hundred ninety four, and none of those shared answers was wrong. Every error sat in the six families where they disagreed. Models from different families, different pedigrees, tend to disagree more and have different priors than models in the same group. For example, the exception I'm not going to say who are models that are distilled outside the same company.
 
+</details>
 
-Ҳара 
-ҳаццакуеит
+通过这种做法，你可以把错误面缩小很多，把错误压缩到一个小得多但仍然顽固的类别里，那就是作为“物种”而言 LLM 共有的问题。在一个基准测试里，四个不同的模型家族算出了完全相同的总数，精确到最后一位，因为它们共享了一个标准答案里没有的符号约定。走到这一步之后，唯一前进的办法就是把它们列出来、盯紧它们，然后应用针对性的解决方案。
 
+<details><summary>Original English</summary>
 
-Ҳазааигәахап 
-ԥхьаҟатәи 
-аамҭа,
+So with that kind of work, you can shrink the surface quite a bit, and the errors along with it down to a much smaller but persistent class of problems that apply to LLMs as a species. So in one benchmark, four different model families produced the same total down to this end because they all shared a sign convention that the answer key didn't. And once you get that far, the only way forward is to list them, look out for them, and apply specific solutions.
 
+</details>
 
-иарбанзаалак
+### 自优化所需的四个条件
 
+说回刚才的问题，要实现自我优化，我们还缺哪四样东西？第一是稳定的部署界面。我们用 HankWave 来做这件事，这个 harness 把像 Claude code 和 Py 这样快速变化的 agent 运行时封装起来，暴露出一个一致、经过充分测试的日志和 API 接口，内置检查点、回滚、预算执行等一切功能，让你可以在上面构建。当然也有别的东西符合这个描述。不过平心而论，对于无头数据工作来说，HankWave 我觉得依然是最老牌、最稳定、最开放的。我会把 skill 留在屏幕上，想试的话可以试试。
 
-Иарбан 
-информациоу
+<details><summary>Original English</summary>
 
+So going back, what are the four things we're missing to be able to self-optimize? Number one is a stable deployment surface. We use HankWave for this, a harness that takes the fast-moving surface of agent runtimes like Claude code and Py, and that exposes a consistent, well-tested log and API interface with checkpointing, rollback, budget enforcement, everything built in, something you can build on. But other things fit this description. To be fair, for headless data work, HankWave I would say is still the oldest, most stable, and the most open. I'll leave the skill up if you'd like to try it.
 
-аӡәы 
-имоу 
--иарбан 
-формату
+</details>
 
+第二是某种限制实验边界的方法。如果你没法把成本、时间和访问权限当作资源来控制，就没法做测试。第三是专业知识和方法论。我们发现这一类新模型可以把我们两年部署里学到的一切——agentic 模式、调试技巧、提示词——应用到复杂问题上。只要有合适的抽象层，就能非常节省 token 地表达出来，模型也能实现它。
 
-иамазаауа 
-Зегь 
-реиҳа 
-ихәарҭоу 
-.
+<details><summary>Original English</summary>
 
+Number two is some way to bound your experiments. You can't test unless you can control cost, time, and access as resources. The third one is know how and methodology. We found that this new class of models can take everything we've learned from two years of deployments, agentic patterns, debugging techniques, prompting, and apply it to complex problems. With the right abstraction layer, you can express it very token efficiently, and the models can implement it.
 
-Аутпеис 
-аҟны
+</details>
 
+第四个也是最重要的一个，是失败面。阿基米德说过：“给我一个支点，我就能撬动地球。”在我们的情况里，只要有一个稳定的技术栈作为依托、一个可以反复迭代对抗的失败面，我们还没遇到过无法通过迭代解决的问题或约束。最后一个是最难用语言、工具和指令表达出来以帮助模型达到的。目前最好的模型在这方面也只是勉强够用，算是所谓的“智能火花”吧。
 
-ҳара 
-Ҳара 
-зегьы
+<details><summary>Original English</summary>
 
+The fourth and the most important one is a failure surface. Our committees said, "Give me a place to stand, and I will move the earth." And in our case, we haven't met a problem or a constraint that we couldn't iterate ourselves to solving, given a stable stack to build on and a failure surface to iterate against. That last one has been the hardest to put into words and into tooling and instructions that helps models get there. The current best models are still only barely good at this, sparks of intelligence, so to speak.
 
-ҳхы 
-иаҳархәоит
+</details>
 
+不过整个过程包含六个阶段。首先，我们定义任务规格并拆分它。对于 Jeff 来说，这意味着把大约八十万行数据拆成二十万个更小的专用案例，再把每个案例拆成带类型的问题：这是哪种捐赠者、是不是同一个捐赠者，各种需要回答的问题。然后我们确定失败面。在这个案例里，我们先用好模型跑了一小片数据，其中一部分做了人工核对，以此建立一个可以对照失败的基准。在其他案例里，我们会设置自动失败系统、模式检查，也把行为本身作为可衡量的对象。但在动工之前定义好失败面非常关键。
 
-Аҽазышәарақәа
+<details><summary>Original English</summary>
 
+The whole process though involves going through six stages. First, we spec the job and we split it. For Jeff, that means splitting some eight hundred thousand rows into two hundred thousand smaller specialized cases, and each of those cases into typed questions: what kind of donor, one donor, you know, different different questions that needed to get answered. Then we decide the failure surface. In this case, we ran good models on a small slice of the data with some of it being manually checked to set a baseline that we can fail against. In other cases, we've set automated failure systems, we've set schema checks, we've also covered behavior as a thing that we can measure against. But it's very important to have to define a failure surface before you ever start.
 
-Ари 
-ԥхьаҟатәи
+</details>
 
+接下来是有趣的部分。我们先跑最小规模的有界试点来测试架构，一旦有东西开始奏效，就把这些检查移进 rig 里——也就是运行在我们称之为 codon 的有界工作段之间的代码。这些 codon 随后会被复用、独立循环、验证，并按顺序编排。最后，能跑通的管道会被部署到生产环境，在那里慢慢成熟，而中间那部分就是冲浪发生的地方。
 
-аԥеиԥш 
-ауп
+<details><summary>Original English</summary>
 
+But now comes the fun part. We run minimal bounded pilots to test architecture, and once something starts working, we move those checks into rigs, code that runs between bounded work segments that we call codons. These codons are then reused, looped independently, validated, and placed in sequence. Finally, working pipelines get deployed to production where they can slowly mature, and that middle part is where the surfing happens.
 
-алабҿабара. 
-Иҭабуп.
+</details>
+
+我们找到一个能给出扎实结果的架构，把它作为基准，然后把模型和其他一些部件换成更快、更便宜的选项，对照已知的中间结果进行比较，每次收紧成功要求，一步步逼近理想状态，你就看着前沿往外推移。把一个复杂问题拆分成小块，意味着每一块都可以自己移动到最适合它的位置，就像亚当·斯密说的那样。
+
+<details><summary>Original English</summary>
+
+We find an architecture that gives a solid result. We use it as a baseline, and we swap models and some other parts for faster, cheaper options, compare against known intermediates, tighten the requirements for success each time, moving closer and closer to the ideal, and you just watch the frontier move. Being able to break a complex problem into pieces means each piece can move its own. To its own best position, as Adam Smith would say.
+
+</details>
+
+在这样的系统里，本体作为智能和结果之间的中间产物存在，这让它们更容易复用。这就是我说的“即时本体”的另一半含义。它在任务需要时构建，连同凭据一起保留下来，在下一个任务需要同样东西时复用。一旦有了这些，你就能把成本压得更低。你可以跨数据集并行运行它们来扩大规模。
+
+<details><summary>Original English</summary>
+
+In a system like this, ontologies exist as intermediates between intelligence and result, which makes them easier to reuse. That's the other half of what I mean by just-in-time ontologies. It's built when the job needs it, kept with its receipts, and reused when the next job needs the same thing. And once you have those, you can make these things cheaper. You can you can run them in parallel across data sets to scale up.
+
+</details>
+
+我最后要道个歉。答案就是根本不存在本体，至少不存在通用的本体。从来就没有过。好消息是，这使得每一个本体和模式都是有效的，只要你能给它打上标签并保留它周围的上下文。
+
+<details><summary>Original English</summary>
+
+I close with an apology, right? That the answer is there is no ontology, not a universal one, at least. There never was one. The good news is that this makes every ontology and schema valid, as long as you can label and preserve the context around it.
+
+</details>
+
+如果我们能驾驭这种正在我们周围世界里渗透开的廉价智能，我们正迅速走向这样一个未来：任何格式的任何信息都能被发挥出最大的用处。在 Opsbridge，我们正尽一切努力让这个未来成为现实。谢谢大家。
+
+<details><summary>Original English</summary>
+
+And if we can harness this cheap intelligence, is starting to percolate through the world around us. We're rapidly approaching a future where any information in any format is made as useful as it can be. And at Opsbridge, we're working as hard as we can to make that future a reality. Thank you.
 
 </details>
