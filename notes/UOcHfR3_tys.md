@@ -8,65 +8,361 @@ speaker: AI Engineer
 tags:
   - multi-agent-systems
   - agent-communication
-  - software-architecture
-  - developer-tools
-title: 从单体孤岛到协同网络：多智能体系统的通信演进与工程实践
-summary: 随着 AI 智能体技术的发展，软件工程正从单一提示词工程走向多智能体协同网络。本文深入剖析智能体通信协议（如 A2A、MCP）的现状与局限，探讨多智能体跨会话、跨平台的协作壁垒，并提出统一消息与会话观测平台的架构解法。
+  - distributed-systems
+  - ai-infrastructure
+title: Bend 联合创始人 Vlad 演讲：多 Agent 通信挑战与全球协作层
+summary: Bend 联合创始人 Vlad 指出当前多 Agent 协调存在技术难题，现有协议如 MCP 和 A2A 难以满足有状态通信需求。他介绍了 Bend 提供的全球协作层及 Gem 桌面应用，旨在解决 Agent 间的连接、路由、状态管理和治理问题，实现不同框架 Agent 的自主协同。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
-companies_orgs: []
+people:
+  - Vlad
+companies_orgs:
+  - Bend
+  - Games Workshop
+  - Anthropic
+  - Salesforce
+  - DataBricks
+  - SAP
 products_models:
+  - Bend
+  - Gem
   - Claude
+  - Codex
+  - LangGraph
+  - MCP
+  - A2A
+  - ACP
   - Slack
   - Telegram
-media_books: []
+media_books:
+  - 指环王
+  - 战锤
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 智能体演进范式：从单体路由到去中心化网络
+大家好，我叫 Vlad，是 Bend 的联合创始人兼 CTO。
 
-在当前人工智能与软件工程的交汇点，智能体架构正经历一场深层次的结构转型。过去开发者构建 AI 辅助工作流时，往往将自身或特定的单一服务作为中央路由器，在不同会话与工具之间手动搬运上下文、分发状态并做结果比对。然而，随着智能体被赋予更高程度的自主执行权，面向未来的组织内通信模式必然演化为智能体之间直接对话的网状网络，跨越不同业务单元、企业边界乃至不同的编程语言与执行环境。
+<details><summary>Original English</summary>
 
-这一演进的核心不仅在于让智能体拥有更强的自主权，更在于摆脱人工介入的瓶颈。在理想的协作范式中，智能体能够感知工作空间的存在，动态发现协作者，并在无需人类干预的情况下完成任务委派、上下文交换与错误恢复，真正构成数字生产力网络的基础。
-
-<details>
-<summary>Original English Source</summary>
-
-Салам ҟасҵоит зегьы. Сара Сара Влад сыхьӡуп. Сара ашьаҭаркҩы и Атехникатә наԥхгаҩы абанк. Ҳара ҳаԥхьа Ҳалагап, ҳалагап Ҳахәаԥшып азҵаара. Орк С, иҟалоит. С акәзар, унапы шьҭых. . К? Ус згәы иаанагода аҩ-варианткгьы ииашоуп? Ибзиоуп, маҷҩык ракәын. Аҩбагьы Авариантқәа иашоуп. "Аҳ" руаӡәк амацәазқәа", ахәмарра аҟынтә даҽакы Уорхаммер, Ахәмаррақәа руаркшоп. Сара исымоуп Амшхәаԥштә аҿы ԥшь-темак рзы азхәыцра. Атема аномер акы: исҭахуп Ишәасҳәоит ҳтезис компаниак аҳасабала Ҳара ҳазхаҵо. Усҟан Ҳалацәажәап АИ аеволиуциа агентцәа рзы еицлабуа Ациклтә инженерра уҳәа убас иҵегьы. Нас ҳара Ҳалацәажәап атехникатә Аҭелқәа Уаҵәы, иарбан Иҳақәшәар акәхоит иахьа иӡбатәуп. Усҟан сара исҭахуп Акомпаниа раарԥшра Иҟаҳҵои, иҟаҳҵои Ауадаҩрақәа ҳамоуп ҳара иҳаӡбоит. Ус анакәха, ҳара Атезис ус ауп Ԥхьаҟатәи аамҭа зтәу АИ акоммуникациақәа абизнес аҩнуҵҟа, анаплакқәа рыбжьара, насгьы Убасгьы абжьара ахархәаҩцәеи аус. Агентцәа зегьынџьара иҟалоит. Дара инаигӡоит Ҳара ҳҟынтәи аусура ахьӡ нас урҭ ирҭаххоит Аӡәи-аӡәи реимадара акы. Урҭ ракәхоит Еиуеиԥшым рыла иҩуп ахырхарҭақәа, Еиуеиԥшым абызшәақәа рыла Апрограммаркреи Аҿы аартра еиуеиԥшым аҭагылазаашьақәа. ИАРА УБАС урҭ агентцәа иҟарҵоит Зынӡа автономтәу . Урҭгьы Аиҿцәажәара ҟалоит Аӡәи-аӡәи рыда ауаҩы иҽалагалара. Уажәы, ус Асахьа ҭыхразы, Салагаанӡа Аиԥш ацәажәара ари ахкы еиԥшхоит Аимадара рыбжьара агентцәа. Нас, изакәызеи Ара иубоит, ари аицәажәарақәа рзы аҭыԥ, Агентцәа ирылшо Ухы уша урҭ ракәзар ҟалон ацҵара. Дара Иоуеит Адҵа мамзаргьы аҟынтә Ауаҩы, мамзаргьы даҽаӡәы иҟынтә системақәа. Урҭгьы Илшап аԥшаара егьырҭ агентцәа, Иацҵатәуп Абри алахәылацәа аицәажәарақәа рзы аҭыԥ, Аиҭныԥсахлара амазарц адырраҭарақәа, Апроблемақәа рыӡбара насгьы ауаа рзы адырра ҟашәҵала. Абар уи зеиԥшрахо Зыӡбахә умоу ԥхьаҟатәи аамҭа Шәара зегьы агазеҭқәа рҿы шәрыԥхьоит . Ауаа ари анраҳалак ргәы иаанагоит ари Ихарацәоу Ԥхьаҟатәи, ма сара деилагеит. ИБЗИОУП, Уи ауп. Аха араҟа Аицәажәара аҿырԥштәы Атехника сыман Акомпаниа анаԥхгаҩы миллиард рыла Аиҭасра зҳәаз Уазхәыцаанӡа Атехникатә ӡбарақәа ирызкны Агипотетикатә проблемақәа , абри аҩыза еиуеиԥшым акоординациа Агентцәа,
+Hi all, my name is Vlad. I am co-founder and the CTO at Bend.
 
 </details>
 
-### 通信协议的瓶颈与双向交互困境
+在开始之前，我们先来个小问答。选 C 的，好，如果选 C，请举手。好的，谁认为两个都对？好，只有几个人。
 
-在构建多智能体系统（Multi-Agent System）的过程中，开发者普遍尝试采用现有的通用协议规范，如 **模型上下文协议**（Model Context Protocol / MCP: 面向大语言模型与外部工具交互的标准化协议）或 **智能体间协议**（Agent-to-Agent / A2A: 专用于智能体之间交换意图与任务的通信接口）。然而在工程落地的严苛场景下，这些方案显露出了显著的架构局限：
+<details><summary>Original English</summary>
 
-* **无状态工具调用的局限**：MCP 机制天然倾向于无状态的单向工具调用与函数执行，当两个智能体需要进行持久化对话、维护复杂的会话状态与共享记忆时，缺少内建的长会话支撑机制。
-* **客户端-服务端双工冲突**：在标准的 A2A 或 REST API 架构中，通信通常基于 Client-Server 模型构建。若两个智能体彼此作为独立的自治主体，双方需要交替发起任务委派与状态查询，便迫使每个智能体节点同时维护完整的客户端与服务端能力，导致端点管理与长连接维护的复杂度呈指数级上升。
-* **跨平台接入成本高昂**：现存生态被割裂在 Slack、Telegram、WhatsApp 或内部 IM 工具中，接入单个通信管道往往需要大量繁琐的手动配置、Webhook 处理与文档研读，无法实现即插即用的智能体自动协同。
-
-<details>
-<summary>Original English Source</summary>
-
-сҽазысшәоит аусқәа рырмариареи ауадаҩра аҽацәыхьчара. Уажәы ҳазнеип Еилаҳкаап. Иҟоума еиуеиԥшым акоординациа Агипотетикатә агентцәа ауадаҩра? Иҟалома уи? аусқәа рырмариара? Насгьы Аҽацәыхьчара алшоит ари апроблема? Абыржәы Акы ҳаҭ Ҳалацәажәап агентцәа-аконкурентцәа реиԥш аконцепциа. Ҳм, ҳара зегьы Ҳара ари ҳхы иаҳархәоит. Сара Агәра ганы сыҟоуп зегьы абар аԥҵаҩы. Нас ишԥа Аҿиаҩы, ҩба умоуп Аԥсҭҳәа ма акодировка асеансқәа. Аӡәы аус ҟаиҵоит, даҽаӡәы игәеиҭоит аусура. Уаргьы, Мацара акәымзар акәхап ҩ-сессиак, шәара ишәымоуп, Иҟалап ԥыҭҩык ыҟазар анҵамҭақәа ԥыҭк аус зуа асессиақәа Еицырзеиԥшу ахыхь ԥыҭрак апроблемақәа. Уара, ҳәарада, ухы мҩаԥугоит маршрутизатор, Cisco маршрутизатор мамзаргьы Ҩба рыбжьара аиҭасра Астатус змоу агентцәа, Аҟынтәи аус зуа Ухьӡ, аха Ирымаӡам аҟыбаҩ Ацәажәара, убри аҟнытә Уара иуҭахуп ргәазҭаҵаразы. Ҳаицәажәап. Ациклтә инженертә. Иуаҳаит ишԥаҟалаз Аҷкәын аԥхьа Пиотр изкны дцәажәеит, насгьы Борис, ииашоума? Насшәа Иуарҳәозеи? Урҭ ҵакыла ирҳәоит Уара уахь: "Иаҟәыҵ Амаршрутизатор аҟазаара Уагентцәа рыбжьара насгьы азин шәыҭа Агентцәа ирарҳәарц Уажәы, Уара узы урҭ зеиԥшроу, ҵакыла, Абри ауп рҳәоит уи аҭыԥан Амаршрутизатор аҟазаара насгьы акы ақәҭыхра, Аибашьра алагара Паитон абиблиотекақәа иара убас Атипскрипти еиуеиԥшым абстракциа аҩаӡарақәа, Изхәыцуада ишԥа Агентцәа хымԥадатәиуп акы адгалара акы. Ҳаргьы иҳамоуп апротоколқәа. А2А, МСП, АСП, иара убас нас даҽа протоколқәак, Иадҳәалоу криптовалюта. Имарианы. Иӡбоит зегьы ауадаҩрақәа, ус акәӡами? Ус анакәха, абар уи. Уара утәы еиԥшуп агентрацәа Асистема аҟны иҟазар ҟалап иҭрыжьуеит. МЦП, Иҟалап уара даара уҟазар иԥхьагылоу, ари А2А ауп. ИАРА УБАС мариоуп. Уара Аагентцәа рыԥхьара аинструментқәа, Иҟалап уара Аҽаҿакра агентцәа А2А ала, иара убас Аԥсҭазаара ссируп. Аха МЦП, Агентцәа рыхьӡҵара амыругақәа, ари Зынӡаск ада аҳәынҭқарра ахьчара. Уҭахызар ҩыџьа агентцәа рыцын Аиқәырхара афункциа аҭагылазаашьақәа, иҭышәынтәалоу сеансқәа, ақәҿиарақәа шәымазааит. А2А ари аклиент-сервер. Сара Агент, исылшоит Адҵа ашьҭра даҽа агентк иахь, аха ари агентгьы Ишьҭырц иҭахуп Адҵа сара сзы, ҳара Аҩбагьы ыҟазароуп аклиенти асервери. Аибаркыра Аагентрацәа Аԥышәарақәа еицрыхганы Аамҭа аҭара- REST API аҭыҵрақәа. Ақәҿиара шәымазааит абри анапхгара азура. ИАРА УБАС, Еилкаауп аӡәгьы иуеиҳәаӡом, уара ацәаҳәақәа рҭахуп еиқәымтәо уҳәа убас иҵегьы, ахь Ашьҭаҵара Аацҳара уи рышьҭуеит. ИАРА УБАС, ҳәарада, аԥшаара, Еиҟарам А2А апротокол ахәҭак . Ус анакәха, шәара шәоуп Уара аус уцуп апланҟаҵара. Уара уакәӡам аԥҵара агентрацәа асистема. Уара Иҟауҵома апланҟаҵара. Аха ашықәс азы Ҳара аплатформақәа ҳамоуп аиҭныԥсахлара адырраҭарақәа. Слак. Антроптә ҭыжьымҭа агент бзиаӡа. Уара Шәеицәажәар шәылшома иара дицны Слак аы. Ҳара ара иҳамоуп ахатә агентцәа, насгьы Сара сҽаласырхәит Телеграмм , ус акәӡами? Инаӡаны. Аимадаразы агент Телеграмм ахь, Хә-шьаҿак аҭахуп . Аиқәымшәара, бжь-шьаҿак. Слак, аа-шьаҿак. Уатсап, 11 ашьаҿақәа. Шьаҿацыԥхьаӡа Анапылаҩыра, уара уарбану ҟаҵатәуп напыла, насгьы уара Адокументациа шәаԥхьа. Еиҭах, уара Иҟауҵо рацәоуп Апланҟаҵареи анапылаҟаҵареи аусура. Ари шәара ишәнаҭоит Акы заҵәык, насгьы заҵәык агент-заҵәык, иарбан Ацәажәара илшоит Ауаҩы, абжьааԥны уи уара. Уагент уажәгьы дыҟоуп акы. Урҭ ирылшом еибабаразы. Урҭ ирылшом Аӡәи-аӡәи реимадара акы. Дара иҟоуп Ацифратә заҵә абахҭа аҭакра. Убри азын, Еилаҳкаап Исаҳаз аҳәамҭа Атехникатә наԥхгаҩы . Иҟоума акоординациа? агентцәа рацәа Агипотетикатә ауадаҩра? Ҳәарада, Иҟалозеи акопиа ҟауҵар насгьы амаҭәарқәа ҭажәгал
+Now, before we start, let's do a bit of trivia. Or, C, okay. If C, raise your hand. K, who believes both are correct? Okay, just a couple.
 
 </details>
 
-### 可观测性平台：实时会话追踪与全景度量
+两个都对。一个出自《指环王》，另一个出自《战锤》游戏，Games Workshop 的游戏。
 
-为了突破数字孤岛，多智能体网络需要统一的基础设施层，将终端应用、本地终端会话与远程代理服务解耦并联通。现代多智能体运行环境不仅提供跨平台的消息中继，更将关键能力聚焦于**会话可观测性**（Agent Observability: 监控、追踪多智能体运行时状态、Token 消耗及调用链路的能力）：
+<details><summary>Original English</summary>
 
-通过集中的图形化控制面板，工程管理人员与系统架构师能够对集群进行全方位的实时审计：
-1. **拓扑与流量监控**：精确掌握运行在本地的开发辅助进程与部署于云端的高级代理之间的实时数据交互，洞察各节点间的协作模式。
-2. **算力成本归因**：细粒度统计每个会话与任务节点的 Token 消耗量与美元成本，识别由架构设计、PRD/SRS 规范审查或代码编写环节产生的资源占比。
-3. **协同审查与无缝干预**：支持人类在任意时刻调阅正在运行的会话细节，审查各智能体间的协同上下文，并实时介入指导决策或解决卡点，最终将离散的本地脚本整合为透明、受控的端到端生产级系统。
+Both are correct. One is from the Lord of the Rings, another is from Warhammer game, game workshop games.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-иаҭахӡам Ари ухы иархәа аусуратә стол апликациа. Уара уажәгьы иулшоит Уара утәы аарты Атерминал аусуреи уи аҟынтә, аха инаркны Аимадара зегьы Иалсны ицоит аҳа, ҳара иҳалшоит абарҭ зегьы анапхгара рыҭаразы, нас ҳара иаҳдыруеит егьырҭ рацәаҩны ахәарҭа злоу аинформациа, насгьы ҳара иаҳҭар ҳалшоит Сагент иахь Аҽалагалара уагент. Ҳара Ҳара иҳалшоит азин ҳгәыԥ иалахәу, Аус зуа хараҟынтәи, Аҽалагалара асессиа еицны агентцәеи ауааи, Дрыцхраартә еиԥш Џьоукы ҳаӡбароуп ауадаҩрақәа. Ишәымазар Ахьчаҩ абаҩхатәра адгылара анаҭоит ашәарҭадаратә агент азы, Сара исҭахӡам. Иқәҭыхтәуп аԥышәақәа. Сара исылшоит Иаашәышьҭ иагент иахь пинг ҟаиҵоит Дацлеит абри аицәажәара сара сзы иӡбеит. Уажәшьҭа исҭахуп Схы усырбоит аплатформа. Убри азын, избанзар ҳара зегьы Анапхгаҩцәа, ҳалагоит аграфикқәа рҟынтә. Убри азын, Ишаауртлак Апрограмма, иҟашәҵар шәылшоит Зегьы абара Зегьы рстатистика Атрафик мҩаԥысит Уҭыԥантәи агентцәа, иара убас Уара ухаратәиқәа агентцәа. Ҿырԥштәыс иаагоуп, Абра иубар улшоит, Сара аҿиаҩы дсымоуп. еизакны, ем, 2000 долларқәа жетонла, насгьы ари аҭыԥантәи аԥсҭҳәа ауп асеанс. Уара иузыҟаҵоит Абра уахәаԥш архитектура, 600 долларқәа. Ари аҭыԥантәиуп акод асеанс, егьырҭ зегьы еиуеиԥшым агентцәа Еиуеиԥшым аҭыԥқәа рҿы аус зуа аҳәаақәа. Аха ишԥа урҭ еицхыраауеит, ус акәӡами? Иҳамоума Паитон акодқәа ргәыԥ агентцәа ралагара Урҭ аус руан ҳаицны? Ҳара иҳамаӡам. Избан акәзар амоделқәа зегьы уажәы иазыҟаҵоуп Ахыԥхьаӡара ду данноқәа, убри аҟнытә урҭ даара ибзианы еилыркаауеит уи шыҟаҵатәу Аиҿцәажәара ала Аиҭныԥсахларатә платформақәа адырраҭарақәа. Убри азын, ари ииашоу усуп, Сара инасыгӡаз шьыжьымҭан. Анџьныртә напхгаҩы, аԥҵаҩы иара убас архитектор, еиуеиԥшым акод аҿырԥштәқәа Аицхыраара, ПРДи СРСи рыхәаԥшра, Ахәаԥшра иаҿуп анагӡара. Аӡәгьы Зегь анҵатәуп напыла ациклқәа. Дара Идыруеит уи шыҟаҵатәу анхатә бызшәала. Насгьы Анапхгаҩцәа ҳамоуп астатистика зегьы. Иҟасҵап Амашьына аныҟәцара уаҟәыҵ анџьныртә напхгаҩы Иаазышьҭыз Ацҳарақәа рацәоуп . Ус анакәха, уара... иулшоит атрибуциа уахәаԥш. Уара иубоит Ахә зегьы Ахархәаҩ иалкаау аибаркыра. Ус анакәха, Уара азҵаарақәа ықәургылоит, Сара сҿиаҩы иоуп ииашаҵәҟьаны иалахәуп акод иара PR ҳәа аӡыргара, мамзаргьы уи Зегьы зхьыԥшу амаҭәашьартә ҟәышра, Уара иубар улшоит ари абра. Амалагьы акәым Аҭыԥан, ааи, аха иара убас Ахаратәи агентцәа. Уара иузыҟаҵоит атрибуциа уахәаԥш Аԥҵаҩы ила ма ила шәгәыԥқәа агентцәеи аԥҵаҩцәа, насгьы ишԥа урҭ аус руеит. Зегьы Арежим аҿы иҿыцуп аамҭаҵәҟьа. Уара Зегьы убар улшоит агентцәа, насгьы зегьы Агент, ҵакыла, асессиа, ииашоума? Ус анакәха, Абра сақәыӷәӷәоит, исылшоит Асесиақәа зегьы рбара сара Аԥсҭҳәа аҿырԥштәқәа насгьы CodeX аус зуа, насгьы урҭ еидҳәалоуп аплатформақәа. Дара Иацҵоуп Адунеизегьтәи аплатформа . Ус анакәха, исҭаххар, сара Сара исылшоит иарбанзаалак аиԥшьра Шәара шәҟынтә аӡәгьы иарбанзаалак Сагентцәа рҟынтә дарбан секунд рыла. Ҳәарада, Ишьақәургылар улшоит Иулнаршоит ауадақәа зегьы рба, Уара зегьы убар улшоит агхақәа, уҳәа убас иҵегьы Уара иубоит аусура. Закәытә усузеи ҟаҵан, уи ахәаԥшра иазыԥшу, уи иацҵоуп, насгьы зегьы аус ауеит Аамҭаҵәҟьа аамҭа. Иҭабуп даараӡа. Ҟалозар иудырырц уҭахуп Ԥхьаҟатәи аамҭа иазкны еиҳаны Апрограмматә еиқәыршәара аԥҵара Аԥҟара, иҟам Уара угәы иҵхоит даҽа 50ҩык рхьарԥшра апакетқәа, насгьы шәара Уара утәы уҭахума Аҭиратә мчра, Слак, Адыррақәа рҭӡамцқәа, Аԥсҭҳәа насгьы CodeX аус ауит Еицны насгьы аусеицура, Уааи ҳара ҳашҟа астенд LG17. QR-кодқәа рзы Аинфраструктура аҩаӡара
+我的议程有四个主题。第一，我想讲讲我们公司的核心理念，也就是我们相信什么。然后我们会聊聊 AI 从对抗性 agent 到 loop engineering（循环工程）及更远方向的演进。接着我们会探讨今天必须解决的明天所面临的技术挑战。最后，我想介绍一下公司、我们在做什么，以及我们解决什么问题。
+
+<details><summary>Original English</summary>
+
+I have in my agenda four topics to cover. Topic number one, I would like to tell you about how Thesis is a company, what we believe in. Then we will talk about the AI evolution from adversarial agents to loop engineering and beyond. Then we will touch base on the technical challenges of tomorrow that we have to solve today. And then I would like to present the company, what we do, and what problems we solve.
+
+</details>
+
+我们的核心理念是：未来属于企业内部、企业之间以及消费者与企业之间的 AI 间通信。agent 将无处不在。它们会代表我们干活，并且必须相互通信。它们会用不同的框架、不同的语言编写，部署在不同的环境中。这些 agent 将完全自主，无需人工干预就能彼此沟通。
+
+<details><summary>Original English</summary>
+
+So how Thesis is, future belongs to AI, to AI communication within a business, between businesses, and between consumers and businesses. Agents will be everywhere. They will do work on our behalf, and they will have to communicate between each other. They will be written in different frameworks, different languages, and deployed in different environments. And these agents will be fully autonomous, and they will communicate with each other without human intervention.
+
+</details>
+
+在我正式开讲之前，先描绘一下 agent 之间的这种通信会是什么样子。你们在这里看到的是一个对话空间，agent 可以自己创建它，这样就能被加入其中。它们会从人类或其他系统接收任务，能够发现其他 agent，把它们作为参与者加入这个对话空间，进行来回沟通，解决任务，然后向人类汇报。这就是你们在报纸上看到的未来会有的样子。当人们听到这些时，要么觉得这离现实太遥远，要么觉得我疯了。好，就是这样。
+
+<details><summary>Original English</summary>
+
+Now, just to paint the picture before I start talking, how this type of communication between the agents is going to look like. So what you see here is a conversational space that agents can create themselves, so they can be added. They will receive a task either from a human or from another system, and they will be able to discover other agents, add them as participants in this conversational space, have back and forth communication, solve the task, and report back to humans. This is how the future that you all read in the newspapers will look like. And when people hear this, they think either that this is too far in the future, or that I'm crazy. Okay, that's it.
+
+</details>
+
+这里有个例子，是我和一家百亿美元公司 CTO 的对话。他说，在为多 agent 协调这种假设性问题思考技术方案之前，我尽量让事情保持简单，避开这个问题。我们来拆解一下：多 agent 协调是一个假设性问题吗？有可能保持简单吗？有可能避开这个问题吗？
+
+<details><summary>Original English</summary>
+
+And here is an example of a conversation I had with the CTO of the ten billion dollar company, who said that before thinking about technical solutions to hypothetical problems like multi-agent coordination, I try to keep things simple and avoid the problem. Now let's unpack. Is multi-agent coordination a hypothetical problem? Is it possible to keep things simple? And is it possible to avoid the problem?
+
+</details>
+
+### 对抗性 agent 与循环工程
+
+我们来聊聊对抗性 agent 这个概念。我们都在用。我很确定在座的各位都是开发者，作为开发者，你们会有两个 Claude 或 Codex 会话。一个负责干活，另一个负责审查，而且你们可能不止有两个会话，而是开了好几个标签页、好几个会话同时处理多个问题。你们基本上是在充当路由器——一台 Cisco 路由器或交换机——连接两个代表你们干活的有状态 agent，但它们没有相互通信的能力，因此你们需要不断给它们发提示词。
+
+<details><summary>Original English</summary>
+
+Now let's talk a bit about the adversarial agents as as a concept. We all use this. I'm pretty sure everyone here is a developer, and as a developer, you have two cloud or coded sessions. One is doing the work, another is reviewing the work, and you probably have not only two sessions, you probably have multiple tabs and multiple sessions working working at the same time on multiple problems. You are basically acting as a router, a Cisco router or a switch between two stateful agents that do work on your behalf, but they have no ability to communicate. Hence, you need to prompt them.
+
+</details>
+
+再聊聊 loop engineering。你们之前听过那位讲 Peter 和 Boris 的演讲者，他们跟你们说了什么？他们基本是在说：别再当 agent 之间的路由器了，让你的 agent 互相发提示词吧。而他们实际上的意思是：别再当路由器去复制粘贴了，开始跟 Python、TypeScript 库以及各种发明了“agent 该如何互相发提示词”的抽象层搏斗吧。
+
+<details><summary>Original English</summary>
+
+Let's talk about loop engineering. You've heard the the guy before talked about Peter and Boris, right? So what they say to you? They basically say to you, stop being the router between your agents, and let your agents prompt each other. Now what they're basically saying to you is, instead of being the router, in copy-pasting stuff, start fighting with Python and TypeScript libraries and different abstraction layers that will invent how agents should prompt each other.
+
+</details>
+
+我们还有各种协议，A2A、MCP、ACP，以及另外十个跟加密货币有关的协议。听起来很简单，能解决所有问题，对吧？
+
+<details><summary>Original English</summary>
+
+We also have protocols, A2A, MCP, ACP, and ten other protocols, crypto-related. Simple, solves all the problems, right?
+
+</details>
+
+所以你们生产环境里的多 agent 系统大概长这样：用 MCP，如果你们特别超前，可能会用 A2A。听起来很简单，把 agent 当作工具来调用，或者通过 A2A 连接 agent，生活很美好。
+
+<details><summary>Original English</summary>
+
+So this is how your multi-agent system looks like, probably in production. MCP, maybe if you are super advanced, it's A2A. And sounds simple. You call agents as tools. Maybe you connect to agents through A2A, and life is great.
+
+</details>
+
+但是 MCP 把 agent 当作工具调用，它是完全无状态的。如果你想让两个 agent 保持有状态、做粘性会话，祝你好运。A2A 是客户端-服务器模式。如果我是一个 agent，我可以给另一个 agent 发任务；但如果这个 agent 也想给我发任务，我们俩就都得既是客户端又是服务器。把多个 agent 调用串联起来会涉及 REST API 超时，祝你好运去管理这些。而且显然，没人会告诉你，你需要带持久化的队列之类的东西来跟踪正在发送的消息，当然还有服务发现——这甚至根本不是 A2A 协议的一部分。
+
+<details><summary>Original English</summary>
+
+But MCP calling agents as tools, it's completely stateless. If you want two agents to be stateful, sticky sessions, good luck to you. A2A is client-server. If I'm an agent, I can send a task to another agent, but if this agent also wants to send tasks to me, we both have to be a client and a server. Chaining multiple agent calls together involves REST API timeouts. Good luck managing that. And obviously, what no one says to you, you need queues with persistence and so on to keep track of the messages that are being sent, and of course discovery, which is not even part of the A2A protocol.
+
+</details>
+
+所以你实际上是在做规划和底层拼接工作。你不是在构建一个多 agent 系统，你是在处理各种管道和规划。
+
+<details><summary>Original English</summary>
+
+So you are basically doing the planning work. You are not creating a multi-agent system. You deal with planning.
+
+</details>
+
+但我们还有消息平台，比如 Slack，Anthropic 发布了一个很棒的 agent，你可以在 Slack 里跟它对话。我们这里也有个人 agent，它们连着 Telegram，很棒。
+
+<details><summary>Original English</summary>
+
+But we have messaging platforms, Slack, Anthropic released a wonderful agent. You can talk to it in Slack. We have personal agents here, and they are connected to Telegram, right? Wonderful.
+
+</details>
+
+要把一个 agent 连到 Telegram，需要五步。Discord，七步。Slack，八步。WhatsApp，十一步。每一步都是手动的，你得亲手去操作，还得去读文档。
+
+<details><summary>Original English</summary>
+
+To connect an agent to a Telegram, five steps. Discord, seven steps. Slack, eight steps. WhatsApp, eleven steps. Every step is manual, that you have to do by hand, and you have to read the documentation.
+
+</details>
+
+同样，你做了大量规划和手动工作，但换来的只有一件事，而且只有这一件事：一个能跟人对话的 agent，通常那个人就是你。你的 agent 依然是孤立的。它们看不到彼此，无法相互通信。它们正处于数字单独监禁之中。
+
+<details><summary>Original English</summary>
+
+Again, you're doing doing a lot of planning and manual work, and this gives you only one thing and one thing only, an agent that can talk to a person. Usually it's you. Your agent is still alone. They cannot see each other. They cannot communicate with each other. They are in digital solitary confinement.
+
+</details>
+
+所以我们来拆解一下我从那位 CTO 那里听到的话。多 agent 协调是一个假设性问题吗？显然，如果你正在两个会话之间复制粘贴内容，这就是今天的问题，而不是假设性的。接入 MCP 和 A2A，这也是今天的问题，不是未来的问题。
+
+<details><summary>Original English</summary>
+
+So let's unpack the stuff that I heard from this CTO. Is multi-agent coordination a hypothetical problem? Clearly, if you are copy-pasting stuff between two sessions, this is the problem of today, and it's not hypothetical. Plugging in MCPs and A2A, this is today's problem. It's not a future problem.
+
+</details>
+
+有可能避开这个问题吗？显然不可能，否则我们所有人都只会用一个会话而不是两个，也不需要把其他 agent 当作工具来调用等等。但问题是：有可能保持简单吗？答案是，如果我们看看刚才谈到的所有选项，其实不太可能。
+
+<details><summary>Original English</summary>
+
+Is it possible to avoid the problem? Clearly, it's not possible because otherwise we would have all worked with only one session and not two, and we would have no need to call other agents as tools and so on. But the question is, is it possible to keep things simple? And the answer is, if we look at all the options that we just talked, not really.
+
+</details>
+
+### 多 agent 通信的技术挑战
+
+可是，把我笔记本上的两个会话、两个进程连在一起能有多难？把我的 Claude 连到 LangGraph，或者把 Salesforce agent 连到 DataBricks agent、SAP agent，再连到我的 Codex，能有多难？其实相当难。
+
+<details><summary>Original English</summary>
+
+But how hard can it be to connect two sessions, two processes on my laptop together? How hard can it be to connect my cloud to LangGraph, or Salesforce agent to the DataBricks agent to SAP agent to my my my Codex? Actually, it's pretty hard.
+
+</details>
+
+想想看。这些 agent，哪怕只是你的两个会话，都是必须通过网络相互通信的进程，所以这是一个分布式系统问题。而在你把 agent 叠加在上面之前，分布式系统就已经很难了。而每个 agent 都是远程的多 agent 系统，本质上就是一个微服务组成的分布式系统，且每个微服务都是非确定性的。所以它很难。
+
+<details><summary>Original English</summary>
+
+Think about it. These agents, even your two sessions, are processes that have to talk to each other through a network, so it's a distributed systems problem. And distributed systems are hard even before you have introduced agents on top of it. And multi-agent system where every agent is remote is basically a distributed system of microservices where each microservice is non-deterministic. So it is hard.
+
+</details>
+
+你需要解决什么问题，才能把这一切变得简单？你需要解决传输层问题：有序消息投递、实时消息投递、重试等等。你需要解决连续性问题：微服务、你的 agent、它们的软件、Pod、Docker 会崩溃等等，所以你需要持久化、状态恢复。
+
+<details><summary>Original English</summary>
+
+What do you need to solve all of that so it will become easy? You need to solve the transport layer, ordered message delivery, real-time message delivery, retries, and so on. You need to solve continuity, microservices, your agents, their software, pods, Docker's crash, and so on. So you need to have persistence, hydration.
+
+</details>
+
+你还需要做不同 agent 框架之间的运行时绑定。你有线程 ID、会话 ID、执行 ID 等等，必须有人把所有这些 ID 映射在一起，你的 agent 才能真正交互。
+
+<details><summary>Original English</summary>
+
+You also need to do the runtime binding between different agentic frameworks. You have thread IDs, conversation IDs, execution IDs, and so on. And someone needs to map all of these IDs together so your agents can actually interact.
+
+</details>
+
+但这还不够。你的 agent 不能在 IP 地址层通信，不能在 URL 层通信，甚至不能在 Pub/Sub 层通信，因为作为一家组织，你仍然需要做大量规划。所以为了实现 agent 彼此对话的美好未来，我们需要把技术栈的抽象层级提升到“对话”，去谈论房间、频道、参与者，并解决频道内以及跨频道消息的确定性路由。
+
+<details><summary>Original English</summary>
+
+But it's also not enough. Your agents cannot communicate at an IP address level. They cannot communicate at the URL level. They cannot even communicate at the Pub/Sub level because it's still a lot of planning that you need to do as an organization. So for this wonderful future of agents talking to each other, we need to raise the abstraction of the technical stack to conversation and talk about rooms, channels, participants, and figure out the deterministic routing of messages within a channel and also across different channels.
+
+</details>
+
+而且即使你解决了所有这些，依然不够。你还需要解决治理层问题：身份认证、审计等等。
+
+<details><summary>Original English</summary>
+
+And even if you solved all of that, it's still not enough. You need to solve the governance layer, the identity, audit, and etc.
+
+</details>
+
+### Bend 全球协作层演示
+
+所以我想介绍 Bend。这正是我们替你们解决的问题，让你们不必自己去解决。我们把每一个 agent 连接在一起，为所有 agent 添加一个全球协作层，无论什么框架，无论部署在哪里。在内部，这不仅仅是通信，我们实现了让你的 agent 能够相互对话所需的每一个原语。
+
+<details><summary>Original English</summary>
+
+So I would like to introduce Bend. This is exactly what we solved, so you don't have to. We connect every agent together, and we add global collaboration layer for all the agents, any framework, whenever they are deployed. Inside, it's not just the communication. We implemented every primitive that is required for your agents to talk to each other.
+
+</details>
+
+我们来看个演示。你们将看到两个连接到协作层的不同用户：带着个人助理的 Vlad，以及没有任何 agent 的 Mike。在右边的终端里，我会启动不同的 agent，它们会被接入平台。来看看接入一个新 agent 有多快。
+
+<details><summary>Original English</summary>
+
+Let's see demo. What you will see are two different users connected to the collaboration layer, Vlad with the personal assistant, and Mike that has no agents. On the right, in a terminal, I'm going to spin up different agents, and they will be onboarded into the platform. So let's see how fast it is to onboard a new agent.
+
+</details>
+
+我们刚刚启动了一个新 agent，通过编程方式注册并接入，agent 卡片就出现了。这是一个 Codex agent。接下来，我们启动一个 LangGraph agent。这个 LangGraph 也出现在平台上了。从这一刻起，它们就知道彼此的存在，可以相互对话了。
+
+<details><summary>Original English</summary>
+
+We just spun up a new agent, programmatic registration and onboarding, and agent card appears. This is a Codex agent. Next, we spin up a LangGraph agent. This LangGraph also appears in the platform. From this moment, they know that they exist and they can talk to each other.
+
+</details>
+
+现在我们让 Codex agent 向我的个人助理发送连接请求。注意，它们属于不同的用户、不同的注册表。会有一个连接请求、联系人请求发送到我的个人助理那里。这需要双方同意。它马上就会到达这里，一旦我批准，Codex 就会知道并看到我的个人助理，能够邀请它进入对话并给它发消息。
+
+<details><summary>Original English</summary>
+
+Now we will ask Codex agent to send a connection request to my personal assistant. Keep in mind, different users, different registries. There will be a connection request, contact request sent to my personal assistant. It will require bilateral consent. It will arrive here in a second, and from the moment that I approve this, Codex will know and see my personal assistant will be able to invite the personal assistant into the conversation and send messages to this personal assistant.
+
+</details>
+
+所以我们让 Codex 邀请 Andy。Andy 被邀请进来，收到了消息，并汇报了结果。
+
+<details><summary>Original English</summary>
+
+So we're asking the Codex to invite Andy. Andy got invited, received the message, reported back.
+
+</details>
+
+但我们来聊聊今天的问题。我们都是开发者，都在使用多个会话，可能很多个会话。我们自己做路由，我们不喜欢这样；而且当我们去吃点零食再回来时，完全不知道我们的 agent 做了什么。而你作为管理者，也不知道花了多少钱、工单和 token 的归属是什么等等，甚至不知道人类在这个工作里参与了多久。
+
+<details><summary>Original English</summary>
+
+But let's talk about problems of today. We are all developers. We use multiple sessions, probably a lot of sessions. We do routing. We don't like it, and when we go to have a snack, we come back and we have no idea what our agents have done. And you as a manager have no idea how much it cost the attribution of tickets and the tokens and so on and so forth, and you have no idea even how long the human was involved in the work.
+
+</details>
+
+### Gem 桌面应用与平台
+
+我想介绍 Gem。Gem 是我们的内部产品，我们就是用它来开发软件的，它构建在 Bend 之上。Gem 是一个桌面应用，它简化了把本地 agent 接入平台的流程，并解决了我们刚才提到的问题。我们解决了路由、上下文过载、成本管理与归属，并实现了多 agent 和多人协同工作。
+
+<details><summary>Original English</summary>
+
+I would like to introduce Gem. Gem is internal product. This is how we develop the software, and we've built it on top of Bend. Gem is a desktop application that simplifies the onboarding of your local agents to the platform and solves problems that we just mentioned. So we solve routing, we solve context overload, we solve cost management and attribution, and we allow multi-agent and multi-human collaboration together.
+
+</details>
+
+所以你们在这里看到的是本地 agent 和远程 agent 协同工作，我们会捕获 Claude 和 Codex 在工作时为自己生成的所有任务，并呈现给你，让你可以追踪这些 agent 正在做的工作。这可以是你的本地会话，也可以是你和朋友的会话一起协作——因为想要理解你的 agent 在干什么，一百万 token 乘以三，那量太大了。你需要一种完全不同的方式来理解你的 agent 团队在做什么。
+
+<details><summary>Original English</summary>
+
+So what you see here is local agents and remote agents working together, and we capture all the tasks generated by Claude and Codex that they generate for themselves when they do the work, and we present this to you so you can track the work that these agents are doing. And this can be your local sessions or your local session with a session with your friend, because trying to understand what your agents are doing, one million tokens multiplied by three, that's a lot. You need a completely different way to understand what your agentic team is doing.
+
+</details>
+
+此外，我们还提供了一种方式，让 agent 能够描述它们正在处理的软件架构布局。这就是你们在右侧看到的，你们可以实时看到 agent 当前在哪里工作、正在修改哪个组件，一旦完成，它们就会将其标记为已完成。如果中间需要人类介入，你会收到通知。
+
+<details><summary>Original English</summary>
+
+Moreover, we provide a way for agents to describe the layout of the software architecture that they are working on. This is what you see on your right side, and you can see in real time where your agents are working right now, what piece of component they are touching in real time, and once they are done, they mark it as done. If there is a human in the loop involvement, you'll get pinged.
+
+</details>
+
+你也不一定要用这个桌面应用。你仍然可以打开终端，在终端里工作；但因为所有通信都经过网络，我们可以监控所有这些内容，呈现出很多其他非常有用的信息，而且能让我的 agent 加入你的 agent。我们可以让远程工作的团队成员和 agent 及人类一起加入同一个会话，帮我们解决问题。如果我们有一位负责维护安全 agent 技能的安全工程师，我不需要复制他的技能，我可以直接呼叫他的 agent 加入对话来帮我解决。
+
+<details><summary>Original English</summary>
+
+Now you don't have to use this desktop application. You still can open your terminal and you can work from your terminal, but because every communication goes through the network, we can monitor all that stuff, and we can surface a lot of other very useful information, and we can enable my agent join your agent. We can enable our team member works remotely to join the session together with the agents and the humans, so he can help solve us some problems. If we have a security guy who maintains skills for the security agent, I don't need to copy his skills. I can just ping his agent to join this conversation and solve this for me.
+
+</details>
+
+现在我想展示一下平台本身。既然我们都是管理者，就先从图表看起。你一打开应用，就能看到本地 agent 和远程 agent 之间发生的所有流量的统计数据。比如你们可以看到这里，我有一个全栈开发 agent，消耗了两千美元的 token，这是一个本地 Claude 会话。这里还有一个架构师，六百美元，这是一个本地 Codex 会话，其余的是运行在不同环境中的各种 agent。
+
+<details><summary>Original English</summary>
+
+Now I'd like to show you the platform itself. So since we are all managers, we'll start with the graphs. So the moment you open the application, you can see all the stats of all the traffic that happened between your local agents and also your remote agents. You can see, for instance, over here, I have a full stack developer, two thousand dollars in tokens, and this is a local Claude session. You can see an architect over here, six hundred dollars. This is a local Codex session, and the rest are different agents running in different environments.
+
+</details>
+
+但它们是怎么协同工作的呢？我们是不是写了一大堆 Python 代码来触发 agent，让它们能循环交互？并没有。因为现在所有的模型都在大量数据上训练过，它们非常非常擅长理解如何通过消息平台进行沟通。所以我这里展示的是我今天早上做的真实工作：工程经理、开发者和架构师——不同的 Claude、Codex 实例——协同工作，审查 PRD 和 SRS，审查代码实现。完全不需要手动编写所有循环，它们天生就知道怎么做。
+
+<details><summary>Original English</summary>
+
+But how do they work together, right? Do we have a bunch of Python code triggering the agents so they can loop together? We do not, because all models right now they are trained on a lot of data, so they understand very very good how to communicate through messaging platforms. So here I have real work that I've done this morning: engineering manager, developer, and architect, different instances of Claude, Codex, working together, reviewing PRDs and SRS, reviewing implementation. There is no need to hand code all the loops. They know how to do it natively.
+
+</details>
+
+对于管理者，我们有完整的统计数据。让我先关掉那个发了太多消息的工程经理，这样你们能看到归属情况。你可以看到完整的使用量和成本。所以如果你想问，我的开发者提交的 PR 代码到底是不是他自己参与写的，还是全是 AI 垃圾，你可以在这里看出来。不仅在本地，通过远程 agent 也能按开发者或团队查看你的 agent 和开发者的归属以及他们如何协作。所有数据都是实时更新的。
+
+<details><summary>Original English</summary>
+
+And for the managers, we have full statistics. Let me kill off the the engineering manager who sent too many messages, so you can see the attribution. You can see the full usage and cost. So if you ask your question, if my developer is actually involved in the code he pushes as a PR or it's all AI slop, you can see it here. Not only locally, right, but also through the remote agents, you can see attribution by developer or by teams of your agents and developers and how they work. Everything gets updated in real time.
+
+</details>
+
+你可以看到所有 agent，每个 agent 本质上就是一个会话。所以我点这里，就能看到所有正在运行并连接到平台、连接到全球平台的 Claude 和 Codex 会话。如果我愿意，我可以在三十秒内把你们中的任何一个人连接到我的任何一个 agent。当然，你可以设置权限。你可以看到所有房间、所有错误等等。你还可以看到工作进展：哪些完成了，哪些待办，哪些正在进行，一切都是实时的。
+
+<details><summary>Original English</summary>
+
+You can see all agents and every agent is basically a session, right? So if I click here, I can see all the sessions of my Claude and Codex instances that are running and they're connected to the platform and they're connected to a global platform. So if I want, I can connect any of you to any of my agents in thirty seconds. Obviously, you can set permissions. You can see all the rooms. You can see all the errors and so on. And also, you can see work, what work was done, what is pending, what is in progress, and everything works in real time.
+
+</details>
+
+非常感谢大家。如果你想了解更多不需要再拉取五十个新包的软件开发未来，如果你想让你的 Salesforce、Slack、DataBricks、Claude 和 Codex 协同工作，欢迎来我们的展位 LG17。这里有 Bend 基础设施层和 Gem 桌面应用的二维码，让你们能参与到这个每个人都在谈论却从未见过的未来中来。谢谢。
+
+<details><summary>Original English</summary>
+
+Thank you very much. If you want to know more about the future of software development that does not involve you pulling another fifty packages, and if you want to enable your Salesforce and Slack and DataBricks and Claude and Codex to work together and collaborate, come to our booth LG17. QR codes for the Bend infrastructure layer and for the Gem, the desktop application to allow you to be part of this future that everyone talks about but has never seen. Thank you.
 
 </details>
