@@ -6,13 +6,12 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=cSz7aL2nl2U
 speaker: AI Engineer
 tags:
-  - context-graph
-  - context-retrieval
-  - agentic-workflow
+  - ai-infrastructure
+  - context-management
   - data-synchronization
-  - mcp
-title: 构建企业级上下文图谱：从统一集成到智能体精准上下文检索
-summary: Merge 联合创始人兼 CTO Gil Feig 深度剖析了企业构建 AI 智能体上下文图谱（Context Graph）的工程架构与选型策略。面对工具过载、数据隔离与时效性难题，演讲系统梳理了实时 API 调用与异步同步存储的分层取舍、多模态元数据版本控制、权限穿透及可追溯审计设计，为企业释放 AI 效能提供了落地蓝图。
+  - agent-architecture
+title: Gil Feig 阐述构建企业级 Context Graph 的架构与策略
+summary: Merge 联合创始人 Gil Feig 提出 Context Graph 概念，主张结合实时 API、本地同步缓存、技能与记忆四层结构，以解决仅靠 MCP 实时查询的局限，并强调数据可追溯性与路由摘要机制。
 insight: ''
 draft: true
 series: ''
@@ -21,76 +20,436 @@ area: tech-engineering
 project: []
 people:
   - Gil Feig
+  - Shensi
 companies_orgs:
   - Merge
   - OpenAI
-products_models: []
+  - Ramp
+  - Netflix
+  - Perplexity
+  - Zendesk
+  - NetSuite
+  - Jira
+  - Stripe
+  - Qualtrics
+products_models:
+  - Unified
+  - Agent Handler
+  - Gateway
+  - MCP
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 上下文困境：从碎片化工具到企业级上下文图谱
+感谢各位的到来。我叫 Gil Feig，是 Merge 的联合创始人兼 CTO。Merge 帮助企业非常轻松地构建生产级 AI。我们是把一切连接在一起的基础设施。
 
-在企业推进 AI 落地的过程中，许多团队误以为只要为模型连接足够的外部工具（Tools），就能自然获得强大的智能体。然而现实是，企业级 AI 面临的核心瓶颈并非模型推理能力不足，而是**上下文供给匮乏**与**知识碎片化**。Merge 作为服务 OpenAI、Ramp、Netflix 等超过 400 家企业级客户的集成基础设施平台，每天处理海量跨系统数据交互，其核心洞察在于：企业真正需要构建的是一个高内聚、高保真的**上下文图谱**（Context Graph: 整合企业全域实体、权限与动态交互关系的结构化上下文网络）。
+<details><summary>Original English</summary>
 
-构建上下文图谱并非盲目追求全量数据向量化，而是要在底层清晰划分数据读取与存储的抽象层级。企业内部的数据既有静态沉淀的非结构化文档，也有高度动态、具有严格时效性与访问控制权限的业务指标与记录。只有厘清不同数据源的生命周期与交互边界，才能在不拖垮系统延迟与成本的前提下，向 AI 智能体提供恰到好处的有效上下文。
-
-<details>
-<summary>Original English Source</summary>
-
-Убри азын. Иҭабуп ҳәа раҳҳәоит зегьы сааит. Сара исыхьӡуп Гил Феиг. Сара ашьаҭаркҩы и Атехникатә наԥхгаҩы Аидҵара. Аидҵара ацхраауеит Акомпаниақәа рзы имариоуп АИ аԥҵара алҵшәа. Ҳара ҳаҟоуп Аидҳәаларатә аинфраструктура зегьы еицхыраауан. Иахьа иуасҳәоит, Изуҭахузеи аконтексттә график насгьы ишԥа аргыларазы. Сара сакәӡам Сызлацәажәо Иҷыдоу атехнологиақәа Иуҭаху ахрахәара. Уара Абри шәалацәажәар ҟалома уагент дицны. Иара иуцхраауеит. Иҟоуп Абзиақәа рацәаны атехнологиақәа Иҟалома ари аиқәыршәара. Ихадоу Ахшыҩзышьҭра ахь ирхоит избан акәзар уара Аконтекстуалтә ҭахуп Аԥхьаӡара, иара иеиԥш Аиҿартәышьа иҳараку аҩаӡара, Иара иакәзароуп Акомпонентқәеи зегьы шыҟалои ари еиднакылоит иреиӷьу аԥҵара "ахшыбаҩ" уара узы акомпаниақәа. Мамзаргьы, Схылԥа соуит Агәыԥ ныҟәоит насгьы урҭ рызшоит. Урҭ рҿы иҩуп "ибзиоуп" еидҳәалоуп. Убри азы Ҳалагап. Сара сакәӡам Сара акыр схы иасырхәоит. Алацәажәара аамҭа Аидҵара, икьаҿу заҵәык аиҭахәаԥшра. Ҳара иҳамоуп 400 инареиҳаны Акорпоративтә аклиентцәа: ОпенАИ, Рамп, Нетфликс, Аилаҩашьара, ирацәаны акомпаниақәа ҩбагьы аҩныҵҟатәи, насгьы аклиент азы АИ аӡбарақәа. Ҳара хҩык ҳамоуп еиуеиԥшым аалыҵқәа: Еидҵоу, Агент Аусзуҩи Гейтвеии, урҭ Ахҩара рацәаны абри ахәҭақәа системақәа. Ҳара иаԥаҳҵеит шықәса раԥхьа акомпаниа Сара стәы иацны Шен ашьаҭаркҩы Си. Ҳара хҩык алаҳархәит аинвестициатә раундқәа. АҨНЫҴҞА 130ҩык аусзуҩцәа ҳамоуп Зегь реиҳа иԥшӡоу ахԥа рҿы адунеи ақалақьқәа. Ибзиоуп. Убри аҟнытә, иаарласны аплан адгалара. Актәи, ҳара Уи ҳалацәажәап Ари аконтекстуалтәуп аграфик насгьы избан даара акраҵанакуеит уи дыҟазарц of each company. Ҳара еиԥшымкәа аԥхьаӡара аконтекст аҩаӡарақәа данноқәа рыхкқәеи иарбан улогика Акомпаниақәа ирымоуп аԥхьаӡарахь анеиразы. Ҳалацәажәап Алхратә стратегиа аконтекст: ишԥаҟаҳҵо Иалҳхуеит Зегь реиҳа иаҵанакуа ҳзы аҵакы Агентцәа иарбанзаалак аамҭа аҩнуҵҟа? Ашьҭаҵара алшареи ахыҵхырҭа. Ас еиԥш Абарҭ ахьынтәааз аилкааразы адыррақәа, урҭ змада Дразҵааит дара Ицәырҵит, дара актуалра злоу, насгьы уи зегьы егьы. Аҵыхәтәан, Ацаԥхақәа ԥыҭк алкаақәа. Аҵыхәтәан Сара Сара саанхоит иумазар ҳәа азҵаарақәа цәырҵуеит. Убри аҟнытә, шәыԥхамшьан. Уааи сара сахь ақәыргыламҭа ашьҭахь.
+Right. Thank you all for for coming. My name is Gil Feig. I am the co-founder and CTO of Merge. Merge helps companies build production AI very easily. We are the connective infrastructure to make everything come together.
 
 </details>
 
----
+今天，我想聊聊为什么你需要一个 context graph，以及如何构建它。我不会讲具体该用什么技术，这方面你可以去问你的 agent，它会帮你的，有很多不错的技术可以支撑这件事。今天分享的重点是：为什么你需要一个 context graph，以及在更高的层面上，应该如何构建它的结构、应该包含哪些组件，以及如何将它们组合起来，为你的公司打造最强大的“大脑”。
 
-### 双轨取舍：实时 API 调用与异步同步存储的架构平衡
+<details><summary>Original English</summary>
 
-建立上下文供给管道时，架构师面临的首要抉择是：**通过实时 API 动态拉取数据，还是通过异步管道预先同步至本地检索存储**。这两种范式并非相互替代，而是各自承担着完全不同的性能与成本特征：
-
-* **实时 API 调用（Live API Calls）**：通过 **MCP**（Model Context Protocol: 统一智能体与工具数据交互的标准协议）等连接协议按需调取外部 SaaS 平台接口。其优势在于无需维护繁重的数据备份与常态化同步管道，实施敏捷且天然保证数据实时性；但其劣势在于请求延迟显著受制于第三方服务的响应速度与速率限制（Rate Limits）。
-* **异步同步存储（Asynchronous Sync & Storage）**：将分散数据持续抓取并物化至本地结构化与向量数据库中。这种方案能够支持复杂的跨文档语义检索和超低延迟响应，但维护成本极高——全量向量化的计算开销巨大，且若缺乏高频增量同步机制，极易产生数据脏读与陈旧上下文。
-
-因此，企业上下文图谱的路由策略必须具备按需自适应性：高频变动、强依赖实时状态的上下文优先走即时 API 链路；而跨领域知识、长历史沉淀的非结构化事实则依赖异步同步管道。
-
-<details>
-<summary>Original English Source</summary>
-
-ИБЗИОУП. Ус анакәха, изакәызеи аконтексттә график? Иахьа уажәраанӡа Акомпаниақәа рҿы Ахархәара рыман аинструментқәа: Slack, Jira, Salesforce, GitHub, Google Drive. Абарҭ зегьы Инструментқәоуп. Аха уара уҭахуп АИ дицклаԥшланы уагентқәа аус рдицаларц. Агентқәа рзы Аинструментқәа мацара акәӡам ирыҭаху, урҭ ирыҭахуп Аконтекст. Аконтекст иаанагоит уара укомпаниа Аҩныҵҟатәи аԥсҭазаара: дарбан аклиентцәа, иарбан проблемақәоу ирымоу, иарбан проектқәоу иахьа иаҿу, иарбан документқәоу иактуалроу. Убри азы Аконтексттә график — ари зегь еидзырҳәало сисҭемаоуп. Ҳара ҳалацәажәап ҩ-мҩак рыла: Актәи, Live API Calls. Уара уҭахызар уажәтәи адыррақәа, уара иуаҳәоит API ахь аҳәара, урҭ раагара, нас уи уагент иҭара. Ари бзиоуп, избанзар уара уаҭахӡам адыррақәа зегьы шәҵәахырҭахь рыиагара. Аха ари аамҭа аҭахуп, насгьы API limits ыҟоуп. Аҩбатәи, Asynchronous Sync. Уара уаагоит адыррақәа зегьы уҵәахырҭахь, урҭ уавекторизациа ауеит, уахьчоит. Аха уи аԥара рацәа ахарџьуеит, насгьы адыррақәа ажәытәхар алшоит уара уанымрҿыцуа. Ус анакәха, уара иуҭахуп ари ҩ-компонентк реидкылара: аҟазара змоу агент идыруазароуп ианба иаҭаху Live API, насгьы ианба иаҭаху асинхронла еизгоу адыррақәа.
+Today, I'm going to be talking about why you need a context graph and how to build it. What I'm not going to do is talk about specific technology you should be using. You can talk to your agent about that. It will help you. There's a lot of good technologies that can back this. The focus of this is why you need a context graph, and then sort of in a in a higher level, how you should structure it, what the components should be, and how things come together to build the best possible brain for your company.
 
 </details>
 
----
+顺便说一句，如果你还没拿到帽子，我的团队正在四处发帽子，上面写着“well connected”。那么我们直接开始吧。
 
-### 检索治理：元数据版本控制、权限穿透与确定性审计
+<details><summary>Original English</summary>
 
-当智能体向企业级图谱发起上下文查询时，单纯返回匹配文本远远不能满足生产环境的要求。系统必须在数据流转链条中内嵌严格的**工程治理防线**：
-
-1. **时效性与版本边界（Freshness & SLA）**：外部客户沟通记录或关键业务工单随时间剧烈波动。系统检索到本地缓存或向量片段后，必须比对元数据中的时间戳是否符合 SLA 约束。若超出有效生命周期，系统必须自动降级阻断或触发对 CRM 系统的实时 API 回源，杜绝因模型采信过时假定而引发灾难性决策。
-2. **多租户权限穿透（Permission-Aware Access）**：企业内部的数据隔离边界具有绝对刚性。上下文图谱必须在检索层完整保留并映射源系统的访问控制列表（ACL）。普通员工发起的智能体请求决不能在召回阶段接触包含高管薪酬或财务预测的向量嵌入块。
-3. **确定性证据链追溯（Provenance & Traceability）**：智能体输出的每一句关键结论，底层都必须明确附带来源追溯元数据（如原始工单 ID、API 响应时间戳、版本快照索引）。如同高可信界面对引用事实的严格标注，只有当每一项输入与推理链路均可审计，企业才有底气将核心业务授权给自主智能体执行。
-
-<details>
-<summary>Original English Source</summary>
-
-уара аҟазара умоуп азҵаареи агәынкылареи. Ҳара Далацәажәеит ишԥаҟало урҭ ирыӡбоит, Иабантәааго амш? Уара утәы умоуп. ԥсҭазааратә API ааԥхьарақәа. Дара ртәы Аԥҵара еиҳа имариоуп, еиҳа имариоуп иацҵатәуп, нас урҭ еиҳа хәыҷуп аусура аасҭа Асинхронизациа аконтекст. Ус анакәха, уара Аҭара иаԥсоу урҭ рзы хра злоу, уара Уара иудыруеит иуоуша имариоу аусқәа рызнеира азҵаарақәеи аԥшаарақәеи. Иҵәаху адыррақәа хымԥада иаҭахуп, Уҭахызар Убас асемантика аҩаӡара, иуадаҩу Аԥшаара ма аҵаулара Иарбанзаалак иазку азҵаарақәа иарбан данноқәоу. Аха Иухоумыршҭын ари Маҷк иаҳа иуадаҩуп аконфигурациа ҟаҵаны аргылара. Иара Аусура еиҳа зыхә цәгьоу, избанзар уи аҭахуп Авектортә шьаҭа амоуп данные и постоянно Асинхронизациа абарҭ амш. Убри аҟнытә урҭ еиҳа ицәгьоуп. аус ауеит азыҳәара ааит мамзаргьы ирласу. Актәи азҵаара : ҳара иҳамоума аиқәшәара ҟазара ма гәынкылара? Ус акәзар, ҳара иаҳҭахуп ари абаҩхатәра анагӡара. Аҟазара аҭахума? адәныҟатәи адыррақәа? Ҟалозар Мап, ҳара Аҭак аԥҵара насгьы иаразнак идәықәҵа лҟәаҟәа. Рыцҳарас иҟалаз, ари Уи еснагь ус имариам. Нас иҟалозеи? Ҳара иҳамамзар ҟазарала аиқәшәара мамзаргьы агәынкылара? Аӡәгьы? Нас, Нас ҳаиасып Алхра аламҭалазы иаразнак амш. Убас акәзаргьы Аҟазара аҭахуп адәныҟатәи адыррақәа. Убри азын , ҳара иаҳҳәоит "ааи", насгьы раԥхьаӡа иҟаҳҵо — ҳкәаш агәаҭара мамзаргьы асинхронизациа данноқәа рҵәахырҭа Ҳара ҳазҵаауеит: абарҭ роума Адыррақәа ҿыцума? Мамзаргьы Аҭак ҟарҵоит ҳ SLA? Иҳалшома абри адыррақәа шәхы иашәырхәа, избанзар урҭ ирыԥхьаӡоит иҿыцума? иаанагоит. Мамоу Аинформациа ацәыӡра данноқәа рхыҵхырҭа иазкны. Еснагь иҵәахла. Уара абри ала иуоуеит МЦП. Аригьы зегьы рҿы иҟоуп Асинхронизациа зызууа Авектортә дырраҭарақәа рҿы адата, ауп ҳәа иашьҭоуп аметадатақәа. Уара Ари еиқәырхатәуп уа. Уи зыхҟьо адата ахаҭа. Иара критикатә ҵакы змоу. Иара Абас иҟоуп ChatGPT аҟны аус ауеит мамзаргьы иарбанзаалак Уаҳа дызусҭада интерфеис: уи фактк аанарԥшуеит мамзаргьы акы шьақәнарӷәӷәоит, Анҵәамҭаҿы Хҩык рыӡбахә ҳәоуп ахыҵхырҭақәа рҟынтә урҭ рахь азхьарԥшқәа. Уи еиҳагьы ихадоуп абри адыррақәа рыла Уара иудукылоит Акритикатә ҵакы змоу абизнес аӡбарақәа. Ианба ари адата версиақәа амоуп. Ари адыррақәа анрылшо ажәытәхоит. Уара уаныҟоу Асистема азин аҭара Аӡбарақәа рыдкылара Адыррақәа ирыбзоураны, Асинхронизациа зызу ашықәс шьҭахьҟа. Уара ус ҟауҵаӡом. иуҭаху. Ус анакәха, уара еилкаатәуп, Иабантәааз? Иабантәиааҳгеи урҭ? ? Ианбаҳауз урҭ? Ари ара иҟаӡам. Уаанӡа Иарбан идентификатору насгьы иарбан ҳәаақәоу амчрақәа? Измадаз данноқәа рахь анеира? Иарбану Азинқәа рхы иадырхәон анеиразы? Уи акәызма Ирыԥсахуама урҭ? Ас еиԥш Иԥшуан актәи? Аҵыхәтәантәигьы: Иҟалараны иҟоузеи урҭ рзы ашьаҭа аԥыхра? Иаҳҳәап, атермин ррецепт. Амш мызкы инеиҳаны — ҳара Иҟарҵар акәӡами агәаанагара. Ари даараӡа Акыр зҵазкуа уара уҿы ианыԥшуеит платформа, мамзаргьы аарԥшразы, нас Аҭҵааразы Ахҭысқәа акы аныҟоу Ииашамкәа ицоит.
+If you haven't gotten a hat yet, by the way, my team is walking around passing out hats. They say well connected. So let's dive in here.
 
 </details>
 
----
+我不会花太多时间介绍 Merge，只简单概述一下。我们有 400 多家企业客户，包括 OpenAI、Ramp、Netflix、Perplexity 等，各行各业的很多公司都在用我们支持内部和面向客户的 AI 用例。我们有三款不同的产品：Unified、Agent Handler 和 Gateway，覆盖了其中的很多组件。我和我的联合创始人 Shensi 在六年前创立了公司，至今完成了三轮融资，有 130 名员工，分布在世界上最美的三座城市。
 
-### 生产实践：端到端场景闭环与集成底座能力
+<details><summary>Original English</summary>
 
-以真实的客户全周期支持场景为例：当用户询问“请总结 Acme 公司的续约风险与最新支持工单”时，上下文图谱展示了其协同调度的完整闭环：
+So I'm not going to spend much talking about Merge, but just a quick overview of us. We have over 400 enterprise customers, OpenAI, Ramp, Netflix, Perplexity, a lot of companies across the board using us for both internal and customer facing AI use cases. We have three different products: Unified, Agent Handler, and Gateway that cover a lot of the components of it. We were founded six years ago by me and my co-founder Shensi. We've raised three rounds. We're 130 employees in the three most beautiful cities in the world.
 
-* **缓存初筛与意图解析**：系统首先在本地缓存层检查该客户的基础档案与历史上下文。
-* **边界判断与动态拉取**：针对动态工单数据，由于涉及近期的 SLA 要求，若本地无有效新鲜数据，智能体立即通过 CRM 的实时 API 发起受限查询（例如仅抓取最近 5 张活跃工单，避免全量历史遍历导致的上下文窗口溢出或网关超时）。
-* **多源聚合与安全交付**：整合静态客户背景与实时工单状态后，智能体输出兼具深度洞察与源链接凭证的最终答复。
+</details>
 
-归根结底，“工具本身不是上下文”。企业真正的壁垒在于连接业务逻辑、组织权限与海量异构系统的上下文图谱。Merge 提供的 **Gateway**（多模型统一调度网关）、**Unified API**（跨平台标准化数据管道）以及 **Agent Supervisor**（支持 MCP 标准的智能体运行与权限审计基础设施），正是为了将这些复杂的集成与治理工作内聚为确定性底座，帮助企业快速构建可靠、安全、高可用的生产级智能体应用。
+好的，快速过一下今天的议程。第一，我们会聊聊什么是 context graph，以及为什么每家公司都必须有一个。接着我们会探讨 context 的不同层级，看看公司里的哪些数据类型、哪些逻辑应该放进这个 graph 里。
 
-<details>
-<summary>Original English Source</summary>
+<details><summary>Original English</summary>
 
-Нас уи хымԥада сцоит. Убри аҟнытә, ахҳәаа ҟаҵаны, Абар даҽа ҿырԥштәыкгьы Иҳалшо ахрахәара. « Ажәа кьаҿк сышәҭ Аҭагылазаашьа аҳасабырба ҳклиент Акме дицны» . "Ашәарҭара алархәтәуп" Аилаӡара арҿыцра насгьы аҵыхәтәантәи аидгылара адгылара аманы." Раԥхьа ҳара Акәаш гәаҳҭап Аҳасабрба ахҳәаа ақәҩыра. Агәазҩара, Араҟа аӡәгьы дыҟаӡам иҷыдоу аҟазара. Ус анакәха, ҳара абри ҳауп Игәаҳҭап. Ҟалозар данноқәа ыҟам, ҳара Ҳаиқәшәап CRM азы Аҳәарала Аамҭаҵәҟьа API. Усҟан иҟаҳҵоит Асистема азыҳәара абилетқәа ирызку Аҵыхәтәантәи аиҿцәажәара адгылара аманы. Даҽазнык ааи, ари ҵәахуп SLA аҩнуҵҟа, даҽакала Иҟаҵатәхоит Аамҭа иақәшәо ​​ азыҳәара аамҭа. Ҳара иаҳҭахуп Хәба заҵәык иуоуроуп абилетқәа. Иҳалшом Зегьы ҭгатәуп Аҭоурых, избанзар ианба азыҳәарақәа аамҭа иақәшәо Аамҭала ашәарҭара ыҟоуп Аамҭа нҵәеит азыԥшра. Нас аҵыхәтәан , ҳара иаԥаҳҵоит Азеиԥштә алкаа. Ҳара иҳалшоит Абри еиқәырхатәуп алкаареи аиагареи еиҳагьы. Убри азын, ихадароу алкаақәа: Аинструментқәа ракәӡам аконтекст. Аконтексттә график Ишәыцхраауеит Анализ азура Аинформациа аҟны Адунеизегьтәи амасштаб аҿы акомпаниақәа. Ари мацара акәӡам аинструментқәа. Ари данноуп. Урҭ еиқәшәоуп амш. Абарҭ апроцессқәа уара уҟны иҟоуп аус. Дарбан Ҳара иҳамоу адокументқәа Ҳара иҟаҳҵоит аклиент ачҳара ашьҭаҵара? Ас еиԥш Асистема еилнакаауеит иахьыҟоу Амҩақәҵара азыҳәамҭа? Уи ҟазароуп. Иара Уҟазара акомпаниақәа. Ари уара иутәуп. апроцессқәа. Ари уара удыррақәа роуп, амыругақәеи аусқәеи, Иаҭаху адгалара. Еиҳа адыррақәа —еснагь акәӡам еиӷьу. Уара иуҭахуп ҿыц иҟоу, ахаҭабзиара ҳарак змоу адыррақәа. Адкылара аҭахуп иаҭаху мацара. Уара уаныҟоу данноқәа реиқәыршәара, Аиҿкаашьа ииашаны ииашоу анеирҭа. Аҵыхәтәан, зегьы Аҭак абас иҟазароуп ашьҭаҵара зылшо. Уара уакәӡам аҟазаара сҭахуп АИ ахьыҟоу аҭагылазаашьақәа Ацәгьа игеит Аӡбара, аха уара иузыҟаҵом Изыхҟьаз удыруеит. Убри азын, Аҵыхәтәантәи абит аӡыргара ашьҭра. Акорпоративтә АИ ҳара ҳзы аус ауеит. Ҳара Ҳара абарҭ рзаҳҭоит алшарақәа еиуеиԥшым акомпаниақәа. АҨНЫҴҞА Ҳара Гейтвеи ҳауп— маршрутизатор LLM азы. Ҳара иҳамоуп Еидҵоу, уи Ицхраауеит Адыррақәа реиқәыршәара Адәныҟатәиқәа рҟынтә шәплатформақәа аахәаҩцәа. Ҳаргьы иҳамоуп Агент Ахылаԥшҩы дыҟоуп — уи мазеиуп MCP аимадара азы шә-ҩыла амыругақәа, Аконтроль змоу аидентификациа, Агәаҭаратә ахылҵшьҭреи Аимадара ала аплагин-ахәмарра апринцип еиԥш Аҩнуҵҟатәи Аклиент изы адҵақәа. Ус анакәха, Аԥҵара аҭахуп Иманшәалоу аҩаӡара аконтекст, ҳара ҳацәажәа. Иҭабуп зегьы шәазҿлымҳаразы.
+All right. So quick agenda here. Step one or number one, we will talk about what a context graph even is and why it's so important that every company has one. We'll go into the different tiers of context. What types of data, what types of of sort of logic from your company should be making it into your graph.
+
+</details>
+
+我们还会讨论 context 选择策略：在任意时刻，我们如何为 agent 挑选最相关的内容或 context？还有可追溯性和数据来源：我们怎么知道数据来自哪里？是谁请求的？是什么时候的数据？是否够新？这些都会讲到。最后，是一些核心要点总结。
+
+<details><summary>Original English</summary>
+
+We'll talk about context selection strategy. How are we picking the most relevant content for our agents or context for our agents at any moment in time? Traceability and provenance. How do we know where that data came from? Who requested it? When it when it's from? Is it fresh? All that. And then lastly, some final key takeaways.
+
+</details>
+
+演讲结束后我会留在现场，如果大家有任何问题，欢迎随时过来找我聊。
+
+<details><summary>Original English</summary>
+
+At the end, I'll stick around if you do have any questions. So feel free to to come up to me afterwards. All right.
+
+</details>
+
+### 什么是 context graph
+
+那么，在这场分享中，context graph 究竟是什么？我们不会去讲节点、连接节点的边，或者真正的图数据库基础设施。我们要聊的是“公司大脑”。你公司的 context graph 由很多不同的组件构成。首先是第三方数据，比如你使用的其他系统，像 NetSuite、Jira 等等。
+
+<details><summary>Original English</summary>
+
+So what is a context graph in this talk? We're not going to go into the nodes and the edges that connect each node and a true graph infrastructure. We're going to talk about the company brain. Your company context graph consists of a lot of different components. It has third party data. What are the other systems you use, like NetSuite, like like Jira?
+
+</details>
+
+还有结构化 context。这些数据可能来自其他第三方，也可能是你们自己放进 context 层的数据，比如你希望始终传给 agent 的静态文档。
+
+<details><summary>Original English</summary>
+
+It has structured context. So that could be data coming in from other third parties. That could be data that that you all have put into your context layer. Things like things like static documents that you want to always be passed to your agents.
+
+</details>
+
+我们还有记忆。这些是在使用过程中形成的内容，大家对记忆都不陌生：你在使用 agent 时让它记住的东西，以及 agent 认为自己应该记住的东西。此外，我们还有技能（skills）。技能是你 context graph 中非常非常关键的一部分，后面我们会专门讲到。
+
+<details><summary>Original English</summary>
+
+We have memories. These are things that are formed. We all know memory. Things that are formed as you're using the agent, telling it to remember things, things that your agent thinks that it should remember on its own. And then we also have skills. And skills are a very very important part of your context graph, which we'll get to.
+
+</details>
+
+好的，看到有人在拍照了，很棒。我们继续，来看一个例子。我们会通过这个例子说明，为什么仅仅接入一个或几个 MCP server 就草草了事是不够的。
+
+<details><summary>Original English</summary>
+
+All right. See some pictures. Okay. Cool. So moving on. Let's get let's go through an example here. We're going to use this example to guide why it's not it's not enough to just connect a single MCP server or a couple MCP servers and call it a day.
+
+</details>
+
+### 为何仅靠 MCP 不够
+
+我们来问一个简单的问题。你的一位员工或客户问你的 agent：“客户 A 上周为什么不高兴？”这个问题很容易回答。agent 会去查看，发现自己有 Zendesk 工单系统的权限，于是去查：“这个客户上周提交了哪些工单？”很好。
+
+<details><summary>Original English</summary>
+
+So let's ask a simple question. One of one of your employees or or customers asks your agent, "Why was customer A upset last week? " Pretty simple question to answer. The agent goes, it sees it has access to your Zendesk ticketing, and it can check and say, "Hey, what what tickets were filed by this customer last week? " Great.
+
+</details>
+
+我们看到他们反馈 API 同步坏了，以及具体出了什么问题。我们还看到这个客户一共提交了三张工单。这些信息全都拿到了，很好，问题得到了解答。
+
+<details><summary>Original English</summary>
+
+We saw that they saw that the API sync was broken and specific details about what went wrong. We also see the customer filed three tickets total. All of that. Great. That answers that question.
+
+</details>
+
+但如果我们想进一步扩展呢？如果我们问：“上周哪些客户不高兴？”这就难多了，因为你现在必须让 agent 加载上周 Zendesk 里的每一张工单。那如果我们问：“过去一年哪些客户不高兴？”我们应该能够回答这个问题，我们的 agent 也应该能够回答，但如果要它实时查询，每次拉取 100 张工单，拉取成千上万次，直到超时，它根本无法回答。
+
+<details><summary>Original English</summary>
+
+But what if we want to extend that? And what if we want to say which customers were upset last week? That becomes a lot harder because you now have to have your agent load in every single ticket from Zendesk that happened in the last week. What if we're saying which customers were upset in the last year? We should be able to answer that. Our agent should be able to answer that, but it can't if it has to live look up and pull tickets 100 at a time, thousands and thousands of those until it times out and it just can't answer the question.
+
+</details>
+
+所以 MCP 并不能完全解决很多这类问题，因为其他平台底层 API 的访问模式并不支持这种实时查询的方法。如果你能用语义化的方式去问工单系统——如果 Jira 暴露了一个接口，允许你用自然语言查询“上周哪些客户不高兴”，并且直接返回结果，那当然很棒。但没有任何平台有动力去做这件事，因为向量化要花钱，而且这会让你减少访问他们平台的频率。
+
+<details><summary>Original English</summary>
+
+So MCP is not fully solving a lot of these problems because the underlying access patterns of the APIs of these other platforms don't support a live lookup methodology. If you could ask your ticketing system something semantically, if Jira exposed an endpoint that said, you know, that you could query in English, which customers were upset last week, and it returned that data, that would be great. But no platforms incentivized to do that because it costs them money to vectorize it, and it makes us you don't have to visit their platform as often.
+
+</details>
+
+因此，你需要在上面加一层同步层。对于那些你想深入挖掘、想做语义化提问的数据，你不能只用 MCP 去实时查询。你需要在本地真正同步一份数据副本。
+
+<details><summary>Original English</summary>
+
+So you need a syncing layer on top of this. You can't just use MCP to live look up for things that you want to go deeper into that you want to semantically question. You need to actually sync a copy of the data locally.
+
+</details>
+
+当然，这并不适用于所有场景。比如对 Stripe 的静态查询，我们总是针对某个特定客户去问 Stripe 一个问题，或者在 Stripe 里执行单个操作。这种可以用 MCP，可以实时查询。但如果你需要任何形式的语义查询，或者超越简单查询、简单提问，需要跨海量数据集进行的分析，你就必须同步一份副本。
+
+<details><summary>Original English</summary>
+
+Okay. This doesn't apply to everything. So you might have, you know, let's say static lookups to Stripe. We're always going to be asking Stripe a question about a specific customer. We're always going to be taking a single action in Stripe. That can be MCP. That can be live. But if you need any form of semantic lookups, any form of analysis that is beyond a simple lookup, simple question, but requires looking across a vast dataset, you have to sync a copy.
+
+</details>
+
+这就成了你 context 层中同步层的一部分。所以你既有 MCP、实时查询，也有同步或缓存下来的查询数据。你把数据从第三方拉下来，放进本地的向量数据库里。
+
+<details><summary>Original English</summary>
+
+So that becomes the next part of your syncing layer of your of your context layer. So you have your MCPs, your live lookups. You have your synced or your cached lookups as well. And that you're pulling in from a third party. You're putting in a vector database locally.
+
+</details>
+
+同样，AI 可以相对轻松地帮你搭建这个向量数据库。你需要花心思的是策略：对于这个同步缓存层，怎么把数据存进 context 层，以及怎么从中检索数据。但这就是这里的下一个组件。
+
+<details><summary>Original English</summary>
+
+Again, AI can build that vector DB for you relatively easily. You got it. You got to you know work on your strategy of how you store data in the context layer and how you retrieve from it for that synced cache layer. But that's sort of the next component here.
+
+</details>
+
+然而，下一个问题是：好，现在我们有了所有相关数据。我们既从向量数据库里拉取语义数据，也通过实时查询获取额外需要的数据。现在我们需要把所有数据汇总在一起，因为我们不能把海量的检索 context 直接一股脑倒给 agent。这就是我们引入路由（router）和摘要器（summarizer）的地方。
+
+<details><summary>Original English</summary>
+
+But the next problem is all right. Now we have all this relevant data. We're we're pulling from our vector database to get you know semantic data, and we're doing live lookups for other data we might want on top. Now we need to bring all that data together because we can't just dump a massive amount of retrieved context back to our agent. So that's where we introduce the router and the summarizer.
+
+</details>
+
+路由在一开始负责把请求发到正确的地方。prompt 进来后，它决定该由谁来处理、该发往哪里。一旦所有数据都聚合到位，我们的摘要器就会把来自同步 context 和实时 context 的数据汇总起来，做个总结，再发回给发起 prompt 的那个 agent。
+
+<details><summary>Original English</summary>
+
+The router is sending things to the right place at the beginning. The prompt comes in. It decides where you know who should be handling this, where it should be sent. Once that data is all aggregated and there, our summarizer then takes that data from from the the synced context and from the live context, summarizes it and sends it back to the agent that sent the prompt over.
+
+</details>
+
+但大家应该注意到，这里还有一样东西我们还没讲到，那就是可能独立存放的记忆和技能。为什么它们对你的 context 层很重要？因为获取 context 这件事本身，其实就是一套公司原则和流程。举个例子，“上周哪位客户不高兴”在不同公司里的含义可能截然不同。也许是看提交的工单数量，但万一那些工单内容都是正面的呢？
+
+<details><summary>Original English</summary>
+
+But you all notice we have one thing here that we haven't talked about, and that's memory and skills that could live separately. Why is it important for your context layer? The reason is that getting context is actually a set of company principles and processes in and of itself. For example, which customer was upset last week can mean something very different to one company versus another. It could be number of tickets that are opened, but actually, what if those tickets were positive?
+
+</details>
+
+万一我们根本不用工单系统，而且我们知道要判断客户满意度，其实必须先去看 Qualtrics 里的调研数据，因为我们公司就是这么运作的，我们和别人不一样。这就是为什么技能很重要，因为你需要像“我们如何判断客户是否满意”这样的技能。所以现在你的 agent 应该先检查技能，然后再去查同步层和实时层，搞清楚该获取哪些数据，最后总结并返回。
+
+<details><summary>Original English</summary>
+
+What if actually we don't use a ticketing system and that we know that for customer happiness, we need to actually always go look at Qualtrics first and see survey data because that's just how our company works. We're different. That's why skills are important because you need skills like how do we determine if a customer is happy? So now your agent should first check the skills before it then goes and starts checking your synced layer, your your live layer for what data to get and then summarizing and returning it.
+
+</details>
+
+所以这里的流程是：prompt 进来，被路由到正确的 agent。agent 查看当前问题或任务有没有关联的记忆或技能。据此，它就知道该去同步缓存数据库和实时 MCP 查询里找什么，然后总结、返回。
+
+<details><summary>Original English</summary>
+
+So the flow here is prompt comes in, gets routed to the right agent. The agent looks to see if it has any memory or skills associated with the question or the the task at hand. Based on that, it then knows where to look in the synced cache DB and from the live MCP lookups, summarize, send back.
+
+</details>
+
+这里面没有任何魔法，真的没有，全是物理规律。只要你知道怎么在自己的用例里做好计算，就完全没问题。
+
+<details><summary>Original English</summary>
+
+There's no magic here. There really is none. It's all physics. As long as you know how to calculate, you know within within your own sort of use case, you're great.
+
+</details>
+
+像前面查看未关闭工单数量的这个流程，如果只靠实时查询是不可能实现的；但有了本地查询，它就变得非常简单。我们基本上可以收集所有客户、他们的工单数量、总结工单内容，然后给出每个客户的状态。所以，这是实时查询和缓存查询的结合，它们汇总在一起，为提出的任何问题提供极其丰富的数据。
+
+<details><summary>Original English</summary>
+
+This flow here, where we looked at the number of open tickets, again, would not have been possible with live lookups, but with a local lookup, it was really simple, and we were able to basically gather all customers, number of tickets they have, summarize their tickets, and then give a status on each one. So it's a mix of some live lookups, some cached lookups. That's all coming together here to build really really rich data for any question that gets asked.
+
+</details>
+
+### context 的四个层级
+
+好的，context 分为不同的层级。有些人可能会争论 prompt、技能和记忆到底算不算 context。只要是传给 agent 的东西，都是 context。我们把它们都放在这里，因为它们都属于你的 context 层。所以第一层是 prompt、技能和记忆，我们刚才已经讲过，它们决定了我们去哪里获取数据。
+
+<details><summary>Original English</summary>
+
+All right. And so there are different tiers of context, and some might debate whether prompt skills and memory are context. Context is anything that's being passed into the agent. We're going to put this all here because they all belong in your context layer. So you have your prompt skills and memory. We talked about how those are going to really drive the the where do we get data from?
+
+</details>
+
+第二层是实时 API 调用。它们更容易构建、更容易接入，运行成本也比同步 context 低。所以当你确定要做的只是简单查询、简单检索时，应该优先使用它们。
+
+<details><summary>Original English</summary>
+
+You have your live API calls. These are easy easier to build, easier to add on. They're cheaper to run than synced context, so you should prefer these when you know you're going to have simple lookups, simple retrievals.
+
+</details>
+
+如果你想做语义查询、复杂查询，或者对任意数据进行深度提问，缓存数据就绝对必不可少。但要记住，它搭建起来会更复杂一点，运行成本也更高，因为你需要维护一个向量数据库，还得不断同步数据，所以保持数据最新也更难。
+
+<details><summary>Original English</summary>
+
+Cache data is absolutely essential if you want that that sort of semantic data, the the complex lookups, deep deep questions about about any data. But keep in mind it's a little bit more complicated to set up and build. It's more expensive to run because you have to have a vector database and you're constantly having to sync that data, so it is tougher to keep up to date.
+
+</details>
+
+最后，还有一个我们还没怎么讨论的层级，叫衍生 context（derived context），也就是你在从第三方拉取数据时创建的任何额外 context。比如，我们在实时拉取所有工单时，每当某个客户的完整工单集合拉下来，我们就对其做一次总结，然后把这份摘要存进我们结构化的存储 context 里。这样未来如果再遇到常见的问题，我们就不用重新查询、重新总结一遍了。
+
+<details><summary>Original English</summary>
+
+And then lastly, something we didn't quite discuss yet is derived context, which is basically any additional context you create when you're pulling in data from the third party. So this could be you know as we're live pulling in all tickets, we're also for every time a customer's full set of tickets comes in, we're summarizing those and we're actually storing in our stored context, our structured stored context, we're storing a summary of the data that we pulled in, so that in the future if we have a common question, we don't have to then also go go re look up and re summarize everything.
+
+</details>
+
+很棒。这四层组合在一起，大家刚才在图里也看到了它们是怎么协作的。这就是全部四个层级。
+
+<details><summary>Original English</summary>
+
+Awesome. So all four of those come together. You saw the the chart for how they do that. And yeah, those are the tiers.
+
+</details>
+
+我们快速看一张流程图，了解当一个查询或 prompt 进来时这是怎么运转的。第一步：有没有匹配的技能或记忆？如果有，就执行这个技能。这个技能需要外部数据吗？不需要？那就直接生成回复并返回。
+
+<details><summary>Original English</summary>
+
+So quick flowchart of how this works when when a query comes in or a prompt comes in. So first thing here is do we have a skill or memory match? If so, yes, we want to execute that skill. Does the skill need external data? No. Then we're just generating a response and we're sending that right back.
+
+</details>
+
+不幸的是，事情并不总是这么简单。如果没有匹配的技能或记忆呢？那就直接进入数据选择环节。如果那个技能需要外部数据，也一样，进入数据选择。
+
+<details><summary>Original English</summary>
+
+Unfortunately, it's not always this easy. So what happens if we don't have a skill or memory match? No. Well, then let's go right to to data selection here. And same thing for if that skill needs external data. So we say yes.
+
+</details>
+
+我们首先要做的，是检查缓存或同步数据存储，问一个问题：这里的数据够新吗？在我们的 SLA 范围内吗？我们能用这份数据吗？如果够新，那就用缓存里的 context。如果不够新，不幸的是，我们就得往下走，去调用实时 API。
+
+<details><summary>Original English</summary>
+
+The first thing we're doing is checking our cache or our synced data store, and we're saying is the data here fresh? Is it within our SLAs? Can we use this data because it's viewed as fresh enough? Yes. Then let's use that cache context. No. Then unfortunately, we have to go down and we have to call the live API.
+
+</details>
+
+然后，这个过程会循环几次，直到我们构建出所需的足够 context。一旦有了足够的 context，我们可能会把刚刚发现或弄明白的内容存为一条记忆，然后生成回复并返回。如果 context 不够，就去调用实时 API，然后再把回复生成出来发回给客户。
+
+<details><summary>Original English</summary>
+
+Now, once we do have enough context, we're going to loop through these a few times till we build up the context we need. Once we do have enough context, we might want to store a memory of of whatever we just we just discovered or or figured out. Store that to memory and then generate the response and send it back. And then same thing here. If we didn't have enough context, I just showed that, but we have to call the live API and then we will we will generate that response back to the client.
+
+</details>
+
+我把这张图多停一秒，看到有人在看和拍照。好的。
+
+<details><summary>Original English</summary>
+
+I'll leave it here for a second. I see some people looking and taking pictures. All right.
+
+</details>
+
+### 可追溯性与数据来源
+
+最后一部分，分享快结束了：可追溯性和数据来源（traceability and provenance）。一开始这看起来可能不太重要，但千万不要丢掉数据的来源，一定要存下来。MCP 里有这些信息，你同步到向量数据库里的任何数据里也有，叫做元数据（metadata）。
+
+<details><summary>Original English</summary>
+
+So last piece here, pretty much at the end, traceability and provenance doesn't seem important up front up front. Do not drop where the data is coming from. Always store it. You you have that from MCP. You also have that in if for anything you're syncing in vector DBs. There's something called metadata.
+
+</details>
+
+你需要把它存进去，让它和数据进行关联，这至关重要。这就有点像你在 ChatGPT 或其他任何界面里看到的体验：当它告诉你一个事实时，在结尾会标出“3 个来源”，并且链接到出处。当你基于这些数据做关键业务决策时，这一点甚至更加重要。当数据有版本之分、可能过时的时候，你绝不想让它基于一年前同步的数据去做决策。
+
+<details><summary>Original English</summary>
+
+You want to store it in there. It's associated with the data. It is critical. It's similar to you know the way that this surfaces in ChatGPT or any surface that you're using is when it tells you a fact or it says something at the end, it says three sources and it links to where it came from. That is even more important when you're making business critical decisions off of that data. When that data is is versioned, when that data can become outdated, when you're letting it make a decision on data that it synced a year ago, you don't want that.
+
+</details>
+
+所以你需要知道它来自哪里：我们从哪里获取的？什么时候获取的？是在什么 ID 下获取的？拥有什么权限范围（scopes）？
+
+<details><summary>Original English</summary>
+
+So you need to know where it came from. Where did we fetch it? When did we fetch it? Which is not here. Under what idea? Under what ID? And what scopes?
+
+</details>
+
+是谁访问的数据？访问时使用了什么权限？数据有没有经过转换？它原本长什么样？
+
+<details><summary>Original English</summary>
+
+Who accessed the data? What permissions were used to access it? Was it transformed? What did it originally look like?
+
+</details>
+
+最后，什么条件应该让它失效？比如数据年龄——如果数据超过一个月了，我们就再也不想参考它了。无论是在你的平台上展示，还是在你的内部平台或你构建的任何系统里展示，甚至只是为了在出问题时（因为问题一定会发生）能够排查原因，这都非常关键。
+
+<details><summary>Original English</summary>
+
+And then lastly, what should invalidate it? That could be age, for example. The data is more than more than a month old. We don't want to consider this ever. Really important for showing in your platform, and if not for showing in your internal platform or whatever you're building, even for for being able to investigate when something does go wrong, because it will.
+
+</details>
+
+把所有这些结合起来，再看另一个可能会用到的例子：“给我一段关于客户 Acme 的状态更新，包含续约风险和上次客服互动情况。”首先，我们会去缓存里查账户摘要。假设这里没有相关的技能，我们就先查缓存。
+
+<details><summary>Original English</summary>
+
+So putting it all together, here's another example of one that we might use. So give me a one paragraph status update on our customer Acme. Include renewal risk and last support interaction. First, we're going to check the cache for the account summary. We're going to assume there's no skills here, so we'll check that.
+
+</details>
+
+如果缓存失效或缺失，我们就用实时 API 去查 CRM。接着我们会查工单系统，获取上次客服互动情况。同样，如果在 SLA 范围内就用缓存，否则就得做实时查询。
+
+<details><summary>Original English</summary>
+
+If it's still or missing, we're going to call the CRM using a live API lookup. Then we'll query the ticketing system for the last support interaction. Again, that's cached if within the SLA. Otherwise, it might have to do a live lookup.
+
+</details>
+
+我们只想拉取五张工单，不能拉取完整历史记录，因为实时查询还是会有超时风险。最后，我们生成一份衍生摘要，可能会把这份摘要存下来，然后返回结果。
+
+<details><summary>Original English</summary>
+
+We're only we only want to pull five tickets. We can't pull the full history because again, when we have live lookups, we run into timeout risk. And then lastly, we'll generate a derived summary. We might store that derived summary, and we'll pass that back.
+
+</details>
+
+### 核心要点总结
+
+所以核心要点是：工具不是 context。context graph 会帮助你跨越整家公司进行推理。它不只是工具，更是数据、同步过来的数据，以及你作为一家企业的业务流程。
+
+<details><summary>Original English</summary>
+
+So key takeaways: tools are not context. A context graph is going to help you reason across the whole company. It's not just tools. It's data. It's synced data. It's processes that you have as a business.
+
+</details>
+
+谁来写文档？当客户投诉时，我们该怎么做？系统怎么知道始终把请求路由到正确的地方？这就是技能。它是你公司的技能、你的流程、你的数据，以及你需要执行的工具和操作。
+
+<details><summary>Original English</summary>
+
+Who is documenting? You know, when a customer complains, what do we do? How does it know to always route to the right place? That is a skill. These it's your company's skills. It's your processes. It's your data, and it's your tools and actions you need to take.
+
+</details>
+
+数据多不一定更好。你需要的是新鲜、高质量的数据。只拉取你需要的东西。当你确实需要同步数据时，要妥善设计数据结构，以便用正确的方式去访问它。
+
+<details><summary>Original English</summary>
+
+More data, not always better. You want fresh, high quality data. You want to pull only what you need. When you do have to sync data, you want to structure it properly so it's accessed in the right way.
+
+</details>
+
+最后，每一个回答都必须是可追溯的。你绝不想陷入这样的境地：你的 AI 做出了一个糟糕的决定，而你完全不知道它为什么这么做。
+
+<details><summary>Original English</summary>
+
+And then lastly, every answer has to be traceable. You do not want to be left in a position where your AI made a bad decision and you have no idea why it did that.
+
+</details>
+
+最后，给 Merge 打个广告。企业级 AI 运行在我们之上。我们为很多公司提供这些功能支持。我们有 Gateway，它是一个 LLM 路由；我们有 Unified，帮助你从客户的第三方平台同步数据；我们还有 Agent Handler，提供跨数百种工具的预构建实时 MCP 连接，内置权限管控的身份体系，并且自带数据来源追溯。
+
+<details><summary>Original English</summary>
+
+So last piece, plugging Merge here. Enterprise AI runs on us. We power these features for a lot of companies. We have Gateway, which is an LLM router. We have Unified, which helps you sync data from third parties out of your customers' platforms, and then we have Agent Handler, which is live MCP connections pre-built across hundreds of tools, governed identity, all built in, including provenance.
+
+</details>
+
+无论是内部用例还是面向客户的用例，它都是即插即用的。如果你想轻松搭建一个 context 层，欢迎联系我们。感谢大家的聆听。
+
+<details><summary>Original English</summary>
+
+And yeah, it's plug and play for both internal and customer facing use cases. So if you want to build an easy context layer, hit us up. Thank you everyone for listening.
 
 </details>
