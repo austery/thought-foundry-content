@@ -6,122 +6,406 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=Sjfz1TqxzEs
 speaker: AI Engineer
 tags:
-  - robotics-manipulation
+  - robot-learning
   - foundation-models
-  - active-learning
-  - error-recovery
   - commercial-deployment
-title: 超越演示陷阱：构建99.4%商业级高可靠性具身智能基础模型
-summary: Dyna联合创始人Jason Ma阐述了如何通过构建包含20万小时数据的预训练金字塔与分层模型架构，打破机器人“演示成功率80%但在实际生产中不可用”的困境。结合奖励模型与主动学习恢复闭环，其Dyna-1模型在餐巾折叠任务中达成24小时连续运行99.4%成功率，并实现了跨非受控场景的零样本泛化部署。
+  - active-learning
+title: Dyna 联合创始人 Jason 分享通用机器人策略：从预训练到商用部署
+summary: Dyna 联合创始人 Jason 介绍公司致力于构建高鲁棒性通用机器人基础模型。通过“研究与部署飞轮”收集数据，利用预训练加后训练及奖励模型实现复杂任务的高成功率，并展示零样本泛化能力，旨在推动机器人从演示走向商业级部署。
 insight: ''
 draft: true
 series: ''
 category: ai-ml
 area: tech-engineering
 project: []
-people: []
+people:
+  - Jason
 companies_orgs:
-  - Dyna Robotics
+  - Dyna
+  - Cheesecake Factory
+  - Red Bull
+  - COREL
 products_models:
   - Dyna-1
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 具身飞轮：从研发到商业部署的数据金字塔
+谢谢你热情的介绍。我是 Dyna 的联合创始人 Jason。今天我会讲讲我们如何开发高性能、高鲁棒性的通用机器人策略。让我们直接开始。今天的分享会聚焦于我们如何把机器人推向商用级别，以及正如我刚才说的，我们正在做什么来让这些模型具备非常高的性能和鲁棒性。
 
-**Dyna**（Dyna Robotics: 具身智能通用操作模型研发公司）成立于2024年9月，已完成约1.2亿美元的A轮融资，其核心使命是为现实世界构建具备高鲁棒性的**具身智能基础模型**（Foundation Model Autonomy: 能够驱动硬件在物理世界中完成多样化高价值经济任务的通用模型）。传统的机器人研发往往局限于实验室演示，而Dyna的核心假设在于：要真正让机器人达到商业级水准并在现实中执行有价值的任务，公司必须将**前沿科研**（Frontier Research）与**大规模商业部署**（Commercial Deployments）深度融合，构建一套科研与部署互为催化的飞轮系统。内部自研的硬件与算法研发决定了商业落地的场景与工作流边界，而走向真实的部署现场则能反哺高质量的部署数据，暴露模型与硬件的缺陷，从而明确机器人领域最具决定性的核心攻坚问题，避免陷入学术玩具或单纯拍摄YouTube演示视频的陷阱。目前Dyna已经在多种不同任务场景中拥有超过5个实际部署点。
+<details><summary>Original English</summary>
 
-在构建通用操作模型的工程实践中，单靠机器人本体采集的数据极其稀缺，因此必须建立一套面向物理世界的**预训练数据金字塔**（Pre-training Data Pyramid）：
-* **底层离机泛化数据**：包含人类佩戴第一人称视角相机采集的日常活动、公开机器人数据集，以及探索中的仿真合成数据；
-* **中层多场景真机数据**：在工业、家庭、自助洗衣店及酒店等多样化物理环境中采集的各类复杂操作任务轨迹；
-* **顶层商业部署数据**：直接来源于实际商业落地场景的高质量闭环数据，专门用于拉近模型训练分布与现场测试分布之间的鸿沟。
-
-截至目前，Dyna的训练流水线中已汇聚了超过20万小时的物理交互数据。在架构设计上，Dyna采用了由负责语义理解与宏观规划的**高层推理模型**（High-Level Reasoning Model）与负责高频灵巧微观控制的**底层世界动作模型**（Low-Level World Action Model）构成的双层系统。该模型在理解现实物理语义的同时，能够感知细粒度的物理交互并在出错时具备纠偏能力。得益于高质量预训练底座，模型在面对诸如清理垃圾、开箱、折叠毛巾和折叠T恤等基准测试时，即便某些任务完全未在预训练阶段出现，也仅需不到1小时的特定任务微调数据，即可实现高灵巧度、连续无故障的可靠执行。
-
-<details>
-<summary>Original English Source</summary>
-
-[Speaker 2]: thanks for a kind introduction. so jason cofounder dina today, i'll talk about how are we developing high performance and very robust generalalist robotic policies. yeah, so let's jump into it. so today's talk will focus on, you know how we are bring robost into commercial, great. and what we are doing to make these models, like i said, very high performance robust. so just a brief introduction are a company. so our missions to build very robust foundation model autonomy in the real world. so we want to train models. and these days also hardware to have a single platform that can do many economically useful physical task in the real world, like the ones. we're showing here. so the company was founded in september twenty twenty four, where a series a company company had raised about a hundred twenty million dollars, and we focused on general purpose manipulation. and our theysis is that to actually bring robots insider real world being at commercial grade, doing useful task. the company needs to combine doing frontier research with a lot of commercial deployments, so we can build what we consider a research and deployment in a fly wheel, which is that the research and hardware we do in house, the RND informs the kind of tasks, the kind of workforce in the real world that we can commercialize. so we actively try to deploy. so these days, we have more than five deployment size to in bunch of different tasks, which i will sh talk about in a bit. and then by building product and by deploying robots, it does several things ones that it can help us gather high quality deployment data. and it could also tell us what our models and what are harbor is not good at yet. so it helps us sharpping our research focus to figure out what is the right problem to work on in robotics. because if you're familiar with the robotic field, there are too many problems, there are too many different fields. you can spend your effort on and about deploying and by building a product, we know exactly the right kind of problems. have we need to focus to actually make a robotics, not just a demo where videos you see a youtube, but rather in the real world impact in millions of people's life. so before i jump into will will be specifically work on a dinner. just a very quick introduction on the kind of models were training for robotic manipulation. so at a high level, we do data collection where you know there's a lot of data being collected. so here's a video of me, manipulating a robody hardware to you know, for the t shirt. and once to collect enough of this kind of data, you can put all of them in a large neor network, and a neyear network essentially takes in a you know representation of the world. in this case, just camera feed of what the you know a table looks like. and the outputs robots, you know, joint positions were talk to actually control the robot to do it, ask that you have collected data on, right? so, you know, this is the hihigh level of how robot models in the real world function. so how are we actually scaling us up to actually create models? it's generalizable, and it can do a lot of different tasks. so dindinwe, we cucus on. we call the pretraining data pyrammid for the real world, where we gather a lot of diverse off robot data, just because robotics atata very scarce. so we have data capture from humans wearing cameras from public data sats. and these days, we also considering some simulation data, but if you only have off robot data is not actually enough to get robots to do very precise actions. so on the robot themselves, we also collect diverse tasks collected in many different scenarios on many different types of task, like industrial task, household in the laonger omat. and you know, hotels. and finally, because we're also deployment robots, we can collect very high quality dedeploment ment ata, which collethe modedel to close train and many test distribution. because when you're developing robots, you know most of the time your robots are in your facility in your ababitories. but if your dedeployrorots ses in a very different environment, so we found that by combining these three data sources, we can actually train large scale foundation models that work very well in the real world. and so far, we have more than two hundred thousand hours of data in our training pipeline and our model architecture roughly folfollows, high level reasoning model with a low level, a world action model that can actually output that dexious actions, fine grained, high frequency, right? so this is the kind of architecture we have, because in the real world, if you think about a robot doing physical tasks, you needs to have a semantic understanding of the world, but also needs to understand a physical interaction at a fine grained level to be actually able to, you know, recover from mistakes. and a very precise actions to complete the task. so once you combine, you know this architecture with a lot of data, what happens is that the model can be rapidly fine tune to the bunch of different testing in the real words. yeah. so here just a gallery of the kind of benchmark task we are doing in the office. so he spends from, you know, like cleaning trash opening a box to you know, things like folting, towels, folting t shirts. and also just bunch about our tasks or researchers had thought about. and what's really interesting is that with the good pretrayed model, even without any you know, for some of these task on showing you here, they are not in the pretraining data at all. but with a good pretraining, you can actually post train a model to do this kind of highty, texas to a use task with a very little amount of data. so both of the videos are seeing here have only been trained on with less than one hour of task specific data, but you can see that the robot can repetivedly do these tasks and over without failure. and i think this is a stepping stone towards actual commercial grade real world deployment, because in the real world, physical tasks need to be done by humans and buy robots over and over. and if your models are not reliable enough, then yes, you can shoot these kind of pretty demos, but it's still very far away from acactual ppointts.
+Thanks for the kind introduction. So I'm Jason, co-founder at Dyna. Today I'll talk about how are we developing high-performing and very robust generalist robotics policies. Yeah. So let's jump into it. So today's talk will focus on, you know, how we're bringing robots into commercial grade and what we are doing to make these models, like I said, very high-performing and robust.
 
 </details>
 
-### 破除演示陷阱：可靠性鸿沟与奖励模型的主动闭环
+先简单介绍一下我们公司。我们的使命是在现实世界中构建非常鲁棒的基础模型自主能力。我们希望训练模型，现在也在同步做硬件，打造一个单一平台，能够在现实世界中完成许多具有经济价值的物理任务，比如这里展示的这些。公司成立于 2024 年 9 月，目前处于 A 轮阶段，融资约 1.2 亿美元，专注于通用操作。
 
-在当前具身智能领域中，行业普遍陷入了一种**演示繁荣与商业落地割裂的现状**（Status Quo of Manipulation Foundation Models）。许多通用模型能够完成五花八门的任务并制作出赏心悦目的演示视频，但实际单次成功率往往停留在 **80% 到 90%** 的区间。在数学概率上，如果单次成功率只有80%至90%，连续无故障执行10次相同任务的复合概率将暴跌至不足0.1%，这在实际工业与商业部署中完全不可接受。与之相对，传统工业自动化通常采用高度定制的**专用机器人系统**（Specialist Models），例如单一视角的抓取码垛流水线，虽能保证单点任务的可靠性，却毫无通用性和扩展能力，无法快速迁移到任何新任务。Dyna的核心目标正是打破这种二元对立，训练出既具备通用任务泛化能力、又能达到商业级绝对可靠性的模型。
+<details><summary>Original English</summary>
 
-为了攻克这一瓶颈，Dyna选择了一个具有足够物理复杂度且极具商业刚需的切入点——**高档餐厅的餐巾折叠**（Napkin Folding）。在美国许多餐厅（例如 The Cheesecake Factory），餐巾折叠一直由后厨员工手工逐一完成，极度耗费工时。该任务在物理层面极难处理：机器人必须使用普通的**平行双指夹爪**（Parallel-Jaw Gripper）从一叠餐巾中极其精准地单张分离，稍有偏差夹取了多张就必须自主解离；同时商业客户有着严苛的验收标准，例如餐厅只接收合格的五级折叠（Grade 5 Fold），而二级或三级折叠（Grade 3 Fold）即便折痕仅有1英寸偏差也会被判定为次品。如果仅仅沿用“大规模预训练 + 少量示范后训练”的标准范式，模型在80%的平顺场景下表现良好，但一旦发生轻微失误就会脱离数据分布并陷入死锁，无法自愈。
-
-针对长程复合操作的自愈难题，Dyna研发了专用的**长程操作奖励模型**（Reward Models for Long-Horizon Manipulation）。该模型通过视觉输入实时评估机器人任务推进的完成度（从0到1打分）：
-* **单调递增监控**：操作正常时奖励值稳步上升，一旦夹空、偏折或翻车，曲线立即出现明显下挫；
-* **可扩展自动化监督**（Scalable Supervision）：取代了低效的人工全天候盯防，奖励模型充当背景哨兵，自动定位模型陷入困境的长尾失败切片；
-* **人在回路主动学习**（Human-in-the-Loop Active Learning）：工程师针对奖励模型捕获的故障案例，进行精准的**错误恢复数据定向采集**（Error Recovery Data Collection），并对模型进行增量微调。
-
-面对可形变柔性物体（Deformable Objects）近乎无限的物理形变状态空间，穷举采集所有错误是不可能的。但经过数轮主动学习闭环后，模型涌现出了强大的**错误恢复泛化机制**（Generalized Error Recovery）：即使不慎将整叠餐巾掀翻或多抓，也能自主抖动、展开、抚平并继续完成折叠。在最终的**连续24小时测试**中，搭载该技术的新型基础模型 **Dyna-1** 在环境光线随时间剧烈变化（如清晨阳光直射）的真实干扰下，连续运行达成了 **99.4% 的超高成功率**。
-
-<details>
-<summary>Original English Source</summary>
-
-[Speaker 2]: so that actually brings us to what i consider the current a status quoal for training, large scale foundation models from a new pulation, which is that the generalist models that can do many, many tasks, like the ones i've been showing you, even though they make pretty videos. ah. what i would tell you that this success strate is actually ah not super high. uh you know when these models are actually deployed, they're about ty ty ninety perperent ent successory. but if you're stuck at eighty to ninety percent successory, then you know the chance that you can do the same task, ten times in our row is actually less than zero point of one percent. and on, on the flip side, in the history of robotics, we have had very specialized robot and a very specialized machine learning pipeline to do singular tasks like picking place. but this kind of pipeline, which is what i consider specialist models are aren't very scalleable, meaning that you can't take the same pipeline to just do a new task. and do an arbitrary task very fast through our mission is to resolve this status pode. and you know, this kind of life economy by training general purpose models that can both to many, many tasks and also be reliable enough for commercial deployments. so also do acactually do that in toyytalk k. briefly taltalk some some of our progress on masterter very comcompletasks their reliably and also taking the same skills to be performance, not only in the environments in the laboratory environments to a trainer, but also being able to deploy to arbitrary customer tes, withwithout tune or without fine tunor adaptation. okay. so let me get to this, right. so the first question we want ansanswer is, can we take? you know the general pretraining position recipe that we have? but to turn these models into models that can be almost to close a hundred percent robust on uh any task. so this is the first research result we published last 啊 for detail. you can check out our block post, but at a high level, you know, if we want to make a model a hundred percrobots on many, many tasks, i think it's very good. the first narrow down on a commercial use case that's reasonably heart, which allows you to make research progress, but also has commercial value. so when we first started the company, uh, but well, we discovered is that if you go to any, you know restaurant, you see fancy restaurant or in some places in the US, you you see a nicely folded napping on the table right for you, right? if you go to cheese k factory, you see those snapkins. and what happens is that in the back office of a restaurant, there's usually uh workers, uh, you know, restaurant employees that's voting these napkines one by one by hand. and that's a maingame process. and a lot of the customers we have talked to are looking into robots, i can actually do the same past. so this is one the earliest case that do did on how the train models to be very robust. so a research result is a model called a diano one, which is they generalist robot foundation model. that's fine teen to do not confolding. they can actually achieve nine nine point four person successory over a twenty four hours span. so here re's a time lapse of the model, you know, doing the task. and uh you know, it's sped up about a thousand times so you can see the clock in the back running very quickly to show the progress. and uh, my favorite part of the video is when the clock you know, hit about, like uh, like seltting m in the morning. so lights, you know, actually come out in the outside. so the environments are actually you know, shifting over time due to the lighting as the robots, forty in apgon, but the models robots enough. and it just keeps going. so how do we actually get to a model that can do this? and uh, first of all, you know, this a video, we put us, not a one time occurrrence. the model can do this many, many times. so in the office, you know, so these are four distinct trials of twenty four hour rs. so before i dive into the techniical detadetajust just hihighlight how difficult ttask. so you see that in the naapkn voting task, you start out with a stack of napping on the site. and what the robot has to do is like, be very precise about picking out exactly one acking from the stack, and then voted and then put it into a bin and not allow the the feal al cases. just come from the fact that you know, parallel job grappers were deploying, you know, the griper may not be precise enough to be able to pick out exactly one acking. and in this situations, the model has to learn how to recover from the mistakes of pulling out action actions. and secondly, the in commercial environment is different from a lap demo, where the seararers like me are thinking of task of success. there's actually very uh well defined success criteria for these task. so on the right, you see the difference between will we consider a great five fowhich, which is a fold diffethat that the restaurant would accept versus a great three, which is something that's below the accepting criteria. and we you see the barely like one inch difference in how you know low the uh you know, second fold seem of the naapkiness. so how do we actually get to a model that works really well? so our internal attempt was kind of like the pretraining, uh, many, many hours of data and then post in any recipe that i told you about in the beginning. i'm doing this roughly get you about eighty percent successory. and what happens is that the model l know is doing fine the beginning. but as soon as it makes a mistake, you tytypically go out didistribution get stuck and unable to recover. so we have to do something more than the standard pretraining post training idea. that's very popular in robotics and not also in other fields. so what we did is that we developed will we consider a reward models for comcomplex long horizmanmanpupulatask ks. so these are models that can you know, look at their robot video and accurate score? it's progress towards solving a task, right? so let me i just play these videos again. so here's the same model, you know, being able to score. so well, the robot is doing these long horizon complex task, as it's you know, going from uh you know, starting of the task to finish. so you see as the robots completing and task is able to go from zero to one. and if you you squent at these videos enough, you also see that whenever the robot is actually making some mistakes, it'll be like slight dips in the reward model and actually becomes a very important. you also siite into how to make these models very robust. so here's what happens when you run such model during like a autonomous royout of the robot. so you see that when the robot is that doing fine for the napks, the progress asimation is roughly um monotonic going up right because the robots are not messing up. but what's really interesting is that let me just for fast forward a bit, whatever the model starts to making mistake. so ah here it is this is the nice napinins voting. so you see, i when the model is like making mistake, that's when the progress mistion, you know starts to like, you know, show no montonic sign, indicating that a mibot. it's messing up, right? and this is very important because once your models like good enough in ninety percent uh range, then it's very inefficient for humans to manually oversee the robot to detect its failure. and i try to recover. but once we have this reward model, we can actually do what i consider a skeleable supervision. so you can just have the robot trying to folnow. and and in this reward model, the background. so whatever a model does make a mistake. uh we as researchers are operators can immediate, you know, kind kind of fiure case that the model is struggling on. and then do very targeted data collection and erver recovery data for the model, then we can find ght in the model again. so the overall pipeline looks like a human e loop active learning process, where you can use the reward model to help us catch the the kind of mistake. the model is bad ate and then do targeted collection to make the model better and iterate. and what we found is that once you iterate on this a couple cycles, then you start art get a model. this extremely robots, and i can't recover from all kinds of errors. and finally, bringing us closer to a commercial, great robots. so here is just some of the uyou. you know, the highlight, i guess, during the twenty for our child. so what you saw there was the robot accidentally pick out more than one acins, and the model is able to, you know, separate an accouns. and you know, here, it's kind of doing that. and uh be able to continue progressing what we found inteinterein that uh naapkon folting that diformable object manipulation histories. so there is almost infinitely many possible states or configuration that in applicans can get to. so the impossible to exhaussively collect data for all the error cases. but once we have done to active learning, many, many times, we saw the model able to generalize to new ways of recovery from the mistake is made and contincontinue to make progress, and that contributed to its ability to be able to afforat at that in life, point four percent success strike. so here's uh what i found the most impressive bit from the trial. typically, if you look at robot videos, you know, they only show you the successful cases. but here i wanted to highlight that even when a model accidentally put in the higher nockin stock over is they ilable to demonstrate this kind of erir recovery behavior does very surprising to us when wor're developing a model and contribute to how it's able to just continues to run, right? so here ah he made a big mass, but it's able to just do all kind of like very impressive apppolling. uh, you know, structing behavior to recover from his in snake. and and continuously going yeah.
+So just a brief introduction our company. So our mission is to build very robust foundation model autonomy in the real world. So we want to train models and these days also hardware to have a single platform that can do many economically useful physical tasks in the real world, like the ones we're showing here. So the company the company was founded in September 2024. We are a Series A company, have raised about 120 million dollars, and we focus on general purpose manipulation.
 
 </details>
 
-### 即插即用：跨非受控场景的零样本泛化工程
+我们的核心理念是，要真正把机器人带到现实世界，让它达到商用级别并完成有用的任务，公司必须把前沿研究与大量商业部署结合起来，这样才能构建我们所说的“研究与部署飞轮”。也就是说，我们内部做的研究、硬件和研发，会指导我们可以在现实世界中商业化哪些任务和工作流。所以我们积极推进部署，目前我们有超过五个部署现场，在执行一系列不同的任务，稍后我会详细介绍。
 
-在成功攻克单一场景的极限可靠性后，下一个重大的商业化壁垒在于**泛化迁移成本**（Generalization vs Onsite Data Dependency）。此前的餐厅餐巾折叠与加州自助洗衣店的毛巾折叠部署，虽然实现了商业化落地并由现场工人高频倒料、机器人稳定运作，但其前提是在部署地采集了现场环境数据。对于机器人企业的规模化市场拓展（GTM）而言，最理想的形态是实现**开箱即用**（Drop-in Autonomy: 无需现场环境微调或额外适配，直接在新客户站点投运）。
+<details><summary>Original English</summary>
 
-为此，团队研发了一套跨任务多样性数据配方，并在高难度的非受控现场得到了验证：
-* **学术顶会现场挑战**：在韩国举办的 CoRL 2025（机器人学习顶级学术会议）上，团队将机器人从美国空运至韩国展位现场开箱放置，在**零现场微调数据**的前提下连续3天不间断折叠T恤。面对展会参会者故意用衣服遮挡机器人摄像头、人为干扰抓取等恶劣环境，模型展现出了强大的即时抗扰与动态复原能力；
-* **音乐节高动态场景落地**：在与红牛（Red Bull）的商业合作中，机器人被直接部署于音乐节现场，负责为参会者开启红牛易拉罐。面对现场不断剧烈变换的舞台灯光、嘈杂人群与震动，模型依然保持着极高的执行稳定性。
-
-这种无需现场额外适配即可保持高性能的跨场景泛化能力，标志着具身智能基础模型正从“定制工程集成”迈向真正的“通用物理劳动力产品”。
-
-<details>
-<summary>Original English Source</summary>
-
-[Speaker 2]: so you know, after developing such technology, we actually are successful deployying our models at many, many restaurants in the us. so here's a real uh restaurant deployment of our robot footing opinins for the customers in their back office. and in addition to footing in opkon, because the recipe is quite generalizable. now we also have models doing bunch of commercial task. so here is at a real uh launroamat in cycuonmental. and this time, we find tuning our model to do uh tolevoting for the customer. so you can see, uh, you know, there's a restaurant, i guess, laundge of my worker coming here to fill the bin over and over on the robot. just kept voting stacks of tolls to serve the customer. so now let's talk about. we have a recipe to master very complex tasks. but the copy out here is that in all the deos have have shown you so far, we have also collected data at the exact customer sidewhere location that are robotally played. but if you think about scaling robots to any task or to to any customer, then then 'll be much better or more ideal. if the models can readily generalize the environment, it hasn't seseen before. so is what we have worwork on in the uh um i guess, the end of last year, will we figured out a data recipe to collect a lot of diverse tasks to allow the robots to be able to deploy at a new site without any additional data while maintaining the task performance. so here's a demo we did at coral twenty twenty five. so coral al is the premier academic conference and robot learning, and it's held in korea last year. so you know, bring a robot from the US. carret was its whole challenge that i can talk about offline, but the recipe we discovered was able to, you know, which just brought a robot to our, you know, hibition booth and just drop it there. and the robot can start voting many, many different t shirts. and you see that the robot is facing the, you know the conference attendees. so many, many times, there are people just deliberate trying to mess with the robot, use the t shirt to cover up the robots camera, and you know, all kind offances study. you see at academic conferences, but a models able to continuously fold t shirts over and over for three days, strates at conference. just to demonstrate the ability to, you know, saw the time other environments is never seen before, bring it, you know, much closer to the kind of, you know, idea, you know, go to market that, that want want have have robotics company, which is just spring the robot to a sight, and you stararworking king. and recently, we have also eventually into many different task, like we have AA partnership with red boall l where uh opening red ball cans, like you know, red boall events. so um here's a video with our uh robot. again ah h guethis video won't play proproperly. so you get the point. we brought the robot to a red red boall event. and is able to uh open uh these red bow drinks for again, conference tindies over and over without failure, even though in this particular deployment, it's that a music festival. so the lightings always changing the background, but the model can continue. yeah, but due to yeah, i guess the video will not play. so just to summarize, uh, mismission, i denized be able to build general purpose models and robots, that's those competent at many task, but also being able to focus and attain really high performance on commercial task. and i have demonstrated some of our recent progress on mastering complex task and also generalizing the skills to environments is the robots have never seen before. so we are a serious stage company, actively growing and hiring. and if you're also interested in partnering with us for deployments and everythings feel free to reach out. and i talk to me after the talk, and thank you for listening,
+And our thesis is that to actually bring robots into the real world, being at commercial grade doing useful tasks, the company needs to combine doing frontier research with a lot of commercial deployments, so we can build what we consider a research and deployment flywheel, which is that the research and hardware we do in house, the R and D informs the kind of tasks, the kind of workflows in the real world that we can commercialize. So we actively try to deploy. So these days we have more than five deployment sites doing a bunch of different tasks, which I will talk about in a bit.
 
 </details>
 
-### 现场互动与问答：商业落地边界、语音控制与智能分配
+构建产品和部署机器人还能带来几个好处。第一，它能帮我们收集高质量的部署数据；第二，它也能告诉我们，我们的模型和硬件目前还有哪些地方做得不够好。这有助于我们聚焦研究方向，弄清楚机器人领域真正值得攻克的问题是什么。因为如果你熟悉机器人领域，就知道有太多问题、太多不同的方向可以投入精力。通过部署和做产品，我们能确切地知道需要聚焦于哪类问题，从而让机器人不只是 YouTube 上看到的演示或视频，而是真正走进现实世界，影响数百万人的生活。
 
-在演讲结束后的问答环节中，现场观众与研究人员就系统研发边界、消费级应用、语音集成及模型智能分配展开了深入探讨：
+<details><summary>Original English</summary>
 
-#### 1. 开发者套件与教育场景规划
-* **SDK/开发套件**：Dyna目前尚未向商业合作伙伴提供机器人开发者套件（Developer Kit）。现阶段团队的核心精力聚焦在自研底层全栈硬件系统，未来随着硬件体系成熟可能会纳入路线图。
-* **教育领域**：当前暂无针对儿童编程或小学数学辅导等教育场景的投入，但长期来看具身智能未来规模庞大，让年轻一代接触并学习如何训练机器人模型将具有重要意义。
+And then by building product and by deploying robots, it does several things. One is that it can help us gather high-quality deployment data, and it could also tell us what our models and what our hardware is not good at yet. So it helps us sharpen our research focus to figure out what is the right problem to work on in robotics, because if you're familiar with the robotics field, there are too many problems, there are too many different fields you can spend your effort on. And by deploying and by building a product, we know exactly the right kind of problems that we need to focus to actually make robotics not just a demo or videos you see on YouTube, but rather in the real world impacting millions of people's life.
 
-#### 2. C端家庭场景与B端商业落地的战略权衡
-关于机器人进入家庭自动折叠衣物的问题，Jason指出团队的长期愿景确实是提供一套软硬一体、随时随地服务所有人的通用平台，但目前的**商业化切入点必须坚定放在B端企业级客户**。原因在于：
-* 消费级产品对错误的容忍度几乎为零，且涉及极其复杂的隐私和物理安全法律伦理边界；
-* B端企业具备明确的现场部署与迭代渠道，能够快速形成数据闭环；
-* 当前AI机器人的首要瓶颈是跑通底层软硬件协同，而商业环境正是当下最理想、最可控的试验田。
+</details>
 
-#### 3. 传统意图驱动语音系统与具身模型的融合
-针对语音交互从业者关于“语音意图与操作模型结合”的提问，Jason阐述了系统接口逻辑：
-* 上层利用成熟的板载语音转文字模型（STT）将人类自然语音极速转译为文本意图；
-* 转译后的文本指令直接注入高层推理模型与世界动作模型中进行语义解析与行动映射；
-* 整体链路的核心瓶颈不在于语音理解，而依然在于底层操作模型对复杂非结构化指令的物理执行能力。
+### 预训练数据与模型架构
 
-#### 4. 通用基础模型与特定任务现场微调的智能分配
-针对“通用模型 vs 专用模型微调”的智力分配架构，现场讨论给出了底层技术洞察：**绝对不能脱离通用预训练底座而从零训练单任务模型**。人类之所以能迅速掌握任何未见过的物理操作，源于常识性的物理世界直觉；机器人模型在执行餐巾折叠等任务时展现出的强大自愈纠偏能力，其本质是在插值与组合此前在数千个不同任务中学习到的错误恢复先验。如果放弃通用预训练底座而单纯特化训练单一任务，模型将彻底失去底层物理常识与容错泛化能力。因此，“通用预训练底座 + 后训练 + 基于奖励模型的主动学习”构成了跨多任务规模化复用且不可替代的标准范式。
+在具体介绍 Dyna 的工作之前，先非常快速地介绍一下我们为机器人操作训练的模型类型。从宏观上讲，我们会做大量数据收集。这里是一段我操作机器人硬件来叠 T 恤的视频。一旦收集了足够多的这类数据，就可以把它们全部放进一个大型神经网络里。神经网络本质上接收世界的一种表征，在这个例子里就是一张桌子看起来怎样的摄像头画面，然后输出机器人的关节位置或力矩，来实际控制机器人完成你收集过数据的任务。这就是现实世界中机器人模型运作的大致方式。
 
-<details>
-<summary>Original English Source</summary>
+<details><summary>Original English</summary>
 
-[Speaker 4]: awesome. thank you, jason, really appreciate. uh, if you guys haven't see that, then everybody in life in real life have to check it out. else. i see as very impressive performance. um do we have any question or wanted ask? okay, cool.
-[Speaker 1]: 嗯，
-[Speaker 5]: thank you for sharing the presentation. i wanted to ask if you are already doing kindlike a providing developer kds with robots as decase is frameworks setup for your commercial partners.
-[Speaker 2]: yes. so we haven't been working on developed develop a kit, but you know, uh, at the current moment where building our own hargard step. so maybe at some point, it's on a road nap. uh not as self not has up now. yeah,
-[Speaker 6]: i'm curious if you have ventured into education, like teaching kids, elementary mats are any such use case you tried.
-[Speaker 2]: yes. so we haven't looking into education use case, right? but i think in the future, you know, once are uh four stack robotics pipelinines matchaibes, who have our own hardware, our data collection, you know, too kid id think think possipossible II think would be very interesting to venture and education use cases, because i also think robotics will only get bigger in the future. so i think it will be really interesting to get our children and young kids into the field and are learning how to actually train models to do tasks.
-[Speaker 7]: thank you for the presentation, really good. um my question is like, is there US have a plan for kind of taking this technology direct or consumer? like i saw the use case for the falling launddry. a lot of people don't like follling ononder. i think it's a great use case. so is that something that you guys thinking about? and obviously, there is a cost and all those aspects, but whawhat's your plan in the long term on this technology.
-[Speaker 2]: yeah. so our long term plans to develop, you know, like a robot model plus harder platform that can be deplot anywhere for anyone. so that would include, you know, like going directly to consumers. and you know, our models today are able to just fold, you know, many kinds of garments. but uh in terms of like go to market strategy, our current focuses on enterprise use cases because i think the distribution channel is like i think it's easier to work with uh enterprise customers or like we can deploy right away and iterate adds customers size. but for consumer product, i think II would imagine. i you have to be very, very polish, and it's less tolerant from mistakes and years. a lot of privacy safety concerns that we think uh we are trying to not get into at the current moment to uh unbloccuus from deployments because we think that the bottle neck for AII robots is getting AI and hardware working totogether very well well. and i think commercial environments provide ideal testing ground for companies and for the entire field at this stage.
-[Speaker 8]: thank you, jason. my name is omid, and i work in a invoice ai in in the voice space and at least for consumer robots, where i believe humans will want to issue voice commands to robots. um can you talk about how to integrate traditional voice stacks, which are intent driven and a different kinds of models from robotic, you know, via models.
-[Speaker 2]: yeah, that's a great question. so we think a robot human infractions really important. and at the end of the day, right, we want to develop models are teachable. so if it really nize, if humans can speak to it and the robot does the task. so the way i think about it, so not i don't have a speech or audio background. so what i can think of is like there is very mature speech to text models, right? so i can use that running the on board to translate human intent or human speech into text very quickly. and then you know, that's where our reasoning model and our world model comes into play, because both of them are able to interpret text comments so that we allow the model to translate instruction into actions. but i think in the overall stack, the bottm neck is still on the robot foundation models. because models today, our models and other people's model are not ready to just execute any arbitrary comcomments. so i think they're still gap in terms of low level robotic manipulation to get there. but i think that's the eventual goal that we want to get to just a model that can be steerthat that can taught by anyone. yeah, okay, thank you.
-[Speaker 9]: how do you think about? i guess, the split of intelligence between the general foundation models that you all are training. i guess, something like a tasspecific model for something like launddary folding and then kind of some of the onsite specific training that, that neeto to happen for a specific depoloyment in particular environment.
-[Speaker 2]: yeah, i think both are very, very important, right? so the kind of recipe that we have you seen, we have pretraining post sttraining that we have some of sort of active learning, right? i think, think think if you think about, you know, humans, right, you know, we have a basic level of like so mi taking phphysunderunderstand that allows us to adapt any physical task very fast and don't think the best way. do you even build commercial de robots today is by doing that because by doing a lot of generalist model training, have a general understanding of physical world. that's very useful. and what we have seen. so this is something i didn't talk about in a talk is that when the model was recovering from all kind of errors that you saw a lot of that. also just came from interpolate in different error recovery behavior that is gathered from doing older task. ks, right, right. just because you know, the model has in thousands of task, we are have some data to recover from all kind of mistakes is able to just executhat that kind like uh h demand on a new tsbal has n't sine before. but if you 're only specializing the model from the gadgo on one task, then is actually missing out on a lot of the physical knowledge that allows the model to be more robust. then if we only train one task, and that's what we have seen consistently. that's why, you know, in the beginning of the talk, also emphasize on having that general petroining backbone are then do impose training on an active learning on top of that to get to actual commercial grade is the ability not on just one task, but also the same recipe that can be repeated across many of any tasks.
-[Speaker 4]: awesome. thank it isn't really appreciate. um does a rap for uh h dinance session? uh, if you have more question for you to catch easand after the session as well. uh h, yeah, this wrap our morning session. uh this afternoon, we have unittary skydeal suoks uh googdemine. so we'll catch you own scy as well. so we'll see you in the afternoon.
-[Speaker 1]: thank everyone.
-[Speaker 0]: 嗯。
+So before I jump into what we specifically work on at Dyna, just a very quick introduction on the kind of models we're training for robotic manipulation. So at a high level, we do data collection where you know there's a lot of data being collected. So here's a video of me manipulating a robotic hardware to, you know, fold a T-shirt. And once you collect enough of this kind of data, you can put all of them in a large neural network, and the neural network essentially takes in a, you know, representation of the world. In this case, just camera feed of what the, you know, a table looks like, and the outputs robots, you know, joint positions or torque to actually control the robot to do the task that you have collected data on, right? So, you know, this is the high level of how robot models in the real world function.
+
+</details>
+
+那么，我们实际上是如何规模化扩展这件事，从而打造出能够泛化并完成许多不同任务的模型呢？在 Dyna，我们专注于所谓的“现实世界预训练数据金字塔”。因为机器人数据非常稀缺，我们会收集大量多样化的非机器人本体数据。所以我们有来自人类佩戴摄像头采集的数据、公开数据集，最近我们也在考虑使用一些仿真数据。
+
+<details><summary>Original English</summary>
+
+So how are we actually scaling this up to actually create models that's generalizable and can do a lot of different tasks? So at Dyna, we focus on what we call the pre-training data pyramid for the real world, where we gather a lot of diverse off-robot data, just because robotics data is very scarce. So we have data captured from humans wearing cameras, from public datasets, and these days we're also considering some simulation data.
+
+</details>
+
+但如果只有非机器人数据，实际上不足以让机器人做出非常精确的动作。所以在机器人本体上，我们也在许多不同场景中收集多样化的任务数据，涵盖工业任务、家务、自助洗衣店、酒店等各类任务。最后，因为我们也在部署机器人，所以可以收集非常高质量的部署数据，这有助于模型弥合训练分布与测试分布之间的差距。因为你在开发机器人时，大部分时间它们都在你的实验室和场地里，但实际部署的环境是非常不同的。我们发现，通过结合这三种数据源，确实可以训练出在现实世界中表现非常出色的大规模基础模型。到目前为止，我们的训练管线中已经积累了超过 20 万小时的数据。
+
+<details><summary>Original English</summary>
+
+But if you only have off-robot data, it's not actually enough to get robots to do very precise actions. So on the robot themselves, we also collect diverse tasks collected in many different scenarios, on many different types of tasks like industrial tasks, household in the laundromat and you know hotels, and finally because we're also deploying robots, we can collect very high-quality deployment data, which helps the model to close train and test distribution gap, because when you're developing robots, you know most of the time your robots are in your facility in your laboratories, but if you're deploying robots, it's in a very different environment. So we found that by combining these three data sources, we can actually train large-scale foundation models that work very well in the real world. And so far, we have more than 200,000 hours of data in our training pipeline.
+
+</details>
+
+模型架构大致遵循一个高层推理模型加一个底层世界动作模型，后者能够以高频率输出精细、灵巧的动作。我们采用这样的架构，是因为在现实世界中，如果机器人要完成物理任务，它既需要对世界有语义理解，也需要在精细层面上理解物理交互，这样才能真正从错误中恢复，并做出非常精确的动作来完成任务。一旦把这种架构与大量数据结合起来，模型就能快速微调，以完成现实世界中的各种不同任务。
+
+<details><summary>Original English</summary>
+
+And the model architecture roughly follows a high-level reasoning model with a low-level world action model that can actually output dexterous actions at fine-grained, high frequency, right? So this is the kind of architecture we have because in the real world, if you think about a robot doing physical tasks, it needs to have a semantic understanding of the world, but also needs to understand physical interaction at a fine-grained level to be actually able to, you know, recover from mistakes and do very precise actions to complete the task. So once you combine, you know, this architecture with a lot of data, what happens is that the model can be rapidly fine-tuned to do a bunch of different tasks in the real world.
+
+</details>
+
+这里展示了我们在办公室里做的一系列基准测试任务，范围从清理垃圾、打开盒子，到叠毛巾、叠 T 恤，以及其他一些我们研究人员想到的任务。
+
+<details><summary>Original English</summary>
+
+Yeah. So here just a gallery of the kind of benchmark tasks we're doing in the office. So it spans from, you know, like cleaning trash, opening a box, to, you know, things like folding towels, folding T-shirts, and also just a bunch of other tasks our researchers have thought about.
+
+</details>
+
+非常有趣的是，只要有好的预训练模型，即使这里展示的某些任务在预训练数据里根本没有出现过，经过良好的预训练后，你也可以用非常少的数据对模型进行后训练，让它完成这类高度灵巧的工具使用任务。这里看到的两个视频，都只使用了不到一小时的特定任务数据进行训练，但你可以看到机器人能够一遍又一遍地重复完成这些任务，没有失败。我认为这是迈向真正商用级现实世界部署的垫脚石，因为在现实世界中，物理任务需要人类和机器人一遍又一遍地完成。如果你的模型不够可靠，那确实可以拍出漂亮的演示视频，但距离实际部署还非常遥远。
+
+<details><summary>Original English</summary>
+
+And what's really interesting is that with the good pre-trained model, even without any, you know, for some of these tasks I'm showing you here, they're not in the pre-training data at all. But with a good pre-training, you can actually post-training the model to do these kind of highly dexterous tool use tasks with very little amount of data. So both of the videos you're seeing here have only been trained on with less than one hour of task-specific data, but you can see that the robot can repetitively do these tasks over and over without failure. And I think this is a stepping stone towards actual commercial-grade real-world deployment, because in the real world, physical tasks need to be done by humans and by robots over and over. And if your models are not reliable enough, then yes, you can shoot these kind of pretty demos, but it's still very far away from actual deployments.
+
+</details>
+
+这就引出了我认为目前训练大规模操作基础模型的现状：像我刚才展示的那样能够完成许多任务的通用模型，虽然能拍出好看的视频，但我要告诉你的是，它们的成功率其实并不高。当这些模型真正部署时，成功率大约在 80% 到 90%。但如果卡在 80% 到 90% 的成功率，那么连续完成同一任务 10 次的概率实际上还不到 0.1%。
+
+<details><summary>Original English</summary>
+
+So that actually brings us to what I consider the current status quo for training large-scale foundation models from manipulation, which is that the generalist models that can do many many tasks like the ones I've been showing you, even though they make pretty videos, what I would tell you is that the success rate is actually not super high. You know, when these models are actually deploying, they're about 80 to 90 percent success rate. But if you're stuck at 80 to 90 percent success rate, then you know the chance that you can do the same task 10 times in a row is actually less than 0.1 percent.
+
+</details>
+
+另一方面，在机器人发展史上，我们曾有过非常专用的机器人和非常专用的机器学习管线，用来完成像抓取和放置这样的单一任务。但这类我称之为“专用模型”的管线不太具备可扩展性，也就是说，你没法用同一套管线快速去完成新任务或任意任务。因此，我们的使命就是打破这种现状和二元对立，训练出既能完成许多任务、又足够可靠以支持商业部署的通用模型。
+
+<details><summary>Original English</summary>
+
+On the flip side, in the history of robotics, we have had very specialized robots and very specialized machine learning pipelines to do singular tasks like pick and place. But this kind of pipeline, which is what I consider specialist models, are aren't very scalable, meaning that you can't take the same pipeline to just do a new task and do arbitrary tasks very fast. So our mission is to resolve the status quo and you know this kind of like dichotomy by training general-purpose models that can both do many many tasks and also be reliable enough for commercial deployments.
+
+</details>
+
+那我们具体怎么做呢？今天的分享里，我会简要介绍我们在非常可靠地掌握极复杂任务方面的一些进展，以及如何让同样的技能不仅在我们训练时的实验室环境中表现出色，还能在无需微调或适应的情况下，直接部署到任意客户现场。好的，下面进入正题。
+
+<details><summary>Original English</summary>
+
+So how do we actually do that? In today's talk, I'll briefly talk about some of our progress on mastering very complex tasks very reliably, and also taking the same skills to be performant not only in the environments in the laboratory environments that we're training, but also being able to deploy to arbitrary customer sites without fine-tuning, without fine-tuning or adaptation. Okay. So let me get to this. Right.
+
+</details>
+
+### Dyna-1：高可靠叠餐巾
+
+我们要回答的第一个问题是：我们能否沿用现有的通用预训练加后训练配方，把这些模型变成在任何任务上都接近 100% 鲁棒的模型？这是我们去年发表的第一个研究成果，具体细节可以查看我们的博客文章。但从宏观上讲，如果我们想让模型在许多任务上达到 100% 鲁棒，我认为最好先聚焦于一个难度适中的商业用例，既能推动研究进展，又具有商业价值。
+
+<details><summary>Original English</summary>
+
+So the first question we want to answer is, can we take, you know, the general pre-training post-training recipe that we had, but turn these models into models that can be almost close to 100 percent robust on any task? So this is the first research result we published last year. For detail, you can check out our blog post. But at a high level, you know, if we want to make a model 100 percent robust on many many tasks, I think it's very good to first narrow down on a commercial use case that's reasonably hard, which allows you to make research progress, but also has commercial value.
+
+</details>
+
+去年我们刚创立公司时发现，如果你去美国任何一家高档餐厅或点心店，都会看到餐桌上为你整齐叠好的餐巾。如果你去 Cheesecake Factory，也会看到那种餐巾。在餐厅后厨，通常会有工人或员工一张一张地手叠这些餐巾。这是一个非常枯燥的过程。我们聊过的很多客户都在寻找能完成同样任务的机器人。这就是我们最早开展的关于如何训练高鲁棒性模型的案例研究之一。
+
+<details><summary>Original English</summary>
+
+So when we first started the company last year, what we discovered is that if you go to any, you know, restaurant, you know, fancy restaurant or dim sum places in the U. S., you'll see nicely folded napkin on the table right for you. Right. If you go to a cheesecake factory, you'll see those napkins. And what happens is that in the back office of a restaurant, there's usually workers or you know restaurant employees that's folding these napkins one by one by hand. And that's a very mundane process. And a lot of the customers we have talked to are looking into robots that can actually do the same task. So this is one of the earliest case studies we did on how to train models to be very robust.
+
+</details>
+
+我们的研究成果是一个名为 Dyna-1 的模型，它是一个微调后用于叠餐巾的通用机器人基础模型，在 24 小时的跨度内能够达到 99.4% 的成功率。这里是该模型执行任务的延时摄影，大约加速了 1000 倍，可以看到背景里的时钟在飞速走动。这个视频里我最喜欢的部分是时钟走到大概现在这个时间点，也就是早上 7 点左右，外面的光线亮起来了。随着机器人叠餐巾，环境会因为光照变化而随时间改变，但模型足够鲁棒，就一直不停地做下去。
+
+<details><summary>Original English</summary>
+
+So our research result is a model called Dyna-1, which is a generalist robot foundation model that's fine-tuned to do napkin folding. They can actually achieve 99.4 percent success rate over a 24-hour span. So here's a time lapse of the model, you know, doing the task, and you know, it's sped up about a thousand times, so you can see the clock in the background running very quickly to show the progress. And my favorite part of the video is when the clock, you know, hits about like right now, right, like 7 a.m. in the morning, so the lights, you know, actually come out in the outside. So the environments are actually you know shifting over time due to the lighting as the robots folding napkin, but the model's robust enough and it just keeps going.
+
+</details>
+
+那么我们到底是怎么做出能做到这一点的模型的？首先，我们放出来的这段视频并不是一次性的偶然事件。模型可以在办公室里多次重复做到这一点。这是四次独立的 24 小时运行测试。
+
+<details><summary>Original English</summary>
+
+So how do we actually get to a model that can do this? And first of all, you know, this video we put out is not a one-time occurrence. The model can do this many many times in the office. You know, so these are four distinct trials of 24-hour runs.
+
+</details>
+
+在深入技术细节之前，先强调一下这个任务有多难。可以看到，叠餐巾任务开始时，旁边放着一摞餐巾，机器人必须非常精确地从这摞餐巾中只挑出恰好一张，然后叠好放进筐里。很多失败案例就来自我们使用的平行夹爪可能不够精确，没法一次只抓出一张餐巾。在这些情况下，模型必须学会从多抓出餐巾的错误中恢复过来。
+
+<details><summary>Original English</summary>
+
+So before I dive into the technical detail, just to highlight how difficult the task is. So you see that in the napkin folding task, you start out with a stack of napkin on the side, and what the robot has to do is like be very precise about picking out exactly one napkin from the stack and then fold it and then put it into a bin. And a lot of the failure cases just come from the fact that these, you know, parallel jaw grippers we're deploying, you know, the gripper may not be precise enough to be able to pick out exactly one napkin. And in these situations, the model has to learn how to recover from the mistakes of pulling out extra napkins.
+
+</details>
+
+其次，在商业环境中，与我这样的研究人员在实验室演示里定义任务成功不同，这些任务实际上有非常明确的成功标准。在右边，你可以看到我们所谓的五级折痕（餐厅会接受的折叠质量）与三级折痕（低于验收标准）之间的区别。两者的差异，仅仅是餐巾第二次折叠接缝位置的高低差了不到一英寸。
+
+<details><summary>Original English</summary>
+
+And secondly, the in commercial environment, different from a lab demo where the researchers like me are thinking of task success, there's actually very well-defined success criteria for these tasks. So on the right, you see the difference between what we consider a grade five fold, which is a fold quality that the restaurant would accept, versus a grade three, which is something that's below the acceptance criteria. And what you see is a barely like one inch difference in how you know low the you know the second fold seam of the napkin is.
+
+</details>
+
+那我们是怎么让模型表现得这么好的呢？我们最初的尝试就是我一开始介绍的“在许多小时的数据上预训练，然后再做后训练”的配方，这样大概能达到 80% 的成功率。结果是，模型一开始做得挺好，但只要一犯错，通常就会偏离分布、卡住，无法恢复。所以我们必须在机器人领域和其他领域都很流行的标准预训练加后训练思路之外，再做点什么。
+
+<details><summary>Original English</summary>
+
+So how do we actually get to a model that works really well? So our internal attempt was kind of like the pre-training on many many hours of data and then post-training recipe that I told you about in the beginning, and doing this roughly gets you about 80 percent success rate. And what happens is that the model, you know, is doing fine in the beginning, but as soon as it makes a mistake, it'll typically go out of distribution, get stuck, and unable to recover. So we have to do something more than the standard pre-training post-training idea that's very popular in robotics and also in other fields.
+
+</details>
+
+我们的做法是，针对复杂的长时序操作任务开发了我们所谓的奖励模型。这类模型可以观察机器人视频，并准确地为其完成任务的进度打分。我再播一遍这些视频。这里同一个模型能够随着机器人从任务开始走到结束，评估它在这些长时序复杂任务上的完成情况，分数从 0 涨到 1。如果你仔细看这些视频，还会发现每当机器人犯错时，奖励模型的分数就会出现轻微下降。这实际上成了让这些模型变得非常鲁棒的一个重要洞察。
+
+<details><summary>Original English</summary>
+
+So what we did is that we developed what we consider reward models for complex long horizon manipulation tasks. So these are models that can, you know, look at a robot video and accurately score its progress towards solving a task, right? So let me just play these videos again. So here's the same model, you know, being able to score how well the robot is doing these long horizon complex tasks as it's you know going from, you know, starting of the task to finish. So you see that the robot's completing a task is able to go from zero to one. And if you squint at these videos enough, you also see that whenever the robot is actually making some mistakes, there will be like slight dips in the reward model, and that actually becomes a very important insight into how to make these models very robust.
+
+</details>
+
+这里是机器人自主运行期间同时运行该模型会发生什么。可以看到，当机器人正常叠餐巾时，进度估计大致是单调上升的，因为机器人没出岔子。但真正有趣的是，我快进一点。每当模型开始犯错时——就在这里，这是它正在叠的第九张餐巾——你可以看到当模型犯错时，进度估计开始出现非单调的迹象，表明机器人搞砸了。
+
+<details><summary>Original English</summary>
+
+So here's what happens when you run such model during like a autonomous rollout of the robot. So you see that when the robot is like doing fine folding napkins, the progress estimation is roughly monotonic going up, right? Because the robots are not messing up. But what's really interesting is that is that let me just fast forward a bit. Whenever the model starts to make mistake, so here it is. This is the ninth napkin is folding. So you see that when the model is like making mistake, that's when the progress estimation, you know, starts to like you know show non-monotonic sign indicating that the robot is messing up, right?
+
+</details>
+
+这一点非常重要，因为一旦你的模型好到 90% 左右的水平，再靠人类手动监督机器人去发现失败并尝试恢复，效率就非常低了。但一旦有了这个奖励模型，我们就可以做我所说的“可扩展监督”。你可以让机器人不断尝试叠餐巾，同时在后台运行这个奖励模型。每当模型犯错，作为研究人员或操作员，我们就能立刻知道模型在哪个失败案例上卡住了，然后针对性地为模型收集数据和错误恢复数据，再重新微调模型。所以整个管线就像一个“人在回路”的主动学习过程：用奖励模型帮我们捕捉模型不擅长的错误，然后进行针对性采集来提升模型并不断迭代。我们发现，只要这样迭代几个周期，模型就会变得极其鲁棒，能够从各种错误中恢复，最终让我们离商用级机器人更近一步。
+
+<details><summary>Original English</summary>
+
+And this is very important because once your model is like good enough in the 90 percent range, then it's very inefficient for humans to manually oversee the robot to detect its failure and try to recover. But once we have this reward model, we can actually do what I consider scalable supervision. So you can just have the robot trying to fold napkins and run this reward model in the background. So whenever a model does make a mistake, we as researchers or operators can immediately know the kind of failure case that the model is struggling on, and then do very targeted data collection and error recovery data for the model. Then we can fine-tune the model again. So the overall pipeline looks like a human-in-the-loop active learning process where you can use the reward model to help us catch the the kind of mistake the model is bad at, and then do targeted collection to make the model better and iterate. And what we found is that once you iterate on this couple cycles, then you start to get a model that's extremely robust and can recover from all kinds of errors, and finally bringing us closer to a commercial-grade robots.
+
+</details>
+
+这里是 24 小时测试中的一些亮点片段。刚才看到的是机器人不小心抓起了不止一张餐巾，模型能够把餐巾分开，然后继续推进任务。我们觉得非常有趣的是，叠餐巾属于柔性物体操作任务，所以餐巾可能进入的状态或构型几乎是无穷无尽的，不可能穷举收集所有错误案例的数据。但经过多次主动学习后，我们看到模型能够泛化出新的方式来从所犯的错误中恢复并继续推进，这正是它能够以 99.4% 成功率叠餐巾的原因。
+
+<details><summary>Original English</summary>
+
+So here's just some of the, you know, highlights, I guess, during the 24-hour trial. So what you saw there was the robot accidentally picked out more than one napkins, and the model is able to, you know, separate the napkins, and you know here it's kind of doing that and be able to continue progressing. And what we found very interesting is that napkin folding is a deformable object manipulation task, right? So there is almost infinitely many possible states or configuration that a napkin can get to. So it's impossible to exhaustively collect data for all the error cases. But once we had done active learning many many times, we saw the model able to generalize to new ways of recovery from the mistake it's made and continue to make progress, and that contributed to its ability to be able to fold at 99.4 percent success rate.
+
+</details>
+
+这是我觉得那次测试中最令人印象深刻的片段。通常你看机器人视频，它们只会展示成功的案例；但在这里我想重点展示，即使模型不小心把整摞餐巾都拽翻了，它也能表现出这种让我们在开发时非常惊讶的错误恢复行为，从而让它能够持续运行。这里它弄得一团糟，但还是能做出各种非常惊艳的拉扯动作来从错误中恢复并继续下去。
+
+<details><summary>Original English</summary>
+
+So here's what I found the most impressive bit from the trial. So typically, if you look at robot videos, you know they only show you the successful cases, but here I wanted to highlight that even when a model accidentally pulled entire napkin stack over, is able to demonstrate this kind of error recovery behavior that was very surprising to us when we were developing the model and contribute to how it's able to just continuously run, right? So here it made a big mess, but it's able to just do all kind of like very impressive like pulling, you know, stretching behavior to recover from its mistake and continuously going. Yeah.
+
+</details>
+
+在开发出这项技术之后，我们实际上已经成功将模型部署到了美国许多餐厅。这里是一个真实的餐厅部署，机器人在后厨为顾客叠餐巾。除了叠餐巾之外，因为这套配方泛化性很强，现在我们也有模型在做一系列其他商业任务。这里是萨克拉门托一家真实的自助洗衣店，这次我们微调了模型来为顾客叠毛巾。可以看到，有一位洗衣店工作人员一遍遍走过来把筐填满，而机器人就一直不停地叠着一摞摞毛巾来服务顾客。
+
+<details><summary>Original English</summary>
+
+So you know, after developing such technology, we actually are successful at deploying our models at many many restaurants in the U. S. So here's a real restaurant deployment for a robot folding napkins for the customers in their back office. And in addition to folding napkin, because the recipe is quite generalizable, now we also have models doing a bunch of commercial tasks. So here's at a real laundromat in Sacramento, and this time we fine-tune our model to do towel folding for the customer. So you can see, you know, there's a restaurant, I guess, a laundromat worker coming here to fill the bin over and over, and the robot just kept folding stacks of towels to serve the customer.
+
+</details>
+
+### 零样本泛化与实际部署
+
+现在我们虽然有了一套掌握极复杂任务的配方，但前提是，迄今为止我展示的所有视频中，我们都在机器人实际部署的那个客户现场收集了数据。但如果想把机器人规模化扩展到任意任务或任意客户现场，最理想的情况还是模型能够直接泛化到它从未见过的环境。这就是我们去年年底一直在研究的方向：我们找到了一种数据配方，通过收集大量多样化的任务数据，让机器人无需任何额外数据就能部署到新场地，同时保持任务性能。
+
+<details><summary>Original English</summary>
+
+So now let's talk about we have a recipe to master very complex tasks, but the caveat here is that in all the videos I have shown you so far, we have also collected data at the exact customer site location that the robots deployed. But if you think about scaling robots to any task or to any customer site, then you'll be much better or more ideal if the models can readily generalize the environments it hasn't seen before. So this is what we have worked on in the I guess the end of last year, where we figured out a data recipe to collect a lot of diverse tasks to allow the robots to be able to deploy at a new site without any additional data while maintaining the task performance.
+
+</details>
+
+这是我们在 COREL 2025 上做的演示。COREL 是机器人学习领域的顶级学术会议，去年在韩国举办。把一台机器人从美国运到韩国本身就是一个大挑战，这个我们可以线下再聊。
+
+<details><summary>Original English</summary>
+
+So here's a demo we did at COREL 2025. So COREL is the premier academic conference on robot learning, and it's held in Korea last year. So you know, bringing a robot from the U. S. To Korea was its whole challenge that I can talk about offline.
+
+</details>
+
+但我们发现的这套配方非常管用：我们直接把机器人搬到展位上放下，它就开始叠各种各样的 T 恤。可以看到机器人面对着参会观众，很多时候人们会故意去干扰机器人，用 T 恤盖住机器人的摄像头，做出各种学术会议上常见的花式捣乱。但模型能够在会议上连续三天不间断地叠 T 恤，证明了它有能力在从未见过的环境中完成任务。这让我们离机器人公司理想的商业落地模式更近了一步——把机器人搬到现场，它直接就能开始干活。
+
+<details><summary>Original English</summary>
+
+But the recipe we discovered was able to, you know, we just brought the robot to our you know exhibition booth and just dropped it there, and the robot can start folding many many different T-shirts, and you see that the robot is facing the you know the conference attendees. So many many times, where people just deliberately trying to mess with the robot, use the T-shirt to cover up the robot's camera, and you know all kind of fancy stuff that you see at academic conferences. But the model is able to continuously fold T-shirts over and over for three days straight at the conference, just to demonstrate the ability to you know solve the task at environments it's never seen before, bringing it you know much closer to the kind of you know ideal you know go-to market that you want to have for robotics company, which is just bringing the robot to a site and it just starts working.
+
+</details>
+
+最近，我们也涉足了许多不同的任务。比如我们和 Red Bull 合作，在 Red Bull 的活动上开 Red Bull 罐装饮料。这里有一段我们机器人的视频，不过看起来这段视频没法正常播放。但你明白我的意思：我们把机器人带到 Red Bull 活动现场，它能够一遍又一遍地为参会者打开 Red Bull 饮料而没有失败。尽管在这次部署中，场地是音乐节，背景灯光一直在变化，但模型依然能够持续运行。可惜视频放不出来。
+
+<details><summary>Original English</summary>
+
+And recently, we have also ventured into many different tasks. Like we have a partnership with Red Bull, where we're opening Red Bull cans at you know Red Bull events. So here's a video of our robot. Again, I guess this video won't play properly. So, but you get the point. We brought the robot to a Red Bull event and it's able to open these Red Bull drinks for again conference attendees over and over without failure, even though in this particular deployment, it's at a music festival, so the lighting's always changing in the background, but the model can continue. Yeah. But due to yeah, I guess the video will not play.
+
+</details>
+
+简单总结一下，Dyna 的使命是打造既能胜任许多任务、又能聚焦并在商业任务上达到极高表现的通用模型和机器人。我展示了我们在掌握复杂任务以及将技能泛化到从未见过的环境方面的一些最新进展。我们目前是一家 A 轮公司，正在积极成长和招聘。如果你有兴趣在部署或其他方面与我们合作，欢迎在演讲结束后找我聊聊。谢谢大家聆听。
+
+<details><summary>Original English</summary>
+
+So just to summarize, our mission at Dyna is to be able to build general-purpose models and robots that's both competent at many tasks, but also being able to focus and attain really high performance on commercial tasks. And I have demonstrated some of our recent progress on mastering complex tasks and also generalizing the skills to environments the robots have never seen before. So we are a Series A stage company, actively growing and hiring. And if you're also interested in partnering with us for deployments and other things, feel free to reach out and talk to me after the talk. And thank you for listening.
+
+</details>
+
+### 现场问答
+
+太棒了，谢谢 Jason，非常感谢。如果大家还没在现实生活中见过 Dyna 的机器人，一定要去看看。我之前在 CES 上见过，表现非常令人印象深刻。大家有什么问题想问吗？
+
+<details><summary>Original English</summary>
+
+Awesome. Thank you, Jason. Really appreciate. If you guys haven't seen the Dyna robot in life in real life, have you check it out? I was at CES. Very impressive performance. Do we have any question or want to ask? Okay.
+
+</details>
+
+很棒，谢谢你的分享。我想问一下，你们现在是否已经在为商业合作伙伴提供搭配机器人的开发者套件、框架之类的东西了？
+
+<details><summary>Original English</summary>
+
+Cool. Thank you for sharing the presentation. I wanted to ask if you are already doing kind of like providing developer kits with robots, as the case frameworks, etc. For your commercial partners.
+
+</details>
+
+我们目前还没有做开发者套件，现阶段我们正在构建自己的硬件栈。所以也许未来某个时候会提上路线图，但目前还没有。
+
+<details><summary>Original English</summary>
+
+Yeah, so we haven't been working on developer developer kit, but you know, at the current moment, we're building our own hardware stack. So maybe at some point it's on a roadmap, but not as not as of now. Yeah.
+
+</details>
+
+我很好奇你们有没有涉足教育领域，比如教小朋友基础数学之类的用例，有没有尝试过？
+
+<details><summary>Original English</summary>
+
+I'm curious if you have ventured into education, like teaching kids elementary maths or any such use case you tried.
+
+</details>
+
+我们还没有探索教育用例。但我觉得未来一旦我们的全栈机器人管线成熟了，有了自己的硬件和数据收集工具包，这是完全有可能的。我觉得涉足教育用例会非常有趣，因为我也认为机器人行业未来只会越来越大。如果能让孩子们接触这个领域，学习如何真正训练模型去完成任务，那会非常有意思。
+
+<details><summary>Original English</summary>
+
+Yeah, so we haven't looked into education use case, right? But I think in the future, you know, once our full stack robotics pipelines mature, once we have our own hardware, our data collection, you know, toolkit, I think it's possible, and I think it'll be very interesting to venture into education use cases because I also think robotics will only get bigger in the future. So I think it will be really, really interesting to get children, young kids, into the field and learning how to actually train models to do tasks.
+
+</details>
+
+谢谢你的演讲，非常精彩。我的问题是，你们有计划把这项技术直接推向消费者吗？比如我看到叠衣服的用例，很多人都不喜欢叠衣服，我觉得这是一个很棒的用例。你们有在考虑这个方向吗？当然这涉及成本等各方面因素，但你们对这项技术的长期规划是什么？
+
+<details><summary>Original English</summary>
+
+Thank you for the presentation, really good. My question is like, is there? Do you guys have a plan for kind of taking this technology direct to consumer? Like I saw the use case for the laundry folding laundry. A lot of people don't like folding laundry. I think this is a great use case. So is that something that you guys thinking about? And obviously, there's a cost and all those aspects. But what's what's your plan in the long term on this technology?
+
+</details>
+
+我们的长期规划是开发一套“机器人模型加硬件”的平台，能够随时随地为任何人部署。这当然也包括直接面向消费者。而且我们现在的模型已经能够折叠很多种衣物了。
+
+<details><summary>Original English</summary>
+
+Yeah, so our long term plan is to develop, you know, like a robot model plus hardware platform that can be deployed anywhere for anyone. So that would include, you know, like going directly to consumers. And you know, our models today are able to just fold, you know, many kinds of garments.
+
+</details>
+
+但就商业落地策略而言，我们目前聚焦于企业级用例，因为我觉得与企业客户合作的分销渠道更容易走通，我们可以立刻部署并在客户现场快速迭代。而对于消费级产品，我想它必须非常非常打磨完善，对错误的容忍度也低得多，而且还存在大量隐私和安全顾虑。我们现阶段暂时不想卷入这些事情，以免阻碍部署进度，因为我们认为 AI 机器人的瓶颈在于让 AI 和硬件极其顺畅地协同工作。我认为商业环境在现阶段为公司和整个行业提供了理想的试验场。
+
+<details><summary>Original English</summary>
+
+But in terms of like go to market strategy, our current focus is on enterprise use cases because I think the distribution channel is like, I think it's easier to work with enterprise customers. Like we can deploy right away and iterate at customer size. But for consumer product, I think I would imagine that it has to be very, very polished and it's less tolerant for mistakes. And there is a lot of privacy safety concerns that we think we are trying to not get into at the current moment to unblock us from deployments because we think that the bottleneck for AI robots is getting AI and hardware co working together very, very well. And I think commercial environments provide ideal testing ground for companies and for the entire field at this stage.
+
+</details>
+
+谢谢 Jason。我叫 Ahmed，从事语音 AI 领域的工作。至少对于消费级机器人而言，我相信人类会希望向机器人发出语音指令。你能不能谈谈如何将传统基于意图的语音技术栈，与机器人领域的 VLA 模型等不同模型整合起来？
+
+<details><summary>Original English</summary>
+
+Thank you, Jason. My name is Ahmed, and I work in in voice AI in in the voice space. And at least for consumer robots, where I believe humans will want to issue voice commands to robots, can you talk about how to integrate traditional voice stacks, you know, which are intent driven, and different kinds of models from robotic, you know, VLA models?
+
+</details>
+
+这是个很好的问题。我们认为人机交互非常重要，归根结底，我们希望开发出“可教导”的模型。如果人类能直接对它说话，机器人就去执行任务，那会非常棒。虽然我没有语音或音频背景，但按我的理解，现在有非常成熟的语音转文本模型，可以在机载端快速运行，把人类意图或语音转成文本。接着我们的推理模型和世界模型就可以接手了，因为它们都能理解文本指令，这样就能把指令转化为动作。
+
+<details><summary>Original English</summary>
+
+Yeah, that's a great question. So we think robot human interaction is really important, and at the end of the day, right, we want to develop models that are teachable. So it'd be really nice if humans can speak to it and the robot does the task. So the way I think about it, so I'm not, I don't have a speech or audio background. So what I can think of is like there is very mature speech to text models, right? So you can use that running on board to translate human intent or human speech into text very quickly, and then you know that's where our reasoning model and our world model comes into play because both of them are able to interpret text commands, so that will allow the model to translate instruction into actions.
+
+</details>
+
+但我认为在整个技术栈里，瓶颈仍然在于机器人基础模型本身，因为今天的模型——无论是我们的还是其他人的——都还没准备好执行任意指令。要做到这一点，底层机器人操作方面还有差距。但我觉得这正是我们最终想要实现的目标：一个可引导、任何人都能教的模型。
+
+<details><summary>Original English</summary>
+
+But I think in the overall stack, the bottleneck is still on the robot foundation models because models today, our models and other people's models are not ready to just execute any arbitrary commands. So I think there's still a gap in terms of low level robotic manipulation to get there. But I think that's the eventual goal that we want to get to just a model that can be steerable that can be taught by anyone. Yeah.
+
+</details>
+
+好的，谢谢。你怎么看待智能在以下几者之间的分配：你们正在训练的通用基础模型、针对像叠衣服这类任务的专用模型，以及针对某个特定环境部署所需的现场专项训练？
+
+<details><summary>Original English</summary>
+
+Okay. Thank you. How do you think about I guess the split of intelligence between the general foundation models that you all are training, I guess something like a task specific model for something like laundry folding, and then kind of some of the on site specific training that needs to happen for a specific deployment in a particular environment.
+
+</details>
+
+我觉得这两者都非常非常重要。我们的配方是：先预训练，再后训练，然后做一定程度的主动学习。想想人类，我们拥有基础层面的语义和物理理解，这让我们能够非常快速地适应任何物理任务。我认为即便是在今天，打造商用级机器人的最佳方式也是如此，因为通过大量通用模型训练，模型能获得对物理世界的通用理解，这非常有用。
+
+<details><summary>Original English</summary>
+
+Yeah, I think both are very, very important. Right. So the kind of recipe that we have is, you know, we have pre training, post training, then we have somewhat sort of active learning. Right. I think if you think about, you know, humans, right, you know, we have like basic level of like semantic and physical understanding that allows us to adapt any physical task very fast. And I think the best way to even build commercial grade robots today is by doing that because by doing a lot of generalist model training, have a general understanding of physical world that's very useful.
+
+</details>
+
+还有一点我刚才演讲里没提到：我们观察到，当模型从你们看到的各种错误中恢复时，其中很大一部分能力实际上来自于对从其他任务中收集到的不同错误恢复行为进行插值。因为模型见过成千上万个任务，我们拥有从各种错误中恢复的数据，它就能在从未见过的新任务上按需执行这种恢复动作。但如果从一开始就只针对单一任务做专用化训练，模型就会缺失大量物理知识，反而不如通用模型那样鲁棒。这就是我们一直观察到的现象。所以我才在演讲开头强调，要有一个通用的预训练主干，然后在此之上做后训练和主动学习，从而实现真正的商用级可用性——不只是在单个任务上，而是用同一套配方在许多任务上不断复制。
+
+<details><summary>Original English</summary>
+
+And what we have seen, so this is something I didn't talk about in the talk, is that when the model was recovering from all kind of errors that you saw, a lot of that also just came from interpolating different error recovery behavior that is gathered from doing other tasks, right? Just because you know the model has seen thousands of tasks, we have some data to recover from all kinds of mistakes. It's able to just execute that kind of like on demand on a new task it hasn't seen before. But if you're only specializing the model from the get go on one task, then it's actually missing out on a lot of the physical knowledge that allows the model to be more robust than if you only train on one task. And that's what we have seen consistently. That's why you know in the beginning of the talk I also emphasize on having that general pre training backbone and then doing post training and active learning on top of that to get to actual commercial grade usability, not on just one task, but also the same recipe that can be repeated across many, many tasks.
+
+</details>
+
+太棒了，谢谢 Jason，非常感谢。今天的这场分享就到这里。如果大家还有更多问题，也可以在会后找 Jason 交流。上午的环节到此结束。下午会有 Unity、Skydio、Sukes、Google DeepMind，还有 Sigil AI。我们下午见，谢谢大家。
+
+<details><summary>Original English</summary>
+
+Awesome. Thank you, Jason. Really appreciate. That's the wrap for today's session. If you have more questions, feel free to catch Jason after the session as well. But yeah, this wrap our morning session. This afternoon we have Unity, Skydio, Sukes, Google DeepMind. So we'll catch you and Sigil AI as well. So we'll see you in the afternoon. Thank you, everyone.
 
 </details>
