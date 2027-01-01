@@ -8,298 +8,497 @@ speaker: TVO Today
 tags:
   - mental-health
   - addiction-recovery
-  - social-stigma
-  - grief-coping
-  - healing-process
-title: 延续马修·派里的遗产：建立支持性康复社区与直面心理健康污名化
-summary: 在《老友记》主演马修·派里逝世两周年之际，其妹妹兼马修·派里之家执行董事凯特琳·莫里森接受专访，深情回忆哥哥生前幽默而极度保护家人的点滴，并阐释其生前所言“希望死后首先因帮助他人而被铭记”的精神内核。访谈深入探讨了成瘾与心理健康背后的社会污名、媒体在心理健康议题上的角色转变，并分享了在渥太华成立支持性康复社区以及个人通过体力劳动与大自然接触进行身心调节的治愈之道。
+  - celebrity-legacy
+  - charity-fundraising
+title: Matthew Perry 妹妹谈其遗产：希望因助人被铭记及心理健康筹款
+summary: Matthew Perry 妹妹 Kaitlin Morrison 接受采访，阐述其兄希望因“帮助他人”而非《老友记》角色被铭记的遗愿。她介绍了为支持成瘾与心理健康挑战者建立的 Matthew Perry House，并提及在多伦多举办的筹款活动及媒体对心理健康讨论的积极变化。
 insight: ''
 draft: true
 series: ''
-category: psychology
-area: society-thinking
+category: health-wellness
+area: life-family
 project: []
 people:
   - Matthew Perry
+  - Kaitlin Morrison
 companies_orgs:
   - Matthew Perry House
   - Make Music Matter
 products_models: []
-media_books: []
+media_books:
+  - 老友记
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: null
+    role: host
+    evidence: null
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Kaitlin Morrison
+    role: guest
+    evidence: He was the funniest older brother probably that anybody ever had.
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-### 开场与背景介绍：马修·派里的真正心愿
+> Speakers (inferred automatically, may be wrong)
+> - Speaker 1 → Host
+> - Speaker 2 → Kaitlin Morrison (Guest): "He was the funniest older brother probably that anybody ever had."
 
-**主持人**: 媒体在提及马修·派里时，往往首先称他为《**老友记**》（Friends）的明星。但这位出生于加拿大的演员兼喜剧人，内心却怀揣着一个全然不同的追求。他曾经说过：“当我离开人世时，我希望人们首先提及的，是我曾帮助过他人。”自从两年前派里离世以来，他的家人与挚友们便始终致力于践行这一遗愿。他们在渥太华建立了“**马修·派里之家**”（Matthew Perry House），这是一个专门为深陷成瘾与心理健康困境的人群设立的支持性康复社区。今晚，他们与“**让音乐发声**”（Make Music Matter）公益组织携手合作，在多伦多举办了一场星光熠熠的慈善筹款晚会。为了更深入地了解派里的生平与精神遗产，今天我们有幸邀请到了**马修·派里之家**的执行董事、也是这位演员的妹妹——**凯特琳·莫里森**（Caitlin Morrison）。非常欢迎你的到来，今天近况如何？
+**[Host]**: 媒体通常会提到《老友记》明星 Matthew Perry，[S01][S01] 但这位出生在加拿大的演员兼喜剧演员有着不同的目标。他说：“等我去世时，我希望首先被提到的事是我帮助了别人。”自 Perry 两年前去世以来，他的家人和朋友一直在努力实现这一愿望。他们在渥太华建立了 Matthew Perry House，这是一个为面临成瘾和心理健康挑战的人们提供支持的康复社区。今晚，他们将与 Make Music Matter 合作，在多伦多举办一场群星云集的筹款活动。为了更多地了解 Perry 的生平与遗产，我采访了 Matthew Perry House 的执行董事、也是这位演员的妹妹 Kaitlin Morrison。Kaitlin，很高兴你能来到这里。你最近怎么样？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: The media usually refers to Friends star Matthew Perry, but the Canadian-born actor and comedian had a different goal. He said, "When I die, I want helping others to be the first thing that's mentioned." Since Perry died two years ago, his family and friends have been working to honor that. They established Matthew Perry House, a supportive recovery community in Ottawa for people with addiction and mental health challenges. Tonight, in partnership with Make Music Matter, it will be hosting a star-studded fundraiser in Toronto to learn more about Perry's life and legacy. I sat down with Caitlin Morrison, the executive director of Matthew Perry House and the actor's sister. Caitlin, great to have you here, how are you doing?
-
-</details>
-
-**凯特琳·莫里森**: 很高兴能来到这里。我挺好的，虽然此刻心情感慨万千、百感交集，但整体感觉非常棒。
-
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: It's great to be here. I am good. I am overwhelmed. I'm great.
+**[Host]**: The media usually refers to Friends star Matthew Perry, [S01][S01] but the Canadian-born actor and comedian had a different goal. He said, "When I die, I want helping others to be the first thing that's mentioned." Since Perry died two years ago, his family and friends have been working to honor that. They established Matthew Perry House, a supportive recovery community in Ottawa for people with addiction and mental health challenges. Tonight, in partnership with Make Music Matter, it will be hosting a star-studded fundraiser in Toronto. To learn more about Perry's life and legacy, I sat down with Kaitlin Morrison, the executive director of Matthew Perry House and the actor's sister. Kaitlin, great to have you here. How are you doing?
 
 </details>
 
----
+**[Kaitlin Morrison]**: 很高兴来到这里。我很好。
 
-### 妹妹眼中的哥哥：无厘头幽默与极度护妹
+<details><summary>Original English</summary>
 
-**主持人**: 让我们透过你的视角来重新认识**马修·派里**。这里有一张你和哥哥马修·派里当年的合影。能不能跟我们聊聊，他在你生活中到底是怎样一个人？作为一个哥哥，他又有着怎样的性格？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Let's get to know Matthew Perry through your eyes. Here's a picture with you and your older brother, Matthew Perry. Give us a sense: what was he like, what kind of a brother was he?
+**[Kaitlin Morrison]**: It's great to be here. I am good.
 
 </details>
 
-**凯特琳·莫里森**: 他真的是一个非常棒、非常不可思议的人。他大概是任何人所能拥有的最搞笑、最有幽默感的大哥了。和他在一起的生活充满了各种精彩纷呈的肢体喜剧（slapstick gags）。你知道的，在那种耳濡目染下，我学会了如何逗人开心，甚至偷偷学来了他的幽默感——我想我确实学到了不少。
+**[Host]**: 太好了。
 
-但另一方面，他同时也是一个极度过度保护（overprotective）妹妹的人。即便到了我二十多岁已经完全成年的时候，他依然会像对待小孩子一样碎碎念：“哎呀，我不知道这样好不好……我真不觉得晚上八点出门是个好主意。你确定和你一起出门的那些人靠得住吗？你确定电视上那种节目你能看吗？那内容是不是有点太血腥暴力了？”当时我们在看什么来着，好像是电影《拯救大兵瑞恩》（Saving Private Ryan）之类的作品吧。那时候我分明已经是个成年人了，但对他而言，我永远是那个需要被呵护的小不点妹妹；而他在我的心目中，也永远是一个顶天立地、超越常人体量的大人物。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: He was, I mean, an amazing, amazing brother. He was the funniest older brother probably that anybody ever had. So it was a lot of really cool slapstick gags, and you know, kind of learning to be funny and steal his sense of humor, which I think I did. And but also the other thing is he was very, very overprotective. So well into my twenties, he was still saying things like, "Oh, I don't know, I don't know if that's a really good idea for you to go out past eight o'clock at night. Are you sure that you're comfortable with the people you're going out with? Are you sure you're allowed to watch that on TV? It's a little violent." What were we watching? It was some... I can't even remember, Saving Private Ryan or something like that, maybe. But you know, I was a grown-up. I am a grown-up now, but I was always a little tiny kid to him, and he was always kind of a bigger version of a human to me, too.
+**[Host]**: Great.
 
 </details>
 
----
+**[Kaitlin Morrison]**: 我有点受宠若惊。我很好。
 
-### 渥太华根基与冰球队情缘
+<details><summary>Original English</summary>
 
-**主持人**: 我听说你们之间还有点冰球方面的渊源对吧？他当年是在渥太华长大的，支持的是渥太华参议员队（Ottawa Senators），而你却是多伦多枫叶队（Toronto Maple Leafs）的铁杆球迷，这冰球立场可完全是对立的阵营啊。这到底是怎么一回事？我们现在人在多伦多，你支持枫叶队在这里绝对是安全的。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Now I understand turf wars here. He was in Ottawa and an Ottawa Senators fan, and you're a Leafs fan, that is cold rivalry! How did that all come about? Senators versus Leafs, that's right. We're in Toronto right now, so your state is okay.
+**[Kaitlin Morrison]**: I am overwhelmed. I'm great.
 
 </details>
 
-**凯特琳·莫里森**: 哈哈，好的，那我就放心了！事情是这样的：马修是在渥太华长大的，而我只在渥太华生活到大约四岁左右。那个时候我还太小，根本不知道冰球是什么东西。后来我回到了多伦多，等我稍大一点开始真正迷上冰球时，自然而然就成了多伦多枫叶队的球迷。然后你也知道看枫叶队比赛的滋味——每一个枫叶球迷都感同身受：每年满怀希望，每年失望而归；到了下一年又重新燃起希望，然后紧接着再次心碎失望。但我感觉我们谁都无法割舍这份热爱，因为大家心里总会想着：“万一他们明年真赢了呢？要是我们现在放弃了怎么办？”
+**[Host]**: 让我们通过你的眼睛来认识 Matthew Perry。这里有一张你和你哥哥 Matthew Perry 的照片。给我们讲讲吧。他是个什么样的人？他是个什么样的哥哥？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Caitlin Morrison**: Good! But yes, so he grew up in Ottawa. I lived in Ottawa until I was about four, and at that point, I did not know what hockey was. But once I came back to Toronto, when I got very invested in hockey a little bit later, I mean, the Leafs! And then, you know, everybody knows: you get disappointed every year, you get hopeful the next year, then you get disappointed again. And I feel like none of us can let go of our fandom because what if they win next year and we let go?
-
-</details>
-
-**主持人**: 这确实是千千万万多伦多枫叶队球迷共同的心声与执念。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: That is the hope of many Leafs fans.
+**[Host]**: Let's get to know Matthew Perry through your eyes. Here's a picture with you and your older brother, Matthew Perry. Give us a sense. What was he like? What kind of a brother was he?
 
 </details>
 
----
+**[Kaitlin Morrison]**: 他太棒了，太棒了。他大概是所有人中最好笑的哥哥。所以有很多很酷的闹剧笑话，我也在学着变得有趣，偷学他的幽默感，我觉得我学到了。不过另一件事是，他非常、非常过度保护我。所以一直到我二十多岁，他还在说这样的话：“哦，我不知道。我不知道你晚上八点以后出门是不是个好主意。你确定和你一起出门的人让你觉得自在吗？你确定你可以看电视上的那个节目吗？有点暴力。”
 
-### 为什么选择渥太华：回归故土与安全港湾
+<details><summary>Original English</summary>
 
-**主持人**: 如今，“马修·派里之家”坐落在渥太华，这是你们建立的第一所康复机构。能为我们讲讲马修与这座城市的深厚渊源吗？为什么首个社区必须非选渥太华不可？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Now, Matthew Perry House is in Ottawa. The first one is there. Tell me about his connection to the city and why that needed to be the first one?
+**[Kaitlin Morrison]**: He was, I mean, amazing, amazing. He was the funniest older brother probably that anybody ever had. So it was a lot of really cool slapstick gags and, you know, kind of learning to be funny and steal his sense of humor, which I think I did. But also, the other thing is he was very, very overprotective. So well into my twenties, he was still saying things like, "Oh, I don't know. I don't know if it's really a good idea for you to go out past 8 o'clock at night. Are you sure that you're comfortable with the people you're going out with? Are you sure you're allowed to watch that on TV? It's a little violent."
 
 </details>
 
-**凯特琳·莫里森**: 怎么说呢，他骨子里自始至终都是一个**渥太华**的孩子。他深爱着那座城市。那里是他的大本营，是他真正的故乡。他在那里上的学，并在那里结识了一生挚友。在生命的某些阶段，他甚至还在当地看房考察房产，因为他打心底里想重回那里生活，觉得那里才是真正能让他感到心安、像家一样的地方。所以那里可以说是属于他的精神归宿。我自己也非常喜欢渥太华，那是个非常美丽的城市。但我认为他对那片土地的情感连接，要比寻常人深刻得多、也更深植于骨髓。
+**[Host]**: 我们当时在看什么？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Caitlin Morrison**: Well, I mean, he always was an Ottawa kid. He loved it. It was his home base. It was his hometown. That was where he went to school, where he met best friends for life. He was even looking at real estate because he felt like he wanted to go back there because it would feel more like home. So it was just kind of his spot. And I love it there, too—beautiful place. But I think his connection was, you know, deeper rooted.
-
-</details>
-
----
-
-### 助人为乐的心灵救赎：剥离名利的本质价值
-
-**主持人**: 鉴于这份深厚的情感联结，渥太华确实是最顺理成章的选择。当马修去世时，人们反复引用他说过的那句话：“当我死后，我希望人们首先记住的是我帮助过他人。”这句话自他离世后便被广泛讨论与传颂。我认为这句话有着极其深远的意义。但我很想深入探寻一下，为什么对他而言，被世人以‘助人者’的身份记住，其重要性要远远胜过因在《老友记》中饰演**钱德勒·宾**（Chandler Bing）而名扬天下？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: And so that seemed like the spot in terms of connections. When he passed, he had this quote, he said, "When I die, I want helping others to be the first thing that's mentioned." It's a quote that's been sort of talked about ever since he passed, and I think it's an important one. But I want to understand: why was it important that Matthew... that people will remember him for that and not for being Chandler or being on Friends?
+**[Host]**: What were we watching?
 
 </details>
 
-**凯特琳·莫里森**: 你用这种方式提出这个问题，真的深深触动了我，让我从一个全新的视角重新审视这件事。我想这是因为，当他投身于帮助别人时——顺便提一句，他生前经常默默做这些事——那才是真正让他觉得自己作为一个人有价值、有存在意义的时刻，那让他感到自己是一个充实而有分量的人。
+**[Kaitlin Morrison]**: 我都记不清是什么了，可能是《拯救大兵瑞恩》之类的，但我已经是成年人了。
 
-这种助人的过程，能够帮他驱散并抚平那些他常年小心翼翼隐藏在心底的阴暗痛苦。而当他仅仅是在逗所有人发笑、在荧幕前抖包袱、站在镁光灯的最中央扮演钱德勒时，所有那些深入骨髓的痛苦，往往只是被强行压制在幽默喜剧的表象之下罢了。
+<details><summary>Original English</summary>
 
-老实说，大多数时候连我也看不穿那层掩饰，世上绝大多数人平时也都看不到他内心的煎熬。但我逐渐意识到，对他而言，**幽默喜剧只是一种应对机制**（coping mechanism），而**真正的治愈机制**（healing mechanism），则是他发现自己有能力去帮扶处于深渊中的其他人。能向他人伸出援手、切实改变另一个生命，那种感觉是真正美好且具有救赎力量的。
-
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: Well, that just moved me in a whole new way, the fact that you asked the question that way. And I think it's because when he was helping people—and he did that a lot, by the way—when he was helping people, that was what made him feel good as a human being. That made him feel like something. It took away a lot of those things that he was hiding away a lot of the time, those painful things. And when he was just making people laugh, and when he was doing the funny bit, when he was all out there and, you know, being Chandler, I think all that pain was being pushed down under the comedy. Because I mean, I didn't see it most of the time. Most people didn't see it most of the time. But I think for him, you know, comedy was a coping mechanism, but a healing mechanism was realizing that he could find a way to help other people. It feels really good to help other people.
+**[Kaitlin Morrison]**: It was some, I can't even remember, Saving Private Ryan or something like that, maybe, but it was, you know, I'm a grown-up.
 
 </details>
 
----
+**[Host]**: 没错。
 
-### 打破心理健康的社会污名与“无法挽救”的误区
+<details><summary>Original English</summary>
 
-**主持人**: 你年轻的时候经常去片场探班，亲眼目睹了所有的欢声笑语和经典桥段。但正如你刚才提到的，你可能并没有看到那些无论是马修本人、剧组其他演员还是任何普通人在私下生活中所不得不面对的阴暗面与心理挣扎。你认为在当今的娱乐行业中，围绕心理健康问题是否依然存在某种**污名化**（stigma）？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Now you, when you were younger, you got to be on set and see all of the jokes and all the laughter. And like you mentioned, you probably didn't see the stuff that, whether it was Matthew or other cast members or anyone, just kind of the dark side or things that they were dealing with on a personal level. Do you think there is a bit of a stigma around mental health still in the entertainment industry?
+**[Host]**: Right.
 
 </details>
 
-**凯特琳·莫里森**: 我认为不仅是娱乐行业，心理健康的污名化在任何地方都普遍存在。而且更可怕的是，这种污名往往已经**内化**（internalized）到了我们每个人的潜意识里。在现实生活中，我们很容易自然而然地对旁人抱怨一句：“哎呀，我的腰疼得简直快要要了我的命！”但如果我们换成坦白承认：“我今天心情极度低落、状态跌入谷底，我感觉非常不好”，想要说出这样一句话，难度却要大得多得多。
+**[Kaitlin Morrison]**: 我现在已经是成年人了。但在他眼里我永远是个小不点儿，而对我来说，他也永远是一个放大版的人。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Caitlin Morrison**: I think there's a stigma around mental health everywhere, and I think it's internalized too. It's very easy for us to say something like, "My back, it's just driving me nuts." But it's a little bit harder to say, "I'm feeling really low today. I just don't feel good."
-
-</details>
-
-**主持人**: 那我们究竟该如何去扭转和改变这一现状呢？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: How do you change that?
+**[Kaitlin Morrison]**: I am a grown-up now. But I was always a little tiny kid to him, and he was always kind of a bigger version of a human to me, too.
 
 </details>
 
-**凯特琳·莫里森**: 我觉得改变的第一步，就是让全社会意识到，坦诚谈论自己的心理脆弱是完全可以接受、且完全正当的事。我认为这一方面在近年来其实已经有了很大的积极转变。越来越多的人在谈论心理话题时感觉更自在了，也有更多人愿意鼓起勇气主动向外界寻求帮助。这是一个良好的开端。
+**[Host]**: 我了解到，这里是对还是错，他是 Ottawa Saints 队的球迷，而你是 Leafs 队的球迷？
 
-但问题的另一面在于，当某些人陷入极端困境、处于心理疾病最黑暗绝望的深渊时，外界往往会觉得这种情况太过棘手、根本无从下手去解决。当你看到一个人痛苦到几乎与周围现实世界脱节、表现出极度的愤怒、暴躁或挫败感时，周围的人往往会感到手足无措：“我根本不知道自己该怎么办，我不忍心看到他们这样，但我完全不知道如何伸出援手。”
+<details><summary>Original English</summary>
 
-这种无力感反过来会让我们产生一种自我防卫心理：“如果我无能为力，那要么是我自己有问题，要么就是对方已经病入膏肓、成了‘无法挽回’（unfixable）的绝症。”于是，污名化便由此滋生——因为把这归咎为无法解决的顽疾，对旁观者而言反而是一种更容易摆脱心理负担的视角，仿佛它只是一个我们巴不得能一键消除、却又无计可施的麻烦。
-
-但我坚信，这绝不仅仅是个别边缘群体的问题，而是关乎我们每一个人的共同议题。事实上，我们每一个人离陷入自己人生的最坏绝境，往往都只有半步之遥。正如马修最终在帮助他人中找到了内心的至纯喜悦一样，我认为只要我们转变心态——不再仅仅一味追求自身的舒适和逃避，而是学会环顾四周，坚定地告诉身边人：“不，也许我能帮上忙，我至少愿意去尝试一下”——我们的社会就一定会变得更加充满温情、喜悦与美好。
-
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: I think one of the ways we change it is we make people realize that that's an okay thing to talk about. And I feel like that's something that's been changing a lot already. People feel a lot more comfortable talking about that stuff; they feel a little bit more comfortable reaching out for help. So that's one thing.
-
-But another piece is, when people are really struggling, when they're in the sort of the darkest side of mental health issues, it seems so difficult to solve. It seems like something you can't do anything about. I mean, when you see somebody who is at the point where they almost seem to have lost touch with the world around them, they seem nothing but angry, they seem really frustrated, there's a sense of "I don't know what I'm supposed to do about it. I don't like to see it, but I don't know what I'm supposed to do about it." And I think that kind of makes us think, "Well, if I can't help, then there's either something wrong with me, or maybe I can decide that that's a person who can't be helped, that's an unfixable situation." And so it becomes stigmatized because it's an easier way to look at it—that it's just a problem that we wish could be erased, but we don't really know what to do.
-
-And I think it's actually more of an everyone thing. We're all half a step away from being in the worst-case scenario of our own. And I think the way that Matthew found his true joy in helping other people, I think that we can find a much more joyful and wonderful society if we decide that instead of trying to make ourselves more comfortable, we start looking around and saying, "No, maybe I can help. I'm going to at least try."
+**[Host]**: Now, I understand, true or false here, he's an Ottawa Saints fan. You're a Leafs fan?
 
 </details>
 
----
+**[Kaitlin Morrison]**: 没错。
 
-### 媒体在公共心理对话中的角色与不确定性
+<details><summary>Original English</summary>
 
-**主持人**: 的确，即便只是像你我今天这样坐下来开诚布公地进行对话，也是至关重要的突破。刚刚在镜头之外你还坦言，其实你并不习惯面对摄像机，镜头会让你感到有些紧张甚至害怕。但你依然选择坐在这里，因为公开谈论这些议题太重要了。我很想听听你的看法：在你看来，媒体在推动围绕心理健康的社会公共讨论方面，究竟起到了积极还是消极的作用？过去这几年里，媒体所扮演的角色及其作为究竟如何？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Well, one of the things someone says, even having these conversations that you and we talk about being comfortable with... what we received just off-camera is that you're not very comfortable being in front of cameras. You said, "I'm terrified." But you know it's important to talk about these conversations. I am curious, in your opinion, has media had a positive or negative role in the conversation around mental health? And what are your thoughts in terms of their role and what they've been able to do over the last couple of years?
+**[Kaitlin Morrison]**: That is correct.
 
 </details>
 
-**凯特琳·莫里森**: 我认为这几年发生了很多积极的变化，总体趋势是非常正向的。大家能在公共平台上听到越来越多的相关探讨，媒体也愈发主动、频繁地去报道和讨论这一议题。而且我认为，这种对心理支持的需求，媒体行业从业者自身同样感同身受。
+**[Host]**: 这到底是怎么回事？
 
-因为大家其实都在面对一样的问题：外界充满了巨大的不确定性，大家都在怀疑“这种状态稳定吗？能一直持续下去吗？我们是否需要彻底重塑自我？我们坚守做真实的自己究竟还行不行得通？”当今世界瞬息万变，有时确实令人感到恐惧。因此，媒体能够选择直面问题并展开深入探讨，而不是像过去那样粉饰太平、视而不见，这本身就是一个极其鼓舞人心的巨大进步。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: I think there's been a lot going on that's been really positive. I think that you're hearing about it more. I think media is talking about it more. And I think that it's sort of being felt in the media world, too, right? That there's more need for support even in the people who are living it. I don't know about you, but I think just like for everyone else, there's more uncertainty. There's more: "Is this a stable thing? Is this going to keep going? Do we need to totally reinvent who we are? Are we okay to be who we are?" It's a really rapidly changing, very scary world. So the fact that media is choosing to talk about it instead of pulling a blanket over it and ignoring it is a really good sign.
+**[Host]**: How did that all come to be?
 
 </details>
 
----
+**[Kaitlin Morrison]**: 抱歉，是 Senators 队。
 
-### 晚会亮点：让释放、欢笑与治愈并存
+<details><summary>Original English</summary>
 
-**主持人**: 接下来想聊聊今晚的重头戏。“马修·派里之家”携手“让音乐发声”（Make Music Matter）组织，在科纳音乐厅（Koerner Hall）举办了一场盛大的慈善筹款晚会。能跟我们具体讲讲这场活动的意义吗？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I think I want to talk about tonight. Matthew Perry House is hosting a big fundraiser at Koerner Hall in partnership with Make Music Matter. Talk about that.
+**[Kaitlin Morrison]**: I'm sorry, Senators.
 
 </details>
 
-**凯特琳·莫里森**: 这场活动真的非常有趣！你知道的，我们平日里所做的许多救助与运营工作虽然无比充实、意义深远，但坦白讲往往并不轻松有趣，甚至有时会让人感到撕心裂肺般沉重。而今晚的活动则是专门为大家带来欢笑与释放的。与我们携手的“让音乐发声”组织也是如此，他们日常面对的同样是极其沉重的创伤议题。但今晚我们想向所有人证明：面对苦难，我们依然拥有拥抱快乐的权利！
+**[Host]**: 对。
 
-我们可以像释放原始呐喊（primal scream）一样，痛痛快快地甩掉平日肩头所背负的所有沉重包袱。我们可以把所有人聚在同一个屋檐下，让彼此深刻感受到相聚所产生的磅礴力量。在这里，大家可以毫无顾忌地袒露自己的脆弱与痛楚，但与此同时，更可以在谈论这些沉重过往时，脸上依然能够绽放出会心的微笑。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: This is fun! You know, a lot of the things we do are very fulfilling and wonderful, but not fun. They can be a bit heart-wrenching. And this is kind of meant to be... and the other organization, Make Music Matter, that's working on it with us, it's kind of the same thing. They deal with a lot of heavy things. And this is like: you know what, we can still be joyful. We can create like a primal scream and let go of all those things that we carry all the time. And we can bring people together to all feel together how powerful it is when you do get in a room and let go and feel okay about talking about your stuff, but also smiling even though you're talking about your stuff.
+**[Host]**: That's right.
 
 </details>
 
----
+**[Kaitlin Morrison]**: 因为他们对我非常友好。
 
-### 个人心理调节：从热瑜伽到“伐木工疗法”
+<details><summary>Original English</summary>
 
-**主持人**: 我还想请教一个私人问题。这段时间以来，你投入了巨大的精力奔走呼告，频繁参与这些可能让人感到局促不适但又极其关键的对话。作为一名倡导者，你平时是通过什么方式来维护和调节自己的心理健康的？
-
-<details>
-<summary>Original English</summary>
-
-**Host**: I want to ask, because you've been spending a lot of time talking about these uncomfortable, important conversations: what's one thing that you do to maintain your mental health?
+**[Kaitlin Morrison]**: Because they're very nice to me.
 
 </details>
 
-**凯特琳·莫里森**: 首先，我会花大量的时间静静地陪伴家人。这种纯粹的家庭时光能让我感到无比幸福，让我迅速回归到生活中真正重要的事物上。
+**[Host]**: 我们现在就在多伦多，所以你现在很安全。
 
-不过除此以外，我最近还自创了一种全新的奇特疗法。我以前非常反感瑜伽，尤其是那种大汗淋漓的热瑜伽，我过去是一点都受不了。后来我搬到了安大略省南部一个非常偏远的乡村居住，在那里根本找不到任何瑜伽馆，我不得不寻找新的解压途径。结果你猜怎么着？我赫然发现自己特别享受当一个“**伐木工**”（lumberjack）！
+<details><summary>Original English</summary>
 
-砍树，没错！在我居住的地方，长着一些不利于南安大略省生态环境的入侵树种。它们原本不属于这里，但生命力极度顽固、蔓延速度极快。于是，只要我哪天心情不好或者感到沮丧，我就会径直走到后院，挑出其中一棵讨厌的树，毫不留情地把它砍倒，然后彻底把它深埋的树根挖出来！我跟你说，干这活的暴汗锻炼效果可比练瑜伽强太多了！最后再把砍下的树木拖走。这一整套流程下来，真的有一种难以言喻的身心净化感，而且能置身于大自然之中本身也是一件极其美妙的事情。
-
-<details>
-<summary>Original English</summary>
-
-**Caitlin Morrison**: Well, first of all, I spend a lot of time just quietly spending time with my family, and that makes me very happy, brings me back to what's important in life. But I have developed a new kind of therapy. I used to be very anti-yoga, especially like really hot, sweaty yoga. But I recently moved to a very rural location, and yoga is not available, so I had to find something else. And what I found was: I enjoy being a lumberjack!
-
-Cutting trees, yes! In the place where I live, there are some trees that are not good for southern Ontario; they're not supposed to be there. They made their way in, and they're stubborn, and they spread rapidly. So if I am in a bad mood, I go to the backyard and I find one of those trees, and I chop it down, and I dig up its roots. And that, by the way, is a way better workout than yoga by far! And I drag it away, and there's something really cleansing about it. And it's wonderfully being out in nature as well.
+**[Host]**: We're in Toronto right now, so you're safe now.
 
 </details>
 
-**主持人**: 哈哈，把伐木当成日常锻炼解压方式，这可真是太有加拿大特色了，太棒了！
+**[Kaitlin Morrison]**: 好吧，公道，不错。他在渥太华长大。我在渥太华一直住到大概四岁，那时候我还不知道冰球是什么。但我回到多伦多之后，过了一段时间就非常迷冰球了，也就是 Leafs 队。这里每个人都知道，每年都会失望。下一年又燃起希望，然后又失望。我觉得我们谁都放不下这份热爱，因为万一他们明年赢了，而我们却放弃了呢？
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Host**: Yeah, it's a very Canadian thing to have lumberjack workout, that's awesome!
-
-</details>
-
-**主持人**: 好的，凯特琳·莫里森，非常感谢你今天做客我们的节目，带来如此真挚深刻的分享。
-
-<details>
-<summary>Original English</summary>
-
-**Host**: Yeah. Okay, Caitlin Morrison, thank you so much for joining us on the program.
+**[Kaitlin Morrison]**: Okay, fair, good. But yes, no, so I, he grew up in Ottawa. I lived in Ottawa till I was about four, and at that point, I did not know what hockey was. But once I came back to Toronto and I got very invested in hockey a little bit later, I mean, the Leafs. And then, you know, you get, everybody here knows, you get disappointed every year. You get hopeful the next year, and then you get disappointed again. And I feel like none of us can let go of our fandom because what if they win next year and we let go?
 
 </details>
 
-**凯特琳·莫里森**: 这是我的荣幸，非常感谢你！今天的对话真的很棒。
+**[Host]**: 这是许多 Leafs 队球迷的希望。现在，Matthew Perry House 在渥太华。
 
-<details>
-<summary>Original English</summary>
+<details><summary>Original English</summary>
 
-**Caitlin Morrison**: Well, the pleasure is all mine. Thank you. You know, this has been great.
+**[Host]**: That is the hope of many Leafs fans. Now, Matthew Perry House is in Ottawa.
+
+</details>
+
+**[Kaitlin Morrison]**: 第一家。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: The first one.
+
+</details>
+
+**[Host]**: 第一家在那里，好。跟我讲讲他和这座城市的联系，以及为什么第一家必须开在那里。
+
+<details><summary>Original English</summary>
+
+**[Host]**: The first one is not, okay. Tell me about his connection to the city and why that was, why that needed to be the first one.
+
+</details>
+
+**[Kaitlin Morrison]**: 他永远都是个渥太华的孩子。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Well, I mean, he always was an Ottawa kid.
+
+</details>
+
+**[Host]**: 这是什么意思？
+
+<details><summary>Original English</summary>
+
+**[Host]**: What does that mean?
+
+</details>
+
+**[Kaitlin Morrison]**: 他热爱那里。那是他的大本营，是他的家乡。他在那里上学，在那里结识了一辈子最好的朋友。他甚至还在那里看房子，因为他觉得自己想回到那里，因为那里更有家的感觉。那就是属于他的地方。我也很喜欢那里，很美的地方。但我觉得他的联系根植得更深。所以那里似乎就是合适的地方。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: He loved it. It was his home base. It was his hometown. You know, that's where he went to school. It's where he met his best friends for life. It's, I mean, he was even looking at real estate because he felt like he wanted to go back there because it would feel more like home. So that was just kind of his spot. And I love it there, too. Beautiful place. But I think his connection was, you know, deeper rooted. And so that seemed like the spot.
+
+</details>
+
+### 为何希望因助人被铭记
+
+**[Host]**: 说到联系，他去世时留下了这样一句话。他说：“等我去世时，我希望首先被提到的事是我帮助了别人。”自他去世以来，这句话一直被人们提起。我觉得这很重要，但我想明白原因。为什么让人们因为这件事记住 Matthew，而不是因为《老友记》里的 Chandler，对他来说如此重要？
+
+<details><summary>Original English</summary>
+
+**[Host]**: In terms of connections, when he passed, he had this quote. He said, "When I die, I want helping others to be the first thing that's mentioned." That's a quote that's been sort of talked about ever since he has passed. And I think it's an important one, but I want to understand why. Why was it important that Matthew, that people remember him for that and not for Chandler being on Friends?
+
+</details>
+
+**[Kaitlin Morrison]**: 你这么一问，让我用一种全新的方式去思考这件事。我觉得是因为当他帮助别人的时候——顺便说一句，他经常这么做——当他帮助别人的时候，那才让他觉得自己作为一个人类感觉很好，让他觉得自己有点价值。这消除了他大多数时候隐藏起来的很多东西，那些痛苦的东西。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Well, that just made me think of it in a whole new way, the fact that you asked the question that way. And I think it's because when he was helping people, and he did that a lot, by the way, when he was helping people, that was what made him feel good as a human being. That made him feel like something. It took away a lot of those things that he was hiding away a lot of the time, those painful things.
+
+</details>
+
+而当他只是逗人笑、表演搞笑桥段、全力以赴地去演 Chandler 时，我觉得所有的痛苦都被压在了喜剧下面。因为大多数时候我都没看出来。大多数人大多数时候也都没看出来。但我觉得对他来说，喜剧是一种应对机制，而真正的治愈机制是意识到他能找到方法去帮助别人。帮助别人的感觉真的很好。
+
+<details><summary>Original English</summary>
+
+And when he was just making people laugh and when he was doing the funny bit and when he was all out there and, you know, being the Chandler, I think all that, that pain was being pushed down under the comedy. Because, I mean, I didn't see it most of the time. Most people didn't see it most of the time. But I think for him, you know, comedy was a coping mechanism, but a healing mechanism was realizing that he could find a way to help other people. It feels really good to help other people.
+
+</details>
+
+**[Host]**: 你年轻的时候有机会去片场，看到所有的笑话、所有的笑声以及所有那些东西。但我很好奇，就像你提到的，你大概没看到无论是 Matthew 还是其他演员或任何人，在个人层面上正在面对的阴暗面或困难。你认为娱乐行业里围绕心理健康是否仍然存在一些污名？
+
+<details><summary>Original English</summary>
+
+**[Host]**: Now, when you were younger, you got to be on set and see all of the jokes and all the laughter and all of that stuff. But I'm curious, like you mentioned, you probably didn't see the stuff that, whether it was Matthew or other cast members or anyone, just kind of the sort of the dark side or things that they were dealing with on a personal level. Do you think there is a bit of a stigma around mental health still in the entertainment industry?
+
+</details>
+
+**[Kaitlin Morrison]**: 我觉得世界各地都存在围绕心理健康的污名。而且我觉得这种污名也是内化的。我们很容易说出这样的话：“啊，我的背疼得快把我逼疯了。”但要说出“我今天情绪很低落，我就是感觉不好”就难多了。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: I think there's a stigma about mental health everywhere. And I think it's internalized, too. I think we have a lot, it's very easy for us to say something like, "Ah, my back is just driving me nuts." But it's a little bit harder to say, "I'm feeling really low today. I just don't feel good."
+
+</details>
+
+**[Host]**: 怎么改变这一点？
+
+<details><summary>Original English</summary>
+
+**[Host]**: How do you change that?
+
+</details>
+
+**[Kaitlin Morrison]**: 我觉得改变它的方法之一，是让人们意识到这是可以谈论的事情。而且我觉得这方面已经发生了很大的变化。人们在谈论这些事情时自在多了，在寻求帮助时也自在了一些。这是其中一点。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: I think one of the ways we change it is we make people realize that that's an okay thing to talk about. And I feel like that's something that's been changing a lot already. People feel a lot more comfortable talking about that stuff. They feel a little bit more comfortable reaching out for help. So that's one thing.
+
+</details>
+
+但另一方面是，当人们真的在苦苦挣扎时，当他们处于心理健康问题最黑暗的一面时，这看起来太难解决了。它看起来像是你无能为力的事情。当你看到某个人已经到了几乎与周围世界失去联系的地步，他们看起来只有愤怒，看起来非常沮丧。就会有一种感觉：“我不知道该拿这怎么办。”我不想看到这样，但我不知道该怎么办。
+
+<details><summary>Original English</summary>
+
+But another piece is when people are really struggling, when they're in the, you know, when the sort of the darkest side of mental health issues, it seems so difficult to solve. It seems so, it seems like something you can't do anything about. I mean, when you see somebody who's at the point where they almost seem to have lost touch with the world around them, they seem nothing but angry. They seem really frustrated. There's a sense of, "I don't know what I'm supposed to do about that." I don't like to see it, but I don't know what I'm supposed to do about it.
+
+</details>
+
+而且我觉得这会让我们想：“好吧，如果我帮不上忙，那要么是我有问题，要么我就可以认定那是一个没法被帮助的人。”这是一个无法修复的局面。于是它就被污名化了，因为用这种方式去看待它更容易——它只是个我们希望能抹去的问题，但我们并不知道真正该怎么做。
+
+<details><summary>Original English</summary>
+
+And I think that kind of makes us think, "Well, if I can't, if I can't help, then there's either something wrong with me or maybe I can decide that that's not a person who can be helped." That's an unfixable situation. And so it becomes stigmatized because it's an easier way to look at it, that it's just a problem that we wish could be erased, but we don't really know what to do.
+
+</details>
+
+而我觉得这实际上更是每个人自己的事。我们每个人都离自己最糟糕的处境只有半步之遥。我觉得 Matthew 在帮助他人中找到了真正的快乐，同样地，如果我们不再只是试图让自己更舒服，而是开始环顾四周说：“也许我能帮上忙，至少我会试一试”，我们就能拥有一个更快乐、更美好的社会。
+
+<details><summary>Original English</summary>
+
+And I think it's actually more of an everyone thing. You know, it's in, we're all half a step away from being in a worst-case scenario of our own. And I think the way that Matthew found his true joy in helping other people, I think that we can find a much more joyful and wonderful society if we decide that instead of trying to make ourselves more comfortable, we start looking around and saying, "You know, maybe I can help. I'm gonna at least try."
+
+</details>
+
+**[Host]**: 有些人会说，哪怕是进行这样的对话——我们刚才也谈到“自在”。我们刚刚在镜头外还在说，你自己其实不太习惯面对镜头。
+
+<details><summary>Original English</summary>
+
+**[Host]**: Well, one of the things some would say is even having these conversations, that you, and we talk about being comfortable. We were saying just off-camera that you're not very comfortable being in front of cameras yourself.
+
+</details>
+
+**[Kaitlin Morrison]**: 不，我吓坏了。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: No, I'm terrified.
+
+</details>
+
+**[Host]**: 你不喜欢面对镜头。
+
+<details><summary>Original English</summary>
+
+**[Host]**: You don't like it.
+
+</details>
+
+**[Kaitlin Morrison]**: 吓坏了。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Terrified.
+
+</details>
+
+**[Host]**: 但进行这些对话很重要。我很好奇，在你看来，媒体围绕心理健康的讨论是积极的还是消极的？就他们的角色以及过去几年他们所做的事情而言，你怎么看？
+
+<details><summary>Original English</summary>
+
+**[Host]**: But it's important to talk about these conversations. I am curious, in your opinion, has the media had a positive-negative sort of conversation around mental health? What do you, in terms of their role and what they've been able to do over the last couple of years?
+
+</details>
+
+**[Kaitlin Morrison]**: 我觉得有很多非常积极的变化。我觉得人们听到这方面的消息更多了，媒体谈论得也更多了。而且我觉得媒体圈里的人自己也能感受到，即使是在身处其中的人之间，对支持的需求也更大了。我不知道你怎么看，但我觉得就像其他所有人一样，现在有更多的不确定性。会有更多的疑问：这是一件稳定的事情吗？这能一直持续下去吗？我们需要彻底重塑自己吗？在这个变化如此之快、非常可怕的世界里，做我们自己可以吗？但媒体选择去谈论它，而不是盖上毯子视而不见，我觉得这是一个非常好的迹象。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: I think there's been a lot going on that's been really positive. I think that you're hearing about it more. I think media is talking about it more. And I think that it's sort of being felt in the media world, too, right? That there's more need for support, even in the people who are living it. I don't know about you, but I think there's, just like for everyone else, there's more uncertainty. There's more, you know, is this a stable thing? Is this gonna keep going? Do we need to totally reinvent what we are? Are we okay to be who we are in this really rapidly changing and very scary world? So it's, you know, but the fact that media is choosing to talk about it instead of pull a blanket over it and ignore it is a really good sign, I think.
+
+</details>
+
+### 今夜的筹款活动
+
+**[Host]**: 我想聊聊今晚。Matthew Perry House 将在 Corner Hall 与 Make Music Better 合作举办一场大型筹款活动。跟我们说说吧。
+
+<details><summary>Original English</summary>
+
+**[Host]**: I want to talk about tonight. Matthew Perry House is hosting a big fundraiser at Corner Hall in partnership with Make Music Better. Tell us about that.
+
+</details>
+
+**[Kaitlin Morrison]**: 这会很有趣。我们做的很多事情都很有成就感、很美好，但不一定有趣。它们有时可能会让人有点心碎。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: This is fun. This is, you know, a lot of the things we do are very, are fulfilling and wonderful, but not fun. They're sort of, they can be a bit heart-wrenching.
+
+</details>
+
+**[Host]**: 没错。
+
+<details><summary>Original English</summary>
+
+**[Host]**: Right.
+
+</details>
+
+**[Kaitlin Morrison]**: 而这场活动就是打算做成一件有趣的事。另一个和我们一起合作的组织 Make Music Matter 也是如此。他们平时也要面对很多沉重的事情。而这就像在说，我们依然可以快乐。我们可以发出像原始呐喊一样的声音，放下我们一直背负的所有东西。我们可以把大家聚在一起，一起感受当你走进一个房间、放下一切、觉得谈论自己的事没关系、而且即使在谈论自己的事时也能微笑，那是多么有力量。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: And this is kind of meant to be a thing. And the other organization, Make Music Matter, that's working on it with us, it's kind of the same thing. They deal with a lot of heavy things. And this is like the, you know what, we can still, we can still be joyful. We can, we can, you know, create like a primal scream and let go of all those things that we carry all the time. And we can bring people together to all feel together how powerful it is when you do get in a room and let go and feel okay about talking about your stuff, but also smiling even though you're talking about your stuff.
+
+</details>
+
+**[Host]**: 我想问一下，因为过去几年你花了很多时间谈论这些让人不舒服但又很重要的对话，你维护自己心理健康的一件事是什么？
+
+<details><summary>Original English</summary>
+
+**[Host]**: I want to ask, because you've been, you know, the last couple of years, spending a lot of time talking about these uncomfortable, these conversations, these important conversations, what's one thing that you do to maintain your mental health?
+
+</details>
+
+**[Kaitlin Morrison]**: 首先，我花很多时间只是安静地和家人待在一起。这让我非常开心，让我回到生命中真正重要的事情上。不过我发展出了一种新的疗法，一种新型疗法。我以前非常迷瑜伽。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Well, first of all, I spend a lot of time just quietly spending time with my family. And that makes me, you know, makes me very happy. It brings me back to what's important in life. But I have, I have developed a new therapy, a new kind of therapy. I used to be very into yoga.
+
+</details>
+
+**[Host]**: 好的。
+
+<details><summary>Original English</summary>
+
+**[Host]**: Okay.
+
+</details>
+
+**[Kaitlin Morrison]**: 尤其是那种特别热、会出很多汗的瑜伽。我非常喜欢。但我住的地方——我最近搬到了一个非常偏远的乡村，那里没有瑜伽课。所以我不得不找点别的。结果我发现，我喜欢当伐木工。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Especially like really hot, sweaty, sweaty yoga. I enjoyed it very much. But the place where I'm living, I recently moved to a very rural location, and the yoga is not available. So I had to find something else. And what I found was, I enjoy being a lumberjack.
+
+</details>
+
+**[Host]**: 是去砍柴吗？
+
+<details><summary>Original English</summary>
+
+**[Host]**: Are we cutting wood?
+
+</details>
+
+**[Kaitlin Morrison]**: 对，我住的地方有一些树对安大略省南部来说并不是好事。它们本不该长在那里。它们闯了进来，而且很顽固，蔓延得很快。所以我就去试着清除它们。如果我心情不好，我就去后院，找一棵那样的树，把它砍倒，把根挖出来。顺便说一句，这比瑜伽的锻炼效果好多了。然后我把它拖走。这有一种非常净化心灵的感觉，弄得一身脏感觉棒极了。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Yeah, so I have, in the place where I live, there are some trees that are not good for Southern Ontario. They're not supposed to be there. They made their way in, and they're stubborn. And they, they spread rapidly. So I go and I try to get rid of them. If I'm in a bad mood, I go to the backyard and I find one of those trees and I chop it down and I dig up its roots. And that, by the way, better work out than yoga by far. And I drag it away. And there's something really, I don't know, cleansing and it's wonderful to get dirty.
+
+</details>
+
+**[Host]**: 你同时也是置身于大自然中。
+
+<details><summary>Original English</summary>
+
+**[Host]**: You're being in nature as well, yeah.
+
+</details>
+
+**[Kaitlin Morrison]**: 把当伐木工作为锻炼方式，这非常加拿大。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: It's a very Canadian thing to be, to have lumberjack be your kind of workout.
+
+</details>
+
+**[Host]**: 太酷了。
+
+<details><summary>Original English</summary>
+
+**[Host]**: That's awesome.
+
+</details>
+
+**[Kaitlin Morrison]**: 就是这样。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: There you go.
+
+</details>
+
+**[Host]**: 好的。Kaitlin Morrison，非常感谢你做客我们的节目。
+
+<details><summary>Original English</summary>
+
+**[Host]**: Okay. Kaitlin Morrison, thank you so much for joining us on the program.
+
+</details>
+
+**[Kaitlin Morrison]**: 这是我的荣幸。谢谢你。这真的很棒。
+
+<details><summary>Original English</summary>
+
+**[Kaitlin Morrison]**: Well, the pleasure's all mine. Thank you. You know, this has been great.
 
 </details>
