@@ -6,101 +6,380 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=ztlXKfPCT3Q
 speaker: AI Engineer
 tags:
-  - rotational-grazing
-  - llm-agent
-  - context-layer
-  - agriculture-automation
-title: 你想得还不够大：用 LLM 自动化放牧轮换
-summary: Cody 自述来自 Firecrawl 增长团队，称人们的想法不够大，并以草饲牲畜的轮牧自动化为例，谈劳动力瓶颈、数据与知识库、项圈与围栏技术，以及用 LLM 辅助多变量决策的设想。
+  - ai-agriculture
+  - livestock-management
+  - automated-grazing
+  - data-integration
+  - open-hardware
+title: Cody 演讲：用 AI 和自动化实现草饲畜牧轮牧规模化
+summary: Firecrawl 增长团队成员 Cody 分享其开源项目 Open Pasture，旨在通过 LLM 整合卫星、无人机及项圈数据，解决草饲畜牧轮牧中的劳动力瓶颈。他呼吁开发开放 API 的硬件以支持软件创新，并邀请开发者加入 Firecrawl 构建 AI 上下文层。
 insight: ''
 draft: true
 series: ''
 category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Cody
+  - Theo
+  - Peter Thiel
 companies_orgs:
   - Firecrawl
   - Halter
+  - No Fence
   - Planet
+  - Pasture Bird
+  - Missouri Lincoln University
+  - John Deere
 products_models:
   - Open Pasture
-media_books: []
+  - Tesla
+media_books:
+  - You Need to Think Bigger
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 开场：想得不够大
-[Speaker 1]：对吧？大家好，我叫 Cody。我把这张图放上来，是因为这件夹克到目前为止的效果没有我想的那么好，没人get到这个梗。所以我想把它直接摆到你们面前。我并不只是喜欢穿印着大品牌字样的校队夹克，我们是有意想玩一点这个梗。我叫 Cody，在 Firecrawl 的增长团队。今天我是来告诉你们：你们想得还不够大。但在正式开讲前，我得先说一下房间里的“大象”：Theo 偷了我的演讲。Theo 大约一个月前发了一个视频，叫“你需要想得更大”。但我想说，我提交这场演讲的申请远早于 Theo 发视频，我没有偷他的演讲，是他偷了我的。所以今天我们其实要聊聊农业。是的，我真的是指农业，更具体地说，是畜牧业，再具体一点，是为草饲牲畜系统自动化放牧轮换。我感觉你们大多数人没想到今天会听到牛、草和农业，但我来了。
-<details>
-<summary>Original English</summary>
-right？ hello， everybody， uh， my name is cody。 um i put this pictuer appear because this jacket so far has not actually landed as well as i thought， it would no one gets the joke。 um so this was to really put it in front your face。 i don't just enjoy wearing heavily branded letterin jacket。 we intentionally tried to plan into a bit a little bit。 um so my name codie， i'm on the growth team at fire cral。 um and today， i'm here to tell you， you're not thinking big enough。 um but before actually can end that， i have to address AA bit an elephant in the room， which is theo， stole my talk。 uh。 theo put out a video about a month ago， uh called the， you need to think bigger。 but i would like to say i submitted in nafor for this talk along before theo put his video out， i didn't still his talk。 he's stoled my talk。 so um today， we're actually going to talk about farming。 and yes， i actually mean farming um more specifically， i mean livestock farming and even more specifically， i mean， automating passtrorotation for grassfed livestock systems。 i'm am feeling most of you did not expect to learn about cows and grass and farming today， but i'm here。
+好的，大家好。我叫 Cody。我把这张照片放在这里，是因为这件夹克到目前为止的效果其实没我想象中那么好。没人 get 到这个梗，所以我干脆直接把它摆到大家面前。我并不是单纯喜欢穿印满品牌标志的棒球夹克，我们是有意想玩一下这个梗。
+
+<details><summary>Original English</summary>
+
+All right, hello everybody. My name is Cody. I put this picture up here because this jacket so far has not actually landed as well as I thought it would. No one gets the joke, so this was to really put it in front of your face. I don't just enjoy wearing heavily branded Letterman jackets. We intentionally tried to play into the bit a little bit.
+
 </details>
 
-### 背景与火鸡的故事
-所以先简单介绍一下我是谁，以及你们为什么也许该听我讲。简短的版本是：我其实没有任何资历能让我有资格做这场演讲，但我还是会尽力讲好。我在肯塔基长大，有蓝领工作的背景。我当过调酒师、机械工、服务员，做过很多事，但从来不是真正的农民。后来我慢慢走进了工程和软件开发，不过我其实不太喜欢“软件工程师”这个头衔，我对它相当抵触，感觉像是冒名顶替，因为我就是你们大多数人害怕的那种 vibe coder。我整天都在用 AI agent，我没有背下任何语法，也不精通任何特定的编程语言，但周末我能搞出点东西来。如今我在 Firecrawl 工作，我们在为 AI agent 构建上下文，我们有一系列 web 数据 API，让你的 agent 能访问网络。不过今天我们要聊些更偏农业的东西。但首先，我确实有一点资历：这是一张真实的照片，我把火鸡放在我的特斯拉车顶上。因为这件事，我的“玻璃天花板”（草地天花板）上还留着一道裂缝。这是在纳什维尔，我住在一个居民区中间，那里是不允许养火鸡的。但我在后院养了十只火鸡，因为我想知道亲手养一些自己要吃的牲畜是什么感觉。说实话，这在心理上是很艰难的过程。这张照片是我把它们抬到特斯拉车顶上。然后我载着它们开了三小时到屠宰加工厂，路上还得在超级充电站停一下。很多人在拍照。我能告诉你的是，当车顶上放着一个装满火鸡的大笼子时，续航里程确实会大大下降。所以那是一趟相当焦虑的行程。
-<details>
-<summary>Original English</summary>
-so you're going to uh little bit background on who i am， and why maybe you should listen to me？ uh， the short version is， i actually have no credentials that qualify me for this talk， but nontheless， i want to do one best to give it。 uh， i grew in kentucky， uh， have a background， blue collar work。 i was a bar tender and mechanic uum。 uh server， uh， whole bunch of things never actually a farmer though。 and then i sort of found my way in engineering um software development exettri actually don't really like taking the title of software engineer。 i'm pretty ty ververse to that feels like stolen baller， because i am the videcoder。 most of you all are scared of。 um i use ai agents all day long。 i don't have any same tax memorized。 i am not proficient in any particular coding language， but i will crank out some stuff on a weekend。 but today i actually work in firecwl。 we're building context for in i agents。 we have a series of um web data api to give your agents suaccess to the web。 again， i said and want a groteine。 but today， we're actually get get into some more farming stuff。 but first， a bit of credential i do have is this is a real picture of me holling turkeys on top of my tesla。 and i do still have a crack in that grass ceiling because of it。 um this was in nashfield， where i live in the middle of a residential neighborhood where you not not allowed raise turirkeys。 um but i raised ten turirkein in my backyard because wanted to know what it was like to actually uh raied livestock myself that i would eat。 it's a very mentally difficult process of menttally honest， but this was me lowering him up oner the roof from my tesla。 and then i drove for three hours with them to the processor， had to stop at a superer charger on the way。 um and lots of people were taking pictures。 and what i can't tell you is if your range is sufficiently decreased when you have a giant when break full of turkeys on top of the roof。 um so that was quite the anxious dry。
+我叫 Cody，目前在 Firecrawl 的增长团队。今天我站在这里，是想告诉大家：你们的想法不够大胆。不过在正式开始之前，我得先说一下房间里那头“大象”，那就是 Theo 偷了我的演讲题目。大约一个月前，Theo 发了一个视频叫《You Need to Think Bigger》，但我想澄清一下，我早在 Theo 发视频一个月前就提交了这个演讲题目。不是我抄了他，是他抄了我。
+
+<details><summary>Original English</summary>
+
+So my name is Cody. I'm on the growth team at Firecrawl, and today I'm here to tell you you're not thinking big enough. But before I actually get into that, I have to address a bit of an elephant in the room, which is Theo stole my talk. Theo put out a video about a month ago called "You Need to Think Bigger," but I would like to say I submitted the name for this talk a month before Theo put his video out. I didn't steal his talk; he stole my talk.
+
 </details>
 
-### 为什么没有去当农民，以及演讲目标
-我也很想用工程的方式去当农民，真的很想养鸡。这是我做的一张“真实的产品图”。我想把火鸡用白色包装裹起来，然后直接在上面拍上一个 Tesla 标志。我觉得这很有挑衅性，我以为这能让你们去买鸡。但我意识到，靠务农赚钱其实真的很难，意外吧。而且我有妻子，有两个孩子，让他们放弃现有的生活、只为我去当个玩票的农民养鸡，感觉不对。所以我决定转向，看看有没有办法让农业本身规模化，以及在畜牧农业方面我感兴趣的那类系统。这场演讲我想达成三件事：第一，说服你们追求更大的想法。我觉得这些会议上，我们很多人个人也花了很多时间谈论为“给做软件的人做软件的人”做软件，如此往复。我只是想挑战你们：除了为另一家公司的另一个 SaaS 方案再做一个 MCP，还有别的问题可以解决。另外，我也确实在利用一群被困在这里的听众。如果你在任何时间、任何地点碰到我，很有可能我会跟你聊农业。所以我在这里，也希望能说服你们来 Firecrawl 工作。
-<details>
-<summary>Original English</summary>
-i can tell you， i also also most most leuh engineering to be a ararmer。 i really want ted， the raise chickens。 this is a real product image that i came up with。 i wanted to wrap turkeys and white wrapping， and literally just slap toward eing on top of it。 i thought it was provocative。 i thought i would to get you to buy chickens， but i realized it's actually really hard to make any money farming。 um surprise surprise， um and i have a wife。 i have two kids。 it didn't feel uh right to ask them to give up the lives they had so that i could go cause players a farmer and raised chicken。 so II de to pim it and see if there were ways that we could scale farming itself。 and that the types of systems that i'm interested when it comes to livestock agriculture。 so three things i want to get accomplish in this talk is one convince you all to pursue bigger ideas。 um i think a lot of these talks a lot。 these conferences， a lot of us individually uuh spent a lot of time talking about building software for people who build software for people who build software so on and so forth。 and i really in just here to challenge you that there are other problems to solve in just another mcp for another saass solution at another company。 um but also， i'm just really raying to take advantage of a captive audience。 um if you quanomy anywhere at any time， there's a good chance。 i will talk you about farmings。 um so here i am um and hopefully i can convince you to come work with fire call。
+所以今天我们要聊的其实是务农，没错，我真的在说务农。更具体地说，是畜牧业；再具体一点，是关于如何为草饲畜牧系统实现轮牧自动化。我猜你们大多数人今天来的时候，没料到会听人聊牛、草和种地，但既然我在这儿，你们就得听了。
+
+<details><summary>Original English</summary>
+
+So today we're actually going to talk about farming, and yes, I actually mean farming. More specifically, I mean livestock farming, and even more specifically, I mean automating pasture rotation for grass-fed livestock systems. I have a feeling most of you did not expect to learn about cows and grass and farming today, but I'm here, so you're going to.
+
 </details>
 
-### 为什么牲畜该在草场上，以及劳动力瓶颈
-首先，我相信牲畜应该回到牧场。我认为动物应该生活在草地上。我觉得这对动物、消费者、农民和生态系统都更好。我可以为每一点都讲一整场演讲，如果需要，你们之后可以来找我，我可以告诉你们为什么草地对动物更好，但我没有足够的时间把这些都讲完。先信我这一次，就从这里开始：前提是动物应该在草地上。这是我想达到的目标。我其实并不反对集中圈养式农业，我觉得我们当初有理由那样做。但目前仍有百分之九十七的牛在饲养场完成育肥，只有百分之三是在牧场上饲养的。我的看法是，更多动物可以在草地上。我想弄清楚如何让更多动物吃上草。问题是：为什么它们没在吃草？答案是，劳动力是瓶颈。真正在草场上养动物很麻烦。做牧场放牧，其实意味着要不断地转移动物，这需要大量工作。如果你想到草饲牛肉，你可能会想：我有一百头牛，一百英亩地，我把一百头牛放到一百英亩上，它们吃草，就得到了年度最佳牛肉。事情不是这样的。如果你只是让牛想去哪儿吃就去哪儿吃，你的牧场质量会很快下降，因为它们会反复啃自己最喜欢的东西，忽略不该被持续践踏的区域，等等。所以解决办法是轮换放牧。意思是把牧场分成一个个小围栏区，让动物在每个区里有够吃一天的食物，然后每天转移它们。这让某些区域得以休养，另一些区域被放牧，随着时间推移会提高牧场的效能。但这需要大量的工作。这意味着你每天都要移动围栏、动物和水源，并且跟踪记录，这样才能按需要的频率恰当地转移动物。
-<details>
-<summary>Original English</summary>
-so uh， first things first， i believe livestock allong gone pasture。 i take animals should live on grass。 um i think it's better for the animal of consumer of the former mer， the ecosystem。 i can give you a whole ten talk。 k。 each of those， if i need to， you can find me later。 if you need me to tell you why it's better for animals beyond grass， but i don't have enough time to get in all of that。 take my word for it。 let's start there。 the assumption is animals should be on grass。 um this is the boall i want to hit。 i am not actually antight containment farming。 i think think there's a reason we needed to do that。 but ninety seven percent of cows are still currently proa finished on feelolot， three percent are raised on pasture。 my painting here， more animals could be on grass。 i want to to try to figure out how get get ananimals grass ass quesquestion。 why aren't 't on on grass？ and that is， labor is the bottleneck。 it is a pain of acx actually raising animals on grass h passture done， right？ tually means removing animals constantly， and that takes a lot of work。 um if you think about grasfed um beef， you might think of， i have one hundred cows， one hundred acres。 i put one hundred cows on one hundred ackers。 they ate at grass， got got beefein of the year。 that's not quite how it works。 um you all very rapidly decrease the quality of your passture。 if you just like cows grades where they want， because or grades or favorite things， i ignore things that they shouldn't tranmplaareas consistently。 so on。 and so forar。 so the solution to that is rotational grades。 what this means is you break up your pasture into individual paddock for the animals have enough uh food for one one day， and then you move them every single day。 um this allows certain areas to rest and other areas to be grazed， and over time will increase the efficcacy of your passture。 but this takes a whole whole whole lot of work。 um this means you have to move fences， animals， water and keep track of it every single day in order to uh appropriately move the angles as often as they need to。
+简单介绍一下我的背景，以及为什么你们或许该听我讲讲。长话短说，我其实没有任何资历能让我胜任这场演讲，但我还是会尽力讲好。我在肯塔基州长大，有蓝领工作背景，当过调酒师、汽修工、服务员，干过一大堆活儿。不过从来没真当过农民，后来算是误打误撞进入了工程和软件开发领域。
+
+<details><summary>Original English</summary>
+
+A little bit of background on who I am and why maybe you should listen to me. The short version is I actually have no credentials that qualify me for this talk, but nonetheless, I'm going to do my best to give it. I grew up in Kentucky, have a background in blue-collar work. I was a bartender, a mechanic, a server, a whole bunch of things. Never actually a farmer though, and then I sort of found my way into engineering, software development, etc.
+
 </details>
 
-### 现有方案与“往哪移动”的问题
-有些方案确实在尝试解决这个问题。你们可能见过一家叫 Halter 的公司，最近上了新闻，Peter Thiel 以二十亿美元估值投资了它。No Fence 是另一家公司。这些公司为动物提供项圈，连接 GPS 卫星，让你划出虚拟边界，远程移动动物。我认为这是朝着扩展劳动力方向迈出的很好一步。但它有个问题：你得知道把动物移到哪里。老实说，这不是一门精确的科学。你不能每天都沿着牧场按直线把它们移到同一块地。原因是草每天的生长情况并不相同，有干旱条件、降雨，还有牧场某个特定区域受到过多大影响。而如今的做法，其实是农民走到牧场上，把脚踩在草上，凭直觉决定下一步最佳的移动位置。所以问题是：我们如何替代农民在牧场上的眼睛，让他们能远程做出有依据的决策，决定把虚拟围栏移到哪里？这里面还有更多要考虑的：你还得知道草有多老。草有生长周期。如果啃得太短，要很久才能恢复；如果让它长得太久，它就变老变苦，动物不喜欢。有一个“幼嫩的甜蜜点”，你想把草保持在那个状态。你想在它长得太高之前把它啃掉，但也不想啃得太短。你需要让动物不断移动，并持续回到同一块牧场，直到你的草处于最佳生长状态，并始终保持尽可能高的产出。
-<details>
-<summary>Original English</summary>
-there are some solutions actually trying to work on this problem。 uh， you may have seen a company called halter。 uh internews recently， peter til invested at a two billion dollar valuation。 uh， no fence ence is other company。 what these companies do is provide colors for the animals， connect to the GP satellite tes， alallow。 you draw virtual boundaries， where you can move the animals。 uh remotely。 um i think this is a great step in the direction afraying to um expand labor。 but this has a problem， which is you have to know ware to move the animals。 this is not a science to actually be honest with you。 you can't move ve them a straight line across the pasture routinely every single day to the same part of land。 um the reason is， is grass doesn't grow the same every single day。 there are ddght conditions raininfuh。 how impimpact parparcular section of the paddock has had and the way in this assault today is actually farmers going out on pasture， putting imims on the grass and making intuitive decisions about where the next best move should be。 so the question is， how do we replace the farmerers eyes on pasture so that they can remotely make educated decisions on where to move their virtual offences？ uh， there's a bit more that actually goes into this as well。 and that is， you can't just you have to also know how told the grasis um grasass has a growing cycle。 if you grow it way too short， it takes a long time to come back。 if you let it go too long， it becomes old and and bitter。 and the animals don't like it。 there's this juvenial sweet spot that you want to keep the grasp in。 you want to cut it before it gets too tall， but they also don't want to cut it too short。 you need to keep the animals removing and then constantly coming back to the same pasture， tell that your grass days at the most most optial， grogrowing and and constantly has the most productivity possible。
+其实我不太喜欢给自己贴“软件工程师”的标签，我挺抗拒的，总觉得像在冒领功劳，因为我就是你们大多数人害怕的那种 vibe coder。我整天都在用 AI agent，一点语法都没背过，不精通任何一门编程语言，但周末我能憋出点东西来。
+
+<details><summary>Original English</summary>
+
+I actually don't really like taking the title of software engineer. I'm pretty adverse to that; feels like stolen valor because I am the vibe coder most of you all are scared of. I use AI agents all day long. I don't have any syntax memorized. I am not proficient in any particular coding language, but I will crank out some stuff on a weekend.
+
 </details>
 
-### 获取牧草信息的几种方式
-有几种方法可以做到这一点。这些是我的解决思路，是我一直在研究和思考的。我的几个选项是：无人机飞行，用于正射影像图。如果我们能找到办法自动化无人机飞行，让它绕着牧场飞，拍很多照片，就能得到非常高保真、高分辨率的草地图像，供农民分析。问题是，需要对农民做大量技能培训，教他们怎么飞无人机，还有很多监管问题，比如要把无人机保持在视线范围内。理想情况下这应该是自主的，而目前世界上没有任何一个司法辖区批准自主无人机用于这类应用。所以这是个很大的瓶颈。我认为它的图像保真度和质量相当高，但要把所有障碍都克服掉，会是个难题。卫星是我今天最喜欢的选项。有一家叫 Planet 的公司，每天拍摄整个地球的照片，分辨率是一米乘一米。但卫星毕竟在高高的天空上，很难看出你做那些决策所需要的一些东西。中间这张照片来自我在密苏里的一位朋友，他在密苏里大学做研究，这个想法是在一棵树旁边放一个野外相机，再放一些测量用的东西让相机看，然后弄清楚相对于那个特定物体，草有多高。也就是说，我们有某种参照点，可以用来看草长回来的情况如何。如果我们能把这个问题和项圈的问题一并解决，我认为就有可能在这个循环中间放入一个 LLM，开始做自主放牧作业。
-<details>
-<summary>Original English</summary>
-so a couple of ways that we can do this。 these are things。 these are my solutions。 there's something i've actually been working on and thinking about how we can do this。 a couple of options that i have are drone worth for ooeic maps。 if we could find a way to automate drone flights， we go fly around our pasture， take a hobon to pictures。 it's some very high fidelity， high resolution images of the graph at farmers could analyines。 the problem with this is there's a lot of a skill upgrading need to view with the farmers to teach them and how to fly drones， a lot of regulatory issues for keeping the drones insight。 and ideally， this would be autonomous。 and there currently isn't a jurisdiction in the world that has approved autonomous drones for these type of applications。 so this is really big bottenck。 um i think it has pretty high fatdity in equality of imagery， but is going to be a hard problem to solve in terms of actually getting all those hurdles accomplished。 uh， satelltes is my most favorite option today。 there's a local company called planet out there， taking pictures of the entire globe every single day， um with uh， one by one metre resolution。 um but there's still those satellite really high up in the sky。 and h is hard tell some of the things you need need， tell uh acactually make those education decisions。 uh。 the middle photo here is actually from a friend amine out misseri working as a research gratiasystem at the miserouri linked in university， and this idea is just putting a trail calm next to a tree， and some measuring uparaos at that camera can look at。 and just figuring out how tall is the grass in relation to that particular object。 um just said that we have some sort of reference point that we can use to see how well the grasp is going back。 if we can solve this problem along with the uh， the uh， the color uh h situation， i think there's a world here we we can drop in alyym in the middle of this loop and start to work on autonomous brazing operations。
+现在我在 Firecrawl 工作，我们专注于为 AI agent 构建上下文，提供一系列网页数据 API，让你的 agent 能够访问网络。再说一次，我在增长团队，不过今天我们还是多聊点农业的东西。
+
+<details><summary>Original English</summary>
+
+But today I actually work at Firecrawl, where we're building context for AI agents. We have a series of web data APIs to give your agents access to the web. Again, I said I'm on the growth team, but today we're actually to get into some more farming stuff.
+
 </details>
 
-### 让 LLM 做下一步最佳决策
-这意味着 LLM 本质上是在做“某一天动物该在哪里”的下一步最佳决策。这是多数据分析，需要 LLM 分析多种数据：有几只动物、它们的 GPS 位置、昨天在哪里、明天可能去哪里，或者那片区域的干旱状况；整个农场的草有多高。而且它要做出的决策不只是按天，而是在很多层级的关系中：某头特定的牛下一步最佳位置在哪里？整个牛群相对于牧场本身、相对于整个农场的下一步最佳位置在哪里？再更广一点，是整个生态系统。所有这些组成部分相互反馈。如果你能优化整个图景，就会有一个产出更高的农场。我们其实可以在更少的英亩上养更多动物，这就是我们最终如何实现规模化、与饲养场模式竞争的方式。我们可以在更少的草地上养更多的牛。
-<details>
-<summary>Original English</summary>
-and so what this would mean is and ellym essentially making the next best decision or where the animal should be any given day。 and this is mulli data analysis is requires the allim to have several data analysis that veral animals are and gps location where they were yesterday where they might go tomorrow or the drop can dition is in the area。 how told the grass is across the entire farm？ um and actually， it has to make this decision not just on a datday basis， but in very uh degrees of relation。 so where's the best next place for a particular cow to be？ but where's the best next place for the heard to be in relationship to the pasture itself in relationship to the form as a whole？ and then more broadly， the ecosystem at large。 there's uh all of these components feedback into each other。 and if you can optimize this entire picks， you have a more productive farm。 we can actually have more animals on fewer acres， which is how we end up acfully scaling to compete with the feede style。 we can actually have more calls on fewer grass。
+不过首先，我确实有一点“资历”——这是一张真实的照片，我开着 Tesla 在车顶上运火鸡，我那块玻璃天窗至今还因为那次留着一道裂缝。那是在我住的纳什维尔，在一个不允许养火鸡的居民区正中间。但我还是在后院养了十只火鸡，因为我想亲身体验一下养自己要吃的牲畜是什么感觉。老实说，那在心理上是一个非常艰难的过程。
+
+<details><summary>Original English</summary>
+
+But first, a bit of credential I do have is this is a real picture of me hauling turkeys on top of my Tesla, and I do still have a crack in that glass ceiling because of it. This was in Nashville, where I lived, in the middle of a residential neighborhood where you are not allowed to raise turkeys, but I raised ten turkeys in my backyard because I wanted to know what it was like to actually raise livestock myself that I would eat. It's a very mentally difficult process, if I'm totally honest.
+
 </details>
 
-### 三个阻碍：知识库、可视化层、项圈
-我们如何解决这个问题？有几个组成部分。我认为要真正创建这个系统，目前存在三个主要阻碍。第一个是建立知识库，这主要是我在做的，在 Firecrawl，以及我的一个开源项目 Open Pasture。想法是：关于何时移动、为何移动、如何移动、移动的好处等等的许多知识，主要都锁在视频里。外面有很多很棒的农民，我可以给你一大堆频道，你可以钻进兔子洞，看密苏里、田纳西、肯塔基的农民每天移动他们的动物，告诉你他们在做什么、哪些物种最适合、你要瞄准什么样的牧草、牧场里的野生多样性，以及与此相关的一大堆东西。我们需要建立那个知识库。Firecrawl 是我用来收集这些数据的工具包：去抓取那些 YouTube 视频，抓取研究论文，比如 arXiv，来建立这个知识库，并放到 Open Pasture 这个仓库里，让任何农民都能用。我想他们也许能用上。接下来要解决的是可视化层。关于草，我们需要知道很多要素，而农民主要是凭观察牧场的直觉得到的。关于牧场有两件主要的事要弄清楚：动物在哪里、它们该去哪里、你想让它们在哪里，是生物量是多少？有多少牧草实际可供它们采食？从长期看，那片特定牧场的生物多样性如何？如果它们过度啃食某些区域，就会过度偏向某些类型的草。理想情况下，你想要一个很均衡、很多样的牧场，长期来看确保牛获得它们需要的营养。你不必补充，比如铜之类的。理想情况下，它们从草本身获得所有的微量营养素，这就成为一个理想的、几乎不用人手干预的系统。第三个是那些地理围栏公司。比如 No Fence 和 Halter。虽然我欣赏他们努力推动的技术，但我对他们有相当强的异议：要使用他们的软件，就必须买他们的项圈，你不能把自己的软件接到他们的项圈上。从商业角度我理解为什么，从行业角度我觉得这真的很让人恼火，我想在软件层创新。我想把我的 LLM 预测出的 GPS 位置推送到这些项圈上。我不想非得登录他们的软件来做这件事，因为我不认为它有那么好，或者我认为我能做得更好。我跟你们说实话。
-<details>
-<summary>Original English</summary>
-how do we solve this problem？ um there's a couple of components。 there's three mablockers that i think many do exist in order for us to actually create this system。 the first one is building a knowledge base， and this is primarily what i'm working on it。 fire cone and then an open source project i have called open pasture。 the idea here is a lot of the knowledge on win to move why to move how to move。 uh。 the benefits of moving exetor is all locked up in primarily vitto videos。 there's a bunch of really cool farmers out there。 i can give you a whole unch of channels。 you could go down a rabbit holes on of just goodle guout out misserary ktennessee kentucky trying to meet their animals every single day telling you what they're 're ararning telling you what species are best for this。 um what legoes are you want to aim for in the wild diversity and your captuture and the whole watch of things to go into this？ and we need to build that knowledge base。 uh， firecls a tall kit that i used actually collect this data um going out scraping those youtube video scraping research papers such a archive beilly this knowledge base up and open pasatorres to actual popostory。 i put this information in to make it available to any farmer。 i think that might be able able to use it。 the next thing to solve is the tutuvisualization layer。 there's a lot of proponents。 we need to know about the grass that the farmers primarerly getting out of the intuition from looking at the pasture， the two name things worth figuring out about the passture， both where the animals are， where they should go。 where you want them to be is what is the biomeass？ how much fooulige actually is available for them to consume？ and in a long term， what is the biodiversity of that particular pasture？ if they over great sections too heavily， they'll start to over index on different types of quicities and warn seas and grasasses the goouns acedera。 and ideally， you want a really rounded， really diverse pasture over time to make sure that the cattle le are getting the new trends they need to。 you don't have to supplement with things like， hey， copper women on acedera。 ideally， they get all of the micronneo trends and micronnettrirends from the grass itself， which becomes an entirely ideally， hands off system。 and then the third one is uh those geoffenence companies。 so no fence ence alter。 while i appreciate the technology， they're trying to push forward。 i have a pretty strong disagreement with them， which is in order to use their software。 they require you by their colors， and you can't plug your own top war into their colors from a business standpoint。 i get why this is from an industry standpoint。 i think it's really pain in the ass um would like to innovate on the software layer。 i would like to push gps locations to these colors that my i lm can predict。 i don't want to have to along on their software to do this because i don't think it's as good or i think i can make it better。 i'm going to totally honest with you。
+这张照片就是我把它们装上 Tesla 车顶，然后开了三个小时车送到屠宰加工厂。途中还得停在超级充电站充电，好多人都拿手机拍照。我能告诉你们的是，当车顶上顶着一个装满火鸡的巨大挡风板时，你的续航里程会明显缩水。所以那趟开车真是提心吊胆。
+
+<details><summary>Original English</summary>
+
+But this was me loading them up onto the roof of my Tesla, and then I drove for three hours with them to the processor. Had to stop at a supercharger on the way, and lots of people were taking pictures. And what I can tell you is, is your range is sufficiently decreased when you have a giant windbreak full of turkeys on top of the roof. So that was quite the anxious drive, I can tell you.
+
 </details>
 
-### 行动号召：做一个开放的项圈
-所以这场演讲的部分目的，是向在座各位发出行动号召。我需要有人给我做一个项圈。我需要它是开放的，API 需要是开放的。理想情况下，它是一个现成可用的方案，一些可以拼凑起来的组件。农民相当 scrappy，喜欢自己修东西。这里有很多对 John Deere 的类比，所以我有点喜欢维修权。所以我想请求任何有意向的人，设计一个项圈给我，专利是开放的、API 是开放的，这样我们就能在软件上竞争，并优化这个方案。
-<details>
-<summary>Original English</summary>
-so a bit of the purpose of this talk is actually a called the action for you all in the audience。 i need someone to make me a color。 um i need it to be open。 the aps need to be open。 ideally， it's an optishelf solution。 um some component parts that we can slap together。 uh farmer for pretty scrappy and like to heal their own things。 there's a lot of ananolotororjohn deer。 er so i sort of like right to repair。 um so i asked anyone maybe looking to open and design me a color where the patent can be open and a aps are open so that we can compete on software。 and optimize this solution。
+我还差点辞掉工程工作去当农民，我当时特别想养鸡。这是我真实设计过的产品图。我想用白纸把火鸡包起来，直接在上面印上“eat me”这几个字。我觉得这很有挑衅性，觉得能吸引大家买鸡，但后来我发现靠务农赚钱其实太难了。一点也不意外。
+
+<details><summary>Original English</summary>
+
+I also almost left engineering to be a farmer. I really wanted to raise chickens. This is a real product image that I came up with. I wanted to wrap turkeys in white wrapping and literally just slap the word "eat me" on top of it. I thought it was provocative. I thought I would get you to buy chickens, but I realized it's actually really hard to make any money farming. Surprise, surprise.
+
 </details>
 
-### 叠加物种：反刍动物与鸡
-接下来我想稍微吊一下你们的胃口：这其实不止适用于反刍动物。反刍动物是一类动物，比如牛、羊、山羊。它们都是反刍动物，会在一个叫瘤胃的器官里消化草，不过我不太确定怎么称呼那个器官。但还有额外的好处：我们可以在这些轮换放牧中叠加物种。有一种叫“牧场鸟舍”（pasture birds）的东西，是让我真正痴迷于这个想法的一大催化剂。他们拿的是普通的鸡舍，把它架在大轮子上，并且自动化了移动。所以它会慢慢爬行，每二十四小时在牧场上移动一次。你能用这种方式科学地对待鸡，是因为它们并不从草里获得大部分营养，你得用谷物饲料补充，因为鸡是杂食动物，不像草食动物那样，所以你可以让鸡舍慢慢地在草地上挪动。这给它们提供了肥沃的土地，它们粪便里的氮实际上能作为草的肥料。把反刍动物和鸡叠加还有额外的好处：如果先让反刍动物进去，它们会把草的顶部啃掉，然后鸡跟在它们后面，把它们粪便里的寄生虫啄掉，这会降低整个农场的寄生虫负担，从而减少你为了让动物保持健康而不得不支付的药物开支。随着时间推移，你会拥有更强健的种畜（或种群）。这样动物会更强壮，需要的干预更少，可以被放在那里自己吃草，最终变成肉。
-<details>
-<summary>Original English</summary>
-uh， the next thing i'like to maybe tease you about is this actually goes beyond just womminutes。 uh， so one minutes has a type of animal cow sheeet atat。 uh， those are all womminted animals。 they too grasp uh digested in their women in uh in an organ buthhow to call room minutes um， but there's actually additional benefit we get where we can stack species on these pastrorotation tions。 but theacaccalled led pastra birds。 they were a big countalist for me to really get an obsessised this idea， but they did has took your normal chicken house， but it it up on big eels and automated the went。 so it creeps。 it's with every twenty four hours across pasture。 the reason you can do it this scientifically with chickens because they don't actually get in most of their new trends from the grgrass。 you have to supplement them， but grain feed because chickens are on the awars， not quite as herbof wars， so you can just inch。 this could a caught across the grass。 uh giving them uh uh fuertitle land to grow on um the nitrogen from their droppings， actually help uh as a maneuor as a as a fertilizer for for the grass itself。 and there's an added benefit here when you stack the room in its with the chicken。 and if you run ning room in its first， they sort of cut off the top of the grass， and then chekks come behind them。 and it pack out the parasites from their droppings， and it reduces the parasite load overall across your farm， which reduces the medication expand。 you have to actually paid to keep your ing on this healthy and overturn。 you have a more robust uh seed stock or ubrebreastostoks。 so you can have strong animals over time to require a fewer interventions and can be left alone to just eat grass and um turn into meet eventually。
+而且我有妻子，有两个孩子。为了让我去 cos 当农民养鸡，就要他们放弃原有的生活，这感觉不太对。所以我决定转型，看看有没有办法规模化农业本身，以及我感兴趣的这类畜牧系统。
+
+<details><summary>Original English</summary>
+
+And I have a wife. I have two kids. It didn't feel right to ask them to give up the lives they had so that I could go cosplay as a farmer and raise chickens. So I decided to pivot and see if there were ways that we could scale farming itself and the types of systems that I'm interested in when it comes to livestock agriculture.
+
 </details>
 
-### 三点收获与结尾
-所以我真心希望你们从这场演讲带走三件事。第一，我认为我们需要找到需要多变量分析的、真实世界的大型物理问题来解决。这类问题没有确定性的决策。外面有很多问题并没有确定性的解法。我听到很多工程师谈论如何把 LLM 变成确定性的流程。而我的主张是，有很多问题是你无法用确定性算法解决的。这就是其中之一。这是多变量分析。不存在“下一个最佳围栏区”这种唯一答案，只有我们对它们该去哪里的最佳猜测。我认为我们可以把这类多数据输入的系统，在中心放入一个 LLM，让它对数据进行推理，至少提出一个人类可以确认或否定的建议，我们就能真正开始扩大这类系统的规模，而这些系统很大程度上受限于农民自己的劳动能力或决策能力。我们可以赋能他们，给他们发展业务所需的工具。希望如此。我认为，如果我们解决了这些问题，所有动物都可以在草地上饲养。最后一点是，也许你觉得……不，帮我解决其中一些问题。头号问题其实就是给 agent 它们所需要的上下文：收集数据，打包这些数据，然后以 LLM 能推理的方式呈现出来。这正是我们在 Firecrawl 做的事。所以，你们想得还不够大。Firecrawl 要做一个价值十亿美元的 AI 上下文层，我希望你们能来跟我们一起建设。我们在招聘。这里是我们目前所有的职位，去我们的网站上看看，如果合适，联系我。我们很乐意有更多人来想办法如何从网络上获取数据，去解决这些更复杂的问题，并把这些数据作为上下文呈现给 AI agent。也许我们可以让世界变得更好。我是 Cody，这是 Open Pasture，我的开源项目；Firecrawl 是我日常工作的地方。这些是我的社交账号。我会在这儿待一会儿，我很乐意聊聊动物、城镇之类，你们想聊什么都行。非常感谢大家前来。
-<details>
-<summary>Original English</summary>
-so the three things i really hope you will take away from this talk is one。 i think we need to find big real world physical problems that we can solve that require multivaried analysis。 and not quite yes， there are no decisions。 there are lots of problems out there and don't actually have the terministic solutions。 i hear a lot of engineers talk about how we turn l lis into the terministic processes。 and my contention is actually there's a lot of problem that you can't solve both deterministic algorithms。 um this is one of them。 it's a multivaried analysis。 there isn't an next best padacck to move， too。 there's just we a best guess on where you think they should go um and think think we can take systems like that that are multi data， input systems and drop in alym in the center that actually reason over the data。 and at least make a suggestion that the human can confirm or deny， we can really start to scale systems like this that are very much uh restricted by the farmerability ility to alaltheir own labor or their decidecision。 they can power and really give them the tools that they need to grow their operations to。 hopefully， i think um all animals can be raised on grass if we solve these problems。 and in the last one is as maybe you think don't help me solve some of these problems。 um the number one problem is actually just giving the agents the context， they need， gathering the data， packaging that data and then presenting it in a way at the old inch reason over。 and that's what we do over at fiircle。 uh。 so you're not thinking big enough fie call for a billion context layer for AI， and i hope you can come built with us。 uh， we're hiring。 uh so here's all the job posting we currently have go on our website and be finally， it worked out for you。 reach out to me。 we love to have more people trying to fear how we get data off the web to solve some more these complex problems and present that， that data as context to DAI agents perperhaps。 we can make the world a better place when en's cody， uh open passions， my open sourource project far calls where i doing my day to day life。 and these are my socials。 i'll hang around for a little bit。 i love the chat more about animals towns。 vergs。 uh， all you like。 thank you very much for coming。
+这场演讲我想达成三个目标。第一，说服大家去追求更大的想法。我觉得很多这样的演讲、大会，还有我们个人，都花太多时间在讨论“为做软件的人做软件，再为做软件的人做软件”之类的东西。我来这里就是想挑战大家：除了给另一家公司的另一个 SaaS 方案再做一个 MCP 之外，还有其他问题值得去解决。第二，我其实就是想趁着大家走不开，好好安利一波。不管什么时候在哪里把我堵住，我大概率都会跟你聊农业。所以我来了。第三，希望能说服你们来 Firecrawl 工作。
+
+<details><summary>Original English</summary>
+
+So three things I want to get accomplished in this talk is one, convince you all to pursue bigger ideas. I think a lot of these talks, a lot of these conferences, a lot of us individually spend a lot of time talking about building software for people who build software for people who build software, so on and so forth. And I really am just here to challenge you that there are other problems to solve than just another MCP for another SaaS solution at another company. But also, I'm just really trying to take advantage of a captive audience. If you corner me anywhere at any time, there's a good chance I will talk to you about farming. So here I am, and hopefully I can convince you to come work at Firecrawl.
+
+</details>
+
+### 让牲畜回归草场
+
+首先，我认为牲畜属于草场。我觉得动物应该生活在草地上。我认为这对动物、消费者、农民和生态系统都更好。如果需要，我可以就这四点分别给你们做一场完整的 TED 演讲。要是你们想听我细说为什么动物在草地上更好，回头可以找我，但我现在没时间展开讲。先信我一次，我们从这里出发。
+
+<details><summary>Original English</summary>
+
+So first things first, I believe livestock belongs on pasture. I think animals should live on grass. I think it's better for the animal, the consumer, the farmer, the ecosystem. I can give you a whole TED talk on each of those if I need to. You can find me later if you need me to tell you why it's better for animals to be on grass, but I don't have enough time to get into all of that. Take my word for it. Let's start there.
+
+</details>
+
+前提是动物应该在草地上，这是我想达成的目标。我其实并不反对圈养农业，我认为我们当时有需要这么做的理由，但目前仍有 97% 的牛是在育肥场里完成育肥的，只有 3% 是在草场上养大的。我的看法是：可以有更多的动物在草地上。我想试着弄清楚，怎么才能让更多动物回到草地上。
+
+<details><summary>Original English</summary>
+
+The assumption is animals should be on grass. This is the goal I want to hit. I am not actually anti-containment farming. I think there's a reason we needed to do that, but 97% of cows are still currently finished on feedlots. 3% are raised on pasture. My opinion here: more animals could be on grass. I want to try to figure out how we get more animals on grass.
+
+</details>
+
+问题是，为什么它们现在不在草地上？答案是，劳动力是瓶颈。在草地上养动物真的非常麻烦。要把放牧做好，意味着你得不断移动动物，这需要做大量工作。
+
+<details><summary>Original English</summary>
+
+The question is, why aren't they on grass? And that is, labor is the bottleneck. It is a pain in the ass to actually raise animals on grass. Pasture done right actually means moving animals constantly, and that takes a lot of work.
+
+</details>
+
+说到草饲牛肉，你可能会想：我有 100 头牛、100 英亩地，把 100 头牛放到 100 英亩地上，它们吃草，年底我就得到牛肉了。事情不是这样的。如果你任由牛想在哪儿吃就在哪儿吃，草场的质量会非常迅速地下降，因为它们会挑自己最爱吃的吃，忽略不该放过的植物，反复踩踏某些区域，等等。
+
+<details><summary>Original English</summary>
+
+If you think about grass-fed beef, you might think of I have 100 cows, 100 acres. I put 100 cows on 100 acres. They eat grass. I got beef at the end of the year. That's not quite how it works. You will very rapidly decrease the quality of your pasture if you just let cows graze where they want because they'll graze their favorite things, ignore things that they shouldn't, trample areas consistently, so on and so forth.
+
+</details>
+
+所以解决办法是轮牧。意思是把你的草场划分成一个个单独的围场，每个围场里的食物够动物吃一天，然后你每天都把它们挪到下一个围场。这样能让某些区域休息，其他区域供放牧，久而久之就能提高草场的效率。但这需要非常、非常、非常多的工作。这意味着你每天都得移动围栏、动物、饮水设施，并且做好记录，才能按时把动物挪到该去的地方。
+
+<details><summary>Original English</summary>
+
+So the solution to that is rotational grazing. What this means is you break up your pasture into individual paddocks where the animals have enough food for one one day, and then you move them every single day. This allows certain areas to rest and other areas to be grazed, and over time will increase the efficacy of your pasture. But this takes a whole, whole, whole lot of work. This means you have to move fences, animals, water, and keep track of it every single day in order to appropriately move the animals as often as they need to.
+
+</details>
+
+其实已经有一些方案在尝试解决这个问题了。你们最近可能在新闻上看到过一家叫 Halter 的公司，Peter Thiel 以 20 亿美元估值投资了它。还有一家叫 No Fence。这些公司做的是给动物戴上连接 GPS 卫星的项圈，让你能画虚拟边界，远程移动动物。我觉得这是在试图扩展劳动力方面迈出的很好一步，但它有个问题：你得知道把动物挪到哪儿去。
+
+<details><summary>Original English</summary>
+
+There are some solutions actually trying to work on this problem. You may have seen a company called Halter in the news recently. Peter Thiel invested at a two billion dollar valuation. No Fence is another company. What these companies do is provide collars for the animals connected to GPS satellites that allow you to draw virtual boundaries where you can move the animals remotely. I think this is a great step in the direction of trying to expand labor, but this has a problem, which is you have to know where to move the animals.
+
+</details>
+
+老实说，这并不是一门精确的科学。你不能每天机械地让它们沿直线穿过草场，定期去同一块地。原因是草每天的生长速度不一样，要看干旱情况、降雨量，以及某一片围场之前受了多大影响。今天解决这个问题的办法，其实就是农民亲自走到草场上，用眼睛看草，凭直觉决定下一步最好的去处。所以问题是，我们怎么替代农民看草的眼睛，让他们能远程做出明智的决定，知道该把虚拟围栏移到哪儿？
+
+<details><summary>Original English</summary>
+
+This is not a science, to actually be honest with you. You can't just move them in a straight line across the pasture routinely every single day to the same part of land. The reason is is grass doesn't grow the same every single day. There are drought conditions, rainfall, how much impact a particular section of the paddock has had, and the way that this is sold today is actually farmers going out on pasture, putting eyeballs on the grass, and making intuitive decisions about where the next best move should be. So the question is, how do we replace the farmers' eyes on pasture so that they can remotely make educated decisions on where to move their virtual fences?
+
+</details>
+
+这里面还有更多细节，那就是你还得知道草有多高。草有生长周期。如果你让它被啃得太短，它要花很长时间才能长回来。如果你让它长得太长，它就会变老变苦，动物不喜欢吃。
+
+<details><summary>Original English</summary>
+
+There's a bit more that actually goes into this as well, and that is you can't just. You have to also know how tall the grass is. Grass has a growing cycle. If you grow it way too short, it takes really long time to come back. If you let it go too long, it becomes old and bitter, and the animals don't like it.
+
+</details>
+
+草有一个嫩生生的最佳生长期，你想让它保持在这个状态。你想在它长得太高之前割掉（啃掉），但又不想啃得太短。你得让动物不断移动，然后定期回到同一片草场，这样你的草就能保持在最佳生长周期，始终保持尽可能高的生产力。
+
+<details><summary>Original English</summary>
+
+There's this juvenile sweet spot that you want to keep the grass in. You want to cut it before it gets too tall, but then you also don't want to cut it too short. You need to keep the animals moving and then constantly coming back to the same pasture so that your grass stays at the most optimal growing age and constantly has the most productivity possible.
+
+</details>
+
+有几种方法可以做到这一点，这些都是我的解决方案，也是我一直在研究和思考的方向。
+
+<details><summary>Original English</summary>
+
+So a couple of ways that we can do this. These are things. These are my solutions. This is something I've actually been working on, thinking about how we can do this.
+
+</details>
+
+其中一个选择是无人机正射影像图。如果我们能找到办法让无人机自动飞行，让它们绕着草场飞，拍一大堆照片，就能获得保真度很高、分辨率很高的草地图像供农民分析。问题在于，这需要给农民做大量技能培训，教他们怎么飞无人机；而且要让无人机保持在视线范围内，有很多监管问题。最理想的情况是让它自主飞行，但目前世界上还没有任何司法管辖区批准自主无人机用于这类场景。所以这是一个很大的瓶颈。我觉得它的图像质量保真度很高，但要把所有这些障碍都扫清会很难。
+
+<details><summary>Original English</summary>
+
+A couple of options that I have are drone orthomosaic maps. If we could find a way to automate drone flights, we could go fly them around our pasture, take a whole bunch of pictures, get some very high fidelity, high resolution images of the grass that farmers could analyze. The problem with this is there's a lot of skill upgrade you need to do with the farmers to teach them how to fly drones. A lot of regulatory issues with keeping the drones in sight, and ideally this would be autonomous. And there currently isn't a jurisdiction in the world that has approved autonomous drones for these types of applications. So this is a really big bottleneck. I think it has pretty high fidelity in the quality of imagery, but is going to be a hard problem to solve in terms of actually getting all those hurdles accomplished.
+
+</details>
+
+卫星是我目前最喜欢的方案。有一家很酷的公司叫 Planet，他们每天都在以 1 米×1 米的分辨率拍摄整个地球。但这些卫星毕竟飞在很高很高的天上，很难看清一些你真正需要了解的信息，来做出那些明智的决定。
+
+<details><summary>Original English</summary>
+
+Satellites is my most favorite option today. There's a really cool company called Planet out there taking pictures of the entire globe every single day with a one by one meter resolution, but there's still those satellites really high up in the sky, and it's hard to tell some of the things you need to tell to actually make those educated decisions.
+
+</details>
+
+中间这张照片其实来自我密苏里州的一位朋友，他在 Missouri Lincoln University 当研究生助研。他的想法就是在一棵树旁边放一台追踪相机，再放个测量装置，让相机对着它拍，看看草相对于那个参照物长了多高，这样我们就有个参考点，能了解草长得怎么样了。
+
+<details><summary>Original English</summary>
+
+The middle photo here is actually from a friend of mine out in Missouri working as a research grad assistant at the Missouri Lincoln University, and this idea is just putting a trail cam next to a tree and some measuring apparatus that that camera can look at, and just figuring out how tall is the grass in relation to that particular object, just so that we have some sort of reference point that we can use to see how well the grass is growing back.
+
+</details>
+
+如果我们能把这个问题连同项圈的问题一起解决，我觉得就可以在这个闭环中间放一个 LLM，开始实现自主放牧作业。这意味着由 LLM 来决定任何一天动物下一步最好的去处。但这是一种多变量分析，需要 LLM 接收多种数据输入，包括动物目前的 GPS 位置、它们昨天在哪里、明天可能去哪里、该地区的干旱情况、整个农场各处的草有多高。而且它做决策不能只看一天一天的情况，还得看不同层面的关系。
+
+<details><summary>Original English</summary>
+
+If we can solve this problem along with the the the collar situation, I think there's a world here where we can drop an LLM in the middle of this loop and start to work on autonomous grazing operations. And so what this would mean is an LLM essentially making the next best decision on where the animals should be any given day. But this is a multi-varied analysis. This requires the LLM to have several data inputs, including where the animals are in GPS location, where they were yesterday, where they might go tomorrow, what the drought condition is in the area, how tall the grass is across the entire farm, and actually it has to make this decision not just on a day-to-day basis, but in varying degrees of relation.
+
+</details>
+
+比如，对某一只牛来说，下一个最好的位置在哪里？但从牛群与草场本身的关系、与整个农场的整体关系，乃至更广泛的整个生态系统的关系来看，下一个最好的位置又在哪里？所有这些要素都会相互反馈。如果你能优化整个全局，就能拥有一个生产力更高的农场，用更少的英亩养更多的动物。这样我们最终就能规模化，和育肥场模式竞争，用更少的草地养更多的牛。
+
+<details><summary>Original English</summary>
+
+So where's the best next place for a particular cow to be? But where's the best next place for the herd to be in relationship to the pasture itself, in relationship to the farm as a whole, and then more broadly the ecosystem at large. There's all of these components feed back into each other, and if you can optimize this entire picture, you have a more productive farm where you can actually have more animals on fewer acres, which is how we end up actually scaling to compete with the feedlot style where you can actually have more cows on fewer grass.
+
+</details>
+
+### 构建系统的三大障碍
+
+我们怎么解决这个问题呢？有几个组成部分。我认为要真正构建出这个系统，必须解决三个主要的障碍。
+
+<details><summary>Original English</summary>
+
+How do we solve this problem? There's a couple of components. There's three main blockers that I think need to exist in order for us to actually create this system.
+
+</details>
+
+第一个是构建知识库，这也是我在 Firecrawl 以及我的一个叫 Open Pasture 的开源项目里主要在做的事。想法是这样的：关于什么时候移动、为什么移动、怎么移动、移动的好处等等，大量知识目前都被锁在 YouTube 视频里。外面有一大群很酷的农民，我可以给你们列一大串频道，你们可以顺藤摸瓜看个不停——都是些在密苏里、田纳西、肯塔基的淳朴老哥，每天试着移动他们的动物，告诉你他们学到了什么、哪些物种最适合、你应该追求什么样的豆科植物，以及草场的生物多样性。这里面涉及很多东西，我们需要把这个知识库建起来。
+
+<details><summary>Original English</summary>
+
+The first one is building a knowledge base, and this is primarily what I'm working on at Firecrawl, and then an open source project I have called Open Pasture. The idea here is a lot of the knowledge on when to move, why to move, how to move, the benefits of moving, etc. Is all locked up in primarily YouTube videos. There's a bunch of really cool farmers out there. I can give you a whole bunch of channels you can go down rabbit holes on of just good old guys out in Missouri, Tennessee, Kentucky trying to move their animals every single day, telling you what they're learning, telling you what species are best for this, what lagoons are you want to aim for, and the biodiversity in your pasture. There's a whole bunch of things that go into this, and we need to build that knowledge base.
+
+</details>
+
+Firecrawl 是我用来收集这些数据的工具包，去抓取那些 YouTube 视频、抓取研究论文等等，归档并构建这个知识库；而 Open Pasture 就是我存放这些信息的仓库，让任何我觉得能用得上的农民都能免费获取。
+
+<details><summary>Original English</summary>
+
+Firecrawl is a toolkit that I use to actually collect this data, going out, scraping those YouTube videos, scraping research papers, etc. Archiving, building this knowledge base up, and Open Pasture is the actual repository I put this information in to make it available to any farmer I think that might be able to use it.
+
+</details>
+
+下一个要解决的是可视化层。关于草地，有很多要素需要了解，而农民目前主要是靠看着草场的直觉去获取。要弄清楚动物现在在哪儿、该去哪儿、你想让它们在哪儿，有两个最主要的东西值得测算：一是生物量，也就是实际上有多少草叶可供它们吃；二是从长期来看，这片特定草场的生物多样性如何。如果它们在某个区域过度放牧，就会导致冷季型、暖季型草类、豆科植物等比例失衡。理想情况下，你希望草场随着时间推移变得非常均衡、非常多样化，确保牛能获得所需的营养，这样你就不用再额外补充干草、铜、铝之类的东西。最理想的情况是它们直接从草里获取所有宏量营养素和微量营养素，变成一个完全不需要人工干预的系统。
+
+<details><summary>Original English</summary>
+
+The next thing to solve is the actual visualization layer. There's a lot of components we need to know about the grass that the farmers primarily getting out of the intuition from looking at the pasture. The two main things worth figuring out about the pasture, both where the animals are, where they should go, and where you want them to be, is what is the biomass, how much foliage actually is available for them to consume, and then long term, what is the biodiversity of that particular pasture? If they overgraze sections too heavily, they'll start to over-index on different types of cool season, warm season grasses, lagoons, etc. And ideally, you want a really rounded, really diverse pasture over time to make sure that the cattle are getting the nutrients they need, so you don't have to supplement with things like hay, copper, aluminum, etc. Ideally, they get all of the macronutrients and micronutrients from the grass itself, which becomes an entirely ideally hands-off system.
+
+</details>
+
+第三个障碍就是那些地理围栏公司，比如 No Fence、Halter。虽然我很欣赏他们在推动的技术，但我对他们有一个非常强烈的不同意见：要想用他们的软件，他们要求你必须买他们的项圈，而且你不能把自己的软件接入他们的项圈。从商业角度看，我理解为什么会这样；但从行业角度看，我觉得这真的太碍事了。
+
+<details><summary>Original English</summary>
+
+And then the third one is those geofence companies, so No Fence, Halter. While I appreciate the technology they're trying to push forward, I have a pretty strong disagreement with them, which is in order to use their software, they require you buy their collars, and you can't plug your own software into their collars. From a business standpoint, I get why this is. From an industry standpoint, I think it's really a pain in the ass.
+
+</details>
+
+我想在软件层面上做创新。我想把我的 LLM 预测出的 GPS 位置推送到这些项圈里。我不想依赖他们的软件来做这件事，因为我觉得没那么好，或者老实说，我觉得我能做得更好。
+
+<details><summary>Original English</summary>
+
+I would like to innovate on the software layer. I would like to push GPS locations to these collars that my LLM can predict. I don't want to have to rely on their software to do this because I don't think it's as good, or I think I can make it better. I'm going to be totally honest with you.
+
+</details>
+
+所以这场演讲的部分目的，其实是向台下各位发出一个行动号召：我需要有人帮我做一个项圈。它需要是开放的，API 需要是开放的。最理想的情况是一个现成的方案，用一些现成的零件就能拼在一起。
+
+<details><summary>Original English</summary>
+
+So a bit of the purpose of this talk is actually a call to action for you all in the audience. I need someone to make me a collar. I need it to be open. The APIs need to be open. Ideally, it's an off-the-shelf solution, some component parts that we can slap together.
+
+</details>
+
+农民们其实挺有拼劲的，喜欢自己动手做东西。大家对 John Deere 以及所谓的“维修权”有很多不满。所以我向所有可能对这个问题感兴趣的人发出请求：帮我设计一款专利开放、API 开放的项圈，这样我们就能在软件层面展开竞争，优化这个解决方案。
+
+<details><summary>Original English</summary>
+
+Farmers are pretty scrappy and like to build their own things. There's a lot of animosity towards John Deere and this sort of like right to repair. So my ask to anyone maybe looking at this problem is design me a collar where the patent can be open and the APIs are open so that we can compete on software and optimize this solution.
+
+</details>
+
+### 物种叠加放牧
+
+接下来我想稍微吊一下大家的胃口：这件事其实不局限于反刍动物。反刍动物是一类动物，比如牛、羊、山羊。它们都是反刍动物，吃草，然后在瘤胃（一个器官）里消化，所以叫反刍动物。但如果我们能在这些轮牧草场上叠加不同的物种，其实还能得到额外的好处。
+
+<details><summary>Original English</summary>
+
+The next thing I'd like to maybe tease you about is this actually goes beyond just ruminants. So ruminants is a type of animal: cows, sheep, goats. Those are all ruminant animals. They chew grass. They digest it in the rumen, which is an organ. That's why they're called ruminants. But there's actually an additional benefit we get when we can stack species on these pasture rotations.
+
+</details>
+
+这是一家叫 Pasture Bird 的公司，他们是我彻底迷上这个想法的重要催化剂。他们的做法是把普通的鸡舍装上大轮子，实现自动化移动，让它每 24 小时在草场上向前挪动自身宽度的距离。之所以能用科学的方法对鸡这么做，是因为鸡其实不是主要从草里获取营养，它们是杂食动物，不只是草食动物，所以你得用谷物饲料给它们补充营养。你只需要让鸡舍一寸一寸地在草地上移动，给它们提供肥沃的土地成长。它们粪便里的氮 actually 还可以当作肥料，滋养草地本身。
+
+<details><summary>Original English</summary>
+
+This is a company called Pasture Bird. They were a big catalyst for me to really getting obsessed with this idea. What they did is took your normal chicken house, put it up on big wheels, and automated the movement so it creeps its width every 24 hours across pasture. The reason you can do it this scientifically with chickens is because they don't actually get most of their nutrients from the grass. You have to supplement them with grain feed because chickens are omnivores, not quite just herbivores. So you can just inch this coop across the grass, giving them fertile land to grow on. The nitrogen from their droppings actually help as a manure or as a as a fertilizer for the the grass itself.
+
+</details>
+
+当你把反刍动物和鸡叠加在一起时，还有个额外的好处。如果你先让反刍动物过去，它们会把草的顶部吃掉，然后鸡跟在后面，把牛粪里的寄生虫啄出来吃掉。这会降低你整个农场的寄生虫负荷，从而减少为了保持动物健康而必须花的医药费。随着时间推移，你就会拥有更强健的种畜或繁育群体，动物会越来越强壮，需要的干预越来越少，可以放任它们自己吃草，最终长成肉。
+
+<details><summary>Original English</summary>
+
+And there's an added benefit here when you stack the ruminants with the chickens. If you run your ruminants first, they sort of cut off the top of the grass, and the chickens come behind them and peck out the parasites from their droppings, and it reduces the parasite load overall across your farm, which reduces the medication expense you have to actually pay to keep your animals healthy, and over time you have a more robust seed stock or breeding stock so that you can have stronger animals over time that require fewer interventions and can be left alone to just eat grass and turn into meat eventually.
+
+</details>
+
+所以我真的希望你们能从这场演讲中带走三件事。第一，我觉得我们需要去寻找那些庞大、真实世界中的物理问题，这些问题需要多变量分析，而不是简单的是或否的决定。外面有很多问题其实没有确定性的解。我听到很多工程师在讨论怎么把 LLM 变成确定性的流程，而我的观点是：其实有很多问题是你无法用确定性算法解决的，这就是其中之一。
+
+<details><summary>Original English</summary>
+
+So the three things I really hope you all take away from this talk is one, I think we need to find big, real-world physical problems that we can solve that require multi-varied analysis and not quite yes or no decisions. There are lots of problems out there that don't actually have deterministic solutions. I hear a lot of engineers talk about how we turn LLMs into deterministic processes, and my contention is actually there's a lot of problems that you can't solve with deterministic algorithms. This is one of them.
+
+</details>
+
+它是一个多变量分析。不存在唯一的“下一个最佳围场”，只有你认为它们该去哪儿的“最佳猜测”。我觉得如果我们能把这类多数据输入的系统拿过来，在中心放一个 LLM 去对数据进行推理，至少给出一个建议让人类去确认或否决，我们就能真正开始规模化这类系统。它们目前极大地受限于农民自身扩展劳动力和决策能力的能力。如果我们能解决这些问题，真的能给他们提供所需的工具来扩大规模，我希望未来所有动物都能在草地上养大。
+
+<details><summary>Original English</summary>
+
+It's a multi-varied analysis. There isn't a next best paddock to move to. There's just your best guess on where you think they should go, and I think if we can take systems like that, these multi-data input systems, and drop an LLM in the center to actually reason over the data and at least make a suggestion that the human can confirm or deny, we can really start to scale systems like this that are very much restricted by the farmer's ability to scale their own labor, their own decision-making power, and really give them the tools that they need to grow their operations to hopefully, I think, all animals could be raised on grass if we solve these problems.
+
+</details>
+
+最后一点，也许你们可以来帮我解决这些问题中的一部分。最核心的问题其实就是给 agent 提供它们所需的上下文：收集数据、打包数据，然后以 LLM 能够推理的方式呈现出来——而这正是我们在 Firecrawl 做的事。所以，你们的想法不够大胆。Firecrawl 正在构建 AI 的上下文层，我希望你们能来和我们一起构建。
+
+<details><summary>Original English</summary>
+
+And then the last one is is maybe you can come help me solve some of these problems. The number one problem is actually just giving the agents the context they need, gathering the data, packaging that data, and then presenting it in a way that the LLM can reason over, and that's what we do over at Firecrawl. So you're not thinking big enough. Firecrawl is where we're building the context layer for AI, and I hope you can come build it with us.
+
+</details>
+
+我们在招聘，这是我们目前所有的在招岗位。去我们网站看看，有合适的随时联系我。我们很希望能有更多的人来一起研究怎么从网上获取数据，解决更多这类复杂问题，并把这些数据作为上下文呈现给这些 AI agent。也许，我们就能让世界变得更好一点。
+
+<details><summary>Original English</summary>
+
+We're hiring. So here's all the job postings we currently have. Go to our website and be fine when it works out for you. Reach out to me. We'd love to have more people trying to figure out how we get data off the web to solve some more of these complex problems and present that that data as context to these AI agents, and perhaps we can make the world a better place.
+
+</details>
+
+我叫 Cody。Open Pasture 是我的开源项目，Firecrawl 是我日常工作的地方，这些是我的社交媒体账号。我待会儿会再留一会儿，很乐意跟大家多聊聊动物、牛、鸟之类的各种话题。非常感谢大家的到来。
+
+<details><summary>Original English</summary>
+
+My name is Cody. Open Pasture is my open source project. Firecrawl is where I do my day-to-day life, and these are my socials. I'll hang around for a little bit. I love to chat more about animals, cows, birds, all the alike. Thank you very much for coming.
+
 </details>
