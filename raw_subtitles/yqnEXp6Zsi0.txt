@@ -1,0 +1,1768 @@
+We made it. Right here, the end of 2026.
+It's been kind of a long journey.
+As you can see,
+as I told you a few days ago,
+we're still going on with the new
+studio build that you can see over here.
+And hopefully you'll see over time
+that in the background we'll just slowly
+accumulate gifts and swag from our guests.
+And that'll be nice to see
+for people who are following along.
+Today we're putting our Build in Public
+hat on with our friends from Supabase
+because we're going a little bit meta.
+I did a podcast recently
+with my good friend Gergely Orosz.
+That's how you pronounce his name,
+by the way. It's Hungarian.
+“Ger-gay,” not “Ger-glee,”
+of The Pragmatic Engineer.
+And he did a really good interview of me,
+which I'm very honored
+to be his last interview in 2026.
+So we'll publish an excerpt.
+Obviously, for the full thing,
+go over to his channel and check it out
+because it's much bigger than mine.
+We also cover how I published a book and
+we published the books at the same time.
+And then I've also just recently synced
+the audiobook on a word-for-word level
+and also did the website
+and open-sourced the entire book online.
+So you can go to read
+it at learninpublic.org,
+which is nice comparison
+to Build in Public.
+And it also covers some
+of my ideas on strategy,
+career strategy and tech strategy, which
+I think led to the start of Latent Space.
+So everything I laid out
+in 2020, I ended up doing
+in 2022 and 2023,
+created Latent Space and AIE.
+So we're going to do
+this episode in two parts.
+We're going to cut over
+to the Gergely episode to talk about
+the story of Coding Career
+and Learn in Public
+and how we came to make something
+like Latent Space and AIE.
+And then on the second part,
+we're going to review and recap the year.
+So we've prepared a list
+of the top episodes of the year.
+I want to give a few shout-outs.
+So I'll just get right into that
+at the end.
+Because this is the last episode
+of the year, I want to make one final call
+before you get back to work next year.
+This episode is brought to you
+by GiveDirectly,
+a nonprofit that lets you send cash
+straight to the world's poorest families.
+Juliano is nearly 70 and lives in Malawi.
+That's the country I went to
+and saw corruption at.
+He lost his father when he was a boy,
+and for decades it weighed on him
+that his dad never got a proper grave.
+Then GiveDirectly sent him cash,
+no strings attached.
+Juliano bought foods and essentials first,
+then a tombstone for his dad.
+There's no charity that does that.
+Only cash does.
+Trust people with cash and they'll
+spend it on what they need most.
+You should hear more stories
+at GiveDirectly.org/latent.
+And I think in this time of reflection,
+and reflecting on the good fortune
+that has come to us
+that are working with AI,
+I think we should also think about those
+less fortunate than us and in need.
+And we also care about giving efficiently,
+and I can't think of a better way
+to do that than to give directly.
+So go to GiveDirectly.org/latent.
+Let's get into the episode.
+How can you engineer your luck
+for your tech career?
+Few people talk about this
+and even fewer have a track record
+that backs up their advice.
+Today I'm talking with one such person.
+swyx is a software engineer who started
+the now prolific AI Engineer conference
+series and hosts the Latent Space Podcast.
+You started to write
+the Coding Career Handbook
+and that's actually how we met. Yeah.
+Online.
+This was famous.
+It had a rubber duck on it.
+The yellow rubber duck, I think.
+Yeah, honestly,
+one of the best branding moves.
+I don't know if you had a mascot
+for your thing. No, right? No.
+So you had a book at the same time.
+That was your first after Uber, right?
+I was building…
+I wrote the Tech Resume Inside Out. Yeah.
+Yeah, yeah, yeah.
+Because I think we connected,
+because both of us were offering
+advice to people in different ways.
+Yes.
+I want to quote a little bit
+from Learn in Public.
+There's this article which I think
+people should read because I feel
+a lot of your success comes
+from starting there.
+So I'll quote a bit.
+It says, most people
+learn in private and lurk.
+They consume without
+creating any themselves.
+What you do here is have
+a habit of creating learning exhaust.
+For example, write blogs and tutorials,
+speak at meetups, at conferences,
+make YouTube videos or Twitch streams.
+Avoid the walled gardens
+like Slack and Discord.
+They're not public. Start a newsletter,
+draw cartoons, whatever the thing it is.
+Make the thing that you wish
+you had found when you were learning.
+And I guess you did a lot of that.
+Yeah, so React TypeScript Cheatsheet
+was my first thing.
+In fact, you keep doing that, right?
+Yeah, you know,
+and it's just kind of like,
+if it's useful to you,
+it's probably useful to others.
+And one of your other famous essays off
+the back of the Learn in Public,
+which I love these mental models
+of just giving just tactical advice
+on how to get started and how to think
+about it and how to not get demotivated.
+How to Create Luck.
+It's a really good one. I'll link it.
+I've referenced it so many times, and I'll
+read just a few paragraphs from it.
+You wrote, my entire worldview changed
+when I realized that luck can be created.
+More precisely, you can actively
+create optimal conditions
+for lucky things to happen to you.
+The more I looked into this, the more
+I realized this is not only a new insight,
+but successful people have
+studied this for decades,
+and I'm just late to the party.
+What did you learn about creating luck?
+I consider it lucky
+that we're doing this podcast.
+There's no way to get on your podcast
+apart from you inviting people.
+But that was sown six plus
+years ago when we started out.
+And that's pretty lucky.
+A lot of people have
+this sort of binary thing
+of either you're lucky
+or you're not lucky.
+I'm lucky, that guy's not lucky.
+I had a friend actually when I was growing
+up who I thought was very lucky.
+Just anything he did, he would
+just randomly succeed and I would not.
+And I was like, okay, well,
+that guy has luck and I don't.
+And I think that is
+a very sort of fatalistic view.
+Well, there's nothing you can do then.
+The second level of luck is kind of more,
+you want to expand your luck surface area.
+That's another concept
+that people like a lot,
+which is, well, you get more lucky
+if there's more opportunity to catch luck.
+Like the catchment area for luck is wider
+if you do more things and you tell more
+people about the things that you did.
+I think the more interesting
+levels come in level three and four,
+where you start to pull
+luck towards you, right?
+Like where you start to be specifically
+prepared for a certain thing to happen.
+So the classic example
+here is penicillin, right?
+Like I forget the name of the guy
+that discovered it, but like he was doing
+a bunch of experiments. He noticed mold.
+He was like, hey, how come my bacteria
+isn't growing where the mold is?
+And he went and discovered it.
+That is considered lucky because the right
+mold fell into his Petri dish at the time.
+But what a lot of people don't know is
+that he had been looking for some kind
+of bacteria-killing enzyme for years.
+And so his specific preparation for
+that field enabled him to notice
+that mold killing the bacteria,
+where a thousand people also looking
+at the same thing would not have noticed.
+So that is more specific luck.
+The last form of luck
+is more magnetic luck.
+So instead of you happening
+to chance across it
+you have established
+so much of a personal brand
+or you've built such an inbound
+funnel that people come to you.
+I went for a year tweeting
+my JavaScript, TypeScript,
+React stuff and nothing.
+And it took until Dan Abramov
+from the React team picked
+up something that I did.
+Actually, it was exactly
+at JSConf Iceland 2018
+when they launched Concurrent React,
+where I did the first real breakdown
+of Concurrent React, just from someone
+sitting at home watching the live stream.
+And it was a pretty good enough breakdown
+that he signal boosted it to everything.
+And so when you pick up
+what others put down,
+more specifically what your mentors
+put down, then they take notice.
+And if you do a good job, then they'll
+circulate it with their friends.
+They will probably send you more work
+because they always have more work
+than they know what to do with.
+And if you do that enough,
+you become a collaborator,
+you can become a friend,
+and you can be a coworker.
+So that was like the four types of luck.
+When I rehash other people's ideas,
+which is a very common thing
+in creator circles, you try
+to put your own twist on it. Right.
+So that was like, for me,
+the twist on it was, okay,
+usually Marc Andreessen presents
+it as this of one, two, three, four.
+I don't remember the four,
+but I can remember two by two
+and I can remember the axes.
+And so I drew the axes.
+And you've also been pretty good
+at spotting trends somewhat early
+and writing them down.
+Or maybe you spot it at the same
+time as other people do,
+but you actually just write it down.
+And I think you've developed
+a knack for writing.
+And I want to talk
+about some of these trends.
+One of these trends that you spotted
+a lot earlier than it came is
+the Rise of the AI Engineer.
+So this was like maybe
+about three years ago.
+When like AI was ChatGPT,
+I'm not sure we even had Cursor Tab,
+but it was very super early.
+How did you spot
+that this AI engineer could be a thing?
+What tipped you off?
+And why were you so confident?
+Like when you read that article,
+I'm now reading it as like, duh,
+but back then, this was anything but.
+It was the most intentional
+thing I've ever done.
+Why is it so intentional?
+I spent two months writing that.
+I looped in Sarah Guo.
+I looped in Alessio, who was my co-host
+for the first two years.
+And basically every smart
+people I can think of.
+I was like, this thing
+is going to make my career.
+I know it's going to be.
+I bought the domain ai.engineer for $40K.
+I think that's the first time
+I've talked about the price.
+That's a big dice roll. For a non-dot-com.
+Well, I think like you got to make swings.
+And if you don't make swings,
+then you're not going
+to have outsized outcomes, right?
+And I think the last thing,
+I actually booked
+and organized the conference already,
+even before starting the field.
+And so I was pretty confident
+that this is going to work. Okay.
+So that is the level of commitment
+to write that article.
+So now let's rewind to the work, right?
+So the work, there's the short one and
+the long one. So I'll go to the short one.
+The short one was we organized
+a hackathon in February of 2023.
+So this is like two months after ChatGPT.
+Yeah, pretty much.
+It was going okay and we were showing
+off demos and all these things.
+And then I had this woman come up
+to me and say, like, I'm all in on AI.
+I'm so excited by everything that's
+going on here, but I'm not technical.
+What can I do?
+And I tell this story often
+because it was a really, like,
+one of those, like,
+you cannot do anything.
+You are at a complete mercy.
+And I couldn't tell her that because it's
+not the polite thing to say.
+It's like, oh, yeah, you can,
+you know, learn some tutorials,
+go to DeepLearning.AI.
+Nothing. Because like if you cannot code,
+you cannot go into the real details
+of like how the problems are constructed
+at a very, very simple level.
+You cannot do RAG.
+You are just at the mercy of software
+engineers who will run circles around
+you and be able to call these models
+100 million more times
+than you will, right?
+Like, so then I was like, ah,
+the amount of difference
+you see now between regular engineers
+who are working in normal software jobs
+and engineers that will be able to use AI,
+both using AI to improve their normal
+software jobs or building AI products…
+Building AI agents or any of that, yeah.
+This will widen a lot.
+Between that and publishing
+AI Engineer was about four months.
+I did a lot of work talking to people,
+talking to companies,
+and talking to builders.
+And I noticed a couple more attributes
+which increased my conviction.
+One, companies are trying
+to hire AI engineers
+and they didn't have a name for it.
+So it's like, give me CS degree,
+six years of experience in blah,
+blah, blah, stack,
+and then also dabbles with LLMs.
+They had this term
+prompt engineer at the time.
+Oh yeah, I remember.
+That was short-lived.
+People writing articles like,
+“Is prompt engineer the hottest job
+in Silicon Valley?” So they're just trying
+to hire this kind of forward-thinking
+person that is on top of things, right?
+That's the demand side
+on the labor market.
+The supply side,
+developers are also trying
+to differentiate themselves
+and trying to find their community.
+And so really AI Engineer is
+a Schelling point
+where you can use two words
+in the shortest amount of bits
+to identify yourself
+to solve demand and supply.
+And so clearly you have to go through
+a bunch of candidate names.
+People hated AI Engineer
+when I originally started it
+because why not Applied AI Engineer?
+That is more appropriate.
+Why not LLM Engineer?
+Why not blah, blah, blah.
+I listed at the bottom of the article
+about like 20 different alternatives,
+but you're going to gradient descent
+toward the simplest thing,
+which is AI engineer.
+And so, so I think that is one thing.
+I also think there's a second trend,
+which is that classical ML
+engineers were not crossing over.
+So it was not like
+I have 10 years ML experience.
+I know every detail of PyTorch and JAX.
+I know that every detail
+of like H100s versus A100s, whatever.
+And that translates to me
+building better AI applications
+or that translates
+to me building better agents.
+No translation actually whatsoever.
+But the application layer
+was also very important.
+And so I think it's very clear
+that the kind of people that do well
+in the AI application era or agents
+era would not be the kind of people
+that used to do well in ML.
+Especially if your entire thing was like
+you optimize fraud detection
+or you optimize credit card acceptance
+or recommendation systems,
+you actually did not transfer over
+to transformers very well.
+So that's the short form
+of why clearly there's
+a separation between AI engineer
+and the ML engineer.
+You've got a lot of passion,
+but also conviction. Correct.
+Because this is an investment thesis.
+Right? Investment thesis?
+If I were in a hedge fund,
+there's a stock that hasn't been traded
+that I know is undervalued.
+And then you...
+That's now worth 0.01. Now your trading
+background is coming back. Then I wrote...
+That was my research report writing why
+this is going to be more valued higher.
+And then you invest.
+Yeah, I put a buy rating on this thing,
+and then I also go into it.
+Yeah, well, for example,
+this is with AI Engineer, right?
+The conference series.
+You're helping the industry as a whole.
+That's the dream, yeah.
+And you can, you know, you and I have
+chatted a lot about like the role models.
+So yeah, I can go back to the longer form
+explanation or buildup of AI Engineer.
+Let's do it.
+Which is, doesn't take that long.
+But it really gives
+you the context of like
+how to be prepared to be lucky, right?
+Which is like a little bit
+the theme of this podcast anyway.
+I had seen various
+iterations of this already.
+And so this is just...
+This meaning? More of the same.
+So this meaning there's a general
+skill set of software engineering.
+And every now, every few years, we split
+off a new sub-discipline that becomes hot.
+Yep. Right?
+So... The mobile engineer, iOS engineer.
+You were a mobile engineer.
+I was React engineer. Yeah.
+There was the Kubernetes engineers.
+Cloud native, whatever.
+Cloud native, yeah. Data engineer,
+I was also briefly a part of.
+The part of my CV
+I don't really talk about.
+And now AI engineer.
+So it's very clear that,
+so when does this happen, right?
+It is basically when they start
+having a different language,
+different celebrities,
+different frameworks, different problems.
+So clearly that was going
+to fork off to its own community
+in 2023.
+And so I like saw that.
+I was like, okay,
+I've seen this four times now.
+And you didn't do anything about it except
+for participate in the past.
+And I've seen the founding
+essays of each of those waves.
+Not each of, I don't know
+if I've said each of, but like,
+you know, let's call it.
+So Max Beauchemin.
+He wrote The Rise of the Data Engineer.
+And I directly copied him and acknowledged
+him to write The Rise of the AI Engineer.
+Because that basically founded
+the data engineering field.
+And so as I understand you,
+you studied these things,
+you looked at them and you kind of like
+a little bit said like, okay, how can
+I engineer some of this?
+It's a bit artificial
+because those guys did not have
+the benefit of the previous generation.
+I did.
+And so it's a little bit fake.
+It's like, I'm trying to replicate
+their success and can I do it?
+And so there was a little bit of doubt in
+me of like whether or not I could do it.
+But, you know, I think,
+again, you have to try.
+And this is the phase,
+I guess, in the luck.
+Like, what phase are we at? Are you,
+like, more intentionally going to luck?
+Or are you trying to create
+the magnetic field, right?
+It comes towards you now.
+Yeah, yeah, yeah.
+You're trying to engineer this setup.
+I think I have fortune of having,
+building a platform,
+which is a community, right?
+So I am different from other creators
+in a sense that my actual
+output is creating a platform
+where other people can shine.
+Yeah. Whereas like, I actually...
+With the AI Engineer especially.
+With AI Engineer, but also Latent Space.
+A failure mode of AI is
+that all the knowledge resides
+in labs and everyone else is
+the permanent underclass.
+Yep. Okay.
+There's definitely a fear of that.
+The only model I've ever seen
+where this concentration
+is somehow diffused is GDC.
+So Game Dev Con, why is it so amazing?
+Because the AAA game industry is
+so close-knit and so competitive
+and so capital intensive.
+Yeah, they don't let anything out.
+And there's one event where
+they share their secrets.
+It's GDC. Why?
+Because one, they want
+to give back to the community.
+Two, they want to hire.
+Three, they want to brag.
+Something like that, right? Yeah. Okay.
+So the incentive structure is set up
+in the gaming industry such
+that the equivalent of the model labs
+of the gaming industry is the AAA studios.
+This is the only way to do this stuff.
+And it's the only way you as a new
+game developer can learn your trade.
+We need to do that in AI. I like it.
+And I love because we talked
+about this earlier,
+but this is the mission
+behind AI Engineer. Yeah.
+So you need to set up the incentive
+structure to put all the labs on an equal
+playing field, because otherwise
+they will just do their DevDay,
+Code with Claude, Google I/O, whatever.
+And they will never actually compete.
+And you have to make
+them compete by building
+that community where they share
+and hire and market, whatever.
+And it's the same.
+What I really love is
+that it's not a new model.
+Again, I'm just copy-pasting
+from things that already work.
+One thing I really picked up
+that you get a lot of inspiration
+and you do a lot of things from reading,
+looking, attending things
+that are not really your lane.
+In the sense of when you're
+a front-end engineer, you start
+to just get into an AI meetup.
+You went there even though
+you didn't belong there.
+Or when you're organizing AI Engineer
+or the first one, you went to different
+conferences which had nothing to do
+with it. Then you went to Game Dev Con
+as well, and you saw it for yourself.
+And I'm kind of wondering if more people,
+especially engineers
+or anyone working in tech,
+would do themselves some good to just go
+look at something else that is not tech.
+Anything. It could be a sports event.
+It could be like open a magazine
+that is not a tech magazine.
+Because you'll probably get
+some inspiration and pattern
+that we could bring over.
+Any last words of advice for listeners,
+particularly listeners, engineers
+who are a little bit worried about
+how all this is going, how fast it is,
+worried about how their skills,
+how their current position will…
+Is it going to exist
+in two years’ time? Yeah.
+So like I said, try to feel out
+the bounds of where you want
+to do things and you cannot
+and ask yourself really,
+really introspect on why you're not able
+to and try to build the solutions for it.
+You'll probably start doing
+something interesting immediately.
+All right, swyx, this was awesome.
+Yeah, thanks for having me.
+Okay, we're back in the studio
+with part two of this pod,
+looking back at 2026 in Latent Space.
+And I just had Astra pull up
+and tally some numbers.
+We had 134 episodes this year
+with 153 hours of content.
+And that is up from 50 in 2023,
+57 in 2024, 82 in 2025.
+So growing exponentially,
+I think some part of that,
+people have said
+and come up to me and said
+that they are fans of Latent Space,
+but they can't keep up.
+And that's something I'm planning
+to address in the new year.
+I have some ideas.
+I think that we're trying
+to cover AI, right?
+And AI is growing,
+so what are you going to do?
+And to some extent I think
+that other people are approaching
+the strategy of, okay,
+we'll just be really selective
+and only talk to lab leaders,
+and that's pretty much it.
+And we'll talk about only the big issues.
+But we are trying to be useful
+technical resources as well
+for engineers and founders.
+And I think that there's a role
+in the industry to be played for
+that that isn't being filled
+by basically anyone else,
+if we're being somewhat
+egotistical about that.
+But regardless, we can do our job better.
+Our production quality can be better.
+I feel embarrassed when we ship,
+but I still ship anyway.
+I'm really grateful to the subscribers
+and the sponsors that work
+with us regardless, even if we're not
+the most professional setup yet.
+We're increasingly putting
+a lot of effort into it.
+You should see the setup that's going
+on in the background over
+here with all the cameras
+and over there with all the equipment.
+We want to do a game show
+and a live production studio
+here to give you more shows.
+And that's a little bit of the behind
+the sauce as well on what's going on
+with Latent Space in 2027.
+More numbers.
+We have reached 565,000
+YouTube subscribers.
+Lifetime views of 7.5 million,
+200,000 active newsletter subscribers
+and hundreds of thousands
+of audio listeners.
+We don't really know because Spotify does
+the Spotify thing and re-hosts our audio.
+Whatever.
+We're not big.
+For those people who keep asking
+about why we don't publish video
+on Spotify, we want
+you to watch on YouTube.
+Why? Because it helps us
+to be discovered on YouTube.
+Spotify doesn't want that.
+And also we're in 48 countries
+and territories according to YouTube.
+So I don't know what
+that really maps out to,
+but if you're in a country
+that doesn't have access to this.
+It's one of the reasons
+that we're trying to do that.
+For better or worse,
+people put us on a ranking of number
+of brain cells required
+to listen to an episode.
+We're up there.
+And I kind of like it.
+I mean, we would be more
+popular if we were dumber.
+And a lot of people do explain
+things kind of talking down
+to you as far as their knowledge
+or whatever.
+I wouldn't say talking down.
+It's more just they're targeting
+a different level of audience.
+And that's fine.
+We need to appeal to researchers.
+We need to appeal to founders.
+We need to appeal to the top
+technical minds of every company.
+And so if I don't do that,
+if I go after a bigger audience,
+then I neglect those.
+And that's not what we're here to do.
+That's that.
+Relevant to that, I can also
+recap our top episodes of the year.
+I'll go in order.
+We'll flash them in here and then
+obviously you can look them up online.
+Our top episode of the year
+was Cerebras CTO, Sean Lie.
+We, well, not only did they IPO,
+they also had a lot
+of discussion of CS-4 and CS-5.
+They did a fantastic deal
+with OpenAI where they powered
+a lot of their ultra-fast inference.
+There's a lot of discussion about Hot
+Chips and Jalapeño, which we managed
+to do all that the day
+after Jalapeño was announced,
+which I think was really fun.
+I'm really grateful
+to Sarah and the Cerebras team
+for working with us to do that.
+Same with Jev.
+Diogo, you know,
+I happen to know and we did the very,
+very first Jev podcast in the world.
+And I'm very grateful
+for Diogo and Kay to let
+us have that opportunity.
+But I think it is also my responsibility
+because I know Diogo,
+because I understood
+System One models and people
+immediately went to criticize
+decision models and criticize a lot
+of the APIs and make competitors
+and not really understand that company.
+It was sort of on me to try
+to get that story out of him, and I think
+he trusted me enough to do that.
+And that's what I think we try
+to do with a lot of our founders.
+Other top episodes in quick order,
+Richard Socher with Recursive
+Intelligence, the Eureka Machine.
+And Periodic Labs with Doğuş and Liam.
+Anjney Midha, also with Periodic Labs,
+but also with OpenRouter.
+Mark Chen, Chief Research Officer
+of OpenAI on a very fun cooking episode.
+It's brilliant.
+Allen did a fantastic job.
+Allen really, really cooked
+on the cooking episode.
+We also had episodes, obviously,
+on Claude Code and Grok Bot,
+two of the biggest coding agents
+of the year and personal agents as well.
+Joon of Simile, also one of the top.
+Surprisingly controversial, I think.
+Occasionally YouTube gets
+the ire of some of the people
+who professionally hate AI,
+and that episode got the hate.
+I can see that maybe because they're
+replacing humans in surveys.
+But to be honest, who likes
+to fill out those surveys?
+And there's always going to be
+a place for humans in surveys.
+I mean, you know,
+Joon is basically providing
+a cheaper alternative to real humans
+who don't answer phone calls
+and don't fill out hour-long
+surveys about their life.
+And why should they?
+Right. So it's a very innovative approach.
+I honestly, again, I said it
+on this episode and I'll say it again.
+When you discover new scaling law,
+you should really go for it.
+And I think Joon realized
+it earlier than anyone.
+A lot of people praised
+the Smallville paper,
+but never really got
+the simulation thesis,
+which he and a bunch
+of others are now getting.
+And then finally, the OpenAI DevDay pod,
+which I think people
+really enjoyed as well.
+We try to have a really good
+relationship with all the labs,
+and I try to cover them fairly.
+We do DeepMind pods, we do SpaceX pods,
+we do OpenAI,
+we do Cursor and Claude Code,
+and we do Cognition and Factory
+and all its competitors.
+And I think I try to be as neutral
+and reflective of the industry
+metagame as much as possible.
+We have an editorial policy,
+we're just trying to cover.
+Companies, when they've reached some
+kind of breakout, usually Series B now.
+It used to be Series A,
+but there's too many Series As.
+And for those who are interested,
+I do have editorial disclaimers up now on
+the site that discloses my investments
+if I do have investments.
+And usually we acknowledge it
+on the pod as well.
+Regardless, I have not covered
+things where I am invested, but they're
+just not working out and not interested.
+So I will never sacrifice Latent Space
+for that because honestly,
+the money is not that big. Right.
+So as I think people get really hung up
+about vested interests
+and disclosures and all those things.
+And sure, I've done it.
+But also, it's not that big a deal, guys.
+Right.
+We were an audio podcast well
+before we were a video podcast,
+mostly because I really did
+not want to become a YouTuber.
+I think that YouTuber is
+a very specific job.
+It tunes for
+a very specific part of the algo.
+And it does tend to fry
+your brain or crowd out space
+for deeper technical discussion
+or founder coverage
+if you do everything that YouTube demands.
+And we have hired YouTube consultants.
+They have given us standard
+YouTuber advice and we've ignored it.
+And I know that our views are lower
+than they could be because of that.
+And I think we're happy with that.
+I think we want to succeed in our own way.
+I think we want your support to do that.
+We could use advice.
+I'm not above doing some tricks
+like making our thumbnails more
+interesting or whatever, right?
+One of my inspirations is Veritasium,
+who I know people have mixed feelings
+because he sold to private equity,
+but I think he does a good balance.
+He did a video about how he does
+the balance between clickbait
+and educational content,
+and we are educational content.
+And so check that out if you're interested
+in the sort of science of thumbnails
+or like what's the sort
+of 80-20 of doing what
+the algorithm wants and then doing
+what you're actually here to do.
+And I think that is something
+that we're following.
+I would like to start more of a fellowship
+around serious YouTube creators
+who are trying to produce educational
+content instead of brain rot.
+And hopefully there will be more
+of that in 2027.
+If you're in San Francisco,
+you want to join the YouTube
+Society of San Francisco,
+come check us out.
+So all I've just said is that actually
+our audio downloads are very,
+very different than the video pod.
+And you cannot see them
+because that's how podcasts work.
+They're distributed in private, right?
+But I have my stats and I can tell
+you the top audio episodes of the year
+and they're very different.
+One way to see public stats,
+by the way, is to go on to Snipd.
+Snipd is our friend and creator and guest,
+Kevin Ben-Smith, who created Snipd.com,
+I think still the top AI podcast player.
+We're friends with them.
+I'm obviously, fuck,
+I hate having to say this.
+We don't have investments.
+Why? They’re bootstrapped, okay?
+Like, shut the fuck up.
+Like, I just like them.
+I use them personally.
+That's it, right? Like, anyway.
+So Snipd has public Snip counts.
+And so you can see what
+the most popular podcasts are,
+what the most popular episodes are
+on Snipd by just scrolling
+the number of Snip counts.
+And I think visibility
+on podcasting is something I care about.
+And it's why we're
+investing more into YouTube.
+But I obviously also care
+about just the native
+RSS MP3 distributed form,
+which Spotify doesn't care about.
+So, top episodes of audio,
+Marc Andreessen,
+Autonomous Drones with Noah Smith, Extreme
+Harness Engineering with Ryan Lopopolo,
+Claude Cowork with Felix Rieseberg,
+Shopify, Jeff Dean, Notion,
+Vibe Physics with Alex Lupsasca.
+I forgot that we did Jeff Dean this year.
+That is still a crazy one that he did it
+with us and then also that he left for…
+left Google to start Discovery Loop
+and it's going extremely well.
+We're going to have some
+Discovery Loop episodes next year.
+I'm very excited about that.
+Okay, and in terms of our top
+articles of the year because we also
+have a decent writing segment.
+Actually, that's how a lot
+of you discover this podcast.
+How to Kill the Code Review
+was launched at the start of the year
+and still has not been topped.
+That is pretty much something that we
+ended up referring to again and again,
+most recently with the Atlassian CEO,
+Mike Cannon-Brookes,
+where we talked about how we don't
+want to turn off the dark factory.
+And I think that is something
+that a lot of people have come to.
+People have gone through the tokenmaxxing,
+the psychosis era of the summer,
+and now people are back to having
+some visibility on your code.
+I think that is really important.
+I also talked about why
+OpenAI should build Slack.
+We talked about adversarial world models
+from one of our guest writers,
+Ankit Maloo.
+By the way, we have
+a great guest writer program.
+Richard is now administering, which means
+that we actually respond to people.
+This is great.
+And we also try to surface
+really good articles.
+I think I would like
+for Latent Space to become a magazine.
+You know, one thing that I think
+I mentioned in the Gergely episode,
+which I am realizing
+that is my strength is
+that I try to build platforms where people
+that are not me can succeed as well.
+And I think we are more
+robust for it, right?
+Like you get more out
+of subscribing to one thing,
+whether it's AIE or Latent Space,
+because it's a stream of people's work
+that they think is their best work.
+And so I'm the curation layer for now.
+But I think that you need multiple voices
+so that you can start
+to have a bench of people that cover it.
+You saw how good our bench is becoming.
+We had the Handshake episode,
+which is basically the Avengers
+of Latent Space podcast hosts.
+We'll talk a little bit
+about that strategy.
+I'm getting a little bit ahead of myself,
+but I'm really happy about that.
+The last two popular
+posts of the year was about
+the Claude Code source leak.
+Remember that the source
+of Claude Code leaked and nobody cared.
+And then also Anthropic's
+agent autonomy study,
+which Anthropic puts out
+so much good research.
+You should read all of it. Also,
+you don't have time to read all of it.
+So we try to read it for you.
+And that brings us to our team,
+which has changed and grown.
+I should acknowledge for those people
+who've listened to us for a long time
+that Alessio left the pod this year,
+mostly due to personal reasons.
+He left very amicably.
+He's still texting with us.
+He handed over everything
+as much as needed.
+We wish him well on his new journey.
+I think he's moving out of SF, too.
+And we owe a lot to Alessio.
+We basically,
+when I was thinking about starting a pod,
+he was also thinking about starting a pod.
+So we were both hanging out
+in the Latent Space Discord,
+which is Discord first
+before it was a podcast.
+And I was saying like,
+yeah, well, you know,
+I'm looking for funding to start
+a pod and Decibel had funding.
+And I was like, okay, well, you know.
+I will bring the audience
+and do the publishing work.
+And they funded the studio
+and provided Alessio.
+And I think that was a really good
+relationship for a few years as well.
+And then we moved to Newton.
+We moved to Kernel.
+We had the Chroma studio.
+We've had so many.
+We've had more than one studio per year,
+which is very, very stressful as far
+as people trying to have
+a stable recording setup is concerned.
+But hopefully this is it for two years.
+It's been at risk already.
+So never say never.
+We are always looking for help.
+Okay.
+We are really grateful for him.
+I think that is great.
+But the other departure
+from the team is Allen,
+who you've seen on screen as well with
+the cooking show, but also off screen.
+He's mostly the producer.
+Sitting in the producer chair, making sure
+that we are recording audio and video,
+making sure that we're pulling up
+screens as and when they're needed,
+and making sure that guests have
+everything set up, making sure
+that after recording everything's
+properly uploaded and all that stuff.
+And then also even guiding through
+and editing and publishing everything
+and even sourcing guests.
+So the job of a producer
+on any podcast is super underrated.
+It spans so many things.
+I always wondered how to get one of those
+and Allen just kind of cold emailed me
+and said he wanted to do it.
+And so he took, he was with us for a year.
+He took us from wherever we're at,
+like 50K subscribers to now 500K.
+And now he's on doing other things.
+But we're really grateful to him.
+I'm hoping
+that the cooking show continues.
+It is definitely his baby.
+And I think we want to offer
+more innovative things like that.
+I think part of our job isn't
+just education, it's also entertainment.
+And so that mix,
+that ratio of edutainment
+right now for us is probably 95
+% education, but it could be 50–50.
+And that's more of like
+the dining episode.
+You saw our High Taste
+Testers pilot episode.
+You saw and maybe our game show
+might be coming up soon as well.
+So he's done a lot of really
+innovative work this year.
+I want to thank him for that.
+We have hired a new producer.
+You're going to meet him in a little bit.
+Yeah, the team's growing.
+So that brings us to the team.
+The 2027 Latent Space team is Vibhu,
+who has now taken over as
+the main co-host with me.
+We've also had Brandon
+and RJ on the Science Pod,
+who have now completed a full year
+with us and have launched some
+of the top episodes of the year.
+Let's do a brief interlude on the science
+pod because I forgot to do that as well.
+So the thing about science is
+that I don't know any science and it does
+require some grounding in usually biology,
+some physics, maybe some math, but really
+advanced degrees and,
+you know, so we have to get
+two PhDs to cover these topics because I'm
+not going to ask the right questions.
+And so RJ has been
+a friend for a long time.
+Brandon has been part of the community
+for a long time leading paper clubs on
+the bio AI papers.
+And both of them are really, you know,
+insightful people in their own right
+and I love talking with them.
+And so they started at NeurIPS last year.
+Recording outdoors in like
+the worst possible conditions
+and they've come through a long way
+this year and if you really appreciated
+their episode you should shout them out.
+This guy Jeff Huber just did
+publish his top 10 favorite
+podcast episodes of the year.
+Three of the pods were ours.
+So it was the AlphaFold pod
+with Pushmeet and Sal.
+It was the Periodic Labs
+pod with me and Brandon,
+with Liam and Doğuş, and a GPU
+for biology with Dyno Therapeutics,
+which we just put out recently.
+So that has a few less views.
+Other highlights that we really liked
+was Alex Lupsasca from OpenAI talking
+about how basically GPT-6 was able
+to completely recreate
+his original research
+and solve like, you know, quantum string,
+black hole theory, whatever stuff.
+And Lila Sciences,
+Viren Jain, and Multiply Labs.
+And so we are really grateful
+to build out and turn into
+a multi-show format.
+AI for Science was definitely
+like the next frontier.
+If you think about it, as coding gets
+solved, as knowledge work gets solved.
+You want to go into harder problems.
+And the best evidence
+for this is actually Artificial Analysis.
+If you look at our pod, we talked a little
+bit about how Terminal-Bench Science,
+the science benchmarks, are now 25%.
+They went from zero to 25 % of what
+frontier benchmarking looks like now.
+Why? Because most coding is saturated.
+It makes sense.
+I do think that it also means
+that we as an AI podcast have
+to evolve and recruit and make room
+and understand how to cover it
+because obviously there's
+a higher bar or a different community
+that is the AI for Science.
+And mostly actually my direction
+to RJ and Brandon is to try to do
+for our industry or this industry
+what we did for AI engineering,
+which is basically give it a name,
+give it a perspective, right?
+Give it a point of view, give it a job,
+whatever it is that we are then
+the world number one
+in because obviously we made it up.
+But I think the problem we have
+for science is because science is so big.
+Science is too big.
+How can one person focus
+on virtual cell biology talk
+to another person who's focused
+on quantum physics and black holes?
+They can because they're all nerds.
+But what is the common thread?
+What is the why now?
+Why not 10 years ago?
+And that's something that we're
+trying to explore as well.
+Regardless, I think RJ actually
+has really good thesis on
+what things are working now and as before.
+A lot of people are very excited
+about personalized biology
+and improved drug discovery.
+But in what process in the drug discovery?
+I think that is the key debate.
+We opened the show with I think this year
+talking about molecular dynamics.
+And personally for me, I would even
+listen back all the way to the podcast
+that we did with Priscilla Chan
+and Mark Zuckerberg of Biohub,
+which we've continued to have
+a very close relationship with.
+Brandon spoke at the recent
+Biohub launch as well this year.
+And I think that's really interesting,
+like the amount of impact
+that is not just money but health
+and lifespan and sickness
+and disease and cancer is
+so motivational for me
+that I almost don't care
+that it has less views sometimes.
+And because like it is more valuable
+to the views that do better.
+So we will continue to make room for that.
+And if you don't like it,
+you can skip it, but you should like it.
+Okay.
+The other new show that is an interesting
+one is the FDE show.
+And that is different in the sense
+that we don't own that show,
+we collab on that show with Basil,
+who is the host of Forward Deployed,
+his own podcast.
+We like what he's doing.
+He's a newer creator, so we kind
+of fund him and give him the space.
+And he honestly helps set up
+the studio as well.
+There's a lot of back and forth.
+So basically you'll see us intermingling.
+The idea is that we're
+becoming more of a network where
+there's a bunch of recurring
+guest characters.
+Some of our guests are our friends
+and they'll just come in whenever
+because they can.
+And hopefully you get
+to understand AI with us.
+You trust us to give you.
+What is important and what
+is worth paying attention to.
+And we will try to improve our own
+skills as well intentionally
+because I don't think
+you get there by doing
+this as a creator pursuit.
+I think you get there by sincerely trying
+to participate in this industry, right?
+Like the reason
+I care a lot about things
+or I know things is I am a builder.
+We're still building Smol.
+We're still building AIE.
+And out of my work comes insights on
+the industry that people
+who are professional,
+full-time documentary
+writers or YouTubers.
+Or even just podcasters,
+they don't get because they don't engage
+in the tools the way that we do.
+They don't talk to industry
+the way that we do.
+And that's fine. You can listen
+to us and you can listen to them.
+Same for science, right?
+RJ and Brandon,
+their day job is in Atomic,
+is in MiraOmics.
+And I think that is something
+that you only get from people
+who are professionally in this industry.
+They have stakes in the industry.
+They have known biases.
+And just you work around it, right?
+Like trust that we are here
+to genuinely try to learn in public.
+That is our goal.
+But you only get the real industry talk
+from people who are actually involved
+and people with no skin in the game
+also don't have any perspective
+that is battle-tested by real life.
+And so Basil is building a practice
+in forward deployed engineering.
+We did our very first podcast
+with Anthropic’s Ode,
+and I think we're going to do a lot more.
+FDE is one of the breakout
+jobs of the year,
+is the only job category that's
+growing faster than AI engineering.
+And if I'm being super pedantic
+about it, it's AI engineering,
+but applied, you know, to services.
+And I think that's fine.
+Lots of our listeners
+are FDEs and we love them.
+But again, I've never done the job.
+Basil is all about that.
+So we'll cover
+that a little bit more as well.
+I think I also want to talk about
+a little bit about behind the scenes.
+We've got two other staff.
+Alejandro does a lot
+of the editing over in Argentina.
+He is great and very much
+of a team player and team oriented.
+And a lot of the great intros that you're
+seeing on the YouTube now, it's all him.
+And Adlin is our new head of ops.
+And she just started with AIE Singapore.
+She basically rescued AIE Singapore.
+And then I was like, OK, well,
+I need someone like you to rescue us
+because we don't have
+our operations together.
+And I think that enabled us
+finally to take on sponsors.
+We have been sort of no
+sponsor for a long time,
+basically listener funded
+through donations on Substack.
+But I think that we not only want to work
+with really good sponsors
+that are coming inbound,
+I think that the funding helps us
+to produce a better show for you guys.
+And everything, you know,
+I'm not taking money from Latent Space.
+Everything that we're getting,
+I'm going to reinvest into the studio,
+make a better show, get better reach
+for the kind of stories that people want
+to tell and try to hire better as well.
+I think these are all things
+where like we care enough
+about making this into a...
+People call it a lifestyle business,
+but I think it's the mission.
+It's the one thing.
+I made Latent Space very separate
+from AIE because I'm never,
+ever going to sell Latent Space.
+Why? Because this is my personal
+project of covering AI
+and hopefully we will never
+run out of things to say,
+never run out of interesting
+incidents to cover.
+And have a growing community
+of supporters and staff and hosts
+and guests to lean on
+to tell the story live, right?
+This is an oral history
+of AI as it happens.
+So that's really it.
+I just want to introduce the team.
+You can see their photos here.
+And I think the last thing
+is also how we're using AI
+to make this AI podcast as well.
+I think there's a lot of slop.
+I've got to...
+It's hard because we're
+working on a time crunch.
+We are trying to ship on schedule
+and with a lot of players
+at stake, all that stuff.
+So I think the automation
+that is available to us now is better.
+But it's not perfect yet.
+So there's still a lot of manual
+effort that needs to be done.
+Just to give you an idea,
+I think I take roughly about four
+to five hours to publish an episode
+after it's approved by a guest.
+And that's too long.
+That's why we try to hire
+this new producer that's coming in.
+We have open-sourced a lot of the skills.
+So if you go on to my GitHub,
+swyxio/skills, you can see
+our video production skills as well.
+It's all there.
+That's how we do our overlays.
+That's what you're seeing
+on here right now.
+I'm just on my iPhone recording this,
+and I got my script here,
+my notes here, kind of yammering.
+And hopefully Astra does a good job
+of cutting everything up, which it can do.
+It has native audio
+and video understanding.
+So when I do this, that's a cut.
+And then I can restate myself,
+and Astra mostly gets it.
+Occasionally it does mistakes.
+I listen back to basically
+every single thing we ever ship.
+So I catch it in post and then
+I cut it out so most of you never see it.
+Smol is something that we've been
+mentioning on and off for a few years now.
+It is reinvented for this age
+of internal production.
+I basically run two small businesses
+and so Smol serves small businesses
+and it is now our internal Google Drive,
+chat system, podcast editing agent,
+blah, blah, blah.
+I don't think you're that interested yet.
+We're not launching it.
+So I'm just letting you know that that's
+how this thing is behind the scenes.
+It is pretty much we take all
+the video and audio
+from all these cameras
+and microphones up here
+and ship it into Smol.
+And we tell AI to edit it together,
+do overlays, publish
+to YouTube, full autonomy.
+I think that's not that interesting
+to you, except unless you actually do
+this, because some of the wiring is hard
+and some of the taste elements is hard.
+I think the process of aligning
+an agent and stress testing it,
+aligning it for hundreds
+of gigabytes of files and injecting
+context across our entire
+repository of previous episodes
+and references to tweets
+and blog posts and videos.
+That's super interesting
+for content factory.
+Harrison from LangChain talked a lot
+about how they do their content factory.
+And I think that is something
+that we are investing a lot
+in and I'm pretty open about.
+We want to scale without slop, right?
+I think that is something
+that I stated as our 2026 strategy.
+We've mostly done it,
+I would say, in a good way.
+So I like that.
+We've mostly kept to our words
+and the strategy has worked out.
+But we need a different strategy for 2027.
+I absolutely acknowledge that.
+Because I think the average listener
+and the average reader is struggling
+from content overwhelm.
+It is not just because it is
+so much easier to produce with AI,
+so there's a ton of AI slop.
+That's the lazy explanation.
+It is also just there is more news.
+There are more companies,
+there are more news.
+It's hard for people at OpenAI
+to keep up with OpenAI.
+So how do you expect anyone
+to cover the entire industry?
+Very hard.
+And I think for me, the general
+direction I'm leaning towards is
+making Latent Space useful for learning
+just in time rather than just in case.
+A lot of the normal subscription media,
+which is podcasts and newsletters,
+is learning just in case.
+You like this person's work,
+you like this company's work,
+you put in your email,
+you put in your podcast player.
+You see it on like a daily,
+weekly, monthly basis.
+And then you don't read it.
+And then you fall off and you discover
+new hotness and you go subscribe to that.
+And then you unsubscribe.
+And then it's this whole endless cycle.
+You never really get anywhere
+that is measurably increasing
+your permanent skill set.
+And I think that's something
+I'm trying to evolve.
+We've transcribed every AIE talk. We're
+going to do the same with Latent Space.
+But also I want
+to build up the Latent Space
+so the knowledge base may be exposed
+as an MCP and an agent that you can access
+so that you can pull it
+in whenever you want.
+The source material is going to be there.
+We're not stopping with any
+of the original source content.
+But I think we can post-process.
+And make more consumable
+a lot of these ideas and insights
+with more work on our end.
+So we have hired Rhys
+who is going to be working
+on our AEO but also our other
+software efforts hopefully.
+We need more software work
+inside of Latent Space as well
+to make it more consumable
+by agents and humans.
+So that's the long ramble for 2027.
+Basically, I've recorded
+a second podcast here.
+The last thing I'm going
+to ask is we've given
+you all this content mostly for free.
+We would love a minute back
+to rate us on Apple Podcasts.
+It really does matter for rankings
+and rankings really do matter
+for discoverability.
+That really does matter.
+For our guests that we can book,
+that really does matter for our sponsors
+to help us fund the show.
+So leave us an Apple Podcasts review.
+I want to shout out a few people
+who have left us good reviews.
+GoDjMike, who just said, nice
+to hear a truly technical podcast.
+Willm50, who said, I pretty much walk away
+from every show with something I can apply
+with in my work. That's great.
+That's our goal.
+News you can use. Yeah.
+And Jess Martin, this is a friend,
+so thanks Jess for listening in.
+He appreciates the depth and the breadth.
+And that is something
+that we try to balance as well.
+And also we hear.
+I see a lot of complaints
+about talking like insiders,
+talking about this terminology
+that we don't explain.
+I'll say briefly in our defense, you guys
+are smart enough to figure it out.
+Google is your friend, ChatGPT
+is your friend, Claude is your friend.
+So I'm not too concerned about it. Maybe
+we can slow down and pause and explain.
+And I mean, if you actually watch,
+like sometimes I do that,
+like the guests will start on a thing
+and I'll say like, well, here's the thing.
+Do you agree with it?
+Or I ask them to explain with it.
+Sometimes I like having
+differences in opinion.
+So I will…
+Be the straw man. I'll say, like,
+here's what most people think.
+Can you correct me?
+And the guest will correct me
+and then we'll learn from the difference.
+And I think that is a better way
+of introducing this terminology.
+But at the end of the day,
+one of our goals is to immerse you.
+Right. A lot of AI podcasters
+surprisingly don't live in SF.
+And unfortunately, AI is very,
+very San Francisco centric.
+I pay taxes and pay stupidly
+high cost of living to live here.
+So that we can immerse.
+And I think part of it is to export
+the culture to the rest of the world,
+to the 48 countries they're in,
+to help you understand what's going on.
+Because then you can plug into
+the conversations that are online.
+You can get hired by these companies.
+You can market your stuff
+to them, whatever.
+And I think it's very important
+to immerse, including when learning
+a foreign language, like this is a foreign
+language, this is a different culture.
+Like AI engineering,
+I've always said to be an exercise
+of anthropology as well as it is
+a technical differentiation.
+And I think that every society,
+every social subgroup develops its
+own language, its own references,
+its own jokes, its own celebrities.
+And its own acronyms and jargon.
+And I'm not scared about
+that and neither should you be.
+We are always open to better
+tooling, better feedback.
+But I'm always going to keep pressing
+on to represent the frontier. Right.
+Because I think that other people can
+explain to you those terminologies.
+You can research for yourself.
+As long as we try to accurately reflect
+the frontier, you can figure out the rest.
+So.
+Leave us Apple Podcasts reviews.
+That's the only ask, basically.
+I'm going to end with something
+that Andrej said about just online
+public discussion of AI.
+I think there’s not enough spaces
+to discuss AI topics
+and particularly technical
+topics well and have
+a sort of default positive assumption
+of intents, of collaboration,
+of teaching, of not looking down
+on you if you don't know a thing.
+And yeah, like, I won't apologize
+for using jargon, but also
+I won't look down on you for not knowing
+something that you have no way of knowing.
+So what I basically am envisioning
+for a future Latent Space,
+which we haven't done yet, so cannot
+claim victory, is somewhere between
+the cacophony of Twitter and the cloisters
+of Anthropic Slack.
+So a lot of reason that people will join
+Anthropic is to read Anthropic Slack,
+right, where people have very,
+very thoughtful essays in Slack.
+That's presumably where Andrej
+spends most of his time now, and not
+on Twitter. And then there's Twitter,
+which is publicly available,
+people yelling at each other
+for all sorts of things.
+And I think that's also useful
+because people need their most
+public thoughts to be dissected,
+taken out of context,
+criticized, built upon,
+agreed with, promoted,
+all that's good stuff.
+So I want to help people.
+Learn just in time and not
+to doom scroll all the time,
+not to get caught up too much in drama.
+Although drama is valid and sometimes
+is justified and will happen.
+But we want to create more of a platform
+where people can learn
+and be useful in their work.
+Ultimately, News You Can
+Use is our North Star.
+I've said this to everyone
+on the team and we'll continue
+to try to push for that.
+We're three years into this journey
+and I don't know everything
+that I'm doing
+and I appreciate the advice.
+The best way you can leave that advice?
+Apple Podcasts.
+So go ahead.
+And YouTube.
+YouTube. We like YouTube.
+So that's where it is.
+We are going to continue to innovate
+for you, working really hard for you.
+I mean, we work all hours
+on this thing, man.
+And it's been such
+a privilege to work on it.
+I hope we'll see you in 2027.
+Happy New Year.
