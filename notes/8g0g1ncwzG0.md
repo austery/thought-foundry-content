@@ -6,130 +6,256 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=8g0g1ncwzG0
 speaker: AI Engineer
 tags:
-  - workflow-engine
-  - state-machine
-  - deterministic-systems
+  - ai-workflow
   - compliance
-  - llm-architecture
-title: 受监管行业的可靠 AI 工作流：在确定性控制与模型判断之间划清边界
-summary: 在金融资产管理与保险等强监管行业，单纯追求模型智能或僵化死板的规则引擎均无法落地。Perpetual 技术总监 Karthic Rao 提出，高可靠系统的核心在于明确划分界限：由确定性状态机严格掌控流程控制、副作用与审计存证，仅在非结构化解释与评估节点引入轻量模型。通过语义图编译、强类型行动契约与人类审核闸口，Perpetual 实现了 95% 任务由轻量私有模型承载，兼顾合规安全与工程化落地。
+  - llm-optimization
+  - enterprise-architecture
+title: Karthik 探讨在受监管金融领域构建可靠智能工作流的边界
+summary: Perpetual CTO Karthik 提出在金融与财富管理领域构建 AI 工作流时，需划定确定性与智能的边界。确定性掌管控制流与副作用，智能仅用于解释与判断，以此在满足合规要求的同时最小化对大型语言模型的依赖。
 insight: ''
 draft: true
 series: ''
 category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Karthik
 companies_orgs:
   - Perpetual
 products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 破除虚假对立：受监管行业 AI 落地的四大现实约束
+大家好，我是 Karthik，Perpetual 的 CTO。在这次演讲中，我将讨论如何为金融、财富管理和保险领域构建既可靠又智能的工作流。在受监管的领域中，工作流必须足够可靠，以满足监管标准，同时又足够智能，以应对现实世界的复杂情况。在金融和财富管理等领域，这既是一个技术问题，也是一个合规问题。可靠性和智能并不是对立的。由你决定在两者之间划定怎样的边界，而这正是本次演讲的重点：决定这条边界在哪里。对我们来说，这不仅仅是一个思想实验，而是一个会带来严重后果的问题。
 
-在金融、财富管理与保险等强监管领域，工作流程既需要极高的**可靠性**（Reliability）以满足合规审计标准，又需要充分的**智能化**（Intelligence）来应对现实业务中的非结构化模糊性。许多人误以为这两者是不可调和的矛盾体，但真正的关键在于工程架构上如何界定两者的边界。
+<details><summary>Original English</summary>
 
-**Perpetual** 作为一家通过并购传统资产管理公司并通过 AI 提升生产力与利润率的机构，在将人工智能深度嵌入生产系统的过程中，提炼出了金融资产管理业务必须面对的四大核心特征：
-* **业务高度复杂且具备动态性**：真实流程无法提前静态写死所有分支，需要根据运行时上下文动态生成策略；
-* **数据严格保密**：金融敏感数据要求系统架构必须支持平滑迁移至完全私有化部署的模型（Private-Hosted Models）；
-* **合规与法律责任沉重**：在严监管环境下，违规不仅是一份报错日志，而是伴随严厉的法律制裁与财务后果；
-* **执行必须兼具高确定性与可追溯性**：关键控制流与副作用必须是绝对确定性的。
-
-当前大型模型实验室的主流论调往往是“燃烧更多 Token、赋予 Agent 更多自主权”，但在金融等垂直行业，Token 最大化是一个虚假目标。最聪明的系统设计应当是**最小化使用模型智能**：构建以确定性状态机为骨架的基础系统，仅在真正需要非结构化判断的极少数节点审慎地引入模型。
-
-<details>
-<summary>Original English Source</summary>
-
-你好，我是卡尔蒂克。技术总监永久。在此演示文稿 I 我会告诉你关于创造可靠的以及知识分子工作流程财务、管理资本和保险。在受管制区域工作流程有足够了可靠，因此回答规范标准和与此同时相当知识分子，在……工作实际情况，例如：这里是金融领域资产管理。这造成了两者技术问题所以问题就在这里。遵守监管要求。可靠性和智力并非相反的事物。只有你才能决定。界限在哪里他们，这就是这件事的意义所在。对话——关于确定位置这条边界线就在这里。为了这对我们来说并不容易。一个思想实验，以及这个问题后果严重。Perpetual 是一家拥有资产管理发展通过吸收。我们我们收购现有产品传统公司资产管理并最大限度地发挥生产力和利润借助人工智能。资产管理——它是可调节的行业，而这正是我们所处的领域。我们正在将人工智能应用于真正的工作。一切这段对话基于发展考虑到这些因素限制。工人金融和流程资产管理有四个功能，以及每个功能他们中的一些人指导一种建筑方向。首先，它们很复杂，需要策略以模式执行实时地，发展程度过程。你不能提前把每个步骤都写下来。其次，数据因此属于机密。你需要一种方法完全转会这些过程私人托管模型。第三，在严格监管违规区域政治——它不是只是一份关于……的报告错误。这有后果严重。因此，第四，执行必须极其可靠并且是确定性的。增加智能只有在它真正所在的地方需要判断在执行过程中，以及最小化对 LLM 的依赖在其他情况下。人工智能传播受监管行业但还没到那儿。共识建筑，提供高可靠性最低限度使用 LLM 智能。蒂姆有时来自开发人员大型实验室大多听到差不多就是这样燃烧更多代币。但在受监管行业代币最大化这是一个虚假的目标。这些任务接近主要的。你可以提前计划好它们并以此为基础进行建设巨型汽车各州，哪个你只需要一点点智慧导航。多数简单步骤跟随下一个节点。仅在少数地方决策该模型选择开发选项事件。真聪明发展方法是使用最低智力而且是故意的。
+Hello, I'm Karthik, CTO at Perpetual. In this presentation, I'll talk about building workflows that are both reliable and intelligent for finance, wealth, and insurance. In regulated domains, workflows must be reliable enough to meet regulatory standards while still being intelligent enough to handle the real world. In fields such as finance and wealth management, this presents both a technical and a compliance issue. Reliability and intelligence are not opposites. It is up to you where you draw the boundary between them, and that is the point of this talk: deciding where that boundary lies. For us, it's not merely a thought experiment, but a question that surfaces serious consequences.
 
 </details>
 
-### 从一句话看现实复杂性：W-9 表格背后的不确定性陷阱
+Perpetual 是一家财富管理整合收购公司。我们收购并运营传统的财富管理公司，并借助 AI 最大化它们的处理能力和营收。财富管理是一个受监管的行业，而这正是我们在生产环境中构建 AI 的领域。本次演讲中的所有内容，都基于在这些约束条件下进行构建的实践。
 
-为了理解真实业务的严苛挑战，可以参考财富管理中的一个典型日常场景：理财顾问对其助理随口交代一句——“请帮我填写哈珀先生（Mr. Harper）的 **IRS W-9 表格**（美国国税局纳税人识别号与证明表格）”。
+<details><summary>Original English</summary>
 
-表面上看，这是一条极其简单的日常指令，但当真实的人类助理介入执行时，背后牵涉的隐性复杂度会迅速爆发：
-1. **获取最新模板**：助理需要从企业档案库或 IRS 官网精准定位并下载最新的合规 W-9 模版；
-2. **消除实体歧义**：助理登录内部会计与客户管理系统检索“Harper”，发现系统中存在三个不同的“Harper”家族客户。此时助理必须回溯并向顾问确认究竟是哪一位客户；
-3. **跨系统数据拼接**：确定客户后，助理需要调取该客户的税务档案与历史签署记录，提取地址、社会安全号（SSN）或雇主识别号（EIN），并逐一比对格式；
-4. **人工审批与外发**：生成填写完毕的 PDF 文档并起草外发邮件，但在任何内容发送给客户前，必须经过严格合规审核；
-5. **异步状态轮询与催办**：发送电子签名链接后，若客户在一到两天内未签署，助理需要按策略发送提醒；
-6. **归档与审计闭环**：完成签署后，文档归档入库，触发内部确认通知，并在次日早会上向顾问汇报最终状态。
-
-短短一句话的指令，在现实中演变为跨越数天、交互多个孤立系统、依赖双向确认的复杂长周期流程。目前市面上的自动化工具往往两头受挫：硬编码的传统流程图无法处理非结构化歧义与动态意外；而完全由自主 Agent 驱动的设计，则因为黑盒与幻觉风险，根本无法通过合规团队的审批。
-
-<details>
-<summary>Original English Source</summary>
-
-让我们加强这是一个例子实际工作管理流程资产。金融的顾问转向他助手说一个短语：“填写表格”先生的 IRSW-9 表格《哈珀斯》”。对于一个人这是一条简单的指导原则。看看这是什么。实际上发射，当一个人开始执行它。它这项任务有困难之处远远超出什么的局限性似乎是第一个看法。第一的助理发现记录中的 W-9 表格公司或美国国税局网站。然后他们寻找先生。哈珀在体制内会计和查找三户人家哈珀斯。所以他们致电顾问：“哪位哈珀？”“如何明白了它的意思，意思相同，以及数字本身。作为仅表格它已装满。已发送至电子签名。如果客户不标志一两天，助理提醒又是他。后他们正在签约他们提交了一份文件对于客户而言，发送确认和更新信息顾问下一个每日会议。一句话来自一位顾问变成持续过程几天，涵盖数天系统，等待两个人们反复返回开始。看，这里面隐藏着什么？一句话。不确定性必须消除。采集数据。协议以天为单位修订周期固定证据基础在最后。工具自动化工作流程存在，但它们很少应对这种复杂性和歧义现实世界。固定流程图第一次尝试就失败了同样的障碍，但是缺乏可靠的会计系统整合与能够即兴发挥，是究竟什么不能批准合规性团队。一种方法崩溃不确定，另一个是不可能的批准不他们并没有决定这里面隐藏着什么？短语。那么，我们该如何处理这件事呢？该如何处理这个？时髦这种方法更机构和最佳模型。委托代理人完成所有任务等到下一个该模型将会成功可靠的。反射答案，尤其是在受监管公司，—对面的。较少的机构，更多规则。全部块和严格规定方方面面。两个都选项均为错误。
+Perpetual is a wealth management rollup. We acquire, running traditional wealth management firms, and we maximize their throughput and revenue with the help of AI. Wealth management is a regulated industry, and that is where we build with AI in production. Everything in this talk is grounded in building for those constraints.
 
 </details>
 
-### 核心分工原则：确定性控制流与模型语义评估
+金融和财富管理领域的工作流存在四个事实，每一个事实都将架构推向同一个方向。第一，它们很复杂，随着流程的推进，需要运行时的策略。你无法事先为每一条路径编写脚本。第二，数据很敏感，因此你需要一条路径，将这些工作流完全迁移到私有化部署的模型上。第三，在高度受监管的行业中，违规不是一个 bug 报告，它会产生严重的后果。因此，第四，执行必须高度可靠且具有确定性。只在真正需要运行时判断的地方注入智能，在其他所有地方尽量减少对 LLM 的依赖。
 
-解决这一困境的答案并非走向“全盘自主 Agent”或“死板硬编码规则”这两个极端，而是基于清晰的工程隔离原则：
-* **确定性系统（Determinism）**：全权掌控**流程控制流**（Control Flow）、**副作用**（Side Effects，如发送邮件、调用电子签署、写入数据库）以及**审计证据链**（Evidence Base）。系统明确知晓每一步状态转移逻辑，任何真实世界的副作用操作都必须受到严格审计与生命周期监管；
-* **人工智能（Intelligence）**：仅负责**语义解释**（Interpretation）与**状态评估**（Evaluation）。例如解析人类模糊的口头指令、从凌乱的文档中提取关键字段、评估客户回信是否完整回答了问题。
+<details><summary>Original English</summary>
 
-在这种架构下，模型永远不直接触发业务副作用。模型返回的结果经过确定性系统的裁判逻辑（Judge），若发现不确定性或缺少信息，确定性系统会递归生成局部的受控子计划（Bounded Sub-plan），或强制触发人机协同断点。
-
-<details>
-<summary>Original English Source</summary>
-
-在受监管行业可靠性取决于你从哪里在两者之间画一条线他们。各部分之间，应该是什么确定性的，以及那些才是真正的需要做出判断。就是这样。原则。决定论控制流量管理、证据以及副作用效果。什么进一步推进，我们知道该怎么做。我们知道的一切改变世界，就像录制好的录音已发送邮件或填写完整的表格。情报提供解释和评估。阅读模糊的说明，选择助理，理解客户反馈模型响应问题，以及确定性系统判定与此有关答案——以及这个互动是递归。判断力可以打开一个新的，一个较小的计划重新编译，有限且变得确定性的。你你马上就会看到了。以身作则采取进一步行动。限制他们之间——仅此而已。设计。事情就是这样。
+Workflows in finance and wealth management come with four facts, and each of them pushes the architecture in the same direction. First, they're complex, and they need runtime strategies as the process unfolds. You can't script every path in advance. Second, the data is sensitive, so you need a path to move these workflows entirely onto privately hosted models. Third, in a highly regulated industry, a policy violation isn't a bug report. It has severe consequences. So, fourth, execution has to be highly reliable and deterministic. Inject intelligence only where runtime judgment is genuinely required, and minimize reliance on LLMs everywhere else.
 
 </details>
 
-### 语义图编译与强类型契约：防止模型越界的引擎架构
+AI 正在受监管的行业中普及，但对于如何构建一种架构，既能提供高可靠性，又能最少地使用 LLM 智能，目前仍没有共识。与此同时，开发者从大实验室听到的大多是如何消耗更多 token。但在受监管的行业中，最大化 token 消耗是错误的目标。这些任务接近封闭域。你可以事先把它们规划好，构建成一个庞大的状态机，而这台机器只需要一点点智能就能在其中导航。大多数步骤只是沿着下一条边推进，只有在少数几个判断点，模型才会选择一个分支。因此，明智的构建方式是最小化并有目的地使用智能。
 
-在 Perpetual 构建的工作流引擎内部，业务请求的处理被严格划分为**语义解析**与**静态编译**两大阶段：
+<details><summary>Original English</summary>
 
-1. **语义图生成（Semantic Graph）**：当输入自然语言请求时，规划模型（Planner）唯一的职责是进行语义广播，将指令转化为一张包含意图、实体、事实、制品、事件与约束的**语义图**（Semantic Graph）。图中的每个节点必须保留溯源指针，映射回用户输入的原始文本词句；
-2. **确定性编译器（Deterministic Compiler）**：语义图输入给完全确定性的编译器，该编译器内部**绝不调用任何模型**。编译器通过 11 个确定性检查阶段将语义图转化为不可变的执行计划，并计算出唯一哈希值（Hash）。编译器只给出三种裁决：**有效（Valid）**、**需澄清（Requires Clarification）** 或 **拒绝（Rejected）**；
-3. **封闭域行动契约（Action Contracts）**：系统预定义了 42 种强类型的行动契约（涵盖表格、文件、电子邮件、签名请求、日历以及人工介入环节等），并在引擎核心、后端和前端完全同步。模型只能请求契约库中已批准的安全动作，一旦规划器请求了语法字典之外的未定义动作，编译器会立即抛出安全错误（预置了约 40 种安全失败分支）；
-4. **语法自动补全与确定性插桩**：针对计划中的副作用（如起草邮件、生成 PDF、等待客户回执），编译器会依据合规合同自动在流程图中插入审计与质检节点（如虚线标注的验证与评估步骤）。这些节点并非来自 LLM 的自由提示，而是语法契约强制要求生成的控制流。
-
-<details>
-<summary>Original English Source</summary>
-
-在发动机中工作工作流程，我们创造的。请求已收到规划师。它模型调用及其唯一的任务——广播。她生成一个类型语义图意图、本质、事实、文物、事件和限制其中每一方基于词语请求所有成立歧义。每个节点指的是回溯他所说的话源自。这张图表落入编译器，它从不导致模型。11 确定性舞台将图转换为实施计划或被阻止错误。只有三个判决：有效，需要澄清或被拒绝。选择助手返回为问题，而不是方法假设。计划是编译，不变的被他固定哈希。模型执行翻译。计划正在制定中。编译器检查计划一致性语法和允许的字典为了采取行动。42 种类型行动契约：表格、文件、电子邮件，电子邮件签名、日历和人类发育阶段。每个所请求的行动规划师，有回答合同。这里填写表格找到自己的合同和固定的。如果策划者问道不属于以下情况的行为语法，或设置好它错误的，编译器拒绝它是。大约有 40 个安全的方法失败：来自循环图表不支持的操作。同一个合同摘要固定在发动机内，后端和界面用户。所以，这三个组成部分理解相同该行为的意义。那给你一个封闭的领域。该模型可以只问这一点公司已知的信息注意安全。这里编制计划申请 W-9 表格。发送给客户表格，等待返回，检查一下。节省。前某些事情即将开始，对方表示同意。计划本身。寻找表格，准备它填充客户，生成 PDF 文件起草信。起草选秀是一项挑战模型，所以它紫色高亮部分。发送是行动检查点。任何东西都不会离开公司。直到一个人批准此具体字母。然后计划就此搁置回答，并在过程中法官介入了她的案件。评估。已收到表格正在审核中。如果匹配，它正在被存档。通过另一个网关。否则，计划启动。多次上诉。现在来看……虚线步骤。PDF 生成，文件附件，响应评估。计划者从不我没问他们。语法添加了它们，因为他们要求这样做合同。在此等待的故事批准和重复请求占据了更大的空间工作的一部分。这里它们是计划中的节点，而不是提示。
+AI is spreading through regulated industries, but there's still no consensus on an architecture that gives you high reliability with the least use of LLM intelligence. Meanwhile, most of what developers hear from the big labs is how to burn more tokens. But in a regulated industry, token maxing is the wrong goal. These tasks are close to main. You can lay them out in advance and build them into a massive state machine, and that machine needs only a sprinkle of intelligence to navigate it. Most steps just follow the next edge. Only at a few judgment points does the model pick a branch. So the intelligent way to build is to use intelligence minimally and on purpose.
 
 </details>
 
-### 人在回路与副作用隔离：哈希校验与异步状态机
+### 以 W-9 表格为例
 
-在真实执行阶段，引擎由确定性状态机严格调度，确保合规与安全边界万无一失：
-* **超时与降级策略由确定性规则裁决**：异步等待响应（如等待客户回传表格）默认设置了 72 小时的超时窗口（支持配置为数分钟至 30 天）。一旦超时触发，决策流由预设的确定性合规规则驱动，而非交由模型随机发挥；
-* **内容哈希绑定与人工审批闸口**：对于任何外发动作（如邮件发送或电子签章），系统设立了强制性的**行动检查点**（Action Checkpoints）。人工批准时，审批动作会与外发内容的具体数据哈希强绑定，在真实发出的最后一毫秒对哈希进行再次验证，确保内容绝无篡改或未审先发；
-* **局部裁决与子计划迭代**：当客户只回传了部分材料时，评估裁判会将该步骤标记为“部分完成”并进入阻塞状态，等待人工确认。确认后系统才会派生出受控的子计划进行补全，父级已固化的批准链条绝对不受影响（最多支持 5 轮受控重试）；
-* **副作用生命周期管理**：所有与外部现实环境交互的副作用都具备独立的状态生命周期（准备、已发送、已成功、未知需人工介入）。若外部接口异常，系统绝不进行不可控的自动重试，而是由人工接入检查。
+让我们用一个真实的财富管理工作流来具体说明。一位财富顾问转向助手，说了一句话：帮 Harper 先生填写 IRS 的 W-9 表格。这是一个简单的指令。看看当人类真正去执行它时，会触发什么。这项任务的复杂程度超出了表面所见。
 
-<details>
-<summary>Original English Source</summary>
+<details><summary>Original English</summary>
 
-等待回复默认情况下持续 72 小时，该术语可以来自几分钟到 30 天。当时间耗尽时，做出决定这是一条规则，而不是一个模型。一项批准涵盖该计划，以及每个外部行动，例如寄信或签名请求已提交您的入口。赞同哈希边界具体内容并已核实紧接之前正在发送。什么时候客户回应仅部分调查，法官答案表明将其视为部分。它该决定为初步决定。这一步骤仍然有效。阻塞直到这个人不是我会确认一下。此人确认后，步骤已解锁。然后重复查询的执行方式如下：新子公司计划。得到正式认可的父元素从未改变，最多有五个回合。计划获得批准。执行自动各州。他选择了每一步和记录所有结果。什么时候该步骤需要进行评估。他提出了一个请求按照既定时间表模型。写一封信，评估答案。找出缺失的那些价值，提取字段，检查文档。回应返回打字，并且状态机决定如何处置她做。副作用其影响自有其特点。生命周期。准备好了，已发送，完成成功，或者，如果世界没有回应显然，结果未知且需要人工检查。自动的重试不。消息聊天可以批准步骤或答案回答这个问题。它不是已经可以改变了方案已获批准。该模型指南，但是从未成功过程。
+Let's make this concrete with a real wealth management workflow. A wealth advisor turns to their assistant and says one sentence: fill out the IRS W-9 for Mr. Harper to a person. That's a simple instruction. Watch what it actually triggers when a human being executes it. The task has complexities that go beyond what meets the eye.
 
 </details>
 
-### 95% 任务下放小型私有模型：低成本与私有化的落地演进
+首先，助手从公司的记录中或 IRS 网站上找到 W-9 表格。然后，他们在记录系统中查找 Harper 先生，结果发现了三个 Harper 家庭。于是他们打电话给顾问：您指的是哪位 Harper？只有在这层歧义解决之后，他们才会继续处理表格。一次查找、一个歧义、一次人工介入，全都发生在这一句话任务的第一分钟里。
 
-在明确了确定性状态机的核心地位后，分配给大模型的任务被大幅降维为微小的、类型化的具体判定任务（例如：“该字段提取是否完整？”、“附件格式是否正确？”）。
+<details><summary>Original English</summary>
 
-通过在实际生产系统中的监控统计：
-* 在典型的 20 个决策周期中，有 19 个完全可以由轻量、快速的小型模型（如 **Flash 级别模型**）高效处理；
-* 全流程中约 **95% 的模型判断** 根本不需要昂贵、笨重的前沿大模型；
-* 只有不到 5% 极其复杂的边缘案例才需要路由到最先进的模型。
+First, the assistant finds Form W-9 from the firm's records or from the IRS website. Then they look for Mr. Harper in the system of record and find three Harper households. So they call the advisor: which Harper do you mean? Only once that ambiguity is resolved do they move on to the form. A lookup, an ambiguity, and a human in the loop, all in the first minute of a one-line task.
 
-更关键的是，这 5% 的复杂长尾比例并非固定不变。系统在运行过程中对每一次打字、提取、决策以及人类审核员的确认与驳回动作都进行了完整的评估日志采集。这些生产级别的真实数据构成了高质量的微调训练集。通过持续的闭环迭代训练，剩余的疑难案例逐步被蒸馏并沉淀至轻量模型中。
+</details>
 
-这种设计使得受监管机构对**私有化托管模型**（Private-Hosted Models）的诉求成为现实：原本需要调用云端前沿大模型的任务，通过配置切换一行配置，即可平滑切换至本地私有部署的小模型，无需推倒重构任何业务代码。
+填表听起来像是数据录入。其实不是。每一张表格都是一个小程序。
 
-> **核心结论**：在受监管行业构建智能系统，不要问系统应该拥有更多还是更少的自主权，而要问**限制与边界划在何处**。让确定性统领控制流、证据链与副作用；让模型智能负责解释与判断；并在标准化的检查点上记录每一次决策，让系统随着运行越来越可控、越来越高效。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
+Filling a form sounds like data entry. It isn't. Every form is a small program.
 
-现在瞧瞧什么待办事项模型。外部规划师判断是小的，典型化。这是什么？答案完整吗？或者这个合适。文档？这是哪个领域？哪一个？他们不需要它。高级智能。快速小型模型，闪光灯级别，或许可以应对它们。在本次演示 20 项决策周期 19 跌倒在水平线上闪光灯和一——开启先进的。这就是原因我们计算得出约 95% 的解决方案职场中的模特过程并非如此需要高级模型。闪光级别可以从事你使用的设备你掌控一切。仅有的非常复杂病例传播高级型号。和这 5% 并非恒定不变。因为要交税。每一次审判打字、录音、以及之前的那些已确认或被男人拒绝。每一个高级自行决定结构创建估计分布和真实数据教学。这些数据可以进一步研究闪光级别。日志记录评估方法已经存在。今天。循环培训——下一步步。所以，分数高级型号随着每次递减释放，直到甚至疑难案件并非将开始处理本地。你是否记得？我们提出的要求开始了？因为数据保密，你需要一种方法完全转会工作流程私立法学硕士课程。所以，这可以吗？这个设计真是太棒了达到？我们来谈谈一个打字员哈珀计划的请求波旁威士忌 9. 每一次挑战小型号，打字和已检查方案。前设置私人托管模型正在改变配置，而不是代码重写。一行变化，以及同一个返回回应。其他所有请求具有以下特点：最小的典型形式。因此，同样变更已应用几乎所有人。这里大约 95% 本地输出变得可行作为建筑结果，而不是作为政治承​​诺。这是通往……的道路要求机密数据，以及合规风险要求降低作为工程计划发布接连不断。所以，如果你记住一件事，不要问是否您的系统应该拥有更多或更少自治。问问它去了哪里限制。让决定论支配着一切控制流，证据和副作用。让理智负责解释和判断。在典型点您可以查看并使用每一个决定注册下次不再那么需要它们了。问问它去了哪里限制。谢谢。我是卡尔蒂克，技术总监永久。如果你在以下方面实施人工智能受监管区域，我会很高兴交流经验。
+</details>
+
+W-9 表格首先要决定谁是纳税人：如果是被忽略实体，则是个人还是所有者。外国人到这里就停下了，因为他们需要的是 W-8 表格。然后是如何纳税：第 3A 行恰好选一个框，而 LLC 还要加上它的字母代码。这决定了哪个名字写在第 1 行，哪个写在第 2 行。接着是谁的号码：SSN 还是 EIN？绝不能两者都填。号码必须来自经过验证的文件，绝不能凭记忆。豁免代码只适用于部分实体，绝不适用于 S 型公司。最后，谁来签字？在伪证罪的处罚约束下，每一个回答都会改变下一个问题，而相关人员只会看到三种类型的关卡：一个问题、一份需要收集的文件，或者一个签名。
+
+<details><summary>Original English</summary>
+
+A W-9 first decides who the taxpayer is: the person or the owner if it's a disregarded entity. A foreign person stops right here because they need a W-8 instead. Then how they're taxed. Exactly one box on line 3A, and an LLC adds its letter. That decides which name goes on line one and which on line two. Then whose number: an SSN or an EIN? Never both. Taken from a verified document, never from memory. Exemption codes apply only to some entities and never to an S corporation. And finally, who signs? Under penalties of perjury, each answer changes the next question, and the people involved only ever see three kinds of gates: a question, a document to collect, or a signature.
+
+</details>
+
+现在他们开始填表，却发现记录系统中缺少所需的三个值。他们再次检查存档文件和记录系统，仍然缺失。于是他们给客户发邮件，明确索要这三个值。现在这项任务依赖于公司外部的人，以及他们的时间安排。工作流开始等待。
+
+<details><summary>Original English</summary>
+
+Now they start filling the form and realize the system of record is missing three of the values it needs. They check the documents on file and the system of record again, still missing. So they start an email thread with the client, asking for exactly those three values. The task now depends on someone outside the firm on their timeline. And now the workflow waits.
+
+</details>
+
+请求发给了客户，而这三个值仍然缺失。如果客户在两天内没有回复，助手就会跟进，并在每日站会上向顾问汇报。如果客户只回复了三个值中的两个，助手会再次跟进缺少的那个。当三个值全部收到后，他们完成表格，并将新信息写回记录系统，包括他们如何获取这些值的记录。在这个行业里，你如何得知一个值，和这个值本身同样重要。
+
+<details><summary>Original English</summary>
+
+The request is with the client, and all three values are still missing. If the client doesn't reply within two days, the assistant follows up and brings it to the advisor at the daily standup. If the client replies with only two of the three values, they follow up again for the missing one. When all three arrive, they complete the form and write the new information back to the system of record, including the trail of how they obtained those values. In this industry, how you know a value matters as much as the value itself.
+
+</details>
+
+表格填好后，就会发出去进行电子签名。如果客户在一两天内没有签署，助手会再次提醒他们。签署完成后，助手为客户归档，发送确认函，并在第二天的站会上向顾问更新进展。顾问的一句话，变成了一个持续数天、跨越多个系统、等待两个人，并且多次循环回退的流程。
+
+<details><summary>Original English</summary>
+
+Once the form is filled, it goes out for e-signature. If the client doesn't sign within a day or two, the assistant nudges them again. Once it's signed, they file it for the client, send the acknowledgement, and update the advisor at the next day standup. One sentence from the advisor became a process that runs for days, crosses several systems, waits on two people, and loops back on itself more than once.
+
+</details>
+
+看看那一句话里包含了什么：需要解决的歧义、需要收集的数据、审批、以天为单位的等待、跟进循环，以及最后的证据链。工作流自动化工具确实存在，但它们很少能处理这种现实世界的复杂性和歧义。固定的流程图在第一个“哪位 Harper”的问题上就会卡住，而且也缺乏带有集成的原生记录系统；而一个临场发挥的 agent，恰恰是合规团队无法签字批准的。一个在歧义面前崩溃，另一个无法通过合规审批。两者都处理不了那一句话里的内容。
+
+<details><summary>Original English</summary>
+
+Look at what's inside that one sentence: ambiguity to resolve, data to gather, approvals, waits measured in days, follow-up loops, and an evidence trail at the end. Workflow automation tools exist, but they rarely handle this real-world complexity and ambiguity. A fixed flowchart breaks at the first which Harper, and the lack of a native system of record with an integration, and an agent that improvises its way through is exactly what a compliance team can't sign off on. One breaks on ambiguity; the other can't be signed off. Neither handles what's inside that sentence.
+
+</details>
+
+### 确定性与智能的边界
+
+那我们该怎么办？时髦的说法是给更多自主权和更好的模型：把整个任务交给 agent，等下一代模型把它变得可靠。而本能的反应，尤其是在受监管的公司内部，正好相反：减少自主权，增加规则，把它锁死，把每一条路径都硬编码。这两种方式都选错了维度。在受监管的垂直行业中，可靠性来自你在两者之间划定边界的位置：在必须具有确定性的部分和真正需要判断的部分之间。
+
+<details><summary>Original English</summary>
+
+So what do we do about it? The fashionable framing is more agency and better models. Given agent the whole task and wait for the next model to make it reliable. The reflexive answer, especially inside regulated firms, is the opposite: less agency, more rules, lock it down, and hardcode every path. Both are the wrong axis. In regulated verticals, reliability comes from where you place the boundary between the two: between the parts that must be deterministic and the parts that genuinely need judgment.
+
+</details>
+
+原则如下：确定性掌管控制流、证据和副作用。也就是说，下一步运行什么、我们知道什么以及我们是如何知道的，还有任何会改变世界的事情，比如写入记录、发送邮件或提交表格。智能负责解释和判断：阅读有歧义的指令、决定是哪位 Harper、理解客户的回复。模型回答一个有类型定义的问题，确定性系统决定如何处理这个答案，而且这种交互是递归的。一次判断可能会打开一个新的、更小的计划，而这个计划同样会被编译、设关并保持确定性。待会儿在跟进流程中你就会看到这一点。两者之间的边界就是设计本身。
+
+<details><summary>Original English</summary>
+
+Here's the principle: determinism governs control flow, evidence, and side effects. What runs next, what we know, and how we know it, and anything that changes the world, like a record written, an email sent, or a form filed. Intelligence provides interpretation and judgment: reading an ambiguous instruction, deciding which Harper, understanding a client's reply. The model answers a typed question, and the deterministic system decides what to do with the answer, and the interplay is recursive. A judgment can open a new, smaller plan that's compiled, gated, and deterministic again. You'll see that in a moment with follow-ups. The boundary between the two is the design.
+
+</details>
+
+下面是在我们构建的工作流引擎中，这一切是如何运作的。请求会发送给 planner。那是一次模型调用，它唯一的工作就是翻译。它会输出一个带有类型定义的语义图，包含意图、实体、事实、产出物、事件和约束，每一个都锚定在请求的原话中，并标出它发现的任何歧义。每个节点都指向它所来源的原话。
+
+<details><summary>Original English</summary>
+
+Here's how that works in the workflow engine we've built. The request goes to a planner. That is a model call, and its only job is translation. It emits a typed semantic graph of intents, entities, facts, artifacts, events, and constraints, each grounded in the words of the request with any ambiguities it found. Every node points back to the words it came from.
+
+</details>
+
+这个图会交给一个从不调用模型的编译器。在十一个确定性阶段中，它将图转化为一个执行 DAG，否则就会安全失败。结果只有三种判定：有效、需要澄清或拒绝。“哪位 Harper”会作为一个问题返回，而不是一个猜测。计划会被编译、不可变，并通过其哈希值锁定。模型负责翻译，计划负责编译。
+
+<details><summary>Original English</summary>
+
+That graph goes to a compiler that never calls a model. In eleven deterministic stages, it turns the graph into an execution DAG, or it fails closed. There are only three verdicts: valid, needs clarification, or refused. Which Harper comes back as a question, not a guess. The plan is compiled, immutable, and pinned by its hash. The model translates. The plan is compiled.
+
+</details>
+
+编译器会根据一套语法来检查计划，也就是公司被允许做的事情的词汇表：跨越表格、文档、邮件、电子签名、日历和人工步骤的 42 个有类型定义的动作契约。planner 请求的每一个动作都必须匹配一个契约。在这里，填表会找到其表格对应的契约并锁定。如果 planner 请求了一个不在语法中的动作，或者连线方式有误，编译器就会拒绝。大约有 40 种安全失败的情况：从图中存在环，到不支持的动作。而且同一个契约摘要被固定在引擎、后端和 UI 中，因此三方对一个动作的含义达成一致。这就是封闭域带来的好处：模型只能请求公司已经知道如何安全执行的事情。
+
+<details><summary>Original English</summary>
+
+The compiler checks the plan against a grammar, the vocabulary of what the firm is allowed to do: 42 typed action contracts across forms, documents, email, e-signature, calendar, and human steps. Each action the planner asks for has to match a contract. Here, form fill finds its form's contract and locks in. If the planner asks for an action that isn't in the grammar or wires one up wrong, the compiler refuses. There are about 40 ways to fail closed: from a cycle in the graph to an unsupported action, and the same contract digest is pinned in the engine, the back end, and the UI, so all three agree on what an action means. That is what a closed domain buys you. The model can only ask for things the firm already knows how to do safely.
+
+</details>
+
+这是一个用于催收 W-9 表格的已编译计划：把表格发给客户、等待发回、检查并归档。在任何步骤运行之前，需要有人批准这个计划本身：找到表格、准备好供客户填写、渲染 PDF 并起草邮件。起草是一次模型调用，所以它是紫色的。发送是一个动作关卡。在有人批准那封确切的邮件之前，没有任何东西会发出公司。然后计划等待回复，并由一个 judge 介入阅读。返回的表格会被验证。如果匹配，它会在另一个关卡之后归档；如果不匹配，计划就会跟进。
+
+<details><summary>Original English</summary>
+
+Here is a compiled plan for a W-9 chase: send the client the form, wait for it to come back, check it, and file it. Before anything runs, a person approves the plan itself: find the form, prepare it for the client to fill, render the PDF, and draft the email. Drafting is a model call, so it is violet. Sending is an action gate. Nothing leaves the firm until a person approves that exact email. Then the plan waits for a reply, and a judge steps in to read it. The returned form is verified. If it matches, it's archived behind another gate. If it doesn't, the plan follows up.
+
+</details>
+
+现在看那些虚线步骤：渲染 PDF、添加附件、判断回复。planner 从未要求做这些。是语法加上了它们，因为契约要求这样做。在那个故事里，等待、审批和跟进占了大部分工作。而在这里，它们是计划中的节点，而不是 prompt。
+
+<details><summary>Original English</summary>
+
+Now look at the dashed steps: rendering the PDF, attaching it, judging the reply. The planner never asked for them. The grammar added them because the contracts require them. In the story, waiting, approvals, and follow-ups were most of the work. Here, they are nodes in the plan, not prompts.
+
+</details>
+
+等待回复的默认时间是 72 小时，显式截止时间可以是 1 分钟到 30 天之间的任意值。超时后，由规则决定接下来发生什么，而不是模型。一次审批覆盖整个计划，而每一个外部动作，比如发送邮件或签名请求，都有自己的关卡。审批与确切载荷的哈希值绑定，并在发送前再次检查。
+
+<details><summary>Original English</summary>
+
+A reply wait defaults to 72 hours, and an explicit deadline can be anything from a minute to 30 days. When it passes, a rule decides what happens, not a model. One approval covers the plan, and every external action, like sending an email or a signature request, has its own gate. The approval is tied to a hash of the exact payload, and it's checked again right before sending.
+
+</details>
+
+当客户只回复了我们要求的一部分内容时，回复 judge 会将其标记为“部分完成”。这个判断是临时性的。该步骤会保持阻塞，直到有人确认它。一旦有人确认，该步骤解除阻塞。然后跟进会作为一个新的子计划运行。已批准的父计划永远不会被修改，而且最多有五轮。
+
+<details><summary>Original English</summary>
+
+When a client replies with only part of what we asked, the reply judge marks it partial. That judgment is provisional. The step stays blocked until a person confirms it. A person confirms it, and the step unblocks. Then the follow-up runs as a new child plan. The approved parent is never changed, and there are at most five rounds.
+
+</details>
+
+一旦计划获得批准，状态机就会运行它。它挑选每一个步骤并记录每一个结果。当某个步骤需要判断时，它会进行一次固定 schema 的模型调用：起草邮件、判断回复、发现缺失值、提取字段、验证文档。答案以有类型定义的形式返回，状态机决定如何处理它。副作用有自己的生命周期：准备、派发中、成功；或者当外部世界没有清晰回应时，进入结果未知和人工审核状态。这里没有自动重试。
+
+<details><summary>Original English</summary>
+
+Once a plan is approved, a state machine runs it. It picks every step and records every result. When a step needs judgment, it makes one fixed schema model call: compose an email, judge a reply, spot missing values, extract fields, verify a document. The answer comes back typed, and the state machine decides what to do with it. Side effects get a life cycle of their own: prepare, dispatching, succeeded, or when the world doesn't answer cleanly, outcome unknown, and manual review. There are no automatic retries.
+
+</details>
+
+一条聊天消息可以批准一个步骤或回答一个问题。它不能修改一个已经批准的计划。模型负责掌舵，绝不负责驾驶。
+
+<details><summary>Original English</summary>
+
+A chat message can approve a step or answer a question. It can't change an already approved plan. The model steers; it never drives.
+
+</details>
+
+### 走向本地推理与总结
+
+现在看看留给模型去做的事情还有什么。在 planner 之外，这些判断都很小而且有类型定义：这份回复完整吗？这份文档匹配吗？哪个字段对应哪个？它们不需要 frontier 级别的智能。一个快速的小模型，即 flash 档位，就能处理它们。在这个包含 20 次决策的示例运行中，19 次交给了 flash 档位，1 次交给了 frontier 模型。这就是为什么我们在设计上让工作流中约 95% 的模型决策永远不需要 frontier 模型，而且 flash 档位可以运行在你自己控制的硬件上。只有真正困难的情况才会交给 frontier 模型。
+
+<details><summary>Original English</summary>
+
+Now look at what is left for the model to do. Outside the planner, the judgments are small and typed: is this reply complete? Does this document match? Which field is which? They don't need frontier intelligence. A fast, small model, the flash tier, can handle them. In this illustrative run of 20 decisions, 19 go to the flash tier, and one goes to the frontier. That is why we designed for about 95% of model decisions in a workflow never needing a frontier model, and the flash tier can run on hardware you control. Only the genuinely hard cases go to a frontier model.
+
+</details>
+
+而且这 5% 并不是一项永久的税收，因为每一次判断都有类型定义并被记录下来，临时性的判断也会由人工确认或拒绝。每一次 frontier 决策从结构上都会产生评估级别的真实训练数据。这些数据可以用来对 flash 档位进行后训练。日志记录和评估今天就已经存在了。下一步是训练闭环，这样随着版本迭代，frontier 模型的占比就会不断缩小，直到连最困难的情况也能在本地运行。
+
+<details><summary>Original English</summary>
+
+And the 5% is not a permanent tax, because every judgment is typed and logged, and the provisional ones are confirmed or rejected by a person. Each frontier decision produces eval grade distribution real training data by construction. That data can post-train the flash tier. Logging and evals exist today. The training loop is next, so the frontier share shrinks, release over release, until even the hard cases run locally.
+
+</details>
+
+还记得我们一开始提到的要求吗：因为数据敏感，你需要一条路径将工作流完全迁移到私有化部署的 LLM 上。那么这个设计真的能做到吗？拿 Harper 的 W-9 计划中的一次有类型调用来看。每一次模型调用都很小、有类型定义，并针对 schema 进行检查，因此把它指向私有化部署的模型只是配置更改，而不是重写。改一行配置，返回的结果是一样的。其他所有调用都有同样小巧、有类型定义的形状，所以同样的更改适用于几乎所有调用。这就是为什么约 95% 的本地推理会成为现实，这是架构带来的必然结果，而不是政策承诺。这就是敏感数据所要求的路径，合规风险也会作为一个工程路线图，随着每个版本发布而不断降低。
+
+<details><summary>Original English</summary>
+
+Remember the requirement we started with: because data is sensitive, you need a path to move workflows entirely to privately hosted LLMs. So can this design really get there? Take one typed call from the Harper W-9 plan. Every model call is small, typed, and checked against a schema, so pointing it at a privately hosted model is a configuration change, not a rewrite. One line changes, and the same answer comes back. Every other call has that same small, typed shape, so the same change applies to almost all of them. That is how about 95% local inference becomes viable, as an architectural consequence, not a policy promise. That is the path that sensitive data demands, and compliance risk goes down as an engineering roadmap, release by release.
+
+</details>
+
+所以如果你只能记住一件事，不要问你的系统应该有更多还是更少的自主权。要问边界在哪里。让确定性掌管控制流、证据和副作用。让智能处理解释和判断。在有类型定义的节点上，你可以检查并利用你记录下的每一次判断，以便下次减少对它的依赖。问自己：边界在哪里。
+
+<details><summary>Original English</summary>
+
+So if you remember one thing, don't ask whether your system should have more agency or less. Ask where the boundary is. Let determinism govern control flow, evidence, and side effects. Let intelligence handle interpretation and judgment. At typed points, you can inspect and use every judgment you log to need less of it next time. Ask where the boundary is.
+
+</details>
+
+谢谢大家。我是 Karthik，Perpetual 的 CTO。如果你也在受监管的工作中构建 AI，我很乐意交流经验。
+
+<details><summary>Original English</summary>
+
+Thank you. I'm Karthik, CTO at Perpetual. If you're building AI into regulated work, I'd love to compare notes.
 
 </details>
