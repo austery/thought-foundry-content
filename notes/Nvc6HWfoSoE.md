@@ -6,82 +6,197 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=Nvc6HWfoSoE
 speaker: All-In Podcast
 tags:
+  - immigration
   - american-dream
   - entrepreneurship
-  - immigration-experience
-  - meritocracy
-  - risk-taking
-title: 重拾美国精神：从移民奋斗史到“赛场者”的行动信条
-summary: 本篇内容汇聚了多位科技创业者与移民的真实经历，回溯他们从斯里兰卡内战、南非种族隔离及布鲁克林街头走向硅谷创新的历程。文章深入剖析了唯才是举、包容非正统思想与彼此支持的美国精神内核，并结合经典的“赛场者”演说，重申行动主义与拓荒者信念。
+  - cultural-identity
+title: 多位讲述者分享在斯里兰卡、南非及美国布鲁克林的成长经历，探讨美国梦、创业精神与社会流动性
+summary: 文章汇集了多位讲述者关于在斯里兰卡、南非及美国布鲁克林的成长经历。内容涉及移民背景、种族隔离时期的离开、在纽约酒吧长大的童年，以及对美国社会流动性、创业机会和美国梦的深刻感悟与推崇。
 insight: ''
 draft: true
 series: ''
 category: culture-history
 area: society-thinking
 project: []
-people: []
-companies_orgs: []
+people:
+  - David
+companies_orgs:
+  - 加拿大大使馆
+  - 滑铁卢大学
 products_models: []
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 迁徙与逃离：跨越战乱与隔离的早期岁月
+好了，我们开始吧，各位。大家都坐好。
 
-对于许多初代移民而言，来到美国并非偶然的选择，而是为了逃离动荡与不确定性。无论是经历斯里兰卡长期种族冲突的家庭，还是生活在南非**种族隔离制度**（Apartheid: 南非以往实行的种族歧视与隔离政策）阴影下的平民，追求安全与成长空间构成了他们迁徙的原动力。他们在异国他乡的早期岁月里见证了家庭的打拼，也在跨文化的适应中完成了人生的关键塑造。
+<details><summary>Original English</summary>
 
-与此同时，本土街头的严酷环境同样孕育着韧性。在20世纪70至80年代治安混乱的纽约**布鲁克林湾脊区**（Bay Ridge），街头充斥着帮派与涂鸦，年轻一代在父辈经营的社区小酒馆中近距离观察商业运转与生计打拼，在市井烟火中早早确立了对**创业精神**（Entrepreneurship: 承担风险并创造商业价值的能力）与独立生存的认知。
-
-<details>
-<summary>Original English</summary>
-
-"Alright guys, let's get started. Let's calm down. This is not about giving everyone something; the purpose is to give everyone the opportunity to have any form of choice, and that is what the rest of the world outside of America lacks."
-
-"Alright David, tell me when... I mean, far away. I'll tell you my story right now. Okay, 32 years old."
-
-"I was born in Sri Lanka in 1976. Honestly, it was a typical developing country. When I left, it was at the beginning of a protracted ethnic civil war. So we moved to Canada in 1986, where my father worked as an assistant at the Sri Lankan Embassy in Canada. You know, the most formative years of my life, from age 6 to about 22, were spent there."
-
-"I was born in South Africa. We grew up during the apartheid era, when the future was full of uncertainty, so anyone with the means tried to leave. My parents were documentary filmmakers, and they had a dream. They bought a bumper sticker in South Africa and put it on the bookshelf in my bedroom. It said 'Go for the Gold.' Moving to America and making a name in Hollywood was my dream."
-
-"I was born in Cape Town, South Africa in 1972. At age 5, I moved with my family to the United States. We moved to Memphis, Tennessee. By the time I was 10, we became citizens. My three best friends, my inner circle, came from all over the world."
-
-"I was born in Bay Ridge, Brooklyn, the end of the R subway line. What was Brooklyn like in the '70s and '80s? Well, New York back then was a really rough place. You've probably seen the pictures and movies—gangs, Hell's Angels, street crews, graffiti everywhere. That was my childhood. I grew up in my father's bar in Brooklyn called 'The Mustache.' Watching my father run his business from an early age taught me what entrepreneurship was all about."
+All right, here we go, guys. Let's get settled in.
 
 </details>
 
-### 机遇与包容：美国土壤上的创新催化剂
+重点不在于给每个人发东西，而在于给每个人拥有任何东西的机会，而这正是除了美国之外世界其他地方都缺失的。
 
-在2000年代初的互联网浪潮顶峰，全球顶尖的技术人才纷纷汇聚美国。这种人才集聚效应的底层逻辑在于一种独特的社会共识：**唯才是举与积极赋能**。不同于传统社会中对失败的苛责或对背景阶层的审视，这里的文化倾向于为每一个敢于尝试的人喝彩。当有人提出全新设想时，周围得到的反馈往往是热情的鼓励与建设性的探讨，这种正向支持构成了社会活力的源泉。
+<details><summary>Original English</summary>
 
-更深层次的吸引力在于对**非正统思维**（Unorthodox Thinking: 突破传统常规与定势的思维方式）的包容。在理想的创新生态中，出身、信仰、肤色与家庭背景不再构成不可逾越的壁垒。社会鼓励打破常规、挑战既有教条，并具备穿透表面标签洞察本质的能力。正是这种开放包容的机制，让每一个勤勉笃行、敢于冒险的个体都有机会成就卓越事业。
-
-<details>
-<summary>Original English</summary>
-
-"In the early 2000s, the smartest people in my class... I graduated from the University of Waterloo with a degree in electrical engineering. They all came to America right at the peak of the dot-com bubble. I wondered: why are all these smart people coming here? What is happening? America was a promised land where you could achieve whatever goal you set out to accomplish. If you worked hard, had talent, and did the right things, you could build something extraordinary in this country."
-
-"Nowhere else in the world do people support one another quite like they do in America. When you're an American and you say, 'I'm going to try to build something,' people respond with, 'That's incredible! You should do it. Tell me all about it.' I was truly amazed and thought, 'This place is unlike anywhere else on Earth.' It was a place brimming with hope, a vibrant microcosm of life that simply didn't exist anywhere else. All men are created equal."
-
-"Your background, your heritage, your religion, the color of your skin—none of that matters. None of it is important, because in this country, everyone has the opportunity to pursue whatever they aspire to do. Here, you can be a little crazy, express unorthodox ideas, think non-traditional thoughts, and put forward unconventional perspectives. People here look past the cover and see the substance inside."
+It's not about giving everyone something; it's about giving everyone the opportunity to have anything, and that's what's missing everywhere else in the world except the United States.
 
 </details>
 
-### 赛场者的信条：致敬实干家与国家复兴力量
+好，David，准备好了告诉我。
 
-审视历史与现实的演进，推动文明繁荣与自由前行的核心力量从来不是旁观的评论家，而是那些亲自踏入竞争舞台的**实干家**（Doers of Deeds: 亲身实践并承担现实代价的行动者）。正如西奥多·罗斯福著名的**“赛场者”**（Man in the Arena: 强调亲历拼搏与无畏失败的行动哲学）演说所揭示的真理：真正的荣耀永远属于那些满面尘土、在激烈博弈中奋勇拼搏的人；即便遭遇挫折，他们也是在无畏的尝试中倒下，绝不会与冷漠胆怯的平庸灵魂同列。
+<details><summary>Original English</summary>
 
-历史的跨越由敢于冒险与开拓的先驱所塑造。国家面临的各种挑战与困境，其化解之道正蕴藏在制度赋予个体的创造力、进取心与开拓信念之中。铭记那些走过崎岖道路、披荆斩棘铸就繁荣与自由的实干精神，重拾对自身力量的自信，才是引领社会不断突破边界、迈向下一个历史周期的核心支柱。
+Okay, David, tell me when you're ready.
 
-<details>
-<summary>Original English</summary>
+</details>
 
-"It is not the critic who counts. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood. If he fails, at least he fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat."
+行，我准备好了，问吧。我现在就来讲讲我的故事。
 
-"This generation of Americans has a rendezvous with destiny."
+<details><summary>Original English</summary>
 
-"This nation was not built by those who sat back, rested, and only looked to the past. This country was conquered and built by those who charged forward boldly."
+Yeah, I'm in fire away. Let me tell you my story right now.
 
-"There are no problems in America that cannot be solved; the strengths of America are sufficient to solve all of its problems. With faith and perseverance, we can and will overcome the difficulties we face today. After all, why shouldn't we believe in who we are?"
+</details>
 
-"On the contrary, it is the risk-takers, the doers, and the builders who have led us along the long and rugged path toward prosperity and freedom. We are America—unique and determined to reach the finish line. Never forget who we are. We will make our nation great again. God bless you, good night, and God bless America."
+好，三、二。
+
+<details><summary>Original English</summary>
+
+All right, in three, two.
+
+</details>
+
+### 我们的出身与美国梦
+
+我1976年出生在斯里兰卡，说实话，那是一个非常典型的发展中的第三世界国家。我离开的时候，那里正处于一场非常漫长的民族内战的开端，所以我们1986年搬走了，我父亲去斯里兰卡驻加拿大大使馆担任随员，我就这样在那里度过了我六岁到大概二十二岁最关键的成长岁月。
+
+<details><summary>Original English</summary>
+
+I was born in 1976 in Sri Lanka, kind of a pretty typical developing third world country, to be completely honest. And when I left, it was at the beginning of a very protracted ethnic civil war, and so we moved in 1986, where my dad became an attaché for the Sri Lankan embassy to Canada, and that's where you know I spent my most formative years from six to about 22.
+
+</details>
+
+我出生在南非。我们是在种族隔离时期长大的，未来会怎样充满不确定性，所以凡是有能力离开的人都想办法走了。我父母是纪录片导演，他们也想离开。他们有一个梦想。他们有一张在南非得到的保险杠贴纸，贴在我卧室的书架上，上面写着“去夺金吧”，那代表着去美国、在好莱坞闯出一片天的梦想。
+
+<details><summary>Original English</summary>
+
+I was born in South Africa. We grew up in, you know, during apartheid, and what was going to come next was uncertain, and so everyone that could found ways to leave. My parents are documentary filmmakers, and they wanted to. They had a dream. They had a bumper sticker that they got in South Africa, and they put it on the bookshelf in my bedroom, and it said, "Go for gold," and it was a dream to go to America and make it in Hollywood.
+
+</details>
+
+我1972年出生在南非开普敦。我五岁时，全家搬到了美国。我们搬到了田纳西州的孟菲斯，我十岁时，我们成了美国公民。
+
+<details><summary>Original English</summary>
+
+I was born in Cape Town, South Africa, in 1972. My family moved the United States when I was five years old. We moved to Memphis, Tennessee, and when I was 10 years old, we became citizens.
+
+</details>
+
+我最好的三个朋友，我的“besties”，都来自世界各地。我正式决定，作为这个播客里的“老牌美国人”，可以让他们留下来。我出生在布鲁克林的湾脊区，那是R号地铁线的最后一站。
+
+<details><summary>Original English</summary>
+
+Three of my best friends, my besties, all from different parts of the world. I have officially decided that they can stay as the heritage American on the pod. I was born in Bay Ridge, Brooklyn, which is the last exit on the R train.
+
+</details>
+
+七八十年代的布鲁克林是什么样的？
+
+<details><summary>Original English</summary>
+
+What was it like in Brooklyn in the 70s and 80s?
+
+</details>
+
+那时候纽约是个挺乱的地方。你在照片和电影里见过，到处都是黑帮、地狱天使、帮派、涂鸦。那就是我的童年，我是在我父亲位于布鲁克林的酒吧里长大的。那家酒吧叫Beards，看着父亲经营生意，我从小就体验到了创业是什么样的。
+
+<details><summary>Original English</summary>
+
+Well, New York was a pretty rough place then. You've seen pictures and movies where there are gangsters, hell's angels, gangs, graffiti everywhere. That was my childhood, and I grew up in my dad's bar in Brooklyn. It was called Beards, and I got to experience entrepreneurship, watching my father run his business.
+
+</details>
+
+2000年代初，我班上很多最聪明的人——我毕业于滑铁卢大学电子工程系——全都去了美国，那时候正好是互联网泡沫的顶峰。我心里就想，为什么这些聪明人都往那儿跑？到底发生了什么？
+
+<details><summary>Original English</summary>
+
+In the beginning of the 2000s, a lot of the smartest people in my class, I graduated from electrical engineering at the University of Waterloo. They all came to the U.S., and it was right at the height of the dot-com bubble. And I thought to myself, why are all these smart people going down here? What is happening?
+
+</details>
+
+美国是一个只要你努力工作、够聪明、做正确的事，就能实现任何目标的地方。这是一个能成就伟业的国家。世界上没有哪个地方的人像美国人这样互相加油打气。如果你是个美国人，说“我想试试做点什么”，大家会说：“太棒了，你绝对应该去做！”快多跟我说说。
+
+<details><summary>Original English</summary>
+
+America is a place where you can accomplish whatever you set out to accomplish if you work hard and you're smart and you do the right things. This is a country where you can accomplish great things. Nowhere in the world are people rooting for each other like America. When you're an American and you say I'm going to try something, people go, "Fuck yeah, you should do it." Tell me more.
+
+</details>
+
+我当时就是惊叹不已，觉得这和地球上任何其他地方都不一样。那是一个充满希望的地方，它完全就是生活的缩影，我在其他任何地方都没有这种感觉。
+
+<details><summary>Original English</summary>
+
+I was just in awe, and I thought this is like no other place on earth. Was just an incredibly hopeful place, and it just represented a total microcosm of life that I just didn't feel existed anywhere else.
+
+</details>
+
+人人生而平等。不管你的背景是什么、来自哪里、信什么宗教、什么肤色。这些都不重要，因为在这个国家，每个人都有机会去做任何他们想做的事。在这里，你可以有点疯狂，可以说些离经叛道的话，有离经叛道的想法，开启离经叛道的事业。人们不会只看表面。
+
+<details><summary>Original English</summary>
+
+All men are created equal. Doesn't matter what your background is, where you came from, your religion, color of your skin. None of those things matter because in this country, everyone has the opportunity to do anything they want. It's the place where you can go and be a little bit crazy and say heterodox things, think heterodox things, start heterodox ideas. People see past the cover of the book.
+
+</details>
+
+重要的不是评论家。荣誉属于真正身处竞技场的人。即便他失败了，至少他是在勇于挑战中失败的，因此他的位置永远不会与那些既不知胜利也不知失败的冷漠怯懦之徒为伍。
+
+<details><summary>Original English</summary>
+
+It is not the critical counts. The credit belongs to the man who is actually in the arena. If he fails, at least he fails while daring greatly, so that his place shall never be with those cold and timid souls who knew neither victory nor defeat.
+
+</details>
+
+这一代美国人与命运有约。美利坚合众国不是由那些等待、歇息、总想回头看的人建立起来的。这个国家是由那些不断前行的人征服的。
+
+<details><summary>Original English</summary>
+
+This generation of Americans has a rendezvous with destiny. This country of the United States was not built by those who waited and rested and wished to look behind them. This country was conquered by those who move forward.
+
+</details>
+
+美国没有任何问题不能靠美国自身的优点来治愈。相信只要团结一心，在上帝的帮助下，我们能够也必将解决眼前的问题，毕竟，我们为什么不相信自己是美国人呢？
+
+<details><summary>Original English</summary>
+
+There is nothing wrong with America that cannot be cured by what is right with America. To believe that together, with God's help, we can and will resolve the problems which now confront us, and after all, why shouldn't we believe that we are Americans?
+
+</details>
+
+恰恰相反，是那些冒险家、实干家和创造者，带领我们走过了通往繁荣与自由的漫长崎岖之路。我们是美国，首屈一指，终点线掌握在我们手中。别忘了这一点。
+
+<details><summary>Original English</summary>
+
+Rather, it has been the risk takers, the doers, the makers of things who have carried us up the long, rugged path towards prosperity and freedom. We are America, second to none, and we own the finish line. Don't forget it.
+
+</details>
+
+我们是美国，我们要让美国再次伟大。上帝保佑你们，晚安。我爱你们。感谢你们的辛勤付出。感谢你们让这个国家感到骄傲，愿上帝保佑美国。
+
+<details><summary>Original English</summary>
+
+We're America, and we will make America great again. God bless you, and good night. I love you. Thank you for your hard work. Thank you for making the nation proud, and may God bless America.
+
+</details>
+
+女士们先生们，请欢迎你们的besties。
+
+<details><summary>Original English</summary>
+
+Ladies and gentlemen, please welcome your besties.
 
 </details>
