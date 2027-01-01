@@ -6,128 +6,331 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=SacJfmp33vM
 speaker: AI Engineer
 tags:
-  - side-channel-attack
+  - side-channel
   - gpu-security
-  - multi-tenancy
-  - hardware-isolation
-  - large-language-model
-title: 跨租户 GPU 侧信道窃密：如何利用显存时序推断他人大模型与生成内容
-summary: Stealthium 安全研究员 Branislav Brzak 揭示了在云端多租户共享 GPU（如 NVIDIA MIG 及 NVLink 架构）环境下的新型侧信道攻击。攻击者无需 root 权限或漏洞利用，仅凭高精度时序测量与显存争用模式，即可逆向识别邻居租户运行的模型架构、层数、生成速率乃至推断正在执行的任务与输入类型。
+  - llm-inference
+  - timing-analysis
+  - mig-isolation
+title: 共享GPU硬件上的LLM侧信道泄露风险与检测
+summary: 演讲指出，在云端共享GPU环境中，攻击者无需特殊权限或接触数据，仅通过时序分析即可识别模型架构、解码速度及工作负载类型。研究展示了基于MIG隔离和NVLink连接的侧信道攻击原理，并介绍了Stellium的监控检测方案。
 insight: ''
 draft: true
 series: ''
 category: ai-ml
 area: tech-engineering
 project: []
-people: []
+people:
+  - Branislav Brzak
 companies_orgs:
-  - Stealthium
-  - NVIDIA
+  - Stellium
 products_models:
-  - MIG
-  - NVLink
-  - H100
-media_books: []
+  - Quantri
+  - Llama 3
+  - Llama 3.1
+  - DeepSeek R1
+  - GPT-3.5
+  - GLM-4
+  - VLLM
+media_books:
+  - Behind Bars
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 硬件共享的隐形代价：云端多租户 GPU 侧信道威胁
+大家好。这场演讲讨论的是 LLM 的信息通过共享 GPU 硬件发生泄露的风险。如果你在云端与其他租户共享的 GPU 上运行模型，你旁边的租户就能了解到模型的一些信息。他们不需要接触你的数据，只需观察时序，就能判断你在运行什么模型、响应速度有多快，甚至它此刻正在处理什么类型的工作。这就是这场演讲要涵盖的内容：同一硬件上的共租户仅凭时序能了解关于你 LLM 的哪些信息，以及你可以采取什么应对措施。
 
-在现代云基础设施中，**大型语言模型**（Large Language Model: 基于海量参数构建的深度学习模型）通常部署在昂贵的高性能计算卡上（如 **NVIDIA H100**）。为了最大化硬件利用率并降低服务成本，云服务商普遍引入多租户共享机制，将单一物理 GPU 切分给多个不同的客户共同使用。表面上看，虚拟化层与硬件分区提供了相互隔离的执行边界；然而，物理硬件上的共享资源却为恶意的“邻居”打开了一扇隐蔽的侧信道大门。攻击者完全不需要传统的系统漏洞利用（Exploit），也无需获取目标系统的 **root 访问权限**，仅需以普通租户身份在同一物理卡上运行轻量级测量代码，通过捕捉共享硬件访问的时序波动，便能推断出同机邻居的模型架构、解码速率乃至生成内容的特征。
+<details><summary>Original English</summary>
 
-在揭示具体的攻击向量前，安全研究团队 **Stealthium** 指出，虽然业界对共享计算资源的虚拟化隔离抱有高度信任，但这种安全假设正受到底层物理特性的严重挑战。
-
-<details>
-<summary>Original English Source</summary>
-
-Салам ҟасҵоит зегьы. Абри Аицәажәара иазкны Ацәцара ашәарҭара шә-LLM аҟынтәи адыррақәа Азеиԥш ала GPU ахархәага. Уара Амодель аус арутәуп GPU-иқәыргыло аԥсҭҳәа, еицырзеиԥшу егьырҭ ақьырауаа рыцны, Ааигәа аӡәы илшоит Лыӡбахә аилкааразы еиуеиԥшым акы. Дара иалкаар алшоит иарбан Уара амодел мҩаԥугоит, Шаҟа дыццакузеи лара иақәшәоит насгьы Иарбан усу Уажәы ақәгылара мҩаԥигоит, акәым данноқәа ркьысра, Баша ахәаԥшра аамҭала. Убри ауп изызку ари аицәажәара. Изакузеи Уадак аҿы Абри ахь аиқәыршәага иалшоит у LLM аӡбахә еилкаа Еибыҳәаны мацара аҟазшьақәеи Иҟауҵар улшозеи ари аҟаҵара. Раԥхьаӡа иргыланы, Сара Бранислав Бржак соуп, Аҭҵааҩы Стелтиум аҿы акибершәарҭадара. Стелтиум аҟны ҳара Ҳара ҳаспециалистцәа Ашәарҭадара аиқәыршәара насгьы ахылаԥшра Акәша-мыкәша АИ асистемақәа аус руеит. Сара сзызҿлымҳау аҭыԥ— Аҩаӡара лаҟә ашәарҭадаратә ҭҵаара, GPU иадҳәалоу. Абри ауп Ари аицәажәара иаҵанакуа . GPU абжьара анышәыцеиҩышәшо Ақьырауаа, шәара Иҭәу уазыԥшыз аизоляциа, аха еиқәыршәоуп аизоляциа Ацәырҵра изымхо. АҨНЫҴҞА Абри ажәылара ҟалар Ажәылаҩгьы Иаҭахым ҷыдалатәи азинқәа, root анеирҭа еиԥш. Иара изы Убасгьы иаҭахым Атрадициатә аексплуатациақәа. Акызаҵәык уи иҟаиҵоит — абри аусура аамҭа ашәагақәа аиқәыршәага ахәҭақәа, Иаанхаз еицырзеиԥшу ақьырауаа. Иара Адемонстрациатә видео рҭеиҭыԥш анапхгаратә панельқәа ааха зауз ажәылаҩ. Армарахь ала ҳара Ҳара иҳамоуп Квант 3 амодел, уи ахыркәшара наигӡоит. Ақәылаҩ диашоуп. Ахархәарақәа аганахьтәи аканал, аҟны Квант 3 "ицәцоит" аусураан. АЦ ари иара иӡбоит, Иарбан модельу ари насгьы Иарбан тексту уажәы илҩуа? генерирует. Ари усуп Ихадоу азхәыцрақәа, аха ажәабжь зегьы. Ҳара Ҳара иаҳдыруеит модель, архитектура насгьы аҵаулара ииашаны 97%. Ҳара иҳалшоит Аццакыра аилкаара Аҟынтәи адекодирацәара 99,3% аиашара аманы. Ҳара ҳара иаҳдыруеит, ианба, шаҟа, Аидара аамҭақәа , ажетонқәа рхыԥхьаӡара насгьы аҭак аура. Иҳалшом Иарбану аилкааразы Аусура ахкы инагӡоуп: акод, аҟазара, апроза, JSON мамзаргьы аԥшаара. Ҳара иаҳзымдыруа Еилаҳкаар ҳалшоит, ааи абарҭ рхаҭақәа роуп ацәырҵрақәа ( аҳәарақәа), аҭакқәа мамзаргьы аҵакы. Аамҭа заҵәык анагӡара. Ари зегьы ииашоу Н100, уи ииашоу амаҵ аура LLM. Ҳара ҳхы иаҳархәоит Нвидиа ахархәага.
+Hello everyone. This talk is about the danger of your LLMs' information leaking through shared GPU hardware. If you're running a model in the cloud on a GPU shared with other tenants, someone next to you can learn things about it. They can tell what model you're running, how fast it's responding, and even what kind of work is doing right now, all without touching your data, just by watching timing. That's what this talk covers: what a co-tenant on the same hardware can learn about your LLM from timing alone, and what you can do about it.
 
 </details>
 
-### MIG 硬件切分下的资源隐患：二级缓存争用
+首先自我介绍一下，我是 Branislav Brzak，Stellium 的一名网络安全研究员。在 Stellium，我们专注于保护 AI 系统运行环境的安全，并为其提供可观测性。我的研究重点是底层 GPU 相关的安全研究。这也是本次演讲涵盖的内容。
 
-在 NVIDIA 架构中，**多实例 GPU**（Multi-Instance GPU: 将单个 GPU 划分为多达七个独立硬件实例的技术，简称 MIG）被广泛宣传为具备完全硬件级隔离能力的方案。在 MIG 配置下，每个实例被分配了独立的计算单元（Streaming Multiprocessors）和专有的显存（VRAM），硬件上实现了显存地址空间的严格屏障。例如在实验环境中，受害者运行的大模型被分配在拥有 48GB VRAM 的主要计算分片上，而攻击者仅占有一个最小规格的切片（10GB VRAM）。尽管在计算核心、显存总线配额和带宽上实现了精细的分离，甚至 **L2 缓存**（Level 2 Cache: GPU 核心与显存之间的高速共享缓冲层）也在逻辑上划分了切片，但底层物理互连和访问仲裁仍存在跨分片的关联。
+<details><summary>Original English</summary>
 
-当受害者实例在全负荷处理矩阵计算时，其密集的显存读写操作不可避免地会在共享总线与交叉开关网络上产生物理争用。攻击者只需在自己的实例内不断分配微小缓冲区，并测量其访问延迟的微秒级变化：
-
-* **微时序测量周期**：攻击者以约每 5 微秒一次的频次执行探针读取。
-* **物理延迟偏置**：虽然正常读写与受害模型活跃时的中位数延迟差异仅有约 3 微秒，但这一极其细微的时间扰动已足以形成具有统计意义的侧信道信号。
-* **无特权穿透**：该测量仅访问攻击者自身的显存空间，未触碰任何受害者数据地址，却能准确反映整个芯片级内存子系统的负载波动。
-
-这一现象印证了此前学术界（如 USENIX Security 会议论文）关于跨切片硬件干扰的研究，证明 MIG 虽能防止内存越界读写，但无法抹平微架构层面的执行时序痕迹。
-
-<details>
-<summary>Original English Source</summary>
-
-GPU аизоляциа инаӡоит ала Атехнологиа ахархәарала Аҿырԥштәырацәа GPU, мамзаргьы иркьаҿны МИГ ҳәа. Дарбанзаалак Иалкаау асегмент МИГ иара ахатә физикатә Аҳасабратә еизакқәа насгьы иалху VRAM. Иара Ахардвер еиқәнаршәоит Аизоляциа абарҭ рзы ахәҭақәа. Ҳара ҳҟны LLM ҳара аҿырԥштәы Амаҵ ҳуеит, аус ҳуеит хԥа змоу асегмент аҟны  Аҳасабратә блокқәеи 48 ГБ VRAM. Ақәылаҩ аус иуеит Акы заҵәык аҟны  Аҳасабратә блокқәеи 10 ГБ VRAM. Иалкааны иҟоуп аҳасабратә блокқәа, агәынкылара аҭаҵара, аквотақәа Абандҭбаара насгьы ахара ачҳара. L2 акешгьы азы ишоуп копиеицыԥхьаӡа. Араҟа ахҵәара ыҟаӡам. аинстанциақәа рыбжьара. Ус анакәха, абри аҵакала Еицырзеиԥшу акгьы ыҟам Мамоу. Актуалра зцу Ахыҵхырҭақәа ԥынгылақәоуп агәынкылара, мамзаргьы амембар, уи Аусура зегьы рҩаӡараҿы GPU. Акы аԥынгыла Ишыҟазаалакгьы акопиақәа Аҟәша зегьы ирныруеит L2 ахсаалаҿы. Аамҭа ауп Иҟамло акы заҵәык аҽацәахьчара. Шьҭахьҟа, Қьырала инхо аӡәы Еилахоуп, егьырҭ маҷк мацара аус ула еиҳа иҵаӷаны. Ацаԥха Аус злоу Зегьы ргәынкылара аԥынгыла GPU аус ауеит зегьы рҿы акартаҿы L2 аҟәша. Анаҩстәи аслаид ажәылара зегьы шьаҭас иамоуп ари факт заҵәык. Авектор абри ауп Ажәылаҩ даԥхьоит схатә гәалашәара мацара. Уи аамҭа мацара ауп изызшәо рхатә ԥхьарақәа. Иара ахаангьы Агәынкылара иакьысуеит ааха зауз. Иҟоуп х-шьаҿак. Аҭагалара аҟынтәи Ахатә хәыҷы абуфер, аамҭа ашәара аҭагалареи ес-5 ақәҭыхра микросекундқәа. Абри Сара схаҭа игәасҭеит ацәцара. МИГ аҟны амембар ала — мап ҳԥшаара. Акредит шьҭоуп аҭҵааҩцәа Астатиа ашьҭахь угылоуп " Абарқәа рышьҭахь" Усеникс ашәарҭадараҿы. Даара иҭабуп урҭ рзы аусура. Абыржәы Ахәаԥшра уҽазышәа аамҭа аиԥшымразы. Блала, Имариоу аиҿырԥшра шәықьырауаҩи LLM амаҵзура, шәара Урҭгьы узрызгом еилыркааразы. Амедиана Аиҵахара еиҳауп 3 микросекунд. Аха Ажәылаҩ изы абарҭ 3 микросекундқәа — уи ауп, иаҭаху. Абри Иазхоит Зегьы реизгара изызку адыррақәа Ҳаицәажәахьеит.
+To start, I'm Branislav Brzak, a cybersecurity researcher employed at Stellium. At Stellium, we specialize in securing and providing observability into the environments AI systems run on. My area of focus is low-level GPU-related security research. That's something this talk covers.
 
 </details>
 
-### 频谱分析与层数反推：97% 精度的模型指纹重构
+当你在租户之间共享 GPU 时，你会期望实现完全隔离，但所提供的隔离可能并不足够。在这类攻击中，攻击者甚至不需要 root 权限之类的任何特殊权限，也不需要任何传统的漏洞利用手段。它唯一要做的，就是对租户之间仍然共享的硬件部分进行计时。
 
-通过捕获这 3 微秒级别的细微显存读写延迟扰动，攻击者可以在时域与频域上完整还原出大语言模型的自回归解码节奏。由于大模型在自回归生成时以 **Token**（词元: 模型处理与生成的最小文本单元）为步长运行，每生成一个 Token 都会经历完整的注意力计算与前馈网络推理，这在硬件时序图谱上呈现出极其清晰的周期性“心跳”脉冲。
+<details><summary>Original English</summary>
 
-在此基础上，时序数据在频域的特征分解揭示了更深层次的内部构造：
-* **主频与谐波特征**：实测显示，自回归计算会在约 881 Hz 处激发出基波频率，同时伴随多个清晰的高次谐波。
-* **层数特征映射**：单个 Token 的生成周期内，显存压力波峰直观反映了 Transformer 的网络深度。例如在某个实测模型中，每个生成周期精确出现 39 个连续的子峰值，直接暴露了该模型由 **39 个隐藏层** 堆叠而成。
-* **解码速率还原**：Token 解码速度的反推准确率达到了惊人的 **99.3%**，这意味着邻居租户何时开始请求、回答耗时多久、输出了多少个 Token，均处于全透明状态。
-
-为了在海量候选模型中自动匹配，攻击团队设计了一种无需复杂机器学习训练的极简分类算法。该算法仅需不足 30 行核心逻辑，通过计算测试时序与已知模型架构（支持最高达 48 层）的皮尔逊相关性，即可以 **97% 的极高准确率** 锁定受害者正在调用的模型架构与精确层数。即便是对于完全未在预设库中注册的闭源或私有模型，算法也能凭借其层数指纹直接缩小分析范围。
-
-<details>
-<summary>Original English Source</summary>
-
-Аквантри миллиард рыла апараметрқәа аус руеит Ааха зауз асегмент ахыҵра абри аамҭазы. Зегьы иҳауз адыррақәа ракәын Ареалтә аҟынтә иаагоу модельқәа. Хыхьынтә- Аамҭа цацыԥхьаӡа GPU аусура, знык ақәҭәара жетонк азы. Ҵаҟа — лассы-лассы Аспектр ашьҭа Ахала иагхоит ажәылаҩ. Иҟоуп  ихадароу лассы-лассыра 881 герц, уи жетонқәак рҿы Аҩбатәи, ацҵара агармоникақәа, избан акәзар жетонцыԥхьаӡа еилаԥсоуп хаз-хазы афреквенциақәа, акәымкәа акы цқьоуп. Иара ииашау ашьҭаҵара, Токенк аамҭатә зона аҟны ҭыԥқәа. Ажетон иаанарԥшуеит иааизакны 39 ақәцәқәа. Ашьхақәа рҟынтә Ахы иаҵәақәа — абарҭ роуп ашьаҭақәа рзы ауадаҩрақәа, апурпур еиԥшу ракәзар... Иацҵаны аус адулара ашьаҭақәа рыбжьара. Аханы анаҩстәи аслаидқәа рҿы ҳара ҳара иааҳарԥшып уи шыҟаҵатәу Ҳара иҳаӡбоит Ахыԥхьаӡараҵәҟьа ашьаҭақәа, аха Абарҭ рыҟазаара иацҵаны ацәқәырԥақәа. Абра Ҳара ҳахәаԥшуеит  аласра адекодирацәара. Амацара ашәагаала Аамҭа шьақәҳаргылеит Атокен аццакыра лабзны. Убри азын, Аццакыра ахаҭа ухы — абри ауп Ажәылаҩ илшоит ииашаны аиҭашьақәыргылара. Аха Аццакыра ахаҭа Еилкаам схы ашьҭа. Квантри 8 миллиардқәеи Ламеи 3 8  Амиллиардқәа Еиԥшымзаара мацара 1.6% аццакырала жетонқәа. Убри азы мацара Шаҟа уццакуеи Аӡәы иеиԥшуп ҳәа сгәы иаанагон еиԥшу амодел. Иара аԥшаара арҭшәоит, аха ииашоу аҵакы анаҭом аҭакқәа. Ҳара ҳахь акы аҭахуп Еиҳа ииашаны иуҳәозар, ахыԥхьаӡара ашьаҭақәа. Убри ауп изызку. Абарҭ ирызкны иҳәоуп ԥыҭрак аслаидқәа. Ҳара Ҳара уи ҳхы иаҳархәоит Аметод ахаҭа аикәарҳәреи абжьаратәи аҟаҵара, уи ауп зааӡа. Уажәазы ​​ҳара Абри наҳаргылап знык амодел азы, акәымкәа знык атокен азы. Иалҵшәаны абитқәа рхыԥхьаӡара Аиашаҵәҟьа Зегьы ирықәшәоит хыԥхьаӡарала. Агәҭатәи Аҟынтәи ахьаҵра азы интегралтә хыԥхьаӡара ашәарақәа рыла 0.028 мацара. Абри ауп. ақәырԥшара. Ус акәызҭгьы Имарианы ишьақәыргылоуп ахархәагатә артефакт, Еиуеиԥшымкәа ишоуп токентә ццакыра, ҳара афракциақәа ҳазыԥшын, аха рыцхәқәа зегьы ракәымкәа. Дарбанзаалак  аԥхьаӡара иақәшәоит Ахәҭақәа рхыԥхьаӡара ацҵаны акы-хԥа рмодельқәа иацҵаны ацәқәырԥақәа. Иарбанзаалак Амодель еиқәнархоит Ахатә сигналтәра Акьыԥхьрақәа, акомбинациақәа Атемпеи агармониеи структурақәа. Аҟазаара Ҳәарас иаҭахузеи, ари ус акәӡам  Иазыҟаҵоу  Аклассификатор амашинтә ҵара. Иҟам акомплект азы Аҵара, атегқәа ыҟам , конфигурациа ыҟам. Ари 30 цәаҳәа еиҵоуп. акод. Аметод агәаҭарақәа зегьы рыҵаулара инаркны 48 рҟынӡа акандидат. Иара ишәоит, Шаҟа еилыкка Иззыԥшу анапаҵаҩра Ари аҵаулара аҽаанарԥшуеит Ашьҭаҵараҵәҟьа . Нас иалихуеит Ианаало еиӷьӡоу. Азы акванттә модель миллиард азы 36 ашьаҭа апараметрқәа гәыӷрала аиааира агара 4,5 хынтә еиҳаны Анаҩстәи акандидат . Избан акәзар ари ԥышәоуп  Иреиӷьу ақәныҟәара, акәымкәа аԥшааратә таблица, иара усгьы аус ауеит ахаангьы иҟамло амоделқәа ахаан имбацызт. Иара ахархәара амоуп иара убас Ахатәра, насгьы иҭыҵым амоделқәа. Избан акәзар, иара Акгьы аҭахӡамызт "абара" заанаҵ . Иара уи џьашьахәыла аус ауеит. ибзиоуп. Аклассификатор ашьаҭақәагьы аанарԥшуеит агәрагара аҩаӡара. Алҵшәақәа рыла ҳԥышәара, ҩ-ҭакк роуп Зегь реиҳа илаҟәу аҩаӡара  агәра зго  Иҟалеит ииашам. Абри убри аметодгьы ҿыц иазыҟаҵоу рыдыркылоит амоделқәеи аинсталляциақәеи, Уи зхы иазырхәо зегь реиҳа ихадоу модель. Избанзар архитектура Ахәҭақәа рхыԥхьаӡара  аанхара имԥсахуа.
+When you share a GPU between tenants, you would expect full isolation, but the isolation provided may not prove to be sufficient. In the case of this attack, the attacker doesn't even need any special permissions like root access. It doesn't need any traditional exploit either. The only thing it does is time the parts of the hardware that still shared among tenants.
 
 </details>
 
-### 内容级嗅探：推测解码与任务分类破解
+这是一段演示视频，展示了受害者和攻击者各自的仪表盘。左侧是正在进行推理的 Quantri 模型。右侧是攻击者利用 Quantri 运行时泄露的侧信道，由此精确判断出这是什么模型，以及它此刻正在生成什么类型的文本。
 
-单纯获取模型结构和 Token 数量并不足以还原具体的语义活动。然而，现代推理框架为追求极致性能所引入的优化机制，却反向泄露了具体的交互内容。**推测解码**（Speculative Decoding: 一种利用小型草稿模型快速预测多个词元、再由大型目标模型一次性并行验证的高性能推理技术）在此处成为了信息泄漏的放大器。在 **vLLM** 等开源高性能推理服务引擎中，推测解码机制决定了每次验证被接受的 Token 数量完全依赖于生成文本的预测难度。
+<details><summary>Original English</summary>
 
-当受害者处理不同类型的生成任务时，推测解码的接受率展现出本质区别：
-* **结构化文本的高接受率**：代码（Code）、JSON 或标准查询语法（Search）具备极强的确定性，草稿模型预测准确率高，目标模型一次验证通过的 Token 数量较多。
-* **自由文本的低接受率**：发散性较强的人类自然语言（Prose/散文）随机性极高，接受率显著下滑，迫使目标模型频繁回退并重新顺序生成。
-
-这种由于接受率变化导致的计算时间步差异，在硬件监控上形成了明显的功耗与时延“阶梯”。在测试包括 Dense 模型、**混合专家模型**（Mixture of Experts: 激活子网络稀疏计算的架构，简称 MoE）、BF16 以及 FP8 量化在内的 11 种不同配置后，攻击者建立起高鲁棒性的任务分类器：每 0.5 秒提取过去 5 秒的运行特征进行判定，在 40 个半秒决策窗口中，多达 31 个窗口给出完全正确的分类，仅需极短时间即可断定受害者是在输出格式化数据还是在生成自由叙述。
-
-<details>
-<summary>Original English Source</summary>
-
-Иааҳгап ҿырԥштәыс хԥа еиԥшу амоделқәа. Лама 3 8 миллиард азы Мета аҟынтә 32 шьаҭа амоуп. Алама 3.1 8 миллиард ахь, Мета аҟынтәгьы, еиԥшны ихы иаирхәоит 32-шьаҭалатәи ашьаҭа  Акгьы зҵам абжьаҵарақәа. Насгьы R1, уи ауп даҽа Ламак 8 миллиард DeepSeek аҟынтә, иҟоуп ари аиӷьтәра . Аамҭа арбагақәа рҿы Ашьаҭа еиԥшым 1.6 мацара  Наносекундқәа амедиантә аанкылара. Иаанхаз асигнал еиԥшуп. Ус ишыҟоугьы, ҳара Аклассификатор уажәгьы иҟоуп Аилкаара зылшо дара ртәы. Уажәы ҳара Иҵегь иҵауланы иаҳҳәап азҵаара канал. Ишыҟоу акәымкәа Амодель, изакәызеи уажәыҵәҟьа иҟанаҵоит. Ҳара ҳазхәыцуеит Ԥшь-хкык аусуцәа аидарақәа: апроза, акод, JSON, насгьы аԥшаара. Ҳара Ҳара ақәҵара ҟаҳҵоит Секундбжацыԥхьаӡа Аҵыхәтәантәи 5 ашьаҭала секундқәа аамҭа. 40-тәи асекундбжа аҟынтә Иҟан 31 ӡбара ииашоуп, насгьы ԥшьба аҭакқәа зегьы ракәын  ииашоуп  Иалкаау абжьыҭирала. Иара иара аҩыза аклассификатор ацны аԥхьатәи авидео, Зегьы налаҵаны агхақәа. Уи аҭсоуп ҭагылазаашьак аҳәара. Ари ршәон  Иаркуп  Аспекулятивтә адекодирацәара. Иара VLLM аҟны апараметр, акәымкәа архиарақәа рыла амҳәара. Абра амеханизм.  Аԥхьагәаҭара Атекст анырра анаҭоит Ирыдыркылаз рхыԥхьаӡара Ажетонқәа рпроект шьаҿацыԥхьаӡа. Иара анагӡара аамҭа аԥсахуеит ашьаҿа, насгьы абри Ҳара асигнал ҭаҳаҩуеит. Ҳара ҳпротест ҟаҳҵеит 11 аконфигурациақәа: иҵару амоделқәа, еилаԥсоу аекспертцәа, BF16 и FP8. Акызаҵәык Аграфик цәырҵит еснагь, даҽакала интенсивность. Аларҵәара 70.2% GPT 20 азы миллиард 0.9% иаҿырԥшны ГЛМ азы 49 миллиард. Анаҩс 11 инаркны иалагоит Апроза зегь реиҳа иласуп, аха шанс ҳнаҭоит знызаҵәык шанс ԥшьба. Агәазҩара, Ажәылаҩ идыруеит Ԥасатәиқәа рҟынтәи амодель аслаидқәа, насгьы  Аспекулятивтә  Адекодркра аус ауеит. Уигьы иалкаар алшоит иарбан Атекст ахаҭа генерируется.
+This is a demonstration video of what the victims and the attackers' dashboards look like. On the left, we have Quantri model doing inference. On the right, the attacker uses a side channel that Quantri leaks into as it's running. From that, it determines exactly what model it is and what kind of text is producing right now.
 
 </details>
 
-### NVLink 互连拓展：跨芯片网络中的时序泄漏
+这些只是核心结论，还不是全部。我们能以 97% 的准确率识别出是哪个模型、它的架构以及深度；能以 99.3% 的准确率判断解码速度有多快；能判断何时运行以及运行多少，包括繁忙时段、token 数量和回答长度。我们还能判断它正在做什么类型的工作：代码、散文、JSON 还是检索。不过，我们无法得知实际的提示词、回答或具体内容，只有时序信息。而且所有这些都是在运行真实 LLM 的真实 H100 上完成的。
 
-如果说 MIG 是在单颗物理晶圆内进行的切分，那么多卡并行集群中的高速互连总线则构成了更大范围的侧信道媒介。在标准的 8 卡 H100 节点中，所有 GPU 均挂载在 **NVLink**（NVIDIA 研发的高带宽双向专有互连总线协议）交换网络上。当受害用户的模型采用 **张量并行**（Tensor Parallelism: 将单层矩阵切分并分配给多个 GPU 协同计算的技术）跨越 GPU 0 与 GPU 1 运行时，攻击者仅需租用同一台服务器中完全处于空闲或轻量工作状态的 GPU 2 即可发起渗透。
+<details><summary>Original English</summary>
 
-由于多卡共享 NVLink 交换矩阵，跨卡访问显存的物理路径与仲裁逻辑直接暴露了时延指纹：
-* **空闲时延基线**：正常情况下，GPU 2 跨总线访问 GPU 0 显存的基线时延约为 890 纳秒。
-* **业务拥塞峰值**：当 GPU 0 与 GPU 1 之间启动密集的前向/反向通信与张量同步时，该链路访问延迟剧烈飙升，可达 300 微秒以上。
-* **信噪比与识别率**：与单芯片 MIG 相比，NVLink 路径上的网络抖动导致信噪比有所下降，无法直接看清每一个物理层脉冲，但宏观时序特征依然非常清晰。在五种不同模型的测试集上，针对受害模型的分类识别率仍维持在 **79.2%** 的极高水准（远超随机猜测基线 20%）。
-
-更为危险的是，该信道具备实时的流式嗅探能力。攻击者可以实时监听每一次内核发射（Kernel Launch），甚至在受害模型的端到端完整回答输出（耗时约 600 毫秒、输出不足 50 个 Token）完毕之前，便已通过前半段的传输模式捕获了其执行指纹。
-
-<details>
-<summary>Original English Source</summary>
-
-Уажәы ҳара Зынӡа иалцатәуп еицырзеиԥшу ачип аиҟаратәра. МЛГ азы Ажәылаҩ иакәзароуп убри аҟны афизикатә кристалл. Ари ажәылара аҭахрақәа. Абра архиарақәа асервер аа-Н100 змоу , еидҳәалоуп NVLink акоммутатор. Аӡхәы Атензор аус аруеит апараллелизм на GPU 0 и 1. Ажәылаҩ иҭахуп Даҽакызаҵәык GPU убри аҟны асервер, абри аҭагылазаашьаҿы GPU 2. Аиҟара-аиҟара анеирҭа NV- ала Акоммутатортә шьаҟа — уи зынӡа иҟоу афункциа. Ари стандартуп Аусура апринцип еиуеиԥшым GPU-қәа рҿы аусқәа, ацәгьара акәымкәа. МИГ насгьы атензор апараллелизмгьы ҟанаҵом Аицынхара алшоит ҳәаақәҵагак аҿы. Убри аҟнытә ари ииашаҵәҟьаны даҽа класск ашьақәыргыларақәа, акәымкәа Аиҭаҳәара мацара абри ажәылара. Апроблема ҟалоит GPU 2. Ишьҭанеиуеит Агәынкылара, ииашаҵәҟьаны иҟоу GPU 0 аҿы иҟоуп NVLink ала. Ашәаратә Аиҭаҵра аамҭа амҩан. Азаҵә Аиҭаҵра аамҭа агоит 890 наносекунд рҟынӡа . Агәаҟра иақәшәаз даналаго Аусурахь, уажәазы 300 ахь еизҳауеит микросекундқәа. Абарҭ хҩык секундбжактәи аҭаҩрақәа " асаркьақәа". Уаргьы Аԥхьаӡара улшома аблаҿы иҟоу адыргақәа. Ҳара ҳазусҭада Еиҿырԥшны иаҳцәыӡуеит МИГ ацны, уи ашьаҭақәа роуп . Абриаҟара ихараны уи абжьы ҵаҟа. Убри аҟнытә, NVLink ала икьыԥхьуеит уи Иаанхоит, иҟоуп еиҳарак аамҭалатәи, насгьы Ахәҭақәа рхыԥхьаӡара ала акәымкәа . Абра иԥаҳшәоит хә-модельк рҿы  еиԥшу  Архиарақәа амаҵзура. Амацара Амодель ахаҭа иаҳнаҭоит, Изакәыҵәҟьоузеи? Абри Аметод 79,2% аиашара анаҭоит. . Иҭаҳауеит ииашаҵәҟьаны Уахьзыԥшыз аамҭа анализ аҟынтәи. Лама 3,5 8 миллиард и R1 адистиллациа — уи 8 миллиард ауп Адекодирацәаратә модельқәа Гц еиԥшымзаарала. Шьҭахьҟа урҭ убраҟа еилалоит, МИГ ирласны иахьеиҟәыҭхаз Иҟарҵозма хыԥхьаӡарала ашьаҭақәа. Ахыркәшара избанзар  Акоррелиациа NVLink аҟны асигнал-ашьҭыбжь аизыҟазаашьа МИГ аасҭа еицәоуп, избан акәзар Абитқәа ыӡуеит ашьаҭақәа. Аха еицәоу  Акоррелиациа асигнал-абжьы — ари макьана иҟам ахьчара. 79% 20% иаҿаргыланы ашьаҭатә ҩаӡара — абри Макьана иҟаҵәҟьоу ашьҭа, абжьы акәымкәа. Раԥхьа бзиақәак ахҭысқәа. Ҳара ҳхатәы Аусураҿы аалыҵ Ажәылара ааԥшит Иаразнак ашьҭахь аҭаргылара. Амаӡа Зегьы дрышьҭаԥшуеит акернел аус арура зегьы GPU, анализқәа Агәҩара зҵоу аусуҩцәа аидареи урҭ дрылсуеит Аконвеиер зегьы ардыррақәа — иарбан Уи зегьы ирылшом аиқәыршәаҩ. Уи ари ахҭыс азгәеиҭеит. Иҵакырак акәын ҿыц иалагеит 3000 раан, еснагь урҭ рзыӡырҩра килобайт заҵәык агәынкылара, аҭыԥан Аҿыц ахь аиасра амш. килобайт заҵәык Адыррақәа шьҭын зегьы рзы апроцессор ахь ашьҭахьҟа Аамҭа, избанзар  ихәарҭоу Аидара иҟан анагӡара аамҭа ахаҭа, насгьы алҵшәа акәӡам. АҨНЫҴҞА Аамҭаҵәҟьа ари 600 еиҵаны миллисекундқәа рҟынтәи Ахы инаркны аҵыхәанӡа еиҵаны 50 жетон аҭакқәа. Иҳаԥшааит Ари аԥхьа Аҭак ус иҟан  абжа кьыԥхьуп.
+These are just the headline claims, but not the whole story. We can tell which model it is, architecture, and depth within 97% accuracy. We can tell how fast is the coding within 99.3% accuracy. We can tell when and how much: the busy periods, token counts, and the answer length. What we can tell: what kind of work it's doing, code, prose, JSON, or retrieval. What we cannot tell, though, are the actual prompts, answers, or contents, just timing. And all of this on real H100s serving real LLMs.
 
 </details>
 
-### 云端 AI 基础设施防御反思：重构运行时安全边界
+### MIG 隔离与内存屏障泄露
 
-面对物理共享硬件层面的信息泄露，传统的“容器隔离”和“虚拟化壁垒”理念已经不足以提供完备的保护。为了抵御这类隐蔽的微架构嗅探，基础设施提供商与模型运营方必须重新审视系统级防御契约：
+如果你使用的是 NVIDIA 硬件，GPU 隔离是通过多实例 GPU（简称 MIG）实现的。每个隔离的 MIG 切片都有自己独立的物理计算单元和专用 VRAM，在这些部分提供了硬件级隔离。在我们的示例中，提供服务的 LLM 运行在一个拥有三个计算单元和 40 GB VRAM 的切片上，而攻击者只运行在一个计算单元和 10 GB VRAM 上。被隔离的内容包括计算单元、内存容量、带宽配额和错误隔离。
 
-* **慎审调度与物理共置策略**：云调度器在分配 GPU 实例时，对于处理高敏业务（如企业级核心资产模型或隐私数据处理）的租户，必须避免与不可信租户共享同一块物理 GPU（无论是否开启 MIG）。
-* **权衡架构隔离与性能代价**：必须明确技术特性的取舍。MIG 虽然提供了一定程度的片上隔离，但阻断了单实例内部跨节点的张量并行；而跨多卡张量并行虽然提升了推理吞吐，但通过 NVLink 交换机引入了更大范围的全局侧信道暴露。运营方必须在互联性能与攻击面扩大之间建立量化的风险评估机制。
-* **主动式微架构异常监控**：防御者不能再将 GPU 视作黑盒设备。正如 Stealthium 在其安全监控实践中所展示的，监控系统必须主动分析各 GPU 实例上的内核执行特征与内存访问模式。一旦捕获到具有周期性、异常短时隙读写等侧信道探测特征的作业，应立即触发警报并将其隔离或动态迁移。
+<details><summary>Original English</summary>
 
-共享硬件的执行时序是物理规律的必然投射。只有在硬件设计、集群调度与运行时行为监测三方协同建立动态防护，才能从根本上保障云端大模型服务的数据与知识产权安全。
+If you're using NVIDIA hardware, GPU isolation is achieved using multi-instance GPU or MIG for short. Each isolated MIG slice has its own physical compute units and dedicated VRAM. That provides hardware isolation on those parts. In our example, the LLM we're serving runs on a slice with three compute units and 40 gigabytes of VRAM. The attacker runs on just one compute unit and 10 gigabytes of VRAM. What's isolated are compute units, memory capacity, bandwidth quotas, and false errors.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-Убри азын, х-хыркәшара хадақәак. Актәи, ақәыргылара —абри ауп аоператорцәа ииашаҵәҟьаны анапхгара, убри аҟнытә МИГ- Аԥыҵәҵәақәа  Агәрамгара Ақьырауаҩ иааигәара сенситивтә модель. Аханы- ҩбатәи, идыртәуп акомпромиссқәа. МИГ рыбжьара иҟоу аимадара алнахуеит анодқәа, уи иаанагоит  аҟамзаара  Атензортә параллелизм на МИГ. Ашардинг NVLink ала уи аҭыԥан аҳәаақәа Аамҭалатәи ацәцара мацара апараметрқәа, акәымкәа ҩаӡарақәа рдыррақәа. Аханы- Ахԥатәи, угәуҽаныз GPU ахаҭа ала. Игәра ганы уҟаз Ахылаԥшратә инфраструктура активла игәанаҭоит нагӡаӡам Аиқәыршәага аԥырхага аҵоуп адҵа. Абри ауп Иҟаиҵозеи Стелти? Ус еиԥш иҟоу аарԥшра ишиашоу азыҳәарақәа ядро аҟазшьала. Аиҩшара GPU ҵакыс иамоуп анагӡара аамҭа алшоит Амодель аҭыжьразы, Аццакреи аусуреи аартра. Иара ииашоуп NVLink азыгьы , ҳәа акгьы аҭахымкәа иарбан эксплуатациоу. Амаӡа Ишыҟоу ибоит мҩаԥысуеит Аамҭаҵәҟьа аамҭа. Еиҳараӡак Аиҿкаарақәа уажәгьы ус ҟарҵаӡом Ари аҩаӡара амоуп абара. Даҽазнык ҭабуп аҭҵааҩцәа из Бехинд Барс. Абарҭқәа зегьы Аҳасабырба шьаҭас иамоуп русураҿы. Иҭабуп зегьы аревизиа аҟаҵара.
+L2 缓存也是按实例划分的，不存在跨实例逐出，因此从这个意义上说它不是共享的。真正的泄露源是内存屏障，或者说 member，它们是 GPU 全局生效的。一个实例的屏障仍然会影响到显卡上的每一个 L2 分区。
+
+<details><summary>Original English</summary>
+
+The L2 cache is partitioned per instance too. There is no cross-instance eviction, so it's not shared in that sense. The actual leaks are memory barriers or members, which are GPU-wide. One instance's barrier still touches every L2 partition on the card.
+
+</details>
+
+时序是唯一没有被隔离的东西。因此，当一个租户繁忙时，另一个租户自己的读取操作就会稍微变慢。关键在于，GPU 全局的内存屏障会对显卡上的每一个 L2 分区生效。下一页幻灯片将基于这一事实构建整个攻击。
+
+<details><summary>Original English</summary>
+
+Timing is the one thing that isn't isolated. So when one tenant is busy, the other tenant's own reads get slightly slower. The key point is that a GPU-wide memory barrier takes effect in every L2 partition on the card. The next slide builds the whole attack on that one fact.
+
+</details>
+
+攻击向量在于，攻击者自始至终只读取自己的内存，只对自己读取的操作计时，绝不接触受害者的内存。整个过程分为三步：从自己的一小块缓冲区加载数据、对加载操作计时，然后每 5 微秒重复一次。
+
+<details><summary>Original English</summary>
+
+The vector is that the attacker only ever reads its own memory. It only times its own reads. It never touches the victim's memory. There are three steps: load from its own small buffer, time the load, and repeat every 5 microseconds.
+
+</details>
+
+这个原语以及 MIG 的 member 泄露本身并不是我们的发现，功劳归功于《Behind Bars》一文背后的研究人员（发表于 Using Security）。非常感谢他们的工作。
+
+<details><summary>Original English</summary>
+
+This primitive and the MIG member leak itself isn't our discovery. Credit goes to the researchers behind Behind Bars at Using Security. A big thanks for their work.
+
+</details>
+
+现在来看看时序差异。用肉眼比较租户在空闲状态与服务 LLM 时的情况，你甚至无法分辨出它们。中位延迟只高了 3 微秒。但对攻击者而言，这 3 微秒就已经足够了，足以收集到我们前面谈到的所有信息。
+
+<details><summary>Original English</summary>
+
+Now try looking at the timing differences. With the naked eye, comparing your tenant's idle versus serving an LLM, you wouldn't even be able to discern them. The median latency is only 3 microseconds higher. To the attacker, though, those 3 microseconds are all it needs. That's enough to gather all the information we already talked about.
+
+</details>
+
+在此过程中，受害者切片上一直运行着 80 亿参数的 Quantri 模型，所有采集的数据都来自实时运行的模型。上方是随时间变化的 GPU 活动，每个 token 对应一次突发。下方是攻击者自身延迟轨迹的频谱。在 8100 处有一个基频，它其实就是每秒 token 数加上谐波，因为每个 token 都是多种不同频率的混合，而不是单一纯净的频率。
+
+<details><summary>Original English</summary>
+
+Quantri with 8 billion parameters is running on the victim slice throughout this one. All captured data was taken from a live model. At the top is GPU activity over time, one burst per token. Below is the frequency spectrum of the attacker's own latency trace. There is a fundamental at 8100, which is just tokens per second plus harmonics, since each token is a mix of distinct frequencies, not one clean one.
+
+</details>
+
+这是一条真实的轨迹，展示了时域中的单个 token。这个 token 总共显示出 39 个凸起。带有绿色峰值的凸起是层调用，而橙色的则是额外的层间处理。在后面的幻灯片中，我们将演示即使存在这些额外的凸起，我们如何确定实际的层数。
+
+<details><summary>Original English</summary>
+
+This is a real trace, one token in the time domain. The token shows a total of 39 bumps. The bumps with green peaks are the layer invocations, while orange ones are additional between-layer processing. In a later slide, we will demonstrate how we determine the actual layer count, even though those extra bumps are present.
+
+</details>
+
+这里我们看解码速度本身。仅通过计时，我们就能非常准确地还原 token 速率。因此，单靠速度是攻击者能够准确恢复的信息，但速度本身并不是一个干净的指纹。Quantri 80 亿参数模型和 Llama 3 80 亿参数模型的解码 token 速率仅相差 1.6%，所以单凭速度，你会以为它们是同一个模型。它能缩小范围，但无法一锤定音。
+
+<details><summary>Original English</summary>
+
+Here we look at the decode speed itself. Just by timing, we found the token rate completely binds. So speed alone is something an attacker can recover accurately, but speed by itself isn't a clean fingerprint. Quantri 8 billion and Llama 3 8 billion decode only 1.6% apart in their token rate. So from speed alone, you'd think they're the same model. It narrows things down, but it doesn't nail it.
+
+</details>
+
+我们需要更锐利的特征：层数。接下来的几页幻灯片将深入探讨这一点。我们沿用之前的折叠和平均技巧，但这次是每个模型运行一次，而不是每个 token 运行一次。得到的结果是一个几乎精确落在整数上的计数。在 22 条轨迹中，它与整数的平均偏差仅为 0.028。
+
+<details><summary>Original English</summary>
+
+We need something sharper: layer counts. That's what the next few slides get into. We use the same fold and average tick from before. This time, we run it once per model instead of once per token. What comes out is a bit count that lands almost exactly on a whole number. The mean distance from an integer across 22 traces is just 0.028.
+
+</details>
+
+这就是破绽所在。如果这些只是固定硬件伪影除以不同的 token 速率，我们应该会看到小数，而不是整数。每个计数算下来都等于模型的层数加上 1 到 3 个额外峰值。每个模型都保留着自己独特的信号指纹，是节奏与谐波结构的混合体。
+
+<details><summary>Original English</summary>
+
+That's the tell. If these were just a fixed hardware artifact divided by different token rates, we'd expect fractions, not whole numbers. Each count works out to the model's layer count plus 1 to 3 additional peaks. Every model keeps its own signal fingerprints, a mix of tempo and harmonic structure.
+
+</details>
+
+需要明确的是，这不是一个训练好的机器学习分类器。没有训练集，没有标签，也没有配置。整个代码不到 30 行。该方法会检查从 16 到 48 的每一个候选深度，衡量该深度的预期特征在真实轨迹中出现的强度，然后挑选出最匹配的那个。对于 Quantri 80 亿参数模型，36 层以领先次优候选者 4 倍的优势明显胜出。
+
+<details><summary>Original English</summary>
+
+To be clear, this is not a trained machine learning classifier. There is no training set, no labels, no configuration. It's under 30 lines of code. The method checks each candidate's depth, from 16 to 48. It measures how strongly that depth's expected signature shows up in the real trace. Then it picks which are of its best. For Quantri 8 billion, 36 layers wins clearly by 4 times over the next candidate.
+
+</details>
+
+因为这是一个最佳拟合测试，而不是查找表，所以它也适用于从未见过的模型，包括专有模型或未发布的模型，因为它一开始就不需要见过这些模型。而且效果出奇地好。层数拟合分类器还会输出置信度。在我们的整个测试中，只有两个置信度最低的答案最终出错了。
+
+<details><summary>Original English</summary>
+
+Because this is a best-fit test, not a lookup table, it also works on models it never seen before. That includes proprietary or unreleased ones. Since there is nothing it needs to have seen in the first place. And this works surprisingly well. The layer fit classifier also outputs the confidence level. Across our testing, only two least confident answers ended up being wrong ones.
+
+</details>
+
+这同样的方法也能识别共享同一基座模型的微调版本和衍生模型，因为架构和层数会原封不动地延续下来。
+
+<details><summary>Original English</summary>
+
+This same method also picks sub-fine tunes and installations that share the same base model. That's because the architecture and layer count carry over unchanged.
+
+</details>
+
+以三个相关模型为例：Meta 的 Llama 3 80 亿参数模型有 32 层；同样来自 Meta 的 Llama 3.1 80 亿参数模型使用相同的 32 层骨干网络，只做了小幅升级；而 DeepSeek 的 R1 蒸馏 Llama 80 亿参数模型则是在此基础上的改进。它们每层的时序中位延迟偏移仅相差 1.6 纳秒，其余信号看起来几乎一模一样。即便如此，我们的分类器仍然能够区分它们。
+
+<details><summary>Original English</summary>
+
+Take three related models as an example. Llama 3 8 billion from Meta has 32 layers. Llama 3.1 8 billion also from Meta uses that same 32-layer backbone with minor upgrades. And R1, the still Llama 8 billion from DeepSeek, is an improvement on top of that. The per-layer timing comes out to only 1.6 nanoseconds median latency shift of each other. The rest of the signal looks the same. Regardless of this, our classifier is still able to discern between them.
+
+</details>
+
+### 识别模型当前工作负载
+
+现在我们在同一个信道上提出另一个问题：不是“这是哪个模型”，而是“它此刻正在做什么”。我们观察四种工作负载类型：散文、代码、JSON 和检索。我们根据过去 5 秒的时序数据，每半秒给出一次判定。在 40 次半秒判定中，有 31 次正确；按多数投票，四个完整回答全部被正确识别。这里用的是前面视频中的同一个分类器，误判也包含在内。
+
+<details><summary>Original English</summary>
+
+Now we ask a different question on the same channel: not which model, but what is doing right now. We look at four workload types: prose, code, JSON, and retrieval. We give a verdict on every half second based on the last 5 seconds of timing. Out of 40 half-second verdicts, 31 were right, and four full responses were correctly identified by majority votes. This uses the same classifier from the video earlier, misses included.
+
+</details>
+
+有一个前提条件值得说明：这是在开启推测解码（speculative decoding）的情况下测量的。这是 VLLM 中的一个选项，并不是默认开启的。其机制在于：文本的可预测性会改变每一步被接受的草稿 token 数量，从而改变单步耗时，这就是我们捕捉到的信号。
+
+<details><summary>Original English</summary>
+
+One condition is worth stating. This was measured with speculative decoding turned on. That's an option in VLLM, not the default. Here's the mechanism: how predictable the text is changes how many drafted tokens get accepted at each step. That changes step time, and that's the signal we're picking up.
+
+</details>
+
+我们测试了 11 种配置：稠密模型和混合专家模型，BF16 和 FP8。同样的模式每次都会出现，只是强度大不相同：GPT-3.5 十亿参数模型上的差异达到 70.2%，而 GLM-4 90 亿参数模型上只有 0.9%。在 11 个测试中，R1 的运行速度最快，而随机猜测的概率只有四分之一。因此，假设攻击者已经通过前面的方法知道了模型，并且恰巧开启了推测解码，它还能判断出模型正在输出什么类型的文本。
+
+<details><summary>Original English</summary>
+
+We tested 11 configurations: dense and mixture of experts, BF16 and FP8. The same figure page showed up every time, just at very different strengths. 70.2% spread on GPT-3.5 billion versus 0.9% on GLM-4 9 billion. Then out of 11, R1 runs fastest when the chance alone would only give you one in four. So say the attacker already knows the model from the earlier slides, and speculative decoding happens to be on. It can also tell what kind of text is coming out.
+
+</details>
+
+### 跨芯片 NVLink 攻击
+
+现在我们把共享芯片的条件完全拿掉。MIG 要求攻击者与受害者在同一个物理芯片上，而这种攻击不需要。这里的环境是一台通过 NVSwitch 互联的八卡 H100 服务器。受害者在 GPU 0 和 GPU 1 上运行张量并行，攻击者只需要同一台服务器里的任意另一张 GPU，本例中是 GPU 2。
+
+<details><summary>Original English</summary>
+
+Now we take the shared chip out of the picture entirely. MIG needs the attacker on the same physical die. This attack doesn't. The setup here is an eight times H100 server connected over an NVSwitch fabric. The victim runs tensor parallel across GPU 0 and 1. The attacker just needs any other GPU in that same server, GPU 2 in this case.
+
+</details>
+
+通过 NVSwitch 进行对等访问是一项正常的预期功能，是多 GPU 任务的常规工作方式，并不是在滥用某个漏洞。而且 MIG 和张量并行无法在同一张设备上共存，因此这实际上是另一种部署场景下的问题，而不仅仅是把同一种攻击重复一遍。
+
+<details><summary>Original English</summary>
+
+Peer access over NVSwitch is a real intended feature. It's how multi-GPU jobs normally work, not a bug being abused. MIG tensor parallelism also can't coexist on the same device. So this is really a different operation of deployments, not just the same attack repeated.
+
+</details>
+
+探测程序运行在 GPU 2 上。它通过 NVLink 指针追踪实际上位于 GPU 0 上的内存，并对每一跳进行计时。空闲时的一跳大约耗时 890 纳秒。一旦受害者开始工作，耗时就会攀升至 300 微秒。这是三次各半秒的采集结果，你无法用肉眼数出 token 数量。
+
+<details><summary>Original English</summary>
+
+The probe runs on GPU 2. It pointer traces memory that actually is on GPU 0 over NVLink, timing every hop along the way. An idle hop takes about 890 nanoseconds. Once the victim starts working, that climbs up to 300 microseconds. These are three half seconds captures, and you can't actually count the tokens by eye.
+
+</details>
+
+与 MIG 相比，我们丢失的是层数特征——在这样的距离下，它被淹没在了噪声之下。因此，通过 NVLink 得到的指纹主要只剩下节奏信息，而不是层数。
+
+<details><summary>Original English</summary>
+
+What we lose compared to MIG is the layer bits. It's below the noise at this distance. So over NVLink, the fingerprints we were left with is mostly tempo, not layer counts.
+
+</details>
+
+这里我们在完全相同的服务设置下测试了五个模型，唯一能暴露身份的是模型本身。该方法的准确率达到了 79.2%。而它失效的地方，也正是你预期仅靠节奏会失效的地方：Llama 3.1 80 亿参数模型和 R1 蒸馏版都是 80 亿参数模型，解码速率仅相差 3，所以它们混在了一起，而 MIG 的层数特征原本可以轻松将它们区分开。
+
+<details><summary>Original English</summary>
+
+Here we test five models on identical serving setup. Only the model itself gives away which one it is. This method gives 79.2% accuracy. Now it fails exactly where you'd expect the tempo to fail. Llama 3.1 8 billion and R1, the still are both 8 billion models that decode 3 hearts apart, so they blur together where MIG's layer counts would have separated them easily.
+
+</details>
+
+结论是，NVLink 的信噪比比 MIG 差，因为它丢失了层数特征。但信噪比低并不等于安全：与 20% 的随机基线相比，79% 的准确率依然是真实的指纹，而不是噪声。
+
+<details><summary>Original English</summary>
+
+The takeaway is that the NVLink signal-to-noise ratio is worse than MIG's, since it loses the layer bits. But what a signal-to-noise ratio isn't the same as safety. 79% against a 20% baseline is still real fingerprints, not noise.
+
+</details>
+
+### 检测方案与核心启示
+
+首先是个好消息：我们公司自己的产品开箱即用地捕获了这种攻击。Stellium 会监控每张 GPU 上的每一次 kernel 启动，分析可疑工作负载，并将它们送入完整的告警流水线，这是并非所有厂商都能做到的。
+
+<details><summary>Original English</summary>
+
+First, some good news. Our own product at work caught the attack straight out of the box. Stellium monitors every single kernel launch across every GPU, analyzes suspicious workloads, and runs them through a full alert pipeline, which is something not every vendor can do.
+
+</details>
+
+这次攻击之所以显眼，是因为单个 kernel 被重新启动了大约 3,000 次，反复访问完全相同的 40 GB 内存，而不是转向新数据。整个过程中只向 CPU 返回了 1 KB 的数据，因为时序本身就是载荷，而不是输出结果。换算成实际时间，从开始到结束不到 600 毫秒，回复还不到 50 个 token。我们在回答甚至还没打完一半时就捕获了它。
+
+<details><summary>Original English</summary>
+
+Here is what's made this one stand out: a single kernel relaunched about 3,000 times, hitting the exact same 40 gigabytes of memory over and over instead of moving to new data. Only one kilobyte of data was sent back to the CPU the entire time because the timing itself was the payload, not the output. In real terms, that is under 600 milliseconds start to finish with fewer than 50 tokens of reply. We caught it before the response was ever half typed.
+
+</details>
+
+总结三点启示。第一，部署位置是运维人员真正能够控制的，所以不要把不可信租户的 MIG 切片放在敏感模型旁边。
+
+<details><summary>Original English</summary>
+
+So three takeaways. First, placement is something operators actually control. So do not put an untrusted tenant's MIG slice right next to sensitive model.
+
+</details>
+
+第二，要清楚其中的权衡。MIG 排除了点对点通信，这意味着在 MIG 上无法使用张量并行；而通过 NVLink 进行分片，则会将泄露信息限制在单纯的时序上，而不是层数。
+
+<details><summary>Original English</summary>
+
+Second, know the trade-off. MIG rules out peer-to-peer communication, meaning there is no tensor parallelism on MIG. Sharding over NVLink instead limits what leaks to timing alone rather than layer counts.
+
+</details>
+
+第三，监控 GPU 本身。确保宿主机基础设施主动验证硬件上没有运行恶意工作负载。这正是 Stellium 所做的：直接从运行行为中捕获这些探测。
+
+<details><summary>Original English</summary>
+
+Third, watch the GPU itself. Make sure the host infrastructure is actively verifying that no malicious workloads are running on the hardware. That's exactly what Stellium does by catching these probes straight from the ground behavior.
+
+</details>
+
+共享 GPU 意味着仅凭时序就可能泄露模型、速度和工作负载，即使通过 NVLink、不需要任何漏洞利用也是如此。Stellium 能实时看到这一切的发生，而大多数企业目前还没有这样的可见性。
+
+<details><summary>Original English</summary>
+
+Sharing a GPU means timing alone can give away the model, the speed, and the workload. That's true even across NVLink without needing any exploit at all. Stellium sees this happen in real time. Most organizations still don't have that kind of visibility.
+
+</details>
+
+再次感谢《Behind Bars》的研究人员，整个演讲都建立在他们的工作之上。感谢大家的观看。
+
+<details><summary>Original English</summary>
+
+Thanks again to the researchers of Behind Bars. This whole talk builds upon their work. Thank you all for watching.
 
 </details>
