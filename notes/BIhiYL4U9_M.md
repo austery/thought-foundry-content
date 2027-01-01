@@ -6,103 +6,349 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=BIhiYL4U9_M
 speaker: AI Engineer
 tags:
-  - agentic-memory
+  - agent-memory
   - hybrid-search
-  - context-drift
-  - knowledge-graph
-title: 从上下文到持久记忆：构建真正可扩展的 AI 智能体记忆系统架构
-summary: 深入剖析 AI 智能体在处理长期任务时因缺乏持久记忆所面临的重复计算、幻觉激增与上下文漂移问题。系统性阐述情景、语义、程序与工作记忆四层模型，解构基于多模态数据库的混合检索路由与实体图谱，并提出涵盖脱敏过滤、冲突仲裁、生命周期老化及闭环反馈评估的生产级治理方案。
+  - data-governance
+  - multi-modal-db
+title: 将 Agent 记忆作为系统问题处理：构建受治理的持久化记忆层
+summary: Oracle AI Database 开发者布道师 Anders Swanson 提出将 Agent 记忆视为系统问题，主张通过持久化存储、混合检索和治理控制，将上下文转化为真正的记忆层，以解决重复工作和幻觉问题，提升 Agent 的长期效能。
 insight: ''
 draft: true
 series: ''
-category: ai-application
-area: tech-engineering
+category: ai-memory
+area: PAI
 project: []
-people: []
+people:
+  - Anders Swanson
 companies_orgs:
   - Oracle
 products_models:
   - Claude Code
+  - Codex
+  - Oracle AI Database
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 上下文窗口的认知局限与持久记忆层架构重塑
+大家好，我是 Anders，Oracle AI Database 的开发者布道师。今天我讲的是如何把 agent 记忆当作一个系统问题来处理：如何把上下文转化为真正的记忆层，让你的 agent 更好地工作。当我们谈论 agent 记忆时，说的是把记忆检索、记忆形成，以及支撑这些记忆的持久化存储组合在一起。
 
-在当前大语言模型与自主智能体的发展中，开发者普遍面临一个**系统性认知瓶颈**：误将**上下文窗口**（Context Window: 模型单次会话能够接收并处理的最大 Token 容量）等同于系统记忆。从工程本质来看，上下文窗口仅代表当前推理会话的瞬时工作区，一旦执行会话终结，智能体在处理工单、扫描代码库、排查根因以及合成修复脚本时所产生的高价值认知沉淀，便会随着进程退出而被彻底丢弃。当下一次面对同类甚至完全相同的任务时，诸如 **Claude Code** 或 **Codex** 等智能体被迫从零开始重新读取原始文件、发送相同查询并重复走通整条推理链。这种无状态设计不仅极大消耗算力与 Token 预算，更在无形中成倍增加了模型产生幻觉与决策偏差的概率。
+<details><summary>Original English</summary>
 
-为解决这一问题，部分团队试图通过简单拼接 **Markdown 文件**（Markdown Files: 用于离线存储上下文文档的轻量级文本层）或建立庞大的本地 Wiki 目录来模拟记忆，甚至借助系统原生检索工具（如 Grep）进行全文扫描。然而，随着协作主体与业务复杂度上升，基于离散纯文本文件的方案既无法承载高并发读写，也无法实现复杂的语义与图结构混合关联，其最终走向依然会逼近自研数据库的死胡同。真正的解法在于构建一套**企业级受控记忆层**（Governed Memory Layer: 具备生命周期管理、安全隔离、混合检索与反馈演化的持久化认知中枢），将智能体在任务中所沉淀的有效经验转化为结构化事实，形成可追溯、可审计且持续进化的持久知识闭环。
-
-<details>
-<summary>Original English</summary>
-
-Hola, soy Anders. I abogado promotor para la base de datos Oracle AI, y te diré cómo lo hicimos podemos acercarnos La memoria de los agentes como antes problema sistémico, cómo convertir contexto a la realidad el nivel de memoria que ayudará a su agentes para trabajar mejor. Cuando nosotros hablar de la memoria agentes, tenemos en significado del diseño recuperación de la memoria, formación de la memoria y almacenamiento permanente que proporciona trabajo estos recuerdos. Definitivamente , todos ya usado por diversos agentes, como Claude Code o Códice, y vi cómo ellos están trabajando en tarea, releyendo los mismos los archivos mismos de nuevo y de nuevo. Esto se debe a que no tienen conocimiento acerca de tuvo lugar en pasado. Contextual Las ventanas no son memoria. Esta es la entrada para sesión actual y No es una experiencia permanente. Digamos que tengo sesión del agente que funciona con entradas atención al cliente: Lee mucho documentos, realiza consultas, juegos error, encuentra causa raíz y realiza todo esto maravilloso trabajo, síntesis procedimiento útil. Qué está sucediendo ¿Al final de la sesión? Él simplemente desechado. Y esto porque no hay constancia. A través de mucho tiempo aparece otro agente, trabajando en tareas similares y obligado a repetir Todo el trabajo es el mismo. Está mirando de nuevo. documentos, realiza solicitudes, y esto es más oportunidades para delirios, alucinaciones y, en última instancia, más pequeños precisión. La memoria no es puede comenzar mientras esta útil experiencia Los agentes no lo son se convertirá en estado controlado. Aumento ventanas de contexto tampoco es una solución. Simplemente gastamos cada vez más fichas. La sesión se convierte en más tiempo, sucede compresión de datos. Señal útil para nuestros agentes se pierde entre la multitud irrelevante información. Asimismo " "borradores"—esto es solo Desvíos. Por ejemplo, archivos Markdown : comenzamos construir grande jerarquías de archivos, wikis , indicaciones. Él Ayuda, pero no lo es. revisado reproducción de datos. Los archivos no son escalado en grande multijugador entornos. Herramientas en como grep muy útil para buscar, pero son malos escalable y no proporcionar híbrido complejo retiro. A mí parece que si nosotros lo traeremos a conclusión lógica intentar construir nivel de memoria superior archivos, finalmente Vamos a crear nuestra propia base de datos datos. Pero puedes solo usa base de datos. En este presentaciones que Analicemos las lecciones que nos dimos cuenta proveedor de bases de datos datos, trabajando con clientes que desarrollar la memoria para agentes, resolver real problemas y necesidad oportunidades reproducción de datos.
+Hey, so I'm Anders. I'm a developer advocate for Oracle AI Database, and I'm talking about how we can approach agent memory as a systems problem. How we can take context and turn it into a real memory layer that is going to help your agents work better. When we're talking about agent memory, we're talking about composing memory retrieval, memory formation, and the persistent storage that's backing these memories.
 
 </details>
 
-### 人类认知映射：智能体多层记忆分类体系
+到现在为止，我们大概都用过不同的 agent，比如 Claude Code 或 Codex，也见过它们在做任务时反复读取同一批文件。这是因为它们不知道过去发生过什么。上下文窗口不是记忆。它们只是当前运行的输入，而不是持久化的经验。
 
-为了让沉淀下来的经验在架构中具备明确边界，现代记忆系统借鉴了认知心理学原理，将异构知识抽象为相互配合的四级认知模型。粗暴地将运行时的对话原始记录（Raw Transcripts）直接堆入数据库不仅会导致知识库充斥着杂乱碎片，更会严重污染推理链路。真正的记忆形成必须是一个高度提炼、结构化事实化的蒸馏过程。
+<details><summary>Original English</summary>
 
-* **情景记忆**（Episodic Memory: 记录特定任务时间节点、执行轨迹与历史会话片段的原始经验记录）：捕获过往发生的特定事件，便于溯源智能体曾经历的交互上下文。
-* **语义记忆**（Semantic Memory: 抽象沉淀的客观事实、实体属性、用户偏好与业务规则知识）：脱离具体时空背景的确定性知识网络，构成智能体跨任务执行的核心认知库。
-* **程序记忆**（Procedural Memory: 固化下来的标准作业流程、步骤规范与可复用决策逻辑）：定义“如何完成某项特定任务”的操作规范，使智能体遭遇重复场景时无需重新规划即可调用成熟工作流。
-* **工作状态/工作记忆**（Working Memory: 仅在当前子任务生命周期内有效的高频暂存状态）：维系当前正在处理的瞬时上下文，任务结束或经过预设时间衰减后，适时归档并转入其他长期记忆分类。
-
-在物理存储层面，单纯的向量集合已无法承载上述多维关系。一套严谨的记忆存储模式由**类型化记忆对象**（Typed Memory Objects）与复合寻址路由共同构成。每个记忆实体均需包含主键标识、文本正文、JSON 属性元数据、高维向量表示、全文倒排索引节点，以及连接上下文关联实体的**知识图谱边**（Graph Edges）。通过将时间戳元数据、审计事件（包含创建者身份、调用场景与关联日志）与实体图谱紧密绑定，系统才能够在检索阶段顺着图关系与时间窗口提取出高度精确的上下文关联网。
-
-<details>
-<summary>Original English</summary>
-
-Sistemas modernos memoria del agente convergen hacia un cierto modelo, que proporciona formación, reproducción, desarrollo y evaluación de la memoria. Entonces, cuando nosotros formamos recuerdos, esto se destilan experiencias, hechos estructurados. No es fácil. descarga sin procesar transcripciones. Cuando nosotros recreando recuerdos, La búsqueda híbrida se convierte en método dominante. Este es un formulario de búsqueda que combina sus diversos tipos. Este es un vector buscar similitudes, búsqueda léxica, buscar entidades por relacional objetos, derivar gráficos y varios señales de tiempo datos, relevancia y comentario. También necesitamos consolidación en estos sistemas. Después de todo, pueden Aparecen duplicados. Necesitamos resolver conflictos . El sistema debe desarrollarse con el tiempo. De lo contrario quedará obsoleto. se volverá irrelevante y inútil. Memorias se necesita un elemento temporario accesorios. Por lo tanto, ¿Cuándo se creó esto? ¿ ¿Cuándo fue antes? ¿Accedido? Como ¿Cuánto dura? ¿válido? Tal vez esto realmente solo durante cierto tiempo ventanas. Y todo esto tiene ser parte de regular retroalimentación y evaluaciones. Si no lo hago medir el uso y no hago reembolsos conexión a nivel de memoria, Todo esto fracasará. . Otro importante parte—este es el medio control control. Entonces, secretos, información personal —debería ser editado a entrando en el nivel memoria. Los derechos tienen estar limitado: para agente, para el trabajador proceso, equipo o usuario. Él especialmente importante en multiusuario entornos. A nosotros se necesitan los apropiados administrativo aprobación, verificación y oportunidad eliminando obsoleto o dañado datos. Cuando nosotros pasar por un ciclo memoria, agente celebra una sesión, Sí funciona, lee documentos, lanzamientos consultas, sintetiza datos útiles. Después o durante este Se crea la sesión hecho. Estamos grabando este hecho por edición, enriquecimiento y almacenamiento en nivel persistencia. Y entonces, cuando comienza otro sesión con el apropiado contexto, puede Extraer este hecho y úsalo para reconstrucción mapa de contexto. Entonces, él utiliza el hecho de trabajos anteriores, para hacerlo más fácil Siguiente tarea. Él reduce la cantidad de trabajo para el próximo agente. Y si esto agente con éxito utiliza el hecho, nosotros podemos añadir puntos comentarios a de este recuerdo. Entonces, nosotros nos adaptamos al ritmo tiempo. Nosotros obtenemos datos relacionados y reloj nuevo bienes parafernales. Estamos de nuevo nos volvemos hacia él y hacemos algo con ello. Ahora el recuerdo llamado como entorno de función Ejecución del agente. Por lo tanto, ella necesita niveles de lectura y escritura y almacenamiento. Su entorno de ejecución agente puede nivel de llamada memoria a través de ganchos, MCP, habilidades u otras métodos. API de nivel A La memoria se abre acceso a la API de lectura, grabación, reversa comunicación y administración y luego interactúa con almacenamiento o bases de datos datos. Respecto a la elección bases de datos, creo bases de datos multimodelos datos especialmente útil porque ellos permiten trabajar con líneas, columnas, vectorial representaciones, texto completo búsqueda, relacional objetos, gráficos, episodios y hechos en un solo lugar. Entonces tu memoria puede para ser almacenado en consolidado en un lugar con uno Conectando con la base de datos datos. Puedo realizar varios tipos de híbridos buscar y regresar datos recibidos. Como ¿Qué aspecto tiene este recuerdo? Ella estará escribió, y usted podría ver esto modelo en diferentes presentaciones o en de alguna forma. Esto es aproximadamente tomado de memoria humana y tal vez aplicado a agentes. Entonces, tenemos memoria episódica. Estos son pasados ​​ específicos eventos o fragmentos transcripciones, sobre que ellos trabajaron agentes. Tenemos memoria semántica. Estos son hechos concretos. Acerca de nuestros trabajadores procesos, preferencias usuarios y otros esencia. Tenemos memoria procedimental. Así es como lo hacemos realizó una cierta tarea o rutina, por ejemplo, paso colecciones. Estas son las reglas reutilizable utiliza que Los agentes serán llama de nuevo y de nuevo, si ellos repetir uno similar trabajar. Y tenemos estado de funcionamiento. Laboral estado—es como memoria a corto plazo. En esto estamos trabajando. estamos trabajando en el presente momento, y estos datos temporales puede ser válido solo durante un cierto lapso de tiempo, después de lo cual podemos moverlos a otro tipo de memoria. Esto nos ayuda. distribuir datos por diferentes categorías, y podemos aplicar diferentes técnicas de búsqueda para este tipo de memoria. Qué esquema de almacenamiento ¿memoria? La memoria es objetos tipificados más ruta de búsqueda. Entonces, nuestro objeto tendrá memoria identificador, por ejemplo, primaria llave. Contendrá contenido de texto, JSON- etiquetas y datos documento. Él tendrá vector representación. Nosotros creamos un vector en basado en el contenido de índice del vector buscar semejanza. Idealmente también tendremos índice de texto para alivio texto completo búsqueda por palabras clave palabras. Cual combinado con búsqueda vectorial. Nosotros podemos tener un gráfico conexiones con varios costillas. Memorias puede estar relacionado a través del grafo de entidades. Es decir, este recuerdo conectado a eso un recuerdo que conectado a otro recuerdo. Él contexto adicional, que podemos extraer durante la etapa buscar. Nosotros también podemos tener hechos temporales. A ¿En qué punto es esto? ¿Es válido el recuerdo? ¿Cuándo fue la última vez que lo vimos? ¿usado? Y, lo cual es extraordinario importante, auditoría eventos. ¿Quién lo creó? ¿Este recuerdo? ¿Para qué? se utilizó ¿ Un diario de cómo él se utilizó y metadatos relevantes. Todo está como debe estar. parte de su plan almacenamiento cuando nosotros Trabajamos con la memoria.
+And we've probably all used different agents at this point, agents like Claude, Code or Codex, and we've seen them work on a task and reread the same files over and over again. And this this is because they have no knowledge of what has happened in the past. Context windows are are not memory. They are the input for the current run and not a persisted experience.
 
 </details>
 
-### 多模态数据库底座与复合加权混合检索
+假设我有一个 agent 会话，它在处理客户支持工单，读了一堆文档，跑了一堆查询，复现了故障，找到了根因，做了很多很有价值的工作，最终总结出了一套有用的流程。会话结束时会发生什么？这些全都被丢掉了，因为没有持久化。过了一段时间，另一个 agent 进来处理类似的任务，不得不把所有同样工作重做一遍。于是它又去搜更多文档，跑更多查询，这就带来了更多出错的机会、更多产生幻觉的机会，最终保真度也更低。只有当我们把 agent 的这些有用经验转化为受管理的状态时，记忆才真正开始。
 
-当智能体在运行时环境（Agent Execution Runtime）中通过协议（如 **MCP**（Model Context Protocol: 开放智能体上下文协议）或自定义技能钩子）调用记忆层时，底层基础设施必须支撑起高度复杂的复合查询。采用割裂的技术栈（例如将向量库、图数据库、关系型数据库分立搭建）会引入巨大的分布式同步开销与事务脆弱性。相比之下，采用**多模态数据库**（Multi-Model Database: 在统一存储引擎中集成关系表、JSON、向量检索与图遍历能力的架构，如 **Oracle AI 向量数据库**）能够允许单个统一连接完成异构数据的跨模态处理。
+<details><summary>Original English</summary>
 
-在构建记忆检索流时，单一检索策略均存在严重缺陷：纯向量相似度检索虽然善于捕捉模糊语义，但在精确术语、代码符号或产品型号上极易出现语义偏差；纯词法匹配则缺乏泛化能力。因此，生产级智能体必须依赖**混合检索**（Hybrid Search: 结合语义向量、关键字词法、关系约束与图跳跃的复合召回引擎）：
-
-1. **向量距离匹配**：通过密集向量嵌入捕捉概念近似性；
-2. **倒排词法检索**：利用精确匹配算子快速筛选特定标识符与短语；
-3. **图谱关系扩展**：通过实体节点间的边关系抽取邻域关键背景；
-4. **时效性与权重重排序**：结合最后访问时间、创建窗口衰减因子与系统历史置信度，为各分支检索结果赋予加权得分。
-
-最终，系统将多条分支的分值统一归一化并合成总评分，截取 **Top-K 最优候选结果**，作为精准上下文切片注入到当前智能体的提示词空间中。
-
-<details>
-<summary>Original English</summary>
-
-Cuando creamos recuerdos, queremos darles forma conscientemente. Bien recuerdos mucho útil. Por lo tanto, necesitamos determinar lo vital ciclo, volumen, varios conexiones y metadatos asociados. Cuando el entorno ejecución del agente decide crear memoria, debemos Comienza a editar. La edición es muy lo primero importante paso a paso, porque antes para realizar incrustaciones o enriquecimiento, quiero eliminar personal datos. No quiero eso. secretos o inapropiados información extraña alcanzó el nivel memoria. Esta es una receta desastres. Por lo tanto nosotros primero realizamos edición. Entonces nosotros podemos enriquecer memoria. Con qué esto está relacionado ¿memoria? ¿Qué metadatos? ¿Este recuerdo? Nosotros podemos aplicar a ello el ámbito de acción. ¿Qué agente funcionó? ¿Sobre este recuerdo? Qué ¿Esto es un equipo? ¿Qué es esto? ¿organización? Él ayuda a agrupar datos para que yo no recibido de otros sesiones de recuerdos, relacionado con otros agentes o trabajadores procesos que contribuyen confusión. Podemos para incrustar, es decir, crear vector de contenido. Y entonces podemos para formarse así llamado episodio. Él fragmentos transcripción, de la cual Se creó un recuerdo. Esto es útil para controles de origen y adicional contexto. Cualquier específico para organizaciones políticas también es posible Solicita aquí. Todo, ¿Qué necesitas para? su específico caso de uso . Y entonces podremos guardar datos en nivel persistencia. Cuando nosotros llamamos al nivel memoria, nuestro la búsqueda híbrida se hace realidad. Híbrido la búsqueda es una combinación diferentes tecnologías de búsqueda, que le permite encontrar más resultados precisos. Entonces, ¿cómo podemos nosotros aplicar búsqueda híbrida? En primer lugar, podemos usar búsqueda vectorial, para encontrar semánticamente similar recuerdos. Entonces podemos agregar búsqueda léxica, para encontrar coincidencias exactas palabras clave. Y luego podemos agregar búsqueda en el gráfico, para encontrar entidades relacionadas y conexiones. También podemos usar tiempo y relevancia datos, para que usted pueda dar prioridad a los nuevos o recuerdos más relevantes. Y entonces nosotros aplicamos pesos a cada uno de estos tipos de búsqueda, para obtener una calificación compartida. Esto nos da la oportunidad configurar la búsqueda bajo su específico necesidades. Por ejemplo, si nosotros Estamos buscando un código específico, tal vez nosotros Queremos darle más peso búsqueda léxica y menos vector. Y si nosotros Buscamos conceptos abstractos, podemos dar más peso vector búsqueda y ligeramente inferior en léxico. Él origen de la memoria, ¿De dónde vino ella y cómo lo conseguimos. Él También es importante. Cuando estamos considerando búsqueda híbrida: distancia vectorial útil para semánticamente similar cosas operador " contiene"—ideal para búsqueda léxica, más gráficos tablas, datos de tiempo etc. Tomamos estos sucursales y solicitar pesos para ellos. Podemos asignar pesos dependiendo de las necesidades. Esto es lo que es posible. configurado en su algoritmo híbrido buscar. Resultados están unidos en puntuación total de diferentes ramas de consultas, y entonces podemos tomar top-K resultados, de modo que diga: aquí hay tres mejores resultados nuestro híbrido buscar. Aproximadamente así se puede implementar búsqueda híbrida en base de datos multimodelo datos que son capaces de proporcionar todos estos métodos de búsqueda con una interfaz.
+If I have some agent session, let's say he's working on customer support tickets, he reads a bunch of documents, he runs a bunch of queries, he reproduces a failure, finds root cause, and does all this like great valuable work that synthesizes a useful procedure. What happens at the end of the session? It's tossed away, and this is because there's no persistence. You know, along later another another agent comes on and he works on a similar task and he has to repeat all of this same work. So he's he's searching more documents, he's running more queries, and this is more opportunity for failure, more opportunity for hallucinations, and and ultimately less fidelity. And memory really cannot begin until these useful experiences from our agents are transformed into managed state.
 
 </details>
 
-### 安全防线、冲突裁决与记忆生命周期治理
+更大的上下文窗口也不是解决办法。我们最终只会投入越来越多的 token。会话变得更长，发生压缩（compaction），对 agent 有用的信号反而淹没在一堆无关信息中。
 
-记忆层不仅是静态的读写存储器，更是充满动态风险的运行系统。未经清洗和治理的数据会导致系统迅速劣化。生产级记忆治理必须建立从写入前审查到失效淘汰的完整防护闭环：
+<details><summary>Original English</summary>
 
-* **数据脱敏与写入过滤**（Sanitization & Redaction: 阻止敏感数据进入长期存储的合规过滤机制）：在计算向量嵌入或持久化前，必须强制剥离 API 密钥、个人身份识别信息（PII）以及不相关的会话噪声。
-* **租户隔离与权限划界**（Demarcation & Tenancy Scope: 防止跨用户、团队或智能体越权访问的隔离边界）：严格限定单条记忆所属的智能体、团队或用户域。缺乏清晰划分会导致灾难性的数据越权泄露，如同普通用户直接读取到其他账号的对话历史。
-* **记忆投毒防御**（Memory Poisoning Prevention: 拦截恶意提示注入与不可信指令固化的防护屏障）：防范不可信数据源诱导注入破坏性指令并被记忆层固化为长期规则。必须引入严格的熔断机制、合规审查与可信度评分。
-* **冲突检测与裁决**（Memory Conflict Resolution: 针对互相矛盾的事实所执行的版本与真值仲裁）：当不同记忆片段给出互相矛盾的指令时，智能体会陷入认知死锁。系统必须通过冲突识别、版本控制与置信度权重进行优先级裁定。
-* **过载抑制与陈旧衰减**（Context Drift & Over-emission Management: 应对认知漂移与无用信息泛滥的淘汰机制）：随着知识库规模从几千条膨胀至数十万乃至数百万条，弱相关记忆与陈旧技术配置（例如项目已从 **npm** 迁移，但旧构建指令仍在库中）会充斥检索通道。系统必须引入时间窗口淘汰机制，配合生命周期管理淘汰死数据。
-
-<details>
-<summary>Original English</summary>
-
-La memoria no es simple el almacenamiento donde nosotros grabamos y desde dónde Leímos los datos. Eso ser cierto útil, la memoria tiene desarrollarse con el tiempo. Nosotros tampoco queremos constantemente descargar todo datos, de lo contrario vamos a conseguir un montón memoria basura. Aquí podemos cerrar el bucle de memoria mediante consolidación y manejo de errores. Memoria obsoleta puede aparecer cuando, Digamos que mi proyecto usó NPM y Entonces decidimos cambiar a otro sistema de ensamblaje. Qué Esto le sucederá a todo el mundo. memoria asociada con ¿NPM? Si el agente se volverá hacia ella, esto será problemático y él puede intentarlo hacer algo malo. El sistema debe esperar la aparición datos desactualizados a través de la deriva contexto cuando mencionado. Equivocado el contexto puede surgen cuando nosotros incorrectamente limitamos los límites memoria. Es como si tú Inicia sesión en tu cuenta ChatGPT y vi historial de mensajes otra persona. Ejem, si no lo haces aplicar lo apropiado demarcación, tú puedes obtener filtraciones graves datos. Entonces, esto tiene ocurrirá durante grabación y durante leer. Envenenamiento memoria—es entonces fuente poco fiable lugares peligrosos instrucciones en su niveles de memoria. ¿Es esto o No es lo peor escenario: sucedió solicitud de inyección, en Tú no estabas allí. fusibles, debida diligencia, censura o control memoria, y allí Ocurrió algo muy malo. peligroso, por qué Todos tus datos han sido filtrados. . Así que sea muy cuidado de evitar similares cosas gracias a adecuado fusibles y administrativo comportamiento. Conflicto memoria—es cuando en Tengo dos diferentes. fragmentos de memoria. Uno dice: "Oye, nosotros estamos realizando tareas "Como esto." Y otro dice: "Bueno, en realidad nosotros "Lo hacemos así." Dado que ambos relacionarse con uno y el mismo la misma tarea, ellos tendrán alta calificación en buscar. Entonces tú, probablemente lo conseguirás estos mismos conflictos en su contexto tarjeta. Y cuando el agente Esto se lee, es así: " Bueno, me lo dijiste, que el restaurante está a la derecha, pero de hecho él izquierda. No sé qué. para hacer". Así que detección y La verificación aquí es muy importante para resolución de conflictos . Demarcación también. A veces hay diferentes maneras ejecución de uno y la misma tarea. Emisión excesiva y irrelevancia surgir como tu crecimiento sistemas de memoria. Si Nosotros solo hacemos cosas todos los datos allí, no Pensándolo bien, lo que escribimos, podemos para meterse en una situación emisión excesiva, cuando tenemos tantos partidos débiles que están desbordados tarjeta de contexto. Él el mismo problema que con un muy grande ventana de contexto, donde estamos intentando Aprieta todo lo que puedas más datos. Él Es simplemente confuso. La irrelevancia es semánticamente cercano recuerdos que son altamente están clasificados como híbridos buscar, pero no precisamente relacionado con la tarea. Acaban de llegar alta calificación. Por lo tanto Estos son problemas gestión y configurar su algoritmo de búsqueda . Una fuga de datos es cuando extraño, inesperado Entrada de datos sistema de memoria. Él versión menos seria envenenamiento de la memoria. Enriquecimiento adecuado y filtración entradas de memoria en tiempo de grabación: este es el camino resolver el problema fuga. Con el tiempo, nosotros También obtenemos deriva oculta. Él cuando el sistema de memoria está creciendo. Tal vez funcione. simplemente genial en miles de registros. Pero entonces cuando los tenga 50 mil, un millón o más, lo entiendo todo estos extraños resultados, y ella no lo es en absoluto obras. Así que, mucho, muy importante aplicar contramedidas apropiadas: edición anterior grabación, comprobación área de visibilidad, ciclo de vida y qué lo más importante, comentario.
+Larger context windows are also not the solution. We end up throwing more and more tokens. The session grows longer. Compaction occurs. The useful signal that occurs for our agents is lost in a slew of other irrelevant information.
 
 </details>
 
-### 闭环反馈演化：走向自适应生产级智能体工程
+同样，草稿本也只是权宜之计。比如 Markdown 文件，我们开始搭建庞大的文件层级、wiki、prompt。这些确实有帮助，但这不是受治理的召回。文件在大型多租户环境中无法扩展。像 grep 这样的工具在查找数据时非常有用，但它们也不易扩展，而且不是复杂的混合检索。我觉得，如果顺着在文件之上构建记忆层的逻辑一直走下去，我们最终会自己造一个数据库。其实你直接用数据库就行了。
 
-构建记忆基础设施的终极闭环在于**反馈驱动的质量演化**（Feedback Loop Evolution: 依据下游实际执行成败动态调整记忆权重的强化学习机制）。记忆的实用价值必须具备可度量性：当智能体检索并调用某一记忆片段后，若任务成功解决，该条记忆的置信度评分应获得正向强化；相反，若该记忆诱导了执行故障或异常，其权重与召回排名将立即被降级惩罚，甚至直接触发审查或归档。
+<details><summary>Original English</summary>
 
-没有持久受控记忆支撑的智能体，本质上是在无休止的“薛定谔循环”中低效运转——重复解析相同代码库、重新发起相同网络探测、不断在早已解决的技术坑洼中重犯相同错误。通过在底层引入多模态数据库底座，配合官方开源的 **Python SDK** 与预置的工程用例，开发者能够快速将多模态数据原语装配为工业级记忆系统。将智能体从瞬时上下文的牢笼中解放出来，使其能够在前序经验的稳固台阶上继续推进工作，是真正迈向低成本、高可靠、自主进化的智能系统的必由之路。
+Likewise, scratch pads are workarounds. So things like markdown files, we start building large hierarchies of files, wikis, prompts. These do help, but this is not governed recall. Files do not scale in large multi-tenant environments. Tools like grep are extremely useful for finding data, but they also don't scale well, and it is not complex hybrid retrieval. And I feel like if we continue to the logical conclusion of trying to build a memory layer on top of files, we're going to be building our own database. And I don't, you could just use a database.
 
-<details>
-<summary>Original English</summary>
+</details>
 
-Comentario- Esto es lo que cierra el círculo. memoria. Calidad La memoria debería ser mensurable. A nosotros Se requiere corrección adquisición de datos. Nosotros debe tenerse en cuenta obsoleto o recuerdos dañinos y, en última instancia, utilidad sistemas para procesos adicionales. Esto debería afectar decisión sobre ciclo vital categoría. Entonces, si el agente recibe memoria potencial, él utilizará o rechazarlo. Tal vez si él lo usaré, todo saldrá mal y El sistema fallará. Este reverso La conexión debe volver. Y si el recuerdo era evaluación perjudicial comentario debería disminuir. Si él era útil, tal vez podamos recaudar su calificación. Así que esto es No es solo un almacén. Debe conservarlo. Tu nivel de memoria debe conservar información sobre si había recuerdos útil, anticuado, irrelevante, dañino, etc. Nosotros Realmente queremos diseñar mesurado reproducción de datos de controlable formación de la memoria, construido sobre multimodal plataforma de almacenamiento . Sin memoria estos agentes con más probabilidad se reiniciará lo mismo tarea. Ellos serán para crear todo de nuevo y otra vez. Ellos serán leer los mismos archivos. Ellos serán hacer lo mismo peticiones. Ellos gastará mucho tiempo, un montón de fichas, funcionará mucho más lento y habrá mucho más propenso a errores. Ellos serán repite los mismos errores. Si el agente no sabe nada experiencia previa, él hará lo mismo de nuevo. Y si esta acción estaba equivocado, él Volveré a equivocarme y otra vez. Y con un control agentes de memoria puede continuar trabajar desde ese lugar, ¿Dónde se detuvieron? Ellos poder para usar eso, lo que les precedió, y, eventualmente, reducir número Fracasos repetidos. Este es el verdadero objetivo. grabación, recepción, gestión y evolución. Queremos elevar el nivel éxito. Queremos Hazlo más rápido. Nosotros queremos hacer esto más económico. Queremos Hazlo mejor. Si usted prefiere en la práctica, yo recomiendo Conozca nuestros SDK de Python para memoria agentes. Este código te guiará por enlace a GitHub con portátil Python, donde se muestra cómo es hacer con la ayuda de nuestro SDK. Este SDK construido sobre la base de primitivas básicas datos. Todo de lo que estamos hablando Aquí estamos hablando de, existe en base de datos. Tenemos También está nuestro centro desarrolladores. Si usted ingeniero de IA o desarrollador y tú interesante, qué moderno base multimodal Los datos encajan en desarrollo de artificial ¿inteligencia? Es lo mismo. un lugar donde puedes ver nuestro ejemplos, ver, lo que es posible y, tal vez , incluso inspírate crear algo genial con la ayuda de Excelente base de datos. HAY, Una vez más, soy Anders, eh, Anders Svensson. Si Quieres para charlar o Contáctame, yo Estaré en el stand de Oracle. Bueno, muchas gracias. Espero que eso haya sido todo. es bueno para ti, y, eh, te ayudó en creando cosas maravillosas cosas. Muchas gracias.
+### 现代 agent 记忆系统的模式
+
+这次演讲总结了我们作为数据库厂商，在与开发 agent 记忆的客户合作时学到的经验——这些客户正在用 agent 解决实际问题，并且需要召回能力。我们看到现代 agent 记忆系统正在收敛到一种模式，即实现记忆形成、记忆召回、演化与评估。当我们形成记忆时，得到的是提炼后的经验和结构化事实，而不是原始对话记录的堆砌。
+
+<details><summary>Original English</summary>
+
+In this presentation, this is unpacking the lessons that we've learned as a database vendor working with customers who are developing agent memory, customers who are solving real problems with agents and needing recall. And where we're seeing modern agent memory systems converge is there's there's a pattern that's implementing memory formation, memory recall, evolution, and evaluation. So when we form memories, these are these are distilled experiences, structured facts. This is not a raw transcript dump.
+
+</details>
+
+在召回记忆时，混合检索正在成为主流方法。这是一种融合了多种搜索方式的检索，包括向量相似度搜索、词法搜索、基于关系对象的实体搜索、图遍历，以及基于时间数据、时效性和反馈的不同信号。我们还需要在这些系统中进行整合，因为会出现重复项，也需要解决冲突。系统需要随时间演化，否则就会变得陈旧、无关、毫无用处。
+
+<details><summary>Original English</summary>
+
+When we're recalling memories, hybrid retrieval is emerging as a dominant method. This is this is a form of retrieval that fuses different types of search, so vector similarity search, lexical search, entity search over relational objects, graph traversals, and different signals over temporal data, recency, and feedback. We also need consolidation in these systems, so duplicates can emerge. We need to resolve conflicts. The system needs to evolve over time, otherwise it becomes stale, irrelevant, and useless.
+
+</details>
+
+记忆需要时间维度。它是什么时候创建的？什么时候被访问过？有效期有多长？它可能只在特定时间窗口内有效，而所有这些都需要纳入定期的反馈和评估。如果我不衡量使用情况，不把反馈送回记忆层，整个系统就会崩溃。
+
+<details><summary>Original English</summary>
+
+Memories need element of temporality. So when was this created? When was it accessed? How long is it valid for? It may only be valid for a certain time window, and this all needs to come into regular feedback and evaluation. If I'm not measuring use, I'm not sending feedback into the memory layer. It's all going to fall over.
+
+</details>
+
+另一个重要部分是治理控制。密钥和个人信息在进入记忆层之前需要脱敏。权限需要限定范围，限定到 agent、工作流、团队或用户。这在多租户环境中尤为重要。我们需要适当的管理员审批、审查，以及抑制陈旧或被投毒数据的能力。
+
+<details><summary>Original English</summary>
+
+Another important piece is the governance controls. So secrets, personal information that needs to be redacted before it hits the memory layer. Rights need to be scoped, scoped to the agent, scoped to the workflow, the team, the user. This is especially important in multi-tenant environments. We need appropriate admin approvals, review, and ability to suppress stale or poisoned data.
+
+</details>
+
+我们走一遍记忆闭环：首先有一个 agent 会话，它执行工作、阅读文档、运行查询、合成有用数据。会话之后或会话期间，会创建一条事实。我们通过脱敏、丰富信息将其记录下来，存入持久化层；之后当另一个具有相关上下文的会话出现时，就可以检索这条事实，并用它来重构上下文卡片。也就是说，它利用先前的事实让下一个任务变得更容易，减少下一个 agent 的工作量。
+
+<details><summary>Original English</summary>
+
+When we walk through the memory loop, we have an agent session. It does some work, reads documents, run queries, synthesizes useful data. After that session or during that session, a fact is created. We record that fact through redacting, enriching, storing it in the persistence layer, and then when another session comes along with related context, it can retrieve that fact and use it for context card reconstruction. So it's using that fact that came from a prior art to make the next task easier. That's less work for the next agent to do.
+
+</details>
+
+如果那个 agent 成功使用了这条事实，我们就可以给这条记忆加上反馈分数。这样系统就能随时间自适应。我们获得了相关数据和新的时间信息，再次访问它，并基于它做了些事情。
+
+<details><summary>Original English</summary>
+
+And if that agent uses the fact successfully, we can add feedback scores to that memory. So we're adapting over time. We get related data and new temporality. We access it again. We we did something with it.
+
+</details>
+
+现在，记忆是由 agent 运行时作为函数调用的，因此需要读取、写入和存储层。你的 agent 运行时可以通过 hooks、MCP skills 或其他方式调用记忆层；记忆层 API 会暴露读取、写入、反馈和管理 API，然后与存储平台或数据库交互。在数据库的选择上，我认为多模数据库特别有用，因为它让你可以在同一个地方处理行、列、向量嵌入、全文搜索、关系实体、图、episode（片段）和事实。这样你的记忆可以集中存放在一个地方，只需一个数据库查询连接，我就能执行各种混合搜索并返回数据。
+
+<details><summary>Original English</summary>
+
+Now memory, it's invoked as a function by the agent runtime, so it needs read, write, and storage layers. Your agent runtime can invoke the memory layer through things like hooks, MCP skills, or other methods, and the memory layer API is exposing these the read, write, the feedback, administrative APIs, and then talking to the storage platform or databases. The choice of database here, I think multi-model databases are especially useful because they allow you to not work work with your rows, columns, vector embeddings, full text search, relational entities, graphs, episodes, and facts all in one place. So your memory can live in a consolidated place with one database query connection. I can do all sorts of hybrid search and return that data back.
+
+</details>
+
+### 记忆的类型与存储模式
+
+记忆长什么样？它是分类型的。你可能在其他演讲中见过这个模型或它的某种变体。它大致借鉴了人类记忆，也可以应用到 agent 上。首先是情景记忆（episodic memory），这是 agent 处理过的具体过去事件或对话记录片段。
+
+<details><summary>Original English</summary>
+
+What does the memory look like? It's going to be typed, and this you may have seen this model at different presentations or some form of it. This loosely comes from human memory. It can be applied to agents. So we have episodic memory. This is specific past events or slices of transcripts that the agents worked on.
+
+</details>
+
+然后是语义记忆（semantic memory），这是关于我们的工作流、用户偏好和其他实体的具体事实。还有程序性记忆（procedural memory），比如我们如何执行某个特定任务或常规操作，可能是某个构建步骤。这些是可复用的规则，当重复处理类似工作时，agent 会希望反复调出它们。
+
+<details><summary>Original English</summary>
+
+We have semantic memory. These are specific facts about our workflows, user preferences, and other entities. We have procedural memory. This is like how we did a specific task or routine, maybe a build step. These are reusable rules. The agents are going to want to pull up again and again if there are repeating similar work.
+
+</details>
+
+还有工作状态（working state）。工作状态就像短期记忆，表示我们当前正在处理什么以及相关的时间数据。它可能只在某个时间窗口内有效，之后我们可能会将其提升为另一种类型的记忆。这有助于我们将其归类到不同区域，并针对这些类型的记忆使用不同的搜索技术。
+
+<details><summary>Original English</summary>
+
+And we have working state. Working state is like short-term memory. It's what are we what are we currently currently working on and that temporal data. It may only be valid for a certain time window, and we may promote it to a different type of memory. This helps us bucket into different areas, and we can use different search techniques on these types of memory.
+
+</details>
+
+记忆的存储模式（schema）长什么样？记忆是带类型的对象加上查找路径。我们的记忆对象会有一个 ID 作为主键，包含文本内容、JSON 标签、文档数据，还会有向量嵌入——我们基于内容生成向量，并建立向量索引以支持相似度搜索。
+
+<details><summary>Original English</summary>
+
+What does the storage schema look like for memory? So memory are typed objects plus lookup path. So our our memory object is going to have some ID like a primary key. It'll have its text content, JSON tags, document data. It'll have a vector embedding. We have a vector created over the content with a vector index for similarity search.
+
+</details>
+
+理想情况下，我们还会有一个文本索引来支持全文关键词搜索，与向量搜索结合使用。我们可以建立指向不同边的图链接。记忆可以通过实体图关联起来：这条记忆连着那条记忆，那条又连着另一条。这是我们在搜索阶段可以一并拉回的额外上下文。
+
+<details><summary>Original English</summary>
+
+Ideally, we'll also have a text index to facilitate full text keyword search. That combines with vector search. We can have graph links to different edges. Memories can be related through an entity graph. So this memory is connected to this memory, which is connected to that memory. This additional context that we can pull back during the search stage.
+
+</details>
+
+我们还可以有时间事实：这条记忆有效期到什么时候？我们上次使用它是什么时候？另外非常重要的一点是审计事件：谁创建了这条记忆？他们用它做了什么？它的使用日志以及相关元数据。这些都应该成为我们处理记忆时的存储模式的一部分。
+
+<details><summary>Original English</summary>
+
+We can also have temporal facts. When is this memory valid to? What was the last time that we used it? And then also super importantly, audit events. Who who created this memory? What did they use it for? The log of of how it's been used and associated metadata. This should all be part of your storage schema when we're working with memories.
+
+</details>
+
+创建记忆时，我们要有意识地形成它们。好的记忆非常刻意，所以我们需要决定生命周期、作用域、各种关系以及相关元数据。当 agent 运行时决定创建一条记忆时，我们应该先从脱敏开始。脱敏作为第一步非常重要，因为在我做嵌入和信息丰富之前，我想先剔除 PII（个人身份信息）。我不希望密钥或奇怪的无关信息溜进记忆层，那是灾难的根源。所以我们先做脱敏。
+
+<details><summary>Original English</summary>
+
+When we create memories, we want to intentionally form them. Good memories are very intentional, so we need to decide the lifecycle, the scope, the different relationships, and associated metadata. When an agent runtime decides to create a memory, we should first start with redaction. Redaction is very important as a first step because before I do embeddings, before I do enrichment, I want to strip out PII. I don't want secrets or or irrelevant weird information slipping into the memory layer. That's recipe for disaster. So we do redaction first.
+
+</details>
+
+然后我们可以丰富记忆信息。这条记忆与什么相关？它的元数据是什么？我们可以为它加上作用域：是哪个 agent 处理的这条记忆？哪个团队？哪个组织？这有助于将其归类到特定区域，这样我在其他会话中就不会取到与其他 agent 或工作流相关的记忆，从而减少混淆。
+
+<details><summary>Original English</summary>
+
+Then we can enrich the memory. What is the mem what is the memory related to? What is the metadata of the memory? We can apply the scope to it. What is the agent that worked on this memory? What's the team? What's the organization? This helps bucket into specific areas, so I'm not getting memories in other sessions that are associated with other agents or workflows, which adds confusion.
+
+</details>
+
+我们做嵌入，也就是为内容生成向量，然后可以形成所谓的 episode。这些是产生该记忆的对话记录片段，有利于溯源和提供额外上下文。这里也可以应用任何特定于组织的策略，根据你的具体用例来定，然后保存到存储层。
+
+<details><summary>Original English</summary>
+
+We do the embedding, so we create the vector of the content, and then we can form what's called the episode. These are the slices of the transcripts that created the memory. This is good for provenance and additional context. Any organization-specific policies here can also be applied. Whatever you need for your specific use case, and then we can save down to the storage layer.
+
+</details>
+
+创建记忆时，单条记忆本身可以相当紧凑。我们把对话记录提炼成内容、元数据、嵌入和相关数据。但同时我们也会创建这些 episode：我们取 agent 的对话记录，进行过滤，找到适合作为 episode 的候选片段，保存记忆记录并链接回去。你可以用关系——也就是直接用数据库关系——来做，也可以用图来做。我个人特别喜欢图，因为它在搜索时能提供更广的范围。
+
+<details><summary>Original English</summary>
+
+When we create memory, the individual memories can be quite compact. So we take the transcript and we distill it down to that content and metadata and embedding and and related stuff. But we can also we create these episodes. So we take the agent transcripts, we filter them, find candidates for these episodes, save the memory record and link it back. You can do this with relations, just straight up database relationships. You can do it with graphs. I particularly like graphs because they allow a broader search here.
+
+</details>
+
+### 记忆召回与混合检索
+
+当我们谈论记忆召回时，说的是我们如何记住某件事？这是一个检索问题，也就是存储层上的查询问题。在检索或召回方面，混合搜索正在成为上下文重构的主流方法。这种检索可以融合不同的搜索方式：我可以结合向量相似度搜索、全文关键词搜索、关系实体、图遍历，以及重要性、记忆有用性等其他反馈信号，从而得出比单一查询分支更全面的结果。比如如果我只做相似度搜索，就只能根据所使用的嵌入模型拿到最相似的结果，而通常这是不够的。
+
+<details><summary>Original English</summary>
+
+When we're talking about memory recall, that is how do we remember something? This is a retrieval problem, so a query problem on the storage layer. And with with retrieval or recall, hybrid search is emerging as the dominant method of context reconstruction. And this this form of retrieval can fuse different search methods. So I can take vector similarity search, I can take a full text keyword search, I can take relational entities, I can do graph traversal, I can take other feedback signals like importance, usefulness of the memory to yield more comprehensive results than one specific query branch alone. Like if I was only doing similarity search, I only get the most similar results according to the embedding model that I'm using. And in general, this has not been enough.
+
+</details>
+
+所以我们有所有这些不同的查询分支，对应不同类型的记忆。你可以决定要执行哪些分支。像事实这类东西，你可能不需要相似度搜索，你可能只想对事实做精确 ID 匹配。我们可以把这些结果融合起来，应用阈值，做重排序（re-ranking），然后得到一张带有证据评分的上下文卡片。这样我们就能说：这条记忆在向量搜索上得分很高，在词法搜索上得分稍低。这就是记忆的溯源——它从哪来，我们怎么找到它的。这也很重要。
+
+<details><summary>Original English</summary>
+
+So we have all these different query branches, different types of memory. You can decide which ones you want to do. Things like facts, you might not want similarity. You might just want to do like an exact ID match on a fact. We can take these results, we can fuse them, apply thresholds, do re-ranking, and then we get a context card with scored evidence. So we can say this memory it rated very well on vector search and a little bit lower on lexical search. That's the provenance of the memory, where it came from, how we got it. That's important too.
+
+</details>
+
+在混合搜索中，向量距离适合语义相似的内容，contains 操作符非常适合词法搜索，还有图表、时间数据等等。我们拿到这些分支后，给它们赋予权重，按需调整不同权重，这是你可以在混合搜索算法中调优的地方。各查询分支的结果会合并成一个总分，然后我们取总分最高的 top k 个结果，比如混合搜索算法中最好的前三条。这就是你在多模数据库中实现混合搜索的大致方式——一个能够从单一视图提供所有这些不同搜索方法的数据库。
+
+<details><summary>Original English</summary>
+
+As we as we walk through hybrid search, vector distance useful for for semantically similar things like contains operator, very good for lexical search, graph table, temporal data, all this stuff. We take these branches, we apply weights to them. We're going to weight differently as needed. This is something that can be tuned in your your hybrid search algorithm. The results are merged to an overall score from the different query branches, and then we can take the top k of the overall results to say, yeah, the top three best results from our hybrid search algorithm. And that's loosely how you could implement hybrid search in a multi-model database, a database that is capable of providing all of these different search methods from one pane of glass here.
+
+</details>
+
+### 记忆演化、常见故障与反馈
+
+记忆不仅仅是一个把数据推入和拉出的仓库。记忆需要随时间演化才能真正有用。我们也不想每次都把所有数据一股脑塞进去，否则会得到海量记忆。这就是我们通过整合与错误处理来闭合记忆循环的地方。
+
+<details><summary>Original English</summary>
+
+Now memories, it's not just a repository where we push data in and we pull data out. Memories need to evolve over time to be truly useful. We also don't want to just shove all our data in every time, otherwise we get tons of memories. And this is where we can kind of close the memory loop with consolidation and error handling.
+
+</details>
+
+当项目一度使用 npm、后来决定切换到另一个构建系统时，就会出现陈旧记忆。那所有与 npm 相关的记忆会怎样？如果 agent 召回了它们，情况就会有点棘手，它可能会尝试做错误的事。所以系统需要预期到过度召回下的陈旧事实和静默漂移。
+
+<details><summary>Original English</summary>
+
+Stale memory can occur when, say, my my project uses npm at one time and then we decide to switch to another build system. Well, what happens to all the memories that were related to npm? If an agent recalls those, it's it's going to be a little tricky, and it may try to do the wrong thing. So the system it needs to expect stale facts over recall, quiet drift.
+
+</details>
+
+作用域错误可能发生在我们没有在正确上下文中合理限定记忆作用域的时候。这就好比你登录自己的 ChatGPT 账号，却看到了别人的消息历史。如果作用域应用不当，可能会导致非常严重的数据泄露。因此这必须在写入和读取时都执行。
+
+<details><summary>Original English</summary>
+
+Bad scope can occur where hey we're not appropriately appropriately scoping memories in the right context. This is like if you log into your ChatGPT account and you get someone else's message history. If you're not applying scope properly, you can have some really bad data leaks. So this needs to happen on write and on read.
+
+</details>
+
+记忆投毒是指不可信的来源在你的记忆层中植入了一条持久指令。这是最糟糕的情况，比如发生了 prompt 注入。你没有适当的护栏，没有在记忆上做好审查和脱敏控制，结果一些非常糟糕的东西混了进去，你所有的数据都被窃取了。所以一定要通过适当的护栏和管理措施来避免这类事情。
+
+<details><summary>Original English</summary>
+
+Poisoned memory is when a untrusted source plants a durable instruction in your memory layer. This is kind of the worst case scenario, like a prompt injection happened. You didn't have appropriate guardrails. You didn't have the appropriate review, redaction controls on memory, and and some really nasty stuff got in there, and all your data got exfiltrated. So be very sure to avoid these kind of things through the proper guardrails and administrative actions.
+
+</details>
+
+记忆冲突是指我有两条不同的记忆：一条说“这个任务我们这样做”，另一条说“其实我们是那样做的”。因为它们都是关于同一个任务的，所以在检索时排名都会很高。因此你很可能会在上下文卡片中同时看到这些冲突，而 agent 消费它时就会困惑：你告诉我餐厅在右边，其实在左边，我不知道该怎么办。所以检测和审查对于解决冲突非常重要，作用域也很重要——有时同一任务确实有不同的做法。
+
+<details><summary>Original English</summary>
+
+A memory conflict is when I have two different memories. One says, hey, we do the task this way, and the other says, well, actually, we do it this way, because they're both about the same task. So they're going to rank very highly on retrieval. So you'll probably get these same conflicts in your context card, and when the agent consumes that, it's like, well, you know, you told me the restaurants to the right, and it's actually to the left. I don't know what to do. So detection, review here is very important for conflict resolution, scoping as well. Sometimes there are different ways to do the same task.
+
+</details>
+
+随着记忆系统增长，就会出现过度召回和无关性问题。如果我们只是把所有数据都塞进去，而不认真思考要写入什么，就会陷入过度召回的局面：出现大量弱匹配结果，挤占上下文卡片的空间。这和超长上下文窗口的问题是一样的——我们试图塞进尽可能多的数据，结果只会令人困惑。
+
+<details><summary>Original English</summary>
+
+Over recall and irrelevance happen as your memory system grows. If we're just shoving all of our data in there and not really thinking about what we're writing, we can get into the situation of over recall where we have so many different weak matches. They're crowding out the context card. This is the same problem of the very large context window where we try and smush in as much data as possible. It's just confusing.
+
+</details>
+
+无关性是指在语义上接近、在混合搜索中排名很高，但实际上与当前任务无关的记忆，只是得分高而已。这些都是管理和搜索算法调优的问题。数据泄露是指奇怪的、意外的数据进入了记忆系统。这是记忆投毒的一个较轻版本。解决泄露的方法，是在写入路径上对记忆记录进行适当的丰富和提炼。
+
+<details><summary>Original English</summary>
+
+Irrelevance, semantically close memories that rank highly on hybrid search, but it's not actually about the task. It just it rated highly. So these these are problems of of management and your search algorithm tuning. Data leakage is when we get weird, unexpected data that enters the memory system. This is a less serious version of poison memory. Proper enrichment and distillation of the memory records on the right path is the way to solve leakage.
+
+</details>
+
+随着时间推移，还会出现静默漂移。就是记忆系统不断增长，在 1000 条记录时可能表现得非常棒，但到了 5 万条、100 万条甚至更多时，就开始出现各种奇怪的结果，不太管用了。所以非常重要的是要应用适当的对策：写入前脱敏、作用域检查、审查生命周期，以及最重要的——反馈。
+
+<details><summary>Original English</summary>
+
+Over time, also we get silent drift. This is where the memory system grows. Maybe it works freaking awesome at like a thousand records, but then when I have fifty thousand or a million or more, it's I'm getting all these weird results and it's not really working. So it's very very important to apply the proper countermeasures, the redaction before write, the scope checks, review lifecycle, and most importantly feedback.
+
+</details>
+
+反馈才是闭合记忆循环的关键。记忆质量必须是可衡量的。我们需要正确的检索，需要处理陈旧或有害的记忆，最终还要衡量系统的下游有用性。这些都需要反馈到排序和生命周期决策中。
+
+<details><summary>Original English</summary>
+
+Feedback is what closes the loop for memory. Memory quality needs to be measurable. We need to have correct retrieval. We need to account for stale or harmful memories, and ultimately the downstream usefulness of the system. It needs to feedback to these ranking and lifecycle decisions.
+
+</details>
+
+所以如果 agent 检索到一条候选记忆，它会使用它或拒绝它。也许使用它之后一切都乱套并崩溃了。这种反馈需要传回来：如果记忆有害，反馈分数就应该降低；如果有用，也许我们可以提升它。因此它不只是一个仓库，你的记忆层需要存储记忆究竟是有帮助的、陈旧的、无关的还是有害的等等。我们真正想要设计的，是基于多模存储平台、具备受治理记忆形成机制的可衡量召回。
+
+<details><summary>Original English</summary>
+
+So if an agent retrieves a candidate memory, it'll use it. It'll reject it. Maybe if it uses it, everything goes haywire and it crashes. Like that feedback needs to come back, and if if the memory was harmful, the feedback should go down. If it was useful, maybe we promote it. So it's not just a repository. It needs to store your memory layer needs to store whether memories were helpful, stale, irrelevant, harmful, etc. And we really we want to design for measurable recall with governed memory formation built on a multi-model storage platform.
+
+</details>
+
+没有记忆的话，这些 agent 更有可能重新开始同样的任务。它们会一遍又一遍地重建，读同样的文件，跑同样的查询，浪费大量时间和大量 token，速度慢得多，也更容易出错。它们会重复同样的错误。如果不知道先前的经验，它就会再做一遍同样的事；如果那件事本来就是错的，它就会一错再错。
+
+<details><summary>Original English</summary>
+
+So without memory, these agents are more likely to restart the same tasks. They're going to recreate over and over again. They're going to read the same files. They're going to run the same queries. They're going to waste tons of time, tons of tokens, be much slower and much more much more failure prone. They're going to repeat the same mistakes. If it doesn't know about prior art, it's going to do the same thing over again. And if that thing was wrong, it'll be wrong again and again.
+
+</details>
+
+而有了受治理的记忆，agent 可以从上次停下的地方继续，复用之前的成果，最终减少重复失败。这才是记录、检索、治理和演化的真正目标。我们想要提高成功率，做得更快、更便宜、更好。
+
+<details><summary>Original English</summary>
+
+And with governed memory, the agents can resume where they left off. They can reuse what came before them, and ultimately reduce repeated failures. This is this is the true goal of recording, retrieving, governing, evolving. We want to improve the success rate. We want to do it faster. We want to do it cheaper. We want to do it better.
+
+</details>
+
+如果你想动手实践，我推荐看看我们的 agent 记忆 Python SDK。这个二维码会带你到一个 GitHub 链接，里面有一个 Python notebook，演示如何使用我们的 SDK 实现这一切。这个 SDK 构建在数据库原语之上，我们今天聊的所有东西都住在数据库里。我们还有开发者中心。如果你是 AI 工程师、构建者，或者好奇现代多模数据库如何融入 AI 开发，这里就是查看示例、了解可能性并激发你用出色数据库做出酷东西的地方。
+
+<details><summary>Original English</summary>
+
+If you are hands-on, I recommend checking out our Python SDK for agent memory. This code will take you to a GitHub link with a Python notebook that walks through how to do this using our SDK. The SDK is built on database primitives. Everything that we talk about here lives in the database. You we also have our developer hub. If you're an AI engineer, you're a builder, you're curious, like how does a modern multi-model database fit into AI development? This is the place to go to check out our samples, see what's possible, and maybe inspire you to build something cool with a very awesome database.
+
+</details>
+
+再次自我介绍，我是 Anders Swanson。如果你想聊天或交流，我就在 Oracle 展台。非常感谢大家，希望这些内容对你们在构建很棒的东西时有所帮助。非常感谢。
+
+<details><summary>Original English</summary>
+
+Again, I'm Anders Anders Swanson. If you want to chat or connect with me, I'll be over at the Oracle booth. And thank you so much. I hope this was useful to you guys and helpful as you're you're building awesome things. Thank you so much.
 
 </details>
