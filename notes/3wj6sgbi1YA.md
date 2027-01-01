@@ -6,117 +6,271 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=3wj6sgbi1YA
 speaker: AI Engineer
 tags:
-  - agentic-interface
   - mcp
-  - cli-design
-  - context-management
-title: 面向 Agent 而非人类设计 CLI：Airbyte 在 MCP 与命令行界面的工程实践
-summary: Airbyte 软件工程师 Pedro Lopez 深入探讨了如何为 AI Agent 构建高效的交互接口。文章系统对比了模型上下文协议（MCP）与命令行工具（CLI）在 Agent 场景下的适用边界，并总结了 Agent-First CLI 的三大核心设计原则：纯粹的 JSON 输入输出、强一致性的动名词命名结构，以及通过上下文分块与渐进式发现机制避免上下文溢出。
+  - cli
+  - agent
+  - oauth
+  - data-integration
+title: Airbyte 工程师分享构建 Agent MCP 与 CLI 的经验
+summary: Airbyte 软件工程师 Pedro 介绍其构建的 MCP 和 CLI 接口，用于连接 AI Agent 与数据平台。文章对比了两者在用户体验、认证机制（OAuth）及设计约束上的权衡，并分享了减少工具数量、JSON 交互及 Skill 分发等实践经验。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Pedro
 companies_orgs:
   - Airbyte
-products_models: []
+  - Anthropic
+  - ChatGPT
+  - Claude
+products_models:
+  - context store
+  - MCP
+  - CLI
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 数据集成演进：从数据管道到 Agent 上下文引擎
+大家好。我叫 Pedro，是 Airbyte 的软件工程师。今天我们要聊聊我们是怎么构建自己的 Agent MCP 和 CLI 的。在深入细节之前，我想先介绍一下我们在 Airbyte 做的事情，以及这些东西是怎么融入我们产品的。
 
-**Airbyte** 作为开源数据集成标准，长期致力于将各类 SaaS 工具（如 Zendesk、Stripe、GitHub 等）连接至分析管道中。如今，随着大语言模型与自主智能体的兴起，团队正将深厚的数据管道经验转化为面向 **AI Agent** 的“数据与操作层”（Data & Action Level）。为了实现这一目标，Airbyte 推出了专门的 Agent 产品体系，其核心是位于数据源与 Agent 之间的 **上下文存储**（Context Store）。该存储充当了专用的检索引擎与索引层，将零散的客户档案、支持工单及交易数据高效融合，提供高吞吐的检索能力。
+<details><summary>Original English</summary>
 
-为了让各类系统和开发者能够便捷地访问这套上下文存储，Airbyte 提供了三种不同维度的接入方式：其一是面向自主编排与工具调用的 **软件开发工具包**（SDK: 供开发者构建自定义 Agent 的编程接口）；其二是面向终端用户的 Web **用户界面**（UI: 提供开箱即用图形交互的控制台）；其三则是专为大模型生态设计的 **模型上下文协议**（MCP: Model Context Protocol，Anthropic 提出的统一模型工具调用协议）与 **命令行界面**（CLI: Command Line Interface）。无论是基于 ChatGPT 还是 Claude 构建的 Agent，都可以通过后两者直接管理组织、工作空间及连接器等核心资产，完成安全的第三方 OAuth 授权，并对跨平台业务数据执行读写查询。
-
-<details>
-<summary>Original English Source</summary>
-
-こんにちは、みんな。自分 私の名前はペドロです。私 ソフトウェアエンジニア エアバイト。そして今日私たちは どのように 私たちはエージェントを作成しました MCPと当社のCLI。前に 掘り下げる 詳細を知りたいのですが 少し与える 文脈に関して 私たちがしていること Airbyteとは何か 我々の 製品。エアバイト すでに十分だ 長さ。私たちは オープンな標準 コード データ移動、 すべての接続 SaaSツール Zendesk、Stripe、GitHubなど あなたのコンベア データ分析。そして 今私たちは 私たちはそれを使っています 最も経験豊富で に変わった データとアクションレベル AIエージェント向けに。
-
-私たちはこれを 私たちの助けを借りて エアバイトエージェント製品、 はいを含む ストレージと呼ばれる コンテキストストア、 に接続する すべて言及されている ツールと の間に配置される あなたのエージェント、 検索エンジンを提供する すべてのインデックス より多くのデータ 効果的なクエリ。 だから、 情報を収集する これらの記録すべてについて、 連絡先およびその他のデータ これらに含まれる ツールと簡単 彼らを団結させる 当社のストレージ コンテクスト。私たちの目標 — データを作成する アクセスしやすく 適しています どこでも使えます。
-
-したがって、私たちはいくつか さまざまなインターフェース これにアクセスするには コンテキストの保存。 1つ目は当社SDKです。 どちらが便利か 自分で作成する エージェントと ツール。 2番 - これはインターフェースです ユーザーインターフェース（UI）、 手っ取り早い方法 使用 当社のウェブアプリケーション。そして 3つ目、私たちは何について話しているのか これに焦点を当てましょう 会話、私たちの MCPと CLIを簡単に 利用可能にする 既存の ChatGPTなどのエージェント そしてクロード。
-
-では、具体的には何が これらを通じて提供する インターフェース？ 三つ 主な事柄。最初 - これはチャンスです 全員を管理する 主なリソース 当社の製品： 組織、 ワークスペース およびコネクタ。全て これらのインターフェース 許可します 彼らと交流する。 2番目は非常に 重要なこと — 可能性 認証する 先に述べた サードパーティサービス 安全な方法で、 あなたの AIの認証情報 エージェント。そして3番目は―― 問いかけ、行動する。 だから、私たちは 機会を提供する 検索 コンテキストストレージ、 読み書き データ、および すべてのアクションを実行する これらのシステムなので、 私たちはすべての インターフェース これら３つをカバーした 機会。
-
-MCPとCLI 構造化 軽量ユニフォーム 弊社のインターフェース プラットフォーム、その方法ではない 再実装。 ほとんどの 表面レベル これらのインターフェースのうち、 プレゼンテーション： コマンドを入力してください ご連絡ください プラットフォームおよび特定の フォーマット方法 結果。これらすべ て 我々の基準に基づく 共通プラットフォーム そしてAPI。なぜなら私たちは 頻繁に配備される アップデート — 私たちの プラットフォームが変わりつつある 1日に10回以上、 私たちは常に これらをサポートするために インターフェース 現在の状況。 したがって、重要な役割 再生 OpenAPI仕様として 真実の源 弊社に接続しています API。そしてこれらの多くは インターフェース 主に構築 これらに基づいて 仕様。
+Hello, everybody. My name is Pedro. I am software engineer at Airbyte, and today we're going to be talking about how we built our Agent MCP and our CLI. And before we go into the nitty gritty of all of that, I wanted to give a bit of context on what we do at Airbyte and how all of this kind of fits into our product.
 
 </details>
 
-### MCP 在终端用户与长会话鉴权中的优势与现实约束
+Airbyte 已经成立有一段时间了。我们最初是做数据迁移的开源标准，把你可能用到的所有 SaaS 工具——比如 Zendesk、Stripe、GitHub 等等——连接到你的数据分析管道里。现在，我们把同样的专业能力进一步演化，成为你 AI agent 的数据与操作层。我们的做法是提供一个 Airbyte agents 产品，里面有我们称之为 context store 的组件。它会连接前面提到的所有这些工具，位于你的 agent 和工具之间，为你的所有数据提供一个针对搜索优化的索引，让你的 agent 能更高效地查询。这样一来，你就能把这些工具里的所有记录、联系人之类的信息收集起来，通过我们的 context store 轻松地关联在一起。
 
-在定位上，**模型上下文协议**（MCP）极其适合非技术用户或轻量级对话场景。用户无需繁琐的本地环境配置，只需将预托管的 MCP 服务器 URL 添加到 Claude Desktop 或 ChatGPT 应用中，即可让模型瞬间获得连接外部系统的能力。例如，当用户提问“展示 5 位在 Zendesk 中有待处理工单的付费客户”时，Agent 能够自主识别连接器、在上下文存储中进行关联检索，并将 Zendesk 工单与 Stripe 支付数据合并输出。
+<details><summary>Original English</summary>
 
-然而，在构建生产级 MCP 服务时，团队总结了两大核心工程挑战。首先是**工具数量收敛与渐进式暴露**：最初尝试为每个连接器构建独立的专用 MCP 工具，导致大模型上下文被海量 schema 塞满；最终方案收敛为两类核心通用工具——一类负责检索元数据与架构描述（Describe），另一类负责通用读写（Read/Write），并通过**渐进式发现**（Progressive Discovery）按需加载，从而大幅提升调用成功率。其次是**长效 OAuth 凭据管理**：Web 应用允许用户反复登录，但 MCP Agent 期望拥有长达数周的免登会话，必须将独立的离线刷新会话持久化存储。此外，不同 MCP 客户端对标准规范的实现差异巨大（例如规范中的动态输入抽屉模式 Drawer/URL query，Claude Desktop 等客户端并不支持），迫使服务端针对异构客户端做兼容妥协。
-
-<details>
-<summary>Original English Source</summary>
-
-良い、 では次に進みましょう これらを考慮すると インターフェース。それでは始めましょう。 まずはMCPから始めましょう。 MCPは素晴らしい 適しています ユーザー できる 非技術的な 専門家。私たちの この場合は理想的です 欲しい人のために 接続が簡単 あなたのデータ ChatGPTに直接 またはクロード。それはクールだ それらはとても良い 詰め込んだ。彼らはとても 取り付けが簡単です。
-
-例えば、これが私たちの リストエントリ 公式ストア ChatGPTアプリケーション。で アプリケーションもあります 人間活動に関する考察 それはまだ進行中です。もし Anthropicの誰かが私たちの声を聞いている そして私たちの 応用。しかし、もしあなたがこれらに載っていないなら マーケットプレイス、 ファイナル ユーザーへ 完全にインストールしてください 簡単です。あなたはただ URLを指定してください MCPを主催し、 すぐに 接続する。
-
-わかりました、 見てみましょう 例えば。これが私たちのMCPです 実際に動いている。ここで私は尋ねます、 コネクタの種類 利用可能。システム 答えは この労働者 スペースが準備されました コネクタが4つ。 その後私は 質問をする お客様のデータに関して、 例えば：表示 5人が支払い済み チケットをお持ちのお客様 Zendeskでのサポート。 したがって 今彼は すべて表示 関係 私たちも探しています コンテキストストレージ その情報について 私が尋ねたことです。その後 彼はこれを組み合わせる Zendeskからの情報と ストライプを形成する 私にとっての答えはこれです。 はい、こちらです。 結果。だから彼は Zendeskのデータと Stripeと見つけた 五 ユーザーが チケットが空いています サポート。クラス。
-
-次に 私たちが学んだ教訓 学習中 このMCPの作成、そして 価値のあるものへ 考慮に入れると、 同様のことをする。 だから、私たちが することに決めた 試行錯誤の末 制限する 番号 ツール。だから パフォーマンスの一部 コネクタで このデータを抽出すると、 私たちは 2つの主な ツール。初め - これはコネクタの説明です 計画を取得する データクエリ、および 2番目は、 読書を可能にする、 記録して レコードを削除します。 これとは反対 アプローチは 別のMCPを 作成する - ツール 数多くの コネクタは、 それぞれに異なる 本質と行動。 しかし、我々は以下のことを発見した。 狭い専門分野、 使用 プログレッシブ 検出 機会 コネクタと 容量制限 説明文中の文脈 ツールを大幅に 改善する MCPのパフォーマンス - サーバ。
-
-２：OAuthは 正しい方法で。それ どのように懸念するか 認証します MCPサーバー自体。ここ 人間原理の例。あなた ボタンを押す 繋がり、 私たちの OAuthフローでログインします Airbyteでは、 アクセス条件、その他すべて 一緒に働く準備ができています すべて繋がっている コネクタ。 技術的には可能です 他のものを使う メカニズム 認証 MCPですが、 例えば、 ベアラー認証、なぜなら 仕様 OAuth指向であり、 主な顧客 OAuthを優先する 最高のUXとして インストール コネクタ。これは一例です あなた自身の登録 コネクター人間的、 とんでもない 例えば、無記名トークン。すべては デフォルト 結局はOAuthに行き着く。したがって これは非常に重要です。
-
-そして、 第二に、ユーザーは 実際に期待している 持つことになる 長時間のセッション これらのMCPサーバーを介して。 とは異なり ウェブアプリケーションで 同意できますか？ 再突入 何度か。 ユーザーは期待している それ 使用する モバイルとしてのMCP 彼らがそうしないアプリケーション 考える必要がある 認証。彼 簡単に手に入り、 たとえそうしなかったとしても 彼らが欲しかった 使用。前 ここにはいくつかのニュアンスがあります。 覚えておく価値のあるもの 実施中 OAuth: ストレージ 長期オフライン - セッション 別々に保管 ウェブアプリケーションから、 独自の ライフサイクル。急勾配です。 リクエストは 情報ではない 入り口。それでは説明します。
-
-引き出しとは何か、 しかし重要なこと MCPサーバーの一部、 私が言及したように、 可能性 接続 ツール。あなた 提供する必要がある 資格 安全な方法で。そして これを実行したとき どうやって HubSpotに接続し、 私たちは生成します あなたがクリックしたリンク 渡って、 ウィジェットが開きます あなたが選ぶ場所 エンティティ 接続と リダイレクト先 HubSpotでフォローアップ OAuthフロー。技術的には、 MCPは仕様書に 機能 以下のURLを表示します。 住所とプロセス 入力されたデータ 「リクエスト」と呼ばれる（引き出し）。これがその方法だ 情報提供依頼 ユーザーから。
-
-それは長い間存在していた クエリモードのみ フォームを通して、 適しています 機密データ 認証情報など API向け。しかし最近は クエリモードが表示されました 非常に 私たちが はい、そうです。しかし問題は さまざまなサポート MCPクライアント。それ 大きな話題は MCPでも動作します: 利用可能な場合 仕様、関数 サポートされている 異なるクライアント、 かなり強い それらは異なる。ここ クラウドデスクトップの例 彼らは私にこう言うだけです。「いや、私はそれを支持しない。 URLクエリモード 「私には無理です。」 したがって、私たちは しなければならない すべてはそれぞれのやり方で、いいえ 使用 仕様 そういったこと。
+So, Airbyte's been around for a while. We started as the open source standard for data movement, connecting all of your SaaS tools that you might be using, like Zendesk, Stripe, GitHub, etc., to your data analytics pipelines. And now we're using that same expertise and have evolved to being the data and action layer for your AI agents. And we do that by offering a or Airbyte agents product that has what we call the context store, which connects to all of those tools that that I mentioned before and sits in between your agents to provide a search optimized index of all of your data that is able to be more efficiently queried by your agents. So you're able to gather information about all of these records and and and contacts and stuff that you might have in these all all these tools and join them together in an easy way through our context store.
 
 </details>
 
-### Agent-First CLI 的三大设计支柱：格式、契机与上下文管理
+我们的目标是让数据在任何地方都可用、可操作。因此我们提供了几种不同的接口来访问这个 context store。一种是 SDK，如果你在构建自己的 agent 和工具，用它会更方便。一种是 UI，也就是通过我们的 Web 应用快速使用。还有一种就是我们今天这场分享的重点：MCP 和 CLI，它们能让你轻松地在 ChatGPT 和 Claude 这类现有 agent 中使用这些能力。
 
-针对更具工程深度、需处理海量数据或与本地环境深度绑定的复杂任务，**命令行界面**（CLI）展现出了远超 MCP 的吞吐能力与灵活性。人类使用 CLI 时偏好交互式提示符（Prompts）、富文本表格以及简写选项参数（Flags），但若直接将面向人类习惯的 CLI 交给 Agent 调用，往往会导致解析崩溃与流程死锁。Airbyte 在实践中确立了三大面向 Agent 的 CLI 架构设计原则：
+<details><summary>Original English</summary>
 
-1. **统一输入输出格式**：强制所有命令均通过 **JSON 格式** 接受参数并返回结构化输出。这不仅彻底规避了模型在拼接复杂 CLI Flags 时的语法臆测，还天生契合 Unix 管道哲学——Agent 能够无缝结合 `jq` 等工具在命令行内部完成数据流的初筛与转换，大幅降低主模型上下文负担。
-2. **名动一致性契约**（Noun-Verb Hierarchy）：Agent 必须阅读文档才能知晓工具存在。为降低认知成本与猜错概率，CLI 命令全量遵循“名词 + 动词”结构（如 `airbyte connector list`、`airbyte workspace list`）。如果观察到 Agent 反复尝试某种错误的命令模式，应当反思并将其作为直觉契约吸收进 CLI 的规范体系中。
-3. **伴生 Skill 与上下文分块**：Agent 无法凭空知晓 CLI 的参数与高级用法，必须配备配套的 **Skill 指南文档**。然而，将包含所有参数的巨型文档一次性注入模型会迅速导致上下文过载并稀释推理精度。团队采用**分层索引与按需引用**：主 Skill 仅提供简要触发入口与路由描述，具体命令细节拆分在子目录文件中，借助模型的渐进式文件检索能力按需加载。此外，必须彻底移除任何交互式等待（Non-blocking execution），环境密钥与鉴权必须预先通过环境变量或静态配置文件固化，绝不给 Agent 留出因“等待用户终端敲击回车”而永久挂起的机会。
-
-<details>
-<summary>Original English Source</summary>
-
-良い、 話しましょう CLIについて少し説明します。 MCPの場合 シンプルに 非技術的な ユーザーの場合、CLIは 彼らのより多くの 技術的な類似例。 彼は ある意味でより強力で、 他にどんな話をするんですか？ 話し合いましょう。これがそれだ 私たちが 以前にも見たことがあるが、 今回はMCP、または 申し訳ありませんが、CLIから 私たちは、 コネクタ 利用可能。この時 読み込み中 情報を提供するスキル CLIについて、そして CLI自体を使用します 実行のために リクエスト。受け取りました コネクタの一覧。
-
-そして私たちは尋ねました。「 5つを表示 有料顧客 チケットをお持ちの方 Zendeskでのサポート。はい。 前回と同じ 一度。今回は彼が CLIを使用できます リクエストのために作成します コンテキストストレージ、 このデータを収集し、 最終的には 結果を返します。 わかりました。ここにそれらがあります 彼ら5人 ユーザー。 の CLI設計は、 覚えておくべき重要なことは何ですか？ CLIの設計について エージェントを考慮に入れる。 いくつかの できる 役立つ ユーザーが CLIを作成すると、 障害物となる エージェント向け。私たちは 少し詳しく見てみましょう 詳細はこちら。
-
-初め 設計ソリューション、 私たちが採用したのは JSONを入力として受け入れる そしてJSONを返す 出口。人々は快適です 山積みを示す 仕事用の旗 CLIでは、 より複雑な入力について クエリのデータ、 エージェントははるかに JSONの方がうまく動作する。 彼らは有能である もっと形を整える まっすぐで 少ない 仮定よりも 使用 旗。 の 出力、JSON形式も 作業が楽になります より詳しい回答 そして、 1つ使用する 鍵の CLI機能: Unix- コンベアを備えたシステム、 それによってあなたは リダイレクト出力 様々なプログラムにおいて。 例えば、 JQを使用する、 特定のものを選択する 出力からの要素と それらをフィルタリングして除外する。 つまりJSONは本当に 重要な これらの機能の一部 機会。
-
-2番 ここでのシーケンスは 鍵。エージェント向け 完全に 明らかに、 アクションを実行する すべてのリソース あなたが提供するもの。もしあなたが CLIの構造 では、何が最初に来るのか？ 名詞、そして 動詞。このような 例: コネクタ一覧、 コネクタが作成されました。 必ず CLIコマンドの実装 ワークスペース向け 彼らもまた これに従う 形式。ワークスペースリスト — これも例です。 私たちはそれを持っています。したがって、 非常に重要なのは エージェントは すべてを正しく行うために、 そして彼らにとって簡単に それについて知るために 読む必要がある 大量のドキュメント。
-
-そして もう一つ興味深い事実： もしあなたがそれを見たら エージェントは1つのことを行い、 またしても同じ間違いを犯してしまった そしてまた、呼びかける 間違ったコマンド、 考えてみてください それを一部にする あなたの契約。 こうする エージェントたちは できるだけシンプルに 適切なものを見つける 使用方法 ツール。なぜならこれは 通常は、 あなたの CLI契約はそうではない 明らかだが、どれほど少ないか エージェントの場合 常にいくつかは想定されている そして、同じ過ちを繰り返す。
-
-第三に、スキル 一緒に供給されます CLIツールを使用します。 スキルは備わっている 必須 CLIを使って作業するのは、 そうでなければ、 CLIがインストールされました。 エージェントは 彼について知る 存在。これはとても 役立つ 利用可能なものを特定する あなたのツール。そして 彼らもまた ヘルプ 効果的に これらを使用してください ツール。だから、 私たちにはスキルがあります に登場 絶好のタイミング。 説明文には 毎回現れる あなたは何について尋ねています コネクタ; 彼女は知っている、 何をする必要があるのか このCLIを呼び出して その。
-
-そしてあなたのやり方 スキルを構造化する これもまた 考えてみる価値はある。あなたも 追加したくない スキルが高すぎる 言うまでもなく、 過負荷になります コンテクスト。スキル 能力を持つ 分割する リンク先 メインにすることができます 示すスキル 他のファイルへ スキルディレクトリ、 何ができるのか 拡大する さまざまな情報 チーム。これは本当に 軽減するのに役立ちます 額 ダウンロード可能 文脈と 使用する エージェントの能力 プログレッシブ 検出。急勾配です。
-
-まだ 興味深い点が1つあります 認証に関して： MCPにとって重要ですが、 また興味深いのは 私たちのCLIは、 私たちは想定できません、 そこに人がいるだろう、 交流する ヒント。 CLIの場合 と呼ばれる エージェントではない ただ待つことができる、 クエリを入力する際に コマンドラインで。あなた 提供しなければならない フラグによるデータ または、 アカウントの詳細、 変数を通じて 環境と 設定ファイル すべてが 設定済み 事前にではなく 待たなければならなかった CLI呼び出し中。私は...するだろう さらに 承認、これ 原則。 多くのCLIが作成されました 待っている人々のために コマンドを入力して ヒントではない エージェントを許可する 彼らと一緒で構わない 仕事。彼らは 簡単に言うと、 これに詰まってしまった。クラス。
+And so our goal is that we want to make data available and actionable everywhere. And so we have a couple different interfaces by which you can access this context store. One is our SDK, which is more usable if you are building your own agents and your tools. Our UI, which is just a quick way that you can use it through our web app. And then what we're going to be focusing on in this talk, which is our MCP and our CLI, which is a way to easily make that available within existing agents like ChatGPT and Claude.
 
 </details>
 
-### MCP 与 CLI 的工程选型权衡及场景落地
+那我们通过这些接口具体暴露了哪些能力呢？主要有三件事。第一，管理我们产品的所有核心资源，包括组织、工作区和连接器。所有这些接口都应该能让你与它们交互。
 
-在技术架构选型中，MCP 与 CLI 并无绝对优劣之分，而是服务于不同的用户阶层与任务密度。MCP 的主要优势在于集中托管——团队更新后端服务时，所有 Agent 实时同步最新功能，且它在交互式问答、快速原型构建以及非技术人员日常使用中体验极佳。但 MCP 也伴随着不可忽视的局限：客户端实现碎片化严重，主流框架存在严苛的 Payload 上下文限制（如 Claude 针对服务器描述和工具调用的体积封顶），极易因通信超时导致复杂任务执行中断。
+<details><summary>Original English</summary>
 
-相比之下，CLI 虽有包版本分发与本地运行依赖的维护开销，却能赋予技术型 Agent 极强的系统级威力。对于耗时漫长的异步流水线、海量数据迁移或需要深度整合 Unix 标准流（如管道重定向、`tail`、`head` 截流分析）的场景，CLI 具备确定性的吞吐表现与容错能力。理解两者在交互范式、上下文开销及执行确定性上的底层差异，并据此构建双轨驱动的接入矩阵，是下一代 AI 系统工程架构演进的关键路径。
+So, what exactly are we exposing through these interfaces? Three main things. One is the ability to manage all of the the core resources of our product, our organizations, workspaces, and connectors. And so all these interfaces should let you interact with that.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-では、どちらが良いのでしょうか？ CLIかMCPか？ まあ、誰もが 利点があり、 デメリット。あなたが知っている、 MCP仕様 全ての場所で実施されているわけではない 同様に。沢山あります 制限 開発者 加えて実装する 仕様そのもの。 例えば、クロードは 1キロバイトあたり2キロバイトの制限 サーバーの説明と 電話 ツール。がある 期限 実装 したがってツール 打ち上げがより困難 長いプロセスのため MCP。そして他にもいる 彼らが そこへ入った。
+第二，也是非常重要的一点，是能够对前面提到的第三方服务进行身份验证，而且要以安全的方式进行，不能把凭据暴露给 AI agent。第三，查询与操作。我们要暴露跨 context store 搜索的能力，也要能对所有这些系统进行读写和执行操作。我们希望所有接口都能覆盖这三项能力。
 
-CLIに関して、 MCPの利点は、 持つことができる ホスティングサーバー、 いつも 更新中です。 CLIから 必ずしもそうではない。 もっと必要 考える バージョン管理。 より難しい サポート パッケージの関連性 新しいものすべてと共に 機能。そして、 MCPの制限は 不可欠であるために、 CLIで欠落している可能性がある エラーにつながる または周期的一 プロセスを通じて エージェントは「ハング」する。
+<details><summary>Original English</summary>
 
-前 どちらも オプションには権利がある 生涯にわたって。 MCPは素晴らしい 適しています ユーザーなし 技術的な知識、 速い プロトタイピング、 レポートの作成と 間の相互作用 異なるシステム。そして CLIの方が適している 技術的な 専門家。これらは長い タスク、大きな データ量、 できる 使用 Unix関数と コンベアなど リダイレクション ファイルに出力、末尾または 頭。ここでCLIが真価を発揮するのです。 現れ始める 最高の自分になれる。
+Second, super important is be able to authenticate those third party services that I mentioned about earlier and do so in a way that's secure and doesn't expose your credentials to to the AI agents. And third, ask and act. So, we want to expose the ability to search across the context store, be able to read and write, take action on all those systems. And so we want all of our interfaces to be able to span across these three capabilities.
 
-わかりました。 それが私が実際に言いたかったこと。我々は持っています エアバイトスタンドなので ぜひお越しください 参加する 仕事。ありがとう。
+</details>
+
+在结构上，我们把 MCP 和 CLI 设计成接入平台的轻量、统一的接口，而不是对平台的重新实现。所以这些接口的表层大部分只是负责展示：接收一条命令，调用平台，然后以某种方式格式化结果；底层的一切都建立在我们共享的平台和 API 之上。而且我们部署非常频繁，平台每天的变化超过 10 次。我们希望这些接口能随时保持同步，所以其中一个很重要的部分，就是把 OpenAPI 规范作为如何连接我们 API 的唯一事实来源，这些接口很大一部分都是基于这些规范构建的。
+
+<details><summary>Original English</summary>
+
+So, the MCP and the CLI, the way the way that we've structured things is that they are thin, unified interfaces into our platform, not reimplementations of the platform. So, most of the surface layer of these interfaces are presentational, where you take a command and you call the platform and format the results in some way, and everything kind of sits on top of our shared platform and APIs. And because we want to we deploy a lot, you know, our platform changes like over 10 times a day. We want to keep these things up to date as we go, and so a big part of this as well is open open API specs as a source of truth for how to connect to to our APIs, and a lot of those interfaces are built on top of those specs.
+
+</details>
+
+### MCP 接口与实践经验
+
+好，下面我们来看这些接口。先从 MCP 开始。MCP 对于非技术用户非常友好。在我们的场景里，它非常适合那些只想轻松把数据直接接入 ChatGPT 或 Claude 的用户。
+
+<details><summary>Original English</summary>
+
+Okay, so let's go into these interfaces. Let's starts with let's start with the the MCP. And so MCPs are really great for users that might not be technical. And in our case, it's great for those users that just want to plug their data straight into ChatGPT or Claude in an easy way.
+
+</details>
+
+而且很棒的一点是，它们打包得非常好，安装起来非常简单。比如这是我们在 ChatGPT 应用商店——也就是他们的官方商店——上的条目；我们也向 Anthropic 的商店提交了申请，目前还在审核中。如果现场有 Anthropic 的朋友愿意帮我们批一下就更好了。不过就算不在这些应用商店里，对终端用户来说安装也相当简单：只要提供托管的 MCP URL，就能很快连上。
+
+<details><summary>Original English</summary>
+
+And the cool thing is they're they're very nicely packaged. They're very easy to install. For example, here's our listing on the ChatGPT app listing, the official store that they have, and we also have a application for the the Anthropic one, which we're still pending on. If there's anybody from Anthropic out there that wants to approve us, but even if you're not on these marketplaces, they are pretty trivial to install for an end user. You just give it the hosted MCP URL, and you're able to connect pretty quickly.
+
+</details>
+
+我们来看一个例子。这是我们的 MCP 实际运行的画面。在这里，我问它：“我有哪些可用的连接器？”然后它就开始执行。
+
+<details><summary>Original English</summary>
+
+Okay, so let's look at an example. This is our MCP in action. Here, I'm asking, you know, which connectors do I have available? And it goes through.
+
+</details>
+
+它返回说我这个工作区里配置了四个连接器。接着我可以针对我的数据提问，比如：“显示五位有 Zendesk 支持工单的付费客户。”它现在就会遍历我们所有的连接器，在 context store 里搜索我问的这些信息，然后把 Zendesk 和 Stripe 的数据结合起来，给我一个答案。好了，结果出来了：它交叉比对了 Zendesk 和 Stripe，返回了五位有未关闭支持工单的客户。
+
+<details><summary>Original English</summary>
+
+Hey, I have four connectors set up in this workspace, and then I can ask it some questions about my data, like show five paying customers with Zendesk support tickets. And so this right now is looking through all the connectors that we have, searching the context store for that information that I that I asked it about, and then combining that information across Zendesk and Stripe so that it can come up with an answer for me. Okay, and there we go. So it cross referenced Zendesk and Stripe, and then came back with you know five of those people that have open support tickets. Cool.
+
+</details>
+
+下面聊聊我们在构建这个 MCP 过程中学到的一些经验，如果你在做类似的事情，可能也值得留意。第一点，经过反复试错，我们决定尽量减少工具的数量。对于拉取数据的连接器执行部分，我们只暴露——或者说真正处理的——两个主要工具：一个是 describe connector，用来获取如何查询这些信息的 schema；另一个是 execute，用来读、写和删除记录。如果走另一个极端，因为我们连接了那么多不同的连接器，每个连接器又有不同的实体和不同的操作，我们本来可以为每个操作都暴露一个 MCP 工具；但我们发现，保持接口精简，采用渐进式发现（progressive discovery）来展示连接器拥有的所有能力，并且严格限制塞进工具描述里的上下文数量，真的非常有助于提升 MCP server 的性能。
+
+<details><summary>Original English</summary>
+
+So let's go into kind of some lessons learned while building this MCP and things that you might want to keep in mind if you're doing something similar. So one thing that we decided to do after trial and error is to keep the tool count small. So we for the execution part of the connector where you're pulling that data, we only expose or really deal with two main tools. One is to describe the connector to get the schema of how do you query that information, and two is execute that's able to read, write, and delete records. The opposite end of the spectrum here would be since we connect to so many different connectors and each of these has different entities and different actions you can take, we could have exposed you know an MCP tool for each one of these, but instead what we found is really keeping it narrow, using progressive discovery of all of the capabilities that the connector has available, and really limiting the amount of context that you shove into the those tool descriptions really helps with the the performance of the of the the MCP server.
+
+</details>
+
+第二点，OAuth 才是正道。这里指的是如何对 MCP server 本身进行身份验证。这是 Anthropic 上的一个例子：你点击连接按钮，就会启动我们的 OAuth 流程。这样你就可以登录 Airbyte，授权相关权限，然后所有已经关联的连接器就都配置好了。
+
+<details><summary>Original English</summary>
+
+Two OAuth is the way. So this this refers to how you authenticate the MCP server itself. So this is an example for like Anthropic. You click a button to connect, and that spins up our OAuth flow. So you can sign into Airbyte, accept the the privileges, and then you're all set up with all the connectors that you've linked up.
+
+</details>
+
+从技术上讲，你也可以在 MCP 里使用其他认证机制，但如果你用 bearer token 之类的，会非常难受，因为这套规范非常偏重 OAuth，而且所有客户端——至少是主流客户端——都倾向于把 OAuth 当作安装连接器的更好体验。比如在 Anthropic 的自定义连接器注册界面里，他们根本没有给你填 bearer token 之类东西的地方，全部默认走 OAuth。所以这一点非常重要。
+
+<details><summary>Original English</summary>
+
+And technically, you can use other authentication mechanisms through MCP, but you're really going to have a hard time if you do like bearer author or anything like that because the spec is really heavy on OAuth, and all of the clients, the the main ones at least, are really leaning towards the the OAuth as a better UX for installing that connector. So that's an example for the the Anthropic custom connector registration, where they have no no way of you to put like a bearer token or anything. It's just all defaulting to to OAuth. So that is is very important.
+
+</details>
+
+而且，用户其实期望在这些 MCP server 上拥有长期会话。不像 Web 应用，重新登录几次用户可能也能接受；用户使用 MCP 更像是用手机应用，不想去考虑身份验证的事，希望想用的时候就能用。所以在实现 OAuth 时还有个点要注意，就是维护离线长会话，这些会话要和 Web 应用分开存储，并拥有自己独立的生命周期。
+
+<details><summary>Original English</summary>
+
+And two, users actually expect to have long lived sessions through these MCP servers, unlike a web app where you might be okay with having to sign in again a couple times. Users expect to use MCPs more like a mobile app where they don't really have to think about authenticating. It's just available whenever they want to use it, and so that has its own little you know things to keep in mind as you're implementing OAuth is keeping offline long sessions that are stored separately from the web app and have its own set of of life cycles. Cool.
+
+</details>
+
+不过，elicitation 并不是正道。我来解释一下什么是 elicitation。我前面提到，MCP server 很大一部分工作是你需要能连接你的工具，需要能以安全的方式提供凭据。为了做到这一点，基本上当你问“我怎么连接 HubSpot？”时，我们会生成一个链接，你点开后会弹出这个小组件，你可以在里面选择要连接哪些实体，然后跳转到 HubSpot 去走完那个 OAuth 流程。
+
+<details><summary>Original English</summary>
+
+Elicitation though is not the way. So I'll get into what elicitation is, but a big part of the MCP server that I mentioned is you need to be able to connect your tools. You need to be able to give credentials in a way that's safe. And to do that, basically when you ask, you know, how do I connect to to HubSpot, we generate a link that you go to, which you can pops up this widget, and you're able to select, you know, which entities you want to connect and redirect to to HubSpot to go through the that OAuth flow.
+
+</details>
+
+从技术上讲，MCP 规范里确实有一种能弹出这类 URL 并处理输入的机制，叫做 elicitation，它是一种向用户请求信息的方式。很长一段时间里，它只有 form mode elicitation，不适合用来传 API 凭据这类敏感数据；但最近出现了 URL mode elicitation，和我们做的事情非常像。问题在于不同 MCP 客户端的支持情况。使用 MCP 时一个很大的共性就是：虽然有规范，但各个客户端实际支持的特性差异相当大。这是 Claude 桌面端的一个例子，它直接告诉我：“我不支持 URL mode elicitation，做不了。”所以我们不得不退回去用我们自己的做法，而不在这种场景下依赖规范。
+
+<details><summary>Original English</summary>
+
+Now, technically, MCP has something in the spec that allows you to surface those kinds of URLs and and process those inputs called elicitation. It's a way that you can request information from the user. For the longest time, it was only form mode elicitation, which is not applicable for sensitive sensitive data like credentials for an API, but more recently, this URL mode elicitation became a thing that is very similar to what we're doing, but the problem is support across the MCP clients. So that's a big theme when working with MCP is that even though there is a spec, the features that is are supported across the clients kind of vary quite a bit. So this is an example from Claude desktop where you know it just is telling me, hey, I don't support URL mode elicitation. I can't do that, and so we have to go back to doing our own thing and not using the spec for that for that kind of thing.
+
+</details>
+
+### 为 agent 设计 CLI
+
+好，接下来聊聊 CLI。如果说 MCP 对非技术用户很友好，那 CLI 就是面向更技术化用户的对应物，在某些方面也可以说是更强大的工具，我们一会儿会展开讲。
+
+<details><summary>Original English</summary>
+
+Okay, let's talk about the CLI a bit. So if MCPs are easy for these non technical users, CLIs are kind of the more technical counterpart. Might call it the kind of more powerful in some ways that we'll get into.
+
+</details>
+
+这是刚才那个同样的例子，但这次用的是 CLI。我们问：“我有哪些可用的连接器？”这次它会先加载一个向它介绍 CLI 的 skill，然后直接用 CLI 去查询。拿到连接器列表后，我们再问：“显示五位有 Zendesk 支持工单的付费客户。”和上次一样，这次它用 CLI 查询 context store，聚合数据，最后返回结果。好了，还是那五位客户。
+
+<details><summary>Original English</summary>
+
+And this is the the same example we saw earlier, but this time with the the MCP or sorry with the CLI, where we're asking, you know, which connectors do I have available? It's this time loading a skill that tells it about the CLI, and then you know using the CLI itself to query things. We got back the connectors, then we asked, you know, show five paying customers that have Zendesk support tickets. Same as last time. It's able to this time use the CLI to query that, query the context store, aggregate that data, and then eventually it should come back with a result. Now, okay, so there's those same five five users.
+
+</details>
+
+在 CLI 的设计方面，我觉得一个很重要的点是要想着 agent 去设计。你在做 CLI 时，一些原本对人类用户很有帮助的东西，对 agent 来说反而可能是障碍，我们马上会详细说到。
+
+<details><summary>Original English</summary>
+
+So on the design side for CLIs, I think one important thing to keep in mind is to design those CLIs with agents in mind. Some of the things that might be helpful for users when you're making a CLI are going to be like blockers for agents, and we'll get into that a little bit more.
+
+</details>
+
+我们做的第一个设计决定是：输入 JSON，输出 JSON。对人类来说，用一堆 flag 来操作 CLI 很方便；但在构造更复杂的查询输入时，agent 非常擅长处理 JSON，它们能更直接、更少靠猜地构造输入，而不是去拼各种 flag。在输出端，JSON 也更容易处理较长的响应，还能利用 CLI 的一个核心优势——Unix 系统的管道，你可以把输出重定向给其他程序。比如你可以用 jq 从输出里筛选特定内容并裁剪。所以 JSON 真的释放了很多这样的能力。
+
+<details><summary>Original English</summary>
+
+The first design decision here that we made was take JSON in and return JSON out. So for humans, it's very nice to specify a bunch of flags to work with CLIs, but when it comes to these more complicated inputs that you have to build to to make these queries, and agents are really good at working with JSON, they're able to construct this in a much more direct and less of a guessy way than using those flags. And so on the output, JSON also makes it easy to deal with longer responses, be able to leverage one of the key capabilities of CLIs, which is hey, you have these this Unix system with pipes that you can redirect the output to different programs. So you can use jq, for example, to select certain certain things from the output and trim that. And so JSON really unlocks a lot of that capability.
+
+</details>
+
+第二点，一致性非常关键。对于你暴露的所有资源，agent 怎么去执行某个操作，应该是不言自明的。如果你把 CLI 的结构设计成“名词 + 动词”——比如这个例子里的 connectors list、connectors create——那在实现 workspace 的 CLI 命令时，也要确保遵循同样的格式，比如我们就有 workspace list。非常关键的一点是，让 agent 不需要读一堆文档就能轻松知道正确的用法。这里还有个有趣的发现：如果你看到 agent 反复犯同一个错误，多次调用同一个错误命令，不妨考虑把那个用法直接变成你的契约。要让 agent 非常容易“碰”到正确的使用方式，因为如果 agent 总是犯同样的错，通常意味着你的 CLI 契约里有些地方还不够直观。
+
+<details><summary>Original English</summary>
+
+Two consistency is very much key here. So it should be dead obvious for agents to know how to do something across all of the resources that you're exposing. If you have structured your CLI in a way that it's it's structured where there's a noun and then a verb, for this example, you know connectors list connectors create, make sure that when you're implementing a workspace CLI commands, they also follow that same format. So workspace list is another one that that we have, and so it's very critical that agents know the right way to do things, and it's easy for them to know the right way to do things without having to read a bunch of documentation. And another interesting fact here is you know if you see agents making the same mistake over and over, calling the wrong command a bunch of times, consider making that your contract. Make it dead simple for agents to stumble across the the right way to to use things because that usually means that something is not quite as obvious as it should be in your in your CLI contract if agents keep making the same kind of mistakes.
+
+</details>
+
+第三点，随 CLI 工具一起分发 skills。做 CLI 的时候 skill 是必不可少的，不然就算你装了 CLI，agent 怎么知道这个 CLI 的存在呢？它对发现你有哪些可用工具有很大帮助，也能帮助 agent 高效地使用工具。我们提供了一个会被自动唤起的 skill，它带有一段描述，只要你问任何关于连接器的问题，它就会被触发，知道去调用那个 CLI。而且 skill 的结构怎么组织，也是需要仔细思考的。
+
+<details><summary>Original English</summary>
+
+Three skills are skills shipped with the CLI tool. So skills are a must when you're doing CLIs because how else if you have a CLI installed is an agent going to know that that CLI even exists in the first place? So it helps a lot with discovery of your tools that are available, and they also help with using that tool effectively. So we have a skill that gets surfaced. It has a a description that is able to come up whenever you ask anything about connectors. It knows to bring up that CLI and invoke it, and then the way that you structure the skill is also something to think through.
+
+</details>
+
+你不能往 skill 里塞太多东西，免得把上下文拖垮。skill 可以拆分成引用文件：你可以有一个主 skill，指向 skill 目录里的其他文件，在那些文件里展开介绍各个命令。这能大大减少加载进来的上下文数量，并充分利用这些 agent 的渐进式发现能力。
+
+<details><summary>Original English</summary>
+
+You know, you don't want to put too much into the skill that you're going to bog down the context. Skills have this ability to be separated out into references where you can have a main skill that points to other files in a in a skill directory that can expand information about the the different commands, and that really helps cut down the the amount of context that you're loading in and leverages the progressive discovery ability of of these agents. Cool.
+
+</details>
+
+再说一个 OAuth 方面的有趣情况。OAuth 在 MCP 那边很有意思，在 CLI 这边也有另一番特点：当 CLI 是由 agent 调用时，我们不能假设现场一定有人类可以和那些交互式提示进行交互。它不能停在那里等你往 CLI 里输入内容。你必须通过 flag 来暴露选项；如果是凭据，就通过环境变量和配置文件来暴露，这样配置可以在带外（out of band）提前完成，调用 CLI 时就不用等待交互。
+
+<details><summary>Original English</summary>
+
+And then another interesting fact for OAuth side, OAuth was interesting on the MCP side. It is interesting in other ways for CLIs because we can't assume that a human is going to be present to able to interact with those prompts when CLIs are being invoked by agents. It can't sit there and wait for you to type a prompt into the CLI. You have to expose things either through flags or in the case of credentials, environment variables, and config files, so that things can be set up out of band and you don't have to wait for that whenever you're invoking the CLI.
+
+</details>
+
+而且我觉得除了 OAuth 之外，这也是个普遍问题。很多为人类构建的 CLI，你敲一条命令它就会停在那里等你回答提示，这种工具 agent 是没法正常使用的，它们会直接卡在那里。
+
+<details><summary>Original English</summary>
+
+And I would say aside from OAuth, that's a general thing. A lot of CLIs that are built for humans, you type a command and it'll wait there, ask you for prompts, and that is not you know able to be used properly by these agents. They'll just kind of get get stuck there. Cool.
+
+</details>
+
+### CLI 与 MCP 的权衡
+
+那么 CLI 和 MCP 到底哪个更好？其实它们各有权衡。在 MCP 这边，规范在各个平台上的实现并不统一，而且各个提供方还会在规范之外加很多自己的限制。比如 Claude 对 server 和工具调用描述有 2 KB 的限制；对工具的运行时长也有限制，所以通过 MCP 去做更长时间运行的流程会比较困难。
+
+<details><summary>Original English</summary>
+
+So CLIs and MCPs, which one is better? Well, they both have kind of their own trade offs. You know, with the MCP, the spec is not uniformly implemented across the board. There's a bunch of limits that these providers decide to implement aside from the spec as well. Example, like Claude has a two kilobyte limit on server and tool call descriptions. There's a limit of how long the tools can run, so it's harder to do more long running processes through MCP.
+
+</details>
+
+他们还引入了其他一些限制。再看 CLI 这边，MCP 有一些很棒的优势——比如你可以有一个托管的 MCP server，它永远是最新的；但 CLI 就没这么省心了，你得更多地考虑版本管理，要让所有安装包都跟上这些新特性会更难。而且虽然 MCP 那边的限制确实让人受限，但在 CLI 这边，工具和 CLI 调用上没有任何这类限制，也可能导致事情出错后不断陷入死循环，让 agent 一直空转。
+
+<details><summary>Original English</summary>
+
+And you know, there's there's other kind of kind of limits that they've introduced there, and then on the CLI, the cool things about MCP, like you know, you can have a hosted MCP server that just is always updated. That's not quite the case with the CLI. You have to think more about versioning. It's harder to keep packages up to date with all these new features, and there's no while the limits can be well limiting on the MCP side, not having any of those on the CLI across the tools across the the calls of the CLI can make things go wrong and continually go through loops that you know make the agents spin.
+
+</details>
+
+所以我真的觉得两者各有适用场景。MCP 非常适合非技术用户，适合快速做原型、生成一次性报告，甚至能利用 MCP 生态让不同的东西互相通信。而 CLI 更适合技术用户、运行时间更长的任务、输出可能非常长的情况，以及你需要利用 Unix 和管道特性的场景——比如把输出重定向到文件，或者对输出做 tail、head。这些正是 CLI 真正大放异彩的地方。
+
+<details><summary>Original English</summary>
+
+And so, really, I think both have their place. I think MCPs are great for those non technical users, be able to quickly prototype things, build one off reports, and even leverage that MCP ecosystem to have things talk to each other. And then the CLI is better for those more technical users, more longer running tasks, maybe outputs that are super long, and you need to leverage those features that Unix and the pipes give you, where you can redirect output to a file, you can do a tail, do a head on that output. That's where really the the CLI starts to to shine.
+
+</details>
+
+好了，我今天要讲的基本上就这些。我们在那边有 Airbyte 的展位，欢迎来看看，也欢迎加入我们。谢谢大家。
+
+<details><summary>Original English</summary>
+
+All right, that is basically all that I had. We have a booth over there at Airbyte that you should check out and come work with us. Thanks.
 
 </details>
