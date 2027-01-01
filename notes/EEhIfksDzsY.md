@@ -6,13 +6,12 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=EEhIfksDzsY
 speaker: The Ezra Klein Show
 tags:
-  - energy-crisis
-  - geopolitics
-  - strait-of-hormuz
-  - oil-market
   - energy-security
-title: 霍尔木兹海峡危机：全球能源市场与地缘政治的非线性冲击
-summary: 本次访谈深入探讨了伊朗与美国及以色列在中东地区的冲突如何引发全球能源危机。重点分析了霍尔木兹海峡关闭对全球石油和天然气供应的巨大冲击，及其对全球经济、特别是对贫穷国家造成的毁灭性影响。访谈还讨论了能源作为地缘政治武器的回归，美国能源政策的矛盾性，以及中国在全球能源转型中的潜在角色，揭示了全球能源安全面临的风险与挑战。
+  - geopolitics
+  - oil-market
+  - energy-transition
+title: 霍尔木兹海峡危机：能源供应中断、地缘政治博弈与全球能源安全反思
+summary: 文章记录了Jason Bordoff对霍尔木兹海峡关闭引发的能源危机的分析。他指出这是史上最大规模供应中断，油价可能非线性飙升并引发衰退。尽管美国产量高，但高油价仍冲击消费者。危机凸显能源武器化风险，加速全球向电气化转型及供应链重组，并引发对能源独立神话的反思。
 insight: ''
 draft: true
 series: ''
@@ -20,278 +19,1307 @@ category: geopolitics
 area: geopolitics
 project: []
 people:
-  - Donald Trump
   - Jason Bordoff
-  - Ezra Klein
+  - Donald Trump
+  - Spencer Dale
+  - Meghan O'Sullivan
+  - James Hamilton
+  - Jake Sullivan
 companies_orgs:
-  - OPEC
-  - International Energy Agency
-  - Columbia University
-  - United Airlines
+  - 哥伦比亚大学全球能源政策中心
+  - 国际能源署
+  - 纽约时报
 products_models: []
 media_books:
-  - The Return of the Energy Weapon
-  - Material World
-  - More, More, More
-  - Deliver Me From Nowhere
+  - 物质世界
+  - 越来越多
+  - 把我从虚无中拯救出来
 status: evergreen
+speakers:
+  - part: 1
+    label: '1'
+    name: Ezra Klein
+    role: host
+    evidence: Jason Bordoff, welcome to the show.
+    source: inferred
+  - part: 1
+    label: '2'
+    name: Jason Bordoff
+    role: guest
+    evidence: Thanks so much for having me. It's really great to be here.
+    source: inferred
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
+  speaker_naming: 0323537b1cdb
 ---
-### 能源危机与霍尔木兹海峡
+> Speakers (inferred automatically, may be wrong)
+> - Speaker 1 → Ezra Klein (Host): "Jason Bordoff, welcome to the show."
+> - Speaker 2 → Jason Bordoff (Guest): "Thanks so much for having me. It's really great to be here."
 
-**Ezra Klein**: 如果你想知道这场能源危机到底能有多糟糕，只需看看**唐纳德·特朗普**总统和伊朗在周六晚间是如何互相喊话的。特朗普在Truth Social上发布了一篇帖子，他写道：“如果伊朗不在48小时内全面开放，不威胁我们，美利坚合众国将打击并摧毁他们的各个发电厂，从最大的一座开始。”这是一个残酷的威胁。这本应让他们退缩。结果却适得其反。伊朗议会主席立即回应道：“一旦我们国家的发电厂基础设施成为目标，能源基础设施和整个地区的石油设施将被视为合法目标，并将以不可逆转的方式被摧毁，油价将长期保持高位。”
+**[Ezra Klein]**: 如果你想看看这场能源危机可能会变得有多糟糕，只需读一读特朗普总统和伊朗之间的隔空喊话。周六晚上，特朗普在 Truth Social 上发了一封公开信。他写道：“如果伊朗不能从现在这一刻起的48小时内彻底、无威胁地开放霍尔木兹海峡，美利坚合众国将打击并摧毁他们的各个发电厂，从最大的那个开始。”这是一项旨在迫使伊朗退缩的残酷威胁，结果却适得其反。作为回应，伊朗议会议长表示：“一旦我国的发电厂和基础设施成为目标，整个地区的关键基础设施、能源基础设施和石油设施都将被视为合法目标，并遭到不可逆转的摧毁，油价将在很长一段时间内保持高位。”
 
-我是在3月23日星期一早上录制这段节目的。正如我今天了解到的，油价有所下跌，因为特朗普将他的48小时最后期限延长了五天，理由是与伊朗进行了积极的会谈。伊朗否认发生过任何此类会谈。他们说特朗普是出于恐惧而退缩。如果霍尔木兹海峡地区真的如此，他们的威胁是可信的。但我不假装知道这里的真相。石油和天然气的新闻和价格每小时都在发生剧烈变化。但这里有一个尚未改变的关键事实：**霍尔木兹海峡**仍然大部分关闭。如果它继续关闭，甚至大部分战火蔓延，如果伊朗摧毁该地区更多的能源基础设施，美国也在伊朗境内摧毁了基础设施，我们将会进入自1970年代以来从未见过的能源危机，甚至可能更糟。
+<details><summary>Original English</summary>
 
-**贾森·博尔多夫**是**哥伦比亚大学**全球能源政策中心创始主任，也是哥伦比亚气候学院的联合创始院长。他曾担任奥巴马总统的特别助理，国家安全委员会能源和气候变化主任。他将向我们解释这一切对伊朗、对美国、对全球能源价格和安全意味着什么。而且，我认为这对于美国与俄罗斯和中国的地缘政治竞争也很重要，这两者似乎可能因此变得更加强大。一如既往，我的邮箱是ezraklein@nytimes.com。
+**[Ezra Klein]**: If you want to see just how bad this energy crisis can become, just read what President Trump and Iran are saying to each other. On Saturday night, Trump posted a missive to truth social. He wrote, "If Iran doesn't fully open without threat, the Strait of Hormuz within 48 hours from this exact point in time, the United States of America will hit and obliterate their various power plants, starting with the biggest one first." It's a brutal threat meant to make Iran back down. It did the opposite. In response, the Speaker of the Iranian Parliament said, "Immediately after the power plants and infrastructure in our country are targeted, the critical infrastructure, the energy infrastructure and oil facilities through the region would be considered legitimate targets and will be destroyed in an irreversible manner, and the price of oil will remain high for a long time."
 
-**Ezra Klein**: 贾森·博尔多夫，欢迎来到节目。
+</details>
 
-**Jason Bordoff**: 非常感谢你的邀请。很高兴来到这里。
+我录制这期节目是在3月23日周一早上。今天我醒来时，油价略微下跌，因为特朗普以与伊朗方面进行了积极会谈为由，将48小时的最后期限延长了五天。伊朗否认发生过任何此类会谈，称特朗普是出于恐惧而退缩。他们已经袭击了该地区的能源基础设施，因此他们的威胁是可信的。
 
-**Ezra Klein**: 所以上周你和布伦特·斯彭代尔写道：“当前冲击的规模非同寻常。供应中断是迄今为止有记录以来最大的一次，不仅是绝对值，甚至是占全球需求的份额。”跟我谈谈这个。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 是的，**霍尔木兹海峡**每天约有**2000万桶**石油通过，而全球市场每天有1亿桶。所以大约占20%，以及全球**20%**的液化天然气供应。它现在大部分是关闭的。它是能源领域以及许多其他领域（例如石油化工、铝和化肥，这会影响粮食生产和粮食价格）最关键的全球海上咽喉要道。
+I'm recording this on the morning of Monday, March 23rd. As I woke up today, oil prices had fallen a bit because Trump had extended his 48-hour deadline by five days, citing positive talks with Iranians. Iran is denying any such talks have happened. They say Trump is backing down out of fear. They've already hit energy infrastructure in the region, so their threat is credible.
 
-但对于石油和天然气而言，它是海湾地区最重要的咽喉要道。我们都知道，自1970年代以来，中东是巨大的能源生产国：伊拉克、沙特阿拉伯、阿联酋、当然还有伊朗。所有这些石油，大部分都通过这个非常狭窄的海峡，像一个围绕角落的小三角区一样，通过油轮运输。而它就在伊朗旁边。所以不需要太多，一些无人机、爆炸物和一艘小型快艇就能冲向油轮。在这场冲突之前，每天大约有100艘船只通过。你只需让一两艘船停运，保险就会取消，船只就会说我们不愿冒险。
+</details>
 
-当然，沙特阿拉伯有一些变通办法，可以通过管道运输一些石油。伊朗的石油仍在流通。我们已经动用了战略储备。我们放松了对俄罗斯和伊朗的制裁。我们可以讨论这是否有意义，但你谈论的是大约**1000万桶**石油的中断，可能更多。相比之下，1973年的阿拉伯石油禁运导致全球供应中断约6%或7%。因此，这是我们有史以来最大规模的能源供应中断。
+我并不假装知道这里的真相。新闻以及油气价格每小时都在剧烈变化。但有一个关键事实至今没有改变：霍尔木兹海峡目前仍基本处于关闭状态。如果它继续关闭，尤其是如果战争扩大——如果伊朗摧毁该地区更多的能源基础设施，而美国和以色列摧毁伊朗境内的能源基础设施——我们将进入自20世纪70年代以来从未见过的那种能源危机，甚至可能糟糕得多得多。
 
-伊朗实际上做了什么来关闭这个海峡？迄今为止，这场冲突的故事是，油轮主要出于预防而停泊在原地。我们已经看到该地区的设施出于预防而关闭生产。我们还没有达到该地区大部分能源基础设施受到物理攻击或破坏的程度，但我们开始面临这种风险。以色列上周袭击了伊朗的一个天然气田。伊朗通过袭击卡塔尔一个非常重要的能源设施进行报复。这是一种信号。这是针锋相对的升级。这是相互确保摧毁。如果你来攻击我，我可以重创你，这会伤害我，但我也会在此过程中伤害你。所以人们大多对此有所保留。
+<details><summary>Original English</summary>
 
-这很重要，因为如果这场冲突以某种方式结束，海峡重新开放，可能需要几周甚至一两个月才能使部分设施恢复在线，能源才能再次流动。但如果我们开始看到那些真正造成物理损害的攻击，卡塔尔人已经表示，上周对其设施造成的损害需要三到五年才能修复。如果你对该地区许多其他设施也这样做，这场危机的影响将持续更长时间。
+But I don't pretend to know the truth here. The news and the price of oil and gas are changing radically by the hour. But here's a key fact that has not changed yet. The Strait of Hormuz remains mostly closed. If it stays closed, and even more so if the war expands, if Iran destroys more energy infrastructure through the region, and the US and Israel destroy it inside Iran, we are going to enter the kind of energy crisis we have not seen since the 70s, or maybe even something much, much worse.
 
-**Ezra Klein**: 我想谈谈对卡塔尔液化天然气工厂的袭击，因为我认为这是这场战斗的开端。当人们想到伊朗和以色列的命运时，会想到伊朗可能向以色列发射导弹，对吧？那将是他们反击的方式。但他们已经将这场冲突变得非常**不对称**。他们似乎明白以色列的脆弱性，以及从政治上讲，美国通过其他海湾国家的能源基础设施和其他基础设施的脆弱性所面临的风险。那么，他们发动了哪些类型的袭击？以及已经对能源供应造成的威胁，当然，还有可能对能源供应造成的潜在威胁是什么？
+</details>
 
-**Jason Bordoff**: 关于这种不对称性，这一点确实非常引人注目。当然，美国和甚至以色列都有非常强大的军队，向伊朗投掷大量弹药。伊朗有自己的军队，但它是一个弱得多的力量。但再次强调，不需要太多就能使整个全球能源陷入混乱，而这正是他们正在做的。
+Jason Bordoff 是哥伦比亚大学全球能源政策中心的创始主任，也是哥伦比亚气候学院的联合创始院长。他曾担任奥巴马总统的特别助理以及国家安全委员会的能源与气候变化高级主任。我邀请他来节目中为我们剖析这一切可能对伊朗、对美国、对全球能源价格和安全意味着什么，还有一点我觉得不容忽视，那就是对美国与俄罗斯和中国之间的地缘政治竞争意味着什么。这两个国家似乎都有可能在这场危机中变得强大得多。
 
-所以他们没有打击邻国，尽管邻国也受到了伤害——伊拉克和其他一些国家。如果你没有地方储存你每天生产的石油，你无法将其投入市场并装船出售，你就必须停止生产。我们已经看到全球约**700万到900万桶**石油日产量被停止，人们说我们将停止生产。所以这会伤害这些国家。
+<details><summary>Original English</summary>
 
-但我们处于一个全球石油市场。如果世界各地发生中断，你减少100万、200万、1000万桶，全球油价就会上涨。正如我们在美国所看到的，对于每个去加油站加油的人来说，价格是由全球油价决定的，即使美国现在是巨大的净出口国，也是世界上最大的生产国。所以伊朗造成的痛苦是全球性的，因为他们可以影响全球能源市场。天然气也是如此，这尤其伤害欧洲和亚洲，因为这些供应都流向那里。
+Jason Bordoff is the founding director of the Center on Global Energy Policy at Columbia University and a co-founding dean of the Columbia Climate School. He served as a special assistant to President Obama and senior director for energy and climate change on the National Security Council. I asked him on the show to walk us through what all this might mean for Iran, for America, for global energy prices and security, and also, I think, something not to lose sight of, for America's geopolitical competition with Russia and China. Both seem like they might come out a lot stronger from this.
 
-### 美国能源独立性的迷思
+</details>
 
-**Ezra Klein**: 因此，对于美国军方来说，思考如果我们与伊朗开战会发生什么，这不是一个新问题。在我所知道的每一次战争推演中，以及许多我不知道的推演中，**霍尔木兹海峡**的关闭都是一个迫在眉睫的可能性。我们似乎对此措手不及。为什么？
+和往常一样，我的电子邮件是 <azrclineshow@nytimes.com>。Jason Bordoff，欢迎来到本节目。
 
-**Jason Bordoff**: 嗯，我无法谈论特朗普政府在行动之前进行了何种计划。你确实感觉他们认为这场冲突会比其他近期冲突更快结束。我们在一个周六早上醒来，发现委内瑞拉领导人被推翻，几天后似乎就结束了。中东也曾发生过冲突，例如以色列和伊朗之间的十二天战争，那也只有十二天。所以可能存在过度乐观的情绪，认为事情会很快改变，无论这次行动的目标是政权更迭还是其他什么。
+<details><summary>Original English</summary>
 
-我认为在您描述的这种情况下，您想做的另一件事是，因为您说得对，关闭**霍尔木兹海峡**是全球能源市场的**最大噩梦情景**，更不用说对其他军事和国防的考虑了。您希望与盟友合作，与其他国家合作，共同努力，这可能会导致这种结果。而且，显然，其他国家并不知道这会发生，以至于美国总统通过社交媒体要求对手和盟友都派遣军舰前往该地区，帮助重新开放海峡，因为他们和我们一样需要石油。而大多数国家都在说：“不，谢谢，这不是我们造成的问题。”
+As always, my email, azrclineshow@nytimes.com. Jason Bordoff, welcome to the show.
 
-**Ezra Klein**: 是什么让美国难以独自重新开放海峡？
+</details>
 
-**Jason Bordoff**: 嗯，再次强调，这些可能更多是军事专家的问题。但就像我刚才说的，不需要太多就能制造出风险感知。你只需每隔几天或每隔一两周打击一次，就能在一个狭窄的小海峡制造恐惧。那里有如此多的油轮，而且使用无人机技术和可以冲向油轮的小型快艇，这并不难。你可能可以保护一两艘军舰，或者一两艘需要通过的船只。但如果你谈论每天几十甚至上百艘油轮，那么保护所有这些船只免受任何风险就很难了。因此，许多油轮的保险已被取消。所以，除非它们有保险，否则它们是不会通过的。
+**[Jason Bordoff]**: 非常感谢邀请我，很高兴来到这里。
 
-**Ezra Klein**: 他们不愿意让这些巨大的货物面临风险。告诉我，石油和天然气的短缺是如何复合式加剧的。我的意思是，我从能源分析师那里看到了很多讨论，如果再过一周，也许价格会更高，但问题不大。但似乎有一种感觉，随着时间的推移，对全球经济的影响是非线性的，也就是说，经济正在消耗其目前的储备。但事情可能会螺旋式上升，进入一种截然不同的局面。你理解能源如何流入经济的方式，我不理解，所以请向我解释这种复合式加剧以及这可能如何改变，你知道，如果再持续几周、几个月或两个月，会发生什么？
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 是的，这是一个很好的问题，因为我认为高油价对经济的影响是非线性的，而冲突和供应中断对油价的影响也是非线性的。就像我刚才说的，如果霍尔木兹海峡关闭，这就是所有噩梦情景的根源。如果有人说我们将每天关闭2000万桶石油供应的大部分，你谈论的将是每桶150到200美元。令人震惊的是，油价现在才刚刚超过100美元，这在历史上并不是一个过高的价格。它很高，但并非高得离谱。
+**[Jason Bordoff]**: Thanks so much for having me. It's really great to be here.
 
-我认为这有几个原因。一个普遍的市场看法是，这会导致特朗普撤退，宣布任务完成，就像我们看到格陵兰岛或解放关税（Liberation Date Tariffs）一样。我们没有持久力。所以我们必须尽快找出摆脱困境的方法。我认为如果这种情况继续下去，我们还没有看到能源价格会涨到多高。现在，你在报纸上读到的油价是交易员每天根据市场预期设定的。在某个时候，物理现实必须赶上来，价格需要涨得足够高才能摧毁每天1000万桶的全球需求。我们不知道确切的价格是多少，但它真的很高，比今天的价格高得多。你开始看到一些小的迹象，例如喷气燃料和取暖油的价格远高于每桶100美元的基准价格。
+</details>
 
-**Ezra Klein**: 所以人们可能听过**唐纳德·特朗普**总统说美国是赢家，因为油价上涨，因为我们是世界上最大的石油生产国。这是真的吗？这对我们有好处吗？
+### 史上最大规模的能源供应中断
 
-**Jason Bordoff**: 既是又不是。我的意思是，美国是世界上最大的石油生产国，这是事实。值得注意的是，当油价飙升时，普京会庆祝，但美国却不会，即使我们生产的石油比俄罗斯还多。原因当然是因为我们也是一个超级大的消费国。所以我经常听到能源部长说，本届政府的高油价对石油生产商可能有利，但对消费者不利。本届政府关心的是99%消费石油和天然气的人，而不是1%生产石油和天然气的人。
+**[Ezra Klein]**: 上周，你和 Spencer Dale 写道：“当前冲击的规模是非同寻常的。此次供应中断是有记录以来最大的一次，远远超过了以往的中断，不仅在绝对数量上如此，甚至在占全球需求的份额上也是如此。”能跟我讲讲吗？
 
-油价大幅飙升意味着生产商将获得更多资金，但消费者在加油站支付更多。而今天美国受到冲击的不同之处在于，油价冲击更多是一个分配问题，这意味着它影响到消费人群。它对宏观经济和GDP的影响可能比以前小，因为增加的消费者支出流向了国内生产商，股东也在我们经济中消费一部分资金。它不再像以前那样流向海外了。
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 这意味着，如果美国的工薪阶层在加油站给汽车加油，他们会支付很多钱，而那些拥有美国能源公司或投资于美国能源公司的人，却赚了很多钱。
+**[Ezra Klein]**: So last week, you and Spenderdale wrote, "The scale of the current shock is extraordinary. The supply outage is the largest ever recorded, far exceeding prior disruptions, not only in absolute terms, but even as a share of global demand." Tell me about that.
 
-**Jason Bordoff**: 嗯，美国生产商赚了很多钱，我们应该记住，其中一些也是全球性的，他们拥有自己的资产。但是，是的，美国公司、他们的股东、他们的员工以及产油州，当然都从高价格中受益。
+</details>
 
-**Ezra Klein**: 但我想先停一下价格问题，因为价格和我在能源及军事分析师之间看到的讨论之间存在脱节，我并不完全理解。正如你所提到的，目前油价在20年来的测量中约为100美元。这是高位，但如果你只看图表而没有叙述，你不会预测我们目前正在进行的对话，这是一场百年不遇的地缘政治危机，它为全球能源供应创造了噩梦情景，即全球能源供应最重要的咽喉要道被关闭。像你这样的人说当前冲击的规模非同寻常。
+**[Jason Bordoff]**: 是的，霍尔木兹海峡在一个每天1000亿桶的市场里每天运输约2000万桶石油，所以大约占20%。此外还有全球约20%的液化天然气供应，而它现在基本关闭了。它是能源行业最关键的全球海上咽喉要道，对很多其他东西也是如此，我们待会儿可以谈到——石化产品、铝和化肥，这些都会影响粮食生产和食品价格。但就石油和天然气而言，它是最重要的咽喉要道。
 
-这里似乎有些不对劲。要么市场没有正确地评估许多市场人士所描述的风险。当我听那些能源公司领导人或该领域的交易员说话时，他们都火急火燎，但这看起来并不比2022年的油价情况糟糕多少。那么，是有人错了，还是我误解了市场在定价和风险方面的作用？你能解释一下吗？
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 嗯，有你所说的实体市场和纸面市场，意思是我们看到的交易活动所产生的价格。这很大程度上基于预期，而不仅仅是任何给定时刻的实体现实。所以你看到的价格包括正在发生的事情，也包括对将要发生的事情的预期。就像我刚才说的，如果特朗普明天宣布任务完成，我们已经做了我们需要做的事情。是时候撤退，重新开放海峡了。你会有几周的时间，但最终，你知道，供应会很快恢复。
+**[Jason Bordoff]**: Yeah, this is, the Strait of Hormuz moves about 20 million barrels of oil a day in a 100 billion barrel a day market, so about 20%. About 20% of the world's liquefied natural gas supply as well, and it's mostly closed. It's the most critical global maritime choke point for the energy sector and for lots of other things, too, we can come to. Petrochemicals and aluminum and fertilizer, which has implications on food production and food prices. But for oil and gas, it's the most important choke point.
 
-你看到，我昨晚睡觉前做了些笔记，准备上你的节目。油价那么高，结果醒来发现油价大幅下跌，因为特朗普总统宣布他与伊朗进行了富有成效的讨论，我们接近达成解决方案。所以市场基本面在过去24小时内并没有改变，但市场价格却大幅下跌，因为人们预期事情会很快结束。所以，我认为这有助于解释这种脱节。
+</details>
 
-实体中断也需要时间才能在市场中显现出来。你知道，你从伊拉克或沙特阿拉伯装载一艘油轮的原油，可能需要两周才能到达目的地。所以我们仍然有一些在这一切发生之前装载的货物还没有到达目的地。你通过一些库存，通过一些在途的石油，两周后，你会看到物理现实的冲击更严重。
+我们都知道，自20世纪70年代以来，海湾地区、中东就是一个巨大的能源生产地。伊拉克、沙特阿拉伯、阿联酋，当然还有伊朗，所有这些石油中的绝大部分都通过油轮经由这条非常狭窄的海峡运出，它像一个小三角形一样绕过一个拐角突出，而且就在伊朗旁边。因此，只需要一些无人机或炸药，再配一艘快速冲向油轮的小艇，不需要费太大力气就能做到。在这场冲突之前，每天大约有100艘船通过这里。你只需要击沉一两艘，保险就会被取消，船只就会说：“我们不打算冒这个险。”
 
-**Ezra Klein**: 很多人在日常生活中实际看到的衡量标准是他们去加油站时看到的数字。但我从能源分析师那里听到很多关于中馏分产品（mid-distillate products）的讨论，也就是那种燃料和进入其他产品的中间产品。而这些产品的成本似乎上涨得更高、更快。这比我们加油时支付的价格要高。你能给我解释一下这些产品是什么，以及为什么会这样吗？
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 是的。当你精炼一桶石油时，你会从中得到许多不同的产品。汽油是大多数人想到的，但还有柴油，它是工业经济的生命线，因为我们在商店里购买的一切都是通过卡车运送的，而卡车都使用柴油。所以你会看到它体现在其他地方的价格上，比如取暖油、航空燃料以及许多其他人们通常不会想到的沥青等产品。而这些市场的价格上涨得更快，因为我认为它们流动性较低，交易量较小。所以市场中的物理紧绷感会更快地冲击炼油商。需要购买这些产品的炼油商，已经看到有人为它们收取更高的费用。
+And the Gulf, we all know, since the 1970s, the Middle East is a huge energy producer. Iraq, Saudi Arabia, the United Arab Emirates, Iran, of course, and all of that oil, most of it, flows by tanker through this very narrow strait that juts like a little triangle around a corner, and it's right where Iran is. So it doesn't take that much with some drones or explosives and a dinghy boat racing out to a tanker. You have, you know, something like 100 a day moving through before this conflict. You just have to take one or two out for insurance to be canceled and for ships to just say, "We're not going to take the risk."
 
-**Ezra Klein**: 那么这就引出了一个问题：如果这种情况持续两周、三周、四周、五周，你认为美国经济会发生什么？你认为全球经济会发生什么？如果这开始级联（cascade），会发生什么？
+</details>
 
-**Jason Bordoff**: 我认为，如果这种情况持续数周，我们还没有看到油价预期的全部涨幅。因为正如我所说，最终你确实需要价格上涨得足够高，以实际摧毁需求，才能使物理现实赶上来。而这很难做到。
+也有一些变通办法。沙特阿拉伯能够通过管道输送一部分石油。讽刺的是，伊朗的石油仍在通过。我们已经动用了战略储备，放松了对俄罗斯和伊朗的制裁。我们可以讨论这样做是否合理。
 
-**Ezra Klein**: 所谓“摧毁需求”是什么意思？
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 这意味着每个人都想办法做一些不购买汽油的事情。所以你会减少开车。我们看到**联合航空**的CEO前几天说他们将开始停飞一些航班。那些可能收入较少的航班，比如周二、周三、周四的航班，而不是周末的航班。那些盈利不高的航班，他们将停止飞行更多的飞机。一些工业工厂将关闭。我们已经看到东南亚那些难以承受高价格的国家，比如泰国、印度尼西亚、马来西亚等国家，已经宣布每周有一天在家工作。我们学校停课。他们采取了紧急措施来削减燃料。
+There are some workarounds. Saudi Arabia's been able to move some oil by pipeline. Iranian oil, ironically, is still flowing through. We've tapped strategic reserves. We've eased sanctions on Russia and Iran. We can talk about whether that makes sense.
 
-所以问题是，全球经济需要多高的价格才能每天减少大约**1000万桶**石油的使用量？这是一个相当高的价格。你知道，在1970年代，有一个术语叫做“摘低垂的果实”。当时有一些更容易减少石油使用的机会。我们已经把那些低垂的果实从系统中摘除了。所以今天，我们使用石油的地方，短期内没有大量的替代品。长期来看，你可以用电动汽车代替内燃机等等。但在短期内，除了关闭经济活动，或者乘坐地铁或公交车而不是开车，你真的做不了太多。你知道，企业会做出不同的选择。
+</details>
 
-**Ezra Klein**: 经济学家**詹姆斯·汉密尔顿**曾著名地记载，基本上，20世纪每一次重大的石油冲击都导致了经济衰退。你认为在这种情况下会发生同样的事情吗？
+但你谈论的是大约1000万桶石油的供应中断，也许还稍微多一点，也就是超过全球供应量的10%。相比之下，1973年的阿拉伯石油禁运中，全球供应中断了约6%或7%。因此，这是我们见过的迄今为止最大规模的能源供应中断。
 
-**Jason Bordoff**: 嗯，当然取决于油价会涨多高。但是，如果你谈论的是需要使每天**1000万桶**石油需求下降的那种水平，那么，是的，我认为这种价格水平可能会把经济推入衰退。我们从美国的角度来看这个问题，这将导致巨大的困难和痛苦。在加油站支付更多、为机票支付更多都很困难。
+<details><summary>Original English</summary>
 
-但很快就会发生的是，富裕国家将开始竞购稀缺的能源供应。这就是为什么贫穷国家无法支付这些成本。所以，如果这种情况继续下去，我认为已经有很多关于美国经济衰退风险的讨论，但我们和以色列发动了这场战争。但如果它继续下去，马来西亚或肯尼亚的人们会发生什么？我们正在冒着给世界上20亿无辜人民带来什么代价的风险？
+But you're talking about a disruption of about 10 million barrels of oil, maybe a little bit more, so more than 10% of global supply. The Arab oil embargo in 1973, by contrast, you saw about 6% or 7% of world supply disrupted. So this is by far the largest energy supply disruption we have ever seen.
 
-**Jason Bordoff**: 我的意思是，我认为它有潜力造成真正毁灭性的影响。我们在2022年能源危机中看到了这一点，那次危机主要局限于天然气，对石油市场影响不大。所以当欧洲无法获得俄罗斯的天然气时，欧洲做了什么？它进入了全球液化天然气市场。那种天然气可以更容易地交易，价格也随之飙升。市场应该做什么？市场会将供应分配给那些能支付得起的人。所以这些流量流向了欧洲，欧洲为此支付了溢价。
+</details>
 
-这意味着煤炭价格上涨了，因为煤炭是本应流向亚洲的天然气的替代品。所以像中国这样的国家转而使用更多的煤炭。但如果你是像巴基斯坦、孟加拉国这样的中低收入国家，你根本难以负担任何能源。他们确实开始看到严重的经济影响，经济活动停滞，无法出行。我们现在看到巴基斯坦正在举行一场大型板球锦标赛，但他们却告诉人们在家看电视，而不是亲自去现场。
+**[Ezra Klein]**: 伊朗实际上做了什么来关闭海峡？
 
-印度约3%的GDP用于石油支出，泰国约5%的GDP，泰国所有化石燃料支出占7%。这些都是经济中非常大的份额，用于化石燃料，几乎全部依赖进口。而这些没有财政空间的国家需要支付更多。我们再次看到，甚至还没有谈到霍尔木兹海峡是化肥的关键咽喉要道。如果化肥难以进入市场，你将看到对粮食和粮食价格的潜在影响。这将给那些本来就难以负担这些必需品的新兴经济体带来巨大的经济压力。
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 所以你提到世界上大部分的石油，显然不是来自伊朗的石油，甚至也不是主要来自伊朗的石油，是通过霍尔木兹海峡的。如果世界开始转向其他地缘政治参与者寻求供应，那么在当前战火持续的情况下，谁有能力增加供应？如果需要更大的压力来适应这种变化，谁能适应呢？
+**[Ezra Klein]**: What has Iran actually done to close the strait?
 
-**Jason Bordoff**: 嗯，这需要时间。所以，你知道，没有多少国家，沙特阿拉伯可能是唯一一个，也许还有少数几个国家拥有所谓的**备用产能**。他们已经投资并额外花费资金，以便在紧急情况下能够迅速将石油推向市场，这些石油原本可以生产，但他们将其保留。他们认为自己是全球石油市场的中央银行或联邦储备。但顺便说一句，沙特阿拉伯的备用产能只有在通过霍尔木兹海峡才能进入市场。所以现在帮助不大。
+</details>
 
-其他有潜力增加产量的人，美国现在是其中之一，因为**页岩革命**。页岩供应能够比传统石油更快地生产，但你谈论的是六个月，十二个月。这不是在危机中发生的事情。
+**[Jason Bordoff]**: 到目前为止，这场冲突的情况主要是，油轮大多出于预防措施，就停在原地不动。我们也看到该地区的一些设施出于预防措施而停产。我们还没有到达该地区大部分能源基础设施遭到物理攻击或损坏的地步，但我们开始面临看到这种情况的风险。上周以色列袭击了伊朗的一处天然气田，伊朗则通过打击卡塔尔一处非常重要的能源设施进行报复，这是为了发出信号。
 
-**Ezra Klein**: 你提到了几次**页岩革命**，我想很多人可能不知道那是什么。你能给我简单介绍一下吗？
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 我们仍然是相互关联市场的一部分。所以我们仍然感受到高油价。但要说过去十到十五年间美国能源地位发生了多么戏剧性的转变，是很难夸大的。二十年前，美国每天生产约500万桶石油，并进口60%的石油。自阿拉伯石油禁运以来，我们年复一年地被困扰。小布什总统曾发表国情咨文警告说，美国对石油上瘾，高油价对美国不利，我们需要摆脱中东石油。
+**[Jason Bordoff]**: The story of this conflict so far has been the tankers, mostly as a precaution, are just staying in place. We have seen facilities in the region shut down production as a precaution. We're still not yet at the point where most energy infrastructure in the region has been physically attacked or damaged. We're starting to be at risk of seeing that. Israel attacked a natural gas field in Iran last week. Iran retaliated by hitting a very important energy installation in Qatar, and it was to send a signal.
 
-在短短几年内，石油生产商发现了被称为**水力压裂法**的新技术。你可以压裂岩石，从地质构造中提取石油和天然气，这是我们以前认为不可能或不经济的。它始于天然气，然后扩展到石油。这种美国产量的非凡增长确实取得了突破。
+</details>
 
-但现在这种增长正在逐渐减弱。增长不再像以前那样发生。所以这些大型石油公司已经在问：下一个产量增长将来自哪里？他们正在寻找伊拉克和利比亚等地，并回到一些地缘政治风险较高的地方。我怀疑人们可能会重新思考这些计划，或者至少对这些投资设计更大的地缘政治风险溢价。
+这是针锋相对的升级，这就是相互确保摧毁。如果你找我麻烦，我就能狠狠打击你；你会伤害我，但我也会在这个过程中伤害你。所以各方大多一直在克制。
 
-### 能源武器与全球秩序
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 那俄罗斯呢？你刚才提到的一个我认为听起来很奇怪的句子是，特朗普政府采取的措施之一是取消对俄罗斯和伊朗的制裁。
+It's tit-for-tat escalation. This is mutually assured destruction. If you come after me, I can hit you hard and you'll hurt me, but I'll hurt you in the process. And so people have mostly been holding back from that.
 
-**Jason Bordoff**: 是的。
+</details>
 
-**Ezra Klein**: 石油和天然气。现在你能解释一下他们对伊朗的政策有什么变化吗？我们一直非常努力地制裁俄罗斯和伊朗的能源出口。那么，那里发生了什么？
+这一点很重要，因为如果这场冲突以某种方式得到解决并结束，海峡重新开放，可能需要几周，甚至一两个月，其中一部分产能才能恢复上线，能源才能重新开始流动。但如果真的开始出现造成实质性物理损坏的袭击，卡塔尔方面已经表示，修复上周受损的设施将需要三到五年的时间。如果对该地区的许多其他设施也这样做，这场危机的后果将持续得久得多得多。
 
-**Jason Bordoff**: 你知道，我认为我们在这场冲突中看到了美国人民和美国政府在能源市场中承受痛苦的意愿的极限。为了追求外交政策目标，在加油站承受痛苦。2022年俄罗斯入侵乌克兰之后，情况一直如此。我们没有动用工具箱中的所有工具来向普京施压。我们曾试图剥夺他的一些石油收入，但我们没有实施全面制裁，试图阻止俄罗斯向全球市场出售所有石油，因为俄罗斯的出口量太大了。如果我们那样做，油价就会对我们所有人都飙升。
+<details><summary>Original English</summary>
 
-我在**奥巴马白宫**工作时，对伊朗的最初制裁得以实施。当时最大的问题是，如何将伊朗石油从市场上移除？那是每天100万到200万桶，而不是在此过程中导致油价飞涨。你如何对他们施加痛苦，而不是对我们施加痛苦。所以我们一直不愿这样做，伊朗现在也意识到了这一点。他们知道这就是为什么他们正在霍尔木兹海峡做这些事情的原因。因为我们是相互关联的全球石油市场的一部分，我们的选择是有限的，无法实现针对大型产油国的外交政策目标。如果结果是油价飞涨，并且在此过程中给我们自己带来痛苦。
+And that's important because if this conflict somehow is resolved and comes to an end and the strait is reopened, it might take a few weeks, maybe even a month or two, for some of that to come back online and for the energy to start flowing again. But if we start to see those attacks where we really have physical damage, the Qataris are saying already it'll take three to five years to repair the damage that was done to their facility last week. If you do that to many other facilities in the region, the consequences of this crisis are going to last much, much longer.
 
-所以，由于油价涨幅如此之大，本届政府正在寻求利用一切可用的杠杆来寻求一些缓解。而这些缓解来源之一是，俄罗斯生产了大量石油，这些石油漂浮在水面上，可以说是在油轮中寻找买家。它不得不大幅打折才能找到买家，因为人们不一定愿意触碰受制裁的石油。你必须使用一种影子经济来做到这一点。他们现在说：“请尽快将这些桶运到市场，以降低价格。”他们现在对伊朗也做了同样的事情，至少在接下来的30天内，正如你所说，这有点像对伊朗进行军事打击。而我们拥有的工具之一就是利用石油价格，除了出售更多石油之外，更重要的是以更好的价格出售那些本可能通过影子经济出售的石油。
+</details>
 
-**Ezra Klein**: 好的，对不起，但这太疯狂了。就像是从三万英尺高空看，我们正在把这个国家炸成废墟，就在我们说话的时候，他们威胁要摧毁发电厂，破坏他们的石油。这真的表明这里没有计划，或者计划出了问题？
+**[Ezra Klein]**: 我想停下来谈谈对卡塔尔液化天然气厂的袭击。我觉得在这场冲突开始时，当人们想到伊朗、以色列和美国时，他们可能会认为伊朗也许会向以色列发射导弹，那会是他们的反击方式。但他们把这场冲突变得非常不对称，而且他们似乎明白，以色列特别是美国的脆弱性，来源于其他海湾国家能源基础设施和其他种类基础设施的脆弱性。那么，他们一直在发动哪些类型的袭击？目前已经出现的以及未来可能出现的对能源供应的潜在威胁分别是什么？
 
-**Jason Bordoff**: 而且，如果我们现在处于这样一种境地：我们正在解除对伊朗石油为期30天的制裁，以便他们能够尽快将石油投放市场。它最终无论如何可能都会被出售。但让我们做得更快。而且，他们会因此获得更好的价格。我们可能正在耗尽好的选择，我们可以讨论还有哪些其他选择可以降低油价。我只是再次认为，这就是为什么石油一直是一种关键的地缘政治武器，也是一个关键的地缘政治弱点。
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 但让我们谈谈能源作为武器。你和玛格达·萨利文去年年底在**《外交事务》**上发表了一篇名为《能源武器的回归》的重要文章。什么是能源武器？
+**[Ezra Klein]**: I want to hold on that attack on the Qatari liquefied natural gas plant because I think at the beginning of this fight, when people would think about Iran and Israel and the United States, they would think about Iran maybe firing missiles at Israel, right? That would be how they would fight back. But they have turned this conflict very asymmetric, and they seem to understand the vulnerability of Israel and particularly the United States as coming through the vulnerability of energy infrastructure and other kinds of infrastructure in other Gulf states. So what kinds of attacks have they been launching? And what is both the threat that has already now emerged to energy supplies, but certainly the implied threat that could emerge to energy supplies?
 
-**Jason Bordoff**: 嗯，能源被用作武器并非新鲜事。**洛德·居松**在第一次世界大战中曾著名地说，盟军是“漂浮在石油浪潮上取得胜利的”。在一战和二战中，切断军事石油供应的能力是关键的来源。我的意思是，人们失去理智的原因，日本袭击珍珠港就是因为他们在失去石油供应后感到绝望。这不是为了归因于切断石油供应而取得的胜利，而是为了获取石油。
+</details>
 
-**Ezra Klein**: 我们的赫洛斯可以接触到苏特的油田。
+**[Jason Bordoff]**: 关于这场冲突的不对称性质，这一点确实非常引人注目。当然，像美国甚至以色列这样非常强大的军事力量，正在向伊朗倾泻大量弹药。伊朗有自己的军队，但实力弱得多。不过话又说回来，把整个全球能源市场搅得一片混乱并不需要费太大力气，而这正是他们正在做的。
 
-**Jason Bordoff**: 是的，所以试图获取能源供应一直都是核心。这就是为什么**温斯顿·丘吉尔**著名的将英国海军从燃煤改为燃油，这是一种更高效的燃料。海军可以更快，但这也暴露出新的脆弱性，因为英国有很多煤炭，但现在你需要依赖像波斯湾这样的地方获取石油。所以能源的地缘政治最初以一种前所未有的方式出现。
+<details><summary>Original English</summary>
 
-我们写那篇文章是因为我认为，能源被武器化的观念，当然，在1970年代，特别是**阿拉伯石油禁运**之后，加油站排长队，这在美国政治中产生了长期的影响。我们认为能源已被创伤重新定义，即能源，特别是在中东，可能被武器化。但半个世纪以来，世界发生了很大变化。美国现在是世界上最大的产油国，而且遥遥领先。
+**[Jason Bordoff]**: The point about the asymmetric nature of this is really quite striking. Of course, you have very powerful militaries like the United States and even Israel dropping enormous amounts of munitions on Iran. Iran has its own military, but it's a much weaker power. But again, it doesn't take that much to throw the entire global energy market into chaos. And that's what they're doing.
 
-通常，我们经历了数十年的相对合作和同情的地缘政治、经济合作和全球化，通过**世界贸易组织**和其他方式将其他国家纳入其中。因此，我认为我们普遍对能源安全的风险有些自满，认为它们很大程度上已成为过去。美国供应空前增长，这让市场感到些许安慰，并提供了充足的供应，使价格保持低位。过去20年，美国和欧洲的需求趋于平稳。当然，现在随着数据中心和其他事物的发展，需求再次飙升。
+</details>
 
-但最显著的变化是全球秩序。我们所知的全球秩序似乎正在崩溃，我们正处于一个大国之间冲突、竞争和对抗的新世界中。在一个如此混乱的世界中，一个冲突和竞争风险增加的世界中，能源没有理由不成为关键武器和关键脆弱性来源，我们正开始看到这一点。显然，俄罗斯在入侵乌克兰后切断了对欧洲的天然气供应，甚至中国去年限制了稀土出口。这确实以一种震惊的方式震撼了外交政策界。
+所以他们不仅仅是在打击邻国，尽管邻国正在受到伤害——伊拉克以及其他一些国家。如果你每天生产的石油没有地方储存，又无法运往市场或装船卖到别处，你就必须关井停产，你只能停止生产。我们已经看到全球每天约有七八九百万桶石油直接停产，大家都在说：“我们不生产了。”这伤害了那些国家。
 
-**Jason Bordoff**: 以一种让他们很快就从**唐纳德·特朗普**与中国发起的贸易战中退缩的方式。你在那个回答中使用了大量的被动语态。你谈到了风险、技术安全、全球风险、技术安全。你谈到了全球和国际秩序的崩溃。但这是我们选择的，对吧？这不是凭空发生的。全球秩序不是凭空崩溃的。我的意思是，我们不是唯一的，俄罗斯当然也有责任。中国也有自己的违规行为，但唐纳德·特朗普一直在点燃全球国际秩序的火焰，你知道，罢免和俘虏其他国家的总统，在没有与任何人（也许除了以色列）协商的情况下对伊朗发动战争，这里的能源安全风险，再次，是我们造成的。我们选择将能源安全置于风险之中。我们认为这样做没有任何实际计划，不考虑这意味着什么。
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 但这反映了一些我认为有些奇怪的事情，那就是当你想到2000年代主导这场对话时，我们需要达到一个美国拥有能源安全的境地，我们不会被**欧佩克**挤压。实际上，我们在这方面做得很多。我们成为了一个净能源出口国，并经历了这场惊人的页岩气革命，并开始致力于**脱碳**。
+So they're not just hitting neighbors, although the neighbors are being harmed. Iraq, some other countries. If you run out of places to store the daily production of oil that you have and you can't get it into market and put it on a ship to sell it somewhere, you have to shut in production. You just have to stop producing. And we've seen about seven, eight, nine million barrels a day of oil globally just shut in, where people say, "We're going to stop producing." So that hurts those countries.
 
-然后，就在过去几年里，我的意思是，特朗普一直在削减太阳能和风能补贴，并尽可能地使其变得更加困难，试图减缓清洁能源转型，但却全力以赴地发展化石燃料。与此同时，他执行了一系列外交政策举动，这些举动在全球经济和政治秩序中造成了更多的动荡。我们选择了波动性，但却没有为此做好规划，这非常奇怪。
+</details>
 
-**Jason Bordoff**: 是的，我同意你刚才说的。但正如你所说，这种情况已经酝酿了一段时间，而且有一些参与者。你知道，你的一些听众可能会记得前国家安全顾问**杰克·沙利文**在**布鲁金斯学会**发表的演讲，他试图解释为什么这种秩序正在改变。部分原因是，中国没有遵守许多人两三年前认为他们会遵守的规则。
+但我们处于一个全球石油市场中。如果地球另一端发生中断，减少了一两百万甚至一千万桶，全球油价就会上涨。正如我们在美国看到的那样，对每一位去加油站加油的听众来说，油泵上的价格是由全球油价决定的，尽管美国现在是一个巨大的净出口国和世界上最大的生产国。因此，伊朗施加的痛苦是全球性的，因为他们能够影响全球能源市场。天然气也是如此，这尤其伤害了欧洲和亚洲，因为那些供应正是流向那里的。
 
-但显然，当你威胁对盟友发动贸易战，威胁以武力夺取其他领土，比如格陵兰岛，这确实让欧洲受到了创伤，也导致人们对依赖美国产生了担忧。我在参加一些大型国际会议，比如**慕尼黑安全会议**或**达沃斯论坛**之后写道，我最常被问到的问题之一是：我们欧洲人从依赖俄罗斯能源转变为依赖美国能源是否被误导了？作为一个可靠的供应商，你们是否会被武器化，以胁迫的方式对我们施压，以获取其他方面的让步？
+<details><summary>Original English</summary>
 
-你告诉他们什么？我认为情况可能并非如此，但我理解他们为什么会担心。我的意思是，我认为美国的能源出口可能相当可靠，但我们看到一个政府正在寻求影响力，寻求有时可以使用胁迫工具从其他国家获取让步的方式。这似乎是“解放关税”战略的一部分。但我认为这告诉我们，现在各地都存在能源风险，对吗？
+But we are in a global oil market. If there's a disruption halfway around the world, you take one, two, 10 million barrels off, the global price of oil goes up. And as we are seeing in the United States, for everyone listening who goes to fill up at the pump, the price of the pump is set by the global price of oil, even though the United States is now a huge net exporter and the largest producer in the world. So the pain Iran is inflicting is global in scope because they can affect the global energy market. And that's true for natural gas as well, which particularly hurts Europe and Asia because that's where those supplies go.
 
-如果你回到五年前，和人们谈论能源转型，他们可能会说：“好吧，这很好，但我们不想依赖中国。”如果你想要太阳能电池板、电池、关键矿物和电动汽车，你就必须依赖中国来满足我们所有的供应链。我认为这场冲突及其之前发生的一切，包括能源的武器化，不仅仅是制裁，而是物理上的军事封锁，阻止委内瑞拉出售石油，这是我们对俄罗斯所做的一部分，切断供应。欧洲人显然不会再像以前那样看待俄罗斯是一个可靠的供应商。
+</details>
 
-现在你可能不会再像以前那样看待海湾地区了。也许你会担心美国能源政策的可预测性，因为政策摇摆不定。顺便说一句，这个政府对天然气出口的新许可证施加了限制。所以有很多信号可能会让人们有点担心。所以，当你环顾世界时，你可能会说，到处都是能源风险。我该怎么办？我想把自己隔离开来。
+### 美军为何措手不及
 
-在1970年代之后，我们增加能源安全的主要方式之一实际上是加强合作和互联互通。我们创建了**国际能源署**进行外交。我们有大约30个国家同意共同持有战略储备，以防发生紧急情况并将其释放。我们创建了我们之前谈到的运作良好的市场。所以我们都是相互关联的。如果世界某个地方发生供应冲击，市场力量可以重新分配供应。
+**[Ezra Klein]**: 对于美国军方来说，思考“如果我们最终与伊朗开战会发生什么”并不是一个新问题。在我所知道的每一次关于这个问题的兵棋推演中——还有许多我不知道的——关闭霍尔木兹海峡都是一个即刻就会出现的可能性。我们似乎对此措手不及，为什么？
 
-我认为在这个全球地缘政治秩序崩溃和竞争与风险并存的世界里，各国将越来越多地说，我们需要自力更生。我们需要更多地从**自给自足**的角度思考，更加关注国内能源生产，减少进口，减少与世界其他地区的互联互通。我认为这在地缘政治和能源价格方面具有重大影响。
+<details><summary>Original English</summary>
 
-如果你想在本国生产所有的太阳能电池板，或进行所有关键矿物的开采、精炼和加工，那将是非常昂贵的。
+**[Ezra Klein]**: So it is not a new question for the United States military to think about what would happen if we ended up in a war with Iran. And in every war gaming of that question I am aware of, and there have been many more that I'm not aware of, the closing of the Strait of Hormuz is an immediate possibility. We seem to have been caught flat-footed by it. Why?
 
-### 中国的角色与长期影响
+</details>
 
-**Jason Bordoff**: 告诉我中国在这一刻的作用和地位。
+**[Jason Bordoff]**: 我显然无法谈论特朗普政府在这场冲突开始前进行了什么样的规划。你确实能感觉到，他们以为这会像最近的其他冲突一样结束得快得多。我们某天周六早上醒来，发现我们罢免了委内瑞拉的领导人，几天后事情似乎就结束了。去年中东发生了冲突，以色列和伊朗之间爆发了“12日战争”，而且真的只打了12天。因此，无论这次行动的目标是什么——政权更迭还是其他什么——他们可能过度乐观地认为伊朗的局势会很快发生改变。
 
-**Ezra Klein**: 我认为在当前时刻，显然，中国支付更高的能源价格是痛苦的。中国大约一半的石油通过**霍尔木兹海峡**，大约三分之一的液化天然气也通过这里，他们和所有人一样为此支付更多。但我确实认为他们比许多国家准备得更好来应对。他们已经建立了大约**15亿桶**的巨大石油战略储备。而美国却一直在出售我们的储备，因为双方都误认为页岩革命让我们免受所有这些事情的影响。
+<details><summary>Original English</summary>
 
-几十年来，中国一直在推行一项使其经济更加电气化的战略。这就是为什么中国销售的汽车中有一半是电动汽车，其整体经济的电气化程度远高于世界其他大部分地区。这更多是关于能源安全，而不是清洁能源转型或气候变化。然后他们希望从国内来源生产电力，包括煤炭和可再生能源，主要是核能。
+**[Jason Bordoff]**: Well, I can't speak to what kind of planning went on, obviously, in the Trump administration before this started. You do have a sense that they thought this would be over much more quickly, and other recent conflicts have been. We woke up on a Saturday morning and found out we removed the leader of Venezuela, and that seemed to be over a few days later. There was conflict in the Middle East last year, the 12-day war between Israel and Iran, and it was only 12 days. So there may have been excessive optimism that things would change in Iran quite quickly, whatever the objective of this action is, regime change or something else.
 
-所以我认为从长远来看，问题是其他国家是否会说，如果你是欧洲的进口依赖国，你说：“看，我们不能再承受这样的事情了。”我们在2022年经历了与俄罗斯的冲突。现在我们又面临能源冲击。我们真的需要自己在国内生产能源，我们需要更多的电气化。这意味着什么？这意味着你必须从中国购买大量的物资，所有的电池、电动汽车以及所有这些关键矿物和太阳能电池板。
+</details>
 
-**Jason Bordoff**: 是的。
+而且我认为，在你描述的这种情况下，你应该做的另一件事是——因为你说得对，关闭霍尔木兹海峡是全球能源市场的噩梦之母，更不用说对其他军事和国防考量的影响了——如果你要采取可能导致这种情况的行动，你应该与盟友合作，与其他国家协作。显然，其他国家并不知道这件事即将发生，以至于美国总统现在跑到社交媒体上，向对手和盟友同时喊话：“派你们的军舰到该地区来，帮助重新开放海峡，因为你们和我们一样需要那些石油。”而大多数国家都在说：“不了，谢谢，这不是我们制造的问题。”
 
-**Ezra Klein**: 我认为从长远来看，中国最终可能会成为赢家，因为他们是所有这些产品的供应商。他们长期以来一直试图将自己定位为可靠的商业伙伴，而美国则是地缘政治不稳定的源头。而这场冲突，你知道，并没有让他们的论点变得更难提出。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 我从不谈论一个国家的战略。如果你在过去几年里一直在观察，特别是**特朗普**第二次上台以来，我认为你看到的是，美国似乎正在押注成为介于石油国家和石油帝国之间的某种存在。一个石油国家，因为特朗普一直在削减风能和太阳能补贴，并使审批变得更加困难。特别是，试图阻碍清洁能源转型，但却全力以赴发展化石燃料。
+And the other thing that I think you want to do in the situation like you're describing, because you're right, closing the Strait of Hormuz is the mother of all nightmare scenarios for global energy markets, not to mention for other military and defense considerations. You want to pursue an effort that might result in that with allies and in cooperation with other countries. And obviously, other countries did not know this was coming, to the extent where the President of the United States is now taking to social media to ask both adversaries and allies alike, "Send your warships to the region and help reopen the strait because you need that oil just as much as we do." And most countries are saying, "No, thanks. This is not a problem of our making."
 
-但除此之外，他一直试图扩大美国的影响力，并在某种程度上控制其他地方的化石燃料储备。所以委内瑞拉就是最明显的例子，我们实际上接管了这个国家和政府，并完全明确地表示，我们要接管他们的石油。我认为特朗普对伊朗事件的看法是，要么他会与政权中的某个副部长级别的人达成协议，他们会友善对待美国，以免自己的头成为下一个被砍掉的，或者自己的家成为下一个被导弹击中的目标。或者会发生自下而上的伊朗革命。他们会非常感激他，以至于由此产生的政权会友善对待美国。他对此很感兴趣，但会以更好的条件与我们达成协议。
+</details>
 
-无论哪种情况，你现在都拥有美国及其巨大的能源出口潜力，**特朗普**与海湾国家（例如沙特阿拉伯）的极其密切关系。然后你再加上委内瑞拉和伊朗的石油和天然气出口。这将给我们带来巨大的权力。
+**[Ezra Klein]**: 是什么让美国难以独自重新开放海峡？
 
-而中国，正如你所说，正在以惊人的速度电气化，但却在发展对清洁能源供应链的功能性主导地位。所以中国似乎正在大力押注成为全球电气化国家的供应商。所以首先，我想看看你对这两种主要能源战略的看法有多少不同意见。然后，其次，考虑到你认为世界能源的最佳去向，你如何看待这两种战略？
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 我认为这完全正确。就像我说的，这场冲突可能会推动中国，因为在此之前，对于那些考虑更快转向电气化经济、清洁能源的国家来说，一个很大的担忧是：我是否想严重依赖中国？我的意思是，我正在思考过去几年，尽管我认为回滚**《通胀削减法案》**中的重要部分是有问题的，但对更快清洁能源转型最大的风险是，政策制定者，特别是美国和欧洲的政策制定者，如何看待供应链风险，即对中国的依赖风险。因为购买太阳能电池板是不同的。我们不是向中国购买电力，我们购买的是实现这一目标所需的产品和技术，比如电池或太阳能电池板。
+**[Ezra Klein]**: What makes it hard for the US to reopen the strait by itself?
 
-如果这被认为是一种不可接受的风险，那将是巨大的阻碍，而不是一个小问题。这将阻碍清洁能源转型的齿轮，因为它需要很长时间和大量资金才能在其他地方建立供应链。我认为人们可能会以不同的眼光看待相对风险。当你现在环顾世界时，你会说：“嗯，人们担心依赖中国在某些清洁能源供应链中的主导地位。”但风险无处不在，而美国，当然至少是**特朗普**政府的观点，正如你所说，一直是在石油国家主导地位上加倍下注。如果你是世界上最大的石油和天然气生产国，我们为什么要购买所有这些？
+</details>
 
-因此，这种廉价的清洁能源来自中国。能源安全来自**自给自足**，生产超出我们所需的石油和天然气。我认为今天的冲突提醒我们，在一个相互关联的全球市场中，这是有局限性的。那么，你现在想成为谁？我认为成为巴西的**比亚迪**经销商，是一个很好的选择，因为人们会有点担心未来可能发生的石油安全问题，这是我们以前从未见过的。
+**[Jason Bordoff]**: 再说一次，这些问题可能更适合军事专家来回答。但就像我刚才说的，制造风险感知并不需要费太大力气。你只需要每隔几天或每两周击中一艘，就能制造出穿越海峡的恐惧。而且油轮太多了，利用无人机技术以及能够快速冲向油轮的小船，这并不是那么难。
 
-事实上，就像我之前说的，1970年代的全国性创伤，我们作为一个政策问题，真正转向增加国内生产，并寻找石油替代品，减少石油使用。在1970年代，我们20%的电力来自石油，几年内，我们将其降至接近零。所以我们真的寻找机会减少使用。我认为这取决于这种情况持续多久以及经济冲击有多大，正如我们之前讨论的，它有潜力造成那种长期影响。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 我很想知道你认为这可能对长期意味着什么。所以你回到1970年代的石油冲击，你有一个重大的努力来寻找效率，因为对于运行全球经济所需的能源，没有一个直接可行的替代方案。所以你有**吉米·卡特**总统告诉全国人民调低恒温器。现在，你一直处于一个我们看到了向太阳能、风能、地热能、电池以及其他各种能源的巨大转型的时期。在过去，你知道，现在是2026年。在过去五年里，你看到了两次巨大的地缘政治冲击，冲击了全球能源流。
+**[Jason Bordoff]**: Well, again, those are probably questions for military experts even more. But like I said a moment ago, it doesn't take a lot to create a risk perception. You just have to hit one every couple of days or every week or two to create a fear about going through the strait. And there are so many tankers. And it's not that hard with drone technology, with small little boats that can race out to a tanker.
 
-所以，作为一个研究清洁能源转型的人，我们大部分讨论都是关于气候变化的。你认为从长远来看，这会加速全球清洁能源转型吗？仅仅因为它减少了对一些传统参与者的依赖？还是它只是创造了新的依赖？例如中国，或者你从哪里获得电力，以至于这并不能提供一个答案。
+</details>
 
-**Ezra Klein**: 我认为，我们还不知道这场冲突会持续多久，以及它会多么严重。但正如我们之前讨论的，我们还没有看到油价的潜力。如果这种情况持续数周，或者如果对该地区基础设施造成真正的损害需要数年才能修复，这有可能成为一种冲击，更像我们1970年代经历的那种，而不是我在25年左右的能源政策、地缘政治和国家安全问题工作中看到的任何情况。
+你也许能保护几艘军舰或几艘需要通行的船只，但如果每天涉及几十艘甚至大约100艘油轮，要保护它们所有免受任何风险就太难了。因此，很多油轮的保险已经被取消了，除非获得保险，否则它们不会通过。而且它们不愿意让这些庞大的货物面临风险。
 
-我认为这将是一个重要的加速器，坦率地说，是一个更强大的加速器。我的意思是，尽管我希望气候变化对政策制定者来说是一个更强烈的关注点，但如果某个问题是一个国家安全问题，并且是作战室议程上的首要问题，它将以气候紧急情况今天无法做到的方式推动政策制定者。
+<details><summary>Original English</summary>
 
-所以你现在有可能拥有一个更强大的动力，推动电气化经济。你会从国内来源获得大部分电力，对于像欧洲这样的地方，这将是可再生能源和核能，特别是不会让你走向低碳方向。这比这更复杂。我想说，对世界许多地方来说，煤炭是一种相当便宜、可靠的国内能源。如果你想说，我们希望减少对进口的依赖，那也可能是煤炭。如果你在印度尼西亚或东南亚部分地区，或在其他地方，你知道，你会看到很多这样的情况。
+You could probably protect a couple of warships or a couple of vessels that need to transit. But if you're talking about dozens or even 100 or so tankers a day, it's just hard to protect all of them from any risk. And so insurance has been canceled for a lot of these tankers, so they're not going to go through unless they're insured. And they're not willing to put these huge cargoes, huge cargoes at risk.
 
-所以它不总是朝一个方向发展。这里的影响不仅仅是我们想要更少的化石燃料，因此才有了关于煤炭的命令。而是我们想要更少的互联互通。我们不希望暴露在这些波动不定的全球市场中，这些市场容易受到地缘政治风险的影响。我们希望减少进口，我认为这就是世界大部分地区将从这场能源安全对话中走出来的观点。你对此的反应在不同地方会有所不同。像欧洲这样的国家，我认为它确实加速了向清洁能源和电气化经济的转变。在其他地方，它可能看起来有所不同。
+</details>
 
-**Jason Bordoff**: 那么伊朗本身现在呢？正如我们所说，在我看来，**特朗普**和**内塔尼亚胡**不太可能实现他们最初的政权更迭目标。如果你是幸存下来的伊朗政权，无论条件如何，我的意思是，如果我不在现场，没有必要的地面部队，那将不会是一个解除武装的政权。你会想到哈马斯是如何在被以色列包围的情况下，将武器偷运到加沙的。而现在对伊朗的控制程度根本无法与此相比。
+**[Ezra Klein]**: 跟我说说，随着时间的推移，这种石油和天然气的短缺是如何叠加加剧的。我看到很多能源分析人士在讨论，如果再持续一周，也许就是价格更高一点，但不是什么大事。但似乎有一种看法认为，随着这种短缺的叠加，它对全球经济的影响是非线性的——经济目前正在消耗现有的储备，但事情可能会失控，演变成一种完全不同的局面。你理解能源在经济中流动的方式，这是我不懂的。所以请跟我分析一下这种叠加效应，以及如果这种情况再持续两周、一个月、两个月，局面可能会如何变化。
 
-如果你是伊朗政权，在我看来，你学到的最好的防御，除了最终获得核武器之外，就是你有能力关闭**霍尔木兹海峡**。你希望投入大量的精力和国家战略，来研究如何通过攻击其他海湾国家的能源系统和关闭海峡，来威胁区域能源供应。因此，在某种程度上迫使伊朗进入这个位置，你可能真的迫使它进入一个位置，它将找出如何确保他们能够在未来更有效地运用能源武器，从而更好地威慑敌人。我很想知道你从能源武器的角度来看待这个问题。
+<details><summary>Original English</summary>
 
-**Ezra Klein**: 我认为这是正确的。我认为这对伊朗来说是如此，对其他国家来说也是如此。伊朗至少在30天内，通过制造全球石油市场危机，获得了比多年谈判更多的美国制裁豁免。他们如何调整？只是为了推迟，你知道，他们的核计划。我们了解到这种武器可能具有多么不对称性。它甚至不需要实际关闭，但要制造你可以关闭**霍尔木兹海峡**的风险感知，这并不需要太多。所以能源武器的不对称性非常明显。你不需要庞大的军队和战舰来使用它。你可以以一种更具针对性、成本更低的方式做到这一点。我认为这是伊朗正在学习的教训，我感觉其他国家也可能会学习。
+**[Ezra Klein]**: Tell me about how the deprivation of this oil and natural gas compounds as it goes on. I mean, something I am seeing a lot of discussion from energy analysts is like, if it's another week, well, maybe that's higher prices, but not a huge deal. But there seems to be a sense that as it compounds, that the effects on the global economy are nonlinear, that the economy is, you know, sort of working through reserves it currently has, but things can spiral into a very different kind of situation. You understand the way energy flows through the economy in a way I don't. So talk me through that compounding and how this might change, you know, if it goes on another two weeks, another month, another two months.
 
-**Jason Bordoff**: 美国应该或正在从中学到什么教训？
+</details>
 
-**Ezra Klein**: 我认为我们应该吸取教训。首先是关于**能源独立**的迷思。毫无疑问，从二十年前进口60%的石油，到成为世界上最大的石油生产国和巨大的净出口国，带来了经济和地缘政治利益。但这并不意味着我们是独立的。这并不意味着我们与世界各地发生的事情隔绝。保护我们自己的最好方法是首先减少石油使用。这样我们就不那么容易受到这些地缘政治冲击的影响，而不仅仅是生产更多石油。
+**[Jason Bordoff]**: 这是个好问题，因为我认为不仅更高价格对经济的影响是非线性的，而且冲突和供应中断对油价的影响也是非线性的。正如我刚才所说，关闭海峡是噩梦之母。如果有人说“我们要关闭一条每天运输2000万桶石油的海峡的大部分供应”，那你谈论的就会是每桶150美元、200美元。令人惊讶的是，目前的油价仅仅略高于100美元，这在历史上并不是一个高得离谱的价格。它确实高，但还没有高到疯狂的地步。
 
-我应该知道，天然气的情况是不同的。我的意思是，欧洲和亚洲的天然气价格约为每百万英热单位15到20美元，而美国是3美元。所以这里的天然气价格是脱节的。我们现在没有像亚洲和欧洲在2022年那样严重的天然气危机。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 这会让我们所有的盟友都对我们感到不满。
+**[Jason Bordoff]**: Yeah, it's a good question because I think both the impact of higher prices on the economy are nonlinear, but the impact of conflict and supply disruption on oil prices are nonlinear. And if, as I said a moment ago, this is the mother of all nightmare scenarios, closing the strait. If someone had said, "We're going to close a strait with 20 million barrels a day to most of its supply," you'd be talking about $150, $200 a barrel. It's striking that oil prices are just a bit over 100, which historically is not an excessively high price. It's high, but it's not crazy high.
 
-**Ezra Klein**: 他们现在正在转向我们寻求能源。我的意思是，这就是欧洲在2020年后所做的，他们增加了可再生能源，提高了效率，但他们在能源基础设施建设面临所有困难的情况下，以惊人的速度行动。你曾撰写过关于永久改革的讨论，非常雄辩，德国能够建造四个进口码头，从美国获得更多的天然气。因为当你真正面临能源安全危机时，政策制定者会竭尽全力找出解决办法，将其作为一项政策选择来实施。
+</details>
 
-**Jason Bordoff**: 所以在我看来，**唐纳德·特朗普**在这场战争中有两条前进的道路。一条是在近期，你知道，在接下来的几天或一两周内，简单地说，我的目标是摧毁伊朗政权的大部分进攻能力，摧毁他们的海军。我们已经做到了，或者即将做到。但这将使伊朗政权继续存在。他们也将宣布胜利。他们将重建他们的军队和能力。现在，他们知道美国及其盟友的弱点是什么。
+我觉得这有几个原因。一个是市场普遍认为，这件事最终会以特朗普退缩、宣布任务完成而告终，就像我们在格陵兰岛或“解放日”关税问题上看到的那样。我们没有持久战的耐力，所以很快就会想办法脱身。
 
-因此，这将是一种胜利的宣言，我认为市场会非常满意，美国人民也会因此松一口气，但这也会被视为一种失败。请记住，我们曾对他们进行过轰炸，并不是说核能力被抹去了。一年后，我们发起了这场战役，因为现在我们说他们离核武器只有几周或几天。所以显然，我们通过轰炸让他们长期丧失能力的能力，并非人们所希望的那样。
+<details><summary>Original English</summary>
 
-另一条前进的道路是，这场战争持续相当长的时间，可能包括派遣地面部队，以实际控制海峡，并对伊朗境内发生的事情拥有更多控制权。如果发生这种情况，那么我们将在能源供应方面面临长期危机。如果我们最终陷入那种境地，**特朗普**有哪些选择可以尝试维持美国能源价格的某种稳定性，从而避免他自己和他的政党在中期选举中惨败？在战争还剩一个月、两个月、三个月甚至更长时间的情况下，他可能会尝试什么？
+And so I think there are a couple of reasons for that. One is a general market perception that this was going to result in Trump pulling back, declaring mission accomplished, as we saw with Greenland or with Liberation Day tariffs. We did not have the staying power, so we'd figure out how to get out of this pretty soon.
 
-**Ezra Klein**: 政策工具箱中几乎没有工具可以应对全球石油供应每天减少1000万到1500万桶的情况。因此，如果**霍尔木兹海峡**仍然关闭，油价就没有办法不飞涨。我们已经看到政策制定者采取了一些最强硬的措施，他们通过**国际能源署**释放了有史以来最大规模的战略储备，达**4亿桶**。
+</details>
 
-在宣布当天，油价上涨而不是下跌，因为人们认为其中有很多细节。但这还远远不够，重要的是每天能向市场投放多少，而不是总量。在每天1000万到1500万桶的供应中断中，每天可能只有200万到300万桶。然后你会看到一些其他想法出现，比如豁免这项使得燃料难以在美国两个港口之间运输的法律，或者豁免一些环境标准，所有这些最多也只能在油价上节省几美分。
+我认为如果这种情况继续下去，就能源价格会上涨到多高而言，我们还什么都没看到呢。目前，你在报纸上读到的油价，是由交易员每天根据市场预期定出来的。到了某个时候，物理现实必然会追上来，价格需要涨到足够高的水平，以摧毁每天1000万桶的全球需求。我们不知道确切的价格是多少，但它会非常高，比今天的价格高得多。而且你已经开始看到一些小迹象了，航空燃油和取暖油的价格已经比每桶100美元的基准价格所暗示的水平高得多。
 
-实际上，能做的事情真的不多。所以我认为我们将面临一场真正的能源危机。我们必须这样做。我认为这将是政府面临的一个主要制约，可能会促使人们更快地撤退。这就是市场在最初依赖的，油价并没有比今天高多少。我们应该记住，该地区大部分能源基础设施尚未受损，所以它可以相对较快地重新运作。如果你真的开始看到针锋相对的升级，你攻击伊朗，他们发出信号说他们可以反击我们和其他海湾国家，那么你谈论的将是数月或数年，而不是数周或数月，才能使事情恢复正常。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 请给我讲讲，我不想说是噩梦般的情景，但其中一个更令人担忧的情景。所以让我们想象一下，特朗普决定袭击伊朗的发电厂，然后伊朗政权通过向区域能源基础设施发射无人机和导弹进行回应。我的意思是，你提到海峡，发生的情况是，你关闭了一条水道。所以如果你重新开放它，你以为只要再次移动就行了。但是如果你损坏了数十亿美元的能源设施，你无法在一早上或一周内重建它们。那么这会带来怎样的长期影响呢？我认为人们认为能源价格中断会在战争大致结束时结束。那么，如果战争不结束，那会是怎样的情景呢？
+I think if this goes on, we haven't seen anything yet in terms of how high energy prices are going to go. Right now, the price of oil that you're reading about in the newspaper is sort of one that's set by traders every day based on market expectations. At a certain point, physical reality has to catch up, and prices need to rise high enough to destroy 10 million barrels a day of global demand. We don't know exactly what that price is, but it's really high, a lot higher than the price is today. And you're starting to see little signs of that, where the price of jet fuel, the price of heating oil are much higher than would be suggested by, you know, a benchmark price of $100 a barrel.
 
-**Ezra Klein**: 我认为主要的问题是，要么风险感知仍然存在，这使得人们难以通过。美国明天可以说，我们已经完成了我们该做的事情，现在我们要离开了。非常感谢。除非伊朗说，所以以色列也有投票权，而不仅仅是美国，否则你不会看到油轮交通开始恢复，除非内塔尼亚胡说我们还没完，或者伊朗说，嗯，我们不这么认为。那么你就不会看到油轮交通开始恢复。
+</details>
 
-所以我们无法达到人们有信心安全通过海峡的境地。然后你就会有大的问题。几天前，**特朗普**总统威胁要袭击卡吉岛，这是伊朗大部分石油出口所依赖的主要能源基础设施。如果美国袭击，我们知道伊朗会如何回应：他们会攻击其他地方的重要能源基础设施。在2019年，也门胡塞武装袭击了沙特阿拉伯的关键石油设施阿布盖克。令人惊奇的是，沙特人能够如此迅速地恢复运作。但损害可能要严重得多。所以如果你做那样的事情，你可能会看到每天数百万桶的供应中断，这是我们尚未看到的。
+### 高油价对美国有利吗
 
-顺便说一下，沙特之前每天出口大约700万桶，现在通过一条绕过**霍尔木兹海峡**，通往红海的管道，出口量达到了400万到500万桶。红海有一个名为汉堡港的港口很容易受到攻击，我们看到胡塞武装不久前对红海的油轮做了什么。我们还没有看到那里的袭击。所以这就是能源基础设施受损的情况。
+**[Ezra Klein]**: 大家可能听过特朗普总统说，油价上涨时美国是赢家，因为我们现在是世界上最大的石油生产国。这是真的吗？这对我们有好处吗？
 
-再次回到上周对卡塔尔的袭击。卡塔尔人说，他们约20%受损的项目需要三到五年才能修复，也许他们可以在两到三年内完成。但这绝不是几周或一个月的时间。
+<details><summary>Original English</summary>
 
-**Jason Bordoff**: 那么，我们最后一个问题是，您会向听众推荐哪些书籍？
+**[Ezra Klein]**: So people might have heard President Trump say the US is a winner when oil prices go higher because we're the world's biggest oil producer now. Is that true? Is this good for us?
 
-**Ezra Klein**: 鉴于这些对话中有很多是关于物理限制和咽喉要道，比如**霍尔木兹海峡**，我建议大家阅读**埃德·康威**的《物质世界》一书，它很好地提醒我们，那些我们从不考虑的东西，比如铜和沙子，对全球经济有多么重要。我们直到出了问题才想到它们。这本书以及当下正在发生的一切，我认为实时地说明了我们对所有那些我们习以为常的物质有多么依赖。
+</details>
 
-我还会推荐**让-巴蒂斯特·弗雷索兹**的《更多，更多，更多》一书。我认为我发音他的姓氏是正确的，他是一位法国的学者，这本书解释了为什么能源转型如此困难。如果你回顾历史，我们以前所未有的速度增加了清洁能源，它满足了全球能源需求的大部分增长。但同时，天然气使用、石油使用也都仍在增长。他很好地回顾了历史，展示了一些事情，比如我们有这样的叙述，我们认为工业革命意味着煤炭完全取代了木材的使用，因为我们不再使用木材作为燃料。
+**[Jason Bordoff]**: 亦真亦假。美国确实是世界上最大的石油生产国，而且值得注意的是，当油价飙升时，普京会庆祝，但美国不会，尽管我们的石油产量比俄罗斯还高。原因当然是因为我们同时也是一个超级庞大的消费国。所以我经常听到现任政府的能源部长说：“高油价可能对石油生产商有好处，但对消费者没有好处，本届政府关心的是消费油气的99%的人，而不是生产油气的1%的人。”
 
-但随后我们需要所有的木材来加固和建造煤矿，我们还需要木材用于铁轨上的小枕木，因为铁路是运输煤炭的。所以木材需求量上升了，因为我们最终把它用于其他用途。这确实提醒了我们，为什么很难找到方法来降低石油需求。
+<details><summary>Original English</summary>
 
-然后我将以一件与能源无关的事情作为结尾。但鉴于能源和伊朗的这种前景是如此黯淡，我认为值得在我们的世界中为一点点快乐留出空间。任何阅读我的每周邮件的人都知道，我总能找到一种方法将**布鲁斯·斯普林斯汀**的引用融入其中。因为如果你喜欢快乐，你应该去现场看布鲁斯·斯普林斯汀，从下周他开始新巡演时，你又可以这样做了。所以我推荐阅读《拯救我于虚无》（Deliver Me From Nowhere），电影虽然好，但书更好，它更深入地探讨了我们想成为什么样的人与社会期望我们成为什么样的人之间的那种张力。
+**[Jason Bordoff]**: It's true and it's not. I mean, it is the case that the US is the largest oil producer in the world, and it is noticeable that when oil prices spike, Putin celebrates, but the United States does not, even though we produce more oil than Russia does. And the reason, of course, is because we're a super large consumer as well. So I've often heard the Secretary of Energy say that this administration, "High oil prices might be good for oil producers, but they're not good for consumers, and this administration cares about the 99% who consume oil and gas, not the 1% who produce it."
 
-**Jason Bordoff**: 贾森·博尔多夫，非常感谢。
+</details>
 
-**Ezra Klein**: 谢谢。谢谢。
+这种幅度的油价飙升意味着生产商能赚更多钱，但消费者在加油站要付更多钱。今天对美国的影响与以往不同之处在于，油价冲击更多是一个分配问题，也就是说它影响的是消费者。它对宏观经济、对GDP的影响可能比以前小，因为消费者增加的支出流向了国内生产商及其股东，而他们也会把其中一部分钱花在我们的经济中，不像过去那样流向海外。
 
-**主持人助理**: 拉拉。
+<details><summary>Original English</summary>
+
+An oil price spike of this magnitude means a lot more money for producers, but, you know, consumers pay more at the pump. And what's different about the impact on the US today is that an oil price shock is more of a distributional issue, meaning it's affecting people who consume. It probably has a smaller impact on the macroeconomy, on GDP, than it did before because that increased consumer spending is flowing to domestic producers and their shareholders, and they're spending some of that money in our economy, too. It's not flowing overseas the way that it used to.
+
+</details>
+
+**[Ezra Klein]**: 这意味着问题在于，如果你是美国的工薪阶层，开车去加油站加油，你要花很多钱；与此同时，那些拥有或投资了美国能源公司的人正在赚大钱。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Which means that the issue is that if you're a working class in the US and you're filling up your car at the gas station, you're paying a lot of money, whereas there are people who either own or are invested in US energy companies who are making a lot of money.
+
+</details>
+
+**[Jason Bordoff]**: 美国生产商确实正在赚大钱，而且我们应该记住，其中一些也是跨国公司，他们在海外也拥有资产。但没错，美国公司、它们的股东、它们的员工、产油州，当然都会从高油价中受益。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, US producers are making a lot of money, and we should remember, some of those are global, too, and they own assets. But yes, US companies, their shareholders, their workers, oil-producing states, of course, they all benefit from high prices.
+
+</details>
+
+**[Ezra Klein]**: 但我想在价格问题上停下来多谈一分钟，因为价格和我看到的能源及军事分析人士之间的讨论存在一种脱节，我并不完全理解。正如你提到的，在我们说话的此时此刻，一桶石油的价格，或者至少是我们通常使用的那个指标，仅仅略高于100美元。这确实偏高，但如果你只看图表而没有任何背景叙事，你不会预料到我们正在进行的这场讨论——这是一场一代人一次的地缘政治危机，制造了全球能源供应的噩梦场景，关闭了全球能源供应最重要的咽喉要道。像你这样的人都在说，当前冲击的规模是非同寻常的。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: But I want to hold for a minute on the price here because there is a disconnect between the price and the conversation I'm seeing among energy and military analysts that I don't entirely understand. As you mentioned, the price of a barrel of oil, or at least in the measure we tend to use, is a bit over 100 at the moment we're speaking. That is on the high side, but not, if you didn't, if you just looked at the chart and you had no narrative, you would not predict the conversation we are currently having, which is a once-in-a-generation geopolitical crisis that has created the nightmare scenario for global energy supply, which is the closing of the most important choke point for global energy supply. I have people like you saying the scale of the current shock is extraordinary.
+
+</details>
+
+这里似乎有些不对劲。要么是市场没有正确地为许多市场人士所描述的风险定价——当我听能源公司的领导者和这个领域的交易员讲话时，他们都急得火烧眉毛了，但从油价上看，这似乎并不比2022年糟糕多少。那么是有人判断错了？还是我误解了市场在定价和风险方面应该发挥的作用？你如何解释这种现象？
+
+<details><summary>Original English</summary>
+
+Something seems off here. Either it seems the market is not correctly pricing in the risk that is being described by plenty of people in the market. When I listen to people who lead energy companies and are traders in this area, their hair is on fire, but this looks not much worse in 2022 in the oil pricing. So is someone wrong? Am I misunderstanding what markets are supposed to do in terms of pricing and risk? How do you explain this?
+
+</details>
+
+**[Jason Bordoff]**: 有所谓的现货市场和纸面市场，也就是说我们看到的价格是交易活动的结果，这很大程度上基于预期，而不仅仅是任何特定时刻的物理现实。因此，你看到的价格既包含了正在发生的事情，也包含了对未来将会发生什么的预期。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, there are the, you know, so-called physical markets and then paper markets, meaning like there's the price we see as a result of trading activity. And that is based a lot on expectations, not just the physical reality at any given moment. And so the price you're seeing includes what's happening, but also expectations about what is going to happen.
+
+</details>
+
+就像我刚才说的，如果特朗普明天宣布任务完成，“我们已经做了需要做的事，是时候撤退、重新开放海峡了”，那虽然需要几周时间，但最终供应会相当快地恢复。你也看到了，昨晚在来上你的节目之前，我记了点关于油价有多高的笔记，结果今天醒来发现油价大幅下跌，因为特朗普总统发表了一些评论，说他与伊朗人进行了非常富有成效的讨论，我们接近达成解决方案。所以，基本面现实在过去24小时内并没有改变，但市场价格却大幅下跌，因为人们预期事情会相当快地结束。我觉得这有助于解释那种脱节。
+
+<details><summary>Original English</summary>
+
+And as I said a moment ago, if Trump tomorrow declares mission accomplished, "We've done what we need to do, it's time to pull back, reopen the strait," it would take a couple of weeks, but eventually, you know, supplies come back reasonably quickly. And you saw, I went to bed, made a few notes last night before coming on your show about how high the oil price was, and woke up to find oil prices had fallen dramatically because President Trump made some comments about how he had had very productive discussions with the Iranians and we were close to a resolution. And so market, the fundamental reality hasn't changed in the last 24 hours, but market prices fell enormously because people had an expectation that things would come to an end reasonably quickly. So I think that helps to explain the disconnect.
+
+</details>
+
+此外，物理中断也需要时间才能在市场上显现出来。你把一船原油从伊拉克或沙特阿拉伯装上油轮，运到目的地可能需要两周时间。所以现在仍有一些在这一切发生之前装船的货物甚至还没有到达目的地。你要先消耗掉一些库存，消耗掉一些在途石油，危机进入几周后，你才会开始更强烈地感受到物理现实的刺痛。
+
+<details><summary>Original English</summary>
+
+It also takes time for the physical disruption to show up in the market. You know, you load a tanker with a bunch of crude from Iraq or Saudi Arabia, and it can take two weeks to get to its destination. So we still have some cargoes that were loaded before this all happened that haven't even reached their destination yet. You kind of work through some inventories, work through some oil that is in transit, and a couple of weeks into this crisis, then you start to see the physical reality bite a lot harder.
+
+</details>
+
+### 需求毁灭与经济连锁反应
+
+**[Ezra Klein]**: 很多人在日常生活中真正看到的指标，是去加油站时看到的数字。但我从能源分析人士那里经常听到的一个词是中间馏分油产品，也就是那些燃料以及用于其他用途的中间产品。它们的成本上涨似乎比你在加油站支付的价格更高、更快。你能跟我解释一下它们是什么，以及为什么会这样吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The measure a lot of people actually see in their daily lives is the numbers when they go to the gas station. But something I'm hearing a lot about from energy analysts is the middle distillate products, the sort of fuels and the intermediate products that go into other things. And those actually seem to be going up in cost higher and faster than the price you pay at the pump. Can you talk me through both what those are and why that is?
+
+</details>
+
+**[Jason Bordoff]**: 是的，当你提炼一桶石油时，你会从中得到许多不同的产品。汽油是大多数人最先想到的，但还有柴油，它是工业经济的苦力和生命线，因为我们在商店里买的所有东西都是靠卡车运去的，而那些卡车都烧柴油。所以你会开始看到它体现在其他地方的价格上。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Yeah, when you refine a barrel of oil, you get a bunch of different products from it. Gasoline is the one most people think of, but there's diesel, which is sort of the workhorse, the lifeblood of the industrial economy, because everything we buy in the store gets there by truck, and those all run on diesel. So you start to see it show up in prices elsewhere.
+
+</details>
+
+还有取暖油、航空燃油，以及很多用于沥青和其他我们平时不太会想到的东西。在那些市场中，我们看到价格上涨得快得多得多，因为我认为那些市场流动性较差，交易不那么活跃，所以物理供应紧张会更快地冲击到炼油厂。因此，需要从炼油厂购买这些产品的人，已经看到报价大幅上涨了。
+
+<details><summary>Original English</summary>
+
+Heating oil, jet fuel, and lots of other kind of things you use in asphalt and things that we don't think about normally. And the market for those, we've seen prices go up much, much faster because I think those are less liquid, less traded, and so the physical tightness in those markets starts to hit refiners much more quickly. So people who need to buy those products from refiners, they're seeing people charge a lot more for it already.
+
+</details>
+
+**[Ezra Klein]**: 这就引出了一个问题：如果这种情况再持续两周、三周、四周、五周，你认为美国经济会发生什么？全球经济会发生什么？如果这开始引发连锁反应，会发生什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And so that then opens up this question, which is, if this keeps going for two weeks, three weeks, four weeks, five weeks, what do you think happens to the US economy? What do you think happens to the global economy? What happens if this begins to cascade?
+
+</details>
+
+**[Jason Bordoff]**: 我认为如果这种情况再持续几周，就我预计的油价走势而言，我们还什么都没看到呢。因为正如我所说，当物理现实追上来时，你真的需要价格涨到足够高的水平，才能真正地“毁灭需求”，而这很难做到。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think we haven't seen anything yet in terms of where I expect oil prices would go if this goes on for weeks longer. Because as I said, you really do need prices eventually to, the physical reality catches up. You need prices to rise high enough to actually destroy demand, and that's hard to do.
+
+</details>
+
+**[Ezra Klein]**: “毁灭需求”是什么意思？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What does destroy demand mean?
+
+</details>
+
+**[Jason Bordoff]**: 它的意思是每个人都要想办法用其他方式来代替买汽油，所以你会少开车。我们前几天看到美联航的首席执行官说，他们将开始停飞一些航班——那些收入可能稍低的航班，比如周二、周三、周四的航班，而不是周末那些利润更高的航班。他们会减少起飞的飞机数量，一些工业工厂也会停工。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: It means everyone figures out how to do something other than buy gasoline. So you're going to drive your car less. We saw the CEO of United Airlines the other day say they were going to start to idle some of their flights, the flights that maybe get a little less revenue, like Tuesday, Wednesday, Thursday, rather than on the weekend, the flights that aren't as profitable. They're going to stop flying as many airplanes, and some industrial factory is going to shut down.
+
+</details>
+
+我们已经看到东南亚一些难以承受高油价的国家——泰国、印度尼西亚、马来西亚这类国家——已经宣布每周居家办公一天。他们正在关闭学校，正在采取紧急措施来削减燃料消耗。
+
+<details><summary>Original English</summary>
+
+We're already seeing countries that struggle to afford high prices in Southeast Asia, Thailand, Indonesia, Malaysia, countries like that have announced work from home one day a week. They are having school closures. They're putting in place emergency measures to cut fuel.
+
+</details>
+
+所以问题是，你需要多高的价格，才能让全球经济每天少用大约1000万桶石油？那将是一个相当高的价格。在20世纪70年代，其实还有一些“低垂的果实”，有一些相对容易减少石油使用的机会。而我们已经把系统中那些低垂的果实摘得差不多了。
+
+<details><summary>Original English</summary>
+
+So the question is, how high a price do you need for the global economy to use something like 10 million barrels a day less of oil? And that's a pretty high price. And there's, you know, in the 1970s, there was a little, actually, lower hanging fruit. There were some opportunities to reduce oil use that were a bit easier. We've kind of gotten the low hanging fruit out of the system.
+
+</details>
+
+所以今天，在我们用油的那些领域，短期内并没有太多的替代品。长期来看，你当然可以买一辆电动车来代替内燃机汽车之类的。但在短期内，你无能为力，除了停止经济活动，也许改乘地铁或公交车而不是开车，而企业也会做出不同的选择。
+
+<details><summary>Original English</summary>
+
+And so today, you know, the things we use oil for, there's not a huge number of substitutes in the near term. In the long term, obviously, you can buy an electric car instead of an internal combustion engine, that sort of thing. But in the near term, there's not that much you can do, except shut down economic activity and maybe take the subway or a bus instead of driving, and, you know, businesses will make different choices.
+
+</details>
+
+### 经济衰退与穷国代价
+
+**[Ezra Klein]**: 经济学家James Hamilton曾著名地记录过，20世纪基本上每一次重大的石油冲击都先于经济衰退发生。你认为这种情况在当下很可能会重演吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The economist James Hamilton famously documented that basically every major oil shock of the 20th century preceded a recession. Do you think that's likely to happen in this situation?
+
+</details>
+
+**[Jason Bordoff]**: 这当然取决于油价涨到多高。但如果油价达到能让每天1000万桶石油需求消失的那种水平，那么是的，那种价格水平确实可能将经济推入衰退。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, it depends how high oil prices go, of course. But if you're talking about the kind of levels that would be needed to make 10 million barrels a day of oil demand go down, then yeah, that is the sort of price level that could push the economy into recession.
+
+</details>
+
+**[Ezra Klein]**: 因为我觉得我们是从美国的角度来看待这件事的，它在美国会造成经济困难和痛苦。加油多花钱很难受，买机票多花钱也很难受。但很快就会发生的情况是，富裕国家会开始竞购更加稀缺的能源供应，而这些供应将无法流向无力支付成本的较贫穷国家。所以如果这种情况持续下去，我觉得大家已经谈论了很多美国的衰退风险，但这场战争是我们和以色列发动的。如果它持续下去，马来西亚人或者肯尼亚人会怎么样？我们冒着风险强加给他们的代价到底是什么？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Because I think we think about this from the American perspective, where it would cause economic hardship and pain. It is hard to pay more at the pump. It is hard to pay more for a flight. But what will happen very quickly is that rich countries will begin bidding for scarcer energy supplies, and those supplies won't make it to poorer countries who cannot pay the cost. So if this continues, I think there's been a lot of talk about, say, recessionary risk in America, but we and Israel started this war. But if it continues, what happens to people in Malaysia or, you know, people in Kenya? Like what, what, what is the cost that we are risking imposing?
+
+</details>
+
+**[Jason Bordoff]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Yeah.
+
+</details>
+
+**[Ezra Klein]**: 强加给世界上那20亿最贫困的人，而他们对此根本没有任何发言权。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: On, you know, on the 2 billion poorest people in the world who had no say in this.
+
+</details>
+
+**[Jason Bordoff]**: 我认为这有可能带来相当毁灭性的后果。我们在2022年的能源危机中就见过这种情况，那次危机主要局限于天然气领域，对石油市场的影响没那么大。那么当欧洲失去来自俄罗斯的天然气时，欧洲做了什么？它进入了全球液化天然气市场——那是更容易进行贸易的天然气。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I mean, I think it has the potential to be really quite devastating. We saw that in the 2022 energy crisis, which was largely limited to natural gas. It didn't affect oil markets as much. So when Europe lost access to natural gas from Russia, what did Europe do? It went into the global market for liquefied natural gas. That's gas that can be traded more easily.
+
+</details>
+
+于是价格飙升，而且正如市场应该做的那样，市场把供应分配给了出得起钱的人。所以这些天然气流向了欧洲，欧洲为此支付了溢价。这就意味着煤炭价格上涨了，因为煤炭是原本可能流向亚洲的天然气的替代品。于是像中国这样的国家就转而使用了更多的煤炭。
+
+<details><summary>Original English</summary>
+
+And prices went through the roof and like markets are supposed to do, the market allocated the supply to the people who could pay for it. So those flowed, those, those flows went to Europe and Europe paid a premium for it. And that meant that coal prices went up because coal was the substitute for the gas that would have otherwise gone to Asia. And so a country like China used more coal instead.
+
+</details>
+
+但如果你是一个低收入国家，或者像巴基斯坦、孟加拉国这样的中低收入国家，你连任何能源都难以负担。它们确实开始遭受重大的经济影响，不得不关停经济活动，甚至无法正常出行。我们现在看到，在巴基斯坦正在举办一场大型板球锦标赛，他们正呼吁人们在电视上看比赛，而不是亲自去现场。
+
+<details><summary>Original English</summary>
+
+But if you were a lower income country, like a middle, a lower to middle income country like Pakistan, Bangladesh, you struggle to afford any energy at all. And they really did start to see significant economic impacts to shut down, um, economic activity, to, to not be able to get around. We're seeing in Pakistan now, a huge cricket tournament and they're telling people to watch on television rather than go in person.
+
+</details>
+
+印度在石油上的支出大约占GDP的3%，泰国大约占5%，而泰国在化石燃料上的总支出占7%。这些都是经济中用于化石燃料的非常大的份额，而且几乎全部依赖进口。这些国家并没有足够的财政空间去支付更高的费用。
+
+<details><summary>Original English</summary>
+
+India, about 3% of, uh, oil spending is about 3% of GDP. Thailand, it's about 5%. Fossil fuels overall in Thailand are 7%. These are very large shares of the economy that are spent on fossil fuels. And, uh, nearly all of which is imported. Uh, and these are countries that don't have the fiscal space to pay more.
+
+</details>
+
+而且我们甚至还没有再次谈到，霍尔木兹海峡也是化肥的关键咽喉要道。如果化肥难以进入市场，你就会看到粮食和粮价受到潜在影响。这将给那些原本就难以负担这些基本生活必需品的国家带来巨大的经济压力。
+
+<details><summary>Original English</summary>
+
+And we haven't, again, even talked about the fact that, uh, the Strait of Hormuz is a critical choke point for fertilizer. And if fertilizer has trouble getting to the, to the market, you're going to see potential impacts on food and food prices. And that, uh, puts enormous economic strain on countries that are already struggling to afford these, these essential products in the first place.
+
+</details>
+
+### 替代供应与页岩革命
+
+**[Ezra Klein]**: 你提到世界上很大一部分石油——显然不仅是、甚至主要不是来自伊朗的石油——都要经过霍尔木兹海峡，但也有很多石油不经过那里。如果世界开始转向其他地缘政治行为体寻求供应，谁有能力增加供应？而且如果这场战争持续下去，适应的压力大得多，这些适应措施会是什么样子？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: So you've mentioned that a lot of the world's oil, and obviously it's not just, uh, oil or even primarily oil coming from Iran goes through the Strait of Hormuz. Much of it doesn't. Who, if the world began turning to other geopolitical actors for supply, who has the capacity to increase supply? And in a situation where this war kept going and there was much more pressure to adapt, what might those adaptations look like?
+
+</details>
+
+**[Jason Bordoff]**: 那需要时间。拥有所谓“备用产能”的国家并不多，沙特阿拉伯实际上是唯一的一个，也许还有其他几个。它们进行了投资并花了额外的钱，以便在紧急情况下，能够迅速向市场投放它们平时本可以生产但暂时保留着的石油，以备市场不时之需。它们把自己视为全球石油市场的某种央行或美联储。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, it would take time. So, you know, the, there's not many countries, Saudi Arabia is really the only one, maybe a few others, that hold so-called spare capacity. They have invested and spent extra money so that in an emergency, they can quickly bring oil to the market that they otherwise could produce. But they hold it back, uh, in case the market needs it. They consider themselves the sort of central bank or federal reserve of the global, uh, oil market.
+
+</details>
+
+但顺便说一句，沙特阿拉伯的备用产能只有装上油轮并通过霍尔木兹海峡运出去，才能进入市场。所以它现在帮不上什么大忙。
+
+<details><summary>Original English</summary>
+
+But by the way, that Saudi Arabian spare capacity can only get to market if you can put it on a tanker and send it through the Strait of Hormuz. So it's not so helpful right now.
+
+</details>
+
+其他有潜力增产的国家里，随着页岩革命，美国现在是其中之一。页岩油供应的投产速度比传统石油稍微快一点。但这说的是6个月、12个月，而不是危机中能立刻发生的事。
+
+<details><summary>Original English</summary>
+
+Other people who have the potential to increase production, and the United States is one of those now with the shale revolution. Shale supply comes, is able to be produced a bit more quickly than more conventional oil. But you're talking about six months, 12 months. It's not something that happens in a crisis.
+
+</details>
+
+**[Ezra Klein]**: 你提到过几次页岩革命，我觉得很多人可能不知道那是什么。你能给我做个简要介绍吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: You mentioned the, the shale revolution a few times, which I think many people probably don't know what that is. Can you just give me the, the brief overview?
+
+</details>
+
+**[Jason Bordoff]**: 我们仍然是相互关联的市场的一部分，所以我们依然能感受到油价上涨。但过去短短10到15年间，美国能源地位的转变之剧烈，怎么强调都不为过。20年前，美国每天大约生产500万桶石油，60%的石油依赖进口。自阿拉伯石油禁运以来，年复一年，历任总统——比如George Bush在他的国情咨文中——都在警告美国对石油上瘾，高油价对美国不利，我们需要摆脱对中东石油的依赖。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: We're still part of an interconnected market, so we still feel higher oil prices. But it is hard to overstate how dramatic the transformation in the US energy position has been in just the last 10 to 15, uh, years. 20 years ago, the US was producing about 5 million barrels a day and importing 60% of its oil. We'd been since the Arab oil embargo, year after year, we had presidents, George Bush and his State of the Union warned that America was addicted to oil. And high oil prices were bad for the United States and we needed to get off of Middle Eastern oil.
+
+</details>
+
+然而在短短几年内，石油生产商就掌握了一项名为“水力压裂”的新技术。你可以压裂岩石，以我们以前不太认为可行或经济的方式从地质层中开采出石油和天然气。这最初是从天然气开始的，后来扩展到石油，美国产量的这种非凡增长就这样真正起飞了。
+
+<details><summary>Original English</summary>
+
+And within just a couple of years, oil producers figured out new technology to do what's known as hydraulic fracturing. You could fracture rock and you could extract oil and gas in, in, from the geology in ways we didn't quite know was possible or economic before. And it started with natural gas and then it extended to oil and it just really has taken off this extraordinary increase in US production.
+
+</details>
+
+但这种增长现在开始逐渐放缓了，不再像过去那样增长。所以这些大型石油公司早就开始说，下一个产量增长点会来自哪里？它们当时正着眼于伊拉克和利比亚之类的地方，准备重返其中一些地缘政治风险较高的地区。我怀疑大家现在可能会稍微重新考虑这些计划，或者至少会为这些投资加上更高的地缘政治风险溢价。
+
+<details><summary>Original English</summary>
+
+But that's starting to peter out now. The growth is not happening in the same way it used to. And so these big oil companies were already saying, where's the next increase in production going to come from? And they were looking at places like Iraq and Libya and going back to some of these geopolitically risky places. And I suspect people might be rethinking a little bit of those plans now, or at least assigning a bigger kind of geopolitical risk premium to those investments.
+
+</details>
+
+### 解除俄伊制裁的悖论
+
+**[Ezra Klein]**: 那俄罗斯呢？你之前提到的一件事，我觉得作为一句话听起来会很奇怪，那就是特朗普政府采取的举措之一是解除对俄罗斯和伊朗的制裁。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What about Russia? One of the things you mentioned early on in this that I think will sound strange as a sentence is that one of the moves the Trump administration has made is to de-sanction Russian and Iranian.
+
+</details>
+
+**[Jason Bordoff]**: 是的。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Yes.
+
+</details>
+
+**[Ezra Klein]**: 对它们的石油和天然气解除制裁。就我对我们当前外交政策的了解而言，我们一直在非常努力地制裁俄罗斯和伊朗的能源出口。那这到底是怎么回事？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Oil and gas. Now, to the extent I know anything about our current foreign policy, it's that we have been trying very hard to sanction Russian and Iranian, uh, energy exports. So what is going on there?
+
+</details>
+
+**[Jason Bordoff]**: 我觉得我们在这场冲突中展示出了美国人民和美国政府为了追求外交政策目标，而愿意在能源市场、在加油站承受痛苦的极限。一直以来都是如此。2022年俄罗斯入侵乌克兰后，我们并没有动用工具箱里的所有工具去向普京施压。我们采取了一些措施来剥夺它部分石油收入，但我们没有实施全面制裁去阻止俄罗斯向全球市场出售所有石油，因为俄罗斯出口的石油实在太多了。如果我们试图那样做，就会把我们所有人的油价都推上天。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: You know, I think we are showing in this conflict, the limits of the willingness of the American people, the American government, um, to bear pain, uh, in, in energy markets, pain at the pump to pursue foreign policy objectives. That has always been the case. In 2022, after Russia invaded Ukraine, we did not use every tool we had in our toolkit to put pressure on Putin. We had some efforts to get it to, to, to deprive it of some oil revenue, but we did not impose full sanctions to try to prevent Russia from selling all of its oil to the global market because Russia just exports too much. And you would have sent oil prices through the roof for all of us if we had tried to do that.
+
+</details>
+
+当年最初对伊朗实施制裁时，我在奥巴马白宫工作。当时的大问题是，如何把伊朗每天150万到200万桶的石油移出市场，同时又不至于在这个过程中让油价飙升？如何把痛苦强加给他们，而不是强加给我们自己？
+
+<details><summary>Original English</summary>
+
+I worked in the Obama White House when the original sanctions were put on Iran. And the big question was, how do you take Iran's oil off the market that was on one and a half, 2 million barrels a day? And not send oil prices skyrocketing in the process? How do you impose the pain on them, but not impose it on us?
+
+</details>
+
+所以我们一直都很犹豫，而伊朗现在意识到了这一点。他们知道这一点，这就是为什么他们要在霍尔木兹海峡采取现在的行动。因为我们处在一个相互关联的全球石油市场中，当针对大型产油国追求外交政策目标会导致油价飙升、并在此过程中给我们自己带来痛苦时，我们的选择是有限的。
+
+<details><summary>Original English</summary>
+
+And so we've always been reluctant and Iran is realizing that now. They know that. That's why they're doing what they're doing in the Strait of Hormuz. Where we're, because we're part of an interconnected global oil market, our options are limited, uh, to pursue foreign policy objectives targeted at big oil producing states. If the result of that is you send oil prices through the roof and impose pain on ourselves in the process.
+
+</details>
+
+因此，由于油价上涨如此之多，政府正在寻找一切可以拉动的杠杆来寻求一些缓解。其中一个缓解来源是：俄罗斯生产了大量所谓的“漂浮在海上”的石油——它们装在油轮里等待买家。由于人们不太愿意碰受制裁的石油，必须借助某种影子经济来交易，俄罗斯之前不得不以大幅折扣来寻找买家。而现在美国政府在说，请尽快接走那些石油，把它们投入市场以拉低价格。
+
+<details><summary>Original English</summary>
+
+So because oil prices are going up so much, the administration is looking to pull every lever it can to find some relief. And one of the, the sources of relief is, uh, Russia has produced a lot of oil that is sitting, uh, floating on the water, so to speak. It's in tankers looking for a buyer. Uh, it was having to discount that oil a lot to find a buyer. Cause people don't necessarily want to touch sanctioned oil. You have to use a sort of shadow economy to do it. And they're saying now, please take those barrels as fast as you can, get them into the market to bring prices down.
+
+</details>
+
+而且现在他们对伊朗也采取了同样的做法，至少在接下来的30天内如此。正如你所说，一边对伊朗发动军事行动，一边这么做确实有点奇怪。我们用来应对高油价的工具之一，竟然是让伊朗出售更多石油——不仅是为了卖得更多，更重要的是，让那些原本可能在影子经济中出售的石油卖出更好的价格。
+
+<details><summary>Original English</summary>
+
+And now they're done the same thing for at least the next 30 days for Iran, which is, as you said, a bit odd to be pursuing a military campaign against Iran. And one of the, uh, tools we have to take to deal with high oil prices is to let Iran sell more oil, not, not just to sell more, but even more importantly, to get a better price for the oil that may have otherwise been sold in that sort of shadow economy.
+
+</details>
+
+**[Ezra Klein]**: 好吧，抱歉，但这简直太疯狂了。就从宏观角度来看，我们此刻正在把那个国家炸成废墟，威胁要摧毁他们的发电厂，同时却在解除对他们石油的制裁。这真的说明这里有什么事情是没计划好的，或者哪里出了问题。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Okay. I'm sorry, but that's insane. Like ju- just as, uh, like a 30,000 foot that we are bombing the country into rubble. That as we speak right now, threatening to destroy their power plants and de-sanctioning their oil. Like it, it really shows something here was unplanned for or, or is off.
+
+</details>
+
+**[Jason Bordoff]**: 而且这也说明，如果我们现在到了这样一个地步——要豁免对伊朗石油30天的制裁，以便他们能尽快把石油投入市场（这些石油最终可能无论如何都会卖出去，但我们希望更快一点，而且同样，他们会卖出更好的价格）——我们可能已经没有好选项了，我们可以谈谈还有哪些其他选项可以拉低油价。我再次认为，这就是为什么石油一直以来既是如此关键的地缘政治武器，也是如此关键的地缘政治脆弱点。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: And also that if, if we're at a place now where we are waiving sanctions on Iranian oil for 30 days so that they can s- put that oil in the market as fast as possible, it probably would have been sold eventually anyway, but let's do it faster. And again, they're going to get a better price for it. We may be running out of good options and we could talk about what some of the other options are to bring, uh, to bring oil prices, uh, down. And I just think, again, this is why oil has always been, uh, such a key geopolitical weapon and such a key geopolitical vulnerability.
+
+</details>
+
+### 能源武器与全球失序
+
+**[Ezra Klein]**: 但让我们来谈谈作为武器的能源。你和Meghan O'Sullivan去年年底在《Foreign Affairs》上发表了一篇重磅文章，题目是《能源武器的回归》。什么是“能源武器”？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: But let's talk about energy as a weapon for a moment. You and Megan O'Sullivan, uh, published late last year in Foreign Affairs, a big piece called, "The Return of the Energy Weapon." What's the energy weapon?
+
+</details>
+
+**[Jason Bordoff]**: 把能源用作武器并不是什么新鲜事。一战期间的Lord Curzon曾有一句名言：“盟军是乘着石油的浪潮漂向胜利的。”在一战、二战中，切断军队的石油供应能力都是关键手段。日本袭击珍珠港的原因之一，就是它在此之前失去了石油供应。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, and there's nothing new about energy being used as a weapon. Lord Curzon in World War I famously said, "The Allies floated to victory upon a wave of oil." And the ability to cut off the supply of oil for the military in World War I, World War II, these were key sources. I mean, people, you know, the, one of the reasons, uh, Japan attacked Pearl Harbor was, uh, it had lost access to oil supply before that.
+
+</details>
+
+**[Ezra Klein]**: 斯大林不是也曾把二战的胜利归因于切断了希特勒获取某些油田的渠道吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Didn't Stalin attribute the, the victory in World War II to cutting off Hitler's access to certain oil fields?
+
+</details>
+
+**[Jason Bordoff]**: 是的。所以试图打击能源供应一直是核心所在。这就是为什么温斯顿·丘吉尔当年做出了著名的决定，让英国海军从煤炭转向石油——石油是效率高得多的燃料，能让海军更快，但这也使英国暴露在新的脆弱性之下，因为英国在Newcastle附近有很多煤炭，但现在你必须依赖像波斯这样的地方来获取石油。所以能源的地缘政治以一种前所未有的方式成为了一个问题。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Yeah. So trying to go after energy supply, uh, has always been central to that. It was why Winston Churchill famously moved the British Navy from coal to oil, which was a much more efficient fuel. The Navy could be faster and, but it also exposed it to new vulnerability because you had a lot of coal in the UK up near Newcastle. But now you needed to depend on places like Persia for your oil. So geopolitics of energy became an issue that in a way it hadn't been before.
+
+</details>
+
+我们写那篇文章是因为，能源被武器化的想法——这当然是20世纪70年代的一场国家创伤，特别是在阿拉伯石油禁运之后——加油站排起的长队确实对美国的能源政策产生了持久的影响。我们看待能源的方式一直受到那种创伤的塑造，即能源——尤其是中东的能源——可能会被武器化。但从那以来的半个世纪里，世界已经发生了巨大的变化。
+
+<details><summary>Original English</summary>
+
+We wrote that piece because I think that, um, the idea of energy being weaponized, which of course was a national trauma in the 1970s, particularly after the Arab oil embargo. Lines at the gas station really, uh, uh, sort of, it, it did have a long lasting effect on energy policy in the United States. And the way we think about energy has been framed by that trauma, that energy in, particularly in the Middle East could be weaponized. But the world has changed a lot in the half century since then.
+
+</details>
+
+美国现在是遥遥领先的世界最大产油国。而且总体而言，我们经历了一个长达数十年的时期，地缘政治相对合作与和谐，经济合作、全球化，通过世界贸易组织和其他方式将其他国家纳入体系。所以我觉得我们普遍对能源安全风险变得有点自满，把它们主要视为过去的事情。美国供应的空前增长让市场感到了一丝安心，提供了充足的供应并压低了价格。过去20年，美国和欧洲的电力需求一直持平。当然，现在随着数据中心和其他事物的发展，电力需求又在激增。
+
+<details><summary>Original English</summary>
+
+The United States is now the largest producer of oil in the world by far. Uh, and generally we've had this multi-decade period of, of relatively cooperative and copacetic geopolitics, economic cooperation, uh, globalization, uh, bringing other countries into the fold through the World Trade Organization and in other ways. And so I think we generally became a bit complacent with risks to energy security, viewed them as largely a thing of the past. Uh, we had this unprecedented increase in US supply that comforted markets a little bit and provided ample supply, kept prices low. Power demand was flat in the United States and Europe for the last 20 years. Of course, now it's surging again with data centers and other things.
+
+</details>
+
+但最重大的转变是，我们所熟知的全球秩序似乎正在我们脚下崩塌。我们正处于一个大国之间充满冲突、竞争和对抗的新世界。在这样一个失序的世界里，在这样一个冲突和竞争风险增加的世界里，没有理由认为能源不会成为一种关键武器和一个关键的脆弱点。
+
+<details><summary>Original English</summary>
+
+But the most significant shift is the global order we knew is, seems to be collapsing beneath our feet. And we're in a new world of conflict and competition and rivalry between great powers. And in a world that is in disorder like that, uh, a world where there is increased risk of conflict and, uh, competition. There's no reason energy would not be a key weapon and a key source of vulnerability.
+
+</details>
+
+我们正在开始看到这种情况上演。显然，俄罗斯在入侵乌克兰后切断了对欧洲的天然气供应。甚至中国去年限制了稀土出口，这也确实震动了外交政策界，在其中掀起了冲击波。
+
+<details><summary>Original English</summary>
+
+And we're starting to see that play out. Uh, obviously what Russia did to cut off the gas supply to Europe after it invaded Ukraine. Or even, uh, China last year restricted rare earth exports and that really shook up the foreign policy community in ways that sent, uh, shockwaves through it.
+
+</details>
+
+**[Ezra Klein]**: 而且其方式还让我们相当快地退缩了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And in ways that made us back down quite quickly from.
+
+</details>
+
+**[Jason Bordoff]**: 没错。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Exactly.
+
+</details>
+
+**[Ezra Klein]**: 从Donald Trump与中国发动的那场贸易战中退缩了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: The trade war that Donald Trump had begun with China.
+
+</details>
+
+你在刚才的回答里用了很多被动语态。你谈到了能源安全风险、全球能源安全风险，谈到了全球和国际秩序的崩塌。但这是我们自己选择的，不是吗？这不是凭空降临到我们头上的。全球秩序不会凭空崩塌。
+
+<details><summary>Original English</summary>
+
+You, you, you used a lot of passive voice in that answer. You talked about risks to energy security, global risks to energy security. You talked about the collapsing of the global and international order. But we chose this, right? This didn't happen to us out of nowhere. The global order isn't collapsing out of nowhere.
+
+</details>
+
+我们不是唯一的责任方。俄罗斯当然负有它的责任，中国也有它的违规行为。
+
+<details><summary>Original English</summary>
+
+I mean, we're not the only ones. Russia certainly bears its share of responsibility. China has, has made, has, you know, had its violations.
+
+</details>
+
+但Donald Trump一直在放火烧毁全球国际秩序。罢免并抓捕其他国家的总统，在实质上没有与任何人——除了也许以色列——协商的情况下对伊朗发动战争。而这里的能源安全风险同样是我们自己造成的。是我们选择把能源安全置于风险之中。
+
+<details><summary>Original English</summary>
+
+But Donald Trump has been lighting the global international order on fire. You know, deposing and capturing presidents of other countries, launched a war with Iran with no consultation functionally of anyone, um, except maybe Israel. And the risk to energy security here again was us. We chose to put energy security at risk.
+
+</details>
+
+而且我们似乎是在没有任何真正规划的情况下这么做的。但这反映了一些我觉得有点奇怪的事情。回想2000年代主导讨论的话题，我们需要让美国实现能源安全，让我们不会被OPEC卡脖子。我们实际上朝那个方向做了相当多的努力，成为了能源净出口国，经历了这场惊人的页岩气革命，并开始致力于脱碳。
+
+<details><summary>Original English</summary>
+
+We seem to have done so without any real planning for what it would mean. But it, it, it reflects something I think which is sort of odd. Which is when you think about the conversation that dominated this in the 2000s, we needed to get to a point where America had energy security, where we couldn't be squeezed by OPEC. And we actually did quite a lot in that direction and became a net energy exporter and, and had this amazing shale gas revolution and began to, to work on decarbonization.
+
+</details>
+
+然而在过去短短几年里，特朗普摧毁了太阳能和风能补贴，在我看来是在竭尽全力让我们在脱碳和电气化方面的工作倒退。与此同时，他在外交政策上采取了一系列举措，给全球经济和政治秩序制造了更多的不稳定。我们以一种非常奇怪的方式，选择了我们并未做好规划的动荡。
+
+<details><summary>Original English</summary>
+
+And then in just the past couple of years, I mean, Trump has destroyed the solar and wind subsidies, is trying as best he can. It seems to me to set back our work on decarbonization and electrification. And at the same time, has executed a series of moves in foreign policy that have created a lot more instability in the global economic and political order. It has been, we have chosen volatility that we have not planned for in a way that is very strange.
+
+</details>
+
+**[Jason Bordoff]**: 是的，很难反驳你刚才说的话，但正如你所说，这一切已经酝酿了一段时间，而且涉及多个行为体。你的一些听众可能会记得前国家安全顾问Jake Sullivan在布鲁金斯学会发表的那次演讲，他在演讲中试图解释为什么这个秩序正在改变，部分原因在于中国没有按照二三十年前很多人以为它会遵守的规则行事。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Yeah, it's hard to disagree with what you just said, but as you said, it's been like coming for some time and there's a number of actors. You, you know, well, some of your listeners will recall this speech, former national security advisor Jake Sullivan gave at Brookings, where he tried to explain why this order was changing and part of it was China wasn't playing by the rules that a lot of people thought they might two or three decades ago.
+
+</details>
+
+但显然，当你威胁要对盟友发动贸易战，威胁要动用武力夺取格陵兰岛等其他领土时，那确实也给欧洲人带来了创伤，并导致了他们对依赖美国的某种程度的担忧。我在参加完慕尼黑安全会议或达沃斯论坛等大型国际会议后写道，我被问得最多的问题之一是：作为欧洲人，我们把对俄罗斯能源的依赖换成对美国能源的依赖，是不是想错了？你们是可靠的供应商吗，还是那会被武器化，用来胁迫我们作为筹码去换取其他方面的让步？
+
+<details><summary>Original English</summary>
+
+But clearly, when you threaten trade wars against your allies, threaten to take other pieces of territory by force like Greenland. That really did traumatize Europeans also and lead to a level of concern about dependence on the United States. I wrote after, uh, some of these big international meetings like the Munich Security Conference or Davos, that one of the questions I was getting the most was, are we misguided being Europeans to swap dependence on Russian energy for American energy? Are you a reliable supplier or is that going to be weaponized against us in a coercive ways as leverage to get a concession for something else?
+
+</details>
+
+**[Ezra Klein]**: 你是怎么告诉他们的？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: What did you tell them?
+
+</details>
+
+**[Jason Bordoff]**: 我觉得情况可能并非如此，但我理解他们为什么会担心。我认为美国的能源出口可能相当可靠，但我们看到的是一个正在寻找筹码、寻找有时可以通过胁迫性工具迫使他人做出让步的方法的政府。而这似乎就是所谓“解放日”关税战略的一部分。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think it's probably not the case, but I understand why they might be concerned about it. I mean, I think US energy exports are probably pretty reliable, but we are seeing an administration that is looking for, looking for leverage, looking for ways that it can sometimes use coercive tools to extract concessions from others. And it seems like that's part of what the strategy with the liberation date tariffs was.
+
+</details>
+
+但我认为这现在告诉我们的是，能源风险无处不在。如果你回到五年前，和人们谈论能源转型的必要性，他们会说，好吧，那很好，但我们不想依赖中国。如果你想要太阳能电池板、电池、关键矿产和电动汽车，我们所有的供应链都要依赖中国。
+
+<details><summary>Original English</summary>
+
+But I think what that tells us now is there's energy risk all around, right? If you go back five years ago and talk to people about the need to have an energy transition, uh, they would have said, okay, that's, that's good, but we don't want to be dependent on China. If you want solar panels and batteries and critical minerals and electric vehicles, we're dependent on China for all of our supply chains.
+
+</details>
+
+我认为这场冲突以及此前发生的一切所带来的一个后果就是能源的武器化。不只是制裁，字面意义上还有实质性的军事封锁，以阻止委内瑞拉出售石油（作为我们推翻马杜罗行动的一部分），以及俄罗斯切断供应。如果你身在欧洲，你显然不会再把俄罗斯视为可靠的供应商。现在你也许也不会再以同样的方式看待海湾地区。而且面对美国能源政策的反复摇摆，你也许会对它的可预测性感到担忧。顺便说一句，当年限制新增天然气出口许可证的正是拜登政府。所以已经有很多信号可能会让人们感到有点担忧了。
+
+<details><summary>Original English</summary>
+
+And I think the one consequence of this conflict and everything that came before it, the, um, weaponization of energy. I mean, literally not just sanctions, but a physical military blockade to prevent Venezuela from selling its oil as part of what we did to oust Maduro, Russia cutting off supply. People are, obviously if you're in Europe, you're not looking at Russia the same way again as a reliable supplier. Now you might not be looking at the Gulf the same way. And maybe you have your concerns about the predictability of US energy policy with policy swings back and forth. By the way, it was, you know, the Biden administration that put a, a, a restriction on new ex, new, new permits for export of natural gas. So there's been lots of signals that might make people a little bit concerned.
+
+</details>
+
+所以现在你放眼整个世界，会发现能源风险无处不在。我想做什么？我想让自己隔绝于这些风险之外，对吧？
+
+<details><summary>Original English</summary>
+
+So now you're looking at the whole world and you're saying there's energy risk all around. What do I want to do? I want to insulate myself, right?
+
+</details>
+
+20世纪70年代之后，我们为了提高能源安全所做的主要事情之一，其实是更多的合作和更多的互联互通。我们创建了国际能源署来进行外交协调。我们有大约30个国家同意共同持有战略储备，以便在紧急情况下共同释放。我们还创建了之前谈到的那种运转良好的市场。所以我们彼此相连。如果地球另一端发生供应冲击，市场力量可以重新分配供应。
+
+<details><summary>Original English</summary>
+
+After the 1970s, the way, one of the main things we did to increase energy security was actually more cooperation and more interconnectedness. We created the International Energy Agency for diplomacy. We had 30 or so countries that agreed to hold strategic stocks together in case there was an emergency and release them together. And we created this well-functioning market we talked about before. So we were all interconnected. If there's a supply shock halfway around the world, market forces can reallocate supply.
+
+</details>
+
+我认为在这个地缘政治秩序崩塌、充满竞争和风险的世界里，各国将越来越多地说，我们需要照顾好自己。我们需要更多地从自给自足的角度来思考，更加专注于国内能源生产，减少进口，减少与世界其他地区的互联互通。而且我认为这对地缘政治和能源价格有着重大影响。如果你想在自己国家内制造所有的太阳能电池板，或者完成所有关键矿产的开采、精炼和加工，那是非常昂贵的。
+
+<details><summary>Original English</summary>
+
+I think in this world of collapsing geopolitical order and, and competition and risk, countries will increasingly say, we need to take care of ourselves. We need to think a little more in an autarkic sense. Focus much more on the domestic production of energy, reduce imports and reduce interconnection to other parts of the world. And I think that has significant implications geopolitically and for energy prices. It is very expensive if you want to make all your solar panels or do all your mining and refining and processing of critical minerals within your own country.
+
+</details>
+
+### 中国在当下的角色与处境
+
+**[Ezra Klein]**: 跟我讲讲中国在这个时刻的角色和处境吧。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Tell me about the role and positioning of China in this moment.
+
+</details>
+
+**[Jason Bordoff]**: 我认为在眼下，支付高得多的能源价格对中国来说显然是痛苦的。中国大约一半的石油和三分之一的液化天然气要经过霍尔木兹海峡。他们和大家一样都在为此多花钱。我确实认为，他们应对这种情况的准备程度和许多国家一样好，甚至更好。他们已经建立了一个约15亿桶的庞大石油战略储备，而美国却一直在抛售自己的储备，因为两党都有一种误解，认为页岩革命让我们免受所有这些事情的影响。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think in the immediate moment, obviously it's painful for China to pay much higher energy prices. China gets about half of its oil through the Strait of Hormuz, about a third of its liquefied natural gas. And they're paying more for it, just like everyone else. I do think they're as well or better prepared than many to deal with that. They've built up a huge strategic reserve of oil of about a billion and a half barrels, while the United States has been selling ours off because of the misperception on both sides of the aisle that the shale revolution makes us, uh, insulated from all of this stuff.
+
+</details>
+
+而且几十年来，中国一直在推行一项让经济更加电气化的战略。这就是为什么中国售出的汽车中有一半是电动汽车。他们整体经济的电气化比例远高于世界大多数其他地区。这更多是出于能源安全，而不是清洁能源转型或气候变化。然后他们希望用国内来源来发电——对他们来说，那就是煤炭和可再生能源，主要是这两种，还有一些核能。
+
+<details><summary>Original English</summary>
+
+And China for decades has been pursuing a strategy, uh, to electrify more of its economy. That's why half the cars sold in China are electric. A much higher share of their overall economy is electrified than in most of the rest of the world. That's more about energy security than it is a clean energy transition or climate change. And then they want to produce that electricity from domestic sources. For them, that's coal and renewables, mostly some nuclear.
+
+</details>
+
+所以从长远来看，问题是其他国家——比如如果你是依赖进口的欧洲——会不会说，看，我们不能再经历一次这样的事情了。我们在2022年和俄罗斯经历过一次，现在我们又面临一次能源冲击。我们真的需要在国内生产能源，需要更深入地推进电气化。那意味着什么？意味着你必须从中国买很多东西：所有的电池、电动汽车、所有那些关键矿产和太阳能电池板。
+
+<details><summary>Original English</summary>
+
+So I, I think in the long run, the question is whether other countries, say, if you're import dependent in Europe and you say, look, we can't go through this again. We went through it in 2022 with Russia. Now we're facing an energy shock again. We really need to produce our energy at home and we need to electrify more. What does that mean? It means you gotta buy a lot of stuff from China. Uh, all of the batteries and electric vehicles and all of those critical minerals and solar panels.
+
+</details>
+
+我认为从长远来看，中国可能会在这件事上成为某种赢家，因为他们是供应所有这些东西的国家。而且他们长期以来一直试图把自己定位为可靠的商业伙伴，而美国则是地缘政治不稳定的源头。这场冲突并没有让他们更难去证明自己的观点。
+
+<details><summary>Original English</summary>
+
+And I think that China in the long run could end up a bit of a winner here in the sense that they're the one supplying all of that. And they have but long been trying to position themselves as a reliable commercial partner, while the United States is the source of geopolitical instability. And this conflict, you know, doesn't, doesn't, uh, doesn't make it harder for them to make their case.
+
+</details>
+
+### 中美能源战略对比
+
+**[Ezra Klein]**: 我想稍微谈谈这两个国家的战略。如果你过去几年一直关注中美两国，特别是自特朗普开启第二任期以来，我想你会看到，美国似乎正在押注让自己成为介于“石油国家”和“石油帝国”之间的某种存在。说它是“石油国家”，是因为特朗普一直在削减风能和太阳能补贴，让审批变得更困难，并且竭尽所能试图拖慢清洁能源转型，同时全力押注化石燃料。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I, I want to talk about the two countries' strategies here for a moment. If you've been, if you had just been watching China and the US for the past couple of years, particularly since Trump came back in for a second term. I think what you'd see is the US seems to be making a bet on being something in between a petro-state and a petro-empire. A petro-state in that Trump has been gutting the wind and solar subsidies and making permitting harder. And, and, and as best I can, trying to retard the clean energy transition, but going all out on fossil fuels.
+
+</details>
+
+但除此之外，他还在试图扩大美国的影响力，并某种程度上控制其他地方的化石燃料储备。委内瑞拉就是最明显的例子，我们在功能上接管了那个国家和政府，并且完全明确地说我们正在接管他们的石油。
+
+<details><summary>Original English</summary>
+
+But in addition to that, he has been trying to expand US influence and to somebody we control over the fossil fuel reserves of, of other places. So Venezuela is the most obvious example here, where we functionally took over that country and government and said completely explicitly that we are taking over their oil.
+
+</details>
+
+而且我认为特朗普对伊朗局势的设想是，要么他和政权中某个副手级别的人达成交易——对方为了不让自己的人头成为下一个被插在长矛上的，或者不让自己的家成为下一个被导弹击中的，而对美国更友好；要么伊朗会爆发一场自下而上的革命，民众会对他感激不尽，从而使新政权更符合美国利益，并在更有利的条件下与我们打交道。无论哪种情况，你现在都拥有一个具备巨大能源出口潜力的美国，加上特朗普与沙特阿拉伯等不同海湾国家极为密切的关系。然后再把委内瑞拉和伊朗的石油、天然气等等加进来，这就会赋予我们巨大的权力。
+
+<details><summary>Original English</summary>
+
+And I think Trump's view of how Iran was going to go was that either he was going to cut a deal with some deputy level in the regime that would be friendlier to the US in order to not have their head be the next one on a pike or not have their home be the next one hit by a missile. Or there was going to be a bottom up Iranian revolution and they'd be so grateful to him that the resulting regime would be friendlier to US interests and would sort of deal with us on, on, on better terms. And in either case, you now have America with its tremendous energy exporting potential, Trump's incredibly close relationships with different Gulf state countries like Saudi Arabia. And then you'd add in Venezuela and Iranian oil, gas, et cetera. And, and, and that would give us a lot of power.
+
+</details>
+
+而中国，正如你所说，一直在以极快的速度推进电气化，同时在功能上建立起对清洁能源供应链的主导地位。所以中国似乎在很大程度上押注自己能成为全球“电气国度”的供应商。因此，首先我想看看，在我对这两大能源战略的概括中，你有多大程度不认同？其次，作为能源专家，鉴于你眼中的世界走向，你会如何看待这两种战略？
+
+<details><summary>Original English</summary>
+
+And China has been, as you say, electrifying at a really toward pace, but, but developing, uh, but developing functionally dominance over the clean energy supply chain. And so China seems to be betting a lot on becoming the supplier of the global electra state. So first I want to see how much in the, in that rendering of the two major energy strategies you disagree with. And then second, given, you know, where as an energy expert, the world looks to be going to you, how you would think about those two strategies?
+
+</details>
+
+**[Jason Bordoff]**: 我认为这完全准确。正如我所说，这场冲突可能会给中国带来提振，因为此前对于那些正考虑更快转向电气化经济、转向清洁能源的国家来说，有一个很大的顾虑：我是否愿意高度依赖中国？我的意思是，过去几年我一直在想，尽管我认为大幅削减《通胀削减法案》的条款很有问题，但对更快的清洁能源转型而言，最大的风险在于政策制定者——尤其是美国和欧洲的政策制定者——如何看待依赖中国所带来的供应链风险。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think it's exactly right. And as I said, this conflict might give a boost to China in the sense that it was a big concern before for countries that were thinking about moving much faster toward electrified economy, toward clean energy. The constraint was, do I want to be heavily dependent on China? I mean, I've been thinking for the last couple of years, as problematic as I think it was to roll back significant parts of the Inflation Reduction Act, the biggest risk to a faster clean energy transition was how policymakers, particularly in the US and Europe, come to perceive the risk, supply chain risk of dependence on China.
+
+</details>
+
+因为购买太阳能电池板是不一样的。我们并不是从中国购买电力，我们购买的是发电所必需的产品和技术，比如电池或太阳能电池板。如果这被视为不可接受的风险，那就是在清洁能源转型的齿轮里撒进了大量沙子——不是少量——因为要在其他地方建立供应链需要非常长的时间和大量资金。
+
+<details><summary>Original English</summary>
+
+Cause it's different to buy a solar panel. We're not buying electricity from China. We're buying products and technologies that are necessary to do that, like a battery or a solar panel. If it is perceived as an unacceptable risk, that's a, that's a lot of, a large amount of sand, not a small amount of sand in the gears of the clean energy transition, because it takes a really long time and a lot of money to build the supply chains elsewhere.
+
+</details>
+
+我认为人们可能会稍微不同地看待相对风险。当你现在环顾世界时，你会说，是的，人们担心依赖中国在部分清洁能源供应链中的主导地位。但到处都存在风险。
+
+<details><summary>Original English</summary>
+
+I think people are going to look potentially a bit differently at relative risk. When you look around the world right now and you say, well, there's a concern about dependence on China's dominant position in some of these clean energy supply chains. But there is risk all around.
+
+</details>
+
+而美国的观点——当然，至少是特朗普政府的观点——正如你所说，一直是加倍押注石油国家的主导地位。如果你是世界上最大的石油和天然气生产国，为什么我们还要从中国买这么多廉价的清洁能源？能源安全来自自给自足，来自生产超过我们需求的石油和天然气。我认为今天的冲突提醒我们，在一个相互关联的全球市场中，这种做法是有限度的。
+
+<details><summary>Original English</summary>
+
+And the view of the United States, certainly, well, at least the Trump administration, as you said, has been to double down on petrostate dominance. If you're the largest oil and gas producer in the world, why are we buying all this, all this cheap clean energy from China? Energy security comes from being, being self-sufficient, producing more oil and gas than we need. And I think today's conflict is a reminder that in an interconnected global market, there's a limit to that.
+
+</details>
+
+所以，现在你想成为谁呢？我觉得在巴西当一名中国电动汽车制造商比亚迪的经销商，算是个挺不错的位置，因为人们会开始担心未来可能发生的事情，并以一种我们从未见过的方式看待石油安全。
+
+<details><summary>Original English</summary>
+
+So like, who would you want to be right now? I think being a BYD dealer, the Chinese EV maker in Brazil is like a pretty good place to be, because people are going to be a bit concerned about what might come and view oil security in a way we haven't seen before.
+
+</details>
+
+事实上，正如我之前所说，这就像20世纪70年代的国家创伤，当时我们真正将其作为一个政策问题来推进，既要增加国内产量，又要寻找石油的替代品并减少使用。20世纪70年代，我们20%的电力来自石油，而在短短几年内，我们就把这个比例降到了接近零。所以我们真正寻找了减少使用石油的机会。我认为，正如我们之前谈到的，这取决于这场冲突持续多久以及经济冲击有多大，它有可能造成那种长期持续的影响。
+
+<details><summary>Original English</summary>
+
+That is in fact, like, as I said before, the national trauma of the 1970s, where we, we, we, we really moved as a policy issue to increase domestic production, but also find alternatives to oil and use less of it. We were getting 20% of our electricity from oil in the 1970s. And within a, a small number of years, you know, we brought that close to zero. So we looked for really opportunities to use less of that. And I think depending on how long this goes on and how large the economic shock is, as we talked about earlier, it, it has the potential to be something that causes that sort of long lasting effect.
+
+</details>
+
+**[Ezra Klein]**: 我很想知道你认为这对长期可能意味着什么。回到20世纪70年代的石油危机，当时人们付出了巨大努力来提高效率，因为没有一个直接、可行的替代方案来驱动全球经济。于是你就看到吉米·卡特告诉全国人民把恒温器调低。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: I'm interested in what you think that could mean for the long term. So you go back to the, the oil shock of the 1970s and you have a major effort to find efficiency, because there's not a, a straightforward and viable alternative for what energy you'd use to run the global economy. And so you have, you know, Jimmy Carter telling the country to turn down the thermostat.
+
+</details>
+
+而现在，我们正处于一个经历了向太阳能、风能、地热能、电池以及其他各类能源巨大转型的时期。而且在过去——现在是2026年——在过去五年里，你已经看到了两次对全球能源流动造成巨大冲击的地缘政治事件。
+
+<details><summary>Original English</summary>
+
+Right now, you, you have been in this period where we've seen a tremendous transition to, to solar, to, to, to wind, to geothermal, to, to batteries, to, to other kinds of things. And in the last, you know, it's 2026. In the last five years, you've seen two tremendous geopolitical shocks to global energy flows.
+
+</details>
+
+所以，作为一个研究清洁能源转型——我们通常是从气候变化的角度来讨论它——的人，你认为从长远来看，这是全球清洁能源转型的加速器吗？仅仅因为它减少了对一些传统参与者的依赖？还是说它只是制造了新的依赖，比如依赖中国，或者依赖任何向你输送电力的对象，以至于这本身并不能成为答案？
+
+<details><summary>Original English</summary>
+
+So as somebody who studies clean energy transition, which mostly we've talked about in terms of climate change, do you think this is in the long run, an accelerant of global clean energy transition? Simply because it creates, you know, less dependencies on some of these traditional players? Or does it just create new dependencies like on China or on whomever you get your electricity piped in from, such that that does not offer itself as an answer?
+
+</details>
+
+**[Jason Bordoff]**: 我认为，再说一次，我们还不知道这场冲突会持续多久，会有多严重。但正如我们之前谈到的，在油价方面，我们可能还什么都没见到。如果这种情况再持续几周，或者如果真的发生了导致该地区基础设施需要数年时间才能修复的破坏，这就有可能成为一种比我在过去大约25年从事能源政策、地缘政治和国家安全问题以来所见过的任何事件都更像20世纪70年代的那种冲击。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think, again, and we don't know yet how long this conflict's going to go on, how severe it will be. But as we were talking about earlier, the potential that we haven't seen anything yet with oil prices. And if this goes on for weeks longer, or if there's real damage that causes the infrastructure in the region to take years to repair, this has the potential to be a kind of shock more like we saw in the 1970s than anything I've seen in the 25 or so years that I've been working in energy policy, geopolitics, national security issues.
+
+</details>
+
+我认为那将会是一个显著的加速器，而且坦率地说，是一个更强大的加速器。虽然我希望气候变化能引起政策制定者比现在更强烈的关注，但如果某件事成为国家安全问题，成为白宫战情室议程上的头等大事，它推动政策制定者的方式是今天的气候紧迫感所做不到的。所以现在你有可能获得一个更强大的动力，去转向电气化经济。而且对像欧洲这样的地方来说，很大一部分电力来自国内来源，特别是可再生能源和核能，这可以推动你走向低碳方向。
+
+<details><summary>Original English</summary>
+
+And I think that would be a significant accelerant and frankly, a more powerful one. I mean, although I would like climate change to be even a stronger concern for policymakers than it is. If something is a national security issue and it's top of the agenda in the Situation Room, it's going to move policymakers in a way that the urgency of climate just doesn't today. So you have the potential now for an even more powerful motivator to move toward electrified economy. And you get a lot of that electricity from domestic sources for places like Europe. That'll be renewables and nuclear in particular, which can move you in a lower carbon direction.
+
+</details>
+
+事情比这更复杂。我想说，对世界上许多地方而言，煤炭是一种相当廉价、可靠的国内能源。如果你说我们想减少对进口的依赖，那也可以是煤炭。如果你在印度尼西亚或东南亚部分地区或其他地方，你就会看到很多这种情况。所以事情并不总是必然朝同一个方向发展。
+
+<details><summary>Original English</summary>
+
+It is more complicated than that. And I want to say coal for a lot of the world, a domestic source of pretty cheap, reliable energy. If you're going to try to say, we want to be less dependent on imports, can also be coal. And if you're in Indonesia or parts of Southeast Asia or other places, you know, you're seeing a lot of that. So it doesn't always cut, you know, necessarily in one direction.
+
+</details>
+
+而且这里的影不仅仅是我们想要更少的化石燃料——所以我才提到煤炭。而是我们想要更少的相互关联。我们不想暴露在这些易受地缘政治风险影响的动荡全球市场中，我们想减少进口。我认为这将是世界大部分地区走出这场危机后对能源安全的讨论主题。而你的应对方式在不同的地方会有所不同。像欧洲这样的国家，我确实认为它会加速向清洁能源和电气化经济的转型。在其他地方可能会不一样。
+
+<details><summary>Original English</summary>
+
+And the, the impact here is not just, we want less fossil fuels, hence the comment about coal. It's we want less interconnectedness. We don't want to be volatile, exposed to these volatile global markets that are exposed to geopolitical risk, and we want to reduce imports. That I think has, is what the energy security conversation in much of the world will be coming out of this. And the way you respond to that is going to look different in different places. A country like Europe, I do think it accelerates a move toward a clean energy and electrified economy. It might look different in other places.
+
+</details>
+
+### 伊朗的生存与能源武器
+
+**[Ezra Klein]**: 那伊朗本身呢？就我们目前说话的这一刻来看，在我看来特朗普和内塔尼亚胡不太可能实现他们最初政权更迭的目标。而如果你是在任何条件下幸存下来的伊朗政权，我是说，它不会是一个被解除武装的政权。我们不会派驻为此所必需的地面部队。你想想哈马斯在被以色列包围的情况下都能向加沙走私武器，而对伊朗的控制程度根本不会有任何类似的情况。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: And how about Iran itself? Right now, as we're speaking, it does not look likely to me that Trump and Netanyahu are going to succeed in their initial goal of regime change. And if you are the Iranian regime that survives this, under whatever conditions that might be true. I mean, it's not going to be a disarmed regime. We're not going to have the boots on the ground that would be necessary to, to make that possible. You, you think about the weaponry that Hamas was able to smuggle into Gaza when it was encircled by Israel. And there's going to be no level of control over Iran that is anything like that.
+
+</details>
+
+如果你是那个伊朗政权，在我看来你学到的就是，除了最终拥有核武器之外，你最好的防御就是关闭霍尔木兹海峡的能力。你会把大量的精力和国防战略投入到研究如何通过袭击其他海湾国家的能源系统以及关闭海峡来威胁地区能源供应。所以，在把伊朗逼到这个境地的过程中，你实际上可能把它逼到了一个境地——它会想办法确保自己将来能够更有效地挥舞能源武器，从而对敌人形成更强的威慑。我很好奇你从能源武器的角度怎么看这个问题？
+
+<details><summary>Original English</summary>
+
+If you're that Iranian regime, it seems to me what you have learned is that your best defense, aside from eventually getting a nuclear weapon, is your ability to close down the Strait of Hormuz. That you want to be putting a huge amount of your effort and national defense strategy in figuring out how to threaten the regional energy supply through, you know, attacking the energy systems of, of other Gulf states and through closing down the, the strait. And so in, in sort of forcing Iran into this position, you might have really forced it into a position where it is going to figure out how to make sure they can wield the energy weapon even more effectively in the future. Thus creating better deterrence against its enemies. I, I'm curious how you think about that from an energy weapon perspective?
+
+</details>
+
+**[Jason Bordoff]**: 我认为这很对。我认为这对伊朗是如此，对其他国家也是如此。伊朗通过重创全球石油市场，至少在30天内——这是暂时的——从美国那里获得了比多年来就如何调整其核计划立场进行谈判更大程度的制裁豁免。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think that's right. I think it's true for Iran. It's true for others as well. Iran has, at least for a 30 day period, it's temporary, secured greater sanctions relief from the United States by cratering the global oil market than it did through years of negotiation about how it might adjust its posture toward, you know, nuclear, its nuclear program.
+
+</details>
+
+而且我们已经看到这种武器可以有多么不对称。你甚至不需要真的在物理上关闭霍尔木兹海峡，只需要制造出你可能会关闭它的风险预期，并不需要花费太多成本。所以能源武器的特点就是它相当不对称。你不需要庞大的军队和战舰去挥舞它，你可以用一种更有针对性、成本更低的方式来做到这一点。我认为这是伊朗正在从中学到的教训，我担心其他国家可能也会学到。
+
+<details><summary>Original English</summary>
+
+And, and we've learned how asymmetric that weapon can be. It just doesn't take a lot to not even physically close it, but to create the risk perception that you could close the Strait of Hormuz. And so the thing about the energy weapon is it is quite asymmetric. You don't need a massive military and battleships to wield it. You can do it in a much more targeted, lower cost way. And I think that is a lesson that Iran is learning from this. And I, I fear other countries might learn as well.
+
+</details>
+
+**[Ezra Klein]**: 美国应该从中吸取或正在吸取什么教训吗？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Are there lessons the United States should be or is learning from this?
+
+</details>
+
+**[Jason Bordoff]**: 我认为有我们应该吸取的教训。首先是关于“能源独立”的神话。从二十年前进口60%的石油，变成世界最大的石油生产国和庞大的净出口国，这无疑带来了经济和地缘政治利益。但这并不意味着我们就独立了，并不意味着我们与发生在地球另一端的事情隔绝或免疫。保护我们自己最好的方式，首先就是少用石油，这样我们就不会那么容易受到这些地缘政治冲击的影响，而不仅仅是生产更多的石油。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think there are lessons we should be learning. And the first is kind of the myth of, of energy independence. There are no doubt economic and geopolitical benefits that have come from moving from importing 60% of our oil two decades ago to being the largest producer of oil in the world and a huge net exporter. But that doesn't mean we are independent. It doesn't mean we are isolated and insulated from what happens halfway around the world. And the best way to protect ourselves would be to use less oil in the first place. So we were less exposed to these geopolitical shocks, not just to produce more of it.
+
+</details>
+
+我应该指出，天然气的情况不同。欧洲和亚洲的天然气价格已经飙升到每百万英热单位15或20美元。而在美国，是3美元。所以这里的天然气价格是脱钩的。我们现在并没有经历亚洲和欧洲现在经历的、或者2022年经历过的那种天然气危机。
+
+<details><summary>Original English</summary>
+
+I should note, it is different for natural gas. I mean, the price of natural gas in Europe and in Asia has soared to $15 or $20 per million BTU. In the US, it's three. And so the price of natural gas here is disconnected. We do not have a natural gas crisis right now in the same way that Asia and Europe do or did in 2022.
+
+</details>
+
+**[Ezra Klein]**: 是啊，这肯定会让我们的盟友对我们非常满意。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Yeah, it's going to make our allies quite thrilled with us.
+
+</details>
+
+**[Jason Bordoff]**: 嗯，他们正在向我们寻求能源。这就是欧洲在2022年之后做的事。他们发展了更多可再生能源，提高了更多效率，但尽管建设能源基础设施和讨论审批改革非常困难——你在这方面写得比任何人都透彻——他们还是行动得令人难以置信地快。不知怎么地，德国居然建成了四座进口终端，以从美国获取更多天然气。因为当你真的面临能源安全危机时，政策制定者会千方百计想出解决办法。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Well, they're turning to us for our energy. I mean, that's what Europe did after 2022. They did more renewables, they did more efficiency, but they moved incredibly quickly for all the difficulty building energy infrastructure and discussion of permitting reform that you've written about as eloquently as anyone. Somehow Germany was able to build four import terminals to get more natural gas from the United States. Because when you really have an energy security crisis, policymakers jump through hoops to figure out how to do something about it.
+
+</details>
+
+### 特朗普的两条战争路径
+
+**[Ezra Klein]**: 搞建设是一种政策选择。所以在我看来，唐纳德·特朗普在这场战争中现在有两条路径。一条是在非常近的短期内，就在接下来的几天或一两周内，干脆说：我这里的目标是大幅削弱该政权的进攻能力，摧毁他们的海军。我们已经做到了，我们结束了。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Building is a policy choice. So it seems to me that there are now two pathways for Donald Trump in this war. One is in the quite near term, you know, in the next days or week or two, to simply say, my goal here was to reduce much of the regime's offensive capability to rebel, to destroy their navy. We've done it. We're done.
+
+</details>
+
+但那会让伊朗政权继续存在。他们也会宣布胜利。他们会重建自己的军队和能力，而且现在是在已经了解到美国及其盟友的实际弱点是什么的情况下进行重建。所以这会是一种市场会非常高兴、美国人民实际上也会松一口气的胜利宣言，但同时也会被视为某种失败。
+
+<details><summary>Original English</summary>
+
+But that will leave in place the Iranian regime. They will declare victory as well. They will build back up their military, their capabilities, now having done so with the knowledge of what the vulnerabilities of America and its allies actually are. And so it would be a, a sort of declaration of victory that I think markets would be very happy with and actually the American people would be relieved by, but also be seen as a kind of failure.
+
+</details>
+
+而且记住，不久前我们才对他们发动过轰炸行动，声称他们的核能力已被彻底摧毁。结果一年后，又发动了这次行动，因为现在我们又说他们离拥有核武器只有几周或几天了。所以，显然我们把他们轰炸到持续无力的能力并不像人们希望的那么强。
+
+<details><summary>Original English</summary>
+
+And remember, we had a bombing campaign against them not that long ago. Said their nuclear capabilities were obliterated. And then a year later, started this campaign because it turned, now we say they were only, you know, weeks or days away from a nuclear weapon. So our, apparently our ability to bomb them into sustained powerlessness is not what one might have hoped.
+
+</details>
+
+另一条前进的路径是，这场战争会持续相当长一段时间，甚至可能包括派遣地面部队夺取海峡，以获得对海峡的实际控制权，并对伊朗发生的事情有更多控制。如果那样的话，我们就会面临一场持续的能源供应危机。如果我们最终落入那种境地，特朗普有什么选项来试图维持美国能源价格的某种表面稳定，以免他和他的政党在中期选举中惨败？如果这场战争还要打一个月、两个月、三个月，甚至更久，他可能会尝试什么？
+
+<details><summary>Original English</summary>
+
+The, the other pathway forward is this war goes on for quite a bit longer and possibly including ground troops to take the, the strait, to have actual operational control of the strait and more control over what happens in, in Iran. And if that happens, then we're going to have an extended crisis in, in energy supplies. If we end up in that world, what are Trump's options for trying to maintain some semblance of stability in, in American energy prices such that, you know, he and his party don't get annihilated in the midterms? What, what, what might he try in a world where this war has a month, two months, three months, maybe even more than that left in it?
+
+</details>
+
+**[Jason Bordoff]**: 很少，政策工具箱里没有足够大的政策工具来应对全球石油供应每天减少1000万到1500万桶这样的损失。因此，如果霍尔木兹海峡保持关闭，就没有办法阻止油价飙升。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: There are very few, there is not a policy tool in the policy toolkit large enough to deal with the loss of something like 10 to 15 million barrels a day of global oil supply. So there is no way to prevent oil prices from going through the roof if the Strait of Hormuz remains closed.
+
+</details>
+
+我们已经看到政策制定者采取了一些最有力、拉动了一些最强力的杠杆：通过国际能源署释放有史以来最大规模的战略储备，4亿桶。而宣布的那天，油价涨了而不是跌了，因为人们觉得——虽然没有太多细节——但这根本不够。重要的不是总数字。重要的是在每天1000万到1500万桶的供应中断中，你每天能向市场投入多少，而那可能只有两三百万桶。
+
+<details><summary>Original English</summary>
+
+We've already seen policymakers take some of the strongest, pull some of the strongest levers they have. The largest ever release of strategic stockpiles through the International Energy Agency, 400 million barrels. And the day that was announced, oil prices went up, not down, because it was perceived as, there wasn't a lot of detail around it, but it's just not enough. And what matters is not the total number. What matters is in a 10 to 15 million barrel a day, per day disruption, how much you can get into the market every day, and that's maybe two or three.
+
+</details>
+
+然后你会看到其他一些想法被提出来，比如豁免那项让燃料难以在美国两个港口之间运输的法律，豁免一些环保标准，所有这些在加油站最多也就是便宜几美分。真的没有太多能做的事。所以我认为你将会面临一场真正的能源危机，我认为这将成为对政府的一个重大约束，可能会迫使人们需要更快地收手。这就是市场正在押注的。这就是我们一开始谈到的，也是为什么油价没有比今天高得多的原因。
+
+<details><summary>Original English</summary>
+
+And then you're going to see some other ideas thrown around, like waiving the, this, this law that makes it hard to move fuel between two US ports, waiving some environmental standards, that all of these are a few cents at the pump at most. There is really not much that, that, that can be done. So I think you're going to have a real energy crisis and we're going to have to, I think that's going to be a major constraint on the administration that might cause people to need to pull back much more quickly. That's what the market's betting on. That's where we started in the beginning and why oil prices are not much higher than they are today.
+
+</details>
+
+我们应该记住，该地区的大部分能源基础设施尚未遭到破坏，所以它可以在相对较短的时间内重新开始运转。如果真的开始出现针锋相对的升级，也就是你去打击伊朗，而他们已经发出信号说他们可以反击我们和其他海湾国家，那么你要面对的就是几个月或几年，而不是几周到几个月，才能让事情恢复正常。
+
+<details><summary>Original English</summary>
+
+And we should remember that most of the energy infrastructure in the region has not yet been damaged. So it can start to re-operate, you know, start to operate again relatively soon. If you really start to see tit for tat escalation, where you go after Iran and they've signaled they can come right back at us and other Gulf states, then you're talking about months or years, not weeks to months, to try to get things back to normal.
+
+</details>
+
+**[Ezra Klein]**: 带我梳理一下——我不知道是不是该叫它噩梦情景，但那是那里更令人担忧的情景之一。假设特朗普确实决定袭击伊朗的发电厂，而该政权以向地区能源基础设施发射无人机和导弹作为回应。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Walk me through, I don't know if it, I want to say the nightmare scenario, but one of the more concerning scenarios there. So, so let's imagine a situation where Trump does decide to attack Iranian power plants, say. And the regime responds by unleashing drones and missiles on regional energy infrastructure.
+
+</details>
+
+你之前提到关于海峡的事，海峡发生的情况是你关闭了一条水道。所以如果你重新打开它，东西就可以重新开始通过。但如果你摧毁了一批价值数十亿美元的能源设施，你不可能在一个早上、一周内就重建好它们。
+
+<details><summary>Original English</summary>
+
+I mean, you've mentioned with the strait that what's going on with the strait is that you've closed a waterway. So if you reopen it, things can just start moving through it again. But if you damage a bunch of multi-billion dollar energy installations, you can't rebuild those in a morning, in, in, in a week.
+
+</details>
+
+那么这会造成怎样的可能长尾效应呢？我觉得人们脑海里有种想法，认为能源价格的混乱大概在战争结束的那一刻就会结束。在什么样的战争情景下，这种情况不会是真的？
+
+<details><summary>Original English</summary>
+
+So what does that create as a possible long tail? I think people in their heads have the idea that the energy price disruption ends the moment roughly the war ends. What would a war look like where that would not be true?
+
+</details>
+
+**[Jason Bordoff]**: 我认为最主要的是，要么风险预期依然存在，这让人们更难通过。美国明天就可以说，我们已经完成了需要做的事，现在我们要走了，非常感谢。但你不会看到油轮交通恢复，除非伊朗说——伊朗和以色列在这件事上也有发言权，不只是美国。所以如果内塔尼亚胡说我们还没完，或者伊朗说我们不这么认为，那么你就不会看到油轮顺利通过。所以你需要达到这样一个阶段：人们对安全通过海峡有信心。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: I think the, the main thing would be either that the risk perception is still there, which makes it harder for people to move through. The US could tomorrow could say, we've done what we need to do and we're leaving now. Thank you very much. You're not going to see tanker traffic restart unless Iran says, you know, Iran and Israel have a vote in this also, not just the United States. And so if Netanyahu says, we're not done yet, or Iran says, we, we don't feel the same way, then you're not going to see tanker traffic throws, go, go through. So you need to get to a place where people have confidence that it is safe to move through the strait.
+
+</details>
+
+然后还有重大设施。特朗普总统几天前威胁要袭击哈尔克岛，那是负责伊朗大部分石油出口的关键能源基础设施。如果那里遭到袭击，我们知道伊朗会如何回应。他们会袭击其他地方的重要能源基础设施。2019年，胡塞武装袭击了沙特阿拉伯的关键石油设施阿布盖格。沙特人能那么快让它恢复运转非常了不起，但破坏本来可能严重得多。所以如果做出那样的事，你可能会看到每天数百万桶的供应中断，这是我们目前还没见过的。
+
+<details><summary>Original English</summary>
+
+And then you have major pieces, Iran's, President Trump a few days ago, threatened to attack Carg Island, which is this major piece of energy infrastructure that is responsible for most of Iran's oil exports. If that were attacked, we know what Iran would do in response. They would attack an important piece of energy infrastructure somewhere else. In 2019, the Houthis attacked Abke, this critical oil installation in Saudi Arabia. And it was remarkable how quickly the Saudis could get that back up and running. But the damage could have been much worse. And so if you do something like that, you could see millions of barrels a day of disruption that we haven't seen yet.
+
+</details>
+
+顺便说一下，沙特在这之前每天出口大约700万桶。现在他们通过一条绕过霍尔木兹海峡、通往红海的管道，能运出四五百万桶。红海有一个叫延布的港口很脆弱。不久前我们也见识过胡塞武装在红海能对油轮做什么。我们目前还没看到那里发生袭击。
+
+<details><summary>Original English</summary>
+
+By the way, Saudi was exporting about 7 million barrels a day before this. And now they're getting to four or five by a, through a pipeline to bypass the Strait of Hormuz and send it to the Red Sea. There's a port called Yanbu in the Red Sea that's vulnerable. And we saw what the Houthis could do to tankers in the Red Sea not too long ago. We haven't seen attacks there yet.
+
+</details>
+
+所以如果那种能源基础设施遭到破坏——再回到一周前对卡塔尔的袭击——卡塔尔人已经说过，对于他们项目中受损的大约20%的部分，需要三到五年才能修复。也许他们能在两到三年内完成，但这不是几周或几个月的事。
+
+<details><summary>Original English</summary>
+
+So if that sort of energy infrastructure is damaged, again, coming back to the attack on Qatar a week ago, the Qataris have said for the roughly 20% of their project that was damaged, it's going to take three to five years to repair. Maybe they can do it in two to three, but that's not weeks or months.
+
+</details>
+
+### 三本推荐书目
+
+**[Ezra Klein]**: 那么照例是我们的最后一个问题。你会向观众推荐哪三本书？
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Then always our final question. What are three books you'd recommend to the audience?
+
+</details>
+
+**[Jason Bordoff]**: 鉴于这次对话很多内容都围绕物理约束和像霍尔木兹海峡这样的咽喉要道，我会推荐大家读一本叫《物质世界》的精彩好书，作者是埃德·康韦。它很好地提醒我们，那些我们从不去想的东西，比如铜和沙子，对全球经济有多么重要。直到出问题我们才会想到它们。这本书讲清楚了，而且此刻也在实时地展示着，我们对所有那些被我们视为理所当然的材料是多么依赖。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Given how much this conversation's been about the physical constraints and choke points like the Strait of Hormuz, I would recommend that people read an excellent book called Ed Conway's Material World, which is a really great reminder of how important things we never think about, like copper and sand are to the global economy. We don't think about it until something breaks. And what that book makes clear, and what this moment is illustrating, I think in real time, is just how dependent we are on all of those materials that we take for granted.
+
+</details>
+
+我会把它和法国学者让-巴蒂斯特·弗雷索兹写的一本叫《越来越多》（我希望我没念错他的姓）的书放在一起。这本书解释了为什么能源转型如此困难。如果回顾过去，我们以前所未有的速度增加了清洁能源，它满足了全球能源需求的大部分增长。但石油、天然气、煤炭的使用量也依然都在上升。
+
+<details><summary>Original English</summary>
+
+I put that alongside a book called More, More and More by Jean Baptiste Francois. I think I'm saying his last name correctly, a French academic and scholar, which explains why it is so hard to have an energy transition. If you go back over time, we have added clean energy at an unprecedented rate. And it's met most of the growth in global energy demand. But oil use, gas use, coal use, they are all still going up as well.
+
+</details>
+
+他很好地梳理了历史并展示了类似这样的事：我们有这样一种叙事，以为工业革命意味着煤炭取代了木材的使用，因为我们不再把木材当作燃料了。但后来我们需要所有的木材去加固和建造煤矿，还需要木材来做铺在铁路上的枕木，因为铁路是运煤的工具。所以木材的需求反而上升了，因为我们最终把它用在了其他地方。这真的是一个很好的提醒，告诉我们为什么很难找到让石油等东西的需求下降的方法。
+
+<details><summary>Original English</summary>
+
+And he nicely walks through history and shows things like, we, we have this narrative. We think that the industrial revolution meant coal replaced the use of wood, because we stopped using wood as a fuel. But then we needed all the wood to reinforce and build the coal mines. And we needed the wood for the little ties that go on the railways, because the rails were what moved the coal. So wood, wood demand went up because we ended up using it for other things. And it's really a reminder of why we, it is, it is really hard to find ways to make things like oil demand go down.
+
+</details>
+
+最后我想以一件与能源完全无关的事情结束。但鉴于目前关于伊朗能源的前景如此黯淡，我认为值得为我们的世界留出一点快乐的空间。任何读我每周邮件的人都知道，我总会想办法在里面提到布鲁斯·斯普林斯汀。因为如果你喜欢快乐，你应该去看布鲁斯·斯普林斯汀的现场演出，下周他的新巡演开始时你又可以去看了。所以我会推荐读《把我从虚无中拯救出来》，尽管电影很棒，但书更好，它更深入地探讨了我们想成为谁与社会期望我们成为谁之间的那种张力。
+
+<details><summary>Original English</summary>
+
+And then I'm going to end on something that has nothing to do with energy. But given how bleak this outlook about energy in Iran has been, I think it's worth making space for a little bit of joy in our world. And anyone who reads my weekly emails knows that I always find a way to work a reference to Bruce Springsteen into them. Cause if you like joy, you should go see Bruce Springsteen live, which you can do again, starting next week when he kicks off his new tour. So I would read Deliver Me From Nowhere, as good as the movie was, the book was even better, going much deeper into sort of the tension between who we want to be and what society expects us to be.
+
+</details>
+
+**[Ezra Klein]**: 杰森·博尔多夫，非常感谢你。
+
+<details><summary>Original English</summary>
+
+**[Ezra Klein]**: Jason Bordoff, thank you very much.
+
+</details>
+
+**[Jason Bordoff]**: 谢谢你，感谢邀请我。
+
+<details><summary>Original English</summary>
+
+**[Jason Bordoff]**: Thank you. Thank you for having me.
+
+</details>
