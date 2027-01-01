@@ -6,95 +6,237 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=oixzVKMAXG0
 speaker: AI Engineer
 tags:
-  - ai-agent
+  - ai-agents
+  - software-experience
   - internal-tools
-  - saas-replacement
-  - optimistic-ui
-  - software-architecture
-title: 告别粗制滥造：如何用 AI Agent 构建媲美商业级 SaaS 的内部工具
-summary: 随着 AI 编程代理普及，“SaaS 已死”的论调甚嚣尘上，但仓促生成的工具与真正打磨精良、令人愉悦的软件之间存在巨大鸿沟。Railway 工程师分享了用 Agent 重构全套内部营销与运营系统的实践，提出技术栈抽象、自动保存、乐观更新、URL 状态化及端到端验证等关键设计原则。
+  - ux-patterns
+  - validation
+title: 用 Agent 构建打磨精良的内部 SaaS 工具：原则与模式
+summary: 作者分享了在 Railway 内部使用 Agent 构建一体化营销工具的经验，指出“一次性生成的软件”与“真正好用的软件”之间存在鸿沟。文章强调技术栈规范、自动保存、乐观更新、URL 状态等体验模式的重要性，并建议将偏好封装为 Agent Skills，通过端到端验证确保功能质量。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people:
-  - Mahmoud Abdelwahab
+people: []
 companies_orgs:
   - Railway
-products_models: []
+products_models:
+  - GPT-6
+  - TanStack
+  - Payload
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 破除“SaaS 已死”的幻象：从粗糙原型到精致软件的鸿沟
+人们说 SaaS 已死已经有一段时间了，这现在甚至都不算什么激进的观点。既然你可以自己做，为什么要付钱给别人来开发和维护你用的工具呢？直接让你的 agent 去做就行了。但对我来说，有一块很少被提到的拼图，那就是“一次性生成的、能跑起来的软件”和“我真正会去用的软件”之间存在一道鸿沟，一道巨大的鸿沟——后者能让人感到愉悦、打磨精良、用起来很舒服。
 
-在 AI 编程助手普及的当下，“SaaS 已死”几乎成了一种普遍论调。人们开始质疑：如果只需吩咐 AI 代理（Agent）就能独立构建并维护工具，为什么还要向第三方厂商付费？然而，这种乐观叙事忽略了一个至关重要的隐性要素——随手拼凑的“半成品”与真正令人身心愉悦、打磨精致的生产力软件之间，存在着巨大的工程体验鸿沟。
+<details><summary>Original English</summary>
 
-为了验证内部自研的可行性，我在 **Railway** 展开了一次实践：用一套统一的自研全能工具，彻底替换掉团队原本用于市场营销的一整套商业 SaaS。该工具涵盖了 Railway 官网内容、更新日志（Changelog）与博客的管理发布，支持群发邮件、全社交媒体一键同步与多媒体资产管理；系统内部甚至集成了轻量级 **客户关系管理**（CRM: 管理外部创作者合作关系的系统）、任务追踪、发布排期日历以及实时协同编辑。从底层构建到全自动化部署，整个系统完全借助 Agent 与 Railway 平台驱动。在此过程中，我总结出了一套确保新增功能始终保持高水准与一致性的核心设计法则。
-
-<details>
-<summary>Original English Source</summary>
-
-La gente ha estado aquí desde hace bastante tiempo. Dicen que el SaaS está muerto. En este punto es ni siquiera algunos Idea sensacional. ¿Por qué pagar? a alguien por crear y mantenimiento herramientas si ¿Puedes hacer esto? ¿independientemente? Simplemente pregunta al tuyo agente para hacer esto. Para mí hay uno elemento faltante, lo cual rara vez se menciona recuerda: esto es un gran la brecha entre el trabajo Software creado "en rodilla", y software, ¿Cómo sería yo realmente? software usado lo cual trae placer, pulido y agradable en el trabajo. I en realidad fui a un viaje para reemplazar un conjunto de productos SaaS, Quiénes somos en Railway utilizado para marketing, y solo creado universal herramienta para nosotros. Esta herramienta te permite controlar contenido para Sitio web del ferrocarril, lista de cambios y blog. Podemos úsalo para enviar cartas, simultáneo publicaciones en todos redes sociales y gestión archivos multimedia del sitio. Incluso hay un mini CRM allí, para que podamos trabajos en vía con externo creadores. Existe un sistema seguimiento de tareas y planificación lanzamientos, porque es necesario coordinar mucho cosas y horario su salida. HAY calendario, así como comentarios y edición en en tiempo real y todo Esto está construido por con la ayuda de agentes. I Yo diría que me sentí un gran avance cuando salió GPT-6, y todo funciona en Ferrocarril. Todo es automático se desarrolla y déjame te guiaré a través de principios que yo Yo solía garantía: cuando yo Estoy agregando una nueva función, ella realmente pulido y armoniza con el resto solicitud. Simultáneamente Estos son los principios que usted puedes pedir prestado y aplicar cuando creando el tuyo propio herramientas. Por lo tanto, en lugar de hablar oficina aburrida, yo decidió cambiar situación y hacer Esto está afuera. Aquí Increíblemente hermoso. Ahora estoy en Edimburgo, Escocia y esto Simplemente irrealista. I Estoy sentado en un banco, y aquí está ¡Qué vista tengo! Absolutamente maravilloso. lugar. Este formato El rendimiento es algo para mí inusual porque yo Te lo voy a decir. te sobre el camino creando nuestro propio interno herramientas y sobre conclusiones propias, pero También entiendo que El paisaje está cambiando muy, muy rápido. Entonces, todo lo que digo, puede completamente cambiar en cuestión de minutos meses. ¿Quién sabe? Entonces, No sé. Considere esto mi advertencia. Pero la grabación se realizó en otoño. 2026. Ahora Octubre. Eso es todo. Por lo tanto, habiendo terminado con esto, Pasemos al primero. punto:
+People have been saying that SaaS is dead for a while now. It's not even a hot take at this point. Why pay someone to build and maintain the tools you use when you could just do it yourself? Just ask your agent to do it. And for me, there's one missing piece that rarely gets mentioned, and it's the fact that there's a gap, a big gap between working software that got one-shotted and software I would actually use, software that sparks joy, that is polished, that feels good.
 
 </details>
 
-### 技术栈抽象依然关键：给 Agent 提供可靠的基石与规范约束
+事实上，我踏上了一条替换 Railway 内部用于营销的各种 SaaS 供应商的旅程，我直接构建了一个我们在内部使用的一体化工具。这个工具让我们能够管理 Railway 网站、更新日志和博客的内容。我们可以用它发送邮件、同时在所有社交平台发布内容、管理网站的媒体资源。它甚至还有一个迷你 CRM，这样当我们与外部创作者合作时，可以跟踪这些合作关系。它还有任务跟踪和发布计划，因为你需要协调多个事项以及它们的上线时间。里面还有日历，同时支持评论和实时编辑，而这一切全都是用 agent 构建出来的。
 
-许多人鼓吹在 AI 时代编程语言和框架已不再重要，认为只要交给 Agent，任何技术栈都能跑通。但工程实践表明：**技术栈选择不仅依然重要，而且直接决定了系统的上限**。当你构建的是每天都要高频使用的高保真工具时，为 Agent 提供一套具备可靠**抽象层**（Abstractions: 封装复杂底层逻辑的高内聚代码架构）的基础代码库至关重要。
+<details><summary>Original English</summary>
 
-当代码库具备清晰的模式与约束时，Agent 在实现新功能时便无需每次“重新发明轮子”，而是严格遵循现有架构规范，产出高度一致的代码。在现代 Web 资源与内容管理场景中，**Payload CMS** 展现出了极高的抽象设计水平。虽然完全可以让 Agent 从零手写一个 CMS，但借助成熟的脚手架与抽象库，能让系统在扩展时规避大量低级架构缺陷，形成稳定可靠的演进基础。
-
-<details>
-<summary>Original English Source</summary>
-
-pila tecnológica Todavía importa. Ahora mucha gente dice, lo cual no importa, qué idioma programación o marco que lo usas porque puedes simplemente para preguntarle a su agente para crear cualquier Eso, y lo hará. Y aunque lo soy hasta cierto punto Estoy de acuerdo, me di cuenta. es esto: cuando tú crear una herramienta quién serás realmente para usar y proporcionar al agente base de código adecuada con confiable abstracciones, en como resultado, trabajando, Digamos, sobre una nueva función, tú obtienes mucho más consistente resultado similar a lo que ya has construido más temprano. La razón es muy simple: el agente no lo hace necesario cada vez inventar la bicicleta cuando él intentando agregar nueva función o para introducir nuevos plantillas. Él simplemente seguirá plantillas existentes. Y respecto a la elección, No me parece. tan importante, siempre y cuando estás correctamente codificación estructurada base. Pero mi elección hoy es la biblioteca de uno apilar para cualquier cosa en desarrollo recursos web. Y si estás creando algo contenido relacionado Definitivamente lo recomendaría Seleccione la carga útil. Confiable una experiencia maravillosa abstracción. Soy mía. tiempo inmerso en estudio y comparación de CMS porque No creo que deba hacerlo. Vale la pena crearlo desde cero, aunque puedo. Pero claro, ¿quién? ¿Lo sabe? Tal vez en todo futuro cambiará. Pero sí, lo es. principal primero el momento con el que yo colisionaron.
+And actually went on a journey to replace a bunch of SaaS providers we're using internally at Railway for marketing purposes, and I just built an all-in-one tool that we use. The tool allows us to manage content for the Railway website, change log, blog. We can use it to send emails, post on all of our social platforms at the same time, manage the website's media. There's even a mini CRM so that when we're working with like external creators, we can keep track of that. There is task tracking, launch planning, because you know you want to coordinate multiple things and when they'll go out. There's a calendar, and at the same time, there's like comments, real-time editing, and it's all built using agents.
 
 </details>
 
-### 打磨高频交互体验：自动保存、即时响应与容错防御机制
+我会说，当我看到 GPT-6 发布时，我感受到了那种突破，而且这一切现在都运行在 Railway 上。所有东西都是自动部署的。现在让我带你走一遍我使用的原则，这些原则用来确保每当我想添加新功能时，它都是经过打磨的，并且能与应用的其余部分保持一致；同时，你也可以在构建自己的工具时借鉴并应用这些原则。
 
-当人们仅仅作为普通用户使用商业成熟 SaaS 时，很难察觉界面背后投入了多少细致入微的交互考量。然而，一旦尝试自研日常高频工具，老旧的服务端渲染表单跳转那种生硬、阻滞的体验便会彻底暴露。若想让软件具备“高级质感”，必须主动指示 Agent 实现一系列常规提示词不会自动生成的现代交互模式：
+<details><summary>Original English</summary>
 
-1. **静默自动保存与离开保护**：文档与内容编辑器必须具备后台自动保存能力，绝不能强迫用户频繁手动点击“保存”。同时，在存在未提交更改时触发浏览器标签页防误关保护，构成双重防丢屏障。
-2. **乐观更新**（Optimistic UI: 界面在网络请求发出前立即呈现操作成功状态，后台异步完成同步）：消除无休止的 Loading 等待圈，实现即时、丝滑的操作反馈；仅在网络失败时执行静默回滚并弹窗警示。
-3. **撤销优先于二次弹窗确认**：传统的“点击删除 -> 弹出确认弹窗 -> 确认删除”严重打断心流。优雅的做法是立即从界面移除该项，同时展示带有倒计时提示的操作撤销栏（Undo Toast），为用户提供纠错窗口。
-4. **归档机制替代物理删除**：避免粗暴的物理删除，在系统全生命周期中引入归档（Archive）与解包恢复能力，确保搜索与主视图保持精简的同时数据永不丢失。
-5. **URL 状态持久化与无限滚动**：将筛选条件、排序规则及视图参数完整映射到 **URL 参数** 中，确保团队协作时能实现毫秒级的状态复现与无缝共享；在数据呈现上采用平滑的**无限滚动**（Infinite Scrolling）机制取代繁琐的分页按钮。
-
-<details>
-<summary>Original English Source</summary>
-
-Cuando tú usar muchos productos SaaS, que te guste y qué vas a usar todos los días Como usuario, usted poco te das cuenta. Pero cuando estás intentando para reproducir tal experiencia, rápidamente ¿Entiendes cuánto? preocupaciones y pensamientos invertido en varios procesos. Por ejemplo, algo simple como: "Oh, Quiero tener capacidad de enviar correo electrónico o publicar algo." Esto es fácil de hacer para con la ayuda del anciano buena aplicación con renderizado en lado del servidor y los formularios que usted enviar. Pero si lo intentas crear algo que se utilizará ¿Qué haces cada día? ¿Lo harás a menudo? para contactarte, piensas: "Oh, esto no debería ser así para sentir." Hay todo una serie de plantillas que, como pude observar, los agentes normalmente no usado si No se lo dices directamente. pregunta, y aquí está la mía lista. Así que nosotros Vamos a repasarlos. uno por uno. Y el primero —Esto es guardado automático. Descubrí que si yo, Digamos que creo algún editor documentos, guardado automático—esto función básica, sin lo cual es indispensable. Entonces en lugar de presione manualmente "guardar", simplemente Solicitar el sistema automáticamente mantener el progreso en en el fondo de no bloqueó trabajar; Sí, puedes. continuar imprimir, y eso es todo. almacenado automáticamente. Otro un paso que se puede dar hacer—esto prohibir el cierre pestañas del navegador, si hay no salvados cambios. Entonces es como dos niveles de protección que garantizar que lo que está arriba ¿A qué te dedicas? Definitivamente no desaparecerá. Tú tú también puedes ir más y agregar cooperación en en tiempo real para era posible editar documento simultáneamente. Y de nuevo sí, mi agente sin ningún esfuerzo se enfrentó agregando esto funciones. Fue algo. como una solicitud, discusión de cómo Esto funcionará y luego, después de 700 millones de tokens, en Tengo una rutina. tiempo real. En general, diría que que esto es lo primero, con ¿Qué agentes son malos? enfrentarse con vista del supermercado experiencia. Otro plantilla, sobre la cual agentes completamente olvida esto optimista renovación. En cambio para demostrar a un grupo de usuarios indicadores cargando en cada acción, tú mostrarles el estado éxito-"optimista"—y en sincronización en segundo plano los cambios que hicieron. Si la sincronización o funcionamiento con cualquier Sin motivo alguno Acabas de tener éxito cancelar la acción y informar usuario: "Oh, "Algo salió mal." Por supuesto, no merece la pena. aplicar a ciegas optimista Actualizaciones por todas partes. HAY escenarios en los que es mejor espectáculo al usuario indicador carga y esperar confirmación de que todo tuvo éxito. Pero en general, optimista Se están realizando actualizaciones interfaz significativa más rápido, más ágil y él se rinde instante. Así que yo Estoy seguro de que puedes simplemente para preguntarle a su agente: "Oye, quiero implementar optimista Actualizar dónde está adecuado. Vamos. "Hagamos un plan." Y él te dirá todos los lugares donde Eso tiene sentido. De nuevo Sí, el agente no lo hace. es difícil construir. Tú solo necesito preguntar y para saber exactamente qué Solo pregunta. En el mío opinión, continuación ideas optimistas Se proporcionan actualizaciones usuarios oportunidades cancelar ciertos comportamiento. Aquí, por ejemplo, si preguntas Agregue a su agente posibilidad de eliminación registros, él normalmente creará un botón eliminación: tú Presionarlo, tal vez aparecerá una ventana confirmación, usted prensa "confirmar", y luego La entrada ha sido eliminada. Pero mucho una experiencia más agradable para el usuario será opción de cancelar esta acción. Entonces, ellos haga clic en "eliminar", al instante eliminar un elemento de interfaz, pero diles: "Oye, tienes varios segundos para cambiar "Tu decisión." Y si no son nada hacer, significa, lo que realmente quieren borra la cosa y luego estás haciendo esto operación. En otro en caso de que haga clic en "cancelar", tú solo Devuelva todo tal como está. era. Es como tú realizar una operación en modo segundo plano. Él simplemente pospuesto acción que nos derriba al siguiente punto —archivo. Tú vale la pena preguntar agregar agente posibilidad registros de archivo y desempaquétalos atrás, porque a veces necesita completamente ocultar algo de interfaz o, digamos, con resultados de búsqueda y archivar—eso es todo una forma de hacerlo. No debes fuerza El usuario piensa: « Bueno, si no lo quiero para verme, yo tendrá que hacer esto eliminar". Lote La mejor experiencia es solo tengo posibilidad registros de archivo. Por lo tanto, creo que esto El patrón es obligatorio debe serlo. Otro importante para mí momento—este es el estado de la URL-direcciones. Tienes para preguntarle a su agente para almacenar estado en la URL cuando Esto es, por supuesto, apropiado. Esto es extremadamente útil porque cuando tienes, digamos, lista de registros, y usted ¿Los quieres? filtro o Ordenar por un conjunto de condiciones, preservación de estos parámetros en la URL-La dirección permite es fácil transmitirlos a otra persona; y luego otro miembro del equipo podrá ver con claridad lo que querías para él para mostrar. Y una más un pequeño detalle que Los agentes no implementan "fuera de lo común" es infinito desplazándose. No quiero sigue presionando "descargar más" o botón "siguiente" página". Durante datos de desplazamiento debe para ser cargado automáticamente. No tienes que pulsar "página siguiente." Y Al final simplemente Ya veré: "Oh, he llegado" hasta el final". Esto es muy una cosa pequeña, pero cuando usted usa algo todos los días, yo Creo que tiene que ser de gran importancia.
+I would say I felt the breakthrough when GPT-6 came out, and all of this is running on Railway. Everything just auto deploys, and let me essentially now walk you through the principles I use to actually make sure that when I want to add a feature, it's you know actually polished and matches the rest of the app, and at the same time, the principles that you can pull from and apply when building tools of your own.
 
 </details>
 
-### 统一设计规范与技能注入：让系统维持高度一致性
+所以，我没有在无聊的办公室里做这次分享，而是决定换个环境，到户外来录。这里简直太美了。我现在在苏格兰的爱丁堡，风景美得不真实。我坐在户外的长椅上，这就是我的视野，绝对是一张满分的长椅。
 
-在规模化构建过程中，Agent 最大的通病是缺乏全局上下文意识，极易产出风格各异的孤岛模块。解决这一问题的有效策略是：**明确命令 Agent 将既有的成熟页面作为基准样本（Reference Spec）**。无论涉及界面布局、数据抓取契约还是操作流转，强制复用已有模式，能大幅降低错误率，确保模块间风格的一致连贯。
+<details><summary>Original English</summary>
 
-更进一步的做法是将工程偏好固化为 Agent 的专属**技能集**（Skills / Custom Instructions）。在构建这套营销工具时，我常态化激活了三类核心能力：
-* **界面与工程规范技能**：定义排版字体、间距栅格与友好统一的错误边界提示。
-* **交互动效工程技能**：封装流畅过渡动画与微交互逻辑。
-* **基础设施平台技能（Railway Skills）**：让 Agent 直接掌握与 Railway 基础设施通信的能力，自主调配对象存储桶、数据库实例、服务编排及环境配置。
-
-<details>
-<summary>Original English Source</summary>
-
-Otra plantilla que, como he notado, significativamente mejora el resultado—Esto es una clara indicación agente usar páginas existentes como enlace. Él preocupaciones interfaz, adquisición de datos, principio de funcionamiento y estructura general, lo cual me permitió determinar una vez, ¿Cómo debería verse? resultado de calidad y entonces simplemente repetidamente usa esto para otras funciones. Para ser sincero, a veces incluso cuando Le dices al agente: "Usar página de acceso como muestra", él solo no hace esto. No Sé que si se convierten modelos a veces "más estúpido", pero tal Realmente sucede. Sin embargo, en general yo... dijo que el mío tasa de éxito más alto cuando pregunto agente: "Usar página existente como muestra, porque es proporciona más coherente costumbre experiencia. Sí, durante usar programa que piensas: "Ah, es verdad." coincide con otro parte de la aplicación". Si tienen un concepto común, por ejemplo, si dos partes de la aplicación—Estas son listas de registros, que se pueden crear, actualizar, eliminar o para ver, entonces deberían ser casi idéntico. Él me lleva a Siguiente punto: cuando tienes el tuyo propio preferencias por algo, valen la pena diseñar como habilidades del agente. Entonces tu agente cuando algo creará, será bastante claramente para seguir estos habilidades. Crear toda nuestra interna herramientas, yo entendió que A menudo recurro a hasta tres habilidades agente. Dos de ellos relacionado con el diseño-ingeniería. Primero simplificó la creación mejor interfaz, fuentes, diseños y también generalmente el mejor mensajes sobre errores. El segundo es conjunto de habilidades de diseño ingeniería, gracias a lo cual se ha vuelto más fácil implementar lo mejor animación y similares cosas. Bueno, por supuesto, último en la lista, pero no en importancia —Habilidades de agente ferroviario. Todo lo que creé para nosotros en Railway, trabajamos en El ferrocarril en sí, por supuesto, absolutamente todo. Eso es cubos, bases de datos, la propia aplicación, servidor real El tiempo lo es todo. Para el agente podría ser efectivo trabajar con el ferrocarril y para desplegar todo necesario, solo darle habilidades Ferrocarril, y él lo afronta. Y Sí, solo tú configurar todo habilidades del agente, en mi opinión, final y la etapa más importante Hay un control.
+So instead of doing my talk from my boring office, I decided to switch things up and do it outside. It is absolutely beautiful. Right now I'm in Edinburgh, Scotland, and it's just unreal. Like I'm on a bench outside, and this is my view. Definitely a 10-hour 10 bench.
 
 </details>
 
-### 闭环验收与真实端到端测试：构建经得起考验的生产力工具
+对我来说，这种类型的分享和我平时习惯的有点不太一样，因为我基本上会带你回顾我构建内部工具的历程以及我形成的一些观点，但我也明白这个领域变化非常非常快。所以我说的任何事情都可能在几个月内完全改变，谁知道呢。所以，就把这当作我的免责声明吧。录制时间是 2026 年秋天，10 月份。
 
-整个构建闭环中最关键的最后一步，是**严格的端到端环境验证**。传统工作流中，Agent 往往在完成静态类型检查和单元测试后便草草宣称“构建成功”，但实际运行往往漏洞百出。必须对 Agent 建立严格的验证契约：要求其利用真实基础设施完成真正的**端到端测试**（End-to-End Testing: 模拟真实用户与生产环境的完整流程验证）。
+<details><summary>Original English</summary>
 
-当赋予 Agent 自主执行真实测试与排错循环的权限后，你会观察到质的飞跃：Agent 会自主尝试部署、在真实环境中捕获异常、反思并修复缺陷，直至全流程彻底通畅。唯有将底层抽象、高阶交互模式、统一技能规范与严格端到端验证结合起来，我们才能摆脱粗制滥造的原型玩具，真正用 AI 构建出稳定可靠、充满愉悦感且能匹敌顶级商业 SaaS 的内部工具。
+Now, this type of talk for me feels a little bit different than what I'm used to because I essentially will walk you through the journey of me building our own internal tools and the opinions I've developed, but I also understand that the landscape changes very, very quickly. So like anything I say might change completely in like the span of months. Who knows? So I don't know. Consider this my disclaimer. Like by the time of recording is fall 2026. It's October, and yeah.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-Por lo tanto, agentes usualmente cuando les pides algo crear, dicen: "De acuerdo, ya lo implementé. función, ensamblaje exitoso, pruebas Aprobado, todo está bien, ¿Verdad? Pero yo notaste que cuando tú de hecho de cheques como resultado, a veces te pones muy experiencia no laboral. Entonces cuando tienes la menstruación controles, diferencia se vuelve llamativo porque literalmente lo ves, como dice el agente, "De acuerdo, Yo lo creé. Yo soy esto. Lo probé. No lo es Funcionó. Yo soy esto. "Yo lo arreglaré." Y él continúa trabajando, y al final dice: "De acuerdo, Estoy totalmente de acuerdo. protestó." Y yo sentí este avance en usar computadora cuando se volvió realmente muy, Muy bien Y ahora, cuando yo quiera agregar una nueva función, Solo digo al final: "Bueno, tienes comprobar si La función funciona desde de principio a fin, usando real infraestructura para de principio a fin pruebas". Y agentes bastante capaz de esto hacer. Tú solo tengo que decírselo. Y cuando tienes todos estos elementos, diría yo, Obtendrás confiabilidad interno herramientas que se puede hacer rápidamente crear, que funciona correctamente de forma estable. Eso es todo. Este era mío. lista de principios, que yo uso, cuando creo alguno interno herramientas. Espero que lo fueran útil para ti, pero más importante aún, te inspiró crea el tuyo propio interno herramientas que agradablemente para usar, que son perfecto y traer alegría. Y Espero que tú tú también puedes convertirte Nivel SaaS de su empresas. En esto Gracias por ver, y nos vemos en Siguiente video.
+### 技术栈依然重要
+
+好了，说完了这些，我们来聊第一点，那就是技术栈依然重要。现在很多人说，你用什么编程语言、什么框架都不重要，只要让你的 agent 帮你构建任何东西，它们就能做出来。
+
+<details><summary>Original English</summary>
+
+So anyway, with that out of the way, let's talk about the first point, which is tech stack still matters. Now a lot of people say that it doesn't matter what programming language you use, what framework you use. You can just ask your agent to build you anything and they'll be able to do it.
+
+</details>
+
+虽然我在一定程度上同意这种说法，但我发现，当你构建一个你真正会去使用的工具时，如果你给 agent 一个拥有扎实抽象的、规范的代码库，最终发生的事情是：每当你开发一个新功能时，你得到的结果会一致得多，与你之前构建的内容非常相似。原因很简单：agent 不需要在每次尝试添加新功能时都重复造轮子，也不需要引入新模式，它基本上会直接遵循现有的模式。
+
+<details><summary>Original English</summary>
+
+And while I agree to some extent, what I found is when you're building a tool that you will actually use, when you give the agent a proper code base with solid abstractions, what ends up happening is whenever you're working, let's say on a new feature, you end up with a much more consistent result that is similar to what you've already built before. And the reason is like it's very simple. The agent doesn't need to reinvent the same like wheel every time it tries to add a new feature, or it doesn't need to introduce new patterns. It will just essentially follow existing patterns.
+
+</details>
+
+至于怎么选择，我觉得只要你的代码库结构合理，其实选什么并不那么重要。比如我目前的首选是构建 Web 应用时用 TanStack 的各种库；如果你要构建任何与内容相关的东西，我会说一定要用 Payload，体验很扎实，抽象也很棒。
+
+<details><summary>Original English</summary>
+
+And when it comes to like what you choose, I feel like it kind of doesn't really matter as long as you have a code base that is properly structured. Like my go-to choice today is one Tanstack libraries for anything when building on the web, and if you're building anything content-related, I would say definitely go with Payload. Solid experience, great abstraction.
+
+</details>
+
+我曾经一度陷入对比各种 CMS 的大坑里，因为我觉得我不应该从零开始构建一个，尽管我有能力这么做。但话说回来，谁知道呢，也许未来情况会变。不过是的，这就是我遇到的第一个主要问题。
+
+<details><summary>Original English</summary>
+
+I went down like a big rabbit hole of like comparing CMSs at some point because I don't believe that I should build it from scratch, even though I can. But again, who knows? Maybe the future will change. But yeah, and that's kind of like the main first item that I kind of ran into.
+
+</details>
+
+### 打磨体验的常见模式
+
+当你使用许多你真正喜欢、每天都在用的 SaaS 产品时，作为用户，有很多细节是你不会注意到的；但当你真正尝试去复刻那种体验时，你很快就会发现不同的流程背后倾注了多少心思和考量。比如像“我想发一封邮件”或“我想发布点什么”这么简单的事，你完全可以用一个传统的服务端渲染应用加表单提交来轻松搞定。但如果你想构建一个每天都会使用、你会频繁打开的东西，你就会觉得它不该是那种感觉。
+
+<details><summary>Original English</summary>
+
+When you use like a lot of SaaS products out there that you actually love, they use every day. When you're a user, there's like a lot of things you don't notice, but when you actually try to like replicate an experience, you quickly find out how much care and thought goes into different flows. So like something as simple as oh, I want to be able to send an email or to publish something, you can easily do it by having like a good old you know just like server-side rendered app with like forms that you submit. But if you try to build something that is gonna be used every day, that you will reach for a lot, you're like oh, it shouldn't feel that way.
+
+</details>
+
+我发现有一系列模式，除非你明确要求，否则 agent 通常不会去做。这是我的清单，我们一个一个来看。
+
+<details><summary>Original English</summary>
+
+And there are kind of like a bunch of patterns that I found that agents don't typically do unless you explicitly ask them to. And this is my list. So we'll go through them one by one.
+
+</details>
+
+第一个是自动保存。我发现，比如在构建某种文档编辑器时，自动保存算是一个基础标配功能。所以与其手动点击保存按钮，不如要求它在后台自动保存进度，并且确保这是一个非阻塞操作，这样你在打字的时候就可以一直打，它会在后台自动保存。你还可以更进一步，在有未保存的更改时阻止浏览器标签页关闭。这两层保障结合在一起，就能确保你正在做的工作不会丢失。
+
+<details><summary>Original English</summary>
+
+And the first one is like autosave. I found that is like let's say I'm building some form of document editor. Autosave is kind of like a table stakes feature. So rather than manually clicking save to save things, you just ask it to automatically save progress in the background and to make sure that it's like a non-blocking action, so that you can let's say if as you're typing, you're able to type and then it just automatically saves. And one other kind of like step further that you could do is to also prevent the browser tab from closing if there are unsafe changes. So it's kind of like these these two layers that kind of guarantee that whatever it is that you're working on is just not going to be lost.
+
+</details>
+
+你还可以再进一步，加上实时协作功能，从而支持并发编辑。同样，我的 agent 在添加这个功能时一点也没觉得吃力。也就是问一下怎么做、审查一下工作原理，然后等这一切搞定，大概消耗了 7 亿个 token 之后，我就拥有了实时协作功能。所以我总体上认为，从产品体验的角度来看，这是我发现 agent 做得不够好的第一件事。
+
+<details><summary>Original English</summary>
+
+Now you can also go a step further and to add like real-time collaboration so that you can have like concurrent edits. And again, my agent didn't struggle at all with adding the feature. It was like I don't know asking about it, reviewing how it would work, and then once that's done, just 700 million tokens later, and I had real time. So I would say in general, this is the first thing that I find agents just don't do well from a product experience perspective.
+
+</details>
+
+我发现 agent 完全会忘记实现的另一个模式是乐观更新。与其在用户每次执行操作时都展示一堆加载旋转图标，不如直接乐观地向他们展示成功状态，同时在后台同步他们所做的更改。如果由于某种原因同步或操作失败了，就回滚更改并告诉他们操作没有成功。当然，你也不应该盲目地对所有操作都用乐观更新。有些场景下你确实需要给用户展示加载图标，让他们等待确认一切是否正常完成。但总体而言，使用乐观更新会让整体体验感觉快得多、干脆得多，也更有即时响应感。
+
+<details><summary>Original English</summary>
+
+Another pattern I found that agents completely forget to implement is optimistic updates. So rather than showing your users a bunch of loading spinner whenever they're taking any action, you essentially show them the success state optimistically, and in the background you're going to sync whatever change they made. Now if the sync or the operation fails for whatever reason, you just roll it back and then tell them like oh the operation didn't work. Now of course you shouldn't blindly have optimistic updates for everything. There are some scenarios where you want to show the user a loading spinner and they're going to wait to check that everything worked properly, but in general, having optimistic updates makes the overall experience feel significantly faster, much snappier, and it will just feel much more instant.
+
+</details>
+
+所以我很确定你可以直接跟你的 agent 说，我想在合适的地方实现乐观更新，我们制定一个计划吧，它就会告诉你所有适合这么做的地方。再说一次，agent 构建起来并不难，你只需要主动提要求，并清楚地知道自己要什么。
+
+<details><summary>Original English</summary>
+
+So pretty sure you can just ask your agent like hey, I would like to implement optimistic updates where it makes sense. Let's come up with a plan and it will tell you all the areas where it makes sense to do. Again, it's like it's not difficult for the agent to build it. You just need to ask and know exactly what to ask for.
+
+</details>
+
+在我看来，乐观更新的一个延伸是允许用户撤销某些操作。举个例子，如果你让 agent 实现删除记录的功能，它通常的做法是给你一个删除按钮，你点击它，可能会弹出一个确认对话框，你确认后，它才真正执行删除。
+
+<details><summary>Original English</summary>
+
+Now an extension of optimistic updates in my opinion is giving users the ability to undo certain actions. Now for example, if you ask your agent to implement the ability to delete records, what I will typically do is it will give you a delete button. You click it, might show a confirmation dialog, you confirm, and then it will actually do the deletion.
+
+</details>
+
+但好得多的体验是允许用户撤销这个操作。他们点击删除后，你立刻把他们想删除的条目从 UI 中移除，但同时提示他们有几秒钟时间可以反悔；如果他们什么都没做，说明他们确实想删除，那你再去执行真正的删除操作；否则，如果他们点击撤销，你就把更改恢复回来。这同样是在后台完成操作，只是变成了一种延迟执行的操作，这也自然地引出了我的下一个观点，那就是归档。
+
+<details><summary>Original English</summary>
+
+But a much nicer experience is actually allowing the user to undo that action. So they hit delete, you immediately remove the item they want to delete from the UI, but you tell them like hey, you have like a couple of seconds where you could change your mind, and if they don't do anything, that means you actually want to delete the thing, then you actually implement the operation. Otherwise, if they hit undo, you just bring back the change. So it's kind of like you do the operation in the background as well. It's just kind of a delayed action, which kind of ties into the next point, which is archiving.
+
+</details>
+
+你应该告诉你的 agent，你需要能够归档记录并支持取消归档，因为有时候你想把某个东西彻底从 UI 或者搜索结果中隐藏起来，归档就是最合适的方式。你不应该强迫用户说“如果你不想看到它，就必须把它删掉”。能够归档记录的体验要好得多。所以我认为这是一个绝对应该存在的模式。
+
+<details><summary>Original English</summary>
+
+You should tell your agent you want the ability to archive records and be able to unarchive them because sometimes you want to hide something from the UI completely, or let's say from search results, and archiving would be the way to do it. And you shouldn't force your user to be like well if you don't want to see this, you have to delete it. Any much better experience is just the ability to archive records. So I think it is a pattern that should definitely exist.
+
+</details>
+
+对我来说另一个很重要的点是 URL 状态。你应该让你的 agent 在合理的情况下把状态持久化到 URL 中，这非常有用，因为当你有一个记录列表，想要对它们进行筛选或排序，并且有一堆条件时，把这些状态保存在 URL 里会让你很容易把链接发给别人，这样其他团队成员打开后就能直接看到你希望他们看到的准确视图。
+
+<details><summary>Original English</summary>
+
+Another big one for me is URL state. You should ask your agent to persistate in the URL whenever it makes sense, of course, and it's so useful because whenever you have let's say a list of records and you want the ability to filter or sort them, and you just have a bunch of like conditions, maintaining these things in the URL makes it trivial for you to give them to someone else, and then let's say another team member is just going to be able to see exactly what you want them to see.
+
+</details>
+
+agent 不会开箱即用实现的另一个小细节是无限滚动。我不想在滚动页面时一遍又一遍地点“加载更多”或者“下一页”按钮。数据应该直接加载出来，我不需要点下一页，到了最后只要看到“已经到底了”就行。这是个很小的细节，但当你每天都在使用一个工具时，我觉得它能带来巨大的差别。
+
+<details><summary>Original English</summary>
+
+Now another small detail that agents don't implement out of the box is infinite scroll. I don't want to be clicking on load more over and over and over or like a next page button as I scroll. I should just get the data. I shouldn't need to click next page, and then in the end, I'll just see that oh I've reached the end. It's a very minor thing, but also when you use something every day, I think it makes a huge difference.
+
+</details>
+
+我发现另一个能显著提升输出质量的模式是，明确告诉 agent 在 UI、数据获取、工作方式以及整体结构上，把现有的页面作为参考。这样我只需要定义一次“什么是好的”，然后就能在更多功能中复用它。不过说实话，有时候就算你告诉 agent 去参考页面 X，它还是不一定会遵循，我不知道是不是模型有时候会变笨，但这种事确实会发生。不过总体而言，只要我让 agent 参考现有页面，成功率就会高很多，因为你最终得到的体验也会更一致。当你使用自己的应用时，如果两个部分共享相同的概念，你会觉得“哦，这跟应用的其他部分很搭”。比如如果应用里有两个部分本质上都是支持增删改查的记录列表，那么这两部分就应该几乎一模一样。
+
+<details><summary>Original English</summary>
+
+Now another pattern I found that made the output significantly better is telling the agent explicitly to use existing pages as references when it comes to the UI, the data fetching and how it works, and how the thing is overall structured, and that made it possible for me to essentially define what good looks like once, and then just reuse it for more features. Now to be completely honest, sometimes even when you tell the agent like hey use page X as a reference, sometimes it just doesn't follow it. I don't know if models like get dumber sometimes, but sometimes it does happen. But overall, I would say that my success rate is higher whenever I tell the agent to like well use an existing page as a reference because you also just end up with a more consistent experience. So like as you're using your app, you're like oh this just matches the other part of the app if they both share like the same concept. So like if two parts of the app are essentially lists of records that you can create, update, and delete, and like list, well both of these parts should be pretty much identical.
+
+</details>
+
+### 将偏好封装为 agent skills
+
+这个清单也引出了我的下一个观点，那就是每当你对某些事情有自己的观点或偏好时，就应该把它们封装成 agent skills，这样你的 agent 在构建东西时就会非常紧密地遵循这些 skills。在我构建我们所有内部工具的过程中，我发现自己最常用到三个 agent skills。其中两个与设计工程有关：一个让 UI、排版、布局以及整体错误提示都变得更好；另一个是一组设计工程 skills，专门用来做出更好的动画和类似的效果。
+
+<details><summary>Original English</summary>
+
+This list kind of brings me to my next point, which is whenever you have opinions about something, they should be packaged as agent skills, and then this way your agent whenever it's building something, it will actually follow those skills pretty closely. And as I was building all of our internal tooling, I found myself reaching for three agent skills. Two of them are related to design engineering. So one made it easier to have better UI, better typography, better layouts, as well as like better error messages in general. And the second one was a set of design engineering skills that made it easier to just have better animations and other things like that.
+
+</details>
+
+最后同样重要的是 Railway agent skills。当然，我为 Railway 内部构建的一切都运行在 Railway 上，所有东西都是，包括存储桶、数据库、应用本身、实时服务器等等。为了让 agent 能够高效地配合 Railway 工作并完成所有部署，我们直接给它提供了 Railway agent skills，它就能直接把事情办好。
+
+<details><summary>Original English</summary>
+
+And then last but not least is the Railway agent skills, of course. So like everything that I built for us internally at Railway runs on Railway, of course, like everything. So like buckets, databases, the app itself, the real-time server, everything. And for the agent to effectively work with Railway and be able to deploy everything, we just give it the Railway agent skills, and it was just able to do it.
+
+</details>
+
+### 端到端验证至关重要
+
+当你拥有了所有的 agent skills 和其他一切之后，在我看来，最后一步——也是我认为最重要的一步——是验证。通常当你让 agent 构建某个功能时，它会说“好了，功能我实现了，构建通过，测试通过，一切正常”。但我发现，当你真正去试用的时候，有时候会遇到非常糟糕的体验。所以一旦你建立起了验证闭环，效果简直是天壤之别，因为你能直接看到 agent 说“好，我把这个做出来了，我试了一下，失败了，我现在去修”，然后它就一直这么循环下去，直到最后说“我已经完整测试过了”。当 computer use 变得非常非常强大时，我感受到了这种突破。现在每次我想添加新功能时，我都会在最后直接说“你需要端到端地验证这个功能是否正常工作，实际把基础设施跑起来并做端到端测试”，而 agent 完全有能力做到这一点。你只需要告诉它们就行。一旦你把这些拼图都凑齐了，我敢说你就能快速构建出扎实、可靠且体验一致的内部工具。这就是全部内容。
+
+<details><summary>Original English</summary>
+
+And yeah, so like once you have all of your agent skills and everything, in my opinion, the final step, and I think this the most important step is verification. So the agents typically whenever you ask it to build something, it's going to be like okay I implemented the feature, build pass, test pass, all good, right? But what I found is when you actually try out what happens, you sometimes end up with just like a very broken experience. So once you have like a verification loop in place, it's like a nine-day difference because the agent you can literally see it be like okay I build this thing, I tried it, it failed, I'm going to fix it, and it just keeps going, and then in the end is like okay I fully tested it, and I felt this breakthrough with computer use once it got really, really good, and now everything every time I want to add a new feature, I literally just in the end say well you should verify that the feature works end to end and use it by actually running infrastructure and to test things end to end, and the agents are very capable of doing this. You just have to tell them, and once you have all those pieces, I would say you will end up with solid internal tools that you can build quickly, that work properly and work in a consistent way, and that's it.
+
+</details>
+
+这就是我在构建任何内部工具时都会用到的原则清单。希望你觉得它们有用，但更重要的是，希望这能启发你去构建自己的内部工具——那种手感很好、打磨精良、能带来愉悦感的工具，也希望你也能成为你们公司的 SaaS 层。感谢观看，我们下期再见。
+
+<details><summary>Original English</summary>
+
+This was my list of principles that I use whenever I'm building any internal tools. I hope you found them useful, but more importantly that you're inspired to build your own internal tools that feel good, that are polished and spark joy, and I hope that you too can become your company's SaaS layer. And with that, thank you so much for watching, and I'll see you in the next one.
 
 </details>
