@@ -7,12 +7,11 @@ source: https://www.youtube.com/watch?v=ZZcE0HeO-Hc
 speaker: AI Engineer
 tags:
   - embodied-ai
+  - multimodal-models
   - foundation-models
-  - multi-modal-learning
-  - scaling-laws
-  - robotics
-title: Perceptron 提出具身基础模型：统一多模态感知与控制，利用视频数据替代遥操作
-summary: Perceptron CEO Armen 介绍其“具身基础模型”，旨在统一感知、推理与控制。该模型通过解决稀疏性与上下文膨胀挑战，利用通用视频预训练数据替代昂贵的遥操作数据，并在具身推理任务上展现前沿能力。
+  - ai-research
+title: Perceptron 联合创始人 Armen 阐述具身基础模型：统一感知、推理与控制
+summary: Perceptron 联合创始人 Armen 提出“具身基础模型”概念，旨在统一多模态感知、具身推理与控制。其模型基于 1PB 数据训练，通过数据稀疏混合专家机制解决上下文膨胀，并发现可用视频预训练数据替代遥操作数据的扩展规律。
 insight: ''
 draft: true
 series: ''
@@ -24,20 +23,21 @@ people:
 companies_orgs:
   - Perceptron
   - FAIR
+  - Gemini
   - AI2
 products_models:
   - Mark One
-  - Gemini 3.1 Pro
   - MOMO Act
+  - Gemini 3.1 Pro
+  - Gemini Embodied Reasoning
 media_books: []
 status: evergreen
 prompt_versions:
+  paragraphing: c8d603372ba6
   translation: d7291b321bae
   extractor: aa3af7c424d9
 ---
-### 从 VLM/VLA 到具身基础模型
-
-好，我们开始吧。我是 Armen，Perceptron 的联合创始人兼 CEO。稍后会稍微介绍一下我们做的事情，但今天我主要想讲的是我们的研究立场：我们希望摆脱 VLM、VLA、世界模型之类的区分，走向我们称之为“具身基础模型”（embodied foundation models）的方向。
+好，我们开始吧。我是 Armen，Perceptron 的联合创始人兼 CEO。待会儿我们会稍微介绍一下我们在做什么，但今天我主要想讲的是我们的研究立场：我们希望摆脱对 VLM、VLA、世界模型等种种名词的区分，转向我们称之为“具身基础模型”的东西。
 
 <details><summary>Original English</summary>
 
@@ -45,31 +45,23 @@ Yeah, I guess let's get started. I'm I'm Armin. I'm I'm the co-founder and CEO o
 
 </details>
 
-具体来说，Perceptron 的北极星目标是构建物理 AI 基础能力，让我们能够实时感知、理解物理世界并与之交互。所以我们的北极星使命是连接物理世界和数字世界，本质上意味着我们的目标是：只要有设备、仪器、机器人、
+具体来说，我们在 Perceptron 做的事情，或者说我们的北极星目标，是构建物理 AI 基础，让我们能够实时感知、理解并与物理世界交互。所以，我们的北极星使命其实是连接物理世界与数字世界，从根本上意味着，凡是有设备、仪器、机器人、摄像头或传感器的地方，我们本质上都在那里为它提供智能。具体到“能够感知、能够推理、能够行动”这一范式，我们将其视为传统多模态建模的一种统一。
 
 <details><summary>Original English</summary>
 
-So specifically, what we what we do at Perceptron, kind of our north star really is, we want to be able to build physical AI foundations that give us the ability to perceive, understand, and interact with the physical world in real time. And so, kind of the the north star mission is really to bridge the the physical and digital worlds, fundamentally meaning that our our goal is kind of wherever there is a a device, an instrument, a robot,
+So specifically, what we what we do at Perceptron, kind of our north star really is, we want to be able to build physical AI foundations that give us the ability to perceive, understand, and interact with the physical world in real time. And so, kind of the the north star mission is really to bridge the the physical and digital worlds, fundamentally meaning that our our goal is kind of wherever there is a a device, an instrument, a robot, a camera, a sensor, we're essentially there providing intelligence to it. And specifically, when we talk about this paradigm of being able to perceive, being able to reason, being able to act, we view this as kind of a a unification of traditional multimodal modeling.
 
 </details>
 
-摄像头、传感器，我们就能为它提供智能。具体到“能够感知、能够推理、能够行动”这一范式，我们认为这是传统多模态建模的统一。我之前在 FAIR 工作了六年，当时的目标就是研究如何规模化多模态模型的训练配方。
+我之前在 FAIR 工作了六年，我在那里的目标其实是弄清楚如何扩展多模态模型的训练配方。我们早期开始研究并且在该领域发表了大量论文的方向之一，是早期融合。这个概念是指，你希望尽可能早地引入所有这些模态，而那里真正的复杂性在于，要弄清楚怎样才能真正恰当地表征所有不同的模态，无论是在输入端还是在你希望整体表征的输出端。
 
 <details><summary>Original English</summary>
 
-a camera, a sensor, we're essentially there providing intelligence to it. And specifically, when we talk about this paradigm of being able to perceive, being able to reason, being able to act, we view this as kind of a a unification of traditional multimodal modeling. So I came from Fair. I was there for six years, and and and my target there was really to try to figure out how to scale up recipes for multimodal models.
+So I came from Fair. I was there for six years, and and and my target there was really to try to figure out how to scale up recipes for multimodal models. And so, one of the early things that we we started working on, and we've published a lot in this domain, was around early fusion. So this concept that you want to bring in all these modalities as early as you can, and and the real complexity there is trying to figure out what is the correct way to actually properly represent all the different modalities, both on the input and on on the output that you want to be able to represent holistically.
 
 </details>
 
-所以我们早期开始做、并且在这个领域发表了很多论文的一个方向是早期融合（early fusion）。这个理念是尽量在早期就把所有模态引入进来，而真正的难点在于弄清楚如何正确地表示所有不同的模态——无论是输入端还是输出端，都能进行整体性的表示。
-
-<details><summary>Original English</summary>
-
-And so, one of the early things that we we started working on, and we've published a lot in this domain, was around early fusion. So this concept that you want to bring in all these modalities as early as you can, and and the real complexity there is trying to figure out what is the correct way to actually properly represent all the different modalities, both on the input and on on the output that you want to be able to represent holistically.
-
-</details>
-
-提到多模态模型时，大家想到的可能是 VLM。它能够接收图像、视频和一些文本，然后输出一些文本。它还有一些变体，比如 ER 模型，也就是具身推理模型（embodied reasoning models），能够输出一些定位点（grounding points），在空间理解或推理上表现更好一些。
+所以，当我提到多模态模型时，大家可能会想到 VLM。它能够接收一些图像、视频和文本，然后本质上输出一些文本。这其中也有一些变体，比如 ER 模型（具身推理模型），它们也许能输出一些定位点，在空间理解或推理方面做得稍微好一点。
 
 <details><summary>Original English</summary>
 
@@ -77,7 +69,7 @@ And so, VLMs have kind of became the when I talk about multimodal models, you pr
 
 </details>
 
-然后还有 VLA 这样的模型，把输出域从单纯的文本扩展到了动作。传统上，它们当然还是继续基于标准的 VLM 骨干网络构建的。虽然也有一些尝试想从 VLM 迁移到世界模型或世界动作模型之类的方向，但目前还没有特别丰硕的成果。
+然后我们还有像 VLA 这样的模型，把输出域从单纯的文本扩展到了现在的动作。当然，传统上它们依然是构建在标准的 VLM 骨干网络之上的。虽然也有一些尝试试图从 VLM 迁移到世界模型或世界动作模型之类的东西，但目前还没有什么特别丰硕的成果。
 
 <details><summary>Original English</summary>
 
@@ -85,7 +77,7 @@ Then we have things like VLAs that extend kind of the output domain apart from j
 
 </details>
 
-再往后就是更有趣、更复杂的多模态模型变体，比如世界模型，它本质上是根据一些输入来输出视频，输入可以是图像或视频，也可以是图像、视频加动作。我要讲的最后一点是最近提出的一个概念，我们称之为语义世界模型（semantic world models），也就是它不真正输出什么东西，而是学习某种我们认为对未来有用的表示。
+接着我们会进入一些更有趣、更复杂的多模态模型变体，比如世界模型，它本质上是从某些输入输出视频，输入可以是图像或视频，或者老实说，也可以是图像、视频和动作。我要讲的最后一点是一个比较新的东西，我们称之为语义世界模型，它其实并不真正输出什么，而是学习某种你认为在未来会有用的表征。
 
 <details><summary>Original English</summary>
 
@@ -93,7 +85,7 @@ And then we get into kind of more interesting and complex variants of multimodal
 
 </details>
 
-我们理解的具身基础模型，实际上是一种框架，让你能够在同一个模型里同时完成标准感知、具身推理，以及控制的北极星目标。也就是说，能够在输入端跨不同感官模态进行推理，同时在输出端完成我刚才提到的绝大部分任务，全都统一在一个单一的模型中。
+我们所理解的具身基础模型，实际上是一个让你能够在同一个模型内同时完成标准感知、具身推理以及控制这一北极星目标的框架。也就是能够在输入端跨不同感官的模态进行推理，并在输出端做到我刚才提到的大部分事情，全部在同一个统一的模型中完成。
 
 <details><summary>Original English</summary>
 
@@ -101,316 +93,242 @@ What we kind of view as an embodied foundation model is actually a framing that 
 
 </details>
 
-### 挑战一：稀疏性与自然感知目标
+### 两个核心研究挑战
 
-接下来我很快讲两个挑战，这些是我们面临的基础研究挑战，我也会谈谈我们公司是怎么应对的，以及其他团队都在做什么。首先是纯视频建模的问题，比如一小时的视频。根据表示方式的不同，进来的视觉 token 可能有大约一百万个。
+接下来我快速讲两个挑战，这些是我们面临的基础性研究挑战，我也会讲讲我们公司是如何应对的，以及这个领域的其他人是怎么做的。第一件事是，纯粹想象一下你要对视频建模，比如一小时的视频。根据表征方式的不同，输入进来的视觉 token 可能有一百万个。但事实是，其实并没有任何你可以有效利用的真实标签。所以你可以做一些事情，当然人们也确实这么做了，比如提取字幕、从视频预测字幕，或者合成标注一些帧、向它提一些问题，但结果发现这其实是一种巨大的浪费。你想想输入到模型里的东西：输入了一百万个 token，但你本质上只在输入 token 的大约 0.2% 上计算损失。
 
 <details><summary>Original English</summary>
 
-And so, very quickly, I'm going to talk about two challenges, and these are kind of fundamental research challenges that we face, and I'll talk about kind of how our company has approached this, and and and what other folks are doing in here as well. So the very first thing is think about purely if you're going to try to model something like video, like one hour of video. Depending on the representation, you might have something like one million visual tokens that are coming in.
+And so, very quickly, I'm going to talk about two challenges, and these are kind of fundamental research challenges that we face, and I'll talk about kind of how our company has approached this, and and and what other folks are doing in here as well. So the very first thing is think about purely if you're going to try to model something like video, like one hour of video. Depending on the representation, you might have something like one million visual tokens that are coming in. The truth is is that there's not actually any ground truth that you can use effectively, right? So you can do things like, and people have done this, of course, like pull out the transcripts, predict the transcripts from the video, or or maybe synthetically label some frames, ask it some questions, and it turns out that this is kind of a humongous waste, right? So if you think about what's going into your model, you have one million tokens going in, and you're essentially calculating a loss on something like you know 0. 2 percent of all the tokens that are going in.
 
 </details>
 
-但事实上，并没有什么真实标签（ground truth）能让你有效利用。当然大家也做过一些事情，比如提取字幕、从视频预测字幕，或者合成一些帧的标签、问它一些问题，但结果证明这是一种巨大的浪费。
+所以这在根本上是有问题的，而且事实是，无论你用什么办法试图解决这个问题，你本质上都在注入错误的训练信号。这个信号要么太稀疏，要么太人工合成，要么太缺乏区分度。因此，除了合成增强之外，还有人提出：那我们预测每一个像素吧。确实，这是一个非常密集的信号，但它对注意力的分配其实非常糟糕。你是在把一个背景像素和夹爪尖端、接触点、具体故障或物理规律当作同等重要的东西来处理。
 
 <details><summary>Original English</summary>
 
-The truth is is that there's not actually any ground truth that you can use effectively, right? So you can do things like, and people have done this, of course, like pull out the transcripts, predict the transcripts from the video, or or maybe synthetically label some frames, ask it some questions, and it turns out that this is kind of a humongous waste, right?
+And so this is very fundamentally problematic, and and and the truth is is any way you try to figure out how to fix this, you're essentially injecting a wrong training signal. Either the signal is too sparse, it's too synthetic, or it's too indiscriminate. And so approaches beyond just synthetic enrichment have been well, let's predict every single pixel. I mean, true, this is a very dense signal, but it actually very poorly allocates attention. There's you know you're comparing a you're treating a background pixel with the same degree of importance as you're treating a gripper tip or the contact points or the specific failures or the physics.
 
 </details>
 
-你可以想想输入到模型里的东西：进来一百万个 token，而你本质上只是在其中大约 0.2% 的 token 上计算损失。这从根本上就是有问题的。不管你怎么想办法去修补，本质上都是在注入错误的训练信号：要么信号太稀疏，要么太合成化，要么太无差别。
+所以我们在 Perceptron 做的——这也是我们的一些核心知识产权——是思考一个自然的感知目标应该是什么样的。具体来说，我怎样才能以一种非常自动化的方式，预测那些我们认为在未来会很重要的感知信息？举个例子，你可能会硬编码这样的规则：如果你有一个机械臂，那么夹爪尖端就是一个非常有用的感知信息，可以预测它在未来的状态。人们已经开始这么做了，比如 AI2 的 MOMO Act 团队就这么做了，还有其他 VLA 也这么做了，但这仍然是一个硬编码的感知目标。
 
 <details><summary>Original English</summary>
 
-So if you think about what's going into your model, you have one million tokens going in, and you're essentially calculating a loss on something like you know 0. 2 percent of all the tokens that are going in. And so this is very fundamentally problematic, and and and the truth is is any way you try to figure out how to fix this, you're essentially injecting a wrong training signal. Either the signal is too sparse, it's too synthetic, or it's too indiscriminate.
+And so what we do kind of at Perceptron is, and this is kind of some of our core IP, is we think about what does a natural perceptive objective look like. So specifically, how can I predict a percepts that we think will matter in in the future in a very very automatic way? So as an example, you might hardcode something like, well, if you have a robotic arm, well, the the the tip of the grippers turns out to be a very useful percept that you can predict into the future. And folks have started doing this, like the MOMO Act folks from AI2 have done this. There are other VLAs that have done this, but this is still a hard coded percept.
 
 </details>
 
-除了合成数据增强之外，还有一种方法是预测每一个像素。这确实是一个非常稠密的信号，但它的注意力分配非常糟糕。你是在把一个背景像素和夹爪尖端、接触点、具体故障或物理规律当作同等重要的东西来处理。
+所以问题是，你能不能找到一种自动化的方法，让模型在语义上学会这个非常独特的目标？事实是，我们已经找到了一种方法。我们不会在这里分享具体怎么做，但这只是提示一下我们是如何处理稀疏性问题的。
 
 <details><summary>Original English</summary>
 
-And so approaches beyond just synthetic enrichment have been well, let's predict every single pixel. I mean, true, this is a very dense signal, but it actually very poorly allocates attention. There's you know you're comparing a you're treating a background pixel with the same degree of importance as you're treating a gripper tip or the contact points or the specific failures or the physics.
+So the question is, can you figure out an automatic way that the model semantically is able to learn this very unique objective? And the truth is, we have figured out a way. We're not going to share how we do it here, but this is just kind of hinting at how we approach the the problem of of sparsity.
 
 </details>
 
-所以我们在 Perceptron 做的——这也是我们核心 IP 的一部分——是思考什么才是自然的感知目标（natural perceptive objective）。具体来说，我如何以一种非常自动化的方式，去预测我们认为在未来会很重要的感知信息（percepts）？举个例子，如果你有一个机械臂，你可以硬编码一个规则：夹爪尖端是一个非常有用的感知信息，可以预测它在未来的状态。
+我们花了很多时间关注的第二个核心问题是上下文膨胀。如果你有全天候开启的摄像头，如果你有不一定等待、不会停下来的机器人，你本质上就必须对非常非常长的 token 序列进行推理，而文本相对密集，视频相对稀疏。所以问题是，有没有架构上的突破，能让你原生地处理这个问题，而不是仅仅在某种人工合成的层面上想办法去修复这种不平衡？
 
 <details><summary>Original English</summary>
 
-And so what we do kind of at Perceptron is, and this is kind of some of our core IP, is we think about what does a natural perceptive objective look like. So specifically, how can I predict a percepts that we think will matter in in the future in a very very automatic way? So as an example, you might hardcode something like, well, if you have a robotic arm, well, the the the tip of the grippers turns out to be a very useful percept that you can predict into the future.
+The the second core problem that we've spent a lot of time focusing on is is context bloat. So if you have always on cameras, if you have robots that don't necessarily wait, they don't stop, you're essentially having to reason over a very very long very long amount of tokens, and and so text is relatively dense, and video is relatively sparse. And so the question is, are there architectural breakthroughs that are there in order for you to be able to deal with this problem problem natively, rather than just trying to on some synthetic level figure out how to fix this imbalance?
 
 </details>
 
-大家也已经开始这么做了，比如 AI2 的 MOMO Act 团队做过，还有其他一些 VLA 也做过，但这依然是硬编码的感知信息。所以问题是，你能不能找到一种自动的方法，让模型在语义上自己学会这种非常独特的目标？事实上，我们已经找到了方法。我们今天不会在这里分享具体怎么做，但这只是提示一下我们是如何处理稀疏性问题的。
+有几件事可以做。一个核心的第一性原理是，你需要开始把不同的模态当作完全不同的东西来训练。你不能把文本 token 当成和图像 token、音频或视频 token 一样的东西。所以你可以开始考虑关注空间压缩或 token 压缩。人们会做一些非常笨的办法，我们一开始也是从这些笨办法开始的，而且它确实有效。你可以考虑对视频或图像中的 patch 级表征取平均，然后就能获得一些有意思的压缩率，高达 10 倍。但这仍然相对像是一种权宜之计，目前还没有被广泛采用的架构方法来真正解决这个问题。
 
 <details><summary>Original English</summary>
 
-And folks have started doing this, like the MOMO Act folks from AI2 have done this. There are other VLAs that have done this, but this is still a hard coded percept. So the question is, can you figure out an automatic way that the model semantically is able to learn this very unique objective? And the truth is, we have figured out a way. We're not going to share how we do it here, but this is just kind of hinting at how we approach the the problem of of sparsity.
+And so there's a couple things that you can do. One kind of core first principle is you need to start training different modalities as completely different. So you can't treat text tokens as the same as image tokens as the same as audio or or video tokens. So one thing that you can start thinking about doing is focusing on spatial compression or token compression. And people do really dumb things, and we started off doing the dumb things, and it does work. You can start thinking about averaging, you know, patch wise representations across a video or an image, and you can start getting some interesting compression rates, you know, up up up to 10x. But still, this is relatively of a hack, and there's there's not you know well used architectural methods to actually solve this.
 
 </details>
 
-### 挑战二：上下文膨胀与稀疏路由
-
-我们花了很多时间关注的第二个核心问题是上下文膨胀（context bloat）。如果你有常开的摄像头，有不会停下来等待的机器人，你本质上就需要在非常非常长的 token 序列上进行推理。文本相对稠密，而视频相对稀疏。
+所以在过去几个月里，我们发布了我们认为可以用来应对不同程度稀疏性的方法，那就是让模型自己决定它应该看哪些 token、不应该看哪些 token。我们发布了数据稀疏混合专家模型（data sparse mixture of experts）论文，它本质上让你能够做到这一点。模型里有一个路由器，让它能够实际预测应该输入哪些 token、应该跳过哪些 token，而且让我们能够在所有不同的层中几乎免费地做到这一点。
 
 <details><summary>Original English</summary>
 
-The the second core problem that we've spent a lot of time focusing on is is context bloat. So if you have always on cameras, if you have robots that don't necessarily wait, they don't stop, you're essentially having to reason over a very very long very long amount of tokens, and and so text is relatively dense, and video is relatively sparse.
+So what we've done in in the last couple of months, we've released what we think is our approach to dealing with varying degrees of sparsity, which is just let the model figure out what tokens it should look at and what tokens it shouldn't look like. And so we released our data sparse mixture of experts paper, which essentially allows you to do this. It allows the model. Well, there's a router in the model allows it to actually predict what token I should input, what token I should skip, and it allows us to do it kind of for free through all the different layers.
 
 </details>
 
-所以问题是，有没有什么架构上的突破，能让你从原生层面解决这个问题，而不是仅仅在合成层面去想办法修复这种不平衡？有几件事可以做。一个核心的第一性原理是，你需要开始把不同的模态完全分开训练。你不能把文本 token、图像 token、音频或视频 token 当成一样的东西。
+结果发现，如果你只是让模型自己去学，不强行硬编码任何重大的架构先验，模型真的能学会。如果你把我们模型使用的数据稀疏计算可视化，你会发现模型天生就学会了开始关注信息密度非常高或与任务相关的信息。在右上角，你可以看到模型决定聚焦在图表上，其实作为人类，你也会放大去看这个图表，因为这很可能是图中最有意思的地方。而且事实证明，甚至与任务相关的计算分配也会发生。
 
 <details><summary>Original English</summary>
 
-And so the question is, are there architectural breakthroughs that are there in order for you to be able to deal with this problem problem natively, rather than just trying to on some synthetic level figure out how to fix this imbalance? And so there's a couple things that you can do. One kind of core first principle is you need to start training different modalities as completely different. So you can't treat text tokens as the same as image tokens as the same as audio or or video tokens.
+And it turns out that if you just let the model learn, if you're not actually hardcoding any significant architectural priors, the model actually does learn. So if you end up visualizing the data sparse compute that our models use, you actually see that our models innately learn to start focusing on very high density information or task relevant information. So in in upper right, you can kind of see that the model decides to focus in on the graph, which actually you as a human would also kind of zoom into because this is likely what's interesting within the figure. And it turns out that even task dependent task dependent allocation ends up happening as well.
 
 </details>
 
-所以你可以开始考虑空间压缩（spatial compression）或 token 压缩。大家会做一些很笨的事，我们一开始也做过那些笨事，而且确实管用。你可以考虑对视频或图像按 patch 做平均表示，这样能拿到一些不错的压缩率，最高能到 10 倍。
+所以如果你看左下角，如果你只是问一个非常笼统的问题，你会看到注意力图遍布整张图片，模型根本不知道如何恰当地分配计算。与此同时，如果你让它去做类似“分割出所有水果”的任务，你可以看到它会把更多的 token 分配给它认为是水果的 token。这是我们使用并发表的一个非常巧妙的技巧，其他人也开始使用类似的思路：在架构中嵌入有用的先验来处理不同模态之间的稀疏性不平衡，但又不能太生硬，以免模型无法原生地进行学习。
 
 <details><summary>Original English</summary>
 
-So one thing that you can start thinking about doing is focusing on spatial compression or token compression. And people do really dumb things, and we started off doing the dumb things, and it does work. You can start thinking about averaging, you know, patch wise representations across a video or an image, and you can start getting some interesting compression rates, you know, up up up to 10x.
+So if you look at the bottom left, if you just ask you know very very general question, you're kind of going to see an attention graph that is throughout the whole image. So the model just doesn't know what the proper way to allocate compute is. At the same time, if you ask it to do something like you know segment out all the fruit, you can see that it's going to allocate more tokens to what it thinks are fruit tokens. And so this is a very nice and clever trick that that we use and we've published, and and other folks are starting to use around embedding priors into the architecture that are useful to deal with the sparsity imbalances of your modalities, but not too harsh to the point that the models aren't actually learning natively.
 
 </details>
 
-但这终究还是个权宜之计，目前还没有被广泛采用的架构方法能真正解决这个问题。过去几个月里，我们发布了我们认为用来应对不同稀疏度的方法，那就是让模型自己决定该看哪些 token、不该看哪些 token。为此我们发表了数据稀疏混合专家（data sparse mixture of experts）论文，本质上就是做这件事的。
+### 具身基础模型与 agentic 检测
+
+我们把所有这些结合在一起，大家可能已经看到了那次发布，几周前我们本质上发布了我们的模型，也就是我们认为的第一个具身基础模型。这个模型相对于 Gemini 3.1 Pro 处于前沿水平，实际上比 Gemini Embodied Reasoning 更好，而且便宜了大约 15 倍。它本质上是在我们收集的一个 1PB 的数据集上训练的，涵盖了一切内容，从互联网抓取到我们自己的定制中期训练配方和合成数据管线。
 
 <details><summary>Original English</summary>
 
-But still, this is relatively of a hack, and there's there's not you know well used architectural methods to actually solve this. So what we've done in in the last couple of months, we've released what we think is our approach to dealing with varying degrees of sparsity, which is just let the model figure out what tokens it should look at and what tokens it shouldn't look like. And so we released our data sparse mixture of experts paper, which essentially allows you to do this.
+And so kind of we we put all this together, and you guys might have seen the release, but we essentially released our our our model, which was what we consider to be the first embodied foundation model a couple weeks ago. And this model is essentially frontier with respect to Gemini 3. 1 Pro. It's actually better than Gemini embodied reasoning, and it's something like 15 times cheaper, and it's essentially trained on this one petabyte dataset that we've collected across literally everything. It's a from from internet crawls to to our own custom mid training recipes or synthetic data pipelines.
 
 </details>
 
-模型里有一个路由器（router），能够预测应该输入哪些 token、跳过哪些 token，而且让我们能够在所有不同层中“免费”做到这一点。事实证明，如果你让模型自己去学，不硬编码太多显著的架构先验，模型真的能学会。
+我们拥有这 1PB 的数据，跨越文本、图像、视频和轨迹，而且这些轨迹可以非常通用，可以是桌面操作轨迹，也可以是玩视频游戏的轨迹。事实证明，一旦你开始做这些事情，非常有趣的性质就会涌现出来。
 
 <details><summary>Original English</summary>
 
-It allows the model. Well, there's a router in the model allows it to actually predict what token I should input, what token I should skip, and it allows us to do it kind of for free through all the different layers. And it turns out that if you just let the model learn, if you're not actually hardcoding any significant architectural priors, the model actually does learn.
+We have this one one petabyte of data across text, images, videos, trajectories, and these trajectories can be very very general. It could be desktop use trajectories. It can be playing a video game trajectory. And it turns out that once you start doing these things, very interesting properties end up emerging.
 
 </details>
 
-如果你把模型使用的数据稀疏计算可视化出来，就会看到模型本能地学会了聚焦在信息密度非常高或者与任务相关的区域。在右上角可以看到，模型决定聚焦在图表上，而你作为人类其实也会放大去看这里，因为这很可能就是这张图里最有趣的部分。
+我们看到的最大的一个性质——事后看来其实很明显——是你实际上可以开始把经典的计算机视觉任务看作是一个 agentic 任务。在这个例子里，我们本质上把目标检测重构为了一个 agentic 任务。我们的模型可以写代码，它可以请求放大到特定区域，它可以调整对比度。大家可以在这里看到，这是一个非常难的问题，我觉得 Reddit 上甚至有一个专门的版块，就是让大家在图片里找非常难找的物体，而我们的模型本质上能做得非常好，而且是以一种 agentic 的方式完成的。
 
 <details><summary>Original English</summary>
 
-So if you end up visualizing the data sparse compute that our models use, you actually see that our models innately learn to start focusing on very high density information or task relevant information. So in in upper right, you can kind of see that the model decides to focus in on the graph, which actually you as a human would also kind of zoom into because this is likely what's interesting within the figure.
+And so the the biggest property that we kind of saw, which is kind of obvious in retrospect, is that you can actually start thinking of doing classical CV tasks as being an agentic task. And so in this case, we essentially reframe detection as an agentic task. So our model can you know write code. It can it can ask to zoom in into specific portions. It can change the contrast, and you can actually see here this is a very hard problem. I think there's a whole Reddit subreddit of these problems of trying to find very hard objects in images, and our models essentially do this very well, but they do this in an agentic sense.
 
 </details>
 
-而且它甚至还能实现任务相关的分配。看左下角，如果你只问一个非常笼统的问题，注意力图会分散在整张图像上，因为模型不知道该怎么合理分配算力。
+所以这不是那种经典的“检测这一个框”。这是模型实际自己决定需要把图片切片、需要改变对比度，它在这里提出了一个框，在这里增加了对比度，然后找到了那只鸟。再次强调，这非常难，甚至对非常擅长感知任务的人类来说，这也是件相对困难的事。而这一切都源于拥有一个原生的具身模型，它真正理解如何去看待不同的模态。
 
 <details><summary>Original English</summary>
 
-And it turns out that even task dependent task dependent allocation ends up happening as well. So if you look at the bottom left, if you just ask you know very very general question, you're kind of going to see an attention graph that is throughout the whole image. So the model just doesn't know what the proper way to allocate compute is.
+So this isn't the this isn't a classical you know detect this one box. This is the model actually deciding that it needs to tile things up, it needs to change the contrast, it proposes a box here, and here it yeah increases contrast, and it can find the bird. So again, very hard to do if if like even for a human, and humans are very good at perceptive tasks, this is a relatively tough thing to do. And this all comes from just having natively embodied models that actually understand how to look at different modalities.
 
 </details>
 
-但同时，如果你让它把所有水果都分割出来，就能看到它会把更多 token 分配给它认为是水果的区域。这是我们采用并发表的一个非常巧妙的技巧，其他人也开始用了：在架构中嵌入一些先验，用来处理模态之间的稀疏度不平衡，但又不能太僵化，以免妨碍模型原生学习。
+接着往下说，这和机器人领域通用的物理 AI 立场有什么关系？我从 GDM 团队那里“借”了这张幻灯片。我们开始在机器人 agentic 系统中看到一种分离，也就是我们所谓的具身推理模型（或编排器）与触觉策略模型之间的分离。你可以想象这样一个问题：如果我要做一杯咖啡，这需要三分钟，那么一种做法是强行让我整个 VLA 去弄清楚怎么完成这个单独的任务；另一种做法是，我可以有一个编排器模型把任务拆解成子任务，然后上面运行着一个触觉控制策略。在纯 VLA 和这种 agentic 系统之间存在一个完整的光谱。但我主要想强调的是，具身推理实际上是一个非常有趣且复杂、尚未被解决的问题。
 
 <details><summary>Original English</summary>
 
-At the same time, if you ask it to do something like you know segment out all the fruit, you can see that it's going to allocate more tokens to what it thinks are fruit tokens. And so this is a very nice and clever trick that that we use and we've published, and and other folks are starting to use around embedding priors into the architecture that are useful to deal with the sparsity imbalances of your modalities, but not too harsh to the point that the models aren't actually learning natively.
+And so, following up, kind of how does this relate to the general physical AI stance around robotics? So I kind of stole this slide from from GDM folks. And so one thing we we're starting to see from kind of robotics agentic systems is this separation between what we call kind of embodied reasoning models or orchestrators and tactile policy models. So you can think of problems as like you know if I have a if I'm making coffee and that takes me three minutes to do, I mean, one thing I can do is try to force my whole you know VLA to try to figure out how to do this individual task, or what I can use, I can have an orchestrator model that breaks up this tasks into subtasks, and there's a tactile control policy that's running on top, and there's kind of a full spectrum between you know full VLA only all the way to this kind of agentic system. But the main thing I'm trying to highlight is that embodied reasoning is actually a very interesting and complex problem that is yet to be solved.
 
 </details>
 
-### 具身基础模型发布与 agent 能力
-
-我们把所有这些东西整合在一起，大家可能已经看到发布了：几周前我们发布了我们认为是第一个具身基础模型的产品。这个模型基本上达到了 Gemini 3.1 Pro 的前沿水平，在具身推理上甚至比 Gemini 更强，而且成本大约便宜 15 倍。它本质上是在我们收集的 1 PB 数据集上训练出来的，涵盖了一切内容。
+话虽如此，我们的模型在具身推理上依然处于前沿，而且正因为处于前沿，我们开始看到一些以前从未见过的非常酷的东西。这是一个具体的例子，做非常复杂的第一视角——不对，不是第一视角，这是机器人数据标注。你可以看到模型在这里跳来跳去，查看视频的不同部分，进行剪辑，判断字幕是否正确，并进行自我验证。我们能做到这一切，是因为 AR 模型速度很快，而且比市面上的其他东西都便宜得多。如果你试图用 Gemini 来做这个，这段视频可能会花掉你几美元，而用我们的模型，大概只需要几美分。这一切都源于拥有我们以前在其他模型上从未见过的前沿具身推理能力。
 
 <details><summary>Original English</summary>
 
-And so kind of we we put all this together, and you guys might have seen the release, but we essentially released our our our model, which was what we consider to be the first embodied foundation model a couple weeks ago. And this model is essentially frontier with respect to Gemini 3. 1 Pro. It's actually better than Gemini embodied reasoning, and it's something like 15 times cheaper, and it's essentially trained on this one petabyte dataset that we've collected across literally everything.
+That being said, our models continue to be frontier on embodied reasoning, and because they're frontier, we start seeing really cool things that we haven't seen before. Here's a concrete example of doing very complex egocentric or not egocentric, but this is robotic data annotation, and you can kind of see here the model is jumping around, looking at different portions of the video, you know, clipping it, figuring out whether or not the captions are correct, self verifying, and we can all do this because AR models are fast. They're significantly cheaper than anything else that's out there. So if you try to do this with Gemini, this video would probably cost you a couple of dollars, or for us, it's probably in the cents. And these all kind of emerge from being able to have these frontier embodied reasoning capabilities that we just previously have not seen from other models.
 
 </details>
 
-从互联网抓取数据，到我们自己的定制中期训练配方和合成数据流水线，我们有 1 PB 的数据，跨越文本、图像、视频和轨迹（trajectories），而且这些轨迹非常通用，可以是桌面操作轨迹，也可以是玩视频游戏的轨迹。事实证明，当你开始这样做之后，一些非常有趣的性质就会涌现出来。
+### 扩展律与视频预训练数据替代
+
+好，接下来我可能会分享我们取得的最大研究突破，我想未来几周我们会在 Twitter 上分享更多内容。我们发现的一件事是，我们发现了具身基础模型的新扩展律。我再强调一下，这些模型可以联合进行基于控制的训练、轨迹训练、感知训练和具身推理训练。如果你能弄清楚如何恰当地把所有这些混合在一起，以及该使用什么正确的目标，你实际上就会开始看到以前可能从未见过的非常有趣的杠杆。
 
 <details><summary>Original English</summary>
 
-It's a from from internet crawls to to our own custom mid training recipes or synthetic data pipelines. We have this one one petabyte of data across text, images, videos, trajectories, and these trajectories can be very very general. It could be desktop use trajectories. It can be playing a video game trajectory. And it turns out that once you start doing these things, very interesting properties end up emerging.
+Um, okay, probably going to share the the biggest research breakthrough that we've had, and I think we'll we'll share more of this in upcoming weeks, probably on Twitter. But one thing that we found is we've we've we've discovered new scaling laws for embodied foundation models. So these are models again that you can jointly do control based training, you can do trajectory training, you can do perceptive training, you can do embodied reasoning training. If you just figure out what the right way to mix this all together is and the right objectives to use, you actually start seeing very interesting levers that you maybe previously haven't been able to see before.
 
 </details>
 
-我们看到的最明显——事后看也觉得很理所当然——的一个性质是，你可以开始把经典的计算机视觉任务当作 agent 任务来做了。在这个例子里，我们把目标检测重新定义为 agent 任务。我们的模型可以写代码，可以要求放大特定区域，可以调整对比度，你可以在这里看到这是一个非常难的问题。
+我要讲的这个具体杠杆，是能够用通用的视频预训练数据去换取遥操作数据。大家都知道，遥操作数据非常昂贵，大约是每小时 100 美元这个量级。同样花 100 美元，我可以收集多得多的视频预训练数据。所以这张图展示的是：如果你只训练纯 VLA、纯策略，你会有这样一条带状区域。你确实仍然有扩展律，增加更多遥操作数据确实能带来收益。但即便如此，这种收益也不如你真正训练这些统一的具身基础模型来得显著。图中下半部分展示的就是这个。我们得到的那个非常酷的杠杆是：如果你有 10 倍多的视频预训练数据，你本质上可以把遥操作数据减少到 1/10。目前在我们公司拥有的计算量下，这个规律一直成立，我们也会继续推进，看看能把这些具身基础模型推到多远。
 
 <details><summary>Original English</summary>
 
-And so the the biggest property that we kind of saw, which is kind of obvious in retrospect, is that you can actually start thinking of doing classical CV tasks as being an agentic task. And so in this case, we essentially reframe detection as an agentic task. So our model can you know write code. It can it can ask to zoom in into specific portions. It can change the contrast, and you can actually see here this is a very hard problem.
+So the concrete lever that I'll talk about is this ability to trade this ability to trade general video pre-training data for teleop data. So kind of as we know, teleop data is very expensive. It's on the orders of you know 100 dollars per hour of data for 100 you know dollars. I can collect significantly more video pre-training data, and so what this graph is showing is that if you're just training pure VLAs, pure policies, there's this band that you have. So you do actually still have scaling laws. So you do get benefits from more more teleop data. That being said, the benefits are not as substantial as if you are really training these unified embodied foundation models. And so this is what kind of the bottom bottom half of the graph is, and the really cool kind of lever that we get is you can essentially trade 10x less teleop data if you have 10x more video pre-training data, and so far this is kind of held for the amount of compute that our company has, and it will be continuing to to kind of push the fold on how far you can push these embodied foundation models.
 
 </details>
 
-我记得 Reddit 上专门有个板块，全是这种在图像里找极难发现物体的题目。我们的模型在这方面做得非常好，但它是以 agent 的方式做的。这不是经典的那种直接检测一个框，而是模型自己决定需要分块查看、需要改变对比度，它先在这里提出一个框，然后提高对比度，最后找到了那只鸟。
+这里有几段策略的视频，希望几周后我们会开源其中一个较小的模型。这些全部原生运行在同一个模型里，它能够通过具身推理来弄清楚任务，同时实际上也在输出控制 token。你可以看到它还有点抖动，但没关系，希望扩展规模后能解决这个问题。你实际上可以看到一些以前我认为纯 VLA 很难完成的非常复杂的任务。如果你看右边的视频，这要求模型真正读出书名，知道这本书属于什么类型，然后把它正确地放进对应的箱子里。这其实是一个介于感知和控制之间的多步骤任务，如果你有一个纯端到端的控制模型，它根本不知道自己为了完成任务需要完成哪些不同的感知子任务，那就非常非常难做到。
 
 <details><summary>Original English</summary>
 
-I think there's a whole Reddit subreddit of these problems of trying to find very hard objects in images, and our models essentially do this very well, but they do this in an agentic sense. So this isn't the this isn't a classical you know detect this one box. This is the model actually deciding that it needs to tile things up, it needs to change the contrast, it proposes a box here, and here it yeah increases contrast, and it can find the bird.
+So here's a couple of videos of of a policy that hopefully we'll we'll we'll open source one of the smaller models in a couple of weeks, but this is all running natively within a single model that is capable of doing the embodied reasoning in order to figure out the task. Actually, is outputting control tokens. You can see it's a little bit jittery, but that's okay. Hopefully, we'll be figured out at scale, and you can actually see very complex tasks that previously I think would be really tough for pure VLAs to do. So I think if you look at the right hand video, this is requiring the model to actually read the title of the book, have the knowledge about what type of book this is, and then properly allocated within one of the bins. So this is actually a multi-step task between perception and control that is really really tough to do if you have a kind of a pure end-to-end control model that is not aware of the different perceptive tasks that it needs to accomplish in order to do this task.
 
 </details>
 
-再说一次，这就算对人类来说也很难——而人类在感知任务上已经非常强了。这一切都源于我们拥有原生的具身模型，它真正理解如何去看不同的模态。那么顺着往下讲，这和整个物理 AI 在机器人领域的大方向有什么关系？我从 GDM 团队那里“偷”了这张幻灯片。
+是的，这很酷。它开箱即用的零样本表现也相当不错，所以我们很期待在几周后，大概 7 月份的某个时候，把它交到大家手上。
 
 <details><summary>Original English</summary>
 
-So again, very hard to do if if like even for a human, and humans are very good at perceptive tasks, this is a relatively tough thing to do. And this all comes from just having natively embodied models that actually understand how to look at different modalities. And so, following up, kind of how does this relate to the general physical AI stance around robotics? So I kind of stole this slide from from GDM folks.
+Yeah, it's pretty cool. It also works zero shot relatively well out of the box, so we're excited to get this in the hands of folks in in a couple of weeks, sometime in July.
 
 </details>
 
-我们在机器人 agent 系统中开始看到一种分离：一边是具身推理模型（或者叫编排器 orchestrators），另一边是触觉策略模型（tactile policy models）。可以这样想：如果我要做一杯咖啡，需要三分钟，一种做法是强迫整个 VLA 自己去弄清楚怎么完成这个任务；另一种做法是，
+好，我会留出几分钟时间给大家提一些通用问题。如果大家感兴趣，欢迎联系我们。我们公司做的一件很酷的事情是，我们会向有限的一批合作伙伴开放 Mark One 权重的访问权限，也就是我们更大规模的具身基础模型权重。所以发邮件给我，或者在 Twitter 上私信我，怎么方便怎么来。好，还有几分钟，大家可以提问。
 
 <details><summary>Original English</summary>
 
-And so one thing we we're starting to see from kind of robotics agentic systems is this separation between what we call kind of embodied reasoning models or orchestrators and tactile policy models. So you can think of problems as like you know if I have a if I'm making coffee and that takes me three minutes to do, I mean, one thing I can do is try to force my whole you know VLA to try to figure out how to do this individual task, or what I can use,
+Um, yeah, going to leave a couple of minutes for for for general questions, but if you guys are interested, let's let's connect. So one cool thing that we do with our company is we actually for a limited set of partners give access to our Mark One weights. We give access to our larger embodied foundation models weights. So email me, DM me on Twitter, whatever is easier, and then yeah, I'll open up. There's a couple minutes left for for questions.
 
 </details>
 
-我用一个编排器模型把任务拆解成子任务，上面再跑一个触觉控制策略。在纯 VLA 和这种 agent 系统之间存在一个完整的光谱。但我想重点强调的是，具身推理实际上是一个非常有趣且复杂的问题，目前还没有被完全解决。
+### 问答：时序理解与鲁棒性
+
+好的，问题是：我们是怎么做到如此高程度的时序理解的？这是个好问题。老实说，还没完全做到，距离能够可靠部署还有很多工作要做。
 
 <details><summary>Original English</summary>
 
-I can have an orchestrator model that breaks up this tasks into subtasks, and there's a tactile control policy that's running on top, and there's kind of a full spectrum between you know full VLA only all the way to this kind of agentic system. But the main thing I'm trying to highlight is that embodied reasoning is actually a very interesting and complex problem that is yet to be solved.
+Yeah, I think it's it's so yeah. So the question is, how are we able to nail temporal and understanding to this degree? It's a good question. I mean, to be honest, it's not nailed, so there's still a lot of work to actually get it to a place where you can reliably deploy.
 
 </details>
 
-话虽如此，我们的模型在具身推理上依然处于前沿水平，也正因为如此，我们开始看到以前没见过的很酷的东西。这是一个具体的例子：做非常复杂的机器人数据标注（不是第一人称视角的）。你可以看到模型在视频的不同部分之间跳来跳去，剪辑片段，判断字幕是否正确，
+核心在于你怎么看待上下文管理？你的上下文相对有限。这里的模型有一百万的上下文，但如果是高帧率视频，很容易就填满了。所以你必须开始思考：有没有什么有意思的事情可以做？
 
 <details><summary>Original English</summary>
 
-That being said, our models continue to be frontier on embodied reasoning, and because they're frontier, we start seeing really cool things that we haven't seen before. Here's a concrete example of doing very complex egocentric or not egocentric, but this is robotic data annotation, and you can kind of see here the model is jumping around, looking at different portions of the video, you know, clipping it, figuring out whether or not the captions are correct,
+The the core thing is how do you think about context management? So you have a relatively limited context. So I think the the the models here have one million contexts, but that's relatively easy to fit in with the you know high FPS video. And so you have to start thinking about are there interesting things that you can do?
 
 </details>
 
-然后自我验证。我们能做到这一切，是因为自回归模型速度快，而且比市面上其他任何方案都便宜得多。如果用 Gemini 来处理这个视频，大概需要几美元，而用我们的模型可能只要几美分。这些都源于拥有我们以前在其他模型上从未见过的前沿具身推理能力。
+我抛出一个想法。我们以前这么做过，但后来已经跨越了这个阶段。比如：我该如何看待关键帧与增量帧？我怎样通过在这两者之间做权衡来管理我的上下文？
 
 <details><summary>Original English</summary>
 
-self verifying, and we can all do this because AR models are fast. They're significantly cheaper than anything else that's out there. So if you try to do this with Gemini, this video would probably cost you a couple of dollars, or for us, it's probably in the cents. And these all kind of emerge from being able to have these frontier embodied reasoning capabilities that we just previously have not seen from other models.
+I'll throw something out there. We we used to do this, but we got past this. But like, how do I think about like keyframes versus delta frames? How can I manage my context by training these two off?
 
 </details>
 
-### 新 Scaling Laws：视频替代遥操作
-
-好，接下来我可能会分享我们迄今为止最大的研究突破，未来几周我们应该会在 Twitter 上分享更多细节。我们发现，具身基础模型存在新的 Scaling Laws。这些模型可以联合进行基于控制的训练、轨迹训练、感知训练和具身推理训练。
+然后你开始思考，在预训练目标中，怎样才能原生地摄入那些我认为对机器人任务有用的东西？举个很基本的例子，甚至以前的 Gemini 模型也曾经在这方面很吃力——我觉得新版本做得已经挺好了——那就是判断空间关系，比如左右。如果你只做互联网规模的抓取，很难学会这个，因为互联网上没人会特意去标注“这个物体在那个物体的左边”或“在那个物体的下面”。所以在早期就真正去思考数据分布，能让你相对快地获得这种能力。而且具身推理（ER）也是我们非常具体的重点，这也是为什么我觉得我们能用相对更少的计算量超越 Gemini ER。
 
 <details><summary>Original English</summary>
 
-Um, okay, probably going to share the the biggest research breakthrough that we've had, and I think we'll we'll share more of this in upcoming weeks, probably on Twitter. But one thing that we found is we've we've we've discovered new scaling laws for embodied foundation models. So these are models again that you can jointly do control based training, you can do trajectory training, you can do perceptive training, you can do embodied reasoning training.
+And then you start thinking about during your pre-training objective, how can I start kind of natively ingesting things that I think will be useful for the robotics tasks? So for example, a very basic thing that even kind of the the Gemini models used to struggle at. I think the new ones are pretty good, but being able to tell cardinalities, so like left and right, is very hard to tell if you do internet scale crawls because no one on the internet is necessarily labeling things as you know this object is to the left of this object, it's below this object. So really thinking about data distributions early on gives you this ability relatively quickly, and it's also like ER. This type of embodied reasoning was a very concrete focus with us, which is why I think we were able to kind of surpass Gemini ER with relatively less compute.
 
 </details>
 
-只要你弄清楚如何正确地把这些混合在一起、用什么正确的目标，你就能看到一些以前从未见过的非常有趣的杠杆。我要讲的具体杠杆是：可以用通用的视频预训练数据来替代遥操作（teleop）数据。大家都知道遥操作数据非常昂贵，每小时大约要 100 美元。
+是的，我们看到的最酷的鲁棒性体现在：具体到 VLA 模型，如果你拿一个中国的开源模型，试图针对特定策略做微调，哪怕你只是改变一下背景，比如桌子的背景，这个策略实际上就会失败。真正有趣的是，如果你做这种联合的感知与控制建模，你对这类错误或者光线照射角度稍微变化的情况，鲁棒性会强得多。我想我们主要把这视为一种传统模型不一定具备的对背景的鲁棒性。
 
 <details><summary>Original English</summary>
 
-If you just figure out what the right way to mix this all together is and the right objectives to use, you actually start seeing very interesting levers that you maybe previously haven't been able to see before. So the concrete lever that I'll talk about is this ability to trade this ability to trade general video pre-training data for teleop data. So kind of as we know, teleop data is very expensive. It's on the orders of you know 100 dollars per hour of data for 100 you know dollars.
+Yeah, so probably the coolest robustness that we've seen is that for VLA model specifically, like if you go and you take one of the Chinese ones and you try to fine tune it for a specific policy, if you just change the background of the I don't know, even like in the table, if you change the the background of the table, the policy will actually fail. What's really interesting if you do this type of joint perceptive and control modeling, you're much more robust to these types of errors, or if the light is hitting it a slightly different way. And I think we primarily view this as robustness to background in a way that I think traditional models don't necessarily have.
 
 </details>
 
-我可以收集多得多的视频预训练数据。这张图展示的是：如果你只训练纯 VLA、纯策略模型，你会受限于一个区间。虽然依然有 Scaling Laws，更多遥操作数据确实能带来收益，但这种收益远不如你真正训练这种统一的具身基础模型来得显著。
+话虽如此，我不想夸大其词。这依然相对困难。我觉得如果我拿个手电筒往其中一个机械臂上照，它可能就不行了。但能够联合对这些东西建模确实帮了大忙。
 
 <details><summary>Original English</summary>
 
-I can collect significantly more video pre-training data, and so what this graph is showing is that if you're just training pure VLAs, pure policies, there's this band that you have. So you do actually still have scaling laws. So you do get benefits from more more teleop data. That being said, the benefits are not as substantial as if you are really training these unified embodied foundation models.
+That being said, I'm not going to overclaim. Like I mean, like it's still relatively hard. I think if I was going to go and shine a flashlight into one of the one of the arms, it's probably not going to work. But being able to jointly model these things helps a significant amount.
 
 </details>
 
-这就是图表下半部分展示的内容。我们得到的非常酷的杠杆是：如果你有 10 倍多的视频预训练数据，基本上就可以减少 10 倍的遥操作数据。到目前为止，这在我们公司现有的算力规模下一直成立，我们也会继续探索能把具身基础模型推进到多远。
+我们也做了很多在线数据增强，比如模拟其中一个机械臂摄像头关闭了，模拟阳光从某个方向照进来。我们在训练时会做这些事情来提高鲁棒性，但最大的收益还是来自把早期融合这一范式引入到机器人领域。
 
 <details><summary>Original English</summary>
 
-And so this is what kind of the bottom bottom half of the graph is, and the really cool kind of lever that we get is you can essentially trade 10x less teleop data if you have 10x more video pre-training data, and so far this is kind of held for the amount of compute that our company has, and it will be continuing to to kind of push the fold on how far you can push these embodied foundation models.
+We also do a lot of online augmentation, so so we do actually you know fake I don't know one of the one of the arm cameras being off, right? We fake you know sunlight coming in from a certain direction, right? So we do these things during training to improve robustness, but the big gains come from taking this early fusion paradigm and then moving it into the robotics domain.
 
 </details>
 
-这里是几个策略运行的视频，希望未来几周我们能开源其中一个较小的模型。这些都是原生运行在同一个模型里的，它既能做具身推理来弄清楚任务，又能直接输出控制 token。你可以看到动作还有点抖动，但没关系。
+好的。哦，知识库啊，如果你想给图像、视频加字幕，它相当好用。我们和机器人合作伙伴一起做像这样非常复杂的第一视角标注。所以它不一定是在构建一个本体（ontology），而是能够做非常深度的结构化提取。我觉得我们的模型在这方面非常擅长。
 
 <details><summary>Original English</summary>
 
-So here's a couple of videos of of a policy that hopefully we'll we'll we'll open source one of the smaller models in a couple of weeks, but this is all running natively within a single model that is capable of doing the embodied reasoning in order to figure out the task. Actually, is outputting control tokens. You can see it's a little bit jittery, but that's okay.
+Cool. Oh, knowledge bases, it's useful for like I mean, if you want to caption images, videos, it's relatively well. We work with robotics partners for like very complex egocentric annotation like this. So it's not necessarily building on an ontology, but being able to do kind of very deep structured extraction. I think our models are very good at.
 
 </details>
 
-希望规模化之后能解决这个问题。而且你能看到一些非常复杂的任务，我认为以前对纯 VLA 来说真的很难做到。看右边的视频，这要求模型真的读出书名，知道这本书是什么类型，然后把它正确放进对应的箱子里。
+是的。顺便说一下，我今天在这里展示的一切基本上都有公开 API，大家可以去试试看。基准测试也是公开的。我觉得我时间到了，他们要掐断我了，我可以在外面和大家聊聊。谢谢大家。
 
 <details><summary>Original English</summary>
 
-Hopefully, we'll be figured out at scale, and you can actually see very complex tasks that previously I think would be really tough for pure VLAs to do. So I think if you look at the right hand video, this is requiring the model to actually read the title of the book, have the knowledge about what type of book this is, and then properly allocated within one of the bins.
-
-</details>
-
-这是一个跨越感知和控制的多步任务，如果你用的是纯端到端控制模型，它意识不到为了完成任务需要先完成哪些不同的感知子任务，那就真的非常难。挺酷的，而且它开箱即用的零样本（zero-shot）效果也还不错。所以我们很期待在未来几周——大概七月的某个时候——把它交到大家手里。好，接下来留几分钟给大家提问。
-
-<details><summary>Original English</summary>
-
-So this is actually a multi-step task between perception and control that is really really tough to do if you have a kind of a pure end-to-end control model that is not aware of the different perceptive tasks that it needs to accomplish in order to do this task. Yeah, it's pretty cool. It also works zero shot relatively well out of the box, so we're excited to get this in the hands of folks in in a couple of weeks, sometime in July. Um, yeah, going to leave a couple of minutes for for for
-
-</details>
-
-### 问答：时间理解、鲁棒性与知识库
-
-不过如果大家感兴趣，欢迎联系我们。我们公司有一件很酷的事，就是会向有限的一批合作伙伴开放 Mark One 权重，也就是我们更大的具身基础模型的权重。所以给我发邮件，或者在 Twitter 上私信我，怎么方便怎么来。好，现在还有几分钟可以提问。问题是：我们是怎么把时间理解做到这种程度的？
-
-<details><summary>Original English</summary>
-
-general questions, but if you guys are interested, let's let's connect. So one cool thing that we do with our company is we actually for a limited set of partners give access to our Mark One weights. We give access to our larger embodied foundation models weights. So email me, DM me on Twitter, whatever is easier, and then yeah, I'll open up. There's a couple minutes left for for questions. Yeah, I think it's it's so yeah. So the question is, how are we able to nail temporal and understanding
-
-</details>
-
-好问题。老实说，还没有完全搞定，要做到可以可靠部署的程度，还有很多工作要做。核心在于怎么考虑上下文管理。你的上下文相对有限——虽然这里的模型有一百万上下文，但用高帧率视频很快就会填满。所以你必须开始思考有没有什么有趣的方法。
-
-<details><summary>Original English</summary>
-
-to this degree? It's a good question. I mean, to be honest, it's not nailed, so there's still a lot of work to actually get it to a place where you can reliably deploy. The the core thing is how do you think about context management? So you have a relatively limited context. So I think the the the models here have one million contexts, but that's relatively easy to fit in with the you know high FPS video. And so you have to start thinking about are there interesting things that you can do?
-
-</details>
-
-我随便举个例子，这是我们以前做过、后来已经跨过去的方法：怎么看待关键帧（keyframes）和增量帧（delta frames）？怎么通过权衡这两者来管理上下文？然后你会开始思考，在预训练目标里，怎么原生引入那些我认为对机器人任务有用的东西。举一个很基础的例子，连 Gemini 模型以前都觉得很吃力——我觉得新版本应该
-
-<details><summary>Original English</summary>
-
-I'll throw something out there. We we used to do this, but we got past this. But like, how do I think about like keyframes versus delta frames? How can I manage my context by training these two off? And then you start thinking about during your pre-training objective, how can I start kind of natively ingesting things that I think will be useful for the robotics tasks? So for example, a very basic thing that even kind of the the Gemini models used to struggle at. I think the new ones are
-
-</details>
-
-挺不错了——但要分辨方位关系，比如左右，如果只靠互联网规模的抓取数据是非常难学会的，因为互联网上没人会去标注“这个物体在那个物体左边”或“在它下面”。所以早期就认真考虑数据分布，能让你相对较快地获得这种能力。而且具身推理（ER）本来就是我们非常具体的重点，这也是为什么我觉得我们能用相对更少的算力超过 Gemini ER。
-
-<details><summary>Original English</summary>
-
-pretty good, but being able to tell cardinalities, so like left and right, is very hard to tell if you do internet scale crawls because no one on the internet is necessarily labeling things as you know this object is to the left of this object, it's below this object. So really thinking about data distributions early on gives you this ability relatively quickly, and it's also like ER. This type of embodied reasoning was a very concrete focus with us, which is why I think we were able to kind
-
-</details>
-
-我们看到的最酷的鲁棒性体现在这里：对于 VLA 模型来说，如果你拿一个国内的开源模型去微调某个特定策略，哪怕你只是换一下桌子的背景，策略就会直接失败。而真正有趣的是，如果你做这种感知和控制的联合建模，
-
-<details><summary>Original English</summary>
-
-of surpass Gemini ER with relatively less compute. Yeah, so probably the coolest robustness that we've seen is that for VLA model specifically, like if you go and you take one of the Chinese ones and you try to fine tune it for a specific policy, if you just change the background of the I don't know, even like in the table, if you change the the background of the table, the policy will actually fail. What's really interesting if you do this type of joint perceptive and control modeling,
-
-</details>
-
-你对这类误差的鲁棒性会强得多，或者光线打过来的角度稍微变一点也没那么容易挂。我们主要把这看作是对背景变化的鲁棒性，这是传统模型不一定具备的。不过我也不想过度吹嘘，这依然相对较难。如果我直接拿个手电筒往其中一只机械臂上照，它大概还是会失效。但把这些东西联合建模确实有很大帮助。
-
-<details><summary>Original English</summary>
-
-you're much more robust to these types of errors, or if the light is hitting it a slightly different way. And I think we primarily view this as robustness to background in a way that I think traditional models don't necessarily have. That being said, I'm not going to overclaim. Like I mean, like it's still relatively hard. I think if I was going to go and shine a flashlight into one of the one of the arms, it's probably not going to work. But being able to jointly model these things helps a
-
-</details>
-
-我们也做了很多在线数据增强，比如伪造某一个臂上摄像头关掉了，或者伪造从某个方向射进来的阳光。我们在训练中做这些事来提升鲁棒性，但最大的收益还是来自把早期融合范式引入到机器人领域。哦，知识库方面，如果你想给图像、视频加字幕，它的效果相对不错。
-
-<details><summary>Original English</summary>
-
-significant amount. We also do a lot of online augmentation, so so we do actually you know fake I don't know one of the one of the arm cameras being off, right? We fake you know sunlight coming in from a certain direction, right? So we do these things during training to improve robustness, but the big gains come from taking this early fusion paradigm and then moving it into the robotics domain. Cool. Oh, knowledge bases, it's useful for like I mean, if you want to caption images, videos, it's
-
-</details>
-
-我们和机器人领域的合作伙伴一起做这种非常复杂的第一人称视角标注。所以它不一定是构建在某个本体（ontology）之上的，而是能够做非常深入的结构化提取。我觉得我们的模型在这方面非常擅长。顺便说一句，我这里展示的所有东西基本都有公开 API，大家可以去玩玩，基准测试也是公开的。我时间到了，他们要掐我麦了，大家可以到外面找我聊。谢谢大家。
-
-<details><summary>Original English</summary>
-
-relatively well. We work with robotics partners for like very complex egocentric annotation like this. So it's not necessarily building on an ontology, but being able to do kind of very deep structured extraction. I think our models are very good at. Yeah. By the way, everything that I kind of showed here is kind of public APIs, so you can go play around with it. The benchmarks are public. I think I'm out of time. They're cutting me off, so I can talk with folks outside. But thank you, guys.
+Yeah. By the way, everything that I kind of showed here is kind of public APIs, so you can go play around with it. The benchmarks are public. I think I'm out of time. They're cutting me off, so I can talk with folks outside. But thank you, guys.
 
 </details>
