@@ -6,12 +6,13 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=ORVh4GivEU0
 speaker: AI Engineer
 tags:
+  - ai-agent
   - context-engine
-  - retrieval-augmented-generation
   - structured-query
-  - token-optimization
-title: 超越传统RAG：关系型上下文引擎如何削减50%Token消耗
-summary: Unblocked团队展示了如何构建关系型上下文引擎来解决AI智能体面临的离散信息难题。相比单纯的向量语义检索，该引擎结合了动态模式推断、跨系统身份消歧、结构化查询合成与运行时安全校验循环，使复杂工程任务的Token成本直降50%。
+  - rag
+  - llm-tooling
+title: Unblocked 演讲：构建上下文引擎与结构化查询组件
+summary: Unblocked 的 Peter 介绍了上下文引擎如何整合分散的组织知识，通过语义检索与结构化查询提升 AI Agent 效率。演讲演示了基于开源项目的结构化查询引擎构建过程，涵盖自动 Schema 发现、身份解析、查询校验与自纠正机制，并提供了本地模拟器。
 insight: ''
 draft: true
 series: ''
@@ -23,60 +24,386 @@ companies_orgs:
   - Unblocked
 products_models:
   - Claude
+  - Document Query Engine
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 认知断层：从工程师入职到AI智能体的上下文困境
+我们上线了吗？好的。大家这样听得清楚吗？
 
-在AI智能体普及之前，人类工程师在组织中往往扮演着**上下文层**的角色。每当一名新员工加入团队，为了理解系统的运作现状，他们必须耗费大量精力翻阅杂乱的代码库、查阅零散的文档，并在脑海中拼凑企业历年积累的历史背景、故障复盘与架构经验。
+<details><summary>Original English</summary>
 
-当诸如 **Claude** 这样的通用AI模型首次接入代码库时，其面临的处境与新人如出一辙：缺乏对组织代码风格、历史决策和基础设施背景的先验认知。在没有专门上下文系统的辅助下，模型为了弄清某个组件的改进方案，不得不执行大量的探索性读取，耗费大量时间与算力。**上下文引擎**（Context Engine: 汇聚分散的企业知识与跨系统数据的中央上下文调度平台）的核心使命，正是将原本零散的代码、架构记录与运维经历沉淀为互联互通、具备意图感知与权限控制的统一上下文网络。
-
-<details>
-<summary>Original English Source</summary>
-
-¿Estamos al aire? Bien. Te oigo perfectamente desde aquí. ¿Sí? ¿Están todos bien? Bien. Pasaremos revisión rápida, porque en Solo tenemos 20 minutos, pero Soy Peter de Unblocked. EN Creamos Unblocked motor contextual. Así que te lo mostraré algunas cosas. Discurso se dividirá en dos partes. Te lo mostraré ¿Qué es contextual el transportista y cómo puede ser útil para su organización y entonces crearemos componente de tal mudanza, y te mostraré varios proyectos de código abierto, con que puedes trabajar después este. Este es nuestro plan. ¿Qué es contextual ¿hélice? ¿Cómo crea ¿valor? Y luego nosotros Comencemos a construir. Volvamos atrás. Hace unos años, en los días previos al advenimiento de la IA-agentes. En aquellos días fuiste tú nivel contextual. Imagina que eres nuevo empleado en organizaciones y intentando entender que Está sucediendo. Normalmente tú tiene que mirar a través de un montón código, hojear documentación, simplemente tratando de encontrar información, necesario para el trabajo. Por no mencionar todo la historia que acumulado años en la organización, sobre incidentes y experiencia adquirida. Motor contextual recopila todos estos conocimiento corporativo juntos. Tú obtienes contexto dispar, que cae en el motor y en la salida tener un orden contexto donde todos los datos interconectados. Él tiene en cuenta las intenciones. Él personalizado. Y él tiene en cuenta los derechos acceso. Ahora yo Te mostraré exactamente qué es Quiero decir.
+Are we up? Okay. Can you hear me just like this?
 
 </details>
 
-### 上下文网络赋能：跨数据源关联与Token消耗腰斩
+挺清楚的。
 
-为了直观呈现这种能力，我们对比了 Claude 在有无上下文引擎介入下的表现。以对内部“Source Brand Engine”模块制定重构方案为例，原生的 Claude 会像新手一样漫无目的地扫描整个代码仓库，虽然最终能勉强给出建议，但响应耗时近3分钟，消耗高达2.60美元的Token调用成本。
+<details><summary>Original English</summary>
 
-而在接入 **Unblocked** 上下文引擎后，系统并非简单提供源码片段，而是自动关联了 **Notion** 中的架构设计文档、相关的历史 GitHub PR 记录以及 **Slack** 频道内关于该组件性能调优的实时讨论。AI由此获得了包含上下文深层跳转链接的完整知识闭环，不仅能直接追溯具体讨论与设计决策，整体执行时间更缩短至30秒以内，Token支出降至1.29美元，实现了整整50%的成本削减。在另一个代码审查诊断场景中，工程师 Richie 发现系统告警数量异常下滑，借助 Unblocked，AI快速将根因锁定至模型底层从 Opus 4.6 切换至 4.8 引起的行为偏差，并直接提取了 Slack 中相关的技术决策讨论，自动生成了附带完整修复背景的修复PR。
-
-<details>
-<summary>Original English Source</summary>
-
-Imaginemos, que me voy a cambiar a Claude. Te mostraré algunos sesiones interesantes que Yo estaba allí. Yo pregunté Claude, sin conexión motor de contexto, crear un plan mejoramiento componente en nuestro niveles llamados Fuente Motor de marca. Estoy seguro de que Ya sabes lo que hace Claude, ¿Cuándo empieza uno nuevo? tarea. Él es como nuevo empleado. Él no sabe nada sobre tu código o organización. Entonces lo primero que hace— Esto está pasando por tu base de código, intentando para averiguar qué es qué. Entonces, puedes Míralo aquí. Y ya sabes, después de todo él entiende, o, al menos, seguro demuestra que Lo averigüé. Entonces él me da algo para como una recomendación. Pero ahora te lo mostraré. ¿Cómo te ves? cuando te conectas motor contextual para backend. Ahora él causas contextuales Desbloquear el motor y Desbloquear proporciona una muy completa, pero específico de este conjunto de tareas contexto. Y tú puedes ver que Él no se refiere a solo en el código fuente, pero también en documentos en Notion sobre arquitectura, solicitudes de extracción solicitudes) y discusión en Slack respecto a optimizar esto específico componente. EN como resultado usted te pones muy juego completo contexto con todo estos enlaces. Entonces Ahora, si, ya sabes, Claude quiere regresar y obtener más información. Él tiene todos estos puntos geniales para la transición. Pero Lo más interesante es esto. Aquí pasé, digamos $1.29, y tomó aproximadamente treinta minutos artículos de segunda clase. Fue de motor contextual y Sin ello desperdicio hasta $2.60 y tres minutos. Entonces, tú ver una disminución los costos en un 50%, lo que Simplemente increíble. Ahora quiero mostrar otro interesante para ti demostración. Él una sesión interesante que mi colega...oh, lo siento. Lo traeré aquí. Él una sesión interesante que mi colega pasó con Desbloqueado la semana pasada. Tenemos También hay un producto para revisión de código. Y Richie está trabajando en ello. Descubrió que número de problemas, que el producto detectó para ver el código, comenzó a disminuir. Así que él simplemente preguntó Desbloqueado, y Desbloqueado pude conseguir esto información. Y rápidamente acota tu búsqueda a la causa probable, es decir, la transición de Opus 4.6 a Opus 4.8. Y características comportamiento según entre bastidores provocó una disminución el número de estos problemas. Entonces él Acabo de pedir Desbloqueado Arréglalo. Y ahora Unblocked pudo crear PR entre bastidores. EN él tiene todo esto contexto, y él lo sabe, ¿Qué hacer? Pero Lo más genial es que tú puedes ver cómo Él creó esta descripción, Y es simplemente asombroso. Como que él, eh, lo entendió. solicitud de extracto (PR), lo cual causó regresión del principio. Y entonces encontré discusión en Slack, donde Esto fue discutido y pieza usada datos de allí a ayuda con corrección que Simplemente una locura.
+Just fine.
 
 </details>
 
-### 超越向量检索：结构化查询与实体消歧的工程闭环
+大家都没问题。好的。
 
-在真实的软件工程运维中，上下文信息不仅包含非结构化的文本讨论，还高度依赖包含状态、时间维度的结构化实体关系。虽然传统的 **检索增强生成**（Retrieval-Augmented Generation: 结合向量检索与大模型文本生成的架构）擅长基于文本相似度检索代码与讨论片段，但它对时间线聚合、精准所有权归属或过滤条件（如“查找我上周合并的PR”、“谁审查的支付代码最多”）无能为力。这类查询要求系统能够将自然语言精确翻译为面向数据库的结构化查询。
+<details><summary>Original English</summary>
 
-构建这一能力的核心挑战在于支撑系统运转的基础框架：
-* **动态模式推断 (Schema Discovery)**: 生产环境下的文档存储系统往往没有固定的结构，引擎需通过对存储样本进行动态采样与推断来生成可供查询的结构与加速索引，并结合确定性的过程化逻辑梳理枚举字段，避免完全依赖非确定性的模型调用。
-* **跨平台实体映射与消歧 (Identity Resolution)**: 自然语言中提到的名字（例如“Rashin 的 PR”）通常无法直接对应 GitHub 用户名；系统需结合模糊匹配（Fuzzy Matching）算法与必要时的模型仲裁机制，完成跨平台身份的精确对齐。
-* **合成输入组装**: 结合提取的模式、当前系统时间戳以及发起人上下文元数据，为大语言模型提供明确受限的输入环境，完成自然语言到结构化查询语句的准确翻译。
-
-<details>
-<summary>Original English Source</summary>
-
-Así que volveré a... Oh, creo que sí. perdí el mío Presentación principal. Ahora veamos. Aquí ella. Entonces, tienes y el problema en sí agentes, ¿verdad? Oh, Lo siento, esa no es. presentación. Esto no es esa conferencia magistral. Ahora bien. Así que ahora, yo Creo que simplemente Vamos directamente a creación, porque tenemos muy pocos hoy en día tiempo. Así que yo solo Lo resumiré. Tienes contexto disperso en cualquier lugar. Tiene contexto en relaciones públicas, reseñas, comentarios, problemas y tickets, documentación, conversaciones. Y todo esto semánticamente solicitado, pero simultáneamente estructurado. Y RAG lo están haciendo muy bien con parte del contenido. Puede manejar pregunta sobre contenido, encontrar código, PR, que es cambiado, rama de Slack, donde Esto se está debatiendo. Y si envuelves esto en el ciclo de la agencia, él puede venir muy lejos. Si usted proporcionar la agencia herramientas de ciclismo para buscar archivos Después de eso, será muy poderoso. Pero él no maneja otros tipos cuestiones estructurales, por ejemplo, PR que yo unieron el pasado semana. ¿Quién es el más ¿Has comprobado los pagos? Abrir PRs, etc. Y esto peticiones. Esto no es búsqueda semántica. Así que quise hacerlo de nuevo. para mostrarte, regresar a ejemplo de Richie, que él inició una conversación con Desbloquea colocando preguntas basadas en solicitud, porque aquí Hay un factor tiempo. O ¿Puedes mostrarlo? dame un horario probabilidades cada semana ¿A partir del 1 de enero? Bueno, entonces para hacer esto, él no puedo simplemente Saca esto información de almacenamiento vectorial, porque existe esto La información no es codificado. Por lo tanto, él tendrá que hacerlo Esto se debe a algunos mecanismo de consulta. Y ya sabes, la búsqueda tiene que esencialmente dos mitades. EN somos semánticos buscar, y puede para hacer frente a tales tipos semánticos preguntas. Pero hoy Trabajaremos en por la presente. Estructural parte. Nosotros transformémonos consultas estructurales o consultas naturales lenguaje en estructura peticiones. Pero la creación solicitudes—esto muy fácil parte. Pesado parte es un marco, ¿Cuál está por aquí? bajo construcción. Así que tú necesito hacer esto cosas como entender planes para que puedas para aprobar su LLM, y ella generado claramente solicitud limitada. También necesitas poder comparar identificadores. Si Voy a hacer una pregunta, por ejemplo, "abrir Relaciones públicas de Rashin". Él no es sabrá quién es Rashin, porque su ID de GitHub tal vez no en absoluto a otros. Entonces, nosotros De alguna manera debo hacer esto comparar. Y cuando tú usted recibe una solicitud de LLM no es fiable. Puede contener operaciones peligrosas. Él puede romper límites de inquilinos. Atrás debes tener una forma de comprobar si ¿La consulta es correcta? seguro. Y finalmente, incluso si tú ¿Mantendrás tal cosa? verificación, puede Pueden producirse errores. Y cuando realmente Estás haciendo una solicitud para bases de datos, también allí Puede haber errores. Así que podemos forzar Intentar con LLM Corríjase si surgirá tal situación. Eso es lo que Nos estamos esforzando aquí. Nosotros queremos ir a este. Queremos tener oportunidad de decir algo así como "Relaciones públicas abiertas de Rashin". Y luego queremos recibir dicha solicitud en respuesta. Vamos Veamos esto un minuto. Él repositorio con código abierto, en sobre la base de la cual nosotros construiremos sistema. Y yo inmediatamente Te mostraré cómo. Parece que en la práctica. Aquí está. repositorio. Él se llama mecanismo de consulta a los documentos. Quiero Te mostraré cómo es mira al principio lanzamiento. Entonces, puedo digamos, por ejemplo, "PR de Peter". Oh, en realidad, nosotros él No vamos a lanzar nada ahora. Así que volveré. . Empecemos por el principio. Vamos a lanzarlo. Ahora Yo puedo poner el mío pregunta. Entonces, cuando tú empiezas, él No está configurado en absoluto. No revelará nada. . Así que lo haremos crear gradualmente ¿Este sistema, de acuerdo? Lo primero de lo que estamos hablando es Hablemos, eso es todo. automático detección de esquemas. Él totalmente dinámico proceso. [ __ ] no tiene esquema fijo. No Todas las bases de datos son así, pero el mismo principio se puede aplicar a muchos. Puede detección dinámica plan durante implementación. Maquinaria consta de una muestra muchos documentos en almacenamiento y luego en la salida del circuito en basado en esto. Y yo quiero te mostraré uno la parte difícil de este proceso— definición de listas (enumeraciones). Resultado Eres tu puede usar LLM como herramienta poderosa, y él es genial se enfrenta tarea. Pero En realidad, puedes ir muy, muy lejos, solo usando tradicional métodos procedimentales. Así que puedes, ya sabes, no siempre se aplican para realizar el LLM tal trabajo, que parece no determinista. En realidad, con eso basta. determinista, ese tipo de cosas. Entonces, ahora que tenemos Descubrí el plan, yo Te voy a enseñar cómo. Este se parece al nuestro. manifestaciones. Oh. Primero nosotros necesito ir a siguiente nivel. Y entonces corre. Por lo tanto, ahora hemos descubierto esquema de nuestro Colecciones de GitHub. Y esto solo solicitudes de fusión (solicitudes de extracción). ¿DE ACUERDO? Aquí No solo hay un plan, sino y los índices que ayudará a aumentar productividad peticiones. Próximo el paso es reconocimiento personalidad. Esto es lo que ¿De qué estaba hablando, con respecto a? comparación usuarios de real identificadores. Y Nuevamente, es posible decidir por con la ayuda de sencillos trucos de procedimiento. Así que esto es en realidad más -menos es como lo hacemos hacemos "debajo del capó" en Desbloquea. Cuando tomamos nombres de usuario o identificadores de diferentes sistemas y los comparamos, podemos usar búsqueda difusa pareo). Y luego, después de todo, si si lo necesitas, puedes pasar una lista de nombres a LLM para que ella actuó como árbitro. Y Finalmente, el último paso antes de que podremos demostrarlo Lo interesante es esto. Él etapa de síntesis. Y, aproximadamente diciendo, realmente lo es La parte más fácil. Simplemente tomamos el plan que nosotros determinado dinámicamente más temprano. Tomamos Fecha y hora actuales. Tal vez un poco información sobre usuario que hace una pregunta, para que el sistema pueda fácil de distinguir consultas como "mi Relaciones públicas", no solo "relaciones públicas" De Pedro. Y luego nosotros Le pasamos esto a LLM y complacerla sintetizar consulta para nosotros. Resultado se verá como aproximadamente así. Pasemos a esto. Entonces, ahora puedo regresar a su propio Muévete e intenta ejecutar esta consulta de nuevo. Y ahora está mostrará los documentos para mí y generará esta solicitud.
+Everyone, good. Okay.
 
 </details>
 
-### 运行时安全防线：AST校验与模型自我修正循环
+因为只有 20 分钟，我们今天的节奏会快一点。我是来自 Unblocked 的 Peter，我们在 Unblocked 构建的是一个上下文引擎。今天我会给大家演示几样东西。演讲分为两部分：第一部分，我会介绍什么是上下文引擎，以及它能为你们的组织带来什么价值；第二部分，我们会动手构建上下文引擎的一个组件，我还会介绍几个开源项目，大家听完可以自己去玩玩。
 
-直接将大模型合成的结构化查询发送至数据库存在严重的安全隐患。LLM 生成的代码可能包含高风险操作（例如在数据库服务器端执行原生 JavaScript 脚本）、越界扫描租户隔离边界或访问敏感隐藏字段。因此，系统必须在查询执行前构建严密的防御管道。
+<details><summary>Original English</summary>
 
-当面对非法的查询模式时，系统验证层会立刻拦截操作并抛出拦截异常（例如拒绝非法的正则表达式过滤）。更为关键的是，系统并没有直接向终端抛错中断流程，而是将底层的校验失败详情重新包装回传给 LLM，触发其内部的**自我修正循环**。通过结合最大重试阈值与全文检索扩展机制，模型能够利用错误反馈重新调整过滤逻辑，最终安全、准确地返回所需的业务结果。这套机制已在开源项目中实现，不仅能在工程中支持人类与智能体的多轮交互，团队还推出了本地环境的上下文模拟器，便于开发者在无需直接连接云端产品的情况下，验证专属上下文架构对智能体执行效能的提升。
+So we're we're going to be doing a bit of a speed run here because we've only got 20 minutes. But I'm I'm Peter from Unblocked, and at Unblocked we build a context engine. So I'm going to show you a couple of things. The talk's going to be split into two parts. I'm going to show you what a context engine is and how it can add value to your organization, and then we're going to actually go and build a component of a context engine, and I'm going to show you a couple of open source projects that you can go and play with after this.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-Ahora, el siguiente paso, sobre de lo que hablé es validación. De hecho Esto es lo más importante. Su solicitud puede contienen realmente operadores peligrosos, por ejemplo, operador funciones realizadas JavaScript puro en servidor de base de datos, lo cual definitivamente no es deseable. Pero puedes querer hacer con esto y otras cosas. Por ejemplo, tienes puede ser campos ocultos que no quieres mostrar LLM o LLM podría conseguirlos y ejecutar. Si en tienes campos de metadatos, por ejemplo, que contiene identificadores inquilinos y usted ¿Quieres aislarte? cada solicitud de inquilino específico Mejor no en absoluto para permitir LLM interactuar con estos campos, y limitarlos trabajar al nivel sistemas. Puede insertar estos campos oculto. Así es como es se ve aproximadamente. Así que, de nuevo, nosotros lo mostraremos rápidamente resultado y cómo es aspecto. Sigamos adelante. a nuestro escenario cheques. Oh. Vamos a ejecutarlo de nuevo. Entonces, si lo pongo ahora preguntas como esto: PR de autenticación en encabezamiento. Él, probablemente causará algunos regulares expresión. Y aquí está. DE ACUERDO. Entonces, nuestro mecanismo de verificación dijo: "Disculpe, expresiones regulares prohibido. Tú rechazado. Y ahora no tenemos que hacer esto permitido. Por lo tanto, La validación es genial. Pero, ¿qué hacemos con esto? ¿hacer? Recibimos error. Pero nosotros podemos simplemente tomar este error, devolver su regreso al LLM y permitir modelos corregirse a uno mismo independientemente. Esto es en realidad Y eso es todo. Desde el punto de vista técnico punto de vista es Se ve exactamente así. Él solo un bucle con un cierto máximo número de intentos. Y así que si lo intento Nuevamente, aumentaré número de intentos y Yo empezaré. Ahora bien, si Intentaré esta consulta. Otra vez, oh, este no es. Probemos con este. Ahora ya ves eso tomó algunos intentos. Pero al final- Por fin hemos llegado al final. resultado. Sin embargo, nosotros lo restringió usando coincidencia. En Lo siento, eso no es exacto. combate por el título. Tenemos No hay relaciones públicas con esto. el nombre exacto. Entonces necesitamos algo más, a saber- búsqueda de texto completo. Entonces, si añadimos búsqueda de texto completo a nuestro motor, esperamos que obtendremos el resultado, similar a este. Intentémoslo de nuevo. Perfectamente. Eso es todo. Nosotros fue desde De principio a fin. Él proyecto de código abierto código, para que puedas para ver cómo está implementado y intentar independientemente. Eso es lo que somos. creado. Aquello que eficazmente se enfrenta a otro La mitad de RAG. Todo lo que preocupaciones datos estructurados. Puede usar filtros, agregaciones, limitaciones de tiempo. Y él autocorrectivo. Pero lo más genial es que esto también proporciona Trabajo de agente de chat. Entonces, si voy más allá Aquí y diré algo como: "Hmm, sobre cuál preguntas, relacionado con autenticación, nosotros trabajó en el pasado ¿semana? Ahora tu ves todo eso muestra que es él realiza, todas las solicitudes, que él crea. Y aquí está Él tiene los datos, solo los procesa en al fondo, y Eso es todo. Muy pronunciadamente. Así que aquí está... estructurado contexto disponible para consultas como agentes, así como para gente. Permaneció solo una última cosa. Eh, en la descripción que usted, Probablemente viste que nosotros simulador prometido motor de contexto. Si no quieres Conectar Desbloqueado inmediatamente después de ciertos limitaciones en su entorno, tenemos proyecto de código abierto código que permitirá tú lo haces completamente local. La idea es que él crea un contexto paquete para todos una tarea separada y luego utiliza este paquete para conducción de audio/video probando eso la tarea en sí, demostrando ventajas de tener tal contexto bajo mano para tu agentes. Aquí está el código QR para esto, si es para ti necesario. DE ACUERDO. Y la última: Si quieres cocos, ven a nuestro pararse. Gracias.
+这就是今天的议程：什么是上下文引擎？它如何交付价值？然后我们动手构建。
+
+<details><summary>Original English</summary>
+
+So there's the agenda. What's a context engine? How does it deliver value? And then we'll build.
+
+</details>
+
+### 什么是上下文引擎
+
+让我们把时间倒回几年前，回到 AI agent 出现之前的时代，那时候你自己就是上下文层。想象一下，你是组织里的新员工，刚来正努力搞清楚状况。你通常不得不翻看一大堆代码，在各种文档系统里翻箱倒柜，就为了找到完成工作所需的信息。更不用说组织在长期处理故障的过程中积累下来的共同历史，以及随之而来的各种“伤疤”了。
+
+<details><summary>Original English</summary>
+
+So let's just hop back in time, maybe a few years to the times before AI agents, and in those days, you were the context layer. Imagine that you're a new employee to an organization, and you're just trying to get to grips with what's what's happening. What you usually end up having to do is look at the look at a whole bunch of code, rip around documentation systems, just trying to find the information that you need to get your work done. And not to mention like all of the the sort of shared history that's built up over time through an organization, dealing with incidents and the battle scars that come with it. Um.
+
+</details>
+
+上下文引擎所做的，就是把所有这些机构知识拉进来。分散的上下文进入上下文引擎，从另一端出来的，是接地气的上下文——也就是说，这些上下文彼此相互关联，针对特定意图，个性化，并且具备权限感知能力。我现在就给大家展示这具体是什么意思。
+
+<details><summary>Original English</summary>
+
+So what a context engine does is it takes all of that institutional knowledge and it pulls it in, and what you get the scattered context that goes into the context engine and out the other end, you get grounded context, which means that the context is all interrelated to each other. It's intense specific, it's personalized, and it's permissions aware. And so I'm going to show you exactly what I mean by that now.
+
+</details>
+
+假设我打开 Claude，给大家看几个我之前的有趣会话。我在这里问了 Claude——此时还没有接入上下文引擎——请它制定一个计划，优化我们层级中一个叫 source mark engine 的组件。
+
+<details><summary>Original English</summary>
+
+Let's imagine that I'm going to go into here into Claude, and I'm going to show you a couple of interesting sessions that I had. So I asked Claude here. This is without a context engine attached to create a plan to optimize a component in our layer called the source mark engine.
+
+</details>
+
+相信大家都很熟悉 Claude 开始新任务时的做法。它就像个新员工，对你的代码库或组织一无所知。所以它做的第一件事就是在代码库里到处 grep，试图弄清楚发生了什么。大家在这里能看出来。它最终还是搞明白了，或者至少自信地表现得好像搞明白了，然后给了我这样一个建议。
+
+<details><summary>Original English</summary>
+
+And I'm sure you're all familiar with what Claude does when it starts a new task. It's like a new employee. It doesn't understand anything about your your code base or your organization. So the first thing it does is it grep's around your code base and and tries to figure out what's going on. So you can kind of see that here. And you know it figures it out eventually, or at least you know it confidently projects that it's figured it out. And so it provides kind of like a recommendation for me there.
+
+</details>
+
+但现在，我给你们看看在后端接入上下文引擎后是什么样子。现在它会调用 Unblocked 上下文引擎，而 Unblocked 会针对这个任务交付一个非常全面、又紧扣任务的上下文包。可以看到，它不仅引用了源代码，还引用了讨论架构的 Notion 文档、pull request，以及关于优化这个特定组件的 Slack 对话。最终结果就是这样一个非常紧凑、带有各种链接的上下文包。这样如果 Claude 想回头获取更多信息，就有了很多很好的跳转起点。
+
+<details><summary>Original English</summary>
+
+But now I'm going to show you what it looks like when you attach a context engine to the back end. So now what it does is it calls the Unblocked context engine, and Unblocked now delivers a very comprehensive but task specific context bundle for this task. And what you can see is that it it's referencing not only the source code, but also you know Notion documents that talk about the architecture, pull requests, Slack conversations that were had about optimizing this particular component. And the the the net out is that you get this really tight context bundle with all these links. So now if if you know Claude wants to go back and fetch more information, it has all these great jump off points.
+
+</details>
+
+但真正有意思的是这个。在这里我花了 1.29 美元，耗时大约 1 分 30 秒，这是接入上下文引擎的结果；而没有接入时，我要花掉多达 2.60 美元和 3 分钟。所以基本上是成本降低了 50%，这相当惊人。
+
+<details><summary>Original English</summary>
+
+But the really interesting thing is is this. So here I spent you know a dollar 29 on this, and it took about a minute and 30 seconds. That was with the context engine, but without, I'm spending up to you know 260 and three minutes. So what you see essentially is a 50 reduction in cost, which is pretty incredible.
+
+</details>
+
+现在我想展示另一个有趣的演示，是我同事上周和 Unblocked 的一段有趣会话。哎呀，抱歉，把它拖出来。
+
+<details><summary>Original English</summary>
+
+Now I want to show you another interesting demo, which is an interesting session that my colleague. Whoops, sorry, bring this out here. It's an interesting session that my colleague had with Unblocked the other week.
+
+</details>
+
+我们还有一个代码审查产品，Richie 负责这个项目。他发现代码审查产品发现的问题数量开始下降。于是他直接问了 Unblocked，Unblocked 能够拉取这些信息，并很快把范围缩小到一个可能的原因：我们从 Opus 46 切换到了 Opus 48，幕后的行为特征导致这些问题数量下降了。于是他让 Unblocked 直接修复它，Unblocked 就在后台创建了一个 PR，它拥有所有上下文，知道该怎么做。但真正酷的地方在于它生成的描述，简直了不起：它理解了最初导致回归的那个 PR，然后找到了讨论这件事的 Slack 对话，并从里面提取了一些数据来辅助修复，真是太不可思议了。
+
+<details><summary>Original English</summary>
+
+So what he we also have a code review product, and Richie works on that, and he discovered that the number of issues that the code review product was surfacing was was starting to drop. So he just asked Unblocked, and Unblocked was able to pull this information, and and you know narrow it down very quickly to a likely cause, which was that we switched from Opus 48 or Opus 46 to Opus 48, and the behavior characteristics behind the scenes, you know, caused all those issues to drop. And so what he did is he asked Unblocked to just fix it, and now Unblocked was able to just create a PR behind the scenes, and it has all that context and it knows what to do. But the really cool part is you can see that it created this description, and it's it's just remarkable. Like it it understood the PR that caused the regression in the first place, and then it found a Slack conversation where the convers where where this was being discussed and pulled on some of the data here to help inform the fix, which which is just nuts.
+
+</details>
+
+我切回去。哎呀，我的 Keynote 演示文稿好像丢了。让我看看。好了。
+
+<details><summary>Original English</summary>
+
+So I'm going to go back to. Whoops, I think I lost my keynote presentation here. Let's see. There we go.
+
+</details>
+
+所以在 agent 上你也会遇到同样的问题。成本。哦，抱歉，这是错的，这是另一个 Keynote。好了。
+
+<details><summary>Original English</summary>
+
+So you have the same problem with agents, right? Cost. Oh, sorry, this is the wrong. It's the wrong keynote. There we go.
+
+</details>
+
+### 构建结构化查询引擎
+
+因为今天时间非常紧，我想我们直接进入构建部分。我简单总结一下：你的上下文分散在各处——PR、审查、评论、issue 和工单、文档、对话——所有这些既可以进行语义查询，本身也是结构化的。
+
+<details><summary>Original English</summary>
+
+So now I think what we're going to do is we're just going to get right into the building part because we're we're quite short on time today. And so I'm just going to summarize this. You've got context scattered all over the place. You've got context in PRs, reviews, comments, issues and tickets, docs, conversations, and and all of that is semantically queryable, but it's also structured.
+
+</details>
+
+RAG 搞定了内容部分。它可以处理内容类问题，找到代码、修改它的 PR、讨论它的 Slack 线程；如果你把这些东西包进一个 agent 循环里，它能走得非常非常远。再给 agent 循环加上文件搜索工具，它就非常强大了。
+
+<details><summary>Original English</summary>
+
+And RAG nails the content part. It it can be it can handle things like content questions, find the code, the PR that changed it, the Slack thread that's debating it, and if you wrap that stuff in an agent loop, it can go really really far. You give an agent loop tools to do file search after this, and it's very powerful.
+
+</details>
+
+但它处理不了另一类结构化问题，比如“我上周合并了哪些 PR”、“谁审查 payments 最多”、“未关闭的 PR 有哪些”等等。这些是查询，不是语义搜索。
+
+<details><summary>Original English</summary>
+
+But it doesn't handle some of the other type of structural questions like PRs that I merged last week, who reviewed payments the most, open PRs, etc. And these are queries. They're not semantic searches.
+
+</details>
+
+我想再回到 Richie 的例子给大家看一下：他和 Unblocked 的对话是从一个基于查询的问题开始的，因为里面有时间维度——“你能给我展示一张自 1 月 1 日以来的每周比率图表吗？”好，要做到这一点，它没法直接从向量存储里拉取信息，因为信息不是那样编码的。它必须通过某种查询引擎来完成。
+
+<details><summary>Original English</summary>
+
+So I want to just show you again, going back to Richie's example here, that he started the the conversation with Unblocked by asking it a query based question because there's a temporal element. Can you show me a chart of ratio weekly since January 1st? Okay, so in order to do this, it's not going to be able to just pull this information from a vector store because that's not where that information is encoded. So it's it's going to have to do that through some sort of query engine.
+
+</details>
+
+所以检索本质上有两半。我们有语义检索，可以处理那些基于语义的问题。但今天我们要做的是这一半——结构化部分。我们要把自然语言查询转换成结构化查询。
+
+<details><summary>Original English</summary>
+
+And so you know retrieval has two halves essentially. We've got semantic retrieval, and that can handle those types of semantic based questions. But today we're going to work on this, the structured part. We're going to turn structured queries or natural language queries into structured queries.
+
+</details>
+
+但生成查询其实是最简单的部分。难的是它周围的脚手架。你需要理解 schema，这样才能把它传给 LLM，让它生成一个约束严格的查询。
+
+<details><summary>Original English</summary>
+
+But generating the queries is actually the easy part. The hard part is the scaffolding that sits around it. So you need to do things like understand the schema, so you can pass it to the LLM, so it generates a tightly bound query.
+
+</details>
+
+你还需要能够映射身份。如果我问“Rishin 未关闭的 PR 有哪些”，它不会知道 Rishin 是谁，因为他在 GitHub 上的身份可能完全不同。所以我们必须想办法做好这种映射。
+
+<details><summary>Original English</summary>
+
+You need to also be able to map identities. If I ask a question like open PRs by Rishin, it's not going to know who Rishin is because his identity in GitHub might be completely different. So we have to be able to map that somehow.
+
+</details>
+
+然后当你从 LLM 拿到查询时，它是不可信的。它可能包含危险操作，可能跨越租户边界，所以你必须有办法校验查询是否正确、安全。
+
+<details><summary>Original English</summary>
+
+And then when you get the query out of the LLM, it's untrusted. It could have operations that are dangerous. It could cross tenant boundaries, and so you have to have some way of validating that the query is is correct and safe.
+
+</details>
+
+最后，即使你做了校验，还是可能会有错误。当你真正对数据库执行查询时，也可能出现错误。所以我们还可以让 LLM 在遇到这种情况时尝试自我纠正。
+
+<details><summary>Original English</summary>
+
+And then finally, even though you do that validation, there could be errors. And when you actually do the query against the database, there could be errors there as well. And so we can actually get the LLM to try to correct itself if it gets into that situation.
+
+</details>
+
+这就是我们的目标。我们想做到这样：能够说类似“Rishin 未关闭的 PR”这样的话，然后在背后得到这样的查询。
+
+<details><summary>Original English</summary>
+
+So this is what we're aiming for here. We want to go to to this. We want to be able to say something like open PRs by Rishin, and then we want to get this kind of query on the back of that.
+
+</details>
+
+稍等一下。这就是我们要基于它进行构建的开源仓库，我直接带大家看看它长什么样。这个仓库叫 Document Query Engine，我想给你们看看它第一次启动时的样子。
+
+<details><summary>Original English</summary>
+
+So just take a sec here. This is the open source repo that we're going to be building against, and I'm going to jump right into what that looks like actually. So this is the repo here. It's called the Document Query Engine, and I want to show you what it looks like when we just boot it up the first time.
+
+</details>
+
+我可以问“Peter 的 PR”——哦，其实我们还没运行它呢，我回去先运行起来。现在我可以提问了。
+
+<details><summary>Original English</summary>
+
+So I can say you know PRs by Peter at ground zero. Oh, actually, we're actually not running it, so I'll go back. Let's run it first. Now I can ask my question.
+
+</details>
+
+刚开始启动时，它还没有接入任何东西，什么也不会输出。我们会一步步把它搭建起来，好吗？
+
+<details><summary>Original English</summary>
+
+So when you start, it's going to have it's not going to be wired up at all. It's going to produce nothing. So we're going to just gradually build this thing up here, okay?
+
+</details>
+
+我们要讲的第一件事是自动 schema 发现。这是完全动态的。Mongo 是无 schema 的，虽然并非所有数据库都无 schema，但同样的原则都适用：你可以在运行时动态发现 schema。这项技术涉及在文档存储中采样大量文档，然后从中推导出 schema。我想给你们看其中一个比较棘手的部分，就是推断枚举值。
+
+<details><summary>Original English</summary>
+
+First thing we're going to talk about is automatic schema discovery. This is completely dynamic. Mongo is schemaless, not and not all databases are schemaless, but the same kind of principle can apply. You can dynamically discover the schema at runtime. And so what what the technique involves is sampling a whole bunch of documents in the document store, and then deriving a schema from that. And you know I just want to show you like one tricky part of that, which is inferring enums.
+
+</details>
+
+这里的结果是，你可以把 LLM 当作雷神之锤来用，它确实能做得不错。但实际上，光用传统的程序化方法就能走得非常非常远。所以不要总是动不动就退回到用 LLM 来做这种看起来非确定性的工作，这类事情其实相当确定。
+
+<details><summary>Original English</summary>
+
+Now the the the outcome from this is that you can use an LLM as a Thor hammer, and it can do a pretty good job. But actually, you get really really far just using traditional procedural methods. So you can you know don't always fall back to an LLM to do this kind of what looks like nondeterministic work. This is actually quite deterministic this kind of thing.
+
+</details>
+
+既然我们已经发现了 schema，我给大家看看它在演示里是什么样子。哎呀，首先得切换到下一步，然后运行。现在我们从 GitHub 集合里发现了 schema，这里面就是 pull request。好的，它不仅有 schema，还有能提升查询性能的索引。
+
+<details><summary>Original English</summary>
+
+So now that we've discovered schema, I'm just going to show you what that looks like in our demo. Whoops. First we have to level up to the next, and then run. So now we've discovered the schema from our GitHub collection, and this is just pull requests. Okay, so it has not only the schema here, but also indexes that will help improve the performance of queries.
+
+</details>
+
+下一步是身份解析，就是我刚提到的把用户映射到真实身份。同样，这也可以只用简单的程序化技巧来解决。这其实就是 Unblocked 在底层大致的做法：当我们把来自不同系统的用户名或身份做映射时，可以先做这种模糊匹配，最后实在需要的话，再把一份名字列表传给 LLM，让它充当决胜者。
+
+<details><summary>Original English</summary>
+
+The next step is identity resolution. It's that thing I talked about about mapping you know users to real identities. And again, this is this can be solved just using simple procedural tricks. So that that's actually more or less how we do it underneath the hood at Unblocks. When we take user names or identities from different systems and map them across, you can do this kind of fuzzy matching, and then in the end, if you have to, you can pass a list of names to an LLM and have it act as a tiebreaker.
+
+</details>
+
+最后，在展示酷炫效果之前的最后一步是合成。粗略地说，这其实是最简单的部分。我们把前面动态解析出来的 schema、当前日期和时间，可能还有提问用户的一些信息——这样它就能轻松解析“我的 PR”而不只是“Peter 的 PR”——一起传给 LLM，让它帮我们合成查询，结果大致会像这样。
+
+<details><summary>Original English</summary>
+
+And finally, the last step before we can actually show the cool stuff is this. It's the synthesis part, and roughly speaking, this is actually the easiest part. We just take the schema that we dynamically resolve from earlier, we take the current date and time, maybe some information about the user that's asking the question, so it can easily resolve questions like my PRs and not just Peter's PRs. And then we pass it to the LLM and ask it to synthesize a query for us, and the outcome will look something like this.
+
+</details>
+
+我们来运行这一步。现在我可以回到引擎，重新试着运行那个查询，它会帮我拉取文档并生成这个查询。
+
+<details><summary>Original English</summary>
+
+Let's get to this one. So now I can go back to my engine and try run that query again, and it's going to pull the documents for me now and generate this query.
+
+</details>
+
+### 查询校验与自纠正
+
+我刚才说的下一步是校验。这其实是最重要的事情。你的查询可能包含非常危险的操作符，比如 function 操作符，它会在数据库服务器上执行原始 JavaScript，这显然很不理想。
+
+<details><summary>Original English</summary>
+
+Now the next step I was talking about was was validation. This is actually the most important thing. Your your query could contain really dangerous operators like the function operator, for example, which would execute raw JavaScript on the DB server, which is definitely not ideal.
+
+</details>
+
+但你可能还想做其他事情。比如你可能有一些隐藏字段，既不想暴露给 LLM，也不想让 LLM 推导并执行。举个例子，如果你的元数据字段里包含租户 ID，而你想把每次查询都隔离到特定租户，最好确保 LLM 根本不接触这些字段，而是在幕后直接加上约束。你可以在底层注入这些字段，大致就是这样。
+
+<details><summary>Original English</summary>
+
+But there could be other things that you want to do with this. Like for example, you might have hidden fields that you don't want to be surfaced either to the LLM or for the LLM to to derive and execute. If you have metadata fields, for example, that contain tenant IDs, and you want to isolate each query to a specific tenant, you're better off making sure that the LLM doesn't interact with those fields at all, and then just constraining it behind the scenes. You can inject those fields underneath, and that's kind of what that looks like.
+
+</details>
+
+同样，我们快速展示一下这样做的效果是什么样子。让我们进入校验步骤。哎呀，再运行一次。
+
+<details><summary>Original English</summary>
+
+So again, we're going to just quickly show the payoff for that and what that looks like. Let's go up to our validation step. Oops. Run it again.
+
+</details>
+
+所以如果我现在问这样一个问题：“标题中包含 authentication 的 PR”。这很可能会推导出某种正则表达式。看，果然。我们的校验引擎说：“抱歉，不允许使用正则表达式，你的请求被拒绝了。”现在我们不允许这么做了。
+
+<details><summary>Original English</summary>
+
+So if I now ask a question like this, PRs with authentication in the title. That is probably going to derive some kind of like regular expression thing. There we go. Okay. So our validation engine said, "Sorry, regular expressions aren't allowed. You're getting bounced, " and now we're not allowed to do that.
+
+</details>
+
+校验很酷，但接下来怎么办？我们得到了一个错误。但我们可以把这个错误重新循环传回给 LLM，让 LLM 自己纠正。从技术角度看，就是这么简单，不过是一个带最大重试次数的循环。
+
+<details><summary>Original English</summary>
+
+So validation is cool, but what do we do with that? You know, we got an error. But what we can do instead is just take that error and just loop it back in to the LLM and have the LLM kind of self correct. And that's kind of what it that's all it is. That's all it looks like from a technical standpoint. It's just a loop with some sort of maximum retry.
+
+</details>
+
+所以我再试一次，切到重试步骤并运行。现在我再运行那个查询——哎呀，点错了，试试这个。现在可以看到，它虽然尝试了几次，但最终还是成功了。
+
+<details><summary>Original English</summary>
+
+And so if I try this again, bounce up to my retries and run that. Now if I try that query again, whoops, that's the wrong one. Let's try this one. Now what you can see is that it actually took a couple attempts, but it got there in the end.
+
+</details>
+
+不过，它把查询约束成了使用 match，不幸的是这是标题的精确匹配。我们没有标题完全等于这个的 PR，所以我们还需要一样东西，就是全文搜索。如果现在我们在引擎里加上全文搜索，希望得到的结果大概会是这样。让我们再试一次。
+
+<details><summary>Original English</summary>
+
+However, it constrained it down to use match, and unfortunately, this is an exact title match. We don't have any PRs with that exact title, so we need one more thing, which is this full text search. So now, if we add full text search to our engine, hopefully the outcome that we get is something that looks a little bit like this. So let's try it one more time.
+
+</details>
+
+太棒了。看，我们从头到尾走完了整个流程。这些全是开源的，大家可以去看看具体实现，自己动手玩一玩。
+
+<details><summary>Original English</summary>
+
+Awesome. So there you go. We got we went from start to finish there. This is all open source, so you can take a look at how it's implemented and play around with it yourself.
+
+</details>
+
+这就是我们构建的东西：它能有效处理 RAG 的另一半，也就是任何与结构化数据有关的内容。你可以做过滤、聚合，它有时间范围，而且还能自我纠正。
+
+<details><summary>Original English</summary>
+
+And this is what we built: something that can effectively handle all of the other half of RAG, so anything that has to do with structural based data. You can have filters, aggregations, it's time scoped, and it's self corrects.
+
+</details>
+
+但真正酷的是，它还能驱动一个聊天 agent。如果我在这里说“我们上周做了哪些与 authentication 相关的事情？”，现在它会完整展示它在做什么、创建了哪些查询，拿到数据后它就在幕后进行推理，结果就出来了。非常酷。
+
+<details><summary>Original English</summary>
+
+But what's really cool is that it also powers a chat agent. And so if I go over here and I say something like, "What authentication related things have we been working on last week? " Now you get this whole thing that will show you exactly what it's doing, all the queries that it creates, and now it has the data and it's just kind of reasoning about it behind the scenes, and there we go. Very cool.
+
+</details>
+
+### 开源上下文引擎模拟器
+
+这就是为 agent 和人类提供的结构化、可查询上下文。最后还有一件事。在演讲简介里，大家可能看到我们承诺会提供一个上下文引擎模拟器。如果因为环境限制，你不想马上接入 Unblocked，我们有一个开源项目，可以让你完全在本地自己运行。它的思路是按任务为你创建上下文包，然后拿着这个上下文包对同一个任务跑 A/B 测试，让你直观看到让 agent 随时拥有所有这些上下文的好处。
+
+<details><summary>Original English</summary>
+
+So there you are, structured, queryable context for agents and humans. Now there's just one last thing. On the description, you probably saw that we were promising a context engine simulator. If you don't want to wire up Unblocked right away because you've got some constraints in your in your environment, we have an open source project that will allow you to do this entirely locally yourself. And so the idea is it will create a context bundle for you on a task by task basis, and then take that context bundle and run an A/B test against the same task and show you the benefits of having all of that context at your fingertips for your agents.
+
+</details>
+
+如果大家需要，这是它的 PR 代码。好了，最后还有一件事，如果想要椰子，欢迎来我们的展位。谢谢大家。
+
+<details><summary>Original English</summary>
+
+And that's the PR code for that if you want that. All right. And one last thing, if you want some coconuts, come by the booth. Thank you.
 
 </details>
