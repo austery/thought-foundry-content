@@ -6,255 +6,298 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=f3o0-9Dlw3E
 speaker: AI Engineer
 tags:
+  - ai-security
   - offensive-security
-  - penetration-testing
-  - ai-agent
-  - application-security
-  - vulnerability-assessment
-title: 持续性进攻性安全：以多智能体渗透测试应对 AI 时代的漏洞挑战
-summary: Snyk 的 Eli 讨论了 AI 自动生成代码带来的安全挑战。随着代码量增长且大量代码包含漏洞，攻击者也开始利用大模型进行快速漏洞利用。传统静态扫描和低频人工渗透测试已无法应对，需转向基于多智能体协同的持续性进攻性安全测试。
+  - llm
+  - vulnerability-testing
+title: Eli 演讲：持续性进攻性安全应对 AI 时代挑战
+summary: Snyk 创始现场 CTO Eli 指出，AI 生成代码导致不安全代码激增且攻击速度加快，传统安全手段滞后。他提出利用 LLM 构建持续性进攻性安全体系，通过多 Agent 协作实现自动化渗透测试与漏洞验证，以应对生产环境中的未知风险。
 insight: ''
 draft: true
 series: ''
-category: software-development
+category: ai-application
 area: tech-engineering
 project: []
-people: []
-companies_orgs: []
-products_models: []
+people:
+  - Eli
+companies_orgs:
+  - Helios
+  - Snyk
+products_models:
+  - Evo
+  - Claude Code
+  - Codex
+  - Mythos
+  - Fravel
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 演讲开场与自我介绍
+太好了。大家好。今天我们要聊的是持续性进攻性安全。我马上就开始讲。它究竟是什么意思？
 
-[Speaker 1]: 对吧？大家好。我们今天将探讨持续性进攻性安全（continuous offensive security）。好的，我马上开始讲。这意味着什么呢？
-<details>
-<summary>Original English</summary>
-[Speaker 1]: right？ hi everyone。 we gonna talk today about continuous offensive security。 ok， i'm gonna speak quite soon。 what does it mean？
+<details><summary>Original English</summary>
+
+Great. Hi everyone. We're going to talk today about continuous offensive security. Okay, I'm going to speak quite soon. What does it mean?
+
 </details>
 
-[Speaker 1]: 在这之前，先简单介绍一下我自己，今天能来到这里非常兴奋。我是 Ali（Eli）。之前曾担任 Helio 的联合创始人兼 COO，这是一家运行时安全公司，后来被 Snyk 收购。在过去两年半左右的时间里，我有幸在 Snyk 工作，主要负责 AI 产品的产品管理；而最近担任 Field CPO，这意味着我与开发者以及安全人员合作，更好地了解他们并帮助他们制定围绕 AI 安全的战略。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: uh before before ath a little bit about me， very excited being here today， i am ali。 uh used to be coffound in COO， helio surrountime security company gathdetic quied by snake。 and in the last two enough years， i had the privilege and walking in snake， primarily on product management for AII product， but more recently founding filld CPO meaningm working with develop ed， because and with security folks to better understand than to help them shape their strategy around AI security。
+但在此之前，先简单介绍一下我自己。今天能来到这里我非常兴奋。我是 Eli。我曾是 Helios 的联合创始人兼 CEO，这是一家运行时安全公司，后来被 Snyk 收购了。在过去两年半里，我有幸在 Snyk 工作，主要负责 AI 产品的产品管理。但最近，我担任了创始现场 CTO（field CTO），这意味着我会和开发人员以及安全人员一起合作，更好地理解并帮助他们制定围绕 AI 安全的战略。那么，如何管理你的 AI agent 并确保它们是安全的？如何在生产环境中使用你的 agent？
+
+<details><summary>Original English</summary>
+
+But before that, a little bit about me. I'm very excited being here today. I'm Eli. I used to be co-founder and CEO of Helios, a runtime security company, got acquired by Snik. And in the last two and a half years, I had the privilege of working in Snik, primarily on product management for AI products. But more recently, founding field CTO, meaning I'm working with developers and with security folks to better understand and to help them shape their strategy around AI security. So, how do you take your AI agents and making sure they are secured? How do you work with your agents in production?
+
 </details>
 
-[Speaker 1]: 那么，你该如何部署你的 AI 智能体并确保它们是安全的？你在生产环境中又是如何更好地与智能体协作的？能帮我设个计时吗，拜托？计时器。这样我就不会超时了，太好了。好的，现在我们有了计时。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so how do you take your AI agents and making sure they are um secured？ how do you walk with your agents in production begdar？ can you set up the time for me， please？ the timer。 so i'm not the time great。 okay。
+后面那位，能帮我设置一下计时器吗？计时器，这样我就能掌握时间。太好了。现在我们也有时间了。太好了。
+
+<details><summary>Original English</summary>
+
+Back there, can you set up the timer for me, please? The timer. So I know the time. Great. Okay. Now we have the time also. Great.
+
 </details>
 
-[Speaker 1]: 为了更好地了解大家，请举一下手：在座的各位偏向开发背景、是开发者的有哪些？好的，太棒了。来自安全领域的有哪些？是的，我已经看到你们了，太好了。还有其他背景的朋友，比如销售、市场，或者既不属于开发也不属于安全但正在生产环境中运行智能体的人？太好了。好的，既然大家各行各业的都有，那我今天会针对所有人来调整内容。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: now we have the time also also um so just i'll get to new o will be better。 please face your hand who is heal more from the development side of the table developers。 okay， great from the security side of the table。 yeah， i already know you great。 and other people like sales marketing are do people running agences in production that are not from development on security grade。 okay。 so we have everyone here， so i'm going to taylow low usession， ent words， everyone。
+为了让我稍微了解一下大家，请举一下手。这里更多是站在开发这一侧的有哪些人？开发人员。好的，太好了。
+
+<details><summary>Original English</summary>
+
+So just so I'll get to know a bit better, please raise your hand. Who is here more from the development side of the table? Developers. Okay. Great.
+
 </details>
 
-### AI 生成代码带来的安全危机
+站在安全这一侧的，嗯，我已经认识你们了。太好了。还有其他人，比如销售、市场，或者其他不在开发或安全部门、但在生产环境中运行 agent 的人。太好了。看来大家都在场。那我会让今天的分享照顾到每个人。
 
-[Speaker 1]: 显而易见，这是一个 AI 工程大会，对吧？对吧？所以大家都已经知道，如今生成的代码量相比以往大幅激增。根据我们的数据，每位开发者产出的代码行数比过去增加了 218%。超过 85% 的开发者实际上都在使用代码生成工具。在今天在场的各位中，这一比例可能超过了 100%，对吧？因为我猜你们每个人可能同时开着 5 个不同的 Claude Code 会话，否则你们今天也不会坐在这里了。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so obviously， this is an ai engineerine conference， right？ right？ so already know that the amount of code generated today is incredibly bigget than it used to be before。 okay， according to our data， it's two hundred and eighteen percent more lines of code pailed。 the developer than it ues to be before， okay。 and more than eighty five percent over the developers are actually using code engages。 and i probably running here today。 it's more than one hundred percent， right？ because i yes， that each one of you probably offs five different session of cloud cord running simultaneously hotherwise you would in beer today。
+<details><summary>Original English</summary>
+
+From the security side of the table, yeah, I already know you. Great. And other people like sales, marketing, other people running agents in production that are not from development on security. Great. Okay. So we have everyone here. So I'm going to tailor this session towards everyone.
+
 </details>
 
-[Speaker 1]: 而关于这些在生产环境中运行并为我们生成代码的智能体，一个令人无奈的事实是：代码的安全性远低于以往的常规水平。LLM 生成的代码中有 62% 是不安全的或存在缺陷的。试想把这些数据结合在一起：这意味着我们产出了比以往任何时候都多的代码，而这些不安全的代码正不断流入生产环境。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: and the funny thing about those agents running in production and generating quote for us is that it's far less secured than we are useally。 okay。 so sixty two percent of the output generated， but alyams is not secure or it's broken。 okay。 so just imagine this data combined together， it's meaning that we are generating more code than we ever did， and this insecure code is getting into production。
+### AI 时代的安全挑战
+
+很明显，这是一场 AI 工程大会。我们已经知道，今天生成的代码量比以前大得难以置信。根据我们的数据，每位开发人员生成的代码行数比以前多了 218%。而且现在超过 85% 的开发人员实际上都在使用代码引擎，今天在场的可能超过了 100%，因为我猜你们每个人大概都同时开着五个不同的 Claude Code 会话。不然你们今天也不会来这里。
+
+<details><summary>Original English</summary>
+
+So obviously, this is an AI engineering conference, right? So we already know that the amount of code generated today is incredibly bigger than it used to be before. Okay, according to our data, it's 218% more lines of code per developer than it used to be before. Okay, and more than 85% of the developers are actually using code engines now probably running here today. It's more than 100%, right? Because I guess that each one of you probably has five different sessions of cloud code running simultaneously. Otherwise, you wouldn't be here today.
+
 </details>
 
-[Speaker 1]: 这对我们整个社区而言都是巨大的挑战。它的实际影响是，我们的安全问题积压清单（backlog）变得越来越长、越来越庞大，修复起来也困难得多。我们制造新问题的速度，已经快到了根本无法及时修复或缓解的地步。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so that's your challenge for us as a community。 and what it's actually means is that our backlog of security issues is becoming longer and bigger and much more challenging to remediathis。 okay。 so we are actually creating many more issues at the pace that we simply couldn't remediate or mitigate。
+而关于这些在生产环境中为我们生成代码的 agent，有趣的一点是，它们生成的代码远没有我们习惯的那么安全。LLM 生成的输出中，有 62% 是不安全或有缺陷的。把这些数据结合起来想象一下。这意味着我们生成了比以往任何时候都多的代码，而这些不安全的代码正在进入生产环境。这对我们整个社区来说都是一个巨大的挑战。
+
+<details><summary>Original English</summary>
+
+And the funny thing about those agents running in production and generating for for us is that it's far less secured than we are used to. Okay, so 62% of the output generated by LLMs is not secure or it's broken. Okay, so just imagine this data combined together. It's meaning that we are generating more code than we ever did, and this insecure code is getting into production. So that's a huge challenge for us as a community.
+
 </details>
 
-### 攻击者的 AI 武装与攻击速度
+这实际上意味着，我们的安全问题积压正变得越来越长、越来越大，修复起来也极具挑战性。我们产生问题的速度，已经远远超过了我们修复或缓解的能力。不仅如此，AI 也在帮助我们的攻击者，让他们能够把低危漏洞串联起来，形成高危漏洞。而实际情况是，攻击者正在利用这些 LLM 来攻击我们，尤其是在那些非常难以理解应用上下文的地方。这正是我们的 LLM 最吃力的地方，因为它们在这些领域产生了多得多的漏洞。
 
-[Speaker 1]: 不仅如此，AI 也在协助攻击者。他们能够将多个低危漏洞串联在一起，从而把这些低危漏洞转化为严重的危急漏洞。实际发生的情况是，攻击者正在利用这些大模型，并在极具难度的应用上下文中对我们发起攻击。这正是大模型自身最容易挣扎的地方，因为它们往往会在这些环节引入大量漏洞。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: and not only that AI is helping our attackers also。 so they are 're able to chain low vulnerababilities together。 and form m cricriticvulnererabilities from those um low low security vulnererabilities。 and what's actually is going on is that attackers are leveraging those allams， and they are tacking us， especially where it's very difficult using um application context。 this is actually where our elelims are struggled， the most cause they're creating many vvulnerabilities around those areas。
+<details><summary>Original English</summary>
+
+And what it actually means is that our backlog of security issues is becoming longer and bigger and much more challenging to remediate this. Okay, so we are actually creating many more issues at a pace that we simply couldn't remediate or mitigate. And not only that, AI is helping our attackers also, so they are able to chain low vulnerabilities together and to form critical vulnerabilities from those low low severity vulnerabilities. And what's actually is going on is that our attackers are leveraging those LLMs and they are attacking us, especially where it's very difficult using application context. This is actually where our LLMs are struggled the most because they are creating many more vulnerabilities around those areas.
+
 </details>
 
-[Speaker 1]: 显然，我们在利用生成式 AI，但攻击者同样也在利用前沿模型。这方面的数据令人震惊。我们了解到一种运行中的模型，它能够识别 600 多个漏洞，并在超过 55 个国家攻破了 600 个防火墙。这简直令人难以置信。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so obviously， we are leveraging GI， but our attackers are overall， also leveraging frontier models。 okay， and the numbers are simply incredible。 okay， we are familiar with an operating model that actually was able to identify more than six hundred vulnerable abilities to bredge six hundred firewalls in more than five， fifty five countries。 okay， this is simply undeliverable。
+很明显，我们在利用 AI，但我们的攻击者也在利用前沿模型。这些数字简直令人难以置信。我们知道有一个运行模型，竟然能够识别出超过 600 个漏洞，并攻破了超过 55 个国家/地区的 600 个防火墙。这简直难以置信。
+
+<details><summary>Original English</summary>
+
+So obviously, we are leveraging AI, but our attackers are also leveraging frontier models. Okay, and the numbers are simply incredible. Okay, we are familiar with an operating model that actually was able to identify more than 600 vulnerabilities to breach 600 firewalls in more than 55 countries. Okay, this is simply unbelievable.
+
 </details>
 
-[Speaker 1]: 此外，AI 攻击生效的时间正在变得越来越短。一次 AI 攻击成功的平均时间是 24 分钟，而最快仅需 4 分钟。这意味着从我开始演讲到现在，世界上可能已经有一次 AI 攻击成功攻破了某套生产系统。而在所有 MCP 服务器中，实际上有 43% 存在漏洞。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: and the time for an ai attack to be effective is constantly getting faster and faster。 okay。 so the average time for an ai attack to be successful is twenty four， twenty four minutes。 okay？ well， the fastest time is four minutes。 okay， it means that sense the moment i began talking there is probably an air ethic out there that was able to successfully bridge a production system and forty three percent of all the mcpiece evers actually as vulnerabilities。
+而且 AI 攻击奏效的时间正在变得越来越短。AI 攻击成功的平均时间是 34 分钟，而最快的时间是 4 分钟。这意味着，从我开始讲话的那一刻起，外面可能就已经有一次 AI 攻击成功攻破了某个生产系统。而且所有 MCP 服务器中有 43% 实际上都存在漏洞。
+
+<details><summary>Original English</summary>
+
+And the time for an AI attack to be effective is constantly getting faster and faster. Okay, so the average time for an AI attack to be successful is 24 min 34 minutes. Okay, well, the fastest time is four minutes. Okay, it means that since the moment I began talking, there is probably an AI attack out there that was able to successfully breach a production system. And 43% of all the MCP servers actually has vulnerabilities.
+
 </details>
 
-[Speaker 1]: 综合所有这些数据，我们意识到：我们产出的代码比以往任何时候都要多，每个人都同时挂着几个 Claude Code 或相关代码工具的会话，而这些代码存在安全隐患并正在进入生产环境；与此同时，我们面对的攻击者也在使用同样的工具，以更快的速度尝试利用这些漏洞。我们的待处理问题不断堆积，难以应对。这就是我今天想谈的主题：我们应该采取什么措施来改善安全态势。这与我们如何不仅让攻击者、也让我们自身作为防御者去利用进攻性安全紧密相关。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so combining all of this data together， what we realize is that we are producing much more code than ever。 each one of us as a few session simultaneously of cloucororder of cordetics。 those this code is insecuure。 it's getting into production。 and the people we are facing their attackers are actually leveraging the sang tools， and they are acting faster than ever in trying to actually leverage those vulnererabilities。 and our backlog is simply getting piled up， and we are not able to get it。 this is exactly what i want to talk about today what we should be doing to to to help improve our security posure。 and this is that is heavily to how we can leverage offensive security， not just for the attackers， but for us as defenders。
+把所有这些数据结合起来，我们会意识到，我们正在产出比以往多得多的代码。我们每个人都同时开着几个 Claude Code 或 Codex 的会话，而这些代码是不安全的。它们正在进入生产环境，而我们面对的攻击者实际上也在利用同样的工具，而且他们的行动比以往任何时候都快，试图利用这些漏洞。我们的积压问题越堆越多，根本处理不过来。这正是我今天想聊的话题：我们应该做些什么来改善我们的安全态势。这与我们如何不仅让攻击者、也让作为防御者的我们利用进攻性安全密切相关。
+
+<details><summary>Original English</summary>
+
+Okay, so combining all of this data together, what we realize is that we are producing much more code than ever. Each one of us, as a few sessions simultaneously of cloud code or of Codex, those this code is insecure. It's getting into production, and the people we are facing, the attackers, are actually leveraging the same tools, and they are acting faster than ever in trying to actually leverage those vulnerabilities. And our backlog is simply getting piled up, and we are not able to get it. And this is exactly what I want to talk about today: what we should be doing to help to help improve our security posture. And this ties heavily to how we can leverage offensive security, not just for the attackers, but for us as defenders.
+
 </details>
 
-### 传统安全测试方案的局限性
+### 传统安全为何跟不上
 
-[Speaker 1]: 为什么传统安全手段跟不上节奏？由于今天现场既有开发人员也有安全人员，我想先介绍几个基础概念，以确保大家都在同一个认知层面上。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so white traditional security can really keep up。 so there is a mix audience today， both people from the development side also people from the security side。 so i want to cover for us a few basic concepts， okay， to make sure everyone is familiar with。
+那么，为什么传统安全真的跟不上了呢？今天的观众既有开发这一侧的，也有安全这一侧的。所以我想先讲几个基本概念，确保大家都熟悉。以前运行起来非常容易的是静态代码扫描，也就是 SAST。想象一下，你把新代码推送到生产环境，有一个静态扫描器会对它进行扫描，寻找 SQL 注入、跨站脚本漏洞。在每次代码变更时运行它，过去相对便宜且容易。这很好。
+
+<details><summary>Original English</summary>
+
+So why traditional security can't really keep up? So there is a mixed audience today: both people from the development side, also people from the security side. So I want to cover first a few basic concepts, okay, to make sure everyone is familiar with. So what used to be really easy about operating was static code scanning, okay, SAST. So imagine that you are pushing new code to production. There is a static scanner that is scanning that and is looking for SQL injection, cross-site scripting. So it used to be relatively cheap and relatively easy to run this across every code change. And this is great.
+
 </details>
 
-[Speaker 1]: 过去运行起来非常简单的是静态代码扫描（SAST）。试想你向生产环境推送新代码，静态扫描器会进行分析，查找 SQL 注入或跨站脚本攻击等问题。在过去的每次代码变更中运行这种扫描，成本相对较低且容易操作。这固然很好，但它检测不出什么呢？它无法捕获运行时才会发生的问题。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so what used to be really easy about operating was staartic code scanning。 okay， sus。 so imagine that you are pushing new culture production。 there is a static scanal that is scanning that and is looking for rescual injection coall sidescript in。 so it used to be relatively cheap and relatively easy to run this across every cold change。 and this is great know what it doesn't catch。 it doesn't take catch things that are going into runtime。
+但它抓不到的，是进入运行时的东西。如果你有任何授权问题，或者任何配置问题，就需要动态应用安全测试（DAST）。你需要某种工具来动态测试应用程序。一个例子是 BOLA（失效的对象级授权），简单来说就是用户 A 可以访问用户 B 的数据。这类漏洞通过静态分析是永远找不到的。为此，你需要在运行时探测应用程序。DAST 扫描器实际做的，就是拿一堆预定义的大量 payload，把它们发送到应用程序的不同 API 端点，从而设法发现漏洞。所以这种工具也能发现新问题，但它并不擅长处理我们面对 LLM 生成代码时的最大挑战，那就是业务逻辑。
+
+<details><summary>Original English</summary>
+
+Now, what it doesn't catch, it doesn't catch things that are going into runtime. Okay, so if you have any authorization issues, if you have any configuration issues, for that you will need dynamic application security testing. Okay, you'll need something to test application dynamically. One example is Bola, broken object level authorization, which basically it means that user A can access the data of user B. Okay, those kind of vulnerabilities you can never find with static analysis. For that, you need to probe the application in runtime. So what actually a dust scanner is doing, it just takes a predefined set of tons of payloads and it just send them to the application to the different API endpoints, and by that it managed to find vulnerabilities. So this was also something that could find new things, but it wasn't good with the biggest challenge we have with the code that LLM are producing, and this is the business logic.
+
 </details>
 
-[Speaker 1]: 如果存在权限授权问题或配置问题，你需要动态应用程序安全测试（DAST），即动态测试应用程序的工具。例如 BOLA（失效的对象级授权），简单来说就是用户 A 可以访问用户 B 的数据。这类漏洞通过静态分析是永远无法发现的，你必须在运行时对应用程序进行探测。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so if you have any authorization issues， if you have any configlaation issues for that， you will need dynamic application security testing。 okay， you need something the test application dynamically。 one example is eboluh working object level authorization， which basically， it means that user a can access the data of user。 be okay， those kind of vulnerabilities you can never find with static analysis for that。 you need to prob application in runtime。
+为此，我们行业一直在使用的是渗透测试（pen testing）。渗透测试的理念是什么？就是让人类渗透测试人员真正理解应用程序的概念和业务逻辑，然后试图攻破它，找出所有漏洞。它是应用安全测试的黄金标准，但它也有一些挑战。
+
+<details><summary>Original English</summary>
+
+So for that, what we've been using as an industry, it's the pen testing. Okay, so what's the idea about pen testing? It's a human pen tester that really understands the concept and the business logic of the application, and is trying to break it and to find all the vulnerabilities. Now, it is the golden standard in application security testing, but it has some challenges, right?
+
 </details>
 
-[Speaker 1]: 那么 DAST 扫描具体是怎么做的呢？它拿出一套预设的大量 Payload，直接发送给应用的不同 API 端点，以此发现漏洞。这也能够找出新问题。但面对当前大模型产出代码所带来的最大挑战——业务逻辑缺陷时，它依然力不从心。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so what actually a darsccannis is doing？ it takes kes a define set of tons of payloads， and it just sending to the application to the different api and points。 and by that， it managed to find vulnerabilities。 so this was also something that could find new things。 but it wasn't good with the biggest challenge we have with the code， the teroleyama are producing。 and this is the business logic。
+首先，它非常花钱。因为你真正需要的是一个人类安全研究员，不是“人在回路”，而是一个真正执行测试、试图攻破应用程序的人，这成本非常高。第二个问题是，正因为它花钱而且流程非常慢，公司一年只能做一次、两次，也许三次。结合如今 AI 攻击者正在持续攻击我们这一事实，一年做两次渗透测试根本不够用。一年剩下的 350 天里没人测试你的应用程序，你要怎么办？现在不行了。
+
+<details><summary>Original English</summary>
+
+First of all, it costs a lot of money, right? Because you actually needed to have a security researcher, a human, not a human in the loop, a human that is actually doing the testing and trying to break the application, and that costs a lot of money. Now, the second problem is because it costs a lot of money and because the process was so slow, companies can only do it once a year, two times a year, maybe three times a year. Okay, so combining the fact that nowadays our AI attackers are trying to continuously attack us, like doing this pen testing two times a year is simply not good enough. Okay, so what you're going to do with the rest of the 350 days you have a year that no one tested your application? Not now.
+
 </details>
 
-[Speaker 1]: 因此，行业一直以来依赖的是渗透测试。渗透测试的核心逻辑是什么？是由人工渗透测试员深入理解应用的业务逻辑与架构，尝试攻破它以找出所有漏洞。这虽然是应用安全测试领域的黄金标准，但存在诸多挑战。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so for that， what we''ve been using as industry， it's the pantesting。 okay。 so what's the idea about pantesting？ it's a human pentester that really understands the concept and the business logic of the application。 and he's trying to break it。 and to find all devonabilities。 now it is the goldon starard in application security testing， but it has some challenges， right。
+不仅如此，你拿到的结果是一份夸张而光鲜的 PDF 报告，你得把它发给开发人员，他们得拿回去弄清楚哪些是真的、哪些不是，然后开始修复，之后你还得复测。这听起来像是 90 年代的电影，已经毫无道理了。但它曾经是黄金标准，是我们一直在做的事情。而关键在于，它确实是测试应用程序业务逻辑的最佳方法。
+
+<details><summary>Original English</summary>
+
+Not only that, the results you got the result you got this crazy and glorified report in PDF that you had to send to your developers, they had to take it back to understand what's real and what's not, and then to start fixing that, and then you had to retest. Okay, it sounds like a movie from the 90s, right? It doesn't make sense to do this anymore. But this was the golden standard. This is what we were doing. Now, the thing is, this is the best method out there to actually test your application for its business logic.
+
 </details>
 
-[Speaker 1]: 首先，它的成本非常高，因为你必须聘请安全研究人员——是真人实操进行测试并尝试攻破应用，而不是简单的“人在回路”，这需要花费大量资金。第二，正因为成本高昂且流程缓慢，企业通常一年只能做一次、两次，最多三次。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: first of all， it's costs a lot of right， right， because you actually needed to have a security research， a human， not a human in the loop， a human that is actually doing the testing and trying to break the application。 and that's cost a lot of money。 now the second problem is because it costs a lot of money。 and because the process was so slow， companies can only do it once a year， two times a year， maybe three times a year。
+### 持续性进攻性安全
+
+那么今天什么改变了？今天我们有了新技术，这正是我想讲的：我们如何利用这一新领域的 AI 工具、LLM 和前沿模型，以持续、可扩展的方式进行渗透测试。这就是我们推出 Evo 持续性进攻性安全的原因。这显然与我们在 Snyk 内部做的事情密切相关，但我今天要讲的理念是通用的。你可以把我告诉你的这些原则，拿去向展厅里的任何一家供应商进行验证。所以我希望你们思考以下几件事。
+
+<details><summary>Original English</summary>
+
+Okay, so what changes today? Today we have a new technology, and this is exactly what I want to talk: how we can leverage this new area of AI tools and LLM and frontier models to actually do pen testing on a continuous manner in a scalable manner. And this is why we're introducing Evo continuous offensive security. Okay, so this is obviously very tied up to what we're doing within Snik, but what I'm going to tell you today is general. Okay, you can take the principles of what I'm telling you, and you can actually verify that with any vendor out there in the expo. Okay, so I want I want you to think about the following things.
+
 </details>
 
-[Speaker 1]: 考虑到如今 AI 攻击者无休止地发起攻击，一年做两次渗透测试根本不够用。在一年中其余的 350 天里，没有任何人对你的应用进行安全测试。不仅如此，测试结束拿到的结果往往是一份长达百页的复杂 PDF 报告，你得把它分发给开发人员，再去梳理哪些问题真实存在、哪些不是，然后开始修复，接着还得重新测试。这听起来就像九十年代的场景，在当下已经不合时宜了。但它曾是业界的黄金标准，也是测试应用业务逻辑最有效的方法。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so combining the fact that nowadays， our ai attackers are trying to continuous the attack us like doing their spantesting two times a year is simply not good enough。 okay。 so what are you going to do with the rest of the three hundred fifty days？ you have a yell that no one tested your application。 not now， not only that the results you got the result， you got this crazy and glogified poouked in pdf that you had to send you your developers。 you had to take it back to understand what's really。 and what's not and then to start fixing that。 and then you had to retest okit sounds like a movie from the nineties， right？ it doesn't make sense to do it this anymore。 but this was the gonderstandthis。 this is what we were doing now。 i think， is this is the best method out there to actually test your application for its business logic。
+今天你需要做的，是让你的生产系统为“未知的未知”做好准备。为此，你需要一种新范式。首先，显然你需要 AI 渗透测试能力，我很快会再深入讲这一点。但你也需要开始引入红队测试（red teaming）的概念。也就是 agent 红队测试：它的理念是进行多步攻击，尝试模拟提示词注入、数据渗出和目标劫持（goal agenting），当然还要把它与擅长识别授权问题的动态测试结合起来。所以我们把所有这些能力整合在一起，作为我们 Evo 产品的一部分，构建了一套完整的进攻性安全套件。我们的理念是帮助你应对这样一个事实：攻击者正在利用与我们相同的工具，7×24 小时持续不断地寻找漏洞，速度比以往任何时候都快，而你的积压问题根本无力招架。
+
+<details><summary>Original English</summary>
+
+Okay, so what you need to do today, you need to prepare your production system from the unknowns, unknowns. Okay, and for that, you need a new paradigm. Okay, so first of all, obviously, you need AI pen testing capabilities, which I will double click on soon again. But you also need to start taking the concept of red teaming. Okay, so agent red teaming: the idea is to take multi-steps attacks. Okay, so to try to simulate prompt injection or data exfiltration and goal agenting, and obviously to combine it with dynamic testing that is good at identifying authorization issues. So we are taking all of those capabilities together. We are building one suite out of that for offensive security as part of our Evo offering, and the idea is to help you actually mitigate or help you handle the fact that the attackers are leveraging the same tools that we are using, and they are doing that in a continuous manner, 24/7, finding vulnerabilities faster than before, and your backlog simply can can stand up with that.
+
 </details>
 
-### 持续进攻性安全与 AI 渗透测试架构
+### AI 渗透测试架构
 
-[Speaker 1]: 那么现在发生了什么改变？今天我们拥有了新技术。这正是我想谈的：如何利用这一波 AI 工具、LLM 和前沿模型，以持续、可调度的模式执行渗透测试。这也是为什么我们推出了 EVIL——持续性进攻性安全。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so what changes today today？ we have a new technology。 and this is exactly when i want to talk how we can leverage this new area of AI tools and LLM and volunteer models to actually do pana strink on a continuous manu in a scheduabled manner。 and this is why we're introducing evil， continuous offensive security。
+那么，我们在 AI 渗透测试上有什么不同之处？我之前说过，渗透测试最大的价值始终在于人类最终真正理解业务上下文。现在我们把这一点交给了 LLM，如果说 LLM 有什么非常擅长的事情，那就是理解业务上下文。所以在幕后，我们利用 LLM，并以持续的方式来做这件事。你再也不用一年只做两次或三次渗透测试了。我们会在每次代码变更时执行。你提交的每一个 PR，每一次变更增量，我们都会为你运行这次渗透测试，并告诉你的开发人员需要修复什么，以及应该如何改进。
+
+<details><summary>Original English</summary>
+
+So what we're doing differently within AI pen testing? Okay, so I told you before, the great promise of pen testing was always the fact that the human, at the end, really understand the business context. Okay, so now we are taking this to the LLM, and if there is something that LLM are very good at, is really trying to understand the business context. So behind the scene, we are leveraging the LLMs, and we are doing that in a continuous manner, right? So no longer you're going to do things like do pen testing twice a year or three times a year. We're going to do it on every code change. Okay, every PR that you send, every delta, we're going to run this pen test for you, and we're going to tell your developers what they need to fix and how do they need to do it differently.
+
 </details>
 
-[Speaker 1]: 这自然与我们在 Snyk 内部所做的工作紧密相关，但我今天所讲的内容具有普适性，你可以将这些原则套用到行业中任何厂商的方案上去验证。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so this is obviously very tied up to what we're doing within snake。 but what i'm going to tell you you today is general， okay， you can take the principles of what i'm telling you， and you can actually verify that with any window out there in the export。
+显然，我们利用了对应用上下文的理解，但我们同时也在帮整个行业减少误报。我们面临着严重的误报问题，所以我们实际上会向你证明我们发现的漏洞是真正可利用的，而不只是把它们标记为 bug。我们真的会帮你证明它们可利用，并且我们会从许多不同的机器和环境中获取上下文，将它们整合在一起，用来指导我们的 LLM。这就是我们不同的地方，我认为这也正是这个解决方案如此独特、如此契合现状的原因——毕竟我们每个人现在都在生产环境中运行着好几个代码引擎，推送着比以往任何时候都多的代码。
+
+<details><summary>Original English</summary>
+
+Obviously, we leverage our understanding of the application context, but we also help reduce the false positive for us as a industry. We have a severe problem of false positive, so we are actually proving you that the vulnerabilities that we are finding are actually exploitable, and we just just flag them as bugs. We actually help you prove that they are exploitable, and we take context from many different machines and from many different environments, and we combine them together to help guide our LLMs. Okay, so this is what we're doing differently, and I think this is really what makes this solution so unique and so well positioned to the fact that each one of us have a few code engines running in production and pushing more code than ever.
+
 </details>
 
-[Speaker 1]: 我希望大家思考以下几点：当前你需要让生产系统做好应对“未知的未知”（unknown unknowns）的准备，为此需要一套新的范式。首先，你显然需要 AI 渗透测试能力（稍后我会深入展开）；但同时你也需要引入智能体红队测试（Agentic Red Teaming）的概念。其核心是执行多步攻击，模拟提示词注入、数据外泄或目标劫持（goal hijacking），并将其与擅长发现授权问题的动态测试相结合。我们将这些能力整合在 EVIL 套件中，旨在帮助大家应对攻击者利用相同工具、7x24 小时以更快速度寻找漏洞而导致防御方积压无法招架的现状。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so i want i want you to think about the following things。 okay。 so what you need to do today， you need to prepare your production system from the unknown unknowns。 okay。 and for that， you need a new parwer diam。 okay。 so first of all， obviously， you need the AI pantesting capabilities， which i will doubicly on soon again， but you also need to start taking the concept of red timing。 okay， so agent to red timing。 the idea is to take multhe steps attacks。 okay。 so to try to simulate prompty jjection or data exploration and goal eye inkin， and obviously， to combine it with dynamic testing that is good at identifying authorization issues。 so we are taking all of those capabilities together。 we are building one sweet out of that for offensive security as part of our evil offering。 and their idea is to help you actually mitigate or help you a handle the fact that there are tackkles are leveraging the same tools that we are using。 and they are doing that in a continuous manual， twenty four seven finding vulnerababilities faster than than before， and your backlog simply can can can stand up with that。
+那么，我们是怎么做的？它在幕后是如何运作的？我想让大家明白，我们并不是把静态扫描器或 DAST 扫描器拿过来，简单地和 LLM 拼在一起。我们是使用 LLM 从零开始构建的。我们有一系列相互协作的 agent。第一个是 LLM 编排器（orchestrator），可以把它想象成大脑。这个 agent 会按照一个动态计划工作，并且知道如何调度所有不同的子 agent。
+
+<details><summary>Original English</summary>
+
+Now, how do we do it? How does it work behind the scenes? Okay, so what I want you to understand is we are not taking the static scanners or the dust scanners and just combining with LLM. Okay, we build it from the ground up using LLM. So we have a series of a few agents working together. The first one is the LLM orchestrator. Okay, imagine it as the brain. This agent is working according to a dynamic plan that it follows, and it knows how to operate all the different sub agents.
+
 </details>
 
-[Speaker 1]: 那么在 AI 渗透测试中，我们有哪些不同的做法？前面提到过，渗透测试最大的优势在于人类能够深入理解业务上下文；现在我们将其交给大模型来做，而大模型非常擅长去理解业务上下文。我们在幕后利用大模型，以持续的方式运行测试。你不再需要一年只做两三次渗透测试，而是在每次代码提交、每个 PR、每次增量变更时，都会自动运行渗透测试，并直接告知开发者需要修复什么以及如何修改。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so what we are doing differently within AI pantesting。 okay。 so i told you before the great promise of fantesting was always the fact that the human and the end really understand the business context。 okay。 so now we are taking this to the l lamb。 and if there's something that alellama are very good at is really trying to understand the business context。 so behind the ying， we are leveraging the all lams， and we are doing that in a continuous manner。 rights are no longer yougonna do things like do pantesting twice a year or three times a year。 we gonna do it on every coal change。 okay， every PR that you send every delttown。 we're gone around this spentist for you， and we're gonna tell your developers。 what do you they need to fix and how do they need to do it differently？
+下一个是侦察（recon）agent，你可以把它想象成你的精锐情报部队。它的任务是尽可能收集关于不同网络端点、不同 API、不同指纹的所有数据。把所有这些数据汇总起来，从中梳理出一个架构，然后交给下一个 agent。
+
+<details><summary>Original English</summary>
+
+The first agent, or actually the second agent, is the recon. Okay, you can imagine it as your elite intelligence units. The idea is to collect all the data it can about the different network endpoints, the different APIs, the different fingerprints. Collect all of this data together, formalize an architecture out of that, and hand it to the next agent.
+
 </details>
 
-[Speaker 1]: 显然，我们利用了对应用上下文的理解，同时也大幅减少了误报。误报是整个行业面临的严重痛点。我们不会直接将发现的问题简单标记为缺陷，而是向你实际证明漏洞确实是可被利用的（exploitable）；我们从多种设备与环境中提取上下文信息整合在一起，用于指导大模型。正是这种方式构成了该方案的独特性，使其非常适应当下每位开发者都在生产环境中运行代码生成智能体并产生海量代码的现实。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: obviously， we leveelage our understanding of the application context， but we also helplly use the false positive for us as a industry。 we have a severe problem of false positive。 so we are actually proving you that the vulignabiliunities that we are finding are actually exploitable， and we jump just flag them as bugs。 we actually prehat you prove that they are exploitabthem， and we take context for many different machines and for many different environments， and we combine them together to help to guide our l limbs。 okay。 so this is what we're doing differently。 and i think this is really what makes this solution so unique and so well positioned to the fact that each one of us have a few code engagets running in production and pushing more code than ever。
+再下一个是漏洞测试（vulnerability testing）agent。它实际上也是一系列专门化的 agent。其中一些专门针对众所周知的漏洞类别，另一些则负责在野寻找漏洞，它们会试图攻破你的应用程序，理解业务上下文，弄清楚攻击者能渗透到哪里。然后，它们会把结果交给“法官”（judge），我喜欢这样称呼它，也就是漏洞利用验证（exploit validation）。前一个 agent 发现的每一个漏洞，现在都会被移交给这个“法官”，它的目标是告诉我们这是不是一个真正的漏洞，它是否可以被利用。这正是为了降低认知负荷，减少系统中的误报数量。
+
+<details><summary>Original English</summary>
+
+And the next agent is the vulnerability testing. It's actually again a series of a few specialized agents. Some of them are targeting the well-known classes of vulnerabilities. Some of them are actually hunting for vulnerabilities in the wild, and they are trying to break your application to understand the business context and to understand where can attacker can get from, and then they hand it into the judge, as I like to call it, the exploit validation. So actually, every vulnerability that the previous agent find are now being handed over to this judge, and the goal of the judge is to tell us whether this is a real vulnerability or not, to tell us whether this can be exploitable or not, exactly because we want to reduce the cognitive load, exactly because we want to reduce the amount of false positive we have in the system.
+
 </details>
 
-### 多智能体协作机制与选型原则
+接下来是修复（remediation）agent，因为我们做的每一件事，都希望是可执行的。我们不想报告一个最终让开发人员不知道该怎么处理的漏洞。再往后是报告（reporting）agent，因为一切都需要形成报告。
 
-[Speaker 1]: 那么我们具体是如何实现的？其底层机制是怎样的？需要明确的是，我们并不是将传统的静态扫描或 DAST 扫描简单地拼接上大模型，而是完全基于大模型从底层重新构建的。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: now how do we do it？ how does it work behind the things？ okay。 so what i want you to understand is we are not taking the static scanners or the dust scners and just combine him with LLM。 okay， we build it from the ground up up ugalalyym。
+<details><summary>Original English</summary>
+
+Coming up next is the remediation agent because everything we do, we want to make actionable. Okay, we don't want to report about a vulnerability that eventually the developers they don't know what they can do with that. And coming after that is the reporting agent because everything needs to be reported.
+
 </details>
 
-[Speaker 1]: 我们设计了一系列相互协作的智能体。首先是 **LLM 编排智能体（Orchestrator）**，可以将其视为大脑，它根据动态规划进行运作，负责调度其他所有子智能体。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so we have a series of a few agents working together。 the first one is the LM orchestrate。 okay， imagine it as the brain。 this agent is walking according to a dynamic plan that it follows， and he knows how to operate all the different sub agents。
+### 评估方案的四个问题
+
+那么，什么让我们与众不同？我也强烈建议你们拿着这些要点，去核查外面每一家试图为你提供解决方案的供应商，或者如果你打算在内部自建 AI 渗透测试方案，也可以用它们来对照。现在这是一个庞大的行业。我认为你需要记住的最重要的一点——尤其是今天在座的开发人员已经知道的——是上下文决定一切。你喂给 LLM 的上下文有多好，你的 LLM 就有多好。
+
+<details><summary>Original English</summary>
+
+So what makes us different? And those are the point I urge you to check with every vendor out there trying to provide you with a solution, or whether you want to implement a solution in house for AI pen testing. This is a huge industry right now. So I think the most important thing you need to remember is, and you already know that, especially the developers in the room, context is everything. Your LLM are as good as the context that you feed them with.
+
 </details>
 
-[Speaker 1]: 紧接着是**侦察智能体（Recon Agent）**，相当于精锐情报部队。其职责是尽可能收集不同网络端点、API 和系统指纹等数据，整合成架构模型并传递给下一个智能体。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: the first agent， or actually， the second agent is the recon。 okay， you can imagine it as your elite intelligence unit。 the idea is to collect all the data it can about the different network can points the different api。 the different phinkle prints collect all of this data together， formalize an architecture out of that and hand it to the next agent。
+所以我们在尝试做的，并不是把 AI 渗透测试方案作为一个孤立的工具来运行。我们实际上会从所有之前的扫描器中向它输入数据。静态代码扫描器、动态代码扫描器、所有不同的 agent 引擎都会结合在一起，输入到我们的 AI 渗透测试方案中，因为这样我们就能知道如何定制，知道如何引导 LLM 去哪里查找。而且大家也知道，对于 Mythos 或 Fravel 这类模型，当它们知道该去哪里看时，结果会好得多。所以这是我们做的一件非常独特、非常具有差异化的事情。
+
+<details><summary>Original English</summary>
+
+So what we're trying to do, we are not just taking our AI pen testing solution as a standalone. We actually feed it with data from all the previous scanners. Okay, so the the static code scanner, the dynamic code scanner, all of the different agent engines are being combined together, and they are being fed into our AI pen testing solution because that way we know how to tailor and we know how to guide the LLM where to look for. And as you know, also for Mythos or for Fravel, when those models know where to look, the results are significantly better. So that's one thing we're doing that is you know very unique and very differentiated.
+
 </details>
 
-[Speaker 1]: 下一个是**漏洞测试智能体（Vulnerability Testing Agent）**，它由多个细分专业智能体组成。有的针对已知的漏洞类型，有的则专门探测野外未知漏洞，尝试理解业务上下文并找出攻击者可乘之机，从而攻破系统。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: and the next agent is the vulnererability testing。 it's actually again a series of a few specialized agents。 some of them are targeting the well known classes of vulnererabilities。 some of them are actually hunting for vulnererabilities in the wild， and they are trying to break your application to understand the business context and to understand where can attackle can get from。
+此外，我也希望大家记住，单一解决方案是不够的。真正厉害的地方在于把这些东西结合起来。根据我们在实验室以及客户真实数据中看到的情况，把数据结合起来才是真正重要的，你不能只使用其中一种。有些特定类别的漏洞，DAST 是最适合的扫描器。因为它有一套非常详尽的预定义 payload，可以发送给你的应用程序，比如在跨站脚本（XSS）方面就非常有效。所以对于跨站脚本，DAST 是最好的解决方案；但如果你关注的是业务逻辑，那你就应该把它和渗透测试结合起来，因为那才是最佳方案。
+
+<details><summary>Original English</summary>
+
+And also, what I want you to remember is that one solution is not enough. Okay, the great thing about it is when you combine those things together, and based on the data that we see both from the labs and from real data from customers, combining the data together is really what's important, and you can't really you can't really use just one of them. Okay, there are certain classes of vulnerabilities. This dust is the best scanner for that. Okay, because you have a set of really exhaustive pre a set of really exhaustive payloads that you can send to your application, so it's very good, for example, with cross-site scripting. Okay, so dust for cross-site cross-site scripting is the best solution, but if you want again like business logic, then you should combine it with pen testing because it will be the best solution.
+
 </details>
 
-[Speaker 1]: 随后，它们将结果递交给**裁判智能体**——即我所称的**漏洞利用验证（Exploit Validation）智能体**。前序智能体发现的每个漏洞都会交给该裁判，其任务是判定这是不是一个真实存在的漏洞、是否真正可被利用，以此减轻认知负担，并削减系统中产生的误报。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: and then they handed into the judge， as i like to call it the exploit validation。 so actually， every vulnererability that the previous agents find are now being ended over to this judge。 and the goal of the judge is to tell us whether this is a real vulnerability or or not to tell us whether this can be exploititabil or not exactly because we want to reuse the cognitive load exactly because we want to reduce the amount of false positive we have in the system coming up。
+所以，如果我希望大家从今天的分享中带走一件事，那就是要意识到世界正在改变。你们已经知道了，这就是你们来到这里的原因。但过去，我们每隔几个月才测试一次应用程序，因为变更和变更的速度都很慢，而且最后还有人在对应用程序和变更进行推理。但那个世界已经不复存在了。现在，我们 7×24 小时都在向生产环境推送代码，而且有 LLM 在尝试理解应用上下文，并持续不断地试图攻破它。其中一些最快甚至只需要四分钟。这几乎是我刚才这场演讲时长的五分之一。
+
+<details><summary>Original English</summary>
+
+So I think what I really want you to take from this, if there is one thing I want you to take from me, is to realize that the world is changing. You already know that. That's what made you come here. But you know, we used to test our application once every few months because the change and the velocity of the change was so slow, and we had people at the end that were reasoning about the application and about the change. But that world does not longer exist, right? Right now, we are pushing code to production 24/7, and we have LLMs that are trying to reason about the application context, and they are trying to break it continuously. Some of them can do it in like as fast as four minutes. Okay, that's almost five times of the lecture of the session that I just did.
+
 </details>
 
-[Speaker 1]: 接下来是**修复智能体（Remediation Agent）**，确保所有输出都具备可操作性，避免向开发者报了一个漏洞却无人知道该如何处理。最后是**报告智能体（Reporting Agent）**，对所有结果进行系统归档与报告。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: next is the remediation agent because everything we do， we want to make actionable。 okay， we don't want to report about a vulnerability that eventually the developers， they don't know what they can do with that。 and coming after that is the report in agent， because everything in is to be reported。
+因此，当你开始为这个问题寻找新的解决方案时，你必须问自己四个问题。第一，我们是以持续的方式运行这个解决方案，还是它只是一个我们偶尔才运行一次的单点工具？这是一个重大的区别。第二，它们真的能对应用上下文进行推理吗？因为鉴于这些 LLM 的特性，应用上下文正是新漏洞不断涌现的地方。
+
+<details><summary>Original English</summary>
+
+So when you are coming to look for new solutions for this problem, you have to ask yourself four questions. Okay, first of all, do we run this solution in a continuous way, or is it just a point solution that we run every once in a while? Okay, that's a major difference. Second, do they really reason about the application context? Okay, because given the nature of those LLM, application context is really where the new vulnerabilities are coming from.
+
 </details>
 
-[Speaker 1]: 我们的差异化核心在哪？无论你是评估第三方方案还是打算在内部自建 AI 渗透测试，我都建议关注以下要点。尤其是现场的开发者都明白：上下文就是一切，大模型的效果取决于输入上下文的质量。我们并非将 AI 渗透测试作为孤立方案，而是将静态扫描、动态扫描等多种引擎的数据融合起来喂给 AI 渗透测试，明确引导大模型去哪里查找。当模型有了清晰的目标指引时，其检测效果会有质的飞跃。这是我们非常独特的优势。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so what makes us different？ and those of the point， i alge you to check with every vendow out there， trying to provide you with the solution or whether you want to implement a solution in house for air pantesting。 this is the huhuge industry right now。 so i think the most important thing you need to remember is， and you already know that especially the developers in the room context is everything your LLM are as good as the context that you feed them weak。 so what we're trying to do。 we are not just taking our AAI pantesting solution as it stand alone。 we actually feed it， we data from all the previous scanner。 okay。 so the the statics code scanner， the dynamical scanner， all lot of different engine engines are being combined together， and they are being fed into a our AI pantesting solution。 because that way， we know how to tailor， and we know how to get there lamb well to look for。 and as you know， also for methods of frabel， when those models ls know where look look results ts significantly better。 so that's one thing we are doing that is very uniquque and very differentiated。
+第三，它们还能消化多少更多的上下文？它们如何丰富数据？因为数据越丰富，LLM 的运行效果就越好，顺便说一句，成本也会越低。第四，它们真的能帮我证明确实存在 bug 并确保它是可利用的，还是仅仅把它标记为一个 bug？所以我们的目标不仅是帮助你更快地发现 bug，更是要做得更好、更便宜，并帮助作为开发人员或安全人员的你们，专注于最重要的事情。
+
+<details><summary>Original English</summary>
+
+And third, what more context can they digest? Okay, how can they enrich the data? Because the richer the data is, the better and by the way, cheaper the LLM operation is going to be. And the fourth part is, do they really help me prove that there is a bug and to make sure that this is exploitable, or they they just flag it as a bug? Okay, so our goal is not only to help you find the bugs faster, but to actually do it better and cheaper, and to help you as a developer or as the security people here focus on what matters most.
+
 </details>
 
-[Speaker 1]: 此外请记住，单一手段是远远不够的。结合实验室与实际客户数据来看，将多项技术融合成一体至关重要。对于某些特定漏洞类别（例如跨站脚本 XSS），DAST 凭借详尽预设的 Payload 测试仍然是最佳扫描工具；但如果你需要验证业务逻辑缺陷，则必须结合渗透测试。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: um and also what i want you to remember is that one solution is not enough。 okay， the great thing about it is when you combine those things together and based on the data that we see both from the labs and from real data from customers， combining the data together is really what's important。 and you can really， you can really use just one of them。 okay， there are certain classes of vulnnababilities。 this dust is the best canal for that。 okay， because you have a set of really exhaustive pread， a set of really exhausted um payloads that you can send your application。 so it's very good。 for example， with coursts， i scaping。 okay。 so does， for course， i think costs that scaping is the best solution。 but if you want again， like business logic， then you should combine it with pantesting because it will be the best solution。
+非常感谢大家。我每次演讲最后都会做一件事。我的梦想其实是当一名摇滚明星，但最后不得不做了一名网络安全创业者。所以作为替代，我要拍张照片。大家举起手来。好的，太好了。
+
+<details><summary>Original English</summary>
+
+So thank you very much. And I used to do it in every lecture. You know, my my my dream was to be a rock star, but I had to be a cyber entrepreneur. So instead of that, I'm going to take pictures. So ends up everyone. Okay. Great.
+
 </details>
 
-### 总结与评估维度的四个问题
+非常感谢。如果你们有问题，我就在这里。有兴趣的话，可以去展台看看，就在这附近。Snyk.io，来了解我们的新 AI 安全产品 Evo。非常感谢大家。
 
-[Speaker 1]: 我希望大家从今天的内容中带走的核心认知是：世界已经变了。过去我们每隔几个月才测试一次应用，因为发布节奏较慢，并且完全依靠人工来理解应用逻辑与变更；但那个时代已经不复存在了。如今我们全天候不间断地向生产环境推送代码，同时大模型正在持续分析应用上下文并尝试发起攻击，有些攻击仅需 4 分钟就能攻破系统，这还不到刚才讲座时长的一半。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so i think what i really want him to take from this。 if there is one thing i wanted to take for me is to realize that the world is changing。 you already know that， that's what made you come in。 but you know， we used to test our application once every few months， because the change and the velocity of the change was so slow， and we we had people at end that were reasoning about the application and about the change， but that world d does not longer exist。 right？ right now， we are pushing call to production twenty four， seven， and we have l limbs that are time to listen about the application context， and that are trying to break continuuously。 some of them can do it in like as fast as four minutes。 okay， that's almost five time of the lecture of the session that they just did。
-</details>
+<details><summary>Original English</summary>
 
-[Speaker 1]: 因此在寻找该问题的解决方案时，你需要问自己四个问题：
-1. **方案是否以持续模式运行？** 还是仅仅偶尔运行一次的单点工具？这是本质区别。
-2. **它是否真正对应用上下文进行推理？** 基于当前大模型生成的代码特性，应用上下文正是大量新漏洞滋生的地方。
-3. **它能吸收消化多少上下文？** 数据越丰富，大模型的运行效果越好，成本也会更低。
-4. **它是否能切实证明漏洞是可被利用的？** 是实际验证攻击可行性，还是仅仅草率地打上 Bug 标签？
-<details>
-<summary>Original English</summary>
-[Speaker 1]: so when you're coming to look for new solutions for this problem， you have to ask yourself full questions。 okay。 first of all， do we run this solution in a continuous way？ okay。 it just a point solution that we learn every once in a while。 okay， that's a major difference。 second， do they really reason about the application context？ okay。 because given the nature of dogzell， l mm， application context is really where the new foreign abilities are coming from。 and third， what more context can they digest？ okay， how can they enrich the data？ because the rich， the data is the better， and by the way， cheaper， the airelem operation is gonna be。 and the fourth path is， do they really help me wolve that there is a bug and to make sure that this is exploitable able data a just fgg it as a bug。
-</details>
+Thank you so much. And I'm here for questions. If you want, go for the boot. It's very close here. Snik.io. Meet Evo, our new AI security offering. Thank you so much.
 
-[Speaker 1]: 我们的目标不仅是帮大家更快发现漏洞，更是以更优质、更经济的方式推进安全，让现场的开发者和安全从业人员能够聚焦在最重要的事情上。非常感谢大家。我每次演讲都会做这件事——原本我想成为一名摇滚明星，但最后成了一名网络安全伴随者；所以我现在要拍张照片，请大家举起手来。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: okay。 so our goal is not only to help you find a bug's faster， but to actually do it better and cheaper and to help you as a developer or as the security people here focus on what matters most。 so thank you very much。 and i used to do it in every election。 you know， my my doing was to be a oxstyle， but i to be a cyblling cpanoon。 so instead of that， i'm going to take take picture so ends up everyone。
-</details>
-
-[Speaker 0]: 好的。
-<details>
-<summary>Original English</summary>
-[Speaker 0]: okay。
-</details>
-
-[Speaker 1]: 太棒了，非常感谢大家。接下来我在这里接受大家的提问。如果想去展台看看，Snyk 的展台就在附近，大家可以在那里体验 EVIL 这一全新的 AI 安全产品。非常感谢大家。
-<details>
-<summary>Original English</summary>
-[Speaker 1]: are 're great。 thank you so much。 and i'm here for questions。 if you want go for the boot， it's very closeer snicked that i'll meet evil。 i will new AI security offering。 thank you so much。
 </details>
