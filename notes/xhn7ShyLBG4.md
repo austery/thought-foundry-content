@@ -6,12 +6,12 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=xhn7ShyLBG4
 speaker: TechButMakeItReal
 tags:
-  - open-weights
-  - mixture-of-experts
-  - compute-economics
-  - model-distillation
-title: 重构算力经济学：中国AI开源权重的商业突围与地缘博弈
-summary: 本文深入探讨了中国AI实验室（如DeepSeek）免费公开前沿大模型权重的底层商业逻辑。通过厘清开源权重、开源代码与闭源API的定义和界限，揭示了混合专家模型（MoE）带来的单位算力成本优势。同时，分析了硬件巨头英伟达在开源生态中的受益机制，以及西方闭源阵营以模型安全为叙事、实质维护自身定价权的商业与地缘博弈。
+  - open-weight-models
+  - ai-business-model
+  - moe-architecture
+  - ai-infrastructure
+title: 中国开放权重AI模型的商业逻辑与行业影响
+summary: 文章探讨中国开放权重AI模型（如Qwen K3、DeepSeek）以低成本实现高性能的现象，分析其通过混合专家架构降低算力成本、以规模化基础设施而非模型权重本身构建护城河的商业模式，以及Nvidia、OpenAI和Anthropic对此的不同立场。
 insight: ''
 draft: true
 series: ''
@@ -20,69 +20,311 @@ area: tech-engineering
 project: []
 people: []
 companies_orgs:
-  - DeepSeek
-  - NVIDIA
+  - Nvidia
   - OpenAI
   - Anthropic
   - ASML
+  - DeepSeek
+  - Meta
+  - Alibaba
+  - Moonshot
+  - Mistral
 products_models:
-  - DeepSeek-V3
+  - Qwen K3
+  - DeepSeek V3
   - GPT-4
-  - Claude-Opus
+  - Claude Opus
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 战略破局：开源权重引发的权力转移
+过去两周，关于中国开放权重 AI 模型的讨论非常热闹。一款名为 Qwen K3 的中国开放权重模型，首次以极低的成本达到了与美国前沿模型相当的性能，这引发了一波“中国正在开放权重领域迅速追赶”的头条报道。第二天，Nvidia 首席执行官 Jensen Huang 发布了他的第一条个人社交媒体帖子，称开放权重模型是未来，应该成为维护美国 AI 领导地位的核心。随后，OpenAI 和 Anthropic 则朝相反方向拉响警报，警告华盛顿，廉价而强大的中国模型可能会带来不可接受的安全风险，并暗示这可能导致某种反乌托邦式的未来。特朗普政府内部显然存在分歧，无法决定究竟是允许、限制，还是彻底禁止开放权重模型。
 
-两周前，关于中国**开源权重**（Open Weights: 公开模型参数但保留训练数据和代码的发布模式）AI大模型在国际上引发了巨大反响。中国大模型初创公司 **DeepSeek** 推出的新一代模型 **DeepSeek-V3**，首次在性能上齐平了美国最前沿的闭源模型。这一突破不仅在开源社区引发轰动，也让芯片巨头 **英伟达**（NVIDIA）CEO **黄仁勋**（Jensen Huang）首次在社交媒体公开发帖，指出开源权重模型代表着AI的未来，且对于维持美国在AI领域的领导地位至关重要。与此相对，以 **Anthropic** 和 **OpenAI** 为代表的美国闭源先锋则在华盛顿政界拉响安全警报，警告廉价且强大的中国开源模型将带来灾难性的安全风险，试图游说政府对开源模型施加更严格的限制。与此同时，半导体巨头 **ASML** 股价因向中国交付大量光刻机的传闻导致市场剧烈波动，表明硬件层面的博弈同样焦灼。在这一系列地缘与商业博弈的背后，大模型的交付模式正在发生根本性改变。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-Two weeks ago, there was a big buzz about Chinese open-weights AI models. For the first time, a Chinese open-weights model, DeepSeek-V3, matched the performance of frontier American models. This success quickly made waves in the Chinese open-source AI community. Following this, NVIDIA CEO Jensen Huang posted on social media for the first time, stating that open-weights models are the future and will play a critical role in maintaining America's AI leadership. Then, Anthropic issued warnings in Washington, cautioning that powerful, cheap Chinese models could pose severe safety risks, painting a dystopian future. The Trump administration is clearly divided and unable to decide whether to completely restrict, limit, or allow open-weights models. To top it all off, ASML's stock crashed. Reports surfaced that Netherlands-based ASML, a key player in chip manufacturing, had shipped a large number of lithography machines to China, showing once again that China's AI hardware foundation is finding ways to bypass export controls. But why are they giving these models away? Who benefits from this? Why is Nvidia a staunch supporter of open weights, while Anthropic and OpenAI are strongly against it? When did Chinese AI labs turn into charitable organizations? What are they really doing? Let's discuss this in today's episode of AI Business.
+For the past two weeks, there has been a lot of noise about Chinese open-weight AI models. A Chinese open-weight model, Qwen K3, matched the performance of American frontier models at a fraction of the cost for the first time, and that set off a wave of China's catching up fast on open weights headlines. The following day, Jensen Huang, the CEO of Nvidia, publishes his first ever personal social media post, saying that the open-weight models is the future, and they should be core to preserving American AI leadership. Then, OpenAI and Anthropic sound alarms in the opposite direction, warning Washington that cheap and powerful Chinese models could create unacceptable security risks, alluding to a possible dystopian future. The Trump administration is clearly divided and can't make up its mind on whether to allow, to restrict, or to ban open-weight models altogether.
 
 </details>
 
-### 模式解构：司康饼、生百吉饼与完整配方
+而这一切之上最引人注目的，则是 ASML 股价的暴跌。荷兰 ASML 是芯片制造领域的关键企业，该公司分享了有关一家中国国有背景企业已开始量产光刻机的报道，这再次凸显出中国正在 AI 技术栈的多个层级上缩小差距。
 
-为了厘清这场开源与闭源的论战，我们必须准确界定商业AI模型的三种交付形态。我们可以用面包店的运作来做直观的类比：第一种是**闭源模型**（Closed Model: 将模型完全封装在 API 后，用户按 Token 付费的交付模式），这类似于面包店只出售做好的“司康饼”（Scone）。作为顾客，你无法得知配方，也无法更改司康的成分，只能在店家设定的价格和安全规则下通过 API 付费接入。第二种是**开源权重**，这相当于面包店出售未经烘焙的“生百吉饼”（Bagels）。虽然开发商依然保留了具体的训练配方与数据集，但他们向你提供了训练好的参数，允许你将面团带回家，加入三文鱼或奶酪进行深度个性化定制并随意部署。Meta、DeepSeek、阿里巴巴、Moonshot 以及 Mistral 发布的均为此类模型。第三种则是真正的**开源大模型**（Open Source: 彻底公开训练数据、完整训练代码及权重的透明发布模式），类似于面包师站在门口，向所有人免费发放包含所有制作细节和商业机密的“完整配方”。在当下的前沿AI领域，由于研发与数据清洗成本极其高昂，真正的开源模型几乎不复存在。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-First, let's get the definitions straight. Many people use 'open source' and 'open weights' interchangeably. So, what is the difference between open source, open weights, and closed models? Imagine a bakery. The bakery makes and sells scones. You go to this bakery and buy a scone. When you take it home, you cannot replicate it. You cannot bake the exact same scone because you don't have the recipe, and you cannot change anything about the scone you bought. But you can eat it as is. You have the finished scone as a product, and you can consume it by adding toppings if you like. This is what a closed model is. Closed models are sold as a service (SaaS). The company keeps the model entirely behind an API. They control the version, the safety parameters, they can change the behavior, and they can change the price. A closed model follows the classic Software-as-a-Service (SaaS) model. As a user, you pay for access to this model. Frontier AI models are typically sold as closed models because they are extremely expensive to build. When the model developer sells it as a finished product, they recoup their costs this way. That's why they host the model behind an API and charge per token. No competitor can directly copy a closed model. Now imagine you go to the same bakery and they tell you: 'Hey, we are starting to sell raw bagels. You can bake them with salmon, with eggs, with cheese, or take them home and customize them however you want.' But again, they don't give you the recipe. They give you the customization capability. This is an open-weights model. In AI models, weights control the model's behavior and how it generates responses. This is the core and most critical part of an LLM. It defines the model's characteristics. Companies that release open-weights models—like Meta, DeepSeek, Alibaba, Moonshot, and Mistral—give you something you can run locally and modify. They release the trained weights. Once you have these weights, you can use them or integrate them into your own products without needing anyone's permission. Now for the last one. When you walk into the bakery, the baker stands at the door and hands you printed recipes for every bagel, scone, and pastry they sell, including all variations, customization tips, and all secrets. They give it to you completely for free. This is true open source, and it is very rare. There are very few examples of true open-source models in frontier AI. This is because they are completely different from traditional commercial models; they are mostly research artifacts or scientific disclosures. They have no commercial nature because the training data, training code, and how they were built and trained are documented step-by-step for the public, allowing anyone to replicate and retrain these models from scratch. It should also be noted that today, there are no true open-source models that match the quality of frontier models. Therefore, when you hear the buzz about Chinese LLMs or Chinese 'open-source' models, keep in mind that what they are releasing are actually open weights. They are open-weights models, not true open source. This distinction is very important.
+And the cherry on top of it all is the crash of the ASML stock. Dutch ASML, the key player in chip manufacturing, shared reports that a Chinese state-backed firm had begun mass production of lithography machines, which emphasizes once again that China is closing gaps across multiple layers of the AI stack.
 
 </details>
 
-### 利益博弈：谁在为开源权重买单？
+但他们为什么要免费开放这些模型？这会影响到谁？为什么 Nvidia 支持开放权重，而 OpenAI 和 Anthropic 却强烈反对？中国 AI 实验室什么时候变成慈善机构了？它们真的是吗？在本期《AI 的商业逻辑》中，让我们深入探讨一下。
 
-这一技术分化直接重塑了产业的价值分配，不同群体各怀心思。对于普通大众而言，底层交付方式的区别并不影响使用体验；但对于企业用户，特别是医疗、金融和法律等对数据合规性极其敏感的行业，开源权重允许他们在**本地基础设施**（On-premise Infrastructure: 企业完全自主控制的物理或云端托管计算资源）上私有化运行模型，彻底消除了向外部服务器发送敏感数据的安全隐患。对于广大AI初创企业和独立开发者而言，使用开源权重能够显著降低对高昂闭源API的依赖，极大地优化了其产品的利润率。最具戏剧性的是以英伟达为代表的硬件层与云服务商，由于开源权重模型需要大量的本地算力来支撑微调和日常推理，这极大地刺激了市场对 GPU、高速显存及带宽的需求。黄仁勋大力宣传开源模型，本质上是因为无论上层是开源还是闭源，最终都会转化为对英伟达芯片的采购订单。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
-
-But why does this matter so much? Because this distinction affects specific groups of users. This brings us to the next point: who does this actually affect? Who is open weights really for? First of all, this does not affect ordinary LLM or AI users. If you are not in the tech business or a developer, what Chinese labs release won't change your daily life. The audience that cares about this consists of businesses—especially those in healthcare, finance, or law, who worry day and night about keeping their data within their own infrastructure. With open-weights models, enterprises can run the entire model on-premise. Instead of sending sensitive data to OpenAI's or Anthropic's servers, they keep all sensitive information locally. The second group that cares about this is startups and small tech businesses. Many of them cannot afford the high API pricing of closed-model companies. Think of LLM wrappers, niche AI businesses, indie startups, indie music apps, or anyone building a real tech business with a real product. If you have a real product and switch to an open-weights model, you will see a massive difference in your profit margins. The third group is the infrastructure layer—cloud providers and chip manufacturers. Now, this might surprise you. Why them? Because any business using an open-weights model needs the infrastructure to run it. They need cloud servers, GPUs, memory, and bandwidth to run these model weights. Therefore, companies that sell infrastructure also promote open-weights models. NVIDIA CEO Jensen Huang aggressively promotes open-weights models because NVIDIA doesn't care who has the best model. They don't care about the competition in the model market. Whether it is open source, open weights, or closed, all businesses using these models need chips to run them. Thus, NVIDIA, along with other chip makers and cloud providers, directly benefits from the growth of open-weights models.
+But why are they making these models available? Who does this affect? Why is Nvidia a proponent of open weight, when OpenAI and Anthropic are pushing back hard? Since when did Chinese AI labs become a charity? And did they? In today's episode of the Business of AI, let's dive in.
 
 </details>
 
-### 算力农场：DeepSeek 的低成本底牌与经济学
+### 闭源、开放权重与开源的区别
 
-面对开源权重的普及，人们常问：如果模型参数免费，DeepSeek 怎么赚钱？这里存在一个“种子与农场”的经济学逻辑。模型权重好比是植物的种子，即便 DeepSeek 将种子免费赠送，也并不意味着普通人能建立起一个高效的“农场”。在生产环境中以极低单元成本、高可靠性运行大模型，需要庞大的 GPU 集群、复杂的系统优化和电力支撑。DeepSeek 的核心商业模式并非售卖知识产权（这在训练完成后即为沉没成本），而是其低成本、高吞吐的**云端算力托管服务**。它能够凭借**混合专家模型**（Mixture of Experts: 简称 MoE，仅激活部分子网络进行推理的架构）的巧妙设计，利用智能路由仅激活特定专家网络，从而使 V3 的训练成本压缩至 560 万美元（而 GPT-4 超过 1 亿美元）。这种架构使 DeepSeek API 价格低至 GPT-4 的数分之一（同等业务量下，Claude-Opus 需 900 美元，GPT-4 需 450 美元，而 DeepSeek 仅需 80 美元）。
+首先，让我们先把定义理清楚。很多人把开放权重和开源混为一谈。那么，开源、开放权重和闭源模型之间究竟有什么区别？
 
-<details>
-<summary>Original English Source</summary>
+<details><summary>Original English</summary>
 
-Now, if you are listening to this, you might wonder: why do they release these weights? What is the point? If DeepSeek gives away its model weights for free, why would anyone pay DeepSeek? If anyone can download the weights, how do they make money? Here is how. Think of the weights as seeds. Think of the model weights as if you are thinking of seeds. When DeepSeek gives you access to the weights, they are printing instructions on how to plant the crop. Anyone in the world can take these instructions and plant this seed themselves. But owning a seed and owning a harvest are two completely different things. Owning a seed doesn't give you land. It doesn't give you water, fertilizer, sunlight, or the daily labor needed to grow this seed. The same is true for AI models. Running an AI model reliably, at scale, and cost-effectively requires GPU chips, electricity, data centers, systems engineers, and immense technical expertise to get the maximum throughput per dollar. Therefore, to do anything useful with these seeds, you have to build an entire farm. DeepSeek gives you the seeds for free, but owning the seed doesn't mean you can build the farm. That's why they release the weights. Weights are intellectual property, but DeepSeek doesn't make money by selling intellectual property. They make money by computing at scale. Large-scale compute is their product. Giving away intellectual property is not a constraint, because intellectual property has become a sunk cost once training is complete. What actually generates revenue after training is the industrial capability to serve this intellectual property to millions of API requests per second at a cost lower than anyone else. Any lab that sells API access to their model is running an industrial business. To put it simply, the output is generated text, and the unit cost (Unit Cost) is how much compute is required to generate that output, while the margin (Margin) is the difference between what they charge and the cost to produce it. Thus, the economics boils down to one question: who can generate a unit of output at the lowest cost? When we look at American frontier labs, think of them like a massive corporate headquarters. When a customer walks in with a request, no matter how simple or complex it is, they route it to every single employee in the building. Every agent, from the intern to the VP of customer success, has to look at the query, think about it, and only then does one of them respond. On one hand, you might think this is incredibly wasteful. But this is exactly how AI models like OpenAI's GPT-4 family or Anthropic's Claude operate. Every single query activates the entire model, every single weight, no matter how simple the query is. What they do in China instead is use an intelligent router. The router first looks at the incoming query and sends it directly to just two specialists in the call center who can answer it, while the other floors remain idle. If the other floors remain idle, their existence doesn't cost anything. The architecture used by Chinese LLMs is called Mixture of Experts (MoE). The math behind it is very simple. Instead of paying to activate the entire model for every request, you only pay for the small part of the model that is relevant to the question you asked. DeepSeek has a lower cost by design, which is why Chinese LLMs can afford to give away open-weights models. This makes strategic sense for their business. Training DeepSeek's V3 model ultimately cost around $5.6 million. GPT-4 cost well over $100 million. This cost difference is enabled by architectural decisions, because using a Mixture of Experts reduces the compute per query. That is exactly why DeepSeek can charge just a fraction of what GPT charges for equivalent performance. Look at the numbers. On DeepSeek's API, the operating cost for a certain volume might be $80. The equivalent operating cost on GPT-4 would be $450. And on Anthropic's Claude Opus, it would be $900. Again, this is possible because DeepSeek's actual cost to generate a million tokens is significantly lower than what OpenAI or Anthropic pay for their generation.
+First things first, let's get the definition straight. There's a lot of people using open weight and open source interchangeably. So what is the difference between open source, open weight, and closed models?
 
 </details>
 
-### 安全叙事与定价权的地缘终局
+想象一家面包店。这家店制作烘焙食品并出售。你走进店里买一个或多个司康饼。你把司康饼带回家后，无法把它复制成更多个。你也烤不出完全一样的司康饼，因为你没有配方。你无法改变司康饼的任何地方，但你可以享用它。你付钱买到的是一个成品，这就是你的司康饼，你可以尽情享用。这就是闭源模型。
 
-为什么西方闭源实验室收费如此高昂？除了算力成本外，主要因为它们在模型设计中做出了不同的抉择。例如 Anthropic 将品牌绑定在高度安全与**确定性**（Determinism: 系统在相同输入下产生一致输出的确定性特征）上，宁可牺牲成本也要确保模型的强对齐与合规性；而 MoE 架构路由机制固有的**非确定性**（Non-determinism: 系统在相同输入下可能产生不同输出的特性），对高度敏感的生成精度存在微小影响。然而，闭源模式的壁垒正在面临**模型蒸馏**（Model Distillation: 利用大型模型的输出作为监督信号来训练较小模型的技术）和企业间谍活动的降维打击，竞争对手仅需反复调用闭源API，就能训练出克隆其能力的开源模型。当闭源模型的技术“秘密”无法维持，决定胜负的依旧是底层的算力基础设施建设。因此，华盛顿充斥着围绕“安全风险”的政治叙事，其底层实质是闭源巨头为保护自身商业定价权和对抗地缘竞争而构建的利益防线。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
+Imagine a bakery. The bakery makes baked goods and sells them. You come to this bakery and you buy a scone, one or multiple scones. You can't multiply the scone when you bring it home. You can't bake the exact same scone because you don't have the recipe. You can't change anything about the scone, but what you can do is that you can enjoy it. You have access to a finished product that is your scone, and you can enjoy it in exchange for payment. This is what a closed model is.
 
-But look, if DeepSeek saved so much money using this architecture, why are Western labs so expensive? Because labs made different choices. The MoE architecture used in Chinese open-weights models is primarily a routing system, and this routing system exhibits non-determinism, meaning if you ask the exact same question twice, you might get slightly different answers. Anthropic's Claude operates on a different architecture, which is known to be very precise. For a company like Anthropic, whose entire brand is built on safety and alignment, they have to choose a much safer, more deterministic architecture, even at a higher cost. They consciously make this trade-off because Anthropic optimizes for consistency and safety. OpenAI, interestingly, sits somewhere close to DeepSeek's logic. They also use Mixture of Experts models, but unlike DeepSeek, they dedicate significant compute to safety-related tasks, trying to balance safety and cost efficiency at the same time. The key takeaway here is that architectural choices reflect what each lab prioritizes. DeepSeek optimizes for cost. It might not be the most deterministic or precise, but it is extremely cheap (and weights are free). Anthropic optimizes for alignment and consistency, which is why it requires so much capital. OpenAI tries to achieve both, but as you know from our videos, OpenAI is struggling financially under this pressure. But again, this doesn't answer my original question: why give the weights away for free? Of course, your product's margins might be smaller compared to Anthropic's, but it works for the majority of LLM wrappers. Why give the weights away for free? This, ladies and gentlemen, brings me to my final point, because there is no other way to survive. Remember the seeds and the farm analogy? DeepSeek's moat was never in the seed or the model itself. It was in the farm. In other words, it comes down to their ability to run the lowest-cost compute infrastructure. If a competitor cannot match your low operational costs, even if they have the entire recipe, even if someone steals it and leaks it, having the recipe won't protect their pricing power. This is why Jensen Huang supports open weights. Of course, NVIDIA makes money regardless of which model is used—whether it is open weights, open source, or closed. But his key point is that open weights is the future, and even the most closed frontier labs cannot stop their models from leaking into the open ecosystem. We have done entire episodes on corporate espionage, and OpenAI, Anthropic, Gemini, and all other frontier labs are highly vulnerable to corporate espionage. This is a very real threat. Even if no secrets leak directly, or if they guard them securely, competitors can simply query the closed models' APIs repeatedly and use the outputs as training data for their own models. This process is called Model Distillation, and it effectively clones the capabilities of the original model without ever seeing its weights. It turns out weights might not be the ultimate weapon. Ultimately, if everyone has access to the seeds, it is time to build a farm that cannot be beaten. So, let's return to where we started. As Jensen Huang said, open weights is the future. Closed AI advocates and Anthropic claim there are severe safety risks because it threatens OpenAI's and Anthropic's pricing power. Therefore, when they warn Washington about dystopian threats, it is not just about safety. While safety is a legitimate concern, make no mistake: behind the safety narrative, the big players are playing a game of massive business and geopolitics. We hope you found this useful, and we'll see you in the next episode. Goodbye.
+</details>
+
+闭源模型是作为服务出售的。公司将模型完全隐藏在 API 背后。它控制版本更新，控制安全性，可以改变模型的行为，也可以调整定价。
+
+<details><summary>Original English</summary>
+
+Closed models are sold as a service. The company keeps the model fully behind an API. It controls the versioning. It controls the safety. It can change the behavior. It can change the pricing.
+
+</details>
+
+闭源模型遵循的是经典的软件即服务模式。作为用户，你可以以一定的价格租用该模型的访问权限。所有前沿 AI 模型都以闭源形式出售，是因为它们的制造成本高得惊人。当生产模型的公司将其作为成品出售时，就能收回成本。因此，它们把模型放在 API 后面，按 token 收费。没有竞争对手能直接复制出这个闭源模型。
+
+<details><summary>Original English</summary>
+
+But closed model follows the classic software as a service model. As a user, you can rent access to this model for a certain price. The reason all frontier AI models are sold as closed models is because they're staggeringly expensive to make. And when the company that produces the model sells it as a finished product, they recoup the costs. So they put the model behind an API and sell access by the token. No competitor can directly create a copy of the closed model.
+
+</details>
+
+现在，想象你来到同一家面包店，他们说：“嘿，我们开始提供早餐贝果了。你可以配三文鱼，配鸡蛋，配火腿，或者把这些贝果买回家，按自己的想法做点什么。”同样，他们并没有出售贝果的配方。他们出售的是定制能力。这就是开放权重模型。
+
+<details><summary>Original English</summary>
+
+Now, imagine you come to the same bakery and they say, hey, we are starting to offer breakfast bagels. You can have them with salmon. You can have them with eggs. You can have them with ham, or you can buy these bagels and make something that you want at home. Again, they're not selling the recipe of the bagel. They're selling customization. This is the open weight model.
+
+</details>
+
+在 AI 模型中，权重控制着模型的行为方式以及它如何响应提示词。这是 LLM 最关键、最有价值的部分。它决定了任何一个 LLM 的行为。提供开放权重模型的公司——Meta、DeepSeek、阿里巴巴、Moonshot 和 Mistral——给了你一个真正可以拿走并下载的东西。这个东西就是训练好的权重。当你拥有这些权重时，你可以直接运行它们，或者将其嵌入到自己的产品中，而无需征得许可。
+
+<details><summary>Original English</summary>
+
+In AI models, weights control how the model behaves and how it responds to the prompts. This is the most critical and the most valuable part of an LLM. It dictates the behavior of any given LLM. The company that provide open weight models, Meta, DeepSeek, Alibaba, Moonshot, and Mistral, give you something that you can actually take and download. That something is the trained weights. When you have those weights, you can run them or embed them inside your own product without asking permission.
+
+</details>
+
+现在看最后一种。你来到面包店，看到一位厨师站在门口，免费分发店里卖的每一种贝果、每一种变体、每一个司康饼、每一款产品、每一种定制方案，以及你能想到的每一个秘方的打印版。他们就是免费送出去。这才是真正的开源，而且极其罕见。
+
+<details><summary>Original English</summary>
+
+And now the last one. You come to the bakery and you see a chef standing at the door and handing out printed recipe for every bagel they sell, every variation, every scone, every single product, every customization, every secret you can think of. They're just giving it out for free. This is the true open source, and it's extremely rare.
+
+</details>
+
+真正开源的模型例子并不多，原因在于它们与传统意义上的模型大不相同，更像是一种研究产物或科学发现。它们完全没有商业化，因为训练数据、训练代码以及构建和训练的每一步都是公开知识，任何人都可以从头重建这些模型。同样值得注意的是，截至目前，还没有任何开源模型能够在质量上与前沿模型相匹敌。
+
+<details><summary>Original English</summary>
+
+There aren't that many examples of real open source models, and the reason for that is because they are quite different from a traditional understanding of the model because they're more of a research artifact or a scientific discovery. They are not commercialized at all because the training data, the training code, every step of how they were built and trained is public knowledge, and anyone can rebuild these models from scratch. It is also important to note that as of today, there are no open source models that are able to compete with the quality of frontier models.
+
+</details>
+
+所以，当你听到关于中国 LLM 或中国开放模型的种种热议时，很重要的一点是要明白，他们发布的是权重。那是开放权重模型，不是真正的开源。这种区别意义重大。但为什么意义重大呢？因为这种区别影响到一群非常特定的用户，这就引出了我的下一个观点。
+
+<details><summary>Original English</summary>
+
+So when you hear all the fuss about Chinese LLMs or Chinese open models, it is important to note that what they are releasing is the weights. It's the open weight model. It's not the true open source. That distinction matters enormously. But why doesn't matter enormously? Because this distinction affects a very specific group of users, which brings me to the next point.
+
+</details>
+
+### 开放权重真正影响谁
+
+这究竟会影响到谁？谁应该关心开放权重？首先也是最重要的，这和普通的 LLM 或 AI 用户没有任何关系。如果你不是科技企业，也不是开发者，中国实验室发布的这些东西不会改变你生活中的任何事。
+
+<details><summary>Original English</summary>
+
+Who does this really affect? Who should care about the open weight? First and foremost, this has nothing to do with the regular LLM or AI users. If you're not a tech business, if you're not a developer, there is nothing that is going to change in your life because of what the Chinese labs are releasing.
+
+</details>
+
+真正关心这件事的受众是企业——医疗、金融和法律行业的企业，那些日夜担心数据离开自己内部基础设施的企业。有了开放权重模型，企业可以完全在自己的防火墙内运行模型，从而将敏感数据留在本地，而不是发送到 OpenAI 或 Anthropic 的服务器上。
+
+<details><summary>Original English</summary>
+
+The audience that cares about this is businesses, businesses in healthcare and finance and legal, the ones that worry day and night about their data leaving the infrastructure, their internal infrastructure. With open weight models, businesses can run the model entirely inside their own walls, and that would keep the sensitive data local rather than sending it to OpenAI's or Anthropic servers.
+
+</details>
+
+第二类关心这件事的是初创公司和小型科技企业，原因在于它们中的许多根本负担不起前沿公司的定价。比如 LLM 套壳应用、细分领域的 AI 企业、独立初创公司、独立应用，基本上就是任何真正做科技业务、有真实产品的人。如果你有一个真实的产品，然后切换到开放权重模型，你会明显感受到利润率的变化。
+
+<details><summary>Original English</summary>
+
+The second group that cares about this is startups and small tech businesses, and the reason they care about it is because many of them cannot afford pricing of the frontier companies. So think LLM wrappers, niche AI businesses, indie startups, indie apps, basically anyone who builds a real technology business and has a real product. If you have a real product and you switch to the open weight model, you are going to feel the difference in the margins.
+
+</details>
+
+第三类则是基础设施层——云服务商和芯片制造商。这一点可能有点出人意料。为什么是它们？因为任何使用开放权重模型的企业，仍然需要运行模型的基础设施。它们需要云、GPU、内存，以及让这些模型权重运转起来的所有配套设施。所以，向闭源模型出售基础设施的公司，同样会把它卖给开放权重模型。
+
+<details><summary>Original English</summary>
+
+And the third group is the infrastructure layer, cloud providers and chip makers. Now this one may be somewhat of a surprise. Why them? Because any business that uses an open weight model, they still need the infrastructure for that model. They need the cloud, the GPUs, the memory, all of the wiring to make this model weights work. So the companies that sell infrastructure to closed models will sell it to open weight models too.
+
+</details>
+
+Nvidia 首席执行官 Jensen Huang 之所以如此大力推广开放权重模型，是因为 Nvidia 根本不在乎谁拥有最好的模型。它根本不在乎模型市场的竞争。无论是开源、开放权重还是闭源，每一家使用这些模型的企业都需要芯片来运行它们。因此，Nvidia 以及其他芯片和云服务提供商，都是开放权重模型崛起的直接受益者。
+
+<details><summary>Original English</summary>
+
+The reason Jensen Huang, the CEO of Nvidia, of all places, heavily promotes the open weight models, is because Nvidia doesn't care who has the best model. It doesn't care about the competition of the model market at all. Whether it's open source or open weight or closed, every business using these models needs the chips to run. So Nvidia, as well as other chip providers and cloud providers, is the direct beneficiary of the rise of open weight models.
+
+</details>
+
+### 免费开放权重如何赚钱
+
+现在如果你听到这里，可能会想：那为什么要把这些权重送出去呢？意义何在？如果 DeepSeek 免费送出它的模型权重，还有谁会给 DeepSeek 付钱？如果任何人都能下载权重，它们打算怎么赚钱？办法就在这里。
+
+<details><summary>Original English</summary>
+
+Now if you're listening to this and thinking, but why would you sell those weights? What's the point? If DeepSeek gives away its model weights for free, why would anyone pay for DeepSeek at all? If anybody can download the weights, how are they going to make money? Here's how.
+
+</details>
+
+想象一颗种子，比如一颗番茄种子。把模型权重想象成种子。当 DeepSeek 开放其模型权重的访问权限时，它是在公布种植这种特定作物的说明。世界上任何人都可以拿着这些说明自己去种这颗种子。但拥有一颗种子和拥有一次丰收，完全是两码事。
+
+<details><summary>Original English</summary>
+
+Imagine a seed, like a tomato seed, for example. Think of the model weights the way you would think of a seed. When DeepSeek gives access to its model weights, it's publishing the instructions for growing this specific crop. Anyone in the world can take those instructions and plant this seed themselves. But owning a seed and owning a harvest are two completely different things.
+
+</details>
+
+拥有种子并不会给你土地。它不会给你水、肥料、温室，或者每天照料这颗种子的劳动力。AI 模型也是如此。要规模化、可靠且廉价地运行一个 AI 模型并实际生成输出，需要 GPU 芯片、电力、数据中心、工程团队，以及在算力中压榨出每美元最大产出的巨大技术能力。这意味着，要想用这些种子产出任何有意义的东西，你需要建立一整座农场。DeepSeek 免费送出种子，但拥有种子并不意味着你就能建起一座农场。
+
+<details><summary>Original English</summary>
+
+Having the seed doesn't give you the land. It doesn't give you the water, the fertilizer, or the greenhouse or labor to grow this seed every single day. Same with AI model. Running an AI model as an actually generating output at scale, reliably, and cheaply takes GPU chips, electricity, data centers, engineering staff, enormous technical skill in squeezing maximum output per dollar out of compute, which means that to produce anything meaningful with those seeds, you need to set up a whole farm. DeepSeek gives away the seed for free, but having the seed doesn't mean you're going to be able to build a farm.
+
+</details>
+
+而这正是它们开放权重的原因。权重是知识产权，但 DeepSeek 赚钱的方式并不是出售知识产权。它们靠的是规模化算力。大规模计算才是它们的产品。免费送出知识产权没有任何边际成本，因为训练完成的那一天，知识产权就变成了沉没成本。训练完成后它用来变现的，是以比所有人都低的成本将这项知识产权转化为每秒数百万次请求查询的工业能力。
+
+<details><summary>Original English</summary>
+
+And this is exactly the reason why they made those weights available. The weights are the intellectual property, but the way DeepSeek makes money is not because they're selling intellectual property. They make money on compute at scale. Large scale computing is their product. Giving away the intellectual property costs nothing marginal because the intellectual property became a sunk cost the day the training finished. What it monetizes after the training is finished is the industrial capacity to turn that intellectual property into millions of search requests per second cheaper than everybody else.
+
+</details>
+
+说白了，每一个出售模型 API 访问权限的前沿实验室，本质上都在经营一门制造业生意。产品是文本输出，单位成本是生成这些输出需要多少算力，而利润率就是它们的收费与制造成本之间的差额。所以，这门生意的经济学归根结底只有一件事：谁能以最低的成本生产出同样一单位的输出？
+
+<details><summary>Original English</summary>
+
+Every frontier lab selling API access to their model is essentially running a manufacturing business, if you put it bluntly. The product is the text output, and the unit cost is how much compute it takes to produce that output, and the margin is the gap between what they can charge and what it costs them to make it. So the economics of this comes down to one thing. Who has the lowest cost to produce the same unit of output?
+
+</details>
+
+说到美国的前沿实验室，可以把它们想象成一个巨大的呼叫中心，每一个打进来的客户电话，不管问题多简单还是多复杂，都会被转接给大厅里的每一位员工。从实习生到客户成功副总裁，每一个客服都要看一眼这个问题、思考一番，然后才由其中一个人实际作答。一方面，这看起来极其浪费，但这正是像 OpenAI 系列模型或 Anthropic 模型这类稠密 AI 模型的运作方式。不管问题有多简单，每一次查询都会激活整个模型、全部员工。
+
+<details><summary>Original English</summary>
+
+When it comes to American frontier labs, think of them as a huge call center where every incoming customer call, no matter how simple or complex it is, gets routed to every single employee on the floor. Every single agent from an intern to a VP of customer success has to look at this question, think about it, and only then does one of them actually answer. On one hand, it would seem like this would be incredibly wasteful, but that is how dense AI models like OpenAI's family of models or Anthropic's that's how they work. Every query activates the full model, the entire staff, regardless of how simple the question is.
+
+</details>
+
+而中国厂商的做法是加了一个智能路由器。路由器会先查看进来的问题，然后直接把它发送给呼叫中心大厅里能够回答该问题的两名专家，而大厅里的其他人则保持空闲。只要其他人保持空闲，他们就不会产生成本。中国 LLM 使用的架构叫作混合专家模型，背后的数学原理非常简单。它不是为每一次请求都付费激活整个模型，而是只为你所问的特定问题相关的那一小部分模型付费。
+
+<details><summary>Original English</summary>
+
+What Chinese are doing instead is they're adding an intelligent router. The router looks at that incoming question first and sends it directly to only two specialists on the floor of that call center who can answer it, while the rest of the floor stays idle. And if the rest of the floor stays idle, it costs nothing to have that rest of the floor. The architecture that Chinese LLMs use is called mixture of experts, and the math behind it is quite simple. Instead of paying to activate the whole model on every request, it only pays for a small slice of that model relevant to the specific question that you're asking.
+
+</details>
+
+DeepSeek 的底层单位成本在设计上就更低，这就是为什么中国 LLM 能够提供开放权重模型。这对它们的商业模式是行得通的。训练 DeepSeek V3 模型最终花了 560 万美元，而 GPT-4 花了超过一亿美元。这种成本差异之所以可能，完全得益于架构决策。因为如果你使用混合专家模型，每次查询的履约成本就更低，这就是为什么 DeepSeek 能以 GPT 所需价格的一小部分来处理同样的客户工作负载。
+
+<details><summary>Original English</summary>
+
+DeepSeek's underlying cost per unit is smaller by design, which is why the Chinese LLMs are able to offer open weight models. It makes sense for their business. Training DeepSeek's V3 model ended up being 5.6 million dollars. GPT-4, over a hundred million dollars. The cost difference is only possible because of the architectural decision. Because if you're using mixture of experts, each query costs less to fulfill, and that is why DeepSeek can cost the same customer workload for a fraction of the price that GPT would pay.
+
+</details>
+
+看看数字就知道了。同样的工作负载运行在 DeepSeek 的 API 上可能每月花费 80 美元。如果在 GPT-4 上运行同样的工作负载，大约需要 450 美元，而在 Claude Opus 上处理完全相同的用量则需要 900 美元。再次强调，这之所以可能，是因为 DeepSeek 生产一百万个输出 token 的真实成本，远远低于 OpenAI 或 Anthropic 生产同样输出的成本。
+
+<details><summary>Original English</summary>
+
+Just look at the numbers. The same workload that runs on DeepSeek's API can cost $80 a month. If the same workload is on GPT-4, that would cost about $450, and the exact same volume on Claude Opus is $900. Again, that is only possible because DeepSeek's true cost to produce a million tokens of output sits so far below what OpenAI or Anthropic pay to produce for the same output.
+
+</details>
+
+但等等，如果 DeepSeek 选择了这种架构并省下了这么多钱，为什么西方实验室会贵这么多？这是因为各实验室做出了不同的选择。中国开放权重模型使用的混合专家架构本质上是一个路由系统，而路由系统会引入非确定性，这意味着如果你问同一个问题两次，得到的回答可能会略有不同。Anthropic 的 Claude 运行在另一种架构上，也就是所谓的稠密架构。对于像 Anthropic 这样整个品牌都建立在安全性和一致性之上的公司来说，即使成本高得多，稠密架构也是更安全的选择。它们是在做一个深思熟虑的权衡，因为 Anthropic 在为一致性做优化。
+
+<details><summary>Original English</summary>
+
+But wait, if DeepSeek chose this architecture and saved so much money, why are Western labs so much more expensive? And that is because the labs made different choices. The mixture of experts architecture that Chinese open weight models use is essentially a routing system, and the routing system introduces non-determinism, which means that if you ask the same question twice, you might be getting slightly different responses. Anthropic's Claude runs on a different type of architecture, also known as dense. For a company like Anthropic, whose entire brand depends on safety and consistency, a dense architecture is a safer choice, even at a much higher cost. They're making a deliberate tradeoff because Anthropic is optimizing for consistency.
+
+</details>
+
+有趣的是，OpenAI 最终和 DeepSeek 走上了相同的逻辑。它们也使用混合专家模型，但与 DeepSeek 不同的是，据报道它们将一部分工作负载专门用于安全相关任务，试图同时兼顾成本效率和一致性。
+
+<details><summary>Original English</summary>
+
+OpenAI, interestingly, landed on the same logic as DeepSeek. They also use a mixture of experts model, but unlike DeepSeek, they reportedly dedicate some of the workload to safety related tasks, trying to get both the cost efficiency and consistency at once.
+
+</details>
+
+这里最核心的一点是，架构选择反映了每个实验室在为什么做优化。DeepSeek 为成本做优化。它可能不是最准的，但它是免费的。Anthropic 为一致性做优化，这就是它如此昂贵的原因。而 OpenAI 试图两者兼得。但从我们之前的许多视频中你已经知道，OpenAI 在财务上正面临很大压力。
+
+<details><summary>Original English</summary>
+
+The core thing that is important to understand here is that the architectural choice reflects what each lab optimizes for. DeepSeek optimized for the cost. It may not be the most accurate, but it's free. Anthropic optimized for consistency, and that's why it costs so much. And OpenAI tried to get both. But from many of our previous videos, you know that OpenAI is really struggling with financials.
+
+</details>
+
+### 为什么闭源没有真正的优势
+
+但话又说回来，这并没有真正回答我的问题。没错，你的产品可以比 Anthropic 便宜得多，这对绝大多数 LLM 套壳应用来说已经足够了。那为什么要免费提供权重呢？女士们先生们，这就引出了我的最后一点：因为保持闭源并没有真正的优势。
+
+<details><summary>Original English</summary>
+
+But again, this doesn't really answer my question. Sure, your product can be way cheaper than Anthropic's, but it'll do for the vast majority of LLM wrappers. Why offer free weights? And this, ladies and gentlemen, leads me to my final point. Because there is no real advantage in staying closed.
+
+</details>
+
+记住我们刚才聊过的种子和农场。DeepSeek 的护城河从来不是来自种子或模型。它来自农场。换句话说，它来自它们以最低成本规模化运营农场的能力。如果竞争对手无法压低你的生产成本，即使他们手里拿着完整配方，即使有人偷走了它、即使它泄露了，那份配方也保护不了你真正的价值。
+
+<details><summary>Original English</summary>
+
+Remember the seeds and the farm we talked about. DeepSeek's defensibility never came from the seed or from the model. It came from the farm. In other words, it came from their ability to run the cheapest farm at scale. If a competitor cannot undercut your production costs, even if they have the full recipe in hand, if someone steals it, if it gets leaked, that recipe doesn't protect your true value.
+
+</details>
+
+这也是 Jensen Huang 支持开放权重的同一个原因。当然，无论别人生产什么模型，无论是开放权重、开源还是闭源，他的公司都能赚钱。但他认为开放权重是未来的主要论点在于：即使是完全闭源的前沿实验室，实际上也无法阻止自己的模型泄露到开放生态中。我们专门做过一期关于企业盗窃的节目，OpenAI、Anthropic、Gemini 以及其他每一个前沿实验室都可能成为企业盗窃的受害者。这是非常现实的。所以，无论秘密是否泄露，如果有人真的费尽心机想要复制你或偷走你的东西，他们可以反复查询闭源模型的 API，并将其输出作为自己模型的训练数据，这个过程就是所谓的蒸馏，它可以在完全看不到权重的情况下，有效地克隆出大量核心能力。
+
+<details><summary>Original English</summary>
+
+This is the same reason why Jensen Huang is a proponent of open weight. Sure, his company is going to make money off of whatever model they produce, be it open weight or open source or closed. But his main point as to why open weight is the future is that even fully closed frontier labs cannot actually stop their models from being leaked into the open ecosystem. We made a whole episode on corporate thefts, and OpenAI, Anthropic, and Gemini and every other frontier lab can fall victim to a corporate theft. This is very real. So whether the secret gets leaked, or if one tries really hard to copy from you or to steal from you, they can query a closed model's API repeatedly and use its outputs as training data for their own model, a process otherwise known as distillation, which would effectively clone a lot of the core capability without ever seeing the weights.
+
+</details>
+
+也许权重本就不该是你的主要武器。归根结底，如果你的种子无论如何都会传播出去，那现在就该建立一座无人能敌的农场。
+
+<details><summary>Original English</summary>
+
+Perhaps the weights should not be your main weapon. Bottom line, if your seeds are spreading anyway, it is time to build an unbeatable farm.
+
+</details>
+
+所以让我们回到最初的地方。Jensen Huang 说开放权重是未来。OpenAI 和 Anthropic 大喊它们是安全风险，因为对 OpenAI 和 Anthropic 来说，定价权就是它们的生意。所以，当它们警告华盛顿廉价的中国开放模型会带来反乌托邦风险时，不要只盯着“安全”这两个字，尽管安全确实是一个非常合理的担忧。我只是想说，别忘了在安全叙事的背后，这些巨头们正在博弈的是大生意和大政治。
+
+<details><summary>Original English</summary>
+
+So let's come back to where we started. Jensen Huang saying open weights are the future. OpenAI and Anthropic screaming that they are a security risk, because for OpenAI and Anthropic, their pricing power is their business. So when they warn Washington about dystopian risks from cheap Chinese open models, don't fixate just on the word security, even though security is a very valid concern. All I'm saying is don't forget that behind the security narrative, the big boys are playing big business and big geopolitics.
+
+</details>
+
+希望本期内容对你有所帮助，我们下期再见。拜拜。
+
+<details><summary>Original English</summary>
+
+We hope this was helpful, and we'll see you in the next episode. Bye.
 
 </details>
