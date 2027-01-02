@@ -1,0 +1,954 @@
+[Speaker 1]: Now we have companies going from zero to $2 million in AR during the three months of YC routinely.
+[Speaker 1]: I don't think a single company ever did that in the entire history like pre-AI.
+[Speaker 1]: It was just impossible.
+[Speaker 1]: From the beginning of this year until now, we've blown past 4 million lines of code.
+[Speaker 1]: So we wrote way more code in the last nine months than we wrote in the first 20 years.
+[Speaker 1]: I actually think that like, pretty soon, space may be one of the only places where you even can build an AI data center.
+[Speaker 1]: Two companies in the most recent batch are building like brains in a Petri dish that can like actually do compute.
+[Speaker 1]: Once you start really thinking about the like agent economy and agents being economic actors and like having their own like identities and preferences and their own economy,
+[Speaker 1]: it gets real weird, real fast.
+[Speaker 2]: Yeah, we have Jared Friedman, you're the partner at YC and previously co-founder of Scribd.
+[Speaker 2]: Did I miss anything?
+[Speaker 1]: Nope, those are really the only two jobs I've ever had.
+[Speaker 2]: All right, nice.
+[Speaker 2]: So you were just telling me before this that YC is now transitioning to becoming an AI-native software company?
+[Speaker 2]: So like, I don't think you mentioned that anywhere.
+[Speaker 2]: So like, what is happening?
+[Speaker 2]: Why?
+[Speaker 2]: When did that start happening?
+[Speaker 2]: Yeah.
+[Speaker 1]: Yeah, I thought it might be interesting to talk about because I think very few people in the world regard YC as a software company.
+[Speaker 1]: They're probably very surprised to hear us use those words to describe ourselves.
+[Speaker 1]: Most people think about YC as an accelerator, VC, et cetera.
+[Speaker 1]: But actually internally, we see ourselves as a software company.
+[Speaker 1]: And so I thought it might be cool to tell people kind of for the first time, why, why we're transforming into a software company?
+[Speaker 1]: And what, what we're gonna do with all the software?
+[Speaker 2]: So yeah, like, when did that start happening?
+[Speaker 2]: I guess like a few weeks ago, you posted this tweet.
+[Speaker 1]: Yeah, I thought this tweet would be funny to talk about.
+[Speaker 1]: So this is a tweet that I posted this graph that's just a factual statement about the size of YC's codebase over the last 14 years.
+[Speaker 1]: Twitter did not like this tweet.
+[Speaker 1]: Basically, the internet just made fun of me for a week.
+[Speaker 1]: Fortunately, I have a thick skin, I don't really care.
+[Speaker 1]: What people were making fun of me about is they were saying like, oh, it's all vibe coded slop, like it's not real code, et cetera, et cetera.
+[Speaker 1]: I think, I think that sentiment in general is gonna age poorly because almost all software in the future is gonna be written by AI.
+[Speaker 1]: And the people who are like, say that, you know, it's not real software unless it's like typed by humans with their like chubby fingers.
+[Speaker 1]: I don't, I don't think that sentiment is gonna seem to make sense in a few years.
+[Speaker 1]: But anyway, the reason that I tweeted about it is I think it's pretty cool how much software it's possible to write with a relatively small team like YC has.
+[Speaker 1]: So to go to your question, like, what is going on here?
+[Speaker 1]: Well, I think it's a very fair question to ask, what is all the software doing?
+[Speaker 1]: Like, I think a lot of people read this tweet and they were like, what the hell do you need 4 million lines of code for to like run an accelerator?
+[Speaker 2]: Yeah.
+[Speaker 1]: It seems, it seems totally goofy.
+[Speaker 1]: So I ended up posting a clarification, but that, that clarification is really just kind of the tip of the iceberg.
+[Speaker 1]: If you go back to the beginning, you're asking like, when did this get started?
+[Speaker 2]: When would you?
+[Speaker 1]: Yeah.
+[Speaker 2]: Say that, hey, like, like from this point on, like from this day on?
+[Speaker 1]: Yeah.
+[Speaker 2]: We became an AI-native software company?
+[Speaker 1]: Probably the beginning of this year.
+[Speaker 2]: Okay.
+[Speaker 1]: It's around the same, it's basically around the time that this graph like takes off and goes exponential, right?
+[Speaker 1]: So if you go back to the beginning, this graph only goes back to 2012.
+[Speaker 1]: But actually, YC began writing software in late 2006, early 2007.
+[Speaker 1]: So when YC was only like one or two years old as an organization, Paul Graham, who was running it at the time, wrote the first software.
+[Speaker 1]: And the first software was Hacker News.
+[Speaker 1]: Hacker News launched in 2007 when YC was just like two years old.
+[Speaker 1]: And so we've written software from the beginning of Y Combinator.
+[Speaker 1]: But from 2007, when PG wrote the first lines of Hacker News until 2025, we wrote less than a million lines of code, which makes sense.
+[Speaker 1]: We like, we don't have some like, you know, giant Google-sized engineering team.
+[Speaker 1]: It's like a small number of people.
+[Speaker 1]: And so a million lines of code is actually a lot of code if you're typing it out by hand.
+[Speaker 1]: And then from the beginning of this year until now, we've blown past 4 million lines of code.
+[Speaker 2]: Yeah.
+[Speaker 1]: So we wrote way more code in the last nine months than we wrote in the first 20 years.
+[Speaker 1]: And yeah, I'd love to talk about what we're building.
+[Speaker 2]: Yeah, like, what are you building?
+[Speaker 2]: So it's, it's like G-Brain, G-Stack, QM, anything else?
+[Speaker 2]: Like Paxil, I guess you guys have?
+[Speaker 1]: Yeah, so actually, this graph doesn't even include all those.
+[Speaker 1]: If you included those, it would be several million more lines of code.
+[Speaker 2]: Okay.
+[Speaker 1]: But those are the first open source projects that YC has ever done.
+[Speaker 1]: So for the first like 19 years, we mostly just wrote software to like make YC itself work.
+[Speaker 1]: Cause it turns out that when you're running an organization at the scale of YC, you kind of need a lot of software just to make the company work.
+[Speaker 1]: So for example, in the very first batch of Y Combinator, we didn't have a website to fill out an application.
+[Speaker 1]: And so the way you applied to the summer 2005 batch of Y Combinator is you like filled out, you put your application in an email and you emailed it into an email address.
+[Speaker 1]: And then the way that we reviewed the applications was we printed them out on paper and we passed them around.
+[Speaker 1]: And clearly, that became too clumsy pretty quickly.
+[Speaker 1]: And so the, the first internal software that PG wrote was software just to manage the application process.
+[Speaker 1]: So initially, it's just a form and like you'd fill out the form.
+[Speaker 1]: And then we had like an internal tool, a written Lisp, where you could like go through the applications and review them.
+[Speaker 1]: But over time, as we got, went from getting, you know, hundreds of applications a batch to thousands of applications a batch, to tens of thousands of applications per batch,
+[Speaker 1]: we needed to write more and more software to go through the applications.
+[Speaker 1]: And then pretty soon, we had lots of companies.
+[Speaker 1]: And so we had to keep track of all the companies.
+[Speaker 1]: And so we started writing software to keep track of all the, of all those companies.
+[Speaker 1]: And then when Gary Tan started working at YC in the early 2010s,
+[Speaker 1]: he realized that we had all of these founders and it was hard for them to keep track of each other.
+[Speaker 1]: And so he built this website called Bookface, which for a long time was a tightly kept secret, but recently the word has leaked out.
+[Speaker 1]: So I guess I'll talk about it.
+[Speaker 1]: Bookface is the YC social network.
+[Speaker 1]: So it's like, it's a pun on Facebook.
+[Speaker 1]: And so it's like Facebook, but only for YC founders.
+[Speaker 1]: And most YC founders use Bookface every single day, which is kind of wild.
+[Speaker 1]: It's like if you mashed up Facebook and LinkedIn and Twitter all in, all in one site.
+[Speaker 1]: And Gary Tan built the first version by hand.
+[Speaker 1]: You know, this is like way, way pre-AI.
+[Speaker 1]: He typed out all the code himself.
+[Speaker 1]: And we've just been like building on it gradually ever since.
+[Speaker 1]: Then in around 2016, we started to build more public-facing software.
+[Speaker 1]: And so we built this website called Work at a Startup, which people don't talk about that much.
+[Speaker 1]: Yeah, yeah, like around then, when the graph goes all spiky, that's when we really started writing a lot more public-facing software.
+[Speaker 1]: The first one was Work at a Startup, which is this, it's a job site.
+[Speaker 1]: Anyone who's interested in working at a startup can just go there, you fill out a single profile, give us your LinkedIn profile,
+[Speaker 1]: and we will like surface it to all the YC companies that are hiring.
+[Speaker 1]: And I think it is like to this day, the best place in the world to get a job at an early-stage startup,
+[Speaker 1]: especially since like early-stage startups aren't super well-known.
+[Speaker 1]: It's kind of hard to know who they are and which ones you might be interested in working on.
+[Speaker 1]: And so this website has been really, really successful.
+[Speaker 1]: When I talk to YC companies, they often tell me that half of their team was hired on the site.
+[Speaker 2]: Nice.
+[Speaker 1]: When that worked really well, we got ambitious, we started building more stuff.
+[Speaker 1]: We built the site that is really the first co-founder batching site.
+[Speaker 1]: It's basically like Tinder for co-founders.
+[Speaker 1]: It's called Co-Founder Matching.
+[Speaker 1]: That's also gone really well.
+[Speaker 1]: We built this site called Startup School, which is like a online course in how to start a startup.
+[Speaker 1]: That's also gone really well.
+[Speaker 1]: We've had hundreds of thousands of people take this free online course.
+[Speaker 1]: A lot of people basically got their, you know, first tutorial on like how startups work, often when they were in middle school or high school on startupsschool.org.
+[Speaker 2]: That was like 2016 still?
+[Speaker 1]: This was 2018, actually.
+[Speaker 2]: Okay.
+[Speaker 1]: Yeah.
+[Speaker 1]: And then Co-Founder Matching, we launched in 2021.
+[Speaker 1]: And it was always our ambition to write like lots more software.
+[Speaker 1]: So I started working at YC in 2016 and I got really excited about the idea of YC making lots of software and giving it away.
+[Speaker 1]: YC making lots of software for startup founders and people who are interested in being startup founders in the future and giving it away for free.
+[Speaker 1]: Because most startups, if they make something like Co-Founder Matching or Work at a Startup, they have to charge money for it.
+[Speaker 1]: Cause like, it's a startup, how are you gonna exist if you don't charge somebody?
+[Speaker 2]: Yeah.
+[Speaker 1]: YC is a bit unique.
+[Speaker 1]: We're kind of like Google.
+[Speaker 1]: Google gives away a ridiculous amount of free software, right?
+[Speaker 1]: Like, nobody pays for Google Maps or Google Photos or all these Google products.
+[Speaker 1]: And the way that they make money, of course, is like indirectly, right?
+[Speaker 1]: They, they have this incredibly powerful business model in AdWords.
+[Speaker 1]: It's like a money printer in the basement.
+[Speaker 1]: They just like print so much money that they can afford to give away all this software just to be useful to the world and get more people to like exist in the Google universe.
+[Speaker 1]: And I felt like there was a parallel opportunity for YC where we have this really powerful business model at YC,
+[Speaker 1]: where we fund really early-stage companies.
+[Speaker 1]: And like some of them go on to become like Airbnb and Coinbase and Stripe and they make us billions of dollars.
+[Speaker 1]: And so we can afford to just make all this software that's just useful to startup founders and just give it away for free to, to the whole world.
+[Speaker 1]: So I got really excited about this vision.
+[Speaker 1]: This is what I spent a lot of my time on over the past 10 years.
+[Speaker 1]: But we were always limited by how much software we could actually write.
+[Speaker 1]: Cause like with a small team, how many products you could, can, can you make like, you know, in like 10 years?
+[Speaker 1]: We managed to launch like three or four public-facing products.
+[Speaker 2]: How many people was it?
+[Speaker 2]: Like you say, a small team.
+[Speaker 1]: When I joined, it was one person.
+[Speaker 2]: Gary?
+[Speaker 1]: It was Gary.
+[Speaker 1]: And then Gary took a break from YC to run a firm called initialized.
+[Speaker 1]: And so he passed the torch to me.
+[Speaker 1]: And so for a while, it was just me.
+[Speaker 2]: Okay.
+[Speaker 1]: By, by the time that AI coding got really good in late 2025, we had grown to like maybe a dozen people.
+[Speaker 1]: Like, you know, we, we essentially added like one person a year for like 10 years approximately.
+[Speaker 2]: Okay.
+[Speaker 1]: And then what happened was, I don't know if you remember, but like Christmas break of 2025 was, was the moment when Claude Code got like insanely good at software engineering.
+[Speaker 1]: And so all of us went home for Christmas break, spent our free time over, over Christmas, just like Claude coding stuff.
+[Speaker 1]: And we came back in January and it was like, we had entered a new world.
+[Speaker 1]: And in this new world, we could finally achieve our ambitions of producing like a huge amount of software and giving it away for free
+[Speaker 1]: without having to hire like 500 engineers, which we are never gonna do.
+[Speaker 2]: Actually, one, one random question.
+[Speaker 2]: What happened over here in 2022?
+[Speaker 1]: In 2022, that is like a data blip when we moved YC to a monorepo.
+[Speaker 1]: So previously, we had separate repos for each project, was like its own app.
+[Speaker 1]: And then 2022, we merged everything into what's called a monorepo,
+[Speaker 1]: which is this idea that you should have like one GitHub repo that contains all of your products.
+[Speaker 1]: The graph is just kind of showing like a little like data error.
+[Speaker 1]: But conceptually, I actually think it's interesting because initially, all these products like Work at a Startup and Startup School
+[Speaker 1]: and the, and the, the website that you use to apply to YC, which we just call Apply, they were all like sort of separate fiefdoms.
+[Speaker 1]: And merging them all into one codebase, one unified software product was actually very powerful
+[Speaker 1]: because it enabled us to sort of like start seeing the bigger picture of YC as sort of like one software product
+[Speaker 1]: that hopefully people will use from the moment that they get interested in startups until like literally when they take their company public.
+[Speaker 2]: It was 2025 and then you go like insanely exponential.
+[Speaker 1]: Yeah.
+[Speaker 2]: How many new products or like new projects were launched in 20, or I guess 2026?
+[Speaker 1]: One of the reasons why people reacted negatively to this graph is that most of the stuff that we've built since early 2025 is still private.
+[Speaker 1]: It's still stuff either for our internal use at YC or only, or that only the YC founders know about.
+[Speaker 1]: It's not public on YCombinator.com where you can just go and see it, but it's going to be.
+[Speaker 1]: So I'll, I'll talk about this stuff that we built internally.
+[Speaker 1]: But basically, we've spent the last year building a tremendous amount of AI-native software for YC founders.
+[Speaker 1]: The core thing that we've done is we've tried to build Bookface, which Gary started over a decade ago,
+[Speaker 1]: into like the company brain that all YC founders use to run their startup.
+[Speaker 1]: That has all the tools that they need to do, all the things that a startup founder would have to do.
+[Speaker 1]: Sales, marketing, customer research, fundraising, hiring, legal back office stuff.
+[Speaker 1]: We built like this whole suite of tools.
+[Speaker 1]: The recent YC batches are now using these tools every day to like run their business.
+[Speaker 1]: And what we're gonna work on over the next year is making a public-facing version of all these tools.
+[Speaker 2]: Okay, so you have stuff for go-to-market, sales, hiring, all that.
+[Speaker 2]: And so all the YC companies right now are hopefully using them.
+[Speaker 2]: What metrics do you guys use to look at like how, how well they're performing?
+[Speaker 2]: I guess it's just like pretty straightforward.
+[Speaker 2]: It's just how many companies are using it?
+[Speaker 2]: And are they actually getting value out of it?
+[Speaker 2]: If it's like hiring, are they actually hiring people through it?
+[Speaker 2]: Yeah, like, how do you think about that?
+[Speaker 1]: So the way that we track it is we look at the percentage of the latest batch that is using the tool as their primary way for getting that work done.
+[Speaker 1]: So for example, we recently launched a sales CRM only for YC founders.
+[Speaker 1]: We haven't talked about this at all yet.
+[Speaker 1]: But like, the percentage of batches that is using this CRM as their primary CRM, like they're doing all their sales work in it.
+[Speaker 2]: Do you guys have any sales CRM companies in the batches?
+[Speaker 2]: Cause I would assume you're kind of competing with them.
+[Speaker 1]: Yeah, totally.
+[Speaker 1]: This is, this is something that we like wrestled with a lot.
+[Speaker 1]: The way that we think about it is we want to build like the first version of these tools that caters to the earliest-stage companies.
+[Speaker 1]: Cause the thing is, if you're building software, you really want to target big companies.
+[Speaker 1]: Because like big companies are who are great customers.
+[Speaker 1]: Like small companies that have just like two founders, haven't really raised any funding yet, are just trying to figure out how to do anything.
+[Speaker 1]: They make bad customers for a SaaS product.
+[Speaker 1]: And so they tend to go very underserved by the market because there's not really anyone with a strong incentive to serve them well.
+[Speaker 1]: And so we want to just focus on making like great software for the earliest-stage companies.
+[Speaker 1]: And we assume that if they become really successful, they're not gonna use our CRM when they're like, you know, the size of like Dropbox.
+[Speaker 1]: They're gonna graduate onto like grown-up CRMs like Salesforce.
+[Speaker 1]: Or there's a bunch of YC companies now that are competing with, with Salesforce and are building these really complex, robust CRMs.
+[Speaker 1]: We don't want to compete with them.
+[Speaker 1]: We, we just want to like get people started.
+[Speaker 2]: A lot of people say that, hey, like join YC because, you know, you can get started if you're B2B.
+[Speaker 2]: You can like sell to all the other YC companies.
+[Speaker 2]: So this kind of feels like it goes against that.
+[Speaker 2]: Like if the early YC companies are like bad customers, is that actually beneficial to me?
+[Speaker 2]: Like wanting to join YC is like to sell to YC companies?
+[Speaker 1]: Totally.
+[Speaker 1]: And the cool thing is, we mostly want to tackle the stuff that people don't want to think about, like back office-y kinds of things.
+[Speaker 1]: So, you know, another interesting thing that people don't think about is that YC, in addition to being a like accelerator program, is also an investor.
+[Speaker 1]: And we've invested in over 5,000 companies.
+[Speaker 1]: We've actually invested billions of dollars in companies over the last 20 years.
+[Speaker 1]: And the thing is, if you invest billions of dollars in companies, you have to keep track of all the money.
+[Speaker 1]: There's actually like a lot of stuff that goes into investing billions of dollars in companies.
+[Speaker 1]: Like you have to like keep track of all the investments.
+[Speaker 1]: Every batch, there's 250 new companies that need to like incorporate, distribute stock to the founders, set up a bank account,
+[Speaker 1]: do all their like corporate governance paperwork and like sign the investment docs with Y Combinator.
+[Speaker 1]: This is like a very boring thing that nobody wants to talk about and like, nobody really thinks of.
+[Speaker 1]: But like, it turns out, it's actually like a huge headache.
+[Speaker 1]: It's a huge headache for the founders.
+[Speaker 1]: Like even in 2026, just like doing that stuff is like not straightforward at all.
+[Speaker 1]: And it's a huge headache for us because we have to do it 1,000 times every year and deal with like every edge case involved in like setting up a corporate entity.
+[Speaker 1]: And so like a significant chunk of those 4 million lines of code is actually like us automating our legal and financial back office
+[Speaker 1]: and also automating it for the founders to make it like way easier for them to actually like get their company set up so that we can fund them.
+[Speaker 1]: And my high colleague Pete Koeman, who's another one of the partners at YC, he, he previously started a company called Optimizely.
+[Speaker 1]: He's been leading the charge on that software.
+[Speaker 1]: And I think we've actually built like the most automated like legal and financial back office, certainly of any venture firm, possibly of any like investment firm at, at this point.
+[Speaker 2]: Would you say that all the partners are writing code now?
+[Speaker 1]: Most of the partners are writing code.
+[Speaker 1]: And, and this has been a really cool thing, which has happened for us internally at YC, which is, so every, every partner at Y Combinator,
+[Speaker 1]: the way that you get to be a partner at Y Combinator is you have to first be a successful founder of a YC company.
+[Speaker 1]: So all of us, you know, essentially had a similar background.
+[Speaker 1]: We like, were programmers.
+[Speaker 1]: Most of us studied CS in college.
+[Speaker 1]: We became founders.
+[Speaker 1]: In the early days of our companies, we probably wrote a lot of code, probably, you know, like, like I wrote all the code.
+[Speaker 1]: And then like typically, as the company grew, because this was the pre-AI era, we like hired big engineering teams.
+[Speaker 1]: We raised lots of money and we like stepped away from the keyboard and like wrote less and less code.
+[Speaker 1]: And if you talk to like, you know, programmer nerds like me, for almost all of us, this is like a very sad chapter in our life
+[Speaker 1]: when we have to sort of like hang up our keyboard and like hand over the coding to the, to the.
+[Speaker 2]: The clanker.
+[Speaker 1]: Exactly.
+[Speaker 1]: And what's been incredible is, starting in 2025 and especially in the Claude Code moment in early 2026,
+[Speaker 1]: we like picked the keyboard back up and we like started coding again.
+[Speaker 1]: Gary Tan is the leading example of this.
+[Speaker 1]: He shipped like literally millions of lines of code himself, single-handedly this year.
+[Speaker 1]: And he's obviously talked about it a lot on, on the internet.
+[Speaker 1]: But like, I have two, Pete has this well, my colleague Diana, who runs another chunk of the YC software team, has, has done so as well.
+[Speaker 1]: And this has been like incredibly powerful for us because it's been a twofold benefit.
+[Speaker 1]: And I, I think this might be an interesting point.
+[Speaker 1]: One, it's enabled us to build lots and lots of new software.
+[Speaker 1]: And a lot of the software was actually built by YC partners.
+[Speaker 1]: And it's also made us more technical in the current era.
+[Speaker 1]: When Paul Graham was running YC, he told me this a number of years ago and it really stuck with me.
+[Speaker 1]: He was running YC, so he was investing in all these companies and doing office hours with them.
+[Speaker 1]: But then at night, he would go home and he would work on Hacker News and he would write code himself.
+[Speaker 1]: And he told me that it gave him tremendous empathy with the founders because they were building websites and he was building a website.
+[Speaker 1]: And so he was dealing with all the crap that they were dealing with, like DNS outages and the hard drive on your server fills up.
+[Speaker 1]: And like your backup logs are, you get, let, get too long to grep through.
+[Speaker 1]: There's just all this like crap that goes with like running a software business.
+[Speaker 1]: And if you're running a software business, you understand all the crap.
+[Speaker 1]: And if you're just a VC investing in them, you kind of only see the surface layer, but don't see all the like crap underneath.
+[Speaker 1]: Because we're now all doing the same stuff that founders are doing.
+[Speaker 1]: Like, we do office hours with them and they're like Claude coding their product into existence.
+[Speaker 1]: And then we go home at night and we like Claude code our own products into, into existence.
+[Speaker 1]: I think it's built enormous empathy with the founders.
+[Speaker 1]: It's helped us give them better advice in the current era.
+[Speaker 1]: Because like our, our mental model of how to build software company has been updated for the, for the AI era.
+[Speaker 1]: I also think it's helped us pick better companies.
+[Speaker 1]: Like a lot of the companies that I funded in recent years are working on problems that I would have not deeply understood if I hadn't encountered them
+[Speaker 1]: in the process of building all this software myself.
+[Speaker 2]: I guess now that you guys are building like your own products, like what trends are you seeing that you're like, okay, these things are like messed up right now in the ecosystem?
+[Speaker 2]: And these are the types of companies that we want to fund to fix that?
+[Speaker 1]: Totally.
+[Speaker 1]: And another cool thing is it's enabled us to be some of the first customers of some of our own companies.
+[Speaker 1]: Because there's companies that are going through the batches now and like they sell to software companies.
+[Speaker 1]: Historically, they would have to sell to like their batchmates.
+[Speaker 1]: But a lot of their batchmates are sort of like too early to need their products.
+[Speaker 1]: Cause like, you just need different products when you're like a one-month-old company.
+[Speaker 1]: Like YC is now effectively like a mid-sized software company.
+[Speaker 1]: And like mid-sized software companies are actually like ideal customers for most startups
+[Speaker 1]: because they're big enough to have real problems.
+[Speaker 1]: They're big enough to be able to pay significant amounts of money for software
+[Speaker 1]: and to be willing to pay significant amounts for products that solve their problems.
+[Speaker 1]: But they're small enough to make very quick decisions.
+[Speaker 1]: And so we're actually now like the ideal customer for a lot of the companies in the batch.
+[Speaker 1]: I'll talk about a few of them.
+[Speaker 1]: One is a company called Conductor, which builds an AI coding tool that's like a, like a UI that wraps Claude Code and Codex.
+[Speaker 1]: Gary became addicted to Conductor first.
+[Speaker 1]: He started talking about them a lot on the internet.
+[Speaker 1]: I think he really helped them to go viral and to get a lot of their, their, their early traction.
+[Speaker 1]: But he was able to do that because he was actually using Conductor every day.
+[Speaker 1]: And I'm in the Slack channel that Gary and the Conductor founders are in.
+[Speaker 1]: And you know, he's just giving them product feedback like constantly because he's actually a user of their, of their, of their product.
+[Speaker 1]: There's a newer YC company called Cappy, which is like, kind of like the next generation version of this.
+[Speaker 1]: A lot of us are now using Cappy in a similar way to how we use Conductor.
+[Speaker 1]: And that's been really awesome because we've been able to be really early adopters.
+[Speaker 1]: Actually, there's a company in this building called C-Mux.
+[Speaker 1]: Their office is like 100 feet down the hall.
+[Speaker 1]: I became one of the early users of C-Mux because I was desperately searching for a terminal built for coding agents.
+[Speaker 1]: Cause I was very frustrated with the existing terminals.
+[Speaker 1]: And I was like, surely someone has built a better terminal for coding agents.
+[Speaker 1]: And it turns out, someone had, is this YC company that wasn't originally working on this, but pivoted into being this idea.
+[Speaker 1]: And yeah, so I've been using C-Mux all the time.
+[Speaker 2]: You guys are building, you guys are figuring out like, okay, well, what does the ecosystem need?
+[Speaker 2]: And then maybe that's getting you to like invest in certain companies over other ones.
+[Speaker 2]: So yeah, like, do you see any maybe trends over the next like 12 months that you're like,
+[Speaker 2]: yeah, we're seeing a lot of problems in XYZ space.
+[Speaker 2]: And so, you know, we're gonna, like, a lot of the requests for startups are gonna focus on that over the next 12 months?
+[Speaker 1]: Yes. One of the areas that is relatively new for us, but that we've been pushing hard on in the last few months.
+[Speaker 1]: We haven't really talked about this much is open source models, post-training, fine tuning and running our own inference.
+[Speaker 1]: So like many of our companies, we started building AI software a couple of years ago.
+[Speaker 1]: And initially, it was all what people would would call like prompt engineering, right?
+[Speaker 1]: We were using OpenAI and Anthropic and Google models.
+[Speaker 1]: And we were writing prompts and agents that ran on top of them.
+[Speaker 1]: Gary Tan got really excited about harnesses.
+[Speaker 1]: And so we built QM, which is our own open source harness.
+[Speaker 1]: We have other harnesses as well.
+[Speaker 1]: And we're still doing a lot of that.
+[Speaker 1]: We could talk about QM and harnesses because that has an interesting topic too.
+[Speaker 1]: But recently, we've begun doing a lot of our own model building ourselves.
+[Speaker 1]: The first product that we've released around this is this thing called the Office Hour Simulator, which
+[Speaker 2]: Is it public?
+[Speaker 1]: Yeah, if you Google for Office Hour Simulator, that should come up.
+[Speaker 1]: It's this crazy thing that I worked on that lets you talk to an AI avatar of a YC partner.
+[Speaker 1]: Like you're having a Zoom call with them.
+[Speaker 2]: Yeah, I've seen some of the Corgi people post.
+[Speaker 1]: Yeah, it's just kind of a cool thing because it's actually, I built it using five different YC companies.
+[Speaker 1]: And so like, we kind of did like the final integration, but the actual like technology under the hood is actually like five YC companies like woven together.
+[Speaker 2]: Yeah.
+[Speaker 1]: Which is kind of cool because it enabled me to like be a customer of like all these companies at the same time.
+[Speaker 1]: So the company that does the like talking face is a company called Lemon Slice.
+[Speaker 1]: The company that runs the hosted brain is a company called Wafer, which does like GPU inference.
+[Speaker 1]: They were actually really critical because I couldn't find anybody else that could make the model run fast enough.
+[Speaker 1]: And the Wafer guys are really, really good at optimizing open source models to make them super fast.
+[Speaker 1]: So that was actually like a key piece.
+[Speaker 2]: So the Lemon Slice model is running on Wafer's chip?
+[Speaker 1]: The Lemon Slice model is running on their own cloud, but the the brain, which does the thinking, which actually decides what the avatar should say.
+[Speaker 1]: That runs on Wafer.
+[Speaker 1]: The speech to text layer, which is able to like hear you in a noisy room and filter out all the background noise and know what you're saying.
+[Speaker 1]: That's a YC company called Deepgram.
+[Speaker 2]: They're like the de facto at this point, I feel.
+[Speaker 1]: Totally, which is another cool story because they're actually a 10 year old company that was doing AI like long before ChatGPT.
+[Speaker 1]: And the physical Office Hour simulators themselves are at the Corgi cafes.
+[Speaker 1]: So Corgi, this insurance company that we funded, opened all these cafes.
+[Speaker 1]: And we worked out this like fun deal with them to put the Office Hour simulators in all the cafes.
+[Speaker 2]: So they're opening like 100 cafes, so they're gonna be doing that all 100?
+[Speaker 1]: Yeah.
+[Speaker 2]: That's crazy.
+[Speaker 1]: Yeah.
+[Speaker 2]: So those are the five companies involved in this.
+[Speaker 1]: Oh, also Ploy.
+[Speaker 1]: So the Office Hour simulators have this really cool like 3D animation when it boots up.
+[Speaker 1]: And I had never like written like 3D OpenGL code myself.
+[Speaker 1]: And I have no idea how to do it if I had to like do it on a whiteboard.
+[Speaker 1]: But using Ploy, I was able to build this like really cool WebGL loading screen that looks like a spaceship.
+[Speaker 2]: Nice.
+[Speaker 2]: Yeah, you're seeing like a big like trend towards post-training.
+[Speaker 2]: Like, I feel like a year ago, actually, like Harvey versus Logora is like an example of this.
+[Speaker 2]: Harvey, they raised a ton of money like a few years ago and they were like, oh, we're gonna post-train our own models on law.
+[Speaker 2]: But then like the the base LLMs were just getting so much better, so much faster.
+[Speaker 1]: Yes.
+[Speaker 2]: That they ended up just wasting a bunch of money.
+[Speaker 1]: Yes.
+[Speaker 2]: So like, do you think that's not the case anymore?
+[Speaker 2]: Basically, intelligence of the base models is like plateauing and that's why post-training is good now?
+[Speaker 1]: I think it's not the case anymore.
+[Speaker 1]: And you're 100% right about the history.
+[Speaker 1]: It was like a big thing and then it like the field basically like collapsed.
+[Speaker 1]: And like now, I think it's about to be a big thing again.
+[Speaker 1]: And what's really changed is that the open models got better.
+[Speaker 1]: Like essentially, back then, the open models that you had to start with sucked.
+[Speaker 1]: And so it was just very hard to make them good.
+[Speaker 1]: It was very hard to make your post-trained version good if the model that you're starting with sucked without investing like ridiculous amount of money into it, which no company could afford to do.
+[Speaker 1]: But now the open models, like the one that the Office Hour simulator runs on, it runs on GLM.
+[Speaker 1]: But DeepSeek is also obviously very good, are so good now that you can basically take a model that is like near frontier,
+[Speaker 1]: do a bit of post-training on it and it becomes like better than frontier for your use case without having to spend a lot of money.
+[Speaker 1]: Also, it used to be that it was like really hard to post-train a model.
+[Speaker 1]: Like actually, you have to hire people who had like very specialized expertise.
+[Speaker 1]: The other like silent unlock is that there have been a wave of companies that make post-training really easy.
+[Speaker 1]: And also honestly, just like Claude code got really good at post-training models.
+[Speaker 1]: And so if you just tell Claude code to like do it, it will either Claude code or Codex, it will just like do it for you.
+[Speaker 1]: And so now you actually don't need a lot of expertise to do it.
+[Speaker 2]: Yeah. I mean, what kinds of things are you seeing companies wanting to like post-train their models for?
+[Speaker 2]: Or do you think this is just like generally enterprises want to post-train models on like some specific task internally for their business?
+[Speaker 1]: I'll give an example.
+[Speaker 1]: So there's this company that is post-training models to be better at storytelling.
+[Speaker 1]: So they build a consumer app.
+[Speaker 1]: It's like consumer fanfiction.
+[Speaker 1]: And the folks who make LLMs right now, both the commercial labs and also the open models,
+[Speaker 1]: they're really focused on like work tasks, like coding, scientific research, math, long-running like work problems.
+[Speaker 1]: So they're really trying to make the models like the best in the world at that.
+[Speaker 1]: Nobody's really focused on making them the best in the world at writing fanfiction.
+[Speaker 1]: And so if you want your model to be really good at writing fanfiction, you basically have to do that yourself.
+[Speaker 1]: And it's actually possible to do that now.
+[Speaker 1]: You can take an open model and you can make it really good at writing fiction.
+[Speaker 2]: One big critique people have of LLMs is they just are bad writers.
+[Speaker 1]: They're bad writers. Yeah, totally.
+[Speaker 1]: And I actually think they've gotten worse, which is, which is interesting.
+[Speaker 1]: I actually think if you compare the older models, a couple from like a year or two ago with the current models, I actually think they've gone backwards in this.
+[Speaker 2]: Yeah, like five, Opus Five was terrible, 5.5 maybe like a little better, but yeah, it was crazy.
+[Speaker 1]: I think it's this, like, if you, if you talk to the folks at the labs, they're just extremely focused on
+[Speaker 2]: Coding.
+[Speaker 1]: They're extremely focused on coding and they're extremely focused on coding for a good reason because they're trying to make recursive self-improvement work.
+[Speaker 1]: And if you want to make recursive self-improvement work, like recursive self-improvement is the key to like everything.
+[Speaker 1]: It's the key to like unlocking super intelligence and making the AI models great at everything.
+[Speaker 1]: And so if you really care about that, then you really want to make your models incredibly good at coding and incredibly good at AI research.
+[Speaker 1]: And you don't really care about anything else.
+[Speaker 2]: Yeah.
+[Speaker 1]: And so the current models are just like very optimized for those two things.
+[Speaker 2]: And just the TAM, the TAM of software is huge.
+[Speaker 1]: It's huge. Totally. Yeah.
+[Speaker 2]: Makes a lot of sense.
+[Speaker 1]: Yeah.
+[Speaker 2]: One of the classic startups that everyone is starting now is like, oh, go build an RL environment, go sell it to the labs.
+[Speaker 2]: Do you think that trend is going to continue?
+[Speaker 2]: Or the labs are just like, they're just gonna start making their own synthetic data?
+[Speaker 2]: Because like to me, it's like, why would you want to outsource your most important asset?
+[Speaker 2]: Basically, the training methods are essentially the same.
+[Speaker 2]: The only thing that's differentiating you is like the data.
+[Speaker 2]: And why would you want to outsource that?
+[Speaker 2]: So like, do you, do you think that's still like a viable startup that people should do?
+[Speaker 1]: This has been one of the most interesting trends of the last few years.
+[Speaker 1]: So at YC, we were, we were lucky enough to be early on this trend because we invested in this company called Scale.ai,
+[Speaker 1]: which is one of the like, they basically pioneered the whole thing.
+[Speaker 1]: And I remember asking myself this question back in like 2020, when Scale.ai began to really blow up.
+[Speaker 1]: I was basically like, how sustainable is this really?
+[Speaker 1]: And it basically every funding round for Scale.ai, it kind of seemed like it might not keep continuing.
+[Speaker 1]: Like basically, you'd see this like revenue graph that was like incredible.
+[Speaker 1]: And you'd be like, wow, this company is incredible.
+[Speaker 1]: But like, how much longer will it keep going?
+[Speaker 1]: It seems like it will be commoditized at some point.
+[Speaker 1]: And then they got acquired by Peta, of course, and now run the Muse team there.
+[Speaker 1]: And so I guess we won't know.
+[Speaker 1]: But in the, in the last two years, we've had, I think it's about a dozen companies from YC,
+[Speaker 1]: go from zero to making tens of millions of dollars a year in one or two years, selling data to the labs.
+[Speaker 2]: Yeah.
+[Speaker 1]: These are some of the fastest growing companies ever in history.
+[Speaker 1]: And certainly some of the fastest growing companies from YC over the last two years.
+[Speaker 1]: And so the demand for this stuff is just like off the hook.
+[Speaker 1]: Where if you can sell a unique set of data or a unique RL environment to the labs that solves some current model deficiency,
+[Speaker 1]: there is incredible willingness to pay for that.
+[Speaker 1]: Now, I haven't answered your question, is it going to continue?
+[Speaker 1]: I don't know.
+[Speaker 1]: But it has proven basically every time I've thought that maybe it would run out, I have been wrong.
+[Speaker 2]: Yeah.
+[Speaker 1]: So I'm very hesitant to bet against them at this point.
+[Speaker 2]: It's the biggest market ever, basically, so.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 1]: And to your question of like, will they generate it all synthetically?
+[Speaker 1]: I think they'll generate some of it synthetically.
+[Speaker 1]: I mean, that's kind of what RL environments for coding are, right?
+[Speaker 1]: Like it used to be that like the labs would buy the actual coding data.
+[Speaker 1]: Now they buy RL environments and they let the model like self-learn by like trying to write code and like seeing if it works.
+[Speaker 1]: But I don't know that that's gonna work for everything.
+[Speaker 1]: Like if we go back to things like writing, like what makes good writing is ultimately a human preference judgment.
+[Speaker 1]: And I don't know that the models will ever be able to know themselves what the humans prefer.
+[Speaker 1]: I think they're always gonna have to ask the humans, especially if the labs start caring more and more about things like that.
+[Speaker 1]: You know, what is good writing?
+[Speaker 1]: What is good conversation?
+[Speaker 1]: What is engaging?
+[Speaker 1]: What is funny?
+[Speaker 1]: Like LLMs are, you know, incredibly superhuman at coding and physics and math now.
+[Speaker 1]: And they're like not funny at all.
+[Speaker 1]: Like if you ask an LLM to like tell you jokes, it's horrible.
+[Speaker 1]: And so if at some point they care about being like soda on humor or like other more like human things,
+[Speaker 1]: I think they're gonna need to buy a lot more data around that.
+[Speaker 2]: Yeah, I feel like it's just the biggest market ever, so.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah, I mean, like, this is not gonna stop anytime soon.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 2]: So yeah, you brought up personal agents, obviously, like that is, has been like really big recently.
+[Speaker 2]: There's like Instinct, Muse, what else is there?
+[Speaker 2]: Grokbot, Instinct.
+[Speaker 2]: Why does Instinct need to raise a billion dollars?
+[Speaker 1]: Well, I don't know if we are investors in Instinct, but if I had to guess, and this is maybe another interesting trend.
+[Speaker 1]: If I had to guess, it's to pay for inference.
+[Speaker 1]: I mean, also, all the other things these companies have always had to raise money for, like hiring engineers and doing marketing.
+[Speaker 1]: And I'm sure they're post-training their own models and so they paid money for that.
+[Speaker 1]: But like the, the real thing that our companies that are like Instinct, I mean, have to raise lots of money for is inference.
+[Speaker 1]: Because we've entered a new era now where software companies, for the first time in decades, have COGS.
+[Speaker 1]: They have costs of goods sold.
+[Speaker 1]: Like, you know, if you're a traditional SaaS company, your costs of serving your users are basically nothing.
+[Speaker 1]: Like you have to pay for like a small amount of compute on AWS or GCP and a small amount of storage.
+[Speaker 1]: But like, that's never more than a few percent of your revenue.
+[Speaker 1]: Even something like Dropbox would sell storage as a service.
+[Speaker 1]: Like Dropbox's margins are like insane.
+[Speaker 1]: They sell markup, they like, they resell storage at like more than a 10x markup.
+[Speaker 1]: And so like, it was just never really the case that you needed to raise money just to make your service can run.
+[Speaker 1]: But now you do.
+[Speaker 1]: All of these companies that have like significant, if you're a B2B company, like a Logora,
+[Speaker 1]: those companies tend to be unit economic profitable very early on.
+[Speaker 1]: And so they don't have this problem.
+[Speaker 1]: They look more economically, they look more like the B2B SaaS companies of years past.
+[Speaker 1]: But if you're running a consumer service like Instinct or like we have companies like OpenCode,
+[Speaker 1]: which builds a open model coding editor that's like super popular.
+[Speaker 1]: It's like Claude code, but you can use it with any, any model, especially the open models.
+[Speaker 1]: Those companies like typically need to subsidize free plans that are quite costly for them to sustain.
+[Speaker 1]: And so they actually need to raise huge amounts of money just to like keep going.
+[Speaker 2]: Basically, you're saying that Instinct is subsidizing a bunch of users right now?
+[Speaker 1]: I don't know.
+[Speaker 2]: Most likely.
+[Speaker 1]: I would guess.
+[Speaker 2]: Yeah, okay.
+[Speaker 2]: So yeah, that, that brings me to like the compute bottleneck.
+[Speaker 1]: Yeah.
+[Speaker 2]: So obviously, these like NeoClouds, like OpenAI, Anthropic, they're buying up basically like all the GPUs that they can find on the market.
+[Speaker 2]: So how do YC companies even compete with that if they need compute?
+[Speaker 2]: Have you guys done any partnerships, anything like that?
+[Speaker 2]: I think I saw something with like Together AI.
+[Speaker 1]: This has been something that we've been working on a lot.
+[Speaker 1]: We put together a GPU cluster.
+[Speaker 1]: We worked with Together AI and, and other partners to make a GPU cluster,
+[Speaker 1]: to try to help YC companies get GPU allocations in what is increasingly a scarce market.
+[Speaker 1]: The initial plan for this was actually to like open it up and make it a much more like public thing for startups in general.
+[Speaker 1]: Unfortunately, the market got so tight that we like, we basically instantly booked out all the capacity
+[Speaker 1]: that we were able to get our hands on.
+[Speaker 1]: And so we weren't able to open it up more broadly.
+[Speaker 1]: My partner, Ankit, who runs this effort, is working on getting more capacity.
+[Speaker 1]: And the hope is to like make it a bigger part of what we do in the future and to be able to open it up more broadly.
+[Speaker 2]: Do you think this is something that more VCs are going to do?
+[Speaker 2]: Is like, this is one of their differentiating factors is, hey, like, we can get you a ton of compute.
+[Speaker 2]: I feel like, is Thrive doing something like this or one of the, one of the other firms?
+[Speaker 1]: I don't know about all the firms.
+[Speaker 1]: I do know that Nat Friedman and Danny Gross sort of pioneered this, this concept with what, with the Andromeda cluster,
+[Speaker 1]: which they, to give credit where it's due, they came up with this idea like way early before it was obvious to other people
+[Speaker 1]: that compute was gonna be a big bottleneck.
+[Speaker 1]: And they've been running the Andromeda cluster quite successfully for, for a while.
+[Speaker 1]: I do think that this is gonna be a thing that more people try to do
+[Speaker 1]: because it just seems like compute is gonna be increasingly the bottleneck for these companies.
+[Speaker 1]: And it's kind of a weird market dysfunction where like, it's not even about how much money you have.
+[Speaker 1]: Sometimes you just can't buy it.
+[Speaker 2]: Yeah.
+[Speaker 2]: I was just talking to Eric from Modal.
+[Speaker 2]: I was asking him the same thing, like, how do you compete with OpenAI and Anthropic when they will literally buy everything they can get their hands on?
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 2]: Yeah, it's an interesting thing to think about.
+[Speaker 2]: So like, do you have any companies in the portfolio that are trying to solve the compute bottleneck?
+[Speaker 2]: First of all, like, what is the bottleneck?
+[Speaker 2]: Is it just like, oh, we only have TSMC and so, you know, there's only so many GPUs you can make from there?
+[Speaker 2]: So many chips?
+[Speaker 2]: Yeah, what is it?
+[Speaker 1]: I think there's bottlenecks everywhere.
+[Speaker 1]: Like the data center and compute build out is the largest build out in human history by dollar spent, even adjusting for inflation, which is like pretty wild.
+[Speaker 1]: Yeah, there, there have been some epic charts on this going around on the internet.
+[Speaker 1]: And so, you know, if you try to do the, the biggest economic bet in history, you're gonna hit some bottlenecks.
+[Speaker 1]: My understanding is that there's bottlenecks basically everywhere.
+[Speaker 1]: There's a bottleneck at TSMC, they can only make so many GPUs.
+[Speaker 1]: There's the bottlenecks at ASML that can only make so many ASML machines for, for TSMC to buy.
+[Speaker 1]: I'm sure there's bottlenecks all the way down in the ASML supply chain, like all the things that go into those
+[Speaker 2]: Yeah.
+[Speaker 1]: machines, I'm sure like most of them are maxed out as well.
+[Speaker 1]: There's bottlenecks in terms of how much data center space there is.
+[Speaker 1]: There's bottlenecks, that's becoming especially tight because it's getting harder and harder to build a new data center
+[Speaker 1]: because there's so much political opposition in almost every country now.
+[Speaker 1]: There's huge bottlenecks in how much power you can get from the, the grid.
+[Speaker 1]: I've heard that there's lots of bottlenecks and all kinds of like internal components inside of data centers,
+[Speaker 1]: including ones that you wouldn't think of, like electrical equipment to step voltage up and down,
+[Speaker 1]: transformers, capacitors, batteries, basically all the like high voltage equipment that you need to like run a data center.
+[Speaker 1]: Those are all completely backordered as well.
+[Speaker 1]: We do have some companies that are tackling aspects of the supply chain.
+[Speaker 1]: I would love to fund lots more.
+[Speaker 1]: So if you're working on something like that, please apply to YC.
+[Speaker 1]: Two of the YC companies that we funded that I think are most notable in this space, one is a company called Boom Supersonic,
+[Speaker 1]: which folks know as the guy is building the supersonic jet.
+[Speaker 1]: What a lot of people don't know is that Boom Supersonic spun up a new line of business.
+[Speaker 1]: They're still building the supersonic jets, but
+[Speaker 2]: Yeah, that's right, Superpower?
+[Speaker 1]: Yeah, exactly.
+[Speaker 1]: It's called Superpower and it's a natural gas turbine.
+[Speaker 1]: A lot of people don't realize that a natural gas generator, like a natural gas generating station,
+[Speaker 1]: whether it's like built by a city to power city or built next to a data center to power a data center,
+[Speaker 1]: is basically just a jet engine.
+[Speaker 1]: But they take the jet engine, they remove the giant fan that's at the front of it and they connect it to a generator instead.
+[Speaker 1]: But the rest of the jet engine is basically the same jet engine that you'd have on a plane.
+[Speaker 1]: And so Boom has been working on building jet engines for their supersonic planes
+[Speaker 1]: because nobody builds a jet engine for a supersonic plane.
+[Speaker 1]: And so they had to build their own jet engine in addition to the plane.
+[Speaker 1]: And so they have years of experience like building jet engines.
+[Speaker 1]: And when the data center boom happened, Blake realized that there is this massive short engines
+[Speaker 1]: of natural gas turbines for electric generating purposes.
+[Speaker 1]: And it turns out that the jet engines that he's been building can be adapted to do that relatively easily.
+[Speaker 1]: And it's an opportunity for Boom to make an enormous amount of money, billions and billions of dollars in the short term,
+[Speaker 1]: that will help them fund their supersonic jet program because it's very expensive to build a supersonic jet.
+[Speaker 1]: And so what they're doing now is they're building these gas turbines, selling them to data centers
+[Speaker 1]: and basically using their profits to fund the supersonic jet plane.
+[Speaker 2]: How long do you think they're gonna, or I guess they're building the Concorde competitor or whatever?
+[Speaker 1]: Yeah.
+[Speaker 2]: They're gonna launch in 2028?
+[Speaker 1]: Yeah, so the, the gas turbines are gonna launch well before you or I are gonna be able to book a seat on a supersonic jet.
+[Speaker 1]: It just turns out that like, if you're building a new plane, it's a very slow process
+[Speaker 1]: because people are very risk averse, correctly, with planes that carry humans.
+[Speaker 2]: Yeah.
+[Speaker 1]: And so it's just like a multi-year, multi-billion dollar project, even if you do everything right.
+[Speaker 2]: Yeah, this is really interesting because then you get a bunch of test data on like how reliable are the engines too?
+[Speaker 1]: This is a very astute point.
+[Speaker 1]: If you're gonna put a jet engine on a plane that carries humans,
+[Speaker 1]: you need to be absolutely positive that that jet engine is gonna work for thousands and thousands of hours
+[Speaker 1]: and like will never ever break.
+[Speaker 1]: To do that requires like an incredible amount of like testing.
+[Speaker 1]: If you're building a gas turbine to power a data center, obviously, it like ideally, you don't want it to fail.
+[Speaker 1]: But the consequences of it failing are like way lower.
+[Speaker 1]: And so it's like way easier to launch the thing and like try it out and like if it doesn't work, nobody dies.
+[Speaker 2]: Do you happen to know like, how much does it cost a normal, like a jet engine manufacturer?
+[Speaker 2]: I guess it's like GE and Rolls Royce to test like a new engine.
+[Speaker 2]: It must be like insanely expensive.
+[Speaker 1]: Insanely expensive.
+[Speaker 2]: And so these guys are making money testing their engines.
+[Speaker 1]: Yes, they're being paid to test their engines. Exactly.
+[Speaker 2]: That is awesome.
+[Speaker 1]: Speaking of space, there's another very notable YC company called StarCloud,
+[Speaker 1]: which is building data centers in space, is gonna launch GPUs into orbit.
+[Speaker 1]: And I have to be honest, when I first heard of this company, the idea didn't seem very plausible to me
+[Speaker 1]: because it's so expensive to launch stuff into space.
+[Speaker 1]: Even now with, with Starship hopefully coming online soon, it will still be like quite expensive to launch stuff into space.
+[Speaker 1]: And there's lots of land on Earth.
+[Speaker 1]: Like, you know, there's plenty of empty land for us to build data centers.
+[Speaker 1]: And what I feel to account for initially and like why, why I was wrong about this
+[Speaker 1]: is I feel to account for the fact that like data centers are becoming increasingly unpopular.
+[Speaker 1]: And even though there's lots of empty land in lots of places that we can build a data center,
+[Speaker 1]: basically all land on Earth is controlled by a government.
+[Speaker 1]: And the governments are just going to make it very hard for us to use any of that land to build data centers in the, the future.
+[Speaker 1]: And so initially, I thought that StarCloud would have to be cheaper than terrestrial data centers for anyone to use it.
+[Speaker 1]: But now I no longer think that's the case.
+[Speaker 1]: I actually think that like, pretty soon, space may be one of the only places where you even can build an AI data center.
+[Speaker 1]: And so even if it's more expensive to build them in space, people will still do it there.
+[Speaker 2]: When are these guys going to launch their, their first satellites, do you know?
+[Speaker 2]: Or I guess
+[Speaker 1]: They already have.
+[Speaker 2]: Yeah.
+[Speaker 2]: Oh, really?
+[Speaker 1]: Yeah.
+[Speaker 2]: Okay.
+[Speaker 1]: Yeah.
+[Speaker 1]: They don't have a production size data center, but they've launched test GPUs into orbit to show that it works and is possible.
+[Speaker 1]: And they've solved the sort of two core technical problems, which is radiation and power in space.
+[Speaker 1]: Because the two hardest parts are making sure that the cosmic radiation doesn't like fry your chips
+[Speaker 1]: and then dissipating all the heat that GPUs produce because GPUs run really hot and there's no air in space.
+[Speaker 1]: And so it's hard to radiate all that heat away.
+[Speaker 1]: But they've, they've launched
+[Speaker 2]: I thought that was supposed to be a big benefit of going into space because it's super cold.
+[Speaker 1]: It's actually not. Space is super cold, but the problem is there's no air to carry away the heat.
+[Speaker 1]: And so it's cold, but it's cold in a way that kind of like, isn't really intuitive because like, we're not used to like vacuum conditions.
+[Speaker 1]: It's sort of cold, but actually like hot objects in space like stay hot for a really long time.
+[Speaker 1]: And so Stark Cloud has had to do some really fancy stuff to figure out how to radiate all that heat, but they have, have done so.
+[Speaker 1]: And they're going to have like large commercial data centers coming online over the next few years.
+[Speaker 2]: And I guess like another benefit is that increases competition for the governments to be like, oh, well, okay.
+[Speaker 2]: We wanted to build a data center here. You guys are making it really hard for us, so we're just going to do it up in space.
+[Speaker 2]: And then they're going to have to compete with that. Do you guys want the money or do you guys not want the money?
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah. So I want to go back to like some of the AI companies.
+[Speaker 2]: Obviously you guys have been funding companies for a long time now.
+[Speaker 2]: What differences are you seeing in like the recent batches that are kind of like building AI native versus the ones that were built before chat GPT?
+[Speaker 1]: Yeah, totally.
+[Speaker 2]: Maybe in the way that they're building their companies, is there any advice that you're giving now that you didn't give, I don't know, like five years ago?
+[Speaker 1]: The most prominent difference is that they're growing way faster and they're doing it with way smaller teams.
+[Speaker 1]: Like we might remember like back in the day, pre-AI, if a company could go from
+[Speaker 1]: like zero dollars in revenue at the start of YC, which is almost always the case, to a million dollars in revenue two years later.
+[Speaker 1]: They could raise a series A then, and that was basically like the happy path for company.
+[Speaker 1]: That that was like, you did like, great job.
+[Speaker 1]: And you know, something like 15 to 20% of YC companies would like do that.
+[Speaker 1]: Now we have companies going from zero to $2 million in ARR during the three months of YC routinely.
+[Speaker 1]: Not as like a one-off thing, like routinely, like many companies in the summer 26 batch did that.
+[Speaker 1]: I don't think a single company ever did that in the entire history, like pre-AI. It was just impossible.
+[Speaker 1]: And I think there's two reasons why they're growing so fast.
+[Speaker 1]: The first is that you can just build way faster now. Like it used to be that people would spend, you know, half the YC batch, just trying to ship a V1 of their product.
+[Speaker 1]: Now they all, almost all of them come into YC with a V1 of their product already ready. They like, you know?
+[Speaker 1]: And also because AI just makes the software way more valuable.
+[Speaker 1]: And so you can make a lot more money selling it early on.
+[Speaker 1]: This was, we had, had this podcast two years ago where, where we talked about why vertical AI is like 10, is going to be 10 times bigger than B2B SaaS.
+[Speaker 2]: And yeah.
+[Speaker 1]: I'm seeing that play out where like the AI agent companies are just like, they're, they're signing contracts during the batch that are 10 times bigger or more
+[Speaker 1]: than the companies previously.
+[Speaker 1]: And the reason is like, the products are just more valuable, like they do more stuff.
+[Speaker 1]: Who also asked, is the advice different?
+[Speaker 1]: It is a little. I would say like the core stuff about startups seems pretty timeless, like make something people want.
+[Speaker 1]: It's like pretty much always true.
+[Speaker 1]: It's still hard to make something people want. Like I think that like the, the make something got a lot easier with AI coding.
+[Speaker 1]: But the like figuring out what people want and like making not just anything, but making the thing that people actually want is still hard.
+[Speaker 1]: And still requires like pretty talented founders to do it.
+[Speaker 1]: One big thing that has changed though, it's possible to be a lot more ambitious.
+[Speaker 1]: Like it used to be that like, just like doing anything was really hard.
+[Speaker 1]: Building any product was really hard. If you're choosing what features to build, you had to be very
+[Speaker 1]: intelligent about what bets you made and you could make only a few bets.
+[Speaker 1]: Because building anything was so hard and took so long that you could only make a few bets essentially before your company ran out of money.
+[Speaker 1]: Nowadays, like you can boil the ocean. You can just like every idea that you have, it can just be like, yes, and.
+[Speaker 2]: What implications does that have on just like the way that like software is being built?
+[Speaker 2]: Yeah, I guess it just means try everything.
+[Speaker 1]: I think you can try everything. You can try many ideas during the YC batch.
+[Speaker 1]: Like it used to be the case that like, you know, you try an idea and if it didn't work, you can maybe explore like one or two other ideas and then YC was over.
+[Speaker 1]: And then of course people would like continue exploring ideas afterwards, but like basically every idea that you explore, you can take
+[Speaker 1]: a month or two to like build a version of that idea.
+[Speaker 1]: But like now during YC, if companies come in and their initial idea doesn't work, they can pivot like many times during the batch.
+[Speaker 1]: And they can ship many different products and trial a lot of different idea spaces.
+[Speaker 2]: Yeah. What are you looking for in founders now then?
+[Speaker 2]: Is it different? Is it the same thing? Like previously I would assume that founders were much, much more technical. Are you still seeing that?
+[Speaker 2]: Do you not need to be as technical? Like, yeah. What are you seeing there?
+[Speaker 1]: It's a great
+[Speaker 2]: Maybe composition of teams, like who are, who are like the early hires?
+[Speaker 2]: The newer, like recent batches versus like, you know, five years ago.
+[Speaker 1]: One thing that's interesting is I'm not even sure how to define technical anymore.
+[Speaker 1]: Like it had a very clear definition like three years ago.
+[Speaker 2]: Which was?
+[Speaker 1]: Which was people who knew how to code. Like I think it was like pretty clear to everybody what that means.
+[Speaker 1]: But you know, for example, if you take somebody who could not write a line of code by hand,
+[Speaker 1]: but is absolutely cracked at building amazing products with Claude code or Codex, are they technical?
+[Speaker 1]: Maybe. It seemed to us that, that there would likely be a new generation of founders that are like that archetype.
+[Speaker 1]: People who didn't have a traditional CS background, can't code at like a whiteboard, but are really good at using AI coding to build products.
+[Speaker 1]: So far we've seen maybe like a smattering of those people, but not many.
+[Speaker 1]: Up till now, the people who have seemed most cracked at building AI coding, at building products with AI coding tools.
+[Speaker 1]: In my experience have like fallen into two archetypes.
+[Speaker 1]: One is like young founders that like grew up in an AI native way, you know, they're like 20 years old.
+[Speaker 1]: They're super smart. They were competitive programmers in high school with like old school programming.
+[Speaker 1]: And now that AI coding got good, they like embraced it like very early and they're very like intuitive with how, how they use it.
+[Speaker 1]: Cause they like grew up in this world.
+[Speaker 1]: And then there's a second archetype, which I think hasn't been reported on as much, but I think it's actually like really important, which is like, I call it roughly the Gary Tan archetype.
+[Speaker 1]: It's like people who've been programmers for a long time, have like a very successful career as a software engineer and often then an engineering manager.
+[Speaker 1]: And maybe because they're really good at managing large engineering teams of humans, they're also very cracked at managing large engineering teams of agents.
+[Speaker 1]: And they're able to, and they know exactly what to build, exactly how to communicate it.
+[Speaker 1]: And they're able to just be like thousand X engineers.
+[Speaker 1]: Peter Steinberger, the creator of OpenClaw, I think is exactly this.
+[Speaker 1]: Also Boris Cherny, the creator of Claude Code, I think is exactly this.
+[Speaker 1]: Those guys are both like my age-ish and they definitely didn't grow up with AI, but they're like, you know, among the best in the world at it.
+[Speaker 2]: I guess that would mean that you're seeing like a bifurcation in the founders, you're seeing like older founders, younger founders, but it seems like it's skewing more younger.
+[Speaker 1]: Yeah, we've definitely funded more of a younger founder types, but I've been, especially this year, when Claude Code got really good.
+[Speaker 1]: I've noticed this real trend towards the sort of like Gary Tan type.
+[Speaker 1]: And we, I think it's really interesting.
+[Speaker 1]: Since you asked about the early team members, another thing that I've noticed is just people just like hiring a lot fewer people.
+[Speaker 1]: Like there's a lot of YC companies now that have gotten to like 10 million ARR, raised a big series A and the team is like four people.
+[Speaker 1]: It's like the founder and they, you know, it's like the two founders and they hired like two people.
+[Speaker 2]: Yeah.
+[Speaker 1]: And they're like, their plan over the next year is to hire like a few more people.
+[Speaker 1]: It's just like totally bananas that like never used to happen.
+[Speaker 2]: Why not hire like 50 people if you're growing really fast, grow even faster?
+[Speaker 1]: I think they might. One thing that I have noticed is a bifurcation between roles where people are hiring a lot fewer people on the engineering team.
+[Speaker 1]: But if you're, if you're building the kind of company that needs salespeople and go to market people, like it does enterprise sales, they're still hiring a lot of salespeople.
+[Speaker 1]: And so I'm seeing like, it used to be the rule that like, early on you'd have sort of like
+[Speaker 1]: two engineering product builders to like one go to market.
+[Speaker 1]: And then maybe as the company grew, it'd become like one to one eventually.
+[Speaker 1]: I'm seeing very early on companies be like two to one sales to engineering, which like was never the case, except for sort of like
+[Speaker 1]: sales heavy tech-like businesses before.
+[Speaker 1]: And I think it's because like, there's just been this behavior change where like one engineer who's really good at wielding AI coding agents can,
+[Speaker 1]: I mean, they're like a hundred X engineer of like three years ago.
+[Speaker 1]: And so you just don't need that many of them, but companies are not yet ready to buy from AI salespeople.
+[Speaker 1]: And so if you need a human to sell your product, you still need quite a lot of humans selling your product to keep growing.
+[Speaker 2]: Yeah. Cause I guess like you need to be able to explain how it works, like all that stuff.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 1]: And, and, and this might be an interesting insight into like the future of the economy and what, you know, what jobs might look like a few years in the future.
+[Speaker 2]: Do you have thoughts about that?
+[Speaker 1]: I do. I certainly don't have answers, but it does seem to me that like, there are some things that are like somewhat irreducibly human,
+[Speaker 1]: where humans just prefer to receive the services from other humans.
+[Speaker 1]: And it doesn't really matter if, you know, if the AI sales agent is like superhuman.
+[Speaker 1]: Because like we can prop, like, I don't know if we can yet, but I imagine in the future, we will be able to build an AI sales agent that is like
+[Speaker 1]: better than any human in some ways. It like knows the answers to more questions. It's faster. It works 24/7. I don't know, et cetera, et cetera.
+[Speaker 1]: But I think people will still prefer human sales agents for like a really long time.
+[Speaker 2]: And if, if we're building automated sales agents, you would expect that, well, then you could probably just have an agent be the buyer too.
+[Speaker 2]: So yeah, why do you need to be selling to humans in that case?
+[Speaker 1]: This is certainly another interesting trend, which is that we've had a lot more companies, especially in the past year,
+[Speaker 1]: like building products for agents where we take this, you know, the, the classic YC motto, make something people want.
+[Speaker 1]: And you kind of turn on its head and you think about like, how do we make something agents want?
+[Speaker 2]: Yeah.
+[Speaker 1]: There's this really cool company called Agent Mail, which I think was sort of like the, the kind of first iconic company in the space.
+[Speaker 1]: They built email inboxes for AI agents.
+[Speaker 1]: Cause like if, if you have an, an open claw or, or Hermes, very often what it needs is it needs its own email inbox in order to do things.
+[Speaker 1]: And it turns out that like all of the existing email providers, whether it's Gmail or Yahoo mail or Hotmail or whatever.
+[Speaker 1]: They intentionally have made it extremely difficult for bots to use their product because up till now bots are basically spammers.
+[Speaker 2]: Yeah.
+[Speaker 1]: And so they like built all these safeguards to make it super hard for anyone that's not a human to like open a Gmail account.
+[Speaker 1]: And so Agent Mail was like, oh yeah, oh yeah, oh yeah, yeah, please do. But this is, this is a great point.
+[Speaker 2]: So, I mean, this happened, what, yesterday?
+[Speaker 2]: But yeah, I guess like Amazon is like blocking a bunch of agents from using Amazon.
+[Speaker 2]: And so PG was like, oh, it's a really good opportunity to go compete against Amazon now.
+[Speaker 1]: Yes, I totally agree. I think like any, any product that's designed for humans, that's hard for agents to use.
+[Speaker 1]: There's probably an opportunity to build the Agent Mail version of that product.
+[Speaker 1]: That's the product but designed specifically for agents.
+[Speaker 1]: Some companies have actually pivoted into this. So there's a company called Superbase, which builds like hosted databases.
+[Speaker 1]: They got started in 2020, so hung before all this stuff.
+[Speaker 1]: And they were just building like the easiest databases for humans, especially like relatively
+[Speaker 1]: new programmers or programmers that were like not working at a large company.
+[Speaker 1]: They were just working on hobby projects, like a Superbase database is like perfect for that. It's super easy to spin one up.
+[Speaker 1]: And they were doing well for the first few years, but they like absolutely exploded in 2025.
+[Speaker 1]: And, and then exploded again in early 2026 in the like Claude code moment.
+[Speaker 1]: Because like, if you ask your agent to build you a website, one of the things it almost always needs is a database.
+[Speaker 1]: And it turns out like the easiest database for agents to spin up is a Superbase.
+[Speaker 2]: Cause they have like really good documentation, all that's, all that's out there.
+[Speaker 1]: And they didn't make all these safeguards that made it hard for bots to open accounts.
+[Speaker 1]: So they didn't do the Amazon thing.
+[Speaker 2]: Yeah.
+[Speaker 1]: And so like the bots are just like, cool, someone who wants to work with us. Cool.
+[Speaker 1]: And so like the agents chose Superbase and as a result, Superbase is on this like incredible tear.
+[Speaker 2]: Do you see like any other opportunities like this? Maybe like in the, in the near term?
+[Speaker 2]: Like, oh, you can compete against Amazon now, like anything else that maybe like comes top, top of mind?
+[Speaker 1]: Absolutely. There's this company called Agent Phone that was in a recent batch.
+[Speaker 1]: They're doing essentially like, it's like Agent Mail, but for phone numbers instead.
+[Speaker 1]: They're doing super well too.
+[Speaker 1]: Yeah. It's like phone numbers for AI agents. Cause like, of course your AI agent is going to need its own phone number, but like, it's really hard to get a phone number actually.
+[Speaker 2]: Yeah.
+[Speaker 1]: Yeah. If you aren't a human. There's all this stuff in the world that's like sort of gate-kept and made intentionally difficult
+[Speaker 1]: and tied to human real world identities. Like think about anything that's like tied to your real world identity.
+[Speaker 1]: Opening a bank account, any way that you interact.
+[Speaker 2]: Cookies.
+[Speaker 1]: Cookies, any way that you interact with the government or quasi governmental services, like the
+[Speaker 1]: financial system, all of these things are like pretty difficult for agents to do.
+[Speaker 1]: Yeah. I think it's going to be an agent first version of all of it.
+[Speaker 2]: I mean, it feels like the ad market is going to be like, it's just going to go crazy.
+[Speaker 2]: Cause okay, now agents are just going to be going through everything. They're not going to be looking at ads. They're not going to be doing any of this.
+[Speaker 2]: So like, what happens to that business model if agents are just going to be interacting with everything?
+[Speaker 1]: There might be a new business of like ads for agents.
+[Speaker 2]: That would be
+[Speaker 1]: Pretty wild to think about. No, the, once, once you start really thinking about the like agent economy and agents being economic actors
+[Speaker 1]: and like having their own like identities and preferences and their own economy, it gets real weird, real fast.
+[Speaker 1]: You really feel like you've like, yeah, totally. Yeah. Really. Very Twilight Zone. Yeah.
+[Speaker 2]: So like one, one thing that I feel like I've heard a lot of VCs on, on Twitter talk about is like, I'm no longer investing in software.
+[Speaker 2]: Because it's like, it's so easy to make it. It makes no sense for me to put money there.
+[Speaker 1]: Yeah.
+[Speaker 2]: What do you think about that?
+[Speaker 1]: I think it has an element of truth, but I think it's probably overblown and it's probably like an overcorrection.
+[Speaker 1]: I was thinking about your question earlier of like, what is a, what is the thing that I believe that other people don't believe?
+[Speaker 1]: I think one of them is that we've had this like over-rotation towards this concept of moats.
+[Speaker 1]: I see a lot of people really obsessing about moats these days when our companies go and raise money, investors always want to like understand their moats.
+[Speaker 1]: When I go and talk to people who are like at the early stages of starting a company, they're often very worried about this.
+[Speaker 1]: Like the thing that they want to ask me about is like, hey Jared, I have this startup idea.
+[Speaker 1]: I think it's a good idea, but it doesn't seem to have any moats. Should I work on it anyway?
+[Speaker 1]: And I, I think we're going to look back on this and we're going to think that we've thought about this too much.
+[Speaker 1]: And we just like spent too much time worrying about moats for a couple of reasons.
+[Speaker 1]: I think the biggest reason is that it's just very hard to predict how things will play out in the end.
+[Speaker 1]: And most of the moats that end up really working in the long run are not visible to the founders at the early stages.
+[Speaker 1]: They're often not visible until like years end.
+[Speaker 1]: If you, if you think about any, any old YC company that did well, like a Coinbase or Stripe or a Dropbox.
+[Speaker 1]: It's very not obvious what the moats of those businesses are.
+[Speaker 1]: Anyone could just copy the Stripe product and make Stripe two.
+[Speaker 1]: Like the documentation is literally public on the site. Like in theory, anyone could just clone it.
+[Speaker 2]: And then there's like the Dropbox, like the famous thing that someone commented, they're like, what is this? This is just using S3.
+[Speaker 1]: Exactly. Exactly. And I, I think that will probably happen more now that it's easier to write code.
+[Speaker 1]: And you can just like point your coding agent at like copying something.
+[Speaker 1]: But I think those businesses and most SaaS businesses that are operating at large scale are protected by a lot of moats that are like pretty subtle
+[Speaker 1]: and often not well-understood from the outside.
+[Speaker 1]: And so I don't think it's going to be as dramatic as people imagine that it's going to be.
+[Speaker 1]: And actually a lot of the SaaS company stocks have bounced back after the SaaS apocalypse.
+[Speaker 2]: Yeah. So basically there is some truth to this.
+[Speaker 2]: So does that mean that you're going to be investing in more hard tech going forward or where is the money going to go then?
+[Speaker 1]: We are investing in more hard tech.
+[Speaker 1]: The percentage of hard tech companies in the batch went from historically, it was around like five to 10% of the batch to like over 20% in the host recent batch.
+[Speaker 1]: I wouldn't say that that's because we're like, oh, software is cooked. We got it like only fun hardware now.
+[Speaker 1]: I think there's a couple of reasons why we're funding so much more hard tech.
+[Speaker 1]: One is that like more founders are starting them, but hard tech companies are expensive to start.
+[Speaker 1]: Unlike a SaaS company, you can't really get to fault alive ordinarily early on.
+[Speaker 1]: So you have to raise a lot of money.
+[Speaker 1]: And before 10 years ago, it was almost impossible to start them because there was literally no venture capital available for them.
+[Speaker 1]: 10 years ago, there began to be venture capital available for them. And so we've been funding them for about 10 years.
+[Speaker 1]: But in the last year, there's become a lot more venture capital available for them.
+[Speaker 1]: And I think it's driven in large part by the success of companies like SpaceX and Anduril that showed that hard tech companies could make really epic venture returns.
+[Speaker 2]: So are they like mostly, mostly like defense companies or?
+[Speaker 1]: A lot of them are defense companies for sure, but there's a lot of other categories as well.
+[Speaker 1]: A lot of them are robotics companies. So like robotic, and we've been funding robotics companies for forever.
+[Speaker 1]: But like basically robots didn't work until like maybe the last couple of years.
+[Speaker 1]: Although we do have a company called Gecko Robotics from 10 years ago, that was very like pre LLM, that's doing extremely well.
+[Speaker 1]: But for the most part, the majority of the early robotics companies that we funded and other people funded didn't work.
+[Speaker 1]: Because like the, the models just weren't good enough.
+[Speaker 1]: But in the last few batches, we've had tons of robotics companies.
+[Speaker 1]: We've also had like companies doing all kinds of like pretty crazy ambitious stuff. We've had a lot more aerospace companies.
+[Speaker 1]: We've had two companies in the most recent batch are building like brains in a Petri dish that can like actually do compute.
+[Speaker 1]: Like, you know, might eventually compete with CPUs and GPUs with like a actual like biological
+[Speaker 2]: Yeah.
+[Speaker 1]: Computer.
+[Speaker 2]: Like it's more efficient or something?
+[Speaker 1]: I mean, it is, right? Like our brains use way less watts per, per, per flop than, than chips do. So in theory it will be.
+[Speaker 1]: I also think that just like the, the AI revolution just made people more ambitious.
+[Speaker 1]: Like young founders are just like more willing to do ambitious stuff, things that would have seemed crazy, like Stark Cloud, like putting data centers in space
+[Speaker 1]: or growing brains in a Petri dish seem more possible than ever.
+[Speaker 1]: My most optimistic take on, on hard tech though, is that we might see more hard tech companies being started
+[Speaker 1]: because it's easier to make progress on scientific research.
+[Speaker 1]: Because one of the things that the models are really good at is actually like doing science.
+[Speaker 1]: And so if you imagine like, you're trying to figure out how to grow a brain in a Petri dish, or you're like, boom, you're trying to figure out how to make a jet engine.
+[Speaker 1]: Well, there's all this like science that you have to do.
+[Speaker 1]: And like previously, all of that science had to be done by humans.
+[Speaker 1]: But now like honestly, the models can probably do a lot of the work of actually like figuring out how to make this work.
+[Speaker 1]: And so like, I think the actual scientific progress will go much faster.
+[Speaker 1]: You won't have to scour the world for the like one person who knows how to do this one thing.
+[Speaker 1]: Like the model will just like know how to do this one thing.
+[Speaker 1]: I actually think it'll just be possible to make much faster progress, much cheaper on the like core science.
+[Speaker 2]: Yeah. So are you seeing like more biotech companies? I haven't heard of that.
+[Speaker 1]: We're absolutely seeing
+[Speaker 2]: Okay.
+[Speaker 1]: More biotech companies. Yeah.
+[Speaker 2]: And so I guess there it's like, hey, like we could only theorize like so many, so many different kinds of proteins and whatever.
+[Speaker 2]: So now just like, you know, throw 10,000 agents at it.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 1]: Right. Like I actually think that this is going to work.
+[Speaker 1]: Making the models really good at science is one of the top core priorities for all the major labs.
+[Speaker 2]: Yeah, like Anthropic just opened a wet lab.
+[Speaker 1]: Wet lab, exactly. And like Sam and Dario and Tenis, they're, they're all people who like deeply care about scientific research for like intrinsic reasons.
+[Speaker 1]: And one of the reasons that they want to build AI in the first place is because they think that like
+[Speaker 1]: AI will be better at doing science than humans are and will help us make scientific advances faster.
+[Speaker 1]: And so even if it's not even necessarily the most economically valuable thing for them to be doing, which is probably to get more people like writing code.
+[Speaker 1]: They're just going to do it anyway.
+[Speaker 2]: I mean, I feel like it is a really big market, right? Like how much money goes into R and D for biotech? Like an insane amount of money, right?
+[Speaker 2]: And you can imagine like what percent of that R and D is now going to shift to LLMs.
+[Speaker 1]: Yeah. I think if they were running these companies in a purely profit-seeking way, I think it would still be more profitable to just like automate white collar work,
+[Speaker 1]: which is just like easier. And like the LLMs are really, are already good at automating all kinds of like back office, like, you know, bureaucratic work,
+[Speaker 1]: which is what like hundreds of millions of humans do every day versus like trying to make like the best biologist is like hard.
+[Speaker 1]: And like, I think the market for it is like smaller than like automating all the lawyers.
+[Speaker 1]: But it's like, it's structurally so important, right?
+[Speaker 1]: Because like, if we can solve it now, we can like cure all diseases.
+[Speaker 1]: And like, that's why Sam started OpenAI in the first place.
+[Speaker 1]: It was like, you're like, I remember back in 2015, when, when he was talking about it, like the idea that like most crystallized in his mind
+[Speaker 1]: was that this would finally solve science.
+[Speaker 1]: And like, if we can solve science, we can like bring forth this sort of sci-fi future that we've been expecting to happen since like the sixties, but hasn't materialized yet.
+[Speaker 1]: Where we all like fly around in flying cars and like live forever and have like bases on Mars and all that stuff.
+[Speaker 2]: I mean, one thing I think is really interesting is previously like you would basically just aim a ton of money at like some, some disease that a lot of people have.
+[Speaker 2]: And you wouldn't get like all these like long-tail diseases. Now just throw agents at them.
+[Speaker 1]: Throw agents at them. Yeah, totally.
+[Speaker 1]: And there's this one theory, which is like, maybe OpenAI and Anthropic will like do all of that themselves and they will cure all the diseases.
+[Speaker 1]: That might be true, but I think it's more likely that there will actually be companies in between.
+[Speaker 1]: Like it will be their models that create the possibility for us to make these breakthroughs.
+[Speaker 1]: But I actually think that like, there will still need to be companies that like point them in the right direction, decide what problems to work on,
+[Speaker 1]: raise the money to give the models, the resources to like work on it, interface with the human world, you know?
+[Speaker 1]: Convince patients to like enroll in clinical trials. Like there's all this stuff that requires like very like real world interaction.
+[Speaker 1]: And so I, I think this is going to be a huge opportunity for startups.
+[Speaker 2]: Yeah, there's going to be a ton of automation, but everyone's always like afraid, oh my God, well, what does that mean for humans?
+[Speaker 2]: So there's also that to think about, but yeah, I don't know. Like, do you have thoughts about that?
+[Speaker 2]: I guess you said it earlier. It's just like, we'll figure it out.
+[Speaker 2]: No jobs. We're optimistic.
+[Speaker 1]: Yeah.
+[Speaker 2]: Yeah.
+[Speaker 1]: Yeah.
+[Speaker 2]: Cool. All right. Well, I mean, that's pretty much all I had. We're, we're pretty much at time.
+[Speaker 2]: Is there anything that I missed that you wanted to talk about?
+[Speaker 1]: No, thank you so much for having me on the show, Basil. It was great to chat about all this.
+[Speaker 2]: Yeah. Awesome. Thank you.
