@@ -6,95 +6,342 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=ACPEpji5NV4
 speaker: AI Engineer
 tags:
+  - large-language-models
+  - recommendation-systems
   - semantic-understanding
-  - llm-supervision
-  - shared-representations
-  - content-generation
-  - memory-framework
-title: 大型语言模型驱动的市场发现：从语义理解到可重用内容生成
-summary: 文章探讨了如何利用大型语言模型（LLMs）解决市场发现中的核心瓶颈——语义理解问题。作者提出了四个关键能力（监督、目录、语义、语义个性化和可引导的内容生成），并详细描述了如何通过人工标注、微调模型以及两阶段对比方法来构建这些能力，最终实现离线生成可重用的内容，从而将LLMs的推理能力转化为可扩展的生产架构。
+  - model-distillation
+  - personalization
+title: DoorDash 将 LLM 整合进市场发现体系的四个原语
+summary: DoorDash Staff MLE Raghav 介绍将 LLM 整合进发现体系的四个原语：监督信号、商品目录语义、语义个性化和可控内容生成。通过将 LLM 推理蒸馏为标签、语义 ID 和记忆，优化召回与排序，提升语义理解能力。
 insight: ''
 draft: true
 series: ''
-category: ai-ml
+category: ai-application
 area: tech-engineering
 project: []
 people: []
-companies_orgs: []
-products_models: []
+companies_orgs:
+  - DoorDash
+products_models:
+  - GPT-4o mini
+  - Ask DoorDash
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 欢迎与核心论点：语义理解是瓶颈
+感谢大家来参加今天的演讲，也感谢 Devang 组织这次活动。我是 Raghav，是 DoorDash 的一名 Staff Machine Learning Engineer，负责搜索和个性化推荐工作。今天，我会讲一讲我们在四个具体方面如何将 LLM 整合进我们的市场发现（discovery）体系，以及这些原语如何逐步推动我们将 LLM 融入传统的推荐系统。
 
-中文翻译：谢谢大家来到这次演讲，并感谢组织这次活动。我是 Roggo，我是一名机器学习工程师，在 Sech 和个性化领域工作。今天，我将探讨我们如何整合大型语言模型（LLMs）来驱动市场发现，具体在四个方面，以及这些能力如何将 LLMs 与传统的搜索相结合。我将从一个简单的论点开始：构建有效的发现，特别是对于像 DoorDash 这样的市场来说，真正的瓶颈在于**语义理解**。这意味着了解用户在特定上下文下，对物品的真正含义，以及购物者在像 DoorDash 这样的应用上实际想做什么。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-thank you, everyone for coming to this talk and divunge for organizing. uh, i'm roggoh. i'm a stuff um machine learning engineer and dautaa shi work on sech and personalization. and uh today, i'm going to talk about uh the ways that we inteinteating place eleams for, you know, our markeplace discovery, our specifically in four pieces. and um how these permitives are kind of uh working towords our inteintegraof LL mbs into traditional uh xcess as well. so i'll start off today um with a simple claim. uh the claim is that to build effective discovery, in this case, for a marketplace like dordash, the real bottleneck is semantic understanding. so that is knowing what you know, actually what items mean uh for users given some context and what a shopper actually intends to do on, you know, an app like dordash.
+Thank you, everyone, for coming to this talk. And Devang for organizing this. I'm Ragav. I'm a staff machine learning engineer at DoorDash. I work on search and personalization. And today, I'm going to talk about the ways that we're integrating LLMs for, you know, our marketplace discovery, specifically in four pieces, and how these primitives are kind of working towards our integration of LLMs into traditional Rexes as well.
+
 </details>
 
-### 扩展购物旅程的挑战
+今天我先抛出一个简单的论断：要为像 DoorDash 这样的市场打造高效的发现体验，真正的瓶颈在于语义理解。也就是说，在给定上下文的情况下，要理解商品对用户究竟意味着什么，以及购物者在像 DoorDash 这样的应用上到底想做什么。从历史上看，我们一直把这些问题当作互动率优化问题来处理。不过，LLM 为我们提供了一个真正的新杠杆，能够拓展这一边界。所以今天的演讲就是关于让我们能够在 DoorDash 上开始用 LLM 解决这些问题的四个原语。
 
-中文翻译：从历史上看，我们将这些问题视为参与度优化问题。然而，LLMs 为我们提供了一个真正新的杠杆来扩展我们的能力。因此，本次演讲是关于四个能力，它们使我们能够开始利用 LLMs 来解决 DoorDash 上的问题。如您所知，DoorDash 现在已经远远超出了餐厅的范畴，我们现在涉及生鲜、零售、宠物、礼品等。我们的目标是捕捉每一个可购物的时刻。我们知道，在这些垂直领域，用户经常有非常广泛的购物任务。例如，消费者可能在打开应用时说：“我刚领养了一只小狗，我这周需要什么？”与搜索狗粮不同，消费者可能不会只搜索狗粮，而是这个查询可以演变成进一步的查询重构，最终落到对其他购物需求的集合上，包括配套的物品，比如训练垫，一直到结账。这可能跨越多个会话，甚至好几天。捕捉整个过程非常困难，因为它涉及多个模型。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-and historically, we have treated these um as engagement optizzproblems. ms. however, llms give us a genuinely new lever to extend us. so this talk is about the four permitives that have allowed us to start leveraging llms for problems at dorash. as you may know, dorash is now grown well beyond restaurants. so we are in grocery, retail, pets, gifting and more. and our goal is to capture every shoppkable moment ah. and we know that across these verticles, the users frequently have very broad shopping missions, right? so for example, a consumer may say, when they come to apps, you know, i just adopted a puppy. what do i need to get started this week? and this consumers may start unlike searching for puppy food because they just adopted the puppy, and that one query could unfold into further query reformulations. the land on collections for, you know, other shopping needs. complimentary items such as creates lelehes training pads all the way to check out. and this could happen over multiple session is multiple days, right? and capturing that whole arc is pretty hard because it fans multiple models.
+So I'll start off today with a simple claim. The claim is that to build effective discovery, in this case for a marketplace like DoorDash, the real bottleneck is semantic understanding. So that is knowing what, you know, actually what items mean for users given some context, and what a shopper actually intends to do on, you know, an app like DoorDash. And historically, we have treated these as engagement optimization problems. However, LLMs give us a genuinely new lever to extend this. So this talk is about, you know, the four primitives that have allowed us to start leveraging LLMs for problems at DoorDash.
+
 </details>
 
-### 四大能力：从监督到生成
+大家可能知道，DoorDash 现在的业务早已不局限于餐厅了，我们已经拓展到生鲜杂货、零售、宠物、礼品等更多领域。我们的目标是捕捉每一个可购物的时刻。我们也知道，在这些垂直品类中，用户通常有非常宽泛的购物任务。
 
-中文翻译：这就是我将要介绍的四个能力，具体包括**监督（Supervision）**、**目录（Catalogue）**、**语义（Semantics）**、**语义个性化（Semantic Personalization）**和**可引导的内容生成（Steerable Content Generation）**，正如我们之前听到的那样。这是一种共享表示的系统，帮助我们利用 LLMs 来映射客户的旅程。
+<details><summary>Original English</summary>
 
-在监督方面，我们提出的问题是：我们如何教导我们的检索和排序系统，什么是对不同任务的好。以一个简单的例子来说，一个购物者搜索“无麸质意面”。如果我们只根据参与度、流行度或热度进行排序，可能会出现一些不相关的结果。因为某些产品卖得好，它们可能会继续出现，即使是无麸质面包也可能被检索出来，因为它们在“无麸质”和“免费”上存在重叠，但这两者都不是明确的正确答案。我们真正想要的是更高的相关性。例如，“无麸质意面”应该是一个高度相关的项目，而“奇奇意面”可能是一个合理的替代品，而“常规意面”则因为受欢迎而表现良好。这不符合用户现在需要解决的问题的约束。我们显然有两个真相来源：我们可以查看人工标注，但这很昂贵、缓慢，并且因为我们的目录变化很快而很快就会过时。第二个是信号的行为。它们是丰富的，但显然，正如我所提到的，它们受到曝光、位置、价格促销以及之前的模型选择的偏见影响。因此，缺失的信号是一个**可扩展的推理信号**。这就是 LLMs 非常有用的地方，因为它们提供了一种产生这种监督的方式。
+As you may know, DoorDash is now grown well beyond restaurants. So we're in grocery, retail, pets, gifting, and more. And our goal is to capture every shoppable moment. And we know that across these verticals, the users frequently have very broad shopping missions, right?
 
-<details>
-<summary>Original English</summary>
-um and this is where the four permitives i will cover come in specifically supervision, catalogue, semantics, semantic personalization and steerable content generation as we heard previously as well. it's a system of shared representations that help us map this customers journey with the use of alums. now with supervision. the question we're asking or looking to address is how do we teach our retrieval and ranking systems, what good means for different tasks. and here's a simple example, right? a shopper searches for glue free free pasta. and if we only rank from engagement popolar lar gular spebegheties might show up. and because it sells well, you know, it may continue to show up even glue and free white bread might be retrieved. and you know, show up because it overlaps at glue and free. but neither of these are clearly the right answer. what we actually want is greater relevance. a true, you know, gluden free posta should be a high relevant item chicky posta might be a reasonable substitute and regular ars pegheti while is popular. it fails the constraint that the user has now to solve this. there are, obviously two sources of truth. we could look at human andcation. but that's expensive, slow and becomes quickly stale because our catalog changes quite rapidly. second is behavior of signals. they are abundant, but obviously, as i mention a biased by exposure physition price promotions and you know previous model choices. so the missing signal is a scalable reasoning signal. this is where llms are very useful as they offer a way to produce that supervision for such task.
 </details>
 
-### 监督流程：从人工标注到微调
+举个例子，消费者打开我们的应用时可能会想：我刚领养了一只小狗，这周入门需要买些什么？这个消费者可能会从搜索狗粮开始，因为他刚领养了小狗。这一个查询可能会衍生出进一步的查询改写。他们会浏览针对其他购物需求的商品合集，包括航空箱、牵引绳、训练尿垫等互补商品，一直到结账。这个过程可能会跨越多个会话、好几天。要捕捉这整个完整的链路非常困难，因为它横跨多个模型。
 
-中文翻译：在我们的案例中，流程始于**人工标注**。我们构建了一个高质量的示例集，包含三层、可扩展的查询-物品对。我们审计可疑案例。例如，如果人工标注说某个物品与用户无关，但该物品在“加入购物车”转化方面表现非常好，我们会将该案例发送给一个更强大的 LLM 进行重新评估，并与其它模型进行协调。例如，将查询映射到分类或类别模型。如果查询映射到一组有效的类别，并且物品属于这些有效类别，我们可能会相应地调整标签。通过这个过程，我们能够实现相当高的精度，然后我们对一个**微调模型**进行微调，比如 GPT-4o mini。这在离线操作中对我们非常有利，我们可以使用这个微调器来生成完整的查询-物品对，因为它们是检索和排序系统的共同目标。这种模式在过去几年对我们非常重要：一次昂贵的推理，然后将其提炼成可以廉价且快速服务的模型。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-so in our case, you know, the pipeline starts with human ground troops. we we build a high quality seat set of example, query itemppairs on a three three level roll in scale. and there are one two. we audit the suspicious cases. for example, if a human label says, you know that item is irrelevant, but that item performs very well on add to carter conversions. we send that case to a stronger eletilim m to reevaluate with more gradular prompts. we also reconcile with other botles les know. for example, ple are query to taxonomy or category models. and if you know, query maps to a set of valid categories and the items belong to those valid cateories, we may adjust the label accordingly. and through proprocess wewere, able to achieve a pretty high precision golden data said that we then find tune a likeway dealyym. let's save, for example of GPT for o mini on top of it. and that's when it you know really pays off. we are able to use that fine tune labeler offline across, you know, our full catalogue to generate full greater query item pairs and those labebebecause one share target for both retrieable and ranking systems. this pattern has been pretty important for us over the past a years years. you know, expensive reasing once offline, then distill it into models that can be serve cheaaply and quicicly.
+So for example, a consumer may say when they come to our app is, you know, I just adopted a puppy. What do I need to get started this week? And this consumer may start may start on like searching for puppy food because they just adopted the puppy. That one query could unfold into further query reformulations. They land on collections for, you know, other shopping needs, complementary items such as crates, leashes, training pads, all the way to checkout. And this could happen over multiple sessions, multiple days, right? And capturing that whole arc is pretty hard because it spans multiple models.
+
 </details>
 
-### 检索优化：两阶段对比方法
+这正是我将要介绍的四个原语发挥作用的地方。具体来说，它们是：监督信号、商品目录语义、语义个性化和可控内容生成，刚才的演讲中也提到了这些概念。这是一套共享表示系统，帮助我们借助 LLM 来刻画消费者的这一旅程。
 
-中文翻译：现在我们先来看**检索**。电商规模下的标准嵌入很快就会崩溃。相关性的区分是：仅仅是相关的物品，与真正匹配的物品之间的距离很近，模型可能知道两个物品是相关的，但无法区分精确匹配、替代品和互补品。因此，我们的解决方案是一种两阶段对比方法，在相同层级上进行训练。第一阶段我们称之为**挖掘（Mining）**，它进行全局的**数据塑造（Data Shaping）**。我们使用两个塔式编码器，带有多层监督式对比损失。之后，我们使用该基础模型来挖掘更难的负样本。这些是模型混淆的硬负样本，它们可能被排得太高，或者强正样本被排得太低。在第二阶段，我们通过**课程学习（Curriculum Training）**来训练模型，使用这些硬负样本，重新标注它们。之后，我们的检索层的相关性会急剧提高。在第一阶段之后，我们看到相关性和中等相关性之间存在重叠，但在第二阶段之后，存在显著差异。这一直是我们在整个检索改进方面最大的杠杆之一。我们通过将相关性DCG提高百分之二点三，这在我们的下行业务指标上也是如此，我们对排序模型也做了同样的事情，即在排序器中**蒸馏出最新的标签**。然而，将这与业务和参与度目标相结合，我们增加了一个新的塔层，即**序数相关性（Ordinal Relevance）**，它位于所有分级标签的顶部。这个预测与现有的参与度指标，如点击转化，并与它们共享相同的底层，因此选择性拟合和相关性预测在反向传播中得到了提炼。我们的模型能够预测不同层级的相关性，并通过一个价值函数在上面进行融合，从而在不同的表面之间调整参与度和相关性。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-now let's take retrieval first, the challenges standard ebeddings at e commerce scale quickly collapse. the relevance distinction items that are merely related that close to items that actually match and the model may know two items are related, but not be able to separate um exact matches substitutes compliments. so our fix is a two stage contrasted method um trained on the same gregrated levels stage one which we call mining does a global draetry shaping. we use two tower encoters uh with multi level supervise contracsive loss. um after that, we use that base model to mine harder negatives. and these are items that the model confuses hard negative that are rank too high or strong positives rank too low in the second stage after that is where we really upput the model through curricon training, use those hard negatives, relabel them. and you know, relevvance of our retrieval layer improves sharply after that. so after stage one, we see overlapse twtweeen relevant and moderately relevant. but after stage too, there is a significant difference. and this has been one of like our biggest st levers s retritrival improvement uh across the board. um you know, we've improved an DCG of relevance by two point three percent. and that's also been true with our downsam business metrics. and we did the same with uh exercise with our ranking models as well. distialing allen reasent labels in tour rankers. however, combicing this with business and engagement objectives. here we add a new tower um in this case, in ordinal relevance, totower totop of the len graded labels. and um this prediction sits right alongside existing engagement ment wers ers, click to cartoon conversion. and since they share the same bottom layers, the seletic fit and relevant ance fgets didistled led in the backward pass. and uh, our model is able to predict, you know, probably the relevance across the different levels that we are able to blend us ththrough a value function on on top of this that allows us to to ine tune between engagement and relevance for different surfaces. now these two examples are part of a larger theme of our work across similar projects where it seems right. we're not replacing the retrieval and ranking system with within alalymn, but rather distiling the reasoning and understanding into some production ranking architecture. and this allows us to kind of quickly test and also scaleably improve our models um with llims, while keeping you know the business and system objectives of these surfaces in mind.
+And this is where the four primitives I will cover come in. Specifically, supervision, catalog semantics, semantic personalization, and steerable content generation, as we heard previously as well. It's a system of shared representations that help us map this customer's journey with the use of LLMs.
+
 </details>
 
-### 目录的进化：从硬分类到语义结构
+### 监督信号：LLM 离线标注与蒸馏
 
-中文翻译：一旦我们有了监督，下一个问题是如何以每种模型都能理解的方式，以一种可以表示非常庞大且不断变化的目录来表示一个非常庞大且不断变化的目录。在 DoorDash 的规模上，你可以想象我们在商店之间展示物品，没有交互。这相当于商店级别的几十亿个物品。对于这些物品，你显然有独特的SKU想法，但它们在语义上没有任何说明。因此，我们也有一个**人工分类法（Human Category Taxonomy）**来帮助我们将这些物品分类到有意义的空间中。但通常，这太粗糙和太僵化了。例如，像热酱这样的东西可能只是“酱料”这个分类，但它并不能告诉你辣椒酱、番茄酱或芥末酱之间的关系。这就是我们采纳**语义想法**的地方。它以前就被引入了，现在它是我们许多工作的骨干，它提供了一个类似于我们分类的**简短的层级代码**，但可以控制其细粒度的性质。这种学习到的分类法的结果是，每个物品都获得了这个更高的COCO代码，前缀捕获了广泛的邻域，而更后面的标记捕获了更细微的区分。例如，在幻灯片上的地图中，你会看到热酱和数据结构从零标签中浮现出来，每个物品共享相同的第一个或第二个固定ID序列，但然后按专业领域划分。所以现在你有了墨西哥、哥伦比亚、韩国的，热酱被划分开了。这个学习到的代码的一个重要特性是，正如我所说，它可以通过前缀来解析，但也可以被我们所有的下游模型使用。
+先说监督信号，我们要解决的问题是：如何教我们的召回和排序系统理解不同任务下“好”的标准是什么？这里有一个简单的例子：购物者搜索无麸质意大利面，如果我们只按互动率排序，非常受欢迎的普通意大利面可能会排在前面。而且因为它卖得好，它可能会一直排在前面。甚至无麸质白面包也可能被召回并展示出来，因为它和“无麸质”有词面重合。但显然这两者都不是正确答案。
 
-<details>
-<summary>Original English</summary>
-so once we have supervision, the next question is how do we represent a very large and constantly changing ing catalogue uh in a way that every model viad language models, or you know traditional retrieval ranking models that they can understand. and at dtash scale, uh, you can imagine we're kind of surfacing items across stores across no interactionacactually uh now. and you know, that's easily a few billion items at the store item level. and for these items, you obviously have unique ski ideas, but it says nothing semantically. so we also have a human career attaxonomy that helps us classifying categorize these items into meaningful spaces. but often, this is too course and too rigid. so for example, something like hot sauces may just have like sauces, hot sauces and the taxonomy. but it doesn't tell you anything about the relationship between a hoyphone or frank or tabascco. so that's where we've also adopted or adopted um semantic ideas ah. it's been introduced previously already. it's a backbone for a lot of our um work now and what it does it. it gives us, you know a short hierarchical code that's analogous to our taxonomy, but the ability to control the fine grain nature of it. and the result of this learn taxonomy is that each item gets this higher coco code and the prefix captures broad neighborhoods, and you know, the later in tokens capture finer distinctions. so for example, in the map were on on the slide, you'll see hot sauces and the structure emerging from the data with zero labels, each one share the same first seconsecond fixin this uh id sequence, but then split by speciality. so now you've got mexican koreibian korean, an hot sauces um being split up. and the important property is that this code that's learned is you know, parable by as i said by prefix, but also usable by all our downstream models. and that on lots, a few things for us. so the first is cross category, comparisons or relationships. you know, chip sousa, a walkamali may live in different taxonomy branches, but a shared ommantic. i neighbororhood uh indicate that they belong together and maybe a shopping mission. second cold start problems. um often times you get new catalogue items added by stores and writ techniques like angram and biite parent coding of these tokens, very able to scalabably add these tore models as sparcidy features third tail coverage, so sparse items, and inherit a lot of signal from semantically related items. and you don't have to wait for the volume me or exposure you for to consumers for these items. and then lastly, nice to have is the fact that we can actually also do a reverse audit. so we can audit our catalogue and how well our human labels agree with the semantically learned labels. so a couple of examples of where we're using it today, just to get give some real metrics. um it has been one of our biggest improvements to our ranker. um in in this case, it's actually improved our ranker by improving MRR between four to five percent, and that's translated to pretty big conversion wins as well.
+<details><summary>Original English</summary>
+
+Now, with supervision, the question we're asking or looking to address is how do we teach our retrieval and ranking systems what good means for different tasks? And here's a simple example, right? A shopper searches for gluten-free pasta, and if we only rank from engagement, very popular regular spaghetti might show up. And because it sells well, you know, it may continue to show up. Even gluten-free white bread might be retrieved and, you know, show up because it overlaps with gluten-free. But neither of these are clearly the right answer.
+
 </details>
 
-### 消费者上下文：记忆的多元化表示
+我们真正想要的是分级相关性。真正的无麸质意大利面应该是高相关性商品。鹰嘴豆意大利面可能是一个合理的替代品。而普通意大利面虽然受欢迎，但它违背了用户的约束条件。
 
-中文翻译：接下来是**消费者上下文**：系统对购物者了解什么？这种知识是否可以跨模型复用？这就是我们的第三种能力——**记忆（Memory）**。在智能体（Agent）的上下文中，记忆是相当成熟的。现在，我们将相同的概念应用于我们的推荐系统。用户嵌入显然非常有用。我们有许多关于消费者的表示，但它们并不一定能告诉我们为什么消费者会有某些特定的偏好，以及为什么他们会有某些偏好。此外，我们不能轻易地读取这些嵌入，你可以对它们进行分词并训练模型来学习它们，但通常拥有一些明确的**原生对应物**非常有用。因此，记忆的想法是以多种形式表示消费者，即可检查和可重用的。我们思考记忆的方式是**三种时间尺度**：长期记忆捕获来自订单、搜索、浏览和支持交互的持久偏好；实时上下文捕获智能体交互，即我们的会话交互；还有状态偏好，这来自于智能体交互，例如“询问 DoorDash”，消费者可以明确说明他们的约束和偏好。我们以**记忆块**来表示长期记忆，这些块以一种允许我们从数据偏好到饮食偏好再到替代偏好的新维度来添加用户信息的方式进行结构化，随着我们对消费者的了解增加。每个消费者的记忆以多种形式具体化：首先是**文本**，它是可人工读取的，以紧凑的方式捕获消费者。其次是那些可以输入到检索和排序系统中的**记忆块的向量嵌入**；第三是**图和树或分层方法**。你可以在消费者与品牌分类和记忆揭示的偏好之间建立关系，并将这些组合成在 ML 模型和 LMS 中的**复合记忆对象**。例如，这个上下文图将消费者与提取的记忆概念连接起来，因为在很多情况下，消费者物品的交互是稀疏且多热的。在这种情况下，这些上下文图能够跨记忆步骤链接消费者，这是我们以前没有的关联，并且在细粒度的分类级别特别有用。在我们的案例中，我们看到对于检索，使用基于图的嵌入的表现优于现有的基于分类的嵌入。今天，这个记忆框架体现在三个地方：第一个是**个性化集合**；第二个是**精细化个性化**，例如 DoorDash 使用它来个性化其会话；第三是**检索和排序模型**，正如我所说，我们对这些记忆块进行编码并将其作为特征输入给模型。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-so memory in the agenta context is pretty well understood. now um we apply the same concepts to uh our recommendation systems. so user ebeddings are clearly very useful. we have many representations of our consumers, but they don't necessarily get to why a consumer may have certain intense um and why they might have certain preferences. additionally, alliycan cannot ureadily these embeddings, you could tocoanize and like train these models to learn it, but often times having some explicit eleven native counterpart is very useful, and that's what we found. so the idea of memory is to represent the consumer in multiple forms symanmatic ah you know, inspectable and reusable. and um the way we think about memory is um in three time skills. so long term memory captures durable preferences from orders, searches, browsing support interactions, real time context captures agentic interactions um else our insession interactions. so art state active searches, and then we have status preferences, which come from aggentic at interaction. so something like asked doordash, for example, where consumers are able to explicitly state their constraints and preferences as well. and the way we represent consumers in um in um this long term, memory is through memory blocks, and these are structured in a way that allows us to add new dimensions of the user from datrary preferences to dining preferences to substitute preferences um as we learn more about the consumer. and that is um d couple from like the downstream system that um that doesn't need to room interpret this for their own use cases. so each consumers memory is materialized in multiple forms. so first is text. it's human reatable. it's captures the consumer in a compact way. second is our late vectors ebeddings of those memory blocks that can be fed into retrievone ranking systems and third are graph and tree or hiarchical approaches. so you type pe tionshiships between sumers and brands texonomies and memory revealed preferences, and these are assembled into compoposite memory objects at both ML models and LMS these downstream. so an example is, you know, this context graph um where we connect consumers with extracted memory concepts and a graph needs fits neatly into shopping journeys because, you know, often times consumer item m interactions are sparse and multi hot. and in this case, these context graphs are able to link consumers across memory steps that we previously did not have um relarelaships ps and it's particularlarhelpful um at fine grain taxonomy levels. in our case, we're seeing for retrieval uum exusing graph based in bedtings out performing or um exsting sting taxonomy based ebedtings. and today, this memory framework shows up in three places. the first is personzed collections. i'll talk about that a bit later. uh second is a gently personalization. so asked ordash, for example, uses this to personalize its sessions. uh for third thiruin retrieval ranking models. as i said that we encode these memory blots and feed them as features and dostry models as well. so the fourth permittive is steerable content generation. we heard quite a bit about it. and the previous talk and it this light is my take on how we're pieing all these um permitives together. so all these inputs, semantic ideas, memory blocks um and graded relevance or um LLM supervision feed into multiple models, you know, beat l lands or small language models, or you know, traditional models. and from these inputs, we can generate different output shapes, ranked semantic tic idealilist, charcil titles sub copies. and these show up across different surfaces today on bordash. and a direct example of this is our um personzed collections on store pages. so historically collection tions store pages, uh on door dash have been a fixed library or attribute based um and we've been able to kind of expand that through um consumer level collection generation. and today, this is an offline l ymn process where we take in consumer memory, semantic ideas and synthesizze collections all the way from titles subtitle to the actual items. and the important part is that control insteirability. we're able to react to occasions and moments and build those collections as needed uh, four different consumers at serving time. um because this is all batch and generated or line through through olymps, we are able to still use our existing retriual and ranking stack for item hydation and collection ranking its udum. and you know, this is, for example, what a shopper actually sees right for shopper with plant based affinity. the system can generate plant based panterary rose for catat only households that can generate cat drive food rose. and if a session indicates that, you know, person is going through pantry restocking, it can buy us towards panterary saabes. and our early tests show that you know, susuers are feeling the benefits of these tailored experiences. an example is within our pets vertical. we've been able to drive close to one percent, water rate increases and point point six percent and active users. so to conclude, there are three takeways. i would love for you to take away from this talk and how elums fit into search and recommendations. first, discovery is a semantic understanding problem. it's not only about engagement ellims give us a way to reason about item, meaning and shopper intent in the in dodashes case, for example, second, the still allen raising into permittives capture, raising offline as labels, semantic ideas, memory, and then let smaller and faster models serve it. the online l lm call is often not the product architecture. you need third shared representations, create many use cases. um once you have these primitives, they can power a rereeeable ranking content generation at set dso. so with not leleast, thank and thank you to all the collaborators that dora issue have helped ship a lot of these things as well.
+What we actually want is graded relevance. A true, you know, gluten-free pasta should be a high-relevance item. Chickpea pasta might be a reasonable substitute. And regular spaghetti, while it's popular, it fails the constraint that the user has.
+
 </details>
 
-### 总结与未来展望
+要解决这个问题，显然有两种真值来源。一种是人工标注，但这既昂贵又缓慢，而且很快就会过时，因为我们的商品目录变化非常快。第二种是行为信号。它们很丰富，但正如我刚才提到的，显然会受到曝光、位置、价格、促销以及之前模型选择带来的偏差影响。所以缺失的是一种可扩展的推理信号。这正是 LLM 非常有用之处，因为它们提供了一种为这类任务生成监督信号的方法。
 
-中文翻译：总而言之，有三个要点。我希望大家从这次演讲中带走的内容，以及 LLMs 如何融入搜索和推荐。第一，**发现是一个语义理解问题**。它不仅仅是参与度问题，LLMs 为我们提供了一种推理物品含义和购物者意图的方式。第二，**LLMs 正在捕获能力**，它们可以离线作为标签、语义想法和记忆，然后让更小、更快的模型来服务它们。在线 LLM 本身往往不是产品架构，你需要**共享表示**，创建许多用例。一旦你有了这些基本组件，它们就可以在设置中驱动可重用的内容生成。最后，感谢所有 DoorDash 合作者帮助我们交付了许多这些东西。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English</summary>
-so to conclude, there are three takeways. i would love for you to take away from this talk and how elums fit into search and recommendations. first, discovery is a semantic understanding problem. it's not only about engagement ellims give us a way to reason about item, meaning and shopper intent in the in dodashes case, for example, second, the still allen raising into permittives capture, raising offline as labels, semantic ideas, memory, and then let smaller and faster models serve it. the online l lm call is often not the product architecture. you need third shared representations, create many use cases. um once you have these primitives, they can power a rereeeable ranking content generation at set dso. so with not leleast, thank and thank you to all the collaborators that dora issue have helped ship a lot of these things as well.
+Now, to solve this, there are obviously two sources of truth. We could look at human annotation. But that's expensive, slow, and becomes quickly stale because our catalog changes quite rapidly. Second is behavioral signals. They're abundant, but obviously, as I mentioned, biased by exposure, position, price, promotions, and, you know, previous model choices. So the missing signal is a scalable reasoning signal. This is where LLMs are very useful, as they offer a way to produce that supervision for such tasks.
+
+</details>
+
+在我们的实践中，这条流程从人工真值开始。我们构建了一个高质量的种子数据集，包含按零、一、二三个相关性等级标注的查询-商品对示例。我们会审查其中的可疑案例。例如，如果人工标签说某个商品不相关，但该商品在加购或转化上表现非常好，我们就会把这个案例发给更强的 LLM，用更细粒度的提示词重新评估。我们还会与其他模型进行对齐核对，比如我们的查询到分类体系或类目模型。如果一个查询映射到一组有效类目，而这些商品恰好属于这些有效类目，我们可能会相应地调整标签。
+
+<details><summary>Original English</summary>
+
+So in our case, you know, the pipeline starts with human ground truths. We build a high-quality seed set of example query-item pairs on a three-three level relevant scale, zero, one, two. We audit the suspicious cases. For example, if a human label says, you know, an item is irrelevant, but that item performs very well on add to cart or conversions, we send that case to a stronger LLM to reevaluate with more granular prompts. We also reconcile with other models. You know, for example, our query to taxonomy or category models. And if a query you know query maps to a set of valid categories and the items belong to those valid categories, we may adjust the label accordingly.
+
+</details>
+
+通过这个流程，我们能够得到一个精度非常高的黄金数据集，然后基于它微调一个轻量级 LLM，比如 GPT-4o mini。真正产生回报的就是这一步。我们可以在离线状态下用这个微调后的标注器遍历整个商品目录，生成完整的分级查询-商品对，这些标签就成为召回和排序系统共同的单一目标。这个模式在过去几年对我们非常重要：在离线阶段只运行一次昂贵的推理，然后将其蒸馏到能够以低成本、高速度提供服务的模型中。
+
+<details><summary>Original English</summary>
+
+And through this process, we're able to achieve a pretty high precision golden data set that we then fine-tune a lightweight LLM, let's say, for example, a GPT-4o mini. On top of it, and that's when it, you know, really pays off. We are able to use that fine-tuned labeler offline across, you know, our full catalog to generate full graded query-item pairs, and those labels become one shared target for both retrieval and ranking systems. This pattern has been pretty important for us over the past few years. Use, you know, expensive reasoning once offline, then distill it into models that can, you know, be served cheaply and quickly.
+
+</details>
+
+先看召回。这里的挑战在于，在电商规模下，标准的向量嵌入很快就会丢失相关性区分度。仅仅是相关的商品会和真正匹配的商品挨得很近，模型可能知道两个商品有关联，但无法区分精确匹配、替代品和互补品。所以我们的解决办法是基于同一套分级标签训练的两阶段对比学习方法。
+
+<details><summary>Original English</summary>
+
+Now, let's take retrieval first. The challenges, you know, standard embeddings at e-commerce scale quickly collapse the relevance distinction. Items that are merely related sit close to items that actually match, and the model may know two items are related, but not be able to separate exact matches, substitutes, complements. So our fix is a two-stage contrastive method trained on the same graded labels.
+
+</details>
+
+第一阶段我们称为挖掘，它负责塑形全局几何空间。我们使用双塔编码器配合多级监督对比损失。之后，我们用这个基础模型去挖掘更难的负样本。这些是模型容易混淆的商品：排得太高的难负样本，或者排得太低的强正样本。
+
+<details><summary>Original English</summary>
+
+Stage one, which we call mining, does a global geometry shaping. We use two tower encoders with multi-level supervised contrastive loss. After that, we use that base model to mine harder negatives. And these are items that the model confuses, hard negatives that are ranked too high, or strong positives ranked too low.
+
+</details>
+
+随后的第二阶段才是真正对模型进行课程训练的地方，我们使用这些难负样本并重新标注，之后召回层的相关性得到了急剧提升。在第一阶段之后，我们还能看到相关和中等相关之间存在重叠，但在第二阶段之后，两者之间出现了显著差异。这一直是我们在召回领域全面提升的最大杠杆之一。我们将相关性 NDCG 提升了 2.3%，下游业务指标也同步取得了提升。
+
+<details><summary>Original English</summary>
+
+And the second stage after that is where we really put the model through curriculum training, use those hard negatives, relabel them, and our, you know, relevance of the retrieval layer improves sharply after that. So after stage one, we see overlaps between, you know, relevant and moderately relevant, but after stage two, there is a significant difference. And this has been one of like our biggest levers in retrieval improvement across the board. You know, we've improved NDCG of relevance by two point three percent, and that's also been true with our downstream business metrics.
+
+</details>
+
+我们在排序模型上也做了同样的工作，将 LLM 推理得到的标签蒸馏到排序器中，不过同时结合了业务和互动率目标。在这里我们新增了一个塔：基于 LLM 分级标签的序数相关性塔。这个预测结果与现有的互动率塔——点击、加购和转化——并排放在一起。
+
+<details><summary>Original English</summary>
+
+And we did the same with exercise with our ranking models as well, distilling LLM reasoned labels into our rankers. However, combining this with business and engagement objectives. Here we add a new tower. In this case, an ordinal relevance tower on top of the LLM graded labels. And this prediction sits right alongside existing engagement towers, click, add to cart, and conversion.
+
+</details>
+
+由于它们共享相同的底层，语义匹配度和相关性匹配度会在同一次反向传播中被蒸馏进去，我们的模型就能够预测不同等级的概率化相关性。我们还可以在其上通过一个价值函数进行融合，从而针对不同场景在互动率和相关性之间进行微调。这两个例子其实是我们同类项目中一个更大主题的缩影：我们并不是用 LLM 去替代召回和排序系统，而是将它的推理和理解能力蒸馏到生产环境的排序架构中。这让我们能够用 LLM 快速测试并规模化地改进模型，同时兼顾这些场景的业务和系统目标。
+
+<details><summary>Original English</summary>
+
+And since they share the same bottom layers, the semantic fit and relevance fit gets distilled in the same backward pass, and our model is able to predict, you know, probabilistic relevance across the different levels. And we are able to blend through a value function on top of this that allows us to fine-tune between engagement and relevance for different surfaces. Now, these two examples are part of a larger theme of our work across similar projects, where it seems right we're not replacing the retrieval and ranking system with an LLM, but rather distilling the reasoning and understanding into some production ranking architecture. And this allows us to kind of quickly test and also scalably improve our models with LLMs while keeping, you know, the business and system objectives of these surfaces in mind.
+
+</details>
+
+### 商品目录语义：语义 ID 的应用
+
+有了监督信号之后，下一个问题是：如何以一种让所有模型——无论是语言模型还是传统的召回和排序模型——都能理解的方式，来表示一个极其庞大且不断变化的商品目录？在 DoorDash 的规模下，大家可以想象，我们现在实际上是在全球范围内的门店中展示商品，门店商品级别的 SKU 数量轻轻松松就有几十亿。对于这些商品，你显然有唯一的 SKU ID，但它在语义上没有任何含义。
+
+<details><summary>Original English</summary>
+
+So once we have supervision, the next question is how do we represent a very large and constantly changing catalog in a way that every model, be it language models or, you know, traditional retrieval and ranking models, that they can understand. And at, you know, DoorDash's scale, you can imagine we're kind of surfacing items across stores across internationally, actually. Now, and you know, that's easily a few billion items at the store item level. And for these items, you obviously have unique SKU IDs, but it says nothing semantically.
+
+</details>
+
+所以我们也有一套人工维护的分类体系，帮助我们将这些商品归类和划分到有意义的空间中。但这通常过于粗糙和僵化。比如辣酱这种东西，在分类体系里可能只有“酱料—辣酱”，但它不会告诉你汇丰（Huy Fong）、Frank's 或 Tabasco 之间有什么关系。
+
+<details><summary>Original English</summary>
+
+So we also have a human curated taxonomy that helps us classify and categorize these items into meaningful spaces. But often this is too coarse and too rigid. So for example, something like hot sauces may just have like sauces, hot sauces in the taxonomy, but it doesn't tell you anything about the relationship between Hoifung or Frank's or Tabasco.
+
+</details>
+
+这就是我们采纳语义 ID 的原因。前面的演讲已经介绍过它了，现在它是我们很多工作的支柱。它的作用是给我们一个简短的层级编码，类似于分类体系，但能够控制其细粒度特性。这个学到的分类体系带来的结果是，每个商品都会获得这样一个层级编码：前缀捕捉宽泛的邻域，后面的 token 则捕捉更细微的区分。
+
+<details><summary>Original English</summary>
+
+So that's where we've also adapted or adopted semantic IDs. It's being introduced previously already. It's a backbone for a lot of our work now. And what it does is it gives us, you know, a short hierarchical code that's analogous to our taxonomy, but the ability to control the fine-grain nature of it. And the result of this learned taxonomy is that each item gets this hierarchical code, and the prefix captures broad neighborhoods, and you know the later tokens capture finer distinctions.
+
+</details>
+
+比如幻灯片上的这张图里，你会看到辣酱及其在零标签情况下从数据中涌现出来的结构。每款辣酱在这个 ID 序列中都共享相同的前两个前缀，但随后按特色分开。于是你就看到了墨西哥辣酱、加勒比辣酱、韩式辣酱被区分开来。一个很重要的特性是，这个学到的编码正如我刚才所说，既可以通过前缀进行比较，也可以被我们所有的下游模型使用。
+
+<details><summary>Original English</summary>
+
+So for example, in the map over on on the slide, you'll see hot sauces and the structure emerging from the data with zero labels. Each one share the same first and second prefix and this ID sequence, but then split by specialities. So now you've got Mexican Caribbean, Korean hot sauces being split up. And the important property is that this code that's learned is, you know, comparable by, as I said, by prefix, but also usable by all of our downstream models.
+
+</details>
+
+这为我们解锁了几件事情。第一是跨类目比较或关联。比如玉米片、莎莎酱和牛油果酱可能位于不同的分类分支中，但共享的语义 ID 邻域可以表明它们属于一起，可能构成同一个购物任务。
+
+<details><summary>Original English</summary>
+
+And that unlocks a few things for us. So the first is cross-category comparisons or relationships. You know, chips, salsa, guacamole may live in different taxonomy branches, but a shared semantic ID neighborhood can indicate that they belong together and maybe a shopping mission.
+
+</details>
+
+第二是冷启动问题。门店经常会新增目录商品，借助这些 token 的 n-gram 和字节对编码（BPE）等技术，我们能够将它们作为稀疏 ID 特征规模化地添加到模型中。
+
+<details><summary>Original English</summary>
+
+Second, cold start problems. Oftentimes, we get new catalog items added by stores, and with techniques like ngram and byte pair encoding of these tokens, we're able to scalably add these to our models as sparse ID features.
+
+</details>
+
+第三是长尾覆盖。稀疏商品可以从语义相关的商品中继承大量信号，我们不必等待这些商品积累足够的消费者访问量或曝光量。最后，还有一个锦上添花的点是，我们实际上还可以做反向审计，检查我们的商品目录，看看人工标签与语义学到的标签之间的一致性有多高。
+
+<details><summary>Original English</summary>
+
+Third, tail coverage. So sparse items and inherit a lot of signal from semantically related items. And you know, we don't have to wait for the volume or exposure to, you know, for to consumers for these items. And then, lastly, nice to have is the fact that we can actually also do a reverse audit, so we can audit our catalog and how well our human labels agree with the semantically learned labels.
+
+</details>
+
+举几个我们目前正在使用它的例子，并给出一些真实指标。这是我们在排序器上取得的最大改进之一：它使我们的排序器 MRR 提升了 4% 到 5%，这也转化为了相当可观的转化率提升。
+
+<details><summary>Original English</summary>
+
+So a couple of examples of where we're using it today, just to get give some real metrics. It has been one of our biggest improvements to our ranker. In in this case, it's actually improved our ranker by improving MRR between four to five percent, and that's translated to pretty big conversion wins as well.
+
+</details>
+
+第二个我个人特别喜欢的例子是查询改写。还是回到辣酱的例子，搜索 Sriracha 可以引导到蒜蓉辣酱或参巴辣酱（sambal oelek），因为这些查询映射到基于我们商品目录的语义邻域上，从而能向用户推荐相关性高得多的查询。归根结底，如果推荐的查询在 DoorDash 上根本没有库存，那就是毫无意义的。在查询图中加入语义 ID 后，我们在这项工作上也看到了非常显著的 MRR 提升。
+
+<details><summary>Original English</summary>
+
+The second one that I'm particularly fond of is query reformulation. So again, going back to the hot sauce examples, Sriracha can lead to garlic, chili, garlic sauce or sambal oelek, and because these queries map onto like our catalog grounded semantic neighborhood, that results in much more relevant queries that we're suggesting to users. Ultimately, if these are queries that we don't have inventory for on DoorDash, they're meaningless. And with the addition of semantic IDs in this query graph, we were actually able to see pretty massive MRR gains as well for for this piece of work.
+
+</details>
+
+### 语义个性化：三层记忆框架
+
+到目前为止，我们已经讲了商品映射和相关性，下一个问题是消费者上下文：系统对购物者了解多少？这些知识能否再次跨模型复用？这就是我们的第三个原语——记忆（memory）——发挥作用的地方。现在大家对 agentic 语境下的记忆已经非常熟悉了，我们把同样的概念应用到了推荐系统中。
+
+<details><summary>Original English</summary>
+
+So for now, we've talked about you know item mapping and relevance, and the next question is consumer context. What does the system know about the shopper, and can that knowledge be reused across models again? And this is where our third primitive comes in memory. So memory in the agentic context is pretty well understood now. We apply the same concepts to our recommendation systems.
+
+</details>
+
+用户嵌入显然非常有用，我们对消费者有很多种表示方法，但它们不一定能触及消费者为什么会有某些意图、为什么会有某些偏好。此外，LLM 无法直接使用这些嵌入。你可以把它们 tokenize 并训练模型去学习，但通常拥有某种显式的、LLM 原生的对应形式会非常有用，这正是我们的发现。所以记忆的核心理念，是以多种形式来表示消费者：语义化的、可检查的且可复用的。
+
+<details><summary>Original English</summary>
+
+So user embeddings are clearly very useful. We have many representations of our consumers, but they don't necessarily get to why a consumer may have certain intents and why they might have certain preferences. Additionally, LLMs cannot readily use these embeddings. You could tokenize and like train these models to learn it, but oftentimes having some explicit LLM-native counterpart is very useful, and that's what we found. So the idea of memory is to represent the consumer in multiple forms, semantic, you know, inspectable and reusable.
+
+</details>
+
+我们从三个时间尺度来看待记忆。长期记忆从订单、搜索、浏览和客服互动中捕捉持久的偏好。实时上下文捕捉会话内的互动，比如购物车状态、当前搜索。然后我们还有显式表达的偏好，它们来自 agentic 互动，比如像 Ask DoorDash 这样的功能，消费者可以在其中明确说出自己的约束条件和偏好。
+
+<details><summary>Original English</summary>
+
+And the way we think about memory is in three timescales. So long-term memory captures durable preferences from orders, searches, browsing, support interactions. Real-time context captures agentic interactions, oh, sorry, in-session interactions. So cart state, active searches, and then we have stated preferences, which come from agentic interactions. So something like ask DoorDash, for example, where consumers are able to explicitly state their constraints and preferences as well.
+
+</details>
+
+我们在长期记忆中表示消费者的方式是通过记忆块（memory blocks），它们以结构化的方式组织，随着我们对消费者了解的加深，可以不断添加新的用户维度，从饮食偏好、用餐偏好到替代品偏好。而且这与下游系统是解耦的，下游系统不需要为了自己的用例去重新解释这些信息。
+
+<details><summary>Original English</summary>
+
+And the way we represent consumers in in this long-term memory is through memory blocks, and these are structured in a way that allows us to add new dimensions of the user, you know, from dietary preferences to dining preferences to substitute preferences as we learn more about the consumer. And that is decoupled from like the downstream system that that doesn't need to reinterpret this for their own use cases.
+
+</details>
+
+每个消费者的记忆都会以多种形式具象化。第一种是文本：人类可读，以紧凑的方式刻画消费者。第二种是潜向量：这些记忆块的嵌入表示，可以直接输入召回和排序系统。第三种是图、树或层级方法：比如消费者与品牌、分类体系以及记忆所揭示的偏好之间的类型化关系。这些形式会被组装成复合记忆对象，供下游的 ML 模型和 LLM 共同使用。
+
+<details><summary>Original English</summary>
+
+So each consumer's memory is materialized in multiple forms. So first is text; it's human readable; it's captures the consumer in a compact way. Second are latent vectors, embeddings of those memory blocks that can be fed into retrieval and ranking systems. And third are graph and tree or hierarchical approaches. So you know, type relationships between consumers and brands, taxonomies, and memory revealed preferences. And these are assembled into you know composite memory objects that both ML models and LLMs use downstream.
+
+</details>
+
+一个例子就是这张上下文图，我们将消费者与提取出的记忆概念连接起来。图结构非常契合购物旅程，因为消费者与商品的互动通常是稀疏且多跳的。在这种情况下，这些上下文图能够通过我们以前没有建立关系的记忆概念将消费者连接起来，这在细粒度分类层级上尤其有帮助。在我们的实践中，我们看到在召回中使用基于图的嵌入优于现有的基于分类体系的嵌入。
+
+<details><summary>Original English</summary>
+
+So an example is you know this context graph where we connect consumers with extracted memory concepts. And a graph needs fits neatly into shopping journeys because you know oftentimes consumer-item interactions are sparse and multi-hop. And in this case, these context graphs are able to link consumers across memory concepts that we previously did not have relationships for. And it's particularly helpful at fine-grain taxonomy levels. In our case, we're seeing for retrieval using graph-based embeddings outperforming our existing taxonomy-based embeddings.
+
+</details>
+
+如今，这套记忆框架出现在三个地方。第一是个性化商品合集，我稍后会再详细讲。第二是 agentic 个性化，比如 Ask DoorDash 就用它来为你个性化定制会话体验。第三是在召回和排序模型中，正如我提到的，我们对这些记忆块进行编码，并将它们作为特征输入下游模型。
+
+<details><summary>Original English</summary>
+
+And today, this memory framework shows up in three places. The first is personalized collections. I'll talk about that a bit later. Second is agentic personalization. So ask DoorDash, for example, uses this to personalize its sessions for you. And third, in retrieval and ranking models, as I said, we encode these memory blocks and feed them as features in downstream models as well.
+
+</details>
+
+### 可控内容生成与个性化合集
+
+第四个原语是可控内容生成，上一场演讲中也听到了很多相关内容。这张幻灯片展示了我对如何把所有这些原语拼装在一起的理解。所有这些输入——语义 ID、记忆块以及分级相关性或 LLM 监督信号——都会输入到多个模型中，无论是 LLM、小语言模型还是传统模型。基于这些输入，我们可以生成不同形态的输出，比如排序后的语义 ID 列表、轮播图标题、副标题文案，这些如今都出现在 DoorDash 的不同场景中。
+
+<details><summary>Original English</summary>
+
+So the fourth primitive is steerable content generation. We heard quite a bit about it and the previous talk. And this slide is my take on how we're piecing all of these primitives together. So all of these inputs, semantic IDs, memory blocks, and graded relevance or LLM supervision feed into multiple models, you know, be it LLMs or small language models or, you know, traditional models. And from these inputs, we can generate different output shapes, you know, ranked semantic ID lists, carousel titles, sub copies, and these show up across different surfaces today on DoorDash.
+
+</details>
+
+一个直接的例子是我们在门店页面上的个性化商品合集。从历史上看，DoorDash 门店页面上的商品合集一直基于固定合集库或属性规则，而我们通过消费者级别的合集生成对此进行了拓展。如今这是一个离线 LLM 流程，我们输入消费者记忆和语义 ID，合成从标题、副标题一直到具体商品的完整合集。关键在于控制力和可控性：我们能够针对不同场合和时刻做出响应，按需为不同消费者构建这些合集。在在线服务阶段，因为这一切都是通过 LLM 离线批量生成的，我们仍然可以使用现有的召回和排序技术栈来完成商品填充和合集排序等工作。
+
+<details><summary>Original English</summary>
+
+And a direct example of this is our personalized collections on store pages. So historically, collections on store pages on DoorDash have been a fixed library or attribute-based, and we've been able to kind of expand that through consumer-level collection generation. And today, this is an offline LLM process where we take in consumer memory, semantic IDs, and synthesize collections all the way from title subtitle to the actual items. And the important part is that control and steerability. We're able to react to occasions and moments and build those collections as needed for different consumers. At serving time, because this is all batch and generated offline through LLMs, we are able to still use our existing retrieval and ranking stack for item hydration, collection ranking, etc.
+
+</details>
+
+这就是购物者实际看到的效果举例。对于有植物基偏好的购物者，系统可以生成植物基食品储藏行。对于只养猫的家庭，它可以生成猫干粮行。如果某次会话表明用户正在进行日用品囤货，系统就可以偏向展示家庭常备基础品。
+
+<details><summary>Original English</summary>
+
+And you know, this is, for example, what a shopper actually sees. Right? For a shopper with plant-based affinity, the system can generate plant-based pantry rows. For cat-only households, it can generate cat dry food rows. And if a session indicates that you know a person is going through pantry restocking, it can bias towards pantry staples.
+
+</details>
+
+我们的早期测试表明，消费者确实感受到了这些定制体验带来的好处。以宠物垂直品类为例，我们成功推动了接近 1% 的下单率增长和 0.6% 的活跃用户增长。
+
+<details><summary>Original English</summary>
+
+And our early tests show that you know consumers are feeling the benefits of these tailored experiences. An example is within our pets vertical, we've been able to drive close to one percent order rate increases and zero point six percent in active users.
+
+</details>
+
+### 总结与核心要点
+
+最后总结一下，关于 LLM 如何融入搜索和推荐，我希望这次演讲能给大家带来三个收获。第一，发现是一个语义理解问题，而不仅仅是互动率问题。LLM 为我们提供了一种推理商品含义和购物者意图的方式，正如 DoorDash 的案例所示。
+
+<details><summary>Original English</summary>
+
+So to conclude, there are three takeaways I would love for you to take away from this talk and how LLMs fit into search and recommendations. First, discovery is a semantic understanding problem. It's not only about engagement. LLMs give us a way to reason about item meaning and shopper intent. In DoorDash's case, for example.
+
+</details>
+
+第二，将 LLM 的推理能力蒸馏成原语：在离线阶段将推理结果固化为标签、语义 ID 和记忆，然后让更小、更快的模型来提供在线服务。在线调用 LLM 往往并不是你真正需要的产品架构。
+
+<details><summary>Original English</summary>
+
+Second, distill LLM reasoning into primitives, capture you know reasoning offline as labels, semantic IDs, memory, and then let smaller and faster models serve it. The online LLM call is often not the product architecture you need.
+
+</details>
+
+第三，共享表示能够创造众多用例。一旦你拥有了这些原语，它们就可以同时赋能召回、排序、内容生成等环节。最后，再次感谢大家，也感谢 DoorDash 所有帮助推动这些工作上线的同事们。
+
+<details><summary>Original English</summary>
+
+Third, shared representations create many use cases. Once you have these primitives, they can power you know retrieval, ranking, content generation, etc. So, last but not least, thank you and thank you to all the collaborators at DoorDash who have helped ship a lot of these things as well.
+
 </details>
