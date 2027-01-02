@@ -8,117 +8,379 @@ speaker: AI Engineer
 tags:
   - ai-gateway
   - vendor-lock-in
-  - roi-maximization
-  - identity-based-security
-title: 告别厂商绑定：Tailscale 如何通过 AI 网关实现架构解耦与 ROI 最大化
-summary: Tailscale 战略项目团队的 Remy 剖析了从“Token 极大主义”向“ROI 极大主义”转变的行业趋势。他将企业内部 AI 部署解构为 LLM、数据连接、交互界面与沙箱环境四大核心组件，并详解了基于 Tailscale 身份网络构建的开源网关 Aperture 如何实现无缝鉴权、细粒度管控与自由选型，彻底摆脱单一供应商绑定。
+  - cost-optimization
+  - ai-infrastructure
+  - agent-architecture
+title: Remy 在 AI Engineer World's Fair 演讲：从 Token Maxing 转向 ROI Maxing 以打破 AI 锁定
+summary: Tailscale 的 Remy 指出，过去一年的“Token Maxing”导致成本高企与供应商锁定。他提出“ROI Maxing”策略，主张通过解耦 LLM、数据、界面和沙箱层，利用 AI Gateway（如 Aperture）实现灵活选择与成本控制，防止被单一供应商锁定。
 insight: ''
 draft: true
 series: ''
 category: ai-application
 area: tech-engineering
 project: []
-people: []
+people:
+  - Remy
 companies_orgs:
   - Tailscale
 products_models:
   - Aperture
+  - Claude Code
+  - Codex
+  - Anthropic
+  - OpenAI
+  - Bedrock
+  - Cursor
+  - Open Web UI
+  - Liber
+  - GLM 5.2
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 从“Token 极大主义”转向“ROI 极大主义”的现实困境
+大家好。感谢大家来参加今年 AI Engineer World's Fair 这个舞台的最后一场演讲。谢谢大家的到来。
 
-在过去的一年里，整个 AI 领域被**“Token 极大主义”**（Token Maximism: 盲目追求并挥霍百万级别上下文窗口及海量 Token 吞吐的开发模式）主导。借助百万级上下文窗口（Million-token context window）、MCP（Model Context Protocol）以及各种强大的 CLI 编程工具，开发者能够轻松将全量上下文喂给大语言模型，从而推动了真正意义上的**智能体编程**（Agentic Coding）及各类 Agent 场景落地。然而，这种繁荣背后伴随着极高的财务成本和严重的资源浪费。在实际的网关监控中，经常能看到长达数百甚至数千条对话的长会话，用户从不清空上下文，导致单会话消耗数千万 Token，进而引发企业内部对 AI 预算失控的恐慌。
+<details><summary>Original English</summary>
 
-面对飙升的成本与财务、IT 部门的施压，许多企业的直觉反应是“合并供应商”——强制全员统一绑定至单个或两个顶尖闭源模型厂商的全家桶生态。但这种慌乱中的垂直整合往往适得其反，不仅加剧了**供应商锁定**（Vendor Lock-in: 用户高度依赖特定厂商导致切换成本极高的状态），更限制了技术创新的灵活性。因此，未来十二个月的核心任务必然是从单纯追求用量的 Token 极大主义转向**“ROI 极大主义”**（ROI Maximism: 通过提升实际业务产出价值、降低单位成本来最大化投资回报率）。ROI 极大化绝非简单的盲目砍预算，而是通过解耦核心架构，让企业能够根据任务需求自由选择最优成本的模型与工具组合。
+Well, hi, folks. Thanks for joining me here for the last talk on this stage of the AI Engineer World's Fair this year. So, yeah, thank you for joining me.
 
-<details>
-<summary>Original English Source</summary>
-
-[Speaker 1]: well, hi folks, um thanks for joining me here for the last talk on this stage of of the AI engineer world fair this year. um yeah, thank you for joining me. My name is Remy. I'm on the strategic projects team at Tailscale. And more specifically, I actually work on our AI gateway Aperture. And today, I want to talk a little bit about, you know what it means, you know what it's going to take to have an AI future without the lock-in, a lot of what we've seen over the last twelve months.
-
-And yeah, so if we take a look real quick, you know, the last twelve months, you know, I think can really be described quite a bit by the phrase token maximism. And I don't mean that in the kind of negative sense that you might kind of hear outside of the AI enthusiast circles. I mean, that in the sort of it's been a year of trying to figure out you know what we can do with million token context windows um with the ability to get context from anywhere, right? Not just, you know, MCP being everywhere, but you know also having coding tools that are that great at finding context using the CLI, bring that context into the model, bringing it, you know, bring it into the thing that you need and going from there, right? It's been pretty cool, right? I mean, we've gotten. It's really made truly agentic coding possible having all of this, right? So yeah, it's quite cool and you're going to see not just agentic coding, but you know, other agent use cases continue to take off as we do so.
-
-So you know token maximism is cool, but right it has problems, obvious problems, and it's very expensive. Right? It's an extremely expensive endeavor. You know, I think the last months have maybe been marked by: "Hey, we have, you know, an unlimited AI budget," and that's changed here in the last few months. In terms of just incentivizing what it means to use AI. And also, I mean, you know it's expensive, like just generally, if you're doing it, you're right, but it also does incentivize what I would call like wasted tokens by default. I mean, I work on an AI gateway. We use our AI gateway. I get to see all of the usage through the AI gateway. You would not believe the number of sessions that are hundreds or thousands of messages long, where nobody clears the context, they just kind of keep going. I mean, it's helpful sometimes, but you know it's pretty surprising—you will have, you know, tens of millions of tokens a session where the cache basically times out the entire time. It's really expensive.
-
-And another thing, right? This has been an exciting time, if people are doing things, building things, but this has led to, you know, in many cases, very vertically integrated toolchains. Claude Code is, obviously, you know, a big one, Codex, everybody's kind of building up there, you know, from the model all the way to the top, building their own tooling, their toolchains. So there's a lot of problems there. And so you know, my question in terms of this is: how do we address these problems? In particular, how do we address the lock-in? And how do we actually improve how we use AI such that we can use it for things that aren't just essentially frontier tasks, where we're just kind of wasting money, wasting tokens?
-
-But first, I want to talk about how not to address the problem. And this is a super common thing. In the last six months, we've been talking to hundreds and hundreds of folks about their AI spend, their AI usage, right? That's the benefit of working on an AI gateway—folks come to you. They're like, "I don't know what's going on. I know we're using a lot of it. I get an Anthropic bill every day, I get a Codex bill every day." So you see it all the time. So what do they usually come to as a solution? It's, "Oh, everybody seems to be using Claude Code, right? So we're just going to consolidate on a single vendor, maybe two vendors, right? I need to get a handle on this. How do I get a handle on this? Oh, okay, yeah, everybody's going to use this. We're just going to use this thing."
-
-That is not a great idea. It might seem obvious sitting here, but it's not a great idea. But you know, you're in that panic zone: we've spent a lot of money, and we don't know how exactly, and finance is talking to you, IT is saying "what are you doing?" And it's a pretty natural reaction: "Okay, I'm going to consolidate everything down, right? I'm going to have control over this." And you know, I think this is kind of pointing at what we're going to see the next twelve months in what people are actually trying to do, at least as opposed to token maximism: what I would like to call ROI maximism. We're not going to be token maximism, we're going to be ROI maximism. And it's really just necessity, right? When I say ROI maximism, I don't just mean cutting costs, right? I mean actually proving some sort of value to the thing that you're doing, and not only that, but also kind of opening things up, right? If the only thing you have is two frontier models and their entire stack ecosystem, that's a certain cost level where it just makes certain things untenable, right? You can't actually expand AI usage across the company if that's the only way you can use AI.
 </details>
 
-### 解构内部 AI 部署：四层架构与多维决策权
+我叫 Remy，在 Tailscale 的战略项目团队工作，更具体地说，我负责我们的 AI gateway 产品 Aperture。今天我想聊一聊，要实现没有锁定的 AI 未来意味着什么，以及需要做到哪些事情。过去 12 个月里，我们看到了太多锁定现象。
 
-在建立实现投资回报最大化的技术策略之前，必须先理清企业内部 AI 部署的系统构成。一套完整的内部 Agent 体系可以清晰地拆解为四个独立组件：
-* **大模型层**（LLM Layer）：包括各类开源及闭源的基础大语言模型；
-* **数据连接层**（Data Connector Layer）：智能体获取外部数据与执行动作的桥梁，典型如 **MCP**（Model Context Protocol: 模型上下文协议），也包括传统的 CLI、REST API 或本地文件读取通道；
-* **交互界面层**（Interface Layer）：从最初的 Web 聊天窗口、IDE 插件、移动端，到当下深度集成的 Slack 机器人或终端应用；
-* **沙箱环境层**（Sandbox Environment Layer）：智能体代码执行与工具调用的安全运行时隔离环境。
+<details><summary>Original English</summary>
 
-**ROI 极大主义**的核心实质，是在上述每一个层级上都最大化保留自主选择权（Maximizing Choice）。不同部门与业务场景在各层级的诉求大相径庭：研发团队可能偏好在 IDE 或 CLI 中使用代码审查智能体，而市场团队则更习惯直接在 Slack 讨论流中向数据分析智能体提问。如果企业将整套工具链硬编码绑定在单一厂商的技术栈上，就会丧失架构灵活性。通过在各个层级实现标准化解耦，团队便能针对不同任务灵活搭配最契合性价比的组件，这也是引入中立 **AI 网关**（AI Gateway: 充当应用程序与 AI 模型/工具之间代理的管控与接入平台）的真正价值所在。
+My name's Remy. I am on the strategic projects team at Tailscale, and more specifically, I actually work on our AI gateway, Aperture. And today, I want to talk a little bit about, you know, what it means, or you know, what it's going to take to have an AI future without the lock-in. I think a lot of the lock-in that we've seen over the last 12 months.
 
-<details>
-<summary>Original English Source</summary>
-
-[Speaker 1]: And so when we think about ROI maximism, we first need to kind of think about like what are the components of an internal AI deployment. I'm not talking about like, "Hey, we built this new AI feature in our app." I mean, you know, internal to your organization. So there's four things, right:
-There's the LLM layer.
-There's sort of the data connector layer—this is MCP for a lot of people, but in reality, it's CLI or API or really just any way that you get data, could be reading a file right into your agentic system.
-There's the interface—I think people kind of forget about this sometimes, but you know it started with chat interface, we got IDEs with chat, we got backlash from IDEs, and you know "I'm going to do my code on my phone," to "Oh, now the thing is Claude Code and how do I interface with agents via Slack, right?" So it's another core component, and it is a component that you can break out.
-And then the last, when I say sandboxes slash just the environment in which the agent runs, right.
-
-So there's your four components really. And to be ROI maximism means to be maximizing every opportunity that you have for choice to make a choice at one of those layers, right? You don't have to necessarily have made a bespoke special choice at every one of those layers, but it's really important to be able to make a choice at any given layer that you need to hit at any given time. And it might be different for different layers or different roles; it can be pretty different across the organization. I can't totally imagine an entire engineering team just coding via a Slack thread—might be fun, but I don't totally imagine that—but the entire marketing team might be working entirely in a Slack thread, asking data questions, doing other things like that. So it's really important to be able to kind of separate these things.
-
-And right, so I work at Tailscale, and I work on our AI gateway, but you know, maybe no surprise, I'm here to talk a little bit about why an AI gateway will help you do that, can help you do that. I don't just mean using our AI gateway—I think it's nice, but just any AI gateway is important for this.
 </details>
 
-### 基于身份网络的网关实践：Tailscale Aperture 的解耦架构
+### 过去一年的 Token Maxing
 
-Tailscale 孵化的开源 AI 网关 **Aperture** 正是基于解耦理念构建。传统 AI 网关通常要求管理员在网关注册底层大模型 API Key，再为每位用户或服务分别生成一套虚拟令牌（Synthetic Keys），在企业规模扩展时带来了巨大的密钥分发与权限维护负担。Aperture 彻底改变了这种模式，其底层依托 **Tailscale** 基于 WireGuard 构建的**基于身份的网格网络**（Identity-based Mesh Network: 节点间通过真实身份而非静态 IP/Token 进行鉴权与互联的虚拟网络）。在这一架构中，所有运行 Tailscale 客户端（Tailnet）的容器、开发机或 GPU 节点，其发起的每一条流量连接都原生携带机器标签（Tag）或真实用户身份信息，并能与 Okta 或 Microsoft Entra 等身份提供商同步用户组信息。借助底层开源网络库 **`tsnet`**，网关能对接入端发起者做到零门槛精准识别。
+如果快速回顾一下过去 12 个月，我觉得可以用“token maxing”这个词来很好地概括。我说的不是 AI 爱好者圈子之外可能听到的那种贬义用法。我的意思是，这一年大家都在探索如何利用百万 token 级的上下文窗口，以及如何从任何地方获取上下文。不仅仅是 MCP 无处不在，还包括拥有擅长查找上下文、使用 CLI、把上下文输入模型以及输入一切所需环节的编程工具，并在此基础上继续推进。这真的很酷。所有这些让真正的 agentic coding 成为可能。这确实很酷，而且随着我们继续这样做，不仅 agentic coding，其他 agentic 用例也会持续起飞。
 
-依托这种原生身份感知能力，Aperture 在各核心层级上实现了无缝治理：
-* **大模型访问与动态配额**：网关统一托管 Anthropic、OpenAI、AWS Bedrock 等厂商凭证。客户端在接入网关时无需额外配置任何认证参数，网关根据其身份策略自动鉴权并分配配额——例如为普通开发者开放廉价模型（如 GLM-5.2）的无限预算，但对前沿尖端模型（Frontier Models）施加极其严格的限额；
-* **MCP 与 API 统一数据接入**：Aperture 不仅是 LLM 网关，更是统一的 **MCP 网关**。它能够将标准 REST API 包装并注入鉴权头转换为 MCP 暴露，同时消除市场上不同 MCP 服务鉴权规范混乱、版本碎片化的问题。管理员可针对部门细分数据权限（如为市场团队开放 Google Calendar/Gmail，为研发团队开放 GitHub，甚至按组划分读写控制），且无论开发者使用 Cursor、Claude Code、Codex 还是自研 Agent 框架，只需指向网关统一端点即可自动继承 Tailnet 身份，免除了在每个工具中重复鉴权的磨损成本；
-* **会话全链路洞察与根因诊断**：网关保留完整的交互审计日志。当智能体执行陷入死循环或因廉价模型推理能力不足而产生“失控螺旋”时，开发者可以直接将网关审计日志反馈给模型进行复盘反思，大幅提升排错与调试效率。
+<details><summary>Original English</summary>
 
-<details>
-<summary>Original English Source</summary>
+And yeah, so if we take a look real quick at the, you know, the last 12 months, you know, I think it can really be, you know, described quite a bit by the phrase token maxing. And I, I don't mean that in the kind of, you know, negative sense that you might kind of hear outside of the, you know, kind of AI enthusiast circle. I mean that in the sort of, you know, it's been a year of trying to figure out, you know, what we can do with million token context windows, with the ability to get context from anywhere, right? Not just, you know, MCP being everywhere, but you know, also having coding tools, right, that are great at finding context, using the CLI, bringing that context into the model, bringing it, you know, bringing it into, you know, everything that you need, and and and going from there, right? It's it's been pretty cool, right? I mean, we've gotten, it's really made truly agentic coding possible, having all of this, right? So, yeah, it's, I mean, it's it's quite cool, and you know, we're going to see not just agentic coding, but you know, other agentic use cases continue to take off as we as we do this.
 
-[Speaker 1]: So our AI gateway is called Aperture. And what it does is—it's maybe no surprise here, right—it sits in between your agents and that interface, and all of your endpoints, as well as both LLM endpoints and data MCP endpoints, API endpoints, anything that you have. It sits in the middle and lets you both control and monitor what's happening. That can be from a security perspective, that can be from a cost perspective, that can be from—which we do a lot—"I want to learn about what somebody is doing or what an agent is doing" perspective.
-
-It's actually really cool when you have logs, and you can tell your agent, "Hey, it didn't reach an answer, it just kind of spiraled out of control." That definitely used to happen quite a bit; it happens with cheaper models more often too. They're usually not great at stopping themselves, but they are great at analyzing where they went wrong after the fact. And so when you have something like an AI gateway, it's really easy to point it back at what you were doing and say, "What happened? Why did this not work the way I was expecting it to?"
-
-And so, you know, if you've used an AI gateway before—how many people have deployed an AI gateway, using an AI gateway? Yeah. So if you've used one before, you're probably used to: "Okay, so I put all my keys on the gateway, now I need to go create synthetic keys for everything that I have, right?" So it's turning some keys into a bunch more keys. We get to do something a little special: Aperture is built on Tailscale. And if you're not familiar with Tailscale, Tailscale is an identity-based mesh network. It's based on WireGuard. And what you get to do with Tailscale is every connection that is made over a Tailscale network—you install the Tailnet agent everywhere that you need, can be containers, laptops, GPU servers, doesn't matter, install it everywhere—every connection that's now made over that Tailnet comes with the identity of the machine or the user on the other side. So that can be a tag, right? It can be like, "Hey, this is the machine that is doing PR review bot," and then it would get a separate node ID underneath: "This is the instantiation of that PR review bot, right?" Or it can be the user: it's just me using Claude Code on my laptop, that can come with it as well. In addition to, if you're using something like Microsoft Entra or Okta, we can actually sync all the groups so you can see the group that that person is associated with.
-
-We have this really cool library called `tsnet`, an open-source library you can use to build these sorts of apps. That is what we used to build Aperture. That is what is actually happening here. So it is able to see the identity of that user or that agent on the other side of the connection.
-
-And so, again, just my components of an internal AI deployment: there's the LLM side of things, the data side of things, the interface side of things, and the actual sandboxes/sandboxing environment side of things. When it comes to using Aperture, as far as LLMs go, this is pretty similar to what you might expect from other AI gateways, except here I configure the gateway—it's got Anthropic, OpenAI, AWS Bedrock, everything you can imagine. I put all those keys on that gateway. And then now when I want to actually connect to that LLM provider as an agent or a user, there's no extra screen to create these API keys, create these identities. Once I connect to the gateway, it knows who I am, and it's like, "Oh, you have access to this provider. You can use GLM-5.2. You get this budget with GLM-5.2. You get an unlimited budget with a cheap model, and you get an extremely narrow budget with a frontier model," right? Those sorts of things. There's no extra setting here—it's just configure the API and go. So again, we've taken all the LLM layer, and we've put it into one place that you can expand out within your organization. Doesn't matter if you try to switch models or providers, you can do that.
-
-The next thing is the data side of things. In addition to being an LLM gateway—and this is actually why I said "AI gateway" at the beginning, I specifically chose that term because we're both an LLM gateway and an MCP gateway, and we even do auth injection for just standard APIs and re-expose those as MCPs too, intentionally choosing the broad term here. In Aperture, as an admin, you can go in and configure whatever MCP servers you want. We have built-in ones where we've checked them out, made sure they're easy to work with. If you've ever deployed an MCP or used MCP within your organization, you know that there's a standard, but everybody follows a different version of that standard. You can tell exactly when an MCP server was built by exactly how they decided to do auth—it's an archaeology lesson when you go through setting up MCP servers. But we try to make that a very simple process here. So you as an admin can say, "Hey, these are the ones that are allowed." You can use that same identity information to say the marketing team gets access to Google Calendar and Gmail, but the engineering team also gets access to GitHub. You can even say this side of the engineering team gets write access to GitHub, or read-only access to GitHub. You can do all sorts of things here.
-
-And what's really nice, again talking about decoupling, is all of the authentication happens here. So if you have folks that want to use Cursor, or Claude Code, or Codex, or some special agent framework, all they have to do is hit that endpoint. And if they're on the Tailnet, everything is authenticated as them or as whatever the agent/tagged device is. There's no "I have to go re-auth everything and then re-auth in this new tool." We make the switching cost of actually trying out tools and trying different workloads and different experiences a lot easier. It's all those little points of friction that lead to use cases where people just don't try new use cases—they don't experiment to make things cheaper or faster.
 </details>
 
-### 通用翻译层演进：界面透传与沙箱编排的未来
+所以 token maxing 很酷，但它也有问题，而且是显而易见的问题。它非常昂贵，是一项极其烧钱的事情。我觉得过去 12 个月的特征或许是“我们有无限的 AI 预算”，但过去几个月里，关于使用 AI 意味着什么，这种情况已经改变了。另外，就算你用得对，它本身就很昂贵，而且它在默认情况下还变相鼓励了我称之为“浪费 token”的行为。
 
-在解决模型与数据接口层之后，AI 网关进一步向**交互界面层**与**执行沙箱层**延伸。Aperture 虽配备了开箱即用的 Web 聊天界面，但其核心逻辑完全暴露为可扩展 API，支持团队构建 Slack 机器人、专用移动端乃至语音交互应用。在以往部署 Open WebUI 或 LibreChat 等开源前端工具时，团队常面临一个致命缺陷：所有请求均以系统级凭据发起，导致后端完全丢失终端用户或机器的真实身份。为此，Aperture 正式引入全链路身份透传（Pass-through Auth）机制，使团队在自建多样化前端界面的同时，依然能在网关层保有端到端的安全审计能力。
+<details><summary>Original English</summary>
 
-针对第四个核心维度——沙箱运行时，业界目前处于百花齐放但碎片化严重的阶段，各团队对沙箱隔离与环境能力的需求各异。针对这一痛点，Aperture 正在扩展构建专属的**沙箱编排层**（Sandbox Orchestration Layer），使 AI 网关进化为连接前端界面、沙箱容器、数据连接器与大语言模型的**通用翻译层**（Universal Translation Layer）。
+So, you know, token maxing is cool, but right, it has it has problems. There's obvious problems, right? It's very expensive, right? It's it's it's an extremely expensive endeavor. You know, I think the last 12 months are, you know, have maybe been marked by, hey, we have you know unlimited AI budget, and that's changed here in the last few months in terms of, you know, what it what it means to, you know, what it means to use AI. It also, I mean, you know, it's expensive, like just generally, if you're doing it, you know, right, but it also it does incentivize what I would call like wasted tokens by default.
 
-引入 AI 网关的战略意义远不止于防范供应商锁定与降低调用成本，更关键的是消除技术栈摩擦，激发团队的实验创新活力。无论是企业管理全局成本与安全边界，还是个人开发者监控本地智能体在后台的意外行为，一个兼具身份感知与协议适配的网关都是构建健壮 Agent 系统不可或缺的基石。
+</details>
 
-<details>
-<summary>Original English Source</summary>
+我是在做 AI gateway 的，我们自己也在用自己的 AI gateway，我能看到来自 AI gateway 的所有使用情况。你根本不会相信有多少会话长达几百甚至上千条消息，而且从来没有人清理上下文，就是一直往下聊。有时候这确实有帮助，但真的很令人惊讶。你会看到一个会话消耗了几千万个 token，缓存几乎全程都是满的。这会变得非常贵，而且还有另一个问题。
 
-[Speaker 1]: Next thing, talking about the interface. With Aperture, we actually have a built-in chat UI—surprise, everybody seems to have a chat UI. However, it is built on top of an API that you can also leverage yourself. Our whole goal with Aperture is to actually provide you with the tools to build the interfaces that you can, whether you want to build a Slack bot, tools that nobody thought of, some mobile thing, voice-only interface, right? You can do that. We want to support all of those different individual use cases. But again, you can see it has connectors; those are all set up through Aperture itself and not set up in the chat UI.
+<details><summary>Original English</summary>
 
-Talking about interfaces, the one other thing that's coming very soon here: if anyone ever tried to set up Open WebUI, or LibreChat, any of those interfaces, one big thing is you always lose identity information. And then suddenly everything is coming from the UI, everything is coming from the system. We're actually going to be adding full pass-through auth, so you will be able to actually see all of the user identities and machine identities for reasons they're using whatever interface you have set up, such that you can pass through the auth and still get all of the same visibility that you're expecting from an AI gateway.
+I mean, I I work on an AI gateway. We use our AI gateway. I get to see all of the usage from the AI gateway. You would not believe the number of sessions that are hundreds or thousands of messages long, where nobody clears the context. They just kind of keep going. I mean, it's helpful sometimes, but you know, it's it's it's pretty surprising. You will have, you know, tens of millions of tokens of a session where it's the cache is basically maxed out the entire time. It gets really expensive, and the other thing is right.
 
-And the last thing is sandboxes. This is actually the area in which folks are doing pretty good; there's actually a lot of choice already, people are trying to do this. I think that's because the definition of a sandbox—I'm sure I could poll everybody here and everybody would have a different definition of exactly what a sandbox is or what they need from a sandbox. So we're kind of in that "let a thousand flowers bloom" phase, where there's a sandbox provider for every sort of need and want out there. Folks are doing a pretty good job integrating them, but again, it's a really important thing. We are actually going to be adding an orchestration layer as well for sandboxes to our gateway.
+</details>
 
-Again, choosing that term "AI gateway" very loosely, intentionally very loosely, because in order to make the best choices for all of the different endpoints that you have—your environments, LLMs, data connectors, all these things—you really do need to have a place to see them all, and then a place that brings them all together, such that you can use them with each other. Kind of a universal translation layer, in a way.
+所以这是一个令人兴奋的时代，大家都在做新事情、构建新东西，但在很多情况下，这也导致了高度垂直整合的工具链。Claude Code 显然是个大玩家，还有 Codex。每个人都在从模型一路往上搭建，一直到顶层，构建自己的 agent 和工具链。所以这里面有很多问题。
 
-So that's mostly that. And as a reminder here: ROI maximism really is all about maximizing choice to prevent lock-in, right? Even if you don't use Aperture, I do highly recommend you start considering an AI gateway. Look at an AI gateway beyond just, "Oh, I don't have to configure three different providers and switch between them." It's great for just understanding what agents are doing. Even if it's just you as an individual—we have so many people who as an individual have their usage behind an AI gateway just to have an idea of what their agents are doing. Because very commonly, people run something like open Claude Code on Tailscale, and it's on their Tailnet running in the background, and they're like: "Oh my god, it did something, I'm not sure what it did, it did something it was not supposed to do." With something like an AI gateway, you can actually go back and look, and you can actually diagnose what went wrong, what happened.
+<details><summary>Original English</summary>
 
-So it's not just lock-in; it's actually just experimentation and understanding. It's very important to use an AI gateway. So that's it. Thank you very much for attending. This is the last talk here of the day, so I hope everybody's had a really great conference. I love the AI Engineer World's Fair, and I hope you do too. Thank you.
+So, you know, this has been an exciting time, right? People are doing new things, building new things, but this has led to, you know, in many cases, very vertically integrated tool chains. Claude Code is obviously, you know, a big one. Codex, right? Everybody's kind of building up their, you know, from all the way from the model, you know, all the way all the way out to the top, you know, building their, you know, building their agents, building their tool chains. So, right, there's a lot of problems there.
+
+</details>
+
+因此，我关于这个问题想问的是：我们该如何解决这些问题？特别是，我们该如何解决锁定问题？以及我们该如何真正改进 AI 的使用方式，让它不仅能用于那些前沿任务，也不至于只是在浪费钱、浪费 token 之类的。
+
+<details><summary>Original English</summary>
+
+And so, you know, my question, right, in terms of this is, you know, how do we address these problems? In particular, how do we address the lock-in? And you know, how do we actually improve how we use AI, such that you know we can use it for things that aren't just, you know, kind of essentially frontier task or where we're just kind of wasting wasting money, wasting tokens, you know, that sort of thing.
+
+</details>
+
+但首先，我想聊聊不该怎么解决这个问题，而这是一种极其常见的做法。过去六个月里，我们一直——我真的是字面意义上地——和成百上千的人聊过他们的 AI 支出和 AI 使用情况。这就是做 AI gateway 的好处。大家会来找你说：“我不知道发生了什么。我知道我们用了很多 AI。我每天都能收到 Anthropic 的账单，每天都能收到 Codex 的账单。”
+
+<details><summary>Original English</summary>
+
+But first, I want to talk about how not to address the problem, and this is a super super common thing. So, over the last six months, we've been talking to, I've literally been talking to hundreds and hundreds of folks about their AI spend, their AI usage, right? That's the kind of benefit of working on an AI gateway. Folks come to you, they're like, I don't know what's going on. I know we're using a lot of AI. I get, you know, I get an Anthropic bill every day. I get a Codex bill every day.
+
+</details>
+
+而且不只是这样，我经常看到这种情况。那他们会怎么做呢？他们通常脑子里只有一个解决方案，那就是：“哦，现在好像每个人都在用 Claude Code，那我们就统一收敛到一个供应商吧，或者两个供应商。”他们会说：“我需要把这事管起来。我该怎么管起来呢？好吧，那我就规定所有人都用这个吧，我们就用这个东西。”
+
+<details><summary>Original English</summary>
+
+So, you know, I it's not just that. You know, I see it all the time. So, you know, what do I do? They usually come with one kind of solution in mind, and that is, oh, we're just going to like everybody seems to be using Claude Code right now, so we're just going to like consolidate on a single vendor, maybe two vendors, right? Maybe two vendors. So that's they're like, I need to get a handle on this. How do I get a handle on this? How are I going to, you know, oh, okay, yeah, I will say everybody's going to use this, right? We're just going to use this thing.
+
+</details>
+
+这并不是个好主意。坐在这里听起来可能很明显，这不是个好主意，但当你处于那种恐慌状态时——我们花了很多钱却不知道具体怎么花的，财务部门也在找你问：“你们在干什么？我们是说过要用 AI，但没说要用这么多啊。”这时候，你的第一反应很自然就是：“好吧，我要把所有东西都整合收敛起来，我要控制住局面，我要掌握控制权。”
+
+<details><summary>Original English</summary>
+
+That is not not a great idea. You know, I might seem obvious sitting here. It's maybe not a great idea, but you know, when you're in that panic zone of we've spent a lot of money and we don't know how exactly, and we, you know, finance is talking to you, it's being like, what are you doing? You know, like we said to, you know, use AI, but maybe not use that much AI. And you know, it it's a pretty natural response to be like, okay, I'm going to consolidate everything down, right? Okay, I'm going to have a control on this. I'm going to have, you know, I'm going to have control on this control of this.
+
+</details>
+
+### 走向 ROI Maxing
+
+我觉得这其实预示了未来 12 个月我们会看到的情况，也是大家（至少在前沿领域）真正尝试去做的事情，我称之为“ROI maxing”。我们不再是 token maxing，而是要 ROI maxing，这其实是一种必然。我说的 ROI maxing 不只是削减成本，而是要真正为你所做的事情证明某种价值，而且不仅如此，还要把选择面打开。如果你只有两个前沿模型及其整套堆叠的生态系统，那它的成本水平会让某些事情根本行不通。如果那是你使用 AI 的唯一方式，你就无法真正将 AI 的使用扩展到整个公司。
+
+<details><summary>Original English</summary>
+
+And you know, I think this is kind of peeking at what we're going to see the next 12 months and what people are actually trying to do, at least at the you know kind of frontier, is what I would like to call ROI maxing, right? We're not going to be token maxing. We're going to be ROI maxing, and you know, it's it's really just a necessity, right? It's not, and I don't mean that when I say ROI maxing. I don't just mean cutting costs, right? I mean actually proving some sort of value to the thing that you're doing, and not only that, but also kind of opening things up, right? So if the only thing you have is like two frontier models and their entire stacked ecosystem, that's a certain cost level where you it just makes things on certain things untenable, right? You can't actually expand AI usage into the company if that's the only way you can use AI.
+
+</details>
+
+因此，当我们思考 ROI maxing 时，首先需要考虑内部 AI 部署由哪些组件构成。我不是在说“我们在应用里构建了这个新的 AI 功能”，我指的是你组织内部的部署。
+
+<details><summary>Original English</summary>
+
+And so, you know, when we think about ROI maxing, we first need to kind of think about like what are the components of an internal AI deployment. I'm not talking about like a hey, we've built this new AI feature in our app. I mean, you know, internal internal to your organization.
+
+</details>
+
+这包括四个部分。首先是 LLM（或多个 LLM）这一层。然后是数据连接器层。对很多人来说，这指的是 MCP，但实际上它可以是 CLI、API，或者任何将数据（哪怕是读取一个文件）引入你的 agentic 系统的方式。
+
+<details><summary>Original English</summary>
+
+And so, you know, there's four things, right? There's the LLM or LLMs, right? There's that layer. There's sort of the data connector layer. I mean, this is MCP for a lot of people, but in reality, it's you know CLI or APIs or really just any way that you get data could be reading a file, right, into your into your agentic system.
+
+</details>
+
+还有界面层。我觉得大家有时候会忽略这一点，但它最早是从聊天界面开始的。我们经历了 two E's，也有带聊天功能的 IDE，后来又从 two E's 剧烈反弹到“我要在手机上用”，到现在最火的是 Claude Tag，大家说“我要通过 Slack 和 agent 交互”。所以这是另一个核心组件，而且是一个可以拆分出来的组件。
+
+<details><summary>Original English</summary>
+
+There's the interface. I think people kind of forget about this sometimes, but you know, it's started with the chat interface. We got two E's. You know, we kind of got a we got you know IDEs with chat. We got you know kind of a whiplash back from two E's into you know I'm going to do it on my go to my phone, you know, to oh, now the you know the hot thing is you know Claude Tag and like I'm going to use you know I'm going to use just going to interface with agents via Slack, right? So, you know, it's another core component, and it is a component that you can break out.
+
+</details>
+
+最后一个是沙箱，也就是 agent 运行的环境。这就是四个核心组件。所谓 ROI maxing，就是最大化你在每一层做出选择的机会。你不一定非得在每一层都搞一套独一无二的东西，“哦，我在每一层都做了专属的特别选择”，但非常重要的是，你必须能够在任何需要的时候，在任何一层做出选择，而且不同团队或不同人的选择可能各不相同。
+
+<details><summary>Original English</summary>
+
+And then the last one is sandboxes slash just the environment in which the agent runs, right? So those are your four kind of you know four components really, and to be ROI maxing means to be maxing your you know every opportunity that you have for choice to make a choice at one of those layers, right? You don't have to necessarily have a unique thing, you know. Oh, I've made my bespoke special choice at every one of those layers, but it's really important to be able to make a choice at any given layer that you need at any given time, and it might be different for different teams or different folks, right?
+
+</details>
+
+整个组织里的情况可能会非常不一样。我不太能想象整个工程团队都在 Slack 线程里写代码——虽然可能挺好玩，但我不太能想象。但整个市场团队可能完全可以在 Slack 线程里工作，问数据问题、做其他类似的事情。所以能够把这些东西分开是非常重要的。
+
+<details><summary>Original English</summary>
+
+It's you know it it can be pretty different across the organization. I don't totally imagine like an entire engineering team just coding via you know Slack thread might be fun, but I don't totally imagine that, right? But you know, the entire marketing team might be working entirely, you know, in a Slack thread asking data questions, doing other things like that. So it's really important to you know to be able to kind of separate these things.
+
+</details>
+
+### AI gateway 与 Aperture
+
+我在 Tailscale 工作，负责 AI gateway。所以毫不奇怪，我来这里是想聊聊为什么 AI gateway 能帮你做到这一点。我指的不一定非得用我们的 AI gateway，虽然我觉得它不错，但只要是 AI gateway，对此都很重要。
+
+<details><summary>Original English</summary>
+
+And right, so I I work at Tailscale, right? I work on an AI gateway. You know, maybe no surprise that I'm here to talk a little bit about why an AI gateway will help you do that, can help you do that, and I don't just mean necessarily using our AI gateway. I think it's nice, but you know, just any AI gateway is the is important for this.
+
+</details>
+
+我们的 AI gateway 叫 Aperture。它的作用也许并不令人意外：它位于你的 agent、agent 的界面以及你所有的端点之间——包括 LLM 端点以及数据端点、MCP 端点、API 端点，任何你有的东西。它居于中间，让你能够从安全角度、成本角度，或者从我们经常做的“我想了解某个人或某个 agent 在做什么”的角度，去控制和监控正在发生的事情。
+
+<details><summary>Original English</summary>
+
+So our AI gateway is called Aperture, and what it does is right. It's maybe no surprise here, right? But it lets you. It sits in between your agents and that interface of that agent, and you know all of your endpoints as well, both like LLM endpoints and data, you know, kind of MCP endpoints, API endpoints, anything that you have, it sits in the middle and lets you both control and monitor what's happening from a that can be from a like security perspective, that can be from a cost perspective, that can be from a which we do a lot. I want to learn about what somebody is doing or what an agent is doing perspective.
+
+</details>
+
+当你有了日志，事情会变得非常酷。你可以告诉你的 agent：“嘿，它可能跑偏了，没有得出答案，只是失控打转了。”现在这种情况可能少一些了，但以前肯定经常发生，在便宜一些的模型上也更常见。它们通常不擅长自己停下来，但非常擅长事后分析自己哪里出错了。所以当你有了 AI gateway 这样的工具，就很容易让它回看自己刚才做了什么，问它：“发生了什么？为什么没有按我预期的方式工作？”
+
+<details><summary>Original English</summary>
+
+It's actually really cool when you have logs and you can tell your agent to hey, I it maybe it ran out. It kind of just kind of you know, oh, it it didn't reach an answer. It just kind of spiraled out of control. Maybe happens less now. Definitely used to happen quite a bit. Happens with you know maybe cheaper models more often too. They're usually not great at stopping themselves, but they are great at analyzing where they went wrong after the fact. And so, when you have something like an AI gateway, it's really easy to point it back at what you were doing and say what happened. Why did this not Why did this not you know work the way I was expecting it to?
+
+</details>
+
+如果你用过 AI gateway——现场有多少人有、部署过或使用过 AI gateway？如果你以前用过，你可能习惯了这样：“好，我把所有密钥都放在这个 gateway 上，现在我需要为我所有的东西创建虚拟密钥。”所以感觉就像是“我用一些密钥换了一堆别的密钥”。
+
+<details><summary>Original English</summary>
+
+And so, you know, if you've used an AI gateway, how many people like have an AI gateway? Have deployed an AI gateway, use anyway, yeah. So, if you've used one before, you're probably used to okay. So, I put all my keys on this gateway. Now, I need to go create synthetic keys for everything that I have, right? So, it's like okay, I've traded some keys for a bunch of other keys.
+
+</details>
+
+我们可以做一些有点特别的事情。Aperture 是构建在 Tailscale 之上的。如果你不熟悉 Tailscale，它是一个基于身份的网状网络，构建在 WireGuard 之上。使用 Tailscale 的好处是，通过 tailnet（也就是 Tailscale 网络）建立的每一个连接——你在所有需要的地方安装 tailnet agent，无论是容器、笔记本电脑还是 GPU 服务器，都没关系——现在通过那个 tailnet 建立的每一个连接，都会带上另一端机器或用户的身份信息。
+
+<details><summary>Original English</summary>
+
+We get to do something a little special. So, Aperture is built on Tailscale, and if you're not familiar with Tailscale, Tailscale is an identity-based mesh network. It's built on WireGuard, and what you get to do with Tailscale is every connection that is made over a tailnet, so it's a Tailscale network. You know, you install the tailnet agent everywhere that you need. It can be containers, laptops, GPU servers, doesn't matter. You install everywhere, and every connection that's now made over that tailnet comes with the identity of the machine or the user on the other side.
+
+</details>
+
+它可以是一个标签，比如“这是一台机器，它是一个 PR 审查机器人”，然后它下面会有一个单独的节点 ID，表示这是那个 PR 审查机器人的一个实例。
+
+<details><summary>Original English</summary>
+
+So that can be a tag, right? So that can be like, hey, this is a machine. I is a PR review bot, right? And then it would get a separate node ID underneath. This is the instantiation of that PR review bot, right?
+
+</details>
+
+你可以这样做，也可以是用户身份，比如只是我在笔记本电脑上使用 Claude Code，这同样可以带过去。另外，如果你使用像 Anthra 或 Octa 这样的服务，我们还可以同步所有的用户组，这样你就能看到那个人所属的组。连接另一端的服务能够看到所有这些信息。
+
+<details><summary>Original English</summary>
+
+So you can do that, or it can be the user, right? So it's just me using Claude Code on my laptop. That can come with it as well. In addition to, if you're using something like Anthra or Octa, we can actually sync all the groups in, so you can see the group that that person is associated with. So something on the other side is able to see all of that.
+
+</details>
+
+我们有一个非常酷的库，叫 TSNet。它是一个开源库，你可以用它来构建这类应用。我们就是用它来构建 Aperture 的，这就是实际发生的事情。因此它能够看到连接另一端那个用户或那个 agent 的身份。
+
+<details><summary>Original English</summary>
+
+We have this really cool library. It's called TSNet. It's an open source library. You can use it to build these sorts of apps. That is what we use to build Aperture. That is what is actually happening here. So it is able to see the it is able to see the identity of that user or that agent on the other side of the thing, or the other side of the connection.
+
+</details>
+
+再次提醒一下，内部 AI 部署的组件有四个方面：LLM 这边、数据这边、界面这边，以及运行各种东西的实际沙箱和环境这边。
+
+<details><summary>Original English</summary>
+
+And so, you know, again, just reminder: components of a you know an internal you know AI deployment, right? So there's the LLM side of things, there's the data side of things, the interface side of things, and the actual sandboxes, sandbox and environment in which things run side of things.
+
+</details>
+
+说到使用 Aperture，在 LLM 方面，我觉得它和其他 AI gateway 差不多，和你预期的类似。区别在于，比如我这里有一个配置好的 gateway，它接入了 Anthropic、OpenAI、Versel，甚至还有 Anthropic OAuth、Bedrock、Codex，你能想到的一切都有。
+
+<details><summary>Original English</summary>
+
+So, when it comes to using Aperture, you know, as far as LLMs go, this is pretty similar, I think, to you know what you might expect from other other AI gateways, except now, you know, here I have a you know a configured gateway. It's got Anthropic, OpenAI, Versel. You know, it's got even Anthropic OAuth. You know, Bedrock Codex, everything that you can imagine.
+
+</details>
+
+我把所有这些密钥都放在这个 gateway 上。现在，当我作为 agent 或用户想要真正连接到那个 LLM 提供商时，没有——如果我把这个展开，里面没有“创建这些 API 密钥、创建这些身份、创建这个”的额外界面。一旦我连接到 gateway，它就知道我是谁、我是什么，然后它会说：“哦，你有权访问这些模型、这个提供商。你可以用 GLM 5.2，你在 GLM 5.2 上有这么多预算。用便宜模型你有无限预算，用前沿模型你的预算非常有限。”就是诸如此类的东西。
+
+<details><summary>Original English</summary>
+
+I put all those keys on that gateway, and then now, when I want to actually connect to that LLM provider as an agent or a user, there's no I don't have there's if I had this expanded there's there's no extra screen for create these API keys, create these identities, create this. Once I connect to the once I actually connect to the gateway, it knows who I am, it knows what I am, and it's like, oh, you have access to this models, this provider, right? You can use GLM 5. 2. You get this budget with GLM 5. 2, right? You get unlimited budget with a cheap model, and you get an extremely narrow budget with a frontier model, right? Those sorts of things.
+
+</details>
+
+这里没有额外的设置，就是加上你的 API 密钥然后直接用。所以同样，我们把整个 LLM 层拿过来，放到一个地方，然后你就可以在组织内扩展它。不管你想不想切换模型或提供商，你都可以做到。
+
+<details><summary>Original English</summary>
+
+There's no extra setting here. It's just add your add your API key and go. So again, we've taken all the LLM a layer and we've put it into a you know put it into one place that you can then you know kind of expand out within your organization again. Doesn't matter if you're trying to switch models or providers. You can do that.
+
+</details>
+
+接下来是数据这边。除了作为 LLM gateway 之外——这其实也是为什么我一开始说的是 AI gateway。我知道这个词听起来有点模糊，但我其实非常刻意地选择了这个词，因为我们既是 LLM gateway，也是 MCP gateway，我们甚至会为标准的 API 做认证注入，并把它们重新暴露为 MCP。所以我刻意选了一个更宽泛的词。在这里，你可以看到在 Aperture 里作为管理员的操作。
+
+<details><summary>Original English</summary>
+
+The next thing is the data side of things. So, in addition to you know being an an LLM gateway, and this is actually why I said AI gateway at the beginning. So I know that seems kind of nebulous, but I've actually very specifically chose that term because we're both an LLM gateway and an MCP gateway, and we even do off like injection for just standard APIs and re expose those as MCPs too. So, you know, kind of intentionally choosing the broader term here, but with this, as you can see here, in Aperture is an admin.
+
+</details>
+
+你可以进去配置任何你想要的 MCP 服务器。我们有一些内置的，我们已经检查过，确保它们很容易使用之类的。如果你曾经在组织内部署或使用过 MCP，你就会知道虽然有标准，但每个人遵循的都是不同版本的标准。你光看某个 MCP 服务器决定怎么实现认证，就能准确判断它是什么时候构建的。在配置 MCP 服务器时，这简直是一堂很棒的考古课，但我们在这里努力让这个过程变得非常简单。我们已经把这些踩坑的事做完了。
+
+<details><summary>Original English</summary>
+
+You can go in and configure whatever MCP servers you want. We have kind of built-in ones where we've you know checked them out, made sure they're easy to easy to work with, all those sort of things. If you've ever deployed an MCP or used MCPs within your organization, you'll know that there's a standard, but everybody follows a different version of that standard. You know, you can tell exactly when an MCP server was built by exactly how they decided to do off. Yeah, it's a great you know kind of archeology lesson when you go through when you go through setting up MCP servers, but we try to make that a very simple process here, right? We've kind of gone through this.
+
+</details>
+
+所以你作为管理员可以说：“嘿，我已经配置好了这些，这些是允许使用的。”你可以用同样的身份信息说：“嘿，市场团队可以访问 Google Calendar 和 Gmail，但工程团队还可以访问 GitHub。”你甚至可以说：“哦，工程团队的这一部分人对 GitHub 有写入权限，或者只有只读权限。”
+
+<details><summary>Original English</summary>
+
+So you, as an admin, can say, hey, I've configured these. These are the ones that are allowed. You can use that same identity information to say, hey, the marketing team, you know, they get access to Google Calendar and Gmail, but the engineering team will also get access to GitHub, right? You can even say things like, oh, the engineering, you know, this side of the engineering team gets access right access to GitHub or read only access to GitHub.
+
+</details>
+
+你可以做各种各样的事情。而且非常棒的一点——再回到解耦的话题——是所有的认证都发生在这里。所以如果有人想用 Cursor，或者想用 Claude Code，或者想用 Codex，或者想用他们发现或构建的什么特别的新热门 agent 框架，他们只需要请求那个端点。只要他们在 tailnet 上，一切都会以他们本人、或者以相应的 agent 或带标签设备的身份完成认证。不再需要“哦，我得重新登录所有东西，然后再重新登录所有东西，然后再登录这个新工具”。通过这种方式，我们让尝试工具、尝试不同工作流和不同体验的切换成本降低了非常多。
+
+<details><summary>Original English</summary>
+
+You can do all all sorts of things here, and what's really nice, and again, talking about decoupling, is all of the authentication happens here. So if you have folks that want to use Cursor or they want to use Claude Code or they want to use Codex or they want to use some special agent framework that they're you know some new hot thing that they've you know they've discovered or built or whatever, all they have to do is hit that endpoint, and if they're on the tailnet, everything's authenticated as them or as whatever the agent or is whatever you know the tag device is. There's no like oh, I have to go re-auth into everything and then re-auth into everything and then re-auth into this new tool. We make the switching cost right of like actually trying out tools and trying different workflows and different experiences a lot a lot easier with this sort of thing.
+
+</details>
+
+正是所有那些小小的摩擦点，导致大家根本不去尝试新的用例，不去想“哦，也许我该做个实验，也许我能把这个做得更便宜，也许我能做得更快”。
+
+<details><summary>Original English</summary>
+
+It's all those little points of friction that lead to use cases where like you know people just don't try new use cases. They don't try to you know oh maybe I should experiment. Maybe I can make this cheaper. Maybe I can make this faster.
+
+</details>
+
+接下来谈谈界面。在 Aperture 里，我们其实内置了一个聊天 UI。真令人惊讶，好像每个产品都有一个聊天 UI。我们也内置了一个聊天 UI。
+
+<details><summary>Original English</summary>
+
+You know, next thing, talking about the interface. So with Aperture, we actually have a built-in chat UI. Surprise. You know, everybody seems to have a chat UI. We have a built built-in chat UI.
+
+</details>
+
+不过，它是构建在 API 之上的，你也可以自己利用这些 API。所以我们在 Aperture 上的整个目标是为你提供同样的工具和界面，或者说构建界面的工具。不管你想构建 Slack 机器人，还是想构建聊天 UI，或者想构建什么没人想过的新东西、移动应用、纯语音界面，你都可以做到。重点是你能用 Aperture 做到这些。我们希望支持所有这些不同的具体用例。
+
+<details><summary>Original English</summary>
+
+However, it is built on top of APIs that you can also leverage yourself. So our whole goal with Aperture is to actually provide you with the same sort of you know tools and interfaces and or tools to build interfaces that we can. So whether or not you want to build a Slack bot or you want to build chat UI or you want to build you know some new thing that nobody's thought of, some mobile app kind of thing, you know, voice only interface, right? You can you can do that. The whole point is you're going to be able to do that with Aperture. We want to support all of those different different individual use cases.
+
+</details>
+
+但同样，你可以看到它有连接器。这些连接器也都是通过 Aperture 本身设置的，而不是在聊天 UI 里设置的。你只是通过 Aperture 获取它们。然后是最后一点，刚才我们简单聊了聊界面，同样，能够使用所有这些东西非常重要。
+
+<details><summary>Original English</summary>
+
+But again, you can see it has connectors. Those are all again set up through Aperture itself. They're not set up in the chat UI. You're just getting them by way by way of Aperture. And then the last thing, so this is you know, so we talk about interfaces, you know, a little bit. It's you know, it's again, it's very important that you be able to use all that.
+
+</details>
+
+其实还有另一件很快就要推出的事情：我不知道有没有人试过搭建 Open Web UI 或 Liber 之类的界面。有一个大问题是，你总是会丢失身份信息，然后突然间所有请求看起来都是从 UI 发出来的，就像是“哦，一切都来自系统”。我们实际上准备加上完整的透传认证，这样不管他们出于什么原因使用什么界面，你都能看到所有的用户身份和机器身份。你可以设置成透传认证，依然能获得你期望从 AI gateway 获得的全部可见性。
+
+<details><summary>Original English</summary>
+
+Actually, one other thing that's coming very soon here is if you've ever, I don't know if anybody's ever tried to set up like Open Web UI or you know, or like Liber, like or any of the like kind of like any of the like oh, I'm going to set up like a hey, this like you know this interface or this interface. One big thing is you always lose identity information, and then suddenly all of the you know everything's coming from the UI, right? Everything's it's like oh, everything's just coming from the system. We're actually going to be adding a full like pass through auth, so you'll be able to actually see all of the like user identities and machine identities for some reason they're using whatever interface you have. You're going to be able to set it up such that you can pass through the auth, and you still get all of the same visibility that you're kind of expecting from from an AI gateway as well.
+
+</details>
+
+然后就是最后一项，我觉得这是大家目前做得相当不错的一个领域，实际上已经有很多选择了。大家都在尝试做这件事。我觉得这是因为“沙箱”的定义——我敢说如果我现在问在座的每个人，大家对沙箱到底是什么、需要沙箱做什么、想要沙箱提供什么，每个人都会有不同的定义。
+
+<details><summary>Original English</summary>
+
+And then yeah, the last thing is right. This is actually the I think the area in which folks are doing pretty good. There's actually a lot of choice already. People are trying to do this. I think that's because the definition of a sandbox. I'm sure I could pull everybody here and would have a different everybody would have a different definition of exactly what a sandbox is or what they need from a sandbox or what they want from a sandbox.
+
+</details>
+
+所以我们正处于一个“百花齐放”的阶段，各种需求和偏好都有对应的沙箱提供商，而且大家集成得也挺好。但同样，这是一件非常重要的事情。我们实际上也准备在 gateway 中为沙箱加上一个编排层。同样，我非常刻意地在宽泛地使用“AI gateway”这个词，因为为了在环境、LLM、数据连接器等所有不同端点之间做出最佳选择，你确实需要一个能把它们全部看到、并把它们聚合在一起的地方，这样你才能使用其中的任何一个。所以从某种意义上说，它几乎像是一个通用的翻译层。
+
+<details><summary>Original English</summary>
+
+And so you know, there's we're kind of in that let a thousand flowers bloom phase of you know there's a sandbox provider for every sort of whim and need and you know and want out there, but you know and folks are doing a pretty good job of integrating them. But again, it's a really important thing. We're actually going to be adding kind of an orchestration layer as well for sandboxes to a gateway. Again, trying to use that term AI gateway very loosely, intentionally very loosely, because in order to again kind of make the best choices for all of the different endpoints that your you know environments, LLMs, data connectors, all that sort of thing, you really do need to kind of have a place to sort of see them all and then a place that brings them all together, such that you can then use any other one. So right, kind of a almost a universal translation layer in a way.
+
+</details>
+
+### 总结与建议
+
+好了，大致就是这些。就像我说的，这里提醒一下，ROI maxing 真正核心的就是最大化选择以防止锁定。所以即使你不用 Aperture，我也强烈建议你开始考虑并关注一个 AI gateway。它的好处不仅在于“哦，我不用配置三个不同的提供商，或者可以这样在它们之间切换”，它的作用远不止于此。
+
+<details><summary>Original English</summary>
+
+But yeah, so that's that's mostly that, and you know, like I said, is a reminder here is you know ROI maxing really is all about maximizing choice to prevent lock-in, right? So you know, even if you don't use Aperture, I do highly recommend you start considering an AI gateway. You look at an AI gateway. It's it's good just beyond like actual you know oh you know I don't have to you know have three different providers configured or switch between them this way. You know, it's good beyond that, right?
+
+</details>
+
+它非常适合用来理解 agent 在做什么，哪怕只是对你个人而言。我们有很多个人用户把自己的使用流量放到 AI gateway 后面，就是为了了解自己的 agent 在做什么。因为很常见的情况是，大家在 Tailscale 上跑着像 Open Claude 这样的东西，就在他们的 tailnet 上后台运行着，然后他们会想：“天哪，它干了点什么，我不确定它干了什么，它干了不该干的事。”有了 AI gateway 这样的工具，你就可以回去查看并诊断哪里出了问题、发生了什么。所以这不仅仅是避免锁定，从整体上来说，对于实验和理解，使用 AI gateway 或 LLM gateway 都是非常重要的。
+
+<details><summary>Original English</summary>
+
+It's great for just you know understanding what agents are doing, even if it's just you as an individual. We have so many people who are just as an individual they have their usage behind an AI gateway just to have an idea as to what their agents are doing, because you know if you're running very commonly is people are running something like Open Claude with on Tailscale and it's on their tailnet and they and it's just running in the background and they're like oh my god it did something I'm not sure what it did it did something it was not supposed to do with something like an AI gateway you can actually go back and you can see and you can look and you can actually diagnose where it went wrong what happened so you know it's it's not just lock-in right it's actually just experimentation and understanding as a whole is you know is very important to use something like a like an AI or LLM gateway.
+
+</details>
+
+我的演讲就到这里，简短精炼。非常感谢大家的参加。我知道这是今天这里的最后一场演讲，希望大家这次大会都过得很愉快。我自己很喜欢 AI Engineer World's Fair，希望你们也一样。谢谢大家。
+
+<details><summary>Original English</summary>
+
+So that's it for my talk. Just short and sweet. Thank you very much for attending. I know this is the the last talk here on the day, so I hope everybody's had a really great conference. I know I love the AI Engineer World's Fair, and I hope you do too. So thank you.
+
 </details>
