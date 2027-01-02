@@ -6,133 +6,277 @@ layout: post.njk
 source: https://www.youtube.com/watch?v=TyPpSRXGhbc
 speaker: AI Engineer
 tags:
+  - large-language-models
   - reinforcement-learning
-  - tool-use
+  - data-quality
+  - model-specialization
   - financial-ai
-  - domain-specialization
-  - model-distillation
-title: 500美元训出金融专家：4B小模型逆袭235B大模型的强化学习实践
-summary: Snorkel AI与UC伯克利Sky Computing Lab合作，基于高质量领域数据与RL强化学习框架，用不到500美元的成本训练出4B金融专家模型。该模型在真实财报问答与多表推理任务中准确率达60%，超越了235B参数的通用大模型，揭示出垂直智能体任务中数据质量与工具调用规范远比盲目参数扩展更为关键。
+title: Snorkel AI 研究：40 亿参数模型在金融任务中超越 2350 亿参数模型
+summary: Snorkel AI 研究科学家 Charles 介绍与 UC Berkeley Sky Computing Lab 的合作成果。通过构建专家验证的 FinQA 数据集并使用 RLLM 框架进行强化学习微调，40 亿参数的 Quan 模型在金融问答任务中达到了近 60% 的准确率，超越了 2350 亿参数模型的 51%。
 insight: ''
 draft: true
 series: ''
 category: ai-ml
 area: tech-engineering
 project: []
-people: []
+people:
+  - Charles
+  - Manan Rupda
+  - Sujuntan
+  - Bavisha
+  - Chris Glaze
 companies_orgs:
   - Snorkel AI
   - UC Berkeley Sky Computing Lab
+  - Washington University
+  - University of Wisconsin
+  - Stanford University
+  - SEC
+  - Edgar
 products_models:
-  - Qwen 2.5
-  - RLM
-  - GPT-4o mini
+  - Quan 3 300B
+  - Quan 3 40B
+  - Quan 3 2350B
+  - RLLM FinQA 4B
+  - RLLM
+  - GPT-5 nano
+  - FinQA
+  - BFCL
 media_books: []
 status: evergreen
+prompt_versions:
+  paragraphing: c8d603372ba6
+  translation: d7291b321bae
+  extractor: aa3af7c424d9
 ---
-### 尺度定律的破局点：小模型专业化超越百亿参数通用模型
+大家好，感谢参加。我是 Charles，是 Snorkel AI 的研究科学家。今天我要讲的是，我们如何让一个 40 亿参数的模型胜过它 2350 亿参数的变体。
 
-在企业级 AI 落地场景中，盲目依赖**扩展定律**（Scaling Law: 通过扩大参数规模与计算量单调提升模型能力）往往面临高昂的推理成本与不可控的延迟。在真实业务工作流中，**领域专业化**（Specialization: 针对垂直领域工具体系与上下文约束进行精准对齐）的价值能够彻底颠覆单纯的参数规模优势。
+<details><summary>Original English</summary>
 
-Snorkel AI 联合 UC 伯克利 **Sky Computing Lab**（加州大学伯克利分校云计算实验室），进行了一项极具对照意义的实验：在模拟金融环境与真实上市公司财报分析任务中，一个仅有 40 亿参数（4B）的量化小模型，实现了近 60% 的**首轮通过率**（Pass@1: 模型一次性推理生成正确答案的成功率），而 235 亿参数（235B）的通用基座模型同等条件下的准确率仅为 51%。
-
-这一突破背后的核心在于高质量的领域数据构建与精准的针对性微调。通过构建高保真的领域资产与强化学习环境，小模型不仅能够在特定复杂任务中与前沿模型打平，更能将训练与推理成本降至通用大模型的极小零头。
-
-<details>
-<summary>Original English Source</summary>
-
-everyone, thanks for joining. i'm charles, and i'm a research scientist at snckl ai. and today, i'm going to be talking about how we got a four billion priminter model to outsmart it's two hundred and thirty five billion priminter variant. and this is a specific result in a simulated financial environment. but i think there are general takeways that i want to make sure taken home. and the first is for enterprise AI worworkloment ment by ability and specialization uh can actually outweigh raw parameter scale. and this is possible with high quality data that actually represents the domain and tandistmodels that just targeting ting. uh, this can result in smaller models that can achieve parity with frentier models that just a fraction of the cost. so before i get to it, i'm going to a take this opportunity to introduce ourselves a little bit. this is our team where a frontier, ai data lab and our team. we have founders from labs at university washington was consenins stanford and in a teral team of really talented after e researchers, and we're in a fortunate position to play budatamine build and deploy data asatts and environments for frontier ai, and that's at the intersection of academian industry research, but also grounded in enterprised depointments. and this is all to say that we have a team that built to focus on building the best state, a possible dedefine in vvance ai. and the way we do this is three folk first is open research and benchmark. so we're constantly contributing to open source venchmarking. and the project i'll be talking about today actually follows under this pillar. um but i also want to acknowledge front tier labb data environments as well as enterprise dipointments are, are the things we work on and under open research and benchmarks. we support research to grants, and i'll talk about opportunities here at the end of this talks. so get ready for that and then go authoring with academic or industry partners um in leading independent research and publishing open artifacts. so what i'm talking about today is um a partnership with uc berkey sky computing lab, and we built like i said, a four billion primarter quent model, two, apperformance two and thirty five, five illion model, l very unfinancial tasks. we saw the four billion primarter model spoiled alerert achieve almost a sixty percent past at run, while the two thirty five billion model achieve fifty one percent. so exciting results. and this is all in collaboration with i'tta credit or credit to minnunroopa, susian town from the sky computing labs, as well as vvicia in chris place in myself from snarkle, and you can find all the assets, the training scripts, synthetic data on our githuub. so check those out, and this is all open source and available to you. so i'll cover today what um we see financial institution name from ai. this is from our enterprised appointments um arnings as well as the finua open source benchmark. this is expert validated financial question, answering data that we trained our in a diyeway to er a model on. and finally, the training process for the RLM fincua for b model.
+Everyone, thanks for joining. I'm Charles, and I'm a research scientist at Snorkel AI. And today, I'm going to be talking about how we got a four billion parameter model to outsmart its two hundred thirty five billion parameter variant.
 
 </details>
 
-### 通用通才还是垂直专家：金融智能体的三重致命失效模式
+这是在一个模拟金融环境中的具体结果，但我认为其中有一些通用的经验值得大家带走。第一点是，对于企业级 AI 工作负载，可靠性和专业化实际上可以胜过单纯的参数规模。只要有真正能够代表目标领域和任务分布的高质量数据，就能做到这一点。这样一来，更小的模型就能以极低的成本达到与前沿模型相当的水平。
 
-当金融机构评估**智能体推理能力**（Agentic Reasoning: 结合环境观察、工具调用与多步反思的动态决策机制）时，核心诉求并不是写诗或通用闲聊，而是：它能否接入企业内部充斥着陈旧 API、杂乱 Schema 与历史技术债的遗留技术栈？它在面对多步长流程任务时，能否遏制错误级联扩散？其执行轨迹是否具备严格的**可审计性**（Auditability: 遵循金融合规要求、每步调用均有据可查并复现）？
+<details><summary>Original English</summary>
 
-现实中，企业级任务并不需要懂天体物理的“通才”；当面临专业财报与税务审计时，企业需要的是精通报表规则、工具指令与行业准则的“专才”。在基准测试中，即使是参数量庞大的通用前沿大模型，在金融数据处理场景下也暴露出三大系统性失效模式：
-
-* **模式幻觉（Schema Hallucination）**：模型在预训练记忆的干扰下，凭空臆造并不存在的数据库表名和字段名称。
-* **上下文洪泛（Context Flooding）**：模型盲目发出低效的全局查询（如无过滤条件的 `SELECT *`），将大量无意义的原始行直接倾倒进输入窗口，迅速击穿注意力与上下文容量上限。
-* **错误恢复瘫痪（Poor Error Recovery）**：当工具或 SQL 执行报错时，大模型往往忽略系统的错误日志与反馈，盲目机械地重复原先失败的指令。
-
-这些痛点不仅存在于二级市场财报分析，在保险核保等复杂金融流程中同样反复上演。
-
-<details>
-<summary>Original English Source</summary>
-
-so let's can start it. this is the one in only side with the charle's dick and reference. i promise, but this is a tale of two models. i'd say, first, the large ge gennalist versus small specialist. and the point is here, when financial institutions ask us, how old does the model are, the agent reason what they typically mean is kind of operate in my stack of complex schemers, legacy api and techch debt. and can we trust it in realistic in long workclothes without compounding areand? and can we reliably audit the agent that's important in financial legal domains, for example, which brings us to question tion is how can we evaluate and improve the agents to make them reliable in these real world environments? so um the reflex may be to scale. we've all seen scaling law results. but today, i'm going argue that specialized workclothes don't actually need generalists. we don't need polymass you to when it call terntotaw for a tax on it. if you're lulucky enough to have him in your contacts, you call the specialist, that knows the forms, the tools in the rules. so that's why we built. thank you. ate, this is expert, validated financial question, answering data, and i walk through the multii stage pipeline of how we built this benchmark and training data.
+And this is a specific result in a simulated financial environment, but I think there are general takeaways that I want to make sure are taken home. And the first is for enterprise AI workloads, reliability and specialization can actually outweigh raw parameter scale. And this is possible with high quality data that actually represents the domain and task distribution that you're targeting. And this can result in smaller models that can achieve parity with frontier models at just a fraction of the cost.
 
 </details>
 
-### 数据合成与三重校验：构建高可信金融基准 FinQA
+在进入正题之前，我想借这个机会稍微介绍一下我们自己。这是我们的团队。我们是一家前沿 AI 数据实验室，创始成员来自华盛顿大学、威斯康星大学和斯坦福大学的实验室，内部还有一支非常有才华的 FDE 研究员团队。我们很幸运能够参与其中，也就是为前沿 AI 构建和部署数据集与环境。这处于学术界和工业界研究的交汇点，同时也扎根于企业级部署。总而言之，我们的团队专注于构建尽可能最好的数据，以定义和推动 AI 的发展。
 
-为根除大模型的工具幻觉与推理脆弱性，研发团队开发了经过专家严格校验的金融问答基准与训练数据集 **FinQA**。该流程直接锚定美国证券交易委员会 **SEC**（Securities and Exchange Commission）EDGAR 系统中公开的 **10-K 年报**（10-K Annual Report: 美股上市公司法定披露的全年综合业绩报告，包含大量结构化财务报表与业务附注）。
+<details><summary>Original English</summary>
 
-数据流水线采用严密的多阶段合成与过滤闭环：
-1. **模式与表格抽取**：从 EDGAR 系统解析 10-K 原文，利用 235B 模型将半结构化财报转化为约 6,900 张标准化 SQL 关系表。
-2. **专家引导的问答生成**：基于金融分析师制定的分类学模板（Question Taxonomy），要求模型为每张表格生成对应的深度问答对，并强制附带数据血缘与元数据追踪标签。
-3. **三层校验防线（Three-layer Verification）**：
-   - 第一层：**程序化一致性校验**（检查 SQL 语法、表名与列名字段存在性，确保 100% 杜绝模式幻觉）；
-   - 第二层：**独立智能体交叉审查**（由独立 Agent 自动模拟执行并校验答案唯一性）；
-   - 第三层：**金融专家人工审计**（验证业务逻辑真实性与问题专业度）。
-
-最终从约 7,000 张表格中严格提炼出 4,000 条训练样本、500 条验证样本，以及 290 条严格按企业隔离（不同集合之间完全无公司重叠）的评测基准，且所有样本均对应确定、可单值验证的最终财务结果。
-
-<details>
-<summary>Original English Source</summary>
-
-so first is schema and data extraction. this is coming from ten k reports. these are annual reports required by the escc for all public companies, and they're used by analysts for identifying risks and informing investment decisions. we pull this from the egar system and use the twenty three thirty billion model to produce tables, sql tables, approximately six thousand nine hundred of those, and we use each table to generate a single question, answer pair. and this is um produced, along with the question taxonomy that was developed with financial experts that work with these documents. and these are using as tetets for the model to generate a question ansspirir, along with meda data that will see uh what that's used for later. and finally, the third step is verification. and this is a three layer verification process. first is programmatic consistency checks. that's wewe reuse the mea data, which includes liniage and table names and columns and make sure we're not elulutionating those. the second is automated reviews from independent agents. and finally, expert manual reviews are humans actually going through these and making sure the questions and answers are realistic and verified, and the outcome is sarcles vinuate data. and this is our first pasass at this real less sequeries requiring planning, two use tool calling and reasoning and um answers are single, verifiable final answers. and from this um we get from the original set of roughly seven thousand tables, four thousand and train five hundred and vell, and two and ninety, and the held out benchmark and the data is split so that no company in the benchmark overlapse in any split. and on this data, we identified um even with frontier models, reoccurring, discipline, gaps, failure, modes, and the first is scheme of hallucination. so a model will actually assume that tables exist, calling names exist. and um this can be an artiffecof pretraining data, something it seem in pbest. the next is context flooting. so actually flooting its own context with with orly playing ququriies for examples, just calling select star um and this could overone with context, limits successful and finally, poor recovery from erabs. so twenty three, two, thirty five would actually repeat the same failld strategy. um insaid of considering the err messages in adapting and these failure modes are not actually just seen in the financial environment that i'm talking about today, but also what we saw an insurance underwriting. and this is a work that i'm calling out that was presented that the CAIS conference few weeks ago.
+So, before I get to it, I'm going to take this opportunity to introduce ourselves a little bit. This is our team. We're a frontier AI data lab, and our team we have founders from labs at University of Washington, Wisconsin, Stanford, and an internal team of really talented FDEs researchers. And we're in a fortunate position to play, and by that I mean build and deploy datasets and environments for frontier AI. And that's at the intersection of academia and industry research, but also grounded in enterprise deployments. And this is all to say that we have a team that's built to focus on building the best data possible to define and advance AI.
 
 </details>
 
-### 强化学习与极致成本：用不到500美元实现端到端智能体训练
+我们的做法有三个方面。第一是开放研究和基准测试。我们持续为开源基准测试做贡献，我今天要讲的项目实际上就属于这一支柱。但我也想说明，前沿实验室的数据与环境，以及企业级部署，都是我们的工作范围。在开放研究和基准测试方面，我们通过资助金来支持研究，我会在演讲最后介绍相关机会，大家可以留意一下。此外，我们还与学术界或工业界合作伙伴共同撰写论文、主导独立研究并发布开源成果。
 
-在训练基础设施上，项目采用了由 UC 伯克利 Sky Computing Lab 主导开发的 **RLM**（Reinforcement Learning for Models: 面向智能体优化的轻量级强化学习框架）。该框架原生兼容任意 Agent 框架，只需极少代码甚至仅靠装饰器即可无缝嵌入，同时支持 **GRPO**（Group Relative Policy Optimization: 群组相对策略优化算法）、PPO 等主流算法后端。
+<details><summary>Original English</summary>
 
-训练环境被形式化为一个标准的 **ReAct 循环**（Reasoning and Acting: 协同思考、工具调用与环境观察的迭代循环）。模型面对近 7,000 张 SQL 表格环境，自主调用查询工具以寻找目标数据。核心工程架构与训练配置如下：
-* **基座模型**：以 **Qwen 2.5 4B** 作为参数基座；
-* **优化目标**：采用 GRPO 算法与二元奖励函数（Binary Reward: 仅评估最终财务数字是否完全一致）；
-* **评判裁判**：使用轻量级语言模型进行基于真实事实的评判；
-* **并行吞吐**：在 8 张 A100 GPU 上并发启动约 1,000 个环境实例采集交互轨迹（Trajectory）。
-
-整套训练流程在不到 500 美元的总成本内完成（其中硬件算力约 420 美元，Judge API 调用仅约 40 美元）。在严格保留的 290 个专家验证金融测试集上，Qwen 4B 模型的准确率直接翻倍，成功逆袭 235B 通用大模型，证明了在垂直工具场景下低成本高精度的可行性。
-
-<details>
-<summary>Original English Source</summary>
-
-so now we'll get into actually training the RLM finua four billion model. um for this, we used the RLM uh framework. and this is developed by the are sky computing, lab collaborators. and if you haven't used this yet, um this is a really user friendly tool in a few core features. um i want to call out is it really works with any agent and framework requires near zero code changes, just using a decorator pattern sea life, first workflow battle tested result. so we've seen our al m actually improved, not just on this finance um case study, but also in math reasoning, for example, multiple our algorithms are pill, ten GRPO reinforce oral. oh, for example, and you can customize those and then supports multiple training back ins, all right now for our training environment. um this is the training environment we use for our model. the agent runs in a react loop, and it has access to tools to interact with the tables we generated. the environment includes the roughly seven thousand tables we created. and finally, rereard ard as binary corretness ss determined by a language models judge. in this case, GPT five nano using reference based evaluation 没有没有 training details are listed here. this is, i guess would be interesting. the folks we have the quent three four billion model is our base model, jorpo and binariary reward for opoptizzation, the oil and framework. um we ran roughly a thousand concurrent environments to generate trajectories ies. this all was was a cost under five hundred dollars to get the results that we saw um broken down between compute roughly fourhundred and twenty and forty dollars for a judge. the judge API. and this is on eight one hundreds. the first result is the central question kind of four billion model on to to specialized tools and training actually compete with its larger variant. and the answer is, yes. so what we saw was actually debasase models accuracy more than doubled, and it our performs its larger variant the two thirty five primary model, and this is despite being a faction of the size, and we eiwait all model shown here on the exprecuated held ld out into ninety samples.
+And the way we do this is threefold. First is open research and benchmarks. So we're constantly contributing to open source benchmarking, and the project I'll be talking about today actually follows under this pillar. But I also want to acknowledge frontier lab data and environments, as well as enterprise deployments, are the things we work on. And under open research and benchmarks, we support research through grants, and I'll talk about opportunities here at the end of this talk. So, get ready for that, and then co-authoring with academic or industry partners and leading independent research and publishing open artifacts.
 
 </details>
 
-### 泛化性与消融实验：简单二元奖励与基础工具规训的胜利
+今天我要讲的是我们与 UC Berkeley Sky Computing Lab 的合作项目。正如我刚才所说，我们构建了一个 40 亿参数的 Quan 模型，让它在金融任务上超过了 2350 亿参数的模型变体。先剧透一下，我们看到这个 40 亿参数的模型在 pass at run 上达到了将近 60%，而 2350 亿参数的模型是 51%。这个结果非常令人兴奋，这一切都是合作完成的。我要把功劳归于 Sky Computing Lab 的 Manan Rupda、Sujuntan，以及 Snorkel 的 Bavisha、Chris Glaze 和我自己。大家可以在我们的 GitHub 上找到所有的资产、训练脚本和合成数据。欢迎去看看，这些全部都是开源并向大家开放的。
 
-针对该垂直训练是否仅是“死记硬背”单表题目的质疑，团队在两类外推数据集上开展了全面验证：
-1. **多表复杂时序推理（FinQA Reasoning）**：引入需要跨 2 到 5 张财务报表进行级联决策与序列规划的评测集。结果显示，**工具使用纪律（Tool Discipline）能够零样本泛化**——仅在单表基础数据上训练的模型，在多表任务上自动展现出准确率跃升，无需复杂的多表微调。
-2. **跨领域工具通用评测（BFCL 基准）**：在测量通用函数调用能力的 **Berkeley Function-Calling Leaderboard** 上，模型表现不仅未发生灾难性遗忘，在多轮对话与长上下文记忆能力上反而有微小提升，证实了垂直 RL 训练不会损伤通用工具调用素养。
+<details><summary>Original English</summary>
 
-数据配比与奖励工程的**消融实验**（Ablation Study: 通过剔除特定模块探究系统性能贡献归因）进一步得出了两个反直觉的核心结论：
-* **课程学习适得其反**：对比“仅单表训练”、“单多表混合训练”与“由浅入深课程学习”，最精简的纯单表训练效果最为突出。这表明系统核心瓶颈从来不是深层推理链路，而是**工具调用的稳健度与基本功**。
-* **二元奖励优于细粒度奖励打分表**：团队曾联合金融专家设计了对中间推理步骤、表访问准确性、查询完备性进行加权赋分的精细**打分细则**（Rubric Scoring: 针对复杂认知行为设计的结构化评分标尺），但实验证明，最简单的最终结果二元奖励反倒促成了最高的性能收益。过度人工干预的奖励工程容易诱导模型过拟合，而端到端的二元成败反馈更利于策略探索。
-
-<details>
-<summary>Original English Source</summary>
-
-so a natural concern is whether this actually transfers to harder problem. so this is just single question, answer pairs on a single table um and do investigate this. we uh looked at our thanua reasoning data. so this is a development on the thanua um data presented earlier. and the difference here is not now we're having a dependencies on multiple tables, two to file tables. and requires sequential decision making and planning, and we evaluated on this dataset. you can see the breakdown um as well. we have roughly thousand and train hundred twenty and validation eight in benchmarked. um and what we see is the toilous discipline actually generalized directly from training on the simple data, and no explicit training on multitable. examples was needed actually to see lift. and uh this mutitable um um vary of the dataset and will investigate why with abablish studies. uh. but the next concern we had was whether this result will generalized to more general use cases. so for this, we use the bf CL benchmark and um this measures general two calling capability. and um all accuracy y um um actually slightly improved and and um we had also minor gains and multii turn and memory. so specialization didn't actually erode the models brouadter two use competence when we did our al fine tining for this model. so to isolate would drow this performance. we ran a blation study on data mexures. so different ways, we can um combine the training data we had. the first is just training on vinuate data and the second single and more tile set and finding a curriculum where we start with single then moved to more diet. and surprisingly, just training on the simpler set um resulted in the most left. um and this parture that explains why um the genereralization result we saw earlier the bottleneck was never reasoning debt. it was just two use, meaning the motorwhere. it was actually failing and improving the reliability of that. and once you master with the fundamentals, it could compose those skills. yeah. so oooes. can you go back? um the next national question is whether more informed of reward signals, for example, rewarding intermediate steps table acaccess query completness things like that could actually accelerate learning. um so this is different from curricum, for example, and the most sophisticacavariariant came came up with was a rubrick. and this uses find green scoring with um multiple waited components. and this has actually coming came up with with experts. um and despite this investment in reward engineering, we actually again, saw simpler was better. a single binary reward signal was what god us the most lift on this data, which led us to a blueprint uh that we've been developing for enterprise agts.
+So, what I'm talking about today is a partnership with UC Berkeley Sky Computing Lab, and we built, like I said, a four billion parameter Quan model to outperform its two hundred thirty five billion model variant on financial tasks. We saw the four billion parameter model, spoiler alert, achieve almost a sixty percent pass at run, while the two thirty five billion model achieved fifty one percent. So exciting results, and this is all in collaboration with. I got to give credit or credits to Manan Rupda, Sujuntan from the Sky Computing Lab, as well as Bavisha and Chris Glaze and myself from Snorkel. And you can find all the assets, the training script, synthetic data on our GitHub. So check those out, and this is all open source and available to you.
 
 </details>
 
-### 企业级智能体蓝图：迈向动态环境与开放评测生态
+今天我会涵盖以下几个内容：根据我们在企业级部署中的经验，金融机构对 AI 的需求是什么；开源基准测试 FinQA，这是经过专家验证的金融问答数据，我们用它来训练和评估模型；最后是 RLLM FinQA 4B 模型的训练过程。那我们开始吧。
 
-结合金融与保险场景的落地经验，企业构建生产级智能体必须围绕三维能力坐标系展开规划：
-1. **环境复杂度（Environment Complexity）**：智能体所处的环境是静态文本还是动态演进的复杂系统？必须在包含脏数据、异构模式和状态突变的环境中打磨决策能力。
-2. **自主时界（Autonomy Horizon: 智能体在无需人工介入下持续执行多步推理与操作的时间或步骤跨度）**：测试不应局限于单次问答，而要衡量智能体在超长链路中维持自我判断、纠错回溯与独立决策的耐受力。
-3. **输出复杂度（Output Complexity）**：从单一的纯文本和数字，拓展至能够生成审计报表、操作日志乃至完整业务交付物的多维表达形态。
+<details><summary>Original English</summary>
 
-为推动行业生态走出仅靠文本困惑度或简单问答评测的局限，Snorkel AI 设立了 100 万美元的开放基准研究基金（Open Benchmark Grants），先后支持了 **Agent Last Exam** 与 **Judgment Bench** 等评测项目，并将本次研究的全部资产——包括 RLM 训练脚本、FinQA 数据集与模型权重——全量开源。
+So I'll cover today what we see financial institutions need from AI, and this is from our enterprise deployments learnings, as well as the FinQA open source benchmark. This is expert validated financial question answering data that we trained our and evaluated our model on, and finally, the training process for the RLLM FinQA four B model. So let's get started.
 
-<details>
-<summary>Original English Source</summary>
+</details>
 
-and generally, i'd say this study showed us that small models can successfuly be trained uh with oriil. um when you have quality data to represent the target um outcomes in tasks, and this can result in better deployment economics for specialized tasks and domains. and um we've seen this and repeated this result in other areas, including health care law ensurance, which i pointed to earlier. so check that out um and our point of view, as far as building acxities for evaluating agents is this is environment. complexity is um one of the most important accities. how complex, how realistic and dynamic other the environments um the agents operating in the next is is atommy horizon. um our agents being tested and evaluated at the links and the horizon lanks in the way people actually, when to use agents. um are they making saving good decisions by themselves? and can they actually improve their judgment as a copoot time in finally, output complexity, we want to capture the wide range of outputs in our data daywork. and i would say that this is currently under explored um new benchmarks are coming up in this direction. but um still i see a big um primary focus on um tex artifacts and creating more rigorous evaluations. and um these settings is uh a big opportunity in uh progresses being made here. so on that note, um when advertise are open benchmark strands, which funded this project, and this is a what time million dolar commitment to producing open mentworks like this. uh we've had a lot of success agent last exam um judgment bench um others are coming out. and this is um really accelerating our ability to measure the frontier and shape the frontier. so to apply. uh check out our website. um you'll go through a submission um selection, review process develop and then finally publication launch um and promotion and also wwant to call out that we're hiring in fessional research. um you name and engineers, and um yeah check that out. you can h check out our website. and finally, thank you so much for attending. um you can use this QR code to see the blog as well as pointers to all the artifacts that released get home hugging face. yeah, thank you all the.
+我保证，这是唯一一张带有 Charles Dickens 典故的幻灯片。但我会说，这是一场“双模型记”。首先是大型通用模型与小型专业模型的对比。重点在于，当金融机构问我们模型或 agent 的推理能力有多好时，他们通常的意思是：它能否在我这套复杂的 schema、遗留 API 和技术债中运行？我们能否在真实且漫长的工作流中信任它，而不会出现错误不断累积的情况？我们能否可靠地审计这个 agent？例如在金融和法律领域，这一点非常重要。这就引出了一个问题：我们如何评估和改进 agent，使它们在这些真实世界环境中变得可靠？
+
+<details><summary>Original English</summary>
+
+This is the one and only slide with the Charles Dickens reference, I promise. But this is a tale of two models, I'd say. First, the large generalist versus small specialist, and the point is here when financial institutions ask us how well does the model or the agent reason, what they typically mean is can it operate in my stack of complex schemas, legacy APIs, and tech debt, and can we trust it in realistic and long workflows without compounding errors? Can we reliably audit the agent? That's important in financial and legal domains, for example, which brings us to the question: is how can we evaluate and improve agents to make them reliable in these real world environments?
+
+</details>
+
+人们的第一反应可能是扩展规模。我们都看过 scaling law 的结果，但今天我要论证的是，专业化的工作流实际上并不需要通才。我们不需要博学家。即使你的通讯录里幸运地有陶哲轩，做税务审计时你也不会打电话给他。你会去找熟悉表格、工具和规则的专业人士。
+
+<details><summary>Original English</summary>
+
+So, the reflex may be to scale. We've all seen scaling law results, but today I'm going to argue that specialized workflows don't actually need generalists. We don't need polymaths. You wouldn't call Terence Tao for a tax audit if you're lucky enough to have him in your contacts. You'd call the specialist that knows the forms, the tools, and the rules.
+
+</details>
+
+### 构建 FinQA 数据集
+
+这就是我们构建 FinQA 的原因。这是一套经过专家验证的金融问答数据，下面我将介绍构建这一基准测试和训练数据的多阶段流程。
+
+<details><summary>Original English</summary>
+
+So that's why we built FinQA. This is expert validated financial question answering data, and I'll walk through the multi stage pipeline of how we built this benchmark and training data.
+
+</details>
+
+第一步是 schema 和数据提取。数据来自 10-K 报告，这是 SEC 要求所有上市公司提交的年度报告，分析师用它来识别风险并为投资决策提供依据。我们从 Edgar 系统中提取这些报告，并使用 Quan 3 300 亿参数模型生成 SQL 表格，大约有 6900 张。我们用每张表生成一对问答。生成时还结合了与使用这些文档的金融专家共同制定的问题分类体系，这些内容被用作上下文，让模型生成问答对以及元数据——稍后我们会看到这些元数据的用途。
+
+<details><summary>Original English</summary>
+
+So first is schema and data extraction. This is coming from 10 K reports. These are annual reports required by the SEC for all public companies, and they're used by analysts for identifying risks and informing investment decisions. We pull these from the Edgar system and use the Quan three thirty billion model to produce tables, SQL tables, approximately six thousand nine hundred of those. And we use each table to generate a single question answer pair. And this is produced along with the question taxonomy that was developed with financial experts that work with these documents, and these are used as context for the model to generate a question answer pair along with metadata that we'll see what that's used for later.
+
+</details>
+
+最后，第三步是验证，这是一个三层验证流程。第一层是程序化一致性检查。我们会利用元数据（包括数据血缘、表名和列名）来确保模型没有产生幻觉。第二层是由独立 agent 进行的自动化审查，最后是专家人工审查。也就是由人工逐一检查，确保这些问题和答案是真实且经过验证的。
+
+<details><summary>Original English</summary>
+
+And finally, the third step is verification, and this is a three layer verification process. First is programmatic consistency checks. That's where we use the metadata, which includes lineage and table names and columns to make sure we're not hallucinating those. The second is automated reviews from independent agents, and finally, expert manual review. So humans actually going through these and making sure the questions and answers are realistic and verified.
+
+</details>
+
+最终的成果就是 Snorkel 的 FinQA 数据。这是我们首次尝试构建需要规划、工具使用、工具调用和推理的真实查询。答案是单一的、可验证的最终答案。从最初大约 7000 张表中，我们得到了 4000 条训练集、500 条验证集和 290 条留出基准测试集。数据切分时确保了基准测试中的任何公司都不会出现在其他切分集中。
+
+<details><summary>Original English</summary>
+
+And the outcome is Snorkel's FinQA data, and this is our first pass at this realistic queries requiring planning, tool use, tool calling, and reasoning. And answers are single verifiable final answers. And from this, we get from the original set of roughly seven thousand tables, four thousand in train, five hundred in val, and two hundred ninety in the held out benchmark. And the data is split so that no company in the benchmark overlaps in any split.
+
+</details>
+
+在这些数据上，即使对于前沿模型，我们也发现了反复出现的规范性缺陷和失败模式。首先是 schema 幻觉，模型会直接假设某些表或列名存在，这可能是预训练数据留下的产物，是它过去见过的东西。其次是上下文泛滥，模型会用规划不当的查询把自己的上下文塞满。例如，直接调用 `select *`，这可能会撑爆它的上下文限制。最后是从错误中恢复的能力差。Quan 3 2350 亿参数模型会不断重复相同的失败策略，而不是参考错误信息并进行调整。
+
+<details><summary>Original English</summary>
+
+And on this data, we identified even with frontier models, reoccurring discipline gaps, failure modes, and the first is schema hallucination. So a model will actually assume that tables exist, column names exist, and this can be an artifact of pre training data, something it's seen in its past. The next is context flooding, so actually flooding its own context with poorly planned queries. For example, just calling select star, and this could overwhelm its context limit, successful. And finally, poor recovery from errors. So Quan three two thirty five would actually repeat the same failed strategy instead of considering the error messages and adapting.
+
+</details>
+
+而且，这些失败模式不仅出现在我今天谈到的金融环境中，我们在保险核保领域也看到过。这是我顺便提到的、几周前在 CAIS 会议上发表的工作。
+
+<details><summary>Original English</summary>
+
+And these failure modes are not actually just seen in the financial environment that I'm talking about today, but also what we saw in insurance underwriting. And this is work that I'm calling out that was presented at the CAIS conference a few weeks ago.
+
+</details>
+
+### 模型训练与环境配置
+
+接下来我讲一讲如何实际训练 RLLM FinQA 40 亿参数模型。为此，我们使用了由 Sky Computing Lab 合作者开发的 RLLM 框架。如果你还没有用过它，这是一个非常易于使用的工具。我想重点介绍它的几个核心特性：它几乎可以与任何 agent 框架配合使用，几乎不需要修改代码，只需使用装饰器模式；采用 CLI 优先的工作流；并且拥有经过实战检验的效果。我们不仅在这个金融案例研究中看到 RLLM 带来了提升，在数学推理等任务中也看到了。框架内置了多种 RL 算法，例如 GRPO、Reinforced RL OO 等，而且你可以自定义这些算法，它还支持多种训练后端。
+
+<details><summary>Original English</summary>
+
+So now I'll get into actually training the RLLM FinQA four billion model. For this, we used the RLLM framework, and this was developed by the our Sky Computing Lab collaborators. And if you haven't used this yet, this is a really user friendly tool. And a few core features I want to call out is it really works with any agent framework, requires near zero code changes, just using a decorator pattern, CLI first workflow, battle tested results. So we've seen RLM actually improve not just on this finance case study, but also in math reasoning, for example. Multiple RL algorithms are built in, GRPO, Reinforced RL OO, for example, and you can customize those, and then supports multiple training backends.
+
+</details>
+
+好了，现在来看看我们的训练环境。agent 在 React 循环中运行，并可以访问用于与我们生成的表格进行交互的工具。该环境包含我们创建的大约 7000 张表，最后，奖励是由语言模型作为裁判来判定的二元正确性。在这个案例中，我们使用 GPT-5 nano 进行基于参考答案的评估。
+
+<details><summary>Original English</summary>
+
+All right, now for our training environment, this is the training environment we use for our model. The agent runs in a React loop and has access to tools to interact with the tables we generated. The environment includes the roughly seven thousand tables we created, and finally, reward is binary correctness determined by a language model as judge. In this case, GPT five nano using reference based evaluation.
+
+</details>
+
+训练细节列在这里，我想大家应该会很感兴趣。我们的基础模型是 Quan 3 40 亿参数模型，优化采用 GRPO 和二元奖励，并使用 RLLM 框架。我们同时运行了大约 1000 个并发环境来生成轨迹。得到这些结果的总成本不到 500 美元，其中计算成本大约 420 美元，裁判 API 成本大约 40 美元，使用的是 8 张 H100。
+
+<details><summary>Original English</summary>
+
+Training details are listed here. This is, I guess, would be interesting to folks. We have the Quan three four billion model is our base model, GRPO and binary reward for optimization, and the RLLM framework. We ran roughly a thousand concurrent environments to generate trajectories, and this all was a cost under five hundred dollars to get the results that we saw, broken down between compute roughly four hundred twenty and forty dollars for a judge, the judge API, and this was on eight H one hundred s.
+
+</details>
+
+### 实验结果与消融分析
+
+第一个结果回答了核心问题：一个配备了专业工具和训练的 40 亿参数模型，能否真正与它更大的变体竞争？答案是肯定的。我们看到，基础模型的准确率翻了一倍多，并且超过了它更大的 2350 亿参数模型变体，尽管它的体量只有后者的一小部分。这里展示的所有模型都是在经过专家精选的 290 个留出样本上评估的。
+
+<details><summary>Original English</summary>
+
+The first result is the central question: Can a four billion model, armed with the specialized tools and training, actually compete with its larger variant? And the answer is yes. So what we saw was actually the base model's accuracy more than doubled, and it outperforms its larger variant, the two thirty five parameter model. And this is despite being a fraction of the size. And we evaluate all models shown here on the expert curated held out two hundred ninety samples.
+
+</details>
+
+一个很自然的担忧是，这种能力能否迁移到更难的问题上。前面只是单张表上的单问答对，为了探究这一点，我们查看了 FinQA reasoning 数据。这是在前面介绍的 FinQA 数据基础上的进一步发展，区别在于现在问题涉及多张表（两到五张表）之间的依赖关系，需要序贯决策和规划。我们在这个数据集上进行了评估。大家也可以看到数据分布：训练集大约 1000 条，验证集 120 条，基准测试集 80 条。
+
+<details><summary>Original English</summary>
+
+So a natural concern is whether this actually transfers to harder problems. So this is just single question answer pairs on a single table, and to investigate this, we looked at our FinQA reasoning data. So this is a development on the FinQA data I presented earlier, and the difference here is that now we're having dependencies on multiple tables, two to five tables, and requires sequential decision making and planning. And we evaluated on this dataset. You can see the breakdown as well. We have roughly a thousand in train, one hundred twenty in validation, eighty in benchmarks.
+
+</details>
+
+我们看到，工具使用的规范直接从简单数据的训练中泛化了出来，根本不需要在多表样本上进行显式训练，就能在这个多表变体数据集上看到提升。稍后我们会通过消融实验来探究原因，但我们的下一个担忧是，这个结果能否泛化到更通用的用例上。为此，我们使用了衡量通用工具调用能力的 BFCL 基准测试，结果总体准确率实际上略有提高。在多轮对话和记忆方面也有小幅提升，因此对这个模型进行 RL 微调的专业化过程，并没有损害模型更广泛的工具使用能力。
+
+<details><summary>Original English</summary>
+
+And what we see is the tool use discipline actually generalized directly from training on the simple data, and no explicit training on multi table examples was needed actually to see lift in this multi table variant of the dataset. And we'll investigate why with ablation studies, but the next concern we had was whether this result would generalize to more general use cases. So for this, we used the BFCL benchmark, and this measures general tool calling capability, and overall accuracy was actually slightly improved. And then we had also minor gains on multi turn and memory, so specialization didn't actually erode the model's broader tool use competence when we did RL fine tuning for this model.
+
+</details>
+
+为了分离出驱动这一性能的因素，我们对数据混合方式进行了消融实验，尝试了几种不同的训练数据组合方式。第一种是仅在 FinQA 数据上训练；第二种是单表和多表混合；最后一种是课程学习，先从单表开始，再过渡到多表。令人惊讶的是，仅在较简单的数据集上训练反而带来了最大的提升，这也部分解释了我们之前看到的泛化结果。瓶颈从来不是推理深度，而只是工具使用——也就是找出模型真正出错的地方，并提高那部分的可靠性。一旦它掌握了基础，就能够将这些技能组合起来。
+
+<details><summary>Original English</summary>
+
+So to isolate what drove this performance, we ran ablation study on data mixtures, so different ways we can combine the training data we had. The first is just training on FinQA data, and the second, single and multi table, and finally a curriculum where we start with single and then move to multi. And surprisingly, just training on the simpler set resulted in the most lift, and this partially explains why the generalization result we saw earlier. The bottleneck was never reasoning depth; it was just tool use, meaning the model where it was actually failing and improving the reliability of that. And once you mastered the fundamentals, it could compose those skills.
+
+</details>
+
+嗯。好的，哎呀，我退回去一下。
+
+<details><summary>Original English</summary>
+
+Um. Yeah. So, oops, let me go back.
+
+</details>
+
+下一个很自然的问题是，提供信息量更大的奖励信号——例如奖励中间步骤、表格访问、查询完整性等——是否能加速学习。比如采用不同的课程设计，而我们想出的最复杂的变体是一个评分细则（rubric），它使用带有多个加权组件的细粒度评分，这实际上是与专家共同制定的。尽管我们在奖励工程上投入了这么多，但我们再次发现越简单越好。单一的二元奖励信号在这个数据集上给我们带来了最大的提升，这也引导我们形成了一套一直在为企业级 agent 开发的蓝图。
+
+<details><summary>Original English</summary>
+
+The next natural question is whether more informative reward signals, for example, rewarding intermediate steps, table access, query completeness, things like that, could actually accelerate learning. So this is different curriculum, for example, and the most sophisticated variant we came up with was a rubric, and this uses fine grain scoring with multiple weighted components, and this is actually coming came up with with experts. And despite this investment in reward engineering, we actually again saw simpler was better. A single binary reward signal was what got us the most lift on this data, which led us to a blueprint that we've been developing for enterprise agents.
+
+</details>
+
+总的来说，我想说这项研究向我们展示了，只要有能够代表目标结果和任务的高质量数据，小型模型就能通过 RL 成功训练，从而为专业化任务和领域带来更好的部署经济性。我们已经在包括医疗、法律和前面提到的保险在内的其他领域看到并复现了这一结果。欢迎大家去了解。
+
+<details><summary>Original English</summary>
+
+And generally, I would say this study showed us that small models can successfully be trained with RL when you have quality data to represent the target outcomes and tasks, and this can result in better deployment economics for specialized tasks and domains. And we've seen this and repeated this result in other areas, including healthcare, law, and insurance, which I pointed to earlier. So check that out.
+
+</details>
+
+### 评估 agent 的三个维度
+
+关于构建评估 agent 的维度，我们的观点是：环境复杂度是最重要的维度之一。agent 所运行的环境有多复杂、多真实、多动态？其次是自主性跨度（autonomy horizon）。我们是否在人们真正希望使用 agent 的时长和方式下对它们进行测试和评估？它们能否自己做出安全、正确的决策？能否作为 copilot 随着时间的推移不断提升判断力？
+
+<details><summary>Original English</summary>
+
+And our point of view as far as building axes for evaluating agents is this: is environment complexity is one of the most important axes. How complex, how realistic, and dynamic are the environments the agents operating in? And the next is autonomy horizon. Our agents being tested and evaluated at the lengths, the horizon lengths, and the way people actually want to use agents. Are they making safe and good decisions by themselves, and can they actually improve their judgment as a copilot over time?
+
+</details>
+
+最后是输出复杂度。我们希望涵盖日常工作中各种类型的输出，我认为目前这一点探索得还不够。虽然这方面正在出现新的基准测试，但我仍看到主要焦点还是放在文本产物上。在这些场景下创建更严格的评估是一个巨大的机会，目前也正在取得进展。
+
+<details><summary>Original English</summary>
+
+And finally, output complexity. We want to capture the wide range of outputs in our day to day work, and I would say that this is currently under explored. New benchmarks are coming up in this direction, but still, I see a big primary focus on text artifacts and creating more rigorous evaluations in these settings is a big opportunity, and progress is being made here.
+
+</details>
+
+说到这里，我想宣传一下资助了这个项目的开放基准测试资助计划（open benchmarks grants），这是一个数百万美元的承诺，致力于产出像这样的开源基准测试。我们已经取得了很多成功，比如 agent last exam、judgment bench，还有其他项目即将推出。这正在极大地加速我们衡量前沿和塑造前沿的能力。如果想申请，请访问我们的网站，流程包括提交、筛选、评审、开发，最后是发布、上线和推广。
+
+<details><summary>Original English</summary>
+
+So on that note, I'm going to advertise our open benchmarks grants, which funded this project, and this is a multi million dollar commitment to producing open benchmarks like this. We've had a lot of success: agent last exam judgment bench. Others are coming out, and this is really accelerating our ability to measure the frontier and shape the frontier. So to apply, check out our website. You'll go through a submission, selection, review process, develop, and then finally publication, launch, and promotion.
+
+</details>
+
+我还想提一下，我们正在招聘研究、工程等各类岗位，大家可以去我们的网站看看。最后，非常感谢大家的参加。大家可以扫描这个二维码查看博客，以及在 GitHub、Hugging Face 上发布的所有成果的链接。谢谢大家。
+
+<details><summary>Original English</summary>
+
+And I also want to call out that we're hiring in professional research, you name it, engineers, and yeah, check that out. You can check out our website, and finally, thank you so much for attending. You can use this QR code to see the blog as well as pointers to all the artifacts that released on GitHub, Hugging Face. Yeah, thank you all.
 
 </details>
